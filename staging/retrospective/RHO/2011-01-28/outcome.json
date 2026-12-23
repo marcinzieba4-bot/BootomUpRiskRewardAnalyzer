@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "RHO",
+ "as_of": "2011-01-28",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (RHO, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2011-07-28",
+   "price": 149.5,
+   "dividends": 6.6,
+   "total_return_pct": 5.0,
+   "benchmark_total_return_pct": 2.9,
+   "excess_pct": 2.2,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2012-01-27",
+   "price": 163.8,
+   "dividends": 6.6,
+   "total_return_pct": 14.7,
+   "benchmark_total_return_pct": 5.2,
+   "excess_pct": 9.4,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2013-01-28",
+   "price": 206.5,
+   "dividends": 13.4,
+   "total_return_pct": 48.0,
+   "benchmark_total_return_pct": 21.9,
+   "excess_pct": 26.0,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2014-01-28",
+   "price": 241.9,
+   "dividends": 20.75,
+   "total_return_pct": 76.7,
+   "benchmark_total_return_pct": 47.3,
+   "excess_pct": 29.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2013-01-24",
+   "price": 208.0
+  },
+  "low": {
+   "date": "2011-08-10",
+   "price": 123.8
+  },
+  "max_drawdown_pct": -23.1,
+  "return_to_avg_price_m12_m24_pct": 18.9
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}

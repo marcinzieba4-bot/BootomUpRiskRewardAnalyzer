@@ -66,3 +66,106 @@ drawdown -43.3 -29.9
 drawdown -35.4 -29.9
 
 Landing at two years: BEAR 79.
+
+# RHO 2010-2013: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It was written after the 209 models were built, validated, firewalled, committed and pushed (retro/README.md, "RHO 2010-2013"). These are hypotheses to test on other tickers and periods; none may feed the fact sheet, the
+builder, the engine or any rule. Tables: `python3 retro/generators/rho/findings_tables.py 2010,2011,2012,2013` (2-year total returns in Swiss francs, dividends in, against SPY in dollars). The weekly dates overlap heavily: 209 dates hold about two independent two-year periods.
+
+## What happened, in one paragraph
+
+The bearer share closed at CHF 183.70 on 2010-01-08, fell to 123.80 in 2011 and ended at 247.40 on 2013-12-30. The models said CHEAP on all 209 dates. Over two years 121 dates cleared the 15%/yr hurdle, 124 beat SPY and the call held on 127; the median return was +45%.
+By year of the call the median was +18.7% (2010), +65.6% (2011), +59.1% (2012) and +20.8% (2013); the hurdle was cleared on 15 of 52, 52 of 52, 52 of 52 and 2 of 53 dates.
+
+## Observations (hypotheses)
+
+1. **The same call was wrong in 2008 and 2009, right in 2011 and 2012, and mostly short of the hurdle in 2010 and 2013.** A class that never changes carries no timing. From 2008 to 2013 its record is the share's own path, not a skill of the model.
+2. **The best entries came when the price stood at 11x to 13x the standing EPS,** from late 2010 to 2011, after two years in which the same signal had lost money. The class said the same before and after; the multiple itself did not.
+3. **The shorter window would have cost the most here.** Before any outcome a five-year window turned 97 dates from 2011-12-16 on to RICH. All 55 dates from then to the end of 2012 cleared the hurdle; of the 53 of 2013 only 2 did. In 2008-2009 the long window was the weak link. Neither length wins on this ticker.
+4. **2013 is where the sensitivities pointed.** EPS as reported (from May), the other share line (from late May), kept impairments (from November) and weak signals (from January) each moved classes only in 2013, the year with the poorest result against the hurdle since 2010.
+   Hypothesis: a CHEAP that several one-input changes can break deserves less weight than one that none can. It needs a test on other tickers.
+5. **The one ACCUMULATE (2013-11-15) says nothing:** it returned +11.6%, like the dates around it.
+6. **Flat sales did not stop the rerating.** Growth in local currencies was between 0% and 2% on every print from October 2010 to April 2012, and EPS on this basis fell in 2011. The return came from the multiple.
+7. **The scenarios landed on BASE on 153 dates and on BEAR on 56** (2010 and early 2011), never higher.
+
+## Tables
+
+### 2010 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2010-01-08 to 2010-12-30) | 52 | +18.7% | -8.0% to +42.2% | 15 | 16 | +1.1% | 17 |
+| FY09E CHF 10.28 (2010-01-08 to 2010-01-29) | 4 | -3.3% | -4.4% to -0.2% | 0 | 0 | -19.0% | 0 |
+| FY10E CHF 11.37 (2010-02-04 to 2010-12-30) | 48 | +25.6% | -8.0% to +42.2% | 15 | 16 | +6.6% | 17 |
+| latest print Q3 2009 (2010-01-08 to 2010-01-29) | 4 | -3.3% | -4.4% to -0.2% | 0 | 0 | -19.0% | 0 |
+| latest print Q4 2009 (2010-02-04 to 2010-04-09) | 10 | +1.0% | -8.0% to +4.8% | 0 | 0 | -15.0% | 0 |
+| latest print Q1 2010 (2010-04-16 to 2010-07-16) | 14 | +6.4% | -0.2% to +22.7% | 0 | 0 | -7.1% | 0 |
+| latest print Q2 2010 (2010-07-23 to 2010-10-08) | 12 | +31.4% | +25.6% to +42.2% | 5 | 4 | +10.9% | 5 |
+| latest print Q3 2010 (2010-10-15 to 2010-12-30) | 12 | +36.2% | +29.6% to +42.1% | 10 | 12 | +18.3% | 12 |
+
+3y (52 dates with one): 30 of 52 cleared, 31 beat SPY; range +14.6% to +88.0%
+
+1y range -23.4 21.3 excess 2y -36.1 24.4
+
+drawdown -35.4 -23.1
+
+### 2011 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2011-01-07 to 2011-12-30) | 52 | +65.6% | +44.4% to +91.6% | 52 | 51 | +38.7% | 52 |
+| FY10E CHF 11.37 (2011-01-07 to 2011-01-28) | 4 | +46.7% | +44.4% to +48.0% | 4 | 4 | +22.5% | 4 |
+| FY11E CHF 12.30 (2011-02-03 to 2011-12-30) | 48 | +67.0% | +46.7% to +91.6% | 48 | 47 | +38.9% | 48 |
+| latest print Q3 2010 (2011-01-07 to 2011-01-28) | 4 | +46.7% | +44.4% to +48.0% | 4 | 4 | +22.5% | 4 |
+| latest print Q4 2010 (2011-02-03 to 2011-04-08) | 10 | +59.5% | +46.7% to +75.2% | 10 | 10 | +26.2% | 10 |
+| latest print Q1 2011 (2011-04-15 to 2011-07-15) | 14 | +62.2% | +54.0% to +79.8% | 14 | 14 | +24.3% | 14 |
+| latest print Q2 2011 (2011-07-22 to 2011-10-07) | 12 | +74.9% | +61.4% to +91.6% | 12 | 12 | +47.0% | 12 |
+| latest print Q3 2011 (2011-10-14 to 2011-12-30) | 12 | +70.5% | +50.6% to +80.8% | 12 | 11 | +45.8% | 12 |
+
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +71.5% to +112.1%
+
+1y range 3.6 40.9 excess 2y -1.3 50.3
+
+drawdown -23.1 -16.9
+
+### 2012 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2012-01-06 to 2012-12-28) | 52 | +59.1% | +45.1% to +76.8% | 52 | 51 | +41.9% | 52 |
+| FY11E CHF 12.30 (2012-01-06 to 2012-01-27) | 4 | +55.2% | +54.7% to +60.1% | 4 | 4 | +37.6% | 4 |
+| FY12E CHF 11.90 (2012-02-02 to 2012-12-28) | 48 | +59.6% | +45.1% to +76.8% | 48 | 47 | +42.1% | 48 |
+| latest print Q3 2011 (2012-01-06 to 2012-01-27) | 4 | +55.2% | +54.7% to +60.1% | 4 | 4 | +37.6% | 4 |
+| latest print Q4 2011 (2012-02-02 to 2012-04-05) | 10 | +66.4% | +58.7% to +72.6% | 10 | 10 | +45.3% | 10 |
+| latest print Q1 2012 (2012-04-13 to 2012-07-20) | 15 | +60.6% | +52.1% to +76.8% | 15 | 15 | +47.2% | 15 |
+| latest print Q2 2012 (2012-07-27 to 2012-10-12) | 12 | +53.8% | +45.8% to +61.2% | 12 | 12 | +39.9% | 12 |
+| latest print Q3 2012 (2012-10-17 to 2012-12-28) | 11 | +56.7% | +45.1% to +64.6% | 11 | 10 | +40.0% | 11 |
+
+3y (52 dates with one): 49 of 52 cleared, 49 beat SPY; range +49.7% to +88.1%
+
+1y range 16.3 62.5 excess 2y -1.0 32.2
+
+drawdown -16.9 -16.9
+
+### 2013 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2013-01-04 to 2013-12-30) | 52 | +20.8% | +11.1% to +49.2% | 2 | 6 | +13.5% | 6 |
+| class CHEAP, legacy tier ACCUMULATE (2013-11-15 to 2013-11-15) | 1 | +11.6% | +11.6% to +11.6% | 0 | 0 | +4.8% | 0 |
+| FY12E CHF 11.90 (2013-01-04 to 2013-01-25) | 4 | +47.5% | +28.5% to +49.2% | 2 | 2 | +34.3% | 2 |
+| FY13E CHF 13.21 (2013-01-31 to 2013-03-15) | 7 | +29.1% | +26.6% to +31.6% | 0 | 0 | +23.8% | 0 |
+| FY13E CHF 13.08 (2013-03-22 to 2013-12-30) | 42 | +18.3% | +11.1% to +31.9% | 0 | 4 | +11.7% | 4 |
+| latest print Q3 2012 (2013-01-04 to 2013-01-25) | 4 | +47.5% | +28.5% to +49.2% | 2 | 2 | +34.3% | 2 |
+| latest print Q4 2012 (2013-01-31 to 2013-04-05) | 10 | +29.1% | +24.7% to +31.9% | 0 | 0 | +22.9% | 0 |
+| latest print Q1 2013 (2013-04-12 to 2013-07-19) | 15 | +20.8% | +14.1% to +28.2% | 0 | 0 | +13.1% | 0 |
+| latest print Q2 2013 (2013-07-26 to 2013-10-11) | 12 | +18.7% | +11.1% to +27.4% | 0 | 0 | +13.4% | 0 |
+| latest print Q3 2013 (2013-10-18 to 2013-12-30) | 12 | +15.2% | +11.6% to +20.5% | 0 | 4 | +7.1% | 4 |
+
+3y (53 dates with one): 1 of 53 cleared, 7 beat SPY; range +0.2% to +52.1%
+
+1y range 7.6 34.2 excess 2y -19.2 5.4
+
+drawdown -16.9 -15.4
+
+Landing at two years: BASE 153, BEAR 56.
