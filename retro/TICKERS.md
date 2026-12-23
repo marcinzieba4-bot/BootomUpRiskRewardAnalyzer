@@ -5389,7 +5389,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-04-04 (`company_names`), still PCLN; GAAP EPS $36.11, $45.67, $49.45, $42.65, the last with the $940.7M OpenTable impairment in it (only its per-share
   effect is published); the releases guide gross profit, not revenue, from Q3 2016, so the latest quarter's revenue growth stands in (60 dates); no
   international split from Q1 2016; the four live themes out of scope. RICH 96, FAIR 108, CHEAP 4; the signals at BEAR move 112 classes, trailing EPS 40,
-  FY2016 without the impairment 27. Next range: the name and symbol in early 2018, FY2017's tax law items, a new revenue standard, EV and CRYPTO readings.
+  FY2016 without the impairment 27. **2018-2021** (2018-01-05 to
+  2021-12-31, 209 dates, none refused; `gen_bkng_2018.py`): Booking Holdings Inc. from 2018-02-23, BKNG from 2018-03-01; GAAP $46.86 (Tax Act in it), $83.26, $111.82;
+  FY2020 ($1.44) excluded as distorted; BASE on the constant-currency revenue guides until the withdrawal of 2020-03-10, then the latest quarter's growth (-84% to
+  +243%); no gross profit from Q1 2018, so that signal is n/r and scores BASE; six live themes out of scope. RICH 74, FAIR 1, CHEAP 134; trailing EPS moves 79 classes,
+  non-GAAP EPS 68, FY2017 without the Tax Act 55, FY2020 kept 35. Next range: FY2021's one-offs, GENAI and GLP1 readings, the split of 2026-04-06.
 <!-- BKNG notes end -->
 <!-- CMG notes start -->
   CMG (in progress)
