@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  PCLN  ·  The Priceline Group Inc.  ·  $1,545.01  ·  RETROSPECTIVE as of 2017-01-20
+  Signal: ◉ BUY   Ratio B: 0.54x   Adj gap: -0.58  [OVERVALUED]
+  Point-in-time: 14 sources, latest published 2017-01-20; latest print Q3 2016 (Nov 07)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenue, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2016E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Merchant revenues             $  2.48  $ 2.48  $ 3.95    +0.00    +1.47
+    -4.7% revenue in FY15
+  Agency revenues               $  7.76  $ 7.76  $12.39    +0.00    +4.63
+    +11.7% revenue in FY15
+  Advertising and other revenu  $  0.73  $ 0.73  $ 1.16    +0.00    +0.43
+    +49.5% revenue in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 10.97  $10.97  $17.50    +0.00    +6.53
+  FY2016E = FY15 $9.224B × (1 + 18.9%: the Q3 2016 revenue growth (no Q4 2016 revenue guide), YoY, applied to the year (no FY16 revenue guide)); split pro rata to FY15 revenues (FY2015 10-K: merchant, agency, and advertising and other), growth on the year before
+  Q3 2016 (Nov 07): revenue $3.691B +18.9% YoY (+44.4% QoQ); gross bookings $18.460B +24.9% (+26.0% excluding currency);
+  hotel room-nights 149.600M +29.4%; advertising +30.5% against gross profit +21.8% (gap +8.8pp);
+  gross margin 97.25% (+226.5bp); operating margin 22.58% (-2540.1bp); EPS $10.13 vs $23.41
+  Revenue: revenues $3,690.6M vs $3,102.9M a year earlier, $2,555.9M the quarter before; gross profit $3,589.1M vs $2,947.3M; gross bookings $18,460M vs $14,778M (+26.0% excluding the currency impact, as the release states it; it gives no international figure); hotel room-nights 149.6M vs 115.6M (levels as the release rounds them; the growth rates are the release's own); advertising (performance and brand) $1,112.9M vs $852.6M; GAAP diluted EPS $10.13 vs $23.41; the release's non-GAAP net income excludes stock-based compensation and amortization, which recur, so GAAP is used; diluted shares 50.0M; 'Net income and net income per diluted share for the 3rd quarter were negatively impacted by a non-cash charge of $941 million relating to an impairment of OpenTable's goodwill.' (the release); no filing states an operating income or an EPS excluding only it, so the operating margin and the EPS keep it
+  Q4 2016 outlook: Q4 2016: the Q3 2016 release guides gross profit growth (13% to 18%, 'Year over year growth - Gross profit') and no revenue, so the latest quarter's revenue growth stands in (the UNP rule); display only: Year over year growth - Room nights booked 20% to 25%; Year over year growth - Total gross travel bookings 16% to 21%; Year over year growth - Total gross travel bookings (constant currency) 17% to 22%; Year over year growth - Gross profit (constant currency) 14% to 19%; Net income 570 to 600; Net income per diluted share 11.40 to 12.00; Year over year growth - Net income per diluted share 14% to 20%; Non-GAAP Net income 610 to 640; Non-GAAP Net income per diluted share 12.20 to 12.80; Year over year growth - Non-GAAP net income per diluted share 14% to 19%; Adjusted EBITDA 755 to 795; FY16 guide: no FY16 EPS range in numbers; no FY16 revenue guide; the Q3 2016 release guides the next quarter only; no margin guide
+
+  FY2016E EPS check:  $10.970B × 33.9% pre-tax × (1−18.4%) ÷ 0.050B  =  $60.73  (FY2016E: no numeric EPS guide, FY15's $49.45 stands)
+  FY2018E BEAR check: $10.970B × 33.9% ÷ 0.052B  =  $58.86  (scenario $49.45)
+  FY2018E BULL check: $17.500B × 34.3% ÷ 0.052B  =  $95.00  (scenario $105.85)
+  Every 1pp of pre-tax margin ≈ $1.790 EPS ≈ $43.86/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Gross bookings growth                 -52.0%    ≥-5.0%    ≥41.0%    ≥52.0%    +24.9%  ◦ BASE  ██░░
+  Hotel room-night growth               +22.0%    ≥37.0%    ≥51.0%   ≥240.0%    +29.4%  ⚠ BEAR  █░░░
+  Gross margin change                 -550.0bp  ≥-70.0bp  ≥420.0bp  ≥1560.0bp  +226.5bp  ◦ BASE  ██░░
+  Advertising vs gross profit growth   +18.0pp   ≤13.0pp    ≤9.0pp  ≤-167.0pp    +8.8pp  ▲ BULL  ███░
+  Operating margin change             -510.0bp  ≥-110.0bp  ≥280.0bp  ≥19410.0bp  -2540.1bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   2.18 / 4.00  (back-solved from $1,545.01 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.60  →  Gap -0.58  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 revenues +9.3%, gross bookings +10.4%, gross margin 93.2%; Q3 gross bookings +24.9% YoY, room-nights +29.4%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 31.2x FY16E vs a 24.5x 10-yr median (91st percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q3 2016 revenue growth (no Q4 2016 revenue guide) +18.9% vs a 25.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and short-term investments $4.378B (Q3 2016), convertible and other senior notes $7.343B on the balance sheet, FY15 free cash flow $2.928B (operating cash $3,102.2M less additions to property and equipment $173.9M, FY2015 10-K), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Gross bookings growth                 +24.9%    -52.0%  -76.9%  Travel demand, prices or currencies c…
+  Hotel room-night growth               +29.4%    +22.0%   -7.4%  Hotel volume slows: fewer commissions
+  Gross margin change                 +226.5bp  -550.0bp  -776.5bp  The mix turns back to low-margin merc…
+  Advertising vs gross profit growth    +8.8pp   +18.0pp  +9.2pp  Search traffic costs more than it earns
+  Operating margin change             -2540.1bp  -510.0bp  +2030.1bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$1,167.61  (model)  /  $825.82 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: revenue went from +12.1% (Q2 2016) to +18.9% YoY (Q3 2016), +44.4% on the quarter before;
+  the bear case needs gross bookings growth (+24.9% YoY now) and the operating
+  margin (-2540.1bp now) giving way. Weaker travel demand shows up in room nights and
+  room prices first, then in gross bookings, gross profit and the margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $49.45  (FY2016E: no numeric EPS guide, FY15's $49.45 stands)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2007 13.9x, 2008 12.6x, 2009 6.7x, 2010 16.9x, 2011 19.8x, 2012 17.2x, 2013 17.7x, 2014 22.8x, 2015 20.2x, 2016 19.7x, 2017 29.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $840.65/share
+  Current $1,545.01 vs Updated EPP $840.65:  +84%  ⚠ far above floor — large drawdown room
+  Bear $825.82 vs Updated EPP $840.65:  -2%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Gross bookings growth                         -5.0      -29.9   BASE floor (vs +25 now)
+  Hotel room-night growth                       37.0       +7.6   BASE floor (vs +29 now)
+  Gross margin change                          -70.0     -296.5   BASE floor (vs +226 now)
+  Advertising vs gross profit growth            13.0       +4.2   BASE floor (vs +9 now)
+  Operating margin change                     -110.0    +2430.1   BASE floor (vs -2540 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $49.45 × (1+15.3%)² = $65.77
+  At 24x P/E (conservative):  $1,578.41/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $1,578.41  (▲33.40 from $1,545.01)
+  Conservative total return:  +2% over 2yr  = +1%/yr
+
+  15.3% EPS growth is what is left once the premium multiple (31.2x)
+  mean-reverts to 24x. Breakeven at 24x needs FY2018E EPS of $64.38,
+  i.e. 14.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $954.02  –  $1,600.93  (at 91th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         29% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.52
+  1-sigma range (1yr):  $1,101.59  –  $1,988.43  ($1,545.01 ± 29%)
+  2-sigma range (1yr):  $658.17  –  $2,431.85
+  ────────────────────────────────────────────────────────────
+  Bear $825.82 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  An online travel agent priced on its growth: the stock is +59% off its February
+  low (52 weeks) while revenue went from +12.1% (Q2 2016) to +18.9% YoY (Q3 2016), +44.4% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       49.45   16.7x  $ 825.82    29.4%     15.0%   +14.4pp  EPS +0.0%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE       68.07   24.5x  $1,667.71    52.7%     52.4%    +0.2pp  EPS +17.3%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL      105.85   27.1x  $2,868.53    15.1%     27.4%   -12.3pp  EPS +46.3%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL     160.19   31.0x  $4,965.89     2.9%      5.2%    -2.3pp  EPS +80.0%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,695.47  /  Market EV: $2,040.46  /  Current: $1,545.01
+  Conservative EV (2yr, ④): $1,578.41 + $0.00 divs = $1,578.41 total value
+  Downside (→ Bear $825.82): 46.5%   Upside (→ Bull $2868.53): 85.7%   Ratio B 0.54x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $1,545.01 the market needs $2,043.28 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.18 against a model
+  read of 1.60: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.54x     +84%    -0.58  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.29x     +84%    -0.30  MODESTLY OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.92x     +84%    -0.79  OVERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.49x     +84%    -0.53  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.60x     +84%    -0.63  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.54x     +84%    -0.28  MODESTLY OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.54x     +56%    -0.58  OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.54x     +84%    -0.43  MODESTLY OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2016 print (February) — revenue against the Q3 2016 revenue growth (no Q4 2016 revenue guide): +18.9% YoY
+  (2) Hotel room-nights — +29.4% YoY in Q3 2016: volume without the price and currency swings in gross bookings
+  (3) A numeric FY16 EPS guide — none given
+  (4) Advertising — +30.5% YoY in Q3 2016 against gross profit +21.8%: what the traffic costs
+  (5) Capital structure at 31x — 'In the first quarter of 2016, the Board of Directors authorized a program allowing us to purchase of up to $3.0 billion of our common stock.' (FY2015 10-K); no dividend
+  ◉ BUY  |  EPP floor $840.65  |  ADD below ~$1,417.55  |  TRIM above $2,868.53
+════════════════════════════════════════════════════════════════════════
+

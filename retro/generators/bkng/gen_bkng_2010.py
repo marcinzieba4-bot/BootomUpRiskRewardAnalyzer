@@ -54,7 +54,7 @@ def upto(sheet, cut):
     for k, v in sheet.items():
         if k == "sources":
             out[k] = {s: x for s, x in v.items() if x["published"] <= cut}
-        elif k in ("history_vintages", "prints", "guides", "guidance_policy", "buyback_programs"):
+        elif k in ("history_vintages", "prints", "guides", "guidance_policy", "buyback_programs", "company_names"):
             out[k] = [x for x in v if x["published"] <= cut]
         elif k == "one_off_tests":
             out[k] = {y: x for y, x in v.items() if y in ("FY2005", "FY2006", "FY2007")}
