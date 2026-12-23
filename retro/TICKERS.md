@@ -4936,6 +4936,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (-16.5%/yr) on every date. $3.60 stands for fiscal 2007 and the 10-K's 8-9% sales growth for fiscal 2008, words notwithstanding; otherwise the last full
   year's EPS and the latest quarter's revenue growth. CHEAP and BUY on all 105 dates; no encoding choice moves a class, a five-year P/E window moves 34. Next: Q4
   FY09 and the FY2009 10-K (its 10-K/A too), when the seam leaves. Outcomes and FINDINGS.md are hindsight only.
+  2010-2013 (209 dates to 2013-12-31, none refused; `gen_tgt_2010.py`, "TGT 2010-2013"): the seam leaves on 2010-03-12. EPS stays as reported, because the company's
+  adjusted EPS also leaves out the Canadian Segment, an operation; EPS guides are the GAAP ranges, from 2011-08-17. No sales guide in numbers, so BASE takes the latest
+  quarter's total revenues, the 14-week Q4 FY12 included. The card receivables' sale enters from its 8-Ks as words. The December 2013 breach is in no filing of the range.
+  CHEAP 171, FAIR 3, RICH 35 (every date from 2013-05-23); the adjusted EPS would move 26 classes, a five-year P/E window 108. Next: Q4 FY13 and the FY2013 10-K.
 <!-- TGT notes end -->
 <!-- MO notes start -->
   MO (in progress)

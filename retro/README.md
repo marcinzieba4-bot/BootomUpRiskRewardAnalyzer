@@ -86223,7 +86223,7 @@ The next range needs: the Q4 2026 release and the FY2026 10-K (merger costs and 
 
 <!-- end of KHC -->
 
-## TGT (Target Corporation): the hundred-and-twenty-ninth ticker, in staging, 2008-2009
+## TGT (Target Corporation): the hundred-and-twenty-ninth ticker, in staging, 2008-2013
 
 The TGT series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/TGT.json`), generator
 (`retro/generators/tgt/gen_tgt.py`), builder (`retro/build_tgt.py`, the WMT builder with LOW's fiscal calendar) and engine
@@ -86330,6 +86330,90 @@ Judgement calls that could carry hindsight:
 **For the next range (2010-2013).** Start at the Q4 FY09 release and the FY2009 10-K (March 2010; a 10-K/A follows). With it the ten years start at fiscal 2000, so the seam and the
 "before unusual items" years leave the history. The first-year share count is 913.0M (FY2002 10-K). Append prints, guides, dividends and a vintage in a second generator that loads this
 sheet. The builder has no encoding yet for next-quarter guides, withdrawals, margin guides or events.
+
+### TGT 2010-2013: GAAP EPS guides, the Canadian Segment, the card receivables sold
+
+The first later range. Everything not named here follows the 2008-2009 rules above.
+
+```bash
+python3 -I retro/generators/tgt/gen_tgt_2010.py --filings <dir> --check     # the docstring lists the downloads; earlier facts must hash to the 2008-2009 sheet
+python3 retro/build_tgt.py --weekly 2010-01-04 2013-12-31                    # 209 dates, 2010-01-08 .. 2013-12-31, none refused
+python3 retro/generators/tgt/controls_tgt.py 2010-01-04 2013-12-31
+python3 retro/generators/tgt/sens_tgt_2010.py <scratch>
+```
+
+Read: the FY2009 to FY2012 10-Ks and the 10-K/A of 2010-03-18, the 16 earnings releases, every 10-Q and the 8-Ks of the range with an exhibit 99 on sales, earnings, Canada or the
+cards. 380 strings pass `verbatim.py`. Yahoo's closes match the four 10-Ks' quarterly highs and lows to the cent. No 10-K of the range restates a year. Decided on 2026-12-23, before any
+outcome of these dates was computed:
+
+- **The seam leaves on 2010-03-12.** The FY2009 10-K (12:10 ET, during the session of a weekly date) starts the ten years at fiscal 2000, Target alone. BEAR moves from -16.5%/yr to
+  -14.1%/yr (fiscal 2008) and stays there. First-year diluted shares come from the last 10-K that reports the year: 913.0M (2000), 909.8M (2001), 914.3M (2002), 919.2M (2003).
+  The 10-K/A corrects the share count on the cover and changes no figure used, so it adds nothing.
+- **EPS stays as reported.** From the Q3 FY11 release (2011-11-16) the company gives an adjusted EPS "of the results of our U.S. operations". Besides one-offs (tax items, the loss on
+  early debt retirement, the gains on the receivables) it leaves out the Canadian Segment, an operation. It does not exclude only one-offs, so it is not used (the SO synthetic-fuel
+  reading). No filing gives a figure without the one-offs alone. The adjusted figures are shown in the notes. No year's one-offs come near half its income; no year is excluded.
+- **EPS guides, all on the GAAP range where the release gives both:** $4.15-4.30 for fiscal 2011 (2011-08-17, the first); $4.05-4.25, $4.10-4.30, $4.20-4.40 for fiscal 2012; $4.70-4.90,
+  $4.12-4.32, $3.75-3.95, $3.52 for fiscal 2013. Two readings:
+  - The Q2 FY13 release gives no GAAP range but says GAAP EPS will be "approximately 95 cents lower than adjusted EPS", whose range of $4.70-4.90 stands ("near the low end" is words).
+    The guide is that range less $0.95.
+  - A release that guides only the fourth quarter (Q3 FY11, December 2011, Q3 FY12) leaves the last fiscal-year range standing. The quarter's range is text.
+- **No sales guide in numbers** in four years: the FY2009 10-K's "mid-single digit percentage" is words and the later ranges are for comparable-store sales. BASE takes the latest quarter's
+  total revenue growth throughout. No margin guide in numbers either, so no margin step.
+- **The card receivables.** The intended sale (2011-01-13), the agreement with TD Bank Group (2012-10-23) and the closing (2013-03-13) each enter as dated words from their own 8-K. Total
+  revenues stay the growth line as published, so the three fiscal 2013 quarters compare with quarters that had card revenues (Q1 FY13: -1.0%; retail sales +1.0%). The operating margin
+  keeps the $156M (Q3 FY12), $5M (Q4 FY12) and $391M (Q1 FY13) gains, noted. From the FY2012 10-K (2013-03-20) the frozen texts drop the card losses (`card_business` in the vintage).
+  The segment bridge keeps the 10-K's two lines, so it still shows a card line after the sale (display only).
+- **Canada.** The Zellers leases enter on 2011-01-13 as words, the Canadian Segment's loss from the Q1 FY11 release on as text in each print. Comparable sales are U.S. stores only.
+- **The 53rd week.** Fiscal 2012 has 53 weeks. The Q4 FY12 release gives no growth on equal weeks, so +6.8% stands as reported (the fiscal 2006 rule). The print says 14 weeks against 13.
+- **The payment-card breach is not in this range.** EDGAR lists no Target 8-K or periodic report between the 10-Q of 2013-11-27 and 2013-12-31. No model mentions it. The price series of the
+  last two dates may reflect news that the facts don't.
+- **Themes.** CLOUD goes live on 2012-10-30: the FY2012 10-K and the range's 10-Qs and earnings releases never use the word, so nothing is recorded. ECOMMERCE is not live before 2015. The 10-Ks from FY2011
+  name the multichannel experience as a risk; no model draws on it. DURABLE, risk 2, unchanged.
+- **Dividends:** $0.25 a quarter (Q2 FY10 10-Q), $0.30 (Q2 FY11), $0.36 (Q2 FY12), $0.43 (Q2 FY13), each from the first filing found to state it.
+- **Adds nothing:** the receivables-trust reports, debt offerings, credit agreement and tender offers, officer and director 8-Ks, the $5 billion buyback programme's 8-K with its 2017
+  ambitions (the programme is in the FY2011 vintage), the CFO presentation notice of 2011-04-12, the segment recast of 2013-04-16 (no consolidated figure moves), the 10-Q/A of 2013-07-29.
+
+**Checks.** `run` passes on 209 of 209 dates (warnings only for years the filings themselves look ahead to). The 105 earlier models rebuild byte for byte. `leak_scan --show 9999`: 12 hits,
+all one coincidence (FY11 revenue plus 3.0% is $71.96B, later the fiscal 2012 retail sales). `forward_refs`: 3, all dates the 10-Ks state (Canada in 2013, two fiscal year ends).
+`selftext`: 0 misses. Controls: 53 altered facts, none changes an earlier date, all 53 change the first weekly date on or after publication. Firewall: 0 files changed at 20 cutoffs:
+2010-01-04, 2010-02-23, 2010-03-12, 2010-08-27, 2011-01-13, 2011-03-11, 2011-08-17, 2011-11-16, 2012-02-23, 2012-03-15, 2012-10-23, 2012-10-30, 2012-11-15, 2013-02-27, 2013-03-13,
+2013-03-20, 2013-05-22, 2013-08-21, 2013-11-21, 2014-01-01.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 171, FAIR 3, RICH 35; BUY 174, ACCUMULATE 9, WATCHLIST 26.** RICH is 2010-01-29, 2010-12-31 and every date from 2013-05-23.
+- **2010 to May 2013:** 11.6x (2011-06-17) to 18.3x (2010-12-23), the 3rd to 45th percentile of its own ten years, with BASE at +3 to +10%/yr. The price is at or below the EPP floor on 70 dates.
+- **From 2013-05-23** three inputs turn together: the guide is cut from $4.80 to $4.22 at the midpoint, total revenues fall 1.0% (BASE +2.7%/yr), and the multiple reaches 16-18x against a
+  median that has come down from 20x to 16x.
+- **The calls sit near a line** on 99 dates, where at least one robustness variant gives another class (33 in 2013).
+
+How far each call moves the classes (209 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| a five-year P/E window | 108 (83 to RICH, 25 to FAIR) | 147 |
+| every data signal at its BEAR value | 104 | 0 |
+| every data signal at its XBULL value | 38 | 0 |
+| the company's adjusted EPS | 26 (24 RICH to CHEAP, all but one in 2013) | 33 |
+| no EPS guide read, last year's EPS standing | 16 | 34 |
+| EPS without the one-offs but with Canada (derived) | 14 | 22 |
+| Q4 FY12 growth on 13 weeks (derived) | 12 (11 CHEAP to RICH, 1 to FAIR; 2013-02-28 to 2013-05-17) | 0 |
+| retail sales growth, card revenue out | 4 (RICH to FAIR) | 0 |
+| the 10-Ks' outlook words as sales ranges | 2 | 0 |
+| Q2 FY13: $4.12-4.32 standing | 0 | 12 |
+| Q2 FY13: $3.75, the low end | 0 | 1 |
+| fiscal 2011 and 2012 as three quarters plus the fourth's range | 0 | 0 |
+| operating margin without the receivables gains | 0 | 0 |
+| EPP floor at the 10th-percentile P/E | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- GAAP rather than adjusted EPS: it carries most of the RICH dates of 2013, and the builder knows how the Canadian Segment went. The rule is older than the build;
+- +6.8% for a 14-week quarter, which keeps 12 dates of early 2013 CHEAP or close to it;
+- total revenues as the growth line across the receivables sale;
+- $3.75-3.95 read out of the Q2 FY13 release's words.
+
+**For the next range (2014-2017).** Start with the Q4 FY13 release (8-K of 2014-02-26) and the FY2013 10-K (2014-03-14); the window then starts at fiscal 2004, and its first-year diluted shares
+are in the FY2006 10-K. Watch for: the breach costs and the Canadian Segment, each only from its own filing, and whether the adjusted EPS changes definition, since the EPS rule turns on what it
+leaves out. A withdrawn guide or a next-quarter guide still has no encoding in the builder. The credit card line is zero from Q1 FY13; check that `prt` still finds it.
 
 <!-- end of TGT -->
 
