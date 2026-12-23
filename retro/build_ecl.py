@@ -42,14 +42,19 @@ From 2018 (retro/README.md, "ECL 2018-2021"): an 8-K that revises or recasts ear
 2020-04-20, 2020-07-24, 2020-09-25; the MSFT and LLY recast rule), years it leaves alone stay as published (a seam); a range the company says it
 can no longer support (the 8-K of 2020-03-18) is withdrawn and voids every earlier range of its year (the LOW, UNH and MMM rule), so the last
 full year's EPS stands; EV and CRYPTO are read as out of scope from each 10-K's own words (ev_note, crypto_note).
+From 2022 (retro/README.md, "ECL 2022-2026"): the 10-Ks print no five-year table (Item 6 is reserved), so each gives its income statement's
+three years; an EPS growth range in percent sits on the year before's published EPS (the PG rule); a quarter's EPS range is text only (the
+AXP rule); organic sales growth guided in numbers takes over BASE: the next quarter's (or the remaining half-year's) range from the latest
+release, else the year's latest (the MMM and PG organic rule); an operating margin guided in numbers sets the guided step; GENAI and GLP1
+are read as out of scope from each 10-K's own words (ai_note, glp1_note).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. No earnings 8-K of 2007-2013 or after 2014-02-21 (to 2021) came on a Friday.
+is the first trading day after it. No earnings 8-K of 2007-2013 or after 2014-02-21 (to 2026) came on a Friday.
 
 Output goes to staging/retrospective/ECL until the series is added to the archive (--out archive/retrospective/ECL).
 
 Usage
-  python3 retro/build_ecl.py --weekly 2008-01-01 2021-12-31
+  python3 retro/build_ecl.py --weekly 2008-01-01 2026-12-18
   python3 retro/build_ecl.py 2008-02-13
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ECL/<AS_OF>
 """
@@ -79,7 +84,10 @@ PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "rele
               "op_margin", "op_margin_bp", "gross_margin", "gross_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m",
               "rows", "next_print", "note", "fy_actual", "basis", "pf_base"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "rev_words", "q_components",
-              "withdrawn_quote", "no_guide_quote"}
+              "withdrawn_quote", "no_guide_quote",
+              # (ECL 2022-2026) a range from a growth rate, a quarter's EPS range, organic and reported sales growth and the operating margin in numbers
+              "eps_growth_pct", "q_eps", "fy_organic", "fy_organic_quote", "fy_reported", "fy_reported_quote", "q_organic", "q_organic_quote",
+              "q_organic_period", "margin_step_bp", "margin_pct", "margin_quote"}
 LAST_FACTOR = "2003-06-09"      # Yahoo's last factor for ECL; any later one fails the check below until it is encoded
 
 
@@ -246,13 +254,38 @@ def build(as_of, facts, raw, spx, engine, out):
         last_rev = pf["rev_b"]
     fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]
+    margin_name, margin_note = "Op. margin chg (ex special)", "no operating margin guide in numbers, so no guided step; the signal uses the latest quarter's change"
+    # (ECL 2022-2026) sales and margin guided in numbers: method r2's own order, the next quarter's local-currency range, else the year's
+    gq = next((g for g in reversed(guides) if g["source"] == latest["source"] and "q_organic" in g), None)
+    gy, gr_, gm = stated("fy_organic"), stated("fy_reported"), next((g for g in reversed(guides) if "margin_step_bp" in g or "margin_pct" in g), None)
+    sales_bits = []
+    if gq or gy:
+        g, k, period = (gq, "q_organic", gq["q_organic_period"]) if gq else (gy, "fy_organic", fy_now)
+        fwd = list(g[k])
+        fwd_kind = f"{period} organic sales growth, the {g['doc']}: '{g[k + '_quote']}'"
+        fwd_label, fwd_short, fwd_period = f"{period} organic sales growth guide", f"{period} organic sales guide", period
+        fy_rev_label = f"organic sales growth guide for {period}, applied to the year"
+        sales_bits.append(f"organic sales growth {pct_range(*fwd)} in {period} ({g['doc']}: '{g[k + '_quote']}')")
+        fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
+    if gr_:
+        rlo, rhi = gr_["fy_reported"]
+        fy_rev_b, fy_rev_label = last_rev * (1 + (rlo + rhi) / 2 / 100), f"{fy_now} reported sales guide {pct_range(rlo, rhi)} ({gr_['doc']})"
+        sales_bits.append(f"reported sales {pct_range(rlo, rhi)} in {fy_now} ({gr_['doc']})")
+    if gm:
+        margin_guided = True
+        prev_m = h["prev_fy_op_margin"]
+        fy_margin_base = round(prev_m + sum(gm["margin_step_bp"]) / 200, 2) if "margin_step_bp" in gm else sum(gm["margin_pct"]) / 2
+        margin_name = f"Op. margin step guided {fy_now}"
+        margin_note = f"the {gm['doc']}: '{gm['margin_quote']}', on {h['fy_label']}'s {prev_m:.2f}%"
+        sales_bits.append(f"operating margin {fy_margin_base:.2f}% ({margin_note})")
     if guides:
         gn = next((g for g in reversed(guides) if g["source"] == latest["source"] and "no_guide_quote" in g), None)
         bits = ([f"EPS {eps_fig} ({ge['eps_guide_note']})"] if ge else []) + \
                ([f"EPS range withdrawn ({wd['doc']}: '{wd['withdrawn_quote']}')"] if wd and not ge else []) + \
-               ([f"no EPS range ({gn['doc']}: '{gn['no_guide_quote']}')"] if gn and not ge else []) + ["no sales guide in numbers"] + \
+               ([f"no EPS range ({gn['doc']}: '{gn['no_guide_quote']}')"] if gn and not ge else []) + (sales_bits or ["no sales guide in numbers"]) + \
                ([f"in words ({gw['doc']}): '{gw['rev_words']}'"] if gw else []) + \
-               ([f"{gw['q_components']} (components of the margin: display only)"] if gw and "q_components" in gw else [])
+               ([f"{gw['q_components']} (components of the margin: display only)"] if gw and "q_components" in gw else []) + \
+               [f"{g['q_eps']} (the quarter's range: display only)" for g in guides if g["source"] == latest["source"] and "q_eps" in g]
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
     else:
         guide_text = f"{fy_now}: no guide yet"
@@ -296,7 +329,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a cleaning and sanitizing company on
     # these dates (OFFSHORE is scoped to IT services) ──
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]     # each read for ECL below (retro/README.md, "ECL")
+    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]     # each read for ECL below (retro/README.md, "ECL")
     assert live and [k for _, k, _ in live] == order[:len(live)], (as_of, "a live theme needs its scope reading for ECL first", live)
     trade = h.get("trade", "cleaning and sanitizing")   # (ECL 2010-2013) from the FY2011 10-K, after the Nalco merger
     stage, watch, factors = "none", [], []
@@ -310,7 +343,7 @@ def build(as_of, facts, raw, spx, engine, out):
         why += (f"; no disruption theme in the registry is live for a {trade} company on this date (of the live themes, {scopes}: {neither} "
                 f"names one), so the watch list is empty; {h['cloud_note']}")
         for k, note in (("ECOMMERCE", "retail_note"), ("ENERGY_TRANSITION", "energy_note"),      # (ECL 2014-2017) the scopes nearest its
-                        ("EV", "ev_note"), ("CRYPTO", "crypto_note")):                          # customers, from the 10-K's own words;
+                        ("EV", "ev_note"), ("CRYPTO", "crypto_note"), ("GENAI", "ai_note"), ("GLP1", "glp1_note")):      # customers, from the 10-K's own words;
             if k in [x for _, x, _ in live]:                                                    # (ECL 2018-2021) and the two newest
                 why += "; " + h[note]
         theme_summary = f"no theme in the registry is live for a {trade} company on this date (CLOUD and OFFSHORE are scoped to IT)"
@@ -323,6 +356,9 @@ def build(as_of, facts, raw, spx, engine, out):
             f"(3) The {fy_now} outlook — EPS range withdrawn ({wd['doc']})" if wd else
             f"(3) The {fy_now} outlook — none yet")
     cat4 = f"(4) {nq} sales against the release's words" if gw else f"(4) A {fy_now} sales guide in numbers — none yet"
+
+    if gq or gy:
+        cat4 = f"(4) {nq} sales against the {fwd_label} {pct_range(*fwd)}"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print']})"
@@ -416,7 +452,7 @@ CHECK_PRETAX_MARGIN = {h["prev_fy_pretax_margin"]}   # {h["prev_fy_pretax_margin
 TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
 VOL_DIVIDEND  = CONS_DIVIDEND
-MARGIN_SIGNAL_NAME = "Op. margin chg (ex special)"
+MARGIN_SIGNAL_NAME = "{margin_name}"
 KIND_TEXT     = {R(f"A {trade} company")}
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} outlook ──
@@ -427,7 +463,7 @@ EPS_LABEL       = {R(eps_label)}
 FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_kind}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-MARGIN_GUIDED   = {margin_guided}   # no operating margin guide in numbers, so no guided step; the signal uses the latest quarter's change
+MARGIN_GUIDED   = {margin_guided}   # {margin_note}
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {fy_rev_b:.2f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}

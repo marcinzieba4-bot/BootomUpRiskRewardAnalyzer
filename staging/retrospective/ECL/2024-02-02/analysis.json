@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ECL",
+ "company": "Ecolab Inc.",
+ "as_of": "2024-02-02",
+ "price_date": "2024-02-02",
+ "price": 199.33,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); cleaning and sanitizing signals with Ecolab's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'A trusted partner for millions of customers, we are a global sustainability leader offering water, hygiene and infection prevention solutions and services that protect people and the resources vital to life.' A risk factor: 'Our results depend upon the continued vitality of the markets we serve'; on competition: 'First, we compete with a small number of large companies selling directly or through distributors on a national or international scale.' The FY2022 10-K does not contain the word cyclical; no disruption theme in the registry is live for a water, hygiene and infection prevention services company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names one), so the watch list is empty; the FY2022 10-K has the word cloud only in an officer's biography; ECOMMERCE: retail is one of the sectors whose hygiene it serves, and the FY2022 10-K names Amazon and e-commerce only in an officer's biography ('Mr. Duijser joined RB from Amazon.com, Inc.'); ENERGY_TRANSITION names the reserves and the refining, which it does not own: it is 'one of the leading global providers of products and programs for specialty chemical applications to downstream refineries and petrochemicals operations', and of climate-change laws the FY2022 10-K says 'These laws may directly impact the Company.'; EV: the FY2022 10-K does not mention electric vehicles, and it sells treatment chemicals to refineries, not fuel or vehicle parts; CRYPTO: it processes no payments, and the FY2022 10-K names no cryptocurrency or blockchain; GENAI names software seats, IT services, information and education, which it does not sell: it sells mainly chemicals, equipment and service visits, its 'global high technology serving customers including data centers and microelectronics' cools and purifies the water of those who run or build computers, and the FY2022 10-K has artificial intelligence only in an officer's biography; GLP1 names snacks, beverages and medical devices, which it does not sell: it cleans and treats water for food and beverage plants and restaurants, and the FY2022 10-K mentions neither obesity nor GLP-1 drugs",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'A trusted partner for millions of customers, we are a global sustainability leader offering water, hygiene and infection prevention solutions and services that protect people and the resources vital to life.' A risk factor: 'Our results depend upon the continued vitality of the markets we serve'; on competition: 'First, we compete with a small number of large companies selling directly or through distributors on a national or international scale.' The FY2022 10-K does not contain the word cyclical; no disruption theme in the registry is live for a water, hygiene and infection prevention services company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names one), so the watch list is empty; the FY2022 10-K has the word cloud only in an officer's biography; ECOMMERCE: retail is one of the sectors whose hygiene it serves, and the FY2022 10-K names Amazon and e-commerce only in an officer's biography ('Mr. Duijser joined RB from Amazon.com, Inc.'); ENERGY_TRANSITION names the reserves and the refining, which it does not own: it is 'one of the leading global providers of products and programs for specialty chemical applications to downstream refineries and petrochemicals operations', and of climate-change laws the FY2022 10-K says 'These laws may directly impact the Company.'; EV: the FY2022 10-K does not mention electric vehicles, and it sells treatment chemicals to refineries, not fuel or vehicle parts; CRYPTO: it processes no payments, and the FY2022 10-K names no cryptocurrency or blockchain; GENAI names software seats, IT services, information and education, which it does not sell: it sells mainly chemicals, equipment and service visits, its 'global high technology serving customers including data centers and microelectronics' cools and purifies the water of those who run or build computers, and the FY2022 10-K has artificial intelligence only in an officer's biography; GLP1 names snacks, beverages and medical devices, which it does not sell: it cleans and treats water for food and beverage plants and restaurants, and the FY2022 10-K mentions neither obesity nor GLP-1 drugs. durable franchise (obsolescence risk 2/5); price rich; Ratio B 10.91x; +59% to EPP floor; model-vs-market gap -1.14; conservative 2yr -14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 10.91,
+  "ratio_b_fmt": "10.91x",
+  "epp": 125.72,
+  "epp_gap_pct": 58.6,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.8,
+  "sca": 0.088,
+  "adj_composite": 2.788,
+  "market_composite": 3.93,
+  "adj_gap": -1.14,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -14.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.77,
+    "pe": 25.9,
+    "price": 72,
+    "desc": "EPS -21.5%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.23,
+    "pe": 33.0,
+    "price": 173,
+    "desc": "EPS +7.9%/yr (Q3 fixed-currency sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.23,
+    "pe": 40.4,
+    "price": 211,
+    "desc": "EPS +7.9%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.61,
+    "pe": 48.0,
+    "price": 269,
+    "desc": "EPS +11.7%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 10.91,
+   "epp_gap_pct": 58.6,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.39,
+   "epp_gap_pct": 58.6,
+   "adj_gap": -0.37,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 58.6,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 6.71,
+   "epp_gap_pct": 58.6,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 22.81,
+   "epp_gap_pct": 58.6,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 10.91,
+   "epp_gap_pct": 58.6,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 10.91,
+   "epp_gap_pct": 43.2,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 10.91,
+   "epp_gap_pct": 58.6,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ECL (retrospective, 2024-02-02) ✕ AVOID — Ratio B 10.91x (63.9% downside to Bear $72 / +5.9% upside to Bull $211) | Adj composite 2.79 vs market 3.93: gap -1.14 [OVERVALUED] | +59% above the EPP floor $126 (28x FY23E $4.49) | Conservative 2-yr case: -14.4% total (-7.2%/yr) | At 44.4x FY23E the 15% hurdle price $264 sits above the BULL case; fixed-currency sales +7.2% and EPS +18.5% (excluding special items) in Q3 2023, forward revenues +7.2% (no FY23 sales guide in numbers, Q3 2023 fixed-currency sales); no theme in the registry is live for a water, hygiene and infection prevention services company on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV, CRYPTO, GENAI, GLP1: none names its business).",
+ "sources": [
+  {
+   "id": "EC107",
+   "published": "2023-02-24",
+   "filed": "accepted 2023-02-24 08:08 ET, before the open",
+   "title": "Ecolab Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837023001969/0001558370-23-001969.txt",
+   "supports": "history vintage FY2022"
+  },
+  {
+   "id": "EC102",
+   "published": "2022-02-25",
+   "filed": "accepted 2022-02-25 08:35 ET, before the open",
+   "title": "Ecolab Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837022002059/0001558370-22-002059.txt",
+   "supports": "history vintage FY2021"
+  },
+  {
+   "id": "EC96",
+   "published": "2021-02-26",
+   "filed": "accepted 2021-02-26 07:33 ET, before the open",
+   "title": "Ecolab Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837021001916/0001558370-21-001916.txt",
+   "supports": "history vintage FY2020"
+  },
+  {
+   "id": "EC93",
+   "published": "2020-09-28",
+   "filed": "accepted 2020-09-25 16:05 ET, after the close: counts from 2020-09-28",
+   "title": "Ecolab 8-K of 2020-09-25 (Item 8.01, exhibit 99.1: the 2019 Form 10-K recast for discontinued operations and the segments of 2020)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837020011283/0001558370-20-011283.txt",
+   "supports": "history vintage: 2017 to 2019 from continuing operations"
+  },
+  {
+   "id": "EC82",
+   "published": "2019-03-01",
+   "filed": "accepted 2019-03-01 06:25 ET, before the open",
+   "title": "Ecolab Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837019001379/0001558370-19-001379.txt",
+   "supports": "history vintage FY2018"
+  },
+  {
+   "id": "EC75",
+   "published": "2018-02-23",
+   "filed": "accepted 2018-02-23 08:46 ET, before the open",
+   "title": "Ecolab Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837018000999/0001558370-18-000999.txt",
+   "supports": "history vintage FY2017"
+  },
+  {
+   "id": "EC106",
+   "published": "2023-02-14",
+   "filed": "accepted 2023-02-14 08:06 ET, before the open",
+   "title": "Ecolab Q4 2022 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837023001231/0001558370-23-001231.txt",
+   "supports": "the Q4 2022 print: the statement of income, the reportable segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "EC108",
+   "published": "2023-05-02",
+   "filed": "accepted 2023-05-02 08:08 ET, before the open",
+   "title": "Ecolab Q1 2023 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837023007574/0001558370-23-007574.txt",
+   "supports": "the Q1 2023 print: the statement of income, the reportable segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "EC109",
+   "published": "2023-08-01",
+   "filed": "accepted 2023-08-01 08:08 ET, before the open",
+   "title": "Ecolab Q2 2023 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837023012641/0001558370-23-012641.txt",
+   "supports": "the Q2 2023 print: the statement of income, the reportable segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "EC110",
+   "published": "2023-10-31",
+   "filed": "accepted 2023-10-31 08:10 ET, before the open",
+   "title": "Ecolab Q3 2023 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837023017063/0001558370-23-017063.txt",
+   "supports": "the Q3 2023 print: the statement of income, the reportable segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "EC9",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 17:28 ET, after the close: counts from 2007-03-01",
+   "title": "Ecolab Inc. FY2006 10-K (exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465907015053/0001104659-07-015053.txt",
+   "supports": "history vintage FY2006 (1997-2006, restated for SFAS No. 123R); rule T"
+  },
+  {
+   "id": "EC6",
+   "published": "2004-03-05",
+   "filed": "accepted 2004-03-05 14:19 ET, during the session",
+   "title": "Ecolab Inc. FY2003 10-K (exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465904006565/0001104659-04-006565.txt",
+   "supports": "rule T: 2002's sales growth excluding Europe; the 2003 split"
+  },
+  {
+   "id": "EC14",
+   "published": "2007-10-22",
+   "filed": "accepted 2007-10-22 09:26 ET, before the open",
+   "title": "Ecolab Q3 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465907076005/0001104659-07-076005.txt",
+   "supports": "the Q3 2007 print: the statement of income, the operating segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-02-02",
+   "title": "Yahoo Finance daily prices, Ecolab Inc. common stock (NYSE: ECL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ECL/history",
+   "supports": "close $199.33 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2014-02-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

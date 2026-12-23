@@ -41,6 +41,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 ECL          # its 2010-2013 dates (cutoffs at each kind of fact of the range)
     python3 retro/tools/firewall.py 2018-01-01 ECL          # its 2014-2017 dates (cutoffs at each kind of fact and at each new theme)
     python3 retro/tools/firewall.py 2022-01-01 ECL          # its 2018-2021 dates (cutoffs at each recast, the withdrawal and each new theme)
+    python3 retro/tools/firewall.py 2026-12-19 ECL          # its 2022-2026 dates (cutoffs at each 10-K, recast, numeric guide and new theme)
     python3 retro/tools/firewall.py 2009-01-01 CRM          # the CRM series (salesforce.com) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 SCHW         # the SCHW series (The Charles Schwab Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 NEE          # the NEE series (FPL Group, FPL) in staging/retrospective
@@ -1333,7 +1334,10 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                            op_margin_guide=[-50.0, -49.0], op_margin_note="PLANTED", quotes=["PLANTED"], note="PLANTED"),
                "CB": dict(eps_guide_note="PLANTED", eps_guide_operating=[0.01, 0.02], eps_guide_operating_note="PLANTED",
                           npe_guide_pc=[-50, -40], npe_guide_cons=[-50, -40], words="PLANTED", quotes=["PLANTED"], note="PLANTED"),
-               "ECL": dict(eps_guide_note="PLANTED", rev_words="PLANTED", q_components="PLANTED", quote="PLANTED", no_guide_quote="PLANTED"),
+               "ECL": dict(eps_guide_note="PLANTED", rev_words="PLANTED", q_components="PLANTED", quote="PLANTED", no_guide_quote="PLANTED",
+                           q_eps="PLANTED", fy_organic=[-50, -40], fy_organic_quote="PLANTED", fy_reported=[-50, -40],      # (ECL 2022-2026)
+                           fy_reported_quote="PLANTED", q_organic=[-50, -40], q_organic_quote="PLANTED", q_organic_period="PLANTED",
+                           margin_pct=[-50, -49], margin_quote="PLANTED"),
                "MMM": dict(eps_guide_note="PLANTED", eps_bound="PLANTED", rev_guide_lc=[-50, -40], rev_note="PLANTED",
                            op_margin_guide=[-50.0, -49.0], fx_guide=[-50, -40], margin_words="PLANTED", quote="PLANTED",
                            # (MMM 2010-2013) the later guides' new fields
@@ -6197,7 +6201,8 @@ try:
         # (ECL 2010-2013) planted texts and growth note on the vintage, a pro forma base for every year's print, a later dividend 8-K
         v.update(trade="PLANTED", key_buyers="PLANTED", cloud_note="PLANTED", fc_growth_note="PLANTED",
                  retail_note="PLANTED", energy_note="PLANTED",     # (ECL 2014-2017) the readings of the later themes
-                 ev_note="PLANTED", crypto_note="PLANTED")         # (ECL 2018-2021)
+                 ev_note="PLANTED", crypto_note="PLANTED",         # (ECL 2018-2021)
+                 ai_note="PLANTED", glp1_note="PLANTED")           # (ECL 2022-2026)
         last["fy_actual"]["fc_growth_note"] = "PLANTED"
         last["pf_base"] = {"fy": last["fy_actual"]["fy"], "rev_b": 0.01, "source": last["source"], "note": "PLANTED", "row": "PLANTED"}
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED"})

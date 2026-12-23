@@ -6426,6 +6426,18 @@
     "term": "Wörwag",
     "first_seen": "2021-02-18",
     "note": "an acquired automotive and industrial coatings company; first in the PPG filings of 2018-2021 read in the FY2020 10-K 0000079879-21-000008, accepted 2021-02-18 13:00 ET (PPG 2018-2021); no model of any other ticker found with it"
+   },
+   {
+    "term": "Ovivo",
+    "first_seen": "2025-08-18",
+    "approx": true,
+    "note": "an acquired ultrapure water business (ECL 2022-2026); earliest file date in EDGAR full-text search results under CIK 31462 (approx)"
+   },
+   {
+    "term": "CoolIT",
+    "first_seen": "2026-03-20",
+    "approx": true,
+    "note": "an acquired liquid cooling company (ECL 2022-2026); earliest file date in EDGAR full-text search results under CIK 31462 (approx)"
    }
   ]
  }

@@ -4703,9 +4703,12 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (segments), 2020-07-24 (2018-2019 without ChampionX) and 2020-09-28 (2017 too); 2016 and earlier keep ChampionX, a seam. The split-off of 2020-06-03 was an exchange of shares: no price factor. The
   8-K of 2020-03-18 withdraws the 2020 range (`withdrawn_quote`), so 2019's EPS stands, then 2020's $4.02 through 2021 (no range). EV and CRYPTO out of scope (`ev_note`, `crypto_note`). Largest calls:
   every signal at XBULL 38 classes, GAAP history 14, a five-year window 4.
-  Next (2022-2026): `gen_ecl_2022.py`; the Q4 2021 release's year-ago quarter is the adjusted $1.23 from continuing operations; Purolite closed 2021-12-01 (its growth enters with that release); the
-  seam leaves the ten years only in FY2026's vintage; each vintage needs all theme notes, and the builder refuses GENAI (2022-11-30) and GLP1 (2023-08-08) until each has a scope reading; rule T stays
-  1997-2006 (README, "ECL 2018-2021").
+  2022-2026 (`gen_ecl_2022.py`): 259 dates, 2022-01-07 to 2026-12-18, none refused; RICH 158, FAIR 81, CHEAP 20; the last date FAIR, WATCHLIST. The 10-Ks print three years; the seam (2016 with
+  ChampionX) leaves with FY2026's. 2021 has a growth range on $4.02, 2022 and 2023 no yearly range (last year's EPS stands; a quarter's range is `q_eps`, text only), 2024 on dollar ranges. From
+  2026-02-10 organic sales (`q_organic`, else `fy_organic`) and the margin (`margin_step_bp`, `margin_pct`) are guided in numbers and set BASE. Vintages of their own: 2024-03-18 and 2025-03-31
+  (segments). Purolite's and Ovivo's first weeks are out of the adjusted EPS. GENAI and GLP1 out of scope (`ai_note`, `glp1_note`). Largest calls: a five-year window 170 classes, GAAP history 124, every
+  signal at BEAR 101. Next: from the Q4 2026 release (February 2027) the 2027 guide is current ("upper end of our 5% to 7% target" and a 20% margin, Q3 2026 release, are words for 2027 until then);
+  CoolIT's sales enter from Q3 2026; the FY2026 10-K drops 2016; check December 2026's dividend there.
 <!-- ECL notes end -->
 <!-- BAS notes start -->
   BAS (BASF SE, BASF Aktiengesellschaft to 2008-01-14; Xetra: BAS, Yahoo BAS.DE, euros), the hundred-and-seventeenth ticker, sits in `staging/retrospective/BAS`
