@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  CMG  ·  Chipotle Mexican Grill, Inc.  ·  $529.00  ·  RETROSPECTIVE as of 2016-03-04
+  Signal: ◉ BUY   Ratio B: 0.31x   Adj gap: -0.90  [OVERVALUED]
+  The line: common stock, a single class: 'all trading in Chipotle common stock will be under the ticker symbol CMG'
+  Point-in-time: 10 sources, latest published 2016-03-04; latest print Q4 2015 (public 2016-02-03)
+════════════════════════════════════════════════════════════════════════
+
+  REVENUE BRIDGE  (FY2016E revenue, USD m  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Line                             FY2016E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Revenue                       $  4195.1  $4195.1  $6119.8      +0.0    +1924.7
+    +9.6% in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  4195.1  $4195.1  $6119.8      +0.0    +1924.7
+  FY2016E = FY15 $4,501.2M × (1 − 6.8%: Q4 2015 revenue growth applied to the year (no FY16 revenue guide in numbers)); split pro rata to FY15 revenue by line of the statement of income
+  Q4 2015 (public 2016-02-03): revenue $997.5M -6.8%; comparable restaurant sales -14.6%; 2010 restaurants (+12.7%);
+  restaurant level margin 19.60% (-702.4bp); operating margin 10.39% (-717.4bp); diluted EPS $2.17 vs $3.84
+  'The decrease in comparable restaurant sales was due to publicity during the quarter surrounding food-borne illness incidents associated with a number of Chipotle restaurants.'; average restaurant sales $2.424M over twelve months; left in, no figure without it is published: 'non-recurring costs related to the food-borne illness incidents'
+  No FY16 EPS, revenue or margin guide in numbers. Outlook (CG55), components, no field: 2016: '220-235 new restaurant openings', 'An effective full year tax rate of approximately 39.0%'
+
+  FY2016E EPS check:  $4,195.1M × 17.10% pre-tax × (1−38.2%) ÷ 31.31M  =  $14.15  (FY2016E: no EPS guide in numbers, FY15's $15.10 stands)
+  FY2018E BEAR check: $4,195.1M × 17.10% ÷ 31.10M  =  $14.25  (scenario $15.10)
+  FY2018E BULL check: $6,119.8M × 17.50% ÷ 31.10M  =  $21.27  (scenario $26.13)
+  Every 1pp of pre-tax margin ≈ $0.83 EPS ≈ $33/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable restaurant sales         +7.0%   ≥10.0%   ≥14.0%   ≥24.0%    -14.6%  ⚠ BEAR  █░░░
+  Restaurant level margin change    -60.0bp  ≥90.0bp  ≥230.0bp  ≥540.0bp  -702.4bp  ⚠ BEAR  █░░░
+  Revenue growth                     +11.0%   ≥31.0%   ≥52.0%   ≥94.0%     -6.8%  ⚠ BEAR  █░░░
+  Restaurants in operation           +13.0%   ≥19.0%   ≥26.0%   ≥35.0%    +12.7%  ⚠ BEAR  █░░░
+  Operating margin change           +20.0bp  ≥260.0bp  ≥500.0bp  ≥1160.0bp  -717.4bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.15 / 4.00
+  Market composite:   2.12 / 4.00  (back-solved from $529 + 15% hurdle)
+  SCA adjustment:    +0.08  ·  EPP-distance adj +0.00  →  Adj composite 1.22  →  Gap -0.90  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 revenue +9.6% on comparable restaurant sales +0.2%, 2010 company-operated restaurants at the year's end; Q4 restaurants +12.7%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 35.0x FY16E vs a 39.3x 10-yr median (38th percentile of its own range)  (+0.20 × 25%  =  +0.050)
+    -  Growth vs own history: no FY16 revenue guide in numbers, Q4 2015 revenue -6.8% vs a 20.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Balance sheet (FY2015 10-K): cash and short-term investments $663.2M, deemed landlord financing $3.1M, free cash flow $425.9M, no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Comparable restaurant sales         -14.6%     +7.0%  +21.6%  Customer visits fall faster than pric…
+  Restaurant level margin change    -702.4bp   -60.0bp  +642.4bp  Food and labor costs outrun menu prices
+  Revenue growth                       -6.8%    +11.0%  +17.8%  Openings slow and comparable sales stall
+  Restaurants in operation            +12.7%    +13.0%   +0.3%  Fewer openings from a larger base
+  Operating margin change           -717.4bp   +20.0bp  +737.4bp  Overheads stop falling as a share of …
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$432  (model)  /  $325 (defined)
+  Bear probability (proxy model):  72.2%
+
+  KEY TRIGGER: comparable restaurant sales went from +2.6% (Q3 2015) to -14.6% (Q4 2015);
+  the bear case needs fewer customer visits while the restaurant level margin (-702.4bp now)
+  and new restaurants no longer cover it. The release: 'The decrease in comparable restaurant sales was due to publicity during the quarter surrounding food-borne illness incidents associated with a number of Chipotle restaurants.'
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $15.10  (FY2016E: no EPS guide in numbers, FY15's $15.10 stands)
+  Min viable P/E at panic:          26x  [median of calendar-year P/E lows: 2006 32.4x, 2007 25.8x, 2008 16.4x, 2009 12.0x, 2010 15.3x, 2011 32.2x, 2012 27.0x, 2013 26.8x, 2014 33.7x, 2015 31.8x, 2016 26.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $393/share
+  Current $529 vs Updated EPP $393:  +35%  moderate distance to floor
+  Bear $325 vs Updated EPP $393:  -17%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Comparable restaurant sales                 10.0      +24.6   BASE floor (vs -15 now)
+  Restaurant level margin change              90.0     +792.4   BASE floor (vs -702 now)
+  Revenue growth                              31.0      +37.8   BASE floor (vs -7 now)
+  Restaurants in operation                    19.0       +6.3   BASE floor (vs +13 now)
+  Operating margin change                    260.0     +977.4   BASE floor (vs -717 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $15.10 × (1+0.0%)² = $15.10
+  At 39x P/E (conservative):  $589/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $589  (▲60 from $529)
+  Conservative total return:  +11% over 2yr  = +6%/yr
+
+  At 35.0x the multiple is not more than a tenth above its 39x median, so the
+  conservative case is a growth question: breakeven at 39x needs FY2018E EPS of $13.56,
+  i.e. -5.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $399.14  –  $758.61  (at 36th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%; none paid)
+  Realized vol (1yr):   32% annualized
+  Beta vs broad market: 0.52
+  1-sigma range (1yr):  $358  –  $700  ($529 ± 32%)
+  2-sigma range (1yr):  $186  –  $872
+  ────────────────────────────────────────────────────────────
+  Bear $325 requires:  ~1.2σ price move  (within normal vol range)
+  A fast-casual restaurant company with a 0.5 beta: the stock is +31% off its January
+  low while comparable restaurant sales went from +2.6% (Q3 2015) to -14.6% (Q4 2015).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       15.10  21.5x  $    325    72.2%     16.0%   +56.3pp  Flat EPS (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE       13.21  39.3x  $    519    20.7%     55.7%   -35.0pp  EPS -6.5%/yr (Q4 revenue + buyback); P/E at its 10-yr median
+  BULL       26.13  45.4x  $  1,186     5.9%     23.8%   -17.9pp  EPS +31.5%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      36.09  48.5x  $  1,750     1.1%      4.5%    -3.4pp  EPS +54.6%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $432  /  Market EV: $702  /  Current: $529
+  Conservative EV (2yr, ④): $589 + $0.00 divs = $589 total value
+  Downside (→ Bear $325): 38.6%   Upside (→ Bull $1186): 124.2%   Ratio B 0.31x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $529 the market needs $700 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.12 against a model
+  read of 1.22: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.31x     +35%    -0.90  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.11x     +35%    -0.53  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.49x     +35%    -1.09  OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.28x     +35%    -0.86  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.34x     +35%    -0.93  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.31x     +35%    -0.60  OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.31x     +21%    -0.90  OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.31x     +35%    -0.76  OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2016 results — the next read on comparable restaurant sales (-14.6% now) and customer visits
+  (2) Restaurant level margin — -702.4bp in Q4 2015: menu prices against food, labor and occupancy costs
+  (3) FY16 EPS against FY15's $15.10 — the company gives no fiscal-year EPS guide in numbers
+  (4) Food costs — 33.8% of revenue in Q4 2015 against 35.0% a year before; labor 26.1% against 22.2%
+  (5) Capital return at 35x — 'our Board of Directors has approved the investment of up to an additional $300 million, exclusive of commissions, to repurchase shares of our common stock.' (Q4 2015 release); no dividend
+  ◉ BUY  |  EPP floor $393  |  ADD below ~$441  |  TRIM above $1,186
+════════════════════════════════════════════════════════════════════════
+

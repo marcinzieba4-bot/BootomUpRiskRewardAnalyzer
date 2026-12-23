@@ -2,7 +2,7 @@
 """CMG controls (retro/README.md, "CMG"): alter one value of each fact published by END and check that no model dated before its publication
 changes, and whether the first weekly date on or after it does. In memory; nothing on disk changes.
 
-    python3 retro/generators/cmg/controls_cmg.py [START END]      # default 2008-01-01 2009-12-31; then 2010-01-04 2013-12-31
+    python3 retro/generators/cmg/controls_cmg.py [START END]      # default 2008-01-01 2009-12-31; then 2010-01-04 2013-12-31 and 2014-01-06 2017-12-31
 """
 import contextlib, copy, functools, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -56,10 +56,19 @@ for k in ("capital_returns", "share_classes"):
         C.append((f"{k.replace('_', ' ')} of {d['published']}", d["published"], lambda f, i=i, k=k: f[k][i].update(text="CTRL")))
 for i, d in enumerate(facts0.get("quarter_words", [])):
     C.append((f"{d['quarter']} preliminary words", d["published"], lambda f, i=i: f["quarter_words"][i].update(words=["CTRL"])))
+    if d.get("outlook_words"):
+        C.append((f"{d['quarter']} words on the year", d["published"], lambda f, i=i: f["quarter_words"][i].update(outlook_words=["CTRL"])))
+for i, g in enumerate(facts0["guides"]):        # the text from its date; the EPS from the day its year becomes the current one
+    C.append((f"FY{g['fy']} EPS target, its words", g["published"], lambda f, i=i: [f["guides"][i].update(quote="CTRL"),
+              [p["outlook"].update({y: ["CTRL"] for y in p["outlook"]}) for p in f["prints"] if p["source"] == f["guides"][i]["source"]]]))
+    C.append((f"FY{g['fy']} EPS target, its EPS", next(p["published"] for p in facts0["prints"] if p.get("fy_actual", {}).get("fy") == g["fy"] - 1),
+              lambda f, i=i: f["guides"][i].update(eps=f["guides"][i]["eps"] + 0.1)))
 for i, v in enumerate(facts0["history_vintages"]):
-    if v.get("theme_reads"):                    # read from the later of the vintage's date and CLOUD's first live date
-        C.append((f"{v['fy_label']} vintage, its cloud reading", max(v["published"], B.TAXO["themes"]["CLOUD"]["live_from"]),
-                  lambda f, i=i: f["history_vintages"][i]["theme_reads"].update(CLOUD="CTRL")))
+    nxt = facts0["history_vintages"][i + 1]["published"] if i + 1 < len(facts0["history_vintages"]) else "9999"
+    for k in v.get("theme_reads", {}):          # read from the later of the vintage's date and the theme's first live date
+        live = max(v["published"], B.TAXO["themes"][k]["live_from"])
+        if live < nxt:
+            C.append((f"{v['fy_label']} vintage, its {k} reading", live, lambda f, i=i, k=k: f["history_vintages"][i]["theme_reads"].update({k: "CTRL"})))
 C = [c for c in C if (START if START > "2008-01-01" else "") <= c[1] <= END]       # a later range alters the facts of its own years
 base = build_all(facts0)
 

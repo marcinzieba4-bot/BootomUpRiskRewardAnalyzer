@@ -5458,4 +5458,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   The preliminary Q4 2012 results (8-K, public 2013-01-22) are words until the print (`quarter_words`); as fields they would move 2 dates to CHEAP.
   CLOUD (2012-10-30) read on the FY2011 and FY2012 10-Ks: out of scope. Next: ECOMMERCE from 2015-01-01 needs `theme_reads` and `THEMES_READ`.
   RICH 162, CHEAP 29, FAIR 18; BUY 193, ACCUMULATE 16. The tier carries no information: BULL starts at 2004's $0.24.
+  2014-2017: 208 dates, 2014-01-10 to 2017-12-29, none refused; `gen_cmg_2014.py` on top of `gen_cmg_2010.py` (check with the latest one). README "CMG 2014-2017".
+  EPS as reported ($10.47, $14.13, $15.10, $0.77); FY2016 kept (the ShopHouse charge fails the distortion test). First guide: the $10.00 target for 2017, public 2016-10-26,
+  is current-year EPS from 2017-02-03 to the Q4 2017 print, as no filing withdraws it; without it 36 dates move to RICH. Five 8-Ks are words on a quarter.
+  ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K: out of scope. FY2016 makes BEAR -94.9% a year and puts P/Es near 500x above the window's 90th percentile.
+  RICH 119, FAIR 70, CHEAP 19; BUY 116, ACCUMULATE 64, WATCHLIST 16, AVOID 12. Next: FY2017 one-offs on the Q4 2017 release (public 2018-02-07), EV, CRYPTO.
 <!-- CMG notes end -->
