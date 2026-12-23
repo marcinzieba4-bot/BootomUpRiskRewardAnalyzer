@@ -527,3 +527,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $47.00 | Saint-Gobain first-half 2017 results release | 2.50 | -0.25 | 11.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -13.4% | -35.9pp | -28.2% | ✓ |
 | 2017-12-22 | $46.45 | Saint-Gobain first-half 2017 results release | 2.50 | -0.22 | 9.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.4% | -38.3pp | -27.0% | ✓ |
 | 2017-12-29 | $45.98 | Saint-Gobain first-half 2017 results release | 2.50 | -0.19 | 8.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -13.6% | -38.6pp | -26.0% | ✓ |
+| 2018-01-05 | $47.76 | Saint-Gobain first-half 2017 results release | 2.50 | -0.18 | 14.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -18.4% | -40.3pp | -28.5% | ✓ |
+| 2018-01-12 | $48.10 | Saint-Gobain first-half 2017 results release | 2.50 | -0.19 | 15.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.3% | -42.4pp | -28.7% | ✓ |
+| 2018-01-19 | $48.10 | Saint-Gobain first-half 2017 results release | 2.50 | -0.18 | 15.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.0% | -43.2pp | -28.5% | ✓ |
+| 2018-01-26 | $47.93 | Saint-Gobain first-half 2017 results release | 2.50 | -0.18 | 14.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.1% | -39.5pp | -28.0% | ✓ |
+| 2018-02-02 | $45.63 | Saint-Gobain first-half 2017 results release | 2.50 | -0.07 | 8.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -19.2% | -39.9pp | -24.2% | ✓ |
+| 2018-02-09 | $42.53 | Saint-Gobain first-half 2017 results release | 2.50 | +0.13 | 4.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -11.1% | -42.2pp | -18.5% | ✓ |
+| 2018-02-16 | $43.62 | Saint-Gobain first-half 2017 results release | 2.50 | +0.07 | 5.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -11.7% | -39.2pp | -20.4% | ✓ |
+| 2018-02-23 | $45.38 | Saint-Gobain 2017 results release | 2.50 | +0.34 | 2.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -15.3% | -40.6pp | -23.3% | ✓ |
+| 2018-03-02 | $44.85 | Saint-Gobain 2017 results release | 2.50 | +0.37 | 2.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -23.0% | -41.8pp | -22.4% | ✓ |
+| 2018-03-09 | $45.95 | Saint-Gobain 2017 results release | 2.50 | +0.31 | 2.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -31.8% | -34.0pp | -24.2% | ✓ |
+| 2018-03-16 | $45.99 | Saint-Gobain 2017 results release | 2.50 | +0.31 | 2.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -52.2% | -43.2pp | -24.6% | ✓ |
+| 2018-03-23 | $42.72 | Saint-Gobain 2017 results release | 2.50 | +0.48 | 2.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -51.9% | -42.5pp | -19.5% | ✓ |
+| 2018-03-29 | $42.86 | Saint-Gobain 2017 results release | 2.50 | +0.48 | 2.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -43.2% | -43.7pp | -20.1% | ✓ |
+| 2018-04-06 | $43.44 | Saint-Gobain 2017 results release | 2.50 | +0.44 | 2.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -38.4% | -44.7pp | -21.8% | ✓ |
+| 2018-04-13 | $43.24 | Saint-Gobain 2017 results release | 2.50 | +0.46 | 2.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -33.8% | -42.0pp | -21.7% | ✓ |
+| 2018-04-20 | $44.01 | Saint-Gobain 2017 results release | 2.50 | +0.42 | 2.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -37.9% | -47.7pp | -23.6% | ✓ |
+| 2018-04-27 | $43.71 | Saint-Gobain 2017 results release | 2.50 | +0.20 | 3.69x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -40.4% | -52.3pp | -23.6% | ✓ |
+| 2018-05-04 | $44.36 | Saint-Gobain 2017 results release | 2.50 | +0.16 | 3.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -42.0% | -52.7pp | -25.2% | ✓ |
+| 2018-05-11 | $45.24 | Saint-Gobain 2017 results release | 2.50 | +0.12 | 4.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.7% | -50.0pp | -27.1% | ✓ |
+| 2018-05-18 | $45.58 | Saint-Gobain 2017 results release | 2.50 | +0.09 | 4.63x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.7% | -51.5pp | -28.0% | ✓ |
+| 2018-05-25 | $44.11 | Saint-Gobain 2017 results release | 2.50 | +0.18 | 3.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -30.9% | -43.6pp | -26.0% | ✓ |
+| 2018-06-01 | $43.53 | Saint-Gobain 2017 results release | 2.50 | +0.22 | 3.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -26.8% | -42.5pp | -25.2% | ✓ |
+| 2018-06-08 | $42.50 | Saint-Gobain 2017 results release | 2.50 | +0.27 | 3.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -15.7% | -35.9pp | -23.4% | ✓ |
+| 2018-06-15 | $40.90 | Saint-Gobain 2017 results release | 2.50 | +0.36 | 2.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -22.1% | -36.4pp | -20.5% | ✓ |
+| 2018-06-22 | $39.26 | Saint-Gobain 2017 results release | 2.50 | +0.44 | 2.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -16.8% | -34.0pp | -17.3% | ✓ |
+| 2018-06-29 | $38.27 | Saint-Gobain 2017 results release | 2.50 | +0.48 | 2.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -12.0% | -28.3pp | -15.3% | ✓ |
+| 2018-07-06 | $38.01 | Saint-Gobain 2017 results release | 2.50 | +0.49 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -8.6% | -27.8pp | -14.8% | ✓ |
+| 2018-07-13 | $36.90 | Saint-Gobain 2017 results release | 2.50 | +0.54 | 1.93x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -8.0% | -24.6pp | -12.4% | ✗ |
+| 2018-07-20 | $37.46 | Saint-Gobain 2017 results release | 2.50 | +0.51 | 2.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -8.1% | -28.1pp | -13.7% | ✓ |
+| 2018-07-27 | $37.74 | Saint-Gobain first-half 2018 results release | 2.20 | +0.51 | 1.41x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -8.5% | -27.3pp | -14.5% | ✗ |
+| 2018-08-03 | $36.94 | Saint-Gobain first-half 2018 results release | 2.20 | +0.55 | 1.34x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -8.0% | -27.9pp | -12.7% | ✗ |
+| 2018-08-10 | $36.49 | Saint-Gobain first-half 2018 results release | 2.20 | +0.57 | 1.30x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -4.0% | -26.5pp | -11.6% | ✗ |
+| 2018-08-17 | $35.50 | Saint-Gobain first-half 2018 results release | 2.20 | +0.62 | 1.22x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -0.7% | -23.1pp | -9.0% | ✗ |
+| 2018-08-24 | $36.62 | Saint-Gobain first-half 2018 results release | 2.20 | +0.57 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -3.1% | -26.2pp | -11.7% | ✗ |
+| 2018-08-31 | $37.06 | Saint-Gobain first-half 2018 results release | 2.20 | +0.55 | 1.35x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -4.2% | -28.9pp | -12.7% | ✗ |
+| 2018-09-07 | $35.37 | Saint-Gobain first-half 2018 results release | 2.20 | +0.82 | 1.21x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +3.4% | -19.6pp | -8.4% | ✗ |
+| 2018-09-14 | $36.12 | Saint-Gobain first-half 2018 results release | 2.20 | +0.59 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +3.4% | -16.7pp | -10.3% | ✗ |
+| 2018-09-21 | $38.55 | Saint-Gobain first-half 2018 results release | 2.20 | +0.47 | 1.49x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -6.0% | -21.8pp | -15.9% | ✗ |
+| 2018-09-28 | $37.15 | Saint-Gobain first-half 2018 results release | 2.20 | +0.54 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +0.5% | -18.3pp | -12.7% | ✗ |
+| 2018-10-05 | $35.42 | Saint-Gobain first-half 2018 results release | 2.20 | +0.62 | 1.21x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +7.4% | -14.6pp | -8.4% | ✗ |
+| 2018-10-12 | $33.35 | Saint-Gobain first-half 2018 results release | 2.20 | +0.90 | 1.06x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.2% | -16.5pp | -2.6% | ✗ |
+| 2018-10-19 | $32.12 | Saint-Gobain first-half 2018 results release | 2.20 | +0.94 | 0.98x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.4% | -18.5pp | +1.1% | ✗ |
+| 2018-10-26 | $32.01 | Saint-Gobain first-half 2018 results release | 2.20 | +0.75 | 1.20x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +10.7% | -21.4pp | +1.3% | ✗ |
+| 2018-11-02 | $32.90 | Saint-Gobain first-half 2018 results release | 2.20 | +0.71 | 1.28x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +10.3% | -15.3pp | -1.7% | ✗ |
+| 2018-11-09 | $31.89 | Saint-Gobain first-half 2018 results release | 2.20 | +0.75 | 1.19x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +26.3% | -5.3pp | +1.4% | ✗ |
+| 2018-11-16 | $31.44 | Saint-Gobain first-half 2018 results release | 2.20 | +0.77 | 1.15x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +30.0% | -6.6pp | +3.0% | ✗ |
+| 2018-11-23 | $31.77 | Saint-Gobain first-half 2018 results release | 2.20 | +0.76 | 1.18x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +29.0% | -11.0pp | +2.1% | ✗ |
+| 2018-11-30 | $32.74 | Saint-Gobain first-half 2018 results release | 2.20 | +0.72 | 1.27x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +25.7% | -9.7pp | -0.7% | ✗ |
+| 2018-12-07 | $29.94 | Saint-Gobain first-half 2018 results release | 2.20 | +0.83 | 1.03x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.4% | -7.8pp | +8.7% | ✓ |
+| 2018-12-14 | $29.59 | Saint-Gobain first-half 2018 results release | 2.20 | +0.85 | 1.01x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +34.7% | -9.6pp | +10.1% | ✓ |
+| 2018-12-21 | $28.60 | Saint-Gobain first-half 2018 results release | 2.20 | +0.88 | 0.94x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.2% | -21.3pp | +13.9% | ✓ |
+| 2018-12-28 | $29.00 | Saint-Gobain first-half 2018 results release | 2.20 | +0.87 | 0.96x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.8% | -18.0pp | +12.4% | ✓ |
+| 2019-01-04 | $29.37 | Saint-Gobain first-half 2018 results release | 2.20 | +0.85 | 0.99x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +35.2% | -15.4pp | +11.1% | ✓ |
+| 2019-01-11 | $28.89 | Saint-Gobain first-half 2018 results release | 2.20 | +0.87 | 0.96x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.2% | +2.6pp | +13.3% | ✓ |
+| 2019-01-18 | $29.91 | Saint-Gobain first-half 2018 results release | 2.20 | +0.83 | 1.03x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +47.0% | +1.8pp | +9.9% | ✓ |
+| 2019-01-25 | $30.96 | Saint-Gobain first-half 2018 results release | 2.20 | +0.79 | 1.11x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.1% | -8.8pp | +6.7% | ✓ |
+| 2019-02-01 | $30.18 | Saint-Gobain first-half 2018 results release | 2.20 | +0.82 | 1.05x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +42.4% | -1.1pp | +9.9% | ✓ |
+| 2019-02-08 | $30.88 | Saint-Gobain first-half 2018 results release | 2.20 | +0.79 | 1.11x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +43.7% | -4.8pp | +7.9% | ✓ |
+| 2019-02-15 | $32.67 | Saint-Gobain first-half 2018 results release | 2.20 | +0.71 | 1.26x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +35.1% | -10.5pp | +2.4% | ✓ |
+| 2019-02-22 | $32.41 | Saint-Gobain 2018 results release | 2.20 | +1.06 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.0% | -5.7pp | +3.6% | ✓ |
+| 2019-03-01 | $31.33 | Saint-Gobain 2018 results release | 2.20 | +1.10 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.7% | +2.7pp | +7.8% | ✓ |
+| 2019-03-08 | $31.17 | Saint-Gobain 2018 results release | 2.20 | +1.10 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +59.8% | +16.6pp | +9.2% | ✓ |
+| 2019-03-15 | $33.10 | Saint-Gobain 2018 results release | 2.20 | +1.04 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +50.1% | +5.6pp | +4.2% | ✓ |
+| 2019-03-22 | $31.13 | Saint-Gobain 2018 results release | 2.20 | +1.10 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +60.7% | +16.1pp | +12.6% | ✓ |
+| 2019-03-29 | $32.31 | Saint-Gobain 2018 results release | 2.20 | +1.07 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +60.2% | +16.0pp | +10.3% | ✓ |
+| 2019-04-05 | $35.10 | Saint-Gobain 2018 results release | 2.20 | +0.97 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +47.9% | +3.2pp | +2.8% | ✓ |
+| 2019-04-12 | $35.88 | Saint-Gobain 2018 results release | 2.20 | +0.95 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.2% | +2.4pp | +1.9% | ✓ |
+| 2019-04-18 | $36.87 | Saint-Gobain 2018 results release | 2.20 | +0.91 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.0% | +0.2pp | +0.3% | ✓ |
+| 2019-04-26 | $36.14 | Saint-Gobain 2018 results release | 2.20 | +0.96 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +49.6% | +3.4pp | +4.1% | ✓ |
+| 2019-05-03 | $36.12 | Saint-Gobain 2018 results release | 2.20 | +0.96 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +49.8% | +3.7pp | +5.5% | ✓ |
+| 2019-05-10 | $34.01 | Saint-Gobain 2018 results release | 2.20 | +1.03 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +68.6% | +19.6pp | +13.9% | ✓ |
+| 2019-05-17 | $34.10 | Saint-Gobain 2018 results release | 2.20 | +1.03 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +64.3% | +15.0pp | +15.3% | ✓ |
+| 2019-05-24 | $33.20 | Saint-Gobain 2018 results release | 2.20 | +1.06 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.1% | +17.8pp | +20.1% | ✓ |
+| 2019-05-31 | $32.42 | Saint-Gobain 2018 results release | 2.20 | +1.07 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +74.2% | +17.5pp | +24.5% | ✓ |
+| 2019-06-07 | $33.56 | Saint-Gobain 2018 results release | 2.20 | +1.03 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +79.1% | +28.4pp | +21.9% | ✓ |
+| 2019-06-14 | $33.26 | Saint-Gobain 2018 results release | 2.20 | +1.04 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +74.6% | +23.6pp | +24.5% | ✓ |
+| 2019-06-21 | $34.02 | Saint-Gobain 2018 results release | 2.20 | +1.02 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.4% | +22.4pp | +23.1% | ✓ |
+| 2019-06-28 | $34.28 | Saint-Gobain 2018 results release | 2.20 | +1.01 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +65.2% | +15.4pp | +23.6% | ✓ |
+| 2019-07-05 | $34.05 | Saint-Gobain 2018 results release | 2.20 | +1.01 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.3% | +21.2pp | +25.8% | ✓ |
+| 2019-07-12 | $33.69 | Saint-Gobain 2018 results release | 2.20 | +1.03 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +76.7% | +27.6pp | +28.6% | ✓ |
+| 2019-07-19 | $34.14 | Saint-Gobain 2018 results release | 2.20 | +1.01 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +66.3% | +19.5pp | +28.3% | ✓ |
+| 2019-07-26 | $36.60 | Saint-Gobain first-half 2019 results release | 2.65 | +1.23 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +65.4% | +15.6pp | +21.0% | ✓ |
+| 2019-08-02 | $33.28 | Saint-Gobain first-half 2019 results release | 2.65 | +1.36 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +84.9% | +31.5pp | +34.6% | ✓ |
+| 2019-08-09 | $32.81 | Saint-Gobain first-half 2019 results release | 2.65 | +1.37 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +99.2% | +43.7pp | +38.3% | ✓ |
+| 2019-08-16 | $31.91 | Saint-Gobain first-half 2019 results release | 2.65 | +1.40 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +105.9% | +47.3pp | +44.1% | ✓ |
+| 2019-08-23 | $31.68 | Saint-Gobain first-half 2019 results release | 2.65 | +1.41 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +102.3% | +41.4pp | +46.9% | ✓ |
+| 2019-08-30 | $32.82 | Saint-Gobain first-half 2019 results release | 2.65 | +1.37 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +93.0% | +34.5pp | +43.5% | ✓ |
+| 2019-09-06 | $33.49 | Saint-Gobain first-half 2019 results release | 2.65 | +1.34 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +86.7% | +30.9pp | +42.2% | ✓ |
+| 2019-09-13 | $35.98 | Saint-Gobain first-half 2019 results release | 2.65 | +1.24 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +74.3% | +22.2pp | +33.7% | ✓ |
+| 2019-09-20 | $35.38 | Saint-Gobain first-half 2019 results release | 2.65 | +1.25 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.8% | +20.5pp | +37.3% | ✓ |
+| 2019-09-27 | $35.24 | Saint-Gobain first-half 2019 results release | 2.65 | +1.25 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +75.7% | +22.0pp | +39.3% | ✓ |
+| 2019-10-04 | $34.81 | Saint-Gobain first-half 2019 results release | 2.65 | +1.27 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +65.1% | +15.6pp | +42.2% | ✓ |
+| 2019-10-11 | $36.90 | Saint-Gobain first-half 2019 results release | 2.65 | +1.18 | 0.66x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +66.3% | +15.7pp | +35.3% | ✓ |
+| 2019-10-18 | $37.69 | Saint-Gobain first-half 2019 results release | 2.65 | +1.14 | 0.70x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +64.8% | +11.0pp | +33.7% | ✓ |
+| 2019-10-25 | $37.04 | Saint-Gobain first-half 2019 results release | 2.65 | +1.24 | 0.69x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +65.3% | +10.4pp | +37.4% | ✓ |
+| 2019-11-01 | $36.97 | Saint-Gobain first-half 2019 results release | 2.65 | +1.24 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +68.5% | +14.5pp | +39.1% | ✓ |
+| 2019-11-08 | $37.46 | Saint-Gobain first-half 2019 results release | 2.65 | +1.21 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +68.0% | +12.6pp | +38.6% | ✓ |
+| 2019-11-15 | $37.48 | Saint-Gobain first-half 2019 results release | 2.65 | +1.21 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +64.1% | +10.6pp | +39.6% | ✓ |
+| 2019-11-22 | $36.22 | Saint-Gobain first-half 2019 results release | 2.65 | +1.26 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.8% | +16.8pp | +45.6% | ✓ |
+| 2019-11-29 | $36.75 | Saint-Gobain first-half 2019 results release | 2.65 | +1.24 | 0.69x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +59.4% | +7.9pp | +44.5% | ✓ |
+| 2019-12-06 | $37.67 | Saint-Gobain first-half 2019 results release | 2.65 | +1.20 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +59.7% | +10.4pp | +41.9% | ✓ |
+| 2019-12-13 | $38.07 | Saint-Gobain first-half 2019 results release | 2.65 | +0.98 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.4% | +6.8pp | +41.5% | ✓ |
+| 2019-12-20 | $37.13 | Saint-Gobain first-half 2019 results release | 2.65 | +1.22 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +59.5% | +14.1pp | +46.1% | ✓ |
+| 2019-12-27 | $37.08 | Saint-Gobain first-half 2019 results release | 2.65 | +1.23 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.4% | +18.1pp | +47.3% | ✓ |
+| 2020-01-03 | $36.34 | Saint-Gobain first-half 2019 results release | 2.65 | +1.25 | 0.69x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +75.1% | +23.4pp | +51.4% | ✓ |
+| 2020-01-10 | $35.22 | Saint-Gobain first-half 2019 results release | 2.65 | +1.28 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +84.4% | +37.9pp | +57.6% | ✓ |
+| 2020-01-17 | $35.37 | Saint-Gobain first-half 2019 results release | 2.65 | +1.28 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +89.6% | +46.1pp | +58.1% | ✓ |
+| 2020-01-24 | $35.21 | Saint-Gobain first-half 2019 results release | 2.65 | +1.28 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +68.4% | +31.1pp | +60.0% | ✓ |
+| 2020-01-31 | $34.24 | Saint-Gobain first-half 2019 results release | 2.65 | +1.32 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +73.6% | +32.7pp | +65.5% | ✓ |
+| 2020-02-07 | $35.19 | Saint-Gobain first-half 2019 results release | 2.65 | +1.28 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.7% | +34.6pp | +62.0% | ✓ |
+| 2020-02-14 | $35.89 | Saint-Gobain first-half 2019 results release | 2.65 | +1.25 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.6% | +39.2pp | +59.9% | ✓ |
+| 2020-02-21 | $35.81 | Saint-Gobain first-half 2019 results release | 2.65 | +1.26 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +73.2% | +39.6pp | +61.2% | ✓ |
+| 2020-02-28 | $31.60 | Saint-Gobain 2019 results release | 2.00 | +0.66 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +81.3% | +30.0pp | +83.6% | ✓ |
+| 2020-03-06 | $31.51 | Saint-Gobain 2019 results release | 2.00 | +0.67 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +63.6% | +14.5pp | +84.6% | ✓ |
+| 2020-03-13 | $23.35 | Saint-Gobain 2019 results release | 2.00 | +0.96 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +139.9% | +79.7pp | +149.5% | ✓ |
+| 2020-03-20 | $18.72 | Saint-Gobain 2019 results release | 2.00 | +1.21 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +215.6% | +116.4pp | +212.1% | ✓ |
+| 2020-03-27 | $21.72 | Saint-Gobain 2019 results release | 2.00 | +1.03 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +158.7% | +75.6pp | +169.6% | ✓ |
+| 2020-04-03 | $21.69 | Saint-Gobain 2019 results release | 2.00 | +1.03 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +155.2% | +68.2pp | +170.3% | ✓ |
+| 2020-04-09 | $25.98 | Saint-Gobain 2019 results release | 2.00 | +0.87 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +102.8% | +37.8pp | +125.6% | ✓ |
+| 2020-04-17 | $24.81 | Saint-Gobain 2019 results release | 2.00 | +0.91 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +114.6% | +57.9pp | +136.2% | ✓ |
+| 2020-04-24 | $22.96 | Saint-Gobain 2019 results release | 2.00 | +0.91 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +147.5% | +92.9pp | +155.4% | ✓ |
+| 2020-04-30 | $24.21 | Saint-Gobain 2019 results release | 2.00 | +0.86 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +138.2% | +92.4pp | +142.5% | ✓ |
+| 2020-05-08 | $25.40 | Saint-Gobain 2019 results release | 2.00 | +0.82 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +116.0% | +71.4pp | +131.1% | ✓ |
+| 2020-05-15 | $23.12 | Saint-Gobain 2019 results release | 2.00 | +0.91 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +137.8% | +93.5pp | +153.7% | ✓ |
+| 2020-05-22 | $26.81 | Saint-Gobain 2019 results release | 2.00 | +0.77 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +98.8% | +63.0pp | +118.6% | ✓ |
+| 2020-05-29 | $29.07 | Saint-Gobain 2019 results release | 2.00 | +0.68 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +94.3% | +54.1pp | +101.6% | ✓ |
+| 2020-06-05 | $32.64 | Saint-Gobain 2019 results release | 2.00 | +0.52 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +78.1% | +45.9pp | +79.5% | ✓ |
+| 2020-06-12 | $29.91 | Saint-Gobain 2019 results release | 2.00 | +0.64 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +86.1% | +54.2pp | +95.7% | ✓ |
+| 2020-06-19 | $31.19 | Saint-Gobain 2019 results release | 2.00 | +0.59 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +56.4% | +34.1pp | +87.1% | ✓ |
+| 2020-06-26 | $31.46 | Saint-Gobain 2019 results release | 2.00 | +0.57 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +46.9% | +13.0pp | +84.8% | ✓ |
+| 2020-07-03 | $33.04 | Saint-Gobain 2019 results release | 2.00 | +0.49 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +33.2% | +7.4pp | +75.1% | ✓ |
+| 2020-07-10 | $32.06 | Saint-Gobain 2019 results release | 2.00 | +0.54 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +43.3% | +17.3pp | +79.5% | ✓ |
+| 2020-07-17 | $32.57 | Saint-Gobain 2019 results release | 2.00 | +0.52 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.0% | +13.7pp | +75.7% | ✓ |
+| 2020-07-24 | $33.32 | Saint-Gobain 2019 results release | 2.00 | +0.48 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.9% | +12.2pp | +70.9% | ✓ |
+| 2020-07-31 | $31.17 | Saint-Gobain first-half 2020 results release | 1.15 | -0.58 | 0.52x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +54.9% | +25.2pp | +81.7% | ✗ |
+| 2020-08-07 | $33.34 | Saint-Gobain first-half 2020 results release | 1.15 | -0.68 | 0.62x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +45.1% | +18.1pp | +68.9% | ✗ |
+| 2020-08-14 | $33.82 | Saint-Gobain first-half 2020 results release | 1.15 | -0.69 | 0.64x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +44.2% | +13.9pp | +65.4% | ✗ |
+| 2020-08-21 | $33.36 | Saint-Gobain first-half 2020 results release | 1.15 | -0.68 | 0.62x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +38.5% | +10.7pp | +66.6% | ✗ |
+| 2020-08-28 | $34.16 | Saint-Gobain first-half 2020 results release | 1.15 | -0.71 | 0.65x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +28.1% | +9.2pp | +61.5% | ✗ |
+| 2020-09-04 | $34.24 | Saint-Gobain first-half 2020 results release | 1.15 | -0.71 | 0.66x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +28.3% | +10.5pp | +59.9% | ✗ |
+| 2020-09-11 | $35.53 | Saint-Gobain first-half 2020 results release | 1.15 | -0.76 | 0.72x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +25.1% | -0.1pp | +53.0% | ✓ |
+| 2020-09-18 | $36.27 | Saint-Gobain first-half 2020 results release | 1.15 | -0.79 | 0.76x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +19.3% | -0.8pp | +48.8% | ✓ |
+| 2020-09-25 | $34.94 | Saint-Gobain first-half 2020 results release | 1.15 | -0.74 | 0.69x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +15.2% | -0.3pp | +53.3% | ✓ |
+| 2020-10-02 | $36.21 | Saint-Gobain first-half 2020 results release | 1.15 | -0.79 | 0.76x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +10.5% | -0.0pp | +46.8% | ✗ |
+| 2020-10-09 | $36.72 | Saint-Gobain first-half 2020 results release | 1.15 | -0.82 | 0.79x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.3% | +2.3pp | +43.7% | ✗ |
+| 2020-10-16 | $36.73 | Saint-Gobain first-half 2020 results release | 1.15 | -0.82 | 0.79x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.7% | +7.4pp | +42.5% | ✗ |
+| 2020-10-23 | $35.37 | Saint-Gobain first-half 2020 results release | 1.15 | -0.76 | 0.72x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +19.2% | +7.5pp | +46.8% | ✗ |
+| 2020-10-30 | $33.50 | Saint-Gobain first-half 2020 results release | 1.15 | -0.11 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +31.8% | +9.0pp | +53.9% | ✓ |
+| 2020-11-06 | $37.34 | Saint-Gobain first-half 2020 results release | 1.15 | -0.28 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +19.6% | +8.8pp | +37.1% | ✓ |
+| 2020-11-13 | $39.42 | Saint-Gobain first-half 2020 results release | 1.15 | -0.38 | 0.96x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +22.5% | +7.9pp | +29.0% | ✓ |
+| 2020-11-20 | $39.54 | Saint-Gobain first-half 2020 results release | 1.15 | -0.40 | 0.97x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +19.6% | +4.8pp | +27.8% | ✓ |
+| 2020-11-27 | $40.30 | Saint-Gobain first-half 2020 results release | 1.15 | -0.45 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +19.8% | +5.9pp | +24.7% | ✓ |
+| 2020-12-04 | $39.97 | Saint-Gobain first-half 2020 results release | 1.15 | -0.42 | 1.00x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +21.7% | +8.5pp | +25.1% | ✓ |
+| 2020-12-11 | $38.79 | Saint-Gobain first-half 2020 results release | 1.15 | -0.35 | 0.92x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +28.3% | +17.7pp | +28.2% | ✓ |
+| 2020-12-18 | $37.42 | Saint-Gobain first-half 2020 results release | 1.15 | -0.28 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +27.1% | +20.0pp | +32.2% | ✓ |
+| 2020-12-24 | $37.37 | Saint-Gobain first-half 2020 results release | 1.15 | -0.28 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +31.4% | +24.4pp | +31.6% | ✓ |
+| 2020-12-31 | $37.50 | Saint-Gobain first-half 2020 results release | 1.15 | -0.29 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +29.6% | +24.1pp | +30.5% | ✓ |
+| 2021-01-08 | $43.47 | Saint-Gobain first-half 2020 results release | 1.15 | -0.89 | 1.28x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +27.3% | +22.4pp | +11.9% | ✗ |
+| 2021-01-15 | $43.12 | Saint-Gobain first-half 2020 results release | 1.15 | -0.87 | 1.25x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +30.4% | +21.1pp | +12.2% | ✗ |
+| 2021-01-22 | $42.60 | Saint-Gobain first-half 2020 results release | 1.15 | -0.84 | 1.20x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +30.9% | +24.4pp | +13.0% | ✗ |
+| 2021-01-29 | $41.08 | Saint-Gobain first-half 2020 results release | 1.15 | -0.52 | 1.08x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +39.1% | +26.2pp | +17.0% | ✗ |
+| 2021-02-05 | $42.50 | Saint-Gobain first-half 2020 results release | 1.15 | -0.83 | 1.20x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +37.6% | +28.2pp | +12.8% | ✗ |
+| 2021-02-12 | $42.19 | Saint-Gobain first-half 2020 results release | 1.15 | -0.61 | 1.17x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +31.3% | +24.3pp | +13.2% | ✗ |
+| 2021-02-19 | $43.25 | Saint-Gobain first-half 2020 results release | 1.15 | -0.88 | 1.26x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +32.9% | +25.4pp | +10.1% | ✗ |
+| 2021-02-26 | $44.42 | Saint-Gobain 2020 results release | 2.85 | +0.04 | 2.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +32.6% | +25.2pp | +7.0% | ✗ |
+| 2021-03-05 | $46.33 | Saint-Gobain 2020 results release | 2.85 | -0.11 | 3.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +32.1% | +23.6pp | +2.7% | ✗ |
+| 2021-03-12 | $49.28 | Saint-Gobain 2020 results release | 2.85 | -0.40 | 5.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.9% | +17.9pp | -3.3% | ✗ |
+| 2021-03-19 | $48.58 | Saint-Gobain 2020 results release | 2.85 | -0.36 | 5.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.3% | +8.0pp | -2.1% | ✗ |
+| 2021-03-26 | $50.74 | Saint-Gobain 2020 results release | 2.85 | -0.49 | 7.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.0% | -0.0pp | -6.4% | ✗ |
+| 2021-04-01 | $50.59 | Saint-Gobain 2020 results release | 2.85 | -0.47 | 7.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.3% | +4.0pp | -6.3% | ✗ |
+| 2021-04-09 | $51.86 | Saint-Gobain 2020 results release | 2.85 | -0.54 | 10.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.3% | -2.1pp | -8.7% | ✓ |
+| 2021-04-16 | $53.22 | Saint-Gobain 2020 results release | 2.85 | -0.62 | 15.55x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.5% | +0.7pp | -11.0% | ✗ |
+| 2021-04-23 | $52.97 | Saint-Gobain 2020 results release | 2.85 | -0.60 | 10.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.4% | +0.6pp | -10.6% | ✗ |
+| 2021-04-30 | $52.50 | Saint-Gobain 2020 results release | 3.05 | -0.17 | 3.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +5.5% | +2.9pp | -10.0% | ✗ |
+| 2021-05-07 | $56.38 | Saint-Gobain 2020 results release | 3.05 | -0.45 | 4.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.3% | -3.0pp | -16.3% | ✓ |
+| 2021-05-14 | $55.61 | Saint-Gobain 2020 results release | 3.05 | -0.39 | 4.39x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.5% | -0.2pp | -15.2% | ✓ |
+| 2021-05-21 | $55.08 | Saint-Gobain 2020 results release | 3.05 | -0.35 | 4.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.0% | +2.1pp | -14.3% | ✗ |
+| 2021-05-28 | $55.14 | Saint-Gobain 2020 results release | 3.05 | -0.36 | 4.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.6% | -0.3pp | -14.4% | ✓ |
+| 2021-06-04 | $58.26 | Saint-Gobain 2020 results release | 3.05 | -0.60 | 6.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.1% | -5.2pp | -19.1% | ✓ |
+| 2021-06-11 | $56.76 | Saint-Gobain 2020 results release | 3.05 | -0.48 | 5.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.2% | -3.0pp | -16.9% | ✓ |
+| 2021-06-18 | $55.49 | Saint-Gobain 2020 results release | 3.05 | -0.36 | 3.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.8% | -1.1pp | -14.7% | ✓ |
+| 2021-06-25 | $56.06 | Saint-Gobain 2020 results release | 3.05 | -0.41 | 4.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.9% | -1.6pp | -15.2% | ✓ |
+| 2021-07-02 | $56.41 | Saint-Gobain 2020 results release | 3.05 | -0.43 | 4.38x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.2% | +0.1pp | -15.3% | ✗ |
+| 2021-07-09 | $57.75 | Saint-Gobain 2020 results release | 3.05 | -0.54 | 5.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.8% | -4.3pp | -16.8% | ✓ |
+| 2021-07-16 | $57.42 | Saint-Gobain 2020 results release | 3.05 | -0.51 | 4.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.8% | -0.2pp | -15.8% | ✓ |
+| 2021-07-23 | $59.03 | Saint-Gobain 2020 results release | 3.05 | -0.65 | 5.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.0% | -0.6pp | -17.6% | ✓ |
+| 2021-07-30 | $60.25 | Saint-Gobain first-half 2021 results release | 3.70 | +1.61 | 1.12x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +8.0% | +1.0pp | -18.7% | ✓ |
+| 2021-08-06 | $63.94 | Saint-Gobain first-half 2021 results release | 3.70 | +1.42 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +1.6% | -2.2pp | -22.9% | ✓ |
+| 2021-08-13 | $64.60 | Saint-Gobain first-half 2021 results release | 3.70 | +1.40 | 1.35x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +0.0% | -2.7pp | -23.2% | ✓ |
+| 2021-08-20 | $62.03 | Saint-Gobain first-half 2021 results release | 3.70 | +1.52 | 1.21x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +1.4% | +0.1pp | -19.5% | ✓ |
+| 2021-08-27 | $62.65 | Saint-Gobain first-half 2021 results release | 3.70 | +1.49 | 1.24x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -1.6% | -2.1pp | -19.8% | ✗ |
+| 2021-09-03 | $61.00 | Saint-Gobain first-half 2021 results release | 3.70 | +1.58 | 1.13x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +4.7% | +2.4pp | -17.0% | ✓ |
+| 2021-09-10 | $61.17 | Saint-Gobain first-half 2021 results release | 3.70 | +1.57 | 1.14x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -0.3% | -3.1pp | -16.7% | ✗ |
+| 2021-09-17 | $60.01 | Saint-Gobain first-half 2021 results release | 3.70 | +1.63 | 1.09x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +1.4% | -1.9pp | -14.6% | ✗ |
+| 2021-09-24 | $60.90 | Saint-Gobain first-half 2021 results release | 3.70 | +1.58 | 1.13x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -1.9% | -1.7pp | -15.3% | ✗ |
+| 2021-10-01 | $56.51 | Saint-Gobain first-half 2021 results release | 3.70 | +1.79 | 0.92x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +7.1% | +5.7pp | -8.0% | ✓ |
+| 2021-10-08 | $59.89 | Saint-Gobain first-half 2021 results release | 3.70 | +1.67 | 1.06x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -3.0% | -4.0pp | -12.7% | ✗ |
+| 2021-10-15 | $61.60 | Saint-Gobain first-half 2021 results release | 3.70 | +1.58 | 1.14x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -7.7% | -7.3pp | -14.6% | ✗ |
+| 2021-10-22 | $60.35 | Saint-Gobain first-half 2021 results release | 3.70 | +1.65 | 1.08x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -11.5% | -7.3pp | -12.5% | ✗ |
+| 2021-10-29 | $59.56 | Saint-Gobain first-half 2021 results release | 3.30 | -0.41 | 14.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.5% | +0.3pp | -11.0% | ✗ |
+| 2021-11-05 | $61.07 | Saint-Gobain first-half 2021 results release | 3.30 | -0.47 | 17.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.2% | -0.7pp | -12.8% | ✓ |
+| 2021-11-12 | $60.80 | Saint-Gobain first-half 2021 results release | 3.30 | -0.47 | 15.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.8% | -1.8pp | -12.1% | ✓ |
+| 2021-11-19 | $60.92 | Saint-Gobain first-half 2021 results release | 3.30 | -0.47 | 16.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.8% | +2.9pp | -11.9% | ✗ |
+| 2021-11-26 | $57.09 | Saint-Gobain first-half 2021 results release | 3.30 | -0.19 | 6.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.4% | +6.4pp | -5.5% | ✗ |
+| 2021-12-03 | $57.84 | Saint-Gobain first-half 2021 results release | 3.30 | -0.24 | 7.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.7% | +5.7pp | -6.3% | ✗ |
+| 2021-12-10 | $59.81 | Saint-Gobain first-half 2021 results release | 3.30 | -0.38 | 11.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.5% | +9.0pp | -8.9% | ✗ |
+| 2021-12-17 | $58.56 | Saint-Gobain first-half 2021 results release | 3.30 | -0.29 | 8.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.9% | +15.1pp | -6.3% | ✗ |
+| 2021-12-24 | $60.70 | Saint-Gobain first-half 2021 results release | 3.30 | -0.45 | 15.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.7% | +12.3pp | -9.0% | ✗ |
+| 2021-12-31 | $61.87 | Saint-Gobain first-half 2021 results release | 3.30 | -0.47 | 24.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.6% | +10.8pp | -10.2% | ✗ |
