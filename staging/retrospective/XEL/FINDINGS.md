@@ -190,7 +190,124 @@ drawdown -14.8 -14.8
 1y range 2.6 35.6 excess 2y -20.3 23.3
 drawdown -16.2 -12.1
 
-<!-- XEL 2014-2017 findings go here -->
+# XEL 2014-2017: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It was written after the 208 models were built, validated, firewalled, documented, committed and pushed
+(retro/README.md, "XEL 2014-2017"), and after the outcomes were computed. These are hypotheses for the live model, to be tested on other
+tickers and periods; none may feed `retro/facts/XEL.json`, `retro/build_xel.py`, the engine or any rule of any ticker (CLAUDE.md,
+"Tickers are separate"). Tables: `python3 retro/generators/xel/findings_tables.py 2014,2015,2016,2017` (2-year total returns from
+`outcome.json`; "call held" is `call_check_2y`).
+
+## What happened, in one paragraph
+
+The stock (as traded) went from $28.25 on 2014-01-10 to $51.36 on 2017-12-01 and $48.11 on 2017-12-29. Every one of the 208 dates was RICH and every one
+made money over two years: +6.6% to +60.5%, median +34.8%, dividends in. 124 cleared the 15%/yr hurdle and 162 beat SPY. The call (miss the hurdle and lag
+SPY) held on 44 of 208: 0 of 51 dates in 2014, 1 of 53 in 2015, 43 of 52 in 2016, 0 of 52 in 2017. All 208 landed at XBULL. The deepest fall inside a
+two-year window was 18.7%.
+
+## Observations (hypotheses)
+
+1. **RICH was wrong here, and by a lot.** 164 of 208 calls failed. The class read the multiple against XEL's own ten years (median 14.3-14.8x), and the multiple
+   left that range: 14.9x on the first date, 21.0x on the last. Between them the price rose 70%, the current-year EPS 21% and the P/E 41%, so about two thirds of the
+   gain was the multiple, the one input the rule expects to fall back.
+2. **Within RICH, the P/E still ordered the dates.** Under 16x: 43 dates, median +43.8%, all cleared the hurdle and all beat SPY. 16-17x: 41 dates, +42.1%, 33 cleared, all
+   beat SPY. At 18x and more: 99 dates, 36 cleared, 61 beat SPY. The rank correlation of the P/E with the two-year return is -0.60, with the excess over
+   SPY -0.72. It fades with height: in 2017 alone it is -0.06 and -0.15, and all 17 dates at 21x and more beat SPY.
+3. **The held calls are one episode.** 43 of the 44 run from 2016-01-15 to 2016-11-04. The stock still returned +6.6% to +31.4% on them; SPY returned more. In
+   November and December 2016 the same class, at the same P/E, went back to beating SPY. That is a statement about the index in 2016-2018 as much as about XEL.
+4. **The legacy tier carried a little that the class did not.** The 22 dates above AVOID (15 WATCHLIST, 7 ACCUMULATE) all cleared the hurdle and all beat SPY, against 102 and
+   140 of the 186 AVOID dates. But they are also the low-P/E dates of 2014 and mid-2015 (14.5-16.1x), so this may be observation 2 again; the ACCUMULATE dates rest on one
+   cold quarter's +15.1% revenue growth.
+5. **BASE on one quarter's revenue misled.** It ran from +13.3%/yr to -11.5%/yr while the ongoing EPS rose every year ($1.95, $2.03, $2.09, $2.21). Its rank correlation with the
+   two-year return changes sign from year to year (+0.65 in 2014, -0.63 in 2015, +0.66 in 2016, +0.29 in 2017). The same hypothesis as in 2008-2013: for a
+   utility that passes fuel through, quarterly revenue is noise.
+6. **The guides were steady and slightly low.** The year's ongoing EPS beat the opening midpoint each time: $1.95 against $1.90 (FY2013), $2.03 against $1.975, $2.09 against $2.075, $2.21
+   against $2.195. Narrowing the range never moved a class.
+7. **The one-off readings carried nothing** (GAAP for 2013 and 2015: 0 classes), Monticello included.
+8. Profile drift: today's profile reads XEL as DURABLE, risk 1; the filings of these dates gave DURABLE, risk 2 and no theme in scope. Nothing of it enters any model.
+
+These are 208 overlapping two-year windows over one re-rating: two or three independent observations at most, not 208.
+
+## What could be used, if it holds elsewhere
+
+- **Don't sell a steady compounder on RICH alone.** When EPS rises 4-6% a year and lands on its guide, a P/E just above its own median (here under 17x against 14.5x) was still a good
+  entry: 84 dates, 76 cleared the hurdle, all beat SPY. To test on other regulated utilities, counted by episode.
+- **Read the P/E level and the class apart.** Once a stock is RICH for a year, the class adds nothing; the level still ordered the dates until about 18x.
+- **Add a guide-based growth check beside BASE** for businesses that pass costs through. In a live model only; the frozen rule stays as it is here.
+- **What would have hurt:** the same reading in a de-rating. This range holds none, so nothing here shows what buying at 20x costs when the multiple falls back.
+
+## Tables
+
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2014-01-10 to 2014-07-25) | 11 | +45.2% | +36.8% to +50.1% | 11 | 11 | +20.2% | 0 |
+| class RICH, legacy tier AVOID (2014-02-14 to 2014-12-26) | 33 | +38.4% | +18.4% to +50.4% | 22 | 33 | +19.6% | 0 |
+| class RICH, legacy tier ACCUMULATE (2014-05-02 to 2014-06-13) | 7 | +42.0% | +38.0% to +47.4% | 7 | 7 | +19.0% | 0 |
+| FY13E $1.9 (the Q4 2012 release's $1.85-1.95) (2014-01-10 to 2014-01-24) | 3 | +38.2% | +36.8% to +39.4% | 3 | 3 | +23.3% | 0 |
+| FY14E $1.975 (the Q4 2013 release's $1.90-2.05) (2014-01-31 to 2014-10-24) | 39 | +42.0% | +30.1% to +50.4% | 37 | 39 | +19.4% | 0 |
+| FY14E $2.0 (the Q3 2014 release's $1.95-2.05) (2014-10-31 to 2014-12-26) | 9 | +24.4% | +18.4% to +30.2% | 0 | 9 | +19.0% | 0 |
+| latest print Q3 2013 (2014-01-10 to 2014-01-24) | 3 | +38.2% | +36.8% to +39.4% | 3 | 3 | +23.3% | 0 |
+| latest print Q4 2013 (2014-01-31 to 2014-04-25) | 13 | +41.6% | +30.4% to +46.7% | 12 | 13 | +16.8% | 0 |
+| latest print Q1 2014 (2014-05-02 to 2014-07-25) | 13 | +45.1% | +38.0% to +50.1% | 13 | 13 | +19.1% | 0 |
+| latest print Q2 2014 (2014-08-01 to 2014-10-24) | 13 | +41.1% | +30.1% to +50.4% | 12 | 13 | +25.2% | 0 |
+| latest print Q3 2014 (2014-10-31 to 2014-12-26) | 9 | +24.4% | +18.4% to +30.2% | 0 | 9 | +19.0% | 0 |
+3y (51 dates with one): 49 of 51 cleared, 51 beat SPY; range +40.9% to +71.5%
+1y range 1.2 38.8 excess 2y 5.9 40.0
+drawdown -16.2 -16.2
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-31) | 49 | +42.8% | +15.1% to +60.5% | 40 | 47 | +23.9% | 1 |
+| class RICH, legacy tier WATCHLIST (2015-06-05 to 2015-09-04) | 4 | +56.2% | +52.5% to +59.6% | 4 | 4 | +32.6% | 0 |
+| FY14E $2.0 (the Q3 2014 release's $1.95-2.05) (2015-01-02 to 2015-01-23) | 4 | +18.7% | +15.1% to +20.0% | 0 | 3 | +13.0% | 0 |
+| FY15E $2.075 (the Q4 2014 release's $2.00-2.15) (2015-01-30 to 2015-10-23) | 39 | +42.8% | +15.6% to +60.5% | 34 | 38 | +23.6% | 1 |
+| FY15E $2.1 (the Q3 2015 release's $2.05-2.15) (2015-10-30 to 2015-12-31) | 10 | +49.6% | +41.8% to +55.1% | 10 | 10 | +29.6% | 0 |
+| latest print Q3 2014 (2015-01-02 to 2015-01-23) | 4 | +18.7% | +15.1% to +20.0% | 0 | 3 | +13.0% | 0 |
+| latest print Q4 2014 (2015-01-30 to 2015-04-24) | 13 | +35.6% | +15.6% to +39.0% | 8 | 12 | +19.8% | 1 |
+| latest print Q1 2015 (2015-05-01 to 2015-07-24) | 13 | +46.8% | +39.8% to +56.2% | 13 | 13 | +27.6% | 0 |
+| latest print Q2 2015 (2015-07-31 to 2015-10-23) | 13 | +44.5% | +40.7% to +60.5% | 13 | 13 | +24.9% | 0 |
+| latest print Q3 2015 (2015-10-30 to 2015-12-31) | 10 | +49.6% | +41.8% to +55.1% | 10 | 10 | +29.6% | 0 |
+3y (53 dates with one): 13 of 53 cleared, 40 beat SPY; range +31.1% to +65.4%
+1y range 0.4 40.5 excess 2y -2.9 35.6
+drawdown -16.2 -15.0
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-12-30) | 52 | +20.7% | +6.6% to +42.9% | 7 | 8 | +14.8% | 43 |
+| FY15E $2.1 (the Q3 2015 release's $2.05-2.15) (2016-01-08 to 2016-01-22) | 3 | +31.4% | +31.1% to +38.0% | 1 | 0 | +28.0% | 2 |
+| FY16E $2.195 (the Q4 2015 release's $2.12-2.27) (2016-01-29 to 2016-10-21) | 39 | +17.4% | +6.6% to +30.3% | 0 | 0 | +14.1% | 39 |
+| FY16E $2.195 (the Q3 2016 release's $2.17-2.22) (2016-10-28 to 2016-12-30) | 10 | +37.1% | +25.5% to +42.9% | 6 | 8 | +16.8% | 2 |
+| latest print Q3 2015 (2016-01-08 to 2016-01-22) | 3 | +31.4% | +31.1% to +38.0% | 1 | 0 | +28.0% | 2 |
+| latest print Q4 2015 (2016-01-29 to 2016-05-06) | 15 | +17.8% | +13.0% to +24.8% | 0 | 0 | +17.7% | 15 |
+| latest print Q1 2016 (2016-05-10 to 2016-07-29) | 12 | +12.3% | +6.6% to +17.4% | 0 | 0 | +9.3% | 12 |
+| latest print Q2 2016 (2016-08-04 to 2016-10-21) | 12 | +22.8% | +15.6% to +30.3% | 0 | 0 | +13.1% | 12 |
+| latest print Q3 2016 (2016-10-28 to 2016-12-30) | 10 | +37.1% | +25.5% to +42.9% | 6 | 8 | +16.8% | 2 |
+3y (52 dates with one): 23 of 52 cleared, 42 beat SPY; range +42.7% to +73.7%
+1y range 5.6 36.2 excess 2y -32.0 20.5
+drawdown -18.7 -15.0
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +33.5% | +24.9% to +44.7% | 33 | 52 | +12.6% | 0 |
+| FY16E $2.195 (the Q3 2016 release's $2.17-2.22) (2017-01-06 to 2017-01-27) | 4 | +30.7% | +25.8% to +31.4% | 0 | 4 | +15.0% | 0 |
+| FY17E $2.3 (the Q4 2016 release's $2.25-2.35) (2017-02-03 to 2017-10-20) | 38 | +34.3% | +24.9% to +44.7% | 29 | 38 | +10.4% | 0 |
+| FY17E $2.295 (the Q3 2017 release's $2.27-2.32) (2017-10-27 to 2017-12-29) | 10 | +28.7% | +25.7% to +39.4% | 4 | 10 | +15.1% | 0 |
+| latest print Q3 2016 (2017-01-06 to 2017-01-27) | 4 | +30.7% | +25.8% to +31.4% | 0 | 4 | +15.0% | 0 |
+| latest print Q4 2016 (2017-02-03 to 2017-04-21) | 12 | +34.2% | +28.7% to +35.7% | 10 | 12 | +10.2% | 0 |
+| latest print Q1 2017 (2017-04-28 to 2017-07-21) | 13 | +32.3% | +24.9% to +39.5% | 7 | 13 | +9.7% | 0 |
+| latest print Q2 2017 (2017-07-28 to 2017-10-20) | 13 | +35.1% | +31.1% to +44.7% | 12 | 13 | +12.3% | 0 |
+| latest print Q3 2017 (2017-10-27 to 2017-12-29) | 10 | +28.7% | +25.7% to +39.4% | 4 | 10 | +15.1% | 0 |
+3y (52 dates with one): 26 of 52 cleared, 47 beat SPY; range +31.1% to +78.6%
+1y range -6.7 17.9 excess 2y 0.7 23.1
+drawdown -18.7 -12.4
 
 <!-- XEL 2018-2021 findings go here -->
 
