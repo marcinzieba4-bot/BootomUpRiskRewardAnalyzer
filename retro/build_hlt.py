@@ -316,7 +316,7 @@ def build(as_of, facts, raw, spx, engine, out):
             fwd_label, fwd_short, fwd_period = f"{g['quarter']} fee guide", f"{g['quarter'][:2]} fee guide", g["quarter"]
             fwd_comment = f"next-quarter growth of management and franchise fees: '{g['q_fees_quote']}' ({src_doc})"
             guide_text = (f"{fy_now} guide ({src_doc}): EPS {eps_rng} {measure}{beside}, management and franchise fees {pr(g['fees'])}, system-wide RevPAR {pr(g['revpar'])}; "
-                          f"{g['quarter']}: EPS ${money(g['q_eps'][0])}-{money(g['q_eps'][1])}, fees {pr(g['q_fees'])}, RevPAR {pr(g['q_revpar'])}")
+                          f"{g['quarter']}: EPS ${money(g['q_eps'][0])}-{money(g['q_eps'][1])}, fees {pr(g['q_fees'])}, RevPAR {revpar_guide}")
             year_fees = g["fees"]
             year_fees_text = f"the {fy_now} guide of management and franchise fees, {pr(g['fees'])}, applied to total revenues (display)"
         else:
