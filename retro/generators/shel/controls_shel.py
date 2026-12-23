@@ -8,7 +8,7 @@ after it changes (a fact that changes nothing there is 'inert').
 Each print's revenue is raised by $1,000M (with the figures derived from it) and its production by 10 thousand barrels a day; each Q4 print's
 full-year EPS by $0.10; each vintage's latest and earliest EPS by $0.01; each outlook's words are replaced; each dividend is set to $0.99 a
 quarter; each company matter's words are replaced (from 2010); from 2014 also the corrections of the Q4 2014 release and each report's theme words;
-from 2018 its words on electric vehicles and each release's outlook. --part K/N runs every Nth control only."""
+from 2018 its words on electric vehicles and each release's outlook; from 2022 the company's name and listing. --part K/N runs every Nth control only."""
 import argparse
 import contextlib
 import copy
@@ -106,6 +106,12 @@ for i, e in enumerate(facts0["events"]):
 for i, p in enumerate(facts0["prints"]):          # the outlook of a release for the next quarter (from the Q4 2017 release)
     if inside(p) and p.get("outlook_quote"):
         cs.append((f"{p['quarter']} print, outlook's words replaced", p["published"], lambda f, i=i: f["prints"][i].update(outlook_quote="CONTROL")))
+for i, n in enumerate(facts0["company_names"]):   # the change of name and of listing (2022)
+    if inside(n):
+        cs.append((f"company name of {n['published']} replaced", n["published"], lambda f, i=i: f["company_names"][i].update(name="CONTROL")))
+for i, x in enumerate(facts0.get("listings", [])):
+    if inside(x):
+        cs.append((f"listing of {x['published']} (effective {x['effective']}) replaced", x["effective"], lambda f, i=i: f["listings"][i].update(symbol="CONTROL")))
 _k, _n = map(int, a.part.split("/"))
 cs = cs[_k - 1::_n]
 base = build_all(facts0)

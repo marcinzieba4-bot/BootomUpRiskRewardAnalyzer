@@ -316,7 +316,7 @@ for key, src, rx in [
     MATTERS.append({"key": key, "published": pub(sid), "source": sid, "doc": doc, "quote": sentence(p, rx)})
 MATTERS.sort(key=lambda m: m["published"])
 # the CLOUD reading: no filing downloaded for the range contains the word
-read = [f for f in glob.glob(os.path.join(D, "shel", "other", "*", "*.rows.txt")) if g["ROWS"]["shel"][os.path.basename(os.path.dirname(f))][1][:10] >= "2010-01-01"]
+read = [f for f in glob.glob(os.path.join(D, "shel", "other", "*", "*.rows.txt")) if "2010-01-01" <= g["ROWS"]["shel"][os.path.basename(os.path.dirname(f))][1][:10] <= "2013-12-31"]
 assert read and not [f for f in read if re.search(r"(?i)\bcloud", text(f))]
 
 SRC = {**OLD["sources"], **SOURCES}

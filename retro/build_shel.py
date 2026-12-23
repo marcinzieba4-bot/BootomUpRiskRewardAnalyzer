@@ -3,7 +3,9 @@
 Build SHEL retrospective models from the dated fact sheet (retro/facts/SHEL.json).
 
 SHEL is the series key (the folder, TICKER and Yahoo's symbol for the whole history). In 2008-2021 the company is Royal Dutch Shell plc and
-the US line its Class A ADR, NYSE: RDS.A; each model prints the name and symbol its own annual report gives (LISTED_SYMBOL).
+the US line its Class A ADR, NYSE: RDS.A; each model prints the name and symbol its own annual report gives (LISTED_SYMBOL). In January 2022 the
+company becomes Shell plc and its two lines of shares one: a changed name ('company_names') counts from its filing, a changed listing ('listings')
+from its effective date once published, each until an annual report carries it (the CB and SPGI encoding).
 
 The sibling of build_cvx.py: the same frozen rules (retro method r2), the same weekly dates and the same market statistics, with this
 company's signals (retro/templates/shel_engine.py.tmpl). For each as-of date the builder
@@ -13,7 +15,7 @@ company's signals (retro/templates/shel_engine.py.tmpl). For each as-of date the
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 Share basis: one ADR is two ordinary shares ('ads_ratio' in the fact sheet, where every per-share fact is already on the ADR).
-The fiscal year is the calendar year. No filing of 2007-2021 gives group earnings, revenue or margin guidance in numbers, so the no-guide rules of
+The fiscal year is the calendar year. No filing of 2007-2026 gives group earnings, revenue or margin guidance in numbers, so the no-guide rules of
 method r2 apply on every date (retro/README.md, "SHEL"):
   - current-FY EPS: the last full year's EPS stands (the rollover rule),
   - forward revenue growth: the latest quarter's revenue growth, as reported,
@@ -27,7 +29,10 @@ stops at the next theme it has no reading for: ECOMMERCE (2015-01-01) and STREAM
 force ('theme_words'); ENERGY_TRANSITION (2015-12-12) names oil, gas and refining, so the report's own climate risk factor ('events') puts it on
 the watch list, company-acknowledged, no market read (the XOM and CVX encoding). EV (2020-01-01) names fuel retail and each report from FY2018 on names
 electric vehicles among the risks to demand, so it joins the watch list (the PSX and MPC encoding); CRYPTO (2020-10-21) is read like CLOUD. The registry's
-market evidence on ENERGY_TRANSITION (2020-08-31) names ExxonMobil, not this company, so nothing is re-filed (the CVX, KMI and SO reading). GENAI needs a reading.
+market evidence on ENERGY_TRANSITION (2020-08-31) names ExxonMobil, not this company, so nothing is re-filed (the CVX, KMI and SO reading). GENAI
+(2022-11-30) and GLP1 (2023-08-08) are read like CLOUD (the CVX and PSX reading); a later theme needs a reading.
+From the Q1 2024 release the company gives no volumes for Refining & Trading, so oil products sales have no total: the signal is None and scores
+BASE (the BKR, NKE and AAPL rule for a figure a company stops publishing), with retro/templates/shel2_engine.py.tmpl.
 A correction of a results release ('corrected' in the print: the notice of 2015-01-30 and the 6-K/A of 2015-02-02 on Q4 2014) is laid over the
 print from its own date. It is no results release, so it moves no weekly date.
 FY2015 is distorted by one-off charges and FY2020 is a loss; neither has a published figure without only the one-offs, so each leaves the history and its
@@ -35,7 +40,7 @@ days the window ('eps_excluded').
 EPS is reported diluted EPS from continuing operations; the current-cost-of-supplies EPS and the identified items are shown, not used.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with a results release, where it is the
-first trading day after it. Releases count from their own day (the 6-K follows the same day).
+first trading day after it, or its own day when it is the week's last (2025-05-02). Releases count from their own day (the 6-K follows the same day).
 
 Output goes to staging/retrospective/SHEL until the series is added to the archive (--out archive/retrospective/SHEL).
 
@@ -60,6 +65,8 @@ from build_unp import money, on_basis  # noqa: E402
 
 FACTS = os.path.join(HERE, "facts", "SHEL.json")
 ENGINE = os.path.join(HERE, "templates", "shel_engine.py.tmpl")
+# the same engine for a print whose release gives no total of oil products sales (from Q1 2024): None scores BASE and prints "n/r"
+ENGINE_NR = os.path.join(HERE, "templates", "shel2_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "SHEL")
 SYMBOL = "SHEL"            # the series key and Yahoo's symbol; the models print the listing's own symbol
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
@@ -108,9 +115,12 @@ def check_print(p):
     want = {"sales_b": r["rev_m"] / 1000, "sales_pct": round(pct(r["rev_prior_m"], r["rev_m"]), 1),
             "pretax_margin": round(m + 0.0, 2), "pretax_margin_bp": round((m - m0) * 100, 1),
             "production_pct": round(pct(r["oe_prior_kbd"], r["oe_kbd"]), 1),
-            "product_sales_pct": round(pct(r["pps_prior_kbd"], r["pps_kbd"]), 1),
+            "product_sales_pct": None if r["pps_kbd"] is None else round(pct(r["pps_prior_kbd"], r["pps_kbd"]), 1),
             "chemical_sales_pct": round(pct(r["chem_prior_kt"], r["chem_kt"]), 1)}
     for k, v in want.items():
+        if v is None:                                  # not reported: no figure, no rate
+            assert p[k] is None and r["pps_prior_kbd"] is None, (p["quarter"], k)
+            continue
         assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
 
 
@@ -160,6 +170,13 @@ def build(as_of, facts, raw, spx, engine, out):
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]                                   # latest annual history public on AS_OF
+    # a name changed since the vintage applies from its publication, a listing from its effective date once published (the CB encoding)
+    renames = [n for n in facts["company_names"] if h["published"] < n["published"] <= as_of]
+    moved = [x for x in facts.get("listings", []) if h["published"] < x["published"] <= as_of and x["effective"] <= as_of]
+    if renames:
+        h = {**h, "company": renames[-1]["name"]}
+    if moved:
+        h = {**h, "exchange": moved[-1]["exchange"], "listed_symbol": moved[-1]["symbol"]}
     # prints published by AS_OF that report a fiscal year after the history (a Q4 print reports the year just ended, so it
     # stays in scope after the 10-K that follows it)
     # a year excluded from the EPS history ('eps_excluded': a loss year, or a distorted year, with no positive published figure excluding
@@ -177,12 +194,13 @@ def build(as_of, facts, raw, spx, engine, out):
     # ECOMMERCE (2015-01-01) and STREAMING (2015-08-04) are read like CLOUD: no oil and gas producer in scope, no such word in the report in force.
     # ENERGY_TRANSITION (2015-12-12) names oil, gas and refining: the report's climate risk factor puts it on the watch list (XOM, CVX)
     # EV (2020-01-01) names fuel retail: the report's words on electric vehicles put it on the watch list (PSX, MPC); CRYPTO (2020-10-21) is read like CLOUD
-    if set(live) - {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}:
+    # GENAI (2022-11-30) and GLP1 (2023-08-08) are read like CLOUD too: neither scope names an oil and gas producer or fuel retail
+    if set(live) - {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}:
         sys.exit(f"{as_of}: live themes {live} need their reading for this company decided first")
     # a report's words on a theme hold until the next report and count from the theme's live date
     events = [e for e in facts["events"] if h["published"] <= e["published"] <= as_of]
-    if any(e["kind"] not in ("transition_company_acknowledged", "ev_company_acknowledged") for e in events) or [n for n in facts["company_names"] if n["published"] <= as_of]:
-        sys.exit(f"{as_of}: no encoding yet for this kind of event or a change of company name; decide one first")
+    if any(e["kind"] not in ("transition_company_acknowledged", "ev_company_acknowledged") for e in events):
+        sys.exit(f"{as_of}: no encoding yet for this kind of event; decide one first")
     themes = retro_tool.load_taxonomy()["themes"]
     events = [e for e in events if themes[e["theme"]]["live_from"] <= as_of]
     evs, events = [e for e in events if e["theme"] == "EV"], [e for e in events if e["theme"] == "ENERGY_TRANSITION"]
@@ -265,7 +283,7 @@ def build(as_of, facts, raw, spx, engine, out):
     divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
     divs.append((h.get("dividend_published", h["published"]), h["dividend_annual"], h["dividend_note"], None))
     _, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
-    dividend_s = f"{dividend:.2f}" if abs(dividend - round(dividend, 2)) < 1e-9 else f"{dividend:.3f}"   # $0.1665 a share x 2 x 4 is $1.332
+    dividend_s = next(f"{dividend:.{n}f}" for n in (2, 3, 4) if abs(dividend - round(dividend, n)) < 1e-9)   # $0.1665 a share x 2 x 4 is $1.332, $0.3906 is $3.1248
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -313,7 +331,8 @@ def build(as_of, facts, raw, spx, engine, out):
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{themes[k]['scope']}'" for i, k in enumerate(out_of_scope))
         why += (f"; of the live themes, {scopes}: none names an oil and gas producer, and the {h['theme_doc']} does not contain "
                 f"the word{'s' if len(ws) > 1 else ''} " + (", ".join(ws[:-1]) + " or " if len(ws) > 1 else "") + ws[-1]
-                + "".join(f" and uses the word {w} {of} ('{q}')" for w, q, of in own.values()) + ("" if events else ", so the watch list is empty"))
+                + "".join(f" and uses the word {w} {of} ('{q}')" for w, q, of in own.values())
+                + ("; GENAI's 'mobility' is the ride itself, not the fuel stations this company calls Mobility" if "GENAI" in out_of_scope else "") + ("" if events else ", so the watch list is empty"))
     elif "CLOUD" in live:                          # out of scope: the reading, text only
         scope = retro_tool.load_taxonomy()["themes"]["CLOUD"]["scope"]
         why += (f"; CLOUD, live from {retro_tool.load_taxonomy()['themes']['CLOUD']['live_from']}, is scoped to '{scope}': it names no oil and gas producer, and the "
@@ -340,7 +359,7 @@ def build(as_of, facts, raw, spx, engine, out):
                     f"that it has: '{e['pricing_words']}')")
     for e in evs[-1:]:                             # EV from 2020-01-01: on the watch list beside the energy transition, no factor of its own
         watch.append({"theme": "EV", "status": "live, company-acknowledged; no market read",
-                      "reason": (f"Live: the theme's scope names fuel retail, and Shell's own {e['doc']} says '{e['retail_quote']}' and, of its risks, '{e['ev_quote']}' "
+                      "reason": (f"Live: the theme's scope names fuel retail, and Shell's own {e['doc']} says '{e['retail_quote']}' and, {e.get('ev_lead', 'of its risks')}, '{e['ev_quote']}' "
                                  "Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing electric vehicles into Shell's fuel sales specifically.")})
         theme_summary = "the energy transition and electric vehicles are live and company-acknowledged; no dated evidence ties the multiple to either"
         why += (f"; EV is live from {themes['EV']['live_from']} and scoped to '{themes['EV']['scope']}': the same report's words on electric vehicles put it on the watch "
@@ -359,12 +378,17 @@ def build(as_of, facts, raw, spx, engine, out):
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
-    # a release counts from its own day; the weekly rule dates its week the next trading day, so none meets its own day's close
-    assert not [p for p in prints if p["published"] == as_of], (as_of, "a release on AS_OF: the weekly rule takes the next trading day")
+    # a release counts from its own day; the weekly rule dates its week the next trading day. Only a release on the week's last trading day
+    # (Friday 2025-05-02) meets its own day's close, and it must have been public before the open (the ACN, UNP and CVX rule)
+    same_day = [p for p in prints if p["published"] == as_of]
+    if same_day:
+        assert "before the open" in same_day[-1]["release_time"], (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
+        tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company, exchange, listed = h["company"], h["exchange"], h["listed_symbol"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + ([dividend_src] if dividend_src else [])
            + ([gp["source"]] if gp else []) + [e["source"] for e in events[-1:]]
+           + [n["source"] for n in renames[-1:]] + [x[k] for x in moved[-1:] for k in ("source", "symbol_source")]
            + latest.get("extra_sources", []) + [m["source"] for m in matters.values()] + split_ids)
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "C0", "published": as_of, "title": f"Yahoo Finance daily prices, the {exchange}: {listed} history and S&P 500, truncated at AS_OF",
@@ -380,7 +404,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # the 2017 releases print the group's production in a table only: the note is then the sheet's own words, not a quotation
     production_words = latest["production_note"] if latest.get("production_own_words") else f"'{latest['production_note']}'"
     volumes = (f"Volumes: oil-equivalent production, oil sands included, {latest['production_pct']:+.1f}% ({production_words}); "
-               f"oil products sales {latest['product_sales_pct']:+.1f}%; chemicals sales {latest['chemical_sales_pct']:+.1f}%; "
+               + ("oil products sales not reported" if latest["product_sales_pct"] is None else f"oil products sales {latest['product_sales_pct']:+.1f}%") + f"; chemicals sales {latest['chemical_sales_pct']:+.1f}%; "
                f"revenue {latest['sales_pct']:+.1f}% as reported ({latest['sales_note']})" + (f"; {latest['eps_note']}" if latest["eps_note"] else ""))
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
@@ -399,7 +423,7 @@ Format: segment bridge → signal dashboard → bear anatomy → updated EPP →
 
 # ── RETROSPECTIVE FRAME ───────────────────────────────────────────────────────
 TICKER      = "{SYMBOL}"   # the series key of the folder, not a listing
-LISTED_SYMBOL = "{listed}"   # the listing on AS_OF ({exchange}), as the company's own annual report prints it
+LISTED_SYMBOL = "{listed}"   # the listing on AS_OF ({exchange}), as the company's own {"filings give it since the last annual report" if moved else "annual report prints it"}
 COMPANY     = {R(company)}
 AS_OF       = "{as_of}"
 PRICE_DATE  = "{as_of}"
@@ -471,6 +495,9 @@ KEY_TRIGGER_TAIL     = {R(key_tail)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
+    if latest["product_sales_pct"] is None:        # no total of oil products sales in the latest release
+        with open(ENGINE_NR, encoding="utf-8") as fh:
+            engine = fh.read()
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)

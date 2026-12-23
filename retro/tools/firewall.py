@@ -7767,7 +7767,7 @@ try:
         for k in sorted({m["key"] for m in f.get("company_matters", [])}) + ["PLANTED"]:
             f.setdefault("company_matters", []).append({"key": k, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
         # SHEL 2014-2017: a later correction of every print known before the cutoff, a later report's words on the energy transition, and theme texts
-        v.update(why="PLANTED", why_theme_tail=True, theme_doc="PLANTED", theme_words={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "CRYPTO")},
+        v.update(why="PLANTED", why_theme_tail=True, theme_doc="PLANTED", theme_words={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "CRYPTO", "GENAI", "GLP1")},
                  theme_own_words={"ECOMMERCE": ["PLANTED"] * 3})
         for p in f["prints"]:
             if p["published"] < cutoff:
@@ -7777,7 +7777,11 @@ try:
         f["events"].append({"published": later, "source": last["source"], "doc": "PLANTED", "theme": "ENERGY_TRANSITION", "kind": "transition_company_acknowledged",
                             **{k: "PLANTED" for k in ("heading", "risk_quote", "risk_short", "offering", "offering_short", "pricing_words")}})
         f["events"].append({"published": later, "source": last["source"], "doc": "PLANTED", "theme": "EV", "kind": "ev_company_acknowledged",
-                            "ev_quote": "PLANTED", "retail_quote": "PLANTED"})          # and its words on electric vehicles (SHEL 2018-2021)
+                            "ev_quote": "PLANTED", "retail_quote": "PLANTED", "ev_lead": "PLANTED"})          # and its words on electric vehicles (SHEL 2018-2021)
+        # SHEL 2022-2026: a later name and a later listing
+        f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED", "quote": "PLANTED"})
+        f["listings"].append({"published": later, "effective": later, "source": last["source"], "symbol_source": last["source"], "exchange": "PLANTED", "symbol": "PLANTED",
+                              "quote": "PLANTED", "symbol_quote": "PLANTED"})
     # </SHEL firewall block>
     # <NOT firewall block>
     if TICKER == "NOT":    # (the AZN block) absurd full-year actuals on the planted print, for the year after the latest vintage (or Q4

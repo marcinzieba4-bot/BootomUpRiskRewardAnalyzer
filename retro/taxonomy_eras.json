@@ -4705,6 +4705,18 @@
     "note": "Shell's on-street electric-vehicle charging company (SHEL 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 1306965 (from 2001): the FY2020 20-F 0001306965-21-000025, which dates the purchase to February 2021; only the SHEL models were checked: none dated before contains it"
    },
    {
+    "term": "Avelia",
+    "first_seen": "2023-03-09",
+    "approx": true,
+    "note": "Shell's booking platform for aviation fuel (SHEL 2022-2026); the earliest of the 20-Fs and 6-Ks downloaded for 2006-2026 that contains it: the FY2022 20-F 0001306965-23-000007, which dates the launch to 2022; only the SHEL models were checked: none dated before contains it"
+   },
+   {
+    "term": "Adura",
+    "first_seen": "2026-01-08",
+    "approx": true,
+    "note": "the UK North Sea joint venture of Shell and Equinor (SHEL 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 1306965: the 6-K 0001171843-26-000140, and the earliest of the downloaded filings; only the SHEL models were checked: none dated before contains it"
+   },
+   {
     "term": "ProGlide",
     "first_seen": "2010-08-03",
     "approx": true,
