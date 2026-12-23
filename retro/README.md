@@ -100270,7 +100270,7 @@ python3 retro/generators/ph/sens_ph_2022.py SCRATCH
 
 (BASE is the rate on the first date of each row.) The median P/E moves from 16.3x to 19.9x. How the method behaves here, not tuned:
 - **The label stops varying.** From November 2022 every date is RICH. The multiple stands above its 70th percentile on each of them, and the median it is held against rises too slowly to change that.
-- **The multiple mixes bases.** Reported EPS with $2-7 a share of amortization in it is measured against a window that holds the company's adjusted figures to FY2020. That lifts the percentile; the share of adjusted years falls from nine of ten to four of ten over the range.
+- **The multiple mixes bases.** Reported EPS with $2-7 a share of amortization in it is measured against a window that holds the company's adjusted figures to FY2020. That lifts the percentile; the share of adjusted years falls from eight of ten to four of ten over the range.
 - **A purchase counts twice in the first guide that holds it.** With Meggitt the EPS midpoint falls from $16.53 to $13.20, and BASE takes a margin step of -264bp as well.
 - **FY2022 sets both tails.** One year's hedge loss is the BEAR rate and, in the rebound, the XBULL rate.
 
