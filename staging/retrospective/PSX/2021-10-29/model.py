@@ -281,7 +281,7 @@ CONS_EXIT_PE  = float(math.floor(PE_PCTL["median"]))
 # changes that the filings public on 2012-08-02 report (the Form 10), XBULL = the best year, BASE = the worst year, BEAR = one
 # median-to-worst step beyond the worst (with two or three values, the bounds rule); retro/build_psx.py checks these numbers
 # against the fact sheet. Each value is the quarter against the year-ago quarter, both from the same release's supplemental data
-# (CPChem's volumes from the quarter's 10-Q; none for a fourth quarter)
+# (CPChem's volumes from the quarter's 10-Q)
 SIGNALS = [
     ("Refinery production", "% YoY", -4.0, -2.0, -1.0, 0.0, float(LATEST["prod_pct"]), True,
      "Turnarounds and weak margins idle refining capacity"),

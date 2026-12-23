@@ -391,7 +391,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if latest["fy"] * 10 + latest["q"] >= 20184:   # from the Q4 2018 release the supplemental data has no table of CPChem's volumes
         old = "both from the same release's supplemental data"
         assert engine.count(old) == 1
-        engine = engine.replace(old, "both from the same release's supplemental data\n# (CPChem's volumes from the quarter's 10-Q; none for a fourth quarter)")
+        tail = "CPChem's volumes from the quarter's 10-Q" if r_["chem"] is not None else "which has no table of CPChem's volumes this quarter"
+        engine = engine.replace(old, old + f"\n# ({tail})")
     last_rev_y = max(rev)
     fy_rev = rev[last_rev_y] * (1 + gr / 100)
     fy_rev_label = (f"no {fy_now} revenue guide in numbers: the {per} growth as reported ({gr:+.1f}%) on FY{last_rev_y % 100:02d} (display)")
