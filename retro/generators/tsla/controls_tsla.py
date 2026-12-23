@@ -17,6 +17,9 @@ import build_tsla as B  # noqa: E402
 from build_acn import load_series, weekly_dates  # noqa: E402
 
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
+for _k, _v in facts0.items():          # this script tests the facts of 2008-2021; controls_tsla_2226.py the later ones
+    if isinstance(_v, list):
+        facts0[_k] = [x for x in _v if x["published"] <= "2021-12-31"]
 engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = load_series("TSLA"), load_series("^GSPC")
 tsla = B.trading_days("TSLA")
