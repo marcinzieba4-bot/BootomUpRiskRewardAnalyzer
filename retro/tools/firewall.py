@@ -1256,7 +1256,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                     margin_note="PLANTED", diluted_shares_m=1.0, cash_b=99.0, next_print="PLANTED", cash_return_text="PLANTED",
                     period_end="PLANTED", growth_note="PLANTED", growth_quote="PLANTED", rows=["PLANTED"], quotes=["PLANTED"],
                     raw=dict(rev_m=2, rev_prior_m=99, gp_m=1, gp_prior_m=98, op_m=-9, op_prior_m=98, margin_rev_m=2, margin_rev_prior_m=99,
-                             inv_m=99, inv_prior_m=1, diluted_shares_m=1, company_growth_pct=-60.0)),
+                             inv_m=99, inv_prior_m=1, diluted_shares_m=1, company_growth_pct=-60.0), extra_sources=["PLANTED"]),
          # </HD plant>
          # <MCD plant>
          "MCD": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED before the open", revenue_b=0.002, revenue_pct=-98.0, revenue_cc=-98.0,
@@ -1620,7 +1620,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <HD guide plant>
                "HD": dict(eps_guide_note="PLANTED", rev_guide_note="PLANTED", rev_guide_base_b=0.01, rev_guide_base_note="PLANTED", rev_words="PLANTED",
                           fy_words="PLANTED", margin_words="PLANTED", op_margin_guide_bp=[-999, -999], fy_margin_guide_base=1.0,
-                          fy_margin_guide_note="PLANTED", margin_note="PLANTED", quotes=["PLANTED"]),
+                          fy_margin_guide_note="PLANTED", margin_note="PLANTED", quotes=["PLANTED"],
+                          withdrawn=["eps_guide", "rev_guide", "op_margin_guide_pct", "op_margin_guide_bp"], withdrawn_quote="PLANTED"),
                # </HD guide plant>
                # <MCD guide plant>
                "MCD": dict(words="PLANTED", no_figure="PLANTED"),

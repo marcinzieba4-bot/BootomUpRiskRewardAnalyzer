@@ -478,6 +478,153 @@
    "title": "The Home Depot, Inc. Q3 FY17 results (8-K exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495017000042/0000354950-17-000042.txt",
    "supports": "Q3 FY17: net sales, gross profit, operating income, comparable store sales, transactions, ticket, inventories, diluted EPS, the fiscal 2017 outlook"
+  },
+  "HD68": {
+   "published": "2018-03-23",
+   "filed": "accepted 2018-03-22 16:56 ET, after the close: counts from 2018-03-23",
+   "title": "The Home Depot, Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495018000019/0000354950-18-000019.txt",
+   "supports": "history vintage FY2017: 2013-2017; the 'why'; the dividend; online competition"
+  },
+  "HD69": {
+   "published": "2019-03-29",
+   "filed": "accepted 2019-03-28 16:42 ET, after the close: counts from 2019-03-29",
+   "title": "The Home Depot, Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495019000010/0000354950-19-000010.txt",
+   "supports": "history vintage FY2018: 2014-2018; the 'why'; the dividend; online competition"
+  },
+  "HD70": {
+   "published": "2020-03-26",
+   "filed": "accepted 2020-03-25 16:41 ET, after the close: counts from 2020-03-26",
+   "title": "The Home Depot, Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495020000015/0000354950-20-000015.txt",
+   "supports": "history vintage FY2019: 2015-2019; the 'why'; the dividend; online competition"
+  },
+  "HD71": {
+   "published": "2021-03-25",
+   "filed": "accepted 2021-03-24 16:46 ET, after the close: counts from 2021-03-25",
+   "title": "The Home Depot, Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495021000089/0000354950-21-000089.txt",
+   "supports": "history vintage FY2020: 2016-2020; the 'why'; the dividend; online competition"
+  },
+  "HD72": {
+   "published": "2020-11-16",
+   "filed": "accepted 2020-11-16 08:06 ET, before the open",
+   "title": "The Home Depot, Inc. 8-K, agreement to acquire HD Supply Holdings, Inc. (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495020000091/0000354950-20-000091.txt",
+   "supports": "the purchase of HD Supply, its price and its funding"
+  },
+  "HD73": {
+   "published": "2018-02-20",
+   "filed": "accepted 2018-02-20 06:11 ET, before the open",
+   "title": "The Home Depot, Inc. Q4 FY17 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495018000003/0000354950-18-000003.txt",
+   "supports": "Q4 FY17: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2018 outlook, the full year"
+  },
+  "HD74": {
+   "published": "2018-05-15",
+   "filed": "accepted 2018-05-15 06:07 ET, before the open",
+   "title": "The Home Depot, Inc. Q1 FY18 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495018000023/0000354950-18-000023.txt",
+   "supports": "Q1 FY18: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2018 outlook"
+  },
+  "HD75": {
+   "published": "2018-08-14",
+   "filed": "accepted 2018-08-14 06:07 ET, before the open",
+   "title": "The Home Depot, Inc. Q2 FY18 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495018000047/0000354950-18-000047.txt",
+   "supports": "Q2 FY18: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2018 outlook"
+  },
+  "HD76": {
+   "published": "2018-11-13",
+   "filed": "accepted 2018-11-13 06:18 ET, before the open",
+   "title": "The Home Depot, Inc. Q3 FY18 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495018000055/0000354950-18-000055.txt",
+   "supports": "Q3 FY18: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2018 outlook"
+  },
+  "HD77": {
+   "published": "2019-02-26",
+   "filed": "accepted 2019-02-26 06:14 ET, before the open",
+   "title": "The Home Depot, Inc. Q4 FY18 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495019000003/0000354950-19-000003.txt",
+   "supports": "Q4 FY18: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2019 outlook, the full year"
+  },
+  "HD78": {
+   "published": "2019-05-21",
+   "filed": "accepted 2019-05-21 06:08 ET, before the open",
+   "title": "The Home Depot, Inc. Q1 FY19 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495019000020/0000354950-19-000020.txt",
+   "supports": "Q1 FY19: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2019 outlook"
+  },
+  "HD79": {
+   "published": "2019-08-20",
+   "filed": "accepted 2019-08-20 06:10 ET, before the open",
+   "title": "The Home Depot, Inc. Q2 FY19 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495019000054/0000354950-19-000054.txt",
+   "supports": "Q2 FY19: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2019 outlook"
+  },
+  "HD80": {
+   "published": "2019-11-19",
+   "filed": "accepted 2019-11-19 06:19 ET, before the open",
+   "title": "The Home Depot, Inc. Q3 FY19 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495019000061/0000354950-19-000061.txt",
+   "supports": "Q3 FY19: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2019 outlook"
+  },
+  "HD81": {
+   "published": "2020-02-25",
+   "filed": "accepted 2020-02-25 06:05 ET, before the open",
+   "title": "The Home Depot, Inc. Q4 FY19 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495020000010/0000354950-20-000010.txt",
+   "supports": "Q4 FY19: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2020 outlook, the full year"
+  },
+  "HD82": {
+   "published": "2020-05-19",
+   "filed": "accepted 2020-05-19 06:15 ET, before the open",
+   "title": "The Home Depot, Inc. Q1 FY20 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495020000031/0000354950-20-000031.txt",
+   "supports": "Q1 FY20: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2020 outlook"
+  },
+  "HD83": {
+   "published": "2020-08-18",
+   "filed": "accepted 2020-08-18 06:23 ET, before the open",
+   "title": "The Home Depot, Inc. Q2 FY20 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495020000059/0000354950-20-000059.txt",
+   "supports": "Q2 FY20: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2020 outlook"
+  },
+  "HD84": {
+   "published": "2020-11-17",
+   "filed": "accepted 2020-11-17 06:07 ET, before the open",
+   "title": "The Home Depot, Inc. Q3 FY20 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495020000094/0000354950-20-000094.txt",
+   "supports": "Q3 FY20: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2020 outlook"
+  },
+  "HD85": {
+   "published": "2021-02-23",
+   "filed": "accepted 2021-02-23 06:14 ET, before the open",
+   "title": "The Home Depot, Inc. Q4 FY20 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495021000052/0000354950-21-000052.txt",
+   "supports": "Q4 FY20: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2021 outlook, the full year"
+  },
+  "HD86": {
+   "published": "2021-05-18",
+   "filed": "accepted 2021-05-18 06:12 ET, before the open",
+   "title": "The Home Depot, Inc. Q1 FY21 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495021000121/0000354950-21-000121.txt",
+   "supports": "Q1 FY21: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2021 outlook"
+  },
+  "HD87": {
+   "published": "2021-08-17",
+   "filed": "accepted 2021-08-17 06:58 ET, before the open",
+   "title": "The Home Depot, Inc. Q2 FY21 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495021000181/0000354950-21-000181.txt",
+   "supports": "Q2 FY21: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2021 outlook"
+  },
+  "HD88": {
+   "published": "2021-11-16",
+   "filed": "accepted 2021-11-16 06:09 ET, before the open",
+   "title": "The Home Depot, Inc. Q3 FY21 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495021000216/0000354950-21-000216.txt",
+   "supports": "Q3 FY21: net sales, gross profit, operating income, comparable sales, transactions, ticket, inventories, diluted EPS, the fiscal 2021 outlook"
   }
  },
  "rule_t": {
@@ -2784,6 +2931,711 @@
    "groups_basis": "FY16 product categories (FY2016 10-K)",
    "dividend_annual": 3.56,
    "dividend_note": "$3.56 a year: $0.89 declared in the last quarter of FY16 (FY2016 10-K)"
+  },
+  {
+   "published": "2018-03-23",
+   "sources": [
+    "HD68",
+    "HD29",
+    "HD46",
+    "HD47",
+    "HD48",
+    "HD49"
+   ],
+   "company": "The Home Depot, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY17",
+   "why": "Home Depot: 'The Home Depot, Inc. is the world’s largest home improvement retailer'; 'Our financial performance depends significantly on the stability of the housing, residential construction and home improvement markets' (the FY2017 10-K's own words): a home improvement retailer whose demand follows housing and home improvement spending by its own account",
+   "why_theme_tail": true,
+   "fiscal_year_ends": {
+    "2017": "2018-01-28"
+   },
+   "eps_gaap": {
+    "2008": 1.37,
+    "2009": 1.55,
+    "2010": 2.01,
+    "2011": 2.47,
+    "2012": 3.0,
+    "2013": 3.76,
+    "2014": 4.71,
+    "2015": 5.46,
+    "2016": 6.45,
+    "2017": 7.29
+   },
+   "eps_normalized": {
+    "2008": 1.78,
+    "2009": 1.66,
+    "2010": 2.03,
+    "2011": 2.47,
+    "2012": 3.1,
+    "2013": 3.76,
+    "2014": 4.71,
+    "2015": 5.46,
+    "2016": 6.45,
+    "2017": 7.29
+   },
+   "eps_sources": {
+    "2008": "HD29",
+    "2009": "HD46",
+    "2010": "HD47",
+    "2011": "HD48",
+    "2012": "HD49",
+    "2013": "HD68",
+    "2014": "HD68",
+    "2015": "HD68",
+    "2016": "HD68",
+    "2017": "HD68"
+   },
+   "revenue_usd_b": {
+    "2008": 71.288,
+    "2009": 66.176,
+    "2010": 67.997,
+    "2011": 70.395,
+    "2012": 74.754,
+    "2013": 78.812,
+    "2014": 83.176,
+    "2015": 88.519,
+    "2016": 94.595,
+    "2017": 100.904
+   },
+   "diluted_shares_m": {
+    "2008": 1686.0,
+    "2009": 1692.0,
+    "2010": 1658.0,
+    "2011": 1570.0,
+    "2012": 1511.0,
+    "2013": 1434.0,
+    "2014": 1346.0,
+    "2015": 1283.0,
+    "2016": 1234.0,
+    "2017": 1184.0
+   },
+   "normalization": "diluted EPS from the five-year summaries of the FY2017, (2012) FY2016, (2011) FY2015, (2010) FY2014, (2009) FY2013 and (2008) FY2012 10-Ks, continuing operations; 2008 is the company's $1.78 excluding the rationalization charges and the write-down of its HD Supply investment ($1.37 reported); 2009 its $1.66 excluding the rationalization charges and the write-down of its HD Supply investment ($1.55 reported); 2010 its $2.03 excluding the charge for extending the guarantee of an HD Supply loan ($2.01 reported); 2012 its $3.10 excluding the charges for closing seven stores in China ($3.00 reported); 2014 is as reported, $0.15 from selling HD Supply shares and $0.02 of data breach costs included (the company gives their size, not a figure without them); 2015 as reported, $0.07 from selling HD Supply shares and $0.06 of data breach costs included; 2016 as reported, $0.02 of data breach costs included; 2017 as reported, $0.11 of tax charge from the Tax Act and $0.06 of a one-time bonus to hourly associates included",
+   "pe_window_start": null,
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 14.55,
+   "prev_fy_op_margin_note": "FY17 operating income $14,681M / net sales $100,904M (FY2017 10-K)",
+   "prev_fy_gross_margin": 34.05,
+   "prev_fy_sales_growth": 6.7,
+   "prev_fy_comps": 6.8,
+   "prev_fy_stores": "2,284 stores",
+   "tax_rate": 0.37,
+   "tax_note": "FY17 effective rate: provision $5,068M / pre-tax earnings $13,698M (FY2017 10-K)",
+   "net_interest_b": 0.983,
+   "net_interest_note": "FY17 interest and other, net (FY2017 10-K)",
+   "fcf_b": 10.134,
+   "fcf_label": "FY17",
+   "fcf_note": "net cash provided by operating activities $12,031M less capital expenditures $1,897M",
+   "cash_return_text": "$8.0 billion of shares repurchased in 2017",
+   "capital_quote": "we repurchased a total of 49.5 million shares of our common stock for $8.0 billion",
+   "business_line": "home improvement stores",
+   "groups": [
+    [
+     "Appliances",
+     8.147,
+     10.7
+    ],
+    [
+     "Building Materials",
+     7.342,
+     8.4
+    ],
+    [
+     "Décor",
+     3.057,
+     5.2
+    ],
+    [
+     "Electrical",
+     5.037,
+     10.4
+    ],
+    [
+     "Flooring",
+     7.078,
+     9.3
+    ],
+    [
+     "Hardware",
+     5.891,
+     4.7
+    ],
+    [
+     "Indoor Garden",
+     9.639,
+     4.7
+    ],
+    [
+     "Kitchen and Bath",
+     7.377,
+     2.7
+    ],
+    [
+     "Lighting",
+     4.409,
+     -0.3
+    ],
+    [
+     "Lumber",
+     7.79,
+     14.1
+    ],
+    [
+     "Millwork",
+     5.382,
+     4.7
+    ],
+    [
+     "Outdoor Garden",
+     7.03,
+     3.5
+    ],
+    [
+     "Paint",
+     7.99,
+     4.2
+    ],
+    [
+     "Plumbing",
+     7.356,
+     5.3
+    ],
+    [
+     "Tools",
+     7.379,
+     10.7
+    ]
+   ],
+   "groups_basis": "FY17 merchandising departments (FY2017 10-K)",
+   "dividend_annual": 4.12,
+   "dividend_note": "$4.12 a year: $1.03 a quarter, announced in February 2018 (FY2017 10-K)"
+  },
+  {
+   "published": "2019-03-29",
+   "sources": [
+    "HD69",
+    "HD46",
+    "HD47",
+    "HD48",
+    "HD49",
+    "HD68"
+   ],
+   "company": "The Home Depot, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY18",
+   "why": "Home Depot: 'The Home Depot, Inc. is the world’s largest home improvement retailer'; 'Our financial performance depends significantly on the stability of the housing and home improvement markets' (the FY2018 10-K's own words): a home improvement retailer whose demand follows housing and home improvement spending by its own account",
+   "why_theme_tail": true,
+   "fiscal_year_ends": {
+    "2017": "2018-01-28",
+    "2018": "2019-02-03"
+   },
+   "eps_gaap": {
+    "2009": 1.55,
+    "2010": 2.01,
+    "2011": 2.47,
+    "2012": 3.0,
+    "2013": 3.76,
+    "2014": 4.71,
+    "2015": 5.46,
+    "2016": 6.45,
+    "2017": 7.29,
+    "2018": 9.73
+   },
+   "eps_normalized": {
+    "2009": 1.66,
+    "2010": 2.03,
+    "2011": 2.47,
+    "2012": 3.1,
+    "2013": 3.76,
+    "2014": 4.71,
+    "2015": 5.46,
+    "2016": 6.45,
+    "2017": 7.29,
+    "2018": 9.73
+   },
+   "eps_sources": {
+    "2009": "HD46",
+    "2010": "HD47",
+    "2011": "HD48",
+    "2012": "HD49",
+    "2013": "HD68",
+    "2014": "HD69",
+    "2015": "HD69",
+    "2016": "HD69",
+    "2017": "HD69",
+    "2018": "HD69"
+   },
+   "revenue_usd_b": {
+    "2009": 66.176,
+    "2010": 67.997,
+    "2011": 70.395,
+    "2012": 74.754,
+    "2013": 78.812,
+    "2014": 83.176,
+    "2015": 88.519,
+    "2016": 94.595,
+    "2017": 100.904,
+    "2018": 108.203
+   },
+   "diluted_shares_m": {
+    "2009": 1692.0,
+    "2010": 1658.0,
+    "2011": 1570.0,
+    "2012": 1511.0,
+    "2013": 1434.0,
+    "2014": 1346.0,
+    "2015": 1283.0,
+    "2016": 1234.0,
+    "2017": 1184.0,
+    "2018": 1143.0
+   },
+   "normalization": "diluted EPS from the five-year summaries of the FY2018, (2013) FY2017, (2012) FY2016, (2011) FY2015, (2010) FY2014 and (2009) FY2013 10-Ks, continuing operations; 2009 its $1.66 excluding the rationalization charges and the write-down of its HD Supply investment ($1.55 reported); 2010 its $2.03 excluding the charge for extending the guarantee of an HD Supply loan ($2.01 reported); 2012 its $3.10 excluding the charges for closing seven stores in China ($3.00 reported); 2014 is as reported, $0.15 from selling HD Supply shares and $0.02 of data breach costs included (the company gives their size, not a figure without them); 2015 as reported, $0.07 from selling HD Supply shares and $0.06 of data breach costs included; 2016 as reported, $0.02 of data breach costs included; 2017 as reported, $0.11 of tax charge from the Tax Act and $0.06 of a one-time bonus to hourly associates included; 2018 as reported (53 weeks), $0.21 from the 53rd week and $0.16 of trade name impairment included",
+   "pe_window_start": null,
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 14.35,
+   "prev_fy_op_margin_note": "FY18 operating income $15,530M / net sales $108,203M (FY2018 10-K)",
+   "prev_fy_gross_margin": 34.34,
+   "prev_fy_sales_growth": 7.2,
+   "prev_fy_comps": 5.2,
+   "prev_fy_stores": "2,287 stores",
+   "tax_rate": 0.236,
+   "tax_note": "FY18 effective rate: provision $3,435M / pre-tax earnings $14,556M (FY2018 10-K)",
+   "net_interest_b": 0.974,
+   "net_interest_note": "FY18 interest and other, net (FY2018 10-K)",
+   "fcf_b": 10.596,
+   "fcf_label": "FY18",
+   "fcf_note": "net cash provided by operating activities $13,038M less capital expenditures $2,442M",
+   "cash_return_text": "$10.0 billion of shares repurchased in 2018",
+   "capital_quote": "we repurchased $10.0 billion of our common stock through ASR agreements and open market transactions",
+   "business_line": "home improvement stores",
+   "groups": [
+    [
+     "Appliances",
+     9.001,
+     10.5
+    ],
+    [
+     "Building Materials",
+     7.772,
+     6.9
+    ],
+    [
+     "Décor",
+     3.58,
+     12.8
+    ],
+    [
+     "Electrical",
+     5.576,
+     11.7
+    ],
+    [
+     "Flooring",
+     7.475,
+     7.1
+    ],
+    [
+     "Hardware",
+     6.194,
+     5.4
+    ],
+    [
+     "Indoor Garden",
+     10.438,
+     6.8
+    ],
+    [
+     "Kitchen and Bath",
+     7.721,
+     6.1
+    ],
+    [
+     "Lighting",
+     4.436,
+     -0.3
+    ],
+    [
+     "Lumber",
+     8.388,
+     7.7
+    ],
+    [
+     "Millwork",
+     5.743,
+     6.7
+    ],
+    [
+     "Outdoor Garden",
+     7.257,
+     3.8
+    ],
+    [
+     "Paint",
+     8.461,
+     5.7
+    ],
+    [
+     "Plumbing",
+     8.052,
+     8.2
+    ],
+    [
+     "Tools",
+     8.109,
+     10.3
+    ]
+   ],
+   "groups_basis": "FY18 merchandising departments (FY2018 10-K)",
+   "dividend_annual": 5.44,
+   "dividend_note": "$5.44 a year: $1.36 a quarter, announced in February 2019 (FY2018 10-K)"
+  },
+  {
+   "published": "2020-03-26",
+   "sources": [
+    "HD70",
+    "HD47",
+    "HD48",
+    "HD49",
+    "HD68",
+    "HD69"
+   ],
+   "company": "The Home Depot, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY19",
+   "why": "Home Depot: 'The Home Depot, Inc. is the world’s largest home improvement retailer'; 'Our financial performance depends significantly on the stability of the housing and home improvement markets' (the FY2019 10-K's own words): a home improvement retailer whose demand follows housing and home improvement spending by its own account",
+   "why_theme_tail": true,
+   "fiscal_year_ends": {
+    "2018": "2019-02-03",
+    "2019": "2020-02-02"
+   },
+   "eps_gaap": {
+    "2010": 2.01,
+    "2011": 2.47,
+    "2012": 3.0,
+    "2013": 3.76,
+    "2014": 4.71,
+    "2015": 5.46,
+    "2016": 6.45,
+    "2017": 7.29,
+    "2018": 9.73,
+    "2019": 10.25
+   },
+   "eps_normalized": {
+    "2010": 2.03,
+    "2011": 2.47,
+    "2012": 3.1,
+    "2013": 3.76,
+    "2014": 4.71,
+    "2015": 5.46,
+    "2016": 6.45,
+    "2017": 7.29,
+    "2018": 9.73,
+    "2019": 10.25
+   },
+   "eps_sources": {
+    "2010": "HD47",
+    "2011": "HD48",
+    "2012": "HD49",
+    "2013": "HD68",
+    "2014": "HD69",
+    "2015": "HD70",
+    "2016": "HD70",
+    "2017": "HD70",
+    "2018": "HD70",
+    "2019": "HD70"
+   },
+   "revenue_usd_b": {
+    "2010": 67.997,
+    "2011": 70.395,
+    "2012": 74.754,
+    "2013": 78.812,
+    "2014": 83.176,
+    "2015": 88.519,
+    "2016": 94.595,
+    "2017": 100.904,
+    "2018": 108.203,
+    "2019": 110.225
+   },
+   "diluted_shares_m": {
+    "2010": 1658.0,
+    "2011": 1570.0,
+    "2012": 1511.0,
+    "2013": 1434.0,
+    "2014": 1346.0,
+    "2015": 1283.0,
+    "2016": 1234.0,
+    "2017": 1184.0,
+    "2018": 1143.0,
+    "2019": 1097.0
+   },
+   "normalization": "diluted EPS from the five-year summaries of the FY2019, (2014) FY2018, (2013) FY2017, (2012) FY2016, (2011) FY2015 and (2010) FY2014 10-Ks, continuing operations; 2010 its $2.03 excluding the charge for extending the guarantee of an HD Supply loan ($2.01 reported); 2012 its $3.10 excluding the charges for closing seven stores in China ($3.00 reported); 2014 is as reported, $0.15 from selling HD Supply shares and $0.02 of data breach costs included (the company gives their size, not a figure without them); 2015 as reported, $0.07 from selling HD Supply shares and $0.06 of data breach costs included; 2016 as reported, $0.02 of data breach costs included; 2017 as reported, $0.11 of tax charge from the Tax Act and $0.06 of a one-time bonus to hourly associates included; 2018 as reported (53 weeks), $0.21 from the 53rd week and $0.16 of trade name impairment included; 2019 as reported, $0.17 of tax benefits included",
+   "pe_window_start": null,
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 14.37,
+   "prev_fy_op_margin_note": "FY19 operating income $15,843M / net sales $110,225M (FY2019 10-K)",
+   "prev_fy_gross_margin": 34.09,
+   "prev_fy_sales_growth": 1.9,
+   "prev_fy_comps": 3.5,
+   "prev_fy_stores": "2,291 stores",
+   "tax_rate": 0.236,
+   "tax_note": "FY19 effective rate: provision $3,473M / pre-tax earnings $14,715M (FY2019 10-K)",
+   "net_interest_b": 1.128,
+   "net_interest_note": "FY19 interest and other, net (FY2019 10-K)",
+   "fcf_b": 11.045,
+   "fcf_label": "FY19",
+   "fcf_note": "net cash provided by operating activities $13,723M less capital expenditures $2,678M",
+   "cash_return_text": "$7.0 billion of shares repurchased in 2019",
+   "capital_quote": "we repurchased $7.0 billion of our common stock through open market transactions and an ASR agreement",
+   "business_line": "home improvement stores",
+   "groups": [
+    [
+     "Appliances",
+     9.852,
+     9.1
+    ],
+    [
+     "Building Materials",
+     7.712,
+     -0.7
+    ],
+    [
+     "Décor/Storage",
+     3.758,
+     4.9
+    ],
+    [
+     "Electrical/Lighting",
+     9.844,
+     -1.0
+    ],
+    [
+     "Flooring",
+     7.443,
+     -0.7
+    ],
+    [
+     "Hardware",
+     6.381,
+     2.9
+    ],
+    [
+     "Indoor Garden",
+     10.989,
+     5.2
+    ],
+    [
+     "Kitchen and Bath",
+     7.717,
+     -0.1
+    ],
+    [
+     "Lumber",
+     7.894,
+     -5.9
+    ],
+    [
+     "Millwork",
+     5.757,
+     0.0
+    ],
+    [
+     "Outdoor Garden",
+     7.564,
+     4.2
+    ],
+    [
+     "Paint",
+     8.62,
+     2.1
+    ],
+    [
+     "Plumbing",
+     8.131,
+     1.4
+    ],
+    [
+     "Tools",
+     8.563,
+     5.3
+    ]
+   ],
+   "groups_basis": "FY19 merchandising departments (FY2019 10-K)",
+   "dividend_annual": 6.0,
+   "dividend_note": "$6.00 a year: $1.50 a quarter, announced in February 2020 (FY2019 10-K)"
+  },
+  {
+   "published": "2021-03-25",
+   "sources": [
+    "HD71",
+    "HD48",
+    "HD49",
+    "HD68",
+    "HD69",
+    "HD70"
+   ],
+   "company": "The Home Depot, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY20",
+   "why": "Home Depot: 'The Home Depot, Inc. is the world’s largest home improvement retailer'; 'Our financial performance depends significantly on the stability of the housing and home improvement markets' (the FY2020 10-K's own words): a home improvement retailer whose demand follows housing and home improvement spending by its own account",
+   "why_theme_tail": true,
+   "fiscal_year_ends": {
+    "2019": "2020-02-02",
+    "2020": "2021-01-31"
+   },
+   "eps_gaap": {
+    "2011": 2.47,
+    "2012": 3.0,
+    "2013": 3.76,
+    "2014": 4.71,
+    "2015": 5.46,
+    "2016": 6.45,
+    "2017": 7.29,
+    "2018": 9.73,
+    "2019": 10.25,
+    "2020": 11.94
+   },
+   "eps_normalized": {
+    "2011": 2.47,
+    "2012": 3.1,
+    "2013": 3.76,
+    "2014": 4.71,
+    "2015": 5.46,
+    "2016": 6.45,
+    "2017": 7.29,
+    "2018": 9.73,
+    "2019": 10.25,
+    "2020": 11.94
+   },
+   "eps_sources": {
+    "2011": "HD48",
+    "2012": "HD49",
+    "2013": "HD68",
+    "2014": "HD69",
+    "2015": "HD70",
+    "2016": "HD71",
+    "2017": "HD71",
+    "2018": "HD71",
+    "2019": "HD71",
+    "2020": "HD71"
+   },
+   "revenue_usd_b": {
+    "2011": 70.395,
+    "2012": 74.754,
+    "2013": 78.812,
+    "2014": 83.176,
+    "2015": 88.519,
+    "2016": 94.595,
+    "2017": 100.904,
+    "2018": 108.203,
+    "2019": 110.225,
+    "2020": 132.11
+   },
+   "diluted_shares_m": {
+    "2011": 1570.0,
+    "2012": 1511.0,
+    "2013": 1434.0,
+    "2014": 1346.0,
+    "2015": 1283.0,
+    "2016": 1234.0,
+    "2017": 1184.0,
+    "2018": 1143.0,
+    "2019": 1097.0,
+    "2020": 1078.0
+   },
+   "normalization": "diluted EPS from the five-year summaries of the FY2020, (2015) FY2019, (2014) FY2018, (2013) FY2017, (2012) FY2016 and (2011) FY2015 10-Ks; 2012 its $3.10 excluding the charges for closing seven stores in China ($3.00 reported); 2014 is as reported, $0.15 from selling HD Supply shares and $0.02 of data breach costs included (the company gives their size, not a figure without them); 2015 as reported, $0.07 from selling HD Supply shares and $0.06 of data breach costs included; 2016 as reported, $0.02 of data breach costs included; 2017 as reported, $0.11 of tax charge from the Tax Act and $0.06 of a one-time bonus to hourly associates included; 2018 as reported (53 weeks), $0.21 from the 53rd week and $0.16 of trade name impairment included; 2019 as reported, $0.17 of tax benefits included; 2020 as reported",
+   "pe_window_start": null,
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 13.84,
+   "prev_fy_op_margin_note": "FY20 operating income $18,278M / net sales $132,110M (FY2020 10-K)",
+   "prev_fy_gross_margin": 33.95,
+   "prev_fy_sales_growth": 19.9,
+   "prev_fy_comps": 19.7,
+   "prev_fy_stores": "2,296 stores",
+   "tax_rate": 0.2422,
+   "tax_note": "FY20 effective rate: provision $4,112M / pre-tax earnings $16,978M (FY2020 10-K)",
+   "net_interest_b": 1.3,
+   "net_interest_note": "FY20 interest and other, net (FY2020 10-K)",
+   "fcf_b": 16.376,
+   "fcf_label": "FY20",
+   "fcf_note": "net cash provided by operating activities $18,839M less capital expenditures $2,463M",
+   "cash_return_text": "$0.8 billion paid for share repurchases in 2020, suspended in March 2020",
+   "capital_quote": "We had cash payments of $791 million for share repurchases in the first quarter of fiscal 2020, until we suspended share repurchases in March 2020",
+   "business_line": "home improvement stores",
+   "groups": [
+    [
+     "Appliances",
+     11.86,
+     20.4
+    ],
+    [
+     "Building Materials",
+     8.682,
+     12.6
+    ],
+    [
+     "Décor/Storage",
+     4.872,
+     29.6
+    ],
+    [
+     "Electrical/Lighting",
+     11.173,
+     13.5
+    ],
+    [
+     "Flooring",
+     8.155,
+     9.6
+    ],
+    [
+     "Hardware",
+     7.656,
+     20.0
+    ],
+    [
+     "Indoor Garden",
+     14.296,
+     30.1
+    ],
+    [
+     "Kitchen and Bath",
+     8.465,
+     9.7
+    ],
+    [
+     "Lumber",
+     11.31,
+     43.3
+    ],
+    [
+     "Millwork",
+     6.46,
+     12.2
+    ],
+    [
+     "Outdoor Garden",
+     9.6,
+     26.9
+    ],
+    [
+     "Paint",
+     10.057,
+     16.7
+    ],
+    [
+     "Plumbing",
+     8.911,
+     9.6
+    ],
+    [
+     "Tools",
+     10.613,
+     23.9
+    ]
+   ],
+   "groups_basis": "FY20 merchandising departments (FY2020 10-K)",
+   "dividend_annual": 6.6,
+   "dividend_note": "$6.60 a year: $1.65 a quarter, announced in February 2021 (FY2020 10-K)"
   }
  ],
  "prints": [
@@ -5757,6 +6609,1111 @@
    "quotes": [
     "includes the impact of $8 billion of share repurchases for fiscal 2017"
    ]
+  },
+  {
+   "quarter": "Q4 FY17",
+   "fy": 2017,
+   "q": 4,
+   "published": "2018-02-20",
+   "source": "HD73",
+   "release": "February 20",
+   "release_time": "accepted 2018-02-20 06:11 ET, before the open",
+   "period_end": "2018-01-28",
+   "raw": {
+    "rev_m": 23883.0,
+    "rev_prior_m": 22207.0,
+    "gp_m": 8093.0,
+    "gp_prior_m": 7553.0,
+    "op_m": 3189.0,
+    "op_prior_m": 2927.0,
+    "margin_rev_m": 23883.0,
+    "margin_rev_prior_m": 22207.0,
+    "inv_m": 12748.0,
+    "inv_prior_m": 12549.0,
+    "diluted_shares_m": 1167.0,
+    "transactions_m": [
+     366.5,
+     359.2
+    ],
+    "ticket_usd": [
+     64.0,
+     60.65
+    ]
+   },
+   "sales_b": 23.883,
+   "sales_pct": 7.5,
+   "gross_margin": 33.89,
+   "gross_margin_bp": -12.6,
+   "op_margin": 13.35,
+   "op_margin_bp": 17.2,
+   "inventory_pct": 1.6,
+   "inventory_gap_pp": -5.9,
+   "comps_pct": 7.5,
+   "comps_note": "comparable sales +7.5%",
+   "volumes": "customer transactions 366.5M (+2.0%), average ticket $64.00 (+5.5%)",
+   "eps_q": 1.52,
+   "eps_q_prior": 1.44,
+   "diluted_shares_m": 1167.0,
+   "cash_b": 3.595,
+   "cash_return_text": "$8,000 million of shares repurchased in all of fiscal 2017, about $4.0 billion planned for fiscal 2018",
+   "next_print": "Q1 FY18 print (mid-to-late May)",
+   "eps_note": "with about $0.17 of tax charge from the Tax Cuts and Jobs Act and a one-time bonus to hourly associates in it",
+   "rows": [
+    "Net sales | 23,883 | 22,207 | 7.5% | 100,904 | 94,595 | 6.7%",
+    "Gross profit | 8,093 | 7,553 | 7.1 | 34,356 | 32,313 | 6.3",
+    "Operating income | 3,189 | 2,927 | 9.0 | 14,681 | 13,427 | 9.3",
+    "Diluted earnings per share | 1.52 | 1.44 | 5.6 | 7.29 | 6.45 | 13.0",
+    "Diluted weighted average common shares | 1,167 | 1,211 | (3.6 | )% | 1,184 | 1,234 | (4.1 | )%",
+    "Merchandise inventories | 12,748 | 12,549",
+    "Cash and cash equivalents | 3,595 | 2,538",
+    "Customer transactions | 366.5 | 359.2 | 2.0% | 1,578.6 | 1,544.0 | 2.2%",
+    "Average ticket (actual) | 64.00 | 60.65 | 5.5 | 63.06 | 60.35 | 4.5",
+    "Repurchases of common stock | (8,000) | (6,880)"
+   ],
+   "quotes": [
+    "Share repurchases of approximately $4.0 billion"
+   ],
+   "fy_actual": {
+    "fy": 2017,
+    "fy_label": "FY17",
+    "eps_normalized": 7.29,
+    "revenue_usd_b": 100.904,
+    "diluted_shares_m": 1184.0,
+    "normalization_note": "FY17 diluted EPS $7.29 as reported, about $0.17 of tax charge from the Tax Cuts and Jobs Act and one-time bonus included, from the Q4 FY17 release",
+    "op_margin": 14.55,
+    "op_margin_note": "FY17 operating income $14,681M / net sales $100,904M (Q4 FY17 release)",
+    "gross_margin": 34.05,
+    "sales_growth": 6.7,
+    "comps_pct": 6.8,
+    "stores": "2,284 stores",
+    "tax_rate": 0.37,
+    "tax_note": "FY17 effective rate: provision $5,068M / pre-tax $13,698M",
+    "net_interest_b": 0.983
+   },
+   "fy_gaap": {
+    "eps": 7.29,
+    "op_margin": 14.55,
+    "note": "FY17 operating income $14,681M / net sales $100,904M as reported (Q4 FY17 release)"
+   }
+  },
+  {
+   "quarter": "Q1 FY18",
+   "fy": 2018,
+   "q": 1,
+   "published": "2018-05-15",
+   "source": "HD74",
+   "release": "May 15",
+   "release_time": "accepted 2018-05-15 06:07 ET, before the open",
+   "period_end": "2018-04-29",
+   "raw": {
+    "rev_m": 24947.0,
+    "rev_prior_m": 23887.0,
+    "gp_m": 8617.0,
+    "gp_prior_m": 8292.0,
+    "op_m": 3381.0,
+    "op_prior_m": 3349.0,
+    "margin_rev_m": 24947.0,
+    "margin_rev_prior_m": 23935.0,
+    "inv_m": 14432.0,
+    "inv_prior_m": 13609.0,
+    "diluted_shares_m": 1158.0,
+    "transactions_m": [
+     375.9,
+     380.8
+    ],
+    "ticket_usd": [
+     66.02,
+     62.39
+    ],
+    "reported_m": {
+     "gp_prior_m": 8154.0,
+     "margin_rev_prior_m": 23887.0
+    }
+   },
+   "sales_b": 24.947,
+   "sales_pct": 4.4,
+   "gross_margin": 34.54,
+   "gross_margin_bp": -10.3,
+   "op_margin": 13.55,
+   "op_margin_bp": -43.9,
+   "inventory_pct": 6.0,
+   "inventory_gap_pp": 1.6,
+   "comps_pct": 4.2,
+   "comps_note": "comparable sales +4.2%",
+   "volumes": "customer transactions 375.9M (-1.3%), average ticket $66.02 (+5.8%)",
+   "eps_q": 2.08,
+   "eps_q_prior": 1.67,
+   "diluted_shares_m": 1158.0,
+   "cash_b": 3.599,
+   "cash_return_text": "$1,121 million of shares repurchased in the first quarter of fiscal 2018",
+   "next_print": "Q2 FY18 print (mid-August)",
+   "margin_note": "the year-ago margins are the release's pro forma figures on the new revenue standard (gross margin +40.6bp against the reported ones)",
+   "rows": [
+    "Net sales | 24,947 | 23,887 | 4.4%",
+    "Gross profit | 8,617 | 8,154 | 5.7",
+    "Operating income | 3,381 | 3,349 | 1.0",
+    "Diluted earnings per share | 2.08 | 1.67 | 24.6",
+    "Diluted weighted average common shares | 1,158 | 1,204 | (3.8 | )%",
+    "Merchandise inventories | 14,432 | 13,609 | 12,748",
+    "Cash and cash equivalents | 3,599 | 3,565 | 3,595",
+    "Customer transactions (in millions) | 375.9 | 380.8 | (1.3 | )%",
+    "Average ticket | 66.02 | 62.39 | 5.8",
+    "Repurchases of common stock | (1,121) | (1,289)"
+   ],
+   "quotes": []
+  },
+  {
+   "quarter": "Q2 FY18",
+   "fy": 2018,
+   "q": 2,
+   "published": "2018-08-14",
+   "source": "HD75",
+   "release": "August 14",
+   "release_time": "accepted 2018-08-14 06:07 ET, before the open",
+   "period_end": "2018-07-29",
+   "raw": {
+    "rev_m": 30463.0,
+    "rev_prior_m": 28108.0,
+    "gp_m": 10365.0,
+    "gp_prior_m": 9608.0,
+    "op_m": 4901.0,
+    "op_prior_m": 4463.0,
+    "margin_rev_m": 30463.0,
+    "margin_rev_prior_m": 28141.0,
+    "inv_m": 14044.0,
+    "inv_prior_m": 12868.0,
+    "diluted_shares_m": 1149.0,
+    "transactions_m": [
+     455.4,
+     441.8
+    ],
+    "ticket_usd": [
+     66.2,
+     63.05
+    ],
+    "reported_m": {
+     "gp_prior_m": 9461.0,
+     "margin_rev_prior_m": 28108.0
+    }
+   },
+   "sales_b": 30.463,
+   "sales_pct": 8.4,
+   "gross_margin": 34.02,
+   "gross_margin_bp": -11.7,
+   "op_margin": 16.09,
+   "op_margin_bp": 22.9,
+   "inventory_pct": 9.1,
+   "inventory_gap_pp": 0.7,
+   "comps_pct": 8.0,
+   "comps_note": "comparable sales +8.0%",
+   "volumes": "customer transactions 455.4M (+3.1%), average ticket $66.20 (+5.0%)",
+   "eps_q": 3.05,
+   "eps_q_prior": 2.25,
+   "diluted_shares_m": 1149.0,
+   "cash_b": 3.49,
+   "cash_return_text": "$3,121 million of shares repurchased in the first six months of fiscal 2018, $6 billion planned for the year",
+   "next_print": "Q3 FY18 print (mid-November)",
+   "margin_note": "the year-ago margins are the release's pro forma figures on the new revenue standard (gross margin +36.5bp against the reported ones)",
+   "rows": [
+    "Net sales | 30,463 | 28,108 | 8.4% | 55,410 | 51,995 | 6.6%",
+    "Gross profit | 10,365 | 9,461 | 9.6 | 18,982 | 17,615 | 7.8",
+    "Operating income | 4,901 | 4,463 | 9.8 | 8,282 | 7,812 | 6.0",
+    "Diluted earnings per share | 3.05 | 2.25 | 35.6 | 5.12 | 3.91 | 30.9",
+    "Diluted weighted average common shares | 1,149 | 1,189 | (3.4 | )% | 1,154 | 1,197 | (3.6 | )%",
+    "Merchandise inventories | 14,044 | 12,868 | 12,748",
+    "Cash and cash equivalents | 3,490 | 4,830 | 3,595",
+    "Customer transactions (in millions) | 455.4 | 441.8 | 3.1% | 831.2 | 822.6 | 1.1%",
+    "Average ticket | 66.20 | 63.05 | 5.0 | 66.12 | 62.74 | 5.4",
+    "Repurchases of common stock | (3,121) | (3,921)"
+   ],
+   "quotes": [
+    "includes $6 billion of share repurchases for fiscal 2018"
+   ]
+  },
+  {
+   "quarter": "Q3 FY18",
+   "fy": 2018,
+   "q": 3,
+   "published": "2018-11-13",
+   "source": "HD76",
+   "release": "November 13",
+   "release_time": "accepted 2018-11-13 06:18 ET, before the open",
+   "period_end": "2018-10-28",
+   "raw": {
+    "rev_m": 26302.0,
+    "rev_prior_m": 25026.0,
+    "gp_m": 9151.0,
+    "gp_prior_m": 8777.0,
+    "op_m": 3870.0,
+    "op_prior_m": 3680.0,
+    "margin_rev_m": 26302.0,
+    "margin_rev_prior_m": 25070.0,
+    "inv_m": 14754.0,
+    "inv_prior_m": 13419.0,
+    "diluted_shares_m": 1141.0,
+    "transactions_m": [
+     394.8,
+     389.5
+    ],
+    "ticket_usd": [
+     65.11,
+     62.84
+    ],
+    "reported_m": {
+     "gp_prior_m": 8648.0,
+     "margin_rev_prior_m": 25026.0
+    }
+   },
+   "sales_b": 26.302,
+   "sales_pct": 5.1,
+   "gross_margin": 34.79,
+   "gross_margin_bp": -21.8,
+   "op_margin": 14.71,
+   "op_margin_bp": 3.5,
+   "inventory_pct": 9.9,
+   "inventory_gap_pp": 4.8,
+   "comps_pct": 4.8,
+   "comps_note": "comparable sales +4.8%",
+   "volumes": "customer transactions 394.8M (+1.4%), average ticket $65.11 (+3.6%)",
+   "eps_q": 2.51,
+   "eps_q_prior": 1.84,
+   "diluted_shares_m": 1141.0,
+   "cash_b": 1.764,
+   "cash_return_text": "$5,518 million of shares repurchased in the first nine months of fiscal 2018, about $8 billion planned for the year",
+   "next_print": "Q4 FY18 print (late February)",
+   "margin_note": "the year-ago margins are the release's pro forma figures on the new revenue standard (gross margin +23.6bp against the reported ones)",
+   "rows": [
+    "Net sales | 26,302 | 25,026 | 5.1% | 81,712 | 77,021 | 6.1%",
+    "Gross profit | 9,151 | 8,648 | 5.8 | 28,133 | 26,263 | 7.1",
+    "Operating income | 3,870 | 3,680 | 5.2 | 12,152 | 11,492 | 5.7",
+    "Diluted earnings per share | 2.51 | 1.84 | 36.4 | 7.63 | 5.76 | 32.5",
+    "Diluted weighted average common shares | 1,141 | 1,174 | (2.8 | )% | 1,150 | 1,190 | (3.4 | )%",
+    "Merchandise inventories | 14,754 | 13,419 | 12,748",
+    "Cash and cash equivalents | 1,764 | 3,549 | 3,595",
+    "Customer transactions (in millions) | 394.8 | 389.5 | 1.4% | 1,226.0 | 1,212.0 | 1.2%",
+    "Average ticket | 65.11 | 62.84 | 3.6 | 65.79 | 62.78 | 4.8",
+    "Repurchases of common stock | (5,518) | (6,067)"
+   ],
+   "quotes": [
+    "Fiscal 2018 share repurchases of approximately $8 billion"
+   ]
+  },
+  {
+   "quarter": "Q4 FY18",
+   "fy": 2018,
+   "q": 4,
+   "published": "2019-02-26",
+   "source": "HD77",
+   "release": "February 26",
+   "release_time": "accepted 2019-02-26 06:14 ET, before the open",
+   "period_end": "2019-02-03",
+   "raw": {
+    "rev_m": 26491.0,
+    "rev_prior_m": 23883.0,
+    "gp_m": 9027.0,
+    "gp_prior_m": 8219.0,
+    "op_m": 3378.0,
+    "op_prior_m": 3189.0,
+    "margin_rev_m": 26491.0,
+    "margin_rev_prior_m": 23924.0,
+    "inv_m": 13925.0,
+    "inv_prior_m": 12748.0,
+    "diluted_shares_m": 1121.0,
+    "transactions_m": [
+     394.8,
+     366.5
+    ],
+    "ticket_usd": [
+     65.59,
+     64.0
+    ],
+    "reported_m": {
+     "gp_prior_m": 8093.0,
+     "margin_rev_prior_m": 23883.0
+    }
+   },
+   "sales_b": 26.491,
+   "sales_pct": 10.9,
+   "gross_margin": 34.08,
+   "gross_margin_bp": -27.9,
+   "op_margin": 12.75,
+   "op_margin_bp": -57.8,
+   "inventory_pct": 9.2,
+   "inventory_gap_pp": -1.7,
+   "comps_pct": 3.2,
+   "comps_note": "comparable sales +3.2% (the 14th week added about $1.7 billion to net sales; comparable sales leave it out)",
+   "volumes": "customer transactions 394.8M (+7.7%), average ticket $65.59 (+2.5%)",
+   "eps_q": 2.09,
+   "eps_q_prior": 1.52,
+   "diluted_shares_m": 1121.0,
+   "cash_b": 1.778,
+   "cash_return_text": "$9,963 million of shares repurchased in all of fiscal 2018, a new $15 billion authorization, about $5.0 billion of repurchases planned for fiscal 2019",
+   "next_print": "Q1 FY19 print (mid-to-late May)",
+   "margin_note": "the year-ago margins are the release's pro forma figures on the new revenue standard (gross margin +19.0bp against the reported ones); a $247 million impairment of Interline Brands trade names stays in the operating margin (no company figure without it)",
+   "eps_note": "with about $0.21 from the 14th week and $0.16 of trade name impairment in it",
+   "rows": [
+    "Net sales | 26,491 | 23,883 | 10.9% | 108,203 | 100,904 | 7.2%",
+    "Gross profit | 9,027 | 8,093 | 11.5 | 37,160 | 34,356 | 8.2",
+    "Operating income | 3,378 | 3,189 | 5.9 | 15,530 | 14,681 | 5.8",
+    "Diluted earnings per share | 2.09 | 1.52 | 37.5 | 9.73 | 7.29 | 33.5",
+    "Diluted weighted average common shares | 1,121 | 1,167 | (3.9 | )% | 1,143 | 1,184 | (3.5 | )%",
+    "Merchandise inventories | 13,925 | 12,748",
+    "Cash and cash equivalents | 1,778 | 3,595",
+    "Customer transactions (in millions) | 394.8 | 366.5 | 7.7% | 1,620.8 | 1,578.6 | 2.7%",
+    "Average ticket | 65.59 | 64.00 | 2.5 | 65.74 | 63.06 | 4.2",
+    "Repurchases of common stock | (9,963) | (8,000)"
+   ],
+   "quotes": [
+    "The board of directors also authorized a new $15 billion share repurchase program, replacing its previous authorization.",
+    "Share repurchases of approximately $5.0 billion"
+   ],
+   "fy_actual": {
+    "fy": 2018,
+    "fy_label": "FY18",
+    "eps_normalized": 9.73,
+    "revenue_usd_b": 108.203,
+    "diluted_shares_m": 1143.0,
+    "normalization_note": "FY18 diluted EPS $9.73 as reported (53 weeks), about $0.21 from the 53rd week and $0.16 of trade name impairment included, from the Q4 FY18 release",
+    "op_margin": 14.35,
+    "op_margin_note": "FY18 operating income $15,530M / net sales $108,203M (Q4 FY18 release)",
+    "gross_margin": 34.34,
+    "sales_growth": 7.2,
+    "comps_pct": 5.2,
+    "stores": "2,287 stores",
+    "tax_rate": 0.236,
+    "tax_note": "FY18 effective rate: provision $3,435M / pre-tax $14,556M",
+    "net_interest_b": 0.974
+   },
+   "fy_gaap": {
+    "eps": 9.73,
+    "op_margin": 14.35,
+    "note": "FY18 operating income $15,530M / net sales $108,203M as reported (Q4 FY18 release)"
+   }
+  },
+  {
+   "quarter": "Q1 FY19",
+   "fy": 2019,
+   "q": 1,
+   "published": "2019-05-21",
+   "source": "HD78",
+   "release": "May 21",
+   "release_time": "accepted 2019-05-21 06:08 ET, before the open",
+   "period_end": "2019-05-05",
+   "raw": {
+    "rev_m": 26381.0,
+    "rev_prior_m": 24947.0,
+    "gp_m": 9017.0,
+    "gp_prior_m": 8617.0,
+    "op_m": 3597.0,
+    "op_prior_m": 3381.0,
+    "margin_rev_m": 26381.0,
+    "margin_rev_prior_m": 24947.0,
+    "inv_m": 15495.0,
+    "inv_prior_m": 14432.0,
+    "diluted_shares_m": 1106.0,
+    "transactions_m": [
+     390.0,
+     375.9
+    ],
+    "ticket_usd": [
+     67.31,
+     66.02
+    ]
+   },
+   "sales_b": 26.381,
+   "sales_pct": 5.7,
+   "gross_margin": 34.18,
+   "gross_margin_bp": -36.1,
+   "op_margin": 13.63,
+   "op_margin_bp": 8.2,
+   "inventory_pct": 7.4,
+   "inventory_gap_pp": 1.7,
+   "comps_pct": 2.5,
+   "comps_note": "comparable sales +2.5% (part of the gap to net sales growth is the calendar shift after fiscal 2018's 53 weeks)",
+   "volumes": "customer transactions 390M (+3.8%), average ticket $67.31 (+2.0%)",
+   "eps_q": 2.27,
+   "eps_q_prior": 2.08,
+   "diluted_shares_m": 1106.0,
+   "cash_b": 1.882,
+   "cash_return_text": "$1,368 million of shares repurchased in the first quarter of fiscal 2019",
+   "next_print": "Q2 FY19 print (mid-August)",
+   "rows": [
+    "Net sales | 26,381 | 24,947 | 5.7%",
+    "Gross profit | 9,017 | 8,617 | 4.6",
+    "Operating income | 3,597 | 3,381 | 6.4",
+    "Diluted earnings per share | 2.27 | 2.08 | 9.1",
+    "Diluted weighted average common shares | 1,106 | 1,158 | (4.5 | )%",
+    "Merchandise inventories | 15,495 | 14,432 | 13,925",
+    "Cash and cash equivalents | 1,882 | 3,599 | 1,778",
+    "Customer transactions (in millions) | 390.0 | 375.9 | 3.8%",
+    "Average ticket | 67.31 | 66.02 | 2.0",
+    "Repurchases of common stock | (1,368) | (1,121)"
+   ],
+   "quotes": []
+  },
+  {
+   "quarter": "Q2 FY19",
+   "fy": 2019,
+   "q": 2,
+   "published": "2019-08-20",
+   "source": "HD79",
+   "release": "August 20",
+   "release_time": "accepted 2019-08-20 06:10 ET, before the open",
+   "period_end": "2019-08-04",
+   "raw": {
+    "rev_m": 30839.0,
+    "rev_prior_m": 30463.0,
+    "gp_m": 10432.0,
+    "gp_prior_m": 10365.0,
+    "op_m": 4896.0,
+    "op_prior_m": 4901.0,
+    "margin_rev_m": 30839.0,
+    "margin_rev_prior_m": 30463.0,
+    "inv_m": 14741.0,
+    "inv_prior_m": 14044.0,
+    "diluted_shares_m": 1099.0,
+    "transactions_m": [
+     455.5,
+     455.4
+    ],
+    "ticket_usd": [
+     67.31,
+     66.2
+    ]
+   },
+   "sales_b": 30.839,
+   "sales_pct": 1.2,
+   "gross_margin": 33.83,
+   "gross_margin_bp": -19.8,
+   "op_margin": 15.88,
+   "op_margin_bp": -21.2,
+   "inventory_pct": 5.0,
+   "inventory_gap_pp": 3.8,
+   "comps_pct": 3.0,
+   "comps_note": "comparable sales +3.0% (part of the gap to net sales growth is the calendar shift after fiscal 2018's 53 weeks)",
+   "volumes": "customer transactions 455.5M (+0.0%), average ticket $67.31 (+1.7%)",
+   "eps_q": 3.17,
+   "eps_q_prior": 3.05,
+   "diluted_shares_m": 1099.0,
+   "cash_b": 2.547,
+   "cash_return_text": "$2,619 million of shares repurchased in the first six months of fiscal 2019",
+   "next_print": "Q3 FY19 print (mid-November)",
+   "rows": [
+    "Net sales | 30,839 | 30,463 | 1.2% | 57,220 | 55,410 | 3.3%",
+    "Gross profit | 10,432 | 10,365 | 0.6 | 19,449 | 18,982 | 2.5",
+    "Operating income | 4,896 | 4,901 | (0.1) | 8,493 | 8,282 | 2.5",
+    "Diluted earnings per share | 3.17 | 3.05 | 3.9 | 5.43 | 5.12 | 6.1",
+    "Diluted weighted average common shares | 1,099 | 1,149 | (4.4 | )% | 1,103 | 1,154 | (4.4 | )%",
+    "Merchandise inventories | 14,741 | 14,044 | 13,925",
+    "Cash and cash equivalents | 2,547 | 3,490 | 1,778",
+    "Customer transactions (in millions) | 455.5 | 455.4 | —% | 845.5 | 831.2 | 1.7%",
+    "Average ticket | 67.31 | 66.20 | 1.7 | 67.31 | 66.12 | 1.8",
+    "Repurchases of common stock | (2,619) | (3,121)"
+   ],
+   "quotes": []
+  },
+  {
+   "quarter": "Q3 FY19",
+   "fy": 2019,
+   "q": 3,
+   "published": "2019-11-19",
+   "source": "HD80",
+   "release": "November 19",
+   "release_time": "accepted 2019-11-19 06:19 ET, before the open",
+   "period_end": "2019-11-03",
+   "raw": {
+    "rev_m": 27223.0,
+    "rev_prior_m": 26302.0,
+    "gp_m": 9387.0,
+    "gp_prior_m": 9151.0,
+    "op_m": 3947.0,
+    "op_prior_m": 3870.0,
+    "margin_rev_m": 27223.0,
+    "margin_rev_prior_m": 26302.0,
+    "inv_m": 15711.0,
+    "inv_prior_m": 14754.0,
+    "diluted_shares_m": 1094.0,
+    "transactions_m": [
+     400.9,
+     394.8
+    ],
+    "ticket_usd": [
+     66.36,
+     65.11
+    ]
+   },
+   "sales_b": 27.223,
+   "sales_pct": 3.5,
+   "gross_margin": 34.48,
+   "gross_margin_bp": -31.0,
+   "op_margin": 14.5,
+   "op_margin_bp": -21.5,
+   "inventory_pct": 6.5,
+   "inventory_gap_pp": 3.0,
+   "comps_pct": 3.6,
+   "comps_note": "comparable sales +3.6%",
+   "volumes": "customer transactions 400.9M (+1.5%), average ticket $66.36 (+1.9%)",
+   "eps_q": 2.53,
+   "eps_q_prior": 2.51,
+   "diluted_shares_m": 1094.0,
+   "cash_b": 2.193,
+   "cash_return_text": "$3,909 million of shares repurchased in the first nine months of fiscal 2019",
+   "next_print": "Q4 FY19 print (late February)",
+   "rows": [
+    "Net sales | 27,223 | 26,302 | 3.5% | 84,443 | 81,712 | 3.3%",
+    "Gross profit | 9,387 | 9,151 | 2.6 | 28,836 | 28,133 | 2.5",
+    "Operating income | 3,947 | 3,870 | 2.0 | 12,440 | 12,152 | 2.4",
+    "Diluted earnings per share | 2.53 | 2.51 | 0.8 | 7.96 | 7.63 | 4.3",
+    "Diluted weighted average common shares | 1,094 | 1,141 | (4.1 | )% | 1,100 | 1,150 | (4.3 | )%",
+    "Merchandise inventories | 15,711 | 14,754 | 13,925",
+    "Cash and cash equivalents | 2,193 | 1,764 | 1,778",
+    "Customer transactions (in millions) | 400.9 | 394.8 | 1.5% | 1,246.4 | 1,226.0 | 1.7%",
+    "Average ticket | 66.36 | 65.11 | 1.9 | 67.00 | 65.79 | 1.8",
+    "Repurchases of common stock | (3,909) | (5,518)"
+   ],
+   "quotes": []
+  },
+  {
+   "quarter": "Q4 FY19",
+   "fy": 2019,
+   "q": 4,
+   "published": "2020-02-25",
+   "source": "HD81",
+   "release": "February 25",
+   "release_time": "accepted 2020-02-25 06:05 ET, before the open",
+   "period_end": "2020-02-02",
+   "raw": {
+    "rev_m": 25782.0,
+    "rev_prior_m": 26491.0,
+    "gp_m": 8736.0,
+    "gp_prior_m": 9027.0,
+    "op_m": 3403.0,
+    "op_prior_m": 3378.0,
+    "margin_rev_m": 25782.0,
+    "margin_rev_prior_m": 26491.0,
+    "inv_m": 14531.0,
+    "inv_prior_m": 13925.0,
+    "diluted_shares_m": 1088.0,
+    "transactions_m": [
+     369.6,
+     394.8
+    ],
+    "ticket_usd": [
+     68.29,
+     65.59
+    ]
+   },
+   "sales_b": 25.782,
+   "sales_pct": -2.7,
+   "gross_margin": 33.88,
+   "gross_margin_bp": -19.2,
+   "op_margin": 13.2,
+   "op_margin_bp": 44.8,
+   "inventory_pct": 4.4,
+   "inventory_gap_pp": 7.1,
+   "comps_pct": 5.2,
+   "comps_note": "comparable sales +5.2% (the year-ago quarter had a 14th week, about $1.7 billion of net sales)",
+   "volumes": "customer transactions 369.6M (-6.4%), average ticket $68.29 (+4.1%)",
+   "eps_q": 2.28,
+   "eps_q_prior": 2.09,
+   "diluted_shares_m": 1088.0,
+   "cash_b": 2.133,
+   "cash_return_text": "$6,965 million of shares repurchased in all of fiscal 2019, at least $5.0 billion planned for fiscal 2020",
+   "next_print": "Q1 FY20 print (mid-to-late May)",
+   "eps_note": "against a year-ago quarter with about $0.21 from its 14th week",
+   "rows": [
+    "Net sales | 25,782 | 26,491 | (2.7 | )% | 110,225 | 108,203 | 1.9%",
+    "Gross profit | 8,736 | 9,027 | (3.2) | 37,572 | 37,160 | 1.1",
+    "Operating income | 3,403 | 3,378 | 0.7 | 15,843 | 15,530 | 2.0",
+    "Diluted earnings per share | 2.28 | 2.09 | 9.1 | 10.25 | 9.73 | 5.3",
+    "Diluted weighted average common shares | 1,088 | 1,121 | (2.9 | )% | 1,097 | 1,143 | (4.0 | )%",
+    "Merchandise inventories | 14,531 | 13,925",
+    "Cash and cash equivalents | 2,133 | 1,778",
+    "Customer transactions (in millions) | 369.6 | 394.8 | (6.4 | )% | 1,616.0 | 1,620.8 | (0.3 | )%",
+    "Average ticket | 68.29 | 65.59 | 4.1 | 67.30 | 65.74 | 2.4",
+    "Repurchases of common stock | (6,965) | (9,963)"
+   ],
+   "quotes": [
+    "Share repurchases of at least $5.0 billion"
+   ],
+   "fy_actual": {
+    "fy": 2019,
+    "fy_label": "FY19",
+    "eps_normalized": 10.25,
+    "revenue_usd_b": 110.225,
+    "diluted_shares_m": 1097.0,
+    "normalization_note": "FY19 diluted EPS $10.25 as reported, from the Q4 FY19 release",
+    "op_margin": 14.37,
+    "op_margin_note": "FY19 operating income $15,843M / net sales $110,225M (Q4 FY19 release)",
+    "gross_margin": 34.09,
+    "sales_growth": 1.9,
+    "comps_pct": 3.5,
+    "stores": "2,291 stores",
+    "tax_rate": 0.236,
+    "tax_note": "FY19 effective rate: provision $3,473M / pre-tax $14,715M",
+    "net_interest_b": 1.128
+   },
+   "fy_gaap": {
+    "eps": 10.25,
+    "op_margin": 14.37,
+    "note": "FY19 operating income $15,843M / net sales $110,225M as reported (Q4 FY19 release)"
+   }
+  },
+  {
+   "quarter": "Q1 FY20",
+   "fy": 2020,
+   "q": 1,
+   "published": "2020-05-19",
+   "source": "HD82",
+   "release": "May 19",
+   "release_time": "accepted 2020-05-19 06:15 ET, before the open",
+   "period_end": "2020-05-03",
+   "raw": {
+    "rev_m": 28260.0,
+    "rev_prior_m": 26381.0,
+    "gp_m": 9625.0,
+    "gp_prior_m": 9017.0,
+    "op_m": 3276.0,
+    "op_prior_m": 3597.0,
+    "margin_rev_m": 28260.0,
+    "margin_rev_prior_m": 26381.0,
+    "inv_m": 14989.0,
+    "inv_prior_m": 15495.0,
+    "diluted_shares_m": 1077.0,
+    "transactions_m": [
+     374.8,
+     390.0
+    ],
+    "ticket_usd": [
+     74.7,
+     67.31
+    ]
+   },
+   "sales_b": 28.26,
+   "sales_pct": 7.1,
+   "gross_margin": 34.06,
+   "gross_margin_bp": -12.1,
+   "op_margin": 11.59,
+   "op_margin_bp": -204.2,
+   "inventory_pct": -3.3,
+   "inventory_gap_pp": -10.4,
+   "comps_pct": 6.4,
+   "comps_note": "comparable sales +6.4%",
+   "volumes": "customer transactions 374.8M (-3.9%), average ticket $74.70 (+11.0%)",
+   "eps_q": 2.08,
+   "eps_q_prior": 2.27,
+   "diluted_shares_m": 1077.0,
+   "cash_b": 8.696,
+   "cash_return_text": "$791 million of shares repurchased in the first quarter of fiscal 2020",
+   "next_print": "Q2 FY20 print (mid-August)",
+   "margin_note": "about $850 million of expanded pay and benefits for associates in the pandemic stay in the operating margin (no company figure without them)",
+   "eps_note": "with $0.60 of that cost in it",
+   "rows": [
+    "Net sales | 28,260 | 26,381 | 7.1%",
+    "Gross profit | 9,625 | 9,017 | 6.7",
+    "Operating income | 3,276 | 3,597 | (8.9)",
+    "Diluted earnings per share | 2.08 | 2.27 | (8.4)",
+    "Diluted weighted average common shares | 1,077 | 1,106 | (2.6)%",
+    "Merchandise inventories | 14,989 | 15,495 | 14,531",
+    "Cash and cash equivalents | 8,696 | 1,882 | 2,133",
+    "Customer transactions (in millions) | 374.8 | 390.0 | (3.9)%",
+    "Average ticket | 74.70 | 67.31 | 11.0",
+    "Repurchases of common stock | (791) | (1,368)"
+   ],
+   "quotes": []
+  },
+  {
+   "quarter": "Q2 FY20",
+   "fy": 2020,
+   "q": 2,
+   "published": "2020-08-18",
+   "source": "HD83",
+   "release": "August 18",
+   "release_time": "accepted 2020-08-18 06:23 ET, before the open",
+   "period_end": "2020-08-02",
+   "raw": {
+    "rev_m": 38053.0,
+    "rev_prior_m": 30839.0,
+    "gp_m": 12941.0,
+    "gp_prior_m": 10432.0,
+    "op_m": 6067.0,
+    "op_prior_m": 4896.0,
+    "margin_rev_m": 38053.0,
+    "margin_rev_prior_m": 30839.0,
+    "inv_m": 13498.0,
+    "inv_prior_m": 14741.0,
+    "diluted_shares_m": 1077.0,
+    "transactions_m": [
+     511.5,
+     455.5
+    ],
+    "ticket_usd": [
+     74.12,
+     67.31
+    ]
+   },
+   "sales_b": 38.053,
+   "sales_pct": 23.4,
+   "gross_margin": 34.01,
+   "gross_margin_bp": 18.1,
+   "op_margin": 15.94,
+   "op_margin_bp": 6.8,
+   "inventory_pct": -8.4,
+   "inventory_gap_pp": -31.8,
+   "comps_pct": 23.4,
+   "comps_note": "comparable sales +23.4%",
+   "volumes": "customer transactions 511.5M (+12.3%), average ticket $74.12 (+10.1%)",
+   "eps_q": 4.02,
+   "eps_q_prior": 3.17,
+   "diluted_shares_m": 1077.0,
+   "cash_b": 14.139,
+   "cash_return_text": "$791 million of shares repurchased in the first six months of fiscal 2020",
+   "next_print": "Q3 FY20 print (mid-November)",
+   "margin_note": "about $480 million of additional benefits for associates stay in the operating margin (no company figure without them)",
+   "rows": [
+    "Net sales | 38,053 | 30,839 | 23.4% | 66,313 | 57,220 | 15.9%",
+    "Gross profit | 12,941 | 10,432 | 24.1 | 22,566 | 19,449 | 16.0",
+    "Operating income | 6,067 | 4,896 | 23.9 | 9,343 | 8,493 | 10.0",
+    "Diluted earnings per share | 4.02 | 3.17 | 26.8 | 6.11 | 5.43 | 12.5",
+    "Diluted weighted average common shares | 1,077 | 1,099 | (2.0)% | 1,077 | 1,103 | (2.4)%",
+    "Merchandise inventories | 13,498 | 14,741 | 14,531",
+    "Cash and cash equivalents | 14,139 | 2,547 | 2,133",
+    "Customer transactions (in millions) | 511.5 | 455.5 | 12.3% | 886.3 | 845.5 | 4.8%",
+    "Average ticket | 74.12 | 67.31 | 10.1 | 74.37 | 67.31 | 10.5",
+    "Repurchases of common stock | (791) | (2,619)"
+   ],
+   "quotes": []
+  },
+  {
+   "quarter": "Q3 FY20",
+   "fy": 2020,
+   "q": 3,
+   "published": "2020-11-17",
+   "source": "HD84",
+   "release": "November 17",
+   "release_time": "accepted 2020-11-17 06:07 ET, before the open",
+   "period_end": "2020-11-01",
+   "raw": {
+    "rev_m": 33536.0,
+    "rev_prior_m": 27223.0,
+    "gp_m": 11456.0,
+    "gp_prior_m": 9387.0,
+    "op_m": 4852.0,
+    "op_prior_m": 3947.0,
+    "margin_rev_m": 33536.0,
+    "margin_rev_prior_m": 27223.0,
+    "inv_m": 16155.0,
+    "inv_prior_m": 15711.0,
+    "diluted_shares_m": 1078.0,
+    "transactions_m": [
+     453.2,
+     400.9
+    ],
+    "ticket_usd": [
+     72.98,
+     66.36
+    ]
+   },
+   "sales_b": 33.536,
+   "sales_pct": 23.2,
+   "gross_margin": 34.16,
+   "gross_margin_bp": -32.2,
+   "op_margin": 14.47,
+   "op_margin_bp": -3.1,
+   "inventory_pct": 2.8,
+   "inventory_gap_pp": -20.4,
+   "comps_pct": 24.1,
+   "comps_note": "comparable sales +24.1%",
+   "volumes": "customer transactions 453.2M (+13.0%), average ticket $72.98 (+10.0%)",
+   "eps_q": 3.18,
+   "eps_q_prior": 2.53,
+   "diluted_shares_m": 1078.0,
+   "cash_b": 14.652,
+   "cash_return_text": "$791 million of shares repurchased in the first nine months of fiscal 2020, an agreement to buy HD Supply for about $8 billion, to be funded with cash and debt",
+   "next_print": "Q4 FY20 print (late February)",
+   "extra_sources": [
+    "HD72"
+   ],
+   "rows": [
+    "Net sales | 33,536 | 27,223 | 23.2% | 99,849 | 84,443 | 18.2%",
+    "Gross profit | 11,456 | 9,387 | 22.0 | 34,022 | 28,836 | 18.0",
+    "Operating income | 4,852 | 3,947 | 22.9 | 14,195 | 12,440 | 14.1",
+    "Diluted earnings per share | 3.18 | 2.53 | 25.7 | 9.28 | 7.96 | 16.6",
+    "Diluted weighted average common shares | 1,078 | 1,094 | (1.5)% | 1,078 | 1,100 | (2.0)%",
+    "Merchandise inventories | 16,155 | 15,711 | 14,531",
+    "Cash and cash equivalents | 14,652 | 2,193 | 2,133",
+    "Customer transactions (in millions) | 453.2 | 400.9 | 13.0% | 1,339.5 | 1,246.4 | 7.5%",
+    "Average ticket | 72.98 | 66.36 | 10.0 | 73.90 | 67.00 | 10.3",
+    "Repurchases of common stock | (791) | (3,909)"
+   ],
+   "quotes": []
+  },
+  {
+   "quarter": "Q4 FY20",
+   "fy": 2020,
+   "q": 4,
+   "published": "2021-02-23",
+   "source": "HD85",
+   "release": "February 23",
+   "release_time": "accepted 2021-02-23 06:14 ET, before the open",
+   "period_end": "2021-01-31",
+   "raw": {
+    "rev_m": 32261.0,
+    "rev_prior_m": 25782.0,
+    "gp_m": 10831.0,
+    "gp_prior_m": 8736.0,
+    "op_m": 4083.0,
+    "op_prior_m": 3403.0,
+    "margin_rev_m": 32261.0,
+    "margin_rev_prior_m": 25782.0,
+    "inv_m": 16627.0,
+    "inv_prior_m": 14531.0,
+    "diluted_shares_m": 1078.0,
+    "transactions_m": [
+     416.8,
+     369.6
+    ],
+    "ticket_usd": [
+     75.69,
+     68.29
+    ]
+   },
+   "sales_b": 32.261,
+   "sales_pct": 25.1,
+   "gross_margin": 33.57,
+   "gross_margin_bp": -31.1,
+   "op_margin": 12.66,
+   "op_margin_bp": -54.3,
+   "inventory_pct": 14.4,
+   "inventory_gap_pp": -10.7,
+   "comps_pct": 24.5,
+   "comps_note": "comparable sales +24.5% (net sales include HD Supply, acquired on December 24, 2020; the transaction and ticket figures don't)",
+   "volumes": "customer transactions 416.8M (+12.8%), average ticket $75.69 (+10.8%)",
+   "eps_q": 2.65,
+   "eps_q_prior": 2.28,
+   "diluted_shares_m": 1078.0,
+   "cash_b": 7.895,
+   "cash_return_text": "$791 million of shares repurchased in all of fiscal 2020",
+   "next_print": "Q1 FY21 print (mid-to-late May)",
+   "eps_note": "with $0.09 of costs of buying HD Supply in it",
+   "rows": [
+    "Net sales | 32,261 | 25,782 | 25.1% | 132,110 | 110,225 | 19.9%",
+    "Gross profit | 10,831 | 8,736 | 24.0 | 44,853 | 37,572 | 19.4",
+    "Operating income | 4,083 | 3,403 | 20.0 | 18,278 | 15,843 | 15.4",
+    "Diluted earnings per share | 2.65 | 2.28 | 16.2 | 11.94 | 10.25 | 16.5",
+    "Diluted weighted average common shares | 1,078 | 1,088 | (0.9)% | 1,078 | 1,097 | (1.7)%",
+    "Merchandise inventories | 16,627 | 14,531",
+    "Cash and cash equivalents | 7,895 | 2,133",
+    "Customer transactions (in millions) | 416.8 | 369.6 | 12.8% | 1,756.3 | 1,616.0 | 8.7%",
+    "Average ticket | 75.69 | 68.29 | 10.8 | 74.32 | 67.30 | 10.4",
+    "Repurchases of common stock | (791) | (6,965)"
+   ],
+   "quotes": [],
+   "fy_actual": {
+    "fy": 2020,
+    "fy_label": "FY20",
+    "eps_normalized": 11.94,
+    "revenue_usd_b": 132.11,
+    "diluted_shares_m": 1078.0,
+    "normalization_note": "FY20 diluted EPS $11.94 as reported, $0.09 of costs of buying HD Supply included, from the Q4 FY20 release",
+    "op_margin": 13.84,
+    "op_margin_note": "FY20 operating income $18,278M / net sales $132,110M (Q4 FY20 release)",
+    "gross_margin": 33.95,
+    "sales_growth": 19.9,
+    "comps_pct": 19.7,
+    "stores": "2,296 stores",
+    "tax_rate": 0.2422,
+    "tax_note": "FY20 effective rate: provision $4,112M / pre-tax $16,978M",
+    "net_interest_b": 1.3
+   },
+   "fy_gaap": {
+    "eps": 11.94,
+    "op_margin": 13.84,
+    "note": "FY20 operating income $18,278M / net sales $132,110M as reported (Q4 FY20 release)"
+   }
+  },
+  {
+   "quarter": "Q1 FY21",
+   "fy": 2021,
+   "q": 1,
+   "published": "2021-05-18",
+   "source": "HD86",
+   "release": "May 18",
+   "release_time": "accepted 2021-05-18 06:12 ET, before the open",
+   "period_end": "2021-05-02",
+   "raw": {
+    "rev_m": 37500.0,
+    "rev_prior_m": 28260.0,
+    "gp_m": 12742.0,
+    "gp_prior_m": 9625.0,
+    "op_m": 5781.0,
+    "op_prior_m": 3276.0,
+    "margin_rev_m": 37500.0,
+    "margin_rev_prior_m": 28260.0,
+    "inv_m": 19178.0,
+    "inv_prior_m": 14989.0,
+    "diluted_shares_m": 1075.0,
+    "transactions_m": [
+     447.2,
+     374.8
+    ],
+    "ticket_usd": [
+     82.37,
+     74.7
+    ]
+   },
+   "sales_b": 37.5,
+   "sales_pct": 32.7,
+   "gross_margin": 33.98,
+   "gross_margin_bp": -8.0,
+   "op_margin": 15.42,
+   "op_margin_bp": 382.4,
+   "inventory_pct": 27.9,
+   "inventory_gap_pp": -4.8,
+   "comps_pct": 31.0,
+   "comps_note": "comparable sales +31.0% (net sales include HD Supply, acquired on December 24, 2020; the transaction and ticket figures don't)",
+   "volumes": "customer transactions 447.2M (+19.3%), average ticket $82.37 (+10.3%)",
+   "eps_q": 3.86,
+   "eps_q_prior": 2.08,
+   "diluted_shares_m": 1075.0,
+   "cash_b": 6.648,
+   "cash_return_text": "$3,788 million of shares repurchased in the first quarter of fiscal 2021",
+   "next_print": "Q2 FY21 print (mid-August)",
+   "rows": [
+    "Net sales | 37,500 | 28,260 | 32.7%",
+    "Gross profit | 12,742 | 9,625 | 32.4",
+    "Operating income | 5,781 | 3,276 | 76.5",
+    "Diluted earnings per share | 3.86 | 2.08 | 85.6",
+    "Diluted weighted average common shares | 1,075 | 1,077 | (0.2)%",
+    "Merchandise inventories | 19,178 | 14,989 | 16,627",
+    "Cash and cash equivalents | 6,648 | 8,696 | 7,895",
+    "Customer transactions (in millions) | 447.2 | 374.8 | 19.3%",
+    "Average ticket | 82.37 | 74.70 | 10.3",
+    "Repurchases of common stock | (3,788) | (791)"
+   ],
+   "quotes": []
+  },
+  {
+   "quarter": "Q2 FY21",
+   "fy": 2021,
+   "q": 2,
+   "published": "2021-08-17",
+   "source": "HD87",
+   "release": "August 17",
+   "release_time": "accepted 2021-08-17 06:58 ET, before the open",
+   "period_end": "2021-08-01",
+   "raw": {
+    "rev_m": 41118.0,
+    "rev_prior_m": 38053.0,
+    "gp_m": 13665.0,
+    "gp_prior_m": 12941.0,
+    "op_m": 6639.0,
+    "op_prior_m": 6067.0,
+    "margin_rev_m": 41118.0,
+    "margin_rev_prior_m": 38053.0,
+    "inv_m": 18909.0,
+    "inv_prior_m": 13498.0,
+    "diluted_shares_m": 1062.0,
+    "transactions_m": [
+     481.7,
+     511.5
+    ],
+    "ticket_usd": [
+     82.48,
+     74.12
+    ]
+   },
+   "sales_b": 41.118,
+   "sales_pct": 8.1,
+   "gross_margin": 33.23,
+   "gross_margin_bp": -77.4,
+   "op_margin": 16.15,
+   "op_margin_bp": 20.3,
+   "inventory_pct": 40.1,
+   "inventory_gap_pp": 32.0,
+   "comps_pct": 4.5,
+   "comps_note": "comparable sales +4.5% (net sales include HD Supply, acquired on December 24, 2020; the transaction and ticket figures don't)",
+   "volumes": "customer transactions 481.7M (-5.8%), average ticket $82.48 (+11.3%)",
+   "eps_q": 4.53,
+   "eps_q_prior": 4.02,
+   "diluted_shares_m": 1062.0,
+   "cash_b": 4.566,
+   "cash_return_text": "$6,905 million of shares repurchased in the first six months of fiscal 2021",
+   "next_print": "Q3 FY21 print (mid-November)",
+   "rows": [
+    "Net sales | 41,118 | 38,053 | 8.1% | 78,618 | 66,313 | 18.6%",
+    "Gross profit | 13,665 | 12,941 | 5.6 | 26,407 | 22,566 | 17.0",
+    "Operating income | 6,639 | 6,067 | 9.4 | 12,420 | 9,343 | 32.9",
+    "Diluted earnings per share | 4.53 | 4.02 | 12.7 | 8.38 | 6.11 | 37.2",
+    "Diluted weighted average common shares | 1,062 | 1,077 | (1.4)% | 1,068 | 1,077 | (0.8)%",
+    "Merchandise inventories | 18,909 | 13,498 | 16,627",
+    "Cash and cash equivalents | 4,566 | 14,139 | 7,895",
+    "Customer transactions (in millions) | 481.7 | 511.5 | (5.8)% | 928.9 | 886.3 | 4.8%",
+    "Average ticket | 82.48 | 74.12 | 11.3 | 82.43 | 74.37 | 10.8",
+    "Repurchases of common stock | (6,905) | (791)"
+   ],
+   "quotes": []
+  },
+  {
+   "quarter": "Q3 FY21",
+   "fy": 2021,
+   "q": 3,
+   "published": "2021-11-16",
+   "source": "HD88",
+   "release": "November 16",
+   "release_time": "accepted 2021-11-16 06:09 ET, before the open",
+   "period_end": "2021-10-31",
+   "raw": {
+    "rev_m": 36820.0,
+    "rev_prior_m": 33536.0,
+    "gp_m": 12563.0,
+    "gp_prior_m": 11456.0,
+    "op_m": 5795.0,
+    "op_prior_m": 4852.0,
+    "margin_rev_m": 36820.0,
+    "margin_rev_prior_m": 33536.0,
+    "inv_m": 20582.0,
+    "inv_prior_m": 16155.0,
+    "diluted_shares_m": 1053.0,
+    "transactions_m": [
+     428.2,
+     453.2
+    ],
+    "ticket_usd": [
+     82.38,
+     72.98
+    ]
+   },
+   "sales_b": 36.82,
+   "sales_pct": 9.8,
+   "gross_margin": 34.12,
+   "gross_margin_bp": -4.0,
+   "op_margin": 15.74,
+   "op_margin_bp": 127.1,
+   "inventory_pct": 27.4,
+   "inventory_gap_pp": 17.6,
+   "comps_pct": 6.1,
+   "comps_note": "comparable sales +6.1% (net sales include HD Supply, acquired on December 24, 2020; the transaction and ticket figures don't)",
+   "volumes": "customer transactions 428.2M (-5.5%), average ticket $82.38 (+12.9%)",
+   "eps_q": 3.92,
+   "eps_q_prior": 3.18,
+   "diluted_shares_m": 1053.0,
+   "cash_b": 5.067,
+   "cash_return_text": "$10,374 million of shares repurchased in the first nine months of fiscal 2021",
+   "next_print": "Q4 FY21 print (late February)",
+   "rows": [
+    "Net sales | 36,820 | 33,536 | 9.8% | 115,438 | 99,849 | 15.6%",
+    "Gross profit | 12,563 | 11,456 | 9.7 | 38,970 | 34,022 | 14.5",
+    "Operating income | 5,795 | 4,852 | 19.4 | 18,215 | 14,195 | 28.3",
+    "Diluted earnings per share | 3.92 | 3.18 | 23.3 | 12.31 | 9.28 | 32.7",
+    "Diluted weighted average common shares | 1,053 | 1,078 | (2.3)% | 1,063 | 1,078 | (1.4)%",
+    "Merchandise inventories | 20,582 | 16,155 | 16,627",
+    "Cash and cash equivalents | 5,067 | 14,652 | 7,895",
+    "Customer transactions (in millions) | 428.2 | 453.2 | (5.5)% | 1,357.2 | 1,339.5 | 1.3%",
+    "Average ticket | 82.38 | 72.98 | 12.9 | 82.43 | 73.90 | 11.5",
+    "Repurchases of common stock | (10,374) | (791)"
+   ],
+   "quotes": []
   }
  ],
  "guides": [
@@ -6913,6 +8870,292 @@
     6.3
    ],
    "rev_guide_note": "with projected hurricane recovery sales"
+  },
+  {
+   "fy": 2018,
+   "published": "2018-02-20",
+   "source": "HD73",
+   "doc": "Q4 FY17 release",
+   "quotes": [
+    "Sales growth of approximately 6.5 percent including the 53rd week",
+    "53rd week projected to add approximately $1.6 billion to total sales",
+    "Operating margin of approximately 14.5 percent",
+    "53-week diluted earnings-per-share growth, after anticipated share repurchases, of approximately 28.0 percent to $9.31",
+    "53rd week expected to contribute approximately $0.19 of diluted earnings per share"
+   ],
+   "eps_guide": [
+    9.31,
+    9.31
+   ],
+   "eps_guide_pct": [
+    28.0,
+    28.0
+   ],
+   "eps_guide_base": 7.29,
+   "eps_guide_note": "about +28% from fiscal 2017's reported $7.29, after the planned share repurchases, about $0.19 from the 53rd week included",
+   "rev_guide": [
+    6.5,
+    6.5
+   ],
+   "rev_guide_note": "the 53rd week, about $1.6 billion, included",
+   "op_margin_guide_pct": [
+    14.5,
+    14.5
+   ],
+   "fy_margin_guide_base": 14.55,
+   "fy_margin_guide_note": "FY17 operating income $14,681M / net sales $100,904M as reported (Q4 FY17 release)",
+   "margin_note": "'approximately 14.5 percent'"
+  },
+  {
+   "fy": 2018,
+   "published": "2018-05-15",
+   "source": "HD74",
+   "doc": "Q1 FY18 release",
+   "quotes": [
+    "Including the adoption of ASU No. 2014-09 discussed below, the Company expects its fiscal 2018 sales to grow by approximately 6.7 percent",
+    "expects diluted earnings-per-share growth of approximately 28.0 percent from fiscal 2017 to $9.31."
+   ],
+   "eps_guide": [
+    9.31,
+    9.31
+   ],
+   "eps_guide_pct": [
+    28.0,
+    28.0
+   ],
+   "eps_guide_base": 7.29,
+   "eps_guide_note": "about +28% from fiscal 2017's reported $7.29, the 53rd week included",
+   "rev_guide": [
+    6.7,
+    6.7
+   ],
+   "rev_guide_note": "the new revenue standard and the 53rd week included"
+  },
+  {
+   "fy": 2018,
+   "published": "2018-08-14",
+   "source": "HD75",
+   "doc": "Q2 FY18 release",
+   "quotes": [
+    "now expects sales will be up approximately 7.0 percent including the 53rd week",
+    "now expects diluted earnings-per-share growth of approximately 29.2 percent from fiscal 2017 to $9.42."
+   ],
+   "eps_guide": [
+    9.42,
+    9.42
+   ],
+   "eps_guide_pct": [
+    29.2,
+    29.2
+   ],
+   "eps_guide_base": 7.29,
+   "eps_guide_note": "about +29.2% from fiscal 2017's reported $7.29, with the planned share repurchases, the 53rd week included",
+   "rev_guide": [
+    7.0,
+    7.0
+   ],
+   "rev_guide_note": "the 53rd week included"
+  },
+  {
+   "fy": 2018,
+   "published": "2018-11-13",
+   "source": "HD76",
+   "doc": "Q3 FY18 release",
+   "quotes": [
+    "The Company will have 53 weeks of operating results in fiscal 2018 and now expects:",
+    "Sales growth of approximately 7.2 percent",
+    "Operating margin of approximately 14.5 percent",
+    "Diluted earnings-per-share growth of approximately 33.8 percent from fiscal 2017 to $9.75."
+   ],
+   "eps_guide": [
+    9.75,
+    9.75
+   ],
+   "eps_guide_pct": [
+    33.8,
+    33.8
+   ],
+   "eps_guide_base": 7.29,
+   "eps_guide_note": "about +33.8% from fiscal 2017's reported $7.29, with the planned share repurchases, the 53rd week included",
+   "rev_guide": [
+    7.2,
+    7.2
+   ],
+   "rev_guide_note": "the 53rd week included",
+   "op_margin_guide_pct": [
+    14.5,
+    14.5
+   ],
+   "fy_margin_guide_base": 14.55,
+   "fy_margin_guide_note": "FY17 operating income $14,681M / net sales $100,904M as reported (Q4 FY17 release)",
+   "margin_note": "'approximately 14.5 percent'"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-02-26",
+   "source": "HD77",
+   "doc": "Q4 FY18 release",
+   "quotes": [
+    "guidance for fiscal 2019, a 52-week year compared to fiscal 2018, a 53-week year",
+    "Sales growth of approximately 3.3 percent",
+    "Operating margin of approximately 14.4 percent",
+    "Diluted earnings-per-share growth of approximately 3.1 percent to $10.03"
+   ],
+   "eps_guide": [
+    10.03,
+    10.03
+   ],
+   "eps_guide_pct": [
+    3.1,
+    3.1
+   ],
+   "eps_guide_base": 9.73,
+   "eps_guide_note": "about +3.1% from fiscal 2018's reported $9.73, 52 weeks against 53",
+   "rev_guide": [
+    3.3,
+    3.3
+   ],
+   "rev_guide_note": "52 weeks against 53",
+   "op_margin_guide_pct": [
+    14.4,
+    14.4
+   ],
+   "fy_margin_guide_base": 14.35,
+   "fy_margin_guide_note": "FY18 operating income $15,530M / net sales $108,203M as reported (Q4 FY18 release)",
+   "margin_note": "'approximately 14.4 percent'"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-05-21",
+   "source": "HD78",
+   "doc": "Q1 FY19 release",
+   "quotes": [
+    "The Company expects its fiscal 2019 sales to grow by approximately 3.3 percent",
+    "expects diluted earnings-per-share growth of approximately 3.1 percent from fiscal 2018 to $10.03."
+   ],
+   "eps_guide": [
+    10.03,
+    10.03
+   ],
+   "eps_guide_pct": [
+    3.1,
+    3.1
+   ],
+   "eps_guide_base": 9.73,
+   "eps_guide_note": "about +3.1% from fiscal 2018's reported $9.73, reaffirmed, 52 weeks against 53",
+   "rev_guide": [
+    3.3,
+    3.3
+   ],
+   "rev_guide_note": "reaffirmed, 52 weeks against 53"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-08-20",
+   "source": "HD79",
+   "doc": "Q2 FY19 release",
+   "quotes": [
+    "The Company expects its fiscal 2019 sales to grow by approximately 2.3 percent",
+    "expects diluted earnings-per-share growth of approximately 3.1 percent from fiscal 2018 to $10.03."
+   ],
+   "eps_guide": [
+    10.03,
+    10.03
+   ],
+   "eps_guide_pct": [
+    3.1,
+    3.1
+   ],
+   "eps_guide_base": 9.73,
+   "eps_guide_note": "about +3.1% from fiscal 2018's reported $9.73, reaffirmed, 52 weeks against 53",
+   "rev_guide": [
+    2.3,
+    2.3
+   ],
+   "rev_guide_note": "52 weeks against 53"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-11-19",
+   "source": "HD80",
+   "doc": "Q3 FY19 release",
+   "quotes": [
+    "The Company expects its fiscal 2019 sales to grow by approximately 1.8 percent",
+    "expects diluted earnings-per-share growth of approximately 3.1 percent from fiscal 2018 to $10.03."
+   ],
+   "eps_guide": [
+    10.03,
+    10.03
+   ],
+   "eps_guide_pct": [
+    3.1,
+    3.1
+   ],
+   "eps_guide_base": 9.73,
+   "eps_guide_note": "about +3.1% from fiscal 2018's reported $9.73, reaffirmed, 52 weeks against 53",
+   "rev_guide": [
+    1.8,
+    1.8
+   ],
+   "rev_guide_note": "52 weeks against 53"
+  },
+  {
+   "fy": 2020,
+   "published": "2020-02-25",
+   "source": "HD81",
+   "doc": "Q4 FY19 release",
+   "quotes": [
+    "Total sales growth of approximately 3.5 percent to 4.0 percent",
+    "Operating margin of approximately 14.0 percent",
+    "Diluted earnings-per-share growth of approximately 2.0 percent to $10.45"
+   ],
+   "eps_guide": [
+    10.45,
+    10.45
+   ],
+   "eps_guide_pct": [
+    2.0,
+    2.0
+   ],
+   "eps_guide_base": 10.25,
+   "eps_guide_note": "about +2% from fiscal 2019's reported $10.25",
+   "rev_guide": [
+    3.5,
+    4.0
+   ],
+   "rev_guide_note": "'approximately 3.5 percent to 4.0 percent'",
+   "op_margin_guide_pct": [
+    14.0,
+    14.0
+   ],
+   "fy_margin_guide_base": 14.37,
+   "fy_margin_guide_note": "FY19 operating income $15,843M / net sales $110,225M as reported (Q4 FY19 release)",
+   "margin_note": "'approximately 14.0 percent'"
+  },
+  {
+   "fy": 2020,
+   "published": "2020-05-19",
+   "source": "HD82",
+   "doc": "Q1 FY20 release",
+   "withdrawn": [
+    "eps_guide",
+    "rev_guide",
+    "op_margin_guide_pct",
+    "op_margin_guide_bp"
+   ],
+   "withdrawn_quote": "the Company is suspending its previously communicated fiscal 2020 guidance"
+  },
+  {
+   "fy": 2021,
+   "published": "2021-02-23",
+   "source": "HD85",
+   "doc": "Q4 FY20 release",
+   "quotes": [
+    "if the demand environment during the back half of fiscal 2020 were to persist through fiscal 2021, it would imply flat to slightly positive comparable sales growth and operating margin of at least 14 percent"
+   ],
+   "fy_words": "'the Company is not providing guidance for fiscal 2021'",
+   "rev_words": "'flat to slightly positive comparable sales growth' on the same condition",
+   "margin_words": "'at least 14 percent' if the demand of the back half of fiscal 2020 were to persist"
   }
  ],
  "dividends": [
@@ -6978,6 +9221,34 @@
    "quarterly": 0.89,
    "note": "$3.56 a year: $0.89 declared for the quarter (Q4 FY16 release)",
    "quote": "The board of directors declared a 29 percent increase in the quarterly dividend to $0.89 per share."
+  },
+  {
+   "published": "2018-02-20",
+   "source": "HD73",
+   "quarterly": 1.03,
+   "note": "$4.12 a year: $1.03 declared for the quarter (Q4 FY17 release)",
+   "quote": "its board of directors declared a 15.7 percent increase in its quarterly dividend to $1.03 per share."
+  },
+  {
+   "published": "2019-02-26",
+   "source": "HD77",
+   "quarterly": 1.36,
+   "note": "$5.44 a year: $1.36 declared for the quarter (Q4 FY18 release)",
+   "quote": "its board of directors declared a 32.0 percent increase in its quarterly dividend to $1.36 per share."
+  },
+  {
+   "published": "2020-02-25",
+   "source": "HD81",
+   "quarterly": 1.5,
+   "note": "$6.00 a year: $1.50 declared for the quarter (Q4 FY19 release)",
+   "quote": "its board of directors approved a 10 percent increase in its quarterly dividend to $1.50 per share"
+  },
+  {
+   "published": "2021-02-23",
+   "source": "HD85",
+   "quarterly": 1.65,
+   "note": "$6.60 a year: $1.65 declared for the quarter (Q4 FY20 release)",
+   "quote": "its board of directors approved an increase in its quarterly dividend by 10.0 percent to $1.65 per share"
   }
  ],
  "events": [
@@ -7024,6 +9295,50 @@
    "risk_short": "'growing competition from online and multichannel retailers'",
    "offering": "it sells online itself: online sales were 5.9% of fiscal 2016 net sales, up 19.3%",
    "offering_short": "online sales were 5.9% of fiscal 2016 net sales, up 19.3%"
+  },
+  {
+   "id": "HD68",
+   "published": "2018-03-23",
+   "theme": "ECOMMERCE",
+   "kind": "ecommerce_company_acknowledged",
+   "doc": "FY2017 10-K",
+   "risk_quote": "Further, online and multichannel retailers are increasingly focusing on delivery services, with customers seeking faster, guaranteed delivery times and low-price or free shipping.",
+   "risk_short": "'online and multichannel retailers are increasingly focusing on delivery services'",
+   "offering": "it sells online itself: online sales were 6.7% of fiscal 2017 net sales, up 21.5%",
+   "offering_short": "online sales were 6.7% of fiscal 2017 net sales, up 21.5%"
+  },
+  {
+   "id": "HD69",
+   "published": "2019-03-29",
+   "theme": "ECOMMERCE",
+   "kind": "ecommerce_company_acknowledged",
+   "doc": "FY2018 10-K",
+   "risk_quote": "Further, online and multichannel retailers are increasingly focusing on delivery services, with customers seeking faster, guaranteed delivery times and low-price or free shipping.",
+   "risk_short": "'online and multichannel retailers are increasingly focusing on delivery services'",
+   "offering": "it sells online itself: online sales were 7.9% of fiscal 2018 net sales, up 26.2%",
+   "offering_short": "online sales were 7.9% of fiscal 2018 net sales, up 26.2%"
+  },
+  {
+   "id": "HD70",
+   "published": "2020-03-26",
+   "theme": "ECOMMERCE",
+   "kind": "ecommerce_company_acknowledged",
+   "doc": "FY2019 10-K",
+   "risk_quote": "Further, online and multichannel retailers are increasingly focusing on delivery services, with customers seeking faster and/or guaranteed delivery times, as well as low-price or free shipping.",
+   "risk_short": "'online and multichannel retailers are increasingly focusing on delivery services'",
+   "offering": "it sells online itself: online sales were 9.3% of fiscal 2019 net sales, up 19.4%",
+   "offering_short": "online sales were 9.3% of fiscal 2019 net sales, up 19.4%"
+  },
+  {
+   "id": "HD71",
+   "published": "2021-03-25",
+   "theme": "ECOMMERCE",
+   "kind": "ecommerce_company_acknowledged",
+   "doc": "FY2020 10-K",
+   "risk_quote": "The internet facilitates competitive entry, price transparency, and comparison shopping, increasing the level of competition we face.",
+   "risk_short": "'The internet facilitates competitive entry, price transparency, and comparison shopping'",
+   "offering": "it sells online itself: online sales were 14.4% of fiscal 2020 net sales, up about 86%",
+   "offering_short": "online sales were 14.4% of fiscal 2020 net sales, up about 86%"
   }
  ],
  "company_names": [],
@@ -7047,6 +9362,8 @@
   "FY2015 10-K, FY2015": 0.0,
   "FY2015 10-K, FY2014": 0.0,
   "FY2016 10-K, FY2016": 0.0,
-  "FY2016 10-K, FY2015": 0.0
+  "FY2016 10-K, FY2015": 0.0,
+  "FY2017 10-K, FY2017": 0.0,
+  "FY2017 10-K, FY2016": 0.0
  }
 }

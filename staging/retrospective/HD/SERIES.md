@@ -526,3 +526,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $182.58 | The Home Depot, Inc. Q3 FY17 results | 2.20 | -1.63 | 10.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.5% | -0.0pp | +12.4% | ✗ |
 | 2017-12-22 | $188.13 | The Home Depot, Inc. Q3 FY17 results | 2.20 | -1.65 | 21.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.7% | -1.2pp | +9.6% | ✓ |
 | 2017-12-29 | $189.53 | The Home Depot, Inc. Q3 FY17 results | 2.20 | -1.65 | 28.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.1% | -3.9pp | +9.3% | ✓ |
+| 2018-01-05 | $192.50 | The Home Depot, Inc. Q3 FY17 results | 2.20 | -1.65 | 86.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.7% | -3.1pp | +8.0% | ✓ |
+| 2018-01-12 | $196.42 | The Home Depot, Inc. Q3 FY17 results | 2.20 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.0% | -2.0pp | +6.2% | ✓ |
+| 2018-01-19 | $201.33 | The Home Depot, Inc. Q3 FY17 results | 2.20 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.9% | -2.3pp | +4.1% | ✓ |
+| 2018-01-26 | $207.23 | The Home Depot, Inc. Q3 FY17 results | 2.20 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.6% | -1.9pp | +1.6% | ✓ |
+| 2018-02-02 | $193.97 | The Home Depot, Inc. Q3 FY17 results | 2.20 | -1.65 | 127.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.5% | +1.8pp | +9.1% | ✗ |
+| 2018-02-09 | $184.12 | The Home Depot, Inc. Q3 FY17 results | 2.20 | -1.65 | 11.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.1% | +2.9pp | +15.4% | ✗ |
+| 2018-02-16 | $186.97 | The Home Depot, Inc. Q3 FY17 results | 2.20 | -1.65 | 15.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.2% | +8.6pp | +14.3% | ✗ |
+| 2018-02-21 | $183.06 | The Home Depot, Inc. Q4 FY17 results | 2.20 | -0.32 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.2% | +11.8pp | +17.1% | ✓ |
+| 2018-03-02 | $178.46 | The Home Depot, Inc. Q4 FY17 results | 2.20 | -0.20 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +34.2% | +15.4pp | +20.7% | ✓ |
+| 2018-03-09 | $182.16 | The Home Depot, Inc. Q4 FY17 results | 2.20 | -0.29 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +20.2% | +18.0pp | +18.8% | ✓ |
+| 2018-03-16 | $178.96 | The Home Depot, Inc. Q4 FY17 results | 2.20 | -0.21 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -2.2% | +6.8pp | +21.1% | ✓ |
+| 2018-03-23 | $171.80 | The Home Depot, Inc. Q4 FY17 results | 2.20 | -0.05 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +0.4% | +9.7pp | +25.8% | ✓ |
+| 2018-03-29 | $178.24 | The Home Depot, Inc. Q4 FY17 results | 2.20 | -0.18 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +12.5% | +12.0pp | +21.3% | ✓ |
+| 2018-04-06 | $174.45 | The Home Depot, Inc. Q4 FY17 results | 2.20 | -0.10 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +15.4% | +9.2pp | +23.7% | ✓ |
+| 2018-04-13 | $172.80 | The Home Depot, Inc. Q4 FY17 results | 2.20 | -0.06 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.8% | +12.7pp | +24.9% | ✓ |
+| 2018-04-20 | $177.01 | The Home Depot, Inc. Q4 FY17 results | 2.20 | -0.15 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.1% | +12.3pp | +21.9% | ✓ |
+| 2018-04-27 | $186.46 | The Home Depot, Inc. Q4 FY17 results | 2.20 | -0.39 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +22.2% | +10.3pp | +15.7% | ✓ |
+| 2018-05-04 | $185.03 | The Home Depot, Inc. Q4 FY17 results | 2.20 | -0.34 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +25.3% | +14.6pp | +16.8% | ✓ |
+| 2018-05-11 | $190.31 | The Home Depot, Inc. Q4 FY17 results | 2.20 | -0.52 | 1.05x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +29.6% | +18.3pp | +14.0% | ✗ |
+| 2018-05-16 | $186.38 | The Home Depot, Inc. Q1 FY18 results | 2.05 | -0.52 | 0.95x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +33.8% | +24.6pp | +16.7% | ✗ |
+| 2018-05-25 | $186.85 | The Home Depot, Inc. Q1 FY18 results | 2.05 | -0.53 | 0.96x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +34.8% | +22.2pp | +17.0% | ✗ |
+| 2018-06-01 | $187.35 | The Home Depot, Inc. Q1 FY18 results | 2.05 | -0.54 | 0.97x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +36.8% | +21.1pp | +17.2% | ✗ |
+| 2018-06-08 | $198.33 | The Home Depot, Inc. Q1 FY18 results | 2.05 | -1.12 | 1.30x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | +14.6pp | +11.3% | ✗ |
+| 2018-06-15 | $200.54 | The Home Depot, Inc. Q1 FY18 results | 2.05 | -1.18 | 1.38x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.6% | +11.3pp | +10.5% | ✗ |
+| 2018-06-22 | $197.41 | The Home Depot, Inc. Q1 FY18 results | 2.05 | -1.08 | 1.27x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.5% | +14.4pp | +12.7% | ✗ |
+| 2018-06-29 | $195.10 | The Home Depot, Inc. Q1 FY18 results | 2.05 | -0.89 | 1.19x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +31.5% | +15.2pp | +14.4% | ✗ |
+| 2018-07-06 | $194.48 | The Home Depot, Inc. Q1 FY18 results | 2.05 | -0.87 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +33.7% | +14.6pp | +15.1% | ✗ |
+| 2018-07-13 | $198.69 | The Home Depot, Inc. Q1 FY18 results | 2.05 | -1.11 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.9% | +14.3pp | +13.0% | ✗ |
+| 2018-07-20 | $202.45 | The Home Depot, Inc. Q1 FY18 results | 2.05 | -1.21 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.7% | +13.7pp | +11.4% | ✗ |
+| 2018-07-27 | $197.14 | The Home Depot, Inc. Q1 FY18 results | 2.05 | -1.04 | 1.23x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.0% | +22.2pp | +14.9% | ✗ |
+| 2018-08-03 | $195.64 | The Home Depot, Inc. Q1 FY18 results | 2.05 | -0.99 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.4% | +21.6pp | +16.3% | ✗ |
+| 2018-08-10 | $196.30 | The Home Depot, Inc. Q1 FY18 results | 2.05 | -1.02 | 1.20x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.3% | +22.9pp | +16.5% | ✗ |
+| 2018-08-15 | $193.99 | The Home Depot, Inc. Q2 FY18 results | 2.20 | -0.53 | 1.07x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +50.0% | +26.5pp | +18.5% | ✗ |
+| 2018-08-24 | $201.30 | The Home Depot, Inc. Q2 FY18 results | 2.20 | -0.95 | 1.29x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +47.7% | +24.5pp | +15.0% | ✗ |
+| 2018-08-31 | $200.77 | The Home Depot, Inc. Q2 FY18 results | 2.20 | -0.93 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +47.3% | +22.7pp | +15.9% | ✗ |
+| 2018-09-07 | $206.23 | The Home Depot, Inc. Q2 FY18 results | 2.20 | -1.09 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.1% | +13.1pp | +13.3% | ✗ |
+| 2018-09-14 | $209.07 | The Home Depot, Inc. Q2 FY18 results | 2.20 | -1.17 | 1.60x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.5% | +19.3pp | +12.1% | ✗ |
+| 2018-09-21 | $212.39 | The Home Depot, Inc. Q2 FY18 results | 2.20 | -1.23 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.4% | +17.6pp | +10.9% | ✗ |
+| 2018-09-28 | $207.15 | The Home Depot, Inc. Q2 FY18 results | 2.20 | -1.10 | 1.51x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.8% | +18.0pp | +14.1% | ✗ |
+| 2018-10-05 | $196.38 | The Home Depot, Inc. Q2 FY18 results | 2.20 | -0.63 | 1.12x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +49.2% | +27.3pp | +20.8% | ✗ |
+| 2018-10-12 | $192.47 | The Home Depot, Inc. Q2 FY18 results | 2.20 | -0.42 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +54.8% | +23.0pp | +23.8% | ✗ |
+| 2018-10-19 | $179.85 | The Home Depot, Inc. Q2 FY18 results | 2.20 | -0.06 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +63.9% | +36.0pp | +33.1% | ✓ |
+| 2018-10-26 | $172.23 | The Home Depot, Inc. Q2 FY18 results | 2.20 | +0.12 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +66.6% | +34.5pp | +39.5% | ✓ |
+| 2018-11-02 | $179.93 | The Home Depot, Inc. Q2 FY18 results | 2.20 | -0.06 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +56.6% | +31.0pp | +33.9% | ✓ |
+| 2018-11-09 | $185.99 | The Home Depot, Inc. Q2 FY18 results | 2.20 | -0.22 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +51.1% | +19.4pp | +30.1% | ✓ |
+| 2018-11-14 | $179.90 | The Home Depot, Inc. Q3 FY18 results | 2.05 | -0.09 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +60.2% | +23.5pp | +34.8% | ✓ |
+| 2018-11-23 | $168.85 | The Home Depot, Inc. Q3 FY18 results | 2.05 | +0.20 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +67.2% | +27.2pp | +44.3% | ✓ |
+| 2018-11-30 | $180.32 | The Home Depot, Inc. Q3 FY18 results | 2.05 | -0.10 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +59.4% | +24.0pp | +35.6% | ✓ |
+| 2018-12-07 | $172.79 | The Home Depot, Inc. Q3 FY18 results | 2.05 | +0.09 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.6% | +14.3pp | +42.1% | ✓ |
+| 2018-12-14 | $172.29 | The Home Depot, Inc. Q3 FY18 results | 2.05 | +0.10 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.8% | +16.5pp | +43.1% | ✓ |
+| 2018-12-21 | $160.48 | The Home Depot, Inc. Q3 FY18 results | 2.05 | +0.44 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +76.0% | +18.5pp | +54.3% | ✓ |
+| 2018-12-28 | $170.22 | The Home Depot, Inc. Q3 FY18 results | 2.05 | +0.17 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +64.9% | +10.1pp | +45.9% | ✓ |
+| 2019-01-04 | $173.62 | The Home Depot, Inc. Q3 FY18 results | 2.05 | +0.07 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.6% | +8.0pp | +43.5% | ✓ |
+| 2019-01-11 | $179.41 | The Home Depot, Inc. Q3 FY18 results | 2.05 | -0.07 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.6% | +7.0pp | +39.4% | ✓ |
+| 2019-01-18 | $179.58 | The Home Depot, Inc. Q3 FY18 results | 2.05 | -0.07 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.8% | +14.6pp | +39.7% | ✓ |
+| 2019-01-25 | $180.40 | The Home Depot, Inc. Q3 FY18 results | 2.05 | -0.09 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +64.4% | +15.5pp | +39.6% | ✓ |
+| 2019-02-01 | $184.37 | The Home Depot, Inc. Q3 FY18 results | 2.05 | -0.19 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +52.7% | +9.2pp | +37.0% | ✓ |
+| 2019-02-08 | $184.54 | The Home Depot, Inc. Q3 FY18 results | 2.05 | -0.19 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +57.9% | +9.4pp | +37.3% | ✓ |
+| 2019-02-15 | $192.39 | The Home Depot, Inc. Q3 FY18 results | 2.05 | -0.38 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +50.2% | +4.6pp | +32.0% | ✓ |
+| 2019-02-22 | $192.39 | The Home Depot, Inc. Q3 FY18 results | 2.05 | -0.38 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +49.3% | +6.6pp | +32.4% | ✓ |
+| 2019-02-27 | $183.67 | The Home Depot, Inc. Q4 FY18 results | 2.00 | -0.11 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.9% | +6.6pp | +38.9% | ✓ |
+| 2019-03-08 | $181.23 | The Home Depot, Inc. Q4 FY18 results | 2.00 | -0.06 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.2% | +6.0pp | +41.1% | ✓ |
+| 2019-03-15 | $182.23 | The Home Depot, Inc. Q4 FY18 results | 2.00 | -0.08 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.3% | +14.8pp | +41.0% | ✓ |
+| 2019-03-22 | $188.75 | The Home Depot, Inc. Q4 FY18 results | 2.00 | -0.22 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +59.3% | +14.6pp | +37.4% | ✓ |
+| 2019-03-29 | $191.89 | The Home Depot, Inc. Q4 FY18 results | 2.00 | -0.27 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +63.6% | +19.5pp | +36.4% | ✓ |
+| 2019-04-05 | $202.06 | The Home Depot, Inc. Q4 FY18 results | 2.00 | -0.48 | 0.51x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +61.9% | +17.1pp | +30.6% | ✗ |
+| 2019-04-12 | $203.85 | The Home Depot, Inc. Q4 FY18 results | 2.00 | -0.52 | 0.54x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +63.1% | +17.3pp | +30.5% | ✗ |
+| 2019-04-18 | $205.66 | The Home Depot, Inc. Q4 FY18 results | 2.00 | -0.57 | 0.56x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +65.2% | +17.4pp | +30.4% | ✗ |
+| 2019-04-26 | $203.61 | The Home Depot, Inc. Q4 FY18 results | 2.00 | -0.51 | 0.53x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +62.9% | +16.7pp | +33.0% | ✗ |
+| 2019-05-03 | $200.56 | The Home Depot, Inc. Q4 FY18 results | 2.00 | -0.44 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +70.5% | +24.4pp | +36.1% | ✓ |
+| 2019-05-10 | $194.58 | The Home Depot, Inc. Q4 FY18 results | 2.00 | -0.31 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +81.3% | +32.3pp | +41.4% | ✓ |
+| 2019-05-17 | $192.58 | The Home Depot, Inc. Q4 FY18 results | 2.00 | -0.27 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +72.3% | +22.9pp | +43.7% | ✓ |
+| 2019-05-22 | $188.91 | The Home Depot, Inc. Q1 FY19 results | 1.85 | -0.35 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +73.4% | +24.1pp | +47.2% | ✓ |
+| 2019-05-31 | $189.85 | The Home Depot, Inc. Q1 FY19 results | 1.85 | -0.37 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +74.2% | +17.4pp | +47.2% | ✓ |
+| 2019-06-07 | $197.30 | The Home Depot, Inc. Q1 FY19 results | 1.85 | -0.51 | 0.44x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +63.2% | +12.5pp | +42.2% | ✗ |
+| 2019-06-14 | $205.77 | The Home Depot, Inc. Q1 FY19 results | 1.85 | -0.71 | 0.55x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +56.2% | +5.2pp | +37.0% | ✗ |
+| 2019-06-21 | $209.39 | The Home Depot, Inc. Q1 FY19 results | 1.85 | -0.80 | 0.60x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.6% | +5.7pp | +35.1% | ✗ |
+| 2019-06-28 | $207.97 | The Home Depot, Inc. Q1 FY19 results | 1.85 | -0.77 | 0.58x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +56.9% | +7.1pp | +36.7% | ✗ |
+| 2019-07-05 | $211.46 | The Home Depot, Inc. Q1 FY19 results | 1.85 | -0.84 | 0.63x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.3% | +9.2pp | +35.0% | ✗ |
+| 2019-07-12 | $218.23 | The Home Depot, Inc. Q1 FY19 results | 1.85 | -1.01 | 0.75x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.9% | +3.8pp | +31.4% | ✗ |
+| 2019-07-19 | $213.04 | The Home Depot, Inc. Q1 FY19 results | 1.85 | -0.87 | 0.66x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.3% | +8.5pp | +35.2% | ✗ |
+| 2019-07-26 | $216.91 | The Home Depot, Inc. Q1 FY19 results | 1.85 | -0.94 | 0.72x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.2% | +8.5pp | +33.4% | ✗ |
+| 2019-08-02 | $212.15 | The Home Depot, Inc. Q1 FY19 results | 1.85 | -0.85 | 0.63x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.9% | +6.5pp | +37.0% | ✗ |
+| 2019-08-09 | $210.02 | The Home Depot, Inc. Q1 FY19 results | 1.85 | -0.80 | 0.60x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.3% | +6.8pp | +39.0% | ✗ |
+| 2019-08-16 | $203.65 | The Home Depot, Inc. Q1 FY19 results | 1.85 | -0.63 | 0.50x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +70.4% | +11.8pp | +43.8% | ✗ |
+| 2019-08-21 | $220.40 | The Home Depot, Inc. Q2 FY19 results | 1.85 | -1.15 | 0.78x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.8% | -0.6pp | +33.2% | ✗ |
+| 2019-08-30 | $227.91 | The Home Depot, Inc. Q2 FY19 results | 1.85 | -1.55 | 0.95x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.8% | -9.7pp | +29.2% | ✗ |
+| 2019-09-06 | $231.13 | The Home Depot, Inc. Q2 FY19 results | 1.85 | -1.66 | 1.03x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.2% | -7.6pp | +27.7% | ✗ |
+| 2019-09-13 | $233.98 | The Home Depot, Inc. Q2 FY19 results | 1.85 | -1.74 | 1.11x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.6% | -3.4pp | +26.6% | ✗ |
+| 2019-09-20 | $224.67 | The Home Depot, Inc. Q2 FY19 results | 1.85 | -1.30 | 0.85x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.9% | +3.6pp | +32.4% | ✗ |
+| 2019-09-27 | $229.86 | The Home Depot, Inc. Q2 FY19 results | 1.85 | -1.58 | 0.97x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.9% | +0.2pp | +30.0% | ✗ |
+| 2019-10-04 | $227.93 | The Home Depot, Inc. Q2 FY19 results | 1.85 | -1.52 | 0.93x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.6% | -0.8pp | +31.5% | ✗ |
+| 2019-10-11 | $234.66 | The Home Depot, Inc. Q2 FY19 results | 1.85 | -1.71 | 1.10x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.8% | -1.7pp | +28.2% | ✗ |
+| 2019-10-18 | $237.93 | The Home Depot, Inc. Q2 FY19 results | 1.85 | -1.82 | 1.19x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.4% | +0.5pp | +26.9% | ✗ |
+| 2019-10-25 | $234.38 | The Home Depot, Inc. Q2 FY19 results | 1.85 | -1.70 | 1.09x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.7% | +8.8pp | +29.5% | ✗ |
+| 2019-11-01 | $237.34 | The Home Depot, Inc. Q2 FY19 results | 1.85 | -1.80 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.6% | +5.6pp | +28.7% | ✗ |
+| 2019-11-08 | $232.84 | The Home Depot, Inc. Q2 FY19 results | 1.85 | -1.63 | 1.05x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.6% | +8.1pp | +32.0% | ✗ |
+| 2019-11-15 | $237.29 | The Home Depot, Inc. Q2 FY19 results | 1.85 | -1.77 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +61.6% | +8.0pp | +30.3% | ✗ |
+| 2019-11-20 | $220.90 | The Home Depot, Inc. Q3 FY19 results | 1.85 | -1.11 | 0.78x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +90.6% | +36.1pp | +40.9% | ✗ |
+| 2019-11-29 | $220.51 | The Home Depot, Inc. Q3 FY19 results | 1.85 | -1.09 | 0.77x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +90.1% | +38.6pp | +42.3% | ✗ |
+| 2019-12-06 | $214.28 | The Home Depot, Inc. Q3 FY19 results | 1.85 | -0.90 | 0.65x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +99.9% | +50.6pp | +47.7% | ✗ |
+| 2019-12-13 | $214.08 | The Home Depot, Inc. Q3 FY19 results | 1.85 | -0.89 | 0.64x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +95.2% | +44.6pp | +49.2% | ✗ |
+| 2019-12-20 | $221.19 | The Home Depot, Inc. Q3 FY19 results | 1.85 | -1.08 | 0.77x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +81.7% | +36.3pp | +45.6% | ✗ |
+| 2019-12-27 | $219.97 | The Home Depot, Inc. Q3 FY19 results | 1.85 | -1.01 | 0.75x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +89.4% | +38.1pp | +47.3% | ✗ |
+| 2020-01-03 | $218.93 | The Home Depot, Inc. Q3 FY19 results | 1.85 | -0.97 | 0.73x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +92.4% | +40.7pp | +49.2% | ✗ |
+| 2020-01-10 | $224.22 | The Home Depot, Inc. Q3 FY19 results | 1.85 | -1.23 | 0.83x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +78.4% | +32.0pp | +46.9% | ✗ |
+| 2020-01-17 | $231.91 | The Home Depot, Inc. Q3 FY19 results | 1.85 | -1.50 | 1.01x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +65.8% | +22.4pp | +42.8% | ✗ |
+| 2020-01-24 | $232.00 | The Home Depot, Inc. Q3 FY19 results | 1.85 | -1.50 | 1.01x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.2% | +25.0pp | +43.4% | ✗ |
+| 2020-01-31 | $228.10 | The Home Depot, Inc. Q3 FY19 results | 1.85 | -1.35 | 0.92x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +66.2% | +25.3pp | +46.5% | ✗ |
+| 2020-02-07 | $237.30 | The Home Depot, Inc. Q3 FY19 results | 1.85 | -1.63 | 1.16x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.9% | +17.8pp | +41.6% | ✗ |
+| 2020-02-14 | $245.03 | The Home Depot, Inc. Q3 FY19 results | 1.85 | -1.96 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.6% | +15.2pp | +37.8% | ✗ |
+| 2020-02-21 | $245.34 | The Home Depot, Inc. Q3 FY19 results | 1.85 | -1.97 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.5% | +12.9pp | +38.1% | ✗ |
+| 2020-02-26 | $235.28 | The Home Depot, Inc. Q4 FY19 results | 2.05 | -1.16 | 0.97x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.9% | -4.3pp | +44.4% | ✗ |
+| 2020-03-06 | $228.51 | The Home Depot, Inc. Q4 FY19 results | 2.05 | -0.96 | 0.82x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.4% | -1.7pp | +49.3% | ✗ |
+| 2020-03-13 | $205.67 | The Home Depot, Inc. Q4 FY19 results | 2.05 | -0.31 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +60.3% | +0.1pp | +66.4% | ✓ |
+| 2020-03-20 | $152.15 | The Home Depot, Inc. Q4 FY19 results | 2.05 | +0.98 | -0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +132.5% | +33.2pp | +125.5% | ✓ |
+| 2020-03-27 | $190.55 | The Home Depot, Inc. Q4 FY19 results | 2.05 | -0.02 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +69.9% | -13.3pp | +80.3% | ✓ |
+| 2020-04-03 | $178.70 | The Home Depot, Inc. Q4 FY19 results | 2.05 | +0.26 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +76.2% | -10.9pp | +92.2% | ✓ |
+| 2020-04-09 | $201.53 | The Home Depot, Inc. Q4 FY19 results | 2.05 | -0.23 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +60.8% | -4.1pp | +70.4% | ✓ |
+| 2020-04-17 | $209.42 | The Home Depot, Inc. Q4 FY19 results | 2.05 | -0.39 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +51.6% | -5.1pp | +63.9% | ✓ |
+| 2020-04-24 | $212.18 | The Home Depot, Inc. Q4 FY19 results | 2.05 | -0.46 | 0.53x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +47.6% | -7.0pp | +61.6% | ✓ |
+| 2020-05-01 | $218.57 | The Home Depot, Inc. Q4 FY19 results | 2.05 | -0.62 | 0.63x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +43.4% | -6.3pp | +56.7% | ✗ |
+| 2020-05-08 | $234.43 | The Home Depot, Inc. Q4 FY19 results | 2.05 | -1.24 | 0.95x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.1% | -13.5pp | +45.8% | ✓ |
+| 2020-05-15 | $239.33 | The Home Depot, Inc. Q4 FY19 results | 2.05 | -1.37 | 1.07x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.1% | -15.2pp | +42.5% | ✓ |
+| 2020-05-20 | $238.19 | The Home Depot, Inc. Q1 FY20 results | 2.05 | -1.33 | 1.19x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.0% | -9.0pp | +43.0% | ✓ |
+| 2020-05-29 | $248.48 | The Home Depot, Inc. Q1 FY20 results | 2.05 | -1.58 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.4% | -10.8pp | +36.9% | ✓ |
+| 2020-06-05 | $254.90 | The Home Depot, Inc. Q1 FY20 results | 2.05 | -1.78 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.9% | -7.2pp | +33.4% | ✓ |
+| 2020-06-12 | $242.45 | The Home Depot, Inc. Q1 FY20 results | 2.05 | -1.42 | 1.33x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.8% | -7.0pp | +40.2% | ✓ |
+| 2020-06-19 | $246.65 | The Home Depot, Inc. Q1 FY20 results | 2.05 | -1.53 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.2% | -7.1pp | +37.6% | ✓ |
+| 2020-06-26 | $241.01 | The Home Depot, Inc. Q1 FY20 results | 2.05 | -1.35 | 1.25x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.0% | -10.9pp | +40.6% | ✓ |
+| 2020-07-02 | $248.50 | The Home Depot, Inc. Q1 FY20 results | 2.05 | -1.54 | 1.52x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.7% | -8.1pp | +36.0% | ✓ |
+| 2020-07-10 | $250.11 | The Home Depot, Inc. Q1 FY20 results | 2.05 | -1.59 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.9% | -6.1pp | +34.9% | ✓ |
+| 2020-07-17 | $260.38 | The Home Depot, Inc. Q1 FY20 results | 2.05 | -1.80 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.4% | -5.9pp | +29.3% | ✓ |
+| 2020-07-24 | $265.31 | The Home Depot, Inc. Q1 FY20 results | 2.05 | -1.80 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.6% | -6.1pp | +26.7% | ✓ |
+| 2020-07-31 | $265.49 | The Home Depot, Inc. Q1 FY20 results | 2.05 | -1.80 | 2.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.4% | -11.3pp | +26.4% | ✓ |
+| 2020-08-07 | $271.64 | The Home Depot, Inc. Q1 FY20 results | 2.05 | -1.80 | 3.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.9% | -8.1pp | +23.4% | ✓ |
+| 2020-08-14 | $280.55 | The Home Depot, Inc. Q1 FY20 results | 2.05 | -1.80 | 4.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.0% | -13.2pp | +19.3% | ✓ |
+| 2020-08-19 | $282.86 | The Home Depot, Inc. Q2 FY20 results | 2.85 | -1.05 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +18.3% | -10.3pp | +18.3% | ✓ |
+| 2020-08-28 | $286.29 | The Home Depot, Inc. Q2 FY20 results | 2.85 | -0.92 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.8% | -10.1pp | +16.8% | ✓ |
+| 2020-09-04 | $269.66 | The Home Depot, Inc. Q2 FY20 results | 2.85 | -0.36 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.4% | -4.5pp | +23.7% | ✓ |
+| 2020-09-11 | $276.33 | The Home Depot, Inc. Q2 FY20 results | 2.85 | -0.62 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +13.5% | -11.7pp | +20.6% | ✓ |
+| 2020-09-18 | $275.19 | The Home Depot, Inc. Q2 FY20 results | 2.85 | -0.57 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +5.3% | -14.9pp | +20.7% | ✓ |
+| 2020-09-25 | $268.55 | The Home Depot, Inc. Q2 FY20 results | 2.85 | -0.30 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +6.0% | -9.5pp | +23.2% | ✓ |
+| 2020-10-02 | $279.31 | The Home Depot, Inc. Q2 FY20 results | 2.85 | -0.74 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +3.7% | -6.8pp | +18.0% | ✓ |
+| 2020-10-09 | $285.92 | The Home Depot, Inc. Q2 FY20 results | 2.85 | -0.92 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.3% | -3.7pp | +15.0% | ✓ |
+| 2020-10-16 | $287.66 | The Home Depot, Inc. Q2 FY20 results | 2.85 | -0.92 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +0.9% | -5.5pp | +13.9% | ✓ |
+| 2020-10-23 | $283.00 | The Home Depot, Inc. Q2 FY20 results | 2.85 | -0.89 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +2.2% | -9.4pp | +15.2% | ✓ |
+| 2020-10-30 | $266.71 | The Home Depot, Inc. Q2 FY20 results | 2.85 | -0.21 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +17.1% | -5.6pp | +21.6% | ✓ |
+| 2020-11-06 | $284.24 | The Home Depot, Inc. Q2 FY20 results | 2.85 | -0.90 | 1.72x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +4.8% | -6.1pp | +13.5% | ✓ |
+| 2020-11-13 | $277.17 | The Home Depot, Inc. Q2 FY20 results | 2.85 | -0.59 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +18.6% | +4.0pp | +15.9% | ✗ |
+| 2020-11-18 | $269.83 | The Home Depot, Inc. Q3 FY20 results | 2.85 | -0.32 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +21.2% | +6.7pp | +18.6% | ✓ |
+| 2020-11-27 | $275.99 | The Home Depot, Inc. Q3 FY20 results | 2.85 | -0.53 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +23.3% | +9.4pp | +15.3% | ✗ |
+| 2020-12-04 | $263.99 | The Home Depot, Inc. Q3 FY20 results | 2.85 | -0.02 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.6% | +16.4pp | +19.9% | ✗ |
+| 2020-12-11 | $264.55 | The Home Depot, Inc. Q3 FY20 results | 2.85 | -0.05 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +26.5% | +15.9pp | +19.0% | ✗ |
+| 2020-12-18 | $270.45 | The Home Depot, Inc. Q3 FY20 results | 2.85 | -0.32 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.8% | +17.7pp | +15.9% | ✗ |
+| 2020-12-24 | $270.92 | The Home Depot, Inc. Q3 FY20 results | 2.85 | -0.31 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.9% | +15.9pp | +15.2% | ✗ |
+| 2020-12-31 | $265.62 | The Home Depot, Inc. Q3 FY20 results | 2.85 | -0.09 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.3% | +18.8pp | +17.0% | ✗ |
+| 2021-01-08 | $269.09 | The Home Depot, Inc. Q3 FY20 results | 2.85 | -0.23 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +23.3% | +18.3pp | +14.7% | ✗ |
+| 2021-01-15 | $275.59 | The Home Depot, Inc. Q3 FY20 results | 2.85 | -0.44 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.3% | +16.1pp | +11.5% | ✗ |
+| 2021-01-22 | $284.00 | The Home Depot, Inc. Q3 FY20 results | 2.85 | -0.68 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +15.9% | +9.4pp | +8.0% | ✗ |
+| 2021-01-29 | $270.82 | The Home Depot, Inc. Q3 FY20 results | 2.85 | -0.25 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.2% | +9.3pp | +12.9% | ✓ |
+| 2021-02-05 | $278.86 | The Home Depot, Inc. Q3 FY20 results | 2.85 | -0.48 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.0% | +14.5pp | +9.4% | ✓ |
+| 2021-02-12 | $277.51 | The Home Depot, Inc. Q3 FY20 results | 2.85 | -0.41 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +19.2% | +12.2pp | +9.7% | ✓ |
+| 2021-02-19 | $279.64 | The Home Depot, Inc. Q3 FY20 results | 2.85 | -0.46 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.8% | +11.3pp | +8.6% | ✓ |
+| 2021-02-24 | $259.97 | The Home Depot, Inc. Q4 FY20 results | 2.70 | +1.01 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.6% | +15.3pp | +16.8% | ✓ |
+| 2021-03-05 | $253.52 | The Home Depot, Inc. Q4 FY20 results | 2.70 | +1.08 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.3% | +14.8pp | +19.5% | ✓ |
+| 2021-03-12 | $273.10 | The Home Depot, Inc. Q4 FY20 results | 2.70 | +0.89 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.2% | +9.2pp | +10.7% | ✓ |
+| 2021-03-19 | $289.10 | The Home Depot, Inc. Q4 FY20 results | 2.70 | +0.49 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +4.8% | +1.5pp | +4.3% | ✓ |
+| 2021-03-26 | $303.81 | The Home Depot, Inc. Q4 FY20 results | 2.70 | +0.17 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -2.0% | -5.1pp | -1.0% | ✓ |
+| 2021-04-01 | $307.75 | The Home Depot, Inc. Q4 FY20 results | 2.70 | +0.07 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +0.7% | -4.6pp | -2.4% | ✓ |
+| 2021-04-09 | $319.23 | The Home Depot, Inc. Q4 FY20 results | 2.70 | -0.41 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -5.0% | -7.4pp | -6.0% | ✓ |
+| 2021-04-16 | $328.08 | The Home Depot, Inc. Q4 FY20 results | 2.70 | -0.73 | 1.38x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -6.5% | -8.3pp | -8.6% | ✓ |
+| 2021-04-23 | $323.89 | The Home Depot, Inc. Q4 FY20 results | 2.70 | -0.56 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -2.8% | -4.7pp | -7.5% | ✓ |
+| 2021-04-30 | $323.67 | The Home Depot, Inc. Q4 FY20 results | 2.70 | -0.55 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -2.6% | -5.2pp | -7.4% | ✓ |
+| 2021-05-07 | $339.25 | The Home Depot, Inc. Q4 FY20 results | 2.70 | -1.07 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -10.3% | -11.0pp | -11.8% | ✓ |
+| 2021-05-14 | $323.63 | The Home Depot, Inc. Q4 FY20 results | 2.70 | -0.54 | 1.26x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -5.7% | -7.5pp | -7.5% | ✓ |
+| 2021-05-19 | $314.45 | The Home Depot, Inc. Q1 FY21 results | 3.15 | +1.13 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -2.8% | -7.7pp | -4.8% | ✗ |
+| 2021-05-28 | $318.91 | The Home Depot, Inc. Q1 FY21 results | 3.15 | +1.03 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -3.6% | -6.5pp | -6.2% | ✗ |
+| 2021-06-04 | $311.01 | The Home Depot, Inc. Q1 FY21 results | 3.15 | +1.18 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.0% | -4.2pp | -3.9% | ✗ |
+| 2021-06-11 | $310.77 | The Home Depot, Inc. Q1 FY21 results | 3.15 | +1.18 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.5% | -3.7pp | -3.8% | ✗ |
+| 2021-06-18 | $302.61 | The Home Depot, Inc. Q1 FY21 results | 3.15 | +1.26 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.2% | -4.7pp | -1.1% | ✗ |
+| 2021-06-25 | $313.63 | The Home Depot, Inc. Q1 FY21 results | 3.15 | +1.16 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.7% | -3.8pp | -4.4% | ✗ |
+| 2021-07-02 | $322.70 | The Home Depot, Inc. Q1 FY21 results | 3.15 | +0.96 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.9% | -4.2pp | -6.9% | ✗ |
+| 2021-07-09 | $322.09 | The Home Depot, Inc. Q1 FY21 results | 3.15 | +0.97 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.3% | -4.9pp | -6.6% | ✗ |
+| 2021-07-16 | $321.54 | The Home Depot, Inc. Q1 FY21 results | 3.15 | +0.98 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +3.1% | -3.9pp | -6.3% | ✗ |
+| 2021-07-23 | $332.84 | The Home Depot, Inc. Q1 FY21 results | 3.15 | +0.78 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +0.8% | -4.8pp | -9.4% | ✗ |
+| 2021-07-30 | $328.19 | The Home Depot, Inc. Q1 FY21 results | 3.15 | +0.87 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +5.6% | -1.5pp | -7.9% | ✗ |
+| 2021-08-06 | $329.84 | The Home Depot, Inc. Q1 FY21 results | 3.15 | +0.84 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +3.5% | -0.3pp | -8.2% | ✗ |
+| 2021-08-13 | $331.32 | The Home Depot, Inc. Q1 FY21 results | 3.15 | +0.83 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +4.5% | +1.7pp | -8.5% | ✓ |
+| 2021-08-18 | $321.55 | The Home Depot, Inc. Q2 FY21 results | 1.70 | -2.14 | 2.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.5% | +4.3pp | -5.7% | ✗ |
+| 2021-08-27 | $323.38 | The Home Depot, Inc. Q2 FY21 results | 1.70 | -2.14 | 3.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.5% | +4.0pp | -6.1% | ✗ |
+| 2021-09-03 | $330.34 | The Home Depot, Inc. Q2 FY21 results | 1.70 | -2.14 | 3.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.5% | +3.2pp | -7.9% | ✗ |
+| 2021-09-10 | $331.95 | The Home Depot, Inc. Q2 FY21 results | 1.70 | -2.14 | 4.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.7% | +0.9pp | -8.2% | ✗ |
+| 2021-09-17 | $335.67 | The Home Depot, Inc. Q2 FY21 results | 1.70 | -2.12 | 4.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.4% | -2.9pp | -8.9% | ✓ |
+| 2021-09-24 | $337.49 | The Home Depot, Inc. Q2 FY21 results | 1.70 | -2.14 | 5.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.8% | -4.6pp | -9.2% | ✓ |
+| 2021-10-01 | $329.86 | The Home Depot, Inc. Q2 FY21 results | 1.70 | -2.17 | 3.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.7% | -5.1pp | -6.9% | ✓ |
+| 2021-10-08 | $334.34 | The Home Depot, Inc. Q2 FY21 results | 1.70 | -2.17 | 4.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.8% | -8.8pp | -8.1% | ✓ |
+| 2021-10-15 | $350.41 | The Home Depot, Inc. Q2 FY21 results | 1.70 | -2.17 | 9.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.3% | -11.9pp | -12.2% | ✓ |
+| 2021-10-22 | $365.99 | The Home Depot, Inc. Q2 FY21 results | 1.70 | -2.17 | 16399.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.5% | -13.3pp | -15.9% | ✓ |
+| 2021-10-29 | $371.74 | The Home Depot, Inc. Q2 FY21 results | 1.70 | -2.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.5% | -13.6pp | -17.3% | ✓ |
+| 2021-11-05 | $368.40 | The Home Depot, Inc. Q2 FY21 results | 1.70 | -2.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.5% | -11.0pp | -16.5% | ✓ |
+| 2021-11-12 | $372.63 | The Home Depot, Inc. Q2 FY21 results | 1.70 | -2.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.6% | -14.6pp | -17.5% | ✓ |
+| 2021-11-17 | $394.85 | The Home Depot, Inc. Q3 FY21 results | 2.20 | -1.63 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.2% | -17.3pp | -22.2% | ✓ |
+| 2021-11-26 | $402.70 | The Home Depot, Inc. Q3 FY21 results | 2.20 | -1.63 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.0% | -21.0pp | -23.7% | ✓ |
+| 2021-12-03 | $407.81 | The Home Depot, Inc. Q3 FY21 results | 2.20 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.7% | -21.8pp | -24.7% | ✓ |
+| 2021-12-10 | $415.40 | The Home Depot, Inc. Q3 FY21 results | 2.20 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.6% | -18.0pp | -26.1% | ✓ |
+| 2021-12-17 | $387.98 | The Home Depot, Inc. Q3 FY21 results | 2.20 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.6% | -9.5pp | -20.8% | ✓ |
+| 2021-12-23 | $397.07 | The Home Depot, Inc. Q3 FY21 results | 2.20 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.2% | -11.6pp | -22.5% | ✓ |
+| 2021-12-31 | $415.01 | The Home Depot, Inc. Q3 FY21 results | 2.20 | -1.86 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.7% | -15.5pp | -25.7% | ✓ |
