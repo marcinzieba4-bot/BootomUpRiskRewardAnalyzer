@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  AMZN  ·  Amazon.com, Inc.  ·  $3,462.52  ·  RETROSPECTIVE as of 2021-09-17
+  Signal: ◉ BUY   Ratio B: 0.03x   Adj gap: +1.41  [UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2021-09-17; latest print Q2 2021 (Jul 29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2021E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  North America                 $267.94  $267.94  $425.69    +0.00   +157.75
+    +38.4% revenue in FY20
+  International                 $118.40  $118.40  $188.11    +0.00   +69.71
+    +39.7% revenue in FY20
+  AWS                           $ 51.45  $51.45  $81.74    +0.00   +30.29
+    +29.5% revenue in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $437.79  $437.79  $695.54    +0.00   +257.75
+  FY2021E = FY20 $386.064B × (1 + 13.4%: the Q3 2021 net sales guide (Q2 2021 release), YoY, applied to the year (no FY21 net sales guide)); split pro rata to FY20 net sales by segment (FY2020 10-K), growth on the year before
+  Q2 2021 (Jul 29): revenue $113.080B +27.2% YoY (+4.2% QoQ); inventories +23.1%; operating expenses +36.8%;
+  gross margin 43.25% (+247.4bp); operating margin 6.81% (+23.9bp); EPS $15.12 vs $10.30
+  Q2 2021: net sales $113,080M vs $88,912M a year earlier (+24% excluding changes in foreign exchange rates, the release), $108,518M the quarter before; fulfillment, marketing, technology and content, and general and administrative expenses $41,191M vs $30,119M; inventories $24,119M vs $19,599M a year earlier; operating income $7,702M vs $5,843M; GAAP diluted EPS $15.12 vs $10.30; diluted shares 514M
+  Q3 2021 outlook: Q3 2021 net sales $106,000-112,000M ('Net sales are expected to be between $106.0 billion and $112.0 billion, or to grow between 10% and 16% compared with third quarter 2020.') against Q3 2020's $96,145M: +10.3% to +16.5% YoY, +9.6% to +15.8% excluding the currency effect ('This guidance anticipates a favorable impact of approximately 70 basis points from foreign exchange rates.'); operating income $2,500-6,000M, display only ('Operating income is expected to be between $2.5 billion and $6.0 billion, compared with $6.2 billion in third quarter 2020.'); the release adds: 'This guidance assumes approximately $1.0 billion of costs related to COVID-19.'; FY21: no full-year guide in numbers; no EPS guide; no margin guide (none is derived from two guided figures)
+
+  FY2021E EPS check:  $437.790B × 6.3% pre-tax × (1−11.8%) ÷ 0.514B  =  $47.03  (FY2021E: no EPS guide in any filing, FY20's $41.83 stands)
+  FY2023E BEAR check: $437.790B × 6.3% ÷ 0.526B  =  $45.99  (scenario $41.83)
+  FY2023E BULL check: $695.540B × 6.7% ÷ 0.526B  =  $77.74  (scenario $89.42)
+  Every 1pp of pre-tax margin ≈ $7.512 EPS ≈ $951.05/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net sales growth                       -7.0%    ≥13.0%    ≥33.0%   ≥839.0%    +27.2%  ◦ BASE  ██░░
+  Gross margin change                 -790.0bp  ≥-420.0bp  ≥-50.0bp  ≥600.0bp  +247.4bp  ▲ BULL  ███░
+  Opex growth less net sales          +143.0pp   ≤61.0pp  ≤-20.0pp  ≤-328.0pp    +9.6pp  ◦ BASE  ██░░
+  Inventory growth less net sales     +1252.0pp  ≤633.0pp   ≤13.0pp  ≤-89.0pp    -4.1pp  ▲ BULL  ███░
+  Operating margin change             -4200.0bp  ≥-1910.0bp  ≥380.0bp  ≥1890.0bp   +23.9bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $3,462.52 + 15% hurdle)
+  SCA adjustment:    +0.08  ·  EPP-distance adj +0.20  →  Adj composite 2.63  →  Gap +1.41  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 net sales +37.6%, gross margin 39.6%; Q2 net sales +27.2% YoY (+24% excluding exchange rates)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 82.8x FY21E vs a 126.6x 10-yr ex-FY12 ex-FY14 median (38th percentile of its own range)  (+0.20 × 25%  =  +0.050)
+    -  Growth vs own history: Q3 2021 net sales guide excluding the currency effect it states (Q2 2021 release) +9.6-15.8% vs a 27.1% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and marketable securities $89.894B and long-term debt $50.279B (Q2 2021), FY20 free cash flow $31.020B (operating cash flow less purchases of property and equipment, net of proceeds from sales and incentives, the company's definition), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net sales growth                      +27.2%     -7.0%  -34.2%  Customers spend less or shop elsewhere
+  Gross margin change                 +247.4bp  -790.0bp  -1037.4bp  Lower prices and free shipping cost more
+  Opex growth less net sales            +9.6pp  +143.0pp  +133.4pp  Fulfillment and technology outgrow sales
+  Inventory growth less net sales       -4.1pp  +1252.0pp  +1256.1pp  Inventory builds ahead of demand
+  Operating margin change              +23.9bp  -4200.0bp  -4223.9bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$5,619.30  (model)  /  $2,986.66 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: revenue went from +43.8% (Q1 2021) to +27.2% YoY (Q2 2021), +4.2% on the quarter before;
+  the bear case needs net sales growth and the gross margin (+247.4bp
+  now) giving way. Lower prices, free shipping and fulfillment
+  costs reach the margins first; the EPS follows.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $41.83  (FY2021E: no EPS guide in any filing, FY20's $41.83 stands)
+  Min viable P/E at panic:          98x  [median of calendar-year P/E lows: 2011 126.4x, 2013 420.7x, 2015 229.6x, 2016 98.4x, 2017 122.5x, 2018 59.0x, 2019 65.2x, 2020 40.1x, 2021 70.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $4,099.34/share
+  Current $3,462.52 vs Updated EPP $4,099.34:  -16%  ✓ BELOW panic floor — deep-value zone
+  Bear $2,986.66 vs Updated EPP $4,099.34:  -27%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net sales growth                              13.0      -14.2   BASE floor (vs +27 now)
+  Gross margin change                         -420.0     -667.4   BASE floor (vs +247 now)
+  Opex growth less net sales                    61.0      +51.4   BASE floor (vs +10 now)
+  Inventory growth less net sales              633.0     +637.1   BASE floor (vs -4 now)
+  Operating margin change                    -1910.0    -1933.9   BASE floor (vs +24 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $41.83 × (1+9.6%)² = $50.23
+  At 126x P/E (conservative):  $6,329.25/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $6,329.25  (▲2,866.73 from $3,462.52)
+  Conservative total return:  +83% over 2yr  = +41%/yr
+
+  At 82.8x the multiple is already near its 126x median, so the conservative
+  case is a growth question: breakeven at 126x needs FY2023E EPS of $27.48,
+  i.e. -18.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $2,871.00  –  $3,773.08  (at 66th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         27% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.14
+  1-sigma range (1yr):  $2,517.25  –  $4,407.79  ($3,462.52 ± 27%)
+  2-sigma range (1yr):  $1,571.98  –  $5,353.06
+  ────────────────────────────────────────────────────────────
+  Bear $2,986.66 requires:  ~0.5σ price move  (within normal vol range)
+  An online retailer priced on its growth: the stock is +17% off its March
+  low (52 weeks) while revenue went from +43.8% (Q1 2021) to +27.2% YoY (Q2 2021), +4.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       41.83   71.4x  $2,986.66    12.0%     72.2%   -60.2pp  EPS +0.0%/yr (worst year FY11-FY20 ex-FY12 ex-FY14, capped at 0%); P/E to its 10th pct
+  BASE       52.08  126.6x  $6,593.33    42.0%     20.7%   +21.3pp  EPS +11.6%/yr (Q3 2021 guide YoY ex-FX + margin + buyback); P/E at its 10-yr ex-FY12 ex-FY14 median
+  BULL       89.42  194.4x  $17,383.25    38.7%      5.9%   +32.7pp  EPS +46.2%/yr (FY11-FY20 ex-FY12 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL     205.80  462.3x  $95,141.34     7.3%      1.1%    +6.2pp  EPS +121.8%/yr (best 2-yr run FY11-FY20 ex-FY12 ex-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $16,794.14  /  Market EV: $5,619.30  /  Current: $3,462.52
+  Conservative EV (2yr, ④): $6,329.25 + $0.00 divs = $6,329.25 total value
+  Downside (→ Bear $2986.66): 13.7%   Upside (→ Bull $17383.25): 402.0%   Ratio B 0.03x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $3,462.52 the market needs $4,579.18 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 2.63: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.03x     -16%    +1.41  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.01x     -16%    +1.63  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.13x     -16%    +1.14  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.03x     -16%    +1.41  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.04x     -16%    +1.41  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.03x     -16%    +1.71  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.03x     -18%    +1.41  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.03x     -16%    +1.41  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2021 print (October) — revenue against the Q3 2021 net sales guide excluding the currency effect it states (Q2 2021 release): +9.6-15.8% YoY
+  (2) Gross margin — +247.4bp in Q2 2021: lower prices and free shipping against volume
+  (3) The Q3 2021 operating income guide — $2,500-6,000M (Q2 2021 release)
+  (4) Operating margin — 6.81% in Q2 2021 (+24bp YoY): what growth, lower prices and technology spending leave
+  (5) Capital structure at 83x — 'In February 2016, the Board of Directors authorized a program to repurchase up to $5.0 billion of our common stock, with no fixed expiration.' 'There were no repurchases of common stock in 2018, 2019, or 2020.' (FY2020 10-K); no dividend
+  ◉ BUY  |  EPP floor $4,099.34  |  ADD below ~$5,604.33  |  TRIM above $17,383.25
+════════════════════════════════════════════════════════════════════════
+

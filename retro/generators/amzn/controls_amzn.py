@@ -6,6 +6,7 @@ changes (a fact that changes nothing is 'inert'). Four processes.
     python3 retro/generators/amzn/controls_amzn.py [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/amzn/controls_amzn.py --start 2010-01-04 --end 2013-12-31 --from 2010-01-01
     python3 retro/generators/amzn/controls_amzn.py --start 2014-01-06 --end 2017-12-31 --from 2014-01-01
+    python3 retro/generators/amzn/controls_amzn.py --start 2018-01-01 --end 2021-12-31 --from 2018-01-01
 
 Each print's net sales are raised 10% with every derived field re-derived, each Q4 print's full-year EPS by $0.10, each vintage's last-year
 EPS by $0.01 and revenue by $0.5B, each quarter guide by 5% (its growth re-derived) and each full-year guide by 5%. A Q4 print whose year is
@@ -79,7 +80,7 @@ def alter(kind, i):
     elif kind == "excluded":
         v = f["history_vintages"][i]
         v["eps_excluded"] = {y: "CONTROL" for y in v["eps_excluded"]}
-    elif kind.endswith("_quote"):
+    elif kind.endswith(("_quote", "_note")):
         f["history_vintages"][i][kind] = "CONTROL"
     elif kind == "fx":
         lc(f["guides"][i], 100)
@@ -111,9 +112,10 @@ for i, g in enumerate(facts0["guides"]):
 for i, v in enumerate(facts0["history_vintages"]):
     if v["eps_excluded"]:
         CS.append(("excluded", i, f"{v['fy_label']} vintage, the excluded year's note", v["published"]))
-    for q, th in (("cloud_quote", "CLOUD"), ("ecommerce_quote", "ECOMMERCE"), ("streaming_quote", "STREAMING"), ("energy_quote", "ENERGY_TRANSITION")):
+    for q, th in (("cloud_quote", "CLOUD"), ("ecommerce_quote", "ECOMMERCE"), ("streaming_quote", "STREAMING"), ("energy_quote", "ENERGY_TRANSITION"),
+                  ("ev_note", "EV"), ("crypto_quote", "CRYPTO"), ("stores_note", "ECOMMERCE")):
         if v.get(q):
-            CS.append((q, i, f"{v['fy_label']} vintage, {th} words", max(v["published"], B.TAXO["themes"][th]["live_from"])))
+            CS.append((q, i, f"{v['fy_label']} vintage, {th} words ({q})", max(v["published"], B.TAXO["themes"][th]["live_from"])))
 for i, g in enumerate(facts0["guides"]):
     if g.get("fx_bp") is not None:
         CS.append(("fx", i, f"{g['quarter']} guide ({g['doc']}), currency effect +100bp", g["published"]))

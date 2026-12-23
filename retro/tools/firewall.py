@@ -7961,7 +7961,8 @@ try:
                  cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED",
                  pe_window_start="1990-01-02", kind="CYCLICAL", margin_signal_name="PLANTED", fy_label="PLANTED",
                  eps_first_excluded={"1990": "PLANTED"}, cloud_quote="PLANTED", cloud_doc="PLANTED",
-                 ecommerce_quote="PLANTED", streaming_quote="PLANTED", energy_quote="PLANTED")
+                 ecommerce_quote="PLANTED", streaming_quote="PLANTED", energy_quote="PLANTED",
+                 stores_note="PLANTED", ev_note="PLANTED", crypto_quote="PLANTED")
     # </AMZN firewall block>
     # <HLT firewall block>
     # </HLT firewall block>
