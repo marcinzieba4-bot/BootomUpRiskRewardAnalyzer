@@ -42,8 +42,13 @@ forward revenue growth while it stands (method r2's yearly local-currency guide,
 ('sales_guide') sets the segment bridge only; a release that withdraws the year's guidance ('withdrawn') voids every earlier range for that
 year (the LOW, SHW and CAT rule), and the latest quarter's organic growth stands again; EV and CRYPTO, live from 2020, are out of scope.
 
+From 2022 (retro/README.md, "CL 2022-2026"): a growth range below zero prints with its signs; from the Q1 2024 release the sales table is printed
+to one decimal and need not sum, so the organic figure is the printed one (within 0.1 point of its parts); a recast vintage may come before any
+dividend since its 10-K, whose rate then stands; an organic outlook in words only leaves the last range standing (the frozen rule); GENAI, live
+from 2022-11-30, and GLP1, live from 2023-08-08, are out of scope.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. No earnings 8-K of 2007-2013 came on a Friday; eight of 2014-2017 and all sixteen of 2018-2021 did, each
+is the first trading day after it. No earnings 8-K of 2007-2013 came on a Friday; eight of 2014-2017 and all thirty-six of 2018-2026 did, each
 before the open, so that Friday, the week's last trading day, is the date.
 
 Output goes to staging/retrospective/CL until the series is added to the archive (--out archive/retrospective/CL).
@@ -86,6 +91,11 @@ LATER_SPLITS = {"2013-05-16": 2.0}      # Yahoo's factors after every built date
 def fiscal_year_end(n):
     """Colgate's fiscal year n is the calendar year n."""
     return dt.date(n, 12, 31)
+
+
+def growth(a):
+    """A growth range as text: '3-5%', and '-8% to -7%' for a decline."""
+    return f"{a[0]:g}-{a[1]:g}%" if a[0] >= 0 else f"{a[0]:g}% to {a[1]:g}%"
 
 
 def fiscal_year(day):
@@ -131,10 +141,13 @@ def check_print(p):
     g, g0 = mg(r["ex_rev_m"] - r["ex_cogs_m"], r["ex_rev_m"]), mg(r["ex_rev_prior_m"] - r["ex_cogs_prior_m"], r["ex_rev_prior_m"])
     pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
     ov = r.get("organic_volume_pct", r["volume_pct"])       # the organic volume, where an acquisition is in the volume growth
-    assert r["organic_stated"] in (None, round(ov + r["price_pct"], 1)), (p["quarter"], "organic is volume plus pricing")
+    org = round(ov + r["price_pct"], 1)
+    if p["fy"] >= 2024 and r["organic_stated"] is not None and abs(r["organic_stated"] - org) < 0.11:       # (CL 2022-2026) the printed figure, where rounding moves the sum
+        org = r["organic_stated"]
+    assert r["organic_stated"] in (None, org), (p["quarter"], "organic is volume plus pricing")
     assert p.get("organic_volume_pct") == r.get("organic_volume_pct"), p["quarter"]
     want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]),
-            "organic_pct": round(ov + r["price_pct"], 1), "volume_pct": r["volume_pct"], "price_pct": r["price_pct"],
+            "organic_pct": org, "volume_pct": r["volume_pct"], "price_pct": r["price_pct"],
             "fx_pct": r["fx_pct"], "op_margin": m, "op_margin_bp": round((m - m0) * 100 + 0.0, 1), "gross_margin": g,
             "gross_margin_bp": round((g - g0) * 100 + 0.0, 1), "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"],
             "eps_pct": pct(r["eps_q_prior"], r["eps_q"]), "diluted_shares_m": r["dil_sh_m"]}
@@ -237,7 +250,7 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = round((lo + hi) / 2, 4)
         base = eps_hist[last_fy]
         assert abs(lo / (1 + ge["eps_growth"][0] / 100) - base) < 1e-4, (ge["doc"], "the growth range must sit on the last full year's EPS")
-        eps_label = (f"{fy_e}: the {ge['doc']}'s ${lo:.4f}-{hi:.4f} a diluted share (growth of {ge['eps_growth'][0]:g}-{ge['eps_growth'][1]:g}% on "
+        eps_label = (f"{fy_e}: the {ge['doc']}'s ${lo:.4f}-{hi:.4f} a diluted share (growth of {growth(ge['eps_growth'])} on "
                      f"FY{last_fy % 100:02d}'s ${money(base)}, excluding the listed items), midpoint = ${eps_now:.4f}")
     # no sales guide in numbers in any release: the latest quarter's organic sales growth (the LLY, MMM and ECL rule)
     fwd = [latest["organic_pct"]] * 2
@@ -256,6 +269,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if go:                                         # (CL 2018-2021) the yearly organic range, where one stands
         fwd = fy_growth = go["organic_guide"]
         fwd_kind = f"the {go['doc']}'s {fy_now} organic sales growth range: '{go['organic_words']}'"
+        if gw is not go and "organic_words" in gw:                                 # (CL 2022-2026) a later release speaks in words only
+            fwd_kind += f"; the {gw['doc']} gives no range ('{gw['organic_words']}'), so the last one stands"
         fwd_label, fwd_short, fwd_period = f"{fy_now} organic sales guide", f"{fy_now} organic guide", fy_now
         fy_rev_label = f"the {go['doc']}'s {fy_now} organic sales growth range of {go['organic_guide'][0]:g}-{go['organic_guide'][1]:g}% (no net sales range in numbers)"
     if gs:
@@ -267,7 +282,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if gw and gw.get("withdrawn"):
         guide_text = f"{fy_now} guide: none stands ({gw['doc']}): '{gw['eps_words']}'"
     elif gw:
-        bits = ([f"EPS growth of {ge['eps_growth'][0]:g}-{ge['eps_growth'][1]:g}%: '{ge['eps_words']}'", "no sales range in numbers"] if ge else
+        bits = ([f"EPS growth of {growth(ge['eps_growth'])}: '{ge['eps_words']}'", *([] if "organic_guide" in gw or "sales_guide" in gw else ["no sales range in numbers"])] if ge else
                 ["no EPS range in numbers" if go else "no EPS or sales range in numbers"] + ([f"in words: '{gw['eps_words']}'"] if "eps_words" in gw else [])) + \
                ([f"gross margin (a component: display only): '{gw['gm_words']}'"] if "gm_words" in gw else [])
         if "organic_words" in gw:
@@ -284,7 +299,6 @@ def build(as_of, facts, raw, spx, engine, out):
     dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
     # (a dividend the 10-K itself announces counts from the 10-K; a recast vintage keeps its 10-K's date)
     divs = [d for d in facts["dividends"] if h.get("annual_published", h["published"]) <= d["published"] <= as_of]
-    assert divs or "annual_published" not in h, (as_of, "a recast vintage needs the dividends since its 10-K")
     if divs:
         dividend = round(divs[-1]["quarterly"] * 4, 2)
         dividend_note = f"{divs[-1]['note']}: '{divs[-1]['quote']}' ({divs[-1]['source']})"
@@ -322,7 +336,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a consumer products company on these dates
     # (OFFSHORE is scoped to IT services) ──
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]     # each read for CL below (retro/README.md, "CL"); a later range adds its readings
+    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]     # each read for CL below (retro/README.md, "CL"); a later range adds its readings
     assert live and [k for _, k, _ in live] == order[:len(live)], (as_of, "a live theme needs its scope reading for CL first", live)
     trade = "consumer products"
     stage, watch, factors = "none", [], []
@@ -334,12 +348,12 @@ def build(as_of, facts, raw, spx, engine, out):
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why += (f"; no disruption theme in the registry is live for a {trade} company on this date (of the live themes, {scopes}: "
                 f"{'neither' if len(live) == 2 else 'none'} names one), so the watch list is empty; {h['cloud_note']}")
-    for _, k, _ in live[2:]:                       # (CL 2014-2017, 2018-2021) each later theme with the reading of the 10-K in force
+    for _, k, _ in live[2:]:                       # (CL 2014-2017, 2018-2021, 2022-2026) each later theme with the reading of the 10-K in force
         why += f"; {k}: {h['theme_reads'][k]}"
     kind, pit_risk = "DURABLE", 2
     nq = f"Q{latest['q'] % 4 + 1} {latest['fy'] + (1 if latest['q'] == 4 else 0)}"
     cat3 = (f"(3) The {fy_now} outlook — withdrawn or not given ({gw['doc']}): '{gw['eps_words']}'" if gw and gw.get("withdrawn") else
-            f"(3) The {fy_now} outlook — EPS growth of {ge['eps_growth'][0]:g}-{ge['eps_growth'][1]:g}% ({ge['doc']})" if ge else
+            f"(3) The {fy_now} outlook — EPS growth of {growth(ge['eps_growth'])} ({ge['doc']})" if ge else
             f"(3) The {fy_now} outlook — organic sales growth of {go['organic_guide'][0]:g}-{go['organic_guide'][1]:g}% ({go['doc']}); EPS in words: '{gw['eps_words']}'" if go else
             f"(3) The {fy_now} outlook, in words only ({gw['doc']}): '{gw['eps_words']}'" if gw and "eps_words" in gw else
             f"(3) The {fy_now} outlook — none yet")
@@ -375,7 +389,8 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     share_txt = "after the 1999 split" if len(done) < 2 else "after the 1999 and 2013 splits"
     before = [y for y in sorted(eps_hist) if crossed(h["eps_published"].get(str(y), latest["published"]))]     # a Q4 print's year: its own release
-    quoted = "are before it" if len(before) == len(eps_hist) or not before else f"for FY{before[0] % 100:02d}-FY{before[-1] % 100:02d} are before it"
+    quoted = "are before it" if len(before) == len(eps_hist) or not before else f"for FY{before[0] % 100:02d} are before it" if len(before) == 1 else \
+        f"for FY{before[0] % 100:02d}-FY{before[-1] % 100:02d} are before it"
     norm = h["normalization"] + (f"; {h['split_note']}; the figures quoted here {quoted}" if "split_note" in h else "")
     note = latest["note"] + (" (per share before the two-for-one split)" if crossed(latest["published"]) else "")
     buy = h["cash_return_text"] + (" (a count set before the two-for-one split)" if crossed(h.get("annual_published", h["published"])) else "")
