@@ -96463,6 +96463,12 @@ Judgement calls that could carry hindsight:
 **The series ends here:** 990 weekly dates, 2008-01-04 to 2026-12-18. The next print is the Q4 2026 release (January or February 2027). FY2026 will need the one-off tests on its own 10-K: its releases to Q3 already show large gains outside
 operating income.
 
+**Firewall** (after the build, validation outputs and this section were committed, before any outcome): 0 files changed and no planted text at all 26 cutoffs: 2022-01-03, every print and
+10-K date of the range, 2022-05-31 and 2022-06-06 (the split's filing and its first day), 2022-11-30 (GENAI), 2023-08-08 (GLP1) and 2026-12-19 (731 to 990 dates each), one at a time, with the checksums of `retro/.cache` the
+same before and after. The planted vintage now also carries words on energy, GENAI and GLP1, and a split the sheet dates to the cutoff or later gets another ratio. A first pass stopped at 2022-07-29: the split helper
+rescaled every record of the sheet, later ones included, and met the planted vintage. No model had used such a record. It now reads only facts public on the date, every model rebuilt byte for byte, and all cutoffs, the sensitivities and
+the controls were run again.
+
 <!-- end of AMZN -->
 
 ## HLT (Hilton Worldwide Holdings Inc.): the hundred-and-forty-sixth ticker, in staging, from its 2013 listing
