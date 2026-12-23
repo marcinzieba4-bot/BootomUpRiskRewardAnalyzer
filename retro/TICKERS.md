@@ -4948,6 +4948,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   plus other revenue, EBIT is operating income less net other expense. Growth stays as published over the extra week: Q4 FY17 +10.0% (first built at +4.4%, corrected on the PEP precedent: ten classes), Q4 FY18 +0.0% (six classes). The fiscal
   2020 guide ($6.70-7.00) is withdrawn from 2020-05-20, the first filing that says so; the last full year's EPS stands from then to the end of 2021, because no later release guides in numbers. EV and CRYPTO
   don't cover it. RICH 191, CHEAP 14, FAIR 4; a five-year P/E window would move 15 classes. Next: Q4 FY21 and the FY2021 10-K.
+  2022-2026 (259 dates to 2026-12-18, none refused; `gen_tgt_2022.py`, "TGT 2022-2026"): an operating margin guide in numbers is now the guided margin step (the LOW encoding). "Centered around 6 percent" makes 38 dates
+  from 2022-05-19 to 2023-02-24 RICH that would be CHEAP without it; no EPS figure for fiscal 2022, so $13.56 stands. Fiscal 2022's -55.6% sets BEAR from 2023-03-01. One revenue line, net sales, from the Q4 FY24 release. The +1% sales guide of
+  fiscal 2025 stands under "a low-single digit decline". The fiscal 2026 EPS guide keeps the tariff refunds, as the company's adjusted EPS does; the five CHEAP dates from 2026-11-19 rest on them. GENAI and GLP1 don't cover it.
+  RICH 201, FAIR 44, CHEAP 14; a five-year P/E window would move 71 classes. The last date is CHEAP, ACCUMULATE. All ranges are built (990 dates).
 <!-- TGT notes end -->
 <!-- MO notes start -->
   MO (in progress)

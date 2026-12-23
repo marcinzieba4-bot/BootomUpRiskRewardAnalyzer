@@ -86223,7 +86223,7 @@ The next range needs: the Q4 2026 release and the FY2026 10-K (merger costs and 
 
 <!-- end of KHC -->
 
-## TGT (Target Corporation): the hundred-and-twenty-ninth ticker, in staging, 2008-2021
+## TGT (Target Corporation): the hundred-and-twenty-ninth ticker, in staging, 2008-2026
 
 The TGT series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/TGT.json`), generator
 (`retro/generators/tgt/gen_tgt.py`), builder (`retro/build_tgt.py`, the WMT builder with LOW's fiscal calendar) and engine
@@ -86592,6 +86592,92 @@ Judgement calls that could carry hindsight:
 
 **For the next range (2022-2026).** Start with the Q4 FY21 release and the FY2021 10-K; the window then starts at fiscal 2012, whose diluted shares are in the FY2014 10-K. Watch for: a fiscal 2022 guide given in numbers or in words
 only, sales guides in numbers (the builder reads `rev_guide`), an operating margin guide as a range (still no encoding), the 53-week year (as published, unless the release prints the equal-week growth itself), and GENAI from 2022-11-30.
+
+### TGT 2022-2026: a margin guide in numbers, net sales, a 53-week year, tariff refunds
+
+The last range. Everything not named here follows the rules above.
+
+```bash
+python3 -I retro/generators/tgt/gen_tgt_2022.py --filings <dir> --check     # the docstring lists the downloads; earlier facts must hash to the 2008-2021 sheet
+python3 retro/build_tgt.py --weekly 2022-01-03 2026-12-18                    # 259 dates, 2022-01-07 .. 2026-12-18, none refused
+python3 retro/generators/tgt/controls_tgt.py 2022-01-03 2026-12-18
+python3 retro/generators/tgt/sens_tgt_2022.py <scratch> 1/8                  # and 2/8 to 8/8
+```
+
+Read: the FY2021 to FY2025 10-Ks, the 20 earnings releases, the 8-K of 2026-02-11, and by search the other 8-Ks, the 15 10-Qs and the 12 prospectus supplements (guidance, tariffs, recasts, AI, weight-loss
+drugs). 566 strings pass `verbatim.py`. The five 10-Ks print one closing price each; Yahoo's match to the cent. Decided on 2026-12-23, before any outcome of these dates was computed:
+
+- **EPS** stays the company's adjusted EPS, its definition read again in each release: it leaves out one-offs only (the interchange fee settlement gains of Q1 FY25, the business transformation costs from Q3 FY25).
+- **One-offs and losses, tested each year.** Reported against adjusted: 2021 $14.10/$13.56, 2022 $5.98/$6.02, 2023 $8.94, 2024 $8.86, 2025 $8.13/$7.57. No year is a loss, none is excluded. Fiscal 2022 (-55.6%) sets BEAR
+  on every date from 2023-03-01.
+- **An operating margin guide in numbers is the guided margin step** (new in the builder, the LOW encoding). A level (`op_margin_guide_pct`) or basis points (`op_margin_guide_bp`), stepped from the base the guide states
+  (`fy_margin_guide_base`). "Centered around", "in a range around" and "approximately" are numbers (the repository's rule for "about" levels); bounds and a single quarter's figure are words and leave the last figure standing.
+  - Fiscal 2022: "8 percent or higher" (2022-03-01) is a bound, so no step. "In a range centered around 6 percent" (2022-05-18) is 6.0%, against an operating income margin of 8.44% in fiscal 2021. It stands to
+    2023-02-24: August's "around 6% in the back half" and November's "around 3 percent" for the fourth quarter guide part of the year.
+  - Fiscal 2026: +20bp on 2025's adjusted 4.6% (2026-03-03); "more than 20 basis points" (May) is a bound. In August the release gives the margin with the tariff refunds (around 6%) and without them (+50bp): the figure
+    without the item is used (the ACN and LOW rule). In November it gives only the figure with them, around 6.2%, so that stands (the Fremont rule: an impact is not a figure without the item).
+- **No EPS figure for fiscal 2022.** "High-single digit growth in Adjusted Earnings per Share" is words, so FY21's $13.56 stands all year, as LOW's fiscal 2021 did, next to a margin guide of 6%.
+- **EPS guides from fiscal 2023:** $7.75-8.75, $7.00-8.00 (2023), $8.60-9.60, $9.00-9.70, $8.30-8.90 (2024), $8.80-9.80, $7.00-9.00, $7.00-8.00 (2025), $7.50-8.50, $9.90-10.90, $10.65-11.40 (2026). Quarter ranges are text; so is the
+  Q3 FY23 release's fourth-quarter range. For fiscal 2025 the adjusted range is used where both are given.
+- **The tariff refunds stay in the fiscal 2026 EPS guide** ($1.65 of it in August, $2.14 in November) and in the quarters. The company's adjusted EPS includes them, and the releases print their effect, not an EPS range without
+  them (the AAPL, NKE and LOW reading of the same refunds).
+- **Sales guides in numbers, the first since fiscal 2008.** "In a range around 1 percent" for fiscal 2025 is +1%. From 2025-05-21 the guide is "a low-single digit decline", words, so +1% stands to 2026-02-27 (the MRK reading of the
+  same words; TGT's own fiscal 2008), though it is known to be too high. Fiscal 2026: +2%, +4%, +5%, +6%. Fiscal 2022 to 2024 have words or comparable sales only: BASE takes the latest quarter's growth.
+- **Net sales.** From the Q4 FY24 release (2025-03-04) one line, net sales, holds all revenue, and the company's gross margin rate moves to it. Total revenue is unchanged. The release restates the year-ago quarter and moves
+  some advertising and marketplace costs into cost of sales, so each change stays within one release.
+- **The 53rd week.** Fiscal 2023 has 53 weeks. The releases print the extra week's dollars ($1,715M) and no quarterly growth on equal weeks, so Q4 FY23 (+1.7%) and Q4 FY24 (-3.1%) stand as published. The Q4 FY24 release's "approximately 1
+  percent" on 52 weeks is for the year, not the quarter.
+- **The operating margin** of the prints stays earnings before interest and taxes as the statement gives it, one-offs noted with the company's own figure without them (the TGT rule; LOW's EBIT margin).
+- **Unfiled guidance.** The Q2 FY22 release refers to "prior guidance" for the second half that no filing before it gives. It enters with that release.
+- **Themes.** ECOMMERCE stays on the watch list in each 10-K's words; the FY2023 to FY2025 10-Ks add artificial intelligence to that risk factor, and the words are in the quotation (the WMT rule). GENAI (2022-11-30): the registry's scope
+  names no retailer and its evidence names none, so nothing is recorded. GLP1 (2023-08-08): no filing read names the drugs or weight loss; nothing is recorded. DURABLE, risk 2, unchanged.
+- **Dividends:** $1.08 a quarter (Q2 FY22), $1.10, $1.12, $1.14 and $1.16 (Q2 FY26), each from that quarter's release. The vintages carry the last declared rate.
+- **Adds nothing:** the 8-K of 2026-02-11 (it confirms the guide without numbers), the chief executive's succession and other officer, director, vote and bylaw 8-Ks, the debt offerings, the credit agreements.
+
+**Checks.** `run` passes on 259 of 259 dates, no warnings. The 731 earlier models rebuild byte for byte. `leak_scan --show 9999`: 8 hits, one coincidence (fiscal 2020 revenue plus 13.3% is $106.00B, later the fiscal 2021
+revenue). `forward_refs`: 5, all year ends the 10-Ks state. `selftext`: 0 misses. Controls: 64 altered facts, none changes an earlier date, all 64 change the first weekly date on or after publication.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 201, FAIR 44, CHEAP 14; AVOID 147, WATCHLIST 45, BUY 41, ACCUMULATE 26.** 2022: RICH 43, FAIR 9. 2023 and 2024: RICH on all 104 dates. 2025: FAIR 22, RICH 21, CHEAP 9. 2026: RICH 33, FAIR 13, CHEAP 5.
+  CHEAP is 2025-04-04 to 2025-05-16, 2025-09-26, 2025-10-10 and the last five dates, from 2026-11-19.
+- **RICH next to BUY, 2022-05-19 to 2023-02-24.** On $13.56 the multiple is at the bottom of its range (10.3x on 2022-06-17) and the BULL and BEAR prices favour the buyer, while the margin step puts BASE at -33% a year.
+- **The multiple** runs from 10.0x (2025-04-11) to 24.5x (2022-01-07) against a median of 14.5x to 15.9x. The price is at or below the EPP floor on 32 dates, all in 2022 and 2025.
+- **The last date, 2026-12-18: CHEAP, ACCUMULATE,** at 15.1x $11.03, with BASE at +34.6% a year: +6% sales, the margin from 4.6% to 6.2% and buybacks. The tariff refunds are in both the EPS and the margin.
+
+How far each call moves the classes (259 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| a five-year P/E window | 71 (35 RICH to FAIR, 34 to CHEAP) | 56 |
+| no operating margin guide read, no guided step | 59 | 18 |
+| of these, fiscal 2022 | 41 (38 RICH to CHEAP) | 0 |
+| of these, fiscal 2026 | 18 (13 FAIR and 5 CHEAP to RICH) | 18 |
+| no EPS guide read, last year's EPS standing | 52 | 51 |
+| every data signal at its BEAR value | 48 | 0 |
+| every data signal at its XBULL value | 82 (59 toward CHEAP from RICH, 23 FAIR to CHEAP) | 0 |
+| EPS as reported throughout, with the reported ranges | 33 (toward CHEAP) | 20 |
+| fiscal 2026 without the tariff refunds, EPS and the November margin (derived) | 18 (all to RICH) | 18 |
+| fiscal 2026: only the EPS without them (derived) | 16 | 18 |
+| fiscal 2026: only the November margin without them (derived, 5.1%) | 5 (CHEAP to FAIR) | 5 |
+| fiscal 2026: the August margin with them, 6.0% | 13 (FAIR to CHEAP) | 13 |
+| fiscal 2026: the step from 2025's reported 4.97% | 13 (FAIR to RICH) | 13 |
+| no sales guide in numbers read, the quarter's growth throughout | 14 | 1 |
+| fiscal 2025: the decline in words as -1% to -3%, or the +1% void | 12 (FAIR to RICH) each | 0 |
+| EPP floor at the 10th-percentile P/E | 12 | 0 |
+| the quarters' margins without the listed one-offs (derived) | 11 | 0 |
+| fiscal 2022: "high-single digit growth" in EPS as 7-9%, to May | 6 | 10 |
+| fiscal 2022: the revenue words as +1-6% | 3 | 2 |
+| fiscal 2023 as three quarters plus the fourth's range (derived) | 0 | 0 |
+| the extra week's sales out of Q4 FY23 and its comparison (derived) | 1 | 0 |
+| fiscal 2022: the year's margin from its quarters (derived, 4.5%, then 3.5%) | 0 | 0 |
+| no ECOMMERCE on the watch list | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- "centered around 6 percent" read as a guide: it turns 41 dates of 2022 and early 2023 from CHEAP to RICH, and the builder knows how that year ended. LOW's "12% operating margin" of 2021 is the precedent;
+- the tariff refunds left in the fiscal 2026 EPS guide and in the November margin: the five CHEAP dates at the end rest on them;
+- +1% sales growth left standing through 2025 after the company's words had turned (12 classes);
+- FY21's $13.56 standing through fiscal 2022;
+- ECOMMERCE on the watch list and not re-filed (the class label only).
 
 <!-- end of TGT -->
 
