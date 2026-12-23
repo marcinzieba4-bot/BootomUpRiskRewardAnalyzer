@@ -96040,7 +96040,7 @@ prices for fiscal 2007-2008 (the company's table changes basis without saying so
 
 **Checks.** `run` passes on 105 of 105 dates; its one warning is the 2,062 million share count read as a year. `leak_scan --show 9999`: 0 hits. `forward_refs`: 0. `selftext`: 0 misses.
 Controls: 30 altered facts, none changes an earlier date, 29 change the first weekly date on or after publication; the inert one (the Q2 FY07 EPS guide) was superseded before 2008.
-Firewall: pending.
+Firewall: 0 files changed at all eight cutoffs above, with the planted facts, prices and vintage on disk.
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP on 62 dates, FAIR on 11, RICH on 32.** 2008 is CHEAP on 48 of 52 dates. RICH shows on two dates in September 2008, on nearly every date from 2009-03-13 to 2009-08-14 and on every date from 2009-11-13.
