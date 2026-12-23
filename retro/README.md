@@ -86315,7 +86315,11 @@ Controls and checks (before any outcome):
 - **Leak scan:** 0 hits in 15,674 (model, later token) pairs with `--show 9999`; positive control 105 of 105. **Forward references:** 6, each the company's own quoted
   words about the year it guides. **Self-text scan:** 0 misses in 282 tokens. Models of each vintage were also read by eye.
 - **Regression:** shared code is untouched but for the firewall tool's CL entries and the three terms.
-- **Firewall:** FIREWALL_RESULT
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at all 13 cutoffs above
+  (1 to 105 dates each), 0 files changed and no planted text. The plants: a print with absurd figures and full-year actuals (the year before restated), a
+  later vintage whose every text and figure is planted, later words for every guided year, a dividend, a name, a listing, a split record on the price
+  data's next factor, and prices x10 from the cutoff. Positive controls: a planted print dated 2008-07-01 reaches 2008-07-03 and not 2008-06-27, and one citing a
+  later source is refused.
 
 Seen in the build (method behaviour, not tuned). **CHEAP and BUY on all 105 dates;** the eight robustness variants agree on 86 dates, and on the other 19 only
 the "multiples one band cheaper" variant differs.
