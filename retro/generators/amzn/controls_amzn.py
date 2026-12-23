@@ -7,11 +7,14 @@ changes (a fact that changes nothing is 'inert'). Four processes.
     python3 retro/generators/amzn/controls_amzn.py --start 2010-01-04 --end 2013-12-31 --from 2010-01-01
     python3 retro/generators/amzn/controls_amzn.py --start 2014-01-06 --end 2017-12-31 --from 2014-01-01
     python3 retro/generators/amzn/controls_amzn.py --start 2018-01-01 --end 2021-12-31 --from 2018-01-01
+    python3 retro/generators/amzn/controls_amzn.py --start 2022-01-03 --end 2026-12-18 --from 2022-01-01
 
 Each print's net sales are raised 10% with every derived field re-derived, each Q4 print's full-year EPS by $0.10, each vintage's last-year
 EPS by $0.01 and revenue by $0.5B, each quarter guide by 5% (its growth re-derived) and each full-year guide by 5%. A Q4 print whose year is
 excluded has its operating margin raised by a point, an excluded year's note and a vintage's words on each live theme are
-replaced, and a guide's stated currency effect is raised by 100bp. --from and --end
+replaced, and a guide's stated currency effect is raised by 100bp. A split inside the range is
+halved (its control counts from its effective date). The price data and the sheet on the new share basis are read once per control, and the unaltered
+models must equal the archive's. --from and --end
 bound the publication dates of the facts altered.
 """
 import argparse
@@ -40,8 +43,19 @@ raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
 dates = B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"])
 
 
+_chart, _basis = B.retro_tool.chart(B.SYMBOL), B.on_basis
+B.retro_tool.chart = lambda symbol: _chart          # one read of the price data for all builds of a process
+
+
 def build_all(f):
-    out = tempfile.mkdtemp()
+    out, seen = tempfile.mkdtemp(), {}
+
+    def once(facts, as_of):          # the sheet on the AS_OF share basis, computed once per set of splits in force (build never writes to it)
+        key = sum(s["effective"] <= as_of for s in facts["splits"])
+        if key not in seen:
+            seen[key] = _basis(facts, as_of)
+        return seen[key]
+    B.on_basis = once
     try:
         with contextlib.redirect_stdout(io.StringIO()):
             for d in dates:
@@ -82,6 +96,8 @@ def alter(kind, i):
         v["eps_excluded"] = {y: "CONTROL" for y in v["eps_excluded"]}
     elif kind.endswith(("_quote", "_note")):
         f["history_vintages"][i][kind] = "CONTROL"
+    elif kind == "split":
+        f["splits"][i]["ratio"] /= 2
     elif kind == "fx":
         lc(f["guides"][i], 100)
     elif kind == "vintage":
@@ -113,12 +129,15 @@ for i, v in enumerate(facts0["history_vintages"]):
     if v["eps_excluded"]:
         CS.append(("excluded", i, f"{v['fy_label']} vintage, the excluded year's note", v["published"]))
     for q, th in (("cloud_quote", "CLOUD"), ("ecommerce_quote", "ECOMMERCE"), ("streaming_quote", "STREAMING"), ("energy_quote", "ENERGY_TRANSITION"),
-                  ("ev_note", "EV"), ("crypto_quote", "CRYPTO"), ("stores_note", "ECOMMERCE")):
+                  ("ev_note", "EV"), ("crypto_quote", "CRYPTO"), ("stores_note", "ECOMMERCE"),
+                  ("energy_note", "ENERGY_TRANSITION"), ("genai_note", "GENAI"), ("glp1_note", "GLP1")):
         if v.get(q):
             CS.append((q, i, f"{v['fy_label']} vintage, {th} words ({q})", max(v["published"], B.TAXO["themes"][th]["live_from"])))
 for i, g in enumerate(facts0["guides"]):
     if g.get("fx_bp") is not None:
         CS.append(("fx", i, f"{g['quarter']} guide ({g['doc']}), currency effect +100bp", g["published"]))
+for i, x in enumerate(facts0["splits"]):
+    CS.append(("split", i, f"{x['label']} split, ratio halved", x["effective"]))
 CS = [c for c in CS if not c[3] or a.since <= c[3] <= a.end]
 
 
@@ -130,6 +149,8 @@ if __name__ == "__main__":
     with multiprocessing.Pool(4) as pool:
         res = pool.map(run, CS, chunksize=1)
     base, bad, live = res[0], 0, 0
+    for d in dates:
+        assert open(os.path.join(B.OUT, d, "model.py"), encoding="utf-8").read() == base[d], (d, "the unaltered model differs from the archive's")
     for (_, _, name, pub), r in zip(CS[1:], res[1:]):
         ch = [d for d in dates if r[d] != base[d]]
         early = [d for d in ch if d < pub]
