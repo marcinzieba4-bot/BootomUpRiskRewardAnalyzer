@@ -96487,7 +96487,9 @@ Controls and checks (before any outcome):
   models) 7 hits, all in 2008-2010 models, the ones read in the earlier ranges (a model's own price or 52-week low); positive control 731 of 731.
 - **Controls:** 41, none changes a model dated before its publication; 37 change from the first weekly date, 4 are inert (the Q4 releases' full-year
   columns, superseded by the 10-K of the same day).
-- **Firewall:** in progress
+- **Firewall:** passes at 22 cutoffs (every source date of the range, 2018-01-05, the two new theme dates and 2022-01-01: 522 to 731 dates each), 0 files
+  changed, no planted text. Its BKNG plants gain a later withdrawal of every guided quarter, a later company name and the two new theme readings. In
+  memory, a planted print dated 2019-06-19 reaches 2019-06-21 and leaves 2019-06-14 as it was; citing a later source, it stops at the builder.
 
 Seen in the build (method behaviour, not tuned):
 - **RICH 74, FAIR 1, CHEAP 134 of 209; legacy tier BUY 149, AVOID 39, WATCHLIST 17, ACCUMULATE 4.** By year (RICH/FAIR/CHEAP): 2018 52/0/0, 2019 8/0/44,
