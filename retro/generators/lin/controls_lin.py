@@ -6,12 +6,14 @@ after it changes (a fact that changes nothing is 'inert').
     python3 retro/generators/lin/controls_lin.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/lin/controls_lin.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31
     python3 retro/generators/lin/controls_lin.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31
+    python3 retro/generators/lin/controls_lin.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
 
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_lin.py's check that every print matches its raw
 figures refuses; here each print's net sales are raised 10% with every derived field re-derived, each vintage's last-year EPS and
 revenue are raised, each guide's EPS range is raised by $0.10, its
 sales growth range by 5 points, its sales range in dollars by $0.5 billion and its next-quarter EPS range (display only) by $0.10,
-and each dividend declared in its own filing by $0.10 a quarter; each pending-deal text is replaced.
+and each dividend declared in its own filing by $0.10 a quarter; each pending-deal text is replaced. From 2018 also: the
+display-only adjusted EPS ranges, the texts of an excluded year and of a completed deal, and the change of name and symbol.
 """
 import argparse
 import contextlib
@@ -69,10 +71,10 @@ def one(k):
 def bump_print(p):
     r = p["raw"]
     r["rev_m"] = round(r["rev_m"] * 1.1, 6)
-    m, m0 = round(r["oi_m"] / r["rev_m"] * 100, 2), round(r["oi_prior_m"] / r["rev_prior_m"] * 100, 2)
-    p.update(sales_b=round(r["rev_m"] / 1000, 3), sales_pct=round((r["rev_m"] / r["rev_prior_m"] - 1) * 100 + 0.0, 1), op_margin=m,
-             lc_pct=B.lc_of(r),
-             op_margin_bp=round((m - m0) * 100, 1))
+    m, none = round(r["oi_m"] / r["rev_m"] * 100, 2), r["rev_prior_m"] is None       # no year-ago quarter on the same basis (Q4 2018)
+    m0 = None if none else round(r["oi_prior_m"] / r["rev_prior_m"] * 100, 2)
+    p.update(sales_b=round(r["rev_m"] / 1000, 3), sales_pct=None if none else round((r["rev_m"] / r["rev_prior_m"] - 1) * 100 + 0.0, 1),
+             op_margin=m, lc_pct=B.lc_of(r), op_margin_bp=None if none else round((m - m0) * 100, 1))
 
 
 inside = lambda x: a.frm <= x["published"] <= a.to
@@ -97,7 +99,7 @@ for i, p in enumerate(facts0["prints"]):
 for i, g in enumerate(facts0["guides"]):
     if not inside(g):
         continue
-    for fld, step in (("eps_guide", 0.10), ("rev_guide_pct", 5), ("rev_guide_usd_b", 0.5)):
+    for fld, step in (("eps_guide", 0.10), ("rev_guide_pct", 5), ("rev_guide_usd_b", 0.5), ("adj_eps_guide", 0.10)):
         if fld in g:
             cs.append((f"FY{g['fy']} {fld} of {g['published']} ({g['doc']}), +{step:g}", g["published"],
                        lambda f, i=i, fld=fld, step=step: f["guides"][i].update({fld: [x + step for x in f["guides"][i][fld]]})))
@@ -112,6 +114,21 @@ for i, d in enumerate(facts0.get("pending_deals", [])):
     if inside(d):
         cs.append((f"pending-deal text of {d['published']}, changed", d["published"],
                    lambda f, i=i: f["pending_deals"][i].update(note="CHANGED")))
+for i, d in enumerate(facts0.get("completed_deals", [])):
+    if inside(d):
+        cs.append((f"completed-deal text of {d['published']}, changed", d["published"],
+                   lambda f, i=i: f["completed_deals"][i].update(note="CHANGED")))
+for i, v in enumerate(facts0["history_vintages"]):
+    if inside(v) and "eps_excluded" in v:
+        cs.append((f"{v['fy_label']} vintage of {v['published']}, its excluded year's text changed", v["published"],
+                   lambda f, i=i: f["history_vintages"][i].update(eps_excluded={y: "CHANGED" for y in facts0["history_vintages"][i]["eps_excluded"]})))
+for i, x in enumerate(facts0["listings"]):
+    if inside(x):
+        cs.append((f"listing of {x['published']}, its symbol changed", x["published"], lambda f, i=i: f["listings"][i].update(symbol="CHANGED")))
+for i, x in enumerate(facts0["company_names"]):
+    if inside(x):
+        cs.append((f"company name of {x['published']}, its source changed", x["published"],
+                   lambda f, i=i: f["company_names"][i].update(source=f["prints"][0]["source"])))
 try:
     base = one(None)
     bad = live = 0
