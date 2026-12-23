@@ -86223,7 +86223,7 @@ The next range needs: the Q4 2026 release and the FY2026 10-K (merger costs and 
 
 <!-- end of KHC -->
 
-## TGT (Target Corporation): the hundred-and-twenty-ninth ticker, in staging, 2008-2013
+## TGT (Target Corporation): the hundred-and-twenty-ninth ticker, in staging, 2008-2017
 
 The TGT series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/TGT.json`), generator
 (`retro/generators/tgt/gen_tgt.py`), builder (`retro/build_tgt.py`, the WMT builder with LOW's fiscal calendar) and engine
@@ -86414,6 +86414,97 @@ Judgement calls that could carry hindsight:
 **For the next range (2014-2017).** Start with the Q4 FY13 release (8-K of 2014-02-26) and the FY2013 10-K (2014-03-14); the window then starts at fiscal 2004, and its first-year diluted shares
 are in the FY2006 10-K. Watch for: the breach costs and the Canadian Segment, each only from its own filing, and whether the adjusted EPS changes definition, since the EPS rule turns on what it
 leaves out. A withdrawn guide or a next-quarter guide still has no encoding in the builder. The credit card line is zero from Q1 FY13; check that `prt` still finds it.
+
+### TGT 2014-2017: the adjusted EPS qualifies, Canada discontinued, the pharmacies sold, ECOMMERCE
+
+The second later range. Everything not named here follows the rules above.
+
+```bash
+python3 -I retro/generators/tgt/gen_tgt_2014.py --filings <dir> --check     # the docstring lists the downloads; earlier facts must hash to the 2008-2013 sheet
+python3 retro/build_tgt.py --weekly 2014-01-06 2017-12-31                    # 208 dates, 2014-01-10 .. 2017-12-29, none refused
+python3 retro/generators/tgt/controls_tgt.py 2014-01-06 2017-12-31
+python3 retro/generators/tgt/sens_tgt_2014.py <scratch>
+```
+
+Read: the FY2013 to FY2016 10-Ks, the 16 earnings releases, the 8-Ks of the range with items 1.01, 2.02, 2.05, 7.01 or 8.01 (screened by item and exhibit), and the 10-Qs for outlook words and the
+dividend. 375 strings pass `verbatim.py`. Yahoo's closes match the four 10-Ks' quarterly highs and lows to the cent. Decided on 2026-12-23, before any outcome of these dates was computed:
+
+- **EPS: the rule is the same, the company's figure changes.** The rule takes the company's figure without one-offs, and refuses one that also leaves out an operation.
+  - To 2014-02-25 the adjusted EPS leaves out the Canadian Segment: reported EPS stands, as in 2010-2013. So does fiscal 2013 ($3.07) in the Q4 FY13 release and the FY2013 10-K.
+  - The Q4 FY13 release (2014-02-26) says that from fiscal 2014 the company "will no longer exclude Canadian Segment results from Adjusted EPS". What is left out is the breach costs, the reduction of
+    the beneficial interest asset, debt retirement losses and tax items. So the fiscal 2014 ranges are the adjusted ones ($3.85-4.15, $3.60-3.90, $3.10-3.30, $3.15-3.25), Canada's losses in them. The
+    history before them has no such figure: for fiscal 2013 with Canada and without the one-offs only a sum could give it ($3.25), and it is a sensitivity.
+  - From the Q4 FY14 release (2015-02-25) Canada is a discontinued operation, and the adjusted EPS from continuing operations leaves out one-offs only. Fiscal 2014 is $4.27. From the FY2014 10-K
+    (2015-03-13) 2009-2014 take the adjusted figures, each from the latest 10-K that publishes it (2009 $3.26 from the FY2011 10-K, 2010 $3.86 from the FY2012 10-K, 2011 $4.41, 2012 $4.76, 2013 $4.38). The FY2015
+    10-K revises 2013 to $4.29 and 2014 to $4.22. 2005-2008 have no adjusted figure and stay as reported.
+  - On the two dates between (2015-02-26, 2015-03-06) fiscal 2013 still holds Canada and fiscal 2014 doesn't. The seam is left as published.
+- **One-offs and losses, tested each year.** Reported against adjusted: 2013 $4.20/$4.38, 2014 $3.83/$4.27, 2015 $5.25/$4.69, 2016 $4.58/$5.01. None comes near half the year's income. The fiscal 2014 net loss
+  ($2.56 a share) is the discontinued operation's; continuing operations earned a profit on either basis. No year is excluded.
+- **Fiscal 2013 at $3.07 sets BEAR at -32.1%/yr** (after $4.52) on the 54 dates from 2014-02-27 to 2015-03-06. The FY2014 10-K takes it back to -14.1%/yr (fiscal 2008).
+- **Canada.** The exit enters on 2015-01-15 as words from its own 8-K. That release gives a fourth-quarter range on continuing operations and no full-year figure, so $3.15-3.25 stands on the six dates to
+  2015-02-20, at up to 24.0x. The same 8-K's pro forma statements without Canada (exhibit 99.B) are not used, the rule for pro formas. Continuing operations enter with the Q4 FY14 release.
+- **Guides given outside the filings are not used.** Two matter, and both come to light only in the next release:
+  - The fiscal 2015 range of March 3, 2015 ($4.45-4.65) is first in a filing on 2015-05-20. Fiscal 2014's $4.27 stands until then (12 dates).
+  - The cut of January 18, 2017 (fourth quarter $1.45-1.55, from $1.55-1.75) is first in the release of 2017-02-28. The $5.10-5.30 stands on six dates, all six CHEAP. The price of those dates holds the news;
+    the model does not.
+- **No sales guide in numbers** in four years: the outlooks are for comparable sales. BASE takes the latest quarter's growth as reported throughout:
+  - Q4 FY13 (-5.3%) has 13 weeks against 14. The release gives no growth on equal weeks, so it stands (the Q4 FY12 rule).
+  - The pharmacy and clinic businesses left on 2015-12-16. The releases print -0.6%, -5.4%, -7.2%, -6.7% and -4.3% for the five quarters from Q4 FY15 and no growth without the sold businesses, only their
+    dollars. The reported figures stand (the receivables-sale rule). BASE is negative on the 52 dates from 2016-05-19 to 2017-05-12, as on
+    the 12 after the Q4 FY13 release.
+- **The operating margin** is still earnings before interest and taxes as the statement prints it. It keeps the $620M gain on the pharmacy sale (Q4 FY15: +274bp; Q4 FY16: -351bp against it), noted. The company's
+  segment figure without one-offs is a sensitivity.
+- **Revenue lines.** The FY2013 10-K's bridge shows the U.S. and Canadian Segments, from the FY2014 10-K one line of sales. Display only. The credit card line is zero from fiscal 2013 and gone from the statements after
+  the FY2014 10-K; the prints carry it as zero.
+- **The data breach** enters with the Q4 FY13 release, as the company's words and dollars. The price of early January 2014 held news that no filing had yet.
+- **Themes.** ECOMMERCE goes live on 2015-01-01 and covers physical retail. The WMT encoding: each 10-K's own risk factor ("The continuing migration and evolution of retailing to online and mobile channels has
+  increased our challenges in differentiating ourselves from other retailers") puts it on the watch list from the live date (157 dates from 2015-01-02), next to the 10-K's words on Target's own digital sales. The
+  factor pair nets to zero and the theme signal stays at 2/4, so only text changes. The registry's pricing event of 2017-06-16 names no company: it is quoted and re-files nothing. STREAMING (television) and
+  ENERGY_TRANSITION (oil, gas and coal) are out of scope, and no filing read uses the word cloud. DURABLE, risk 2, unchanged.
+- **Dividends:** $0.52 a quarter (Q2 FY14 release), $0.56 (Q2 FY15 10-Q), $0.60 (Q2 FY16 10-Q), $0.62 (Q2 FY17 10-Q), each from the first filing found to state it.
+- **Adds nothing:** the officer, director, vote and bylaw 8-Ks, the debt offerings and tender offers, the credit agreement, the mini-tender notice (2014-11-04), the dismissal of the derivative suits (2016-07-25).
+- **Anachronism list:** Target Restock and Roundel, dated by EDGAR full-text search.
+
+**Checks.** `run` passes on 208 of 208 dates, no warnings. The 314 earlier models rebuild byte for byte. `leak_scan --show 9999`: 0 hits. `forward_refs`: 4, all year ends the 10-Ks state. `selftext`: 0 misses.
+Controls: 53 altered facts, none changes an earlier date, all 53 change the first weekly date on or after publication (the FY2013 10-K's online wording from the theme's live date). Firewall: 0 files changed at 34
+cutoffs, the source dates of the range, its first day, the theme dates, 2017-06-16 and 2018-01-01, with a planted ECOMMERCE event among the later facts.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 195, CHEAP 9, FAIR 4; AVOID 97, WATCHLIST 75, ACCUMULATE 31, BUY 5.** The 13 other dates are 2016-05-19 to 2016-06-24, 2017-01-20 to 2017-02-24 and 2017-08-25.
+- **The multiple** runs from 12.2x (2017-11-16) to 24.0x (2015-02-20), against a median that slides from 16.5x to 14.0x. The price is above the EPP floor on every date.
+- **The signals are weak:** the proxy composite is 1.15-1.50 in 2014, 2.40 at best (mid-2015), 1.30-2.15 after. Revenue growth never reaches BASE.
+- **The calls sit near a line** on 42 dates (21 in 2017), where at least one robustness variant gives another class.
+
+How far each call moves the classes (208 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| every data signal at its XBULL value | 116 | 0 |
+| no EPS guide read, last year's EPS standing | 53 | 104 |
+| every data signal at its BEAR value | 13 | 0 |
+| a five-year P/E window | 10 | 65 |
+| EPS as reported throughout, with the reported ranges | 9 (6 CHEAP to RICH, 2 to FAIR, 1 FAIR to CHEAP) | 49 |
+| the adjusted EPS also before Canada is discontinued | 5 (RICH to CHEAP, 2014-01-24 to 2014-02-21) | 27 |
+| sales growth without the pharmacies (derived) | 5 (toward CHEAP, 2016-05-27 to 2016-07-15) | 2 |
+| fiscal 2016 on the unfiled range of January 18, 2017 | 3 (CHEAP to FAIR or RICH, February 2017) | 3 |
+| operating margin on the company's segment earnings | 3 (the same three dates) | 0 |
+| 2009-2012 as reported from continuing operations | 2 | 6 |
+| fiscal 2013 at $3.25, one-offs out and Canada in (derived) | 0 | 2 |
+| fiscal 2014 without Canada from 2015-01-15 (derived, $3.80) | 0 | 0 |
+| fiscal 2015 on the unfiled $4.45-4.65 from 2015-03-04 | 0 | 0 |
+| Q4 FY13 growth on 13 weeks (derived) | 0 | 0 |
+| no ECOMMERCE on the watch list | 0 | 0 |
+| EPP floor at the 10th-percentile P/E | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the move to the adjusted EPS, in two steps that the company's own definitions date; the builder knows that Canada was closed;
+- $5.10-5.30 left standing in January and February 2017 after a cut that no filing of the time records: six CHEAP dates rest on it, three of them by a margin that the cut would erase;
+- reported growth through the pharmacy sale (five classes);
+- ECOMMERCE on the watch list and not re-filed after 2017-06-16 (the class label only).
+
+**For the next range (2018-2021).** Start with the Q4 FY17 release (fiscal 2017 has 53 weeks, a 14-week fourth quarter) and the FY2017 10-K; the window then starts at fiscal 2008, whose first-year diluted shares are in the
+FY2010 10-K. Watch for: tax-law items, new accounting standards that recast earlier years, a changed adjusted EPS definition or quarterly history posted outside the filings, and the fiscal years 2009-2012, whose
+adjusted figures stand only in the FY2011 to FY2014 10-Ks. EPS guides given only at a meeting stay out. The builder still has no encoding for next-quarter guides, margin guides or withdrawals.
 
 <!-- end of TGT -->
 
