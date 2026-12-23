@@ -100105,8 +100105,12 @@ How far each call moves the classes (`sens_emr_2014.py`; no outcome consulted):
 
 **Validation.** Verbatim 610/610; the generator regenerates the sheet and asserts the statement sums, segment sums, printed margins (Q4 FY16's 17.14% is printed as 17.2), year-ago quarters, quarters against years, and
 releases against 10-Ks. `retro_tool run` passes on all 208. Its year warnings are Emerson's own words about the months ahead and a segment's $2,072M of sales. Controls: 180, none changes an earlier date, 16 inert (facts superseded
-before 2014-01-10, or notes that close a deal). `leak_scan`: 0 hits in 96,189 pairs, positive control 209 of 209. `forward_refs`: 6, all read: four quotations about the year ahead, and the name of the new segments' first
+before 2014-01-10, or notes that close a deal). `leak_scan`: 0 hits in 95,294 pairs, positive control 208 of 208. `forward_refs`: 6, all read: four quotations about the year ahead, and the name of the new segments' first
 year, already under way. `selftext`: 0 misses in 1,040 tokens (`--allow EMO`). Models of each vintage were read by eye.
+
+**Firewall** (after the build and this section were committed, before any outcome): 37 cutoffs, one at a time in each of four copies of the checkout; 0 files changed and 0 models hold planted text at every one. They are the range's first day and
+its first model's, every print, 10-K, recast, guide and deal date, ECOMMERCE's 2015-01-01, ENERGY_TRANSITION's 2015-12-12 (STREAMING's 2015-08-04 is a print date) and 2018-01-01. Positive controls: a print, a guide and a vintage planted on 2016-03-22 reach
+2016-03-24 and not 2016-03-18, and a source dated after AS_OF is refused. **The seam:** a build that runs across the two ranges also writes 2014-01-03, a second date for the week of 2013-12-31. The firewall counts it; the archive does not hold it.
 
 **Regression.** Shared files gain only EMR's entries (the firewall plants now include `items` and a recast's `business_line`). No anachronism entry was added; no model names Vertiv, Aventics or AspenTech.
 
