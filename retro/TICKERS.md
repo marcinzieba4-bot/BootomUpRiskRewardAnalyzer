@@ -5376,6 +5376,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   1997-2006 (start-up years in). DURABLE, no live theme. The FY2008 10-K and the Q4 2008 release count from the same day (2009-01-30). CHEAP 46, FAIR 33, RICH 26;
   FY2003 kept moves 59 classes, FY2004 out 33, the guides' low end 37, the signals at BEAR 73. CLOUD needs a reading from 2012-10-30: the company sells the service
   (retro/README.md, "AMZN").
+  **2010-2013** (209 dates, 2010-01-08 to 2013-12-31, none refused; `gen_amzn_2010.py`, sources AMZ34-AMZ53): FY2012 is excluded as a loss with no published figure
+  without its one-offs (LivingSocial impairments), so FY2011's $1.37 stands through 2013 and the window reads "ex-FY12". Each 10-K counts from the same day as its Q4 release.
+  Operating income guides reach into losses (display only); gross profit is net sales less cost of sales. CLOUD is out of scope: Amazon sells the service (AWS), text only.
+  CHEAP 29, FAIR 13, RICH 167; every date from 2012-02-02 is RICH. FY2003 kept moves 79 classes, FY2004 out 33, the guides' low end 27, any FY2012 reading 0
+  (retro/README.md, "AMZN 2010-2013").
 <!-- AMZN notes end -->
 <!-- HLT notes start -->
   HLT (in progress)
