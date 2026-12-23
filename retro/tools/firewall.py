@@ -179,6 +179,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 ENI          # the ENI series (Eni S.p.A.) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 ENI          # ENI 2010-2013: also a planted restatement of the latest year and statements of every matter
     python3 retro/tools/firewall.py 2018-01-01 ENI          # ENI 2014-2017: also a planted reason for each excluded year and planted theme words
+    python3 retro/tools/firewall.py 2022-01-01 ENI          # ENI 2018-2021: also a planted reading of EV and of the word cloud
     python3 retro/tools/firewall.py 2009-01-01 SHEL         # the SHEL series (Royal Dutch Shell plc, later Shell plc) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 NOT          # the NOT series (Novartis AG) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 RHO          # the RHO series (Roche Holding Ltd) in staging/retrospective
@@ -7734,7 +7735,9 @@ try:
             if k in w:
                 w[k] = {y: "PLANTED" for y in w[k]}
         if "transition" in w:
-            w["transition"] = {"doc": "PLANTED", "risk_quote": "PLANTED", "more": "PLANTED"}
+            w["transition"] = {"doc": "PLANTED", "risk_quote": "PLANTED", "more": "PLANTED", "sector": "PLANTED"}
+        if "ev" in w:                                      # and its reading of EV (ENI 2018-2021; its cloud quotation is planted as a string)
+            w["ev"] = {"doc": "PLANTED", "risk_quote": "PLANTED", "stations": "PLANTED"}
         f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]      # the generic plant's guides carry fields the builder refuses
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):

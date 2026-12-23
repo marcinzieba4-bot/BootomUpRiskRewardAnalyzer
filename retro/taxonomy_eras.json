@@ -3991,6 +3991,16 @@
     "note": "the new name of Eni East Africa; first in Eni's release of 2017-12-13 (6-K filed 2018-01-04) among the 20-F and 6-K filings of 2003 to 2017 downloaded for the ENI series (ENI 2014-2017)"
    },
    {
+    "term": "Vår Energi",
+    "first_seen": "2018-07-27",
+    "note": "the Norwegian joint venture of Eni and HitecVision (Eni Norge and Point Resources combined); first in Eni's Q2 2018 release of 2018-07-27 (6-K filed 2018-08-03) among the 20-F and 6-K filings of 2003 to 2021 downloaded for the ENI series (ENI 2018-2021)"
+   },
+   {
+    "term": "ENI R&R",
+    "first_seen": "2021-10-07",
+    "note": "Eni's provisional name for its merged retail and renewables business; first in Eni's release of 2021-10-07 (6-K filed the same day) among the 20-F and 6-K filings of 2003 to 2021 downloaded for the ENI series (ENI 2018-2021)"
+   },
+   {
     "term": "Radeon VII",
     "first_seen": "2019-01-30",
     "note": "an AMD graphics card; first in an AMD filing in its 8-K of 2019-01-29 (the Q4 2018 release, accepted 16:19 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2018-2021); no model of any ticker contains it"

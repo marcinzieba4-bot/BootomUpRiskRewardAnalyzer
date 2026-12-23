@@ -750,6 +750,272 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494718000009/form6k-19245_eni.htm",
    "filed": "dated 2017-12-20, no hour given: used from the next trading day",
    "supports": "the company's words on the matter"
+  },
+  "EN108": {
+   "published": "2018-02-16",
+   "title": "Eni Q4 2017 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494718000309/c486374_6k.htm",
+   "filed": "dated 2018-02-16",
+   "supports": "Q4 2017 results, operating data, outlook"
+  },
+  "EN109": {
+   "published": "2018-03-16",
+   "title": "Eni, consolidated financial statements for 2017 (press release of 2018-03-15)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494718000585/form6k-19935_eni.htm",
+   "filed": "dated 2018-03-15, no hour given: used from the next trading day",
+   "supports": "FY2017 as approved by the Board"
+  },
+  "EN110": {
+   "published": "2018-03-19",
+   "title": "Eni, strategic plan (press release of 2018-03-16)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494718000585/form6k-19935_eni.htm",
+   "filed": "dated 2018-03-16, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN111": {
+   "published": "2018-04-09",
+   "title": "Eni 20-F for FY2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494718000586/tv485407-20f.htm",
+   "filed": "accepted by EDGAR 2018-04-06 22:56 Milan time, after the 17:30 close",
+   "supports": "FY2017 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN112": {
+   "published": "2018-04-27",
+   "title": "Eni Q1 2018 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494718000734/tv492357_6k.htm",
+   "filed": "dated 2018-04-27",
+   "supports": "Q1 2018 results, operating data, outlook"
+  },
+  "EN113": {
+   "published": "2018-07-27",
+   "title": "Eni Q2 2018 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494718001071/c499496_6k.htm",
+   "filed": "dated 2018-07-27",
+   "supports": "Q2 2018 results, operating data, outlook"
+  },
+  "EN114": {
+   "published": "2018-10-26",
+   "title": "Eni Q3 2018 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494718001327/c506292_6k.htm",
+   "filed": "dated 2018-10-26",
+   "supports": "Q3 2018 results, operating data, outlook"
+  },
+  "EN115": {
+   "published": "2019-01-28",
+   "title": "Eni, agreement to acquire an interest in ADNOC Refining (press release of 2019-01-27)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494719000099/form6k-21336_eni.htm",
+   "filed": "dated 2019-01-27, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN116": {
+   "published": "2019-02-15",
+   "title": "Eni Q4 2018 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494719000281/c514041_6k.htm",
+   "filed": "dated 2019-02-15",
+   "supports": "Q4 2018 results, operating data, outlook"
+  },
+  "EN117": {
+   "published": "2019-03-15",
+   "title": "Eni, consolidated financial statements for 2018 (press release of 2019-03-14)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494719000517/t517758_6k.htm",
+   "filed": "dated 2019-03-14, no hour given: used from the next trading day",
+   "supports": "FY2018 as approved by the Board"
+  },
+  "EN118": {
+   "published": "2019-03-18",
+   "title": "Eni, strategic plan (press release of 2019-03-15)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494719000517/t517758_6k.htm",
+   "filed": "dated 2019-03-15, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN119": {
+   "published": "2019-04-08",
+   "title": "Eni 20-F for FY2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494719000533/tv509650-20f.htm",
+   "filed": "accepted by EDGAR 2019-04-05 23:06 Milan time, after the 17:30 close",
+   "supports": "FY2018 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN120": {
+   "published": "2019-04-24",
+   "title": "Eni Q1 2019 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494719000602/c519582_6k.htm",
+   "filed": "dated 2019-04-24",
+   "supports": "Q1 2019 results, operating data, outlook"
+  },
+  "EN121": {
+   "published": "2019-05-31",
+   "title": "Eni, start of the share buyback programme (press release of 2019-05-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494719000786/tv522950_6k.htm",
+   "filed": "dated 2019-05-30, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN122": {
+   "published": "2019-07-26",
+   "title": "Eni Q2 2019 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494719000958/c525979_6k.htm",
+   "filed": "dated 2019-07-26",
+   "supports": "Q2 2019 results, operating data, outlook"
+  },
+  "EN123": {
+   "published": "2019-09-27",
+   "title": "Eni, statement on a notice to the Chief Executive Officer (press release of 2019-09-26)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494719001083/form6k-22832_eni.htm",
+   "filed": "dated 2019-09-26, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN124": {
+   "published": "2019-10-25",
+   "title": "Eni Q3 2019 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494719001156/c531299_6-k.htm",
+   "filed": "dated 2019-10-25",
+   "supports": "Q3 2019 results, operating data, outlook"
+  },
+  "EN125": {
+   "published": "2020-02-28",
+   "title": "Eni Q4 2019 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494720000297/tv538788_6k.htm",
+   "filed": "dated 2020-02-28",
+   "supports": "Q4 2019 results, operating data, outlook"
+  },
+  "EN126": {
+   "published": "2020-03-02",
+   "title": "Eni, long-term strategic plan to 2050 (press release of 2020-02-28)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494720000297/tv538788_6k.htm",
+   "filed": "dated 2020-02-28, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN127": {
+   "published": "2020-03-19",
+   "title": "Eni, share buyback proposal withdrawn, plan under revision (press release of 2020-03-18)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494720000527/form6k-23894_eni.htm",
+   "filed": "dated 2020-03-18, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN128": {
+   "published": "2020-04-03",
+   "title": "Eni 20-F for FY2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465920042364/tm1923634-1_20f.htm",
+   "filed": "accepted by EDGAR 2020-04-02 20:36 Milan time, after the 17:30 close",
+   "supports": "FY2019 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN129": {
+   "published": "2020-04-24",
+   "title": "Eni Q1 2020 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465920056675/tm2016837d1_6k.htm",
+   "filed": "dated 2020-04-24",
+   "supports": "Q1 2020 results, operating data, outlook"
+  },
+  "EN130": {
+   "published": "2020-06-05",
+   "title": "Eni, new business structure (press release of 2020-06-04)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494720000809/form6k-24435_eni.htm",
+   "filed": "dated 2020-06-04, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN131": {
+   "published": "2020-07-07",
+   "title": "Eni, long-term price assumptions revised (press release of 2020-07-06)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465920090064/c2026140d1_6k.htm",
+   "filed": "dated 2020-07-06, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN132": {
+   "published": "2020-07-30",
+   "title": "Eni Q2 2020 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465920090064/c2026140d1_6k.htm",
+   "filed": "dated 2020-07-30",
+   "supports": "Q2 2020 results, operating data, outlook"
+  },
+  "EN133": {
+   "published": "2020-07-31",
+   "title": "Eni, strategy update and new remuneration policy (press release of 2020-07-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465920090064/c2026140d1_6k.htm",
+   "filed": "dated 2020-07-30, no hour given: used from the next trading day",
+   "supports": "the dividend for 2020: a floor and a variable part"
+  },
+  "EN134": {
+   "published": "2020-09-16",
+   "title": "Eni, interim dividend for 2020 (press release of 2020-09-15)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494720000972/form6k-24815_eni.htm",
+   "filed": "dated 2020-09-15, no hour given: used from the next trading day",
+   "supports": "the interim dividend for 2020"
+  },
+  "EN135": {
+   "published": "2020-10-28",
+   "title": "Eni Q3 2020 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465920120283/tm2034515d1_6k.htm",
+   "filed": "dated 2020-10-28",
+   "supports": "Q3 2020 results, operating data, outlook"
+  },
+  "EN136": {
+   "published": "2020-11-23",
+   "title": "Eni, change in share capital (press release of 2020-11-20)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494720001169/form6k-25102_eni.htm",
+   "filed": "dated 2020-11-20, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN137": {
+   "published": "2021-02-19",
+   "title": "Eni Q4 2020 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465921026567/tm217278d1_6k.htm",
+   "filed": "dated 2021-02-19",
+   "supports": "Q4 2020 results, operating data, outlook"
+  },
+  "EN138": {
+   "published": "2021-02-22",
+   "title": "Eni, strategic plan (press release of 2021-02-19)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465921026567/tm217278d1_6k.htm",
+   "filed": "dated 2021-02-19, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN139": {
+   "published": "2021-03-19",
+   "title": "Eni, consolidated financial statements for 2020 (press release of 2021-03-18)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494721000284/form6k-25713_eni.htm",
+   "filed": "dated 2021-03-18, no hour given: used from the next trading day",
+   "supports": "FY2020 as approved by the Board"
+  },
+  "EN140": {
+   "published": "2021-04-06",
+   "title": "Eni 20-F for FY2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465921046015/tm215953-3_20f.htm",
+   "filed": "accepted by EDGAR 2021-04-02 20:43 Milan time, after the 17:30 close",
+   "supports": "FY2020 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN141": {
+   "published": "2021-04-30",
+   "title": "Eni Q1 2021 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494721000477/form6k-26076_eni.htm",
+   "filed": "dated 2021-04-30",
+   "supports": "Q1 2021 results, operating data, outlook"
+  },
+  "EN142": {
+   "published": "2021-05-03",
+   "title": "Eni, project for the retail and renewables business (press release of 2021-04-30)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494721000477/form6k-26076_eni.htm",
+   "filed": "dated 2021-04-30, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN143": {
+   "published": "2021-07-30",
+   "title": "Eni Q2 2021 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465921099808/tm2123730d1_6k.htm",
+   "filed": "dated 2021-07-30",
+   "supports": "Q2 2021 results, operating data, outlook"
+  },
+  "EN144": {
+   "published": "2021-10-08",
+   "title": "Eni, process for a listing of the retail and renewables business (press release of 2021-10-07)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494721000891/form6k-26803_eni.htm",
+   "filed": "dated 2021-10-07, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN145": {
+   "published": "2021-10-29",
+   "title": "Eni Q3 2021 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465921133439/tm2131375d1_6k.htm",
+   "filed": "dated 2021-10-29",
+   "supports": "Q3 2021 results, operating data, outlook"
   }
  },
  "history_vintages": [
@@ -2267,6 +2533,602 @@
    "groups_basis": "FY16 net sales from operations, inter-segment sales included (20-F for FY2016; corporate and other activities and eliminations not shown)",
    "dividend_annual": 0.8,
    "dividend_note": "the FY2016 dividend, €0.80 (20-F for FY2016)"
+  },
+  {
+   "published": "2018-04-09",
+   "source": "EN111",
+   "sources": [
+    "EN111",
+    "EN101",
+    "EN89",
+    "EN80",
+    "EN68",
+    "EN57"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY17",
+   "why": "Eni 'engages in the exploration, development and production of hydrocarbons, in the supply and marketing of gas, LNG and power, in the refining and marketing of petroleum products, in the production and marketing of basic petrochemicals, plastics and elastomers and in commodity trading'; 'Prices of oil and natural gas have a history of volatility due to many factors that are beyond Eni’s control. Lower prices from one year to another negatively affect the Group’s consolidated results of operations and cash flow.'; 'Eni faces strong competition in each of its business segments.'; and among its risk factors, climate rules 'may increasingly focus on suppressing the demand for fossil fuels, which could negatively impact demand for oil and natural gas' (its own 20-F for FY2017): earnings that move with the commodity cycle, by the company's own account",
+   "theme_words": {
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "crypto"
+   },
+   "cloud_quote": "The adoption of new technologies, such as the Internet of things (IoT) or the migration to the cloud",
+   "transition": {
+    "doc": "20-F for FY2017",
+    "risk_quote": "may increasingly focus on suppressing the demand for fossil fuels, which could negatively impact demand for oil and natural gas",
+    "more": "could bring about a gradual reduction in the use of fossil fuel over the long-term, notably through the diversification of the energy mix"
+   },
+   "eps_normalized": {
+    "2008": 2.47,
+    "2009": 1.24,
+    "2010": 1.72,
+    "2011": 1.29,
+    "2012": 1.34,
+    "2013": 1.6,
+    "2014": 0.48,
+    "2017": 0.94
+   },
+   "eps_sources": {
+    "2008": "EN57",
+    "2009": "EN68",
+    "2010": "EN80",
+    "2011": "EN89",
+    "2012": "EN101",
+    "2013": "EN111",
+    "2014": "EN111",
+    "2015": "EN111",
+    "2016": "EN111",
+    "2017": "EN111"
+   },
+   "eps_excluded": {
+    "2015": "a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items (this 20-F lists €7,973M of them after tax beside a loss of €7,952M; it prints no result without them)",
+    "2016": "a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them"
+   },
+   "eps_reported": {
+    "2015": -2.21,
+    "2016": -0.29
+   },
+   "revenue_eur_b": {
+    "2008": 106.978,
+    "2009": 81.932,
+    "2010": 96.617,
+    "2011": 90.978,
+    "2012": 115.419,
+    "2013": 104.117,
+    "2014": 98.218,
+    "2015": 72.286,
+    "2016": 55.762,
+    "2017": 66.919
+   },
+   "revenue_sources": {
+    "2008": "EN57",
+    "2009": "EN68",
+    "2010": "EN80",
+    "2011": "EN89",
+    "2012": "EN101",
+    "2013": "EN111",
+    "2014": "EN111",
+    "2015": "EN111",
+    "2016": "EN111",
+    "2017": "EN111"
+   },
+   "diluted_shares_m": {
+    "2008": 3639.0,
+    "2009": 3622.0,
+    "2010": 3622.0,
+    "2011": 3623.0,
+    "2012": 3623.0,
+    "2013": 3623.0,
+    "2014": 3610.0,
+    "2015": 3601.0,
+    "2016": 3601.0,
+    "2017": 3601.0
+   },
+   "shares_sources": {
+    "2008": "EN57",
+    "2009": "EN68",
+    "2010": "EN80",
+    "2011": "EN89",
+    "2012": "EN101",
+    "2013": "EN111",
+    "2014": "EN111",
+    "2015": "EN111",
+    "2016": "EN111",
+    "2017": "EN111"
+   },
+   "eps_basis": "from continuing operations",
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 10.23,
+   "prev_fy_pretax_margin_note": "FY17 profit before income taxes €6,844M / net sales from operations €66,919M (20-F for FY2017)",
+   "prev_fy_sales_growth": 20.0,
+   "prev_fy_production_pct": 2.9,
+   "prev_fy_production_note": "1,719 thousand barrels of oil equivalent a day available for sale vs 1,671, 20-F for FY2017",
+   "tax_rate": 0.5066,
+   "tax_note": "FY17 effective rate: income taxes €3,467M / profit before income taxes €6,844M (20-F for FY2017)",
+   "fcf_b": 1.44,
+   "fcf_label": "FY17",
+   "fcf_note": "operating cash flow €10,117M less capital expenditures €8,681M",
+   "cash_b": 7.363,
+   "cash_return_text": "no net purchase of treasury shares and €2,880M of dividends paid to Eni's shareholders in FY17",
+   "business_line": "Exploration & Production, Gas & Power, Refining & Marketing and Chemicals",
+   "normalization": "reported net profit per share, basic and diluted, each year from the latest 20-F that reports it, IFRS throughout: 2012-2017 from continuing operations, without Snam and Saipem, Versalis among them and exploration on the successful-effort method, 2011 without Snam, Saipem and Versalis, 2008-2010 without Snam only (seams, as published); the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; FY15 €(2.21) is excluded: a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items (this 20-F lists €7,973M of them after tax beside a loss of €7,952M; it prints no result without them); FY16 €(0.29) is excluded: a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them",
+   "groups": [
+    [
+     "Exploration & Production",
+     19.525,
+     21.4
+    ],
+    [
+     "Gas & Power",
+     50.623,
+     23.6
+    ],
+    [
+     "Refining & Marketing and Chemicals",
+     22.107,
+     18.0
+    ]
+   ],
+   "groups_basis": "FY17 net sales from operations, inter-segment sales included (20-F for FY2017; corporate and other activities and eliminations not shown)",
+   "dividend_annual": 0.8,
+   "dividend_note": "the FY2017 dividend, €0.80 (20-F for FY2017)"
+  },
+  {
+   "published": "2019-04-08",
+   "source": "EN119",
+   "sources": [
+    "EN119",
+    "EN111",
+    "EN101",
+    "EN89",
+    "EN80",
+    "EN68"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY18",
+   "why": "Eni 'engages in the exploration, development and production of hydrocarbons, in the supply and marketing of gas, LNG and power, in the refining and marketing of petroleum products, in the production and marketing of basic petrochemicals, plastics and elastomers and in commodity trading'; 'Prices of oil and natural gas have a history of volatility due to many factors that are beyond Eni’s control. Lower prices from one year to another negatively affect the Group’s consolidated results of operations and cash flow.'; 'Eni faces strong competition in each of its business segments.'; and among its risk factors, climate rules 'will reduce local demand for fossil fuels, thus negatively affecting global demand for oil and natural gas' (its own 20-F for FY2018): earnings that move with the commodity cycle, by the company's own account",
+   "theme_words": {
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "crypto"
+   },
+   "cloud_quote": "The adoption of new technologies, such as the Internet of things (IoT) or the migration to the cloud",
+   "transition": {
+    "doc": "20-F for FY2018",
+    "risk_quote": "will reduce local demand for fossil fuels, thus negatively affecting global demand for oil and natural gas",
+    "more": "are expected to bring about a gradual reduction in the use of fossil fuel over the medium to long-term, notably through the diversification of the energy mix"
+   },
+   "ev": {
+    "doc": "20-F for FY2018",
+    "risk_quote": "mass-adoption of electric vehicles reduce the worldwide demand for oil and natural gas by a large amount",
+    "stations": "5,448 service stations in Italy and the rest of Europe at the end of 2018"
+   },
+   "eps_normalized": {
+    "2009": 1.24,
+    "2010": 1.72,
+    "2011": 1.29,
+    "2012": 1.34,
+    "2013": 1.6,
+    "2014": 0.48,
+    "2017": 0.94,
+    "2018": 1.15
+   },
+   "eps_sources": {
+    "2009": "EN68",
+    "2010": "EN80",
+    "2011": "EN89",
+    "2012": "EN101",
+    "2013": "EN111",
+    "2014": "EN119",
+    "2015": "EN119",
+    "2016": "EN119",
+    "2017": "EN119",
+    "2018": "EN119"
+   },
+   "eps_excluded": {
+    "2015": "a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items",
+    "2016": "a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them"
+   },
+   "eps_reported": {
+    "2015": -2.21,
+    "2016": -0.29
+   },
+   "revenue_eur_b": {
+    "2009": 81.932,
+    "2010": 96.617,
+    "2011": 90.978,
+    "2012": 115.419,
+    "2013": 104.117,
+    "2014": 98.218,
+    "2015": 72.286,
+    "2016": 55.762,
+    "2017": 66.919,
+    "2018": 75.822
+   },
+   "revenue_sources": {
+    "2009": "EN68",
+    "2010": "EN80",
+    "2011": "EN89",
+    "2012": "EN101",
+    "2013": "EN111",
+    "2014": "EN119",
+    "2015": "EN119",
+    "2016": "EN119",
+    "2017": "EN119",
+    "2018": "EN119"
+   },
+   "diluted_shares_m": {
+    "2009": 3622.0,
+    "2010": 3622.0,
+    "2011": 3623.0,
+    "2012": 3623.0,
+    "2013": 3623.0,
+    "2014": 3610.0,
+    "2015": 3601.0,
+    "2016": 3601.0,
+    "2017": 3601.0,
+    "2018": 3601.0
+   },
+   "shares_sources": {
+    "2009": "EN68",
+    "2010": "EN80",
+    "2011": "EN89",
+    "2012": "EN101",
+    "2013": "EN111",
+    "2014": "EN119",
+    "2015": "EN119",
+    "2016": "EN119",
+    "2017": "EN119",
+    "2018": "EN119"
+   },
+   "eps_basis": "from continuing operations",
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 13.33,
+   "prev_fy_pretax_margin_note": "FY18 profit before income taxes €10,107M / net sales from operations €75,822M (20-F for FY2018)",
+   "prev_fy_sales_growth": 13.3,
+   "prev_fy_production_pct": 0.8,
+   "prev_fy_production_note": "1,732 thousand barrels of oil equivalent a day available for sale vs 1,719, 20-F for FY2018",
+   "tax_rate": 0.5907,
+   "tax_note": "FY18 effective rate: income taxes €5,970M / profit before income taxes €10,107M (20-F for FY2018)",
+   "fcf_b": 4.53,
+   "fcf_label": "FY18",
+   "fcf_note": "operating cash flow €13,647M less capital expenditures €9,119M",
+   "cash_b": 10.855,
+   "cash_return_text": "no net purchase of treasury shares and €2,954M of dividends paid to Eni's shareholders in FY18",
+   "business_line": "Exploration & Production, Gas & Power, Refining & Marketing and Chemicals",
+   "normalization": "reported net profit per share, basic and diluted, each year from the latest 20-F that reports it, IFRS throughout: 2012-2018 from continuing operations, without Snam and Saipem, Versalis among them and exploration on the successful-effort method, 2011 without Snam, Saipem and Versalis, 2009-2010 without Snam only (seams, as published); the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; FY15 €(2.21) is excluded: a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items; FY16 €(0.29) is excluded: a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them",
+   "groups": [
+    [
+     "Exploration & Production",
+     25.744,
+     31.9
+    ],
+    [
+     "Gas & Power",
+     55.69,
+     10.0
+    ],
+    [
+     "Refining & Marketing and Chemicals",
+     25.216,
+     14.1
+    ]
+   ],
+   "groups_basis": "FY18 net sales from operations, inter-segment sales included (20-F for FY2018; corporate and other activities and eliminations not shown)",
+   "dividend_annual": 0.83,
+   "dividend_note": "the FY2018 dividend, €0.83 (20-F for FY2018)"
+  },
+  {
+   "published": "2020-04-03",
+   "source": "EN128",
+   "sources": [
+    "EN128",
+    "EN119",
+    "EN111",
+    "EN101",
+    "EN89",
+    "EN80"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY19",
+   "why": "Eni 'engages in the exploration, development and production of hydrocarbons, in the supply and marketing of gas, LNG and power, in the refining and marketing of petroleum products, in the production and marketing of basic petrochemicals, plastics and elastomers and in commodity trading'; 'Because it is a commodity business, the price of crude oil has a history of volatility and is influenced by a number of macro-factors that are beyond management’s control. Lower oil and gas prices over prolonged periods of time or, in the worst of the scenarios, a structural decline in oil and gas prices may have material adverse effects on Eni’s performance and business outlook'; 'Eni faces strong competition in each of its business segments.'; and among its risk factors, climate rules 'will likely reduce local demand for fossil fuels in the long-term, thus negatively affecting global demand for oil and natural gas' (its own 20-F for FY2019): earnings that move with the commodity cycle, by the company's own account",
+   "theme_words": {
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "crypto"
+   },
+   "cloud_quote": "The adoption of new technologies, such as the Internet of Things (IoT) or the migration to the cloud",
+   "transition": {
+    "doc": "20-F for FY2019",
+    "risk_quote": "will likely reduce local demand for fossil fuels in the long-term, thus negatively affecting global demand for oil and natural gas",
+    "more": "are expected to bring about a gradual reduction in the use of fossil fuels over the medium to long-term, notably through the diversification of the energy mix",
+    "sector": "a step-up in the equity risk premium applied by financial markets to the oil&gas sector reflecting recent underperformance of the sector and uncertainties over future returns considering the structural decline in hydrocarbons prices and the risks associated with the energy transition"
+   },
+   "ev": {
+    "doc": "20-F for FY2019",
+    "risk_quote": "mass-adoption of electric vehicles trigger a structural decline in the worldwide demand for oil and natural gas",
+    "stations": "5,411 service stations in Italy and the rest of Europe at the end of 2019"
+   },
+   "eps_normalized": {
+    "2010": 1.72,
+    "2011": 1.29,
+    "2012": 1.34,
+    "2013": 1.6,
+    "2014": 0.48,
+    "2017": 0.94,
+    "2018": 1.15
+   },
+   "eps_sources": {
+    "2010": "EN80",
+    "2011": "EN89",
+    "2012": "EN101",
+    "2013": "EN111",
+    "2014": "EN119",
+    "2015": "EN128",
+    "2016": "EN128",
+    "2017": "EN128",
+    "2018": "EN128",
+    "2019": "EN128"
+   },
+   "eps_excluded": {
+    "2015": "a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items",
+    "2016": "a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them",
+    "2019": "its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them"
+   },
+   "eps_reported": {
+    "2015": -2.21,
+    "2016": -0.29,
+    "2019": 0.04
+   },
+   "revenue_eur_b": {
+    "2010": 96.617,
+    "2011": 90.978,
+    "2012": 115.419,
+    "2013": 104.117,
+    "2014": 98.218,
+    "2015": 72.286,
+    "2016": 55.762,
+    "2017": 66.919,
+    "2018": 75.822,
+    "2019": 69.881
+   },
+   "revenue_sources": {
+    "2010": "EN80",
+    "2011": "EN89",
+    "2012": "EN101",
+    "2013": "EN111",
+    "2014": "EN119",
+    "2015": "EN128",
+    "2016": "EN128",
+    "2017": "EN128",
+    "2018": "EN128",
+    "2019": "EN128"
+   },
+   "diluted_shares_m": {
+    "2010": 3622.0,
+    "2011": 3623.0,
+    "2012": 3623.0,
+    "2013": 3623.0,
+    "2014": 3610.0,
+    "2015": 3601.0,
+    "2016": 3601.0,
+    "2017": 3601.0,
+    "2018": 3601.0,
+    "2019": 3592.0
+   },
+   "shares_sources": {
+    "2010": "EN80",
+    "2011": "EN89",
+    "2012": "EN101",
+    "2013": "EN111",
+    "2014": "EN119",
+    "2015": "EN128",
+    "2016": "EN128",
+    "2017": "EN128",
+    "2018": "EN128",
+    "2019": "EN128"
+   },
+   "eps_basis": "from continuing operations",
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 8.22,
+   "prev_fy_pretax_margin_note": "FY19 profit before income taxes €5,746M / net sales from operations €69,881M (20-F for FY2019)",
+   "prev_fy_sales_growth": -7.8,
+   "prev_fy_production_pct": 0.2,
+   "prev_fy_production_note": "1,736 thousand barrels of oil equivalent a day available for sale vs 1,732, 20-F for FY2019",
+   "tax_rate": 0.973,
+   "tax_note": "FY19 effective rate: income taxes €5,591M / profit before income taxes €5,746M (20-F for FY2019)",
+   "fcf_b": 4.02,
+   "fcf_label": "FY19",
+   "fcf_note": "operating cash flow €12,392M less capital expenditures €8,376M",
+   "cash_b": 5.994,
+   "cash_return_text": "€400M of net purchases of treasury shares and €3,018M of dividends paid to Eni's shareholders in FY19",
+   "business_line": "Exploration & Production, Gas & Power, Refining & Marketing and Chemicals",
+   "normalization": "reported net profit per share, basic and diluted, each year from the latest 20-F that reports it, IFRS throughout: 2012-2019 from continuing operations, without Snam and Saipem, Versalis among them and exploration on the successful-effort method, 2011 without Snam, Saipem and Versalis, 2010 without Snam only (seams, as published); the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; FY15 €(2.21) is excluded: a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items; FY16 €(0.29) is excluded: a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them; FY19 €0.04 is excluded: its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them",
+   "groups": [
+    [
+     "Exploration & Production",
+     23.572,
+     -8.4
+    ],
+    [
+     "Gas & Power",
+     50.015,
+     -10.2
+    ],
+    [
+     "Refining & Marketing and Chemicals",
+     23.334,
+     -7.5
+    ]
+   ],
+   "groups_basis": "FY19 net sales from operations, inter-segment sales included (20-F for FY2019; corporate and other activities and eliminations not shown)",
+   "dividend_annual": 0.86,
+   "dividend_note": "the FY2019 dividend, €0.86 (20-F for FY2019)"
+  },
+  {
+   "published": "2021-04-06",
+   "source": "EN140",
+   "sources": [
+    "EN140",
+    "EN128",
+    "EN119",
+    "EN111",
+    "EN101",
+    "EN89"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY20",
+   "why": "Eni 'engages in the exploration and production of oil and natural gas, processing, transportation and refining of crude oil, transport of natural gas, storage and distribution of petroleum products and the production of base chemicals, plastics and elastomers'; 'The price of crude oil has a history of volatility because, like other commodities, it is cyclical and is influenced by several macro-factors that are beyond management’s control. Lower hydrocarbon prices from one year to another negatively affect the Group’s consolidated results of operations and cash flow.'; 'There is strong competition worldwide, both within the oil industry and with other industries, to supply energy and petroleum products to the industrial, commercial and residential energy markets'; and among its risk factors, climate rules 'are expected to bring about a gradual reduction in the use of fossil fuels over the medium to long-term, notably through the diversification of the energy mix, likely reducing local demand for fossil fuels and negatively affecting global demand for oil and natural gas' (its own 20-F for FY2020): earnings that move with the commodity cycle, by the company's own account",
+   "theme_words": {
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "crypto"
+   },
+   "cloud_quote": "The adoption of new technologies, such as the Internet of Things (IoT) or the migration to the cloud",
+   "transition": {
+    "doc": "20-F for FY2020",
+    "risk_quote": "are expected to bring about a gradual reduction in the use of fossil fuels over the medium to long-term, notably through the diversification of the energy mix, likely reducing local demand for fossil fuels and negatively affecting global demand for oil and natural gas",
+    "more": null
+   },
+   "ev": {
+    "doc": "20-F for FY2020",
+    "risk_quote": "mass-adoption of electric vehicles trigger a structural decline in worldwide demand for oil and natural gas",
+    "stations": "5,369 service stations in Italy and the rest of Europe at the end of 2020"
+   },
+   "eps_normalized": {
+    "2011": 1.29,
+    "2012": 1.34,
+    "2013": 1.6,
+    "2014": 0.48,
+    "2017": 0.94,
+    "2018": 1.15
+   },
+   "eps_sources": {
+    "2011": "EN89",
+    "2012": "EN101",
+    "2013": "EN111",
+    "2014": "EN119",
+    "2015": "EN128",
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN140",
+    "2020": "EN140"
+   },
+   "eps_excluded": {
+    "2015": "a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items",
+    "2016": "a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them",
+    "2019": "its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them",
+    "2020": "a loss of €(2.42) a share from continuing operations, and still a loss without the €6,940M of special items after tax; no published figure excludes only them"
+   },
+   "eps_reported": {
+    "2015": -2.21,
+    "2016": -0.29,
+    "2019": 0.04,
+    "2020": -2.42
+   },
+   "revenue_eur_b": {
+    "2011": 90.978,
+    "2012": 115.419,
+    "2013": 104.117,
+    "2014": 98.218,
+    "2015": 72.286,
+    "2016": 55.762,
+    "2017": 66.919,
+    "2018": 75.822,
+    "2019": 69.881,
+    "2020": 43.987
+   },
+   "revenue_sources": {
+    "2011": "EN89",
+    "2012": "EN101",
+    "2013": "EN111",
+    "2014": "EN119",
+    "2015": "EN128",
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN140",
+    "2020": "EN140"
+   },
+   "diluted_shares_m": {
+    "2011": 3623.0,
+    "2012": 3623.0,
+    "2013": 3623.0,
+    "2014": 3610.0,
+    "2015": 3601.0,
+    "2016": 3601.0,
+    "2017": 3601.0,
+    "2018": 3601.0,
+    "2019": 3592.0,
+    "2020": 3573.0
+   },
+   "shares_sources": {
+    "2011": "EN89",
+    "2012": "EN101",
+    "2013": "EN111",
+    "2014": "EN119",
+    "2015": "EN128",
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN140",
+    "2020": "EN140"
+   },
+   "eps_basis": "from continuing operations",
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": -13.59,
+   "prev_fy_pretax_margin_note": "FY20 profit before income taxes €(5,978)M / net sales from operations €43,987M (20-F for FY2020)",
+   "prev_fy_sales_growth": -37.1,
+   "prev_fy_production_pct": -7.3,
+   "prev_fy_production_note": "1,609 thousand barrels of oil equivalent a day available for sale vs 1,736, 20-F for FY2020",
+   "tax_rate": -0.4433,
+   "tax_note": "FY20 effective rate: income taxes €2,650M / profit before income taxes €(5,978)M (20-F for FY2020)",
+   "fcf_b": 0.18,
+   "fcf_label": "FY20",
+   "fcf_note": "operating cash flow €4,822M less capital expenditures €4,644M",
+   "cash_b": 9.413,
+   "cash_return_text": "no net purchase of treasury shares and €1,965M of dividends paid to Eni's shareholders in FY20",
+   "business_line": "Exploration & Production, Global Gas & LNG Portfolio, Refining & Marketing and Chemicals, Eni gas e luce, Power & Renewables",
+   "normalization": "reported net profit per share, basic and diluted, each year from the latest 20-F that reports it, IFRS throughout: 2012-2020 from continuing operations, without Snam and Saipem, Versalis among them and exploration on the successful-effort method, 2011 without Snam, Saipem and Versalis (seams, as published); the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; FY15 €(2.21) is excluded: a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items; FY16 €(0.29) is excluded: a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them; FY19 €0.04 is excluded: its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them; FY20 €(2.42) is excluded: a loss of €(2.42) a share from continuing operations, and still a loss without the €6,940M of special items after tax; no published figure excludes only them",
+   "groups": [
+    [
+     "Exploration & Production",
+     13.59,
+     -42.3
+    ],
+    [
+     "Global Gas & LNG Portfolio",
+     7.051,
+     -40.1
+    ],
+    [
+     "Refining & Marketing and Chemicals",
+     25.34,
+     -40.2
+    ],
+    [
+     "Eni gas e luce, Power & Renewables",
+     7.536,
+     -10.8
+    ]
+   ],
+   "groups_basis": "FY20 net sales from operations, inter-segment sales included (20-F for FY2020; corporate and other activities and eliminations not shown)",
+   "dividend_annual": 0.36,
+   "dividend_note": "the FY2020 dividend, €0.36 (20-F for FY2020)"
   }
  ],
  "prints": [
@@ -4009,6 +4871,675 @@
    "production_pct": 5.4,
    "gas_pct": -9.5,
    "refining_pct": -1.1
+  },
+  {
+   "quarter": "Q4 2017",
+   "fy": 2017,
+   "q": 4,
+   "published": "2018-02-16",
+   "source": "EN108",
+   "release": "Feb 16",
+   "release_time": "public by that day's Milan close: 'Press Release scheduled for issue before markets open' (financial calendar of 2018-01-09)",
+   "raw": {
+    "rev_m": 17547.0,
+    "rev_prior_m": 15807.0,
+    "pretax_m": 3572.0,
+    "pretax_prior_m": 1036.0,
+    "oe_kbd": 1892.0,
+    "oe_prior_kbd": 1856.0,
+    "gas_bcm": 21.48,
+    "gas_prior_bcm": 23.26,
+    "ref_mt": 6.18,
+    "ref_prior_mt": 5.97
+   },
+   "sales_note": "net sales from operations €17,547M vs €15,807M",
+   "pretax_margin_note": "profit before income taxes €3,572M vs €1,036M",
+   "production_note": "1,892 vs 1,856 thousand barrels of oil equivalent a day",
+   "eps_q": 0.58,
+   "eps_q_prior": 0.09,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €975M vs €459M, shown only",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€2,184M vs €2,250M",
+   "next_print": "Q1 2018 print (late April)",
+   "sales_b": 17.547,
+   "sales_pct": 11.0,
+   "pretax_margin": 20.36,
+   "pretax_margin_bp": 1380.3,
+   "production_pct": 1.9,
+   "gas_pct": -7.7,
+   "refining_pct": 3.5,
+   "fy_actual": {
+    "fy": 2017,
+    "fy_label": "FY17",
+    "eps_normalized": 0.95,
+    "revenue_eur_b": 66.921,
+    "diluted_shares_m": 3601.1,
+    "normalization_note": "FY17 €0.95 net profit per share from continuing operations, fully diluted, from the Q4 2017 release",
+    "pretax_margin": 10.34,
+    "pretax_margin_note": "FY17 profit before income taxes €6,919M / net sales from operations €66,921M (Q4 2017 release)",
+    "sales_growth": 20.0,
+    "production_pct": 3.2,
+    "production_note": "1,816 thousand barrels of oil equivalent a day vs 1,759, Q4 2017 release",
+    "tax_rate": 0.5043,
+    "tax_note": "FY17 effective rate: income taxes €3,489M / profit before income taxes €6,919M",
+    "eps_basis": "from continuing operations"
+   }
+  },
+  {
+   "quarter": "Q1 2018",
+   "fy": 2018,
+   "q": 1,
+   "published": "2018-04-27",
+   "source": "EN112",
+   "release": "Apr 27",
+   "release_time": "public by that day's Milan close: 'Press Release scheduled for issue before markets open' (financial calendar of 2018-01-09)",
+   "raw": {
+    "rev_m": 17932.0,
+    "rev_prior_m": 18047.0,
+    "pretax_m": 2243.0,
+    "pretax_prior_m": 2004.0,
+    "oe_kbd": 1867.0,
+    "oe_prior_kbd": 1795.0,
+    "gas_bcm": 22.44,
+    "gas_prior_bcm": 23.28,
+    "ref_mt": 6.19,
+    "ref_prior_mt": 5.82
+   },
+   "sales_note": "net sales from operations €17,932M vs €18,047M",
+   "pretax_margin_note": "profit before income taxes €2,243M vs €2,004M",
+   "production_note": "1,867 vs 1,795 thousand barrels of oil equivalent a day",
+   "eps_q": 0.26,
+   "eps_q_prior": 0.27,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €978M vs €744M, shown only",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€2,541M vs €2,831M",
+   "next_print": "Q2 2018 print (late July)",
+   "sales_b": 17.932,
+   "sales_pct": -0.6,
+   "pretax_margin": 12.51,
+   "pretax_margin_bp": 140.4,
+   "production_pct": 4.0,
+   "gas_pct": -3.6,
+   "refining_pct": 6.4
+  },
+  {
+   "quarter": "Q2 2018",
+   "fy": 2018,
+   "q": 2,
+   "published": "2018-07-27",
+   "source": "EN113",
+   "release": "Jul 27",
+   "release_time": "public by that day's Milan close: 'Press Release scheduled for issue before markets open' (financial calendar of 2018-01-09)",
+   "raw": {
+    "rev_m": 18139.0,
+    "rev_prior_m": 15643.0,
+    "pretax_m": 2648.0,
+    "pretax_prior_m": 332.0,
+    "oe_kbd": 1863.0,
+    "oe_prior_kbd": 1771.0,
+    "gas_bcm": 18.08,
+    "gas_prior_bcm": 18.63,
+    "ref_mt": 5.6,
+    "ref_prior_mt": 5.63
+   },
+   "sales_note": "net sales from operations €18,139M vs €15,643M",
+   "pretax_margin_note": "profit before income taxes €2,648M vs €332M",
+   "production_note": "1,863 vs 1,771 thousand barrels of oil equivalent a day",
+   "eps_q": 0.35,
+   "eps_q_prior": 0.0,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €767M vs €463M, shown only",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€1,961M vs €2,092M",
+   "next_print": "Q3 2018 print (late October)",
+   "sales_b": 18.139,
+   "sales_pct": 16.0,
+   "pretax_margin": 14.6,
+   "pretax_margin_bp": 1247.6,
+   "production_pct": 5.2,
+   "gas_pct": -3.0,
+   "refining_pct": -0.5
+  },
+  {
+   "quarter": "Q3 2018",
+   "fy": 2018,
+   "q": 3,
+   "published": "2018-10-26",
+   "source": "EN114",
+   "release": "Oct 26",
+   "release_time": "public by that day's Milan close: 'Press Release scheduled for issue before markets open' (financial calendar of 2018-01-09)",
+   "raw": {
+    "rev_m": 19695.0,
+    "rev_prior_m": 15684.0,
+    "pretax_m": 3302.0,
+    "pretax_prior_m": 1011.0,
+    "oe_kbd": 1803.0,
+    "oe_prior_kbd": 1803.0,
+    "gas_bcm": 17.47,
+    "gas_prior_bcm": 17.44,
+    "ref_mt": 5.88,
+    "ref_prior_mt": 6.39
+   },
+   "sales_note": "net sales from operations €19,695M vs €15,684M",
+   "pretax_margin_note": "profit before income taxes €3,302M vs €1,011M",
+   "production_note": "1,803 vs 1,803 thousand barrels of oil equivalent a day",
+   "eps_q": 0.42,
+   "eps_q_prior": 0.1,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €1,388M vs €229M, shown only",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€1,830M vs €1,570M",
+   "next_print": "Q4 2018 print (mid-February)",
+   "sales_b": 19.695,
+   "sales_pct": 25.6,
+   "pretax_margin": 16.77,
+   "pretax_margin_bp": 1032.0,
+   "production_pct": 0.0,
+   "gas_pct": 0.2,
+   "refining_pct": -8.0
+  },
+  {
+   "quarter": "Q4 2018",
+   "fy": 2018,
+   "q": 4,
+   "published": "2019-02-15",
+   "source": "EN116",
+   "release": "Feb 15",
+   "release_time": "public by that day's Milan close: 'Press Release scheduled for issue before markets open' (financial calendar of 2019-01-29)",
+   "raw": {
+    "rev_m": 20044.0,
+    "rev_prior_m": 17545.0,
+    "pretax_m": 2008.0,
+    "pretax_prior_m": 3497.0,
+    "oe_kbd": 1872.0,
+    "oe_prior_kbd": 1892.0,
+    "gas_bcm": 18.72,
+    "gas_prior_bcm": 21.48,
+    "ref_mt": 5.55,
+    "ref_prior_mt": 6.18
+   },
+   "sales_note": "net sales from operations €20,044M vs €17,545M",
+   "pretax_margin_note": "profit before income taxes €2,008M vs €3,497M",
+   "production_note": "1,872 vs 1,892 thousand barrels of oil equivalent a day",
+   "eps_q": 0.14,
+   "eps_q_prior": 0.57,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €1,459M vs €943M, shown only",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€2,789M vs €2,188M",
+   "next_print": "Q1 2019 print (late April)",
+   "sales_b": 20.044,
+   "sales_pct": 14.2,
+   "pretax_margin": 10.02,
+   "pretax_margin_bp": -991.4,
+   "production_pct": -1.1,
+   "gas_pct": -12.8,
+   "refining_pct": -10.2,
+   "fy_actual": {
+    "fy": 2018,
+    "fy_label": "FY18",
+    "eps_normalized": 1.17,
+    "revenue_eur_b": 75.81,
+    "diluted_shares_m": 3601.1,
+    "normalization_note": "FY18 €1.17 net profit per share from continuing operations, fully diluted, from the Q4 2018 release",
+    "pretax_margin": 13.46,
+    "pretax_margin_note": "FY18 profit before income taxes €10,201M / net sales from operations €75,810M (Q4 2018 release)",
+    "sales_growth": 13.3,
+    "production_pct": 1.9,
+    "production_note": "1,851 thousand barrels of oil equivalent a day vs 1,816, Q4 2018 release",
+    "tax_rate": 0.5846,
+    "tax_note": "FY18 effective rate: income taxes €5,964M / profit before income taxes €10,201M",
+    "eps_basis": "from continuing operations"
+   }
+  },
+  {
+   "quarter": "Q1 2019",
+   "fy": 2019,
+   "q": 1,
+   "published": "2019-04-24",
+   "source": "EN120",
+   "release": "Apr 24",
+   "release_time": "'are scheduled after the resolution of the Board of Directors' (financial calendar of 2019-01-29); used from the next trading day",
+   "raw": {
+    "rev_m": 18540.0,
+    "rev_prior_m": 17932.0,
+    "pretax_m": 2379.0,
+    "pretax_prior_m": 2243.0,
+    "oe_kbd": 1832.0,
+    "oe_prior_kbd": 1867.0,
+    "gas_bcm": 21.33,
+    "gas_prior_bcm": 22.44,
+    "ref_mt": 5.35,
+    "ref_prior_mt": 6.19
+   },
+   "sales_note": "net sales from operations €18,540M vs €17,932M",
+   "pretax_margin_note": "profit before income taxes €2,379M vs €2,243M",
+   "production_note": "1,832 vs 1,867 thousand barrels of oil equivalent a day",
+   "eps_q": 0.3,
+   "eps_q_prior": 0.26,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €992M vs €978M, shown only",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€2,239M vs €2,541M",
+   "next_print": "Q2 2019 print (late July)",
+   "sales_b": 18.54,
+   "sales_pct": 3.4,
+   "pretax_margin": 12.83,
+   "pretax_margin_bp": 32.3,
+   "production_pct": -1.9,
+   "gas_pct": -4.9,
+   "refining_pct": -13.6
+  },
+  {
+   "quarter": "Q2 2019",
+   "fy": 2019,
+   "q": 2,
+   "published": "2019-07-26",
+   "source": "EN122",
+   "release": "Jul 26",
+   "release_time": "public by that day's Milan close: 'Press Release scheduled for issue before markets open' (financial calendar of 2019-01-29)",
+   "raw": {
+    "rev_m": 18440.0,
+    "rev_prior_m": 18139.0,
+    "pretax_m": 1964.0,
+    "pretax_prior_m": 2648.0,
+    "oe_kbd": 1825.0,
+    "oe_prior_kbd": 1863.0,
+    "gas_bcm": 17.8,
+    "gas_prior_bcm": 18.08,
+    "ref_mt": 5.63,
+    "ref_prior_mt": 5.6
+   },
+   "sales_note": "net sales from operations €18,440M vs €18,139M",
+   "pretax_margin_note": "profit before income taxes €1,964M vs €2,648M",
+   "production_note": "1,825 vs 1,863 thousand barrels of oil equivalent a day",
+   "eps_q": 0.12,
+   "eps_q_prior": 0.35,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €562M vs €767M, shown only",
+   "diluted_shares_m": 3601.1,
+   "capex_note": "€1,997M vs €1,961M",
+   "next_print": "Q3 2019 print (late October)",
+   "sales_b": 18.44,
+   "sales_pct": 1.7,
+   "pretax_margin": 10.65,
+   "pretax_margin_bp": -394.8,
+   "production_pct": -2.0,
+   "gas_pct": -1.5,
+   "refining_pct": 0.5
+  },
+  {
+   "quarter": "Q3 2019",
+   "fy": 2019,
+   "q": 3,
+   "published": "2019-10-25",
+   "source": "EN124",
+   "release": "Oct 25",
+   "release_time": "public by that day's Milan close: 'Press Release scheduled for issue before markets open' (financial calendar of 2019-01-29)",
+   "raw": {
+    "rev_m": 16686.0,
+    "rev_prior_m": 19695.0,
+    "pretax_m": 1834.0,
+    "pretax_prior_m": 3302.0,
+    "oe_kbd": 1888.0,
+    "oe_prior_kbd": 1803.0,
+    "gas_bcm": 16.85,
+    "gas_prior_bcm": 17.47,
+    "ref_mt": 6.26,
+    "ref_prior_mt": 5.89
+   },
+   "sales_note": "net sales from operations €16,686M vs €19,695M",
+   "pretax_margin_note": "profit before income taxes €1,834M vs €3,302M",
+   "production_note": "1,888 vs 1,803 thousand barrels of oil equivalent a day, as published; the gas conversion rate updated on 2019-01-01 adds 9 of them",
+   "eps_q": 0.15,
+   "eps_q_prior": 0.42,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €776M vs €1,388M, shown only",
+   "diluted_shares_m": 3593.3,
+   "capex_note": "€1,899M vs €1,830M",
+   "next_print": "Q4 2019 print (mid-February)",
+   "sales_b": 16.686,
+   "sales_pct": -15.3,
+   "pretax_margin": 10.99,
+   "pretax_margin_bp": -577.4,
+   "production_pct": 4.7,
+   "gas_pct": -3.5,
+   "refining_pct": 6.3
+  },
+  {
+   "quarter": "Q4 2019",
+   "fy": 2019,
+   "q": 4,
+   "published": "2020-02-28",
+   "source": "EN125",
+   "release": "Feb 28",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '28 February 2020 - 8:00 AM CET'",
+   "raw": {
+    "rev_m": 16215.0,
+    "rev_prior_m": 20056.0,
+    "pretax_m": -431.0,
+    "pretax_prior_m": 1914.0,
+    "oe_kbd": 1921.0,
+    "oe_prior_kbd": 1872.0,
+    "gas_bcm": 17.09,
+    "gas_prior_bcm": 18.72,
+    "ref_mt": 5.5,
+    "ref_prior_mt": 5.55
+   },
+   "sales_note": "net sales from operations €16,215M vs €20,056M",
+   "pretax_margin_note": "profit before income taxes €(431)M vs €1,914M",
+   "production_note": "1,921 vs 1,872 thousand barrels of oil equivalent a day, as published; the gas conversion rate updated on 2019-01-01 adds 9 of them",
+   "eps_q": -0.53,
+   "eps_q_prior": 0.12,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €546M vs €1,450M, shown only",
+   "diluted_shares_m": 3579.3,
+   "capex_note": "€2,241M vs €2,787M",
+   "next_print": "Q1 2020 print (late April)",
+   "sales_b": 16.215,
+   "sales_pct": -19.2,
+   "pretax_margin": -2.66,
+   "pretax_margin_bp": -1220.1,
+   "production_pct": 2.6,
+   "gas_pct": -8.7,
+   "refining_pct": -0.9,
+   "fy_actual": {
+    "fy": 2019,
+    "fy_label": "FY19",
+    "eps_normalized": null,
+    "revenue_eur_b": 69.881,
+    "diluted_shares_m": 3594.5,
+    "normalization_note": "FY19 €0.04 net profit per share, fully diluted, from the Q4 2019 release, is excluded: its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them",
+    "pretax_margin": 8.22,
+    "pretax_margin_note": "FY19 profit before income taxes €5,746M / net sales from operations €69,881M (Q4 2019 release)",
+    "sales_growth": -7.8,
+    "production_pct": 1.1,
+    "production_note": "1,871 thousand barrels of oil equivalent a day vs 1,851, Q4 2019 release",
+    "tax_rate": 0.973,
+    "tax_note": "FY19 effective rate: income taxes €5,591M / profit before income taxes €5,746M",
+    "eps_basis": "from continuing operations",
+    "eps_reported": 0.04,
+    "excluded_note": "its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them"
+   }
+  },
+  {
+   "quarter": "Q1 2020",
+   "fy": 2020,
+   "q": 1,
+   "published": "2020-04-24",
+   "source": "EN129",
+   "release": "Apr 24",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '24 April 2020 - 7:45 AM CEST'",
+   "raw": {
+    "rev_m": 13873.0,
+    "rev_prior_m": 18540.0,
+    "pretax_m": -2393.0,
+    "pretax_prior_m": 2379.0,
+    "oe_kbd": 1774.0,
+    "oe_prior_kbd": 1841.0,
+    "gas_bcm": 16.75,
+    "gas_prior_bcm": 21.33,
+    "ref_mt": 4.61,
+    "ref_prior_mt": 5.35
+   },
+   "sales_note": "net sales from operations €13,873M vs €18,540M",
+   "pretax_margin_note": "profit before income taxes €(2,393)M vs €2,379M",
+   "production_note": "1,774 vs 1,841 thousand barrels of oil equivalent a day",
+   "eps_q": -0.82,
+   "eps_q_prior": 0.3,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €59M vs €992M, shown only",
+   "diluted_shares_m": 3574.8,
+   "capex_note": "€1,590M vs €2,239M",
+   "next_print": "Q2 2020 print (late July)",
+   "sales_b": 13.873,
+   "sales_pct": -25.2,
+   "pretax_margin": -17.25,
+   "pretax_margin_bp": -3008.1,
+   "production_pct": -3.6,
+   "gas_pct": -21.5,
+   "refining_pct": -13.8,
+   "refining_with_adnoc_mt": 6.03,
+   "refining_note": "the company's comparison without its 20% of ADNOC Refining, acquired in July 2019: 'When excluding this effect, throughputs declined by 14%'; 6.03 with it"
+  },
+  {
+   "quarter": "Q2 2020",
+   "fy": 2020,
+   "q": 2,
+   "published": "2020-07-30",
+   "source": "EN132",
+   "release": "Jul 30",
+   "release_time": "no hour given: used from the next trading day",
+   "raw": {
+    "rev_m": 8157.0,
+    "rev_prior_m": 18440.0,
+    "pretax_m": -3287.0,
+    "pretax_prior_m": 1964.0,
+    "oe_kbd": 1713.0,
+    "oe_prior_kbd": 1834.0,
+    "gas_bcm": 13.92,
+    "gas_prior_bcm": 17.8,
+    "ref_mt": 3.65,
+    "ref_prior_mt": 5.63
+   },
+   "sales_note": "net sales from operations €8,157M vs €18,440M",
+   "pretax_margin_note": "profit before income taxes €(3,287)M vs €1,964M",
+   "production_note": "1,713 vs 1,834 thousand barrels of oil equivalent a day",
+   "eps_q": -1.23,
+   "eps_q_prior": 0.12,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €(714)M vs €562M, shown only",
+   "diluted_shares_m": 3574.8,
+   "capex_note": "€978M vs €1,997M",
+   "next_print": "Q3 2020 print (late October)",
+   "sales_b": 8.157,
+   "sales_pct": -55.8,
+   "pretax_margin": -40.3,
+   "pretax_margin_bp": -5094.7,
+   "production_pct": -6.6,
+   "gas_pct": -21.8,
+   "refining_pct": -35.2,
+   "refining_with_adnoc_mt": 5.34,
+   "refining_note": "the company's comparison without its 20% of ADNOC Refining, acquired in July 2019: 'were 3.65 mmtonnes in the second quarter 2020, down by 35%'; 5.34 with it"
+  },
+  {
+   "quarter": "Q3 2020",
+   "fy": 2020,
+   "q": 3,
+   "published": "2020-10-28",
+   "source": "EN135",
+   "release": "Oct 28",
+   "release_time": "no hour given: used from the next trading day",
+   "raw": {
+    "rev_m": 10326.0,
+    "rev_prior_m": 16686.0,
+    "pretax_m": 3.0,
+    "pretax_prior_m": 1834.0,
+    "oe_kbd": 1701.0,
+    "oe_prior_kbd": 1888.0,
+    "gas_bcm": 15.98,
+    "gas_prior_bcm": 16.83,
+    "ref_mt": 6.11,
+    "ref_prior_mt": 7.71
+   },
+   "sales_note": "sales from operations €10,326M vs €16,686M",
+   "pretax_margin_note": "profit before income taxes €3M vs €1,834M",
+   "production_note": "1,701 vs 1,888 thousand barrels of oil equivalent a day, as published; the gas conversion rate updated on 2020-01-01 adds 16 of them",
+   "eps_q": -0.14,
+   "eps_q_prior": 0.15,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €(153)M vs €776M, shown only",
+   "diluted_shares_m": 3575.4,
+   "capex_note": "€889M vs €1,899M",
+   "next_print": "Q4 2020 print (mid-February)",
+   "sales_b": 10.326,
+   "sales_pct": -38.1,
+   "pretax_margin": 0.03,
+   "pretax_margin_bp": -1096.2,
+   "production_pct": -9.9,
+   "gas_pct": -5.1,
+   "refining_pct": -20.8,
+   "refining_note": "with Eni's 20% of ADNOC Refining from August 1, 2019"
+  },
+  {
+   "quarter": "Q4 2020",
+   "fy": 2020,
+   "q": 4,
+   "published": "2021-02-19",
+   "source": "EN137",
+   "release": "Feb 19",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '19 February 2021 - 7:41 AM CET'",
+   "raw": {
+    "rev_m": 11631.0,
+    "rev_prior_m": 16215.0,
+    "pretax_m": -269.0,
+    "pretax_prior_m": -431.0,
+    "oe_kbd": 1713.0,
+    "oe_prior_kbd": 1921.0,
+    "gas_bcm": 18.57,
+    "gas_prior_bcm": 17.05,
+    "ref_mt": 6.41,
+    "ref_prior_mt": 7.66
+   },
+   "sales_note": "sales from operations €11,631M vs €16,215M",
+   "pretax_margin_note": "profit before income taxes €(269)M vs €(431)M",
+   "production_note": "1,713 vs 1,921 thousand barrels of oil equivalent a day, as published; the gas conversion rate updated on 2020-01-01 adds 16 of them",
+   "eps_q": -0.2,
+   "eps_q_prior": -0.53,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €66M vs €546M, shown only",
+   "diluted_shares_m": 3576.8,
+   "capex_note": "€1,187M vs €2,241M",
+   "next_print": "Q1 2021 print (late April)",
+   "sales_b": 11.631,
+   "sales_pct": -28.3,
+   "pretax_margin": -2.31,
+   "pretax_margin_bp": 34.5,
+   "production_pct": -10.8,
+   "gas_pct": 8.9,
+   "refining_pct": -16.3,
+   "refining_note": "with Eni's 20% of ADNOC Refining in both quarters",
+   "fy_actual": {
+    "fy": 2020,
+    "fy_label": "FY20",
+    "eps_normalized": null,
+    "revenue_eur_b": 43.987,
+    "diluted_shares_m": 3579.0,
+    "normalization_note": "FY20 €(2.39) net profit per share, fully diluted, from the Q4 2020 release, is excluded: a loss of €(2.39) a share from continuing operations, and still a loss without the €6,884M of special items after tax; no published figure excludes only them",
+    "pretax_margin": -13.52,
+    "pretax_margin_note": "FY20 profit before income taxes €(5,946)M / net sales from operations €43,987M (Q4 2020 release)",
+    "sales_growth": -37.1,
+    "production_pct": -7.4,
+    "production_note": "1,733 thousand barrels of oil equivalent a day vs 1,871, Q4 2020 release",
+    "tax_rate": -0.439,
+    "tax_note": "FY20 effective rate: income taxes €2,610M / profit before income taxes €(5,946)M",
+    "eps_basis": "from continuing operations",
+    "eps_reported": -2.39,
+    "excluded_note": "a loss of €(2.39) a share from continuing operations, and still a loss without the €6,884M of special items after tax; no published figure excludes only them"
+   }
+  },
+  {
+   "quarter": "Q1 2021",
+   "fy": 2021,
+   "q": 1,
+   "published": "2021-04-30",
+   "source": "EN141",
+   "release": "Apr 30",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '30 April 2021 - 7:45 AM CEST'",
+   "raw": {
+    "rev_m": 14494.0,
+    "rev_prior_m": 13873.0,
+    "pretax_m": 1761.0,
+    "pretax_prior_m": -2393.0,
+    "oe_kbd": 1704.0,
+    "oe_prior_kbd": 1790.0,
+    "gas_bcm": 17.48,
+    "gas_prior_bcm": 16.59,
+    "ref_mt": 6.4,
+    "ref_prior_mt": 6.03
+   },
+   "sales_note": "sales from operations €14,494M vs €13,873M",
+   "pretax_margin_note": "profit before income taxes €1,761M vs €(2,393)M",
+   "production_note": "1,704 vs 1,790 thousand barrels of oil equivalent a day",
+   "eps_q": 0.24,
+   "eps_q_prior": -0.82,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €270M vs €59M, shown only",
+   "diluted_shares_m": 3579.0,
+   "capex_note": "€1,139M vs €1,590M",
+   "next_print": "Q2 2021 print (late July)",
+   "sales_b": 14.494,
+   "sales_pct": 4.5,
+   "pretax_margin": 12.15,
+   "pretax_margin_bp": 2939.9,
+   "production_pct": -4.8,
+   "gas_pct": 5.4,
+   "refining_pct": 6.1,
+   "refining_note": "with Eni's 20% of ADNOC Refining in both quarters"
+  },
+  {
+   "quarter": "Q2 2021",
+   "fy": 2021,
+   "q": 2,
+   "published": "2021-07-30",
+   "source": "EN143",
+   "release": "Jul 30",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '30 July 2021 - 8:23 AM CEST'",
+   "raw": {
+    "rev_m": 16294.0,
+    "rev_prior_m": 8157.0,
+    "pretax_m": 1196.0,
+    "pretax_prior_m": -3287.0,
+    "oe_kbd": 1597.0,
+    "oe_prior_kbd": 1729.0,
+    "gas_bcm": 16.95,
+    "gas_prior_bcm": 13.85,
+    "ref_mt": 6.75,
+    "ref_prior_mt": 5.34
+   },
+   "sales_note": "sales from operations €16,294M vs €8,157M",
+   "pretax_margin_note": "profit before income taxes €1,196M vs €(3,287)M",
+   "production_note": "1,597 vs 1,729 thousand barrels of oil equivalent a day",
+   "eps_q": 0.06,
+   "eps_q_prior": -1.23,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €929M vs €(714)M, shown only",
+   "diluted_shares_m": 3577.9,
+   "capex_note": "€1,250M vs €978M",
+   "next_print": "Q3 2021 print (late October)",
+   "sales_b": 16.294,
+   "sales_pct": 99.8,
+   "pretax_margin": 7.34,
+   "pretax_margin_bp": 4763.7,
+   "production_pct": -7.6,
+   "gas_pct": 22.4,
+   "refining_pct": 26.4,
+   "refining_note": "with Eni's 20% of ADNOC Refining in both quarters"
+  },
+  {
+   "quarter": "Q3 2021",
+   "fy": 2021,
+   "q": 3,
+   "published": "2021-10-29",
+   "source": "EN145",
+   "release": "Oct 29",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '29 October 2021 - 7:45 AM CEST'",
+   "raw": {
+    "rev_m": 19021.0,
+    "rev_prior_m": 10326.0,
+    "pretax_m": 2756.0,
+    "pretax_prior_m": 3.0,
+    "oe_kbd": 1688.0,
+    "oe_prior_kbd": 1701.0,
+    "gas_bcm": 17.14,
+    "gas_prior_bcm": 15.98,
+    "ref_mt": 7.3,
+    "ref_prior_mt": 6.11
+   },
+   "sales_note": "sales from operations €19,021M vs €10,326M",
+   "pretax_margin_note": "profit before income taxes €2,756M vs €3M",
+   "production_note": "1,688 vs 1,701 thousand barrels of oil equivalent a day",
+   "eps_q": 0.33,
+   "eps_q_prior": -0.14,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €1,431M vs €(153)M, shown only",
+   "diluted_shares_m": 3575.4,
+   "capex_note": "€1,200M vs €889M",
+   "next_print": "Q4 2021 print (mid-February)",
+   "sales_b": 19.021,
+   "sales_pct": 84.2,
+   "pretax_margin": 14.49,
+   "pretax_margin_bp": 1446.0,
+   "production_pct": -0.8,
+   "gas_pct": 7.3,
+   "refining_pct": 19.5,
+   "refining_note": "with Eni's 20% of ADNOC Refining in both quarters"
   }
  ],
  "guides": [
@@ -4319,6 +5850,118 @@
    "source": "EN104",
    "doc": "Q3 2017 release",
    "production_quote": "Expected an average FY production of 1.815 million boe/d, matching the all-time high in 2010, a 5% increase from 2016 excluding price effects at PSAs and OPEC cuts"
+  },
+  {
+   "fy": 2018,
+   "published": "2018-02-16",
+   "source": "EN108",
+   "doc": "Q4 2017 release",
+   "production_quote": "Expected a 3% growth rate in 2018 FY production"
+  },
+  {
+   "fy": 2018,
+   "published": "2018-04-27",
+   "source": "EN112",
+   "doc": "Q1 2018 release",
+   "production_quote": "the Company has raised its initial growth forecast and now expects a 4% increase for the FY 2018 vs. 2017, equalling to a production level of about 1.9 million boe/d"
+  },
+  {
+   "fy": 2018,
+   "published": "2018-07-27",
+   "source": "EN113",
+   "doc": "Q2 2018 release",
+   "production_quote": "the Company is forecasting a 4% increase for the FY 2018 vs. 2017 at a Brent price scenario of 60 $/bbl, equalling to a production level of about 1.9 million boe/d"
+  },
+  {
+   "fy": 2018,
+   "published": "2018-10-26",
+   "source": "EN114",
+   "doc": "Q3 2018 release",
+   "production_quote": "assuming the budget Brent price scenario of 60 $/barrel, expected a roughly 3% growth in the FY 2018 vs. 2017"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-04-08",
+   "source": "EN119",
+   "doc": "20-F for FY2018",
+   "production_quote": "In 2019, we expect a production growth of approximately 2.5% at constant Brent prices and excluding the effects of portfolio transactions"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-04-24",
+   "source": "EN120",
+   "doc": "Q1 2019 release",
+   "production_quote": "the growth rate for 2019 is confirmed at 2.5% y-o-y, under a Brent price forecast of 62 $/bbl and net of portfolio transactions"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-07-26",
+   "source": "EN122",
+   "doc": "Q2 2019 release",
+   "production_quote": "reaffirmed the target of a production growth rate in the range of 2%-2.5% y-o-y, assuming a Brent price forecast of 62 $/bbl and net of portfolio transactions"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-10-25",
+   "source": "EN124",
+   "doc": "Q3 2019 release",
+   "production_quote": "reaffirmed the target of a production plateau in the range of 1.87 -1.88 mmboe/d, assuming a Brent price forecast of 62 $/bbl"
+  },
+  {
+   "fy": 2020,
+   "published": "2020-04-03",
+   "source": "EN128",
+   "doc": "20-F for FY2019",
+   "production_quote": "production in 2020 is expected to be between 1.8 and 1.84 million barrels of oil equivalent per day"
+  },
+  {
+   "fy": 2020,
+   "published": "2020-04-24",
+   "source": "EN129",
+   "doc": "Q1 2020 release",
+   "production_quote": "Expected a production level of 1.75–1.80 mboe/d in 2020, which is lower than initial projections due to capex curtailments, COVID-19 effects"
+  },
+  {
+   "fy": 2020,
+   "published": "2020-07-30",
+   "source": "EN132",
+   "doc": "Q2 2020 release",
+   "production_quote": "Expected production of 1.71–1.76 mboe/d in 2020 including OPEC+ cuts, in line with the earlier guidance"
+  },
+  {
+   "fy": 2020,
+   "published": "2020-10-28",
+   "source": "EN135",
+   "doc": "Q3 2020 release",
+   "production_quote": "Confirmed 2020 production target within the range of 1.72-1.74 mboe/d including OPEC+ cuts"
+  },
+  {
+   "fy": 2021,
+   "published": "2021-02-22",
+   "source": "EN138",
+   "doc": "press release of 2021-02-19",
+   "production_quote": "For 2021, a transition year before fully recovering from Covid-19, production guidance is confirmed at around 1.7Mboed"
+  },
+  {
+   "fy": 2021,
+   "published": "2021-04-30",
+   "source": "EN141",
+   "doc": "Q1 2021 release",
+   "production_quote": "Reaffirming the guidance for hydrocarbon production at about 1.7 million boe/d for the FY, assuming OPEC+ cuts of about 35 kboe/d through the year on average"
+  },
+  {
+   "fy": 2021,
+   "published": "2021-07-30",
+   "source": "EN143",
+   "doc": "Q2 2021 release",
+   "production_quote": "Reaffirming the guidance for hydrocarbon production at about 1.7 million boe/d for the FY 2021"
+  },
+  {
+   "fy": 2021,
+   "published": "2021-10-29",
+   "source": "EN145",
+   "doc": "Q3 2021 release",
+   "production_quote": "Reaffirmed the guidance for hydrocarbon production at almost 1.7 mln boe/d for the FY 2021"
   }
  ],
  "dividends": [
@@ -4381,6 +6024,42 @@
    "source": "EN99",
    "annual": 0.8,
    "note": "the FY2016 dividend the Board proposes (Q4 2016 release: 'the distribution of a cash dividend of €0.8 per share in 2016')"
+  },
+  {
+   "published": "2018-02-16",
+   "source": "EN108",
+   "annual": 0.8,
+   "note": "the FY2017 dividend the Board proposes (Q4 2017 release: 'The Board of Directors intends to submit a proposal for distributing a dividend of €0.80 per share')"
+  },
+  {
+   "published": "2019-02-15",
+   "source": "EN116",
+   "annual": 0.83,
+   "note": "the FY2018 dividend the Board proposes (Q4 2018 release: 'The Board of Directors intends to submit a proposal for distributing a dividend of €0.83 per share')"
+  },
+  {
+   "published": "2020-02-28",
+   "source": "EN125",
+   "annual": 0.86,
+   "note": "the FY2019 dividend the Board proposes (Q4 2019 release: 'The Board of Directors intends to submit a proposal for distributing a dividend of €0.86 per share')"
+  },
+  {
+   "published": "2020-07-31",
+   "source": "EN133",
+   "annual": 0.36,
+   "note": "the FY2020 floor dividend, €0.36 a share (press release of 2020-07-30: 'The floor dividend will be paid in 2020 notwithstanding today’s forecast of an annual average Brent price of 40$/barrel: one third of the amount will be paid in September with the interim dividend and two thirds in May 2021 with the final dividend')"
+  },
+  {
+   "published": "2021-02-19",
+   "source": "EN137",
+   "annual": 0.36,
+   "note": "the FY2020 dividend the Board proposes (Q4 2020 release: 'The Board of Directors intends to submit a proposal for distributing a dividend of €0.36 per share')"
+  },
+  {
+   "published": "2021-07-30",
+   "source": "EN143",
+   "annual": 0.86,
+   "note": "the FY2021 dividend (Q2 2021 release: 'an annual dividend of €0.86/sh. for the fiscal year 2021')"
   }
  ],
  "interim_dividends": [
@@ -4460,6 +6139,34 @@
    "fy": 2017,
    "interim": 0.4,
    "quote": "2017 interim dividend proposal: €0.40 per share"
+  },
+  {
+   "published": "2018-07-27",
+   "source": "EN113",
+   "fy": 2018,
+   "interim": 0.42,
+   "quote": "I will propose an interim dividend of €0.42 per share"
+  },
+  {
+   "published": "2019-07-26",
+   "source": "EN122",
+   "fy": 2019,
+   "interim": 0.43,
+   "quote": "the proposal of an interim dividend of €0.43 per share"
+  },
+  {
+   "published": "2020-09-16",
+   "source": "EN134",
+   "fy": 2020,
+   "interim": 0.12,
+   "quote": "an interim dividend for the fiscal year 2020 of € 0.12 per share"
+  },
+  {
+   "published": "2021-07-30",
+   "source": "EN143",
+   "fy": 2021,
+   "interim": 0.43,
+   "quote": "the Board of Directors approved the distribution of 50% of the expected dividend, equal to €0.43/sh, as 2021 interim dividend to be paid in September"
   }
  ],
  "adjusted_net_profit_m": {
@@ -4487,7 +6194,11 @@
   "2013": 1207.0,
   "2014": -1366.0,
   "2015": -6536.0,
-  "2016": -831.0
+  "2016": -831.0,
+  "2017": 860.0,
+  "2018": -297.0,
+  "2019": -2885.0,
+  "2020": -6884.0
  },
  "price_basis": {
   "yahoo_symbol": "ENI.MI",
@@ -4567,6 +6278,14 @@
    "2016": [
     15.47,
     10.93
+   ],
+   "2017": [
+    15.72,
+    12.96
+   ],
+   "2018": [
+    16.764,
+    13.33
    ]
   },
   "sources": {
@@ -4588,7 +6307,9 @@
    "2013": "EN68",
    "2014": "EN80",
    "2015": "EN89",
-   "2016": "EN101"
+   "2016": "EN101",
+   "2017": "EN111",
+   "2018": "EN119"
   },
   "note": "each year's highest and lowest reference price on Borsa Italiana's Telematico as the 20-Fs print them; the highest and lowest closes used lie within 0.3% from 2002, within 1.25% before"
  },
@@ -5052,7 +6773,41 @@
   "EN104": "2017-11-02 18:01 Milan time",
   "EN105": "2017-12-04 14:17 Milan time",
   "EN106": "2018-01-04 16:32 Milan time",
-  "EN107": "2018-01-04 16:32 Milan time"
+  "EN107": "2018-01-04 16:32 Milan time",
+  "EN108": "2018-03-07 16:47 Milan time",
+  "EN109": "2018-04-06 22:46 Milan time",
+  "EN110": "2018-04-06 22:46 Milan time",
+  "EN112": "2018-05-07 18:27 Milan time",
+  "EN113": "2018-08-03 13:53 Milan time",
+  "EN114": "2018-11-07 18:26 Milan time",
+  "EN115": "2019-02-04 14:56 Milan time",
+  "EN116": "2019-03-01 13:59 Milan time",
+  "EN117": "2019-04-04 15:08 Milan time",
+  "EN118": "2019-04-04 15:08 Milan time",
+  "EN120": "2019-04-26 13:25 Milan time",
+  "EN121": "2019-06-04 19:13 Milan time",
+  "EN122": "2019-08-05 16:06 Milan time",
+  "EN123": "2019-10-02 16:16 Milan time",
+  "EN124": "2019-11-06 14:55 Milan time",
+  "EN125": "2020-03-06 17:19 Milan time",
+  "EN126": "2020-03-06 17:19 Milan time",
+  "EN127": "2020-04-03 17:19 Milan time",
+  "EN129": "2020-05-05 17:26 Milan time",
+  "EN130": "2020-07-01 16:52 Milan time",
+  "EN131": "2020-08-04 17:21 Milan time",
+  "EN132": "2020-08-04 17:21 Milan time",
+  "EN133": "2020-08-04 17:21 Milan time",
+  "EN134": "2020-10-01 18:01 Milan time",
+  "EN135": "2020-11-02 15:08 Milan time",
+  "EN136": "2020-12-01 16:31 Milan time",
+  "EN137": "2021-02-23 17:36 Milan time",
+  "EN138": "2021-02-23 17:36 Milan time",
+  "EN139": "2021-03-22 11:41 Milan time",
+  "EN141": "2021-05-04 13:42 Milan time",
+  "EN142": "2021-05-04 13:42 Milan time",
+  "EN143": "2021-08-04 14:31 Milan time",
+  "EN144": "2021-10-07 19:19 Milan time",
+  "EN145": "2021-11-03 15:22 Milan time"
  },
  "recasts": [
   {
@@ -5177,6 +6932,47 @@
    "eps_basis": "from continuing operations",
    "excluded_note": "a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items",
    "eps_reported": -2.21
+  },
+  {
+   "fy": 2017,
+   "published": "2018-03-16",
+   "source": "EN109",
+   "eps_normalized": 0.94,
+   "revenue_eur_b": 66.919,
+   "normalization_note": "FY17 €0.94 net profit per share from continuing operations, as approved by the Board (consolidated financial statements for 2017)",
+   "pretax_margin": 10.23,
+   "pretax_margin_note": "FY17 profit before income taxes €6,844M / net sales from operations €66,919M (consolidated financial statements for 2017)",
+   "tax_rate": 0.5066,
+   "tax_note": "FY17 effective rate: income taxes €3,467M / profit before income taxes €6,844M (consolidated financial statements for 2017)",
+   "eps_basis": "from continuing operations"
+  },
+  {
+   "fy": 2018,
+   "published": "2019-03-15",
+   "source": "EN117",
+   "eps_normalized": 1.15,
+   "revenue_eur_b": 75.822,
+   "normalization_note": "FY18 €1.15 net profit per share from continuing operations, as approved by the Board (consolidated financial statements for 2018)",
+   "pretax_margin": 13.33,
+   "pretax_margin_note": "FY18 profit before income taxes €10,107M / net sales from operations €75,822M (consolidated financial statements for 2018)",
+   "tax_rate": 0.5907,
+   "tax_note": "FY18 effective rate: income taxes €5,970M / profit before income taxes €10,107M (consolidated financial statements for 2018)",
+   "eps_basis": "from continuing operations"
+  },
+  {
+   "fy": 2020,
+   "published": "2021-03-19",
+   "source": "EN139",
+   "eps_normalized": null,
+   "revenue_eur_b": 43.987,
+   "normalization_note": "FY20 €(2.42) net profit per share from continuing operations, as approved by the Board (consolidated financial statements for 2020), still excluded",
+   "pretax_margin": -13.59,
+   "pretax_margin_note": "FY20 profit before income taxes €(5,978)M / net sales from operations €43,987M (consolidated financial statements for 2020)",
+   "tax_rate": -0.4433,
+   "tax_note": "FY20 effective rate: income taxes €2,650M / profit before income taxes €(5,978)M (consolidated financial statements for 2020)",
+   "eps_basis": "from continuing operations",
+   "eps_reported": -2.42,
+   "excluded_note": "a loss of €(2.42) a share from continuing operations; no published figure excludes only its special items"
   }
  ],
  "total_eps": {
@@ -5662,6 +7458,321 @@
    "source": "EN107",
    "doc": "press release of 2017-12-20",
    "quote": "the decision made by the preliminary hearing judge at the court of Milan to send the company, its chief executive and a number of managers to trial on a charge of international corruption"
+  },
+  {
+   "key": "dividend",
+   "published": "2018-03-19",
+   "source": "EN110",
+   "doc": "press release of 2018-03-16",
+   "quote": "2018 dividend proposal: €0.83 per share (+3.75% vs 2017)"
+  },
+  {
+   "key": "Mozambique, Area 4",
+   "published": "2018-04-09",
+   "source": "EN111",
+   "doc": "20-F for FY2017",
+   "quote": "sale of a 25% indirect interest in the Area 4 block, offshore Mozambique, through the sale of a 35.7% stake in Mozambique Rovuma Venture"
+  },
+  {
+   "key": "Zohr, Egypt",
+   "published": "2018-04-09",
+   "source": "EN111",
+   "doc": "20-F for FY2017",
+   "quote": "In March 2018, Eni signed an agreement with Mubadala Petroleum for the divestment of an additional 10% interest in Zohr for a cash consideration of $934 million"
+  },
+  {
+   "key": "block OPL 245, Nigeria",
+   "published": "2018-04-09",
+   "source": "EN111",
+   "doc": "20-F for FY2017",
+   "quote": "The acquisition of the OPL 245 property made by Eni in 2011 is the subject of certain judicial proceedings"
+  },
+  {
+   "key": "Italian refineries",
+   "published": "2018-04-09",
+   "source": "EN111",
+   "doc": "20-F for FY2017",
+   "quote": "carried out a preventive seizure of the oil products meters at Eni’s refineries and depots in Italy"
+  },
+  {
+   "key": "accounting standards",
+   "published": "2018-04-27",
+   "source": "EN112",
+   "doc": "Q1 2018 release",
+   "quote": "For both standards Eni elected to apply the cumulative effect method, whereby the retrospective re-measurement of net equity is recognized as restatement of the opening balance of net equity at January 1, 2018"
+  },
+  {
+   "key": "Norway",
+   "published": "2018-07-27",
+   "source": "EN113",
+   "doc": "Q2 2018 release",
+   "quote": "Strengthened Eni presence in Norway following the agreement to merge the subsidiary Eni Norge AS with Point Resources"
+  },
+  {
+   "key": "ADNOC Refining",
+   "published": "2019-01-28",
+   "source": "EN115",
+   "doc": "press release of 2019-01-27",
+   "quote": "Eni and ADNOC signed today a Share Purchase Agreement to enable Eni to acquire from ADNOC a 20% equity interest in ADNOC Refining"
+  },
+  {
+   "key": "Norway",
+   "published": "2019-02-15",
+   "source": "EN116",
+   "doc": "Q4 2018 release",
+   "quote": "finalized the business combination between Eni Norge and Point Resources, leading to the creation of Vår Energi, an equity-accounted joint venture (Eni’s interest 69.6%)"
+  },
+  {
+   "key": "dividend",
+   "published": "2019-03-18",
+   "source": "EN118",
+   "doc": "press release of 2019-03-15",
+   "quote": "Eni intends to increase the 2019 dividend to €0.86 per share"
+  },
+  {
+   "key": "share buyback",
+   "published": "2019-03-18",
+   "source": "EN118",
+   "doc": "press release of 2019-03-15",
+   "quote": "to start a four-year share buyback programme with a capital allocation of €400 million in 2019"
+  },
+  {
+   "key": "Norway",
+   "published": "2019-04-08",
+   "source": "EN119",
+   "doc": "20-F for FY2018",
+   "quote": "Vår Energi, an equity-accounted joint venture (Eni’s interest 69.6%) that will develop the activities of the two partners in Norway targeting a production plateau of 250 kboe/d in 2023"
+  },
+  {
+   "key": "ADNOC Refining",
+   "published": "2019-04-08",
+   "source": "EN119",
+   "doc": "20-F for FY2018",
+   "quote": "The total consideration of the deal amounts to $3.3 billion, net of acquired debt"
+  },
+  {
+   "key": "block OPL 245, Nigeria",
+   "published": "2019-04-08",
+   "source": "EN119",
+   "doc": "20-F for FY2018",
+   "quote": "The acquisition of the OPL 245 property made by Eni in 2011 is the subject of certain judicial proceedings"
+  },
+  {
+   "key": "share buyback",
+   "published": "2019-05-31",
+   "source": "EN121",
+   "doc": "press release of 2019-05-30",
+   "quote": "has approved measures to begin the 2019 share buy-back programme, in the maximum amount of €400,000,000 and up to a maximum of 67,000,000 shares"
+  },
+  {
+   "key": "Chief Executive Officer",
+   "published": "2019-09-27",
+   "source": "EN123",
+   "doc": "press release of 2019-09-26",
+   "quote": "received a warranty notice by the Prosecution office in Milan, Italy, alleging that Mr. Descalzi did not disclose – as per art. 2629 bis of the Italian Civil Code – a potential conflict of interest with regards to the relations between Eni Congo S.A. and the group Petroservice"
+  },
+  {
+   "key": "Norway",
+   "published": "2019-10-25",
+   "source": "EN124",
+   "doc": "Q3 2019 release",
+   "quote": "announced the acquisition of ExxonMobil’s upstream assets in Norway, which are expected to produce 150 kboe/d in 2019, with a production target in excess of 350 kboe/d by 2023"
+  },
+  {
+   "key": "ADNOC Refining",
+   "published": "2019-10-25",
+   "source": "EN124",
+   "doc": "Q3 2019 release",
+   "quote": "Closed the acquisition of 20% stake in ADNOC Refining in Abu Dhabi, for a consideration of $3.24 billion"
+  },
+  {
+   "key": "Norway",
+   "published": "2020-02-28",
+   "source": "EN125",
+   "doc": "Q4 2019 release",
+   "quote": "finalized the acquisition of ExxonMobil’s upstream assets in Norway, with annual production of 150 kboe/d, for a total consideration of $4.5 billion fully financed by the JV"
+  },
+  {
+   "key": "long-term plan",
+   "published": "2020-03-02",
+   "source": "EN126",
+   "doc": "press release of 2020-02-28",
+   "quote": "The production of oil and gas is expected to reach a plateau in 2025 followed by a flexible decline in the following years mainly for the oil component"
+  },
+  {
+   "key": "dividend",
+   "published": "2020-03-02",
+   "source": "EN126",
+   "doc": "press release of 2020-02-28",
+   "quote": "a dividend of €0.89 per share, an increase of 3.5%"
+  },
+  {
+   "key": "share buyback",
+   "published": "2020-03-19",
+   "source": "EN127",
+   "doc": "press release of 2020-03-18",
+   "quote": "to withdraw the proposal to authorise the purchase of treasury shares at the Shareholder Meeting of 13 May 2020, with a total amount of €400 million in 2020"
+  },
+  {
+   "key": "COVID-19",
+   "published": "2020-03-19",
+   "source": "EN127",
+   "doc": "press release of 2020-03-18",
+   "quote": "to update the commodities scenario for the years 2020 and 2021, downgrading the forecasts on the Brent price to 40-45 dollars in 2020 and 50-55 dollars in 2021"
+  },
+  {
+   "key": "COVID-19",
+   "published": "2020-04-03",
+   "source": "EN128",
+   "doc": "20-F for FY2019",
+   "quote": "crude oil prices took a hit due to a sudden drop in demand triggered by the outbreak of a pandemic disease known as COVID-19"
+  },
+  {
+   "key": "ADNOC Refining",
+   "published": "2020-04-03",
+   "source": "EN128",
+   "doc": "20-F for FY2019",
+   "quote": "Closed the acquisition of a 20% interest in ADNOC Refining in Abu Dhabi, for a consideration of $3.24 billion"
+  },
+  {
+   "key": "block OPL 245, Nigeria",
+   "published": "2020-04-03",
+   "source": "EN128",
+   "doc": "20-F for FY2019",
+   "quote": "The first instance trial of the Milan Prosecutor’s OPL 245 charges began before the Court of Milan on June 20, 2018 and is currently ongoing"
+  },
+  {
+   "key": "share buyback",
+   "published": "2020-04-03",
+   "source": "EN128",
+   "doc": "20-F for FY2019",
+   "quote": "The program will be reconsidered when the Brent price for the referenced year, which is the benchmark for decisions relating to the buyback plan activation, is at least equal to 60$/barrel"
+  },
+  {
+   "key": "business structure",
+   "published": "2020-06-05",
+   "source": "EN130",
+   "doc": "press release of 2020-06-04",
+   "quote": "The new Eni will have two business groups – Natural Resources and Energy Evolution"
+  },
+  {
+   "key": "COVID-19",
+   "published": "2020-07-07",
+   "source": "EN131",
+   "doc": "press release of 2020-07-06",
+   "quote": "The revised scenario adopted by Eni foresees a long-term price of the marker Brent of 60 $/barrel in 2023 real terms compared to the previous assumption of 70 $/barrel"
+  },
+  {
+   "key": "dividend",
+   "published": "2020-07-31",
+   "source": "EN133",
+   "doc": "press release of 2020-07-30",
+   "quote": "an annual dividend composed of a floor amount currently set at 0.36 euros per share when the annual Brent scenario is at least 45 $/barrel, and a growing variable component which will increase when the Brent price grows above $45"
+  },
+  {
+   "key": "share capital",
+   "published": "2020-11-23",
+   "source": "EN136",
+   "doc": "press release of 2020-11-20",
+   "quote": "the new composition of the fully paid-up share capital following the cancellation of 28,590,482 treasury shares"
+  },
+  {
+   "key": "dividend",
+   "published": "2021-02-22",
+   "source": "EN138",
+   "doc": "press release of 2021-02-19",
+   "quote": "dividend floor set at €0.36 at $43/bbl vs the previous level of $45/bbl"
+  },
+  {
+   "key": "share buyback",
+   "published": "2021-02-22",
+   "source": "EN138",
+   "doc": "press release of 2021-02-19",
+   "quote": "€300mln/year buyback to re-start at $56/bbl"
+  },
+  {
+   "key": "retail and renewables",
+   "published": "2021-02-22",
+   "source": "EN138",
+   "doc": "press release of 2021-02-19",
+   "quote": "Today we are also announcing the merge of our renewable and retail businesses"
+  },
+  {
+   "key": "block OPL 245, Nigeria",
+   "published": "2021-04-06",
+   "source": "EN140",
+   "doc": "20-F for FY2020",
+   "quote": "at the hearing of March 17, 2021 the judge fully acquitted all the defendants, since there was no case"
+  },
+  {
+   "key": "business structure",
+   "published": "2021-04-06",
+   "source": "EN140",
+   "doc": "20-F for FY2020",
+   "quote": "In June 2020, Eni’s Board of Directors established a new organizational structure with two business groups to align with the Company’s decarbonization strategy"
+  },
+  {
+   "key": "retail and renewables",
+   "published": "2021-04-06",
+   "source": "EN140",
+   "doc": "20-F for FY2020",
+   "quote": "To maximize the synergies between the retail business and the renewable power business we intend to merge the two businesses"
+  },
+  {
+   "key": "dividend",
+   "published": "2021-04-06",
+   "source": "EN140",
+   "doc": "20-F for FY2020",
+   "quote": "The floor dividend is expected to be reassessed periodically to factor in the Company’s progress at delivering on its strategy and industrial targets"
+  },
+  {
+   "key": "share buyback",
+   "published": "2021-04-06",
+   "source": "EN140",
+   "doc": "20-F for FY2020",
+   "quote": "In 2020, in order to preserve the Company’s cash flow we decided to suspend the buy-back program of Eni’s shares"
+  },
+  {
+   "key": "retail and renewables",
+   "published": "2021-05-03",
+   "source": "EN142",
+   "doc": "press release of 2021-04-30",
+   "quote": "has approved the launch of a strategic project to define and evaluate the industrial and financial plans of the new corporate entity that will result from the union between the retail and renewable energy activities"
+  },
+  {
+   "key": "Angola",
+   "published": "2021-07-30",
+   "source": "EN143",
+   "doc": "Q2 2021 release",
+   "quote": "signed a memorandum of understanding with bp to evaluate the combination of the respective upstream portfolios in the country"
+  },
+  {
+   "key": "share buyback",
+   "published": "2021-07-30",
+   "source": "EN143",
+   "doc": "Q2 2021 release",
+   "quote": "the start of a buy-back program of €400 million"
+  },
+  {
+   "key": "dividend",
+   "published": "2021-07-30",
+   "source": "EN143",
+   "doc": "Q2 2021 release",
+   "quote": "an annual dividend of €0.86/sh. for the fiscal year 2021"
+  },
+  {
+   "key": "retail and renewables",
+   "published": "2021-10-08",
+   "source": "EN144",
+   "doc": "press release of 2021-10-07",
+   "quote": "has approved the launch of a process for an Initial Public Offering and listing of shares in Eni’s newly merged Gas&Power retail and renewables business"
+  },
+  {
+   "key": "share buyback",
+   "published": "2021-10-29",
+   "source": "EN145",
+   "doc": "Q3 2021 release",
+   "quote": "as of October 22, 2021, 17.63 mln shares were purchased at a cost of €197 mln"
   }
  ],
  "one_off_tests": [
@@ -5720,6 +7831,118 @@
    "net_m": 1720,
    "special_items_m": -1471.0,
    "kept": true
+  },
+  {
+   "fy": 2017,
+   "source": "EN108",
+   "net_m": 3427.0,
+   "special_items_m": 860.0,
+   "kept": true
+  },
+  {
+   "fy": 2015,
+   "source": "EN111",
+   "net_m": -7952.0,
+   "special_items_m": -7973.0,
+   "kept": false
+  },
+  {
+   "fy": 2016,
+   "source": "EN111",
+   "net_m": -1051.0,
+   "special_items_m": -831.0,
+   "kept": false
+  },
+  {
+   "fy": 2017,
+   "source": "EN111",
+   "net_m": 3374.0,
+   "special_items_m": 839.0,
+   "kept": true
+  },
+  {
+   "fy": 2018,
+   "source": "EN116",
+   "net_m": 4226.0,
+   "special_items_m": -297.0,
+   "kept": true
+  },
+  {
+   "fy": 2016,
+   "source": "EN119",
+   "net_m": -1051.0,
+   "special_items_m": -831.0,
+   "kept": false
+  },
+  {
+   "fy": 2017,
+   "source": "EN119",
+   "net_m": 3374.0,
+   "special_items_m": 839.0,
+   "kept": true
+  },
+  {
+   "fy": 2018,
+   "source": "EN119",
+   "net_m": 4126.0,
+   "special_items_m": -388.0,
+   "kept": true
+  },
+  {
+   "fy": 2019,
+   "source": "EN125",
+   "net_m": 148.0,
+   "special_items_m": -2885.0,
+   "kept": false
+  },
+  {
+   "fy": 2017,
+   "source": "EN128",
+   "net_m": 3374.0,
+   "special_items_m": 839.0,
+   "kept": true
+  },
+  {
+   "fy": 2018,
+   "source": "EN128",
+   "net_m": 4126.0,
+   "special_items_m": -388.0,
+   "kept": true
+  },
+  {
+   "fy": 2019,
+   "source": "EN128",
+   "net_m": 148.0,
+   "special_items_m": -2885.0,
+   "kept": false
+  },
+  {
+   "fy": 2020,
+   "source": "EN137",
+   "net_m": -8563.0,
+   "special_items_m": -6884.0,
+   "kept": false
+  },
+  {
+   "fy": 2018,
+   "source": "EN140",
+   "net_m": 4126.0,
+   "special_items_m": -388.0,
+   "kept": true
+  },
+  {
+   "fy": 2019,
+   "source": "EN140",
+   "net_m": 148.0,
+   "special_items_m": -2885.0,
+   "kept": false
+  },
+  {
+   "fy": 2020,
+   "source": "EN140",
+   "net_m": -8635.0,
+   "special_items_m": -6940.0,
+   "kept": false
   }
  ],
  "total_eps_by_20f": {
@@ -5750,6 +7973,34 @@
    "2014": 0.36,
    "2015": -2.44,
    "2016": -0.41
+  },
+  "2017": {
+   "2013": 1.47,
+   "2014": 0.36,
+   "2015": -2.44,
+   "2016": -0.41,
+   "2017": 0.94
+  },
+  "2018": {
+   "2014": 0.36,
+   "2015": -2.44,
+   "2016": -0.41,
+   "2017": 0.94,
+   "2018": 1.15
+  },
+  "2019": {
+   "2015": -2.44,
+   "2016": -0.41,
+   "2017": 0.94,
+   "2018": 1.15,
+   "2019": 0.04
+  },
+  "2020": {
+   "2016": -0.41,
+   "2017": 0.94,
+   "2018": 1.15,
+   "2019": 0.04,
+   "2020": -2.42
   }
  }
 }
