@@ -36,13 +36,20 @@ losses, gaps like the earlier ones; the current-FY EPS is FY11's until the Q4 20
 (2015-08-04) are read as out of scope, on what each 10-K says; ENERGY_TRANSITION (2015-12-12) goes on the watch list, on each 10-K's climate
 change section (the XOM and FANG rule), text and labels only. From Q1 2014 production is the releases' daily rate over the quarter's days.
 
+2018-2021 (retro/README.md, "DVN 2018-2021"; decided before any model of those years was built or scored): the FY2017 10-K recasts 2013-2016
+to the successful efforts method, which makes FY2014 a loss; every year is tested for one-offs on the items the latest filing lists for it, on the
+basis that filing reports. FY2017 fails the test on the FY2017 10-K, passes on the FY2018 10-K (EnLink discontinued) and fails again on the FY2019 10-K
+(Canada and the Barnett Shale discontinued), which FY2018 fails too; FY2019 and FY2020 are losses. The current-FY EPS is FY11's, FY18's from the Q4 2018 print
+and FY11's again from the Q4 2019 print. The kind is DURABLE from the FY2017 10-K, which no longer calls prices cyclical. EV (2020-01-01) and CRYPTO
+(2020-10-21) are read as out of scope, on each 10-K's words. The dividend rate is the fixed one: special and variable dividends are text.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
 
 Output goes to staging/retrospective/DVN until the series is added to the archive (--out archive/retrospective/DVN).
 
 Usage
-  python3 retro/build_dvn.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31, 2014-01-01 2017-12-31
+  python3 retro/build_dvn.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31, 2014-01-01 2017-12-31, 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DVN/<AS_OF>
 """
 import argparse
@@ -216,7 +223,9 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_now = eps_hist[last_fy]
     between = list(range(last_fy + 1, cur_fy))
     gap_text = " (" + "; ".join(f"FY{y % 100:02d} excluded: a loss" for y in between) + ")" if between else ""
-    assert between in ([], [2008], [2008, 2009], [2012], [2012, 2013], [2015], [2015, 2016]), (as_of, "an excluded year needs its reason in the label")
+    if h.get("gap_text") and between:              # from the FY2017 vintage a gap can hold losses and distorted years: the vintage says which
+        gap_text = f" ({h['gap_text']})"
+    assert between in ([], [2008], [2008, 2009], [2012], [2012, 2013], [2015], [2015, 2016], *([*range(2012, n)] for n in (2018, 2020, 2021))), (as_of, "an excluded year needs its reason in the label")
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} (GAAP) stands" + gap_text
     # ── forward revenue growth: no revenue guide in any filing, so the latest quarter's revenue growth (the UNP rule) ──
     fwd = [latest["sales_pct"]] * 2
@@ -290,7 +299,7 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     live_k = [k for _, k, _ in live]
-    assert live_k and live_k == ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"][:len(live_k)], \
+    assert live_k and live_k == ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"][:len(live_k)], \
         (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
     why = h["why"]
     if len(live) > 1:                              # from CLOUD's 2012-10-30: every live theme with its registered scope (NEM and FCX 2010-2013)
