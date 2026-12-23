@@ -163,6 +163,335 @@
    "title": "TransDigm Group Incorporated, Dukes agreement (8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312509246075/0001193125-09-246075.txt",
    "supports": "the purchase of Dukes"
+  },
+  "TD24": {
+   "published": "2010-02-10",
+   "filed": "accepted by EDGAR 2010-02-10 07:10 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q1 FY10 results and restatement of EPS (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510026533/0001193125-10-026533.txt",
+   "supports": "the Q1 FY10 print, the FY2010 guide and the restated EPS of FY2008 and FY2009"
+  },
+  "TD25": {
+   "published": "2010-02-10",
+   "filed": "accepted by EDGAR 2010-02-10 09:54 ET, during market hours",
+   "title": "TransDigm Group Incorporated, FY2009 Form 10-K/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510026710/0001193125-10-026710.txt",
+   "supports": "the FY2009 history restated to the two-class method"
+  },
+  "TD26": {
+   "published": "2010-05-10",
+   "filed": "accepted by EDGAR 2010-05-10 07:10 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q2 FY10 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510113746/0001193125-10-113746.txt",
+   "supports": "the Q2 FY10 print and the FY2010 guide"
+  },
+  "TD27": {
+   "published": "2010-08-09",
+   "filed": "accepted by EDGAR 2010-08-06 18:02 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Semco Instruments agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510181681/0001193125-10-181681.txt",
+   "supports": "the purchase of Semco Instruments"
+  },
+  "TD28": {
+   "published": "2010-08-10",
+   "filed": "accepted by EDGAR 2010-08-10 07:10 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q3 FY10 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510184108/0001193125-10-184108.txt",
+   "supports": "the Q3 FY10 print and the FY2010 guide"
+  },
+  "TD29": {
+   "published": "2010-09-27",
+   "filed": "accepted by EDGAR 2010-09-27 09:22 ET, before the open",
+   "title": "TransDigm Group Incorporated, McKechnie Aerospace agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510216935/0001193125-10-216935.txt",
+   "supports": "the purchase of McKechnie Aerospace"
+  },
+  "TD30": {
+   "published": "2010-11-16",
+   "filed": "accepted by EDGAR 2010-11-15 16:49 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY10 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510260808/0001193125-10-260808.txt",
+   "supports": "the Q4 FY10 print and the FY2010 figures"
+  },
+  "TD31": {
+   "published": "2010-11-16",
+   "filed": "accepted by EDGAR 2010-11-15 16:57 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, FY2010 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510260837/0001193125-10-260837.txt",
+   "supports": "the FY2010 history vintage; the business and risk sentences"
+  },
+  "TD32": {
+   "published": "2010-11-29",
+   "filed": "accepted by EDGAR 2010-11-29 07:10 ET, before the open",
+   "title": "TransDigm Group Incorporated, Teleflex actuation business agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510269651/0001193125-10-269651.txt",
+   "supports": "the purchase of the actuation business of Teleflex"
+  },
+  "TD33": {
+   "published": "2010-12-13",
+   "filed": "accepted by EDGAR 2010-12-13 07:12 ET, before the open",
+   "title": "TransDigm Group Incorporated, FY2011 guidance (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510278830/0001193125-10-278830.txt",
+   "supports": "the FY2011 guide"
+  },
+  "TD34": {
+   "published": "2010-12-15",
+   "filed": "accepted by EDGAR 2010-12-14 18:02 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Notes offering completed (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510280307/0001193125-10-280307.txt",
+   "supports": "the $1.55 billion of notes and the tender for the older notes"
+  },
+  "TD35": {
+   "published": "2011-01-31",
+   "filed": "accepted by EDGAR 2011-01-31 07:40 ET, before the open",
+   "title": "TransDigm Group Incorporated, Fastener business sale agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511018134/0001193125-11-018134.txt",
+   "supports": "the sale of the fastener business"
+  },
+  "TD36": {
+   "published": "2011-02-07",
+   "filed": "accepted by EDGAR 2011-02-07 07:40 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q1 FY11 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511025099/0001193125-11-025099.txt",
+   "supports": "the Q1 FY11 print and the FY2011 guide"
+  },
+  "TD37": {
+   "published": "2011-03-09",
+   "filed": "accepted by EDGAR 2011-03-09 10:47 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Fastener business sale completed (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511060317/0001193125-11-060317.txt",
+   "supports": "the completed sale of the fastener business"
+  },
+  "TD38": {
+   "published": "2011-04-08",
+   "filed": "accepted by EDGAR 2011-04-08 07:39 ET, before the open",
+   "title": "TransDigm Group Incorporated, Aero Quality Sales sold (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511091873/0001193125-11-091873.txt",
+   "supports": "the sale of the distribution business"
+  },
+  "TD39": {
+   "published": "2011-05-10",
+   "filed": "accepted by EDGAR 2011-05-10 07:10 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q2 FY11 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511133276/0001193125-11-133276.txt",
+   "supports": "the Q2 FY11 print and the FY2011 guide"
+  },
+  "TD40": {
+   "published": "2011-08-05",
+   "filed": "accepted by EDGAR 2011-08-05 15:44 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Schneller agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511212246/0001193125-11-212246.txt",
+   "supports": "the purchase of Schneller"
+  },
+  "TD41": {
+   "published": "2011-08-09",
+   "filed": "accepted by EDGAR 2011-08-09 07:11 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q3 FY11 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511215271/0001193125-11-215271.txt",
+   "supports": "the Q3 FY11 print and the FY2011 guide"
+  },
+  "TD42": {
+   "published": "2011-08-23",
+   "filed": "accepted by EDGAR 2011-08-23 09:11 ET, before the open",
+   "title": "TransDigm Group Incorporated, Share repurchase program (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511229256/0001193125-11-229256.txt",
+   "supports": "the $100 million repurchase program"
+  },
+  "TD43": {
+   "published": "2011-11-08",
+   "filed": "accepted by EDGAR 2011-11-08 08:05 ET, before the open",
+   "title": "TransDigm Group Incorporated, Harco Laboratories agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511301030/0001193125-11-301030.txt",
+   "supports": "the purchase of Harco Laboratories"
+  },
+  "TD44": {
+   "published": "2011-11-17",
+   "filed": "accepted by EDGAR 2011-11-17 07:06 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY11 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511314981/0001193125-11-314981.txt",
+   "supports": "the Q4 FY11 print, the FY2011 figures and the FY2012 guide"
+  },
+  "TD45": {
+   "published": "2011-11-18",
+   "filed": "accepted by EDGAR 2011-11-18 11:44 ET, during market hours",
+   "title": "TransDigm Group Incorporated, FY2011 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312511316657/0001193125-11-316657.txt",
+   "supports": "the FY2011 history vintage; the business and risk sentences"
+  },
+  "TD46": {
+   "published": "2012-01-24",
+   "filed": "accepted by EDGAR 2012-01-23 17:28 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, AmSafe agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312512020476/0001193125-12-020476.txt",
+   "supports": "the purchase of AmSafe"
+  },
+  "TD47": {
+   "published": "2012-02-07",
+   "filed": "accepted by EDGAR 2012-02-07 07:05 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q1 FY12 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312512042432/0001193125-12-042432.txt",
+   "supports": "the Q1 FY12 print and the FY2012 guide"
+  },
+  "TD48": {
+   "published": "2012-05-08",
+   "filed": "accepted by EDGAR 2012-05-08 07:06 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q2 FY12 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312512216607/0001193125-12-216607.txt",
+   "supports": "the Q2 FY12 print and the FY2012 guide"
+  },
+  "TD49": {
+   "published": "2012-08-07",
+   "filed": "accepted by EDGAR 2012-08-07 07:10 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q3 FY12 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312512339260/0001193125-12-339260.txt",
+   "supports": "the Q3 FY12 print and the FY2012 guide"
+  },
+  "TD50": {
+   "published": "2012-09-17",
+   "filed": "accepted by EDGAR 2012-09-17 08:09 ET, before the open",
+   "title": "TransDigm Group Incorporated, Aero-Instruments purchase (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312512393214/0001193125-12-393214.txt",
+   "supports": "the purchase of Aero-Instruments"
+  },
+  "TD51": {
+   "published": "2012-10-03",
+   "filed": "accepted by EDGAR 2012-10-03 08:37 ET, before the open",
+   "title": "TransDigm Group Incorporated, Special dividend considered (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312512413265/0001193125-12-413265.txt",
+   "supports": "the special dividend under consideration; the FY2012 sales and EBITDA guides reaffirmed"
+  },
+  "TD52": {
+   "published": "2012-10-16",
+   "filed": "accepted by EDGAR 2012-10-15 17:22 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Special dividend declared (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312512423550/0001193125-12-423550.txt",
+   "supports": "the special dividend of $12.85"
+  },
+  "TD53": {
+   "published": "2012-10-25",
+   "filed": "accepted by EDGAR 2012-10-25 15:35 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Goodrich pump business agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312512435318/0001193125-12-435318.txt",
+   "supports": "the agreement to buy Goodrich's pump and engine control business"
+  },
+  "TD54": {
+   "published": "2012-11-15",
+   "filed": "accepted by EDGAR 2012-11-15 07:10 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY12 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312512471615/0001193125-12-471615.txt",
+   "supports": "the Q4 FY12 print, the FY2012 figures and the FY2013 guide"
+  },
+  "TD55": {
+   "published": "2012-11-16",
+   "filed": "accepted by EDGAR 2012-11-16 14:29 ET, during market hours",
+   "title": "TransDigm Group Incorporated, FY2012 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312512473908/0001193125-12-473908.txt",
+   "supports": "the FY2012 history vintage; the business and risk sentences"
+  },
+  "TD56": {
+   "published": "2012-12-07",
+   "filed": "accepted by EDGAR 2012-12-06 17:06 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Goodrich pump business agreement ended (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312512493882/0001193125-12-493882.txt",
+   "supports": "the end of that agreement"
+  },
+  "TD57": {
+   "published": "2013-02-04",
+   "filed": "accepted by EDGAR 2013-02-04 07:09 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q1 FY13 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312513035495/0001193125-13-035495.txt",
+   "supports": "the Q1 FY13 print and the FY2013 guide"
+  },
+  "TD58": {
+   "published": "2013-02-05",
+   "filed": "accepted by EDGAR 2013-02-05 10:20 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Q1 FY13 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312513037994/0001193125-13-037994.txt",
+   "supports": "the Q1 FY13 organic sales growth"
+  },
+  "TD59": {
+   "published": "2013-04-22",
+   "filed": "accepted by EDGAR 2013-04-22 09:28 ET, before the open",
+   "title": "TransDigm Group Incorporated, Aerosonic agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312513164118/0001193125-13-164118.txt",
+   "supports": "the purchase of Aerosonic"
+  },
+  "TD60": {
+   "published": "2013-05-07",
+   "filed": "accepted by EDGAR 2013-05-07 07:39 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q2 FY13 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312513203013/0001193125-13-203013.txt",
+   "supports": "the Q2 FY13 print and the FY2013 guide"
+  },
+  "TD61": {
+   "published": "2013-05-08",
+   "filed": "accepted by EDGAR 2013-05-08 13:21 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Q2 FY13 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312513206855/0001193125-13-206855.txt",
+   "supports": "the Q2 FY13 organic sales growth"
+  },
+  "TD62": {
+   "published": "2013-05-15",
+   "filed": "accepted by EDGAR 2013-05-15 08:07 ET, before the open",
+   "title": "TransDigm Group Incorporated, Arkwin agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312513220960/0001193125-13-220960.txt",
+   "supports": "the purchase of Arkwin Industries"
+  },
+  "TD63": {
+   "published": "2013-06-18",
+   "filed": "accepted by EDGAR 2013-06-18 11:42 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Second special dividend considered (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312513262223/0001193125-13-262223.txt",
+   "supports": "the special dividend under consideration"
+  },
+  "TD64": {
+   "published": "2013-06-21",
+   "filed": "accepted by EDGAR 2013-06-21 08:05 ET, before the open",
+   "title": "TransDigm Group Incorporated, GE electromechanical actuation agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312513266587/0001193125-13-266587.txt",
+   "supports": "the purchase of GE Aviation's electromechanical actuation business"
+  },
+  "TD65": {
+   "published": "2013-07-03",
+   "filed": "accepted by EDGAR 2013-07-03 14:09 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Special dividend declared (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312513282480/0001193125-13-282480.txt",
+   "supports": "the special dividend of $22.00"
+  },
+  "TD66": {
+   "published": "2013-08-06",
+   "filed": "accepted by EDGAR 2013-08-06 07:13 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q3 FY13 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312513320270/0001193125-13-320270.txt",
+   "supports": "the Q3 FY13 print and the FY2013 guide"
+  },
+  "TD67": {
+   "published": "2013-10-29",
+   "filed": "accepted by EDGAR 2013-10-29 10:46 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Repurchase program increased (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312513414943/0001193125-13-414943.txt",
+   "supports": "the repurchase program raised to $200 million"
+  },
+  "TD68": {
+   "published": "2013-11-14",
+   "filed": "accepted by EDGAR 2013-11-14 07:35 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY13 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312513441137/0001193125-13-441137.txt",
+   "supports": "the Q4 FY13 print, the FY2013 figures and the FY2014 guide"
+  },
+  "TD69": {
+   "published": "2013-11-15",
+   "filed": "accepted by EDGAR 2013-11-15 11:30 ET, during market hours",
+   "title": "TransDigm Group Incorporated, FY2013 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312513443394/0001193125-13-443394.txt",
+   "supports": "the FY2013 history vintage; the business and risk sentences"
+  },
+  "TD70": {
+   "published": "2013-12-02",
+   "filed": "accepted by EDGAR 2013-12-02 09:05 ET, before the open",
+   "title": "TransDigm Group Incorporated, Airborne Systems agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312513458539/0001193125-13-458539.txt",
+   "supports": "the purchase of Airborne Systems"
   }
  },
  "listings": [
@@ -241,6 +570,167 @@
    "source": "TD23",
    "text": "an agreement to buy Dukes for about $96 million",
    "quote": "for approximately $96 million in cash"
+  },
+  {
+   "published": "2010-08-09",
+   "filed": "accepted by EDGAR 2010-08-06 18:02 ET, after the close: counts from the next trading day",
+   "source": "TD27",
+   "text": "an agreement to buy Semco Instruments for about $73.5 million",
+   "quote": "for approximately $73.5 million in cash"
+  },
+  {
+   "published": "2010-09-27",
+   "filed": "accepted by EDGAR 2010-09-27 09:22 ET, before the open",
+   "source": "TD29",
+   "text": "an agreement to buy McKechnie Aerospace for about $1.27 billion, bringing total debt to about $3 billion",
+   "quote": "This will bring the total debt to approximately $3 billion"
+  },
+  {
+   "published": "2010-11-29",
+   "filed": "accepted by EDGAR 2010-11-29 07:10 ET, before the open",
+   "source": "TD32",
+   "text": "an agreement to buy the actuation business of Teleflex for about $94 million",
+   "quote": "for approximately $94 million in cash"
+  },
+  {
+   "published": "2010-12-15",
+   "filed": "accepted by EDGAR 2010-12-14 18:02 ET, after the close: counts from the next trading day",
+   "source": "TD34",
+   "text": "$1.55 billion of notes issued, with a tender for the $1 billion of older notes",
+   "quote": "has successfully completed its previously announced offering of $1.55 billion"
+  },
+  {
+   "published": "2011-01-31",
+   "filed": "accepted by EDGAR 2011-01-31 07:40 ET, before the open",
+   "source": "TD35",
+   "text": "an agreement to sell the fastener business bought with McKechnie for about $240 million",
+   "quote": "for approximately $240 million"
+  },
+  {
+   "published": "2011-03-09",
+   "filed": "accepted by EDGAR 2011-03-09 10:47 ET, during market hours",
+   "source": "TD37",
+   "text": "that sale completed: 'revenues will be down slightly while EBITDA As Defined is estimated to be flat to modestly up' against the last guide",
+   "quote": "revenues will be down slightly while EBITDA As Defined is estimated to be flat to modestly up"
+  },
+  {
+   "published": "2011-04-08",
+   "filed": "accepted by EDGAR 2011-04-08 07:39 ET, before the open",
+   "source": "TD38",
+   "text": "the distribution business Aero Quality Sales sold for about $30 million",
+   "quote": "for approximately $30 million in cash"
+  },
+  {
+   "published": "2011-08-05",
+   "filed": "accepted by EDGAR 2011-08-05 15:44 ET, during market hours",
+   "source": "TD40",
+   "text": "an agreement to buy Schneller (interior surfaces) for about $288.5 million",
+   "quote": "for approximately $288.5 million in cash"
+  },
+  {
+   "published": "2011-08-23",
+   "filed": "accepted by EDGAR 2011-08-23 09:11 ET, before the open",
+   "source": "TD42",
+   "text": "a new repurchase program of up to $100 million",
+   "quote": "authorized the repurchase of up to $100 million of the Company’s common stock"
+  },
+  {
+   "published": "2011-11-08",
+   "filed": "accepted by EDGAR 2011-11-08 08:05 ET, before the open",
+   "source": "TD43",
+   "text": "an agreement to buy Harco Laboratories for about $84 million",
+   "quote": "for approximately $84 million in cash"
+  },
+  {
+   "published": "2012-01-24",
+   "filed": "accepted by EDGAR 2012-01-23 17:28 ET, after the close: counts from the next trading day",
+   "source": "TD46",
+   "text": "an agreement to buy AmSafe (seatbelts and restraints) for about $750 million",
+   "quote": "for a total purchase price of approximately $750 million in cash"
+  },
+  {
+   "published": "2012-09-17",
+   "filed": "accepted by EDGAR 2012-09-17 08:09 ET, before the open",
+   "source": "TD50",
+   "text": "Aero-Instruments bought for about $35 million",
+   "quote": "for approximately $35 million in cash"
+  },
+  {
+   "published": "2012-10-03",
+   "filed": "accepted by EDGAR 2012-10-03 08:37 ET, before the open",
+   "source": "TD51",
+   "text": "a debt-funded special dividend of $400 million to $850 million under consideration",
+   "quote": "is considering paying a cash dividend in the range of $400 million to $850 million"
+  },
+  {
+   "published": "2012-10-16",
+   "filed": "accepted by EDGAR 2012-10-15 17:22 ET, after the close: counts from the next trading day",
+   "source": "TD52",
+   "text": "a special dividend of $12.85 a share declared (not a rate), funded with $700 million of new debt",
+   "quote": "$12.85 per share special cash dividend"
+  },
+  {
+   "published": "2012-10-25",
+   "filed": "accepted by EDGAR 2012-10-25 15:35 ET, during market hours",
+   "source": "TD53",
+   "text": "an agreement to buy the pump and engine control business of Goodrich for about $236 million",
+   "quote": "for approximately $236 million in cash"
+  },
+  {
+   "published": "2012-12-07",
+   "filed": "accepted by EDGAR 2012-12-06 17:06 ET, after the close: counts from the next trading day",
+   "source": "TD56",
+   "text": "the agreement to buy the pump and engine control business of Goodrich ended",
+   "quote": "have mutually agreed to terminate the previously announced asset purchase agreement"
+  },
+  {
+   "published": "2013-04-22",
+   "filed": "accepted by EDGAR 2013-04-22 09:28 ET, before the open",
+   "source": "TD59",
+   "text": "an agreement to buy Aerosonic for about $39 million",
+   "quote": "in a transaction valued at approximately $39 million on a fully-diluted basis"
+  },
+  {
+   "published": "2013-05-15",
+   "filed": "accepted by EDGAR 2013-05-15 08:07 ET, before the open",
+   "source": "TD62",
+   "text": "an agreement to buy Arkwin Industries for about $286 million",
+   "quote": "for approximately $286 million in cash"
+  },
+  {
+   "published": "2013-06-18",
+   "filed": "accepted by EDGAR 2013-06-18 11:42 ET, during market hours",
+   "source": "TD63",
+   "text": "a debt-funded special dividend of $1 billion to $1.8 billion under consideration",
+   "quote": "a special dividend in the range of $1 billion to $1.8 billion"
+  },
+  {
+   "published": "2013-06-21",
+   "filed": "accepted by EDGAR 2013-06-21 08:05 ET, before the open",
+   "source": "TD64",
+   "text": "an agreement to buy the electromechanical actuation business of GE Aviation for about $150 million",
+   "quote": "for approximately $150 million in cash"
+  },
+  {
+   "published": "2013-07-03",
+   "filed": "accepted by EDGAR 2013-07-03 14:09 ET, during market hours",
+   "source": "TD65",
+   "text": "a special dividend of $22.00 a share declared (not a rate), funded with $1.4 billion of new debt",
+   "quote": "Special Cash Dividend of $22 Per Share"
+  },
+  {
+   "published": "2013-10-29",
+   "filed": "accepted by EDGAR 2013-10-29 10:46 ET, during market hours",
+   "source": "TD67",
+   "text": "the repurchase program raised from $100 million to $200 million",
+   "quote": "authorized an increase from $100 million to $200 million to the common stock repurchase program"
+  },
+  {
+   "published": "2013-12-02",
+   "filed": "accepted by EDGAR 2013-12-02 09:05 ET, before the open",
+   "source": "TD70",
+   "text": "an agreement to buy Airborne Systems (parachutes) for about $250 million",
+   "quote": "for approximately $250 million in cash"
   }
  ],
  "history_vintages": [
@@ -438,6 +928,395 @@
    "kind": "CYCLICAL",
    "kind_text": "An indebted aircraft components maker",
    "why": "the FY2009 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 60% of our net sales in fiscal year 2009 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'"
+  },
+  {
+   "fy_label": "FY09",
+   "published": "2010-02-10",
+   "filed": "accepted by EDGAR 2010-02-10 09:54 ET, during market hours",
+   "sources": [
+    "TD22",
+    "TD25"
+   ],
+   "company": "TransDigm Group Incorporated",
+   "business_line": "proprietary aircraft components for commercial and military aircraft",
+   "fiscal_year_ends": {
+    "2009": "2009-09-30",
+    "2008": "2008-09-30",
+    "2007": "2007-09-30"
+   },
+   "pe_window_start": "2006-10-01",
+   "eps_normalized": {
+    "2007": 1.75,
+    "2008": 2.56,
+    "2009": 3.1
+   },
+   "eps_first_excluded": {
+    "2006": "$0.51 GAAP under the two-class method, distorted by $48.6M of refinancing costs, more than its net income"
+   },
+   "eps_excluded": {},
+   "revenue_usd_b": {
+    "2007": 0.592798,
+    "2008": 0.713711,
+    "2009": 0.761552
+   },
+   "diluted_shares_m": {
+    "2007": 50.564,
+    "2008": 52.098,
+    "2009": 52.539
+   },
+   "normalization": "GAAP diluted EPS restated to the two-class method, the FY2009 10-K/A; the history starts with FY2007: FY2006's $48.6M of refinancing costs exceed its $25.1M net income and no filing to date gives its EPS without them alone",
+   "shares_note": "shares for diluted EPS under the two-class method, millions (the FY2009 10-K/A)",
+   "prev_fy_op_margin": 49.2,
+   "prev_fy_op_margin_note": "FY09 EBITDA As Defined $374.7M on net sales $761.6M",
+   "check_pretax_margin": 32.96,
+   "check_pretax_note": "FY09 income before income taxes $251.0M on net sales",
+   "tax_rate": 0.351,
+   "tax_note": "FY09 income tax provision over income before income taxes",
+   "prev_fy_sales_growth": 6.7,
+   "dividend_annual": 0.0,
+   "dividend_note": "no regular dividend: 'We do not anticipate declaring or paying regular cash dividends on our common stock in the near future.' (the FY2009 10-K)",
+   "fcf_m": 184.0,
+   "fcf_label": "FY09",
+   "fcf_note": "cash provided by operating activities less capital expenditures",
+   "debt_text": "debt high by design: 'As of September 30, 2009, our total indebtedness was approximately $1,356.8 million', 'approximately 62.4% of our total capitalization' (the FY2009 10-K); 'in October 2009, TransDigm Inc. issued $425 million aggregate principal amount of 7 3/4% senior subordinated notes', which paid the one-time special dividend of $7.65 a share; with both, pro forma, total indebtedness 'represents approximately 81% of our capitalization'",
+   "groups": [
+    [
+     "Commercial aerospace",
+     65
+    ],
+    [
+     "Defense aerospace",
+     32
+    ],
+    [
+     "Other industries",
+     3
+    ]
+   ],
+   "groups_basis": "FY09 approximate shares of net sales (the FY2009 10-K)",
+   "margin_signal_name": "EBITDA As Defined margin",
+   "kind": "CYCLICAL",
+   "kind_text": "An indebted aircraft components maker",
+   "why": "the FY2009 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 60% of our net sales in fiscal year 2009 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'",
+   "capital_from": "2009-11-25"
+  },
+  {
+   "fy_label": "FY10",
+   "published": "2010-11-16",
+   "filed": "accepted by EDGAR 2010-11-15 16:57 ET, after the close: counts from the next trading day",
+   "sources": [
+    "TD31"
+   ],
+   "company": "TransDigm Group Incorporated",
+   "business_line": "proprietary aircraft components for commercial and military aircraft",
+   "fiscal_year_ends": {
+    "2010": "2010-09-30",
+    "2009": "2009-09-30",
+    "2008": "2008-09-30",
+    "2007": "2007-09-30"
+   },
+   "pe_window_start": "2006-10-01",
+   "eps_normalized": {
+    "2007": 1.75,
+    "2008": 2.56,
+    "2009": 3.1,
+    "2010": 2.52
+   },
+   "eps_first_excluded": {
+    "2006": "$0.51 GAAP under the two-class method, distorted by $48.6M of refinancing costs, more than its net income"
+   },
+   "eps_excluded": {},
+   "revenue_usd_b": {
+    "2007": 0.592798,
+    "2008": 0.713711,
+    "2009": 0.761552,
+    "2010": 0.827654
+   },
+   "diluted_shares_m": {
+    "2007": 50.564,
+    "2008": 52.098,
+    "2009": 52.539,
+    "2010": 52.923
+   },
+   "normalization": "GAAP diluted EPS under the two-class method, the FY2010 10-K; the history starts with FY2007: FY2006's $48.6M of refinancing costs exceed its $25.1M net income and no filing to date gives its EPS without them alone",
+   "shares_note": "shares for diluted EPS under the two-class method, millions (the FY2010 10-K)",
+   "prev_fy_op_margin": 49.73,
+   "prev_fy_op_margin_note": "FY10 EBITDA As Defined $411.6M on net sales $827.7M",
+   "check_pretax_margin": 30.31,
+   "check_pretax_note": "FY10 income before income taxes $250.8M on net sales",
+   "tax_rate": 0.3484,
+   "tax_note": "FY10 income tax provision over income before income taxes",
+   "prev_fy_sales_growth": 8.7,
+   "dividend_annual": 0.0,
+   "dividend_note": "no regular dividend: 'We do not anticipate declaring or paying regular cash dividends on our common stock in the near future.' (the FY2010 10-K)",
+   "fcf_m": 184.4,
+   "fcf_label": "FY10",
+   "fcf_note": "cash provided by operating activities less capital expenditures",
+   "debt_text": "debt high by design: 'As of September 30, 2010, our total indebtedness was approximately $1,771.6 million', 'approximately 74.9% of our total capitalization' (the FY2010 10-K); with the McKechnie purchase, 'we expect that indebtedness would represent approximately 84% of our total capitalization as of September 30, 2010 on a pro forma basis'",
+   "groups": [
+    [
+     "Commercial aerospace",
+     63
+    ],
+    [
+     "Defense aerospace",
+     34
+    ],
+    [
+     "Other industries",
+     3
+    ]
+   ],
+   "groups_basis": "FY10 approximate shares of net sales (the FY2010 10-K)",
+   "margin_signal_name": "EBITDA As Defined margin",
+   "kind": "CYCLICAL",
+   "kind_text": "An indebted aircraft components maker",
+   "why": "the FY2010 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 60% of our net sales in fiscal year 2010 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'",
+   "aftermarket_pct": 60
+  },
+  {
+   "fy_label": "FY11",
+   "published": "2011-11-18",
+   "filed": "accepted by EDGAR 2011-11-18 11:44 ET, during market hours",
+   "sources": [
+    "TD45"
+   ],
+   "company": "TransDigm Group Incorporated",
+   "business_line": "proprietary aircraft components for commercial and military aircraft",
+   "fiscal_year_ends": {
+    "2011": "2011-09-30",
+    "2010": "2010-09-30",
+    "2009": "2009-09-30",
+    "2008": "2008-09-30",
+    "2007": "2007-09-30"
+   },
+   "pe_window_start": "2006-10-01",
+   "eps_normalized": {
+    "2007": 1.75,
+    "2008": 2.56,
+    "2009": 3.1,
+    "2010": 2.52,
+    "2011": 2.8
+   },
+   "eps_first_excluded": {
+    "2006": "$0.51 GAAP under the two-class method, distorted by $48.6M of refinancing costs, more than its net income"
+   },
+   "eps_excluded": {},
+   "revenue_usd_b": {
+    "2007": 0.592798,
+    "2008": 0.713711,
+    "2009": 0.761552,
+    "2010": 0.827654,
+    "2011": 1.206021
+   },
+   "diluted_shares_m": {
+    "2007": 50.564,
+    "2008": 52.098,
+    "2009": 52.539,
+    "2010": 52.923,
+    "2011": 53.333
+   },
+   "normalization": "GAAP diluted EPS under the two-class method, the FY2011 10-K; continuing operations, so FY2011 leaves out $0.37 of discontinued operations; the history starts with FY2007: FY2006's $48.6M of refinancing costs exceed its $25.1M net income and no filing to date gives its EPS without them alone",
+   "shares_note": "shares for diluted EPS under the two-class method, millions (the FY2011 10-K)",
+   "prev_fy_op_margin": 48.91,
+   "prev_fy_op_margin_note": "FY11 EBITDA As Defined $589.9M on net sales $1,206.0M",
+   "check_pretax_margin": 19.02,
+   "check_pretax_note": "FY11 income before income taxes $229.4M on net sales",
+   "tax_rate": 0.3365,
+   "tax_note": "FY11 income tax provision over income before income taxes",
+   "prev_fy_sales_growth": 45.7,
+   "dividend_annual": 0.0,
+   "dividend_note": "no regular dividend: 'We do not anticipate declaring or paying regular cash dividends on our common stock in the near future.' (the FY2011 10-K)",
+   "fcf_m": 242.6,
+   "fcf_label": "FY11",
+   "fcf_note": "cash provided by operating activities less capital expenditures",
+   "debt_text": "debt high by design: 'As of September 30, 2011, our total indebtedness was approximately $3,138.4 million', 'approximately 79.5% of our total capitalization' (the FY2011 10-K)",
+   "groups": [
+    [
+     "Commercial aerospace",
+     68
+    ],
+    [
+     "Defense aerospace",
+     29
+    ],
+    [
+     "Other industries",
+     3
+    ]
+   ],
+   "groups_basis": "FY11 approximate shares of net sales (the FY2011 10-K)",
+   "margin_signal_name": "EBITDA As Defined margin",
+   "kind": "CYCLICAL",
+   "kind_text": "An indebted aircraft components maker",
+   "why": "the FY2011 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 56% of our net sales in fiscal year 2011 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'",
+   "aftermarket_pct": 56
+  },
+  {
+   "fy_label": "FY12",
+   "published": "2012-11-16",
+   "filed": "accepted by EDGAR 2012-11-16 14:29 ET, during market hours",
+   "sources": [
+    "TD55"
+   ],
+   "company": "TransDigm Group Incorporated",
+   "business_line": "proprietary aircraft components for commercial and military aircraft",
+   "fiscal_year_ends": {
+    "2012": "2012-09-30",
+    "2011": "2011-09-30",
+    "2010": "2010-09-30",
+    "2009": "2009-09-30",
+    "2008": "2008-09-30"
+   },
+   "pe_window_start": "2006-10-01",
+   "eps_normalized": {
+    "2007": 1.75,
+    "2008": 2.56,
+    "2009": 3.1,
+    "2010": 2.52,
+    "2011": 2.8,
+    "2012": 5.97
+   },
+   "eps_first_excluded": {
+    "2006": "$0.51 GAAP under the two-class method, distorted by $48.6M of refinancing costs, more than its net income"
+   },
+   "eps_excluded": {},
+   "revenue_usd_b": {
+    "2007": 0.592798,
+    "2008": 0.713711,
+    "2009": 0.761552,
+    "2010": 0.827654,
+    "2011": 1.206021,
+    "2012": 1.700208
+   },
+   "diluted_shares_m": {
+    "2007": 50.564,
+    "2008": 52.098,
+    "2009": 52.539,
+    "2010": 52.923,
+    "2011": 53.333,
+    "2012": 53.882
+   },
+   "normalization": "GAAP diluted EPS under the two-class method, the FY2012 10-K; FY07 as the latest earlier 10-K to give it; continuing operations, so FY2011 leaves out $0.37 of discontinued operations; the history starts with FY2007: FY2006's $48.6M of refinancing costs exceed its $25.1M net income and no filing to date gives its EPS without them alone",
+   "shares_note": "shares for diluted EPS under the two-class method, millions (the FY2012 10-K)",
+   "prev_fy_op_margin": 47.58,
+   "prev_fy_op_margin_note": "FY12 EBITDA As Defined $809.0M on net sales $1,700.2M",
+   "check_pretax_margin": 28.69,
+   "check_pretax_note": "FY12 income before income taxes $487.9M on net sales",
+   "tax_rate": 0.3339,
+   "tax_note": "FY12 income tax provision over income before income taxes",
+   "prev_fy_sales_growth": 41.0,
+   "dividend_annual": 0.0,
+   "dividend_note": "no regular dividend: 'We do not anticipate declaring or paying regular quarterly or annual cash dividends on our common stock in the near future.' (the FY2012 10-K)",
+   "fcf_m": 388.6,
+   "fcf_label": "FY12",
+   "fcf_note": "cash provided by operating activities less capital expenditures",
+   "debt_text": "debt high by design: 'As of September 30, 2012, our total indebtedness was approximately $3,619.1 million', 'approximately 74.8% of our total capitalization' (the FY2012 10-K); 'On October 15, 2012 the Company’s Board of Directors authorized and declared a special cash dividend of $12.85 on each outstanding share of common stock', paid with new debt",
+   "groups": [
+    [
+     "Commercial aerospace",
+     71
+    ],
+    [
+     "Defense aerospace",
+     23
+    ],
+    [
+     "Other industries",
+     6
+    ]
+   ],
+   "groups_basis": "FY12 approximate shares of net sales (the FY2012 10-K)",
+   "margin_signal_name": "EBITDA As Defined margin",
+   "kind": "CYCLICAL",
+   "kind_text": "An indebted aircraft components maker",
+   "why": "the FY2012 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 55% of our net sales in fiscal year 2012 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'",
+   "aftermarket_pct": 55
+  },
+  {
+   "fy_label": "FY13",
+   "published": "2013-11-15",
+   "filed": "accepted by EDGAR 2013-11-15 11:30 ET, during market hours",
+   "sources": [
+    "TD69"
+   ],
+   "company": "TransDigm Group Incorporated",
+   "business_line": "proprietary aircraft components for commercial and military aircraft",
+   "fiscal_year_ends": {
+    "2013": "2013-09-30",
+    "2012": "2012-09-30",
+    "2011": "2011-09-30",
+    "2010": "2010-09-30",
+    "2009": "2009-09-30"
+   },
+   "pe_window_start": "2006-10-01",
+   "eps_normalized": {
+    "2007": 1.75,
+    "2008": 2.56,
+    "2009": 3.1,
+    "2010": 2.52,
+    "2011": 2.8,
+    "2012": 5.97
+   },
+   "eps_first_excluded": {
+    "2006": "$0.51 GAAP under the two-class method, distorted by $48.6M of refinancing costs, more than its net income"
+   },
+   "eps_excluded": {
+    "2013": "$2.39 GAAP, distorted by $3.11 a share of dividend equivalents to option holders on two special dividends and $0.37 of refinancing costs, more than the figure itself; no filing to date gives its EPS without them alone"
+   },
+   "revenue_usd_b": {
+    "2007": 0.592798,
+    "2008": 0.713711,
+    "2009": 0.761552,
+    "2010": 0.827654,
+    "2011": 1.206021,
+    "2012": 1.700208,
+    "2013": 1.9244
+   },
+   "diluted_shares_m": {
+    "2007": 50.564,
+    "2008": 52.098,
+    "2009": 52.539,
+    "2010": 52.923,
+    "2011": 53.333,
+    "2012": 53.882,
+    "2013": 55.08
+   },
+   "normalization": "GAAP diluted EPS under the two-class method, the FY2013 10-K; FY07, FY08 as the latest earlier 10-K to give each; continuing operations, so FY2011 leaves out $0.37 of discontinued operations; the history starts with FY2007: FY2006's $48.6M of refinancing costs exceed its $25.1M net income and no filing to date gives its EPS without them alone; FY2013 is excluded: $2.39 GAAP, distorted by $3.11 a share of dividend equivalents to option holders on two special dividends and $0.37 of refinancing costs, more than the figure itself; no filing to date gives its EPS without them alone",
+   "shares_note": "shares for diluted EPS under the two-class method, millions (the FY2013 10-K)",
+   "prev_fy_op_margin": 46.78,
+   "prev_fy_op_margin_note": "FY13 EBITDA As Defined $900.3M on net sales $1,924.4M",
+   "check_pretax_margin": 23.31,
+   "check_pretax_note": "FY13 income before income taxes $448.5M on net sales",
+   "tax_rate": 0.3249,
+   "tax_note": "FY13 income tax provision over income before income taxes",
+   "prev_fy_sales_growth": 13.2,
+   "dividend_annual": 0.0,
+   "dividend_note": "no regular dividend: 'We do not anticipate declaring or paying regular quarterly or annual cash dividends on our common stock in the near future.' (the FY2013 10-K)",
+   "fcf_m": 434.7,
+   "fcf_label": "FY13",
+   "fcf_note": "cash provided by operating activities less capital expenditures",
+   "debt_text": "debt high by design: 'As of September 30, 2013, our total indebtedness was approximately $5,731.2 million', 'approximately 106.2% of our total capitalization because of our recent dividends funded with indebtedness' (the FY2013 10-K)",
+   "groups": [
+    [
+     "Commercial aerospace",
+     69
+    ],
+    [
+     "Defense aerospace",
+     25
+    ],
+    [
+     "Other industries",
+     6
+    ]
+   ],
+   "groups_basis": "FY13 approximate shares of net sales (the FY2013 10-K)",
+   "margin_signal_name": "EBITDA As Defined margin",
+   "kind": "CYCLICAL",
+   "kind_text": "An indebted aircraft components maker",
+   "why": "the FY2013 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 53% of our net sales in fiscal year 2013 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'",
+   "aftermarket_pct": 53
   }
  ],
  "prints": [
@@ -1065,6 +1944,1008 @@
     "tax_note": "FY09 income tax provision over income before income taxes",
     "normalization_note": "FY09 $3.23, GAAP diluted, from the Q4 release"
    }
+  },
+  {
+   "quarter": "Q1 FY10",
+   "fy": 2010,
+   "q": 1,
+   "published": "2010-02-10",
+   "source": "TD24",
+   "release": "2010-02-10",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 184278.0,
+    "sales_prior_k": 181276.0,
+    "gp_k": 103059.0,
+    "gp_prior_k": 104288.0,
+    "int_k": 28515.0,
+    "int_prior_k": 21982.0,
+    "ebitda_k": 90361.0,
+    "ebitda_prior_k": 91512.0,
+    "ni_k": 30758.0,
+    "ni_prior_k": 39599.0,
+    "eps_q": 0.01,
+    "eps_q_prior": 0.75,
+    "dil_sh_k": 52869.0,
+    "dil_sh_prior_k": 52809.0,
+    "adj_eps_q": 0.67,
+    "adj_eps_q_prior": 0.78
+   },
+   "rows": {
+    "sales_k": "NET SALES | 184,278 | 181,276",
+    "gp_k": "GROSS PROFIT | 103,059 | 104,288",
+    "int_k": "INTEREST EXPENSE - Net | 28,515 | 21,982",
+    "ebitda_k": "EBITDA As Defined | 90,361 | 91,512",
+    "ni_k": "NET INCOME | 30,758 | 39,599",
+    "eps": "Basic and Diluted | 0.01 | 0.75",
+    "shares": "Total shares for basic and diluted earnings per share | 52,869 | 52,809",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 0.67 | 0.78",
+    "cash": "Cash and cash equivalents | 161,956 | 190,167",
+    "debt": "Long-Term Debt | 1,770,068 | 1,356,761"
+   },
+   "sales_m": 184.278,
+   "sales_pct": 1.7,
+   "organic_pct": -7.3,
+   "organic_quote": "more than offset the 7.3% decline in organic net sales.",
+   "ebitda_m": 49.04,
+   "ebitda_bp": -144.0,
+   "gm": 55.93,
+   "gm_bp": -160.0,
+   "int_share": 15.47,
+   "int_bp": 334.0,
+   "eps_q": 0.01,
+   "eps_q_prior": 0.75,
+   "diluted_shares_m": 52.869,
+   "sales_note": "net sales $184.3M against $181.3M, organic: 'more than offset the 7.3% decline in organic net sales.'",
+   "margin_note": "EBITDA As Defined $90.4M and gross profit $103.1M",
+   "cash_note": "cash $162.0M, long-term debt $1,770.1M",
+   "eps_note": "$0.01 GAAP diluted after $0.57 a share of dividend equivalents to option holders; the company's adjusted $0.67 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "we believe we are starting to see indications of commercial aftermarket improvement",
+   "next_print": "Q2 FY10 print (May 2010)"
+  },
+  {
+   "quarter": "Q2 FY10",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-05-10",
+   "source": "TD26",
+   "release": "2010-05-10",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 206077.0,
+    "sales_prior_k": 193047.0,
+    "gp_k": 115203.0,
+    "gp_prior_k": 108811.0,
+    "int_k": 28414.0,
+    "int_prior_k": 21640.0,
+    "ebitda_k": 99788.0,
+    "ebitda_prior_k": 94379.0,
+    "ni_k": 38045.0,
+    "ni_prior_k": 40304.0,
+    "eps_q": 0.72,
+    "eps_q_prior": 0.77,
+    "dil_sh_k": 52922.0,
+    "dil_sh_prior_k": 52389.0,
+    "adj_eps_q": 0.78,
+    "adj_eps_q_prior": 0.81
+   },
+   "rows": {
+    "sales_k": "NET SALES | 206,077 | 193,047 | 390,355 | 374,323",
+    "gp_k": "GROSS PROFIT | 115,203 | 108,811 | 218,262 | 213,099",
+    "int_k": "INTEREST EXPENSE - Net | 28,414 | 21,640 | 56,928 | 43,622",
+    "ebitda_k": "EBITDA As Defined | 99,788 | 94,379 | 190,149 | 185,891",
+    "ni_k": "NET INCOME | 38,045 | 40,304 | 68,804 | 79,903",
+    "eps": "Basic and Diluted | 0.72 | 0.77 | 0.73 | 1.52",
+    "shares": "Total shares for basic and diluted earnings per share | 52,922 | 52,389 | 52,923 | 52,596",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 0.78 | 0.81 | 1.45 | 1.60",
+    "cash": "Cash and cash equivalents | 187,349 | 190,167",
+    "debt": "Long-Term Debt | 1,770,594 | 1,356,761"
+   },
+   "sales_m": 206.077,
+   "sales_pct": 6.7,
+   "organic_pct": -3.4,
+   "organic_quote": "more than offset the 3.4% decline in organic net sales.",
+   "ebitda_m": 48.42,
+   "ebitda_bp": -47.0,
+   "gm": 55.9,
+   "gm_bp": -47.0,
+   "int_share": 13.79,
+   "int_bp": 258.0,
+   "eps_q": 0.72,
+   "eps_q_prior": 0.77,
+   "diluted_shares_m": 52.922,
+   "sales_note": "net sales $206.1M against $193.0M, organic: 'more than offset the 3.4% decline in organic net sales.'",
+   "margin_note": "EBITDA As Defined $99.8M and gross profit $115.2M",
+   "cash_note": "cash $187.3M, long-term debt $1,770.6M",
+   "eps_note": "$0.72 GAAP diluted; the company's adjusted $0.78 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "In the second quarter, our commercial aftermarket sales showed significant sequential improvement, while commercial transport OEM sales were about flat with the prior year.",
+   "next_print": "Q3 FY10 print (August 2010)"
+  },
+  {
+   "quarter": "Q3 FY10",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-08-10",
+   "source": "TD28",
+   "release": "2010-08-10",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 214182.0,
+    "sales_prior_k": 189875.0,
+    "gp_k": 122433.0,
+    "gp_prior_k": 107851.0,
+    "int_k": 28222.0,
+    "int_prior_k": 21226.0,
+    "ebitda_k": 105820.0,
+    "ebitda_prior_k": 94732.0,
+    "ni_k": 44005.0,
+    "ni_prior_k": 41388.0,
+    "eps_q": 0.83,
+    "eps_q_prior": 0.79,
+    "dil_sh_k": 52923.0,
+    "dil_sh_prior_k": 52384.0,
+    "adj_eps_q": 0.88,
+    "adj_eps_q_prior": 0.83
+   },
+   "rows": {
+    "sales_k": "NET SALES | 214,182 | 189,875 | 604,537 | 564,198",
+    "gp_k": "GROSS PROFIT | 122,433 | 107,851 | 340,695 | 320,950",
+    "int_k": "INTEREST EXPENSE - Net | 28,222 | 21,226 | 85,149 | 64,848",
+    "ebitda_k": "EBITDA As Defined | 105,820 | 94,732 | 295,969 | 280,623",
+    "ni_k": "NET INCOME | 44,005 | 41,388 | 112,810 | 121,291",
+    "eps": "Basic and diluted earnings per share | 0.83 | 0.79 | 1.56 | 2.31",
+    "shares": "Total shares for basic and diluted earnings per share | 52,923 | 52,384 | 52,923 | 52,518",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 0.88 | 0.83 | 2.33 | 2.43",
+    "cash": "Cash and cash equivalents | 258,389 | 190,167",
+    "debt": "Long-Term Debt | 1,771,120 | 1,356,761"
+   },
+   "sales_m": 214.182,
+   "sales_pct": 12.8,
+   "organic_pct": 2,
+   "organic_quote": "Organic net sales growth was approximately 2%.",
+   "ebitda_m": 49.41,
+   "ebitda_bp": -48.0,
+   "gm": 57.16,
+   "gm_bp": 36.0,
+   "int_share": 13.18,
+   "int_bp": 200.0,
+   "eps_q": 0.83,
+   "eps_q_prior": 0.79,
+   "diluted_shares_m": 52.923,
+   "sales_note": "net sales $214.2M against $189.9M, organic: 'Organic net sales growth was approximately 2%.'",
+   "margin_note": "EBITDA As Defined $105.8M and gross profit $122.4M",
+   "cash_note": "cash $258.4M, long-term debt $1,771.1M",
+   "eps_note": "$0.83 GAAP diluted; the company's adjusted $0.88 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "The third quarter results began to reflect a long awaited upturn in global air traffic.",
+   "next_print": "Q4 FY10 print (November 2010)"
+  },
+  {
+   "quarter": "Q4 FY10",
+   "fy": 2010,
+   "q": 4,
+   "published": "2010-11-16",
+   "source": "TD30",
+   "release": "2010-11-15",
+   "release_time": "after the close: counts from 2010-11-16",
+   "raw": {
+    "sales_k": 223117.0,
+    "sales_prior_k": 197354.0,
+    "gp_k": 132371.0,
+    "gp_prior_k": 108396.0,
+    "int_k": 27085.0,
+    "int_prior_k": 19550.0,
+    "ebitda_k": 115640.0,
+    "ebitda_prior_k": 94067.0,
+    "ni_k": 50635.0,
+    "ni_prior_k": 41611.0,
+    "eps_q": 0.96,
+    "eps_q_prior": 0.79,
+    "dil_sh_k": 52924.0,
+    "dil_sh_prior_k": 52572.0,
+    "adj_eps_q": 1.02,
+    "adj_eps_q_prior": 0.86
+   },
+   "rows": {
+    "sales_k": "NET SALES | 223,117 | 197,354 | 827,654 | 761,552",
+    "gp_k": "GROSS PROFIT | 132,371 | 108,396 | 473,066 | 429,346",
+    "int_k": "INTEREST EXPENSE - Net | 27,085 | 19,550 | 112,234 | 84,398",
+    "ebitda_k": "EBITDA As Defined | 115,640 | 94,067 | 411,609 | 374,690",
+    "ni_k": "NET INCOME | 50,635 | 41,611 | 163,445 | 162,902",
+    "eps": "Basic and diluted earnings per share | 0.96 | 0.79 | 2.52 | 3.10",
+    "shares": "Total shares for basic and diluted earnings per share | 52,924 | 52,572 | 52,923 | 52,539",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 1.02 | 0.86 | 3.35 | 3.29",
+    "cash": "Cash and cash equivalents | 234,112 | 190,167",
+    "debt": "Long-Term Debt | 1,771,646 | 1,356,761"
+   },
+   "sales_m": 223.117,
+   "sales_pct": 13.1,
+   "organic_pct": 4.6,
+   "organic_quote": "Organic net sales growth was approximately 4.6%.",
+   "ebitda_m": 51.83,
+   "ebitda_bp": 417.0,
+   "gm": 59.33,
+   "gm_bp": 441.0,
+   "int_share": 12.14,
+   "int_bp": 223.0,
+   "eps_q": 0.96,
+   "eps_q_prior": 0.79,
+   "diluted_shares_m": 52.924,
+   "sales_note": "net sales $223.1M against $197.4M, organic: 'Organic net sales growth was approximately 4.6%.'",
+   "margin_note": "EBITDA As Defined $115.6M and gross profit $132.4M",
+   "cash_note": "cash $234.1M, long-term debt $1,771.6M",
+   "eps_note": "$0.96 GAAP diluted; the company's adjusted $1.02 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "Despite the uncertain global economy, our fiscal year results ended strong, reflecting the apparent beginning of a long awaited upturn in global air traffic.",
+   "next_print": "Q1 FY11 print (February 2011)",
+   "fy_actual": {
+    "fy": 2010,
+    "fy_label": "FY10",
+    "eps_normalized": 2.52,
+    "revenue_usd_b": 0.827654,
+    "diluted_shares_m": 52.923,
+    "op_margin": 49.73,
+    "op_margin_note": "FY10 EBITDA As Defined $411.6M on net sales $827.7M, from the Q4 release",
+    "pretax_margin": 30.31,
+    "pretax_margin_note": "FY10 income before income taxes $250.8M on net sales, from the Q4 release",
+    "sales_growth": 8.7,
+    "tax_rate": 0.3484,
+    "tax_note": "FY10 income tax provision over income before income taxes",
+    "normalization_note": "FY10 $2.52, GAAP diluted, after $0.57 a share of dividend equivalents, from the Q4 release"
+   }
+  },
+  {
+   "quarter": "Q1 FY11",
+   "fy": 2011,
+   "q": 1,
+   "published": "2011-02-07",
+   "source": "TD36",
+   "release": "2011-02-07",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 240046.0,
+    "sales_prior_k": 184278.0,
+    "gp_k": 127732.0,
+    "gp_prior_k": 103059.0,
+    "int_k": 32554.0,
+    "int_prior_k": 28515.0,
+    "ebitda_k": 111345.0,
+    "ebitda_prior_k": 90361.0,
+    "ni_k": -7347.0,
+    "ni_prior_k": 30758.0,
+    "eps_q": -0.19,
+    "eps_q_prior": 0.01,
+    "dil_sh_k": 53328.0,
+    "dil_sh_prior_k": 52869.0,
+    "adj_eps_q": 0.89,
+    "adj_eps_q_prior": 0.67
+   },
+   "rows": {
+    "sales_k": "NET SALES | 240,046 | 184,278",
+    "gp_k": "GROSS PROFIT | 127,732 | 103,059",
+    "int_k": "INTEREST EXPENSE - Net | 32,554 | 28,515",
+    "ebitda_k": "EBITDA As Defined | 111,345 | 90,361",
+    "ni_k": "NET (LOSS) INCOME | (7,347) | 30,758",
+    "eps": "Basic and diluted (loss) earnings per share | (0.19) | 0.01",
+    "shares": "Total shares for basic and diluted earnings per share | 53,328 | 52,869",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 0.89 | 0.67",
+    "cash": "Cash and cash equivalents | 234,308 | 234,112",
+    "debt": "Long-Term Debt | 3,134,500 | 1,771,646"
+   },
+   "sales_m": 240.046,
+   "sales_pct": 30.3,
+   "organic_pct": 10.6,
+   "organic_quote": "Organic net sales growth was approximately 10.6%.",
+   "ebitda_m": 46.38,
+   "ebitda_bp": -266.0,
+   "gm": 53.21,
+   "gm_bp": -272.0,
+   "int_share": 13.56,
+   "int_bp": -191.0,
+   "eps_q": -0.19,
+   "eps_q_prior": 0.01,
+   "diluted_shares_m": 53.328,
+   "sales_note": "net sales $240.0M against $184.3M, organic: 'Organic net sales growth was approximately 10.6%.'",
+   "margin_note": "EBITDA As Defined $111.3M and gross profit $127.7M",
+   "cash_note": "cash $234.3M, long-term debt $3,134.5M",
+   "eps_note": "$(0.19) GAAP diluted after $0.89 a share of refinancing costs; the company's adjusted $0.89 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "We see continuing signs of an improving commercial market as commercial aftermarket sales rose sequentially and were up significantly versus the prior year.",
+   "next_print": "Q2 FY11 print (May 2011)"
+  },
+  {
+   "quarter": "Q2 FY11",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-05-10",
+   "source": "TD39",
+   "release": "2011-05-10",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 311345.0,
+    "sales_prior_k": 206077.0,
+    "gp_k": 158556.0,
+    "gp_prior_k": 115203.0,
+    "int_k": 54137.0,
+    "int_prior_k": 28414.0,
+    "ebitda_k": 146739.0,
+    "ebitda_prior_k": 99788.0,
+    "ni_k": 55817.0,
+    "ni_prior_k": 38045.0,
+    "eps_q": 0.69,
+    "eps_q_prior": 0.72,
+    "dil_sh_k": 53333.0,
+    "dil_sh_prior_k": 52922.0,
+    "adj_eps_q": 0.97,
+    "adj_eps_q_prior": 0.78
+   },
+   "rows": {
+    "sales_k": "NET SALES | 311,345 | 206,077 | 548,238 | 390,355",
+    "gp_k": "GROSS PROFIT | 158,556 | 115,203 | 286,157 | 218,262",
+    "int_k": "INTEREST EXPENSE - Net | 54,137 | 28,414 | 86,693 | 56,928",
+    "ebitda_k": "EBITDA As Defined | 146,739 | 99,788 | 257,719 | 190,149",
+    "ni_k": "NET INCOME | 55,817 | 38,045 | 48,459 | 68,804",
+    "eps": "Net earnings per share from continuing operations - basic and diluted | 0.69 | 0.72 | 0.50 | 0.73",
+    "shares": "Total shares for basic and diluted earnings per share | 53,333 | 52,922 | 53,333 | 52,923",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 0.97 | 0.78 | 1.80 | 1.45",
+    "cash": "Cash and cash equivalents | 505,337 | 234,112",
+    "debt": "Long-term debt | 3,130,625 | 1,771,646"
+   },
+   "sales_m": 311.345,
+   "sales_pct": 51.1,
+   "organic_pct": 11.7,
+   "organic_quote": "Organic net sales growth was approximately 11.7% driven by improvement in both commercial aftermarket and OEM markets.",
+   "ebitda_m": 47.13,
+   "ebitda_bp": -129.0,
+   "gm": 50.93,
+   "gm_bp": -497.0,
+   "int_share": 17.39,
+   "int_bp": 360.0,
+   "eps_q": 0.69,
+   "eps_q_prior": 0.72,
+   "diluted_shares_m": 53.333,
+   "sales_note": "net sales $311.3M against $206.1M, organic: 'Organic net sales growth was approximately 11.7% driven by improvement in both commercial aftermarket and OEM markets.'",
+   "margin_note": "EBITDA As Defined $146.7M and gross profit $158.6M",
+   "cash_note": "cash $505.3M, long-term debt $3,130.6M",
+   "eps_note": "$0.69 GAAP diluted from continuing operations; the company's adjusted $0.97 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "We remain cautious about the defense market but the commercial markets now appear to be recovering nicely.",
+   "next_print": "Q3 FY11 print (August 2011)"
+  },
+  {
+   "quarter": "Q3 FY11",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-08-09",
+   "source": "TD41",
+   "release": "2011-08-09",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 325209.0,
+    "sales_prior_k": 214182.0,
+    "gp_k": 183149.0,
+    "gp_prior_k": 122433.0,
+    "int_k": 49860.0,
+    "int_prior_k": 28222.0,
+    "ebitda_k": 161355.0,
+    "ebitda_prior_k": 105820.0,
+    "ni_k": 56280.0,
+    "ni_prior_k": 44005.0,
+    "eps_q": 1.1,
+    "eps_q_prior": 0.83,
+    "dil_sh_k": 53333.0,
+    "dil_sh_prior_k": 52923.0,
+    "adj_eps_q": 1.21,
+    "adj_eps_q_prior": 0.88
+   },
+   "rows": {
+    "sales_k": "NET SALES | 325,209 | 214,182 | 863,068 | 604,537",
+    "gp_k": "GROSS PROFIT | 183,149 | 122,433 | 468,169 | 340,695",
+    "int_k": "INTEREST EXPENSE - Net | 49,860 | 28,222 | 136,553 | 85,149",
+    "ebitda_k": "EBITDA As Defined | 161,355 | 105,820 | 417,979 | 295,969",
+    "ni_k": "NET INCOME | 56,280 | 44,005 | 104,739 | 112,810",
+    "eps": "Net earnings per share from continuing operations - basic and diluted | 1.10 | 0.83 | 1.60 | 1.56",
+    "shares": "Total shares for basic and diluted earnings per share | 53,333 | 52,923 | 53,333 | 52,923",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 1.21 | 0.88 | 3.02 | 2.33",
+    "cash": "Cash and cash equivalents | 549,251 | 234,112",
+    "debt": "Long-term debt | 3,126,750 | 1,771,646"
+   },
+   "sales_m": 325.209,
+   "sales_pct": 51.8,
+   "organic_pct": 13.2,
+   "organic_quote": "Organic net sales growth was approximately 13.2%",
+   "ebitda_m": 49.62,
+   "ebitda_bp": 21.0,
+   "gm": 56.32,
+   "gm_bp": -84.0,
+   "int_share": 15.33,
+   "int_bp": 215.0,
+   "eps_q": 1.1,
+   "eps_q_prior": 0.83,
+   "diluted_shares_m": 53.333,
+   "sales_note": "net sales $325.2M against $214.2M, organic: 'Organic net sales growth was approximately 13.2%'",
+   "margin_note": "EBITDA As Defined $161.4M and gross profit $183.1M",
+   "cash_note": "cash $549.3M, long-term debt $3,126.8M",
+   "eps_note": "$1.10 GAAP diluted from continuing operations; the company's adjusted $1.21 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "The defense revenues, on the other hand, continue to be soft.",
+   "next_print": "Q4 FY11 print (November 2011)"
+  },
+  {
+   "quarter": "Q4 FY11",
+   "fy": 2011,
+   "q": 4,
+   "published": "2011-11-17",
+   "source": "TD44",
+   "release": "2011-11-17",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 342953.0,
+    "sales_prior_k": 223117.0,
+    "gp_k": 193016.0,
+    "gp_prior_k": 132371.0,
+    "int_k": 48703.0,
+    "int_prior_k": 27085.0,
+    "ebitda_k": 171895.0,
+    "ebitda_prior_k": 115640.0,
+    "ni_k": 67395.0,
+    "ni_prior_k": 50635.0,
+    "eps_q": 1.2,
+    "eps_q_prior": 0.96,
+    "dil_sh_k": 53333.0,
+    "dil_sh_prior_k": 52924.0,
+    "adj_eps_q": 1.45,
+    "adj_eps_q_prior": 1.02
+   },
+   "rows": {
+    "sales_k": "NET SALES | 342,953 | 223,117 | 1,206,021 | 827,654",
+    "gp_k": "GROSS PROFIT | 193,016 | 132,371 | 661,185 | 473,066",
+    "int_k": "INTEREST EXPENSE—Net | 48,703 | 27,085 | 185,256 | 112,234",
+    "ebitda_k": "EBITDA As Defined | 171,895 | 115,640 | 589,874 | 411,609",
+    "ni_k": "NET INCOME | 67,395 | 50,635 | 172,134 | 163,445",
+    "eps": "Net earnings per share from continuing operations—basic and diluted | 1.20 | 0.96 | 2.80 | 2.52",
+    "shares": "Total shares for basic and diluted earnings per share | 53,333 | 52,924 | 53,333 | 52,923",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 1.45 | 1.02 | 4.48 | 3.35",
+    "cash": "Cash and cash equivalents | 376,183 | 234,112",
+    "debt": "Long-term debt | 3,122,875 | 1,771,646"
+   },
+   "sales_m": 342.953,
+   "sales_pct": 53.7,
+   "organic_pct": 13.7,
+   "organic_quote": "Organic net sales growth was approximately 13.7%",
+   "ebitda_m": 50.12,
+   "ebitda_bp": -171.0,
+   "gm": 56.28,
+   "gm_bp": -305.0,
+   "int_share": 14.2,
+   "int_bp": 206.0,
+   "eps_q": 1.2,
+   "eps_q_prior": 0.96,
+   "diluted_shares_m": 53.333,
+   "sales_note": "net sales $343.0M against $223.1M, organic: 'Organic net sales growth was approximately 13.7%'",
+   "margin_note": "EBITDA As Defined $171.9M and gross profit $193.0M",
+   "cash_note": "cash $376.2M, long-term debt $3,122.9M",
+   "eps_note": "$1.20 GAAP diluted from continuing operations; the company's adjusted $1.45 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "there is considerable uncertainty regarding the overall economy and even further uncertainty regarding the United States Defense Budget",
+   "next_print": "Q1 FY12 print (February 2012)",
+   "fy_actual": {
+    "fy": 2011,
+    "fy_label": "FY11",
+    "eps_normalized": 2.8,
+    "revenue_usd_b": 1.206021,
+    "diluted_shares_m": 53.333,
+    "op_margin": 48.91,
+    "op_margin_note": "FY11 EBITDA As Defined $589.9M on net sales $1,206.0M, from the Q4 release",
+    "pretax_margin": 19.02,
+    "pretax_margin_note": "FY11 income before income taxes $229.4M on net sales, from the Q4 release",
+    "sales_growth": 45.7,
+    "tax_rate": 0.3365,
+    "tax_note": "FY11 income tax provision over income before income taxes",
+    "normalization_note": "FY11 $2.80, GAAP diluted from continuing operations ($3.17 with discontinued operations), after $0.90 a share of refinancing costs; $0.05 a share of dividend equivalents, from the Q4 release"
+   }
+  },
+  {
+   "quarter": "Q1 FY12",
+   "fy": 2012,
+   "q": 1,
+   "published": "2012-02-07",
+   "source": "TD47",
+   "release": "2012-02-07",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 352473.0,
+    "sales_prior_k": 233552.0,
+    "gp_k": 199555.0,
+    "gp_prior_k": 127146.0,
+    "int_k": 49061.0,
+    "int_prior_k": 32556.0,
+    "ebitda_k": 174148.0,
+    "ebitda_prior_k": 110568.0,
+    "ni_k": 65105.0,
+    "ni_prior_k": -7358.0,
+    "eps_q": 1.15,
+    "eps_q_prior": -0.19,
+    "dil_sh_k": 53882.0,
+    "dil_sh_prior_k": 53328.0,
+    "adj_eps_q": 1.42,
+    "adj_eps_q_prior": 0.86
+   },
+   "rows": {
+    "sales_k": "NET SALES | 352,473 | 233,552",
+    "gp_k": "GROSS PROFIT | 199,555 | 127,146",
+    "int_k": "INTEREST EXPENSE - Net | 49,061 | 32,556",
+    "ebitda_k": "EBITDA As Defined | 174,148 | 110,568",
+    "ni_k": "NET INCOME (LOSS) | 65,105 | (7,358)",
+    "eps": "Net earnings (loss) per share from continuing operations - basic and diluted | 1.15 | (0.19)",
+    "shares": "Total shares for basic and diluted earnings per share | 53,882 | 53,328",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 1.42 | 0.86",
+    "cash": "Cash and cash equivalents | 359,900 | 376,183",
+    "debt": "Long-term debt | 3,119,000 | 3,122,875"
+   },
+   "sales_m": 352.473,
+   "sales_pct": 50.9,
+   "organic_pct": 18.4,
+   "organic_quote": "Organic net sales growth of approximately 18.4%",
+   "ebitda_m": 49.41,
+   "ebitda_bp": 207.0,
+   "gm": 56.62,
+   "gm_bp": 218.0,
+   "int_share": 13.92,
+   "int_bp": -2.0,
+   "eps_q": 1.15,
+   "eps_q_prior": -0.19,
+   "diluted_shares_m": 53.882,
+   "sales_note": "net sales $352.5M against $233.6M, organic: 'Organic net sales growth of approximately 18.4%'",
+   "margin_note": "EBITDA As Defined $174.1M and gross profit $199.6M",
+   "cash_note": "cash $359.9M, long-term debt $3,119.0M",
+   "eps_note": "$1.15 GAAP diluted from continuing operations; the company's adjusted $1.42 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "Organically, our total commercial aerospace revenues were up over 20% and defense revenues were up in the mid-single-digit percentage range.",
+   "next_print": "Q2 FY12 print (May 2012)"
+  },
+  {
+   "quarter": "Q2 FY12",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-05-08",
+   "source": "TD48",
+   "release": "2012-05-08",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 423469.0,
+    "sales_prior_k": 304307.0,
+    "gp_k": 236040.0,
+    "gp_prior_k": 157874.0,
+    "int_k": 52300.0,
+    "int_prior_k": 54137.0,
+    "ebitda_k": 203108.0,
+    "ebitda_prior_k": 146056.0,
+    "ni_k": 81552.0,
+    "ni_prior_k": 55817.0,
+    "eps_q": 1.51,
+    "eps_q_prior": 0.69,
+    "dil_sh_k": 53882.0,
+    "dil_sh_prior_k": 53333.0,
+    "adj_eps_q": 1.65,
+    "adj_eps_q_prior": 0.96
+   },
+   "rows": {
+    "sales_k": "NET SALES | 423,469 | 304,307 | 775,942 | 537,859",
+    "gp_k": "GROSS PROFIT | 236,040 | 157,874 | 435,595 | 285,020",
+    "int_k": "INTEREST EXPENSE—Net | 52,300 | 54,137 | 101,361 | 86,693",
+    "ebitda_k": "EBITDA As Defined | 203,108 | 146,056 | 377,256 | 256,624",
+    "ni_k": "NET INCOME | 81,552 | 55,817 | 146,657 | 48,459",
+    "eps": "Net earnings per share from continuing operations—basic and diluted | 1.51 | 0.69 | 2.66 | 0.50",
+    "shares": "Total shares for basic and diluted earnings per share | 53,882 | 53,333 | 53,882 | 53,333",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 1.65 | 0.96 | 3.07 | 1.79",
+    "cash": "Cash and cash equivalents | 201,481 | 376,183",
+    "debt": "Long-term debt | 3,608,875 | 3,122,875"
+   },
+   "sales_m": 423.469,
+   "sales_pct": 39.2,
+   "organic_pct": 14.9,
+   "organic_quote": "Organic net sales grew approximately 14.9%, of which two-thirds was attributable to strong commercial OEM sales.",
+   "ebitda_m": 47.96,
+   "ebitda_bp": -4.0,
+   "gm": 55.74,
+   "gm_bp": 386.0,
+   "int_share": 12.35,
+   "int_bp": -544.0,
+   "eps_q": 1.51,
+   "eps_q_prior": 0.69,
+   "diluted_shares_m": 53.882,
+   "sales_note": "net sales $423.5M against $304.3M, organic: 'Organic net sales grew approximately 14.9%, of which two-thirds was attributable to strong commercial OEM sales.'",
+   "margin_note": "EBITDA As Defined $203.1M and gross profit $236.0M",
+   "cash_note": "cash $201.5M, long-term debt $3,608.9M",
+   "eps_note": "$1.51 GAAP diluted from continuing operations; the company's adjusted $1.65 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "Our commercial aerospace businesses continue to grow nicely, though the OEM is growing faster than the aftermarket.",
+   "next_print": "Q3 FY12 print (August 2012)"
+  },
+  {
+   "quarter": "Q3 FY12",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-08-07",
+   "source": "TD49",
+   "release": "2012-08-07",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 461660.0,
+    "sales_prior_k": 325209.0,
+    "gp_k": 253302.0,
+    "gp_prior_k": 183149.0,
+    "int_k": 55393.0,
+    "int_prior_k": 49860.0,
+    "ebitda_k": 216681.0,
+    "ebitda_prior_k": 161355.0,
+    "ni_k": 90446.0,
+    "ni_prior_k": 56280.0,
+    "eps_q": 1.68,
+    "eps_q_prior": 1.1,
+    "dil_sh_k": 53882.0,
+    "dil_sh_prior_k": 53333.0,
+    "adj_eps_q": 1.88,
+    "adj_eps_q_prior": 1.21
+   },
+   "rows": {
+    "sales_k": "NET SALES | 461,660 | 325,209 | 1,237,602 | 863,068",
+    "gp_k": "GROSS PROFIT | 253,302 | 183,149 | 688,897 | 468,169",
+    "int_k": "INTEREST EXPENSE—Net | 55,393 | 49,860 | 156,754 | 136,553",
+    "ebitda_k": "EBITDA As Defined | 216,681 | 161,355 | 593,937 | 417,979",
+    "ni_k": "NET INCOME | 90,446 | 56,280 | 237,103 | 104,739",
+    "eps": "Net earnings per share from continuing operations— basic and diluted | 1.68 | 1.10 | 4.34 | 1.60",
+    "shares": "Total shares for basic and diluted earnings per share | 53,882 | 53,333 | 53,882 | 53,333",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 1.88 | 1.21 | 4.95 | 3.02",
+    "cash": "Cash and cash equivalents | 302,718 | 376,183",
+    "debt": "Long-term debt | 3,603,750 | 3,122,875"
+   },
+   "sales_m": 461.66,
+   "sales_pct": 42.0,
+   "organic_pct": 9.5,
+   "organic_quote": "Organic net sales grew approximately 9.5%.",
+   "ebitda_m": 46.94,
+   "ebitda_bp": -268.0,
+   "gm": 54.87,
+   "gm_bp": -145.0,
+   "int_share": 12.0,
+   "int_bp": -333.0,
+   "eps_q": 1.68,
+   "eps_q_prior": 1.1,
+   "diluted_shares_m": 53.882,
+   "sales_note": "net sales $461.7M against $325.2M, organic: 'Organic net sales grew approximately 9.5%.'",
+   "margin_note": "EBITDA As Defined $216.7M and gross profit $253.3M",
+   "cash_note": "cash $302.7M, long-term debt $3,603.8M",
+   "eps_note": "$1.68 GAAP diluted from continuing operations; the company's adjusted $1.88 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "Despite a somewhat unsettled market and economic environment, we experienced sales growth in both the commercial OEM and aftermarket, as well as the defense markets.",
+   "next_print": "Q4 FY12 print (November 2012)"
+  },
+  {
+   "quarter": "Q4 FY12",
+   "fy": 2012,
+   "q": 4,
+   "published": "2012-11-15",
+   "source": "TD54",
+   "release": "2012-11-15",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 462606.0,
+    "sales_prior_k": 342953.0,
+    "gp_k": 256820.0,
+    "gp_prior_k": 193016.0,
+    "int_k": 55152.0,
+    "int_prior_k": 48703.0,
+    "ebitda_k": 215082.0,
+    "ebitda_prior_k": 171895.0,
+    "ni_k": 87866.0,
+    "ni_prior_k": 67395.0,
+    "eps_q": 1.63,
+    "eps_q_prior": 1.2,
+    "dil_sh_k": 53882.0,
+    "dil_sh_prior_k": 53333.0,
+    "adj_eps_q": 1.72,
+    "adj_eps_q_prior": 1.45
+   },
+   "rows": {
+    "sales_k": "NET SALES | 462,606 | 342,953 | 1,700,208 | 1,206,021",
+    "gp_k": "GROSS PROFIT | 256,820 | 193,016 | 945,717 | 661,185",
+    "int_k": "INTEREST EXPENSE—Net | 55,152 | 48,703 | 211,906 | 185,256",
+    "ebitda_k": "EBITDA As Defined | 215,082 | 171,895 | 809,019 | 589,874",
+    "ni_k": "NET INCOME | 87,866 | 67,395 | 324,969 | 172,134",
+    "eps": "Net earnings per share from continuing operations—basic and diluted | 1.63 | 1.20 | 5.97 | 2.80",
+    "shares": "Total shares for basic and diluted earnings per share | 53,882 | 53,333 | 53,882 | 53,333",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 1.72 | 1.45 | 6.67 | 4.48",
+    "cash": "Cash and cash equivalents | 440,524 | 376,183",
+    "debt": "Long-term debt | 3,598,625 | 3,122,875"
+   },
+   "sales_m": 462.606,
+   "sales_pct": 34.9,
+   "organic_pct": 6.7,
+   "organic_quote": "Organic net sales grew approximately 6.7%.",
+   "ebitda_m": 46.49,
+   "ebitda_bp": -363.0,
+   "gm": 55.52,
+   "gm_bp": -76.0,
+   "int_share": 11.92,
+   "int_bp": -228.0,
+   "eps_q": 1.63,
+   "eps_q_prior": 1.2,
+   "diluted_shares_m": 53.882,
+   "sales_note": "net sales $462.6M against $343.0M, organic: 'Organic net sales grew approximately 6.7%.'",
+   "margin_note": "EBITDA As Defined $215.1M and gross profit $256.8M",
+   "cash_note": "cash $440.5M, long-term debt $3,598.6M",
+   "eps_note": "$1.63 GAAP diluted from continuing operations; the company's adjusted $1.72 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "In the commercial aftermarket, we are assuming revenue growth to be in the 5-10% range.",
+   "next_print": "Q1 FY13 print (February 2013)",
+   "fy_actual": {
+    "fy": 2012,
+    "fy_label": "FY12",
+    "eps_normalized": 5.97,
+    "revenue_usd_b": 1.700208,
+    "diluted_shares_m": 53.882,
+    "op_margin": 47.58,
+    "op_margin_note": "FY12 EBITDA As Defined $809.0M on net sales $1,700.2M, from the Q4 release",
+    "pretax_margin": 28.69,
+    "pretax_margin_note": "FY12 income before income taxes $487.9M on net sales, from the Q4 release",
+    "sales_growth": 41.0,
+    "tax_rate": 0.3339,
+    "tax_note": "FY12 income tax provision over income before income taxes",
+    "normalization_note": "FY12 $5.97, GAAP diluted from continuing operations, after $0.06 a share of dividend equivalents, from the Q4 release"
+   }
+  },
+  {
+   "quarter": "Q1 FY13",
+   "fy": 2013,
+   "q": 1,
+   "published": "2013-02-04",
+   "source": "TD57",
+   "release": "2013-02-04",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 430418.0,
+    "sales_prior_k": 352473.0,
+    "gp_k": 238547.0,
+    "gp_prior_k": 199555.0,
+    "int_k": 62876.0,
+    "int_prior_k": 49061.0,
+    "ebitda_k": 200896.0,
+    "ebitda_prior_k": 174148.0,
+    "ni_k": 74170.0,
+    "ni_prior_k": 65105.0,
+    "eps_q": 0.66,
+    "eps_q_prior": 1.15,
+    "dil_sh_k": 54453.0,
+    "dil_sh_prior_k": 53882.0,
+    "adj_eps_q": 1.51,
+    "adj_eps_q_prior": 1.42
+   },
+   "rows": {
+    "sales_k": "NET SALES | 430,418 | 352,473",
+    "gp_k": "GROSS PROFIT | 238,547 | 199,555",
+    "int_k": "INTEREST EXPENSE—Net | 62,876 | 49,061",
+    "ebitda_k": "EBITDA As Defined | 200,896 | 174,148",
+    "ni_k": "NET INCOME | 74,170 | 65,105",
+    "eps": "Basic and diluted | 0.66 | 1.15",
+    "shares": "Total shares for basic and diluted earnings per share | 54,453 | 53,882",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 1.51 | 1.42",
+    "cash": "Cash and cash equivalents | 554,431 | 440,524",
+    "debt": "Long-term debt | 4,297,125 | 3,598,625"
+   },
+   "sales_m": 430.418,
+   "sales_pct": 22.1,
+   "organic_pct": null,
+   "organic_quote": "Organic net sales growth was up slightly.",
+   "ebitda_m": 46.67,
+   "ebitda_bp": -274.0,
+   "gm": 55.42,
+   "gm_bp": -120.0,
+   "int_share": 14.61,
+   "int_bp": 69.0,
+   "eps_q": 0.66,
+   "eps_q_prior": 1.15,
+   "diluted_shares_m": 54.453,
+   "sales_note": "net sales $430.4M against $352.5M, organic: 'Organic net sales growth was up slightly.'",
+   "margin_note": "EBITDA As Defined $200.9M and gross profit $238.5M",
+   "cash_note": "cash $554.4M, long-term debt $4,297.1M",
+   "eps_note": "$0.66 GAAP diluted after $0.70 a share of dividend equivalents to option holders; the company's adjusted $1.51 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "our commercial OEM, commercial aftermarket and defense revenues all experienced modest growth in the quarter",
+   "next_print": "Q2 FY13 print (May 2013)",
+   "organic_later": {
+    "published": "2013-02-05",
+    "source": "TD58",
+    "pct": 1.4,
+    "quote": "Organic sales | 357.4 | 352.5 | 4.9 | 1.4%"
+   }
+  },
+  {
+   "quarter": "Q2 FY13",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-05-07",
+   "source": "TD60",
+   "release": "2013-05-07",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 465609.0,
+    "sales_prior_k": 423469.0,
+    "gp_k": 259310.0,
+    "gp_prior_k": 236040.0,
+    "int_k": 64094.0,
+    "int_prior_k": 52300.0,
+    "ebitda_k": 219272.0,
+    "ebitda_prior_k": 203108.0,
+    "ni_k": 67937.0,
+    "ni_prior_k": 81552.0,
+    "eps_q": 1.25,
+    "eps_q_prior": 1.51,
+    "dil_sh_k": 54453.0,
+    "dil_sh_prior_k": 53882.0,
+    "adj_eps_q": 1.74,
+    "adj_eps_q_prior": 1.65
+   },
+   "rows": {
+    "sales_k": "NET SALES | 465,609 | 423,469 | 896,027 | 775,942",
+    "gp_k": "GROSS PROFIT | 259,310 | 236,040 | 497,857 | 435,595",
+    "int_k": "INTEREST EXPENSE—Net | 64,094 | 52,300 | 126,970 | 101,361",
+    "ebitda_k": "EBITDA As Defined | 219,272 | 203,108 | 420,168 | 377,256",
+    "ni_k": "NET INCOME | 67,937 | 81,552 | 142,107 | 146,657",
+    "eps": "Basic and diluted | 1.25 | 1.51 | 1.91 | 2.66",
+    "shares": "Total shares for basic and diluted earnings per share | 54,453 | 53,882 | 54,453 | 53,882",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 1.74 | 1.65 | 3.26 | 3.07",
+    "cash": "Cash and cash equivalents | 680,024 | 440,524",
+    "debt": "Long-term debt | 4,322,500 | 3,598,625"
+   },
+   "sales_m": 465.609,
+   "sales_pct": 10.0,
+   "organic_pct": null,
+   "organic_quote": "Organic net sales growth was up slightly.",
+   "ebitda_m": 47.09,
+   "ebitda_bp": -87.0,
+   "gm": 55.69,
+   "gm_bp": -5.0,
+   "int_share": 13.77,
+   "int_bp": 142.0,
+   "eps_q": 1.25,
+   "eps_q_prior": 1.51,
+   "diluted_shares_m": 54.453,
+   "sales_note": "net sales $465.6M against $423.5M, organic: 'Organic net sales growth was up slightly.'",
+   "margin_note": "EBITDA As Defined $219.3M and gross profit $259.3M",
+   "cash_note": "cash $680.0M, long-term debt $4,322.5M",
+   "eps_note": "$1.25 GAAP diluted after $0.38 a share of refinancing costs; the company's adjusted $1.74 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "In spite of our commercial aftermarket revenues continuing softer than anticipated",
+   "next_print": "Q3 FY13 print (August 2013)",
+   "organic_later": {
+    "published": "2013-05-08",
+    "source": "TD61",
+    "pct": 1.7,
+    "quote": "Organic sales | 425.9 | 418.6 | 7.3 | 1.7%"
+   }
+  },
+  {
+   "quarter": "Q3 FY13",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-08-06",
+   "source": "TD66",
+   "release": "2013-08-06",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 488636.0,
+    "sales_prior_k": 461660.0,
+    "gp_k": 268986.0,
+    "gp_prior_k": 253302.0,
+    "int_k": 62469.0,
+    "int_prior_k": 55393.0,
+    "ebitda_k": 231885.0,
+    "ebitda_prior_k": 216681.0,
+    "ni_k": 76655.0,
+    "ni_prior_k": 90446.0,
+    "eps_q": 0.71,
+    "eps_q_prior": 1.68,
+    "dil_sh_k": 54506.0,
+    "dil_sh_prior_k": 53882.0,
+    "adj_eps_q": 1.89,
+    "adj_eps_q_prior": 1.88
+   },
+   "rows": {
+    "sales_k": "NET SALES | 488,636 | 461,660 | 1,384,663 | 1,237,602",
+    "gp_k": "GROSS PROFIT | 268,986 | 253,302 | 766,843 | 688,897",
+    "int_k": "INTEREST EXPENSE—Net | 62,469 | 55,393 | 189,439 | 156,754",
+    "ebitda_k": "EBITDA As Defined | 231,885 | 216,681 | 652,053 | 593,937",
+    "ni_k": "NET INCOME | 76,655 | 90,446 | 218,762 | 237,103",
+    "eps": "Basic and diluted | 0.71 | 1.68 | 2.62 | 4.34",
+    "shares": "Total shares for basic and diluted earnings per share | 54,506 | 53,882 | 54,470 | 53,882",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 1.89 | 1.88 | 5.15 | 4.95",
+    "cash": "Cash and cash equivalents | 269,172 | 440,524",
+    "debt": "Long-term debt | 4,317,000 | 3,598,625"
+   },
+   "sales_m": 488.636,
+   "sales_pct": 5.8,
+   "organic_pct": 4.5,
+   "organic_quote": "Organic net sales growth of 4.5% was driven by an increase in sales over the prior year in commercial OEM and defense sales.",
+   "ebitda_m": 47.46,
+   "ebitda_bp": 52.0,
+   "gm": 55.05,
+   "gm_bp": 18.0,
+   "int_share": 12.78,
+   "int_bp": 78.0,
+   "eps_q": 0.71,
+   "eps_q_prior": 1.68,
+   "diluted_shares_m": 54.506,
+   "sales_note": "net sales $488.6M against $461.7M, organic: 'Organic net sales growth of 4.5% was driven by an increase in sales over the prior year in commercial OEM and defense sales.'",
+   "margin_note": "EBITDA As Defined $231.9M and gross profit $269.0M",
+   "cash_note": "cash $269.2M, long-term debt $4,317.0M",
+   "eps_note": "$0.71 GAAP diluted after $0.70 a share of dividend equivalents to option holders; the company's adjusted $1.89 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "Our sales and bookings results in the quarter may have begun to indicate an inflection point for recovery in the commercial aftermarket.",
+   "next_print": "Q4 FY13 print (November 2013)"
+  },
+  {
+   "quarter": "Q4 FY13",
+   "fy": 2013,
+   "q": 4,
+   "published": "2013-11-14",
+   "source": "TD68",
+   "release": "2013-11-14",
+   "release_time": "before the open",
+   "raw": {
+    "sales_k": 539737.0,
+    "sales_prior_k": 462606.0,
+    "gp_k": 282719.0,
+    "gp_prior_k": 256820.0,
+    "int_k": 81246.0,
+    "int_prior_k": 55152.0,
+    "ebitda_k": 248225.0,
+    "ebitda_prior_k": 215082.0,
+    "ni_k": 84027.0,
+    "ni_prior_k": 87866.0,
+    "eps_q": -0.2,
+    "eps_q_prior": 1.63,
+    "dil_sh_k": 56862.0,
+    "dil_sh_prior_k": 53882.0,
+    "adj_eps_q": 1.75,
+    "adj_eps_q_prior": 1.72
+   },
+   "rows": {
+    "sales_k": "NET SALES | 539,737 | 462,606 | 1,924,400 | 1,700,208",
+    "gp_k": "GROSS PROFIT | 282,719 | 256,820 | 1,049,562 | 945,717",
+    "int_k": "INTEREST EXPENSE—Net | 81,246 | 55,152 | 270,685 | 211,906",
+    "ebitda_k": "EBITDA As Defined | 248,225 | 215,082 | 900,278 | 809,019",
+    "ni_k": "NET INCOME | 84,027 | 87,866 | 302,789 | 324,969",
+    "eps": "Basic and diluted | (0.20) | 1.63 | 2.39 | 5.97",
+    "shares": "Total shares for basic and diluted earnings per share | 56,862 | 53,882 | 55,080 | 53,882",
+    "adj_eps": "Adjusted diluted earnings per share under the two-class method | 1.75 | 1.72 | 6.90 | 6.67",
+    "cash": "Cash and cash equivalents | 564,740 | 440,524",
+    "debt": "Long-term debt | 5,700,193 | 3,598,625"
+   },
+   "sales_m": 539.737,
+   "sales_pct": 16.7,
+   "organic_pct": 5.6,
+   "organic_quote": "Organic net sales growth of 5.6% was driven by an increase in commercial OEM and defense sales over the prior year.",
+   "ebitda_m": 45.99,
+   "ebitda_bp": -50.0,
+   "gm": 52.38,
+   "gm_bp": -314.0,
+   "int_share": 15.05,
+   "int_bp": 313.0,
+   "eps_q": -0.2,
+   "eps_q_prior": 1.63,
+   "diluted_shares_m": 56.862,
+   "sales_note": "net sales $539.7M against $462.6M, organic: 'Organic net sales growth of 5.6% was driven by an increase in commercial OEM and defense sales over the prior year.'",
+   "margin_note": "EBITDA As Defined $248.2M and gross profit $282.7M",
+   "cash_note": "cash $564.7M, long-term debt $5,700.2M",
+   "eps_note": "$(0.20) GAAP diluted after $1.67 a share of dividend equivalents to option holders; the company's adjusted $1.75 also leaves out stock-based compensation (display only)",
+   "outlook_quote": "The commercial aftermarket appears to be recovering. However, both the rate of recovery as well as the status of defense funding is still unclear",
+   "next_print": "Q1 FY14 print (February 2014)",
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": null,
+    "revenue_usd_b": 1.9244,
+    "diluted_shares_m": 55.08,
+    "op_margin": 46.78,
+    "op_margin_note": "FY13 EBITDA As Defined $900.3M on net sales $1,924.4M, from the Q4 release",
+    "pretax_margin": 23.31,
+    "pretax_margin_note": "FY13 income before income taxes $448.5M on net sales, from the Q4 release",
+    "sales_growth": 13.2,
+    "tax_rate": 0.3249,
+    "tax_note": "FY13 income tax provision over income before income taxes",
+    "normalization_note": "FY13 is excluded: $2.39 GAAP, distorted by $3.11 a share of dividend equivalents to option holders on two special dividends and $0.37 of refinancing costs, more than the figure itself; no filing to date gives its EPS without them alone (the Q4 release)",
+    "eps_as_reported": 2.39,
+    "excluded_note": "$2.39 GAAP, distorted by $3.11 a share of dividend equivalents to option holders on two special dividends and $0.37 of refinancing costs, more than the figure itself; no filing to date gives its EPS without them alone"
+   }
   }
  ],
  "guides": [
@@ -1277,6 +3158,729 @@
     2.9,
     3.1
    ]
+  },
+  {
+   "fy": 2010,
+   "published": "2010-02-10",
+   "source": "TD24",
+   "doc": "Q1 FY10 release",
+   "quote": "Earnings per share under the “two-class method” are expected to be in the range of $2.12 to $2.32 per share",
+   "eps_guide": [
+    2.12,
+    2.32
+   ],
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    0.8,
+    0.831
+   ],
+   "display": "for fiscal 2010 the Q1 FY10 release also gives net income $143-153M, EBITDA As Defined $390-405M and the company's adjusted EPS $2.95-3.15 (display only)",
+   "adj_eps_guide": [
+    2.95,
+    3.15
+   ]
+  },
+  {
+   "fy": 2010,
+   "published": "2010-05-10",
+   "source": "TD26",
+   "doc": "Q2 FY10 release",
+   "quote": "Earnings per share under the “two-class method” are expected to be in the range of $2.25 to $2.35 per share",
+   "eps_guide": [
+    2.25,
+    2.35
+   ],
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    0.804,
+    0.835
+   ],
+   "display": "for fiscal 2010 the Q2 FY10 release also gives net income $150-155M, EBITDA As Defined $393-408M and the company's adjusted EPS $3.05-3.15 (display only)",
+   "adj_eps_guide": [
+    3.05,
+    3.15
+   ]
+  },
+  {
+   "fy": 2010,
+   "published": "2010-08-10",
+   "source": "TD28",
+   "doc": "Q3 FY10 release",
+   "quote": "Earnings per share under the “two-class method” are expected to be in the range of $2.40 to $2.44 per share",
+   "eps_guide": [
+    2.4,
+    2.44
+   ],
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    0.817,
+    0.825
+   ],
+   "display": "for fiscal 2010 the Q3 FY10 release also gives net income $158-160M, EBITDA As Defined $404-408M and the company's adjusted EPS $3.20-3.24 (display only)",
+   "adj_eps_guide": [
+    3.2,
+    3.24
+   ]
+  },
+  {
+   "fy": 2011,
+   "published": "2010-12-13",
+   "source": "TD33",
+   "doc": "guidance release of December 2010",
+   "quote": "Earnings per share under the “two-class method” are expected to be in the range of $2.16 to $2.58 per share",
+   "eps_guide": [
+    2.16,
+    2.58
+   ],
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    1.16,
+    1.22
+   ],
+   "display": "for fiscal 2011 the guidance release of December 2010 also gives net income $119-141M, EBITDA As Defined $532-562M and the company's adjusted EPS $3.48-3.90 (display only)",
+   "adj_eps_guide": [
+    3.48,
+    3.9
+   ]
+  },
+  {
+   "fy": 2011,
+   "published": "2011-02-07",
+   "source": "TD36",
+   "doc": "Q1 FY11 release",
+   "quote": "Earnings per share are expected to be in the range of $2.08 to $2.47 per share",
+   "eps_guide": [
+    2.08,
+    2.47
+   ],
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    1.193,
+    1.225
+   ],
+   "display": "for fiscal 2011 the Q1 FY11 release also gives net income $114-135M, EBITDA As Defined $546-562M and the company's adjusted EPS $3.70-4.09 (display only)",
+   "adj_eps_guide": [
+    3.7,
+    4.09
+   ]
+  },
+  {
+   "fy": 2011,
+   "published": "2011-05-10",
+   "source": "TD39",
+   "doc": "Q2 FY11 release",
+   "quote": "Earnings per share are expected to be in the range of $2.76 to $2.91 per share",
+   "eps_guide": [
+    2.76,
+    2.91
+   ],
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    1.172,
+    1.192
+   ],
+   "display": "for fiscal 2011 the Q2 FY11 release also gives net income $150-158M, EBITDA As Defined $562-572M and the company's adjusted EPS $3.97-4.12 (display only)",
+   "adj_eps_guide": [
+    3.97,
+    4.12
+   ]
+  },
+  {
+   "fy": 2011,
+   "published": "2011-08-09",
+   "source": "TD41",
+   "doc": "Q3 FY11 release",
+   "quote": "Earnings per share are expected to be in the range of $2.98 to $3.06 per share",
+   "eps_guide": [
+    2.98,
+    3.06
+   ],
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    1.189,
+    1.199
+   ],
+   "display": "for fiscal 2011 the Q3 FY11 release also gives net income $162-166M, EBITDA As Defined $579-585M and the company's adjusted EPS $4.22-4.30 (display only)",
+   "adj_eps_guide": [
+    4.22,
+    4.3
+   ]
+  },
+  {
+   "fy": 2012,
+   "published": "2011-11-17",
+   "source": "TD44",
+   "doc": "Q4 FY11 release",
+   "quote": "Earnings per share are expected to be in the range of $4.95 to $5.27 per share",
+   "eps_guide": [
+    4.95,
+    5.27
+   ],
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    1.43,
+    1.47
+   ],
+   "display": "for fiscal 2012 the Q4 FY11 release also gives net income $269-287M, EBITDA As Defined $705-725M and the company's adjusted EPS $5.35-5.67 (display only)",
+   "adj_eps_guide": [
+    5.35,
+    5.67
+   ]
+  },
+  {
+   "fy": 2012,
+   "published": "2012-02-07",
+   "source": "TD47",
+   "doc": "Q1 FY12 release",
+   "quote": "Earnings per share are expected to be in the range of $5.15 to $5.49 per share",
+   "eps_guide": [
+    5.15,
+    5.49
+   ],
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    1.47,
+    1.51
+   ],
+   "display": "for fiscal 2012 the Q1 FY12 release also gives net income $281-299M, EBITDA As Defined $723-743M and the company's adjusted EPS $5.66-6.00 (display only)",
+   "adj_eps_guide": [
+    5.66,
+    6.0
+   ]
+  },
+  {
+   "fy": 2012,
+   "published": "2012-05-08",
+   "source": "TD48",
+   "doc": "Q2 FY12 release",
+   "quote": "Earnings per share are expected to be in the range of $5.47 to $5.82 per share",
+   "eps_guide": [
+    5.47,
+    5.82
+   ],
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    1.67,
+    1.698
+   ],
+   "display": "for fiscal 2012 the Q2 FY12 release also gives net income $298-316M, EBITDA As Defined $794-806M and the company's adjusted EPS $6.23-6.57 (display only)",
+   "adj_eps_guide": [
+    6.23,
+    6.57
+   ]
+  },
+  {
+   "fy": 2012,
+   "published": "2012-08-07",
+   "source": "TD49",
+   "doc": "Q3 FY12 release",
+   "quote": "Earnings per share are expected to be in the range of $5.87 to $5.99 per share",
+   "eps_guide": [
+    5.87,
+    5.99
+   ],
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    1.683,
+    1.698
+   ],
+   "display": "for fiscal 2012 the Q3 FY12 release also gives net income $319-326M, EBITDA As Defined $802-810M and the company's adjusted EPS $6.58-6.70 (display only)",
+   "adj_eps_guide": [
+    6.58,
+    6.7
+   ]
+  },
+  {
+   "fy": 2013,
+   "published": "2012-11-15",
+   "source": "TD54",
+   "doc": "Q4 FY12 release",
+   "quote": "Earnings per share are expected to be in the range of $5.44 to $5.88 per share",
+   "eps_guide": [
+    5.44,
+    5.88
+   ],
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    1.8,
+    1.9
+   ],
+   "display": "for fiscal 2013 the Q4 FY12 release also gives net income $336-360M, EBITDA As Defined $864-912M and the company's adjusted EPS $6.54-6.98 (display only)",
+   "adj_eps_guide": [
+    6.54,
+    6.98
+   ]
+  },
+  {
+   "fy": 2013,
+   "published": "2013-02-04",
+   "source": "TD57",
+   "doc": "Q1 FY13 release",
+   "quote": "Earnings per share are expected to be in the range of $5.60 to $5.84 per share",
+   "eps_guide": [
+    5.6,
+    5.84
+   ],
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    1.82,
+    1.88
+   ],
+   "display": "for fiscal 2013 the Q1 FY13 release also gives net income $344-356M, EBITDA As Defined $874-902M and the company's adjusted EPS $6.74-6.98 (display only)",
+   "adj_eps_guide": [
+    6.74,
+    6.98
+   ]
+  },
+  {
+   "fy": 2013,
+   "published": "2013-05-07",
+   "source": "TD60",
+   "doc": "Q2 FY13 release",
+   "quote": "Earnings per share are expected to be in the range of $5.29 to $5.51 per share",
+   "eps_guide": [
+    5.29,
+    5.51
+   ],
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    1.84,
+    1.88
+   ],
+   "display": "for fiscal 2013 the Q2 FY13 release also gives net income $326-338M, EBITDA As Defined $878-898M and the company's adjusted EPS $6.83-7.05 (display only)",
+   "adj_eps_guide": [
+    6.83,
+    7.05
+   ]
+  },
+  {
+   "fy": 2013,
+   "published": "2013-08-06",
+   "source": "TD66",
+   "doc": "Q3 FY13 release",
+   "quote": "Earnings per share are expected to be in the range of $2.28 to $2.40 per share",
+   "eps_guide": null,
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    1.907,
+    1.927
+   ],
+   "display": "for fiscal 2013 the Q3 FY13 release also gives net income $297-303M, EBITDA As Defined $890-900M and the company's adjusted EPS $6.74-6.86 (display only)",
+   "adj_eps_guide": [
+    6.74,
+    6.86
+   ],
+   "eps_void": "the range of $2.28 to $2.40 is after dividend equivalents to option holders on two special dividends: under half of the $5.44 a share that its own net income range gives, so it is read as no guide",
+   "eps_as_published": [
+    2.28,
+    2.4
+   ]
+  },
+  {
+   "fy": 2014,
+   "published": "2013-11-14",
+   "source": "TD68",
+   "doc": "Q4 FY13 release",
+   "quote": "Earnings per share are expected to be in the range of $6.16 to $6.48 per share",
+   "eps_guide": [
+    6.16,
+    6.48
+   ],
+   "eps_guide_note": "GAAP diluted",
+   "rev_guide_usd_b": [
+    2.155,
+    2.215
+   ],
+   "display": "for fiscal 2014 the Q4 FY13 release also gives net income $372-390M, EBITDA As Defined $1004-1032M and the company's adjusted EPS $7.00-7.32 (display only)",
+   "adj_eps_guide": [
+    7.0,
+    7.32
+   ]
+  }
+ ],
+ "one_off_tests": [
+  {
+   "fy": 2010,
+   "published": "2010-11-16",
+   "source": "TD30",
+   "eps": 2.52,
+   "items": {
+    "dividend equivalents": 0.57
+   },
+   "share_of_eps_without_them": 0.816,
+   "excluded": false
+  },
+  {
+   "fy": 2011,
+   "published": "2011-11-17",
+   "source": "TD44",
+   "eps": 2.8,
+   "items": {
+    "refinancing costs": 0.9,
+    "dividend equivalents": 0.05
+   },
+   "share_of_eps_without_them": 0.747,
+   "excluded": false
+  },
+  {
+   "fy": 2012,
+   "published": "2012-11-15",
+   "source": "TD54",
+   "eps": 5.97,
+   "items": {
+    "dividend equivalents": 0.06
+   },
+   "share_of_eps_without_them": 0.99,
+   "excluded": false
+  },
+  {
+   "fy": 2013,
+   "published": "2013-11-14",
+   "source": "TD68",
+   "eps": 2.39,
+   "items": {
+    "dividend equivalents": 3.11,
+    "refinancing costs": 0.37
+   },
+   "share_of_eps_without_them": 0.407,
+   "excluded": true
+  }
+ ],
+ "guide_tests": [
+  {
+   "fy": 2010,
+   "published": "2010-02-10",
+   "source": "TD24",
+   "eps_mid": 2.22,
+   "net_income_mid_m": 148.0,
+   "shares_m": 53.0,
+   "eps_over_net_income_a_share": 0.795,
+   "void": false
+  },
+  {
+   "fy": 2010,
+   "published": "2010-05-10",
+   "source": "TD26",
+   "eps_mid": 2.3,
+   "net_income_mid_m": 152.5,
+   "shares_m": 53.0,
+   "eps_over_net_income_a_share": 0.799,
+   "void": false
+  },
+  {
+   "fy": 2010,
+   "published": "2010-08-10",
+   "source": "TD28",
+   "eps_mid": 2.42,
+   "net_income_mid_m": 159.0,
+   "shares_m": 53.0,
+   "eps_over_net_income_a_share": 0.807,
+   "void": false
+  },
+  {
+   "fy": 2011,
+   "published": "2010-12-13",
+   "source": "TD33",
+   "eps_mid": 2.37,
+   "net_income_mid_m": 130.0,
+   "shares_m": 53.5,
+   "eps_over_net_income_a_share": 0.975,
+   "void": false
+  },
+  {
+   "fy": 2011,
+   "published": "2011-02-07",
+   "source": "TD36",
+   "eps_mid": 2.275,
+   "net_income_mid_m": 124.5,
+   "shares_m": 53.5,
+   "eps_over_net_income_a_share": 0.978,
+   "void": false
+  },
+  {
+   "fy": 2011,
+   "published": "2011-05-10",
+   "source": "TD39",
+   "eps_mid": 2.835,
+   "net_income_mid_m": 154.0,
+   "shares_m": 53.5,
+   "eps_over_net_income_a_share": 0.985,
+   "void": false
+  },
+  {
+   "fy": 2011,
+   "published": "2011-08-09",
+   "source": "TD41",
+   "eps_mid": 3.02,
+   "net_income_mid_m": 164.0,
+   "shares_m": 53.5,
+   "eps_over_net_income_a_share": 0.985,
+   "void": false
+  },
+  {
+   "fy": 2012,
+   "published": "2011-11-17",
+   "source": "TD44",
+   "eps_mid": 5.11,
+   "net_income_mid_m": 278.0,
+   "shares_m": 53.9,
+   "eps_over_net_income_a_share": 0.991,
+   "void": false
+  },
+  {
+   "fy": 2012,
+   "published": "2012-02-07",
+   "source": "TD47",
+   "eps_mid": 5.32,
+   "net_income_mid_m": 290.0,
+   "shares_m": 53.9,
+   "eps_over_net_income_a_share": 0.989,
+   "void": false
+  },
+  {
+   "fy": 2012,
+   "published": "2012-05-08",
+   "source": "TD48",
+   "eps_mid": 5.645,
+   "net_income_mid_m": 307.0,
+   "shares_m": 53.9,
+   "eps_over_net_income_a_share": 0.991,
+   "void": false
+  },
+  {
+   "fy": 2012,
+   "published": "2012-08-07",
+   "source": "TD49",
+   "eps_mid": 5.93,
+   "net_income_mid_m": 322.5,
+   "shares_m": 53.9,
+   "eps_over_net_income_a_share": 0.991,
+   "void": false
+  },
+  {
+   "fy": 2013,
+   "published": "2012-11-15",
+   "source": "TD54",
+   "eps_mid": 5.66,
+   "net_income_mid_m": 348.0,
+   "shares_m": 54.5,
+   "eps_over_net_income_a_share": 0.886,
+   "void": false
+  },
+  {
+   "fy": 2013,
+   "published": "2013-02-04",
+   "source": "TD57",
+   "eps_mid": 5.72,
+   "net_income_mid_m": 350.0,
+   "shares_m": 54.5,
+   "eps_over_net_income_a_share": 0.891,
+   "void": false
+  },
+  {
+   "fy": 2013,
+   "published": "2013-05-07",
+   "source": "TD60",
+   "eps_mid": 5.4,
+   "net_income_mid_m": 332.0,
+   "shares_m": 54.5,
+   "eps_over_net_income_a_share": 0.886,
+   "void": false
+  },
+  {
+   "fy": 2013,
+   "published": "2013-08-06",
+   "source": "TD66",
+   "eps_mid": 2.34,
+   "net_income_mid_m": 300.0,
+   "shares_m": 55.1,
+   "eps_over_net_income_a_share": 0.43,
+   "void": true
+  },
+  {
+   "fy": 2014,
+   "published": "2013-11-14",
+   "source": "TD68",
+   "eps_mid": 6.32,
+   "net_income_mid_m": 381.0,
+   "shares_m": 57.2,
+   "eps_over_net_income_a_share": 0.949,
+   "void": false
+  }
+ ],
+ "special_dividends": [
+  {
+   "published": "2009-10-07",
+   "source": "TD20",
+   "amount": 7.65,
+   "month": "October 2009"
+  },
+  {
+   "published": "2012-10-16",
+   "source": "TD52",
+   "amount": 12.85,
+   "month": "October 2012"
+  },
+  {
+   "published": "2013-07-03",
+   "source": "TD65",
+   "amount": 22.0,
+   "month": "July 2013"
+  }
+ ],
+ "theme_readings": [
+  {
+   "theme": "CLOUD",
+   "published": "2011-11-18",
+   "source": "TD45",
+   "reading": "out of scope",
+   "why": "the 10-K names no cloud computing, and the company sells aircraft components"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2012-11-16",
+   "source": "TD55",
+   "reading": "out of scope",
+   "why": "the 10-K names no cloud computing, and the company sells aircraft components"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2013-11-15",
+   "source": "TD69",
+   "reading": "out of scope",
+   "why": "the 10-K names no cloud computing, and the company sells aircraft components"
+  }
+ ],
+ "recast_year_ago": [
+  {
+   "quarter": "Q1 FY09",
+   "source": "TD24",
+   "published": "2010-02-10",
+   "own_release_and_recast": {
+    "eps_q": [
+     0.78,
+     0.75
+    ],
+    "dil_sh_k": [
+     50537.0,
+     52809.0
+    ],
+    "adj_eps_q": [
+     0.82,
+     0.78
+    ]
+   }
+  },
+  {
+   "quarter": "Q2 FY09",
+   "source": "TD26",
+   "published": "2010-05-10",
+   "own_release_and_recast": {
+    "eps_q": [
+     0.8,
+     0.77
+    ],
+    "dil_sh_k": [
+     50217.0,
+     52389.0
+    ],
+    "adj_eps_q": [
+     0.85,
+     0.81
+    ]
+   }
+  },
+  {
+   "quarter": "Q3 FY09",
+   "source": "TD28",
+   "published": "2010-08-10",
+   "own_release_and_recast": {
+    "eps_q": [
+     0.82,
+     0.79
+    ],
+    "dil_sh_k": [
+     50320.0,
+     52384.0
+    ],
+    "adj_eps_q": [
+     0.87,
+     0.83
+    ]
+   }
+  },
+  {
+   "quarter": "Q4 FY09",
+   "source": "TD30",
+   "published": "2010-11-16",
+   "own_release_and_recast": {
+    "eps_q": [
+     0.82,
+     0.79
+    ],
+    "dil_sh_k": [
+     50752.0,
+     52572.0
+    ],
+    "adj_eps_q": [
+     0.89,
+     0.86
+    ]
+   }
+  },
+  {
+   "quarter": "Q1 FY11",
+   "source": "TD47",
+   "published": "2012-02-07",
+   "own_release_and_recast": {
+    "sales_k": [
+     240046.0,
+     233552.0
+    ],
+    "gp_k": [
+     127732.0,
+     127146.0
+    ],
+    "int_k": [
+     32554.0,
+     32556.0
+    ],
+    "ebitda_k": [
+     111345.0,
+     110568.0
+    ],
+    "ni_k": [
+     -7347.0,
+     -7358.0
+    ],
+    "adj_eps_q": [
+     0.89,
+     0.86
+    ]
+   }
+  },
+  {
+   "quarter": "Q2 FY11",
+   "source": "TD48",
+   "published": "2012-05-08",
+   "own_release_and_recast": {
+    "sales_k": [
+     311345.0,
+     304307.0
+    ],
+    "gp_k": [
+     158556.0,
+     157874.0
+    ],
+    "ebitda_k": [
+     146739.0,
+     146056.0
+    ],
+    "adj_eps_q": [
+     0.97,
+     0.96
+    ]
+   }
   }
  ],
  "rule_t": {
