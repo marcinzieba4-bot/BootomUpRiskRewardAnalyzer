@@ -7,7 +7,7 @@ model dated before its publication changes, and whether the first weekly date on
 
 A print's control alters its net operating revenues and re-derives its rates (build_ko.py's check_print re-derives them from the raw
 figures), a Q4 print's also its full-year EPS; a vintage's last-year EPS, an outlook sentence, a deal's text and a dividend record's rate
-and a split's label are altered as they stand.
+a split's label and a theme event's quotation are altered as they stand.
 """
 import contextlib, copy, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -78,6 +78,10 @@ for i, x in enumerate(facts0.get("splits", [])):
     if inside(x):
         C.append((f"split record of {x['published']}, effective {x['effective']}", x["published"],
                   lambda f, i=i: f["splits"][i].update(label=f["splits"][i]["label"] + " CTRL")))
+for i, x in enumerate(facts0.get("events", [])):      # (2022-2026) a theme's company evidence
+    if inside(x):
+        C.append((f"{x['theme']} event of {x['published']} ({x['doc']})", x["published"],
+                  lambda f, i=i: f["events"][i].update(risk_quote=f["events"][i]["risk_quote"] + " CTRL")))
 base = build_all(facts0)
 
 

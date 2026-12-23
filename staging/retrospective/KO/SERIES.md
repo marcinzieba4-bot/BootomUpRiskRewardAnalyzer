@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $57.73 | Coca-Cola Q3 2021 results | 2.50 | -1.30 | 2.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.7% | +2.9pp | +4.0% | ✗ |
 | 2021-12-23 | $58.22 | Coca-Cola Q3 2021 results | 2.50 | -1.27 | 3.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.4% | +3.0pp | +3.0% | ✗ |
 | 2021-12-31 | $59.21 | Coca-Cola Q3 2021 results | 2.50 | -1.27 | 3.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.6% | +2.8pp | +1.1% | ✗ |
+| 2022-01-07 | $60.33 | Coca-Cola Q3 2021 results | 2.50 | -1.27 | 4.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.9% | +1.7pp | -0.8% | ✗ |
+| 2022-01-14 | $61.39 | Coca-Cola Q3 2021 results | 2.50 | -1.25 | 4.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.2% | -1.1pp | -2.6% | ✓ |
+| 2022-01-21 | $60.45 | Coca-Cola Q3 2021 results | 2.50 | -1.25 | 3.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.9% | -8.2pp | -1.1% | ✓ |
+| 2022-01-28 | $60.84 | Coca-Cola Q3 2021 results | 2.50 | -1.25 | 4.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.5% | -9.7pp | -1.8% | ✓ |
+| 2022-02-04 | $60.96 | Coca-Cola Q3 2021 results | 2.50 | -1.30 | 4.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.2% | -7.8pp | -2.0% | ✓ |
+| 2022-02-11 | $60.29 | Coca-Cola Q4 2021 results | 2.25 | -1.17 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +4.8% | -12.0pp | -0.9% | ✓ |
+| 2022-02-18 | $62.54 | Coca-Cola Q4 2021 results | 2.25 | -1.56 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.7% | -17.3pp | -4.5% | ✓ |
+| 2022-02-25 | $62.85 | Coca-Cola Q4 2021 results | 2.25 | -1.56 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.1% | -15.9pp | -4.9% | ✓ |
+| 2022-03-04 | $62.57 | Coca-Cola Q4 2021 results | 2.25 | -1.40 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.3% | -20.2pp | -4.5% | ✓ |
+| 2022-03-11 | $57.92 | Coca-Cola Q4 2021 results | 2.25 | -0.75 | 1.38x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +10.2% | -14.6pp | +3.2% | ✓ |
+| 2022-03-18 | $60.10 | Coca-Cola Q4 2021 results | 2.25 | -1.11 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +6.1% | -12.2pp | -0.5% | ✓ |
+| 2022-03-25 | $61.53 | Coca-Cola Q4 2021 results | 2.25 | -1.38 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.1% | -13.6pp | -2.8% | ✓ |
+| 2022-04-01 | $62.87 | Coca-Cola Q4 2021 results | 2.25 | -1.40 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.3% | -15.9pp | -5.0% | ✓ |
+| 2022-04-08 | $63.83 | Coca-Cola Q4 2021 results | 2.25 | -1.44 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.4% | -20.3pp | -6.5% | ✓ |
+| 2022-04-14 | $65.02 | Coca-Cola Q4 2021 results | 2.25 | -1.42 | 2.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.8% | -24.5pp | -8.3% | ✓ |
+| 2022-04-22 | $65.25 | Coca-Cola Q4 2021 results | 2.25 | -1.42 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.6% | -22.0pp | -8.8% | ✓ |
+| 2022-04-26 | $65.05 | Coca-Cola Q1 2022 results | 2.95 | +0.43 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +0.5% | -24.8pp | -8.5% | ✗ |
+| 2022-05-06 | $64.74 | Coca-Cola Q1 2022 results | 2.95 | +0.46 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +1.9% | -26.8pp | -8.2% | ✗ |
+| 2022-05-13 | $65.72 | Coca-Cola Q1 2022 results | 2.95 | +0.38 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.3% | -30.7pp | -9.6% | ✗ |
+| 2022-05-20 | $60.98 | Coca-Cola Q1 2022 results | 2.95 | +0.80 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +8.6% | -30.8pp | -2.5% | ✗ |
+| 2022-05-27 | $64.68 | Coca-Cola Q1 2022 results | 2.95 | +0.48 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +1.5% | -29.2pp | -8.1% | ✗ |
+| 2022-06-03 | $62.97 | Coca-Cola Q1 2022 results | 2.95 | +0.64 | 1.04x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +5.7% | -26.0pp | -5.5% | ✗ |
+| 2022-06-10 | $61.41 | Coca-Cola Q1 2022 results | 2.95 | +0.78 | 0.93x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.5% | -31.3pp | -3.0% | ✗ |
+| 2022-06-17 | $59.43 | Coca-Cola Q1 2022 results | 2.95 | +0.98 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.6% | -41.1pp | +0.3% | ✗ |
+| 2022-06-24 | $63.04 | Coca-Cola Q1 2022 results | 2.95 | +0.64 | 1.03x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +7.3% | -35.2pp | -5.4% | ✗ |
+| 2022-07-01 | $64.38 | Coca-Cola Q1 2022 results | 2.95 | +0.52 | 1.13x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +4.0% | -42.5pp | -7.3% | ✗ |
+| 2022-07-08 | $63.14 | Coca-Cola Q1 2022 results | 2.95 | +0.64 | 1.03x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +5.6% | -40.7pp | -5.4% | ✗ |
+| 2022-07-15 | $62.50 | Coca-Cola Q1 2022 results | 2.95 | +0.70 | 0.98x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +7.4% | -41.9pp | -4.3% | ✗ |
+| 2022-07-22 | $61.59 | Coca-Cola Q1 2022 results | 2.95 | +0.78 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +11.2% | -32.6pp | -2.8% | ✗ |
+| 2022-07-27 | $63.01 | Coca-Cola Q2 2022 results | 2.30 | -0.15 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +12.3% | -26.8pp | -4.9% | ✗ |
+| 2022-08-05 | $63.38 | Coca-Cola Q2 2022 results | 2.30 | -0.19 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +13.3% | -15.1pp | -5.2% | ✗ |
+| 2022-08-12 | $63.70 | Coca-Cola Q2 2022 results | 2.30 | -0.22 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.8% | -15.2pp | -5.5% | ✗ |
+| 2022-08-19 | $65.17 | Coca-Cola Q2 2022 results | 2.30 | -0.44 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +11.5% | -24.2pp | -7.3% | ✗ |
+| 2022-08-26 | $63.11 | Coca-Cola Q2 2022 results | 2.30 | -0.15 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +18.1% | -23.6pp | -4.0% | ✗ |
+| 2022-09-02 | $61.15 | Coca-Cola Q2 2022 results | 2.30 | +0.04 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.5% | -22.6pp | -0.6% | ✗ |
+| 2022-09-09 | $62.32 | Coca-Cola Q2 2022 results | 2.30 | -0.06 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +21.2% | -16.5pp | -2.1% | ✗ |
+| 2022-09-16 | $59.54 | Coca-Cola Q2 2022 results | 2.30 | +0.19 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.4% | -21.7pp | +2.9% | ✗ |
+| 2022-09-23 | $58.60 | Coca-Cola Q2 2022 results | 2.30 | +0.30 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +28.8% | -29.7pp | +5.0% | ✗ |
+| 2022-09-30 | $56.02 | Coca-Cola Q2 2022 results | 2.30 | +0.61 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.9% | -29.5pp | +10.4% | ✓ |
+| 2022-10-07 | $54.51 | Coca-Cola Q2 2022 results | 2.30 | +0.72 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.5% | -26.8pp | +14.1% | ✓ |
+| 2022-10-14 | $54.98 | Coca-Cola Q2 2022 results | 2.30 | +0.69 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.7% | -32.4pp | +13.7% | ✓ |
+| 2022-10-21 | $55.96 | Coca-Cola Q2 2022 results | 2.30 | +0.61 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.8% | -28.8pp | +12.3% | ✗ |
+| 2022-10-26 | $59.39 | Coca-Cola Q3 2022 results | 2.65 | +0.57 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +19.0% | -36.1pp | +6.1% | ✗ |
+| 2022-11-04 | $59.26 | Coca-Cola Q3 2022 results | 2.65 | +0.59 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +16.2% | -38.8pp | +6.7% | ✗ |
+| 2022-11-11 | $61.32 | Coca-Cola Q3 2022 results | 2.65 | +0.39 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +9.4% | -44.2pp | +3.4% | ✗ |
+| 2022-11-18 | $61.14 | Coca-Cola Q3 2022 results | 2.65 | +0.40 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +7.3% | -44.6pp | +3.8% | ✗ |
+| 2022-11-25 | $62.69 | Coca-Cola Q3 2022 results | 2.65 | +0.25 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +8.7% | -43.2pp | +1.4% | ✗ |
+| 2022-12-02 | $64.35 | Coca-Cola Q3 2022 results | 2.65 | +0.08 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +4.8% | -46.9pp | -1.0% | ✗ |
+| 2022-12-09 | $63.14 | Coca-Cola Q3 2022 results | 2.65 | +0.21 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +5.1% | -52.1pp | +1.0% | ✗ |
+| 2022-12-16 | $62.75 | Coca-Cola Q3 2022 results | 2.65 | +0.27 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +5.7% | -55.7pp | +1.7% | ✗ |
+| 2022-12-23 | $63.82 | Coca-Cola Q3 2022 results | 2.65 | +0.15 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +3.7% | -55.2pp | +0.2% | ✗ |
+| 2022-12-30 | $63.61 | Coca-Cola Q3 2022 results | 2.65 | +0.18 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +3.5% | -53.9pp | +0.6% | ✗ |
+| 2023-01-06 | $63.40 | Coca-Cola Q3 2022 results | 2.65 | +0.21 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +1.9% | -55.1pp | +1.0% | ✗ |
+| 2023-01-13 | $61.43 | Coca-Cola Q3 2022 results | 2.65 | +0.40 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +6.5% | -42.8pp | +4.3% | ✗ |
+| 2023-01-20 | $60.08 | Coca-Cola Q3 2022 results | 2.65 | +0.54 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +10.7% | -43.7pp | +6.7% | ✗ |
+| 2023-01-27 | $60.49 | Coca-Cola Q3 2022 results | 2.65 | +0.50 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +11.8% | -39.3pp | +6.1% | ✗ |
+| 2023-02-03 | $59.83 | Coca-Cola Q3 2022 results | 2.65 | +0.58 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +12.2% | -36.1pp | +7.3% | ✗ |
+| 2023-02-10 | $59.62 | Coca-Cola Q3 2022 results | 2.65 | +0.60 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +14.6% | -37.0pp | +7.8% | ✗ |
+| 2023-02-15 | $59.59 | Coca-Cola Q4 2022 results | 2.40 | -0.06 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +21.9% | -28.7pp | +8.1% | ✗ |
+| 2023-02-24 | $59.84 | Coca-Cola Q4 2022 results | 2.40 | -0.09 | 1.08x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +24.3% | -29.8pp | +8.0% | ✗ |
+| 2023-03-03 | $59.44 | Coca-Cola Q4 2022 results | 2.40 | -0.04 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +28.0% | -19.8pp | +9.1% | ✗ |
+| 2023-03-10 | $59.21 | Coca-Cola Q4 2022 results | 2.40 | -0.01 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +27.1% | -21.8pp | +9.9% | ✗ |
+| 2023-03-17 | $60.02 | Coca-Cola Q4 2022 results | 2.40 | -0.11 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.2% | -25.3pp | +8.7% | ✗ |
+| 2023-03-24 | $60.90 | Coca-Cola Q4 2022 results | 2.40 | -0.28 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +19.5% | -29.1pp | +7.4% | ✗ |
+| 2023-03-31 | $62.03 | Coca-Cola Q4 2022 results | 2.40 | -0.58 | 1.29x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +19.6% | -19.5pp | +5.7% | ✓ |
+| 2023-04-06 | $62.84 | Coca-Cola Q4 2022 results | 2.40 | -0.74 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +17.4% | -9.5pp | +4.7% | ✓ |
+| 2023-04-14 | $63.05 | Coca-Cola Q4 2022 results | 2.40 | -0.79 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +21.0% | -13.1pp | +4.8% | ✓ |
+| 2023-04-21 | $64.05 | Coca-Cola Q4 2022 results | 2.40 | -0.95 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +19.6% | -8.4pp | +3.5% | ✓ |
+| 2023-04-25 | $63.85 | Coca-Cola Q1 2023 results | 2.15 | -1.52 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.6% | -20.4pp | +4.1% | ✓ |
+| 2023-05-05 | $64.02 | Coca-Cola Q1 2023 results | 2.15 | -1.52 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.0% | -22.0pp | +4.2% | ✓ |
+| 2023-05-12 | $64.11 | Coca-Cola Q1 2023 results | 2.15 | -1.55 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.4% | -30.6pp | +4.3% | ✓ |
+| 2023-05-19 | $62.83 | Coca-Cola Q1 2023 results | 2.15 | -1.52 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.6% | -24.8pp | +6.7% | ✓ |
+| 2023-05-26 | $60.26 | Coca-Cola Q1 2023 results | 2.15 | -1.23 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +25.5% | -15.7pp | +11.5% | ✓ |
+| 2023-06-02 | $61.16 | Coca-Cola Q1 2023 results | 2.15 | -1.49 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.0% | -17.8pp | +10.2% | ✓ |
+| 2023-06-09 | $60.47 | Coca-Cola Q1 2023 results | 2.15 | -1.29 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +25.0% | -17.7pp | +11.7% | ✓ |
+| 2023-06-16 | $61.67 | Coca-Cola Q1 2023 results | 2.15 | -1.63 | 1.63x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.6% | -19.3pp | +9.8% | ✓ |
+| 2023-06-23 | $61.20 | Coca-Cola Q1 2023 results | 2.15 | -1.46 | 1.54x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.3% | -21.5pp | +10.8% | ✓ |
+| 2023-06-30 | $60.22 | Coca-Cola Q1 2023 results | 2.15 | -1.22 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +23.9% | -18.6pp | +12.8% | ✓ |
+| 2023-07-07 | $59.76 | Coca-Cola Q1 2023 results | 2.15 | -1.11 | 1.33x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +25.3% | -19.4pp | +13.9% | ✓ |
+| 2023-07-14 | $60.90 | Coca-Cola Q1 2023 results | 2.15 | -1.39 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +20.4% | -21.7pp | +12.0% | ✓ |
+| 2023-07-21 | $62.44 | Coca-Cola Q1 2023 results | 2.15 | -1.49 | 1.73x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.4% | -23.7pp | +9.4% | ✓ |
+| 2023-07-27 | $62.44 | Coca-Cola Q2 2023 results | 2.30 | -1.34 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.0% | -26.9pp | +9.5% | ✓ |
+| 2023-08-04 | $60.71 | Coca-Cola Q2 2023 results | 2.30 | -1.30 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.0% | -24.4pp | +12.6% | ✓ |
+| 2023-08-11 | $61.17 | Coca-Cola Q2 2023 results | 2.30 | -1.31 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.0% | -23.8pp | +11.8% | ✓ |
+| 2023-08-18 | $60.95 | Coca-Cola Q2 2023 results | 2.30 | -1.30 | 1.60x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.8% | -30.8pp | +12.3% | ✓ |
+| 2023-08-25 | $60.39 | Coca-Cola Q2 2023 results | 2.30 | -1.28 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +20.6% | -28.6pp | +13.4% | ✓ |
+| 2023-09-01 | $59.31 | Coca-Cola Q2 2023 results | 2.30 | -1.04 | 1.35x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +22.9% | -23.2pp | +15.3% | ✓ |
+| 2023-09-08 | $58.33 | Coca-Cola Q2 2023 results | 2.30 | -0.83 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +22.3% | -26.5pp | +17.2% | ✓ |
+| 2023-09-15 | $57.94 | Coca-Cola Q2 2023 results | 2.30 | -0.75 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +21.1% | -30.8pp | +17.8% | ✓ |
+| 2023-09-22 | $57.60 | Coca-Cola Q2 2023 results | 2.30 | -0.68 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +21.8% | -36.5pp | +18.3% | ✓ |
+| 2023-09-29 | $55.98 | Coca-Cola Q2 2023 results | 2.30 | -0.20 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +25.0% | -33.6pp | +21.6% | ✗ |
+| 2023-10-06 | $53.14 | Coca-Cola Q2 2023 results | 2.30 | +0.25 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.8% | -27.9pp | +27.9% | ✗ |
+| 2023-10-13 | $52.89 | Coca-Cola Q2 2023 results | 2.30 | +0.27 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +33.7% | -23.2pp | +28.4% | ✓ |
+| 2023-10-20 | $54.57 | Coca-Cola Q2 2023 results | 2.30 | +0.05 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +32.6% | -30.1pp | +24.3% | ✓ |
+| 2023-10-25 | $56.12 | Coca-Cola Q3 2023 results | 2.35 | -0.20 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +31.2% | -34.4pp | +21.0% | ✗ |
+| 2023-11-03 | $56.74 | Coca-Cola Q3 2023 results | 2.35 | -0.40 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +26.7% | -33.8pp | +19.8% | ✗ |
+| 2023-11-10 | $56.72 | Coca-Cola Q3 2023 results | 2.35 | -0.40 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.3% | -26.6pp | +20.0% | ✗ |
+| 2023-11-17 | $57.26 | Coca-Cola Q3 2023 results | 2.35 | -0.54 | 1.07x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +30.3% | -20.5pp | +19.2% | ✓ |
+| 2023-11-24 | $58.57 | Coca-Cola Q3 2023 results | 2.35 | -0.83 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +30.6% | -19.4pp | +16.8% | ✓ |
+| 2023-12-01 | $58.64 | Coca-Cola Q3 2023 results | 2.35 | -0.84 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +29.5% | -21.8pp | +16.9% | ✓ |
+| 2023-12-08 | $58.61 | Coca-Cola Q3 2023 results | 2.35 | -0.83 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +26.7% | -25.0pp | +17.2% | ✓ |
+| 2023-12-15 | $58.60 | Coca-Cola Q3 2023 results | 2.35 | -0.83 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +27.9% | -19.8pp | +17.5% | ✓ |
+| 2023-12-22 | $58.32 | Coca-Cola Q3 2023 results | 2.35 | -0.76 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +27.2% | -20.4pp | +18.3% | ✓ |
+| 2023-12-29 | $58.93 | Coca-Cola Q3 2023 results | 2.35 | -0.90 | 1.25x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +25.8% | -21.9pp | +17.3% | ✓ |
+| 2024-01-05 | $59.67 | Coca-Cola Q3 2023 results | 2.35 | -1.07 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +20.5% | -29.5pp | +16.0% | ✓ |
+| 2024-01-12 | $60.39 | Coca-Cola Q3 2023 results | 2.35 | -1.23 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +23.3% | -25.5pp | +14.8% | ✓ |
+| 2024-01-19 | $59.83 | Coca-Cola Q3 2023 results | 2.35 | -1.11 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.4% | -22.0pp | +16.2% | ✓ |
+| 2024-01-26 | $59.37 | Coca-Cola Q3 2023 results | 2.35 | -0.99 | 1.30x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +28.9% | -16.1pp | +17.4% | ✓ |
+| 2024-02-02 | $60.54 | Coca-Cola Q3 2023 results | 2.35 | -1.24 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +31.0% | -12.6pp | +15.5% | ✓ |
+| 2024-02-09 | $59.56 | Coca-Cola Q3 2023 results | 2.35 | -1.03 | 1.33x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +37.6% | -3.7pp | +17.9% | ✗ |
+| 2024-02-14 | $59.29 | Coca-Cola Q4 2023 results | 2.50 | +0.55 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +39.4% | -0.2pp | +18.7% | ✓ |
+| 2024-02-23 | $61.20 | Coca-Cola Q4 2023 results | 2.50 | +0.33 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +38.1% | +0.9pp | +15.3% | ✓ |
+| 2024-03-01 | $59.53 | Coca-Cola Q4 2023 results | 2.50 | +0.53 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +43.7% | +7.1pp | +18.8% | ✓ |
+| 2024-03-08 | $59.52 | Coca-Cola Q4 2023 results | 2.50 | +0.53 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.1% | +1.9pp | +19.1% | ✓ |
+| 2024-03-15 | $59.88 | Coca-Cola Q4 2023 results | 2.50 | +0.50 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +35.9% | +3.5pp | +18.6% | ✓ |
+| 2024-03-22 | $60.49 | Coca-Cola Q4 2023 results | 2.50 | +0.42 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.2% | +3.0pp | +17.6% | ✓ |
+| 2024-03-28 | $61.18 | Coca-Cola Q4 2023 results | 2.50 | +0.33 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.3% | +6.3pp | +16.5% | ✓ |
+| 2024-04-05 | $59.51 | Coca-Cola Q4 2023 results | 2.50 | +0.53 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +35.7% | +6.4pp | +19.9% | ✓ |
+| 2024-04-12 | $58.28 | Coca-Cola Q4 2023 results | 2.50 | +0.65 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.8% | +4.0pp | +22.6% | ✓ |
+| 2024-04-19 | $60.17 | Coca-Cola Q4 2023 results | 2.50 | +0.46 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +32.6% | -13.8pp | +18.9% | ✓ |
+| 2024-04-26 | $61.74 | Coca-Cola Q4 2023 results | 2.50 | +0.26 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.6% | -12.7pp | +16.0% | ✗ |
+| 2024-05-01 | $61.93 | Coca-Cola Q1 2024 results | 1.85 | -0.69 | 0.82x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +33.4% | -13.6pp | +15.8% | ✗ |
+| 2024-05-10 | $63.26 | Coca-Cola Q1 2024 results | 1.85 | -1.00 | 0.94x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +30.3% | -14.1pp | +13.6% | ✓ |
+| 2024-05-17 | $63.03 | Coca-Cola Q1 2024 results | 1.85 | -0.95 | 0.92x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +34.6% | -7.7pp | +14.3% | ✗ |
+| 2024-05-24 | $62.00 | Coca-Cola Q1 2024 results | 1.85 | -0.71 | 0.83x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +37.9% | -5.7pp | +16.5% | ✗ |
+| 2024-05-31 | $62.93 | Coca-Cola Q1 2024 results | 1.85 | -0.94 | 0.91x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +31.9% | -14.3pp | +15.0% | ✓ |
+| 2024-06-07 | $63.91 | Coca-Cola Q1 2024 results | 1.85 | -1.12 | 1.00x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +30.7% | -10.2pp | +13.5% | ✓ |
+| 2024-06-14 | $62.55 | Coca-Cola Q1 2024 results | 1.85 | -0.85 | 0.87x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +37.7% | -1.6pp | +16.3% | ✗ |
+| 2024-06-21 | $62.77 | Coca-Cola Q1 2024 results | 1.85 | -0.90 | 0.89x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +33.0% | -6.9pp | +16.2% | ✗ |
+| 2024-06-28 | $63.65 | Coca-Cola Q1 2024 results | 1.85 | -1.08 | 0.97x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +36.2% | -0.4pp | +14.9% | ✗ |
+| 2024-07-05 | $63.76 | Coca-Cola Q1 2024 results | 1.85 | -1.09 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +38.3% | +1.4pp | +15.0% | ✗ |
+| 2024-07-12 | $63.70 | Coca-Cola Q1 2024 results | 1.85 | -1.08 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +37.5% | +0.0pp | +15.5% | ✗ |
+| 2024-07-19 | $65.29 | Coca-Cola Q1 2024 results | 1.85 | -1.35 | 1.14x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.2% | -6.9pp | +13.1% | ✓ |
+| 2024-07-24 | $65.81 | Coca-Cola Q2 2024 results | 2.35 | -0.86 | 1.12x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +31.2% | -8.1pp | +12.6% | ✓ |
+| 2024-08-02 | $69.33 | Coca-Cola Q2 2024 results | 2.35 | -1.28 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.2% | -10.7pp | +7.4% | ✗ |
+| 2024-08-09 | $68.68 | Coca-Cola Q2 2024 results | 2.35 | -1.26 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +32.7% | -15.2pp | +8.9% | ✗ |
+| 2024-08-16 | $69.18 | Coca-Cola Q2 2024 results | 2.35 | -1.27 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +32.7% | -10.0pp | +8.6% | ✗ |
+| 2024-08-23 | $69.79 | Coca-Cola Q2 2024 results | 2.35 | -1.28 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.4% | -2.5pp | +8.2% | ✗ |
+| 2024-08-30 | $72.47 | Coca-Cola Q2 2024 results | 2.35 | -1.32 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.3% | -9.8pp | +4.8% | ✓ |
+| 2024-09-06 | $71.14 | Coca-Cola Q2 2024 results | 2.35 | -1.30 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.5% | -15.7pp | +7.3% | ✓ |
+| 2024-09-13 | $71.41 | Coca-Cola Q2 2024 results | 2.35 | -1.31 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.7% | -9.9pp | +7.4% | ✓ |
+| 2024-09-20 | $71.64 | Coca-Cola Q2 2024 results | 2.35 | -1.31 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.9% | -7.7pp | +7.7% | ✓ |
+| 2024-09-27 | $71.79 | Coca-Cola Q2 2024 results | 2.35 | -1.31 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.0% | -9.5pp | +8.1% | ✓ |
+| 2024-10-04 | $70.17 | Coca-Cola Q2 2024 results | 2.35 | -1.29 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.9% | -9.0pp | +11.1% | ✓ |
+| 2024-10-11 | $69.57 | Coca-Cola Q2 2024 results | 2.35 | -1.27 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.5% | -4.4pp | +12.7% | ✗ |
+| 2024-10-18 | $70.44 | Coca-Cola Q2 2024 results | 2.35 | -1.29 | 1.72x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.1% | +6.0pp | +12.0% | ✗ |
+| 2024-10-24 | $67.30 | Coca-Cola Q3 2024 results | 1.95 | -1.64 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.9% | +10.1pp | +17.9% | ✗ |
+| 2024-11-01 | $65.01 | Coca-Cola Q3 2024 results | 1.95 | -1.41 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.0% | +16.1pp | +22.7% | ✗ |
+| 2024-11-08 | $63.92 | Coca-Cola Q3 2024 results | 1.95 | -1.28 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.1% | +30.7pp | +25.7% | ✗ |
+| 2024-11-15 | $61.74 | Coca-Cola Q3 2024 results | 1.95 | -1.02 | 1.12x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +67.4% | +36.1pp | +31.0% | ✗ |
+| 2024-11-22 | $63.92 | Coca-Cola Q3 2024 results | 1.95 | -1.28 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.2% | +39.8pp | +27.3% | ✗ |
+| 2024-11-29 | $64.08 | Coca-Cola Q3 2024 results | 1.95 | -1.31 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.7% | +34.3pp | +27.6% | ✗ |
+| 2024-12-06 | $62.53 | Coca-Cola Q3 2024 results | 1.95 | -1.12 | 1.23x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +59.7% | +37.5pp | +31.5% | ✗ |
+| 2024-12-13 | $63.12 | Coca-Cola Q3 2024 results | 1.95 | -1.20 | 1.31x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.8% | +36.6pp | +31.1% | ✗ |
+| 2024-12-20 | $62.55 | Coca-Cola Q3 2024 results | 1.95 | -1.12 | 1.23x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +55.9% | +30.3pp | +33.1% | ✗ |
+| 2024-12-27 | $62.45 | Coca-Cola Q3 2024 results | 1.95 | -1.11 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +33.7% | - |
+| 2025-01-03 | $61.75 | Coca-Cola Q3 2024 results | 1.95 | -1.02 | 1.12x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +35.5% | - |
+| 2025-01-10 | $61.07 | Coca-Cola Q3 2024 results | 1.95 | -0.93 | 1.04x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +37.6% | - |
+| 2025-01-17 | $62.71 | Coca-Cola Q3 2024 results | 1.95 | -1.15 | 1.25x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +34.4% | - |
+| 2025-01-24 | $61.92 | Coca-Cola Q3 2024 results | 1.95 | -1.05 | 1.14x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +36.5% | - |
+| 2025-01-31 | $63.48 | Coca-Cola Q3 2024 results | 1.95 | -1.23 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +33.5% | - |
+| 2025-02-07 | $63.84 | Coca-Cola Q3 2024 results | 1.95 | -1.27 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +33.0% | - |
+| 2025-02-12 | $68.71 | Coca-Cola Q4 2024 results | 2.65 | -0.96 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +23.8% | - |
+| 2025-02-21 | $71.35 | Coca-Cola Q4 2024 results | 2.65 | -1.01 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.4% | - |
+| 2025-02-28 | $71.21 | Coca-Cola Q4 2024 results | 2.65 | -1.17 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.8% | - |
+| 2025-03-07 | $71.43 | Coca-Cola Q4 2024 results | 2.65 | -1.17 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.7% | - |
+| 2025-03-14 | $69.16 | Coca-Cola Q4 2024 results | 2.65 | -1.13 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +23.9% | - |
+| 2025-03-21 | $68.67 | Coca-Cola Q4 2024 results | 2.65 | -1.11 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +25.1% | - |
+| 2025-03-28 | $70.37 | Coca-Cola Q4 2024 results | 2.65 | -1.15 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +22.5% | - |
+| 2025-04-04 | $69.93 | Coca-Cola Q4 2024 results | 2.65 | -1.14 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +23.6% | - |
+| 2025-04-11 | $71.43 | Coca-Cola Q4 2024 results | 2.65 | -1.17 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +21.4% | - |
+| 2025-04-17 | $73.00 | Coca-Cola Q4 2024 results | 2.65 | -1.18 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.2% | - |
+| 2025-04-25 | $71.91 | Coca-Cola Q4 2024 results | 2.65 | -1.18 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +21.5% | - |
+| 2025-04-30 | $72.55 | Coca-Cola Q1 2025 results | 2.45 | -1.32 | 6.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +20.7% | - |
+| 2025-05-09 | $70.52 | Coca-Cola Q1 2025 results | 2.45 | -1.32 | 3.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +24.7% | - |
+| 2025-05-16 | $72.00 | Coca-Cola Q1 2025 results | 2.45 | -1.35 | 5.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +22.5% | - |
+| 2025-05-23 | $71.77 | Coca-Cola Q1 2025 results | 2.45 | -1.34 | 4.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +23.2% | - |
+| 2025-05-30 | $72.10 | Coca-Cola Q1 2025 results | 2.45 | -1.35 | 5.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +23.0% | - |
+| 2025-06-06 | $71.35 | Coca-Cola Q1 2025 results | 2.45 | -1.30 | 4.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +24.8% | - |
+| 2025-06-13 | $71.02 | Coca-Cola Q1 2025 results | 2.45 | -1.29 | 4.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +25.7% | - |
+| 2025-06-20 | $68.84 | Coca-Cola Q1 2025 results | 2.45 | -1.25 | 2.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +30.1% | - |
+| 2025-06-27 | $70.33 | Coca-Cola Q1 2025 results | 2.45 | -1.28 | 3.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +27.9% | - |
+| 2025-07-03 | $71.35 | Coca-Cola Q1 2025 results | 2.45 | -1.30 | 4.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +26.4% | - |
+| 2025-07-11 | $69.87 | Coca-Cola Q1 2025 results | 2.45 | -1.27 | 3.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.5% | - |
+| 2025-07-18 | $69.85 | Coca-Cola Q1 2025 results | 2.45 | -1.27 | 3.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +30.1% | - |
+| 2025-07-23 | $69.16 | Coca-Cola Q2 2025 results | 2.60 | -1.11 | 3.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +31.8% | - |
+| 2025-08-01 | $68.86 | Coca-Cola Q2 2025 results | 2.60 | -1.10 | 2.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +32.8% | - |
+| 2025-08-08 | $70.34 | Coca-Cola Q2 2025 results | 2.60 | -1.14 | 3.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +30.4% | - |
+| 2025-08-15 | $69.92 | Coca-Cola Q2 2025 results | 2.60 | -1.26 | 3.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +31.5% | - |
+| 2025-08-22 | $70.13 | Coca-Cola Q2 2025 results | 2.60 | -1.26 | 3.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +31.4% | - |
+| 2025-08-29 | $68.99 | Coca-Cola Q2 2025 results | 2.60 | -1.23 | 3.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +33.7% | - |
+| 2025-09-05 | $67.96 | Coca-Cola Q2 2025 results | 2.60 | -1.05 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +36.1% | - |
+| 2025-09-12 | $67.01 | Coca-Cola Q2 2025 results | 2.60 | -1.04 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +38.4% | - |
+| 2025-09-19 | $66.43 | Coca-Cola Q2 2025 results | 2.60 | -1.03 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +40.1% | - |
+| 2025-09-26 | $65.67 | Coca-Cola Q2 2025 results | 2.60 | -0.92 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +42.4% | - |
+| 2025-10-03 | $66.65 | Coca-Cola Q2 2025 results | 2.60 | -1.04 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +41.2% | - |
+| 2025-10-10 | $67.04 | Coca-Cola Q2 2025 results | 2.60 | -1.04 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +41.5% | - |
+| 2025-10-17 | $68.44 | Coca-Cola Q2 2025 results | 2.60 | -1.06 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +39.2% | - |
+| 2025-10-22 | $70.81 | Coca-Cola Q3 2025 results | 2.75 | -0.95 | 3.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +34.7% | - |
+| 2025-10-31 | $68.90 | Coca-Cola Q3 2025 results | 2.75 | -0.90 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +39.2% | - |
+| 2025-11-07 | $70.55 | Coca-Cola Q3 2025 results | 2.75 | -0.94 | 3.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +36.0% | - |
+| 2025-11-14 | $71.16 | Coca-Cola Q3 2025 results | 2.75 | -0.96 | 3.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +34.4% | - |
+| 2025-11-21 | $72.95 | Coca-Cola Q3 2025 results | 2.75 | -0.98 | 4.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +30.3% | - |
+| 2025-11-28 | $73.12 | Coca-Cola Q3 2025 results | 2.75 | -0.98 | 5.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.3% | - |
+| 2025-12-05 | $70.00 | Coca-Cola Q3 2025 results | 2.75 | -0.95 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +34.8% | - |
+| 2025-12-12 | $70.52 | Coca-Cola Q3 2025 results | 2.75 | -0.97 | 3.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +32.1% | - |
+| 2025-12-19 | $70.06 | Coca-Cola Q3 2025 results | 2.75 | -1.08 | 3.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +32.4% | - |
+| 2025-12-26 | $69.87 | Coca-Cola Q3 2025 results | 2.75 | -1.08 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $69.12 | Coca-Cola Q3 2025 results | 2.75 | -1.06 | 2.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $70.51 | Coca-Cola Q3 2025 results | 2.75 | -1.10 | 3.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $70.44 | Coca-Cola Q3 2025 results | 2.75 | -1.10 | 3.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $72.88 | Coca-Cola Q3 2025 results | 2.75 | -1.14 | 4.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $74.81 | Coca-Cola Q3 2025 results | 2.75 | -1.14 | 7.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $79.03 | Coca-Cola Q3 2025 results | 2.75 | -1.14 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-11 | $78.60 | Coca-Cola Q4 2025 results | 1.80 | -1.37 | 1.14x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $79.84 | Coca-Cola Q4 2025 results | 1.80 | -1.50 | 1.26x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $81.56 | Coca-Cola Q4 2025 results | 1.80 | -1.69 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $77.04 | Coca-Cola Q4 2025 results | 1.80 | -1.20 | 1.01x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $77.34 | Coca-Cola Q4 2025 results | 1.80 | -1.25 | 1.04x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $74.75 | Coca-Cola Q4 2025 results | 1.80 | -0.92 | 0.85x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-03-27 | $75.71 | Coca-Cola Q4 2025 results | 1.80 | -1.06 | 0.92x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-04-02 | $76.72 | Coca-Cola Q4 2025 results | 1.80 | -1.19 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $77.47 | Coca-Cola Q4 2025 results | 1.80 | -1.28 | 1.07x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $75.74 | Coca-Cola Q4 2025 results | 1.80 | -1.09 | 0.93x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-04-24 | $76.63 | Coca-Cola Q4 2025 results | 1.80 | -1.21 | 1.00x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-29 | $78.87 | Coca-Cola Q1 2026 results | 2.75 | -0.31 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-05-08 | $78.42 | Coca-Cola Q1 2026 results | 2.75 | -0.25 | 1.08x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-05-15 | $80.82 | Coca-Cola Q1 2026 results | 2.75 | -0.58 | 1.32x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-05-22 | $81.48 | Coca-Cola Q1 2026 results | 2.75 | -0.67 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-05-29 | $79.01 | Coca-Cola Q1 2026 results | 2.75 | -0.35 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-06-05 | $79.48 | Coca-Cola Q1 2026 results | 2.75 | -0.42 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-06-12 | $82.62 | Coca-Cola Q1 2026 results | 2.75 | -0.86 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-06-18 | $79.39 | Coca-Cola Q1 2026 results | 2.75 | -0.44 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-06-26 | $82.63 | Coca-Cola Q1 2026 results | 2.75 | -0.86 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-07-02 | $84.14 | Coca-Cola Q1 2026 results | 2.75 | -0.87 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-07-10 | $83.49 | Coca-Cola Q1 2026 results | 2.75 | -0.86 | 1.67x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-07-17 | $81.56 | Coca-Cola Q1 2026 results | 2.75 | -0.75 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-07-24 | $82.25 | Coca-Cola Q1 2026 results | 2.75 | -0.86 | 1.54x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-07-29 | $89.08 | Coca-Cola Q2 2026 results | 2.65 | -1.24 | 3.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $87.05 | Coca-Cola Q2 2026 results | 2.65 | -1.23 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $87.71 | Coca-Cola Q2 2026 results | 2.65 | -1.24 | 2.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $91.10 | Coca-Cola Q2 2026 results | 2.65 | -1.34 | 4.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $89.66 | Coca-Cola Q2 2026 results | 2.65 | -1.34 | 3.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $88.07 | Coca-Cola Q2 2026 results | 2.65 | -1.24 | 2.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $88.29 | Coca-Cola Q2 2026 results | 2.65 | -1.24 | 3.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $88.25 | Coca-Cola Q2 2026 results | 2.65 | -1.24 | 3.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $87.81 | Coca-Cola Q2 2026 results | 2.65 | -1.24 | 2.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $85.65 | Coca-Cola Q2 2026 results | 2.65 | -1.21 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $88.05 | Coca-Cola Q2 2026 results | 2.65 | -1.24 | 2.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $93.90 | Coca-Cola Q2 2026 results | 2.65 | -1.21 | 6.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $92.71 | Coca-Cola Q2 2026 results | 2.65 | -1.21 | 5.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-28 | $91.73 | Coca-Cola Q3 2026 results | 2.70 | -1.09 | 4.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $95.67 | Coca-Cola Q3 2026 results | 2.70 | -1.09 | 8.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $99.25 | Coca-Cola Q3 2026 results | 2.70 | -1.09 | 31.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $96.99 | Coca-Cola Q3 2026 results | 2.70 | -1.09 | 12.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $97.40 | Coca-Cola Q3 2026 results | 2.70 | -1.09 | 12.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $95.72 | Coca-Cola Q3 2026 results | 2.70 | -1.09 | 8.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $94.18 | Coca-Cola Q3 2026 results | 2.70 | -1.09 | 6.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $93.38 | Coca-Cola Q3 2026 results | 2.70 | -1.09 | 5.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

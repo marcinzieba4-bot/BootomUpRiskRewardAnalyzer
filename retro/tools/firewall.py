@@ -7058,8 +7058,10 @@ try:
                  eps_gaap={**v["eps_gaap"], "2099": 0.01}, kind="CYCLICAL" if v["kind"] == "DURABLE" else "DURABLE", cloud_note="PLANTED",
                  eps_basis={y: "GAAP" for y in v["eps_normalized"]}, eps_company={y: 0.01 for y in v["eps_normalized"]},
                  eps_company_sources=dict(v["eps_sources"]),
-                 theme_notes={t: "PLANTED" for t in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}, recast=False,
-                 eps_excluded={"2099": "PLANTED"})      # (2014-2017; EV, CRYPTO and the excluded year 2018-2021)
+                 theme_notes={t: "PLANTED" for t in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}, recast=False,
+                 eps_excluded={"2099": "PLANTED"})      # (2014-2017; EV, CRYPTO and the excluded year 2018-2021; GENAI and GLP1 2022-2026)
+        f["events"].append({"id": last["source"], "published": later, "source": last["source"], "theme": "GLP1", "kind": "glp1_company_acknowledged", "doc": "PLANTED",
+                            "heading": "PLANTED", "risk_quote": "PLANTED", "risk_short": "PLANTED", "offering": "PLANTED"})      # (2022-2026)
         f["company_names"] = [n for n in f["company_names"] if n["published"] < cutoff] + [
             {"published": later, "effective": later, "company": "PLANTED", "source": last["source"], "quote": "PLANTED"}]
         f["listings"] = [x for x in f["listings"] if x["published"] < cutoff] + [
