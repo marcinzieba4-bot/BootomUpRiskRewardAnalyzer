@@ -32,11 +32,12 @@ _chart, _basis, _seen = T.chart("AMZN"), B.on_basis, {}
 B.retro_tool.chart = lambda symbol: _chart          # one read of the price data for all builds of a process
 
 
-def once(facts, as_of):          # the sheet on the AS_OF share basis, computed once per variant and set of splits in force
-    key = (id(facts), sum(s["effective"] <= as_of for s in facts["splits"]))
-    if key not in _seen:
-        _seen[key] = _basis(facts, as_of)
-    return _seen[key]
+def once(facts, as_of):          # with every split in force, the whole sheet on that basis, computed once per variant (build selects by date)
+    if any(s["effective"] > as_of for s in facts["splits"]):
+        return _basis(facts, as_of)
+    if id(facts) not in _seen:
+        _seen[id(facts)] = _basis(facts, "9999-12-31")
+    return _seen[id(facts)]
 
 
 B.on_basis = once

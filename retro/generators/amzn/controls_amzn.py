@@ -50,11 +50,12 @@ B.retro_tool.chart = lambda symbol: _chart          # one read of the price data
 def build_all(f):
     out, seen = tempfile.mkdtemp(), {}
 
-    def once(facts, as_of):          # the sheet on the AS_OF share basis, computed once per set of splits in force (build never writes to it)
-        key = sum(s["effective"] <= as_of for s in facts["splits"])
-        if key not in seen:
-            seen[key] = _basis(facts, as_of)
-        return seen[key]
+    def once(facts, as_of):          # with every split in force, the whole sheet on that basis, computed once (build selects by date and never writes to it)
+        if any(s["effective"] > as_of for s in facts["splits"]):
+            return _basis(facts, as_of)
+        if "all" not in seen:
+            seen["all"] = _basis(facts, "9999-12-31")
+        return seen["all"]
     B.on_basis = once
     try:
         with contextlib.redirect_stdout(io.StringIO()):

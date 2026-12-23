@@ -152,11 +152,11 @@ def on_basis(facts, as_of):
     """The fact sheet with every per-share fact on the AS_OF share basis (the NFLX and GOOG helper): a split effective on or before AS_OF
     divides the per-share figures published before it by its ratio and multiplies the share counts by it. A figure's basis is its filing's date (a
     history year's, the filing it comes from: 'eps_sources', 'shares_sources'). A figure whose factor is 1 is left untouched, so a model
-    dated before the split does not change. Returns the sheet and the splits in force."""
+    dated before the split does not change. Only facts public on AS_OF are read. Returns the sheet and the splits in force."""
     splits = [s for s in facts["splits"] if facts["history_vintages"][0]["pe_window_start"] < s["effective"] <= as_of]
     if not splits:
         return facts, []
-    f = copy.deepcopy(facts)
+    f = {**facts, **{kind: copy.deepcopy([x for x in facts[kind] if x["published"] <= as_of]) for kind in ("history_vintages", "prints")}}
     k = lambda basis: math.prod(s["ratio"] for s in splits if basis < s["effective"])
     when = lambda v, src, y: f["sources"][v[src][y]]["published"]
     for v in f["history_vintages"]:
