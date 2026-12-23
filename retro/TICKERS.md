@@ -5557,6 +5557,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   step in 2008; the signals (Climate Control, Industrial, Security, total revenue, operating margin) keep reported growth. The 2005 split halves earlier per-share figures; Yahoo's factors of 2013-12-02 and 2020-03-02
   are undone and dates from the first are refused. DURABLE, no live theme. CHEAP 80, RICH 24 (from 2009-07-24), FAIR 1; no EPS guide moves 35 classes, a three-year window 20. The slides and transcripts in forms 425 are
   filed sources. From 2010 the segments change (8-K of 2010-01-15), which ends the Climate Control signal. Details: retro/README.md, "TT".
+  2010-2013 (209 dates, 2010-01-08 to 2013-12-31, none refused): 2009 at the company's $1.65, GAAP $1.47 from the Q4 2010 release; 2008 stays at $3.34 (left out: 56 classes); 2010-2012 without one-offs ($2.35, $2.82, $3.29). The Climate
+  Control signal is n/r from the Q4 2009 release (`tt2_engine.py.tmpl`). From October 2011 the guides are in dollars, read on the year-ago quarter as published, Hussmann in. The spin-off of Allegion (2013-12-02) is a `distributions` record; from
+  2013-12-06 guide and history are the company's own pro forma figures without it, 2011 left out. CLOUD out of scope. CHEAP 84 (47 of them in 2011), RICH 74, FAIR 51; last date RICH, AVOID. Details: retro/README.md, "TT 2010-2013".
 <!-- TT notes end -->
 <!-- GEV notes start -->
   GEV (in progress)

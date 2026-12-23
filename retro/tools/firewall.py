@@ -8515,6 +8515,10 @@ try:
         f["company_names"] = [x for x in f["company_names"] if x["published"] < cutoff] + [
             {"published": later, "source": last["source"], "company": "PLANTED", "symbol": "PLANTED", "exchange": "PLANTED", "quote": "PLANTED"}]
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
+        # (TT 2010-2013) a later year left out of the EPS history and a later distribution of shares
+        v["eps_excluded"] = {str(y0): "PLANTED"}
+        f["distributions"] = [x for x in f.get("distributions", []) if x["published"] < cutoff] + [
+            {"published": later, "source": last["source"], "effective": later, "yahoo_factor": 9.0, "shares_per_share": "PLANTED", "quote": "PLANTED", "note": "PLANTED"}]
     # </TT firewall block>
     # <GEV firewall block>
     # </GEV firewall block>
