@@ -75,6 +75,9 @@ g = copy.deepcopy(F)
 g["prints"] = g["prints"][:-1]
 v = verdicts(g)
 check("FY2012 removed: reasons before its publication unchanged", all(v[d] == BASE[d] for d in WEEKS if d < F["prints"][-1]["published"]))
+every = [d for d in PX if d <= B.LAST_READ]
+daily = {d: B.gate(d, F, {k: c for k, c in PX.items() if k <= d}) for d in every}
+check(f"every trading day from the listing, not only the weekly dates, has a verdict from public documents ({len(every)} days, none passes)", all(daily.values()))
 check("no date passes", not [d for d in WEEKS if not BASE[d]])
 print(f"{ok}/{n} controls\n\nOther readings, weekly dates of 2008-2013 that would pass:")
 

@@ -146,6 +146,15 @@
    "title": "Ferrovial, Resultados enero-diciembre 2011 (relevant fact no. 158709)",
    "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=EYCdOoQZKCiQD7Cy76ZSybojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
    "supports": "2011's net result and the gain on losing control of BAA, public before the accounts"
+  },
+  "FR13": {
+   "published": "2011-02-23",
+   "release_time": "registered with the CNMV 2011-02-23 09:37 (Madrid), during the session",
+   "file": "138672.txt",
+   "listed_on": "https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?nif=A81939209",
+   "title": "Ferrovial, Resultados enero-diciembre 2010 (relevant fact no. 138672)",
+   "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=yijOiQKwtzV58DtnJlA0NLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "supports": "2010's net result and the gain on the 407 ETR, public before the accounts"
   }
  },
  "prints": [
@@ -213,7 +222,20 @@
      "kept_if_netted": false
     },
     "excluded": true,
-    "quotes": []
+    "quotes": [],
+    "release_test": {
+     "source": "FR13",
+     "quotes": [
+      "Resultado neto positivo 2.163 millones",
+      "2.471 millones de euros, correspondientes a la venta del 10%"
+     ],
+     "benefits_m": 2471.0,
+     "charges_m": 0,
+     "income_without_benefits_m": -308.0,
+     "income_without_all_m": -308.0,
+     "kept": false,
+     "kept_if_netted": false
+    }
    }
   },
   {
@@ -309,6 +331,20 @@
     "also_sources": [
      "FR10"
     ],
+    "release_test": {
+     "source": "FR10",
+     "quotes": [
+      "siguientes extraordinarios: 98 millones por la plusvalía de la venta del",
+      "puntos de la tasa impositiva en RU (€90Mn) y 65 millones por valoración",
+      "del 16,34% en HAH ascendió a 186 millones"
+     ],
+     "benefits_m": 439.0,
+     "charges_m": 0,
+     "income_without_benefits_m": 271.0,
+     "income_without_all_m": 271.0,
+     "kept": false,
+     "kept_if_netted": false
+    },
     "restates_eps": {
      "2011": 1.69
     }

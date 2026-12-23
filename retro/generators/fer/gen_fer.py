@@ -76,9 +76,13 @@ SOURCES = {
                  listed_on="https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?nif=A81939209",
                  title="Ferrovial, Resultados enero-diciembre 2011 (relevant fact no. 158709)", url=None,
                  supports="2011's net result and the gain on losing control of BAA, public before the accounts"),
+    "FR13": dict(published="2011-02-23", release_time="registered with the CNMV 2011-02-23 09:37 (Madrid), during the session",
+                 file="138672.txt", listed_on="https://www.cnmv.es/portal/HR/ResultadoBusquedaHR.aspx?nif=A81939209",
+                 title="Ferrovial, Resultados enero-diciembre 2010 (relevant fact no. 138672)", url=None,
+                 supports="2010's net result and the gain on the 407 ETR, public before the accounts"),
 }
 URLS = json.load(open(os.path.join(DIR, "urls.json"), encoding="utf-8"))      # the links the register builds per document
-for k in ("FR7", "FR10", "FR12"):
+for k in ("FR7", "FR10", "FR12", "FR13"):
     SOURCES[k]["url"] = URLS[k]
 
 norm = lambda s: re.sub(r"\s+", " ", s)
@@ -224,6 +228,11 @@ full_year(2009, "FR3", "FR4", e09, net09, {}, {})
 full_year(2010, "FR5", "FR6", e10, net10, b10, c10)
 full_year(2011, "FR7", "FR8", e11, net11, b11, c11)
 full_year(2012, "FR9", "FR11", e12, net12, b12, c12, q12 + q12r, ("FR10",))
+# the results reports' own lists, for the days between a year's results and its audited accounts
+q10 = [quote("FR13", s) for s in ("Resultado neto positivo 2.163 millones", "2.471 millones de euros, correspondientes a la venta del 10%")]
+assert net10 == 2163 and b10["10% of the 407 ETR toll road and the retained stake at market value"] == 2471
+prints[1]["fy_actual"]["release_test"] = dict(source="FR13", quotes=q10, **test(net10, {"407 ETR": 2471.0}, {}))
+prints[3]["fy_actual"]["release_test"] = dict(source="FR10", quotes=q12r, **test(net12, b12, {}))      # the same four gains
 prints[2]["fy_actual"]["release_test"] = dict(source="FR12", quotes=q11, **test(net11, {"BAA": 847.0}, {}))   # until the accounts are public
 prints[2]["fy_actual"]["restates_eps"] = {"2010": e10r}
 prints[3]["fy_actual"]["restates_eps"] = {"2011": e11r}
