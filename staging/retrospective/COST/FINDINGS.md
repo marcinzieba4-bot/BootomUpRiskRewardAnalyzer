@@ -51,3 +51,59 @@ The same classes, split by price phase (2-year medians):
 
 One stock over two years mostly tests "buy lower" (retro/README.md, "Scoring a single stock"). The weekly dates overlap heavily, so 105 dates are far fewer
 independent observations, and every result here shares one crash and one recovery.
+
+# COST retrospective, 2010-2013: findings (HINDSIGHT)
+
+Labels only, computed after every model of the range was built, validated, committed and firewall-tested. No rule, parameter or encoding changes because of them.
+
+## The numbers
+
+209 weekly dates, 2010-01-08 to 2013-12-31 (`python3 retro/generators/cost/findings_tables.py --from 2010-01-01 --to 2013-12-31`), medians per group, columns as
+above.
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 1 | +51.9 | +18.5 | +77.5 | +38.9 | +122.8 | +56.8 | +54.7 | -16.1 | 1/1 |
+| FAIR | 25 | +38.3 | +20.6 | +56.1 | +31.7 | +109.7 | +55.9 | +44.5 | -16.1 | 0/25 |
+| RICH | 183 | +21.6 | +5.5 | +46.5 | +8.8 | +67.4 | +15.4 | +25.9 | -12.2 | 8/183 |
+| 2010 H1 | 25 | +28.0 | +9.8 | +48.5 | +25.4 | +94.6 | +52.5 | +37.2 | -16.1 | 0/25 |
+| 2010 H2 | 27 | +33.2 | +23.4 | +58.9 | +33.4 | +103.0 | +48.1 | +39.9 | -16.1 | 1/27 |
+| 2011 H1 | 25 | +14.6 | +9.9 | +51.4 | +30.0 | +63.3 | +16.2 | +27.9 | -16.1 | 0/25 |
+| 2011 H2 | 27 | +23.2 | +4.3 | +54.6 | +8.7 | +70.5 | +3.4 | +31.1 | -10.3 | 0/27 |
+| 2012 H1 | 26 | +31.6 | +15.2 | +44.8 | +1.9 | +87.5 | +26.1 | +32.7 | -12.2 | 1/26 |
+| 2012 H2 | 26 | +27.1 | +5.2 | +36.4 | -6.1 | +69.1 | +16.9 | +21.5 | -12.2 | 3/26 |
+| 2013 H1 | 26 | +8.6 | -11.6 | +42.0 | +4.3 | +53.5 | +15.2 | +22.1 | -12.2 | 2/26 |
+| 2013 H2 | 27 | +12.2 | -6.3 | +34.3 | +13.2 | +42.7 | +9.2 | +21.9 | -14.9 | 2/27 |
+| all | 209 | +22.7 | +6.4 | +48.0 | +11.8 | +72.3 | +20.0 | +27.3 | -13.4 | 9/209 |
+
+2-year scenario landing by class: CHEAP XBULL 1, FAIR BULL 3, FAIR XBULL 22, RICH BULL 7, RICH XBULL 176
+
+By the P/E's percentile in its own ten years, and by the proxy composite of the signals (2-year medians; the hurdle is 15%/yr):
+
+| group | dates | 2y total % | 2y vs SPY | cleared the hurdle | beat SPY |
+|---|---|---|---|---|---|
+| percentile up to 69 | 33 | +54.5 | +30.8 | 33 | 33 |
+| percentile 70-89 | 42 | +53.0 | +30.1 | 42 | 42 |
+| percentile 90-96 | 49 | +50.1 | +8.0 | 49 | 44 |
+| percentile 97-100 | 85 | +36.7 | +1.7 | 67 | 49 |
+| Ratio B infinite | 28 | +32.5 | -6.1 | 15 | 11 |
+| proxy composite up to 2.00 | 45 | +42.1 | +10.0 | 44 | 40 |
+| proxy composite 2.01-2.40 | 76 | +46.4 | +5.8 | 59 | 49 |
+| proxy composite above 2.40 | 88 | +50.7 | +26.0 | 88 | 79 |
+
+## What the series suggests (hypotheses)
+
+- **RICH was wrong as a call to stay away.** 165 of the 183 RICH dates cleared the hurdle and 142 beat SPY; 8 missed both and count as hits. No date of the range
+  lost money over two years (the lowest is +26.9%).
+- **The order was still right.** The higher the P/E stood in its own range, the lower the median two-year return, and the excess over SPY nearly vanished from the
+  97th percentile. An infinite Ratio B marked the weakest group. For Costco the percentile ranked returns; the level of the RICH line did not separate good from bad.
+- **The anchor lagged the earnings.** EPS went from $2.92 to $4.63 in three fiscal years, 16.6% a year, above the BULL rate on 181 of the 209 dates. With no guide, each
+  model priced the year behind it: 199 dates landed in the XBULL scenario and 10 in BULL. Test on other tickers without EPS guides whether the
+  last full year's EPS biases a steady grower toward RICH.
+- **Strong signals went with better returns** (proxy composite above 2.40), but the group is mostly 2010 to early 2011, when the P/E was also lowest, so the two can't be told apart here.
+- **The one CHEAP date (2010-07-02) had the best one-year return of 2010 (+51.9%),** with the same signals as its FAIR neighbours: one date, no evidence.
+
+## Not concluded
+
+One stock in one rising market. The two-year windows overlap almost entirely, so 209 dates are perhaps two independent observations. The 2008-2009 dates, where CHEAP
+before the crash lost money, show how far the sign of these results depends on the years.

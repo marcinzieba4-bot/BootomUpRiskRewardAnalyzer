@@ -4915,12 +4915,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- DVN notes end -->
 <!-- COST notes start -->
   COST (Costco Wholesale Corporation, Nasdaq: COST, CIK 909832), the hundred-and-twenty-fourth ticker, sits in `staging/retrospective/COST`
-  (2008-01-04 to 2009-12-31 so far, 105 dates), built by `retro/build_cost.py` from the sheet that `retro/generators/cost/gen_cost.py` writes.
+  (2008-01-04 to 2013-12-31 so far, 314 dates), built by `retro/build_cost.py` from the sheet that `retro/generators/cost/gen_cost.py` writes.
   - No fiscal-year guide in numbers: current-FY EPS is the last full year's, BASE the latest quarter's net sales growth.
   - EPS at the company's figure without listed non-recurring items: FY99 $1.18, FY05 $2.04, FY07 $2.63 (the largest call, 30 classes); FY08 as reported.
   - The fiscal year ends on the Sunday nearest August 31 (quarters of 12, 12, 12 and 16-17 weeks). Monthly sales releases are never prints.
   - The Q4 FY09 release is not on EDGAR: that print is the FY2009 10-K of 2009-10-16, with comparable sales n/r.
   - Signals: comparable sales, gross margin, net sales, membership fees, operating margin; rule T over fiscal 1998-2007. DURABLE, risk 2.
+  - 2010-2013 (209 dates, `gen_cost_2010.py`): EPS as reported ($2.92, $3.30, $3.89, $4.63), every Q4 release on EDGAR, still no guide in numbers.
+  - Fiscal 2012 has 53 weeks and fiscal 2011 consolidates Mexico: growth as published. The $7.00 special dividend of 2012 is words, not a rate.
+  - CLOUD (from 2012-10-30) is out of scope, read on each 10-K's words (`theme_reads`).
 <!-- COST notes end -->
 <!-- KO notes start -->
   KO (The Coca-Cola Company, NYSE; CIK 21344): built 2008-2009, 105 dates (2008-01-04 to 2009-12-31), none refused. `retro/build_ko.py`,
