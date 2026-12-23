@@ -1,6 +1,6 @@
-# COP 2008-2017: findings (HINDSIGHT)
+# COP 2008-2021: findings (HINDSIGHT)
 
-*2008-2009 first, then 2010-2013; 2014-2017 is the last section.*
+*2008-2009 first, then 2010-2013 and 2014-2017; 2018-2021 is the last section.*
 
 **Everything here uses prices from after the as-of dates.** These are labels and hypotheses. They are never inputs to a fact sheet, a
 builder, a threshold or another ticker's models, and nothing in the COP build was changed after they were computed (2026-12-23). Tables:
@@ -145,3 +145,53 @@ Prices were first below the floor on 2015-07-24, six months before the low of Ja
 5. **BASE on the quarter's revenue growth turned the 2015 calls RICH while prices fell,** which held, and pushed BASE to +49.5%/yr in 2017 on the rebound, when the calls were CHEAP in any case.
 
 The four years are one oil-price fall and one recovery: two episodes, not 209 independent observations.
+
+---
+
+# 2018-2021
+
+Computed on 2026-12-23, after the 209 models, the README part and the firewall result were committed and pushed. Nothing was changed after them. Tables:
+`retro/generators/cop/findings_tables.py 2018,2019,2020,2021`.
+
+| Group | Dates | Median 2-yr return | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| all | 209 | +40.0% | -52.9% to +372.9% | 109 | 102 | +7.2% | 117 |
+| 2018 | 52 | -37.1% | -52.9% to +19.9% | 0 | 0 | -25.8% | 48 |
+| 2019 | 52 | +2.4% | -36.3% to +43.6% | 6 | 0 | -25.5% | 14 |
+| 2020 | 53 | +177.1% | +17.8% to +372.9% | 51 | 50 | +108.7% | 20 |
+| 2021 | 52 | +96.3% | +64.9% to +226.1% | 52 | 52 | +95.3% | 35 |
+| CHEAP | 71 | +85.5% | -36.3% to +372.9% | 53 | 53 | +80.3% | 53 |
+| FAIR | 41 | +25.8% | -13.4% to +240.1% | 18 | 12 | -8.6% | 5 |
+| RICH | 97 | -0.6% | -52.9% to +211.0% | 38 | 37 | -8.3% | 59 |
+
+Over three years 144 of 209 cleared the hurdle and 143 beat SPY: none of 2018's 52 dates, 40 (38) of 2019's 52. The largest drawdown within two years was -71.6% (dates between 2018-03-23 and 2018-09-28), the smallest -31.5% (2020-07-02).
+
+**The calendar decides, not the class.** The two-year return turns on whether the date lies before or after the fall of March 2020. From 2020-02-28 every one of the 97 dates cleared the hurdle and beat SPY, whatever its class:
+
+| Class and stretch | Dates | Median 2-yr return | Range | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|---|
+| CHEAP, to 2020-02-21 | 18 | -15.6% | -36.3% to +19.9% | 0 | 0 |
+| CHEAP, from 2020-02-28 | 53 | +118.2% | +64.9% to +372.9% | 53 | 53 |
+| FAIR, to 2020-02-21 | 30 | +9.6% | -13.4% to +56.3% | 7 | 1 |
+| FAIR, from 2020-02-28 | 11 | +188.0% | +118.2% to +240.1% | 11 | 11 |
+| RICH, to 2020-02-21 | 64 | -33.3% | -52.9% to +62.5% | 5 | 4 |
+| RICH, from 2020-02-28 | 33 | +135.3% | +86.1% to +211.0% | 33 | 33 |
+
+By distance to the EPP floor on the as-of date (the reading of 2008-2009 and 2014-2017):
+
+| Price against the floor | Dates | Median 2-yr return | Range | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|---|
+| above it, to 2020-02-21 | 112 | -15.6% | -52.9% to +62.5% | 12 | 5 |
+| above it, from 2020-02-28 | 80 | +121.8% | +64.9% to +240.1% | 80 | 80 |
+| at or below it (2020-03-13 to 2020-11-13) | 17 | +252.6% | +198.8% to +372.9% | 17 | 17 |
+
+## Hypotheses, to be tested on other tickers and periods, never fitted here
+
+1. **2018's RICH was right for a wrong reason.** All 48 calls held, but the class came from FY2017's $0.60, not from a view on oil; with FY2017 excluded 43 RICH dates of the range turn CHEAP (`sens_cop_2018.py`). A call that rests on a
+   year of near-zero earnings should be read as "no usable multiple", in either direction.
+2. **The same mechanics were wrong in the slump and after it.** The 33 RICH dates from 2020-02-28 had a median two-year return of about +135%: BASE extrapolated revenue falls of 20% to 65%. BASE on one quarter's revenue calls a commodity producer dear near the low.
+3. **2021's CHEAP was right, on a BASE of +62% to +250% a year that no reader should believe.** The 35 dates held because oil and gas prices rose, not because the arithmetic was sound.
+4. **The distance to the EPP floor picked good entries a third time:** the 17 dates at or below it all cleared the hurdle. The 80 others after February 2020 did so too, with about half the median return. Three episodes of one stock; no threshold follows from them.
+5. **An oil company near its median multiple on good earnings was a poor buy a third time.** The 13 CHEAP dates of February to April 2019, at 13.8-15.5x FY2018's $4.54, returned a median of -17.7%.
+
+The four years are one oil-price peak, one collapse and one recovery: two or three episodes, not 209 independent observations.
