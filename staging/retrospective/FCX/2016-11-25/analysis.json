@@ -1,0 +1,308 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "FCX",
+ "company": "Freeport-McMoRan Inc.",
+ "as_of": "2016-11-25",
+ "price_date": "2016-11-25",
+ "price": 16.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); copper-miner signals with Freeport-McMoRan's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'We are a premier U.S.-based natural resources company with an industry-leading global portfolio of mineral assets and significant oil and natural gas resources.' 'The metals markets are cyclical, and our ability to maintain our competitive position over the long term is based on our ability to acquire and develop quality deposits' 'Declines in the market prices of copper, gold and oil have adversely affected our earnings, cash flows and asset values and, if sustained or intensified, may adversely affect our ability to repay debt.' (the FY2015 10-K's own words; it calls its own markets cyclical, so CYCLICAL, the CB rule); the live themes, each with its registered scope, read on the FY2015 10-K's own words: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope, an IT services theme (the 10-K's 'offshore' is oil and gas property); CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope, an IT theme (the 10-K does not contain the word); ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): out of scope, a retail theme (the 10-K does not contain the word); STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): out of scope, a television theme (the 10-K does not contain the word); ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining'): in scope for the oil and gas business: 'our estimated proved oil and natural gas reserves (all of which are located in the U.S.) totaled 252 million barrels of oil equivalents (MMBOE)'; ENERGY_TRANSITION goes on the watch list, company-acknowledged, with no dated evidence that the market prices it for Freeport-McMoRan",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Freeport-McMoRan's own FY2015 10-K says 'our estimated proved oil and natural gas reserves (all of which are located in the U.S.) totaled 252 million barrels of oil equivalents (MMBOE)' and, as a risk factor, 'Regulation of greenhouse gas emissions and climate change issues may increase our costs and adversely affect our operations.' The stock trades at 6.6x FY16E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Freeport-McMoRan's oil and gas reserves specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are a premier U.S.-based natural resources company with an industry-leading global portfolio of mineral assets and significant oil and natural gas resources.' 'The metals markets are cyclical, and our ability to maintain our competitive position over the long term is based on our ability to acquire and develop quality deposits' 'Declines in the market prices of copper, gold and oil have adversely affected our earnings, cash flows and asset values and, if sustained or intensified, may adversely affect our ability to repay debt.' (the FY2015 10-K's own words; it calls its own markets cyclical, so CYCLICAL, the CB rule); the live themes, each with its registered scope, read on the FY2015 10-K's own words: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope, an IT services theme (the 10-K's 'offshore' is oil and gas property); CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope, an IT theme (the 10-K does not contain the word); ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): out of scope, a retail theme (the 10-K does not contain the word); STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): out of scope, a television theme (the 10-K does not contain the word); ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining'): in scope for the oil and gas business: 'our estimated proved oil and natural gas reserves (all of which are located in the U.S.) totaled 252 million barrels of oil equivalents (MMBOE)'; ENERGY_TRANSITION goes on the watch list, company-acknowledged, with no dated evidence that the market prices it for Freeport-McMoRan. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.61x; +9% to EPP floor; model-vs-market gap +1.87; conservative 2yr +62%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.61,
+  "ratio_b_fmt": "0.61x",
+  "epp": 14.64,
+  "epp_gap_pct": 9.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.2,
+  "sca": 0.35,
+  "adj_composite": 3.55,
+  "market_composite": 1.68,
+  "adj_gap": 1.87,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 62.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.02,
+    "pe": 4.6,
+    "price": 4.69,
+    "desc": "EPS -35.2%/yr (worst year FY06-FY13 ex-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.7,
+    "pe": 10.9,
+    "price": 29.43,
+    "desc": "EPS +5.2%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY14 ex-FY15 median"
+   },
+   "BULL": {
+    "eps": 2.7,
+    "pe": 12.8,
+    "price": 34.56,
+    "desc": "EPS +5.2%/yr (FY06-FY13 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.78,
+    "pe": 14.1,
+    "price": 53.3,
+    "desc": "EPS +24.5%/yr (best 2-yr run FY06-FY13 ex-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 9.3,
+   "adj_gap": 1.87,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 62.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.36,
+   "epp_gap_pct": 9.3,
+   "adj_gap": 2.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 62.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.87,
+   "epp_gap_pct": 9.3,
+   "adj_gap": 1.47,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 62.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 9.3,
+   "adj_gap": 1.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 62.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.65,
+   "epp_gap_pct": 9.3,
+   "adj_gap": 1.84,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 62.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 9.3,
+   "adj_gap": 2.17,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 62.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.61,
+   "epp_gap_pct": -27.1,
+   "adj_gap": 2.07,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 62.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 9.3,
+   "adj_gap": 1.96,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 62.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "FCX (retrospective, 2016-11-25) ◉ BUY — Ratio B 0.61x (70.7% downside to Bear $4.69 / +116.0% upside to Bull $34.56) | Adj composite 3.55 vs market 1.68: gap +1.87 [UNDERVALUED] | +9% above the EPP floor $14.64 (6x FY16E $2.44) | Conservative 2-yr case: +62.3% total (+31.1%/yr) | At 6.6x FY16E the 15% hurdle price $21.16 sits at or below the BASE case; revenue +14.6% YoY in Q3 2016, forward revenues +14.6% (Q3 2016 revenue growth (no revenue guide)); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "FC71",
+   "published": "2016-11-10",
+   "filed": "accepted 2016-11-09 16:54 ET, after the close: counts from 2016-11-10",
+   "title": "Freeport-McMoRan Inc. 8-K of 2016-11-09 recasting the FY2015 10-K for the discontinued Tenke Fungurume mine (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125916000104/0000831259-16-000104.txt",
+   "supports": "history vintage FY2015 (2011-2015)"
+  },
+  {
+   "id": "FC70",
+   "published": "2016-02-29",
+   "filed": "accepted 2016-02-26 17:35 ET, after the close: counts from 2016-02-29",
+   "title": "Freeport-McMoRan Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125916000062/0000831259-16-000062.txt",
+   "supports": "history vintage FY2015 (2011-2015); the 'why' and the kind"
+  },
+  {
+   "id": "FC69",
+   "published": "2015-02-27",
+   "filed": "accepted 2015-02-27 14:06 ET, during the session",
+   "title": "Freeport-McMoRan Inc. FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125915000016/0000831259-15-000016.txt",
+   "supports": "history vintage FY2014 (2010-2014); the 'why' and the kind"
+  },
+  {
+   "id": "FC68",
+   "published": "2014-02-28",
+   "filed": "accepted 2014-02-27 16:35 ET, after the close: counts from 2014-02-28",
+   "title": "Freeport-McMoRan Copper & Gold Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125914000006/0000831259-14-000006.txt",
+   "supports": "history vintage FY2013 (2009-2013); the 'why' and the kind"
+  },
+  {
+   "id": "FC46",
+   "published": "2012-02-28",
+   "filed": "accepted 2012-02-27 17:16 ET, after the close: counts from 2012-02-28",
+   "title": "Freeport-McMoRan Copper & Gold Inc. FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125912000014/0000831259-12-000014.txt",
+   "supports": "history vintage FY2011 (2007-2011); the 'why' and the kind"
+  },
+  {
+   "id": "FC45",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-25 16:47 ET, after the close: counts from 2011-02-28",
+   "title": "Freeport-McMoRan Copper & Gold Inc. FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125911000014/0000831259-11-000014.txt",
+   "supports": "history vintage FY2010 (2006-2010); the 'why' and the kind"
+  },
+  {
+   "id": "FC47",
+   "published": "2013-02-25",
+   "filed": "accepted 2013-02-22 16:05 ET, after the close: counts from 2013-02-25",
+   "title": "Freeport-McMoRan Copper & Gold Inc. FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125913000014/0000831259-13-000014.txt",
+   "supports": "history vintage FY2012 (2008-2012); the 'why' and the kind"
+  },
+  {
+   "id": "FC19",
+   "published": "2009-01-27",
+   "filed": "accepted 2009-01-26 16:19 ET, after the close: counts from 2009-01-27",
+   "title": "Freeport-McMoRan Q4 2008 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125909000005/0000831259-09-000005.txt",
+   "supports": "Q4 2008: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS from continuing operations, cash and debt; the year's sales outlook"
+  },
+  {
+   "id": "FC56",
+   "published": "2015-01-28",
+   "filed": "accepted 2015-01-27 17:13 ET, after the close: counts from 2015-01-28",
+   "title": "Freeport-McMoRan Q4 2014 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125915000004/0000831259-15-000004.txt",
+   "supports": "Q4 2014: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  {
+   "id": "FC60",
+   "published": "2016-01-27",
+   "filed": "accepted 2016-01-26 16:15 ET, after the close: counts from 2016-01-27",
+   "title": "Freeport-McMoRan Q4 2015 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125916000057/0000831259-16-000057.txt",
+   "supports": "Q4 2015: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  {
+   "id": "FC61",
+   "published": "2016-04-26",
+   "filed": "accepted 2016-04-26 12:51 ET, during the session",
+   "title": "Freeport-McMoRan Q1 2016 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125916000067/0000831259-16-000067.txt",
+   "supports": "Q1 2016: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  {
+   "id": "FC62",
+   "published": "2016-07-26",
+   "filed": "accepted 2016-07-26 13:48 ET, during the session",
+   "title": "Freeport-McMoRan Q2 2016 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125916000086/0000831259-16-000086.txt",
+   "supports": "Q2 2016: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  {
+   "id": "FC63",
+   "published": "2016-10-27",
+   "filed": "accepted 2016-10-26 16:12 ET, after the close: counts from 2016-10-27",
+   "title": "Freeport-McMoRan Q3 2016 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125916000099/0000831259-16-000099.txt",
+   "supports": "Q3 2016: revenues, copper and gold sold, unit net cash costs, pre-tax income, diluted EPS, cash and debt; the year's sales outlook"
+  },
+  {
+   "id": "FC86",
+   "published": "2016-11-17",
+   "filed": "accepted 2016-11-16 16:15 ET, after the close: counts from 2016-11-17",
+   "title": "Freeport-McMoRan 8-K: the interest in Tenke Fungurume sold (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125916000107/0000831259-16-000107.txt",
+   "supports": "text only: a discontinued operation (the Tenke Fungurume mine)"
+  },
+  {
+   "id": "FC77",
+   "published": "2016-07-28",
+   "filed": "accepted 2016-07-27 16:56 ET, after the close: counts from 2016-07-28",
+   "title": "Freeport-McMoRan 8-K: distribution agreement for sales of common stock (item 1.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000119312516660143/0001193125-16-660143.txt",
+   "supports": "sales of common stock"
+  },
+  {
+   "id": "FC9",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 17:10 ET, after the close: counts from 2007-03-01",
+   "title": "Freeport-McMoRan Copper & Gold Inc. FY2006 10-K (with Exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125907000029/0000831259-07-000029.txt",
+   "supports": "history vintage FY2006 (2002-2006); rule T: 2003-2006 (copper sales, revenues), 2005-2006 (unit cost, pre-tax margin); the 'why'"
+  },
+  {
+   "id": "FC48",
+   "published": "2010-12-09",
+   "filed": "accepted 2010-12-09 15:46 ET, during the session",
+   "title": "Freeport-McMoRan 8-K: supplemental dividend and two-for-one stock split (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125910000078/0000831259-10-000078.txt",
+   "supports": "the split of February 2011; a supplemental dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2016-11-25",
+   "title": "Yahoo Finance daily prices, FCX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/FCX/history",
+   "supports": "close $16.00 as traded on AS_OF (Yahoo's adjusted close x1), 52-week range, realized vol, beta, the 10-yr ex-FY08 ex-FY14 ex-FY15 P/E distribution from 2006-11-27"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

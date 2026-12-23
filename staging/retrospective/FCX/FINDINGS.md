@@ -101,3 +101,57 @@ The returns overlap by up to two years, so the 209 dates are a handful of indepe
 4. **Growth bought with debt and shares read as growth.** Q3 2013's +39.6% revenue growth, mostly the oil and gas business, moved the class from FAIR back
    to CHEAP on 2013-10-23, and those 11 dates have the worst median (-71.7%).
 5. **Bull scenarios built from a $0.26-1.07 base** held Ratio B under 0.7 until 2013 and signalled BUY on 184 dates, so Ratio B gave no warning.
+
+# FCX 2014-2017: findings (HINDSIGHT)
+
+**Everything here uses prices from after the as-of dates:** labels and hypotheses, never inputs to a fact sheet, a builder, a threshold or
+another ticker's models. Nothing in the build was changed after they were computed (2026-12-23). Tables:
+`retro/generators/fcx/findings_tables.py 2014,2015,2016,2017`; per date: `SERIES.md`.
+
+The 209 dates (2014-01-03 to 2017-12-29) were 141 CHEAP, 54 RICH and 14 FAIR. The call held on 101 of them: all 54 RICH, 47 of the CHEAP, no FAIR.
+
+## Two-year total returns
+
+| Group | Dates | Median | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| all | 209 | -19.9% | -83.8% to +407.4% | 46 | 42 | -6.6% | 101 |
+| 2014 | 52 | -64.7% | -83.8% to -26.8% | 0 | 0 | -66.7% | 36 |
+| 2015 | 53 | -16.9% | -49.0% to +180.1% | 16 | 17 | -31.0% | 35 |
+| 2016 | 52 | +38.7% | -31.7% to +407.4% | 30 | 25 | +47.4% | 30 |
+| 2017 | 52 | -17.6% | -40.3% to +16.5% | 0 | 0 | -5.1% | 0 |
+| CHEAP | 141 | +3.4% | -83.8% to +407.4% | 46 | 42 | +15.1% | 47 |
+| FAIR | 14 | -38.8% | -60.3% to -24.7% | 0 | 0 | -55.2% | 0 |
+| RICH | 54 | -63.7% | -83.8% to -13.7% | 0 | 0 | -62.2% | 54 |
+| CHEAP, 2015-07-10 to 2016-11-04 | 70 | +52.1% | -23.9% to +407.4% | 46 | 42 | +47.1% | 47 |
+| CHEAP, 2016-11-11 to 2017-12-29 | 60 | -18.5% | -40.3% to +16.5% | 0 | 0 | +0.7% | 0 |
+
+135 dates lost money over two years. Over three years 15 cleared the hurdle and 23 beat SPY. The largest drawdown within two years was -90.4%
+(2014 dates) and -34.1% at best. The two-year price landed at the BEAR scenario on 126 dates and at BASE on 83, never at BULL.
+
+## By distance to the EPP floor, and by robustness
+
+| Group | Dates | Median 2-yr return | Range | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|---|
+| more than 50% below the floor | 13 | +180.1% | +82.2% to +407.4% | 13 | 13 |
+| 30-50% below | 34 | +48.4% | +6.6% to +93.0% | 27 | 22 |
+| 10-30% below | 38 | +17.5% | -14.2% to +66.3% | 6 | 7 |
+| within 10% of it | 43 | -22.6% | -40.3% to +1.3% | 0 | 0 |
+| 10-50% above | 32 | -33.7% | -49.0% to -13.7% | 0 | 0 |
+| more than 50% above | 49 | -65.0% | -83.8% to -36.8% | 0 | 0 |
+| CHEAP, one class in all eight variants | 128 | +17.5% | -40.3% to +407.4% | 46 | 42 |
+| CHEAP, class changes in a variant | 13 | -63.0% | -83.8% to -1.2% | 0 | 0 |
+
+The 13 dates more than 50% below the floor are the same 13 with a negative Ratio B (2015-12-04 to 2016-02-26). All 46 dates that cleared the hurdle
+fall between 2015-08-07 and 2016-10-14: one episode, the collapse and recovery of copper, oil and FCX's balance sheet, not 46 observations.
+
+## Hypotheses, to be tested on other tickers and periods, never fitted here
+
+1. **The distance to the floor ranked the returns a third time.** The median falls in every step from +180.1% to -65.0%. In 2008-2009 and here
+   only prices below the floor cleared the hurdle, and nearly always by 30% or more; 2010-2013 had none that far down. Two price
+   collapses of one stock are two observations.
+2. **RICH worked here, for the first time in this series.** All 54 dates lost money. They sit in one seventeen-month decline, so they are one call.
+3. **CHEAP on a stale anchor failed once the price had recovered.** The 60 dates from 2016-11-11 rest on 2013's $2.44 while FY2016 was a loss; none
+   cleared the hurdle or beat SPY. The adjusted-earnings sensitivity in the README, run before any outcome, reads most of 2017 as RICH.
+   Its score was not computed.
+4. **A CHEAP that changes class in a robustness variant was weaker again** (median -63.0% against +17.5%), as in 2010-2013.
+5. **BUY meant little:** 142 dates carried it, across returns from -42% to +407%.

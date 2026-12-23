@@ -4611,7 +4611,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- NOV notes end -->
 <!-- FCX notes start -->
   FCX (Freeport-McMoRan Copper & Gold Inc., NYSE: FCX, CIK 831259), the hundred-and-thirteenth ticker, sits in `staging/retrospective/FCX`
-  (2008-01-04 to 2013-12-31, 314 dates). Its builder is `retro/build_fcx.py` (the NEM builder), its sheet comes from
+  (2008-01-04 to 2017-12-29, 523 dates). Its builder is `retro/build_fcx.py` (the NEM builder), its sheet comes from
   `retro/generators/fcx/gen_fcx.py`. Yahoo's one line is the former Class B stock; prices are x2 for the 2011 split and per-share facts are as
   published before it. EPS is GAAP diluted from continuing operations before
   accounting changes; FY2008 (a loss, whose adjusted figure also removes recurring items) is excluded, so FY07's $7.41 anchors all of 2009.
@@ -4623,6 +4623,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   filing it came from); FY2009-FY2012 are kept at GAAP and FY2008 stays a gap. Supplemental dividends are text, not a rate. Plains and McMoRan
   Exploration are text from 2012-12-05 and in the figures as published from Q2 2013. CLOUD does not apply (no 10-K says "cloud"). A five-year
   window would move 107 classes. For 2014: the name changes in July 2014, and ECOMMERCE goes live on 2015-01-01.
+  2014-2017 is built too (209 dates to 2017-12-29, `gen_fcx_2014.py`): FY2014, FY2015 and FY2016 are losses and gaps, so FY13's $2.64 ($2.44 from
+  the 8-K of 2016-11-09, a vintage: Tenke Fungurume discontinued) anchors every date from 2014-01-23. The adjusted $1.96 and $0.23 for FY2014 and
+  FY2016 would move 57 classes, a five-year window 42. Freeport-McMoRan Inc. from 2014-07-14. Dividend $0.20 from 2015-04-23, suspended 2015-12-09.
+  Disposals are text until reported. ENERGY_TRANSITION is on the watch list from 2015-12-18 to 2017-02-17 (oil and gas reserves), then out of scope.
+  For 2018: Q4 2017 and the FY2017 10-K are unread; EV and CRYPTO go live in 2020.
 <!-- FCX notes end -->
 <!-- LIN notes start -->
   LIN (Praxair, Inc., NYSE: PX, CIK 884905; LIN is the series key, the symbol of its successor from October 2018), the hundred-and-fourteenth ticker, sits in `staging/retrospective/LIN`

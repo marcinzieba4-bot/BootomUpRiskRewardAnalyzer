@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  FCX  ·  Freeport-McMoRan Inc.  ·  $16.83  ·  RETROSPECTIVE as of 2015-01-29
+  Signal: ◉ BUY   Ratio B: 0.52x   Adj gap: -0.34  [MODESTLY OVERVALUED]
+  Point-in-time: 14 sources, latest published 2015-01-29; latest print Q4 2014 (Jan 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenue, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2015E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Refined copper products       $  6.81  $ 6.81  $ 9.79    +0.00    +2.98
+    -23.0% revenue in FY13
+  Copper in concentrates        $  6.42  $ 6.42  $ 9.23    +0.00    +2.81
+    +53.4% revenue in FY13
+  Gold                          $  1.51  $ 1.51  $ 2.17    +0.00    +0.66
+    -4.9% revenue in FY13
+  Molybdenum                    $  1.01  $ 1.01  $ 1.46    +0.00    +0.45
+    -6.5% revenue in FY13
+  Oil and gas                   $  2.11  $ 2.11  $ 3.03    +0.00    +0.92
+    new in FY13, no prior-year revenue
+  Other                         $  1.22  $ 1.22  $ 1.76    +0.00    +0.54
+    +68.6% revenue in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 19.08  $19.08  $27.44    +0.00    +8.36
+  FY2015E = FY14 $21.438B × (1 − 11.0%: the Q4 2014 revenue growth (no revenue guide), YoY, applied to the year (no FY15 revenue guide)); split pro rata to FY13 revenues by product (FY2013 10-K, net of treatment and refining charges)
+  Q4 2014 (Jan 27): revenue $5.235B -11.0% YoY; copper sold -14.7%; unit net cash cost 147¢ a pound of copper (+31¢);
+  pre-tax margin -65.86% (-9079.2bp); EPS $(2.75) vs $0.68 (-504.4%)
+  Revenue: revenues $5,235M vs $5,885M a year earlier; copper sold from the mines 972M pounds vs 1,140M, gold 377K ounces vs 512K; consolidated unit net cash cost $1.47 a pound of copper vs $1.16; GAAP diluted EPS $(2.75) vs $0.68; diluted shares 1,039M; shown only: the company says 'adjusted net income attributable to common stock totaled $257 million, $0.25 per share' for the quarter and '$2.0 billion, $1.96 per share, for the year 2014'
+  FY15 outlook (Q4 2014 release, 2015-01-28, display only): 'Consolidated sales for the year 2015 are expected to approximate 4.3 billion pounds of copper, 1.3 million ounces of gold, 95 million pounds of molybdenum and 55.5 MMBOE, including 950 million pounds of copper, 225 thousand ounces of gold, 23 million pounds of molybdenum and 13.1 MMBOE for first-quarter 2015.' — a volume outlook, no input of method r2 (the XOM production rule); BASE takes Q4 2014 revenue growth; disposal completed, in the figures as published: 'On November 3, 2014, FCX completed the sale of its 80 percent ownership interests in the Candelaria and Ojos del Salado copper mining operations for $1.8 billion in cash.'
+
+  FY2015E EPS check:  $19.080B × -2.0% pre-tax × (1−-76.4%) ÷ 1.039B  =  $-0.64  (FY2015E: no EPS guide in numbers, FY13's $2.64 (GAAP) stands (FY14 excluded: a loss))
+  FY2017E BEAR check: $19.080B × -2.0% ÷ 1.237B  =  $-0.54  (scenario $1.18)
+  FY2017E BULL check: $27.440B × -1.6% ÷ 1.237B  =  $-0.62  (scenario $2.72)
+  Every 1pp of pre-tax margin ≈ $0.324 EPS ≈ $3.27/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Copper sales volume                   -48.0%   ≥-23.0%     ≥1.0%    ≥47.0%    -14.7%  ◦ BASE  ██░░
+  Unit net cash cost per lb            +106.0¢    ≤53.0¢     ≤0.0¢   ≤-33.0¢    +31.0¢  ◦ BASE  ██░░
+  Revenue growth                        -30.0%   ≥-12.0%     ≥6.0%    ≥76.0%    -11.0%  ◦ BASE  ██░░
+  EPS growth                           -135.0%   ≥-57.0%    ≥20.0%   ≥449.0%   -504.4%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -1090.0bp  ≥-560.0bp  ≥-20.0bp  ≥2450.0bp  -9079.2bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.70 / 4.00
+  Market composite:   2.19 / 4.00  (back-solved from $16.83 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 1.85  →  Gap -0.34  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 copper sold 3,888M pounds (-4.8%), unit net cash cost 151¢ a pound (+2¢) (Q4 2014 release; unit cost: both years as the release shows them); Q4 147¢ (+31¢ YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 6.4x FY15E vs a 10.1x 10-yr ex-FY08 ex-FY14 median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q4 2014 revenue growth (no revenue guide) -11% vs a 10.0% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and cash equivalents $0.464B, consolidated debt totaled $19.0 billion (Q4 2014), FY14 free cash flow $(1.584)B (operating cash flow $5,631M less capital expenditures $7,215M (Q4 2014 release)), dividend $1.25 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Copper sales volume                   -14.7%    -48.0%  -33.3%  Grades, mine sequencing and curtailments
+  Unit net cash cost per lb             +31.0¢   +106.0¢  +75.0¢  Energy, acid and lost by-product credits
+  Revenue growth                        -11.0%    -30.0%  -19.0%  Copper, gold and molybdenum prices fall
+  EPS growth                           -504.4%   -135.0%  +369.4%  Write-downs and costs outrun metal pr…
+  Pre-tax margin change               -9079.2bp  -1090.0bp  +7989.2bp  Costs and charges outrun metal prices
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$12.40  (model)  /  $8.73 (defined)
+  Bear probability (proxy model):  36.7%
+
+  KEY TRIGGER: copper sold went from +3.5% (Q3 2014) to -14.7% YoY (Q4 2014), revenue -11.0%;
+  the bear case needs unit costs (+31¢ a pound now) rising faster than the metal
+  price, with the pre-tax margin (-9079.2bp now) giving way. A copper miner's downturn shows up in the metal price first;
+  the bear needs prices to stop covering costs, debt and capital spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.64  (FY2015E: no EPS guide in numbers, FY13's $2.64 (GAAP) stands (FY14 excluded: a loss))
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2005 6.9x, 2006 6.6x, 2007 6.8x, 2009 3.8x, 2010 6.4x, 2011 6.2x, 2012 9.7x, 2013 10.2x, 2015 6.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $15.84/share
+  Current $16.83 vs Updated EPP $15.84:  +6%  moderate distance to floor
+  Bear $8.73 vs Updated EPP $15.84:  -45%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Copper sales volume                          -23.0       -8.3   BASE floor (vs -15 now)
+  Unit net cash cost per lb                     53.0      +22.0   BASE floor (vs +31 now)
+  Revenue growth                               -12.0       -1.0   BASE floor (vs -11 now)
+  EPS growth                                   -57.0     +447.4   BASE floor (vs -504 now)
+  Pre-tax margin change                       -560.0    +8519.2   BASE floor (vs -9079 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.64 × (1+0.0%)² = $2.64
+  At 10x P/E (conservative):  $26.40/share
+  + Cumul. dividends (2yr):  +$2.58/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $26.40  (▲9.57 from $16.83)
+  Conservative total return:  +72% over 2yr  = +36%/yr
+
+  At 6.4x the multiple is already near its 10x median, so the conservative
+  case is a growth question: breakeven at 10x needs FY2017E EPS of $1.43,
+  i.e. -26.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $16.43  –  $39.32  (at 2th pct of range)
+  Annual dividend:      $1.25/share  (yield 7.4%)
+  Realized vol:         33% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.40
+  1-sigma range (1yr):  $11.28  –  $22.38  ($16.83 ± 33%)
+  2-sigma range (1yr):  $5.72  –  $27.94
+  ────────────────────────────────────────────────────────────
+  Bear $8.73 requires:  ~1.5σ price move  (within normal vol range)
+  A copper producer whose revenue follows metal prices: the stock is +0% off its January
+  low (52 weeks) while copper sold went from +3.5% (Q3 2014) to -14.7% YoY (Q4 2014), revenue -11.0%.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.18    7.4x  $   8.73    36.7%     14.9%   +21.9pp  EPS -33.3%/yr (worst year FY05-FY13 ex-FY08, capped at 0%); P/E to its 10th pct
+  BASE        1.69   10.1x  $  17.07    47.2%     51.9%    -4.7pp  EPS -20.1%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY14 median
+  BULL        2.72   11.9x  $  32.37    13.5%     28.0%   -14.5pp  EPS +1.5%/yr (FY05-FY13 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.31   13.2x  $  56.89     2.6%      5.3%    -2.7pp  EPS +27.7%/yr (best 2-yr run FY05-FY13 ex-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $17.09  /  Market EV: $22.22  /  Current: $16.83
+  Conservative EV (2yr, ④): $26.40 + $2.58 divs = $28.98 total value
+  Downside (→ Bear $8.73): 48.1%   Upside (→ Bull $32.37): 92.3%   Ratio B 0.52x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $16.83 the market needs $22.26 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.19 against a model
+  read of 1.85: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.52x      +6%    -0.34  MODESTLY OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.37x      +6%    -0.10  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.81x      +6%    -0.57  OVERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.47x      +6%    -0.30  MODESTLY OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.57x      +6%    -0.39  MODESTLY OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.52x      +6%    -0.04  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.52x     -29%    -0.14  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.52x      +6%    -0.21  MODESTLY OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (late April) — revenue against the Q4 2014 revenue growth (no revenue guide): -11% YoY
+  (2) Unit costs — net cash cost +31¢ a pound of copper in Q4 2014: what must hold if the copper price does not
+  (3) The FY15 outlook — metal and oil sales volumes, not revenue or EPS (Q4 2014 release): metal and oil prices set revenue
+  (4) Volumes — copper sold -14.7% in Q4 2014 against revenue -11.0%: the gap is the price of metals and oil and the volumes of the other metals and of oil; the Candelaria and Ojos del Salado mines, sold on 2014-11-03, are in the year-ago quarter
+  (5) Capital structure at 6x — dividend $1.25 a year
+  ◉ BUY  |  EPP floor $15.84  |  ADD below ~$14.51  |  TRIM above $32.37
+════════════════════════════════════════════════════════════════════════
+
