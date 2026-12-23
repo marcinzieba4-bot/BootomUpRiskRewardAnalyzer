@@ -107,6 +107,8 @@ variant("2014's days kept in the window at FY2013's $0.59", keep("2014", 0.59))
 variant("2012's and 2014's days both kept, at $1.37 and $0.59", both)
 variant("FY2017 at $4.55, derived without the $789M tax benefit ($2,244M / 493M shares)", year("2017", round((3033 - 789) / 493, 2)))
 variant("FY2017 excluded, FY2016's $4.90 standing in 2018", drop("2017"))
+variant("FY2013 and FY2015, the thin-earnings years ($0.59 and $1.25), out of the history and the window as well (no rule asks for it)",
+        lambda f: (drop("2013")(f), drop("2015")(f)))
 variant("FY2020 at $37.79, derived without the $2,333M of gains taxed at the year's 11.8%", year("2020", round((21331 - 2333 * (1 - .118)) / 510, 2)))
 variant("BASE on the latest quarter's reported growth, not the guide", latest_q("sales_pct"))
 variant("BASE on the latest quarter's growth excluding exchange rates", latest_q("sales_lc_pct"))

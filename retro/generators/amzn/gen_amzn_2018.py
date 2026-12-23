@@ -393,7 +393,7 @@ def norm(span, years):
         t += ("; FY08 holds a $53M gain on the sale of the European DVD rental assets and FY09 a $51M legal settlement, each a fraction of the year's pre-tax income, and "
               "both stay in")
     if "2017" in years:
-        t += ("; FY17's $6.15 holds a provisional tax benefit of $789M from the U.S. Tax Act against $2,244M of net income without it, so the mirror test is not met "
+        t += ("; FY17's $6.15 holds a provisional tax benefit of $789M from the 2017 Tax Act against $2,244M of net income without it, so the mirror test is not met "
               "and, with no EPS figure without it published, it stays in")
     if "2020" in years:
         t += ("; FY20's $41.83 holds pre-tax gains of about $2.3B on equity warrants and equity securities, a tenth of its $24.2B of pre-tax income, and stays in")

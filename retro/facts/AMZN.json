@@ -2537,7 +2537,7 @@
     "2017": "AMZ74"
    },
    "pe_window_start": "2004-01-01",
-   "normalization": "GAAP diluted EPS, each year from the latest 10-K that reports it (FY2017 10-K for 2013-2017, FY2016 10-K for 2012, FY2015 10-K for 2011, FY2014 10-K for 2010, FY2013 10-K for 2009, FY2012 10-K for 2008); FY08 holds a $53M gain on the sale of the European DVD rental assets and FY09 a $51M legal settlement, each a fraction of the year's pre-tax income, and both stay in; FY17's $6.15 holds a provisional tax benefit of $789M from the U.S. Tax Act against $2,244M of net income without it, so the mirror test is not met and, with no EPS figure without it published, it stays in",
+   "normalization": "GAAP diluted EPS, each year from the latest 10-K that reports it (FY2017 10-K for 2013-2017, FY2016 10-K for 2012, FY2015 10-K for 2011, FY2014 10-K for 2010, FY2013 10-K for 2009, FY2012 10-K for 2008); FY08 holds a $53M gain on the sale of the European DVD rental assets and FY09 a $51M legal settlement, each a fraction of the year's pre-tax income, and both stay in; FY17's $6.15 holds a provisional tax benefit of $789M from the 2017 Tax Act against $2,244M of net income without it, so the mirror test is not met and, with no EPS figure without it published, it stays in",
    "margin_signal_name": "Operating margin change",
    "prev_fy_op_margin": 2.31,
    "prev_fy_op_margin_note": "FY17 operating income $4,106M / net sales $177,866M (FY2017 10-K)",
@@ -2686,7 +2686,7 @@
     "2018": "AMZ75"
    },
    "pe_window_start": "2004-01-01",
-   "normalization": "GAAP diluted EPS, each year from the latest 10-K that reports it (FY2018 10-K for 2014-2018, FY2017 10-K for 2013, FY2016 10-K for 2012, FY2015 10-K for 2011, FY2014 10-K for 2010, FY2013 10-K for 2009); FY17's $6.15 holds a provisional tax benefit of $789M from the U.S. Tax Act against $2,244M of net income without it, so the mirror test is not met and, with no EPS figure without it published, it stays in",
+   "normalization": "GAAP diluted EPS, each year from the latest 10-K that reports it (FY2018 10-K for 2014-2018, FY2017 10-K for 2013, FY2016 10-K for 2012, FY2015 10-K for 2011, FY2014 10-K for 2010, FY2013 10-K for 2009); FY17's $6.15 holds a provisional tax benefit of $789M from the 2017 Tax Act against $2,244M of net income without it, so the mirror test is not met and, with no EPS figure without it published, it stays in",
    "margin_signal_name": "Operating margin change",
    "prev_fy_op_margin": 5.33,
    "prev_fy_op_margin_note": "FY18 operating income $12,421M / net sales $232,887M (FY2018 10-K)",
@@ -2836,7 +2836,7 @@
     "2019": "AMZ76"
    },
    "pe_window_start": "2004-01-01",
-   "normalization": "GAAP diluted EPS, each year from the latest 10-K that reports it (FY2019 10-K for 2015-2019, FY2018 10-K for 2014, FY2017 10-K for 2013, FY2016 10-K for 2012, FY2015 10-K for 2011, FY2014 10-K for 2010); FY17's $6.15 holds a provisional tax benefit of $789M from the U.S. Tax Act against $2,244M of net income without it, so the mirror test is not met and, with no EPS figure without it published, it stays in",
+   "normalization": "GAAP diluted EPS, each year from the latest 10-K that reports it (FY2019 10-K for 2015-2019, FY2018 10-K for 2014, FY2017 10-K for 2013, FY2016 10-K for 2012, FY2015 10-K for 2011, FY2014 10-K for 2010); FY17's $6.15 holds a provisional tax benefit of $789M from the 2017 Tax Act against $2,244M of net income without it, so the mirror test is not met and, with no EPS figure without it published, it stays in",
    "margin_signal_name": "Operating margin change",
    "prev_fy_op_margin": 5.18,
    "prev_fy_op_margin_note": "FY19 operating income $14,541M / net sales $280,522M (FY2019 10-K)",
@@ -2987,7 +2987,7 @@
     "2020": "AMZ77"
    },
    "pe_window_start": "2004-01-01",
-   "normalization": "GAAP diluted EPS, each year from the latest 10-K that reports it (FY2020 10-K for 2016-2020, FY2019 10-K for 2015, FY2018 10-K for 2014, FY2017 10-K for 2013, FY2016 10-K for 2012, FY2015 10-K for 2011); FY17's $6.15 holds a provisional tax benefit of $789M from the U.S. Tax Act against $2,244M of net income without it, so the mirror test is not met and, with no EPS figure without it published, it stays in; FY20's $41.83 holds pre-tax gains of about $2.3B on equity warrants and equity securities, a tenth of its $24.2B of pre-tax income, and stays in",
+   "normalization": "GAAP diluted EPS, each year from the latest 10-K that reports it (FY2020 10-K for 2016-2020, FY2019 10-K for 2015, FY2018 10-K for 2014, FY2017 10-K for 2013, FY2016 10-K for 2012, FY2015 10-K for 2011); FY17's $6.15 holds a provisional tax benefit of $789M from the 2017 Tax Act against $2,244M of net income without it, so the mirror test is not met and, with no EPS figure without it published, it stays in; FY20's $41.83 holds pre-tax gains of about $2.3B on equity warrants and equity securities, a tenth of its $24.2B of pre-tax income, and stays in",
    "margin_signal_name": "Operating margin change",
    "prev_fy_op_margin": 5.93,
    "prev_fy_op_margin_note": "FY20 operating income $22,899M / net sales $386,064M (FY2020 10-K)",
