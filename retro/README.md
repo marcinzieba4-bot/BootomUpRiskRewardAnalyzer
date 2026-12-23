@@ -83790,7 +83790,7 @@ reading, and so does EV if a 10-K starts to name electric vehicles.
 
 <!-- end of CVX -->
 
-## PSX (Phillips 66): the hundred-and-twentieth ticker, in staging, from its 2012 spin-off, 2012-08-02 to 2021-12-31 (2008 to 2012-07-27: every date refused)
+## PSX (Phillips 66): the hundred-and-twentieth ticker, in staging, from its 2012 spin-off, 2012-08-02 to 2026-12-18 (2008 to 2012-07-27: every date refused)
 
 The PSX series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/PSX.json`, generated from the filings by `retro/generators/psx/gen_psx.py`), builder (`retro/build_psx.py`, the ABBV
@@ -84145,6 +84145,113 @@ Judgement calls that could carry hindsight, beside the earlier lists, which stan
 encoded. A 2022-2026 batch starts with the Q4 2021 release and the FY2021 10-K, appended by its own generator that asserts this sheet. The Phillips 66 Partners merger is
 pending in the last models. FY2020 stays in the ten-year window, excluded, to the FY2029 vintage; 2011 leaves with FY2021. Look first for changes in the
 segments, in the special items the adjusted figure removes, and in what CPChem's table prints.
+
+The hindsight results are in `staging/retrospective/PSX/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### PSX 2022-2026: three deals that change the group, the Q3 2022 sales a week late, five more adjusted years, GENAI and GLP1 read
+
+259 weekly dates, 2022-01-07 to 2026-12-18, none refused, on the same fact sheet, builder, engine and method (r2), with the rule-T thresholds
+of 2012-08-02 frozen. Built on 2026-12-23 in a session that did not open the earlier outcomes, `SERIES.md` or `FINDINGS.md`, or any file of
+COP. The 493 earlier models rebuild byte for byte. Every decision below applies an earlier rule, or is disclosed as a call, and was made
+before any outcome was computed.
+
+```bash
+python3 retro/tools/edgar.py fetch 1534701 <dir> --from 2011-11-01 --to 2026-12-22 \
+        --forms 10-12B 10-12B/A 8-K 8-K/A 10-K 10-K/A 10-Q S-4 S-4/A 424B3 424B2 S-3ASR
+python3 -I retro/generators/psx/gen_psx_2226.py --filings <dir>             # runs gen_psx_1821.py, asserts its sheet by hash, then appends
+python3 -I retro/tools/verbatim.py <dir>/checklist_psx_2226.json            # 402/402
+python3 retro/build_psx.py --weekly 2022-01-01 2026-12-18                   # 259 dates
+python3 retro/generators/psx/controls_psx.py --from 2022-01-01 --to 2026-12-18 [--part k/16]    # 225 controls
+python3 retro/generators/psx/sens_psx_2226.py <scratch> [k/4]               # the sensitivity below
+python3 retro/tools/firewall.py 2026-12-19 PSX                              # and the 87 other cutoffs named below
+```
+
+**A full-data batch.** `www.sec.gov` served every document to `edgar.py`'s generic client name. Read by the session's model, with no delegated
+transcription: the twenty earnings releases from Q4 2021 to Q3 2026 with their supplemental data, the FY2021-FY2025 10-Ks, the 10-Qs (CPChem's
+volumes, dividends, authorizations, guides) and every other 8-K by item text. Source ids `PSX67`-`PSX115`.
+
+- **Still no guide in numbers** of revenue, EPS or a margin. The 8-K of 2026-04-06 gives ranges for the segments of a quarter already ended, in
+  dollars, so it adds nothing (the rule of April 2021). The capital budgets, savings, distribution and mid-cycle EBITDA targets of fourteen releases
+  are shown only: a mid-cycle target is an average over a cycle, not a year.
+- **EPS: the releases' full-year adjusted figures.** 2021 **$5.70** (GAAP $2.97), 2022 **$18.79** ($23.27, with the $3,013M gain on
+  consolidating DCP Midstream), 2023 **$15.81** ($15.48), 2024 **$6.15** ($4.99), 2025 **$6.44** ($10.79, with $2,989M of gains on sales). No year
+  fails the one-off tests: 2021's listed charges ($1,204M after tax) stay under its $1,317M of net income, and 2025's net benefits ($1,771M) under
+  its $2,632M without them. 2023 also leaves out a $46M inventory-method gain and 2025 $31M of inventory adjustments.
+- **The Q3 2022 release prints no sales.** Its exhibits (2022-11-01) carry pre-tax income, EPS and the volumes but no consolidated statement; an 8-K of
+  2022-11-09 adds it. On the one date between, 2022-11-02, the latest reported quarter's sales growth, margin change and share count (Q2's) stand, and
+  the model says so. Scoring the two signals as not reported instead leaves the class and the tier as they are.
+- **CPChem's volumes** come from each 10-Q, on its own day. On the seven dates between a release and its 10-Q, and on every fourth-quarter
+  print, the signal is not reported and scores BASE.
+- **Growth across a consolidation is taken as reported,** and the models say so: sales consolidate DCP Midstream from 2022-08-18 (the prints of Q3
+  2022 to Q3 2023); production counts all of WRB Refining from 2025-10-01 and half of it a year earlier (from Q4 2025).
+- **Recasts:** no 10-K restates a year's EPS, sales, income or share count (asserted). From the Q2 2024 release the segments are realigned and Renewable
+  Fuels is one of them. That release gives pre-tax income by segment only, so the segment lines change with the FY2024 10-K. It also revises the year-ago
+  production and marketing sales, used as that release shows them. Chemicals has had no sales since 2022 and leaves the bridge with FY2023.
+- **The window:** 2011 leaves with FY2021, and FY2020 stays excluded. BEAR is 2016's -63.2%/yr until 2015 leaves with FY2025 (2026-02-05), then 2024's
+  -61.1%/yr. XBULL is 2016 to 2018's +103.8%/yr throughout.
+- **Net buyback:** +4.2%/yr with FY2021 (+4.7% before), then +3.0%, +2.6%, +2.9% and +3.0%; the shares issued for Phillips 66 Partners are inside
+  the counts. Repurchases: the plan to restart (Q1 2022 release), resumed (Q2 2022), then authorizations of $20 billion (the 10-Q of 2022-11-09),
+  $25 billion (Q3 2023 release) and $35 billion (the 10-Q of 2026-08-06) since 2012.
+- **Dividends,** each from the first of these filings that states the rate: $0.97 (Q2 2022 10-Q, 2022-08-01), $1.05 (FY2022 10-K), $1.15 (Q1
+  2024 release), $1.20 (Q1 2025 10-Q), $1.27 (FY2025 10-K), $1.33 (Q3 2026 10-Q).
+- **Deals are text:** a purchase or sale with an 8-K of its own is pending, then closed until the next 10-K. They are Phillips 66 Partners (closed
+  in the Q1 2022 release), the DCP Midstream and Gray Oak joint ventures (2022-08-18), DCP Midstream's public units (2023-01-06, closed 2023-06-15),
+  Coop Mineraloel (2024-10-15, closed in the FY2024 10-K), EPIC NGL (2025-01-07, closed 2025-04-02), Germany and Austria retail (2025-05-15,
+  closed in the Q4 2025 release) and WRB Refining (2025-09-09, closed in the Q3 2025 release). A non-binding offer is no agreement. Those first named in a
+  release or a 10-Q (Rockies Express, Pinnacle Midland, the Lindsey assets and others) stay inside the published figures.
+- **Adds nothing:** the conversion at Rodeo and the closing of the Los Angeles refinery (plans for refineries, as before), the change of chief
+  executive, directors, votes and a shareholder's nominations, the Propel Fuels verdict (its accruals are special items), notes and credit lines.
+- **Durability: CYCLICAL, risk 2.** From the FY2024 10-K the company again uses the word: "the industry in which we operate is cyclical in nature".
+- **Themes.** ENERGY_TRANSITION and EV stay on the watch list in each 10-K's own words, not re-filed. **GENAI (live from 2022-11-30) is out of scope:** the
+  FY2021-FY2023 10-Ks do not name artificial intelligence, and from FY2024 it appears among general factors and in cyberattacks. **GLP1 (live from
+  2023-08-08) is out of scope:** no 10-K names it or obesity. All text only.
+
+Controls and checks (before any outcome):
+- **Controls:** 225 of 225 change the first weekly date on or after their fact and none before. The script now dates CPChem's volumes and Q3
+  2022's sales by the filing that prints them; the 55, 143 and 147 controls of the earlier ranges were rerun and give the same result (one inert).
+- **Leak scan:** 101,221 pairs, 98 hits, all traced: 83 are trading-day counts of the P/E window and 15 a year's sales from its Q4 release
+  before the 10-K repeats them. `forward_refs.py`: 6, five target years inside the releases' own quotations and the date of the 8-K that adds the Q3 2022
+  sales, a note no model carries before that day. `selftext.py`: 6 misses, the tokens "Ks" and "GLP".
+- **Caught by the validator, fixed before outcomes:** a first build of 2022-11-02 used the share count of the later 8-K. It now uses Q2's.
+- **`retro_tool run`:** passes on all 259 dates. 68 warnings, all target years inside quotations (2025, 2027, 2030, 2050).
+- **Firewall:** 88 cutoffs pass, 0 files changed in up to 752 models: 2022-01-01, 2022-11-30, 2023-08-08, 2026-12-19, and each source's date with the day
+  after it. The plants now include GENAI and GLP1 readings and a closing of every deal. An overlapping second start of the firewall once left planted
+  prices in the local cache; the cache was downloaded again, all models rebuilt identical, and every cutoff from 2022-11-09 was rerun.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 144, RICH 100, FAIR 15; tiers BUY 110, AVOID 98, ACCUMULATE 44, WATCHLIST 7.** All eight robustness variants agree on 192 dates.
+- **The comparison with 2020 stands for 16 dates more,** 2022-01-07 to 2022-04-22 (38 with 2021's 22): BASE is +95 and +103%/yr, all CHEAP. Against the same
+  quarters of 2019 at a yearly rate, all 16 change (13 RICH, 3 FAIR). Sales growth keeps BASE at +53 to +84%/yr until January 2023.
+- **The class follows the EPS anchor.** With $18.79 and $15.81 (2023-02-01 to 2025-01-24) the stock is at 5-10x and reads CHEAP on 101 of 104 dates. With
+  $6.15 and $6.44 (from 2025-01-31) it is at 16-44x and reads RICH on all 99.
+- **In 2026 the anchor lags the quarters by most.** Adjusted EPS was $9.41 in Q2 and $14.08 in Q3, but with no guide 2025's $6.44 stands until the Q4 2026
+  release. "38x earnings" on 2026-12-18 is a multiple of 2025.
+- **The last date, 2026-12-18:** RICH, tier AVOID, $246.47, adjusted gap -0.38, Ratio B 4.51.
+
+Sensitivity (each call changed alone, the 259 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| GAAP EPS in every year | 92 (both ways, 2022-01-28 to 2026-12-18) | 74 |
+| BASE on refinery production growth instead of sales growth | 53 (to FAIR or RICH, 2022-01-14 to 2023-01-27) | 59 |
+| 2016, the year that sets BEAR to FY2024, left out of the EPS history | 22 (to FAIR or RICH) | 4 |
+| the quarters of 2021 against 2019's, a yearly rate, instead of 2020's | 16 (2022-01-07 to 2022-04-22) | 16 |
+| no net buyback in BASE; the net buyback over the last three years | 6; 5 | 7; 4 |
+| CPChem's volumes public with the release; the fourth quarters' at the BEAR or the XBULL value; production growth across WRB at its BASE floor | 0 each | 0 each |
+| every signal at its BEAR value; at its XBULL value | 82; 3 | 0 |
+
+Judgement calls that could carry hindsight, beside the earlier lists, which stand:
+- adjusted EPS (92 classes against GAAP: the call that matters most), above all 2025's, without its gains on sales;
+- sales growth as BASE for a refiner (53), with 2021's quarters measured against 2020 as reported (16);
+- the last full year's EPS as the anchor when no guide is given: the rule's own result, and it decides every date of 2026;
+- growth taken as reported across the DCP Midstream and WRB consolidations (0 for WRB's production; DCP's share of sales growth is not published);
+- on 2022-11-02, Q2's sales growth and margin change standing in for figures the release does not print (0);
+- which deals are named (those with an 8-K of their own), which targets are "shown only", GENAI and GLP1 out of scope, ENERGY_TRANSITION and EV not
+  re-filed (text only).
+
+**Ready to extend.** The builder refuses dates after 2026-12-18, new themes, splits and numeric guides until each is encoded. The next batch starts
+with the Q4 2026 release and the FY2026 10-K, appended by its own generator that asserts this sheet. 2016 leaves the window with FY2026, and with it the
++103.8%/yr that sets XBULL.
 
 The hindsight results are in `staging/retrospective/PSX/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 

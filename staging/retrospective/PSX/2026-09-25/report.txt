@@ -1,0 +1,156 @@
+
+════════════════════════════════════════════════════════════════════════
+  PSX  ·  Phillips 66  ·  $255.75  ·  RETROSPECTIVE as of 2026-09-25
+  Signal: ✕ AVOID   Ratio B: 3.47x   Adj gap: -0.33  [MODESTLY OVERVALUED]
+  Point-in-time: 13 sources, latest published 2026-09-25; latest print Q2 2026 (2026-08-05)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Midstream                 $  28.441  $28.441  $31.443    +0.000    +3.002
+    +16.0% revenues in 2025
+  Refining                  $  41.141  $41.141  $45.483    +0.000    +4.342
+    -22.8% revenues in 2025
+  Marketing and Specialtie  $ 128.206  $128.206  $141.737    +0.000    +13.531
+    -7.3% revenues in 2025
+  Renewable Fuels           $   4.823  $ 4.823  $ 5.332    +0.000    +0.509
+    +57.9% revenues in 2025
+  Corporate and Other       $   0.057  $ 0.057  $ 0.063    +0.000    +0.006
+    +5.7% revenues in 2025
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $ 202.668  $202.668  $224.058    +0.000    +21.390
+  FY2026E = FY25 $132.376B × (1 + 53.1%: no FY26 revenue guide in numbers: the Q2 2026 growth as reported (+53.1%) on FY25 (display)); split pro rata to 2025 sales and other operating revenues by segment (the FY2025 10-K's segment note)
+  Q2 2026 (2026-08-05): sales and other operating revenues $51.004B +53.1%; refinery production
+  +6.6%, refined products sales -0.6%, CPChem volumes -18.3%;
+  pre-tax margin 9.75% (+638.5bp); EPS $9.55 vs $2.15 (GAAP)
+  Activity: refinery production 2,060 thousand barrels a day, refined products sales 2,329, CPChem 5,006 million pounds; the quarter's adjusted EPS $9.41 (special items out); production counts all of WRB Refining from October 1, 2025, and half of it in the year-ago quarter (growth as reported)
+  FY26 outlook (Q2 2026 release): no revenue, EPS or margin guide in numbers
+
+  FY2026E EPS check:  $202.668B × 4.1% pre-tax × (1−16.5%) ÷ 0.403B  =  $17.20  (FY2026E: no EPS guide in a filing (Q2 2026 release), so FY25's adjusted $6.44 (GAAP $10.79) stands (the rollover rule))
+  FY2028E BEAR check: $202.668B × 4.1% ÷ 0.379B  =  $18.26  (scenario $0.97)
+  FY2028E BULL check: $224.058B × 4.5% ÷ 0.379B  =  $22.16  (scenario $15.68)
+  Every 1pp of pre-tax margin ≈ $4.21 EPS ≈ $59/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Refinery production                 -4.0%   ≥-2.0%   ≥-1.0%    ≥0.0%     +6.6%  ★ XBULL  ████
+  Petroleum product sales             +2.0%    ≥2.0%    ≥3.0%    ≥3.0%     -0.6%  ⚠ BEAR  █░░░
+  Revenue growth                     -95.0%  ≥-34.0%   ≥27.0%   ≥34.0%    +53.1%  ★ XBULL  ████
+  CPChem marketed volumes             -1.0%    ≥3.0%    ≥7.0%   ≥11.0%    -18.3%  ⚠ BEAR  █░░░
+  Pre-tax margin change             -100.0bp  ≥10.0bp  ≥130.0bp  ≥250.0bp  +638.5bp  ★ XBULL  ████
+  Energy transition: refined product demand   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   2.78 / 4.00  (back-solved from $256 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 2.45  →  Gap -0.33  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 sales -7.5%; Q2 refinery production +6.6%, sales +53.1%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 39.7x FY26E vs a 14.1x 10-yr ex-FY20 median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q2 2026 sales and other operating revenues growth, as reported +53.1% vs a -2.9% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY25 free cash flow $2.73B, dividend $5.08 a year; net share change in BASE  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Refinery production                  +6.6%     -4.0%  -10.6%  Turnarounds and weak margins idle ref…
+  Petroleum product sales              -0.6%     +2.0%   +2.6%  Fuel demand falls and marketing outle…
+  Revenue growth                      +53.1%    -95.0%  -148.1%  Crude and product prices fall together
+  CPChem marketed volumes             -18.3%     -1.0%  +17.3%  Petrochemical demand follows industry…
+  Pre-tax margin change             +638.5bp  -100.0bp  -738.5bp  Crude discounts and crack spreads narrow
+  Energy transition: refined product demand    +2.0/4    +1.0/4  -1.0/4  Climate rules raise refining costs an…
+
+  Bear composite:  1.20  →  Bear scenario price: ~$76  (model)  /  $5 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: refinery production growth went from +24.9% (Q1 2026) to +6.6% (Q2 2026);
+  the bear case needs sales (revenues +53.1% now) and the pre-tax
+  margin (+638.5bp now) to give way as well. Refining margins, crude discounts and natural gas liquids
+  prices set the cycle; one quarter's special items do not.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.44  (FY2026E: no EPS guide in a filing (Q2 2026 release), so FY25's adjusted $6.44 (GAAP $10.79) stands (the rollover rule))
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2016 27.8x, 2017 17.2x, 2018 6.7x, 2019 10.0x, 2021 11.3x, 2022 3.9x, 2023 5.7x, 2024 17.9x, 2025 14.4x, 2026 20.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $77/share
+  Current $256 vs Updated EPP $77:  +231%  ⚠ far above floor — large drawdown room
+  Bear $5 vs Updated EPP $77:  -94%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Refinery production                         -2.0       -8.6   BASE floor (vs +7 now)
+  Petroleum product sales                      2.0       +2.6   BASE floor (vs -1 now)
+  Revenue growth                             -34.0      -87.1   BASE floor (vs +53 now)
+  CPChem marketed volumes                      3.0      +21.3   BASE floor (vs -18 now)
+  Pre-tax margin change                       10.0     -628.5   BASE floor (vs +638 now)
+  Energy transition: refined product demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.44 × (1+54.0%)² = $15.28
+  At 14x P/E (conservative):  $214/share
+  + Cumul. dividends (2yr):  +$10.46/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $214  (▼42 from $256)
+  Conservative total return:  -12% over 2yr  = -6%/yr
+
+  54.0% EPS growth is what is left once the premium multiple (39.7x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2028E EPS of $17.52,
+  i.e. 64.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $126.74  –  $277.12  (at 86th pct of range)
+  Annual dividend:      $5.08/share  (yield 2.0%)
+  Realized vol:         31% annualized (52-week, 250 daily returns)
+  Beta vs broad market: -0.25
+  1-sigma range (1yr):  $176  –  $336  ($256 ± 31%)
+  2-sigma range (1yr):  $96  –  $415
+  ────────────────────────────────────────────────────────────
+  Bear $5 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  A refining, midstream and chemicals company with a -0.2 beta: the stock is +102% off its October
+  low while refinery production growth went from +24.9% (Q1 2026) to +6.6% (Q2 2026).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.97   5.6x  $      5     6.7%      5.2%    +1.5pp  EPS -61.1%/yr (worst year FY16-FY25 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE       15.68  14.1x  $    221    23.5%     18.2%    +5.3pp  EPS +56.0%/yr (Q2 sales growth + margin + buyback); P/E at its 10-yr ex-FY20 median
+  BULL       15.68  20.9x  $    328    58.7%     63.4%    -4.7pp  EPS +56.0%/yr (FY16-FY25 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      26.74  25.3x  $    677    11.1%     13.2%    -2.1pp  EPS +103.8%/yr (best 2-yr run FY16-FY25 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $320  /  Market EV: $338  /  Current: $256
+  Conservative EV (2yr, ④): $214 + $10.46 divs = $224 total value
+  Downside (→ Bear $5): 98.0%   Upside (→ Bull $328): 28.3%   Ratio B 3.47x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $256 the market needs $338 in two years —
+  above the BULL case. That is a market composite of 2.78 against a model
+  read of 2.45: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.47x    +231%    -0.33  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.75x    +231%    +0.28  MODESTLY UNDERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +231%    -0.78  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.04x    +231%    -0.26  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.03x    +231%    -0.40  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.47x    +231%    -0.03  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.47x    +165%    -0.23  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.47x    +231%    -0.13  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2026 results (the release date was not yet public) — the next read on refinery production (+6.6% now) and refining margins; no guide to read it against
+  (2) Pre-tax margin — +638.5bp in Q2 2026: crude discounts, crack spreads and special items move it
+  (3) The FY26 outlook — no revenue, EPS or margin guide in numbers in a filing
+  (4) Free cash flow — FY25 $2.73B: operating cash flow less capital expenditures and investments
+  (5) Capital return at 40x — a dividend of $5.08 a year ($1.27 a quarter) and repurchase authorizations of $35 billion since 2012, the latest $10 billion approved in July 2026 (PSX113, 2026-08-06): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $77  |  ADD below ~$188  |  TRIM above $328
+════════════════════════════════════════════════════════════════════════
+

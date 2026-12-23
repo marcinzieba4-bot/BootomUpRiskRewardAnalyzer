@@ -4,7 +4,7 @@ folder, and require that no model dated before the fact's publication changes an
 
     python3 retro/generators/psx/controls_psx.py [--from 2012-01-01] [--to 2013-12-31] [--part 1/4]
     (2014-2017: --from 2014-01-01 --to 2017-12-31; only the facts published in the range are altered, and only its dates rebuilt;
-     2018-2021: --from 2018-01-01 --to 2021-12-31)
+     2018-2021: --from 2018-01-01 --to 2021-12-31; 2022-2026: --from 2022-01-01 --to 2026-12-18)
 
 One control per fact: each print's refinery production (its growth re-derived), petroleum product sales, sales and pre-tax income, its
 adjusted quarter EPS (display) and its no-guide words shown, the Q4 release's full year (its EPS, a restated earlier year), each dividend, each
@@ -64,7 +64,13 @@ def main():
                               ("pre-tax income", "pti_m", 100), ("CPChem volumes", "chem", 100)):
             if p["raw"][key] is None:
                 continue   # not reported (a fourth quarter's CPChem volumes from 2018)
-            ctl.append((f"{p['quarter']} {name}", p["published"], lambda f, i=i, k=key, b=by: bump(f["prints"][i], k, b)))
+            src = p.get({"chem": "chem_source", "ns_m": "sales_source", "pti_m": "sales_source"}.get(key))   # a figure from a later filing: its day
+            ctl.append((f"{p['quarter']} {name}", facts["sources"][src]["published"] if src else p["published"],
+                        lambda f, i=i, k=key, b=by: bump(f["prints"][i], k, b)))
+        for k in ("sales_note", "production_note"):
+            if p.get(k):
+                ctl.append((f"{p['quarter']} {k}", facts["sources"][p["sales_source"]]["published"] if p.get("sales_source") else p["published"],
+                            lambda f, i=i, k=k: f["prints"][i].update({k: "CONTROL"})))
         ctl.append((f"{p['quarter']} adjusted EPS (display)", p["published"], lambda f, i=i: f["prints"][i].update(eps_adjusted=9.99)))
         if p["guide"].get("shown_only"):
             ctl.append((f"{p['quarter']} words shown", p["published"], lambda f, i=i: f["prints"][i]["guide"].update(shown_only="CONTROL")))
@@ -76,7 +82,9 @@ def main():
                             lambda f, i=i: f["prints"][i]["fy_actual"].update(excluded_note="CONTROL")))
             else:
                 ctl.append((f"{p['quarter']} full year's EPS", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(eps=9.0)))
-            y0 = next(iter(p["fy_actual"]["restates_eps"]), str(p["fy"] - 1))   # the year it restates, else the year before
+            gone = {str(q["fy"]) for q in facts["prints"] if q.get("fy_actual") and q["fy_actual"]["excluded"]}
+            y0 = next(iter(p["fy_actual"]["restates_eps"]), next(str(y) for y in range(p["fy"] - 1, 2000, -1) if str(y) not in gone))
+            # the year it restates, else the latest year before it in the history
             ctl.append((f"{p['quarter']} restated {y0}", p["published"],
                         lambda f, i=i, y0=y0: f["prints"][i]["fy_actual"].update(restates_eps={y0: 6.0})))
     for k, dv in enumerate(facts["dividends"]):
