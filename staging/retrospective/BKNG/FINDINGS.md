@@ -349,7 +349,7 @@ to three years are closed. Same definitions as above. Tables from `retro/generat
 
 # 2022-2026 (259 dates, 2022-01-07 to 2026-12-18)
 
-Scored on 2026-12-23 with closes to 2026-12-22, after the batch's build, validation outputs, README section and firewall result were committed and pushed. The two-year horizon is
+Scored on 2026-12-23 with closes to 2026-12-21 (Yahoo gives none for 12-22), after the batch's build, validation outputs, README section and firewall result were committed and pushed. The two-year horizon is
 closed for 155 dates (to 2024-12-20) and the three-year one for 102; the 104 dates from 2024-12-27 have no two-year result yet. Dividends (12 since March 2024) are in the returns. Same definitions as above.
 Tables from `retro/generators/bkng/findings_tables.py 2022,2023,2024,2025,2026`.
 
