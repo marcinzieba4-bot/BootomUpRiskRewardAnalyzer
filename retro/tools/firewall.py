@@ -1084,7 +1084,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # </MDLZ plant>
          # <OR plant>
          "OR": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.002, sales_pct=-99.0, lfl_pct=-99.0,
-                    lfl_basis="PLANTED", weu_pct=-99.0, fwd_note="PLANTED", period="PLANTED", results_new=True, gross_margin=1.0,
+                    lfl_basis="PLANTED", weu_pct=-99.0, weu_name="PLANTED", fwd_note="PLANTED", period="PLANTED", results_new=True, gross_margin=1.0,
                     gross_margin_bp=-9000.0, op_margin=1.0, op_margin_bp=-9000.0, eps=0.01, eps_prior=1.0, eps_pct=-99.0, shares_m=1.0,
                     next_print="PLANTED", raw={"rev_m": 2.0, "rev_prior_m": 200.0,
                                                "results": {"sales": [100.0, 100.0], "gm": [1.0, 91.0], "op": [1.0, 91.0], "eps": [0.01, 1.0]}}),
@@ -6984,9 +6984,9 @@ try:
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "translation": "PLANTED",
                                 "sales_lfl_pct": [90.0, 95.0], "eps_words": "PLANTED", "eps_translation": "PLANTED"})
         for k in ("sanofi", "ysl", "loyalty", "salon", "brand", "qmed", "magic", "retail", "mail", "buyback",      # the last eight from OR 2010-2013
-                  "nestle", "inneov", "antitrust"):      # (OR 2014-2017)
+                  "nestle", "inneov", "antitrust", "sold", "tax"):      # (OR 2014-2017; the last two from OR 2018-2021)
             f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
-        for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"):      # (CLOUD from OR 2010-2013, the rest from OR 2014-2017)
+        for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"):      # (CLOUD from OR 2010-2013, EV and CRYPTO from OR 2018-2021)
             f.setdefault("theme_reads", []).append({"theme": k, "published": later, "source": last["source"], "applies": False, "text": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
         for k in ("events", "distributions"):
