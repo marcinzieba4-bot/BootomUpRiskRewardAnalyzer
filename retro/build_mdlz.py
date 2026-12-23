@@ -50,6 +50,12 @@ Added for 2018-2021 (retro/README.md, "MDLZ 2018-2021"; no earlier output change
   - once the ten years no longer reach the years before the spin-off's link year, or a year left out, the notes on them end;
   - EV (2020-01-01) and CRYPTO (2020-10-21) are read on each vintage's 10-K: out of scope.
 
+Added for 2022-2026 (retro/README.md, "MDLZ 2022-2026"; no earlier output changes):
+  - GENAI (2022-11-30) is read on each vintage's 10-K: out of scope;
+  - GLP1 (2023-08-08) names snacks in its scope, so it is in scope: off the watch list until a company filing names weight-loss drugs, then on it
+    ('glp1_acknowledged', the FY2023 10-K; the PEP and SBUX GLP1 rule: company-acknowledged, no market read, text only);
+  - once no day of the P/E window is older than the spin-off, the EPS with the grocery business and its filing leave the model.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the
 first trading day after it. Output goes to staging/retrospective/MDLZ until the series is added to the archive.
 
@@ -58,6 +64,7 @@ Usage
   python3 retro/build_mdlz.py --weekly 2010-01-01 2013-12-31        # 209 dates: 208 built, 2012-10-05 refused
   python3 retro/build_mdlz.py --weekly 2014-01-06 2017-12-31        # 208 dates
   python3 retro/build_mdlz.py --weekly 2018-01-01 2021-12-31        # 209 dates
+  python3 retro/build_mdlz.py --weekly 2022-01-03 2026-12-18        # 259 dates
   python3 retro/build_mdlz.py --gate-md                             # rewrite GATE.md
   python3 retro/build_mdlz.py 2008-05-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MDLZ/<AS_OF>
@@ -100,8 +107,8 @@ GUIDE_KINDS = {"eps": {"eps_guide", "ex_items", "note"}, "eps_bound": {"why", "l
                "org_bound": {"why", "level"}, "op_eps": {"why", "level"},
                "op_margin": {"why", "level", "base"}, "withdrawn": set()}
 # the registry themes read for a packaged food company so far (retro/README.md, "MDLZ")
-THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
-LAST_BUILT = "2021-12-31"              # the filings are read to this date
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]
+LAST_BUILT = "2026-12-18"              # the filings are read to this date
 # Yahoo lists no factor for the series; any factor it comes to list refuses the build until it is encoded
 YAHOO_FACTORS = {}
 
@@ -477,14 +484,34 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: OFFSHORE (scoped to IT services), CLOUD from 2012-10-30 (scoped to hardware and data centers) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     assert [k for _, k, _ in live] == THEMES_READ[:len(live)], (as_of, "a live theme needs its scope reading for MDLZ first", live)
+    glp1 = [x for x in live if x[1] == "GLP1"]           # names snacks: read apart, below
+    live = [x for x in live if x[1] != "GLP1"]
     why = (h["why"] + "; live themes: " + "; ".join(f"{k} (from {lf}), scoped to '{sc}'" for lf, k, sc in live)
-           + ": not this company's business (packaged food), so the watch list is empty"
+           + ": not this company's business (packaged food)" + (", so the watch list is empty" if not glp1 else "")
            + (f"; {h['cloud_note']}" if "CLOUD" in [k for _, k, _ in live] else "")
            + "".join(f"; {k}: {h['theme_reads'][k]}" for _, k, _ in live if k not in ("OFFSHORE", "CLOUD")))
     watch, factors = [], []
     sig_name, trigger = "Disruption: none live in scope", "A registry theme comes to cover packaged food"
     theme_summary = "no disruption theme in the registry is live for a packaged food company on this date"
     stage = "none in scope"
+    if glp1:
+        (lf, _, sc), e = glp1[0], h.get("glp1_acknowledged")
+        why += f"; GLP1 (from {lf}), scoped to '{sc}': "
+        if e:
+            why += (f"in scope, as it names snacks, and the {e['doc']} names it among the shifts in consumer preferences ('{e['risk_quote']}'), so it is on the watch list: "
+                    "company-acknowledged, no market read, text only")
+            val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+            watch = [{"theme": "GLP1", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: the company's own {e['doc']}, under '{e['heading']}', says '{e['risk_quote']}' The stock trades at {close / eps_now:.1f}x {fy_e_s} — "
+                                 f"{val_word}. Re-file as DISRUPTION_EXPOSED (GLP1) only if dated evidence shows the market pricing lower demand from weight-loss drugs into "
+                                 "Mondelēz International's own multiple.")}]
+            sig_name, trigger = "GLP-1: named in the 10-K, no figure given", "Weight-loss drugs cut snack volumes"
+            theme_summary = "GLP-1 drugs are live and company-acknowledged; no dated evidence ties the multiple to them"
+            stage = "glp1"
+        else:
+            why += h["theme_reads"]["GLP1"]
+            sig_name, trigger = "Disruption: GLP-1 in scope, off the list", "A company filing names lower demand from weight-loss drugs"
+            theme_summary = "GLP-1 drugs are the one live theme that names snacks; no company filing public on the date names them, so the watch list is empty"
     key_tail = ("Brands, pricing and cost savings carry the margin; the bear needs\n"
                 "  volume losses that pricing and savings cannot cover.")
     kind, pit_risk = h["kind"], 2
@@ -508,7 +535,8 @@ def build(as_of, facts, raw, spx, engine, out):
     for x in facts.get("deals", []):                   # announced and closed deals: text only, until the next history vintage
         if h["published"] < x["published"] <= as_of:
             deals[x["topic"]] = x
-    ids = (list(h["sources"]) + ([dist["source"]] + list(kv["sources"]) if dist else []) + fy_ids + rs_ids + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
+    grocery = bool(dist) and (window[0] < since or min(eps_hist) < int(ratio["eps_normalized"][0]) or min(map(int, h["revenue_usd_b"])) < int(ratio["revenue_usd_b"][0]))
+    ids = (list(h["sources"]) + ([dist["source"]] + (list(kv["sources"]) if grocery else []) if dist else []) + fy_ids + rs_ids + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
            + [dividend_src, listing[-1]["source"]] + [x["source"] for x in deals.values()])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
@@ -544,6 +572,9 @@ def build(as_of, facts, raw, spx, engine, out):
         by = {"with the grocery business": {y: k_eps[y] for y in sorted(k_eps)}, "without it": {y: own[y] for y in sorted(own) if y != cur_fy}}
         basis_facts = (f"EPS_BY_BASIS  = {by!r}   # as published; the P/E window reads the first for days before {since} (FY{last_k % 100:02d}'s for 2012, "
                        f"which has no full year with it) and the second, with the current year's EPS, from then\n")
+        if not grocery:                                    # no day of the window and no year of the history has the grocery business any more
+            del by["with the grocery business"]
+            basis_facts = f"EPS_BY_BASIS  = {by!r}   # as published; every day of the P/E window is without the grocery business\n"
         assert engine.count("The history holds the ten fiscal years to the latest one on\n# every date") == 1, "the engine's history comment"
         engine = engine.replace("The history holds the ten fiscal years to the latest one on\n# every date",
                                 "The history holds the ten fiscal years to the latest one,\n# less the years EPS_NORM's comment leaves out")

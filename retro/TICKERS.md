@@ -5068,7 +5068,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- MO notes end -->
 <!-- MDLZ notes start -->
   MDLZ (Kraft Foods Inc., NYSE: KFT, CIK 1103982; MDLZ is the series key and Yahoo's symbol), the hundred-and-thirty-first ticker, sits in
-  `staging/retrospective/MDLZ` (2008-01-04 to 2021-12-31 so far, 730 dates; 2012-10-05 refused). Fact sheet `retro/facts/MDLZ.json` from
+  `staging/retrospective/MDLZ` (2008-01-04 to 2026-12-18, 989 dates; 2012-10-05 refused). Fact sheet `retro/facts/MDLZ.json` from
   `retro/generators/mdlz/gen_mdlz.py`, builder `retro/build_mdlz.py`, engine `retro/templates/mdlz_engine.py.tmpl`. Diluted GAAP EPS from
   continuing operations; the EPS "excluding items" is shown only (it removes the 2004-2008 Restructuring Program's yearly costs). The P/E window
   runs from the listing (2001-06-13). "At least" guides are bounds with no field: the last numeric figure for the year stands, else the last full
@@ -5087,7 +5087,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018-2021 (209 dates, `gen_mdlz_2018.py`): FY17-FY20 pass the one-off tests at GAAP ($1.91, $2.28, $2.65, $2.47), though the coffee stakes' gains and the Swiss tax
   benefit are in them (138 classes without them). Two 8-Ks restate EPS between 10-Ks (2018-10-17, 2020-07-10), the 8-K of 2018-04-13 is a vintage (operating income),
   and the FY20 outlook is `withdrawn` from 2020-04-29. No risk-factor heading names e-commerce, so the watch list is empty; EV and CRYPTO are read. 123 CHEAP, 65 FAIR,
-  21 RICH; Adjusted EPS would move 185 classes. The builder refuses dates after `LAST_BUILT` (2021-12-31). Details: `retro/README.md`, "MDLZ 2018-2021".
+  21 RICH; Adjusted EPS would move 185 classes. Details: `retro/README.md`, "MDLZ 2018-2021".
+  2022-2026 (259 dates, `gen_mdlz_2022.py`): the 10-Ks give three statement years each and no filing restates EPS. FY21-FY25 pass the one-off tests at GAAP ($3.04, $1.96, $3.62,
+  $3.42, $1.89), with derivative gains and losses of up to $0.83 a share in them (28 classes). GLP1 names snacks: in scope from 2023-08-08, on the watch list (text only) from the
+  FY2023 10-K, the first to name weight-loss drugs; GENAI is out of scope. 136 CHEAP, 18 FAIR, 105 RICH, and the class follows the anchor: Adjusted EPS would move 110. The last date,
+  2026-12-18, is RICH and AVOID. The builder refuses dates after `LAST_BUILT` (2026-12-18). Details: `retro/README.md`, "MDLZ 2022-2026".
 <!-- MDLZ notes end -->
 <!-- OR notes start -->
   OR (L'Oréal S.A., Euronext Paris: OR, Yahoo OR.PA, euros), the hundred-and-thirty-second ticker, sits in `staging/retrospective/OR` (2008-2021, 732 dates). No SEC filings;
