@@ -1141,6 +1141,12 @@
     "note": "A coffee company Coca-Cola bought; EDGAR full-text search over CIK 21344 (The Coca-Cola Company), read 2026-12-23: the earliest filing naming it; no fact sheet of an existing series contains it"
    },
    {
+    "term": "Coca-Cola East Japan",
+    "first_seen": "2013-07-16",
+    "approx": true,
+    "note": "The bottler merged from four in Japan on 2013-07-01; the earliest of The Coca-Cola Company's 8-Ks, 10-Qs and 10-Ks of 2010-2013 naming it (read 2026-12-23); no KO fact contains it"
+   },
+   {
     "term": "EPIC NGL",
     "first_seen": "2025-01-07",
     "approx": true,
