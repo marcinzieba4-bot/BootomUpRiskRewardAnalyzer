@@ -1,6 +1,6 @@
 # VLO retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the VLO weekly dates: 105 from 2008-01-04 to 2009-12-31 and 209 from 2010-01-08 to 2013-12-31 (below), Valero Energy Corporation (NYSE: VLO). They are
+Patterns seen in `outcome.json` for the VLO weekly dates: 105 from 2008-01-04 to 2009-12-31, 209 from 2010-01-08 to 2013-12-31 and 208 from 2014-01-10 to 2017-12-29 (both below), Valero Energy Corporation (NYSE: VLO). They are
 **labels and hypotheses**: never feed them back into the method or the fact sheet. The batch was scored only after its point-in-time build,
 validation outputs, README section and firewall result were committed and pushed (698df5860), on 2026-12-23. The one-line 2026 profile that
 `retro_tool outcome` copies into each `outcome.json` (`profile_drift`: today CYCLICAL, risk 2, as in the models) was first seen there. Every date of 2008-2009
@@ -153,3 +153,99 @@ Scored on 2026-12-23, only after the range's build, validation outputs, README p
 Hypotheses for other tickers and periods, not for this archive: for a refiner, a high P/E on earnings just after a loss year is a sign of an early cycle rather than of a dear share; a mid-cycle EPS might rank
 dates better than last year's; and a class that flips the day after a Q4 release says more about the anchor than about the price. The dates overlap heavily, so 209 dates are one recovery, not 209 tests. Together with
 2008-2009 the series covers one fall and one rise.
+
+# 2014-2017 (208 dates)
+
+Scored on 2026-12-23, only after the range's build, validation outputs, README part and firewall result were committed and pushed (5c86d17bd). Every date has its
+6-month, 1-, 2- and 3-year horizons (the latest ends 2020-12-29). Tables from `retro/generators/vlo/findings_tables.py 2014,2015,2016,2017`.
+
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-12-26) | 51 | +23.3% | -3.9% to +53.3% | 11 | 30 | +20.0% | 21 |
+| FY13E $3.75 (2014-01-10 to 2014-01-24) | 3 | +34.5% | +33.4% to +44.0% | 3 | 3 | +21.8% | 0 |
+| FY14E $4.42 (2014-01-30 to 2014-12-26) | 48 | +23.2% | -3.9% to +53.3% | 8 | 27 | +20.0% | 21 |
+| latest print Q3 2013 (2014-01-10 to 2014-01-24) | 3 | +34.5% | +33.4% to +44.0% | 3 | 3 | +21.8% | 0 |
+| latest print Q4 2013 (2014-01-30 to 2014-04-25) | 13 | +24.5% | +11.8% to +37.4% | 1 | 11 | +20.3% | 2 |
+| latest print Q1 2014 (2014-04-30 to 2014-07-25) | 13 | +5.7% | -3.9% to +10.4% | 0 | 0 | +16.6% | 13 |
+| latest print Q2 2014 (2014-07-31 to 2014-10-31) | 14 | +23.3% | +8.2% to +29.6% | 0 | 8 | +23.1% | 6 |
+| latest print Q3 2014 (2014-11-05 to 2014-12-26) | 8 | +39.7% | +24.2% to +53.3% | 7 | 8 | +20.0% | 0 |
+
+3-year, all 51 dates: 17 of 51 cleared, 40 beat SPY; range +21.6% to +102.8%
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-31) | 53 | +20.2% | +5.4% to +55.3% | 10 | 19 | +1.0% | 32 |
+| FY14E $4.42 (2015-01-02 to 2015-01-23) | 4 | +44.9% | +40.3% to +55.3% | 4 | 4 | +20.5% | 0 |
+| FY15E $6.68 (2015-01-30 to 2015-12-31) | 49 | +19.7% | +5.4% to +37.3% | 6 | 15 | +0.8% | 32 |
+| latest print Q3 2014 (2015-01-02 to 2015-01-23) | 4 | +44.9% | +40.3% to +55.3% | 4 | 4 | +20.5% | 0 |
+| latest print Q4 2014 (2015-01-30 to 2015-04-24) | 13 | +18.6% | +14.2% to +36.8% | 1 | 9 | -0.2% | 4 |
+| latest print Q1 2015 (2015-04-29 to 2015-07-24) | 13 | +16.2% | +6.2% to +20.0% | 0 | 3 | +1.0% | 10 |
+| latest print Q2 2015 (2015-07-31 to 2015-10-23) | 13 | +26.9% | +5.4% to +33.4% | 1 | 1 | +4.3% | 12 |
+| latest print Q3 2015 (2015-10-29 to 2015-12-31) | 10 | +25.7% | +19.7% to +37.3% | 4 | 2 | -1.1% | 6 |
+
+3-year, all 53 dates: 43 of 53 cleared, 45 beat SPY; range +7.5% to +127.0%
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-12-30) | 19 | +49.5% | +12.6% to +86.1% | 14 | 15 | +23.4% | 2 |
+| class RICH, legacy tier WATCHLIST (2016-02-05 to 2016-11-04) | 25 | +113.1% | +53.9% to +134.6% | 25 | 25 | +73.5% | 0 |
+| class FAIR, legacy tier WATCHLIST (2016-06-10 to 2016-06-10) | 1 | +134.5% | +134.5% to +134.5% | 1 | 1 | +61.7% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2016-06-17 to 2016-07-22) | 5 | +126.2% | +124.2% to +133.6% | 5 | 5 | +73.6% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2016-07-08 to 2016-07-08) | 1 | +137.6% | +137.6% to +137.6% | 1 | 1 | +88.4% | 1 |
+| class RICH, legacy tier ACCUMULATE (2016-07-27 to 2016-07-27) | 1 | +133.6% | +133.6% to +133.6% | 1 | 1 | +76.7% | 0 |
+| FY15E $6.68 (2016-01-08 to 2016-01-22) | 3 | +53.5% | +45.6% to +53.5% | 3 | 2 | +6.6% | 0 |
+| FY16E $9.24 (2016-01-29 to 2016-12-30) | 49 | +95.7% | +12.6% to +137.6% | 44 | 46 | +61.7% | 3 |
+| latest print Q3 2015 (2016-01-08 to 2016-01-22) | 3 | +53.5% | +45.6% to +53.5% | 3 | 2 | +6.6% | 0 |
+| latest print Q4 2015 (2016-01-29 to 2016-04-29) | 14 | +63.2% | +46.7% to +95.7% | 14 | 13 | +25.5% | 0 |
+| latest print Q1 2016 (2016-05-04 to 2016-07-22) | 12 | +126.4% | +111.6% to +137.6% | 12 | 12 | +68.2% | 1 |
+| latest print Q2 2016 (2016-07-27 to 2016-10-21) | 13 | +123.0% | +76.8% to +133.6% | 13 | 13 | +77.3% | 0 |
+| latest print Q3 2016 (2016-10-26 to 2016-12-30) | 10 | +39.8% | +12.6% to +68.7% | 5 | 8 | +62.6% | 2 |
+
+3-year, all 52 dates: 37 of 52 cleared, 44 beat SPY; range +25.6% to +91.0%
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +31.0% | +8.8% to +48.4% | 23 | 41 | +36.0% | 11 |
+| FY16E $9.24 (2017-01-06 to 2017-01-27) | 4 | +31.0% | +24.5% to +33.7% | 1 | 4 | +52.5% | 0 |
+| FY17E $3.72 (2017-02-01 to 2017-12-29) | 48 | +31.6% | +8.8% to +48.4% | 22 | 37 | +34.7% | 11 |
+| latest print Q3 2016 (2017-01-06 to 2017-01-27) | 4 | +31.0% | +24.5% to +33.7% | 1 | 4 | +52.5% | 0 |
+| latest print Q4 2016 (2017-02-01 to 2017-04-21) | 12 | +38.1% | +29.1% to +46.3% | 11 | 12 | +51.1% | 0 |
+| latest print Q1 2017 (2017-04-26 to 2017-07-21) | 13 | +33.8% | +23.7% to +48.4% | 9 | 13 | +43.7% | 0 |
+| latest print Q2 2017 (2017-07-28 to 2017-10-20) | 13 | +21.8% | +18.0% to +36.0% | 1 | 7 | +22.7% | 6 |
+| latest print Q3 2017 (2017-10-27 to 2017-12-29) | 10 | +26.8% | +8.8% to +36.2% | 1 | 5 | +0.0% | 5 |
+
+3-year, all 52 dates: 2 of 52 cleared, 2 beat SPY; range -38.3% to +59.4%
+
+## What stands out, 2014-2017
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY |
+|---|---|---|---|---|---|
+| CHEAP | 1 | +137.6% | +137.6% | 1 | 1 |
+| FAIR | 6 | +126.3% | +124.2% to +134.5% | 6 | 6 |
+| RICH | 201 | +28.9% | -3.9% to +134.6% | 84 | 131 |
+| tier ACCUMULATE | 7 | +126.4% | +124.2% to +137.6% | 7 | 7 |
+| tier WATCHLIST | 26 | +114.9% | +53.9% to +134.6% | 26 | 26 |
+| tier AVOID | 175 | +25.7% | -3.9% to +86.1% | 58 | 105 |
+| all | 208 | +29.2% | -3.9% to +137.6% | 91 | 138 |
+
+- **RICH was a weak warning.** It held on 66 of 201 dates: 84 cleared the 15%/yr hurdle and 131 beat SPY over two years. The label was on 97% of the dates, so it said little.
+- **The order inside the label was right.** The seven dates that were not RICH returned +124% to +138%, and the tiers rank the medians: ACCUMULATE +126%, WATCHLIST +115%, AVOID +26%. All 33 dates above AVOID lie
+  between February and November 2016, one episode.
+- **Where the call held:** the 13 dates on the Q1 2014 print (none cleared or beat SPY, median +5.7%) and most of the rest of 2015 (28 of 36 dates on the prints of Q1 to Q3 2015).
+- **The gap to the floor separated one group only.** Up to 25% above the EPP floor, 28 of 28 dates cleared the hurdle (median +124.9%). Beyond that the medians are +25% to +27% at every distance.
+- **A high EPS anchor did not hurt this time.** In 2016 the P/E of 5-7x stood on FY15's $9.24, the best year of the history, with the throughput margin per barrel down 35% to 37% in each print from Q1 2016, the same picture as in 2008. Two years later 45 of 53 dates had cleared
+  the hurdle; in 2008 none of 48 had. The low P/E on peak earnings does not tell the two apart.
+- **Three years on, 2017 looks different:** 2 of 52 dates cleared the hurdle and 2 beat SPY, because the horizon ends in 2020.
+- **Unanimous robustness again added nothing:** 57 of the 174 dates with one class in all eight variants cleared the hurdle, all of them RICH.
+
+Hypotheses for other tickers and periods, not for this archive: for a refiner, the tier and the gap to the floor may carry more than the class, whose RICH side is reached too easily when BASE follows a falling product price; and a two-year
+hurdle near the end of the ten-year window is mostly a bet on the cycle. The dates overlap heavily, so 208 dates are about two episodes, 2014-2015 and 2016-2017, not 208 tests. Over all 522 dates the class
+ranked the returns in this range only, and here on seven dates.
