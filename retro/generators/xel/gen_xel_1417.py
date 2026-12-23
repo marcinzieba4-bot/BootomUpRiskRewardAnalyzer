@@ -350,8 +350,9 @@ def vintage(fy, prev):
     assert sorted(en) == sorted(eg) == sorted(rv_) == sorted(sh_) == keep, (fy, sorted(en), keep)
     tests = {y: t for y, t in prev.get("one_off_tests", {}).items() if y in keep}
     for y in range(2013, fy + 1):
-        tests[str(y)] = ONG_NOTE[y] + (": the company's figure, which excludes only a one-off (the ACN rule); the item, four or sixteen "
-                                       "cents a share, comes nowhere near the one-off tests" if y in (2013, 2015) else ": no item, kept at GAAP")
+        tests[str(y)] = ONG_NOTE[y] + (": the company's figure, which excludes only a one-off (the ACN rule); the item, "
+                                       + {2013: "four", 2015: "sixteen"}[y] + " cents a share, comes nowhere near the one-off tests"
+                                       if y in (2013, 2015) else ": no item, kept at GAAP")
     reads = theme_reads(fy, p, low)
     v = {"published": S[sid]["published"],
          "sources": [sid] + sorted({s_ for y in keep for s_ in (es[y], rs_[y], ss_[y]) if s_ != sid}, key=lambda x: int(x[2:])),

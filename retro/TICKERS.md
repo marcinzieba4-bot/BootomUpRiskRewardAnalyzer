@@ -4187,9 +4187,12 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   ongoing 2013 $1.95 (GAAP $1.91, the SPS refund) and 2015 $2.09 (GAAP $1.94, the Monticello loss), 2014 $2.03 and 2016 $2.21 GAAP; every earnings 8-K accepted
   after the close, so counted from the next trading day; each year's range narrowed in numbers by its Q3 release; ECOMMERCE, STREAMING and ENERGY_TRANSITION
   read on each 10-K, out of scope; NYSE throughout (the Nasdaq listing of 2018-01-02 is recorded, never read); RICH 208 of 208, tiers AVOID 186, WATCHLIST 15,
-  ACCUMULATE 7; only the signals at XBULL move classes (22). The sheet's 2013 `one_off_tests` note (no model prints it) is corrected at the merge
-  (retro/README.md, "XEL 2014-2017").
-<!-- XEL 2018-2021 notes go here -->
+  ACCUMULATE 7; only the signals at XBULL move classes (22) (retro/README.md, "XEL 2014-2017").
+  From 2018 (a full-data batch, `gen_xel_1821.py`): 209 dates, 2018-01-05 to 2021-12-31, none refused, Nasdaq: XEL on all; the FY2017-FY2020
+  10-Ks are four more vintages in whole millions; EPS the ongoing $2.30 for 2017 (the Tax Act's five cents out; GAAP $2.25), GAAP $2.47,
+  $2.64 and $2.79 after it, equal to ongoing; the ranges raised or narrowed in numbers each used from its release; dividends at the 10-Ks'
+  exact rates where the releases round them; EV and CRYPTO read, out of scope; RICH 194, FAIR 13, CHEAP 2, all 15 on 2021's +26.0% and
+  +18.6% revenue growth, a fuel cost pass-through (at 0% growth all RICH) (retro/README.md, "XEL 2018-2021").
 <!-- XEL 2022-2026 notes go here -->
   IBE (Iberdrola, S.A., Mercado Continuo: IBE; Yahoo IBE.MC, euros), the ninety-third ticker, sits in `staging/retrospective/IBE` (2008-01-04 to 2026-12-11),
   the second ticker without SEC filings: www.iberdrola.com answered 403 to curl and the headless browser on 2026-12-17, so every fact comes
