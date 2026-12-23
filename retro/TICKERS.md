@@ -4797,6 +4797,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   without Distribution from 2013-01-18; Smith International in revenue growth as published from Q3 2010 (40 classes without it); Oilfield Services is the three product groups from Q1 2011; the
   year-ago areas of Q1-Q3 2011 are pro forma on the release day and as reported from the 10-Q (`area_update`, no class moves); the 2013 "double-digit" EPS goal is display only; CLOUD does not
   apply. 186 CHEAP and 23 FAIR (most from September 2013); a five-year window moves 94.
+  2014-2017 (209 more dates, 2014-01-03 to 2017-12-29, none refused; `gen_slb_2014.py`; retro/README.md, "SLB 2014-2017"): EPS before charges $4.75, $5.57, $3.37 and $1.14 (2016 is a GAAP loss, kept on the
+  company's figure); 2012 restated to $4.01 without Iran from 2014-01-17, 2009-2011 at the only published figures; Cameron in revenue as published from Q2 2016, the fourth product group (0 classes); the one guide in
+  numbers, Q1 2016 revenue of about $6.5B, sets BASE on 2016-04-15 (`revenue_guide`); releases of Q2 2014 to Q3 2016 came after the close and count from the Friday; no theme in scope, ENERGY_TRANSITION included.
+  35 CHEAP, 44 FAIR, 130 RICH (every date from 2016-01-22); GAAP EPS moves 64, a five-year window 19.
 <!-- SLB notes end -->
 <!-- DVN notes start -->
   DVN (in progress)
