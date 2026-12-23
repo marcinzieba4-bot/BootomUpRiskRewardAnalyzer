@@ -4,6 +4,7 @@ of the range, and require that no model dated before the fact's publication chan
 after it changes (a fact that changes nothing is 'inert').
 
     python3 retro/generators/mdlz/controls_mdlz.py [--from 2007-06-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    python3 retro/generators/mdlz/controls_mdlz.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31     # 2010-2013
 
 Each print's net revenues are raised 10% with every derived field re-derived (and a Q4 print's fiscal-year EPS +0.01), each vintage's
 last-year EPS and net revenues are raised, each restatement's EPS +0.01 and net revenues +0.5, each guide's numbers moved (an EPS figure +$0.10,
@@ -36,7 +37,7 @@ a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
-dates = B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"])
+dates = [d for d in B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"]) if not B.gate(d, facts0)]
 tmp = tempfile.mkdtemp()
 
 
@@ -96,6 +97,16 @@ for i, r in enumerate(facts0["restatements"]):
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))
+for i, d in enumerate(facts0.get("deals", [])):          # MDLZ 2010-2013: announced and closed deals, text only
+    if inside(d):
+        cs.append((f"{d['topic']} deal text of {d['published']}", d["published"], lambda f, i=i: f["deals"][i].update(text="a control text")))
+for i, d in enumerate(facts0["listings"]):
+    if inside(d):
+        cs.append((f"listing of {d['published']} (effective {d['effective']}), its symbol", d["published"],
+                   lambda f, i=i: f["listings"][i].update(symbol="CTRL")))
+for i, d in enumerate(facts0["company_names"]):
+    if inside(d):
+        cs.append((f"company name of {d['published']}", d["published"], lambda f, i=i: f["company_names"][i].update(name="Control, Inc.")))
 k_, n_ = map(int, a.shard.split("/"))
 cs = cs[k_::n_][a.skip:]
 try:
