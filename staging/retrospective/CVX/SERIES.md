@@ -4,108 +4,108 @@ Point-in-time columns use only information public on the as-of date. The last fo
 
 | as of | price | latest results known | proxy | adj gap | Ratio B | model tier | class | robustness | 2y TR | vs SPY | m12-24 avg | call |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2008-01-04 | $93.35 | - | 2.00 | +0.03 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -9.7% | +6.6pp | -24.8% | ✓ |
-| 2008-01-11 | $90.67 | - | 2.00 | +0.06 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -5.1% | +9.6pp | -22.5% | ✓ |
-| 2008-01-18 | $83.46 | - | 2.00 | +0.20 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +1.2% | +11.4pp | -15.6% | ✓ |
-| 2008-01-25 | $81.82 | - | 2.00 | +0.22 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -2.5% | +11.3pp | -13.8% | ✓ |
-| 2008-02-01 | $82.49 | - | 2.50 | +1.26 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.5% | +13.8pp | -14.4% | ✓ |
-| 2008-02-08 | $79.26 | - | 2.50 | +1.31 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.0% | +11.8pp | -11.0% | ✓ |
-| 2008-02-15 | $83.60 | - | 2.50 | +1.23 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.7% | +7.7pp | -15.6% | ✓ |
-| 2008-02-22 | $85.42 | - | 2.50 | +1.22 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.4% | +6.0pp | -17.2% | ✓ |
-| 2008-02-29 | $86.66 | - | 2.50 | +1.27 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.5% | +3.1pp | -18.2% | ✓ |
-| 2008-03-07 | $85.26 | - | 2.50 | +1.29 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.7% | +1.5pp | -16.5% | ✓ |
-| 2008-03-14 | $85.34 | - | 2.50 | +1.29 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -7.4% | -0.3pp | -16.3% | ✗ |
-| 2008-03-20 | $83.21 | - | 2.50 | +1.30 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -3.5% | +5.1pp | -13.9% | ✓ |
-| 2008-03-28 | $84.50 | - | 2.50 | +1.29 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.7% | +2.1pp | -15.1% | ✓ |
-| 2008-04-04 | $88.05 | - | 2.50 | +1.24 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.9% | +3.6pp | -18.4% | ✓ |
-| 2008-04-11 | $88.80 | - | 2.50 | +1.23 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.5% | +2.3pp | -18.9% | ✓ |
-| 2008-04-18 | $93.18 | - | 2.50 | +1.15 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -7.7% | +2.7pp | -22.4% | ✓ |
-| 2008-04-25 | $92.69 | - | 2.50 | +1.16 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.1% | +4.2pp | -21.7% | ✓ |
-| 2008-05-02 | $95.32 | - | 2.70 | +1.39 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -9.0% | +3.7pp | -23.5% | ✓ |
-| 2008-05-09 | $97.39 | - | 2.70 | +1.35 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -15.4% | +1.1pp | -24.9% | ✓ |
-| 2008-05-16 | $100.38 | - | 2.70 | +1.22 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.8% | -1.0pp | -26.9% | ✗ |
-| 2008-05-23 | $100.73 | - | 2.70 | +1.21 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -20.7% | -3.5pp | -26.9% | ✗ |
-| 2008-05-30 | $99.15 | - | 2.70 | +1.23 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -20.1% | -1.4pp | -25.7% | ✗ |
-| 2008-06-06 | $99.50 | - | 2.70 | +1.23 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -23.0% | -4.8pp | -25.8% | ✗ |
-| 2008-06-13 | $99.40 | - | 2.70 | +1.22 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -20.1% | -4.1pp | -25.7% | ✗ |
-| 2008-06-20 | $96.62 | - | 2.70 | +1.35 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -16.3% | -4.7pp | -23.5% | ✗ |
-| 2008-06-27 | $97.80 | - | 2.70 | +1.34 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -22.9% | -11.1pp | -24.3% | ✗ |
-| 2008-07-03 | $98.63 | - | 2.70 | +1.23 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -26.3% | -10.9pp | -24.9% | ✗ |
-| 2008-07-11 | $92.25 | - | 2.70 | +1.41 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -16.3% | -7.2pp | -19.5% | ✗ |
-| 2008-07-18 | $86.05 | - | 2.70 | +1.50 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.7% | +1.0pp | -13.5% | ✓ |
-| 2008-07-25 | $82.56 | - | 2.70 | +1.55 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.5% | +3.9pp | -9.7% | ✓ |
-| 2008-08-01 | $84.31 | - | 2.50 | +1.39 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -3.2% | +5.7pp | -11.4% | ✓ |
-| 2008-08-08 | $84.40 | - | 2.50 | +1.39 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.4% | +9.2pp | -11.3% | ✓ |
-| 2008-08-15 | $84.25 | - | 2.50 | +1.39 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.5% | +10.7pp | -10.9% | ✓ |
-| 2008-08-22 | $88.10 | - | 2.50 | +1.34 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.6% | +4.9pp | -14.6% | ✓ |
-| 2008-08-29 | $86.32 | - | 2.50 | +1.36 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.9% | +6.6pp | -12.8% | ✓ |
-| 2008-09-05 | $80.22 | - | 2.50 | +1.44 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.0% | +11.2pp | -6.0% | ✓ |
-| 2008-09-12 | $84.24 | - | 2.50 | +1.39 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.0% | +8.0pp | -10.3% | ✓ |
-| 2008-09-19 | $87.80 | - | 2.50 | +1.34 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.5% | +1.3pp | -13.8% | ✓ |
-| 2008-09-26 | $86.95 | - | 2.50 | +1.34 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.6% | -0.4pp | -12.8% | ✗ |
-| 2008-10-03 | $79.38 | - | 2.50 | +1.46 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.1% | +2.1pp | -4.2% | ✓ |
-| 2008-10-10 | $57.83 | - | 2.50 | +1.83 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.5% | +17.8pp | +31.9% | ✓ |
-| 2008-10-17 | $62.35 | - | 2.50 | +1.83 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +42.8% | +11.7pp | +22.6% | ✓ |
-| 2008-10-24 | $63.91 | - | 2.50 | +1.83 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.8% | -0.4pp | +19.8% | ✓ |
-| 2008-10-31 | $74.60 | - | 2.40 | +1.41 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.0% | -9.0pp | +2.9% | ✗ |
-| 2008-11-07 | $73.46 | - | 2.40 | +1.41 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.1% | -12.5pp | +4.7% | ✗ |
-| 2008-11-14 | $72.68 | - | 2.40 | +1.42 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.1% | -19.8pp | +6.0% | ✗ |
-| 2008-11-21 | $70.49 | - | 2.40 | +1.44 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.9% | -30.1pp | +9.4% | ✗ |
-| 2008-11-28 | $79.01 | - | 2.40 | +1.32 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.8% | -26.1pp | -2.3% | ✗ |
-| 2008-12-05 | $74.42 | - | 2.40 | +1.40 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.5% | -23.4pp | +3.8% | ✗ |
-| 2008-12-12 | $79.00 | - | 2.40 | +1.31 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.1% | -27.8pp | -2.0% | ✗ |
-| 2008-12-19 | $70.85 | - | 2.40 | +1.43 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +32.7% | -13.3pp | +9.6% | ✓ |
-| 2008-12-26 | $70.35 | - | 2.40 | +1.43 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.7% | -12.5pp | +10.7% | ✓ |
-| 2009-01-02 | $76.52 | - | 2.40 | +1.35 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.4% | -13.6pp | +2.1% | ✗ |
-| 2009-01-09 | $72.82 | - | 2.40 | +1.40 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +32.8% | -14.9pp | +7.6% | ✓ |
-| 2009-01-16 | $71.74 | - | 2.40 | +1.41 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.1% | -20.2pp | +9.6% | ✓ |
-| 2009-01-23 | $70.82 | - | 2.40 | +1.41 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.2% | -19.6pp | +11.4% | ✓ |
-| 2009-01-30 | $70.52 | - | 2.15 | +0.95 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.2% | -19.4pp | +12.4% | ✓ |
-| 2009-02-06 | $74.90 | - | 2.15 | +0.88 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.0% | -18.9pp | +6.5% | ✓ |
-| 2009-02-13 | $69.73 | - | 2.15 | +0.95 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.3% | -20.9pp | +15.1% | ✓ |
-| 2009-02-20 | $65.07 | - | 2.15 | +1.02 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +60.3% | -19.2pp | +24.0% | ✓ |
-| 2009-02-27 | $60.71 | - | 2.15 | +0.99 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +77.4% | -7.7pp | +33.8% | ✓ |
-| 2009-03-06 | $58.27 | - | 2.15 | +1.03 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +87.6% | -11.0pp | +40.4% | ✓ |
-| 2009-03-13 | $62.91 | - | 2.15 | +0.95 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +67.7% | -10.1pp | +30.9% | ✓ |
-| 2009-03-20 | $64.71 | - | 2.15 | +0.92 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +67.5% | -4.9pp | +28.1% | ✓ |
-| 2009-03-27 | $68.90 | - | 2.15 | +0.83 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +63.1% | -3.3pp | +21.2% | ✓ |
-| 2009-04-03 | $70.48 | - | 2.15 | +0.80 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +61.6% | -1.7pp | +19.3% | ✓ |
-| 2009-04-09 | $69.23 | - | 2.15 | +0.82 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +66.4% | +6.4pp | +22.4% | ✓ |
-| 2009-04-17 | $66.01 | - | 2.15 | +0.88 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.4% | +12.7pp | +29.1% | ✓ |
-| 2009-04-24 | $66.60 | - | 2.15 | +0.87 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.7% | +11.2pp | +28.5% | ✓ |
-| 2009-05-01 | $66.87 | - | 2.05 | +0.52 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.0% | +11.7pp | +28.8% | ✓ |
-| 2009-05-08 | $70.38 | - | 2.05 | +0.40 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.1% | +5.0pp | +23.1% | ✓ |
-| 2009-05-15 | $65.88 | - | 2.05 | +0.54 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +62.9% | +6.8pp | +32.2% | ✓ |
-| 2009-05-22 | $64.44 | - | 2.05 | +0.57 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +68.0% | +12.9pp | +36.0% | ✓ |
-| 2009-05-29 | $66.67 | - | 2.05 | +0.49 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +63.4% | +14.3pp | +32.3% | ✓ |
-| 2009-06-05 | $69.37 | - | 2.05 | +0.39 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.8% | +11.2pp | +27.9% | ✓ |
-| 2009-06-12 | $72.67 | - | 2.05 | +0.36 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.0% | +6.1pp | +22.8% | ✓ |
-| 2009-06-19 | $68.06 | - | 2.05 | +0.40 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.1% | +11.1pp | +31.8% | ✓ |
-| 2009-06-26 | $65.95 | - | 2.05 | +0.46 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.1% | +14.1pp | +36.9% | ✓ |
-| 2009-07-02 | $64.42 | - | 2.05 | +0.49 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.4% | +16.3pp | +41.2% | ✓ |
-| 2009-07-10 | $61.40 | - | 2.05 | +0.58 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +81.7% | +23.8pp | +49.0% | ✓ |
-| 2009-07-17 | $65.12 | - | 2.05 | +0.44 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +71.8% | +27.1pp | +41.5% | ✓ |
-| 2009-07-24 | $68.43 | - | 2.05 | +0.37 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +67.6% | +25.7pp | +35.7% | ✓ |
-| 2009-07-31 | $69.47 | - | 2.20 | +0.48 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.9% | +22.5pp | +34.5% | ✓ |
-| 2009-08-07 | $69.50 | - | 2.20 | +0.48 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.6% | +25.5pp | +35.1% | ✓ |
-| 2009-08-14 | $68.63 | - | 2.20 | +0.48 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.0% | +26.3pp | +37.2% | ✓ |
-| 2009-08-21 | $69.73 | - | 2.20 | +0.47 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +42.1% | +28.3pp | +35.6% | ✓ |
-| 2009-08-28 | $70.68 | - | 2.20 | +0.46 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.2% | +26.7pp | +34.4% | ✓ |
-| 2009-09-04 | $68.96 | - | 2.20 | +0.47 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.2% | +28.3pp | +38.4% | ✓ |
-| 2009-09-11 | $70.75 | - | 2.20 | +0.45 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +42.7% | +27.8pp | +35.4% | ✓ |
-| 2009-09-18 | $72.64 | - | 2.20 | +0.44 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.1% | +26.9pp | +32.3% | ✓ |
-| 2009-09-25 | $70.66 | - | 2.20 | +0.45 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +35.6% | +22.4pp | +36.5% | ✓ |
-| 2009-10-02 | $68.14 | - | 2.20 | +0.47 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +44.4% | +29.4pp | +41.8% | ✓ |
-| 2009-10-09 | $72.76 | - | 2.20 | +0.42 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.7% | +25.5pp | +33.1% | ✓ |
-| 2009-10-16 | $76.81 | - | 2.20 | +0.39 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.4% | +21.5pp | +26.5% | ✓ |
-| 2009-10-23 | $76.68 | - | 2.20 | +0.39 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.2% | +26.2pp | +27.2% | ✓ |
-| 2009-10-30 | $76.54 | - | 2.40 | +0.63 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +50.8% | +22.1pp | +28.0% | ✓ |
-| 2009-11-06 | $77.53 | - | 2.40 | +0.62 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +44.8% | +23.3pp | +26.9% | ✓ |
-| 2009-11-13 | $77.94 | - | 2.40 | +0.62 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +44.8% | +25.0pp | +26.8% | ✓ |
-| 2009-11-20 | $76.77 | - | 2.40 | +0.62 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +35.2% | +19.5pp | +29.2% | ✓ |
-| 2009-11-27 | $78.17 | - | 2.40 | +0.61 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.6% | +15.2pp | +27.1% | ✓ |
-| 2009-12-04 | $78.07 | - | 2.40 | +0.61 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.9% | +21.2pp | +27.7% | ✓ |
-| 2009-12-11 | $77.76 | - | 2.40 | +0.61 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +41.7% | +24.1pp | +28.7% | ✓ |
-| 2009-12-18 | $76.90 | - | 2.40 | +0.61 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.9% | +24.1pp | +30.4% | ✓ |
-| 2009-12-24 | $77.43 | - | 2.40 | +0.61 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +46.5% | +29.8pp | +29.9% | ✓ |
-| 2009-12-31 | $76.99 | - | 2.40 | +0.60 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.9% | +28.9pp | +30.9% | ✓ |
+| 2008-01-04 | $93.35 | Chevron Q3 2007 results | 2.00 | +0.03 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -9.7% | +6.6pp | -24.8% | ✓ |
+| 2008-01-11 | $90.67 | Chevron Q3 2007 results | 2.00 | +0.06 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -5.1% | +9.6pp | -22.5% | ✓ |
+| 2008-01-18 | $83.46 | Chevron Q3 2007 results | 2.00 | +0.20 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +1.2% | +11.4pp | -15.6% | ✓ |
+| 2008-01-25 | $81.82 | Chevron Q3 2007 results | 2.00 | +0.22 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -2.5% | +11.3pp | -13.8% | ✓ |
+| 2008-02-01 | $82.49 | Chevron Q4 2007 results | 2.50 | +1.26 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.5% | +13.8pp | -14.4% | ✓ |
+| 2008-02-08 | $79.26 | Chevron Q4 2007 results | 2.50 | +1.31 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.0% | +11.8pp | -11.0% | ✓ |
+| 2008-02-15 | $83.60 | Chevron Q4 2007 results | 2.50 | +1.23 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.7% | +7.7pp | -15.6% | ✓ |
+| 2008-02-22 | $85.42 | Chevron Q4 2007 results | 2.50 | +1.22 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.4% | +6.0pp | -17.2% | ✓ |
+| 2008-02-29 | $86.66 | Chevron Q4 2007 results | 2.50 | +1.27 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.5% | +3.1pp | -18.2% | ✓ |
+| 2008-03-07 | $85.26 | Chevron Q4 2007 results | 2.50 | +1.29 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.7% | +1.5pp | -16.5% | ✓ |
+| 2008-03-14 | $85.34 | Chevron Q4 2007 results | 2.50 | +1.29 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -7.4% | -0.3pp | -16.3% | ✗ |
+| 2008-03-20 | $83.21 | Chevron Q4 2007 results | 2.50 | +1.30 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -3.5% | +5.1pp | -13.9% | ✓ |
+| 2008-03-28 | $84.50 | Chevron Q4 2007 results | 2.50 | +1.29 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.7% | +2.1pp | -15.1% | ✓ |
+| 2008-04-04 | $88.05 | Chevron Q4 2007 results | 2.50 | +1.24 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.9% | +3.6pp | -18.4% | ✓ |
+| 2008-04-11 | $88.80 | Chevron Q4 2007 results | 2.50 | +1.23 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.5% | +2.3pp | -18.9% | ✓ |
+| 2008-04-18 | $93.18 | Chevron Q4 2007 results | 2.50 | +1.15 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -7.7% | +2.7pp | -22.4% | ✓ |
+| 2008-04-25 | $92.69 | Chevron Q4 2007 results | 2.50 | +1.16 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.1% | +4.2pp | -21.7% | ✓ |
+| 2008-05-02 | $95.32 | Chevron Q1 2008 results | 2.70 | +1.39 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -9.0% | +3.7pp | -23.5% | ✓ |
+| 2008-05-09 | $97.39 | Chevron Q1 2008 results | 2.70 | +1.35 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -15.4% | +1.1pp | -24.9% | ✓ |
+| 2008-05-16 | $100.38 | Chevron Q1 2008 results | 2.70 | +1.22 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.8% | -1.0pp | -26.9% | ✗ |
+| 2008-05-23 | $100.73 | Chevron Q1 2008 results | 2.70 | +1.21 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -20.7% | -3.5pp | -26.9% | ✗ |
+| 2008-05-30 | $99.15 | Chevron Q1 2008 results | 2.70 | +1.23 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -20.1% | -1.4pp | -25.7% | ✗ |
+| 2008-06-06 | $99.50 | Chevron Q1 2008 results | 2.70 | +1.23 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -23.0% | -4.8pp | -25.8% | ✗ |
+| 2008-06-13 | $99.40 | Chevron Q1 2008 results | 2.70 | +1.22 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -20.1% | -4.1pp | -25.7% | ✗ |
+| 2008-06-20 | $96.62 | Chevron Q1 2008 results | 2.70 | +1.35 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -16.3% | -4.7pp | -23.5% | ✗ |
+| 2008-06-27 | $97.80 | Chevron Q1 2008 results | 2.70 | +1.34 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -22.9% | -11.1pp | -24.3% | ✗ |
+| 2008-07-03 | $98.63 | Chevron Q1 2008 results | 2.70 | +1.23 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -26.3% | -10.9pp | -24.9% | ✗ |
+| 2008-07-11 | $92.25 | Chevron Q1 2008 results | 2.70 | +1.41 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -16.3% | -7.2pp | -19.5% | ✗ |
+| 2008-07-18 | $86.05 | Chevron Q1 2008 results | 2.70 | +1.50 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.7% | +1.0pp | -13.5% | ✓ |
+| 2008-07-25 | $82.56 | Chevron Q1 2008 results | 2.70 | +1.55 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.5% | +3.9pp | -9.7% | ✓ |
+| 2008-08-01 | $84.31 | Chevron Q2 2008 results | 2.50 | +1.39 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -3.2% | +5.7pp | -11.4% | ✓ |
+| 2008-08-08 | $84.40 | Chevron Q2 2008 results | 2.50 | +1.39 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.4% | +9.2pp | -11.3% | ✓ |
+| 2008-08-15 | $84.25 | Chevron Q2 2008 results | 2.50 | +1.39 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.5% | +10.7pp | -10.9% | ✓ |
+| 2008-08-22 | $88.10 | Chevron Q2 2008 results | 2.50 | +1.34 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.6% | +4.9pp | -14.6% | ✓ |
+| 2008-08-29 | $86.32 | Chevron Q2 2008 results | 2.50 | +1.36 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.9% | +6.6pp | -12.8% | ✓ |
+| 2008-09-05 | $80.22 | Chevron Q2 2008 results | 2.50 | +1.44 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.0% | +11.2pp | -6.0% | ✓ |
+| 2008-09-12 | $84.24 | Chevron Q2 2008 results | 2.50 | +1.39 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.0% | +8.0pp | -10.3% | ✓ |
+| 2008-09-19 | $87.80 | Chevron Q2 2008 results | 2.50 | +1.34 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.5% | +1.3pp | -13.8% | ✓ |
+| 2008-09-26 | $86.95 | Chevron Q2 2008 results | 2.50 | +1.34 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.6% | -0.4pp | -12.8% | ✗ |
+| 2008-10-03 | $79.38 | Chevron Q2 2008 results | 2.50 | +1.46 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.1% | +2.1pp | -4.2% | ✓ |
+| 2008-10-10 | $57.83 | Chevron Q2 2008 results | 2.50 | +1.83 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.5% | +17.8pp | +31.9% | ✓ |
+| 2008-10-17 | $62.35 | Chevron Q2 2008 results | 2.50 | +1.83 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +42.8% | +11.7pp | +22.6% | ✓ |
+| 2008-10-24 | $63.91 | Chevron Q2 2008 results | 2.50 | +1.83 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.8% | -0.4pp | +19.8% | ✓ |
+| 2008-10-31 | $74.60 | Chevron Q3 2008 results | 2.40 | +1.41 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.0% | -9.0pp | +2.9% | ✗ |
+| 2008-11-07 | $73.46 | Chevron Q3 2008 results | 2.40 | +1.41 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.1% | -12.5pp | +4.7% | ✗ |
+| 2008-11-14 | $72.68 | Chevron Q3 2008 results | 2.40 | +1.42 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.1% | -19.8pp | +6.0% | ✗ |
+| 2008-11-21 | $70.49 | Chevron Q3 2008 results | 2.40 | +1.44 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.9% | -30.1pp | +9.4% | ✗ |
+| 2008-11-28 | $79.01 | Chevron Q3 2008 results | 2.40 | +1.32 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.8% | -26.1pp | -2.3% | ✗ |
+| 2008-12-05 | $74.42 | Chevron Q3 2008 results | 2.40 | +1.40 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.5% | -23.4pp | +3.8% | ✗ |
+| 2008-12-12 | $79.00 | Chevron Q3 2008 results | 2.40 | +1.31 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.1% | -27.8pp | -2.0% | ✗ |
+| 2008-12-19 | $70.85 | Chevron Q3 2008 results | 2.40 | +1.43 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +32.7% | -13.3pp | +9.6% | ✓ |
+| 2008-12-26 | $70.35 | Chevron Q3 2008 results | 2.40 | +1.43 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.7% | -12.5pp | +10.7% | ✓ |
+| 2009-01-02 | $76.52 | Chevron Q3 2008 results | 2.40 | +1.35 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.4% | -13.6pp | +2.1% | ✗ |
+| 2009-01-09 | $72.82 | Chevron Q3 2008 results | 2.40 | +1.40 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +32.8% | -14.9pp | +7.6% | ✓ |
+| 2009-01-16 | $71.74 | Chevron Q3 2008 results | 2.40 | +1.41 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.1% | -20.2pp | +9.6% | ✓ |
+| 2009-01-23 | $70.82 | Chevron Q3 2008 results | 2.40 | +1.41 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.2% | -19.6pp | +11.4% | ✓ |
+| 2009-01-30 | $70.52 | Chevron Q4 2008 results | 2.15 | +0.95 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.2% | -19.4pp | +12.4% | ✓ |
+| 2009-02-06 | $74.90 | Chevron Q4 2008 results | 2.15 | +0.88 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.0% | -18.9pp | +6.5% | ✓ |
+| 2009-02-13 | $69.73 | Chevron Q4 2008 results | 2.15 | +0.95 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.3% | -20.9pp | +15.1% | ✓ |
+| 2009-02-20 | $65.07 | Chevron Q4 2008 results | 2.15 | +1.02 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +60.3% | -19.2pp | +24.0% | ✓ |
+| 2009-02-27 | $60.71 | Chevron Q4 2008 results | 2.15 | +0.99 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +77.4% | -7.7pp | +33.8% | ✓ |
+| 2009-03-06 | $58.27 | Chevron Q4 2008 results | 2.15 | +1.03 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +87.6% | -11.0pp | +40.4% | ✓ |
+| 2009-03-13 | $62.91 | Chevron Q4 2008 results | 2.15 | +0.95 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +67.7% | -10.1pp | +30.9% | ✓ |
+| 2009-03-20 | $64.71 | Chevron Q4 2008 results | 2.15 | +0.92 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +67.5% | -4.9pp | +28.1% | ✓ |
+| 2009-03-27 | $68.90 | Chevron Q4 2008 results | 2.15 | +0.83 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +63.1% | -3.3pp | +21.2% | ✓ |
+| 2009-04-03 | $70.48 | Chevron Q4 2008 results | 2.15 | +0.80 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +61.6% | -1.7pp | +19.3% | ✓ |
+| 2009-04-09 | $69.23 | Chevron Q4 2008 results | 2.15 | +0.82 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +66.4% | +6.4pp | +22.4% | ✓ |
+| 2009-04-17 | $66.01 | Chevron Q4 2008 results | 2.15 | +0.88 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.4% | +12.7pp | +29.1% | ✓ |
+| 2009-04-24 | $66.60 | Chevron Q4 2008 results | 2.15 | +0.87 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.7% | +11.2pp | +28.5% | ✓ |
+| 2009-05-01 | $66.87 | Chevron Q1 2009 results | 2.05 | +0.52 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.0% | +11.7pp | +28.8% | ✓ |
+| 2009-05-08 | $70.38 | Chevron Q1 2009 results | 2.05 | +0.40 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.1% | +5.0pp | +23.1% | ✓ |
+| 2009-05-15 | $65.88 | Chevron Q1 2009 results | 2.05 | +0.54 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +62.9% | +6.8pp | +32.2% | ✓ |
+| 2009-05-22 | $64.44 | Chevron Q1 2009 results | 2.05 | +0.57 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +68.0% | +12.9pp | +36.0% | ✓ |
+| 2009-05-29 | $66.67 | Chevron Q1 2009 results | 2.05 | +0.49 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +63.4% | +14.3pp | +32.3% | ✓ |
+| 2009-06-05 | $69.37 | Chevron Q1 2009 results | 2.05 | +0.39 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.8% | +11.2pp | +27.9% | ✓ |
+| 2009-06-12 | $72.67 | Chevron Q1 2009 results | 2.05 | +0.36 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.0% | +6.1pp | +22.8% | ✓ |
+| 2009-06-19 | $68.06 | Chevron Q1 2009 results | 2.05 | +0.40 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.1% | +11.1pp | +31.8% | ✓ |
+| 2009-06-26 | $65.95 | Chevron Q1 2009 results | 2.05 | +0.46 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.1% | +14.1pp | +36.9% | ✓ |
+| 2009-07-02 | $64.42 | Chevron Q1 2009 results | 2.05 | +0.49 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.4% | +16.3pp | +41.2% | ✓ |
+| 2009-07-10 | $61.40 | Chevron Q1 2009 results | 2.05 | +0.58 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +81.7% | +23.8pp | +49.0% | ✓ |
+| 2009-07-17 | $65.12 | Chevron Q1 2009 results | 2.05 | +0.44 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +71.8% | +27.1pp | +41.5% | ✓ |
+| 2009-07-24 | $68.43 | Chevron Q1 2009 results | 2.05 | +0.37 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +67.6% | +25.7pp | +35.7% | ✓ |
+| 2009-07-31 | $69.47 | Chevron Q2 2009 results | 2.20 | +0.48 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.9% | +22.5pp | +34.5% | ✓ |
+| 2009-08-07 | $69.50 | Chevron Q2 2009 results | 2.20 | +0.48 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.6% | +25.5pp | +35.1% | ✓ |
+| 2009-08-14 | $68.63 | Chevron Q2 2009 results | 2.20 | +0.48 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.0% | +26.3pp | +37.2% | ✓ |
+| 2009-08-21 | $69.73 | Chevron Q2 2009 results | 2.20 | +0.47 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +42.1% | +28.3pp | +35.6% | ✓ |
+| 2009-08-28 | $70.68 | Chevron Q2 2009 results | 2.20 | +0.46 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.2% | +26.7pp | +34.4% | ✓ |
+| 2009-09-04 | $68.96 | Chevron Q2 2009 results | 2.20 | +0.47 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.2% | +28.3pp | +38.4% | ✓ |
+| 2009-09-11 | $70.75 | Chevron Q2 2009 results | 2.20 | +0.45 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +42.7% | +27.8pp | +35.4% | ✓ |
+| 2009-09-18 | $72.64 | Chevron Q2 2009 results | 2.20 | +0.44 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.1% | +26.9pp | +32.3% | ✓ |
+| 2009-09-25 | $70.66 | Chevron Q2 2009 results | 2.20 | +0.45 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +35.6% | +22.4pp | +36.5% | ✓ |
+| 2009-10-02 | $68.14 | Chevron Q2 2009 results | 2.20 | +0.47 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +44.4% | +29.4pp | +41.8% | ✓ |
+| 2009-10-09 | $72.76 | Chevron Q2 2009 results | 2.20 | +0.42 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.7% | +25.5pp | +33.1% | ✓ |
+| 2009-10-16 | $76.81 | Chevron Q2 2009 results | 2.20 | +0.39 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.4% | +21.5pp | +26.5% | ✓ |
+| 2009-10-23 | $76.68 | Chevron Q2 2009 results | 2.20 | +0.39 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.2% | +26.2pp | +27.2% | ✓ |
+| 2009-10-30 | $76.54 | Chevron Q3 2009 results | 2.40 | +0.63 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +50.8% | +22.1pp | +28.0% | ✓ |
+| 2009-11-06 | $77.53 | Chevron Q3 2009 results | 2.40 | +0.62 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +44.8% | +23.3pp | +26.9% | ✓ |
+| 2009-11-13 | $77.94 | Chevron Q3 2009 results | 2.40 | +0.62 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +44.8% | +25.0pp | +26.8% | ✓ |
+| 2009-11-20 | $76.77 | Chevron Q3 2009 results | 2.40 | +0.62 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +35.2% | +19.5pp | +29.2% | ✓ |
+| 2009-11-27 | $78.17 | Chevron Q3 2009 results | 2.40 | +0.61 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.6% | +15.2pp | +27.1% | ✓ |
+| 2009-12-04 | $78.07 | Chevron Q3 2009 results | 2.40 | +0.61 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.9% | +21.2pp | +27.7% | ✓ |
+| 2009-12-11 | $77.76 | Chevron Q3 2009 results | 2.40 | +0.61 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +41.7% | +24.1pp | +28.7% | ✓ |
+| 2009-12-18 | $76.90 | Chevron Q3 2009 results | 2.40 | +0.61 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.9% | +24.1pp | +30.4% | ✓ |
+| 2009-12-24 | $77.43 | Chevron Q3 2009 results | 2.40 | +0.61 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +46.5% | +29.8pp | +29.9% | ✓ |
+| 2009-12-31 | $76.99 | Chevron Q3 2009 results | 2.40 | +0.60 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.9% | +28.9pp | +30.9% | ✓ |
