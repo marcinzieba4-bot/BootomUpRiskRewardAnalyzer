@@ -2327,6 +2327,23 @@
     "note": "the Indonesian state holding of PT-FI (FCX 2008-2009); the earliest file date among the EDGAR full-text search results for CIK 831259 (first page), an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
    },
    {
+    "term": "Cenovus",
+    "first_seen": "2010-02-26",
+    "note": "the former EnCana oil sands business, ConocoPhillips' partner (COP 2008-2009); first in the FY2009 10-K, accepted 2010-02-25 17:30 ET, after the close; EDGAR full-text search, CIK 1163165; no model of any ticker contains it"
+   },
+   {
+    "term": "Eldfisk II",
+    "first_seen": "2012-02-21",
+    "approx": true,
+    "note": "a North Sea project of ConocoPhillips (COP 2008-2009); the earliest file date among the EDGAR full-text search results for CIK 1163165 (first page), an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Concho Resources",
+    "first_seen": "2020-10-19",
+    "approx": true,
+    "note": "a company ConocoPhillips agreed to buy (COP 2008-2009); the earliest file date among the EDGAR full-text search results for CIK 1163165 (first page), an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
     "term": "Advanced Polymer Solutions",
     "first_seen": "2018-02-15",
     "note": "a LyondellBasell segment name (with the A. Schulman acquisition); first in a filing under CIK 1489393 in the 8-K of 2018-02-15 (ex.99.1), EDGAR full-text search"
