@@ -247,3 +247,91 @@ By the P/E's percentile in its own window, the distance to the EPP floor, the ti
 
 One shock and one recovery drive every figure here, and the two-year windows overlap almost entirely: 208 dates are perhaps two or three independent observations. The incidents of late 2015 could not be known in 2014 or early 2015, so the losses
 of those dates say little about the method. A stock chosen for study today is a survivor.
+
+# CMG retrospective, 2018-2021: findings (HINDSIGHT)
+
+Labels only, computed after every model of the range was built, validated, committed and firewall-tested. No rule, parameter or encoding changes because of them.
+
+## The numbers
+
+209 weekly dates, 2018-01-05 to 2021-12-31 (`python3 retro/generators/cmg/findings_tables.py --from 2018-01-01 --to 2021-12-31`), medians per group, columns as above.
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| FAIR | 6 | +129.1 | +70.5 | +168.3 | +77.5 | +182.8 | +106.5 | +157.1 | -32.4 | 0/6 |
+| RICH | 203 | +48.9 | +27.7 | +95.4 | +48.3 | +96.9 | +57.7 | +77.3 | -39.9 | 29/203 |
+| 2018 H1 | 26 | +69.0 | +64.6 | +136.3 | +122.3 | +336.4 | +288.0 | +129.0 | -50.2 | 0/26 |
+| 2018 H2 | 26 | +71.5 | +57.1 | +169.2 | +137.8 | +285.6 | +216.9 | +102.8 | -50.2 | 0/26 |
+| 2019 H1 | 26 | +37.4 | +30.1 | +116.3 | +70.8 | +125.2 | +64.5 | +86.2 | -50.2 | 0/26 |
+| 2019 H2 | 26 | +56.0 | +41.0 | +125.2 | +70.0 | +90.3 | +53.2 | +82.8 | -50.2 | 0/26 |
+| 2020 H1 | 26 | +67.6 | +43.7 | +70.1 | +29.5 | +103.7 | +58.6 | +86.8 | -35.6 | 3/26 |
+| 2020 H2 | 27 | +45.7 | +7.6 | +19.8 | +5.7 | +60.1 | +26.0 | +21.0 | -38.1 | 8/27 |
+| 2021 H1 | 25 | +1.5 | -5.3 | +13.3 | +9.9 | +98.5 | +66.4 | +4.4 | -38.1 | 6/25 |
+| 2021 H2 | 27 | -15.8 | -2.9 | +6.1 | +10.0 | +62.3 | +29.3 | -3.5 | -35.4 | 12/27 |
+| all | 209 | +49.1 | +31.8 | +96.5 | +50.3 | +99.1 | +59.0 | +78.5 | -38.1 | 29/209 |
+
+2-year scenario landing by class: FAIR BULL 6, RICH BULL 158, RICH XBULL 45
+
+By latest print (2-year; the hurdle is 15%/yr, 32.25% over two years):
+
+| print | class | dates | median total % | range % | median vs SPY | cleared the hurdle | beat SPY | call hit |
+|---|---|---|---|---|---|---|---|---|
+| Q3 2017 | FAIR | 2 | +176.9 | +175.7 to +178.1 | +155.7 | 2 | 2 | 0 |
+| Q3 2017 | RICH | 3 | +162.0 | +155.4 to +163.4 | +141.0 | 3 | 3 | 0 |
+| Q4 2017 | RICH | 11 | +133.7 | +78.5 to +224.9 | +121.4 | 11 | 11 | 0 |
+| Q1 2018 | RICH | 13 | +131.4 | +106.6 to +157.9 | +118.4 | 13 | 13 | 0 |
+| Q2 2018 | RICH | 13 | +158.2 | +138.3 to +211.7 | +142.3 | 13 | 13 | 0 |
+| Q3 2018 | RICH | 15 | +176.7 | +149.5 to +259.5 | +137.1 | 15 | 15 | 0 |
+| Q4 2018 | RICH | 11 | +119.3 | +100.6 to +158.1 | +73.4 | 11 | 11 | 0 |
+| Q1 2019 | RICH | 13 | +105.7 | +86.0 to +117.3 | +51.2 | 13 | 13 | 0 |
+| Q2 2019 | RICH | 13 | +129.6 | +114.8 to +137.4 | +73.8 | 13 | 13 | 0 |
+| Q3 2019 | RICH | 15 | +106.2 | +62.7 to +146.0 | +55.9 | 15 | 15 | 0 |
+| Q4 2019 | RICH | 7 | +95.4 | +65.6 to +100.3 | +36.2 | 7 | 7 | 0 |
+| Q4 2019 | FAIR | 4 | +153.0 | +134.1 to +180.5 | +73.8 | 4 | 4 | 0 |
+| Q1 2020 | RICH | 13 | +30.5 | +14.4 to +70.8 | -1.6 | 6 | 5 | 6 |
+| Q2 2020 | RICH | 13 | +25.2 | +12.6 to +40.2 | +7.3 | 6 | 12 | 1 |
+| Q3 2020 | RICH | 15 | +9.0 | -0.0 to +25.3 | -0.8 | 0 | 7 | 8 |
+| Q4 2020 | RICH | 11 | +12.4 | +2.4 to +18.8 | +5.7 | 0 | 9 | 2 |
+| Q1 2021 | RICH | 13 | +42.2 | +22.6 to +58.4 | +36.3 | 10 | 13 | 0 |
+| Q2 2021 | RICH | 13 | +0.2 | -3.2 to +16.7 | -2.7 | 0 | 1 | 12 |
+| Q3 2021 | RICH | 11 | +30.3 | +2.2 to +40.3 | +28.0 | 2 | 11 | 0 |
+
+By the P/E's percentile in its own window, the distance to the EPP floor, the tier and the proxy composite:
+
+| group | dates | median 2y total % | range % | median vs SPY | cleared the hurdle | beat SPY |
+|---|---|---|---|---|---|---|
+| percentile up to 49 | 9 | +162.0 | +134.1 to +180.5 | +133.2 | 9 | 9 |
+| percentile 50-84 | 20 | +137.0 | +78.5 to +259.5 | +123.5 | 20 | 20 |
+| percentile 85-90 | 180 | +66.0 | -3.2 to +189.9 | +36.3 | 115 | 149 |
+| up to 60% above the EPP floor | 11 | +163.4 | +134.1 to +224.9 | +141.0 | 11 | 11 |
+| 60-150% above | 69 | +131.2 | +22.6 to +259.5 | +107.2 | 64 | 63 |
+| 150-250% above | 81 | +97.4 | -0.0 to +186.2 | +49.3 | 57 | 70 |
+| more than 250% above | 48 | +13.8 | -3.2 to +58.4 | +12.5 | 12 | 34 |
+| tier WATCHLIST | 9 | +162.0 | +134.1 to +180.5 | +133.2 | 9 | 9 |
+| tier AVOID | 200 | +87.2 | -3.2 to +259.5 | +48.0 | 135 | 169 |
+| proxy composite 1.15 | 65 | +23.0 | -0.0 to +211.7 | +5.7 | 25 | 46 |
+| proxy composite 1.35 | 53 | +119.8 | +78.5 to +224.9 | +99.8 | 53 | 53 |
+| proxy composite 1.55 | 15 | +176.7 | +149.5 to +259.5 | +137.1 | 15 | 15 |
+| proxy composite 1.7 | 39 | +120.2 | +62.7 to +180.5 | +66.3 | 39 | 39 |
+| proxy composite 2.1 | 13 | +42.2 | +22.6 to +58.4 | +36.3 | 10 | 13 |
+| proxy composite 2.25 | 11 | +30.3 | +2.2 to +40.3 | +28.0 | 2 | 11 |
+| proxy composite 2.95 | 13 | +0.2 | -3.2 to +16.7 | -2.7 | 0 | 1 |
+
+## What the series suggests (hypotheses)
+
+- **The class was wrong for most of the range.** RICH held on 29 of 203 dates. 144 of the 209 dates cleared the 15%/yr hurdle over two years, 178 beat SPY, and all 209 beat it over three years. Every date of 2018 and 2019 cleared the hurdle.
+- **A depressed EPS base made the stock look dear.** The P/E of 64-97x from April 2018 to January 2020 was on earnings well below the $15.10 of 2015, and they then rose from $6.81 to $14.05 in two years. RICH read a low denominator as a high
+  price. Test on other tickers whether RICH should be held back while EPS is far below its own ten-year peak and comparable sales are rising.
+- **One bad year disabled the scenarios.** FY2016's $0.77 gave a BEAR price of about $1 and an XBULL of +243% a year, and its P/Es near 500x capped the percentile at the 90th. Ratio B was infinite on 179 dates, and 200 of 209 were AVOID.
+  Leaving that year out would have moved only 6 classes, so the high P/E on the current EPS mattered more than the bad year.
+- **The distance to the EPP floor still ranked the dates.** Up to 60% above it the median two-year return was +163.4%, at 60-150% +131.2%, at 150-250% +97.4% and above 250% +13.8%, where 12 of 48 dates cleared the hurdle.
+  The level was not a warning, but the largest gaps were the weakest starts. In 2014-2017 dates more than 100% above the floor lost a median 36.3%, so no fixed level works in both ranges.
+- **The percentile did not help.** 180 of 209 dates sat at the 85th to 90th, with returns from -3.2% to +189.9%. In 2014-2017 the 90th percentile was the clearest warning; here it was the normal state.
+- **Strong signals again marked the weaker starts.** The Q2 2021 print has the highest composite of the range (2.95, comparable sales +31.2% against the closed restaurants of 2020) and the lowest returns (median +0.2%, none cleared). The same
+  pattern as October 2014 to July 2015. An easy comparison is not strength: test the signals on a two-year stack.
+- **The six FAIR dates were good entries.** Two in January and February 2018, four in March and April 2020: a median of +168.3% over two years. FAIR came only after a fall of a third or more from the year's high.
+
+## Not concluded
+
+One recovery and one pandemic drive every figure here, and the two-year windows overlap almost entirely: 209 dates are perhaps two or three independent observations. The new management of 2018, the growth of digital orders and the
+stimulus of 2020-2021 could not be known beforehand. A stock chosen for study today is a survivor.

@@ -491,6 +491,146 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809017000042/0001058090-17-000042-index.htm",
    "supports": "a further $100 million of share repurchases",
    "filed": "accepted 2017-10-24 16:26 ET (after the close), so dated the next trading day"
+  },
+  "CG71": {
+   "published": "2018-02-07",
+   "title": "Chipotle Q4 2017 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809018000009/0001058090-18-000009-index.htm",
+   "supports": "Q4 2017 and full-year 2017 results; outlook for 2018",
+   "filed": "accepted 2018-02-06 16:27 ET (after the close), so dated the next trading day"
+  },
+  "CG72": {
+   "published": "2018-02-09",
+   "title": "Chipotle FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809018000018/0001058090-18-000018-index.htm",
+   "supports": "five-year selected data, 2013-2017; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2018-02-08 17:17 ET (after the close), so dated the next trading day"
+  },
+  "CG73": {
+   "published": "2018-04-26",
+   "title": "Chipotle Q1 2018 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809018000040/0001058090-18-000040-index.htm",
+   "supports": "Q1 2018 results; outlook for 2018; an additional $100 million of share repurchases",
+   "filed": "accepted 2018-04-25 16:13 ET (after the close), so dated the next trading day"
+  },
+  "CG74": {
+   "published": "2018-07-27",
+   "title": "Chipotle Q2 2018 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809018000045/0001058090-18-000045-index.htm",
+   "supports": "Q2 2018 results; outlook for 2018; EPS without the company's listed one-offs",
+   "filed": "accepted 2018-07-26 16:13 ET (after the close), so dated the next trading day"
+  },
+  "CG75": {
+   "published": "2018-10-26",
+   "title": "Chipotle Q3 2018 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809018000053/0001058090-18-000053-index.htm",
+   "supports": "Q3 2018 results; outlook for 2018 and 2019; EPS without the company's listed one-offs",
+   "filed": "accepted 2018-10-25 16:23 ET (after the close), so dated the next trading day"
+  },
+  "CG76": {
+   "published": "2019-02-07",
+   "title": "Chipotle Q4 2018 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809019000005/0001058090-19-000005-index.htm",
+   "supports": "Q4 2018 and full-year 2018 results; outlook for 2019; an additional $100 million of share repurchases; EPS without the company's listed one-offs, 2018 and 2017",
+   "filed": "accepted 2019-02-06 16:21 ET (after the close), so dated the next trading day"
+  },
+  "CG77": {
+   "published": "2019-02-08",
+   "title": "Chipotle FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809019000007/0001058090-19-000007-index.htm",
+   "supports": "five-year selected data, 2014-2018; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2019-02-07 21:44 ET (after the close), so dated the next trading day"
+  },
+  "CG78": {
+   "published": "2019-04-25",
+   "title": "Chipotle Q1 2019 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809019000012/0001058090-19-000012-index.htm",
+   "supports": "Q1 2019 results; outlook for 2019; EPS without the company's listed one-offs",
+   "filed": "accepted 2019-04-24 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG79": {
+   "published": "2019-07-24",
+   "title": "Chipotle Q2 2019 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809019000027/0001058090-19-000027-index.htm",
+   "supports": "Q2 2019 results; outlook for 2019; an additional $100 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2019-07-23 16:12 ET (after the close), so dated the next trading day"
+  },
+  "CG80": {
+   "published": "2019-10-23",
+   "title": "Chipotle Q3 2019 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809019000035/0001058090-19-000035-index.htm",
+   "supports": "Q3 2019 results; outlook for 2019 and 2020; EPS without the company's listed one-offs",
+   "filed": "accepted 2019-10-22 16:10 ET (after the close), so dated the next trading day"
+  },
+  "CG81": {
+   "published": "2020-02-05",
+   "title": "Chipotle Q4 2019 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809020000008/0001058090-20-000008-index.htm",
+   "supports": "Q4 2019 and full-year 2019 results; outlook for 2020; an additional $100 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2020-02-04 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG82": {
+   "published": "2020-02-05",
+   "title": "Chipotle FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809020000010/0001058090-20-000010-index.htm",
+   "supports": "five-year selected data, 2015-2019; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2020-02-04 21:00 ET (after the close), so dated the next trading day"
+  },
+  "CG83": {
+   "published": "2020-04-22",
+   "title": "Chipotle Q1 2020 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809020000015/0001058090-20-000015-index.htm",
+   "supports": "Q1 2020 results; the outlook for 2020 withdrawn; share repurchases suspended; EPS without the company's listed one-offs",
+   "filed": "accepted 2020-04-21 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG84": {
+   "published": "2020-07-23",
+   "title": "Chipotle Q2 2020 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809020000026/0001058090-20-000026-index.htm",
+   "supports": "Q2 2020 results; no outlook for 2020; EPS without the company's listed one-offs",
+   "filed": "accepted 2020-07-22 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG85": {
+   "published": "2020-10-22",
+   "title": "Chipotle Q3 2020 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809020000035/0001058090-20-000035-index.htm",
+   "supports": "Q3 2020 results; no outlook for 2020; EPS without the company's listed one-offs",
+   "filed": "accepted 2020-10-21 16:08 ET (after the close), so dated the next trading day"
+  },
+  "CG86": {
+   "published": "2021-02-03",
+   "title": "Chipotle Q4 2020 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809021000005/0001058090-21-000005-index.htm",
+   "supports": "Q4 2020 and full-year 2020 results; outlook for 2021; EPS without the company's listed one-offs",
+   "filed": "accepted 2021-02-02 16:12 ET (after the close), so dated the next trading day"
+  },
+  "CG87": {
+   "published": "2021-02-10",
+   "title": "Chipotle FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809021000010/0001058090-21-000010-index.htm",
+   "supports": "five-year selected data, 2016-2020; restaurants, comparable sales, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2021-02-09 21:59 ET (after the close), so dated the next trading day"
+  },
+  "CG88": {
+   "published": "2021-04-22",
+   "title": "Chipotle Q1 2021 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809021000014/0001058090-21-000014-index.htm",
+   "supports": "Q1 2021 results; outlook for 2021; an additional $100 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2021-04-21 16:12 ET (after the close), so dated the next trading day"
+  },
+  "CG89": {
+   "published": "2021-07-21",
+   "title": "Chipotle Q2 2021 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809021000033/0001058090-21-000033-index.htm",
+   "supports": "Q2 2021 results; outlook for 2021; an additional $200 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2021-07-20 16:11 ET (after the close), so dated the next trading day"
+  },
+  "CG90": {
+   "published": "2021-10-22",
+   "title": "Chipotle Q3 2021 results (8-K earnings release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809021000044/0001058090-21-000044-index.htm",
+   "supports": "Q3 2021 results; outlook for 2021; an additional $100 million of share repurchases; EPS without the company's listed one-offs",
+   "filed": "accepted 2021-10-21 16:40 ET (after the close), so dated the next trading day"
   }
  },
  "rule_t": {
@@ -2129,6 +2269,511 @@
     "ECOMMERCE": "the FY2016 10-K names no online retailer as a rival; its online words are its own ordering ('Our online ordering system allows guests to place orders online or through our mobile app.')",
     "STREAMING": "the FY2016 10-K does not contain the word streaming",
     "ENERGY_TRANSITION": "the FY2016 10-K names climate change as a risk to its ingredients ('including any changes associated with global climate change, could have a significant impact on the price or availability of some of our ingredients'), and no reserves or refining"
+   }
+  },
+  {
+   "published": "2018-02-09",
+   "published_note": "FY2017 10-K",
+   "fy_label": "FY17",
+   "sources": [
+    "CG38",
+    "CG43",
+    "CG48",
+    "CG56",
+    "CG64",
+    "CG72"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.17
+   },
+   "eps_gaap": {
+    "2008": 2.36,
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.17
+   },
+   "eps_sources": {
+    "2008": "CG38",
+    "2009": "CG43",
+    "2010": "CG48",
+    "2011": "CG56",
+    "2012": "CG64",
+    "2013": "CG72",
+    "2014": "CG72",
+    "2015": "CG72",
+    "2016": "CG72",
+    "2017": "CG72"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2008": 1331.968,
+    "2009": 1518.417,
+    "2010": 1835.922,
+    "2011": 2269.548,
+    "2012": 2731.224,
+    "2013": 3214.591,
+    "2014": 4108.269,
+    "2015": 4501.223,
+    "2016": 3904.384,
+    "2017": 4476.412
+   },
+   "diluted_shares_m": {
+    "2008": 33.146,
+    "2009": 32.102,
+    "2010": 31.735,
+    "2011": 31.775,
+    "2012": 31.783,
+    "2013": 31.281,
+    "2014": 31.512,
+    "2015": 31.494,
+    "2016": 29.77,
+    "2017": 28.561
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY13 from the FY2012, FY2013, FY2014, FY2015 and FY2016 10-Ks); the ten years to FY17",
+   "prev_fy_op_margin": 6.05,
+   "prev_fy_op_margin_note": "FY17 income from operations over total revenue (CG72)",
+   "prev_fy_pretax_margin": 6.16,
+   "prev_fy_pretax_margin_note": "FY17 income before income taxes over total revenue (CG72)",
+   "prev_fy_growth": 14.7,
+   "prev_fy_comps": 6.4,
+   "prev_fy_restaurants": 2408,
+   "tax_rate": 0.3608,
+   "tax_note": "FY17 provision over income before income taxes (CG72)",
+   "groups": [
+    [
+     "Revenue",
+     4476.412,
+     14.7
+    ]
+   ],
+   "groups_basis": "FY17 revenue by line of the statement of income",
+   "cash_m": 509.0,
+   "debt_m": 2.6,
+   "fcf_m": 250.3,
+   "cash_label": "cash and short-term investments",
+   "why": "A restaurant company (the FY2017 10-K: 'operates Chipotle Mexican Grill restaurants, which serve a focused menu of burritos, tacos, burrito bowls (a burrito without the tortilla) and salads, made using fresh ingredients') whose regions are reported as one segment ('aggregate our operations into one reportable segment'). 'The fast-casual, quick-service, and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'Many of our competitors offer dine-in, carry-out, online, catering, and delivery services.' Its risk factors: 'Our success also depends to a significant extent on consumer confidence, which is influenced by general economic conditions and discretionary income levels.' On food safety: 'We may continue to be negatively impacted by food safety incidents'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 4476412,
+     "food": 1535428,
+     "labor": 1205992,
+     "occupancy": 327132,
+     "other": 651644,
+     "op": 270794
+    },
+    "pretax": 275743,
+    "tax": 99490,
+    "cfo": 467105,
+    "capex": 216777
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2017 10-K names cloud computing as a service it uses ('we are relying increasingly on cloud computing and other technologies that result in third parties holding significant amounts of customer or employee information on our behalf'), not as a rival",
+    "ECOMMERCE": "the FY2017 10-K names no online retailer as a rival; it names companies that deliver meals ('Meal kit delivery companies and other eat-at-home options also present some degree of competition for our restaurants.'), and its online words are its own ordering ('Our digital ordering system allows guests to place orders online or through our mobile app')",
+    "STREAMING": "the FY2017 10-K does not contain the word streaming",
+    "ENERGY_TRANSITION": "the FY2017 10-K names climate change as a risk to its ingredients ('including any changes associated with global climate change, could have a significant impact on the price or availability of some of our ingredients'), and no reserves or refining"
+   }
+  },
+  {
+   "published": "2019-02-08",
+   "published_note": "FY2018 10-K",
+   "fy_label": "FY18",
+   "sources": [
+    "CG43",
+    "CG48",
+    "CG56",
+    "CG64",
+    "CG72",
+    "CG76",
+    "CG77"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.81,
+    "2018": 9.06
+   },
+   "eps_gaap": {
+    "2009": 3.95,
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.17,
+    "2018": 6.31
+   },
+   "eps_sources": {
+    "2009": "CG43",
+    "2010": "CG48",
+    "2011": "CG56",
+    "2012": "CG64",
+    "2013": "CG72",
+    "2014": "CG77",
+    "2015": "CG77",
+    "2016": "CG77",
+    "2017": "CG76",
+    "2018": "CG76"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2009": 1518.417,
+    "2010": 1835.922,
+    "2011": 2269.548,
+    "2012": 2731.224,
+    "2013": 3214.591,
+    "2014": 4108.269,
+    "2015": 4501.223,
+    "2016": 3904.384,
+    "2017": 4476.412,
+    "2018": 4864.985
+   },
+   "diluted_shares_m": {
+    "2009": 32.102,
+    "2010": 31.735,
+    "2011": 31.775,
+    "2012": 31.783,
+    "2013": 31.281,
+    "2014": 31.512,
+    "2015": 31.494,
+    "2016": 29.77,
+    "2017": 28.561,
+    "2018": 27.962
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY14 from the FY2013, FY2014, FY2015, FY2016 and FY2017 10-Ks); FY17 $6.81 without the one-offs the Q4 2018 release lists (reported $6.17); FY18 $9.06 without the one-offs the Q4 2018 release lists (reported $6.31); the ten years to FY18",
+   "prev_fy_op_margin": 5.31,
+   "prev_fy_op_margin_note": "FY18 income from operations over total revenue (CG77)",
+   "prev_fy_pretax_margin": 5.52,
+   "prev_fy_pretax_margin_note": "FY18 income before income taxes over total revenue (CG77)",
+   "prev_fy_growth": 8.7,
+   "prev_fy_comps": 4.0,
+   "prev_fy_restaurants": 2491,
+   "tax_rate": 0.3423,
+   "tax_note": "FY18 provision over income before income taxes (CG77)",
+   "groups": [
+    [
+     "Revenue",
+     4864.985,
+     8.7
+    ]
+   ],
+   "groups_basis": "FY18 revenue by line of the statement of income",
+   "cash_m": 676.8,
+   "debt_m": 2.4,
+   "fcf_m": 334.2,
+   "cash_label": "cash and short-term investments",
+   "why": "A restaurant company (the FY2018 10-K: 'operates Chipotle Mexican Grill restaurants, which feature a relevant menu of burritos, burrito bowls (a burrito without the tortilla), tacos, and salads') whose regions are reported as one segment ('aggregate into one reportable segment'). 'The fast-casual, quick-service, and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'Many of our competitors offer dine-in, carry-out, online, catering, and delivery services.' Its risk factors: 'Our success also depends to a significant extent on consumer confidence, which is influenced by general economic conditions and discretionary income levels.' On food safety: 'We may continue to be negatively impacted by food safety incidents'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 4864985,
+     "food": 1600760,
+     "labor": 1326079,
+     "occupancy": 347123,
+     "other": 680031,
+     "op": 258368
+    },
+    "pretax": 268436,
+    "tax": 91883,
+    "cfo": 621552,
+    "capex": 287390
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2018 10-K names cloud computing as a service it uses ('we are relying increasingly on cloud computing and other technologies that result in third parties holding significant amounts of guest or employee information on our behalf'), not as a rival",
+    "ECOMMERCE": "the FY2018 10-K names no online retailer as a rival; it names companies that deliver meals ('Meal kit delivery companies and other eat-at-home options also present some degree of competition for our restaurants.'), and its online words are its own ordering ('Our digital ordering system allows guests to place orders online or through our mobile app')",
+    "STREAMING": "the FY2018 10-K does not contain the word streaming",
+    "ENERGY_TRANSITION": "the FY2018 10-K names climate change as a risk to its ingredients ('including any changes associated with global climate change, could have a significant impact on the price or availability of some of our ingredients'), and no reserves or refining",
+    "EV": "the FY2018 10-K names no electric vehicle"
+   }
+  },
+  {
+   "published": "2020-02-05",
+   "published_note": "FY2019 10-K",
+   "fy_label": "FY19",
+   "sources": [
+    "CG48",
+    "CG56",
+    "CG64",
+    "CG72",
+    "CG77",
+    "CG76",
+    "CG81",
+    "CG82"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.81,
+    "2018": 9.06,
+    "2019": 14.05
+   },
+   "eps_gaap": {
+    "2010": 5.64,
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.17,
+    "2018": 6.31,
+    "2019": 12.38
+   },
+   "eps_sources": {
+    "2010": "CG48",
+    "2011": "CG56",
+    "2012": "CG64",
+    "2013": "CG72",
+    "2014": "CG77",
+    "2015": "CG82",
+    "2016": "CG82",
+    "2017": "CG76",
+    "2018": "CG76",
+    "2019": "CG81"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2010": 1835.922,
+    "2011": 2269.548,
+    "2012": 2731.224,
+    "2013": 3214.591,
+    "2014": 4108.269,
+    "2015": 4501.223,
+    "2016": 3904.384,
+    "2017": 4476.412,
+    "2018": 4864.985,
+    "2019": 5586.369
+   },
+   "diluted_shares_m": {
+    "2010": 31.735,
+    "2011": 31.775,
+    "2012": 31.783,
+    "2013": 31.281,
+    "2014": 31.512,
+    "2015": 31.494,
+    "2016": 29.77,
+    "2017": 28.561,
+    "2018": 27.962,
+    "2019": 28.295
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY15 from the FY2014, FY2015, FY2016, FY2017 and FY2018 10-Ks); FY17 $6.81 without the one-offs the Q4 2018 release lists (reported $6.17); FY18 $9.06 without the one-offs the Q4 2018 release lists (reported $6.31); FY19 $14.05 without the one-offs the Q4 2019 release lists (reported $12.38); the ten years to FY19",
+   "prev_fy_op_margin": 7.95,
+   "prev_fy_op_margin_note": "FY19 income from operations over total revenue (CG82)",
+   "prev_fy_pretax_margin": 8.2,
+   "prev_fy_pretax_margin_note": "FY19 income before income taxes over total revenue (CG82)",
+   "prev_fy_growth": 14.8,
+   "prev_fy_comps": 11.1,
+   "prev_fy_restaurants": 2622,
+   "tax_rate": 0.2359,
+   "tax_note": "FY19 provision over income before income taxes (CG82)",
+   "groups": [
+    [
+     "Revenue",
+     5586.369,
+     14.8
+    ]
+   ],
+   "groups_basis": "FY19 revenue by line of the statement of income",
+   "cash_m": 880.8,
+   "debt_m": 2.6,
+   "debt_text": "deemed landlord financing payments due $2.6M",
+   "fcf_m": 387.7,
+   "cash_label": "cash and short-term investments",
+   "why": "A restaurant company (the FY2019 10-K: 'operates Chipotle Mexican Grill restaurants, which feature a relevant menu of burritos, burrito bowls (a burrito without the tortilla), tacos, and salads') whose regions are reported as one segment ('have aggregated our operations to one reportable segment'). 'The fast-casual, quick-service, and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'Many of our competitors offer dine-in, carry-out, online, catering, and delivery services.' Its risk factors: 'Restaurant dining generally is dependent upon consumer discretionary spending, which may be affected by general economic conditions that are largely beyond our control.' On food safety: 'food safety incidents continue to occur in the food service industry because food safety risks cannot be completely eliminated in any restaurant'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 5586369,
+     "food": 1847916,
+     "labor": 1472060,
+     "occupancy": 363072,
+     "other": 760831,
+     "op": 443958
+    },
+    "pretax": 458285,
+    "tax": 108127,
+    "cfo": 721632,
+    "capex": 333912
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2019 10-K mentions cloud computing only in an accounting policy ('the accounting for implementation costs in cloud computing arrangements'), not as a rival",
+    "ECOMMERCE": "the FY2019 10-K names no online retailer as a rival; it names companies that deliver meals ('Competition from delivery aggregators and other food delivery services has also increased in recent years, particularly in urbanized areas, and is expected to continue to increase.'), and its online words are its own ordering ('Our digital ordering system allows guests to place orders online or through our mobile app'; 'technologies that facilitate e-commerce')",
+    "STREAMING": "the FY2019 10-K does not contain the word streaming",
+    "ENERGY_TRANSITION": "the FY2019 10-K names climate change as a risk to its ingredients ('including any changes associated with global climate change, could have a significant impact on the price or availability of some of our ingredients'), and no reserves or refining",
+    "EV": "the FY2019 10-K names no electric vehicle",
+    "CRYPTO": "the FY2019 10-K names no cryptocurrency or blockchain"
+   }
+  },
+  {
+   "published": "2021-02-10",
+   "published_note": "FY2020 10-K",
+   "fy_label": "FY20",
+   "sources": [
+    "CG56",
+    "CG64",
+    "CG72",
+    "CG77",
+    "CG82",
+    "CG76",
+    "CG81",
+    "CG86",
+    "CG87"
+   ],
+   "listing": "2006-01-26",
+   "company": "Chipotle Mexican Grill, Inc.",
+   "exchange": "NYSE",
+   "business_line": "fast-casual restaurants",
+   "eps_normalized": {
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.81,
+    "2018": 9.06,
+    "2019": 14.05,
+    "2020": 10.73
+   },
+   "eps_gaap": {
+    "2011": 6.76,
+    "2012": 8.75,
+    "2013": 10.47,
+    "2014": 14.13,
+    "2015": 15.1,
+    "2016": 0.77,
+    "2017": 6.17,
+    "2018": 6.31,
+    "2019": 12.38,
+    "2020": 12.52
+   },
+   "eps_sources": {
+    "2011": "CG56",
+    "2012": "CG64",
+    "2013": "CG72",
+    "2014": "CG77",
+    "2015": "CG82",
+    "2016": "CG87",
+    "2017": "CG76",
+    "2018": "CG76",
+    "2019": "CG81",
+    "2020": "CG86"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_m": {
+    "2011": 2269.548,
+    "2012": 2731.224,
+    "2013": 3214.591,
+    "2014": 4108.269,
+    "2015": 4501.223,
+    "2016": 3904.384,
+    "2017": 4476.412,
+    "2018": 4864.985,
+    "2019": 5586.369,
+    "2020": 5984.634
+   },
+   "diluted_shares_m": {
+    "2011": 31.775,
+    "2012": 31.783,
+    "2013": 31.281,
+    "2014": 31.512,
+    "2015": 31.494,
+    "2016": 29.77,
+    "2017": 28.561,
+    "2018": 27.962,
+    "2019": 28.295,
+    "2020": 28.416
+   },
+   "normalization": "diluted EPS as the latest 10-K to report each year has it (years before FY16 from the FY2015, FY2016, FY2017, FY2018 and FY2019 10-Ks); FY17 $6.81 without the one-offs the Q4 2018 release lists (reported $6.17); FY18 $9.06 without the one-offs the Q4 2018 release lists (reported $6.31); FY19 $14.05 without the one-offs the Q4 2019 release lists (reported $12.38); FY20 $10.73 without the one-offs the Q4 2020 release lists (reported $12.52); the ten years to FY20",
+   "prev_fy_op_margin": 4.85,
+   "prev_fy_op_margin_note": "FY20 income from operations over total revenue (CG87)",
+   "prev_fy_pretax_margin": 4.91,
+   "prev_fy_pretax_margin_note": "FY20 income before income taxes over total revenue (CG87)",
+   "prev_fy_growth": 7.1,
+   "prev_fy_comps": 1.8,
+   "prev_fy_restaurants": 2768,
+   "tax_rate": -0.211,
+   "tax_note": "FY20 provision over income before income taxes (CG87)",
+   "groups": [
+    [
+     "Food and beverage revenue",
+     5920.545,
+     6.5
+    ],
+    [
+     "Delivery service revenue",
+     64.089,
+     153.0
+    ]
+   ],
+   "groups_basis": "FY20 revenue by line of the statement of income",
+   "cash_m": 1053.9,
+   "debt_m": 1.8,
+   "fcf_m": 290.5,
+   "cash_label": "cash and marketable investments",
+   "why": "A restaurant company (the FY2020 10-K: 'owns and operates Chipotle Mexican Grill restaurants, which feature a relevant menu of burritos, burrito bowls (a burrito without the tortilla), tacos, and salads') whose regions are reported as one segment ('have aggregated our operations to one reportable segment'). 'The fast-casual, quick-service, and casual dining segments of the restaurant industry are highly competitive with respect to, among other things, taste, price, food quality and presentation'. 'Many of our competitors also offer dine-in, carry-out, online, catering, and delivery services.' Its risk factors: 'Restaurant dining generally is dependent upon consumer discretionary spending, which may be affected by general economic conditions that are beyond our control.' On the pandemic: 'The novel coronavirus (COVID-19) pandemic has adversely affected and could continue to adversely affect our financial results, operations and outlook for an extended period of time.'",
+   "margin_signal_name": "Operating margin change",
+   "raw": {
+    "year": {
+     "rev": 5984634,
+     "food": 1932766,
+     "labor": 1593013,
+     "occupancy": 387762,
+     "other": 1030012,
+     "op": 290164
+    },
+    "pretax": 293781,
+    "tax": -61985,
+    "cfo": 663847,
+    "capex": 373352
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2020 10-K mentions cloud computing only in an accounting policy ('the accounting for implementation costs in cloud computing arrangements'), not as a rival",
+    "ECOMMERCE": "the FY2020 10-K names no online retailer as a rival; it names companies that deliver meals ('Competition from food delivery services, which offer meals from a wide variety of restaurants, also has increased in recent years, particularly during COVID-19, and is expected to continue to increase.'), and its online words are its own ordering ('Digital sales, which includes delivery and customer pick-up, accounted for 46.2% of our total sales in 2020')",
+    "STREAMING": "the FY2020 10-K does not contain the word streaming",
+    "ENERGY_TRANSITION": "the FY2020 10-K names climate change as a risk to its ingredients ('including related to global climate change, could have a significant impact on the price or availability of some of our ingredients'), and no reserves or refining",
+    "EV": "the FY2020 10-K names no electric vehicle",
+    "CRYPTO": "the FY2020 10-K names no cryptocurrency or blockchain"
    }
   }
  ],
@@ -4709,6 +5354,1036 @@
    },
    "note": "left in, no figure without it is published: 'Diluted earnings per share was $0.69, net of a $0.64 impact from estimated charges recorded related to the data security incident and approximately $0.13 of impacts from Hurricanes Harvey and Irma'",
    "next_print": "Q4 2017 results"
+  },
+  {
+   "quarter": "Q4 2017",
+   "q": 4,
+   "fy": 2017,
+   "published": "2018-02-07",
+   "source": "CG71",
+   "release_time": "accepted 2018-02-06 16:27 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1110100,
+     "food": 379914,
+     "labor": 305428,
+     "occupancy": 84650,
+     "other": 175038,
+     "op": 60029
+    },
+    "prior": {
+     "rev": 1034560,
+     "food": 365612,
+     "labor": 284250,
+     "occupancy": 76489,
+     "other": 168563,
+     "op": 30550
+    },
+    "restaurants": 2408,
+    "restaurants0": 2250,
+    "eps": [
+     1.55,
+     0.55
+    ]
+   },
+   "revenue_m": 1110.1,
+   "revenue_pct": 7.3,
+   "comps_pct": 0.9,
+   "comps_prior": -4.8,
+   "rl_margin": 14.87,
+   "rl_margin_bp": 137.2,
+   "op_margin": 5.41,
+   "op_margin_bp": 245.5,
+   "restaurants": 2408,
+   "restaurants_pct": 7.0,
+   "avg_sales_k": 1940,
+   "eps_q": 1.55,
+   "eps_q_prior": 0.55,
+   "diluted_shares_m": 28.164,
+   "food_pct": 34.2,
+   "food_pct_prior": 35.3,
+   "labor_pct": 27.5,
+   "labor_pct_prior": 27.5,
+   "driver": "Comparable restaurant sales increased as a result of an increase in the average check, including a 2.4% impact from menu price increases taken in select restaurants during the second and fourth quarters of 2017, partially offset by a decrease in transactions.",
+   "outlook": {
+    "2018": [
+     "Comparable restaurant sales increases in the low single digits",
+     "130 - 150 new restaurant openings",
+     "An estimated effective tax rate for the full year of between 30.0% and 31.0%, which includes an underlying effective tax rate of about 27% to 28%, plus the effect of prior year employee equity plans which may either expire without vesting (resulting in no tax deduction), or vest at lower realized values (resulting in a lower tax deduction). While we expect future underlying effective tax rates in the 27% to 28% range, these rates will be further impacted by volatility due to accounting for taxes associated with previous and future stock-based compensation awards as well as a deferred tax asset related to market-based performance stock awards which may not vest."
+    ]
+   },
+   "note": "left in, no figure without it is published: 'Diluted earnings per share was $1.55, including a benefit of $0.21 per share resulting from changes in U.S. tax law, compared to $0.55 in the fourth quarter of 2016'",
+   "next_print": "Q1 2018 results",
+   "fy_actual": {
+    "fy": 2017,
+    "fy_label": "FY17",
+    "eps_normalized": 6.17,
+    "revenue_usd_m": 4476.412,
+    "diluted_shares_m": 28.561,
+    "normalization_note": "FY17 $6.17 as reported (CG71)",
+    "op_margin": 6.05,
+    "op_margin_note": "FY17 income from operations over total revenue (CG71)",
+    "pretax_margin": 6.16,
+    "pretax_margin_note": "FY17 income before income taxes over total revenue (CG71)",
+    "growth": 14.7,
+    "comps": 6.4,
+    "restaurants": 2408,
+    "tax_rate": 0.3608,
+    "tax_note": "FY17 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2018",
+   "q": 1,
+   "fy": 2018,
+   "published": "2018-04-26",
+   "source": "CG73",
+   "release_time": "accepted 2018-04-25 16:13 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1148397,
+     "food": 371915,
+     "labor": 318863,
+     "occupancy": 85256,
+     "other": 148069,
+     "op": 92808
+    },
+    "prior": {
+     "rev": 1068829,
+     "food": 361795,
+     "labor": 287851,
+     "occupancy": 78962,
+     "other": 150609,
+     "op": 73173
+    },
+    "restaurants": 2441,
+    "restaurants0": 2291,
+    "eps": [
+     2.13,
+     1.6
+    ]
+   },
+   "revenue_m": 1148.397,
+   "revenue_pct": 7.4,
+   "comps_pct": 2.2,
+   "comps_prior": 17.8,
+   "rl_margin": 19.53,
+   "rl_margin_bp": 179.1,
+   "op_margin": 8.08,
+   "op_margin_bp": 123.5,
+   "restaurants": 2441,
+   "restaurants_pct": 6.5,
+   "avg_sales_k": 1941,
+   "eps_q": 2.13,
+   "eps_q_prior": 1.6,
+   "diluted_shares_m": 27.95,
+   "food_pct": 32.4,
+   "food_pct_prior": 33.8,
+   "labor_pct": 27.8,
+   "labor_pct_prior": 26.9,
+   "driver": "Comparable restaurant sales increases were attributable to an increase in average check, including a 4.9% benefit from menu price increases that have been taken in almost all our restaurants over the past twelve months, partially offset by fewer transactions in our restaurants.",
+   "outlook": {
+    "2018": [
+     "Comparable restaurant sales increases in the low-single digits",
+     "130 to 150 new restaurant openings",
+     "An estimated effective full year tax rate of approximately 32.5% - 33.5%, with quarterly tax rates of around 29% in the second and third quarters and up to as high as 38.5% in the fourth quarter as a result of an additional anticipated write-off of deferred tax assets associated with stock-based compensation awards."
+    ]
+   },
+   "note": "",
+   "next_print": "Q2 2018 results"
+  },
+  {
+   "quarter": "Q2 2018",
+   "q": 2,
+   "fy": 2018,
+   "published": "2018-07-27",
+   "source": "CG74",
+   "release_time": "accepted 2018-07-26 16:13 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1266520,
+     "food": 413096,
+     "labor": 341842,
+     "occupancy": 86772,
+     "other": 175171,
+     "op": 67957
+    },
+    "prior": {
+     "rev": 1169409,
+     "food": 399152,
+     "labor": 305851,
+     "occupancy": 80321,
+     "other": 163685,
+     "op": 106725
+    },
+    "restaurants": 2467,
+    "restaurants0": 2339,
+    "eps": [
+     1.68,
+     2.32
+    ]
+   },
+   "revenue_m": 1266.52,
+   "revenue_pct": 8.3,
+   "comps_pct": 3.3,
+   "comps_prior": 8.1,
+   "rl_margin": 19.71,
+   "rl_margin_bp": 86.3,
+   "op_margin": 5.37,
+   "op_margin_bp": -376.1,
+   "restaurants": 2467,
+   "restaurants_pct": 5.5,
+   "avg_sales_k": 1950,
+   "eps_q": 2.87,
+   "eps_q_prior": 2.32,
+   "diluted_shares_m": 27.935,
+   "food_pct": 32.6,
+   "food_pct_prior": 34.1,
+   "labor_pct": 27.0,
+   "labor_pct_prior": 26.2,
+   "driver": "Comparable restaurant sales improved primarily as a result of an increase in average check, including a 4.0% effective menu price increase and customers adding queso, partially offset by 1.8% fewer comparable restaurant transactions.",
+   "outlook": {
+    "2018": [
+     "Comparable restaurant sales increases in the low to mid-single digits, an increase from the prior low-single digit expectations",
+     "New restaurants openings at the lower end of the previously announced guidance of 130 to 150",
+     "In Q3, we expect our effective tax rate to be around 30.3%, and our Q4 tax rate to be as high as 43%. Both of these increases are due to a lower pretax income as a result of restructuring expenses and restaurant closure costs, as well as an expected write-off of deferred tax assets for stock compensation awards that likely will not vest"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $1.68 against $2.32: 'Diluted earnings per share was $1.68, net of a $1.19 after-tax impact from expenses related to restaurant asset impairment, corporate restructuring, and certain legal costs, a 27.6% decrease from $2.32'",
+   "next_print": "Q3 2018 results"
+  },
+  {
+   "quarter": "Q3 2018",
+   "q": 3,
+   "fy": 2018,
+   "published": "2018-10-26",
+   "source": "CG75",
+   "release_time": "accepted 2018-10-25 16:23 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1225007,
+     "food": 409213,
+     "labor": 332865,
+     "occupancy": 86691,
+     "other": 167488,
+     "op": 57991
+    },
+    "prior": {
+     "rev": 1128074,
+     "food": 394567,
+     "labor": 306862,
+     "occupancy": 83199,
+     "other": 162312,
+     "op": 30867
+    },
+    "restaurants": 2463,
+    "restaurants0": 2374,
+    "eps": [
+     1.36,
+     0.69
+    ]
+   },
+   "revenue_m": 1225.007,
+   "revenue_pct": 8.6,
+   "comps_pct": 4.4,
+   "comps_prior": 1.0,
+   "rl_margin": 18.67,
+   "rl_margin_bp": 261.6,
+   "op_margin": 4.73,
+   "op_margin_bp": 199.8,
+   "restaurants": 2463,
+   "restaurants_pct": 3.7,
+   "avg_sales_k": 1980,
+   "eps_q": 2.16,
+   "eps_q_prior": 1.33,
+   "diluted_shares_m": 28.017,
+   "food_pct": 33.4,
+   "food_pct_prior": 35.0,
+   "labor_pct": 27.2,
+   "labor_pct_prior": 27.2,
+   "driver": "Comparable restaurant sales improved primarily as a result of an increase in average check, including a 3.8% effective menu price increase, partially offset by 1.1% fewer comparable restaurant transactions.",
+   "outlook": {
+    "2018": [
+     "Comparable restaurant sales increases for the full year in the low to mid-single digits",
+     "New restaurant openings at the lower end of the previously announced range of 130 to 150 for the full year"
+    ],
+    "2019": [
+     "140 to 155 new restaurant openings"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $1.36 against $0.69: 'Diluted earnings per share was $1.36, net of a $0.80 after-tax impact from expenses related to restaurant asset impairment, corporate restructuring, and certain other costs, a 97.1% increase from $0.69'",
+   "next_print": "Q4 2018 results"
+  },
+  {
+   "quarter": "Q4 2018",
+   "q": 4,
+   "fy": 2018,
+   "published": "2019-02-07",
+   "source": "CG76",
+   "release_time": "accepted 2019-02-06 16:21 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1225061,
+     "food": 406536,
+     "labor": 332509,
+     "occupancy": 88404,
+     "other": 189303,
+     "op": 39612
+    },
+    "prior": {
+     "rev": 1110100,
+     "food": 379914,
+     "labor": 305428,
+     "occupancy": 84650,
+     "other": 175038,
+     "op": 60029
+    },
+    "restaurants": 2491,
+    "restaurants0": 2408,
+    "eps": [
+     1.15,
+     1.55
+    ]
+   },
+   "revenue_m": 1225.061,
+   "revenue_pct": 10.4,
+   "comps_pct": 6.1,
+   "comps_prior": 0.9,
+   "rl_margin": 17.0,
+   "rl_margin_bp": 213.4,
+   "op_margin": 3.23,
+   "op_margin_bp": -217.4,
+   "restaurants": 2491,
+   "restaurants_pct": 3.4,
+   "avg_sales_k": 2004,
+   "eps_q": 1.72,
+   "eps_q_prior": 1.55,
+   "diluted_shares_m": 27.946,
+   "food_pct": 33.2,
+   "food_pct_prior": 34.2,
+   "labor_pct": 27.1,
+   "labor_pct_prior": 27.5,
+   "driver": "Comparable restaurant sales improved primarily as a result of an increase in average check which includes a 3.3% benefit from menu price increases.",
+   "outlook": {
+    "2019": [
+     "Mid-single digit range comparable restaurant sales growth",
+     "140 to 155 new restaurant openings",
+     "An estimated effective full year tax rate between 27.0% and 30.0%"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $1.15 against $1.55: 'Diluted earnings per share was $1.15, a 25.8% decrease from $1.55'",
+   "next_print": "Q1 2019 results",
+   "fy_actual": {
+    "fy": 2018,
+    "fy_label": "FY18",
+    "eps_normalized": 9.06,
+    "revenue_usd_m": 4864.985,
+    "diluted_shares_m": 27.962,
+    "normalization_note": "FY18 $9.06 without the one-offs the release lists, reported $6.31 (CG76); FY17 $6.81 on the same basis, reported $6.17 (CG76)",
+    "op_margin": 5.31,
+    "op_margin_note": "FY18 income from operations over total revenue (CG76)",
+    "pretax_margin": 5.52,
+    "pretax_margin_note": "FY18 income before income taxes over total revenue (CG76)",
+    "growth": 8.7,
+    "comps": 4.0,
+    "restaurants": 2491,
+    "tax_rate": 0.3423,
+    "tax_note": "FY18 provision over income before income taxes",
+    "restates_eps": {
+     "2017": 6.81
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2019",
+   "q": 1,
+   "fy": 2019,
+   "published": "2019-04-25",
+   "source": "CG78",
+   "release_time": "accepted 2019-04-24 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1308217,
+     "food": 421367,
+     "labor": 348842,
+     "occupancy": 88770,
+     "other": 174743,
+     "op": 110161
+    },
+    "prior": {
+     "rev": 1148397,
+     "food": 371915,
+     "labor": 318863,
+     "occupancy": 85256,
+     "other": 148069,
+     "op": 92808
+    },
+    "restaurants": 2504,
+    "restaurants0": 2441,
+    "eps": [
+     3.13,
+     2.13
+    ]
+   },
+   "revenue_m": 1308.217,
+   "revenue_pct": 13.9,
+   "comps_pct": 9.9,
+   "comps_prior": 2.2,
+   "rl_margin": 20.98,
+   "rl_margin_bp": 145.1,
+   "op_margin": 8.42,
+   "op_margin_bp": 33.9,
+   "restaurants": 2504,
+   "restaurants_pct": 2.6,
+   "avg_sales_k": 2048,
+   "eps_q": 3.4,
+   "eps_q_prior": 2.13,
+   "diluted_shares_m": 28.118,
+   "food_pct": 32.2,
+   "food_pct_prior": 32.4,
+   "labor_pct": 26.7,
+   "labor_pct_prior": 27.8,
+   "driver": "Comparable restaurant sales improved primarily as a result of a 5.8% increase in comparable restaurant transactions and included a 30 basis point negative impact as a result of deferred revenue from our Chipotle Rewards loyalty program.",
+   "outlook": {
+    "2019": [
+     "Mid to high single digit comparable restaurant sales growth, up from the prior mid-single digit growth expectation",
+     "140 to 155 new restaurant openings",
+     "An estimated underlying effective full year tax rate on the low end of the previously disclosed range of 27.0% and 30.0%, excluding the potential impact of excess tax deductions from equity vesting or exercises"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $3.13 against $2.13: 'Diluted earnings per share was $3.13, net of a $0.27 after-tax impact from expenses related to restaurant asset impairment, corporate restructuring, and certain other costs, a 46.9% increase from $2.13'",
+   "next_print": "Q2 2019 results"
+  },
+  {
+   "quarter": "Q2 2019",
+   "q": 2,
+   "fy": 2019,
+   "published": "2019-07-24",
+   "source": "CG79",
+   "release_time": "accepted 2019-07-23 16:12 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1434231,
+     "food": 483284,
+     "labor": 368053,
+     "occupancy": 89923,
+     "other": 193309,
+     "op": 120020
+    },
+    "prior": {
+     "rev": 1266520,
+     "food": 413096,
+     "labor": 341842,
+     "occupancy": 86772,
+     "other": 175171,
+     "op": 67957
+    },
+    "restaurants": 2523,
+    "restaurants0": 2467,
+    "eps": [
+     3.22,
+     1.68
+    ]
+   },
+   "revenue_m": 1434.231,
+   "revenue_pct": 13.2,
+   "comps_pct": 10.0,
+   "comps_prior": 3.3,
+   "rl_margin": 20.89,
+   "rl_margin_bp": 118.3,
+   "op_margin": 8.37,
+   "op_margin_bp": 300.3,
+   "restaurants": 2523,
+   "restaurants_pct": 2.3,
+   "avg_sales_k": 2099,
+   "eps_q": 3.99,
+   "eps_q_prior": 2.87,
+   "diluted_shares_m": 28.3,
+   "food_pct": 33.7,
+   "food_pct_prior": 32.6,
+   "labor_pct": 25.7,
+   "labor_pct_prior": 27.0,
+   "driver": "Comparable restaurant sales improved primarily due to a nearly 7% increase in comparable restaurant transactions and an approximate 3.5% increase in the average check, which includes a benefit from menu price increases that were implemented during 2018, partially offset by approximately 40 basis points as a result of deferred revenue from our Chipotle Rewards loyalty program.",
+   "outlook": {
+    "2019": [
+     "High single digit comparable restaurant sales growth, up from the prior mid to high single digit range expectation",
+     "140 to 155 new restaurant openings",
+     "An estimated underlying effective full year tax rate in the range of 26% and 29%"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $3.22 against $1.68: 'Diluted earnings per share was $3.22, net of a $0.77 after-tax impact from expenses related to restaurant asset impairment, corporate restructuring, and certain other costs, a 91.7% increase from $1.68'",
+   "next_print": "Q3 2019 results"
+  },
+  {
+   "quarter": "Q3 2019",
+   "q": 3,
+   "fy": 2019,
+   "published": "2019-10-23",
+   "source": "CG80",
+   "release_time": "accepted 2019-10-22 16:10 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1403697,
+     "food": 466496,
+     "labor": 373645,
+     "occupancy": 91409,
+     "other": 180259,
+     "op": 115621
+    },
+    "prior": {
+     "rev": 1225007,
+     "food": 409213,
+     "labor": 332865,
+     "occupancy": 86691,
+     "other": 167488,
+     "op": 57991
+    },
+    "restaurants": 2546,
+    "restaurants0": 2463,
+    "eps": [
+     3.47,
+     1.36
+    ]
+   },
+   "revenue_m": 1403.697,
+   "revenue_pct": 14.6,
+   "comps_pct": 11.0,
+   "comps_prior": 4.4,
+   "rl_margin": 20.79,
+   "rl_margin_bp": 212.1,
+   "op_margin": 8.24,
+   "op_margin_bp": 350.3,
+   "restaurants": 2546,
+   "restaurants_pct": 3.4,
+   "avg_sales_k": 2154,
+   "eps_q": 3.82,
+   "eps_q_prior": 2.16,
+   "diluted_shares_m": 28.388,
+   "food_pct": 33.2,
+   "food_pct_prior": 33.4,
+   "labor_pct": 26.6,
+   "labor_pct_prior": 27.2,
+   "driver": "Comparable restaurant sales improved due to a nearly 7.5% increase in comparable restaurant transactions and a 3.5% increase in the average check, which includes a benefit from menu price increases that were implemented during 2018.",
+   "outlook": {
+    "2019": [
+     "Being at the top end of our prior high single digit comparable restaurant sales growth guidance",
+     "Being at or slightly below our prior guidance of 140 to 155 new restaurant openings",
+     "An estimated underlying effective Q4 tax rate in the range of 26% to 29%, before the impact of any stock option exercises"
+    ],
+    "2020": [
+     "150 to 165 new restaurant openings"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $3.47 against $1.36: 'Diluted earnings per share was $3.47, net of a $0.35 after-tax impact from expenses related to restaurant asset impairment, corporate restructuring, and certain other costs, a 155.1% increase from $1.36'",
+   "next_print": "Q4 2019 results"
+  },
+  {
+   "quarter": "Q4 2019",
+   "q": 4,
+   "fy": 2019,
+   "published": "2020-02-05",
+   "source": "CG81",
+   "release_time": "accepted 2020-02-04 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1440224,
+     "food": 476769,
+     "labor": 381520,
+     "occupancy": 92970,
+     "other": 212520,
+     "op": 98156
+    },
+    "prior": {
+     "rev": 1225061,
+     "food": 406536,
+     "labor": 332509,
+     "occupancy": 88404,
+     "other": 189303,
+     "op": 39612
+    },
+    "restaurants": 2622,
+    "restaurants0": 2491,
+    "eps": [
+     2.55,
+     1.15
+    ]
+   },
+   "revenue_m": 1440.224,
+   "revenue_pct": 17.6,
+   "comps_pct": 13.4,
+   "comps_prior": 6.1,
+   "rl_margin": 19.19,
+   "rl_margin_bp": 219.1,
+   "op_margin": 6.82,
+   "op_margin_bp": 358.2,
+   "restaurants": 2622,
+   "restaurants_pct": 5.3,
+   "avg_sales_k": 2221,
+   "eps_q": 2.86,
+   "eps_q_prior": 1.72,
+   "diluted_shares_m": 28.372,
+   "food_pct": 33.1,
+   "food_pct_prior": 33.2,
+   "labor_pct": 26.5,
+   "labor_pct_prior": 27.1,
+   "driver": "Comparable restaurant sales improved primarily as a result of an 8.0% transaction growth, as well as a 5.4% increase in the average check.",
+   "outlook": {
+    "2020": [
+     "Mid-single digit comparable restaurant sales growth",
+     "150 to 165 new restaurant openings",
+     "An estimated effective full year tax rate between 26% and 29%"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $2.55 against $1.15: 'Diluted earnings per share was $2.55, net of a $0.31 after-tax impact from expenses related to legal, corporate restructuring, and certain other costs, a 121.7% increase from $1.15'",
+   "next_print": "Q1 2020 results",
+   "fy_actual": {
+    "fy": 2019,
+    "fy_label": "FY19",
+    "eps_normalized": 14.05,
+    "revenue_usd_m": 5586.369,
+    "diluted_shares_m": 28.295,
+    "normalization_note": "FY19 $14.05 without the one-offs the release lists, reported $12.38 (CG81)",
+    "op_margin": 7.95,
+    "op_margin_note": "FY19 income from operations over total revenue (CG81)",
+    "pretax_margin": 8.2,
+    "pretax_margin_note": "FY19 income before income taxes over total revenue (CG81)",
+    "growth": 14.8,
+    "comps": 11.1,
+    "restaurants": 2622,
+    "tax_rate": 0.2359,
+    "tax_note": "FY19 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2020",
+   "q": 1,
+   "fy": 2020,
+   "published": "2020-04-22",
+   "source": "CG83",
+   "release_time": "accepted 2020-04-21 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1410772,
+     "food": 462299,
+     "labor": 393565,
+     "occupancy": 95279,
+     "other": 210762,
+     "op": 71121
+    },
+    "prior": {
+     "rev": 1308217,
+     "food": 421367,
+     "labor": 348842,
+     "occupancy": 88770,
+     "other": 174743,
+     "op": 110161
+    },
+    "restaurants": 2638,
+    "restaurants0": 2504,
+    "eps": [
+     2.7,
+     3.13
+    ]
+   },
+   "revenue_m": 1410.772,
+   "revenue_pct": 7.8,
+   "comps_pct": 3.3,
+   "comps_prior": 9.9,
+   "rl_margin": 17.64,
+   "rl_margin_bp": -334.2,
+   "op_margin": 5.04,
+   "op_margin_bp": -337.9,
+   "restaurants": 2638,
+   "restaurants_pct": 5.4,
+   "avg_sales_k": 2239,
+   "eps_q": 3.08,
+   "eps_q_prior": 3.4,
+   "diluted_shares_m": 28.323,
+   "food_pct": 32.8,
+   "food_pct_prior": 32.2,
+   "labor_pct": 27.9,
+   "labor_pct_prior": 26.7,
+   "driver": "Comparable restaurant sales improved due to a 4.9% increase in average check, which includes a 2.0% benefit from menu price increases that were implemented during 2019, partially offset by a 1.4% decrease in comparable restaurant transactions.",
+   "outlook": {
+    "2020": [
+     "Given the level of volatility and uncertainty surrounding the future impact of COVID-19 on the broader US economy and any specific impact to our company, we are withdrawing our previous fiscal 2020 guidance related to comparable restaurant sales growth, new restaurant openings, and effective full year tax rate."
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $2.70 against $3.13: 'Diluted earnings per share was $2.70, net of a $0.38 after-tax impact from expenses related to restaurant asset impairment, corporate restructuring, and certain other costs, a 13.7% decrease from $3.13'",
+   "next_print": "Q2 2020 results"
+  },
+  {
+   "quarter": "Q2 2020",
+   "q": 2,
+   "fy": 2020,
+   "published": "2020-07-23",
+   "source": "CG84",
+   "release_time": "accepted 2020-07-22 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1364738,
+     "food": 454756,
+     "labor": 385266,
+     "occupancy": 95576,
+     "other": 262378,
+     "op": -4939
+    },
+    "prior": {
+     "rev": 1434231,
+     "food": 483284,
+     "labor": 368053,
+     "occupancy": 89923,
+     "other": 193309,
+     "op": 120020
+    },
+    "restaurants": 2669,
+    "restaurants0": 2523,
+    "eps": [
+     0.29,
+     3.22
+    ]
+   },
+   "revenue_m": 1364.738,
+   "revenue_pct": -4.8,
+   "comps_pct": -9.8,
+   "comps_prior": 10.0,
+   "rl_margin": 12.22,
+   "rl_margin_bp": -867.4,
+   "op_margin": -0.36,
+   "op_margin_bp": -873.0,
+   "restaurants": 2669,
+   "restaurants_pct": 5.8,
+   "avg_sales_k": 2177,
+   "eps_q": 0.4,
+   "eps_q_prior": 3.99,
+   "diluted_shares_m": 28.333,
+   "food_pct": 33.3,
+   "food_pct_prior": 33.7,
+   "labor_pct": 28.2,
+   "labor_pct_prior": 25.7,
+   "driver": "Revenue in the second quarter was $1.4 billion, a decrease of 4.8% compared to the second quarter of 2019 and includes a decline of 9.8% in comparable restaurant sales.",
+   "outlook": {
+    "2020": [
+     "we are not providing fiscal 2020 guidance related to comparable restaurant sales growth, new restaurant openings, and effective full year tax rate."
+    ]
+   },
+   "note": "On one quarter's comparable sales, a component, no field: 'Comparable restaurant sales in July have continued to improve and are up 6.4% month to date'. EPS is the company's adjusted figure, without the one-offs the release lists; as reported $0.29 against $3.22: 'Diluted earnings per share was $0.29, net of a $0.11 after-tax impact from expenses related to restaurant asset impairment and closure costs, as well as corporate restructuring, a 91.0% decrease from $3.22'",
+   "next_print": "Q3 2020 results"
+  },
+  {
+   "quarter": "Q3 2020",
+   "q": 3,
+   "fy": 2020,
+   "published": "2020-10-22",
+   "source": "CG85",
+   "release_time": "accepted 2020-10-21 16:08 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1601414,
+     "food": 517261,
+     "labor": 405818,
+     "occupancy": 97694,
+     "other": 268416,
+     "op": 107096
+    },
+    "prior": {
+     "rev": 1403697,
+     "food": 466496,
+     "labor": 373645,
+     "occupancy": 91409,
+     "other": 180259,
+     "op": 115621
+    },
+    "restaurants": 2710,
+    "restaurants0": 2546,
+    "eps": [
+     2.82,
+     3.47
+    ]
+   },
+   "revenue_m": 1601.414,
+   "revenue_pct": 14.1,
+   "comps_pct": 8.3,
+   "comps_prior": 11.0,
+   "rl_margin": 19.5,
+   "rl_margin_bp": -129.7,
+   "op_margin": 6.69,
+   "op_margin_bp": -154.9,
+   "restaurants": 2710,
+   "restaurants_pct": 6.4,
+   "avg_sales_k": 2199,
+   "eps_q": 3.76,
+   "eps_q_prior": 3.82,
+   "diluted_shares_m": 28.454,
+   "food_pct": 32.3,
+   "food_pct_prior": 33.2,
+   "labor_pct": 25.3,
+   "labor_pct_prior": 26.6,
+   "driver": "Revenue in the third quarter was $1.6 billion, an increase of 14.1% compared to the third quarter of 2019 and includes an 8.3% increase in comparable restaurant sales.",
+   "outlook": {
+    "2020": [
+     "we are not providing fiscal 2020 guidance related to comparable restaurant sales growth, new restaurant openings, and effective full year tax rate."
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $2.82 against $3.47: 'Diluted earnings per share was $2.82, net of a $0.94 after-tax impact from expenses related to certain legal proceedings, restaurant asset impairment and closure costs, as well as corporate restructuring and other adjustments, an 18.7% decrease from $3.47'",
+   "next_print": "Q4 2020 results"
+  },
+  {
+   "quarter": "Q4 2020",
+   "q": 4,
+   "fy": 2020,
+   "published": "2021-02-03",
+   "source": "CG86",
+   "release_time": "accepted 2021-02-02 16:12 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1607710,
+     "food": 498450,
+     "labor": 408364,
+     "occupancy": 99213,
+     "other": 288456,
+     "op": 116886
+    },
+    "prior": {
+     "rev": 1440224,
+     "food": 476769,
+     "labor": 381520,
+     "occupancy": 92970,
+     "other": 212520,
+     "op": 98156
+    },
+    "restaurants": 2768,
+    "restaurants0": 2622,
+    "eps": [
+     6.69,
+     2.55
+    ]
+   },
+   "revenue_m": 1607.71,
+   "revenue_pct": 11.6,
+   "comps_pct": 5.7,
+   "comps_prior": 13.4,
+   "rl_margin": 19.48,
+   "rl_margin_bp": 28.8,
+   "op_margin": 7.27,
+   "op_margin_bp": 45.5,
+   "restaurants": 2768,
+   "restaurants_pct": 5.6,
+   "avg_sales_k": 2223,
+   "eps_q": 3.48,
+   "eps_q_prior": 2.86,
+   "diluted_shares_m": 28.552,
+   "food_pct": 31.0,
+   "food_pct_prior": 33.1,
+   "labor_pct": 25.4,
+   "labor_pct_prior": 26.5,
+   "driver": "Comparable restaurant sales were fairly consistent in each month of the fourth quarter due to a combination of factors including healthy demand for Carne Asada, strength in digital sales, and the benefit of a delivery menu price increase.",
+   "outlook": {
+    "2021": [
+     "Given on-going uncertainty surrounding the future impact of COVID-19 on the broader US economy and any specific impact to our company, we are not providing fiscal 2021 comparable restaurant sales growth guidance",
+     "Around 200 new restaurant openings, which assumes minimal construction and permit delays related to COVID-19",
+     "An estimated effective full year tax rate between 25% and 27%"
+    ]
+   },
+   "note": "On one quarter's comparable sales, a component, no field: 'Assuming the pandemic doesn’t worsen, we expect first quarter 2021 comparable restaurant sales to be in the mid to high teens range given an easier comparison during the second half of March.'. EPS is the company's adjusted figure, without the one-offs the release lists; as reported $6.69 against $2.55: 'Diluted earnings per share was $6.69, which included an income tax benefit of $3.77, partially offset by a $0.56 after-tax impact from expenses related to legal, corporate restructuring, and certain other costs, a 162.4% increase from $2.55'",
+   "next_print": "Q1 2021 results",
+   "fy_actual": {
+    "fy": 2020,
+    "fy_label": "FY20",
+    "eps_normalized": 10.73,
+    "revenue_usd_m": 5984.634,
+    "diluted_shares_m": 28.416,
+    "normalization_note": "FY20 $10.73 without the one-offs the release lists, reported $12.52 (CG86)",
+    "op_margin": 4.85,
+    "op_margin_note": "FY20 income from operations over total revenue (CG86)",
+    "pretax_margin": 4.91,
+    "pretax_margin_note": "FY20 income before income taxes over total revenue (CG86)",
+    "growth": 7.1,
+    "comps": 1.8,
+    "restaurants": 2768,
+    "tax_rate": -0.211,
+    "tax_note": "FY20 provision over income before income taxes"
+   }
+  },
+  {
+   "quarter": "Q1 2021",
+   "q": 1,
+   "fy": 2021,
+   "published": "2021-04-22",
+   "source": "CG88",
+   "release_time": "accepted 2021-04-21 16:12 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1741575,
+     "food": 522671,
+     "labor": 433669,
+     "occupancy": 101769,
+     "other": 294710,
+     "op": 161442
+    },
+    "prior": {
+     "rev": 1410772,
+     "food": 462299,
+     "labor": 393565,
+     "occupancy": 95279,
+     "other": 210762,
+     "op": 71121
+    },
+    "restaurants": 2803,
+    "restaurants0": 2638,
+    "eps": [
+     4.45,
+     2.7
+    ]
+   },
+   "revenue_m": 1741.575,
+   "revenue_pct": 23.4,
+   "comps_pct": 17.2,
+   "comps_prior": 3.3,
+   "rl_margin": 22.32,
+   "rl_margin_bp": 468.2,
+   "op_margin": 9.27,
+   "op_margin_bp": 422.9,
+   "restaurants": 2803,
+   "restaurants_pct": 6.3,
+   "avg_sales_k": 2313,
+   "eps_q": 5.36,
+   "eps_q_prior": 3.08,
+   "diluted_shares_m": 28.582,
+   "food_pct": 30.0,
+   "food_pct_prior": 32.8,
+   "labor_pct": 24.9,
+   "labor_pct_prior": 27.9,
+   "driver": "We believe several new menu items, effective marketing, and on-going strength in digital sales, as well as a tailwind from government stimulus payments to consumers contributed to first quarter revenue growth.",
+   "outlook": {
+    "2021": [
+     "Given on-going uncertainty surrounding the future impact of COVID-19 on the broader US economy and any specific impact to our company, we are not providing fiscal 2021 comparable restaurant sales growth guidance",
+     "Around 200 new restaurant openings, which assumes minimal construction and permit delays related to COVID-19",
+     "An estimated effective full year tax rate between 25% and 27%"
+    ]
+   },
+   "note": "On one quarter's comparable sales, a component, no field: 'For Q2, we expect our comparable restaurant sales to be in the range of high twenties to 30% with quesadilla incidence normalizing, and lower marketing investment.'. EPS is the company's adjusted figure, without the one-offs the release lists; as reported $4.45 against $2.70: 'Diluted earnings per share was $4.45, net of a $0.91 after-tax impact from expenses related to the 2018 performance share (“PSU”) modification to account for the unplanned effects of COVID-19, restaurant asset impairment and closure costs, as well as corporate restructuring, a 64.8% increase from $2.70'",
+   "next_print": "Q2 2021 results"
+  },
+  {
+   "quarter": "Q2 2021",
+   "q": 2,
+   "fy": 2021,
+   "published": "2021-07-21",
+   "source": "CG89",
+   "release_time": "accepted 2021-07-20 16:11 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1892538,
+     "food": 574478,
+     "labor": 464506,
+     "occupancy": 103430,
+     "other": 287242,
+     "op": 245525
+    },
+    "prior": {
+     "rev": 1364738,
+     "food": 454756,
+     "labor": 385266,
+     "occupancy": 95576,
+     "other": 262378,
+     "op": -4939
+    },
+    "restaurants": 2853,
+    "restaurants0": 2669,
+    "eps": [
+     6.6,
+     0.29
+    ]
+   },
+   "revenue_m": 1892.538,
+   "revenue_pct": 38.7,
+   "comps_pct": 31.2,
+   "comps_prior": -9.8,
+   "rl_margin": 24.46,
+   "rl_margin_bp": 1223.9,
+   "op_margin": 12.97,
+   "op_margin_bp": 1333.5,
+   "restaurants": 2853,
+   "restaurants_pct": 6.9,
+   "avg_sales_k": 2466,
+   "eps_q": 7.46,
+   "eps_q_prior": 0.4,
+   "diluted_shares_m": 28.501,
+   "food_pct": 30.4,
+   "food_pct_prior": 33.3,
+   "labor_pct": 24.5,
+   "labor_pct_prior": 28.2,
+   "driver": "We believe on-going strength in digital sales, the strong recovery of in-restaurant sales, positive customer reception to our new menu items, and lapping the peak of the pandemic from last year contributed to second quarter revenue growth.",
+   "outlook": {
+    "2021": [
+     "Third quarter comparable restaurant sales growth in the low to mid double-digits range",
+     "At or slightly above 200 new restaurant openings",
+     "An estimated effective full year tax rate between 25% and 27%"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $6.60 against $0.29: 'Diluted earnings per share was $6.60, a 2,175.9% increase from $0.29'",
+   "next_print": "Q3 2021 results"
+  },
+  {
+   "quarter": "Q3 2021",
+   "q": 3,
+   "fy": 2021,
+   "published": "2021-10-22",
+   "source": "CG90",
+   "release_time": "accepted 2021-10-21 16:40 ET (after the close), so dated the next trading day",
+   "raw": {
+    "cur": {
+     "rev": 1952315,
+     "food": 591332,
+     "labor": 502757,
+     "occupancy": 104223,
+     "other": 294650,
+     "op": 239680
+    },
+    "prior": {
+     "rev": 1601414,
+     "food": 517261,
+     "labor": 405818,
+     "occupancy": 97694,
+     "other": 268416,
+     "op": 107096
+    },
+    "restaurants": 2892,
+    "restaurants0": 2710,
+    "eps": [
+     7.18,
+     2.82
+    ]
+   },
+   "revenue_m": 1952.315,
+   "revenue_pct": 21.9,
+   "comps_pct": 15.1,
+   "comps_prior": 8.3,
+   "rl_margin": 23.53,
+   "rl_margin_bp": 403.2,
+   "op_margin": 12.28,
+   "op_margin_bp": 558.9,
+   "restaurants": 2892,
+   "restaurants_pct": 6.7,
+   "avg_sales_k": 2554,
+   "eps_q": 7.02,
+   "eps_q_prior": 3.76,
+   "diluted_shares_m": 28.475,
+   "food_pct": 30.3,
+   "food_pct_prior": 32.3,
+   "labor_pct": 25.8,
+   "labor_pct_prior": 25.3,
+   "driver": "We believe on-going strength in digital sales, the strong recovery of in-restaurant sales, and positive customer reception to our new menu items contributed to the strong revenue growth.",
+   "outlook": {
+    "2021": [
+     "Fourth quarter comparable restaurant sales growth in the low to mid double-digits range",
+     "At or slightly above 200 new restaurant openings",
+     "An estimated underlying effective fourth quarter tax rate between 25% and 27% before discrete items"
+    ]
+   },
+   "note": "EPS is the company's adjusted figure, without the one-offs the release lists; as reported $7.18 against $2.82: 'Diluted earnings per share was $7.18, a 154.6% increase from $2.82'",
+   "next_print": "Q4 2021 results"
   }
  ],
  "guides": [
@@ -4820,6 +6495,46 @@
    "published": "2017-10-25",
    "source": "CG70",
    "text": "'our Board announced the authorized repurchases of our common stock with a total aggregate purchase price of $100 million, exclusive of commissions' (8-K, October 2017); no dividend"
+  },
+  {
+   "published": "2018-04-26",
+   "source": "CG73",
+   "text": "'Our Board of Directors has also approved the investment of up to an additional $100 million, exclusive of commissions, to repurchase shares of our common stock.' (Q1 2018 release); no dividend"
+  },
+  {
+   "published": "2019-02-07",
+   "source": "CG76",
+   "text": "'Our Board of Directors has also approved the investment of up to an additional $100 million, exclusive of commissions, to repurchase shares of our common stock, subject to market conditions' (Q4 2018 release); no dividend"
+  },
+  {
+   "published": "2019-07-24",
+   "source": "CG79",
+   "text": "'During the quarter, our Board of Directors approved the investment of up to an additional $100 million, exclusive of commissions, to repurchase shares of our common stock' (Q2 2019 release); no dividend"
+  },
+  {
+   "published": "2020-02-05",
+   "source": "CG81",
+   "text": "'During the quarter, our Board of Directors approved the investment of up to an additional $100 million, exclusive of commissions, to repurchase shares of our common stock' (Q4 2019 release); no dividend"
+  },
+  {
+   "published": "2020-04-22",
+   "source": "CG83",
+   "text": "'we proactively implemented a number of actions to reduce cash outlays and expenses, including the suspension of our stock buyback program' (Q1 2020 release); no dividend"
+  },
+  {
+   "published": "2021-04-22",
+   "source": "CG88",
+   "text": "'We restarted the buyback program in late February'; 'During the quarter, our Board of Directors approved the investment of up to an additional $100 million, exclusive of commissions, to repurchase shares of our common stock' (Q1 2021 release); no dividend"
+  },
+  {
+   "published": "2021-07-21",
+   "source": "CG89",
+   "text": "'During the quarter, our Board of Directors approved the investment of up to an additional $200 million, exclusive of commissions, to repurchase shares of our common stock' (Q2 2021 release); no dividend"
+  },
+  {
+   "published": "2021-10-22",
+   "source": "CG90",
+   "text": "'During the quarter, our Board of Directors approved the investment of up to an additional $100 million, exclusive of commissions, to repurchase shares of our common stock' (Q3 2021 release); no dividend"
   }
  ],
  "share_classes": [

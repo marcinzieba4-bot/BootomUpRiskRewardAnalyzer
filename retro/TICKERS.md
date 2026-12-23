@@ -5486,4 +5486,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   is current-year EPS from 2017-02-03 to the Q4 2017 print, as no filing withdraws it; without it 36 dates move to RICH. Five 8-Ks are words on a quarter.
   ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K: out of scope. FY2016 makes BEAR -94.9% a year and puts P/Es near 500x above the window's 90th percentile.
   RICH 119, FAIR 70, CHEAP 19; BUY 116, ACCUMULATE 64, WATCHLIST 16, AVOID 12. Next: FY2017 one-offs on the Q4 2017 release (public 2018-02-07), EV, CRYPTO.
+  2018-2021: 209 dates, 2018-01-05 to 2021-12-31, none refused; `gen_cmg_2018.py` on top of `gen_cmg_2014.py` (check with the latest one). README "CMG 2018-2021".
+  EPS: $6.17 for 2017 as reported until the Q4 2018 release (public 2019-02-07) gives $6.81; from the Q2 2018 release the company's figures without its listed one-offs: $9.06, $14.05, $10.73.
+  No guide in numbers; the 2020 outlook is withdrawn (words shown). The $10.00 target stands on 5 dates of January 2018. EV and CRYPTO read on each 10-K: out of scope.
+  FY2016's $0.77 sets BEAR (-94.9% a year) and, from 2019-02-08, XBULL (+243%); its P/Es near 500x cap the percentile at the 90th. The tier says little.
+  RICH 203, FAIR 6; AVOID 200, WATCHLIST 9. Next: the Q4 2021 release (public 2022-02-09), 10-Ks without selected data, a split in 2024, GENAI, GLP1.
 <!-- CMG notes end -->

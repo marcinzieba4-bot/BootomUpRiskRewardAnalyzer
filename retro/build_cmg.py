@@ -32,6 +32,11 @@ it is shown, no field. Words on a quarter carry a label and may bring words on a
 2015-01-01 the 'why' reads every live theme on the vintage 10-K's own words: all are out of scope. A year older than the ten that a Q4
 release pushes out is named in the EPS comment.
 
+2018-2021 adds three (decided the same way): where a release publishes EPS without its one-offs, prints and years carry that figure (the ACN
+rule), and a Q4 release that first publishes one for the year before restates that year from its own date ('restates_eps', the ABT and AMGN
+reading); a vintage may word its landlord financing itself ('debt_text'); EV (2020-01-01) and CRYPTO (2020-10-21) are read like the
+other themes.
+
 The kind is DURABLE. The builder refuses events, splits and changes of company name until their encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with a print, where it is the first
@@ -41,6 +46,7 @@ Usage
   python3 retro/build_cmg.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_cmg.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_cmg.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_cmg.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CMG/<AS_OF>
 """
 import argparse
@@ -69,7 +75,7 @@ ENGINE_THRESHOLDS = {"comps": (7, 10, 14, 24), "rl_margin": (-60, 90, 230, 540),
                      "op_margin": (20, 260, 500, 1160)}
 RULE_T_KEYS = {"comps": 1, "rl_margin": 10, "revenue": 1, "restaurants": 1, "op_margin": 10}       # rounding unit
 # the live themes this builder has read for a restaurant company
-THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
 COSTS = ("food", "labor", "occupancy", "other")
 growth = lambda a, b: (b / a - 1) * 100
 rl_margin = lambda t: (t["rev"] - sum(t[k] for k in COSTS)) / t["rev"] * 100      # revenue less restaurant operating costs, over revenue
@@ -153,6 +159,9 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_growth=a["growth"], prev_fy_comps=a["comps"], prev_fy_restaurants=a["restaurants"],
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+            for ry, e in a.get("restates_eps", {}).items():       # a year before it, whose EPS without one-offs this release first publishes
+                assert ry in h["eps_normalized"], (p["quarter"], ry)
+                h["eps_normalized"] = {**h["eps_normalized"], ry: e}
     keep = sorted(int(y) for y in h["eps_normalized"])[-HISTORY_YEARS:]        # the ten fiscal years to the latest one
     trim = lambda d: {y: v for y, v in d.items() if int(y) in keep}
     gone = [y for y in h["eps_normalized"] if int(y) not in keep]
@@ -371,7 +380,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(L["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_growth']:+.1f}% on comparable restaurant sales {h['prev_fy_comps']:+g}%, {h['prev_fy_restaurants']} company-operated restaurants at the year's end; {L['quarter'].split()[0]} restaurants {L['restaurants_pct']:+.1f}%")}
-BALANCE_TEXT    = {R(f"Balance sheet ({h['published_note']}): {h.get('cash_label', 'cash and securities')} ${h['cash_m']:.1f}M, deemed landlord financing ${h['debt_m']:.1f}M, free cash flow ${h['fcf_m']:.1f}M, no dividend")}
+BALANCE_TEXT    = {R(f"Balance sheet ({h['published_note']}): {h.get('cash_label', 'cash and securities')} ${h['cash_m']:.1f}M, {h.get('debt_text') or 'deemed landlord financing $%.1fM' % h['debt_m']}, free cash flow ${h['fcf_m']:.1f}M, no dividend")}
 VOLUMES_TEXT    = {R("; ".join(vol_bits))}
 CAPITAL_RETURN  = {R(ret["text"])}
 THEME_FACTORS   = {R(factors)}
