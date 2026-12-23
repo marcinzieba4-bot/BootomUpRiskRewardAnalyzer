@@ -7,7 +7,7 @@ after it changes (a fact that changes nothing there is 'inert').
 
 Each print's net sales are raised by EUR 1,000M (with the figures derived from them) and its production by 10 thousand barrels a day; each
 Q4 print's full-year EPS by EUR 0.10; each vintage's latest and earliest EPS by EUR 0.01; each production outlook's words are replaced;
-each dividend is set to EUR 9.99. --part K/N runs every Nth control only."""
+each dividend is set to EUR 9.99; each recast year's EPS is raised by EUR 0.10; the words of each company matter are replaced. --part K/N runs every Nth control only."""
 import argparse
 import contextlib
 import copy
@@ -73,6 +73,13 @@ for i, g in enumerate(facts0["guides"]):
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']} at EUR 9.99", d["published"], lambda f, i=i: f["dividends"][i].update(annual=9.99)))
+for i, r in enumerate(facts0.get("recasts", [])):
+    if inside(r):
+        cs.append((f"FY{r['fy']} recast ({r['source']}), EPS +EUR 0.10", r["published"], lambda f, i=i: f["recasts"][i].update(
+            eps_normalized=round(f["recasts"][i]["eps_normalized"] + 0.10, 2))))
+for i, m in enumerate(facts0.get("company_matters", [])):
+    if inside(m):
+        cs.append((f"matter '{m['key']}' ({m['doc']}) replaced", m["published"], lambda f, i=i: f["company_matters"][i].update(quote="CONTROL")))
 _k, _n = map(int, a.part.split("/"))
 cs = cs[_k - 1::_n]
 base = build_all(facts0)

@@ -35,10 +35,10 @@
   "3y": {
    "date": "2011-01-04",
    "price": 16.63,
-   "dividends": 3.86,
-   "total_return_pct": -18.6,
+   "dividends": 3.5,
+   "total_return_pct": -20.0,
    "benchmark_total_return_pct": -5.1,
-   "excess_pct": -13.5,
+   "excess_pct": -15.0,
    "hurdle_pct": 52.1
   }
  },

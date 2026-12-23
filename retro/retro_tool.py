@@ -213,6 +213,27 @@ def add_unlisted_factor(symbol, data):
     return data
 
 
+def drop_unpaid_dividend(symbol, data):
+    """Take one dividend Eni never paid out of Yahoo's ENI.MI list, in the decoded chart only (the cache stays intact).
+
+    Yahoo lists EUR 0.50 (2010-05-24), EUR 0.50 (2010-09-20) and EUR 0.3625 (2010-10-18) for 2010. Eni's 20-F for FY2010 (EN33 in
+    retro/facts/ENI.json) prints EUR 3,622M of dividends paid to its shareholders in 2010, EUR 1.00 on each of 3,622M shares, and a dividend of EUR 1.00
+    for the year; the releases of 2010-02-12 and 2010-07-28 (EN22, EN28) give the two payments of EUR 0.50. EUR 0.3625 is EUR 0.50 less
+    27.5%. Scoring only: no model reads dividends from Yahoo (retro/README.md, "ENI 2010-2013").
+    """
+    if symbol != "ENI.MI":
+        return data
+    ex, amount = "2010-10-18", 0.3625
+    offset = data["meta"]["gmtoffset"]
+    divs = data.get("events", {}).get("dividends", {})
+    hits = [k for k, v in divs.items() if dt.datetime.fromtimestamp(v["date"] + offset, dt.timezone.utc).date().isoformat() == ex]
+    if len(hits) != 1 or abs(divs[hits[0]]["amount"] - amount) > 1e-6:
+        raise ValueError(f"Yahoo's ENI.MI list no longer holds exactly one dividend of {amount} on {ex} "
+                         f"({[divs[k]['amount'] for k in hits]}): review this correction")
+    del divs[hits[0]]
+    return data
+
+
 def chart(symbol):
     """The cached Yahoo chart result for the full history (from 1990; prices split-adjusted, with dividends and splits)."""
     if symbol == "EA":
@@ -235,7 +256,7 @@ def chart(symbol):
         with urllib.request.urlopen(req, timeout=30) as r, open(fp, "wb") as fh:
             fh.write(r.read())
     with open(fp, encoding="utf-8") as fh:
-        return add_unlisted_factor(symbol, correct_adr_quotes(symbol, json.load(fh)["chart"]["result"][0]))
+        return drop_unpaid_dividend(symbol, add_unlisted_factor(symbol, correct_adr_quotes(symbol, json.load(fh)["chart"]["result"][0])))
 
 
 def split_factor(d, date):

@@ -20,6 +20,13 @@ The method r2 inputs map as follows (retro/README.md, "ENI"):
   - guided margin step: none; the margin signal takes the latest quarter's change in the pre-tax margin,
   - the production outlook is shown and feeds nothing (method r2 has no volume input),
   - the dividend is the latest full-year dividend proposed; an interim dividend is a part of a year's and is not used.
+From 2010 (gen_eni_2010.py):
+  - the statements the Board approves in March change a year the Q4 release gave, before the 20-F does ('recasts', the MSFT recast rule),
+  - from the first Eni document that prints Snam as a discontinued operation, sales, margins and EPS are those of continuing operations (the
+    UNP, LOW and COP rule): the prints from the Q2 2012 release, FY2011 from the interim report, 2008-2012 from the 20-F for FY2012,
+  - company matters (a disposal, a stoppage, a buyback program) are quoted in the durability 'why', text only ('company_matters'), from the
+    first document that states them until the next 20-F, the latest statement of each (the CVX encoding),
+  - CLOUD (live from 2012-10-30) is out of scope: its registered scope names no oil and gas producer, and no Eni document used says the word.
 A release counts from its own dateline, not from the 6-K that collects it weeks later. One made on the last trading day of a week
 meets that day's close only on the company's own evidence of the hour ('release_time').
 
@@ -27,6 +34,7 @@ Output goes to staging/retrospective/ENI until the series is added to the archiv
 
 Usage
   python3 retro/build_eni.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_eni.py --weekly 2010-01-01 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ENI/20*/ --no-index
 """
 import argparse
@@ -125,15 +133,17 @@ def build(as_of, facts, raw, spx, engine, out):
     for k in ("events", "splits", "company_names"):
         if [x for x in facts[k] if x["published"] <= as_of]:
             sys.exit(f"{as_of}: the ENI builder has no encoding for {k} yet; decide one first")
-    # OFFSHORE, scoped to IT services, is the only theme read so far
-    live = sorted(k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    if live != ["OFFSHORE"]:
+    # OFFSHORE, scoped to IT services, and CLOUD (from 2012-10-30) are the only themes read so far
+    themes = retro_tool.load_taxonomy()["themes"]
+    live = sorted((k for k, t in themes.items() if t["live_from"] <= as_of), key=lambda k: themes[k]["live_from"])
+    if set(live) - {"OFFSHORE", "CLOUD"}:
         sys.exit(f"{as_of}: live themes {live} need their reading for Eni decided first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]                                   # latest annual history public on AS_OF
     reported = lambda h: {int(k) for k in h["eps_normalized"]}
+    vintage_fy = max(reported(h))
     first_fy = max(reported(h)) + 1
     # prints that report a fiscal year after the history (a Q4 print counts for the next year, so it stays in scope after the 20-F)
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
@@ -142,7 +152,17 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     # a Q4 print's full-year actuals extend the annual history from its release until the next 20-F
     h["extended"] = ""
-    for p in prints:
+    # and a later document that changes such a year, or the year of the 20-F, counts from its own date ('recasts')
+    recasts = [r for r in facts.get("recasts", []) if h["published"] < r["published"] <= as_of]
+    for p in sorted(prints + recasts, key=lambda x: x["published"]):
+        if p in recasts:
+            y = str(p["fy"])
+            assert p["fy"] == max(reported(h)), (as_of, p["source"], "a recast of another year than the latest needs its encoding first")
+            h.update(eps_normalized={**h["eps_normalized"], y: p["eps_normalized"]}, revenue_eur_b={**h["revenue_eur_b"], y: p["revenue_eur_b"]},
+                     normalization=f'{h["normalization"]}; {p["normalization_note"]}', eps_basis=p["eps_basis"],
+                     prev_fy_pretax_margin=p["pretax_margin"], prev_fy_pretax_margin_note=p["pretax_margin_note"], tax_rate=p["tax_rate"],
+                     tax_note=f'{p["tax_note"]}', extended=f'{h["extended"]}, FY{y[2:]} restated in {p["source"]} ({p["published"]})')
+            continue
         a = p.get("fy_actual")
         if a and a["fy"] > max(reported(h)):           # the 20-F, once out, wins; a year older than its ten stays out
             y = str(a["fy"])
@@ -154,7 +174,11 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_pretax_margin=a["pretax_margin"], prev_fy_pretax_margin_note=a["pretax_margin_note"],
                      prev_fy_sales_growth=a["sales_growth"], prev_fy_production_pct=a["production_pct"],
                      prev_fy_production_note=a["production_note"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
-                     extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+                     extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})', eps_basis=a.get("eps_basis", ""))
+            for yy, x in a.get("restates", {}).items():        # the year before on the same basis, in the same release
+                assert yy in h["eps_normalized"], (p["quarter"], yy, "restates a year outside the history")
+                for k, z in x.items():
+                    h[k] = {**h[k], yy: z}
     while len(h["eps_normalized"]) > 10:               # the ten fiscal years to the latest one (the IBE rule)
         y0 = min(h["eps_normalized"], key=int)
         for k in ("eps_normalized", "revenue_eur_b", "diluted_shares_m"):
@@ -174,7 +198,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── no guide in numbers: the last full year's EPS stands, and BASE takes the latest quarter's growth in net sales ──
     eps_now = eps_hist[last_fy]
-    eps_label = f"{fy_e}: no EPS guide, FY{last_fy % 100:02d}'s €{money(eps_now)} stands"
+    eps_label = f"{fy_e}: no EPS guide, FY{last_fy % 100:02d}'s €{money(eps_now)} {h['eps_basis'] + ' ' if h.get('eps_basis') else ''}stands"
     fwd = [latest["sales_pct"]] * 2
     fwd_label, fwd_short, fwd_period = (f"no {next_q} sales guide, {latest['quarter']} net sales as reported",
                                         f"{latest['quarter'][:2]} net sales", latest["quarter"])
@@ -226,6 +250,18 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = ("Prices drive earnings, by the company's own account; the bear needs crude oil\n"
                 "  and gas prices to fall, not only volumes.")
     theme_summary = "no disruption theme has dated evidence"
+    why = h["why"]
+    if len(live) > 1:                              # from CLOUD's 2012-10-30: every live theme with its registered scope (the CVX encoding)
+        why += ("; of the live themes, " + " and ".join(f"{k} is scoped to '{themes[k]['scope']}'" for k in live)
+                + f": none names an oil and gas producer, and neither its own 20-F for FY{vintage_fy} "
+                f"nor the {latest['quarter']} release contains the word cloud, so the watch list is empty")
+    # company matters public since the 20-F (the r2 scope of events), the latest statement of each, text only
+    matters = {}
+    for m in [m for m in facts.get("company_matters", []) if h["published"] <= m["published"] <= as_of]:
+        matters.pop(m["key"], None)
+        matters[m["key"]] = m
+    if matters:
+        why += "; shown only, no field: " + "; ".join(f"{k}: '{m['quote']}' ({m['doc']})" for k, m in matters.items())
     cat3 = (f"(3) The {fy_now} production outlook — '{gp['production_quote']}' ({gp['doc']}; display only): no earnings or sales guide"
             if gp else f"(3) A {fy_now} outlook — none yet")
     cat4 = f"(4) Capital expenditures — {latest['capex_note']} in {latest['quarter']}: the projects the volumes need"
@@ -238,7 +274,8 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} release, public by the close)"
 
     company, exchange, listed = h["company"], h["exchange"], h["listed_symbol"]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + ([dividend_src] if dividend_src else []) + ([gp["source"]] if gp else []))
+    ids = (list(h["sources"]) + [p["source"] for p in prints] + ([dividend_src] if dividend_src else []) + ([gp["source"]] if gp else [])
+           + [r["source"] for r in recasts] + [m["source"] for m in matters.values()])
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "E0", "published": as_of, "title": "Yahoo Finance daily prices, ENI.MI (Borsa Italiana, euros) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/ENI.MI/history",
@@ -283,7 +320,7 @@ SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
 PIT_PROFILE = {{
     "kind": "CYCLICAL",
     "risk": 2,
-    "why": {R(h["why"])},
+    "why": {R(why)},
     "theme_watch": {R(watch)},
     "evidence": [],
 }}

@@ -175,6 +175,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 VLO          # the VLO series (Valero Energy Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 MPC          # the MPC series (Marathon Petroleum Corporation) in staging/retrospective (from its 2011 listing)
     python3 retro/tools/firewall.py 2009-01-01 ENI          # the ENI series (Eni S.p.A.) in staging/retrospective
+    python3 retro/tools/firewall.py 2014-01-01 ENI          # ENI 2010-2013: also a planted restatement of the latest year and statements of every matter
     python3 retro/tools/firewall.py 2009-01-01 SHEL         # the SHEL series (Royal Dutch Shell plc, later Shell plc) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 NOT          # the NOT series (Novartis AG) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 RHO          # the RHO series (Roche Holding Ltd) in staging/retrospective
@@ -7720,6 +7721,11 @@ try:
         f["dividends"].append({"published": later, "source": last["source"], "annual": 9.99, "note": "PLANTED"})
         for k in ("events", "splits"):
             f[k].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
+        if "recasts" in f:         # a later restatement of the latest year and a later statement of every matter (ENI 2010-2013)
+            f["recasts"].append({"fy": y0, "published": later, "source": last["source"], "eps_normalized": 0.01, "revenue_eur_b": 0.01, "normalization_note": "PLANTED",
+                                 "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED", "eps_basis": "PLANTED"})
+            for k in sorted({m["key"] for m in f["company_matters"]}):
+                f["company_matters"].append({"key": k, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
     # </ENI firewall block>
     # <SHEL firewall block>
     if TICKER == "SHEL":   # absurd full-year actuals on two later Q4 prints, one restating every earlier year and one whose year is excluded; a
