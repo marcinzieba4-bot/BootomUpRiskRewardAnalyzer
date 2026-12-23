@@ -95965,7 +95965,7 @@ of the checkout ran them, one run at a time in each. A print planted on 2026-06-
 
 <!-- end of TSLA -->
 
-## HD (The Home Depot, Inc.): the hundred-and-forty-second ticker, in staging, 2008-2013
+## HD (The Home Depot, Inc.): the hundred-and-forty-second ticker, in staging, 2008-2017
 
 The HD series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/HD.json`), generator (`retro/generators/hd/gen_hd.py`), builder
 (`retro/build_hd.py`) and engine (`retro/templates/hd_engine.py.tmpl`, the LOW signal layout). The method is still r2. No fact, parameter, outcome or finding of another ticker
@@ -96178,6 +96178,102 @@ Judgement calls that could carry hindsight:
 **For the next range (2014-2017).** Start with the week of 2014-01-06, the Q4 FY13 release (8-K of 2014-02-25, before the open) and the FY2013 10-K (accepted 2014-03-27 16:14 ET, so from 2014-03-28). Append in a third
 generator. Check: whether the five-year summary survives and which 10-K last reports each older year; whether each percent-change guide is on GAAP; any charge the company sets apart; the 53-week base
 leaving the comparison; ECOMMERCE from 2015-01-01, for which the FY2011 and FY2012 10-Ks' risk factor on online retailers is the first place to look. The builder refuses events until an encoding is decided.
+
+### HD 2014-2017: data breach costs, the end of the HD Supply stake, guide ranges at two exchange rates, a recast 8-K, ECOMMERCE
+
+Everything not named here follows the 2008-2013 rules above.
+
+```bash
+python3 -I retro/generators/hd/gen_hd_2014.py --filings <dir> --check       # the docstring lists the downloads; earlier facts must hash to the 2008-2013 sheet
+python3 retro/build_hd.py --weekly 2014-01-06 2017-12-31                    # 208 dates, 2014-01-10 .. 2017-12-29, none refused
+python3 retro/generators/hd/controls_hd.py 2014-01-01 2017-12-31
+python3 retro/generators/hd/sens_hd_2014.py <scratch>
+```
+
+`gen_hd_2010.py --check` reports DIFFERS since this range was appended, by design. The 2008-2013 facts hash to `a4511d18...` in the new sheet. The sheet's `_doc` is left alone, so the older generators still find
+their base; what is new in the sheet is described in `gen_hd_2014.py`.
+
+Read: the FY2013 to FY2016 10-Ks, the 16 earnings releases, the 12 10-Qs (dividends, one-offs, outlook words) and every other 8-K of the range, screened by item and first page. 480 strings pass
+`verbatim.py`. Yahoo's closes match the four 10-Ks' quarterly highs and lows to the cent. No 10-K or release of the range restates a year's sales, EPS or shares (asserted). Decided on 2026-12-23, before any
+outcome of these dates was computed:
+
+- **Release timing.** All 16 earnings 8-Ks were accepted before the open. The four 10-Ks came after the close: they count from 2014-03-28, 2015-03-27, 2016-03-28 (Good Friday fell in between) and 2017-03-24.
+- **History.** Each 10-K has a five-year summary. An older year comes from the last 10-K that reports it: 2004-2005 from the FY2009 10-K, 2006 to 2011 from the FY2010 to FY2015 10-Ks in turn.
+- **EPS** is as reported in all four years: 2013 $3.76, 2014 $4.71, 2015 $5.46, 2016 $6.45. The FY2013 10-K says "There were no adjustments for fiscal 2013 or 2011". Fiscal 2014 holds $0.15 from
+  selling HD Supply shares and $0.02 of data breach costs, fiscal 2015 $0.07 and $0.06, fiscal 2016 $0.02 of breach costs. The company gives the size of each item and no year's EPS without them, so they stay
+  in (the ACN rule for a one-off without a company figure). 2008-2010 and 2012 keep the company's adjusted figures. No year is a loss, distorted or excluded.
+- **Quarterly EPS** takes the company's figure where the release prints one: $1.00 for Q4 FY14 ($1.05 reported), $1.71 for Q2 FY15 ($1.73) and $0.67 for the year-ago quarter of Q4 FY13 ($0.68). Its year-ago
+  operating margin is adjusted too. Q2 FY15's operating margin keeps $92 million of breach costs, because no figure without them is printed. The other items are in the prints' notes.
+- **The extra week.** Q4 FY13 sales growth is the release's own +3.9%, 13 weeks against 13 (-3.0% as reported).
+- **Guides.** All are GAAP; the percent change is from the prior year's reported EPS, and the generator asserts that it agrees with the printed dollars within 1.5 cents.
+
+  | Fiscal year | EPS guide, by date | Net sales | Operating margin |
+  |---|---|---|---|
+  | 2014 | $4.38, 4.42, 4.52, 4.54 (8-K), 4.54 | +4.8% all year | +70 bp |
+  | 2015 | $5.11-5.17, 5.24-5.27, 5.31-5.36, 5.36 | +3.5-4.7, 4.2-4.8, 5.2-6.0, 5.7% | +60 bp |
+  | 2016 | $6.12-6.18, 6.27, 6.31, 6.33 | +5.1-6.0, then 6.3% | +70 bp |
+  | 2017 | $7.13, 7.15, 7.29, 7.36 | +4.6, 4.6, 5.3, 6.3% | +30 bp |
+
+  - The ranges of 2015 and February 2016 are one forecast at two exchange rates: the low end at the current rates, the high end at the prior year's. The published range stands and the model takes its midpoint, as
+    for any range. Neither end changes a class.
+  - The 8-K of 2014-09-18 on the data breach (item 7.01, accepted 16:26 ET, so from 2014-09-19) raises the fiscal 2014 guide to $4.54 and is a guide of its own. The 8-K of 2014-11-06 repeats the figures and adds nothing.
+  - Items the company says are in a guide stay in it: the HD Supply gains and breach costs of 2014, the tax audit settlement of 2015.
+- **Shipping costs.** From Q1 FY15 store delivery and online fulfillment costs count in cost of sales. Each release reclassifies the year-ago quarter, so the changes compare like with like. The 8-K of 2015-08-25
+  recasts the FY2014 10-K: fiscal 2014's gross margin falls from 34.81% to 34.13%, and sales, operating income and EPS don't move. It is a vintage from that day (`events_from`, the TGT encoding), which keeps the 10-K's
+  words. No model prints that margin, so only the sources and the history note change.
+- **Interline Brands** enters with the Q2 FY15 release's sales guide (2015-08-18), the first filing that names it. The July 2015 announcement was not filed. Net sales include it from Q3 FY15; comparable store
+  sales don't, and four prints say so.
+- **Product lines.** The four product groups end with the FY2012 10-K. From the FY2013 10-K the segment bridge has the 10-K's 15 product categories, in dollars that add up to net sales (asserted).
+- **Dividends** change with the release that declares them: $0.47 a quarter (2014-02-25), $0.59 (2015-02-24), $0.69 (2016-02-23), $0.89 (2017-02-21).
+- **ECOMMERCE, live from 2015-01-01, is on the watch list** from 2015-01-02 (157 dates; the LOW, WMT, COST and TGT encoding). Its scope is physical retail, and every 10-K from FY2013 says in its competition risk
+  factor "we face growing competition from online and multichannel retailers". The other side is the 10-K's own online sales: 3.5%, 4.5%, 5.3%, then 5.9% of net sales. The factor pair nets to zero and
+  the theme signal stays at 2/4, so only text changes. The registry's market-pricing event (2017-06-16, Amazon and Whole Foods) names no home improvement retailer: it is quoted from its date and re-files nothing.
+- **CLOUD, STREAMING and ENERGY_TRANSITION:** neither "cloud" nor "streaming" is in the four 10-Ks (asserted), and ENERGY_TRANSITION is about oil, gas and coal reserves. Nothing is recorded. DURABLE, risk 2, unchanged.
+- **Fiscal 2017 and the tax law of December 2017:** no Home Depot filing of 2017 puts a figure on it, so nothing enters. Fiscal 2017's own test for one-offs belongs to its Q4 release.
+- **Adds nothing:** the debt offerings, officer, director, bylaw and voting 8-Ks, the 8-K of 2014-09-08 confirming the breach (no figure), the investor conference of December 2015 (nothing filed).
+- **Anachronism list:** Blinds.com (2014-03-27) and Interline Brands (2015-08-18), dated by EDGAR full-text search under Home Depot's CIK. The scan of the other tickers' models is the coordinating session's.
+
+**Checks.** `run` passes on 208 of 208 dates (warnings: the share counts 2,062 million and 1.2040 billion read as years). The 314 earlier models rebuild byte for byte. `leak_scan --show 9999`: 0 hits.
+`forward_refs`: 0. `selftext`: 6, the plural "10-Ks" five times and the month of the next print. Controls: 54 altered facts, none changes an earlier date; 53 change the first weekly date on or after publication and the
+FY2013 10-K's online wording changes the first one from the theme's live date. Firewall: 0 files changed at 28 cutoffs: 2014-01-06, each of the 22 source dates of the range,
+2015-01-01 (ECOMMERCE), 2015-08-04 (STREAMING), 2015-12-12 (ENERGY_TRANSITION), 2017-06-16 (the registry's Amazon and Whole Foods event) and 2018-01-01. The planted later facts include a 10-K's online wording and a recast vintage's field.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 204, FAIR 4; AVOID 192, WATCHLIST 16.** The FAIR dates are 2014-04-11, 2016-10-28, 2016-11-04 and 2016-11-16. No date is CHEAP, BUY or ACCUMULATE.
+- **The multiple** runs from 17.3x (2014-04-11) to 25.8x (2017-12-29), the 67th to 100th percentile of its own ten years. The median rises from 15.8x to 17.5x.
+- **BASE** is +14.0% to +16.7%/yr to February 2017, then +11.3% to +13.0% with fiscal 2017's smaller margin step. It is above the ten-year EPS growth except from 2017-02-22 to 2017-11-10, when BULL has its own +12.3%.
+- **BEAR** is still -21.6%/yr (fiscal 2008). The EPP floor is 13x or 14x; the price stays at least 33% above it.
+- **All robustness variants agree** on 150 of 208 dates: 32 in 2014, 53 in 2015, 18 in 2016, 47 in 2017.
+
+How far each call moves the classes (208 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| a five-year P/E window | 39 (RICH to FAIR) | 58 |
+| every data signal at its XBULL value | 27 (RICH to FAIR) | 0 |
+| the latest quarter's sales growth, not the fiscal-year guide | 5 (RICH to FAIR) | 9 |
+| no guided margin step | 4 (FAIR to RICH) | 16 |
+| every data signal at its BEAR value | 4 (FAIR to RICH) | 0 |
+| every year's EPS as reported | 3 (FAIR to RICH) | 15 |
+| fiscal 2008 at the reported $1.37 | 3 (FAIR to RICH) | 15 |
+| fiscal 2014-2016 without the HD Supply gains and breach costs ($4.58, $5.45, $6.47, derived) | 1 (RICH to FAIR) | 2 |
+| Q4 FY13 sales growth as reported (-3.0%) | 1 (FAIR to RICH) | 0 |
+| fiscal 2014 guides without the same items (derived) | 0 | 2 |
+| the 2015 and 2016 guide ranges at their low end, or at their high end | 0 | 0 |
+| no guide from the 8-K of 2014-09-18 | 0 | 0 |
+| no vintage from the recast 8-K | 0 | 0 |
+| no ECOMMERCE on the watch list | 0 | 0 |
+| EPP floor at the 10th-percentile P/E | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the ten-year P/E window, a frozen rule: it holds the 10x-13x multiples of 2008-2011 against the stock on nearly every date;
+- fiscal 2008 kept at $1.78 (above), which sets BEAR;
+- ECOMMERCE as a watch item rather than a re-filed theme, for a retailer that a builder knows did well: the LOW and WMT rule, class label only;
+- the HD Supply gains and breach costs left in fiscal 2014-2016, because the company prints their size but no adjusted year.
+
+**For the next range (2018-2021).** Start with the week of 2018-01-01 (2017-12-29 covers the last week of 2017), the Q4 FY17 release and the FY2017 10-K. Append in a fourth generator. Check in the filings: fiscal 2017 for
+one-offs, the December 2017 tax law included; the length of fiscal 2018; any new accounting standard that moves sales, margins or the summary's older years; whether the five-year summary survives; whether guides stay on GAAP
+and stay in numbers (the builder's `withdrawn` rule is still unused); EV and CRYPTO as themes.
 
 <!-- end of HD -->
 

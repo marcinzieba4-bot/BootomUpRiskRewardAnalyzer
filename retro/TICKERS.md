@@ -5369,6 +5369,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2012 $3.10); the guides are GAAP except the Q3 FY12 release's adjusted $3.03. Fiscal 2010's margin guide is a level (8%), stepped from the reported 7.26%. The 10-year summary ends
   with the FY2009 10-K. Fiscal 2012 has 53 weeks: its sales guides stand as published. CLOUD read: the word is in no filing. CHEAP 18, FAIR 46, RICH 145; BUY 13; RICH and AVOID on every
   date from 2012-06-08. No guided margin step moves 47 classes, the step's base 8. Next: Q4 FY13 (2014-02-25) and the FY2013 10-K (from 2014-03-28).
+  2014-2017 (208 dates, 2014-01-10 to 2017-12-29, none refused; `gen_hd_2014.py`). EPS as reported (2014 $4.71, 2015 $5.46, 2016 $6.45): the HD Supply gains and data breach costs have a published size, no
+  adjusted year. Guides are GAAP; the ranges of 2015 and early 2016 take their midpoint. The breach 8-K of 2014-09-18 is a guide, the recast 8-K of 2015-08-25 a vintage (`events_from`). ECOMMERCE on the watch
+  list from 2015-01-02 in each 10-K's words. RICH 204, FAIR 4; AVOID 192, WATCHLIST 16. A five-year P/E window moves 39 classes, no other encoding choice more than 5. Next: Q4 FY17 and the FY2017 10-K.
 <!-- HD notes end -->
 <!-- MCD notes start -->
   MCD (in progress)
