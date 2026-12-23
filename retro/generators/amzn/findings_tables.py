@@ -93,7 +93,7 @@ def corr(a, b):
 for lab, rs in [("all", rows)] + [(c, [r for r in rows if r["cls"] == c]) for c in ("CHEAP", "FAIR", "RICH")]:
     if not rs:        # a class with no date in the years asked for
         continue
-    print(line(lab, rs), "median excess", statistics.median(r["x2"] for r in rs), "3y cleared", sum(r["r3"] >= r["hu3"] for r in rs))
+    print(line(lab, rs), "median excess", statistics.median(r["x2"] for r in rs), "3y cleared", sum(r["r3"] >= r["hu3"] for r in rs if r["r3"] is not None))
 r2 = [r["r2"] for r in rows]
 print("rank correlation with the 2-year return: P/E", round(corr([r["price"] / r["e0"] for r in rows], r2), 2), "price", round(corr([r["price"] for r in rows], r2), 2),
       "adj gap", round(corr([r["m"]["adj_gap"] for r in rows], r2), 2), "proxy", round(corr([r["m"]["proxy_composite"] for r in rows], r2), 2))
