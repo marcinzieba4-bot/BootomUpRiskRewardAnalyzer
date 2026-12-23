@@ -28,6 +28,14 @@ SOURCES = [
         "supports": "FY2006 history vintage: selected data, statements, segment sales, operating data, risk factors"
     },
     {
+        "id": "EN21",
+        "published": "2007-06-06",
+        "title": "Eni Fact Book 2006 (6-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143507000012/sj0507en6k.htm",
+        "filed": "6-K accepted 2007-06-05 18:11 Milan time",
+        "supports": "Eni's own ten-year tables, 1997-2006, across the change from Italian GAAP to IFRS; rule T"
+    },
+    {
         "id": "EN4",
         "published": "2005-06-24",
         "title": "Eni 20-F for FY2004",
@@ -108,7 +116,7 @@ VOL_52W_HIGH    = 28.95
 REF_LOW         = 22.76   # lowest close of the last 52 weeks, 2007-03-14
 REF_LOW_LABEL   = 'March'
 
-# ── FACTS: company history (EN6, EN4, EN3, EN2, EN1, vintage 2007-06-21) ──
+# ── FACTS: company history (EN6, EN21, EN4, EN3, EN2, EN1, vintage 2007-06-21) ──
 EPS_NORM      = {1997: 0.66, 1998: 0.58, 1999: 0.71, 2000: 1.44, 2001: 1.98, 2002: 1.2, 2003: 1.48, 2004: 1.87, 2005: 2.34, 2006: 2.49}   # reported net profit per share, basic and diluted, each year from the latest 20-F that reports it: Italian GAAP for 1997-2003 and IFRS from 2004, as published (a seam); years before 2001 on the shares after the grouping of two into one of 2001-06-18; the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; no year is excluded
 REVENUE_HIST  = {1997: 31.359, 1998: 28.341, 1999: 31.008, 2000: 47.938, 2001: 48.925, 2002: 47.922, 2003: 51.487, 2004: 57.545, 2005: 73.728, 2006: 86.105}   # net sales from operations, EUR bn
 SHARES_HIST   = {1997: 4000.0, 1998: 4001.0, 1999: 4001.0, 2000: 3994.0, 2001: 3912.0, 2002: 3827.0, 2003: 3778.0, 2004: 3775.0, 2005: 3763.0, 2006: 3701.0}   # average shares outstanding, millions, fully diluted where the 20-F prints them so
@@ -228,13 +236,13 @@ CONS_EXIT_PE  = float(math.floor(PE_PCTL["median"]))
 # retro/build_eni.py checks these numbers against the fact sheet. Each value is a quarter against the year-ago quarter in the
 # same release; revenue is net sales from operations, refining the throughputs on Eni's own account
 SIGNALS = [
-    ("Oil-equivalent production", "% YoY", -3.0, 2.0, 6.0, 14.0, float(LATEST["production_pct"]), True,
+    ("Oil-equivalent production", "% YoY", -3.0, 2.0, 6.0, 15.0, float(LATEST["production_pct"]), True,
      "Field decline and entitlements outrun new projects"),
     ("Worldwide natural gas sales", "% YoY", 0.0, 2.0, 4.0, 14.0, float(LATEST["gas_pct"]), True,
      "European gas demand or market share falls"),
     ("Revenue growth", "% YoY", -29.0, -10.0, 9.0, 55.0, float(LATEST["sales_pct"]), True,
      "Crude, gas and product prices fall together"),
-    ("Refining throughputs", "% YoY", -11.0, -6.0, -1.0, 10.0, float(LATEST["refining_pct"]), True,
+    ("Refining throughputs", "% YoY", -10.0, -6.0, -2.0, 10.0, float(LATEST["refining_pct"]), True,
      "Weak refining margins or outages cut runs"),
     (MARGIN_SIGNAL_NAME, "bp YoY", -630.0, -280.0, 70.0, 470.0,
      round((FY_MARGIN_BASE - PREV_FY_MARGIN) * 100, 1) if MARGIN_GUIDED else float(LATEST["pretax_margin_bp"]), True,

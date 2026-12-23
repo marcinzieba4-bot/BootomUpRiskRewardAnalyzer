@@ -178,6 +178,12 @@ for sid, q, line in (("EN10", "Q4 2007", "San Donato Milanese (Milan), February 
     SOURCES[sid] = {"published": next(d for d in DAYS if d > day), "title": f"Eni strategic plan (press release of {day})", "url": url(acc, PREL[q]),
                     "filed": f"dated {day}, no hour given: used from the next trading day", "supports": "the year's production target"}
     SIXK[sid] = accepted(acc).strftime("%Y-%m-%d %H:%M") + " Milan time"
+FB_ACC = "0001311435-07-000012"           # the 6-K with the Fact Book 2006 and its ten-year tables
+FB = path(FB_ACC, "6-K__*.rows.txt")
+_t = accepted(FB_ACC)
+SOURCES["EN21"] = {"published": next(d for d in DAYS if d > _t.date().isoformat()) if _t.strftime("%H:%M") >= "17:30" else _t.date().isoformat(),
+                   "title": "Eni Fact Book 2006 (6-K)", "url": url(FB_ACC, FB), "filed": f"6-K accepted {_t:%Y-%m-%d %H:%M} Milan time",
+                   "supports": "Eni's own ten-year tables, 1997-2006, across the change from Italian GAAP to IFRS; rule T"}
 SOURCES = dict(sorted(SOURCES.items(), key=lambda kv: int(kv[0][2:])))
 pub = lambda sid: SOURCES[sid]["published"]
 
@@ -269,6 +275,15 @@ for v in range(2002, 2009):
     rf = row(p, r"(Refined products production|Refinery throughputs) ?\(\d+\)", 5, lo)
     gs = row(p, GAS[v], 5, lo)
     OP[v] = {y: {"production": pr[i], "refining": rf[i], "gas": gs[i]} for i, y in enumerate(range(v - 4, v + 1))}
+
+# Eni's own ten-year tables print the same EPS for every year of 1997-2006; its volumes there are on the quarterly releases' own bases
+TEN = range(1997, 2007)
+lo = at(FB, r"^ENI FACT BOOK / IENI")
+e10 = row(FB, r"Net profit \(1\)", 11, lo)[1:] if len(split_row(FB, r"Net profit \(1\)", lo)[1]) == 11 else row(FB, r"Net profit \(1\)", 10, lo)
+assert e10 == [latest(y, 2006, "eps")[0] for y in TEN], e10
+FBT = {k: dict(zip(TEN, row(FB, lab, 10, lo))) for k, lab in (("production", r"Daily production of hydrocarbons"), ("refining", r"Throughputs on own account"),
+                                                              ("gas", r"Worldwide"), ("shares", r"Average number of share outstanding in the year \(5\) \(fully diluted\)"))}
+adj = row(FB, r"Adjusted net profit", 6, lo)       # 2001-2006, million euro: for the sensitivity test only
 
 # the one-off tests: the company's own sums of items it names as non-recurring or special, after tax (million euro; + is a benefit)
 assert row(P20[2002], r"Non-recurring items after taxes", 3) == [-33, 1994, -330]
@@ -384,7 +399,7 @@ for v in (2006, 2007, 2008):
     first = v - 9
     VINTAGES.append({
         "published": pub(K[v]), "source": K[v],
-        "sources": list(dict.fromkeys([K[v]] + sorted({x[1] for d in (e, r, s) for x in d.values()}, key=lambda t: -int(t[2:])))),
+        "sources": list(dict.fromkeys([K[v]] + (["EN21"] if v == 2006 else []) + sorted({x[1] for d in (e, r, s) for x in d.values()}, key=lambda t: -int(t[2:])))),
         "company": "Eni S.p.A.", "exchange": "Borsa Italiana", "listed_symbol": "ENI", "fy_label": f"FY{v % 100:02d}",
         "why": (f"Eni '{quote(p, BIZ)}'; '{quote(p, PRICE_LINE[v])}'; '{quote(p, COMP)}'; and among the factors its risk factors name for oil and gas "
                 f"prices, '{quote(p, GHG)}' (its own 20-F for FY{v}): earnings that move with the commodity cycle, by the company's own account; no "
@@ -420,15 +435,15 @@ INTERIM = [{"published": pub(REL[q][0]), "source": REL[q][0], "fy": int(q[3:]), 
                             ("Q2 2009", 0.50, r"Interim dividend proposal of euro 0\.50 per share"))]
 
 # ══════════════════════════════════════════════════════════════════
-# 6. Rule T: the annual changes the 20-Fs public on 2008-01-04 report, each from the latest one that gives both years on one basis
+# 6. Rule T: the annual changes the documents public on 2008-01-04 report, each with both years on one basis
 # ══════════════════════════════════════════════════════════════════
 RT = {k: {"unit": u, "lower_is_better": False, "raw": {}, "values": {}, "sources": {}}
       for k, u in (("production", 1), ("gas", 1), ("revenue", 1), ("refining", 1), ("pretax_margin", 10))}
 for y in range(1998, 2007):
-    k = max(k for k in OP if k <= 2006 and y in OP[k] and y - 1 in OP[k])
-    for key in ("production", "gas", "refining"):
-        a, b = OP[k][y - 1][key], OP[k][y][key]
-        RT[key]["raw"][str(y)], RT[key]["values"][str(y)], RT[key]["sources"][str(y)] = [a, b], pct(a, b, 2), K[k]
+    for key in ("production", "gas", "refining"):       # the ten-year table; worldwide gas counts upstream sales in Europe only from 2004 there,
+        t, src = (OP[2006], K[2006]) if key == "gas" and y >= 2003 else (None, "EN21")      # so 2003-2006 come from the 20-F that gives all four years on one basis
+        a, b = (t[y - 1][key], t[y][key]) if t else (FBT[key][y - 1], FBT[key][y])
+        RT[key]["raw"][str(y)], RT[key]["values"][str(y)], RT[key]["sources"][str(y)] = [a, b], pct(a, b, 2), src
     basis = "IFRS" if y >= 2005 else "IT"               # 2004 against 2003 is Italian GAAP in both years (20-F for FY2004)
     k = max(k for k, bb in A if bb == basis and k <= 2006 and all(z in A[(k, bb)] and "pretax" in A[(k, bb)][z] for z in (y - 1, y)))
     a, b = A[(k, basis)][y - 1], A[(k, basis)][y]
@@ -467,7 +482,7 @@ FACTS = {
              "CIK 1002242 and the paper-filed 20-F for FY2001 (retro/README.md, 'ENI'). Every value becomes visible only on or after its source's 'published' "
              "date. Extend the generator, never this file by hand."),
     "ticker": "ENI", "sources": SOURCES, "history_vintages": VINTAGES, "prints": PRINTS, "guides": GUIDES, "dividends": DIVIDENDS,
-    "interim_dividends": INTERIM, "events": [], "company_names": [], "splits": [], "one_off_after_tax_m": ONE_OFF, "price_basis": PRICE, "rule_t": RT, "sixk_accepted": SIXK}
+    "interim_dividends": INTERIM, "adjusted_net_profit_m": {str(y): x for y, x in zip(range(2001, 2007), adj)}, "events": [], "company_names": [], "splits": [], "one_off_after_tax_m": ONE_OFF, "price_basis": PRICE, "rule_t": RT, "sixk_accepted": SIXK}
 out = json.dumps(FACTS, indent=1, ensure_ascii=False) + "\n"
 if CHECK:
     with open(OUT, encoding="utf-8") as fh:

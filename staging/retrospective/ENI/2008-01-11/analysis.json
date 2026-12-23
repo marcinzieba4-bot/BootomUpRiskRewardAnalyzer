@@ -164,6 +164,14 @@
    "supports": "FY2006 history vintage: selected data, statements, segment sales, operating data, risk factors"
   },
   {
+   "id": "EN21",
+   "published": "2007-06-06",
+   "title": "Eni Fact Book 2006 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143507000012/sj0507en6k.htm",
+   "filed": "6-K accepted 2007-06-05 18:11 Milan time",
+   "supports": "Eni's own ten-year tables, 1997-2006, across the change from Italian GAAP to IFRS; rule T"
+  },
+  {
    "id": "EN4",
    "published": "2005-06-24",
    "title": "Eni 20-F for FY2004",

@@ -51,8 +51,8 @@ SYMBOL = "ENI.MI"                     # Yahoo's symbol (retro_tool reads YAHOO_S
 # the one factor Yahoo lists: the grouping of two shares into one on 2001-06-18; the fact sheet's documents already restate for it
 YAHOO_FACTORS = {"2001-06-18": 0.5}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
-ENGINE_THRESHOLDS = {"production": (-3, 2, 6, 14), "gas": (0, 2, 4, 14), "revenue": (-29, -10, 9, 55),
-                     "refining": (-11, -6, -1, 10), "pretax_margin": (-630, -280, 70, 470)}
+ENGINE_THRESHOLDS = {"production": (-3, 2, 6, 15), "gas": (0, 2, 4, 14), "revenue": (-29, -10, 9, 55),
+                     "refining": (-10, -6, -2, 10), "pretax_margin": (-630, -280, 70, 470)}
 RULE_T_KEYS = {"production": (1, False), "gas": (1, False), "revenue": (1, False), "refining": (1, False),
                "pretax_margin": (10, False)}           # (rounding unit, lower is better)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "production_quote"}      # a production outlook, display only

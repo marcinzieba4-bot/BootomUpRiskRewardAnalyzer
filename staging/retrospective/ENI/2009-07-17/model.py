@@ -212,13 +212,13 @@ CONS_EXIT_PE  = float(math.floor(PE_PCTL["median"]))
 # retro/build_eni.py checks these numbers against the fact sheet. Each value is a quarter against the year-ago quarter in the
 # same release; revenue is net sales from operations, refining the throughputs on Eni's own account
 SIGNALS = [
-    ("Oil-equivalent production", "% YoY", -3.0, 2.0, 6.0, 14.0, float(LATEST["production_pct"]), True,
+    ("Oil-equivalent production", "% YoY", -3.0, 2.0, 6.0, 15.0, float(LATEST["production_pct"]), True,
      "Field decline and entitlements outrun new projects"),
     ("Worldwide natural gas sales", "% YoY", 0.0, 2.0, 4.0, 14.0, float(LATEST["gas_pct"]), True,
      "European gas demand or market share falls"),
     ("Revenue growth", "% YoY", -29.0, -10.0, 9.0, 55.0, float(LATEST["sales_pct"]), True,
      "Crude, gas and product prices fall together"),
-    ("Refining throughputs", "% YoY", -11.0, -6.0, -1.0, 10.0, float(LATEST["refining_pct"]), True,
+    ("Refining throughputs", "% YoY", -10.0, -6.0, -2.0, 10.0, float(LATEST["refining_pct"]), True,
      "Weak refining margins or outages cut runs"),
     (MARGIN_SIGNAL_NAME, "bp YoY", -630.0, -280.0, 70.0, 470.0,
      round((FY_MARGIN_BASE - PREV_FY_MARGIN) * 100, 1) if MARGIN_GUIDED else float(LATEST["pretax_margin_bp"]), True,
