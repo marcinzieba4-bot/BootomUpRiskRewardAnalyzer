@@ -5,6 +5,7 @@ PSX (Phillips 66) retrospective builder: the buildability gate, then the models 
     python3 retro/build_psx.py --weekly 2012-01-01 2013-12-31      # 30 refused (2012-01-06 .. 2012-07-27), 75 built (2012-08-02 .. 2013-12-31)
     python3 retro/build_psx.py --weekly 2014-01-01 2017-12-31      # 209 built (2014-01-03 .. 2017-12-29)
     python3 retro/build_psx.py --weekly 2018-01-01 2021-12-31      # 209 built (2018-01-05 .. 2021-12-31)
+    python3 retro/build_psx.py --weekly 2022-01-01 2026-12-18      # 259 built (2022-01-07 .. 2026-12-18)
     python3 retro/build_psx.py --gate-md                           # rewrite staging/retrospective/PSX/GATE.md (every range)
     python3 retro/build_psx.py --check START END --json            # the dates that pass the gate as JSON
     python3 retro/build_psx.py 2012-08-02                          # one date
@@ -43,6 +44,10 @@ closed until the next 10-K; ENERGY_TRANSITION, whose scope names refining, is on
 loss on both figures and leaves the history, its own days the P/E window (the XOM rule), so 2019's EPS stands in 2021; 2018's sales are net
 of excise taxes against 2017's with them, as reported; from Q4 2018 CPChem's volumes come from the 10-Q, and a fourth quarter's are not
 reported (scored BASE); EV is on the watch list once a 10-K's own words tie it to demand; the Phillips 66 Partners merger is text.
+
+2022-2026 (retro/README.md, "PSX 2022-2026"): the Q3 2022 release prints no sales; they come from the 8-K of 2022-11-09, and until then the
+latest reported quarter's sales growth and margin change stand; CPChem's volumes come from each 10-Q, not reported before it is public;
+a purchase or sale with an 8-K of its own is text, pending, then closed until the next 10-K; GENAI and GLP1 are read as out of scope.
 """
 import argparse
 import datetime as dt
@@ -63,8 +68,8 @@ ENGINE = os.path.join(HERE, "templates", "psx_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "PSX")
 SYMBOL = "PSX"
 GATE_RANGES = [("2008-01-01", "2011-12-31"), ("2012-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"),
-               ("2018-01-01", "2021-12-31")]
-LAST_BUILT = "2021-12-31"   # the filings were read to 2021-12-31: later dates need the next batch's facts first
+               ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-18")]
+LAST_BUILT = "2026-12-18"   # the filings were read to 2026-12-18: later dates need the next batch's facts first
 PRE_PRINT_END = "2012-07-29"   # the last Sunday before the first release's week: until then the gate's own weekly dates
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"prod": (-4, -2, -1, 0), "products": (2, 2, 3, 3), "revenue": (-95, -34, 27, 34), "chem": (-1, 3, 7, 11),
@@ -72,10 +77,10 @@ ENGINE_THRESHOLDS = {"prod": (-4, -2, -1, 0), "products": (2, 2, 3, 3), "revenue
 RULE_T_KEYS = {"prod": (1, False), "products": (1, False), "revenue": (1, False), "chem": (1, False), "pretax_margin": (10, False)}
 DERIVED = ("sales_b", "sales_pct", "prod_pct", "products_pct", "chem_pct", "pretax_margin", "pretax_margin_bp")
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "products_label", "eps_adjusted",
-              "shares_note", "next_print", "guide", "prior_quarter", "fy_actual", "chem_source", "excise_prior_m", *DERIVED}
+              "shares_note", "next_print", "guide", "prior_quarter", "fy_actual", "chem_source", "excise_prior_m", "sales_source", "sales_note", "production_note", *DERIVED}
 GUIDE_KEYS = {"fy", "eps", "none_given", "shown_only"}
-# the themes live by 2021-12-31 (OFFSHORE names IT services; the others read on the filings' words, ENERGY_TRANSITION and EV in scope)
-LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}
+# the themes live by 2026-12-18 (OFFSHORE names IT services; the others read on the filings' words, ENERGY_TRANSITION and EV in scope)
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}
 DEAL_KEYS = {"published", "source", "deal", "status", "quote"}
 
 
@@ -227,6 +232,12 @@ def build(as_of, facts, raw, spx, engine, out):
     i = public.index(latest)
     if latest.get("chem_source") and facts["sources"][latest["chem_source"]]["published"] > as_of:   # the release is public, its 10-Q not yet
         latest = {**latest, "chem_pct": None, "raw": {**latest["raw"], "chem": None, "chem_prior": None}, "chem_source": None}
+    sales_q = latest["quarter"]    # the quarter whose sales growth and margin change the model reads
+    if latest.get("sales_source") and facts["sources"][latest["sales_source"]]["published"] > as_of:   # the release prints no sales, the 8-K that
+        old = public[i - 1]        # adds them is not public yet: the latest reported quarter's stand (method r2's signals row), its shares too
+        sales_q = old["quarter"]
+        latest = {**latest, "sales_source": None, "raw": {**latest["raw"], "dil_sh_m": old["raw"]["dil_sh_m"]},
+                  **{k: old[k] for k in ("sales_b", "sales_pct", "pretax_margin", "pretax_margin_bp", "shares_note")}}
     prev = public[i - 1] if i > 0 else latest["prior_quarter"]   # the first release's previous quarter comes from its own tables
     prev_seg = (prev["prod_pct"], prev["quarter"])
     g = latest["guide"]
@@ -241,7 +252,7 @@ def build(as_of, facts, raw, spx, engine, out):
     basis = f"GAAP ${money(eps_now)}" if eps_now == eps_gaap else f"adjusted ${money(eps_now)} (GAAP ${money(eps_gaap)})"
     eps_label = f"{fy_e}: no EPS guide in a filing ({src_doc}), so FY{last_fy % 100:02d}'s {basis} stands (the rollover rule)"
     eps_label += "".join(f"; FY{y % 100:02d} is excluded: {excluded[y]}" for y in range(last_fy + 1, cur_fy))
-    per = latest["quarter"]
+    per = sales_q
     gr = latest["sales_pct"]
     fwd = [gr, gr]
     fwd_label, fwd_short, fwd_period = (f"{per} sales and other operating revenues growth, as reported", f"{per[:2]} sales growth",
@@ -355,13 +366,14 @@ def build(as_of, facts, raw, spx, engine, out):
     state = {k: x for k, x in state.items() if x["status"] == "agreed" or x["published"] >= h["published"]}
     for x in state.values():
         if x["status"] == "closed":
-            balance_tail += f"; closed, text only: the {x['deal']} exchange ({x['source']}, {x['published']}: '{x['quote']}')"
+            what = "exchange " if x["published"] < "2015-01-01" else ""   # the PSPI exchange (2014); the later deals name what they are
+            balance_tail += f"; closed, text only: the {x['deal']} {what}({x['source']}, {x['published']}: '{x['quote']}')"
             continue
         balance_tail += f"; pending, text only: the {x['deal']} agreement ({x['source']}, {x['published']}: '{x['quote']}')"
     ids = [h["source"]] + h.get("also_sources", []) + [p["source"] for p in prints] + ["PSX1"]   # PSX1: rule T's years
     if i > 0:
         ids += [public[i - 1]["source"]]
-    ids += [latest["chem_source"]] if latest.get("chem_source") else []
+    ids += [latest[k] for k in ("chem_source", "sales_source") if latest.get(k)]
     ids += [r["source"] for r in reads][-1:] + [x["source"] for x in progs][-1:]
     ids += [facts["listing"]["source"], div["source"]] + [x["source"] for x in state.values()]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
@@ -385,6 +397,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if latest.get("excise_prior_m"):
         activity += (f"; sales are net of excise taxes from 2018, while the year-ago quarter's hold ${latest['excise_prior_m']:,.0f} million of them "
                      "(growth as reported)")
+    if latest.get("production_note") or (latest.get("sales_note") and sales_q == latest["quarter"]):   # a growth rate across a consolidation
+        activity += "; " + (latest.get("production_note") or latest["sales_note"])
     if r_["chem"] is None:             # not reported: the engine shows n/r and scores BASE
         assert engine.count('float(LATEST["chem_pct"])') == 1
         engine = engine.replace('float(LATEST["chem_pct"])', 'LATEST["chem_pct"]')
@@ -393,11 +407,27 @@ def build(as_of, facts, raw, spx, engine, out):
         assert engine.count(old) == 1
         tail = "CPChem's volumes from the quarter's 10-Q" if r_["chem"] is not None else "which has no table of CPChem's volumes this quarter"
         engine = engine.replace(old, old + f"\n# ({tail})")
+    if sales_q != latest["quarter"]:   # the release prints no sales yet: each line that names the quarter's sales or margin says whose they are
+        for old, new in (("): sales and other operating revenues ${L['sales_b']", "): no sales in the release; " + sales_q + "'s ${L['sales_b']"),
+                         ("(revenues {L['sales_pct']:+.1f}% now)", "(revenues {L['sales_pct']:+.1f}% in " + sales_q + ")"),
+                         ("({L['pretax_margin_bp']:+.1f}bp now)", "({L['pretax_margin_bp']:+.1f}bp in " + sales_q + ")"),
+                         ("pre-tax margin {L['pretax_margin']:.2f}%", sales_q + "'s pre-tax margin {L['pretax_margin']:.2f}%"),
+                         ("bp in {L['quarter']}: crude discounts", "bp in " + sales_q + " (no sales in the " + latest["quarter"] + " release): crude discounts"),
+                         ("and revenues {L['sales_pct']:+.1f}% in {L['quarter']}", "in {L['quarter']} and revenues {L['sales_pct']:+.1f}% in " + sales_q),
+                         ("both from the same release's supplemental data", "both from the same release's supplemental data (sales and\n# the margin: "
+                          + sales_q + "'s, the latest reported; the " + latest["quarter"] + " release prints none)")):
+            assert engine.count(old) == 1, old
+            engine = engine.replace(old, new)
+    elif latest.get("sales_source"):
+        old = "both from the same release's supplemental data"
+        assert engine.count(old) == 1
+        engine = engine.replace(old, old + f"\n# (sales, pre-tax income and shares from the 8-K of {facts['sources'][latest['sales_source']]['published']})")
     last_rev_y = max(rev)
     fy_rev = rev[last_rev_y] * (1 + gr / 100)
     fy_rev_label = (f"no {fy_now} revenue guide in numbers: the {per} growth as reported ({gr:+.1f}%) on FY{last_rev_y % 100:02d} (display)")
     sh_now = r_["dil_sh_m"]
-    franchise_q = f"{per.split()[0]} refinery production {latest['prod_pct']:+.1f}%, sales {gr:+.1f}%"
+    franchise_q = (f"{latest['quarter'].split()[0]} refinery production {latest['prod_pct']:+.1f}%, "
+                   f"{'' if sales_q == latest['quarter'] else sales_q.split()[0] + ' '}sales {gr:+.1f}%")
     R = repr
     norm_note = h["normalization"] + h["extended"]
     excl_note = "; ".join(f"FY{y % 100:02d} excluded: {t}" for y, t in sorted(excluded.items())) or "no year excluded"
@@ -476,7 +506,7 @@ MARGIN_GUIDED   = False   # no margin guide: no guided step; the signal uses the
 FY_MARGIN_BASE  = {h["prev_fy_pretax_margin"]}
 FY_REVENUE_B    = {fy_rev:.4f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
-SHARES_DIL_B    = {round(sh_now / 1000, 5)!r}   # diluted shares, bn ({latest["quarter"]}; {latest["shares_note"]})
+SHARES_DIL_B    = {round(sh_now / 1000, 5)!r}   # diluted shares, bn ({sales_q}; {latest["shares_note"]})
 GROUPS          = {R([tuple(x) for x in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
