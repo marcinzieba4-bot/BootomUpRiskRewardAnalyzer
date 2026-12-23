@@ -736,3 +736,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $28.97 | Schlumberger Limited, Q3 2021 results | 2.30 | -0.86 | 3.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +85.8% | +81.0pp | +84.0% | ✗ |
 | 2021-12-23 | $29.57 | Schlumberger Limited, Q3 2021 results | 2.30 | -0.92 | 4.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +85.1% | +81.7pp | +80.3% | ✗ |
 | 2021-12-31 | $29.95 | Schlumberger Limited, Q3 2021 results | 2.30 | -0.95 | 4.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +79.3% | +76.5pp | +78.0% | ✗ |
+| 2022-01-07 | $35.03 | Schlumberger Limited, Q3 2021 results | 2.30 | -1.28 | 17.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +52.8% | +49.6pp | +52.1% | ✗ |
+| 2022-01-14 | $37.81 | Schlumberger Limited, Q3 2021 results | 2.30 | -1.50 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.5% | +31.1pp | +40.6% | ✗ |
+| 2022-01-21 | $36.36 | Schlumberger Limited, Q4 and full-year 2021 results | 2.50 | +0.29 | 1.13x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +41.1% | +28.0pp | +45.8% | ✗ |
+| 2022-01-28 | $39.68 | Schlumberger Limited, Q4 and full-year 2021 results | 2.50 | +0.14 | 1.39x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +37.5% | +24.3pp | +33.3% | ✗ |
+| 2022-02-04 | $38.51 | Schlumberger Limited, Q4 and full-year 2021 results | 2.50 | +0.19 | 1.29x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.5% | +18.5pp | +37.1% | ✗ |
+| 2022-02-11 | $40.62 | Schlumberger Limited, Q4 and full-year 2021 results | 2.50 | +0.09 | 1.48x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +20.3% | +3.6pp | +29.7% | ✓ |
+| 2022-02-18 | $40.21 | Schlumberger Limited, Q4 and full-year 2021 results | 2.50 | +0.12 | 1.44x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +25.3% | +7.3pp | +30.6% | ✓ |
+| 2022-02-25 | $39.45 | Schlumberger Limited, Q4 and full-year 2021 results | 2.50 | +0.16 | 1.37x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +28.3% | +9.3pp | +33.0% | ✓ |
+| 2022-03-04 | $38.94 | Schlumberger Limited, Q4 and full-year 2021 results | 2.50 | +0.18 | 1.33x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.5% | +10.0pp | +34.3% | ✓ |
+| 2022-03-11 | $42.90 | Schlumberger Limited, Q4 and full-year 2021 results | 2.50 | +0.00 | 1.73x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +24.3% | -0.5pp | +21.8% | ✓ |
+| 2022-03-18 | $39.73 | Schlumberger Limited, Q4 and full-year 2021 results | 2.50 | +0.13 | 1.40x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +39.0% | +20.7pp | +31.8% | ✗ |
+| 2022-03-25 | $43.68 | Schlumberger Limited, Q4 and full-year 2021 results | 2.50 | -0.04 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +28.5% | +10.7pp | +20.3% | ✗ |
+| 2022-04-01 | $41.69 | Schlumberger Limited, Q4 and full-year 2021 results | 2.50 | +0.05 | 1.59x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +36.8% | +18.6pp | +26.3% | ✗ |
+| 2022-04-08 | $42.55 | Schlumberger Limited, Q4 and full-year 2021 results | 2.50 | +0.02 | 1.69x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.2% | +12.4pp | +23.9% | ✓ |
+| 2022-04-14 | $43.25 | Schlumberger Limited, Q4 and full-year 2021 results | 2.50 | -0.01 | 1.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +24.4% | +4.7pp | +22.0% | ✗ |
+| 2022-04-22 | $41.65 | Schlumberger Limited, Q1 2022 results | 2.35 | -0.04 | 1.47x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +23.2% | +2.8pp | +26.6% | ✓ |
+| 2022-04-29 | $39.01 | Schlumberger Limited, Q1 2022 results | 2.35 | +0.07 | 1.24x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.8% | +3.8pp | +35.2% | ✓ |
+| 2022-05-06 | $43.03 | Schlumberger Limited, Q1 2022 results | 2.35 | -0.11 | 1.60x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.6% | -13.1pp | +22.6% | ✓ |
+| 2022-05-13 | $40.74 | Schlumberger Limited, Q1 2022 results | 2.35 | -0.01 | 1.38x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +24.1% | -8.9pp | +29.7% | ✓ |
+| 2022-05-20 | $41.12 | Schlumberger Limited, Q1 2022 results | 2.35 | -0.02 | 1.42x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +21.7% | -17.8pp | +28.7% | ✗ |
+| 2022-05-27 | $48.21 | Schlumberger Limited, Q1 2022 results | 2.35 | -0.34 | 2.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -0.4% | -31.0pp | +9.8% | ✓ |
+| 2022-06-03 | $47.47 | Schlumberger Limited, Q1 2022 results | 2.35 | -0.30 | 2.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -3.7% | -35.5pp | +11.5% | ✓ |
+| 2022-06-10 | $47.21 | Schlumberger Limited, Q1 2022 results | 2.35 | -0.29 | 2.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -0.7% | -41.5pp | +12.0% | ✓ |
+| 2022-06-17 | $36.64 | Schlumberger Limited, Q1 2022 results | 2.35 | +0.19 | 1.07x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +24.3% | -28.4pp | +44.1% | ✗ |
+| 2022-06-24 | $35.06 | Schlumberger Limited, Q1 2022 results | 2.35 | +0.38 | 0.97x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +40.8% | -1.7pp | +50.5% | ✓ |
+| 2022-07-01 | $35.65 | Schlumberger Limited, Q1 2022 results | 2.35 | +0.36 | 1.01x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +36.0% | -10.6pp | +48.0% | ✓ |
+| 2022-07-08 | $34.32 | Schlumberger Limited, Q1 2022 results | 2.35 | +0.44 | 0.93x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +40.3% | -6.0pp | +53.5% | ✓ |
+| 2022-07-15 | $32.30 | Schlumberger Limited, Q1 2022 results | 2.35 | +0.58 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +54.4% | +5.1pp | +62.5% | ✓ |
+| 2022-07-22 | $35.07 | Schlumberger Limited, Q2 2022 results | 2.85 | +1.06 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +46.4% | +2.6pp | +49.2% | ✓ |
+| 2022-07-29 | $37.03 | Schlumberger Limited, Q2 2022 results | 2.85 | +0.85 | 0.87x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +34.4% | -1.1pp | +40.9% | ✓ |
+| 2022-08-05 | $34.66 | Schlumberger Limited, Q2 2022 results | 2.85 | +1.10 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +31.8% | +3.4pp | +49.8% | ✓ |
+| 2022-08-12 | $37.14 | Schlumberger Limited, Q2 2022 results | 2.85 | +0.84 | 0.88x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +23.3% | -4.7pp | +39.0% | ✗ |
+| 2022-08-19 | $37.12 | Schlumberger Limited, Q2 2022 results | 2.85 | +0.84 | 0.88x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +27.3% | -8.4pp | +38.3% | ✗ |
+| 2022-08-26 | $39.42 | Schlumberger Limited, Q2 2022 results | 2.85 | +0.72 | 1.00x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +20.5% | -21.2pp | +29.6% | ✗ |
+| 2022-09-02 | $38.07 | Schlumberger Limited, Q2 2022 results | 2.85 | +0.79 | 0.92x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +20.5% | -26.6pp | +33.5% | ✗ |
+| 2022-09-09 | $39.65 | Schlumberger Limited, Q2 2022 results | 2.85 | +0.71 | 1.01x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +7.0% | -30.7pp | +27.3% | ✗ |
+| 2022-09-16 | $38.37 | Schlumberger Limited, Q2 2022 results | 2.85 | +0.78 | 0.94x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +10.5% | -38.5pp | +30.5% | ✗ |
+| 2022-09-23 | $35.00 | Schlumberger Limited, Q2 2022 results | 2.85 | +1.08 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +28.3% | -30.2pp | +42.0% | ✗ |
+| 2022-09-30 | $35.90 | Schlumberger Limited, Q2 2022 results | 2.85 | +0.92 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +22.4% | -42.0pp | +37.5% | ✗ |
+| 2022-10-07 | $42.59 | Schlumberger Limited, Q2 2022 results | 2.85 | +0.60 | 1.18x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +11.7% | -48.5pp | +15.3% | ✗ |
+| 2022-10-14 | $42.16 | Schlumberger Limited, Q2 2022 results | 2.85 | +0.62 | 1.16x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +10.8% | -56.4pp | +15.8% | ✗ |
+| 2022-10-21 | $50.41 | Schlumberger Limited, Q3 2022 results | 2.85 | +0.49 | 1.37x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -11.9% | -71.4pp | -3.8% | ✗ |
+| 2022-10-28 | $50.45 | Schlumberger Limited, Q3 2022 results | 2.85 | +0.49 | 1.37x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -14.0% | -66.8pp | -4.5% | ✗ |
+| 2022-11-04 | $53.10 | Schlumberger Limited, Q3 2022 results | 2.85 | +0.29 | 1.57x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -20.3% | -75.3pp | -9.8% | ✓ |
+| 2022-11-11 | $54.82 | Schlumberger Limited, Q3 2022 results | 2.85 | +0.21 | 1.72x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -15.6% | -69.2pp | -13.1% | ✓ |
+| 2022-11-18 | $53.44 | Schlumberger Limited, Q3 2022 results | 2.85 | +0.29 | 1.55x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -14.9% | -66.8pp | -11.2% | ✓ |
+| 2022-11-25 | $50.83 | Schlumberger Limited, Q3 2022 results | 2.85 | +0.49 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -10.0% | -61.9pp | -6.9% | ✗ |
+| 2022-12-02 | $52.79 | Schlumberger Limited, Q3 2022 results | 2.85 | +0.31 | 1.50x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -13.6% | -65.2pp | -10.7% | ✓ |
+| 2022-12-09 | $46.97 | Schlumberger Limited, Q3 2022 results | 2.85 | +0.65 | 1.13x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -7.9% | -65.1pp | +0.1% | ✗ |
+| 2022-12-16 | $49.38 | Schlumberger Limited, Q3 2022 results | 2.85 | +0.55 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -15.0% | -76.4pp | -5.2% | ✗ |
+| 2022-12-23 | $52.99 | Schlumberger Limited, Q3 2022 results | 2.85 | +0.31 | 1.51x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -25.7% | -84.6pp | -12.2% | ✓ |
+| 2022-12-30 | $53.46 | Schlumberger Limited, Q3 2022 results | 2.85 | +0.29 | 1.55x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -25.3% | -82.7pp | -13.4% | ✓ |
+| 2023-01-06 | $54.50 | Schlumberger Limited, Q3 2022 results | 2.85 | +0.25 | 1.63x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -25.0% | -82.0pp | -15.5% | ✓ |
+| 2023-01-13 | $58.28 | Schlumberger Limited, Q3 2022 results | 2.85 | +0.10 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -28.0% | -77.4pp | -21.3% | ✓ |
+| 2023-01-20 | $57.35 | Schlumberger Limited, Q4 and full-year 2022 results | 2.85 | +1.30 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -20.3% | -74.8pp | -20.2% | ✗ |
+| 2023-01-27 | $56.97 | Schlumberger Limited, Q4 and full-year 2022 results | 2.85 | +1.30 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -21.6% | -72.8pp | -20.0% | ✗ |
+| 2023-02-03 | $52.64 | Schlumberger Limited, Q4 and full-year 2022 results | 2.85 | +1.42 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -19.7% | -68.0pp | -13.8% | ✗ |
+| 2023-02-10 | $56.36 | Schlumberger Limited, Q4 and full-year 2022 results | 2.85 | +1.32 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -23.1% | -74.7pp | -19.7% | ✗ |
+| 2023-02-17 | $53.34 | Schlumberger Limited, Q4 and full-year 2022 results | 2.85 | +1.40 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -17.7% | -70.8pp | -15.4% | ✗ |
+| 2023-02-24 | $53.92 | Schlumberger Limited, Q4 and full-year 2022 results | 2.85 | +1.38 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -19.0% | -73.1pp | -16.5% | ✗ |
+| 2023-03-03 | $55.99 | Schlumberger Limited, Q4 and full-year 2022 results | 2.85 | +1.33 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -25.1% | -72.9pp | -19.9% | ✗ |
+| 2023-03-10 | $51.00 | Schlumberger Limited, Q4 and full-year 2022 results | 2.85 | +1.47 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -15.1% | -64.0pp | -12.4% | ✗ |
+| 2023-03-17 | $44.68 | Schlumberger Limited, Q4 and full-year 2022 results | 2.85 | +1.61 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.5% | -51.0pp | -0.6% | ✗ |
+| 2023-03-24 | $44.57 | Schlumberger Limited, Q4 and full-year 2022 results | 2.85 | +1.63 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.6% | -50.2pp | -0.9% | ✗ |
+| 2023-03-31 | $49.10 | Schlumberger Limited, Q4 and full-year 2022 results | 2.85 | +1.51 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.4% | -49.5pp | -10.4% | ✗ |
+| 2023-04-06 | $49.62 | Schlumberger Limited, Q4 and full-year 2022 results | 2.85 | +1.50 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -25.6% | -52.5pp | -12.0% | ✗ |
+| 2023-04-14 | $52.48 | Schlumberger Limited, Q4 and full-year 2022 results | 2.85 | +1.43 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -31.3% | -65.4pp | -17.6% | ✗ |
+| 2023-04-21 | $49.80 | Schlumberger Limited, Q1 2023 results | 2.85 | +1.53 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -26.2% | -54.2pp | -13.8% | ✗ |
+| 2023-04-28 | $49.35 | Schlumberger Limited, Q1 2023 results | 2.85 | +1.54 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -26.6% | -62.4pp | -13.6% | ✗ |
+| 2023-05-05 | $45.75 | Schlumberger Limited, Q1 2023 results | 2.85 | +1.63 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -21.5% | -61.5pp | -7.4% | ✗ |
+| 2023-05-12 | $44.07 | Schlumberger Limited, Q1 2023 results | 2.85 | +1.66 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -13.8% | -58.8pp | -4.5% | ✗ |
+| 2023-05-19 | $45.27 | Schlumberger Limited, Q1 2023 results | 2.85 | +1.65 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.7% | -63.1pp | -7.6% | ✗ |
+| 2023-05-26 | $44.48 | Schlumberger Limited, Q1 2023 results | 2.85 | +1.66 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -19.5% | -60.7pp | -6.5% | ✗ |
+| 2023-06-02 | $46.77 | Schlumberger Limited, Q1 2023 results | 2.85 | +1.60 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -24.2% | -65.9pp | -11.5% | ✗ |
+| 2023-06-09 | $47.53 | Schlumberger Limited, Q1 2023 results | 2.85 | +1.59 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -23.6% | -66.4pp | -13.4% | ✗ |
+| 2023-06-16 | $47.78 | Schlumberger Limited, Q1 2023 results | 2.85 | +1.59 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -20.3% | -60.2pp | -14.2% | ✗ |
+| 2023-06-23 | $46.59 | Schlumberger Limited, Q1 2023 results | 2.85 | +1.62 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -22.9% | -64.7pp | -12.3% | ✗ |
+| 2023-06-30 | $49.12 | Schlumberger Limited, Q1 2023 results | 2.85 | +1.55 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -26.8% | -69.3pp | -17.4% | ✗ |
+| 2023-07-07 | $53.35 | Schlumberger Limited, Q1 2023 results | 2.85 | +1.44 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -30.4% | -75.1pp | -24.3% | ✗ |
+| 2023-07-14 | $57.13 | Schlumberger Limited, Q1 2023 results | 2.85 | +1.34 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -32.8% | -75.0pp | -29.6% | ✗ |
+| 2023-07-21 | $56.01 | Schlumberger Limited, Q2 2023 results | 2.50 | +0.88 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -36.2% | -78.4pp | -28.7% | ✗ |
+| 2023-07-28 | $57.15 | Schlumberger Limited, Q2 2023 results | 2.50 | +0.85 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -33.2% | -75.7pp | -30.6% | ✗ |
+| 2023-08-04 | $57.67 | Schlumberger Limited, Q2 2023 results | 2.50 | +0.84 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -39.2% | -83.6pp | -31.7% | ✗ |
+| 2023-08-11 | $59.65 | Schlumberger Limited, Q2 2023 results | 2.50 | +0.68 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -42.1% | -87.9pp | -34.3% | ✗ |
+| 2023-08-18 | $58.03 | Schlumberger Limited, Q2 2023 results | 2.50 | +0.73 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -38.9% | -89.5pp | -32.9% | ✗ |
+| 2023-08-25 | $56.46 | Schlumberger Limited, Q2 2023 results | 2.50 | +0.88 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -33.0% | -82.2pp | -31.4% | ✗ |
+| 2023-09-01 | $60.12 | Schlumberger Limited, Q2 2023 results | 2.50 | +0.66 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -35.1% | -81.2pp | -35.8% | ✗ |
+| 2023-09-08 | $60.17 | Schlumberger Limited, Q2 2023 results | 2.50 | +0.66 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -36.9% | -85.6pp | -36.0% | ✗ |
+| 2023-09-15 | $60.58 | Schlumberger Limited, Q2 2023 results | 2.50 | +0.65 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -39.0% | -90.8pp | -36.6% | ✗ |
+| 2023-09-22 | $59.04 | Schlumberger Limited, Q2 2023 results | 2.50 | +0.71 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -38.8% | -97.1pp | -35.2% | ✗ |
+| 2023-09-29 | $58.30 | Schlumberger Limited, Q2 2023 results | 2.50 | +0.73 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -36.0% | -94.6pp | -34.6% | ✗ |
+| 2023-10-06 | $55.70 | Schlumberger Limited, Q2 2023 results | 2.50 | +0.93 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -33.9% | -93.6pp | -31.9% | ✗ |
+| 2023-10-13 | $58.96 | Schlumberger Limited, Q2 2023 results | 2.50 | +0.72 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -41.5% | -98.5pp | -36.1% | ✗ |
+| 2023-10-20 | $58.21 | Schlumberger Limited, Q3 2023 results | 2.00 | +0.07 | 1.07x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -38.8% | -101.5pp | -35.6% | ✗ |
+| 2023-10-27 | $55.83 | Schlumberger Limited, Q3 2023 results | 2.00 | +0.26 | 0.97x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -31.3% | -101.6pp | -33.1% | ✗ |
+| 2023-11-03 | $56.87 | Schlumberger Limited, Q3 2023 results | 2.00 | +0.21 | 1.01x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -31.0% | -91.5pp | -34.4% | ✗ |
+| 2023-11-10 | $53.30 | Schlumberger Limited, Q3 2023 results | 2.00 | +0.35 | 0.89x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -26.6% | -84.5pp | -30.3% | ✗ |
+| 2023-11-17 | $52.85 | Schlumberger Limited, Q3 2023 results | 2.00 | +0.37 | 0.87x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -28.1% | -78.9pp | -29.9% | ✗ |
+| 2023-11-24 | $52.60 | Schlumberger Limited, Q3 2023 results | 2.00 | +0.39 | 0.86x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -27.9% | -77.9pp | -29.9% | ✗ |
+| 2023-12-01 | $52.39 | Schlumberger Limited, Q3 2023 results | 2.00 | +0.39 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -25.9% | -77.2pp | -29.9% | ✗ |
+| 2023-12-08 | $48.80 | Schlumberger Limited, Q3 2023 results | 2.00 | +0.52 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -17.0% | -68.7pp | -24.9% | ✗ |
+| 2023-12-15 | $52.19 | Schlumberger Limited, Q3 2023 results | 2.00 | +0.40 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -21.2% | -68.8pp | -29.8% | ✗ |
+| 2023-12-22 | $53.08 | Schlumberger Limited, Q3 2023 results | 2.00 | +0.37 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -23.6% | -71.2pp | -31.0% | ✗ |
+| 2023-12-29 | $52.04 | Schlumberger Limited, Q3 2023 results | 2.00 | +0.40 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -22.9% | -70.6pp | -29.6% | ✗ |
+| 2024-01-05 | $51.86 | Schlumberger Limited, Q3 2023 results | 2.00 | +0.42 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -11.2% | -61.3pp | -29.3% | ✗ |
+| 2024-01-12 | $49.95 | Schlumberger Limited, Q3 2023 results | 2.00 | +0.48 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -5.1% | -54.0pp | -26.4% | ✗ |
+| 2024-01-19 | $49.64 | Schlumberger Limited, Q4 and full-year 2023 results | 2.20 | +1.22 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.3% | -47.7pp | -25.8% | ✗ |
+| 2024-01-26 | $52.92 | Schlumberger Limited, Q4 and full-year 2023 results | 2.20 | +0.97 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.9% | -46.9pp | -30.1% | ✗ |
+| 2024-02-02 | $49.00 | Schlumberger Limited, Q4 and full-year 2023 results | 2.20 | +1.22 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.6% | -40.9pp | -24.2% | ✗ |
+| 2024-02-09 | $47.08 | Schlumberger Limited, Q4 and full-year 2023 results | 2.20 | +1.25 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +11.5% | -29.8pp | -20.7% | ✗ |
+| 2024-02-16 | $48.57 | Schlumberger Limited, Q4 and full-year 2023 results | 2.20 | +1.23 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +8.4% | -31.0pp | -22.9% | ✗ |
+| 2024-02-23 | $48.82 | Schlumberger Limited, Q4 and full-year 2023 results | 2.20 | +1.23 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.6% | -27.6pp | -22.9% | ✗ |
+| 2024-03-01 | $49.35 | Schlumberger Limited, Q4 and full-year 2023 results | 2.20 | +1.22 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +8.6% | -27.9pp | -23.4% | ✗ |
+| 2024-03-08 | $50.40 | Schlumberger Limited, Q4 and full-year 2023 results | 2.20 | +1.21 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.5% | -36.7pp | -24.6% | ✗ |
+| 2024-03-15 | $52.87 | Schlumberger Limited, Q4 and full-year 2023 results | 2.20 | +0.97 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.1% | -43.5pp | -27.9% | ✗ |
+| 2024-03-22 | $53.99 | Schlumberger Limited, Q4 and full-year 2023 results | 2.20 | +0.96 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -9.4% | -36.7pp | -29.2% | ✗ |
+| 2024-03-28 | $54.81 | Schlumberger Limited, Q4 and full-year 2023 results | 2.20 | +0.95 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.7% | -22.3pp | -30.0% | ✗ |
+| 2024-04-05 | $55.03 | Schlumberger Limited, Q4 and full-year 2023 results | 2.20 | +0.94 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -6.1% | -35.4pp | -29.9% | ✗ |
+| 2024-04-12 | $52.00 | Schlumberger Limited, Q4 and full-year 2023 results | 2.20 | +0.98 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.2% | -31.7pp | -25.2% | ✗ |
+| 2024-04-19 | $49.85 | Schlumberger Limited, Q1 2024 results | 2.20 | +1.20 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.2% | -36.2pp | -21.3% | ✗ |
+| 2024-04-26 | $49.20 | Schlumberger Limited, Q1 2024 results | 2.20 | +1.21 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.7% | -24.6pp | -19.4% | ✗ |
+| 2024-05-03 | $47.66 | Schlumberger Limited, Q1 2024 results | 2.20 | +1.23 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.2% | -19.6pp | -15.9% | ✗ |
+| 2024-05-10 | $48.50 | Schlumberger Limited, Q1 2024 results | 2.20 | +1.22 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.5% | -29.9pp | -16.5% | ✗ |
+| 2024-05-17 | $48.59 | Schlumberger Limited, Q1 2024 results | 2.20 | +1.22 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.6% | -23.7pp | -15.9% | ✗ |
+| 2024-05-24 | $46.24 | Schlumberger Limited, Q1 2024 results | 2.20 | +1.25 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +28.8% | -14.8pp | -10.6% | ✗ |
+| 2024-05-31 | $45.89 | Schlumberger Limited, Q1 2024 results | 2.20 | +1.25 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.8% | -22.4pp | -9.1% | ✗ |
+| 2024-06-07 | $44.55 | Schlumberger Limited, Q1 2024 results | 2.20 | +1.27 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +28.3% | -12.6pp | -5.4% | ✗ |
+| 2024-06-14 | $43.00 | Schlumberger Limited, Q1 2024 results | 2.20 | +1.29 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.0% | -3.4pp | -1.0% | ✓ |
+| 2024-06-21 | $45.66 | Schlumberger Limited, Q1 2024 results | 2.20 | +1.26 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.3% | -29.5pp | -6.2% | ✗ |
+| 2024-06-28 | $47.18 | Schlumberger Limited, Q1 2024 results | 2.20 | +1.24 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.5% | -32.2pp | -8.7% | ✗ |
+| 2024-07-05 | $46.14 | Schlumberger Limited, Q1 2024 results | 2.20 | +1.25 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.8% | -34.2pp | -6.3% | ✗ |
+| 2024-07-12 | $46.42 | Schlumberger Limited, Q1 2024 results | 2.20 | +1.25 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +7.8% | -29.6pp | -6.4% | ✗ |
+| 2024-07-19 | $49.67 | Schlumberger Limited, Q2 2024 results | 2.20 | +1.20 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.8% | -38.9pp | -12.0% | ✗ |
+| 2024-07-26 | $48.83 | Schlumberger Limited, Q2 2024 results | 2.20 | +1.22 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.0% | -26.4pp | -9.9% | ✗ |
+| 2024-08-02 | $44.93 | Schlumberger Limited, Q2 2024 results | 2.20 | +1.27 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.4% | -27.5pp | -1.4% | ✗ |
+| 2024-08-09 | $43.55 | Schlumberger Limited, Q2 2024 results | 2.20 | +1.29 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.3% | -26.6pp | +2.5% | ✗ |
+| 2024-08-16 | $44.78 | Schlumberger Limited, Q2 2024 results | 2.20 | +1.27 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.2% | -17.5pp | +0.6% | ✗ |
+| 2024-08-23 | $45.12 | Schlumberger Limited, Q2 2024 results | 2.20 | +1.27 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.4% | -14.4pp | +0.7% | ✗ |
+| 2024-08-30 | $43.99 | Schlumberger Limited, Q2 2024 results | 2.20 | +1.28 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +35.5% | -3.6pp | +4.1% | ✓ |
+| 2024-09-06 | $40.62 | Schlumberger Limited, Q2 2024 results | 2.20 | +1.33 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +47.2% | +2.0pp | +13.8% | ✓ |
+| 2024-09-13 | $39.96 | Schlumberger Limited, Q2 2024 results | 2.20 | +1.34 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +46.0% | +7.4pp | +16.6% | ✓ |
+| 2024-09-20 | $42.41 | Schlumberger Limited, Q2 2024 results | 2.20 | +1.30 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.0% | -10.7pp | +10.7% | ✗ |
+| 2024-09-27 | $42.29 | Schlumberger Limited, Q2 2024 results | 2.20 | +1.30 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.3% | -10.3pp | +11.8% | ✗ |
+| 2024-10-04 | $45.46 | Schlumberger Limited, Q2 2024 results | 2.20 | +1.26 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.3% | -24.6pp | +4.7% | ✗ |
+| 2024-10-11 | $44.78 | Schlumberger Limited, Q2 2024 results | 2.20 | +1.27 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.4% | -22.4pp | +7.0% | ✗ |
+| 2024-10-18 | $41.92 | Schlumberger Limited, Q3 2024 results | 2.00 | +1.09 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.6% | -9.5pp | +15.0% | ✗ |
+| 2024-10-25 | $41.74 | Schlumberger Limited, Q3 2024 results | 2.00 | +1.09 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +32.6% | -1.2pp | +16.3% | ✓ |
+| 2024-11-01 | $39.76 | Schlumberger Limited, Q3 2024 results | 2.00 | +1.12 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.9% | +6.0pp | +22.9% | ✓ |
+| 2024-11-08 | $43.18 | Schlumberger Limited, Q3 2024 results | 2.00 | +1.07 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.9% | -4.5pp | +13.9% | ✗ |
+| 2024-11-15 | $43.18 | Schlumberger Limited, Q3 2024 results | 2.00 | +1.07 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.0% | -6.3pp | +14.5% | ✗ |
+| 2024-11-22 | $44.23 | Schlumberger Limited, Q3 2024 results | 2.00 | +1.06 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.0% | -9.4pp | +12.4% | ✗ |
+| 2024-11-29 | $43.94 | Schlumberger Limited, Q3 2024 results | 2.00 | +1.06 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.2% | -5.2pp | +13.5% | ✗ |
+| 2024-12-06 | $40.96 | Schlumberger Limited, Q3 2024 results | 2.00 | +1.10 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.9% | +1.7pp | +22.4% | ✓ |
+| 2024-12-13 | $40.22 | Schlumberger Limited, Q3 2024 results | 2.00 | +1.11 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.4% | -3.7pp | +25.0% | ✗ |
+| 2024-12-20 | $36.83 | Schlumberger Limited, Q3 2024 results | 2.00 | +1.16 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +28.0% | +2.4pp | +36.8% | ✓ |
+| 2024-12-27 | $37.80 | Schlumberger Limited, Q3 2024 results | 2.00 | +1.15 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +33.8% | - |
+| 2025-01-03 | $38.59 | Schlumberger Limited, Q3 2024 results | 2.00 | +1.14 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +31.5% | - |
+| 2025-01-10 | $38.62 | Schlumberger Limited, Q3 2024 results | 2.00 | +1.14 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +31.8% | - |
+| 2025-01-17 | $43.58 | Schlumberger Limited, Q4 and full-year 2024 results | 2.00 | +0.89 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +17.0% | - |
+| 2025-01-24 | $42.25 | Schlumberger Limited, Q4 and full-year 2024 results | 2.00 | +0.91 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +20.8% | - |
+| 2025-01-31 | $40.28 | Schlumberger Limited, Q4 and full-year 2024 results | 2.00 | +0.94 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +26.8% | - |
+| 2025-02-07 | $40.16 | Schlumberger Limited, Q4 and full-year 2024 results | 2.00 | +0.94 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +27.3% | - |
+| 2025-02-14 | $41.75 | Schlumberger Limited, Q4 and full-year 2024 results | 2.00 | +0.92 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +22.4% | - |
+| 2025-02-21 | $41.74 | Schlumberger Limited, Q4 and full-year 2024 results | 2.00 | +0.92 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +22.5% | - |
+| 2025-02-28 | $41.66 | Schlumberger Limited, Q4 and full-year 2024 results | 2.00 | +0.92 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +22.7% | - |
+| 2025-03-07 | $41.37 | Schlumberger Limited, Q4 and full-year 2024 results | 2.00 | +0.92 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +23.7% | - |
+| 2025-03-14 | $41.10 | Schlumberger Limited, Q4 and full-year 2024 results | 2.00 | +0.93 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +24.8% | - |
+| 2025-03-21 | $40.99 | Schlumberger Limited, Q4 and full-year 2024 results | 2.00 | +0.93 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +25.5% | - |
+| 2025-03-28 | $41.88 | Schlumberger Limited, Q4 and full-year 2024 results | 2.00 | +0.91 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +22.8% | - |
+| 2025-04-04 | $34.78 | Schlumberger Limited, Q4 and full-year 2024 results | 2.00 | +1.01 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +47.9% | - |
+| 2025-04-11 | $33.96 | Schlumberger Limited, Q4 and full-year 2024 results | 2.00 | +1.03 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +51.5% | - |
+| 2025-04-17 | $35.11 | Schlumberger Limited, Q4 and full-year 2024 results | 2.00 | +1.01 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +46.5% | - |
+| 2025-04-25 | $34.52 | Schlumberger Limited, Q1 2025 results | 2.00 | +0.97 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +48.8% | - |
+| 2025-05-02 | $34.73 | Schlumberger Limited, Q1 2025 results | 2.00 | +0.97 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +47.5% | - |
+| 2025-05-09 | $34.55 | Schlumberger Limited, Q1 2025 results | 2.00 | +0.97 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +47.9% | - |
+| 2025-05-16 | $35.77 | Schlumberger Limited, Q1 2025 results | 2.00 | +0.94 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +42.5% | - |
+| 2025-05-23 | $33.66 | Schlumberger Limited, Q1 2025 results | 2.00 | +0.98 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +50.8% | - |
+| 2025-05-30 | $33.05 | Schlumberger Limited, Q1 2025 results | 2.00 | +0.99 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +53.1% | - |
+| 2025-06-06 | $33.87 | Schlumberger Limited, Q1 2025 results | 2.00 | +0.97 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +48.8% | - |
+| 2025-06-13 | $36.30 | Schlumberger Limited, Q1 2025 results | 2.00 | +0.93 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +38.3% | - |
+| 2025-06-20 | $35.84 | Schlumberger Limited, Q1 2025 results | 2.00 | +0.94 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +39.9% | - |
+| 2025-06-27 | $34.01 | Schlumberger Limited, Q1 2025 results | 2.00 | +0.97 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +47.8% | - |
+| 2025-07-03 | $35.65 | Schlumberger Limited, Q1 2025 results | 2.00 | +0.94 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +41.4% | - |
+| 2025-07-11 | $37.31 | Schlumberger Limited, Q1 2025 results | 2.00 | +0.92 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +35.5% | - |
+| 2025-07-18 | $33.32 | Schlumberger Limited, Q2 2025 results | 2.00 | +0.96 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +52.2% | - |
+| 2025-07-25 | $35.47 | Schlumberger Limited, Q2 2025 results | 2.00 | +0.92 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +43.4% | - |
+| 2025-08-01 | $33.05 | Schlumberger Limited, Q2 2025 results | 2.00 | +0.96 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +54.0% | - |
+| 2025-08-08 | $32.87 | Schlumberger Limited, Q2 2025 results | 2.00 | +0.96 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +54.9% | - |
+| 2025-08-15 | $32.99 | Schlumberger Limited, Q2 2025 results | 2.00 | +0.96 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +54.0% | - |
+| 2025-08-22 | $35.61 | Schlumberger Limited, Q2 2025 results | 2.00 | +0.92 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +42.2% | - |
+| 2025-08-29 | $36.84 | Schlumberger Limited, Q2 2025 results | 2.00 | +0.90 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +36.8% | - |
+| 2025-09-05 | $35.82 | Schlumberger Limited, Q2 2025 results | 2.00 | +0.92 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +39.2% | - |
+| 2025-09-12 | $35.57 | Schlumberger Limited, Q2 2025 results | 2.00 | +0.92 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +39.1% | - |
+| 2025-09-19 | $34.43 | Schlumberger Limited, Q2 2025 results | 2.00 | +0.94 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +43.0% | - |
+| 2025-09-26 | $35.52 | Schlumberger Limited, Q2 2025 results | 2.00 | +0.92 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +38.1% | - |
+| 2025-10-03 | $34.26 | Schlumberger Limited, Q2 2025 results | 2.00 | +0.94 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +43.0% | - |
+| 2025-10-10 | $31.72 | Schlumberger Limited, Q2 2025 results | 2.00 | +0.98 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +54.4% | - |
+| 2025-10-17 | $32.63 | SLB Limited, Q3 2025 results | 2.00 | +0.99 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +50.2% | - |
+| 2025-10-24 | $35.83 | SLB Limited, Q3 2025 results | 2.00 | +0.94 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +36.2% | - |
+| 2025-10-31 | $36.06 | SLB Limited, Q3 2025 results | 2.00 | +0.93 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +33.4% | - |
+| 2025-11-07 | $36.66 | SLB Limited, Q3 2025 results | 2.00 | +0.92 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +29.8% | - |
+| 2025-11-14 | $36.94 | SLB Limited, Q3 2025 results | 2.00 | +0.92 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +27.1% | - |
+| 2025-11-21 | $36.19 | SLB Limited, Q3 2025 results | 2.00 | +0.93 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +28.9% | - |
+| 2025-11-28 | $36.24 | SLB Limited, Q3 2025 results | 2.00 | +0.93 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +27.9% | - |
+| 2025-12-05 | $38.46 | SLB Limited, Q3 2025 results | 2.00 | +0.90 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +17.0% | - |
+| 2025-12-12 | $39.45 | SLB Limited, Q3 2025 results | 2.00 | +0.88 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +10.0% | - |
+| 2025-12-19 | $38.08 | SLB Limited, Q3 2025 results | 2.00 | +0.90 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +20.2% | - |
+| 2025-12-26 | $37.79 | SLB Limited, Q3 2025 results | 2.00 | +0.91 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-02 | $40.20 | SLB Limited, Q3 2025 results | 2.00 | +0.87 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-09 | $45.20 | SLB Limited, Q3 2025 results | 2.00 | +0.79 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-16 | $46.73 | SLB Limited, Q3 2025 results | 2.00 | +0.77 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-23 | $49.15 | SLB Limited, Q4 and full-year 2025 results | 2.20 | +0.96 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-30 | $48.38 | SLB Limited, Q4 and full-year 2025 results | 2.20 | +0.97 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-02-06 | $50.70 | SLB Limited, Q4 and full-year 2025 results | 2.20 | +0.72 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-02-13 | $50.39 | SLB Limited, Q4 and full-year 2025 results | 2.20 | +0.72 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-02-20 | $50.85 | SLB Limited, Q4 and full-year 2025 results | 2.20 | +0.71 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-02-27 | $51.34 | SLB Limited, Q4 and full-year 2025 results | 2.20 | +0.70 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-03-06 | $46.90 | SLB Limited, Q4 and full-year 2025 results | 2.20 | +0.99 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-13 | $44.72 | SLB Limited, Q4 and full-year 2025 results | 2.20 | +1.03 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-20 | $46.63 | SLB Limited, Q4 and full-year 2025 results | 2.20 | +0.99 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-27 | $53.50 | SLB Limited, Q4 and full-year 2025 results | 2.20 | +0.63 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-02 | $49.44 | SLB Limited, Q4 and full-year 2025 results | 2.20 | +0.93 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-10 | $51.92 | SLB Limited, Q4 and full-year 2025 results | 2.20 | +0.67 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-17 | $52.66 | SLB Limited, Q4 and full-year 2025 results | 2.20 | +0.64 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-24 | $56.15 | SLB Limited, Q1 2026 results | 2.20 | +0.49 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-01 | $56.92 | SLB Limited, Q1 2026 results | 2.20 | +0.47 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-08 | $53.27 | SLB Limited, Q1 2026 results | 2.20 | +0.56 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-15 | $55.38 | SLB Limited, Q1 2026 results | 2.20 | +0.49 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-22 | $57.28 | SLB Limited, Q1 2026 results | 2.20 | +0.43 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-29 | $54.55 | SLB Limited, Q1 2026 results | 2.20 | +0.50 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-06-05 | $54.87 | SLB Limited, Q1 2026 results | 2.20 | +0.49 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-06-12 | $56.18 | SLB Limited, Q1 2026 results | 2.20 | +0.44 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-06-18 | $48.09 | SLB Limited, Q1 2026 results | 2.20 | +0.85 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-06-26 | $47.00 | SLB Limited, Q1 2026 results | 2.20 | +0.87 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-02 | $45.13 | SLB Limited, Q1 2026 results | 2.20 | +0.90 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-10 | $47.76 | SLB Limited, Q1 2026 results | 2.20 | +0.83 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-17 | $46.99 | SLB Limited, Q1 2026 results | 2.20 | +0.84 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-24 | $52.42 | SLB Limited, Q2 2026 results | 2.20 | +0.55 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-07-31 | $49.59 | SLB Limited, Q2 2026 results | 2.20 | +0.83 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-07 | $50.53 | SLB Limited, Q2 2026 results | 2.20 | +0.61 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-14 | $53.77 | SLB Limited, Q2 2026 results | 2.20 | +0.50 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-21 | $53.87 | SLB Limited, Q2 2026 results | 2.20 | +0.49 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-28 | $57.33 | SLB Limited, Q2 2026 results | 2.20 | +0.37 | 0.89x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | - | - |
+| 2026-09-04 | $57.51 | SLB Limited, Q2 2026 results | 2.20 | +0.36 | 0.89x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | - | - |
+| 2026-09-11 | $56.06 | SLB Limited, Q2 2026 results | 2.20 | +0.41 | 0.86x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-09-18 | $51.12 | SLB Limited, Q2 2026 results | 2.20 | +0.56 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-25 | $51.54 | SLB Limited, Q2 2026 results | 2.20 | +0.55 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-02 | $48.74 | SLB Limited, Q2 2026 results | 2.20 | +0.82 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-09 | $48.95 | SLB Limited, Q2 2026 results | 2.20 | +0.80 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-16 | $49.50 | SLB Limited, Q2 2026 results | 2.20 | +0.79 | 0.70x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-23 | $53.06 | SLB Limited, Q3 2026 results | 2.20 | +0.50 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-10-30 | $53.74 | SLB Limited, Q3 2026 results | 2.20 | +0.48 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-11-06 | $49.92 | SLB Limited, Q3 2026 results | 2.20 | +0.60 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-13 | $51.67 | SLB Limited, Q3 2026 results | 2.20 | +0.54 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-20 | $45.89 | SLB Limited, Q3 2026 results | 2.20 | +0.90 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $49.62 | SLB Limited, Q3 2026 results | 2.20 | +0.79 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $48.43 | SLB Limited, Q3 2026 results | 2.20 | +0.82 | 0.70x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $44.11 | SLB Limited, Q3 2026 results | 2.20 | +0.94 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $44.82 | SLB Limited, Q3 2026 results | 2.20 | +0.92 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
