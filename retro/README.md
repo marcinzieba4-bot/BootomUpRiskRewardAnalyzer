@@ -97218,7 +97218,7 @@ currency effect and words on the three themes.
 
 <!-- end of AMZN -->
 
-## HLT (Hilton Worldwide Holdings Inc.): the hundred-and-forty-sixth ticker, in staging, from its 2013 listing, 2014-02-28 to 2021-12-31 (2008 to 2014-02-21: every date refused)
+## HLT (Hilton Worldwide Holdings Inc.): the hundred-and-forty-sixth ticker, in staging, from its 2013 listing, 2014-02-28 to 2026-12-18 (2008 to 2014-02-21: every date refused)
 
 The HLT series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/HLT.json`, generated from the filings by `retro/generators/hlt/gen_hlt.py`), builder (`retro/build_hlt.py`, the MPC new-listing
@@ -97480,6 +97480,119 @@ Judgement calls that could carry hindsight, made by a builder who knows how the 
 **Ready to extend.** A 2022-2026 batch starts with the Q4 2021 release (2022-02-16) and the FY2021 10-K, appended by a `gen_hlt_2226.py` that asserts this sheet
 unchanged. It must test 2021 for one-offs on its own release (GAAP, the section's basis), read any new outlook and dividend, look at each new share or brand
 transaction as a deal, and read GENAI and GLP1 when they go live. The seam leaves the ten-year history only when 2015 does, with the FY2025 10-K.
+
+The hindsight results are in `staging/retrospective/HLT/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### HLT 2022-2026: 259 dates, 2022-01-07 to 2026-12-18; an outlook without fee growth, the 2021 anchor, the seam's exit in February 2026, Nasdaq
+
+```bash
+python3 retro/tools/edgar.py fetch 1585689 <dir> --from 2022-01-01 --to 2026-12-18 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 -I retro/generators/hlt/gen_hlt_2226.py --filings <dir> --check     # after gen_hlt_1821.py's sheet: 26 sources, 5 vintages, 20 prints appended
+python3 -I retro/tools/verbatim.py <dir>/checklist_hlt_2226.json            # 592/592
+python3 retro/build_hlt.py --weekly 2022-01-03 2026-12-18                   # 259 built, none refused
+python3 retro/generators/hlt/controls_hlt.py --from 2021-10-01 --to 2026-12-18      # 279 controls (--part k/4)
+python3 retro/generators/hlt/sens_hlt_2226.py <scratch>                     # the sensitivity below (0,4,8,... in shares)
+```
+
+Same method, engine template, signals and rule-T thresholds. The generator asserts every fact of 2013-2021 unchanged, both earlier generators still
+reproduce their parts of the sheet from the filings, and the 410 earlier models rebuild byte for byte. SEC served every document to `edgar.py`'s
+generic client name. Read by the session's model, with no delegated transcription: the twenty releases of Q4 2021 to Q3 2026, the FY2021-FY2025
+10-Ks by targeted excerpts, the 8-K of 2026-10-20, and every other 8-K by item and opening text (`adds_nothing_2226`). The 10-Qs were searched for dividends,
+repurchases and purchases only. Source ids `HLT51`-`HLT76`. No filing of the range recasts an earlier year's revenues or EPS. Decided on 2026-12-23, before any
+outcome of these dates was computed:
+
+- **GAAP EPS, history and guides, as from 2018.** The company's adjusted figure still leaves out the balance of reimbursed costs and FF&E replacement reserves, which
+  recur every quarter. 2021 $1.46 (adjusted $2.08), 2022 $4.53 ($4.89), 2023 $4.33 ($6.21), 2024 $6.14 ($7.12) and 2025 $6.12 ($8.11).
+- **Every year passes the one-off test on its own Q4 release's lines.** 2021 has a $69 million loss on debt extinguishment and $43 million of tax benefits against $410 million
+  of net income. 2023 has $190 million of charges, 2024 a $278 million tax benefit against $1,535 million. None comes near half or double the year without them.
+- **2021 is kept, though a recovery year.** The pandemic is no listed one-off, and the rule excludes only a year that fails the test. Its $1.46 stands as the
+  current EPS from 2022-02-17 to 2022-04-29, and its days sit at 68-107x in the P/E window from then on.
+- **FY2020 stays out as a loss.** The Q4 2021 release revises it from $(2.56) to $(2.58).
+- **The outlook returns on 2022-05-03, without fees.** The Q4 2021 release expects only unit growth ("approximately 5 percent"), shown as words. From Q1 2022 each release gives ranges for
+  EPS (GAAP and adjusted), RevPAR, Adjusted EBITDA and unit growth, for the year and the next quarter. No release of the range guides fees or revenues.
+  - *EPS* is the GAAP midpoint: FY22 $3.685, $4.235, $4.44; FY23 $5.23, $5.045, $5.245, $5.195; FY24 $6.64, $6.28, $6.105, $5.63; FY25 $7.505, $7.13, $6.905, $6.755; FY26 $8.55,
+    $8.34, $8.285, $8.41. In 2024 and 2025 it falls at every release as special items are booked, while the adjusted
+    range rises or holds.
+  - *BASE* stays on the section's no-guide rule, the latest quarter's growth of management and franchise fees: +91.0% (Q4 2021), +79.3%, +54.2%, +33.3%, +30.2% (Q4 2022), +30.1%, +16.1%,
+    +12.3%, +12.2% (Q4 2023), +14.4%, +10.0%, +8.3%, +4.8% (Q4 2024), +5.1%, +7.9%, +5.3%, +7.4% (Q4 2025), +10.4%, +6.4%, +9.5% (Q3 2026). RevPAR and Adjusted EBITDA are neither fees nor
+    revenues, so they are shown only.
+  - *Words:* the Q2 2025 release guides the next quarter's RevPAR "flat to modestly down", kept as words. Exclusions the outlook states (Small Luxury Hotels, Graduate) and its
+    calendar remarks of 2026 are quoted.
+- **History vintages.** Item 6 is reserved from the FY2021 10-K, so each vintage takes three years from its own statements and notes and the earlier ones from the latest 10-K that
+  prints them (the ACN FY21 rule).
+- **The seam leaves with the FY2025 10-K.** 2015, with the spun-off businesses, is the history's first year to 2026-02-06. **BEAR is -52.5%/yr until then and -4.4%/yr (2023) from
+  2026-02-12.** 2016's days stay in the P/E window at 70x and more, prices with the two businesses over $1.16 without them.
+- **Dividends and repurchases,** each from the first filing that states it: $0.15 a quarter resumed and repurchases resumed (2022-05-03); $2.5 billion added (2023-02-09), $3.0 billion
+  (2024-02-07), $3.5 billion (2025-02-06) and $3.5 billion (2026-02-11).
+- **Deals are text only:** the Graduate Hotels brand (planned 2024-04-24, closed 2024-08-07) and a controlling interest in the Sydell Group, owner of NoMad (closed, 2024-04-24). The
+  partnership with Small Luxury Hotels is distribution, not a purchase: not recorded.
+- **Nasdaq.** The 8-K of 2026-10-20 (07:31 ET) moves the listing from the NYSE on 2026-11-05, same symbol. A `listings` record names the exchange from that day (the PEP 2017 encoding, display only).
+- **Release timing:** all twenty before the open and none on a Friday, so each week is dated the next trading day. Each 10-K came during the session of the same day.
+- **Themes:** GENAI (2022-11-30) and GLP1 (2023-08-08) go live and are read as out of scope, like the seven before them. The FY2021 and FY2022 10-Ks have no word of artificial intelligence.
+  From FY2023 they name it as a technology of Hilton's own processes, a risk of keeping pace and a tool of hackers, never as a substitute for a hotel stay (the MAR reading). CYCLICAL, risk 2,
+  stands on each 10-K's sentence.
+- **Adds nothing:** the investor day of 2024-03-19 (slides on the website, not filed), the votes, officers, notes and credit agreements.
+- **Names:** "Spark by Hilton", "Project H3", "LivSmart Studios", "Graduate by Hilton", "Outset Collection", "Apartment Collection by Hilton", "Select by Hilton" and "Undergraduate
+  by Hilton" join the anachronism list. No fact sheet, builder or template of the repository holds them.
+
+Controls and checks (before any outcome):
+- **Controls:** 279, none changes an earlier date. Five are inert: the five Q4 releases' own full years, which the 10-K of the same day replaces.
+- **Leak scan:** 1 hit in 72,904 pairs, read: the close of 2022-10-07, $121.37, equals a later RevPAR. `forward_refs.py` 0. `selftext.py`: 4 misses, "GLP" in the theme's name.
+- **`retro_tool run`** passes on all 259 dates. Its warnings read a +2070 bp occupancy change and the P/E window's trading-day counts (2,026 to 2,097) as years. One model of
+  each vintage and the dates around each event were read by eye.
+- **Firewall:** passes at 26 cutoffs (2022-01-01, every source date of the range, the theme dates 2022-11-30 and 2023-08-08, 2026-11-05 and 2026-12-19): 0 refusals and 0 files
+  changed, no planted text. It now also plants a later listing on another exchange.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 120, RICH 85, FAIR 54; tiers BUY 101, AVOID 78, WATCHLIST 44, ACCUMULATE 36.** All robustness variants agree on 77 dates (41 in 2022, 29 in 2023, 7 in 2026, none
+  in 2024 and 2025).
+
+  | Year | CHEAP | FAIR | RICH |
+  |---|---|---|---|
+  | 2022 | 41 | 4 | 7 |
+  | 2023 | 43 | 7 | 2 |
+  | 2024 | 4 | 23 | 25 |
+  | 2025 | 0 | 9 | 43 |
+  | 2026 | 32 | 11 | 8 |
+
+- **CHEAP without a break from 2022-05-04 to 2023-10-26 (78 dates),** on fee growth of +79% down to +16% against recovering quarters. Treat the early part as the artefact of 2021.
+- **FAIR and RICH from November 2023 to 2026-02-06,** as fee growth settles at +5% to +14% beside a BEAR of -52.5%/yr.
+- **2026 turns from RICH to CHEAP in one step on 2026-02-12** at a price little changed ($314 and $322). Two things meet: the FY26 guide's $8.55 replaces FY25's $6.755, and the FY2025
+  10-K takes 2015 out of the ten years, so BEAR loses the spin-off step. With BEAR held at the old rate none of 2026's 32 CHEAP dates would be CHEAP (31 FAIR, 1 RICH), so read them
+  as the exit of a seam, not as news about the business.
+- **The last date, 2026-12-18, is FAIR, tier ACCUMULATE:** $350.59, 41.7x the FY26 midpoint against a median of 34.2x, Ratio B 0.92, floor $244.
+
+Sensitivity (each call changed alone, the 259 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| FY2020 in the history at the company's $0.10 | 153 (127 cheaper, 26 richer) | 184 |
+| 2012-2016 out: no price with the spun-off businesses either | 115 (95 cheaper, 20 richer) | 154 |
+| 2012-2015 out: no year with the spun-off businesses | 114 (cheaper) | 144 |
+| adjusted guides beside the GAAP history (the MAR reading) | 68 (cheaper) | 70 |
+| the company's adjusted EPS in guides and history | 65 (34 cheaper, 31 richer) | 66 |
+| fee growth at its two-year yearly rate throughout | 55 (42 cheaper, 13 richer) | 79 |
+| 2021 out of the history | 52 (41 richer, 11 cheaper) | 67 |
+| BEAR held at the seam's rate after 2015 has left (from 2026-02-12) | 43 (richer) | 45 |
+| BASE on the next quarter's RevPAR guide | 29 (richer) | 55 |
+| fee growth of Q3 2021 to Q4 2022 at its yearly rate since 2019 | 24 (richer) | 68 |
+| Yahoo's whole factor of 2017-01-04 kept | 22 (richer) | 52 |
+| BASE on the latest quarter's fees and other revenues | 21 (19 cheaper, 2 richer) | 5 |
+| BASE on the next quarter's Adjusted EBITDA guide against the year-ago quarter | 17 (richer) | 36 |
+| 2024 out (its tax benefit) | 15 (9 richer, 6 cheaper) | 11 |
+| BASE on the RevPAR guide plus the guided unit growth | 14 (12 richer, 2 cheaper) | 40 |
+| BASE on the latest quarter's total revenue growth | 11 (7 cheaper, 4 richer) | 20 |
+| every signal at its BEAR value | 100 (richer) | 0 |
+| every signal at its XBULL value | 19 (cheaper) | 0 |
+
+Judgement calls that could carry hindsight, made by a builder who knows how the stock did:
+- the seam between 2015 and 2016 kept to the FY2025 10-K (114 classes), the rule for seams, whose exit makes the CHEAP dates of 2026 (43);
+- FY2020 out as a loss (153 classes against the company's $0.10), carried over from 2021;
+- GAAP EPS in guides and history (65 to 68 classes), and 2021 kept as an ordinary year (52);
+- BASE on the latest quarter's fee growth where the outlook gives RevPAR and Adjusted EBITDA instead (14 to 29), the section's own no-guide rule;
+- prices as traded through the spin-offs (22), carried over from 2017, and the choice of signals (up to 100).
+
+The series is complete to 2026-12-18. A later batch starts with the week of 2026-12-21 and the Q4 2026 release.
 
 The hindsight results are in `staging/retrospective/HLT/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 

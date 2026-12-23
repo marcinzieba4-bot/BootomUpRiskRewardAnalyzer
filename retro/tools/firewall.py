@@ -8232,7 +8232,7 @@ try:
                            # change the gate's result on the dates after it that the real facts refuse. Then the models: on disk, every kind of
                            # fact the builder reads planted after the cutoff with absurd values (a Q4 print with its guides, its full year and a
                            # restatement of every earlier year, a vintage with an excluded year, a dividend, a repurchase program, deals and the
-                           # closing of every real one, a withdrawal of every year's outlook, a 7-for-1 split, a spin-off with a reverse split, theme readings, and the lists the builder
+                           # closing of every real one, a withdrawal of every year's outlook, a listing on another exchange, a 7-for-1 split, a spin-off with a reverse split, theme readings, and the lists the builder
                            # refuses until encoded), and every price of HLT and the S&P 500 from the cutoff on times 10; every model dated before
                            # the cutoff must rebuild byte for byte with no planted text
         sys.path.insert(0, os.path.join(ROOT, "retro"))
@@ -8287,6 +8287,7 @@ try:
             f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "doc": "PLANTED", "reading": "PLANTED"})
         for y in range(2014, 2027):    # a later withdrawal of every year's outlook (HLT 2018-2021)
             f["guides"].append({"published": later, "source": last["source"], "doc": "PLANTED", "fy": y, "withdrawn": sorted(build_hlt.GUIDE_FIELDS), "withdrawn_quote": "PLANTED"})
+        f.setdefault("listings", []).append({"published": later, "effective": later, "exchange": "PLANTED", "source": last["source"], "quote": "PLANTED"})
         for k in ("guide_words", "restatements", "events", "company_names"):
             f[k].append({"published": later, "source": last["source"], "fy": 2099, "quote": "PLANTED"})
         with open(FACTS, "w", encoding="utf-8") as fh:
