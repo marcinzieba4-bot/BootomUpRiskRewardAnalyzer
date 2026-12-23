@@ -6,11 +6,13 @@ after it changes (a fact that changes nothing there is 'inert').
     python3 retro/generators/cvx/controls_cvx.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/cvx/controls_cvx.py --from 2010-01-01 --to 2013-12-31 --start 2009-07-01 --end 2013-12-31
     python3 retro/generators/cvx/controls_cvx.py --from 2014-01-01 --to 2017-12-31 --start 2013-07-01 --end 2017-12-31
+    python3 retro/generators/cvx/controls_cvx.py --from 2018-01-01 --to 2021-12-31 --start 2017-07-01 --end 2021-12-31 [--part 1/4]
 
 Each print's total revenues are raised by $1,000M (with the figures derived from them) and its production by 10 thousand barrels a
 day; each Q4 print's full-year EPS by $0.10; each vintage's latest and earliest EPS by $0.01; each outlook's and interim update's
 words and each company matter's are replaced; each dividend is set to $0.99 a quarter. An excluded year's note is replaced (it has no
-EPS to raise); an energy-transition event's words are replaced and it is visible from the theme's live date (2014-2017)."""
+EPS to raise); an energy-transition event's words are replaced and it is visible from the theme's live date (2014-2017). An earlier year's EPS a
+Q4 print restates is raised by $0.10 (2018-2021). --part K/N runs every Nth control only, so that parts can run one after the other."""
 import argparse
 import contextlib
 import copy
@@ -30,6 +32,7 @@ ap.add_argument("--from", dest="frm", default="2007-01-01")
 ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
+ap.add_argument("--part", default="1/1")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -67,6 +70,9 @@ for i, p in enumerate(facts0["prints"]):
                 continue
             cs.append((f"{p['quarter']} print, full-year EPS +$0.10", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(
                 eps_normalized=round(f["prints"][i]["fy_actual"]["eps_normalized"] + 0.10, 2))))
+            for y in p["fy_actual"].get("restates", {}):
+                cs.append((f"{p['quarter']} print, restated {y} EPS +$0.10", p["published"], lambda f, i=i, y=y: f["prints"][i]["fy_actual"]["restates"].update(
+                    {y: round(f["prints"][i]["fy_actual"]["restates"][y] + 0.10, 2)})))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
         for y in (max(v["eps_normalized"]), min(v["eps_normalized"])):
@@ -89,6 +95,8 @@ for i, e in enumerate(facts0["events"]):
     if inside(e):
         cs.append((f"{e['theme']} event ({e['doc']}) replaced", max(e["published"], live[e["theme"]]), lambda f, i=i: f["events"][i].update(
             heading="CONTROL", risk_quote="CONTROL", offering="CONTROL")))
+_k, _n = map(int, a.part.split("/"))
+cs = cs[_k - 1::_n]
 base = build_all(facts0)
 
 
