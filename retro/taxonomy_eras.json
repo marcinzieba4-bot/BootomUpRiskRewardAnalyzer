@@ -4252,6 +4252,48 @@
     "note": "a later TransDigm acquisition (TDG); the earliest file date EDGAR full-text search returns for filings under CIK 1260221 (2001-2016): the 8-K 0001193125-15-163302; not read beyond the search result; no fact sheet, builder, template or generator of any ticker contains it (TDG 2010-2013)"
    },
    {
+    "term": "Telair Cargo",
+    "first_seen": "2015-02-23",
+    "approx": true,
+    "note": "a TransDigm acquisition (TDG); first named in the 8-K 0001193125-15-057193, read, among the company's filings of 2006-2017 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2014-2017)"
+   },
+   {
+    "term": "Franke Aquarotter",
+    "first_seen": "2015-04-01",
+    "approx": true,
+    "note": "a TransDigm acquisition (TDG); first named in the 8-K 0001193125-15-115235, read, among the company's filings of 2006-2017 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2014-2017)"
+   },
+   {
+    "term": "PneuDraulics",
+    "first_seen": "2015-07-28",
+    "approx": true,
+    "note": "a TransDigm acquisition (TDG); first named in the 8-K 0001193125-15-266322, read, among the company's filings of 2006-2017 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2014-2017)"
+   },
+   {
+    "term": "Data Device Corporation",
+    "first_seen": "2016-05-24",
+    "approx": true,
+    "note": "a TransDigm acquisition (TDG); first named in the 8-K 0001260221-16-000057, read, among the company's filings of 2006-2017 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2014-2017)"
+   },
+   {
+    "term": "Young & Franklin",
+    "first_seen": "2016-09-06",
+    "approx": true,
+    "note": "a TransDigm acquisition (TDG); first named in the 8-K 0001260221-16-000081, read, among the company's filings of 2006-2017 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2014-2017)"
+   },
+   {
+    "term": "SCHROTH Safety",
+    "first_seen": "2017-02-22",
+    "approx": true,
+    "note": "a TransDigm acquisition (TDG); first named in the 8-K 0001260221-17-000011, read, among the company's filings of 2006-2017 on disk; no other ticker's fact sheet, builder, template or generator contains it (TDG 2014-2017)"
+   },
+   {
+    "term": "Kirkhill",
+    "first_seen": "2018-03-15",
+    "approx": true,
+    "note": "a later TransDigm acquisition (TDG); the earliest file date EDGAR full-text search returns for filings under CIK 1260221 (from 2001): the 8-K 0001260221-18-000016; not read beyond the search result; no fact sheet, builder, template or generator of any ticker contains it (TDG 2014-2017)"
+   },
+   {
     "term": "Gulf of America",
     "first_seen": "2025-02-25",
     "approx": true,
