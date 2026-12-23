@@ -4925,7 +4925,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   text only. CHEAP on every date rests on the ten-year window (a five-year one moves 44 classes). Next range: README, "KO", "Ready to extend".
 <!-- KO notes end -->
 <!-- KMB notes start -->
-  KMB (in progress)
+  KMB (Kimberly-Clark Corporation, NYSE: KMB) covers 2008-01-04 to 2009-12-31 (105 weekly dates) in staging; the PG builder and engine with a
+  calendar fiscal year. EPS is the company's adjusted figure (the 2005-2008 strategic cost reduction plan read as one dated one-off; 1997-1999
+  excluding unusual items; 2000-2004 as reported from continuing operations, Neenah Paper out). Current-FY EPS is the latest range's midpoint;
+  2009's ranges include the severance costs, as published. BASE is the fiscal year's organic sales range, else the latest quarter's net sales
+  growth less the release's currency points. Yahoo's 1043:1000 factor of 2014-11-03 is multiplied back, and the builder refuses dates from it
+  until it is encoded; no model of an earlier date may name it. The 8-K of 2008-07-14 is a guide, not a print. The classes barely vary in this
+  range (CHEAP on 104 dates). Generators in `retro/generators/kmb/`; details in retro/README.md, "KMB". `FINDINGS.md` and `outcome.json` are
+  hindsight only.
 <!-- KMB notes end -->
 <!-- CL notes start -->
   CL (in progress)
