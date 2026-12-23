@@ -4801,6 +4801,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   company's figure); 2012 restated to $4.01 without Iran from 2014-01-17, 2009-2011 at the only published figures; Cameron in revenue as published from Q2 2016, the fourth product group (0 classes); the one guide in
   numbers, Q1 2016 revenue of about $6.5B, sets BASE on 2016-04-15 (`revenue_guide`); releases of Q2 2014 to Q3 2016 came after the close and count from the Friday; no theme in scope, ENERGY_TRANSITION included.
   35 CHEAP, 44 FAIR, 130 RICH (every date from 2016-01-22); GAAP EPS moves 64, a five-year window 19.
+  2018-2021 (209 more dates, 2018-01-05 to 2021-12-31, none refused; `gen_slb_2018.py`; retro/README.md, "SLB 2018-2021"): EPS before charges $1.50, $1.62, $1.47 and $0.68 (2017, 2019 and 2020 are GAAP losses, kept on the
+  company's figures; no year excluded, ten usable years at every vintage); the write-downs of 2019 and 2020 enter with the releases that book them; dividend $0.125 a quarter from 2020-04-17; the four Divisions from 2021-01-22;
+  businesses sold (OneStim, Sensia) stay in growth as published (0 classes); no guide in numbers ("flat sequential revenue" of 2020-07-24 is words: 3); the Q1 2018 table's "8.38" is a misprint of $0.38; no theme in scope, EV and CRYPTO included.
+  38 CHEAP, 56 FAIR, 115 RICH; the four loss years left out move 120, a five-year window 75, the last four quarters' EPS 51, 2020 alone left out 28.
 <!-- SLB notes end -->
 <!-- DVN notes start -->
   DVN (in progress)
