@@ -4804,6 +4804,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   and are RICH (115 classes if FY2017 is excluded); FY2020 is a loss and excluded, FY2019's $3.59 stands on 100 dates. The 8-K of 2020-11-16 is a vintage for the segments only. Concho (closed 2021-01-19) is in
   production, revenue and shares from the Q1 2021 print; BASE runs at +250% and +161% on Q2 and Q3 2021 revenue. The variable return of cash is in no filing of the range. EV and CRYPTO out of scope. RICH 97,
   CHEAP 71, FAIR 41. Next: the Q4 2021 print and FY2021 10-K, the variable return as text (the FANG rule), GENAI and GLP1 readings, window days with refining until 2022-04-30.
+  **2022-2026** (259 dates to 2026-12-18, none refused, `gen_cop_2022.py`; README "COP 2022-2026"): FY2021-FY2025 adjusted $6.01, $13.52, $8.77, $7.79, $6.16; FY2020 still excluded. From the Q4 2024 print FY2017's $0.60
+  is the first year of the history, so BULL is +44%/yr (90 classes if FY2017 is excluded, 169 on GAAP). 17 dates to 2022-04-29 hold window days with refining and compare with 2020's quarters. The variable return of cash is text, not
+  in the rate, until the single $0.78 of 2024-10-31. Surmont and Marathon Oil (closed 2024-11-22, public 2024-11-25) enter with the quarters that hold them. GENAI and GLP1 out of scope. CHEAP 171, FAIR 48, RICH 40; the last date is FAIR,
+  WATCHLIST. Next: the Q4 2026 print and the FY2026 10-K; FY2017 leaves with the FY2027 vintage.
 <!-- COP notes end -->
 <!-- SLB notes start -->
   SLB (in progress)
