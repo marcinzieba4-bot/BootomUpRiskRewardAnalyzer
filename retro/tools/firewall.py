@@ -1251,6 +1251,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <HD plant>
          # </HD plant>
          # <MCD plant>
+         "MCD": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED before the open", revenue_b=0.002, revenue_pct=-98.0, revenue_cc=-98.0,
+                     comps_pct=-60.0, comps_prior=60.0, systemwide_pct=-60.0, systemwide_cc=-60.0, restaurant_margin=0.0, restaurant_margin_bp=-9000.0,
+                     franchised_margin=0.0, op_margin=-450.0, op_margin_bp=-54000.0, op_margin_note="PLANTED", eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED",
+                     diluted_shares_m=1.0, cash_return_text="PLANTED", next_print="PLANTED", segments=[["PLANTED", 0.002, -98.0]],
+                     raw=dict(sales_m=[1, 50], expenses_m=[1, 5], franchised_m=[1, 50], occupancy_m=[1, 5], revenue_m=[2, 100], op_income_m=[-9, 90], growth_cc=-98.0,
+                              diluted_shares_m=1.0)),
          # </MCD plant>
          # <ABNB plant>
          # </ABNB plant>
@@ -1579,6 +1585,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <HD guide plant>
                # </HD guide plant>
                # <MCD guide plant>
+               "MCD": dict(words="PLANTED", no_figure="PLANTED"),
                # </MCD guide plant>
                # <ABNB guide plant>
                # </ABNB guide plant>
@@ -7920,6 +7927,27 @@ try:
     # <HD firewall block>
     # </HD firewall block>
     # <MCD firewall block>
+    if TICKER == "MCD":    # absurd full-year actuals and a restatement of every earlier year on the planted print and on a later Q4 print; a later vintage whose
+                           # every text and figure the models quote is planted; a later outlook, words on a quarter, dividend, event and split (MCD 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED",
+                             "op_margin": -50.0, "op_margin_note": "PLANTED", "sales_growth": -60.0, "comps_pct": -60.0, "restaurants": "PLANTED", "tax_rate": 0.99,
+                             "tax_note": "PLANTED", "net_interest_b": 99.0, "restates_note": "PLANTED",
+                             "restates": {y: {"eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0} for y in v0["eps_normalized"]}}
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", fy=y0 + 1, q=4)
+        f["prints"].append(q4)
+        v.update(exchange="PLANTED", business_line="PLANTED", normalization="PLANTED", published_note="PLANTED", fy_label="FY99", why="PLANTED",
+                 revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]}, prev_fy_op_margin=-50.0,
+                 prev_fy_op_margin_note="PLANTED", prev_fy_sales_growth=-60.0, prev_fy_comps=-60.0, prev_fy_restaurants="PLANTED", tax_rate=0.99, tax_note="PLANTED",
+                 net_interest_b=99.0, net_interest_note="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", debt_b=99.0, equity_b=99.0, fcf_b=-99.0,
+                 fcf_label="PLANTED", fcf_note="PLANTED")
+        for y in (y0, y0 + 1, y0 + 2):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02], "words": "PLANTED", "no_figure": "PLANTED"})
+        f["quarter_words"].append({"quarter": "PLANTED", "q": 4, "fy": 2098, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
+        f["events"].append({"published": later, "source": last["source"], "kind": "PLANTED", "theme": "OFFSHORE", "doc": "PLANTED"})
     # </MCD firewall block>
     # <ABNB firewall block>
     # </ABNB firewall block>
