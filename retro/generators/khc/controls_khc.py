@@ -4,9 +4,11 @@ folder, and require that no model dated before the fact's publication changes an
 
     python3 retro/generators/khc/controls_khc.py [--from 2017-01-01] [--to 2017-12-31] [--part 1/4]
     python3 retro/generators/khc/controls_khc.py --facts-from 2018-01-01 --to 2021-12-31 --after 6 --part 1/4     # the 2018-2021 facts
+    python3 retro/generators/khc/controls_khc.py --facts-from 2022-01-01 --to 2026-12-18 --after 6 --part 1/4     # the 2022-2026 facts
 
 One control per fact: each print's stated growth, currency effect, organic growth, price, volume/mix, gross profit, operating income and
-Adjusted EPS (display), the Q4 2016 release's full year, each dividend, each text note, each theme reading (from its theme's live date), and
+Adjusted EPS (display), each organic net sales range and Adjusted EPS range (display), each Q4 release's full year, each dividend, the
+repurchase program, the move of the listing (from its effective date), each text note, each theme reading (from its theme's live date), and
 each vintage's words, free cash flow, last EPS and last net sales. A later fact can stand in front of a changed one (reported as inert).
 Nothing on disk changes. --after N rebuilds every date before the fact and only the N dates from it on (the test needs no more).
 """
@@ -67,6 +69,10 @@ def main():
         ctl.append((f"{p['quarter']} Adjusted EPS (display)", p["published"], lambda f, i=i: f["prints"][i].update(eps_adjusted=9.99)))
         if p["guide"].get("words"):
             ctl.append((f"{p['quarter']} outlook words", p["published"], lambda f, i=i: f["prints"][i]["guide"].update(words="CONTROL")))
+        if p["guide"].get("organic"):
+            ctl.append((f"{p['quarter']} organic net sales range", p["published"],
+                        lambda f, i=i: f["prints"][i]["guide"].update(organic=[x + 1 for x in f["prints"][i]["guide"]["organic"]])))
+            ctl.append((f"{p['quarter']} Adjusted EPS range (display)", p["published"], lambda f, i=i: f["prints"][i]["guide"].update(eps_adjusted=[9.0, 9.99])))
         if p.get("weeks_note"):
             ctl.append((f"{p['quarter']} 53rd-week words", p["published"], lambda f, i=i: f["prints"][i].update(weeks_note="CONTROL")))
         if p.get("fy_actual"):
@@ -78,6 +84,10 @@ def main():
             ctl.append((f"{p['quarter']} full year's net sales", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(revenue_m=30000.0)))
     for k, dv in enumerate(facts["dividends"]):
         ctl.append((f"dividend of {dv['published']}", dv["published"], lambda f, k=k: f["dividends"][k].update(annual=9.0)))
+    for k, b in enumerate(facts.get("buyback_programs", [])):
+        ctl.append((f"repurchase program of {b['published']}", b["published"], lambda f, k=k: f["buyback_programs"][k].update(text="CONTROL")))
+    for k, x in enumerate(facts.get("exchanges", [])):
+        ctl.append((f"move of the listing of {x['published']}", x["effective"], lambda f, k=k: f["exchanges"][k].update(short="CONTROL")))
     for k, n in enumerate(facts["notes"]):
         ctl.append((f"note: {n['kind']}", n["published"], lambda f, k=k: f["notes"][k].update(text="CONTROL")))
     for k, v in enumerate(facts["history_vintages"]):
