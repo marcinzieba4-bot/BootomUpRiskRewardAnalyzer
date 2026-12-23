@@ -4797,6 +4797,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2009 trough sets BEAR (-82%/yr) and XBULL: leaving 2008-2010 out moves 16 classes. Revenue is sales and other operating revenues, never
   total revenues (asset gains). From Q1 2013 the product sales signal is marketing's line only. CYCLICAL. Keep COP's facts and prices out.
   Method, checks and calls: retro/README.md, "PSX". FINDINGS.md and every outcome.json are hindsight.
+  2014-2017 (209 dates, 2014-01-03 to 2017-12-29, all RICH): appended by gen_psx_1417.py. Adjusted EPS each year (2013 $5.89, 2014 $6.62, 2015
+  $7.67, 2016 $2.82). PSPI's recast restates 2012 ($8.38) from the Q4 2013 release and 2009 ($0.72) from the FY2013 10-K; its exchange is text.
+  Two share counts give a net buyback from 2014-01-30. ENERGY_TRANSITION is on the watch list from 2015-12-18 (text only). BEAR is still the
+  2009 trough, which makes every date RICH: leaving it out moves 0 classes alone, 21 with BASE on production growth.
 <!-- PSX notes end -->
 <!-- COP notes start -->
   COP (ConocoPhillips, NYSE: COP, CIK 1163165), the hundred-and-twenty-first ticker, sits in `staging/retrospective/COP` (2008-01-04 to

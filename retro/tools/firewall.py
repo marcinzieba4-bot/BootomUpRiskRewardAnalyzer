@@ -132,6 +132,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2025-02-01 ABBV         # ABBV 2022-2026: also GENAI and GLP1 readings and an adjusted-only guide planted
     python3 retro/tools/firewall.py 2015-02-01 ABBV         # ABBV 2014-2017: also a planted full year, revenue guide and deal (retro/README.md, "ABBV 2014-2017")
     python3 retro/tools/firewall.py 2014-01-01 PSX          # the PSX gate, and from 2012-08-02 its models (Phillips 66; retro/README.md, "PSX")
+    python3 retro/tools/firewall.py 2018-01-01 PSX          # PSX 2014-2017: also a planted closed deal and the three later theme readings (retro/README.md, "PSX 2014-2017")
     python3 retro/tools/firewall.py 2009-01-01 PG           # the PG series (The Procter & Gamble Company) in staging/retrospective (retro/README.md, "PG")
     python3 retro/tools/firewall.py 2018-01-01 PG           # PG 2014-2017: also planted theme readings, a diluted-only growth range and organic sales words
     python3 retro/tools/firewall.py 2022-01-01 PG           # PG 2018-2021: also planted EV and CRYPTO readings on the later vintage
@@ -2008,7 +2009,8 @@ if TICKER == "PSX":    # (retro/README.md, "PSX") the gate's test (the ABBV enco
                     fy_actual={"fy": 2099, "eps": 99.99, "eps_gaap": 99.99, "revenue_m": 1.0, "revenue_prior_m": 2.0, "net_income_m": 9.0,
                                "diluted_shares_m": 1.0, "pretax_margin": -99.0, "tax_rate": 0.99, "sales_growth": -99.0,
                                "one_off_test": {"kept": True}, "excluded": False, "restates_eps": {y: 0.01 for y in sorted(years)},
-                               "note": "PLANTED"})
+                               "note": "PLANTED", "restates_revenue_usd_b": {y: 0.01 for y in sorted(years)}, "revenue_note": "PLANTED",
+                               "shares_note": "PLANTED"})
         f["prints"].append(last)
         v = copy.deepcopy(max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"]))
         v.update(published=later, source=last["source"], also_sources=[], fy_label="FY99", eps_normalized={k: 0.01 for k in v["eps_normalized"]},
@@ -2022,8 +2024,10 @@ if TICKER == "PSX":    # (retro/README.md, "PSX") the gate's test (the ABBV enco
                                "note": "PLANTED"})
         f["buyback_programs"].append({"published": later, "source": last["source"], "text": "PLANTED", "quote": "PLANTED"})
         f["deals"].append({"published": later, "source": last["source"], "deal": "PLANTED", "status": "agreed", "quote": "PLANTED"})
-        for th in ("OFFSHORE", "CLOUD"):
-            f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "reading": "PLANTED"})
+        f["deals"].append({"published": later, "source": last["source"], "deal": f["deals"][0]["deal"], "status": "closed", "quote": "PLANTED"})
+        for th in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"):
+            f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "reading": "PLANTED", "doc": "PLANTED",
+                                     "refining_quote": "PLANTED", "transition_quote": "PLANTED"})
         for k in ("guides", "guide_words", "restatements", "events", "company_names"):
             f[k].append({"published": later, "source": last["source"], "fy": 2099, "quote": "PLANTED"})
         with open(FACTS, "w", encoding="utf-8") as fh:

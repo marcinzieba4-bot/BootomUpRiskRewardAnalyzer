@@ -82,13 +82,13 @@ def gaap(f):
 
 
 def keep_2010(f):
-    v = f["history_vintages"][-1]
+    v = f["history_vintages"][2]
     v["eps_normalized"]["2010"] = v["eps_gaap"]["2010"]
     v["eps_excluded"], v["one_off_tests"]["2010"]["kept"] = {}, True
 
 
 def recent_only(f):
-    v = f["history_vintages"][-1]
+    v = f["history_vintages"][2]
     v["eps_normalized"] = {y: e for y, e in v["eps_normalized"].items() if y >= "2011"}
     v["eps_excluded"] = {}
     v["one_off_tests"].pop("2010")

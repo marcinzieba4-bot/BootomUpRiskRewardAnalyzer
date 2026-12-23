@@ -2,10 +2,11 @@
 """Controls for the PSX models (retro/README.md, "PSX"): alter one value of each dated fact, rebuild every built date into a scratch
 folder, and require that no model dated before the fact's publication changes and that the first weekly date on or after it does.
 
-    python3 retro/generators/psx/controls_psx.py [--from 2012-01-01] [--to 2013-12-31]
+    python3 retro/generators/psx/controls_psx.py [--from 2012-01-01] [--to 2013-12-31] [--part 1/4]
+    (2014-2017: --from 2014-01-01 --to 2017-12-31; only the facts published in the range are altered, and only its dates rebuilt)
 
 One control per fact: each print's refinery production (its growth re-derived), petroleum product sales, sales and pre-tax income, its
-adjusted quarter EPS (display) and its no-guide words shown, the Q4 release's full year (its EPS, its restated 2011), each dividend, each
+adjusted quarter EPS (display) and its no-guide words shown, the Q4 release's full year (its EPS, a restated earlier year), each dividend, each
 repurchase program, each deal, each theme reading (from its theme's live date), and each vintage's last EPS and last revenue. A later fact
 can stand in front of a changed one (reported as inert). Nothing on disk changes.
 """
@@ -39,7 +40,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--from", dest="start", default="2012-01-01")
     ap.add_argument("--to", dest="end", default="2013-12-31")
+    ap.add_argument("--part", default="1/1", help="run the k-th of n shares of the controls, so that n processes can share the work")
     a = ap.parse_args()
+    part, parts = (int(x) for x in a.part.split("/"))
     with open(B.FACTS, encoding="utf-8") as fh:
         facts = json.load(fh)
     with open(B.ENGINE, encoding="utf-8") as fh:
@@ -64,8 +67,9 @@ def main():
             ctl.append((f"{p['quarter']} words shown", p["published"], lambda f, i=i: f["prints"][i]["guide"].update(shown_only="CONTROL")))
         if p.get("fy_actual"):
             ctl.append((f"{p['quarter']} full year's EPS", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(eps=9.0)))
-            ctl.append((f"{p['quarter']} restated 2011", p["published"],
-                        lambda f, i=i: f["prints"][i]["fy_actual"].update(restates_eps={"2011": 6.0})))
+            y0 = next(iter(p["fy_actual"]["restates_eps"]), str(p["fy"] - 1))   # the year it restates, else the year before
+            ctl.append((f"{p['quarter']} restated {y0}", p["published"],
+                        lambda f, i=i, y0=y0: f["prints"][i]["fy_actual"].update(restates_eps={y0: 6.0})))
     for k, dv in enumerate(facts["dividends"]):
         ctl.append((f"dividend of {dv['published']}", dv["published"], lambda f, k=k: f["dividends"][k].update(annual=9.0)))
     for k, b in enumerate(facts["buyback_programs"]):
@@ -82,8 +86,13 @@ def main():
                     lambda f, k=k, y=y: f["history_vintages"][k]["revenue_usd_b"].update({y: f["history_vintages"][k]["revenue_usd_b"][y] + 0.5})))
     live = {k: t["live_from"] for k, t in B.retro_tool.load_taxonomy()["themes"].items()}
     for k, r in enumerate(facts["theme_reads"]):
+        if r["theme"] == "ENERGY_TRANSITION":   # on the watch list: the model carries the 10-K's words, not the reading
+            ctl.append((f"{r['theme']} words of {r['published']}", max(r["published"], live[r["theme"]]),
+                        lambda f, k=k: f["theme_reads"][k].update(transition_quote="CONTROL")))
+            continue
         ctl.append((f"{r['theme']} reading of {r['published']}", max(r["published"], live[r["theme"]]),
                     lambda f, k=k: f["theme_reads"][k].update(reading="CONTROL")))
+    ctl = [c for c in ctl if dates[0] <= c[1] <= dates[-1] or a.start <= c[1] <= a.end][part - 1::parts]
     bad = inert = 0
     for name, pub, fn in ctl:
         f = copy.deepcopy(facts)
