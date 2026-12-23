@@ -996,7 +996,8 @@
    "doc": "FY2007 Form 10-K",
    "sources": [
     "DR13",
-    "DR4"
+    "DR4",
+    "DR29"
    ],
    "fy_label": "FY07",
    "company": "Deere & Company",
@@ -1012,7 +1013,7 @@
     "2003": 1.27,
     "2004": 2.76,
     "2005": 2.87,
-    "2006": 3.08,
+    "2006": 3.235,
     "2007": 4.0
    },
    "revenue_usd_b": {
@@ -1115,13 +1116,14 @@
      "basis": "GAAP"
     },
     "2006": {
-     "printed": 3.08,
-     "source": "DR13",
-     "divided_by": 1,
+     "printed": 6.47,
+     "source": "DR29",
+     "divided_by": 2,
      "gaap": 3.08,
      "gaap_net": 3.59,
      "gaap_source": "DR13",
-     "basis": "GAAP"
+     "gaap_in_that_filing": 6.16,
+     "basis": "income from continuing operations without special items, as the company published it"
     },
     "2007": {
      "printed": 4.0,
@@ -1186,19 +1188,13 @@
     }
    },
    "equipment_sales_b": 21.489,
-   "normalization": "GAAP diluted EPS from continuing operations, but 2001 ($0.32; $(0.18) with them) and 2002 ($0.755; $0.61) are the company's own figures without special items, printed as $0.64 and $1.51 before the 2-for-1 split of December 2007 and halved",
+   "normalization": "GAAP diluted EPS from continuing operations, but 2001 ($0.32; $(0.18) with them), 2002 ($0.755; $0.61) and 2006 ($3.235; $3.08) are the company's own figures without special items, those printed before the 2-for-1 split of December 2007 halved",
    "one_off_test": {
     "1999": {
      "source": "DR3",
      "item_m": -44,
      "income_m": 239,
      "note": "early-retirement costs, $68M before tax (after 35% tax here)"
-    },
-    "2006": {
-     "source": "DR13",
-     "item_m": -72,
-     "income_m": 1453,
-     "note": "a tender offer for notes and the closing of facilities"
     }
    },
    "prev_fy_sales_growth": 8.7,
@@ -1241,7 +1237,8 @@
    "doc": "FY2008 Form 10-K",
    "sources": [
     "DR20",
-    "DR4"
+    "DR4",
+    "DR29"
    ],
    "fy_label": "FY08",
    "company": "Deere & Company",
@@ -1256,7 +1253,7 @@
     "2003": 1.27,
     "2004": 2.76,
     "2005": 2.87,
-    "2006": 3.08,
+    "2006": 3.235,
     "2007": 4.0,
     "2008": 4.7
    },
@@ -1351,13 +1348,14 @@
      "basis": "GAAP"
     },
     "2006": {
-     "printed": 3.08,
-     "source": "DR20",
-     "divided_by": 1,
+     "printed": 6.47,
+     "source": "DR29",
+     "divided_by": 2,
      "gaap": 3.08,
      "gaap_net": 3.59,
      "gaap_source": "DR20",
-     "basis": "GAAP"
+     "gaap_in_that_filing": 6.16,
+     "basis": "income from continuing operations without special items, as the company published it"
     },
     "2007": {
      "printed": 4.0,
@@ -1431,19 +1429,13 @@
     }
    },
    "equipment_sales_b": 25.803,
-   "normalization": "GAAP diluted EPS from continuing operations, but 2001 ($0.32; $(0.18) with them) and 2002 ($0.755; $0.61) are the company's own figures without special items, printed as $0.64 and $1.51 before the 2-for-1 split of December 2007 and halved",
+   "normalization": "GAAP diluted EPS from continuing operations, but 2001 ($0.32; $(0.18) with them), 2002 ($0.755; $0.61) and 2006 ($3.235; $3.08) are the company's own figures without special items, those printed before the 2-for-1 split of December 2007 halved",
    "one_off_test": {
     "1999": {
      "source": "DR3",
      "item_m": -44,
      "income_m": 239,
      "note": "early-retirement costs, $68M before tax (after 35% tax here)"
-    },
-    "2006": {
-     "source": "DR13",
-     "item_m": -72,
-     "income_m": 1453,
-     "note": "a tender offer for notes and the closing of facilities"
     },
     "2008": {
      "source": "DR20",
@@ -1492,7 +1484,9 @@
    "doc": "FY2009 Form 10-K",
    "sources": [
     "DR28",
-    "DR4"
+    "DR4",
+    "DR29",
+    "DR30"
    ],
    "fy_label": "FY09",
    "company": "Deere & Company",
@@ -1506,10 +1500,10 @@
     "2003": 1.27,
     "2004": 2.76,
     "2005": 2.87,
-    "2006": 3.08,
+    "2006": 3.235,
     "2007": 4.0,
     "2008": 4.7,
-    "2009": 2.06
+    "2009": 2.84
    },
    "revenue_usd_b": {
     "2000": 12.65,
@@ -1593,13 +1587,14 @@
      "basis": "GAAP"
     },
     "2006": {
-     "printed": 3.08,
-     "source": "DR28",
-     "divided_by": 1,
+     "printed": 6.47,
+     "source": "DR29",
+     "divided_by": 2,
      "gaap": 3.08,
      "gaap_net": 3.59,
      "gaap_source": "DR28",
-     "basis": "GAAP"
+     "gaap_in_that_filing": 6.16,
+     "basis": "income from continuing operations without special items, as the company published it"
     },
     "2007": {
      "printed": 4.0,
@@ -1620,13 +1615,14 @@
      "basis": "GAAP"
     },
     "2009": {
-     "printed": 2.06,
-     "source": "DR28",
+     "printed": 2.84,
+     "source": "DR30",
      "divided_by": 1,
      "gaap": 2.06,
      "gaap_net": 2.06,
      "gaap_source": "DR28",
-     "basis": "GAAP"
+     "gaap_in_that_filing": 2.06,
+     "basis": "net income without the goodwill impairment and voluntary separations, as the company published it"
     }
    },
    "shares_detail": {
@@ -1682,25 +1678,13 @@
     }
    },
    "equipment_sales_b": 20.756,
-   "normalization": "GAAP diluted EPS from continuing operations, but 2001 ($0.32; $(0.18) with them) and 2002 ($0.755; $0.61) are the company's own figures without special items, printed as $0.64 and $1.51 before the 2-for-1 split of December 2007 and halved",
+   "normalization": "GAAP diluted EPS from continuing operations, but 2001 ($0.32; $(0.18) with them), 2002 ($0.755; $0.61), 2006 ($3.235; $3.08) and 2009 ($2.84; $2.06) are the company's own figures without special items, those printed before the 2-for-1 split of December 2007 halved",
    "one_off_test": {
-    "2006": {
-     "source": "DR13",
-     "item_m": -72,
-     "income_m": 1453,
-     "note": "a tender offer for notes and the closing of facilities"
-    },
     "2008": {
      "source": "DR20",
      "item_m": -31,
      "income_m": 2053,
      "note": "the closing of the Welland factory"
-    },
-    "2009": {
-     "source": "DR28",
-     "item_m": -332,
-     "income_m": 873,
-     "note": "a goodwill impairment and voluntary separations"
     }
    },
    "prev_fy_sales_growth": -18.7,
@@ -3325,13 +3309,15 @@
    "fy_actual": {
     "fy": 2009,
     "fy_label": "FY09",
-    "eps_normalized": 2.06,
+    "eps_normalized": 2.84,
     "revenue_usd_b": 23.112,
     "diluted_shares_m": 424.4,
     "sales_growth": -18.7,
     "equipment_sales_b": 20.756,
     "pretax_margin": 5.8,
     "pretax_margin_note": "income of the consolidated group before income taxes, $1,340M on $23,112M of net sales and revenues",
+    "eps_source": "DR30",
+    "eps_note": "without the goodwill impairment and voluntary separations ($2.06 with them)",
     "tax_rate": 0.3433,
     "tax_note": "$460M on the same income",
     "groups": [
@@ -5016,38 +5002,5 @@
    "quote": "has completed its sale of a majority interest in its landscapes business to the private equity investment firm of Clayton, Dubilier & Rice, LLC."
   }
  ],
- "price_basis": "Yahoo's DE series is adjusted for the 2-for-1 split of 2007-12-04, before every date built, so a close from that day is the price as traded; no distribution falls in the window",
- "history_company_eps": {
-  "applied_from": "2010-01-01",
-  "vintage": "DR28",
-  "eps_detail": {
-   "2006": {
-    "printed": 6.47,
-    "source": "DR29",
-    "divided_by": 2,
-    "gaap": 3.08,
-    "gaap_net": 3.59,
-    "gaap_source": "DR28",
-    "gaap_in_that_filing": 6.16,
-    "basis": "income from continuing operations without special items, as the company published it"
-   },
-   "2009": {
-    "printed": 2.84,
-    "source": "DR30",
-    "divided_by": 1,
-    "gaap": 2.06,
-    "gaap_net": 2.06,
-    "gaap_source": "DR28",
-    "gaap_in_that_filing": 2.06,
-    "basis": "net income without the goodwill impairment and voluntary separations, as the company published it"
-   }
-  },
-  "normalization": "GAAP diluted EPS from continuing operations, but 2001 ($0.32; $(0.18) with them), 2002 ($0.755; $0.61), 2006 ($3.235; $3.08) and 2009 ($2.84; $2.06) are the company's own figures without special items, those printed before the 2-for-1 split of December 2007 halved",
-  "sources": [
-   "DR28",
-   "DR4",
-   "DR29",
-   "DR30"
-  ]
- }
+ "price_basis": "Yahoo's DE series is adjusted for the 2-for-1 split of 2007-12-04, before every date built, so a close from that day is the price as traded; no distribution falls in the window"
 }

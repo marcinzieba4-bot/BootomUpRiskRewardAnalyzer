@@ -11,8 +11,8 @@ farm and construction equipment signals (retro/templates/de_engine.py.tmpl) and 
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 The method r2 inputs (decided before any DE model was built; retro/README.md, "DE"):
-  - EPS history: GAAP diluted EPS from continuing operations, the ten years of the 10-K's own table; 2001 (a loss at GAAP), 2002 and, on dates from
-    2010 on, 2006 and 2009 use the company's figures without special items (the ACN rule),
+  - EPS history: GAAP diluted EPS from continuing operations, the ten years of the 10-K's own table; 2001 (a loss at GAAP), 2002, 2006 and
+    2009 use the company's figures without special items (the ACN rule),
   - current-FY EPS: the latest outlook for the year's consolidated GAAP net income in dollars, over the diluted shares of the release that gives it
     (the KMI, OKE, TRGP and VMC rule); a release without a full-year figure leaves the last one standing,
   - forward growth: the outlook for the next quarter's equipment net sales, less the currency effect it says it includes (method r2's first
@@ -66,6 +66,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "next_print", "fy_actual"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "revenue_usd_b", "diluted_shares_m", "sales_growth", "equipment_sales_b", "pretax_margin",
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
+FYA_OPT = {"eps_source", "eps_note"}               # the company's figure without one-offs, where the slides of the same 8-K print it
 GUIDE_KEYS = {"published", "source", "doc", "fy", "next_q", "q_sales_pct", "q_currency_pp", "q_sales_lc", "fy_sales_pct", "fy_currency_pp", "ni_m", "shares_m",
               "eps", "quotes"}
 GUIDE_OPT = {"q_sales_range", "fy_sales_range", "currency_source", "currency_quote"}      # a range in percent; a currency effect only the slides of the same 8-K state
@@ -115,7 +116,7 @@ def check_print(p):
     assert p["per_share_divided_by"] == f and abs(p["eps_printed"][0] / f - p["eps_q"]) < 1e-4 and abs(p["diluted_shares_printed_m"] * f - p["diluted_shares_m"]) < 0.06, (p["quarter"], "split basis")
     if "fy_actual" in p:
         a = p["fy_actual"]
-        assert p["q"] == 4 and set(a) == FYA_KEYS and a["fy"] == p["fy"] and a["eps_normalized"] > 0, (p["quarter"], "fy_actual (a loss year needs its encoding first)")
+        assert p["q"] == 4 and FYA_KEYS <= set(a) <= FYA_KEYS | FYA_OPT and a["fy"] == p["fy"] and a["eps_normalized"] > 0, (p["quarter"], "fy_actual (a loss year needs its encoding first)")
 
 
 def check_guide(g):
@@ -148,10 +149,6 @@ def build(as_of, facts, raw, spx, engine, out):
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]
-    c_ = facts.get("history_company_eps")          # years the company states without one-offs in its slides (2006, 2009): in the FY2009 vintage from 2010 on;
-    if c_ and h["sources"][0] == c_["vintage"] and as_of >= c_["applied_from"]:      # the 2008-2009 models were built without them (README, "DE 2010-2013")
-        d = {**h["eps_detail"], **c_["eps_detail"]}
-        h = {**h, "eps_detail": d, "eps_normalized": {y: round(x["printed"] / x["divided_by"], 4) for y, x in d.items()}, "normalization": c_["normalization"], "sources": c_["sources"]}
     for k in ("eps", "shares"):                    # the split: every figure printed before it is converted once, every later one not at all
         for y, d in h[f"{k}_detail"].items():
             f = d["divided_by"] if k == "eps" else d["times"]
@@ -178,7 +175,7 @@ def build(as_of, facts, raw, spx, engine, out):
             h.update(fy_label=a["fy_label"], prev_fy_sales_growth=a["sales_growth"], prev_fy_pretax_margin=a["pretax_margin"],
                      prev_fy_pretax_margin_note=a["pretax_margin_note"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      groups=a["groups"], groups_basis=a["groups_basis"], equipment_sales_b=a["equipment_sales_b"],
-                     normalization=f'{h["normalization"]}; {y} is ${money(a["eps_normalized"])}',
+                     normalization=f'{h["normalization"]}; {y} is ${money(a["eps_normalized"])}' + (f", the company's own figure {a['eps_note']}" if "eps_note" in a else ""),
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
     latest = prints[-1]
     i = public.index(latest)
@@ -275,7 +272,7 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company, exchange = h["company"], h["exchange"]
-    ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"], d_["source"], g_["source"]] + [x["source"] for x in ni + shown] + [g_[k] for k in ("currency_source",) if k in g_]
+    ids = list(h["sources"]) + [s for p in prints for s in (p["source"], p.get("fy_actual", {}).get("eps_source")) if s] + [public[i - 1]["source"], d_["source"], g_["source"]] + [x["source"] for x in ni + shown] + [g_[k] for k in ("currency_source",) if k in g_]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {h['symbol']}) and S&P 500, truncated at AS_OF",

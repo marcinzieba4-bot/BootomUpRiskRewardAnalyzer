@@ -72,11 +72,14 @@ def bump_guide(g):
 def bump_company(y):
     """The company's own figure of year y without one-offs, up $0.50 as printed, wherever the sheet holds it."""
     def fn(f):
-        for d in [f["history_company_eps"]["eps_detail"]] + [v["eps_detail"] for v in f["history_vintages"]]:
+        for d in [v["eps_detail"] for v in f["history_vintages"]]:
             if y in d and d[y]["basis"] != "GAAP":
                 d[y]["printed"] += 0.5
         for v in f["history_vintages"]:
             v["eps_normalized"] = {k: round(d["printed"] / d["divided_by"], 4) for k, d in v["eps_detail"].items()}
+        for p in f["prints"]:
+            if p.get("fy_actual", {}).get("eps_source") and str(p["fy"]) == y:
+                p["fy_actual"]["eps_normalized"] += 0.5
     return fn
 
 
@@ -98,14 +101,15 @@ KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, sales +10%", bump
 CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "ni" or x["ni_m"])]
 
 
-CS += [("company", y) for y in facts0.get("history_company_eps", {}).get("eps_detail", {}) if a.frm <= facts0["history_company_eps"]["applied_from"] <= a.to]
+CO = {y: facts0["sources"][d["source"]]["published"] for v in facts0["history_vintages"] for y, d in v["eps_detail"].items() if d["basis"] != "GAAP"}
+CS += [("company", y) for y in sorted(CO)]
 
 
 def control(c):
     if c[0] == "company":
         f = copy.deepcopy(facts0)
         bump_company(c[1])(f)
-        return f"the company's {c[1]} EPS without one-offs +0.50", facts0["history_company_eps"]["applied_from"], build_all(f)
+        return f"the company's {c[1]} EPS without one-offs +0.50", CO[c[1]], build_all(f)
     key, name, fn = KINDS[c[0]]
     f = copy.deepcopy(facts0)
     fn(f[key][c[1]])

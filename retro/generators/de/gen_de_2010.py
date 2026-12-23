@@ -14,9 +14,7 @@ from nothing, run gen_de.py, then this file. Every figure is read from its own r
 with financial services and other revenues, to net sales and revenues; each year-ago quarter equals that quarter's own release; the quarters add to
 the year; each full year agrees between the release and the 10-K; the 10-Ks' price tables equal Yahoo's. Only filings dated to 2013-12-31 are read.
 
-EPS history: as before, GAAP continuing operations, but a year whose one-offs the company takes out in a per-share figure of its own uses that
-figure (the ACN rule). Beside 2001 and 2002 these are 2006 ($6.47 before the split) and 2009 ($2.84), printed in the slides filed as Exhibit 99.3 of
-the Q4 FY2006 and Q4 FY2009 releases' 8-Ks. The 2008-2009 models were built without them: the builder applies them from HIST_FROM on.
+EPS history: as in gen_de.py, GAAP continuing operations, but 2001, 2002, 2006 and 2009 at the company's own figures without one-offs.
 
 Extending: write the next generator the same way (a new BASE_SHA, a later RANGE_END).
 """
@@ -28,12 +26,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 _src = open(os.path.join(HERE, "gen_de.py"), encoding="utf-8").read()
 _part = lambda a, b: _src[_src.index(a):_src.index(b)]
 exec(compile(_part("import datetime as dt", "# ── sources: accession"), "gen_de.py (constants)", "exec"))
-RANGE_START, RANGE_END, HIST_FROM = "2010-01-01", "2013-12-31", "2010-01-01"
-BASE_SHA = "e70f7bfebd972f9a952bb5cfd8b3653970365e8713c8d07a3b1500a4e4ce0ea7"
+RANGE_START, RANGE_END = "2010-01-01", "2013-12-31"
+BASE_SHA = "b064b3f4ea1c554885675409acbe7b9b37b3252f7b6e686a67f7b148831b8669"
 R8, S8 = "results (8-K, Exhibit 99.1)", "results slides (8-K, Exhibit 99.3)"
 SRC = {
-    "DR29": ("0001104659-06-076798", "eightk", f"Q4 and full-year FY2006 {S8}", "2006 EPS without special items", "99.3"),
-    "DR30": ("0001104659-09-066992", "eightk", f"Q4 and full-year FY2009 {S8}", "2009 EPS without the goodwill impairment and voluntary separations", "99.3"),
     "DR31": ("0001104659-10-007504", "eightk", f"Q1 FY2010 {R8}", "the Q1 FY2010 print and the outlook", "99.1"),
     "DR32": ("0001104659-10-016494", "eightk", "effect of the health care act (8-K)", "a tax charge outside the company's net income outlook"),
     "DR33": ("0001104659-10-029461", "eightk", f"Q2 FY2010 {R8}", "the Q2 FY2010 print and the outlook", "99.1"),
@@ -87,10 +83,9 @@ DAYS = sorted(PX)
 # ── the 2008-2009 sheet ──
 sheet = json.load(open(OUT, encoding="utf-8"))
 early = lambda d: d < RANGE_START
-sheet["sources"] = {k: v for k, v in sheet["sources"].items() if int(k[2:]) <= 28}
+sheet["sources"] = {k: v for k, v in sheet["sources"].items() if int(k[2:]) <= 30}
 for k in ("history_vintages", "prints", "guides", "dividends", "events", "company_names", "splits", "notes"):
     sheet[k] = [x for x in sheet[k] if early(x["published"])]
-sheet.pop("history_company_eps", None)
 base_text = json.dumps(sheet, ensure_ascii=False, indent=1) + "\n"
 assert hashlib.sha256(base_text.encode()).hexdigest() == BASE_SHA, "a 2008-2009 fact differs from gen_de.py's sheet"
 
@@ -104,7 +99,7 @@ for sid, (acc, folder, title, supports, *ex) in SRC.items():
     else:
         how += ", before the open" if (t.hour, t.minute) < (9, 30) else ", before the close"
         assert day in PX, (sid, day, "not a trading day")
-    assert day <= RANGE_END and (day >= RANGE_START or sid in ("DR29", "DR30"))
+    assert RANGE_START <= day <= RANGE_END
     doc = os.path.basename(FILE[load(sid)]).split("__")[1].replace(".rows.txt", ".htm") if ex == ["99.3"] else r[4]
     sheet["sources"][sid] = {"published": day, "filed": how, "title": f"Deere & Company, {title} (accession {acc})",
                              "url": f"https://www.sec.gov/Archives/edgar/data/315189/{acc.replace('-', '')}/{doc}", "supports": supports}
@@ -115,30 +110,11 @@ f_ = lambda sid: 2 if pub(sid) < SPLIT else 1
 r4 = lambda v: round(v, 4)
 pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
 
-# ── the company's own per-share figures without one-offs, printed in the slides ──
-need("DR29", "Income from continuing operations 1,453.2 6.16 Other special items: Expenses related to tender offer for debt securities 44.2 0.19 Expenses related to Woodstock factory closing 27.6 0.12 "
-             "Income from continuing operations, excluding special items $1,525.0 $6.47")
-need("DR30", "Net income / (loss), as reported $ (222.8) $ (0.53) $ 873.5 $ 2.06 Expenses related to: Goodwill impairment 274.2 0.65 274.2 0.65 Voluntary employee-separation program 47.6 0.11 57.6 0.13 "
-             "Net income, as adjusted $ 99.0 $ 0.23 $ 1,205.3 $ 2.84")
-NEW_CO = {"2006": {"printed": 6.47, "source": "DR29", "divided_by": f_("DR29"), "gaap": 3.08, "gaap_net": 3.59, "gaap_source": "DR28", "gaap_in_that_filing": 6.16,
-                   "basis": "income from continuing operations without special items, as the company published it"},
-          "2009": {"printed": 2.84, "source": "DR30", "divided_by": f_("DR30"), "gaap": 2.06, "gaap_net": 2.06, "gaap_source": "DR28", "gaap_in_that_filing": 2.06,
-                   "basis": "net income without the goodwill impairment and voluntary separations, as the company published it"}}
-CO_TXT = {"2001": "2001 ($0.32; $(0.18) with them)", "2002": "2002 ($0.755; $0.61)", "2006": "2006 ($3.235; $3.08)", "2009": "2009 ($2.84; $2.06)"}
+# ── the company's own per-share figures without one-offs, as gen_de.py encodes them ──
 v28 = sheet["history_vintages"][-1]
-assert v28["sources"][0] == "DR28" and all(v28["eps_detail"][y]["gaap"] == d["gaap"] and v28["eps_detail"][y]["gaap_net"] == d["gaap_net"] for y, d in NEW_CO.items())
-
-
-def normalization(years):
-    c = [CO_TXT[y] for y in CO_TXT if y in years]
-    return ("GAAP diluted EPS from continuing operations, but " + ", ".join(c[:-1]) + " and " + c[-1] + " are the company's own figures without special items, "
-            "those printed before the 2-for-1 split of December 2007 halved")
-
-
-co_sources = lambda de: sorted({de[y]["source"] for y in CO_TXT if y in de}, key=lambda s: int(s[2:]))
-# the FY2009 vintage from HIST_FROM on: the two figures replace the GAAP ones (the 2008-2009 models keep the vintage as it stands)
-sheet["history_company_eps"] = {"applied_from": HIST_FROM, "vintage": "DR28", "eps_detail": NEW_CO, "normalization": normalization(v28["eps_normalized"]),
-                                "sources": ["DR28"] + co_sources({**v28["eps_detail"], **NEW_CO})}
+CO = {y: d for y, d in v28["eps_detail"].items() if d["basis"] != "GAAP"}
+assert v28["sources"][0] == "DR28" and sorted(CO) == ["2001", "2002", "2006", "2009"]
+exec(compile(_part("CO_TXT = {", "# the years kept at GAAP"), "gen_de.py (the sentence on the basis)", "exec"))
 
 # ── outlooks: (next quarter, growth or (low, high), currency points or None), (year's growth, currency), the year's net income in $M or None ──
 RELEASES = [("Q1 FY10", "DR31"), ("Q2 FY10", "DR33"), ("Q3 FY10", "DR35"), ("Q4 FY10", "DR37"), ("Q1 FY11", "DR40"), ("Q2 FY11", "DR41"), ("Q3 FY11", "DR43"), ("Q4 FY11", "DR44"),
@@ -330,7 +306,7 @@ for sid, y in (("DR39", 2010), ("DR45", 2011), ("DR52", 2012), ("DR61", 2013)):
     H = {"eps_normalized": {}, "revenue_usd_b": {}, "diluted_shares_m": {}, "eps_detail": {}, "shares_detail": {}}
     for i in range(9, -1, -1):
         k = str(y - i)
-        co = NEW_CO.get(k) or (v28["eps_detail"][k] if k in ("2001", "2002") else None)
+        co = CO.get(k)
         d = {**co, "gaap": eps[i], "gaap_net": net[i], "gaap_source": sid} if co else {"printed": eps[i], "source": sid, "divided_by": 1, "gaap": eps[i], "gaap_net": net[i], "gaap_source": sid, "basis": "GAAP"}
         assert not co or eps[i] == co["gaap"], (sid, k, eps[i])
         H["eps_detail"][k], H["eps_normalized"][k] = d, r4(d["printed"] / d["divided_by"])

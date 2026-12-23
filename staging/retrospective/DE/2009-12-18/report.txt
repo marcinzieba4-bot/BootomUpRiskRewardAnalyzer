@@ -1,8 +1,8 @@
 
 ════════════════════════════════════════════════════════════════════════
   DE  ·  Deere & Company  ·  $54.83  ·  RETROSPECTIVE as of 2009-12-18
-  Signal: ✕ AVOID   Ratio B: 310.76x   Adj gap: -1.52  [OVERVALUED]
-  Point-in-time: 6 sources, latest published 2009-12-18; latest print Q4 FY09 (2009-11-25)
+  Signal: ✕ AVOID   Ratio B: 24.35x   Adj gap: -1.50  [OVERVALUED]
+  Point-in-time: 8 sources, latest published 2009-12-18; latest print Q4 FY09 (2009-11-25)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2010E net sales and revenues, USD bn  →  FY2012E BEAR / BULL)
@@ -27,7 +27,7 @@
 
   FY2010E EPS check:  $22.9B × 5.8% pre-tax × (1−34.3%) ÷ 0.423B  =  $2.06  (FY2010E: net income outlook of about $0.9B over 423.1M diluted shares, Q4 FY09 release)
   FY2012E BEAR check: $22.9B × 5.8% ÷ 0.413B  =  $2.11  (scenario $0.22)
-  FY2012E BULL check: $26.2B × 6.2% ÷ 0.413B  =  $2.58  (scenario $2.50)
+  FY2012E BULL check: $26.2B × 6.2% ÷ 0.413B  =  $2.58  (scenario $2.68)
   Every 1pp of pre-tax margin ≈ $0.36 EPS ≈ $6/share at the median P/E
 
   ① SIGNAL DASHBOARD
@@ -41,12 +41,12 @@
   Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    1.50 / 4.00
-  Market composite:   2.72 / 4.00  (back-solved from $55 + 15% hurdle)
-  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.20  →  Gap -1.52  [OVERVALUED]
+  Market composite:   2.70 / 4.00  (back-solved from $55 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.20  →  Gap -1.50  [OVERVALUED]
 
   Structural factors:
     +  Franchise: FY09 net sales and revenues -18.7%, agriculture and turf -13.6%, construction and forestry -45.3%; Q4 equipment operating margin -0.47% (-862bp)  (+0.40 × 20%  =  +0.080)
-    -  Multiple: 25.8x FY10E vs a 17.1x 10-yr median (80th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Multiple: 25.8x FY10E vs a 15.7x 10-yr median (80th percentile of its own range)  (-0.50 × 25%  =  -0.125)
     -  Growth vs own history: Q1 FY10 equipment sales outlook (about -10% as reported, currency +3 points) -13% vs a 8.7% 9-yr median  (-0.50 × 20%  =  -0.100)
     +  Equipment operations: net cash $0.13B at October 31, 2009 (borrowings less cash and marketable securities); the finance arm carries $21.0B of borrowings; dividend $1.12 a year  (+0.30 × 15%  =  +0.045)
 
@@ -60,7 +60,7 @@
   Pretax margin change              -860.9bp  -1690.0bp  -829.1bp  Credit losses add to weak sales
   Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers farm and constru…
 
-  Bear composite:  1.00  →  Bear scenario price: ~$14  (model)  /  $2 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$13  (model)  /  $2 (defined)
   Bear probability (proxy model):  53.1%
 
   KEY TRIGGER: agriculture and turf sales went from -20.8% (Q3 FY09) to -25.9% (Q4 FY09);
@@ -71,11 +71,11 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $2.13  (FY2010E: net income outlook of about $0.9B over 423.1M diluted shares, Q4 FY09 release)
-  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 1999 20.1x, 2000 15.2x, 2001 25.3x, 2002 17.9x, 2003 10.8x, 2004 10.4x, 2005 9.9x, 2006 10.6x, 2007 11.4x, 2008 6.4x, 2009 12.1x]
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 1999 20.1x, 2000 15.2x, 2001 25.3x, 2002 17.9x, 2003 10.8x, 2004 10.4x, 2005 9.4x, 2006 10.5x, 2007 11.4x, 2008 6.4x, 2009 8.7x]
   ────────────────────────────────────────────────────────────
-  UPDATED EPP:                     $23/share
-  Current $55 vs Updated EPP $23:  +134%  ⚠ far above floor — large drawdown room
-  Bear $2 vs Updated EPP $23:  -91%  ← bear sits below the floor (multiple-driven)
+  UPDATED EPP:                     $21/share
+  Current $55 vs Updated EPP $21:  +158%  ⚠ far above floor — large drawdown room
+  Bear $2 vs Updated EPP $21:  -91%  ← bear sits below the floor (multiple-driven)
   EPP-distance adjustment (v2):    -0.20 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -89,15 +89,15 @@
   Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
 
   Conservative 2yr EPS:   $2.13 × (1+0.0%)² = $2.13
-  At 17x P/E (conservative):  $36/share
+  At 15x P/E (conservative):  $32/share
   + Cumul. dividends (2yr):  +$2.31/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $36  (▼19 from $55)
-  Conservative total return:  -30% over 2yr  = -15%/yr
+  Conservative 2yr price:     $32  (▼23 from $55)
+  Conservative total return:  -38% over 2yr  = -19%/yr
 
   0.0% EPS growth is what is left once the premium multiple (25.8x)
-  mean-reverts to 17x. Breakeven at 17x needs FY2012E EPS of $3.09,
-  i.e. 20.5%/yr — the multiple, not the business, is the risk.
+  mean-reverts to 15x. Breakeven at 15x needs FY2012E EPS of $3.50,
+  i.e. 28.3%/yr — the multiple, not the business, is the risk.
 
   ⑤ VOLATILITY CONTEXT
   ──────────────────────────────────────────────────────────────────────
@@ -116,30 +116,30 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
-  BEAR        0.22  11.3x  $      2    53.1%      5.7%   +47.4pp  EPS -68.0%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct
-  BASE        1.65  17.1x  $     28    35.0%     19.8%   +15.2pp  EPS -11.8%/yr (Q1 sales outlook + margin + buyback); P/E at its 10-yr median
-  BULL        2.50  22.0x  $     55    10.0%     62.6%   -52.6pp  EPS +8.4%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       8.44  32.3x  $    273     1.9%     11.8%    -9.9pp  EPS +99.2%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct
+  BEAR        0.22  11.2x  $      2    53.1%      6.0%   +47.1pp  EPS -68.0%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct
+  BASE        1.65  15.7x  $     26    35.0%     20.8%   +14.2pp  EPS -11.8%/yr (Q1 sales outlook + margin + buyback); P/E at its 10-yr median
+  BULL        2.68  21.1x  $     57    10.0%     61.6%   -51.5pp  EPS +12.3%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       8.44  32.3x  $    273     1.9%     11.6%    -9.7pp  EPS +99.2%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $22  /  Market EV: $72  /  Current: $55
-  Conservative EV (2yr, ④): $36 + $2.31 divs = $38 total value
-  Downside (→ Bear $2): 96.4%   Upside (→ Bull $55): 0.3%   Ratio B 310.76x  →  ✕ AVOID
+  Proxy EV (2yr): $21  /  Market EV: $72  /  Current: $55
+  Conservative EV (2yr, ④): $32 + $2.31 divs = $34 total value
+  Downside (→ Bear $2): 96.4%   Upside (→ Bull $57): 4.0%   Ratio B 24.35x  →  ✕ AVOID
 
   To earn the 15%/yr hurdle from $55 the market needs $73 in two years —
-  above the BULL case. That is a market composite of 2.72 against a model
+  above the BULL case. That is a market composite of 2.70 against a model
   read of 1.20: the price asks for more than the numbers support.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                     310.76x    +134%    -1.52  OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)     1.98x    +134%    -0.97  OVERVALUED / AVOID
-  Multiples one band cheaper (p5/p25/med/p75)      infx    +134%    -1.81  OVERVALUED / AVOID
-  Scenario EPS +1.5pp/yr                         23.88x    +134%    -1.47  OVERVALUED / AVOID
-  Scenario EPS -1.5pp/yr                           infx    +134%    -1.57  OVERVALUED / AVOID
-  Structural read +0.30 (bullish SCA)           310.76x    +134%    -1.22  OVERVALUED / AVOID
-  EPP P/E +3 turns (softer floor)               310.76x     +84%    -1.42  OVERVALUED / AVOID
-  Hurdle 10%/yr instead of 15%                  310.76x    +134%    -1.39  OVERVALUED / AVOID
+  Main case                                      24.35x    +158%    -1.50  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.61x    +158%    -0.96  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +158%    -1.83  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         16.35x    +158%    -1.47  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                        310.76x    +158%    -1.56  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            24.35x    +158%    -1.20  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                24.35x     +98%    -1.40  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   24.35x    +158%    -1.38  OVERVALUED / AVOID
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -148,6 +148,6 @@
   (3) FY10 outlook — equipment sales about -1%, net income about $0.9B: whether the next release raises or cuts it
   (4) Capital expenditures — purchases of property and equipment $907M in FY09 against $1,112M a year earlier
   (5) Capital return at 26x — a dividend of $1.12 a year; $3M of common stock repurchased in FY09: management's own read of the multiple
-  ✕ AVOID  |  EPP floor $23  |  ADD below ~$24  |  TRIM above $55
+  ✕ AVOID  |  EPP floor $21  |  ADD below ~$22  |  TRIM above $57
 ════════════════════════════════════════════════════════════════════════
 

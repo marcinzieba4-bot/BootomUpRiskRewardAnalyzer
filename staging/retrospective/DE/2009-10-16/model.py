@@ -36,6 +36,14 @@ SOURCES = [
         "supports": "2001 and 2002 EPS without special items; rule T's 2001 changes"
     },
     {
+        "id": "DR29",
+        "published": "2006-11-21",
+        "filed": "accepted 2006-11-21 09:40 ET, before the close",
+        "title": "Deere & Company, Q4 and full-year FY2006 results slides (8-K, Exhibit 99.3) (accession 0001104659-06-076798)",
+        "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465906076798/a06-23993_2ex99d3.htm",
+        "supports": "2006 EPS without special items"
+    },
+    {
         "id": "DR19",
         "published": "2008-11-26",
         "filed": "accepted 2008-11-26 09:04 ET, before the open",
@@ -105,10 +113,10 @@ PIT_PROFILE = {
 CURRENT_PRICE   = 44.04   # USD, NYSE close 2009-10-16
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
-PE_PCTL         = {'p5': 10.9, 'p10': 11.3, 'p25': 12.3, 'median': 16.3, 'p75': 20.8, 'p90': 38.2, 'max': 72.9}   # current-FY P/E over the window below
+PE_PCTL         = {'p5': 10.7, 'p10': 11.2, 'p25': 12.2, 'median': 16.3, 'p75': 20.8, 'p90': 38.2, 'max': 72.9}   # current-FY P/E over the window below
 PE_NOW_PCTL     = 55    # share of those daily P/Es at or below the AS_OF one
 WINDOW_LABEL    = '10-yr'   # P/E window: 1999-10-18 .. AS_OF
-YEARLY_MIN_PE   = [('1999', 18.0, '1999-11-01'), ('2000', 15.2, '2000-03-07'), ('2001', 25.3, '2001-11-21'), ('2002', 17.9, '2002-12-13'), ('2003', 10.8, '2003-11-21'), ('2004', 10.4, '2004-08-06'), ('2005', 9.9, '2005-11-01'), ('2006', 10.6, '2006-11-01'), ('2007', 11.4, '2007-01-05'), ('2008', 6.4, '2008-10-27'), ('2009', 9.6, '2009-03-02')]   # (calendar year, lowest P/E, date)
+YEARLY_MIN_PE   = [('1999', 18.0, '1999-11-01'), ('2000', 15.2, '2000-03-07'), ('2001', 25.3, '2001-11-21'), ('2002', 17.9, '2002-12-13'), ('2003', 10.8, '2003-11-21'), ('2004', 10.4, '2004-08-06'), ('2005', 9.4, '2005-11-01'), ('2006', 10.5, '2006-01-03'), ('2007', 11.4, '2007-01-05'), ('2008', 6.4, '2008-10-27'), ('2009', 9.6, '2009-03-02')]   # (calendar year, lowest P/E, date)
 VOL_ANNUAL_PCT  = 0.664   # 1-yr realized, daily log returns
 VOL_BETA        = 1.41    # 1-yr beta vs S&P 500
 VOL_52W_LOW     = 24.51
@@ -116,8 +124,8 @@ VOL_52W_HIGH    = 47.98
 REF_LOW         = 24.83   # lowest close of the last 52 weeks, 2009-03-02
 REF_LOW_LABEL   = 'March'
 
-# ── FACTS: company history (DR20, DR4, vintage 2008-12-19) ──
-EPS_NORM      = {1999: 0.48, 2000: 1.0, 2001: 0.32, 2002: 0.755, 2003: 1.27, 2004: 2.76, 2005: 2.87, 2006: 3.08, 2007: 4.0, 2008: 4.7}   # GAAP diluted EPS from continuing operations, but 2001 ($0.32; $(0.18) with them) and 2002 ($0.755; $0.61) are the company's own figures without special items, printed as $0.64 and $1.51 before the 2-for-1 split of December 2007 and halved
+# ── FACTS: company history (DR20, DR4, DR29, vintage 2008-12-19) ──
+EPS_NORM      = {1999: 0.48, 2000: 1.0, 2001: 0.32, 2002: 0.755, 2003: 1.27, 2004: 2.76, 2005: 2.87, 2006: 3.235, 2007: 4.0, 2008: 4.7}   # GAAP diluted EPS from continuing operations, but 2001 ($0.32; $(0.18) with them), 2002 ($0.755; $0.61) and 2006 ($3.235; $3.08) are the company's own figures without special items, those printed before the 2-for-1 split of December 2007 halved
 REVENUE_HIST  = {1999: 11.289, 2000: 12.65, 2001: 12.694, 2002: 13.296, 2003: 14.856, 2004: 19.204, 2005: 21.191, 2006: 22.148, 2007: 24.082, 2008: 28.438}   # net sales and revenues of the consolidated company, USD bn
 SHARES_HIST   = {1999: 468.8, 2000: 472.0, 2001: 473.5, 2002: 481.8, 2003: 486.7, 2004: 506.2, 2005: 492.9, 2006: 471.6, 2007: 455.0, 2008: 436.3}   # average diluted shares, millions, on the share basis after the 2007 split
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2009E', 'FY09E', 'FY2011E', 'FY08'

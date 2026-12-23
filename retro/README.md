@@ -99704,17 +99704,17 @@ full-text search and Yahoo's chart API answered `edgar.py`'s generic client name
 ```bash
 python3 retro/tools/edgar.py index 315189 DIR              # then the fetch commands in gen_de.py's docstring
 python3 -I retro/generators/de/gen_de.py DIR               # -> retro/facts/DE.json, DIR/checklist.json (--check compares)
-python3 -I retro/tools/verbatim.py DIR/checklist.json      # 455/455
+python3 -I retro/tools/verbatim.py DIR/checklist.json      # 457/457
 python3 retro/build_de.py --weekly 2008-01-01 2009-12-31   # 105 dates, 2008-01-04 .. 2009-12-31, none refused
 python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DE/20*/ --no-index
-python3 retro/generators/de/controls_de.py                 # 51 controls: 0 change an earlier date
+python3 retro/generators/de/controls_de.py                 # 55 controls: 0 change an earlier date
 python3 retro/generators/de/sens_de.py SCRATCH             # the calls below, classified offline
 for c in 2008-02-13 2008-05-14 2008-05-28 2008-08-13 2008-09-02 2008-11-26 2008-12-19 2009-02-18 2009-04-14 2009-05-20 2009-06-30 2009-08-19 \
          2009-09-30 2009-11-25 2009-12-17 2010-01-01; do python3 retro/tools/firewall.py $c DE; done   # one at a time
 # after the lines above are committed: 'retro_tool.py outcome' on the same folders, 'series DE' (labels: staging/retrospective/DE/FINDINGS.md)
 ```
 
-**Filings read** (CIK 315189; sources `DR1`-`DR28`), in scripted excerpts: the income statements, segment notes, ten-year tables, price tables and quoted sentences of the
+**Filings read** (CIK 315189; sources `DR1`-`DR30`), in scripted excerpts: the income statements, segment notes, ten-year tables, price tables and quoted sentences of the
 FY1999-FY2009 10-Ks; the ten results releases of Q3 FY2007 to Q4 FY2009 (Exhibit 99.1); the dividend, split, reorganization, separation-cost and goodwill 8-Ks; the Q3 FY2008
 10-Q. The net income sentences of the six 10-Qs and three 10-Ks of the range were compared with the releases': none changes a number. The other 8-Ks from November 2006 to
 January 2010 were read by the opening of their item text and searched for forecasts; they announce monthly retail comments, calls, directors, debt and bylaws. The company outlook pages of the
@@ -99737,8 +99737,11 @@ from 2008-12-19. In November, before the Q4 release, the year just ended stays t
   vintages hold 1998-2007, 1999-2008 and 2000-2009. A Q4 release extends the history until its 10-K (three dates in 2008, three in 2009).
 - **2001 is the company's $0.64 as printed ($0.32), 2002 its $1.51 ($0.755),** both "excluding" the special items the FY2002 10-K names (the ACN rule). At GAAP 2001 is a loss, $(0.18), and 2002 $0.61.
   The two figures are of net income, with health care in (about $0.04-0.05 a share); that difference in basis is accepted, as HAL's 2002 was.
-- **Every other year is GAAP:** 1999, 2006, 2008 and 2009 have listed one-offs and pass the one-off test and its mirror. For 2009 the company gives a per-share figure without the goodwill and separation charges for the
-  fourth quarter only ($0.23), and the charges' own $0.78 for the year; no full-year figure is printed, so none is derived and $2.06 stands.
+- **2006 is the company's $6.47 as printed ($3.235; GAAP $3.08), 2009 its $2.84 (GAAP $2.06),** by the same rule. Both are full-year figures in the results slides (Exhibit 99.3 of the 8-Ks of 2006-11-21 and 2009-11-25): 2006 is
+  income from continuing operations without a debt tender's cost and a factory closing, 2009 net income without the goodwill impairment and the voluntary separations. A second 2009 line that also takes out the Welland closing ($2.91) is not used.
+- **Every other year is GAAP.** 1999 and 2008 have listed one-offs and pass the one-off test and its mirror. Their Q4 releases and slides print a figure without the item for the quarter at most (2008's $0.89); the Q4 filings of
+  1998 to 2008 were searched, and no other year has a full-year one.
+- **Corrected on 2026-12-23,** before the 2010-2013 models were scored: 2006 and 2009 first stood at GAAP, because only the slides' outlook pages had been read. All 105 models were rebuilt: 0 classes and 0 tiers moved, nor any robustness count.
 - **Current-year EPS: the net income outlook over diluted shares** (the KMI, OKE, TRGP and VMC rule). Each release forecasts the year's consolidated GAAP net income as "about" a dollar figure; it is read over the
   diluted shares of the same release's quarter. The working brief first said such a guide is not an EPS guide; the coordinating session withdrew that before any model was built, and the other reading is measured below.
   - The Q3 FY2008 release forecasts the fourth quarter alone ("about $425 million"), so the May figure for the year stands until November.
@@ -99784,16 +99787,16 @@ from 2008-12-19. In November, before the Q4 release, the year just ended stays t
 |---|---|---|---|---|---|---|---|---|
 | 2008-01-04 to 02-08 (6) | Q4 FY07 | $4.685 | $76-90 | 16.3-19.2x (48-60) | 17x | +48% to +75% | +25.9% | CHEAP |
 | 2008-02-14 to 05-09 (13) | Q1 FY08 | $4.953 | $79-93 | 16.0-18.7x (46-59) | 17x | +45% to +70% | +20.9% | CHEAP |
-| 2008-05-15 to 08-08 (13) | Q2 FY08 | $5.005 | $65-84 | 13.0-16.7x (32-48) | 17x | +18% to +52% | +16.9% | CHEAP |
-| 2008-08-14 to 11-21 (15) | Q3 FY08 | $5.005 | $30-71 | 6.1-14.1x (0-36) | 17x | -44% to +28% | +26.9% | CHEAP |
+| 2008-05-15 to 08-08 (13) | Q2 FY08 | $5.005 | $65-84 | 13.0-16.7x (33-48) | 17x | +18% to +52% | +16.9% | CHEAP |
+| 2008-08-14 to 11-21 (15) | Q3 FY08 | $5.005 | $30-71 | 6.1-14.1x (0-38) | 17x | -44% to +28% | +26.9% | CHEAP |
 | 2008-11-28 to 2009-02-13 (12) | Q4 FY08 | $4.448 | $32-46 | 7.2-10.3x (0-4) | 17x | -35% to +3% | +13.8% | CHEAP |
-| 2009-02-19 to 05-15 (13) | Q1 FY09 | $3.540 | $26-45 | 7.2-12.7x (0-32) | 17x | -28% to +27% | -2.2% | CHEAP |
-| 2009-05-21 to 08-14 (13) | Q2 FY09 | $2.596 | $35-46 | 13.6-17.9x (35-59) | 16x | +36% to +79% | -19.2% | FAIR, CHEAP on 07-10 |
+| 2009-02-19 to 05-15 (13) | Q1 FY09 | $3.540 | $26-45 | 7.2-12.7x (0-34) | 17x | -28% to +27% | -2.2% | CHEAP |
+| 2009-05-21 to 08-14 (13) | Q2 FY09 | $2.596 | $35-46 | 13.6-17.9x (37-59) | 16x | +36% to +79% | -19.2% | FAIR, CHEAP on 07-10 |
 | 2009-08-20 to 11-20 (14) | Q3 FY09 | $2.589 | $41-51 | 15.9-19.6x (48-72) | 16x | +59% to +96% | -32.2% | RICH |
-| 2009-11-27 to 12-31 (6) | Q4 FY09 | $2.127 | $52-56 | 24.6-26.5x (80-81) | 17x | +124% to +141% | -11.8% | RICH |
+| 2009-11-27 to 12-31 (6) | Q4 FY09 | $2.127 | $52-56 | 24.6-26.5x (80-81) | 16x | +146% to +165% | -11.8% | RICH |
 
 - The turn comes from two sides: the net income outlook falls from $1.9B to $1.1B between November 2008 and May 2009, while the price rises from its March 2009 low.
-- BULL is the EPS CAGR (28.9%/yr in 2009, from 1999's $0.48) and falls to 8.4% when 1999 leaves with the FY2009 figures; with the price at 25-26x, that takes the last six dates to AVOID.
+- BULL is the EPS CAGR (28.9%/yr in 2009, from 1999's $0.48) and falls to 12.3% when 1999 leaves with the FY2009 figures; with the price at 25-26x, that takes the last six dates to AVOID.
 - XBULL is 2001-2003 (99.2%/yr) and BEAR 1999 (-76.8%/yr), then 2001 (-68.0%/yr): the decade holds two troughs, so the outer scenarios are extreme and the BEAR price is a few dollars.
 - The window prices fiscal 1999-2002 at 15-73 times small earnings, so its upper percentiles are high (the 90th 41-46x).
 - From 2009-02-19 BASE is negative while BULL and XBULL are not: the tiers stay at BUY and ACCUMULATE through dates the class calls FAIR or RICH.
@@ -99809,16 +99812,16 @@ How far each call moves the classes (`sens_de.py`; no outcome consulted):
 | the FY2009 outlook less the $300M goodwill charge from 2009-09-30 | 0 | 8 |
 | 2001 excluded, the history and the window from fiscal 2002 | 9 (FAIR to RICH) | 21 |
 | 2002 at GAAP / 2001 and 2002 less health care (derived) | 0 / 0 | 1 / 3 |
-| FY2009 without its charges ($2.84, derived) | 0 | 0 |
+| 2006 and 2009 at GAAP ($3.08, $2.06), as first built | 0 | 0 |
 | BASE with currency in / on the full-year outlook / on the latest quarter's growth | 0 / 0 / 0 | 1 / 13 / 2 |
 | a five-year / a three-year P/E window | 50 (29 CHEAP to RICH) / 49 (25 CHEAP to RICH) | 71 / 65 |
 | no net buyback in BASE | 0 | 0 |
 | lawn and turf equipment in the farm signal throughout / total revenue for equipment sales | 0 / 0 | 0 / 0 |
 | every data signal at BEAR / at XBULL | 37 / 24 | 0 / 0 |
 
-**Validation.** Verbatim 455/455. The generator asserts that the divisions add to equipment sales and to total revenue, that each year-ago quarter equals that quarter's own release, that the quarters add to the year, and that
-each year agrees between the release and the 10-K. `retro_tool run` passes on all 105; 11 dates draw a warning for the next year named in the release's own outlook (2009 five times, 2010 six). Controls: 51, none changes an earlier date, 4 inert
-(three of the Q3 FY2007 release, and the Q4 FY2007 full-year EPS, which the 10-K replaced before the first date). `leak_scan`: 0 hits, positive control 105 of 105. `forward_refs`: 0. `selftext`: 10 misses in 352 tokens, read and false (the source ids' "DR", and $3,124M,
+**Validation.** Verbatim 457/457. The generator asserts that the divisions add to equipment sales and to total revenue, that each year-ago quarter equals that quarter's own release, that the quarters add to the year, and that
+each year agrees between the release and the 10-K. `retro_tool run` passes on all 105; 11 dates draw a warning for the next year named in the release's own outlook (2009 five times, 2010 six). Controls: 55, none changes an earlier date, 4 inert
+(three of the Q3 FY2007 release, and the Q4 FY2007 full-year EPS, which the 10-K replaced before the first date). `leak_scan`: 0 hits, positive control 105 of 105. `forward_refs`: 0. `selftext`: 11 misses, read and false (the source ids' "DR", and $3,124M,
 rounded from $3,123.8M). Models of each vintage were read by eye for sentences about later filings.
 
 **Firewall** (after the build was committed, before any outcome; one cutoff at a time). 2008-01-04 has no model before it. At the 16 cutoffs above 0 files changed and 0 models hold planted text (6, 19, 21, 32, 35, 47, 50, 59, 67, 72, 78, 85, 91,
@@ -99843,7 +99846,7 @@ Same method (r2), encodings, engine, signals and thresholds as 2008-2009. The ba
 ```bash
 python3 retro/tools/edgar.py index 315189 DIR                 # then the fetch commands in gen_de_2010.py's docstring
 python3 -I retro/generators/de/gen_de_2010.py DIR             # -> retro/facts/DE.json, DIR/checklist_2010.json (--check compares)
-python3 -I retro/tools/verbatim.py DIR/checklist_2010.json    # 553/553
+python3 -I retro/tools/verbatim.py DIR/checklist_2010.json    # 551/551
 python3 retro/build_de.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31, none refused
 python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DE/201[0-3]*/ --no-index
 python3 retro/generators/de/controls_de.py --start 2010-01-01 --end 2013-12-31 --from 2009-08-01 --to 2013-12-31
@@ -99851,7 +99854,7 @@ python3 retro/generators/de/sens_de_2010.py SCRATCH
 for c in ...; do python3 retro/tools/firewall.py $c DE; done  # one at a time in a checkout; the cutoffs are named below
 ```
 
-**Filings read** (sources `DR29`-`DR62`), in scripted excerpts: the 16 results releases of Q1 FY2010 to Q4 FY2013 (Exhibit 99.1) and the forecast and reconciliation pages of their slides (99.3); the ten-year tables, income
+**Filings read** (sources `DR31`-`DR62`), in scripted excerpts: the 16 results releases of Q1 FY2010 to Q4 FY2013 (Exhibit 99.1) and the forecast and reconciliation pages of their slides (99.3); the ten-year tables, income
 statements, segment notes, price tables, impairment notes and quoted sentences of the FY2010-FY2013 10-Ks; the 8-Ks on dividends, the health care act, the wind energy and landscapes sales and the repurchase programme. The net
 income sentences of the 12 10-Qs and four 10-Ks were compared with the releases': none changes a number. The other 8-Ks were read by the opening of their item text and searched for forecasts and charges; the one on Japan (March 2011)
 says it is too early to estimate the impact. **Not read:** the rest of these filings, the retail comments (only pointed to), the calls (none is filed).
@@ -99860,13 +99863,8 @@ says it is too early to estimate the impact. **Not read:** the rest of these fil
 session. The fiscal year still ends October 31, in calendar-month quarters. Yahoo's closes equal the four year-end closes the 10-Ks print; of 48 quarterly highs and lows one is off by more than 1.2% (the high of the quarter to
 January 2013, $93.47 in the 10-K, $95.60 at Yahoo).
 
-**A correction to 2008-2009, and a seam.** The 2008-2009 part says no full-year 2009 figure without the charges is printed. That is wrong: the slides filed with the results 8-Ks (Exhibit 99.3) print two such figures, and only
-their outlook pages had been read.
-- FY2009: "Net income, as adjusted", $2.84 (GAAP $2.06), without the goodwill impairment and the voluntary separations (8-K of 2009-11-25). A second line also takes out the Welland closing ($2.91); $2.84 is used, the items the release itself names.
-- FY2006: "Income from continuing operations, excluding special items", $6.47 before the split, $3.235 after it (GAAP $3.08; 8-K of 2006-11-21).
-- By the ACN rule both replace GAAP, as 2001 and 2002 do. This range uses them from its first date (`history_company_eps` in the sheet, applied by the builder from 2010-01-01). The 105 earlier models stay as built, as the brief for
-  later ranges asks: rebuilt in scratch with both figures they move 0 classes and 0 tiers. The coordinating session was told; correcting them means dropping the one `applied_from` date and rebuilding.
-- So EPS for fiscal 2006 and 2009, the P/E percentiles and BULL step between 2009-12-31 and 2010-01-08 for that reason too. At GAAP, 12 classes of this range would differ.
+**The company's 2006 and 2009 figures.** This session found the two full-year figures in the slides ($3.235 and $2.84, described in the 2008-2009 part) and reported them; the coordinating session had the 105 earlier models corrected in
+the same branch, so both ranges stand on one basis. The 209 models of this range were built on it from the start and did not change with the correction. At GAAP, 12 classes of this range would differ, none of the first.
 
 **Encodings new in this range.**
 
@@ -99942,7 +99940,7 @@ How far each call moves the classes (`sens_de_2010.py`; no outcome consulted):
 | FY2010 at nine months plus the fourth-quarter outlook ($1,783M) from August 2010 | 8 (7 RICH to CHEAP) | 4 |
 | the May 2010 outlook without the tax charge it includes ($1,730M, derived) | 10 (9 to CHEAP) | 11 |
 | the FY2010 outlook less the $150M tax charge from 2010-03-26 | 0 | 0 |
-| 2006 and 2009 at GAAP, as in the 2008-2009 models (2009 alone gives the same) | 12 (7 RICH and 4 FAIR to CHEAP, 1 CHEAP to FAIR) | 20 |
+| 2006 and 2009 at GAAP (2009 alone gives the same) | 12 (7 RICH and 4 FAIR to CHEAP, 1 CHEAP to FAIR) | 20 |
 | 2009 at $2.91 / FY2010 without the tax charge ($4.65, derived) | 0 / 0 | 2 / 2 |
 | 2001 excluded / 2001 and 2002 excluded, history and window | 4 / 23 (19 CHEAP to FAIR) | 24 / 56 |
 | BASE with currency in / without the effect only the slides state | 2 / 0 | 10 / 0 |
@@ -99952,10 +99950,10 @@ How far each call moves the classes (`sens_de_2010.py`; no outcome consulted):
 | no net buyback in BASE / total revenue for equipment sales | 3 / 0 | 6 / 0 |
 | every data signal at BEAR / at XBULL | 98 / 3 | 0 / 0 |
 
-**Validation.** Verbatim 553/553. The generator asserts the identities of the first range, that each year-ago quarter equals that quarter's own release, that no year of a ten-year table is restated and that each full year agrees between release and
-10-K. The 105 earlier models rebuild byte for byte. `retro_tool run` passes on all 209; 25 dates draw a warning for the next year named in the release's own outlook. Controls: 94, none changes an earlier date, 5 inert (three of the Q3 FY2009
-release, the Q4 FY2009 full-year EPS and a note of September 2009, all replaced before the first date). `leak_scan`: 106 hits, read and false (the 2006 figure, public since 2006, and the sentence on the EPS basis, both also in the next
-vintage), positive control 209 of 209. `forward_refs`: 4, the company's own outlook sentences. `selftext`: 0 misses. Models of each vintage were read by eye.
+**Validation.** Verbatim 551/551. The generator asserts the identities of the first range, that each year-ago quarter equals that quarter's own release, that no year of a ten-year table is restated and that each full year agrees between release and
+10-K. The sheet's earlier facts are asserted unchanged (`BASE_SHA`). `retro_tool run` passes on all 209; 25 dates draw a warning for the next year named in the release's own outlook. Controls: @@N, none changes an earlier date, 5 inert (three of the Q3 FY2009
+release, the Q4 FY2009 full-year EPS and a note of September 2009, all replaced before the first date). `leak_scan`: 8 hits, read and false (on the eight dates when a Q4 release
+has moved the ten years, the sentence on the EPS basis, whose figures are all public, reads like the next vintage's), positive control 209 of 209. `forward_refs`: 4, the company's own outlook sentences. `selftext`: 0 misses. Models of each vintage were read by eye.
 
 **Firewall** (after the build was committed, before any outcome). At 33 cutoffs (2010-01-08, the 30 days of the range's sources, 2012-10-30 and 2014-01-01) 0 files changed and 0 models hold planted text, from 105 models before the first to 314 before the
 last. They ran in four separate worktrees, one cutoff at a time in each. Positive controls: a print, outlook and vintage planted on 2012-06-05 reach 2012-06-08 and not 2012-06-01, and a source dated after AS_OF is refused.
@@ -99964,11 +99962,11 @@ last. They ran in four separate worktrees, one cutoff at a time in each. Positiv
 
 **Judgement calls that could carry hindsight.** The session knew that Deere's earnings grew to 2013 and fell afterwards.
 - The net income outlook as current-year EPS (48 classes): the README rule, kept from the first range. In a rising market it makes the stock look cheaper than trailing earnings do.
-- The company's 2009 figure (12 classes): the existing rule, found in slides the first range had not read, and applied only from 2010.
+- The company's 2009 figure (12 classes): the existing rule, found in slides the first range had not read, and applied to both ranges.
 - The August 2010 encoding (8) and the tax charge left inside the May 2010 outlook (10): both keep the first range's readings; both alternatives give more CHEAP dates in late 2010.
 - The slides' currency effect in two outlooks (0), and DURABLE without the 10-K saying so (label only).
 
-**Extending to 2014 and later.** Write the next generator the same way (a new `BASE_SHA`, the cut on `applied_from` kept). Check: whether the slides print a full-year figure without one-offs for any year; the outlook's currency effect in the slides where the
+**Extending to 2014 and later.** Write the next generator the same way (a new `BASE_SHA`). Check: whether the slides print a full-year figure without one-offs for any year; the outlook's currency effect in the slides where the
 release has none; the equity stake in the landscapes business; the fiscal calendar; one-offs and tax charges, each year by the test and its mirror; themes from 2015. 2009 leaves the ten years with the FY2019 figures and 2006 with the FY2016 ones.
 
 <!-- end of DE -->

@@ -17,11 +17,14 @@ exec(compile(_h, os.path.join(HERE, "sens_de.py"), "exec"))
 
 def company(f, y, printed):
     """Year y's figure without one-offs replaced by 'printed', on the printed basis, in every vintage that holds the year."""
-    for d in [f["history_company_eps"]["eps_detail"]] + [v["eps_detail"] for v in f["history_vintages"]]:
+    for d in [v["eps_detail"] for v in f["history_vintages"]]:
         if y in d and d[y]["basis"] != "GAAP":
             d[y]["printed"] = printed
     for v in f["history_vintages"]:
         v["eps_normalized"] = {k: round(d["printed"] / d["divided_by"], 4) for k, d in v["eps_detail"].items()}
+    for p in f["prints"]:
+        if p.get("fy_actual", {}).get("eps_source") and str(p["fy"]) == y:
+            p["fy_actual"]["eps_normalized"] = printed
 
 
 def gaap(f, y):
@@ -64,7 +67,6 @@ def shares(f):
 
 def drop(f, last):
     start(f, last + 1)
-    f["history_company_eps"]["normalization"] = "variant"
 
 
 ps = [p["quarter"] for p in facts0["prints"]]
@@ -83,7 +85,7 @@ V = [
     ("FY2010 at nine months plus the fourth-quarter outlook ($1,783M) from August 2010", FW(lambda f: ni(f, "Q3 FY10 release", 1783)), engine0, [], None),
     ("the FY2010 outlook less the $150M tax charge from 2010-03-26", FW(healthcare), engine0, LATE, None),
     ("the May 2010 outlook without the $130M tax charge it includes ($1,730M)", FW(lambda f: ni(f, "Q2 FY10 release", 1730)), engine0, [], None),
-    ("2006 and 2009 at GAAP ($3.08, $2.06), as in the 2008-2009 models", FW(lambda f: (gaap(f, "2006"), gaap(f, "2009"))), engine0, [], None),
+    ("2006 and 2009 at GAAP ($3.08, $2.06)", FW(lambda f: (gaap(f, "2006"), gaap(f, "2009"))), engine0, [], None),
     ("2009 alone at GAAP", FW(lambda f: gaap(f, "2009")), engine0, [], None),
     ("2009 at $2.91, the Welland closing out too", FW(lambda f: company(f, "2009", 2.91)), engine0, [], None),
     ("FY2010 without the tax charge ($4.65, derived)", FW(lambda f: set_eps(f, "2010", 4.65)), engine0, [], None),

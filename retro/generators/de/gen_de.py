@@ -74,6 +74,8 @@ SRC = {
     "DR26": ("0001104659-09-056843", "eightk", "goodwill impairment (8-K, Item 2.06)", "a goodwill charge outside the company's net income outlook"),
     "DR27": ("0001104659-09-066992", "eightk", "Q4 and full-year FY2009 results (8-K, Exhibit 99.1)", "the Q4 FY2009 print, the FY2009 figures and the FY2010 outlook", True),
     "DR28": ("0001104659-09-070344", "tenk", "FY2009 Form 10-K", "the FY2009 history vintage: 2000-2009; the business and demand sentences"),
+    "DR29": ("0001104659-06-076798", "eightk", "Q4 and full-year FY2006 results slides (8-K, Exhibit 99.3)", "2006 EPS without special items", "EX-99.3"),
+    "DR30": ("0001104659-09-066992", "eightk", "Q4 and full-year FY2009 results slides (8-K, Exhibit 99.3)", "2009 EPS without the goodwill impairment and voluntary separations", "EX-99.3"),
 }
 ROWS_FILE = {"0000912057-00-002143"}      # tagged HTML inside a text submission: read its rows
 FILE, TXT, ROWS, CHECK = {}, {}, {}, {}
@@ -83,7 +85,7 @@ def load(sid):
     if sid in TXT:
         return sid
     acc, folder = SRC[sid][:2]
-    pat = "EX-99.1__*" if SRC[sid][4:] else {"tenk": "10-K*__*", "tenq": "10-Q__*", "eightk": "8-K__*"}[folder]
+    pat = (SRC[sid][4] if isinstance(SRC[sid][4], str) else "EX-99.1") + "__*" if SRC[sid][4:] else {"tenk": "10-K*__*", "tenq": "10-Q__*", "eightk": "8-K__*"}[folder]
     fs = [f for f in glob.glob(os.path.join(DIR, folder, acc, pat)) if not f.endswith(".htm")]
     if len(fs) == 2:                           # a plain-text or an old tagged filing: the document itself, or its rows where they are complete
         fs = [f for f in fs if f.endswith(".rows.txt") == (acc in ROWS_FILE)]
@@ -179,8 +181,9 @@ for sid, (acc, folder, title, supports, *_) in SRC.items():
         else:
             how += ", before the open" if (t.hour, t.minute) < (9, 30) else ", before the close"
             assert day in PX, (sid, day, "not a trading day")
+    doc = os.path.basename(FILE[load(sid)]).split("__")[1].replace(".rows.txt", ".htm") if _ and isinstance(_[0], str) else r[4]      # the slides by their own document
     SOURCES[sid] = {"published": day, "filed": how, "title": f"Deere & Company, {title} (accession {acc})",
-                    "url": f"https://www.sec.gov/Archives/edgar/data/315189/{acc.replace('-', '')}/{r[4]}" if r[4] else
+                    "url": f"https://www.sec.gov/Archives/edgar/data/315189/{acc.replace('-', '')}/{doc}" if doc else
                            f"https://www.sec.gov/Archives/edgar/data/315189/{acc}.txt", "supports": supports}
 pub = lambda sid: SOURCES[sid]["published"]
 f_ = lambda sid: 2 if pub(sid) < SPLIT else 1
@@ -199,12 +202,29 @@ for sid, last in TEN_K.items():
     need(sid, "Adjusted for two-for-one stock split")
     TEN[sid] = {last - i: dict(rev=rev[i], ns=ns[i], eps=eps[i], net=net[i], sh=sh[i]) for i in range(10)}
 
-# ── the company's own per-share figures without special items: 2001 and 2002 (FY2002 10-K, printed before the split) ──
+# ── the company's own per-share figures without special items: 2001 and 2002 (FY2002 10-K) and 2006 (slides of the Q4 FY2006 release), printed before the
+#    split, and 2009 (slides of the Q4 FY2009 release). Corrected on 2026-12-23: 2006 and 2009 stood at GAAP, the slides' reconciliations not having been read ──
 need("DR3", "Excluding these special items, income for the year was $153 million, or $.64 per")
 need("DR4", "Excluding these special items, income for 2001 was $153 million, or $.64 per share diluted")
 need("DR4", "Special charges of $46 million, or $.18 per share diluted, in 2002 and $217 million, or $.91 per share diluted, in 2001, had a negative impact on the results for both years.")
 need("DR4", "Excluding these costs, income in 2002 more than doubled to $365 million, or $1.51 per share diluted, compared with income of $153 million, or $.64 per share diluted, in 2001.")
-CO = {2001: ("DR4", 0.64, -0.27), 2002: ("DR4", 1.51, 1.33)}
+need("DR29", "Income from continuing operations 1,453.2 6.16 Other special items: Expenses related to tender offer for debt securities 44.2 0.19 Expenses related to Woodstock factory closing 27.6 0.12 "
+             "Income from continuing operations, excluding special items $1,525.0 $6.47")
+need("DR30", "Net income / (loss), as reported $ (222.8) $ (0.53) $ 873.5 $ 2.06 Expenses related to: Goodwill impairment 274.2 0.65 274.2 0.65 Voluntary employee-separation program 47.6 0.11 57.6 0.13 "
+             "Net income, as adjusted $ 99.0 $ 0.23 $ 1,205.3 $ 2.84")
+CO = {2001: ("DR4", 0.64, -0.27), 2002: ("DR4", 1.51, 1.33), 2006: ("DR29", 6.47, 6.16), 2009: ("DR30", 2.84, 2.06)}
+CO_BASIS = {2006: "income from continuing operations without special items, as the company published it",
+            2009: "net income without the goodwill impairment and voluntary separations, as the company published it"}
+CO_TXT = {"2001": "2001 ($0.32; $(0.18) with them)", "2002": "2002 ($0.755; $0.61)", "2006": "2006 ($3.235; $3.08)", "2009": "2009 ($2.84; $2.06)"}
+
+
+def normalization(years):
+    c = [CO_TXT[y] for y in CO_TXT if y in years]
+    return ("GAAP diluted EPS from continuing operations, but " + ", ".join(c[:-1]) + " and " + c[-1] + " are the company's own figures without special items, "
+            "those printed before the 2-for-1 split of December 2007 halved")
+
+
+co_sources = lambda de: sorted({de[y]["source"] for y in CO_TXT if y in de}, key=lambda s: int(s[2:]))
 
 # the years kept at GAAP: the largest one-off items their filings list ($M after tax), against income from continuing operations
 need("DR13", "In 2006, the Company also had special charges of $44 million after-tax")
@@ -216,12 +236,12 @@ ONE_OFF = {"1999": ("DR3", -44, 239, "early-retirement costs, $68M before tax (a
            "2008": ("DR20", -31, 2053, "the closing of the Welland factory"), "2009": ("DR28", -332, 873, "a goodwill impairment and voluntary separations")}
 for y, (_, c, i, _) in ONE_OFF.items():           # reported EPS neither under half nor over double the year's EPS without the items
     assert 0.5 < i / (i - c) < 2, (y, i / (i - c))
-for sid in ("DR27", "DR28"):                      # no filing of the range publishes 2009 per share without them
+for sid in ("DR27", "DR28"):                      # the release and the 10-K do not print 2009 per share without them; the slides do (CO)
     assert not re.search(r"\$ ?2\.8[345] per|[Ee]xcluding these (?:items|charges|expenses)[^.]{0,60}(?:year|2009)", TXT[load(sid)]), sid
 
 
 def history(sid):
-    """The ten fiscal years of the 10-K's own table; 2001 and 2002 at the company's figures without special items."""
+    """The ten fiscal years of the 10-K's own table; 2001, 2002, 2006 and 2009 at the company's figures without special items."""
     eps, de, ds = {}, {}, {}
     for y in sorted(TEN[sid]):
         d = TEN[sid][y]
@@ -230,7 +250,7 @@ def history(sid):
             c, v, g = CO[y]
             eps[str(y)] = r4(v / f_(c))
             de[str(y)] = {"printed": v, "source": c, "divided_by": f_(c), "gaap": d["eps"], "gaap_net": d["net"], "gaap_source": sid, "gaap_in_that_filing": g,
-                          "basis": "net income without special items, as the company published it"}
+                          "basis": CO_BASIS.get(y, "net income without special items, as the company published it")}
         else:
             eps[str(y)] = d["eps"]
             de[str(y)] = {"printed": d["eps"], "source": sid, "divided_by": 1, "gaap": d["eps"], "gaap_net": d["net"], "gaap_source": sid, "basis": "GAAP"}
@@ -302,7 +322,7 @@ need("DR23", "Voluntary employee separations related to the new organizational s
 need("DR25", "Voluntary employee separations related to the new organizational structure resulted in pretax charges of $16 million in the third quarter and will be approximately $85 million in the fourth quarter.")
 QEND = {1: "January 31", 2: "April 30", 3: "July 31", 4: "October 31"}
 QN = {1: "First", 2: "Second", 3: "Third", 4: "Fourth"}
-out, by, FYT = [], {}, {}
+out, by, FYT, fy_gaap = [], {}, {}, {}
 for qn, sid in RELEASES:
     q, fy = int(qn[1]), 2000 + int(qn[-2:])
     s = sec(sid, rf"^(?:{QN[q]} Quarter(?: and)? {fy} Press Release|{QN[q]} Quarter (?:and )?.*Press Release)", 0, r"^STATEMENT OF CONSOLIDATED INCOME")
@@ -366,13 +386,14 @@ for qn, sid in RELEASES:
         yt, yp, yx = row(y, "Total", 2), row(y, PT, 2), row(y, r"Provision for income taxes", 2)
         ye = row(y, "Continuing operations", 2, r"^Diluted:?$")[0] if sid == "DR12" else row(y, r"(?:Net income(?: \(loss\))? ?[-–—] ?diluted|Diluted)", 2, "^Per Share Data")[0]
         ys = row(y, "Diluted", 2, r"^Average Shares Outstanding")
+        fy_gaap[str(fy)] = r4(ye / f)
         ytd = [x for x in out if x["fy"] == fy]
         if len(ytd) == 3:
             assert abs(sum(x["raw"]["ns_m"] for x in ytd) + ns[0] - ns[2]) <= 1.5 and abs(sum(x["raw"]["rev_m"] for x in ytd) + tot[0] - yt[0]) < 0.3, (qn, "quarters")
         gr = [[AG_N, v[2], pct(v[3], v[2])] for AG_N, v in ((p["ag_label"], ag), ("Commercial and consumer", cc), ("Construction and forestry", cf), ("Credit", cr), ("Other", ot)) if v[2]]
-        p["fy_actual"] = {"fy": fy, "fy_label": f"FY{fy % 100:02d}", "eps_normalized": r4(ye / f), "revenue_usd_b": r4(rv[2] / 1000), "diluted_shares_m": round(ys[0] * f, 1), "sales_growth": pct(rv[3], rv[2]),
+        p["fy_actual"] = {"fy": fy, "fy_label": f"FY{fy % 100:02d}", "eps_normalized": CO[fy][1] if fy in CO else r4(ye / f), "revenue_usd_b": r4(rv[2] / 1000), "diluted_shares_m": round(ys[0] * f, 1), "sales_growth": pct(rv[3], rv[2]),
                           "equipment_sales_b": r4(ns[2] / 1000), "pretax_margin": round(yp[0] / yt[0] * 100, 2), "pretax_margin_note": f"income of the consolidated group before income taxes, ${yp[0]:,.0f}M on ${yt[0]:,.0f}M of net sales and revenues",
-                          "tax_rate": r4(yx[0] / yp[0]), "tax_note": f"${yx[0]:,.0f}M on the same income", "groups": gr, "groups_basis": f"FY{fy % 100:02d} net sales and revenues by line, $M ({sid})"}
+                          **({"eps_source": CO[fy][0], "eps_note": f"without the goodwill impairment and voluntary separations (${ye:.2f} with them)"} if fy in CO else {}), "tax_rate": r4(yx[0] / yp[0]), "tax_note": f"${yx[0]:,.0f}M on the same income", "groups": gr, "groups_basis": f"FY{fy % 100:02d} net sales and revenues by line, $M ({sid})"}
     by[qn] = p
     out.append(p)
 
@@ -442,13 +463,11 @@ for sid, y in TEN_K.items():
     assert abs(sum(v[0] for _, v in gr) - TEN[sid][y]["rev"]) <= 1 and abs(ns[0] - TEN[sid][y]["ns"]) <= 1, (sid, gr)
     ws = [need(sid, w) for w in WHY[sid][1:]]
     why = "DURABLE: no 10-K read to date calls the business cyclical; the FY%d Form 10-K says '%s' and '%s'" % (y, ws[0].rstrip("."), ws[1].rstrip("."))
-    kept = [k for k in ("2001", "2002") if k in eps]
-    VINT.append({"published": pub(sid), "doc": SRC[sid][2], "sources": [sid, "DR4"], "fy_label": f"FY{y % 100:02d}", "company": "Deere & Company", "exchange": "NYSE", "symbol": "DE",
+    VINT.append({"published": pub(sid), "doc": SRC[sid][2], "sources": [sid] + co_sources(de), "fy_label": f"FY{y % 100:02d}", "company": "Deere & Company", "exchange": "NYSE", "symbol": "DE",
                  "business_line": "agricultural, turf and construction equipment, with a finance arm" if y == 2009 else "agricultural, lawn and construction equipment, with a finance arm",
                  "eps_normalized": eps, "revenue_usd_b": rev, "diluted_shares_m": sh, "eps_detail": de, "shares_detail": ds, "equipment_sales_b": r4(ns[0] / 1000),
-                 "normalization": ("GAAP diluted EPS from continuing operations, but 2001 ($0.32; $(0.18) with them) and 2002 ($0.755; $0.61) are the company's own figures without special items, printed as "
-                                   "$0.64 and $1.51 before the 2-for-1 split of December 2007 and halved") if kept else "",
-                 "one_off_test": {k: {"source": x[0], "item_m": x[1], "income_m": x[2], "note": x[3]} for k, x in ONE_OFF.items() if k in eps and int(k) <= y},
+                 "normalization": normalization(eps),
+                 "one_off_test": {k: {"source": x[0], "item_m": x[1], "income_m": x[2], "note": x[3]} for k, x in ONE_OFF.items() if k in eps and int(k) <= y and int(k) not in CO},
                  "prev_fy_sales_growth": pct(TEN[sid][y - 1]["rev"], TEN[sid][y]["rev"]), "prev_fy_pretax_margin": round(pt[0] / rv[0] * 100, 2),
                  "prev_fy_pretax_margin_note": f"income of the consolidated group before income taxes, ${pt[0]:,.0f}M on ${rv[0]:,.0f}M of net sales and revenues",
                  "tax_rate": r4(tx[0] / pt[0]), "tax_note": f"${tx[0]:,.0f}M on the same income ({sid})", "why": why,
@@ -458,7 +477,7 @@ for p in out:                                        # the full year of a Q4 rel
         a = p["fy_actual"]
         v = next(v for v in VINT if v["fy_label"] == a["fy_label"])
         y = str(a["fy"])
-        assert v["revenue_usd_b"][y] == a["revenue_usd_b"] and abs(v["eps_normalized"][y] - a["eps_normalized"]) < 0.0051 and v["diluted_shares_m"][y] == a["diluted_shares_m"], (y, a)
+        assert abs(fy_gaap[y] - v["eps_detail"][y]["gaap"]) < 0.0051 and v["revenue_usd_b"][y] == a["revenue_usd_b"] and abs(v["eps_normalized"][y] - a["eps_normalized"]) < 0.0051 and v["diluted_shares_m"][y] == a["diluted_shares_m"], (y, a)
         assert v["prev_fy_pretax_margin"] == a["pretax_margin"] and v["tax_rate"] == a["tax_rate"] and v["groups"] == a["groups"] and v["equipment_sales_b"] == a["equipment_sales_b"], (y, v["groups"], a["groups"])
 
 # ── prices: the quarterly highs and lows the 10-Ks print (fiscal quarters), against Yahoo's; before the split, halved ──
