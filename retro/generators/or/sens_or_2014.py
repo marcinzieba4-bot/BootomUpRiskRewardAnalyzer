@@ -102,12 +102,12 @@ for p in f["prints"]:
                  eps_prior=3.59, eps_pct=8.1)
 V["second half of 2017 against 2016 as published (The Body Shop in)"] = (f, engine0, B)
 f = copy.deepcopy(facts0)
-gone = {k for k, x in f["sources"].items() if x["published"] >= "2014-01-01" and "reprinted" in x["title"]}
-assert len(gone) == 3
+gone = {k for k, x in f["sources"].items() if x["published"] >= "2017-07-01" and "reprinted" in x["title"]}      # without February's the dates to 18 April have no print
+assert len(gone) == 2
 for k in ("prints", "guides", "dividends", "notes"):
     f[k] = [x for x in f[k] if x["source"] not in gone]
 f["history_vintages"] = [v for v in f["history_vintages"] if v["published"] != "2017-07-27"]
-V["the three reprinted releases of 2017 left out"] = (f, engine0, B)
+V["the reprinted releases of July and November 2017 left out"] = (f, engine0, B)
 f = copy.deepcopy(facts0)                    # the 48.5M shares cancelled on 8 July 2014 taken off the EPS at once: the company's own "over 5%"
 for v in f["history_vintages"]:
     if v["published"] == "2014-07-31":
