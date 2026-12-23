@@ -5153,12 +5153,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   NOT (in progress)
 <!-- NOT notes end -->
 <!-- RHO notes start -->
-  RHO (Roche Holding Ltd, the bearer share on SIX, Yahoo RO.SW, francs): 2008-2009, 79 dates built, 26 refused (README "RHO", `gen_rho.py`, `build_rho.py`). No SEC reports: KU Leuven's copies
+  RHO (Roche Holding Ltd, the bearer share on SIX, Yahoo RO.SW, francs): 2008-2013. 2008-2009: 79 dates built, 26 refused (README "RHO", `gen_rho.py`, `build_rho.py`). No SEC reports: KU Leuven's copies
   of the annual reports, reprinted releases (worldpharmanews.com, pharmanews.eu, swiss-press.com), two files of assets.cwp.roche.com, tender offer exhibits on EDGAR. Never assets.roche.com (ai-train=no),
   annualreports.com's PDFs or yumpu.com. Refused: 2008-04-18 to 07-18 (Q1 2008 sales not reached) and 2009-07-24 to 10-09 (H1 2009 results not reached); the gate is `unreached_prints` in the sheet.
   EPS is diluted before the one-offs the company lists, amortisation kept: CHF 9.03, 11.16, 10.28 for 2006-2008, ten years back to 1997; Core EPS is not used. BASE is the latest growth in local currencies,
   for the months of the year so far, as every outlook is words. Results stand at the last ones reached, named so. CHEAP and BUY on all 79; no single call moves a class, a three-year window with every
   signal at BEAR and BASE at 0% moves 34. The bearer share's premium over the non-voting line (55% to 82% in 1997-2002) lifts the medians. Yahoo scales closes before 2000-06-08 by 0.97275 (Givaudan) without
   listing it, and repeats closes on holidays: `load_series` in the builder corrects both.
-  Next (2010-2013): the 2009 report (KU Leuven), exceptional items of 2009, minority interests gone, CLOUD from 2012-10-30, IAS 19 restating 2012.
+  2010-2013: 209 dates, none refused (README "RHO 2010-2013", `gen_rho_2010.py`). The company drops EPS "before exceptional items" after 2009: EPS is Core EPS with the amortisation column of its own table put back,
+  CHF 11.81, 12.30, 11.90, 13.21 for 2009-2012; 2012 restated to 13.08 on 2013-03-21 (IAS 19). CLOUD read, does not apply. CHEAP on all 209, BUY on 208. The class rests on the ten-year window: a five-year one moves 100
+  dates, EPS as reported 34, the non-voting line 12, impairments kept 7. New sources: vanslingerlandt.com (finance reports), marktpuls.ch, assets.cwp.roche.com/imported/en/med-cor-DATE-e.pdf (from 2011, figures only).
+  Next (2014-2017): the 2013 report and release of 2014-01-30, InterMune, the 2015 themes; README, end of the RHO section.
 <!-- RHO notes end -->

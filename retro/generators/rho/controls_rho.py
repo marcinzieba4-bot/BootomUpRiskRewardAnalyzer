@@ -6,7 +6,8 @@ does (a fact that changes nothing is 'inert').
     python3 retro/generators/rho/controls_rho.py [--from 2006-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
 
 Each print's operating profit is raised CHF 100M (its margins re-derived; H1 2008, a stated margin, by one point) and its local-currency growth lowered 5
-points; each vintage's last-year EPS is raised 0.01; each outlook's words and each dated note are replaced; each dividend is set to 9.99.
+points; each vintage's last-year EPS is raised 0.01; each outlook's words, each dated note and each theme reading are replaced; each dividend is set to 9.99.
+2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31.
 The last part also asserts that every weekly date behind a print that was not reached is refused.
 PART=k/n runs every nth control (independent parts, so they can run side by side).
 """
