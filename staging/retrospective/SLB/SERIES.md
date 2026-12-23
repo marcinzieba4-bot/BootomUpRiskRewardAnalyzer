@@ -527,3 +527,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $62.09 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.25 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -30.7% | -53.2pp | -37.6% | ✓ |
 | 2017-12-22 | $67.44 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.6% | -59.5pp | -42.5% | ✓ |
 | 2017-12-29 | $67.39 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -34.7% | -59.7pp | -42.3% | ✓ |
+| 2018-01-05 | $73.60 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -39.5% | -61.3pp | -47.1% | ✓ |
+| 2018-01-12 | $77.97 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.8% | -64.8pp | -50.1% | ✓ |
+| 2018-01-19 | $76.42 | Schlumberger Limited, Q4 and full-year 2017 results | 2.85 | -1.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -44.6% | -66.8pp | -49.2% | ✓ |
+| 2018-01-26 | $77.61 | Schlumberger Limited, Q4 and full-year 2017 results | 2.85 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -48.8% | -67.2pp | -50.1% | ✓ |
+| 2018-02-02 | $73.69 | Schlumberger Limited, Q4 and full-year 2017 results | 2.85 | -0.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -49.1% | -69.8pp | -47.8% | ✓ |
+| 2018-02-09 | $65.19 | Schlumberger Limited, Q4 and full-year 2017 results | 2.85 | -0.66 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.8% | -73.0pp | -41.2% | ✓ |
+| 2018-02-16 | $66.28 | Schlumberger Limited, Q4 and full-year 2017 results | 2.85 | -0.68 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -42.0% | -69.6pp | -42.5% | ✓ |
+| 2018-02-23 | $66.50 | Schlumberger Limited, Q4 and full-year 2017 results | 2.85 | -0.68 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.8% | -69.1pp | -43.0% | ✓ |
+| 2018-03-02 | $65.47 | Schlumberger Limited, Q4 and full-year 2017 results | 2.85 | -0.66 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -51.4% | -70.3pp | -42.6% | ✓ |
+| 2018-03-09 | $68.78 | Schlumberger Limited, Q4 and full-year 2017 results | 2.85 | -0.73 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -69.0% | -71.2pp | -45.9% | ✓ |
+| 2018-03-16 | $66.10 | Schlumberger Limited, Q4 and full-year 2017 results | 2.85 | -0.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -72.1% | -63.1pp | -44.5% | ✓ |
+| 2018-03-23 | $64.14 | Schlumberger Limited, Q4 and full-year 2017 results | 2.85 | -0.62 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -73.8% | -64.4pp | -43.8% | ✓ |
+| 2018-03-29 | $64.78 | Schlumberger Limited, Q4 and full-year 2017 results | 2.85 | -0.64 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -72.6% | -73.1pp | -45.1% | ✓ |
+| 2018-04-06 | $64.36 | Schlumberger Limited, Q4 and full-year 2017 results | 2.85 | -0.62 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -69.4% | -75.7pp | -45.8% | ✓ |
+| 2018-04-13 | $67.95 | Schlumberger Limited, Q4 and full-year 2017 results | 2.85 | -0.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -70.6% | -78.8pp | -49.4% | ✓ |
+| 2018-04-20 | $69.23 | Schlumberger Limited, Q1 2018 results | 2.40 | -1.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -72.3% | -82.0pp | -51.2% | ✓ |
+| 2018-04-27 | $69.08 | Schlumberger Limited, Q1 2018 results | 2.40 | -1.19 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -71.0% | -82.8pp | -51.9% | ✓ |
+| 2018-05-04 | $68.79 | Schlumberger Limited, Q1 2018 results | 2.40 | -1.18 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -70.6% | -81.3pp | -52.4% | ✓ |
+| 2018-05-11 | $71.08 | Schlumberger Limited, Q1 2018 results | 2.40 | -1.24 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -69.9% | -81.2pp | -54.6% | ✓ |
+| 2018-05-18 | $74.29 | Schlumberger Limited, Q1 2018 results | 2.40 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -70.5% | -83.2pp | -57.2% | ✓ |
+| 2018-05-25 | $68.60 | Schlumberger Limited, Q1 2018 results | 2.40 | -1.18 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -68.5% | -81.2pp | -54.1% | ✓ |
+| 2018-06-01 | $68.96 | Schlumberger Limited, Q1 2018 results | 2.40 | -1.18 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -67.5% | -83.2pp | -54.8% | ✓ |
+| 2018-06-08 | $69.43 | Schlumberger Limited, Q1 2018 results | 2.40 | -1.19 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -60.7% | -80.9pp | -55.6% | ✓ |
+| 2018-06-15 | $66.83 | Schlumberger Limited, Q1 2018 results | 2.40 | -1.13 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -65.7% | -80.0pp | -54.3% | ✓ |
+| 2018-06-22 | $66.58 | Schlumberger Limited, Q1 2018 results | 2.40 | -1.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -64.8% | -81.9pp | -54.7% | ✓ |
+| 2018-06-29 | $67.03 | Schlumberger Limited, Q1 2018 results | 2.40 | -1.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -67.7% | -84.1pp | -55.6% | ✓ |
+| 2018-07-06 | $67.03 | Schlumberger Limited, Q1 2018 results | 2.40 | -0.97 | 6.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -66.6% | -85.8pp | -56.1% | ✓ |
+| 2018-07-13 | $68.08 | Schlumberger Limited, Q1 2018 results | 2.40 | -0.99 | 6.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -69.1% | -85.7pp | -57.4% | ✓ |
+| 2018-07-20 | $66.09 | Schlumberger Limited, Q2 2018 results | 2.20 | -1.20 | 7.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -66.6% | -86.6pp | -56.8% | ✓ |
+| 2018-07-27 | $67.04 | Schlumberger Limited, Q2 2018 results | 2.20 | -1.22 | 7.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -65.2% | -84.1pp | -58.0% | ✓ |
+| 2018-08-03 | $65.89 | Schlumberger Limited, Q2 2018 results | 2.20 | -1.19 | 6.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -66.1% | -86.0pp | -57.9% | ✓ |
+| 2018-08-10 | $66.04 | Schlumberger Limited, Q2 2018 results | 2.20 | -1.19 | 6.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -63.9% | -86.3pp | -58.4% | ✓ |
+| 2018-08-17 | $62.83 | Schlumberger Limited, Q2 2018 results | 2.20 | -1.08 | 4.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -62.4% | -84.8pp | -56.7% | ✓ |
+| 2018-08-24 | $65.25 | Schlumberger Limited, Q2 2018 results | 2.20 | -1.15 | 5.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -64.5% | -87.6pp | -58.7% | ✓ |
+| 2018-08-31 | $63.16 | Schlumberger Limited, Q2 2018 results | 2.20 | -1.08 | 4.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -63.5% | -88.1pp | -57.7% | ✓ |
+| 2018-09-07 | $59.70 | Schlumberger Limited, Q2 2018 results | 2.20 | -0.94 | 3.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -62.2% | -85.2pp | -55.7% | ✓ |
+| 2018-09-14 | $61.23 | Schlumberger Limited, Q2 2018 results | 2.20 | -1.00 | 3.69x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -65.2% | -85.4pp | -57.4% | ✓ |
+| 2018-09-21 | $61.13 | Schlumberger Limited, Q2 2018 results | 2.20 | -0.99 | 3.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -66.4% | -82.2pp | -58.0% | ✓ |
+| 2018-09-28 | $60.92 | Schlumberger Limited, Q2 2018 results | 2.20 | -0.99 | 3.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -67.7% | -86.5pp | -58.5% | ✓ |
+| 2018-10-05 | $63.00 | Schlumberger Limited, Q2 2018 results | 2.20 | -1.07 | 4.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -69.3% | -91.3pp | -60.4% | ✓ |
+| 2018-10-12 | $59.33 | Schlumberger Limited, Q2 2018 results | 2.20 | -0.93 | 3.19x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -67.4% | -99.1pp | -58.4% | ✓ |
+| 2018-10-19 | $58.47 | Schlumberger Limited, Q3 2018 results | 2.20 | -1.07 | 4.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -68.8% | -96.6pp | -58.4% | ✓ |
+| 2018-10-26 | $52.90 | Schlumberger Limited, Q3 2018 results | 2.20 | -0.86 | 2.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -65.2% | -97.3pp | -54.7% | ✓ |
+| 2018-11-02 | $51.40 | Schlumberger Limited, Q3 2018 results | 2.20 | -0.78 | 2.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -63.4% | -88.9pp | -54.2% | ✓ |
+| 2018-11-09 | $50.40 | Schlumberger Limited, Q3 2018 results | 2.20 | -0.71 | 2.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -57.3% | -89.0pp | -54.0% | ✓ |
+| 2018-11-16 | $48.22 | Schlumberger Limited, Q3 2018 results | 2.20 | -0.62 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -51.7% | -88.2pp | -52.7% | ✓ |
+| 2018-11-23 | $46.37 | Schlumberger Limited, Q3 2018 results | 2.20 | -0.45 | 1.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -46.4% | -86.4pp | -51.4% | ✓ |
+| 2018-11-30 | $45.10 | Schlumberger Limited, Q3 2018 results | 2.20 | -0.41 | 1.63x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -46.7% | -82.1pp | -50.6% | ✗ |
+| 2018-12-07 | $43.04 | Schlumberger Limited, Q3 2018 results | 2.20 | -0.34 | 1.43x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -40.3% | -84.5pp | -48.9% | ✗ |
+| 2018-12-14 | $39.10 | Schlumberger Limited, Q3 2018 results | 2.20 | -0.19 | 1.13x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -35.9% | -80.2pp | -44.5% | ✗ |
+| 2018-12-21 | $35.70 | Schlumberger Limited, Q3 2018 results | 2.20 | -0.04 | 0.93x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -30.9% | -88.5pp | -40.1% | ✗ |
+| 2018-12-28 | $36.60 | Schlumberger Limited, Q3 2018 results | 2.20 | -0.09 | 0.98x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -33.2% | -88.0pp | -42.4% | ✗ |
+| 2019-01-04 | $39.09 | Schlumberger Limited, Q3 2018 results | 2.20 | -0.19 | 1.13x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -36.5% | -87.1pp | -46.8% | ✗ |
+| 2019-01-11 | $41.74 | Schlumberger Limited, Q3 2018 results | 2.20 | -0.30 | 1.32x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -33.2% | -83.8pp | -51.0% | ✗ |
+| 2019-01-18 | $44.73 | Schlumberger Limited, Q4 and full-year 2018 results | 2.00 | -0.77 | 2.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -37.9% | -83.1pp | -54.9% | ✓ |
+| 2019-01-25 | $45.00 | Schlumberger Limited, Q4 and full-year 2018 results | 2.00 | -0.78 | 2.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -40.9% | -89.7pp | -55.5% | ✓ |
+| 2019-02-01 | $44.56 | Schlumberger Limited, Q4 and full-year 2018 results | 2.00 | -0.76 | 2.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -43.8% | -87.3pp | -55.6% | ✓ |
+| 2019-02-08 | $42.78 | Schlumberger Limited, Q4 and full-year 2018 results | 2.00 | -0.69 | 1.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -32.5% | -81.1pp | -54.2% | ✓ |
+| 2019-02-15 | $44.95 | Schlumberger Limited, Q4 and full-year 2018 results | 2.00 | -0.78 | 2.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -35.2% | -80.8pp | -56.8% | ✓ |
+| 2019-02-22 | $44.36 | Schlumberger Limited, Q4 and full-year 2018 results | 2.00 | -0.74 | 2.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -32.3% | -75.0pp | -56.5% | ✓ |
+| 2019-03-01 | $45.19 | Schlumberger Limited, Q4 and full-year 2018 results | 2.00 | -0.78 | 2.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -30.9% | -73.9pp | -57.3% | ✓ |
+| 2019-03-08 | $41.29 | Schlumberger Limited, Q4 and full-year 2018 results | 2.00 | -0.61 | 1.69x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -22.0% | -65.2pp | -53.1% | ✓ |
+| 2019-03-15 | $42.39 | Schlumberger Limited, Q4 and full-year 2018 results | 2.00 | -0.66 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -25.4% | -69.9pp | -53.7% | ✓ |
+| 2019-03-22 | $42.47 | Schlumberger Limited, Q4 and full-year 2018 results | 2.00 | -0.66 | 1.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -29.0% | -73.7pp | -53.2% | ✓ |
+| 2019-03-29 | $43.57 | Schlumberger Limited, Q4 and full-year 2018 results | 2.00 | -0.71 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -30.7% | -74.8pp | -53.7% | ✓ |
+| 2019-04-05 | $45.00 | Schlumberger Limited, Q4 and full-year 2018 results | 2.00 | -0.77 | 2.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -33.2% | -78.0pp | -54.6% | ✓ |
+| 2019-04-12 | $45.65 | Schlumberger Limited, Q4 and full-year 2018 results | 2.00 | -0.80 | 2.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -36.4% | -82.2pp | -54.9% | ✓ |
+| 2019-04-18 | $45.56 | Schlumberger Limited, Q1 2019 results | 2.00 | -0.79 | 2.31x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -36.8% | -84.6pp | -54.3% | ✓ |
+| 2019-04-26 | $43.30 | Schlumberger Limited, Q1 2019 results | 2.00 | -0.68 | 1.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -33.3% | -79.5pp | -51.4% | ✓ |
+| 2019-05-03 | $41.28 | Schlumberger Limited, Q1 2019 results | 2.00 | -0.60 | 1.68x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -25.6% | -71.7pp | -48.5% | ✓ |
+| 2019-05-10 | $39.56 | Schlumberger Limited, Q1 2019 results | 2.00 | -0.42 | 1.50x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -13.7% | -62.7pp | -45.6% | ✗ |
+| 2019-05-17 | $39.02 | Schlumberger Limited, Q1 2019 results | 2.00 | -0.39 | 1.44x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -6.3% | -55.7pp | -44.0% | ✗ |
+| 2019-05-24 | $37.00 | Schlumberger Limited, Q1 2019 results | 2.00 | -0.29 | 1.26x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -7.6% | -59.8pp | -40.2% | ✗ |
+| 2019-05-31 | $34.69 | Schlumberger Limited, Q1 2019 results | 2.00 | -0.17 | 1.08x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -2.5% | -59.2pp | -35.7% | ✗ |
+| 2019-06-07 | $35.60 | Schlumberger Limited, Q1 2019 results | 2.00 | -0.20 | 1.15x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.6% | -44.1pp | -36.4% | ✗ |
+| 2019-06-14 | $35.93 | Schlumberger Limited, Q1 2019 results | 2.00 | -0.23 | 1.17x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +0.7% | -50.3pp | -36.2% | ✗ |
+| 2019-06-21 | $38.88 | Schlumberger Limited, Q1 2019 results | 2.00 | -0.38 | 1.43x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -9.3% | -56.3pp | -40.4% | ✗ |
+| 2019-06-28 | $39.74 | Schlumberger Limited, Q1 2019 results | 2.00 | -0.42 | 1.51x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -14.1% | -63.8pp | -41.0% | ✗ |
+| 2019-07-05 | $39.57 | Schlumberger Limited, Q1 2019 results | 2.00 | -0.42 | 1.50x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -11.8% | -60.9pp | -40.1% | ✗ |
+| 2019-07-12 | $40.81 | Schlumberger Limited, Q1 2019 results | 2.00 | -0.47 | 1.63x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -18.3% | -67.4pp | -41.3% | ✗ |
+| 2019-07-19 | $38.71 | Schlumberger Limited, Q2 2019 results | 2.00 | -0.39 | 1.47x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -25.7% | -72.5pp | -37.6% | ✗ |
+| 2019-07-26 | $40.01 | Schlumberger Limited, Q2 2019 results | 2.00 | -0.45 | 1.61x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -21.1% | -70.8pp | -39.2% | ✗ |
+| 2019-08-02 | $37.42 | Schlumberger Limited, Q2 2019 results | 2.00 | -0.32 | 1.35x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -18.2% | -71.6pp | -34.4% | ✗ |
+| 2019-08-09 | $34.53 | Schlumberger Limited, Q2 2019 results | 2.00 | -0.18 | 1.11x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -12.8% | -68.3pp | -28.4% | ✗ |
+| 2019-08-16 | $32.72 | Schlumberger Limited, Q2 2019 results | 2.00 | -0.08 | 0.98x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -8.6% | -67.3pp | -24.0% | ✗ |
+| 2019-08-23 | $32.03 | Schlumberger Limited, Q2 2019 results | 2.00 | -0.04 | 0.94x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -7.5% | -68.5pp | -21.9% | ✗ |
+| 2019-08-30 | $32.43 | Schlumberger Limited, Q2 2019 results | 2.00 | -0.07 | 0.96x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -6.2% | -64.7pp | -22.3% | ✗ |
+| 2019-09-06 | $34.20 | Schlumberger Limited, Q2 2019 results | 2.00 | -0.17 | 1.08x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -12.7% | -68.6pp | -25.8% | ✗ |
+| 2019-09-13 | $37.33 | Schlumberger Limited, Q2 2019 results | 2.00 | -0.32 | 1.34x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -20.0% | -72.1pp | -31.6% | ✗ |
+| 2019-09-20 | $37.30 | Schlumberger Limited, Q2 2019 results | 2.00 | -0.32 | 1.33x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -22.3% | -71.6pp | -31.0% | ✗ |
+| 2019-09-27 | $34.33 | Schlumberger Limited, Q2 2019 results | 2.00 | -0.17 | 1.09x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -7.0% | -60.6pp | -24.4% | ✗ |
+| 2019-10-04 | $31.88 | Schlumberger Limited, Q2 2019 results | 2.00 | -0.04 | 0.93x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.4% | -47.1pp | -17.7% | ✗ |
+| 2019-10-11 | $32.48 | Schlumberger Limited, Q2 2019 results | 2.00 | -0.07 | 0.97x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +5.3% | -45.2pp | -18.3% | ✗ |
+| 2019-10-18 | $32.31 | Schlumberger Limited, Q3 2019 results | 2.00 | -0.04 | 0.92x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +11.1% | -42.7pp | -16.8% | ✗ |
+| 2019-10-25 | $35.09 | Schlumberger Limited, Q3 2019 results | 2.00 | -0.19 | 1.11x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.9% | -51.9pp | -22.3% | ✗ |
+| 2019-11-01 | $34.44 | Schlumberger Limited, Q3 2019 results | 2.00 | -0.15 | 1.06x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +1.8% | -52.2pp | -19.8% | ✗ |
+| 2019-11-08 | $36.34 | Schlumberger Limited, Q3 2019 results | 2.00 | -0.25 | 1.21x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -0.8% | -56.3pp | -23.0% | ✗ |
+| 2019-11-15 | $35.36 | Schlumberger Limited, Q3 2019 results | 2.00 | -0.20 | 1.13x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -2.5% | -56.1pp | -20.0% | ✗ |
+| 2019-11-22 | $36.61 | Schlumberger Limited, Q3 2019 results | 2.00 | -0.26 | 1.23x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -12.3% | -66.4pp | -22.1% | ✗ |
+| 2019-11-29 | $36.20 | Schlumberger Limited, Q3 2019 results | 2.00 | -0.25 | 1.19x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -13.3% | -64.7pp | -20.9% | ✗ |
+| 2019-12-06 | $36.89 | Schlumberger Limited, Q3 2019 results | 2.00 | -0.28 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -14.9% | -64.2pp | -21.9% | ✗ |
+| 2019-12-13 | $39.00 | Schlumberger Limited, Q3 2019 results | 2.00 | -0.38 | 1.44x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -20.0% | -70.6pp | -25.8% | ✗ |
+| 2019-12-20 | $39.43 | Schlumberger Limited, Q3 2019 results | 2.00 | -0.40 | 1.48x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -24.3% | -69.7pp | -26.3% | ✗ |
+| 2019-12-27 | $40.00 | Schlumberger Limited, Q3 2019 results | 2.00 | -0.43 | 1.54x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -22.0% | -73.3pp | -27.0% | ✗ |
+| 2020-01-03 | $40.56 | Schlumberger Limited, Q3 2019 results | 2.00 | -0.46 | 1.60x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -18.4% | -70.1pp | -27.7% | ✗ |
+| 2020-01-10 | $39.83 | Schlumberger Limited, Q3 2019 results | 2.00 | -0.42 | 1.52x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -8.4% | -54.8pp | -25.8% | ✗ |
+| 2020-01-17 | $38.37 | Schlumberger Limited, Q4 and full-year 2019 results | 2.00 | -0.49 | 1.71x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.1% | -41.3pp | -22.5% | ✗ |
+| 2020-01-24 | $35.77 | Schlumberger Limited, Q4 and full-year 2019 results | 2.00 | -0.36 | 1.41x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.2% | -31.1pp | -16.3% | ✗ |
+| 2020-01-31 | $33.51 | Schlumberger Limited, Q4 and full-year 2019 results | 2.00 | -0.23 | 1.20x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.5% | -18.4pp | -9.7% | ✗ |
+| 2020-02-07 | $34.42 | Schlumberger Limited, Q4 and full-year 2019 results | 2.00 | -0.29 | 1.28x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +21.0% | -17.1pp | -11.1% | ✗ |
+| 2020-02-14 | $34.42 | Schlumberger Limited, Q4 and full-year 2019 results | 2.00 | -0.29 | 1.28x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +17.1% | -16.3pp | -10.4% | ✗ |
+| 2020-02-21 | $33.39 | Schlumberger Limited, Q4 and full-year 2019 results | 2.00 | -0.23 | 1.19x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.4% | -10.2pp | -6.9% | ✓ |
+| 2020-02-28 | $27.09 | Schlumberger Limited, Q4 and full-year 2019 results | 2.00 | +0.17 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +48.5% | -2.7pp | +15.5% | ✓ |
+| 2020-03-06 | $23.85 | Schlumberger Limited, Q4 and full-year 2019 results | 2.00 | +0.55 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +67.5% | +18.3pp | +31.9% | ✓ |
+| 2020-03-13 | $16.16 | Schlumberger Limited, Q4 and full-year 2019 results | 2.00 | +0.87 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +171.7% | +111.4pp | +96.4% | ✓ |
+| 2020-03-20 | $14.28 | Schlumberger Limited, Q4 and full-year 2019 results | 2.00 | +0.94 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +185.2% | +86.0pp | +123.9% | ✓ |
+| 2020-03-27 | $13.76 | Schlumberger Limited, Q4 and full-year 2019 results | 2.00 | +0.97 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +224.7% | +141.6pp | +134.5% | ✓ |
+| 2020-04-03 | $14.29 | Schlumberger Limited, Q4 and full-year 2019 results | 2.00 | +0.94 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +198.7% | +111.7pp | +127.6% | ✓ |
+| 2020-04-09 | $16.47 | Schlumberger Limited, Q4 and full-year 2019 results | 2.00 | +0.86 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +164.4% | +99.5pp | +99.2% | ✓ |
+| 2020-04-17 | $15.28 | Schlumberger Limited, Q1 2020 results | 2.00 | +0.84 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +189.6% | +132.9pp | +116.5% | ✓ |
+| 2020-04-24 | $16.11 | Schlumberger Limited, Q1 2020 results | 2.00 | +0.80 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +164.7% | +110.2pp | +107.4% | ✓ |
+| 2020-05-01 | $15.75 | Schlumberger Limited, Q1 2020 results | 2.00 | +0.82 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +154.0% | +104.3pp | +113.7% | ✓ |
+| 2020-05-08 | $18.05 | Schlumberger Limited, Q1 2020 results | 2.00 | +0.72 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +143.9% | +99.4pp | +87.7% | ✓ |
+| 2020-05-15 | $15.95 | Schlumberger Limited, Q1 2020 results | 2.00 | +0.81 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +161.7% | +117.4pp | +113.3% | ✓ |
+| 2020-05-22 | $17.58 | Schlumberger Limited, Q1 2020 results | 2.00 | +0.74 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +139.6% | +103.9pp | +94.5% | ✓ |
+| 2020-05-29 | $18.47 | Schlumberger Limited, Q1 2020 results | 2.00 | +0.70 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +166.4% | +126.2pp | +86.7% | ✓ |
+| 2020-06-05 | $21.99 | Schlumberger Limited, Q1 2020 results | 2.00 | +0.52 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +120.6% | +88.5pp | +57.6% | ✓ |
+| 2020-06-12 | $19.00 | Schlumberger Limited, Q1 2020 results | 2.00 | +0.67 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +154.0% | +122.1pp | +83.8% | ✓ |
+| 2020-06-19 | $19.71 | Schlumberger Limited, Q1 2020 results | 2.00 | +0.64 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +91.2% | +68.9pp | +77.9% | ✓ |
+| 2020-06-26 | $17.44 | Schlumberger Limited, Q1 2020 results | 2.00 | +0.74 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +107.1% | +73.2pp | +101.4% | ✓ |
+| 2020-07-02 | $17.98 | Schlumberger Limited, Q1 2020 results | 2.00 | +0.72 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +104.1% | +78.3pp | +95.8% | ✓ |
+| 2020-07-10 | $17.79 | Schlumberger Limited, Q1 2020 results | 2.00 | +0.73 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +98.8% | +72.8pp | +98.1% | ✓ |
+| 2020-07-17 | $18.62 | Schlumberger Limited, Q1 2020 results | 2.00 | +0.69 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +79.1% | +55.8pp | +89.6% | ✓ |
+| 2020-07-24 | $19.48 | Schlumberger Limited, Q2 2020 results | 1.30 | -0.47 | 0.52x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +85.4% | +58.7pp | +81.9% | ✗ |
+| 2020-07-31 | $18.14 | Schlumberger Limited, Q2 2020 results | 1.30 | -0.42 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +109.9% | +80.2pp | +96.1% | ✓ |
+| 2020-08-07 | $19.63 | Schlumberger Limited, Q2 2020 results | 1.30 | -0.48 | 0.53x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +81.9% | +54.9pp | +81.9% | ✗ |
+| 2020-08-14 | $20.07 | Schlumberger Limited, Q2 2020 results | 1.30 | -0.49 | 0.55x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +90.3% | +60.1pp | +78.6% | ✗ |
+| 2020-08-21 | $18.58 | Schlumberger Limited, Q2 2020 results | 1.30 | -0.43 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +105.4% | +77.7pp | +94.0% | ✓ |
+| 2020-08-28 | $19.42 | Schlumberger Limited, Q2 2020 results | 1.30 | -0.47 | 0.52x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +108.4% | +89.5pp | +86.7% | ✗ |
+| 2020-09-04 | $19.31 | Schlumberger Limited, Q2 2020 results | 1.30 | -0.46 | 0.51x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +101.9% | +84.1pp | +88.8% | ✗ |
+| 2020-09-11 | $17.87 | Schlumberger Limited, Q2 2020 results | 1.30 | -0.40 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +128.0% | +102.9pp | +105.0% | ✓ |
+| 2020-09-18 | $18.73 | Schlumberger Limited, Q2 2020 results | 1.30 | -0.44 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +110.7% | +90.5pp | +96.8% | ✓ |
+| 2020-09-25 | $15.92 | Schlumberger Limited, Q2 2020 results | 1.30 | -0.27 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +126.8% | +111.2pp | +132.7% | ✓ |
+| 2020-10-02 | $15.57 | Schlumberger Limited, Q2 2020 results | 1.30 | -0.23 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +137.6% | +127.1pp | +138.5% | ✓ |
+| 2020-10-09 | $16.23 | Schlumberger Limited, Q2 2020 results | 1.30 | -0.30 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +169.2% | +161.2pp | +130.1% | ✓ |
+| 2020-10-16 | $14.97 | Schlumberger Limited, Q3 2020 results | 1.45 | -0.07 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +189.0% | +182.6pp | +150.7% | ✓ |
+| 2020-10-23 | $15.40 | Schlumberger Limited, Q3 2020 results | 1.45 | -0.11 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +234.5% | +222.8pp | +145.1% | ✓ |
+| 2020-10-30 | $14.94 | Schlumberger Limited, Q3 2020 results | 1.45 | -0.06 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +245.0% | +222.3pp | +155.1% | ✓ |
+| 2020-11-06 | $15.22 | Schlumberger Limited, Q3 2020 results | 1.45 | -0.09 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +256.1% | +245.3pp | +152.9% | ✓ |
+| 2020-11-13 | $18.00 | Schlumberger Limited, Q3 2020 results | 1.45 | -0.28 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +210.7% | +196.1pp | +116.1% | ✓ |
+| 2020-11-20 | $20.21 | Schlumberger Limited, Q3 2020 results | 1.45 | -0.36 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +169.9% | +155.1pp | +94.6% | ✓ |
+| 2020-11-27 | $21.88 | Schlumberger Limited, Q3 2020 results | 1.45 | -0.42 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +137.3% | +123.5pp | +81.3% | ✓ |
+| 2020-12-04 | $23.45 | Schlumberger Limited, Q3 2020 results | 1.45 | -0.47 | 0.74x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +129.3% | +116.1pp | +71.1% | ✗ |
+| 2020-12-11 | $22.94 | Schlumberger Limited, Q3 2020 results | 1.45 | -0.46 | 0.71x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +109.8% | +99.2pp | +76.6% | ✗ |
+| 2020-12-18 | $22.31 | Schlumberger Limited, Q3 2020 results | 1.45 | -0.44 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +126.5% | +119.4pp | +83.4% | ✓ |
+| 2020-12-24 | $21.64 | Schlumberger Limited, Q3 2020 results | 1.45 | -0.41 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +150.2% | +143.2pp | +90.9% | ✓ |
+| 2020-12-31 | $21.83 | Schlumberger Limited, Q3 2020 results | 1.45 | -0.41 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +150.2% | +144.7pp | +90.9% | ✓ |
+| 2021-01-08 | $24.84 | Schlumberger Limited, Q3 2020 results | 1.45 | -0.71 | 0.80x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +124.0% | +119.1pp | +69.4% | ✗ |
+| 2021-01-15 | $24.91 | Schlumberger Limited, Q3 2020 results | 1.45 | -0.71 | 0.81x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +138.6% | +129.3pp | +70.5% | ✗ |
+| 2021-01-22 | $24.41 | Schlumberger Limited, Q4 and full-year 2020 results | 1.45 | -1.95 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +139.7% | +133.1pp | +75.4% | ✗ |
+| 2021-01-29 | $22.21 | Schlumberger Limited, Q4 and full-year 2020 results | 1.45 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +161.7% | +148.8pp | +94.3% | ✗ |
+| 2021-02-05 | $25.01 | Schlumberger Limited, Q4 and full-year 2020 results | 1.45 | -1.98 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +115.1% | +105.6pp | +73.8% | ✗ |
+| 2021-02-12 | $26.77 | Schlumberger Limited, Q4 and full-year 2020 results | 1.45 | -2.06 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +115.8% | +108.8pp | +63.5% | ✗ |
+| 2021-02-19 | $26.12 | Schlumberger Limited, Q4 and full-year 2020 results | 1.45 | -2.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +109.1% | +101.6pp | +68.7% | ✗ |
+| 2021-02-26 | $27.91 | Schlumberger Limited, Q4 and full-year 2020 results | 1.45 | -2.21 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +97.8% | +90.4pp | +58.7% | ✗ |
+| 2021-03-05 | $29.07 | Schlumberger Limited, Q4 and full-year 2020 results | 1.45 | -2.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +97.0% | +88.5pp | +53.5% | ✗ |
+| 2021-03-12 | $29.01 | Schlumberger Limited, Q4 and full-year 2020 results | 1.45 | -2.26 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +80.2% | +79.2pp | +54.5% | ✗ |
+| 2021-03-19 | $27.05 | Schlumberger Limited, Q4 and full-year 2020 results | 1.45 | -2.06 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +69.9% | +66.6pp | +66.2% | ✗ |
+| 2021-03-26 | $28.31 | Schlumberger Limited, Q4 and full-year 2020 results | 1.45 | -2.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +61.9% | +58.9pp | +59.1% | ✗ |
+| 2021-04-01 | $28.10 | Schlumberger Limited, Q4 and full-year 2020 results | 1.45 | -2.21 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +79.3% | +74.0pp | +60.8% | ✗ |
+| 2021-04-09 | $26.76 | Schlumberger Limited, Q4 and full-year 2020 results | 1.45 | -2.04 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +90.2% | +87.8pp | +69.5% | ✗ |
+| 2021-04-16 | $26.29 | Schlumberger Limited, Q4 and full-year 2020 results | 1.45 | -2.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +104.5% | +102.7pp | +73.1% | ✗ |
+| 2021-04-23 | $25.71 | Schlumberger Limited, Q1 2021 results | 1.65 | -1.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +98.7% | +96.8pp | +77.8% | ✗ |
+| 2021-04-30 | $27.05 | Schlumberger Limited, Q1 2021 results | 1.65 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +87.2% | +84.5pp | +69.7% | ✗ |
+| 2021-05-07 | $31.89 | Schlumberger Limited, Q1 2021 results | 1.65 | -2.18 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.5% | +46.8pp | +44.2% | ✗ |
+| 2021-05-14 | $32.81 | Schlumberger Limited, Q1 2021 results | 1.65 | -2.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.2% | +36.5pp | +40.6% | ✗ |
+| 2021-05-21 | $31.95 | Schlumberger Limited, Q1 2021 results | 1.65 | -2.18 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.7% | +41.8pp | +44.5% | ✗ |
+| 2021-05-28 | $31.33 | Schlumberger Limited, Q1 2021 results | 1.65 | -2.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +46.0% | +43.1pp | +47.4% | ✗ |
+| 2021-06-04 | $36.42 | Schlumberger Limited, Q1 2021 results | 1.65 | -2.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.6% | +27.4pp | +26.7% | ✗ |
+| 2021-06-11 | $34.89 | Schlumberger Limited, Q1 2021 results | 1.65 | -2.33 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.2% | +36.0pp | +32.2% | ✗ |
+| 2021-06-18 | $31.29 | Schlumberger Limited, Q1 2021 results | 1.65 | -2.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +57.2% | +48.2pp | +47.9% | ✗ |
+| 2021-06-25 | $33.35 | Schlumberger Limited, Q1 2021 results | 1.65 | -2.25 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.9% | +39.4pp | +39.2% | ✗ |
+| 2021-07-02 | $32.79 | Schlumberger Limited, Q1 2021 results | 1.65 | -2.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.1% | +49.0pp | +42.4% | ✗ |
+| 2021-07-09 | $31.19 | Schlumberger Limited, Q1 2021 results | 1.65 | -2.15 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +75.5% | +72.0pp | +50.5% | ✗ |
+| 2021-07-16 | $27.87 | Schlumberger Limited, Q1 2021 results | 1.65 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +110.0% | +102.9pp | +70.2% | ✗ |
+| 2021-07-23 | $28.41 | Schlumberger Limited, Q2 2021 results | 2.60 | -0.79 | 7.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +102.1% | +96.4pp | +68.5% | ✗ |
+| 2021-07-30 | $28.83 | Schlumberger Limited, Q2 2021 results | 2.60 | -0.81 | 8.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +103.1% | +96.0pp | +67.5% | ✗ |
+| 2021-08-06 | $28.42 | Schlumberger Limited, Q2 2021 results | 2.60 | -0.78 | 7.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +107.8% | +104.0pp | +71.5% | ✗ |
+| 2021-08-13 | $28.35 | Schlumberger Limited, Q2 2021 results | 2.60 | -0.77 | 7.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +115.3% | +112.6pp | +73.6% | ✗ |
+| 2021-08-20 | $26.46 | Schlumberger Limited, Q2 2021 results | 2.60 | -0.52 | 4.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +124.6% | +123.3pp | +87.7% | ✗ |
+| 2021-08-27 | $29.08 | Schlumberger Limited, Q2 2021 results | 2.60 | -0.82 | 9.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +99.0% | +98.5pp | +72.0% | ✗ |
+| 2021-09-03 | $28.09 | Schlumberger Limited, Q2 2021 results | 2.60 | -0.75 | 6.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +118.6% | +116.2pp | +79.5% | ✗ |
+| 2021-09-10 | $26.78 | Schlumberger Limited, Q2 2021 results | 2.60 | -0.54 | 4.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +130.4% | +127.5pp | +89.6% | ✗ |
+| 2021-09-17 | $28.31 | Schlumberger Limited, Q2 2021 results | 2.60 | -0.76 | 7.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +119.4% | +116.1pp | +80.9% | ✗ |
+| 2021-09-24 | $29.01 | Schlumberger Limited, Q2 2021 results | 2.60 | -0.82 | 9.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +108.8% | +109.0pp | +78.1% | ✗ |
+| 2021-10-01 | $30.36 | Schlumberger Limited, Q2 2021 results | 2.60 | -0.91 | 17.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +97.1% | +95.7pp | +71.8% | ✗ |
+| 2021-10-08 | $31.66 | Schlumberger Limited, Q2 2021 results | 2.60 | -0.99 | 90.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +80.7% | +79.8pp | +65.7% | ✗ |
+| 2021-10-15 | $34.00 | Schlumberger Limited, Q2 2021 results | 2.60 | -1.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +77.9% | +78.3pp | +55.3% | ✗ |
+| 2021-10-22 | $33.91 | Schlumberger Limited, Q3 2021 results | 2.30 | -1.23 | 15.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +76.2% | +80.4pp | +56.5% | ✗ |
+| 2021-10-29 | $32.26 | Schlumberger Limited, Q3 2021 results | 2.30 | -1.12 | 8.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +77.8% | +85.6pp | +64.9% | ✗ |
+| 2021-11-05 | $33.51 | Schlumberger Limited, Q3 2021 results | 2.30 | -1.20 | 13.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +74.3% | +78.8pp | +59.0% | ✗ |
+| 2021-11-12 | $32.76 | Schlumberger Limited, Q3 2021 results | 2.30 | -1.15 | 9.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +67.4% | +70.3pp | +62.6% | ✗ |
+| 2021-11-19 | $30.05 | Schlumberger Limited, Q3 2021 results | 2.30 | -0.96 | 4.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +80.9% | +82.1pp | +77.2% | ✗ |
+| 2021-11-26 | $29.70 | Schlumberger Limited, Q3 2021 results | 2.30 | -0.93 | 4.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +82.2% | +80.3pp | +79.4% | ✗ |
+| 2021-12-03 | $29.24 | Schlumberger Limited, Q3 2021 results | 2.30 | -0.89 | 4.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +84.0% | +79.9pp | +82.2% | ✗ |
+| 2021-12-10 | $30.99 | Schlumberger Limited, Q3 2021 results | 2.30 | -1.04 | 5.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +62.8% | +62.3pp | +71.9% | ✗ |
+| 2021-12-17 | $28.97 | Schlumberger Limited, Q3 2021 results | 2.30 | -0.86 | 3.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +85.8% | +81.0pp | +84.0% | ✗ |
+| 2021-12-23 | $29.57 | Schlumberger Limited, Q3 2021 results | 2.30 | -0.92 | 4.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +85.1% | +81.7pp | +80.3% | ✗ |
+| 2021-12-31 | $29.95 | Schlumberger Limited, Q3 2021 results | 2.30 | -0.95 | 4.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +79.3% | +76.5pp | +78.0% | ✗ |
