@@ -1,0 +1,156 @@
+
+════════════════════════════════════════════════════════════════════════
+  ECL  ·  Ecolab Inc.  ·  $166.50  ·  RETROSPECTIVE as of 2022-08-05
+  Signal: ◐ WATCHLIST   Ratio B: 1.25x   Adj gap: -0.32  [MODESTLY OVERVALUED]
+  Point-in-time: 13 sources, latest published 2022-08-05; latest print Q2 2022 (2022-07-26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Global Industrial         $     7.3  $   7.3  $   7.4      +0.0      +0.1
+    +4.2% revenues in 2021
+  Global Institutional & S  $     4.6  $   4.6  $   4.7      +0.0      +0.1
+    +9.6% revenues in 2021
+  Global Healthcare & Life  $     1.4  $   1.4  $   1.4      +0.0      +0.0
+    -3.7% revenues in 2021
+  Other                     $     1.4  $   1.4  $   1.4      +0.0      +0.0
+    +11.2% revenues in 2021
+  Corporate                 $     0.2  $   0.2  $   0.2      +0.0      +0.0
+    +38.6% revenues in 2021
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    14.9  $  14.9  $  15.1      +0.0      +0.2
+  FY2022E = FY21 $12.73B × (1 + 16.9%: no FY22 sales guide in numbers, Q2 2022 fixed-currency growth, applied to the year); split pro rata to 2021 net sales by reportable segment at management's fixed currency rates
+  Q2 2022 (2022-07-26): net sales $3.58B +13.2%; fixed currency +16.9%;
+  gross margin 38.30% (-351.0bp), operating margin 12.04% (-279.0bp);
+  EPS $1.10 vs $1.22 (-9.8%), all before special gains and charges
+  Activity: Q2 2022 fixed-currency sales +16.9%, net sales +13.2%; special gains and charges a $5.3M net charge (a year ago a $21.3M net charge); diluted EPS $1.08 as reported ($1.08 a year ago); the release: 'Ecolab’s second quarter reported sales increased 13%, fixed currency sales increased 17% and acquisition adjusted fixed currency sales increased 13% when compared to the prior year.'
+  FY22 guide (Q4 2021 release, Q1 2022 release, Q2 2022 release): no sales guide in numbers; in words (Q2 2022 release): 'we expect the fourth quarter to show accelerating earnings growth, resulting in modest gains in full year 2022 adjusted earnings per share'
+
+  FY2022E EPS check:  $14.9B × 11.1% pre-tax × (1−19.1%) ÷ 0.287B  =  $4.67  (FY2022E: no EPS range for the year yet, FY21's $4.69 stands)
+  FY2024E BEAR check: $14.9B × 11.1% ÷ 0.284B  =  $4.71  (scenario $2.89)
+  FY2024E BULL check: $15.1B × 11.5% ÷ 0.284B  =  $4.94  (scenario $6.45)
+  Every 1pp of pre-tax margin ≈ $0.42 EPS ≈ $13/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Fixed-currency sales growth         -1.0%    ≥4.0%    ≥8.0%   ≥18.0%    +16.9%  ▲ BULL  ███░
+  EPS growth (ex special items)      -35.0%  ≥-11.0%   ≥14.0%   ≥30.0%     -9.8%  ◦ BASE  ██░░
+  Sales growth                        -1.0%    ≥4.0%    ≥9.0%   ≥15.0%    +13.2%  ▲ BULL  ███░
+  Op. margin chg (ex special)       -210.0bp  ≥-100.0bp  ≥10.0bp  ≥80.0bp  -279.0bp  ⚠ BEAR  █░░░
+  Gross margin chg (ex special)     -190.0bp  ≥-100.0bp  ≥-10.0bp  ≥120.0bp  -351.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.05 / 4.00
+  Market composite:   2.51 / 4.00  (back-solved from $166 + 15% hurdle)
+  SCA adjustment:    +0.14  ·  EPP-distance adj +0.00  →  Adj composite 2.19  →  Gap -0.32  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 net sales +8.0%, fixed currency +6.0% (from continuing operations); Q2 fixed currency +16.9%, operating margin 12.04% (-279bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 35.5x FY22E vs a 30.5x 10-yr median (70th percentile of its own range)  (-0.33 × 25%  =  -0.083)
+    +  Growth vs own history: no FY22 sales guide in numbers, Q2 2022 fixed-currency sales +16.9% vs a 2.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY21 free cash flow $1.42B (operating cash flow $2.062B less capital spending $0.643B), dividend $2.04 a year, As of December 31, 2021, 5,850,187 shares remained to be repurchased under the Company’s repurchase authorization  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Fixed-currency sales growth         +16.9%     -1.0%  -17.9%  Customers clean fewer rooms and serve…
+  EPS growth (ex special items)        -9.8%    -35.0%  -25.2%  Lost volume outruns the cost savings
+  Sales growth                        +13.2%     -1.0%  -14.2%  Volumes and a stronger dollar cut sales
+  Op. margin chg (ex special)       -279.0bp  -210.0bp  +69.0bp  Service costs held while sales fall
+  Gross margin chg (ex special)     -351.0bp  -190.0bp  +161.0bp  Raw material costs outrun pricing
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers water, hygiene a…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$109  (model)  /  $70 (defined)
+  Bear probability (proxy model):  17.0%
+
+  KEY TRIGGER: Fixed-currency sales growth went from +15.9% (Q1 2022) to +16.9% (Q2 2022);
+  the bear case needs EPS (-9.8% now) and sales
+  (+13.2% now) to give way as well. Restaurants, hotels, hospitals, food
+  plants and paper mills buy the products every day; the bear needs their activity to fall and raw materials to outrun price.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.69  (FY2022E: no EPS range for the year yet, FY21's $4.69 stands)
+  Min viable P/E at panic:          27x  [median of calendar-year P/E lows: 2012 21.3x, 2013 20.4x, 2014 23.5x, 2015 22.6x, 2016 22.9x, 2017 28.7x, 2018 27.9x, 2019 27.6x, 2020 31.1x, 2021 43.6x, 2022 31.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $127/share
+  Current $166 vs Updated EPP $127:  +31%  moderate distance to floor
+  Bear $70 vs Updated EPP $127:  -45%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Fixed-currency sales growth                  4.0      -12.9   BASE floor (vs +17 now)
+  EPS growth (ex special items)              -11.0       -1.2   BASE floor (vs -10 now)
+  Sales growth                                 4.0       -9.2   BASE floor (vs +13 now)
+  Op. margin chg (ex special)               -100.0     +179.0   BASE floor (vs -279 now)
+  Gross margin chg (ex special)             -100.0     +251.0   BASE floor (vs -351 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.69 × (1+15.3%)² = $6.23
+  At 30x P/E (conservative):  $187/share
+  + Cumul. dividends (2yr):  +$4.20/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $187  (▲20 from $166)
+  Conservative total return:  +15% over 2yr  = +7%/yr
+
+  15.3% EPS growth is what is left once the premium multiple (35.5x)
+  mean-reverts to 30x. Breakeven at 30x needs FY2024E EPS of $5.41,
+  i.e. 7.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $143.82  –  $238.93  (at 24th pct of range)
+  Annual dividend:      $2.04/share  (yield 1.2%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 1.01
+  1-sigma range (1yr):  $119  –  $214  ($166 ± 28%)
+  2-sigma range (1yr):  $72  –  $261
+  ────────────────────────────────────────────────────────────
+  Bear $70 requires:  ~2.0σ price move  (unusual — requires fundamental break)
+  A water, hygiene and infection prevention services company with a 1.0 beta: the stock is +14% off its June
+  low while Fixed-currency sales growth went from +15.9% (Q1 2022) to +16.9% (Q2 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.89  24.1x  $     70    17.0%      9.1%    +7.9pp  EPS -21.5%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE        6.45  30.5x  $    197    59.2%     31.7%   +27.5pp  EPS +17.3%/yr (Q2 fixed-currency sales + margin + buyback); P/E at its 10-yr median
+  BULL        6.45  37.9x  $    244    20.0%     49.8%   -29.7pp  EPS +17.3%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.58  48.0x  $    316     3.8%      9.4%    -5.6pp  EPS +18.4%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $189  /  Market EV: $220  /  Current: $166
+  Conservative EV (2yr, ④): $187 + $4.20 divs = $191 total value
+  Downside (→ Bear $70): 58.0%   Upside (→ Bull $244): 46.5%   Ratio B 1.25x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $166 the market needs $220 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.51 against a model
+  read of 2.19: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.25x     +31%    -0.32  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.63x     +31%    +0.29  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     3.26x     +31%    -1.23  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.11x     +31%    -0.23  MODESTLY OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.40x     +31%    -0.42  MODESTLY OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.25x     +31%    -0.02  FAIRLY VALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.25x     +18%    -0.32  MODESTLY OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.25x     +31%    -0.06  FAIRLY VALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2022 print — the next read on fixed-currency sales (+16.9% now) and the gross margin (-351.0bp now)
+  (2) Margins — operating -279.0bp in Q2 2022 (before special gains and charges): volume, raw materials and pricing
+  (3) The FY22 outlook — none yet
+  (4) Q3 2022 sales against the release's words
+  (5) Capital return at 36x — As of December 31, 2021, 5,850,187 shares remained to be repurchased under the Company’s repurchase authorization: management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $127  |  ADD below ~$167  |  TRIM above $244
+════════════════════════════════════════════════════════════════════════
+
