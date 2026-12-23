@@ -100165,7 +100165,8 @@ the range print no quarterly prices, so that check ends with FY2017. `retro_tool
 replaced by the 10-K before the first weekly date). `leak_scan`: 0 hits in 103,957 pairs; its positive control shows in 197 of 209, and the other 12 are the dates after the 10-Q figure, whose only token is one short number. `forward_refs`: 2 hits, read:
 each is the guided year. `selftext`: 10 misses in 760 tokens, read: six guide figures the filings print with a comma ("$1,830 million") and the theme's own registry name four times. Models of each vintage were read by eye.
 
-**Firewall:** pending.
+**Firewall** (after the build and this part were committed, before any outcome; one cutoff at a time). At all 51 cutoffs (each source date of the range, 2018-01-01, 2018-01-05, 2020-01-01, 2020-10-21 and 2022-01-01) 0 files changed and 0 models hold
+planted text. TDG's block now also plants a withdrawn guide and readings of EV and CRYPTO. Positive controls: a print planted on 2019-06-04 reaches 2019-06-07 and leaves 2019-05-31 unchanged, and a source dated after AS_OF is refused.
 
 **Judgement calls that could carry hindsight.** The session knew that air travel recovered, that the shares went on rising after 2021, and that the 2018 tax benefit did not recur.
 - The FY2018 guides as published, the tax benefit in (38 classes): the rule, although it makes early 2018 CHEAP.
