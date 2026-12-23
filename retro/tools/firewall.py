@@ -168,6 +168,14 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-12-19 MO           # its 2022-2026 dates (cutoffs at each source date and theme date)
     python3 retro/tools/firewall.py 2009-01-01 MDLZ         # the MDLZ series (Kraft Foods Inc., later Mondelēz International, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 OR           # the OR series (L'Oréal S.A.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 HAL          # the HAL series (Halliburton Company) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 OXY          # the OXY series (Occidental Petroleum Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 VLO          # the VLO series (Valero Energy Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2014-01-01 MPC          # the MPC series (Marathon Petroleum Corporation) in staging/retrospective (from its 2011 listing)
+    python3 retro/tools/firewall.py 2009-01-01 ENI          # the ENI series (Eni S.p.A.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 SHEL         # the SHEL series (Royal Dutch Shell plc, later Shell plc) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 NOT          # the NOT series (Novartis AG) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 RHO          # the RHO series (Roche Holding Ltd) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
     python3 retro/tools/firewall.py 2022-01-01 KHC          # KHC 2018-2021: also a planted excluded year, outlook words, a recast vintage and a replacing note
     python3 retro/tools/firewall.py 2026-12-19 KHC          # KHC 2022-2026: also a planted organic guide, repurchase program and move of the listing
@@ -657,6 +665,14 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "MO": "staging/retrospective/MO",
           "MDLZ": "staging/retrospective/MDLZ",
           "OR": "staging/retrospective/OR",
+          "HAL": "staging/retrospective/HAL",
+          "OXY": "staging/retrospective/OXY",
+          "VLO": "staging/retrospective/VLO",
+          "MPC": "staging/retrospective/MPC",
+          "ENI": "staging/retrospective/ENI",
+          "SHEL": "staging/retrospective/SHEL",
+          "NOT": "staging/retrospective/NOT",
+          "RHO": "staging/retrospective/RHO",
           "DHR": "staging/retrospective/DHR"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
@@ -1147,6 +1163,22 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                     next_print="PLANTED", raw={"rev_m": 2.0, "rev_prior_m": 200.0,
                                                "results": {"sales": [100.0, 100.0], "gm": [1.0, 91.0], "op": [1.0, 91.0], "eps": [0.01, 1.0]}}),
          # </OR plant>
+         # <HAL plant>
+         # </HAL plant>
+         # <OXY plant>
+         # </OXY plant>
+         # <VLO plant>
+         # </VLO plant>
+         # <MPC plant>
+         # </MPC plant>
+         # <ENI plant>
+         # </ENI plant>
+         # <SHEL plant>
+         # </SHEL plant>
+         # <NOT plant>
+         # </NOT plant>
+         # <RHO plant>
+         # </RHO plant>
          "DVN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
                      eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, shares_label="PLANTED", cash_b=99.0, debt_note="PLANTED",
@@ -1439,6 +1471,22 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # </MDLZ guide plant>
                # <OR guide plant>
                # </OR guide plant>
+               # <HAL guide plant>
+               # </HAL guide plant>
+               # <OXY guide plant>
+               # </OXY guide plant>
+               # <VLO guide plant>
+               # </VLO guide plant>
+               # <MPC guide plant>
+               # </MPC guide plant>
+               # <ENI guide plant>
+               # </ENI guide plant>
+               # <SHEL guide plant>
+               # </SHEL guide plant>
+               # <NOT guide plant>
+               # </NOT guide plant>
+               # <RHO guide plant>
+               # </RHO guide plant>
                "DVN": dict(display="PLANTED", unused="PLANTED"),
                "COP": dict(display="PLANTED", unused="PLANTED", q=None),
                "ETR": dict(eps_lo=0.01, eps_hi=0.02, display="PLANTED", basis="PLANTED"),
@@ -7412,6 +7460,22 @@ try:
         for k in ("events", "distributions"):
             f[k].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
     # </OR firewall block>
+    # <HAL firewall block>
+    # </HAL firewall block>
+    # <OXY firewall block>
+    # </OXY firewall block>
+    # <VLO firewall block>
+    # </VLO firewall block>
+    # <MPC firewall block>
+    # </MPC firewall block>
+    # <ENI firewall block>
+    # </ENI firewall block>
+    # <SHEL firewall block>
+    # </SHEL firewall block>
+    # <NOT firewall block>
+    # </NOT firewall block>
+    # <RHO firewall block>
+    # </RHO firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:
         json.dump(f, fh, indent=1)

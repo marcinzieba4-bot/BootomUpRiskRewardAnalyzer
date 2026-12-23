@@ -90928,6 +90928,54 @@ every source date of the range, 2022-01-01, 2022-11-30, 2023-08-08 and 2026-12-1
 
 <!-- end of OR -->
 
+## HAL (Halliburton Company): the hundred-and-thirty-third ticker, in staging
+
+<!-- HAL section: in progress -->
+
+<!-- end of HAL -->
+
+## OXY (Occidental Petroleum Corporation): the hundred-and-thirty-fourth ticker, in staging
+
+<!-- OXY section: in progress -->
+
+<!-- end of OXY -->
+
+## VLO (Valero Energy Corporation): the hundred-and-thirty-fifth ticker, in staging
+
+<!-- VLO section: in progress -->
+
+<!-- end of VLO -->
+
+## MPC (Marathon Petroleum Corporation): the hundred-and-thirty-sixth ticker, in staging
+
+<!-- MPC section: in progress -->
+
+<!-- end of MPC -->
+
+## ENI (Eni S.p.A.): the hundred-and-thirty-seventh ticker, in staging
+
+<!-- ENI section: in progress -->
+
+<!-- end of ENI -->
+
+## SHEL (Royal Dutch Shell plc, later Shell plc): the hundred-and-thirty-eighth ticker, in staging
+
+<!-- SHEL section: in progress -->
+
+<!-- end of SHEL -->
+
+## NOT (Novartis AG): the hundred-and-thirty-ninth ticker, in staging
+
+<!-- NOT section: in progress -->
+
+<!-- end of NOT -->
+
+## RHO (Roche Holding Ltd): the hundred-and-fortieth ticker, in staging
+
+<!-- RHO section: in progress -->
+
+<!-- end of RHO -->
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.

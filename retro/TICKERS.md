@@ -5131,3 +5131,27 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   BASE keeps the plain like-for-like rate; the "adjusted" one (IT order phasing, from 2024) is shown beside it (6 classes). The classes are fragile from September 2024: a three-year window moves 144, a five-year one 134, EPS as
   reported 47. Q1 2025 came out after the close before Good Friday, so it is dated 2025-04-22. GENAI, GLP1 read: neither applies. A later range starts from the 2026 annual results (February 2027).
 <!-- OR notes end -->
+<!-- HAL notes start -->
+  HAL (in progress)
+<!-- HAL notes end -->
+<!-- OXY notes start -->
+  OXY (in progress)
+<!-- OXY notes end -->
+<!-- VLO notes start -->
+  VLO (in progress)
+<!-- VLO notes end -->
+<!-- MPC notes start -->
+  MPC (in progress)
+<!-- MPC notes end -->
+<!-- ENI notes start -->
+  ENI (in progress)
+<!-- ENI notes end -->
+<!-- SHEL notes start -->
+  SHEL (in progress)
+<!-- SHEL notes end -->
+<!-- NOT notes start -->
+  NOT (in progress)
+<!-- NOT notes end -->
+<!-- RHO notes start -->
+  RHO (in progress)
+<!-- RHO notes end -->
