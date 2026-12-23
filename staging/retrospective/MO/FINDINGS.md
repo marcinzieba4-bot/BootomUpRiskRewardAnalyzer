@@ -1,4 +1,4 @@
-# MO retrospective, 2008-2017: findings (HINDSIGHT)
+# MO retrospective, 2008-2021: findings (HINDSIGHT)
 
 Everything below is computed from `outcome.json` (market data after each date). These are hypotheses for the live model, never inputs: no
 rule, parameter or encoding of the MO series, or any other ticker's, changes because of them (retro/README.md, "The one rule", point 3).
@@ -121,3 +121,42 @@ tobacco beats the market.
 
 Caveats: one stock, one class on every date and overlapping two-year windows, so the hit rate measures a single turn in the share. The 2017 dates' two- and
 three-year windows run into 2019 and 2020.
+
+## 2018-2021: the numbers
+
+209 weekly dates, 2018-01-05 to 2021-12-31, the same measures (`findings_tables.py --from 2018-01-01 --to 2021-12-31`).
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 171 | +5.5 | -10.9 | +11.5 | -5.8 | +24.1 | -12.3 | -3.9 | -28.6 | 81/171 |
+| FAIR | 23 | -18.0 | -19.4 | -20.1 | -41.3 | -2.8 | -62.1 | -26.1 | -45.6 | 0/23 |
+| RICH | 15 | -24.8 | -28.0 | -20.4 | -41.6 | -6.4 | -65.7 | -29.4 | -52.4 | 15/15 |
+| 2018 H1 | 26 | -8.1 | -14.8 | -20.6 | -34.8 | -2.2 | -61.2 | -22.9 | -52.4 | 5/26 |
+| 2018 H2 | 26 | -16.0 | -22.9 | -18.3 | -45.4 | -3.0 | -65.8 | -26.6 | -52.4 | 10/26 |
+| 2019 H1 | 26 | -16.9 | -21.9 | +2.8 | -43.0 | +19.4 | -41.2 | -18.2 | -45.2 | 0/26 |
+| 2019 H2 | 26 | -7.7 | -20.1 | +14.8 | -38.7 | +19.2 | -16.5 | -3.5 | -39.1 | 3/26 |
+| 2020 H1 | 26 | +29.4 | -14.9 | +43.8 | -6.4 | +39.3 | -6.8 | +20.2 | -19.4 | 17/26 |
+| 2020 H2 | 27 | +23.4 | -10.5 | +24.0 | +12.0 | +30.2 | -5.7 | +17.8 | -28.6 | 18/27 |
+| 2021 H1 | 25 | +17.8 | +10.5 | +10.6 | +7.4 | +15.1 | -15.6 | -3.8 | -28.6 | 21/25 |
+| 2021 H2 | 27 | +0.3 | +12.3 | +5.9 | +4.7 | +29.4 | +0.8 | -5.2 | -28.6 | 22/27 |
+| all | 209 | +0.0 | -13.7 | +8.0 | -24.1 | +20.6 | -16.6 | -6.8 | -38.8 | 96/209 |
+
+## 2018-2021: what the range suggests (hypotheses)
+
+- **The first CHEAP calls came too early.** The share turned CHEAP on 2018-04-20 at $57.23. The 75 CHEAP dates before March 2020 returned a median +7.9% over two
+  years, 39 points less than SPY, and only 4 count as hits. The two-year windows run through the JUUL write-downs and March 2020.
+- **From March 2020 the same call worked.** 77 of the 96 CHEAP dates from 2020-03-06 on are hits, with a median +20.6%, 5 points more than SPY. Most are hits for beating
+  SPY, which fell in 2022, not for clearing the hurdle.
+- **Few dates paid the required return.** 23 of 209 cleared the 32.2% two-year hurdle, all CHEAP: three in September 2019, 16 between 2020-02-28 and 2020-06-12, and
+  four in October to December 2020.
+- **RICH was right.** All 15 RICH dates, in 2018, are hits, with a median -20.4%. With 2016-2017 they mark one long fall in the multiple, from about 24 to 8 times earnings.
+- **The gap ranked the dates.** By adjusted gap, the worst third returned a median -18.3% over two years (40 points behind SPY), the middle +10.8% (6 behind) and the
+  best +25.2% (3 ahead). The best third is mostly 2020-2021, so this is close to a comparison of periods. 2010-2013 showed the same order, 2014-2017 did not.
+- **A low percentile alone was not a signal.** A multiple under its ten-year median said CHEAP for two years while it kept falling. Hypothesis: when the discount
+  widens for a year with earnings as guided, the market may be repricing the business, which a window of its own past multiples cannot show.
+- **The bear case was the nearest landing.** For 125 of the 171 CHEAP dates the price two years later was nearer to BEAR's than to any other scenario's (none fell
+  below it). 98 of those still had a positive total return, much of it dividends. BEAR's -30.7% a year comes from FY2017's tax benefit, not from the business.
+- **The adjusted guides decide the class** (112 of 209 without them). On GAAP alone 52 of the CHEAP dates would have read RICH.
+
+Caveats: one stock, overlapping two-year windows and essentially one turn, in March 2020. The hit rate of the CHEAP calls (81 of 171) measures where that turn
+fell more than any skill.

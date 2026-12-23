@@ -86661,7 +86661,7 @@ Judgement calls that could carry hindsight:
 - FY2016 out (12-43 classes, all before 2019-06-21) and FY2017 in at GAAP (17), both by the frozen tests;
 - FY2019 out rather than kept at $4.22 (no class, 23 tiers), and FY2020 kept although its charges reach 84% of its earnings (no class);
 - which deals, charges and proceedings are text (none moves a number); the signals and thresholds; DURABLE and the six themes out of scope (label only). The registry
-  has no theme for e-vapor or oral nicotine, which the filings name as competition: a limit of the registry.
+  has no theme for e-vapor, though every 10-K of the range names it: a limit of the registry.
 
 **Ready to extend.** A 2022-2026 batch starts with the Q4 2021 release and the FY2021 10-K (neither was read). Append with its own generator that asserts this
 sheet unchanged, raise `LAST_BUILT` and add each 10-K's source id to `TENK_YEAR`. FY2016 stays a gap until the FY2026 figures, FY2019 beyond them. The first nine months of 2021
