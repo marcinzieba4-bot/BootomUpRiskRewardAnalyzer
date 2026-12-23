@@ -4484,6 +4484,18 @@
     "note": "a Shell-led gas liquefaction project (SHEL 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1306965 (from 2001): the 6-K 0001193125-12-315782; not read beyond the search result; no model of any ticker dated before it contains it"
    },
    {
+    "term": "Raízen",
+    "first_seen": "2011-06-03",
+    "approx": true,
+    "note": "the Brazilian fuels and ethanol joint venture of Shell and Cosan (SHEL 2010-2013); the earliest file date in EDGAR full-text search results for filings under CIK 1306965 (from 2001; the search finds it without the accent): the form 3 0001140361-11-031228; Cosan may have used the name earlier; Shell's Q2 2011 release of 2011-07-28 is the first filing read that names it; no SHEL model dated before contains it"
+   },
+   {
+    "term": "Shell Midstream Partners",
+    "first_seen": "2014-06-18",
+    "approx": true,
+    "note": "Shell's US pipeline partnership (SHEL 2010-2013); the earliest file date in EDGAR full-text search results for filings under CIK 1306965 (from 2001): the 6-K 0001309014-14-000421; not read beyond the search result; no SHEL model dated before contains it"
+   },
+   {
     "term": "ProGlide",
     "first_seen": "2010-08-03",
     "approx": true,
