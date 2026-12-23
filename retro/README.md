@@ -83784,7 +83784,7 @@ Judgement calls that could carry hindsight:
 - which matters and sentences to quote, by a builder who knows how the deals, the pandemic and the oil price went on (text only);
 - the parts of the filings listed as not read.
 
-**For the next range (2022-2026):** the Q4 2021 release and the FY2021 10-K come next. FY2020 and FY2016 stay gaps in every vintage that would hold them. Check whether the Q4 2021 release changes the
+The hindsight results are in `staging/retrospective/CVX/FINDINGS.md`: hypotheses, never inputs. **For the next range (2022-2026):** the Q4 2021 release and the FY2021 10-K come next. FY2020 and FY2016 stay gaps in every vintage that would hold them. Check whether the Q4 2021 release changes the
 adjusted figures of earlier years: from Q1 2021 the releases also leave out pension settlement costs, and their 2020 quarters are restated for it (Q2 2020 -$1.59, then -$1.56). GENAI (2022-11-30) needs its
 reading, and so does EV if a 10-K starts to name electric vehicles.
 
