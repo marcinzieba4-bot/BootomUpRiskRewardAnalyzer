@@ -210,7 +210,7 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text = (f"{fy_now}: no earnings, revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth); production "
                       f"outlook ({gp['doc']}): '{gp['production_quote']}' ({gp['note']}; display only: method r2 has no volume input)")
     else:
-        guide_text = (f"{fy_now}: no earnings, revenue or margin guide in numbers in any filing yet (BASE takes {latest['quarter']} revenue growth)")
+        guide_text = (f"{fy_now}: no earnings, revenue or margin guide in numbers in the filings so far (BASE takes {latest['quarter']} revenue growth)")
     margin_guided = False                          # no pre-tax margin guide in numbers: no guided step
     fy_margin_base = h["prev_fy_pretax_margin"]
 
@@ -253,7 +253,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme has dated evidence on AS_OF ──
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
-    key_tail = "Prices move\n  earnings here; the bear needs oil and gas prices to fall, not only volumes."
+    key_tail = "Prices,\n  not only volumes, move these earnings."
     theme_summary = "no disruption theme has dated evidence"
     why = h["why"]
     kind, pit_risk = h["kind"], 2

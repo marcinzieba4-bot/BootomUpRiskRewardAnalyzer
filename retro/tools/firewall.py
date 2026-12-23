@@ -1174,6 +1174,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <ENI plant>
          # </ENI plant>
          # <SHEL plant>
+         "SHEL": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.001, sales_pct=-99.0,
+                      pretax_margin=-9900.0, pretax_margin_bp=-1000000.0, production_pct=-99.0, product_sales_pct=-99.0, chemical_sales_pct=-99.0,
+                      eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED", diluted_shares_m=1.0, cash_b=99.0, cash_note="PLANTED",
+                      next_print="PLANTED", cash_return_text="PLANTED", production_note="PLANTED", sales_note="PLANTED", capex_note="PLANTED",
+                      raw=dict(rev_m=1, rev_prior_m=100, pretax_m=-99, pretax_prior_m=100, oe_kbd=1, oe_prior_kbd=100, pps_kbd=1,
+                               pps_prior_kbd=100, chem_kt=1, chem_prior_kt=100)),
          # </SHEL plant>
          # <NOT plant>
          # </NOT plant>
@@ -1482,6 +1488,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <ENI guide plant>
                # </ENI guide plant>
                # <SHEL guide plant>
+               "SHEL": dict(production_quote="PLANTED", note="PLANTED"),
                # </SHEL guide plant>
                # <NOT guide plant>
                # </NOT guide plant>
@@ -7471,6 +7478,32 @@ try:
     # <ENI firewall block>
     # </ENI firewall block>
     # <SHEL firewall block>
+    if TICKER == "SHEL":   # absurd full-year actuals on two later Q4 prints, one restating every earlier year and one whose year is excluded; a
+                           # later vintage whose every text and figure the models quote is planted, name and symbol included; a later production
+                           # outlook for every year from the cutoff's; a later dividend and split (SHEL 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        last["capex_name"] = "PLANTED"
+        for k, extra in enumerate(({"eps_normalized": 0.01}, {"eps_normalized": None, "excluded_note": "PLANTED"})):
+            q4 = copy.deepcopy(last)
+            q4.update(quarter=f"Q4 {y0 + 1 + k}", fy=y0 + 1 + k, q=4, fy_actual={
+                "fy": y0 + 1 + k, "fy_label": "FY99", "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED",
+                "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "sales_growth": -60.0, "production_pct": -60.0,
+                "production_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED",
+                "restates": {y: 0.01 for y in v0["eps_normalized"]}, **extra})
+            f["prints"].append(q4)
+        v.update(source=last["source"], company="PLANTED", exchange="PLANTED", listed_symbol="PLANTED", kind="PLANTED", business_line="PLANTED",
+                 normalization="PLANTED", prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED", prev_fy_sales_growth=-60.0,
+                 prev_fy_production_pct=-60.0, prev_fy_production_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", fcf_b=99.0,
+                 fcf_label="PLANTED", fcf_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED",
+                 margin_signal_name="PLANTED", pe_window_start="2099-01-01", dividend_annual=9.99, dividend_note="PLANTED", dividend_published=later,
+                 eps_excluded={"2098": "PLANTED"}, revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01},
+                 diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
+        f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]
+        for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
+        f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "note": "PLANTED"})
     # </SHEL firewall block>
     # <NOT firewall block>
     # </NOT firewall block>
