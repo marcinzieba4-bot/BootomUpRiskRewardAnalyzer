@@ -86892,8 +86892,9 @@ changing often. The price was 56.1x the standing EPS on 2022-01-07 (the high) ag
 | the registered holders' dividend | 0 | 0 |
 
 **Checks.** Verbatim 358/358; point-in-time validation passes on all 259 dates (its warnings are the years 2026 and 2027 in the notes on Kering, Galderma and Gucci, as the releases state them, and "2041", the digits of a
-€7.2041B division); 168 controls, 167 change dates on or after their publication, 1 inert (the EV reading or the like named below), 0 change an earlier date; leak scan 0 hits (positive control 259 of 259); forward references 3, the same stated years; self-text scan 25 misses, all read: English renderings
-("Dermatological Beauty", "Australian", "Aesop" for the release's "Aēsop"), "French GAAP" and the search terms of the theme readings. Models of each vintage were read by eye. **Firewall:** @@FIREWALL@@
+€7.2041B division); 168 controls, 167 change dates on or after their publication, 1 inert (the GLP1 reading of the 2021 document, replaced before that theme is live), 0 change an earlier date; leak scan 0 hits (positive control 259 of 259); forward references 3, the same stated years; self-text scan 25 misses, all read: English renderings
+("Dermatological Beauty", "Australian", "Aesop" for the release's "Aēsop"), "French GAAP" and the search terms of the theme readings. Models of each vintage were read by eye. **Firewall:** 0 files changed and no planted text at all 39 cutoffs:
+every source date of the range, 2022-01-01, 2022-11-30, 2023-08-08 and 2026-12-19.
 
 **Judgement calls that could carry hindsight.** Each follows an existing rule and was made before any outcome:
 - the ten-year P/E window, which in this range holds the multiples of 2020-2021 (134 to 144 classes);
