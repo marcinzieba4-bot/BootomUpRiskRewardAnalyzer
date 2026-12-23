@@ -1,6 +1,6 @@
 # DVN retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the DVN weekly dates: 105 from 2008-01-04 to 2009-12-31 (the 209 of 2010-2013 have their own part at the end), all Devon Energy Corporation (NYSE: DVN).
+Patterns seen in `outcome.json` for the DVN weekly dates: 105 from 2008-01-04 to 2009-12-31 (the 209 of 2010-2013 and the 209 of 2014-2017 have their own parts at the end), all Devon Energy Corporation (NYSE: DVN).
 They are **labels and hypotheses**: never feed them back into the method or the fact sheet. The batch was scored only after its
 point-in-time build, validation outputs, README section and firewall result were committed and pushed (`190976c4b2`), on 2026-12-23.
 The tables come from `retro/generators/dvn/findings_tables.py`. Weekly dates overlap: 105 rows are about one price cycle, not 105 tests.
@@ -141,3 +141,82 @@ overlap heavily: 209 weeks are about two price swings, not 209 tests. Labels and
 | latest print Q1 2013 (2013-05-02 to 2013-08-02) | 14 | +17.3% | -8.4% to +24.4% | 0 | 0 | +16.6% | 14 |
 | latest print Q2 2013 (2013-08-08 to 2013-11-01) | 13 | -27.4% | -31.3% to -16.5% | 0 | 0 | -0.7% | 0 |
 | latest print Q3 2013 (2013-11-07 to 2013-12-31) | 9 | -29.9% | -49.8% to -18.4% | 0 | 0 | -9.3% | 0 |
+
+## 2014-2017 (209 dates, added on 2026-12-23; hindsight)
+
+Scored only after the build, validation outputs, README section and firewall result were committed and pushed (`b3cfccff24`). Same warnings: labels and
+hypotheses, never inputs, and 209 overlapping weeks are about one oil-price cycle, not 209 tests.
+
+- **The 2-year call held on 60 of 209 dates:** RICH on 49 of 49, CHEAP on 11 of 159, FAIR on 0 of 1.
+- **Two years later the stock had lost money on 172 of the 209 dates** (median -26.9%, from -68.2% to +82.5%). No date of 2014 or 2017 cleared the 15%/yr hurdle, one of
+  2015's and ten of 2016's did. Over three years none cleared it and none beat SPY.
+- **Every winner was a deep-discount date:** the 11 that cleared run from 2015-12-18 to 2016-03-11, at $20-29, each with the price at least 20% below the EPP floor. Of the 32 CHEAP dates
+  that far below it, 11 cleared; of the other 127, none.
+- **CHEAP above the floor failed every time:** 80 dates, median -37.4%. CHEAP at or below it: 79 dates, median -3.6%.
+
+Reading it (hypotheses):
+- **The weakest input is the revenue behind BASE.** From May 2014 to May 2015, BASE ran at +48% to +130% a year on EnLink's marketing sales and derivative gains, and all 52 of those dates are CHEAP,
+  just before and into the oil-price fall. Product sales alone would have changed 63 classes of the range.
+- **A stale anchor makes a loss-making producer look cheap.** FY14's $3.91 stands through 2017, when Devon lost $35.55 and $6.52 a share. The low multiple says little about earnings the
+  company no longer had.
+- **The distance to the EPP floor separated the CHEAP calls better than the class did.** This is seen in one ticker's one cycle, so test it on other producers and other periods.
+- RICH held on all 49 dates in a stock that mostly fell: that is weak evidence of skill.
+
+### 2014 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2014-01-03 to 2014-12-26) | 41 | -43.9% | -62.0% to -6.7% | 0 | 0 | -46.1% | 0 |
+| class RICH, legacy tier AVOID (2014-02-20 to 2014-05-02) | 11 | -57.4% | -68.2% to -48.1% | 0 | 0 | -32.4% | 11 |
+| FY13E $5.10 (FY11's) (2014-01-03 to 2014-02-14) | 7 | -53.7% | -62.0% to -44.5% | 0 | 0 | -14.1% | 0 |
+| FY14E $5.10 (FY11's) (2014-02-20 to 2014-12-26) | 45 | -48.1% | -68.2% to -6.7% | 0 | 0 | -44.3% | 11 |
+| latest print Q3 2013 (2014-01-03 to 2014-02-14) | 7 | -53.7% | -62.0% to -44.5% | 0 | 0 | -14.1% | 0 |
+| latest print Q4 2013 (2014-02-20 to 2014-05-02) | 11 | -57.4% | -68.2% to -48.1% | 0 | 0 | -32.4% | 11 |
+| latest print Q1 2014 (2014-05-08 to 2014-08-01) | 13 | -49.9% | -55.4% to -47.1% | 0 | 0 | -53.0% | 0 |
+| latest print Q2 2014 (2014-08-07 to 2014-10-31) | 13 | -36.7% | -43.9% to -22.7% | 0 | 0 | -50.0% | 0 |
+| latest print Q3 2014 (2014-11-06 to 2014-12-26) | 8 | -21.2% | -33.3% to -6.7% | 0 | 0 | -41.9% | 0 |
+
+### 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2015-01-02 to 2015-12-31) | 23 | -26.9% | -41.0% to +35.1% | 1 | 0 | -36.8% | 1 |
+| class RICH, legacy tier AVOID (2015-05-07 to 2015-07-31) | 13 | -43.0% | -47.5% to -30.7% | 0 | 0 | -31.9% | 13 |
+| class RICH, legacy tier WATCHLIST (2015-08-06 to 2015-11-05) | 3 | -21.0% | -28.2% to -15.6% | 0 | 0 | -16.1% | 3 |
+| class RICH, legacy tier ACCUMULATE (2015-08-14 to 2015-11-27) | 6 | -16.1% | -30.3% to -10.1% | 0 | 0 | -13.7% | 6 |
+| class RICH, legacy tier BUY (2015-08-21 to 2015-12-04) | 7 | -12.5% | -24.3% to -2.6% | 0 | 0 | -3.6% | 7 |
+| class FAIR, legacy tier BUY (2015-09-11 to 2015-09-11) | 1 | -16.1% | -16.1% to -16.1% | 0 | 0 | +2.0% | 0 |
+| FY14E $5.10 (FY11's) (2015-01-02 to 2015-02-13) | 7 | -22.8% | -29.8% to -20.6% | 0 | 0 | -40.1% | 0 |
+| FY15E $3.91 (FY14's) (2015-02-19 to 2015-12-31) | 46 | -27.8% | -47.5% to +35.1% | 1 | 0 | -17.3% | 30 |
+| latest print Q3 2014 (2015-01-02 to 2015-02-13) | 7 | -22.8% | -29.8% to -20.6% | 0 | 0 | -40.1% | 0 |
+| latest print Q4 2014 (2015-02-19 to 2015-05-01) | 11 | -31.4% | -41.0% to -23.4% | 0 | 0 | -36.5% | 0 |
+| latest print Q1 2015 (2015-05-07 to 2015-07-31) | 13 | -43.0% | -47.5% to -30.7% | 0 | 0 | -31.9% | 13 |
+| latest print Q2 2015 (2015-08-06 to 2015-10-30) | 13 | -18.8% | -30.3% to -2.5% | 0 | 0 | -5.1% | 11 |
+| latest print Q3 2015 (2015-11-05 to 2015-12-31) | 9 | -2.6% | -16.1% to +35.1% | 1 | 0 | -5.6% | 6 |
+
+### 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2016-01-08 to 2016-12-30) | 52 | +13.3% | -51.8% to +82.5% | 10 | 8 | -1.1% | 10 |
+| FY15E $3.91 (FY14's) (2016-01-08 to 2016-02-12) | 6 | +68.0% | +54.1% to +82.5% | 6 | 6 | +50.3% | 6 |
+| FY16E $3.91 (FY14's) (2016-02-18 to 2016-12-30) | 46 | +8.5% | -51.8% to +76.5% | 4 | 2 | -2.3% | 4 |
+| latest print Q3 2015 (2016-01-08 to 2016-02-12) | 6 | +68.0% | +54.1% to +82.5% | 6 | 6 | +50.3% | 6 |
+| latest print Q4 2015 (2016-02-18 to 2016-04-29) | 11 | +21.3% | +1.9% to +76.5% | 4 | 2 | +34.8% | 4 |
+| latest print Q1 2016 (2016-05-05 to 2016-07-29) | 13 | +18.7% | +13.3% to +27.4% | 0 | 0 | -0.9% | 0 |
+| latest print Q2 2016 (2016-08-04 to 2016-10-28) | 13 | -5.3% | -16.9% to +12.8% | 0 | 0 | -9.2% | 0 |
+| latest print Q3 2016 (2016-11-03 to 2016-12-30) | 9 | -42.3% | -51.8% to -19.0% | 0 | 0 | -18.4% | 0 |
+
+### 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2017-01-06 to 2017-10-27) | 43 | -23.7% | -48.4% to -3.6% | 0 | 0 | -11.9% | 0 |
+| class RICH, legacy tier BUY (2017-11-02 to 2017-12-29) | 9 | -38.5% | -43.9% to -36.0% | 0 | 0 | -31.4% | 9 |
+| FY16E $3.91 (FY14's) (2017-01-06 to 2017-02-10) | 6 | -41.1% | -48.4% to -40.2% | 0 | 0 | -21.9% | 0 |
+| FY17E $3.91 (FY14's) (2017-02-16 to 2017-12-29) | 46 | -23.9% | -43.9% to -3.6% | 0 | 0 | -12.6% | 9 |
+| latest print Q3 2016 (2017-01-06 to 2017-02-10) | 6 | -41.1% | -48.4% to -40.2% | 0 | 0 | -21.9% | 0 |
+| latest print Q4 2016 (2017-02-16 to 2017-04-28) | 11 | -23.0% | -34.3% to -14.1% | 0 | 0 | -13.8% | 0 |
+| latest print Q1 2017 (2017-05-04 to 2017-07-28) | 13 | -15.8% | -23.1% to -3.6% | 0 | 0 | +1.7% | 0 |
+| latest print Q2 2017 (2017-08-03 to 2017-10-27) | 13 | -28.5% | -41.5% to -20.6% | 0 | 0 | -14.0% | 0 |
+| latest print Q3 2017 (2017-11-02 to 2017-12-29) | 9 | -38.5% | -43.9% to -36.0% | 0 | 0 | -31.4% | 9 |
