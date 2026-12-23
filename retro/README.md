@@ -99944,7 +99944,7 @@ statements, the calls and the February investor meetings (not filed).
 | 2013-08-07 to 11-01 (13) | Q3 FY13 | $3.515 | $60-67 | 17.2-19.1x (49-83) | 17.2-17.3x | +14% to +27% | +2.5% | RICH |
 | 2013-11-06 to 12-31 (9) | Q4 FY13 | $3.74 | $66-70 | 17.7-18.8x (59-80) | 17.2x | +18% to +25% | +5.7% | RICH |
 
-- The turn from RICH to CHEAP on 2011-02-02 comes from one filing: the first EPS range for FY2011 lifts current-year EPS from $2.60 to $3.225, while the price rises 3% over the week.
+- The turn from RICH to CHEAP on 2011-02-02 comes from one filing: the first EPS range for FY2011 lifts current-year EPS from $2.60 to $3.225, while the price is up 5% on 2011-01-28.
 - All eight robustness variants agree on 121 dates, two classes appear on 68 and three on 20.
 
 How far each call moves the classes (`sens_emr_2010.py`; no outcome consulted):
