@@ -318,3 +318,71 @@ from `retro/generators/cvx/findings_tables.py 2018`, and the same for 2019, 2020
 Hypotheses for other tickers and periods, not for this archive: for a commodity producer, a class built on one quarter's year-on-year revenue follows the cycle and turns late at both ends;
 a BASE growth rate beyond anything in the company's own history is a sign that the comparison quarter was abnormal, not a forecast; and a fallen price on an anchor from before
 the fall was the useful signal, which the scenario growth then overrode. The weekly starts overlap heavily: 209 dates are about one fall and one recovery, not 209 tests.
+
+# 2022-2026 (259 dates, 155 with a two-year horizon)
+
+Scored only after the build, checks, README section and firewall result of 2022-2026 were committed and pushed (cc2957682b, 98e6241653). The earlier findings above were not
+opened before that. The same rules hold: labels and hypotheses, never inputs. The 104 dates from 2024-12-27 have no two-year horizon yet. Tables from
+`retro/generators/cvx/findings_tables.py 2022,2023,2024`. FY2020's recast $0.09 is in the history from 2022-01-28 (retro/README.md, "CVX 2022-2026").
+
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2022-01-07 to 2022-12-30) | 51 | +2.1% | -13.3% to +29.7% | 0 | 7 | -3.7% | 7 |
+| class CHEAP, legacy tier ACCUMULATE (2022-11-11 to 2022-11-11) | 1 | -9.4% | -9.4% to -9.4% | 0 | 0 | -18.5% | 0 |
+| FY21E $6.27 (2022-01-07 to 2022-01-21) | 3 | +23.3% | +21.3% to +29.7% | 0 | 3 | +25.0% | 3 |
+| FY22E $8.13 (2022-01-28 to 2022-12-30) | 49 | +1.9% | -13.3% to +24.8% | 0 | 4 | -4.9% | 4 |
+| latest print Q3 2021 (2022-01-07 to 2022-01-21) | 3 | +23.3% | +21.3% to +29.7% | 0 | 3 | +25.0% | 3 |
+| latest print Q4 2021 (2022-01-28 to 2022-04-22) | 13 | +4.1% | -4.1% to +24.8% | 0 | 4 | -3.4% | 4 |
+| latest print Q1 2022 (2022-04-29 to 2022-07-22) | 13 | +11.4% | -4.7% to +23.6% | 0 | 0 | -0.8% | 0 |
+| latest print Q2 2022 (2022-07-29 to 2022-10-21) | 13 | +1.6% | -5.8% to +11.1% | 0 | 0 | -2.8% | 0 |
+| latest print Q3 2022 (2022-10-28 to 2022-12-30) | 10 | -5.9% | -13.3% to +1.0% | 0 | 0 | -15.5% | 0 |
+
+3-year, all 52 dates: 0 of 52 cleared, 2 beat SPY; range -12.1% to +39.1%
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2023-01-06 to 2023-12-29) | 52 | +2.5% | -14.1% to +18.1% | 0 | 0 | -5.4% | 0 |
+| FY22E $8.13 (2023-01-06 to 2023-01-20) | 3 | -5.4% | -9.5% to -3.8% | 0 | 0 | -13.7% | 0 |
+| FY23E $18.8 (2023-01-27 to 2023-12-29) | 49 | +2.9% | -14.1% to +18.1% | 0 | 0 | -5.3% | 0 |
+| latest print Q3 2022 (2023-01-06 to 2023-01-20) | 3 | -5.4% | -9.5% to -3.8% | 0 | 0 | -13.7% | 0 |
+| latest print Q4 2022 (2023-01-27 to 2023-04-21) | 13 | +0.5% | -14.1% to +13.9% | 0 | 0 | -6.7% | 0 |
+| latest print Q1 2023 (2023-04-28 to 2023-07-21) | 13 | -1.4% | -9.3% to +7.2% | 0 | 0 | -3.5% | 0 |
+| latest print Q2 2023 (2023-07-28 to 2023-10-20) | 13 | +2.4% | -0.0% to +7.7% | 0 | 0 | -8.6% | 0 |
+| latest print Q3 2023 (2023-10-27 to 2023-12-29) | 10 | +13.3% | +8.0% to +18.1% | 0 | 0 | +4.5% | 0 |
+
+3-year (50 dates with one): 7 cleared, 0 beat SPY; range -0.4% to +72.1%
+
+## 2024 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2024-01-05 to 2024-09-27) | 11 | +45.1% | +17.8% to +62.1% | 7 | 6 | +17.9% | 7 |
+| class CHEAP, legacy tier ACCUMULATE (2024-02-02 to 2024-12-20) | 40 | +31.7% | +17.7% to +63.8% | 18 | 18 | +7.7% | 19 |
+| FY23E $18.8 (2024-01-05 to 2024-01-26) | 4 | +21.3% | +17.8% to +26.3% | 0 | 0 | +2.8% | 0 |
+| FY24E $13.1 (2024-02-02 to 2024-12-20) | 47 | +35.7% | +17.7% to +63.8% | 25 | 24 | +8.8% | 26 |
+| latest print Q3 2023 (2024-01-05 to 2024-01-26) | 4 | +21.3% | +17.8% to +26.3% | 0 | 0 | +2.8% | 0 |
+| latest print Q4 2023 (2024-02-02 to 2024-04-19) | 12 | +31.1% | +23.1% to +42.4% | 4 | 5 | -0.0% | 5 |
+| latest print Q1 2024 (2024-04-26 to 2024-07-26) | 14 | +24.8% | +17.7% to +32.1% | 0 | 0 | +6.8% | 0 |
+| latest print Q2 2024 (2024-08-02 to 2024-10-25) | 13 | +49.1% | +38.1% to +63.8% | 13 | 11 | +19.5% | 13 |
+| latest print Q3 2024 (2024-11-01 to 2024-12-20) | 8 | +44.8% | +36.9% to +62.9% | 8 | 8 | +21.1% | 8 |
+
+3-year: none yet
+
+## What stands out in 2022-2026
+
+- **CHEAP on every scored date, and mostly wrong.** All 155 dates with a two-year horizon are CHEAP: median +10.2%, 25 cleared the hurdle, 31 beat SPY, 33 calls held.
+- **2022 and 2023: cheap against peak earnings.** None of the 104 dates cleared 15% a year. In 2022 the class rested on revenue growth over depressed quarters; in 2023 on FY2022's $18.83, the
+  highest earnings of the whole history. The price of 2023, 8x to 10x that figure, returned +2.5% in two years while SPY did far better.
+- **2024 worked on falling earnings.** The same class on FY2023's $13.13 returned a median of about +32% to +45% by tier, and every one of the 21 dates on the Q2 and Q3 2024 prints cleared the hurdle.
+  Their two-year horizons end in the price rise of 2026, which no model names.
+- **FY2020's nine cents made the class blunt.** From 2022-01-28 the BEAR and XBULL scenarios hold no information (about $0, and up to $3.1 million a share), so the class turns on BASE, BULL and the price alone.
+- **One-year view of the unscored dates, provisional:** 47 CHEAP dates from 2024-12-27 to 2025-12-19 returned a median of +32.2% in a year, 39 ahead of SPY; the five FAIR dates of late 2025 returned +51.6%.
+  The 34 RICH dates are all of 2026 and have no one-year horizon.
+
+Hypotheses for other tickers and periods, not for this archive: a commodity producer looks cheapest on its last full year's earnings just after a price peak, so a multiple far below its median on record earnings
+is a warning rather than a bargain; a near-zero earnings year in the history empties the scenario tails of meaning and should be flagged wherever it occurs. The weekly starts overlap heavily: 155 dates are about
+one plateau and one rise, not 155 tests.
