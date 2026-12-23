@@ -78,3 +78,50 @@ Tables by `python3 retro/generators/mpc/findings_tables.py --from 2014-01-06 --t
 
 **Limits.** The dates overlap almost entirely and cover one price cycle: a fall from late 2015 to mid-2016 and a rise to 2018. That is one or two
 independent observations, not a hit rate.
+
+# MPC 2018-2021: findings (HINDSIGHT)
+
+Computed on 2026-12-23, after the 209 models, the README part and the firewall result were committed. Labels and hypotheses, **never inputs**.
+Tables by `python3 retro/generators/mpc/findings_tables.py --from 2018-01-01 --to 2021-12-31`; figures are medians.
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 119 | -0.1 | -19.9 | +27.6 | -23.3 | +114.4 | +79.8 | -4.9 | -73.2 | 57/119 |
+| FAIR | 30 | -18.6 | -27.6 | -48.8 | -65.9 | -14.2 | -73.8 | -34.0 | -80.8 | 0/30 |
+| RICH | 60 | +53.8 | +34.4 | +133.8 | +127.9 | +229.2 | +193.1 | +90.7 | -30.2 | 12/60 |
+| 2018 H1 | 26 | -15.0 | -23.9 | -44.8 | -59.0 | -15.8 | -69.3 | -26.0 | -80.8 | 10/26 |
+| 2018 H2 | 26 | -19.2 | -28.5 | -46.6 | -72.2 | -10.9 | -73.8 | -40.7 | -80.5 | 2/26 |
+| 2019 H1 | 26 | -24.1 | -37.2 | -3.2 | -48.4 | +47.3 | -15.8 | -36.8 | -75.6 | 3/26 |
+| 2019 H2 | 26 | -30.7 | -46.5 | +10.7 | -38.6 | +91.8 | +60.0 | -12.1 | -75.6 | 2/26 |
+| 2020 H1 | 26 | +76.5 | +34.6 | +174.9 | +141.0 | +231.4 | +185.6 | +93.8 | -34.8 | 18/26 |
+| 2020 H2 | 27 | +68.1 | +34.4 | +196.9 | +187.5 | +306.8 | +274.8 | +127.8 | -30.2 | 12/27 |
+| 2021 H1 | 25 | +63.4 | +50.8 | +139.3 | +133.0 | +241.2 | +216.3 | +91.0 | -30.2 | 0/25 |
+| 2021 H2 | 27 | +71.6 | +86.3 | +146.5 | +144.8 | +176.4 | +143.3 | +105.1 | -30.2 | 22/27 |
+| all | 209 | +1.2 | -7.0 | +38.1 | -10.1 | +126.6 | +93.2 | +2.5 | -57.5 | 69/209 |
+
+2-year scenario landing by class: CHEAP BASE 29, CHEAP BEAR 62, CHEAP BULL 28, FAIR BEAR 27, FAIR BULL 3, RICH BEAR 8, RICH BULL 52
+
+**What happened**
+- **The order of the classes was wrong.** RICH dates returned +133.8% in two years, 127.9 points ahead of SPY. CHEAP dates returned +27.6%, 23.3 points
+  behind it. The check counts 57 of 119 CHEAP calls, 12 of 60 RICH calls and no FAIR call as right.
+- **CHEAP was three different calls.** The 65 of 2018 and 2019 ($46 to $69) ran into 2020: 5 were right, the 52 of 2019 returned +8.7%, 42.6 points behind
+  SPY. The 28 of March to October 2020 ($19 to $39) returned +234.3%, all right. The 22 of August to December 2021 returned +148.5%, all right.
+- **RICH was wrong for nine months in a row.** The 39 RICH dates of November 2020 to July 2021 ($32 to $64) returned +145.1%,
+  140.6 points ahead of SPY, and none was right. The 12 RICH calls that held are all of 2018.
+- **The purchase misled in 2019, the rebound did not in 2021.** Both put BASE far above any earnings growth the company had shown. The first was followed
+  by a loss year, the second by two years of strong returns.
+- **The BUY tier split the same way:** 5 of 38 right in 2019, 47 of 54 in 2020-2021. The 16 dates that were RICH in class but BUY or ACCUMULATE in tier
+  (August 2020 to January 2021) returned +192.0%.
+- **Price ranked better than any signal.** The rank correlation of the two-year return with the price itself was -0.85, with Ratio B -0.42 (205 dates
+  where it is finite) and with the adjusted gap -0.36, the wrong sign.
+- **The BEAR price of $1 to $5 was never near.** The lowest weekly close was $18.95 (2020-03-20). 97 dates landed in the BEAR band after two years,
+  because the check takes the nearest scenario price and BASE stood far above the stock, not because it reached BEAR.
+
+**Hypotheses for the live model** (to test on other tickers, not to apply here)
+1. Revenue growth that holds a large purchase should not set BASE for a refiner: the 52 CHEAP dates of 2019 rest on it (19 classes move without it).
+2. When the latest year is a loss and leaves the history, the anchor is stale. The class then follows quarterly revenue growth alone: RICH while sales
+   fell, CHEAP once they rose, with the stock up between the two.
+3. For a cyclical stock in a slump, a low Ratio B beside a RICH class is worth a second look: here the tier was nearer the outcome than the class.
+
+**Limits.** The dates overlap almost entirely and cover one fall and one rise, both set by the pandemic and by the refining margins after it. That is one
+or two independent observations, not a hit rate.
