@@ -4,6 +4,7 @@ Build MO (Altria Group, Inc.) retrospective models from the dated fact sheet (re
 
     python3 retro/build_mo.py --weekly 2008-01-01 2009-12-31        # 105 dates, 2008-01-04 .. 2009-12-31
     python3 retro/build_mo.py --weekly 2010-01-04 2013-12-31        # 209 dates, 2010-01-08 .. 2013-12-31
+    python3 retro/build_mo.py --weekly 2014-01-06 2017-12-31        # 208 dates, 2014-01-10 .. 2017-12-29
     python3 retro/build_mo.py 2008-04-04                            # one date
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MO/<AS_OF> --no-index
 
@@ -29,6 +30,8 @@ adjusted range, the only number guided (the PM rule). BASE is the latest quarter
 (no filing guides revenue or a margin in numbers) plus the net buyback; a charge booked in net revenues that the release's own segment
 reconciliation takes out (the leveraged lease charge of the quarter to June 2011) is left out of that growth, never out of the figures as
 published. From the Q1 2012 print the two segment signals read the smokeable products segment (cigarettes and cigars, both years recast).
+From 2015 the filings guide adjusted EPS only, so that range is current-FY EPS. A year whose one-off test (retro/README.md, "Retro method
+r2") is 'distorted' leaves the EPS history and its own days leave the P/E window; its revenues, shares and margins stay.
 """
 import argparse
 import datetime as dt
@@ -48,7 +51,7 @@ FACTS = os.path.join(HERE, "facts", "MO.json")
 ENGINE = os.path.join(HERE, "templates", "mo_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "MO")
 SYMBOL = "MO"
-LAST_BUILT = "2013-12-31"      # the facts were read to this day: a later range needs its own facts first
+LAST_BUILT = "2017-12-31"      # the facts were read to this day: a later range needs its own facts first
 YAHOO_FACTORS = {"1997-04-11": 3.0}                             # the 3-for-1 split of 1997, before every P/E window
 BASES = ("with_kraft", "with_pmi", "altria")                    # in the order the shares traded on them
 BASIS_TEXT = {"with_kraft": "with Kraft Foods and Philip Morris International", "with_pmi": "with Philip Morris International, without Kraft Foods",
@@ -59,10 +62,11 @@ ENGINE_THRESHOLDS = {"volume": (-15, -9, -2, 2), "cig_revenue": (-27, -12, 3, 7)
 DERIVED = ("sales_b", "sales_pct", "sales_xc_pct", "vol_pct", "cig_pct", "oci_pct", "op_margin", "op_margin_bp")
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "basis", "raw", "next_print", "scope_note", "xc_note",
               "fy_actual", "segment", "revised", *DERIVED}
-TENK_YEAR = {"MO6": "FY2006", "MO13": "FY2007", "MO23": "FY2008", "MO31": "FY2009", "MO37": "FY2010", "MO45": "FY2011", "MO55": "FY2012"}
+TENK_YEAR = {"MO6": "FY2006", "MO13": "FY2007", "MO23": "FY2008", "MO31": "FY2009", "MO37": "FY2010", "MO45": "FY2011", "MO55": "FY2012",
+             "MO67": "FY2013", "MO73": "FY2014", "MO81": "FY2015", "MO87": "FY2016"}
 INTERNATIONAL = ("European Union", "Eastern Europe, Middle East and Africa", "Asia", "Latin America")
 # options of sens_mo.py, never changed in a build
-OPT = {"history": "like", "guide": "reported", "growth": "linked", "dividend": "announced", "window": 10, "q1_print": "published"}
+OPT = {"history": "like", "guide": "reported", "growth": "linked", "dividend": "announced", "window": 10, "q1_print": "published", "excluded": "out"}
 
 
 def rule_t(rt):
@@ -93,6 +97,16 @@ def check_print(p):
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet")
     for k, v in derived(p["raw"]).items():
         assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+
+
+def quarters(q):
+    """'Q3 2014' as a count of quarters."""
+    return int(q[-4:]) * 4 + int(q[1])
+
+
+def rate(x):
+    """A dividend rate as declared: two decimals, three where it has them ($0.565)."""
+    return f"{x:.2f}" if round(x, 2) == x else f"{x:.3f}"
 
 
 def basis_on(day, dists):
@@ -157,6 +171,8 @@ def engine_text(engine, latest, h):
             ("domestic cigarette shipment volume (as stated), its net revenues without excise taxes, its operating\n# companies income (charges in)",
              "domestic cigarette shipment volume (as stated), the smokeable products segment's net revenues without excise taxes\n"
              "# and its operating companies income (charges in; both quarters recast by the release)", 1)])
+        if latest["fy"] >= 2013 and latest["published"] >= "2014":     # from the Q4 2013 print neither quarter is recast
+            engine = sub(engine, [("(charges in; both quarters recast by the release)", "(charges in)", 1)])
     r = latest["raw"]
     if r.get("one_off_m") or r.get("one_off_prior_m"):
         engine = sub(engine, [("% excl. currency); PM USA volume", "% excl. currency and the leveraged lease charge); PM USA volume", 1),
@@ -193,20 +209,25 @@ def build(as_of, facts, raw, spx, engine, out):
         check_print(p)
     now_b = basis_on(as_of, dists)                 # the basis the share trades on
     h = [v for v in facts["history_vintages"] if v["published"] <= as_of and v["kind"] == "vintage"][-1]
-    for t in facts["one_off_tests"]:
-        assert t["published"] > as_of or not t["distorted"], (t, "a distorted year needs the exclusion rule")
+    excluded = {t["fy"]: t for t in facts["one_off_tests"] if t["distorted"] and t["published"] <= as_of}
+    assert all(t["benefit"] for t in excluded.values()), (excluded, "a year distorted by charges needs its encoding first")
 
     eps_t, rev_t, shares, src_t, q4 = tables(as_of, facts)
     last_fy = max(y for b in BASES[:BASES.index(now_b) + 1] for y in eps_t[b])
     cur_fy = last_fy + 1
     ten = lambda d: {y: v for y, v in d.items() if y > last_fy - 10}        # the ten fiscal years to the latest one
+    excluded = {} if OPT["excluded"] == "kept" else ten(excluded)
+    eps_x = {y: eps_t[now_b][y] for y in excluded}
+    eps_t = {b: {y: e for y, e in v.items() if y not in excluded} for b, v in eps_t.items()}
+    eps_all = eps_t                                # the window's first days can need a year older than the ten (the rollover rule)
     eps_t, rev_t, shares = {b: ten(v) for b, v in eps_t.items()}, {b: ten(v) for b, v in rev_t.items()}, ten(shares)
     if OPT["growth"] == "seam":                    # sensitivity: each year from the latest filing that reports it, bases mixed
         flat = lambda t: {y: v for b in BASES[:BASES.index(now_b) + 1] for y, v in t[b].items()}
         eps_hist, rev = dict(sorted(flat(eps_t).items())), dict(sorted(flat(rev_t).items()))
     else:
         eps_hist, rev = dict(sorted(linked(eps_t, now_b).items())), dict(sorted(linked(rev_t, now_b).items()))
-    assert max(eps_hist) == last_fy and eps_hist[last_fy] == eps_t[now_b][last_fy], (as_of, "no full year on the basis the share trades on")
+    full = max(eps_hist)                           # the last full year in the history (an excluded year is not in it)
+    assert full == max(y for y in range(last_fy - 9, last_fy + 1) if y not in excluded) and eps_hist[full] == eps_t[now_b][full], (as_of, "no full year on the basis the share trades on")
     a4 = next((a for p, a in reversed(q4) if a["fy"] == last_fy and p["published"] > h["published"]), None)   # until the next 10-K
     q4_src = next((p for p, a in reversed(q4) if a is a4), None)
 
@@ -231,6 +252,7 @@ def build(as_of, facts, raw, spx, engine, out):
                       + "; no revenue or margin guide in numbers")
         cat3 = f"(3) The {fy_now} guide — {kind} diluted EPS {rng(g)} ({g['doc']})"
     else:
+        assert full == last_fy, (as_of, "no guide after an excluded year: its label needs an encoding first")
         eps_now = eps_hist[last_fy]
         o = year[-1] if year else None
         eps_label = (f"{fy_e}: no guide for the company the share holds" + (f" (the {o['doc']} guides Altria without Philip Morris International)" if o else "")
@@ -277,14 +299,16 @@ def build(as_of, facts, raw, spx, engine, out):
         if y == cur_fy and b == now_b:
             return b, y, eps_now
         if y not in eps_t[b]:                      # no year on this basis: the last full year on it (the rollover rule)
-            y = max(k for k in eps_t[b] if k < y)
-        return b, y, eps_t[b][y]
+            y = max(k for k in eps_all[b] if k < y)
+        return b, y, eps_all[b][y]
 
     window = [d for d in days if d > minus_years(as_of, OPT["window"])]
     if OPT["history"] == "since_spin":             # sensitivity: only the days on the basis the share trades on
         window = [d for d in window if d >= since]
     if OPT["history"] == "matched_years":          # sensitivity: the January to March days with no year of their own basis left out
         window = [d for d in window if eps_of(d)[1] == min(int(d[:4]), cur_fy) or d >= since]
+    gone = sorted({int(d[:4]) for d in window} & set(excluded))        # an excluded year's own days leave the window
+    window = [d for d in window if int(d[:4]) not in excluded]
     used = {d: eps_of(d) for d in window}
     pe = {d: px[d][2] / used[d][2] for d in window}
     if OPT["history"] == "adjusted_price":         # sensitivity: the spun-off value taken out of the earlier prices, latest basis's EPS
@@ -297,6 +321,7 @@ def build(as_of, facts, raw, spx, engine, out):
         pe = {d: adj[d] / lk[min(int(d[:4]), cur_fy)] for d in window}
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
     window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr" if years >= 1 else f"{len(window)}-trading-day"
+    window_label += "".join(f" ex-FY{y % 100:02d}" for y in gone)
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
     pctl = {"p5": qtl(.05), "p10": qtl(.10), "p25": qtl(.25), "median": qtl(.5), "p75": qtl(.75), "p90": qtl(.9), "max": round(srt[-1], 1)}
@@ -306,7 +331,11 @@ def build(as_of, facts, raw, spx, engine, out):
         dd = min((d for d in window if d.startswith(y)), key=lambda d: pe[d])
         yearly.append((y, round(pe[dd], 1), dd))
     ref = min(on_b, key=lambda d: px[d][2])
-    by_basis = {b: dict(sorted(v.items())) for b, v in eps_t.items() if v and BASES.index(b) <= BASES.index(now_b)}
+    by_basis = {b: dict(v) for b, v in eps_t.items() if BASES.index(b) <= BASES.index(now_b)}
+    for b_, y_, e_ in used.values():               # a year older than the ten that the window's first days read
+        if y_ <= last_fy:
+            by_basis.setdefault(b_, {})[y_] = e_
+    by_basis = {b: dict(sorted(v.items())) for b, v in by_basis.items() if v}
 
     # ── durability and themes, from the vintage's own words ──
     k_ = h["words_source"]
@@ -341,6 +370,17 @@ def build(as_of, facts, raw, spx, engine, out):
             "pending: text only)" if x["kind"] == "agreed" else "completed: in the figures from the Q1 2009 print)" if as_of >= "2009-04-22" else
             "completed: not yet in a print)")
         deal_ids.append(x["source"])
+    chain = {}
+    for x in facts["deals"]:                       # from 2014: each deal's latest filing, until both quarters of a print hold it
+        if "2014" <= x["published"] <= as_of:
+            chain[x["deal"]] = x
+    for x in chain.values():
+        in_ = x.get("closed_in")
+        if in_ and quarters(ql) >= quarters(in_) + 4:
+            continue
+        where = "" if not in_ else ", in the figures from the " + in_ + " print" if quarters(ql) >= quarters(in_) else ", not yet in a print"
+        deal += f"; {x['deal']}: '{x['quote']}' ({x['source']}, {x['published']}; {x['words']}{where})"
+        deal_ids.append(x["source"])
     for x in [d for d in facts.get("buyback_programs", []) if d["published"] <= as_of][-1:]:
         deal += f"; share repurchases: {x['words']}, '{x['quote']}' ({x['source']}, {x['published']})"
         deal_ids.append(x["source"])
@@ -372,11 +412,15 @@ def build(as_of, facts, raw, spx, engine, out):
     opm, sg = n4.get("op_margin", h["prev_fy_op_margin"]), n4.get("sales_growth", h["prev_fy_sales_growth"])
     note_b = n4.get("basis", h["basis"])
     fig_note = f"{fy_l}, {BASIS_TEXT[note_b]}"
+    m_note = n4.get("margin_note") if a4 else h.get("margin_note")
+    pt_note = fig_note + (f"; {m_note} (display only)" if m_note else "")
     ext = f"; FY{q4_src['fy'] % 100:02d} from the {q4_src['quarter']} release ({q4_src['source']}, {q4_src['published']})" if a4 else ""
     norm = ("GAAP diluted EPS from continuing operations, like for like: " + "; ".join(
             f"{'FY%02d' % (min(v) % 100)}-{'FY%02d' % (max(v) % 100)} {BASIS_TEXT[b]}" for b, v in list(by_basis.items())[::-1])
             + ("; years before the newest basis scaled by the two bases' ratio in their first common year, so each year's change is a published one"
                if min(eps_hist) < min(by_basis[now_b]) else "; every year of this history is a published figure of the newest basis") + ext)
+    x_line = "".join(f"EPS_EXCLUDED  = {{{y}: {eps_x[y]}}}   # FY{y % 100:02d} is not in the history and its own days are not in the P/E window (a year distorted by one-off benefits, "
+                     f"method r2): {t['words']} ({t['source']}, {t['published']}); its revenues, shares and margins stay\n" for y, t in sorted(excluded.items()))
     activity = (f"Activity: PM USA cigarette volume {r_['vol_b']:.1f} vs {r_['vol_prior_b']:.1f} billion units; net revenues ${r_['nr_m']:,.0f}M less excise taxes "
                 f"${r_['ex_m']:,.0f}M; EPS GAAP, continuing operations"
                 + (f", as revised (the company '{rv['quote']}', {rv['source']}, {rv['published']})" if rv else "") + f"; {latest['scope_note']}")
@@ -438,13 +482,13 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 # {dist_text}
 EPS_BY_BASIS  = {R(by_basis)}   # as published: GAAP diluted EPS from continuing operations by the businesses in it; the P/E window reads these
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {norm}
-REVENUE_HIST  = {R({y: round(v, 4) for y, v in rev.items()})}   # net revenues less excise taxes, USD bn, like for like in the same way
+{x_line}REVENUE_HIST  = {R({y: round(v, 4) for y, v in rev.items()})}   # net revenues less excise taxes, USD bn, like for like in the same way
 SHARES_HIST   = {R({y: round(v, 1) for y, v in sorted(shares.items())})}   # {sh_txt}
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(fy_l)}
 PREV_FY_MARGIN = {opm}   # GAAP operating margin on net revenues less excise taxes, {fig_note}
-CHECK_PRETAX_MARGIN = {margin}   # pre-tax margin on net revenues less excise taxes, {fig_note}
-TAX_RATE      = {tax}   # provision for income taxes on pre-tax earnings, {fig_note}
-CONS_DIVIDEND = {annual:.2f}   # ${div['quarterly']:.2f} a quarter ({div['kind']}): '{div['quote']}' ({div['source']}, {div['published']})
+CHECK_PRETAX_MARGIN = {margin}   # pre-tax margin on net revenues less excise taxes, {pt_note}
+TAX_RATE      = {tax}   # provision for income taxes on pre-tax earnings, {pt_note}
+CONS_DIVIDEND = {annual:.2f}   # ${rate(div['quarterly'])} a quarter ({div['kind']}): '{div['quote']}' ({div['source']}, {div['published']})
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = "Operating margin change"
 KIND_TEXT     = "A tobacco company"
@@ -468,7 +512,7 @@ NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {fy_l} net revenues excl. excise {sg:+.1f}% ({BASIS_TEXT[note_b]}); {ql.split()[0]} PM USA volume {latest['vol_pct']:+.1f}%, {'smokeable products' if latest.get('segment') else 'its'} revenues excl. excise {latest['cig_pct']:+.1f}%")}
 BALANCE_TEXT    = {R(f"{h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B ({BASIS_TEXT[h['basis']]}), dividend ${annual:.2f} a year; net share change in BASE{deal}")}
 ACTIVITY_TEXT   = {R(activity)}
-CAPITAL_RETURN  = {R(f"a dividend of ${annual:.2f} a year (${div['quarterly']:.2f} a quarter)")}
+CAPITAL_RETURN  = {R(f"a dividend of ${annual:.2f} a year (${rate(div['quarterly'])} a quarter)")}
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = "Disruption theme: none in scope"
 THEME_SIGNAL_TRIGGER = "No live disruption theme covers a tobacco company"
