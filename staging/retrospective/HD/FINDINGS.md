@@ -449,7 +449,7 @@ Neighbouring weeks overlap: two falls (late 2018, March 2020), one surge and one
 
 # 2022-2026 (hindsight)
 
-The fifth part: 259 weekly dates from 2022-01-07 to 2026-12-18. Scored on 2026-12-23 on closes to 2026-12-22 (that day's own bar was dropped), after the build, validation outputs, README section and firewall result were committed and pushed
+The fifth part: 259 weekly dates from 2022-01-07 to 2026-12-18. Scored on 2026-12-23 on closes to 2026-12-21 (Yahoo gives none for 12-22, and that day's own bar was dropped), after the build, validation outputs, README section and firewall result were committed and pushed
 (764f82ad3, c9efc0b1a). 155 dates have a two-year outcome (to 2024-12-20); the 52 from 2024-12-27 to 2025-12-19 have one year, the 52 of 2026 at most six months. The year tables come from `retro/generators/hd/findings_tables.py 2022,2023,2024,2025,2026`.
 
 ## 2022 (52 dates)
