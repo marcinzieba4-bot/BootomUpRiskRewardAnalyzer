@@ -40,6 +40,7 @@ rm -rf $W; git worktree prune; mkdir -p $S/wt; git worktree add -q --no-checkout
 git ls-files $A/index.json >/dev/null; mkdir -p retro/.cache; cp $S/cache/* retro/.cache/ 2>/dev/null
 ND=$(git diff --name-only --diff-filter=A $MB origin/$BR -- "$A/$T/20*/model.py" | xargs -r -n1 dirname | sort); AD=$(ls -d $A/$T/20*/ | xargs -n1 basename)
 echo "-- dates: new $(echo "$ND" | grep -c .), all $(echo "$AD" | wc -l), $(echo "$ND" | head -1 | xargs -r basename) to $(echo "$ND" | tail -1 | xargs -r basename)"
+git ls-tree -r --name-only origin/$BR -- $A/$T | awk -F/ '$4~/^20/{n[$4]++; if($5=="model.py")m[$4]=1} END{for(k in n){t++; if(n[k]!=4||!m[k]) {b++; print "!! folder " k " holds " n[k] " files"}} print "date folders: " t ", not with four files: " b+0}'
 echo "earlier models changed: $(git diff --name-only --diff-filter=MD $MB origin/$BR -- "$A/$T/20*/" | grep -vc x^)"
 [ -n "$(git diff --name-only --diff-filter=MD $MB origin/$BR -- "$A/$T/20*/")" ] && git diff --name-only --diff-filter=MD $MB origin/$BR -- "$A/$T/20*/" | sed 's/.*\///' | sort | uniq -c
 F=$(echo "$ND" | head -1); python3 retro/retro_tool.py --archive $A run $F --no-index > $S/r0 2>&1 || tail -5 $S/r0
