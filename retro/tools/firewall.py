@@ -6816,7 +6816,7 @@ try:
         last["fy_actual"] = {"fy": max(int(y) for y in v0["eps_normalized"]) + 1, "fy_label": "FY99", "eps_normalized": 0.01, "eps_gaap": 0.01,
                              "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "sales_growth": -60.0, "pretax_margin": -50.0,
                              "pretax_margin_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED", "groups": [["PLANTED", 1, -99]],
-                             "groups_basis": "PLANTED",      # every earlier year restated, later year-ago areas on the public prints (SLB 2010-2013)
+                             "groups_basis": "PLANTED", "shares_note": "PLANTED",      # every earlier year restated, later year-ago areas on the public prints (SLB 2010-2013)
                              "restates": {y: {"eps_normalized": 0.01, "eps_gaap": 0.01, "revenue_usd_b": 0.01, "note": "PLANTED"} for y in v0["eps_normalized"]}}
         for p in f["prints"]:
             if p["published"] < cutoff and p.get("area_update", {}).get("published", later) >= cutoff:
@@ -6824,10 +6824,12 @@ try:
         v.update(company="PLANTED", exchange="PLANTED", symbol="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED",
                  fy_label="FY99", pe_window_start="2099-01-01", prev_fy_sales_growth=-60.0, prev_fy_pretax_margin=-50.0,
                  prev_fy_pretax_margin_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", groups=[["PLANTED", 1, -99]],
-                 groups_basis="PLANTED", theme_reads={"OFFSHORE": "PLANTED", "CLOUD": "PLANTED"},
+                 groups_basis="PLANTED", theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")},
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
-            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "display": "PLANTED"})
+            for n in range(1, 5):                            # with an absurd revenue guide for each of the year's quarters (SLB 2014-2017)
+                f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "display": "PLANTED",
+                                    "revenue_guide": {"quarter": f"Q{n} {y}", "revenue_m": 1.0, "prior_m": 99999.0, "prior_source": last["source"]}})
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     if TICKER == "CVX":    # absurd full-year actuals on the planted print and on a later Q4 print whose year is excluded; a later vintage whose
                            # every text and figure the models quote is planted, excluding a year; a later production outlook and interim

@@ -318,3 +318,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $87.27 | Schlumberger Limited, Q3 2013 results | 2.00 | -0.13 | 1.06x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -18.7% | -33.3pp | -5.6% | ✗ |
 | 2013-12-27 | $89.90 | Schlumberger Limited, Q3 2013 results | 2.00 | -0.21 | 1.16x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -17.5% | -33.8pp | -8.7% | ✗ |
 | 2013-12-31 | $90.11 | Schlumberger Limited, Q3 2013 results | 2.00 | -0.23 | 1.19x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -18.7% | -34.6pp | -9.1% | ✗ |
+| 2014-01-03 | $88.35 | Schlumberger Limited, Q3 2013 results | 2.00 | -0.18 | 1.12x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -17.0% | -32.8pp | -7.4% | ✗ |
+| 2014-01-10 | $88.17 | Schlumberger Limited, Q3 2013 results | 2.00 | -0.16 | 1.11x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -22.1% | -30.7pp | -7.5% | ✗ |
+| 2014-01-17 | $90.21 | Schlumberger Limited, Q4 and full-year 2013 results | 2.30 | +0.31 | 0.92x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -26.2% | -32.8pp | -9.9% | ✗ |
+| 2014-01-24 | $88.15 | Schlumberger Limited, Q4 and full-year 2013 results | 2.30 | +0.38 | 0.86x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -22.0% | -32.9pp | -8.2% | ✗ |
+| 2014-01-31 | $87.57 | Schlumberger Limited, Q4 and full-year 2013 results | 2.30 | +0.40 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -13.4% | -26.6pp | -7.9% | ✗ |
+| 2014-02-07 | $89.50 | Schlumberger Limited, Q4 and full-year 2013 results | 2.30 | +0.33 | 0.91x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -19.1% | -28.2pp | -10.3% | ✗ |
+| 2014-02-14 | $90.45 | Schlumberger Limited, Q4 and full-year 2013 results | 2.30 | +0.30 | 0.94x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -18.2% | -24.0pp | -11.6% | ✗ |
+| 2014-02-21 | $90.07 | Schlumberger Limited, Q4 and full-year 2013 results | 2.30 | +0.31 | 0.93x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -15.0% | -23.8pp | -11.5% | ✗ |
+| 2014-02-28 | $93.00 | Schlumberger Limited, Q4 and full-year 2013 results | 2.30 | +0.22 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -18.1% | -27.1pp | -14.5% | ✗ |
+| 2014-03-07 | $92.98 | Schlumberger Limited, Q4 and full-year 2013 results | 2.30 | +0.22 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -14.1% | -24.9pp | -14.7% | ✗ |
+| 2014-03-14 | $89.09 | Schlumberger Limited, Q4 and full-year 2013 results | 2.30 | +0.33 | 0.91x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -13.4% | -27.4pp | -11.2% | ✗ |
+| 2014-03-21 | $92.67 | Schlumberger Limited, Q4 and full-year 2013 results | 2.30 | +0.21 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -15.2% | -29.6pp | -14.8% | ✗ |
+| 2014-03-28 | $97.57 | Schlumberger Limited, Q4 and full-year 2013 results | 2.30 | +0.08 | 1.19x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -21.6% | -35.6pp | -19.2% | ✗ |
+| 2014-04-04 | $98.03 | Schlumberger Limited, Q4 and full-year 2013 results | 2.30 | +0.07 | 1.21x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -22.1% | -37.2pp | -19.8% | ✗ |
+| 2014-04-11 | $97.10 | Schlumberger Limited, Q4 and full-year 2013 results | 2.30 | +0.09 | 1.18x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -20.1% | -37.1pp | -19.3% | ✗ |
+| 2014-04-17 | $99.91 | Schlumberger Limited, Q1 2014 results | 2.00 | -0.30 | 1.29x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -20.0% | -35.9pp | -21.9% | ✗ |
+| 2014-04-25 | $101.75 | Schlumberger Limited, Q1 2014 results | 2.00 | -0.35 | 1.37x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -18.9% | -35.4pp | -23.5% | ✗ |
+| 2014-05-02 | $101.03 | Schlumberger Limited, Q1 2014 results | 2.00 | -0.34 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -17.7% | -32.7pp | -23.2% | ✗ |
+| 2014-05-09 | $100.22 | Schlumberger Limited, Q1 2014 results | 2.00 | -0.31 | 1.32x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -23.7% | -37.6pp | -23.0% | ✗ |
+| 2014-05-16 | $99.59 | Schlumberger Limited, Q1 2014 results | 2.00 | -0.29 | 1.30x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -22.0% | -36.3pp | -22.8% | ✗ |
+| 2014-05-23 | $101.39 | Schlumberger Limited, Q1 2014 results | 2.00 | -0.35 | 1.38x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -22.4% | -34.5pp | -24.5% | ✗ |
+| 2014-05-30 | $104.04 | Schlumberger Limited, Q1 2014 results | 2.00 | -0.42 | 1.50x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -21.8% | -35.2pp | -26.7% | ✗ |
+| 2014-06-06 | $105.99 | Schlumberger Limited, Q1 2014 results | 2.00 | -0.47 | 1.60x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -21.8% | -34.2pp | -28.3% | ✗ |
+| 2014-06-13 | $108.25 | Schlumberger Limited, Q1 2014 results | 2.00 | -0.63 | 1.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -24.8% | -36.4pp | -30.0% | ✓ |
+| 2014-06-20 | $108.83 | Schlumberger Limited, Q1 2014 results | 2.00 | -0.64 | 1.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -25.2% | -35.6pp | -30.6% | ✓ |
+| 2014-06-27 | $117.80 | Schlumberger Limited, Q1 2014 results | 2.00 | -0.83 | 2.52x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.0% | -39.3pp | -36.0% | ✓ |
+| 2014-07-03 | $117.50 | Schlumberger Limited, Q1 2014 results | 2.00 | -0.82 | 2.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -29.1% | -39.2pp | -35.9% | ✓ |
+| 2014-07-11 | $114.70 | Schlumberger Limited, Q1 2014 results | 2.00 | -0.77 | 2.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -28.7% | -41.5pp | -34.5% | ✓ |
+| 2014-07-18 | $112.36 | Schlumberger Limited, Q2 2014 results | 2.00 | -0.72 | 2.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -25.7% | -39.4pp | -33.2% | ✓ |
+| 2014-07-25 | $111.78 | Schlumberger Limited, Q2 2014 results | 2.00 | -0.71 | 2.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -24.4% | -38.2pp | -32.9% | ✓ |
+| 2014-08-01 | $107.95 | Schlumberger Limited, Q2 2014 results | 2.00 | -0.61 | 1.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -23.8% | -40.9pp | -30.6% | ✓ |
+| 2014-08-08 | $108.38 | Schlumberger Limited, Q2 2014 results | 2.00 | -0.63 | 1.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -20.4% | -37.6pp | -30.9% | ✓ |
+| 2014-08-15 | $106.53 | Schlumberger Limited, Q2 2014 results | 2.00 | -0.58 | 1.67x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -19.4% | -35.7pp | -29.8% | ✓ |
+| 2014-08-22 | $109.03 | Schlumberger Limited, Q2 2014 results | 2.00 | -0.64 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -21.3% | -35.2pp | -31.3% | ✓ |
+| 2014-08-29 | $109.64 | Schlumberger Limited, Q2 2014 results | 2.00 | -0.67 | 1.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -22.9% | -35.9pp | -31.6% | ✓ |
+| 2014-09-05 | $106.76 | Schlumberger Limited, Q2 2014 results | 2.00 | -0.59 | 1.68x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -22.8% | -35.5pp | -29.7% | ✓ |
+| 2014-09-12 | $102.22 | Schlumberger Limited, Q2 2014 results | 2.00 | -0.38 | 1.44x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -19.1% | -32.0pp | -26.5% | ✗ |
+| 2014-09-19 | $103.21 | Schlumberger Limited, Q2 2014 results | 2.00 | -0.40 | 1.49x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -22.6% | -33.2pp | -27.1% | ✗ |
+| 2014-09-26 | $103.46 | Schlumberger Limited, Q2 2014 results | 2.00 | -0.41 | 1.50x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -23.2% | -35.8pp | -27.3% | ✗ |
+| 2014-10-03 | $97.90 | Schlumberger Limited, Q2 2014 results | 2.00 | -0.26 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -15.4% | -29.6pp | -23.0% | ✗ |
+| 2014-10-10 | $93.07 | Schlumberger Limited, Q2 2014 results | 2.00 | -0.13 | 1.09x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -7.3% | -25.3pp | -18.8% | ✗ |
+| 2014-10-17 | $93.97 | Schlumberger Limited, Q3 2014 results | 2.00 | -0.12 | 1.12x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -9.7% | -26.9pp | -19.5% | ✗ |
+| 2014-10-24 | $97.24 | Schlumberger Limited, Q3 2014 results | 2.00 | -0.23 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -13.4% | -27.2pp | -22.1% | ✗ |
+| 2014-10-31 | $98.66 | Schlumberger Limited, Q3 2014 results | 2.00 | -0.27 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -15.8% | -25.4pp | -23.2% | ✗ |
+| 2014-11-07 | $98.73 | Schlumberger Limited, Q3 2014 results | 2.00 | -0.27 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -15.3% | -24.3pp | -23.2% | ✗ |
+| 2014-11-14 | $95.32 | Schlumberger Limited, Q3 2014 results | 2.00 | -0.17 | 1.17x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | -13.3% | -23.6pp | -20.5% | ✗ |
+| 2014-11-21 | $97.87 | Schlumberger Limited, Q3 2014 results | 2.00 | -0.25 | 1.30x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -12.5% | -23.2pp | -22.5% | ✗ |
+| 2014-11-28 | $85.95 | Schlumberger Limited, Q3 2014 results | 2.00 | +0.13 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -1.2% | -11.7pp | -11.6% | ✓ |
+| 2014-12-05 | $87.16 | Schlumberger Limited, Q3 2014 results | 2.00 | +0.07 | 0.91x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +1.5% | -8.9pp | -12.7% | ✓ |
+| 2014-12-12 | $80.00 | Schlumberger Limited, Q3 2014 results | 2.00 | +0.27 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +11.3% | -5.6pp | -4.6% | ✗ |
+| 2014-12-19 | $87.52 | Schlumberger Limited, Q3 2014 results | 2.00 | +0.06 | 0.92x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +1.8% | -11.6pp | -12.4% | ✓ |
+| 2014-12-26 | $87.13 | Schlumberger Limited, Q3 2014 results | 2.00 | +0.07 | 0.91x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.7% | -9.7pp | -11.7% | ✓ |
+| 2015-01-02 | $85.67 | Schlumberger Limited, Q3 2014 results | 2.00 | +0.12 | 0.87x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.7% | -10.4pp | -10.0% | ✓ |
+| 2015-01-09 | $81.22 | Schlumberger Limited, Q3 2014 results | 2.00 | +0.25 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +10.5% | -4.6pp | -4.6% | ✗ |
+| 2015-01-16 | $81.33 | Schlumberger Limited, Q4 and full-year 2014 results | 2.00 | +0.36 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.2% | -7.7pp | -4.2% | ✗ |
+| 2015-01-23 | $82.00 | Schlumberger Limited, Q4 and full-year 2014 results | 2.00 | +0.35 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +7.6% | -7.0pp | -4.5% | ✗ |
+| 2015-01-30 | $82.39 | Schlumberger Limited, Q4 and full-year 2014 results | 2.00 | +0.35 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +6.3% | -12.1pp | -4.6% | ✗ |
+| 2015-02-06 | $86.16 | Schlumberger Limited, Q4 and full-year 2014 results | 2.00 | +0.27 | 0.70x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -0.5% | -16.2pp | -8.4% | ✗ |
+| 2015-02-13 | $88.38 | Schlumberger Limited, Q4 and full-year 2014 results | 2.00 | +0.22 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -2.9% | -18.0pp | -10.5% | ✗ |
+| 2015-02-20 | $85.88 | Schlumberger Limited, Q4 and full-year 2014 results | 2.00 | +0.27 | 0.69x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -1.4% | -16.9pp | -7.7% | ✗ |
+| 2015-02-27 | $84.16 | Schlumberger Limited, Q4 and full-year 2014 results | 2.00 | +0.30 | 0.66x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +1.1% | -15.6pp | -5.6% | ✗ |
+| 2015-03-06 | $83.11 | Schlumberger Limited, Q4 and full-year 2014 results | 2.00 | +0.32 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.9% | -16.8pp | -4.3% | ✗ |
+| 2015-03-13 | $80.42 | Schlumberger Limited, Q4 and full-year 2014 results | 2.00 | +0.37 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.7% | -17.1pp | -0.9% | ✗ |
+| 2015-03-20 | $82.37 | Schlumberger Limited, Q4 and full-year 2014 results | 2.00 | +0.34 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.7% | -16.1pp | -3.1% | ✗ |
+| 2015-03-27 | $83.31 | Schlumberger Limited, Q4 and full-year 2014 results | 2.00 | +0.32 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -2.7% | -20.6pp | -4.2% | ✗ |
+| 2015-04-02 | $84.39 | Schlumberger Limited, Q4 and full-year 2014 results | 2.00 | +0.30 | 0.66x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -2.7% | -21.2pp | -5.3% | ✗ |
+| 2015-04-10 | $89.11 | Schlumberger Limited, Q4 and full-year 2014 results | 2.00 | +0.20 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -7.2% | -23.4pp | -10.2% | ✗ |
+| 2015-04-17 | $92.86 | Schlumberger Limited, Q1 2015 results | 2.00 | -0.15 | 0.87x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -11.4% | -28.5pp | -13.7% | ✗ |
+| 2015-04-24 | $91.61 | Schlumberger Limited, Q1 2015 results | 2.00 | -0.12 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -14.7% | -31.0pp | -12.6% | ✗ |
+| 2015-05-01 | $93.00 | Schlumberger Limited, Q1 2015 results | 2.00 | -0.15 | 0.87x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -18.0% | -35.4pp | -14.1% | ✗ |
+| 2015-05-08 | $92.43 | Schlumberger Limited, Q1 2015 results | 2.00 | -0.13 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -17.5% | -35.0pp | -13.7% | ✗ |
+| 2015-05-15 | $92.14 | Schlumberger Limited, Q1 2015 results | 2.00 | -0.13 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -17.5% | -34.8pp | -13.4% | ✗ |
+| 2015-05-22 | $92.02 | Schlumberger Limited, Q1 2015 results | 2.00 | -0.12 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -17.5% | -34.1pp | -13.4% | ✗ |
+| 2015-05-29 | $90.77 | Schlumberger Limited, Q1 2015 results | 2.00 | -0.11 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -18.4% | -37.0pp | -12.3% | ✗ |
+| 2015-06-05 | $90.17 | Schlumberger Limited, Q1 2015 results | 2.00 | -0.10 | 0.80x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -18.7% | -39.3pp | -11.8% | ✗ |
+| 2015-06-12 | $90.15 | Schlumberger Limited, Q1 2015 results | 2.00 | -0.10 | 0.80x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -18.7% | -38.8pp | -12.1% | ✗ |
+| 2015-06-19 | $86.62 | Schlumberger Limited, Q1 2015 results | 2.00 | -0.05 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -16.8% | -37.1pp | -8.7% | ✗ |
+| 2015-06-26 | $86.67 | Schlumberger Limited, Q1 2015 results | 2.00 | -0.05 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -19.4% | -39.6pp | -9.0% | ✗ |
+| 2015-07-02 | $84.01 | Schlumberger Limited, Q1 2015 results | 2.00 | -0.01 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -16.9% | -37.8pp | -6.3% | ✗ |
+| 2015-07-10 | $83.96 | Schlumberger Limited, Q1 2015 results | 2.00 | -0.01 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -17.4% | -38.6pp | -6.6% | ✗ |
+| 2015-07-17 | $83.71 | Schlumberger Limited, Q2 2015 results | 1.65 | -0.50 | 0.66x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | -15.4% | -35.2pp | -6.6% | ✓ |
+| 2015-07-24 | $82.90 | Schlumberger Limited, Q2 2015 results | 1.65 | -0.49 | 0.64x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -15.1% | -38.0pp | -6.0% | ✗ |
+| 2015-07-31 | $82.82 | Schlumberger Limited, Q2 2015 results | 1.65 | -0.49 | 0.64x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -12.5% | -34.1pp | -6.2% | ✗ |
+| 2015-08-07 | $82.25 | Schlumberger Limited, Q2 2015 results | 1.65 | -0.49 | 0.63x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -14.2% | -37.7pp | -5.9% | ✗ |
+| 2015-08-14 | $83.86 | Schlumberger Limited, Q2 2015 results | 1.65 | -0.51 | 0.67x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | -19.0% | -41.0pp | -8.1% | ✓ |
+| 2015-08-21 | $77.50 | Schlumberger Limited, Q2 2015 results | 1.65 | -0.23 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -13.5% | -40.9pp | -1.0% | ✗ |
+| 2015-08-28 | $76.06 | Schlumberger Limited, Q2 2015 results | 1.65 | -0.22 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.3% | -38.6pp | +0.4% | ✗ |
+| 2015-09-04 | $75.00 | Schlumberger Limited, Q2 2015 results | 1.65 | -0.20 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.2% | -43.6pp | +1.4% | ✗ |
+| 2015-09-11 | $73.70 | Schlumberger Limited, Q2 2015 results | 1.65 | -0.19 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.3% | -36.6pp | +2.9% | ✗ |
+| 2015-09-18 | $72.54 | Schlumberger Limited, Q2 2015 results | 1.65 | -0.17 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.9% | -33.4pp | +4.3% | ✗ |
+| 2015-09-25 | $72.90 | Schlumberger Limited, Q2 2015 results | 1.65 | -0.18 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.0% | -32.8pp | +3.5% | ✗ |
+| 2015-10-02 | $70.32 | Schlumberger Limited, Q2 2015 results | 1.65 | -0.14 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.3% | -29.8pp | +7.1% | ✗ |
+| 2015-10-09 | $76.36 | Schlumberger Limited, Q2 2015 results | 1.65 | -0.22 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.3% | -36.0pp | -1.6% | ✗ |
+| 2015-10-16 | $74.51 | Schlumberger Limited, Q3 2015 results | 1.30 | -0.61 | 0.50x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -5.0% | -35.1pp | +0.4% | ✓ |
+| 2015-10-23 | $78.35 | Schlumberger Limited, Q3 2015 results | 1.30 | -0.85 | 0.57x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -15.9% | -43.7pp | -4.9% | ✓ |
+| 2015-10-30 | $78.16 | Schlumberger Limited, Q3 2015 results | 1.30 | -0.85 | 0.57x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -12.9% | -40.8pp | -5.1% | ✓ |
+| 2015-11-06 | $79.06 | Schlumberger Limited, Q3 2015 results | 1.30 | -0.86 | 0.60x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -10.1% | -37.7pp | -6.6% | ✓ |
+| 2015-11-13 | $76.14 | Schlumberger Limited, Q3 2015 results | 1.30 | -0.63 | 0.54x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -9.3% | -41.4pp | -3.3% | ✓ |
+| 2015-11-20 | $77.15 | Schlumberger Limited, Q3 2015 results | 1.30 | -0.64 | 0.56x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -14.8% | -42.6pp | -5.1% | ✓ |
+| 2015-11-27 | $77.33 | Schlumberger Limited, Q3 2015 results | 1.30 | -0.64 | 0.56x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -15.5% | -44.0pp | -5.7% | ✓ |
+| 2015-12-04 | $74.71 | Schlumberger Limited, Q3 2015 results | 1.30 | -0.62 | 0.52x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -8.8% | -39.2pp | -2.9% | ✓ |
+| 2015-12-11 | $69.82 | Schlumberger Limited, Q3 2015 results | 1.30 | -0.56 | 0.43x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -1.8% | -38.3pp | +3.3% | ✓ |
+| 2015-12-18 | $67.34 | Schlumberger Limited, Q3 2015 results | 1.30 | -0.53 | 0.39x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +0.4% | -38.4pp | +6.4% | ✓ |
+| 2015-12-24 | $70.53 | Schlumberger Limited, Q3 2015 results | 1.30 | -0.57 | 0.45x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +1.3% | -33.3pp | +1.1% | ✓ |
+| 2015-12-31 | $69.75 | Schlumberger Limited, Q3 2015 results | 1.30 | -0.56 | 0.43x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +2.4% | -33.1pp | +1.9% | ✓ |
+| 2016-01-08 | $65.08 | Schlumberger Limited, Q3 2015 results | 1.30 | -0.50 | 0.36x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +21.1% | -26.5pp | +8.9% | ✓ |
+| 2016-01-15 | $63.01 | Schlumberger Limited, Q3 2015 results | 1.30 | -0.47 | 0.33x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +30.1% | -22.9pp | +12.1% | ✗ |
+| 2016-01-22 | $65.20 | Schlumberger Limited, Q4 and full-year 2015 results | 1.30 | -1.85 | 3.61x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.5% | -24.8pp | +8.2% | ✓ |
+| 2016-01-29 | $72.27 | Schlumberger Limited, Q4 and full-year 2015 results | 1.30 | -2.23 | 9.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.2% | -40.6pp | -2.6% | ✓ |
+| 2016-02-05 | $68.81 | Schlumberger Limited, Q4 and full-year 2015 results | 1.30 | -2.09 | 5.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.5% | -35.9pp | +2.0% | ✓ |
+| 2016-02-12 | $70.31 | Schlumberger Limited, Q4 and full-year 2015 results | 1.30 | -2.15 | 6.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.8% | -46.4pp | -0.5% | ✓ |
+| 2016-02-19 | $72.87 | Schlumberger Limited, Q4 and full-year 2015 results | 1.30 | -2.25 | 10.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.6% | -50.7pp | -4.4% | ✓ |
+| 2016-02-26 | $72.47 | Schlumberger Limited, Q4 and full-year 2015 results | 1.30 | -2.24 | 9.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.4% | -49.6pp | -4.3% | ✓ |
+| 2016-03-04 | $74.83 | Schlumberger Limited, Q4 and full-year 2015 results | 1.30 | -2.33 | 17.61x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.2% | -46.1pp | -7.7% | ✓ |
+| 2016-03-11 | $75.00 | Schlumberger Limited, Q4 and full-year 2015 results | 1.30 | -2.34 | 18.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.0% | -45.1pp | -8.2% | ✓ |
+| 2016-03-18 | $73.52 | Schlumberger Limited, Q4 and full-year 2015 results | 1.30 | -2.28 | 12.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.7% | -43.4pp | -6.7% | ✓ |
+| 2016-03-24 | $72.58 | Schlumberger Limited, Q4 and full-year 2015 results | 1.30 | -2.24 | 9.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.1% | -37.8pp | -5.8% | ✓ |
+| 2016-04-01 | $72.12 | Schlumberger Limited, Q4 and full-year 2015 results | 1.30 | -2.22 | 9.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.6% | -36.3pp | -5.6% | ✓ |
+| 2016-04-08 | $73.85 | Schlumberger Limited, Q4 and full-year 2015 results | 1.30 | -2.29 | 13.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.4% | -39.0pp | -8.2% | ✓ |
+| 2016-04-15 | $76.26 | Schlumberger Limited, Q4 and full-year 2015 results | 1.30 | -2.38 | 32.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.7% | -37.8pp | -11.3% | ✓ |
+| 2016-04-22 | $79.93 | Schlumberger Limited, Q1 2016 results | 1.30 | -2.51 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -8.4% | -40.5pp | -15.6% | ✓ |
+| 2016-04-29 | $80.34 | Schlumberger Limited, Q1 2016 results | 1.30 | -2.52 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.0% | -42.8pp | -16.1% | ✓ |
+| 2016-05-06 | $75.12 | Schlumberger Limited, Q1 2016 results | 1.30 | -2.34 | 19.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.1% | -37.0pp | -10.4% | ✓ |
+| 2016-05-13 | $72.43 | Schlumberger Limited, Q1 2016 results | 1.30 | -2.22 | 9.59x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.7% | -34.2pp | -7.1% | ✓ |
+| 2016-05-20 | $74.96 | Schlumberger Limited, Q1 2016 results | 1.30 | -2.33 | 18.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.4% | -32.2pp | -10.2% | ✓ |
+| 2016-05-27 | $77.17 | Schlumberger Limited, Q1 2016 results | 1.30 | -2.42 | 70.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.6% | -40.5pp | -12.7% | ✓ |
+| 2016-06-03 | $75.63 | Schlumberger Limited, Q1 2016 results | 1.30 | -2.35 | 23.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.2% | -38.8pp | -11.0% | ✓ |
+| 2016-06-10 | $78.53 | Schlumberger Limited, Q1 2016 results | 1.30 | -2.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.5% | -43.4pp | -14.3% | ✓ |
+| 2016-06-17 | $77.50 | Schlumberger Limited, Q1 2016 results | 1.30 | -2.42 | 117.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -8.6% | -47.4pp | -13.1% | ✓ |
+| 2016-06-24 | $76.66 | Schlumberger Limited, Q1 2016 results | 1.30 | -2.39 | 43.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.9% | -47.8pp | -12.2% | ✓ |
+| 2016-07-01 | $79.52 | Schlumberger Limited, Q1 2016 results | 1.30 | -2.50 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -10.7% | -44.5pp | -15.3% | ✓ |
+| 2016-07-08 | $78.74 | Schlumberger Limited, Q1 2016 results | 1.30 | -2.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.8% | -43.8pp | -14.5% | ✓ |
+| 2016-07-15 | $79.35 | Schlumberger Limited, Q1 2016 results | 1.30 | -2.49 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.2% | -43.1pp | -15.1% | ✓ |
+| 2016-07-22 | $81.61 | Schlumberger Limited, Q2 2016 results | 1.70 | -2.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.1% | -47.3pp | -17.4% | ✓ |
+| 2016-07-29 | $80.52 | Schlumberger Limited, Q2 2016 results | 1.70 | -2.11 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -11.8% | -45.8pp | -16.3% | ✓ |
+| 2016-08-05 | $81.20 | Schlumberger Limited, Q2 2016 results | 1.70 | -2.13 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -13.9% | -48.3pp | -17.1% | ✓ |
+| 2016-08-12 | $81.20 | Schlumberger Limited, Q2 2016 results | 1.70 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -13.7% | -47.7pp | -17.1% | ✓ |
+| 2016-08-19 | $83.31 | Schlumberger Limited, Q2 2016 results | 1.70 | -2.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -19.8% | -54.6pp | -19.2% | ✓ |
+| 2016-08-26 | $80.90 | Schlumberger Limited, Q2 2016 results | 1.70 | -2.11 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.4% | -51.1pp | -16.7% | ✓ |
+| 2016-09-02 | $78.55 | Schlumberger Limited, Q2 2016 results | 1.70 | -2.04 | 132.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -15.1% | -52.5pp | -14.2% | ✓ |
+| 2016-09-09 | $77.56 | Schlumberger Limited, Q2 2016 results | 1.70 | -1.99 | 40.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.9% | -57.2pp | -13.2% | ✓ |
+| 2016-09-16 | $76.33 | Schlumberger Limited, Q2 2016 results | 1.70 | -1.94 | 21.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.5% | -54.8pp | -12.0% | ✓ |
+| 2016-09-23 | $75.92 | Schlumberger Limited, Q2 2016 results | 1.70 | -1.92 | 18.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.2% | -53.9pp | -11.7% | ✓ |
+| 2016-09-30 | $78.64 | Schlumberger Limited, Q2 2016 results | 1.70 | -2.04 | 165.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.4% | -56.4pp | -14.9% | ✓ |
+| 2016-10-07 | $81.31 | Schlumberger Limited, Q2 2016 results | 1.70 | -2.13 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.6% | -56.0pp | -17.9% | ✓ |
+| 2016-10-14 | $81.32 | Schlumberger Limited, Q2 2016 results | 1.70 | -2.13 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -22.1% | -56.2pp | -18.1% | ✓ |
+| 2016-10-21 | $80.47 | Schlumberger Limited, Q3 2016 results | 1.70 | -2.09 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -22.4% | -56.0pp | -17.3% | ✓ |
+| 2016-10-28 | $79.20 | Schlumberger Limited, Q3 2016 results | 1.70 | -2.05 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -28.2% | -57.6pp | -16.2% | ✓ |
+| 2016-11-04 | $77.84 | Schlumberger Limited, Q3 2016 results | 1.70 | -2.00 | 50.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -28.8% | -63.9pp | -15.1% | ✓ |
+| 2016-11-11 | $78.66 | Schlumberger Limited, Q3 2016 results | 1.70 | -2.02 | 175.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -30.8% | -63.7pp | -16.3% | ✓ |
+| 2016-11-18 | $80.00 | Schlumberger Limited, Q3 2016 results | 1.70 | -2.08 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -34.7% | -64.5pp | -18.1% | ✓ |
+| 2016-11-25 | $81.29 | Schlumberger Limited, Q3 2016 results | 1.70 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.0% | -61.3pp | -19.7% | ✓ |
+| 2016-12-02 | $85.01 | Schlumberger Limited, Q3 2016 results | 1.70 | -2.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -42.2% | -72.2pp | -23.6% | ✓ |
+| 2016-12-09 | $84.78 | Schlumberger Limited, Q3 2016 results | 1.70 | -2.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -44.5% | -65.2pp | -23.7% | ✓ |
+| 2016-12-16 | $85.50 | Schlumberger Limited, Q3 2016 results | 1.70 | -2.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -49.6% | -69.1pp | -24.9% | ✓ |
+| 2016-12-23 | $85.51 | Schlumberger Limited, Q3 2016 results | 1.70 | -2.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -53.6% | -64.6pp | -25.6% | ✓ |
+| 2016-12-30 | $83.95 | Schlumberger Limited, Q3 2016 results | 1.70 | -2.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -51.6% | -66.9pp | -24.8% | ✓ |
+| 2017-01-06 | $86.48 | Schlumberger Limited, Q3 2016 results | 1.70 | -2.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -50.2% | -65.6pp | -27.6% | ✓ |
+| 2017-01-13 | $84.82 | Schlumberger Limited, Q3 2016 results | 1.70 | -2.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -46.1% | -64.5pp | -27.0% | ✓ |
+| 2017-01-20 | $86.49 | Schlumberger Limited, Q4 and full-year 2016 results | 1.85 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.7% | -65.5pp | -29.2% | ✓ |
+| 2017-01-27 | $84.50 | Schlumberger Limited, Q4 and full-year 2016 results | 1.85 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -42.0% | -62.4pp | -28.2% | ✓ |
+| 2017-02-03 | $82.50 | Schlumberger Limited, Q4 and full-year 2016 results | 1.85 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.1% | -63.2pp | -27.2% | ✓ |
+| 2017-02-10 | $82.16 | Schlumberger Limited, Q4 and full-year 2016 results | 1.85 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.1% | -64.2pp | -27.5% | ✓ |
+| 2017-02-17 | $80.65 | Schlumberger Limited, Q4 and full-year 2016 results | 1.85 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -39.3% | -61.5pp | -26.7% | ✓ |
+| 2017-02-24 | $80.15 | Schlumberger Limited, Q4 and full-year 2016 results | 1.85 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -39.7% | -61.8pp | -26.7% | ✓ |
+| 2017-03-03 | $80.70 | Schlumberger Limited, Q4 and full-year 2016 results | 1.85 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -39.0% | -60.8pp | -27.7% | ✓ |
+| 2017-03-10 | $78.69 | Schlumberger Limited, Q4 and full-year 2016 results | 1.85 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -42.4% | -62.1pp | -26.5% | ✓ |
+| 2017-03-17 | $79.55 | Schlumberger Limited, Q4 and full-year 2016 results | 1.85 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.7% | -64.6pp | -27.9% | ✓ |
+| 2017-03-24 | $76.96 | Schlumberger Limited, Q4 and full-year 2016 results | 1.85 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -39.6% | -63.3pp | -26.0% | ✓ |
+| 2017-03-31 | $78.10 | Schlumberger Limited, Q4 and full-year 2016 results | 1.85 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -39.1% | -63.2pp | -27.6% | ✓ |
+| 2017-04-07 | $78.33 | Schlumberger Limited, Q4 and full-year 2016 results | 1.85 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -37.4% | -64.4pp | -28.3% | ✓ |
+| 2017-04-13 | $78.15 | Schlumberger Limited, Q4 and full-year 2016 results | 1.85 | -2.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.5% | -65.6pp | -28.7% | ✓ |
+| 2017-04-21 | $74.84 | Schlumberger Limited, Q1 2017 results | 2.20 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.8% | -61.7pp | -26.1% | ✓ |
+| 2017-04-28 | $72.59 | Schlumberger Limited, Q1 2017 results | 2.20 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -34.8% | -62.3pp | -24.5% | ✓ |
+| 2017-05-05 | $71.97 | Schlumberger Limited, Q1 2017 results | 2.20 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -37.1% | -64.0pp | -24.6% | ✓ |
+| 2017-05-12 | $71.02 | Schlumberger Limited, Q1 2017 results | 2.20 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.7% | -63.4pp | -24.4% | ✓ |
+| 2017-05-19 | $71.75 | Schlumberger Limited, Q1 2017 results | 2.20 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -40.0% | -64.2pp | -26.1% | ✓ |
+| 2017-05-26 | $70.09 | Schlumberger Limited, Q1 2017 results | 2.20 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.5% | -62.7pp | -25.3% | ✓ |
+| 2017-06-02 | $68.96 | Schlumberger Limited, Q1 2017 results | 2.20 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -44.6% | -61.5pp | -24.9% | ✓ |
+| 2017-06-09 | $69.68 | Schlumberger Limited, Q1 2017 results | 2.20 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.2% | -65.5pp | -26.6% | ✓ |
+| 2017-06-16 | $68.58 | Schlumberger Limited, Q1 2017 results | 2.20 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.8% | -64.7pp | -26.4% | ✓ |
+| 2017-06-23 | $65.93 | Schlumberger Limited, Q1 2017 results | 2.20 | -1.86 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.0% | -60.1pp | -24.3% | ✓ |
+| 2017-06-30 | $65.84 | Schlumberger Limited, Q1 2017 results | 2.20 | -1.86 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.6% | -59.0pp | -25.0% | ✓ |
+| 2017-07-07 | $65.08 | Schlumberger Limited, Q1 2017 results | 2.20 | -1.84 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.1% | -60.6pp | -24.8% | ✓ |
+| 2017-07-14 | $66.85 | Schlumberger Limited, Q1 2017 results | 2.20 | -1.89 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -33.0% | -59.6pp | -27.6% | ✓ |
+| 2017-07-21 | $66.53 | Schlumberger Limited, Q2 2017 results | 2.20 | -1.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.8% | -60.4pp | -28.1% | ✓ |
+| 2017-07-28 | $68.46 | Schlumberger Limited, Q2 2017 results | 2.20 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.7% | -62.2pp | -30.9% | ✓ |
+| 2017-08-04 | $67.54 | Schlumberger Limited, Q2 2017 results | 2.20 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.7% | -61.1pp | -30.8% | ✓ |
+| 2017-08-11 | $63.83 | Schlumberger Limited, Q2 2017 results | 2.20 | -1.84 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -39.6% | -63.3pp | -27.7% | ✓ |
+| 2017-08-18 | $63.32 | Schlumberger Limited, Q2 2017 results | 2.20 | -1.83 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -42.0% | -65.3pp | -28.1% | ✓ |
+| 2017-08-25 | $63.88 | Schlumberger Limited, Q2 2017 results | 2.20 | -1.84 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.6% | -64.3pp | -29.7% | ✓ |
+| 2017-09-01 | $63.35 | Schlumberger Limited, Q2 2017 results | 2.20 | -1.83 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.3% | -65.5pp | -30.1% | ✓ |
+| 2017-09-08 | $64.86 | Schlumberger Limited, Q2 2017 results | 2.20 | -1.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -41.1% | -66.2pp | -32.4% | ✓ |
+| 2017-09-15 | $67.24 | Schlumberger Limited, Q2 2017 results | 2.20 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.5% | -63.0pp | -35.5% | ✓ |
+| 2017-09-22 | $68.80 | Schlumberger Limited, Q2 2017 results | 2.20 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -40.0% | -63.8pp | -37.7% | ✓ |
+| 2017-09-29 | $69.76 | Schlumberger Limited, Q2 2017 results | 2.20 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -45.1% | -66.8pp | -39.3% | ✓ |
+| 2017-10-06 | $68.34 | Schlumberger Limited, Q2 2017 results | 2.20 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -47.5% | -67.3pp | -38.9% | ✓ |
+| 2017-10-13 | $67.17 | Schlumberger Limited, Q2 2017 results | 2.20 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -45.7% | -66.0pp | -38.7% | ✓ |
+| 2017-10-20 | $63.15 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -42.5% | -62.5pp | -35.7% | ✓ |
+| 2017-10-27 | $63.55 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.5% | -59.6pp | -36.7% | ✓ |
+| 2017-11-03 | $63.58 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -39.5% | -62.1pp | -37.3% | ✓ |
+| 2017-11-10 | $65.74 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.34 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -38.6% | -62.4pp | -39.8% | ✓ |
+| 2017-11-17 | $61.96 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.24 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.5% | -61.5pp | -36.5% | ✓ |
+| 2017-11-24 | $61.93 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.24 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -34.4% | -57.9pp | -36.8% | ✓ |
+| 2017-12-01 | $64.73 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -37.9% | -60.7pp | -39.8% | ✓ |
+| 2017-12-08 | $63.54 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.6% | -58.2pp | -38.9% | ✓ |
+| 2017-12-15 | $62.09 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.25 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -30.7% | -53.2pp | -37.6% | ✓ |
+| 2017-12-22 | $67.44 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -35.6% | -59.5pp | -42.5% | ✓ |
+| 2017-12-29 | $67.39 | Schlumberger Limited, Q3 2017 results | 2.55 | -1.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -34.7% | -59.7pp | -42.3% | ✓ |
