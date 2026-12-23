@@ -95989,9 +95989,157 @@ of the checkout ran them, one run at a time in each. A print planted on 2026-06-
 
 <!-- end of AMZN -->
 
-## HLT (Hilton Worldwide Holdings Inc.): the hundred-and-forty-sixth ticker, in staging, from its 2013 listing
+## HLT (Hilton Worldwide Holdings Inc.): the hundred-and-forty-sixth ticker, in staging, from its 2013 listing, 2014-02-28 to 2017-12-29 (2008 to 2014-02-21: every date refused)
 
-<!-- HLT section: in progress -->
+The HLT series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/HLT.json`, generated from the filings by `retro/generators/hlt/gen_hlt.py`), builder (`retro/build_hlt.py`, the MPC new-listing
+builder with its gate, the MAR fee guides and the HON split-with-distribution record) and engine (`retro/templates/hlt_engine.py.tmpl`, with
+hotel signals). The method is still r2. Other tickers' sections were read for method encodings only; none of their facts, outcomes or findings
+enters an HLT model, and the 2026 analyses in the repository were not read. Outputs go to `staging/retrospective/HLT/`.
+
+```bash
+python3 retro/tools/edgar.py index 1585689 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1585689 <dir> --from 2013-09-01 --to 2018-02-28 --forms 8-K 8-K/A 10-Q 10-K 10-K/A S-1 S-1/A 424B4
+python3 -I retro/generators/hlt/gen_hlt.py --filings <dir>                  # retro/facts/HLT.json and <dir>/checklist_hlt.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_hlt.json                 # 372/372
+python3 retro/build_hlt.py --weekly 2013-12-12 2017-12-31                   # 11 refused, 201 built (2014-02-28 .. 2017-12-29)
+python3 retro/build_hlt.py --gate-md                                        # staging/retrospective/HLT/GATE.md: 523 dates, 322 refused
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/HLT/20*/ --no-index
+python3 retro/generators/hlt/controls_hlt.py                                # 203 controls (--part k/4 to share the work)
+python3 retro/generators/hlt/sens_hlt.py <scratch>                          # the sensitivity below
+python3 retro/tools/firewall.py <cutoff> HLT                                # the 29 cutoffs below, one at a time
+```
+
+### HLT 2008-2017: 201 dates, 2014-02-28 to 2017-12-29; every date before refused
+
+**What was asked and what could be built.** The owner asked for every year from 2008. The first buildable date is **2014-02-28**. The 322
+earlier weekly dates are refused, each with its reason in `GATE.md`:
+
+- **2008-01-04 to 2013-12-06 (311 dates): no close.** Hilton Worldwide Holdings began trading on the NYSE on 2013-12-12. Hilton Hotels
+  Corporation, listed until Blackstone bought it in 2007, is another listing: neither its prices nor its earnings are substituted (the CTVA,
+  KMI, PSX and KHC rule).
+- **2013-12-13 to 2014-02-21 (11 dates): a close, but no full year of Hilton's own EPS.** The S-1's last amendment and the prospectus print five
+  years of statements without earnings per share. Their only per-share figures are pro forma ($0.29 for 2012): unused (the CTVA, DOW, ABBV, PSX
+  and MPC rule).
+- **2014-02-28 is the first date that passes.** The Q4 2013 release (Thursday 2014-02-27, 06:02 ET) prints 2012 and 2013, and the FY2013 10-K
+  (accepted that day at 16:15 ET, so public on the Friday) prints 2009-2013 on the shares of the 9,205,128-for-1 split of the offering.
+
+**A full-data batch.** SEC served every document to `edgar.py`'s generic client name on 2026-12-23 (the owner's email was not used). Read by the
+session's model, with no delegated transcription: the prospectus's selected data, statements and discussion; the sixteen releases of Q4 2013 to
+Q3 2017; Items 1, 1A, 5, 6, 7 and 8 of the FY2013-FY2016 10-Ks by targeted excerpts; the 8-K of 2017-05-24 recasting the FY2016 10-K; and every
+other 8-K by item and opening text. The 10-Qs were searched for dividends and repurchases only. Source ids `HLT1`-`HLT28`, in date order.
+Decided on 2026-12-23, before any outcome was computed:
+
+- **EPS: the company's figure adjusted for special items, from 2012 (the ACN rule).** 2012 $0.45, 2013 $0.53, 2014 $0.69, 2015 $0.81 (after the
+  reverse split $2.44) and 2016 $2.68; GAAP $0.38, $0.45, $0.68, $1.42 and $1.05. Each release names what it removes (the offering's share-based
+  compensation, debt gains, hotel sales, a $640 million tax benefit in 2015, a $513 million tax charge in 2016, spin-off costs): one-off events,
+  with no amortization line. No earlier year has such a figure, so 2011 is GAAP, $0.27.
+- **2009 and 2010 are out.** 2009 is a loss, $(0.58), also without its $475 million of impairments. 2010's $0.14 fails the mirror test: a $789
+  million gain on debt restructuring; without the listed items the year is a loss.
+- **2011 is kept, on the listed items summed** (the practice since CB, NEM and MMM): $182 million of valuation allowances released and a $20
+  million insurance recovery against $161 million of impairments, at the prospectus's 38.4% tax rate. Reading the benefits alone would exclude it.
+- **The history therefore starts with 2011,** revenues and share counts included, and the P/E window on 2013-12-12.
+- **Current-FY EPS is the midpoint of the year's guide** of adjusted EPS, which every release gives: FY14 $0.59, $0.655, $0.685, $0.70; FY15 $0.805,
+  $0.81, $0.82, $0.82; FY16 $0.95, $0.95, $0.89, $0.875; FY17 $1.70, $1.77, $1.815, $1.89.
+- **BASE is the next quarter's guide of management and franchise fee growth, as the release states it** (the MAR rule), plus the net share change.
+  It moves from +10-12% (Q1 2014) to +2-4% (Q1 2016, Q4 2016, Q1 2017) and +8-10% (Q4 2017). No margin guide, so no margin step. The outlook's
+  Adjusted EBITDA is not a margin; RevPAR is shown only.
+- **Net share change.** The counts before the offering are Hilton's own, on its split. The 64 million shares it sold are in the change: about nil
+  from 2011 to 2013, then -2.2%, -1.8% and -1.4% a year.
+- **Signals,** each against the year-ago quarter of the same release: comparable system-wide RevPAR in constant currency (0.20), the statement
+  line "Management and franchise fees and other" (0.20; from 2017 the sum of the lines it was split into), total revenues (0.15), occupancy
+  (0.15), the Adjusted EBITDA margin (0.15), the theme slot at 2/4. That margin is the one the releases table, and GAAP margins carry the special items.
+- **Thresholds by rule T** over the years the prospectus and the FY2013 10-K report:
+
+  | Signal | Annual values | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | system-wide RevPAR | 2011-2013: 5.9, 5.7, 5.2 % | 5 / 5 / 6 / 6 % |
+  | fees and other | 2009-2013: -10.4, 11.7, 12.5, 7.3, 8.0 % | -29 / -10 / 8 / 13 % |
+  | total revenues | 2009-2013: -14.6, 6.5, 8.9, 5.6, 5.0 % | -35 / -15 / 6 / 9 % |
+  | occupancy change | 2011-2013: 210, 190, 130 bp | 70 / 130 / 190 / 210 bp |
+  | Adjusted EBITDA margin change | 2011-2013: 113.7, 185.9, 311.9 bp | 40 / 110 / 190 / 310 bp |
+
+  Three signals know only recovery years, so RevPAR growth under 5% already scores BEAR.
+- **4 January 2017: two records for one Yahoo factor** (the HON 2026 encoding). The 8-K of 2016-12-05 announces both; the 8-K of 2017-01-04 states
+  the order: the spin-offs at 17:00 ET on 2017-01-03, the split at 17:01.
+  - *The 1-for-3 reverse split* is a `splits` record (ratio 1/3): from 2017-01-04 every per-share fact published before it is times three.
+  - *The spin-offs* are a `distributions` record: one Park Hotels & Resorts share for every five Hilton shares and one Hilton Grand Vacations share
+    for every ten. Yahoo's 1000:2052 is the split times x1.462. From that day only the x1.462 is undone, so earlier prices are those traded, times
+    three, with the two businesses in; the drop stays in the series (the DHR, MMM and HON rule).
+  - *Proof of the closes.* The quarterly highs and lows equal the 10-Ks' price tables in all 16 quarters of 2014-2017 but Q1 2017, where the 10-K
+    gives a post-split low; 2016's are the traded ones times three ($27.95 and $83.85). December 2013's high is $25.75 against the 10-K's $25.95. The FY2017 10-K, filed later, was read for this check only.
+  - *Scoring counts the distributed shares once.* Hilton closed at $27.39 on 2017-01-03, or $82.17 for three shares; Yahoo's factor puts $25.97 of
+    that down to the spin-offs, and the first closes of the two (0.6 x $29.90 + 0.3 x $25.85) make $25.70. Yahoo lists no dividend for them.
+- **EPS keeps the two businesses until a filing prints it without them.** The FY17 guide leaves them out from 2017-02-15, as published (the DHR
+  Fortive reading). The recast of 2017-05-24 (public on 05-25) is a vintage of its own: revenues from 2012, segments and margin without them. Its
+  GAAP EPS from continuing operations is a loss in 2012, 2013 and 2016 ($(0.05)), but the company's own figures for those years are profits, so by
+  the rule on losses they stay, at the adjusted figures (the MAR reading of 2007). 2011's revenue is carried with the businesses in, a seam.
+- **The 2017 quarters are read against the releases' pro forma 2016 quarters,** the comparison their words and guides make (the MAR 2016-2017 rule): Park
+  pays Hilton fees that the reported 2016 columns lack. Pro forma EPS is never a history figure.
+- **Deals are text only:** the Waldorf Astoria New York sale (agreed 2014-10-06, closed 2015-02-11), the spin-offs (planned 2016-02-26, approved
+  2016-12-05, closed 2017-01-05). HNA's purchase of 25% of the shares from Blackstone concerns holders, not the company: not recorded.
+- **Dividends and repurchases,** each from the first filing that states it: none, then $0.07 a quarter from 2015-07-29 ($0.21 after the split) and
+  $0.15 from 2017-05-02; a $1 billion program from 2017-05-02 (authorized in February 2017, in no filing until then).
+- **Release timing.** Every release came before the open. Those of 2014-05-09, 2014-08-01, 2014-10-31 and 2016-02-26 fell on a Friday, so those weeks
+  are dated the release day.
+- **Durability: CYCLICAL, risk 2,** on the filings' own word: "The hospitality industry is cyclical and demand generally follows, on a lagged basis,
+  key macroeconomic indicators." OFFSHORE, CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION are read as out of scope on each 10-K, so the
+  watch list is empty. The 10-Ks' online threat is travel intermediaries, a cost of selling rooms, not displaced retail; "home and apartment
+  sharing services" (from the FY2015 10-K) is quoted and has no theme in the registry (the MAR reading).
+- **The investor day** (8-K of 2016-12-08) gives a multi-year range of capital return only; its slides were not filed, so they are not a source.
+- **Names:** "Canopy by Hilton", "Tru by Hilton", "Park Hotels & Resorts" and "Tapestry Collection by Hilton" join the anachronism list. No other fact
+  sheet, builder or template holds them, so no other ticker's generated model can. (The brief's `git grep` over all models could not finish: this
+  checkout fetches each blob from the server.)
+
+Controls and checks (before any outcome):
+- **Controls:** 203, none changes an earlier date. Six are inert: the four Q4 releases' own full years, which the 10-Ks replace by the first
+  weekly date, and two theme readings replaced before their theme went live.
+- **Leak scan:** 0 hits in 43,315 pairs. `forward_refs.py`: 5, all in the distribution's record, whose dates the 8-K itself announces.
+  `selftext.py`: 4 misses, "TV" in the theme's scope and Yahoo's 2052.
+- **Read by eye:** one model of each vintage and the dates around the split. `retro_tool run` passes on all 201 dates, no warnings.
+- **Firewall:** passes at 29 cutoffs, 2013-12-17 and 2018-01-01, every source date from 2014-02-27 on, the theme dates 2015-01-01, 2015-08-04 and
+  2015-12-12, and 2017-01-04: 0 refusals and 0 files changed, no planted text. The planted vintage opens 10 of 10 refused dates after the first.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 168, RICH 25, FAIR 8; tiers BUY 190, ACCUMULATE 8, WATCHLIST 3.** All eight robustness variants agree on 178 dates.
+- **CHEAP on every date to 2016-12-02.** The history is a recovery: no year falls, so BEAR is flat, BULL is +27% to +40%/yr and XBULL +40%/yr. Ratio B is 0.31
+  or less to 2016, which says that the history holds no bad year, not that the stock had no downside.
+- **The first turn to RICH is 2016-12-09,** as the price rose on a +2-4% fee guide. In early 2017 the class swings with the fee guide: RICH from
+  2017-02-16 (+2-4%), CHEAP from 2017-05-03 (+7-9%), FAIR and RICH from September as the price passes $66.
+- **2017 mixes two bases:** multiples of 2014-2016 on EPS with the spun-off businesses against a guide without them.
+
+Sensitivity (each call changed alone, the 201 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| Yahoo's whole factor kept: prices before 2017-01-04 without the spun-off businesses' value | 31 (richer) | 46 |
+| BASE on the latest quarter's total revenue growth | 29 (richer) | 0 |
+| 2011 left out of the history | 24 (richer) | 28 |
+| the recast's GAAP EPS from continuing operations from 2017-05-25 | 18 (cheaper) | 11 |
+| BASE on the latest quarter's fee growth | 13 (cheaper) | 0 |
+| the 2017 quarters against 2016 as reported, not pro forma | 8 (cheaper) | 0 |
+| the share counts from 2014 only | 5 (cheaper) | 0 |
+| BASE on the year's fee guide | 2 (cheaper) | 0 |
+| GAAP EPS to 2014; the recast's revenues without the 2011 seam | 0 | 0 |
+| every signal at its BEAR value | 91 (richer) | 0 |
+| every signal at its XBULL value | 25 (cheaper) | 0 |
+
+The gate: counting the pro forma 2012 EPS would add 11 dates (2013-12-13 to 2014-02-21).
+
+Judgement calls that could carry hindsight, made by a builder who knows how the stock did:
+- prices as traded through the spin-offs beside a guide without them (31 classes), the rule of the earlier spin-offs;
+- 2011 kept on the listed items summed (24 classes), the narrowest of the EPS calls;
+- the adjusted figures with the two businesses kept after the recast (18 classes);
+- the fee guide as BASE (up to 29 classes) and the pro forma 2016 comparison (8);
+- the choice of signals, with thresholds for three of the five from three recovery years (up to 91 classes);
+- CYCLICAL rather than MAR's DURABLE (the label only).
+
+**Ready to extend.** The sheet's lists are in date order; the builder refuses a missing guide, a release after the open, a new theme, event, name, split
+or factor, and any date after 2017-12-31. A 2018-2021 batch starts with the Q4 2017 release (2018-02-14) and the FY2017 10-K, appended by a
+`gen_hlt_1821.py` that asserts this sheet unchanged. It must test 2017 for the December 2017 tax law, look for the first full-year adjusted EPS without
+the spun-off businesses (it would restate 2016), read the new revenue standard's recast, encode a withdrawn guide, and read EV and CRYPTO in 2020.
+
+The hindsight results are in `staging/retrospective/HLT/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
 <!-- end of HLT -->
 

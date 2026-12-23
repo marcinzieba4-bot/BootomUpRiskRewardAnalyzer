@@ -5370,7 +5370,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   AMZN (in progress)
 <!-- AMZN notes end -->
 <!-- HLT notes start -->
-  HLT (in progress)
+  HLT (Hilton Worldwide Holdings Inc., NYSE: HLT, CIK 1585689), the hundred-and-forty-sixth ticker, sits in `staging/retrospective/HLT`
+  (2014-02-28 to 2017-12-29, 201 dates: CHEAP 168, RICH 25, FAIR 8; 322 earlier weekly dates from 2008 refused, see its GATE.md). Listed on 2013-12-12;
+  the prospectus prints no EPS but a pro forma one (unused), so the first anchor is the Q4 2013 release with the FY2013 10-K. EPS is the company's figure
+  adjusted for special items from 2012, GAAP for 2011; 2009 (a loss) and 2010 (a debt gain) are out. Current EPS is the guide's midpoint, BASE the next
+  quarter's guide of management and franchise fee growth. On 2017-01-04 a 1-for-3 reverse split (`splits`, 1/3) and the Park and Hilton Grand Vacations
+  spin-offs (`distributions`) share Yahoo's 1000:2052: only the spin-offs' x1.462 is undone. The EPS history keeps the two businesses after the recast
+  of 2017-05-24, as no filing to 2017-12-31 prints a full year's adjusted EPS without them (18 classes). Prices as traded move 31 classes, 2011 in the history 24.
+  CYCLICAL on the company's own word; no theme in scope. Keep Hilton Hotels Corporation's facts and prices out. Method, checks and calls:
+  retro/README.md, "HLT". FINDINGS.md and every outcome.json are hindsight.
 <!-- HLT notes end -->
 <!-- BKNG notes start -->
   BKNG (in progress)
