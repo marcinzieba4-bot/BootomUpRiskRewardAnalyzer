@@ -1,0 +1,288 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MO",
+ "company": "Altria Group, Inc.",
+ "as_of": "2015-04-24",
+ "price_date": "2015-04-24",
+ "price": 52.07,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); tobacco signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2014 10-K (MO73): 'PM USA is the largest cigarette company in the United States, with total cigarette shipment volume in the United States of approximately 125.4 billion units in 2014, a decrease of 3.0% from 2013.' 'The market for tobacco products is highly competitive, characterized by brand recognition and loyalty' Risk factors: 'Various types of claims may be raised in these proceedings, including product liability, consumer protection, antitrust, tax, contraband-related claims,' 'Significant federal, state and local governmental actions, including actions by the FDA, and various private sector actions may continue to have an adverse impact on our tobacco subsidiaries’ businesses' The kind is DURABLE: the FY2014 10-K does not call the business cyclical; the live disruption themes are scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' (OFFSHORE) and 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing' (CLOUD) and 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution' (ECOMMERCE); the word 'cloud' is not in the FY2014 10-K; Altria makes tobacco products and wine and is no retailer or distributor of others' goods; the FY2014 10-K does not name e-commerce and names 'the sale of cigarettes by third parties over the Internet and by other means designed to avoid collection of applicable taxes' as a source of competition for PM USA; no theme in the registry covers smoking restrictions, excise taxes, tobacco litigation or the regulation the risk factors name, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY2014 10-K (MO73): 'PM USA is the largest cigarette company in the United States, with total cigarette shipment volume in the United States of approximately 125.4 billion units in 2014, a decrease of 3.0% from 2013.' 'The market for tobacco products is highly competitive, characterized by brand recognition and loyalty' Risk factors: 'Various types of claims may be raised in these proceedings, including product liability, consumer protection, antitrust, tax, contraband-related claims,' 'Significant federal, state and local governmental actions, including actions by the FDA, and various private sector actions may continue to have an adverse impact on our tobacco subsidiaries’ businesses' The kind is DURABLE: the FY2014 10-K does not call the business cyclical; the live disruption themes are scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' (OFFSHORE) and 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing' (CLOUD) and 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution' (ECOMMERCE); the word 'cloud' is not in the FY2014 10-K; Altria makes tobacco products and wine and is no retailer or distributor of others' goods; the FY2014 10-K does not name e-commerce and names 'the sale of cigarettes by third parties over the Internet and by other means designed to avoid collection of applicable taxes' as a source of competition for PM USA; no theme in the registry covers smoking restrictions, excise taxes, tobacco litigation or the regulation the risk factors name, so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 30.18x; +44% to EPP floor; model-vs-market gap -1.07; conservative 2yr -9%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 30.18,
+  "ratio_b_fmt": "30.18x",
+  "epp": 36.07,
+  "epp_gap_pct": 44.3,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.7,
+  "sca": 0.1,
+  "adj_composite": 2.7,
+  "market_composite": 3.77,
+  "adj_gap": -1.07,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -9.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.13,
+    "pe": 11.1,
+    "price": 24,
+    "desc": "EPS -12.3%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.19,
+    "pe": 14.8,
+    "price": 47,
+    "desc": "EPS +7.2%/yr (Q1 growth (excl. excise, FX) + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.27,
+    "pe": 16.2,
+    "price": 53,
+    "desc": "EPS +8.6%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.82,
+    "pe": 17.1,
+    "price": 65,
+    "desc": "EPS +17.4%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 30.18,
+   "epp_gap_pct": 44.3,
+   "adj_gap": -1.07,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 6.38,
+   "epp_gap_pct": 44.3,
+   "adj_gap": -0.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 44.3,
+   "adj_gap": -1.23,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 9.58,
+   "epp_gap_pct": 44.3,
+   "adj_gap": -1.07,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 44.3,
+   "adj_gap": -1.07,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 30.18,
+   "epp_gap_pct": 44.3,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 30.18,
+   "epp_gap_pct": 17.3,
+   "adj_gap": -0.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 30.18,
+   "epp_gap_pct": 44.3,
+   "adj_gap": -1.07,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MO (retrospective, 2015-04-24) ✕ AVOID — Ratio B 30.18x (53.9% downside to Bear $24 / +1.8% upside to Bull $53) | Adj composite 2.70 vs market 3.77: gap -1.07 [OVERVALUED] | +44% above the EPP floor $36 (13x FY15E $2.77) | Conservative 2-yr case: -9.2% total (-4.6%/yr) | At 18.8x FY15E the 15% hurdle price $69 sits above the BULL case; PM USA cigarette volume +1.6% and revenues +6.6% without excise taxes and currency in Q1 2015, forward revenues +6.6% (Q1 2015 net revenue growth excluding excise taxes and currency (the release states no currency effect: the business sells in the United States; Green Smoke (completed in April 2014) in this year's figures only; smokeable products are cigarettes and cigars)); no theme in the registry is live for a tobacco company on this date.",
+ "sources": [
+  {
+   "id": "MO6",
+   "published": "2007-03-02",
+   "filed": "2007-03-01 16:00 ET, after the close",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2006 and exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312507044345/0001193125-07-044345-index.htm",
+   "supports": "five-year review 2002-2006 with Kraft Foods, business and risk factors"
+  },
+  {
+   "id": "MO13",
+   "published": "2008-02-28",
+   "filed": "2008-02-28 15:08 ET, during the session",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2007 and exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312508041586/0001193125-08-041586-index.htm",
+   "supports": "five-year review 2003-2007 with Philip Morris International, business and risk factors"
+  },
+  {
+   "id": "MO31",
+   "published": "2010-02-25",
+   "filed": "2010-02-24 17:24 ET, after the close",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2009 and exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312510039027/0001193125-10-039027-index.htm",
+   "supports": "five-year review 2005-2009, business and risk factors, $0.35 quarterly dividend"
+  },
+  {
+   "id": "MO37",
+   "published": "2011-02-25",
+   "filed": "2011-02-24 19:01 ET, after the close",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2010 and exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312511045778/0001193125-11-045778-index.htm",
+   "supports": "five-year review 2006-2010, business and risk factors"
+  },
+  {
+   "id": "MO45",
+   "published": "2012-02-16",
+   "filed": "2012-02-16 10:53 ET, during the session",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2011 and exhibit 13",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312512064660/0001193125-12-064660-index.htm",
+   "supports": "five-year review 2007-2011, business and risk factors"
+  },
+  {
+   "id": "MO55",
+   "published": "2013-02-27",
+   "filed": "2013-02-27 15:37 ET, during the session",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418013000024/0000764180-13-000024-index.htm",
+   "supports": "five-year review 2008-2012, business and risk factors"
+  },
+  {
+   "id": "MO67",
+   "published": "2014-02-26",
+   "filed": "2014-02-26 11:58 ET, during the session",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418014000025/0000764180-14-000025-index.htm",
+   "supports": "five-year review 2009-2013, business and risk factors"
+  },
+  {
+   "id": "MO73",
+   "published": "2015-02-25",
+   "filed": "2015-02-25 14:10 ET, during the session",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418015000022/0000764180-15-000022-index.htm",
+   "supports": "five-year review 2010-2014, business and risk factors"
+  },
+  {
+   "id": "MO72",
+   "published": "2015-01-30",
+   "filed": "2015-01-30 07:03 ET, before the open",
+   "title": "Altria Group, Inc. Q4 2014 results, Form 8-K exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418015000006/0000764180-15-000006-index.htm",
+   "supports": "quarter and year to 2014-12-31, FY2015 adjusted EPS guidance"
+  },
+  {
+   "id": "MO74",
+   "published": "2015-04-23",
+   "filed": "2015-04-23 07:07 ET, before the open",
+   "title": "Altria Group, Inc. Q1 2015 results, Form 8-K exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418015000033/0000764180-15-000033-index.htm",
+   "supports": "quarter to 2015-03-31, FY2015 adjusted EPS guidance"
+  },
+  {
+   "id": "MO7",
+   "published": "2007-04-05",
+   "filed": "2007-04-05 09:33 ET, during the session",
+   "title": "Altria Group, Inc. Form 8-K, completion of the Kraft Foods distribution",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312507075015/0001193125-07-075015-index.htm",
+   "supports": "0.692024 of a Kraft share for each Altria share, distributed 2007-03-30"
+  },
+  {
+   "id": "MO14",
+   "published": "2008-03-31",
+   "filed": "2008-03-28 17:22 ET, after the close",
+   "title": "Altria Group, Inc. Form 8-K, completion of the Philip Morris International distribution",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312508069389/0001193125-08-069389-index.htm",
+   "supports": "one PMI share for each Altria share, distributed 2008-03-28"
+  },
+  {
+   "id": "MO70",
+   "published": "2014-09-03",
+   "filed": "2014-09-03 13:02 ET, during the session",
+   "title": "Altria Group, Inc. Form 8-K, investor conference remarks of 2014-09-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418014000071/0000764180-14-000071-index.htm",
+   "supports": "$2.08 annual dividend, FY2014 adjusted guidance reaffirmed"
+  },
+  {
+   "id": "MO68",
+   "published": "2014-04-24",
+   "filed": "2014-04-24 07:07 ET, before the open",
+   "title": "Altria Group, Inc. Q1 2014 results, Form 8-K exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418014000033/0000764180-14-000033-index.htm",
+   "supports": "quarter to 2014-03-31, FY2014 reported EPS guidance raised, Green Smoke completed"
+  },
+  {
+   "id": "MO69",
+   "published": "2014-07-22",
+   "filed": "2014-07-22 07:24 ET, before the open",
+   "title": "Altria Group, Inc. Q2 2014 results, Form 8-K exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418014000057/0000764180-14-000057-index.htm",
+   "supports": "quarter to 2014-06-30, FY2014 EPS guidance narrowed, $1 billion share repurchase program"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-04-24",
+   "title": "Yahoo Finance daily prices, Altria Group, Inc. common stock (NYSE: MO) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MO/history",
+   "supports": "close $52.07 as traded on AS_OF, price range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2024, 2064, 2071, 2079, 2084 after 2015 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

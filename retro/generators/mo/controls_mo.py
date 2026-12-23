@@ -2,11 +2,12 @@
 """Controls for the MO models (retro/README.md, "MO"): alter one value of each dated fact, rebuild every built date into a scratch folder,
 and require that no model dated before the fact's publication changes and that the first weekly date on or after it does.
 
-    python3 retro/generators/mo/controls_mo.py [--from 2008-01-01] [--to 2013-12-31] [--since 2010-01-01] [--part K/N]
+    python3 retro/generators/mo/controls_mo.py [--from 2008-01-01] [--to 2017-12-31] [--since 2010-01-01] [--part K/N]
 
 One control per fact: each print's cigarette volume, each print's net revenues (raw and derived), each Q4 print's full-year EPS and the
 year it states on another basis, each annual record's last year of EPS and of revenues, each guide, each dividend, each spin-off's words,
-each deal's words, each repurchase program's and theme reading's words, each revision of a quarter's EPS and each one-off in net revenues. "inert": no built date reads the fact, because a later fact replaces it before any (or it is on a basis no date trades
+each deal's words, each repurchase program's and theme reading's words, each revision of a quarter's EPS, each one-off in net revenues and
+each one-off test from FY2013. "inert": no built date reads the fact, because a later fact replaces it before any (or it is on a basis no date trades
 on); each is explained in the README. Nothing on disk changes: the fact sheet is altered in memory.
 """
 import argparse
@@ -22,7 +23,7 @@ import tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.abspath(os.path.join(HERE, "..", "..")))
 import build_mo as B  # noqa: E402
-from build_acn import load_series, weekly_dates  # noqa: E402
+from build_acn import load_series  # noqa: E402
 
 
 def models(facts):
@@ -68,8 +69,11 @@ def controls(facts):
             c.append((f"{key[:-1]} {d[w]}", d["published"], lambda f, key=key, k=k: f[key][k].update(quote="CONTROL")))
     for key, w in (("buyback_programs", "words"), ("theme_reads", "theme")):
         for k, d in enumerate(facts.get(key, [])):
-            c.append((f"{key[:-1]} {d[w]} ({d['source']})", max(d["published"], "2012-10-30") if key == "theme_reads" else d["published"],
+            c.append((f"{key[:-1]} {d[w]} ({d['source']})", max(d["published"], B.retro_tool.load_taxonomy()["themes"][d["theme"]]["live_from"]) if key == "theme_reads" else d["published"],
                       lambda f, key=key, k=k: f[key][k].update({"words": "CONTROL"})))
+    for k, t in enumerate(facts["one_off_tests"]):        # a distorted year kept, a year that passes left out (benefit: as the builder reads it)
+        if t["published"] >= "2014":
+            c.append((f"one-off test FY{t['fy']}", t["published"], lambda f, k=k: f["one_off_tests"][k].update(distorted=not f["one_off_tests"][k]["distorted"], benefit=True)))
     for i, p in enumerate(facts["prints"]):
         if "revised" in p:
             c.append((f"{p['quarter']} EPS revision", p["revised"]["published"], lambda f, i=i: f["prints"][i]["revised"].update(eps_q=9.99)))
@@ -100,7 +104,7 @@ a = ap.parse_args()
 FACTS = json.load(open(B.FACTS, encoding="utf-8"))
 ENGINE = open(B.ENGINE, encoding="utf-8").read()
 RAW, SPX = load_series("MO"), load_series("^GSPC")
-DATES = weekly_dates(a.start, a.end, sorted(RAW), FACTS["prints"])
+DATES = sorted(d for d in os.listdir(B.OUT) if d[:2] == "20" and a.start <= d <= a.end)      # every built date
 BASE = models(FACTS)
 CTL = controls(FACTS)[int(a.part.split("/")[0])::int(a.part.split("/")[1])]
 if __name__ == "__main__":

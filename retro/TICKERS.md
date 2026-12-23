@@ -5026,6 +5026,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   **2010-2013** (209 dates, 2010-01-08 to 2013-12-31, none refused; `gen_mo_2010.py`) keeps every rule: reported ranges, new ones in 8-Ks from their own
   day, the $490M leveraged lease charge of Q2 2011 left out of BASE's growth only, smokeable products in place of cigarettes in two signals from the
   Q1 2012 print, CLOUD out of scope. RICH 187, FAIR 22. The like-for-like bases decide every class (all CHEAP on mixed bases): keep them.
+  **2014-2017** (208 dates, 2014-01-10 to 2017-12-29, none refused; `gen_mo_2014.py`) keeps every rule. Altria guides adjusted EPS only from the Q4 2014
+  release, so that range is current-FY EPS. FY2016 ($7.28, $4.61 of it the gain on the AB InBev/SABMiller combination) is out of the history and the
+  window from 2017-02-01 (the mirror test); it stays a gap. In early 2017 the window's Kraft Foods days read FY2006 from outside the ten years.
+  ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope. RICH 208; the mixed bases would move 88 classes, FY2016 none.
 <!-- MO notes end -->
 <!-- MDLZ notes start -->
   MDLZ (Kraft Foods Inc., NYSE: KFT, CIK 1103982; MDLZ is the series key and Yahoo's symbol), the hundred-and-thirty-first ticker, sits in
