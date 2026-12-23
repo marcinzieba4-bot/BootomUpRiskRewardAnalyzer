@@ -8106,10 +8106,11 @@ try:
                  net_interest_b=99.0, net_interest_note="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", debt_b=99.0, equity_b=99.0, fcf_b=-99.0,
                  fcf_label="PLANTED", fcf_note="PLANTED")
         for y in (y0, y0 + 1, y0 + 2):
-            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02], "words": "PLANTED", "no_figure": "PLANTED"})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02], "op_margin_guide_pct": [99.0, 99.0], "margin_quote": "PLANTED", "margin_note": "PLANTED", "words": "PLANTED", "no_figure": "PLANTED"})
         f["quarter_words"].append({"quarter": "PLANTED", "q": 4, "fy": 2098, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         f["events"].append({"published": later, "source": last["source"], "kind": "PLANTED", "theme": "OFFSHORE", "doc": "PLANTED"})
+        f.setdefault("theme_events", []).append({"published": later, "source": last["source"], "kind": "glp1_company_acknowledged", "theme": "GLP1", "doc": "PLANTED", "heading": "PLANTED", "risk_quote": "PLANTED"})     # (MCD 2022-2026)
     # </MCD firewall block>
     # <ABNB firewall block>
     if TICKER == "ABNB":   # (retro/README.md, "ABNB") first the gate's test (the KHC encoding): in memory, a later history vintage with a

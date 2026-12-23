@@ -20,6 +20,10 @@ The kind is DURABLE. The builder refuses events, and guides in numbers, until th
 whole that gives no figure of its own (July 2012, July and October 2013) is text like the rest of the outlook. So are the targets for 2016 of
 2015-11-10 (Systemwide sales and operating income growth), figures that no input of the method takes, the outlook for 2021 in words ("low-to-mid 40%
 range") and the comparable-sales updates before three releases of 2020. From 2017 each year takes the company's own EPS without its one-off items.
+2022-2026: the 2023 outlook gives the operating margin as a level ("about 45%", from July "adjusted ... about 46%", from October "about 47%"): the guided
+margin step of method r2, from the last full year's margin without its items; the other years' margins ("mid-to-high 40% range") stay words. From the first
+quarter of 2022 the prints' operating margin takes the releases' own quarterly figure without the listed items. From 2024 the releases round to whole
+millions. GLP1 joins the watch list from the first filing that names a weight-loss drug ('theme_events', 2026-02-12); text only, no factor pair.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it.
@@ -31,6 +35,7 @@ Usage
   python3 retro/build_mcd.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_mcd.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_mcd.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_mcd.py --weekly 2022-01-03 2026-12-18
   python3 retro/build_mcd.py 2008-01-29
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MCD/<AS_OF>
 """
@@ -87,8 +92,9 @@ def check_print(p):
     """Re-derive a print's growth and margins from its raw published figures (they must match)."""
     r = p["raw"]
     other = r.get("other_m", (0.0, 0.0))             # technology and licensing receipts, a line of total revenues from the first quarter of 2020
+    whole = all(float(v).is_integer() for v in (*r["sales_m"], *r["franchised_m"], *r["revenue_m"]))      # whole millions, from the first quarter of 2024: three rounded lines
     for i in (0, 1):
-        assert abs(r["sales_m"][i] + r["franchised_m"][i] + other[i] - r["revenue_m"][i]) < 0.15, (p["quarter"], "revenue lines")
+        assert abs(r["sales_m"][i] + r["franchised_m"][i] + other[i] - r["revenue_m"][i]) < (1.6 if whole else 0.15), (p["quarter"], "revenue lines")
     m = [1 - r["expenses_m"][i] / r["sales_m"][i] for i in (0, 1)]
     o = [r["op_income_m"][i] / r["revenue_m"][i] for i in (0, 1)]
     want = {"revenue_b": r["revenue_m"][0] / 1000, "revenue_pct": (r["revenue_m"][0] / r["revenue_m"][1] - 1) * 100, "revenue_cc": r["growth_cc"],
@@ -123,9 +129,12 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(int(k) for k in h["eps_normalized"]) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json that is live by the end of 2021 is scoped to restaurants (OFFSHORE is scoped to IT services, CLOUD to
+    # no disruption theme in taxonomy_eras.json that is live by the end of 2026 is scoped to restaurants (OFFSHORE is scoped to IT services, CLOUD to
     # on-premise computing, ECOMMERCE to physical retail, STREAMING to television, ENERGY_TRANSITION to fossil fuels, EV to vehicles and fuel retail, CRYPTO to
-    # payments and banks, and no 10-K to FY2020 names a cloud, offshoring, e-commerce, streaming, an electric vehicle or a cryptocurrency), so the watch list is empty and an event needs its encoding decided first
+    # payments and banks, GENAI to software, IT services and information). GLP1 is scoped to food demand (snacks, beverages): it joins the watch list, text only,
+    # from the first company filing that names a weight-loss drug (the PEP and SBUX rule). Any other event needs its encoding decided first
+    glp1 = [e for e in facts.get("theme_events", []) if e["published"] <= as_of]
+    assert all(e["kind"] == "glp1_company_acknowledged" for e in glp1), (as_of, "a theme event without an encoding")
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the MCD builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
@@ -159,7 +168,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── the current fiscal year's outlook: no figure for EPS, revenue or a margin, so the last full year's EPS stands (the rollover rule) and BASE
     # takes the latest quarter's revenue growth excluding currency (the NKE, PEP and KO rule). A guide in numbers needs its encoding first
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
-    if any(k in g for g in guides for k in ("eps_guide", "rev_guide", "op_margin_guide_pct", "op_margin_guide_bp")):
+    if any(k in g for g in guides for k in ("eps_guide", "rev_guide", "op_margin_guide_bp")):
         sys.exit(f"{as_of}: the MCD builder has no encoding for a guide in numbers; decide one first")
     last_fy = f"FY{(cur_fy - 1) % 100:02d}"
     eps_now = eps_hist[cur_fy - 1]
@@ -180,8 +189,14 @@ def build(as_of, facts, raw, spx, engine, out):
     words = [w for w in facts["quarter_words"] if w["published"] <= as_of and (w["fy"], w["q"]) > (latest["fy"], latest["q"])]
     if words:
         guide_text += "; " + "; ".join(f"{w['quarter']} ({w['doc']}): {w['words']}" for w in words)
-    margin_guided = False                          # no margin guide in numbers: no guided step
-    fy_margin_base = h["prev_fy_op_margin"]
+    # an operating margin level in numbers (2023) is the guided step, from the last full year's margin without its items; words give no step
+    gm = next((g for g in reversed(guides) if "op_margin_guide_pct" in g), None)
+    margin_guided = bool(gm)
+    fy_margin_base = round(sum(gm["op_margin_guide_pct"]) / 2, 4) if gm else h["prev_fy_op_margin"]
+    margin_note = (f"True: the {fy_now} operating margin as a level ('{gm['margin_quote']}', {gm['doc']}; {gm['margin_note']}), a guided step from {last_fy}'s {h['prev_fy_op_margin']}%; the signal takes the step"
+                   if gm else "False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change")
+    if gm:
+        guide_text += f"; the margin level is a guided step from {last_fy}'s {h['prev_fy_op_margin']}%"
 
     # ── dividend: the latest declared rate ──
     divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
@@ -221,6 +236,16 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = "Fewer guest visits with food and labor costs\n  still rising would do it."
     theme_summary = "no disruption theme has dated evidence"
     why = h["why"]
+    if glp1:
+        e, val_word = glp1[-1], "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        tail = "and no disruption theme is live for a restaurant company"
+        assert why.count(tail) == 1
+        why = why.replace(tail, "and the one live theme its filings tie to demand for its food, weight-loss drugs, is on the watch list")
+        watch = [{"theme": "GLP1", "status": "live, company-acknowledged; no market read",
+                  "reason": f"Live: McDonald's own {e['doc']}, under '{e['heading']}', says '{e['risk_quote']}'. The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}. "
+                            "Re-file as DISRUPTION_EXPOSED (GLP1) only if dated evidence shows the market pricing lower demand from weight-loss drugs into McDonald's own multiple."}]
+        stage, sig_name, trigger = "glp1", "Weight-loss drugs: watch list", "Smaller meals and fewer visits"
+        theme_summary = "weight-loss drugs are live and company-acknowledged; no dated evidence ties the multiple to them"
     cat3 = (f"(3) Revenue excluding currency — {latest['revenue_cc']:+.0f}% in {latest['quarter']} against Systemwide sales {latest['systemwide_cc']:+.0f}%: "
             "restaurants sold to franchisees leave revenue and keep paying rent and royalties")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp): "
@@ -236,7 +261,7 @@ def build(as_of, facts, raw, spx, engine, out):
     renames = [n for n in facts.get("company_names", []) if h["published"] < n["published"] <= as_of]
     company = renames[-1]["name"] if renames else h["company"]
     exchange = h["exchange"]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides[-1:] + standing] + [w["source"] for w in words]
+    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides[-1:] + standing] + [w["source"] for w in words] + [e["source"] for e in glp1[-1:]]
            + ([dividend_src] if dividend_src else []) + [n["source"] for n in renames] + [public[i - 1]["source"]])
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "MC0", "published": as_of, "title": "Yahoo Finance daily prices, MCD and S&P 500, truncated at AS_OF",
@@ -316,7 +341,7 @@ TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
 NET_INTEREST_B = {h["net_interest_b"]}   # {h["net_interest_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
 VOL_DIVIDEND  = CONS_DIVIDEND
-MARGIN_SIGNAL_NAME = {R("Operating margin change")}
+MARGIN_SIGNAL_NAME = {R("Op margin, guided step" if margin_guided else "Operating margin change")}
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} guide ──
 LATEST          = {R({k: latest.get(k) for k in latest_keys})}
@@ -326,7 +351,7 @@ EPS_LABEL       = {R(eps_label)}
 FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_kind}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-MARGIN_GUIDED   = {margin_guided}   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
+MARGIN_GUIDED   = {margin_guided}   # {margin_note}
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fy_rev) / 2 / 100):.2f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}

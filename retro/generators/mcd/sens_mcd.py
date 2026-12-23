@@ -6,6 +6,7 @@ classify offline with retro_tool's own classifier. No outcome is read.
     python3 retro/generators/mcd/sens_mcd.py SCRATCH 2010-01-01 2013-12-31       # 2010-2013, 209 dates
     python3 retro/generators/mcd/sens_mcd.py SCRATCH 2014-01-06 2017-12-31       # 2014-2017, 208 dates
     python3 retro/generators/mcd/sens_mcd.py SCRATCH 2018-01-01 2021-12-31       # 2018-2021, 209 dates
+    python3 retro/generators/mcd/sens_mcd.py SCRATCH 2022-01-01 2026-12-18       # 2022-2026, 259 dates
 """
 import contextlib
 import copy
@@ -94,7 +95,7 @@ def without_items():
     items = {"Q4 FY09": (-62.0, 5.0), "Q1 FY10": (30.8, 1.2), "Q4 FY10": (-12.1, -62.0), "Q1 FY11": (0.0, 30.8),
              "Q1 FY15": (195.0, 0.0), "Q2 FY15": (45.0, 0.0), "Q4 FY15": (-61.0, 0.0), "Q1 FY16": (0.0, 195.0), "Q2 FY16": (230.0, 45.0), "Q3 FY16": (128.0, 0.0),
              "Q4 FY16": (-16.0, -61.0), "Q2 FY17": (0.0, 230.0), "Q3 FY17": (-739.0, 128.0)}
-    items.update({p["quarter"]: tuple(p["impairment_and_other_m"]) for p in f["prints"] if "impairment_and_other_m" in p and p["quarter"] != "Q1 FY21"})     # from Q4 2017 the row itself; Q1 2021 is without them
+    items.update({p["quarter"]: tuple(p["impairment_and_other_m"]) for p in f["prints"] if "impairment_and_other_m" in p and "op_income_reported_m" not in p})     # from Q4 2017 the row itself; Q1 2021 and every quarter from Q1 2022 are without them
     for p in f["prints"]:
         if p["quarter"] in items:
             r = p["raw"]
@@ -102,6 +103,44 @@ def without_items():
             m = [o / v for o, v in zip(r["op_income_m"], r["revenue_m"])]
             p.update(op_margin=round(m[0] * 100, 2), op_margin_bp=round((m[0] - m[1]) * 1e4, 1))
     return f
+
+
+def as_reported():
+    """The operating margin of Q1 2021 and of every quarter from Q1 2022 as reported, with the listed items in both columns."""
+    f = copy.deepcopy(facts0)
+    for p in f["prints"]:
+        if "op_income_reported_m" in p:
+            r, i = p["raw"], p["impairment_and_other_m"]
+            r["op_income_m"] = [round(o - x, 1) for o, x in zip(r["op_income_m"], i)] if p["quarter"] != "Q1 FY21" else [p["op_income_reported_m"], r["op_income_m"][1]]
+            m = [o / v for o, v in zip(r["op_income_m"], r["revenue_m"])]
+            p.update(op_margin=round(m[0] * 100, 2), op_margin_bp=round((m[0] - m[1]) * 1e4, 1))
+    return f
+
+
+def margin_level(fn):
+    """The outlooks with another operating margin level: fn(guide) gives the figure, or None for words."""
+    f = copy.deepcopy(facts0)
+    for g in f["guides"]:
+        if g["published"] < "2022":
+            continue
+        g.pop("op_margin_guide_pct", None)
+        v = fn(g)
+        if v is not None:
+            g.update(op_margin_guide_pct=[v, v], margin_quote="variant", margin_note="variant")
+    return f
+
+
+def rate_from(day, q):
+    f = copy.deepcopy(facts0)
+    next(d for d in f["dividends"] if d["quarterly"] == q)["published"] = day
+    next(v for v in f["sources"].values() if v["published"] == "2026-02-12")["published"] = day       # the source's date moves with it, in this variant only
+    return f
+
+
+def words_as_level(g):
+    if g["fy"] == 2023:
+        return {"Q4 FY22": 45.0, "Q1 FY23": 45.0, "Q2 FY23": 46.0, "Q3 FY23": 47.0}[g["doc"][:7]]
+    return (45.0 if g["published"] >= "2022-05-16" else 42.5) if g["fy"] == 2022 else 47.0
 
 
 FWD = '    fwd = [latest["revenue_cc"]] * 2\n'
@@ -130,7 +169,21 @@ V = [
     ("2017 to 2020 as reported", eps(y2017=6.37, y2018=7.54, y2019=7.88, y2020=6.31), engine0, []),
     ("2020 left out of the history as a distorted year (2021 on 2019's $7.84)", facts0, engine0, [("    eps_now = eps_hist[cur_fy - 1]\n", "    eps_now = eps_hist[cur_fy - 1]\n    if cur_fy == 2021:\n        eps_now = 7.84\n        eps_hist = {y: v for y, v in eps_hist.items() if y != 2020}\n"),
         ('        pe = {d: px[d][2] / eps[fy(d)] for d in window}\n'.strip() + "\n", 'eps.setdefault(2020, 7.84)\n    pe = {d: px[d][2] / eps[fy(d)] for d in window}\n'), ('    assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")\n', "")]),
-    ("the 2021 margin words (low-to-mid 40% range) as a 42.5% guide", facts0, engine0, [("    margin_guided = False ", "    margin_guided = cur_fy == 2021 "), ('    fy_margin_base = h["prev_fy_op_margin"]\n', '    fy_margin_base = 42.5 if cur_fy == 2021 else h["prev_fy_op_margin"]\n')]),
+    ("the 2021 margin words (low-to-mid 40% range) as a 42.5% guide", facts0, engine0, [("    margin_guided = bool(gm)\n", "    margin_guided = bool(gm) or cur_fy == 2021\n"), ('/ 2, 4) if gm else h["prev_fy_op_margin"]\n', '/ 2, 4) if gm else 42.5 if cur_fy == 2021 else h["prev_fy_op_margin"]\n')]),
+    ("2021 at the reported $10.04", eps(y2021=10.04), engine0, []),
+    ("2022 at the reported $8.33", eps(y2022=8.33), engine0, []),
+    ("2023 at the reported $11.56", eps(y2023=11.56), engine0, []),
+    ("2024 at the reported $11.39", eps(y2024=11.39), engine0, []),
+    ("2025 at the reported $11.95", eps(y2025=11.95), engine0, []),
+    ("2017 to 2025 as reported", eps(y2017=6.37, y2018=7.54, y2019=7.88, y2020=6.31, y2021=10.04, y2022=8.33, y2023=11.56, y2024=11.39, y2025=11.95), engine0, []),
+    ("2020 left out of the history and the P/E window as a distorted year", facts0, engine0, [
+        ('    eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}\n', '    eps_hist = {int(k): v for k, v in h["eps_normalized"].items() if k != "2020" or as_of < "2022"}\n'),
+        (f"    window = [d for d in days if d > minus_years(as_of, 10)]\n", '    window = [d for d in days if d > minus_years(as_of, 10) and (d[:4] != "2020" or as_of < "2022")]\n')]),
+    ("no operating margin guide read in 2023", margin_level(lambda g: None), engine0, []),
+    ("the 2023 margin level with the restructuring charges in it (45%, from October 46%)", margin_level(lambda g: None if g["fy"] != 2023 else 46.0 if g["doc"] == "Q3 FY23 release" else 45.0), engine0, []),
+    ("every margin outlook in words as a level (42.5%, 45%, 47%)", margin_level(words_as_level), engine0, []),
+    ("the quarters' operating margin as reported, from Q1 2022", as_reported(), engine0, []),
+    ("the $1.86 dividend from the Q3 2025 release's day", rate_from("2025-11-05", 1.86), engine0, []),
     ("the Q2 2021 growth against a closed quarter averaged with Q2 2020's (+2.9% a year)", facts0, engine0, [(FWD, '    fwd = [2.9 if latest["quarter"] == "Q2 FY21" else latest["revenue_cc"]] * 2\n')]),
     ("operating margin change without the listed one-off items (derived)", without_items(), engine0, []),
     ("the July 2012 words on operating income as 6% growth in BASE", facts0, engine0, [(FWD, '    fwd = [6.0 if latest["quarter"] == "Q2 FY12" else latest["revenue_cc"]] * 2\n')]),

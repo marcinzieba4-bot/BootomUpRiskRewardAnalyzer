@@ -7,6 +7,7 @@ source is dated after AS_OF is refused. In memory; nothing in the repository cha
     python3 retro/generators/mcd/controls_mcd.py --from 2010-01-01 --to 2013-12-31 --facts-from 2010-01-01
     python3 retro/generators/mcd/controls_mcd.py --from 2014-01-06 --to 2017-12-31 --facts-from 2014-01-01
     python3 retro/generators/mcd/controls_mcd.py --from 2018-01-01 --to 2021-12-31 --facts-from 2018-01-01
+    python3 retro/generators/mcd/controls_mcd.py --from 2022-01-01 --to 2026-12-18 --facts-from 2022-01-01
 """
 import argparse
 import contextlib
@@ -65,10 +66,12 @@ KINDS = {"comps": ("prints", lambda x: f"{x['quarter']} comparable sales", lambd
          "restates": ("prints", lambda x: f"{x['quarter']} restated {min(x['fy_actual']['restates'])} EPS", lambda x: min(x["fy_actual"]["restates"].items())[1].update(eps_normalized=2.0)),
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} 10-K, latest EPS", latest_eps),
          "outlook": ("guides", lambda x: f"{x['doc']} outlook", lambda x: x.update(words="CTRL", **({"standing": "CTRL"} if "standing" in x else {}))),
+         "level": ("guides", lambda x: f"{x['doc']} margin level", lambda x: x.update(op_margin_guide_pct=[30.0, 30.0])),
+         "theme": ("theme_events", lambda x: f"{x['doc']} GLP1 words", lambda x: x.update(risk_quote="CTRL")),
          "words": ("quarter_words", lambda x: f"{x['doc']} words", lambda x: x.update(words="CTRL")),
          "dividend": ("dividends", lambda x: f"dividend of {x['published']}", lambda x: x.update(quarterly=9.0))}
 CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0[key]) if a.facts_from <= x["published"] <= a.to
-      and (k != "fy" or "fy_actual" in x) and (k != "restates" or "restates" in x.get("fy_actual", {}))]
+      and (k != "level" or "op_margin_guide_pct" in x) and (k != "fy" or "fy_actual" in x) and (k != "restates" or "restates" in x.get("fy_actual", {}))]
 
 
 def control(c):
