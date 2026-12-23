@@ -1,0 +1,246 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ENI",
+ "company": "Eni S.p.A.",
+ "as_of": "2009-04-03",
+ "price_date": "2009-04-03",
+ "price": 14.8,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Eni 'is engaged in the oil and gas, electricity generation, petrochemicals, oilfield services and engineering industries'; 'The exploration and production of oil and gas is a commodity business with a history of price volatility. The single largest variable that affects the Company’s results of operations and financial condition is crude oil prices.'; 'There is strong competition worldwide, both within the oil industry and with other industries, to supply energy to the industrial, commercial and residential energy markets.'; and among the factors its risk factors name for oil and gas prices, 'governmental and intergovernmental regulations, including the implementation of national or international laws or regulations intended to limit greenhouse gas emissions, which could impact the prices of hydrocarbons' (its own 20-F for FY2007): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Eni 'is engaged in the oil and gas, electricity generation, petrochemicals, oilfield services and engineering industries'; 'The exploration and production of oil and gas is a commodity business with a history of price volatility. The single largest variable that affects the Company’s results of operations and financial condition is crude oil prices.'; 'There is strong competition worldwide, both within the oil industry and with other industries, to supply energy to the industrial, commercial and residential energy markets.'; and among the factors its risk factors name for oil and gas prices, 'governmental and intergovernmental regulations, including the implementation of national or international laws or regulations intended to limit greenhouse gas emissions, which could impact the prices of hydrocarbons' (its own 20-F for FY2007): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.51x; -13% to EPP floor; model-vs-market gap +0.68; conservative 2yr +66%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.51,
+  "ratio_b_fmt": "0.51x",
+  "epp": 17.01,
+  "epp_gap_pct": -13.0,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.05,
+  "sca": 0.15,
+  "adj_composite": 2.4,
+  "market_composite": 1.72,
+  "adj_gap": 0.68,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 65.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.89,
+    "pe": 7.1,
+    "price": 6,
+    "desc": "EPS -39.4%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.34,
+    "pe": 9.2,
+    "price": 22,
+    "desc": "EPS -1.9%/yr (Q4 net sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.19,
+    "pe": 10.0,
+    "price": 32,
+    "desc": "EPS +14.6%/yr (FY99-FY08 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.78,
+    "pe": 13.6,
+    "price": 92,
+    "desc": "EPS +67.0%/yr (best 2-yr run FY99-FY08); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.51,
+   "epp_gap_pct": -13.0,
+   "adj_gap": 0.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 65.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.28,
+   "epp_gap_pct": -13.0,
+   "adj_gap": 0.84,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 65.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.62,
+   "epp_gap_pct": -13.0,
+   "adj_gap": 0.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 65.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.43,
+   "epp_gap_pct": -13.0,
+   "adj_gap": 0.72,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 65.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.54,
+   "epp_gap_pct": -13.0,
+   "adj_gap": 0.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 65.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.51,
+   "epp_gap_pct": -13.0,
+   "adj_gap": 0.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 65.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.51,
+   "epp_gap_pct": -39.1,
+   "adj_gap": 0.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 65.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.51,
+   "epp_gap_pct": -13.0,
+   "adj_gap": 0.78,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 65.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "ENI (retrospective, 2009-04-03) ◉ BUY — Ratio B 0.51x (59.5% downside to Bear €6 / +116.2% upside to Bull €32) | Adj composite 2.40 vs market 1.72: gap +0.68 [UNDERVALUED] | -13% above the EPP floor €17 (7x FY09E €2.43) | Conservative 2-yr case: +65.9% total (+32.9%/yr) | At 6.1x FY09E the 15% hurdle price €20 sits at or below the BASE case; oil-equivalent production +2.1% in Q4 2008, forward revenues -3% (no Q1 2009 sales guide, Q4 2008 net sales as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EN12",
+   "published": "2008-05-22",
+   "title": "Eni 20-F for FY2007",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143508000008/sj0508en20f.htm",
+   "filed": "accepted by EDGAR 2008-05-21 18:23 Milan time, after the 17:30 close",
+   "supports": "FY2007 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  {
+   "id": "EN4",
+   "published": "2005-06-24",
+   "title": "Eni 20-F for FY2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143505000018/sj0605en20f2.htm",
+   "filed": "accepted by EDGAR 2005-06-24 16:13 Milan time, before the close",
+   "supports": "2000-2003 EPS and revenue, the last year under Italian GAAP; rule T"
+  },
+  {
+   "id": "EN3",
+   "published": "2004-06-28",
+   "title": "Eni 20-F for FY2003",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000129281404000046/eni_form20f.htm",
+   "filed": "accepted by EDGAR 2004-06-25 23:23 Milan time, after the 17:30 close",
+   "supports": "1999 EPS, revenue and shares; rule T"
+  },
+  {
+   "id": "EN2",
+   "published": "2003-07-01",
+   "title": "Eni 20-F for FY2002",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000115697303001025/u46369e20vf.htm",
+   "filed": "accepted by EDGAR 2003-06-30 23:28 Milan time, after the 17:30 close",
+   "supports": "1998 EPS, revenue and shares; rule T"
+  },
+  {
+   "id": "EN9",
+   "published": "2008-02-15",
+   "title": "Eni Q4 2007 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143508000004/sj0208en6k.htm",
+   "filed": "dated 2008-02-15",
+   "supports": "Q4 2007 results, operating data, outlook"
+  },
+  {
+   "id": "EN11",
+   "published": "2008-04-24",
+   "title": "Eni Q1 2008 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143508000007/sj0408en6k.htm",
+   "filed": "dated 2008-04-24",
+   "supports": "Q1 2008 results, operating data, outlook"
+  },
+  {
+   "id": "EN13",
+   "published": "2008-07-31",
+   "title": "Eni Q2 2008 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143508000012/sj0708en6k.htm",
+   "filed": "dated 2008-07-31",
+   "supports": "Q2 2008 results, operating data, outlook"
+  },
+  {
+   "id": "EN14",
+   "published": "2008-10-31",
+   "title": "Eni Q3 2008 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143508000015/sj1008en6k.htm",
+   "filed": "dated 2008-10-31",
+   "supports": "Q3 2008 results, operating data, outlook"
+  },
+  {
+   "id": "EN15",
+   "published": "2009-02-13",
+   "title": "Eni Q4 2008 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143509000003/sj0209en6k.htm",
+   "filed": "dated 2009-02-13",
+   "supports": "Q4 2008 results, operating data, outlook"
+  },
+  {
+   "id": "EN20",
+   "published": "2009-02-16",
+   "title": "Eni strategic plan (press release of 2009-02-13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000131143509000003/sj0209en6k.htm",
+   "filed": "dated 2009-02-13, no hour given: used from the next trading day",
+   "supports": "the year's production target"
+  },
+  {
+   "id": "E0",
+   "published": "2009-04-03",
+   "title": "Yahoo Finance daily prices, ENI.MI (Borsa Italiana, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ENI.MI/history",
+   "supports": "close €14.80 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
