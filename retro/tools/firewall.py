@@ -161,6 +161,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 MO           # its 2010-2013 dates (cutoffs at each print, vintage, guide 8-K, dividend and CLOUD)
     python3 retro/tools/firewall.py 2018-01-01 MO           # its 2014-2017 dates (cutoffs at each source date and theme date)
     python3 retro/tools/firewall.py 2022-01-01 MO           # its 2018-2021 dates (cutoffs at each source date and theme date)
+    python3 retro/tools/firewall.py 2026-12-19 MO           # its 2022-2026 dates (cutoffs at each source date and theme date)
     python3 retro/tools/firewall.py 2009-01-01 MDLZ         # the MDLZ series (Kraft Foods Inc., later Mondelēz International, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 OR           # the OR series (L'Oréal S.A.) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
@@ -7010,7 +7011,7 @@ try:
         # from MO 2010-2013: a later repurchase program, a later reading of each theme on every vintage, a later revision of every print's EPS
         f.setdefault("buyback_programs", []).append({"published": later, "source": last["source"], "words": "PLANTED", "quote": "PLANTED"})
         for sid in {x["source"] for x in f["history_vintages"]}:
-            for th in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"):
+            for th in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"):
                 f.setdefault("theme_reads", []).append({"published": later, "source": sid, "theme": th, "applies": True, "words": "PLANTED"})
         for p in f["prints"]:
             if p["published"] < cutoff and p.get("revised", {"published": later})["published"] >= cutoff:

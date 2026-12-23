@@ -2,7 +2,7 @@
 """Controls for the MO models (retro/README.md, "MO"): alter one value of each dated fact, rebuild every built date into a scratch folder,
 and require that no model dated before the fact's publication changes and that the first weekly date on or after it does.
 
-    python3 retro/generators/mo/controls_mo.py [--from 2008-01-01] [--to 2021-12-31] [--since 2010-01-01] [--part K/N]
+    python3 retro/generators/mo/controls_mo.py [--from 2008-01-01] [--to 2026-12-18] [--since 2010-01-01] [--part K/N]
 
 One control per fact: each print's cigarette volume, each print's net revenues (raw and derived), each Q4 print's full-year EPS and the
 year it states on another basis, each annual record's last year of EPS and of revenues, each guide, each dividend, each spin-off's words,
@@ -83,7 +83,7 @@ def controls(facts):
         if p["raw"].get("one_off_m") or p["raw"].get("one_off_prior_m"):
             def one_off(f, i=i):
                 x = f["prints"][i]
-                x["raw"]["one_off_m"] -= 200
+                x["raw"]["one_off_m"] = x["raw"].get("one_off_m", 0) - 200
                 x.update(B.derived(x["raw"]))
             c.append((f"{p['quarter']} one-off in net revenues", p["published"], one_off))
     return [x for x in c if x[1] >= a.since]
