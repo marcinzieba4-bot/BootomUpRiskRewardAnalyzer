@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "MCD",
+ "as_of": "2019-07-19",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (MCD, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2020-01-17",
+   "price": 211.98,
+   "dividends": 2.41,
+   "total_return_pct": 0.2,
+   "benchmark_total_return_pct": 12.7,
+   "excess_pct": -12.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2020-07-17",
+   "price": 191.48,
+   "dividends": 4.91,
+   "total_return_pct": -8.2,
+   "benchmark_total_return_pct": 10.2,
+   "excess_pct": -18.4,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2021-07-19",
+   "price": 229.26,
+   "dividends": 10.03,
+   "total_return_pct": 11.9,
+   "benchmark_total_return_pct": 46.8,
+   "excess_pct": -34.9,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2022-07-19",
+   "price": 256.5,
+   "dividends": 15.46,
+   "total_return_pct": 27.2,
+   "benchmark_total_return_pct": 37.8,
+   "excess_pct": -10.7,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2021-07-14",
+   "price": 237.13
+  },
+  "low": {
+   "date": "2020-03-23",
+   "price": 137.1
+  },
+  "max_drawdown_pct": -38.0,
+  "return_to_avg_price_m12_m24_pct": 2.7
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "McDonald's: franchised restaurant royalty stream at a 52-week low",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
