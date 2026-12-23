@@ -16,3 +16,7 @@ Coordinator: session_01XUZFMiYafPFa3Qa6CJ9EdW, branch claude/relaxed-faraday-qj3
   not fit, stop and ask the owner before changing the index format.
 - **Known questions:** FER.MC's prices before December 2009 look like Cintra's, not Grupo Ferrovial's (brief); DSV's own investor site refuses us.
 - **LATER_POINTERS** in tickers.py feeds the prompts of the later ranges; it is never a source.
+- **The batch behind this one:** session_01XUZFMhcTYeLeDyuxfFpUks (BA, ETN, RTX, SIE, SU, AIR, RHM, ORLY, ADS, MBG) says it waits for our merge and takes the
+  158th to 167th places after GEV. Its taxonomy anchors don't overlap ours (checked). After our merge, send it one message with the merge commit and the
+  last ticker. It measures the index at 88.2 MiB now, about 97 after ours, and suggests one entry per line instead of indented JSON (about 83 after ours):
+  a change to shared code, needed in our merge only if the rebuild gets near 100 MiB.
