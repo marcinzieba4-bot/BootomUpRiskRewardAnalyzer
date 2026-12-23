@@ -633,7 +633,7 @@ facts = {
                     "those after a date, so each close is the price as traded. No cash dividend. No share traded publicly before the first point."),
     "series_start": "2010-06-29", "sources": {}, "history_vintages": sorted(vintages, key=lambda v: v["published"]),
     "q4_actuals": q4_actuals, "interims": interims, "listings": listings, "company_names": company_names, "splits": splits, "no_dividend": no_dividend,
-    "dividends": [], "non_gaap_basis": non_gaap_basis, "prints": prints, "guides": guides, "deliveries": deliveries, "rule_t": rule_t,
+    "dividends": [], "events": [], "non_gaap_basis": non_gaap_basis, "prints": prints, "guides": guides, "deliveries": deliveries, "rule_t": rule_t,
     "rule_t_years": {"pairs": {str(y): {"source": s, "current": c, "prior": p0} for y, (s, c, p0) in sorted(PAIRS.items())},
                      "deliveries": {str(y): {"source": s, "units": u} for y, (s, u) in sorted(UNITS.items())},
                      "note": ("2011-2020 changes, each within the latest filing public on 2021-01-29 that tabulates both years (the FY2012-FY2017 10-Ks' statements of "
@@ -643,6 +643,9 @@ for a in sorted(_accs, key=lambda a: int(SID[a][2:])):
     assert SID[a] in SOURCES, a
     facts["sources"][SID[a]] = SOURCES[SID[a]]
 v0 = facts["history_vintages"]
+for v in v0:       # every vintage carries the model's fields (empty where it has no year with a P/E), the shape retro/tools/firewall.py reads
+    for k in ("eps_normalized", "revenue_usd_b", "diluted_shares_m"):
+        v.setdefault(k, {})
 assert [v["published"] for v in v0] == sorted(v["published"] for v in v0)
 with open(A.sheet, "w", encoding="utf-8") as fh:
     json.dump(facts, fh, indent=1, ensure_ascii=False)

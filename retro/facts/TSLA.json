@@ -700,7 +700,10 @@
      "eps_diluted": -1.51,
      "diluted_shares_m": null
     }
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2010-03-29",
@@ -753,7 +756,10 @@
      "eps_diluted": -2.65,
      "diluted_shares_m": null
     }
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2010-04-30",
@@ -806,7 +812,10 @@
      "eps_diluted": -2.65,
      "diluted_shares_m": null
     }
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2010-05-27",
@@ -877,7 +886,10 @@
      "eps_diluted": -4.04,
      "diluted_shares_m": null
     }
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2010-06-02",
@@ -948,7 +960,10 @@
      "eps_diluted": -4.04,
      "diluted_shares_m": null
     }
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2010-06-15",
@@ -1019,7 +1034,10 @@
      "eps_diluted": -4.04,
      "diluted_shares_m": null
     }
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2010-06-28",
@@ -1090,7 +1108,10 @@
      "eps_diluted": -4.04,
      "diluted_shares_m": null
     }
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2010-06-28",
@@ -1161,7 +1182,10 @@
      "eps_diluted": -4.04,
      "diluted_shares_m": null
     }
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2010-06-29",
@@ -1232,7 +1256,10 @@
      "eps_diluted": -4.04,
      "diluted_shares_m": null
     }
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2011-03-03",
@@ -1286,7 +1313,10 @@
      "diluted_shares_m": 50.718
     }
    },
-   "carried_from": {}
+   "carried_from": {},
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2012-02-28",
@@ -1351,7 +1381,10 @@
    },
    "carried_from": {
     "2006": "TS14"
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2013-03-08",
@@ -1426,7 +1459,10 @@
    "carried_from": {
     "2006": "TS14",
     "2007": "TS19"
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2014-02-27",
@@ -1511,7 +1547,10 @@
     "2006": "TS14",
     "2007": "TS19",
     "2008": "TS24"
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2015-02-27",
@@ -1606,7 +1645,10 @@
     "2007": "TS19",
     "2008": "TS24",
     "2009": "TS29"
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2016-02-25",
@@ -1711,7 +1753,10 @@
     "2008": "TS24",
     "2009": "TS29",
     "2010": "TS34"
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2017-03-02",
@@ -1816,7 +1861,10 @@
     "2009": "TS29",
     "2010": "TS34",
     "2011": "TS40"
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2018-02-23",
@@ -1921,7 +1969,10 @@
     "2010": "TS34",
     "2011": "TS40",
     "2012": "TS47"
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2019-02-19",
@@ -2026,7 +2077,10 @@
     "2011": "TS40",
     "2012": "TS47",
     "2013": "TS52"
-   }
+   },
+   "eps_normalized": {},
+   "revenue_usd_b": {},
+   "diluted_shares_m": {}
   },
   {
    "published": "2020-02-13",
@@ -2918,6 +2972,7 @@
   }
  ],
  "dividends": [],
+ "events": [],
  "non_gaap_basis": [
   {
    "published": "2014-02-20",

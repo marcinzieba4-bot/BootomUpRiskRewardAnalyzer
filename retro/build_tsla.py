@@ -221,7 +221,7 @@ def check_print(p):
 
 def history(as_of, facts):
     """The latest 10-K vintage with its model fields public on AS_OF, extended by a Q4 update's year until its 10-K."""
-    vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of and "eps_normalized" in v]
+    vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of and "words" in v]
     assert vintages, (as_of, "the gate passed with no 10-K vintage that has its model fields")
     h = dict(vintages[-1])
     public = [p for p in facts["prints"] if p["published"] <= as_of]
