@@ -1,0 +1,286 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "KO",
+ "company": "The Coca-Cola Company",
+ "as_of": "2011-04-15",
+ "price_date": "2011-04-15",
+ "price": 68.01,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); beverage company signals with Coca-Cola's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'The Coca-Cola Company is the world's largest nonalcoholic beverage company.' 'The nonalcoholic beverages segment of the commercial beverages industry is highly competitive.' 'Obesity and other health concerns may reduce demand for some of our products.' (the FY2010 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'The Coca-Cola Company is the world's largest nonalcoholic beverage company.' 'The nonalcoholic beverages segment of the commercial beverages industry is highly competitive.' 'Obesity and other health concerns may reduce demand for some of our products.' (the FY2010 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.05x; -21% to EPP floor; model-vs-market gap +1.55; conservative 2yr +198%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.05,
+  "ratio_b_fmt": "0.05x",
+  "epp": 86.02,
+  "epp_gap_pct": -20.9,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.0,
+  "sca": 0.35,
+  "adj_composite": 2.55,
+  "market_composite": 1.0,
+  "adj_gap": 1.55,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 197.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.77,
+    "pe": 12.5,
+    "price": 59.62,
+    "desc": "EPS -2.9%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 10.74,
+    "pe": 19.5,
+    "price": 209.43,
+    "desc": "EPS +45.7%/yr (Q4 net revenue YoY ex currency + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 10.74,
+    "pe": 23.6,
+    "price": 253.46,
+    "desc": "EPS +45.7%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.74,
+    "pe": 28.9,
+    "price": 310.39,
+    "desc": "EPS +45.7%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -20.9,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 197.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.06,
+   "epp_gap_pct": -20.9,
+   "adj_gap": 1.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 197.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": -20.9,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 197.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -20.9,
+   "adj_gap": 1.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 197.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.06,
+   "epp_gap_pct": -20.9,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 197.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -20.9,
+   "adj_gap": 1.85,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 197.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -32.8,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 197.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -20.9,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 197.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "KO (retrospective, 2011-04-15) ◉ BUY — Ratio B 0.05x (12.3% downside to Bear $59.62 / +272.7% upside to Bull $253.46) | Adj composite 2.55 vs market 1.00: gap +1.55 [UNDERVALUED] | -21% above the EPP floor $86.02 (17x FY11E $5.06) | Conservative 2-yr case: +197.7% total (+98.8%/yr) | At 13.4x FY11E the 15% hurdle price $89.94 sits at or below the BASE case; net revenue +39.7% YoY in Q4 2010, forward revenues +45% (Q4 2010 net revenue growth excluding currency (no revenue guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "KO37",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-28 11:29 ET, during the session",
+   "title": "The Coca-Cola Company FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000104746911001506/0001047469-11-001506.txt",
+   "supports": "history vintage FY2010 (2006-2010); the dividend; the 'why'"
+  },
+  {
+   "id": "KO8",
+   "published": "2006-02-28",
+   "filed": "accepted 2006-02-28 13:33 ET, during the session",
+   "title": "The Coca-Cola Company FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000104746906002588/0001047469-06-002588.txt",
+   "supports": "history 2001 (Item 6); rule T: 2002 against 2001, unit case volume 2004"
+  },
+  {
+   "id": "KO9",
+   "published": "2004-02-11",
+   "filed": "accepted 2004-02-11 07:10 ET, before the open",
+   "title": "Coca-Cola Q4 2003 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000104746904003942/0001047469-04-003942.txt",
+   "supports": "2002's EPS after items impacting comparability; rule T: operating margin 2003"
+  },
+  {
+   "id": "KO10",
+   "published": "2005-02-16",
+   "filed": "accepted 2005-02-16 07:22 ET, before the open",
+   "title": "Coca-Cola Q4 2004 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000104746905004004/0001047469-05-004004.txt",
+   "supports": "2003's EPS after items impacting comparability; rule T: operating margin 2004"
+  },
+  {
+   "id": "KO11",
+   "published": "2006-02-07",
+   "filed": "accepted 2006-02-07 07:09 ET, before the open",
+   "title": "Coca-Cola Q4 2005 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000110465906006325/0001104659-06-006325.txt",
+   "supports": "2004's EPS after items impacting comparability; rule T: operating margin 2005"
+  },
+  {
+   "id": "KO12",
+   "published": "2007-02-14",
+   "filed": "accepted 2007-02-14 07:22 ET, before the open",
+   "title": "Coca-Cola Q4 2006 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000110465907010602/0001104659-07-010602.txt",
+   "supports": "2005's and 2006's EPS after items impacting comparability; rule T: operating margin 2006"
+  },
+  {
+   "id": "KO13",
+   "published": "2007-02-21",
+   "filed": "accepted 2007-02-21 15:53 ET, during the session",
+   "title": "The Coca-Cola Company FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000104746907001328/0001047469-07-001328.txt",
+   "supports": "history vintage FY2006 (2002-2006); rule T: 2003-2006, unit case volume 2005 and 2006; the dividend; the 'why'"
+  },
+  {
+   "id": "KO16",
+   "published": "2008-02-13",
+   "filed": "accepted 2008-02-13 07:12 ET, before the open",
+   "title": "Coca-Cola Q4 2007 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000119312508028404/0001193125-08-028404.txt",
+   "supports": "Q4 2007: unit case volume, net operating revenues, costs, operating income and EPS as reported and after items impacting comparability, cash and debt"
+  },
+  {
+   "id": "KO17",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-28 16:13 ET, after the close: counts from 2008-02-29",
+   "title": "The Coca-Cola Company FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000119312508041768/0001193125-08-041768.txt",
+   "supports": "history vintage FY2007 (2003-2007); the dividend; the 'why'"
+  },
+  {
+   "id": "KO22",
+   "published": "2009-02-12",
+   "filed": "accepted 2009-02-12 08:05 ET, before the open",
+   "title": "Coca-Cola Q4 2008 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000110465909008570/0001104659-09-008570.txt",
+   "supports": "Q4 2008: unit case volume, net operating revenues, costs, operating income and EPS as reported and after items impacting comparability, cash and debt"
+  },
+  {
+   "id": "KO23",
+   "published": "2009-02-26",
+   "filed": "accepted 2009-02-26 14:42 ET, during the session",
+   "title": "The Coca-Cola Company FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000104746909001875/0001047469-09-001875.txt",
+   "supports": "history vintage FY2008 (2004-2008); the dividend; the 'why'"
+  },
+  {
+   "id": "KO30",
+   "published": "2010-02-09",
+   "filed": "accepted 2010-02-09 07:34 ET, before the open",
+   "title": "Coca-Cola Q4 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000110465910005529/0001104659-10-005529.txt",
+   "supports": "Q4 2009: unit case volume, net operating revenues, costs, operating income and EPS as reported and after items impacting comparability, cash and debt"
+  },
+  {
+   "id": "KO31",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-26 09:39 ET, during the session",
+   "title": "The Coca-Cola Company FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000104746910001476/0001047469-10-001476.txt",
+   "supports": "history vintage FY2009 (2005-2009); the dividend; the 'why'; the agreement with Coca-Cola Enterprises"
+  },
+  {
+   "id": "KO36",
+   "published": "2011-02-09",
+   "filed": "accepted 2011-02-09 08:38 ET, before the open",
+   "title": "Coca-Cola Q4 2010 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000110465911005743/0001104659-11-005743.txt",
+   "supports": "Q4 2010: unit case volume, net operating revenues, costs, operating income and EPS as reported and after items impacting comparability, cash and debt"
+  },
+  {
+   "id": "KO35",
+   "published": "2010-10-19",
+   "filed": "accepted 2010-10-19 08:31 ET, before the open",
+   "title": "Coca-Cola Q3 2010 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000110465910052708/0001104659-10-052708.txt",
+   "supports": "Q3 2010: unit case volume, net operating revenues, costs, operating income and EPS as reported and after items impacting comparability, cash and debt"
+  },
+  {
+   "id": "Y0",
+   "published": "2011-04-15",
+   "title": "Yahoo Finance daily prices, KO and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/KO/history",
+   "supports": "close $68.01 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2001-04-16"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

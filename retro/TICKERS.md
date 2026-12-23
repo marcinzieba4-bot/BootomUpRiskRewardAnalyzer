@@ -4929,6 +4929,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Signals: unit case volume, gross margin, net revenue, SG&A less revenue growth, operating margin after the items. Yahoo's closes carry the 2012
   split: the builder doubles them and refuses dates from 2012-08-13 until a later range encodes it; no model may mention it. The Huiyuan offers are
   text only. CHEAP on every date rests on the ten-year window (a five-year one moves 44 classes). Next range: README, "KO", "Ready to extend".
+  2010-2013 built, 209 dates (to 2013-12-31), none refused (`gen_ko_2010.py`, `sens_ko_2010.py`): GAAP EPS and margins from FY2010 / Q4 2010, as the company's
+  figures then leave out hedge marks (the PEP 2008 core rule; 27 classes against the company's figures). FY2010's $5.06 keeps the Coca-Cola Enterprises gain, and
+  FY2011's fall from it is BEAR from 2012-02-08: CHEAP before, RICH from 2012-03-16. The 2012 split is encoded (`splits`, `on_basis`); two recast 8-Ks are vintages.
+  CLOUD is out of scope. Next range: README, "KO 2010-2013", "Ready to extend".
 <!-- KO notes end -->
 <!-- KMB notes start -->
   KMB (Kimberly-Clark Corporation, NYSE: KMB) covers 2008-01-04 to 2013-12-31 (314 weekly dates) in staging; the PG builder and engine with a

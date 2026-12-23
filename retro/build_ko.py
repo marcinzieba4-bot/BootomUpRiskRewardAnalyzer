@@ -6,8 +6,8 @@ The KO sibling of build_dvn.py: the same frozen rules (retro method r2), the sam
 beverage company's signals and Coca-Cola's own rule-T thresholds (retro/templates/ko_engine.py.tmpl). For each as-of date the builder
   1. selects only the history vintage, prints, outlook sentences, deal and dividend records whose 'published' date is <= AS_OF,
   2. computes every market statistic from daily prices truncated at AS_OF, as traded: Yahoo's series times its factors after AS_OF (the
-     MNST encoding). The 1996 split precedes every price window, and every per-share fact comes from a filing after it; the builder
-     refuses any date on or after the 2-for-1 split of August 2012 until a later range encodes it,
+     MNST encoding). The 1996 split precedes every price window, and every per-share fact comes from a filing after it; the split of
+     2012 is encoded (on_basis, below),
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 Coca-Cola's fiscal year is the calendar year. The method r2 inputs map as follows (retro/README.md, "KO"; decided before any KO model was
@@ -23,6 +23,15 @@ built or scored):
 The kind is DURABLE: no 10-K of the range calls the business or its markets cyclical (the MU rule). No disruption theme in
 taxonomy_eras.json is live for a beverage company in 2008-2009, so the builder refuses events, a change of name and a live theme other
 than OFFSHORE until an encoding is decided.
+
+2010-2013 (retro/README.md, "KO 2010-2013"; decided before any model of the range was built or scored):
+  - from the Q4 2010 release the company's items impacting comparability include the mark-to-market of hedges of future transactions, a
+    timing item: FY2010 and later EPS, and the margin and EPS of the prints from Q4 2010, are GAAP (the PEP 2008 core rule), marked
+    'basis' on the print and 'eps_basis' on the vintage; the company's figure is shown beside them;
+  - growth excluding currency is the figure the release itself states ('stated_exfx'), acquired and deconsolidated bottlers as published;
+  - the 2-for-1 split effective 2012-08-13 is a `splits` record: on_basis puts each per-share fact on the AS_OF basis by the date of the
+    filing it comes from (the NVDA helper); the builder refuses a split in the price data that the sheet does not encode;
+  - a completed deal's text leaves with the next history vintage; CLOUD (live 2012-10-30) is read on the 10-Ks' own words.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
@@ -53,7 +62,7 @@ ENGINE = os.path.join(HERE, "templates", "ko_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "KO")
 SYMBOL = "KO"
 YAHOO_FACTORS = {"1990-05-14": 2.0, "1992-05-12": 2.0, "1996-05-13": 2.0, "2012-08-13": 2.0}   # Yahoo's splits, by effective date
-FACTS_BASIS, NEXT_SPLIT = "1996-05-13", "2012-08-13"       # every per-share fact is on the share basis between the two
+FACTS_BASIS = "1996-05-13"       # every per-share fact comes from a filing after this split; later ones are `splits` records
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"volume": (0, 2, 4, 9), "gross": (-440, -190, 70, 430), "revenue": (-8, -2, 4, 12), "sga_gap": (7, 5, 2, -3),
                      "margin": (-1330, -670, -10, 920)}
@@ -112,19 +121,65 @@ def check_print(p):
     r = p["raw"]
     pct = lambda a, b: round((b / a - 1) * 100, 1) + 0.0
     gm, gm0 = (1 - r["cogs_m"] / r["rev_m"]) * 100, (1 - r["cogs_prior_m"] / r["rev_prior_m"]) * 100
-    m, m0 = r["oi_m"] / r["rev_m"] * 100, r["oi_prior_m"] / r["rev_prior_m"] * 100
+    m, m0 = r["oi_m"] / r["rev_m"] * 100, r["oi_prior_m"] / r.get("oi_rev_prior_m", r["rev_prior_m"]) * 100
+    if p.get("basis") == "GAAP":          # (2010-2013) the PEP 2008 core rule: the quarter as reported
+        assert (r["oi_m"], r["oi_prior_m"], p["eps_q"], p["eps_q_prior"]) == (r["oi_gaap_m"], r["oi_gaap_prior_m"], p["eps_q_gaap"], p["eps_q_gaap_prior"])
     assert p["eps_q_prior"] > 0, (p["quarter"], "growth over a loss needs its encoding first")
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), "gross_margin": round(gm, 2),
             "gross_margin_prior": round(gm0, 2), "gross_bp": round((gm - gm0) * 100 + 0.0, 1), "sga_pct": pct(r["sga_prior_m"], r["sga_m"]),
             "sga_gap": round((r["sga_m"] / r["sga_prior_m"] - r["rev_m"] / r["rev_prior_m"]) * 100 + 0.0, 1), "op_margin": round(m, 2),
             "op_margin_prior": round(m0, 2), "margin_bp": round((m - m0) * 100 + 0.0, 1), "eps_pct": pct(p["eps_q_prior"], p["eps_q"]),
-            "sales_exfx_pct": r["stated_growth"] - r["stated_currency"]}
+            "sales_exfx_pct": r["stated_exfx"] if "stated_exfx" in r else r["stated_growth"] - r["stated_currency"]}
     for k, v in want.items():
         assert p[k] == v, (p["quarter"], k, p[k], v)
     a = p.get("fy_actual")                # a Q4 print ahead of its 10-K: its full year
     if a:
         assert p["q"] == 4 and a["fy"] == p["fy"], (p["quarter"], "full-year actuals belong to a Q4 print")
         assert a["eps"] > 0, (p["quarter"], "a year without positive EPS needs its encoding first")
+
+
+def on_basis(facts, as_of):
+    """The fact sheet with every per-share fact on the AS_OF share basis (the NVDA and MNST helper): a split effective on or before AS_OF
+    divides per-share values and multiplies share counts that come from a filing published before it (a history year's filing is in
+    'eps_sources', 'eps_gaap_sources', 'eps_company_sources' and 'shares_sources'; a dividend's is its 'rate_source'). Without such a
+    split the sheet is returned untouched."""
+    splits = [s for s in facts.get("splits", []) if s["published"] <= as_of and s["effective"] <= as_of]
+    if not splits:
+        return facts, []
+    f = copy.deepcopy(facts)
+    k = lambda basis: math.prod(s["ratio"] for s in splits if basis < s["effective"])
+    pub = lambda sid: f["sources"][sid]["published"]
+    s = splits[-1]
+    word = f"for the {s['label']} split effective {s['effective']}"
+    out = lambda key: [x for x in f[key] if x["published"] <= as_of]      # only what is public on AS_OF
+    for p in out("prints"):
+        r = k(p["published"])
+        if r != 1:
+            for x in ("eps_q", "eps_q_prior", "eps_q_gaap", "eps_q_gaap_prior"):
+                p[x] /= r
+            p["diluted_shares_m"] *= r
+            p["eps_note"] += f" (as released; ÷{r:g} {word} in the figures)"
+            a = p.get("fy_actual")
+            if a:
+                a.update(eps=a["eps"] / r, eps_gaap=a["eps_gaap"] / r, diluted_shares_m=a["diluted_shares_m"] * r, note=a["note"] + f" (÷{r:g} {word})")
+                if a.get("eps_company"):
+                    a["eps_company"] /= r
+    for v in out("history_vintages"):
+        for kind, src in (("eps_normalized", "eps_sources"), ("eps_gaap", "eps_gaap_sources"), ("eps_company", "eps_company_sources"),
+                          ("diluted_shares_m", "shares_sources")):
+            for y in v.get(kind, {}):
+                r = k(pub(v.get(src, v["shares_sources"])[y]))
+                v[kind][y] = v[kind][y] * r if kind == "diluted_shares_m" else v[kind][y] / r
+        ys = [y for y in sorted(v["eps_normalized"]) if k(pub(v["eps_sources"][y])) != 1]
+        if ys:
+            v["normalization"] += f"; ÷{k(pub(v['eps_sources'][ys[0]])):g} {word} ({s['source']}) on FY{ys[0][2:]}-FY{ys[-1][2:]}"
+    for d in out("dividends"):
+        r = k(pub(d["rate_source"]))
+        if r != 1:
+            old, new = f"dividend ${d['quarterly']:.2f} a quarter", f"dividend ${money(d['quarterly'] / r)} a quarter"
+            assert old in d["capital"], d["published"]
+            d.update(quarterly=d["quarterly"] / r, note=d["note"] + f", ÷{r:g} {word}", capital=d["capital"].replace(old, new))
+    return f, [x["source"] for x in splits]
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -134,13 +189,15 @@ def build(as_of, facts, raw, spx, engine, out):
     yahoo = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
              for v in chart.get("events", {}).get("splits", {}).values()}
     assert yahoo == YAHOO_FACTORS, (as_of, "Yahoo's factors differ from the encoded ones", yahoo)
-    if as_of >= NEXT_SPLIT:
-        sys.exit(f"{as_of}: a date on or after the split of {NEXT_SPLIT} needs its encoding first")
+    encoded = {s["effective"]: s["ratio"] for s in facts.get("splits", []) if s["published"] <= as_of}
+    for d in [d for d in yahoo if FACTS_BASIS < d <= as_of]:
+        if encoded.get(d) != yahoo[d]:
+            sys.exit(f"{as_of}: the split of {d} in the price data is not in the fact sheet; encode it first")
     assert minus_years(as_of, 10) > FACTS_BASIS, (as_of, "the price window and the per-share facts must share one basis")
     fx = retro_tool.split_factor(chart, as_of)     # Yahoo's closes carry the later factors: undone, every price is as traded
     assert fx == math.prod(v for d, v in yahoo.items() if d > as_of), as_of
     px = {d: tuple(x * fx for x in v[:3]) for d, v in raw.items()}
-    assert not [x for k in ("splits", "distributions") for x in facts.get(k, []) if x["published"] <= as_of], (as_of, "no split or distribution encoding")
+    assert not [x for x in facts.get("distributions", []) if x["published"] <= as_of], (as_of, "no distribution encoding")
     for v in facts["history_vintages"]:
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
@@ -150,7 +207,7 @@ def build(as_of, facts, raw, spx, engine, out):
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
-    facts = copy.deepcopy(facts)
+    facts, split_ids = on_basis(copy.deepcopy(facts), as_of)
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -169,6 +226,8 @@ def build(as_of, facts, raw, spx, engine, out):
                  tax_note=a["tax_note"], check_pretax_margin=a["check_pretax_margin"], check_note=a["check_note"],
                  prev_fy_sales_growth=a["sales_growth"], prev_fy_volume=a["volume"], franchise_source=f'{p["quarter"]} release',
                  cash_b=a["cash_b"], fcf_b=a["fcf_b"], fcf_label=a["fy_label"], fcf_note=a["fcf_note"],
+                 eps_basis={**h.get("eps_basis", {}), **({y: "GAAP"} if a.get("basis") == "GAAP" else {})},
+                 eps_company={**h.get("eps_company", {}), **({y: a["eps_company"]} if a.get("eps_company") else {})},
                  normalization=f'{h["normalization"]}; FY{y[2:]} from {p["source"]} ({p["published"]}): {a["note"]}',
                  sources=h["sources"] + [p["source"]])
         for d in ("eps_normalized", "eps_gaap", "eps_excluded", "revenue_usd_b", "diluted_shares_m"):   # the ten fiscal years to the latest one
@@ -205,6 +264,9 @@ def build(as_of, facts, raw, spx, engine, out):
     gaap = h["eps_gaap"][str(last_fy)]
     eps_label = (f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} after items impacting comparability "
                  f"(GAAP ${money(gaap)}) stands")
+    if h.get("eps_basis", {}).get(str(last_fy)) == "GAAP":      # (2010-2013) the PEP 2008 core rule
+        eps_label = (f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s GAAP ${money(eps_now)} stands (the company's "
+                     f"${money(h['eps_company'][str(last_fy)])} after items impacting comparability also leaves out a hedge mark-to-market, a timing item)")
     # ── forward revenue growth: no revenue guide in any filing, so the latest quarter's growth excluding currency (the NKE and PEP rule) ──
     fwd = [latest["sales_exfx_pct"]] * 2
     fwd_label = f"{latest['quarter']} net revenue growth excluding currency (no revenue guide)"
@@ -221,6 +283,8 @@ def build(as_of, facts, raw, spx, engine, out):
                       f"{latest['quarter']} net revenue growth excluding currency)")
     cat3 = f"(3) A numeric {fy_now} guide — none in scope: Coca-Cola gives no revenue, EPS or margin outlook in numbers"
     deals = [x for x in facts.get("deals", []) if x["published"] <= as_of]     # pending or lapsed deals: text only
+    if deals and deals[-1]["status"] == "completed" and h["published"] > deals[-1]["published"]:
+        deals = []                                 # (2010-2013) closed, and a later annual report is out: no longer news
     if deals:
         guide_text += f"; deals ({deals[-1]['published']}, text only): {deals[-1]['text']}"
         guide_ids.append(deals[-1]["source"])
@@ -275,10 +339,16 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  before earnings; the bear needs consumers to turn away or bottlers to cut.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for a beverage company first", live)
     why = h["why"]
+    if [k for _, k, _ in live] == ["OFFSHORE", "CLOUD"]:      # (2010-2013) from CLOUD's live date (the MNST encoding)
+        assert h.get("cloud_note"), (as_of, "the vintage needs its CLOUD reading")
+        why += (f"; no live disruption theme covers a beverage company (OFFSHORE is scoped to '{live[0][2]}', CLOUD to '{live[1][2]}'; {h['cloud_note']}), so the "
+                "watch list is empty")
+    else:
+        assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for a beverage company first", live)
     cat4 = (f"(4) Price, mix, currency and bottlers bought or sold — unit case volume {latest['volume_pct']:+d}% in {latest['quarter']} against net "
-            f"revenue {latest['sales_pct']:+.1f}%: structural changes {latest['structural_pts']:+d} points")
+            f"revenue {latest['sales_pct']:+.1f}%: " + (f"structural changes {latest['structural_pts']:+d} points" if latest["structural_pts"] is not None else
+                                                      "no figure stated for structural changes"))
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
@@ -290,7 +360,7 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company = h["company"]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
+    ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + split_ids
            + [dividend_src, div["rate_source"]] + listing_ids)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, KO and S&P 500, truncated at AS_OF",
@@ -308,6 +378,10 @@ def build(as_of, facts, raw, spx, engine, out):
     rev_text = (f"Revenue: {latest['rev_note']}; {latest['volume_note']}; {latest['margin_note']}; {latest['eps_note']}; diluted shares "
                 f"{latest['diluted_shares_m']:,.0f}M")
     R = repr
+    if latest.get("basis") == "GAAP":              # the engine's comment on the last signal follows the latest print's basis
+        old = "and the operating margin after items impacting comparability\nSIGNALS"
+        assert engine.count(old) == 1, "the engine's comment on the operating margin"
+        engine = engine.replace(old, "and the operating margin as reported (GAAP)\nSIGNALS")
     head = f'''#!/usr/bin/env python3
 """
 KO Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
@@ -385,7 +459,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} unit case volume {h['prev_fy_volume']:+d}%, net operating revenues ${rev[max(rev)]:.3f}B ({h['prev_fy_sales_growth']:+.1f}%) ({h['franchise_source']}); {latest['quarter'].split()[0]} unit case volume {latest['volume_pct']:+d}% YoY")}
-BALANCE_TEXT    = {R(f"Cash and marketable securities ${latest['cash_b']:.3f}B, {latest['debt_note']} ({latest['quarter']}), {h['fcf_label']} free cash flow ${h['fcf_b']:.3f}B ({h['fcf_note']}), dividend ${dividend:.2f} a year")}
+BALANCE_TEXT    = {R(f"{latest.get('cash_label', 'Cash and marketable securities')} ${latest['cash_b']:.3f}B, {latest['debt_note']} ({latest['quarter']}), {h['fcf_label']} free cash flow ${h['fcf_b']:.3f}B ({h['fcf_note']}), dividend ${dividend:.2f} a year")}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(div["capital"])}
 THEME_FACTORS   = {R(factors)}

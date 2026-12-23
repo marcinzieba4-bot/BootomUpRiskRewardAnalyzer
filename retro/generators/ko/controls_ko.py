@@ -3,10 +3,11 @@
 model dated before its publication changes, and whether the first weekly date on or after it does. In memory; nothing on disk changes.
 
     python3 retro/generators/ko/controls_ko.py                              # 2008-2009
+    python3 retro/generators/ko/controls_ko.py 2010-01-01 2013-12-31
 
 A print's control alters its net operating revenues and re-derives its rates (build_ko.py's check_print re-derives them from the raw
 figures), a Q4 print's also its full-year EPS; a vintage's last-year EPS, an outlook sentence, a deal's text and a dividend record's rate
-are altered as they stand.
+and a split's label are altered as they stand.
 """
 import contextlib, copy, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -37,7 +38,7 @@ def sales(f, i):
     r = p["raw"]
     r["rev_m"] += 100.0
     gm, gm0 = (1 - r["cogs_m"] / r["rev_m"]) * 100, (1 - r["cogs_prior_m"] / r["rev_prior_m"]) * 100
-    m, m0 = r["oi_m"] / r["rev_m"] * 100, r["oi_prior_m"] / r["rev_prior_m"] * 100
+    m, m0 = r["oi_m"] / r["rev_m"] * 100, r["oi_prior_m"] / r.get("oi_rev_prior_m", r["rev_prior_m"]) * 100
     p.update(sales_b=round(r["rev_m"] / 1000, 3), sales_pct=round((r["rev_m"] / r["rev_prior_m"] - 1) * 100, 1) + 0.0, gross_margin=round(gm, 2),
              gross_bp=round((gm - gm0) * 100 + 0.0, 1), sga_gap=round((r["sga_m"] / r["sga_prior_m"] - r["rev_m"] / r["rev_prior_m"]) * 100 + 0.0, 1),
              op_margin=round(m, 2), margin_bp=round((m - m0) * 100 + 0.0, 1))
@@ -63,11 +64,16 @@ for i, g in enumerate(facts0["guides"]):
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         C.append((f"dividend record of {d['published']} (${d['quarterly']} a quarter)", d["published"],
-                  lambda f, i=i: f["dividends"][i].update(quarterly=f["dividends"][i]["quarterly"] + 0.01)))
+                  lambda f, i=i: f["dividends"][i].update(quarterly=f["dividends"][i]["quarterly"] + 0.01, capital=f["dividends"][i]["capital"].replace(
+                      f"${f['dividends'][i]['quarterly']:.2f} a quarter", f"${f['dividends'][i]['quarterly'] + 0.01:.2f} a quarter"))))
 for i, x in enumerate(facts0.get("deals", [])):
     if inside(x):
         C.append((f"deal record of {x['published']} ({x['status']})", x["published"],
                   lambda f, i=i: f["deals"][i].update(text=f["deals"][i]["text"] + " CTRL")))
+for i, x in enumerate(facts0.get("splits", [])):
+    if inside(x):
+        C.append((f"split record of {x['published']}, effective {x['effective']}", x["published"],
+                  lambda f, i=i: f["splits"][i].update(label=f["splits"][i]["label"] + " CTRL")))
 base = build_all(facts0)
 
 
@@ -78,7 +84,7 @@ def changed_dates(k):
     return [d for d in dates if r[d] != base[d]]
 
 
-with multiprocessing.get_context("fork").Pool(4) as pool:
+with multiprocessing.get_context("fork").Pool(min(8, os.cpu_count())) as pool:
     CHANGED = pool.map(changed_dates, range(len(C)))
 bad = 0
 first_hit = inert = 0
