@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
-FER (Ferrovial, S.A., Madrid) retrospective builder: the buildability gate, then the models of the dates that pass it.
+FER (Ferrovial, Madrid) retrospective builder: the buildability gate, then the models of the dates that pass it.
 
     python3 retro/build_fer.py --weekly 2008-01-01 2013-12-31      # 314 dates, every one refused
     python3 retro/build_fer.py --weekly 2014-01-01 2017-12-31      # 209 dates: 60 refused (2014-01-03 .. 2015-02-20), 149 built
     python3 retro/build_fer.py --weekly 2018-01-01 2021-12-31      # 209 dates, every one built
+    python3 retro/build_fer.py --weekly 2022-01-01 2026-12-18      # 259 dates, every one built
     python3 retro/build_fer.py --gate-md                           # rewrite staging/retrospective/FER/GATE.md
     python3 retro/build_fer.py --check START END --json            # the dates that pass the gate as JSON
     python3 retro/build_fer.py 2015-02-26                          # one date
@@ -28,6 +29,8 @@ year to date (the SGO and OR rule), or the growth as reported while no document 
 Reports are cumulative: a quarter is its period less the one before it, each as its own document prints it (the IBE rule). The Q4 2018 release
 restates the year without Services, a discontinued operation, and no document of that day restates the nine months: the year stands for the quarter.
 A year's EPS is the group's until a document prints that year's EPS from continuing operations (the UNP and LOW rule).
+The parent is Ferrovial, S.A. to 2023-06-15, then Ferrovial SE (one share for one) and from 2026-04-30 Ferrovial N.V.: each model prints the name of
+its own date, and the price series goes on.
 Weekly dates: the last trading day of each ISO week on Madrid's trading days, except, from the week of the first model on, in a week with
 a results release, where it is the first trading day after its 'published' date (the KHC rule). Ferrovial releases after the close, so
 'published' is the next trading day; a release dated a Friday is met by that Friday's close.
@@ -49,8 +52,8 @@ FACTS = os.path.join(HERE, "facts", "FER.json")
 OUT = os.path.join(ROOT, "staging", "retrospective", "FER")
 SYMBOL = "FER.MC"
 LISTING = "2009-12-07"     # the fact sheet's first session of the merged share must agree
-GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31")]
-LAST_READ = "2021-12-31"   # the documents were read to this day: later dates need their facts first
+GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-18")]
+LAST_READ = "2026-12-18"   # the documents were read to this day: later dates need their facts first
 PRE_PRINT_END = "2015-02-22"   # the last Sunday before the first usable release's week: until then the gate's own weekly dates
 ENGINE = os.path.join(HERE, "templates", "fer_engine.py.tmpl")
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
@@ -58,11 +61,11 @@ ENGINE_THRESHOLDS = {"comparable": (-4, -1, 3, 9), "traffic": (-2, 0, 1, 6), "or
                      "re_margin": (-310, -180, -50, 80)}
 RULE_T_UNITS = {"comparable": 1, "traffic": 1, "order_book": 1, "rbe_margin": 10, "re_margin": 10}
 RAW_KEYS = {"months", "sales_ytd", "rbe_ytd", "re_ytd", "np_ytd", "order_book", "order_book_prior", "traffic_pct", "comparable_pct", "before", "whole_year"}
-PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "next_print", "fy_actual", "accounts_later", "also_sources"}
-LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}   # the live themes (OFFSHORE names IT services)
-WINDOW_GAPS = {2015, 2016, 2018, 2019, 2020}     # the years out of the EPS history whose days leave the P/E window
+PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "next_print", "fy_actual", "accounts_later", "also_sources", "lfl_words"}
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}   # the live themes (OFFSHORE names IT services)
+WINDOW_GAPS = {2015, 2016, 2018, 2019, 2020, 2021, 2024}     # the years out of the EPS history whose days leave the P/E window
 DISCONTINUED = ("; from 2017 on without Services, a discontinued operation: a seam, as no report restates the years before")
-NOTE_KINDS = {"offer", "charge", "review", "sale", "purchase"}         # text only
+NOTE_KINDS = {"offer", "charge", "review", "sale", "purchase", "merger", "listing", "award"}         # text only
 
 
 def market():
@@ -104,6 +107,10 @@ def weekly_dates(start, end, days):
 
 def money(x):
     return f"-€{-x:.2f}" if x < 0 else f"€{x:.2f}"
+
+
+def money_m(x):
+    return f"-€{-x:,.0f}M" if x < 0 else f"€{x:,.0f}M"
 
 
 def year_verdict(a, as_of):
@@ -187,6 +194,7 @@ def derived(p, as_of):
     later = later if later and later["published"] <= as_of else {}
     lfl = r["comparable_pct"] if r["comparable_pct"] is not None else later.get("comparable_pct")
     traffic = r["traffic_pct"] if r["traffic_pct"] is not None else later.get("traffic_pct")
+    nps = [r["np_ytd"]] + ([r["before"]["np_ytd"]] if "before" in r else [])      # from 2022 on some reports print no net profit
     span = {3: f"Q1 {p['fy']}", 6: f"H1 {p['fy']}", 9: f"9M {p['fy']}", 12: f"FY{p['fy'] % 100:02d}"}[r["months"]]
     ytd = round((r["sales_ytd"][0] / r["sales_ytd"][1] - 1) * 100, 1)
     return {"sales_b": round(s / 1000, 4), "sales_pct": round((s / s0 - 1) * 100, 1), "lfl_pct": lfl if lfl is not None else ytd,
@@ -195,7 +203,9 @@ def derived(p, as_of):
             if r["order_book_prior"] else None,      # no report of the year before in the sheet (2014's quarters)
             "rbe_margin": round(m("rbe", 0), 2), "rbe_bp": round((m("rbe", 0) - m("rbe", 1)) * 100, 1),
             "re_margin": round(m("re", 0), 2), "re_bp": round((m("re", 0) - m("re", 1)) * 100, 1),
-            "np_m": round(qv("np", 0), 1), "np_prior_m": round(qv("np", 1), 1)}
+            **({"np_m": round(qv("np", 0), 1), "np_prior_m": round(qv("np", 1), 1)} if None not in nps else
+               {"np_text": f"net profit {money_m(nps[0][0])} vs {money_m(nps[0][1])} in {span}, as a report before it prints none" if nps[0] else
+                f"no net profit in the {span} report"})}
 
 
 def history(as_of, facts):
@@ -242,7 +252,7 @@ def build(as_of, facts, raw, spx, engine, out):
     assert as_of <= LAST_READ, (as_of, f"the documents were read to {LAST_READ}: extend the fact sheet first")
     assert min(raw) == facts["series_start"] == LISTING, "a bar from before the merged share"
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
-    for k in ("events", "company_names", "restatements", "guides", "splits"):
+    for k in ("events", "restatements", "guides", "splits"):
         assert not [e for e in facts[k] if e["published"] <= as_of], (k, "needs its encoding first")
     px = raw
     h = history(as_of, facts)
@@ -272,7 +282,7 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label = fwd_short = f"{D['span']} {kind}"
     fwd_period = latest["next_print"].split(" results")[0]
     ls = latest["source"] if latest["raw"]["comparable_pct"] is not None else (latest["accounts_later"]["source"] if D["lfl_stated"] else None)
-    fwd_comment = (f"no sales guide in numbers: the growth 'en términos comparables' that the {D['span']} report states for the period ({ls})" if D["lfl_stated"] else
+    fwd_comment = (f"no sales guide in numbers: {latest.get('lfl_words', chr(39).join(('the growth ', 'en términos comparables', '')))} that the {D['span']} report states for the period ({ls})" if D["lfl_stated"] else
                    f"no sales guide in numbers, and no document public on this date states {D['span']}'s like-for-like growth: the growth as reported ({latest['source']})")
 
     # ── market statistics, prices truncated at AS_OF, from the merged share's first session ──
@@ -329,13 +339,20 @@ def build(as_of, facts, raw, spx, engine, out):
     if [p for p in prints if p["published"] == as_of]:
         tag = f"(first close after the {latest['quarter']} print)"
 
-    company = facts["company"]
+    name = ([n for n in facts["company_names"] if n["published"] <= as_of] or [None])[-1]
+    company = name["name"] if name else facts["company"]
     div = [d for d in facts["dividends"] if d["published"] <= as_of and d["annual"]][-1]        # the last two guaranteed prices together
-    two = facts["dividends"][facts["dividends"].index(div) - 1:][:2]
-    div_line = (f"CONS_DIVIDEND = {div['annual']:.3f}   # €{two[0]['amount']:.3f} + €{two[1]['amount']:.3f}, the cash prices the company guaranteed for the free allotment "
+    if "parts" in div:                 # from 2022 on: the last two flexible dividends, and a cash dividend declared since the older of them
+        two = [next(d for d in facts["dividends"] if d["source"] == x) for x in div["parts"]]
+    else:
+        two = facts["dividends"][facts["dividends"].index(div) - 1:][:2]
+    kinds = {d.get("kind", "right") for d in two}
+    div_line = (f"CONS_DIVIDEND = {div['annual']:.4f}   # " + " + ".join(f"€{d['amount']:.4f} ({d['source']}{', cash only' if d['kind'] == 'cash' else ''})" for d in two)
+                + ", gross: the cash prices of the last two flexible dividends" + (" and the cash dividend declared since the older of them" if "cash" in kinds else "")
+                ) if kinds - {"right"} else (f"CONS_DIVIDEND = {div['annual']:.3f}   # €{two[0]['amount']:.3f} + €{two[1]['amount']:.3f}, the cash prices the company guaranteed for the free allotment "
                 f"rights of its last two 'Ferrovial Dividendo Flexible' issues ({two[0]['source']}, {two[1]['source']})")
     program = [b for b in facts["buyback_programs"] if b["published"] <= as_of][-1]       # text only: BASE's net share change is the history's
-    capital_return = f"a flexible dividend of €{div['annual']:.3f} a year in cash or shares, {program['text']} ({program['source']}, {program['published']})"
+    capital_return = f"{'dividends' if 'cash' in kinds else 'a flexible dividend'} of €{div['annual']:.3f} a year{', most of it' if 'cash' in kinds else ''} in cash or shares, {program['text']} ({program['source']}, {program['published']})"
     shares = {int(k): v for k, v in h["shares_m"].items()}
     buy_txt = "net share change in BASE" if len(shares) > 1 else "one share count in the history: no net buyback in BASE"
     last_acc = h["published"]                 # a note stands until the next accounts, or a later note that replaces it
@@ -355,14 +372,16 @@ def build(as_of, facts, raw, spx, engine, out):
         ids += latest["also_sources"]
     elif not latest["raw"]["comparable_pct"] and latest["q"] == 4:
         ids += {"FR20": ["FR21"], "FR26": ["FR27"], "FR32": ["FR33"]}[latest["source"]]       # the day's presentation: the order book
-    ids += [s for y, s in facts["rule_t"]["comparable"]["sources"].items()] + [facts["listing"]["source"], two[0]["source"], two[1]["source"], program["source"]]
+    ids += [s for y, s in facts["rule_t"]["comparable"]["sources"].items()] + [facts["listing"]["source"], *(d["source"] for d in two), program["source"]]
     ids += [n["source"] for n in notes]
+    stake = ([x for x in facts.get("stakes", []) if x["published"] <= as_of] or [None])[-1]
+    ids += ([name["ratio_source"], name["source"]] if name else []) + ([stake["source"]] if stake else [])
     sources = [dict(id=x, **{k: v for k, v in facts["sources"][x].items() if k != "file"}) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
-                    "title": "Yahoo Finance daily prices, Ferrovial, S.A. (FER.MC) and S&P 500, truncated at AS_OF",
+                    "title": f"Yahoo Finance daily prices, {company} (FER.MC) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/FER.MC/history",
                     "supports": f"close €{close:.2f} as traded on AS_OF, the 52-week range, realized vol, beta, the {window_label} P/E "
-                                f"distribution (daily closes from {window[0]})"})
+                                f"distribution (daily closes from {window[0]})" + (f"; {name['text']} (ISIN {name['isin']}, {name['ratio_source']}, {name['source']})" if name else "")})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 
@@ -373,8 +392,10 @@ def build(as_of, facts, raw, spx, engine, out):
     franchise = (f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}% as reported; {D['span']} 407 ETR traffic "
                  + (f"{D['traffic_pct']:+.1f}%" if D["traffic_pct"] is not None else "n/r") + f", construction order book {D['order_pct']:+.1f}%")
     sh_y = max(shares)
-    activity = "The 407 ETR (43.23%) and Heathrow (25%) are equity accounted: their profit is in net profit, not in sales or margins"
-    if h.get("discontinued") or latest["fy"] > 2018:           # from the FY2018 results on
+    activity = stake["text"] if stake else "The 407 ETR (43.23%) and Heathrow (25%) are equity accounted: their profit is in net profit, not in sales or margins"
+    if int(h["kind"][2:6]) >= 2022:
+        activity += ". Services, sold by the end of 2022, is a discontinued operation: what is left of its result is in net profit too"
+    elif h.get("discontinued") or latest["fy"] > 2018:           # from the FY2018 results on
         activity += ". Services is a discontinued operation: its result is in net profit too"
     if latest["fy"] == 2019:
         activity += ". EBITDA is before IFRS 16, as the reports set it against 2018"
@@ -386,7 +407,7 @@ def build(as_of, facts, raw, spx, engine, out):
 \"\"\"
 FER Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
 ──────────────────────────────────────────────────────────────────────
-{company} (Mercado Continuo: FER)  ·  Construction, services, toll roads, airports
+{company} (Mercado Continuo: FER)  ·  {h.get("business", "Construction, services, toll roads, airports")}
 Generated by retro/build_fer.py from retro/facts/FER.json: the constants below are the facts public on
 AS_OF; the engine underneath derives every scenario input from them by frozen rules. Do not edit by hand.
 
@@ -472,6 +493,13 @@ KEY_TRIGGER_TAIL     = {R("Net profit also carries asset sales and" + chr(10) + 
 CATALYST_3      = {R(f"(3) The {fy_now} outlook — no group sales, EPS or margin guide in numbers")}
 CATALYST_4      = {R(f"(4) Cash — net cash outside infrastructure projects, €{h['net_cash_b']:.3f}B at the end of FY{int(h['kind'][2:6]) % 100:02d}, and the projects' dividends")}
 """
+    if name:                                  # the engine's own first comment names the company
+        assert engine.count("# Ferrovial, S.A. (") == 1
+        engine = engine.replace("# Ferrovial, S.A. (", f"# {company} (")
+    if "np_text" in D:                        # a report without a net profit
+        line = """      + f"; net profit {CUR}{L['np_m']:,.0f}M vs {CUR}{L['np_prior_m']:,.0f}M")"""
+        assert engine.count(line) == 1
+        engine = engine.replace(line, """      + f"; {L['np_text']}")""")
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
