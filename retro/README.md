@@ -95983,7 +95983,7 @@ of the checkout ran them, one run at a time in each. A print planted on 2026-06-
 
 <!-- end of ABNB -->
 
-## AMZN (Amazon.com, Inc.): the hundred-and-forty-fifth ticker, in staging, 2008-2013
+## AMZN (Amazon.com, Inc.): the hundred-and-forty-fifth ticker, in staging, 2008-2017
 
 The AMZN series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/AMZN.json`), generator
 (`retro/generators/amzn/gen_amzn.py`), builder (`retro/build_amzn.py`, the NFLX builder without its subscriber fields) and engine
@@ -96180,6 +96180,99 @@ and ENERGY_TRANSITION, a full stop until each is read on Amazon's own words, and
 
 **Firewall** (after the build, validation outputs and this section were committed, before any outcome): 0 files changed and no planted text at all 20 cutoffs: 2010-01-04, every print and 10-K date
 of the range, 2012-10-30 and 2012-11-02 (CLOUD), and 2014-01-01 (105 to 314 dates each). The planted vintage and print now also carry cloud words and a debt label.
+
+### AMZN 2014-2017: the FY2013-FY2016 vintages, FY2014 excluded as a loss year, AWS as a segment, guides less their stated currency effect
+
+208 weekly dates, 2014-01-10 to 2017-12-29, none refused, on the same method (r2), engine and rule-T thresholds. The fact sheet only gains facts: `gen_amzn_2014.py`
+strips its own additions, requires the rest to be the 2008-2013 sheet byte for byte (a SHA-256), and appends. The 314 earlier models rebuild byte for byte.
+
+```bash
+python3 retro/tools/edgar.py fetch 1018724 <dir> --from 2010-01-01 --to 2017-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/amzn/gen_amzn_2014.py --filings <dir> --check     # the sheet on disk, byte for byte
+python3 -I retro/generators/amzn/gen_amzn_2014.py --filings <dir> --write-base <copy>     # a sheet gen_amzn_2010.py --base <copy> --out <copy> --check can read
+python3 -I retro/tools/verbatim.py <dir>/checklist_amzn_2014.json             # 557/557
+python3 retro/build_amzn.py --weekly 2014-01-06 2017-12-31                    # 208 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AMZN/201[4-7]-*/ --no-index
+python3 retro/generators/amzn/controls_amzn.py --start 2014-01-06 --end 2017-12-31 --from 2014-01-01
+python3 retro/generators/amzn/sens_amzn_2014.py <scratch>
+```
+
+A full-data batch. Read, by script on labelled rows and in targeted excerpts: the 16 earnings releases of Q4 2013 to Q3 2017, the FY2013-FY2016 10-Ks, the 12 10-Qs (net sales,
+operating income and EPS equal the releases'), exhibit 99.3 of the 8-K of 2015-04-23, the first item of every other 8-K, and by search for guidance words the four shareholder letters and the
+Twitch, Whole Foods Market and note-offering exhibits. **Not read:** the calls, the proxy statements and the 10-Qs' notes. The new sources are `AMZ54`-`AMZ73`. Decided on 2026-12-23, before any
+2014-2017 outcome was computed and without opening the earlier outcomes or findings:
+
+- **Release timing.** Every earnings 8-K was accepted after the close (16:06-16:34 ET) and counts from the next trading day. The FY2013 to FY2015 10-Ks were accepted on the evening of the Q4
+  release (2014-01-31, 2015-01-30, 2016-01-29). The FY2016 10-K counts from 2017-02-10, a week after the release (2017-02-03), so one date reads the release's full-year figures.
+- **History.** Ten fiscal years to the latest one, so FY2004 leaves with the FY2014 vintage and the FY2003 note with it. Between the Q4 2016 release and its 10-K the history holds eleven years, as in
+  the other builders. No figure was restated (asserted). FY13 $0.59, FY15 $1.25, FY16 $4.90; none of the three lists one-offs near the test (FY2013's largest is $12M of LivingSocial impairments).
+- **FY2014 is excluded: a loss on any reading.** GAAP is $(0.52) a share, a $241M loss. The one listed one-off is $170M of pre-tax charges on the Fire phone; added back in full it still leaves a loss.
+  Its days leave the window ("ex-FY12 ex-FY14"), its sales, shares and margins stay, and **FY2013's $0.59 stands for FY2015E from 2015-01-30 to 2016-01-22**. From the FY2015 vintage its note no
+  longer calls it the latest year.
+- **FY2012 stays excluded,** with a new note from the FY2013 vintage: no filing to date gives a full-year figure without the LivingSocial charges.
+- **BASE** is the next-quarter net sales guide, given in every release. No release gives a full-year range.
+- **From the Q3 2016 release the guide states the guided quarter's own currency effect** (+60bp, -250bp, -240bp, -40bp, +270bp). Method r2 takes the guide in local currency, so BASE and the growth factor
+  use the growth without it (the WMT rule: converted only where the same filing states it). Where the filing also gives dollars, they agree within 6bp (asserted). The segment bridge keeps the reported
+  growth. The earlier guides state no effect and stand as published.
+- **The Q4 2017 guide includes about 1,000bp from Whole Foods Market.** A guide given with an item keeps the published range; the item is in the note. The Q3 2017 print's $1.3B of its net sales is noted too.
+  Before the Q3 2017 release the purchase adds nothing: the 8-Ks of 2017-06-16 to 2017-08-28 give no guide.
+- **AWS becomes a segment on 2015-04-24.** The 8-K of the Q1 2015 release re-presents 2013 and 2014 by North America, International and AWS and moves no consolidated figure, so it is a vintage of its own for
+  the segment lines only (the FY2014 10-K's other fields stand).
+- **FY2014's tax rate is FY2013's** (a pre-tax loss has no rate of its own: the FY09 rule). In 2015 the display-only EPS check runs on FY2014's pre-tax margin (-0.12%) and reads a loss.
+- **Operating income guides** stay display only, losses in parentheses. The Q2 2014 release guides an "Operating loss ... between $810 million and $410 million", stored as $(810)M to $(410)M.
+- **Table order.** From the Q4 2016 release and the FY2016 10-K the columns run oldest first; every column is taken by its header. The releases' metrics tables drop inventories from Q4 2016, so the
+  year-ago figure is the year-ago release's own balance sheet.
+- **ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope,** like CLOUD, from their live dates (first on 2015-01-02, 2015-08-07 and 2015-12-18). Amazon runs the online shop ("We serve consumers through
+  our retail websites") and a streaming service in Prime, the side each theme says displaces the other, and names energy only as a cost. The "why" quotes the vintage's own 10-K; the watch list stays empty.
+  The stores of Whole Foods Market do not change this in the range: no 10-K covers them yet. Text only.
+- **No dividend. DURABLE, risk 2:** no 10-K contains "cyclical" (asserted). No split or distribution in the range.
+- **Prices.** All 32 quarterly highs and lows of 2013-2016 in the 10-Ks match the price data's daily highs and lows to the cent.
+- **Adds nothing:** Twitch, the credit agreements, the $6B of notes of December 2014 and the $16B of August 2017 (each in the next balance sheet), the $5B buyback authority of 2016-02-10 (in the FY2016
+  10-K), the Whole Foods Market pro forma 8-K/A and note exchange, the bylaw, officer, director and vote 8-Ks.
+- **Anachronism list:** Amazon Go, Echo Show, HQ2, Prime Wardrobe, Project Kuiper and Amazon Pharmacy, dated by EDGAR full-text search. No ticker's fact sheet, builder, generator or template
+  contains one.
+- **Text only:** where the ten years no longer reach FY2004, the models' note on the start of the history says so.
+
+**Checks.** `run` passes on 208 of 208 dates; 45 carry a false calendar-year warning (a trading-day count such as 2016). `leak_scan --show 9999`: 2 hits in 119,349 pairs, both coincidences (the
+2014-07-03 90th-percentile P/E, 500.3x, and the Q3 2015 gross margin change; the 2014-12-19 close, $299.90, and the Q1 2016 gross margin change); positive control 208 of 208. `forward_refs`: 0.
+`selftext`: 27 misses of 917: 24 are the script's own sums of the four published expense lines, 3 the word "Only". Controls: 71 altered facts, none changes an earlier date, 64 change later ones; the seven
+inert ones were superseded before use (three Q4 releases' full-year EPS by the same day's 10-K, four theme quotations by a later vintage). Firewall: at the end of this part.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 204, FAIR 4, CHEAP 0 of 208 dates; tiers AVOID 184, WATCHLIST 24.** The four FAIR dates are 2017-02-03, 2017-08-18, 2017-08-25 and 2017-09-22.
+- **The base sets the multiple.** The price is 283-292x FY11's $1.37 in January 2014, 487-633x FY13's $0.59 in 2014, 493-1,146x in 2015, 402-672x FY15's $1.25 in 2016 and 165-242x FY16's $4.90 from
+  2017-02-03. As in 2013, these multiples say more about thin earnings than about the price.
+- **BASE** runs from +10.1%/yr (2015-01-30) to +29.0% (2017-10-27, a third of it Whole Foods Market). BULL equals BASE except on 2017-02-03 (+27.0%). BEAR is FY10 to FY11 (-45.8%) throughout. XBULL is
+  +82.0% (FY06 to FY08) until the FY2016 vintage, then +45.6% (FY13 to FY15).
+- **Ratio B** is `inf` on 129 dates, the last on 2017-01-27. **The EPP floor** rises from 41x to 57x in 2015, up to 117x in January 2017, then 98x. The price is above it on every date. No signal scores BEAR.
+
+How far each call moves the classes (208 dates rebuilt with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| **2014's days kept in the window at FY2013's $0.59** | 48 (RICH to CHEAP 34, RICH to FAIR 10) | 50 |
+| FY2012 kept at a derived $0.28 | 48 (RICH to CHEAP 34, RICH to FAIR 10) | 50 |
+| 2012's and 2014's days both kept, at $1.37 and $0.59 | 48 (RICH to CHEAP 38) | 48 |
+| BASE on the high end of each guide | 13 (RICH to FAIR) | 23 |
+| every data signal at its XBULL value | 11 (RICH to FAIR 10) | 0 |
+| BASE on the latest quarter's growth excluding exchange rates | 8 (RICH to FAIR) | 11 |
+| every data signal at its BEAR value | 4 (FAIR to RICH) | 0 |
+| 2012's days kept at FY2011's $1.37 | 3 (FAIR to RICH) | 23 |
+| BASE on the latest quarter's reported growth | 1 | 1 |
+| BASE on the low end of each guide | 0 | 17 |
+| BASE without Whole Foods Market's 1,000bp | 0 | 10 |
+| BASE on the dollar guides, the currency effect left in | 0 | 0 |
+| FY2004 excluded, or at $0.81 without the tax benefit; ten years, not eleven, on 2017-02-03; rule T on 2000-2006; the sales signal excluding exchange rates | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the two loss years out of the window, a rule applied as written. It decides 2017 (48 classes): kept at a small EPS, their days would lift the window's P/Es and make most of 2017 CHEAP;
+- the last full year's EPS as the current one, inherited: it makes 2014-2016 RICH on every reading tried;
+- the guide midpoint as BASE (13 classes at the high end), less the stated currency effect (0), Whole Foods Market left in (0 classes, 10 tiers);
+- the four themes out of scope, and DURABLE (text and label only);
+- the parts of the filings listed as not read.
+
+**For the range after 2017.** The next prints are the Q4 2017 release (accepted 2018-02-01 16:15 ET, counting from 2018-02-02) and the FY2017 10-K (accepted 2018-02-01 20:41 ET, the same date). FY2017 needs the
+one-off tests on its own 10-K. Inventories are no longer in the metrics table. The builder stops at the next live theme (EV, about 2020) and still refuses events, dividends, an EPS guide and a split after the first fact.
 
 <!-- end of AMZN -->
 

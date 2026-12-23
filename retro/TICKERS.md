@@ -5381,6 +5381,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Operating income guides reach into losses (display only); gross profit is net sales less cost of sales. CLOUD is out of scope: Amazon sells the service (AWS), text only.
   CHEAP 29, FAIR 13, RICH 167; every date from 2012-02-02 is RICH. FY2003 kept moves 79 classes, FY2004 out 33, the guides' low end 27, any FY2012 reading 0
   (retro/README.md, "AMZN 2010-2013").
+  **2014-2017** (208 dates, 2014-01-10 to 2017-12-29, none refused; `gen_amzn_2014.py`, sources AMZ54-AMZ73): FY2014 is excluded as a loss on any reading, beside FY2012, so FY2013's
+  $0.59 stands through January 2016 and the window reads "ex-FY12 ex-FY14". From the Q3 2016 release the guides state their currency effect and BASE leaves it out; the Q4 2017 guide keeps Whole Foods
+  Market in. AWS joins the segment lines on 2015-04-24 (a vintage for those lines only). ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope like CLOUD (text only). RICH 204, FAIR 4; 2014's
+  days kept at $0.59 move 48 classes, all in 2017, the guides' high end 13 (retro/README.md, "AMZN 2014-2017").
 <!-- AMZN notes end -->
 <!-- HLT notes start -->
   HLT (in progress)
