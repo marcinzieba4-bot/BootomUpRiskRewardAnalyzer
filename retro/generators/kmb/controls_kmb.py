@@ -22,8 +22,10 @@ import io
 import json
 import multiprocessing as mp
 import os
+import pickle
 import sys
 import tempfile
+import types
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(os.path.dirname(HERE)))
@@ -41,8 +43,11 @@ for fn in ("chart", "load_taxonomy"):      # both only read files that no contro
     setattr(B.retro_tool, fn, functools.lru_cache(maxsize=None)(getattr(B.retro_tool, fn)))
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
+B.copy = types.SimpleNamespace(deepcopy=lambda x: pickle.loads(pickle.dumps(x)))      # the same copy of plain data, faster
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
 dates = B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"])
+first_day = B.minus_years(dates[0], 11)      # the ten-year window and more; checked below against the models on disk
+raw, spx = ({d: v for d, v in x.items() if d > first_day} for x in (raw, spx))
 
 
 def build_all(f):
@@ -124,6 +129,9 @@ def one(c):
 
 
 BASE = build_all(facts0)
+for d in dates:
+    with open(os.path.join(B.OUT, d, "model.py"), encoding="utf-8") as fh:
+        assert fh.read() == BASE[d], (d, "the unaltered build differs from the model on disk")
 with mp.get_context("fork").Pool(a.jobs) as pool:
     res = pool.map(one, CS, chunksize=1)
 bad = live = miss = 0
