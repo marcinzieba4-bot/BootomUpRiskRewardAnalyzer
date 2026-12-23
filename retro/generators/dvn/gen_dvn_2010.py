@@ -416,6 +416,7 @@ B510, T111, T113 = path(A510, E8), path(Q111, "10-Q__*.rows.txt"), path(Q113, "1
 E212 = path("0001193125-12-062803", E8)
 R16 = "With the current $0.16 per share quarterly dividend rate"
 rec = lambda sid, q, note, cap: {"published": sp(sid), "source": sid, "quarterly": q, "note": note, "capital": cap}  # noqa: E731
+assert "repurchase program" not in text(T113)[0].lower()
 C49 = "we conducted a $3.5 billion share repurchase program that we completed in the fourth quarter of 2011"
 f["dividends"] += [
     rec(S09, 0.16, f"$0.16 a quarter: '{quote(K09, R16)}'", f"dividend $0.16 a quarter; of the two repurchase programs, '{quote(K09, 'Both programs expired on December 31, 2009.')}'"),

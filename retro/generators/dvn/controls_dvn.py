@@ -1,29 +1,30 @@
 #!/usr/bin/env python3
-"""DVN 2008-2009 controls (retro/README.md, "DVN"): alter one value of each fact published in the range and check that no
+"""DVN controls, 2008-2009 or the range given (retro/README.md, "DVN"): alter one value of each fact published in the range and check that no
 model dated before its publication changes, and whether the first weekly date on or after it does. In memory; nothing on disk changes.
 
-    python3 retro/generators/dvn/controls_dvn.py
+    python3 retro/generators/dvn/controls_dvn.py                              # 2008-2009
+    python3 retro/generators/dvn/controls_dvn.py 2010-01-01 2013-12-31
 
 A print's control alters its production and re-derives its rate and the cost per Boe (build_dvn.py's check_print re-derives every rate from the raw
 figures; the FCX encoding), a Q4 print's also its full-year revenue; a vintage's last-year revenue, an forecast's quoted text and a
 dividend record's rate are altered as they stand.
 """
-import contextlib, copy, io, json, os, shutil, sys, tempfile
+import contextlib, copy, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 sys.path.insert(0, os.path.join(REPO, "retro"))
 import build_dvn as B  # noqa: E402
 from build_acn import load_series, weekly_dates  # noqa: E402
 
-START, END = "2007-01-01", "2009-12-31"
+START, END = sys.argv[1:3] if len(sys.argv) > 2 else ("2007-01-01", "2009-12-31")
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = load_series("DVN"), load_series("^GSPC")
-dates = weekly_dates("2008-01-01", END, sorted(raw), facts0["prints"])
+dates = weekly_dates(max(START, "2008-01-01"), END, sorted(raw), facts0["prints"])
 tmp = tempfile.mkdtemp()
 
 
 def build_all(facts):
-    out = os.path.join(tmp, "m")
+    out = tempfile.mkdtemp(dir=tmp)
     with contextlib.redirect_stdout(io.StringIO()):
         for d in dates:
             B.build(d, facts, raw, spx, engine, out)
@@ -61,14 +62,25 @@ for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         C.append((f"dividend record of {d['published']} (${d['quarterly']} a quarter)", d["published"],
                   lambda f, i=i: f["dividends"][i].update(quarterly=f["dividends"][i]["quarterly"] + 0.01)))
+for i, x in enumerate(facts0.get("deals", [])):
+    if inside(x):
+        C.append((f"deal record of {x['published']} ({x['status']})", x["published"],
+                  lambda f, i=i: f["deals"][i].update(text=f["deals"][i]["text"] + " CTRL")))
 base = build_all(facts0)
+
+
+def changed_dates(k):
+    f = copy.deepcopy(facts0)
+    C[k][2](f)
+    r = build_all(f)
+    return [d for d in dates if r[d] != base[d]]
+
+
+with multiprocessing.get_context("fork").Pool(4) as pool:
+    CHANGED = pool.map(changed_dates, range(len(C)))
 bad = 0
 first_hit = inert = 0
-for name, pub, fn in C:
-    f = copy.deepcopy(facts0)
-    fn(f)
-    r = build_all(f)
-    changed = [d for d in dates if r[d] != base[d]]
+for (name, pub, fn), changed in zip(C, CHANGED):
     early = [d for d in changed if d < pub]
     first = min((d for d in dates if d >= pub), default=None)
     bad += bool(early)
