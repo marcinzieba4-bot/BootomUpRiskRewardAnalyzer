@@ -66,7 +66,29 @@
     "quote": "Each ADS represents two €0.07 shares of Royal Dutch Shell plc deposited under the agreement."
    }
   ],
-  "price_checks_2018_2021": "5 annual and quarterly New York price ranges of 2017 in the FY2017 20-F match Yahoo's highs, lows and year-end close: 5 within a cent, the widest gap $0.00; the later 20-Fs print no price table"
+  "price_checks_2018_2021": "5 annual and quarterly New York price ranges of 2017 in the FY2017 20-F match Yahoo's highs, lows and year-end close: 5 within a cent, the widest gap $0.00; the later 20-Fs print no price table",
+  "quotes_2022_2026": [
+   {
+    "source": "RS189",
+    "quote": "Each ADS represents two ordinary shares of € 0.07 each"
+   },
+   {
+    "source": "RS202",
+    "quote": "Each ADS represents two ordinary shares"
+   },
+   {
+    "source": "RS216",
+    "quote": "Each ADS represents two ordinary shares"
+   },
+   {
+    "source": "RS230",
+    "quote": "Each ADS represents two ordinary shares"
+   },
+   {
+    "source": "RS246",
+    "quote": "Each ADS represents two ordinary shares"
+   }
+  ]
  },
  "sources": {
   "RS1": {
@@ -1328,6 +1350,552 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321008633/f6k_122021.htm",
    "filed": "2021-12-20 12:06 ET, during the session",
    "supports": "company matters, text only"
+  },
+  "RS182": {
+   "published": "2022-01-07",
+   "title": "Shell, update on the fourth quarter 2021 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184322000147/f6k_010722.htm",
+   "filed": "2022-01-07 08:34 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS183": {
+   "published": "2022-01-24",
+   "title": "Shell, change of the company's name to Shell plc (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184322000405/f6k_012422.htm",
+   "filed": "2022-01-24 06:17 ET, before the open",
+   "supports": "the company's name"
+  },
+  "RS184": {
+   "published": "2022-01-31",
+   "title": "Shell, first day of trading of the single line of shares (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184322000621/f6k_013122.htm",
+   "filed": "2022-01-31 06:04 ET, before the open",
+   "supports": "the listing"
+  },
+  "RS185": {
+   "published": "2022-02-03",
+   "title": "Shell Q4 2021 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696522000007/q42021exhibit992.htm",
+   "filed": "2022-02-03 06:07 ET, before the open",
+   "supports": "Q4 2021 results, volumes, capital expenditure"
+  },
+  "RS186": {
+   "published": "2022-02-03",
+   "title": "Shell Q4 2021 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184322000724/f6k_020322.htm",
+   "filed": "2022-02-03 06:24 ET, before the open",
+   "supports": "the Q4 2021 interim dividend per share"
+  },
+  "RS187": {
+   "published": "2022-03-01",
+   "title": "Shell, exit from the partnerships with Gazprom (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184322001478/f6k_030122.htm",
+   "filed": "2022-03-01 07:41 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS188": {
+   "published": "2022-03-08",
+   "title": "Shell, withdrawal from Russian oil and gas (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184322001698/f6k_030822.htm",
+   "filed": "2022-03-08 09:11 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS189": {
+   "published": "2022-03-10",
+   "title": "Shell FY2021 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696522000012/shel-20211231.htm",
+   "filed": "2022-03-10 06:44 ET, before the open",
+   "supports": "FY2021 history vintage: statements, revenue by segment, production, risk factors"
+  },
+  "RS190": {
+   "published": "2022-04-07",
+   "title": "Shell, update on the first quarter 2022 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184322002442/f6k_040722.htm",
+   "filed": "2022-04-07 08:58 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS191": {
+   "published": "2022-05-05",
+   "title": "Shell Q1 2022 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696522000020/q12022exhibit992.htm",
+   "filed": "2022-05-05 06:09 ET, before the open",
+   "supports": "Q1 2022 results, volumes, capital expenditure"
+  },
+  "RS192": {
+   "published": "2022-05-05",
+   "title": "Shell Q1 2022 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184322003276/f6k_050522.htm",
+   "filed": "2022-05-05 09:50 ET, during the session",
+   "supports": "the Q1 2022 interim dividend per share"
+  },
+  "RS193": {
+   "published": "2022-07-07",
+   "title": "Shell, update on the second quarter 2022 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184322004773/f6k_070722.htm",
+   "filed": "2022-07-07 08:41 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS194": {
+   "published": "2022-07-28",
+   "title": "Shell Q2 2022 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184322005077/f6k_072822.htm",
+   "filed": "2022-07-28 06:09 ET, before the open",
+   "supports": "the Q2 2022 interim dividend per share"
+  },
+  "RS195": {
+   "published": "2022-07-28",
+   "title": "Shell Q2 2022 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696522000024/shel-20220630_d2.htm",
+   "filed": "2022-07-28 06:17 ET, before the open",
+   "supports": "Q2 2022 results, volumes, capital expenditure"
+  },
+  "RS196": {
+   "published": "2022-10-06",
+   "title": "Shell, update on the third quarter 2022 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184322006476/f6k_100622.htm",
+   "filed": "2022-10-06 10:09 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS197": {
+   "published": "2022-10-27",
+   "title": "Shell Q3 2022 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696522000027/q32022exhibit992.htm",
+   "filed": "2022-10-27 06:07 ET, before the open",
+   "supports": "Q3 2022 results, volumes, capital expenditure"
+  },
+  "RS198": {
+   "published": "2022-10-27",
+   "title": "Shell Q3 2022 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184322006790/f6k_102722.htm",
+   "filed": "2022-10-27 07:39 ET, before the open",
+   "supports": "the Q3 2022 interim dividend per share"
+  },
+  "RS199": {
+   "published": "2023-01-06",
+   "title": "Shell, update on the fourth quarter 2022 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184323000127/f6k_010623.htm",
+   "filed": "2023-01-06 12:12 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS200": {
+   "published": "2023-02-02",
+   "title": "Shell Q4 2022 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696523000003/q42022exhibit992.htm",
+   "filed": "2023-02-02 06:10 ET, before the open",
+   "supports": "Q4 2022 results, volumes, capital expenditure"
+  },
+  "RS201": {
+   "published": "2023-02-02",
+   "title": "Shell Q4 2022 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184323000604/f6k_020223.htm",
+   "filed": "2023-02-02 07:01 ET, before the open",
+   "supports": "the Q4 2022 interim dividend per share"
+  },
+  "RS202": {
+   "published": "2023-03-09",
+   "title": "Shell FY2022 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696523000007/shel-20221231.htm",
+   "filed": "2023-03-09 06:06 ET, before the open",
+   "supports": "FY2022 history vintage: statements, revenue by segment, production, risk factors"
+  },
+  "RS203": {
+   "published": "2023-04-06",
+   "title": "Shell, update on the first quarter 2023 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184323002178/f6k_040623.htm",
+   "filed": "2023-04-06 07:12 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS204": {
+   "published": "2023-05-04",
+   "title": "Shell Q1 2023 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696523000015/q12023exhibit992.htm",
+   "filed": "2023-05-04 06:07 ET, before the open",
+   "supports": "Q1 2023 results, volumes, capital expenditure"
+  },
+  "RS205": {
+   "published": "2023-05-04",
+   "title": "Shell Q1 2023 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184323002858/f6k_050423.htm",
+   "filed": "2023-05-04 06:50 ET, before the open",
+   "supports": "the Q1 2023 interim dividend per share"
+  },
+  "RS206": {
+   "published": "2023-06-14",
+   "title": "Shell, capital markets day of June 2023 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184323003912/f6k_061423.htm",
+   "filed": "2023-06-14 06:43 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS207": {
+   "published": "2023-07-07",
+   "title": "Shell, update on the second quarter 2023 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184323004405/f6k_070723.htm",
+   "filed": "2023-07-07 06:32 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS208": {
+   "published": "2023-07-27",
+   "title": "Shell Q2 2023 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696523000018/shel-20230630_d2.htm",
+   "filed": "2023-07-27 06:15 ET, before the open",
+   "supports": "Q2 2023 results, volumes, capital expenditure"
+  },
+  "RS209": {
+   "published": "2023-07-27",
+   "title": "Shell Q2 2023 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184323004701/f6k_072723.htm",
+   "filed": "2023-07-27 06:17 ET, before the open",
+   "supports": "the Q2 2023 interim dividend per share"
+  },
+  "RS210": {
+   "published": "2023-10-06",
+   "title": "Shell, update on the third quarter 2023 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184323006126/f6k_100623.htm",
+   "filed": "2023-10-06 07:32 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS211": {
+   "published": "2023-11-02",
+   "title": "Shell Q3 2023 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696523000022/q32023exhibit992.htm",
+   "filed": "2023-11-02 07:26 ET, before the open",
+   "supports": "Q3 2023 results, volumes, capital expenditure"
+  },
+  "RS212": {
+   "published": "2023-11-02",
+   "title": "Shell Q3 2023 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184323006636/f6k_110223.htm",
+   "filed": "2023-11-02 08:04 ET, before the open",
+   "supports": "the Q3 2023 interim dividend per share"
+  },
+  "RS213": {
+   "published": "2024-01-09",
+   "title": "Shell, update on the fourth quarter 2023 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184324000148/f6k_010924.htm",
+   "filed": "2024-01-09 07:13 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS214": {
+   "published": "2024-02-01",
+   "title": "Shell Q4 2023 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696524000006/q42023exhibit992.htm",
+   "filed": "2024-02-01 06:08 ET, before the open",
+   "supports": "Q4 2023 results, volumes, capital expenditure"
+  },
+  "RS215": {
+   "published": "2024-02-01",
+   "title": "Shell Q4 2023 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184324000499/f6k_020124.htm",
+   "filed": "2024-02-01 06:13 ET, before the open",
+   "supports": "the Q4 2023 interim dividend per share"
+  },
+  "RS216": {
+   "published": "2024-03-14",
+   "title": "Shell FY2023 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696524000026/shel-20231231.htm",
+   "filed": "2024-03-14 07:09 ET, before the open",
+   "supports": "FY2023 history vintage: statements, revenue by segment, production, risk factors"
+  },
+  "RS217": {
+   "published": "2024-04-05",
+   "title": "Shell, update on the first quarter 2024 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184324001853/f6k_040524.htm",
+   "filed": "2024-04-05 07:58 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS218": {
+   "published": "2024-05-02",
+   "title": "Shell Q1 2024 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696524000037/q12024exhibit992.htm",
+   "filed": "2024-05-02 06:09 ET, before the open",
+   "supports": "Q1 2024 results, volumes, capital expenditure"
+  },
+  "RS219": {
+   "published": "2024-05-02",
+   "title": "Shell Q1 2024 interim dividend (6-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184324002467/exh_991.htm",
+   "filed": "2024-05-02 10:03 ET, during the session",
+   "supports": "the Q1 2024 interim dividend per share"
+  },
+  "RS220": {
+   "published": "2024-07-05",
+   "title": "Shell, update on the second quarter 2024 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184324003817/f6k_070524.htm",
+   "filed": "2024-07-05 08:08 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS221": {
+   "published": "2024-08-01",
+   "title": "Shell Q2 2024 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696524000043/shel-20240630_d2.htm",
+   "filed": "2024-08-01 06:10 ET, before the open",
+   "supports": "Q2 2024 results, volumes, capital expenditure"
+  },
+  "RS222": {
+   "published": "2024-08-01",
+   "title": "Shell Q2 2024 interim dividend (6-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184324004329/exh_991.htm",
+   "filed": "2024-08-01 08:52 ET, before the open",
+   "supports": "the Q2 2024 interim dividend per share"
+  },
+  "RS223": {
+   "published": "2024-10-07",
+   "title": "Shell, update on the third quarter 2024 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184324005537/f6k_100724.htm",
+   "filed": "2024-10-07 07:31 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS224": {
+   "published": "2024-10-31",
+   "title": "Shell Q3 2024 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696524000046/q32024exhibit992.htm",
+   "filed": "2024-10-31 07:11 ET, before the open",
+   "supports": "Q3 2024 results, volumes, capital expenditure"
+  },
+  "RS225": {
+   "published": "2024-10-31",
+   "title": "Shell Q3 2024 interim dividend (6-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184324005930/exh_991.htm",
+   "filed": "2024-10-31 08:53 ET, before the open",
+   "supports": "the Q3 2024 interim dividend per share"
+  },
+  "RS226": {
+   "published": "2024-11-12",
+   "title": "Shell, ruling of the Court of Appeal of The Hague (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184324006202/f6k_111224.htm",
+   "filed": "2024-11-12 06:05 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS227": {
+   "published": "2025-01-08",
+   "title": "Shell, update on the fourth quarter 2024 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184325000113/f6k_010825.htm",
+   "filed": "2025-01-08 07:29 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS228": {
+   "published": "2025-01-30",
+   "title": "Shell Q4 2024 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696525000003/q42024exhibit992.htm",
+   "filed": "2025-01-30 06:23 ET, before the open",
+   "supports": "Q4 2024 results, volumes, capital expenditure"
+  },
+  "RS229": {
+   "published": "2025-01-30",
+   "title": "Shell Q4 2024 interim dividend (6-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184325000527/exh_991.htm",
+   "filed": "2025-01-30 08:59 ET, before the open",
+   "supports": "the Q4 2024 interim dividend per share"
+  },
+  "RS230": {
+   "published": "2025-03-25",
+   "title": "Shell FY2024 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696525000007/shel-20241231.htm",
+   "filed": "2025-03-25 07:05 ET, before the open",
+   "supports": "FY2024 history vintage: statements, revenue by segment, production, risk factors"
+  },
+  "RS231": {
+   "published": "2025-03-25",
+   "title": "Shell, capital markets day of March 2025 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184325001679/f6k_032525.htm",
+   "filed": "2025-03-25 09:44 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS232": {
+   "published": "2025-04-08",
+   "title": "Shell, update on the first quarter 2025 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184325002072/f6k_040725.htm",
+   "filed": "2025-04-08 06:00 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS233": {
+   "published": "2025-05-02",
+   "title": "Shell Q1 2025 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696525000013/q12025exhibit992.htm",
+   "filed": "2025-05-02 06:21 ET, before the open",
+   "supports": "Q1 2025 results, volumes, capital expenditure"
+  },
+  "RS234": {
+   "published": "2025-05-02",
+   "title": "Shell Q1 2025 interim dividend (6-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184325002720/exh_991.htm",
+   "filed": "2025-05-02 07:41 ET, before the open",
+   "supports": "the Q1 2025 interim dividend per share"
+  },
+  "RS235": {
+   "published": "2025-06-26",
+   "title": "Shell, statement on BP plc (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184325004117/f6k_062625.htm",
+   "filed": "2025-06-26 07:30 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS236": {
+   "published": "2025-07-02",
+   "title": "Shell, amendment of the 2023 and 2024 20-Fs (6-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184325004269/exh_991.htm",
+   "filed": "2025-07-02 07:48 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS237": {
+   "published": "2025-07-07",
+   "title": "Shell, update on the second quarter 2025 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184325004328/f6k_070725.htm",
+   "filed": "2025-07-07 08:39 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS238": {
+   "published": "2025-07-31",
+   "title": "Shell Q2 2025 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696525000031/shel-20250630_d2.htm",
+   "filed": "2025-07-31 06:19 ET, before the open",
+   "supports": "Q2 2025 results, volumes, capital expenditure"
+  },
+  "RS239": {
+   "published": "2025-07-31",
+   "title": "Shell Q2 2025 interim dividend (6-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184325004879/exh_991.htm",
+   "filed": "2025-07-31 09:42 ET, during the session",
+   "supports": "the Q2 2025 interim dividend per share"
+  },
+  "RS240": {
+   "published": "2025-10-07",
+   "title": "Shell, update on the third quarter 2025 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184325006323/f6k_100725.htm",
+   "filed": "2025-10-07 12:13 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS241": {
+   "published": "2025-10-30",
+   "title": "Shell Q3 2025 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828025047312/q32025exhibit992.htm",
+   "filed": "2025-10-30 07:17 ET, before the open",
+   "supports": "Q3 2025 results, volumes, capital expenditure"
+  },
+  "RS242": {
+   "published": "2025-10-30",
+   "title": "Shell Q3 2025 interim dividend (6-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184325006812/exh_991.htm",
+   "filed": "2025-10-30 11:29 ET, during the session",
+   "supports": "the Q3 2025 interim dividend per share"
+  },
+  "RS243": {
+   "published": "2026-01-08",
+   "title": "Shell, update on the fourth quarter 2025 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326000140/f6k_010826.htm",
+   "filed": "2026-01-08 11:55 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS244": {
+   "published": "2026-02-05",
+   "title": "Shell Q4 2025 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026005600/q42025exhibit992.htm",
+   "filed": "2026-02-05 06:17 ET, before the open",
+   "supports": "Q4 2025 results, volumes, capital expenditure"
+  },
+  "RS245": {
+   "published": "2026-02-05",
+   "title": "Shell Q4 2025 interim dividend (6-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326000645/exh_991.htm",
+   "filed": "2026-02-05 09:26 ET, before the open",
+   "supports": "the Q4 2025 interim dividend per share"
+  },
+  "RS246": {
+   "published": "2026-03-12",
+   "title": "Shell FY2025 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm",
+   "filed": "2026-03-12 08:06 ET, before the open",
+   "supports": "FY2025 history vintage: statements, revenue by segment, production, risk factors"
+  },
+  "RS247": {
+   "published": "2026-03-19",
+   "title": "Shell, facilities in Qatar (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326001784/f6k_031926.htm",
+   "filed": "2026-03-19 11:06 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS248": {
+   "published": "2026-04-08",
+   "title": "Shell, update on the first quarter 2026 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326002320/f6k_040826.htm",
+   "filed": "2026-04-08 09:02 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS249": {
+   "published": "2026-04-27",
+   "title": "Shell, agreement to acquire ARC Resources (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326002729/f6k_042726.htm",
+   "filed": "2026-04-27 12:03 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS250": {
+   "published": "2026-05-07",
+   "title": "Shell Q1 2026 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026031628/quarterlyexhibit992-q12026.htm",
+   "filed": "2026-05-07 06:15 ET, before the open",
+   "supports": "Q1 2026 results, volumes, capital expenditure"
+  },
+  "RS251": {
+   "published": "2026-05-07",
+   "title": "Shell Q1 2026 interim dividend (6-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326003121/exh_991.htm",
+   "filed": "2026-05-07 08:46 ET, before the open",
+   "supports": "the Q1 2026 interim dividend per share"
+  },
+  "RS252": {
+   "published": "2026-06-15",
+   "title": "Shell, pause in the share buyback programme (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326004117/f6k_061226.htm",
+   "filed": "2026-06-15 07:48 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS253": {
+   "published": "2026-07-07",
+   "title": "Shell, update on the second quarter 2026 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326004510/f6k_070726.htm",
+   "filed": "2026-07-07 10:09 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS254": {
+   "published": "2026-07-30",
+   "title": "Shell Q2 2026 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026050763/shel-20260630.htm",
+   "filed": "2026-07-30 06:25 ET, before the open",
+   "supports": "Q2 2026 results, volumes, capital expenditure"
+  },
+  "RS255": {
+   "published": "2026-07-30",
+   "title": "Shell Q2 2026 interim dividend (6-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326005059/exh_991.htm",
+   "filed": "2026-07-30 08:09 ET, before the open",
+   "supports": "the Q2 2026 interim dividend per share"
+  },
+  "RS256": {
+   "published": "2026-09-03",
+   "title": "Shell, completion of the ARC Resources acquisition (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326005865/f6k_090226.htm",
+   "filed": "2026-09-03 06:35 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS257": {
+   "published": "2026-10-07",
+   "title": "Shell, update on the third quarter 2026 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326006483/f6k_100726.htm",
+   "filed": "2026-10-07 08:39 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS258": {
+   "published": "2026-10-29",
+   "title": "Shell Q3 2026 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026068044/quarterlyexhibit992-q32026.htm",
+   "filed": "2026-10-29 08:23 ET, before the open",
+   "supports": "Q3 2026 results, volumes, capital expenditure"
+  },
+  "RS259": {
+   "published": "2026-10-29",
+   "title": "Shell Q3 2026 interim dividend (6-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326006962/exh_991.htm",
+   "filed": "2026-10-29 09:47 ET, during the session",
+   "supports": "the Q3 2026 interim dividend per share"
   }
  },
  "history_vintages": [
@@ -3301,6 +3869,832 @@
    "dividend_annual": 1.332,
    "dividend_note": "$0.1665 per ordinary share, $0.333 per ADR for Q4 2020 (interim dividend announcement)",
    "dividend_published": "2021-02-04"
+  },
+  {
+   "published": "2022-03-10",
+   "source": "RS189",
+   "sources": [
+    "RS189",
+    "RS166",
+    "RS153",
+    "RS143",
+    "RS132",
+    "RS120"
+   ],
+   "company": "Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "SHEL",
+   "fy_label": "FY21",
+   "kind": "DURABLE",
+   "why": "'Shell is an international energy company engaged in the principal aspects of the oil and gas industry and reports its business through segments: Integrated Gas, Upstream, Oil Products, Chemicals and Corporate, reflecting the way Shell reviews and assesses its performance.'; 'We are exposed to macroeconomic risks including fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We seek to differentiate our services and products, though many of our products are competing in commodity-type markets.'; and among its risk factors 'Rising concerns about climate change and effects of the energy transition could continue to lead to a fall in demand and potentially lower prices for fossil fuels.' (its own FY2021 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings",
+   "why_theme_tail": true,
+   "theme_doc": "FY2021 20-F",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "cryptocurrency",
+    "GENAI": "generative AI",
+    "GLP1": "obesity"
+   },
+   "theme_own_words": {
+    "CLOUD": [
+     "cloud",
+     "migration to the cloud",
+     "only of the company's own computer systems"
+    ],
+    "ECOMMERCE": [
+     "e-commerce",
+     "the forefront of retailing and customer service, which extended in more recent years to e-commerce and the digital arena",
+     "only of a director's career"
+    ]
+   },
+   "fiscal_year_ends": {
+    "2021": "2021-12-31"
+   },
+   "eps_normalized": {
+    "2012": 8.52,
+    "2013": 5.2,
+    "2014": 4.72,
+    "2016": 1.16,
+    "2017": 3.12,
+    "2018": 5.6,
+    "2019": 3.9,
+    "2021": 5.14
+   },
+   "eps_sources": {
+    "2012": "RS120",
+    "2013": "RS132",
+    "2014": "RS143",
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS189",
+    "2021": "RS189"
+   },
+   "eps_excluded": {
+    "2015": "distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)",
+    "2020": "a loss, reported -$5.56 an ADR: the Q4 2020 release lists net charges of $24,767M in identified items against a loss of $21,680M, and gives no figure without only them (its $0.62 per ordinary share is on the current-cost-of-supplies basis)"
+   },
+   "revenue_usd_b": {
+    "2012": 467.153,
+    "2013": 451.235,
+    "2014": 421.105,
+    "2015": 264.96,
+    "2016": 233.591,
+    "2017": 305.179,
+    "2018": 388.379,
+    "2019": 344.877,
+    "2020": 180.543,
+    "2021": 261.504
+   },
+   "revenue_sources": {
+    "2012": "RS120",
+    "2013": "RS132",
+    "2014": "RS143",
+    "2015": "RS153",
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS189",
+    "2020": "RS189",
+    "2021": "RS189"
+   },
+   "diluted_shares_m": {
+    "2012": 3133.9,
+    "2013": 3146.7,
+    "2014": 3155.8,
+    "2015": 3196.9,
+    "2016": 3945.85,
+    "2017": 4149.5,
+    "2018": 4174.35,
+    "2019": 4056.25,
+    "2020": 3897.8,
+    "2021": 3903.4
+   },
+   "shares_sources": {
+    "2012": "RS120",
+    "2013": "RS132",
+    "2014": "RS143",
+    "2015": "RS153",
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS189",
+    "2020": "RS189",
+    "2021": "RS189"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 11.41,
+   "prev_fy_pretax_margin_note": "FY21 income before taxation $29,829M / revenue $261,504M (FY2021 20-F)",
+   "prev_fy_sales_growth": 44.8,
+   "prev_fy_production_pct": -4.4,
+   "prev_fy_production_note": "3,237 thousand boe a day available for sale vs 3,386, FY2021 20-F",
+   "tax_rate": 0.3084,
+   "tax_note": "FY21 effective rate: taxation $9,199M / income before taxation $29,829M (FY2021 20-F)",
+   "fcf_b": 26.1,
+   "fcf_label": "FY21",
+   "fcf_note": "operating cash flow $45,104M less capital expenditure $19,000M",
+   "cash_return_text": "$2,889M of share repurchases and $6,253M of dividends paid in FY21",
+   "business_line": "liquefied natural gas (Integrated Gas), oil and gas exploration and production (Upstream), refining and marketing (Oil Products), chemicals (Chemicals)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the ADS (two ordinary shares), each year from the latest annual report that gives it, all on IFRS; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs; 2015 is excluded: distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis); 2020 is excluded: a loss, reported -$5.56 an ADR: the Q4 2020 release lists net charges of $24,767M in identified items against a loss of $21,680M, and gives no figure without only them (its $0.62 per ordinary share is on the current-cost-of-supplies basis)",
+   "groups": [
+    [
+     "Integrated Gas",
+     52.407,
+     57.4
+    ],
+    [
+     "Upstream",
+     9.162,
+     35.4
+    ],
+    [
+     "Oil Products",
+     182.899,
+     42.1
+    ],
+    [
+     "Chemicals",
+     16.993,
+     45.0
+    ]
+   ],
+   "groups_basis": "FY21 revenue from third parties by segment (FY2021 20-F; corporate not shown)",
+   "dividend_annual": 1.92,
+   "dividend_note": "$0.24 per ordinary share, $0.48 per ADR for Q4 2021 (interim dividend announcement)",
+   "dividend_published": "2022-02-03"
+  },
+  {
+   "published": "2023-03-09",
+   "source": "RS202",
+   "sources": [
+    "RS202",
+    "RS189",
+    "RS166",
+    "RS153",
+    "RS143",
+    "RS132"
+   ],
+   "company": "Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "SHEL",
+   "fy_label": "FY22",
+   "kind": "DURABLE",
+   "why": "'Shell is an international energy company engaged in the principal aspects of the energy and petrochemicals industries and reports its business through segments.'; 'We are exposed to macroeconomic risks including fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We seek to differentiate our services and products, though many of our products are competing in commodity-type markets.'; and among its risk factors 'Rising concerns about climate change and effects of the energy transition could continue to lead to a fall in demand and potentially lower prices for fossil fuels.' (its own FY2022 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings",
+   "why_theme_tail": true,
+   "theme_doc": "FY2022 20-F",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "cryptocurrency",
+    "GENAI": "generative AI",
+    "GLP1": "obesity"
+   },
+   "theme_own_words": {
+    "ECOMMERCE": [
+     "e-commerce",
+     "the forefront of retailing and customer service, which extended in more recent years to e-commerce and the digital arena",
+     "only of a director's career"
+    ],
+    "CRYPTO": [
+     "blockchain",
+     "blockchain-powered digital sustainable aviation fuel book-and-claim solutions",
+     "only of an aviation-fuel booking platform"
+    ],
+    "GENAI": [
+     "artificial intelligence",
+     "investing in new technologies to enhance IT capabilities such as data analytics, artificial intelligence, machine learning and virtual reality",
+     "only of the company's own tools"
+    ]
+   },
+   "fiscal_year_ends": {
+    "2022": "2022-12-31"
+   },
+   "eps_normalized": {
+    "2013": 5.2,
+    "2014": 4.72,
+    "2016": 1.16,
+    "2017": 3.12,
+    "2018": 5.6,
+    "2019": 3.9,
+    "2021": 5.14,
+    "2022": 11.42
+   },
+   "eps_sources": {
+    "2013": "RS132",
+    "2014": "RS143",
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS189",
+    "2021": "RS202",
+    "2022": "RS202"
+   },
+   "eps_excluded": {
+    "2015": "distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)",
+    "2020": "a loss, reported -$5.56 an ADR: the Q4 2020 release lists net charges of $24,767M in identified items against a loss of $21,680M, and gives no figure without only them (its $0.62 per ordinary share is on the current-cost-of-supplies basis)"
+   },
+   "revenue_usd_b": {
+    "2013": 451.235,
+    "2014": 421.105,
+    "2015": 264.96,
+    "2016": 233.591,
+    "2017": 305.179,
+    "2018": 388.379,
+    "2019": 344.877,
+    "2020": 180.543,
+    "2021": 261.504,
+    "2022": 381.314
+   },
+   "revenue_sources": {
+    "2013": "RS132",
+    "2014": "RS143",
+    "2015": "RS153",
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS189",
+    "2020": "RS202",
+    "2021": "RS202",
+    "2022": "RS202"
+   },
+   "diluted_shares_m": {
+    "2013": 3146.7,
+    "2014": 3155.8,
+    "2015": 3196.9,
+    "2016": 3945.85,
+    "2017": 4149.5,
+    "2018": 4174.35,
+    "2019": 4056.25,
+    "2020": 3897.8,
+    "2021": 3903.4,
+    "2022": 3705.25
+   },
+   "shares_sources": {
+    "2013": "RS132",
+    "2014": "RS143",
+    "2015": "RS153",
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS189",
+    "2020": "RS202",
+    "2021": "RS202",
+    "2022": "RS202"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 17.0,
+   "prev_fy_pretax_margin_note": "FY22 income before taxation $64,815M / revenue $381,314M (FY2022 20-F)",
+   "prev_fy_sales_growth": 45.8,
+   "prev_fy_production_pct": -11.5,
+   "prev_fy_production_note": "2,864 thousand boe a day available for sale vs 3,237, FY2022 20-F",
+   "tax_rate": 0.3385,
+   "tax_note": "FY22 effective rate: taxation $21,941M / income before taxation $64,815M (FY2022 20-F)",
+   "fcf_b": 45.81,
+   "fcf_label": "FY22",
+   "fcf_note": "operating cash flow $68,414M less capital expenditure $22,600M",
+   "cash_return_text": "$18,437M of share repurchases and $7,405M of dividends paid in FY22",
+   "business_line": "liquefied natural gas (Integrated Gas), oil and gas exploration and production (Upstream), fuel retail and lubricants (Marketing), refining, trading and chemicals (Chemicals and Products), power (Renewables and Energy Solutions)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the ADS (two ordinary shares), each year from the latest annual report that gives it, all on IFRS; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs; 2015 is excluded: distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis); 2020 is excluded: a loss, reported -$5.56 an ADR: the Q4 2020 release lists net charges of $24,767M in identified items against a loss of $21,680M, and gives no figure without only them (its $0.62 per ordinary share is on the current-cost-of-supplies basis)",
+   "groups": [
+    [
+     "Integrated Gas",
+     54.751,
+     83.0
+    ],
+    [
+     "Upstream",
+     8.352,
+     -9.0
+    ],
+    [
+     "Marketing",
+     120.638,
+     44.5
+    ],
+    [
+     "Chemicals and Products",
+     144.342,
+     24.0
+    ],
+    [
+     "Renewables and Energy Solutions",
+     53.19,
+     137.3
+    ]
+   ],
+   "groups_basis": "FY22 revenue from third parties by segment (FY2022 20-F; corporate not shown)",
+   "dividend_annual": 2.3,
+   "dividend_note": "$0.2875 per ordinary share, $0.575 per ADS for Q4 2022 (interim dividend announcement)",
+   "dividend_published": "2023-02-02"
+  },
+  {
+   "published": "2024-03-14",
+   "source": "RS216",
+   "sources": [
+    "RS216",
+    "RS202",
+    "RS189",
+    "RS166",
+    "RS153",
+    "RS143"
+   ],
+   "company": "Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "SHEL",
+   "fy_label": "FY23",
+   "kind": "DURABLE",
+   "why": "'Shell is an international energy company engaged in the principal aspects of the energy and petrochemicals industries and reports its business through segments: Integrated Gas, Upstream, Marketing, Chemicals and Products, Renewables and Energy Solutions, and Corporate.'; 'We are exposed to macroeconomic risks, including fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We seek to differentiate our services and products, though many of our products are competing in commodity-type markets.'; and among its risk factors 'Rising concerns about climate change and effects of the energy transition could lead to a fall in demand and potentially lower prices for fossil fuels.' (its own FY2023 20-F); the report calls neither the business cyclical nor itself a commodity business (its one 'cyclical' is of economic trends: 'more cyclical and include the effects of sharp interest rate increases'), though prices move its earnings",
+   "why_theme_tail": true,
+   "theme_doc": "FY2023 20-F",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "cryptocurrency",
+    "GENAI": "generative AI",
+    "GLP1": "obesity"
+   },
+   "theme_own_words": {
+    "ECOMMERCE": [
+     "e-commerce",
+     "the forefront of retailing and customer service, which extended in more recent years to e-commerce and the digital arena",
+     "only of a director's career"
+    ],
+    "CRYPTO": [
+     "blockchain",
+     "blockchain-powered digital sustainable aviation fuel (SAF) book-and-claim solutions",
+     "only of an aviation-fuel booking platform"
+    ],
+    "GENAI": [
+     "artificial intelligence (once 'generative')",
+     "We invest in new technologies, such as artificial intelligence and machine learning, to enhance our IT capabilities and bring value to the business.",
+     "of the company's own tools, training and security"
+    ]
+   },
+   "fiscal_year_ends": {
+    "2023": "2023-12-31"
+   },
+   "eps_normalized": {
+    "2014": 4.72,
+    "2016": 1.16,
+    "2017": 3.12,
+    "2018": 5.6,
+    "2019": 3.9,
+    "2021": 5.14,
+    "2022": 11.42,
+    "2023": 5.7
+   },
+   "eps_sources": {
+    "2014": "RS143",
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS189",
+    "2021": "RS216",
+    "2022": "RS216",
+    "2023": "RS216"
+   },
+   "eps_excluded": {
+    "2015": "distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)",
+    "2020": "a loss, reported -$5.56 an ADR: the Q4 2020 release lists net charges of $24,767M in identified items against a loss of $21,680M, and gives no figure without only them (its $0.62 per ordinary share is on the current-cost-of-supplies basis)"
+   },
+   "revenue_usd_b": {
+    "2014": 421.105,
+    "2015": 264.96,
+    "2016": 233.591,
+    "2017": 305.179,
+    "2018": 388.379,
+    "2019": 344.877,
+    "2020": 180.543,
+    "2021": 261.504,
+    "2022": 381.314,
+    "2023": 316.62
+   },
+   "revenue_sources": {
+    "2014": "RS143",
+    "2015": "RS153",
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS189",
+    "2020": "RS202",
+    "2021": "RS216",
+    "2022": "RS216",
+    "2023": "RS216"
+   },
+   "diluted_shares_m": {
+    "2014": 3155.8,
+    "2015": 3196.9,
+    "2016": 3945.85,
+    "2017": 4149.5,
+    "2018": 4174.35,
+    "2019": 4056.25,
+    "2020": 3897.8,
+    "2021": 3903.4,
+    "2022": 3705.25,
+    "2023": 3399.9
+   },
+   "shares_sources": {
+    "2014": "RS143",
+    "2015": "RS153",
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS189",
+    "2020": "RS202",
+    "2021": "RS216",
+    "2022": "RS216",
+    "2023": "RS216"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 10.3,
+   "prev_fy_pretax_margin_note": "FY23 income before taxation $32,627M / revenue $316,620M (FY2023 20-F)",
+   "prev_fy_sales_growth": -17.0,
+   "prev_fy_production_pct": -2.5,
+   "prev_fy_production_note": "2,791 thousand boe a day available for sale vs 2,864, FY2023 20-F",
+   "tax_rate": 0.3982,
+   "tax_note": "FY23 effective rate: taxation $12,991M / income before taxation $32,627M (FY2023 20-F)",
+   "fcf_b": 31.2,
+   "fcf_label": "FY23",
+   "fcf_note": "operating cash flow $54,191M less capital expenditure $22,993M",
+   "cash_return_text": "$14,617M of share repurchases and $8,393M of dividends paid in FY23",
+   "business_line": "liquefied natural gas (Integrated Gas), oil and gas exploration and production (Upstream), fuel retail and lubricants (Marketing), refining, trading and chemicals (Chemicals and Products), power (Renewables and Energy Solutions)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the ADS (two ordinary shares), each year from the latest annual report that gives it, all on IFRS; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs; 2015 is excluded: distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis); 2020 is excluded: a loss, reported -$5.56 an ADR: the Q4 2020 release lists net charges of $24,767M in identified items against a loss of $21,680M, and gives no figure without only them (its $0.62 per ordinary share is on the current-cost-of-supplies basis)",
+   "groups": [
+    [
+     "Integrated Gas",
+     37.645,
+     -31.2
+    ],
+    [
+     "Upstream",
+     6.475,
+     -22.5
+    ],
+    [
+     "Marketing",
+     108.858,
+     -9.8
+    ],
+    [
+     "Chemicals and Products",
+     118.781,
+     -17.7
+    ],
+    [
+     "Renewables and Energy Solutions",
+     44.819,
+     -15.7
+    ]
+   ],
+   "groups_basis": "FY23 revenue from third parties by segment (FY2023 20-F; corporate not shown)",
+   "dividend_annual": 2.752,
+   "dividend_note": "$0.344 per ordinary share, $0.688 per ADS for Q4 2023 (interim dividend announcement)",
+   "dividend_published": "2024-02-01"
+  },
+  {
+   "published": "2025-03-25",
+   "source": "RS230",
+   "sources": [
+    "RS230",
+    "RS216",
+    "RS202",
+    "RS189",
+    "RS166",
+    "RS153"
+   ],
+   "company": "Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "SHEL",
+   "fy_label": "FY24",
+   "kind": "DURABLE",
+   "why": "'Shell is an international energy company engaged in the principal aspects of the energy and petrochemical industries and reports its business through segments: Integrated Gas, Upstream, Marketing, Chemicals and Products, Renewables and Energy Solutions, and Corporate.'; 'We are exposed to fluctuating prices of crude oil, natural gas, oil products, chemicals and power.' 'We seek to differentiate our services and products, though many of our products are competing in commodity-type markets.'; and among its risk factors 'Rising concerns about climate change and the effects of the energy transition pose multiple risks to Shell, including declines in the demand for and prices of our products, commercial risks from growing our low-carbon business, and adverse litigation and regulatory developments.' (its own FY2024 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings",
+   "why_theme_tail": true,
+   "theme_doc": "FY2024 20-F",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "cryptocurrency",
+    "GENAI": "generative AI",
+    "GLP1": "obesity"
+   },
+   "theme_own_words": {
+    "ECOMMERCE": [
+     "e-commerce",
+     "continuous improvement of e-commerce platforms",
+     "only of the company's own ordering platforms and a director's career"
+    ],
+    "CRYPTO": [
+     "blockchain",
+     "blockchain-powered sustainable aviation fuel (SAF) book-and-claim solutions",
+     "only of an aviation-fuel booking platform"
+    ],
+    "GENAI": [
+     "artificial intelligence",
+     "Rapid advancements in digital technologies, including artificial intelligence (AI) and quantum computing, are ongoing.",
+     "of its own systems and the power that data centres use"
+    ]
+   },
+   "fiscal_year_ends": {
+    "2024": "2024-12-31"
+   },
+   "eps_normalized": {
+    "2016": 1.16,
+    "2017": 3.12,
+    "2018": 5.6,
+    "2019": 3.9,
+    "2021": 5.14,
+    "2022": 11.42,
+    "2023": 5.7,
+    "2024": 5.06
+   },
+   "eps_sources": {
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS189",
+    "2021": "RS216",
+    "2022": "RS230",
+    "2023": "RS230",
+    "2024": "RS230"
+   },
+   "eps_excluded": {
+    "2015": "distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)",
+    "2020": "a loss, reported -$5.56 an ADR: the Q4 2020 release lists net charges of $24,767M in identified items against a loss of $21,680M, and gives no figure without only them (its $0.62 per ordinary share is on the current-cost-of-supplies basis)"
+   },
+   "revenue_usd_b": {
+    "2015": 264.96,
+    "2016": 233.591,
+    "2017": 305.179,
+    "2018": 388.379,
+    "2019": 344.877,
+    "2020": 180.543,
+    "2021": 261.504,
+    "2022": 381.314,
+    "2023": 316.62,
+    "2024": 284.312
+   },
+   "revenue_sources": {
+    "2015": "RS153",
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS189",
+    "2020": "RS202",
+    "2021": "RS216",
+    "2022": "RS230",
+    "2023": "RS230",
+    "2024": "RS230"
+   },
+   "diluted_shares_m": {
+    "2015": 3196.9,
+    "2016": 3945.85,
+    "2017": 4149.5,
+    "2018": 4174.35,
+    "2019": 4056.25,
+    "2020": 3897.8,
+    "2021": 3903.4,
+    "2022": 3705.25,
+    "2023": 3399.9,
+    "2024": 3181.85
+   },
+   "shares_sources": {
+    "2015": "RS153",
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS189",
+    "2020": "RS202",
+    "2021": "RS216",
+    "2022": "RS230",
+    "2023": "RS230",
+    "2024": "RS230"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 10.52,
+   "prev_fy_pretax_margin_note": "FY24 income before taxation $29,922M / revenue $284,312M (FY2024 20-F)",
+   "prev_fy_sales_growth": -10.2,
+   "prev_fy_production_pct": 1.6,
+   "prev_fy_production_note": "2,836 thousand boe a day available for sale vs 2,791, FY2024 20-F",
+   "tax_rate": 0.4479,
+   "tax_note": "FY24 effective rate: taxation $13,401M / income before taxation $29,922M (FY2024 20-F)",
+   "fcf_b": 35.09,
+   "fcf_label": "FY24",
+   "fcf_note": "operating cash flow $54,687M less capital expenditure $19,601M",
+   "cash_return_text": "$13,898M of share repurchases and $8,668M of dividends paid in FY24",
+   "business_line": "liquefied natural gas (Integrated Gas), oil and gas exploration and production (Upstream), fuel retail and lubricants (Marketing), refining, trading and chemicals (Chemicals and Products), power (Renewables and Energy Solutions)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the ADS (two ordinary shares), each year from the latest annual report that gives it, all on IFRS; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs; 2015 is excluded: distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis); 2020 is excluded: a loss, reported -$5.56 an ADR: the Q4 2020 release lists net charges of $24,767M in identified items against a loss of $21,680M, and gives no figure without only them (its $0.62 per ordinary share is on the current-cost-of-supplies basis)",
+   "groups": [
+    [
+     "Integrated Gas",
+     37.29,
+     -0.9
+    ],
+    [
+     "Upstream",
+     6.606,
+     2.0
+    ],
+    [
+     "Marketing",
+     120.089,
+     -8.0
+    ],
+    [
+     "Chemicals and Products",
+     90.918,
+     -6.3
+    ],
+    [
+     "Renewables and Energy Solutions",
+     29.366,
+     -34.5
+    ]
+   ],
+   "groups_basis": "FY24 revenue from third parties by segment (FY2024 20-F; corporate not shown)",
+   "dividend_annual": 2.864,
+   "dividend_note": "$0.358 per ordinary share, $0.716 per ADS for Q4 2024 (interim dividend announcement)",
+   "dividend_published": "2025-01-30"
+  },
+  {
+   "published": "2026-03-12",
+   "source": "RS246",
+   "sources": [
+    "RS246",
+    "RS230",
+    "RS216",
+    "RS202",
+    "RS189",
+    "RS166"
+   ],
+   "company": "Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "SHEL",
+   "fy_label": "FY25",
+   "kind": "DURABLE",
+   "why": "'Shell is an international energy company engaged in the principal aspects of the energy and petrochemical industries and reports its business through the following segments: Integrated Gas, Upstream, Marketing, Chemicals and Products, Renewables and Energy Solutions, and Corporate.'; 'We are exposed to fluctuating prices of crude oil, natural gas, oil products, chemicals and power.' 'We seek to differentiate our services and products, though many of our products are competing in commodity-type markets.'; and among its risk factors 'Climate change and the energy transition pose multiple risks to Shell, including declines in the demand for and prices of our products, commercial risks from growing our low-carbon business, and adverse litigation and regulatory developments.' (its own FY2025 20-F); the report calls neither the business cyclical nor itself a commodity business (its one 'cyclical' is of its balance sheet: 'counter-cyclical opportunities'), though prices move its earnings",
+   "why_theme_tail": true,
+   "theme_doc": "FY2025 20-F",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "cryptocurrency",
+    "GENAI": "generative AI",
+    "GLP1": "obesity"
+   },
+   "theme_own_words": {
+    "CLOUD": [
+     "cloud",
+     "cloud vapour ignition",
+     "only of fire safety"
+    ],
+    "ECOMMERCE": [
+     "e-commerce",
+     "continuous improvement of e-commerce platforms",
+     "only of the company's own ordering platforms and a director's career"
+    ],
+    "CRYPTO": [
+     "blockchain",
+     "blockchain-powered sustainable aviation fuel (SAF) book-and-claim solutions",
+     "only of an aviation-fuel booking platform"
+    ],
+    "GENAI": [
+     "generative AI",
+     "the mainstream arrival of generative AI has the ability to modify how companies improve efficiency and where they compete",
+     "of how companies work, not as a substitute for fuels"
+    ]
+   },
+   "fiscal_year_ends": {
+    "2025": "2025-12-31"
+   },
+   "eps_normalized": {
+    "2016": 1.16,
+    "2017": 3.12,
+    "2018": 5.6,
+    "2019": 3.9,
+    "2021": 5.14,
+    "2022": 11.42,
+    "2023": 5.7,
+    "2024": 5.06,
+    "2025": 6.0
+   },
+   "eps_sources": {
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS189",
+    "2021": "RS216",
+    "2022": "RS230",
+    "2023": "RS246",
+    "2024": "RS246",
+    "2025": "RS246"
+   },
+   "eps_excluded": {
+    "2020": "a loss, reported -$5.56 an ADR: the Q4 2020 release lists net charges of $24,767M in identified items against a loss of $21,680M, and gives no figure without only them (its $0.62 per ordinary share is on the current-cost-of-supplies basis)"
+   },
+   "revenue_usd_b": {
+    "2016": 233.591,
+    "2017": 305.179,
+    "2018": 388.379,
+    "2019": 344.877,
+    "2020": 180.543,
+    "2021": 261.504,
+    "2022": 381.314,
+    "2023": 316.62,
+    "2024": 284.312,
+    "2025": 266.886
+   },
+   "revenue_sources": {
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS189",
+    "2020": "RS202",
+    "2021": "RS216",
+    "2022": "RS230",
+    "2023": "RS246",
+    "2024": "RS246",
+    "2025": "RS246"
+   },
+   "diluted_shares_m": {
+    "2016": 3945.85,
+    "2017": 4149.5,
+    "2018": 4174.35,
+    "2019": 4056.25,
+    "2020": 3897.8,
+    "2021": 3903.4,
+    "2022": 3705.25,
+    "2023": 3399.9,
+    "2024": 3181.85,
+    "2025": 2974.3
+   },
+   "shares_sources": {
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS189",
+    "2020": "RS202",
+    "2021": "RS216",
+    "2022": "RS230",
+    "2023": "RS246",
+    "2024": "RS246",
+    "2025": "RS246"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 11.15,
+   "prev_fy_pretax_margin_note": "FY25 income before taxation $29,756M / revenue $266,886M (FY2025 20-F)",
+   "prev_fy_sales_growth": -6.1,
+   "prev_fy_production_pct": -1.3,
+   "prev_fy_production_note": "2,800 thousand boe a day available for sale vs 2,836, FY2025 20-F",
+   "tax_rate": 0.3911,
+   "tax_note": "FY25 effective rate: taxation $11,637M / income before taxation $29,756M (FY2025 20-F)",
+   "fcf_b": 23.92,
+   "fcf_label": "FY25",
+   "fcf_note": "operating cash flow $42,863M less capital expenditure $18,947M",
+   "cash_return_text": "$13,879M of share repurchases and $8,472M of dividends paid in FY25",
+   "business_line": "liquefied natural gas (Integrated Gas), oil and gas exploration and production (Upstream), fuel retail and lubricants (Marketing), refining, trading and chemicals (Chemicals and Products), power (Renewables and Energy Solutions)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the ADS (two ordinary shares), each year from the latest annual report that gives it, all on IFRS; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs; 2020 is excluded: a loss, reported -$5.56 an ADR: the Q4 2020 release lists net charges of $24,767M in identified items against a loss of $21,680M, and gives no figure without only them (its $0.62 per ordinary share is on the current-cost-of-supplies basis)",
+   "groups": [
+    [
+     "Integrated Gas",
+     38.457,
+     3.1
+    ],
+    [
+     "Upstream",
+     5.105,
+     -22.7
+    ],
+    [
+     "Marketing",
+     111.855,
+     -6.9
+    ],
+    [
+     "Chemicals and Products",
+     77.071,
+     -15.2
+    ],
+    [
+     "Renewables and Energy Solutions",
+     34.359,
+     17.0
+    ]
+   ],
+   "groups_basis": "FY25 revenue from third parties by segment (FY2025 20-F; corporate not shown)",
+   "dividend_annual": 2.976,
+   "dividend_note": "$0.372 per ordinary share, $0.744 per ADS for Q4 2025 (interim dividend announcement)",
+   "dividend_published": "2026-02-05"
   }
  ],
  "prints": [
@@ -5989,6 +7383,961 @@
    "production_pct": -0.4,
    "product_sales_pct": -1.6,
    "chemical_sales_pct": -7.2
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-03",
+   "source": "RS185",
+   "release": "February 3",
+   "release_time": "6-K accepted 2022-02-03 06:07 ET, before the open",
+   "period_end": "2021-12-31",
+   "raw": {
+    "rev_m": 85280.0,
+    "rev_prior_m": 43989.0,
+    "pretax_m": 16269.0,
+    "pretax_prior_m": -4124.0,
+    "oe_kbd": 3142.0,
+    "oe_prior_kbd": 3371.0,
+    "pps_kbd": 4451.0,
+    "pps_prior_kbd": 4781.0,
+    "chem_kt": 3475.0,
+    "chem_prior_kt": 3718.0
+   },
+   "sales_note": "revenue $85,280M vs $43,989M",
+   "pretax_margin_note": "income before taxation $16,269M vs -$4,124M",
+   "production_note": "3,142 thousand boe a day available for sale against 3,371 a year earlier",
+   "production_own_words": true,
+   "eps_q": 2.96,
+   "eps_q_prior": -1.04,
+   "eps_note": "diluted EPS $1.48 vs -$0.52 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis and without identified items $0.83 vs $0.05 (Adjusted Earnings, basic); identified items of +$4,690M",
+   "diluted_shares_m": 3872.15,
+   "cash_b": 36.971,
+   "cash_note": "cash and cash equivalents $36,971M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$6,500M vs $5,503M",
+   "next_print": "Q1 2022 results (scheduled for May 5, 2022)",
+   "cash_return_text": "'During the fourth quarter 2021, $1.7 billion of share buybacks were completed. Share buybacks of $8.5 billion for the first half of 2022 were announced today including $5.5 billion of Permian divestment proceeds.'",
+   "outlook_quote": "Upstream production is expected to be approximately 2,000 - 2,200 thousand boe/d.",
+   "sales_b": 85.28,
+   "sales_pct": 93.9,
+   "pretax_margin": 19.08,
+   "pretax_margin_bp": 2845.2,
+   "production_pct": -6.8,
+   "product_sales_pct": -6.9,
+   "chemical_sales_pct": -6.5,
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 5.14,
+    "revenue_usd_b": 261.504,
+    "diluted_shares_m": 3903.4,
+    "normalization_note": "FY21 $5.14, twice the Q4 2021 release's diluted $2.57 per ordinary share",
+    "pretax_margin": 11.41,
+    "pretax_margin_note": "FY21 income before taxation $29,829M / revenue $261,504M (Q4 2021 release)",
+    "sales_growth": 44.8,
+    "production_pct": -4.4,
+    "production_note": "3,237 thousand boe a day vs 3,386, Q4 2021 release",
+    "tax_rate": 0.3084,
+    "tax_note": "FY21 effective rate: taxation $9,199M / income before taxation $29,829M"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-05-05",
+   "source": "RS191",
+   "release": "May 5",
+   "release_time": "6-K accepted 2022-05-05 06:09 ET, before the open",
+   "period_end": "2022-03-31",
+   "raw": {
+    "rev_m": 84204.0,
+    "rev_prior_m": 55665.0,
+    "pretax_m": 10776.0,
+    "pretax_prior_m": 8237.0,
+    "oe_kbd": 2962.0,
+    "oe_prior_kbd": 3489.0,
+    "pps_kbd": 3970.0,
+    "pps_prior_kbd": 4164.0,
+    "chem_kt": 3330.0,
+    "chem_prior_kt": 3583.0
+   },
+   "sales_note": "revenue $84,204M vs $55,665M; oil products sales are the release's Marketing (2,372 thousand b/d vs 2,220) and Refining & Trading (1,598 vs 1,944) sales volumes",
+   "pretax_margin_note": "income before taxation $10,776M vs $8,237M",
+   "production_note": "2,962 thousand boe a day available for sale against 3,489 a year earlier",
+   "production_own_words": true,
+   "eps_q": 1.86,
+   "eps_q_prior": 1.44,
+   "eps_note": "diluted EPS $0.93 vs $0.72 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $1.20 vs $0.42 (Adjusted Earnings, basic); identified items of -$4,104M",
+   "diluted_shares_m": 3830.8,
+   "cash_b": 38.36,
+   "cash_note": "cash and cash equivalents $38,360M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$5,064M vs $3,974M",
+   "next_print": "Q2 2022 results (scheduled for July 28, 2022)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $5.4 billion.' 'The remaining $4.5 billion of share buybacks pursuant to the programme are expected to be completed prior to the announcement of the second quarter 2022 results.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,750 - 1,950 thousand boe/d in the second quarter 2022.",
+   "sales_b": 84.204,
+   "sales_pct": 51.3,
+   "pretax_margin": 12.8,
+   "pretax_margin_bp": -200.0,
+   "production_pct": -15.1,
+   "product_sales_pct": -4.7,
+   "chemical_sales_pct": -7.1
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-28",
+   "source": "RS195",
+   "release": "July 28",
+   "release_time": "6-K accepted 2022-07-28 06:17 ET, before the open",
+   "period_end": "2022-06-30",
+   "raw": {
+    "rev_m": 100059.0,
+    "rev_prior_m": 60515.0,
+    "pretax_m": 26160.0,
+    "pretax_prior_m": 4130.0,
+    "oe_kbd": 2898.0,
+    "oe_prior_kbd": 3254.0,
+    "pps_kbd": 4111.0,
+    "pps_prior_kbd": 4551.0,
+    "chem_kt": 3054.0,
+    "chem_prior_kt": 3609.0
+   },
+   "sales_note": "revenue $100,059M vs $60,515M; oil products sales are the release's Marketing (2,515 thousand b/d vs 2,406) and Refining & Trading (1,596 vs 2,145) sales volumes",
+   "pretax_margin_note": "income before taxation $26,160M vs $4,130M",
+   "production_note": "2,898 thousand boe a day available for sale against 3,254 a year earlier",
+   "production_own_words": true,
+   "eps_q": 4.8,
+   "eps_q_prior": 0.88,
+   "eps_note": "diluted EPS $2.40 vs $0.44 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $1.54 vs $0.71 (Adjusted Earnings, basic); identified items of +$5,205M",
+   "diluted_shares_m": 3759.25,
+   "cash_b": 38.97,
+   "cash_note": "cash and cash equivalents $38,970M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$7,024M vs $4,383M",
+   "next_print": "Q3 2022 results (scheduled for October 27, 2022)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $7.4 billion.' 'Today, Shell announces a share buyback programme of $6 billion which is expected to be completed by the third quarter 2022 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,750 - 1,950 thousand boe/d in the third quarter 2022.",
+   "sales_b": 100.059,
+   "sales_pct": 65.3,
+   "pretax_margin": 26.14,
+   "pretax_margin_bp": 1932.0,
+   "production_pct": -10.9,
+   "product_sales_pct": -9.7,
+   "chemical_sales_pct": -15.4
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-27",
+   "source": "RS197",
+   "release": "October 27",
+   "release_time": "6-K accepted 2022-10-27 06:07 ET, before the open",
+   "period_end": "2022-09-30",
+   "raw": {
+    "rev_m": 95749.0,
+    "rev_prior_m": 60044.0,
+    "pretax_m": 11435.0,
+    "pretax_prior_m": 1193.0,
+    "oe_kbd": 2766.0,
+    "oe_prior_kbd": 3068.0,
+    "pps_kbd": 4384.0,
+    "pps_prior_kbd": 4665.0,
+    "chem_kt": 2879.0,
+    "chem_prior_kt": 3549.0
+   },
+   "sales_note": "revenue $95,749M vs $60,044M; oil products sales are the release's Marketing (2,581 thousand b/d vs 2,578) and Refining & Trading (1,803 vs 2,087) sales volumes",
+   "pretax_margin_note": "income before taxation $11,435M vs $1,193M",
+   "production_note": "2,766 thousand boe a day available for sale against 3,068 a year earlier",
+   "production_own_words": true,
+   "eps_q": 1.84,
+   "eps_q_prior": -0.12,
+   "eps_note": "diluted EPS $0.92 vs -$0.06 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $1.30 vs $0.53 (Adjusted Earnings, basic); identified items of -$1,356M",
+   "diluted_shares_m": 3670.65,
+   "cash_b": 35.978,
+   "cash_note": "cash and cash equivalents $35,978M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$5,426M vs $4,840M",
+   "next_print": "Q4 2022 results (scheduled for February 2, 2023)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $6.8 billion.' 'Today, Shell announces a share buyback programme of $4 billion which is expected to be completed by the fourth quarter 2022 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,750 - 1,950 thousand boe/d in the fourth quarter 2022.",
+   "sales_b": 95.749,
+   "sales_pct": 59.5,
+   "pretax_margin": 11.94,
+   "pretax_margin_bp": 995.6,
+   "production_pct": -9.8,
+   "product_sales_pct": -6.0,
+   "chemical_sales_pct": -18.9
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-02-02",
+   "source": "RS200",
+   "release": "February 2",
+   "release_time": "6-K accepted 2023-02-02 06:10 ET, before the open",
+   "period_end": "2022-12-31",
+   "raw": {
+    "rev_m": 101303.0,
+    "rev_prior_m": 85280.0,
+    "pretax_m": 16443.0,
+    "pretax_prior_m": 16269.0,
+    "oe_kbd": 2831.0,
+    "oe_prior_kbd": 3142.0,
+    "pps_kbd": 4343.0,
+    "pps_prior_kbd": 4451.0,
+    "chem_kt": 3017.0,
+    "chem_prior_kt": 3475.0
+   },
+   "sales_note": "revenue $101,303M vs $85,280M; oil products sales are the release's Marketing (2,543 thousand b/d vs 2,522) and Refining & Trading (1,800 vs 1,929) sales volumes",
+   "pretax_margin_note": "income before taxation $16,443M vs $16,269M",
+   "production_note": "2,831 thousand boe a day available for sale against 3,142 a year earlier",
+   "production_own_words": true,
+   "eps_q": 2.92,
+   "eps_q_prior": 2.96,
+   "eps_note": "diluted EPS $1.46 vs $1.48 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $1.39 vs $0.83 (Adjusted Earnings, basic); identified items of +$1,498M",
+   "diluted_shares_m": 3563.6,
+   "cash_b": 40.246,
+   "cash_note": "cash and cash equivalents $40,246M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$7,319M vs $6,500M",
+   "next_print": "Q1 2023 results (scheduled for May 4, 2023)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $6.3 billion.' 'Today, Shell announces a share buyback programme of $4 billion which is expected to be completed by the first quarter 2023 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,750 - 1,950 thousand boe/d.",
+   "sales_b": 101.303,
+   "sales_pct": 18.8,
+   "pretax_margin": 16.23,
+   "pretax_margin_bp": -284.6,
+   "production_pct": -9.9,
+   "product_sales_pct": -2.4,
+   "chemical_sales_pct": -13.2,
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": 11.42,
+    "revenue_usd_b": 381.314,
+    "diluted_shares_m": 3705.25,
+    "normalization_note": "FY22 $11.42, twice the Q4 2022 release's diluted $5.71 per ordinary share",
+    "pretax_margin": 17.0,
+    "pretax_margin_note": "FY22 income before taxation $64,814M / revenue $381,314M (Q4 2022 release)",
+    "sales_growth": 45.8,
+    "production_pct": -11.5,
+    "production_note": "2,864 thousand boe a day vs 3,237, Q4 2022 release",
+    "tax_rate": 0.3385,
+    "tax_note": "FY22 effective rate: taxation $21,941M / income before taxation $64,814M"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-05-04",
+   "source": "RS204",
+   "release": "May 4",
+   "release_time": "6-K accepted 2023-05-04 06:07 ET, before the open",
+   "period_end": "2023-03-31",
+   "raw": {
+    "rev_m": 86959.0,
+    "rev_prior_m": 84204.0,
+    "pretax_m": 14354.0,
+    "pretax_prior_m": 10776.0,
+    "oe_kbd": 2902.0,
+    "oe_prior_kbd": 2962.0,
+    "pps_kbd": 4152.0,
+    "pps_prior_kbd": 3970.0,
+    "chem_kt": 2831.0,
+    "chem_prior_kt": 3330.0
+   },
+   "sales_note": "revenue $86,959M vs $84,204M; oil products sales are the release's Marketing (2,446 thousand b/d vs 2,372) and Refining & Trading (1,706 vs 1,598) sales volumes",
+   "pretax_margin_note": "income before taxation $14,354M vs $10,776M",
+   "production_note": "2,902 thousand boe a day available for sale against 2,962 a year earlier",
+   "production_own_words": true,
+   "eps_q": 2.5,
+   "eps_q_prior": 1.86,
+   "eps_note": "diluted EPS $1.25 vs $0.93 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $1.39 vs $1.20 (Adjusted Earnings, basic); identified items of -$456M",
+   "diluted_shares_m": 3491.05,
+   "cash_b": 42.074,
+   "cash_note": "cash and cash equivalents $42,074M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$6,501M vs $5,064M",
+   "next_print": "Q2 2023 results (scheduled for July 27, 2023)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $6.3 billion.' 'Today, Shell announces a share buyback programme of $4 billion which is expected to be completed by the second quarter 2023 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,600 - 1,800 thousand boe/d.",
+   "sales_b": 86.959,
+   "sales_pct": 3.3,
+   "pretax_margin": 16.51,
+   "pretax_margin_bp": 370.9,
+   "production_pct": -2.0,
+   "product_sales_pct": 4.6,
+   "chemical_sales_pct": -15.0
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-27",
+   "source": "RS208",
+   "release": "July 27",
+   "release_time": "6-K accepted 2023-07-27 06:15 ET, before the open",
+   "period_end": "2023-06-30",
+   "raw": {
+    "rev_m": 74578.0,
+    "rev_prior_m": 100059.0,
+    "pretax_m": 5348.0,
+    "pretax_prior_m": 26160.0,
+    "oe_kbd": 2731.0,
+    "oe_prior_kbd": 2898.0,
+    "pps_kbd": 4073.0,
+    "pps_prior_kbd": 4111.0,
+    "chem_kt": 2828.0,
+    "chem_prior_kt": 3054.0
+   },
+   "sales_note": "revenue $74,578M vs $100,059M; oil products sales are the release's Marketing (2,607 thousand b/d vs 2,515) and Refining & Trading (1,466 vs 1,596) sales volumes",
+   "pretax_margin_note": "income before taxation $5,348M vs $26,160M",
+   "production_note": "2,731 thousand boe a day available for sale against 2,898 a year earlier",
+   "production_own_words": true,
+   "eps_q": 0.92,
+   "eps_q_prior": 4.8,
+   "eps_note": "diluted EPS $0.46 vs $2.40 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $0.75 vs $1.54 (Adjusted Earnings, basic); identified items of -$1,613M",
+   "diluted_shares_m": 3427.1,
+   "cash_b": 45.094,
+   "cash_note": "cash and cash equivalents $45,094M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$5,130M vs $7,024M",
+   "next_print": "Q3 2023 results (scheduled for November 2, 2023)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $5.6 billion comprising repurchases of shares of $3.6 billion and cash dividends paid to Shell plc shareholders of $2.0 billion.' 'Today, Shell announces a share buyback programme of $3 billion which is expected to be completed by the third quarter 2023 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,600 - 1,800 thousand boe/d.",
+   "sales_b": 74.578,
+   "sales_pct": -25.5,
+   "pretax_margin": 7.17,
+   "pretax_margin_bp": -1897.4,
+   "production_pct": -5.8,
+   "product_sales_pct": -0.9,
+   "chemical_sales_pct": -7.4
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-11-02",
+   "source": "RS211",
+   "release": "November 2",
+   "release_time": "6-K accepted 2023-11-02 07:26 ET, before the open",
+   "period_end": "2023-09-30",
+   "raw": {
+    "rev_m": 76350.0,
+    "rev_prior_m": 95749.0,
+    "pretax_m": 11291.0,
+    "pretax_prior_m": 11435.0,
+    "oe_kbd": 2706.0,
+    "oe_prior_kbd": 2766.0,
+    "pps_kbd": 4202.0,
+    "pps_prior_kbd": 4384.0,
+    "chem_kt": 2998.0,
+    "chem_prior_kt": 2879.0
+   },
+   "sales_note": "revenue $76,350M vs $95,749M; oil products sales are the release's Marketing (2,654 thousand b/d vs 2,581) and Refining & Trading (1,548 vs 1,803) sales volumes",
+   "pretax_margin_note": "income before taxation $11,291M vs $11,435M",
+   "production_note": "2,706 thousand boe a day available for sale against 2,766 a year earlier",
+   "production_own_words": true,
+   "eps_q": 2.1,
+   "eps_q_prior": 1.84,
+   "eps_note": "diluted EPS $1.05 vs $0.92 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $0.93 vs $1.30 (Adjusted Earnings, basic); identified items of -$149M",
+   "diluted_shares_m": 3368.35,
+   "cash_b": 43.031,
+   "cash_note": "cash and cash equivalents $43,031M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$5,649M vs $5,426M",
+   "next_print": "Q4 2023 results (scheduled for February 1, 2024)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $4.9 billion comprising repurchases of shares of $2.7 billion and cash dividends paid to Shell plc shareholders of $2.2 billion.' 'Today, Shell announces a share buyback programme of $3.5 billion which is expected to be completed by the fourth quarter 2023 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,750 - 1,950 thousand boe/d.",
+   "sales_b": 76.35,
+   "sales_pct": -20.3,
+   "pretax_margin": 14.79,
+   "pretax_margin_bp": 284.6,
+   "production_pct": -2.2,
+   "product_sales_pct": -4.2,
+   "chemical_sales_pct": 4.1
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-02-01",
+   "source": "RS214",
+   "release": "February 1",
+   "release_time": "6-K accepted 2024-02-01 06:08 ET, before the open",
+   "period_end": "2023-12-31",
+   "raw": {
+    "rev_m": 78732.0,
+    "rev_prior_m": 101303.0,
+    "pretax_m": 1635.0,
+    "pretax_prior_m": 16443.0,
+    "oe_kbd": 2827.0,
+    "oe_prior_kbd": 2831.0,
+    "pps_kbd": 4068.0,
+    "pps_prior_kbd": 4343.0,
+    "chem_kt": 2588.0,
+    "chem_prior_kt": 3017.0
+   },
+   "sales_note": "revenue $78,732M vs $101,303M; oil products sales are the release's Marketing (2,508 thousand b/d vs 2,543) and Refining & Trading (1,560 vs 1,800) sales volumes",
+   "pretax_margin_note": "income before taxation $1,635M vs $16,443M",
+   "production_note": "2,827 thousand boe a day available for sale against 2,831 a year earlier",
+   "production_own_words": true,
+   "eps_q": 0.14,
+   "eps_q_prior": 2.92,
+   "eps_note": "diluted EPS $0.07 vs $1.46 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $1.11 vs $1.39 (Adjusted Earnings, basic); identified items of -$6,022M",
+   "diluted_shares_m": 3315.55,
+   "cash_b": 38.774,
+   "cash_note": "cash and cash equivalents $38,774M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$7,113M vs $7,319M",
+   "next_print": "Q1 2024 results (scheduled for May 2, 2024)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $6.2 billion comprising repurchases of shares of $4.0 billion and cash dividends paid to Shell plc shareholders of $2.2 billion.' 'Today, Shell announces a share buyback programme of $3.5 billion which is expected to be completed by the first quarter 2024 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,730 - 1,930 thousand boe/d.",
+   "sales_b": 78.732,
+   "sales_pct": -22.3,
+   "pretax_margin": 2.08,
+   "pretax_margin_bp": -1415.5,
+   "production_pct": -0.1,
+   "product_sales_pct": -6.3,
+   "chemical_sales_pct": -14.2,
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": 5.7,
+    "revenue_usd_b": 316.62,
+    "diluted_shares_m": 3399.9,
+    "normalization_note": "FY23 $5.70, twice the Q4 2023 release's diluted $2.85 per ordinary share",
+    "pretax_margin": 10.31,
+    "pretax_margin_note": "FY23 income before taxation $32,628M / revenue $316,620M (Q4 2023 release)",
+    "sales_growth": -17.0,
+    "production_pct": -2.5,
+    "production_note": "2,791 thousand boe a day vs 2,864, Q4 2023 release",
+    "tax_rate": 0.3982,
+    "tax_note": "FY23 effective rate: taxation $12,991M / income before taxation $32,628M"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-05-02",
+   "source": "RS218",
+   "release": "May 2",
+   "release_time": "6-K accepted 2024-05-02 06:09 ET, before the open",
+   "period_end": "2024-03-31",
+   "raw": {
+    "rev_m": 72478.0,
+    "rev_prior_m": 86959.0,
+    "pretax_m": 11044.0,
+    "pretax_prior_m": 14354.0,
+    "oe_kbd": 2911.0,
+    "oe_prior_kbd": 2902.0,
+    "pps_kbd": null,
+    "pps_prior_kbd": null,
+    "chem_kt": 2883.0,
+    "chem_prior_kt": 2831.0
+   },
+   "sales_note": "revenue $72,478M vs $86,959M; the release gives Marketing sales volumes (2,763 thousand b/d vs 2,945, -6.2%) and none for Refining & Trading, so there is no total of oil products sales",
+   "pretax_margin_note": "income before taxation $11,044M vs $14,354M",
+   "production_note": "2,911 thousand boe a day available for sale against 2,902 a year earlier",
+   "production_own_words": true,
+   "eps_q": 2.26,
+   "eps_q_prior": 2.5,
+   "eps_note": "diluted EPS $1.13 vs $1.25 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $1.20 vs $1.39 (Adjusted Earnings, basic); identified items of -$641M",
+   "diluted_shares_m": 3252.15,
+   "cash_b": 39.949,
+   "cash_note": "cash and cash equivalents $39,949M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$4,493M vs $6,501M",
+   "next_print": "Q2 2024 results (scheduled for August 1, 2024)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $5.0 billion comprising repurchases of shares of $2.8 billion and cash dividends paid to Shell plc shareholders of $2.2 billion.' 'Today, Shell announces a share buyback programme of $3.5 billion which is expected to be completed by the second quarter 2024 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,630 - 1,830 thousand boe/d.",
+   "sales_b": 72.478,
+   "sales_pct": -16.7,
+   "pretax_margin": 15.24,
+   "pretax_margin_bp": -126.9,
+   "production_pct": 0.3,
+   "product_sales_pct": null,
+   "chemical_sales_pct": 1.8
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-08-01",
+   "source": "RS221",
+   "release": "August 1",
+   "release_time": "6-K accepted 2024-08-01 06:10 ET, before the open",
+   "period_end": "2024-06-30",
+   "raw": {
+    "rev_m": 74463.0,
+    "rev_prior_m": 74578.0,
+    "pretax_m": 7404.0,
+    "pretax_prior_m": 5348.0,
+    "oe_kbd": 2817.0,
+    "oe_prior_kbd": 2731.0,
+    "pps_kbd": null,
+    "pps_prior_kbd": null,
+    "chem_kt": 3052.0,
+    "chem_prior_kt": 2828.0
+   },
+   "sales_note": "revenue $74,463M vs $74,578M; the release gives Marketing sales volumes (2,868 thousand b/d vs 3,099, -7.5%) and none for Refining & Trading, so there is no total of oil products sales",
+   "pretax_margin_note": "income before taxation $7,404M vs $5,348M",
+   "production_note": "2,817 thousand boe a day available for sale against 2,731 a year earlier",
+   "production_own_words": true,
+   "eps_q": 1.1,
+   "eps_q_prior": 0.92,
+   "eps_note": "diluted EPS $0.55 vs $0.46 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $0.99 vs $0.75 (Adjusted Earnings, basic); identified items of -$2,687M",
+   "diluted_shares_m": 3208.8,
+   "cash_b": 38.148,
+   "cash_note": "cash and cash equivalents $38,148M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$4,719M vs $5,130M",
+   "next_print": "Q3 2024 results (scheduled for October 31, 2024)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $6.1 billion comprising repurchases of shares of $4.0 billion and cash dividends paid to Shell plc shareholders of $2.2 billion.' 'Today, Shell announces a share buyback programme of $3.5 billion which is expected to be completed by the third quarter 2024 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,580 - 1,780 thousand boe/d.",
+   "sales_b": 74.463,
+   "sales_pct": -0.2,
+   "pretax_margin": 9.94,
+   "pretax_margin_bp": 277.2,
+   "production_pct": 3.1,
+   "product_sales_pct": null,
+   "chemical_sales_pct": 7.9
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-31",
+   "source": "RS224",
+   "release": "October 31",
+   "release_time": "6-K accepted 2024-10-31 07:11 ET, before the open",
+   "period_end": "2024-09-30",
+   "raw": {
+    "rev_m": 71089.0,
+    "rev_prior_m": 76350.0,
+    "pretax_m": 7270.0,
+    "pretax_prior_m": 11291.0,
+    "oe_kbd": 2801.0,
+    "oe_prior_kbd": 2706.0,
+    "pps_kbd": null,
+    "pps_prior_kbd": null,
+    "chem_kt": 3015.0,
+    "chem_prior_kt": 2998.0
+   },
+   "sales_note": "revenue $71,089M vs $76,350M; the release gives Marketing sales volumes (2,945 thousand b/d vs 3,138, -6.2%) and none for Refining & Trading, so there is no total of oil products sales",
+   "pretax_margin_note": "income before taxation $7,270M vs $11,291M",
+   "production_note": "2,801 thousand boe a day available for sale against 2,706 a year earlier",
+   "production_own_words": true,
+   "eps_q": 1.36,
+   "eps_q_prior": 2.1,
+   "eps_note": "diluted EPS $0.68 vs $1.05 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $0.96 vs $0.93 (Adjusted Earnings, basic); identified items of -$1,259M",
+   "diluted_shares_m": 3160.45,
+   "cash_b": 42.252,
+   "cash_note": "cash and cash equivalents $42,252M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$4,950M vs $5,649M",
+   "next_print": "Q4 2024 results (scheduled for January 30, 2025)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $5.7 billion comprising repurchases of shares of $3.5 billion and cash dividends paid to Shell plc shareholders of $2.2 billion.' 'Today, Shell announces a share buyback programme of $3.5 billion which is expected to be completed by the fourth quarter 2024 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,750 - 1,950 thousand boe/d.",
+   "sales_b": 71.089,
+   "sales_pct": -6.9,
+   "pretax_margin": 10.23,
+   "pretax_margin_bp": -456.2,
+   "production_pct": 3.5,
+   "product_sales_pct": null,
+   "chemical_sales_pct": 0.6
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-01-30",
+   "source": "RS228",
+   "release": "January 30",
+   "release_time": "6-K accepted 2025-01-30 06:23 ET, before the open",
+   "period_end": "2024-12-31",
+   "raw": {
+    "rev_m": 66281.0,
+    "rev_prior_m": 78732.0,
+    "pretax_m": 4205.0,
+    "pretax_prior_m": 1635.0,
+    "oe_kbd": 2815.0,
+    "oe_prior_kbd": 2827.0,
+    "pps_kbd": null,
+    "pps_prior_kbd": null,
+    "chem_kt": 2926.0,
+    "chem_prior_kt": 2588.0
+   },
+   "sales_note": "revenue $66,281M vs $78,732M; the release gives Marketing sales volumes (2,795 thousand b/d vs 2,997, -6.7%) and none for Refining & Trading, so there is no total of oil products sales",
+   "pretax_margin_note": "income before taxation $4,205M vs $1,635M",
+   "production_note": "2,815 thousand boe a day available for sale against 2,827 a year earlier",
+   "production_own_words": true,
+   "eps_q": 0.3,
+   "eps_q_prior": 0.14,
+   "eps_note": "diluted EPS $0.15 vs $0.07 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $0.60 vs $1.11 (Adjusted Earnings, basic); identified items of -$2,778M",
+   "diluted_shares_m": 3106.95,
+   "cash_b": 39.11,
+   "cash_note": "cash and cash equivalents $39,110M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$6,924M vs $7,113M",
+   "next_print": "Q1 2025 results (scheduled for May 2, 2025)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $5.7 billion comprising repurchases of shares of $3.6 billion and cash dividends paid to Shell plc shareholders of $2.1 billion.' 'Today, Shell announces a share buyback programme of $3.5 billion which is expected to be completed by the first quarter 2025 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,750 - 1,950 thousand boe/d.",
+   "sales_b": 66.281,
+   "sales_pct": -15.8,
+   "pretax_margin": 6.34,
+   "pretax_margin_bp": 426.8,
+   "production_pct": -0.4,
+   "product_sales_pct": null,
+   "chemical_sales_pct": 13.1,
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": 5.06,
+    "revenue_usd_b": 284.312,
+    "diluted_shares_m": 3181.85,
+    "normalization_note": "FY24 $5.06, twice the Q4 2024 release's diluted $2.53 per ordinary share",
+    "pretax_margin": 10.52,
+    "pretax_margin_note": "FY24 income before taxation $29,922M / revenue $284,312M (Q4 2024 release)",
+    "sales_growth": -10.2,
+    "production_pct": 1.6,
+    "production_note": "2,836 thousand boe a day vs 2,791, Q4 2024 release",
+    "tax_rate": 0.4479,
+    "tax_note": "FY24 effective rate: taxation $13,401M / income before taxation $29,922M"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-05-02",
+   "source": "RS233",
+   "release": "May 2",
+   "release_time": "6-K accepted 2025-05-02 06:21 ET, before the open",
+   "period_end": "2025-03-31",
+   "raw": {
+    "rev_m": 69234.0,
+    "rev_prior_m": 72478.0,
+    "pretax_m": 8959.0,
+    "pretax_prior_m": 11044.0,
+    "oe_kbd": 2838.0,
+    "oe_prior_kbd": 2911.0,
+    "pps_kbd": null,
+    "pps_prior_kbd": null,
+    "chem_kt": 2813.0,
+    "chem_prior_kt": 2883.0
+   },
+   "sales_note": "revenue $69,234M vs $72,478M; the release gives Marketing sales volumes (2,674 thousand b/d vs 2,763, -3.2%) and none for Refining & Trading, so there is no total of oil products sales",
+   "pretax_margin_note": "income before taxation $8,959M vs $11,044M",
+   "production_note": "2,838 thousand boe a day available for sale against 2,911 a year earlier",
+   "production_own_words": true,
+   "eps_q": 1.58,
+   "eps_q_prior": 2.26,
+   "eps_note": "diluted EPS $0.79 vs $1.13 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $0.92 vs $1.20 (Adjusted Earnings, basic); identified items of -$811M",
+   "diluted_shares_m": 3043.9,
+   "cash_b": 35.601,
+   "cash_note": "cash and cash equivalents $35,601M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$4,175M vs $4,493M",
+   "next_print": "Q2 2025 results (scheduled for July 31, 2025)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $5.5 billion comprising repurchases of shares of $3.3 billion and cash dividends paid to Shell plc shareholders of $2.2 billion.' 'Today, Shell announces a share buyback programme of $3.5 billion which is expected to be completed by the second quarter 2025 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,560 - 1,760 thousand boe/d.",
+   "sales_b": 69.234,
+   "sales_pct": -4.5,
+   "pretax_margin": 12.94,
+   "pretax_margin_bp": -229.8,
+   "production_pct": -2.5,
+   "product_sales_pct": null,
+   "chemical_sales_pct": -2.4
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-31",
+   "source": "RS238",
+   "release": "July 31",
+   "release_time": "6-K accepted 2025-07-31 06:19 ET, before the open",
+   "period_end": "2025-06-30",
+   "raw": {
+    "rev_m": 65406.0,
+    "rev_prior_m": 74463.0,
+    "pretax_m": 5975.0,
+    "pretax_prior_m": 7404.0,
+    "oe_kbd": 2682.0,
+    "oe_prior_kbd": 2817.0,
+    "pps_kbd": null,
+    "pps_prior_kbd": null,
+    "chem_kt": 2164.0,
+    "chem_prior_kt": 3052.0
+   },
+   "sales_note": "revenue $65,406M vs $74,463M; the release gives Marketing sales volumes (2,813 thousand b/d vs 2,868, -1.9%) and none for Refining & Trading, so there is no total of oil products sales",
+   "pretax_margin_note": "income before taxation $5,975M vs $7,404M",
+   "production_note": "2,682 thousand boe a day available for sale against 2,817 a year earlier",
+   "production_own_words": true,
+   "eps_q": 1.2,
+   "eps_q_prior": 1.1,
+   "eps_note": "diluted EPS $0.60 vs $0.55 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $0.72 vs $0.99 (Adjusted Earnings, basic); identified items of -$348M",
+   "diluted_shares_m": 3002.35,
+   "cash_b": 32.682,
+   "cash_note": "cash and cash equivalents $32,682M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$5,817M vs $4,719M",
+   "next_print": "Q3 2025 results (scheduled for October 30, 2025)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $5.7 billion comprising repurchases of shares of $3.5 billion and cash dividends paid to Shell plc shareholders of $2.1 billion.' 'Today, Shell announces a share buyback programme of $3.5 billion which is expected to be completed by the third quarter 2025 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,700 - 1,900 thousand boe/d.",
+   "sales_b": 65.406,
+   "sales_pct": -12.2,
+   "pretax_margin": 9.14,
+   "pretax_margin_bp": -80.8,
+   "production_pct": -4.8,
+   "product_sales_pct": null,
+   "chemical_sales_pct": -29.1
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-30",
+   "source": "RS241",
+   "release": "October 30",
+   "release_time": "6-K accepted 2025-10-30 07:17 ET, before the open",
+   "period_end": "2025-09-30",
+   "raw": {
+    "rev_m": 68153.0,
+    "rev_prior_m": 71089.0,
+    "pretax_m": 7924.0,
+    "pretax_prior_m": 7270.0,
+    "oe_kbd": 2821.0,
+    "oe_prior_kbd": 2801.0,
+    "pps_kbd": null,
+    "pps_prior_kbd": null,
+    "chem_kt": 2147.0,
+    "chem_prior_kt": 3015.0
+   },
+   "sales_note": "revenue $68,153M vs $71,089M; the release gives Marketing sales volumes (2,824 thousand b/d vs 2,945, -4.1%) and none for Refining & Trading, so there is no total of oil products sales",
+   "pretax_margin_note": "income before taxation $7,924M vs $7,270M",
+   "production_note": "2,821 thousand boe a day available for sale against 2,801 a year earlier",
+   "production_own_words": true,
+   "eps_q": 1.8,
+   "eps_q_prior": 1.36,
+   "eps_note": "diluted EPS $0.90 vs $0.68 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $0.93 vs $0.96 (Adjusted Earnings, basic); identified items of -$81M",
+   "diluted_shares_m": 2953.0,
+   "cash_b": 33.053,
+   "cash_note": "cash and cash equivalents $33,053M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$4,907M vs $4,950M",
+   "next_print": "Q4 2025 results (scheduled for February 5, 2026)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $5.7 billion comprising repurchases of shares of $3.6 billion and cash dividends paid to Shell plc shareholders of $2.1 billion.' 'Today, Shell announces a share buyback programme of $3.5 billion which is expected to be completed by the fourth quarter 2025 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,770 - 1,970 thousand boe/d.",
+   "sales_b": 68.153,
+   "sales_pct": -4.1,
+   "pretax_margin": 11.63,
+   "pretax_margin_bp": 140.0,
+   "production_pct": 0.7,
+   "product_sales_pct": null,
+   "chemical_sales_pct": -28.8
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-02-05",
+   "source": "RS244",
+   "release": "February 5",
+   "release_time": "6-K accepted 2026-02-05 06:17 ET, before the open",
+   "period_end": "2025-12-31",
+   "raw": {
+    "rev_m": 64093.0,
+    "rev_prior_m": 66281.0,
+    "pretax_m": 6898.0,
+    "pretax_prior_m": 4205.0,
+    "oe_kbd": 2859.0,
+    "oe_prior_kbd": 2815.0,
+    "pps_kbd": null,
+    "pps_prior_kbd": null,
+    "chem_kt": 2136.0,
+    "chem_prior_kt": 2926.0
+   },
+   "sales_note": "revenue $64,093M vs $66,281M; the release gives Marketing sales volumes (2,701 thousand b/d vs 2,795, -3.4%) and none for Refining & Trading, so there is no total of oil products sales",
+   "pretax_margin_note": "income before taxation $6,898M vs $4,205M",
+   "production_note": "2,859 thousand boe a day available for sale against 2,815 a year earlier",
+   "production_own_words": true,
+   "eps_q": 1.42,
+   "eps_q_prior": 0.3,
+   "eps_note": "diluted EPS $0.71 vs $0.15 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $0.57 vs $0.60 (Adjusted Earnings, basic); identified items of +$1,188M",
+   "diluted_shares_m": 2899.85,
+   "cash_b": 30.216,
+   "cash_note": "cash and cash equivalents $30,216M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$6,015M vs $6,924M",
+   "next_print": "Q1 2026 results (scheduled for May 7, 2026)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $5.5 billion comprising repurchases of shares of $3.4 billion and cash dividends paid to Shell plc shareholders of $2.1 billion.' 'Today, Shell announces a share buyback programme of $3.5 billion which is expected to be completed by the first quarter 2026 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,700 - 1,900 thousand boe/d.",
+   "sales_b": 64.093,
+   "sales_pct": -3.3,
+   "pretax_margin": 10.76,
+   "pretax_margin_bp": 441.8,
+   "production_pct": 1.6,
+   "product_sales_pct": null,
+   "chemical_sales_pct": -27.0,
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": 6.0,
+    "revenue_usd_b": 266.886,
+    "diluted_shares_m": 2974.3,
+    "normalization_note": "FY25 $6.00, twice the Q4 2025 release's diluted $3.00 per ordinary share",
+    "pretax_margin": 11.15,
+    "pretax_margin_note": "FY25 income before taxation $29,756M / revenue $266,886M (Q4 2025 release)",
+    "sales_growth": -6.1,
+    "production_pct": -1.3,
+    "production_note": "2,800 thousand boe a day vs 2,836, Q4 2025 release",
+    "tax_rate": 0.3911,
+    "tax_note": "FY25 effective rate: taxation $11,637M / income before taxation $29,756M"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-05-07",
+   "source": "RS250",
+   "release": "May 7",
+   "release_time": "6-K accepted 2026-05-07 06:15 ET, before the open",
+   "period_end": "2026-03-31",
+   "raw": {
+    "rev_m": 69691.0,
+    "rev_prior_m": 69234.0,
+    "pretax_m": 9328.0,
+    "pretax_prior_m": 8959.0,
+    "oe_kbd": 2752.0,
+    "oe_prior_kbd": 2838.0,
+    "pps_kbd": null,
+    "pps_prior_kbd": null,
+    "chem_kt": 2253.0,
+    "chem_prior_kt": 2813.0
+   },
+   "sales_note": "revenue $69,691M vs $69,234M; the release gives Marketing sales volumes (2,627 thousand b/d vs 2,674, -1.8%) and none for Refining & Trading, so there is no total of oil products sales",
+   "pretax_margin_note": "income before taxation $9,328M vs $8,959M",
+   "production_note": "2,752 thousand boe a day available for sale against 2,838 a year earlier",
+   "production_own_words": true,
+   "eps_q": 2.0,
+   "eps_q_prior": 1.58,
+   "eps_note": "diluted EPS $1.00 vs $0.79 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $1.22 vs $0.92 (Adjusted Earnings, basic); identified items of -$2,399M",
+   "diluted_shares_m": 2851.85,
+   "cash_b": 23.117,
+   "cash_note": "cash and cash equivalents $23,117M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$4,202M vs $4,175M",
+   "next_print": "Q2 2026 results (scheduled for July 30, 2026)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $5.3 billion, comprising repurchases of shares of $3.2 billion and cash dividends paid to Shell plc shareholders of $2.1 billion.' 'Today, Shell announces a share buyback programme of $3.0 billion which is expected to be completed by the second quarter 2026 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,620 - 1,820 thousand boe/d.",
+   "sales_b": 69.691,
+   "sales_pct": 0.7,
+   "pretax_margin": 13.38,
+   "pretax_margin_bp": 44.5,
+   "production_pct": -3.0,
+   "product_sales_pct": null,
+   "chemical_sales_pct": -19.9
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-30",
+   "source": "RS254",
+   "release": "July 30",
+   "release_time": "6-K accepted 2026-07-30 06:25 ET, before the open",
+   "period_end": "2026-06-30",
+   "raw": {
+    "rev_m": 94664.0,
+    "rev_prior_m": 65406.0,
+    "pretax_m": 15754.0,
+    "pretax_prior_m": 5975.0,
+    "oe_kbd": 2455.0,
+    "oe_prior_kbd": 2682.0,
+    "pps_kbd": null,
+    "pps_prior_kbd": null,
+    "chem_kt": 2281.0,
+    "chem_prior_kt": 2164.0
+   },
+   "sales_note": "revenue $94,664M vs $65,406M; the release gives Marketing sales volumes (2,570 thousand b/d vs 2,813, -8.6%) and none for Refining & Trading, so there is no total of oil products sales",
+   "pretax_margin_note": "income before taxation $15,754M vs $5,975M",
+   "production_note": "2,455 thousand boe a day available for sale against 2,682 a year earlier",
+   "production_own_words": true,
+   "eps_q": 3.84,
+   "eps_q_prior": 1.2,
+   "eps_note": "diluted EPS $1.92 vs $0.60 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $1.76 vs $0.72 (Adjusted Earnings, basic); identified items of +$400M",
+   "diluted_shares_m": 2818.5,
+   "cash_b": 31.374,
+   "cash_note": "cash and cash equivalents $31,374M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$4,237M vs $5,817M",
+   "next_print": "Q3 2026 results (scheduled for October 29, 2026)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $5.2 billion, comprising repurchases of shares of $3.0 billion and cash dividends paid to Shell plc shareholders of $2.2 billion.' 'comprising $3.0 billion of new share buybacks, plus $1.2 billion of share buybacks that were not undertaken during the previous programme.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,680 - 1,880 thousand boe/d.",
+   "sales_b": 94.664,
+   "sales_pct": 44.7,
+   "pretax_margin": 16.64,
+   "pretax_margin_bp": 750.7,
+   "production_pct": -8.5,
+   "product_sales_pct": null,
+   "chemical_sales_pct": 5.4
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-29",
+   "source": "RS258",
+   "release": "October 29",
+   "release_time": "6-K accepted 2026-10-29 08:23 ET, before the open",
+   "period_end": "2026-09-30",
+   "raw": {
+    "rev_m": 92848.0,
+    "rev_prior_m": 68153.0,
+    "pretax_m": 17985.0,
+    "pretax_prior_m": 7924.0,
+    "oe_kbd": 2574.0,
+    "oe_prior_kbd": 2821.0,
+    "pps_kbd": null,
+    "pps_prior_kbd": null,
+    "chem_kt": 2369.0,
+    "chem_prior_kt": 2147.0
+   },
+   "sales_note": "revenue $92,848M vs $68,153M; the release gives Marketing sales volumes (2,581 thousand b/d vs 2,824, -8.6%) and none for Refining & Trading, so there is no total of oil products sales",
+   "pretax_margin_note": "income before taxation $17,985M vs $7,924M",
+   "production_note": "2,574 thousand boe a day available for sale against 2,821 a year earlier",
+   "production_own_words": true,
+   "eps_q": 4.26,
+   "eps_q_prior": 1.8,
+   "eps_note": "diluted EPS $2.13 vs $0.90 per ordinary share, two to one ADS; shown only: on the company's current-cost-of-supplies basis and without identified items $1.93 vs $0.93 (Adjusted Earnings, basic); identified items of +$801M",
+   "diluted_shares_m": 2825.65,
+   "cash_b": 36.425,
+   "cash_note": "cash and cash equivalents $36,425M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$7,922M vs $4,907M",
+   "next_print": "Q4 2026 results (scheduled for February 4, 2027)",
+   "cash_return_text": "'Total shareholder distributions in the quarter amounted to $5.3 billion, comprising repurchases of shares of $3.2 billion and cash dividends paid to Shell plc shareholders of $2.2 billion.' 'Today, Shell announces a share buyback programme of $5.0 billion which is expected to be completed by the fourth quarter 2026 results announcement.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,700 - 1,900 thousand boe/d.",
+   "sales_b": 92.848,
+   "sales_pct": 36.2,
+   "pretax_margin": 19.37,
+   "pretax_margin_bp": 774.4,
+   "production_pct": -8.8,
+   "product_sales_pct": null,
+   "chemical_sales_pct": 10.3
   }
  ],
  "guides": [
@@ -6397,10 +8746,137 @@
    "source": "RS175",
    "quarterly": 0.48,
    "note": "$0.24 per ordinary share, $0.48 per ADR for Q3 2021 (interim dividend announcement)"
+  },
+  {
+   "published": "2022-02-03",
+   "source": "RS186",
+   "quarterly": 0.48,
+   "note": "$0.24 per ordinary share, $0.48 per ADR for Q4 2021 (interim dividend announcement)"
+  },
+  {
+   "published": "2022-05-05",
+   "source": "RS192",
+   "quarterly": 0.5,
+   "note": "$0.25 per ordinary share, $0.50 per ADS for Q1 2022 (interim dividend announcement)"
+  },
+  {
+   "published": "2022-07-28",
+   "source": "RS194",
+   "quarterly": 0.5,
+   "note": "$0.25 per ordinary share, $0.50 per ADS for Q2 2022 (interim dividend announcement)"
+  },
+  {
+   "published": "2022-10-27",
+   "source": "RS198",
+   "quarterly": 0.5,
+   "note": "$0.25 per ordinary share, $0.50 per ADS for Q3 2022 (interim dividend announcement)"
+  },
+  {
+   "published": "2023-02-02",
+   "source": "RS201",
+   "quarterly": 0.575,
+   "note": "$0.2875 per ordinary share, $0.575 per ADS for Q4 2022 (interim dividend announcement)"
+  },
+  {
+   "published": "2023-05-04",
+   "source": "RS205",
+   "quarterly": 0.575,
+   "note": "$0.2875 per ordinary share, $0.575 per ADS for Q1 2023 (interim dividend announcement)"
+  },
+  {
+   "published": "2023-07-27",
+   "source": "RS209",
+   "quarterly": 0.662,
+   "note": "$0.331 per ordinary share, $0.662 per ADS for Q2 2023 (interim dividend announcement)"
+  },
+  {
+   "published": "2023-11-02",
+   "source": "RS212",
+   "quarterly": 0.662,
+   "note": "$0.331 per ordinary share, $0.662 per ADS for Q3 2023 (interim dividend announcement)"
+  },
+  {
+   "published": "2024-02-01",
+   "source": "RS215",
+   "quarterly": 0.688,
+   "note": "$0.344 per ordinary share, $0.688 per ADS for Q4 2023 (interim dividend announcement)"
+  },
+  {
+   "published": "2024-05-02",
+   "source": "RS219",
+   "quarterly": 0.688,
+   "note": "$0.344 per ordinary share, $0.688 per ADS for Q1 2024 (interim dividend announcement)"
+  },
+  {
+   "published": "2024-08-01",
+   "source": "RS222",
+   "quarterly": 0.688,
+   "note": "$0.344 per ordinary share, $0.688 per ADS for Q2 2024 (interim dividend announcement)"
+  },
+  {
+   "published": "2024-10-31",
+   "source": "RS225",
+   "quarterly": 0.688,
+   "note": "$0.344 per ordinary share, $0.688 per ADS for Q3 2024 (interim dividend announcement)"
+  },
+  {
+   "published": "2025-01-30",
+   "source": "RS229",
+   "quarterly": 0.716,
+   "note": "$0.358 per ordinary share, $0.716 per ADS for Q4 2024 (interim dividend announcement)"
+  },
+  {
+   "published": "2025-05-02",
+   "source": "RS234",
+   "quarterly": 0.716,
+   "note": "$0.358 per ordinary share, $0.716 per ADS for Q1 2025 (interim dividend announcement)"
+  },
+  {
+   "published": "2025-07-31",
+   "source": "RS239",
+   "quarterly": 0.716,
+   "note": "$0.358 per ordinary share, $0.716 per ADS for Q2 2025 (interim dividend announcement)"
+  },
+  {
+   "published": "2025-10-30",
+   "source": "RS242",
+   "quarterly": 0.716,
+   "note": "$0.358 per ordinary share, $0.716 per ADS for Q3 2025 (interim dividend announcement)"
+  },
+  {
+   "published": "2026-02-05",
+   "source": "RS245",
+   "quarterly": 0.744,
+   "note": "$0.372 per ordinary share, $0.744 per ADS for Q4 2025 (interim dividend announcement)"
+  },
+  {
+   "published": "2026-05-07",
+   "source": "RS251",
+   "quarterly": 0.7812,
+   "note": "$0.3906 per ordinary share, $0.7812 per ADS for Q1 2026 (interim dividend announcement)"
+  },
+  {
+   "published": "2026-07-30",
+   "source": "RS255",
+   "quarterly": 0.7812,
+   "note": "$0.3906 per ordinary share, $0.7812 per ADS for Q2 2026 (interim dividend announcement)"
+  },
+  {
+   "published": "2026-10-29",
+   "source": "RS259",
+   "quarterly": 0.7812,
+   "note": "$0.3906 per ordinary share, $0.7812 per ADS for Q3 2026 (interim dividend announcement)"
   }
  ],
  "splits": [],
- "company_names": [],
+ "company_names": [
+  {
+   "published": "2022-01-24",
+   "source": "RS183",
+   "name": "Shell plc",
+   "quote": "Shell plc (Shell) today confirmed its name has changed from Royal Dutch Shell plc to Shell plc."
+  }
+ ],
  "events": [
   {
    "published": "2015-03-12",
@@ -6516,6 +8992,117 @@
    "kind": "ev_company_acknowledged",
    "ev_quote": "Government actions may also affect the prices of crude oil, natural gas, oil products and chemicals. This could happen, for example, if governments promote the sale of lower-carbon electric vehicles or even prohibit future sales of new diesel or gasoline vehicles, such as the prohibition in the United Kingdom (UK) that is expected to come into force in 2030.",
    "retail_quote": "Shell is the world’s largest mobility retailer, by number of sites, with almost 46,000 service stations operating in nearly 80 countries at the end of 2020."
+  },
+  {
+   "published": "2022-03-10",
+   "source": "RS189",
+   "doc": "FY2021 20-F",
+   "theme": "ENERGY_TRANSITION",
+   "kind": "transition_company_acknowledged",
+   "heading": "Rising concerns about climate change and effects of the energy transition could continue to lead to a fall in demand and potentially lower prices for fossil fuels.",
+   "risk_quote": "We also expect that actions by customers to reduce their emissions will continue to lower demand and potentially affect prices for fossil fuels, as will GHG emissions regulation through taxes, fees and/or other incentives.",
+   "risk_short": "'a fall in demand' and potentially lower prices for fossil fuels",
+   "offering": "Renewables and Energy Solutions includes Shell's production and marketing of hydrogen, nature and environmental solutions as well as our integrated power activities.",
+   "offering_short": "Renewables and Energy Solutions, part of the Integrated Gas segment",
+   "pricing_words": "Certain investors have decided to divest their investments in fossil fuel companies. If this were to continue, it could have a material adverse effect on the price of our securities and our ability to access capital markets."
+  },
+  {
+   "published": "2022-03-10",
+   "source": "RS189",
+   "doc": "FY2021 20-F",
+   "theme": "EV",
+   "kind": "ev_company_acknowledged",
+   "ev_quote": "Government actions may also affect the prices of crude oil, natural gas, oil products and chemicals. This could happen, for example, if governments promote the sale of lower-carbon electric vehicles or even prohibit future sales of new diesel or gasoline vehicles, such as the phasing out in the UK that will come into force in 2030.",
+   "retail_quote": "Shell is the world’s largest mobility retailer, by number of sites, with more than 46,000 service stations operating in more than 70 countries at the end of 2021."
+  },
+  {
+   "published": "2023-03-09",
+   "source": "RS202",
+   "doc": "FY2022 20-F",
+   "theme": "ENERGY_TRANSITION",
+   "kind": "transition_company_acknowledged",
+   "heading": "Rising concerns about climate change and effects of the energy transition could continue to lead to a fall in demand and potentially lower prices for fossil fuels.",
+   "risk_quote": "We also expect that actions by customers to reduce their emissions will continue to lower demand and potentially affect prices for fossil fuels, as will GHG emissions regulation through taxes, fees and/or other incentives.",
+   "risk_short": "'a fall in demand' and potentially lower prices for fossil fuels",
+   "offering": "The Renewables and Energy Solutions segment includes Shell’s Integrated Power activities, comprising electricity generation, marketing and trading of power and pipeline gas, and digitally enabled customer solutions.",
+   "offering_short": "the Renewables and Energy Solutions segment",
+   "pricing_words": "Certain investors have decided to divest their investments in fossil fuel companies. If this were to continue, it could have a material adverse effect on the price of our securities and our ability to access capital markets."
+  },
+  {
+   "published": "2023-03-09",
+   "source": "RS202",
+   "doc": "FY2022 20-F",
+   "theme": "EV",
+   "kind": "ev_company_acknowledged",
+   "ev_quote": "Government actions may also affect the prices of crude oil, natural gas, oil products and chemicals. These include price caps on gas, the promotion of electric vehicle sales or the phasing-out of future sales of new diesel or gasoline vehicles (as announced in the UK and due to come into force in 2030).",
+   "retail_quote": "Shell is one of the world’s largest mobility retailers, by number of sites, with more than 46,000 Shell-branded mobility locations in more than 80 markets at the end of 2022."
+  },
+  {
+   "published": "2024-03-14",
+   "source": "RS216",
+   "doc": "FY2023 20-F",
+   "theme": "ENERGY_TRANSITION",
+   "kind": "transition_company_acknowledged",
+   "heading": "Rising concerns about climate change and effects of the energy transition could lead to a fall in demand and potentially lower prices for fossil fuels.",
+   "risk_quote": "We also expect that actions by customers to reduce their emissions will lower demand and potentially affect prices for fossil fuels, as will increasing levels of GHG emissions regulation through taxes, fees and/or other incentives.",
+   "risk_short": "'a fall in demand' and potentially lower prices for fossil fuels",
+   "offering": "The Renewables and Energy Solutions segment includes renewable power generation, the marketing and trading and optimisation of power and pipeline gas, as well as carbon credits, and digitally enabled customer solutions.",
+   "offering_short": "the Renewables and Energy Solutions segment",
+   "pricing_words": "Certain investors have decided to divest their investments in fossil fuel companies. If this were to continue, it could have a material adverse effect on the price of our securities and our ability to access capital markets."
+  },
+  {
+   "published": "2024-03-14",
+   "source": "RS216",
+   "doc": "FY2023 20-F",
+   "theme": "EV",
+   "kind": "ev_company_acknowledged",
+   "ev_quote": "Government actions may affect the prices of crude oil, natural gas, oil products and chemicals. These include price caps on gas, the promotion of electric vehicle sales or the phasing-out of future sales of new diesel or gasoline vehicles (as announced in the UK and due to come into force in 2035).",
+   "retail_quote": "Shell is one of the world's largest mobility retailers by number of sites, with more than 47,000 Shell-branded mobility locations in more than 80 markets at the end of 2023."
+  },
+  {
+   "published": "2025-03-25",
+   "source": "RS230",
+   "doc": "FY2024 20-F",
+   "theme": "ENERGY_TRANSITION",
+   "kind": "transition_company_acknowledged",
+   "heading": "Rising concerns about climate change and the effects of the energy transition pose multiple risks to Shell, including declines in the demand for and prices of our products, commercial risks from growing our low-carbon business, and adverse litigation and regulatory developments.",
+   "risk_quote": "Changing customer sentiment favouring the use of renewable and sustainable energy products may reduce demand for our oil and gas products.",
+   "risk_short": "'declines in the demand for and prices of our products'",
+   "offering": "The Renewables and Energy Solutions segment includes activities such as renewable power generation, the marketing and trading and optimisation of power and pipeline gas, as well as carbon credits and digitally enabled customer solutions.",
+   "offering_short": "the Renewables and Energy Solutions segment",
+   "pricing_words": "Certain investors have decided to divest their interest in fossil fuel companies and, if this were in to increase significantly, this could have a material adverse effect on the price of our securities and our ability to access capital markets."
+  },
+  {
+   "published": "2025-03-25",
+   "source": "RS230",
+   "doc": "FY2024 20-F",
+   "theme": "EV",
+   "kind": "ev_company_acknowledged",
+   "ev_quote": "Government actions may affect the prices of crude oil, natural gas, oil products and chemicals. These include price caps on gas, tariffs, the promotion of electric vehicle sales or the phasing-out of future sales of new diesel or petrol vehicles.",
+   "retail_quote": "Shell Mobility is one of the world's largest mobility retailers by number of sites, with more than 44,000 Shell-branded mobility sites, including service stations, in more than 80 markets at the end of 2024."
+  },
+  {
+   "published": "2026-03-12",
+   "source": "RS246",
+   "doc": "FY2025 20-F",
+   "theme": "ENERGY_TRANSITION",
+   "kind": "transition_company_acknowledged",
+   "heading": "Climate change and the energy transition pose multiple risks to Shell, including declines in the demand for and prices of our products, commercial risks from growing our low-carbon business, and adverse litigation and regulatory developments.",
+   "risk_quote": "Changing customer sentiment in some markets favouring the use of renewable and sustainable energy products may reduce demand for our oil and gas products.",
+   "risk_short": "'declines in the demand for and prices of our products'",
+   "offering": "The Renewables and Energy Solutions segment includes renewable power generation; the marketing, trading and optimisation of power and pipeline gas; and carbon credits.",
+   "offering_short": "the Renewables and Energy Solutions segment",
+   "pricing_words": "Certain investors have decided to divest their interest in fossil fuel companies and, if this were to increase significantly, this could have a material adverse effect on the price of our securities and our ability to access capital markets."
+  },
+  {
+   "published": "2026-03-12",
+   "source": "RS246",
+   "doc": "FY2025 20-F",
+   "theme": "EV",
+   "kind": "ev_company_acknowledged",
+   "ev_quote": "We are helping customers across different sectors to decarbonise their use of energy, for example by substituting the use of coal with LNG, replacing internal combustion engine vehicles with electric vehicles, transitioning heavy-duty transport to drop-in fuels and, in the future, converting to hydrogen and its derivatives if viable.",
+   "retail_quote": "Shell Mobility is one of the world's largest mobility retailers by number of sites, with more than 40,000 Shell-branded mobility sites, including service stations, in more than 80 markets at the end of 2025.",
+   "ev_lead": "of its customers' move to other fuels"
   }
  ],
  "rule_t": {
@@ -6874,6 +9461,12 @@
     "pretax_m",
     12363.0,
     12447.0
+   ],
+   [
+    "Q2 2022",
+    "pps_kbd",
+    4552.0,
+    4551.0
    ]
   ]
  },
@@ -7913,6 +10506,655 @@
    "source": "RS181",
    "doc": "6-K of 2021-12-20",
    "quote": "has today decided to proceed with its proposal to simplify the company’s share structure and align its tax residence with its country of incorporation in the UK. As a result, the Board has also decided to change the company’s name to Shell plc which will be implemented in January 2022, with a further announcement to be made at the time."
+  },
+  {
+   "key": "results update",
+   "published": "2022-01-07",
+   "source": "RS182",
+   "doc": "6-K of 2022-01-07",
+   "quote": "Trading and optimisation results in Integrated Gas are expected to be significantly higher compared to the third quarter 2021, overcoming ongoing supply issues and capturing unique optimisation opportunities generated through the large scale and scope of our LNG trading portfolio in the prevailing high LNG spot price environment."
+  },
+  {
+   "key": "share structure",
+   "published": "2022-01-31",
+   "source": "RS184",
+   "doc": "6-K of 2022-01-31",
+   "quote": "the assimilation of the A shares and B shares, the Simplification has now been implemented in full."
+  },
+  {
+   "key": "results update",
+   "published": "2022-02-03",
+   "source": "RS185",
+   "doc": "Q4 2021 release",
+   "quote": "Fourth quarter 2021 income attributable to Shell plc shareholders was $11.5 billion, which included non-cash gains of $3.2 billion due to the fair value accounting of commodity derivatives and net gains on sale of assets of $3.0 billion, partly offset by post-tax impairment charges of $0.8 billion."
+  },
+  {
+   "key": "Permian",
+   "published": "2022-02-03",
+   "source": "RS185",
+   "doc": "Q4 2021 release",
+   "quote": "In December 2021, we completed the sale of the Permian business in the USA."
+  },
+  {
+   "key": "reporting segments",
+   "published": "2022-02-03",
+   "source": "RS185",
+   "doc": "Q4 2021 release",
+   "quote": "With effect from 2022, our reporting segments will consist of Marketing, Renewables & Energy Solutions, Chemicals & Products, Integrated Gas, Upstream and Corporate, reflecting the way Shell reviews and assesses its performance."
+  },
+  {
+   "key": "Russia",
+   "published": "2022-03-01",
+   "source": "RS187",
+   "doc": "6-K of 2022-03-01",
+   "quote": "today announced its intention to exit its joint ventures with Gazprom and related entities, including its 27.5 percent stake in the Sakhalin-II liquefied natural gas facility, its 50 percent stake in the Salym Petroleum Development and the Gydan energy venture."
+  },
+  {
+   "key": "Russia",
+   "published": "2022-03-08",
+   "source": "RS188",
+   "doc": "6-K of 2022-03-08",
+   "quote": "today announced its intent to withdraw from its involvement in all Russian hydrocarbons, including crude oil, petroleum products, gas and liquefied natural gas (LNG) in a phased manner, aligned with new government guidance."
+  },
+  {
+   "key": "Russia",
+   "published": "2022-03-10",
+   "source": "RS189",
+   "doc": "FY2021 20-F",
+   "quote": "On March 8, 2022, we announced our intention to withdraw from our involvement in all Russian hydrocarbons in a phased manner."
+  },
+  {
+   "key": "reporting segments",
+   "published": "2022-03-10",
+   "source": "RS189",
+   "doc": "FY2021 20-F",
+   "quote": "We will integrate our electric mobility activities into Marketing, which is currently part of Oil Products, from 2022 onwards."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2022-03-10",
+   "source": "RS189",
+   "doc": "FY2021 20-F",
+   "quote": "For cash capital expenditure, the base capex to sustain our strategy is expected to be $19-22 billion per annum."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2022-03-10",
+   "source": "RS189",
+   "doc": "FY2021 20-F",
+   "quote": "In February 2022, share buybacks of $8.5 billion for the first half of 2022 were announced."
+  },
+  {
+   "key": "results update",
+   "published": "2022-04-07",
+   "source": "RS190",
+   "doc": "6-K of 2022-04-07",
+   "quote": "Trading and optimisation results for Integrated Gas (including Renewables and Energy Solutions) are expected to be higher compared to the fourth quarter 2021."
+  },
+  {
+   "key": "Russia",
+   "published": "2022-04-07",
+   "source": "RS190",
+   "doc": "6-K of 2022-04-07",
+   "quote": "For the first quarter 2022 results, the post-tax impact from impairment of non-current assets and additional charges (e.g. write-downs of receivable, expected credit losses, and onerous contracts) relating to Russia activities are expected to be $4 to $5 billion."
+  },
+  {
+   "key": "results update",
+   "published": "2022-05-05",
+   "source": "RS191",
+   "doc": "Q1 2022 release",
+   "quote": "Income attributable to Shell plc shareholders, Adjusted Earnings, and Adjusted EBITDA, compared with the fourth quarter 2021, mainly reflected higher realised prices, higher trading contributions across businesses, and lower operating expenses and tax, partly offset by lower volumes."
+  },
+  {
+   "key": "Russia",
+   "published": "2022-05-05",
+   "source": "RS191",
+   "doc": "Q1 2022 release",
+   "quote": "Income attributable to Shell plc shareholders also reflected post-tax charges of $3.9 billion related to the phased withdrawal from Russian oil and gas activities"
+  },
+  {
+   "key": "reporting segments",
+   "published": "2022-05-05",
+   "source": "RS191",
+   "doc": "Q1 2022 release",
+   "quote": "With effect from 2022, our reporting segments consist of Integrated Gas, Upstream, Marketing, Chemicals and Products, Renewables and Energy Solutions, and Corporate, reflecting the way Shell reviews and assesses its performance."
+  },
+  {
+   "key": "results update",
+   "published": "2022-07-07",
+   "source": "RS193",
+   "doc": "6-K of 2022-07-07",
+   "quote": "Trading and optimisation results for Integrated Gas are expected to be lower compared to the first quarter 2022, which had exceptional trading optimisation opportunities."
+  },
+  {
+   "key": "results update",
+   "published": "2022-07-28",
+   "source": "RS195",
+   "doc": "Q2 2022 release",
+   "quote": "Income attributable to Shell plc shareholders, compared with the first quarter 2022, mainly reflected higher realised prices, higher refining margins, and higher gas and power trading and optimisation results, partly offset by lower LNG trading and optimisation results."
+  },
+  {
+   "key": "results update",
+   "published": "2022-10-06",
+   "source": "RS196",
+   "doc": "6-K of 2022-10-06",
+   "quote": "Trading and optimisation results for Integrated Gas are expected to be significantly lower compared to the second quarter 2022 as a result of seasonality and substantial differences between paper and physical realisation in a volatile and dislocated market."
+  },
+  {
+   "key": "results update",
+   "published": "2022-10-27",
+   "source": "RS197",
+   "doc": "Q3 2022 release",
+   "quote": "Income attributable to Shell plc shareholders, compared with the second quarter 2022, mainly reflected lower LNG trading and optimisation results, lower chemicals and refining margins, as well as higher underlying operating expenses, partly offset by increased volumes from higher-value barrels in Deep Water."
+  },
+  {
+   "key": "results update",
+   "published": "2023-01-06",
+   "source": "RS199",
+   "doc": "6-K of 2023-01-06",
+   "quote": "Trading & Optimisation: expected to be significantly higher compared to Q3’22."
+  },
+  {
+   "key": "results update",
+   "published": "2023-02-02",
+   "source": "RS200",
+   "doc": "Q4 2022 release",
+   "quote": "Income attributable to Shell plc shareholders, compared with the third quarter 2022, mainly reflected higher LNG trading and optimisation results, favourable deferred tax movements, partly offset by lower realised oil and gas prices, and higher operating expenses."
+  },
+  {
+   "key": "windfall taxes",
+   "published": "2023-02-02",
+   "source": "RS200",
+   "doc": "Q4 2022 release",
+   "quote": "Fourth quarter 2022 income attributable to Shell plc shareholders also included net gains of $4.2 billion due to the fair value accounting of commodity derivatives, partly offset by charges of $1.9 billion related to the EU solidarity contribution and the UK Energy Profits Levy, and impairment charges of $0.7 billion."
+  },
+  {
+   "key": "Russia",
+   "published": "2023-03-09",
+   "source": "RS202",
+   "doc": "FY2022 20-F",
+   "quote": "Shell announced in the first quarter 2022 its intent to withdraw from its ventures in Russia with Gazprom and related entities, and to end its involvement in the Nord Stream 2 pipeline project."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2023-03-09",
+   "source": "RS202",
+   "doc": "FY2022 20-F",
+   "quote": "For cash capital expenditure (capex), the 2023 outlook is in the $23-27 billion range."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2023-03-09",
+   "source": "RS202",
+   "doc": "FY2022 20-F",
+   "quote": "We completed our share buyback programmes in 2022 with a combined value of $18.4 billion."
+  },
+  {
+   "key": "results update",
+   "published": "2023-04-06",
+   "source": "RS203",
+   "doc": "6-K of 2023-04-06",
+   "quote": "Trading & Optimisation: expected to be at a similar level compared to Q4’22."
+  },
+  {
+   "key": "results update",
+   "published": "2023-05-04",
+   "source": "RS204",
+   "doc": "Q1 2023 release",
+   "quote": "Income attributable to Shell plc shareholders, compared with the fourth quarter 2022, mainly reflected unfavourable tax movements, and lower realised oil and gas prices, partly offset by lower operating expenses and higher Chemicals and Products trading and optimisation results."
+  },
+  {
+   "key": "Russia",
+   "published": "2023-05-04",
+   "source": "RS204",
+   "doc": "Q1 2023 release",
+   "quote": "In March 2023, we announced the completion of the withdrawal from our 50% interest in the Salym project in Russia, which had been jointly developed with Gazprom Neft, a subsidiary of Gazprom."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2023-06-14",
+   "source": "RS206",
+   "doc": "6-K of 2023-06-14",
+   "quote": "Capital spending reduced to $22-25 billion per year for 2024 and 2025"
+  },
+  {
+   "key": "share buybacks",
+   "published": "2023-06-14",
+   "source": "RS206",
+   "doc": "6-K of 2023-06-14",
+   "quote": "Shareholder distributions increased to 30-40% of cash flow from operations (CFFO) through the cycle"
+  },
+  {
+   "key": "dividend",
+   "published": "2023-06-14",
+   "source": "RS206",
+   "doc": "6-K of 2023-06-14",
+   "quote": "15% increase in dividend per share effective Q2 2023"
+  },
+  {
+   "key": "results update",
+   "published": "2023-07-07",
+   "source": "RS207",
+   "doc": "6-K of 2023-07-07",
+   "quote": "Trading & Optimisation: expected to be significantly lower compared to a strong Q1’23 due to seasonality and fewer optimisation opportunities."
+  },
+  {
+   "key": "results update",
+   "published": "2023-07-27",
+   "source": "RS208",
+   "doc": "Q2 2023 release",
+   "quote": "Income attributable to Shell plc shareholders, compared with the first quarter 2023, mainly reflected lower LNG trading and optimisation results, lower realised oil and gas prices, lower refining margins, and lower volumes."
+  },
+  {
+   "key": "results update",
+   "published": "2023-10-06",
+   "source": "RS210",
+   "doc": "6-K of 2023-10-06",
+   "quote": "Trading & Optimisation: expected to be higher compared to Q2’23."
+  },
+  {
+   "key": "results update",
+   "published": "2023-11-02",
+   "source": "RS211",
+   "doc": "Q3 2023 release",
+   "quote": "Income attributable to Shell plc shareholders, compared with the second quarter 2023, mainly reflected higher refining margins, higher realised oil prices, higher LNG trading and optimisation results, and higher Upstream production, partly offset by lower Integrated Gas volumes."
+  },
+  {
+   "key": "results update",
+   "published": "2024-01-09",
+   "source": "RS213",
+   "doc": "6-K of 2024-01-09",
+   "quote": "Trading & Optimisation is expected to be significantly higher than Q3’23 due to seasonality and increased optimisation opportunities."
+  },
+  {
+   "key": "results update",
+   "published": "2024-02-01",
+   "source": "RS214",
+   "doc": "Q4 2023 release",
+   "quote": "Income attributable to Shell plc shareholders, compared with the third quarter 2023, reflected higher LNG trading and optimisation margins, favourable deferred tax movements, and higher production, offset by lower refining margins, lower margins from crude and oil products trading and optimisation, and higher operating expenses."
+  },
+  {
+   "key": "Nigeria onshore",
+   "published": "2024-02-01",
+   "source": "RS214",
+   "doc": "Q4 2023 release",
+   "quote": "In January 2024, we reached an agreement to sell The Shell Petroleum Development Company of Nigeria Limited (SPDC) to Renaissance."
+  },
+  {
+   "key": "Singapore",
+   "published": "2024-02-01",
+   "source": "RS214",
+   "doc": "Q4 2023 release",
+   "quote": "Fourth quarter 2023 segment earnings also included net impairment charges and reversals of $1,977 million mainly relating to the Chemicals assets in Singapore, and charges of $78 million related to redundancy and restructuring partly offset by favourable movements of $130 million due to the fair value accounting of commodity derivatives."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2024-03-14",
+   "source": "RS216",
+   "doc": "FY2023 20-F",
+   "quote": "Our target for shareholder distributions is 30-40% of cash flow from operations through the cycle."
+  },
+  {
+   "key": "Nigeria onshore",
+   "published": "2024-03-14",
+   "source": "RS216",
+   "doc": "FY2023 20-F",
+   "quote": "On January 16, 2024, Shell agreed to sell SPDC to Renaissance, subject to approvals by the Federal Government of Nigeria and other conditions."
+  },
+  {
+   "key": "results update",
+   "published": "2024-04-05",
+   "source": "RS217",
+   "doc": "6-K of 2024-04-05",
+   "quote": "Trading & Optimisation results are expected to be strong, but significantly lower than an exceptional Q4’23."
+  },
+  {
+   "key": "results update",
+   "published": "2024-05-02",
+   "source": "RS218",
+   "doc": "Q1 2024 release",
+   "quote": "Income attributable to Shell plc shareholders, compared with the fourth quarter 2023, reflected lower operating expenses, higher margins from crude and oil products trading and optimisation, and higher refining margins, partly offset by lower LNG trading and optimisation margins, and unfavourable tax movements in comparison to the fourth quarter 2023."
+  },
+  {
+   "key": "reporting segments",
+   "published": "2024-05-02",
+   "source": "RS218",
+   "doc": "Q1 2024 release",
+   "quote": "From the first quarter 2024, Wholesale commercial fuels forms part of Mobility with inclusion in the Marketing segment (previously Chemicals and Products segment)."
+  },
+  {
+   "key": "results update",
+   "published": "2024-07-05",
+   "source": "RS220",
+   "doc": "6-K of 2024-07-05",
+   "quote": "Trading & Optimisation results are expected to be in line with Q2’23, but lower compared to Q1’24 due to seasonality."
+  },
+  {
+   "key": "results update",
+   "published": "2024-08-01",
+   "source": "RS221",
+   "doc": "Q2 2024 release",
+   "quote": "Income attributable to Shell plc shareholders, compared with the first quarter 2024, reflected lower LNG trading and optimisation margins, lower refining margins, lower margins from crude and oil products trading and optimisation, and lower Integrated Gas and Upstream volumes, partly offset by higher Marketing margins and volumes."
+  },
+  {
+   "key": "Singapore",
+   "published": "2024-08-01",
+   "source": "RS221",
+   "doc": "Q2 2024 release",
+   "quote": "In May 2024, we reached an agreement to sell our Energy and Chemicals Park in Singapore to CAPGC Pte."
+  },
+  {
+   "key": "results update",
+   "published": "2024-10-07",
+   "source": "RS223",
+   "doc": "6-K of 2024-10-07",
+   "quote": "Trading & Optimisation results are expected to be in line with Q2’24."
+  },
+  {
+   "key": "results update",
+   "published": "2024-10-31",
+   "source": "RS224",
+   "doc": "Q3 2024 release",
+   "quote": "Income attributable to Shell plc shareholders, compared with the second quarter 2024, reflected lower refining margins, lower realised oil prices and higher operating expenses partly offset by favourable tax movements, and higher Integrated Gas volumes."
+  },
+  {
+   "key": "Dutch climate case",
+   "published": "2024-11-12",
+   "source": "RS226",
+   "doc": "6-K of 2024-11-12",
+   "quote": "the Court of Appeal of The Hague overturned the District Court of The Hague’s 2021 ruling in the case brought against Shell plc by Milieudefensie, other NGOs and a group of private individuals."
+  },
+  {
+   "key": "results update",
+   "published": "2025-01-08",
+   "source": "RS227",
+   "doc": "6-K of 2025-01-08",
+   "quote": "Trading & Optimisation results are expected to be significantly lower than Q3’24, driven by the (non-cash) impact of expiring hedging contracts."
+  },
+  {
+   "key": "results update",
+   "published": "2025-01-30",
+   "source": "RS228",
+   "doc": "Q4 2024 release",
+   "quote": "Income attributable to Shell plc shareholders, compared with the third quarter 2024, reflected higher exploration well write-offs, lower margins from crude and oil products trading and optimisation, lower Marketing margins and volumes, lower LNG trading and optimisation margins, lower realised oil prices, and unfavourable tax movements."
+  },
+  {
+   "key": "UK North Sea",
+   "published": "2025-01-30",
+   "source": "RS228",
+   "doc": "Q4 2024 release",
+   "quote": "In December 2024, we, along with Equinor ASA, announced the combination of our UK offshore oil and gas assets and expertise to form a new company which will be the UK North Sea’s biggest independent producer."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2025-03-25",
+   "source": "RS230",
+   "doc": "FY2024 20-F",
+   "quote": "As announced as part of Capital Markets Day 2025, in total, Shell targets the distribution of 40-50% of cash flow from operations through the cycle to shareholders."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2025-03-25",
+   "source": "RS231",
+   "doc": "6-K of 2025-03-25",
+   "quote": "Enhance shareholder distributions from 30-40% to 40-50% of cash flow from operations (CFFO) through the cycle"
+  },
+  {
+   "key": "Nigeria onshore",
+   "published": "2025-03-25",
+   "source": "RS230",
+   "doc": "FY2024 20-F",
+   "quote": "On March 13, 2025, Shell completed the sale of SPDC to Renaissance."
+  },
+  {
+   "key": "UK North Sea",
+   "published": "2025-03-25",
+   "source": "RS230",
+   "doc": "FY2024 20-F",
+   "quote": "On December 5, 2024, Shell and Equinor ASA, announced the combination of their UK offshore oil and gas assets and expertise to form a new company which will be the UK North Sea's biggest independent producer."
+  },
+  {
+   "key": "results update",
+   "published": "2025-04-08",
+   "source": "RS232",
+   "doc": "6-K of 2025-04-08",
+   "quote": "Trading & Optimisation results are expected to be in line with Q4’24, despite a higher (non-cash) impact from expiring hedge contracts compared to the previous quarter."
+  },
+  {
+   "key": "results update",
+   "published": "2025-05-02",
+   "source": "RS233",
+   "doc": "Q1 2025 release",
+   "quote": "Income attributable to Shell plc shareholders, compared with the fourth quarter 2024, reflected lower exploration well write-offs, lower operating expenses and higher Products margins."
+  },
+  {
+   "key": "BP",
+   "published": "2025-06-26",
+   "source": "RS235",
+   "doc": "6-K of 2025-06-26",
+   "quote": "Shell wishes to clarify that it has not been actively considering making an offer for BP and confirms it has not made an approach to, and no talks have taken place with, BP with regards to a possible offer."
+  },
+  {
+   "key": "audit",
+   "published": "2025-07-02",
+   "source": "RS236",
+   "doc": "6-K of 2025-07-02",
+   "quote": "EY was not in compliance with the SEC auditor independence rules. As a result, Shell plc will today file an amendment to its filed Form 20-Fs for those years with new US audit opinions issued by EY. The financial statements for 2023 and 2024 remain unchanged."
+  },
+  {
+   "key": "results update",
+   "published": "2025-07-07",
+   "source": "RS237",
+   "doc": "6-K of 2025-07-07",
+   "quote": "Trading & Optimisation is expected to be significantly lower than Q1’25."
+  },
+  {
+   "key": "results update",
+   "published": "2025-07-31",
+   "source": "RS238",
+   "doc": "Q2 2025 release",
+   "quote": "Income attributable to Shell plc shareholders, compared with the first quarter 2025, reflected lower trading and optimisation margins and lower realised liquids and gas prices, partly offset by higher Marketing margins and lower operating expenses."
+  },
+  {
+   "key": "Singapore",
+   "published": "2025-07-31",
+   "source": "RS238",
+   "doc": "Q2 2025 release",
+   "quote": "In April 2025, we completed the previously announced sale of our Energy and Chemicals Park in Singapore to CAPGC Pte."
+  },
+  {
+   "key": "LNG Canada",
+   "published": "2025-07-31",
+   "source": "RS238",
+   "doc": "Q2 2025 release",
+   "quote": "In June 2025, we announced that the first cargo of liquefied natural gas (LNG) had left the LNG Canada facility on the west coast of Canada."
+  },
+  {
+   "key": "results update",
+   "published": "2025-10-07",
+   "source": "RS240",
+   "doc": "6-K of 2025-10-07",
+   "quote": "Trading & Optimisation is expected to be significantly higher than Q2’25."
+  },
+  {
+   "key": "results update",
+   "published": "2025-10-30",
+   "source": "RS241",
+   "doc": "Q3 2025 release",
+   "quote": "Income attributable to Shell plc shareholders, compared with the second quarter 2025, reflected higher trading and optimisation margins, higher sales volumes and favourable tax movements, partly offset by higher operating expenses."
+  },
+  {
+   "key": "results update",
+   "published": "2026-01-08",
+   "source": "RS243",
+   "doc": "6-K of 2026-01-08",
+   "quote": "Trading & Optimisation is expected to be in line with Q3’25."
+  },
+  {
+   "key": "results update",
+   "published": "2026-02-05",
+   "source": "RS244",
+   "doc": "Q4 2025 release",
+   "quote": "Income attributable to Shell plc shareholders, compared with the third quarter 2025, reflected unfavourable tax movements, including the annual (non-cash) reassessment of deferred taxes, lower Marketing margins, lower realised prices and higher operating expenses."
+  },
+  {
+   "key": "UK North Sea",
+   "published": "2026-02-05",
+   "source": "RS244",
+   "doc": "Q4 2025 release",
+   "quote": "Fourth quarter 2025 income attributable to Shell plc shareholders also included gains on disposal of assets, mainly related to the incorporation of the Adura joint venture in the UK"
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2026-03-12",
+   "source": "RS246",
+   "doc": "FY2025 20-F",
+   "quote": "We plan cash capital expenditure within the range of $20--22 billion per year between 2025 and 2028, with $21 billion in 2025."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2026-03-12",
+   "source": "RS246",
+   "doc": "FY2025 20-F",
+   "quote": "We returned $8.5 billion to our shareholders through dividends and $13.9 billion through share buybacks in 2025."
+  },
+  {
+   "key": "UK North Sea",
+   "published": "2026-03-12",
+   "source": "RS246",
+   "doc": "FY2025 20-F",
+   "quote": "In December 2025, we and Equinor ASA completed a deal to combine our UK offshore oil and gas operations to form a new company Adura, which is a 50:50 joint venture."
+  },
+  {
+   "key": "Middle East",
+   "published": "2026-03-12",
+   "source": "RS246",
+   "doc": "FY2025 20-F",
+   "quote": "At the time of this Report's publication, world energy markets were being impacted by conflict in the Middle East."
+  },
+  {
+   "key": "Middle East",
+   "published": "2026-03-19",
+   "source": "RS247",
+   "doc": "6-K of 2026-03-19",
+   "quote": "LNG production in Qatar has been shut down since early March."
+  },
+  {
+   "key": "results update",
+   "published": "2026-04-08",
+   "source": "RS248",
+   "doc": "6-K of 2026-04-08",
+   "quote": "Trading & Optimisation is expected to be in line with Q4’25."
+  },
+  {
+   "key": "ARC Resources",
+   "published": "2026-04-27",
+   "source": "RS249",
+   "doc": "6-K of 2026-04-27",
+   "quote": "has entered into a definitive agreement to acquire ARC Resources Ltd. (TSX: ARX), an energy company focused on the Montney shale basin in British Columbia and Alberta, Canada."
+  },
+  {
+   "key": "results update",
+   "published": "2026-05-07",
+   "source": "RS250",
+   "doc": "Q1 2026 release",
+   "quote": "Income attributable to Shell plc shareholders was driven by the same factors as Adjusted Earnings and includes the impact of identified items and a current cost of supplies adjustment of $1.2 billion."
+  },
+  {
+   "key": "Middle East",
+   "published": "2026-05-07",
+   "source": "RS250",
+   "doc": "Q1 2026 release",
+   "quote": "Total oil and gas production, compared with the fourth quarter 2025, decreased by 4% mainly due to the impact of the Middle East conflict on Qatari volumes."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2026-06-15",
+   "source": "RS252",
+   "doc": "6-K of 2026-06-15",
+   "quote": "the programme is suspended from, and including, June 12, 2026 until, and including, market close on July 14, 2026, being the published date of the ARC shareholder meeting."
+  },
+  {
+   "key": "results update",
+   "published": "2026-07-07",
+   "source": "RS253",
+   "doc": "6-K of 2026-07-07",
+   "quote": "Trading & Optimisation is expected to be significantly higher than Q1’26."
+  },
+  {
+   "key": "results update",
+   "published": "2026-07-30",
+   "source": "RS254",
+   "doc": "Q2 2026 release",
+   "quote": "Income attributable to Shell plc shareholders was driven by the same factors as Adjusted Earnings and includes the impact of identified items and a current cost of supplies adjustment of $0.6 billion."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2026-07-30",
+   "source": "RS254",
+   "doc": "Q2 2026 release",
+   "quote": "comprising $3.0 billion of new share buybacks, plus $1.2 billion of share buybacks that were not undertaken during the previous programme."
+  },
+  {
+   "key": "ARC Resources",
+   "published": "2026-09-03",
+   "source": "RS256",
+   "doc": "6-K of 2026-09-03",
+   "quote": "The acquisition accelerates Shell's strategy by adding approximately 370 kboe/d immediately across liquids and gas, supporting a production compound annual growth rate (CAGR) of around 4% through to 2030 compared with 2025."
+  },
+  {
+   "key": "results update",
+   "published": "2026-10-07",
+   "source": "RS257",
+   "doc": "6-K of 2026-10-07",
+   "quote": "Trading & Optimisation is expected to be in line with Q2’26."
+  },
+  {
+   "key": "results update",
+   "published": "2026-10-29",
+   "source": "RS258",
+   "doc": "Q3 2026 release",
+   "quote": "Income attributable to Shell plc shareholders was driven by the same factors as Adjusted Earnings and includes the impact of identified items and a current cost of supplies adjustment of $0.4 billion."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2026-10-29",
+   "source": "RS258",
+   "doc": "Q3 2026 release",
+   "quote": "Today, Shell announces a share buyback programme of $5.0 billion which is expected to be completed by the fourth quarter 2026 results announcement."
+  },
+  {
+   "key": "LNG Canada",
+   "published": "2026-10-29",
+   "source": "RS258",
+   "doc": "Q3 2026 release",
+   "quote": "In September 2026, Shell took a final investment decision on LNG Canada Phase 2."
+  },
+  {
+   "key": "Middle East",
+   "published": "2026-10-29",
+   "source": "RS258",
+   "doc": "Q3 2026 release",
+   "quote": "Total oil and gas production, compared with the first nine months 2025, decreased by 17%, mainly due to the impact of the Middle East conflict on Qatari volumes"
+  },
+  {
+   "key": "ARC Resources",
+   "published": "2026-10-29",
+   "source": "RS258",
+   "doc": "Q3 2026 release",
+   "quote": "ARC’s shareholders received CAD 8.20 in cash and 0.40247 ordinary shares of Shell plc for each ARC share, resulting in an equity value of USD 14.0 billion"
+  }
+ ],
+ "listings": [
+  {
+   "published": "2022-01-31",
+   "effective": "2022-02-01",
+   "source": "RS184",
+   "symbol_source": "RS181",
+   "exchange": "NYSE",
+   "symbol": "SHEL",
+   "quote": "Shell’s American Depositary Shares (“ADSs”) will today commence trading on the New York Stock Exchange as a single line of ADSs.",
+   "symbol_quote": "On Tuesday February 1, 2022 regular way trading in the single line of ADSs will commence at the New York Stock Exchange under ticker symbol SHEL."
   }
  ]
 }

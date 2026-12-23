@@ -5296,6 +5296,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   report was filed after the close on 2019-08-02 and counts from 2019-08-05. EV on the watch list from 2020-01-03, CRYPTO out, nothing re-filed on 2020-08-31. CHEAP 104, RICH 72, FAIR 33, and fragile:
   the CHEAP and BUY from 2021-07-30 is BASE at +84%/yr on one rebound quarter. Build in one
   --weekly call. Scoring adds the $0.48 dividend of 2022-02-17 that Yahoo lacks (`add_unlisted_dividend`). For 2022-2026 see the end of the README part "SHEL 2018-2021".
+  **2022-2026** (`gen_shel_2022.py`, 259 dates, 2022-01-07 to 2026-12-18, none refused; the last range): same encodings. Shell plc from 2022-01-24, symbol SHEL from 2022-02-01 (`company_names`, `listings`).
+  EPS $5.14, $11.42, $5.70, $5.06, $6.00, none excluded; 2020 stays out, 2015 leaves with FY2025. Oil products sales have no total from the Q1 2024 release: "n/r", BASE, `shel2_engine.py.tmpl` (138 dates; Marketing volumes instead would move 6
+  classes, the last date's among them). 2025-05-02 is a release day (public before the open). ARC Resources and other deals are text only; GENAI and GLP1 out of scope. CHEAP 137, FAIR 88, RICH 34:
+  firm in 2022-2023, fragile from 2024. Last date CHEAP and ACCUMULATE. Build in one --weekly call; FINDINGS.md closes with the section across all years.
 <!-- SHEL notes end -->
 <!-- NOT notes start -->
   NOT (Novartis AG, NYSE: NVS, CIK 1114448; NOT is its Xetra symbol, the series key only), the hundred-and-thirty-ninth ticker, sits in

@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $42.11 | Royal Dutch Shell Q3 2021 results | 2.35 | +1.50 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.7% | +57.9pp | +45.8% | ✓ |
 | 2021-12-23 | $43.84 | Royal Dutch Shell Q3 2021 results | 2.35 | +1.47 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.3% | +56.9pp | +40.4% | ✓ |
 | 2021-12-31 | $43.40 | Royal Dutch Shell Q3 2021 results | 2.35 | +1.48 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +61.9% | +59.1pp | +42.2% | ✓ |
+| 2022-01-07 | $47.27 | Shell, update on the fourth quarter 2021 results | 2.35 | +1.19 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.5% | +45.3pp | +30.9% | ✓ |
+| 2022-01-14 | $50.05 | Shell, update on the fourth quarter 2021 results | 2.35 | +1.10 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.4% | +31.0pp | +23.8% | ✓ |
+| 2022-01-21 | $48.65 | Shell, update on the fourth quarter 2021 results | 2.35 | +1.15 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.8% | +21.7pp | +27.4% | ✓ |
+| 2022-01-28 | $51.04 | Shell, update on the fourth quarter 2021 results | 2.35 | +1.08 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.5% | +19.3pp | +21.6% | ✓ |
+| 2022-02-04 | $55.10 | Shell Q4 2021 results | 2.60 | +2.03 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.0% | +9.9pp | +12.8% | ✓ |
+| 2022-02-11 | $55.21 | Shell Q4 2021 results | 2.60 | +2.03 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.5% | +6.8pp | +12.7% | ✓ |
+| 2022-02-18 | $53.24 | Shell Q4 2021 results | 2.60 | +2.03 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.2% | +10.1pp | +17.0% | ✓ |
+| 2022-02-25 | $54.21 | Shell Q4 2021 results | 2.60 | +2.03 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.5% | +7.6pp | +15.0% | ✓ |
+| 2022-03-04 | $49.39 | Shell Q4 2021 results | 2.60 | +2.04 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.7% | +15.2pp | +26.3% | ✓ |
+| 2022-03-11 | $50.93 | Shell Q4 2021 results | 2.60 | +2.03 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.4% | +10.6pp | +22.6% | ✓ |
+| 2022-03-18 | $51.16 | Shell Q4 2021 results | 2.60 | +2.03 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.4% | +20.1pp | +22.4% | ✓ |
+| 2022-03-25 | $55.59 | Shell Q4 2021 results | 2.60 | +2.03 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.7% | +11.9pp | +13.0% | ✓ |
+| 2022-04-01 | $55.72 | Shell Q4 2021 results | 2.60 | +2.03 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.3% | +12.1pp | +13.1% | ✓ |
+| 2022-04-08 | $56.09 | Shell, update on the first quarter 2022 results | 2.60 | +2.03 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.4% | +17.5pp | +12.7% | ✓ |
+| 2022-04-14 | $57.11 | Shell, update on the first quarter 2022 results | 2.60 | +2.02 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.0% | +15.3pp | +11.0% | ✓ |
+| 2022-04-22 | $55.49 | Shell, update on the first quarter 2022 results | 2.60 | +2.03 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.9% | +18.5pp | +14.7% | ✓ |
+| 2022-04-29 | $53.43 | Shell, update on the first quarter 2022 results | 2.60 | +2.04 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.6% | +18.6pp | +19.5% | ✓ |
+| 2022-05-06 | $57.70 | Shell Q1 2022 results | 1.95 | +1.14 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.2% | +5.4pp | +11.1% | ✓ |
+| 2022-05-13 | $56.70 | Shell Q1 2022 results | 1.95 | +1.16 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.0% | +6.1pp | +13.5% | ✓ |
+| 2022-05-20 | $58.34 | Shell Q1 2022 results | 1.95 | +1.12 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.0% | -8.4pp | +10.7% | ✗ |
+| 2022-05-27 | $60.02 | Shell Q1 2022 results | 1.95 | +1.11 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.1% | -4.6pp | +8.0% | ✗ |
+| 2022-06-03 | $59.66 | Shell Q1 2022 results | 1.95 | +1.11 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.8% | -5.0pp | +9.0% | ✗ |
+| 2022-06-10 | $57.98 | Shell Q1 2022 results | 1.95 | +1.14 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.2% | -10.6pp | +12.6% | ✗ |
+| 2022-06-17 | $49.93 | Shell Q1 2022 results | 1.95 | +1.48 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.2% | -4.5pp | +31.2% | ✓ |
+| 2022-06-24 | $50.91 | Shell Q1 2022 results | 1.95 | +1.24 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.8% | +7.3pp | +29.0% | ✓ |
+| 2022-07-01 | $51.90 | Shell Q1 2022 results | 1.95 | +1.23 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.7% | +3.2pp | +27.0% | ✓ |
+| 2022-07-08 | $49.05 | Shell, update on the second quarter 2022 results | 1.95 | +1.28 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.1% | +11.8pp | +34.8% | ✓ |
+| 2022-07-15 | $47.47 | Shell, update on the second quarter 2022 results | 1.95 | +1.28 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +63.9% | +14.6pp | +39.8% | ✓ |
+| 2022-07-22 | $48.79 | Shell, update on the second quarter 2022 results | 1.95 | +1.28 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.9% | +14.2pp | +36.4% | ✓ |
+| 2022-07-29 | $53.38 | Shell Q2 2022 results | 2.05 | +1.49 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +43.7% | +8.2pp | +25.1% | ✓ |
+| 2022-08-05 | $51.89 | Shell Q2 2022 results | 2.05 | +1.50 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.2% | +15.9pp | +29.1% | ✓ |
+| 2022-08-12 | $54.29 | Shell Q2 2022 results | 2.05 | +1.49 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.4% | +13.4pp | +23.7% | ✓ |
+| 2022-08-19 | $52.86 | Shell Q2 2022 results | 2.05 | +1.50 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.4% | +11.7pp | +27.5% | ✓ |
+| 2022-08-26 | $54.88 | Shell Q2 2022 results | 2.05 | +1.49 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.3% | +0.7pp | +23.2% | ✓ |
+| 2022-09-02 | $53.23 | Shell Q2 2022 results | 2.05 | +1.50 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.1% | -3.0pp | +27.4% | ✓ |
+| 2022-09-09 | $53.65 | Shell Q2 2022 results | 2.05 | +1.49 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.1% | -2.6pp | +26.5% | ✓ |
+| 2022-09-16 | $52.54 | Shell Q2 2022 results | 2.05 | +1.50 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.1% | -9.9pp | +29.3% | ✓ |
+| 2022-09-23 | $48.11 | Shell Q2 2022 results | 2.05 | +1.50 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +54.1% | -4.4pp | +41.3% | ✓ |
+| 2022-09-30 | $49.76 | Shell Q2 2022 results | 2.05 | +1.50 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.7% | -21.8pp | +36.7% | ✓ |
+| 2022-10-07 | $51.97 | Shell, update on the third quarter 2022 results | 2.05 | +1.50 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.8% | -15.4pp | +31.1% | ✓ |
+| 2022-10-14 | $50.53 | Shell, update on the third quarter 2022 results | 2.05 | +1.50 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.3% | -21.9pp | +34.9% | ✓ |
+| 2022-10-21 | $52.99 | Shell, update on the third quarter 2022 results | 2.05 | +1.50 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.0% | -23.5pp | +28.6% | ✓ |
+| 2022-10-28 | $56.18 | Shell Q3 2022 results | 2.25 | +1.51 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.5% | -26.3pp | +21.3% | ✗ |
+| 2022-11-04 | $57.06 | Shell Q3 2022 results | 2.25 | +1.50 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.5% | -27.4pp | +19.5% | ✗ |
+| 2022-11-11 | $55.77 | Shell Q3 2022 results | 2.25 | +1.52 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.0% | -25.7pp | +22.3% | ✗ |
+| 2022-11-18 | $55.94 | Shell Q3 2022 results | 2.25 | +1.51 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.9% | -24.0pp | +21.9% | ✗ |
+| 2022-11-25 | $56.82 | Shell Q3 2022 results | 2.25 | +1.51 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.7% | -28.2pp | +20.0% | ✗ |
+| 2022-12-02 | $57.72 | Shell Q3 2022 results | 2.25 | +1.50 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.5% | -31.1pp | +18.1% | ✗ |
+| 2022-12-09 | $55.61 | Shell Q3 2022 results | 2.25 | +1.53 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.7% | -31.4pp | +22.6% | ✗ |
+| 2022-12-16 | $54.96 | Shell Q3 2022 results | 2.25 | +1.53 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.6% | -38.8pp | +24.1% | ✗ |
+| 2022-12-23 | $57.78 | Shell Q3 2022 results | 2.25 | +1.50 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.9% | -44.0pp | +17.9% | ✗ |
+| 2022-12-30 | $56.95 | Shell Q3 2022 results | 2.25 | +1.50 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.7% | -39.7pp | +19.5% | ✗ |
+| 2023-01-06 | $57.25 | Shell, update on the fourth quarter 2022 results | 2.25 | +1.50 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.2% | -34.7pp | +18.8% | ✗ |
+| 2023-01-13 | $59.61 | Shell, update on the fourth quarter 2022 results | 2.25 | +1.46 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.7% | -31.6pp | +14.1% | ✗ |
+| 2023-01-20 | $58.90 | Shell, update on the fourth quarter 2022 results | 2.25 | +1.47 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.1% | -32.3pp | +15.6% | ✗ |
+| 2023-01-27 | $58.51 | Shell, update on the fourth quarter 2022 results | 2.25 | +1.47 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.3% | -30.9pp | +16.6% | ✗ |
+| 2023-02-03 | $58.30 | Shell Q4 2022 results | 1.65 | +0.98 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.7% | -27.5pp | +17.0% | ✗ |
+| 2023-02-10 | $61.76 | Shell Q4 2022 results | 1.65 | +0.98 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.5% | -36.1pp | +10.6% | ✗ |
+| 2023-02-17 | $60.66 | Shell Q4 2022 results | 1.65 | +0.98 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.5% | -33.6pp | +12.7% | ✗ |
+| 2023-02-24 | $60.63 | Shell Q4 2022 results | 1.65 | +0.98 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.2% | -34.9pp | +12.8% | ✗ |
+| 2023-03-03 | $62.30 | Shell Q4 2022 results | 1.65 | +0.98 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.3% | -32.5pp | +9.9% | ✗ |
+| 2023-03-10 | $60.36 | Shell Q4 2022 results | 1.65 | +0.98 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.5% | -29.3pp | +13.6% | ✗ |
+| 2023-03-17 | $53.95 | Shell Q4 2022 results | 1.65 | +0.98 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.9% | -8.7pp | +27.2% | ✓ |
+| 2023-03-24 | $54.57 | Shell Q4 2022 results | 1.65 | +0.98 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.5% | -8.1pp | +25.9% | ✓ |
+| 2023-03-31 | $57.54 | Shell Q4 2022 results | 1.65 | +0.98 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.7% | -3.4pp | +19.6% | ✓ |
+| 2023-04-06 | $60.57 | Shell, update on the first quarter 2023 results | 1.65 | +0.98 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.7% | -12.1pp | +13.6% | ✗ |
+| 2023-04-14 | $62.06 | Shell, update on the first quarter 2023 results | 1.65 | +0.98 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.4% | -24.7pp | +10.5% | ✗ |
+| 2023-04-21 | $61.46 | Shell, update on the first quarter 2023 results | 1.65 | +0.98 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.9% | -14.1pp | +11.4% | ✗ |
+| 2023-04-28 | $61.98 | Shell, update on the first quarter 2023 results | 1.65 | +0.98 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.2% | -20.6pp | +10.2% | ✗ |
+| 2023-05-05 | $61.13 | Shell Q1 2023 results | 2.35 | +1.68 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.3% | -24.6pp | +11.5% | ✗ |
+| 2023-05-12 | $60.36 | Shell Q1 2023 results | 2.35 | +1.68 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.9% | -26.2pp | +12.7% | ✗ |
+| 2023-05-19 | $60.42 | Shell Q1 2023 results | 2.35 | +1.68 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.5% | -26.0pp | +12.4% | ✗ |
+| 2023-05-26 | $58.78 | Shell Q1 2023 results | 2.35 | +1.68 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.2% | -19.0pp | +15.3% | ✗ |
+| 2023-06-02 | $58.26 | Shell Q1 2023 results | 2.35 | +1.68 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.2% | -16.5pp | +16.2% | ✗ |
+| 2023-06-09 | $58.43 | Shell Q1 2023 results | 2.35 | +1.68 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.3% | -16.5pp | +15.8% | ✗ |
+| 2023-06-16 | $60.35 | Shell Q1 2023 results | 2.35 | +1.68 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.5% | -12.4pp | +12.2% | ✗ |
+| 2023-06-23 | $59.60 | Shell Q1 2023 results | 2.35 | +1.68 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.1% | -13.7pp | +13.6% | ✗ |
+| 2023-06-30 | $60.38 | Shell Q1 2023 results | 2.35 | +1.68 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.7% | -16.8pp | +12.1% | ✗ |
+| 2023-07-07 | $59.65 | Shell, update on the second quarter 2023 results | 2.35 | +1.68 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.3% | -18.4pp | +13.4% | ✗ |
+| 2023-07-14 | $60.68 | Shell, update on the second quarter 2023 results | 2.35 | +1.68 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.2% | -15.9pp | +11.5% | ✗ |
+| 2023-07-21 | $62.97 | Shell, update on the second quarter 2023 results | 2.35 | +1.68 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.4% | -21.7pp | +7.4% | ✗ |
+| 2023-07-28 | $60.94 | Shell Q2 2023 results | 1.55 | +0.61 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.5% | -14.9pp | +10.9% | ✗ |
+| 2023-08-04 | $61.15 | Shell Q2 2023 results | 1.55 | +0.60 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.5% | -17.9pp | +10.6% | ✗ |
+| 2023-08-11 | $62.42 | Shell Q2 2023 results | 1.55 | +0.59 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.2% | -23.7pp | +8.3% | ✗ |
+| 2023-08-18 | $61.20 | Shell Q2 2023 results | 1.55 | +0.60 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.9% | -24.7pp | +10.5% | ✗ |
+| 2023-08-25 | $61.03 | Shell Q2 2023 results | 1.55 | +0.61 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.1% | -19.1pp | +10.8% | ✗ |
+| 2023-09-01 | $62.85 | Shell Q2 2023 results | 1.55 | +0.58 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.4% | -19.7pp | +7.6% | ✗ |
+| 2023-09-08 | $63.20 | Shell Q2 2023 results | 1.55 | +0.57 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.3% | -26.5pp | +7.2% | ✗ |
+| 2023-09-15 | $64.65 | Shell Q2 2023 results | 1.55 | +0.56 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.5% | -32.4pp | +4.9% | ✗ |
+| 2023-09-22 | $64.52 | Shell Q2 2023 results | 1.55 | +0.56 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.7% | -39.5pp | +5.2% | ✗ |
+| 2023-09-29 | $64.38 | Shell Q2 2023 results | 1.55 | +0.56 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.2% | -37.4pp | +5.6% | ✗ |
+| 2023-10-06 | $64.53 | Shell, update on the third quarter 2023 results | 1.55 | +0.56 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.7% | -36.0pp | +5.5% | ✗ |
+| 2023-10-13 | $67.38 | Shell, update on the third quarter 2023 results | 1.55 | +0.53 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.2% | -41.7pp | +1.2% | ✗ |
+| 2023-10-20 | $67.05 | Shell, update on the third quarter 2023 results | 1.55 | +0.53 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.9% | -45.9pp | +1.8% | ✗ |
+| 2023-10-27 | $66.36 | Shell, update on the third quarter 2023 results | 1.55 | +0.54 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.2% | -48.2pp | +3.1% | ✗ |
+| 2023-11-03 | $66.14 | Shell Q3 2023 results | 2.30 | +1.32 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.9% | -39.6pp | +3.7% | ✗ |
+| 2023-11-10 | $65.60 | Shell Q3 2023 results | 2.30 | +1.32 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.2% | -32.7pp | +4.8% | ✗ |
+| 2023-11-17 | $65.87 | Shell Q3 2023 results | 2.30 | +1.32 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.0% | -27.8pp | +4.7% | ✗ |
+| 2023-11-24 | $65.99 | Shell Q3 2023 results | 2.30 | +1.32 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.5% | -30.5pp | +4.7% | ✗ |
+| 2023-12-01 | $65.43 | Shell Q3 2023 results | 2.30 | +1.32 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.2% | -29.1pp | +5.8% | ✗ |
+| 2023-12-08 | $64.14 | Shell Q3 2023 results | 2.30 | +1.34 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.1% | -29.5pp | +8.3% | ✗ |
+| 2023-12-15 | $64.08 | Shell Q3 2023 results | 2.30 | +1.34 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.5% | -26.2pp | +8.6% | ✗ |
+| 2023-12-22 | $65.81 | Shell Q3 2023 results | 2.30 | +1.32 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.8% | -28.8pp | +6.1% | ✗ |
+| 2023-12-29 | $65.80 | Shell Q3 2023 results | 2.30 | +1.32 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.7% | -28.1pp | +6.4% | ✗ |
+| 2024-01-05 | $65.73 | Shell Q3 2023 results | 2.30 | +1.31 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.7% | -27.3pp | +6.8% | ✗ |
+| 2024-01-12 | $63.80 | Shell, update on the fourth quarter 2023 results | 2.30 | +1.33 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.1% | -27.7pp | +10.2% | ✗ |
+| 2024-01-19 | $61.11 | Shell, update on the fourth quarter 2023 results | 2.30 | +1.37 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.7% | -15.7pp | +15.2% | ✗ |
+| 2024-01-26 | $63.17 | Shell, update on the fourth quarter 2023 results | 2.30 | +1.33 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.8% | -20.2pp | +11.7% | ✗ |
+| 2024-02-02 | $63.30 | Shell Q4 2023 results | 1.75 | -0.18 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +28.5% | -15.1pp | +11.8% | ✗ |
+| 2024-02-09 | $63.74 | Shell Q4 2023 results | 1.75 | -0.19 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +30.9% | -10.5pp | +11.4% | ✓ |
+| 2024-02-16 | $63.57 | Shell Q4 2023 results | 1.75 | -0.18 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.7% | -7.7pp | +12.0% | ✓ |
+| 2024-02-23 | $63.93 | Shell Q4 2023 results | 1.75 | -0.20 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +34.0% | -3.2pp | +11.7% | ✓ |
+| 2024-03-01 | $63.56 | Shell Q4 2023 results | 1.75 | -0.18 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +40.3% | +3.8pp | +12.7% | ✓ |
+| 2024-03-08 | $64.32 | Shell Q4 2023 results | 1.75 | -0.20 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +40.5% | +6.3pp | +11.9% | ✓ |
+| 2024-03-15 | $65.86 | Shell Q4 2023 results | 1.75 | -0.24 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +44.4% | +12.0pp | +9.9% | ✓ |
+| 2024-03-22 | $66.92 | Shell Q4 2023 results | 1.75 | -0.26 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +43.6% | +16.4pp | +8.8% | ✗ |
+| 2024-03-28 | $67.04 | Shell Q4 2023 results | 1.75 | -0.26 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +45.9% | +21.9pp | +9.2% | ✗ |
+| 2024-04-05 | $71.29 | Shell, update on the first quarter 2024 results | 1.75 | -0.32 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +38.5% | +9.2pp | +3.2% | ✗ |
+| 2024-04-12 | $72.44 | Shell, update on the first quarter 2024 results | 1.75 | -0.34 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.1% | -0.7pp | +2.4% | ✗ |
+| 2024-04-19 | $72.07 | Shell, update on the first quarter 2024 results | 1.75 | -0.32 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.7% | -16.6pp | +3.6% | ✓ |
+| 2024-04-26 | $73.27 | Shell, update on the first quarter 2024 results | 1.75 | -0.34 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.4% | -13.9pp | +2.6% | ✓ |
+| 2024-05-03 | $72.37 | Shell Q1 2024 results | 2.20 | +0.14 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +30.8% | -13.0pp | +4.5% | ✓ |
+| 2024-05-10 | $74.09 | Shell Q1 2024 results | 2.20 | +0.12 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.0% | -23.4pp | +2.6% | ✓ |
+| 2024-05-17 | $71.92 | Shell Q1 2024 results | 2.20 | +0.15 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.6% | -16.7pp | +6.2% | ✓ |
+| 2024-05-24 | $70.82 | Shell Q1 2024 results | 2.20 | +0.16 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.2% | -14.4pp | +8.5% | ✓ |
+| 2024-05-31 | $72.78 | Shell Q1 2024 results | 2.20 | +0.13 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +23.5% | -22.7pp | +5.9% | ✓ |
+| 2024-06-07 | $69.45 | Shell Q1 2024 results | 2.20 | +0.18 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +31.3% | -9.6pp | +11.6% | ✓ |
+| 2024-06-14 | $69.00 | Shell Q1 2024 results | 2.20 | +0.19 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +32.5% | -6.8pp | +12.7% | ✗ |
+| 2024-06-21 | $69.94 | Shell Q1 2024 results | 2.20 | +0.18 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +20.9% | -18.9pp | +11.4% | ✓ |
+| 2024-06-28 | $72.18 | Shell Q1 2024 results | 2.20 | +0.14 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.0% | -22.6pp | +8.2% | ✓ |
+| 2024-07-05 | $73.25 | Shell, update on the second quarter 2024 results | 2.20 | +0.12 | 2.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.4% | -22.5pp | +6.7% | ✓ |
+| 2024-07-12 | $73.08 | Shell, update on the second quarter 2024 results | 2.20 | +0.12 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.4% | -17.0pp | +7.2% | ✓ |
+| 2024-07-19 | $72.25 | Shell, update on the second quarter 2024 results | 2.20 | +0.14 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.8% | -9.2pp | +8.9% | ✓ |
+| 2024-07-26 | $72.05 | Shell, update on the second quarter 2024 results | 2.20 | +0.14 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +30.7% | -7.8pp | +9.6% | ✓ |
+| 2024-08-02 | $71.68 | Shell Q2 2024 results | 2.65 | +0.93 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.4% | -6.6pp | +10.6% | ✗ |
+| 2024-08-09 | $71.88 | Shell Q2 2024 results | 2.65 | +0.92 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.1% | -16.7pp | +10.8% | ✓ |
+| 2024-08-16 | $72.68 | Shell Q2 2024 results | 2.65 | +0.89 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +32.5% | -10.2pp | +10.1% | ✗ |
+| 2024-08-23 | $72.43 | Shell Q2 2024 results | 2.65 | +0.90 | 2.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.9% | -1.9pp | +11.0% | ✗ |
+| 2024-08-30 | $71.66 | Shell Q2 2024 results | 2.65 | +0.93 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.0% | -4.1pp | +12.7% | ✗ |
+| 2024-09-06 | $66.91 | Shell Q2 2024 results | 2.65 | +1.05 | 1.87x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +47.7% | +2.4pp | +21.3% | ✓ |
+| 2024-09-13 | $67.45 | Shell Q2 2024 results | 2.65 | +1.04 | 1.92x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +52.2% | +13.5pp | +20.9% | ✓ |
+| 2024-09-20 | $68.72 | Shell Q2 2024 results | 2.65 | +1.01 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +46.1% | +9.4pp | +19.4% | ✗ |
+| 2024-09-27 | $66.11 | Shell Q2 2024 results | 2.65 | +1.07 | 1.80x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +53.7% | +16.2pp | +24.8% | ✗ |
+| 2024-10-04 | $68.51 | Shell Q2 2024 results | 2.65 | +1.00 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +49.0% | +12.1pp | +21.1% | ✗ |
+| 2024-10-11 | $68.49 | Shell, update on the third quarter 2024 results | 2.65 | +1.00 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +54.8% | +17.9pp | +21.9% | ✗ |
+| 2024-10-18 | $67.04 | Shell, update on the third quarter 2024 results | 2.65 | +1.04 | 1.88x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +67.8% | +34.7pp | +25.5% | ✗ |
+| 2024-10-25 | $66.85 | Shell, update on the third quarter 2024 results | 2.65 | +1.04 | 1.86x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +70.6% | +36.8pp | +26.8% | ✗ |
+| 2024-11-01 | $67.49 | Shell Q3 2024 results | 2.20 | +0.48 | 1.92x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +69.7% | +34.8pp | +26.5% | ✗ |
+| 2024-11-08 | $67.06 | Shell Q3 2024 results | 2.20 | +0.49 | 1.88x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +56.5% | +31.1pp | +28.1% | ✗ |
+| 2024-11-15 | $65.47 | Shell Q3 2024 results | 2.20 | +0.54 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +60.4% | +29.1pp | +31.9% | ✗ |
+| 2024-11-22 | $66.03 | Shell Q3 2024 results | 2.20 | +0.52 | 1.79x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +50.7% | +32.4pp | +31.4% | ✗ |
+| 2024-11-29 | $64.74 | Shell Q3 2024 results | 2.20 | +0.56 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +56.7% | +33.3pp | +34.6% | ✗ |
+| 2024-12-06 | $63.25 | Shell Q3 2024 results | 2.20 | +0.61 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +64.1% | +41.9pp | +38.5% | ✗ |
+| 2024-12-13 | $63.54 | Shell Q3 2024 results | 2.20 | +0.61 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +55.0% | +35.8pp | +38.6% | ✗ |
+| 2024-12-20 | $60.64 | Shell Q3 2024 results | 2.20 | +0.68 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +64.2% | +38.6pp | +45.9% | ✗ |
+| 2024-12-27 | $61.69 | Shell Q3 2024 results | 2.20 | +0.65 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +43.9% | - |
+| 2025-01-03 | $64.52 | Shell Q3 2024 results | 2.20 | +0.56 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +38.0% | - |
+| 2025-01-10 | $64.94 | Shell, update on the fourth quarter 2024 results | 2.20 | +0.55 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +37.7% | - |
+| 2025-01-17 | $66.72 | Shell, update on the fourth quarter 2024 results | 2.20 | +0.49 | 1.85x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +34.5% | - |
+| 2025-01-24 | $65.39 | Shell, update on the fourth quarter 2024 results | 2.20 | +0.53 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +37.7% | - |
+| 2025-01-31 | $65.85 | Shell Q4 2024 results | 2.65 | +0.63 | 1.09x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +37.2% | - |
+| 2025-02-07 | $65.89 | Shell Q4 2024 results | 2.65 | +0.63 | 1.09x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +37.6% | - |
+| 2025-02-14 | $67.13 | Shell Q4 2024 results | 2.65 | +0.61 | 1.13x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +35.5% | - |
+| 2025-02-21 | $66.70 | Shell Q4 2024 results | 2.65 | +0.61 | 1.12x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +36.7% | - |
+| 2025-02-28 | $67.46 | Shell Q4 2024 results | 2.65 | +0.60 | 1.15x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +35.5% | - |
+| 2025-03-07 | $66.79 | Shell Q4 2024 results | 2.65 | +0.61 | 1.12x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +37.1% | - |
+| 2025-03-14 | $68.77 | Shell Q4 2024 results | 2.65 | +0.58 | 1.20x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +33.3% | - |
+| 2025-03-21 | $71.01 | Shell Q4 2024 results | 2.65 | +0.56 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +29.2% | - |
+| 2025-03-28 | $72.73 | Shell Q4 2024 results | 2.65 | +0.53 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +26.1% | - |
+| 2025-04-04 | $64.13 | Shell Q4 2024 results | 2.65 | +0.67 | 1.02x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +43.0% | - |
+| 2025-04-11 | $62.09 | Shell, update on the first quarter 2025 results | 2.65 | +0.72 | 0.95x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +47.6% | - |
+| 2025-04-17 | $65.04 | Shell, update on the first quarter 2025 results | 2.65 | +0.65 | 1.06x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +41.0% | - |
+| 2025-04-25 | $65.86 | Shell, update on the first quarter 2025 results | 2.65 | +0.63 | 1.09x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +39.4% | - |
+| 2025-05-02 | $66.64 | Shell Q1 2025 results | 2.00 | +0.27 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +37.9% | - |
+| 2025-05-09 | $66.15 | Shell Q1 2025 results | 2.00 | +0.29 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +39.1% | - |
+| 2025-05-16 | $66.62 | Shell Q1 2025 results | 2.00 | +0.27 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +38.5% | - |
+| 2025-05-23 | $66.30 | Shell Q1 2025 results | 2.00 | +0.28 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +39.4% | - |
+| 2025-05-30 | $66.22 | Shell Q1 2025 results | 2.00 | +0.28 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +39.9% | - |
+| 2025-06-06 | $68.02 | Shell Q1 2025 results | 2.00 | +0.21 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +36.6% | - |
+| 2025-06-13 | $72.54 | Shell Q1 2025 results | 2.00 | +0.13 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +28.4% | - |
+| 2025-06-20 | $72.40 | Shell Q1 2025 results | 2.00 | +0.13 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +29.2% | - |
+| 2025-06-27 | $70.98 | Shell Q1 2025 results | 2.00 | +0.16 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +32.6% | - |
+| 2025-07-03 | $71.92 | Shell Q1 2025 results | 2.00 | +0.15 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +31.7% | - |
+| 2025-07-11 | $72.30 | Shell, update on the second quarter 2025 results | 2.00 | +0.13 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +31.8% | - |
+| 2025-07-18 | $70.28 | Shell, update on the second quarter 2025 results | 2.00 | +0.17 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +36.3% | - |
+| 2025-07-25 | $71.99 | Shell, update on the second quarter 2025 results | 2.00 | +0.13 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +33.6% | - |
+| 2025-08-01 | $72.00 | Shell Q2 2025 results | 1.70 | -0.35 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +34.1% | - |
+| 2025-08-08 | $71.65 | Shell Q2 2025 results | 1.70 | -0.34 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +35.3% | - |
+| 2025-08-15 | $71.85 | Shell Q2 2025 results | 1.70 | -0.34 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +35.4% | - |
+| 2025-08-22 | $73.32 | Shell Q2 2025 results | 1.70 | -0.37 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +33.1% | - |
+| 2025-08-29 | $73.88 | Shell Q2 2025 results | 1.70 | -0.38 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +32.6% | - |
+| 2025-09-05 | $71.60 | Shell Q2 2025 results | 1.70 | -0.34 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +37.3% | - |
+| 2025-09-12 | $71.34 | Shell Q2 2025 results | 1.70 | -0.34 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +38.0% | - |
+| 2025-09-19 | $70.79 | Shell Q2 2025 results | 1.70 | -0.32 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +39.3% | - |
+| 2025-09-26 | $73.40 | Shell Q2 2025 results | 1.70 | -0.38 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +34.7% | - |
+| 2025-10-03 | $73.21 | Shell Q2 2025 results | 1.70 | -0.37 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +35.5% | - |
+| 2025-10-10 | $71.42 | Shell, update on the third quarter 2025 results | 1.70 | -0.33 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +39.0% | - |
+| 2025-10-17 | $72.59 | Shell, update on the third quarter 2025 results | 1.70 | -0.36 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +36.1% | - |
+| 2025-10-24 | $75.84 | Shell, update on the third quarter 2025 results | 1.70 | -0.42 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +29.1% | - |
+| 2025-10-31 | $74.92 | Shell Q3 2025 results | 2.20 | +0.28 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +29.1% | - |
+| 2025-11-07 | $75.59 | Shell Q3 2025 results | 2.20 | +0.27 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +26.8% | - |
+| 2025-11-14 | $75.76 | Shell Q3 2025 results | 2.20 | +0.27 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +25.9% | - |
+| 2025-11-21 | $73.27 | Shell Q3 2025 results | 2.20 | +0.31 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +30.2% | - |
+| 2025-11-28 | $73.77 | Shell Q3 2025 results | 2.20 | +0.30 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +29.7% | - |
+| 2025-12-05 | $73.01 | Shell Q3 2025 results | 2.20 | +0.32 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +30.0% | - |
+| 2025-12-12 | $72.33 | Shell Q3 2025 results | 2.20 | +0.33 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +28.4% | - |
+| 2025-12-19 | $72.02 | Shell Q3 2025 results | 2.20 | +0.34 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +33.8% | - |
+| 2025-12-26 | $72.81 | Shell Q3 2025 results | 2.20 | +0.32 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-01-02 | $75.44 | Shell Q3 2025 results | 2.20 | +0.27 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-01-09 | $70.83 | Shell, update on the fourth quarter 2025 results | 2.20 | +0.37 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-01-16 | $74.25 | Shell, update on the fourth quarter 2025 results | 2.20 | +0.29 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-01-23 | $73.75 | Shell, update on the fourth quarter 2025 results | 2.20 | +0.30 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-01-30 | $77.03 | Shell, update on the fourth quarter 2025 results | 2.20 | +0.23 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-02-06 | $75.29 | Shell Q4 2025 results | 2.35 | +0.61 | 1.06x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-02-13 | $78.77 | Shell Q4 2025 results | 2.35 | +0.36 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-02-20 | $79.78 | Shell Q4 2025 results | 2.35 | +0.33 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-02-27 | $83.51 | Shell Q4 2025 results | 2.35 | +0.27 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-03-06 | $84.70 | Shell Q4 2025 results | 2.35 | +0.16 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-03-13 | $89.43 | Shell Q4 2025 results | 2.35 | +0.07 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-03-20 | $90.44 | Shell Q4 2025 results | 2.35 | +0.06 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-03-27 | $92.17 | Shell Q4 2025 results | 2.35 | +0.02 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-04-02 | $93.10 | Shell Q4 2025 results | 2.35 | +0.01 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $92.21 | Shell, update on the first quarter 2026 results | 2.35 | +0.01 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-04-17 | $87.81 | Shell, update on the first quarter 2026 results | 2.35 | +0.07 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-04-24 | $89.13 | Shell, update on the first quarter 2026 results | 2.35 | +0.05 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-05-01 | $88.98 | Shell, update on the first quarter 2026 results | 2.35 | +0.05 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-05-08 | $83.97 | Shell Q1 2026 results | 2.00 | -0.05 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-05-15 | $85.36 | Shell Q1 2026 results | 2.00 | -0.17 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-05-22 | $85.71 | Shell Q1 2026 results | 2.00 | -0.20 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-05-29 | $84.12 | Shell Q1 2026 results | 2.00 | -0.17 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-06-05 | $85.40 | Shell Q1 2026 results | 2.00 | -0.19 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-06-12 | $85.66 | Shell Q1 2026 results | 2.00 | -0.21 | 1.71x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-06-18 | $78.81 | Shell Q1 2026 results | 2.00 | +0.01 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-06-26 | $76.53 | Shell Q1 2026 results | 2.00 | +0.05 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-07-02 | $78.02 | Shell Q1 2026 results | 2.00 | +0.02 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-07-10 | $82.23 | Shell, update on the second quarter 2026 results | 2.00 | -0.05 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-07-17 | $87.32 | Shell, update on the second quarter 2026 results | 2.00 | -0.26 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-07-24 | $88.38 | Shell, update on the second quarter 2026 results | 2.00 | -0.27 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-07-31 | $91.98 | Shell Q2 2026 results | 2.55 | +0.83 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-07 | $88.50 | Shell Q2 2026 results | 2.55 | +0.88 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-14 | $90.47 | Shell Q2 2026 results | 2.55 | +0.86 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-21 | $93.33 | Shell Q2 2026 results | 2.55 | +0.81 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-28 | $90.91 | Shell Q2 2026 results | 2.55 | +0.84 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-04 | $92.95 | Shell Q2 2026 results | 2.55 | +0.81 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-11 | $96.77 | Shell Q2 2026 results | 2.55 | +0.77 | 0.89x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-18 | $94.54 | Shell Q2 2026 results | 2.55 | +0.80 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-25 | $95.78 | Shell Q2 2026 results | 2.55 | +0.78 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-02 | $96.23 | Shell Q2 2026 results | 2.55 | +0.78 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-09 | $100.18 | Shell, update on the third quarter 2026 results | 2.55 | +0.73 | 0.95x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-16 | $106.66 | Shell, update on the third quarter 2026 results | 2.55 | +0.66 | 1.09x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-23 | $108.18 | Shell, update on the third quarter 2026 results | 2.55 | +0.64 | 1.13x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-30 | $108.69 | Shell Q3 2026 results | 2.40 | +0.29 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-06 | $99.09 | Shell Q3 2026 results | 2.40 | +0.46 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-11-13 | $99.08 | Shell Q3 2026 results | 2.40 | +0.46 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-11-20 | $93.58 | Shell Q3 2026 results | 2.40 | +0.54 | 1.05x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $95.47 | Shell Q3 2026 results | 2.40 | +0.51 | 1.10x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $97.87 | Shell Q3 2026 results | 2.40 | +0.48 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-12-11 | $92.55 | Shell Q3 2026 results | 2.40 | +0.56 | 1.03x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $93.62 | Shell Q3 2026 results | 2.40 | +0.54 | 1.05x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
