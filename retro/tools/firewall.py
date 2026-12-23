@@ -6970,6 +6970,8 @@ try:
                             {**base, "kind": "fy_org", "org_pct": [-99, -98]}, {**base, "kind": "fy_org_words", "why": "PLANTED"},
                             {**base, "kind": "fy_sales", "sales_pct": [-99, -98], "for_base": "PLANTED"},
                             {**base, "kind": "op_words", "why": "PLANTED"}]
+            if cutoff > "2018":
+                f["guides"].append({**base, "kind": "withdrawn"})      # (KMB 2018-2021) a later withdrawal of every guided year
         y = max(int(k) for x in f["history_vintages"] if x["published"] < cutoff for k in x["eps_normalized"]) + 1
         q4 = copy.deepcopy(last)
         q4.update(quarter=f"Q4 {y}", fy=y, q=4, fy_actual=dict(
@@ -6981,7 +6983,7 @@ try:
         f["listings"].append({"symbol": "PLANTED", "exchange": "PLANTED", "published": later, "effective": later, "source": last["source"],
                               "note": "PLANTED"})
         # (KMB 2014-2017) a later statement of the spin-off, a later distribution, later theme readings, a later range from continuing operations
-        v["theme_reads"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
+        v["theme_reads"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}
         f["spin_off_updates"].append({"published": later, "source": last["source"], "status": "pending", "text": "PLANTED", "doc": "PLANTED"})
         f["distributions"].append({"effective": later, "yahoo_factor": 9.0, "published": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
         f["guides"] += [dict(g, eps_guide=[0.05, 0.06], basis="continuing") for g in f["guides"] if g["doc"] == "PLANTED" and g.get("basis") == "adjusted"]

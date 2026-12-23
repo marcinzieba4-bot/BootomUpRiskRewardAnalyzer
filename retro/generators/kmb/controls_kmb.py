@@ -5,10 +5,11 @@ changes (a fact that changes nothing is 'inert').
 
     python3 retro/generators/kmb/controls_kmb.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     (2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31;
-     2014-2017: --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31)
+     2014-2017: --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31;
+     2018-2021: --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31)
 
 Each print's net sales are raised 10% with every derived field re-derived (a Q4 print's full-year EPS +$0.01 as well), each vintage's
-last-year EPS and net sales are raised, each guide's numbers moved (EPS +$0.10, a sales range +1 point; words: their text), and each
+last-year EPS and net sales are raised, each guide's numbers moved (EPS +$0.10, a sales range +1 point; words and a withdrawal: their text), and each
 dividend set to $0.99 a quarter; each statement of the spin-off its text, each theme reading its text. The controls run in four processes.
 """
 import argparse
