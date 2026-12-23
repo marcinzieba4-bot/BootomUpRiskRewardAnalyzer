@@ -96609,6 +96609,9 @@ release's own reconciliation, each Q4 release to its 10-K (the Q4 2021 release c
 (200 dates) and the next release's month in the next year (43). `leak_scan --show 9999`: 0 hits in 109,838 pairs (positive control 259 of 259). `forward_refs`: 0. `selftext`: 2 misses in 800 tokens, both the registry's own name GLP1. Controls: 82, none changes an
 earlier date, none inert; the planted print, vintage and later source behave as expected. Models of each vintage were read by eye for sentences about later filings.
 
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time in each of four full copies of the checkout): 0 files changed and 0 models hold planted text at all 30 cutoffs above, from 731 dates before 2022-01-01 to all
+990 before 2026-12-19. The plants gain a later operating margin level and later weight-loss drug words.
+
 **Judgement calls that could carry hindsight.** The session knew the later prints, the share price into 2026 and how the weight-loss drugs spread.
 - **2020 kept as a normal year** (62 classes): the rule and the previous range's decision, but the largest lever after the P/E window. Without it many FAIR dates are CHEAP.
 - **EPS without one-off items** (50 classes against reported figures): the rule since 1998. The company chooses the items, and restructuring recurs in 2023, 2024 and 2025.
