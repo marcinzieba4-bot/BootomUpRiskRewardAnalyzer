@@ -5162,6 +5162,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   test and returns (41 classes: 35 CHEAP, 6 FAIR if it stayed out). RICH on all 208 dates, AVOID on all. Exploration on the successful-effort method from 2016.
   ENERGY_TRANSITION is on the watch list from 2015-12-18; ECOMMERCE and STREAMING are out of scope. The builder stops when an excluded year would leave the ten. Next: EV,
   CRYPTO and the energy transition's market-pricing date.
+  2018-2021 (209 dates, 2018-01-05 to 2021-12-30, none refused; `gen_eni_2018.py`): FY2019 (€0.04, special items above the profit) and FY2020 (a loss with and without them) are excluded, so FY2018's €1.15 anchors
+  2019-03-15 to the end of 2021. FY2015 stays out: two rows of the 20-F for FY2017 would leave a derived €0.01 (59 classes). RICH 143, CHEAP 53, FAIR 13; CHEAP from 2021-02-19, on sales growth of up to +99.8% in BASE from
+  2021-07-30 (an artefact of the no-guide rule). Refining throughputs of Q1 and Q2 2020 are the releases' comparison without ADNOC Refining (14 classes). From 2020-07-31 the dividend is the €0.36 floor, from 2021-07-30 €0.86, each
+  stated by a release. EV is on the watch list from 2020-01-03, CRYPTO out of scope, ENERGY_TRANSITION not re-filed. From FY2024 an excluded year leaves the ten: the builder stops there.
 <!-- ENI notes end -->
 <!-- SHEL notes start -->
   SHEL (in progress)
