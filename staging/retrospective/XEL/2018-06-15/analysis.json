@@ -1,0 +1,310 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "XEL",
+ "company": "Xcel Energy Inc.",
+ "as_of": "2018-06-15",
+ "price_date": "2018-06-15",
+ "price": 43.33,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric and gas utility signals with Xcel Energy's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Xcel Energy Inc. is a public utility holding company. Xcel Energy’s operations included the activity of four utility subsidiaries that serve electric and natural gas customers in eight states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2017 10-K's own words; no FY2006-FY2017 10-K uses the word cyclical, so DURABLE); no live disruption theme's scope names an electric and gas utility (OFFSHORE (live from 2004-11-05) is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', and the FY17 vintage's 10-K contains no 'offshore'; read on that 10-K: CLOUD (live from 2012-10-30): out of scope: its scope names on-premise IT, and the FY2017 10-K's only 'cloud' words are 'cloud cover' in a weather note ('Extreme weather variations, windchill and cloud cover may not be reflected in weather-normalized and actual growth (decline) estimates.'); ECOMMERCE (live from 2015-01-01): out of scope: its scope names physical retail, malls, grocery and distribution, and the FY2017 10-K contains no e-commerce words; STREAMING (live from 2015-08-04): out of scope: its scope names linear TV and pay-TV, and the FY2017 10-K contains no streaming words; ENERGY_TRANSITION (live from 2015-12-12): out of scope: its scope names oil, gas and coal reserves and refining, and the FY2017 10-K names no reserves, mine or refinery of the company's own (it buys the coal and natural gas its plants and customers use); its risk factor 'We are subject to physical and financial risks associated with climate change and other weather, natural disaster and resource depletion impacts.' is a cost and weather risk of its own utilities (text only)), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Xcel Energy Inc. is a public utility holding company. Xcel Energy’s operations included the activity of four utility subsidiaries that serve electric and natural gas customers in eight states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2017 10-K's own words; no FY2006-FY2017 10-K uses the word cyclical, so DURABLE); no live disruption theme's scope names an electric and gas utility (OFFSHORE (live from 2004-11-05) is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', and the FY17 vintage's 10-K contains no 'offshore'; read on that 10-K: CLOUD (live from 2012-10-30): out of scope: its scope names on-premise IT, and the FY2017 10-K's only 'cloud' words are 'cloud cover' in a weather note ('Extreme weather variations, windchill and cloud cover may not be reflected in weather-normalized and actual growth (decline) estimates.'); ECOMMERCE (live from 2015-01-01): out of scope: its scope names physical retail, malls, grocery and distribution, and the FY2017 10-K contains no e-commerce words; STREAMING (live from 2015-08-04): out of scope: its scope names linear TV and pay-TV, and the FY2017 10-K contains no streaming words; ENERGY_TRANSITION (live from 2015-12-12): out of scope: its scope names oil, gas and coal reserves and refining, and the FY2017 10-K names no reserves, mine or refinery of the company's own (it buys the coal and natural gas its plants and customers use); its risk factor 'We are subject to physical and financial risks associated with climate change and other weather, natural disaster and resource depletion impacts.' is a cost and weather risk of its own utilities (text only)), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.36x; +38% to EPP floor; model-vs-market gap -1.17; conservative 2yr -9%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.36,
+  "ratio_b_fmt": "3.36x",
+  "epp": 31.46,
+  "epp_gap_pct": 37.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.65,
+  "sca": -0.045,
+  "adj_composite": 2.605,
+  "market_composite": 3.77,
+  "adj_gap": -1.17,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -9.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.42,
+    "pe": 12.9,
+    "price": 31,
+    "desc": "EPS +0.0%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.35,
+    "pe": 15.0,
+    "price": 35,
+    "desc": "EPS -1.4%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.68,
+    "pe": 17.4,
+    "price": 47,
+    "desc": "EPS +5.3%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.77,
+    "pe": 19.3,
+    "price": 53,
+    "desc": "EPS +7.1%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.36,
+   "epp_gap_pct": 37.7,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.08,
+   "epp_gap_pct": 37.7,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -9.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 37.7,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.43,
+   "epp_gap_pct": 37.7,
+   "adj_gap": -1.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 7.98,
+   "epp_gap_pct": 37.7,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.36,
+   "epp_gap_pct": 37.7,
+   "adj_gap": -0.87,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.36,
+   "epp_gap_pct": 11.9,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.36,
+   "epp_gap_pct": 37.7,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "XEL (retrospective, 2018-06-15) ✕ AVOID — Ratio B 3.36x (28.5% downside to Bear $31 / +8.5% upside to Bull $47) | Adj composite 2.60 vs market 3.77: gap -1.17 [OVERVALUED] | +38% above the EPP floor $31 (13x FY18E $2.42) | Conservative 2-yr case: -9.0% total (-4.5%/yr) | At 17.9x FY18E the 15% hurdle price $57 sits above the BULL case; retail electric sales +2.7% and operating margin -43.0bp in Q1 2018, forward revenues +0.2% (no FY18 revenue guide, Q1 2018 revenue growth (the release's income statement)); no live theme in the registry covers an electric and gas utility holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "XE83",
+   "published": "2018-02-26",
+   "filed": "accepted 2018-02-23 16:43 ET, after the close: counts from 2018-02-26",
+   "title": "Xcel Energy Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290318000009/0000072903-18-000009.txt",
+   "supports": "history vintage FY2017 (selected data, statement of income, cash flows); the 'why'"
+  },
+  {
+   "id": "XE12",
+   "published": "2009-01-29",
+   "filed": "accepted 2009-01-29 08:30 ET, before the open",
+   "title": "Xcel Energy 2008 year end earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000110465909004826/0001104659-09-004826.txt",
+   "supports": "the Q4 2008 print; FY2008's ongoing EPS ($1.45)"
+  },
+  {
+   "id": "XE26",
+   "published": "2010-01-28",
+   "filed": "accepted 2010-01-28 06:59 ET, before the open",
+   "title": "Xcel Energy Q4 2009 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000110465910003411/0001104659-10-003411.txt",
+   "supports": "the Q4 2009 print"
+  },
+  {
+   "id": "XE30",
+   "published": "2011-01-27",
+   "filed": "accepted 2011-01-27 07:00 ET, before the open",
+   "title": "Xcel Energy Q4 2010 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000114036111004327/0001140361-11-004327.txt",
+   "supports": "the Q4 2010 print"
+  },
+  {
+   "id": "XE34",
+   "published": "2012-02-02",
+   "filed": "accepted 2012-02-02 07:08 ET, before the open",
+   "title": "Xcel Energy Q4 2011 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000114036112004868/0001140361-12-004868.txt",
+   "supports": "the Q4 2011 print"
+  },
+  {
+   "id": "XE38",
+   "published": "2013-01-31",
+   "filed": "accepted 2013-01-31 07:00 ET, before the open",
+   "title": "Xcel Energy Q4 2012 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000114036113003829/0001140361-13-003829.txt",
+   "supports": "the Q4 2012 print"
+  },
+  {
+   "id": "XE45",
+   "published": "2013-02-25",
+   "filed": "accepted 2013-02-22 16:14 ET, after the close: counts from 2013-02-25",
+   "title": "Xcel Energy Inc. FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000114036113008903/0001140361-13-008903.txt",
+   "supports": "history vintage FY2012 (selected data, statement of income, cash flows); the 'why'"
+  },
+  {
+   "id": "XE46",
+   "published": "2014-01-30",
+   "filed": "accepted 2014-01-29 19:42 ET, after the close: counts from 2014-01-30",
+   "title": "Xcel Energy Q4 2013 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290314000004/0000072903-14-000004.txt",
+   "supports": "the Q4 2013 print"
+  },
+  {
+   "id": "XE50",
+   "published": "2015-01-29",
+   "filed": "accepted 2015-01-28 17:50 ET, after the close: counts from 2015-01-29",
+   "title": "Xcel Energy Q4 2014 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290315000006/0000072903-15-000006.txt",
+   "supports": "the Q4 2014 print"
+  },
+  {
+   "id": "XE54",
+   "published": "2016-01-28",
+   "filed": "accepted 2016-01-27 17:43 ET, after the close: counts from 2016-01-28",
+   "title": "Xcel Energy Q4 2015 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290316000115/0000072903-16-000115.txt",
+   "supports": "the Q4 2015 print"
+  },
+  {
+   "id": "XE58",
+   "published": "2017-02-02",
+   "filed": "accepted 2017-02-01 17:51 ET, after the close: counts from 2017-02-02",
+   "title": "Xcel Energy Q4 2016 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290317000003/0000072903-17-000003.txt",
+   "supports": "the Q4 2016 print"
+  },
+  {
+   "id": "XE62",
+   "published": "2014-02-24",
+   "filed": "accepted 2014-02-21 16:07 ET, after the close: counts from 2014-02-24",
+   "title": "Xcel Energy Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290314000009/0000072903-14-000009.txt",
+   "supports": "history vintage FY2013 (selected data, statement of income, cash flows); the 'why'"
+  },
+  {
+   "id": "XE63",
+   "published": "2015-02-23",
+   "filed": "accepted 2015-02-20 16:02 ET, after the close: counts from 2015-02-23",
+   "title": "Xcel Energy Inc. FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290315000011/0000072903-15-000011.txt",
+   "supports": "history vintage FY2014 (selected data, statement of income, cash flows); the 'why'"
+  },
+  {
+   "id": "XE64",
+   "published": "2016-02-19",
+   "filed": "accepted 2016-02-19 15:17 ET, during the session",
+   "title": "Xcel Energy Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290316000123/0000072903-16-000123.txt",
+   "supports": "history vintage FY2015 (selected data, statement of income, cash flows); the 'why'"
+  },
+  {
+   "id": "XE65",
+   "published": "2017-02-24",
+   "filed": "accepted 2017-02-24 14:47 ET, during the session",
+   "title": "Xcel Energy Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290317000008/0000072903-17-000008.txt",
+   "supports": "history vintage FY2016 (selected data, statement of income, cash flows); the 'why'"
+  },
+  {
+   "id": "XE67",
+   "published": "2018-02-07",
+   "filed": "accepted 2018-02-06 18:44 ET, after the close: counts from 2018-02-07",
+   "title": "Xcel Energy Q4 2017 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290318000006/0000072903-18-000006.txt",
+   "supports": "the Q4 2017 print"
+  },
+  {
+   "id": "XE68",
+   "published": "2018-04-26",
+   "filed": "accepted 2018-04-25 17:48 ET, after the close: counts from 2018-04-26",
+   "title": "Xcel Energy Q1 2018 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290318000014/0000072903-18-000014.txt",
+   "supports": "the Q1 2018 print"
+  },
+  {
+   "id": "XE66",
+   "published": "2017-12-19",
+   "filed": "accepted 2017-12-19 07:52 ET, before the open",
+   "title": "Xcel Energy Inc. 8-K (Item 3.01): transfer of the listing to Nasdaq",
+   "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290317000072/0000072903-17-000072.txt",
+   "supports": "the listing"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-06-15",
+   "title": "Yahoo Finance daily prices, Xcel Energy Inc. common stock (Nasdaq: XEL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/XEL/history",
+   "supports": "close $43.33 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2008-06-16"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
