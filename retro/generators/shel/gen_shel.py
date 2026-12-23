@@ -378,7 +378,7 @@ for q, sid, acc, dsid, dacc in PRINT_SPEC:
     if q == "Q3 2009":
         assert row(PDIV[q], r"RDS A ADRs \(US\$\)", 1) == [rate]
     DIVIDENDS.append({"published": pub(dsid), "source": dsid, "quarterly": rate,
-                      "note": f"${dq.group(3)} per ordinary share, ${rate:.2f} per ADR, for the {q[:2]} {fy} quarter ({q} interim dividend announcement)"})
+                      "note": f"${dq.group(3)} per ordinary share, ${rate:.2f} per ADR for {q} (interim dividend announcement of the same day as the results)"})
     P = {"quarter": q, "fy": fy, "q": nq, "published": pubd, "source": sid, "release": f"{MONTH[d.month]} {d.day}",
          "release_time": f"announced {relday}; 6-K accepted {filed.split(' ', 1)[1]}", "period_end": f"{fy}-{y_end}",
          "raw": {"rev_m": rev[0], "rev_prior_m": rev[1], "pretax_m": pre[0], "pretax_prior_m": pre[1], "oe_kbd": prod[0], "oe_prior_kbd": prod[1],
@@ -587,8 +587,9 @@ for v, h in zip((2006, 2007, 2008), VINTAGES):
     prev = [x for x in DIVIDENDS if x["published"] <= h["published"]]
     if prev:
         h["dividend_annual"], h["dividend_note"], h["dividend_published"] = round(prev[-1]["quarterly"] * 4, 2), prev[-1]["note"], prev[-1]["published"]
-    else:                  # no model reaches it: the first declaration (2007-07-26) precedes every built date
-        h["dividend_annual"], h["dividend_note"], h["dividend_published"] = round(DIVIDENDS[0]["quarterly"] * 4, 2), DIVIDENDS[0]["note"], DIVIDENDS[0]["published"]
+    else:                  # before the first declaration in the sheet: the annual report's own table of dividends per ADR
+        d06 = row(P20[2006], r"Royal Dutch Shell Class A shares \(\$\)", 4)
+        h["dividend_annual"], h["dividend_note"], h["dividend_published"] = round(d06[3] * 4, 2), f"${d06[3]:.2f} per ADR for Q4 2006 (FY2006 20-F)", h["published"]
 
 used = {x for h in VINTAGES for x in h["sources"]} | {p["source"] for p in PRINTS} | {d["source"] for d in DIVIDENDS} | {"RS30"}
 assert used == set(SOURCES), used ^ set(SOURCES)

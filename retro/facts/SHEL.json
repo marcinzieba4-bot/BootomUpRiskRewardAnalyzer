@@ -331,9 +331,9 @@
     ]
    ],
    "groups_basis": "FY06 revenue from third parties by segment (FY2006 20-F; corporate not shown)",
-   "dividend_annual": 2.88,
-   "dividend_note": "$0.36 per ordinary share, $0.72 per ADR, for the Q2 2007 quarter (Q2 2007 interim dividend announcement)",
-   "dividend_published": "2007-07-26"
+   "dividend_annual": 2.6,
+   "dividend_note": "$0.65 per ADR for Q4 2006 (FY2006 20-F)",
+   "dividend_published": "2007-03-13"
   },
   {
    "published": "2008-03-17",
@@ -462,7 +462,7 @@
    ],
    "groups_basis": "FY07 revenue from third parties by segment (FY2007 20-F; corporate not shown)",
    "dividend_annual": 2.88,
-   "dividend_note": "$0.36 per ordinary share, $0.72 per ADR, for the Q4 2007 quarter (Q4 2007 interim dividend announcement)",
+   "dividend_note": "$0.36 per ordinary share, $0.72 per ADR for Q4 2007 (interim dividend announcement of the same day as the results)",
    "dividend_published": "2008-01-31"
   },
   {
@@ -597,7 +597,7 @@
    ],
    "groups_basis": "FY08 revenue from third parties by segment (FY2008 20-F; corporate not shown)",
    "dividend_annual": 3.2,
-   "dividend_note": "$0.40 per ordinary share, $0.80 per ADR, for the Q4 2008 quarter (Q4 2008 interim dividend announcement)",
+   "dividend_note": "$0.40 per ordinary share, $0.80 per ADR for Q4 2008 (interim dividend announcement of the same day as the results)",
    "dividend_published": "2009-01-29"
   }
  ],
@@ -1077,61 +1077,61 @@
    "published": "2007-07-26",
    "source": "RS8",
    "quarterly": 0.72,
-   "note": "$0.36 per ordinary share, $0.72 per ADR, for the Q2 2007 quarter (Q2 2007 interim dividend announcement)"
+   "note": "$0.36 per ordinary share, $0.72 per ADR for Q2 2007 (interim dividend announcement of the same day as the results)"
   },
   {
    "published": "2007-10-25",
    "source": "RS21",
    "quarterly": 0.72,
-   "note": "$0.36 per ordinary share, $0.72 per ADR, for the Q3 2007 quarter (Q3 2007 interim dividend announcement)"
+   "note": "$0.36 per ordinary share, $0.72 per ADR for Q3 2007 (interim dividend announcement of the same day as the results)"
   },
   {
    "published": "2008-01-31",
    "source": "RS11",
    "quarterly": 0.72,
-   "note": "$0.36 per ordinary share, $0.72 per ADR, for the Q4 2007 quarter (Q4 2007 interim dividend announcement)"
+   "note": "$0.36 per ordinary share, $0.72 per ADR for Q4 2007 (interim dividend announcement of the same day as the results)"
   },
   {
    "published": "2008-04-29",
    "source": "RS14",
    "quarterly": 0.8,
-   "note": "$0.40 per ordinary share, $0.80 per ADR, for the Q1 2008 quarter (Q1 2008 interim dividend announcement)"
+   "note": "$0.40 per ordinary share, $0.80 per ADR for Q1 2008 (interim dividend announcement of the same day as the results)"
   },
   {
    "published": "2008-07-31",
    "source": "RS22",
    "quarterly": 0.8,
-   "note": "$0.40 per ordinary share, $0.80 per ADR, for the Q2 2008 quarter (Q2 2008 interim dividend announcement)"
+   "note": "$0.40 per ordinary share, $0.80 per ADR for Q2 2008 (interim dividend announcement of the same day as the results)"
   },
   {
    "published": "2008-10-30",
    "source": "RS23",
    "quarterly": 0.8,
-   "note": "$0.40 per ordinary share, $0.80 per ADR, for the Q3 2008 quarter (Q3 2008 interim dividend announcement)"
+   "note": "$0.40 per ordinary share, $0.80 per ADR for Q3 2008 (interim dividend announcement of the same day as the results)"
   },
   {
    "published": "2009-01-29",
    "source": "RS18",
    "quarterly": 0.8,
-   "note": "$0.40 per ordinary share, $0.80 per ADR, for the Q4 2008 quarter (Q4 2008 interim dividend announcement)"
+   "note": "$0.40 per ordinary share, $0.80 per ADR for Q4 2008 (interim dividend announcement of the same day as the results)"
   },
   {
    "published": "2009-04-29",
    "source": "RS25",
    "quarterly": 0.84,
-   "note": "$0.42 per ordinary share, $0.84 per ADR, for the Q1 2009 quarter (Q1 2009 interim dividend announcement)"
+   "note": "$0.42 per ordinary share, $0.84 per ADR for Q1 2009 (interim dividend announcement of the same day as the results)"
   },
   {
    "published": "2009-07-30",
    "source": "RS27",
    "quarterly": 0.84,
-   "note": "$0.42 per ordinary share, $0.84 per ADR, for the Q2 2009 quarter (Q2 2009 interim dividend announcement)"
+   "note": "$0.42 per ordinary share, $0.84 per ADR for Q2 2009 (interim dividend announcement of the same day as the results)"
   },
   {
    "published": "2009-10-29",
    "source": "RS29",
    "quarterly": 0.84,
-   "note": "$0.42 per ordinary share, $0.84 per ADR, for the Q3 2009 quarter (Q3 2009 interim dividend announcement)"
+   "note": "$0.42 per ordinary share, $0.84 per ADR for Q3 2009 (interim dividend announcement of the same day as the results)"
   }
  ],
  "splits": [],

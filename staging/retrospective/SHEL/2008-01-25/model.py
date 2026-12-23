@@ -132,7 +132,7 @@ FY_E, FY_E_S, FY_H, FY_PREV = 'FY2007E', 'FY07E', 'FY2009E', 'FY06'
 PREV_FY_MARGIN = 14.0   # pre-tax margin, FY06 income before taxation $44,628M / revenue $318,845M (FY2006 20-F)
 CHECK_PRETAX_MARGIN = 14.0   # the same, for the EPS check
 TAX_RATE      = 0.4104   # FY06 effective rate: taxation $18,317M / income before taxation $44,628M (FY2006 20-F)
-CONS_DIVIDEND = 2.88   # $0.36 per ordinary share, $0.72 per ADR, for the Q3 2007 quarter (Q3 2007 interim dividend announcement)
+CONS_DIVIDEND = 2.88   # $0.36 per ordinary share, $0.72 per ADR for Q3 2007 (interim dividend announcement of the same day as the results)
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Pre-tax margin change'
 
