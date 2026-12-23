@@ -4656,7 +4656,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   `completed_deals` replaces the pending text at the close. EV and CRYPTO are out of scope. All 209 dates RICH and AVOID; FY2018 at GAAP moves 47 classes, 2019 against Praxair alone 40, the adjusted EPS throughout 2.
 <!-- LIN notes end -->
 <!-- PPG notes start -->
-  PPG (PPG Industries, Inc., NYSE: PPG, CIK 79879), the hundred-and-fifteenth ticker, sits in `staging/retrospective/PPG` (2008-01-04 to 2017-12-29, 523 dates), a full-data batch: the JNJ machinery with SHW's
+  PPG (PPG Industries, Inc., NYSE: PPG, CIK 79879), the hundred-and-fifteenth ticker, sits in `staging/retrospective/PPG` (2008-01-04 to 2021-12-31, 732 dates), a full-data batch: the JNJ machinery with SHW's
   signal set and weights (`build_ppg.py`, `ppg_engine.py.tmpl`, `retro/generators/ppg/`). Yahoo's prices are doubled (the split of 2015-06-15); dates from that split are refused until it has a record.
   EPS is diluted before accounting changes: the company's figures excluding charges in 1998-2002 (2002 is a GAAP loss after the asbestos charge), GAAP from 2003, as the adjusted EPS also removes the asbestos
   settlement's yearly change in value. The automotive glass business leaves continuing operations in Q3 2007 and returns in Q2 2008: each year as the latest public filing reports it (`history_restatements`
@@ -4675,6 +4675,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   glass leave with the releases of Q1 2014, Q3 2016 and Q2 2017; the last year's EPS stands until a full year is printed without them. No optical segment from Q1 2014: that signal is n/r and scores BASE.
   RICH 109, FAIR 97, CHEAP 3; the 2007-2008 seam is the largest call (198 classes if the years before 2008 were dropped), then GAAP EPS (66). ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope.
   Next range: `gen_ppg_2018.py`; the FY2017 10-K drops 2007 and so the seam; test FY2017's one-offs on the Q4 2017 release; `theme_reads` for EV and CRYPTO (2020).
+  2018-2021 (209 dates, `gen_ppg_2018.py`, PP98-PP129): the restated FY2017 10-K/A (2018-06-28) is a vintage of its own, `print_revisions` puts the Q1 2018 10-Q's figures over the release's from that day and
+  `notices` shows the 8-K of 2018-05-10; earlier dates keep the figures as first published (0 classes). First fiscal-year `guides`: constant-currency sales for 2019 and 2020, an EPS range for 2019, net sales
+  for Q3 2021, withdrawn on 2020-04-28 and 2021-09-07. The 2021 adjusted EPS leaves out amortization, which recurs, so FY20's $5.70 stands all year (17 classes). The 2007-2008 seam left with the FY2017 10-K
+  (119 classes, toward CHEAP). CHEAP 135, RICH 58, FAIR 16. EV and CRYPTO out of scope. Next range: `gen_ppg_2022.py`; decide 2021's EPS basis on the Q4 2021 release; `theme_reads` for GENAI and GLP1.
 <!-- PPG notes end -->
 <!-- ECL notes start -->
   ECL (Ecolab Inc., NYSE: ECL, CIK 31462; the hundred-and-sixteenth ticker), 2008-2009: 105 weekly dates, 2008-01-04 to 2009-12-31, none refused. Own fact sheet (`gen_ecl.py`), builder (the

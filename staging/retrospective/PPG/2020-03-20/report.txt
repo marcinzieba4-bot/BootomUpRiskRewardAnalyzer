@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PPG  ·  PPG Industries, Inc.  ·  $79.72  ·  RETROSPECTIVE as of 2020-03-20
+  Signal: ◉ BUY   Ratio B: 0.01x   Adj gap: +1.62  [UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2020-03-20; latest print Q4 2019 (Jan 16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Performance Coatings      $     9.2  $   9.2  $   9.9      +0.0      +0.7
+    -0.6% revenues in FY19
+  Industrial Coatings       $     6.2  $   6.2  $   6.7      +0.0      +0.5
+    -2.8% revenues in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    15.4  $  15.4  $  16.6      +0.0      +1.2
+  FY2020E = FY19 $15.15B × (1 + 2.0%: FY20 sales guide midpoint); split pro rata to FY19 net sales by reportable segment (FY2019 10-K, segment results)
+  Q4 2019 (Jan 16): sales $3.67B +0.7%; coatings +0.7%; optical and specialty n/r (no such segment); gross margin 42.51% (+253.8bp);
+  pre-tax margin 10.84% (+145.6bp); EPS $1.23 vs $1.07
+  Segments: coatings segments $2,183M + $1,489M against $2,140M + $1,505M (the release's segment table); GAAP diluted EPS from continuing operations $1.23 against $1.07; the company's adjusted $1.31 against $1.15 (shown only)
+  FY20 guides: EPS growth excluding currency, shown only ('Adjusted earnings per share growth of 4% to 9%, excluding currency translation impacts', Q4 2019 release); net sales growth of 1-3% in constant currencies (Q4 2019 release); Q1 2020 EPS $1.32-1.42 (from continuing operations; Q4 2019 release, 'first quarter earnings per diluted share from continuing operations of $1.32 to $1.42'; a quarter's range, shown only)
+
+  FY2020E EPS check:  $15.4B × 11.0% pre-tax × (1−23.6%) ÷ 0.239B  =  $5.41  (FY2020E: the year's EPS guide is a growth rate excluding currency, no dollar range, FY19's $6.22 stands)
+  FY2022E BEAR check: $15.4B × 11.0% ÷ 0.221B  =  $5.84  (scenario $4.56)
+  FY2022E BULL check: $16.6B × 11.4% ÷ 0.221B  =  $6.52  (scenario $8.39)
+  Every 1pp of pre-tax margin ≈ $0.49 EPS ≈ $10/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Coatings sales growth              -19.0%   ≥-5.0%    ≥8.0%   ≥17.0%     +0.7%  ◦ BASE  ██░░
+  Gross margin change               -220.0bp  ≥-110.0bp  ≥-10.0bp  ≥50.0bp  +253.8bp  ★ XBULL  ████
+  Net sales growth                   -16.0%   ≥-5.0%    ≥5.0%    ≥9.0%     +0.7%  ◦ BASE  ██░░
+  Optical & specialty sales growth   -18.0%   ≥-7.0%    ≥3.0%   ≥18.0%       n/r  ◦ BASE  ██░░
+  Pre-tax margin change             -1620.0bp  ≥-850.0bp  ≥-80.0bp  ≥1000.0bp  +145.6bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.55 / 4.00
+  Market composite:   1.35 / 4.00  (back-solved from $80 + 15% hurdle)
+  SCA adjustment:    +0.22  ·  EPP-distance adj +0.20  →  Adj composite 2.97  →  Gap +1.62  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 net sales -1.5% (coatings -1.5%), Performance Coatings 60% of sales; Q4 gross margin 42.51% (+253.8bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 12.8x FY20E vs a 19.6x 10-yr median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: FY20 sales guide, constant currencies +1-3% vs a 3.3% 9-yr median  (-0.13 × 20%  =  -0.026)
+    +  FY19 year-end cash and cash equivalents $1.22B, FY19 free cash flow $1.67B, dividend $2.04 a year, purchase of treasury stock $325M in FY19 (FY2019 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Coatings sales growth                +0.7%    -19.0%  -19.7%  Automotive, industrial and paint volu…
+  Gross margin change               +253.8bp  -220.0bp  -473.8bp  Raw materials and energy outrun prices
+  Net sales growth                     +0.7%    -16.0%  -16.7%  Volumes and currency fall together
+  Optical & specialty sales growth       n/r    -18.0%     n/r  No segment reports it now: BASE
+  Pre-tax margin change             +145.6bp  -1620.0bp  -1765.6bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$100  (model)  /  $78 (defined)
+  Bear probability (proxy model):  8.4%
+
+  KEY TRIGGER: Coatings sales growth went from +0.2% (Q3 2019) to +0.7% (Q4 2019);
+  the bear case needs coatings demand losses that prices
+  and the cost base no longer absorb. Lower volumes in automotive, construction and general industrial markets drive the
+  decline; the bear needs prices, acquisitions and cost cuts to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.22  (FY2020E: the year's EPS guide is a growth rate excluding currency, no dollar range, FY19's $6.22 stands)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2010 18.7x, 2011 14.1x, 2012 20.2x, 2013 20.6x, 2014 23.1x, 2015 15.9x, 2016 15.8x, 2017 16.3x, 2018 16.1x, 2019 15.8x, 2020 11.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $100/share
+  Current $80 vs Updated EPP $100:  -20%  ✓ BELOW panic floor — deep-value zone
+  Bear $78 vs Updated EPP $100:  -22%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Coatings sales growth                       -5.0       -5.7   BASE floor (vs +1 now)
+  Gross margin change                       -110.0     -363.8   BASE floor (vs +254 now)
+  Net sales growth                            -5.0       -5.7   BASE floor (vs +1 now)
+  Optical & specialty sales growth            -7.0        n/r   BASE floor (not reported now)
+  Pre-tax margin change                     -850.0     -995.6   BASE floor (vs +146 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.22 × (1+3.8%)² = $6.70
+  At 19x P/E (conservative):  $127/share
+  + Cumul. dividends (2yr):  +$4.20/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $127  (▲47 from $80)
+  Conservative total return:  +65% over 2yr  = +32%/yr
+
+  At 12.8x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2022E EPS of $3.97,
+  i.e. -20.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $69.77  –  $134.36  (at 15th pct of range)
+  Annual dividend:      $2.04/share  (yield 2.6%)
+  Realized vol (1yr):   31% annualized
+  Beta vs broad market: 0.84
+  1-sigma range (1yr):  $55  –  $105  ($80 ± 31%)
+  2-sigma range (1yr):  $30  –  $129
+  ────────────────────────────────────────────────────────────
+  Bear $78 requires:  ~0.1σ price move  (within normal vol range)
+  A coatings company with a 0.8 beta: the stock is +9% off its March
+  low while coatings sales growth went from +0.2% (Q3 2019) to +0.7% (Q4 2019).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.56  17.1x  $     78     8.4%     65.1%   -56.7pp  EPS -14.3%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        6.96  19.6x  $    136    29.3%     26.0%    +3.2pp  EPS +5.8%/yr (FY20 guide + margin + buyback); P/E at its 10-yr median
+  BULL        8.39  23.6x  $    198    52.4%      7.5%   +45.0pp  EPS +16.2%/yr (FY10-FY19 CAGR); P/E holds its 75th pct
+  XBULL      11.37  26.4x  $    300     9.9%      1.4%    +8.5pp  EPS +35.2%/yr (best 2-yr run FY10-FY19); P/E at its 90th pct
+
+  Proxy EV (2yr): $180  /  Market EV: $105  /  Current: $80
+  Conservative EV (2yr, ④): $127 + $4.20 divs = $131 total value
+  Downside (→ Bear $78): 2.2%   Upside (→ Bull $198): 148.4%   Ratio B 0.01x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $80 the market needs $105 in two years —
+  at or below the BASE case. That is a market composite of 1.35 against a model
+  read of 2.97: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.01x     -20%    +1.62  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.02x     -20%    +1.96  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.06x     -20%    +1.46  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.00x     -20%    +1.67  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.03x     -20%    +1.57  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.01x     -20%    +1.92  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.01x     -33%    +1.62  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.01x     -20%    +1.97  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2020 print (mid-April) — the next read on coatings sales (+0.7% now) and demand
+  (2) Gross margin — +253.8bp in Q4 2019: raw materials and energy against prices, what must hold if coatings volumes do not
+  (3) Q1 2020 EPS range $1.32-1.42 (Q4 2019 release; from continuing operations)
+  (4) Pre-tax margin — 10.84% in Q4 2019 (+145.6bp): where restructuring, acquisition and asbestos charges land
+  (5) Capital return at 13x — purchase of treasury stock $325M in FY19 (FY2019 10-K, statement of cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $100  |  ADD below ~$116  |  TRIM above $198
+════════════════════════════════════════════════════════════════════════
+

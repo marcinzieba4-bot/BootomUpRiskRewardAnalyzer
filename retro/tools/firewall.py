@@ -113,6 +113,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 PPG          # PPG 2010-2013: also a planted later currency wording and optical-only print
     python3 retro/tools/firewall.py 2018-01-01 PPG          # PPG 2014-2017: also a planted later split ratio, vintage years dated before the split,
                                                             # and a print without a Glass segment
+    python3 retro/tools/firewall.py 2022-01-01 PPG          # PPG 2018-2021: also planted guides, a withdrawal, revised prints and notices
     python3 retro/tools/firewall.py 2009-01-01 AMD          # the AMD series (Advanced Micro Devices, Inc.) in staging/retrospective (retro/README.md, "AMD")
     python3 retro/tools/firewall.py 2010-01-01 PM           # the PM gate, and from 2008-04-04 its models (Philip Morris International Inc.; retro/README.md, "PM")
     python3 retro/tools/firewall.py 2014-01-01 PM           # PM 2010-2013: also a planted 8-K guide revision, repurchase program and theme reading
@@ -510,7 +511,8 @@ earlier year; a later Q4 print whose year is excluded; a later currency effect f
 after every print public before CUTOFF; a later history restatement of every year; a later dividend; a later vintage whose texts,
 figures, groups, window start, excluded year and theme readings are planted; PPG 2008-2009; from 2010-2013 also later words on
 every quarter's currency effect, and the planted print and vintage without the commodity chemicals business; from 2014-2017 also a
-later split's ratio, a later vintage's years dated before the split, and a print without a Glass segment). Run
+later split's ratio, a later vintage's years dated before the split, and a print without a Glass segment; from 2018-2021 also a later
+guide with every field and then a withdrawal for every year, a later revision of every print, a later notice and an amended vintage). Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -3657,7 +3659,18 @@ try:
                  cash_b=999.0, cash_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", business_line="PLANTED",
                  theme_reads={k: {"in_scope": False, "acknowledged": False, "reading": "PLANTED"}
                               for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")})
+        v["amended"] = True                                          # PPG 2018-2021: it would answer an earlier notice
+        f.setdefault("notices", []).append({"published": later, "source": last["source"], "doc": "PLANTED", "until_vintage": "amended", "text": "PLANTED"})
+        for y in sorted({p["fy"] + k for p in f["prints"] if p["published"] < cutoff for k in (0, 1)}):
+            f["guides"].append({"published": later, "source": last["source"], "doc": "PLANTED", "fy": y, "rev_lc": [-95.0, -94.0], "rev_quote": "PLANTED",
+                                "rev_words": "PLANTED", "eps_guide": [0.01, 0.02], "eps_quote": "PLANTED", "eps_words": "PLANTED", "eps_exam": [0.01, 0.02],
+                                **{k: {"quarter": f"Q{q} {y}", "range": [-95.0, -94.0], "quote": "PLANTED", "words": "PLANTED"}
+                                   for k, q in (("q_sales", 1), ("volume", 2))}})
+            f["guides"].append({"published": (dt.date.fromisoformat(later) + dt.timedelta(days=3)).isoformat(), "source": last["source"], "doc": "PLANTED",
+                                "fy": y, "withdrawn": "PLANTED"})
         for p in [p for p in f["prints"] if p["published"] < cutoff]:
+            f.setdefault("print_revisions", []).append({"published": later, "source": last["source"], "also": last["source"], "quarter": p["quarter"],
+                                                        "fields": {"sales_pct": -99.0, "gross_margin_bp": -999.0, "eps_note": "PLANTED", "note": "PLANTED"}})
             nq = f"Q{p['q'] % 4 + 1} {p['fy'] + (1 if p['q'] == 4 else 0)}"
             f["fx_effects"].append({"quarter": p["quarter"], "published": later, "source": last["source"], "total_pct": -99.0, "fx_pct": 99.0,
                                     "lc_pct": -99.0, "note": "PLANTED", "doc": "PLANTED"})
