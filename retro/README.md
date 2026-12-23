@@ -95965,7 +95965,7 @@ of the checkout ran them, one run at a time in each. A print planted on 2026-06-
 
 <!-- end of TSLA -->
 
-## HD (The Home Depot, Inc.): the hundred-and-forty-second ticker, in staging, 2008-2021
+## HD (The Home Depot, Inc.): the hundred-and-forty-second ticker, in staging, 2008-2026
 
 The HD series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/HD.json`), generator (`retro/generators/hd/gen_hd.py`), builder
 (`retro/build_hd.py`) and engine (`retro/templates/hd_engine.py.tmpl`, the LOW signal layout). The method is still r2. No fact, parameter, outcome or finding of another ticker
@@ -96387,6 +96387,104 @@ Judgement calls that could carry hindsight:
 in what form (a figure ends the no-guide rules; words don't); the length of each fiscal year; whether the five-year summary survives (Item 6 is no longer required; if it goes, the ACN rule: the income statement's three years, older
 ones from the last 10-K that reports them); the company's first adjusted EPS, if any, and whether its guides follow it; acquisitions; new reporting segments; GENAI from 2022-11-30 and GLP1 from 2023-08-08; whether the 10-Ks still
 size online sales and speak of online competition (the builder needs both in each year's event).
+
+### HD 2022-2026: guides back in percent, no five-year summary, a decline in EPS, a 53rd week, SRS and GMS, adjusted figures not used, the last date 2026-12-18
+
+The last range. Everything not named here follows the 2008-2021 rules above.
+
+```bash
+python3 -I retro/generators/hd/gen_hd_2022.py --filings <dir> --check       # the docstring lists the downloads; earlier facts must hash to the 2008-2021 sheet
+python3 retro/build_hd.py --weekly 2022-01-03 2026-12-18                    # 259 dates, 2022-01-07 .. 2026-12-18, none refused
+python3 retro/generators/hd/controls_hd.py 2022-01-01 2026-12-18            # about six minutes
+python3 retro/generators/hd/sens_hd_2022.py <scratch>                       # about six minutes
+```
+
+`gen_hd_2018.py --check` reports DIFFERS since this range was appended, by design. The 2008-2021 facts hash to `8d1796cd...` in the new sheet. The builder and the engine are unchanged.
+
+Read: the FY2021 to FY2025 10-Ks, the 20 earnings releases, the 15 10-Qs (dividends, repurchases, tariff refunds), every other 8-K of the range, screened by item and first page, and the June 30, 2025 tender-offer notice on GMS.
+591 strings pass `verbatim.py`. No 10-K or release of the range restates a year's sales, EPS or shares (asserted). The 10-Ks print no price table, so there is no price check. Decided on 2026-12-23, before any outcome of these dates was computed:
+
+- **Release timing.** All 20 earnings 8-Ks were accepted before the open. The five 10-Ks came after the close: they count from 2022-03-24, 2023-03-16, 2024-03-14, 2025-03-21 and 2026-03-19.
+- **History: the five-year summary is gone** (Item 6, from the FY2021 10-K). Each 10-K gives the three years of its income statement; an older year comes from the last 10-K that reports it (the ACN rule). The FY2021 vintage takes 2019-2021 from itself,
+  2016-2018 from the FY2020 10-K and 2012-2015 from the FY2016 to FY2019 10-Ks in turn.
+- **EPS is as reported in all five years:** 2021 $15.53, 2022 $16.69, 2023 $15.11, 2024 $14.91 (53 weeks, about $0.30 from the extra one), 2025 $14.23. No filing gives a per-share size for another one-off. The FY2023 10-K names a one-time
+  benefit from a vendor settlement, the FY2025 10-K a legal benefit in 2024, both without an amount. No year is a loss, distorted or excluded.
+- **The company's adjusted figures are not used.** From the Q2 FY24 release (2024-08-13) it prints an adjusted EPS and operating margin that leave out one thing, the amortization of acquired intangibles. That recurs every quarter and is not a one-off, so the
+  reported figures stay (the recurring-amortization rule of PFE, BMY and CTVA; earlier years had the same cost and no such figure). The adjusted figures stand beside the reported ones as words. LOW uses its company's adjusted figures, which also leave out
+  transaction costs.
+- **Guides.** All are read on GAAP. EPS is a percent change without the dollars: the generator computes them on the prior year's reported EPS (the 2007-2009 encoding). Margins are levels, stepped from the prior year's reported margin.
+
+  | Fiscal year | EPS guide, by release | Net sales | Operating margin |
+  |---|---|---|---|
+  | 2022 | words all year: "low single digits", then "mid-single digits" | words, then +3.0% from 2022-05-17 | "approximately flat", then 15.4% |
+  | 2023 | words ("mid-single digits" down), then -7 to -13% twice, -9 to -11%: $14.52-15.52, $14.85-15.19 | "approximately flat", then -2 to -5% twice, -3 to -4% | 14.5%, 14.0-14.3% twice, 14.1-14.2% |
+  | 2024 | +1% twice, -2 to -4%, -2%: $15.26, 14.51-14.81, 14.81 | +1.0% twice, +2.5-3.5%, +4% | 14.1% twice, 13.5-13.6%, 13.5% |
+  | 2025 | -3% three times, -6%: $14.46, 14.02 | +2.8% three times, +3.0% | 13.0% three times, 12.6% |
+  | 2026 | 0 to +4% three times, +1.5%: $14.23-14.80, 14.44 | +2.5-4.5% three times, +4.5% | 12.4-12.6% three times, 12.4% |
+
+  - **Words are not figures.** "Low single digits", "mid-single digits" and "slightly positive" give no field. So fiscal 2021's $15.53 stands as the current-year EPS through fiscal 2022, fiscal 2022's $16.69 until 2023-05-16, and BASE takes the
+    Q4 FY21 quarter's +10.7% sales growth until 2022-05-17.
+  - **"Approximately flat" is 0%** (the "flat is 0" rule): the fiscal 2022 margin guide of February 2022 is no step, the fiscal 2023 sales guide is 0%, and the low end of fiscal 2026's EPS range is $14.23.
+  - The Q3 FY22 release repeats only comparable sales ("approximately 3.0 percent"), so the total sales figure of May and August stands.
+- **The 53rd week.** Fiscal 2024 ended 2025-02-02. Its guides include the week ($0.30, about $2.3 billion) and fiscal 2025's are measured against 53 weeks; both stand as published. The releases give the week's sales in dollars only ($2.5 billion), so the
+  reported growth stands: +14.1% in Q4 FY24, -3.8% in Q4 FY25.
+- **SRS Distribution.** The 8-K of 2024-03-28 announces the purchase for about $18.25 billion. It changes no guided number and enters as words beside the next print, Q1 FY24 (the HD Supply encoding of 2020), whose guide leaves SRS out. Net sales include it from
+  June 18, 2024: $1.3 billion in Q2 FY24, and about $6.4 billion in the guides from then on. The closing 8-K of 2024-06-18 gives no guide and adds nothing.
+- **GMS Inc.** SRS agreed to buy it on June 30, 2025 for about $5.5 billion. No 8-K says so; the first filing is a tender-offer notice of that day. It enters beside the Q2 FY25 print. Net sales include it from Q3 FY25 (about $900 million, then $2.0 billion in the guide).
+- **A new segment line.** The FY2024 10-K reports SRS outside the "Primary segment". The segment bridge has its 16 merchandising departments plus "Other net sales (SRS)", in dollars that add up to net sales (asserted). SRS shows no prior year in fiscal 2024.
+- **Buybacks** stop in March 2024. The share count is then flat, and BASE's buyback term falls from +4.3% to +2.4% a year as the older years leave the history.
+- **Tariff refunds.** The Q2 FY26 release says the guide "includes IEEPA tariff refunds" and gives no amount. The 10-Q of 2026-08-24 sizes them: about $685 million off the quarter's cost of goods sold. There is no company figure without them, so they stay in.
+- **Dividends** change with the release that declares them: $1.90 a quarter (2022-02-22), $2.09 (2023-02-21), $2.25 (2024-02-20), $2.30 (2025-02-25), $2.33 (2026-02-24).
+- **ECOMMERCE** stays on the watch list on all 259 dates, in each 10-K's words. FY2021 to FY2024 repeat "The internet facilitates competitive entry"; the FY2025 10-K writes "Online and other digital capabilities, as well as AI tools, facilitate
+  competitive entry". Online sales: 13.7%, 14.2%, 14.8%, 15.1%, then 15.9% of net sales.
+- **GENAI (live from 2022-11-30) and GLP1 (2023-08-08)** are not recorded: neither scope names a retailer (the LOW, WMT and COST reading). The FY2021 and FY2022 10-Ks have no word on artificial intelligence. From FY2023 it is a tool the company uses and a source of
+  risk to its projects, data and customers' habits, never a substitute for what it sells. No 10-K of the range has a word on obesity drugs, electric vehicles, crypto or streaming (asserted). DURABLE, risk 2, unchanged.
+- **Adds nothing:** the debt offerings and credit agreements, officer, director, bylaw and voting 8-Ks (the leave of the chief executive in August 2026 and the succession of November 2026 included), the mini-tender notice of June 2023, the outage notice of
+  2025-11-18, and the investor conferences, for which nothing was filed.
+- **Anachronism list:** GMS Inc. (2025-06-30), dated by EDGAR full-text search under Home Depot's CIK. The scan of the other tickers' models is the coordinating session's.
+
+**Checks.** `run` passes on 259 of 259 dates, without a warning. The 731 earlier models rebuild byte for byte. `leak_scan --show 9999`: 0 hits. `forward_refs`: 0. `selftext`: 3, the month of the next print, HD Supply's purchase date and the Tax Act, the last two from
+filings of the earlier range. Controls: 81 altered facts, none changes an earlier date, all 81 change the first weekly date on or after publication. Firewall: 0 files changed and no planted text at 32 cutoffs: 2022-01-03, each of the 27 source dates of the range, 2022-11-30 (GENAI), 2023-05-02 (the
+registry's market event for it), 2023-08-08 (GLP1) and 2026-12-19. They ran in four separate full copies of the checkout, one run at a time in each.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 202, CHEAP 51, FAIR 6; AVOID 113, BUY 98, WATCHLIST 34, ACCUMULATE 14.** CHEAP falls on 34 dates of 2022 (from 2022-02-23), 16 of 2023 (the last long run is 2023-02-22 to 2023-05-12) and one of 2026 (2026-10-02). Every date of 2024 and 2025 is RICH.
+- **RICH with a BUY tier on 41 dates** of 2022 and 2023: near the median multiple the scenario gap is negative while Ratio B stays low, because BULL takes the ten-year EPS growth of +18% to +20% a year.
+- **The multiple** runs from 17.0x (2023-03-24) to 33.0x (2022-01-07, on fiscal 2020's standing $11.94). Its ten-year median moves only between 20.4x and 21.4x. The step from 29x to 20x on 2022-02-23 is fiscal 2021's EPS arriving, not only the price.
+- **BASE** is +14.1% to +14.7%/yr to May 2022, +8.1% on fiscal 2022's guide, -1.5% on fiscal 2023's first and -7.6% from May 2023, then between -1.2% and +4.7%.
+- **BEAR** is flat EPS to 2024-02-16, then -9.5%/yr (fiscal 2023). The EPP floor is 16x to 18x; the price comes within 1% of it on 2023-03-10.
+- **All robustness variants agree** on 218 of 259 dates: 35 in 2022, 37 in 2023, 50 in 2024, 52 in 2025, 44 in 2026.
+- **The last date, 2026-12-18:** RICH, WATCHLIST.
+
+How far each call moves the classes (259 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| every data signal at its XBULL value | 104 | 0 |
+| every data signal at its BEAR value | 51 (45 from CHEAP) | 0 |
+| the words of fiscal 2022 and February 2023 read as figures (EPS +2%, +5%, -5%, sales +1%, derived) | 15 (14 to CHEAP) | 0 |
+| a five-year P/E window | 13 | 53 |
+| no guided margin step | 10 | 0 |
+| the latest quarter's sales growth, not the fiscal-year guide | 10 | 0 |
+| fiscal 2017, 2018 and 2020 without the one-offs of a stated per-share size (derived) | 9 | 7 |
+| every guide range at its high end | 6 | 16 |
+| fiscal 2012 at the reported $3.00 | 5 | 0 |
+| every guide range at its low end | 3 | 14 |
+| the company's adjusted EPS and margins from August 2024 | 2 (2026-09-25 and 2026-10-09 to CHEAP) | 21 |
+| Q2 FY26 margins without the $685 million of tariff refunds (derived) | 2 (2026-10-02 and 2026-10-09 to RICH) | 0 |
+| "approximately flat" read as words | 1 | 0 |
+| fiscal 2024 and its guides without the 53rd week, fiscal 2025's sales guides on equal weeks (derived) | 0 | 7 |
+| Q4 FY24 and Q4 FY25 sales growth on equal weeks (derived) | 0 | 0 |
+| the sales guides without SRS in fiscal 2024 and GMS in fiscal 2025 (derived) | 0 | 0 |
+| no ECOMMERCE on the watch list | 0 | 0 |
+| EPP floor at the 10th-percentile P/E | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the words of fiscal 2022 left without a figure, so $15.53 stands for a year that ended at $16.69: the frozen rule, but a builder knows the outcome of that year. Read as figures they would make 14 more dates CHEAP;
+- GAAP rather than the company's adjusted EPS from 2024, on the recurring-amortization rule (2 classes, 21 tiers);
+- the tariff refunds left in the margins of Q2 FY26: the only CHEAP date of 2026 rests on them;
+- the adjacent years of pandemic demand (fiscal 2020 to 2022) kept in the ten-year EPS growth, which sets BULL and holds BUY tiers on RICH dates of 2023;
+- GENAI and GLP1 not recorded and ECOMMERCE kept a watch item, although the FY2025 10-K names AI tools as easing competitive entry.
 
 <!-- end of HD -->
 
