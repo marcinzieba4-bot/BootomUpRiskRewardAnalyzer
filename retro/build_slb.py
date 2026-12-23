@@ -19,13 +19,20 @@ The method r2 inputs (decided before any SLB model was built; retro/README.md, "
   - guided margin step: none; the margin signal uses the latest quarter's change,
   - the outlook sentence, the capital expenditure figure and the December 2008 profit statement are words, display only.
 The kind is CYCLICAL on the 10-K's own words. OFFSHORE, the one live theme of 2008-2009, is scoped to IT services; any other live
-theme, any event, change of name or split is refused until its encoding is decided.
+theme, any event, change of name or split is refused until its encoding is decided. CLOUD (live 2012-10-30) has its reading in the vintage.
 
-Weekly dates (--weekly START END): one per ISO week, the week's last trading day; every release of 2007-2009 came before the open on
-a Friday, so it meets that day's close.
+2010-2013 (retro/README.md, "SLB 2010-2013"; no earlier model changes):
+  - from Q1 2011 Oilfield Services is the three product groups with the former Smith businesses and WesternGeco; a print then carries the
+    year-ago areas as amounts (na_prior_m, intl_prior_m) instead of the release's stated growth. 'area_update' replaces them from its own date,
+  - a Q4 print may restate an earlier year ('restates', the XOM and BKR encoding): its EPS and revenue replace the vintage's from the release,
+  - acquired revenue stays in growth as published (the BKR rule); the words on the mergers are display only.
+
+Weekly dates (--weekly START END): one per ISO week, the week's last trading day; every release of 2007-2013 came before the open on
+that day (a Friday, or 2011-04-21, the Thursday before Good Friday), so it meets its close.
 
 Usage
   python3 retro/build_slb.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
+  python3 retro/build_slb.py --weekly 2010-01-01 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_slb.py 2008-01-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SLB/20*/ --no-index
 """
@@ -53,15 +60,19 @@ SPLIT = "2006-04-10"            # Yahoo's last split; the per-share figures prin
 ENGINE_THRESHOLDS = {"na_rev": (-80, -30, 20, 49), "intl_rev": (-57, -22, 13, 30), "revenue": (-58, -22, 15, 34),
                      "ofs_margin": (-1500, -620, 260, 530), "pretax_margin": (-1270, -500, 270, 640)}
 RULE_T_UNITS = {"na_rev": 1, "intl_rev": 1, "revenue": 1, "ofs_margin": 10, "pretax_margin": 10}
+RAW_KEYS_AREAS = {k + s for k in ("rev", "cogs", "ptx", "pt_gaap", "ofs", "ofs_inc", "na") for s in ("_m", "_prior_m")} | {"intl_prior_m"}   # from Q1 2011
 RAW_KEYS = {k + s for k in ("rev", "cogs", "ptx", "pt_gaap", "ofs", "wg", "ofs_inc", "wg_inc") for s in ("_m", "_prior_m")} | {"na_m", "na_yoy_pct"}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "na_pct", "intl_pct",
               "gross_margin", "gross_margin_bp", "ofs_margin", "ofs_margin_bp", "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior",
               "eps_gaap", "eps_gaap_prior", "charges_note", "na_quote", "areas_note", "diluted_shares_m", "net_debt_m", "net_debt_date",
-              "capex_quote", "outlook", "buyback_quote", "next_print", "fy_actual"}
+              "capex_quote", "outlook", "buyback_quote", "next_print", "fy_actual", "segments_note", "deal_note", "areas_basis", "area_update",
+              "year_ago_sources"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_gaap", "revenue_usd_b", "diluted_shares_m", "sales_growth", "pretax_margin",
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
+RESTATE_KEYS = {"eps_normalized", "eps_gaap", "revenue_usd_b", "note"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "display"}
 pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
+whole = lambda v: float(math.floor(v + 0.5))
 
 
 def num_lit(t, as_of):
@@ -88,24 +99,42 @@ def rule_t(rt):
     return out
 
 
+def as_public(p, as_of):
+    """A print as its filings stood on AS_OF: the year-ago areas a later 10-Q gives as reported replace the pro forma ones from its own date."""
+    u = p.get("area_update")
+    p = {k: v for k, v in p.items() if k != "area_update"}
+    if not u or u["published"] > as_of:
+        return p
+    assert set(u) == {"published", "source", "na_prior_m", "intl_prior_m"}, (p["quarter"], "area_update")
+    r = {**p["raw"], "na_prior_m": u["na_prior_m"], "intl_prior_m": u["intl_prior_m"]}
+    return {**p, "raw": r, "na_pct": whole((r["na_m"] / r["na_prior_m"] - 1) * 100), "intl_pct": whole(((r["ofs_m"] - r["na_m"]) / r["intl_prior_m"] - 1) * 100),
+            "areas_basis": f"the year-ago areas are as reported in the 10-Q of {u['published']}", "year_ago_sources": [p["year_ago_sources"][0], u["source"]]}
+
+
 def check_print(p):
     """Re-derive a print's growth rates and margins from its raw published figures (they must match the fact sheet)."""
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
     r = p["raw"]
-    assert set(r) == RAW_KEYS, (p["quarter"], sorted(set(r) ^ RAW_KEYS), "a raw field with no encoding yet")
+    areas = "na_prior_m" in r
+    keys = RAW_KEYS_AREAS if areas else RAW_KEYS
+    assert set(r) == keys, (p["quarter"], sorted(set(r) ^ keys), "a raw field with no encoding yet")
     m = lambda a, b, s: r[a + s] / r[b + s]
     d = lambda a, b: round((m(a, b, "_m") - m(a, b, "_prior_m")) * 1e4 + 0.0, 1)
     gm = lambda s: 1 - m("cogs", "rev", s)
+    if areas:                                      # the year-ago areas as amounts; whole percents as before
+        na, intl = (r["na_m"] / r["na_prior_m"] - 1) * 100, ((r["ofs_m"] - r["na_m"]) / r["intl_prior_m"] - 1) * 100
     # outside North America: Oilfield Services less North America, the year-ago quarter from the release's stated growth; whole percent
-    intl = ((r["ofs_m"] - r["na_m"]) / (r["ofs_prior_m"] - r["na_m"] / (1 + r["na_yoy_pct"] / 100)) - 1) * 100
-    want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), "na_pct": float(r["na_yoy_pct"]),
+    else:
+        na, intl = r["na_yoy_pct"], ((r["ofs_m"] - r["na_m"]) / (r["ofs_prior_m"] - r["na_m"] / (1 + r["na_yoy_pct"] / 100)) - 1) * 100
+    want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), "na_pct": whole(na),
             "intl_pct": float(math.floor(intl + 0.5)), "gross_margin": round(gm("_m") * 100, 2),
             "gross_margin_bp": round((gm("_m") - gm("_prior_m")) * 1e4 + 0.0, 1), "ofs_margin": round(m("ofs_inc", "ofs", "_m") * 100, 2),
             "ofs_margin_bp": d("ofs_inc", "ofs"), "pretax_margin": round(m("ptx", "rev", "_m") * 100, 2), "pretax_margin_bp": d("ptx", "rev")}
     for k, v in want.items():
         assert abs(p[k] - v) < 0.051 if k.endswith("_bp") else abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
     if "fy_actual" in p:
-        assert p["q"] == 4 and set(p["fy_actual"]) == FYA_KEYS and p["fy_actual"]["fy"] == p["fy"], (p["quarter"], "fy_actual")
+        assert all(set(x) == RESTATE_KEYS for x in p["fy_actual"].get("restates", {}).values()), (p["quarter"], "restates")
+        assert p["q"] == 4 and set(p["fy_actual"]) - {"restates"} == FYA_KEYS and p["fy_actual"]["fy"] == p["fy"], (p["quarter"], "fy_actual")
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -116,7 +145,7 @@ def build(as_of, facts, raw, spx, engine, out):
         "a split needs its encoding first"
     px = raw
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
-    public = [p for p in facts["prints"] if p["published"] <= as_of]
+    public = [as_public(p, as_of) for p in facts["prints"] if p["published"] <= as_of]
     for p in public:
         check_print(p)
     for k in ("events", "company_names"):
@@ -146,6 +175,10 @@ def build(as_of, facts, raw, spx, engine, out):
             for k in ("eps_normalized", "revenue_usd_b", "diluted_shares_m"):
                 d = {**h[k], y: a[k]}
                 h[k] = {yy: d[yy] for yy in sorted(d, key=int)[-10:]}
+            for yy, x in a.get("restates", {}).items():        # an earlier year on the release's basis, from the release on
+                for k in ("eps_normalized", "revenue_usd_b"):
+                    h[k] = {**h[k], yy: x[k]}
+                h["normalization"] += f"; {x['note']}"
             h.update(fy_label=a["fy_label"], prev_fy_sales_growth=a["sales_growth"], prev_fy_pretax_margin=a["pretax_margin"],
                      prev_fy_pretax_margin_note=a["pretax_margin_note"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      groups=a["groups"], groups_basis=a["groups_basis"],
@@ -213,9 +246,15 @@ def build(as_of, facts, raw, spx, engine, out):
            + "".join(f"; {k}, scoped to '{sc}', {reads[k]}" for _, k, sc in live[1:]) + ")")
     r_ = latest["raw"]
     chg = "" if latest["charges_note"].startswith("no charges") else f"; with charges and credits ${latest['eps_gaap']:.2f} vs ${latest['eps_gaap_prior']:.2f}"
-    activity = (f"Activity: Oilfield Services revenue ${r_['ofs_m']:,.0f}M vs ${r_['ofs_prior_m']:,.0f}M ({latest['areas_note']}); WesternGeco ${r_['wg_m']:,.0f}M vs "
-                f"${r_['wg_prior_m']:,.0f}M, its pretax income ${r_['wg_inc_m']:,.0f}M vs ${r_['wg_inc_prior_m']:,.0f}M; charges: {latest['charges_note']}{chg}; "
-                f"gross margin with any charges {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")
+    if "wg_m" not in r_:
+        activity = (f"Activity: Oilfield Services revenue ${r_['ofs_m']:,.0f}M vs ${r_['ofs_prior_m']:,.0f}M ({latest['areas_note']}); {latest['segments_note']}"
+                    f"; charges: {latest['charges_note']}{chg}; gross margin with any charges {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")
+    else:
+        activity = (f"Activity: Oilfield Services revenue ${r_['ofs_m']:,.0f}M vs ${r_['ofs_prior_m']:,.0f}M ({latest['areas_note']}); WesternGeco ${r_['wg_m']:,.0f}M vs "
+                    f"${r_['wg_prior_m']:,.0f}M, its pretax income ${r_['wg_inc_m']:,.0f}M vs ${r_['wg_inc_prior_m']:,.0f}M; charges: {latest['charges_note']}{chg}; "
+                    f"gross margin with any charges {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)"
+                    + (f"; {latest['segments_note']}" if "segments_note" in latest else ""))
+    activity += "".join(f"; {latest[k]}" for k in ("areas_basis",) if k in latest) + (f"; '{latest['deal_note'].rstrip('.')}'" if "deal_note" in latest else "")
     bought = f"'{latest['buyback_quote'].rstrip('.')}'" if latest["buyback_quote"] else f"the {latest['quarter']} release names no share repurchase"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -226,7 +265,7 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company, exchange = h["company"], h["exchange"]
-    ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"], d_["source"]] + [g["source"] for g in gs]
+    ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"], d_["source"]] + [g["source"] for g in gs] + latest.get("year_ago_sources", [])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {h['symbol']}) and S&P 500, truncated at AS_OF",
@@ -315,7 +354,7 @@ SHARES_DIL_B    = {num_lit(f"{latest['diluted_shares_m'] / 1000:.4f}", as_of)}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, " + ", ".join(f"{n} {g:+.1f}%" for n, _, g in h["groups"]) + f"; {latest['quarter'].split()[0]} Oilfield Services margin {latest['ofs_margin']:.2f}% ({latest['ofs_margin_bp']:+.0f}bp)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, " + ", ".join(f"{n} {g:+.1f}%" if g is not None else f"{n} new" for n, _, g in h["groups"]) + f"; {latest['quarter'].split()[0]} Oilfield Services margin {latest['ofs_margin']:.2f}% ({latest['ofs_margin_bp']:+.0f}bp)")}
 BALANCE_TEXT    = {R(f"Net debt ${latest['net_debt_m'] / 1000:.2f}B at {latest['net_debt_date']} (the release's own measure), dividend ${dividend:.2f} a year")}
 ACTIVITY_TEXT   = {R(activity)}
 CAPITAL_RETURN  = {R(f"a dividend of ${dividend:.2f} a year; {bought}")}
