@@ -526,3 +526,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $70.62 | Occidental Q3 2017 results | 2.65 | -1.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -37.8% | -60.3pp | -24.8% | ✓ |
 | 2017-12-22 | $72.99 | Occidental Q3 2017 results | 2.65 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -38.0% | -61.9pp | -27.9% | ✓ |
 | 2017-12-29 | $73.66 | Occidental Q3 2017 results | 2.65 | -1.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -37.0% | -62.0pp | -29.0% | ✓ |
+| 2018-01-05 | $74.55 | Occidental Q3 2017 results | 2.65 | -1.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -33.1% | -55.0pp | -30.2% | ✓ |
+| 2018-01-12 | $76.53 | Occidental Q3 2017 results | 2.65 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -31.9% | -52.9pp | -32.6% | ✓ |
+| 2018-01-19 | $75.55 | Occidental Q3 2017 results | 2.65 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -31.1% | -53.3pp | -32.2% | ✓ |
+| 2018-01-26 | $77.18 | Occidental Q3 2017 results | 2.65 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -37.2% | -55.7pp | -34.1% | ✓ |
+| 2018-02-02 | $73.58 | Occidental Q3 2017 results | 2.65 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -37.5% | -58.2pp | -31.6% | ✓ |
+| 2018-02-09 | $68.18 | Occidental Q3 2017 results | 2.65 | -0.99 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -29.4% | -60.5pp | -26.9% | ✓ |
+| 2018-02-15 | $69.43 | Occidental Q4 2017 results | 2.80 | +1.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -31.1% | -58.7pp | -28.9% | ✓ |
+| 2018-02-23 | $68.32 | Occidental Q4 2017 results | 2.80 | +1.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -29.2% | -54.5pp | -28.3% | ✓ |
+| 2018-03-02 | $65.64 | Occidental Q4 2017 results | 2.80 | +1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -40.3% | -59.1pp | -26.5% | ✓ |
+| 2018-03-09 | $63.67 | Occidental Q4 2017 results | 2.80 | +1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -70.5% | -72.7pp | -25.4% | ✓ |
+| 2018-03-16 | $64.45 | Occidental Q4 2017 results | 2.80 | +1.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -71.6% | -62.6pp | -27.9% | ✓ |
+| 2018-03-23 | $65.49 | Occidental Q4 2017 results | 2.80 | +1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -75.6% | -66.3pp | -30.7% | ✓ |
+| 2018-03-29 | $64.96 | Occidental Q4 2017 results | 2.80 | +1.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -72.5% | -73.0pp | -31.6% | ✓ |
+| 2018-04-06 | $67.53 | Occidental Q4 2017 results | 2.80 | +1.09 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -70.8% | -77.1pp | -36.0% | ✓ |
+| 2018-04-13 | $73.63 | Occidental Q4 2017 results | 2.80 | +1.04 | 3.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -70.7% | -78.8pp | -42.6% | ✓ |
+| 2018-04-20 | $76.47 | Occidental Q4 2017 results | 2.80 | +1.01 | 4.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -75.3% | -85.1pp | -45.9% | ✓ |
+| 2018-04-27 | $77.04 | Occidental Q4 2017 results | 2.80 | +1.01 | 4.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -73.5% | -85.3pp | -47.5% | ✓ |
+| 2018-05-04 | $77.71 | Occidental Q4 2017 results | 2.80 | +1.00 | 4.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -72.0% | -82.7pp | -49.1% | ✓ |
+| 2018-05-10 | $83.86 | Occidental Q1 2018 results | 2.95 | +1.10 | 5.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -74.6% | -86.2pp | -53.7% | ✓ |
+| 2018-05-18 | $85.42 | Occidental Q1 2018 results | 2.95 | +1.09 | 6.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -75.0% | -87.8pp | -55.6% | ✓ |
+| 2018-05-25 | $82.40 | Occidental Q1 2018 results | 2.95 | +1.12 | 5.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -75.3% | -87.9pp | -54.8% | ✓ |
+| 2018-06-01 | $85.10 | Occidental Q1 2018 results | 2.95 | +1.09 | 6.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -76.4% | -92.1pp | -57.1% | ✓ |
+| 2018-06-08 | $85.47 | Occidental Q1 2018 results | 2.95 | +1.09 | 6.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -65.0% | -85.2pp | -57.9% | ✓ |
+| 2018-06-15 | $83.33 | Occidental Q1 2018 results | 2.95 | +1.11 | 5.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -70.5% | -84.9pp | -57.6% | ✓ |
+| 2018-06-22 | $83.33 | Occidental Q1 2018 results | 2.95 | +1.11 | 5.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -69.5% | -86.6pp | -58.3% | ✓ |
+| 2018-06-29 | $83.68 | Occidental Q1 2018 results | 2.95 | +1.11 | 5.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -72.1% | -88.4pp | -59.2% | ✓ |
+| 2018-07-06 | $84.25 | Occidental Q1 2018 results | 2.95 | +1.10 | 5.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -71.9% | -91.1pp | -60.1% | ✓ |
+| 2018-07-13 | $83.64 | Occidental Q1 2018 results | 2.95 | +1.11 | 5.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -74.1% | -90.7pp | -60.6% | ✓ |
+| 2018-07-20 | $83.08 | Occidental Q1 2018 results | 2.95 | +1.11 | 4.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -74.5% | -94.4pp | -61.2% | ✓ |
+| 2018-07-27 | $83.47 | Occidental Q1 2018 results | 2.95 | +1.11 | 4.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -73.4% | -92.2pp | -62.2% | ✓ |
+| 2018-08-03 | $82.29 | Occidental Q1 2018 results | 2.95 | +1.12 | 4.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -74.8% | -94.6pp | -62.5% | ✓ |
+| 2018-08-10 | $78.78 | Occidental Q2 2018 results | 2.65 | +0.87 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -72.1% | -94.5pp | -61.6% | ✓ |
+| 2018-08-17 | $78.55 | Occidental Q2 2018 results | 2.65 | +0.87 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -75.3% | -97.7pp | -62.3% | ✓ |
+| 2018-08-24 | $79.34 | Occidental Q2 2018 results | 2.65 | +0.86 | 2.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -75.9% | -99.1pp | -63.4% | ✓ |
+| 2018-08-31 | $79.87 | Occidental Q2 2018 results | 2.65 | +0.86 | 2.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -76.7% | -101.3pp | -64.3% | ✓ |
+| 2018-09-07 | $76.65 | Occidental Q2 2018 results | 2.65 | +0.88 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -77.9% | -100.9pp | -63.5% | ✓ |
+| 2018-09-14 | $77.58 | Occidental Q2 2018 results | 2.65 | +0.88 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -80.8% | -101.0pp | -64.9% | ✓ |
+| 2018-09-21 | $79.60 | Occidental Q2 2018 results | 2.65 | +0.86 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -79.9% | -95.7pp | -66.6% | ✓ |
+| 2018-09-28 | $82.17 | Occidental Q2 2018 results | 2.65 | +0.84 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -81.7% | -100.5pp | -68.5% | ✓ |
+| 2018-10-05 | $81.40 | Occidental Q2 2018 results | 2.65 | +0.85 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -81.3% | -103.2pp | -69.0% | ✓ |
+| 2018-10-12 | $76.96 | Occidental Q2 2018 results | 2.65 | +0.88 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -79.8% | -111.6pp | -68.0% | ✓ |
+| 2018-10-19 | $72.18 | Occidental Q2 2018 results | 2.65 | +0.92 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -79.8% | -107.7pp | -66.7% | ✓ |
+| 2018-10-26 | $67.91 | Occidental Q2 2018 results | 2.65 | +0.97 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -79.1% | -111.2pp | -65.6% | ✓ |
+| 2018-11-02 | $68.31 | Occidental Q2 2018 results | 2.65 | +0.97 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -78.9% | -104.5pp | -66.7% | ✓ |
+| 2018-11-07 | $73.72 | Occidental Q3 2018 results | 3.30 | +1.65 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -80.0% | -108.6pp | -69.9% | ✗ |
+| 2018-11-16 | $73.38 | Occidental Q3 2018 results | 3.30 | +1.65 | 0.59x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -76.2% | -112.8pp | -70.6% | ✗ |
+| 2018-11-23 | $69.83 | Occidental Q3 2018 results | 3.30 | +1.67 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -70.7% | -110.7pp | -69.8% | ✗ |
+| 2018-11-30 | $70.27 | Occidental Q3 2018 results | 3.30 | +1.67 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -70.8% | -106.2pp | -70.5% | ✗ |
+| 2018-12-07 | $66.54 | Occidental Q3 2018 results | 3.30 | +1.72 | 0.50x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -66.7% | -111.0pp | -69.5% | ✗ |
+| 2018-12-14 | $65.10 | Occidental Q3 2018 results | 3.30 | +1.73 | 0.49x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -64.5% | -108.8pp | -69.4% | ✗ |
+| 2018-12-21 | $59.98 | Occidental Q3 2018 results | 3.30 | +1.80 | 0.43x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -64.3% | -121.8pp | -67.4% | ✗ |
+| 2018-12-28 | $60.47 | Occidental Q3 2018 results | 3.30 | +1.80 | 0.44x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -64.7% | -119.5pp | -68.2% | ✗ |
+| 2019-01-04 | $63.21 | Occidental Q3 2018 results | 3.30 | +1.76 | 0.47x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -66.1% | -116.7pp | -70.2% | ✗ |
+| 2019-01-11 | $66.22 | Occidental Q3 2018 results | 3.30 | +1.72 | 0.50x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -63.7% | -114.3pp | -72.4% | ✗ |
+| 2019-01-18 | $67.03 | Occidental Q3 2018 results | 3.30 | +1.71 | 0.51x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -60.7% | -105.9pp | -73.4% | ✗ |
+| 2019-01-25 | $66.53 | Occidental Q3 2018 results | 3.30 | +1.72 | 0.50x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -61.7% | -110.6pp | -73.7% | ✗ |
+| 2019-02-01 | $68.04 | Occidental Q3 2018 results | 3.30 | +1.70 | 0.51x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -64.2% | -107.7pp | -74.9% | ✗ |
+| 2019-02-08 | $64.96 | Occidental Q3 2018 results | 3.30 | +1.74 | 0.48x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -54.7% | -103.3pp | -74.2% | ✗ |
+| 2019-02-14 | $66.57 | Occidental Q4 2018 results | 3.00 | +2.12 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -55.9% | -103.1pp | -75.4% | ✗ |
+| 2019-02-22 | $65.93 | Occidental Q4 2018 results | 3.00 | +2.12 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -53.8% | -96.5pp | -75.5% | ✗ |
+| 2019-03-01 | $67.55 | Occidental Q4 2018 results | 3.00 | +2.11 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -53.2% | -96.2pp | -76.3% | ✗ |
+| 2019-03-08 | $62.71 | Occidental Q4 2018 results | 3.00 | +2.13 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -47.5% | -90.7pp | -74.6% | ✗ |
+| 2019-03-15 | $65.47 | Occidental Q4 2018 results | 3.00 | +2.12 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -50.4% | -94.9pp | -75.1% | ✗ |
+| 2019-03-22 | $65.24 | Occidental Q4 2018 results | 3.00 | +2.12 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -53.0% | -97.7pp | -74.5% | ✗ |
+| 2019-03-29 | $66.20 | Occidental Q4 2018 results | 3.00 | +2.12 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -54.4% | -98.5pp | -74.4% | ✗ |
+| 2019-04-05 | $68.04 | Occidental Q4 2018 results | 3.00 | +2.10 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -58.1% | -102.9pp | -74.7% | ✗ |
+| 2019-04-12 | $65.33 | Occidental Q4 2018 results | 3.00 | +2.12 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -58.0% | -103.8pp | -73.4% | ✗ |
+| 2019-04-18 | $61.82 | Occidental Q4 2018 results | 3.00 | +2.33 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -55.4% | -103.2pp | -71.6% | ✗ |
+| 2019-04-26 | $61.31 | Occidental Q4 2018 results | 3.00 | +2.33 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -54.2% | -100.4pp | -70.9% | ✗ |
+| 2019-05-03 | $57.95 | Occidental Q4 2018 results | 3.00 | +2.33 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -49.4% | -95.5pp | -68.9% | ✗ |
+| 2019-05-07 | $59.69 | Occidental Q1 2019 results | 2.40 | +1.73 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -48.8% | -99.3pp | -69.5% | ✗ |
+| 2019-05-17 | $52.76 | Occidental Q1 2019 results | 2.40 | +1.73 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -43.9% | -93.3pp | -65.0% | ✗ |
+| 2019-05-24 | $53.47 | Occidental Q1 2019 results | 2.40 | +1.73 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -46.5% | -98.7pp | -65.1% | ✗ |
+| 2019-05-31 | $49.77 | Occidental Q1 2019 results | 2.40 | +1.90 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -41.4% | -98.1pp | -62.1% | ✗ |
+| 2019-06-07 | $47.84 | Occidental Q1 2019 results | 2.40 | +1.90 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -34.0% | -84.7pp | -60.0% | ✗ |
+| 2019-06-14 | $49.31 | Occidental Q1 2019 results | 2.40 | +1.90 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -37.7% | -88.7pp | -60.9% | ✗ |
+| 2019-06-21 | $50.61 | Occidental Q1 2019 results | 2.40 | +1.90 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -36.9% | -83.9pp | -61.5% | ✗ |
+| 2019-06-28 | $50.28 | Occidental Q1 2019 results | 2.40 | +1.90 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -33.1% | -82.8pp | -60.8% | ✗ |
+| 2019-07-05 | $49.28 | Occidental Q1 2019 results | 2.40 | +1.90 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -29.0% | -78.1pp | -59.5% | ✗ |
+| 2019-07-12 | $51.72 | Occidental Q1 2019 results | 2.40 | +1.90 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -37.3% | -86.5pp | -60.9% | ✗ |
+| 2019-07-19 | $52.33 | Occidental Q1 2019 results | 2.40 | +1.90 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -47.9% | -94.8pp | -61.0% | ✗ |
+| 2019-07-26 | $51.59 | Occidental Q1 2019 results | 2.40 | +1.90 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -42.7% | -92.5pp | -60.1% | ✗ |
+| 2019-08-02 | $51.18 | Occidental Q2 2019 results | 2.40 | +1.90 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -44.9% | -98.3pp | -59.3% | ✗ |
+| 2019-08-09 | $47.13 | Occidental Q2 2019 results | 2.40 | +1.90 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -40.5% | -96.0pp | -55.4% | ✗ |
+| 2019-08-16 | $44.57 | Occidental Q2 2019 results | 2.40 | +1.90 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -38.9% | -97.6pp | -52.4% | ✗ |
+| 2019-08-23 | $42.37 | Occidental Q2 2019 results | 2.40 | +1.90 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -38.9% | -99.9pp | -49.5% | ✗ |
+| 2019-08-30 | $43.48 | Occidental Q2 2019 results | 2.40 | +1.90 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -36.4% | -94.9pp | -50.2% | ✗ |
+| 2019-09-06 | $45.46 | Occidental Q2 2019 results | 2.40 | +1.90 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -37.7% | -93.5pp | -51.8% | ✗ |
+| 2019-09-13 | $45.09 | Occidental Q2 2019 results | 2.40 | +1.90 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -37.3% | -89.3pp | -50.9% | ✗ |
+| 2019-09-20 | $45.70 | Occidental Q2 2019 results | 2.40 | +1.90 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -40.7% | -90.0pp | -50.9% | ✗ |
+| 2019-09-27 | $45.14 | Occidental Q2 2019 results | 2.40 | +1.90 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -29.5% | -83.2pp | -49.5% | ✗ |
+| 2019-10-04 | $43.07 | Occidental Q2 2019 results | 2.40 | +1.90 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -22.3% | -71.8pp | -46.1% | ✗ |
+| 2019-10-11 | $41.12 | Occidental Q2 2019 results | 2.40 | +1.90 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -14.8% | -65.4pp | -42.5% | ✗ |
+| 2019-10-18 | $40.45 | Occidental 8-K: preliminary third quarter results | 2.40 | +1.90 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -14.5% | -68.4pp | -40.5% | ✗ |
+| 2019-10-25 | $42.53 | Occidental 8-K: preliminary third quarter results | 2.40 | +1.90 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -13.3% | -68.1pp | -42.3% | ✗ |
+| 2019-11-01 | $42.29 | Occidental 8-K: preliminary third quarter results | 2.40 | +1.73 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -13.8% | -67.8pp | -40.8% | ✗ |
+| 2019-11-06 | $39.61 | Occidental Q3 2019 results | 2.10 | +1.60 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -11.5% | -67.7pp | -35.7% | ✗ |
+| 2019-11-15 | $38.95 | Occidental Q3 2019 results | 2.10 | +1.60 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -13.7% | -67.2pp | -33.5% | ✗ |
+| 2019-11-22 | $39.58 | Occidental Q3 2019 results | 2.10 | +1.60 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -20.0% | -74.0pp | -33.6% | ✗ |
+| 2019-11-29 | $38.57 | Occidental Q3 2019 results | 2.10 | +1.60 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -17.8% | -69.2pp | -31.3% | ✗ |
+| 2019-12-06 | $39.01 | Occidental Q3 2019 results | 2.10 | +1.60 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -19.3% | -68.6pp | -31.4% | ✗ |
+| 2019-12-13 | $37.71 | Occidental Q3 2019 results | 2.10 | +1.60 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -20.2% | -70.8pp | -28.5% | ✗ |
+| 2019-12-20 | $39.01 | Occidental Q3 2019 results | 2.10 | +1.43 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -28.6% | -74.0pp | -30.4% | ✗ |
+| 2019-12-27 | $40.16 | Occidental Q3 2019 results | 2.10 | +1.43 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -24.1% | -75.4pp | -32.0% | ✗ |
+| 2020-01-03 | $43.61 | Occidental Q3 2019 results | 2.10 | +1.60 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -26.8% | -78.5pp | -36.9% | ✗ |
+| 2020-01-10 | $45.90 | Occidental Q3 2019 results | 2.10 | +1.60 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -27.6% | -74.0pp | -39.5% | ✗ |
+| 2020-01-17 | $45.83 | Occidental Q3 2019 results | 2.10 | +1.60 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -20.6% | -64.1pp | -38.9% | ✗ |
+| 2020-01-24 | $42.22 | Occidental Q3 2019 results | 2.10 | +1.60 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -17.4% | -54.7pp | -33.1% | ✗ |
+| 2020-01-31 | $39.72 | Occidental Q3 2019 results | 2.10 | +1.60 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -3.2% | -44.2pp | -28.2% | ✗ |
+| 2020-02-07 | $41.89 | Occidental Q3 2019 results | 2.10 | +1.60 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -0.1% | -38.1pp | -30.9% | ✗ |
+| 2020-02-14 | $41.60 | Occidental 8-K: preliminary fourth quarter results | 2.10 | +1.60 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.2% | -32.2pp | -29.7% | ✗ |
+| 2020-02-21 | $42.12 | Occidental 8-K: preliminary fourth quarter results | 2.10 | +1.60 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.0% | -37.7pp | -30.1% | ✗ |
+| 2020-02-28 | $32.74 | Occidental Q4 2019 results | 2.25 | +1.14 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.2% | -15.0pp | -9.3% | ✓ |
+| 2020-03-06 | $26.86 | Occidental Q4 2019 results | 2.25 | +1.23 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +112.2% | +63.1pp | +11.8% | ✓ |
+| 2020-03-13 | $14.26 | Occidental Q4 2019 results | 2.25 | +1.58 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +307.8% | +247.6pp | +114.4% | ✓ |
+| 2020-03-20 | $10.23 | Occidental Q4 2019 results | 2.25 | +1.58 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +451.7% | +352.5pp | +204.1% | ✓ |
+| 2020-03-27 | $11.61 | Occidental Q4 2019 results | 2.25 | +1.58 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +407.4% | +324.3pp | +173.5% | ✓ |
+| 2020-04-03 | $13.00 | Occidental Q4 2019 results | 2.25 | +1.58 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +348.5% | +261.5pp | +148.7% | ✓ |
+| 2020-04-09 | $15.36 | Occidental Q4 2019 results | 2.25 | +1.58 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +303.6% | +238.7pp | +114.7% | ✓ |
+| 2020-04-17 | $13.63 | Occidental Q4 2019 results | 2.25 | +1.75 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +336.8% | +280.1pp | +146.2% | ✓ |
+| 2020-04-24 | $13.81 | Occidental Q4 2019 results | 2.25 | +1.58 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +311.4% | +256.9pp | +148.1% | ✓ |
+| 2020-05-01 | $15.24 | Occidental Q4 2019 results | 2.25 | +1.58 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +262.8% | +213.1pp | +128.7% | ✓ |
+| 2020-05-07 | $13.88 | Occidental Q1 2020 results | 2.40 | +1.78 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +369.3% | +322.4pp | +156.1% | ✓ |
+| 2020-05-15 | $13.82 | Occidental Q1 2020 results | 2.40 | +1.78 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +365.1% | +320.8pp | +162.2% | ✓ |
+| 2020-05-22 | $14.13 | Occidental Q1 2020 results | 2.40 | +1.78 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +349.1% | +313.4pp | +162.1% | ✓ |
+| 2020-05-29 | $12.95 | Occidental Q1 2020 results | 2.40 | +1.78 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +448.7% | +408.5pp | +192.4% | ✓ |
+| 2020-06-05 | $20.79 | Occidental Q1 2020 results | 2.40 | +1.52 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +239.1% | +206.9pp | +85.2% | ✓ |
+| 2020-06-12 | $18.50 | Occidental Q1 2020 results | 2.40 | +1.77 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +247.0% | +215.1pp | +112.3% | ✓ |
+| 2020-06-19 | $19.71 | Occidental Q1 2020 results | 2.40 | +1.55 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +184.1% | +161.8pp | +102.3% | ✓ |
+| 2020-06-26 | $17.69 | Occidental Q1 2020 results | 2.40 | +1.78 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +227.0% | +193.1pp | +128.0% | ✓ |
+| 2020-07-02 | $17.78 | Occidental Q1 2020 results | 2.40 | +1.78 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +241.7% | +215.9pp | +129.9% | ✓ |
+| 2020-07-10 | $16.71 | Occidental Q1 2020 results | 2.40 | +1.78 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +265.0% | +239.0pp | +147.5% | ✓ |
+| 2020-07-17 | $16.28 | Occidental Q1 2020 results | 2.40 | +1.78 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +262.6% | +239.3pp | +157.7% | ✓ |
+| 2020-07-24 | $16.74 | Occidental Q1 2020 results | 2.40 | +1.78 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +266.7% | +239.9pp | +154.9% | ✓ |
+| 2020-07-31 | $15.74 | Occidental Q1 2020 results | 2.40 | +1.78 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +319.8% | +290.0pp | +175.8% | ✓ |
+| 2020-08-07 | $15.45 | Occidental Q1 2020 results | 2.40 | +1.78 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +284.0% | +257.0pp | +185.5% | ✓ |
+| 2020-08-12 | $14.92 | Occidental Q2 2020 results | 1.95 | +1.08 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +342.7% | +312.7pp | +200.1% | ✓ |
+| 2020-08-21 | $13.16 | Occidental Q2 2020 results | 1.95 | +1.08 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +444.1% | +416.4pp | +247.2% | ✓ |
+| 2020-08-28 | $13.13 | Occidental Q2 2020 results | 1.95 | +1.08 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +462.6% | +443.7pp | +255.4% | ✓ |
+| 2020-09-04 | $12.25 | Occidental Q2 2020 results | 1.95 | +1.08 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +464.0% | +446.1pp | +288.3% | ✓ |
+| 2020-09-11 | $10.22 | Occidental Q2 2020 results | 1.95 | +1.08 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +546.4% | +521.2pp | +371.7% | ✓ |
+| 2020-09-18 | $11.65 | Occidental Q2 2020 results | 1.95 | +1.08 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +456.7% | +436.5pp | +320.5% | ✓ |
+| 2020-09-25 | $10.22 | Occidental Q2 2020 results | 1.95 | +1.08 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +479.0% | +463.4pp | +386.2% | ✓ |
+| 2020-10-02 | $9.87 | Occidental Q2 2020 results | 1.95 | +1.08 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +527.1% | +516.5pp | +409.6% | ✓ |
+| 2020-10-09 | $10.82 | Occidental Q2 2020 results | 1.95 | +1.08 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +549.2% | +541.2pp | +371.3% | ✓ |
+| 2020-10-16 | $10.09 | Occidental Q2 2020 results | 1.95 | +1.08 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +565.2% | +558.8pp | +412.0% | ✓ |
+| 2020-10-23 | $10.02 | Occidental Q2 2020 results | 1.95 | +1.08 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +615.6% | +603.9pp | +422.6% | ✓ |
+| 2020-10-30 | $9.13 | Occidental Q2 2020 results | 1.95 | +1.08 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +691.7% | +668.9pp | +481.7% | ✓ |
+| 2020-11-06 | $10.01 | Occidental Q2 2020 results | 1.95 | +1.08 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +636.4% | +625.5pp | +438.3% | ✓ |
+| 2020-11-11 | $11.90 | Occidental Q3 2020 results | 1.75 | +0.88 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +528.3% | +513.3pp | +358.7% | ✓ |
+| 2020-11-20 | $13.49 | Occidental Q3 2020 results | 1.75 | +0.88 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +431.4% | +416.6pp | +311.4% | ✓ |
+| 2020-11-27 | $16.56 | Occidental Q3 2020 results | 1.75 | +0.88 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +327.1% | +313.2pp | +239.0% | ✓ |
+| 2020-12-04 | $18.59 | Occidental Q3 2020 results | 1.75 | +0.85 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +269.3% | +256.1pp | +206.2% | ✓ |
+| 2020-12-11 | $20.89 | Occidental Q3 2020 results | 1.75 | +0.61 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +202.3% | +191.7pp | +175.7% | ✓ |
+| 2020-12-18 | $18.52 | Occidental Q3 2020 results | 1.75 | +0.85 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +240.7% | +233.6pp | +214.7% | ✓ |
+| 2020-12-24 | $17.67 | Occidental Q3 2020 results | 1.75 | +0.87 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +265.1% | +258.1pp | +233.1% | ✓ |
+| 2020-12-31 | $17.31 | Occidental Q3 2020 results | 1.75 | +0.88 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +267.1% | +261.6pp | +243.1% | ✓ |
+| 2021-01-08 | $20.08 | Occidental Q3 2020 results | 1.75 | +0.63 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +220.3% | +215.3pp | +199.3% | ✓ |
+| 2021-01-15 | $22.39 | Occidental Q3 2020 results | 1.75 | +0.59 | 0.89x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +194.2% | +184.9pp | +171.1% | ✓ |
+| 2021-01-22 | $21.49 | Occidental Q3 2020 results | 1.75 | +0.60 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +214.0% | +207.4pp | +184.7% | ✓ |
+| 2021-01-29 | $20.06 | Occidental Q3 2020 results | 1.75 | +0.63 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +234.5% | +221.6pp | +207.9% | ✓ |
+| 2021-02-05 | $22.56 | Occidental Q3 2020 results | 1.75 | +0.58 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +173.9% | +164.5pp | +175.9% | ✓ |
+| 2021-02-12 | $25.39 | Occidental Q3 2020 results | 1.75 | +0.44 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +160.7% | +153.7pp | +147.0% | ✗ |
+| 2021-02-19 | $25.42 | Occidental Q3 2020 results | 1.75 | +0.44 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +141.1% | +133.6pp | +148.5% | ✗ |
+| 2021-02-24 | $28.16 | Occidental Q4 2020 results | 1.35 | +0.04 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +111.4% | +107.2pp | +125.1% | ✗ |
+| 2021-03-05 | $31.23 | Occidental Q4 2020 results | 1.35 | +0.01 | 2.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +97.9% | +89.4pp | +104.0% | ✗ |
+| 2021-03-12 | $30.63 | Occidental Q4 2020 results | 1.35 | +0.01 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +97.8% | +96.8pp | +108.3% | ✗ |
+| 2021-03-19 | $28.10 | Occidental Q4 2020 results | 1.35 | +0.04 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +110.7% | +107.4pp | +127.3% | ✗ |
+| 2021-03-26 | $27.76 | Occidental Q4 2020 results | 1.35 | +0.09 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +112.2% | +109.2pp | +130.1% | ✗ |
+| 2021-04-01 | $27.38 | Occidental Q4 2020 results | 1.35 | +0.04 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +130.7% | +125.4pp | +133.6% | ✗ |
+| 2021-04-09 | $24.59 | Occidental Q4 2020 results | 1.35 | +0.16 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +159.3% | +156.9pp | +160.6% | ✗ |
+| 2021-04-16 | $24.38 | Occidental Q4 2020 results | 1.35 | +0.17 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +167.5% | +165.7pp | +163.2% | ✗ |
+| 2021-04-23 | $24.65 | Occidental Q4 2020 results | 1.35 | +0.16 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +154.0% | +152.1pp | +160.6% | ✗ |
+| 2021-04-30 | $25.36 | Occidental Q4 2020 results | 1.35 | +0.16 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +145.5% | +142.9pp | +153.7% | ✗ |
+| 2021-05-07 | $27.39 | Occidental Q4 2020 results | 1.35 | +0.04 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +124.2% | +123.6pp | +134.8% | ✗ |
+| 2021-05-12 | $25.12 | Occidental Q1 2021 results | 2.30 | +1.11 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +134.2% | +129.6pp | +155.9% | ✗ |
+| 2021-05-21 | $25.12 | Occidental Q1 2021 results | 2.30 | +1.11 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +138.3% | +134.5pp | +155.3% | ✗ |
+| 2021-05-28 | $25.96 | Occidental Q1 2021 results | 2.30 | +1.10 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +129.9% | +126.9pp | +146.5% | ✗ |
+| 2021-06-04 | $29.14 | Occidental Q1 2021 results | 2.30 | +0.97 | 1.97x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +107.3% | +103.2pp | +118.9% | ✗ |
+| 2021-06-11 | $28.33 | Occidental Q1 2021 results | 2.30 | +0.99 | 1.82x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +112.6% | +108.4pp | +124.6% | ✗ |
+| 2021-06-18 | $27.99 | Occidental Q1 2021 results | 2.30 | +1.04 | 1.76x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +111.0% | +102.0pp | +127.3% | ✗ |
+| 2021-06-25 | $32.91 | Occidental Q1 2021 results | 2.30 | +0.95 | 2.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +73.1% | +68.6pp | +93.3% | ✗ |
+| 2021-07-02 | $32.58 | Occidental Q1 2021 results | 2.30 | +0.95 | 2.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +83.2% | +78.1pp | +95.2% | ✗ |
+| 2021-07-09 | $30.24 | Occidental Q1 2021 results | 2.30 | +0.96 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +96.8% | +93.2pp | +110.2% | ✗ |
+| 2021-07-16 | $25.94 | Occidental Q1 2021 results | 2.30 | +1.11 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +132.4% | +125.3pp | +145.2% | ✗ |
+| 2021-07-23 | $26.58 | Occidental Q1 2021 results | 2.30 | +1.00 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +131.9% | +126.3pp | +139.2% | ✗ |
+| 2021-07-30 | $26.10 | Occidental Q1 2021 results | 2.30 | +1.11 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +141.3% | +134.2pp | +143.5% | ✗ |
+| 2021-08-05 | $26.19 | Occidental Q2 2021 results | 2.95 | +1.96 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +146.0% | +142.0pp | +142.7% | ✓ |
+| 2021-08-13 | $25.79 | Occidental Q2 2021 results | 2.95 | +1.97 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +158.8% | +156.0pp | +146.6% | ✓ |
+| 2021-08-20 | $21.95 | Occidental Q2 2021 results | 2.95 | +2.05 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +196.0% | +194.7pp | +189.6% | ✓ |
+| 2021-08-27 | $25.66 | Occidental Q2 2021 results | 2.95 | +2.14 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +144.5% | +144.0pp | +146.8% | ✓ |
+| 2021-09-03 | $25.92 | Occidental Q2 2021 results | 2.95 | +2.14 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +152.6% | +150.2pp | +143.7% | ✓ |
+| 2021-09-10 | $24.98 | Occidental Q2 2021 results | 2.95 | +1.98 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +165.6% | +162.8pp | +152.9% | ✓ |
+| 2021-09-17 | $26.94 | Occidental Q2 2021 results | 2.95 | +2.03 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +149.5% | +146.2pp | +134.5% | ✓ |
+| 2021-09-24 | $28.10 | Occidental Q2 2021 results | 2.95 | +1.85 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +127.6% | +127.8pp | +125.0% | ✓ |
+| 2021-10-01 | $31.15 | Occidental Q2 2021 results | 2.95 | +1.80 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +111.7% | +110.4pp | +103.2% | ✓ |
+| 2021-10-08 | $33.63 | Occidental Q2 2021 results | 2.95 | +1.80 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +85.8% | +84.8pp | +87.8% | ✓ |
+| 2021-10-15 | $31.66 | Occidental Q2 2021 results | 2.95 | +1.80 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +106.7% | +107.1pp | +99.4% | ✓ |
+| 2021-10-22 | $33.93 | Occidental Q2 2021 results | 2.95 | +1.80 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +95.3% | +99.5pp | +85.9% | ✓ |
+| 2021-10-29 | $33.53 | Occidental Q2 2021 results | 2.95 | +1.80 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +88.8% | +96.6pp | +87.6% | ✓ |
+| 2021-11-05 | $33.42 | Occidental Q3 2021 results | 2.95 | +1.80 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +91.7% | +96.3pp | +87.6% | ✓ |
+| 2021-11-12 | $32.08 | Occidental Q3 2021 results | 2.95 | +1.81 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +93.4% | +96.4pp | +94.7% | ✓ |
+| 2021-11-19 | $29.12 | Occidental Q3 2021 results | 2.95 | +1.84 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +113.0% | +114.2pp | +113.7% | ✓ |
+| 2021-11-26 | $29.70 | Occidental Q3 2021 results | 2.95 | +1.83 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +106.2% | +104.2pp | +109.0% | ✓ |
+| 2021-12-03 | $29.16 | Occidental Q3 2021 results | 2.95 | +1.84 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +105.4% | +101.4pp | +112.2% | ✓ |
+| 2021-12-10 | $30.77 | Occidental Q3 2021 results | 2.95 | +1.82 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +87.6% | +87.1pp | +100.6% | ✓ |
+| 2021-12-17 | $28.04 | Occidental Q3 2021 results | 2.95 | +1.86 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +113.3% | +108.4pp | +119.7% | ✓ |
+| 2021-12-23 | $28.85 | Occidental Q3 2021 results | 2.95 | +1.85 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +115.1% | +111.7pp | +113.4% | ✓ |
+| 2021-12-31 | $28.99 | Occidental Q3 2021 results | 2.95 | +1.84 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +110.2% | +107.4pp | +112.2% | ✓ |

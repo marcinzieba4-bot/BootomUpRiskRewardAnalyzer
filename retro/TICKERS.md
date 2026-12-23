@@ -5180,6 +5180,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   as traded, and EPS and net sales leave California from the Q4 2014 release. Core EPS $6.95 (2013, then $5.76), $4.83, $0.12; 2016 is a core loss, $(1.01), and excluded. The $0.12 stays by the rule and is the current EPS on
   100 dates (489-646x, RICH by construction; 31 classes if left out, 46 on a mean, 72 on GAAP). ENERGY_TRANSITION on the watch list from 2015-12-18; ECOMMERCE, STREAMING and CLOUD out of scope. DURABLE. Next: the Q4 2017
   release and the FY2017 10-K (the tax law of December 2017), EV and CRYPTO.
+  2018-2021 (209 dates, README "OXY 2018-2021", `gen_oxy_2018.py`): CHEAP 126, RICH 51, FAIR 32. Core or adjusted EPS $0.89 (2017), $5.01, $1.45 (2019, GAAP $(1.22)); 2020 is a loss on the company's own $(3.91) and excluded, so
+  $1.45 stands from 2020-02-28 to the end of 2021. From Q3 2019 the company's list also leaves out marks to market (25 classes if 2019 is left out, 6 at $1.60 with them in). FY2015's $0.12 keeps XBULL extreme (34 classes without it). Production
+  is that of continuing operations from Q3 2019. Anadarko, its financing, the sales and the warrants of 2020-08-03 (no Yahoo factor) are text. Dividend $0.11 (2020-05-06), then $0.01. EV and CRYPTO out of scope, ENERGY_TRANSITION on the
+  watch list, DURABLE. Next: the Q4 2021 release and the FY2021 10-K (a positive 2021 ends FY2019's stand), GENAI and GLP1.
 <!-- OXY notes end -->
 <!-- VLO notes start -->
   VLO (Valero Energy Corporation, NYSE: VLO, CIK 1035002), the hundred-and-thirty-fifth ticker, sits in `staging/retrospective/VLO` (2008-01-04 to
