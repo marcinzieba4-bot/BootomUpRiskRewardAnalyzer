@@ -95965,9 +95965,122 @@ of the checkout ran them, one run at a time in each. A print planted on 2026-06-
 
 <!-- end of TSLA -->
 
-## HD (The Home Depot, Inc.): the hundred-and-forty-second ticker, in staging
+## HD (The Home Depot, Inc.): the hundred-and-forty-second ticker, in staging, 2008-2009
 
-<!-- HD section: in progress -->
+The HD series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/HD.json`), generator (`retro/generators/hd/gen_hd.py`), builder
+(`retro/build_hd.py`) and engine (`retro/templates/hd_engine.py.tmpl`, the LOW signal layout). The method is still r2. No fact, parameter, outcome or finding of another ticker
+enters an HD model, and neither does any 2026 analysis in the repository. Output: `staging/retrospective/HD/`.
+
+```bash
+python3 -I retro/generators/hd/gen_hd.py --filings <dir> --check            # the docstring lists the downloads
+python3 retro/build_hd.py --weekly 2008-01-01 2009-12-31                    # 105 dates, 2008-01-04 .. 2009-12-31, none refused
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/HD/20*/ --no-index
+python3 retro/generators/hd/controls_hd.py                                  # one altered value per dated fact
+python3 retro/generators/hd/sens_hd.py <scratch>                            # how far each call moves the classes
+for c in 2008-02-26 2008-04-04 2008-11-18 2009-01-01 2009-02-24 2009-04-03 2009-08-18 2010-01-01; do python3 retro/tools/firewall.py $c HD; done
+```
+
+Read: the 10-Ks of FY1997 to FY2008 (exhibit 13 to FY2004), the 8-Ks and 10-Qs of August 2006 to December 2009 (screened by item and exhibit; the earnings, HD Supply and tender-offer
+filings read), and the July and August 2007 tender-offer schedules, which hold the July 10, 2007 release. `www.sec.gov` served every document to the generic client name.
+Figures come from labelled rows by script; 328 strings pass `verbatim.py`. Yahoo matches the 10-Ks' quarterly high and low prices to the cent: intraday for fiscal 2005-2006, closing
+prices for fiscal 2007-2008 (the company's table changes basis without saying so). Decided on 2026-12-23, before any HD outcome was computed:
+
+- **Fiscal calendar.** The year ends "on the Sunday nearest to January 31" and takes the name of the year it starts in: fiscal 2007 ended 2008-02-03 and had 53 weeks. Days past the
+  year end keep the old year's EPS until the Q4 release (the ACN rollover rule).
+- **Prices and splits.** The last split is the 3-for-2 of December 1999. Every per-share figure used comes from a filing after it, so no split record is needed.
+- **Release timing.** All nine earnings 8-Ks from Q3 FY07 to Q3 FY09 were accepted before the open. The 10-Ks came after the close: they count from 2008-04-04 and 2009-04-03.
+- **HD Supply** was sold on 2007-08-30 and is a discontinued operation from the Q2 FY07 release.
+  - The FY2006 vintage stays as filed, HD Supply included ($2.79 in 2006), to 2008-02-22.
+  - The Q4 FY07 release restates fiscal 2006 to $2.55 and $79.0B (`restates`, the PFE encoding). The FY2007 10-K then carries 2003-2007 on continuing operations. Its own note says
+    discontinued operations before 2003 were not material.
+  - The fiscal 2007 guides are measured from fiscal 2006 without HD Supply: $5,266M / 2,062M shares = $2.55, and an 11.22% operating margin, both from the 8-K of 2007-08-31.
+- **History.** Each vintage is one filing's 10-year summary. A Q4 release's year makes ten years with the nine before it ("Adding dates", step 4).
+- **EPS.** Two years take the company's figure without a one-off: 1997 at $0.55 ($0.52 reported) and 2008 at $1.78 ($1.37 reported, with $1.1 billion of store closing, business exit and
+  write-down charges). Fiscal 2007's $2.27 keeps the 53rd week's four cents. No year is excluded.
+- **Guides are percent changes,** turned into dollars and cents on the prior-year figure they are measured from:
+
+  | Fiscal year | From | EPS | Net sales | Operating margin |
+  |---|---|---|---|---|
+  | 2007 | 2007-07-11 to 2007-11-29 | about -11% plus five cents for the 53rd week: $2.32 | -1% to -2% | -120 to -150 bp |
+  | 2008 | 2008-02-26 | -19% to -24%: $1.73-1.84 | -4% to -5% | -170 to -210 bp |
+  | 2008 | 2008-08-19 | about -24%: $1.73 | about -5% | unchanged |
+  | 2009 | 2009-02-24 | about -7% on GAAP: $1.27 | about -9% | "flat to slightly up": no step |
+  | 2009 | 2009-08-18 | adjusted, -15% to -20% from $1.78: $1.42-1.51 | about -9% | no step |
+  | 2009 | 2009-11-17 | adjusted, about $1.55 | about -9% | no step |
+
+  - The Q3 FY08 release says fiscal 2008 sales "could be down as much as 8 percent". That is a one-sided bound, so -5% stands and the words are shown (the TGT rule).
+  - The Q3 FY07 release's "by as much as 11 percent" is a bound too, but the 10-Q says "approximately 11%", a figure.
+  - Fiscal 2009 EPS is on GAAP until the company first gives an adjusted figure (the ACN rule of the FY21 guide). The $1.27 therefore sits beside an adjusted $1.78 for 2008.
+- **What was announced but not filed is not used:** the investor conferences, the May 2008 store closings and the January 2009 exit from EXPO each enter with the next earnings release.
+- **Quarterly margins and EPS** leave out the charges the company sets apart: $543M in Q1 FY08, $387M in Q4 FY08, and from Q1 FY09 the release's adjusted table for both years. The
+  Q2 and Q3 FY08 releases show no such table, so those quarters are as reported.
+- **The extra week.** Q4 FY07 sales growth is the release's -4.7% (+1.5% as reported), Q4 FY08's -12.0% (-17.3%). Comparable store sales are the headline figures; the figures without the
+  2008 calendar shift are in the note.
+- **Inventory growth is not reported (n/r) for Q3 and Q4 FY07:** the year-ago balance includes HD Supply and no filing gives it without. The signal then scores BASE. Q1 FY08 compares with the
+  8-K's $12.73B for April 2007 without HD Supply.
+- **Dividend:** $0.225 a quarter throughout (Q3 FY06 10-Q to Q3 FY09 10-Q).
+- **Thresholds by rule T** over fiscal 1997-2006, HD Supply included, each change from the latest 10-K published by 2008-01-04 that reports both years:
+
+  | Signal | Fiscal 1997-2006 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | comparable store sales | 7, 7, 10, 4, 0, -0.5, 3.7, 5.1, 3.1, -2.8 % | -9 / -3 / 4 / 10 % |
+  | gross margin change | 25.5, 40.4, 121.4, 22.2, 24.0, 93.7, 64.7, 41.1, 9.4, -73.0 bp | -180 / -70 / 30 / 120 bp |
+  | net sales growth | 23.7, 25.1, 27.2, 19.0, 15.2, 10.6, 11.3, 12.8, 11.5, 11.4 % | 7 / 11 / 14 / 27 % |
+  | inventory less sales | 9.4, -5.9, 0.7, 0.4, -12.6, 13.4, -2.4, -1.8, 1.6, 1.0 pp | 26 / 13 / 1 / -13 pp |
+  | operating margin change | 46.8, 52.6, 107.2, -74.5, 4.7, 80.0, 59.8, 47.3, 64.3, -83.8 bp | -220 / -80 / 50 / 110 bp |
+
+  Published figures without an item replace the reported ones: 2001 and 2002 leave out the $880M of 2001's extra week, 1997 the $104M charge, and the margins of 2003 and 2004 are the FY2004
+  10-K's pro forma figures for EITF 02-16. Fiscal 1996 also had 53 weeks, but no filing gives that week's sales. The worst margin year, 2006, is partly HD Supply's acquisitions.
+- **Durability: DURABLE, risk 2** (the LOW precedent), on the 10-Ks' own words. No theme in `taxonomy_eras.json` is live for a home improvement retailer before 2015, so the watch list is
+  empty and the builder refuses events.
+- **Adds nothing:** the director, officer, bylaw and litigation 8-Ks; the tax-rate, depreciation, capital-spending and store-opening lines of the outlooks; the 10-Ks' outlook sentences, which
+  repeat the releases.
+- **Anachronism list:** three names (Pro Xtra, Compact Power Equipment, SRS Distribution), each dated by EDGAR full-text search under Home Depot's CIK. GitHub's code search finds
+  none of them in the repository; a full scan of the other tickers' models was not run in this partial clone.
+
+**Checks.** `run` passes on 105 of 105 dates; its one warning is the 2,062 million share count read as a year. `leak_scan --show 9999`: 0 hits. `forward_refs`: 0. `selftext`: 0 misses.
+Controls: 30 altered facts, none changes an earlier date, 29 change the first weekly date on or after publication; the inert one (the Q2 FY07 EPS guide) was superseded before 2008.
+Firewall: 0 files changed at all eight cutoffs above, with the planted facts, prices and vintage on disk.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP on 62 dates, FAIR on 11, RICH on 32.** 2008 is CHEAP on 48 of 52 dates. RICH shows on two dates in September 2008, on nearly every date from 2009-03-13 to 2009-08-14 and on every date from 2009-11-13.
+  Tiers: BUY 94, ACCUMULATE 7, WATCHLIST 3, AVOID 1.
+- **Many CHEAP dates are close calls.** From the Q4 FY07 release the scenario gap is negative (-0.15 to -0.43) at 15-17x while the BUY tier holds: Ratio B stays low because BULL takes the
+  75th-percentile multiple of a window that includes 1999-2001 (38x). All robustness variants agree on only 24 of the 105 dates.
+- **BASE growth is the guided margin step:** -14.0%/yr on the fiscal 2007 guides, -27.5% to -28.0% on fiscal 2008's -190 bp, then -5.3% in 2009, when the margin guide is in words.
+- **BEAR** is flat EPS to February 2008, then -11.0%/yr (fiscal 2007), then -21.6%/yr (fiscal 2008 at $1.78).
+- **The multiple** runs from 10.7x to 21.5x on guided EPS, the 0th to 71st percentile of its own range. The EPP floor is 14x, 13x from 2009.
+
+How far each call moves the classes (105 dates re-run with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| a five-year P/E window | 67 (55 CHEAP to RICH) | 57 |
+| every data signal at its BEAR value | 45 | 0 |
+| every data signal at its XBULL value | 36 | 0 |
+| fiscal 2009 EPS as reported all year ($1.42, then $1.50) | 7 | 1 |
+| fiscal 2009 EPS at $1.32 to August 2009, a derived adjusted figure | 7 | 1 |
+| fiscal 2008 at the reported $1.37 in the history | 6 | 39 |
+| no guided margin step | 4 | 0 |
+| the latest quarter's sales growth, not the fiscal-year guide | 1 | 0 |
+| fiscal 2007 EPS at $2.27, without the 53rd week | 0 | 0 |
+| fiscal 2006 not restated by the Q4 FY07 release | 0 | 0 |
+| fiscal 2008 sales at -8% from 2008-11-18 | 0 | 0 |
+| Q4 growth as reported, the extra week in | 0 | 0 |
+| comparable store sales without the calendar shift | 0 | 0 |
+| inventory growth as the releases show it | 0 | 0 |
+| EPP floor at the 10th-percentile P/E | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the signal set and rule T, chosen by a builder who knows how 2008 went for the housing market;
+- the adjusted figures for fiscal 2008 and 2009, and the GAAP $1.27 kept until August 2009;
+- -5% kept for fiscal 2008 sales after the company said "as much as 8 percent";
+- the seam at 2003, where HD Supply leaves the history;
+- DURABLE rather than CYCLICAL (the class label only).
+
+**For the next range (2010-2013).** Start at the Q4 FY09 release and the FY2009 10-K (accepted 2010-03-25 16:38 ET, so from 2010-03-26). Append prints, guides, dividends and vintages in a second
+generator that loads this sheet. Check whether the Q4 release restates fiscal 2008 and whether the 10-year summary is still there. The builder has no encoding yet for next-quarter guides, a
+margin guide given as a level, or events; `withdrawn` is carried over from TGT but unused.
 
 <!-- end of HD -->
 
