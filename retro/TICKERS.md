@@ -5607,7 +5607,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   A later range tests FY2018 for Tax Act benefits first.
 <!-- TDG notes end -->
 <!-- PH notes start -->
-  PH (Parker-Hannifin, CIK 76334, NYSE): 2008-01-04 to 2017-12-29, 523 weekly dates in staging, none refused. Fact sheet `retro/facts/PH.json` from
+  PH (Parker-Hannifin, CIK 76334, NYSE): 2008-01-04 to 2021-12-31, 732 weekly dates in staging, none refused. Fact sheet `retro/facts/PH.json` from
   `retro/generators/ph/gen_ph.py`, builder `retro/build_ph.py`, engine `retro/templates/ph_engine.py.tmpl`. Fiscal year to 30 June, the company's labels. The
   3-for-2 split of 2007-10-02 is converted in the generator (dates before it are refused). EPS from continuing operations at GAAP, but FY2008 the company's
   $5.61 without the litigation reserve; current-year EPS from the guide midpoint in every release. Sales and margins are guided by segment only and not
@@ -5622,6 +5622,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   basis. FY2015 growth ranges are measured on FY2014 sales without the joint venture. Clarcor enters with the Q3 FY17 guide (2017-04-27). Three guidance
   slides are pictures, read by eye (`IMAGE` in the generator). ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope on the 10-Ks' words
   (`THEME_NOTES` in the builder; later themes need a reading first).
+  2018-2021 (`gen_ph_2018.py`, README "PH 2018-2021"): the company's adjusted EPS to FY2020; from the Q4 FY20 release (2020-08-06) it also leaves out amortization, so
+  the FY2021 guide on, its margin ranges and FY2021 are as reported (the SYK and HON rule), and FY2020 keeps $10.79. The FY2020 guide is withdrawn on 2020-04-30
+  (`withdrawn`, the LOW rule: FY2019's $11.85 stands). BEAR moves from FY2009's fall to FY2013's -15.0% on 2018-08-03. LORD and Exotic Metals enter with the guide of
+  2019-10-31. LIFO to FIFO on 2021-08-05: year-ago quarters as recast there. EV and CRYPTO out of scope (`ev_note`, `crypto_note`). Build a range in one --weekly call.
 <!-- PH notes end -->
 <!-- TT notes start -->
   TT (Ingersoll-Rand, NYSE: IR; TT is the series key, never printed as the listing), the hundred-and-fifty-sixth ticker, sits in `staging/retrospective/TT` (2008-01-04 to 2009-12-31, 105 dates,
