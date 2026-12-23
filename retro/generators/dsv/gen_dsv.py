@@ -268,7 +268,7 @@ def vintage(doc, y, eps, shares, groups, tax, cf, inv, debt, div, exchange):
     ys = sorted(eps)
     for v in (cf, inv, debt):
         fig(doc, 4 if y == 2008 else 5, v)
-    return {"published": SOURCES[ID[doc]]["published"], "sources": [ID[doc]] + (["DV6"] if y > 2006 else []) + (["DV7"] if y == 2006 else []) + (["DV5"] if y == 2006 else []),
+    return {"published": SOURCES[ID[doc]]["published"], "sources": [ID[doc]] + (["DV6"] if y > 2006 else []) + ["DV5"],
             "company": "DSV A/S", "exchange": exchange, "listed_symbol": "DSV", "fy_label": f"FY{y % 100:02d}", "business_line": "freight forwarding by road, air and sea, and logistics; vehicles and vessels hired, not owned",
             "eps_normalized": {k: eps[k] for k in ys}, "revenue_dkk_b": {k: R[k] for k in ys}, "revenue_label": "revenue as reported (nettoomsætning)", "shares_m": {k: round(shares[k], 3) for k in ys},
             "margin_signal_name": "Margin before special items", "prev_fy_op_margin": round(c["ebita"] / c["sales"] * 100, 1),

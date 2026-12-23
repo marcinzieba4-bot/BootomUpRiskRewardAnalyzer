@@ -1,0 +1,196 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DSV",
+ "company": "DSV A/S",
+ "as_of": "2008-01-11",
+ "price_date": "2008-01-11",
+ "price": 98.5,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); freight forwarding signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'eksponeret over for aktivitetsudviklingen i samfundet' (exposed to the level of activity in society, Annual Report 2006's first risk factor); no disruption theme in the registry is live for a freight forwarder on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'eksponeret over for aktivitetsudviklingen i samfundet' (exposed to the level of activity in society, Annual Report 2006's first risk factor); no disruption theme in the registry is live for a freight forwarder on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; Ratio B 1.16x; +18% to EPP floor; model-vs-market gap -0.50; conservative 2yr +22%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.16,
+  "ratio_b_fmt": "1.16x",
+  "epp": 83.75,
+  "epp_gap_pct": 17.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.05,
+  "sca": -0.007,
+  "adj_composite": 2.042,
+  "market_composite": 2.54,
+  "adj_gap": -0.5,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 22.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.35,
+    "pe": 14.7,
+    "price": 49,
+    "desc": "EPS +0.0%/yr (worst year FY05-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.43,
+    "pe": 28.3,
+    "price": 125,
+    "desc": "EPS +15.0%/yr (FY07 revenue outlook + margin + buyback); P/E at its 3.0-yr median"
+   },
+   "BULL": {
+    "eps": 4.43,
+    "pe": 31.9,
+    "price": 141,
+    "desc": "EPS +15.0%/yr (FY05-FY06 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.43,
+    "pe": 36.1,
+    "price": 160,
+    "desc": "EPS +15.0%/yr (no 2-yr run in FY05-FY06: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.16,
+   "epp_gap_pct": 17.6,
+   "adj_gap": -0.5,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.5,
+   "epp_gap_pct": 17.6,
+   "adj_gap": 0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 22.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.98,
+   "epp_gap_pct": 17.6,
+   "adj_gap": -1.45,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.0,
+   "epp_gap_pct": 17.6,
+   "adj_gap": -0.36,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 22.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.31,
+   "epp_gap_pct": 17.6,
+   "adj_gap": -0.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.16,
+   "epp_gap_pct": 17.6,
+   "adj_gap": -0.2,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.16,
+   "epp_gap_pct": 5.0,
+   "adj_gap": -0.5,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.16,
+   "epp_gap_pct": 17.6,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 22.0,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "DSV (retrospective, 2008-01-11) ◐ WATCHLIST — Ratio B 1.16x (50.3% downside to Bear DKK 49 / +43.1% upside to Bull DKK 141) | Adj composite 2.04 vs market 2.54: gap -0.50 [MODESTLY OVERVALUED] | +18% above the EPP floor DKK 84 (25x FY07E DKK 3.35) | Conservative 2-yr case: +22.0% total (+11.0%/yr) | At 29.4x FY07E the 15% hurdle price DKK 130 sits between the BASE and BULL cases; revenue +11.0% in the first nine months of 2007, forward revenues +10.4% (FY07 revenue outlook); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "DV6",
+   "published": "2007-03-23",
+   "title": "DSV annual report 2006",
+   "url": "http://regnskaber.virk.dk/82533285/Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDA2MDEwMTsyMDA2MTIzMTtSO1I.tif",
+   "supports": "FY2005 and FY2006 earnings per share, revenue, shares, divisions, dividend"
+  },
+  {
+   "id": "DV5",
+   "published": "2006-05-08",
+   "title": "DSV annual report 2005",
+   "url": "http://regnskaber.virk.dk/82533285/Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDA1MDEwMTsyMDA1MTIzMTtSO1I.tif",
+   "supports": "2004 and 2005 figures under IFRS; 2004's special items"
+  },
+  {
+   "id": "DV8",
+   "published": "2007-08-03",
+   "title": "DSV half-year report 2007 (announcement no. 252)",
+   "url": "http://regnskaber.virk.dk/82533285/Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDA3MDEwMTsyMDA3MDYzMDtIO0g.tif",
+   "supports": "half-year 2007 results"
+  },
+  {
+   "id": "DV9",
+   "published": "2007-10-31",
+   "title": "DSV third-quarter report 2007 (announcement no. 266)",
+   "url": "http://regnskaber.virk.dk/82533285/Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDA3MDcwMTsyMDA3MDkzMDtEO0Q.tif",
+   "supports": "nine-month 2007 results, raised 2007 outlook"
+  },
+  {
+   "id": "W0",
+   "published": "2008-01-11",
+   "title": "Yahoo Finance daily prices, DSV.CO (Copenhagen, Danish kroner) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DSV.CO/history",
+   "supports": "close DKK 98.50 as traded on AS_OF, 52-week range, realized vol, beta, the 3.0-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

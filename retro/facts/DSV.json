@@ -144,7 +144,6 @@
    "published": "2007-03-23",
    "sources": [
     "DV6",
-    "DV7",
     "DV5"
    ],
    "company": "DSV A/S",
@@ -206,7 +205,8 @@
    "published": "2008-03-04",
    "sources": [
     "DV10",
-    "DV6"
+    "DV6",
+    "DV5"
    ],
    "company": "DSV A/S",
    "exchange": "OMX Nordic Exchange Copenhagen",
@@ -271,6 +271,7 @@
    "sources": [
     "DV14",
     "DV6",
+    "DV5",
     "DV10"
    ],
    "company": "DSV A/S",

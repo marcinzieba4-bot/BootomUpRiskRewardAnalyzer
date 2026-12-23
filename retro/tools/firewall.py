@@ -1326,6 +1326,9 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <UBER plant>
          # </UBER plant>
          # <DSV plant>
+         "DSV": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", span="PLANTED", period="PLANTED", sales_b=0.1, sales_pct=-99.0,
+                     op_margin=1.0, op_margin_bp=-9000.0, gross_margin=1.0, gross_margin_bp=-9000.0, road_pct=-99.0, airsea_pct=-99.0, shares_m=1.0, next_print="PLANTED",
+                     raw={k: {"sales": [100, 10000], "gross": [1, 9100], "ebita": [1, 9100]} for k in ("group", "road", "airsea")}),
          # </DSV plant>
          # <FER plant>
          # </FER plant>
@@ -1682,6 +1685,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <UBER guide plant>
                # </UBER guide plant>
                # <DSV guide plant>
+               "DSV": dict(year_m=[1, 2], base_m=100, year_pct=[-99.0, -98.0], margin=0.1, words="PLANTED", margin_words="PLANTED",
+                           quarter={"name": "PLANTED", "budget_m": 1, "year_ago_m": 100, "pct": -99.0, "year_ago_from": ["DV6"]}),
                # </DSV guide plant>
                # <FER guide plant>
                # </FER guide plant>
@@ -8472,6 +8477,22 @@ try:
     # <UBER firewall block>
     # </UBER firewall block>
     # <DSV firewall block>
+    if TICKER == "DSV":    # a later vintage whose every figure and text is planted; a later outlook for every year guided and the cutoff's and next; a
+                           # later dated note of each kind, dividend, event and distribution; a later outlook that was not reached (DSV 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        w = {k: ("PLANTED" if isinstance(x, str) else x) for k, x in copy.deepcopy(v0).items()}
+        w.update(published=later, sources=[last["source"]], pe_window_start="2098-01-01", dividend_annual=9.99, prev_fy_op_margin=-50.0, prev_fy_net_margin=-50.0,
+                 prev_fy_sales_growth=-60.0, prev_fy_op_growth=-60.0, prev_fy_eps_growth=-60.0, tax_rate=0.99, cf_b=999.0, inv_b=999.0, net_debt_b=999.0, groups=[["PLANTED", 1, -99]])
+        for k, x in (("eps_normalized", 0.01), ("revenue_dkk_b", 0.01), ("shares_m", 1.0)):
+            w[k] = {y: x for y in v0[k]}
+        f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
+        for k in ("specials", "abx", "capital"):
+            f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
+        f["unreached_prints"].append({"quarter": "Q2 2098", "published": later, "what": "PLANTED", "evidence": "PLANTED"})
+        for k in ("events", "distributions", "dividends"):
+            f[k].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
     # </DSV firewall block>
     # <FER firewall block>
     # </FER firewall block>
