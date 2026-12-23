@@ -1191,6 +1191,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <MPC plant>
          # </MPC plant>
          # <ENI plant>
+         "ENI": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.001, sales_pct=-99.0,
+                     pretax_margin=-9900.0, pretax_margin_bp=-1000000.0, production_pct=-99.0, gas_pct=-99.0, refining_pct=-99.0,
+                     eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED", diluted_shares_m=1.0, next_print="PLANTED", production_note="PLANTED",
+                     sales_note="PLANTED", pretax_margin_note="PLANTED", capex_note="PLANTED",
+                     raw=dict(rev_m=1, rev_prior_m=100, pretax_m=-99, pretax_prior_m=100, oe_kbd=1, oe_prior_kbd=100, gas_bcm=1,
+                              gas_prior_bcm=100, ref_mt=1, ref_prior_mt=100)),
          # </ENI plant>
          # <SHEL plant>
          # </SHEL plant>
@@ -1506,6 +1512,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <MPC guide plant>
                # </MPC guide plant>
                # <ENI guide plant>
+               "ENI": dict(production_quote="PLANTED"),
                # </ENI guide plant>
                # <SHEL guide plant>
                # </SHEL guide plant>
@@ -7656,6 +7663,28 @@ try:
         sys.exit(1 if gate_bad or changed or planted else 0)
     # </MPC firewall block>
     # <ENI firewall block>
+    if TICKER == "ENI":    # a later Q4 print with absurd full-year actuals for the year after the latest one public before the cutoff; a later
+                           # vintage whose every text and figure the models quote is planted; a later production outlook for every year guided and
+                           # for the cutoff's and the next; a later dividend, event and split (ENI 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        q4 = copy.deepcopy(last)
+        q4.update(quarter=f"Q4 {y0 + 1}", fy=y0 + 1, q=4, fy_actual={
+            "fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_eur_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED",
+            "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "sales_growth": -60.0, "production_pct": -60.0, "production_note": "PLANTED",
+            "tax_rate": 0.99, "tax_note": "PLANTED"})
+        f["prints"].append(q4)
+        w = {k: ("PLANTED" if isinstance(x, str) else x) for k, x in copy.deepcopy(v0).items()}
+        w.update(published=later, source=last["source"], sources=[last["source"]], pe_window_start="2099-01-01", prev_fy_pretax_margin=-50.0,
+                 prev_fy_sales_growth=-60.0, prev_fy_production_pct=-60.0, tax_rate=0.99, fcf_b=99.0, cash_b=99.0, dividend_annual=9.99,
+                 groups=[["PLANTED", 1, -99]], **{k: {y: 0.01 for y in v0[k]} for k in ("eps_normalized", "revenue_eur_b", "diluted_shares_m")})
+        f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
+        f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]      # the generic plant's guides carry fields the builder refuses
+        for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
+        f["dividends"].append({"published": later, "source": last["source"], "annual": 9.99, "note": "PLANTED"})
+        for k in ("events", "splits"):
+            f[k].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
     # </ENI firewall block>
     # <SHEL firewall block>
     # </SHEL firewall block>
