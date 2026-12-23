@@ -83718,6 +83718,8 @@ volumes, dividends, authorizations, guides) and every other 8-K by item text. So
 - **Recasts:** no 10-K restates a year's EPS, sales, income or share count (asserted). From the Q2 2024 release the segments are realigned and Renewable
   Fuels is one of them. That release gives pre-tax income by segment only, so the segment lines change with the FY2024 10-K. It also revises the year-ago
   production and marketing sales, used as that release shows them. Chemicals has had no sales since 2022 and leaves the bridge with FY2023.
+- **FY2020 stays out:** no filing of the range restates its adjusted EPS to a profit (asserted). The Q4 2021 release prints $(0.89) again, and no later
+  Q4 release or 10-K gives an adjusted figure for it. It would return from the filing that did (the D 2012 and AMD FY2017 rule).
 - **The window:** 2011 leaves with FY2021, and FY2020 stays excluded. BEAR is 2016's -63.2%/yr until 2015 leaves with FY2025 (2026-02-05), then 2024's
   -61.1%/yr. XBULL is 2016 to 2018's +103.8%/yr throughout.
 - **Net buyback:** +4.2%/yr with FY2021 (+4.7% before), then +3.0%, +2.6%, +2.9% and +3.0%; the shares issued for Phillips 66 Partners are inside

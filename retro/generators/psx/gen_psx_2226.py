@@ -432,6 +432,14 @@ for fy, t in ten.items():
                         "reading": f"in scope, on the watch list: its scope names fuel retail ('{OUTLETS[fy]}'), and the {doc}'s own words tie "
                                    "vehicles that use no petroleum-based fuel to demand"})
 
+# FY2020 stays out while the company's own adjusted figure is a loss (method r2) and would return from a filing that restates it to a profit. The
+# Q4 2021 release prints it again as a loss; no later Q4 release has a 2020 column, and no 10-K prints an adjusted figure for any year
+assert first(rel["Q4 2021"]["p1"], ADJ_ROW)[4] == -0.89
+for q in ("Q4 2022", "Q4 2023", "Q4 2024", "Q4 2025"):
+    assert not [l for k in ("p1", "p2") for l in lines(rel[q][k]) if re.search(r"(^|\| )2020( \||$)", l)], q
+for fy, t in ten.items():
+    assert not [l for l in lines(t["p"]) if re.search(r"adjusted (earnings|net income|loss|\(loss\))", l, re.I)], fy
+
 # ── dividends, repurchase programs, deals ────────────────────────────────────
 rq = lambda q, s: (rel[q]["day"], rel[q]["sid"], quote(rel[q]["p1"], s))
 qq = lambda q, s: (tenq[q]["day"], tenq[q]["sid"], quote(tenq[q]["p"], s))
