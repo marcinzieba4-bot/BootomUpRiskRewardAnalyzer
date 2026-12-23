@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  HAL  ·  Halliburton Company  ·  $21.79  ·  RETROSPECTIVE as of 2021-03-26
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.62  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2021-03-26; latest print Q4 2020 (2021-01-20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Completion and Productio  $     4.9  $   4.9  $   4.3      +0.0      -0.6
+    -44.1% revenues in FY20
+  Drilling and Evaluation   $     4.1  $   4.1  $   3.7      +0.0      -0.4
+    -21.1% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     9.0  $   9.0  $   8.0      +0.0      -1.0
+  FY2021E = FY20 $14.45B × (1 − 37.6%: no Q1 2021 revenue guide, Q4 2020 revenue as reported, applied to the year); split pro rata to FY20 revenue by segment, $M (HL84)
+  Q4 2020 (2021-01-20): total revenue $3.24B -37.6%; North America -46.9%, outside it -30.1%;
+  segment operating margin 12.33% (+55.6bp); operating margin 10.81% (+29.4bp); EPS $0.18 vs $0.32, continuing operations
+  Activity: outside North America, Latin America -28.8%, Europe/Africa/CIS -27.3%, Middle East/Asia -32.4%; operating income $350M vs $546M, of which the two segments $399M vs $611M; items: EPS and the operating margin as the company states them before $446M of impairments and other charges ($395M after tax), and the year-ago ones before $2,198M of the same; EPS as reported $(0.27), operating income as reported $(96M), the year-ago one as reported $(1,652M)
+  FY21: no EPS, revenue or margin guide in numbers (BASE takes Q4 2020 revenue growth); the Q4 2020 release on its markets, in words, display only: 'I am optimistic about the activity momentum I see in North America, and expect international activity to bottom in the first quarter of this year.'
+
+  FY2021E EPS check:  $9.0B × -22.3% pre-tax × (1−8.6%) ÷ 0.885B  =  $-2.07  (FY2021E: no EPS guide in numbers, FY20's $0.65 from continuing operations stands, before the items the company lists ($(3.34) reported); the check's margin is FY20's as reported, items included)
+  FY2023E BEAR check: $9.0B × -22.3% ÷ 0.876B  =  $-2.09  (scenario $0.10)
+  FY2023E BULL check: $8.0B × -21.9% ÷ 0.876B  =  $-1.83  (scenario $0.45)
+  Every 1pp of pre-tax margin ≈ $0.09 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  North America revenue              -80.0%  ≥-32.0%   ≥17.0%   ≥41.0%    -46.9%  ⚠ BEAR  █░░░
+  Revenue outside North America      -41.0%  ≥-18.0%    ≥6.0%   ≥23.0%    -30.1%  ⚠ BEAR  █░░░
+  Revenue growth                     -66.0%  ≥-26.0%   ≥15.0%   ≥31.0%    -37.6%  ⚠ BEAR  █░░░
+  Segment margin change             -1980.0bp  ≥-840.0bp  ≥300.0bp  ≥670.0bp   +55.6bp  ◦ BASE  ██░░
+  Operating margin change           -2030.0bp  ≥-860.0bp  ≥300.0bp  ≥670.0bp   +29.4bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $22 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.15  →  Gap -2.62  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenue -35.5%, Completion and Production -44.1%, Drilling and Evaluation -21.1%; Q4 segment operating margin 12.33% (+56bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 33.5x FY21E vs a 17.9x 10-yr ex-FY16 median (88th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no Q1 2021 revenue guide, Q4 2020 revenue as reported -37.6% vs a 3.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Net debt $7.26B at December 31, 2020 (the debt its release shows less cash and marketable securities), dividend $0.18 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  North America revenue               -46.9%    -80.0%  -33.1%  Gas drilling in the US and Canada falls
+  Revenue outside North America       -30.1%    -41.0%  -10.9%  Overseas spending follows oil prices
+  Revenue growth                      -37.6%    -66.0%  -28.4%  Customers cut exploration and drilling
+  Segment margin change              +55.6bp  -1980.0bp  -2035.6bp  Pricing falls faster than costs
+  Operating margin change            +29.4bp  -2030.0bp  -2059.4bp  Corporate costs weigh as well
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers oilfield services
+
+  Bear composite:  1.00  →  Bear scenario price: ~$3  (model)  /  $1 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: North America revenue went from -66.6% (Q3 2020) to -46.9% (Q4 2020);
+  the bear case needs customers' drilling budgets to fall far enough that revenue outside North
+  America (-30.1% now) and the operating margin (+29.4bp now) give way. Demand is
+  'particularly sensitive' to customers' capital spending, by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.65  (FY2021E: no EPS guide in numbers, FY20's $0.65 from continuing operations stands, before the items the company lists ($(3.34) reported); the check's margin is FY20's as reported, items included)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2011 8.8x, 2012 8.9x, 2013 11.3x, 2014 9.4x, 2015 21.4x, 2017 31.7x, 2018 13.2x, 2019 14.0x, 2020 7.1x, 2021 26.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $8/share
+  Current $22 vs Updated EPP $8:  +179%  ⚠ far above floor — large drawdown room
+  Bear $1 vs Updated EPP $8:  -87%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  North America revenue                      -32.0      +14.9   BASE floor (vs -47 now)
+  Revenue outside North America              -18.0      +12.1   BASE floor (vs -30 now)
+  Revenue growth                             -26.0      +11.6   BASE floor (vs -38 now)
+  Segment margin change                     -840.0     -895.6   BASE floor (vs +56 now)
+  Operating margin change                   -860.0     -889.4   BASE floor (vs +29 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.65 × (1+0.0%)² = $0.65
+  At 17x P/E (conservative):  $11/share
+  + Cumul. dividends (2yr):  +$0.37/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $11  (▼11 from $22)
+  Conservative total return:  -48% over 2yr  = -24%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (33.5x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2023E EPS of $1.26,
+  i.e. 39.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $6.03  –  $24.74  (at 84th pct of range)
+  Annual dividend:      $0.18/share  (yield 0.8%)
+  Realized vol (1yr):   70% annualized
+  Beta vs broad market: 1.83
+  1-sigma range (1yr):  $7  –  $37  ($22 ± 70%)
+  2-sigma range (1yr):  $-9  –  $52
+  ────────────────────────────────────────────────────────────
+  Bear $1 requires:  ~1.4σ price move  (within normal vol range)
+  An oilfield services company with a 1.8 beta: the stock is +242% off its March
+  low while North America revenue went from -66.6% (Q3 2020) to -46.9% (Q4 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.10  11.2x  $      1    57.2%      1.2%   +56.0pp  EPS -61.2%/yr (worst year FY11-FY20 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        0.26  17.9x  $      5    31.9%      4.3%   +27.6pp  EPS -37.1%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median
+  BULL        0.45  26.1x  $     12     9.1%     15.0%    -5.9pp  EPS -16.4%/yr (FY11-FY20 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.87  34.6x  $     30     1.7%     79.5%   -77.7pp  EPS +15.8%/yr (best 2-yr run FY11-FY20 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $4  /  Market EV: $26  /  Current: $22
+  Conservative EV (2yr, ④): $11 + $0.37 divs = $11 total value
+  Downside (→ Bear $1): 95.4%   Upside (→ Bull $12): -44.9%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $22 the market needs $29 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.15: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +179%    -2.62  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +179%    -2.27  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +179%    -2.62  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +179%    -2.62  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +179%    -2.62  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +179%    -2.32  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +123%    -2.62  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +179%    -2.62  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2021 results (the next quarterly release) — the next read on North America revenue (-46.9% now); no revenue or EPS guide to read it against
+  (2) Segment operating margin — +55.6bp in Q4 2020: pricing and utilization against costs
+  (3) A FY21 guide — none in numbers; the Q4 2020 release: 'I am optimistic about the activity momentum I see in North America, and expect international activity to bottom in the first quarter of this year'
+  (4) Capital expenditures — $728M in 2020 against $1,530M a year earlier
+  (5) Capital return at 34x — a dividend of $0.18 a year; the Q4 2020 release names no share repurchase: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $8  |  ADD below ~$4  |  TRIM above $12
+════════════════════════════════════════════════════════════════════════
+

@@ -5161,6 +5161,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017 (208 dates, README "HAL 2014-2017", `gen_hal_2014.py`): RICH 152, CHEAP 38, FAIR 18. From the Q4 2013 release the company publishes full years without items and the section's rule uses them ($3.00, $3.15, $4.02,
   $1.56 for 2012-2015; 72 classes against the reported figures). 2016 is a loss on that figure too ($(0.02)), so it leaves the history and the window (`eps_excluded`) and 2015's $1.56 stays the anchor through 2017. The year-ago
   quarter without items comes from its own release where no table prints it. The Baker Hughes purchase (2014-11-18 to 2016-05-04), an operational update and a guide for one quarter's EPS are display only (`notes`, `quarter_guide`).
+  2018-2021 (209 dates, README "HAL 2018-2021", `gen_hal_2018.py`): RICH 123, CHEAP 61, FAIR 25. Full years stay the company's figures without items: $1.22, $1.90, $1.24, $0.65 for 2017-2020, though 2017, 2019 and 2020 are losses as
+  reported (107 classes against the reported figures). 2016 stays out: the Q4 2017 release repeats $(0.02). The 2018 revenue standard recasts nothing; Q3 and Q4 2017 operating income is $8M and $4M higher in the 2018 releases (`RECAST`).
+  Dividend $0.045 from 2020-07-24 (the 10-Q). A three-year window moves 84 classes, a five-year one 80, the last four quarters' EPS 62. EV and CRYPTO read: neither applies. EarthStar, InnerVue and ExpressFiber join the anachronism list.
+  A later range starts with the Q4 2021 release (January 2022).
 <!-- HAL notes end -->
 <!-- OXY notes start -->
   OXY (Occidental Petroleum Corporation, NYSE: OXY, CIK 797468), the hundred-and-thirty-fourth ticker, sits in `staging/retrospective/OXY`

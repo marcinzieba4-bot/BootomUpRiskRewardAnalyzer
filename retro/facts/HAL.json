@@ -464,6 +464,153 @@
    "title": "Halliburton Company, Q3 2017 results (8-K) (accession 0000045012-17-000214)",
    "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501217000214/hal_09302017-er8k.htm",
    "supports": "the Q3 2017 print"
+  },
+  "HL67": {
+   "published": "2018-01-23",
+   "filed": "accepted 2018-01-22 17:01 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q4 and full-year 2017 results (8-K) (accession 0000045012-18-000045)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501218000045/hal_12312017-er8k.htm",
+   "supports": "the Q4 2017 print and the 2017 figures"
+  },
+  "HL68": {
+   "published": "2018-02-09",
+   "filed": "accepted 2018-02-09 09:50 ET, before the close",
+   "title": "Halliburton Company, FY2017 Form 10-K (accession 0000045012-18-000059)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501218000059/hal_12312017-10k.htm",
+   "supports": "the FY2017 history vintage: 2013-2017; the business and demand sentences"
+  },
+  "HL69": {
+   "published": "2018-04-23",
+   "filed": "accepted 2018-04-23 13:04 ET, before the close",
+   "title": "Halliburton Company, Q1 2018 results (8-K) (accession 0000045012-18-000082)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501218000082/hal_03312018-er8k.htm",
+   "supports": "the Q1 2018 print"
+  },
+  "HL70": {
+   "published": "2018-07-23",
+   "filed": "accepted 2018-07-23 15:30 ET, before the close",
+   "title": "Halliburton Company, Q2 2018 results (8-K) (accession 0000045012-18-000115)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501218000115/hal_06302018-er8k.htm",
+   "supports": "the Q2 2018 print"
+  },
+  "HL71": {
+   "published": "2018-10-22",
+   "filed": "accepted 2018-10-22 15:41 ET, before the close",
+   "title": "Halliburton Company, Q3 2018 results (8-K) (accession 0000045012-18-000165)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501218000165/hal_09302018-er8k.htm",
+   "supports": "the Q3 2018 print"
+  },
+  "HL72": {
+   "published": "2019-01-23",
+   "filed": "accepted 2019-01-22 17:00 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q4 and full-year 2018 results (8-K) (accession 0000045012-19-000037)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501219000037/hal_12312018-er8k.htm",
+   "supports": "the Q4 2018 print and the 2018 figures"
+  },
+  "HL73": {
+   "published": "2019-02-13",
+   "filed": "accepted 2019-02-13 15:07 ET, before the close",
+   "title": "Halliburton Company, FY2018 Form 10-K (accession 0000045012-19-000044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501219000044/hal12312018-10k.htm",
+   "supports": "the FY2018 history vintage: 2014-2018; the business and demand sentences"
+  },
+  "HL74": {
+   "published": "2019-04-22",
+   "filed": "accepted 2019-04-22 15:28 ET, before the close",
+   "title": "Halliburton Company, Q1 2019 results (8-K) (accession 0000045012-19-000081)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501219000081/hal_03312019-er8k.htm",
+   "supports": "the Q1 2019 print"
+  },
+  "HL75": {
+   "published": "2019-07-22",
+   "filed": "accepted 2019-07-22 14:48 ET, before the close",
+   "title": "Halliburton Company, Q2 2019 results (8-K) (accession 0000045012-19-000109)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501219000109/hal_06302019-er8k.htm",
+   "supports": "the Q2 2019 print"
+  },
+  "HL76": {
+   "published": "2019-10-21",
+   "filed": "accepted 2019-10-21 15:39 ET, before the close",
+   "title": "Halliburton Company, Q3 2019 results (8-K) (accession 0000045012-19-000148)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501219000148/hal09302019-er8k.htm",
+   "supports": "the Q3 2019 print"
+  },
+  "HL77": {
+   "published": "2020-01-22",
+   "filed": "accepted 2020-01-21 16:00 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q4 and full-year 2019 results (8-K) (accession 0000045012-20-000023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501220000023/hal12312019-er8k.htm",
+   "supports": "the Q4 2019 print and the 2019 figures"
+  },
+  "HL78": {
+   "published": "2020-02-12",
+   "filed": "accepted 2020-02-11 16:57 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, FY2019 Form 10-K (accession 0000045012-20-000031)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501220000031/hal12312019-10k.htm",
+   "supports": "the FY2019 history vintage: 2015-2019; the business and demand sentences"
+  },
+  "HL79": {
+   "published": "2020-04-20",
+   "filed": "accepted 2020-04-20 15:13 ET, before the close",
+   "title": "Halliburton Company, Q1 2020 results (8-K) (accession 0000045012-20-000051)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501220000051/hal-20200420.htm",
+   "supports": "the Q1 2020 print"
+  },
+  "HL80": {
+   "published": "2020-07-20",
+   "filed": "accepted 2020-07-20 12:56 ET, before the close",
+   "title": "Halliburton Company, Q2 2020 results (8-K) (accession 0000045012-20-000084)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501220000084/hal-20200720.htm",
+   "supports": "the Q2 2020 print"
+  },
+  "HL81": {
+   "published": "2020-07-24",
+   "filed": "accepted 2020-07-24 10:57 ET, before the close",
+   "title": "Halliburton Company, Q2 2020 Form 10-Q (accession 0000045012-20-000089)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501220000089/hal-20200630.htm",
+   "supports": "the $0.045 quarterly dividend"
+  },
+  "HL82": {
+   "published": "2020-10-19",
+   "filed": "accepted 2020-10-19 14:48 ET, before the close",
+   "title": "Halliburton Company, Q3 2020 results (8-K) (accession 0000045012-20-000103)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501220000103/hal-20201019.htm",
+   "supports": "the Q3 2020 print"
+  },
+  "HL83": {
+   "published": "2021-01-20",
+   "filed": "accepted 2021-01-19 16:39 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q4 and full-year 2020 results (8-K) (accession 0000045012-21-000002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501221000002/hal-20210119.htm",
+   "supports": "the Q4 2020 print and the 2020 figures"
+  },
+  "HL84": {
+   "published": "2021-02-08",
+   "filed": "accepted 2021-02-05 17:09 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, FY2020 Form 10-K (accession 0000045012-21-000009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501221000009/hal-20201231.htm",
+   "supports": "the FY2020 history vintage: 2016-2020; the business and demand sentences"
+  },
+  "HL85": {
+   "published": "2021-04-22",
+   "filed": "accepted 2021-04-21 17:22 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q1 2021 results (8-K) (accession 0000045012-21-000015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501221000015/hal-20210421.htm",
+   "supports": "the Q1 2021 print"
+  },
+  "HL86": {
+   "published": "2021-07-21",
+   "filed": "accepted 2021-07-20 17:02 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q2 2021 results (8-K) (accession 0000045012-21-000039)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501221000039/hal-20210720.htm",
+   "supports": "the Q2 2021 print"
+  },
+  "HL87": {
+   "published": "2021-10-19",
+   "filed": "accepted 2021-10-19 15:53 ET, before the close",
+   "title": "Halliburton Company, Q3 2021 results (8-K) (accession 0000045012-21-000053)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501221000053/hal-20211019.htm",
+   "supports": "the Q3 2021 print"
   }
  },
  "rule_t": {
@@ -3739,6 +3886,932 @@
     "STREAMING": "does not apply: the FY2016 10-K does not contain the word 'streaming', and Halliburton has no television business",
     "ENERGY_TRANSITION": "does not apply: Halliburton provides 'a comprehensive range of services and products to the upstream oil and natural gas industry', and the reserves and the refineries belong to its customers; the FY2016 10-K names the climate rules as a risk to their activity, not to assets of its own ('Changes in environmental requirements related to greenhouse gases and climate change may negatively impact demand for our services')"
    }
+  },
+  {
+   "published": "2018-02-09",
+   "doc": "FY2017 Form 10-K",
+   "sources": [
+    "HL68",
+    "HL67",
+    "HL63",
+    "HL62",
+    "HL56",
+    "HL55",
+    "HL51",
+    "HL50",
+    "HL45",
+    "HL44",
+    "HL40"
+   ],
+   "fy_label": "FY17",
+   "company": "Halliburton Company",
+   "exchange": "NYSE",
+   "symbol": "HAL",
+   "business_line": "oilfield services (Completion and Production; Drilling and Evaluation)",
+   "eps_normalized": {
+    "2008": 2.91,
+    "2009": 1.28,
+    "2010": 1.97,
+    "2011": 3.26,
+    "2012": 3.0,
+    "2013": 3.15,
+    "2014": 4.02,
+    "2015": 1.56,
+    "2017": 1.22
+   },
+   "revenue_usd_b": {
+    "2008": 18.279,
+    "2009": 14.675,
+    "2010": 17.973,
+    "2011": 24.829,
+    "2012": 28.503,
+    "2013": 29.402,
+    "2014": 32.87,
+    "2015": 23.633,
+    "2016": 15.887,
+    "2017": 20.62
+   },
+   "diluted_shares_m": {
+    "2008": 909.0,
+    "2009": 902.0,
+    "2010": 911.0,
+    "2011": 922.0,
+    "2012": 928.0,
+    "2013": 902.0,
+    "2014": 852.0,
+    "2015": 853.0,
+    "2016": 861.0,
+    "2017": 870.0
+   },
+   "eps_detail": {
+    "2008": {
+     "printed": 2.91,
+     "source": "HL40",
+     "divided_by": 1,
+     "gaap": 2.91,
+     "gaap_source": "HL40",
+     "basis": "GAAP"
+    },
+    "2009": {
+     "printed": 1.28,
+     "source": "HL45",
+     "divided_by": 1,
+     "gaap": 1.28,
+     "gaap_source": "HL45",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "printed": 1.97,
+     "source": "HL51",
+     "divided_by": 1,
+     "gaap": 1.97,
+     "gaap_source": "HL51",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 3.26,
+     "source": "HL56",
+     "divided_by": 1,
+     "gaap": 3.26,
+     "gaap_source": "HL56",
+     "basis": "GAAP"
+    },
+    "2012": {
+     "printed": 3.0,
+     "source": "HL44",
+     "divided_by": 1,
+     "gaap": 2.78,
+     "gaap_source": "HL63",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2013": {
+     "printed": 3.15,
+     "source": "HL44",
+     "divided_by": 1,
+     "gaap": 2.33,
+     "gaap_source": "HL68",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2014": {
+     "printed": 4.02,
+     "source": "HL50",
+     "divided_by": 1,
+     "gaap": 4.03,
+     "gaap_source": "HL68",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2015": {
+     "printed": 1.56,
+     "source": "HL55",
+     "divided_by": 1,
+     "gaap": -0.78,
+     "gaap_source": "HL68",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2017": {
+     "printed": 1.22,
+     "source": "HL67",
+     "divided_by": 1,
+     "gaap": -0.51,
+     "gaap_source": "HL68",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    }
+   },
+   "shares_detail": {
+    "2008": {
+     "printed_m": 909.0,
+     "source": "HL40",
+     "times": 1
+    },
+    "2009": {
+     "printed_m": 902.0,
+     "source": "HL45",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 911.0,
+     "source": "HL51",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 922.0,
+     "source": "HL51",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 928.0,
+     "source": "HL51",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 902.0,
+     "source": "HL56",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 852.0,
+     "source": "HL63",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 853.0,
+     "source": "HL68",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 861.0,
+     "source": "HL68",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 870.0,
+     "source": "HL68",
+     "times": 1
+    }
+   },
+   "eps_excluded": {
+    "2016": "a loss even on the company's figure, $(0.02) before its items and $(6.69) with them (HL62)"
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, but 2012 $3.00 (reported $2.78), 2013 $3.15 (reported $2.33), 2014 $4.02 (reported $4.03), 2015 $1.56 (reported $(0.78)), 2017 $1.22 (reported $(0.51)) are the company's own figures before the items it lists; 2016 is excluded: a loss even on the company's figure, $(0.02) before its items and $(6.69) with them (HL62)",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2009": {
+     "source": "HL22",
+     "item_m": -19,
+     "income_m": 1154,
+     "note": "employee separation costs of the third quarter, after tax"
+    },
+    "2010": {
+     "source": "HL28",
+     "item_m": -32,
+     "income_m": 1795,
+     "note": "the impairment of an oil and gas property, after tax"
+    },
+    "2011": {
+     "source": "HL31",
+     "item_m": -46,
+     "income_m": 3005,
+     "note": "the reserve on assets in Libya, after tax"
+    }
+   },
+   "prev_fy_sales_growth": 29.8,
+   "prev_fy_pretax_margin": 3.31,
+   "prev_fy_pretax_margin_note": "income from continuing operations before income taxes as reported, its items included, $682M on $20,620M of revenue",
+   "tax_rate": 1.6584,
+   "tax_note": "$1,131M on the same income (HL68)",
+   "groups": [
+    [
+     "Completion and Production",
+     13077.0,
+     47.2
+    ],
+    [
+     "Drilling and Evaluation",
+     7543.0,
+     7.7
+    ]
+   ],
+   "groups_basis": "FY17 revenue by segment, $M (HL68)",
+   "why": "CYCLICAL, on the 10-K's own words: 'Demand for our services and products is particularly sensitive to the level of exploration, development and production activity of, and the corresponding capital spending by, oil and natural gas companies'. The business: 'We are one of the world’s largest diversified energy services companies'; 'Our services and products are sold in highly competitive markets throughout the world'",
+   "theme_reads": {
+    "CLOUD": "does not apply: the FY2017 10-K does not contain the word 'cloud', and Halliburton sells none of the products in that scope",
+    "ECOMMERCE": "does not apply: the FY2017 10-K does not contain the word 'e-commerce', and Halliburton has no retail or distribution business",
+    "STREAMING": "does not apply: the FY2017 10-K does not contain the word 'streaming', and Halliburton has no television business",
+    "ENERGY_TRANSITION": "does not apply: Halliburton provides 'a comprehensive range of services and products to the energy industry', and the reserves and the refineries belong to its customers; the FY2017 10-K names the climate rules as a risk to their activity, not to assets of its own ('Changes in environmental requirements related to greenhouse gases and climate change may negatively impact demand for our services')"
+   }
+  },
+  {
+   "published": "2019-02-13",
+   "doc": "FY2018 Form 10-K",
+   "sources": [
+    "HL73",
+    "HL72",
+    "HL68",
+    "HL67",
+    "HL63",
+    "HL62",
+    "HL56",
+    "HL55",
+    "HL51",
+    "HL50",
+    "HL45",
+    "HL44"
+   ],
+   "fy_label": "FY18",
+   "company": "Halliburton Company",
+   "exchange": "NYSE",
+   "symbol": "HAL",
+   "business_line": "oilfield services (Completion and Production; Drilling and Evaluation)",
+   "eps_normalized": {
+    "2009": 1.28,
+    "2010": 1.97,
+    "2011": 3.26,
+    "2012": 3.0,
+    "2013": 3.15,
+    "2014": 4.02,
+    "2015": 1.56,
+    "2017": 1.22,
+    "2018": 1.9
+   },
+   "revenue_usd_b": {
+    "2009": 14.675,
+    "2010": 17.973,
+    "2011": 24.829,
+    "2012": 28.503,
+    "2013": 29.402,
+    "2014": 32.87,
+    "2015": 23.633,
+    "2016": 15.887,
+    "2017": 20.62,
+    "2018": 23.995
+   },
+   "diluted_shares_m": {
+    "2009": 902.0,
+    "2010": 911.0,
+    "2011": 922.0,
+    "2012": 928.0,
+    "2013": 902.0,
+    "2014": 852.0,
+    "2015": 853.0,
+    "2016": 861.0,
+    "2017": 870.0,
+    "2018": 877.0
+   },
+   "eps_detail": {
+    "2009": {
+     "printed": 1.28,
+     "source": "HL45",
+     "divided_by": 1,
+     "gaap": 1.28,
+     "gaap_source": "HL45",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "printed": 1.97,
+     "source": "HL51",
+     "divided_by": 1,
+     "gaap": 1.97,
+     "gaap_source": "HL51",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 3.26,
+     "source": "HL56",
+     "divided_by": 1,
+     "gaap": 3.26,
+     "gaap_source": "HL56",
+     "basis": "GAAP"
+    },
+    "2012": {
+     "printed": 3.0,
+     "source": "HL44",
+     "divided_by": 1,
+     "gaap": 2.78,
+     "gaap_source": "HL63",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2013": {
+     "printed": 3.15,
+     "source": "HL44",
+     "divided_by": 1,
+     "gaap": 2.33,
+     "gaap_source": "HL68",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2014": {
+     "printed": 4.02,
+     "source": "HL50",
+     "divided_by": 1,
+     "gaap": 4.03,
+     "gaap_source": "HL73",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2015": {
+     "printed": 1.56,
+     "source": "HL55",
+     "divided_by": 1,
+     "gaap": -0.78,
+     "gaap_source": "HL73",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2017": {
+     "printed": 1.22,
+     "source": "HL67",
+     "divided_by": 1,
+     "gaap": -0.51,
+     "gaap_source": "HL73",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2018": {
+     "printed": 1.9,
+     "source": "HL72",
+     "divided_by": 1,
+     "gaap": 1.89,
+     "gaap_source": "HL73",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    }
+   },
+   "shares_detail": {
+    "2009": {
+     "printed_m": 902.0,
+     "source": "HL45",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 911.0,
+     "source": "HL51",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 922.0,
+     "source": "HL51",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 928.0,
+     "source": "HL51",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 902.0,
+     "source": "HL56",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 852.0,
+     "source": "HL63",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 853.0,
+     "source": "HL68",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 861.0,
+     "source": "HL73",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 870.0,
+     "source": "HL73",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 877.0,
+     "source": "HL73",
+     "times": 1
+    }
+   },
+   "eps_excluded": {
+    "2016": "a loss even on the company's figure, $(0.02) before its items and $(6.69) with them (HL62)"
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, but 2012 $3.00 (reported $2.78), 2013 $3.15 (reported $2.33), 2014 $4.02 (reported $4.03), 2015 $1.56 (reported $(0.78)), 2017 $1.22 (reported $(0.51)), 2018 $1.90 (reported $1.89) are the company's own figures before the items it lists; 2016 is excluded: a loss even on the company's figure, $(0.02) before its items and $(6.69) with them (HL62)",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2009": {
+     "source": "HL22",
+     "item_m": -19,
+     "income_m": 1154,
+     "note": "employee separation costs of the third quarter, after tax"
+    },
+    "2010": {
+     "source": "HL28",
+     "item_m": -32,
+     "income_m": 1795,
+     "note": "the impairment of an oil and gas property, after tax"
+    },
+    "2011": {
+     "source": "HL31",
+     "item_m": -46,
+     "income_m": 3005,
+     "note": "the reserve on assets in Libya, after tax"
+    }
+   },
+   "prev_fy_sales_growth": 16.4,
+   "prev_fy_pretax_margin": 7.56,
+   "prev_fy_pretax_margin_note": "income from continuing operations before income taxes as reported, its items included, $1,814M on $23,995M of revenue",
+   "tax_rate": 0.0865,
+   "tax_note": "$157M on the same income (HL73)",
+   "groups": [
+    [
+     "Completion and Production",
+     15973.0,
+     22.1
+    ],
+    [
+     "Drilling and Evaluation",
+     8022.0,
+     6.4
+    ]
+   ],
+   "groups_basis": "FY18 revenue by segment, $M (HL73)",
+   "why": "CYCLICAL, on the 10-K's own words: 'Demand for our services and products is particularly sensitive to the level of exploration, development and production activity of, and the corresponding capital spending by, oil and natural gas companies'. The business: 'We are one of the world’s largest diversified energy services companies'; 'Our services and products are sold in highly competitive markets throughout the world'",
+   "theme_reads": {
+    "CLOUD": "does not apply: the FY2018 10-K names cloud services among the digital technologies Halliburton itself uses ('Examples of these digital technologies include analytics, automation, and cloud services'), not as a rival to its products",
+    "ECOMMERCE": "does not apply: the FY2018 10-K does not contain the word 'e-commerce', and Halliburton has no retail or distribution business",
+    "STREAMING": "does not apply: the FY2018 10-K does not contain the word 'streaming', and Halliburton has no television business",
+    "ENERGY_TRANSITION": "does not apply: Halliburton provides 'a comprehensive range of services and products to the energy industry', and the reserves and the refineries belong to its customers; the FY2018 10-K names the climate rules as a risk to their activity, not to assets of its own ('Changes in environmental requirements related to greenhouse gases, climate change and alternative energy sources may negatively impact demand for our services')",
+    "EV": "does not apply: Halliburton makes no vehicles or parts for them and sells no fuel; the FY2018 10-K names 'increased demand for alternative fuels and electric vehicles' among the factors in the demand for its customers' oil and gas"
+   }
+  },
+  {
+   "published": "2020-02-12",
+   "doc": "FY2019 Form 10-K",
+   "sources": [
+    "HL78",
+    "HL77",
+    "HL73",
+    "HL72",
+    "HL68",
+    "HL67",
+    "HL63",
+    "HL62",
+    "HL56",
+    "HL55",
+    "HL51",
+    "HL50",
+    "HL44"
+   ],
+   "fy_label": "FY19",
+   "company": "Halliburton Company",
+   "exchange": "NYSE",
+   "symbol": "HAL",
+   "business_line": "oilfield services (Completion and Production; Drilling and Evaluation)",
+   "eps_normalized": {
+    "2010": 1.97,
+    "2011": 3.26,
+    "2012": 3.0,
+    "2013": 3.15,
+    "2014": 4.02,
+    "2015": 1.56,
+    "2017": 1.22,
+    "2018": 1.9,
+    "2019": 1.24
+   },
+   "revenue_usd_b": {
+    "2010": 17.973,
+    "2011": 24.829,
+    "2012": 28.503,
+    "2013": 29.402,
+    "2014": 32.87,
+    "2015": 23.633,
+    "2016": 15.887,
+    "2017": 20.62,
+    "2018": 23.995,
+    "2019": 22.408
+   },
+   "diluted_shares_m": {
+    "2010": 911.0,
+    "2011": 922.0,
+    "2012": 928.0,
+    "2013": 902.0,
+    "2014": 852.0,
+    "2015": 853.0,
+    "2016": 861.0,
+    "2017": 870.0,
+    "2018": 877.0,
+    "2019": 875.0
+   },
+   "eps_detail": {
+    "2010": {
+     "printed": 1.97,
+     "source": "HL51",
+     "divided_by": 1,
+     "gaap": 1.97,
+     "gaap_source": "HL51",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 3.26,
+     "source": "HL56",
+     "divided_by": 1,
+     "gaap": 3.26,
+     "gaap_source": "HL56",
+     "basis": "GAAP"
+    },
+    "2012": {
+     "printed": 3.0,
+     "source": "HL44",
+     "divided_by": 1,
+     "gaap": 2.78,
+     "gaap_source": "HL63",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2013": {
+     "printed": 3.15,
+     "source": "HL44",
+     "divided_by": 1,
+     "gaap": 2.33,
+     "gaap_source": "HL68",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2014": {
+     "printed": 4.02,
+     "source": "HL50",
+     "divided_by": 1,
+     "gaap": 4.03,
+     "gaap_source": "HL73",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2015": {
+     "printed": 1.56,
+     "source": "HL55",
+     "divided_by": 1,
+     "gaap": -0.78,
+     "gaap_source": "HL78",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2017": {
+     "printed": 1.22,
+     "source": "HL67",
+     "divided_by": 1,
+     "gaap": -0.51,
+     "gaap_source": "HL78",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2018": {
+     "printed": 1.9,
+     "source": "HL72",
+     "divided_by": 1,
+     "gaap": 1.89,
+     "gaap_source": "HL78",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2019": {
+     "printed": 1.24,
+     "source": "HL77",
+     "divided_by": 1,
+     "gaap": -1.29,
+     "gaap_source": "HL78",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    }
+   },
+   "shares_detail": {
+    "2010": {
+     "printed_m": 911.0,
+     "source": "HL51",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 922.0,
+     "source": "HL51",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 928.0,
+     "source": "HL51",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 902.0,
+     "source": "HL56",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 852.0,
+     "source": "HL63",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 853.0,
+     "source": "HL68",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 861.0,
+     "source": "HL73",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 870.0,
+     "source": "HL78",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 877.0,
+     "source": "HL78",
+     "times": 1
+    },
+    "2019": {
+     "printed_m": 875.0,
+     "source": "HL78",
+     "times": 1
+    }
+   },
+   "eps_excluded": {
+    "2016": "a loss even on the company's figure, $(0.02) before its items and $(6.69) with them (HL62)"
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, but 2012 $3.00 (reported $2.78), 2013 $3.15 (reported $2.33), 2014 $4.02 (reported $4.03), 2015 $1.56 (reported $(0.78)), 2017 $1.22 (reported $(0.51)), 2018 $1.90 (reported $1.89), 2019 $1.24 (reported $(1.29)) are the company's own figures before the items it lists; 2016 is excluded: a loss even on the company's figure, $(0.02) before its items and $(6.69) with them (HL62)",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2010": {
+     "source": "HL28",
+     "item_m": -32,
+     "income_m": 1795,
+     "note": "the impairment of an oil and gas property, after tax"
+    },
+    "2011": {
+     "source": "HL31",
+     "item_m": -46,
+     "income_m": 3005,
+     "note": "the reserve on assets in Libya, after tax"
+    }
+   },
+   "prev_fy_sales_growth": -6.6,
+   "prev_fy_pretax_margin": -5.01,
+   "prev_fy_pretax_margin_note": "income from continuing operations before income taxes as reported, its items included, $(1,122)M on $22,408M of revenue",
+   "tax_rate": -0.0062,
+   "tax_note": "$7M on the same income (HL78)",
+   "groups": [
+    [
+     "Completion and Production",
+     14031.0,
+     -12.2
+    ],
+    [
+     "Drilling and Evaluation",
+     8377.0,
+     4.4
+    ]
+   ],
+   "groups_basis": "FY19 revenue by segment, $M (HL78)",
+   "why": "CYCLICAL, on the 10-K's own words: 'Demand for our services and products is particularly sensitive to the level of exploration, development and production activity of, and the corresponding capital spending by, oil and natural gas companies'. The business: 'We are one of the world’s largest diversified energy services companies'; 'Our services and products are sold in highly competitive markets throughout the world'",
+   "theme_reads": {
+    "CLOUD": "does not apply: the FY2019 10-K names cloud services among the digital technologies Halliburton itself uses ('Examples of these digital technologies include analytics, automation, and cloud services'), not as a rival to its products",
+    "ECOMMERCE": "does not apply: the FY2019 10-K does not contain the word 'e-commerce', and Halliburton has no retail or distribution business",
+    "STREAMING": "does not apply: the FY2019 10-K does not contain the word 'streaming', and Halliburton has no television business",
+    "ENERGY_TRANSITION": "does not apply: Halliburton provides 'a comprehensive range of services and products to the energy industry', and the reserves and the refineries belong to its customers; the FY2019 10-K names the climate rules as a risk to their activity, not to assets of its own ('Changes in environmental requirements related to greenhouse gases, climate change and alternative energy sources may negatively impact demand for our services')",
+    "EV": "does not apply: Halliburton makes no vehicles or parts for them and sells no fuel; the FY2019 10-K names 'increased demand for alternative energy and electric vehicles' among the factors in the demand for its customers' oil and gas",
+    "CRYPTO": "does not apply: the FY2019 10-K names no cryptocurrency or blockchain, and Halliburton has no payments, banking or exchange business"
+   }
+  },
+  {
+   "published": "2021-02-08",
+   "doc": "FY2020 Form 10-K",
+   "sources": [
+    "HL84",
+    "HL83",
+    "HL78",
+    "HL77",
+    "HL73",
+    "HL72",
+    "HL68",
+    "HL67",
+    "HL63",
+    "HL62",
+    "HL56",
+    "HL55",
+    "HL51",
+    "HL50",
+    "HL44"
+   ],
+   "fy_label": "FY20",
+   "company": "Halliburton Company",
+   "exchange": "NYSE",
+   "symbol": "HAL",
+   "business_line": "oilfield services (Completion and Production; Drilling and Evaluation)",
+   "eps_normalized": {
+    "2011": 3.26,
+    "2012": 3.0,
+    "2013": 3.15,
+    "2014": 4.02,
+    "2015": 1.56,
+    "2017": 1.22,
+    "2018": 1.9,
+    "2019": 1.24,
+    "2020": 0.65
+   },
+   "revenue_usd_b": {
+    "2011": 24.829,
+    "2012": 28.503,
+    "2013": 29.402,
+    "2014": 32.87,
+    "2015": 23.633,
+    "2016": 15.887,
+    "2017": 20.62,
+    "2018": 23.995,
+    "2019": 22.408,
+    "2020": 14.445
+   },
+   "diluted_shares_m": {
+    "2011": 922.0,
+    "2012": 928.0,
+    "2013": 902.0,
+    "2014": 852.0,
+    "2015": 853.0,
+    "2016": 861.0,
+    "2017": 870.0,
+    "2018": 877.0,
+    "2019": 875.0,
+    "2020": 881.0
+   },
+   "eps_detail": {
+    "2011": {
+     "printed": 3.26,
+     "source": "HL56",
+     "divided_by": 1,
+     "gaap": 3.26,
+     "gaap_source": "HL56",
+     "basis": "GAAP"
+    },
+    "2012": {
+     "printed": 3.0,
+     "source": "HL44",
+     "divided_by": 1,
+     "gaap": 2.78,
+     "gaap_source": "HL63",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2013": {
+     "printed": 3.15,
+     "source": "HL44",
+     "divided_by": 1,
+     "gaap": 2.33,
+     "gaap_source": "HL68",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2014": {
+     "printed": 4.02,
+     "source": "HL50",
+     "divided_by": 1,
+     "gaap": 4.03,
+     "gaap_source": "HL73",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2015": {
+     "printed": 1.56,
+     "source": "HL55",
+     "divided_by": 1,
+     "gaap": -0.78,
+     "gaap_source": "HL78",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2017": {
+     "printed": 1.22,
+     "source": "HL67",
+     "divided_by": 1,
+     "gaap": -0.51,
+     "gaap_source": "HL84",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2018": {
+     "printed": 1.9,
+     "source": "HL72",
+     "divided_by": 1,
+     "gaap": 1.89,
+     "gaap_source": "HL84",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2019": {
+     "printed": 1.24,
+     "source": "HL77",
+     "divided_by": 1,
+     "gaap": -1.29,
+     "gaap_source": "HL84",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    },
+    "2020": {
+     "printed": 0.65,
+     "source": "HL83",
+     "divided_by": 1,
+     "gaap": -3.34,
+     "gaap_source": "HL84",
+     "basis": "before the items the company lists, as its Q4 release published it"
+    }
+   },
+   "shares_detail": {
+    "2011": {
+     "printed_m": 922.0,
+     "source": "HL51",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 928.0,
+     "source": "HL51",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 902.0,
+     "source": "HL56",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 852.0,
+     "source": "HL63",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 853.0,
+     "source": "HL68",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 861.0,
+     "source": "HL73",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 870.0,
+     "source": "HL78",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 877.0,
+     "source": "HL84",
+     "times": 1
+    },
+    "2019": {
+     "printed_m": 875.0,
+     "source": "HL84",
+     "times": 1
+    },
+    "2020": {
+     "printed_m": 881.0,
+     "source": "HL84",
+     "times": 1
+    }
+   },
+   "eps_excluded": {
+    "2016": "a loss even on the company's figure, $(0.02) before its items and $(6.69) with them (HL62)"
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, but 2012 $3.00 (reported $2.78), 2013 $3.15 (reported $2.33), 2014 $4.02 (reported $4.03), 2015 $1.56 (reported $(0.78)), 2017 $1.22 (reported $(0.51)), 2018 $1.90 (reported $1.89), 2019 $1.24 (reported $(1.29)), 2020 $0.65 (reported $(3.34)) are the company's own figures before the items it lists; 2016 is excluded: a loss even on the company's figure, $(0.02) before its items and $(6.69) with them (HL62)",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2011": {
+     "source": "HL31",
+     "item_m": -46,
+     "income_m": 3005,
+     "note": "the reserve on assets in Libya, after tax"
+    }
+   },
+   "prev_fy_sales_growth": -35.5,
+   "prev_fy_pretax_margin": -22.29,
+   "prev_fy_pretax_margin_note": "income from continuing operations before income taxes as reported, its items included, $(3,220)M on $14,445M of revenue",
+   "tax_rate": 0.0863,
+   "tax_note": "$(278)M on the same income (HL84)",
+   "groups": [
+    [
+     "Completion and Production",
+     7839.0,
+     -44.1
+    ],
+    [
+     "Drilling and Evaluation",
+     6606.0,
+     -21.1
+    ]
+   ],
+   "groups_basis": "FY20 revenue by segment, $M (HL84)",
+   "why": "CYCLICAL, on the 10-K's own words: 'Demand for our services and products is particularly sensitive to the level of exploration, development and production activity of, and the corresponding capital spending by, oil and natural gas companies'. The business: 'We are one of the world’s largest diversified energy services companies'; 'Our services and products are sold in highly competitive markets throughout the world'",
+   "theme_reads": {
+    "CLOUD": "does not apply: the FY2020 10-K names cloud services among the digital technologies Halliburton itself uses ('Examples of these digital technologies include analytics, automation, and cloud services') and among those its Landmark software line sells ('provides cloud based digital services and artificial intelligence solutions on an open architecture for subsurface insights'), not as a rival to its products",
+    "ECOMMERCE": "does not apply: the FY2020 10-K does not contain the word 'e-commerce', and Halliburton has no retail or distribution business",
+    "STREAMING": "does not apply: the FY2020 10-K does not contain the word 'streaming', and Halliburton has no television business",
+    "ENERGY_TRANSITION": "does not apply: Halliburton provides 'a comprehensive range of services and products to the energy industry', and the reserves and the refineries belong to its customers; the FY2020 10-K names the climate rules as a risk to their activity, not to assets of its own ('Changes in environmental requirements related to greenhouse gases, climate change, and alternative energy sources may negatively impact demand for our services and products')",
+    "EV": "does not apply: Halliburton makes no vehicles or parts for them and sells no fuel; the FY2020 10-K names 'increased demand for alternative energy and electric vehicles' among the factors in the demand for its customers' oil and gas",
+    "CRYPTO": "does not apply: the FY2020 10-K names no cryptocurrency or blockchain, and Halliburton has no payments, banking or exchange business"
+   }
   }
  ],
  "prints": [
@@ -5995,6 +7068,857 @@
    "outlook": "I am confident we are working on the right things that create the most value and generate the highest returns.",
    "buyback_quote": "",
    "next_print": "Q4 2017 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 2017",
+   "fy": 2017,
+   "q": 4,
+   "published": "2018-01-23",
+   "source": "HL67",
+   "release": "2018-01-23",
+   "release_time": "8-K accepted 2018-01-22 17:01 ET, after the close: counted from the next trading day; the release was issued on January 22, 2018",
+   "raw": {
+    "rev_m": 5940.0,
+    "rev_prior_m": 4021.0,
+    "na_m": 3400.0,
+    "na_prior_m": 1802.0,
+    "seg_m": 843.0,
+    "seg_prior_m": 333.0,
+    "seg_adj_m": 843.0,
+    "op_m": 379.0,
+    "op_prior_m": 53.0,
+    "op_adj_m": 764.0,
+    "pt_m": 244.0,
+    "pt_prior_m": -175.0,
+    "seg_prior_adj_m": 333.0,
+    "op_prior_adj_m": 276.0,
+    "corp_items_m": 385.0,
+    "corp_items_prior_m": 223.0
+   },
+   "sales_b": 5.94,
+   "sales_pct": 47.7,
+   "na_pct": 88.7,
+   "intl_pct": 14.5,
+   "seg_margin": 14.19,
+   "seg_margin_bp": 591.0,
+   "op_margin": 12.86,
+   "op_margin_bp": 599.8,
+   "eps_q": 0.53,
+   "eps_q_prior": 0.04,
+   "eps_gaap": -0.92,
+   "eps_gaap_prior": -0.17,
+   "items_note": "EPS and the operating margin as the company states them before a $385M charge on receivables in Venezuela, and EPS before $882M of tax charges, mostly from the United States tax reform ($1,267M after tax in all); the year-ago ones before $169M of impairments and other charges and a $54M class action settlement",
+   "areas_note": "Latin America +43.7%, Europe/Africa/CIS +14.8%, Middle East/Asia +3.0%",
+   "diluted_shares_m": 873.0,
+   "net_debt_m": 8605.0,
+   "net_debt_date": "December 31, 2017",
+   "capex_note": "$1,373M in 2017 against $798M a year earlier",
+   "outlook": "The North America completions market is tight, and demand for our completions equipment and our service quality remains strong.",
+   "buyback_quote": "",
+   "next_print": "Q1 2018 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2017,
+    "fy_label": "FY17",
+    "eps_normalized": 1.22,
+    "eps_reported": -0.51,
+    "revenue_usd_b": 20.62,
+    "diluted_shares_m": 870.0,
+    "sales_growth": 29.8,
+    "pretax_margin": 3.31,
+    "pretax_margin_note": "income from continuing operations before income taxes as reported, its items included, $682M on $20,620M of revenue",
+    "tax_rate": 1.6584,
+    "tax_note": "$1,131M on the same income",
+    "groups": [
+     [
+      "Completion and Production",
+      13077.0,
+      47.2
+     ],
+     [
+      "Drilling and Evaluation",
+      7543.0,
+      7.7
+     ]
+    ],
+    "groups_basis": "FY17 revenue by segment, $M (HL67)"
+   }
+  },
+  {
+   "quarter": "Q1 2018",
+   "fy": 2018,
+   "q": 1,
+   "published": "2018-04-23",
+   "source": "HL69",
+   "release": "2018-04-23",
+   "release_time": "8-K accepted 2018-04-23 13:04 ET, before the close; the release was issued on April 23, 2018",
+   "raw": {
+    "rev_m": 5740.0,
+    "rev_prior_m": 4279.0,
+    "na_m": 3517.0,
+    "na_prior_m": 2231.0,
+    "seg_m": 688.0,
+    "seg_prior_m": 269.0,
+    "seg_adj_m": 688.0,
+    "op_m": 354.0,
+    "op_prior_m": 203.0,
+    "op_adj_m": 619.0,
+    "pt_m": 189.0,
+    "pt_prior_m": -57.0,
+    "corp_items_m": 265.0
+   },
+   "sales_b": 5.74,
+   "sales_pct": 34.1,
+   "na_pct": 57.6,
+   "intl_pct": 8.5,
+   "seg_margin": 11.99,
+   "seg_margin_bp": 570.0,
+   "op_margin": 10.78,
+   "op_margin_bp": 604.0,
+   "eps_q": 0.41,
+   "eps_q_prior": 0.04,
+   "eps_gaap": 0.05,
+   "eps_gaap_prior": -0.04,
+   "items_note": "EPS and the operating margin as the company states them before a $265M write-down of its remaining investment in Venezuela ($312M with the taxes on it); the year-ago EPS before $104M of costs of redeeming debt early",
+   "areas_note": "Latin America -1.3%, Europe/Africa/CIS +18.5%, Middle East/Asia +7.0%",
+   "diluted_shares_m": 878.0,
+   "net_debt_m": 8562.0,
+   "net_debt_date": "March 31, 2018",
+   "capex_note": "$501M in Q1 2018 against $265M a year earlier",
+   "outlook": "Activity in U.S. land remains resilient as our customers have a large portfolio of economically viable projects in today’s commodity price environment.",
+   "buyback_quote": "",
+   "next_print": "Q2 2018 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 2018",
+   "fy": 2018,
+   "q": 2,
+   "published": "2018-07-23",
+   "source": "HL70",
+   "release": "2018-07-23",
+   "release_time": "8-K accepted 2018-07-23 15:30 ET, before the close; the release was issued on July 23, 2018",
+   "raw": {
+    "rev_m": 6147.0,
+    "rev_prior_m": 4957.0,
+    "na_m": 3834.0,
+    "na_prior_m": 2770.0,
+    "seg_m": 860.0,
+    "seg_prior_m": 522.0,
+    "seg_adj_m": 860.0,
+    "op_m": 789.0,
+    "op_prior_m": 146.0,
+    "op_adj_m": 789.0,
+    "pt_m": 633.0,
+    "pt_prior_m": -1.0,
+    "seg_prior_adj_m": 522.0,
+    "op_prior_adj_m": 408.0,
+    "corp_items_prior_m": 262.0
+   },
+   "sales_b": 6.147,
+   "sales_pct": 24.0,
+   "na_pct": 38.4,
+   "intl_pct": 5.8,
+   "seg_margin": 13.99,
+   "seg_margin_bp": 346.0,
+   "op_margin": 12.84,
+   "op_margin_bp": 460.5,
+   "eps_q": 0.58,
+   "eps_q_prior": 0.23,
+   "eps_gaap": 0.58,
+   "eps_gaap_prior": 0.03,
+   "items_note": "the release names none in the quarter; the year-ago EPS and operating margin are the company's before a $262M write-down of a promissory note in Venezuela",
+   "areas_note": "Latin America -5.7%, Europe/Africa/CIS +6.9%, Middle East/Asia +10.8%",
+   "diluted_shares_m": 880.0,
+   "net_debt_m": 8813.0,
+   "net_debt_date": "June 30, 2018",
+   "capex_note": "$1,066M in the first six months of 2018 against $592M a year earlier",
+   "outlook": "Despite pricing levels that have yet to fully rebound from the recent down cycle, we are achieving outstanding margins.",
+   "buyback_quote": "",
+   "next_print": "Q3 2018 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 2018",
+   "fy": 2018,
+   "q": 3,
+   "published": "2018-10-22",
+   "source": "HL71",
+   "release": "2018-10-22",
+   "release_time": "8-K accepted 2018-10-22 15:41 ET, before the close; the release was issued on October 22, 2018",
+   "raw": {
+    "rev_m": 6172.0,
+    "rev_prior_m": 5444.0,
+    "na_m": 3739.0,
+    "na_prior_m": 3163.0,
+    "seg_m": 794.0,
+    "seg_prior_m": 713.0,
+    "seg_adj_m": 794.0,
+    "op_m": 716.0,
+    "op_prior_m": 642.0,
+    "op_adj_m": 716.0,
+    "pt_m": 534.0,
+    "pt_prior_m": 496.0
+   },
+   "sales_b": 6.172,
+   "sales_pct": 13.4,
+   "na_pct": 18.2,
+   "intl_pct": 6.7,
+   "seg_margin": 12.86,
+   "seg_margin_bp": -23.2,
+   "op_margin": 11.6,
+   "op_margin_bp": -19.2,
+   "eps_q": 0.5,
+   "eps_q_prior": 0.42,
+   "eps_gaap": 0.5,
+   "eps_gaap_prior": 0.42,
+   "items_note": "the release names none in the quarter or the year-ago one, whose operating income it prints $8M higher than that quarter's own release did",
+   "areas_note": "Latin America -1.5%, Europe/Africa/CIS +4.8%, Middle East/Asia +12.1%",
+   "diluted_shares_m": 878.0,
+   "net_debt_m": 8402.0,
+   "net_debt_date": "September 30, 2018",
+   "capex_note": "$1,475M in the first nine months of 2018 against $934M a year earlier",
+   "outlook": "In North America, a combination of offtake capacity constraints and our customers’ budget exhaustion led to less demand than expected for completion services.",
+   "buyback_quote": "During the third quarter of 2018, Halliburton repurchased $200 million of common stock.",
+   "next_print": "Q4 2018 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 2018",
+   "fy": 2018,
+   "q": 4,
+   "published": "2019-01-23",
+   "source": "HL72",
+   "release": "2019-01-23",
+   "release_time": "8-K accepted 2019-01-22 17:00 ET, after the close: counted from the next trading day; the release was issued on January 22, 2019",
+   "raw": {
+    "rev_m": 5936.0,
+    "rev_prior_m": 5940.0,
+    "na_m": 3341.0,
+    "na_prior_m": 3400.0,
+    "seg_m": 681.0,
+    "seg_prior_m": 847.0,
+    "seg_adj_m": 681.0,
+    "op_m": 608.0,
+    "op_prior_m": 383.0,
+    "op_adj_m": 608.0,
+    "pt_m": 458.0,
+    "pt_prior_m": 244.0,
+    "seg_prior_adj_m": 847.0,
+    "op_prior_adj_m": 768.0,
+    "corp_items_prior_m": 385.0
+   },
+   "sales_b": 5.936,
+   "sales_pct": -0.1,
+   "na_pct": -1.7,
+   "intl_pct": 2.2,
+   "seg_margin": 11.47,
+   "seg_margin_bp": -278.7,
+   "op_margin": 10.24,
+   "op_margin_bp": -268.7,
+   "eps_q": 0.41,
+   "eps_q_prior": 0.53,
+   "eps_gaap": 0.76,
+   "eps_gaap_prior": -0.92,
+   "items_note": "EPS as the company states it before a $306M tax benefit from a change in its corporate structure, none of it in operating income; the year-ago ones before the $385M charge on receivables in Venezuela and $882M of tax charges, the operating income printed $4M higher than that quarter's own release did",
+   "areas_note": "Latin America -1.3%, Europe/Africa/CIS -3.9%, Middle East/Asia +8.1%",
+   "diluted_shares_m": 873.0,
+   "net_debt_m": 8449.0,
+   "net_debt_date": "December 31, 2018",
+   "capex_note": "$2,026M in 2018 against $1,373M a year earlier",
+   "outlook": "As expected, in North America, the demand for completion services decreased during the fourth quarter, leading to lower pricing for hydraulic fracturing services.",
+   "buyback_quote": "During the fourth quarter of 2018, Halliburton repurchased $200 million of common stock.",
+   "next_print": "Q1 2019 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2018,
+    "fy_label": "FY18",
+    "eps_normalized": 1.9,
+    "eps_reported": 1.89,
+    "revenue_usd_b": 23.995,
+    "diluted_shares_m": 877.0,
+    "sales_growth": 16.4,
+    "pretax_margin": 7.56,
+    "pretax_margin_note": "income from continuing operations before income taxes as reported, its items included, $1,814M on $23,995M of revenue",
+    "tax_rate": 0.0865,
+    "tax_note": "$157M on the same income",
+    "groups": [
+     [
+      "Completion and Production",
+      15973.0,
+      22.1
+     ],
+     [
+      "Drilling and Evaluation",
+      8022.0,
+      6.4
+     ]
+    ],
+    "groups_basis": "FY18 revenue by segment, $M (HL72)"
+   }
+  },
+  {
+   "quarter": "Q1 2019",
+   "fy": 2019,
+   "q": 1,
+   "published": "2019-04-22",
+   "source": "HL74",
+   "release": "2019-04-22",
+   "release_time": "8-K accepted 2019-04-22 15:28 ET, before the close; the release was issued on April 22, 2019",
+   "raw": {
+    "rev_m": 5737.0,
+    "rev_prior_m": 5740.0,
+    "na_m": 3275.0,
+    "na_prior_m": 3517.0,
+    "seg_m": 491.0,
+    "seg_prior_m": 688.0,
+    "seg_adj_m": 491.0,
+    "op_m": 365.0,
+    "op_prior_m": 354.0,
+    "op_adj_m": 426.0,
+    "pt_m": 192.0,
+    "pt_prior_m": 189.0,
+    "seg_prior_adj_m": 688.0,
+    "op_prior_adj_m": 619.0,
+    "corp_items_m": 61.0,
+    "corp_items_prior_m": 265.0
+   },
+   "sales_b": 5.737,
+   "sales_pct": -0.1,
+   "na_pct": -6.9,
+   "intl_pct": 10.8,
+   "seg_margin": 8.56,
+   "seg_margin_bp": -342.8,
+   "op_margin": 7.43,
+   "op_margin_bp": -335.8,
+   "eps_q": 0.23,
+   "eps_q_prior": 0.41,
+   "eps_gaap": 0.17,
+   "eps_gaap_prior": 0.05,
+   "items_note": "EPS and the operating margin as the company states them before $61M of impairments and other charges ($49M after tax), and the year-ago ones before the $265M write-down in Venezuela",
+   "areas_note": "Latin America +28.4%, Europe/Africa/CIS +4.5%, Middle East/Asia +7.3%",
+   "diluted_shares_m": 873.0,
+   "net_debt_m": 8927.0,
+   "net_debt_date": "March 31, 2019",
+   "capex_note": "$437M in Q1 2019 against $501M a year earlier",
+   "outlook": "We believe the worst in the pricing deterioration is now behind us. For the next couple of quarters, I see demand for our services progressing modestly.",
+   "buyback_quote": "",
+   "next_print": "Q2 2019 results (the next quarterly release)",
+   "target_quote": "International revenue increased 11% year over year, which was a great first step towards our expectation of high single-digit international growth for all of 2019."
+  },
+  {
+   "quarter": "Q2 2019",
+   "fy": 2019,
+   "q": 2,
+   "published": "2019-07-22",
+   "source": "HL75",
+   "release": "2019-07-22",
+   "release_time": "8-K accepted 2019-07-22 14:48 ET, before the close; the release was issued on July 22, 2019",
+   "raw": {
+    "rev_m": 5930.0,
+    "rev_prior_m": 6147.0,
+    "na_m": 3327.0,
+    "na_prior_m": 3834.0,
+    "seg_m": 615.0,
+    "seg_prior_m": 860.0,
+    "seg_adj_m": 615.0,
+    "op_m": 303.0,
+    "op_prior_m": 789.0,
+    "op_adj_m": 550.0,
+    "pt_m": 151.0,
+    "pt_prior_m": 633.0,
+    "corp_items_m": 247.0
+   },
+   "sales_b": 5.93,
+   "sales_pct": -3.5,
+   "na_pct": -13.2,
+   "intl_pct": 12.5,
+   "seg_margin": 10.37,
+   "seg_margin_bp": -362.0,
+   "op_margin": 9.27,
+   "op_margin_bp": -356.1,
+   "eps_q": 0.35,
+   "eps_q_prior": 0.58,
+   "eps_gaap": 0.09,
+   "eps_gaap_prior": 0.58,
+   "items_note": "EPS and the operating margin as the company states them before $247M of impairments and other charges ($228M after tax); none in the year-ago quarter",
+   "areas_note": "Latin America +19.2%, Europe/Africa/CIS +13.4%, Middle East/Asia +9.1%",
+   "diluted_shares_m": 875.0,
+   "net_debt_m": 9131.0,
+   "net_debt_date": "June 30, 2019",
+   "capex_note": "$845M in the first six months of 2019 against $1,066M a year earlier",
+   "outlook": "Momentum is building internationally and activity improvement should continue into 2020.",
+   "buyback_quote": "During the second quarter of 2019, Halliburton repurchased approximately 4.5 million shares of common stock at a total cost of $100 million.",
+   "next_print": "Q3 2019 results (the next quarterly release)",
+   "target_quote": "International revenue increased 6% sequentially, confirming our expectation of high single-digit international growth for all of 2019."
+  },
+  {
+   "quarter": "Q3 2019",
+   "fy": 2019,
+   "q": 3,
+   "published": "2019-10-21",
+   "source": "HL76",
+   "release": "2019-10-21",
+   "release_time": "8-K accepted 2019-10-21 15:39 ET, before the close; the release was issued on October 21, 2019",
+   "raw": {
+    "rev_m": 5550.0,
+    "rev_prior_m": 6172.0,
+    "na_m": 2949.0,
+    "na_prior_m": 3739.0,
+    "seg_m": 596.0,
+    "seg_prior_m": 794.0,
+    "seg_adj_m": 596.0,
+    "op_m": 536.0,
+    "op_prior_m": 716.0,
+    "op_adj_m": 536.0,
+    "pt_m": 372.0,
+    "pt_prior_m": 534.0
+   },
+   "sales_b": 5.55,
+   "sales_pct": -10.1,
+   "na_pct": -21.1,
+   "intl_pct": 6.9,
+   "seg_margin": 10.74,
+   "seg_margin_bp": -212.6,
+   "op_margin": 9.66,
+   "op_margin_bp": -194.3,
+   "eps_q": 0.34,
+   "eps_q_prior": 0.5,
+   "eps_gaap": 0.34,
+   "eps_gaap_prior": 0.5,
+   "items_note": "the release names none in the quarter or the year-ago one",
+   "areas_note": "Latin America +16.5%, Europe/Africa/CIS +9.8%, Middle East/Asia +0.7%",
+   "diluted_shares_m": 876.0,
+   "net_debt_m": 8742.0,
+   "net_debt_date": "September 30, 2019",
+   "capex_note": "$1,190M in the first nine months of 2019 against $1,475M a year earlier",
+   "outlook": "Our North America revenue decreased 11% sequentially driven by customer activity declines and the execution of our new playbook.",
+   "buyback_quote": "",
+   "next_print": "Q4 2019 results (the next quarterly release)",
+   "target_quote": "International revenue, which was flat sequentially, was up 10% year to date and we remain confident that we will achieve high single-digit international growth for all of 2019."
+  },
+  {
+   "quarter": "Q4 2019",
+   "fy": 2019,
+   "q": 4,
+   "published": "2020-01-22",
+   "source": "HL77",
+   "release": "2020-01-22",
+   "release_time": "8-K accepted 2020-01-21 16:00 ET, after the close: counted from the next trading day; the release was issued on January 21, 2020",
+   "raw": {
+    "rev_m": 5191.0,
+    "rev_prior_m": 5936.0,
+    "na_m": 2333.0,
+    "na_prior_m": 3341.0,
+    "seg_m": 611.0,
+    "seg_prior_m": 681.0,
+    "seg_adj_m": 611.0,
+    "op_m": -1652.0,
+    "op_prior_m": 608.0,
+    "op_adj_m": 546.0,
+    "pt_m": -1837.0,
+    "pt_prior_m": 458.0,
+    "corp_items_m": 2198.0
+   },
+   "sales_b": 5.191,
+   "sales_pct": -12.6,
+   "na_pct": -30.2,
+   "intl_pct": 10.1,
+   "seg_margin": 11.77,
+   "seg_margin_bp": 29.8,
+   "op_margin": 10.52,
+   "op_margin_bp": 27.6,
+   "eps_q": 0.32,
+   "eps_q_prior": 0.41,
+   "eps_gaap": -1.88,
+   "eps_gaap_prior": 0.76,
+   "items_note": "EPS and the operating margin as the company states them before $2,198M of impairments and other charges ($1,938M after tax), and the year-ago EPS before a $306M tax benefit",
+   "areas_note": "Latin America -1.5%, Europe/Africa/CIS +18.4%, Middle East/Asia +10.9%",
+   "diluted_shares_m": 878.0,
+   "net_debt_m": 8048.0,
+   "net_debt_date": "December 31, 2019",
+   "capex_note": "$1,530M in 2019 against $2,026M a year earlier",
+   "outlook": "While we expect customer spending in North America to be down again this year, we will continue executing our playbook, implementing our service delivery improvement strategy, and focusing on maximizing our returns.",
+   "buyback_quote": "",
+   "next_print": "Q1 2020 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2019,
+    "fy_label": "FY19",
+    "eps_normalized": 1.24,
+    "eps_reported": -1.29,
+    "revenue_usd_b": 22.408,
+    "diluted_shares_m": 875.0,
+    "sales_growth": -6.6,
+    "pretax_margin": -5.01,
+    "pretax_margin_note": "income from continuing operations before income taxes as reported, its items included, $(1,122)M on $22,408M of revenue",
+    "tax_rate": -0.0062,
+    "tax_note": "$7M on the same income",
+    "groups": [
+     [
+      "Completion and Production",
+      14031.0,
+      -12.2
+     ],
+     [
+      "Drilling and Evaluation",
+      8377.0,
+      4.4
+     ]
+    ],
+    "groups_basis": "FY19 revenue by segment, $M (HL77)"
+   }
+  },
+  {
+   "quarter": "Q1 2020",
+   "fy": 2020,
+   "q": 1,
+   "published": "2020-04-20",
+   "source": "HL79",
+   "release": "2020-04-20",
+   "release_time": "8-K accepted 2020-04-20 15:13 ET, before the close; the release was issued on April 20, 2020",
+   "raw": {
+    "rev_m": 5037.0,
+    "rev_prior_m": 5737.0,
+    "na_m": 2460.0,
+    "na_prior_m": 3275.0,
+    "seg_m": 562.0,
+    "seg_prior_m": 491.0,
+    "seg_adj_m": 562.0,
+    "op_m": -571.0,
+    "op_prior_m": 365.0,
+    "op_adj_m": 502.0,
+    "pt_m": -896.0,
+    "pt_prior_m": 192.0,
+    "seg_prior_adj_m": 491.0,
+    "op_prior_adj_m": 426.0,
+    "corp_items_m": 1073.0,
+    "corp_items_prior_m": 61.0
+   },
+   "sales_b": 5.037,
+   "sales_pct": -12.2,
+   "na_pct": -24.9,
+   "intl_pct": 4.7,
+   "seg_margin": 11.16,
+   "seg_margin_bp": 259.9,
+   "op_margin": 9.97,
+   "op_margin_bp": 254.1,
+   "eps_q": 0.31,
+   "eps_q_prior": 0.23,
+   "eps_gaap": -1.16,
+   "eps_gaap_prior": 0.17,
+   "items_note": "EPS and the operating margin as the company states them before $1,073M of impairments and other charges, and EPS before a $168M loss on redeeming debt early and a $310M tax charge ($1,287M after tax in all); the year-ago ones before $61M of impairments and other charges",
+   "areas_note": "Latin America -12.1%, Europe/Africa/CIS +11.1%, Middle East/Asia +9.1%",
+   "diluted_shares_m": 878.0,
+   "net_debt_m": 8441.0,
+   "net_debt_date": "March 31, 2020",
+   "capex_note": "$213M in Q1 2020 against $437M a year earlier",
+   "outlook": "Consequently, we expect activity in North America land to sharply decline during the second quarter and remain depressed through year-end, impacting all basins.",
+   "buyback_quote": "",
+   "next_print": "Q2 2020 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 2020",
+   "fy": 2020,
+   "q": 2,
+   "published": "2020-07-20",
+   "source": "HL80",
+   "release": "2020-07-20",
+   "release_time": "8-K accepted 2020-07-20 12:56 ET, before the close; the release was issued on July 20, 2020",
+   "raw": {
+    "rev_m": 3196.0,
+    "rev_prior_m": 5930.0,
+    "na_m": 1049.0,
+    "na_prior_m": 3327.0,
+    "seg_m": 286.0,
+    "seg_prior_m": 615.0,
+    "seg_adj_m": 286.0,
+    "op_m": -1911.0,
+    "op_prior_m": 303.0,
+    "op_adj_m": 236.0,
+    "pt_m": -2083.0,
+    "pt_prior_m": 151.0,
+    "seg_prior_adj_m": 615.0,
+    "op_prior_adj_m": 550.0,
+    "corp_items_m": 2147.0,
+    "corp_items_prior_m": 247.0
+   },
+   "sales_b": 3.196,
+   "sales_pct": -46.1,
+   "na_pct": -68.5,
+   "intl_pct": -17.5,
+   "seg_margin": 8.95,
+   "seg_margin_bp": -142.2,
+   "op_margin": 7.38,
+   "op_margin_bp": -189.1,
+   "eps_q": 0.05,
+   "eps_q_prior": 0.35,
+   "eps_gaap": -1.91,
+   "eps_gaap_prior": 0.09,
+   "items_note": "EPS and the operating margin as the company states them before $2,147M of impairments and other charges ($1,722M after tax); the year-ago ones are the company's before $247M of the same",
+   "areas_note": "Latin America -39.4%, Europe/Africa/CIS -16.0%, Middle East/Asia -8.2%",
+   "diluted_shares_m": 877.0,
+   "net_debt_m": 8015.0,
+   "net_debt_date": "June 30, 2020",
+   "capex_note": "$355M in the first six months of 2020 against $845M a year earlier",
+   "outlook": "Halliburton’s second quarter performance in a tough market shows we can execute quickly and aggressively to deliver solid financial results and free cash flow despite a severe drop in global activity.",
+   "buyback_quote": "",
+   "next_print": "Q3 2020 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 2020",
+   "fy": 2020,
+   "q": 3,
+   "published": "2020-10-19",
+   "source": "HL82",
+   "release": "2020-10-19",
+   "release_time": "8-K accepted 2020-10-19 14:48 ET, before the close; the release was issued on October 19, 2020",
+   "raw": {
+    "rev_m": 2975.0,
+    "rev_prior_m": 5550.0,
+    "na_m": 984.0,
+    "na_prior_m": 2949.0,
+    "seg_m": 317.0,
+    "seg_prior_m": 596.0,
+    "seg_adj_m": 317.0,
+    "op_m": 142.0,
+    "op_prior_m": 536.0,
+    "op_adj_m": 275.0,
+    "pt_m": -1.0,
+    "pt_prior_m": 372.0,
+    "corp_items_m": 133.0
+   },
+   "sales_b": 2.975,
+   "sales_pct": -46.4,
+   "na_pct": -66.6,
+   "intl_pct": -23.5,
+   "seg_margin": 10.66,
+   "seg_margin_bp": -8.3,
+   "op_margin": 9.24,
+   "op_margin_bp": -41.4,
+   "eps_q": 0.11,
+   "eps_q_prior": 0.34,
+   "eps_gaap": -0.02,
+   "eps_gaap_prior": 0.34,
+   "items_note": "EPS and the operating margin as the company states them before $133M of severance and other charges ($117M after tax); none in the year-ago quarter",
+   "areas_note": "Latin America -37.5%, Europe/Africa/CIS -21.9%, Middle East/Asia -17.2%",
+   "diluted_shares_m": 882.0,
+   "net_debt_m": 7712.0,
+   "net_debt_date": "September 30, 2020",
+   "capex_note": "$510M in the first nine months of 2020 against $1,190M a year earlier",
+   "outlook": "The pace of activity declines in the international markets is slowing, while the North America industry structure continues to improve, and activity is stabilizing.",
+   "buyback_quote": "",
+   "next_print": "Q4 2020 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 2020",
+   "fy": 2020,
+   "q": 4,
+   "published": "2021-01-20",
+   "source": "HL83",
+   "release": "2021-01-20",
+   "release_time": "8-K accepted 2021-01-19 16:39 ET, after the close: counted from the next trading day; the release was issued on January 19, 2021",
+   "raw": {
+    "rev_m": 3237.0,
+    "rev_prior_m": 5191.0,
+    "na_m": 1238.0,
+    "na_prior_m": 2333.0,
+    "seg_m": 399.0,
+    "seg_prior_m": 611.0,
+    "seg_adj_m": 399.0,
+    "op_m": -96.0,
+    "op_prior_m": -1652.0,
+    "op_adj_m": 350.0,
+    "pt_m": -240.0,
+    "pt_prior_m": -1837.0,
+    "seg_prior_adj_m": 611.0,
+    "op_prior_adj_m": 546.0,
+    "corp_items_m": 446.0,
+    "corp_items_prior_m": 2198.0
+   },
+   "sales_b": 3.237,
+   "sales_pct": -37.6,
+   "na_pct": -46.9,
+   "intl_pct": -30.1,
+   "seg_margin": 12.33,
+   "seg_margin_bp": 55.6,
+   "op_margin": 10.81,
+   "op_margin_bp": 29.4,
+   "eps_q": 0.18,
+   "eps_q_prior": 0.32,
+   "eps_gaap": -0.27,
+   "eps_gaap_prior": -1.88,
+   "items_note": "EPS and the operating margin as the company states them before $446M of impairments and other charges ($395M after tax), and the year-ago ones before $2,198M of the same",
+   "areas_note": "Latin America -28.8%, Europe/Africa/CIS -27.3%, Middle East/Asia -32.4%",
+   "diluted_shares_m": 885.0,
+   "net_debt_m": 7264.0,
+   "net_debt_date": "December 31, 2020",
+   "capex_note": "$728M in 2020 against $1,530M a year earlier",
+   "outlook": "I am optimistic about the activity momentum I see in North America, and expect international activity to bottom in the first quarter of this year.",
+   "buyback_quote": "",
+   "next_print": "Q1 2021 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2020,
+    "fy_label": "FY20",
+    "eps_normalized": 0.65,
+    "eps_reported": -3.34,
+    "revenue_usd_b": 14.445,
+    "diluted_shares_m": 881.0,
+    "sales_growth": -35.5,
+    "pretax_margin": -22.29,
+    "pretax_margin_note": "income from continuing operations before income taxes as reported, its items included, $(3,220)M on $14,445M of revenue",
+    "tax_rate": 0.0863,
+    "tax_note": "$(278)M on the same income",
+    "groups": [
+     [
+      "Completion and Production",
+      7839.0,
+      -44.1
+     ],
+     [
+      "Drilling and Evaluation",
+      6606.0,
+      -21.1
+     ]
+    ],
+    "groups_basis": "FY20 revenue by segment, $M (HL83)"
+   }
+  },
+  {
+   "quarter": "Q1 2021",
+   "fy": 2021,
+   "q": 1,
+   "published": "2021-04-22",
+   "source": "HL85",
+   "release": "2021-04-22",
+   "release_time": "8-K accepted 2021-04-21 17:22 ET, after the close: counted from the next trading day; the release was issued on April 21, 2021",
+   "raw": {
+    "rev_m": 3451.0,
+    "rev_prior_m": 5037.0,
+    "na_m": 1404.0,
+    "na_prior_m": 2460.0,
+    "seg_m": 423.0,
+    "seg_prior_m": 562.0,
+    "seg_adj_m": 423.0,
+    "op_m": 370.0,
+    "op_prior_m": -571.0,
+    "op_adj_m": 370.0,
+    "pt_m": 223.0,
+    "pt_prior_m": -896.0,
+    "seg_prior_adj_m": 562.0,
+    "op_prior_adj_m": 502.0,
+    "corp_items_prior_m": 1073.0
+   },
+   "sales_b": 3.451,
+   "sales_pct": -31.5,
+   "na_pct": -42.9,
+   "intl_pct": -20.6,
+   "seg_margin": 12.26,
+   "seg_margin_bp": 110.0,
+   "op_margin": 10.72,
+   "op_margin_bp": 75.5,
+   "eps_q": 0.19,
+   "eps_q_prior": 0.31,
+   "eps_gaap": 0.19,
+   "eps_gaap_prior": -1.16,
+   "items_note": "the release names none in the quarter; the year-ago EPS and operating margin are the company's before $1,073M of impairments and other charges, and EPS before a $168M loss on redeeming debt early and a $310M tax charge",
+   "areas_note": "Latin America +3.7%, Europe/Africa/CIS -23.7%, Middle East/Asia -28.6%",
+   "diluted_shares_m": 889.0,
+   "net_debt_m": 7196.0,
+   "net_debt_date": "March 31, 2021",
+   "capex_note": "$104M in Q1 2021 against $213M a year earlier",
+   "outlook": "I expect international activity growth to accelerate, and the early positive momentum in North America gives me confidence in the activity cadence for the rest of the year.",
+   "buyback_quote": "",
+   "next_print": "Q2 2021 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 2021",
+   "fy": 2021,
+   "q": 2,
+   "published": "2021-07-21",
+   "source": "HL86",
+   "release": "2021-07-21",
+   "release_time": "8-K accepted 2021-07-20 17:02 ET, after the close: counted from the next trading day; the release was issued on July 20, 2021",
+   "raw": {
+    "rev_m": 3707.0,
+    "rev_prior_m": 3196.0,
+    "na_m": 1569.0,
+    "na_prior_m": 1049.0,
+    "seg_m": 492.0,
+    "seg_prior_m": 286.0,
+    "seg_adj_m": 492.0,
+    "op_m": 434.0,
+    "op_prior_m": -1911.0,
+    "op_adj_m": 434.0,
+    "pt_m": 295.0,
+    "pt_prior_m": -2083.0,
+    "seg_prior_adj_m": 286.0,
+    "op_prior_adj_m": 236.0,
+    "corp_items_prior_m": 2147.0
+   },
+   "sales_b": 3.707,
+   "sales_pct": 16.0,
+   "na_pct": 49.6,
+   "intl_pct": -0.4,
+   "seg_margin": 13.27,
+   "seg_margin_bp": 432.4,
+   "op_margin": 11.71,
+   "op_margin_bp": 432.3,
+   "eps_q": 0.26,
+   "eps_q_prior": 0.05,
+   "eps_gaap": 0.26,
+   "eps_gaap_prior": -1.91,
+   "items_note": "the release names none in the quarter; the year-ago EPS and operating margin are that quarter's own release's, before $2,147M of impairments and other charges",
+   "areas_note": "Latin America +54.3%, Europe/Africa/CIS -1.7%, Middle East/Asia -16.7%",
+   "diluted_shares_m": 890.0,
+   "net_debt_m": 6981.0,
+   "net_debt_date": "June 30, 2021",
+   "capex_note": "$295M in the first six months of 2021 against $355M a year earlier",
+   "outlook": "The positive activity momentum we see in North America and international markets today, combined with our expectations for future customer demand, gives us conviction for an unfolding multi-year upcycle.",
+   "buyback_quote": "",
+   "next_print": "Q3 2021 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 2021",
+   "fy": 2021,
+   "q": 3,
+   "published": "2021-10-19",
+   "source": "HL87",
+   "release": "2021-10-19",
+   "release_time": "8-K accepted 2021-10-19 15:53 ET, before the close; the release was issued on October 19, 2021",
+   "raw": {
+    "rev_m": 3860.0,
+    "rev_prior_m": 2975.0,
+    "na_m": 1615.0,
+    "na_prior_m": 984.0,
+    "seg_m": 508.0,
+    "seg_prior_m": 317.0,
+    "seg_adj_m": 508.0,
+    "op_m": 446.0,
+    "op_prior_m": 142.0,
+    "op_adj_m": 458.0,
+    "pt_m": 316.0,
+    "pt_prior_m": -1.0,
+    "seg_prior_adj_m": 317.0,
+    "op_prior_adj_m": 275.0,
+    "corp_items_m": 12.0,
+    "corp_items_prior_m": 133.0
+   },
+   "sales_b": 3.86,
+   "sales_pct": 29.7,
+   "na_pct": 64.1,
+   "intl_pct": 12.8,
+   "seg_margin": 13.16,
+   "seg_margin_bp": 250.5,
+   "op_margin": 11.87,
+   "op_margin_bp": 262.2,
+   "eps_q": 0.28,
+   "eps_q_prior": 0.11,
+   "eps_gaap": 0.26,
+   "eps_gaap_prior": -0.02,
+   "items_note": "EPS and the operating margin as the company states them before a net $12M of charges, a $74M gain on a real estate transaction among them, and the year-ago ones before $133M of severance and other charges",
+   "areas_note": "Latin America +64.2%, Europe/Africa/CIS +4.2%, Middle East/Asia -1.8%",
+   "diluted_shares_m": 894.0,
+   "net_debt_m": 6504.0,
+   "net_debt_date": "September 30, 2021",
+   "capex_note": "$483M in the first nine months of 2021 against $510M a year earlier",
+   "outlook": "Structural global commodity tightness drives increased demand for our services, both internationally and in North America.",
+   "buyback_quote": "",
+   "next_print": "Q4 2021 results (the next quarterly release)"
   }
  ],
  "guides": [],
@@ -6026,6 +7950,13 @@
    "quarterly": 0.18,
    "quote": "This is evidenced by our 20% dividend increase announced today, which means our quarterly dividend has doubled in the last two years",
    "note": "$0.18 a quarter, $0.15 raised by 20% in October 2014 (the release gives the raise in percent)"
+  },
+  {
+   "published": "2020-07-24",
+   "source": "HL81",
+   "quarterly": 0.045,
+   "quote": "During the second quarter of 2020, based on our market outlook, we reduced our quarterly dividend rate from $0.18 per common share to $0.045 per common share",
+   "note": "$0.045 a quarter, cut from $0.18 in the second quarter of 2020"
   }
  ],
  "events": [],
