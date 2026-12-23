@@ -165,6 +165,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 OR           # the OR series (L'Oréal S.A.) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
     python3 retro/tools/firewall.py 2022-01-01 KHC          # KHC 2018-2021: also a planted excluded year, outlook words, a recast vintage and a replacing note
+    python3 retro/tools/firewall.py 2026-12-19 KHC          # KHC 2022-2026: also a planted organic guide, repurchase program and move of the listing
     python3 retro/tools/firewall.py 2010-01-01 SNW          # the SNW series (sanofi-aventis, Euronext Paris; retro/README.md, "SNW")
     python3 retro/tools/firewall.py 2010-01-01 BAS          # the BAS series (BASF, Xetra; retro/README.md, "BAS")
     python3 retro/tools/firewall.py 2014-01-01 BAS          # BAS 2010-2013: also a planted reading of CLOUD
@@ -7167,7 +7168,8 @@ try:
             "quarter": "Q4 2099", "fy": 2099, "q": 4, "published": later, "source": last["source"], "release": later, "release_time": "PLANTED",
             "raw": r, "eps_adjusted": 9.99, "eps_adjusted_prior": 0.01, "shares_note": "PLANTED", "next_print": "PLANTED", "weeks_note": "PLANTED",
             "prior_quarter": {"quarter": "PLANTED", "source": last["source"], "volume_pct": -99.0, "organic_pct": -99.0}, **build_khc.derived(r),
-            "guide": {"fy": 2100, "eps": None, "none_given": "PLANTED"},
+            "guide": {"fy": 2100, "eps": None, "none_given": "PLANTED", "organic": [-99.0, 99.0], "organic_quote": "PLANTED",
+                      "eps_adjusted": [0.01, 9.99], "eps_adjusted_quote": "PLANTED"},
             "fy_actual": {"fy": 2099, "eps": 99.99, "eps_gaap": 99.99, "revenue_m": 1.0, "net_income_m": 9.0, "diluted_shares_m": 1.0,
                           "pretax_margin": -99.0, "tax_rate": 0.99, "sales_growth": -99.0, "one_off_test": {"kept": True}, "excluded": False,
                           "groups": [["PLANTED", 1, -99]],
@@ -7176,7 +7178,7 @@ try:
         x.update(quarter="Q4 2098", fy=2098, guide={"fy": 2099, "eps": None, "none_given": "PLANTED", "words": "PLANTED"})
         x["fy_actual"].update(fy=2098, eps=None, eps_gaap=-9.99, one_off_test={"kept": False}, excluded=True, excluded_note="PLANTED")
         f["prints"].insert(-1, x)
-        years = tuple(str(y) for y in range(2014, 2022))
+        years = tuple(str(y) for y in range(2014, 2027))
         v = copy.deepcopy(f0["history_vintages"][-1])
         v.update(published=later, source=last["source"], fy_label="FY99", periods=whole, eps_normalized={y: 0.01 for y in years},
                  eps_gaap={y: 0.01 for y in years}, eps_excluded={"2013": "PLANTED"}, also_sources=[last["source"]], revenue_usd_b={y: 0.01 for y in years},
@@ -7193,6 +7195,9 @@ try:
         for th in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"):
             f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "doc": "PLANTED", "reading": "PLANTED",
                                      "risk_quote": "PLANTED", "effect_quote": "PLANTED"})
+        f["buyback_programs"].append({"published": later, "source": last["source"], "text": "PLANTED", "quote": "PLANTED"})
+        for eff in (later, "2015-07-06"):     # a move of the listing made public later, even one that says it took effect long before
+            f["exchanges"].append({"published": later, "source": last["source"], "effective": eff, "short": "PLANTED", "name": "PLANTED", "quote": "PLANTED"})
         for k in ("guides", "guide_words", "restatements", "events", "company_names"):
             f[k].append({"published": later, "source": last["source"], "fy": 2099, "quote": "PLANTED"})
         with open(FACTS, "w", encoding="utf-8") as fh:
