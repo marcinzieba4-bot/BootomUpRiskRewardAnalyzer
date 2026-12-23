@@ -632,6 +632,181 @@
    "title": "Ingersoll-Rand plc, Q3 2017 Form 10-Q (accession 0001466258-17-000232)",
    "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625817000232/ir-10qxq3x09302017.htm",
    "supports": "the $0.45 quarterly dividend"
+  },
+  "IR91": {
+   "published": "2018-01-31",
+   "filed": "accepted 2018-01-31 06:51 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q4 and full-year 2017 results (8-K) (accession 0001466258-18-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625818000006/q42017earningsrelease.htm",
+   "supports": "the Q4 2017 print, the 2017 figures as reported and as adjusted, the FY2018 guide"
+  },
+  "IR92": {
+   "published": "2018-02-12",
+   "filed": "accepted 2018-02-12 15:18 ET, during the session, before the close",
+   "title": "Ingersoll-Rand plc, FY2017 Form 10-K (accession 0001466258-18-000063)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625818000063/ir-10kx12312017.htm",
+   "supports": "the FY2017 history vintage: 2013-2017; the business sentences"
+  },
+  "IR93": {
+   "published": "2018-04-25",
+   "filed": "accepted 2018-04-25 09:08 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q1 2018 results (8-K) (accession 0001466258-18-000121)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625818000121/q1-2018earningsrelease.htm",
+   "supports": "the Q1 2018 print"
+  },
+  "IR94": {
+   "published": "2018-07-25",
+   "filed": "accepted 2018-07-25 08:35 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q2 2018 results (8-K) (accession 0001466258-18-000195)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625818000195/q2-2018earningsrelease.htm",
+   "supports": "the Q2 2018 print and its guide; the $0.53 quarterly dividend"
+  },
+  "IR95": {
+   "published": "2018-10-24",
+   "filed": "accepted 2018-10-24 08:45 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q3 2018 results (8-K) (accession 0001466258-18-000220)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625818000220/q3-2018earningsrelease.htm",
+   "supports": "the Q3 2018 print and its EPS guide"
+  },
+  "IR96": {
+   "published": "2019-01-30",
+   "filed": "accepted 2019-01-30 08:17 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q4 and full-year 2018 results (8-K) (accession 0001466258-19-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625819000005/q42018earningsrelease.htm",
+   "supports": "the Q4 2018 print, the 2018 figures as reported and as adjusted, the FY2019 guide"
+  },
+  "IR97": {
+   "published": "2019-02-12",
+   "filed": "accepted 2019-02-12 14:34 ET, during the session, before the close",
+   "title": "Ingersoll-Rand plc, FY2018 Form 10-K (accession 0001466258-19-000073)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625819000073/ir-10kx12312018.htm",
+   "supports": "the FY2018 history vintage: 2014-2018; the business sentences"
+  },
+  "IR98": {
+   "published": "2019-04-30",
+   "filed": "accepted 2019-04-30 08:58 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q1 2019 results (8-K) (accession 0001466258-19-000141)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625819000141/q1-2019earningsrelease.htm",
+   "supports": "the Q1 2019 print and its EPS guide"
+  },
+  "IR99": {
+   "published": "2019-07-30",
+   "filed": "accepted 2019-07-30 08:22 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q2 2019 results (8-K) (accession 0001466258-19-000248)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625819000248/q2-2019earningsrelease.htm",
+   "supports": "the Q2 2019 print and its EPS guide"
+  },
+  "IR100": {
+   "published": "2019-10-29",
+   "filed": "accepted 2019-10-29 08:22 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q3 2019 results (8-K) (accession 0001466258-19-000262)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625819000262/q3-2019earningsrelease.htm",
+   "supports": "the Q3 2019 print and its EPS guide"
+  },
+  "IR101": {
+   "published": "2020-01-29",
+   "filed": "accepted 2020-01-29 07:58 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q4 and full-year 2019 results (8-K) (accession 0001466258-20-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625820000005/q4-2019earningsrelease.htm",
+   "supports": "the Q4 2019 print, the 2019 figures as reported and as adjusted"
+  },
+  "IR102": {
+   "published": "2020-01-29",
+   "filed": "accepted 2020-01-29 07:58 ET, before the open",
+   "title": "Ingersoll-Rand plc, 2020 guidance slide (8-K) (accession 0001466258-20-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625820000005/q4-2019earningsrelease.htm",
+   "supports": "the 2020 revenue guide for the company without its Industrial segment"
+  },
+  "IR103": {
+   "published": "2020-02-18",
+   "filed": "accepted 2020-02-18 08:20 ET, before the open",
+   "title": "Ingersoll-Rand plc, FY2019 Form 10-K (accession 0001466258-20-000064)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625820000064/ir-10kx12312019.htm",
+   "supports": "the FY2019 history vintage: 2015-2019; the business sentences"
+  },
+  "IR104": {
+   "published": "2020-03-02",
+   "filed": "accepted 2020-03-02 07:28 ET, before the open",
+   "title": "Trane Technologies plc, completion of the separation of Industrial, new name and symbol (8-K) (accession 0001140361-20-004470)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000114036120004470/nc10009348x1_form8k.htm",
+   "supports": "0.8824 of a Gardner Denver share for each share, distributed on February 29, 2020; the name and the symbol TT"
+  },
+  "IR105": {
+   "published": "2020-03-06",
+   "filed": "accepted 2020-03-05 16:49 ET, after the close: counted from the next trading day",
+   "title": "Trane Technologies plc, pro forma statements without Industrial (8-K) (accession 0001466258-20-000089)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625820000089/a8-kdiscontinuedoperat.htm",
+   "supports": "2017-2019 without Industrial"
+  },
+  "IR106": {
+   "published": "2020-03-06",
+   "filed": "accepted 2020-03-05 16:49 ET, after the close: counted from the next trading day",
+   "title": "Trane Technologies plc, selected adjusted figures without Industrial (8-K) (accession 0001466258-20-000089)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625820000089/a8-kdiscontinuedoperat.htm",
+   "supports": "2018 and 2019 adjusted, without Industrial"
+  },
+  "IR107": {
+   "published": "2020-04-08",
+   "filed": "accepted 2020-04-08 15:37 ET, during the session, before the close",
+   "title": "Trane Technologies plc, recast business segments (8-K) (accession 0001466258-20-000110)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625820000110/a8-k2020segmentrealign.htm",
+   "supports": "2018 and 2019 net revenues by the three regional segments"
+  },
+  "IR108": {
+   "published": "2020-05-05",
+   "filed": "accepted 2020-05-05 08:36 ET, before the open",
+   "title": "Trane Technologies plc, Q1 2020 results (8-K) (accession 0001466258-20-000115)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625820000115/q1-2020earningsrelease.htm",
+   "supports": "the Q1 2020 print; the 2020 guidance suspended"
+  },
+  "IR109": {
+   "published": "2020-07-29",
+   "filed": "accepted 2020-07-29 08:08 ET, before the open",
+   "title": "Trane Technologies plc, Q2 2020 results (8-K) (accession 0001466258-20-000188)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625820000188/q2-2020earningsrelease.htm",
+   "supports": "the Q2 2020 print; the 2020 guidance not reinstated"
+  },
+  "IR110": {
+   "published": "2020-10-28",
+   "filed": "accepted 2020-10-28 08:06 ET, before the open",
+   "title": "Trane Technologies plc, Q3 2020 results (8-K) (accession 0001466258-20-000229)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625820000229/tt-20201028.htm",
+   "supports": "the Q3 2020 print"
+  },
+  "IR111": {
+   "published": "2021-02-05",
+   "filed": "accepted 2021-02-05 08:22 ET, before the open",
+   "title": "Trane Technologies plc, Q4 and full-year 2020 results (8-K) (accession 0001466258-21-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625821000006/tt-20210205.htm",
+   "supports": "the Q4 2020 print, the 2020 figures as reported and as adjusted, the FY2021 EPS guide"
+  },
+  "IR112": {
+   "published": "2021-02-09",
+   "filed": "accepted 2021-02-09 12:04 ET, during the session, before the close",
+   "title": "Trane Technologies plc, FY2020 Form 10-K (accession 0001466258-21-000027)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625821000027/tt-20201231.htm",
+   "supports": "the FY2020 history vintage: 2016-2020 without Industrial; the $0.59 quarterly dividend; the business sentences"
+  },
+  "IR113": {
+   "published": "2021-05-05",
+   "filed": "accepted 2021-05-05 08:02 ET, before the open",
+   "title": "Trane Technologies plc, Q1 2021 results (8-K) (accession 0001466258-21-000086)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625821000086/tt-20210505.htm",
+   "supports": "the Q1 2021 print and its guide"
+  },
+  "IR114": {
+   "published": "2021-08-04",
+   "filed": "accepted 2021-08-04 08:00 ET, before the open",
+   "title": "Trane Technologies plc, Q2 2021 results (8-K) (accession 0001466258-21-000167)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625821000167/tt-20210804.htm",
+   "supports": "the Q2 2021 print and its guide"
+  },
+  "IR115": {
+   "published": "2021-11-03",
+   "filed": "accepted 2021-11-03 06:45 ET, before the open",
+   "title": "Trane Technologies plc, Q3 2021 results (8-K) (accession 0001466258-21-000186)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625821000186/tt-20211103.htm",
+   "supports": "the Q3 2021 print and its guide"
   }
  },
  "rule_t": {
@@ -3985,6 +4160,1287 @@
     "STREAMING": "which the FY2016 Form 10-K does not mention",
     "ENERGY_TRANSITION": "is not this company's business: it holds no reserves and no refinery; the FY2016 Form 10-K speaks of climate rules as a cost and a source of demand ('Such regulatory uncertainty extends to future incentives for energy efficient buildings and vehicles and costs of compliance, which may impact the demand for our products')"
    }
+  },
+  {
+   "published": "2018-02-12",
+   "doc": "FY2017 Form 10-K",
+   "sources": [
+    "IR92",
+    "IR91",
+    "IR85",
+    "IR84",
+    "IR79",
+    "IR78",
+    "IR75",
+    "IR73",
+    "IR72",
+    "IR68",
+    "IR67",
+    "IR59",
+    "IR53",
+    "IR45",
+    "IR30"
+   ],
+   "fy_label": "FY17",
+   "eps_normalized": {
+    "2008": 3.34,
+    "2009": 0.83,
+    "2010": 1.49,
+    "2011": 2.08,
+    "2012": 2.57,
+    "2013": 2.67,
+    "2014": 3.33,
+    "2015": 3.73,
+    "2016": 4.13,
+    "2017": 4.51
+   },
+   "revenue_usd_b": {
+    "2008": 12.9279,
+    "2009": 10.9702,
+    "2010": 12.0334,
+    "2011": 12.7608,
+    "2012": 11.9883,
+    "2013": 12.3505,
+    "2014": 12.8914,
+    "2015": 13.3007,
+    "2016": 13.5089,
+    "2017": 14.1976
+   },
+   "diluted_shares_m": {
+    "2008": 303.7,
+    "2009": 329.1,
+    "2010": 339.8,
+    "2011": 339.3,
+    "2012": 310.6,
+    "2013": 298.3,
+    "2014": 274.3,
+    "2015": 267.8,
+    "2016": 261.7,
+    "2017": 258.1
+   },
+   "eps_detail": {
+    "2008": {
+     "printed": 3.34,
+     "source": "IR30",
+     "divided_by": 1,
+     "basis": "the company's figure without the impairment, the costs of the Trane purchase and restructuring"
+    },
+    "2009": {
+     "printed": 0.83,
+     "source": "IR68",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2010": {
+     "printed": 1.49,
+     "source": "IR73",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 2.08,
+     "source": "IR75",
+     "divided_by": 1,
+     "basis": "the company's adjusted figure without Allegion, on a slide"
+    },
+    "2012": {
+     "printed": 2.57,
+     "source": "IR67",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring and other one-time items, on the operations without Allegion"
+    },
+    "2013": {
+     "printed": 2.67,
+     "source": "IR67",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, a refinancing premium and tax charges of the spin-off"
+    },
+    "2014": {
+     "printed": 3.33,
+     "source": "IR72",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring and a refinancing premium"
+    },
+    "2015": {
+     "printed": 3.73,
+     "source": "IR78",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, an inventory step-up, a currency loss in Venezuela and the tax charge of the IRS agreement"
+    },
+    "2016": {
+     "printed": 4.13,
+     "source": "IR84",
+     "divided_by": 1,
+     "basis": "the company's figure without the gain on the Hussmann stake, restructuring and a legal settlement"
+    },
+    "2017": {
+     "printed": 4.51,
+     "source": "IR91",
+     "divided_by": 1,
+     "basis": "the company's figure without the benefits of the US tax law, restructuring and a tax adjustment in Latin America"
+    }
+   },
+   "shares_detail": {
+    "2008": {
+     "printed_m": 303.7,
+     "source": "IR45",
+     "times": 1
+    },
+    "2009": {
+     "printed_m": 329.1,
+     "source": "IR53",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 339.8,
+     "source": "IR59",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 339.3,
+     "source": "IR68",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 310.6,
+     "source": "IR73",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 298.3,
+     "source": "IR79",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 274.3,
+     "source": "IR85",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 267.8,
+     "source": "IR92",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 261.7,
+     "source": "IR92",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 258.1,
+     "source": "IR92",
+     "times": 1
+    }
+   },
+   "why": "CYCLICAL: the FY2017 Form 10-K says 'Some of the markets in which we operate are cyclical and seasonal and demand for our products and services could be adversely affected by downturns in these industries.'; the company 'provides products, services and solutions to enhance the quality, energy efficiency and comfort of air in homes and buildings, transport and protect food and perishables and increase industrial productivity and efficiency'; and 'our operations are affected by worldwide, regional and industry-specific economic factors, as well as political factors, wherever we operate or do business'",
+   "kind": "CYCLICAL",
+   "one_off_test": {},
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it, but 2008 is the company's own $3.34 without the impairment, the costs of the Trane purchase and restructuring ($(8.41) with them after the sales of 2010; the $3.34 was printed before those sales and is the only figure the company gives), 2011 its $2.08 without Allegion, from a slide of May 13, 2015 ($0.36 with the loss on the sale of Hussmann), 2012 its $2.57 ($2.49 with restructuring and other one-time items), 2013 its $2.67 ($2.08 with restructuring, a refinancing premium and tax charges of the spin-off), 2014 its $3.33 ($3.27 with restructuring and a refinancing premium), 2015 its $3.73 ($2.57 with restructuring, an inventory step-up, a currency loss in Venezuela and the tax charge of the IRS agreement), 2016 its $4.13 ($5.52 with the gain on the Hussmann stake, restructuring and a legal settlement), 2017 its $4.51 ($5.14 with the benefits of the US tax law, restructuring and a tax adjustment in Latin America); 2009 and later without Allegion, 2008 and before with it",
+   "business_line": "climate and industrial products, services and solutions",
+   "theme_reads": {
+    "CLOUD": "which the FY2017 Form 10-K names only among the outside services the company uses ('third party vendors including cloud services')",
+    "ECOMMERCE": "which the FY2017 Form 10-K does not mention: the company makes and services equipment and runs no stores of the kind in the scope",
+    "STREAMING": "which the FY2017 Form 10-K does not mention",
+    "ENERGY_TRANSITION": "is not this company's business: it holds no reserves and no refinery; the FY2017 Form 10-K speaks of climate rules as a cost and a source of demand ('Such regulatory uncertainty extends to future incentives for energy efficient buildings and vehicles and costs of compliance, which may impact the demand for our products')",
+    "EV": "is not this company's business: it makes no powertrains or car parts and sells no fuel; the FY2017 Form 10-K names no electric cars, and the company's own are golf, utility and 'consumer low-speed vehicles'"
+   },
+   "prev_fy_sales_growth": 5.1,
+   "prev_fy_op_margin": 12.16,
+   "prev_fy_op_margin_note": "operating income $1,727.0M, without $61.7M of restructuring costs, on net revenues of $14,197.6M",
+   "prev_fy_pretax_margin": 10.42,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $1,479.6M, without the one-off items the company lists, on the same net revenues",
+   "tax_rate": 0.2018,
+   "tax_note": "$298.6M on those earnings before income taxes (IR91)",
+   "groups": [
+    [
+     "Climate",
+     11167.5,
+     5.9
+    ],
+    [
+     "Industrial",
+     3030.1,
+     2.2
+    ]
+   ],
+   "groups_basis": "FY17 net revenues by segment, $M (IR92)"
+  },
+  {
+   "published": "2019-02-12",
+   "doc": "FY2018 Form 10-K",
+   "sources": [
+    "IR97",
+    "IR96",
+    "IR92",
+    "IR91",
+    "IR85",
+    "IR84",
+    "IR79",
+    "IR78",
+    "IR75",
+    "IR73",
+    "IR72",
+    "IR68",
+    "IR67",
+    "IR59",
+    "IR53"
+   ],
+   "fy_label": "FY18",
+   "eps_normalized": {
+    "2009": 0.83,
+    "2010": 1.49,
+    "2011": 2.08,
+    "2012": 2.57,
+    "2013": 2.67,
+    "2014": 3.33,
+    "2015": 3.73,
+    "2016": 4.13,
+    "2017": 4.51,
+    "2018": 5.61
+   },
+   "revenue_usd_b": {
+    "2009": 10.9702,
+    "2010": 12.0334,
+    "2011": 12.7608,
+    "2012": 11.9883,
+    "2013": 12.3505,
+    "2014": 12.8914,
+    "2015": 13.3007,
+    "2016": 13.5089,
+    "2017": 14.1976,
+    "2018": 15.6682
+   },
+   "diluted_shares_m": {
+    "2009": 329.1,
+    "2010": 339.8,
+    "2011": 339.3,
+    "2012": 310.6,
+    "2013": 298.3,
+    "2014": 274.3,
+    "2015": 267.8,
+    "2016": 261.7,
+    "2017": 258.1,
+    "2018": 250.1
+   },
+   "eps_detail": {
+    "2009": {
+     "printed": 0.83,
+     "source": "IR68",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2010": {
+     "printed": 1.49,
+     "source": "IR73",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 2.08,
+     "source": "IR75",
+     "divided_by": 1,
+     "basis": "the company's adjusted figure without Allegion, on a slide"
+    },
+    "2012": {
+     "printed": 2.57,
+     "source": "IR67",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring and other one-time items, on the operations without Allegion"
+    },
+    "2013": {
+     "printed": 2.67,
+     "source": "IR67",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, a refinancing premium and tax charges of the spin-off"
+    },
+    "2014": {
+     "printed": 3.33,
+     "source": "IR72",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring and a refinancing premium"
+    },
+    "2015": {
+     "printed": 3.73,
+     "source": "IR78",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, an inventory step-up, a currency loss in Venezuela and the tax charge of the IRS agreement"
+    },
+    "2016": {
+     "printed": 4.13,
+     "source": "IR84",
+     "divided_by": 1,
+     "basis": "the company's figure without the gain on the Hussmann stake, restructuring and a legal settlement"
+    },
+    "2017": {
+     "printed": 4.51,
+     "source": "IR91",
+     "divided_by": 1,
+     "basis": "the company's figure without the benefits of the US tax law, restructuring and a tax adjustment in Latin America"
+    },
+    "2018": {
+     "printed": 5.61,
+     "source": "IR96",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, debt redemption charges and tax-reform adjustments"
+    }
+   },
+   "shares_detail": {
+    "2009": {
+     "printed_m": 329.1,
+     "source": "IR53",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 339.8,
+     "source": "IR59",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 339.3,
+     "source": "IR68",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 310.6,
+     "source": "IR73",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 298.3,
+     "source": "IR79",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 274.3,
+     "source": "IR85",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 267.8,
+     "source": "IR92",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 261.7,
+     "source": "IR97",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 258.1,
+     "source": "IR97",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 250.1,
+     "source": "IR97",
+     "times": 1
+    }
+   },
+   "why": "CYCLICAL: the FY2018 Form 10-K says 'Some of the markets in which we operate are cyclical and seasonal and demand for our products and services could be adversely affected by downturns in these industries.'; the company 'provides products, services and solutions to enhance the quality, energy efficiency and comfort of air in homes and buildings, transport and protect food and perishables and increase industrial productivity and efficiency'; and 'our operations are affected by worldwide, regional and industry-specific economic factors, as well as political factors, wherever we operate or do business'",
+   "kind": "CYCLICAL",
+   "one_off_test": {},
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it, but 2011 is the company's $2.08 without Allegion, from a slide of May 13, 2015 ($0.36 with the loss on the sale of Hussmann), 2012 its $2.57 ($2.49 with restructuring and other one-time items), 2013 its $2.67 ($2.08 with restructuring, a refinancing premium and tax charges of the spin-off), 2014 its $3.33 ($3.27 with restructuring and a refinancing premium), 2015 its $3.73 ($2.57 with restructuring, an inventory step-up, a currency loss in Venezuela and the tax charge of the IRS agreement), 2016 its $4.13 ($5.52 with the gain on the Hussmann stake, restructuring and a legal settlement), 2017 its $4.51 ($5.14 with the benefits of the US tax law, restructuring and a tax adjustment in Latin America), 2018 its $5.61 ($5.43 with restructuring, debt redemption charges and tax-reform adjustments); every year without Allegion",
+   "business_line": "climate and industrial products, services and solutions",
+   "theme_reads": {
+    "CLOUD": "which the FY2018 Form 10-K names only in an accounting standard and among the outside services the company uses ('third party vendors including cloud services')",
+    "ECOMMERCE": "which the FY2018 Form 10-K does not mention: the company makes and services equipment and runs no stores of the kind in the scope",
+    "STREAMING": "which the FY2018 Form 10-K does not mention",
+    "ENERGY_TRANSITION": "is not this company's business: it holds no reserves and no refinery; the FY2018 Form 10-K speaks of climate rules as a cost and a source of demand ('Such regulatory uncertainty extends to future incentives for energy efficient buildings and vehicles and costs of compliance, which may impact the demand for our products')",
+    "EV": "is not this company's business: it makes no powertrains or car parts and sells no fuel; the FY2018 Form 10-K names no electric cars, and the company's own are golf, utility and 'consumer low-speed vehicles'"
+   },
+   "prev_fy_sales_growth": 10.4,
+   "prev_fy_op_margin": 12.83,
+   "prev_fy_op_margin_note": "operating income $2,010.8M, without $93.4M of restructuring costs, on net revenues of $15,668.2M",
+   "prev_fy_pretax_margin": 11.3,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $1,770.3M, without the one-off items the company lists, on the same net revenues",
+   "tax_rate": 0.1962,
+   "tax_note": "$347.3M on those earnings before income taxes (IR96)",
+   "groups": [
+    [
+     "Climate",
+     12343.8,
+     10.5
+    ],
+    [
+     "Industrial",
+     3324.4,
+     9.7
+    ]
+   ],
+   "groups_basis": "FY18 net revenues by segment, $M (IR97)"
+  },
+  {
+   "published": "2020-02-18",
+   "doc": "FY2019 Form 10-K",
+   "sources": [
+    "IR103",
+    "IR101",
+    "IR97",
+    "IR96",
+    "IR92",
+    "IR91",
+    "IR85",
+    "IR84",
+    "IR79",
+    "IR78",
+    "IR75",
+    "IR73",
+    "IR72",
+    "IR68",
+    "IR67",
+    "IR59"
+   ],
+   "fy_label": "FY19",
+   "eps_normalized": {
+    "2010": 1.49,
+    "2011": 2.08,
+    "2012": 2.57,
+    "2013": 2.67,
+    "2014": 3.33,
+    "2015": 3.73,
+    "2016": 4.13,
+    "2017": 4.51,
+    "2018": 5.61,
+    "2019": 6.37
+   },
+   "revenue_usd_b": {
+    "2010": 12.0334,
+    "2011": 12.7608,
+    "2012": 11.9883,
+    "2013": 12.3505,
+    "2014": 12.8914,
+    "2015": 13.3007,
+    "2016": 13.5089,
+    "2017": 14.1976,
+    "2018": 15.6682,
+    "2019": 16.5989
+   },
+   "diluted_shares_m": {
+    "2010": 339.8,
+    "2011": 339.3,
+    "2012": 310.6,
+    "2013": 298.3,
+    "2014": 274.3,
+    "2015": 267.8,
+    "2016": 261.7,
+    "2017": 258.1,
+    "2018": 250.1,
+    "2019": 244.4
+   },
+   "eps_detail": {
+    "2010": {
+     "printed": 1.49,
+     "source": "IR73",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 2.08,
+     "source": "IR75",
+     "divided_by": 1,
+     "basis": "the company's adjusted figure without Allegion, on a slide"
+    },
+    "2012": {
+     "printed": 2.57,
+     "source": "IR67",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring and other one-time items, on the operations without Allegion"
+    },
+    "2013": {
+     "printed": 2.67,
+     "source": "IR67",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, a refinancing premium and tax charges of the spin-off"
+    },
+    "2014": {
+     "printed": 3.33,
+     "source": "IR72",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring and a refinancing premium"
+    },
+    "2015": {
+     "printed": 3.73,
+     "source": "IR78",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, an inventory step-up, a currency loss in Venezuela and the tax charge of the IRS agreement"
+    },
+    "2016": {
+     "printed": 4.13,
+     "source": "IR84",
+     "divided_by": 1,
+     "basis": "the company's figure without the gain on the Hussmann stake, restructuring and a legal settlement"
+    },
+    "2017": {
+     "printed": 4.51,
+     "source": "IR91",
+     "divided_by": 1,
+     "basis": "the company's figure without the benefits of the US tax law, restructuring and a tax adjustment in Latin America"
+    },
+    "2018": {
+     "printed": 5.61,
+     "source": "IR96",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, debt redemption charges and tax-reform adjustments"
+    },
+    "2019": {
+     "printed": 6.37,
+     "source": "IR101",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring and the costs of the purchase of Precision Flow Systems and of the Industrial separation"
+    }
+   },
+   "shares_detail": {
+    "2010": {
+     "printed_m": 339.8,
+     "source": "IR59",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 339.3,
+     "source": "IR68",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 310.6,
+     "source": "IR73",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 298.3,
+     "source": "IR79",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 274.3,
+     "source": "IR85",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 267.8,
+     "source": "IR92",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 261.7,
+     "source": "IR97",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 258.1,
+     "source": "IR103",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 250.1,
+     "source": "IR103",
+     "times": 1
+    },
+    "2019": {
+     "printed_m": 244.4,
+     "source": "IR103",
+     "times": 1
+    }
+   },
+   "why": "CYCLICAL: the FY2019 Form 10-K says 'Some of the markets in which we operate are cyclical and seasonal and demand for our products and services could be adversely affected by downturns in these industries.'; the company 'provides products, services and solutions to enhance the quality, energy efficiency and comfort of air in homes and buildings, transport and protect food and perishables and increase industrial productivity and efficiency'; and 'our operations are affected by worldwide, regional and industry-specific economic factors, as well as political factors, wherever we operate or do business'",
+   "kind": "CYCLICAL",
+   "one_off_test": {},
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it, but 2011 is the company's $2.08 without Allegion, from a slide of May 13, 2015 ($0.36 with the loss on the sale of Hussmann), 2012 its $2.57 ($2.49 with restructuring and other one-time items), 2013 its $2.67 ($2.08 with restructuring, a refinancing premium and tax charges of the spin-off), 2014 its $3.33 ($3.27 with restructuring and a refinancing premium), 2015 its $3.73 ($2.57 with restructuring, an inventory step-up, a currency loss in Venezuela and the tax charge of the IRS agreement), 2016 its $4.13 ($5.52 with the gain on the Hussmann stake, restructuring and a legal settlement), 2017 its $4.51 ($5.14 with the benefits of the US tax law, restructuring and a tax adjustment in Latin America), 2018 its $5.61 ($5.43 with restructuring, debt redemption charges and tax-reform adjustments), 2019 its $6.37 ($5.61 with restructuring and the costs of the purchase of Precision Flow Systems and of the Industrial separation); every year without Allegion",
+   "business_line": "climate and industrial products, services and solutions",
+   "theme_reads": {
+    "CLOUD": "which the FY2019 Form 10-K names only in an accounting standard and among the outside services the company uses ('third party vendors including cloud services')",
+    "ECOMMERCE": "which the FY2019 Form 10-K does not mention: the company makes and services equipment and runs no stores of the kind in the scope",
+    "STREAMING": "which the FY2019 Form 10-K does not mention",
+    "ENERGY_TRANSITION": "is not this company's business: it holds no reserves and no refinery; the FY2019 Form 10-K speaks of climate rules as a cost and a source of demand ('Such regulatory uncertainty extends to future incentives for energy efficient buildings and vehicles and costs of compliance, which may impact the demand for our products')",
+    "EV": "is not this company's business: it makes no powertrains or car parts and sells no fuel; the FY2019 Form 10-K names no electric cars, and the company's own are golf, utility and 'consumer low-speed vehicles'"
+   },
+   "prev_fy_sales_growth": 5.9,
+   "prev_fy_op_margin": 13.46,
+   "prev_fy_op_margin_note": "operating income $2,233.6M, without $216.0M of restructuring, purchase and separation costs, on net revenues of $16,598.9M",
+   "prev_fy_pretax_margin": 11.8,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $1,959.5M, without the one-off items the company lists, on the same net revenues",
+   "tax_rate": 0.1961,
+   "tax_note": "$384.2M on those earnings before income taxes (IR101)",
+   "groups": [
+    [
+     "Climate",
+     13075.9,
+     5.9
+    ],
+    [
+     "Industrial",
+     3523.0,
+     6.0
+    ]
+   ],
+   "groups_basis": "FY19 net revenues by segment, $M (IR103)"
+  },
+  {
+   "published": "2020-03-06",
+   "doc": "FY2019 Form 10-K, with 2017-2019 as the 8-K of March 5, 2020 publishes them without Industrial",
+   "sources": [
+    "IR106",
+    "IR105",
+    "IR104",
+    "IR103",
+    "IR97",
+    "IR92",
+    "IR85",
+    "IR84",
+    "IR79",
+    "IR78",
+    "IR75",
+    "IR73",
+    "IR72",
+    "IR68",
+    "IR67",
+    "IR59"
+   ],
+   "fy_label": "FY19",
+   "eps_normalized": {
+    "2010": 1.49,
+    "2011": 2.08,
+    "2012": 2.57,
+    "2013": 2.67,
+    "2014": 3.33,
+    "2015": 3.73,
+    "2016": 4.13,
+    "2017": 4.16,
+    "2018": 4.15,
+    "2019": 4.86
+   },
+   "revenue_usd_b": {
+    "2010": 12.0334,
+    "2011": 12.7608,
+    "2012": 11.9883,
+    "2013": 12.3505,
+    "2014": 12.8914,
+    "2015": 13.3007,
+    "2016": 13.5089,
+    "2017": 11.1675,
+    "2018": 12.3438,
+    "2019": 13.0759
+   },
+   "diluted_shares_m": {
+    "2010": 339.8,
+    "2011": 339.3,
+    "2012": 310.6,
+    "2013": 298.3,
+    "2014": 274.3,
+    "2015": 267.8,
+    "2016": 261.7,
+    "2017": 258.1,
+    "2018": 250.1,
+    "2019": 244.4
+   },
+   "eps_detail": {
+    "2010": {
+     "printed": 1.49,
+     "source": "IR73",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 2.08,
+     "source": "IR75",
+     "divided_by": 1,
+     "basis": "the company's adjusted figure without Allegion, on a slide"
+    },
+    "2012": {
+     "printed": 2.57,
+     "source": "IR67",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring and other one-time items, on the operations without Allegion"
+    },
+    "2013": {
+     "printed": 2.67,
+     "source": "IR67",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, a refinancing premium and tax charges of the spin-off"
+    },
+    "2014": {
+     "printed": 3.33,
+     "source": "IR72",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring and a refinancing premium"
+    },
+    "2015": {
+     "printed": 3.73,
+     "source": "IR78",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, an inventory step-up, a currency loss in Venezuela and the tax charge of the IRS agreement"
+    },
+    "2016": {
+     "printed": 4.13,
+     "source": "IR84",
+     "divided_by": 1,
+     "basis": "the company's figure without the gain on the Hussmann stake, restructuring and a legal settlement"
+    },
+    "2017": {
+     "printed": 4.16,
+     "source": "IR105",
+     "divided_by": 1,
+     "basis": "GAAP, without Industrial, from the 8-K of March 5, 2020"
+    },
+    "2018": {
+     "printed": 4.15,
+     "source": "IR106",
+     "divided_by": 1,
+     "basis": "the company's adjusted figure without Industrial, from the 8-K of March 5, 2020"
+    },
+    "2019": {
+     "printed": 4.86,
+     "source": "IR106",
+     "divided_by": 1,
+     "basis": "the company's adjusted figure without Industrial, from the 8-K of March 5, 2020"
+    }
+   },
+   "shares_detail": {
+    "2010": {
+     "printed_m": 339.8,
+     "source": "IR59",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 339.3,
+     "source": "IR68",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 310.6,
+     "source": "IR73",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 298.3,
+     "source": "IR79",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 274.3,
+     "source": "IR85",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 267.8,
+     "source": "IR92",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 261.7,
+     "source": "IR97",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 258.1,
+     "source": "IR105",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 250.1,
+     "source": "IR105",
+     "times": 1
+    },
+    "2019": {
+     "printed_m": 244.4,
+     "source": "IR105",
+     "times": 1
+    }
+   },
+   "why": "CYCLICAL: the FY2019 Form 10-K says 'Some of the markets in which we operate are cyclical and seasonal and demand for our products and services could be adversely affected by downturns in these industries.'; the company, since the separation of its Industrial segment, says 'we bring efficient and sustainable climate solutions to buildings, homes and transportation'; and 'our operations are affected by worldwide, regional and industry-specific economic factors, as well as political factors, wherever we operate or do business'",
+   "kind": "CYCLICAL",
+   "one_off_test": {
+    "2017": {
+     "source": "IR105",
+     "income_m": 1072.9,
+     "benefits_after_tax_m": 241.2,
+     "charges_after_tax_m": -33.3,
+     "without_m": 865.0,
+     "eps_reported": 4.16,
+     "ratio": 1.24,
+     "note": "the benefits of the US tax law and the tax adjustment in Latin America (IR91): under twice the figure without them, so the year is not distorted and stays at GAAP; no filing to date prints it adjusted without Industrial"
+    }
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it, but 2011 is the company's $2.08 without Allegion, from a slide of May 13, 2015 ($0.36 with the loss on the sale of Hussmann), 2012 its $2.57 ($2.49 with restructuring and other one-time items), 2013 its $2.67 ($2.08 with restructuring, a refinancing premium and tax charges of the spin-off), 2014 its $3.33 ($3.27 with restructuring and a refinancing premium), 2015 its $3.73 ($2.57 with restructuring, an inventory step-up, a currency loss in Venezuela and the tax charge of the IRS agreement), 2016 its $4.13 ($5.52 with the gain on the Hussmann stake, restructuring and a legal settlement); from 2017 without Industrial: 2017 $4.16, GAAP (the company's $4.51 holds Industrial, and no filing to date prints the year adjusted without it), 2018 the company's $4.15 without restructuring, debt redemption charges and tax-reform adjustments ($4.03 with them) and 2019 its $4.86 without restructuring ($4.69 with it); 2010-2016 with Industrial; every year without Allegion",
+   "business_line": "heating, cooling and transport refrigeration systems, services and solutions",
+   "theme_reads": {
+    "CLOUD": "which the FY2019 Form 10-K names only in an accounting standard and among the outside services the company uses ('third party vendors including cloud services')",
+    "ECOMMERCE": "which the FY2019 Form 10-K does not mention: the company makes and services equipment and runs no stores of the kind in the scope",
+    "STREAMING": "which the FY2019 Form 10-K does not mention",
+    "ENERGY_TRANSITION": "is not this company's business: it holds no reserves and no refinery; the FY2019 Form 10-K speaks of climate rules as a cost and a source of demand ('Such regulatory uncertainty extends to future incentives for energy efficient buildings and vehicles and costs of compliance, which may impact the demand for our products')",
+    "EV": "is not this company's business: it makes heating, cooling and transport refrigeration equipment, no powertrains or car parts, and sells no fuel; the FY2019 Form 10-K names no electric cars",
+    "CRYPTO": "which the FY2019 Form 10-K does not mention"
+   },
+   "groups": [
+    [
+     "Climate",
+     13075.9,
+     5.9
+    ]
+   ],
+   "groups_basis": "FY19 net revenues without Industrial, $M: the former Climate segment (IR105)",
+   "prev_fy_sales_growth": 5.9,
+   "prev_fy_op_margin": 13.17,
+   "prev_fy_op_margin_note": "operating income $1,722.7M, without $52.6M of restructuring costs, on net revenues of $13,075.9M, without Industrial, from the 8-K of March 5, 2020",
+   "prev_fy_pretax_margin": 11.1,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $1,451.5M, without restructuring costs, on the same net revenues",
+   "tax_rate": 0.1706,
+   "tax_note": "$247.6M on those earnings before income taxes (IR106)",
+   "company_kind": "heating, cooling and transport refrigeration company"
+  },
+  {
+   "published": "2020-04-08",
+   "doc": "FY2019 Form 10-K, with 2017-2019 without Industrial and the segments as the 8-K of April 8, 2020 recasts them",
+   "sources": [
+    "IR107",
+    "IR106",
+    "IR105",
+    "IR104",
+    "IR103",
+    "IR97",
+    "IR92",
+    "IR85",
+    "IR84",
+    "IR79",
+    "IR78",
+    "IR75",
+    "IR73",
+    "IR72",
+    "IR68",
+    "IR67",
+    "IR59"
+   ],
+   "fy_label": "FY19",
+   "eps_normalized": {
+    "2010": 1.49,
+    "2011": 2.08,
+    "2012": 2.57,
+    "2013": 2.67,
+    "2014": 3.33,
+    "2015": 3.73,
+    "2016": 4.13,
+    "2017": 4.16,
+    "2018": 4.15,
+    "2019": 4.86
+   },
+   "revenue_usd_b": {
+    "2010": 12.0334,
+    "2011": 12.7608,
+    "2012": 11.9883,
+    "2013": 12.3505,
+    "2014": 12.8914,
+    "2015": 13.3007,
+    "2016": 13.5089,
+    "2017": 11.1675,
+    "2018": 12.3438,
+    "2019": 13.0759
+   },
+   "diluted_shares_m": {
+    "2010": 339.8,
+    "2011": 339.3,
+    "2012": 310.6,
+    "2013": 298.3,
+    "2014": 274.3,
+    "2015": 267.8,
+    "2016": 261.7,
+    "2017": 258.1,
+    "2018": 250.1,
+    "2019": 244.4
+   },
+   "eps_detail": {
+    "2010": {
+     "printed": 1.49,
+     "source": "IR73",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 2.08,
+     "source": "IR75",
+     "divided_by": 1,
+     "basis": "the company's adjusted figure without Allegion, on a slide"
+    },
+    "2012": {
+     "printed": 2.57,
+     "source": "IR67",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring and other one-time items, on the operations without Allegion"
+    },
+    "2013": {
+     "printed": 2.67,
+     "source": "IR67",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, a refinancing premium and tax charges of the spin-off"
+    },
+    "2014": {
+     "printed": 3.33,
+     "source": "IR72",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring and a refinancing premium"
+    },
+    "2015": {
+     "printed": 3.73,
+     "source": "IR78",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, an inventory step-up, a currency loss in Venezuela and the tax charge of the IRS agreement"
+    },
+    "2016": {
+     "printed": 4.13,
+     "source": "IR84",
+     "divided_by": 1,
+     "basis": "the company's figure without the gain on the Hussmann stake, restructuring and a legal settlement"
+    },
+    "2017": {
+     "printed": 4.16,
+     "source": "IR105",
+     "divided_by": 1,
+     "basis": "GAAP, without Industrial, from the 8-K of March 5, 2020"
+    },
+    "2018": {
+     "printed": 4.15,
+     "source": "IR106",
+     "divided_by": 1,
+     "basis": "the company's adjusted figure without Industrial, from the 8-K of March 5, 2020"
+    },
+    "2019": {
+     "printed": 4.86,
+     "source": "IR106",
+     "divided_by": 1,
+     "basis": "the company's adjusted figure without Industrial, from the 8-K of March 5, 2020"
+    }
+   },
+   "shares_detail": {
+    "2010": {
+     "printed_m": 339.8,
+     "source": "IR59",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 339.3,
+     "source": "IR68",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 310.6,
+     "source": "IR73",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 298.3,
+     "source": "IR79",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 274.3,
+     "source": "IR85",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 267.8,
+     "source": "IR92",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 261.7,
+     "source": "IR97",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 258.1,
+     "source": "IR105",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 250.1,
+     "source": "IR105",
+     "times": 1
+    },
+    "2019": {
+     "printed_m": 244.4,
+     "source": "IR105",
+     "times": 1
+    }
+   },
+   "why": "CYCLICAL: the FY2019 Form 10-K says 'Some of the markets in which we operate are cyclical and seasonal and demand for our products and services could be adversely affected by downturns in these industries.'; the company, since the separation of its Industrial segment, says 'we bring efficient and sustainable climate solutions to buildings, homes and transportation'; and 'our operations are affected by worldwide, regional and industry-specific economic factors, as well as political factors, wherever we operate or do business'",
+   "kind": "CYCLICAL",
+   "one_off_test": {
+    "2017": {
+     "source": "IR105",
+     "income_m": 1072.9,
+     "benefits_after_tax_m": 241.2,
+     "charges_after_tax_m": -33.3,
+     "without_m": 865.0,
+     "eps_reported": 4.16,
+     "ratio": 1.24,
+     "note": "the benefits of the US tax law and the tax adjustment in Latin America (IR91): under twice the figure without them, so the year is not distorted and stays at GAAP; no filing to date prints it adjusted without Industrial"
+    }
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it, but 2011 is the company's $2.08 without Allegion, from a slide of May 13, 2015 ($0.36 with the loss on the sale of Hussmann), 2012 its $2.57 ($2.49 with restructuring and other one-time items), 2013 its $2.67 ($2.08 with restructuring, a refinancing premium and tax charges of the spin-off), 2014 its $3.33 ($3.27 with restructuring and a refinancing premium), 2015 its $3.73 ($2.57 with restructuring, an inventory step-up, a currency loss in Venezuela and the tax charge of the IRS agreement), 2016 its $4.13 ($5.52 with the gain on the Hussmann stake, restructuring and a legal settlement); from 2017 without Industrial: 2017 $4.16, GAAP (the company's $4.51 holds Industrial, and no filing to date prints the year adjusted without it), 2018 the company's $4.15 without restructuring, debt redemption charges and tax-reform adjustments ($4.03 with them) and 2019 its $4.86 without restructuring ($4.69 with it); 2010-2016 with Industrial; every year without Allegion",
+   "business_line": "heating, cooling and transport refrigeration systems, services and solutions",
+   "theme_reads": {
+    "CLOUD": "which the FY2019 Form 10-K names only in an accounting standard and among the outside services the company uses ('third party vendors including cloud services')",
+    "ECOMMERCE": "which the FY2019 Form 10-K does not mention: the company makes and services equipment and runs no stores of the kind in the scope",
+    "STREAMING": "which the FY2019 Form 10-K does not mention",
+    "ENERGY_TRANSITION": "is not this company's business: it holds no reserves and no refinery; the FY2019 Form 10-K speaks of climate rules as a cost and a source of demand ('Such regulatory uncertainty extends to future incentives for energy efficient buildings and vehicles and costs of compliance, which may impact the demand for our products')",
+    "EV": "is not this company's business: it makes heating, cooling and transport refrigeration equipment, no powertrains or car parts, and sells no fuel; the FY2019 Form 10-K names no electric cars",
+    "CRYPTO": "which the FY2019 Form 10-K does not mention"
+   },
+   "groups": [
+    [
+     "Americas",
+     10059.5,
+     9.1
+    ],
+    [
+     "Europe, Middle East & Africa",
+     1762.6,
+     -3.7
+    ],
+    [
+     "Asia Pacific",
+     1253.8,
+     -3.1
+    ]
+   ],
+   "groups_basis": "FY19 net revenues by region, $M, without Industrial (IR107)",
+   "prev_fy_sales_growth": 5.9,
+   "prev_fy_op_margin": 13.17,
+   "prev_fy_op_margin_note": "operating income $1,722.7M, without $52.6M of restructuring costs, on net revenues of $13,075.9M, without Industrial, from the 8-K of March 5, 2020",
+   "prev_fy_pretax_margin": 11.1,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $1,451.5M, without restructuring costs, on the same net revenues",
+   "tax_rate": 0.1706,
+   "tax_note": "$247.6M on those earnings before income taxes (IR106)",
+   "company_kind": "heating, cooling and transport refrigeration company"
+  },
+  {
+   "published": "2021-02-09",
+   "doc": "FY2020 Form 10-K",
+   "sources": [
+    "IR112",
+    "IR111",
+    "IR106",
+    "IR103",
+    "IR97",
+    "IR92",
+    "IR85",
+    "IR79",
+    "IR78",
+    "IR75",
+    "IR73",
+    "IR72",
+    "IR68",
+    "IR67"
+   ],
+   "fy_label": "FY20",
+   "eps_normalized": {
+    "2011": 2.08,
+    "2012": 2.57,
+    "2013": 2.67,
+    "2014": 3.33,
+    "2015": 3.73,
+    "2016": 4.67,
+    "2017": 4.16,
+    "2018": 4.15,
+    "2019": 4.86,
+    "2020": 4.46
+   },
+   "revenue_usd_b": {
+    "2011": 12.7608,
+    "2012": 11.9883,
+    "2013": 12.3505,
+    "2014": 12.8914,
+    "2015": 13.3007,
+    "2016": 10.545,
+    "2017": 11.1675,
+    "2018": 12.3438,
+    "2019": 13.0759,
+    "2020": 12.4547
+   },
+   "diluted_shares_m": {
+    "2011": 339.3,
+    "2012": 310.6,
+    "2013": 298.3,
+    "2014": 274.3,
+    "2015": 267.8,
+    "2016": 261.7,
+    "2017": 258.1,
+    "2018": 250.1,
+    "2019": 244.4,
+    "2020": 243.1
+   },
+   "eps_detail": {
+    "2011": {
+     "printed": 2.08,
+     "source": "IR75",
+     "divided_by": 1,
+     "basis": "the company's adjusted figure without Allegion, on a slide"
+    },
+    "2012": {
+     "printed": 2.57,
+     "source": "IR67",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring and other one-time items, on the operations without Allegion"
+    },
+    "2013": {
+     "printed": 2.67,
+     "source": "IR67",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, a refinancing premium and tax charges of the spin-off"
+    },
+    "2014": {
+     "printed": 3.33,
+     "source": "IR72",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring and a refinancing premium"
+    },
+    "2015": {
+     "printed": 3.73,
+     "source": "IR78",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, an inventory step-up, a currency loss in Venezuela and the tax charge of the IRS agreement"
+    },
+    "2016": {
+     "printed": 4.67,
+     "source": "IR112",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2017": {
+     "printed": 4.16,
+     "source": "IR112",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2018": {
+     "printed": 4.15,
+     "source": "IR106",
+     "divided_by": 1,
+     "basis": "the company's adjusted figure without Industrial, from the 8-K of March 5, 2020"
+    },
+    "2019": {
+     "printed": 4.86,
+     "source": "IR111",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, on the operations without Industrial"
+    },
+    "2020": {
+     "printed": 4.46,
+     "source": "IR111",
+     "divided_by": 1,
+     "basis": "the company's figure without restructuring, transformation costs and a separation tax charge"
+    }
+   },
+   "shares_detail": {
+    "2011": {
+     "printed_m": 339.3,
+     "source": "IR68",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 310.6,
+     "source": "IR73",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 298.3,
+     "source": "IR79",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 274.3,
+     "source": "IR85",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 267.8,
+     "source": "IR92",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 261.7,
+     "source": "IR97",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 258.1,
+     "source": "IR103",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 250.1,
+     "source": "IR112",
+     "times": 1
+    },
+    "2019": {
+     "printed_m": 244.4,
+     "source": "IR112",
+     "times": 1
+    },
+    "2020": {
+     "printed_m": 243.1,
+     "source": "IR112",
+     "times": 1
+    }
+   },
+   "why": "CYCLICAL: the FY2020 Form 10-K says 'Some of the markets in which we operate are cyclical and seasonal and demand for our products and services could be adversely affected by downturns in these industries.'; the company says 'We bring efficient and sustainable climate solutions to buildings, homes and transportation'; and 'our operations are affected by worldwide, regional and industry-specific economic factors as well as political and social factors wherever we operate or do business'",
+   "kind": "CYCLICAL",
+   "one_off_test": {
+    "2016": {
+     "source": "IR112",
+     "income_m": 1222.2,
+     "benefits_after_tax_m": 362.9,
+     "charges_after_tax_m": 0.0,
+     "without_m": 859.3,
+     "eps_reported": 4.67,
+     "ratio": 1.42,
+     "note": "the gain on the Hussmann stake less restructuring and a legal settlement, Industrial's part in (IR91): under twice the figure without them, so the year is not distorted and stays at GAAP; the company's $4.13 holds Industrial"
+    },
+    "2017": {
+     "source": "IR105",
+     "income_m": 1072.9,
+     "benefits_after_tax_m": 241.2,
+     "charges_after_tax_m": -33.3,
+     "without_m": 865.0,
+     "eps_reported": 4.16,
+     "ratio": 1.24,
+     "note": "the benefits of the US tax law and the tax adjustment in Latin America (IR91): under twice the figure without them, so the year is not distorted and stays at GAAP; no filing to date prints it adjusted without Industrial"
+    }
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it, but 2011 is the company's $2.08 without Allegion, from a slide of May 13, 2015 ($0.36 with the loss on the sale of Hussmann), 2012 its $2.57 ($2.49 with restructuring and other one-time items), 2013 its $2.67 ($2.08 with restructuring, a refinancing premium and tax charges of the spin-off), 2014 its $3.33 ($3.27 with restructuring and a refinancing premium), 2015 its $3.73 ($2.57 with restructuring, an inventory step-up, a currency loss in Venezuela and the tax charge of the IRS agreement); from 2016 without Industrial: 2016 $4.67 and 2017 $4.16, GAAP (the company's $4.13 and $4.51 hold Industrial, and no filing to date prints the years adjusted without it), 2018 the company's $4.15 ($4.03 with restructuring, debt redemption charges and tax-reform adjustments), 2019 its $4.86 ($4.69 with restructuring) and 2020 its $4.46 ($4.02 with restructuring, transformation costs and a separation tax charge); 2011-2015 with Industrial; every year without Allegion",
+   "business_line": "heating, cooling and transport refrigeration systems, services and solutions",
+   "theme_reads": {
+    "CLOUD": "which the FY2020 Form 10-K names only in an accounting standard and among the outside services the company uses ('third party vendors including cloud services')",
+    "ECOMMERCE": "which the FY2020 Form 10-K does not mention (its word 'online' stands for staff courses and surveys): the company makes and services equipment and runs no stores of the kind in the scope",
+    "STREAMING": "which the FY2020 Form 10-K does not mention",
+    "ENERGY_TRANSITION": "is not this company's business: it holds no reserves and no refinery; the FY2020 Form 10-K speaks of climate rules as a cost and a source of demand ('Such regulatory uncertainty extends to future incentives for energy efficient buildings and vehicles and costs of compliance, which may impact the demand for our products')",
+    "EV": "is not this company's business: it makes heating, cooling and transport refrigeration equipment, no powertrains or car parts, and sells no fuel; the FY2020 Form 10-K names no electric cars",
+    "CRYPTO": "which the FY2020 Form 10-K does not mention"
+   },
+   "prev_fy_sales_growth": -4.8,
+   "prev_fy_op_margin": 13.17,
+   "prev_fy_op_margin_note": "operating income $1,640.6M, without $107.8M of restructuring and transformation costs, on net revenues of $12,454.7M",
+   "prev_fy_pretax_margin": 11.04,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $1,375.3M, without the one-off items the company lists, on the same net revenues",
+   "tax_rate": 0.2019,
+   "tax_note": "$277.7M on those earnings before income taxes (IR111)",
+   "groups": [
+    [
+     "Americas",
+     9685.9,
+     -3.7
+    ],
+    [
+     "Europe, Middle East & Africa",
+     1648.1,
+     -6.5
+    ],
+    [
+     "Asia Pacific",
+     1120.7,
+     -10.6
+    ]
+   ],
+   "groups_basis": "FY20 net revenues by region, $M (IR112)",
+   "company_kind": "heating, cooling and transport refrigeration company"
   }
  ],
  "prints": [
@@ -6110,6 +7566,761 @@
    "outlook": "Bookings growth up 6 percent; organic bookings* up 5 percent in Industrial and Climate",
    "buyback_quote": "The company repurchased $1 billion or 11.8 million shares October year to date; $336 million or 3.8 million shares repurchased in the third quarter.",
    "next_print": "Q4 2017 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 2017",
+   "fy": 2017,
+   "q": 4,
+   "published": "2018-01-31",
+   "source": "IR91",
+   "release": "2018-01-31",
+   "release_time": "8-K accepted 2018-01-31 06:51 ET, before the open",
+   "raw": {
+    "rev_m": 3618.1,
+    "rev_prior_m": 3358.8,
+    "climate_m": 2760.2,
+    "climate_prior_m": 2558.6,
+    "ind_m": 857.9,
+    "ind_prior_m": 800.2,
+    "op_m": 386.7,
+    "op_prior_m": 352.8
+   },
+   "sales_b": 3.6181,
+   "sales_pct": 7.7,
+   "clim_pct": null,
+   "ind_pct": 7.2,
+   "sec_pct": null,
+   "op_margin": 11.1,
+   "op_margin_prior": 10.9,
+   "op_margin_bp": 20.0,
+   "margin_quote": "Operating margin | 10.7% | 11.1% | 11.7% | 12.2%",
+   "eps_q": 1.02,
+   "eps_q_prior": 0.84,
+   "eps_gaap": 1.93,
+   "eps_gaap_prior": 0.76,
+   "items_note": "a net benefit of $241.2M from the US tax law and other discrete items and restructuring costs of $13.6M left out ($0.91 a share, net); restructuring and a legal settlement left out of the year-ago quarter",
+   "diluted_shares_m": 253.9,
+   "debt_b": 4.1,
+   "debt_date": "December 31, 2017",
+   "outlook": "Bookings up 10 percent; organic bookings* up 8 percent with strength in both Climate and Industrial",
+   "buyback_quote": "The company repurchased $1 billion or 11.8 million shares during 2017; $106 million or 1.2 million shares repurchased in the fourth quarter.",
+   "next_print": "Q1 2018 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2017,
+    "fy_label": "FY17",
+    "eps_normalized": 4.51,
+    "revenue_usd_b": 14.1976,
+    "diluted_shares_m": 258.1,
+    "sales_growth": 5.1,
+    "op_margin": 12.16,
+    "op_margin_note": "operating income $1,727.0M, without $61.7M of restructuring costs, on net revenues of $14,197.6M",
+    "pretax_margin": 10.42,
+    "pretax_margin_note": "earnings before income taxes $1,479.6M, without the one-off items the company lists, on the same net revenues",
+    "tax_rate": 0.2018,
+    "tax_note": "$298.6M on those earnings before income taxes",
+    "groups": [
+     [
+      "Climate",
+      11167.5,
+      5.9
+     ],
+     [
+      "Industrial",
+      3030.1,
+      2.2
+     ]
+    ],
+    "groups_basis": "FY17 net revenues by segment, $M (IR91)",
+    "eps_note": "2017 $4.51, the company's figure without the benefits of the US tax law, restructuring and a tax adjustment in Latin America ($5.14 with them), from the Q4 2017 release"
+   }
+  },
+  {
+   "quarter": "Q1 2018",
+   "fy": 2018,
+   "q": 1,
+   "published": "2018-04-25",
+   "source": "IR93",
+   "release": "2018-04-25",
+   "release_time": "8-K accepted 2018-04-25 09:08 ET, before the open",
+   "raw": {
+    "rev_m": 3384.5,
+    "rev_prior_m": 3000.6,
+    "climate_m": 2609.8,
+    "climate_prior_m": 2324.1,
+    "ind_m": 774.7,
+    "ind_prior_m": 676.5,
+    "op_m": 243.4,
+    "op_prior_m": 215.0
+   },
+   "sales_b": 3.3845,
+   "sales_pct": 12.8,
+   "clim_pct": null,
+   "ind_pct": 14.5,
+   "sec_pct": null,
+   "op_margin": 8.5,
+   "op_margin_prior": 8.3,
+   "op_margin_bp": 20.0,
+   "margin_quote": "Operating margin | 7.2% | 8.5%",
+   "eps_q": 0.7,
+   "eps_q_prior": 0.57,
+   "eps_gaap": 0.51,
+   "eps_gaap_prior": 0.47,
+   "items_note": "restructuring costs of $44.4M and debt redemption charges of $16.6M left out ($0.19 a share); restructuring left out of the year-ago quarter",
+   "diluted_shares_m": 253.0,
+   "debt_b": 4.4,
+   "debt_date": "March 31, 2018",
+   "outlook": "Bookings growth up 14 percent; organic bookings* up 9 percent with growth in both Climate and Industrial",
+   "buyback_quote": "The company repurchased $250 million or 2.8 million shares in the first quarter.",
+   "next_print": "Q2 2018 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 2018",
+   "fy": 2018,
+   "q": 2,
+   "published": "2018-07-25",
+   "source": "IR94",
+   "release": "2018-07-25",
+   "release_time": "8-K accepted 2018-07-25 08:35 ET, before the open",
+   "raw": {
+    "rev_m": 4357.7,
+    "rev_prior_m": 3908.4,
+    "climate_m": 3493.8,
+    "climate_prior_m": 3143.8,
+    "ind_m": 863.9,
+    "ind_prior_m": 764.6,
+    "op_m": 640.3,
+    "op_prior_m": 557.6
+   },
+   "sales_b": 4.3577,
+   "sales_pct": 11.5,
+   "clim_pct": null,
+   "ind_pct": 13.0,
+   "sec_pct": null,
+   "op_margin": 14.9,
+   "op_margin_prior": 14.4,
+   "op_margin_bp": 50.0,
+   "margin_quote": "Operating margin | 14.7% | 14.9% | 11.4% | 12.1%",
+   "eps_q": 1.85,
+   "eps_q_prior": 1.49,
+   "eps_gaap": 1.82,
+   "eps_gaap_prior": 1.35,
+   "items_note": "restructuring costs of $7.1M and a provisional tax-reform adjustment left out ($0.03 a share); restructuring and a tax adjustment in Latin America left out of the year-ago quarter",
+   "diluted_shares_m": 250.1,
+   "debt_b": 4.3,
+   "debt_date": "June 30, 2018",
+   "outlook": "Bookings growth up 18 percent; organic bookings* up 15 percent with growth in both Climate and Industrial",
+   "buyback_quote": "Repurchased $500 million or 5.6 million shares year to date through June 30; $250 million or 2.8 million shares repurchased in the second quarter.",
+   "next_print": "Q3 2018 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 2018",
+   "fy": 2018,
+   "q": 3,
+   "published": "2018-10-24",
+   "source": "IR95",
+   "release": "2018-10-24",
+   "release_time": "8-K accepted 2018-10-24 08:45 ET, before the open",
+   "raw": {
+    "rev_m": 4030.9,
+    "rev_prior_m": 3670.5,
+    "climate_m": 3238.7,
+    "climate_prior_m": 2939.3,
+    "ind_m": 792.2,
+    "ind_prior_m": 731.2,
+    "op_m": 587.0,
+    "op_prior_m": 506.1
+   },
+   "sales_b": 4.0309,
+   "sales_pct": 9.8,
+   "clim_pct": null,
+   "ind_pct": 8.3,
+   "sec_pct": null,
+   "op_margin": 15.1,
+   "op_margin_prior": 14.1,
+   "op_margin_bp": 100.0,
+   "margin_quote": "Operating margin | 14.6% | 15.1% | 12.5% | 13.1%",
+   "eps_q": 1.75,
+   "eps_q_prior": 1.44,
+   "eps_gaap": 2.11,
+   "eps_gaap_prior": 1.41,
+   "items_note": "tax benefits of $105.6M and restructuring costs of $20.1M left out ($0.36 a share, net); restructuring left out of the year-ago quarter",
+   "diluted_shares_m": 249.5,
+   "debt_b": 4.1,
+   "debt_date": "September 30, 2018",
+   "outlook": "Reported and organic bookings* up 11 percent; sustained growth in Climate and Industrial",
+   "buyback_quote": "Year to date, the company has returned over $850 million to shareholders through share repurchases ($514 million) and dividends ($351 million).",
+   "next_print": "Q4 2018 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 2018",
+   "fy": 2018,
+   "q": 4,
+   "published": "2019-01-30",
+   "source": "IR96",
+   "release": "2019-01-30",
+   "release_time": "8-K accepted 2019-01-30 08:17 ET, before the open",
+   "raw": {
+    "rev_m": 3895.1,
+    "rev_prior_m": 3618.1,
+    "climate_m": 3001.5,
+    "climate_prior_m": 2760.2,
+    "ind_m": 893.6,
+    "ind_prior_m": 857.9,
+    "op_m": 446.7,
+    "op_prior_m": 386.6
+   },
+   "sales_b": 3.8951,
+   "sales_pct": 7.7,
+   "clim_pct": null,
+   "ind_pct": 4.2,
+   "sec_pct": null,
+   "op_margin": 12.0,
+   "op_margin_prior": 11.1,
+   "op_margin_bp": 90.0,
+   "margin_quote": "Operating margin | 11.5% | 12.0% | 12.2% | 12.8%",
+   "eps_q": 1.32,
+   "eps_q_prior": 1.02,
+   "eps_gaap": 1.0,
+   "eps_gaap_prior": 1.93,
+   "items_note": "tax charges of $60.0M, net, and restructuring costs of $21.8M left out ($0.32 a share); the benefit of the US tax law and restructuring left out of the year-ago quarter",
+   "diluted_shares_m": 247.7,
+   "debt_b": 4.1,
+   "debt_date": "December 31, 2018",
+   "outlook": "Bookings up 16 percent; organic bookings* up 17 percent with strength in both Climate and Industrial",
+   "buyback_quote": "During 2018, the company deployed $285 million in acquisitions and returned a significant amount of cash to shareholders with $480 million in dividends and $900 million in share repurchases.",
+   "next_print": "Q1 2019 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2018,
+    "fy_label": "FY18",
+    "eps_normalized": 5.61,
+    "revenue_usd_b": 15.6682,
+    "diluted_shares_m": 250.1,
+    "sales_growth": 10.4,
+    "op_margin": 12.83,
+    "op_margin_note": "operating income $2,010.8M, without $93.4M of restructuring costs, on net revenues of $15,668.2M",
+    "pretax_margin": 11.3,
+    "pretax_margin_note": "earnings before income taxes $1,770.3M, without the one-off items the company lists, on the same net revenues",
+    "tax_rate": 0.1962,
+    "tax_note": "$347.3M on those earnings before income taxes",
+    "groups": [
+     [
+      "Climate",
+      12343.8,
+      10.5
+     ],
+     [
+      "Industrial",
+      3324.4,
+      9.7
+     ]
+    ],
+    "groups_basis": "FY18 net revenues by segment, $M (IR96)",
+    "eps_note": "2018 $5.61, the company's figure without restructuring, debt redemption charges and tax-reform adjustments ($5.43 with them), from the Q4 2018 release"
+   }
+  },
+  {
+   "quarter": "Q1 2019",
+   "fy": 2019,
+   "q": 1,
+   "published": "2019-04-30",
+   "source": "IR98",
+   "release": "2019-04-30",
+   "release_time": "8-K accepted 2019-04-30 08:58 ET, before the open",
+   "raw": {
+    "rev_m": 3575.9,
+    "rev_prior_m": 3384.5,
+    "climate_m": 2803.7,
+    "climate_prior_m": 2609.8,
+    "ind_m": 772.2,
+    "ind_prior_m": 774.7,
+    "op_m": 318.5,
+    "op_prior_m": 243.4
+   },
+   "sales_b": 3.5759,
+   "sales_pct": 5.7,
+   "clim_pct": null,
+   "ind_pct": -0.3,
+   "sec_pct": null,
+   "op_margin": 9.4,
+   "op_margin_prior": 8.5,
+   "op_margin_bp": 90.0,
+   "margin_quote": "Operating margin | 8.9% | 9.4%",
+   "eps_q": 0.89,
+   "eps_q_prior": 0.7,
+   "eps_gaap": 0.82,
+   "eps_gaap_prior": 0.51,
+   "items_note": "restructuring costs of $17.1M and purchase costs of $1.9M left out ($0.07 a share); restructuring and debt redemption charges left out of the year-ago quarter",
+   "diluted_shares_m": 245.2,
+   "debt_b": 5.6,
+   "debt_date": "March 31, 2019",
+   "outlook": "Reported revenues up 6 percent; organic revenues* up 8 percent led by the Climate segment",
+   "buyback_quote": "Year to date, the Company has returned approximately $378 million to shareholders through share repurchases ($250 million) and dividends ($128 million).",
+   "next_print": "Q2 2019 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 2019",
+   "fy": 2019,
+   "q": 2,
+   "published": "2019-07-30",
+   "source": "IR99",
+   "release": "2019-07-30",
+   "release_time": "8-K accepted 2019-07-30 08:22 ET, before the open",
+   "raw": {
+    "rev_m": 4527.8,
+    "rev_prior_m": 4357.7,
+    "climate_m": 3617.6,
+    "climate_prior_m": 3493.8,
+    "ind_m": 910.2,
+    "ind_prior_m": 863.9,
+    "op_m": 650.5,
+    "op_prior_m": 640.3
+   },
+   "sales_b": 4.5278,
+   "sales_pct": 3.9,
+   "clim_pct": null,
+   "ind_pct": 5.4,
+   "sec_pct": null,
+   "op_margin": 15.7,
+   "op_margin_prior": 14.9,
+   "op_margin_bp": 80.0,
+   "margin_quote": "Operating margin | 14.4% | 15.7% | 12.0% | 12.9%",
+   "eps_q": 2.09,
+   "eps_q_prior": 1.85,
+   "eps_gaap": 1.88,
+   "eps_gaap_prior": 1.82,
+   "items_note": "restructuring costs of $26.4M, costs of the purchase of Precision Flow Systems of $17.1M and of the Industrial separation of $16.1M left out ($0.21 a share); restructuring left out of the year-ago quarter",
+   "diluted_shares_m": 244.9,
+   "debt_b": 5.8,
+   "debt_date": "June 30, 2019",
+   "outlook": "Strong HVAC and Industrial bookings growth",
+   "buyback_quote": "Year to date, the Company has returned approximately $509 million to shareholders through share repurchases ($250 million) and dividends ($259 million).",
+   "next_print": "Q3 2019 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 2019",
+   "fy": 2019,
+   "q": 3,
+   "published": "2019-10-29",
+   "source": "IR100",
+   "release": "2019-10-29",
+   "release_time": "8-K accepted 2019-10-29 08:22 ET, before the open",
+   "raw": {
+    "rev_m": 4344.3,
+    "rev_prior_m": 4030.9,
+    "climate_m": 3470.9,
+    "climate_prior_m": 3238.7,
+    "ind_m": 873.4,
+    "ind_prior_m": 792.2,
+    "op_m": 623.2,
+    "op_prior_m": 587.0
+   },
+   "sales_b": 4.3443,
+   "sales_pct": 7.8,
+   "clim_pct": null,
+   "ind_pct": 10.2,
+   "sec_pct": null,
+   "op_margin": 15.8,
+   "op_margin_prior": 15.1,
+   "op_margin_bp": 70.0,
+   "margin_quote": "Operating margin | 14.3% | 15.8% | 12.8% | 13.9%",
+   "eps_q": 1.99,
+   "eps_q_prior": 1.75,
+   "eps_gaap": 1.78,
+   "eps_gaap_prior": 2.11,
+   "items_note": "restructuring costs of $24.5M, costs of the purchase of Precision Flow Systems of $7.7M and of the Industrial separation of $29.0M left out ($0.21 a share); tax benefits and restructuring left out of the year-ago quarter",
+   "diluted_shares_m": 244.6,
+   "debt_b": 5.6,
+   "debt_date": "September 30, 2019",
+   "outlook": "Reported revenues up 8 percent and organic revenues* up 6 percent led by the Climate segment",
+   "buyback_quote": "Year to date, the Company has returned approximately $883 million to shareholders through share repurchases ($500 million) and dividends ($383 million).",
+   "next_print": "Q4 2019 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 2019",
+   "fy": 2019,
+   "q": 4,
+   "published": "2020-01-29",
+   "source": "IR101",
+   "release": "2020-01-29",
+   "release_time": "8-K accepted 2020-01-29 07:58 ET, before the open",
+   "raw": {
+    "rev_m": 4150.9,
+    "rev_prior_m": 3895.1,
+    "climate_m": 3183.7,
+    "climate_prior_m": 3001.5,
+    "ind_m": 967.2,
+    "ind_prior_m": 893.6,
+    "op_m": 425.4,
+    "op_prior_m": 446.7
+   },
+   "sales_b": 4.1509,
+   "sales_pct": 6.6,
+   "clim_pct": null,
+   "ind_pct": 8.2,
+   "sec_pct": null,
+   "op_margin": 12.1,
+   "op_margin_prior": 12.0,
+   "op_margin_bp": 10.0,
+   "margin_quote": "Operating margin | 10.2% | 12.1% | 12.2% | 13.5%",
+   "eps_q": 1.4,
+   "eps_q_prior": 1.32,
+   "eps_gaap": 1.12,
+   "eps_gaap_prior": 1.0,
+   "items_note": "costs of the Industrial separation of $51.4M, restructuring costs of $22.1M and costs of the purchase of Precision Flow Systems of $4.6M left out ($0.28 a share); tax charges and restructuring left out of the year-ago quarter",
+   "diluted_shares_m": 242.9,
+   "debt_b": 5.6,
+   "debt_date": "December 31, 2019",
+   "outlook": "Reported revenues up 7 percent; organic revenues* up 5 percent led by the Climate segment",
+   "buyback_quote": "Fiscal 2019 capital deployment of $510 million in dividends, $1.5 billion in acquisitions and $750 million in share repurchases",
+   "next_print": "Q1 2020 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2019,
+    "fy_label": "FY19",
+    "eps_normalized": 6.37,
+    "revenue_usd_b": 16.5989,
+    "diluted_shares_m": 244.4,
+    "sales_growth": 5.9,
+    "op_margin": 13.46,
+    "op_margin_note": "operating income $2,233.6M, without $216.0M of restructuring, purchase and separation costs, on net revenues of $16,598.9M",
+    "pretax_margin": 11.8,
+    "pretax_margin_note": "earnings before income taxes $1,959.5M, without the one-off items the company lists, on the same net revenues",
+    "tax_rate": 0.1961,
+    "tax_note": "$384.2M on those earnings before income taxes",
+    "groups": [
+     [
+      "Climate",
+      13075.9,
+      5.9
+     ],
+     [
+      "Industrial",
+      3523.0,
+      6.0
+     ]
+    ],
+    "groups_basis": "FY19 net revenues by segment, $M (IR101)",
+    "eps_note": "2019 $6.37, the company's figure without restructuring and the costs of the purchase of Precision Flow Systems and of the Industrial separation ($5.61 with them), from the Q4 2019 release"
+   }
+  },
+  {
+   "quarter": "Q1 2020",
+   "fy": 2020,
+   "q": 1,
+   "published": "2020-05-05",
+   "source": "IR108",
+   "release": "2020-05-05",
+   "release_time": "8-K accepted 2020-05-05 08:36 ET, before the open",
+   "raw": {
+    "rev_m": 2641.3,
+    "rev_prior_m": 2803.7,
+    "amer_m": 2097.8,
+    "amer_prior_m": 2144.3,
+    "emea_m": 364.3,
+    "emea_prior_m": 383.8,
+    "apac_m": 179.2,
+    "apac_prior_m": 275.6,
+    "op_m": 154.4,
+    "op_prior_m": 236.5
+   },
+   "sales_b": 2.6413,
+   "sales_pct": -5.8,
+   "clim_pct": null,
+   "ind_pct": null,
+   "sec_pct": null,
+   "op_margin": 7.2,
+   "op_margin_prior": 8.7,
+   "op_margin_bp": -150.0,
+   "margin_quote": "Operating margin | 5.8% | 7.2%",
+   "eps_q": 0.43,
+   "eps_q_prior": 0.61,
+   "eps_gaap": 0.21,
+   "eps_gaap_prior": 0.59,
+   "items_note": "restructuring and transformation costs of $36.5M, a separation tax charge of $40.3M and a legal liability gain of $17.4M left out ($0.22 a share, net); restructuring left out of the year-ago quarter, restated without Industrial",
+   "diluted_shares_m": 242.3,
+   "debt_b": 5.6,
+   "debt_date": "March 31, 2020",
+   "outlook": "Reported bookings up 5 percent; organic bookings* up 6 percent led by strength in the Americas",
+   "buyback_quote": "The Company does not plan to repurchase shares in the first half of 2020.",
+   "next_print": "Q2 2020 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 2020",
+   "fy": 2020,
+   "q": 2,
+   "published": "2020-07-29",
+   "source": "IR109",
+   "release": "2020-07-29",
+   "release_time": "8-K accepted 2020-07-29 08:08 ET, before the open",
+   "raw": {
+    "rev_m": 3138.8,
+    "rev_prior_m": 3617.6,
+    "amer_m": 2456.4,
+    "amer_prior_m": 2833.7,
+    "emea_m": 373.2,
+    "emea_prior_m": 449.3,
+    "apac_m": 309.2,
+    "apac_prior_m": 334.6,
+    "op_m": 423.5,
+    "op_prior_m": 566.9
+   },
+   "sales_b": 3.1388,
+   "sales_pct": -13.2,
+   "clim_pct": null,
+   "ind_pct": null,
+   "sec_pct": null,
+   "op_margin": 15.0,
+   "op_margin_prior": 16.0,
+   "op_margin_bp": -100.0,
+   "margin_quote": "Operating margin | 13.5% | 15.0% | 10.0% | 11.4%",
+   "eps_q": 1.27,
+   "eps_q_prior": 1.72,
+   "eps_gaap": 1.14,
+   "eps_gaap_prior": 1.67,
+   "items_note": "restructuring and transformation costs of $47.1M left out ($0.13 a share); restructuring left out of the year-ago quarter, restated without Industrial",
+   "diluted_shares_m": 242.3,
+   "debt_b": 5.3,
+   "debt_date": "June 30, 2020",
+   "outlook": "Reported bookings of $3.3 billion, reported and organic bookings* down 7 percent",
+   "buyback_quote": "The Company did not repurchase shares in the first half of 2020.",
+   "next_print": "Q3 2020 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 2020",
+   "fy": 2020,
+   "q": 3,
+   "published": "2020-10-28",
+   "source": "IR110",
+   "release": "2020-10-28",
+   "release_time": "8-K accepted 2020-10-28 08:06 ET, before the open",
+   "raw": {
+    "rev_m": 3495.5,
+    "rev_prior_m": 3470.9,
+    "amer_m": 2745.8,
+    "amer_prior_m": 2707.5,
+    "emea_m": 445.2,
+    "emea_prior_m": 456.3,
+    "apac_m": 304.5,
+    "apac_prior_m": 307.1,
+    "op_m": 566.9,
+    "op_prior_m": 536.5
+   },
+   "sales_b": 3.4955,
+   "sales_pct": 0.7,
+   "clim_pct": null,
+   "ind_pct": null,
+   "sec_pct": null,
+   "op_margin": 16.7,
+   "op_margin_prior": 15.9,
+   "op_margin_bp": 80.0,
+   "margin_quote": "Operating margin | 16.2% | 16.7% | 12.3% | 13.4%",
+   "eps_q": 1.72,
+   "eps_q_prior": 1.62,
+   "eps_gaap": 1.67,
+   "eps_gaap_prior": 1.57,
+   "items_note": "restructuring and transformation costs of $18.3M left out ($0.05 a share); restructuring left out of the year-ago quarter, restated without Industrial",
+   "diluted_shares_m": 243.7,
+   "debt_b": 5.3,
+   "debt_date": "September 30, 2020",
+   "outlook": "Reported bookings of $3.5 billion, reported and organic bookings* up 7 percent",
+   "buyback_quote": "",
+   "next_print": "Q4 2020 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 2020",
+   "fy": 2020,
+   "q": 4,
+   "published": "2021-02-05",
+   "source": "IR111",
+   "release": "2021-02-05",
+   "release_time": "8-K accepted 2021-02-05 08:22 ET, before the open",
+   "raw": {
+    "rev_m": 3179.1,
+    "rev_prior_m": 3183.7,
+    "amer_m": 2385.9,
+    "amer_prior_m": 2374.0,
+    "emea_m": 465.4,
+    "emea_prior_m": 473.2,
+    "apac_m": 327.8,
+    "apac_prior_m": 336.5,
+    "op_m": 388.0,
+    "op_prior_m": 330.2
+   },
+   "sales_b": 3.1791,
+   "sales_pct": -0.1,
+   "clim_pct": null,
+   "ind_pct": null,
+   "sec_pct": null,
+   "op_margin": 12.4,
+   "op_margin_prior": 10.9,
+   "op_margin_bp": 150.0,
+   "margin_quote": "Operating margin | 12.2% | 12.4% | 12.3% | 13.2%",
+   "eps_q": 1.03,
+   "eps_q_prior": 0.92,
+   "eps_gaap": 1.01,
+   "eps_gaap_prior": 0.86,
+   "items_note": "restructuring and transformation costs of $5.9M and a gain of $2.4M left out ($0.02 a share, net); restructuring left out of the year-ago quarter, restated without Industrial",
+   "diluted_shares_m": 244.3,
+   "debt_b": 5.3,
+   "debt_date": "December 31, 2020",
+   "outlook": "Enterprise reported bookings up 4 percent; enterprise organic bookings up 3 percent driven by growth in all segments",
+   "buyback_quote": "For the full-year 2020, the company deployed capital of $183 million for acquisitions, $507 million in dividends, $300 million in debt retirement and $250 million in share repurchases.",
+   "next_print": "Q1 2021 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2020,
+    "fy_label": "FY20",
+    "eps_normalized": 4.46,
+    "revenue_usd_b": 12.4547,
+    "diluted_shares_m": 243.1,
+    "sales_growth": -4.8,
+    "op_margin": 13.17,
+    "op_margin_note": "operating income $1,640.6M, without $107.8M of restructuring and transformation costs, on net revenues of $12,454.7M",
+    "pretax_margin": 11.04,
+    "pretax_margin_note": "earnings before income taxes $1,375.3M, without the one-off items the company lists, on the same net revenues",
+    "tax_rate": 0.2019,
+    "tax_note": "$277.7M on those earnings before income taxes",
+    "groups": [
+     [
+      "Americas",
+      9685.9,
+      -3.7
+     ],
+     [
+      "Europe, Middle East & Africa",
+      1648.1,
+      -6.5
+     ],
+     [
+      "Asia Pacific",
+      1120.7,
+      -10.6
+     ]
+    ],
+    "groups_basis": "FY20 net revenues by region, $M (IR111)",
+    "eps_note": "2020 $4.46, the company's figure without restructuring, transformation costs and a separation tax charge ($4.02 with them), from the Q4 2020 release"
+   }
+  },
+  {
+   "quarter": "Q1 2021",
+   "fy": 2021,
+   "q": 1,
+   "published": "2021-05-05",
+   "source": "IR113",
+   "release": "2021-05-05",
+   "release_time": "8-K accepted 2021-05-05 08:02 ET, before the open",
+   "raw": {
+    "rev_m": 3017.6,
+    "rev_prior_m": 2641.3,
+    "amer_m": 2325.7,
+    "amer_prior_m": 2097.8,
+    "emea_m": 443.9,
+    "emea_prior_m": 364.3,
+    "apac_m": 248.0,
+    "apac_prior_m": 179.2,
+    "op_m": 353.2,
+    "op_prior_m": 154.4
+   },
+   "sales_b": 3.0176,
+   "sales_pct": 14.2,
+   "clim_pct": null,
+   "ind_pct": null,
+   "sec_pct": null,
+   "op_margin": 12.2,
+   "op_margin_prior": 7.2,
+   "op_margin_bp": 500.0,
+   "margin_quote": "Operating margin | 11.7% | 12.2%",
+   "eps_q": 1.01,
+   "eps_q_prior": 0.43,
+   "eps_gaap": 0.96,
+   "eps_gaap_prior": 0.21,
+   "items_note": "restructuring and transformation costs of $14.7M left out ($0.05 a share); restructuring, a separation tax charge and a legal liability gain left out of the year-ago quarter",
+   "diluted_shares_m": 243.1,
+   "debt_b": 5.0,
+   "debt_date": "March 31, 2021",
+   "outlook": "Reported bookings of $4.1 billion, up 34 percent; organic bookings* up 31 percent",
+   "buyback_quote": "The Company deployed capital of $70 million for acquisitions and investments, $104 million in share repurchases and $300 million in debt retirement in the quarter.",
+   "next_print": "Q2 2021 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 2021",
+   "fy": 2021,
+   "q": 2,
+   "published": "2021-08-04",
+   "source": "IR114",
+   "release": "2021-08-04",
+   "release_time": "8-K accepted 2021-08-04 08:00 ET, before the open",
+   "raw": {
+    "rev_m": 3829.7,
+    "rev_prior_m": 3138.8,
+    "amer_m": 2971.6,
+    "amer_prior_m": 2456.4,
+    "emea_m": 523.2,
+    "emea_prior_m": 373.2,
+    "apac_m": 334.9,
+    "apac_prior_m": 309.2,
+    "op_m": 651.0,
+    "op_prior_m": 423.5
+   },
+   "sales_b": 3.8297,
+   "sales_pct": 22.0,
+   "clim_pct": null,
+   "ind_pct": null,
+   "sec_pct": null,
+   "op_margin": 17.1,
+   "op_margin_prior": 15.0,
+   "op_margin_bp": 210.0,
+   "margin_quote": "Operating margin | 17.0% | 17.1% | 14.7% | 15.0%",
+   "eps_q": 1.92,
+   "eps_q_prior": 1.27,
+   "eps_gaap": 1.91,
+   "eps_gaap_prior": 1.14,
+   "items_note": "restructuring and transformation costs of $5.3M left out ($0.01 a share); the same costs left out of the year-ago quarter",
+   "diluted_shares_m": 243.4,
+   "debt_b": 5.0,
+   "debt_date": "June 30, 2021",
+   "outlook": "Reported bookings of $4.4 billion, up 34 percent; organic bookings* up 30 percent",
+   "buyback_quote": "The Company deployed capital of $85 million for acquisitions and investments, $300 million for debt retirement and executed approximately $600 million in share repurchases through August 4, 2021.",
+   "next_print": "Q3 2021 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 2021",
+   "fy": 2021,
+   "q": 3,
+   "published": "2021-11-03",
+   "source": "IR115",
+   "release": "2021-11-03",
+   "release_time": "8-K accepted 2021-11-03 06:45 ET, before the open",
+   "raw": {
+    "rev_m": 3719.8,
+    "rev_prior_m": 3495.5,
+    "amer_m": 2910.3,
+    "amer_prior_m": 2745.8,
+    "emea_m": 495.0,
+    "emea_prior_m": 445.2,
+    "apac_m": 314.5,
+    "apac_prior_m": 304.5,
+    "op_m": 583.4,
+    "op_prior_m": 566.9
+   },
+   "sales_b": 3.7198,
+   "sales_pct": 6.4,
+   "clim_pct": null,
+   "ind_pct": null,
+   "sec_pct": null,
+   "op_margin": 16.1,
+   "op_margin_prior": 16.7,
+   "op_margin_bp": -60.0,
+   "margin_quote": "Operating margin | 15.7% | 16.1% | 15.0% | 15.3%",
+   "eps_q": 1.8,
+   "eps_q_prior": 1.72,
+   "eps_gaap": 1.73,
+   "eps_gaap_prior": 1.67,
+   "items_note": "restructuring and transformation costs of $12.5M, purchase costs of $1.8M and a charge of $7.2M for two subsidiaries in Chapter 11 left out ($0.07 a share); restructuring and transformation costs left out of the year-ago quarter",
+   "diluted_shares_m": 241.7,
+   "debt_b": 4.8,
+   "debt_date": "September 30, 2021",
+   "outlook": "Reported bookings of $4.3 billion, up 22 percent; organic bookings* up 20 percent",
+   "buyback_quote": "The Company has deployed approximately $1.8 billion year-to-date including $422 million in dividends, $340 million for acquisitions and related investments, $600 million in share repurchases and $425 million for debt retirement.",
+   "next_print": "Q4 2021 results (the next quarterly release)"
   }
  ],
  "guides": [
@@ -7980,6 +10191,414 @@
    "op_margin_step_bp": null,
    "op_margin_guide": null,
    "op_margin_scope": null
+  },
+  {
+   "fy": 2018,
+   "published": "2018-01-31",
+   "source": "IR91",
+   "also_sources": [],
+   "doc": "Q4 2017 release",
+   "quotes": [
+    "Revenues up 5 percent to 5.5 percent; organic revenues up 3 percent to 3.5 percent compared with 2017.",
+    "adjusted EPS from continuing operations of $5.00 to $5.20."
+   ],
+   "also_quotes": {},
+   "q_guide": null,
+   "trane_revenue_b": null,
+   "eps_guide": [
+    5.0,
+    5.2
+   ],
+   "eps_note": "continuing operations, adjusted: without restructuring",
+   "fy_growth": [
+    3,
+    3.5
+   ],
+   "fy_growth_note": "organic, without currency and purchases (+5 to +5.5% as reported)",
+   "fy_revenue_b": [
+    14.907,
+    14.978
+   ],
+   "op_margin_step_bp": null,
+   "op_margin_guide": null,
+   "op_margin_scope": null
+  },
+  {
+   "fy": 2018,
+   "published": "2018-07-25",
+   "source": "IR94",
+   "also_sources": [],
+   "doc": "Q2 2018 release",
+   "quotes": [
+    "Reported | 5.0% to 5.5% | 9.0% to 10.0%",
+    "Organic | 3.0% to 3.5% | 7.0% to 8.0%",
+    "EPS continuing - adjusted | $5.00 to $5.20 | ~$5.50"
+   ],
+   "also_quotes": {},
+   "q_guide": null,
+   "trane_revenue_b": null,
+   "eps_guide": [
+    5.5,
+    5.5
+   ],
+   "eps_note": "continuing operations, adjusted: without restructuring, debt redemption charges and tax-reform items",
+   "fy_growth": [
+    7,
+    8
+   ],
+   "fy_growth_note": "organic, without currency and purchases (+9 to +10% as reported)",
+   "fy_revenue_b": [
+    15.475,
+    15.617
+   ],
+   "op_margin_step_bp": null,
+   "op_margin_guide": null,
+   "op_margin_scope": null
+  },
+  {
+   "fy": 2018,
+   "published": "2018-10-24",
+   "source": "IR95",
+   "also_sources": [],
+   "doc": "Q3 2018 release",
+   "quotes": [
+    "EPS continuing - adjusted | ~$5.50 | $5.55 to $5.60"
+   ],
+   "also_quotes": {},
+   "q_guide": null,
+   "trane_revenue_b": null,
+   "eps_guide": [
+    5.55,
+    5.6
+   ],
+   "eps_note": "continuing operations, adjusted: without restructuring, debt redemption charges and tax-reform items",
+   "fy_growth": null,
+   "fy_growth_note": null,
+   "fy_revenue_b": null,
+   "op_margin_step_bp": null,
+   "op_margin_guide": null,
+   "op_margin_scope": null
+  },
+  {
+   "fy": 2019,
+   "published": "2019-01-30",
+   "source": "IR96",
+   "also_sources": [],
+   "doc": "Q4 2018 release",
+   "quotes": [
+    "Revenues up 4 percent to 5 percent; organic revenues up 5 percent to 6 percent compared with 2018.",
+    "adjusted EPS from continuing operations of $6.15 to $6.35."
+   ],
+   "also_quotes": {},
+   "q_guide": null,
+   "trane_revenue_b": null,
+   "eps_guide": [
+    6.15,
+    6.35
+   ],
+   "eps_note": "continuing operations, adjusted: without restructuring",
+   "fy_growth": [
+    5,
+    6
+   ],
+   "fy_growth_note": "organic, without currency and purchases (+4 to +5% as reported)",
+   "fy_revenue_b": [
+    16.295,
+    16.452
+   ],
+   "op_margin_step_bp": null,
+   "op_margin_guide": null,
+   "op_margin_scope": null
+  },
+  {
+   "fy": 2019,
+   "published": "2019-04-30",
+   "source": "IR98",
+   "also_sources": [],
+   "doc": "Q1 2019 release",
+   "quotes": [
+    "Full year adjusted continuing EPS guidance is raised from $6.15 to $6.35 to approximately $6.35."
+   ],
+   "also_quotes": {},
+   "q_guide": null,
+   "trane_revenue_b": null,
+   "eps_guide": [
+    6.35,
+    6.35
+   ],
+   "eps_note": "continuing operations, adjusted: without restructuring",
+   "fy_growth": null,
+   "fy_growth_note": null,
+   "fy_revenue_b": null,
+   "op_margin_step_bp": null,
+   "op_margin_guide": null,
+   "op_margin_scope": null
+  },
+  {
+   "fy": 2019,
+   "published": "2019-07-30",
+   "source": "IR99",
+   "also_sources": [],
+   "doc": "Q2 2019 release",
+   "quotes": [
+    "increase our fiscal 2019 adjusted continuing EPS guidance from approximately $6.35 to approximately $6.40."
+   ],
+   "also_quotes": {},
+   "q_guide": null,
+   "trane_revenue_b": null,
+   "eps_guide": [
+    6.4,
+    6.4
+   ],
+   "eps_note": "continuing operations, adjusted: without restructuring and the costs of the purchase of Precision Flow Systems and of the Industrial separation",
+   "fy_growth": null,
+   "fy_growth_note": null,
+   "fy_revenue_b": null,
+   "op_margin_step_bp": null,
+   "op_margin_guide": null,
+   "op_margin_scope": null
+  },
+  {
+   "fy": 2019,
+   "published": "2019-10-29",
+   "source": "IR100",
+   "also_sources": [],
+   "doc": "Q3 2019 release",
+   "quotes": [
+    "we remain confident in our ability to deliver our full year guidance of approximately $6.40 in adjusted continuing EPS for 2019."
+   ],
+   "also_quotes": {},
+   "q_guide": null,
+   "trane_revenue_b": null,
+   "eps_guide": [
+    6.4,
+    6.4
+   ],
+   "eps_note": "continuing operations, adjusted: without restructuring and the costs of the purchase of Precision Flow Systems and of the Industrial separation",
+   "fy_growth": null,
+   "fy_growth_note": null,
+   "fy_revenue_b": null,
+   "op_margin_step_bp": null,
+   "op_margin_guide": null,
+   "op_margin_scope": null
+  },
+  {
+   "fy": 2020,
+   "published": "2020-01-29",
+   "source": "IR102",
+   "also_sources": [],
+   "doc": "2020 guidance slide of January 29, 2020",
+   "quotes": [
+    "Reported / Organic** Revenue ~$13.5B to ~$13.7B ~3.0% to ~5.0% growth"
+   ],
+   "also_quotes": {},
+   "q_guide": null,
+   "trane_revenue_b": null,
+   "eps_guide": null,
+   "eps_note": null,
+   "fy_growth": [
+    3,
+    5
+   ],
+   "fy_growth_note": "as stated, reported and organic, for the company without its Industrial segment",
+   "fy_revenue_b": null,
+   "op_margin_step_bp": null,
+   "op_margin_guide": null,
+   "op_margin_scope": null
+  },
+  {
+   "fy": 2020,
+   "published": "2020-03-02",
+   "source": "IR104",
+   "also_sources": [
+    "IR102"
+   ],
+   "doc": "2020 guidance slide of January 29, 2020, from the separation of Industrial",
+   "quotes": [
+    "The Industrial segment of the former Ingersoll-Rand plc has been separated and combined with Gardner Denver."
+   ],
+   "also_quotes": {
+    "IR102": [
+     "Reported / Organic** Revenue ~$13.5B to ~$13.7B ~3.0% to ~5.0% growth"
+    ]
+   },
+   "q_guide": null,
+   "trane_revenue_b": null,
+   "eps_guide": null,
+   "eps_note": null,
+   "fy_growth": [
+    3,
+    5
+   ],
+   "fy_growth_note": "as stated, reported and organic, for the company without its Industrial segment",
+   "fy_revenue_b": [
+    13.5,
+    13.7
+   ],
+   "op_margin_step_bp": null,
+   "op_margin_guide": null,
+   "op_margin_scope": null
+  },
+  {
+   "fy": 2020,
+   "published": "2020-05-05",
+   "source": "IR108",
+   "also_sources": [],
+   "doc": "Q1 2020 release",
+   "quotes": [
+    "the Company is suspending previously communicated financial guidance for 2020"
+   ],
+   "also_quotes": {},
+   "q_guide": null,
+   "trane_revenue_b": null,
+   "eps_guide": null,
+   "eps_note": null,
+   "fy_growth": null,
+   "fy_growth_note": null,
+   "fy_revenue_b": null,
+   "op_margin_step_bp": null,
+   "op_margin_guide": null,
+   "op_margin_scope": null,
+   "withdrawn": "the Company is suspending previously communicated financial guidance for 2020"
+  },
+  {
+   "fy": 2020,
+   "published": "2020-07-29",
+   "source": "IR109",
+   "also_sources": [],
+   "doc": "Q2 2020 release",
+   "quotes": [
+    "the Company has not reinstated financial guidance for 2020"
+   ],
+   "also_quotes": {},
+   "q_guide": null,
+   "trane_revenue_b": null,
+   "eps_guide": null,
+   "eps_note": null,
+   "fy_growth": null,
+   "fy_growth_note": null,
+   "fy_revenue_b": null,
+   "op_margin_step_bp": null,
+   "op_margin_guide": null,
+   "op_margin_scope": null,
+   "withdrawn": "the Company has not reinstated financial guidance for 2020"
+  },
+  {
+   "fy": 2021,
+   "published": "2021-02-05",
+   "source": "IR111",
+   "also_sources": [],
+   "doc": "Q4 2020 release",
+   "quotes": [
+    "adjusted EPS of $5.30 to $5.50, up 19 percent to 23 percent."
+   ],
+   "also_quotes": {},
+   "q_guide": null,
+   "trane_revenue_b": null,
+   "eps_guide": [
+    5.3,
+    5.5
+   ],
+   "eps_note": "continuing operations, adjusted: without restructuring and transformation costs",
+   "fy_growth": null,
+   "fy_growth_note": null,
+   "fy_revenue_b": null,
+   "op_margin_step_bp": null,
+   "op_margin_guide": null,
+   "op_margin_scope": null
+  },
+  {
+   "fy": 2021,
+   "published": "2021-05-05",
+   "source": "IR113",
+   "also_sources": [],
+   "doc": "Q1 2021 release",
+   "quotes": [
+    "Reported revenues up approximately 10.5 percent; organic revenues up approximately 9 percent versus 2020.",
+    "adjusted continuing EPS of $6.00, up 35 percent versus 2020."
+   ],
+   "also_quotes": {},
+   "q_guide": null,
+   "trane_revenue_b": null,
+   "eps_guide": [
+    6.0,
+    6.0
+   ],
+   "eps_note": "continuing operations, adjusted: without restructuring and transformation costs",
+   "fy_growth": [
+    9,
+    9
+   ],
+   "fy_growth_note": "organic, without currency and purchases (+10.5% as reported)",
+   "fy_revenue_b": [
+    13.762,
+    13.762
+   ],
+   "op_margin_step_bp": null,
+   "op_margin_guide": null,
+   "op_margin_scope": null
+  },
+  {
+   "fy": 2021,
+   "published": "2021-08-04",
+   "source": "IR114",
+   "also_sources": [],
+   "doc": "Q2 2021 release",
+   "quotes": [
+    "Reported revenues up approximately 13.5 percent; organic revenues up approximately 11 percent versus 2020.",
+    "adjusted continuing EPS of $6.05, up 36 percent versus 2020."
+   ],
+   "also_quotes": {},
+   "q_guide": null,
+   "trane_revenue_b": null,
+   "eps_guide": [
+    6.05,
+    6.05
+   ],
+   "eps_note": "continuing operations, adjusted: without restructuring and transformation costs",
+   "fy_growth": [
+    11,
+    11
+   ],
+   "fy_growth_note": "organic, without currency and purchases (+13.5% as reported)",
+   "fy_revenue_b": [
+    14.136,
+    14.136
+   ],
+   "op_margin_step_bp": null,
+   "op_margin_guide": null,
+   "op_margin_scope": null
+  },
+  {
+   "fy": 2021,
+   "published": "2021-11-03",
+   "source": "IR115",
+   "also_sources": [],
+   "doc": "Q3 2021 release",
+   "quotes": [
+    "Reported revenues up approximately 13.5 percent; organic revenues up approximately 11 percent versus 2020.",
+    "adjusted continuing EPS of $6.05, up 36 percent versus 2020."
+   ],
+   "also_quotes": {},
+   "q_guide": null,
+   "trane_revenue_b": null,
+   "eps_guide": [
+    6.05,
+    6.05
+   ],
+   "eps_note": "continuing operations, adjusted: without restructuring and transformation costs",
+   "fy_growth": [
+    11,
+    11
+   ],
+   "fy_growth_note": "organic, without currency and purchases (+13.5% as reported)",
+   "fy_revenue_b": [
+    14.136,
+    14.136
+   ],
+   "op_margin_step_bp": null,
+   "op_margin_guide": null,
+   "op_margin_scope": null
   }
  ],
  "dividends": [
@@ -8051,6 +10670,20 @@
    "quarterly": 0.45,
    "quote": "In August 2017, we announced an increase in our quarterly share dividend from $0.40 to $0.45 per ordinary share.",
    "note": "$0.45 a quarter, raised from $0.40, announced in August 2017"
+  },
+  {
+   "published": "2018-07-25",
+   "source": "IR94",
+   "quarterly": 0.53,
+   "quote": "Increased the quarterly dividend 18 percent to $0.53 per share; $2.12 per share annualized.",
+   "note": "$0.53 a quarter, raised from $0.45, announced in June 2018"
+  },
+  {
+   "published": "2021-02-09",
+   "source": "IR112",
+   "quarterly": 0.59,
+   "quote": "In February 2021, we announced an 11% increase in our quarterly share dividend from $0.53 to $0.59 per ordinary share that will begin with our March 2021 payment.",
+   "note": "$0.59 a quarter, raised from $0.53, from March 2021"
   }
  ],
  "company_names": [
@@ -8068,6 +10701,14 @@
    "symbol": "IR",
    "exchange": "NYSE",
    "quote": "will begin trading under the symbol “IR,”"
+  },
+  {
+   "published": "2020-03-02",
+   "source": "IR104",
+   "company": "Trane Technologies plc",
+   "symbol": "TT",
+   "exchange": "NYSE",
+   "quote": "begins trading today on the New York Stock Exchange under the new ticker symbol “TT.”"
   }
  ],
  "events": [],
@@ -8090,6 +10731,15 @@
    "shares_per_share": "1/3",
    "quote": "In the Distribution, Allegion issued one ordinary share for every three ordinary shares of Ingersoll Rand held of record as of 5:00 p.m., New York City time on November 22, 2013.",
    "note": "a distribution, not a split: the factor Yahoo books on the first day without Allegion is undone for the days before it, and no per-share fact is restated"
+  },
+  {
+   "published": "2020-03-02",
+   "source": "IR104",
+   "effective": "2020-03-02",
+   "yahoo_factor": 1.289,
+   "shares_per_share": "0.8824",
+   "quote": "As a result of the transaction, our shareholders received 0.8824 shares of Gardner Denver common stock with respect to each of our shares owned as of February 24, 2020.",
+   "note": "a distribution, not a split: the factor Yahoo books on the first day without the Industrial segment is undone for the days before it, and no per-share fact is restated"
   }
  ]
 }

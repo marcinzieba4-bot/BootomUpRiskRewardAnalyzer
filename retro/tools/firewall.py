@@ -8518,6 +8518,8 @@ try:
         # (TT 2010-2013) a later year left out of the EPS history and a later distribution of shares
         v["eps_excluded"] = {str(y0): "PLANTED"}
         v["kind"] = "PLANTED"                      # (TT 2014-2017) the kind of a later 10-K
+        v["company_kind"] = "PLANTED"              # (TT 2018-2021) what the company is, and a later withdrawal of every guided year
+        f["guides"] += [{**g, "withdrawn": "PLANTED", "doc": "PLANTED"} for g in f["guides"] if g["published"] == later and g["q_guide"]["quarter"].startswith("Q4")]
         f["distributions"] = [x for x in f.get("distributions", []) if x["published"] < cutoff] + [
             {"published": later, "source": last["source"], "effective": later, "yahoo_factor": 9.0, "shares_per_share": "PLANTED", "quote": "PLANTED", "note": "PLANTED"}]
     # </TT firewall block>

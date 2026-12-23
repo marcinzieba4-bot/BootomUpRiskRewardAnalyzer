@@ -6107,6 +6107,16 @@
     "note": "a later name or business of the company listed as NYSE: IR in 2008-2009 (NOT 2008-2009): an energy storage business (no hit before it); the earliest file date in EDGAR full-text search results for filings under CIK 1466258 (searched 2026-12-23), 0001466258-18-000063; no fact sheet, builder or template of any ticker contains it"
    },
    {
+    "term": "Precision Flow Systems",
+    "first_seen": "2019-02-11",
+    "note": "a later name or business of the company listed as NYSE: IR in 2008-2009 (NOT before 2019-02-11): the pump business it offered to buy that month; first in its filings of 2018-2021 in the 8-K of 2019-02-11 (accepted 06:34 ET, before the open); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Aldrich Pump",
+    "first_seen": "2020-06-18",
+    "note": "a later name or business of the company listed as NYSE: IR in 2008-2009 (NOT before 2020-06-18): a subsidiary that filed for Chapter 11 that day; first in its filings of 2018-2021 in the 8-K of 2020-06-18 (accepted 06:30 ET, before the open); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
     "term": "Beovu",
     "first_seen": "2019-10-08",
     "approx": true,

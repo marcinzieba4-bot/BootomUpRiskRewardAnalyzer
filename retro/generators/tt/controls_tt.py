@@ -5,6 +5,7 @@ range, and require that no model dated before the fact's publication changes; re
     python3 retro/generators/tt/controls_tt.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-01-01] [--to 2009-12-31]
     python3 retro/generators/tt/controls_tt.py --start 2010-01-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31
     python3 retro/generators/tt/controls_tt.py --start 2014-01-01 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31
+    python3 retro/generators/tt/controls_tt.py --start 2018-01-01 --end 2021-12-31 --from 2018-01-01 --to 2021-12-31
 """
 import argparse
 import contextlib
@@ -47,9 +48,11 @@ def bump_print(p):
     r = p["raw"]
     add = round(r["rev_m"] * 0.1, 1)
     k = "clim" if p["clim_pct"] is not None else "ind"      # from the Q4 2009 release on Climate Control is not reported
-    r[f"{k}_m"] += add
     r["rev_m"] += add
-    p.update({"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": B.pct(r["rev_prior_m"], r["rev_m"]), f"{k}_pct": B.pct(r[f"{k}_prior_m"], r[f"{k}_m"])})
+    p.update({"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": B.pct(r["rev_prior_m"], r["rev_m"])})
+    if p[f"{k}_pct"] is not None:                          # from the Q1 2020 release on Industrial is not reported either
+        r[f"{k}_m"] += add
+        p[f"{k}_pct"] = B.pct(r[f"{k}_prior_m"], r[f"{k}_m"])
 
 
 def bump_restated(p):
@@ -87,6 +90,8 @@ KINDS = {"print": ("prints", lambda x: True, lambda x: f"{x['quarter']} print, r
          "eps": ("guides", lambda x: x["eps_guide"], lambda x: f"EPS guide +0.10, {x['doc']}", bump_eps),
          "growth": ("guides", lambda x: x["q_guide"] or x["fy_growth"], lambda x: f"revenue guide +3 points, {x['doc']}", bump_growth),
          "gmargin": ("guides", lambda x: x["op_margin_step_bp"] or x["op_margin_guide"], lambda x: f"margin guide up, {x['doc'][:40]}", bump_margin),
+         "withdrawn": ("guides", lambda x: x.get("withdrawn"), lambda x: f"withdrawal taken out, {x['doc']}", lambda x: x.pop("withdrawn")),
+         "distribution": ("distributions", lambda x: True, lambda x: f"the note of the distribution of {x['effective']}", lambda x: x.update(source="IR1")),
          "dividend": ("dividends", lambda x: True, lambda x: f"dividend of {x['published']}", lambda x: x.update(quarterly=9.99)),
          "excluded": ("history_vintages", lambda x: x.get("eps_excluded"), lambda x: f"{x['fy_label']} vintage, the year left out", lambda x: x.update(eps_excluded={y: "CTRL" for y in ("2004", *x["eps_excluded"])})),
          "groups": ("history_vintages", lambda x: True, lambda x: f"{x['fy_label']} vintage of {x['published']}, a segment's revenue", lambda x: x["groups"][0].__setitem__(1, 9.99)),
