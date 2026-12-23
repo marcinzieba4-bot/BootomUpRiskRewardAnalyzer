@@ -1328,6 +1328,10 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <DSV plant>
          # </DSV plant>
          # <FER plant>
+         "FER": dict(quarter="Q4 2099", fy=2099, q=4, release_time="PLANTED",   # a full year that would open the gate (the gate's test below)
+                     fy_actual=dict(fy=2099, eps=99.99, net_income_m=9999.0, accounts="PLANTED", accounts_published="2000-01-01", benefits_m={},
+                                    charges_m={}, excluded=False, quotes=["PLANTED"],
+                                    one_off_test=dict(benefits_m=0, charges_m=0, income_without_benefits_m=9999.0, kept=True))),
          # </FER plant>
          # <EMR plant>
          # </EMR plant>
@@ -8474,6 +8478,30 @@ try:
     # <DSV firewall block>
     # </DSV firewall block>
     # <FER firewall block>
+    if TICKER == "FER":    # (retro/README.md, "FER") the gate's test (the KHC encoding), in memory: the later full year planted above, with a
+                           # positive EPS and nothing against it, a later rewriting of every earlier year as an ordinary one, and every price
+                           # from the cutoff on times 10. Every weekly date before CUTOFF must keep its exact refusal, and every date with a
+                           # close of the merged share from the plant on must pass. No model exists to 2013-12-31: a range that builds one
+                           # adds the model test here
+        sys.path.insert(0, os.path.join(ROOT, "retro"))
+        import build_fer
+        with open(FACTS, encoding="utf-8") as fh:
+            f0 = json.load(fh)
+        for x in f0["prints"]:
+            f["prints"].append({**copy.deepcopy(last), "fy": x["fy"], "fy_actual": {**copy.deepcopy(last["fy_actual"]), "fy": x["fy"]}})
+        days, px = build_fer.market()
+        px1 = {d: c * (10 if d >= cutoff else 1) for d, c in px.items()}
+        g = lambda d, x, q: build_fer.gate(d, x, {k: c for k, c in q.items() if k <= d})
+        before = build_fer.weekly_dates("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat(), days)
+        after = [d for d in build_fer.weekly_dates(max(later, build_fer.LISTING), "2013-12-31", days) if g(d, f0, px)]
+        gchanged = [d for d in before if g(d, f0, px) != g(d, f, px1)]
+        moved = [d for d in after if not g(d, f, px1)]
+        print(f"{len(before)} weekly dates before {cutoff}: {len(gchanged)} refusals changed by the planted later facts; "
+              f"control: {len(moved)} of {len(after)} refused dates after {later} pass")
+        if dates:
+            sys.exit("FER has models before the cutoff and no model test here yet: add it")
+        print(f"0 models before {cutoff}: the model test does not apply")
+        sys.exit(1 if gchanged or len(moved) != len(after) else 0)
     # </FER firewall block>
     # <EMR firewall block>
     # </EMR firewall block>
