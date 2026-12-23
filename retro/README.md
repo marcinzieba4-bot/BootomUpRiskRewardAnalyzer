@@ -91352,7 +91352,8 @@ every signal at its best value moves any of those 90 dates.
 
 **Checks.** Verbatim 276/276; point-in-time validation passes on all 209 dates; 117 controls, all change dates on or after their publication, 0 change an earlier date; leak scan 0 hits in 41,043 pairs (positive control 209 of 209); forward references 0;
 self-text scan 7 misses, all read: the words "Results" and "Biosimilars" that open a note, and the theme's name "ENERGY". Models of each vintage were read by eye.
-**Firewall:** runs after the models and this section are committed, before any outcome.
+**Firewall** (after the models and this section were committed, before any outcome): 0 files changed and no planted text at all 33 cutoffs: 2018-01-01, the 29 source dates of the range, 2020-01-01, 2020-10-21 and 2022-01-01 (496 to 705 models). Four separate copies
+of the checkout ran them, one run at a time in each. A print planted on 2020-06-02 reaches the model of 2020-06-05 and not that of 2020-05-29, and one whose source is dated after AS_OF is refused. The price files are unchanged after the runs.
 
 **Judgement calls that could carry hindsight.** Each follows an existing rule and was made before any outcome:
 - the full ten-year window (83 classes against five years) and the bearer share as the line priced (7);
