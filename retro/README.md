@@ -70706,9 +70706,9 @@ Controls and checks (before any outcome; second session unless named):
 - **Firewall:** 0 files changed and no planted text at 2014-01-11 (315 dates), 2016-02-19 (424) and 2018-01-01 (522). The first session reported 0
   changes at 26 cutoffs.
 - **By eye:** models of each vintage and of each Q4 extension were read whole or as differences from the one before. No sentence or comment hints at something
-  not yet public. **One hint sits in the fact sheet only:** the `one_off_tests` note for 2013 calls the item "four or sixteen cents a share" in the
-  vintages of 2014-02-24 and 2015-02-23, and the sixteen cents is 2015's Monticello loss, a per-share figure first printed on 2015-04-30. The builder never prints that field, no model
-  holds the words, and no number, class or tier rests on them. It was reported to the coordinating session and left as it is.
+  not yet public. **Found during the write-up,**
+  in a `one_off_tests` note that no model prints: the 2013 item was called "four or sixteen cents a share" in the vintages of 2014-02-24 and
+  2015-02-23, the sixteen cents being 2015's Monticello loss (first printed 2015-04-30); the coordinating session corrects it at the merge.
 
 Seen in the build (method behaviour, not tuned). The median P/E stays at 14.3-14.8x and the EPP floor at 13x on every date, while the current-FY P/E climbs from 14.5x to
 22.4x at closes of $28.06 to $51.36:
