@@ -143,3 +143,107 @@ By the P/E's percentile in its own window, the distance to the EPP floor, the ti
 ## Not concluded
 
 One stock that kept rising, with two-year windows that overlap almost entirely: 209 dates are perhaps two or three independent observations. SPY itself rose strongly from 2010 to 2015. A stock chosen for study today is a survivor.
+
+# CMG retrospective, 2014-2017: findings (HINDSIGHT)
+
+Labels only, computed after every model of the range was built, validated, committed and firewall-tested. No rule, parameter or encoding changes because of them.
+
+## The numbers
+
+208 weekly dates, 2014-01-10 to 2017-12-29 (`python3 retro/generators/cmg/findings_tables.py --from 2014-01-01 --to 2017-12-31`), medians per group, columns as above.
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 19 | -13.7 | -33.1 | +23.6 | -3.4 | +112.5 | +65.1 | +5.0 | -49.3 | 7/19 |
+| FAIR | 70 | -13.1 | -18.4 | -21.9 | -39.2 | +18.2 | -15.2 | -22.6 | -49.3 | 4/70 |
+| RICH | 119 | -14.2 | -29.8 | -21.8 | -38.7 | -15.1 | -48.4 | -16.4 | -49.3 | 104/119 |
+| 2014 H1 | 25 | +20.1 | +5.7 | -13.6 | -28.2 | -21.3 | -53.1 | +12.8 | -46.7 | 25/25 |
+| 2014 H2 | 26 | +6.6 | +0.3 | -38.6 | -50.4 | -52.5 | -85.6 | -26.0 | -48.7 | 16/26 |
+| 2015 H1 | 26 | -30.9 | -31.0 | -35.0 | -52.1 | -51.7 | -86.7 | -36.7 | -52.5 | 4/26 |
+| 2015 H2 | 27 | -39.5 | -46.5 | -53.2 | -81.0 | -31.5 | -74.6 | -39.2 | -55.1 | 23/27 |
+| 2016 H1 | 25 | -3.6 | -20.3 | -26.8 | -63.3 | +47.9 | +5.2 | -21.9 | -49.3 | 20/25 |
+| 2016 H2 | 27 | -23.1 | -41.7 | +14.8 | -18.9 | +98.5 | +54.6 | -10.0 | -49.3 | 19/27 |
+| 2017 H1 | 26 | -20.6 | -39.2 | +46.5 | +21.8 | +109.1 | +63.5 | +7.5 | -49.3 | 4/26 |
+| 2017 H2 | 26 | +48.2 | +40.2 | +161.5 | +139.2 | +313.2 | +273.2 | +103.4 | -26.9 | 4/26 |
+| all | 208 | -13.8 | -24.9 | -16.5 | -34.0 | +3.6 | -37.0 | -14.6 | -49.3 | 115/208 |
+
+2-year scenario landing by class: CHEAP BASE 11, CHEAP BEAR 5, CHEAP BULL 3, FAIR BASE 11, FAIR BEAR 36, FAIR BULL 23, RICH BASE 52, RICH BEAR 55, RICH BULL 12
+
+By latest print (2-year; the hurdle is 15%/yr, 32.25% over two years):
+
+| print | class | dates | median total % | range % | median vs SPY | cleared the hurdle | beat SPY | call hit |
+|---|---|---|---|---|---|---|---|---|
+| Q3 2013 | RICH | 3 | -9.8 | -23.3 to -8.5 | -19.5 | 0 | 0 | 3 |
+| Q4 2013 | RICH | 11 | -16.2 | -24.3 to -6.9 | -25.3 | 0 | 0 | 11 |
+| Q1 2014 | RICH | 14 | -20.2 | -34.8 to -9.7 | -33.1 | 0 | 0 | 14 |
+| Q2 2014 | RICH | 13 | -38.5 | -41.5 to -33.1 | -51.1 | 0 | 0 | 13 |
+| Q3 2014 | FAIR | 11 | -40.2 | -44.4 to -32.4 | -50.4 | 0 | 0 | 0 |
+| Q3 2014 | RICH | 4 | -42.5 | -44.7 to -41.1 | -59.4 | 0 | 0 | 4 |
+| Q4 2014 | FAIR | 11 | -37.4 | -42.3 to -31.3 | -53.8 | 0 | 0 | 0 |
+| Q1 2015 | FAIR | 12 | -24.6 | -36.3 to -21.7 | -43.3 | 0 | 0 | 0 |
+| Q1 2015 | RICH | 1 | -40.8 | -40.8 to -40.8 | -60.6 | 0 | 0 | 1 |
+| Q2 2015 | RICH | 13 | -56.7 | -58.6 to -52.4 | -85.8 | 0 | 0 | 13 |
+| Q3 2015 | RICH | 9 | -50.1 | -58.0 to -42.1 | -81.0 | 0 | 0 | 9 |
+| Q3 2015 | FAIR | 1 | -40.4 | -40.4 to -40.4 | -75.0 | 0 | 0 | 0 |
+| Q3 2015 | CHEAP | 5 | -26.8 | -39.8 to -22.9 | -78.4 | 0 | 0 | 0 |
+| Q4 2015 | RICH | 11 | -33.8 | -47.1 to -29.5 | -78.4 | 0 | 0 | 11 |
+| Q4 2015 | FAIR | 1 | -25.0 | -25.0 to -25.0 | -57.1 | 0 | 0 | 0 |
+| Q1 2016 | RICH | 12 | +5.3 | -7.3 to +17.3 | -28.6 | 0 | 0 | 12 |
+| Q2 2016 | RICH | 11 | +11.4 | +2.0 to +24.3 | -26.3 | 0 | 0 | 11 |
+| Q2 2016 | FAIR | 2 | +18.9 | +15.5 to +22.2 | -15.3 | 0 | 0 | 1 |
+| Q2 2016 | CHEAP | 1 | +31.4 | +31.4 to +31.4 | -3.4 | 0 | 0 | 0 |
+| Q3 2016 | CHEAP | 7 | +18.9 | +1.2 to +28.6 | -6.5 | 0 | 1 | 1 |
+| Q3 2016 | RICH | 5 | +23.4 | +14.8 to +30.4 | +4.8 | 0 | 3 | 2 |
+| Q3 2016 | FAIR | 2 | +16.2 | +14.2 to +18.3 | -6.4 | 0 | 0 | 2 |
+| Q4 2016 | RICH | 12 | +49.1 | +30.5 to +62.2 | +24.9 | 11 | 12 | 0 |
+| Q1 2017 | FAIR | 8 | +45.9 | +38.0 to +64.2 | +21.8 | 8 | 8 | 1 |
+| Q1 2017 | CHEAP | 5 | +78.7 | +75.0 to +116.2 | +51.1 | 5 | 5 | 5 |
+| Q2 2017 | FAIR | 12 | +159.9 | +122.9 to +167.8 | +139.2 | 12 | 12 | 0 |
+| Q2 2017 | CHEAP | 1 | +178.7 | +178.7 to +178.7 | +153.7 | 1 | 1 | 1 |
+| Q3 2017 | FAIR | 10 | +170.6 | +160.4 to +189.5 | +147.4 | 10 | 10 | 0 |
+
+By the P/E's percentile in its own window, the distance to the EPP floor, the tier and the proxy composite:
+
+| group | dates | median 2y total % | range % | median vs SPY | cleared the hurdle | beat SPY |
+|---|---|---|---|---|---|---|
+| percentile up to 24 | 44 | +16.3 | -25.0 to +189.5 | -12.1 | 8 | 11 |
+| percentile 25-49 | 42 | -0.9 | -47.2 to +167.8 | -35.8 | 18 | 19 |
+| percentile 50-69 | 25 | +41.0 | -55.0 to +78.7 | +19.5 | 13 | 14 |
+| percentile 70-89 | 34 | -24.6 | -58.0 to +53.7 | -41.0 | 8 | 8 |
+| percentile 90-100 | 63 | -38.5 | -58.6 to -6.9 | -50.4 | 0 | 0 |
+| up to 20% above the EPP floor | 73 | +17.3 | -33.8 to +189.5 | -10.1 | 24 | 28 |
+| 20-60% above | 37 | +41.7 | -52.4 to +89.7 | +19.5 | 22 | 23 |
+| 60-100% above | 46 | -36.5 | -58.6 to +40.4 | -53.0 | 1 | 1 |
+| more than 100% above | 52 | -36.3 | -56.9 to -6.9 | -48.7 | 0 | 0 |
+| tier BUY | 116 | -21.8 | -58.0 to +31.4 | -39.7 | 0 | 4 |
+| tier ACCUMULATE | 64 | -35.8 | -58.6 to +189.5 | -48.4 | 24 | 24 |
+| tier WATCHLIST | 16 | +45.9 | -44.7 to +164.6 | +21.8 | 12 | 12 |
+| tier AVOID | 12 | +49.1 | +30.5 to +62.2 | +24.9 | 11 | 12 |
+| proxy composite 1.15 | 95 | +0.9 | -58.6 to +62.2 | -31.9 | 11 | 16 |
+| proxy composite 1.35 | 35 | -11.8 | -34.8 to +189.5 | -25.3 | 10 | 10 |
+| proxy composite 1.55 | 13 | -38.5 | -41.5 to -33.1 | -51.1 | 0 | 0 |
+| proxy composite 1.7 | 13 | -24.7 | -40.8 to -21.7 | -43.5 | 0 | 0 |
+| proxy composite 1.75 | 11 | -37.4 | -42.3 to -31.3 | -53.8 | 0 | 0 |
+| proxy composite 1.85 | 13 | +160.8 | +122.9 to +178.7 | +139.3 | 13 | 13 |
+| proxy composite 1.9 | 15 | -41.1 | -44.7 to -32.4 | -53.6 | 0 | 0 |
+| proxy composite 2.6 | 13 | +54.0 | +38.0 to +116.2 | +31.7 | 13 | 13 |
+
+## What the series suggests (hypotheses)
+
+- **RICH held on 104 of 119 dates, the reverse of 2010-2013.** No date from January 2014 to October 2016 cleared the 15%/yr hurdle over two years or beat SPY. RICH was right mostly because the stock fell from almost every
+  start: the FAIR dates of October 2014 to July 2015 lost as much (medians of -24.6% to -40.2% per print).
+- **A high P/E percentile was the clearest warning.** All 63 dates at the 90th percentile or above missed the hurdle and trailed SPY, with a median loss of 38.5%. In 2010-2013 half of such dates still cleared it.
+  The 52 dates more than 100% above the EPP floor show the same. Test on other tickers whether the 90th percentile works as a stop for new purchases, not only as a score.
+- **Strong signals marked the top.** The composite was 1.70 to 1.90 on the 39 dates from October 2014 to July 2015, when comparable sales rose 10-20%. Those dates returned a median between -24.7% and -41.1%.
+  34 of the 39 were FAIR: good quarters outweighed a high price just before the incidents.
+- **CHEAP on a stale EPS failed.** 5 of the 6 CHEAP dates of December 2015 to October 2016 came while the 8-Ks already described the collapse in sales, and lost a median 26.8%. The class used $14.13, earned before the incidents; the models showed the
+  company's words but gave them no weight. Test whether a falling quarter should bar CHEAP when the anchor is last year's EPS.
+- **The best entries were read as neutral or worse.** The 48 dates from 2017-02-03 returned a median +103.0%, 47 cleared the hurdle and all beat SPY; the classes were RICH 12, FAIR 30, CHEAP 6. The 12 AVOID dates returned +49.1%. The BEAR case of
+  $1, set by one bad year, dominated Ratio B when the recovery had begun.
+- **The $10.00 target helped the reading, though it was missed by far.** Without it all 48 dates would have been RICH. It worked as a rough normal earning power, not as a forecast for 2017. One case, and no reason to change the rule.
+- **The tier ranked returns upside down.** BUY had a median of -21.8% and none of its 116 dates cleared the hurdle; AVOID had +49.1%. As before, read the class and the gap, not the tier.
+
+## Not concluded
+
+One shock and one recovery drive every figure here, and the two-year windows overlap almost entirely: 208 dates are perhaps two or three independent observations. The incidents of late 2015 could not be known in 2014 or early 2015, so the losses
+of those dates say little about the method. A stock chosen for study today is a survivor.

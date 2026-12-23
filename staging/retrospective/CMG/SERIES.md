@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $533.14 | Chipotle Q3 2013 results | 1.15 | -1.42 | 0.80x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.5% | -13.1pp | +24.7% | ✓ |
 | 2013-12-27 | $530.75 | Chipotle Q3 2013 results | 1.15 | -1.42 | 0.79x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.7% | -23.0pp | +24.8% | ✓ |
 | 2013-12-31 | $532.78 | Chipotle Q3 2013 results | 1.15 | -1.42 | 0.80x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.8% | -24.7pp | +23.9% | ✓ |
+| 2014-01-10 | $538.57 | Chipotle Q3 2013 results | 1.15 | -1.43 | 0.82x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.3% | -31.9pp | +21.4% | ✓ |
+| 2014-01-17 | $527.61 | Chipotle Q3 2013 results | 1.15 | -1.41 | 0.77x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.8% | -16.4pp | +22.9% | ✓ |
+| 2014-01-24 | $492.48 | Chipotle Q3 2013 results | 1.15 | -1.33 | 0.64x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.5% | -19.5pp | +30.9% | ✓ |
+| 2014-01-31 | $551.96 | Chipotle Q4 2013 results | 1.35 | -1.02 | 0.64x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.9% | -31.2pp | +15.8% | ✓ |
+| 2014-02-07 | $549.29 | Chipotle Q4 2013 results | 1.35 | -1.01 | 0.62x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.2% | -25.3pp | +15.5% | ✓ |
+| 2014-02-14 | $554.11 | Chipotle Q4 2013 results | 1.35 | -1.02 | 0.64x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.3% | -19.1pp | +13.8% | ✓ |
+| 2014-02-21 | $549.49 | Chipotle Q4 2013 results | 1.35 | -1.01 | 0.62x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.9% | -15.7pp | +14.3% | ✓ |
+| 2014-02-28 | $565.21 | Chipotle Q4 2013 results | 1.35 | -1.04 | 0.67x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.5% | -19.5pp | +10.5% | ✓ |
+| 2014-03-07 | $593.41 | Chipotle Q4 2013 results | 1.35 | -1.10 | 0.76x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.1% | -20.9pp | +4.7% | ✓ |
+| 2014-03-14 | $575.96 | Chipotle Q4 2013 results | 1.35 | -1.06 | 0.70x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.5% | -24.5pp | +7.4% | ✓ |
+| 2014-03-21 | $611.12 | Chipotle Q4 2013 results | 1.35 | -1.13 | 0.82x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -24.3% | -38.7pp | +0.6% | ✓ |
+| 2014-03-28 | $567.17 | Chipotle Q4 2013 results | 1.35 | -1.04 | 0.67x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.2% | -30.2pp | +7.8% | ✓ |
+| 2014-04-04 | $555.16 | Chipotle Q4 2013 results | 1.35 | -1.01 | 0.63x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.2% | -31.3pp | +9.4% | ✓ |
+| 2014-04-11 | $534.87 | Chipotle Q4 2013 results | 1.35 | -0.86 | 0.57x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.9% | -33.9pp | +12.8% | ✓ |
+| 2014-04-17 | $519.61 | Chipotle Q1 2014 results | 1.35 | -0.71 | 0.52x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -9.7% | -25.6pp | +15.4% | ✓ |
+| 2014-04-25 | $502.31 | Chipotle Q1 2014 results | 1.35 | -0.63 | 0.48x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -11.8% | -28.2pp | +18.4% | ✓ |
+| 2014-05-02 | $501.77 | Chipotle Q1 2014 results | 1.35 | -0.63 | 0.48x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -13.6% | -28.6pp | +17.7% | ✓ |
+| 2014-05-09 | $507.68 | Chipotle Q1 2014 results | 1.35 | -0.65 | 0.49x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -10.7% | -24.7pp | +15.6% | ✓ |
+| 2014-05-16 | $500.52 | Chipotle Q1 2014 results | 1.35 | -0.62 | 0.47x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -11.2% | -25.5pp | +16.6% | ✓ |
+| 2014-05-23 | $522.32 | Chipotle Q1 2014 results | 1.35 | -0.71 | 0.53x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -12.6% | -24.8pp | +11.0% | ✓ |
+| 2014-05-30 | $547.09 | Chipotle Q1 2014 results | 1.35 | -0.88 | 0.59x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.6% | -32.0pp | +5.5% | ✓ |
+| 2014-06-06 | $569.17 | Chipotle Q1 2014 results | 1.35 | -0.93 | 0.66x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.8% | -34.2pp | +0.8% | ✓ |
+| 2014-06-13 | $588.26 | Chipotle Q1 2014 results | 1.35 | -0.97 | 0.72x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -33.0% | -44.7pp | -3.1% | ✓ |
+| 2014-06-20 | $592.43 | Chipotle Q1 2014 results | 1.35 | -0.98 | 0.73x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -33.0% | -43.4pp | -4.5% | ✓ |
+| 2014-06-27 | $596.14 | Chipotle Q1 2014 results | 1.35 | -0.99 | 0.74x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -34.8% | -41.0pp | -5.8% | ✓ |
+| 2014-07-03 | $603.60 | Chipotle Q1 2014 results | 1.35 | -1.00 | 0.76x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -34.7% | -44.9pp | -7.5% | ✓ |
+| 2014-07-11 | $598.49 | Chipotle Q1 2014 results | 1.35 | -0.99 | 0.74x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -32.6% | -45.5pp | -7.5% | ✓ |
+| 2014-07-18 | $592.42 | Chipotle Q1 2014 results | 1.35 | -0.98 | 0.72x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -31.0% | -44.7pp | -7.4% | ✓ |
+| 2014-07-23 | $661.27 | Chipotle Q2 2014 results | 1.55 | -0.81 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -33.1% | -46.7pp | -17.7% | ✓ |
+| 2014-08-01 | $675.14 | Chipotle Q2 2014 results | 1.55 | -0.84 | 1.04x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -38.7% | -55.7pp | -20.5% | ✓ |
+| 2014-08-08 | $669.70 | Chipotle Q2 2014 results | 1.55 | -0.83 | 1.01x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -40.1% | -57.3pp | -20.8% | ✓ |
+| 2014-08-15 | $678.18 | Chipotle Q2 2014 results | 1.55 | -0.84 | 1.05x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -41.4% | -57.6pp | -22.9% | ✓ |
+| 2014-08-22 | $676.95 | Chipotle Q2 2014 results | 1.55 | -0.84 | 1.05x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -41.5% | -55.4pp | -23.7% | ✓ |
+| 2014-08-29 | $678.65 | Chipotle Q2 2014 results | 1.55 | -0.84 | 1.04x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -37.7% | -50.7pp | -24.8% | ✓ |
+| 2014-09-05 | $677.95 | Chipotle Q2 2014 results | 1.55 | -0.84 | 1.04x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -39.8% | -52.5pp | -25.5% | ✓ |
+| 2014-09-12 | $664.81 | Chipotle Q2 2014 results | 1.55 | -0.81 | 0.97x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -35.5% | -48.4pp | -24.8% | ✓ |
+| 2014-09-19 | $664.09 | Chipotle Q2 2014 results | 1.55 | -0.80 | 0.96x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -39.4% | -49.9pp | -25.7% | ✓ |
+| 2014-09-26 | $660.77 | Chipotle Q2 2014 results | 1.55 | -0.80 | 0.95x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -36.5% | -49.0pp | -26.3% | ✓ |
+| 2014-10-03 | $674.50 | Chipotle Q2 2014 results | 1.55 | -0.82 | 1.00x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -36.1% | -50.3pp | -28.7% | ✓ |
+| 2014-10-10 | $655.58 | Chipotle Q2 2014 results | 1.55 | -0.78 | 0.92x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -33.2% | -51.1pp | -27.5% | ✓ |
+| 2014-10-17 | $641.72 | Chipotle Q2 2014 results | 1.55 | -0.75 | 0.86x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -38.5% | -55.8pp | -26.9% | ✓ |
+| 2014-10-22 | $608.99 | Chipotle Q3 2014 results | 1.90 | -0.31 | 0.74x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -32.4% | -47.8pp | -23.7% | ✗ |
+| 2014-10-31 | $638.00 | Chipotle Q3 2014 results | 1.90 | -0.37 | 0.85x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -42.0% | -51.6pp | -28.1% | ✗ |
+| 2014-11-07 | $649.03 | Chipotle Q3 2014 results | 1.90 | -0.39 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -41.1% | -50.1pp | -30.2% | ✗ |
+| 2014-11-14 | $669.80 | Chipotle Q3 2014 results | 1.90 | -0.43 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -38.2% | -48.4pp | -33.0% | ✗ |
+| 2014-11-21 | $657.88 | Chipotle Q3 2014 results | 1.90 | -0.41 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -37.3% | -48.0pp | -32.3% | ✗ |
+| 2014-11-28 | $663.62 | Chipotle Q3 2014 results | 1.90 | -0.42 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -39.8% | -50.4pp | -33.3% | ✗ |
+| 2014-12-05 | $660.57 | Chipotle Q3 2014 results | 1.90 | -0.41 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -40.0% | -50.4pp | -33.5% | ✗ |
+| 2014-12-12 | $657.67 | Chipotle Q3 2014 results | 1.90 | -0.40 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -41.8% | -58.7pp | -33.8% | ✗ |
+| 2014-12-19 | $651.42 | Chipotle Q3 2014 results | 1.90 | -0.38 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -40.2% | -53.6pp | -33.7% | ✗ |
+| 2014-12-26 | $678.06 | Chipotle Q3 2014 results | 1.90 | -0.44 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -42.5% | -55.0pp | -36.5% | ✗ |
+| 2015-01-02 | $678.40 | Chipotle Q3 2014 results | 1.90 | -0.43 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -44.4% | -57.4pp | -36.8% | ✗ |
+| 2015-01-09 | $714.27 | Chipotle Q3 2014 results | 1.90 | -0.50 | 1.15x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -44.7% | -59.8pp | -40.1% | ✓ |
+| 2015-01-16 | $711.11 | Chipotle Q3 2014 results | 1.90 | -0.49 | 1.12x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.2% | -59.2pp | -39.9% | ✓ |
+| 2015-01-23 | $713.69 | Chipotle Q3 2014 results | 1.90 | -0.49 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.9% | -57.5pp | -40.3% | ✓ |
+| 2015-01-30 | $709.84 | Chipotle Q3 2014 results | 1.90 | -0.48 | 1.12x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -41.1% | -59.6pp | -40.0% | ✓ |
+| 2015-02-05 | $670.91 | Chipotle Q4 2014 results | 1.75 | -0.31 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -39.8% | -55.3pp | -36.7% | ✗ |
+| 2015-02-13 | $674.89 | Chipotle Q4 2014 results | 1.75 | -0.32 | 0.64x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -38.6% | -53.8pp | -37.2% | ✗ |
+| 2015-02-20 | $674.00 | Chipotle Q4 2014 results | 1.75 | -0.32 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -36.6% | -52.0pp | -37.3% | ✗ |
+| 2015-02-27 | $664.97 | Chipotle Q4 2014 results | 1.75 | -0.29 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -36.6% | -53.3pp | -36.7% | ✗ |
+| 2015-03-06 | $658.68 | Chipotle Q4 2014 results | 1.75 | -0.26 | 0.59x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -37.5% | -56.3pp | -36.4% | ✗ |
+| 2015-03-13 | $674.51 | Chipotle Q4 2014 results | 1.75 | -0.31 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -39.8% | -59.6pp | -38.3% | ✗ |
+| 2015-03-20 | $686.65 | Chipotle Q4 2014 results | 1.75 | -0.35 | 0.66x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -42.3% | -59.0pp | -39.6% | ✗ |
+| 2015-03-27 | $662.72 | Chipotle Q4 2014 results | 1.75 | -0.27 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -37.4% | -55.2pp | -37.6% | ✗ |
+| 2015-04-02 | $652.39 | Chipotle Q4 2014 results | 1.75 | -0.22 | 0.57x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -31.7% | -50.2pp | -36.7% | ✗ |
+| 2015-04-10 | $683.02 | Chipotle Q4 2014 results | 1.75 | -0.34 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -33.5% | -49.7pp | -39.5% | ✗ |
+| 2015-04-17 | $683.95 | Chipotle Q4 2014 results | 1.75 | -0.34 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -31.3% | -48.4pp | -39.6% | ✗ |
+| 2015-04-23 | $635.60 | Chipotle Q1 2015 results | 1.70 | -0.44 | 0.53x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -24.6% | -39.9pp | -35.0% | ✗ |
+| 2015-05-01 | $634.00 | Chipotle Q1 2015 results | 1.70 | -0.44 | 0.52x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -24.7% | -42.1pp | -34.6% | ✗ |
+| 2015-05-08 | $633.82 | Chipotle Q1 2015 results | 1.70 | -0.44 | 0.52x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -25.7% | -43.1pp | -34.5% | ✗ |
+| 2015-05-15 | $632.37 | Chipotle Q1 2015 results | 1.70 | -0.44 | 0.52x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -21.7% | -39.0pp | -34.2% | ✗ |
+| 2015-05-22 | $626.44 | Chipotle Q1 2015 results | 1.70 | -0.41 | 0.50x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -22.9% | -39.5pp | -33.5% | ✗ |
+| 2015-05-29 | $615.52 | Chipotle Q1 2015 results | 1.70 | -0.36 | 0.48x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -22.0% | -40.7pp | -32.3% | ✗ |
+| 2015-06-05 | $613.80 | Chipotle Q1 2015 results | 1.70 | -0.36 | 0.47x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -23.0% | -43.5pp | -31.9% | ✗ |
+| 2015-06-12 | $609.76 | Chipotle Q1 2015 results | 1.70 | -0.33 | 0.47x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -24.3% | -44.4pp | -31.4% | ✗ |
+| 2015-06-19 | $615.31 | Chipotle Q1 2015 results | 1.70 | -0.36 | 0.48x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -25.4% | -45.7pp | -31.8% | ✗ |
+| 2015-06-26 | $609.46 | Chipotle Q1 2015 results | 1.70 | -0.33 | 0.46x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -32.1% | -52.3pp | -31.0% | ✗ |
+| 2015-07-02 | $609.56 | Chipotle Q1 2015 results | 1.70 | -0.33 | 0.47x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -31.7% | -52.7pp | -31.0% | ✗ |
+| 2015-07-10 | $639.42 | Chipotle Q1 2015 results | 1.70 | -0.46 | 0.54x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -36.3% | -57.4pp | -34.2% | ✗ |
+| 2015-07-17 | $661.95 | Chipotle Q1 2015 results | 1.70 | -0.55 | 0.59x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -40.8% | -60.6pp | -36.5% | ✓ |
+| 2015-07-23 | $725.94 | Chipotle Q2 2015 results | 1.15 | -1.37 | 0.78x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.4% | -74.2pp | -42.2% | ✓ |
+| 2015-07-31 | $742.23 | Chipotle Q2 2015 results | 1.15 | -1.50 | 0.83x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.8% | -74.3pp | -43.7% | ✓ |
+| 2015-08-07 | $749.12 | Chipotle Q2 2015 results | 1.15 | -1.51 | 0.85x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -54.7% | -78.2pp | -44.4% | ✓ |
+| 2015-08-14 | $748.34 | Chipotle Q2 2015 results | 1.15 | -1.50 | 0.84x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -56.9% | -78.9pp | -44.5% | ✓ |
+| 2015-08-21 | $720.01 | Chipotle Q2 2015 results | 1.15 | -1.35 | 0.75x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -57.1% | -84.5pp | -42.6% | ✓ |
+| 2015-08-28 | $721.20 | Chipotle Q2 2015 results | 1.15 | -1.35 | 0.75x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -56.7% | -84.0pp | -42.9% | ✓ |
+| 2015-09-04 | $719.23 | Chipotle Q2 2015 results | 1.15 | -1.34 | 0.74x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -55.5% | -88.9pp | -43.0% | ✓ |
+| 2015-09-11 | $729.06 | Chipotle Q2 2015 results | 1.15 | -1.36 | 0.77x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -58.1% | -89.4pp | -44.1% | ✓ |
+| 2015-09-18 | $729.48 | Chipotle Q2 2015 results | 1.15 | -1.36 | 0.77x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -58.6% | -91.1pp | -44.4% | ✓ |
+| 2015-09-25 | $730.28 | Chipotle Q2 2015 results | 1.15 | -1.36 | 0.77x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -56.1% | -89.9pp | -44.7% | ✓ |
+| 2015-10-02 | $724.45 | Chipotle Q2 2015 results | 1.15 | -1.35 | 0.75x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -58.3% | -92.5pp | -44.6% | ✓ |
+| 2015-10-09 | $732.93 | Chipotle Q2 2015 results | 1.15 | -1.37 | 0.78x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -58.5% | -89.2pp | -45.5% | ✓ |
+| 2015-10-16 | $722.70 | Chipotle Q2 2015 results | 1.15 | -1.35 | 0.75x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -55.7% | -85.8pp | -45.1% | ✓ |
+| 2015-10-22 | $650.62 | Chipotle Q3 2015 results | 1.15 | -1.20 | 0.55x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -50.1% | -79.8pp | -39.2% | ✓ |
+| 2015-10-30 | $640.23 | Chipotle Q3 2015 results | 1.15 | -1.15 | 0.52x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -58.0% | -85.9pp | -38.5% | ✓ |
+| 2015-11-06 | $612.40 | Chipotle Q3 2015 results | 1.15 | -1.07 | 0.46x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -55.0% | -82.6pp | -36.0% | ✓ |
+| 2015-11-13 | $592.89 | Chipotle Q3 2015 results | 1.15 | -0.99 | 0.42x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -53.2% | -85.3pp | -34.3% | ✓ |
+| 2015-11-20 | $536.19 | Chipotle Q3 2015 results | 1.15 | -0.71 | 0.31x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -47.2% | -75.0pp | -27.8% | ✓ |
+| 2015-11-27 | $576.62 | Chipotle Q3 2015 results | 1.15 | -0.92 | 0.39x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.4% | -81.0pp | -33.2% | ✓ |
+| 2015-12-04 | $561.20 | Chipotle Q3 2015 results | 1.15 | -0.83 | 0.36x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -43.8% | -74.2pp | -31.7% | ✓ |
+| 2015-12-11 | $565.00 | Chipotle Q3 2015 results | 1.15 | -0.84 | 0.36x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -44.5% | -81.0pp | -32.4% | ✓ |
+| 2015-12-18 | $541.08 | Chipotle Q3 2015 results | 1.15 | -0.73 | 0.32x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -42.1% | -80.8pp | -29.6% | ✓ |
+| 2015-12-24 | $495.10 | Chipotle Q3 2015 results | 1.15 | -0.45 | 0.24x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -40.4% | -75.0pp | -23.4% | ✗ |
+| 2015-12-31 | $479.85 | Chipotle Q3 2015 results | 1.15 | -0.40 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -39.8% | -75.2pp | -21.3% | ✗ |
+| 2016-01-08 | $413.29 | Chipotle Q3 2015 results | 1.15 | -0.16 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -22.9% | -70.5pp | -9.0% | ✗ |
+| 2016-01-15 | $475.94 | Chipotle Q3 2015 results | 1.15 | -0.39 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -31.2% | -84.2pp | -21.3% | ✗ |
+| 2016-01-22 | $450.76 | Chipotle Q3 2015 results | 1.15 | -0.30 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -26.8% | -80.1pp | -17.1% | ✗ |
+| 2016-01-29 | $452.97 | Chipotle Q3 2015 results | 1.15 | -0.30 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -26.6% | -78.4pp | -17.9% | ✗ |
+| 2016-02-04 | $470.90 | Chipotle Q4 2015 results | 1.15 | -0.64 | 0.20x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -33.8% | -82.5pp | -21.4% | ✓ |
+| 2016-02-12 | $480.57 | Chipotle Q4 2015 results | 1.15 | -0.71 | 0.22x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -47.1% | -94.2pp | -23.6% | ✓ |
+| 2016-02-19 | $511.58 | Chipotle Q4 2015 results | 1.15 | -0.83 | 0.28x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -40.3% | -87.4pp | -28.7% | ✓ |
+| 2016-02-26 | $506.01 | Chipotle Q4 2015 results | 1.15 | -0.82 | 0.27x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -38.4% | -85.6pp | -28.3% | ✓ |
+| 2016-03-04 | $529.00 | Chipotle Q4 2015 results | 1.15 | -0.90 | 0.31x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -39.5% | -78.4pp | -31.8% | ✓ |
+| 2016-03-11 | $507.85 | Chipotle Q4 2015 results | 1.15 | -0.82 | 0.27x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -36.6% | -78.7pp | -29.3% | ✓ |
+| 2016-03-18 | $455.37 | Chipotle Q4 2015 results | 1.15 | -0.55 | 0.18x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -29.7% | -68.4pp | -21.5% | ✓ |
+| 2016-03-24 | $471.37 | Chipotle Q4 2015 results | 1.15 | -0.65 | 0.20x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -31.6% | -63.3pp | -24.5% | ✓ |
+| 2016-04-01 | $464.81 | Chipotle Q4 2015 results | 1.15 | -0.61 | 0.19x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -30.5% | -62.2pp | -23.9% | ✓ |
+| 2016-04-08 | $451.25 | Chipotle Q4 2015 results | 1.15 | -0.52 | 0.17x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -29.5% | -61.1pp | -22.2% | ✓ |
+| 2016-04-15 | $469.29 | Chipotle Q4 2015 results | 1.15 | -0.64 | 0.20x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -32.2% | -64.3pp | -25.7% | ✓ |
+| 2016-04-22 | $442.73 | Chipotle Q4 2015 results | 1.15 | -0.48 | 0.16x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -25.0% | -57.1pp | -21.8% | ✗ |
+| 2016-04-28 | $423.40 | Chipotle Q1 2016 results | 1.15 | -0.75 | 0.13x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +0.9% | -32.1pp | -18.8% | ✓ |
+| 2016-05-06 | $433.81 | Chipotle Q1 2016 results | 1.15 | -0.77 | 0.14x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -3.1% | -37.0pp | -21.0% | ✓ |
+| 2016-05-13 | $458.35 | Chipotle Q1 2016 results | 1.15 | -0.85 | 0.18x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.3% | -45.1pp | -25.5% | ✓ |
+| 2016-05-20 | $449.92 | Chipotle Q1 2016 results | 1.15 | -0.83 | 0.17x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.0% | -40.6pp | -24.3% | ✓ |
+| 2016-05-27 | $445.41 | Chipotle Q1 2016 results | 1.15 | -0.81 | 0.16x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -3.7% | -37.6pp | -23.7% | ✓ |
+| 2016-06-03 | $433.94 | Chipotle Q1 2016 results | 1.15 | -0.78 | 0.15x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +1.1% | -33.5pp | -21.9% | ✓ |
+| 2016-06-10 | $405.26 | Chipotle Q1 2016 results | 1.15 | -0.70 | 0.10x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +11.9% | -25.0pp | -16.4% | ✓ |
+| 2016-06-17 | $397.27 | Chipotle Q1 2016 results | 1.15 | -0.63 | 0.09x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +16.3% | -22.5pp | -14.7% | ✓ |
+| 2016-06-24 | $400.73 | Chipotle Q1 2016 results | 1.15 | -0.66 | 0.10x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +17.3% | -22.6pp | -15.3% | ✓ |
+| 2016-07-01 | $393.91 | Chipotle Q1 2016 results | 1.15 | -0.60 | 0.09x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +9.5% | -24.3pp | -13.6% | ✓ |
+| 2016-07-08 | $399.71 | Chipotle Q1 2016 results | 1.15 | -0.65 | 0.10x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +12.8% | -21.2pp | -14.8% | ✓ |
+| 2016-07-15 | $404.86 | Chipotle Q1 2016 results | 1.15 | -0.70 | 0.10x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +12.9% | -21.0pp | -15.6% | ✓ |
+| 2016-07-22 | $442.48 | Chipotle Q2 2016 results | 1.15 | -0.74 | 0.16x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +2.0% | -31.2pp | -22.4% | ✓ |
+| 2016-07-29 | $423.99 | Chipotle Q2 2016 results | 1.15 | -0.63 | 0.13x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +11.4% | -22.6pp | -18.5% | ✓ |
+| 2016-08-05 | $401.13 | Chipotle Q2 2016 results | 1.15 | -0.47 | 0.10x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +15.5% | -18.9pp | -13.3% | ✗ |
+| 2016-08-12 | $397.33 | Chipotle Q2 2016 results | 1.15 | -0.45 | 0.09x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +22.2% | -11.8pp | -11.7% | ✓ |
+| 2016-08-19 | $388.50 | Chipotle Q2 2016 results | 1.15 | -0.19 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.4% | -3.4pp | -8.7% | ✗ |
+| 2016-08-26 | $418.75 | Chipotle Q2 2016 results | 1.15 | -0.60 | 0.12x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +24.3% | -12.4pp | -14.3% | ✓ |
+| 2016-09-02 | $408.41 | Chipotle Q2 2016 results | 1.15 | -0.52 | 0.11x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +16.3% | -21.0pp | -11.3% | ✓ |
+| 2016-09-09 | $426.55 | Chipotle Q2 2016 results | 1.15 | -0.67 | 0.14x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +13.0% | -26.3pp | -14.4% | ✓ |
+| 2016-09-16 | $409.32 | Chipotle Q2 2016 results | 1.15 | -0.53 | 0.11x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +20.1% | -20.2pp | -10.0% | ✓ |
+| 2016-09-23 | $413.81 | Chipotle Q2 2016 results | 1.15 | -0.57 | 0.12x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +12.9% | -26.8pp | -10.1% | ✓ |
+| 2016-09-30 | $423.50 | Chipotle Q2 2016 results | 1.15 | -0.65 | 0.13x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +7.3% | -31.6pp | -11.5% | ✓ |
+| 2016-10-07 | $429.91 | Chipotle Q2 2016 results | 1.15 | -0.71 | 0.14x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +4.5% | -33.9pp | -12.1% | ✓ |
+| 2016-10-14 | $404.14 | Chipotle Q2 2016 results | 1.15 | -0.51 | 0.10x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +7.8% | -26.3pp | -5.9% | ✓ |
+| 2016-10-21 | $411.94 | Chipotle Q2 2016 results | 1.15 | -0.56 | 0.11x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +4.0% | -29.6pp | -7.2% | ✓ |
+| 2016-10-27 | $368.59 | Chipotle Q3 2016 results | 1.15 | -0.07 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +18.9% | -10.1pp | +4.5% | ✗ |
+| 2016-11-04 | $370.43 | Chipotle Q3 2016 results | 1.15 | -0.08 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.6% | -6.5pp | +5.0% | ✗ |
+| 2016-11-11 | $397.08 | Chipotle Q3 2016 results | 1.15 | -0.43 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +23.6% | -9.3pp | -1.1% | ✗ |
+| 2016-11-18 | $411.80 | Chipotle Q3 2016 results | 1.15 | -0.53 | 0.11x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +14.8% | -15.0pp | -3.7% | ✓ |
+| 2016-11-25 | $410.28 | Chipotle Q3 2016 results | 1.15 | -0.52 | 0.11x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +14.9% | -8.4pp | -2.6% | ✓ |
+| 2016-12-02 | $400.03 | Chipotle Q3 2016 results | 1.15 | -0.46 | 0.10x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +18.3% | -11.6pp | +0.8% | ✓ |
+| 2016-12-09 | $370.00 | Chipotle Q3 2016 results | 1.15 | -0.09 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +26.3% | +5.6pp | +9.8% | ✓ |
+| 2016-12-16 | $392.07 | Chipotle Q3 2016 results | 1.15 | -0.21 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +16.8% | -2.7pp | +4.4% | ✗ |
+| 2016-12-23 | $389.77 | Chipotle Q3 2016 results | 1.15 | -0.20 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +1.2% | -9.8pp | +5.6% | ✗ |
+| 2016-12-30 | $377.32 | Chipotle Q3 2016 results | 1.15 | -0.13 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +12.4% | -2.8pp | +9.6% | ✗ |
+| 2017-01-06 | $398.44 | Chipotle Q3 2016 results | 1.15 | -0.47 | 0.10x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +14.2% | -1.2pp | +4.3% | ✓ |
+| 2017-01-13 | $410.75 | Chipotle 8-K, preliminary results for Q4 2016 | 1.15 | -0.55 | 0.11x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +23.4% | +5.0pp | +2.1% | ✗ |
+| 2017-01-20 | $405.20 | Chipotle 8-K, preliminary results for Q4 2016 | 1.15 | -0.51 | 0.11x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +26.7% | +4.8pp | +4.3% | ✗ |
+| 2017-01-27 | $416.60 | Chipotle 8-K, preliminary results for Q4 2016 | 1.15 | -0.59 | 0.12x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +30.4% | +10.0pp | +2.3% | ✗ |
+| 2017-02-03 | $404.08 | Chipotle Q4 2016 results | 1.15 | -1.35 | 3.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +30.5% | +8.4pp | +6.5% | ✗ |
+| 2017-02-10 | $413.36 | Chipotle Q4 2016 results | 1.15 | -1.41 | 3.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.0% | +19.9pp | +5.4% | ✗ |
+| 2017-02-17 | $427.61 | Chipotle Q4 2016 results | 1.15 | -1.50 | 4.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.7% | +19.5pp | +3.4% | ✗ |
+| 2017-02-24 | $420.90 | Chipotle Q4 2016 results | 1.15 | -1.46 | 4.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.6% | +20.5pp | +6.1% | ✗ |
+| 2017-03-03 | $416.09 | Chipotle Q4 2016 results | 1.15 | -1.42 | 3.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.0% | +25.2pp | +8.7% | ✗ |
+| 2017-03-10 | $407.75 | Chipotle Q4 2016 results | 1.15 | -1.37 | 3.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +51.2% | +31.5pp | +12.4% | ✗ |
+| 2017-03-17 | $402.58 | Chipotle Q4 2016 results | 1.15 | -1.23 | 3.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +58.7% | +35.8pp | +15.4% | ✗ |
+| 2017-03-24 | $414.02 | Chipotle Q4 2016 results | 1.15 | -1.40 | 3.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +62.2% | +38.5pp | +13.8% | ✗ |
+| 2017-03-31 | $445.52 | Chipotle Q4 2016 results | 1.15 | -1.60 | 5.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.4% | +35.3pp | +7.3% | ✗ |
+| 2017-04-07 | $447.34 | Chipotle Q4 2016 results | 1.15 | -1.61 | 6.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.4% | +31.4pp | +8.6% | ✗ |
+| 2017-04-13 | $463.62 | Chipotle Q4 2016 results | 1.15 | -1.71 | 8.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.7% | +24.5pp | +6.4% | ✗ |
+| 2017-04-21 | $479.09 | Chipotle Q4 2016 results | 1.15 | -1.81 | 11.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.1% | +18.2pp | +4.4% | ✗ |
+| 2017-04-27 | $482.00 | Chipotle Q1 2017 results | 2.60 | +0.52 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +40.4% | +13.2pp | +5.1% | ✓ |
+| 2017-05-05 | $475.30 | Chipotle Q1 2017 results | 2.60 | +0.56 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +49.3% | +22.4pp | +7.7% | ✗ |
+| 2017-05-12 | $489.33 | Chipotle Q1 2017 results | 2.60 | +0.47 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +44.2% | +19.4pp | +5.8% | ✗ |
+| 2017-05-19 | $484.99 | Chipotle Q1 2017 results | 2.60 | +0.50 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +47.6% | +23.4pp | +7.9% | ✗ |
+| 2017-05-26 | $480.15 | Chipotle Q1 2017 results | 2.60 | +0.53 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +38.0% | +16.8pp | +10.0% | ✗ |
+| 2017-06-02 | $478.07 | Chipotle Q1 2017 results | 2.60 | +0.55 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +38.0% | +21.2pp | +11.3% | ✗ |
+| 2017-06-09 | $460.85 | Chipotle Q1 2017 results | 2.60 | +0.67 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +54.0% | +31.7pp | +16.4% | ✗ |
+| 2017-06-16 | $451.09 | Chipotle Q1 2017 results | 2.60 | +0.72 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +64.2% | +41.3pp | +20.2% | ✗ |
+| 2017-06-23 | $415.28 | Chipotle Q1 2017 results | 2.60 | +0.98 | 1.09x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +75.0% | +49.8pp | +31.8% | ✓ |
+| 2017-06-30 | $416.10 | Chipotle Q1 2017 results | 2.60 | +0.97 | 1.09x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +76.1% | +50.7pp | +32.9% | ✓ |
+| 2017-07-07 | $413.89 | Chipotle Q1 2017 results | 2.60 | +0.99 | 1.08x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +78.7% | +51.1pp | +34.7% | ✓ |
+| 2017-07-14 | $395.83 | Chipotle Q1 2017 results | 2.60 | +1.06 | 0.99x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +89.7% | +63.0pp | +42.3% | ✓ |
+| 2017-07-21 | $345.34 | Chipotle Q1 2017 results | 2.60 | +1.24 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +116.2% | +91.6pp | +64.8% | ✓ |
+| 2017-07-27 | $349.84 | Chipotle Q2 2017 results | 1.85 | +0.15 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +122.9% | +96.6pp | +64.5% | ✗ |
+| 2017-08-04 | $344.56 | Chipotle Q2 2017 results | 1.85 | +0.18 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +129.9% | +107.5pp | +69.0% | ✗ |
+| 2017-08-11 | $326.41 | Chipotle Q2 2017 results | 1.85 | +0.24 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +150.6% | +126.9pp | +80.4% | ✗ |
+| 2017-08-18 | $311.24 | Chipotle Q2 2017 results | 1.85 | +0.30 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +162.6% | +139.3pp | +91.1% | ✗ |
+| 2017-08-25 | $308.79 | Chipotle Q2 2017 results | 1.85 | +0.31 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +160.8% | +140.1pp | +94.6% | ✗ |
+| 2017-09-01 | $319.95 | Chipotle Q2 2017 results | 1.85 | +0.27 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +162.0% | +139.9pp | +90.0% | ✗ |
+| 2017-09-08 | $300.03 | Chipotle Q2 2017 results | 1.85 | +0.33 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +178.7% | +153.7pp | +104.5% | ✓ |
+| 2017-09-15 | $313.09 | Chipotle Q2 2017 results | 1.85 | +0.29 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +151.6% | +127.2pp | +98.0% | ✗ |
+| 2017-09-22 | $314.31 | Chipotle Q2 2017 results | 1.85 | +0.28 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +165.6% | +141.8pp | +99.4% | ✗ |
+| 2017-09-29 | $307.83 | Chipotle Q2 2017 results | 1.85 | +0.31 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +166.0% | +144.2pp | +105.9% | ✗ |
+| 2017-10-06 | $307.64 | Chipotle Q2 2017 results | 1.85 | +0.31 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +167.8% | +148.0pp | +108.5% | ✗ |
+| 2017-10-13 | $326.45 | Chipotle Q2 2017 results | 1.85 | +0.24 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +154.4% | +134.0pp | +98.8% | ✗ |
+| 2017-10-20 | $324.76 | Chipotle Q2 2017 results | 1.85 | +0.24 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +159.1% | +139.1pp | +102.3% | ✗ |
+| 2017-10-26 | $281.52 | Chipotle Q3 2017 results | 1.35 | -0.25 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +179.9% | +157.8pp | +136.1% | ✗ |
+| 2017-11-03 | $273.53 | Chipotle Q3 2017 results | 1.35 | -0.22 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +181.0% | +158.5pp | +145.3% | ✗ |
+| 2017-11-10 | $279.45 | Chipotle Q3 2017 results | 1.35 | -0.24 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +161.8% | +138.0pp | +142.0% | ✗ |
+| 2017-11-17 | $289.84 | Chipotle Q3 2017 results | 1.35 | -0.29 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +160.4% | +135.4pp | +135.2% | ✗ |
+| 2017-11-24 | $279.31 | Chipotle Q3 2017 results | 1.35 | -0.24 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +176.6% | +153.1pp | +145.9% | ✗ |
+| 2017-12-01 | $307.59 | Chipotle Q3 2017 results | 1.35 | -0.36 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +164.6% | +141.8pp | +125.3% | ✗ |
+| 2017-12-08 | $315.90 | Chipotle Q3 2017 results | 1.35 | -0.41 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +160.4% | +137.8pp | +121.3% | ✗ |
+| 2017-12-15 | $312.12 | Chipotle Q3 2017 results | 1.35 | -0.39 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +161.2% | +138.7pp | +126.2% | ✗ |
+| 2017-12-22 | $295.23 | Chipotle Q3 2017 results | 1.35 | -0.31 | 1.08x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +182.7% | +158.8pp | +141.9% | ✗ |
+| 2017-12-29 | $289.03 | Chipotle Q3 2017 results | 1.35 | -0.29 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +189.5% | +164.5pp | +149.4% | ✗ |
