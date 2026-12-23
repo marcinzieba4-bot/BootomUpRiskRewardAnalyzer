@@ -27,10 +27,10 @@ assert src.rstrip().endswith("\nmain()")
 G = {"__file__": BASE, "__name__": "gen_tdg_base"}
 _argv, sys.argv = sys.argv, [sys.argv[0], sys.argv[1]]
 exec(compile(src.rstrip()[:-len("main()")], BASE, "exec"), G)
-sys.argv = _argv
 OUT, DIR = G["OUT"], G["DIR"]
 G["OUT"] = os.path.join(DIR, "tdg_2008_2009.json")
 G["main"]()                                                    # the 2008-2009 sheet, regenerated from its filings
+sys.argv = _argv                                               # only now: main() has a --check of its own
 facts = json.load(open(G["OUT"], encoding="utf-8"))
 early = json.loads(json.dumps(facts))
 need, row, load, norm, num, published, release_time = (G[k] for k in ("need", "row", "load", "norm", "num", "published", "release_time"))
