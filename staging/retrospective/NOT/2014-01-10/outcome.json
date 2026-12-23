@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "NOT",
+ "as_of": "2014-01-10",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (NOT, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2014-07-10",
+   "price": 89.81,
+   "dividends": 2.72,
+   "total_return_pct": 13.8,
+   "benchmark_total_return_pct": 7.6,
+   "excess_pct": 6.2,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2015-01-09",
+   "price": 96.12,
+   "dividends": 2.72,
+   "total_return_pct": 21.5,
+   "benchmark_total_return_pct": 13.0,
+   "excess_pct": 8.5,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2016-01-08",
+   "price": 81.56,
+   "dividends": 5.54,
+   "total_return_pct": 7.1,
+   "benchmark_total_return_pct": 8.6,
+   "excess_pct": -1.5,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2017-01-10",
+   "price": 74.11,
+   "dividends": 8.3,
+   "total_return_pct": 1.3,
+   "benchmark_total_return_pct": 29.8,
+   "excess_pct": -28.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2015-07-20",
+   "price": 106.12
+  },
+  "low": {
+   "date": "2014-02-04",
+   "price": 78.2
+  },
+  "max_drawdown_pct": -23.1,
+  "return_to_avg_price_m12_m24_pct": 19.4
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ }
+}
