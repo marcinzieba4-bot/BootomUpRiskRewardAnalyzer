@@ -105,6 +105,7 @@ VE1 = ed("RH15", "ventana1", "Roche media release on the Ventana merger agreemen
 VE2 = ed("RH16", "ventana2", "Roche media release on the completed Ventana offer (SEC, Schedule TO exhibit (a)(5)(xxi))", "Ventana completion", "2008-02-19")
 GE1 = ed("RH17", "genentech1", "Roche media release on the Genentech tender offer (SEC, Schedule TO exhibit (a)(5)(xxxvii))", "Genentech offer", "2009-02-09")
 GE2 = ed("RH18", "genentech2", "Roche investor update on its bond offerings (SEC, Schedule TO exhibit (a)(5)(xxxxiii))", "bond financing", "2009-03-02")
+GE0 = ed("RH20", "genentech0", "Genentech Form 10-Q for the quarter to June 2008 (SEC)", "Roche's proposal of 21 July 2008", "2008-08-05")
 GE3 = ed("RH19", "genentech3", "Roche media release on the Genentech merger agreement (SEC, Schedule TO exhibit (a)(5)(li))", "Genentech price", "2009-03-12")
 SID = {s["file"][:-4]: k for k, s in SOURCES.items()}
 PUB = lambda f: SOURCES[SID[f]]["published"]
@@ -343,6 +344,7 @@ guide(2008, S308, "nine-month 2008 sales release", "Roche confirms full-year out
 guide(2009, AR08, "Annual Report 2008", "Mid-single-digit sales growth, for both Divisions and Group; Core Earnings per Share target to remain at the high level of 2008, at constant exchange rates",
       "Mid-single-digit sales growth — for both Divisions and Group.", "Core Earnings per Share target to remain at the high level of 2008", "Core Earnings per Share target is based on constant exchange rates")
 guide(2009, S109, "first-quarter 2009 sales release", "Full-year outlook to be updated to include impact of Genentech transaction and communicated with half-year results")
+guide(2009, S309, "nine-month 2009 sales release", "no outlook in the reprint read; the one given with the half-year results was not reached", "Based on current estimates, Roche expects full-year sales of Tamiflu of around 2.7 billion francs in 2009")
 DIVS = [{"published": PUB(f), "source": SID[f], "annual": DIVS_[y], "note": f"the dividend for {y} the board proposed"} for y, f in ((2007, AR07), (2008, AR08))]
 NOTES = []
 
@@ -356,7 +358,9 @@ def note(kind, f, en, *parts):
 note("ventana", VE1, "Ventana: on 22 January 2008 Roche agreed to buy the tissue diagnostics company for $89.50 a share, about $3.4 billion",
      "$89.50 per share in cash (or an aggregate of approximately $3.4 billion on a fully diluted basis)")
 note("ventana", VE2, "Ventana: the tender offer closed on 19 February 2008; its sales join Diagnostics from then on", "Roche expects to complete the acquisition of Ventana today through a short-form merger")
-note("genentech", S308, "Genentech: Roche reaffirms its offer for the shares it does not own", "Roche reaffirms commitment to Genentech offer")
+note("genentech", GE0, "Genentech: on 21 July 2008 Roche proposed to buy the shares it does not own at $89.00 a share in cash",
+     "unsolicited proposal from Roche to acquire all of the outstanding shares of our stock not owned by Roche at a price of $89.00 in cash per share")
+note("genentech", S308, "Genentech: Roche reaffirms its offer of $89.00 a share for the shares it does not own", "Roche reaffirms commitment to Genentech offer")
 note("genentech", AR08, "Genentech: Roche offered $89.00 a share on 21 July 2008 for the shares it does not own, about $43.7 billion; not agreed",
      "On 21 July 2008 Roche made an offer to purchase all outstanding shares of Genentech for 89.00 US dollars", "approximately 43.7 billion US dollars")
 note("genentech", GE1, "Genentech: on 9 February 2009 Roche opened a tender offer at $86.50 a share for the 44% it does not own, in place of the $89 proposal",
@@ -367,6 +371,9 @@ note("genentech", GE3, "Genentech: on 12 March 2009 the two agreed on $95.00 a s
      "US$95.00 per share in cash, or a total payment of approximately US$46.8 billion")
 note("genentech", S109, "Genentech: fully owned since March 2009, bought for about $46.8 billion; the net cash and minority interests of the FY08 accounts are from before it",
      "Roche completes transaction to take full ownership of Genentech")
+note("results", H108, "Results: the reprint of the half-year 2008 release gives the operating margin but no EPS, so the EPS signal is not reported (BASE)", "The corresponding margin declined 0.8 percentage points to 32.0%")
+note("results", AR08, "Results: the full year 2008, from the annual report", "Operating profit before exceptional items")
+note("results", S309, "Results: the half-year 2009 results of 23 July 2009 and their outlook were not reached, so the results shown are those of the full year 2008", "in the first nine months of 2009")
 note("tamiflu", AR07, "Tamiflu: the outlook leaves out pandemic stockpiling orders, most of them filled in 2007", "considerably lower Tamiflu pandemic sales")
 note("tamiflu", H108, "Tamiflu: pandemic sales fell CHF 1.1 billion in the first half of 2008; without them Pharmaceuticals grew 9% in local currencies",
      "The sharp fall-off in pandemic sales, down 1.1 billion Swiss francs versus the first half of 2007")

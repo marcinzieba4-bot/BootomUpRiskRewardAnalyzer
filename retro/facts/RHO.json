@@ -146,6 +146,14 @@
    "supports": "bond financing",
    "file": "genentech2.txt"
   },
+  "RH20": {
+   "published": "2008-08-06",
+   "filed": "filed with the SEC on 2008-08-05, so used from the next trading day",
+   "title": "Genentech Form 10-Q for the quarter to June 2008 (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318771/000031877108000015/dna-10q_0208.htm",
+   "supports": "Roche's proposal of 21 July 2008",
+   "file": "genentech0.txt"
+  },
   "RH19": {
    "published": "2009-03-13",
    "filed": "filed with the SEC on 2009-03-12, so used from the next trading day",
@@ -821,6 +829,13 @@
    "source": "RH13",
    "doc": "first-quarter 2009 sales release",
    "words": "Full-year outlook to be updated to include impact of Genentech transaction and communicated with half-year results"
+  },
+  {
+   "fy": 2009,
+   "published": "2009-10-15",
+   "source": "RH14",
+   "doc": "nine-month 2009 sales release",
+   "words": "no outlook in the reprint read; the one given with the half-year results was not reached"
   }
  ],
  "dividends": [
@@ -852,9 +867,15 @@
   },
   {
    "kind": "genentech",
+   "published": "2008-08-06",
+   "source": "RH20",
+   "text": "Genentech: on 21 July 2008 Roche proposed to buy the shares it does not own at $89.00 a share in cash"
+  },
+  {
+   "kind": "genentech",
    "published": "2008-10-21",
    "source": "RH11",
-   "text": "Genentech: Roche reaffirms its offer for the shares it does not own"
+   "text": "Genentech: Roche reaffirms its offer of $89.00 a share for the shares it does not own"
   },
   {
    "kind": "genentech",
@@ -885,6 +906,24 @@
    "published": "2009-04-16",
    "source": "RH13",
    "text": "Genentech: fully owned since March 2009, bought for about $46.8 billion; the net cash and minority interests of the FY08 accounts are from before it"
+  },
+  {
+   "kind": "results",
+   "published": "2008-07-21",
+   "source": "RH10",
+   "text": "Results: the reprint of the half-year 2008 release gives the operating margin but no EPS, so the EPS signal is not reported (BASE)"
+  },
+  {
+   "kind": "results",
+   "published": "2009-02-04",
+   "source": "RH12",
+   "text": "Results: the full year 2008, from the annual report"
+  },
+  {
+   "kind": "results",
+   "published": "2009-10-15",
+   "source": "RH14",
+   "text": "Results: the half-year 2009 results of 23 July 2009 and their outlook were not reached, so the results shown are those of the full year 2008"
   },
   {
    "kind": "tamiflu",
