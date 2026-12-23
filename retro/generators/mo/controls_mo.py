@@ -2,7 +2,7 @@
 """Controls for the MO models (retro/README.md, "MO"): alter one value of each dated fact, rebuild every built date into a scratch folder,
 and require that no model dated before the fact's publication changes and that the first weekly date on or after it does.
 
-    python3 retro/generators/mo/controls_mo.py [--from 2008-01-01] [--to 2017-12-31] [--since 2010-01-01] [--part K/N]
+    python3 retro/generators/mo/controls_mo.py [--from 2008-01-01] [--to 2021-12-31] [--since 2010-01-01] [--part K/N]
 
 One control per fact: each print's cigarette volume, each print's net revenues (raw and derived), each Q4 print's full-year EPS and the
 year it states on another basis, each annual record's last year of EPS and of revenues, each guide, each dividend, each spin-off's words,
@@ -60,6 +60,9 @@ def controls(facts):
                       lambda f, k=k, key=key, y=y, add=add: f["history_vintages"][k][key].update({y: f["history_vintages"][k][key][y] + add})))
     for k, g in enumerate(facts["guides"]):
         eff = max(g["published"], "2008-03-31") if g["basis"] == "altria" else g["published"]
+        if g.get("withdrawn"):                 # the withdrawal undone: the range before it stands again
+            c.append((f"{g['doc']} FY{g['fy']} withdrawal", eff, lambda f, k=k: f["guides"].pop(k)))
+            continue
         c.append((f"{g['doc']} FY{g['fy']} guide", eff, lambda f, k=k: f["guides"][k].update(eps_guide=[x + 0.1 for x in f["guides"][k]["eps_guide"]])))
     for k, d in enumerate(facts["dividends"]):
         eff = max(d["published"], "2008-03-31") if d["basis"] == "altria" else d["published"]
