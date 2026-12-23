@@ -86423,7 +86423,9 @@ changes a model before its publication, 54 change the first weekly date on or af
 Leak scan: 49 hits in 71,197 pairs, each read, no leak: 15 are the builder's own opening words of the EPS note, 23 the halved 2009 share count (1,049.2) against
 a later operating profit, 10 the low end of the first growth range after the split ($2.8274, 5.5% on $2.68, also the high end of the next), 1 a $59.03 close;
 positive control 209 of 209. Forward references: 1, the company's own words about 2012. Self-text: 0 misses in 581 tokens. Models of each vintage were read
-by eye. Firewall: run after this section was pushed.
+by eye. **Firewall** (run after the build and
+this section were pushed, before any outcome): it passes at all 25 cutoffs above (105 to 314 dates), 0 files changed, no planted text; the CL plants now also cover an
+organic volume, a growth range and the CLOUD note. Positive control: a print planted on 2012-06-05 reaches 2012-06-08 and not 2012-06-01.
 
 Seen in the build (method behaviour, not tuned). **RICH 110, CHEAP 93, FAIR 6 of 209 dates;** legacy tiers BUY 126, WATCHLIST 43, AVOID 32,
 ACCUMULATE 8; the eight robustness variants agree on 115.
