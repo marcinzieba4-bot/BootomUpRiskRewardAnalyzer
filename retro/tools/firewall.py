@@ -174,6 +174,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 MPC          # the MPC series (Marathon Petroleum Corporation) in staging/retrospective (from its 2011 listing)
     python3 retro/tools/firewall.py 2009-01-01 ENI          # the ENI series (Eni S.p.A.) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 ENI          # ENI 2010-2013: also a planted restatement of the latest year and statements of every matter
+    python3 retro/tools/firewall.py 2018-01-01 ENI          # ENI 2014-2017: also a planted reason for each excluded year and planted theme words
     python3 retro/tools/firewall.py 2009-01-01 SHEL         # the SHEL series (Royal Dutch Shell plc, later Shell plc) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 NOT          # the NOT series (Novartis AG) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 RHO          # the RHO series (Roche Holding Ltd) in staging/retrospective
@@ -7481,7 +7482,7 @@ try:
                            # vintage whose every text and figure the models quote is planted; a later production outlook for every year guided and
                            # for the cutoff's and the next; a later dividend, event and split (ENI 2008-2009)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
-        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [int(y) for y in v0.get("eps_excluded", {})] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
         q4 = copy.deepcopy(last)
         q4.update(quarter=f"Q4 {y0 + 1}", fy=y0 + 1, q=4, fy_actual={
             "fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_eur_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED",
@@ -7492,6 +7493,11 @@ try:
         w.update(published=later, source=last["source"], sources=[last["source"]], pe_window_start="2099-01-01", prev_fy_pretax_margin=-50.0,
                  prev_fy_sales_growth=-60.0, prev_fy_production_pct=-60.0, tax_rate=0.99, fcf_b=99.0, cash_b=99.0, dividend_annual=9.99,
                  groups=[["PLANTED", 1, -99]], **{k: {y: 0.01 for y in v0[k]} for k in ("eps_normalized", "revenue_eur_b", "diluted_shares_m")})
+        for k in ("eps_excluded", "theme_words"):          # a later vintage's reasons for excluded years and its theme words (ENI 2014-2017)
+            if k in w:
+                w[k] = {y: "PLANTED" for y in w[k]}
+        if "transition" in w:
+            w["transition"] = {"doc": "PLANTED", "risk_quote": "PLANTED", "more": "PLANTED"}
         f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]      # the generic plant's guides carry fields the builder refuses
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):

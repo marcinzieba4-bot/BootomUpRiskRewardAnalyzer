@@ -6,7 +6,7 @@ after it changes (a fact that changes nothing there is 'inert').
     python3 retro/generators/eni/controls_eni.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31] [--part K/N]
 
 Each print's net sales are raised by EUR 1,000M (with the figures derived from them) and its production by 10 thousand barrels a day; each
-Q4 print's full-year EPS by EUR 0.10; each vintage's latest and earliest EPS by EUR 0.01; each production outlook's words are replaced;
+Q4 print's full-year EPS by EUR 0.10 (the reason of an excluded year is replaced instead); each vintage's latest and earliest EPS by EUR 0.01; each production outlook's words are replaced;
 each dividend is set to EUR 9.99; each recast year's EPS is raised by EUR 0.10; the words of each company matter are replaced. --part K/N runs every Nth control only."""
 import argparse
 import contextlib
@@ -59,7 +59,9 @@ cs = []
 for i, p in enumerate(facts0["prints"]):
     if inside(p):
         cs.append((f"{p['quarter']} print, net sales +EUR 1,000M and production +10", p["published"], lambda f, i=i: raise_print(f["prints"][i])))
-        if p.get("fy_actual"):
+        if p.get("fy_actual") and p["fy_actual"]["eps_normalized"] is None:
+            cs.append((f"{p['quarter']} print, the excluded year's reason replaced", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(excluded_note="CONTROL")))
+        elif p.get("fy_actual"):
             cs.append((f"{p['quarter']} print, full-year EPS +EUR 0.10", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(
                 eps_normalized=round(f["prints"][i]["fy_actual"]["eps_normalized"] + 0.10, 2))))
 for i, v in enumerate(facts0["history_vintages"]):
@@ -74,7 +76,9 @@ for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']} at EUR 9.99", d["published"], lambda f, i=i: f["dividends"][i].update(annual=9.99)))
 for i, r in enumerate(facts0.get("recasts", [])):
-    if inside(r):
+    if inside(r) and r["eps_normalized"] is None:
+        cs.append((f"FY{r['fy']} recast ({r['source']}), sales +EUR 1bn", r["published"], lambda f, i=i: f["recasts"][i].update(revenue_eur_b=f["recasts"][i]["revenue_eur_b"] + 1)))
+    elif inside(r):
         cs.append((f"FY{r['fy']} recast ({r['source']}), EPS +EUR 0.10", r["published"], lambda f, i=i: f["recasts"][i].update(
             eps_normalized=round(f["recasts"][i]["eps_normalized"] + 0.10, 2))))
 for i, m in enumerate(facts0.get("company_matters", [])):
