@@ -134,10 +134,11 @@ def check_basis(facts, as_of):
     """The one split on record (the one-for-six reverse split effective 2003-06-16) precedes every filing whose per-share figures a model
     reads, so every per-share fact is on the AS_OF share basis as published (asserted); a later split needs the on_basis helper of
     build_nflx.py first."""
-    for s in facts["splits"]:
+    for s in [s for s in facts["splits"] if s["effective"] <= as_of]:
         assert s["effective"] < facts["history_vintages"][0]["pe_window_start"], (s["effective"], "a split inside the window: encode it")
         for x in facts["history_vintages"] + facts["prints"] + facts["guides"]:
-            assert x["published"] > s["effective"], (x["published"], "a per-share fact predates the split")
+            if x["published"] <= as_of:
+                assert x["published"] > s["effective"], (x["published"], "a per-share fact predates the split")
 
 
 def _range(v):
