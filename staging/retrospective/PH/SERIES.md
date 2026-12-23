@@ -318,3 +318,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $126.21 | Parker-Hannifin Corporation, Q1 FY2014 results | 1.85 | -1.52 | 37.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.2% | -36.8pp | -9.8% | ✓ |
 | 2013-12-27 | $128.11 | Parker-Hannifin Corporation, Q1 FY2014 results | 1.85 | -1.65 | 119.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.5% | -34.7pp | -11.6% | ✓ |
 | 2013-12-31 | $128.64 | Parker-Hannifin Corporation, Q1 FY2014 results | 1.85 | -1.65 | 296.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.0% | -35.8pp | -12.2% | ✓ |
+| 2014-01-03 | $127.25 | Parker-Hannifin Corporation, Q1 FY2014 results | 1.85 | -1.54 | 60.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.2% | -36.0pp | -11.4% | ✓ |
+| 2014-01-10 | $127.20 | Parker-Hannifin Corporation, Q1 FY2014 results | 1.85 | -1.53 | 58.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -25.2% | -33.8pp | -11.8% | ✓ |
+| 2014-01-17 | $127.43 | Parker-Hannifin Corporation, Q1 FY2014 results | 1.85 | -1.54 | 67.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -27.3% | -34.0pp | -12.5% | ✓ |
+| 2014-01-23 | $118.75 | Parker-Hannifin Corporation, Q2 FY2014 results | 1.85 | -1.43 | 9.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.5% | -29.1pp | -6.5% | ✓ |
+| 2014-01-31 | $113.37 | Parker-Hannifin Corporation, Q2 FY2014 results | 1.85 | -1.36 | 5.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.2% | -23.5pp | -2.6% | ✓ |
+| 2014-02-07 | $118.67 | Parker-Hannifin Corporation, Q2 FY2014 results | 1.85 | -1.43 | 9.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.0% | -20.1pp | -7.3% | ✓ |
+| 2014-02-14 | $117.85 | Parker-Hannifin Corporation, Q2 FY2014 results | 1.85 | -1.42 | 8.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.5% | -19.2pp | -7.0% | ✓ |
+| 2014-02-21 | $117.77 | Parker-Hannifin Corporation, Q2 FY2014 results | 1.85 | -1.43 | 8.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.2% | -19.9pp | -7.3% | ✓ |
+| 2014-02-28 | $120.55 | Parker-Hannifin Corporation, Q2 FY2014 results | 1.85 | -1.47 | 11.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.3% | -20.3pp | -9.8% | ✓ |
+| 2014-03-07 | $124.38 | Parker-Hannifin Corporation, Q2 FY2014 results | 1.85 | -1.51 | 22.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.1% | -19.9pp | -12.8% | ✓ |
+| 2014-03-14 | $116.19 | Parker-Hannifin Corporation, Q2 FY2014 results | 1.85 | -1.41 | 7.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.6% | -16.6pp | -6.9% | ✓ |
+| 2014-03-21 | $119.38 | Parker-Hannifin Corporation, Q2 FY2014 results | 1.85 | -1.45 | 10.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.9% | -16.3pp | -9.5% | ✓ |
+| 2014-03-28 | $119.24 | Parker-Hannifin Corporation, Q2 FY2014 results | 1.85 | -1.45 | 9.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.5% | -17.5pp | -9.5% | ✓ |
+| 2014-04-04 | $121.80 | Parker-Hannifin Corporation, Q2 FY2014 results | 1.85 | -1.48 | 13.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.0% | -21.1pp | -11.5% | ✓ |
+| 2014-04-11 | $119.14 | Parker-Hannifin Corporation, Q2 FY2014 results | 1.85 | -1.45 | 9.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.3% | -20.2pp | -9.7% | ✓ |
+| 2014-04-17 | $125.35 | Parker-Hannifin Corporation, Q2 FY2014 results | 1.85 | -1.53 | 28.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.5% | -21.4pp | -14.4% | ✓ |
+| 2014-04-25 | $122.40 | Parker-Hannifin Corporation, Q2 FY2014 results | 1.85 | -1.49 | 15.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.5% | -19.9pp | -12.4% | ✓ |
+| 2014-04-30 | $126.88 | Parker-Hannifin Corporation, Q3 FY2014 results | 1.85 | -1.53 | 25.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.8% | -18.8pp | -15.6% | ✓ |
+| 2014-05-09 | $124.20 | Parker-Hannifin Corporation, Q3 FY2014 results | 1.85 | -1.50 | 15.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.7% | -20.6pp | -13.9% | ✓ |
+| 2014-05-16 | $123.03 | Parker-Hannifin Corporation, Q3 FY2014 results | 1.85 | -1.48 | 12.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.8% | -19.1pp | -13.3% | ✓ |
+| 2014-05-23 | $123.10 | Parker-Hannifin Corporation, Q3 FY2014 results | 1.85 | -1.48 | 12.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.0% | -19.1pp | -13.6% | ✓ |
+| 2014-05-30 | $125.23 | Parker-Hannifin Corporation, Q3 FY2014 results | 1.85 | -1.51 | 17.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.1% | -18.5pp | -15.1% | ✓ |
+| 2014-06-06 | $128.20 | Parker-Hannifin Corporation, Q3 FY2014 results | 1.85 | -1.55 | 37.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.5% | -17.9pp | -17.2% | ✓ |
+| 2014-06-13 | $127.17 | Parker-Hannifin Corporation, Q3 FY2014 results | 1.85 | -1.53 | 27.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.4% | -20.1pp | -16.6% | ✓ |
+| 2014-06-20 | $127.72 | Parker-Hannifin Corporation, Q3 FY2014 results | 1.85 | -1.53 | 32.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.1% | -17.5pp | -17.0% | ✓ |
+| 2014-06-27 | $125.63 | Parker-Hannifin Corporation, Q3 FY2014 results | 1.85 | -1.51 | 19.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.1% | -22.3pp | -15.8% | ✓ |
+| 2014-07-03 | $127.37 | Parker-Hannifin Corporation, Q3 FY2014 results | 1.85 | -1.53 | 29.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.3% | -20.5pp | -17.1% | ✓ |
+| 2014-07-11 | $123.02 | Parker-Hannifin Corporation, Q3 FY2014 results | 1.85 | -1.47 | 12.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.1% | -17.9pp | -14.2% | ✓ |
+| 2014-07-18 | $123.43 | Parker-Hannifin Corporation, Q3 FY2014 results | 1.85 | -1.47 | 11.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.4% | -18.1pp | -14.5% | ✓ |
+| 2014-07-25 | $122.93 | Parker-Hannifin Corporation, Q3 FY2014 results | 1.85 | -1.46 | 11.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.5% | -18.3pp | -14.2% | ✓ |
+| 2014-08-01 | $114.15 | Parker-Hannifin Corporation, Q3 FY2014 results | 1.85 | -1.34 | 5.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.5% | -13.6pp | -7.5% | ✓ |
+| 2014-08-07 | $109.85 | Parker-Hannifin Corporation, Q4 and full-year FY2014 results | 2.00 | -0.57 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.7% | -3.9pp | -3.8% | ✓ |
+| 2014-08-15 | $112.78 | Parker-Hannifin Corporation, Q4 and full-year FY2014 results | 2.00 | -0.67 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.4% | -1.8pp | -6.1% | ✓ |
+| 2014-08-22 | $116.15 | Parker-Hannifin Corporation, Q4 and full-year FY2014 results | 2.00 | -0.78 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.0% | -2.9pp | -8.6% | ✓ |
+| 2014-08-29 | $115.50 | Parker-Hannifin Corporation, Q4 and full-year FY2014 results | 2.00 | -0.76 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.5% | -1.5pp | -7.7% | ✓ |
+| 2014-09-05 | $118.05 | Parker-Hannifin Corporation, Q4 and full-year FY2014 results | 2.00 | -0.85 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.9% | -3.9pp | -9.5% | ✓ |
+| 2014-09-12 | $117.78 | Parker-Hannifin Corporation, Q4 and full-year FY2014 results | 2.00 | -0.84 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.6% | -4.3pp | -9.0% | ✓ |
+| 2014-09-19 | $116.63 | Parker-Hannifin Corporation, Q4 and full-year FY2014 results | 2.00 | -0.78 | 2.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +9.3% | -1.3pp | -7.8% | ✓ |
+| 2014-09-26 | $113.87 | Parker-Hannifin Corporation, Q4 and full-year FY2014 results | 2.00 | -0.68 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.0% | -1.6pp | -5.2% | ✓ |
+| 2014-10-03 | $112.23 | Parker-Hannifin Corporation, Q4 and full-year FY2014 results | 2.00 | -0.63 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.6% | +1.5pp | -3.3% | ✗ |
+| 2014-10-10 | $108.98 | Parker-Hannifin Corporation, Q4 and full-year FY2014 results | 2.00 | -0.52 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.4% | +1.5pp | -0.0% | ✗ |
+| 2014-10-17 | $104.42 | Parker-Hannifin Corporation, Q4 and full-year FY2014 results | 2.00 | -0.27 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +24.0% | +6.7pp | +4.7% | ✓ |
+| 2014-10-24 | $116.57 | Parker-Hannifin Corporation, Q4 and full-year FY2014 results | 2.00 | -0.79 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.9% | -5.8pp | -5.8% | ✓ |
+| 2014-10-29 | $123.97 | Parker-Hannifin Corporation, Q1 FY2015 results | 1.95 | -1.07 | 3.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.4% | -9.2pp | -11.2% | ✓ |
+| 2014-11-07 | $128.50 | Parker-Hannifin Corporation, Q1 FY2015 results | 1.95 | -1.16 | 4.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.2% | -7.8pp | -14.1% | ✓ |
+| 2014-11-14 | $128.44 | Parker-Hannifin Corporation, Q1 FY2015 results | 1.95 | -1.16 | 4.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.1% | +1.9pp | -13.5% | ✗ |
+| 2014-11-21 | $131.84 | Parker-Hannifin Corporation, Q1 FY2015 results | 1.95 | -1.21 | 5.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.9% | -2.7pp | -15.2% | ✓ |
+| 2014-11-28 | $129.03 | Parker-Hannifin Corporation, Q1 FY2015 results | 1.95 | -1.17 | 4.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.9% | -0.6pp | -12.9% | ✓ |
+| 2014-12-05 | $129.95 | Parker-Hannifin Corporation, Q1 FY2015 results | 1.95 | -1.18 | 4.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.5% | +3.1pp | -13.0% | ✗ |
+| 2014-12-12 | $123.08 | Parker-Hannifin Corporation, Q1 FY2015 results | 1.95 | -1.06 | 3.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.1% | +2.2pp | -7.4% | ✗ |
+| 2014-12-19 | $128.27 | Parker-Hannifin Corporation, Q1 FY2015 results | 1.95 | -1.16 | 4.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.3% | +1.8pp | -10.4% | ✗ |
+| 2014-12-26 | $130.79 | Parker-Hannifin Corporation, Q1 FY2015 results | 1.95 | -1.20 | 4.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.0% | +0.5pp | -11.6% | ✗ |
+| 2015-01-02 | $129.16 | Parker-Hannifin Corporation, Q1 FY2015 results | 1.95 | -1.17 | 4.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.3% | -0.8pp | -10.0% | ✓ |
+| 2015-01-09 | $125.85 | Parker-Hannifin Corporation, Q1 FY2015 results | 1.95 | -1.11 | 3.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.9% | +0.7pp | -6.8% | ✗ |
+| 2015-01-16 | $120.00 | Parker-Hannifin Corporation, Q1 FY2015 results | 1.95 | -0.97 | 2.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.1% | +9.1pp | -1.5% | ✗ |
+| 2015-01-23 | $121.97 | Parker-Hannifin Corporation, Q1 FY2015 results | 1.95 | -1.03 | 3.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.0% | +6.4pp | -2.3% | ✗ |
+| 2015-01-28 | $117.07 | Parker-Hannifin Corporation, Q2 FY2015 results | 1.95 | -0.79 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.8% | +13.0pp | +2.6% | ✗ |
+| 2015-02-06 | $120.58 | Parker-Hannifin Corporation, Q2 FY2015 results | 1.95 | -0.92 | 2.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.9% | +11.3pp | +0.6% | ✗ |
+| 2015-02-13 | $124.06 | Parker-Hannifin Corporation, Q2 FY2015 results | 1.95 | -1.04 | 3.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.0% | +11.9pp | -1.4% | ✗ |
+| 2015-02-20 | $123.69 | Parker-Hannifin Corporation, Q2 FY2015 results | 1.95 | -1.02 | 3.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.5% | +13.1pp | -0.4% | ✗ |
+| 2015-02-27 | $122.69 | Parker-Hannifin Corporation, Q2 FY2015 results | 1.95 | -1.00 | 3.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.4% | +14.7pp | +1.3% | ✗ |
+| 2015-03-06 | $118.27 | Parker-Hannifin Corporation, Q2 FY2015 results | 1.95 | -0.83 | 2.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.8% | +19.0pp | +5.9% | ✗ |
+| 2015-03-13 | $117.72 | Parker-Hannifin Corporation, Q2 FY2015 results | 1.95 | -0.82 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +38.6% | +18.8pp | +7.3% | ✗ |
+| 2015-03-20 | $120.18 | Parker-Hannifin Corporation, Q2 FY2015 results | 1.95 | -0.91 | 2.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.9% | +19.2pp | +5.9% | ✗ |
+| 2015-03-27 | $118.15 | Parker-Hannifin Corporation, Q2 FY2015 results | 1.95 | -0.83 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.0% | +18.2pp | +8.4% | ✗ |
+| 2015-04-02 | $118.00 | Parker-Hannifin Corporation, Q2 FY2015 results | 1.95 | -0.82 | 2.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.2% | +21.7pp | +9.2% | ✗ |
+| 2015-04-10 | $120.53 | Parker-Hannifin Corporation, Q2 FY2015 results | 1.95 | -0.91 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.2% | +21.0pp | +7.9% | ✗ |
+| 2015-04-17 | $121.47 | Parker-Hannifin Corporation, Q2 FY2015 results | 1.95 | -0.96 | 3.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.4% | +15.3pp | +7.7% | ✗ |
+| 2015-04-24 | $122.49 | Parker-Hannifin Corporation, Q2 FY2015 results | 1.95 | -0.98 | 3.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.3% | +19.0pp | +7.5% | ✗ |
+| 2015-04-29 | $119.68 | Parker-Hannifin Corporation, Q3 FY2015 results | 1.80 | -1.28 | 4.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.6% | +21.3pp | +10.7% | ✗ |
+| 2015-05-08 | $121.49 | Parker-Hannifin Corporation, Q3 FY2015 results | 1.80 | -1.31 | 4.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.3% | +17.9pp | +9.9% | ✗ |
+| 2015-05-15 | $122.33 | Parker-Hannifin Corporation, Q3 FY2015 results | 1.80 | -1.34 | 4.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.1% | +14.8pp | +9.9% | ✗ |
+| 2015-05-22 | $124.74 | Parker-Hannifin Corporation, Q3 FY2015 results | 1.80 | -1.37 | 5.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.7% | +14.1pp | +8.5% | ✗ |
+| 2015-05-29 | $120.43 | Parker-Hannifin Corporation, Q3 FY2015 results | 1.80 | -1.30 | 4.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.5% | +17.8pp | +13.1% | ✗ |
+| 2015-06-05 | $119.77 | Parker-Hannifin Corporation, Q3 FY2015 results | 1.80 | -1.28 | 4.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.4% | +14.9pp | +14.3% | ✗ |
+| 2015-06-12 | $119.17 | Parker-Hannifin Corporation, Q3 FY2015 results | 1.80 | -1.27 | 3.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.1% | +16.0pp | +15.6% | ✗ |
+| 2015-06-19 | $118.52 | Parker-Hannifin Corporation, Q3 FY2015 results | 1.80 | -1.25 | 3.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.0% | +22.6pp | +17.0% | ✗ |
+| 2015-06-26 | $118.17 | Parker-Hannifin Corporation, Q3 FY2015 results | 1.80 | -1.23 | 3.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.2% | +17.0pp | +18.1% | ✗ |
+| 2015-07-02 | $116.31 | Parker-Hannifin Corporation, Q3 FY2015 results | 1.80 | -1.19 | 3.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.8% | +20.8pp | +20.9% | ✗ |
+| 2015-07-10 | $113.24 | Parker-Hannifin Corporation, Q3 FY2015 results | 1.80 | -1.09 | 2.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.8% | +27.6pp | +25.0% | ✗ |
+| 2015-07-17 | $113.20 | Parker-Hannifin Corporation, Q3 FY2015 results | 1.80 | -1.09 | 2.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.1% | +31.3pp | +25.9% | ✗ |
+| 2015-07-24 | $110.03 | Parker-Hannifin Corporation, Q3 FY2015 results | 1.80 | -0.98 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.0% | +31.1pp | +30.5% | ✗ |
+| 2015-07-31 | $112.75 | Parker-Hannifin Corporation, Q3 FY2015 results | 1.80 | -1.07 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.6% | +29.1pp | +28.2% | ✗ |
+| 2015-08-05 | $110.80 | Parker-Hannifin Corporation, Q4 and full-year FY2015 results | 1.45 | -1.57 | 4.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.8% | +30.8pp | +31.3% | ✗ |
+| 2015-08-14 | $113.67 | Parker-Hannifin Corporation, Q4 and full-year FY2015 results | 1.45 | -1.64 | 4.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.7% | +21.7pp | +28.7% | ✗ |
+| 2015-08-21 | $106.01 | Parker-Hannifin Corporation, Q4 and full-year FY2015 results | 1.45 | -1.45 | 3.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.2% | +23.8pp | +38.6% | ✗ |
+| 2015-08-28 | $106.98 | Parker-Hannifin Corporation, Q4 and full-year FY2015 results | 1.45 | -1.47 | 3.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.9% | +25.6pp | +37.9% | ✗ |
+| 2015-09-04 | $103.80 | Parker-Hannifin Corporation, Q4 and full-year FY2015 results | 1.45 | -1.37 | 2.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +61.8% | +28.5pp | +42.8% | ✗ |
+| 2015-09-11 | $106.25 | Parker-Hannifin Corporation, Q4 and full-year FY2015 results | 1.45 | -1.45 | 3.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +60.2% | +29.0pp | +40.2% | ✗ |
+| 2015-09-18 | $101.94 | Parker-Hannifin Corporation, Q4 and full-year FY2015 results | 1.45 | -1.29 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +75.4% | +42.9pp | +47.0% | ✗ |
+| 2015-09-25 | $96.72 | Parker-Hannifin Corporation, Q4 and full-year FY2015 results | 1.45 | -1.01 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +88.2% | +54.3pp | +56.0% | ✗ |
+| 2015-10-02 | $98.14 | Parker-Hannifin Corporation, Q4 and full-year FY2015 results | 1.45 | -1.16 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +84.7% | +50.6pp | +54.8% | ✗ |
+| 2015-10-09 | $105.86 | Parker-Hannifin Corporation, Q4 and full-year FY2015 results | 1.45 | -1.43 | 3.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +72.4% | +41.7pp | +44.5% | ✗ |
+| 2015-10-16 | $100.62 | Parker-Hannifin Corporation, Q4 and full-year FY2015 results | 1.45 | -1.24 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +85.4% | +55.3pp | +53.1% | ✗ |
+| 2015-10-23 | $103.07 | Parker-Hannifin Corporation, Q1 FY2016 results | 1.45 | -1.77 | 5.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.4% | +54.5pp | +50.6% | ✗ |
+| 2015-10-30 | $104.70 | Parker-Hannifin Corporation, Q1 FY2016 results | 1.45 | -1.80 | 6.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +78.7% | +50.8pp | +49.5% | ✗ |
+| 2015-11-06 | $104.87 | Parker-Hannifin Corporation, Q1 FY2016 results | 1.45 | -1.80 | 6.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +80.3% | +52.7pp | +50.4% | ✗ |
+| 2015-11-13 | $99.85 | Parker-Hannifin Corporation, Q1 FY2016 results | 1.45 | -1.70 | 4.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +86.7% | +54.7pp | +59.0% | ✗ |
+| 2015-11-20 | $103.73 | Parker-Hannifin Corporation, Q1 FY2016 results | 1.45 | -1.78 | 6.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +81.3% | +53.5pp | +53.9% | ✗ |
+| 2015-11-27 | $103.70 | Parker-Hannifin Corporation, Q1 FY2016 results | 1.45 | -1.78 | 6.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.2% | +53.7pp | +54.6% | ✗ |
+| 2015-12-04 | $102.44 | Parker-Hannifin Corporation, Q1 FY2016 results | 1.45 | -1.76 | 5.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +86.5% | +56.1pp | +57.4% | ✗ |
+| 2015-12-11 | $95.56 | Parker-Hannifin Corporation, Q1 FY2016 results | 1.45 | -1.60 | 3.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +106.3% | +69.8pp | +69.7% | ✗ |
+| 2015-12-18 | $93.62 | Parker-Hannifin Corporation, Q1 FY2016 results | 1.45 | -1.54 | 3.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +117.1% | +78.4pp | +74.4% | ✗ |
+| 2015-12-24 | $99.85 | Parker-Hannifin Corporation, Q1 FY2016 results | 1.45 | -1.70 | 4.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +104.7% | +70.1pp | +64.5% | ✗ |
+| 2015-12-31 | $96.98 | Parker-Hannifin Corporation, Q1 FY2016 results | 1.45 | -1.63 | 3.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +111.1% | +75.6pp | +70.3% | ✗ |
+| 2016-01-08 | $90.55 | Parker-Hannifin Corporation, Q1 FY2016 results | 1.45 | -1.43 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +132.7% | +85.1pp | +83.6% | ✗ |
+| 2016-01-15 | $87.99 | Parker-Hannifin Corporation, Q1 FY2016 results | 1.45 | -1.34 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +144.6% | +91.6pp | +90.2% | ✗ |
+| 2016-01-22 | $89.82 | Parker-Hannifin Corporation, Q1 FY2016 results | 1.45 | -1.41 | 2.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +139.8% | +86.5pp | +87.7% | ✗ |
+| 2016-01-27 | $91.69 | Parker-Hannifin Corporation, Q2 FY2016 results | 1.45 | -1.49 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +134.3% | +77.0pp | +85.1% | ✗ |
+| 2016-02-05 | $101.51 | Parker-Hannifin Corporation, Q2 FY2016 results | 1.45 | -1.74 | 5.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +84.4% | +39.0pp | +68.2% | ✗ |
+| 2016-02-12 | $97.25 | Parker-Hannifin Corporation, Q2 FY2016 results | 1.45 | -1.64 | 3.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +91.4% | +44.3pp | +76.2% | ✗ |
+| 2016-02-19 | $99.89 | Parker-Hannifin Corporation, Q2 FY2016 results | 1.45 | -1.71 | 4.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +88.6% | +41.5pp | +72.1% | ✗ |
+| 2016-02-26 | $102.21 | Parker-Hannifin Corporation, Q2 FY2016 results | 1.45 | -1.75 | 5.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +86.6% | +39.4pp | +68.7% | ✗ |
+| 2016-03-04 | $106.36 | Parker-Hannifin Corporation, Q2 FY2016 results | 1.45 | -1.83 | 8.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +69.9% | +31.0pp | +62.5% | ✗ |
+| 2016-03-11 | $108.40 | Parker-Hannifin Corporation, Q2 FY2016 results | 1.45 | -1.85 | 9.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +76.9% | +34.8pp | +59.8% | ✗ |
+| 2016-03-18 | $112.38 | Parker-Hannifin Corporation, Q2 FY2016 results | 1.45 | -1.90 | 16.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.2% | +28.4pp | +54.6% | ✗ |
+| 2016-03-24 | $110.95 | Parker-Hannifin Corporation, Q2 FY2016 results | 1.45 | -1.88 | 12.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.2% | +25.5pp | +56.9% | ✗ |
+| 2016-04-01 | $111.82 | Parker-Hannifin Corporation, Q2 FY2016 results | 1.45 | -1.89 | 14.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.6% | +25.9pp | +55.9% | ✗ |
+| 2016-04-08 | $109.91 | Parker-Hannifin Corporation, Q2 FY2016 results | 1.45 | -1.86 | 10.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.1% | +25.5pp | +58.8% | ✗ |
+| 2016-04-15 | $113.72 | Parker-Hannifin Corporation, Q2 FY2016 results | 1.45 | -1.91 | 21.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.2% | +24.1pp | +53.7% | ✗ |
+| 2016-04-22 | $114.01 | Parker-Hannifin Corporation, Q2 FY2016 results | 1.45 | -1.92 | 23.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.3% | +27.2pp | +53.6% | ✗ |
+| 2016-04-27 | $116.92 | Parker-Hannifin Corporation, Q3 FY2016 results | 1.45 | -1.91 | 23.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.0% | +13.2pp | +49.8% | ✗ |
+| 2016-05-06 | $112.59 | Parker-Hannifin Corporation, Q3 FY2016 results | 1.45 | -1.85 | 10.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.9% | +22.0pp | +55.8% | ✗ |
+| 2016-05-13 | $109.77 | Parker-Hannifin Corporation, Q3 FY2016 results | 1.45 | -1.81 | 7.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +64.4% | +26.5pp | +60.1% | ✗ |
+| 2016-05-20 | $109.47 | Parker-Hannifin Corporation, Q3 FY2016 results | 1.45 | -1.81 | 7.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +68.5% | +31.8pp | +60.9% | ✗ |
+| 2016-05-27 | $113.98 | Parker-Hannifin Corporation, Q3 FY2016 results | 1.45 | -1.87 | 11.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +60.1% | +26.2pp | +54.9% | ✗ |
+| 2016-06-03 | $116.00 | Parker-Hannifin Corporation, Q3 FY2016 results | 1.45 | -1.89 | 15.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.5% | +18.9pp | +52.4% | ✗ |
+| 2016-06-10 | $112.70 | Parker-Hannifin Corporation, Q3 FY2016 results | 1.45 | -1.85 | 9.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.7% | +22.8pp | +57.2% | ✗ |
+| 2016-06-17 | $112.18 | Parker-Hannifin Corporation, Q3 FY2016 results | 1.45 | -1.84 | 9.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.1% | +18.3pp | +58.1% | ✗ |
+| 2016-06-24 | $105.91 | Parker-Hannifin Corporation, Q3 FY2016 results | 1.45 | -1.74 | 5.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.6% | +13.7pp | +67.5% | ✗ |
+| 2016-07-01 | $109.34 | Parker-Hannifin Corporation, Q3 FY2016 results | 1.45 | -1.80 | 6.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.4% | +13.6pp | +62.2% | ✗ |
+| 2016-07-08 | $111.33 | Parker-Hannifin Corporation, Q3 FY2016 results | 1.45 | -1.82 | 7.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.6% | +11.6pp | +59.3% | ✗ |
+| 2016-07-15 | $113.68 | Parker-Hannifin Corporation, Q3 FY2016 results | 1.45 | -1.86 | 9.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.8% | +12.8pp | +55.9% | ✗ |
+| 2016-07-22 | $113.14 | Parker-Hannifin Corporation, Q3 FY2016 results | 1.45 | -1.85 | 9.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.2% | +16.0pp | +56.6% | ✗ |
+| 2016-07-29 | $114.19 | Parker-Hannifin Corporation, Q3 FY2016 results | 1.45 | -1.86 | 10.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.6% | +14.6pp | +55.1% | ✗ |
+| 2016-08-05 | $121.11 | Parker-Hannifin Corporation, Q4 and full-year FY2016 results | 1.60 | -1.55 | 14.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.8% | +12.5pp | +46.3% | ✗ |
+| 2016-08-12 | $122.81 | Parker-Hannifin Corporation, Q4 and full-year FY2016 results | 1.60 | -1.57 | 19.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.1% | +7.1pp | +44.5% | ✗ |
+| 2016-08-19 | $124.37 | Parker-Hannifin Corporation, Q4 and full-year FY2016 results | 1.60 | -1.59 | 27.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.6% | +5.8pp | +42.8% | ✗ |
+| 2016-08-26 | $123.24 | Parker-Hannifin Corporation, Q4 and full-year FY2016 results | 1.60 | -1.58 | 21.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.0% | +6.3pp | +44.4% | ✗ |
+| 2016-09-02 | $123.51 | Parker-Hannifin Corporation, Q4 and full-year FY2016 results | 1.60 | -1.58 | 22.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.6% | +9.3pp | +44.3% | ✗ |
+| 2016-09-09 | $120.78 | Parker-Hannifin Corporation, Q4 and full-year FY2016 results | 1.60 | -1.54 | 13.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.7% | +12.3pp | +47.8% | ✗ |
+| 2016-09-16 | $121.52 | Parker-Hannifin Corporation, Q4 and full-year FY2016 results | 1.60 | -1.55 | 15.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.5% | +18.2pp | +47.1% | ✗ |
+| 2016-09-23 | $121.93 | Parker-Hannifin Corporation, Q4 and full-year FY2016 results | 1.60 | -1.55 | 16.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +60.8% | +21.0pp | +46.9% | ✗ |
+| 2016-09-30 | $125.53 | Parker-Hannifin Corporation, Q4 and full-year FY2016 results | 1.60 | -1.59 | 29.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.9% | +11.9pp | +42.8% | ✗ |
+| 2016-10-07 | $124.66 | Parker-Hannifin Corporation, Q4 and full-year FY2016 results | 1.60 | -1.58 | 23.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.7% | +12.3pp | +43.9% | ✗ |
+| 2016-10-14 | $124.54 | Parker-Hannifin Corporation, Q4 and full-year FY2016 results | 1.60 | -1.58 | 22.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.7% | +4.6pp | +44.0% | ✗ |
+| 2016-10-21 | $123.20 | Parker-Hannifin Corporation, Q1 FY2017 results | 1.45 | -1.71 | 17.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.6% | -1.1pp | +45.2% | ✗ |
+| 2016-10-28 | $121.96 | Parker-Hannifin Corporation, Q1 FY2017 results | 1.45 | -1.70 | 14.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.7% | -5.7pp | +46.1% | ✓ |
+| 2016-11-04 | $120.55 | Parker-Hannifin Corporation, Q1 FY2017 results | 1.45 | -1.67 | 11.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.6% | +3.5pp | +47.3% | ✗ |
+| 2016-11-11 | $138.74 | Parker-Hannifin Corporation, Q1 FY2017 results | 1.45 | -1.99 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.6% | -8.2pp | +27.8% | ✓ |
+| 2016-11-18 | $136.08 | Parker-Hannifin Corporation, Q1 FY2017 results | 1.45 | -1.96 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.0% | +0.2pp | +30.1% | ✗ |
+| 2016-11-25 | $139.04 | Parker-Hannifin Corporation, Q1 FY2017 results | 1.45 | -1.99 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.6% | -1.6pp | +27.1% | ✓ |
+| 2016-12-02 | $141.90 | Parker-Hannifin Corporation, Q1 FY2017 results | 1.45 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.2% | -4.8pp | +24.3% | ✓ |
+| 2016-12-09 | $142.51 | Parker-Hannifin Corporation, Q1 FY2017 results | 1.45 | -2.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.1% | -6.6pp | +23.5% | ✓ |
+| 2016-12-16 | $142.75 | Parker-Hannifin Corporation, Q1 FY2017 results | 1.45 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.7% | -9.8pp | +22.7% | ✓ |
+| 2016-12-23 | $142.74 | Parker-Hannifin Corporation, Q1 FY2017 results | 1.45 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.9% | -5.1pp | +22.0% | ✓ |
+| 2016-12-30 | $140.00 | Parker-Hannifin Corporation, Q1 FY2017 results | 1.45 | -1.99 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.9% | -5.4pp | +23.8% | ✓ |
+| 2017-01-06 | $141.49 | Parker-Hannifin Corporation, Q1 FY2017 results | 1.45 | -2.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.9% | -4.5pp | +21.9% | ✓ |
+| 2017-01-13 | $146.25 | Parker-Hannifin Corporation, Q1 FY2017 results | 1.45 | -2.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.8% | -6.6pp | +17.2% | ✓ |
+| 2017-01-20 | $142.52 | Parker-Hannifin Corporation, Q1 FY2017 results | 1.45 | -2.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.9% | -4.0pp | +19.7% | ✓ |
+| 2017-01-27 | $149.27 | Parker-Hannifin Corporation, Q1 FY2017 results | 1.45 | -2.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.6% | -8.8pp | +13.6% | ✓ |
+| 2017-02-03 | $150.21 | Parker-Hannifin Corporation, Q2 FY2017 results | 2.15 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.2% | -8.9pp | +12.4% | ✓ |
+| 2017-02-10 | $150.25 | Parker-Hannifin Corporation, Q2 FY2017 results | 2.15 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.7% | -9.4pp | +12.2% | ✓ |
+| 2017-02-17 | $153.89 | Parker-Hannifin Corporation, Q2 FY2017 results | 2.15 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.5% | -5.7pp | +9.4% | ✓ |
+| 2017-02-24 | $155.04 | Parker-Hannifin Corporation, Q2 FY2017 results | 2.15 | -1.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.0% | -5.1pp | +8.5% | ✓ |
+| 2017-03-03 | $157.06 | Parker-Hannifin Corporation, Q2 FY2017 results | 2.15 | -1.36 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.7% | -6.1pp | +7.0% | ✓ |
+| 2017-03-10 | $157.32 | Parker-Hannifin Corporation, Q2 FY2017 results | 2.15 | -1.36 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.1% | -8.6pp | +6.7% | ✓ |
+| 2017-03-17 | $159.10 | Parker-Hannifin Corporation, Q2 FY2017 results | 2.15 | -1.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.9% | -12.0pp | +5.4% | ✓ |
+| 2017-03-24 | $156.69 | Parker-Hannifin Corporation, Q2 FY2017 results | 2.15 | -1.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.9% | -15.8pp | +6.9% | ✓ |
+| 2017-03-31 | $160.32 | Parker-Hannifin Corporation, Q2 FY2017 results | 2.15 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.6% | -13.5pp | +4.5% | ✓ |
+| 2017-04-07 | $161.02 | Parker-Hannifin Corporation, Q2 FY2017 results | 2.15 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.4% | -9.6pp | +4.2% | ✓ |
+| 2017-04-13 | $153.59 | Parker-Hannifin Corporation, Q2 FY2017 results | 2.15 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.5% | -2.6pp | +9.4% | ✓ |
+| 2017-04-21 | $156.31 | Parker-Hannifin Corporation, Q2 FY2017 results | 2.15 | -1.34 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.1% | -2.8pp | +7.6% | ✓ |
+| 2017-04-28 | $160.80 | Parker-Hannifin Corporation, Q3 FY2017 results | 2.50 | -0.76 | 10.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.3% | -10.1pp | +4.8% | ✓ |
+| 2017-05-05 | $159.20 | Parker-Hannifin Corporation, Q3 FY2017 results | 2.50 | -0.74 | 9.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.5% | -10.3pp | +6.0% | ✓ |
+| 2017-05-12 | $156.68 | Parker-Hannifin Corporation, Q3 FY2017 results | 2.50 | -0.60 | 7.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.6% | -10.2pp | +7.7% | ✓ |
+| 2017-05-19 | $157.21 | Parker-Hannifin Corporation, Q3 FY2017 results | 2.50 | -0.70 | 7.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.0% | -16.2pp | +7.3% | ✓ |
+| 2017-05-26 | $159.26 | Parker-Hannifin Corporation, Q3 FY2017 results | 2.50 | -0.73 | 8.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.1% | -18.1pp | +5.7% | ✓ |
+| 2017-06-02 | $160.24 | Parker-Hannifin Corporation, Q3 FY2017 results | 2.50 | -0.74 | 9.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.3% | -18.1pp | +4.8% | ✓ |
+| 2017-06-09 | $157.04 | Parker-Hannifin Corporation, Q3 FY2017 results | 2.50 | -0.70 | 7.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.2% | -13.2pp | +6.8% | ✓ |
+| 2017-06-16 | $162.61 | Parker-Hannifin Corporation, Q3 FY2017 results | 2.50 | -0.76 | 11.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.6% | -18.3pp | +3.1% | ✓ |
+| 2017-06-23 | $159.63 | Parker-Hannifin Corporation, Q3 FY2017 results | 2.50 | -0.72 | 8.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.8% | -14.3pp | +5.1% | ✓ |
+| 2017-06-30 | $159.82 | Parker-Hannifin Corporation, Q3 FY2017 results | 2.50 | -0.72 | 8.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.1% | -15.4pp | +5.1% | ✓ |
+| 2017-07-07 | $160.90 | Parker-Hannifin Corporation, Q3 FY2017 results | 2.50 | -0.74 | 9.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.2% | -20.3pp | +4.5% | ✓ |
+| 2017-07-14 | $165.06 | Parker-Hannifin Corporation, Q3 FY2017 results | 2.50 | -0.78 | 13.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.0% | -20.6pp | +1.9% | ✓ |
+| 2017-07-21 | $164.54 | Parker-Hannifin Corporation, Q3 FY2017 results | 2.50 | -0.77 | 13.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.7% | -17.9pp | +2.4% | ✓ |
+| 2017-07-28 | $164.75 | Parker-Hannifin Corporation, Q3 FY2017 results | 2.50 | -0.78 | 13.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.7% | -16.8pp | +2.4% | ✓ |
+| 2017-08-04 | $164.22 | Parker-Hannifin Corporation, Q4 and full-year FY2017 results | 2.85 | +0.00 | 3.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.5% | -16.0pp | +2.8% | ✓ |
+| 2017-08-11 | $157.02 | Parker-Hannifin Corporation, Q4 and full-year FY2017 results | 2.85 | +0.16 | 2.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.5% | -15.2pp | +7.4% | ✓ |
+| 2017-08-18 | $155.15 | Parker-Hannifin Corporation, Q4 and full-year FY2017 results | 2.85 | +0.21 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.1% | -15.2pp | +8.6% | ✓ |
+| 2017-08-25 | $157.30 | Parker-Hannifin Corporation, Q4 and full-year FY2017 results | 2.85 | +0.16 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +3.8% | -16.9pp | +7.0% | ✓ |
+| 2017-09-01 | $162.83 | Parker-Hannifin Corporation, Q4 and full-year FY2017 results | 2.85 | +0.03 | 3.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.6% | -16.6pp | +3.2% | ✓ |
+| 2017-09-08 | $161.33 | Parker-Hannifin Corporation, Q4 and full-year FY2017 results | 2.85 | +0.06 | 2.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.3% | -13.7pp | +4.1% | ✓ |
+| 2017-09-15 | $169.69 | Parker-Hannifin Corporation, Q4 and full-year FY2017 results | 2.85 | -0.07 | 3.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.0% | -13.5pp | -1.1% | ✓ |
+| 2017-09-22 | $177.11 | Parker-Hannifin Corporation, Q4 and full-year FY2017 results | 2.85 | -0.18 | 4.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.4% | -20.4pp | -5.3% | ✓ |
+| 2017-09-29 | $175.02 | Parker-Hannifin Corporation, Q4 and full-year FY2017 results | 2.85 | -0.15 | 4.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.6% | -15.2pp | -4.3% | ✓ |
+| 2017-10-06 | $177.18 | Parker-Hannifin Corporation, Q4 and full-year FY2017 results | 2.85 | -0.17 | 4.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.1% | -17.8pp | -5.6% | ✓ |
+| 2017-10-13 | $180.40 | Parker-Hannifin Corporation, Q4 and full-year FY2017 results | 2.85 | -0.21 | 5.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.0% | -17.3pp | -7.3% | ✓ |
+| 2017-10-20 | $184.50 | Parker-Hannifin Corporation, Q4 and full-year FY2017 results | 2.85 | -0.25 | 6.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.3% | -16.6pp | -9.1% | ✓ |
+| 2017-10-27 | $183.88 | Parker-Hannifin Corporation, Q4 and full-year FY2017 results | 2.85 | -0.24 | 6.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.0% | -14.1pp | -8.4% | ✓ |
+| 2017-11-03 | $185.38 | Parker-Hannifin Corporation, Q1 FY2018 results | 3.05 | +0.21 | 2.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.0% | -13.5pp | -8.7% | ✓ |
+| 2017-11-10 | $182.23 | Parker-Hannifin Corporation, Q1 FY2018 results | 3.05 | +0.28 | 2.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +13.0% | -10.8pp | -6.8% | ✓ |
+| 2017-11-17 | $182.34 | Parker-Hannifin Corporation, Q1 FY2018 results | 3.05 | +0.27 | 2.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.3% | -13.7pp | -6.6% | ✓ |
+| 2017-11-24 | $183.28 | Parker-Hannifin Corporation, Q1 FY2018 results | 3.05 | +0.26 | 2.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.4% | -12.0pp | -6.7% | ✓ |
+| 2017-12-01 | $187.05 | Parker-Hannifin Corporation, Q1 FY2018 results | 3.05 | +0.19 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.7% | -13.2pp | -8.3% | ✓ |
+| 2017-12-08 | $192.98 | Parker-Hannifin Corporation, Q1 FY2018 results | 3.05 | +0.10 | 3.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.2% | -14.4pp | -10.8% | ✓ |
+| 2017-12-15 | $194.26 | Parker-Hannifin Corporation, Q1 FY2018 results | 3.05 | +0.09 | 3.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.6% | -12.9pp | -10.9% | ✓ |
+| 2017-12-22 | $199.25 | Parker-Hannifin Corporation, Q1 FY2018 results | 3.05 | +0.02 | 4.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.0% | -16.9pp | -12.5% | ✓ |
+| 2017-12-29 | $199.58 | Parker-Hannifin Corporation, Q1 FY2018 results | 3.05 | +0.02 | 4.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.9% | -18.1pp | -12.2% | ✓ |
