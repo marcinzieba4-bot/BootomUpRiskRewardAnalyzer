@@ -6519,6 +6519,18 @@
     "first_seen": "2019-12-18",
     "approx": true,
     "note": "The buyer of Devon's Barnett Shale assets, a Banpu company; Devon's 8-K of 2019-12-18 (DVN 2018-2021), accepted after the close: the first of the Devon filings of 2018-2021 read that names it; other issuers' filings not searched; no DVN model before 2019-12-20 contains it"
+   },
+   {
+    "term": "Coterra Energy",
+    "first_seen": "2021-09-29",
+    "approx": true,
+    "note": "The producer Devon merged with in 2026, Cabot Oil & Gas until EDGAR's change of name of 2021-09-29 (CIK 858470, submissions index); Devon's first filing read that names it is its 8-K of 2026-02-02 (DVN 2022-2026); no DVN model before 2026-02-06 contains it"
+   },
+   {
+    "term": "Solitude Pipeline",
+    "first_seen": "2026-11-05",
+    "approx": true,
+    "note": "A gas pipeline system Devon bought a quarter of; Devon's 8-K of 2026-11-05 (DVN 2022-2026), accepted after the close: the first of the Devon filings of 2022-2026 read that names it; other issuers' filings not searched; no DVN model before 2026-11-06 contains it"
    }
   ]
  }

@@ -43,13 +43,18 @@ basis that filing reports. FY2017 fails the test on the FY2017 10-K, passes on t
 and FY11's again from the Q4 2019 print. The kind is DURABLE from the FY2017 10-K, which no longer calls prices cyclical. EV (2020-01-01) and CRYPTO
 (2020-10-21) are read as out of scope, on each 10-K's words. The dividend rate is the fixed one: special and variable dividends are text.
 
+2022-2026 (retro/README.md, "DVN 2022-2026"; decided before any model of those years was built or scored): FY2011 leaves the ten years with the FY2021
+10-K; FY2021 and every later year pass the one-off test, so the current-FY EPS is the last full year's on every date and no gap is left. FY2021 is the only
+usable year until the FY2022 10-K (the bounds rule). GENAI (2022-11-30) and GLP1 (2023-08-08) are read as out of scope, on each 10-K's words. Grayson Mill,
+Coterra and the other deals are text until a print's figures include them.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
 
 Output goes to staging/retrospective/DVN until the series is added to the archive (--out archive/retrospective/DVN).
 
 Usage
-  python3 retro/build_dvn.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31, 2014-01-01 2017-12-31, 2018-01-01 2021-12-31
+  python3 retro/build_dvn.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31, 2014-01-01 2017-12-31, 2018-01-01 2021-12-31, 2022-01-01 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DVN/<AS_OF>
 """
 import argparse
@@ -299,7 +304,7 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     live_k = [k for _, k, _ in live]
-    assert live_k and live_k == ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"][:len(live_k)], \
+    assert live_k and live_k == ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"][:len(live_k)], \
         (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
     why = h["why"]
     if len(live) > 1:                              # from CLOUD's 2012-10-30: every live theme with its registered scope (NEM and FCX 2010-2013)
