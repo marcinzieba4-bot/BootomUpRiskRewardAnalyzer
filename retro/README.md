@@ -79810,6 +79810,8 @@ Judgement calls that could carry hindsight:
 - the five signals, which decide much of this range (154 classes at XBULL, 48 at BEAR), chosen in the 2008-2009 session;
 - the ten-year window (44 classes on five years); the 8-Ks searched rather than read; the December dividends from the 10-Ks.
 
+The hindsight results are in `staging/retrospective/ECL/FINDINGS.md`: hypotheses, never inputs.
+
 <!-- end of ECL -->
 
 ## BAS (BASF SE): the hundred-and-seventeenth ticker, in staging
