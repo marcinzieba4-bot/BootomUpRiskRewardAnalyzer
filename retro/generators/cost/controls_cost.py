@@ -4,11 +4,14 @@ changes, and whether the first weekly date on or after it does. In memory; nothi
 
     python3 retro/generators/cost/controls_cost.py [START END]      # default 2008-01-01 2009-12-31; then 2010-01-04 2013-12-31, 2014-01-06 2017-12-31
 """
-import contextlib, copy, io, json, multiprocessing, os, shutil, sys, tempfile
+import contextlib, copy, functools, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 sys.path.insert(0, os.path.join(REPO, "retro"))
 import build_cost as B  # noqa: E402
 from build_acn import load_series, weekly_dates  # noqa: E402
+
+B.fiscal_year = functools.lru_cache(None)(B.fiscal_year)          # pure functions, cached for speed
+B.retro_tool.chart = functools.lru_cache(None)(B.retro_tool.chart)
 
 START, END = sys.argv[1:3] if len(sys.argv) > 2 else ("2008-01-01", "2009-12-31")
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))

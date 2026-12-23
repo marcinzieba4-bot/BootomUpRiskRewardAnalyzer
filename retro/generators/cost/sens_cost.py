@@ -6,13 +6,16 @@ and classify offline with retro_tool's own classifier. No outcome is read.
 
 From 2010 on, and again from 2014 on, the list is the later range's own; PART of PARTS (1 2, then 2 2) runs a share of it, so that no run is long.
 """
-import collections, contextlib, copy, io, json, multiprocessing, os, re, runpy, shutil, sys, types
+import collections, contextlib, copy, functools, io, json, multiprocessing, os, re, runpy, shutil, sys, types
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 OUT = sys.argv[1]
 sys.path.insert(0, os.path.join(REPO, "retro"))
 import build_cost as B  # noqa: E402
 import retro_tool as T  # noqa: E402
 from build_acn import load_series, weekly_dates  # noqa: E402
+
+T.chart = functools.lru_cache(None)(T.chart)          # pure functions, cached for speed
+B.fiscal_year = functools.lru_cache(None)(B.fiscal_year)
 
 START, END = sys.argv[2:4] if len(sys.argv) > 3 else ("2008-01-01", "2009-12-31")
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
@@ -32,6 +35,7 @@ def module(*pairs):
     m = types.ModuleType("variant")
     m.__file__ = B.__file__
     exec(compile(src, B.__file__, "exec"), m.__dict__)
+    m.fiscal_year = functools.lru_cache(None)(m.fiscal_year)
     return m
 
 
