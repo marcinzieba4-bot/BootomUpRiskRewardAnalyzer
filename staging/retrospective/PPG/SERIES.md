@@ -318,3 +318,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $186.62 | - | 3.25 | +0.38 | 15.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.1% | -8.5pp | +16.0% | ✓ |
 | 2013-12-27 | $187.78 | - | 3.25 | +0.37 | 17.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.8% | -6.4pp | +15.0% | ✓ |
 | 2013-12-31 | $189.66 | - | 3.25 | +0.36 | 21.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.1% | -7.8pp | +13.7% | ✓ |
+| 2014-01-03 | $189.41 | - | 3.25 | +0.36 | 20.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.2% | -8.6pp | +13.8% | ✓ |
+| 2014-01-10 | $190.58 | - | 3.25 | +0.37 | 16.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.0% | -6.6pp | +12.7% | ✓ |
+| 2014-01-17 | $189.48 | - | 3.20 | +0.72 | 5.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.1% | -6.8pp | +13.0% | ✓ |
+| 2014-01-24 | $181.60 | - | 3.20 | +0.81 | 4.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.6% | -5.4pp | +17.5% | ✓ |
+| 2014-01-31 | $182.36 | - | 3.20 | +0.81 | 4.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.3% | -5.9pp | +16.6% | ✓ |
+| 2014-02-07 | $182.54 | - | 3.20 | +0.80 | 4.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.7% | -4.3pp | +16.0% | ✓ |
+| 2014-02-14 | $188.90 | - | 3.20 | +0.74 | 5.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +0.1% | -5.7pp | +11.6% | ✓ |
+| 2014-02-21 | $189.87 | - | 3.20 | +0.75 | 4.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +3.7% | -5.1pp | +10.6% | ✓ |
+| 2014-02-28 | $197.82 | - | 3.20 | +0.68 | 6.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +2.1% | -7.0pp | +5.8% | ✓ |
+| 2014-03-07 | $200.07 | - | 3.20 | +0.67 | 7.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.1% | -4.7pp | +4.2% | ✓ |
+| 2014-03-14 | $194.58 | - | 3.20 | +0.72 | 5.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +10.5% | -3.5pp | +6.9% | ✓ |
+| 2014-03-21 | $195.12 | - | 3.20 | +0.72 | 5.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.5% | +0.1pp | +6.5% | ✗ |
+| 2014-03-28 | $190.81 | - | 3.20 | +0.75 | 4.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.6% | +3.6pp | +8.8% | ✗ |
+| 2014-04-04 | $197.76 | - | 3.20 | +0.70 | 5.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.3% | +1.2pp | +5.0% | ✗ |
+| 2014-04-11 | $187.82 | - | 3.20 | +0.79 | 4.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.9% | +4.9pp | +10.6% | ✗ |
+| 2014-04-17 | $199.46 | - | 3.25 | +0.80 | 4.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.4% | +2.5pp | +4.1% | ✗ |
+| 2014-04-25 | $192.98 | - | 3.25 | +0.85 | 3.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.6% | +3.2pp | +7.6% | ✗ |
+| 2014-05-02 | $195.18 | - | 3.25 | +0.84 | 3.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.8% | +1.9pp | +6.4% | ✗ |
+| 2014-05-09 | $196.62 | - | 3.25 | +0.83 | 3.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.2% | -1.8pp | +5.6% | ✓ |
+| 2014-05-16 | $195.36 | - | 3.25 | +0.85 | 3.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +13.6% | -0.7pp | +6.1% | ✓ |
+| 2014-05-23 | $198.86 | - | 3.25 | +0.82 | 3.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +9.9% | -2.2pp | +4.1% | ✓ |
+| 2014-05-30 | $201.61 | - | 3.25 | +0.81 | 3.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +10.6% | -2.8pp | +2.6% | ✓ |
+| 2014-06-06 | $204.93 | - | 3.25 | +0.79 | 3.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.3% | -4.1pp | +0.8% | ✓ |
+| 2014-06-13 | $204.27 | - | 3.25 | +0.79 | 3.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.2% | -3.4pp | +1.0% | ✓ |
+| 2014-06-20 | $204.57 | - | 3.25 | +0.79 | 3.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.8% | -1.6pp | +0.7% | ✓ |
+| 2014-06-27 | $204.05 | - | 3.25 | +0.80 | 3.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.5% | -6.7pp | +0.7% | ✓ |
+| 2014-07-03 | $210.16 | - | 3.25 | +0.76 | 4.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +2.2% | -8.0pp | -2.4% | ✓ |
+| 2014-07-11 | $208.03 | - | 3.25 | +0.78 | 3.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.2% | -7.6pp | -1.6% | ✓ |
+| 2014-07-18 | $209.55 | - | 2.70 | -0.17 | 29.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.0% | -6.7pp | -2.4% | ✓ |
+| 2014-07-25 | $208.87 | - | 2.70 | -0.18 | 26.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.8% | -9.0pp | -2.1% | ✓ |
+| 2014-08-01 | $198.39 | - | 2.70 | -0.09 | 10.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.4% | -8.7pp | +3.0% | ✓ |
+| 2014-08-08 | $200.22 | - | 2.70 | -0.10 | 10.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.3% | -9.9pp | +2.1% | ✓ |
+| 2014-08-15 | $202.27 | - | 2.70 | -0.12 | 12.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.2% | -10.1pp | +1.0% | ✓ |
+| 2014-08-22 | $204.55 | - | 2.70 | -0.13 | 13.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.7% | -8.2pp | -0.1% | ✓ |
+| 2014-08-29 | $205.86 | - | 2.70 | -0.14 | 15.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.4% | -5.6pp | -0.4% | ✓ |
+| 2014-09-05 | $203.96 | - | 2.70 | -0.12 | 12.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.8% | -4.9pp | +0.7% | ✓ |
+| 2014-09-12 | $199.68 | - | 2.70 | -0.08 | 9.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.8% | -7.0pp | +3.0% | ✓ |
+| 2014-09-19 | $202.81 | - | 2.70 | -0.11 | 10.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.5% | -8.0pp | +1.6% | ✓ |
+| 2014-09-26 | $198.45 | - | 2.70 | -0.05 | 8.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.9% | -6.7pp | +4.0% | ✓ |
+| 2014-10-03 | $191.85 | - | 2.70 | +0.00 | 5.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.9% | -3.3pp | +7.9% | ✓ |
+| 2014-10-10 | $183.55 | - | 2.70 | +0.09 | 4.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.4% | -12.5pp | +12.9% | ✓ |
+| 2014-10-17 | $187.25 | - | 2.55 | -0.09 | 4.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.1% | -15.1pp | +10.5% | ✓ |
+| 2014-10-24 | $195.85 | - | 2.55 | -0.18 | 6.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.8% | -15.6pp | +5.5% | ✓ |
+| 2014-10-31 | $203.69 | - | 2.55 | -0.24 | 9.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.0% | -15.6pp | +1.2% | ✓ |
+| 2014-11-07 | $206.90 | - | 2.55 | -0.27 | 11.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.3% | -15.3pp | -0.6% | ✓ |
+| 2014-11-14 | $203.90 | - | 2.55 | -0.24 | 9.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.9% | -13.1pp | +0.8% | ✓ |
+| 2014-11-21 | $215.35 | - | 2.55 | -0.34 | 22.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.9% | -18.6pp | -4.7% | ✓ |
+| 2014-11-28 | $218.82 | - | 2.55 | -0.37 | 32.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.3% | -18.8pp | -6.3% | ✓ |
+| 2014-12-05 | $222.85 | - | 2.55 | -0.39 | 65.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.2% | -21.5pp | -8.2% | ✓ |
+| 2014-12-12 | $219.82 | - | 2.55 | -0.37 | 32.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.5% | -24.4pp | -7.0% | ✓ |
+| 2014-12-19 | $227.90 | - | 2.55 | -0.41 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.9% | -26.4pp | -10.3% | ✓ |
+| 2014-12-26 | $231.59 | - | 2.55 | -0.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.7% | -28.1pp | -11.8% | ✓ |
+| 2015-01-02 | $229.40 | - | 2.55 | -0.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.8% | -27.9pp | -11.0% | ✓ |
+| 2015-01-09 | $226.97 | - | 2.55 | -0.40 | 202.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.5% | -27.6pp | -10.1% | ✓ |
+| 2015-01-16 | $230.38 | - | 2.15 | -0.43 | 7.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.8% | -30.7pp | -11.3% | ✓ |
+| 2015-01-23 | $227.81 | - | 2.15 | -0.41 | 6.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -9.4% | -24.0pp | -10.3% | ✓ |
+| 2015-01-30 | $222.88 | - | 2.15 | -0.36 | 5.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -5.8% | -24.2pp | -8.1% | ✓ |
+| 2015-02-06 | $230.86 | - | 2.15 | -0.43 | 7.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.9% | -26.5pp | -11.2% | ✓ |
+| 2015-02-13 | $236.77 | - | 2.15 | -0.47 | 8.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -12.3% | -27.5pp | -13.3% | ✓ |
+| 2015-02-20 | $236.64 | - | 2.15 | -0.45 | 5.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.9% | -26.3pp | -13.1% | ✓ |
+| 2015-02-27 | $235.38 | - | 2.15 | -0.43 | 5.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.4% | -27.1pp | -12.6% | ✓ |
+| 2015-03-06 | $231.97 | - | 2.15 | -0.30 | 4.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.1% | -28.9pp | -11.2% | ✓ |
+| 2015-03-13 | $227.91 | - | 2.15 | -0.26 | 3.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -7.2% | -27.0pp | -9.6% | ✓ |
+| 2015-03-20 | $229.06 | - | 2.15 | -0.26 | 3.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -5.2% | -21.9pp | -10.1% | ✓ |
+| 2015-03-27 | $222.96 | - | 2.15 | -0.21 | 3.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.1% | -22.0pp | -7.8% | ✓ |
+| 2015-04-02 | $223.58 | - | 2.15 | -0.21 | 3.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -3.3% | -21.8pp | -8.1% | ✓ |
+| 2015-04-10 | $229.50 | - | 2.15 | -0.27 | 3.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -5.2% | -21.4pp | -10.6% | ✓ |
+| 2015-04-17 | $226.61 | - | 2.55 | +0.09 | 3.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.3% | -21.4pp | -9.6% | ✓ |
+| 2015-04-24 | $223.31 | - | 2.55 | +0.13 | 3.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.5% | -16.8pp | -8.4% | ✓ |
+| 2015-05-01 | $224.55 | - | 2.55 | +0.11 | 3.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +0.2% | -17.3pp | -9.0% | ✓ |
+| 2015-05-08 | $229.05 | - | 2.55 | +0.08 | 4.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -2.6% | -20.1pp | -10.8% | ✓ |
+| 2015-05-15 | $231.70 | - | 2.55 | +0.05 | 4.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.1% | -21.4pp | -11.8% | ✓ |
+| 2015-05-22 | $229.19 | - | 2.55 | +0.08 | 3.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.4% | -21.1pp | -10.8% | ✓ |
+| 2015-05-29 | $228.89 | - | 2.55 | +0.08 | 3.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -3.6% | -22.3pp | -10.7% | ✓ |
+| 2015-06-05 | $228.63 | - | 2.55 | +0.09 | 3.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -2.5% | -23.0pp | -10.6% | ✓ |
+| 2015-06-12 | $233.25 | - | 2.55 | -0.07 | 4.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -2.9% | -23.0pp | -12.4% | ✓ |
+| 2015-06-19 | $117.30 | - | 2.55 | -0.08 | 4.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -2.7% | -23.0pp | -12.8% | ✓ |
+| 2015-06-26 | $118.01 | - | 2.55 | -0.09 | 4.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -3.5% | -23.7pp | -13.3% | ✓ |
+| 2015-07-02 | $115.91 | - | 2.55 | +0.06 | 4.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -2.5% | -23.5pp | -11.6% | ✓ |
+| 2015-07-10 | $114.90 | - | 2.55 | +0.08 | 3.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.7% | -21.9pp | -10.7% | ✓ |
+| 2015-07-17 | $111.80 | - | 2.40 | -0.01 | 3.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +3.8% | -16.0pp | -8.2% | ✓ |
+| 2015-07-24 | $103.25 | - | 2.40 | +0.15 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.1% | -17.9pp | -0.6% | ✓ |
+| 2015-07-31 | $108.38 | - | 2.40 | +0.05 | 2.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +0.7% | -20.9pp | -5.3% | ✓ |
+| 2015-08-07 | $103.92 | - | 2.40 | +0.14 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +3.8% | -19.7pp | -1.2% | ✓ |
+| 2015-08-14 | $104.70 | - | 2.40 | +0.12 | 2.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.0% | -21.0pp | -1.9% | ✓ |
+| 2015-08-21 | $97.21 | - | 2.40 | +0.30 | 1.92x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +8.6% | -18.7pp | +5.6% | ✗ |
+| 2015-08-28 | $96.11 | - | 2.40 | +0.32 | 1.85x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +11.7% | -15.6pp | +6.7% | ✗ |
+| 2015-09-04 | $93.31 | - | 2.40 | +0.39 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.5% | -17.9pp | +9.9% | ✗ |
+| 2015-09-11 | $96.72 | - | 2.40 | +0.31 | 1.89x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +12.8% | -18.5pp | +6.0% | ✗ |
+| 2015-09-18 | $93.19 | - | 2.40 | +0.40 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.0% | -14.5pp | +10.1% | ✓ |
+| 2015-09-25 | $88.34 | - | 2.40 | +0.53 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.2% | -6.7pp | +16.3% | ✓ |
+| 2015-10-02 | $92.66 | - | 2.40 | +0.41 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.2% | -10.9pp | +11.0% | ✓ |
+| 2015-10-09 | $95.97 | - | 2.40 | +0.33 | 1.85x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +20.7% | -10.0pp | +7.5% | ✓ |
+| 2015-10-16 | $100.74 | - | 2.55 | +0.34 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +15.5% | -14.6pp | +2.8% | ✓ |
+| 2015-10-23 | $103.99 | - | 2.55 | +0.26 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.5% | -12.4pp | -0.0% | ✓ |
+| 2015-10-30 | $104.26 | - | 2.55 | +0.26 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.5% | -13.5pp | +0.2% | ✓ |
+| 2015-11-06 | $103.00 | - | 2.55 | +0.29 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.7% | -11.9pp | +1.9% | ✓ |
+| 2015-11-13 | $100.83 | - | 2.55 | +0.34 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +16.8% | -15.2pp | +4.5% | ✓ |
+| 2015-11-20 | $104.62 | - | 2.55 | +0.25 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.9% | -14.9pp | +1.0% | ✓ |
+| 2015-11-27 | $106.21 | - | 2.55 | +0.22 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.1% | -16.4pp | -0.2% | ✓ |
+| 2015-12-04 | $105.96 | - | 2.55 | +0.23 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.0% | -16.4pp | +0.4% | ✓ |
+| 2015-12-11 | $98.73 | - | 2.55 | +0.40 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +20.5% | -16.0pp | +8.1% | ✓ |
+| 2015-12-18 | $96.29 | - | 2.55 | +0.46 | 1.87x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +24.0% | -14.8pp | +11.3% | ✓ |
+| 2015-12-24 | $100.39 | - | 2.55 | +0.35 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +19.0% | -15.6pp | +7.1% | ✓ |
+| 2015-12-31 | $98.82 | - | 2.55 | +0.40 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +21.5% | -14.0pp | +9.1% | ✓ |
+| 2016-01-08 | $94.49 | - | 2.55 | +0.51 | 1.76x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.1% | -18.5pp | +14.6% | ✗ |
+| 2016-01-15 | $91.90 | - | 2.55 | +0.58 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +32.1% | -20.8pp | +18.2% | ✗ |
+| 2016-01-22 | $93.16 | - | 2.70 | +1.01 | 1.24x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +28.9% | -24.4pp | +17.0% | ✗ |
+| 2016-01-29 | $95.12 | - | 2.70 | +0.96 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.1% | -22.6pp | +14.9% | ✗ |
+| 2016-02-05 | $92.87 | - | 2.70 | +1.01 | 1.23x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +24.1% | -21.3pp | +18.1% | ✗ |
+| 2016-02-12 | $91.78 | - | 2.70 | +1.04 | 1.19x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +27.7% | -19.4pp | +19.7% | ✗ |
+| 2016-02-19 | $95.63 | - | 2.70 | +0.96 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +25.0% | -22.1pp | +15.2% | ✗ |
+| 2016-02-26 | $98.16 | - | 2.70 | +0.90 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.1% | -24.1pp | +12.5% | ✗ |
+| 2016-03-04 | $102.49 | - | 2.70 | +0.78 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +10.8% | -28.1pp | +7.9% | ✗ |
+| 2016-03-11 | $105.01 | - | 2.70 | +0.72 | 1.80x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +15.2% | -26.9pp | +5.5% | ✗ |
+| 2016-03-18 | $108.90 | - | 2.70 | +0.64 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +8.6% | -30.1pp | +2.0% | ✓ |
+| 2016-03-24 | $108.95 | - | 2.70 | +0.64 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +3.6% | -28.1pp | +2.1% | ✓ |
+| 2016-04-01 | $113.11 | - | 2.70 | +0.55 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.6% | -30.1pp | -1.6% | ✓ |
+| 2016-04-08 | $111.83 | - | 2.70 | +0.57 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +0.8% | -30.8pp | -0.3% | ✓ |
+| 2016-04-15 | $115.35 | - | 2.70 | +0.48 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -1.7% | -33.9pp | -3.3% | ✓ |
+| 2016-04-22 | $113.19 | - | 2.55 | +0.31 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.9% | -32.9pp | -1.4% | ✓ |
+| 2016-04-29 | $110.39 | - | 2.55 | +0.37 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +0.8% | -32.9pp | +1.1% | ✓ |
+| 2016-05-06 | $108.31 | - | 2.55 | +0.42 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +1.0% | -32.9pp | +2.9% | ✓ |
+| 2016-05-13 | $106.70 | - | 2.55 | +0.46 | 1.90x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -2.7% | -40.5pp | +4.5% | ✗ |
+| 2016-05-20 | $106.21 | - | 2.55 | +0.46 | 1.87x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.0% | -34.6pp | +4.9% | ✗ |
+| 2016-05-27 | $108.60 | - | 2.55 | +0.42 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -1.7% | -35.6pp | +2.5% | ✓ |
+| 2016-06-03 | $107.67 | - | 2.55 | +0.44 | 1.96x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -2.1% | -36.7pp | +3.3% | ✗ |
+| 2016-06-10 | $109.24 | - | 2.55 | +0.40 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -1.5% | -38.4pp | +1.7% | ✓ |
+| 2016-06-17 | $108.18 | - | 2.55 | +0.42 | 1.99x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +0.6% | -38.3pp | +2.6% | ✗ |
+| 2016-06-24 | $102.73 | - | 2.55 | +0.56 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +5.9% | -34.0pp | +7.9% | ✗ |
+| 2016-07-01 | $104.52 | - | 2.55 | +0.51 | 1.78x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +2.5% | -31.3pp | +6.0% | ✗ |
+| 2016-07-08 | $106.32 | - | 2.55 | +0.47 | 1.88x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +0.1% | -33.9pp | +4.0% | ✗ |
+| 2016-07-15 | $109.27 | - | 2.55 | +0.41 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -1.7% | -35.7pp | +1.1% | ✓ |
+| 2016-07-22 | $107.65 | - | 2.55 | +0.37 | 1.96x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +0.7% | -32.4pp | +2.5% | ✗ |
+| 2016-07-29 | $104.71 | - | 2.55 | +0.43 | 1.79x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +7.8% | -26.3pp | +5.4% | ✗ |
+| 2016-08-05 | $104.43 | - | 2.55 | +0.44 | 1.77x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +9.5% | -24.9pp | +5.8% | ✗ |
+| 2016-08-12 | $103.99 | - | 2.55 | +0.45 | 1.75x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.7% | -27.3pp | +6.4% | ✗ |
+| 2016-08-19 | $104.73 | - | 2.55 | +0.43 | 1.79x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.8% | -28.0pp | +5.7% | ✗ |
+| 2016-08-26 | $105.75 | - | 2.55 | +0.41 | 1.85x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +7.9% | -28.8pp | +4.8% | ✗ |
+| 2016-09-02 | $107.04 | - | 2.55 | +0.38 | 1.92x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +6.5% | -30.8pp | +3.7% | ✗ |
+| 2016-09-09 | $100.86 | - | 2.55 | +0.53 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.0% | -25.3pp | +10.1% | ✗ |
+| 2016-09-16 | $100.21 | - | 2.55 | +0.54 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.4% | -24.9pp | +11.0% | ✗ |
+| 2016-09-23 | $103.27 | - | 2.55 | +0.46 | 1.71x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +15.7% | -24.0pp | +7.8% | ✗ |
+| 2016-09-30 | $103.36 | - | 2.55 | +0.46 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +8.9% | -30.0pp | +7.8% | ✗ |
+| 2016-10-07 | $93.73 | - | 2.55 | +0.68 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +19.0% | -19.4pp | +18.8% | ✗ |
+| 2016-10-14 | $92.60 | - | 2.55 | +0.70 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +6.4% | -27.6pp | +19.9% | ✗ |
+| 2016-10-21 | $92.38 | - | 2.05 | +0.27 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.5% | -20.2pp | +19.9% | ✗ |
+| 2016-10-28 | $92.87 | - | 2.05 | +0.26 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.5% | -15.0pp | +18.9% | ✓ |
+| 2016-11-04 | $92.81 | - | 2.05 | +0.26 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.9% | -16.1pp | +18.7% | ✗ |
+| 2016-11-11 | $95.77 | - | 2.05 | +0.21 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.2% | -16.7pp | +14.9% | ✗ |
+| 2016-11-18 | $95.19 | - | 2.05 | +0.22 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.3% | -13.4pp | +15.4% | ✓ |
+| 2016-11-25 | $98.13 | - | 2.05 | +0.16 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.0% | -10.3pp | +11.8% | ✓ |
+| 2016-12-02 | $94.58 | - | 2.05 | +0.23 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +19.4% | -10.6pp | +15.8% | ✓ |
+| 2016-12-09 | $99.30 | - | 2.05 | +0.13 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +7.5% | -13.1pp | +10.2% | ✓ |
+| 2016-12-16 | $95.92 | - | 2.05 | +0.21 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +8.1% | -11.4pp | +13.8% | ✓ |
+| 2016-12-23 | $94.69 | - | 2.05 | +0.23 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +5.5% | -5.5pp | +14.8% | ✓ |
+| 2016-12-30 | $94.76 | - | 2.05 | +0.23 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.6% | -4.7pp | +14.4% | ✓ |
+| 2017-01-06 | $95.59 | - | 2.05 | +0.21 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +8.2% | -7.2pp | +13.2% | ✓ |
+| 2017-01-13 | $96.32 | - | 2.05 | +0.20 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +9.4% | -9.0pp | +12.0% | ✓ |
+| 2017-01-20 | $99.00 | - | 2.20 | +0.29 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.1% | -11.8pp | +8.7% | ✓ |
+| 2017-01-27 | $102.02 | - | 2.20 | +0.23 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +4.9% | -15.5pp | +5.2% | ✗ |
+| 2017-02-03 | $100.94 | - | 2.20 | +0.25 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +8.3% | -13.8pp | +6.1% | ✓ |
+| 2017-02-10 | $100.54 | - | 2.20 | +0.26 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +7.8% | -13.3pp | +6.3% | ✓ |
+| 2017-02-17 | $102.37 | - | 2.20 | +0.43 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +9.7% | -12.5pp | +4.3% | ✓ |
+| 2017-02-24 | $103.31 | - | 2.20 | +0.41 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +11.4% | -10.7pp | +3.2% | ✓ |
+| 2017-03-03 | $102.06 | - | 2.20 | +0.43 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +14.1% | -7.7pp | +4.5% | ✓ |
+| 2017-03-10 | $102.09 | - | 2.20 | +0.43 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +11.0% | -8.7pp | +4.4% | ✓ |
+| 2017-03-17 | $104.49 | - | 2.20 | +0.38 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +8.8% | -14.2pp | +1.9% | ✓ |
+| 2017-03-24 | $103.79 | - | 2.20 | +0.39 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +6.3% | -17.4pp | +2.5% | ✗ |
+| 2017-03-31 | $105.08 | - | 2.20 | +0.36 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.9% | -13.2pp | +1.3% | ✓ |
+| 2017-04-07 | $106.05 | - | 2.20 | +0.35 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +11.8% | -15.2pp | +0.4% | ✗ |
+| 2017-04-13 | $104.42 | - | 2.20 | +0.38 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.2% | -14.9pp | +2.1% | ✓ |
+| 2017-04-21 | $105.94 | - | 2.15 | +0.34 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.6% | -11.4pp | +0.7% | ✓ |
+| 2017-04-28 | $109.84 | - | 2.15 | +0.26 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.6% | -16.9pp | -2.7% | ✗ |
+| 2017-05-05 | $110.56 | - | 2.15 | +0.25 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +9.7% | -17.2pp | -3.1% | ✗ |
+| 2017-05-12 | $107.12 | - | 2.15 | +0.32 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +8.3% | -16.5pp | +0.1% | ✗ |
+| 2017-05-19 | $106.73 | - | 2.15 | +0.33 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +8.2% | -16.0pp | +0.6% | ✗ |
+| 2017-05-26 | $107.24 | - | 2.15 | +0.32 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +3.9% | -17.2pp | +0.2% | ✗ |
+| 2017-06-02 | $110.42 | - | 2.15 | +0.25 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -1.9% | -18.7pp | -2.6% | ✗ |
+| 2017-06-09 | $109.93 | - | 2.15 | +0.26 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +7.1% | -15.2pp | -2.0% | ✗ |
+| 2017-06-16 | $111.16 | - | 2.15 | +0.23 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +8.2% | -14.7pp | -2.8% | ✓ |
+| 2017-06-23 | $110.68 | - | 2.15 | +0.25 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +8.2% | -16.9pp | -2.2% | ✗ |
+| 2017-06-30 | $109.96 | - | 2.15 | +0.26 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +9.5% | -15.9pp | -1.4% | ✗ |
+| 2017-07-07 | $111.00 | - | 2.15 | +0.23 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +9.6% | -17.9pp | -2.1% | ✗ |
+| 2017-07-14 | $112.80 | - | 2.15 | +0.20 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +7.1% | -19.6pp | -3.4% | ✗ |
+| 2017-07-21 | $106.37 | - | 1.95 | +0.15 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.0% | -10.6pp | +2.6% | ✓ |
+| 2017-07-28 | $106.03 | - | 1.95 | +0.15 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.7% | -11.8pp | +3.2% | ✓ |
+| 2017-08-04 | $105.01 | - | 1.95 | +0.18 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.3% | -10.2pp | +4.3% | ✓ |
+| 2017-08-11 | $100.73 | - | 1.95 | +0.26 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +18.2% | -5.5pp | +8.8% | ✓ |
+| 2017-08-18 | $102.08 | - | 1.95 | +0.24 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +12.2% | -11.1pp | +7.4% | ✓ |
+| 2017-08-25 | $103.72 | - | 1.95 | +0.21 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +6.4% | -14.3pp | +5.7% | ✓ |
+| 2017-09-01 | $104.59 | - | 1.95 | +0.20 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +9.5% | -12.6pp | +4.8% | ✓ |
+| 2017-09-08 | $103.59 | - | 1.95 | +0.21 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +15.4% | -9.7pp | +5.9% | ✓ |
+| 2017-09-15 | $106.30 | - | 1.95 | +0.15 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.9% | -8.6pp | +3.3% | ✓ |
+| 2017-09-22 | $108.76 | - | 1.95 | +0.09 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +13.1% | -10.7pp | +1.0% | ✓ |
+| 2017-09-29 | $108.66 | - | 1.95 | +0.09 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +12.3% | -9.5pp | +1.2% | ✓ |
+| 2017-10-06 | $113.28 | - | 1.95 | -0.01 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.3% | -13.6pp | -2.8% | ✓ |
+| 2017-10-13 | $113.50 | - | 1.95 | -0.01 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +8.3% | -12.0pp | -2.7% | ✓ |
+| 2017-10-20 | $117.76 | - | 2.10 | +0.01 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +8.7% | -11.3pp | -5.9% | ✓ |
+| 2017-10-27 | $117.93 | - | 2.10 | +0.01 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +8.4% | -12.7pp | -5.6% | ✓ |
+| 2017-11-03 | $116.53 | - | 2.10 | +0.04 | 1.71x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +10.9% | -11.6pp | -4.1% | ✓ |
+| 2017-11-10 | $114.67 | - | 2.10 | +0.07 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.8% | -8.0pp | -2.2% | ✓ |
+| 2017-11-17 | $113.83 | - | 2.10 | +0.08 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +17.1% | -7.8pp | -1.1% | ✓ |
+| 2017-11-24 | $116.10 | - | 2.10 | +0.05 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +11.3% | -12.1pp | -2.7% | ✓ |
+| 2017-12-01 | $115.93 | - | 2.10 | +0.05 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.4% | -8.4pp | -2.2% | ✓ |
+| 2017-12-08 | $115.92 | - | 2.10 | +0.05 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +17.7% | -4.9pp | -1.8% | ✓ |
+| 2017-12-15 | $115.09 | - | 2.10 | +0.07 | 1.64x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.9% | -3.6pp | -0.6% | ✓ |
+| 2017-12-22 | $116.19 | - | 2.10 | +0.04 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +17.3% | -6.6pp | -0.9% | ✓ |
+| 2017-12-29 | $116.82 | - | 2.10 | +0.04 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +17.4% | -7.6pp | -1.0% | ✓ |

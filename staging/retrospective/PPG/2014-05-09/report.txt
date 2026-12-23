@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  PPG  ·  PPG Industries, Inc.  ·  $196.62  ·  RETROSPECTIVE as of 2014-05-09
+  Signal: ✕ AVOID   Ratio B: 3.62x   Adj gap: +0.83  [UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2014-05-09; latest print Q1 2014 (Apr 17)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Performance Coatings      $     9.3  $   9.3  $  10.2      +0.0      +0.9
+    no FY13 change (no prior-year figure in that filing)
+  Industrial Coatings       $     6.2  $   6.2  $   6.8      +0.0      +0.6
+    no FY13 change (no prior-year figure in that filing)
+  Glass                     $     1.2  $   1.2  $   1.4      +0.0      +0.2
+    no FY13 change (no prior-year figure in that filing)
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    16.7  $  16.7  $  18.4      +0.0      +1.7
+  FY2014E = FY13 $14.27B × (1 + 17.0%: Q1 2014 net sales growth, applied to the year); split pro rata to FY13 net sales by reportable segment (Q1 2014 release, exhibit 99.2, recast)
+  Q1 2014 (Apr 17): sales $3.64B +17.0%; coatings +18.2%; optical and specialty n/r (no such segment); gross margin 42.49% (+240.2bp);
+  pre-tax margin 10.23% (+247.7bp); EPS $1.97 vs $1.29
+  Segments: coatings segments $2,007M + $1,363M against $1,578M + $1,274M, glass $266M against $256M (the release's segment table); GAAP diluted EPS from continuing operations $1.97 against $1.29; the company's adjusted $1.98 against $1.39 (shown only); from this release the Transitions Optical joint venture and the sunlens business, sold on 2014-03-31, are in discontinued operations in both quarters, and the segments are three: architectural coatings of Europe, the Middle East and Africa report in Performance Coatings and the rest of Optical and Specialty Materials in Industrial Coatings, so optical and specialty sales have no figure of their own
+  FY14: no fiscal-year EPS or sales guide in numbers
+
+  FY2014E EPS check:  $16.7B × 8.6% pre-tax × (1−22.4%) ÷ 0.141B  =  $7.92  (FY2014E: no fiscal-year EPS range, FY13's $8.28 stands)
+  FY2016E BEAR check: $16.7B × 8.6% ÷ 0.135B  =  $8.24  (scenario $1.26)
+  FY2016E BULL check: $18.4B × 9.0% ÷ 0.135B  =  $9.50  (scenario $11.72)
+  Every 1pp of pre-tax margin ≈ $0.92 EPS ≈ $16/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Coatings sales growth              -19.0%   ≥-5.0%    ≥8.0%   ≥17.0%    +18.2%  ★ XBULL  ████
+  Gross margin change               -220.0bp  ≥-110.0bp  ≥-10.0bp  ≥50.0bp  +240.2bp  ★ XBULL  ████
+  Net sales growth                   -16.0%   ≥-5.0%    ≥5.0%    ≥9.0%    +17.0%  ★ XBULL  ████
+  Optical & specialty sales growth   -18.0%   ≥-7.0%    ≥3.0%   ≥18.0%       n/r  ◦ BASE  ██░░
+  Pre-tax margin change             -1620.0bp  ≥-850.0bp  ≥-80.0bp  ≥1000.0bp  +247.7bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.25 / 4.00
+  Market composite:   2.42 / 4.00  (back-solved from $197 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 3.25  →  Gap +0.83  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 net sales +11.8% (coatings +13.3%, optical and specialty materials +5.0%), Performance Coatings 56% of sales; Q1 gross margin 42.49% (+240.2bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 23.7x FY14E vs a 16.9x 10-yr median (82nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY14 sales guide in numbers, Q1 2014 net sales growth +17% vs a 8.0% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY13 year-end cash and cash equivalents $1.12B, FY13 free cash flow $1.29B, dividend $2.44 a year, purchase of treasury stock $1,000M in FY13 (FY2013 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Coatings sales growth               +18.2%    -19.0%  -37.2%  Automotive, industrial and paint volu…
+  Gross margin change               +240.2bp  -220.0bp  -460.2bp  Raw materials and energy outrun prices
+  Net sales growth                    +17.0%    -16.0%  -33.0%  Volumes and currency fall together
+  Optical & specialty sales growth       n/r    -18.0%     n/r  No segment reports it now: BASE
+  Pre-tax margin change             +247.7bp  -1620.0bp  -1867.7bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$79  (model)  /  $18 (defined)
+  Bear probability (proxy model):  3.5%
+
+  KEY TRIGGER: Coatings sales growth went from +14.6% (Q4 2013) to +18.2% (Q1 2014);
+  the bear case needs coatings demand losses that prices
+  and the cost base no longer absorb. Lower volumes in automotive, construction and general industrial markets drive the
+  decline; the bear needs prices, acquisitions and cost cuts to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.28  (FY2014E: no fiscal-year EPS range, FY13's $8.28 stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2004 14.4x, 2005 15.4x, 2006 13.4x, 2007 12.5x, 2008 18.4x, 2009 19.4x, 2010 14.6x, 2011 12.7x, 2012 13.1x, 2013 15.7x, 2014 21.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $116/share
+  Current $197 vs Updated EPP $116:  +70%  ⚠ far above floor — large drawdown room
+  Bear $18 vs Updated EPP $116:  -84%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Coatings sales growth                       -5.0      -23.2   BASE floor (vs +18 now)
+  Gross margin change                       -110.0     -350.2   BASE floor (vs +240 now)
+  Net sales growth                            -5.0      -22.0   BASE floor (vs +17 now)
+  Optical & specialty sales growth            -7.0        n/r   BASE floor (not reported now)
+  Pre-tax margin change                     -850.0    -1097.7   BASE floor (vs +248 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.28 × (1+17.0%)² = $11.33
+  At 16x P/E (conservative):  $181/share
+  + Cumul. dividends (2yr):  +$5.03/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $181  (▼15 from $197)
+  Conservative total return:  -5% over 2yr  = -3%/yr
+
+  17.0% EPS growth is what is left once the premium multiple (23.7x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2016E EPS of $11.97,
+  i.e. 20.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $144.58  –  $201.59  (at 91th pct of range)
+  Annual dividend:      $2.44/share  (yield 1.2%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 1.17
+  1-sigma range (1yr):  $160  –  $234  ($197 ± 19%)
+  2-sigma range (1yr):  $123  –  $271
+  ────────────────────────────────────────────────────────────
+  Bear $18 requires:  ~4.8σ price move  (unusual — requires fundamental break)
+  A coatings and glass company with a 1.2 beta: the stock is +34% off its June
+  low while coatings sales growth went from +14.6% (Q4 2013) to +18.2% (Q1 2014).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.26  14.3x  $     18     3.5%     10.7%    -7.3pp  EPS -61.0%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE       11.72  16.9x  $    198    12.1%     37.5%   -25.4pp  EPS +19.0%/yr (Q1 net sales + margin + buyback); P/E at its 10-yr median
+  BULL       11.72  21.0x  $    246    42.2%     43.6%    -1.3pp  EPS +19.0%/yr (FY04-FY13 CAGR); P/E holds its 75th pct
+  XBULL      30.42  30.7x  $    934    42.2%      8.2%   +34.0pp  EPS +91.7%/yr (best 2-yr run FY04-FY13); P/E at its 90th pct
+
+  Proxy EV (2yr): $523  /  Market EV: $260  /  Current: $197
+  Conservative EV (2yr, ④): $181 + $5.03 divs = $186 total value
+  Downside (→ Bear $18): 90.8%   Upside (→ Bull $246): 25.1%   Ratio B 3.62x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $197 the market needs $260 in two years —
+  above the BULL case. That is a market composite of 2.42 against a model
+  read of 3.25: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.62x     +70%    +0.83  UNDERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.09x     +70%    +1.25  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)   130.16x     +70%    +0.38  MODESTLY UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.10x     +70%    +0.88  UNDERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.24x     +70%    +0.78  UNDERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.62x     +70%    +1.13  UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.62x     +40%    +0.93  UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.62x     +70%    +0.97  UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2014 print (mid-July) — the next read on coatings sales (+18.2% now) and demand
+  (2) Gross margin — +240.2bp in Q1 2014: raw materials and energy against prices, what must hold if coatings volumes do not
+  (3) A numeric FY14 EPS guide — none yet
+  (4) Pre-tax margin — 10.23% in Q1 2014 (+247.7bp): where restructuring, acquisition and asbestos charges land
+  (5) Capital return at 24x — purchase of treasury stock $1,000M in FY13 (FY2013 10-K, statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $116  |  ADD below ~$168  |  TRIM above $246
+════════════════════════════════════════════════════════════════════════
+

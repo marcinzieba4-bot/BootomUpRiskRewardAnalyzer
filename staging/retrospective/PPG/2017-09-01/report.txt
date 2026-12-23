@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  PPG  ·  PPG Industries, Inc.  ·  $104.59  ·  RETROSPECTIVE as of 2017-09-01
+  Signal: ◐ WATCHLIST   Ratio B: 1.25x   Adj gap: +0.20  [FAIRLY VALUED]
+  Point-in-time: 13 sources, latest published 2017-09-01; latest print Q2 2017 (Jul 20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Performance Coatings      $     8.8  $   8.8  $   9.2      +0.0      +0.4
+    -2.1% revenues in FY16
+  Industrial Coatings       $     5.8  $   5.8  $   6.1      +0.0      +0.3
+    +3.9% revenues in FY16
+  Glass                     $     0.5  $   0.5  $   0.5      +0.0      +0.0
+    -8.4% revenues in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    15.1  $  15.1  $  15.8      +0.0      +0.7
+  FY2017E = FY16 $14.75B × (1 + 2.6%: Q2 2017 net sales growth less currency, applied to the year); split pro rata to FY16 net sales by reportable segment (FY2016 10-K, segment note)
+  Q2 2017 (Jul 20): sales $3.81B +0.6%; coatings +0.6%; optical and specialty n/r (no such segment); gross margin 45.30% (-213.8bp);
+  pre-tax margin 17.63% (+97.2bp); EPS $1.95 vs $1.25
+  Segments: coatings segments $2,301M + $1,505M against $2,338M + $1,444M (the release's segment table); GAAP diluted EPS from continuing operations $1.95 against $1.25; the company's adjusted $1.83 against $1.73 (shown only); from this release the former Glass segment is in discontinued operations in both quarters, so the two coatings segments are all of net sales
+  FY17: no fiscal-year EPS or sales guide in numbers
+
+  FY2017E EPS check:  $15.1B × 5.6% pre-tax × (1−29.1%) ÷ 0.259B  =  $2.32  (FY2017E: no fiscal-year EPS range, FY16's $5.82 stands)
+  FY2019E BEAR check: $15.1B × 5.6% ÷ 0.247B  =  $2.43  (scenario $0.88)
+  FY2019E BULL check: $15.8B × 6.0% ÷ 0.247B  =  $2.73  (scenario $6.97)
+  Every 1pp of pre-tax margin ≈ $0.41 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Coatings sales growth              -19.0%   ≥-5.0%    ≥8.0%   ≥17.0%     +0.6%  ◦ BASE  ██░░
+  Gross margin change               -220.0bp  ≥-110.0bp  ≥-10.0bp  ≥50.0bp  -213.8bp  ⚠ BEAR  █░░░
+  Net sales growth                   -16.0%   ≥-5.0%    ≥5.0%    ≥9.0%     +0.6%  ◦ BASE  ██░░
+  Optical & specialty sales growth   -18.0%   ≥-7.0%    ≥3.0%   ≥18.0%       n/r  ◦ BASE  ██░░
+  Pre-tax margin change             -1620.0bp  ≥-850.0bp  ≥-80.0bp  ≥1000.0bp   +97.2bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.95 / 4.00
+  Market composite:   2.02 / 4.00  (back-solved from $105 + 15% hurdle)
+  SCA adjustment:    +0.27  ·  EPP-distance adj +0.00  →  Adj composite 2.22  →  Gap +0.20  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY16 net sales -0.1% (coatings +0.2%), Performance Coatings 58% of sales; Q2 gross margin 45.30% (-213.8bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 18.0x FY17E vs a 21.0x 10-yr median (20th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no FY17 sales guide in numbers, Q2 2017 net sales growth less currency +2.6% vs a 1.8% 9-yr median  (+0.08 × 20%  =  +0.016)
+    +  FY16 year-end cash and cash equivalents $1.82B, FY16 free cash flow $0.84B, dividend $1.60 a year, purchase of treasury stock $1,050M in FY16 (FY2016 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Coatings sales growth                +0.6%    -19.0%  -19.6%  Automotive, industrial and paint volu…
+  Gross margin change               -213.8bp  -220.0bp  -6.2bp  Raw materials and energy outrun prices
+  Net sales growth                     +0.6%    -16.0%  -16.6%  Volumes and currency fall together
+  Optical & specialty sales growth       n/r    -18.0%     n/r  No segment reports it now: BASE
+  Pre-tax margin change              +97.2bp  -1620.0bp  -1717.2bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$56  (model)  /  $15 (defined)
+  Bear probability (proxy model):  20.2%
+
+  KEY TRIGGER: Coatings sales growth went from +2.2% (Q1 2017) to +0.6% (Q2 2017);
+  the bear case needs coatings demand losses that prices
+  and the cost base no longer absorb. Lower volumes in automotive, construction and general industrial markets drive the
+  decline; the bear needs prices, acquisitions and cost cuts to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.82  (FY2017E: no fiscal-year EPS range, FY16's $5.82 stands)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2007 12.7x, 2008 18.4x, 2009 19.4x, 2010 17.9x, 2011 14.1x, 2012 20.2x, 2013 20.2x, 2014 18.6x, 2015 15.6x, 2016 15.3x, 2017 16.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $99/share
+  Current $105 vs Updated EPP $99:  +6%  moderate distance to floor
+  Bear $15 vs Updated EPP $99:  -85%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Coatings sales growth                       -5.0       -5.6   BASE floor (vs +1 now)
+  Gross margin change                       -110.0     +103.8   BASE floor (vs -214 now)
+  Net sales growth                            -5.0       -5.6   BASE floor (vs +1 now)
+  Optical & specialty sales growth            -7.0        n/r   BASE floor (not reported now)
+  Pre-tax margin change                     -850.0     -947.2   BASE floor (vs +97 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.82 × (1+3.0%)² = $6.18
+  At 21x P/E (conservative):  $130/share
+  + Cumul. dividends (2yr):  +$3.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $130  (▲25 from $105)
+  Conservative total return:  +27% over 2yr  = +14%/yr
+
+  At 18.0x the multiple is already near its 21x median, so the conservative
+  case is a growth question: breakeven at 21x needs FY2019E EPS of $4.82,
+  i.e. -9.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $89.64  –  $113.67  (at 62th pct of range)
+  Annual dividend:      $1.60/share  (yield 1.5%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 1.16
+  1-sigma range (1yr):  $84  –  $125  ($105 ± 19%)
+  2-sigma range (1yr):  $64  –  $145
+  ────────────────────────────────────────────────────────────
+  Bear $15 requires:  ~4.4σ price move  (unusual — requires fundamental break)
+  A coatings company with a 1.2 beta: the stock is +15% off its October
+  low while coatings sales growth went from +2.2% (Q1 2017) to +0.6% (Q2 2017).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.88  16.7x  $     15    20.2%     17.4%    +2.8pp  EPS -61.0%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        6.42  21.0x  $    135    59.6%     60.6%    -1.0pp  EPS +5.0%/yr (Q2 sales ex currency + margin + buyback); P/E at its 10-yr median
+  BULL        6.97  25.3x  $    176    17.1%     18.6%    -1.5pp  EPS +9.5%/yr (FY07-FY16 CAGR); P/E holds its 75th pct
+  XBULL      19.32  30.9x  $    597     3.2%      3.5%    -0.3pp  EPS +82.2%/yr (best 2-yr run FY07-FY16); P/E at its 90th pct
+
+  Proxy EV (2yr): $133  /  Market EV: $138  /  Current: $105
+  Conservative EV (2yr, ④): $130 + $3.30 divs = $133 total value
+  Downside (→ Bear $15): 85.7%   Upside (→ Bull $176): 68.3%   Ratio B 1.25x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $105 the market needs $138 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.02 against a model
+  read of 2.22: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.25x      +6%    +0.20  FAIRLY VALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.80x      +6%    +0.48  MODESTLY UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     2.19x      +6%    -0.08  FAIRLY VALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.16x      +6%    +0.25  MODESTLY UNDERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.36x      +6%    +0.14  FAIRLY VALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.25x      +6%    +0.50  MODESTLY UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.25x     -10%    +0.40  MODESTLY UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.25x      +6%    +0.34  MODESTLY UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2017 print (mid-October) — the next read on coatings sales (+0.6% now) and demand
+  (2) Gross margin — -213.8bp in Q2 2017: raw materials and energy against prices, what must hold if coatings volumes do not
+  (3) A numeric FY17 EPS guide — none yet
+  (4) Pre-tax margin — 17.63% in Q2 2017 (+97.2bp): where restructuring, acquisition and asbestos charges land
+  (5) Capital return at 18x — purchase of treasury stock $1,050M in FY16 (FY2016 10-K, statement of cash flows): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $99  |  ADD below ~$115  |  TRIM above $176
+════════════════════════════════════════════════════════════════════════
+

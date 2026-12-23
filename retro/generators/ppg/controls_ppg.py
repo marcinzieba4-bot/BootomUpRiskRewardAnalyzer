@@ -5,9 +5,10 @@ after it changes (a fact that changes nothing is 'inert').
 
     python3 retro/generators/ppg/controls_ppg.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/ppg/controls_ppg.py --from 2010-01-01 --to 2013-12-31 --start 2009-10-01 --end 2013-12-31 --jobs 4
+    python3 retro/generators/ppg/controls_ppg.py --from 2014-01-01 --to 2017-12-31 --start 2013-12-15 --end 2017-12-31 --jobs 4
 
 Each print's net sales are raised by 3% (its growth rates and margins re-derived) and its quarter EPS by $0.01, each Q4 print's
-full-year EPS by $0.10, each vintage's last-year EPS and revenue, the 8-K's recast of 2006, each currency effect by 3 points, each
+full-year EPS by $0.10, each vintage's last-year EPS and revenue, the recasts of 2006, 2013 and 2015, each currency effect by 3 points, each
 quarter EPS range by $0.10, a 10-Q's words on currency ('fx_words') replaced and each dividend rate by $0.01.
 """
 import argparse
@@ -83,6 +84,11 @@ for i, v in enumerate(facts0["history_vintages"]):
                                         f["history_vintages"][i]["revenue_usd_b"].update({y: f["history_vintages"][i]["revenue_usd_b"][y] + 0.5}))))
 for i, r in enumerate(facts0["history_restatements"]):
     if inside(r):
+        if not r["eps_normalized"]:      # 2014-2017: a year's net sales alone
+            cs.append((f"history restatement of {r['published']} ({r['source']}), net sales +0.5", r["published"],
+                       lambda f, i=i: f["history_restatements"][i]["revenue_usd_b"].update(
+                           {y: round(v + 0.5, 3) for y, v in f["history_restatements"][i]["revenue_usd_b"].items()})))
+            continue
         cs.append((f"history restatement of {r['published']} ({r['source']}), EPS +0.01", r["published"],
                    lambda f, i=i: f["history_restatements"][i]["eps_normalized"].update(
                        {y: round(e + 0.01, 2) for y, e in f["history_restatements"][i]["eps_normalized"].items()})))
