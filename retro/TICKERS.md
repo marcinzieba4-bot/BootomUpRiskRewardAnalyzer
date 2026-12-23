@@ -4183,7 +4183,12 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (`cloud_reading`, quoted, text only), no "offshore"; nothing added to the anachronism list; RICH 165, FAIR 38, CHEAP 6 of 209 dates (RICH
   on every date from 2011-01-28); the signals at BEAR or XBULL move 44 classes each, no EPS guide 31, the 2008 NRG reading 25, GAAP for
   2009-2012 0 (6 tiers); built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "XEL 2010-2013").
-<!-- XEL 2014-2017 notes go here -->
+  From 2014 (208 dates, 2014-01-10 to 2017-12-29, none refused; `gen_xel_1417.py`): the FY2013-FY2016 10-Ks are four more vintages; EPS the company's
+  ongoing 2013 $1.95 (GAAP $1.91, the SPS refund) and 2015 $2.09 (GAAP $1.94, the Monticello loss), 2014 $2.03 and 2016 $2.21 GAAP; every earnings 8-K accepted
+  after the close, so counted from the next trading day; each year's range narrowed in numbers by its Q3 release; ECOMMERCE, STREAMING and ENERGY_TRANSITION
+  read on each 10-K, out of scope; NYSE throughout (the Nasdaq listing of 2018-01-02 is recorded, never read); RICH 208 of 208, tiers AVOID 186, WATCHLIST 15,
+  ACCUMULATE 7; only the signals at XBULL move classes (22). Known: the sheet's 2013 `one_off_tests` note names 2015's "sixteen cents" (text no model holds)
+  (retro/README.md, "XEL 2014-2017").
 <!-- XEL 2018-2021 notes go here -->
 <!-- XEL 2022-2026 notes go here -->
   IBE (Iberdrola, S.A., Mercado Continuo: IBE; Yahoo IBE.MC, euros), the ninety-third ticker, sits in `staging/retrospective/IBE` (2008-01-04 to 2026-12-11),
