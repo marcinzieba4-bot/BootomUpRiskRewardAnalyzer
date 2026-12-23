@@ -28,10 +28,12 @@ of the spin-off (text only; the completed one until the next 10-K); organic sale
 The kind is DURABLE (each 10-K uses 'cyclical' of its fiber markets only, or not at all; label only). No theme in the registry is live for a health and
 hygiene products company on these dates: the watch list is empty; the builder refuses events, a change of name and any other live theme
 until an encoding is decided. ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are read on each vintage's 10-K ('theme_reads').
+From 2018 (retro/README.md, "KMB 2018-2021"): a withdrawn outlook ('withdrawn') voids every earlier guide for its year (the LOW, SHW and WMT rule),
+so the rules for a year without a guide apply until the next range; EV and CRYPTO, live from 2020, are read on the 10-Ks too.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. Every earnings 8-K of 2008-2013 was accepted before the open or during the session
-(2011-10-24, 2012-01-24, 2012-04-20, 2012-07-26, 2012-10-24), and every one of 2014-2017 before it, so a Friday release's own close is after it.
+(2011-10-24, 2012-01-24, 2012-04-20, 2012-07-26, 2012-10-24), and every one of 2014-2021 before it, so a Friday release's own close is after it.
 
 Output goes to staging/retrospective/KMB until the series is added to the archive (--out archive/retrospective/KMB).
 
@@ -77,10 +79,11 @@ FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "eps_gaap", "revenue_usd_b", "diluted
 GUIDE_BASE = {"kind", "fy", "published", "source", "doc", "quote"}
 # required fields, optional fields
 GUIDE_KINDS = {"eps": ({"eps_guide", "basis"}, {"note"}), "fy_org": ({"org_pct"}, set()), "fy_org_words": ({"why"}, set()),
-               "fy_sales": ({"sales_pct"}, {"for_base"}), "op_words": ({"why"}, set())}
+               "fy_sales": ({"sales_pct"}, {"for_base"}), "op_words": ({"why"}, set()),
+               "withdrawn": (set(), set())}      # the year's outlook withdrawn: every earlier guide for the year is void
 EPS_BASIS = {"adjusted": "adjusted EPS", "reported": "EPS", "continuing": "adjusted EPS from continuing operations"}
 # the registry themes live by the last date built and Kimberly-Clark's reading of each (retro/README.md, "KMB"): out of its business
-THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
 # Yahoo's factors. The two splits precede the P/E window and every per-share fact (the 'splits' records); the third is the health care
 # spin-off (the 'distributions' record)
 YAHOO_FACTORS = {"1992-01-03": 2.0, "1997-04-03": 2.0, "2014-11-03": 1.043}
@@ -273,6 +276,10 @@ def build(as_of, facts, raw, spx, engine, out):
     next_q = fq_label(latest["fy"] + (1 if nq == 4 else 0), nq % 4 + 1)
     gl = [g for g in facts["guides"] if g["published"] <= as_of]
     guide_ids = []
+    wd = [i for i, g in enumerate(gl) if g["kind"] == "withdrawn" and g["fy"] == cur_fy]
+    void = gl[wd[-1]] if wd else None
+    if void:                                           # a withdrawal voids every guide for the year listed before it
+        gl = [g for i, g in enumerate(gl) if g["fy"] != cur_fy or i > wd[-1]]
 
     # ── current-FY EPS: the latest numeric range for the year (midpoint), else the last full year's EPS ──
     egs = [g for g in gl if g["kind"] == "eps" and g["fy"] == cur_fy]
@@ -288,6 +295,10 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = eps_hist[last_fy]
         eps_label = f"{fy_e}: no EPS range for the year in scope, FY{last_fy % 100:02d}'s ${money(eps_now)} stands (the rollover rule)"
         eps_txt = f"no EPS range for the year (FY{last_fy % 100:02d}'s ${money(eps_now)} stands)"
+        if void:
+            eps_label = eps_label.replace("no EPS range for the year in scope", f"the year's EPS range is withdrawn ({void['doc']})")
+            eps_txt += f"; the year's outlook is withdrawn: '{void['quote']}' ({void['doc']})"
+            guide_ids.append(void["source"])
 
     # ── forward revenue growth: the fiscal year's organic sales range, else a sales range that states no currency effect, else the
     # latest quarter's organic sales growth ──
