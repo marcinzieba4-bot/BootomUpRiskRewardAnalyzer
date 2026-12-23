@@ -86217,9 +86217,137 @@ The next range needs: the Q4 2026 release and the FY2026 10-K (merger costs and 
 
 <!-- end of CL -->
 
-## KHC (The Kraft Heinz Company): the hundred-and-twenty-eighth ticker, in staging
+## KHC (The Kraft Heinz Company): the hundred-and-twenty-eighth ticker, in staging, from its 2015 listing, 2017-02-17 to 2017-12-29 (2008 to 2017-02-10: every date refused)
 
-<!-- KHC section: in progress -->
+The KHC series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/KHC.json`, generated from the filings by `retro/generators/khc/gen_khc.py`), builder (`retro/build_khc.py`, the PSX
+new-listing builder with its gate) and engine (`retro/templates/khc_engine.py.tmpl`, with packaged food signals). The method is still r2.
+Other tickers' sections were read for method encodings only; none of their facts, outcomes or findings enters a KHC model, and the 2026
+analyses in the repository were not read. Outputs go to `staging/retrospective/KHC/`.
+
+```bash
+python3 retro/tools/edgar.py index 1637459 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1637459 <dir> --from 2015-04-01 --to 2018-01-31 \
+        --forms 8-K 8-K/A 10-Q 10-Q/A 10-K 10-K/A S-4 S-4/A 424B3
+python3 -I retro/generators/khc/gen_khc.py --filings <dir>                  # retro/facts/KHC.json and <dir>/checklist_khc.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_khc.json                 # 101/101
+python3 retro/build_khc.py --weekly 2008-01-01 2017-12-31                   # 522 dates: 476 refused, 46 built
+python3 retro/build_khc.py --gate-md                                        # staging/retrospective/KHC/GATE.md
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/KHC/20*/ --no-index
+python3 retro/generators/khc/controls_khc.py                                # 54 controls
+python3 retro/generators/khc/sens_khc.py <scratch>                          # the sensitivity below
+for c in 2015-07-06 2016-03-03 2016-12-01 2017-02-16 2017-02-18 2017-02-23 2017-05-04 2017-08-04 2017-11-02 2017-11-07 2018-01-01; do
+  python3 retro/tools/firewall.py $c KHC; done
+```
+
+### KHC 2008-2017: 46 dates, 2017-02-17 to 2017-12-29; every date before refused
+
+**What was asked and what could be built.** The owner asked for every year from 2008. The first buildable date is **2017-02-17**. The 476
+earlier weekly dates are refused, each with its reason in `GATE.md`:
+
+- **2008-01-04 to 2015-07-02 (392 dates): no KHC share traded.** "We completed the 2015 Merger on July 2, 2015." and the stock's first day on
+  Nasdaq was "July 6, 2015 (the first day our common stock began trading on NASDAQ)" (the FY2015 10-K). Kraft Foods Inc., Kraft Foods Group
+  and the old H. J. Heinz Company are other listings: neither their prices nor their earnings are substituted (the CTVA, KMI and PSX rule).
+- **2015-07-10 to 2017-02-10 (84 dates): a close, but no full year of positive EPS.** Method r2 needs a P/E, and every whole year these
+  filings report on the company's own shares is a loss: 2014 $(0.07) in the merger prospectus, $(0.17) after the merger's share conversion,
+  and 2015 $(0.34), both in the FY2015 10-K. Two kinds of positive figure sit beside them and are not used:
+  - *pro forma* EPS: 2014 $1.29 (prospectus); 2015 $0.70, or $2.19 adjusted, which assume that the merger came earlier (the ABBV, DOW,
+    CTVA and PYPL rule);
+  - *the predecessor's* fiscal 2013 $3.37 and 2012 $3.01, on H. J. Heinz Company's own shares, bought out in June 2013 (the DOW reading of
+    Historical Dow's per-share figures).
+- **2017-02-17 is the first date that passes.** The Q4 2016 release (8-K accepted 2017-02-15 16:12 ET, after the close, so public
+  2017-02-16) prints 2016's GAAP diluted EPS, **$2.81**, the first positive full year. It is dated a Thursday, so its week is dated the Friday.
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name on 2026-12-23. Read by the
+session's model, with no delegated transcription: the prospectus's selected data, the FY2015 and FY2016 10-Ks, the Q3 2016 to Q3 2017
+releases, the 10-Qs' dividend sentences and outlook words, and the other 8-Ks by item. Every figure is read from its labelled row by
+script and every rate is computed. Source ids `KHC1`-`KHC11`. Decided on 2026-12-23, before any KHC model was built or any outcome computed:
+
+- **EPS: GAAP.** 2016 is $2.81; Adjusted EPS is $3.33 and shown only. That figure also removes integration and restructuring expenses, which
+  recur ("totaling $1.0 billion in 2016, $1.0 billion in 2015, and $637 million in 2014"), and unrealized gains and losses on commodity hedges,
+  a timing basis (the PEP core rule, the DOW restructuring rule). 2016 passes the one-off test: $0.64 of listed charges and $0.12 of
+  benefits a share against $2.81.
+- **2014 and 2015 are losses, so the history starts with 2016,** net sales and share counts included (the DOW, MU and NEM rule). The P/E window
+  starts on 2016-01-04, the first trading day after fiscal 2015: 1.1 years on the first date, 2.0 on the last.
+- **The bounds rule does most of the work.** One year of EPS gives no change, no growth rate and no two-year run: BEAR is flat, and BULL and
+  XBULL take BASE's rate. One year of net sales gives a growth score of 0. One share count gives no buyback.
+- **No guide in numbers.** No release or 10-Q guides net sales, EPS or a margin; the savings, cost and capital spending targets of the
+  Integration Program are components. So current-FY EPS is 2016's all year (the rollover rule), and there is no margin step.
+- **BASE is the latest quarter's stated net sales growth less the stated currency effect** (the PEP and NKE rule): -3.0% (Q4 2016), -2.7%, -0.9% and
+  +0.3% (Q3 2017). Q4 2016 has 13 weeks against 14; the release puts the extra week at 4.6 points, which stay in (the PEP 2017 and 2022 rule).
+- **Signals:** volume/mix (0.20), net price (0.20), organic net sales growth (0.15), the GAAP gross margin change (0.15) and the GAAP
+  operating margin change (0.15), with the theme slot at 2/4. The first three are the figures each release states. Net sales growth as
+  reported is not a signal: both annual values the filings give (+67.9% and +44.4%) are the merger itself.
+- **Thresholds by rule T** over the two annual changes public on 2017-02-17 (2015 from the FY2015 10-K, 2016 from the Q4 2016 release):
+
+  | Signal | 2015, 2016 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | volume/mix | -2.6, 0.0 % | -4 / -3 / -1 / 0 % |
+  | net price | 1.0, 0.3 % | 0 / 0 / 1 / 1 % |
+  | organic net sales | -1.6, 0.3 % | -3 / -2 / -1 / 0 % |
+  | gross margin change | 141.2, 477.6 bp | -30 / 140 / 310 / 480 bp |
+  | operating margin change | 3.5, 879.8 bp | -430 / 0 / 440 / 880 bp |
+
+  The growth rows compare with pro forma prior years, as stated. The margin rows are GAAP as reported, so they hold the merger's step.
+- **Durability: DURABLE, risk 2.** No filing uses the word "cyclical". ECOMMERCE goes on the watch list from the FY2016 10-K (2017-02-23), whose
+  risk factors say that e-commerce is "significantly altering the retail landscape in many of our markets" and could hurt the company (the
+  PEP rule); the FY2015 10-K has no such words. Text and label only. CLOUD, STREAMING and ENERGY_TRANSITION are out of scope.
+- **Dividends:** $0.60 a quarter (Q2 2016 10-Q), $0.625 from the Q2 2017 10-Q, accepted during the session of Friday 2017-08-04. No repurchase program.
+- **Release timing.** Every release came after the close: the Q2 2017 one, on a Thursday, is dated the Friday, which meets it (the PYPL rule).
+- **Two text notes.** The proposal to combine with Unilever: Kraft Heinz disclosed it on 2017-02-17, the first built date, and no SEC filing of
+  that day states it, so that model holds the day's price (+10.7%) without the reason; the FY2016 10-K tells of it and of its withdrawal. And
+  the 8-K of 2017-11-06 (public 2017-11-07): cash flow statements restated for ASU 2016-15, with no effect on earnings or net sales.
+- **Adds nothing:** the 2015 and 2016 quarterly releases before Q4 2016 (no full year; Q3 2016 gives the first print's comparison), the debt,
+  officer, director, by-law and vote 8-Ks, the preferred stock's redemption notice and the two 10-Q/As. The list is in the fact sheet.
+- **Names:** "Evolv Ventures", "Assan Foods" and "North American Grocery Co" join the anachronism list; no KHC model contains them.
+
+Controls and checks (before any outcome):
+- **Controls:** 54 of 54, each changing the first weekly date on or after its fact and none before.
+- **Scans:** `leak_scan.py` finds 1 hit in 2,471 pairs, read and cleared: 2016 net sales of $26.487B on 2017-02-17 come from the Q4 2016 release,
+  before the 10-K repeats them. `forward_refs.py`: 0. `selftext.py`: 2 misses, both the theme name ENERGY_TRANSITION.
+- **`retro_tool run`:** passes on all 46 dates, no warnings.
+- **Firewall:** passes at the 11 cutoffs above: 0 refusals changed, 0 files changed and no planted text in the 1 to 46 models before each. The
+  planted vintage opens 10 of 10, 9 of 9 and 9 of 9 refused dates after the first three cutoffs. A cutoff before the first filing
+  (2015-06-03) stops in the tool's shared code, so none is used.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 46 of 46; tiers AVOID 27, BUY 17, ACCUMULATE 2.** All eight robustness variants agree on every date.
+- **RICH here says little about the price.** It holds at the 100th percentile of the stock's own range (2017-02-17, $96.65) and at the 10th
+  (2017-10-20, $76.71). With one year of EPS the best scenario grows no faster than BASE, so XBULL is $84-92, below the price that
+  a 15% hurdle needs on every date.
+- **From 2017-08-25 class and tier disagree:** the price falls to within a few dollars of BEAR ($77), so Ratio B is 1.04 or less and the tier BUY or ACCUMULATE,
+  while the adjusted gap stays near -1.2 and the class RICH.
+- **The EPP floor** is 27x $2.81 ($76), then $73 from 2017-09-01 and $70 from 2017-10-20, as 2017's low multiple falls.
+
+Sensitivity (each call changed alone, the 46 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| 2015 at its pro forma GAAP EPS ($0.70) | **46 (all RICH to CHEAP)** | 29 |
+| 2015 at its pro forma Adjusted EPS ($2.19), 2016 at $3.33 | **46 (45 to CHEAP, 1 to FAIR)** | 29 |
+| every signal at its XBULL value | 19 (18 to CHEAP, 1 to FAIR) | 0 |
+| every signal at its BEAR value | 0 | 0 |
+| Adjusted EPS for 2016 alone | 0 | 0 |
+| BASE on growth as reported | 0 | 4 |
+| BASE on organic growth; 2014 and 2015 net sales kept | 0 | 0 |
+
+The gate: the pro forma 2014 would add 34 dates (2015-07-10 to 2016-02-26), and the pro forma 2015 or the predecessor's fiscal 2013 another 50
+(2016-03-04 to 2017-02-10).
+
+Judgement calls that could carry hindsight, made by a builder who knows how the stock did after 2017:
+- **the pro forma 2015 EPS left out: it decides every class of this range,** and with 2014's it decides whether 84 more weeks exist. The rule is
+  older than this ticker (CTVA, DOW, ABBV, PSX), but the owner may want to revisit it;
+- losses taking their net sales and share counts out of the history with them (no class);
+- GAAP rather than Adjusted EPS (no class while the history is one year; it can matter once there are two);
+- the signals, with thresholds from only two annual values, both across the merger (up to 19 classes);
+- ECOMMERCE on the watch list (label only), and the Unilever proposal left out of the first date.
+
+**Ready to extend.** The sheet's lists are in date order; the builder refuses any guide in numbers, excluded latest year, repurchase program, event,
+split, new theme or date after 2017-12-31 until it is encoded. A 2018-2021 batch starts with the Q4 2017 release (8-K of 2018-02-16) and the FY2017
+10-K, appended by a `gen_khc_1821.py` that asserts this sheet unchanged. It must run both one-off tests on FY2017, which carries the December 2017
+tax law, decide what two years of EPS and share counts do to BULL and the buyback, and read EV and CRYPTO when they go live in 2020.
+
+The hindsight results are in `staging/retrospective/KHC/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
 <!-- end of KHC -->
 

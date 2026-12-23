@@ -1,0 +1,228 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "KHC",
+ "company": "The Kraft Heinz Company",
+ "as_of": "2017-12-29",
+ "price_date": "2017-12-29",
+ "price": 77.76,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged food signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2016 10-K (KHC6): 'We manufacture and market food and beverage products, including condiments and sauces, cheese and dairy, meals, meats, refreshment beverages, coffee, and other grocery products, throughout the world' 'We operate in a highly competitive industry.' 'Our financial success depends on our ability to correctly predict, identify, and interpret changes in consumer preferences and demand' 'Retail consolidation and increasing retailer power could materially and adversely affect our product sales, financial condition, and operating results.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining'; CLOUD read on the filings (KHC6, 2017-02-23): out of scope: a food and beverage manufacturer, and the FY2016 10-K contains no word 'cloud'; ECOMMERCE read on the filings (KHC6, 2017-02-23): on the watch list in the 10-K's own words; ENERGY_TRANSITION read on the filings (KHC6, 2017-02-23): out of scope: the company holds no reserves and no refinery, and the FY2016 10-K names climate change only among the forces that move raw material supply and prices; STREAMING read on the filings (KHC6, 2017-02-23): out of scope: a food and beverage manufacturer, and the FY2016 10-K contains no word 'streaming'",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the FY2016 10-K says 'technology-based systems, which give consumers the ability to shop through e-commerce websites and mobile commerce applications, are also significantly altering the retail landscape in many of our markets.' and 'If we are unable to adjust to developments in these changing landscapes, we may be disadvantaged in key channels and with certain consumers, which could materially and adversely affect our product sales, financial condition, and operating results.' The stock trades at 27.7x FY17E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing the shift away from physical grocery into Kraft Heinz specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY2016 10-K (KHC6): 'We manufacture and market food and beverage products, including condiments and sauces, cheese and dairy, meals, meats, refreshment beverages, coffee, and other grocery products, throughout the world' 'We operate in a highly competitive industry.' 'Our financial success depends on our ability to correctly predict, identify, and interpret changes in consumer preferences and demand' 'Retail consolidation and increasing retailer power could materially and adversely affect our product sales, financial condition, and operating results.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining'; CLOUD read on the filings (KHC6, 2017-02-23): out of scope: a food and beverage manufacturer, and the FY2016 10-K contains no word 'cloud'; ECOMMERCE read on the filings (KHC6, 2017-02-23): on the watch list in the 10-K's own words; ENERGY_TRANSITION read on the filings (KHC6, 2017-02-23): out of scope: the company holds no reserves and no refinery, and the FY2016 10-K names climate change only among the forces that move raw material supply and prices; STREAMING read on the filings (KHC6, 2017-02-23): out of scope: a food and beverage manufacturer, and the FY2016 10-K contains no word 'streaming'. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.06x; +11% to EPP floor; model-vs-market gap -1.20; conservative 2yr +15%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.06,
+  "ratio_b_fmt": "0.06x",
+  "epp": 70.25,
+  "epp_gap_pct": 10.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.35,
+  "sca": 0.25,
+  "adj_composite": 2.6,
+  "market_composite": 3.8,
+  "adj_gap": -1.2,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 15.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.81,
+    "pe": 27.4,
+    "price": 77,
+    "desc": "Flat EPS (no EPS change in FY16 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.83,
+    "pe": 30.5,
+    "price": 86,
+    "desc": "EPS +0.3%/yr (Q3 net sales growth ex-currency + margin + buyback); P/E at its 2.0-yr ex-FY15 median"
+   },
+   "BULL": {
+    "eps": 2.83,
+    "pe": 31.7,
+    "price": 90,
+    "desc": "EPS +0.3%/yr (no FY16 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.83,
+    "pe": 32.4,
+    "price": 92,
+    "desc": "EPS +0.3%/yr (no 2-yr run in FY16: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.06,
+   "epp_gap_pct": 10.7,
+   "adj_gap": -1.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 15.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.09,
+   "epp_gap_pct": 10.7,
+   "adj_gap": -1.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 15.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.46,
+   "epp_gap_pct": 10.7,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 15.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.09,
+   "epp_gap_pct": 10.7,
+   "adj_gap": -1.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 15.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.3,
+   "epp_gap_pct": 10.7,
+   "adj_gap": -1.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 15.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.06,
+   "epp_gap_pct": 10.7,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 15.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.06,
+   "epp_gap_pct": -1.2,
+   "adj_gap": -1.0,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 15.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.06,
+   "epp_gap_pct": 10.7,
+   "adj_gap": -1.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 15.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "KHC (retrospective, 2017-12-29) ◉ BUY — Ratio B 0.06x (1.0% downside to Bear $77 / +15.7% upside to Bull $90) | Adj composite 2.60 vs market 3.80: gap -1.20 [OVERVALUED] | +11% above the EPP floor $70 (25x FY17E $2.81) | Conservative 2-yr case: +15.0% total (+7.5%/yr) | At 27.7x FY17E the 15% hurdle price $103 sits above the BULL case; volume/mix -0.2% and organic net sales +0.3% in Q3 2017, forward net sales +0.3% (Q3 2017 net sales growth less the stated currency effect); e-commerce is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "KHC6",
+   "published": "2017-02-23",
+   "filed": "2017-02-23 13:32 ET (during the session)",
+   "title": "The Kraft Heinz Company FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000007/khc201610k.htm"
+  },
+  {
+   "id": "KHC5",
+   "published": "2017-02-16",
+   "filed": "2017-02-15 16:12 ET (after the close)",
+   "title": "Kraft Heinz Q4 and full-year 2016 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000005/ex991-erq42016.htm"
+  },
+  {
+   "id": "KHC7",
+   "published": "2017-05-04",
+   "filed": "2017-05-03 16:09 ET (after the close)",
+   "title": "Kraft Heinz Q1 2017 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000077/ex991-erq12017.htm"
+  },
+  {
+   "id": "KHC8",
+   "published": "2017-08-04",
+   "filed": "2017-08-03 16:11 ET (after the close)",
+   "title": "Kraft Heinz Q2 2017 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000099/ex991-erq22017.htm"
+  },
+  {
+   "id": "KHC10",
+   "published": "2017-11-02",
+   "filed": "2017-11-01 16:07 ET (after the close)",
+   "title": "Kraft Heinz Q3 2017 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000110/ex991-erq32017.htm"
+  },
+  {
+   "id": "KHC2",
+   "published": "2016-03-03",
+   "filed": "2016-03-03 12:53 ET (during the session)",
+   "title": "The Kraft Heinz Company FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm"
+  },
+  {
+   "id": "KHC9",
+   "published": "2017-08-04",
+   "filed": "2017-08-04 12:23 ET (during the session)",
+   "title": "The Kraft Heinz Company 10-Q for Q2 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000101/form10-qq22017.htm"
+  },
+  {
+   "id": "KHC11",
+   "published": "2017-11-07",
+   "filed": "2017-11-06 17:10 ET (after the close)",
+   "title": "Kraft Heinz 8-K of 2017-11-06, Item 4.02: cash flow statements to be restated",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000119312517334467/d489327d8k.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2017-12-29",
+   "title": "Yahoo Finance daily prices, Kraft Heinz common stock (Nasdaq: KHC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/KHC/history",
+   "supports": "close $77.76 as traded on AS_OF, the 52-week range, realized vol, beta, the 2.0-yr ex-FY15 P/E distribution (daily closes from 2016-01-04)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
