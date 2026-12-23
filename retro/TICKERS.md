@@ -5354,3 +5354,27 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   18.77 for 2021-2025. Eight themes read (GENAI and GLP1 new), none applies. CHEAP on 61, FAIR on 5, RICH on 141 (every date from 2025-11-14). The CHEAP dates rest on impairments staying out of EPS (as reported 62 classes move). The repurchase enters the count
   with the 2022 results. Yahoo's 10.799 of March 2026 is right: CHF 9.80 and CHF 0.999 of par value repaid. New sources: otcmarkets.com and via.ritzau.dk (the company's own files), pdf.dfcfw.com. Complete to 2026-12-18.
 <!-- RHO notes end -->
+<!-- TSLA notes start -->
+  TSLA (in progress)
+<!-- TSLA notes end -->
+<!-- HD notes start -->
+  HD (in progress)
+<!-- HD notes end -->
+<!-- MCD notes start -->
+  MCD (in progress)
+<!-- MCD notes end -->
+<!-- ABNB notes start -->
+  ABNB (in progress)
+<!-- ABNB notes end -->
+<!-- AMZN notes start -->
+  AMZN (in progress)
+<!-- AMZN notes end -->
+<!-- HLT notes start -->
+  HLT (in progress)
+<!-- HLT notes end -->
+<!-- BKNG notes start -->
+  BKNG (in progress)
+<!-- BKNG notes end -->
+<!-- CMG notes start -->
+  CMG (in progress)
+<!-- CMG notes end -->

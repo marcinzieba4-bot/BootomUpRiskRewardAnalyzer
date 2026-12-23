@@ -184,6 +184,14 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 SHEL         # the SHEL series (Royal Dutch Shell plc, later Shell plc) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 NOT          # the NOT series (Novartis AG) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 RHO          # the RHO series (Roche Holding Ltd) in staging/retrospective
+    python3 retro/tools/firewall.py 2022-01-01 TSLA         # the TSLA series (Tesla Motors, Inc.) in staging/retrospective (from its 2010 listing)
+    python3 retro/tools/firewall.py 2009-01-01 HD           # the HD series (The Home Depot, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 MCD          # the MCD series (McDonald's Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2026-12-19 ABNB         # the ABNB series (Airbnb, Inc.) in staging/retrospective (from its 2020 listing)
+    python3 retro/tools/firewall.py 2009-01-01 AMZN         # the AMZN series (Amazon.com, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2018-01-01 HLT          # the HLT series (Hilton Worldwide Holdings Inc.) in staging/retrospective (from its 2013 listing)
+    python3 retro/tools/firewall.py 2009-01-01 BKNG         # the BKNG series (priceline.com Incorporated) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 CMG          # the CMG series (Chipotle Mexican Grill, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
     python3 retro/tools/firewall.py 2022-01-01 KHC          # KHC 2018-2021: also a planted excluded year, outlook words, a recast vintage and a replacing note
     python3 retro/tools/firewall.py 2026-12-19 KHC          # KHC 2022-2026: also a planted organic guide, repurchase program and move of the listing
@@ -684,6 +692,14 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "SHEL": "staging/retrospective/SHEL",
           "NOT": "staging/retrospective/NOT",
           "RHO": "staging/retrospective/RHO",
+          "TSLA": "staging/retrospective/TSLA",
+          "HD": "staging/retrospective/HD",
+          "MCD": "staging/retrospective/MCD",
+          "ABNB": "staging/retrospective/ABNB",
+          "AMZN": "staging/retrospective/AMZN",
+          "HLT": "staging/retrospective/HLT",
+          "BKNG": "staging/retrospective/BKNG",
+          "CMG": "staging/retrospective/CMG",
           "DHR": "staging/retrospective/DHR"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
@@ -1230,6 +1246,22 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      pharma_pct=-99.0, diag_pct=-99.0, fwd_note="PLANTED", period="PLANTED", results_new=True, op_margin=1.0, op_margin_bp=-9000.0, eps=0.01,
                      eps_prior=1.0, eps_pct=-99.0, shares_m=1.0, next_print="PLANTED", raw={"results": {"sales": [100.0, 100.0], "op": [1.0, 91.0], "eps": [0.01, 1.0]}}),
          # </RHO plant>
+         # <TSLA plant>
+         # </TSLA plant>
+         # <HD plant>
+         # </HD plant>
+         # <MCD plant>
+         # </MCD plant>
+         # <ABNB plant>
+         # </ABNB plant>
+         # <AMZN plant>
+         # </AMZN plant>
+         # <HLT plant>
+         # </HLT plant>
+         # <BKNG plant>
+         # </BKNG plant>
+         # <CMG plant>
+         # </CMG plant>
          "DVN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
                      eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, shares_label="PLANTED", cash_b=99.0, debt_note="PLANTED",
@@ -1542,6 +1574,22 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # </NOT guide plant>
                # <RHO guide plant>
                # </RHO guide plant>
+               # <TSLA guide plant>
+               # </TSLA guide plant>
+               # <HD guide plant>
+               # </HD guide plant>
+               # <MCD guide plant>
+               # </MCD guide plant>
+               # <ABNB guide plant>
+               # </ABNB guide plant>
+               # <AMZN guide plant>
+               # </AMZN guide plant>
+               # <HLT guide plant>
+               # </HLT guide plant>
+               # <BKNG guide plant>
+               # </BKNG guide plant>
+               # <CMG guide plant>
+               # </CMG guide plant>
                "DVN": dict(display="PLANTED", unused="PLANTED"),
                "COP": dict(display="PLANTED", unused="PLANTED", q=None),
                "ETR": dict(eps_lo=0.01, eps_hi=0.02, display="PLANTED", basis="PLANTED"),
@@ -7867,6 +7915,22 @@ try:
         for k in ("events", "distributions"):
             f[k].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
     # </RHO firewall block>
+    # <TSLA firewall block>
+    # </TSLA firewall block>
+    # <HD firewall block>
+    # </HD firewall block>
+    # <MCD firewall block>
+    # </MCD firewall block>
+    # <ABNB firewall block>
+    # </ABNB firewall block>
+    # <AMZN firewall block>
+    # </AMZN firewall block>
+    # <HLT firewall block>
+    # </HLT firewall block>
+    # <BKNG firewall block>
+    # </BKNG firewall block>
+    # <CMG firewall block>
+    # </CMG firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:
         json.dump(f, fh, indent=1)

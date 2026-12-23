@@ -95959,6 +95959,54 @@ of the checkout ran them, one run at a time in each. A print planted on 2026-06-
 
 <!-- end of RHO -->
 
+## TSLA (Tesla Motors, Inc., later Tesla, Inc.): the hundred-and-forty-first ticker, in staging, from its 2010 listing
+
+<!-- TSLA section: in progress -->
+
+<!-- end of TSLA -->
+
+## HD (The Home Depot, Inc.): the hundred-and-forty-second ticker, in staging
+
+<!-- HD section: in progress -->
+
+<!-- end of HD -->
+
+## MCD (McDonald's Corporation): the hundred-and-forty-third ticker, in staging
+
+<!-- MCD section: in progress -->
+
+<!-- end of MCD -->
+
+## ABNB (Airbnb, Inc.): the hundred-and-forty-fourth ticker, in staging, from its 2020 listing
+
+<!-- ABNB section: in progress -->
+
+<!-- end of ABNB -->
+
+## AMZN (Amazon.com, Inc.): the hundred-and-forty-fifth ticker, in staging
+
+<!-- AMZN section: in progress -->
+
+<!-- end of AMZN -->
+
+## HLT (Hilton Worldwide Holdings Inc.): the hundred-and-forty-sixth ticker, in staging, from its 2013 listing
+
+<!-- HLT section: in progress -->
+
+<!-- end of HLT -->
+
+## BKNG (priceline.com Incorporated, later The Priceline Group Inc. and Booking Holdings Inc.): the hundred-and-forty-seventh ticker, in staging
+
+<!-- BKNG section: in progress -->
+
+<!-- end of BKNG -->
+
+## CMG (Chipotle Mexican Grill, Inc.): the hundred-and-forty-eighth ticker, in staging
+
+<!-- CMG section: in progress -->
+
+<!-- end of CMG -->
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
