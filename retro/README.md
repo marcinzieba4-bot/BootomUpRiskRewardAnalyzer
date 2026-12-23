@@ -79773,7 +79773,10 @@ Controls and checks (before any outcome):
   FY2002", the next print's "late April").
 - **Regression:** the 314 models of 2008-2013 rebuild byte for byte. No shared code changed; `firewall.py`'s FCX plant gains the theme readings,
   the transition quotes, a later change of name and a deal's label.
-- **Firewall:** run after the build, validation outputs and this section are committed and pushed, before any outcome.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at all
+  19 cutoffs (2014-01-22, 2014-02-28, 2014-07-03, 2014-07-14, 2015-01-01, 2015-01-28, 2015-02-27, 2015-04-23, 2015-08-04, 2015-12-09, 2015-12-12,
+  2016-01-27, 2016-02-29, 2016-07-26, 2016-11-10, 2017-01-25, 2017-02-24, 2017-08-30 and 2018-01-01: 317 to 523 dates each), 0 files changed and no
+  planted text. A script also found no loss, suspension, new name or discontinued mine named before its filing.
 
 Seen in the build (method behaviour, not tuned): **141 CHEAP, 54 RICH and 14 FAIR; 142 BUY, 31 WATCHLIST, 22 ACCUMULATE and 14 AVOID; 146 dates keep one
 class in all eight robustness variants.**
