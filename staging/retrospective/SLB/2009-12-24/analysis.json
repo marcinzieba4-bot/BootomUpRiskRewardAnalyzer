@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SLB",
+ "company": "Schlumberger Limited",
+ "as_of": "2009-12-24",
+ "price_date": "2009-12-24",
+ "price": 65.35,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); oilfield services signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "CYCLICAL, on the 10-K's own words: 'A substantial or extended decline in oil and natural gas prices can reduce our customers’ activities and their spending on our services and products'; 'Demand for the majority of our services is substantially dependent on the levels of expenditures by the oil and gas industry'. The business: 'Founded in 1926, Schlumberger is the world’s leading supplier of technology, integrated project management and information solutions to customers working in the oil and gas industry worldwide'; 'Technological innovation, quality of service, and price differentiation are the principal methods of competition'; 'Our non-United States operations accounted for approximately 78% of our consolidated revenue in 2008'. No disruption theme in the registry covers oilfield services on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "CYCLICAL, on the 10-K's own words: 'A substantial or extended decline in oil and natural gas prices can reduce our customers’ activities and their spending on our services and products'; 'Demand for the majority of our services is substantially dependent on the levels of expenditures by the oil and gas industry'. The business: 'Founded in 1926, Schlumberger is the world’s leading supplier of technology, integrated project management and information solutions to customers working in the oil and gas industry worldwide'; 'Technological innovation, quality of service, and price differentiation are the principal methods of competition'; 'Our non-United States operations accounted for approximately 78% of our consolidated revenue in 2008'. No disruption theme in the registry covers oilfield services on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'). cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.16x; -42% to EPP floor; model-vs-market gap +0.33; conservative 2yr +89%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.16,
+  "ratio_b_fmt": "0.16x",
+  "epp": 112.5,
+  "epp_gap_pct": -41.9,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.5,
+  "sca": 0.15,
+  "adj_composite": 1.85,
+  "market_composite": 1.52,
+  "adj_gap": 0.33,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 88.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.67,
+    "pe": 13.7,
+    "price": 23,
+    "desc": "EPS -39.1%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.46,
+    "pe": 27.1,
+    "price": 67,
+    "desc": "EPS -26.1%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 8.44,
+    "pe": 39.8,
+    "price": 336,
+    "desc": "EPS +37.0%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 13.48,
+    "pe": 59.5,
+    "price": 802,
+    "desc": "EPS +73.1%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.16,
+   "epp_gap_pct": -41.9,
+   "adj_gap": 0.33,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -41.9,
+   "adj_gap": 0.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.28,
+   "epp_gap_pct": -41.9,
+   "adj_gap": -0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.15,
+   "epp_gap_pct": -41.9,
+   "adj_gap": 0.36,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.17,
+   "epp_gap_pct": -41.9,
+   "adj_gap": 0.31,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.16,
+   "epp_gap_pct": -41.9,
+   "adj_gap": 0.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.16,
+   "epp_gap_pct": -48.1,
+   "adj_gap": 0.33,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.16,
+   "epp_gap_pct": -41.9,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 88.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "SLB (retrospective, 2009-12-24) ◉ BUY — Ratio B 0.16x (64.8% downside to Bear $23 / +414.2% upside to Bull $336) | Adj composite 1.85 vs market 1.52: gap +0.33 [MODESTLY UNDERVALUED] | -42% above the EPP floor $112 (25x FY09E $4.50) | Conservative 2-yr case: +88.6% total (+44.3%/yr) | At 14.5x FY09E the 15% hurdle price $86 sits between the BASE and BULL cases; North America revenue -45.0% and revenue outside North America -15.0% in Q3 2009, forward revenues -25.2% (no Q4 2009 revenue guide, Q3 2009 revenue as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SL22",
+   "published": "2009-02-11",
+   "filed": "accepted 2009-02-11 10:31 ET, before the close",
+   "title": "Schlumberger Limited, FY2008 Form 10-K (accession 0001193125-09-024868)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312509024868/d10k.htm",
+   "supports": "the FY2008 history vintage: 2004-2008; the business and risk sentences"
+  },
+  {
+   "id": "SL21",
+   "published": "2009-01-23",
+   "filed": "accepted 2009-01-23 06:14 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2008 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-09-010026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312509010026/d8k.htm",
+   "supports": "the Q4 2008 print and the 2008 figures"
+  },
+  {
+   "id": "SL16",
+   "published": "2008-02-13",
+   "filed": "accepted 2008-02-13 15:07 ET, before the close",
+   "title": "Schlumberger Limited, FY2007 Form 10-K (accession 0001193125-08-029168)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312508029168/d10k.htm",
+   "supports": "the FY2007 history vintage: 2003-2007; the business and risk sentences"
+  },
+  {
+   "id": "SL15",
+   "published": "2008-01-18",
+   "filed": "accepted 2008-01-18 06:10 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2007 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-08-008380)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312508008380/d8k.htm",
+   "supports": "the Q4 2007 print, the 2007 figures and the $0.21 dividend"
+  },
+  {
+   "id": "SL12",
+   "published": "2007-02-16",
+   "filed": "accepted 2007-02-16 10:23 ET, before the close",
+   "title": "Schlumberger Limited, FY2006 Form 10-K (accession 0001193125-07-033647)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312507033647/d10k.htm",
+   "supports": "the FY2006 history vintage: 2002-2006; rule T's 2003-2006 changes; the business and risk sentences; the $0.175 dividend"
+  },
+  {
+   "id": "SL11",
+   "published": "2007-01-19",
+   "filed": "accepted 2007-01-19 06:22 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2006 results (8-K, exhibit 99.1) (accession 0001193125-07-008743)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312507008743/d8k.htm",
+   "supports": "2005 and 2006 diluted EPS from continuing operations before charges and credits"
+  },
+  {
+   "id": "SL10",
+   "published": "2006-02-24",
+   "filed": "accepted 2006-02-23 18:04 ET, after the close: counted from the next trading day",
+   "title": "Schlumberger Limited, FY2005 Form 10-K (accession 0001193125-06-037849)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312506037849/d10k.htm",
+   "supports": "2001 revenue, diluted EPS and shares; rule T's 2002 and 2004 changes"
+  },
+  {
+   "id": "SL9",
+   "published": "2006-01-20",
+   "filed": "accepted 2006-01-20 06:15 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2005 results (8-K, exhibit 99.1) (accession 0001193125-06-008958)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312506008958/d8k.htm",
+   "supports": "2004 diluted EPS from continuing operations before credits and charges"
+  },
+  {
+   "id": "SL8",
+   "published": "2005-03-04",
+   "filed": "accepted 2005-03-03 21:18 ET, after the close: counted from the next trading day",
+   "title": "Schlumberger Limited, FY2004 Form 10-K (accession 0001193125-05-041937)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312505041937/d10k.htm",
+   "supports": "2000 revenue, diluted EPS and shares; rule T's 2001 and 2003 changes"
+  },
+  {
+   "id": "SL7",
+   "published": "2005-01-25",
+   "filed": "accepted 2005-01-25 06:47 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2004 results (8-K, exhibit 99.1) (accession 0001193125-05-010894)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312505010894/d8k.htm",
+   "supports": "2003 diluted EPS from continuing operations before credits and charges"
+  },
+  {
+   "id": "SL6",
+   "published": "2004-03-04",
+   "filed": "accepted 2004-03-03 17:05 ET, after the close: counted from the next trading day",
+   "title": "Schlumberger Limited, FY2003 Form 10-K (accession 0001193125-04-033890)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312504033890/d10k.htm",
+   "supports": "1999 revenue, diluted EPS and shares; rule T's 2000 and 2002 changes"
+  },
+  {
+   "id": "SL23",
+   "published": "2009-04-24",
+   "filed": "accepted 2009-04-24 06:18 ET, before the open",
+   "title": "Schlumberger Limited, Q1 2009 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-09-086236)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312509086236/d8k.htm",
+   "supports": "the Q1 2009 print"
+  },
+  {
+   "id": "SL24",
+   "published": "2009-07-24",
+   "filed": "accepted 2009-07-24 06:11 ET, before the open",
+   "title": "Schlumberger Limited, Q2 2009 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-09-154410)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312509154410/d8k.htm",
+   "supports": "the Q2 2009 print"
+  },
+  {
+   "id": "SL25",
+   "published": "2009-10-23",
+   "filed": "accepted 2009-10-23 06:06 ET, before the open",
+   "title": "Schlumberger Limited, Q3 2009 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-09-212348)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312509212348/d8k.htm",
+   "supports": "the Q3 2009 print"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-12-24",
+   "title": "Yahoo Finance daily prices, Schlumberger Limited common stock (NYSE: SLB) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SLB/history",
+   "supports": "close $65.35 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

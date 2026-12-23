@@ -34,6 +34,7 @@ import datetime as dt
 import json
 import math
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -61,6 +62,12 @@ FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_gaap", "revenue_usd_b", "di
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "display"}
 pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
+
+
+def num_lit(t, as_of):
+    """A number's text, with a digit separator where its decimals read as a calendar year after AS_OF's (0.2076: 0.207_6), so that the year
+    scan sees no false one."""
+    return t[:-1] + "_" + t[-1] if re.fullmatch(r"\d+\.(19|20)\d\d", t) and t[-4:] > as_of[:4] else t
 
 
 def rule_t(rt):
@@ -287,7 +294,7 @@ SHARES_HIST   = {R(shares)}   # average diluted shares, millions, on the share b
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {h["prev_fy_pretax_margin"]}   # pretax margin, {h["prev_fy_pretax_margin_note"]}
 CHECK_PRETAX_MARGIN = PREV_FY_MARGIN
-TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
+TAX_RATE      = {num_lit(str(h["tax_rate"]), as_of)}   # {h["tax_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {d_["note"]} ({d_["source"]})
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = "Pretax margin change"
@@ -304,7 +311,7 @@ MARGIN_GUIDED   = False   # no margin guide, so no guided step; the signal uses 
 FY_MARGIN_BASE  = PREV_FY_MARGIN
 FY_REVENUE_B    = {fy_rev:.2f}
 FY_REVENUE_LABEL = {R(f"{fwd_label}, applied to the year")}
-SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
+SHARES_DIL_B    = {num_lit(f"{latest['diluted_shares_m'] / 1000:.4f}", as_of)}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
