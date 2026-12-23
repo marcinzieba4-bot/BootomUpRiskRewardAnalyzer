@@ -5254,7 +5254,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- SHEL notes end -->
 <!-- NOT notes start -->
   NOT (Novartis AG, NYSE: NVS, CIK 1114448; NOT is its Xetra symbol, the series key only), the hundred-and-thirty-ninth ticker, sits in
-  `staging/retrospective/NOT` (2008-01-04 to 2013-12-31): 314 weekly dates, none refused. The US line in dollars, one ADS to one share; the ADS split
+  `staging/retrospective/NOT` (2008-01-04 to 2017-12-29): 522 weekly dates, none refused. The US line in dollars, one ADS to one share; the ADS split
   of 2000-05-11 has its `splits` record, the 2001 split of the Swiss share changed the ratio only, and Yahoo's later factor is undone. AZN machinery
   (`build_not.py`, `not_engine.py.tmpl`, `retro/generators/not/`). EPS is diluted IFRS EPS of continuing operations (2006 $2.88, 2007 $2.80, 2008 $3.56);
   adjusted or core EPS also removes recurring amortization and is shown only. No EPS figure or sales growth is guided in numbers, so the last full
@@ -5266,6 +5266,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   with" the year before are a figure, 0% (2012, and 2013 to the Q1 release); other outlooks are words. Alcon (from 2010-08-25) stays in growth. The Q2-Q4 2011
   releases print no regions: both signals "n/r", scored BASE. IAS 19 restates the 2012 quarters only. CLOUD out of scope. CHEAP 128, FAIR 1, RICH 80;
   core EPS moves 44 classes, a five-year window 41.
+  2014-2017 (`gen_not_2014.py`, 208 dates): EPS $3.70, $4.31, $2.88, $2.80 as reported, continuing operations. IAS 19 restates 2011-2012 (FY2013 20-F); Vaccines, OTC
+  and Animal Health leave the prints with the Q2 2014 release and 2010-2013 with the FY2014 20-F. "Broadly in line with" is 0% (2016, 2017). The FY2016 statements are
+  in the annual report 6-K (NT55). ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope. RICH and AVOID on all 208 dates; only the Group's total EPS, with the 2015
+  disposal gains, moves classes (52).
 <!-- NOT notes end -->
 <!-- RHO notes start -->
   RHO (Roche Holding Ltd, the bearer share on SIX, Yahoo RO.SW, francs): 2008-2017. 2008-2009: 79 dates built, 26 refused (README "RHO", `gen_rho.py`, `build_rho.py`). No SEC reports: KU Leuven's copies

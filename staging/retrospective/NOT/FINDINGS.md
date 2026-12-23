@@ -1,11 +1,11 @@
 # NOT retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the NOT weekly dates: 105 from 2008-01-04 to 2009-12-31 and 209 from 2010-01-08 to 2013-12-31, all Novartis AG (NYSE: NVS;
+Patterns seen in `outcome.json` for the NOT weekly dates: 105 from 2008-01-04 to 2009-12-31, 209 from 2010-01-08 to 2013-12-31 and 208 from 2014-01-10 to 2017-12-29, all Novartis AG (NYSE: NVS;
 NOT is the series key). They are **labels and hypotheses**: never feed them back into the method or the fact sheet, and never into another ticker's. The 2008-2009 batch
 was scored only after its point-in-time build, validation, README section and firewall result were committed and pushed (52394c7d9, e0bb97d6f,
-2ffb5a013), the 2010-2013 batch after its own (c8bc39bf4 the last), both on 2026-12-23. Every date has its 6-month, 1-, 2- and 3-year horizons, with the dividends paid in each. The 15%/yr hurdle is
+2ffb5a013), the 2010-2013 batch after its own (c8bc39bf4 the last), the 2014-2017 batch after its own (7d7378f81 the last), all on 2026-12-23. Every date has its 6-month, 1-, 2- and 3-year horizons, with the dividends paid in each. The 15%/yr hurdle is
 +32.2% over two years. "Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat the benchmark (SPY), FAIR should land within 15 points
-of it, RICH should miss the hurdle and lag it. The tables come from `retro/generators/not/findings_tables.py 2008,2009` and `2010,2011,2012,2013`.
+of it, RICH should miss the hurdle and lag it. The tables come from `retro/generators/not/findings_tables.py 2008,2009` and `2010,2011,2012,2013`, and `2014,2015,2016,2017`.
 
 ## 2008 (52 dates)
 
@@ -133,3 +133,75 @@ Over three years none of the 53 dates cleared the hurdle and 2 beat SPY (range -
   ended in the BULL or XBULL scenario band. This is a hypothesis about amortization after a large acquisition, not a reason to switch the EPS basis.
 - **The last RICH dates were right in the end.** No 2013 date cleared the three-year hurdle, and 2 beat SPY.
 - **Limits.** One ticker, four years, overlapping horizons and a rising market: far fewer than 209 independent observations.
+
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-12-26) | 51 | -5.7% | -22.8% to +9.9% | 0 | 0 | -4.7% | 51 |
+| FY13E $3.89 (2014-01-10 to 2014-01-24) | 3 | +7.1% | +5.6% to +9.9% | 0 | 0 | +19.4% | 3 |
+| FY14E $3.7 (2014-01-30 to 2014-12-26) | 48 | -5.7% | -22.8% to +4.5% | 0 | 0 | -5.0% | 48 |
+| latest print Q3 2013 (2014-01-10 to 2014-01-24) | 3 | +7.1% | +5.6% to +9.9% | 0 | 0 | +19.4% | 3 |
+| latest print Q4 2013 (2014-01-30 to 2014-04-17) | 12 | -3.5% | -6.7% to +4.5% | 0 | 0 | +13.1% | 12 |
+| latest print Q1 2014 (2014-04-25 to 2014-07-11) | 12 | -5.7% | -9.6% to -1.8% | 0 | 0 | -2.8% | 12 |
+| latest print Q2 2014 (2014-07-18 to 2014-10-24) | 15 | -5.1% | -10.1% to +2.9% | 0 | 0 | -8.3% | 15 |
+| latest print Q3 2014 (2014-10-29 to 2014-12-26) | 9 | -18.4% | -22.8% to -16.1% | 0 | 0 | -17.5% | 9 |
+
+Over three years none of the 51 dates cleared the hurdle or beat SPY (range -3.8% to +9.3%). The deepest fall within two years was -23.1% to -36.3%.
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-31) | 53 | -13.2% | -23.7% to +6.9% | 0 | 0 | -23.0% | 53 |
+| FY14E $3.7 (2015-01-02 to 2015-01-23) | 4 | -17.0% | -22.8% to -15.0% | 0 | 0 | -20.4% | 4 |
+| FY15E $4.31 (2015-01-28 to 2015-12-31) | 49 | -12.8% | -23.7% to +6.9% | 0 | 0 | -23.1% | 49 |
+| latest print Q3 2014 (2015-01-02 to 2015-01-23) | 4 | -17.0% | -22.8% to -15.0% | 0 | 0 | -20.4% | 4 |
+| latest print Q4 2014 (2015-01-28 to 2015-04-17) | 12 | -19.7% | -23.7% to -16.4% | 0 | 0 | -24.0% | 12 |
+| latest print Q1 2015 (2015-04-24 to 2015-07-17) | 13 | -16.1% | -23.2% to -8.7% | 0 | 0 | -25.6% | 13 |
+| latest print Q2 2015 (2015-07-22 to 2015-10-23) | 14 | -5.6% | -13.0% to +0.5% | 0 | 0 | -19.9% | 14 |
+| latest print Q3 2015 (2015-10-28 to 2015-12-31) | 10 | +4.0% | -5.3% to +6.9% | 0 | 0 | -7.7% | 10 |
+
+Over three years none of the 53 dates cleared the hurdle or beat SPY (range -18.8% to +15.1%). The deepest fall within two years was -21.6% to -36.3%.
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-12-30) | 52 | +14.7% | -1.7% to +42.7% | 5 | 7 | +9.2% | 44 |
+| FY15E $4.31 (2016-01-08 to 2016-01-22) | 3 | +12.5% | +12.5% to +14.9% | 0 | 0 | -1.0% | 3 |
+| FY16E $2.88 (2016-01-28 to 2016-12-30) | 49 | +14.7% | -1.7% to +42.7% | 5 | 7 | +9.9% | 41 |
+| latest print Q3 2015 (2016-01-08 to 2016-01-22) | 3 | +12.5% | +12.5% to +14.9% | 0 | 0 | -1.0% | 3 |
+| latest print Q4 2015 (2016-01-28 to 2016-04-15) | 12 | +21.3% | +14.2% to +29.9% | 0 | 0 | +13.0% | 12 |
+| latest print Q1 2016 (2016-04-22 to 2016-07-15) | 13 | +4.6% | -1.7% to +12.8% | 0 | 0 | +6.5% | 13 |
+| latest print Q2 2016 (2016-07-20 to 2016-10-21) | 14 | +11.9% | +6.0% to +23.0% | 0 | 0 | +3.5% | 14 |
+| latest print Q3 2016 (2016-10-26 to 2016-12-30) | 10 | +32.3% | +24.0% to +42.7% | 5 | 7 | +16.7% | 2 |
+
+Over three years 7 of the 52 dates cleared the hurdle and 9 beat SPY (range +16.7% to +62.3%). The deepest fall within two years was -19.1% to -22.9%.
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +26.6% | +18.6% to +37.3% | 6 | 39 | +9.5% | 13 |
+| FY16E $2.88 (2017-01-06 to 2017-01-20) | 3 | +29.1% | +24.7% to +34.1% | 1 | 3 | +14.4% | 0 |
+| FY17E $2.8 (2017-01-26 to 2017-12-29) | 49 | +26.5% | +18.6% to +37.3% | 5 | 36 | +9.4% | 13 |
+| latest print Q3 2016 (2017-01-06 to 2017-01-20) | 3 | +29.1% | +24.7% to +34.1% | 1 | 3 | +14.4% | 0 |
+| latest print Q4 2016 (2017-01-26 to 2017-04-21) | 13 | +26.4% | +23.8% to +37.3% | 3 | 12 | +11.9% | 1 |
+| latest print Q1 2017 (2017-04-26 to 2017-07-14) | 12 | +26.5% | +20.8% to +30.8% | 0 | 7 | +6.9% | 5 |
+| latest print Q2 2017 (2017-07-19 to 2017-10-20) | 14 | +25.2% | +18.6% to +29.7% | 0 | 7 | +8.3% | 7 |
+| latest print Q3 2017 (2017-10-25 to 2017-12-29) | 10 | +26.9% | +23.8% to +33.9% | 2 | 10 | +13.1% | 0 |
+
+Over three years 7 of the 52 dates cleared the hurdle and 19 beat SPY (range +19.1% to +63.7%). The deepest fall within two years was -22.9% on every date.
+
+## What the labels say, 2014-2017
+
+- **One label for four years, so it ranks nothing.** All 208 dates are RICH and AVOID. What can be read is whether RICH held, not whether it beat another class.
+- **RICH held on 161 of 208 dates,** on every one to 2016-10-26. The median two-year return was +4.8%, 20.9 points behind SPY; 88 dates lost money, 11 cleared the hurdle and 46 beat SPY.
+- **It worked best while the multiple stood on ordinary earnings.** The 82 dates to July 2015, at 20-27x the standing EPS of $3.70-4.31, returned a median -9.4%; none cleared the hurdle or beat SPY.
+- **It worked least once 2015's $2.88 set the multiple.** The 101 dates from 2016-01-28 returned a median +24.1%: 11 cleared the hurdle, 46 beat SPY, and all 47 failed calls are here, from 2016-11-04 on. At 26x or more
+  the median was +23.7%, below 23x it was -2.4%: the higher multiple went with the higher return, because the earnings and not the price had moved. The same hypothesis as in 2012-2013, on reported EPS
+  after amortization and charges, and again no reason to switch the EPS basis.
+- **BEAR and BASE did not happen.** After two years 63 dates were in the XBULL scenario band, 68 in BULL, 77 in BASE and none in BEAR, although BEAR stood at -33.2%/yr from 2016.
+- **The price data's factor of 2019-04-09** falls inside the horizons of the dates from April 2017 on; the returns are on the adjusted series, so the value it stands for is counted.
+- **Limits.** One ticker, four years, overlapping horizons, one class: far fewer than 208 independent observations.
