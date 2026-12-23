@@ -4938,7 +4938,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   MDLZ (in progress)
 <!-- MDLZ notes end -->
 <!-- OR notes start -->
-  OR (L'Oréal S.A., Euronext Paris: OR, Yahoo OR.PA, euros), the hundred-and-thirty-second ticker, sits in `staging/retrospective/OR` (2008-2009, 105 dates). No SEC filings;
+  OR (L'Oréal S.A., Euronext Paris: OR, Yahoo OR.PA, euros), the hundred-and-thirty-second ticker, sits in `staging/retrospective/OR` (2008-2013, 314 dates). No SEC filings;
   its own site reserves its content against AI training, so facts come from the AMF database, info-financiere.gouv.fr, the BALO and, for five releases, reprints on
   francebourse.com (`retro/generators/or/fetch_or.py`; README "OR"). EPS is diluted before non-recurrent items (€2.98, €3.36, €3.49 for 2006-2008; as reported €3.35, €4.38,
   €3.30); French GAAP to 2003, IFRS from 2004: that seam (-6.5%) sets BEAR on every date. BASE takes the year's like-for-like sales objective (7-8% for 2007; 6-8%, 6%,
@@ -4947,4 +4947,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   CHEAP 101, FAIR 1, RICH 3; BUY on all. A three-year window would move 23 classes, a five-year one 22, IFRS years only 18, EPS as reported 18.
   For the firewall, link `retro/.cache/OR.json` to `OR.PA.json` first. Next: the 2009 results of 2010-02-15 (INFO `CNS/2010/02/FCCNS025389_20100215.pdf`) and the
   2009 document (AMF D.10-0131); exchange gains and losses moved into gross margin in 2009.
+  2010-2013 (209 dates, README "OR 2010-2013", `gen_or_2010.py`): EPS €3.42, €4.01, €4.32, €4.91 for 2009-2012 (as reported €3.07, €3.79, €4.08, €4.74), nothing restated. No objective in
+  numbers, so BASE is the latest quarter's like-for-like growth throughout. CHEAP 117, FAIR 6, RICH 86 (RICH from 2012-07-27 on). A three-year window moves 123 classes, EPS as reported 119,
+  a five-year one 93. Deals, buybacks and the higher dividend of registered holders are dated notes. Yahoo lacks 24 and 31 December of 2010 and 2012. CLOUD read: not named.
+  Next: the releases of 2014-02-10 and 2014-02-11 (INFO `2014/02/FCCNS123208_20140210.pdf`, `FCCNS123215_20140211.pdf`), the 2013 document (AMF D.14-0136), ECOMMERCE.
 <!-- OR notes end -->
