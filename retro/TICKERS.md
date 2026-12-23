@@ -4917,7 +4917,12 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   COST (in progress)
 <!-- COST notes end -->
 <!-- KO notes start -->
-  KO (in progress)
+  KO (The Coca-Cola Company, NYSE; CIK 21344): built 2008-2009, 105 dates (2008-01-04 to 2009-12-31), none refused. `retro/build_ko.py`,
+  `retro/generators/ko/`, engine `ko_engine.py.tmpl`. EPS is the company's figure after items impacting comparability from 2002 (each Q4 release),
+  GAAP before; no guide in numbers, so the last full year's EPS stands and BASE takes the latest quarter's net revenue growth excluding currency.
+  Signals: unit case volume, gross margin, net revenue, SG&A less revenue growth, operating margin after the items. Yahoo's closes carry the 2012
+  split: the builder doubles them and refuses dates from 2012-08-13 until a later range encodes it; no model may mention it. The Huiyuan offers are
+  text only. CHEAP on every date rests on the ten-year window (a five-year one moves 44 classes). Next range: README, "KO", "Ready to extend".
 <!-- KO notes end -->
 <!-- KMB notes start -->
   KMB (in progress)
