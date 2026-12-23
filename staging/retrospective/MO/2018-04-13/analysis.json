@@ -1,0 +1,258 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MO",
+ "company": "Altria Group, Inc.",
+ "as_of": "2018-04-13",
+ "price_date": "2018-04-13",
+ "price": 63.95,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); tobacco signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2017 10-K (MO92): 'Total smokeable products segment’s cigarettes shipment volume in the United States was 116.6 billion units in 2017, a decrease of 5.1% from 2016.' 'The market for tobacco products is highly competitive, characterized by brand recognition and loyalty' Risk factors: 'Various types of claims may be raised in these proceedings, including product liability, consumer protection, antitrust, tax, contraband-related claims,' 'Significant federal, state and local governmental actions, including actions by the FDA, and various private sector actions may continue to have an adverse impact on our tobacco subsidiaries’ businesses' The kind is DURABLE: the FY2017 10-K does not call the business cyclical; the live disruption themes are scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' (OFFSHORE) and 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing' (CLOUD) and 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution' (ECOMMERCE) and 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles' (STREAMING) and 'decarbonisation strands oil, gas and coal reserves and refining' (ENERGY_TRANSITION); the FY2017 10-K names cloud providers only as suppliers of the company's own information systems ('many of which are managed by third-party service providers (such as cloud providers)'); Altria makes tobacco products and wine and is no retailer or distributor of others' goods; the FY2017 10-K names e-commerce as an activity of its own ('engaging in marketing and e-commerce activities') and names 'the sale of cigarettes by third parties over the Internet and by other means designed to avoid collection of applicable taxes' as a source of competition for PM USA; the word 'streaming' is not in the FY2017 10-K, and Altria has no television or media business; Altria holds no oil, gas or coal reserves and no refining, and the FY2017 10-K names climate change only for tobacco leaf, whose supply 'can be influenced by variations in weather patterns, including those caused by climate change'; no theme in the registry covers smoking restrictions, excise taxes, tobacco litigation or the regulation the risk factors name, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "FY2017 10-K (MO92): 'Total smokeable products segment’s cigarettes shipment volume in the United States was 116.6 billion units in 2017, a decrease of 5.1% from 2016.' 'The market for tobacco products is highly competitive, characterized by brand recognition and loyalty' Risk factors: 'Various types of claims may be raised in these proceedings, including product liability, consumer protection, antitrust, tax, contraband-related claims,' 'Significant federal, state and local governmental actions, including actions by the FDA, and various private sector actions may continue to have an adverse impact on our tobacco subsidiaries’ businesses' The kind is DURABLE: the FY2017 10-K does not call the business cyclical; the live disruption themes are scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' (OFFSHORE) and 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing' (CLOUD) and 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution' (ECOMMERCE) and 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles' (STREAMING) and 'decarbonisation strands oil, gas and coal reserves and refining' (ENERGY_TRANSITION); the FY2017 10-K names cloud providers only as suppliers of the company's own information systems ('many of which are managed by third-party service providers (such as cloud providers)'); Altria makes tobacco products and wine and is no retailer or distributor of others' goods; the FY2017 10-K names e-commerce as an activity of its own ('engaging in marketing and e-commerce activities') and names 'the sale of cigarettes by third parties over the Internet and by other means designed to avoid collection of applicable taxes' as a source of competition for PM USA; the word 'streaming' is not in the FY2017 10-K, and Altria has no television or media business; Altria holds no oil, gas or coal reserves and no refining, and the FY2017 10-K names climate change only for tobacco leaf, whose supply 'can be influenced by variations in weather patterns, including those caused by climate change'; no theme in the registry covers smoking restrictions, excise taxes, tobacco litigation or the regulation the risk factors name, so the watch list is empty. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.30x; +24% to EPP floor; model-vs-market gap -0.35; conservative 2yr +2%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.3,
+  "ratio_b_fmt": "1.30x",
+  "epp": 51.55,
+  "epp_gap_pct": 24.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.3,
+  "sca": 0.015,
+  "adj_composite": 2.315,
+  "market_composite": 2.66,
+  "adj_gap": -0.35,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 1.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.05,
+    "pe": 11.0,
+    "price": 34,
+    "desc": "EPS -12.3%/yr (worst year FY08-FY17 ex-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.01,
+    "pe": 15.0,
+    "price": 60,
+    "desc": "EPS +0.5%/yr (Q4 growth (excl. excise, FX) + margin + buyback); P/E at its 10-yr ex-FY16 median"
+   },
+   "BULL": {
+    "eps": 5.27,
+    "pe": 16.5,
+    "price": 87,
+    "desc": "EPS +15.3%/yr (FY08-FY17 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.89,
+    "pe": 19.2,
+    "price": 151,
+    "desc": "EPS +41.0%/yr (best 2-yr run FY08-FY17 ex-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.3,
+   "epp_gap_pct": 24.1,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 1.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.67,
+   "epp_gap_pct": 24.1,
+   "adj_gap": -0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.06,
+   "epp_gap_pct": 24.1,
+   "adj_gap": -0.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.11,
+   "epp_gap_pct": 24.1,
+   "adj_gap": -0.25,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 1.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.54,
+   "epp_gap_pct": 24.1,
+   "adj_gap": -0.46,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 1.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.3,
+   "epp_gap_pct": 24.1,
+   "adj_gap": -0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 1.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.3,
+   "epp_gap_pct": 0.8,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 1.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.3,
+   "epp_gap_pct": 24.1,
+   "adj_gap": -0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 1.5,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "MO (retrospective, 2018-04-13) ◐ WATCHLIST — Ratio B 1.30x (46.8% downside to Bear $34 / +36.0% upside to Bull $87) | Adj composite 2.31 vs market 2.66: gap -0.35 [MODESTLY OVERVALUED] | +24% above the EPP floor $52 (13x FY18E $3.96) | Conservative 2-yr case: +1.5% total (+0.8%/yr) | At 16.1x FY18E the 15% hurdle price $85 sits between the BASE and BULL cases; PM USA cigarette volume -8.9% and revenues -0.4% without excise taxes and currency in Q4 2017, forward revenues -0.4% (Q4 2017 net revenue growth excluding excise taxes and currency (the release states no currency effect: the business sells in the United States; Nat Sherman (acquired in January 2017) in this year's figures only; smokeable products are cigarettes and cigars)); no theme in the registry is live for a tobacco company on this date.",
+ "sources": [
+  {
+   "id": "MO55",
+   "published": "2013-02-27",
+   "filed": "2013-02-27 15:37 ET, during the session",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418013000024/0000764180-13-000024-index.htm",
+   "supports": "five-year review 2008-2012, business and risk factors"
+  },
+  {
+   "id": "MO67",
+   "published": "2014-02-26",
+   "filed": "2014-02-26 11:58 ET, during the session",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418014000025/0000764180-14-000025-index.htm",
+   "supports": "five-year review 2009-2013, business and risk factors"
+  },
+  {
+   "id": "MO73",
+   "published": "2015-02-25",
+   "filed": "2015-02-25 14:10 ET, during the session",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418015000022/0000764180-15-000022-index.htm",
+   "supports": "five-year review 2010-2014, business and risk factors"
+  },
+  {
+   "id": "MO81",
+   "published": "2016-02-25",
+   "filed": "2016-02-25 09:47 ET, during the session",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418016000128/0000764180-16-000128-index.htm",
+   "supports": "five-year review 2011-2015, business and risk factors"
+  },
+  {
+   "id": "MO87",
+   "published": "2017-02-27",
+   "filed": "2017-02-27 13:56 ET, during the session",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418017000028/0000764180-17-000028-index.htm",
+   "supports": "five-year review 2012-2016, business and risk factors"
+  },
+  {
+   "id": "MO92",
+   "published": "2018-02-28",
+   "filed": "2018-02-27 17:31 ET, after the close",
+   "title": "Altria Group, Inc. Form 10-K for fiscal 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418018000028/0000764180-18-000028-index.htm",
+   "supports": "five-year review 2013-2017, business and risk factors"
+  },
+  {
+   "id": "MO91",
+   "published": "2018-02-01",
+   "filed": "2018-02-01 07:05 ET, before the open",
+   "title": "Altria Group, Inc. Q4 2017 results, Form 8-K exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418018000013/0000764180-18-000013-index.htm",
+   "supports": "quarter and year to 2017-12-31, FY2018 adjusted EPS guidance, $1 billion share repurchase program"
+  },
+  {
+   "id": "MO90",
+   "published": "2017-10-26",
+   "filed": "2017-10-26 07:06 ET, before the open",
+   "title": "Altria Group, Inc. Q3 2017 results, Form 8-K exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418017000123/0000764180-17-000123-index.htm",
+   "supports": "quarter to 2017-09-30, FY2017 adjusted EPS guidance, $0.66 quarterly dividend"
+  },
+  {
+   "id": "MO7",
+   "published": "2007-04-05",
+   "filed": "2007-04-05 09:33 ET, during the session",
+   "title": "Altria Group, Inc. Form 8-K, completion of the Kraft Foods distribution",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312507075015/0001193125-07-075015-index.htm",
+   "supports": "0.692024 of a Kraft share for each Altria share, distributed 2007-03-30"
+  },
+  {
+   "id": "MO14",
+   "published": "2008-03-31",
+   "filed": "2008-03-28 17:22 ET, after the close",
+   "title": "Altria Group, Inc. Form 8-K, completion of the Philip Morris International distribution",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000119312508069389/0001193125-08-069389-index.htm",
+   "supports": "one PMI share for each Altria share, distributed 2008-03-28"
+  },
+  {
+   "id": "MO86",
+   "published": "2017-02-01",
+   "filed": "2017-02-01 07:11 ET, before the open",
+   "title": "Altria Group, Inc. Q4 2016 results, Form 8-K exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418017000010/0000764180-17-000010-index.htm",
+   "supports": "quarter and year to 2016-12-31, FY2017 adjusted EPS guidance, Nat Sherman acquired"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-04-13",
+   "title": "Yahoo Finance daily prices, Altria Group, Inc. common stock (NYSE: MO) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MO/history",
+   "supports": "close $63.95 as traded on AS_OF, price range, realized vol, beta, the 10-yr ex-FY16 P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2024, 2064, 2071, 2079, 2084 after 2018 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}
