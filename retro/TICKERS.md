@@ -4785,7 +4785,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   COP (in progress)
 <!-- COP notes end -->
 <!-- SLB notes start -->
-  SLB (in progress)
+  SLB (Schlumberger Limited, NYSE: SLB, CIK 87347), the hundred-and-twenty-second ticker, sits in `staging/retrospective/SLB` (2008-01-04 to 2009-12-31, 105 dates, none refused),
+  a full-data batch: the BKR machinery (`build_slb.py`, `slb_engine.py.tmpl`, `retro/generators/slb/`). Prices as traded (Yahoo SLB); the 2006 split is inside the window, so
+  per-share figures printed before it are halved in the sheet; the days before the 1999 Sedco Forex spin-off are priced with that business. EPS is diluted, from continuing
+  operations, before charges and credits where the company published that on the 10-K's basis (2003 on), GAAP for 1997-2002; no year excluded. No guide in numbers, so the last
+  full year's EPS stands and BASE takes the latest quarter's revenue growth. Signals: North America, outside it, total revenue, the Oilfield Services and pretax margin changes;
+  rule T over 1997-2006; the gross margin is not used (the 2002 goodwill write-down sits in cost of goods sold). CYCLICAL on the 10-K's "periodic downturns"; no theme in scope;
+  13 later names join the anachronism list. Releases come before the open on Fridays, so each is dated its own day. CHEAP and BUY on all 105 dates; only a five-year window
+  moves classes (7). Any SLB profile, report or root signal model is a 2026 analysis, never an input (retro/README.md, "SLB").
 <!-- SLB notes end -->
 <!-- DVN notes start -->
   DVN (in progress)
