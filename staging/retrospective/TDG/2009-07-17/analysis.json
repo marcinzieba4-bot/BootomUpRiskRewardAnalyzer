@@ -1,0 +1,214 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TDG",
+ "company": "TransDigm Group Incorporated",
+ "as_of": "2009-07-17",
+ "price_date": "2009-07-17",
+ "price": 37.57,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); aircraft components signals with TransDigm's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "the FY2008 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 60% of our net sales in fiscal year 2008 were generated from aftermarket sales'; 'Our sales to manufacturers of large aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "the FY2008 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 60% of our net sales in fiscal year 2008 were generated from aftermarket sales'; 'Our sales to manufacturers of large aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.07x; +11% to EPP floor; model-vs-market gap +1.04; conservative 2yr +16%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.07,
+  "ratio_b_fmt": "0.07x",
+  "epp": 33.77,
+  "epp_gap_pct": 11.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.5,
+  "sca": 0.13,
+  "adj_composite": 2.63,
+  "market_composite": 1.59,
+  "adj_gap": 1.04,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 16.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.07,
+    "pe": 10.6,
+    "price": 32.54,
+    "desc": "EPS +0.0%/yr (worst year FY07-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.25,
+    "pe": 14.3,
+    "price": 46.48,
+    "desc": "EPS +2.8%/yr (FY09 guide + margin + buyback); P/E at its 2.8-yr median"
+   },
+   "BULL": {
+    "eps": 6.44,
+    "pe": 17.5,
+    "price": 112.7,
+    "desc": "EPS +44.8%/yr (FY07-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.44,
+    "pe": 21.2,
+    "price": 136.53,
+    "desc": "EPS +44.8%/yr (no 2-yr run in FY07-FY08: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 11.3,
+   "adj_gap": 1.04,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 11.3,
+   "adj_gap": 1.35,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.13,
+   "epp_gap_pct": 11.3,
+   "adj_gap": 0.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.05,
+   "epp_gap_pct": 11.3,
+   "adj_gap": 1.1,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.08,
+   "epp_gap_pct": 11.3,
+   "adj_gap": 0.99,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 11.3,
+   "adj_gap": 1.34,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -12.6,
+   "adj_gap": 1.24,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 11.3,
+   "adj_gap": 1.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 16.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "TDG (retrospective, 2009-07-17) ◉ BUY — Ratio B 0.07x (13.4% downside to Bear $32.54 / +200.0% upside to Bull $112.70) | Adj composite 2.63 vs market 1.59: gap +1.04 [UNDERVALUED] | +11% above the EPP floor $33.77 (11x FY09E $3.07) | Conservative 2-yr case: +16.3% total (+8.2%/yr) | At 12.2x FY09E the 15% hurdle price $49.69 sits between the BASE and BULL cases; organic sales -1.5% and EBITDA As Defined margin +270bp in Q2 FY09, forward net sales +5.1-7.2% (FY09 sales guide); no theme in the registry is live for an aircraft components maker on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "TD12",
+   "published": "2008-11-25",
+   "filed": "accepted by EDGAR 2008-11-25 14:55 ET, during market hours",
+   "title": "TransDigm Group Incorporated, FY2008 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312508243231/0001193125-08-243231.txt",
+   "supports": "the FY2008 history vintage; the business and risk sentences"
+  },
+  {
+   "id": "TD11",
+   "published": "2008-11-20",
+   "filed": "accepted by EDGAR 2008-11-20 07:10 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY08 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312508239697/0001193125-08-239697.txt",
+   "supports": "the Q4 FY08 print, the FY2008 figures and the FY2009 guide"
+  },
+  {
+   "id": "TD14",
+   "published": "2009-02-03",
+   "filed": "accepted by EDGAR 2009-02-03 07:05 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q1 FY09 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312509016937/0001193125-09-016937.txt",
+   "supports": "the Q1 FY09 print and the FY2009 guide"
+  },
+  {
+   "id": "TD15",
+   "published": "2009-05-05",
+   "filed": "accepted by EDGAR 2009-05-05 07:10 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q2 FY09 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312509098763/0001193125-09-098763.txt",
+   "supports": "the Q2 FY09 print and the FY2009 guide"
+  },
+  {
+   "id": "TD13",
+   "published": "2008-12-19",
+   "filed": "accepted by EDGAR 2008-12-18 16:04 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Aircraft Parts Corporation purchase (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312508255871/0001193125-08-255871.txt",
+   "supports": "the purchase of Aircraft Parts Corporation"
+  },
+  {
+   "id": "TD1",
+   "published": "2006-03-15",
+   "filed": "accepted by EDGAR 2006-03-15 12:45 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Prospectus of the initial public offering (424B4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000104746906003436/0001047469-06-003436.txt",
+   "supports": "the listing; rule T's FY2002-FY2004 changes (FY2003 the prospectus's combined twelve months)"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-07-17",
+   "title": "Yahoo Finance daily prices, TransDigm Group Incorporated common stock (NYSE: TDG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TDG/history",
+   "supports": "close $37.57 as traded on AS_OF, 52-week range, realized vol, beta, the 2.8-yr P/E distribution from 2006-10-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

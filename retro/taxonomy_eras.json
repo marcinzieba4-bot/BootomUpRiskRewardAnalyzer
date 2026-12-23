@@ -4077,6 +4077,48 @@
     "note": "a Williams business line, behind-the-meter power generation for large customers (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0000107263-25-000046; not read beyond the search result; no model of any ticker contains it (WMB 2022-2026)"
    },
    {
+    "term": "McKechnie Aerospace",
+    "first_seen": "2010-09-27",
+    "approx": true,
+    "note": "a later TransDigm acquisition (TDG); the earliest file date EDGAR full-text search returns for filings under CIK 1260221 (from 2001): the 8-K 0001193125-10-216935; not read beyond the search result; no fact sheet, builder or template of any ticker contains it (TDG 2008-2009)"
+   },
+   {
+    "term": "Semco Instruments",
+    "first_seen": "2010-08-09",
+    "approx": true,
+    "note": "a later TransDigm acquisition (TDG); the earliest file date EDGAR full-text search returns for filings under CIK 1260221 (from 2001): the 8-K 0001193125-10-181681; not read beyond the search result; no fact sheet, builder or template of any ticker contains it (TDG 2008-2009)"
+   },
+   {
+    "term": "Harco Laboratories",
+    "first_seen": "2011-11-08",
+    "approx": true,
+    "note": "a later TransDigm acquisition (TDG); the earliest file date EDGAR full-text search returns for filings under CIK 1260221 (from 2001): the 8-K 0001193125-11-301030; not read beyond the search result; no fact sheet, builder or template of any ticker contains it (TDG 2008-2009)"
+   },
+   {
+    "term": "Whippany Actuation",
+    "first_seen": "2013-06-21",
+    "approx": true,
+    "note": "a later TransDigm business (from an acquisition) (TDG); the earliest file date EDGAR full-text search returns for filings under CIK 1260221 (from 2001): the 8-K 0001193125-13-266587; not read beyond the search result; no fact sheet, builder or template of any ticker contains it (TDG 2008-2009)"
+   },
+   {
+    "term": "Breeze-Eastern",
+    "first_seen": "2015-11-19",
+    "approx": true,
+    "note": "a later TransDigm acquisition (TDG); the earliest file date EDGAR full-text search returns for filings under CIK 1260221 (from 2001): the SC TO-C 0001260221-15-000018; not read beyond the search result; no fact sheet, builder or template of any ticker contains it (TDG 2008-2009)"
+   },
+   {
+    "term": "Extant Aerospace",
+    "first_seen": "2018-03-19",
+    "approx": true,
+    "note": "a later TransDigm acquisition (TDG); the earliest file date EDGAR full-text search returns for filings under CIK 1260221 (from 2001): the 8-K 0001260221-18-000018; not read beyond the search result; no fact sheet, builder or template of any ticker contains it (TDG 2008-2009)"
+   },
+   {
+    "term": "Simmonds Precision",
+    "first_seen": "2025-06-30",
+    "approx": true,
+    "note": "a later TransDigm acquisition (TDG); the earliest file date EDGAR full-text search returns for filings under CIK 1260221 (from 2001): the 8-K 0001260221-25-000037; not read beyond the search result; no fact sheet, builder or template of any ticker contains it (TDG 2008-2009)"
+   },
+   {
     "term": "Gulf of America",
     "first_seen": "2025-02-25",
     "approx": true,
