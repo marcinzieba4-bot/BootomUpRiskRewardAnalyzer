@@ -7,10 +7,12 @@ does (a fact that changes nothing is 'inert').
     python3 retro/generators/bas/controls_bas.py --from 2009-10-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31      # 2010-2013
     python3 retro/generators/bas/controls_bas.py --from 2013-10-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31      # 2014-2017
     python3 retro/generators/bas/controls_bas.py --from 2017-10-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31      # 2018-2021
+    python3 retro/generators/bas/controls_bas.py --from 2021-10-01 --to 2026-12-18 --start 2022-01-01 --end 2026-12-18      # 2022-2026
 
 Each print's pre-tax income is raised EUR 100M (its margin re-derived) and its Oil & Gas EBIT raised EUR 100M (its growth re-derived); each Q4
 print's full-year EPS is raised 0.01; each vintage's last-year EPS is raised 0.01 and its dividend set to 9.99; each outlook's words are replaced;
-a sales figure (2007, 2010, 2015, from 2018 also a range) is raised EUR 5 billion; the withdrawal of an outlook is undone; a reading of a live theme is replaced; the change of name and the split's record are replaced. PART=k/n runs every nth control.
+a sales figure (2007, 2010, 2015, from 2018 also a range) is raised EUR 5 billion; the withdrawal of an outlook is undone; a reading of a live theme is replaced; the change of name and the split's record are replaced.
+From 2022 also: each print's Chemicals EBIT raised EUR 100M, each vintage's electric-vehicle words replaced. PART=k/n runs every nth control.
 """
 import argparse
 import contextlib
@@ -62,6 +64,12 @@ def oil_gas(p):
     p["og_pct"] = round((x[0] / x[1] - 1) * 100 + 0.0 if x[1] > 0 else (x[0] - x[1]) / abs(x[1]) * 100, 1)
 
 
+def chemicals(p):
+    x = p["raw"]["ch_ebit_m"]
+    x[0] += 100.0
+    p["ch_pct"] = round((x[0] / x[1] - 1) * 100 + 0.0 if x[1] > 0 else (x[0] - x[1]) / abs(x[1]) * 100, 1)
+
+
 def sales_figure(g):
     v = [h for h in facts0["history_vintages"] if h["published"] <= g["published"]][-1]["revenue_eur_b"]
     base = v[max(v)]
@@ -79,6 +87,8 @@ for i, p in enumerate(facts0["prints"]):
         cs.append((f"{p['quarter']} print, pre-tax income +100", p["published"], lambda f, i=i: pretax(f["prints"][i])))
         if p["og_pct"] is not None:
             cs.append((f"{p['quarter']} print, Oil & Gas EBIT +100", p["published"], lambda f, i=i: oil_gas(f["prints"][i])))
+        if p["published"] >= "2022-01-01" and p["ch_pct"] is not None:
+            cs.append((f"{p['quarter']} print ({p['source']}), Chemicals EBIT +100", p["published"], lambda f, i=i: chemicals(f["prints"][i])))
         if "fy_actual" in p:
             cs.append((f"{p['quarter']} print, full-year EPS +0.01", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(
                 eps_normalized=f["prints"][i]["fy_actual"]["eps_normalized"] + 0.01)))
@@ -88,6 +98,9 @@ for i, v in enumerate(facts0["history_vintages"]):
         cs.append((f"{v['fy_label']} vintage, its {y} EPS +0.01", v["published"], lambda f, i=i, y=y: f["history_vintages"][i][
             "eps_normalized"].update({y: f["history_vintages"][i]["eps_normalized"][y] + 0.01})))
         cs.append((f"{v['fy_label']} vintage, dividend 9.99", v["published"], lambda f, i=i: f["history_vintages"][i].update(dividend_annual=9.99)))
+        if "ev_watch" in v:
+            cs.append((f"{v['fy_label']} vintage ({v['sources'][0]}), its electric-vehicle words", v["published"],
+                       lambda f, i=i: f["history_vintages"][i]["ev_watch"].update(quote="CONTROL")))
     for k in (v.get("theme_reads") or {}) if inside(v) else ():
         cs.append((f"{v['fy_label']} vintage, its reading of {k}", v["published"], lambda f, i=i, k=k: f["history_vintages"][i]["theme_reads"].update(
             {k: "CONTROL"})))

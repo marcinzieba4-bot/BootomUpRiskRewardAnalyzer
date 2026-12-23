@@ -149,6 +149,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 BAS          # BAS 2010-2013: also a planted reading of CLOUD
     python3 retro/tools/firewall.py 2018-01-01 BAS          # BAS 2014-2017: planted readings of the four live themes
     python3 retro/tools/firewall.py 2022-01-01 BAS          # BAS 2018-2021: also EV and CRYPTO, a planted sales range and a withdrawal
+    python3 retro/tools/firewall.py 2026-12-19 BAS          # BAS 2022-2026: also GENAI and GLP1, planted electric-vehicle words
     python3 retro/tools/firewall.py 2009-02-26 AWK          # the AWK gate, and from 2009-02-27 its models (American Water Works Company, Inc.; retro/README.md, "AWK")
     python3 retro/tools/firewall.py 2011-02-23 KKR          # the KKR gate, and from 2011-02-24 its models (KKR & Co. L.P.; retro/README.md, "KKR")
     python3 retro/tools/firewall.py 2018-01-01 KKR          # KKR 2014-2017: also planted labels, recasts, a one-off test, theme readings, a distribution policy and a repurchase program
@@ -2481,7 +2482,7 @@ if TICKER == "BAS":   # (retro/README.md, "BAS") the model test (no gate: every 
         last.pop("fy_actual", None)
         last.update(published=later, **copy.deepcopy(PLANT))
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
-        y0 = max({int(y) for y in v0["eps_normalized"]} | {p["fy_actual"]["fy"] for p in f["prints"]
+        y0 = max({int(y) for y in (*v0["eps_normalized"], *v0["excluded_years"])} | {p["fy_actual"]["fy"] for p in f["prints"]
                                                            if p.get("fy_actual") and p["published"] < cutoff}) + 1
         q4 = copy.deepcopy(last)
         q4.update(quarter="Q4 2098", q=4, fy=y0)
@@ -2495,7 +2496,8 @@ if TICKER == "BAS":   # (retro/README.md, "BAS") the model test (no gate: every 
                  prev_fy_ch_pct=-60.0, tax_rate=0.99, fcf_b=999.0, cash_b=999.0, dividend_annual=9.99)
         for k, x in (("eps_normalized", 0.01), ("revenue_eur_b", 0.01), ("shares_m", 1.0)):
             v[k] = {y: x for y in v0[k]}
-        v["theme_reads"] = dict.fromkeys(("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"), "PLANTED")   # (BAS 2010-2021) a later report's readings
+        v["theme_reads"] = dict.fromkeys(("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"), "PLANTED")   # (BAS 2010-2026) a later report's readings
+        v["ev_watch"] = {"doc": "PLANTED", "quote": "PLANTED"}                                       # (BAS 2022-2026)
         f["history_vintages"].append(v)
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "sales_b": 0.01,

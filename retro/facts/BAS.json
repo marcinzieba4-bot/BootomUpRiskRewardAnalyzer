@@ -3,6 +3,7 @@
  "_doc_2010_2013": "BASF (Xetra: BAS) 2010-2013, appended by retro/generators/bas/gen_bas_2010.py from BASF's own reports (retro/README.md, 'BAS 2010-2013'). Method r2. The 2008-2009 facts are unchanged. Do not edit by hand.",
  "_doc_2014_2017": "BASF (Xetra: BAS) 2014-2017, appended by retro/generators/bas/gen_bas_2014.py from BASF's own reports and its release of 2016-01-27 (retro/README.md, 'BAS 2014-2017'). Method r2. The 2008-2013 facts are unchanged. Do not edit by hand.",
  "_doc_2018_2021": "BASF (Xetra: BAS) 2018-2021, appended by retro/generators/bas/gen_bas_2018.py from BASF's own reports and nine of its releases (retro/README.md, 'BAS 2018-2021'). Method r2. The 2008-2017 facts are unchanged. Do not edit by hand.",
+ "_doc_2022_2026": "BASF (Xetra: BAS) 2022-2026, appended by retro/generators/bas/gen_bas_2022.py from BASF's own reports and twelve of its releases (retro/README.md, 'BAS 2022-2026'). Method r2. The 2008-2021 facts are unchanged. Do not edit by hand.",
  "ticker": "BAS",
  "listed_on": "https://www.basf.com/api/content/delivery/overview/search/basf/www/global/en/investors/calendar-and-publications/publication-finder/main/overview_copy?limit=100&skip=0",
  "sources": {
@@ -586,6 +587,244 @@
    "title": "BASF Quarterly Statement 3rd Quarter 2021",
    "url": "https://www.basf.com/dam/jcr:fec6c5f8-cee2-303d-9b23-a67e68ac6a29/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2021/BASF_Quarterly-Statement_03_2021.pdf",
    "supports": "Q3 2021 and Q3 2020 sales, income, segments; the 2021 outlook"
+  },
+  "BF84": {
+   "published": "2022-02-28",
+   "release_time": "published 2022-02-25, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Report 2021",
+   "url": "https://www.basf.com/dam/jcr:3a135ce0-f0f8-3707-acb0-9c9508b22a02/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2022/BASF_Report_2021.pdf",
+   "supports": "Q4 2021 and the full year 2021: sales, income, segments, earnings per share, special items; the ten-year summary 2012-2021, cash flow and taxes, the proposed dividend; the 2022 outlook"
+  },
+  "BF85": {
+   "published": "2022-04-12",
+   "release_time": "published 2022-04-11, as the release itself says; it counts from the next Xetra trading day",
+   "title": "BASF release: BASF Group releases preliminary figures for first quarter of 2022",
+   "url": "https://www.basf.com/global/en/media/news-releases/2022/04/p-22-201",
+   "supports": "preliminary Q1 2022 sales, income from operations and net income"
+  },
+  "BF86": {
+   "published": "2022-05-02",
+   "release_time": "published 2022-04-29, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Quarterly Statement 1st Quarter 2022",
+   "url": "https://www.basf.com/dam/jcr:f0f1946f-14d5-3703-8220-19a2d1b02dda/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2022/BASF_Quarterly-Statement_01_2022.pdf",
+   "supports": "Q1 2022 and Q1 2021 sales, income, segments; the 2022 outlook"
+  },
+  "BF87": {
+   "published": "2022-07-12",
+   "release_time": "published 2022-07-11, as the release itself says; it counts from the next Xetra trading day",
+   "title": "BASF release: BASF Group releases preliminary figures for the second quarter of 2022",
+   "url": "https://www.basf.com/global/en/media/news-releases/2022/07/p-22-286",
+   "supports": "preliminary Q2 2022 sales, income from operations and net income"
+  },
+  "BF88": {
+   "published": "2022-07-28",
+   "release_time": "published 2022-07-27, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Half-Year Financial Report 2022",
+   "url": "https://www.basf.com/dam/jcr:23a6734a-2be8-399b-b54d-8c40d84af2c2/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2022/BASF_Half-Year-Financial-Report_2022.pdf",
+   "supports": "Q2 2022 and Q2 2021 sales, income, segments; the 2022 outlook"
+  },
+  "BF89": {
+   "published": "2022-10-13",
+   "release_time": "published 2022-10-12, as the release itself says; it counts from the next Xetra trading day",
+   "title": "BASF release: BASF Group releases preliminary figures for the third quarter of 2022 and announces cost savings program",
+   "url": "https://www.basf.com/global/en/media/news-releases/2022/10/p-22-379",
+   "supports": "preliminary Q3 2022 sales, income from operations and net income; the 2022 outlook"
+  },
+  "BF90": {
+   "published": "2022-10-27",
+   "release_time": "published 2022-10-26, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Quarterly Statement 3rd Quarter 2022",
+   "url": "https://www.basf.com/dam/jcr:039f10f6-e820-340d-8b81-b84a3e525457/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2022/BASF_Quarterly-Statement_03-2022.pdf",
+   "supports": "Q3 2022 and Q3 2021 sales, income, segments; the 2022 outlook"
+  },
+  "BF91": {
+   "published": "2023-01-18",
+   "release_time": "published 2023-01-17, as the release itself says; it counts from the next Xetra trading day",
+   "title": "BASF release: BASF Group releases preliminary figures for full year 2022",
+   "url": "https://www.basf.com/global/en/media/news-releases/2023/01/p-23-108",
+   "supports": "preliminary sales, income from operations and net income for 2022, with the impairments on Wintershall Dea"
+  },
+  "BF92": {
+   "published": "2023-02-27",
+   "release_time": "published 2023-02-24, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Report 2022",
+   "url": "https://www.basf.com/dam/jcr:85468ed4-23da-3dc8-aa15-20882386251c/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2023/BASF_Report_2022.pdf",
+   "supports": "Q4 2022 and the full year 2022: sales, income, segments, earnings per share, special items; the ten-year summary 2013-2022, cash flow and taxes, the proposed dividend; the 2023 outlook"
+  },
+  "BF93": {
+   "published": "2023-04-13",
+   "release_time": "published 2023-04-12, as the release itself says; it counts from the next Xetra trading day",
+   "title": "BASF release: BASF Group releases preliminary figures for first quarter of 2023",
+   "url": "https://www.basf.com/global/en/media/news-releases/2023/04/p-23-182",
+   "supports": "preliminary Q1 2023 sales, income from operations and net income"
+  },
+  "BF94": {
+   "published": "2023-04-28",
+   "release_time": "published 2023-04-27, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Quarterly Statement 1st Quarter 2023",
+   "url": "https://www.basf.com/dam/jcr:876a3cde-a7b7-388c-a50e-65a8a29c6d23/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2023/BASF_Quarterly-Statement_01_2023.pdf",
+   "supports": "Q1 2023 and Q1 2022 sales, income, segments; the 2023 outlook"
+  },
+  "BF95": {
+   "published": "2023-07-13",
+   "release_time": "published 2023-07-12, as the release itself says; it counts from the next Xetra trading day",
+   "title": "BASF release: BASF Group achieves Q2 2023 EBIT before special items in line with analyst consensus and adjusts outlook for 2023",
+   "url": "https://www.basf.com/global/en/media/news-releases/2023/07/p-23-264",
+   "supports": "preliminary Q2 2023 sales and income; the lowered 2023 outlook"
+  },
+  "BF96": {
+   "published": "2023-07-31",
+   "release_time": "published 2023-07-28, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Half-Year Financial Report 2023",
+   "url": "https://www.basf.com/dam/jcr:57dab0fc-0cf4-372d-9dc1-aa5cf0a9d9b9/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2023/BASF_Half-Year-Financial-Report_2023.pdf",
+   "supports": "Q2 2023 and Q2 2022 sales, income, segments; the 2023 outlook"
+  },
+  "BF97": {
+   "published": "2023-11-01",
+   "release_time": "published 2023-10-31, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Quarterly Statement 3rd Quarter 2023",
+   "url": "https://www.basf.com/dam/jcr:1673aa9d-077f-3c47-b48c-a05160d41616/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2023/BASF_Quarterly-Statement_03-2023.pdf",
+   "supports": "Q3 2023 and Q3 2022 sales, income, segments; the 2023 outlook"
+  },
+  "BF98": {
+   "published": "2024-01-22",
+   "release_time": "published 2024-01-19, as the release itself says; it counts from the next Xetra trading day",
+   "title": "BASF release: BASF Group releases preliminary figures for full year 2023",
+   "url": "https://www.basf.com/global/en/media/news-releases/2024/01/p-24-107",
+   "supports": "preliminary sales, income from operations and net income for 2023"
+  },
+  "BF99": {
+   "published": "2024-02-26",
+   "release_time": "published 2024-02-23, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Report 2023",
+   "url": "https://www.basf.com/dam/jcr:78992bb6-9a76-3392-8b51-6c069ad8ca94/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2024/BASF_Report_2023.pdf",
+   "supports": "Q4 2023 and the full year 2023: sales, income, segments, earnings per share, special items; the ten-year summary 2014-2023, cash flow and taxes, the proposed dividend; the 2024 outlook"
+  },
+  "BF100": {
+   "published": "2024-04-26",
+   "release_time": "published 2024-04-25, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Quarterly Statement 1st Quarter 2024",
+   "url": "https://www.basf.com/dam/jcr:d67946d6-caf2-3762-b25a-2ba9e52a14d9/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2024/BASF_Quarterly-Statement_01_2024.pdf",
+   "supports": "Q1 2024 and Q1 2023 sales, income, segments; the 2024 outlook"
+  },
+  "BF101": {
+   "published": "2024-07-29",
+   "release_time": "published 2024-07-26, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Half-Year Financial Report 2024",
+   "url": "https://www.basf.com/dam/jcr:48353ce8-355a-3a94-ab1b-494c8b837cdb/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2024/BASF_Half-Year-Financial-Report-2024.pdf",
+   "supports": "Q2 2024 and Q2 2023 sales, income, segments; the 2024 outlook"
+  },
+  "BF102": {
+   "published": "2024-10-31",
+   "release_time": "published 2024-10-30, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Quarterly Statement 3rd Quarter 2024",
+   "url": "https://www.basf.com/dam/jcr:77670b98-4f80-4fb7-b793-aaca6a2b2388/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2024/BASF_Quarterly-Statement_03-2024.pdf",
+   "supports": "Q3 2024 and Q3 2023 sales, income, segments; the 2024 outlook"
+  },
+  "BF103": {
+   "published": "2025-01-27",
+   "release_time": "published 2025-01-24, as the release itself says; it counts from the next Xetra trading day",
+   "title": "BASF release: BASF Group releases preliminary figures for full year 2024",
+   "url": "https://www.basf.com/global/en/media/news-releases/2025/01/p-25-014",
+   "supports": "preliminary sales for 2024"
+  },
+  "BF104": {
+   "published": "2025-03-03",
+   "release_time": "published 2025-02-28, as the release itself says; it counts from the next Xetra trading day",
+   "title": "BASF release: BASF increases EBITDA before special items in 2024 due to strong performance of its core businesses",
+   "url": "https://www.basf.com/global/en/media/news-releases/2025/02/p-25-026",
+   "supports": "the proposed dividend for 2024, the cash flows of 2024, the 2025 outlook"
+  },
+  "BF105": {
+   "published": "2025-03-03",
+   "release_time": "published 2025-02-28, as the document itself says; it counts from the next Xetra trading day",
+   "title": "BASF Group: Important Figures 2024 (the table of figures of the release of February 28, 2025)",
+   "url": "https://www.basf.com/dam/jcr:28035f0d-cde5-478c-be50-f883f571c05c/basf/www/global/documents/en/news-and-media/news-releases/2025/02/P027e_Important_Figures.pdf",
+   "supports": "Q4 2024 and full-year 2024 sales, income, earnings per share, special items, sales by segment"
+  },
+  "BF106": {
+   "published": "2025-03-24",
+   "release_time": "published 2025-03-21, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Report 2024",
+   "url": "https://www.basf.com/dam/jcr:a0caf160-c019-40b1-a4ea-eaedb29b0685/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2025/BASF_Report_2024.pdf",
+   "supports": "Q4 2024 and the full year 2024: income by segment, special items, cash flow and taxes; its words on risks and themes"
+  },
+  "BF107": {
+   "published": "2025-05-05",
+   "release_time": "published 2025-05-02, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Quarterly Statement 1st Quarter 2025",
+   "url": "https://www.basf.com/dam/jcr:451c815a-63c9-4963-96e0-59d74a6e456d/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2025/BASF_Quarterly-Statement_01_2025.pdf",
+   "supports": "Q1 2025 and Q1 2024 sales, income, segments; the 2025 outlook"
+  },
+  "BF108": {
+   "published": "2025-07-14",
+   "release_time": "published 2025-07-11, as the release itself says; it counts from the next Xetra trading day",
+   "title": "BASF release: BASF Group releases preliminary figures for second quarter of 2025 and adjusts outlook for full-year 2025",
+   "url": "https://www.basf.com/global/en/media/news-releases/2025/07/p-25-140",
+   "supports": "preliminary Q2 2025 figures; the lowered 2025 outlook"
+  },
+  "BF109": {
+   "published": "2025-07-31",
+   "release_time": "published 2025-07-30, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Half-Year Financial Report 2025",
+   "url": "https://www.basf.com/dam/jcr:4e198b66-5863-46af-aa38-12df10ec310a/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2025/BASF_Half-Year-Financial-Report-2025.pdf",
+   "supports": "Q2 2025 and Q2 2024 sales, income, segments; the 2025 outlook"
+  },
+  "BF110": {
+   "published": "2025-10-30",
+   "release_time": "published 2025-10-29, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Quarterly Statement 3rd Quarter 2025",
+   "url": "https://www.basf.com/dam/jcr:4d2b4e74-a272-45c1-9a9c-1fd4a03f49c8/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2025/BASF_Quarterly-Statement_03-2025.pdf",
+   "supports": "Q3 2025 and Q3 2024 sales, income, segments without the coatings business; the year 2024 restated on that basis; the 2025 outlook"
+  },
+  "BF111": {
+   "published": "2025-10-30",
+   "release_time": "the document prints no day; it is used only from 2025-10-30, with the statement of 2025-10-29",
+   "title": "BASF Restated Figures for 2024 due to the reorganization of the Catalysts and Performance Chemicals divisions",
+   "url": "https://www.basf.com/dam/jcr:d9ace6fd-f2ef-4cc8-a167-ffe599dd0eee/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2025/BASF_Restated-Figures-for-2024-due-to-the-reorganization-of-the-Catalysts-and-Performance-Chemicals-divisions.pdf",
+   "supports": "2024 sales of the Industrial Solutions segment in the structure used from January 1, 2025"
+  },
+  "BF112": {
+   "published": "2026-01-23",
+   "release_time": "published 2026-01-22, as the release itself says; it counts from the next Xetra trading day",
+   "title": "BASF release: BASF Group releases preliminary figures for full year 2025",
+   "url": "https://www.basf.com/global/en/media/news-releases/2026/01/p-26-013",
+   "supports": "preliminary sales for 2025"
+  },
+  "BF113": {
+   "published": "2026-03-02",
+   "release_time": "published 2026-02-27, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Report 2025",
+   "url": "https://www.basf.com/dam/jcr:d54ddca4-f9c7-4b4f-b65e-d6ae3188ee24/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2026/BASF_Report_2025.pdf",
+   "supports": "Q4 2025 and the full year 2025: sales, income, segments, earnings per share, special items, cash flow and taxes; the 2026 outlook"
+  },
+  "BF114": {
+   "published": "2026-05-04",
+   "release_time": "published 2026-04-30, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Quarterly Statement 1st Quarter 2026",
+   "url": "https://www.basf.com/dam/jcr:95fecc42-eb7a-4281-838b-b0b5b1951110/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2026/BASF_Quarterly-Statement_01_2026.pdf",
+   "supports": "Q1 2026 and Q1 2025 sales, income, segments; the 2026 outlook"
+  },
+  "BF115": {
+   "published": "2026-07-16",
+   "release_time": "published 2026-07-15, as the release itself says; it counts from the next Xetra trading day",
+   "title": "BASF release: BASF Group releases preliminary figures for second quarter of 2026 and increases earnings outlook for full-year 2026",
+   "url": "https://www.basf.com/global/en/media/news-releases/2026/07/p-26-132",
+   "supports": "preliminary Q2 2026 figures; the raised 2026 outlook"
+  },
+  "BF116": {
+   "published": "2026-07-30",
+   "release_time": "published 2026-07-29, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Half-Year Financial Report 2026",
+   "url": "https://www.basf.com/dam/jcr:0b80a486-0dd8-4706-9d1c-3c7658e9c5c0/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2026/BASF_Half-Year-Financial-Report-2026.pdf",
+   "supports": "Q2 2026 and Q2 2025 sales, income, segments; the 2026 outlook"
+  },
+  "BF117": {
+   "published": "2026-10-29",
+   "release_time": "published 2026-10-28, as the report itself says; it counts from the next Xetra trading day",
+   "title": "BASF Quarterly Statement 3rd Quarter 2026",
+   "url": "https://www.basf.com/dam/jcr:9d4392ff-1402-43f6-be6e-8055826f4f0a/basf/www/global/documents/en/investor-relations/calendar-and-publications/reports/2026/BASF_Quarterly-Statement_03-2026.pdf",
+   "supports": "Q3 2026 and Q3 2025 sales, income, segments; the 2026 outlook"
   }
  },
  "history_vintages": [
@@ -2758,6 +2997,1037 @@
     "ENERGY_TRANSITION": "read as touching only the shareholding in Wintershall Dea, outside sales: the BASF Report 2020 speaks of climate policy as a cost of BASF's own energy-intensive production and nowhere says that it strands oil and gas reserves, so the theme has no evidence here",
     "EV": "read as without evidence: the scope reaches one business, automotive catalysts, and the BASF Report 2020 names electromobility as a growth field for battery materials ('the associated rise in demand for battery materials'); it expects the share of hybrid and electric vehicles to rise and names no loss from it",
     "CRYPTO": "read as out of scope: BASF runs no payment, banking or exchange business, and the BASF Report 2020 names no cryptocurrency"
+   }
+  },
+  {
+   "published": "2022-02-28",
+   "sources": [
+    "BF84",
+    "BF71",
+    "BF65",
+    "BF59"
+   ],
+   "company": "BASF SE",
+   "exchange": "Xetra",
+   "listed_symbol": "BAS",
+   "fy_label": "FY21",
+   "business_line": "chemicals, materials, industrial solutions, surface technologies, nutrition and care, agricultural solutions",
+   "eps_normalized": {
+    "2012": 5.25,
+    "2013": 5.22,
+    "2014": 5.61,
+    "2015": 4.34,
+    "2016": 4.42,
+    "2017": 5.84,
+    "2018": 4.26,
+    "2019": 2.72,
+    "2021": 6.05
+   },
+   "eps_as_reported": {
+    "2012": 5.25,
+    "2013": 5.22,
+    "2014": 5.61,
+    "2015": 4.34,
+    "2016": 4.42,
+    "2017": 6.62,
+    "2018": 5.12,
+    "2019": 9.17,
+    "2020": -1.15,
+    "2021": 6.01
+   },
+   "excluded_years": {
+    "2020": {
+     "note": "2020 is left out: a loss of €1.58 a share from continuing operations after impairments and restructuring, and BASF's adjusted figure (€3.21) also removes the amortization of intangible assets, which recurs",
+     "source": "BF79"
+    }
+   },
+   "revenue_eur_b": {
+    "2012": 72.129,
+    "2013": 73.973,
+    "2014": 74.326,
+    "2015": 70.449,
+    "2016": 57.55,
+    "2017": 61.223,
+    "2018": 60.22,
+    "2019": 59.316,
+    "2020": 59.149,
+    "2021": 78.598
+   },
+   "revenue_label": "sales",
+   "shares_m": {
+    "2012": 918.5,
+    "2013": 918.5,
+    "2014": 918.5,
+    "2015": 918.5,
+    "2016": 918.5,
+    "2017": 918.5,
+    "2018": 918.5,
+    "2019": 918.5,
+    "2020": 918.5,
+    "2021": 918.5
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 9.48,
+   "prev_fy_pretax_margin_note": "FY21 income before income taxes €7,448M / sales €78,598M (BASF Report 2021)",
+   "prev_fy_ebit_margin": 9.77,
+   "prev_fy_sales_growth": 32.9,
+   "prev_fy_og_pct": null,
+   "prev_fy_ch_pct": 1660.9,
+   "tax_rate": 0.192,
+   "tax_note": "FY21 income taxes €1,430M / €7,448M (BASF Report 2021)",
+   "fcf_label": "FY21",
+   "fcf_b": 3.71,
+   "fcf_note": "cash flows from operating activities €7,245M less payments for property, plant and equipment and intangible assets €3,532M",
+   "cash_b": 2.62,
+   "dividend_annual": 3.4,
+   "dividend_note": "the FY2021 dividend proposed to the annual meeting (BASF Report 2021)",
+   "cash_return_text": "918.5 million shares outstanding at the end of 2021, as a year before",
+   "groups": [
+    [
+     "Surface Technologies",
+     22.659,
+     36.0
+    ],
+    [
+     "Materials",
+     15.214,
+     41.7
+    ],
+    [
+     "Chemicals",
+     13.579,
+     68.2
+    ],
+    [
+     "Industrial Solutions",
+     8.876,
+     16.1
+    ],
+    [
+     "Agricultural Solutions",
+     8.162,
+     6.6
+    ],
+    [
+     "Nutrition & Care",
+     6.442,
+     7.0
+    ],
+    [
+     "Other",
+     3.666,
+     55.3
+    ]
+   ],
+   "groups_basis": "FY21 sales by segment (BASF Report 2021)",
+   "why": "'reduce the cyclicality of our earnings.' (BASF Report 2017); the BASF Report 2021 does not use the word for BASF's own business and names demand first among its operational risks: 'The development of our sales markets is one of the strongest sources of opportunities and risks.'",
+   "pe_window_start": null,
+   "normalization": "earnings per share under IFRS as BASF's reports print them; from 2017 from continuing operations, without the oil and gas business (2017 €5.84, €6.62 with it); 2018 as restated without the construction chemicals business (€4.26); 2019 without the book gain on the deconsolidation of Wintershall (€2.72, €9.17 with it); 2021 €6.05 (€6.01 with discontinued operations); 2020 is left out: a loss of €1.58 a share from continuing operations after impairments and restructuring, and BASF's adjusted figure (€3.21) also removes the amortization of intangible assets, which recurs",
+   "theme_reads": {
+    "CLOUD": "read as out of scope: its registered scope names no chemicals business, and the BASF Report 2021 nowhere contains the word cloud",
+    "ECOMMERCE": "read as out of scope: BASF sells to industry, and the BASF Report 2021 nowhere contains the word e-commerce",
+    "STREAMING": "read as out of scope: the BASF Report 2021 names no television or streaming business",
+    "ENERGY_TRANSITION": "read as touching only the shareholding in Wintershall Dea, outside sales: the BASF Report 2021 speaks of climate policy as a cost of BASF's own energy-intensive production and nowhere says that it strands oil and gas reserves, so the theme has no evidence here",
+    "EV": "read as touching one business, automotive catalysts in the Surface Technologies segment, whose decline the BASF Report 2021 itself expects ('In the medium term, the transition from combustion engines to electromobility will lead to a steady decline in demand.'), beside battery materials as a growth field",
+    "CRYPTO": "read as out of scope: BASF runs no payment, banking or exchange business, and the BASF Report 2021 names no cryptocurrency",
+    "GENAI": "read as out of scope: its registered scope names no chemicals business, and the BASF Report 2021 names artificial intelligence only as a tool of BASF's own ('Digitalization and artificial intelligence')"
+   },
+   "ev_watch": {
+    "doc": "BASF Report 2021",
+    "quote": "In the medium term, the transition from combustion engines to electromobility will lead to a steady decline in demand."
+   }
+  },
+  {
+   "published": "2023-02-27",
+   "sources": [
+    "BF92",
+    "BF84",
+    "BF71",
+    "BF65",
+    "BF59"
+   ],
+   "company": "BASF SE",
+   "exchange": "Xetra",
+   "listed_symbol": "BAS",
+   "fy_label": "FY22",
+   "business_line": "chemicals, materials, industrial solutions, surface technologies, nutrition and care, agricultural solutions",
+   "eps_normalized": {
+    "2013": 5.22,
+    "2014": 5.61,
+    "2015": 4.34,
+    "2016": 4.42,
+    "2017": 5.84,
+    "2018": 4.26,
+    "2019": 2.72,
+    "2021": 6.05
+   },
+   "eps_as_reported": {
+    "2013": 5.22,
+    "2014": 5.61,
+    "2015": 4.34,
+    "2016": 4.42,
+    "2017": 6.62,
+    "2018": 5.12,
+    "2019": 9.17,
+    "2020": -1.15,
+    "2021": 6.01,
+    "2022": -0.7
+   },
+   "excluded_years": {
+    "2020": {
+     "note": "2020 is left out: a loss of €1.58 a share from continuing operations after impairments and restructuring, and BASF's adjusted figure (€3.21) also removes the amortization of intangible assets, which recurs",
+     "source": "BF79"
+    },
+    "2022": {
+     "note": "2022 is left out: a loss of €0.70 a share after €6.3 billion of impairments on Wintershall Dea, and BASF's adjusted figure (€6.96) also removes the amortization of intangible assets, which recurs",
+     "source": "BF92"
+    }
+   },
+   "revenue_eur_b": {
+    "2013": 73.973,
+    "2014": 74.326,
+    "2015": 70.449,
+    "2016": 57.55,
+    "2017": 61.223,
+    "2018": 60.22,
+    "2019": 59.316,
+    "2020": 59.149,
+    "2021": 78.598,
+    "2022": 87.327
+   },
+   "revenue_label": "sales",
+   "shares_m": {
+    "2013": 918.5,
+    "2014": 918.5,
+    "2015": 918.5,
+    "2016": 918.5,
+    "2017": 918.5,
+    "2018": 918.5,
+    "2019": 918.5,
+    "2020": 918.5,
+    "2021": 918.5,
+    "2022": 893.9
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 1.36,
+   "prev_fy_pretax_margin_note": "FY22 income before income taxes €1,190M / sales €87,327M (BASF Report 2022)",
+   "prev_fy_ebit_margin": 7.5,
+   "prev_fy_sales_growth": 11.1,
+   "prev_fy_og_pct": null,
+   "prev_fy_ch_pct": -43.6,
+   "tax_rate": 1.3286,
+   "tax_note": "FY22 income taxes €1,581M / €1,190M (BASF Report 2022)",
+   "fcf_label": "FY22",
+   "fcf_b": 3.33,
+   "fcf_note": "cash flows from operating activities €7,709M less payments for property, plant and equipment and intangible assets €4,375M",
+   "cash_b": 2.52,
+   "dividend_annual": 3.4,
+   "dividend_note": "the FY2022 dividend proposed to the annual meeting (BASF Report 2022)",
+   "cash_return_text": "893.9 million shares outstanding at the end of 2022 after buybacks, 918.5 million a year before",
+   "groups": [
+    [
+     "Surface Technologies",
+     21.283,
+     -6.1
+    ],
+    [
+     "Materials",
+     18.443,
+     21.2
+    ],
+    [
+     "Chemicals",
+     14.895,
+     9.7
+    ],
+    [
+     "Agricultural Solutions",
+     10.28,
+     25.9
+    ],
+    [
+     "Industrial Solutions",
+     9.992,
+     12.6
+    ],
+    [
+     "Nutrition & Care",
+     8.066,
+     25.2
+    ],
+    [
+     "Other",
+     4.368,
+     19.1
+    ]
+   ],
+   "groups_basis": "FY22 sales by segment (BASF Report 2022)",
+   "why": "'reduce the cyclicality of our earnings.' (BASF Report 2017); the BASF Report 2022 does not use the word for BASF's own business and names demand first among its operational risks: 'The development of our sales markets is one of the strongest sources of opportunities and risks.'",
+   "pe_window_start": null,
+   "normalization": "earnings per share under IFRS as BASF's reports print them; from 2017 from continuing operations, without the oil and gas business (2017 €5.84, €6.62 with it); 2018 as restated without the construction chemicals business (€4.26); 2019 without the book gain on the deconsolidation of Wintershall (€2.72, €9.17 with it); 2021 €6.05 (€6.01 with discontinued operations); 2020 is left out: a loss of €1.58 a share from continuing operations after impairments and restructuring, and BASF's adjusted figure (€3.21) also removes the amortization of intangible assets, which recurs; 2022 is left out: a loss of €0.70 a share after €6.3 billion of impairments on Wintershall Dea, and BASF's adjusted figure (€6.96) also removes the amortization of intangible assets, which recurs",
+   "theme_reads": {
+    "CLOUD": "read as out of scope: its registered scope names no chemicals business, and the BASF Report 2022 nowhere contains the word cloud",
+    "ECOMMERCE": "read as out of scope: BASF sells to industry, and the BASF Report 2022 nowhere contains the word e-commerce",
+    "STREAMING": "read as out of scope: the BASF Report 2022 names no television or streaming business",
+    "ENERGY_TRANSITION": "read as touching only the shareholding in Wintershall Dea, outside sales: the BASF Report 2022 speaks of climate policy as a cost of BASF's own energy-intensive production and nowhere says that it strands oil and gas reserves, so the theme has no evidence here",
+    "EV": "read as touching one business, automotive catalysts in the Surface Technologies segment, whose decline the BASF Report 2022 itself expects ('In the medium term, the transition from combustion engines to electromobility will lead to a steady decline in demand.'), beside battery materials as a growth field",
+    "CRYPTO": "read as out of scope: BASF runs no payment, banking or exchange business, and the BASF Report 2022 names no cryptocurrency",
+    "GENAI": "read as out of scope: its registered scope names no chemicals business, and the BASF Report 2022 names artificial intelligence only as a tool of BASF's own ('using artificial intelligence for smart data')",
+    "GLP1": "read as out of scope: BASF makes no food, beverage or medical device brands, and the BASF Report 2022 names no obesity drug"
+   },
+   "ev_watch": {
+    "doc": "BASF Report 2022",
+    "quote": "In the medium term, the transition from combustion engines to electromobility will lead to a steady decline in demand."
+   }
+  },
+  {
+   "published": "2024-02-26",
+   "sources": [
+    "BF99",
+    "BF84",
+    "BF71",
+    "BF65",
+    "BF59"
+   ],
+   "company": "BASF SE",
+   "exchange": "Xetra",
+   "listed_symbol": "BAS",
+   "fy_label": "FY23",
+   "business_line": "chemicals, materials, industrial solutions, surface technologies, nutrition and care, agricultural solutions",
+   "eps_normalized": {
+    "2014": 5.61,
+    "2015": 4.34,
+    "2016": 4.42,
+    "2017": 5.84,
+    "2018": 4.26,
+    "2019": 2.72,
+    "2021": 6.05
+   },
+   "eps_as_reported": {
+    "2014": 5.61,
+    "2015": 4.34,
+    "2016": 4.42,
+    "2017": 6.62,
+    "2018": 5.12,
+    "2019": 9.17,
+    "2020": -1.15,
+    "2021": 6.01,
+    "2022": -0.7,
+    "2023": 0.25
+   },
+   "excluded_years": {
+    "2020": {
+     "note": "2020 is left out: a loss of €1.58 a share from continuing operations after impairments and restructuring, and BASF's adjusted figure (€3.21) also removes the amortization of intangible assets, which recurs",
+     "source": "BF79"
+    },
+    "2022": {
+     "note": "2022 is left out: a loss of €0.70 a share after €6.3 billion of impairments on Wintershall Dea, and BASF's adjusted figure (€6.96) also removes the amortization of intangible assets, which recurs",
+     "source": "BF92"
+    },
+    "2023": {
+     "note": "2023 is left out: €0.25 a share, a small part of the year's figure without its special items (€1,811 million before tax against €225 million of net income), and BASF's adjusted figure (€2.78) also removes the amortization of intangible assets, which recurs",
+     "source": "BF99"
+    }
+   },
+   "revenue_eur_b": {
+    "2014": 74.326,
+    "2015": 70.449,
+    "2016": 57.55,
+    "2017": 61.223,
+    "2018": 60.22,
+    "2019": 59.316,
+    "2020": 59.149,
+    "2021": 78.598,
+    "2022": 87.327,
+    "2023": 68.902
+   },
+   "revenue_label": "sales",
+   "shares_m": {
+    "2014": 918.5,
+    "2015": 918.5,
+    "2016": 918.5,
+    "2017": 918.5,
+    "2018": 918.5,
+    "2019": 918.5,
+    "2020": 918.5,
+    "2021": 918.5,
+    "2022": 893.9,
+    "2023": 892.5
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 2.06,
+   "prev_fy_pretax_margin_note": "FY23 income before income taxes €1,420M / sales €68,902M (BASF Report 2023)",
+   "prev_fy_ebit_margin": 3.25,
+   "prev_fy_sales_growth": -21.1,
+   "prev_fy_og_pct": null,
+   "prev_fy_ch_pct": -79.3,
+   "tax_rate": 0.7331,
+   "tax_note": "FY23 income taxes €1,041M / €1,420M (BASF Report 2023)",
+   "fcf_label": "FY23",
+   "fcf_b": 2.72,
+   "fcf_note": "cash flows from operating activities €8,111M less payments for property, plant and equipment and intangible assets €5,395M",
+   "cash_b": 2.62,
+   "dividend_annual": 3.4,
+   "dividend_note": "the FY2023 dividend proposed to the annual meeting (BASF Report 2023)",
+   "cash_return_text": "892.5 million shares outstanding at the end of 2023 after buybacks, 893.9 million a year before",
+   "groups": [
+    [
+     "Surface Technologies",
+     16.204,
+     -23.9
+    ],
+    [
+     "Materials",
+     14.149,
+     -23.3
+    ],
+    [
+     "Chemicals",
+     10.369,
+     -30.4
+    ],
+    [
+     "Agricultural Solutions",
+     10.092,
+     -1.8
+    ],
+    [
+     "Industrial Solutions",
+     8.01,
+     -19.8
+    ],
+    [
+     "Nutrition & Care",
+     6.858,
+     -15.0
+    ],
+    [
+     "Other",
+     3.22,
+     -26.3
+    ]
+   ],
+   "groups_basis": "FY23 sales by segment (BASF Report 2023)",
+   "why": "'reduce the cyclicality of our earnings.' (BASF Report 2017); the BASF Report 2023 does not use the word for BASF's own business and names demand first among its operational risks: 'The development of our sales markets is one of the strongest sources of opportunities and risks.'",
+   "pe_window_start": null,
+   "normalization": "earnings per share under IFRS as BASF's reports print them; from 2017 from continuing operations, without the oil and gas business (2017 €5.84, €6.62 with it); 2018 as restated without the construction chemicals business (€4.26); 2019 without the book gain on the deconsolidation of Wintershall (€2.72, €9.17 with it); 2021 €6.05 (€6.01 with discontinued operations); 2020 is left out: a loss of €1.58 a share from continuing operations after impairments and restructuring, and BASF's adjusted figure (€3.21) also removes the amortization of intangible assets, which recurs; 2022 is left out: a loss of €0.70 a share after €6.3 billion of impairments on Wintershall Dea, and BASF's adjusted figure (€6.96) also removes the amortization of intangible assets, which recurs; 2023 is left out: €0.25 a share, a small part of the year's figure without its special items (€1,811 million before tax against €225 million of net income), and BASF's adjusted figure (€2.78) also removes the amortization of intangible assets, which recurs",
+   "theme_reads": {
+    "CLOUD": "read as out of scope: its registered scope names no chemicals business, and the BASF Report 2023 nowhere contains the word cloud",
+    "ECOMMERCE": "read as out of scope: BASF sells to industry, and the BASF Report 2023 nowhere contains the word e-commerce",
+    "STREAMING": "read as out of scope: the BASF Report 2023 names no television or streaming business",
+    "ENERGY_TRANSITION": "read as touching only the shareholding in Wintershall Dea, outside sales: the BASF Report 2023 speaks of climate policy as a cost of BASF's own energy-intensive production and nowhere says that it strands oil and gas reserves, so the theme has no evidence here",
+    "EV": "read as touching one business, automotive catalysts in the Surface Technologies segment, whose decline the BASF Report 2023 itself expects ('In the medium term, the transition from combustion engines to electromobility will lead to a steady decline in demand.'), beside battery materials as a growth field",
+    "CRYPTO": "read as out of scope: BASF runs no payment, banking or exchange business, and the BASF Report 2023 names no cryptocurrency",
+    "GENAI": "read as out of scope: its registered scope names no chemicals business, and the BASF Report 2023 names artificial intelligence only as a tool of BASF's own ('We use technologies such as artificial intelligence, big data and the Internet of Things to develop new business models')",
+    "GLP1": "read as out of scope: BASF makes no food, beverage or medical device brands, and the BASF Report 2023 names no obesity drug"
+   },
+   "ev_watch": {
+    "doc": "BASF Report 2023",
+    "quote": "In the medium term, the transition from combustion engines to electromobility will lead to a steady decline in demand."
+   }
+  },
+  {
+   "published": "2025-03-03",
+   "sources": [
+    "BF105",
+    "BF104",
+    "BF99",
+    "BF84",
+    "BF71",
+    "BF65",
+    "BF59"
+   ],
+   "company": "BASF SE",
+   "exchange": "Xetra",
+   "listed_symbol": "BAS",
+   "fy_label": "FY24",
+   "business_line": "chemicals, materials, industrial solutions, surface technologies, nutrition and care, agricultural solutions",
+   "eps_normalized": {
+    "2015": 4.34,
+    "2016": 4.42,
+    "2017": 5.84,
+    "2018": 4.26,
+    "2019": 2.72,
+    "2021": 6.05
+   },
+   "eps_as_reported": {
+    "2015": 4.34,
+    "2016": 4.42,
+    "2017": 6.62,
+    "2018": 5.12,
+    "2019": 9.17,
+    "2020": -1.15,
+    "2021": 6.01,
+    "2022": -0.7,
+    "2023": 0.25,
+    "2024": 1.45
+   },
+   "excluded_years": {
+    "2020": {
+     "note": "2020 is left out: a loss of €1.58 a share from continuing operations after impairments and restructuring, and BASF's adjusted figure (€3.21) also removes the amortization of intangible assets, which recurs",
+     "source": "BF79"
+    },
+    "2022": {
+     "note": "2022 is left out: a loss of €0.70 a share after €6.3 billion of impairments on Wintershall Dea, and BASF's adjusted figure (€6.96) also removes the amortization of intangible assets, which recurs",
+     "source": "BF92"
+    },
+    "2023": {
+     "note": "2023 is left out: €0.25 a share, a small part of the year's figure without its special items (€1,811 million before tax against €225 million of net income), and BASF's adjusted figure (€2.78) also removes the amortization of intangible assets, which recurs",
+     "source": "BF99"
+    },
+    "2024": {
+     "note": "2024 is left out: €1.45 a share, under half the year's figure without its special items (€1,488 million before tax, net of the gain on Wintershall Dea's assets, against €1,298 million of net income), and BASF's adjusted figure (€3.51) also removes the amortization of intangible assets, which recurs",
+     "source": "BF105"
+    }
+   },
+   "revenue_eur_b": {
+    "2015": 70.449,
+    "2016": 57.55,
+    "2017": 61.223,
+    "2018": 60.22,
+    "2019": 59.316,
+    "2020": 59.149,
+    "2021": 78.598,
+    "2022": 87.327,
+    "2023": 68.902,
+    "2024": 65.26
+   },
+   "revenue_label": "sales",
+   "shares_m": {
+    "2015": 918.5,
+    "2016": 918.5,
+    "2017": 918.5,
+    "2018": 918.5,
+    "2019": 918.5,
+    "2020": 918.5,
+    "2021": 918.5,
+    "2022": 893.9,
+    "2023": 892.5,
+    "2024": 892.5
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 3.17,
+   "prev_fy_pretax_margin_note": "FY24 income before income taxes €2,069M / sales €65,260M (BASF Group: Important Figures 2024 (the table of figures of the release of February 28, 2025))",
+   "prev_fy_ebit_margin": 3.12,
+   "prev_fy_sales_growth": -5.3,
+   "prev_fy_og_pct": null,
+   "prev_fy_ch_pct": null,
+   "tax_rate": 0.2977,
+   "tax_note": "FY24 income taxes €616M / €2,069M (BASF Group: Important Figures 2024 (the table of figures of the release of February 28, 2025))",
+   "fcf_label": "FY24",
+   "fcf_b": 0.75,
+   "fcf_note": "free cash flow €748M as the release gives it",
+   "cash_b": null,
+   "dividend_annual": 2.25,
+   "dividend_note": "the FY2024 dividend proposed to the annual meeting (BASF release: BASF increases EBITDA before special items in 2024 due to strong performance of its core businesses)",
+   "cash_return_text": "892.5 million shares outstanding at the end of 2024, as a year before",
+   "groups": [
+    [
+     "Materials",
+     13.51,
+     -4.5
+    ],
+    [
+     "Surface Technologies",
+     12.898,
+     -20.4
+    ],
+    [
+     "Chemicals",
+     10.838,
+     4.5
+    ],
+    [
+     "Agricultural Solutions",
+     9.798,
+     -2.9
+    ],
+    [
+     "Industrial Solutions",
+     8.175,
+     2.1
+    ],
+    [
+     "Nutrition & Care",
+     6.729,
+     -1.9
+    ],
+    [
+     "Other",
+     3.312,
+     2.9
+    ]
+   ],
+   "groups_basis": "FY24 sales by segment (BASF Important Figures 2024)",
+   "why": "'reduce the cyclicality of our earnings.' (BASF Report 2017); the BASF Report 2023 does not use the word for BASF's own business and names demand first among its operational risks: 'The development of our sales markets is one of the strongest sources of opportunities and risks.'",
+   "pe_window_start": null,
+   "normalization": "earnings per share under IFRS as BASF's reports print them; from 2017 from continuing operations, without the oil and gas business (2017 €5.84, €6.62 with it); 2018 as restated without the construction chemicals business (€4.26); 2019 without the book gain on the deconsolidation of Wintershall (€2.72, €9.17 with it); 2021 €6.05 (€6.01 with discontinued operations); 2020 is left out: a loss of €1.58 a share from continuing operations after impairments and restructuring, and BASF's adjusted figure (€3.21) also removes the amortization of intangible assets, which recurs; 2022 is left out: a loss of €0.70 a share after €6.3 billion of impairments on Wintershall Dea, and BASF's adjusted figure (€6.96) also removes the amortization of intangible assets, which recurs; 2023 is left out: €0.25 a share, a small part of the year's figure without its special items (€1,811 million before tax against €225 million of net income), and BASF's adjusted figure (€2.78) also removes the amortization of intangible assets, which recurs; 2024 is left out: €1.45 a share, under half the year's figure without its special items (€1,488 million before tax, net of the gain on Wintershall Dea's assets, against €1,298 million of net income), and BASF's adjusted figure (€3.51) also removes the amortization of intangible assets, which recurs",
+   "theme_reads": {
+    "CLOUD": "read as out of scope: its registered scope names no chemicals business, and the BASF Report 2023 nowhere contains the word cloud",
+    "ECOMMERCE": "read as out of scope: BASF sells to industry, and the BASF Report 2023 nowhere contains the word e-commerce",
+    "STREAMING": "read as out of scope: the BASF Report 2023 names no television or streaming business",
+    "ENERGY_TRANSITION": "read as touching only the shareholding in Wintershall Dea, outside sales: the BASF Report 2023 speaks of climate policy as a cost of BASF's own energy-intensive production and nowhere says that it strands oil and gas reserves, so the theme has no evidence here",
+    "EV": "read as touching one business, automotive catalysts in the Surface Technologies segment, whose decline the BASF Report 2023 itself expects ('In the medium term, the transition from combustion engines to electromobility will lead to a steady decline in demand.'), beside battery materials as a growth field",
+    "CRYPTO": "read as out of scope: BASF runs no payment, banking or exchange business, and the BASF Report 2023 names no cryptocurrency",
+    "GENAI": "read as out of scope: its registered scope names no chemicals business, and the BASF Report 2023 names artificial intelligence only as a tool of BASF's own ('We use technologies such as artificial intelligence, big data and the Internet of Things to develop new business models')",
+    "GLP1": "read as out of scope: BASF makes no food, beverage or medical device brands, and the BASF Report 2023 names no obesity drug"
+   },
+   "ev_watch": {
+    "doc": "BASF Report 2023",
+    "quote": "In the medium term, the transition from combustion engines to electromobility will lead to a steady decline in demand."
+   }
+  },
+  {
+   "published": "2025-03-24",
+   "sources": [
+    "BF106",
+    "BF99",
+    "BF84",
+    "BF71",
+    "BF65",
+    "BF59"
+   ],
+   "company": "BASF SE",
+   "exchange": "Xetra",
+   "listed_symbol": "BAS",
+   "fy_label": "FY24",
+   "business_line": "chemicals, materials, industrial solutions, surface technologies, nutrition and care, agricultural solutions",
+   "eps_normalized": {
+    "2015": 4.34,
+    "2016": 4.42,
+    "2017": 5.84,
+    "2018": 4.26,
+    "2019": 2.72,
+    "2021": 6.05
+   },
+   "eps_as_reported": {
+    "2015": 4.34,
+    "2016": 4.42,
+    "2017": 6.62,
+    "2018": 5.12,
+    "2019": 9.17,
+    "2020": -1.15,
+    "2021": 6.01,
+    "2022": -0.7,
+    "2023": 0.25,
+    "2024": 1.45
+   },
+   "excluded_years": {
+    "2020": {
+     "note": "2020 is left out: a loss of €1.58 a share from continuing operations after impairments and restructuring, and BASF's adjusted figure (€3.21) also removes the amortization of intangible assets, which recurs",
+     "source": "BF79"
+    },
+    "2022": {
+     "note": "2022 is left out: a loss of €0.70 a share after €6.3 billion of impairments on Wintershall Dea, and BASF's adjusted figure (€6.96) also removes the amortization of intangible assets, which recurs",
+     "source": "BF92"
+    },
+    "2023": {
+     "note": "2023 is left out: €0.25 a share, a small part of the year's figure without its special items (€1,811 million before tax against €225 million of net income), and BASF's adjusted figure (€2.78) also removes the amortization of intangible assets, which recurs",
+     "source": "BF99"
+    },
+    "2024": {
+     "note": "2024 is left out: €1.45 a share, under half the year's figure without its special items (€1,488 million before tax, net of the gain on Wintershall Dea's assets, against €1,298 million of net income), and BASF's adjusted figure (€3.51) also removes the amortization of intangible assets, which recurs",
+     "source": "BF105"
+    }
+   },
+   "revenue_eur_b": {
+    "2015": 70.449,
+    "2016": 57.55,
+    "2017": 61.223,
+    "2018": 60.22,
+    "2019": 59.316,
+    "2020": 59.149,
+    "2021": 78.598,
+    "2022": 87.327,
+    "2023": 68.902,
+    "2024": 65.26
+   },
+   "revenue_label": "sales",
+   "shares_m": {
+    "2015": 918.5,
+    "2016": 918.5,
+    "2017": 918.5,
+    "2018": 918.5,
+    "2019": 918.5,
+    "2020": 918.5,
+    "2021": 918.5,
+    "2022": 893.9,
+    "2023": 892.5,
+    "2024": 892.5
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 3.17,
+   "prev_fy_pretax_margin_note": "FY24 income before income taxes €2,069M / sales €65,260M (BASF Report 2024)",
+   "prev_fy_ebit_margin": 3.12,
+   "prev_fy_sales_growth": -5.3,
+   "prev_fy_og_pct": null,
+   "prev_fy_ch_pct": 17.9,
+   "tax_rate": 0.2977,
+   "tax_note": "FY24 income taxes €616M / €2,069M (BASF Report 2024)",
+   "fcf_label": "FY24",
+   "fcf_b": 0.75,
+   "fcf_note": "cash flows from operating activities €6,946M less payments for property, plant and equipment and intangible assets €6,198M",
+   "cash_b": 2.92,
+   "dividend_annual": 2.25,
+   "dividend_note": "the FY2024 dividend proposed to the annual meeting (BASF Report 2024)",
+   "cash_return_text": "892.5 million shares outstanding at the end of 2024, as a year before",
+   "groups": [
+    [
+     "Materials",
+     13.51,
+     -4.5
+    ],
+    [
+     "Surface Technologies",
+     12.898,
+     -20.4
+    ],
+    [
+     "Chemicals",
+     10.838,
+     4.5
+    ],
+    [
+     "Agricultural Solutions",
+     9.798,
+     -2.9
+    ],
+    [
+     "Industrial Solutions",
+     8.175,
+     2.1
+    ],
+    [
+     "Nutrition & Care",
+     6.729,
+     -1.9
+    ],
+    [
+     "Other",
+     3.312,
+     2.9
+    ]
+   ],
+   "groups_basis": "FY24 sales by segment (BASF Report 2024)",
+   "why": "'reduce the cyclicality of our earnings.' (BASF Report 2017); the BASF Report 2024 does not use the word for BASF's own business and names demand first among its operational risks: 'Opportunities and risks arise from the development of our sales markets.'",
+   "pe_window_start": null,
+   "normalization": "earnings per share under IFRS as BASF's reports print them; from 2017 from continuing operations, without the oil and gas business (2017 €5.84, €6.62 with it); 2018 as restated without the construction chemicals business (€4.26); 2019 without the book gain on the deconsolidation of Wintershall (€2.72, €9.17 with it); 2021 €6.05 (€6.01 with discontinued operations); 2020 is left out: a loss of €1.58 a share from continuing operations after impairments and restructuring, and BASF's adjusted figure (€3.21) also removes the amortization of intangible assets, which recurs; 2022 is left out: a loss of €0.70 a share after €6.3 billion of impairments on Wintershall Dea, and BASF's adjusted figure (€6.96) also removes the amortization of intangible assets, which recurs; 2023 is left out: €0.25 a share, a small part of the year's figure without its special items (€1,811 million before tax against €225 million of net income), and BASF's adjusted figure (€2.78) also removes the amortization of intangible assets, which recurs; 2024 is left out: €1.45 a share, under half the year's figure without its special items (€1,488 million before tax, net of the gain on Wintershall Dea's assets, against €1,298 million of net income), and BASF's adjusted figure (€3.51) also removes the amortization of intangible assets, which recurs",
+   "theme_reads": {
+    "CLOUD": "read as out of scope: its registered scope names no chemicals business, and the BASF Report 2024 nowhere contains the word cloud",
+    "ECOMMERCE": "read as out of scope: BASF sells to industry, and the BASF Report 2024 nowhere contains the word e-commerce",
+    "STREAMING": "read as out of scope: the BASF Report 2024 names no television or streaming business",
+    "ENERGY_TRANSITION": "read as touching only the shareholdings in Harbour Energy and the rest of Wintershall Dea, outside sales: the BASF Report 2024 speaks of climate policy as a cost of BASF's own energy-intensive production and nowhere says that it strands oil and gas reserves, so the theme has no evidence here",
+    "EV": "read as touching one business, automotive catalysts in the Surface Technologies segment, whose decline the BASF Report 2024 itself expects ('In the medium term, the transition from combustion engines to electromobility will lead to a steady decline in demand.'), beside battery materials as a growth field",
+    "CRYPTO": "read as out of scope: BASF runs no payment, banking or exchange business, and the BASF Report 2024 names no cryptocurrency",
+    "GENAI": "read as out of scope: its registered scope names no chemicals business, and the BASF Report 2024 names artificial intelligence only as a tool of BASF's own ('increase the use of artificial intelligence (AI)')",
+    "GLP1": "read as out of scope: BASF makes no food, beverage or medical device brands, and the BASF Report 2024 names no obesity drug"
+   },
+   "ev_watch": {
+    "doc": "BASF Report 2024",
+    "quote": "In the medium term, the transition from combustion engines to electromobility will lead to a steady decline in demand."
+   }
+  },
+  {
+   "published": "2025-10-30",
+   "sources": [
+    "BF110",
+    "BF111",
+    "BF106",
+    "BF99",
+    "BF84",
+    "BF71",
+    "BF65",
+    "BF59"
+   ],
+   "company": "BASF SE",
+   "exchange": "Xetra",
+   "listed_symbol": "BAS",
+   "fy_label": "FY24",
+   "business_line": "chemicals, materials, industrial solutions, surface technologies, nutrition and care, agricultural solutions; most of coatings as a discontinued operation",
+   "eps_normalized": {
+    "2015": 4.34,
+    "2016": 4.42,
+    "2017": 5.84,
+    "2018": 4.26,
+    "2019": 2.72,
+    "2021": 6.05
+   },
+   "eps_as_reported": {
+    "2015": 4.34,
+    "2016": 4.42,
+    "2017": 6.62,
+    "2018": 5.12,
+    "2019": 9.17,
+    "2020": -1.15,
+    "2021": 6.01,
+    "2022": -0.7,
+    "2023": 0.25,
+    "2024": 1.45
+   },
+   "excluded_years": {
+    "2020": {
+     "note": "2020 is left out: a loss of €1.58 a share from continuing operations after impairments and restructuring, and BASF's adjusted figure (€3.21) also removes the amortization of intangible assets, which recurs",
+     "source": "BF79"
+    },
+    "2022": {
+     "note": "2022 is left out: a loss of €0.70 a share after €6.3 billion of impairments on Wintershall Dea, and BASF's adjusted figure (€6.96) also removes the amortization of intangible assets, which recurs",
+     "source": "BF92"
+    },
+    "2023": {
+     "note": "2023 is left out: €0.25 a share, a small part of the year's figure without its special items (€1,811 million before tax against €225 million of net income), and BASF's adjusted figure (€2.78) also removes the amortization of intangible assets, which recurs",
+     "source": "BF99"
+    },
+    "2024": {
+     "note": "2024 is left out: €1.45 a share, under half the year's figure without its special items (€1,488 million before tax, net of the gain on Wintershall Dea's assets, against €1,298 million of net income), and BASF's adjusted figure (€3.51) also removes the amortization of intangible assets, which recurs",
+     "source": "BF105"
+    }
+   },
+   "revenue_eur_b": {
+    "2015": 70.449,
+    "2016": 57.55,
+    "2017": 61.223,
+    "2018": 60.22,
+    "2019": 59.316,
+    "2020": 59.149,
+    "2021": 78.598,
+    "2022": 87.327,
+    "2023": 68.902,
+    "2024": 61.444
+   },
+   "revenue_label": "sales",
+   "shares_m": {
+    "2015": 918.5,
+    "2016": 918.5,
+    "2017": 918.5,
+    "2018": 918.5,
+    "2019": 918.5,
+    "2020": 918.5,
+    "2021": 918.5,
+    "2022": 893.9,
+    "2023": 892.5,
+    "2024": 892.5
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 3.03,
+   "prev_fy_pretax_margin_note": "FY24 income before income taxes €1,861M / sales €61,444M (BASF Quarterly Statement 3rd Quarter 2025)",
+   "prev_fy_ebit_margin": 2.95,
+   "prev_fy_sales_growth": -5.3,
+   "prev_fy_og_pct": null,
+   "prev_fy_ch_pct": 17.9,
+   "tax_rate": 0.3079,
+   "tax_note": "FY24 income taxes €573M / €1,861M (BASF Quarterly Statement 3rd Quarter 2025)",
+   "fcf_label": "FY24",
+   "fcf_b": 0.75,
+   "fcf_note": "cash flows from operating activities €6,946M less payments for property, plant and equipment and intangible assets €6,198M",
+   "cash_b": 2.92,
+   "dividend_annual": 2.25,
+   "dividend_note": "the FY2024 dividend proposed to the annual meeting (BASF Report 2024)",
+   "cash_return_text": "892.5 million shares outstanding at the end of 2024, as a year before",
+   "groups": [
+    [
+     "Materials",
+     13.51,
+     null
+    ],
+    [
+     "Chemicals",
+     10.838,
+     null
+    ],
+    [
+     "Agricultural Solutions",
+     9.798,
+     null
+    ],
+    [
+     "Industrial Solutions",
+     9.223,
+     null
+    ],
+    [
+     "Surface Technologies",
+     8.055,
+     null
+    ],
+    [
+     "Nutrition & Care",
+     6.729,
+     null
+    ],
+    [
+     "Other",
+     3.291,
+     null
+    ]
+   ],
+   "groups_basis": "FY24 sales by segment without coatings (BASF's restated figures for 2024; Other is the remainder)",
+   "why": "'reduce the cyclicality of our earnings.' (BASF Report 2017); the BASF Report 2024 does not use the word for BASF's own business and names demand first among its operational risks: 'Opportunities and risks arise from the development of our sales markets.'",
+   "pe_window_start": null,
+   "normalization": "earnings per share under IFRS as BASF's reports print them; from 2017 from continuing operations, without the oil and gas business (2017 €5.84, €6.62 with it); 2018 as restated without the construction chemicals business (€4.26); 2019 without the book gain on the deconsolidation of Wintershall (€2.72, €9.17 with it); 2021 €6.05 (€6.01 with discontinued operations); 2024 sales and income restated without the coatings business; 2020 is left out: a loss of €1.58 a share from continuing operations after impairments and restructuring, and BASF's adjusted figure (€3.21) also removes the amortization of intangible assets, which recurs; 2022 is left out: a loss of €0.70 a share after €6.3 billion of impairments on Wintershall Dea, and BASF's adjusted figure (€6.96) also removes the amortization of intangible assets, which recurs; 2023 is left out: €0.25 a share, a small part of the year's figure without its special items (€1,811 million before tax against €225 million of net income), and BASF's adjusted figure (€2.78) also removes the amortization of intangible assets, which recurs; 2024 is left out: €1.45 a share, under half the year's figure without its special items (€1,488 million before tax, net of the gain on Wintershall Dea's assets, against €1,298 million of net income), and BASF's adjusted figure (€3.51) also removes the amortization of intangible assets, which recurs",
+   "theme_reads": {
+    "CLOUD": "read as out of scope: its registered scope names no chemicals business, and the BASF Report 2024 nowhere contains the word cloud",
+    "ECOMMERCE": "read as out of scope: BASF sells to industry, and the BASF Report 2024 nowhere contains the word e-commerce",
+    "STREAMING": "read as out of scope: the BASF Report 2024 names no television or streaming business",
+    "ENERGY_TRANSITION": "read as touching only the shareholdings in Harbour Energy and the rest of Wintershall Dea, outside sales: the BASF Report 2024 speaks of climate policy as a cost of BASF's own energy-intensive production and nowhere says that it strands oil and gas reserves, so the theme has no evidence here",
+    "EV": "read as touching one business, automotive catalysts in the Surface Technologies segment, whose decline the BASF Report 2024 itself expects ('In the medium term, the transition from combustion engines to electromobility will lead to a steady decline in demand.'), beside battery materials as a growth field",
+    "CRYPTO": "read as out of scope: BASF runs no payment, banking or exchange business, and the BASF Report 2024 names no cryptocurrency",
+    "GENAI": "read as out of scope: its registered scope names no chemicals business, and the BASF Report 2024 names artificial intelligence only as a tool of BASF's own ('increase the use of artificial intelligence (AI)')",
+    "GLP1": "read as out of scope: BASF makes no food, beverage or medical device brands, and the BASF Report 2024 names no obesity drug"
+   },
+   "ev_watch": {
+    "doc": "BASF Report 2024",
+    "quote": "In the medium term, the transition from combustion engines to electromobility will lead to a steady decline in demand."
+   }
+  },
+  {
+   "published": "2026-03-02",
+   "sources": [
+    "BF113",
+    "BF110",
+    "BF99",
+    "BF84",
+    "BF71",
+    "BF65",
+    "BF59"
+   ],
+   "company": "BASF SE",
+   "exchange": "Xetra",
+   "listed_symbol": "BAS",
+   "fy_label": "FY25",
+   "business_line": "chemicals, materials, industrial solutions, surface technologies, nutrition and care, agricultural solutions; most of coatings as a discontinued operation",
+   "eps_normalized": {
+    "2016": 4.42,
+    "2017": 5.84,
+    "2018": 4.26,
+    "2019": 2.72,
+    "2021": 6.05,
+    "2025": 1.63
+   },
+   "eps_as_reported": {
+    "2016": 4.42,
+    "2017": 6.62,
+    "2018": 5.12,
+    "2019": 9.17,
+    "2020": -1.15,
+    "2021": 6.01,
+    "2022": -0.7,
+    "2023": 0.25,
+    "2024": 1.45,
+    "2025": 1.82
+   },
+   "excluded_years": {
+    "2020": {
+     "note": "2020 is left out: a loss of €1.58 a share from continuing operations after impairments and restructuring, and BASF's adjusted figure (€3.21) also removes the amortization of intangible assets, which recurs",
+     "source": "BF79"
+    },
+    "2022": {
+     "note": "2022 is left out: a loss of €0.70 a share after €6.3 billion of impairments on Wintershall Dea, and BASF's adjusted figure (€6.96) also removes the amortization of intangible assets, which recurs",
+     "source": "BF92"
+    },
+    "2023": {
+     "note": "2023 is left out: €0.25 a share, a small part of the year's figure without its special items (€1,811 million before tax against €225 million of net income), and BASF's adjusted figure (€2.78) also removes the amortization of intangible assets, which recurs",
+     "source": "BF99"
+    },
+    "2024": {
+     "note": "2024 is left out: €1.45 a share, under half the year's figure without its special items (€1,488 million before tax, net of the gain on Wintershall Dea's assets, against €1,298 million of net income), and BASF's adjusted figure (€3.51) also removes the amortization of intangible assets, which recurs",
+     "source": "BF105"
+    }
+   },
+   "revenue_eur_b": {
+    "2016": 57.55,
+    "2017": 61.223,
+    "2018": 60.22,
+    "2019": 59.316,
+    "2020": 59.149,
+    "2021": 78.598,
+    "2022": 87.327,
+    "2023": 68.902,
+    "2024": 61.444,
+    "2025": 59.657
+   },
+   "revenue_label": "sales",
+   "shares_m": {
+    "2016": 918.5,
+    "2017": 918.5,
+    "2018": 918.5,
+    "2019": 918.5,
+    "2020": 918.5,
+    "2021": 918.5,
+    "2022": 893.9,
+    "2023": 892.5,
+    "2024": 892.5,
+    "2025": 884.3
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 4.1,
+   "prev_fy_pretax_margin_note": "FY25 income before income taxes €2,447M / sales €59,657M (BASF Report 2025)",
+   "prev_fy_ebit_margin": 2.74,
+   "prev_fy_sales_growth": -2.9,
+   "prev_fy_og_pct": null,
+   "prev_fy_ch_pct": -187.2,
+   "tax_rate": 0.3707,
+   "tax_note": "FY25 income taxes €907M / €2,447M (BASF Report 2025)",
+   "fcf_label": "FY25",
+   "fcf_b": 1.34,
+   "fcf_note": "cash flows from operating activities €5,610M less payments for property, plant and equipment and intangible assets €4,267M",
+   "cash_b": 2.82,
+   "dividend_annual": 2.25,
+   "dividend_note": "the FY2025 dividend proposed to the annual meeting (BASF Report 2025)",
+   "cash_return_text": "884.3 million shares outstanding at the end of 2025 after buybacks, 892.5 million a year before",
+   "groups": [
+    [
+     "Materials",
+     12.742,
+     -5.7
+    ],
+    [
+     "Chemicals",
+     10.055,
+     -7.2
+    ],
+    [
+     "Agricultural Solutions",
+     9.587,
+     -2.2
+    ],
+    [
+     "Surface Technologies",
+     8.967,
+     11.3
+    ],
+    [
+     "Industrial Solutions",
+     8.594,
+     -6.8
+    ],
+    [
+     "Nutrition & Care",
+     6.509,
+     -3.3
+    ],
+    [
+     "Other",
+     3.203,
+     -2.7
+    ]
+   ],
+   "groups_basis": "FY25 sales by segment (BASF Report 2025)",
+   "why": "'reduce the cyclicality of our earnings.' (BASF Report 2017); the BASF Report 2025 does not use the word for BASF's own business and names demand first among its operational risks: 'Opportunities and risks arise from the development of our sales markets.'",
+   "pe_window_start": null,
+   "normalization": "earnings per share under IFRS as BASF's reports print them; from 2017 from continuing operations, without the oil and gas business (2017 €5.84, €6.62 with it); 2018 as restated without the construction chemicals business (€4.26); 2019 without the book gain on the deconsolidation of Wintershall (€2.72, €9.17 with it); 2021 €6.05 (€6.01 with discontinued operations); 2025 €1.63 without the coatings business (€1.82 with it), 2024 sales restated on the same basis; 2020 is left out: a loss of €1.58 a share from continuing operations after impairments and restructuring, and BASF's adjusted figure (€3.21) also removes the amortization of intangible assets, which recurs; 2022 is left out: a loss of €0.70 a share after €6.3 billion of impairments on Wintershall Dea, and BASF's adjusted figure (€6.96) also removes the amortization of intangible assets, which recurs; 2023 is left out: €0.25 a share, a small part of the year's figure without its special items (€1,811 million before tax against €225 million of net income), and BASF's adjusted figure (€2.78) also removes the amortization of intangible assets, which recurs; 2024 is left out: €1.45 a share, under half the year's figure without its special items (€1,488 million before tax, net of the gain on Wintershall Dea's assets, against €1,298 million of net income), and BASF's adjusted figure (€3.51) also removes the amortization of intangible assets, which recurs",
+   "theme_reads": {
+    "CLOUD": "read as out of scope: its registered scope names no chemicals business, and the BASF Report 2025 names the cloud once, as software BASF itself uses",
+    "ECOMMERCE": "read as out of scope: BASF sells to industry, and the BASF Report 2025 nowhere contains the word e-commerce",
+    "STREAMING": "read as out of scope: the BASF Report 2025 names no television or streaming business",
+    "ENERGY_TRANSITION": "read as touching only the shareholdings in Harbour Energy and the rest of Wintershall Dea, outside sales: the BASF Report 2025 speaks of climate policy as a cost of BASF's own energy-intensive production and nowhere says that it strands oil and gas reserves, so the theme has no evidence here",
+    "EV": "read as touching one business, automotive catalysts in the Surface Technologies segment, whose decline the BASF Report 2025 itself expects ('The transition from combustion engines to electromobility will lead to a continuous medium- to long-term decline in demand.'), beside battery materials as a growth field",
+    "CRYPTO": "read as out of scope: BASF runs no payment, banking or exchange business, and the BASF Report 2025 names no cryptocurrency",
+    "GENAI": "read as out of scope: its registered scope names no chemicals business, and the BASF Report 2025 names artificial intelligence only as a tool of BASF's own ('increase the use of artificial intelligence (AI)')",
+    "GLP1": "read as out of scope: BASF makes no food, beverage or medical device brands, and the BASF Report 2025 names no obesity drug"
+   },
+   "ev_watch": {
+    "doc": "BASF Report 2025",
+    "quote": "The transition from combustion engines to electromobility will lead to a continuous medium- to long-term decline in demand."
    }
   }
  ],
@@ -6312,6 +7582,1095 @@
    "lc_note": "sales +42.4% as reported less +1 points of currencies",
    "factors_note": "volumes +6%, prices +36%, acquisitions and divestitures -1%, currencies +1%; Chemicals EBIT €850M against a loss of €504M a year before, its growth measured on the loss's absolute value; the report prints no Oil & Gas segment; earnings per share include discontinued operations",
    "next_print": "Q4 2021 print (February 25, 2022)"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-28",
+   "source": "BF84",
+   "release": "released 2022-02-25",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     19776.0,
+     15905.0
+    ],
+    "ebit_m": [
+     1227.0,
+     932.0
+    ],
+    "pretax_m": [
+     1235.0,
+     947.0
+    ],
+    "net_m": [
+     898.0,
+     1055.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     561.0,
+     160.0
+    ],
+    "fx_points": null,
+    "volume_points": null,
+    "price_points": null,
+    "portfolio_points": null
+   },
+   "sales_b": 19.776,
+   "sales_pct": 24.3,
+   "og_pct": null,
+   "ch_pct": 250.6,
+   "ebit_margin": 6.2,
+   "ebit_margin_bp": 34.5,
+   "pretax_margin": 6.24,
+   "pretax_margin_bp": 29.1,
+   "eps_q": 0.98,
+   "eps_q_prior": 1.15,
+   "shares_m": 918.479,
+   "shares_basis": "the report prints no quarterly average: shares outstanding at year-end",
+   "lc_pct": 24.3,
+   "lc_note": "sales +24.3% as reported: the report states the currency effect for the year only",
+   "factors_note": "volumes, prices and currencies stated for the year only; the report prints no Oil & Gas segment",
+   "next_print": "Q1 2022 print (April 29, 2022)"
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-05-02",
+   "source": "BF86",
+   "release": "released 2022-04-29",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     23083.0,
+     19400.0
+    ],
+    "ebit_m": [
+     2785.0,
+     2311.0
+    ],
+    "pretax_m": [
+     1878.0,
+     2247.0
+    ],
+    "net_m": [
+     1221.0,
+     1718.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     857.0,
+     633.0
+    ],
+    "fx_points": 4.2,
+    "volume_points": -0.8,
+    "price_points": 15.5,
+    "portfolio_points": 0.1
+   },
+   "sales_b": 23.083,
+   "sales_pct": 19.0,
+   "og_pct": null,
+   "ch_pct": 35.4,
+   "ebit_margin": 12.07,
+   "ebit_margin_bp": 15.3,
+   "pretax_margin": 8.14,
+   "pretax_margin_bp": -344.7,
+   "eps_q": 1.34,
+   "eps_q_prior": 1.87,
+   "shares_m": 912.885,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": 14.8,
+   "lc_note": "sales +19.0% as reported less +4.2 points of currencies",
+   "factors_note": "volumes -0.8%, prices +15.5%, acquisitions and divestitures +0.1%, currencies +4.2%; the report prints no Oil & Gas segment",
+   "next_print": "Q2 2022 print (July 27, 2022)"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-28",
+   "source": "BF88",
+   "release": "released 2022-07-27",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     22974.0,
+     19753.0
+    ],
+    "ebit_m": [
+     2350.0,
+     2316.0
+    ],
+    "pretax_m": [
+     2658.0,
+     2189.0
+    ],
+    "net_m": [
+     2090.0,
+     1654.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     851.0,
+     1010.0
+    ],
+    "fx_points": 7.2,
+    "volume_points": -4.4,
+    "price_points": 13.4,
+    "portfolio_points": 0.1
+   },
+   "sales_b": 22.974,
+   "sales_pct": 16.3,
+   "og_pct": null,
+   "ch_pct": -15.7,
+   "ebit_margin": 10.23,
+   "ebit_margin_bp": -149.6,
+   "pretax_margin": 11.57,
+   "pretax_margin_bp": 48.8,
+   "eps_q": 2.31,
+   "eps_q_prior": 1.8,
+   "shares_m": 903.148,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": 9.1,
+   "lc_note": "sales +16.3% as reported less +7.2 points of currencies",
+   "factors_note": "volumes -4.4%, prices +13.4%, acquisitions and divestitures +0.1%, currencies +7.2%; the report prints no Oil & Gas segment",
+   "next_print": "Q3 2022 print (October 26, 2022)"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-27",
+   "source": "BF90",
+   "release": "released 2022-10-26",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     21946.0,
+     19669.0
+    ],
+    "ebit_m": [
+     1294.0,
+     1822.0
+    ],
+    "pretax_m": [
+     1239.0,
+     1777.0
+    ],
+    "net_m": [
+     909.0,
+     1253.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     322.0,
+     877.0
+    ],
+    "fx_points": 8.3,
+    "volume_points": -7.2,
+    "price_points": 9.6,
+    "portfolio_points": 0.9
+   },
+   "sales_b": 21.946,
+   "sales_pct": 11.6,
+   "og_pct": null,
+   "ch_pct": -63.3,
+   "ebit_margin": 5.9,
+   "ebit_margin_bp": -336.7,
+   "pretax_margin": 5.65,
+   "pretax_margin_bp": -338.9,
+   "eps_q": 1.01,
+   "eps_q_prior": 1.36,
+   "shares_m": 897.372,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": 3.3,
+   "lc_note": "sales +11.6% as reported less +8.3 points of currencies",
+   "factors_note": "volumes -7.2%, prices +9.6%, acquisitions and divestitures +0.9%, currencies +8.3%; the report prints no Oil & Gas segment",
+   "next_print": "Q4 2022 print (February 24, 2023)"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-02-27",
+   "source": "BF92",
+   "release": "released 2023-02-24",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     19323.0,
+     19776.0
+    ],
+    "ebit_m": [
+     119.0,
+     1227.0
+    ],
+    "pretax_m": [
+     -4585.0,
+     1235.0
+    ],
+    "net_m": [
+     -4847.0,
+     898.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     -272.0,
+     595.0
+    ],
+    "fx_points": null,
+    "volume_points": null,
+    "price_points": null,
+    "portfolio_points": null
+   },
+   "sales_b": 19.323,
+   "sales_pct": -2.3,
+   "og_pct": null,
+   "ch_pct": -145.7,
+   "ebit_margin": 0.62,
+   "ebit_margin_bp": -558.9,
+   "pretax_margin": -23.73,
+   "pretax_margin_bp": -2997.3,
+   "eps_q": -5.42,
+   "eps_q_prior": 0.98,
+   "shares_m": 893.855,
+   "shares_basis": "the report prints no quarterly average: shares outstanding at year-end",
+   "lc_pct": -2.3,
+   "lc_note": "sales -2.3% as reported: the report states the currency effect for the year only",
+   "factors_note": "volumes, prices and currencies stated for the year only; the report prints no Oil & Gas segment",
+   "next_print": "Q1 2023 print (April 27, 2023)"
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-28",
+   "source": "BF94",
+   "release": "released 2023-04-27",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     19991.0,
+     23083.0
+    ],
+    "ebit_m": [
+     1867.0,
+     2785.0
+    ],
+    "pretax_m": [
+     1930.0,
+     1878.0
+    ],
+    "net_m": [
+     1562.0,
+     1221.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     240.0,
+     857.0
+    ],
+    "fx_points": 0.3,
+    "volume_points": -12.8,
+    "price_points": -0.7,
+    "portfolio_points": -0.2
+   },
+   "sales_b": 19.991,
+   "sales_pct": -13.4,
+   "og_pct": null,
+   "ch_pct": -72.0,
+   "ebit_margin": 9.34,
+   "ebit_margin_bp": -272.6,
+   "pretax_margin": 9.65,
+   "pretax_margin_bp": 151.8,
+   "eps_q": 1.75,
+   "eps_q_prior": 1.34,
+   "shares_m": 893.002,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": -13.7,
+   "lc_note": "sales -13.4% as reported less +0.3 points of currencies",
+   "factors_note": "volumes -12.8%, prices -0.7%, acquisitions and divestitures -0.2%, currencies +0.3%; the report prints no Oil & Gas segment",
+   "next_print": "Q2 2023 print (July 28, 2023)"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-31",
+   "source": "BF96",
+   "release": "released 2023-07-28",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     17305.0,
+     22974.0
+    ],
+    "ebit_m": [
+     974.0,
+     2350.0
+    ],
+    "pretax_m": [
+     851.0,
+     2658.0
+    ],
+    "net_m": [
+     499.0,
+     2090.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     213.0,
+     851.0
+    ],
+    "fx_points": -2.7,
+    "volume_points": -9.9,
+    "price_points": -11.8,
+    "portfolio_points": -0.3
+   },
+   "sales_b": 17.305,
+   "sales_pct": -24.7,
+   "og_pct": null,
+   "ch_pct": -75.0,
+   "ebit_margin": 5.63,
+   "ebit_margin_bp": -460.1,
+   "pretax_margin": 4.92,
+   "pretax_margin_bp": -665.2,
+   "eps_q": 0.56,
+   "eps_q_prior": 2.31,
+   "shares_m": 892.522,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": -22.0,
+   "lc_note": "sales -24.7% as reported less -2.7 points of currencies",
+   "factors_note": "volumes -9.9%, prices -11.8%, acquisitions and divestitures -0.3%, currencies -2.7%; the report prints no Oil & Gas segment",
+   "next_print": "Q3 2023 print (October 31, 2023)"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-11-01",
+   "source": "BF97",
+   "release": "released 2023-10-31",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     15735.0,
+     21946.0
+    ],
+    "ebit_m": [
+     394.0,
+     1294.0
+    ],
+    "pretax_m": [
+     -38.0,
+     1239.0
+    ],
+    "net_m": [
+     -249.0,
+     909.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     46.0,
+     322.0
+    ],
+    "fx_points": -4.2,
+    "volume_points": -9.4,
+    "price_points": -14.4,
+    "portfolio_points": -0.3
+   },
+   "sales_b": 15.735,
+   "sales_pct": -28.3,
+   "og_pct": null,
+   "ch_pct": -85.7,
+   "ebit_margin": 2.5,
+   "ebit_margin_bp": -339.2,
+   "pretax_margin": -0.24,
+   "pretax_margin_bp": -588.7,
+   "eps_q": -0.28,
+   "eps_q_prior": 1.01,
+   "shares_m": 892.522,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": -24.1,
+   "lc_note": "sales -28.3% as reported less -4.2 points of currencies",
+   "factors_note": "volumes -9.4%, prices -14.4%, acquisitions and divestitures -0.3%, currencies -4.2%; the report prints no Oil & Gas segment",
+   "next_print": "Q4 2023 print (February 23, 2024)"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-02-26",
+   "source": "BF99",
+   "release": "released 2024-02-23",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     15871.0,
+     19323.0
+    ],
+    "ebit_m": [
+     -995.0,
+     119.0
+    ],
+    "pretax_m": [
+     -1323.0,
+     -4585.0
+    ],
+    "net_m": [
+     -1587.0,
+     -4847.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     -134.0,
+     -272.0
+    ],
+    "fx_points": null,
+    "volume_points": null,
+    "price_points": null,
+    "portfolio_points": null
+   },
+   "sales_b": 15.871,
+   "sales_pct": -17.9,
+   "og_pct": null,
+   "ch_pct": 50.7,
+   "ebit_margin": -6.27,
+   "ebit_margin_bp": -688.5,
+   "pretax_margin": -8.34,
+   "pretax_margin_bp": 1539.2,
+   "eps_q": -1.78,
+   "eps_q_prior": -5.42,
+   "shares_m": 892.522,
+   "shares_basis": "the report prints no quarterly average: shares outstanding at year-end",
+   "lc_pct": -17.9,
+   "lc_note": "sales -17.9% as reported: the report states the currency effect for the year only",
+   "factors_note": "volumes, prices and currencies stated for the year only; Chemicals EBIT €-134M against a loss of €272M a year before, its growth measured on the loss's absolute value; the report prints no Oil & Gas segment",
+   "next_print": "Q1 2024 print (April 25, 2024)"
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-26",
+   "source": "BF100",
+   "release": "released 2024-04-25",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     17553.0,
+     19991.0
+    ],
+    "ebit_m": [
+     1689.0,
+     1867.0
+    ],
+    "pretax_m": [
+     1772.0,
+     1930.0
+    ],
+    "net_m": [
+     1368.0,
+     1562.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     253.0,
+     240.0
+    ],
+    "fx_points": -2.2,
+    "volume_points": 0.5,
+    "price_points": -10.4,
+    "portfolio_points": -0.1
+   },
+   "sales_b": 17.553,
+   "sales_pct": -12.2,
+   "og_pct": null,
+   "ch_pct": 5.4,
+   "ebit_margin": 9.62,
+   "ebit_margin_bp": 28.3,
+   "pretax_margin": 10.1,
+   "pretax_margin_bp": 44.1,
+   "eps_q": 1.53,
+   "eps_q_prior": 1.75,
+   "shares_m": 892.522,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": -10.0,
+   "lc_note": "sales -12.2% as reported less -2.2 points of currencies",
+   "factors_note": "volumes +0.5%, prices -10.4%, acquisitions and divestitures -0.1%, currencies -2.2%; the report prints no Oil & Gas segment",
+   "next_print": "Q2 2024 print (July 26, 2024)"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-29",
+   "source": "BF101",
+   "release": "released 2024-07-26",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     16111.0,
+     17305.0
+    ],
+    "ebit_m": [
+     516.0,
+     974.0
+    ],
+    "pretax_m": [
+     398.0,
+     851.0
+    ],
+    "net_m": [
+     430.0,
+     499.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     230.0,
+     213.0
+    ],
+    "fx_points": -0.9,
+    "volume_points": 0.5,
+    "price_points": -6.4,
+    "portfolio_points": -0.1
+   },
+   "sales_b": 16.111,
+   "sales_pct": -6.9,
+   "og_pct": null,
+   "ch_pct": 8.0,
+   "ebit_margin": 3.2,
+   "ebit_margin_bp": -242.6,
+   "pretax_margin": 2.47,
+   "pretax_margin_bp": -244.7,
+   "eps_q": 0.48,
+   "eps_q_prior": 0.56,
+   "shares_m": 892.522,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": -6.0,
+   "lc_note": "sales -6.9% as reported less -0.9 points of currencies",
+   "factors_note": "volumes +0.5%, prices -6.4%, acquisitions and divestitures -0.1%, currencies -0.9%; the report prints no Oil & Gas segment",
+   "next_print": "Q3 2024 print (October 30, 2024)"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-31",
+   "source": "BF102",
+   "release": "released 2024-10-30",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     15739.0,
+     15735.0
+    ],
+    "ebit_m": [
+     250.0,
+     394.0
+    ],
+    "pretax_m": [
+     570.0,
+     -38.0
+    ],
+    "net_m": [
+     287.0,
+     -249.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     132.0,
+     46.0
+    ],
+    "fx_points": -2.6,
+    "volume_points": 4.9,
+    "price_points": -2.2,
+    "portfolio_points": -0.1
+   },
+   "sales_b": 15.739,
+   "sales_pct": 0.0,
+   "og_pct": null,
+   "ch_pct": 187.0,
+   "ebit_margin": 1.59,
+   "ebit_margin_bp": -91.6,
+   "pretax_margin": 3.62,
+   "pretax_margin_bp": 386.3,
+   "eps_q": 0.32,
+   "eps_q_prior": -0.28,
+   "shares_m": 892.522,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": 2.6,
+   "lc_note": "sales +0.0% as reported less -2.6 points of currencies",
+   "factors_note": "volumes +4.9%, prices -2.2%, acquisitions and divestitures -0.1%, currencies -2.6%; the report prints no Oil & Gas segment",
+   "next_print": "Q4 2024 print (February 28, 2025)"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-03-03",
+   "source": "BF105",
+   "release": "released 2025-02-28",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     15856.0,
+     15871.0
+    ],
+    "ebit_m": [
+     -422.0,
+     -995.0
+    ],
+    "pretax_m": [
+     -671.0,
+     -1323.0
+    ],
+    "net_m": [
+     -786.0,
+     -1587.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": null,
+    "fx_points": null,
+    "volume_points": null,
+    "price_points": null,
+    "portfolio_points": null
+   },
+   "sales_b": 15.856,
+   "sales_pct": -0.1,
+   "og_pct": null,
+   "ch_pct": null,
+   "ebit_margin": -2.66,
+   "ebit_margin_bp": 360.8,
+   "pretax_margin": -4.23,
+   "pretax_margin_bp": 410.4,
+   "eps_q": -0.88,
+   "eps_q_prior": -1.78,
+   "shares_m": 892.522,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": -0.1,
+   "lc_note": "sales -0.1% as reported: the release's table states no currency effect",
+   "factors_note": "volumes, prices and currencies not stated in the release's table; the release prints no EBIT by segment, so Chemicals EBIT is not reported yet; the report prints no Oil & Gas segment",
+   "next_print": "Q1 2025 print (May 2, 2025)"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-03-24",
+   "source": "BF106",
+   "release": "released 2025-03-21",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     15856.0,
+     15871.0
+    ],
+    "ebit_m": [
+     -422.0,
+     -995.0
+    ],
+    "pretax_m": [
+     -671.0,
+     -1323.0
+    ],
+    "net_m": [
+     -786.0,
+     -1587.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     -186.0,
+     -135.0
+    ],
+    "fx_points": null,
+    "volume_points": null,
+    "price_points": null,
+    "portfolio_points": null
+   },
+   "sales_b": 15.856,
+   "sales_pct": -0.1,
+   "og_pct": null,
+   "ch_pct": -37.8,
+   "ebit_margin": -2.66,
+   "ebit_margin_bp": 360.8,
+   "pretax_margin": -4.23,
+   "pretax_margin_bp": 410.4,
+   "eps_q": -0.88,
+   "eps_q_prior": -1.78,
+   "shares_m": 892.522,
+   "shares_basis": "the report prints no quarterly average: shares outstanding at year-end",
+   "lc_pct": -0.1,
+   "lc_note": "sales -0.1% as reported: the report states the currency effect for the year only",
+   "factors_note": "volumes, prices and currencies stated for the year only; Chemicals EBIT €-186M against a loss of €135M a year before, its growth measured on the loss's absolute value; Chemicals EBIT of the quarter is the year's (€429M, €364M) less the nine months' (€615M, €499M); the report prints no Oil & Gas segment",
+   "next_print": "Q1 2025 print (May 2, 2025)"
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-05-05",
+   "source": "BF107",
+   "release": "released 2025-05-02",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     17402.0,
+     17553.0
+    ],
+    "ebit_m": [
+     1197.0,
+     1689.0
+    ],
+    "pretax_m": [
+     1047.0,
+     1772.0
+    ],
+    "net_m": [
+     808.0,
+     1368.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     116.0,
+     253.0
+    ],
+    "fx_points": 0.4,
+    "volume_points": -0.9,
+    "price_points": -0.6,
+    "portfolio_points": 0.2
+   },
+   "sales_b": 17.402,
+   "sales_pct": -0.9,
+   "og_pct": null,
+   "ch_pct": -54.2,
+   "ebit_margin": 6.88,
+   "ebit_margin_bp": -274.4,
+   "pretax_margin": 6.02,
+   "pretax_margin_bp": -407.9,
+   "eps_q": 0.91,
+   "eps_q_prior": 1.53,
+   "shares_m": 892.522,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": -1.3,
+   "lc_note": "sales -0.9% as reported less +0.4 points of currencies",
+   "factors_note": "volumes -0.9%, prices -0.6%, acquisitions and divestitures +0.2%, currencies +0.4%; the report prints no Oil & Gas segment",
+   "next_print": "Q2 2025 print (July 30, 2025)"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-31",
+   "source": "BF109",
+   "release": "released 2025-07-30",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     15769.0,
+     16111.0
+    ],
+    "ebit_m": [
+     494.0,
+     516.0
+    ],
+    "pretax_m": [
+     316.0,
+     398.0
+    ],
+    "net_m": [
+     79.0,
+     430.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     -48.0,
+     230.0
+    ],
+    "fx_points": -3.7,
+    "volume_points": 4.0,
+    "price_points": -3.0,
+    "portfolio_points": 0.5
+   },
+   "sales_b": 15.769,
+   "sales_pct": -2.1,
+   "og_pct": null,
+   "ch_pct": -120.9,
+   "ebit_margin": 3.13,
+   "ebit_margin_bp": -7.0,
+   "pretax_margin": 2.0,
+   "pretax_margin_bp": -46.6,
+   "eps_q": 0.09,
+   "eps_q_prior": 0.48,
+   "shares_m": 892.522,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": 1.6,
+   "lc_note": "sales -2.1% as reported less -3.7 points of currencies",
+   "factors_note": "volumes +4%, prices -3%, acquisitions and divestitures +0.5%, currencies -3.7%; the report prints no Oil & Gas segment",
+   "next_print": "Q3 2025 print (October 29, 2025)"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-30",
+   "source": "BF110",
+   "release": "released 2025-10-29",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     14328.0,
+     14816.0
+    ],
+    "ebit_m": [
+     232.0,
+     191.0
+    ],
+    "pretax_m": [
+     140.0,
+     516.0
+    ],
+    "net_m": [
+     172.0,
+     287.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     -8.0,
+     132.0
+    ],
+    "fx_points": -3.9,
+    "volume_points": 1.4,
+    "price_points": -1.7,
+    "portfolio_points": 1.0
+   },
+   "sales_b": 14.328,
+   "sales_pct": -3.3,
+   "og_pct": null,
+   "ch_pct": -106.1,
+   "ebit_margin": 1.62,
+   "ebit_margin_bp": 33.0,
+   "pretax_margin": 0.98,
+   "pretax_margin_bp": -250.6,
+   "eps_q": 0.19,
+   "eps_q_prior": 0.32,
+   "shares_m": 892.522,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": 0.6,
+   "lc_note": "sales -3.3% as reported less -3.9 points of currencies",
+   "factors_note": "volumes +1.4%, prices -1.7%, acquisitions and divestitures +1%, currencies -3.9%; the report prints no Oil & Gas segment; sales and EBIT exclude the coatings business, earnings per share include it as a discontinued operation",
+   "next_print": "Q4 2025 print (February 27, 2026)"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-03-02",
+   "source": "BF113",
+   "release": "released 2026-02-27",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     14032.0,
+     14863.0
+    ],
+    "ebit_m": [
+     -153.0,
+     -423.0
+    ],
+    "pretax_m": [
+     1073.0,
+     -666.0
+    ],
+    "net_m": [
+     560.0,
+     -786.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     -434.0,
+     -186.0
+    ],
+    "fx_points": null,
+    "volume_points": null,
+    "price_points": null,
+    "portfolio_points": null
+   },
+   "sales_b": 14.032,
+   "sales_pct": -5.6,
+   "og_pct": null,
+   "ch_pct": -133.3,
+   "ebit_margin": -1.09,
+   "ebit_margin_bp": 175.6,
+   "pretax_margin": 7.65,
+   "pretax_margin_bp": 1212.8,
+   "eps_q": 0.63,
+   "eps_q_prior": -0.88,
+   "shares_m": 884.325,
+   "shares_basis": "the report prints no quarterly average: shares outstanding at year-end",
+   "lc_pct": -5.6,
+   "lc_note": "sales -5.6% as reported: the report states the currency effect for the year only",
+   "factors_note": "volumes, prices and currencies stated for the year only; Chemicals EBIT €-434M against a loss of €186M a year before, its growth measured on the loss's absolute value; Chemicals EBIT of the quarter is the year's (€-374M, €429M) less the nine months' (€60M, €615M); the report prints no Oil & Gas segment; sales and EBIT exclude the coatings business, earnings per share include it as a discontinued operation",
+   "next_print": "Q1 2026 print (April 30, 2026)"
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-05-04",
+   "source": "BF114",
+   "release": "released 2026-04-30",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     16020.0,
+     16509.0
+    ],
+    "ebit_m": [
+     1261.0,
+     1160.0
+    ],
+    "pretax_m": [
+     1098.0,
+     1013.0
+    ],
+    "net_m": [
+     927.0,
+     808.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     -65.0,
+     116.0
+    ],
+    "fx_points": -5.6,
+    "volume_points": 4.3,
+    "price_points": -1.2,
+    "portfolio_points": -0.4
+   },
+   "sales_b": 16.02,
+   "sales_pct": -3.0,
+   "og_pct": null,
+   "ch_pct": -156.0,
+   "ebit_margin": 7.87,
+   "ebit_margin_bp": 84.5,
+   "pretax_margin": 6.85,
+   "pretax_margin_bp": 71.8,
+   "eps_q": 1.06,
+   "eps_q_prior": 0.91,
+   "shares_m": 878.365,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": 2.6,
+   "lc_note": "sales -3.0% as reported less -5.6 points of currencies",
+   "factors_note": "volumes +4.3%, prices -1.2%, acquisitions and divestitures -0.4%, currencies -5.6%; the report prints no Oil & Gas segment; sales and EBIT exclude the coatings business, earnings per share include it as a discontinued operation",
+   "next_print": "Q2 2026 print (July 29, 2026)"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-30",
+   "source": "BF116",
+   "release": "released 2026-07-29",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     17206.0,
+     14788.0
+    ],
+    "ebit_m": [
+     937.0,
+     395.0
+    ],
+    "pretax_m": [
+     780.0,
+     221.0
+    ],
+    "net_m": [
+     4144.0,
+     79.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     50.0,
+     -48.0
+    ],
+    "fx_points": -1.2,
+    "volume_points": 7.3,
+    "price_points": 11.5,
+    "portfolio_points": -1.2
+   },
+   "sales_b": 17.206,
+   "sales_pct": 16.4,
+   "og_pct": null,
+   "ch_pct": 204.2,
+   "ebit_margin": 5.45,
+   "ebit_margin_bp": 277.5,
+   "pretax_margin": 4.53,
+   "pretax_margin_bp": 303.9,
+   "eps_q": 4.78,
+   "eps_q_prior": 0.09,
+   "shares_m": 867.184,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": 17.6,
+   "lc_note": "sales +16.4% as reported less -1.2 points of currencies",
+   "factors_note": "volumes +7.3%, prices +11.5%, acquisitions and divestitures -1.2%, currencies -1.2%; Chemicals EBIT €50M against a loss of €48M a year before, its growth measured on the loss's absolute value; the report prints no Oil & Gas segment; sales and EBIT exclude the coatings business, earnings per share include it as a discontinued operation",
+   "next_print": "Q3 2026 print (October 28, 2026)"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-29",
+   "source": "BF117",
+   "release": "released 2026-10-28",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     16360.0,
+     14328.0
+    ],
+    "ebit_m": [
+     -98.0,
+     232.0
+    ],
+    "pretax_m": [
+     -41.0,
+     140.0
+    ],
+    "net_m": [
+     155.0,
+     172.0
+    ],
+    "og_ebit_m": null,
+    "ch_ebit_m": [
+     53.0,
+     -8.0
+    ],
+    "fx_points": 1.7,
+    "volume_points": 2.1,
+    "price_points": 11.7,
+    "portfolio_points": -1.3
+   },
+   "sales_b": 16.36,
+   "sales_pct": 14.2,
+   "og_pct": null,
+   "ch_pct": 762.5,
+   "ebit_margin": -0.6,
+   "ebit_margin_bp": -221.8,
+   "pretax_margin": -0.25,
+   "pretax_margin_bp": -122.8,
+   "eps_q": 0.18,
+   "eps_q_prior": 0.19,
+   "shares_m": 859.222,
+   "shares_basis": "weighted average of the quarter",
+   "lc_pct": 12.5,
+   "lc_note": "sales +14.2% as reported less +1.7 points of currencies",
+   "factors_note": "volumes +2.1%, prices +11.7%, acquisitions and divestitures -1.3%, currencies +1.7%; Chemicals EBIT €53M against a loss of €8M a year before, its growth measured on the loss's absolute value; the report prints no Oil & Gas segment; sales and EBIT exclude the coatings business, earnings per share include it as a discontinued operation",
+   "next_print": "Q4 2026 print (February 26, 2027)"
   }
  ],
  "guides": [
@@ -6906,6 +9265,354 @@
     28.5,
     31.9
    ]
+  },
+  {
+   "fy": 2022,
+   "published": "2022-02-28",
+   "source": "BF84",
+   "doc": "BASF Report 2021",
+   "words": "We expect global economic growth to be somewhat more moderate in 2022 following the very strong recovery in 2021.",
+   "sales_b": 75.5,
+   "sales_growth": -3.9,
+   "sales_word": "between",
+   "sales_quote": "Forecast sales of between €74 billion and €77 billion",
+   "sales_range_b": [
+    74.0,
+    77.0
+   ],
+   "sales_range_growth": [
+    -5.9,
+    -2.0
+   ]
+  },
+  {
+   "fy": 2022,
+   "published": "2022-04-12",
+   "source": "BF85",
+   "doc": "BASF release of April 11, 2022",
+   "words": "The BASF Group’s operating business performed better than in the first quarter of 2021."
+  },
+  {
+   "fy": 2022,
+   "published": "2022-05-02",
+   "source": "BF86",
+   "doc": "BASF Quarterly Statement 1st Quarter 2022",
+   "words": "We are maintaining the sales and earnings forecast for the BASF Group made in the BASF Report 2021",
+   "sales_b": 75.5,
+   "sales_growth": -3.9,
+   "sales_word": "between",
+   "sales_quote": "Sales of between €74 billion and €77 billion",
+   "sales_range_b": [
+    74.0,
+    77.0
+   ],
+   "sales_range_growth": [
+    -5.9,
+    -2.0
+   ]
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-12",
+   "source": "BF87",
+   "doc": "BASF release of July 11, 2022",
+   "words": "The forecast published by the BASF Group for the 2022 business year remains unchanged for the time being."
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-28",
+   "source": "BF88",
+   "doc": "BASF Half-Year Financial Report 2022",
+   "words": "Based on the very positive business development in the first half of 2022 and the above assumptions, the forecast for the BASF Group for the 2022 business year was adjusted",
+   "sales_b": 87.5,
+   "sales_growth": 11.3,
+   "sales_word": "between",
+   "sales_quote": "Sales growth to between €86 billion and €89 billion",
+   "sales_range_b": [
+    86.0,
+    89.0
+   ],
+   "sales_range_growth": [
+    9.4,
+    13.2
+   ]
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-13",
+   "source": "BF89",
+   "doc": "BASF release of October 12, 2022",
+   "words": "The outlook published by the BASF Group for the 2022 business year in July remains unchanged."
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-27",
+   "source": "BF90",
+   "doc": "BASF Quarterly Statement 3rd Quarter 2022",
+   "words": "Despite the significant weakening of the economic environment in the third quarter of 2022, the BASF Group’s forecast for the 2022 business year published in the Half-Year Financial Report 2022 remains unchanged",
+   "sales_b": 87.5,
+   "sales_growth": 11.3,
+   "sales_word": "between",
+   "sales_quote": "Sales of between €86 billion and €89 billion",
+   "sales_range_b": [
+    86.0,
+    89.0
+   ],
+   "sales_range_growth": [
+    9.4,
+    13.2
+   ]
+  },
+  {
+   "fy": 2022,
+   "published": "2023-01-18",
+   "source": "BF91",
+   "doc": "BASF release of January 17, 2023",
+   "words": "The increase in sales was mainly driven by higher prices and positive currency effects.",
+   "sales_b": 87.327,
+   "sales_growth": 11.1,
+   "sales_word": "preliminary",
+   "sales_quote": "Expected sales of €87,327 million"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-02-27",
+   "source": "BF92",
+   "doc": "BASF Report 2022",
+   "words": "demand, which is why we only expect moderate growth for the global economy in 2023.",
+   "sales_b": 85.5,
+   "sales_growth": -2.1,
+   "sales_word": "between",
+   "sales_quote": "Sales of between €84 billion and €87 billion",
+   "sales_range_b": [
+    84.0,
+    87.0
+   ],
+   "sales_range_growth": [
+    -3.8,
+    -0.4
+   ]
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-13",
+   "source": "BF93",
+   "doc": "BASF release of April 12, 2023",
+   "words": "This was mainly driven by considerably lower volumes."
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-28",
+   "source": "BF94",
+   "doc": "BASF Quarterly Statement 1st Quarter 2023",
+   "words": "The development of the global economy is still subject to great uncertainty.",
+   "sales_b": 85.5,
+   "sales_growth": -2.1,
+   "sales_word": "between",
+   "sales_quote": "Sales of between €84 billion and €87 billion",
+   "sales_range_b": [
+    84.0,
+    87.0
+   ],
+   "sales_range_growth": [
+    -3.8,
+    -0.4
+   ]
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-13",
+   "source": "BF95",
+   "doc": "BASF release of July 12, 2023",
+   "words": "With this, BASF also expects a weaker sales and earnings development than previously forecast and adjusts its outlook for the full-year 2023.",
+   "sales_b": 74.5,
+   "sales_growth": -14.7,
+   "sales_word": "between",
+   "sales_quote": "The company now anticipates sales of between €73 billion and €76 billion in 2023",
+   "sales_range_b": [
+    73.0,
+    76.0
+   ],
+   "sales_range_growth": [
+    -16.4,
+    -13.0
+   ]
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-31",
+   "source": "BF96",
+   "doc": "BASF Half-Year Financial Report 2023",
+   "words": "Based on the adjusted expectations for further development in the second half of the year, the forecast for the BASF Group for the 2023 business year was adjusted",
+   "sales_b": 74.5,
+   "sales_growth": -14.7,
+   "sales_word": "between",
+   "sales_quote": "Sales of between €73 billion and €76 billion",
+   "sales_range_b": [
+    73.0,
+    76.0
+   ],
+   "sales_range_growth": [
+    -16.4,
+    -13.0
+   ]
+  },
+  {
+   "fy": 2023,
+   "published": "2023-11-01",
+   "source": "BF97",
+   "doc": "BASF Quarterly Statement 3rd Quarter 2023",
+   "words": "There was still very little momentum in the global economy in the third quarter of 2023.",
+   "sales_b": 74.5,
+   "sales_growth": -14.7,
+   "sales_word": "between",
+   "sales_quote": "Sales of between €73 billion and €76 billion",
+   "sales_range_b": [
+    73.0,
+    76.0
+   ],
+   "sales_range_growth": [
+    -16.4,
+    -13.0
+   ]
+  },
+  {
+   "fy": 2023,
+   "published": "2024-01-22",
+   "source": "BF98",
+   "doc": "BASF release of January 19, 2024",
+   "words": "The decrease compared with the prior year is due to sales-related lower margins, which could not be offset by the achieved fixed cost reduction.",
+   "sales_b": 68.902,
+   "sales_growth": -21.1,
+   "sales_word": "preliminary",
+   "sales_quote": "Expected BASF Group sales for the full year 2023 of €68,902 million"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-02-26",
+   "source": "BF99",
+   "doc": "BASF Report 2023",
+   "words": "We expect the weakness in global economic momentum from 2023 to continue in the first half of 2024."
+  },
+  {
+   "fy": 2024,
+   "published": "2024-04-26",
+   "source": "BF100",
+   "doc": "BASF Quarterly Statement 1st Quarter 2024",
+   "words": "The development of the global economy is still subject to great uncertainty."
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-29",
+   "source": "BF101",
+   "doc": "BASF Half-Year Financial Report 2024",
+   "words": "The BASF Group’s forecast for the 2024 business year published in the BASF Report 2023 also remains unchanged"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-31",
+   "source": "BF102",
+   "doc": "BASF Quarterly Statement 3rd Quarter 2024",
+   "words": "The BASF Group’s forecast for the 2024 business year published in the BASF Report 2023 also remains unchanged"
+  },
+  {
+   "fy": 2024,
+   "published": "2025-01-27",
+   "source": "BF103",
+   "doc": "BASF release of January 24, 2025",
+   "words": "While volumes slightly increased, sales prices declined but showed a steady price recovery throughout 2024 compared with the respective quarter of the previous year.",
+   "sales_b": 65.3,
+   "sales_growth": -5.2,
+   "sales_word": "preliminary",
+   "sales_quote": "sales for the full year 2024 are expected to be €65.3 billion"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-03-03",
+   "source": "BF104",
+   "doc": "BASF release of February 28, 2025",
+   "words": "All segments, with the exception of Chemicals, are likely to contribute to the increase in earnings."
+  },
+  {
+   "fy": 2025,
+   "published": "2025-03-24",
+   "source": "BF106",
+   "doc": "BASF Report 2024",
+   "words": "Our forecast for the BASF Group and segments for 2025 is based on the assumption that a moderate recovery in demand for goods will support the growth in gross domestic product and industrial production."
+  },
+  {
+   "fy": 2025,
+   "published": "2025-05-05",
+   "source": "BF107",
+   "doc": "BASF Quarterly Statement 1st Quarter 2025",
+   "words": "A reliable quantification of the impact on the global economy is not possible at this time."
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-14",
+   "source": "BF108",
+   "doc": "BASF release of July 11, 2025",
+   "words": "BASF expects earnings development to be weaker than previously forecast and adjusts its outlook for the full-year 2025."
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-31",
+   "source": "BF109",
+   "doc": "BASF Half-Year Financial Report 2025",
+   "words": "Due to ongoing macroeconomic and geopolitical uncertainties, BASF has adjusted its assumptions for the full year 2025."
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-30",
+   "source": "BF110",
+   "doc": "BASF Quarterly Statement 3rd Quarter 2025",
+   "words": "Given the major uncertainties relating to future economic development, BASF maintains its previous assumptions regarding the global economic environment in 2025 unchanged"
+  },
+  {
+   "fy": 2025,
+   "published": "2026-01-23",
+   "source": "BF112",
+   "doc": "BASF release of January 22, 2026",
+   "words": "While volumes increased slightly in 2025, negative currency effects and slightly lower prices burdened sales development.",
+   "sales_b": 59.7,
+   "sales_growth": -2.8,
+   "sales_word": "preliminary",
+   "sales_quote": "sales for the full year 2025 are expected to be €59.7 billion"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-03-02",
+   "source": "BF113",
+   "doc": "BASF Report 2025",
+   "words": "Against this background, we expect more subdued development of the global economy as well as industrial and chemical production in 2026."
+  },
+  {
+   "fy": 2026,
+   "published": "2026-05-04",
+   "source": "BF114",
+   "doc": "BASF Quarterly Statement 1st Quarter 2026",
+   "words": "Given the high level of uncertainty about how the conflict in the Middle East will play out, BASF is not changing its assumptions at this time regarding the global economic environment in 2026"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-16",
+   "source": "BF115",
+   "doc": "BASF release of July 15, 2026",
+   "words": "In light of the better-than-expected business development, BASF is increasing its full-year 2026 outlook for EBITDA before special items."
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-30",
+   "source": "BF116",
+   "doc": "BASF Half-Year Financial Report 2026",
+   "words": "The development of the global economy and regional chemical markets in the second half of 2026 remains highly uncertain."
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-29",
+   "source": "BF117",
+   "doc": "BASF Quarterly Statement 3rd Quarter 2026",
+   "words": "Given the continuing uncertainty surrounding further geopolitical and global economic developments, we maintain the macroeconomic assumptions published in the Half-Year Financial Report 2026"
   }
  ],
  "dividends": [],
@@ -7602,6 +10309,50 @@
    "book_gain_m": 5684.0,
    "eps": 9.17,
    "source": "BF71"
+  }
+ },
+ "one_off_tests_2021_2025": {
+  "2021": {
+   "special_items_ebit_m": -91.0,
+   "special_items_shareholdings_and_financial_m": 0.0,
+   "net_income_continuing_m": 5559.0,
+   "share_of_income_without_them": 0.984,
+   "kept": true,
+   "source": "BF84"
+  },
+  "2022": {
+   "special_items_ebit_m": -330.0,
+   "special_items_shareholdings_and_financial_m": -6307.0,
+   "net_income_continuing_m": -627.0,
+   "share_of_income_without_them": null,
+   "kept": false,
+   "source": "BF92, BF99"
+  },
+  "2023": {
+   "special_items_ebit_m": -1566.0,
+   "special_items_shareholdings_and_financial_m": -245.0,
+   "net_income_continuing_m": 225.0,
+   "share_of_income_without_them": 0.111,
+   "kept": false,
+   "source": "BF99"
+  },
+  "2024": {
+   "special_items_ebit_m": -1878.0,
+   "special_items_shareholdings_and_financial_m": 386.0,
+   "net_income_continuing_m": 1298.0,
+   "share_of_income_without_them": 0.465,
+   "kept": false,
+   "source": "BF106",
+   "after_tax_pro_rata": 0.493,
+   "after_tax_all_to_one_offs": 0.506
+  },
+  "2025": {
+   "special_items_ebit_m": -1253.0,
+   "special_items_shareholdings_and_financial_m": 1361.0,
+   "net_income_continuing_m": 1455.0,
+   "share_of_income_without_them": 1.08,
+   "kept": true,
+   "source": "BF113"
   }
  }
 }
