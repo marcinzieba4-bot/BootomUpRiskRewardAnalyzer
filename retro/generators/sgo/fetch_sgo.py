@@ -134,8 +134,8 @@ URLS = {
     "sgo_cp_resultats_2016_vf": WENDEL + "sgo_cp_resultats_2016_vf.pdf",
     "resultats_du_1er_semestre_2017": WENDEL + "resultats_du_1er_semestre_2017.pdf",
     "chiffre_daffaires_des_9_premiers_mois_2017": WENDEL + "chiffre_daffaires_des_9_premiers_mois_2017.pdf",
-    # 2018-2021 (gen_sgo_2018.py); three releases of 2018 are on no register: two on Wendel's site, one on a glaziers' trade library, with
-    # Wendel's English copy of it for a check
+    # 2018-2021 (gen_sgo_2018.py); three releases of 2018 are on no register: two on Wendel's site, one in the stock-market archive
+    # bnains.org, with Wendel's English copy of it for a check
     "2018-014600": AMF + "2018/D.18-0146/C0DBC8FF0FFE14FE8F775576BF9FC2325DEEE4E693C139D7F8B4ED152AA48F29.pdf",
     "2019-015300": AMF + "2019/D.19-0153/EBB6FAF80946D67D344513F2D02705C642907A1A0C96C778BB35431471B90F5F.pdf",
     "2020-016100": AMF + "2020/D.20-0161/B5C90FFED3CBB948B52E6D6B4321A1CFCA470F9A1E5A46B2231AE80A2A51C0F0.pdf",

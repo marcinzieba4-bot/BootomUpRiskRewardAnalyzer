@@ -182,7 +182,7 @@ S118 = source("FCECO046742_20180426", "Saint-Gobain first-quarter 2018 sales rel
 SK18 = source("FCECO046945_20180511", "Saint-Gobain release on the overall agreement with Sika and the Burkard family", "end of the Sika case, a 10.75% holding", "2018-05-11T04:47")
 CAN18 = source("FCECO047308_20180615", "Saint-Gobain release on the cancellation of 6 million shares", "552.6 million shares in issue", "2018-06-15T05:51")
 H118 = copy_of("20180726_Communique_resultats_semestriels_2018_Saint_Gobain", "Saint-Gobain first-half 2018 results release", "H1 2018 figures, sales by quarter, 2018 objectives",
-               "2018-07-26", "Paris, le 26 juillet 2018", S118, "Résultats du premier semestre 2018 : 26 juillet 2018, après bourse", BNAINS, "a glaziers' trade library")
+               "2018-07-26", "Paris, le 26 juillet 2018", S118, "Résultats du premier semestre 2018 : 26 juillet 2018, après bourse", BNAINS, "the stock-market archive bnains.org")
 S918 = copy_of("chiffre_daffaires_des_9_premiers_mois_2018", "Saint-Gobain nine-month 2018 sales release", "nine-month and Q3 2018 sales, 2018 objectives", "2018-10-25",
                "Paris, le 25 octobre 2018", H118, "Chiffre d’affaires des neuf mois 2018 : 25 octobre 2018, après bourse")
 CHN18 = source("FCECO048987_20181123", "Saint-Gobain release on the sale of part of its pipe business in China", "the sale of the Xuzhou site", "2018-11-23T07:55")
@@ -220,7 +220,9 @@ SK20 = add("rns_sika_20200527", "2020-05-27", "2020-05-27", "released 2020-05-27
 C0620 = count("FCECO055708_20200707", "30 June 2020", 544683717, "2020-07-07T05:04")
 H120 = source("FCECO055999_20200730", "Saint-Gobain first-half 2020 results release", "H1 2020 figures, sales by quarter, second-half outlook", "2020-07-30T16:28")
 C0920 = count("FCECO056640_20201006", "30 September 2020", 544683713, "2020-10-06T15:36")
-S920 = source("FCECO056831_20201029", "Saint-Gobain nine-month 2020 sales release", "nine-month and Q3 2020 sales, second-half objective raised", "2020-10-29T15:46")
+quote("FCECO056831_20201029", "Paris, le 29 octobre 2020 à 17h45")
+S920 = add("FCECO056831_20201029", "2020-10-29", "2020-10-30", "dated 2020-10-29 17:45 Paris time (the register's stamp reads an hour earlier), announced beforehand for after the "
+           "close, so used from the next trading day", "Saint-Gobain nine-month 2020 sales release", INFO, "nine-month and Q3 2020 sales, second-half objective raised")
 CAN20 = source("FCECO056871_20201103", "Saint-Gobain release on the cancellation of 9 million shares", "535.7 million shares in issue", "2020-11-03T16:47")
 POL20 = source("FCECO057094_20201126", "Saint-Gobain release on its shareholder return policy", "the intended dividend for 2020, second-half operating result", "2020-11-26T17:02")
 CAN20B = source("FCECO057121_20201201", "Saint-Gobain release on the cancellation of 3 million shares", "532.7 million shares in issue", "2020-12-01T07:00")

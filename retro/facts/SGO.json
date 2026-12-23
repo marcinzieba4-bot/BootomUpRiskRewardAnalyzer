@@ -949,7 +949,7 @@
   },
   "SG106": {
    "published": "2018-07-26",
-   "filed": "dated 2018-07-26, announced beforehand for after the close, so used from the next trading day (on no French register; the company's PDF as a glaziers' trade library hosts it)",
+   "filed": "dated 2018-07-26, announced beforehand for after the close, so used from the next trading day (on no French register; the company's PDF as the stock-market archive bnains.org hosts it)",
    "title": "Saint-Gobain first-half 2018 results release",
    "url": "https://www.bnains.org/archives/communiques/",
    "supports": "H1 2018 figures, sales by quarter, 2018 objectives",
@@ -1219,7 +1219,7 @@
   },
   "SG136": {
    "published": "2020-10-29",
-   "filed": "released 2020-10-29 16:46 Paris time, during the session",
+   "filed": "dated 2020-10-29 17:45 Paris time (the register's stamp reads an hour earlier), announced beforehand for after the close, so used from the next trading day",
    "title": "Saint-Gobain nine-month 2020 sales release",
    "url": "https://www.info-financiere.gouv.fr/",
    "supports": "nine-month and Q3 2020 sales, second-half objective raised",
@@ -5998,7 +5998,7 @@
    "source": "SG106",
    "released": "2018-07-26",
    "release": "Jul 26, half-year results",
-   "release_time": "dated 2018-07-26, announced beforehand for after the close, so used from the next trading day (on no French register; the company's PDF as a glaziers' trade library hosts it)",
+   "release_time": "dated 2018-07-26, announced beforehand for after the close, so used from the next trading day (on no French register; the company's PDF as the stock-market archive bnains.org hosts it)",
    "raw": {
     "rev_m": 11032.0,
     "rev_prior_m": 10472.0,
@@ -6543,7 +6543,7 @@
    "source": "SG136",
    "released": "2020-10-29",
    "release": "Oct 29, nine-month sales",
-   "release_time": "released 2020-10-29 16:46 Paris time, during the session",
+   "release_time": "dated 2020-10-29 17:45 Paris time (the register's stamp reads an hour earlier), announced beforehand for after the close, so used from the next trading day",
    "raw": {
     "rev_m": 10127.0,
     "rev_prior_m": 10794.0,

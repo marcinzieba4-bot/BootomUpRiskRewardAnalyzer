@@ -4642,4 +4642,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2016, H1 2017, nine-month 2017) are on no register and read on Wendel's site, dated by their dateline, after the close. ECOMMERCE on the watch list from 2015-04-24 (text only); the 5-10% range of October
   2014 for the operating result fills no field. RICH 209, AVOID 209; EPS as reported would move 3 classes, no other call any. Yahoo has no bar for 2015-12-31. 2013-12-31 and 2014-01-03 share a week.
   Next: the 2017 results of 2018-02-22, IFRS 9 and 15, the end of the Sika case, new segments.
+  2018-2021 (209 dates, 732 in all; `gen_sgo_2018.py` appends, README "SGO 2018-2021"): 2017 €2.95, 2018 €3.16 (€3.19 under IFRS 16, from the 2019 document), 2019 €3.52, 2020 €2.76. Three releases of 2018 are on no
+  register (Wendel, bnains.org; Wendel's `resultats_du_1er_semestre_2018.pdf` is Bureau Veritas, not Saint-Gobain); the Sika sale is read on London's RNS. From the 2019 results the cash measure is EBITDA less financial expense
+  and tax. 2018 and 2020 reported EPS is under half the recurring one: kept, on recurring EPS. No dividend from 2020-04-24 to 11-20. EV and CRYPTO do not apply; ECOMMERCE wording changes on 2021-03-19. The text of the 2018 document has a
+  broken font map (`q18`). CHEAP 117, FAIR 12, RICH 80; EPS as reported would move 97 classes, a three-year window 45, 2021's growth against 2019 13. 2008 leaves the history on 2019-02-22, 2009 on 2020-02-28.
+  Next: the 2021 results of 2022-02-24 (bases H2 2020 and FY2020), the 2021 document (xHTML, AMF D.22-0132), GCP, GENAI and GLP1 readings.
 <!-- SGO notes end -->
