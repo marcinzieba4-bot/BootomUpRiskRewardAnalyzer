@@ -5,6 +5,7 @@ classify offline with retro_tool's own classifier. No outcome is read.
     python3 retro/generators/mcd/sens_mcd.py SCRATCH                              # 2008-2009, 105 dates
     python3 retro/generators/mcd/sens_mcd.py SCRATCH 2010-01-01 2013-12-31       # 2010-2013, 209 dates
     python3 retro/generators/mcd/sens_mcd.py SCRATCH 2014-01-06 2017-12-31       # 2014-2017, 208 dates
+    python3 retro/generators/mcd/sens_mcd.py SCRATCH 2018-01-01 2021-12-31       # 2018-2021, 209 dates
 """
 import contextlib
 import copy
@@ -88,11 +89,12 @@ sig = lambda v: [(f'float(LATEST["{k}"])', v) for k in KEYS] + [('3.0, 7.0, LATE
 
 def without_items():
     """The operating margin change without the one-off items the releases list (derived): Q4 2009 to Q1 2011 from the impairment row, 2015 to 2017 from the
-    amounts in the releases' own words (Q4 2015's from the Q4 2016 release)."""
+    amounts in the releases' own words (Q4 2015's from the Q4 2016 release), from Q4 2017 the releases' impairment row."""
     f = copy.deepcopy(facts0)
     items = {"Q4 FY09": (-62.0, 5.0), "Q1 FY10": (30.8, 1.2), "Q4 FY10": (-12.1, -62.0), "Q1 FY11": (0.0, 30.8),
              "Q1 FY15": (195.0, 0.0), "Q2 FY15": (45.0, 0.0), "Q4 FY15": (-61.0, 0.0), "Q1 FY16": (0.0, 195.0), "Q2 FY16": (230.0, 45.0), "Q3 FY16": (128.0, 0.0),
              "Q4 FY16": (-16.0, -61.0), "Q2 FY17": (0.0, 230.0), "Q3 FY17": (-739.0, 128.0)}
+    items.update({p["quarter"]: tuple(p["impairment_and_other_m"]) for p in f["prints"] if "impairment_and_other_m" in p and p["quarter"] != "Q1 FY21"})     # from Q4 2017 the row itself; Q1 2021 is without them
     for p in f["prints"]:
         if p["quarter"] in items:
             r = p["raw"]
@@ -120,6 +122,16 @@ V = [
     ("2016 without its $0.32 of charges in Q2 and Q3 ($5.76, derived)", eps(y2016=5.76), engine0, []),
     ("2014, 2015 and 2016 without them (derived)", eps(y2014=5.36, y2015=4.98, y2016=5.76), engine0, []),
     ("the 2016 target of 5-7% operating income growth as BASE growth in 2016", facts0, engine0, [(FWD, '    fwd = [6.0 if cur_fy == 2016 else latest["revenue_cc"]] * 2\n')]),
+    ("2016 without its $0.28 of charges ($5.72, derived from the FY2017 10-K)", eps(y2016=5.72), engine0, []),
+    ("2017 at the reported $6.37", eps(y2017=6.37), engine0, []),
+    ("2018 at the reported $7.54", eps(y2018=7.54), engine0, []),
+    ("2019 at the reported $7.88", eps(y2019=7.88), engine0, []),
+    ("2020 at the reported $6.31", eps(y2020=6.31), engine0, []),
+    ("2017 to 2020 as reported", eps(y2017=6.37, y2018=7.54, y2019=7.88, y2020=6.31), engine0, []),
+    ("2020 left out of the history as a distorted year (2021 on 2019's $7.84)", facts0, engine0, [("    eps_now = eps_hist[cur_fy - 1]\n", "    eps_now = eps_hist[cur_fy - 1]\n    if cur_fy == 2021:\n        eps_now = 7.84\n        eps_hist = {y: v for y, v in eps_hist.items() if y != 2020}\n"),
+        ('        pe = {d: px[d][2] / eps[fy(d)] for d in window}\n'.strip() + "\n", 'eps.setdefault(2020, 7.84)\n    pe = {d: px[d][2] / eps[fy(d)] for d in window}\n'), ('    assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")\n', "")]),
+    ("the 2021 margin words (low-to-mid 40% range) as a 42.5% guide", facts0, engine0, [("    margin_guided = False ", "    margin_guided = cur_fy == 2021 "), ('    fy_margin_base = h["prev_fy_op_margin"]\n', '    fy_margin_base = 42.5 if cur_fy == 2021 else h["prev_fy_op_margin"]\n')]),
+    ("the Q2 2021 growth against a closed quarter averaged with Q2 2020's (+2.9% a year)", facts0, engine0, [(FWD, '    fwd = [2.9 if latest["quarter"] == "Q2 FY21" else latest["revenue_cc"]] * 2\n')]),
     ("operating margin change without the listed one-off items (derived)", without_items(), engine0, []),
     ("the July 2012 words on operating income as 6% growth in BASE", facts0, engine0, [(FWD, '    fwd = [6.0 if latest["quarter"] == "Q2 FY12" else latest["revenue_cc"]] * 2\n')]),
     ("the last four quarters' EPS as current-year EPS", facts0, engine0, [("    eps_now = eps_hist[cur_fy - 1]\n", f"    eps_now = {TTM!r}[latest['quarter']]\n")]),

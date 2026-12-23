@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MCD",
+ "company": "McDonald's Corporation",
+ "as_of": "2018-09-14",
+ "price_date": "2018-09-14",
+ "price": 160.84,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); restaurant signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "A global fast-food franchisor that also runs restaurants itself (the FY2017 10-K: 'More than 90% of the restaurants at year-end 2017 were franchised'). The same 10-K places it in 'a highly fragmented global restaurant industry' and says 'Unfavorable general economic conditions could adversely affect our business and financial results'. It does not say demand is cyclical, and no disruption theme is live for a restaurant company",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "A global fast-food franchisor that also runs restaurants itself (the FY2017 10-K: 'More than 90% of the restaurants at year-end 2017 were franchised'). The same 10-K places it in 'a highly fragmented global restaurant industry' and says 'Unfavorable general economic conditions could adversely affect our business and financial results'. It does not say demand is cyclical, and no disruption theme is live for a restaurant company. durable franchise (obsolescence risk 2/5); price rich; +51% to EPP floor; model-vs-market gap -1.62; conservative 2yr -20%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 106.56,
+  "epp_gap_pct": 50.9,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.35,
+  "sca": -0.1,
+  "adj_composite": 2.15,
+  "market_composite": 3.77,
+  "adj_gap": -1.62,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -20.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.02,
+    "pe": 14.2,
+    "price": 71,
+    "desc": "EPS -13.2%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.38,
+    "pe": 18.3,
+    "price": 98,
+    "desc": "EPS -10.1%/yr (Q2 revenue ex-currency + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 7.56,
+    "pe": 21.2,
+    "price": 160,
+    "desc": "EPS +6.6%/yr (FY08-FY17 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.24,
+    "pe": 23.7,
+    "price": 219,
+    "desc": "EPS +17.8%/yr (best 2-yr run FY08-FY17); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 50.9,
+   "adj_gap": -1.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 4.4,
+   "epp_gap_pct": 50.9,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 50.9,
+   "adj_gap": -1.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 21.12,
+   "epp_gap_pct": 50.9,
+   "adj_gap": -1.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 50.9,
+   "adj_gap": -1.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 50.9,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 27.1,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 50.9,
+   "adj_gap": -1.43,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MCD (retrospective, 2018-09-14) ✕ AVOID — Ratio B infx (55.9% downside to Bear $71 / +-0.5% upside to Bull $160) | Adj composite 2.15 vs market 3.77: gap -1.62 [OVERVALUED] | +51% above the EPP floor $107 (16x FY18E $6.66) | Conservative 2-yr case: -20.3% total (-10.1%/yr) | At 24.2x FY18E the 15% hurdle price $213 sits above the BULL case; comparable sales +4.0% in Q2 FY18, forward revenue -14% (no FY18 revenue guide, Q2 FY18 revenue ex-currency); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MC91",
+   "published": "2018-02-23",
+   "filed": "accepted 2018-02-23 12:45 ET, during the session",
+   "title": "McDonald's Corporation FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390818000010/0000063908-18-000010.txt",
+   "supports": "history vintage FY2017 (2012-2017); segments; the 'why'"
+  },
+  {
+   "id": "MC59",
+   "published": "2014-02-24",
+   "filed": "accepted 2014-02-24 13:26 ET, during the session",
+   "title": "McDonald's Corporation FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390814000019/0000063908-14-000019.txt",
+   "supports": "history vintage FY2013 (2008-2013); segments; the 'why'"
+  },
+  {
+   "id": "MC67",
+   "published": "2015-02-24",
+   "filed": "accepted 2015-02-24 14:40 ET, during the session",
+   "title": "McDonald's Corporation FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390815000016/0000063908-15-000016.txt",
+   "supports": "history vintage FY2014 (2009-2014); segments; the 'why'"
+  },
+  {
+   "id": "MC75",
+   "published": "2016-02-25",
+   "filed": "accepted 2016-02-25 15:46 ET, during the session",
+   "title": "McDonald's Corporation FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390816000103/0000063908-16-000103.txt",
+   "supports": "history vintage FY2015 (2010-2015); segments; the 'why'"
+  },
+  {
+   "id": "MC83",
+   "published": "2017-03-01",
+   "filed": "accepted 2017-03-01 12:16 ET, during the session",
+   "title": "McDonald's Corporation FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390817000017/0000063908-17-000017.txt",
+   "supports": "history vintage FY2016 (2011-2016); segments; the 'why'"
+  },
+  {
+   "id": "MC38",
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-25 11:12 ET, during the session",
+   "title": "McDonald's Corporation FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312511046701/0001193125-11-046701.txt",
+   "supports": "history vintage FY2010 (2005-2010); segments; the 'why'"
+  },
+  {
+   "id": "MC45",
+   "published": "2012-02-24",
+   "filed": "accepted 2012-02-24 11:55 ET, during the session",
+   "title": "McDonald's Corporation FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312512077317/0001193125-12-077317.txt",
+   "supports": "history vintage FY2011 (2006-2011); segments; the 'why'"
+  },
+  {
+   "id": "MC52",
+   "published": "2013-02-25",
+   "filed": "accepted 2013-02-25 11:19 ET, during the session",
+   "title": "McDonald's Corporation FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390813000010/0000063908-13-000010.txt",
+   "supports": "history vintage FY2012 (2007-2012); segments; the 'why'"
+  },
+  {
+   "id": "MC90",
+   "published": "2018-01-30",
+   "filed": "accepted 2018-01-30 07:59 ET, before the open",
+   "title": "McDonald's Corporation Q4 2017 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390818000004/0000063908-18-000004.txt",
+   "supports": "Q4 FY17 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC92",
+   "published": "2018-04-30",
+   "filed": "accepted 2018-04-30 08:00 ET, before the open",
+   "title": "McDonald's Corporation Q1 2018 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390818000019/0000063908-18-000019.txt",
+   "supports": "Q1 FY18 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC93",
+   "published": "2018-07-26",
+   "filed": "accepted 2018-07-26 07:59 ET, before the open",
+   "title": "McDonald's Corporation Q2 2018 results release and supplemental information (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390818000046/0000063908-18-000046.txt",
+   "supports": "Q2 FY18 revenue, margins, comparable sales, EPS; outlook"
+  },
+  {
+   "id": "MC86",
+   "published": "2017-09-22",
+   "filed": "accepted 2017-09-21 16:35 ET, after the close: counts from 2017-09-22",
+   "title": "McDonald's Corporation dividend release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390817000041/0000063908-17-000041.txt",
+   "supports": "$1.01 a quarter"
+  },
+  {
+   "id": "MC0",
+   "published": "2018-09-14",
+   "title": "Yahoo Finance daily prices, MCD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MCD/history",
+   "supports": "close $160.84 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

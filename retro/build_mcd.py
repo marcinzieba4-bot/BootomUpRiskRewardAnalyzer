@@ -18,7 +18,8 @@ The fiscal year is the calendar year. The method r2 inputs map as follows (retro
 The outlook's parts (openings, overhead, tax, capital spending) and the monthly sales releases are text or left out, never inputs.
 The kind is DURABLE. The builder refuses events, and guides in numbers, until their encoding is decided. An outlook sentence on the results as a
 whole that gives no figure of its own (July 2012, July and October 2013) is text like the rest of the outlook. So are the targets for 2016 of
-2015-11-10 (Systemwide sales and operating income growth), figures that no input of the method takes.
+2015-11-10 (Systemwide sales and operating income growth), figures that no input of the method takes, the outlook for 2021 in words ("low-to-mid 40%
+range") and the comparable-sales updates before three releases of 2020. From 2017 each year takes the company's own EPS without its one-off items.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it.
@@ -29,6 +30,7 @@ Usage
   python3 retro/build_mcd.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_mcd.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_mcd.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_mcd.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_mcd.py 2008-01-29
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MCD/<AS_OF>
 """
@@ -84,8 +86,9 @@ def rule_t(rt):
 def check_print(p):
     """Re-derive a print's growth and margins from its raw published figures (they must match)."""
     r = p["raw"]
+    other = r.get("other_m", (0.0, 0.0))             # technology and licensing receipts, a line of total revenues from the first quarter of 2020
     for i in (0, 1):
-        assert abs(r["sales_m"][i] + r["franchised_m"][i] - r["revenue_m"][i]) < 0.15, (p["quarter"], "revenue lines")
+        assert abs(r["sales_m"][i] + r["franchised_m"][i] + other[i] - r["revenue_m"][i]) < 0.15, (p["quarter"], "revenue lines")
     m = [1 - r["expenses_m"][i] / r["sales_m"][i] for i in (0, 1)]
     o = [r["op_income_m"][i] / r["revenue_m"][i] for i in (0, 1)]
     want = {"revenue_b": r["revenue_m"][0] / 1000, "revenue_pct": (r["revenue_m"][0] / r["revenue_m"][1] - 1) * 100, "revenue_cc": r["growth_cc"],
@@ -120,9 +123,9 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(int(k) for k in h["eps_normalized"]) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json that is live by the end of 2017 is scoped to restaurants (OFFSHORE is scoped to IT services, CLOUD to
-    # on-premise computing, ECOMMERCE to physical retail, STREAMING to television, ENERGY_TRANSITION to fossil fuels, and no 10-K to FY2016 names a cloud,
-    # offshoring, e-commerce or streaming), so the watch list is empty and an event needs its encoding decided first
+    # no disruption theme in taxonomy_eras.json that is live by the end of 2021 is scoped to restaurants (OFFSHORE is scoped to IT services, CLOUD to
+    # on-premise computing, ECOMMERCE to physical retail, STREAMING to television, ENERGY_TRANSITION to fossil fuels, EV to vehicles and fuel retail, CRYPTO to
+    # payments and banks, and no 10-K to FY2020 names a cloud, offshoring, e-commerce, streaming, an electric vehicle or a cryptocurrency), so the watch list is empty and an event needs its encoding decided first
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the MCD builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
@@ -249,7 +252,8 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_note = (f"; operating margin: {latest['op_margin_note']}" if latest.get("op_margin_note") else "") + \
                (f"; EPS: {latest['eps_note']}" if latest.get("eps_note") else "")
     segs = ", ".join(f"{n} ${b:.2f}B {g:+.0f}%" for n, b, g in latest["segments"])
-    volumes = f"Segments (growth ex-currency): {segs}; comparable sales a year earlier {latest['comps_prior']:+.1f}%{eps_note}"
+    comps_note = f" ({latest['comps_note']})" if latest.get("comps_note") else ""
+    volumes = f"Segments (growth ex-currency): {segs}; comparable sales a year earlier {latest['comps_prior']:+.1f}%{comps_note}{eps_note}"
     # a shareholders' deficit (from the FY2016 10-K) is named as one
     equity = f"${h['equity_b']:.2f}B of equity" if h["equity_b"] >= 0 else f"a shareholders' deficit of ${-h['equity_b']:.2f}B"
     if h.get("groups_reported"):                  # the segments recast by an 8-K that gives revenues but no growth excluding currency

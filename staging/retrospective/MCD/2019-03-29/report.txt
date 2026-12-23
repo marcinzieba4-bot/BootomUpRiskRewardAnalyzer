@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  MCD  ·  McDonald's Corporation  ·  $189.90  ·  RETROSPECTIVE as of 2019-03-29
+  Signal: ✕ AVOID   Ratio B: 33.52x   Adj gap: -1.57  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2019-03-29; latest print Q4 FY18 (quarter ended December 31, 2018)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E total revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                      FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  United States             $     7.7  $   7.7  $   7.5      +0.0      -0.2
+    -4% ex-currency in FY18
+  Int'l Operated            $    11.5  $  11.5  $  11.3      +0.0      -0.2
+    +2% ex-currency in FY18
+  Int'l Licensed/Corp.      $     1.9  $   1.9  $   1.8      +0.0      -0.1
+    -50% ex-currency in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    21.1  $  21.1  $  20.6      +0.0      -0.5
+  FY2019E = FY18 $21.02B × (1 − 0.0%: Q4 FY18 revenue growth excluding currency applied to the year (no FY19 revenue guide in numbers)); split pro rata to FY18 total revenues by the three segments in use from January 1, 2019, growth excluding currency translation
+  Q4 FY18 (quarter ended December 31, 2018): total revenues $5.16B -3.3% (+0% ex-currency); comparable sales +4.4%;
+  Systemwide sales +2% (+5% ex-currency); Company-operated margin 17.48% (+16.4bp), franchised margin 81.74%;
+  operating margin 38.73% (-142.5bp); EPS $1.97 vs $1.71
+  Segments (growth ex-currency): U.S. $1.91B -5%, International Lead Markets $1.85B +1%, High Growth Markets $0.96B +3%, Foundational Markets & Corporate $0.44B +10%; comparable sales a year earlier +5.5%; operating margin: impairment and strategic items are inside it as reported (net charges of $137.9M in this quarter, net gains of $15.0M a year earlier); EPS: 'Excluding these items, diluted earnings per share was $1.97'; $1.82 reported; the year-ago quarter without '$0.84 per share of prior year net tax cost under the Tax Act'
+  FY19 outlook (Q4 FY18 release): 'The Company expects net restaurant additions to add approximately 1 percentage point to 2019 Systemwide sales growth (in constant currencies)'; 'The Company expects full year 2019 selling, general and administrative expenses to decrease about 4% in constant currencies'
+
+  FY2019E EPS check:  ($21.1B × 43.10% − $0.98B interest) × (1−24.2%) ÷ 0.777B  =  $7.92  (FY2019E EPS, FY18's figure standing (no numeric guide) $7.90)
+  FY2021E BEAR check: ($21.1B × 43.10% − interest) ÷ 0.717B  =  $8.57  (scenario $5.96)
+  FY2021E BULL check: ($20.6B × 43.50% − interest) ÷ 0.717B  =  $8.43  (scenario $9.13)
+  Every 1pp of operating margin ≈ $0.21 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Global comparable sales             -7.0%   ≥-2.0%    ≥3.0%    ≥7.0%     +4.4%  ▲ BULL  ███░
+  Company-operated margin change    -370.0bp  ≥-200.0bp  ≥-40.0bp  ≥120.0bp   +16.4bp  ▲ BULL  ███░
+  Revenue growth ex-currency          +1.0%    ≥4.0%    ≥8.0%   ≥12.0%     +0.0%  ⚠ BEAR  █░░░
+  Systemwide sales ex-currency        -3.0%    ≥2.0%    ≥7.0%   ≥10.0%     +5.0%  ◦ BASE  ██░░
+  Operating margin change           -520.0bp  ≥-270.0bp  ≥-20.0bp  ≥200.0bp  -142.5bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.25 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $190 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj -0.10  →  Adj composite 2.20  →  Gap -1.57  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 total revenues -7.9% on comparable sales +4.5%, 37,855 restaurants; Q4 Company-operated margin 17.48% (+16.4bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 24.0x FY19E vs a 19.1x 10-yr median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY19 revenue guide, Q4 FY18 revenue ex-currency +0% vs a -2.4% 9-yr median  (+0.24 × 20%  =  +0.048)
+    +  Total debt $31.08B against a shareholders' deficit of $6.26B at the end of FY18, FY18 free cash flow $4.22B (cash provided by operations less capital expenditures), dividend $4.64 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Global comparable sales              +4.4%     -7.0%  -11.4%  Guest counts and average check fall
+  Company-operated margin change     +16.4bp  -370.0bp  -386.4bp  Food and labor costs outrun prices
+  Revenue growth ex-currency           +0.0%     +1.0%   +1.0%  Comps stall while restaurants are sold
+  Systemwide sales ex-currency         +5.0%     -3.0%   -8.0%  Openings and comps both slow
+  Operating margin change           -142.5bp  -520.0bp  -377.5bp  Restaurant margins fall, overhead doe…
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$110  (model)  /  $86 (defined)
+  Bear probability (proxy model):  13.8%
+
+  KEY TRIGGER: comparable sales went from +4.2% (Q3 FY18) to +4.4% (Q4 FY18);
+  the bear case needs comparable sales to fall while restaurant margins (+16.4bp now)
+  shrink. Fewer guest visits with food and labor costs
+  still rising would do it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.90  (FY2019E EPS, FY18's figure standing (no numeric guide))
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2009 12.7x, 2010 13.4x, 2011 13.8x, 2012 15.7x, 2013 16.2x, 2014 18.4x, 2015 18.5x, 2016 20.3x, 2017 17.9x, 2018 18.8x, 2019 22.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $134/share
+  Current $190 vs Updated EPP $134:  +41%  ⚠ far above floor — large drawdown room
+  Bear $86 vs Updated EPP $134:  -36%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Global comparable sales                     -2.0       -6.4   BASE floor (vs +4 now)
+  Company-operated margin change            -200.0     -216.4   BASE floor (vs +16 now)
+  Revenue growth ex-currency                   4.0       +4.0   BASE floor (vs +0 now)
+  Systemwide sales ex-currency                 2.0       -3.0   BASE floor (vs +5 now)
+  Operating margin change                   -270.0     -127.5   BASE floor (vs -142 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.90 × (1+1.9%)² = $8.20
+  At 19x P/E (conservative):  $156/share
+  + Cumul. dividends (2yr):  +$9.56/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $156  (▼34 from $190)
+  Conservative total return:  -13% over 2yr  = -6%/yr
+
+  1.9% EPS growth is what is left once the premium multiple (24.0x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2021E EPS of $9.49,
+  i.e. 9.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $153.13  –  $190.88  (at 97th pct of range)
+  Annual dividend:      $4.64/share  (yield 2.4%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 0.43
+  1-sigma range (1yr):  $154  –  $225  ($190 ± 19%)
+  2-sigma range (1yr):  $119  –  $261
+  ────────────────────────────────────────────────────────────
+  Bear $86 requires:  ~2.9σ price move  (unusual — requires fundamental break)
+  A restaurant franchisor with a 0.4 beta: the stock is +22% off its August
+  low while comparable sales went from +4.2% (Q3 FY18) to +4.4% (Q4 FY18).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.96  14.4x  $     86    13.8%      1.2%   +12.6pp  EPS -13.2%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE        8.53  19.1x  $    163    48.3%      4.3%   +44.0pp  EPS +3.9%/yr (Q4 revenue ex-currency + margin + buyback); P/E at its 10-yr median
+  BULL        9.13  21.1x  $    193    31.8%     15.0%   +16.8pp  EPS +7.5%/yr (FY09-FY18 CAGR); P/E holds its 75th pct
+  XBULL      11.47  23.1x  $    265     6.0%     79.5%   -73.4pp  EPS +20.5%/yr (best 2-yr run FY09-FY18); P/E at its 90th pct
+
+  Proxy EV (2yr): $168  /  Market EV: $248  /  Current: $190
+  Conservative EV (2yr, ④): $156 + $9.56 divs = $165 total value
+  Downside (→ Bear $86): 54.7%   Upside (→ Bull $193): 1.6%   Ratio B 33.52x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $190 the market needs $251 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.20: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      33.52x     +41%    -1.57  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     4.31x     +41%    -1.16  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +41%    -1.57  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         12.58x     +41%    -1.48  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +41%    -1.57  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            33.52x     +41%    -1.27  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                33.52x     +20%    -1.47  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   33.52x     +41%    -1.25  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2019 results (due in April 2019) — the next read on comparable sales (+4.4% now) and the outlook
+  (2) Company-operated margin — +16.4bp in Q4 FY18: menu prices against food and labor costs, what must hold if comparable sales do not
+  (3) Revenue excluding currency — +0% in Q4 FY18 against Systemwide sales +5%: restaurants sold to franchisees leave revenue and keep paying rent and royalties
+  (4) Operating margin — 38.73% in Q4 FY18 (-142.5bp): where overhead shows first
+  (5) Capital return at 24x — the year: The Company returned $8.5 billion to shareholders through share repurchases and dividends: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $134  |  ADD below ~$139  |  TRIM above $193
+════════════════════════════════════════════════════════════════════════
+
