@@ -79866,7 +79866,8 @@ How far each call moves the classes (offline, before any outcome):
 June 2016 to December 2018, as its releases state them); 103 controls over the 522 weekly dates, all 103 change dates on or after their publication, 0 change an earlier
 date; leak scan of all 523 models 19 hits, all coincidences read one by one: market prices on 2008-06-27, 2009-09-04 and 2014-01-24 (€39.09 against FY2016 sales of
 €39.093B), and 16 dates from 2011-10-26 to 2012-02-10 whose own FY2011 sales estimate, €40.119B x 1.041 = €41.76B, equals 2013's restated sales (positive control 523 of 523); forward references 6, all the Sika contract's end dates; self-text 60 misses, all read: English renderings of French names, and month names.
-**Firewall:** @@FW@@
+**Firewall:** 0 files changed and no planted text at 15 cutoffs: 2014-02-19, 03-27, 04-01, 10-23 and 12-08, 2015-01-01, 04-24, 07-29 and 10-29, 2016-02-25, 04-05 and
+10-27, 2017-02-23 and 07-27, and 2018-01-01 (321 to 523 models). SGO's block now also plants the three new note kinds and a later reading of each of the four themes.
 
 **Judgement calls that could carry hindsight.** Each follows an existing rule and was made before any outcome:
 - recurring rather than reported EPS (3 classes); every other call moves none, one at a time;
