@@ -38,14 +38,18 @@ From 2014 (retro/README.md, "ECL 2014-2017"): the Q4 2013 release came on a Frid
 FY2015 and FY2016 10-Ks print five years of selected data, and each earlier year keeps the latest 10-K that reported it; ECOMMERCE, STREAMING
 and ENERGY_TRANSITION are read as out of scope from each 10-K's own words (retail_note, energy_note); a range restated with words on its lower
 end keeps its numbers, the words in the guide's note.
+From 2018 (retro/README.md, "ECL 2018-2021"): an 8-K that revises or recasts earlier years or the segments is a vintage of its own (2018-04-18,
+2020-04-20, 2020-07-24, 2020-09-25; the MSFT and LLY recast rule), years it leaves alone stay as published (a seam); a range the company says it
+can no longer support (the 8-K of 2020-03-18) is withdrawn and voids every earlier range of its year (the LOW, UNH and MMM rule), so the last
+full year's EPS stands; EV and CRYPTO are read as out of scope from each 10-K's own words (ev_note, crypto_note).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. No earnings 8-K of 2007-2013 or after 2014-02-21 came on a Friday.
+is the first trading day after it. No earnings 8-K of 2007-2013 or after 2014-02-21 (to 2021) came on a Friday.
 
 Output goes to staging/retrospective/ECL until the series is added to the archive (--out archive/retrospective/ECL).
 
 Usage
-  python3 retro/build_ecl.py --weekly 2008-01-01 2017-12-31
+  python3 retro/build_ecl.py --weekly 2008-01-01 2021-12-31
   python3 retro/build_ecl.py 2008-02-13
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ECL/<AS_OF>
 """
@@ -74,7 +78,8 @@ RULE_T_KEYS = {"fc": (1, False), "eps": (1, False), "sales": (1, False), "op_mar
 PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "release", "raw", "sales_b", "sales_pct", "fc_pct",
               "op_margin", "op_margin_bp", "gross_margin", "gross_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m",
               "rows", "next_print", "note", "fy_actual", "basis", "pf_base"}
-GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "rev_words", "q_components"}
+GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "rev_words", "q_components",
+              "withdrawn_quote", "no_guide_quote"}
 LAST_FACTOR = "2003-06-09"      # Yahoo's last factor for ECL; any later one fails the check below until it is encoded
 
 
@@ -210,7 +215,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── guides for the current fiscal year, each field from the latest guide that states it (the WMT rule) ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
-    stated = lambda k: next((g for g in reversed(guides) if k in g), None)
+    wd = next((g for g in reversed(guides) if "withdrawn_quote" in g), None)      # (ECL 2018-2021) voids every earlier range of the year
+    stated = lambda k: next((g for g in reversed(guides[guides.index(wd) + 1 if wd else 0:]) if k in g), None)
     ge = stated("eps_guide")
     # the year's words on sales and the next quarter's component ranges: text only, from the latest print's own release
     gw = next((g for g in reversed(guides) if g["source"] == latest["source"] and "rev_words" in g), None)
@@ -222,6 +228,8 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         eps_now, eps_fig = eps_hist[last_fy], None
         eps_label = f"{fy_e}: no EPS range for the year yet, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+        if wd:
+            eps_label = f"{fy_e}: the year's EPS range withdrawn ({wd['doc']}), FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     # no sales guide in numbers in any release: the latest quarter's fixed-currency sales growth (the LLY and MMM rule)
     fwd = [latest["fc_pct"]] * 2
     fwd_kind = f"no {fy_now} sales guide in numbers: {latest['quarter']} fixed-currency sales growth from the release's segment table"
@@ -239,7 +247,10 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]
     if guides:
-        bits = ([f"EPS {eps_fig} ({ge['eps_guide_note']})"] if ge else []) + ["no sales guide in numbers"] + \
+        gn = next((g for g in reversed(guides) if g["source"] == latest["source"] and "no_guide_quote" in g), None)
+        bits = ([f"EPS {eps_fig} ({ge['eps_guide_note']})"] if ge else []) + \
+               ([f"EPS range withdrawn ({wd['doc']}: '{wd['withdrawn_quote']}')"] if wd and not ge else []) + \
+               ([f"no EPS range ({gn['doc']}: '{gn['no_guide_quote']}')"] if gn and not ge else []) + ["no sales guide in numbers"] + \
                ([f"in words ({gw['doc']}): '{gw['rev_words']}'"] if gw else []) + \
                ([f"{gw['q_components']} (components of the margin: display only)"] if gw and "q_components" in gw else [])
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
@@ -285,7 +296,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a cleaning and sanitizing company on
     # these dates (OFFSHORE is scoped to IT services) ──
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]     # each read for ECL below (retro/README.md, "ECL")
+    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]     # each read for ECL below (retro/README.md, "ECL")
     assert live and [k for _, k, _ in live] == order[:len(live)], (as_of, "a live theme needs its scope reading for ECL first", live)
     trade = h.get("trade", "cleaning and sanitizing")   # (ECL 2010-2013) from the FY2011 10-K, after the Nalco merger
     stage, watch, factors = "none", [], []
@@ -298,8 +309,9 @@ def build(as_of, facts, raw, spx, engine, out):
         neither = "neither" if len(live) == 2 else "none"
         why += (f"; no disruption theme in the registry is live for a {trade} company on this date (of the live themes, {scopes}: {neither} "
                 f"names one), so the watch list is empty; {h['cloud_note']}")
-        for k, note in (("ECOMMERCE", "retail_note"), ("ENERGY_TRANSITION", "energy_note")):   # (ECL 2014-2017) the scopes nearest its
-            if k in [x for _, x, _ in live]:                                                    # customers, from the 10-K's own words
+        for k, note in (("ECOMMERCE", "retail_note"), ("ENERGY_TRANSITION", "energy_note"),      # (ECL 2014-2017) the scopes nearest its
+                        ("EV", "ev_note"), ("CRYPTO", "crypto_note")):                          # customers, from the 10-K's own words;
+            if k in [x for _, x, _ in live]:                                                    # (ECL 2018-2021) and the two newest
                 why += "; " + h[note]
         theme_summary = f"no theme in the registry is live for a {trade} company on this date (CLOUD and OFFSHORE are scoped to IT)"
         if len(live) > 2:
@@ -308,6 +320,7 @@ def build(as_of, facts, raw, spx, engine, out):
     kind, pit_risk = "DURABLE", 2
     nq = f"Q{latest['q'] % 4 + 1} {latest['fy'] + (1 if latest['q'] == 4 else 0)}"
     cat3 = (f"(3) The {fy_now} outlook — EPS {eps_fig} ({ge['doc']}, {ge['eps_guide_note']})" if ge else
+            f"(3) The {fy_now} outlook — EPS range withdrawn ({wd['doc']})" if wd else
             f"(3) The {fy_now} outlook — none yet")
     cat4 = f"(4) {nq} sales against the release's words" if gw else f"(4) A {fy_now} sales guide in numbers — none yet"
 

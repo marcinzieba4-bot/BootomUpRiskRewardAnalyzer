@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  ECL  ·  Ecolab Inc.  ·  $137.68  ·  RETROSPECTIVE as of 2018-01-12
+  Signal: ✕ AVOID   Ratio B: 2.80x   Adj gap: -2.11  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2018-01-12; latest print Q3 2017 (2017-10-31)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Global Industrial         $     4.9  $   4.9  $   6.0      +0.0      +1.1
+    +2.9% revenues in 2016
+  Global Institutional      $     4.8  $   4.8  $   5.8      +0.0      +1.0
+    +6.8% revenues in 2016
+  Global Energy             $     3.2  $   3.2  $   3.9      +0.0      +0.7
+    -12.5% revenues in 2016
+  Other                     $     0.9  $   0.9  $   1.0      +0.0      +0.1
+    +8.0% revenues in 2016
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    13.8  $  13.8  $  16.7      +0.0      +2.9
+  FY2017E = FY16 $13.15B × (1 + 4.8%: no FY17 sales guide in numbers, Q3 2017 fixed-currency growth, applied to the year); split pro rata to 2016 net sales by reportable segment at management's fixed currency rates
+  Q3 2017 (2017-10-31): net sales $3.56B +5.2%; fixed currency +4.8%;
+  gross margin 46.93% (-177.0bp), operating margin 16.42% (-63.0bp);
+  EPS $1.37 vs $1.28 (+7.0%), all before special gains and charges
+  Activity: Q3 2017 fixed-currency sales +4.8%, net sales +5.2%; special gains and charges a $5.2M net charge (a year ago a $3.2M net charge); diluted EPS $1.34 as reported ($1.27 a year ago); the release: 'fixed currency sales increased 5%. Acquisition adjusted fixed currency sales increased 3% when compared to the prior year.'
+  FY17 guide (Q4 2016 release, Q1 2017 release, Q2 2017 release, 8-K of 2017-09-05, Q3 2017 release): EPS $4.65-4.75 (excluding special gains and charges and discrete tax items); no sales guide in numbers; in words (Q3 2017 release): 'When compared with our 2016 performance, we expect improved acquisition adjusted fixed currency sales growth in our Global Institutional, Global Industrial and Other segments with increased Global Energy segment sales.'; Q4 2017 gross margin and SG&A ratio: 'Adjusted Gross Margin, excluding special gains and charges | approx. 48%', 'SG&A % of Sales | 31% to 32%' (components of the margin: display only)
+
+  FY2017E EPS check:  $13.8B × 12.6% pre-tax × (1−24.4%) ÷ 0.293B  =  $4.46  (FY2017E: the Q3 2017 release's $4.65-4.75 a diluted share (excluding special gains and charges and discrete tax items), midpoint = $4.70)
+  FY2019E BEAR check: $13.8B × 12.6% ÷ 0.304B  =  $4.30  (scenario $4.70)
+  FY2019E BULL check: $16.7B × 13.0% ÷ 0.304B  =  $5.37  (scenario $5.83)
+  Every 1pp of pre-tax margin ≈ $0.36 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Fixed-currency sales growth         -1.0%    ≥4.0%    ≥8.0%   ≥18.0%     +4.8%  ◦ BASE  ██░░
+  EPS growth (ex special items)      -35.0%  ≥-11.0%   ≥14.0%   ≥30.0%     +7.0%  ◦ BASE  ██░░
+  Sales growth                        -1.0%    ≥4.0%    ≥9.0%   ≥15.0%     +5.2%  ◦ BASE  ██░░
+  Op. margin chg (ex special)       -210.0bp  ≥-100.0bp  ≥10.0bp  ≥80.0bp   -63.0bp  ◦ BASE  ██░░
+  Gross margin chg (ex special)     -190.0bp  ≥-100.0bp  ≥-10.0bp  ≥120.0bp  -177.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   3.80 / 4.00  (back-solved from $138 + 15% hurdle)
+  SCA adjustment:    -0.06  ·  EPP-distance adj -0.10  →  Adj composite 1.69  →  Gap -2.11  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 net sales -2.9%, fixed currency +0.3% (2015 holds the Venezuelan operations deconsolidated at its end); Q3 fixed currency +4.8%, operating margin 16.42% (-63bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 29.3x FY17E vs a 24.0x 10-yr median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY17 sales guide in numbers, Q3 2017 fixed-currency sales +4.8% vs a 7.7% 9-yr median  (-0.29 × 20%  =  -0.058)
+    +  FY16 free cash flow $1.23B (operating cash flow $1.940B less capital spending $0.707B), dividend $1.48 a year, As of December 31, 2016, 16,772,526 shares remained to be repurchased under the Company’s repurchase authorization  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Fixed-currency sales growth          +4.8%     -1.0%   -5.8%  Customers clean fewer rooms and serve…
+  EPS growth (ex special items)        +7.0%    -35.0%  -42.0%  Lost volume outruns the cost savings
+  Sales growth                         +5.2%     -1.0%   -6.2%  Volumes and a stronger dollar cut sales
+  Op. margin chg (ex special)        -63.0bp  -210.0bp  -147.0bp  Service costs held while sales fall
+  Gross margin chg (ex special)     -177.0bp  -190.0bp  -13.0bp  Raw material costs outrun pricing
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers water, hygiene a…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$102  (model)  /  $92 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: Fixed-currency sales growth went from +5.3% (Q2 2017) to +4.8% (Q3 2017);
+  the bear case needs EPS (+7.0% now) and sales
+  (+5.2% now) to give way as well. Restaurants, hotels, hospitals, food
+  plants, paper mills and energy producers buy the products every day; the bear needs their activity to fall and raw materials to outrun price.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.70  (FY2017E: the Q3 2017 release's $4.65-4.75 a diluted share (excluding special gains and charges and discrete tax items), midpoint = $4.70)
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2008 16.5x, 2009 15.0x, 2010 18.5x, 2011 17.5x, 2012 19.5x, 2013 20.4x, 2014 23.5x, 2015 22.6x, 2016 22.9x, 2017 25.1x, 2018 28.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $94/share
+  Current $138 vs Updated EPP $94:  +46%  ⚠ far above floor — large drawdown room
+  Bear $92 vs Updated EPP $94:  -2%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Fixed-currency sales growth                  4.0       -0.8   BASE floor (vs +5 now)
+  EPS growth (ex special items)              -11.0      -18.0   BASE floor (vs +7 now)
+  Sales growth                                 4.0       -1.2   BASE floor (vs +5 now)
+  Op. margin chg (ex special)               -100.0      -37.0   BASE floor (vs -63 now)
+  Gross margin chg (ex special)             -100.0      +77.0   BASE floor (vs -177 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.70 × (1+1.0%)² = $4.79
+  At 24x P/E (conservative):  $115/share
+  + Cumul. dividends (2yr):  +$3.05/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $115  (▼23 from $138)
+  Conservative total return:  -14% over 2yr  = -7%/yr
+
+  1.0% EPS growth is what is left once the premium multiple (29.3x)
+  mean-reverts to 24x. Breakeven at 24x needs FY2019E EPS of $5.61,
+  i.e. 9.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $117.55  –  $138.12  (at 98th pct of range)
+  Annual dividend:      $1.48/share  (yield 1.1%)
+  Realized vol (1yr):   11% annualized
+  Beta vs broad market: 0.76
+  1-sigma range (1yr):  $123  –  $152  ($138 ± 11%)
+  2-sigma range (1yr):  $108  –  $167
+  ────────────────────────────────────────────────────────────
+  Bear $92 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  A water, hygiene and energy services company with a 0.8 beta: the stock is +16% off its January
+  low while Fixed-currency sales growth went from +5.3% (Q2 2017) to +4.8% (Q3 2017).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.70  19.5x  $     92    26.1%      1.2%   +24.8pp  EPS +0.0%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        4.99  24.0x  $    120    55.2%      4.3%   +50.9pp  EPS +3.0%/yr (Q3 fixed-currency sales + margin + buyback); P/E at its 10-yr median
+  BULL        5.83  26.4x  $    154    15.8%     15.0%    +0.8pp  EPS +11.4%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.59  27.8x  $    183     3.0%     79.5%   -76.5pp  EPS +18.4%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $120  /  Market EV: $175  /  Current: $138
+  Conservative EV (2yr, ④): $115 + $3.05 divs = $118 total value
+  Downside (→ Bear $92): 33.2%   Upside (→ Bull $154): 11.9%   Ratio B 2.80x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $138 the market needs $182 in two years —
+  above the BULL case. That is a market composite of 3.80 against a model
+  read of 1.69: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.80x     +46%    -2.11  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.55x     +46%    -1.79  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)    21.41x     +46%    -2.06  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.05x     +46%    -2.08  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.30x     +46%    -2.21  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.80x     +46%    -1.81  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.80x     +27%    -2.01  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.80x     +46%    -1.76  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2017 print — the next read on fixed-currency sales (+4.8% now) and the gross margin (-177.0bp now)
+  (2) Margins — operating -63.0bp in Q3 2017 (before special gains and charges): volume, raw materials and pricing
+  (3) The FY17 outlook — EPS $4.65-4.75 (Q3 2017 release, excluding special gains and charges and discrete tax items)
+  (4) Q4 2017 sales against the release's words
+  (5) Capital return at 29x — As of December 31, 2016, 16,772,526 shares remained to be repurchased under the Company’s repurchase authorization: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $94  |  ADD below ~$102  |  TRIM above $154
+════════════════════════════════════════════════════════════════════════
+

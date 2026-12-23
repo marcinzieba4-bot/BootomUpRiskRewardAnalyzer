@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ECL",
+ "company": "Ecolab Inc.",
+ "as_of": "2018-06-22",
+ "price_date": "2018-06-22",
+ "price": 138.87,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); cleaning and sanitizing signals with Ecolab's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'With 2017 sales of $13.8 billion, we are the global leader in water, hygiene and energy technologies and services that protect people and vital resources.' A risk factor: 'Our results depend upon the continued vitality of the markets we serve'; another: 'Our competitive market is made up of numerous global, national, regional and local competitors.' The FY2017 10-K does not contain the word cyclical; no disruption theme in the registry is live for a water, hygiene and energy services company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names one), so the watch list is empty; the FY2017 10-K does not contain the word cloud; ECOMMERCE: retail is one of the sectors whose hygiene it serves, and the FY2017 10-K names neither e-commerce nor Amazon; ENERGY_TRANSITION names the reserves and the refining, which it does not own: Global Energy (23% of 2017 net sales at fixed rates) 'serves the process chemicals and water treatment needs of the global petroleum and petrochemical industries', and of climate-change laws the FY2017 10-K says 'None of these laws and regulations directly apply to Ecolab at the present time'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'With 2017 sales of $13.8 billion, we are the global leader in water, hygiene and energy technologies and services that protect people and vital resources.' A risk factor: 'Our results depend upon the continued vitality of the markets we serve'; another: 'Our competitive market is made up of numerous global, national, regional and local competitors.' The FY2017 10-K does not contain the word cyclical; no disruption theme in the registry is live for a water, hygiene and energy services company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names one), so the watch list is empty; the FY2017 10-K does not contain the word cloud; ECOMMERCE: retail is one of the sectors whose hygiene it serves, and the FY2017 10-K names neither e-commerce nor Amazon; ENERGY_TRANSITION names the reserves and the refining, which it does not own: Global Energy (23% of 2017 net sales at fixed rates) 'serves the process chemicals and water treatment needs of the global petroleum and petrochemical industries', and of climate-change laws the FY2017 10-K says 'None of these laws and regulations directly apply to Ecolab at the present time'. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.91x; +29% to EPP floor; model-vs-market gap -1.14; conservative 2yr +1%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.91,
+  "ratio_b_fmt": "0.91x",
+  "epp": 108.0,
+  "epp_gap_pct": 28.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.096,
+  "adj_composite": 2.096,
+  "market_composite": 3.24,
+  "adj_gap": -1.14,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 0.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.4,
+    "pe": 19.5,
+    "price": 105,
+    "desc": "EPS +0.0%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.92,
+    "pe": 24.1,
+    "price": 143,
+    "desc": "EPS +4.7%/yr (Q1 fixed-currency sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.63,
+    "pe": 26.5,
+    "price": 176,
+    "desc": "EPS +10.8%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.57,
+    "pe": 27.8,
+    "price": 210,
+    "desc": "EPS +18.4%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.91,
+   "epp_gap_pct": 28.6,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 0.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 28.6,
+   "adj_gap": -0.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.74,
+   "epp_gap_pct": 28.6,
+   "adj_gap": -1.45,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 0.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 28.6,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.18,
+   "epp_gap_pct": 28.6,
+   "adj_gap": -1.3,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 0.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.91,
+   "epp_gap_pct": 28.6,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 0.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.91,
+   "epp_gap_pct": 11.8,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 0.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.91,
+   "epp_gap_pct": 28.6,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 0.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ECL (retrospective, 2018-06-22) ◎ ACCUMULATE — Ratio B 0.91x (24.4% downside to Bear $105 / +26.7% upside to Bull $176) | Adj composite 2.10 vs market 3.24: gap -1.14 [OVERVALUED] | +29% above the EPP floor $108 (20x FY18E $5.40) | Conservative 2-yr case: +0.8% total (+0.4%/yr) | At 25.7x FY18E the 15% hurdle price $184 sits above the BULL case; fixed-currency sales +6.5% and EPS +13.7% (excluding special items) in Q1 2018, forward revenues +6.5% (no FY18 sales guide in numbers, Q1 2018 fixed-currency sales); no theme in the registry is live for a water, hygiene and energy services company on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION: none names its business).",
+ "sources": [
+  {
+   "id": "EC76",
+   "published": "2018-04-18",
+   "filed": "accepted 2018-04-18 08:01 ET, before the open",
+   "title": "Ecolab 8-K of 2018-04-18 (Item 2.02: 2017 and 2016 revised for the new revenue and pension standards)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837018003046/0001558370-18-003046.txt",
+   "supports": "history vintage: 2016 and 2017 revised, the segments at 2018 fixed rates"
+  },
+  {
+   "id": "EC75",
+   "published": "2018-02-23",
+   "filed": "accepted 2018-02-23 08:46 ET, before the open",
+   "title": "Ecolab Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837018000999/0001558370-18-000999.txt",
+   "supports": "history vintage FY2017"
+  },
+  {
+   "id": "EC68",
+   "published": "2017-02-24",
+   "filed": "accepted 2017-02-24 08:25 ET, before the open",
+   "title": "Ecolab Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837017000944/0001558370-17-000944.txt",
+   "supports": "history vintage FY2016"
+  },
+  {
+   "id": "EC63",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-26 08:46 ET, before the open",
+   "title": "Ecolab Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837016003581/0001558370-16-003581.txt",
+   "supports": "history vintage FY2015"
+  },
+  {
+   "id": "EC58",
+   "published": "2015-02-27",
+   "filed": "accepted 2015-02-27 08:50 ET, before the open",
+   "title": "Ecolab Inc. FY2014 10-K (exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465915014788/0001104659-15-014788.txt",
+   "supports": "history vintage FY2014"
+  },
+  {
+   "id": "EC74",
+   "published": "2018-02-20",
+   "filed": "accepted 2018-02-20 08:41 ET, before the open",
+   "title": "Ecolab Q4 2017 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837018000772/0001558370-18-000772.txt",
+   "supports": "the Q4 2017 print: the statement of income, the reportable segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "EC77",
+   "published": "2018-05-01",
+   "filed": "accepted 2018-05-01 08:45 ET, before the open",
+   "title": "Ecolab Q1 2018 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837018003587/0001558370-18-003587.txt",
+   "supports": "the Q1 2018 print: the statement of income, the reportable segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "EC73",
+   "published": "2018-01-23",
+   "filed": "accepted 2018-01-23 09:00 ET, before the open",
+   "title": "Ecolab 8-K of 2018-01-23 (Items 2.02 and 7.01, exhibit 99.1: the U.S. tax law, 2017 and 2018 EPS ranges)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837018000180/0001558370-18-000180.txt",
+   "supports": "the 2017 and 2018 EPS ranges"
+  },
+  {
+   "id": "EC9",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 17:28 ET, after the close: counts from 2007-03-01",
+   "title": "Ecolab Inc. FY2006 10-K (exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465907015053/0001104659-07-015053.txt",
+   "supports": "history vintage FY2006 (1997-2006, restated for SFAS No. 123R); rule T"
+  },
+  {
+   "id": "EC6",
+   "published": "2004-03-05",
+   "filed": "accepted 2004-03-05 14:19 ET, during the session",
+   "title": "Ecolab Inc. FY2003 10-K (exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465904006565/0001104659-04-006565.txt",
+   "supports": "rule T: 2002's sales growth excluding Europe; the 2003 split"
+  },
+  {
+   "id": "EC14",
+   "published": "2007-10-22",
+   "filed": "accepted 2007-10-22 09:26 ET, before the open",
+   "title": "Ecolab Q3 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465907076005/0001104659-07-076005.txt",
+   "supports": "the Q3 2007 print: the statement of income, the operating segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-06-22",
+   "title": "Yahoo Finance daily prices, Ecolab Inc. common stock (NYSE: ECL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ECL/history",
+   "supports": "close $138.87 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2008-06-23"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
