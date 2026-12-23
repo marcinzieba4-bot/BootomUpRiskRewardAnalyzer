@@ -3,7 +3,7 @@
 model dated before its publication changes, and whether the first weekly date on or after it does. In memory; nothing on disk changes.
 
     python3 retro/generators/oxy/controls_oxy.py                           # 2008-2009
-    python3 retro/generators/oxy/controls_oxy.py 2010-01-01 2010-12-31     # 2010-2017 a year at a time: the models from six months before
+    python3 retro/generators/oxy/controls_oxy.py 2010-01-01 2010-12-31     # 2010-2021 a year at a time: the models from six months before
 
 A print's control alters its production and re-derives the rate (build_oxy.py's check_print re-derives every rate from the raw
 figures; the NEM encoding), a Q4 print's also its full-year EPS and, where it restates one, the year before; a vintage's last-year EPS, an

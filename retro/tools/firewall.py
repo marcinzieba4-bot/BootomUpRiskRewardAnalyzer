@@ -172,6 +172,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 OXY          # the OXY series (Occidental Petroleum Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 OXY          # OXY 2010-2013: also a later cloud reading and later sale and purchase texts
     python3 retro/tools/firewall.py 2018-01-01 OXY          # OXY 2014-2017: also later theme readings, a restated revenue and distributions
+    python3 retro/tools/firewall.py 2022-01-01 OXY          # OXY 2018-2021: also EV's and CRYPTO's readings and a chemical outlook for the year
     python3 retro/tools/firewall.py 2009-01-01 VLO          # the VLO series (Valero Energy Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 MPC          # the MPC series (Marathon Petroleum Corporation) in staging/retrospective (from its 2011 listing)
     python3 retro/tools/firewall.py 2009-01-01 ENI          # the ENI series (Eni S.p.A.) in staging/retrospective
@@ -7477,7 +7478,8 @@ try:
                            # later display-only outlook for every guided year and the cutoff's year and the next (the generic plant's guide
                            # carries fields the builder refuses); later dividend records, split, distribution and change of name (OXY 2008-2009)
                            # and, for 2010-2013, a later cloud reading and later sale and purchase texts; for 2014-2017, later theme
-                           # readings and watch-list words, a restated revenue and a distribution's words
+                           # readings and watch-list words, a restated revenue and a distribution's words; for 2018-2021, EV's
+                           # and CRYPTO's readings and a chemical outlook for the year
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         rep_y = {int(y) for y in [*v0["eps_normalized"], *v0["eps_excluded"]]}
         rep_y |= {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
@@ -7501,14 +7503,14 @@ try:
             {"published": later, "effective": later, "exchange": "PLANTED", "symbol": "PLANTED", "source": last["source"], "note": "PLANTED"}]
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
-            for kind, q in (("production", None), ("production", 4), ("chemical", 4)):
+            for kind, q in (("production", None), ("production", 4), ("chemical", None), ("chemical", 4)):
                 f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT, "kind": kind, "q": q})
         f["dividends"] = [d for d in f["dividends"] if d["published"] < cutoff] + [
             {"published": later, "source": last["source"], "quarterly": q, "note": "PLANTED", "capital": "PLANTED"} for q in (9.99, 0.0)]
         for k in ("splits", "distributions"):
             f[k].append({"published": later, "effective": later, "ratio": 10, "yahoo_factor": 10, "source": last["source"], "note": "PLANTED",
                          "of": "PLANTED", "why": "PLANTED", "eps_note": "PLANTED"})
-        v.update(cloud_words="PLANTED", theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")},
+        v.update(cloud_words="PLANTED", theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")},
                  transition_quote="PLANTED", reserves_words="PLANTED")
         f["deals"] = [d for d in f.get("deals", []) if d["published"] < cutoff] + [{"published": later, "source": last["source"], "text": "PLANTED"}]
     # </OXY firewall block>

@@ -23,13 +23,16 @@ model was built or scored):
     outlooks for production and chemical earnings in the releases' remarks are display only (the XOM production and MSFT segment rules);
   - guided margin step: none (no margin guide); the margin signal uses the latest quarter's pre-tax margin change;
   - a Q4 release comes about a month before its 10-K: its full year ('fy_actual') extends the vintage from the print until the 10-K.
-  - a year that is a loss on the company's own core results too (FY2016) is excluded: its EPS and its own days leave the history and the
+  - a year that is a loss on the company's own core results too (FY2016, FY2020) is excluded: its EPS and its own days leave the history and the
     window, and the last usable year's EPS stands (the XOM FY2020 and COP rule); a positive one stays, however small (FY2015).
+From the Q3 2019 release the company's figure is called adjusted income, and its list also holds marks to market; it stays the section's figure
+(the COP and CVX 2018-2021 reading).
 The kind is DURABLE (the MU rule). No disruption theme in taxonomy_eras.json is live for an oil and gas producer in 2008-2013: from CLOUD's
 live date (2012-10-30) the 'why' quotes the live themes' registered scopes and what the 10-K says of cloud (the NEM and COP 2010-2013
 reading); from ECOMMERCE's (2015-01-01) each live theme is read on the words of the 10-K in force ('theme_reads', the FCX and COP encoding),
-and ENERGY_TRANSITION (2015-12-12) goes on the watch list, company-acknowledged. The builder refuses events, a change of name, any later
-live theme and any date on or after a Yahoo factor without its record until an encoding is decided.
+and ENERGY_TRANSITION (2015-12-12) goes on the watch list, company-acknowledged; EV (2020-01-01) and CRYPTO (2020-10-21) are out of scope.
+The builder refuses events, a change of name, any later live theme and any date on or after a Yahoo factor without its record until an
+encoding is decided.
 Sales, purchases, projects and the strategic review are dated records ('deals'), text only, in scope from their own filing until the next 10-K
 (the rule for events in scope); a sale changes a figure only when a release or 10-K restates it (Argentina, 2011-01-26).
 
@@ -270,7 +273,7 @@ def build(as_of, facts, raw, spx, engine, out):
     for g in facts["guides"]:
         if g["published"] <= as_of and g["fy"] == cur_fy and (g["q"] is None or (g["fy"], g["q"]) > (latest["fy"], latest["q"])):
             scope[(g["kind"], g["q"] is None)] = g
-    guides = [scope[k] for k in (("production", True), ("production", False), ("chemical", False)) if k in scope]
+    guides = [scope[k] for k in (("production", True), ("production", False), ("chemical", True), ("chemical", False)) if k in scope]
     guide_ids = [g["source"] for g in guides]
     if guides:
         guide_text = f"{fy_now} outlook (display only; BASE takes {latest['quarter']} net sales growth): " + "; ".join(
@@ -335,7 +338,7 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  first; the bear needs prices to stop covering costs, taxes and capital spending.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
     assert live and [k for _, k, _ in live] == known[:len(live)], (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
     why = h["why"]
     for x in dists:
