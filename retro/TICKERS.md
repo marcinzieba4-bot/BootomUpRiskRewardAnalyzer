@@ -4790,7 +4790,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Method, checks and calls: retro/README.md, "PSX". FINDINGS.md and every outcome.json are hindsight.
 <!-- PSX notes end -->
 <!-- COP notes start -->
-  COP (in progress)
+  COP (ConocoPhillips, NYSE: COP, CIK 1163165), the hundred-and-twenty-first ticker, sits in `staging/retrospective/COP` (2008-01-04 to
+  2009-12-31, 105 dates, none refused). Its builder is `retro/build_cop.py` (the FCX builder), its sheet comes from
+  `retro/generators/cop/gen_cop.py`. Before 2002-08-30 the filings carry Phillips Petroleum Company (CIK 78214), the accounting acquirer, and so
+  do the history and the price line. The 2005 split is applied by filing (`on_basis`); prices are x1.311791 for a Yahoo factor after the range,
+  which no model names. EPS is diluted from continuing operations, on the company's own per-share figure without special items where one is
+  published: 2001, 2002, 2007 ($9.97, then $9.21) and 2008 ($10.66; GAAP is a loss). No guide is an input: production outlooks and the interim
+  updates are display only, and BASE takes the quarter's revenue growth. Signals: E&P production, petroleum products sales, revenue, EPS,
+  pre-tax margin. DURABLE. CHEAP on 103 dates, FAIR on 2. A window from 2003 would move 20 classes, GAAP EPS 15.
+  The outcomes and FINDINGS.md are hindsight only.
 <!-- COP notes end -->
 <!-- SLB notes start -->
   SLB (Schlumberger Limited, NYSE: SLB, CIK 87347), the hundred-and-twenty-second ticker, sits in `staging/retrospective/SLB` (2008-01-04 to 2009-12-31, 105 dates, none refused),
