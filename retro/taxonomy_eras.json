@@ -1250,6 +1250,18 @@
     "note": "A Phillips 66 refinery conversion; EDGAR full-text search over CIK 1534701 (Phillips 66), 2012 to 2026-12-22, read 2026-12-23: the earliest filing naming it; no existing model contains it"
    },
    {
+    "term": "Co-Host Network",
+    "first_seen": "2024-11-07",
+    "approx": true,
+    "note": "Airbnb's service matching hosts with co-hosts; first in the Airbnb 8-Ks, 10-Qs and 10-Ks of 2020-12 to 2026-11 in its Q3 2024 letter (8-K accepted 2024-11-07 16:00 ET); no existing fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Nights and Seats Booked",
+    "first_seen": "2025-08-06",
+    "approx": true,
+    "note": "Airbnb's name for Nights and Experiences Booked from its Q2 2025 letter (8-K accepted 2025-08-06 16:01 ET); the first in its 8-Ks, 10-Qs and 10-Ks of 2020-12 to 2026-11; no existing fact sheet, builder or template contains it"
+   },
+   {
     "term": "Pinnacle Midland",
     "first_seen": "2024-07-31",
     "approx": true,
