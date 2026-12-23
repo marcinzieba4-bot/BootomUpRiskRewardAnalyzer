@@ -51,6 +51,12 @@ than OFFSHORE until an encoding is decided.
   - a quarter's EPS change from a loss is taken over the loss's absolute value (the AEP rule);
   - EV (live 2020) and CRYPTO (2020-10-21) are read on each 10-K's own words, like the themes of 2015: none is in scope.
 
+2022-2026 (retro/README.md, "KO 2022-2026"; decided before any model of the range was built or scored):
+  - GAAP EPS and margins stand, FY2017 stays out, and every numeric outlook is for organic revenue and comparable EPS (display only);
+  - GENAI (live 2022-11-30) is read on each 10-K's own words: not in scope;
+  - GLP1 (live 2023-08-08) names beverages in its scope. It joins the watch list from the FY2023 10-K, the first filing of the company that names
+    weight-loss drugs (the PEP GLP1 rule; event kind glp1_company_acknowledged), with a factor pair that nets to zero and the theme signal at 2/4.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
 
@@ -266,7 +272,7 @@ def build(as_of, facts, raw, spx, engine, out):
     for p in prints:                               # a Q4 print in scope came with its 10-K: the vintage reports its year
         assert p["q"] != 4 or p["fy"] in reported(h), (as_of, p["quarter"], "a Q4 print ahead of its 10-K needs full-year actuals")
     events = [e for e in facts["events"] if e["published"] <= as_of]
-    if events:
+    if [e for e in events if e["kind"] != "glp1_company_acknowledged"]:      # (2022-2026) the only kind encoded
         sys.exit(f"{as_of}: the KO builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
@@ -392,12 +398,32 @@ def build(as_of, facts, raw, spx, engine, out):
                 "watch list is empty")
     elif len(live) > 2:            # (2014-2017) from ECOMMERCE's live date: each live theme's registered scope with its reading on the vintage 10-K's words
         notes = {"OFFSHORE": "an IT-services theme", "CLOUD": h.get("cloud_note"), **h.get("theme_notes", {})}
-        assert {k for _, k, _ in live} <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}, (as_of, "a live theme needs its scope reading first", live)
+        assert {k for _, k, _ in live} <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}, (as_of, "a live theme needs its scope reading first", live)
         assert all(notes.get(k) for _, k, _ in live), (as_of, "the vintage needs a reading of each live theme")
-        why += ("; no live disruption theme covers a beverage company (" + "; ".join(f"{k} is scoped to '{sc}': {notes[k]}" for _, k, sc in live)
-                + "), so the watch list is empty")
+        others = "; ".join(f"{k} is scoped to '{sc}': {notes[k]}" for _, k, sc in live if k != "GLP1")
+        if "GLP1" not in [k for _, k, _ in live]:
+            why += "; no live disruption theme covers a beverage company (" + others + "), so the watch list is empty"
+        else:                  # (2022-2026) GLP1 names beverages: on the watch list once a filing of the company names the drugs (the PEP GLP1 rule)
+            sc = next(sc for _, k, sc in live if k == "GLP1")
+            why += (f"; of the live disruption themes GLP1 alone names beverages (scope: '{sc}'): {notes['GLP1']}, so " +
+                    ("it is on the watch list" if events else "it stays off the watch list, which is empty") + "; the others cover other businesses (" + others + ")")
+            sig_name, trigger = "Disruption theme: none on the watch list", "A live disruption theme that Coca-Cola's filings name"
     else:
         assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for a beverage company first", live)
+    if events:                 # (2022-2026) GLP1, company-acknowledged, no market read: the watch list, the pair nets to zero, the theme signal stays at 2/4
+        e = events[-1]
+        assert "GLP1" in [k for _, k, _ in live], as_of
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        stage = "glp1"
+        watch = [{"theme": "GLP1", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: Coca-Cola's own {e['doc']}, under '{e['heading']}', names among the concerns that can reduce demand for its sweetened "
+                             f"beverages '{e['risk_quote']}'. The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED "
+                             "(GLP1) only if dated evidence shows the market pricing lower demand from weight-loss drugs into Coca-Cola's own multiple.")}]
+        factors = [(f"Weight-loss drugs: Coca-Cola's own '{e['offering']}' ({e['doc']})", 0.2, 0.10),
+                   (f"Weight-loss drugs ({e['doc']}): {e['risk_short']}", -0.2, 0.10)]
+        sig_name = "Weight-loss drugs: net effect on beverage demand"
+        trigger = "Users of weight-loss drugs drink fewer sweetened beverages"
+        theme_summary = "weight-loss drugs are live and company-acknowledged; no dated evidence ties the multiple to them"
     cat4 = (f"(4) Price, mix, currency and bottlers bought or sold — unit case volume {latest['volume_pct']:+d}% in {latest['quarter']} against net "
             f"revenue {latest['sales_pct']:+.1f}%: " + (f"{latest.get('structural_label', 'structural changes')} {latest['structural_pts']:+d} points" if latest["structural_pts"] is not None else
                                                       "no figure stated for structural changes"))
@@ -413,7 +439,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + split_ids
-           + [dividend_src, div["rate_source"]] + listing_ids)
+           + [dividend_src, div["rate_source"]] + listing_ids + [e["source"] for e in events[-1:]])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, KO and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/KO/history",
