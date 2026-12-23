@@ -7484,6 +7484,7 @@ try:
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
         last["capex_name"] = "PLANTED"
+        last.pop("corrected", None)                # a planted print carries no correction of the print it was copied from (Q4 2014)
         for k, extra in enumerate(({"eps_normalized": 0.01}, {"eps_normalized": None, "excluded_note": "PLANTED"})):
             q4 = copy.deepcopy(last)
             q4.update(quarter=f"Q4 {y0 + 1 + k}", fy=y0 + 1 + k, q=4, fy_actual={
