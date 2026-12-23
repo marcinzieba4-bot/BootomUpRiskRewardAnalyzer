@@ -90952,8 +90952,8 @@ for c in 2008-01-04 2008-01-30 2008-02-22 2008-04-23 2008-07-23 2008-10-21 2009-
 
 **Filings read** (CIK 45012; sources `HL1`-`HL23`), in scripted excerpts: the five-year tables, group and region tables, price tables and quoted sentences of the
 FY1999-FY2008 10-Ks (FY2003 from its second 10-K/A); the releases of Q4 2002 and of Q2 2007 to Q3 2009 (all filed inside the 8-K itself); the Q3 2007 10-Q for
-the dividend; and, searched for figures before charges, the Q4 releases of 1998-2006 and the FY1997-FY1998 10-Ks. The non-earnings 8-Ks of 2007-2009 were listed, and
-eight of them searched for guides; none states one for 2008 or 2009. **Not read:** the rest of the 10-Ks and 10-Qs, the conference calls (none is filed).
+the dividend; and, searched for figures before charges, the Q4 releases of 1998-2006 and the FY1998 10-K. The item text of the 33 non-earnings 8-Ks from 2007 to
+February 2010 was searched for guides: one release of 2007-03-20 gives an estimate for Q1 2007, which that quarter's release replaced; none states one for 2008 or 2009. **Not read:** the rest of the 10-Ks and 10-Qs, the conference calls (none is filed).
 
 **Dates.** Each release was filed one or more days after it was issued (Monday 2008-01-28 by an 8-K accepted on Tuesday after the close, for example), and counts from EDGAR's
 acceptance: 2008-01-30, 04-23, 07-23, 10-21, 2009-01-27, 04-22, 07-23 and 10-20. It is used late, never early. The week's date is the trading day after. The 10-Ks count
