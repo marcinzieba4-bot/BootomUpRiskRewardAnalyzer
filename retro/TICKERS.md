@@ -5540,6 +5540,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   in the results slides (Exhibit 99.3) and also corrected in the 2008-2009 models (0 classes, 0 tiers moved). A sales outlook given
   as a range is read at its midpoint; two currency effects come from the slides. August 2010 has no full-year net income outlook again, so May's stands. CLOUD read on each
   10-K: does not apply. CHEAP 174, FAIR 9, RICH 26; BUY 147, ACCUMULATE 22, WATCHLIST 20, AVOID 20. Details: `retro/README.md`, "DE 2010-2013".
+  2014-2017 (208 dates, 2014-01-10 to 2017-12-29, none refused; `gen_de_2014.py`): 2014 to 2017 are GAAP, since no filing prints a full-year figure without one-offs. Gains on SiteOne and the
+  Wirtgen purchase stay inside the outlooks that include them; a gain the FY2016 10-K says is outside is a note. The fiscal year is 52/53 weeks (fiscal 2014 had 53), stated from the FY2015 10-K: 0 classes.
+  CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K: none applies. CHEAP 34 (all in 2014), FAIR 12, RICH 162 (every date from 2014-11-28); ACCUMULATE 38, BUY 8,
+  WATCHLIST 6, AVOID 156. Details: `retro/README.md`, "DE 2014-2017".
 <!-- DE notes end -->
 <!-- UBER notes start -->
   UBER (Uber Technologies, Inc., CIK 0001543151, NYSE; in staging, 2026-02-05 to 2026-12-18, 46 dates): the stock lists on 2019-05-10. 592 dates before it have no
