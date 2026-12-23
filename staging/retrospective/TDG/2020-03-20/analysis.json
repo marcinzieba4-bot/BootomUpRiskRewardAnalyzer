@@ -1,0 +1,224 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TDG",
+ "company": "TransDigm Group Incorporated",
+ "as_of": "2020-03-20",
+ "price_date": "2020-03-20",
+ "price": 302.51,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); aircraft components signals with TransDigm's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "the FY2019 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 52% of our net sales in fiscal year 2019 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our commercial business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage, databases and data-center outsourcing, and the company's 10-K names no cloud computing; ECOMMERCE to shops, malls and their distribution, and the 10-K names no e-commerce; STREAMING to television networks and pay-TV, which the 10-K does not name; ENERGY_TRANSITION to oil, gas and coal reserves and refining, and the company holds none; EV to combustion-engine cars, their parts and fuel retail, and the 10-K names no electric vehicle), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "the FY2019 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 52% of our net sales in fiscal year 2019 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our commercial business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage, databases and data-center outsourcing, and the company's 10-K names no cloud computing; ECOMMERCE to shops, malls and their distribution, and the 10-K names no e-commerce; STREAMING to television networks and pay-TV, which the 10-K does not name; ENERGY_TRANSITION to oil, gas and coal reserves and refining, and the company holds none; EV to combustion-engine cars, their parts and fuel retail, and the 10-K names no electric vehicle), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.31x; +7% to EPP floor; model-vs-market gap +0.86; conservative 2yr +75%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.31,
+  "ratio_b_fmt": "0.31x",
+  "epp": 283.1,
+  "epp_gap_pct": 6.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.1,
+  "sca": 0.3,
+  "adj_composite": 2.4,
+  "market_composite": 1.54,
+  "adj_gap": 0.86,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 75.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 9.86,
+    "pe": 20.1,
+    "price": 198.19,
+    "desc": "EPS -18.7%/yr (worst year FY10-FY19 ex-FY13 ex-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 21.09,
+    "pe": 26.4,
+    "price": 556.78,
+    "desc": "EPS +19.0%/yr (FY20 guide + margin + buyback); P/E at its 10-yr ex-FY13 ex-FY14 median"
+   },
+   "BULL": {
+    "eps": 21.43,
+    "pe": 29.9,
+    "price": 640.76,
+    "desc": "EPS +19.9%/yr (FY10-FY19 ex-FY13 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 35.3,
+    "pe": 35.3,
+    "price": 1246.09,
+    "desc": "EPS +53.9%/yr (best 2-yr run FY10-FY19 ex-FY13 ex-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.31,
+   "epp_gap_pct": 6.9,
+   "adj_gap": 0.86,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 75.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.19,
+   "epp_gap_pct": 6.9,
+   "adj_gap": 1.0,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 75.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.43,
+   "epp_gap_pct": 6.9,
+   "adj_gap": 0.66,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 75.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.27,
+   "epp_gap_pct": 6.9,
+   "adj_gap": 0.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 75.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.35,
+   "epp_gap_pct": 6.9,
+   "adj_gap": 0.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 75.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.31,
+   "epp_gap_pct": 6.9,
+   "adj_gap": 1.16,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 75.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.31,
+   "epp_gap_pct": -7.7,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 75.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.31,
+   "epp_gap_pct": 6.9,
+   "adj_gap": 0.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 75.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "TDG (retrospective, 2020-03-20) ◉ BUY — Ratio B 0.31x (34.5% downside to Bear $198.19 / +111.8% upside to Bull $640.76) | Adj composite 2.40 vs market 1.54: gap +0.86 [UNDERVALUED] | +7% above the EPP floor $283.10 (19x FY20E $14.90) | Conservative 2-yr case: +75.2% total (+37.6%/yr) | At 20.3x FY20E the 15% hurdle price $400.07 sits at or below the BASE case; organic sales +8.7% and EBITDA As Defined margin -256bp in Q1 FY20, forward net sales +18.2-21.1% (FY20 sales guide); no theme in the registry is live for an aircraft components maker on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "TD136",
+   "published": "2019-11-19",
+   "filed": "accepted by EDGAR 2019-11-19 15:57 ET, during market hours",
+   "title": "TransDigm Group Incorporated, FY2019 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022119000043/0001260221-19-000043.txt",
+   "supports": "the FY2019 history vintage; the business and risk sentences"
+  },
+  {
+   "id": "TD122",
+   "published": "2018-11-06",
+   "filed": "accepted by EDGAR 2018-11-06 07:29 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY18 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022118000068/0001260221-18-000068.txt",
+   "supports": "the Q4 FY18 print, the FY2018 figures without the one-time tax benefit and the FY2019 guide"
+  },
+  {
+   "id": "TD135",
+   "published": "2019-11-19",
+   "filed": "accepted by EDGAR 2019-11-19 07:19 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY19 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022119000040/0001260221-19-000040.txt",
+   "supports": "the Q4 FY19 print, the FY2019 figures and the FY2020 guide"
+  },
+  {
+   "id": "TD139",
+   "published": "2020-02-04",
+   "filed": "accepted by EDGAR 2020-02-04 07:19 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q1 FY20 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022120000005/0001260221-20-000005.txt",
+   "supports": "the Q1 FY20 print and the FY2020 guide"
+  },
+  {
+   "id": "TD137",
+   "published": "2019-12-20",
+   "filed": "accepted by EDGAR 2019-12-20 08:20 ET, before the open",
+   "title": "TransDigm Group Incorporated, Souriau-Sunbank sale completed and special dividend (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022119000045/0001260221-19-000045.txt",
+   "supports": "the completed sale of Souriau-Sunbank and the special dividend of $32.50"
+  },
+  {
+   "id": "TD138",
+   "published": "2020-01-23",
+   "filed": "accepted by EDGAR 2020-01-23 08:28 ET, before the open",
+   "title": "TransDigm Group Incorporated, Preliminary Q1 FY20 figures (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022120000002/0001260221-20-000002.txt",
+   "supports": "preliminary sales and EBITDA As Defined of Q1 FY20"
+  },
+  {
+   "id": "TD1",
+   "published": "2006-03-15",
+   "filed": "accepted by EDGAR 2006-03-15 12:45 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Prospectus of the initial public offering (424B4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000104746906003436/0001047469-06-003436.txt",
+   "supports": "the listing; rule T's FY2002-FY2004 changes (FY2003 the prospectus's combined twelve months)"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-03-20",
+   "title": "Yahoo Finance daily prices, TransDigm Group Incorporated common stock (NYSE: TDG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TDG/history",
+   "supports": "close $302.51 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY13 ex-FY14 P/E distribution from 2010-03-22 (cash dividends, the special ones of October 2009, October 2012, July 2013, June 2014, October 2016, August 2017, August 2019 and December 2019 included, are not adjusted for)"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2089 after 2020 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

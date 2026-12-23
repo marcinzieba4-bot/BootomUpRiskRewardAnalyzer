@@ -5605,6 +5605,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   stay a gap once FY2015 joins (the NKE, XOM and PFE 2023 rule; the ACN FY02 reading would move 101 classes); the guide of 2014-08-05 set aside (14 dates on $5.97); FY2017 $8.45 from continuing operations; FY2007 leaves
   with FY2017 (ten-year cut); special dividends of $25.00, $24.00 and $22.00 as text; ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope. RICH 171, FAIR 37, CHEAP 1; adjusted EPS throughout moves 44 classes.
   A later range tests FY2018 for Tax Act benefits first.
+  **2018-2021** (2018-01-05 to 2021-12-31, 209 dates, none refused; `gen_tdg_2018.py`, README "TDG 2018-2021"): FY2018 at the company's $13.65 without the one-time tax benefit, while the FY2018 guides of 2018 keep it as published (38 classes);
+  FY2019 $12.94, FY2020 $8.14, FY2021 $10.41, all from continuing operations; Esterline bought (BASE to +44% a year in 2019) and two of its businesses sold; the FY2020 guide withdrawn on 2020-05-05 (LOW and HON 2020 rule), then none for
+  FY2021 or FY2022: the last full year's EPS stands and BASE takes the quarter's sales growth; special dividends of $30.00 and $32.50 as text; EV and CRYPTO out of scope. RICH 139, FAIR 38, CHEAP 32; adjusted EPS throughout moves 65 classes.
+  A later range starts with the 10-K/A of 2022-01-28 and the Q1 FY22 release.
 <!-- TDG notes end -->
 <!-- PH notes start -->
   PH (Parker-Hannifin, CIK 76334, NYSE): 2008-01-04 to 2021-12-31, 732 weekly dates in staging, none refused. Fact sheet `retro/facts/PH.json` from

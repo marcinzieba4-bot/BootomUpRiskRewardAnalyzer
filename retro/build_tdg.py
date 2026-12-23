@@ -39,6 +39,12 @@ decided.
   - a Q4 print's year that would make eleven fiscal years drops the first (the HON rule; first met with FY2017);
   - ECOMMERCE, STREAMING and ENERGY_TRANSITION are read as out of scope on the 10-Ks' words.
 
+2018-2021 (retro/README.md, "TDG 2018-2021"), each by a rule that existed before:
+  - FY2018 is the company's own figure without the one-time tax benefit (the ACN FY18 and UNP 2017 rule);
+  - a guide that is 'withdrawn' (the Q2 FY20 release) voids every earlier field for its year (the LOW and HON 2020 rule): the last full year's
+    EPS stands and BASE takes the latest quarter's net sales growth;
+  - EV and CRYPTO are read as out of scope on the 10-Ks' words.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. Every earnings 8-K was accepted before the open but Q1 FY08's (Thursday 2008-02-07 after the close, so
 dated Friday 2008-02-08, which leaves no later day in its week: public before that day's open).
@@ -47,6 +53,7 @@ Usage
   python3 retro/build_tdg.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_tdg.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_tdg.py --weekly 2014-01-01 2017-12-31
+  python3 retro/build_tdg.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_tdg.py 2008-05-07
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TDG/<AS_OF> --no-index
 """
@@ -77,7 +84,8 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "sales_note", "margin_note", "cash_note", "eps_note", "outlook_quote", "next_print", "fy_actual", "organic_later"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "rev_guide_usd_b", "display", "adj_eps_guide"}
 VOID_KEYS = {"eps_void", "eps_as_published"}     # a guide distorted by one-offs: the reason, and the range as published
-STOP = "2018-01-01"     # the filings of 2018 are not in the fact sheet: a later date needs them first
+WITHDRAWN_KEYS = {"withdrawn"}                   # a guide withdrawn: no earlier field for its year stands
+STOP = "2022-01-01"     # the filings of 2022 are not in the fact sheet: a later date needs them first
 
 
 def fiscal_year(day):
@@ -160,8 +168,9 @@ def build(as_of, facts, raw, spx, engine, out):
         gaps = {str(p["fy"]) for p in facts["prints"] if p["published"] <= v["published"] and p.get("fy_actual") and p["fy_actual"]["eps_normalized"] is None}
         assert set(v.get("eps_excluded", {})) <= {max(v["fiscal_year_ends"])} | gaps, (v["fy_label"], "an excluded year that was never the latest one needs an encoding first")
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
-        assert set(g) in (GUIDE_KEYS, GUIDE_KEYS | VOID_KEYS), (g["doc"], "a guide field with no encoding yet; decide one first", set(g) ^ GUIDE_KEYS)
+        assert set(g) in (GUIDE_KEYS, GUIDE_KEYS | VOID_KEYS, GUIDE_KEYS | WITHDRAWN_KEYS), (g["doc"], "a guide field with no encoding yet; decide one first", set(g) ^ GUIDE_KEYS)
         assert ("eps_void" in g) <= (g["eps_guide"] is None), (g["doc"], "a guide set aside gives no EPS")
+        assert not g.get("withdrawn") or g["eps_guide"] is g["rev_guide_usd_b"] is None, (g["doc"], "a withdrawal gives no figure")
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
         check_print(p)
@@ -219,9 +228,11 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── guides for the current fiscal year: each field from the latest guide public on AS_OF that states it ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
-    stated = lambda k: next((g for g in reversed(guides) if g.get(k) is not None), None)
+    wd = [g for g in guides if g.get("withdrawn")]     # a withdrawn guide: no earlier field for the year stands
+    live_g = guides[guides.index(wd[-1]) + 1:] if wd else guides
+    stated = lambda k: next((g for g in reversed(live_g) if g.get(k) is not None), None)
     ge, gr = stated("eps_guide"), stated("rev_guide_usd_b")
-    void = next((g for g in reversed(guides) if g.get("eps_guide") is not None or g.get("eps_void")), {}).get("eps_void")
+    void = next((g for g in reversed(live_g) if g.get("eps_guide") is not None or g.get("eps_void")), {}).get("eps_void")
     if void:                   # the latest range is distorted by one-offs: it gives no EPS and it replaced the ranges before it
         ge = None
         eps_now = eps_hist[last_fy]
@@ -231,6 +242,9 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = round(sum(ge["eps_guide"]) / 2, 4)
         eps_label = f"{fy_e} EPS, guide midpoint (${eps_rng(*ge['eps_guide'])}, {ge['doc']}: {ge['eps_guide_note']})"
         eps_label_short = f"{fy_e} EPS, guide midpoint (${eps_rng(*ge['eps_guide'])}, {ge['doc']})"
+    elif wd:                   # the year's guide withdrawn: the last full year's EPS stands
+        eps_now = eps_hist[last_fy]
+        eps_label = eps_label_short = f"{fy_e}: the guide withdrawn ({wd[-1]['doc']}), FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     else:      # no numeric EPS guide yet: the last full year's EPS stands (the rollover rule)
         eps_now = eps_hist[last_fy]
         eps_label = eps_label_short = f"{fy_e}: no numeric EPS guide yet, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
@@ -256,6 +270,7 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text = f"{fy_now}: no guide yet; the latest quarter's sales growth stands in (the UNP rule)"
     cat3 = (f"(3) The {fy_now} EPS guide — ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" if ge
             else f"(3) The {fy_now} EPS range — read as no guide ({guides[-1]['doc']}: after dividend equivalents to option holders)" if void
+            else f"(3) A new {fy_now} guide — the last one is withdrawn ({wd[-1]['doc']})" if wd
             else f"(3) A numeric {fy_now} EPS guide — none yet")
 
     # ── dividend: no regular one ──
@@ -307,7 +322,7 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted((t["live_from"], k) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
     live = [k for _, k in live]
     read = {r["theme"] for r in facts.get("theme_readings", []) if r["published"] <= as_of}
-    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
     assert live and live == order[:len(live)] and set(live[1:]) <= read, (as_of, "a live theme needs its scope reading for TDG first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live theme covers aircraft components"
@@ -318,7 +333,9 @@ def build(as_of, facts, raw, spx, engine, out):
                                       "cloud computing" if "CLOUD" in live else "")
            + ("; ECOMMERCE to shops, malls and their distribution, and the 10-K names no e-commerce" if "ECOMMERCE" in live else "")
            + ("; STREAMING to television networks and pay-TV, which the 10-K does not name" if "STREAMING" in live else "")
-           + ("; ENERGY_TRANSITION to oil, gas and coal reserves and refining, and the company holds none" if "ENERGY_TRANSITION" in live else "") + "), so the watch list is empty")
+           + ("; ENERGY_TRANSITION to oil, gas and coal reserves and refining, and the company holds none" if "ENERGY_TRANSITION" in live else "")
+           + ("; EV to combustion-engine cars, their parts and fuel retail, and the 10-K names no electric vehicle" if "EV" in live else "")
+           + ("; CRYPTO to payments networks, banks and exchanges, and the 10-K names no cryptocurrency" if "CRYPTO" in live else "") + "), so the watch list is empty")
     kind = h["kind"]
     cat4 = (f"(4) Debt and purchases — net interest at {latest['int_share']:.2f}% of net sales in {latest['quarter']}; every purchase and "
             "refinancing moves it")
