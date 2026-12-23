@@ -5,6 +5,7 @@ range, and require that no model dated before the fact's publication changes; re
     python3 retro/generators/hal/controls_hal.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-01-01] [--to 2009-12-31]
     python3 retro/generators/hal/controls_hal.py --start 2010-01-04 --end 2013-12-31 --from 2009-10-01 --to 2013-12-31      # the 2010-2013 range
     python3 retro/generators/hal/controls_hal.py --start 2014-01-06 --end 2017-12-31 --from 2013-10-01 --to 2017-12-31      # the 2014-2017 range
+    python3 retro/generators/hal/controls_hal.py --start 2018-01-01 --end 2021-12-31 --from 2017-10-01 --to 2021-12-31      # the 2018-2021 range
 
 A print's control raises total and North America revenue by a tenth of the total (the rates re-derived, as the builder checks them), its text control
 changes the sentence on markets; full-year actuals raise EPS $0.10; each restatement raises its last year's revenue; each vintage's last-year EPS and
