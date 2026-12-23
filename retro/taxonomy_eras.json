@@ -1654,6 +1654,36 @@
     "note": "the AWS model service (AMZN 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-23-000006; not read beyond the search result"
    },
    {
+    "term": "Prime Big Deal Days",
+    "first_seen": "2023-10-26",
+    "approx": true,
+    "note": "the October sales event (AMZN 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-23-000016; not read beyond the search result"
+   },
+   {
+    "term": "Amazon Haul",
+    "first_seen": "2025-02-06",
+    "approx": true,
+    "note": "the low-price store (AMZN 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-25-000002; not read beyond the search result"
+   },
+   {
+    "term": "Amazon Nova",
+    "first_seen": "2025-02-06",
+    "approx": true,
+    "note": "the company's own AI models (AMZN 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-25-000002; not read beyond the search result"
+   },
+   {
+    "term": "Amazon Leo",
+    "first_seen": "2026-02-05",
+    "approx": true,
+    "note": "the satellite network's new name (AMZN 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-26-000002; not read beyond the search result"
+   },
+   {
+    "term": "Alexa for Shopping",
+    "first_seen": "2026-07-30",
+    "approx": true,
+    "note": "the shopping assistant (AMZN 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-26-000024; not read beyond the search result"
+   },
+   {
     "term": "Celebrity River Cruises",
     "first_seen": "2025-01-28",
     "note": "Celebrity's river-cruise brand; first in a Royal Caribbean filing in its Q4 2024 earnings 8-K (accepted 2025-01-28 06:33 ET, before the open)"
