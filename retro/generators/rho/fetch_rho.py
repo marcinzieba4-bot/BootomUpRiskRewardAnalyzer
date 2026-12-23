@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Download the documents behind retro/facts/RHO.json (2008-2009) and convert each to DIR/<name>.txt.
+Download the documents behind retro/facts/RHO.json (2008-2013) and convert each to DIR/<name>.txt.
 
     python3 retro/generators/rho/fetch_rho.py DIR
 
@@ -36,6 +36,24 @@ URLS = {
     "genentech1": SEC + "318771/000095012309002224/y74405exv99waw5wxxxvii.htm", "genentech2": SEC + "318771/000095010309000440/dp12679_ex-a5xxxxiii.htm",
     "genentech3": SEC + "318771/000095010309000520/dp12786_ex-a5li.htm",
 }
+# 2010-2013 (gen_rho_2010.py). The company's own server gives figures only, where no other copy states them; marktpuls.ch's robots.txt disallows nothing
+VSL, REL = "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-", "https://assets.cwp.roche.com/imported/en/med-cor-{}-e.pdf"
+URLS.update({
+    "ar2009": KUL.format(2009), "ar2010": KUL.format(2010), "fr2010": VSL + "2010-Roche-fb10e.pdf", "fr2011": VSL + "2011-Roche-fb11e.pdf", "fr2012": VSL + "2012-Roche-fb12e.pdf",
+    "ar2011": CWP + "74f2d63f2b/gb11e.pdf", "hy2010": CWP + "f796568dac/hy10e.pdf", "hy2012": CWP + "e55907a448/hy12e.pdf", "hy2013": CWP + "141c31a4e1/hy13e.pdf",
+    "q12010": WPN + "1199-roche-group-sustained-its-strong-sales-growth-in-the-first-three-months-of-2010", "h12010": WPN + "1312-roche-posts-good-half-year-results",
+    "9m2010": WPN + "1436-roche-group-posts-solid-sales-growth-in-first-nine-months",
+    "q12011": WPN + "1650-roche-groups-first-quarter-2011-sales-on-track-for-full-year-targets", "9m2011": WPN + "1825-roche-achieves-significant-progress-with-personalised-healthcare",
+    "fy2011": WPN + "1963-roche-in-2011-strong-results-and-positive-outlook", "q12012": WPN + "2042-roche-on-track-for-full-year-targets-good-sales-growth-in-first-quarter",
+    "9m2012": WPN + "2240-roche-group-posts-strong-sales-growth-in-the-third-quarter", "q12013": WPN + "2408-roche-group-posts-strong-sales-growth-in-the-first-quarter",
+    "9m2013": WPN + "2584-roche-posts-strong-sales-growth-in-the-first-nine-months-of-2013",
+    "fy2012": "https://www.marktpuls.ch/artikel/permalink/15106", "ias19": "https://www.marktpuls.ch/artikel/permalink/21231",
+    "r2011h1": REL.format("2011-07-21"), "r20119m": REL.format("2011-10-13"), "r2012q1": REL.format("2012-04-12"), "r2012h1": REL.format("2012-07-26"), "r20129m": REL.format("2012-10-16"),
+    "r2013q1": REL.format("2013-04-11"), "r2013h1": REL.format("2013-07-25"), "r20139m": REL.format("2013-10-17"),
+    "opex": WPN + "1484-roche-announces-implementation-plans-for-its-operational-excellence-program", "nutley": WPN + "2125-roche-to-streamline-research-and-development-activities",
+    "illumina1": SEC + "1110803/000095010312000298/dp28231_sctoc.htm", "illumina2": SEC + "1110803/000095010312002007/dp30025_exa5xxxiv.htm",
+    "illumina3": SEC + "1110803/000095010312002061/dp30079_sctota.htm",
+})
 
 
 def page_text(raw):

@@ -161,6 +161,278 @@
    "url": "https://www.sec.gov/Archives/edgar/data/318771/000095010309000520/dp12786_ex-a5li.htm",
    "supports": "Genentech price",
    "file": "genentech3.txt"
+  },
+  "RH21": {
+   "published": "2010-02-03",
+   "filed": "released 2010-02-03 with the annual results, so used from the next trading day",
+   "title": "Roche Annual Report 2009 (Business Report and Finance Report)",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2009.pdf",
+   "supports": "2009 results before exceptional items, ten-year overview, dividend, 2010 outlook, share prices",
+   "file": "ar2009.txt"
+  },
+  "RH22": {
+   "published": "2010-04-15",
+   "filed": "released 2010-04-15, so used from the next trading day",
+   "title": "Roche first-quarter 2010 sales release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/1199-roche-group-sustained-its-strong-sales-growth-in-the-first-three-months-of-2010",
+   "supports": "Q1 2010 sales growth",
+   "file": "q12010.txt"
+  },
+  "RH23": {
+   "published": "2010-07-22",
+   "filed": "released 2010-07-22, so used from the next trading day",
+   "title": "Roche half-year 2010 release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/1312-roche-posts-good-half-year-results",
+   "supports": "H1 2010 sales growth",
+   "file": "h12010.txt"
+  },
+  "RH24": {
+   "published": "2010-07-22",
+   "filed": "released 2010-07-22, so used from the next trading day",
+   "title": "Roche Half-Year Report 2010 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/f796568dac/hy10e.pdf",
+   "supports": "H1 2010 operating profit and EPS before exceptional items, 2010 outlook",
+   "file": "hy2010.txt"
+  },
+  "RH25": {
+   "published": "2010-10-14",
+   "filed": "released 2010-10-14, so used from the next trading day",
+   "title": "Roche nine-month 2010 sales release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/1436-roche-group-posts-solid-sales-growth-in-first-nine-months",
+   "supports": "nine-month 2010 sales growth, outlook",
+   "file": "9m2010.txt"
+  },
+  "RH26": {
+   "published": "2010-11-17",
+   "filed": "released 2010-11-17, so used from the next trading day",
+   "title": "Roche release on the Operational Excellence programme (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/1484-roche-announces-implementation-plans-for-its-operational-excellence-program",
+   "supports": "savings, jobs and costs planned",
+   "file": "opex.txt"
+  },
+  "RH27": {
+   "published": "2011-02-02",
+   "filed": "released 2011-02-02 with the annual results, so used from the next trading day",
+   "title": "Roche Business Report 2010",
+   "url": "https://bib.kuleuven.be/files/ebib/jaarverslagen/ROCHE_2010.pdf",
+   "supports": "2011 outlook",
+   "file": "ar2010.txt"
+  },
+  "RH28": {
+   "published": "2011-02-02",
+   "filed": "released 2011-02-02 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2010",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2010-Roche-fb10e.pdf",
+   "supports": "2009 and 2010 Core results reconciled to IFRS, ten-year overview, dividend, share prices",
+   "file": "fr2010.txt"
+  },
+  "RH29": {
+   "published": "2011-04-14",
+   "filed": "released 2011-04-14, so used from the next trading day",
+   "title": "Roche first-quarter 2011 sales release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/1650-roche-groups-first-quarter-2011-sales-on-track-for-full-year-targets",
+   "supports": "Q1 2011 sales growth, outlook",
+   "file": "q12011.txt"
+  },
+  "RH30": {
+   "published": "2011-07-21",
+   "filed": "released 2011-07-21, so used from the next trading day",
+   "title": "Roche half-year 2011 release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2011-07-21-e.pdf",
+   "supports": "H1 2011 sales growth and Core results reconciled to IFRS, outlook",
+   "file": "r2011h1.txt"
+  },
+  "RH31": {
+   "published": "2011-10-13",
+   "filed": "released 2011-10-13, so used from the next trading day",
+   "title": "Roche nine-month 2011 sales release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/1825-roche-achieves-significant-progress-with-personalised-healthcare",
+   "supports": "nine-month 2011 growth by division, outlook",
+   "file": "9m2011.txt"
+  },
+  "RH32": {
+   "published": "2011-10-13",
+   "filed": "released 2011-10-13, so used from the next trading day",
+   "title": "Roche nine-month 2011 sales release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2011-10-13-e.pdf",
+   "supports": "nine-month 2011 Group sales",
+   "file": "r20119m.txt"
+  },
+  "RH33": {
+   "published": "2012-01-26",
+   "filed": "filed with the SEC on 2012-01-25, so used from the next trading day",
+   "title": "Roche media release on its proposal for Illumina (SEC, Schedule TO-C)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1110803/000095010312000298/dp28231_sctoc.htm",
+   "supports": "Illumina offer price",
+   "file": "illumina1.txt"
+  },
+  "RH34": {
+   "published": "2012-02-01",
+   "filed": "released 2012-02-01 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2011",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2011-Roche-fb11e.pdf",
+   "supports": "2011 Core results reconciled to IFRS, ten-year overview, dividend, share prices",
+   "file": "fr2011.txt"
+  },
+  "RH35": {
+   "published": "2012-02-01",
+   "filed": "released 2012-02-01 with the annual results, so used from the next trading day",
+   "title": "Roche Annual Report 2011 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/74f2d63f2b/gb11e.pdf",
+   "supports": "read for the themes only",
+   "file": "ar2011.txt"
+  },
+  "RH36": {
+   "published": "2012-02-01",
+   "filed": "released 2012-02-01, so used from the next trading day",
+   "title": "Roche full-year 2011 release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/1963-roche-in-2011-strong-results-and-positive-outlook",
+   "supports": "2012 outlook",
+   "file": "fy2011.txt"
+  },
+  "RH37": {
+   "published": "2012-04-12",
+   "filed": "released 2012-04-12, so used from the next trading day",
+   "title": "Roche first-quarter 2012 sales release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/2042-roche-on-track-for-full-year-targets-good-sales-growth-in-first-quarter",
+   "supports": "Q1 2012 sales growth, outlook, Illumina",
+   "file": "q12012.txt"
+  },
+  "RH38": {
+   "published": "2012-04-12",
+   "filed": "released 2012-04-12, so used from the next trading day",
+   "title": "Roche first-quarter 2012 sales release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2012-04-12-e.pdf",
+   "supports": "Q1 2012 sales growth in francs",
+   "file": "r2012q1.txt"
+  },
+  "RH39": {
+   "published": "2012-04-19",
+   "filed": "filed with the SEC on 2012-04-18 after the Zurich close, so used from the next trading day",
+   "title": "Roche media release on not extending its offer for Illumina (SEC, Schedule TO exhibit (a)(5)(xxxiv))",
+   "url": "https://www.sec.gov/Archives/edgar/data/1110803/000095010312002007/dp30025_exa5xxxiv.htm",
+   "supports": "Illumina offer not extended",
+   "file": "illumina2.txt"
+  },
+  "RH40": {
+   "published": "2012-04-23",
+   "filed": "filed with the SEC on 2012-04-20 after the Zurich close, so used from the next trading day",
+   "title": "Schedule TO amendment on the expired offer for Illumina (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1110803/000095010312002061/dp30079_sctota.htm",
+   "supports": "Illumina offer expired",
+   "file": "illumina3.txt"
+  },
+  "RH41": {
+   "published": "2012-06-26",
+   "filed": "released 2012-06-26, so used from the next trading day",
+   "title": "Roche release on the closure of Nutley (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/2125-roche-to-streamline-research-and-development-activities",
+   "supports": "site closure and jobs",
+   "file": "nutley.txt"
+  },
+  "RH42": {
+   "published": "2012-07-26",
+   "filed": "released 2012-07-26, so used from the next trading day",
+   "title": "Roche half-year 2012 release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2012-07-26-e.pdf",
+   "supports": "H1 2012 sales growth, outlook",
+   "file": "r2012h1.txt"
+  },
+  "RH43": {
+   "published": "2012-07-26",
+   "filed": "released 2012-07-26, so used from the next trading day",
+   "title": "Roche Half-Year Report 2012 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/e55907a448/hy12e.pdf",
+   "supports": "H1 2012 Core results reconciled to IFRS",
+   "file": "hy2012.txt"
+  },
+  "RH44": {
+   "published": "2012-10-16",
+   "filed": "released 2012-10-16, so used from the next trading day",
+   "title": "Roche nine-month 2012 sales release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/2240-roche-group-posts-strong-sales-growth-in-the-third-quarter",
+   "supports": "nine-month 2012 sales growth, outlook",
+   "file": "9m2012.txt"
+  },
+  "RH45": {
+   "published": "2012-10-16",
+   "filed": "released 2012-10-16, so used from the next trading day",
+   "title": "Roche nine-month 2012 sales release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2012-10-16-e.pdf",
+   "supports": "nine-month 2012 sales growth in francs and by division",
+   "file": "r20129m.txt"
+  },
+  "RH46": {
+   "published": "2013-01-30",
+   "filed": "released 2013-01-30 with the annual results, so used from the next trading day",
+   "title": "Roche Finance Report 2012",
+   "url": "https://www.vanslingerlandt.com/wp-content/uploads/2018/12/1-2012-Roche-fb12e.pdf",
+   "supports": "2012 Core results reconciled to IFRS, ten-year overview, dividend, share prices",
+   "file": "fr2012.txt"
+  },
+  "RH47": {
+   "published": "2013-01-30",
+   "filed": "released 2013-01-30, so used from the next trading day",
+   "title": "Roche full-year 2012 release (reprinted by Marktpuls)",
+   "url": "https://www.marktpuls.ch/artikel/permalink/15106",
+   "supports": "2013 outlook",
+   "file": "fy2012.txt"
+  },
+  "RH48": {
+   "published": "2013-03-21",
+   "filed": "released 2013-03-21, so used from the next trading day",
+   "title": "Roche investor update on IAS 19 revised (reprinted by Marktpuls)",
+   "url": "https://www.marktpuls.ch/artikel/permalink/21231",
+   "supports": "2012 results restated",
+   "file": "ias19.txt"
+  },
+  "RH49": {
+   "published": "2013-04-11",
+   "filed": "released 2013-04-11, so used from the next trading day",
+   "title": "Roche first-quarter 2013 sales release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/2408-roche-group-posts-strong-sales-growth-in-the-first-quarter",
+   "supports": "Q1 2013 sales growth",
+   "file": "q12013.txt"
+  },
+  "RH50": {
+   "published": "2013-04-11",
+   "filed": "released 2013-04-11, so used from the next trading day",
+   "title": "Roche first-quarter 2013 sales release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2013-04-11-e.pdf",
+   "supports": "Q1 2013 sales growth in francs and by division, outlook",
+   "file": "r2013q1.txt"
+  },
+  "RH51": {
+   "published": "2013-07-25",
+   "filed": "released 2013-07-25, so used from the next trading day",
+   "title": "Roche half-year 2013 release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2013-07-25-e.pdf",
+   "supports": "H1 2013 sales growth, outlook",
+   "file": "r2013h1.txt"
+  },
+  "RH52": {
+   "published": "2013-07-25",
+   "filed": "released 2013-07-25, so used from the next trading day",
+   "title": "Roche Half-Year Report 2013 (the company's own server)",
+   "url": "https://assets.cwp.roche.com/f/126832/141c31a4e1/hy13e.pdf",
+   "supports": "H1 2013 Core results reconciled to IFRS",
+   "file": "hy2013.txt"
+  },
+  "RH53": {
+   "published": "2013-10-17",
+   "filed": "released 2013-10-17, so used from the next trading day",
+   "title": "Roche nine-month 2013 sales release (reprinted by World Pharma News)",
+   "url": "https://www.worldpharmanews.com/roche/2584-roche-posts-strong-sales-growth-in-the-first-nine-months-of-2013",
+   "supports": "nine-month 2013 sales growth",
+   "file": "9m2013.txt"
+  },
+  "RH54": {
+   "published": "2013-10-17",
+   "filed": "released 2013-10-17, so used from the next trading day",
+   "title": "Roche nine-month 2013 sales release (the company's own server)",
+   "url": "https://assets.cwp.roche.com/imported/en/med-cor-2013-10-17-e.pdf",
+   "supports": "nine-month 2013 sales growth in francs and by division, outlook",
+   "file": "r20139m.txt"
   }
  },
  "history_vintages": [
@@ -455,6 +727,505 @@
    "why": "'The past year was dominated by the global financial and economic crisis. Nevertheless, your company continued to perform strongly' (Annual Report 2008), which nowhere calls the business cyclical",
    "pe_window_start": "1999-01-01",
    "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: 1997 before special charges, 1999-2002 on the company's adjusted basis (continuing businesses, special items out), 2003 continuing businesses as reported, from 2004 'continuing businesses before exceptional items'; years before the 100-for-1 split of 2001 divided by 100"
+  },
+  {
+   "published": "2010-02-03",
+   "sources": [
+    "RH21",
+    "RH2",
+    "RH3",
+    "RH4",
+    "RH5",
+    "RH6",
+    "RH9",
+    "RH12"
+   ],
+   "company": "Roche Holding Ltd",
+   "exchange": "SIX Swiss Exchange",
+   "listed_symbol": "RO",
+   "fy_label": "FY09",
+   "business_line": "prescription medicines and diagnostics; Genentech fully owned, majority holding in Chugai, consolidated",
+   "eps_normalized": {
+    "2000": 5.96,
+    "2001": 5.38,
+    "2002": 4.49,
+    "2003": 3.87,
+    "2004": 5.07,
+    "2005": 7.14,
+    "2006": 9.03,
+    "2007": 11.16,
+    "2008": 10.28,
+    "2009": 11.37
+   },
+   "eps_reported": {
+    "2000": 10.24,
+    "2001": 4.37,
+    "2002": -4.8,
+    "2003": 3.61,
+    "2004": 7.81,
+    "2005": 6.71,
+    "2006": 9.05,
+    "2007": 11.16,
+    "2008": 10.23,
+    "2009": 9.02
+   },
+   "revenue_chf_b": {
+    "2000": 28.672,
+    "2001": 29.163,
+    "2002": 29.453,
+    "2003": 31.22,
+    "2004": 31.273,
+    "2005": 35.511,
+    "2006": 42.041,
+    "2007": 46.133,
+    "2008": 45.617,
+    "2009": 49.051
+   },
+   "revenue_label": "Group sales as reported in each year (the report's ten-year overview)",
+   "shares_m": {
+    "2000": 855.2,
+    "2001": 855.0,
+    "2002": 839.0,
+    "2003": 859.0,
+    "2004": 860.0,
+    "2005": 860.0,
+    "2006": 862.0,
+    "2007": 862.0,
+    "2008": 861.0,
+    "2009": 859.0
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 30.6,
+   "prev_fy_op_margin_note": "FY09 operating profit before exceptional items CHF 15,012M / sales CHF 49,051M",
+   "prev_fy_rec_margin": 19.98,
+   "prev_fy_sales_growth": 7.5,
+   "prev_fy_op_growth": 8.0,
+   "prev_fy_eps_growth": 10.6,
+   "tax_rate": 0.1683,
+   "tax_note": "FY09 income taxes CHF 1,722M / profit before taxes CHF 10,232M",
+   "fcf_label": "FY09",
+   "cf_b": 16.877,
+   "fcf_b": 13.658,
+   "net_debt_b": 23.867,
+   "groups": [
+    [
+     "Pharmaceuticals",
+     38.996,
+     10.9
+    ],
+    [
+     "Diagnostics",
+     10.055,
+     8.7
+    ]
+   ],
+   "groups_basis": "FY09 sales by division, growth in local currencies",
+   "dividend_annual": 6.0,
+   "dividend_note": "the dividend for 2009, as proposed",
+   "kind": "DURABLE",
+   "why": "'The Group remains firmly focused on prescription drugs and in vitro diagnostics' (Annual Report 2009), which nowhere calls the business cyclical",
+   "pe_window_start": "2000-01-01",
+   "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: 1997 before special charges, 1999-2002 on the company's adjusted basis (continuing businesses, special items out), 2003 continuing businesses as reported, from 2004 'continuing businesses before exceptional items'; years before the 100-for-1 split of 2001 divided by 100"
+  },
+  {
+   "published": "2011-02-02",
+   "sources": [
+    "RH28",
+    "RH27",
+    "RH3",
+    "RH4",
+    "RH5",
+    "RH6",
+    "RH9",
+    "RH12"
+   ],
+   "company": "Roche Holding Ltd",
+   "exchange": "SIX Swiss Exchange",
+   "listed_symbol": "RO",
+   "fy_label": "FY10",
+   "business_line": "prescription medicines and diagnostics; Genentech fully owned, majority holding in Chugai, consolidated",
+   "eps_normalized": {
+    "2001": 5.38,
+    "2002": 4.49,
+    "2003": 3.87,
+    "2004": 5.07,
+    "2005": 7.14,
+    "2006": 9.03,
+    "2007": 11.16,
+    "2008": 10.28,
+    "2009": 11.81,
+    "2010": 12.3
+   },
+   "eps_reported": {
+    "2001": 4.37,
+    "2002": -4.8,
+    "2003": 3.61,
+    "2004": 7.81,
+    "2005": 6.71,
+    "2006": 9.05,
+    "2007": 11.16,
+    "2008": 10.23,
+    "2009": 9.02,
+    "2010": 10.11
+   },
+   "revenue_chf_b": {
+    "2001": 29.163,
+    "2002": 29.453,
+    "2003": 31.22,
+    "2004": 31.273,
+    "2005": 35.511,
+    "2006": 42.041,
+    "2007": 46.133,
+    "2008": 45.617,
+    "2009": 49.051,
+    "2010": 47.473
+   },
+   "revenue_label": "Group sales as reported in each year (the report's ten-year overview)",
+   "shares_m": {
+    "2001": 855.0,
+    "2002": 839.0,
+    "2003": 859.0,
+    "2004": 860.0,
+    "2005": 860.0,
+    "2006": 862.0,
+    "2007": 862.0,
+    "2008": 861.0,
+    "2009": 859.0,
+    "2010": 857.0
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 33.64,
+   "prev_fy_op_margin_note": "FY10 core operating profit less the amortisation of intangible assets CHF 15,972M / sales CHF 47,473M",
+   "prev_fy_rec_margin": 22.21,
+   "prev_fy_sales_growth": -3.2,
+   "prev_fy_op_growth": 2.6,
+   "prev_fy_eps_growth": 4.1,
+   "tax_rate": 0.2069,
+   "tax_note": "FY10 income taxes CHF 2,320M / profit before taxes CHF 11,211M",
+   "fcf_label": "FY10",
+   "cf_b": 14.342,
+   "fcf_b": 11.332,
+   "net_debt_b": 19.157,
+   "groups": [
+    [
+     "Pharmaceuticals",
+     37.058,
+     -1.6
+    ],
+    [
+     "Diagnostics",
+     10.415,
+     7.6
+    ]
+   ],
+   "groups_basis": "FY10 sales by division, growth in local currencies",
+   "dividend_annual": 6.6,
+   "dividend_note": "the dividend for 2010, as proposed",
+   "kind": "DURABLE",
+   "why": "'Despite strong pressure on prices in the US and in Europe, the Pharmaceuticals and Diagnostics Divisions both posted good results' (Business Report 2010), which nowhere calls the business cyclical",
+   "pe_window_start": "2001-01-01",
+   "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: 1997 before special charges, 1999-2002 on the company's adjusted basis (continuing businesses, special items out), 2003 continuing businesses as reported, 2004-2008 'continuing businesses before exceptional items', from 2009 Core EPS with the amortisation of intangible assets put back; years before the 100-for-1 split of 2001 divided by 100"
+  },
+  {
+   "published": "2012-02-01",
+   "sources": [
+    "RH34",
+    "RH36",
+    "RH28",
+    "RH3",
+    "RH4",
+    "RH5",
+    "RH6",
+    "RH9",
+    "RH12"
+   ],
+   "company": "Roche Holding Ltd",
+   "exchange": "SIX Swiss Exchange",
+   "listed_symbol": "RO",
+   "fy_label": "FY11",
+   "business_line": "prescription medicines and diagnostics; Genentech fully owned, majority holding in Chugai, consolidated",
+   "eps_normalized": {
+    "2002": 4.49,
+    "2003": 3.87,
+    "2004": 5.07,
+    "2005": 7.14,
+    "2006": 9.03,
+    "2007": 11.16,
+    "2008": 10.28,
+    "2009": 11.81,
+    "2010": 12.3,
+    "2011": 11.9
+   },
+   "eps_reported": {
+    "2002": -4.8,
+    "2003": 3.61,
+    "2004": 7.81,
+    "2005": 6.71,
+    "2006": 9.05,
+    "2007": 11.16,
+    "2008": 10.23,
+    "2009": 9.02,
+    "2010": 10.11,
+    "2011": 10.98
+   },
+   "revenue_chf_b": {
+    "2002": 29.453,
+    "2003": 31.22,
+    "2004": 31.273,
+    "2005": 35.511,
+    "2006": 42.041,
+    "2007": 46.133,
+    "2008": 45.617,
+    "2009": 49.051,
+    "2010": 47.473,
+    "2011": 42.531
+   },
+   "revenue_label": "Group sales as reported in each year (the report's ten-year overview)",
+   "shares_m": {
+    "2002": 839.0,
+    "2003": 859.0,
+    "2004": 860.0,
+    "2005": 860.0,
+    "2006": 862.0,
+    "2007": 862.0,
+    "2008": 861.0,
+    "2009": 859.0,
+    "2010": 857.0,
+    "2011": 851.0
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 34.4,
+   "prev_fy_op_margin_note": "FY11 core operating profit less the amortisation of intangible assets CHF 14,629M / sales CHF 42,531M",
+   "prev_fy_rec_margin": 23.82,
+   "prev_fy_sales_growth": -10.4,
+   "prev_fy_op_growth": -8.4,
+   "prev_fy_eps_growth": -3.3,
+   "tax_rate": 0.197,
+   "tax_note": "FY11 income taxes CHF 2,341M / profit before taxes CHF 11,885M",
+   "fcf_label": "FY11",
+   "cf_b": 12.954,
+   "fcf_b": 10.749,
+   "net_debt_b": 15.566,
+   "groups": [
+    [
+     "Pharmaceuticals",
+     32.794,
+     0.1
+    ],
+    [
+     "Diagnostics",
+     9.737,
+     5.9
+    ]
+   ],
+   "groups_basis": "FY11 sales by division, growth in local currencies (the company's 'constant exchange rates')",
+   "dividend_annual": 6.8,
+   "dividend_note": "the dividend for 2011, as proposed",
+   "kind": "DURABLE",
+   "why": "'Continued pressure on prices was more than compensated by increased sales volume and efficiency measures' (release on the 2011 results); the Annual Report 2011 nowhere calls the business cyclical",
+   "pe_window_start": "2002-01-01",
+   "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: 1997 before special charges, 1999-2002 on the company's adjusted basis (continuing businesses, special items out), 2003 continuing businesses as reported, 2004-2008 'continuing businesses before exceptional items', from 2009 Core EPS with the amortisation of intangible assets put back; years before the 100-for-1 split of 2001 divided by 100"
+  },
+  {
+   "published": "2013-01-30",
+   "sources": [
+    "RH46",
+    "RH47",
+    "RH34",
+    "RH28",
+    "RH4",
+    "RH5",
+    "RH6",
+    "RH9",
+    "RH12"
+   ],
+   "company": "Roche Holding Ltd",
+   "exchange": "SIX Swiss Exchange",
+   "listed_symbol": "RO",
+   "fy_label": "FY12",
+   "business_line": "prescription medicines and diagnostics; Genentech fully owned, majority holding in Chugai, consolidated",
+   "eps_normalized": {
+    "2003": 3.87,
+    "2004": 5.07,
+    "2005": 7.14,
+    "2006": 9.03,
+    "2007": 11.16,
+    "2008": 10.28,
+    "2009": 11.81,
+    "2010": 12.3,
+    "2011": 11.9,
+    "2012": 13.21
+   },
+   "eps_reported": {
+    "2003": 3.61,
+    "2004": 7.81,
+    "2005": 6.71,
+    "2006": 9.05,
+    "2007": 11.16,
+    "2008": 10.23,
+    "2009": 9.02,
+    "2010": 10.11,
+    "2011": 10.98,
+    "2012": 11.16
+   },
+   "revenue_chf_b": {
+    "2003": 31.22,
+    "2004": 31.273,
+    "2005": 35.511,
+    "2006": 42.041,
+    "2007": 46.133,
+    "2008": 45.617,
+    "2009": 49.051,
+    "2010": 47.473,
+    "2011": 42.531,
+    "2012": 45.499
+   },
+   "revenue_label": "Group sales as reported in each year (the report's ten-year overview)",
+   "shares_m": {
+    "2003": 859.0,
+    "2004": 860.0,
+    "2005": 860.0,
+    "2006": 862.0,
+    "2007": 862.0,
+    "2008": 861.0,
+    "2009": 859.0,
+    "2010": 857.0,
+    "2011": 851.0,
+    "2012": 855.0
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 36.55,
+   "prev_fy_op_margin_note": "FY12 core operating profit less the amortisation of intangible assets CHF 16,630M / sales CHF 45,499M",
+   "prev_fy_rec_margin": 24.82,
+   "prev_fy_sales_growth": 7.0,
+   "prev_fy_op_growth": 13.7,
+   "prev_fy_eps_growth": 11.0,
+   "tax_rate": 0.2069,
+   "tax_note": "FY12 income taxes CHF 2,550M / profit before taxes CHF 12,323M",
+   "fcf_label": "FY12",
+   "cf_b": 15.005,
+   "fcf_b": 12.599,
+   "net_debt_b": 10.599,
+   "groups": [
+    [
+     "Pharmaceuticals",
+     35.232,
+     4.7
+    ],
+    [
+     "Diagnostics",
+     10.267,
+     3.9
+    ]
+   ],
+   "groups_basis": "FY12 sales by division, growth in local currencies (the company's 'constant exchange rates')",
+   "dividend_annual": 7.35,
+   "dividend_note": "the dividend for 2012, as proposed",
+   "kind": "DURABLE",
+   "why": "'We met our financial targets, grew faster than the market' (release on the 2012 results); the Finance Report 2012 nowhere calls the business cyclical",
+   "pe_window_start": "2003-01-01",
+   "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: 1997 before special charges, 1999-2002 on the company's adjusted basis (continuing businesses, special items out), 2003 continuing businesses as reported, 2004-2008 'continuing businesses before exceptional items', from 2009 Core EPS with the amortisation of intangible assets put back; years before the 100-for-1 split of 2001 divided by 100"
+  },
+  {
+   "published": "2013-03-21",
+   "sources": [
+    "RH48",
+    "RH46",
+    "RH47",
+    "RH34",
+    "RH28",
+    "RH4",
+    "RH5",
+    "RH6",
+    "RH9",
+    "RH12"
+   ],
+   "company": "Roche Holding Ltd",
+   "exchange": "SIX Swiss Exchange",
+   "listed_symbol": "RO",
+   "fy_label": "FY12",
+   "business_line": "prescription medicines and diagnostics; Genentech fully owned, majority holding in Chugai, consolidated",
+   "eps_normalized": {
+    "2003": 3.87,
+    "2004": 5.07,
+    "2005": 7.14,
+    "2006": 9.03,
+    "2007": 11.16,
+    "2008": 10.28,
+    "2009": 11.81,
+    "2010": 12.3,
+    "2011": 11.9,
+    "2012": 13.08
+   },
+   "eps_reported": {
+    "2003": 3.61,
+    "2004": 7.81,
+    "2005": 6.71,
+    "2006": 9.05,
+    "2007": 11.16,
+    "2008": 10.23,
+    "2009": 9.02,
+    "2010": 10.11,
+    "2011": 10.98,
+    "2012": 11.03
+   },
+   "revenue_chf_b": {
+    "2003": 31.22,
+    "2004": 31.273,
+    "2005": 35.511,
+    "2006": 42.041,
+    "2007": 46.133,
+    "2008": 45.617,
+    "2009": 49.051,
+    "2010": 47.473,
+    "2011": 42.531,
+    "2012": 45.499
+   },
+   "revenue_label": "Group sales as reported in each year (the report's ten-year overview)",
+   "shares_m": {
+    "2003": 859.0,
+    "2004": 860.0,
+    "2005": 860.0,
+    "2006": 862.0,
+    "2007": 862.0,
+    "2008": 861.0,
+    "2009": 859.0,
+    "2010": 857.0,
+    "2011": 851.0,
+    "2012": 855.0
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 36.55,
+   "prev_fy_op_margin_note": "FY12 core operating profit less the amortisation of intangible assets CHF 16,630M / sales CHF 45,499M",
+   "prev_fy_rec_margin": 24.58,
+   "prev_fy_sales_growth": 7.0,
+   "prev_fy_op_growth": 13.7,
+   "prev_fy_eps_growth": 9.9,
+   "tax_rate": 0.2055,
+   "tax_note": "FY12 income taxes CHF 2,499M / profit before taxes CHF 12,159M, restated for IAS 19 revised",
+   "fcf_label": "FY12",
+   "cf_b": 15.005,
+   "fcf_b": 12.599,
+   "net_debt_b": 10.599,
+   "groups": [
+    [
+     "Pharmaceuticals",
+     35.232,
+     4.7
+    ],
+    [
+     "Diagnostics",
+     10.267,
+     3.9
+    ]
+   ],
+   "groups_basis": "FY12 sales by division, growth in local currencies (the company's 'constant exchange rates')",
+   "dividend_annual": 7.35,
+   "dividend_note": "the dividend for 2012, as proposed",
+   "kind": "DURABLE",
+   "why": "'We met our financial targets, grew faster than the market' (release on the 2012 results); the Finance Report 2012 nowhere calls the business cyclical",
+   "pe_window_start": "2003-01-01",
+   "normalization": "diluted EPS before the one-offs the company lists, amortisation kept, one figure for the share and the non-voting equity security: 1997 before special charges, 1999-2002 on the company's adjusted basis (continuing businesses, special items out), 2003 continuing businesses as reported, 2004-2008 'continuing businesses before exceptional items', from 2009 Core EPS with the amortisation of intangible assets put back; years before the 100-for-1 split of 2001 divided by 100; 2012 as restated on 21 March 2013 for IAS 19 revised (CHF 0.13 less), the years before it not restated"
   }
  ],
  "prints": [
@@ -771,6 +1542,774 @@
    "eps_pct": -7.9,
    "shares_m": 861.0,
    "next_print": "Q4 2009 print (annual results, late January or early February)"
+  },
+  {
+   "quarter": "Q4 2009",
+   "fy": 2009,
+   "q": 4,
+   "published": "2010-02-03",
+   "source": "RH21",
+   "also": [],
+   "release": "Feb 3, annual report",
+   "release_time": "released 2010-02-03 with the annual results, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      49051.0,
+      45617.0
+     ],
+     "op": [
+      15012.0,
+      13896.0
+     ],
+     "eps": [
+      11.37,
+      10.28
+     ]
+    }
+   },
+   "span": "full year 2009",
+   "sales_b": 49.051,
+   "sales_pct": 7.5,
+   "lc_pct": 10.5,
+   "pharma_pct": 10.9,
+   "diag_pct": 8.7,
+   "fwd_note": "sales in local currencies +10.5% in the full year 2009, as stated; +7.5% in Swiss francs",
+   "period": "FY 2009",
+   "results_new": true,
+   "op_margin": 30.6,
+   "op_margin_bp": 14.3,
+   "eps": 11.37,
+   "eps_prior": 10.28,
+   "eps_pct": 10.6,
+   "shares_m": 859.0,
+   "next_print": "Q1 2010 print (first-quarter sales, April)"
+  },
+  {
+   "quarter": "Q1 2010",
+   "fy": 2010,
+   "q": 1,
+   "published": "2010-04-15",
+   "source": "RH22",
+   "also": [],
+   "release": "Apr 15, first-quarter sales",
+   "release_time": "released 2010-04-15, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      49051.0,
+      45617.0
+     ],
+     "op": [
+      15012.0,
+      13896.0
+     ],
+     "eps": [
+      11.37,
+      10.28
+     ]
+    }
+   },
+   "span": "first quarter of 2010",
+   "sales_b": 12.2,
+   "sales_pct": 6.0,
+   "lc_pct": 9.0,
+   "pharma_pct": 10.0,
+   "diag_pct": 9.0,
+   "fwd_note": "sales in local currencies +9% in the first quarter of 2010, as stated; +6% in Swiss francs",
+   "period": "FY 2009",
+   "results_new": false,
+   "op_margin": 30.6,
+   "op_margin_bp": 14.3,
+   "eps": 11.37,
+   "eps_prior": 10.28,
+   "eps_pct": 10.6,
+   "shares_m": 859.0,
+   "next_print": "Q2 2010 print (half-year results, July)"
+  },
+  {
+   "quarter": "Q2 2010",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-07-22",
+   "source": "RH23",
+   "also": [
+    "RH24"
+   ],
+   "release": "Jul 22, half-year results",
+   "release_time": "released 2010-07-22, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      24636.0,
+      24006.0
+     ],
+     "op": [
+      8756.0,
+      7970.0
+     ],
+     "eps": [
+      6.58,
+      6.03
+     ]
+    }
+   },
+   "span": "first half of 2010",
+   "sales_b": 24.6,
+   "sales_pct": 3.0,
+   "lc_pct": 5.0,
+   "pharma_pct": 4.0,
+   "diag_pct": 9.0,
+   "fwd_note": "sales in local currencies +5% in the first half of 2010, as stated; +3% in Swiss francs",
+   "period": "H1 2010",
+   "results_new": true,
+   "op_margin": 35.54,
+   "op_margin_bp": 234.1,
+   "eps": 6.58,
+   "eps_prior": 6.03,
+   "eps_pct": 9.1,
+   "shares_m": 859.0,
+   "next_print": "Q3 2010 print (nine-month sales, October)"
+  },
+  {
+   "quarter": "Q3 2010",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-10-14",
+   "source": "RH25",
+   "also": [],
+   "release": "Oct 14, nine-month sales",
+   "release_time": "released 2010-10-14, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      24636.0,
+      24006.0
+     ],
+     "op": [
+      8756.0,
+      7970.0
+     ],
+     "eps": [
+      6.58,
+      6.03
+     ]
+    }
+   },
+   "span": "first nine months of 2010",
+   "sales_b": 36.1,
+   "sales_pct": -1.0,
+   "lc_pct": 2.0,
+   "pharma_pct": 1.0,
+   "diag_pct": 8.0,
+   "fwd_note": "sales in local currencies +2% in the first nine months of 2010, as stated; -1% in Swiss francs",
+   "period": "H1 2010",
+   "results_new": false,
+   "op_margin": 35.54,
+   "op_margin_bp": 234.1,
+   "eps": 6.58,
+   "eps_prior": 6.03,
+   "eps_pct": 9.1,
+   "shares_m": 859.0,
+   "next_print": "Q4 2010 print (annual results, late January or early February)"
+  },
+  {
+   "quarter": "Q4 2010",
+   "fy": 2010,
+   "q": 4,
+   "published": "2011-02-02",
+   "source": "RH28",
+   "also": [
+    "RH27"
+   ],
+   "release": "Feb 2, annual report",
+   "release_time": "released 2011-02-02 with the annual results, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      47473.0,
+      49051.0
+     ],
+     "op": [
+      15972.0,
+      15560.0
+     ],
+     "eps": [
+      12.3,
+      11.81
+     ]
+    }
+   },
+   "span": "full year 2010",
+   "sales_b": 47.473,
+   "sales_pct": -3.2,
+   "lc_pct": 0.3,
+   "pharma_pct": -1.6,
+   "diag_pct": 7.6,
+   "fwd_note": "sales in local currencies +0.3% in the full year 2010, as stated; -3.2% in Swiss francs",
+   "period": "FY 2010",
+   "results_new": true,
+   "op_margin": 33.64,
+   "op_margin_bp": 192.2,
+   "eps": 12.3,
+   "eps_prior": 11.81,
+   "eps_pct": 4.1,
+   "shares_m": 857.0,
+   "next_print": "Q1 2011 print (first-quarter sales, April)"
+  },
+  {
+   "quarter": "Q1 2011",
+   "fy": 2011,
+   "q": 1,
+   "published": "2011-04-14",
+   "source": "RH29",
+   "also": [],
+   "release": "Apr 14, first-quarter sales",
+   "release_time": "released 2011-04-14, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      47473.0,
+      49051.0
+     ],
+     "op": [
+      15972.0,
+      15560.0
+     ],
+     "eps": [
+      12.3,
+      11.81
+     ]
+    }
+   },
+   "span": "first quarter of 2011",
+   "sales_b": 11.1,
+   "sales_pct": -9.0,
+   "lc_pct": 0.0,
+   "pharma_pct": -2.0,
+   "diag_pct": 6.0,
+   "fwd_note": "sales in local currencies +0% in the first quarter of 2011, as stated; -9% in Swiss francs",
+   "period": "FY 2010",
+   "results_new": false,
+   "op_margin": 33.64,
+   "op_margin_bp": 192.2,
+   "eps": 12.3,
+   "eps_prior": 11.81,
+   "eps_pct": 4.1,
+   "shares_m": 857.0,
+   "next_print": "Q2 2011 print (half-year results, July)"
+  },
+  {
+   "quarter": "Q2 2011",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-07-21",
+   "source": "RH30",
+   "also": [
+    "RH24"
+   ],
+   "release": "Jul 21, half-year results",
+   "release_time": "released 2011-07-21, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      21671.0,
+      24636.0
+     ],
+     "op": [
+      7984.0,
+      8848.0
+     ],
+     "eps": [
+      6.48,
+      6.71
+     ],
+     "core_op": [
+      8251.0,
+      9159.0
+     ],
+     "amortisation": [
+      267.0,
+      311.0
+     ],
+     "core_eps": [
+      6.68,
+      6.95
+     ]
+    }
+   },
+   "span": "first half of 2011",
+   "sales_b": 21.671,
+   "sales_pct": -12.0,
+   "lc_pct": 0.0,
+   "pharma_pct": -1.0,
+   "diag_pct": 5.0,
+   "fwd_note": "sales in local currencies +0% in the first half of 2011, as stated; -12% in Swiss francs",
+   "period": "H1 2011",
+   "results_new": true,
+   "op_margin": 36.84,
+   "op_margin_bp": 92.7,
+   "eps": 6.48,
+   "eps_prior": 6.71,
+   "eps_pct": -3.4,
+   "shares_m": 857.0,
+   "next_print": "Q3 2011 print (nine-month sales, October)"
+  },
+  {
+   "quarter": "Q3 2011",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-10-13",
+   "source": "RH31",
+   "also": [
+    "RH32"
+   ],
+   "release": "Oct 13, nine-month sales",
+   "release_time": "released 2011-10-13, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      21671.0,
+      24636.0
+     ],
+     "op": [
+      7984.0,
+      8848.0
+     ],
+     "eps": [
+      6.48,
+      6.71
+     ],
+     "core_op": [
+      8251.0,
+      9159.0
+     ],
+     "amortisation": [
+      267.0,
+      311.0
+     ],
+     "core_eps": [
+      6.68,
+      6.95
+     ]
+    }
+   },
+   "span": "first nine months of 2011",
+   "sales_b": 31.492,
+   "sales_pct": -13.0,
+   "lc_pct": 0.0,
+   "pharma_pct": -1.0,
+   "diag_pct": 6.0,
+   "fwd_note": "sales in local currencies +0% in the first nine months of 2011, as stated at constant exchange rates; -13% in Swiss francs",
+   "period": "H1 2011",
+   "results_new": false,
+   "op_margin": 36.84,
+   "op_margin_bp": 92.7,
+   "eps": 6.48,
+   "eps_prior": 6.71,
+   "eps_pct": -3.4,
+   "shares_m": 857.0,
+   "next_print": "Q4 2011 print (annual results, late January or early February)"
+  },
+  {
+   "quarter": "Q4 2011",
+   "fy": 2011,
+   "q": 4,
+   "published": "2012-02-01",
+   "source": "RH34",
+   "also": [
+    "RH36"
+   ],
+   "release": "Feb 1, annual report",
+   "release_time": "released 2012-02-01 with the annual results, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      42531.0,
+      47473.0
+     ],
+     "op": [
+      14629.0,
+      15972.0
+     ],
+     "eps": [
+      11.9,
+      12.3
+     ]
+    }
+   },
+   "span": "full year 2011",
+   "sales_b": 42.531,
+   "sales_pct": -10.4,
+   "lc_pct": 1.4,
+   "pharma_pct": 0.1,
+   "diag_pct": 5.9,
+   "fwd_note": "sales in local currencies +1.4% in the full year 2011, as stated at constant exchange rates; -10.4% in Swiss francs",
+   "period": "FY 2011",
+   "results_new": true,
+   "op_margin": 34.4,
+   "op_margin_bp": 75.2,
+   "eps": 11.9,
+   "eps_prior": 12.3,
+   "eps_pct": -3.3,
+   "shares_m": 851.0,
+   "next_print": "Q1 2012 print (first-quarter sales, April)"
+  },
+  {
+   "quarter": "Q1 2012",
+   "fy": 2012,
+   "q": 1,
+   "published": "2012-04-12",
+   "source": "RH37",
+   "also": [
+    "RH38"
+   ],
+   "release": "Apr 12, first-quarter sales",
+   "release_time": "released 2012-04-12, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      42531.0,
+      47473.0
+     ],
+     "op": [
+      14629.0,
+      15972.0
+     ],
+     "eps": [
+      11.9,
+      12.3
+     ]
+    }
+   },
+   "span": "first quarter of 2012",
+   "sales_b": 11.027,
+   "sales_pct": -1.0,
+   "lc_pct": 2.0,
+   "pharma_pct": 2.0,
+   "diag_pct": 4.0,
+   "fwd_note": "sales in local currencies +2% in the first quarter of 2012, as stated at constant exchange rates; -1% in Swiss francs",
+   "period": "FY 2011",
+   "results_new": false,
+   "op_margin": 34.4,
+   "op_margin_bp": 75.2,
+   "eps": 11.9,
+   "eps_prior": 12.3,
+   "eps_pct": -3.3,
+   "shares_m": 851.0,
+   "next_print": "Q2 2012 print (half-year results, July)"
+  },
+  {
+   "quarter": "Q2 2012",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-07-26",
+   "source": "RH42",
+   "also": [
+    "RH43"
+   ],
+   "release": "Jul 26, half-year results",
+   "release_time": "released 2012-07-26, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      22423.0,
+      21671.0
+     ],
+     "op": [
+      8375.0,
+      7984.0
+     ],
+     "eps": [
+      6.73,
+      6.47
+     ],
+     "core_op": [
+      8641.0,
+      8251.0
+     ],
+     "amortisation": [
+      266.0,
+      267.0
+     ],
+     "core_eps": [
+      6.94,
+      6.68
+     ]
+    }
+   },
+   "span": "first half of 2012",
+   "sales_b": 22.423,
+   "sales_pct": 3.0,
+   "lc_pct": 4.0,
+   "pharma_pct": 4.0,
+   "diag_pct": 5.0,
+   "fwd_note": "sales in local currencies +4% in the first half of 2012, as stated at constant exchange rates; +3% in Swiss francs",
+   "period": "H1 2012",
+   "results_new": true,
+   "op_margin": 37.35,
+   "op_margin_bp": 50.8,
+   "eps": 6.73,
+   "eps_prior": 6.47,
+   "eps_pct": 4.0,
+   "shares_m": 853.0,
+   "next_print": "Q3 2012 print (nine-month sales, October)"
+  },
+  {
+   "quarter": "Q3 2012",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-10-16",
+   "source": "RH44",
+   "also": [
+    "RH45"
+   ],
+   "release": "Oct 16, nine-month sales",
+   "release_time": "released 2012-10-16, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      22423.0,
+      21671.0
+     ],
+     "op": [
+      8375.0,
+      7984.0
+     ],
+     "eps": [
+      6.73,
+      6.47
+     ],
+     "core_op": [
+      8641.0,
+      8251.0
+     ],
+     "amortisation": [
+      266.0,
+      267.0
+     ],
+     "core_eps": [
+      6.94,
+      6.68
+     ]
+    }
+   },
+   "span": "first nine months of 2012",
+   "sales_b": 33.694,
+   "sales_pct": 7.0,
+   "lc_pct": 4.0,
+   "pharma_pct": 4.0,
+   "diag_pct": 4.0,
+   "fwd_note": "sales in local currencies +4% in the first nine months of 2012, as stated at constant exchange rates; +7% in Swiss francs",
+   "period": "H1 2012",
+   "results_new": false,
+   "op_margin": 37.35,
+   "op_margin_bp": 50.8,
+   "eps": 6.73,
+   "eps_prior": 6.47,
+   "eps_pct": 4.0,
+   "shares_m": 853.0,
+   "next_print": "Q4 2012 print (annual results, late January or early February)"
+  },
+  {
+   "quarter": "Q4 2012",
+   "fy": 2012,
+   "q": 4,
+   "published": "2013-01-30",
+   "source": "RH46",
+   "also": [
+    "RH47"
+   ],
+   "release": "Jan 30, annual report",
+   "release_time": "released 2013-01-30 with the annual results, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      45499.0,
+      42531.0
+     ],
+     "op": [
+      16630.0,
+      14629.0
+     ],
+     "eps": [
+      13.21,
+      11.9
+     ]
+    }
+   },
+   "span": "full year 2012",
+   "sales_b": 45.499,
+   "sales_pct": 7.0,
+   "lc_pct": 4.5,
+   "pharma_pct": 4.7,
+   "diag_pct": 3.9,
+   "fwd_note": "sales in local currencies +4.5% in the full year 2012, as stated at constant exchange rates; +7% in Swiss francs",
+   "period": "FY 2012",
+   "results_new": true,
+   "op_margin": 36.55,
+   "op_margin_bp": 215.4,
+   "eps": 13.21,
+   "eps_prior": 11.9,
+   "eps_pct": 11.0,
+   "shares_m": 855.0,
+   "next_print": "Q1 2013 print (first-quarter sales, April)"
+  },
+  {
+   "quarter": "Q1 2013",
+   "fy": 2013,
+   "q": 1,
+   "published": "2013-04-11",
+   "source": "RH49",
+   "also": [
+    "RH50"
+   ],
+   "release": "Apr 11, first-quarter sales",
+   "release_time": "released 2013-04-11, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      45499.0,
+      42531.0
+     ],
+     "op": [
+      16630.0,
+      14629.0
+     ],
+     "eps": [
+      13.21,
+      11.9
+     ]
+    }
+   },
+   "span": "first quarter of 2013",
+   "sales_b": 11.589,
+   "sales_pct": 5.0,
+   "lc_pct": 6.0,
+   "pharma_pct": 7.0,
+   "diag_pct": 1.0,
+   "fwd_note": "sales in local currencies +6% in the first quarter of 2013, as stated at constant exchange rates; +5% in Swiss francs",
+   "period": "FY 2012",
+   "results_new": false,
+   "op_margin": 36.55,
+   "op_margin_bp": 215.4,
+   "eps": 13.21,
+   "eps_prior": 11.9,
+   "eps_pct": 11.0,
+   "shares_m": 855.0,
+   "next_print": "Q2 2013 print (half-year results, July)"
+  },
+  {
+   "quarter": "Q2 2013",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-07-25",
+   "source": "RH51",
+   "also": [
+    "RH52"
+   ],
+   "release": "Jul 25, half-year results",
+   "release_time": "released 2013-07-25, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      23295.0,
+      22423.0
+     ],
+     "op": [
+      9235.0,
+      8375.0
+     ],
+     "eps": [
+      7.39,
+      6.67
+     ],
+     "core_op": [
+      9488.0,
+      8641.0
+     ],
+     "amortisation": [
+      253.0,
+      266.0
+     ],
+     "core_eps": [
+      7.58,
+      6.88
+     ]
+    }
+   },
+   "span": "first half of 2013",
+   "sales_b": 23.295,
+   "sales_pct": 4.0,
+   "lc_pct": 5.0,
+   "pharma_pct": 6.0,
+   "diag_pct": 3.0,
+   "fwd_note": "sales in local currencies +5% in the first half of 2013, as stated at constant exchange rates; +4% in Swiss francs",
+   "period": "H1 2013",
+   "results_new": true,
+   "op_margin": 39.64,
+   "op_margin_bp": 229.4,
+   "eps": 7.39,
+   "eps_prior": 6.67,
+   "eps_pct": 10.8,
+   "shares_m": 864.0,
+   "next_print": "Q3 2013 print (nine-month sales, October)"
+  },
+  {
+   "quarter": "Q3 2013",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-10-17",
+   "source": "RH53",
+   "also": [
+    "RH54"
+   ],
+   "release": "Oct 17, nine-month sales",
+   "release_time": "released 2013-10-17, so used from the next trading day",
+   "raw": {
+    "results": {
+     "sales": [
+      23295.0,
+      22423.0
+     ],
+     "op": [
+      9235.0,
+      8375.0
+     ],
+     "eps": [
+      7.39,
+      6.67
+     ],
+     "core_op": [
+      9488.0,
+      8641.0
+     ],
+     "amortisation": [
+      253.0,
+      266.0
+     ],
+     "core_eps": [
+      7.58,
+      6.88
+     ]
+    }
+   },
+   "span": "first nine months of 2013",
+   "sales_b": 34.867,
+   "sales_pct": 3.0,
+   "lc_pct": 6.0,
+   "pharma_pct": 7.0,
+   "diag_pct": 4.0,
+   "fwd_note": "sales in local currencies +6% in the first nine months of 2013, as stated at constant exchange rates; +3% in Swiss francs",
+   "period": "H1 2013",
+   "results_new": false,
+   "op_margin": 39.64,
+   "op_margin_bp": 229.4,
+   "eps": 7.39,
+   "eps_prior": 6.67,
+   "eps_pct": 10.8,
+   "shares_m": 864.0,
+   "next_print": "Q4 2013 print (annual results, late January or early February)"
   }
  ],
  "unreached_prints": [
@@ -836,6 +2375,125 @@
    "source": "RH14",
    "doc": "nine-month 2009 sales release",
    "words": "no outlook in the reprint read; the one given with the half-year results was not reached"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-02-03",
+   "source": "RH21",
+   "doc": "Annual Report 2009",
+   "words": "another double-digit rise in Core EPS"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-04-15",
+   "source": "RH22",
+   "doc": "first-quarter 2010 sales release",
+   "words": "'We are thus fully on track for 2010'; no figure"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-07-22",
+   "source": "RH24",
+   "doc": "half-year 2010 report",
+   "words": "mid-single-digit sales growth in local currencies for the Group and Pharmaceuticals without Tamiflu; double-digit growth in Core EPS at constant exchange rates"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-10-14",
+   "source": "RH25",
+   "doc": "nine-month 2010 sales release",
+   "words": "mid-single-digit sales growth in local currencies for the Group and Pharmaceuticals without Tamiflu; double-digit growth in Core EPS at constant exchange rates"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-02-02",
+   "source": "RH27",
+   "doc": "Business Report 2010",
+   "words": "low single-digit sales growth in local currencies for the Group and Pharmaceuticals without Tamiflu; high single-digit growth in Core EPS at constant exchange rates"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-04-14",
+   "source": "RH29",
+   "doc": "first-quarter 2011 sales release",
+   "words": "low single-digit sales growth in local currencies for the Group and Pharmaceuticals without Tamiflu; high single-digit growth in Core EPS at constant exchange rates"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-07-21",
+   "source": "RH30",
+   "doc": "half-year 2011 release",
+   "words": "the Core EPS target rises to growth of around 10% in local currencies; the sales outlook stands"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-10-13",
+   "source": "RH31",
+   "doc": "nine-month 2011 sales release",
+   "words": "low single-digit sales growth at constant exchange rates for the Group and Pharmaceuticals without Tamiflu; Core EPS growth of around 10% at constant exchange rates"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-02-01",
+   "source": "RH36",
+   "doc": "release on the 2011 results",
+   "words": "low to mid-single-digit sales growth at constant exchange rates; high single-digit growth in Core EPS"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-04-12",
+   "source": "RH37",
+   "doc": "first-quarter 2012 sales release",
+   "words": "low to mid-single-digit sales growth at constant exchange rates for the Group and Pharmaceuticals; high single-digit growth in Core EPS"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-07-26",
+   "source": "RH42",
+   "doc": "half-year 2012 release",
+   "words": "confirmed: low to mid-single-digit sales growth at constant exchange rates; high single-digit growth in Core EPS"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-10-16",
+   "source": "RH44",
+   "doc": "nine-month 2012 sales release",
+   "words": "low to mid-single-digit sales growth at constant exchange rates for the Group and Pharmaceuticals; high single-digit growth in Core EPS"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-01-30",
+   "source": "RH47",
+   "doc": "release on the 2012 results",
+   "words": "sales to grow in line with 2012's growth at constant exchange rates; Core EPS to grow ahead of sales"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-03-21",
+   "source": "RH48",
+   "doc": "investor update of 21 March 2013",
+   "words": "not changed by the restatement: sales to grow in line with 2012, Core EPS ahead of sales"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-04-11",
+   "source": "RH50",
+   "doc": "first-quarter 2013 sales release",
+   "words": "confirmed: sales to grow in line with 2012's growth at constant exchange rates; Core EPS to grow ahead of sales"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-07-25",
+   "source": "RH51",
+   "doc": "half-year 2013 release",
+   "words": "confirmed: sales to grow in line with 2012's growth at constant exchange rates; Core EPS to grow ahead of sales"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-10-17",
+   "source": "RH54",
+   "doc": "nine-month 2013 sales release",
+   "words": "confirmed: sales to grow in line with 2012's growth at constant exchange rates; Core EPS to grow ahead of sales"
   }
  ],
  "dividends": [
@@ -850,6 +2508,30 @@
    "source": "RH12",
    "annual": 5.0,
    "note": "the dividend for 2008 the board proposed"
+  },
+  {
+   "published": "2010-02-03",
+   "source": "RH21",
+   "annual": 6.0,
+   "note": "the dividend for 2009 the board proposed"
+  },
+  {
+   "published": "2011-02-02",
+   "source": "RH28",
+   "annual": 6.6,
+   "note": "the dividend for 2010 the board proposed"
+  },
+  {
+   "published": "2012-02-01",
+   "source": "RH34",
+   "annual": 6.8,
+   "note": "the dividend for 2011 the board proposed"
+  },
+  {
+   "published": "2013-01-30",
+   "source": "RH46",
+   "annual": 7.35,
+   "note": "the dividend for 2012 the board proposed"
   }
  ],
  "notes": [
@@ -954,6 +2636,198 @@
    "published": "2009-10-15",
    "source": "RH14",
    "text": "Tamiflu: CHF 2.0 billion of sales in the first nine months of 2009, up 362% on the influenza pandemic; without it Pharmaceuticals grew 6%"
+  },
+  {
+   "kind": "results",
+   "published": "2010-02-03",
+   "source": "RH21",
+   "text": "Results: the full year 2009 before exceptional items (CHF 2.4 billion for changes in the Group's organisation, 0.3 billion for major legal cases, 0.4 billion of financing costs); as reported diluted EPS fell 12%"
+  },
+  {
+   "kind": "genentech",
+   "published": "2010-02-03",
+   "source": "RH21",
+   "text": "Genentech: fully owned since 26 March 2009; paying for it turned net cash of CHF 16.7 billion into net debt of CHF 23.9 billion at the end of 2009"
+  },
+  {
+   "kind": "ventana",
+   "published": "2010-02-03",
+   "source": "RH21",
+   "text": "Ventana: bought in February 2008, the Tissue Diagnostics business of Diagnostics (CHF 480 million of sales in 2009)"
+  },
+  {
+   "kind": "tamiflu",
+   "published": "2010-02-03",
+   "source": "RH21",
+   "text": "Tamiflu: CHF 3.2 billion of sales in 2009, up 2.6 billion on the influenza pandemic"
+  },
+  {
+   "kind": "results",
+   "published": "2010-07-22",
+   "source": "RH24",
+   "text": "Results: the first half of 2010 before exceptional items; as reported diluted EPS was CHF 6.37 (4.00)"
+  },
+  {
+   "kind": "genentech",
+   "published": "2010-07-22",
+   "source": "RH23",
+   "text": "Genentech: fully owned since March 2009; 27% of the notes and bonds sold to pay for it had been repaid by 30 June 2010"
+  },
+  {
+   "kind": "tamiflu",
+   "published": "2010-07-22",
+   "source": "RH23",
+   "text": "Tamiflu: sales fell in the first half of 2010; without it Pharmaceuticals grew 6% in local currencies"
+  },
+  {
+   "kind": "tamiflu",
+   "published": "2010-10-14",
+   "source": "RH25",
+   "text": "Tamiflu: up to CHF 1 billion expected for 2010 after 3.2 billion; without it the Group grew 6% in the first nine months of 2010"
+  },
+  {
+   "kind": "programme",
+   "published": "2010-11-17",
+   "source": "RH26",
+   "text": "Operational Excellence: on 17 November 2010 Roche announced 4,800 job cuts, savings of CHF 2.4 billion a year and restructuring costs of CHF 2.7 billion from 2010 through 2012"
+  },
+  {
+   "kind": "results",
+   "published": "2011-02-02",
+   "source": "RH28",
+   "text": "Results: the full year 2010. The report prints Core results in place of the figures before exceptional items; EPS here is Core EPS (CHF 12.78) with the amortisation of intangible assets put back, and 2009 is taken from the same tables. As reported diluted EPS was CHF 10.11 (9.02)"
+  },
+  {
+   "kind": "genentech",
+   "published": "2011-02-02",
+   "source": "RH28",
+   "text": "Genentech: fully owned since March 2009; net debt was CHF 19.2 billion at the end of 2010, down from 23.9 billion"
+  },
+  {
+   "kind": "tamiflu",
+   "published": "2011-02-02",
+   "source": "RH27",
+   "text": "Tamiflu: sales fell by CHF 2.3 billion in 2010; without it Pharmaceuticals grew 5% in local currencies"
+  },
+  {
+   "kind": "tamiflu",
+   "published": "2011-04-14",
+   "source": "RH29",
+   "text": "Tamiflu: CHF 252 million of sales in the first quarter of 2011 after 517 million; without it the Group grew 2% in local currencies"
+  },
+  {
+   "kind": "results",
+   "published": "2011-07-21",
+   "source": "RH30",
+   "text": "Results: the first half of 2011, Core EPS (CHF 6.68) with amortisation put back; as reported diluted EPS was CHF 6.04. The franc's rise took 12 points off sales growth"
+  },
+  {
+   "kind": "tamiflu",
+   "published": "2011-07-21",
+   "source": "RH30",
+   "text": "Tamiflu: without it the Group grew 2% in local currencies in the first half of 2011"
+  },
+  {
+   "kind": "tamiflu",
+   "published": "2011-10-13",
+   "source": "RH32",
+   "text": "Tamiflu: without it the Group grew 2% in local currencies in the first nine months of 2011"
+  },
+  {
+   "kind": "illumina",
+   "published": "2012-01-26",
+   "source": "RH33",
+   "text": "Illumina: on 25 January 2012 Roche proposed to buy the DNA sequencing company for $44.50 a share in cash"
+  },
+  {
+   "kind": "results",
+   "published": "2012-02-01",
+   "source": "RH34",
+   "text": "Results: the full year 2011, Core EPS (CHF 12.30) with amortisation put back; as reported diluted EPS was CHF 10.98 (10.11)"
+  },
+  {
+   "kind": "genentech",
+   "published": "2012-02-01",
+   "source": "RH34",
+   "text": "Genentech: fully owned since March 2009; net debt was CHF 15.6 billion at the end of 2011"
+  },
+  {
+   "kind": "tamiflu",
+   "published": "2012-02-01",
+   "source": "RH36",
+   "text": "Tamiflu: without it the Group grew 2% in local currencies in 2011"
+  },
+  {
+   "kind": "tamiflu",
+   "published": "2012-04-12",
+   "source": "RH37",
+   "text": "Tamiflu: without it the Group grew 3% in local currencies in the first quarter of 2012"
+  },
+  {
+   "kind": "illumina",
+   "published": "2012-04-12",
+   "source": "RH37",
+   "text": "Illumina: Roche has raised its offer from $44.50 to $51.00 a share; it is due to expire on 20 April 2012"
+  },
+  {
+   "kind": "illumina",
+   "published": "2012-04-19",
+   "source": "RH39",
+   "text": "Illumina: on 18 April 2012 Roche decided not to extend its offer of $51.00 a share, which expires on 20 April 2012"
+  },
+  {
+   "kind": "illumina",
+   "published": "2012-04-23",
+   "source": "RH40",
+   "text": "Illumina: Roche's offer of $51.00 a share expired on 20 April 2012; it bought no shares"
+  },
+  {
+   "kind": "programme",
+   "published": "2012-06-26",
+   "source": "RH41",
+   "text": "Nutley: on 26 June 2012 Roche announced the closure of its New Jersey research site and about 1,000 job cuts; the 2012 outlook is unchanged"
+  },
+  {
+   "kind": "results",
+   "published": "2012-07-26",
+   "source": "RH43",
+   "text": "Results: the first half of 2012, Core EPS (CHF 6.94) with amortisation put back; as reported diluted EPS was CHF 4.99 (6.04) after the restructuring charges"
+  },
+  {
+   "kind": "programme",
+   "published": "2012-07-26",
+   "source": "RH42",
+   "text": "Nutley: the closure of the New Jersey research site announced in June 2012 costs CHF 858 million and is to save CHF 370 million a year"
+  },
+  {
+   "kind": "results",
+   "published": "2013-01-30",
+   "source": "RH46",
+   "text": "Results: the full year 2012, Core EPS (CHF 13.62) with amortisation put back; as reported diluted EPS was CHF 11.16 (10.98)"
+  },
+  {
+   "kind": "genentech",
+   "published": "2013-01-30",
+   "source": "RH46",
+   "text": "Genentech: fully owned since March 2009; net debt was CHF 10.6 billion at the end of 2012"
+  },
+  {
+   "kind": "results",
+   "published": "2013-03-21",
+   "source": "RH48",
+   "text": "Results: the full year 2012, restated on 21 March 2013 for IAS 19 revised in the history (Core EPS CHF 13.49, was 13.62); the EPS growth shown is the one first published"
+  },
+  {
+   "kind": "tamiflu",
+   "published": "2013-04-11",
+   "source": "RH49",
+   "text": "Tamiflu: sales rose 84% in the first quarter of 2013 on a severe flu season in North America"
+  },
+  {
+   "kind": "results",
+   "published": "2013-07-25",
+   "source": "RH52",
+   "text": "Results: the first half of 2013, Core EPS (CHF 7.58) with amortisation put back, against 2012 restated for IAS 19 revised; as reported diluted EPS was CHF 6.88 (4.93)"
   }
  ],
  "events": [],
@@ -1366,5 +3240,110 @@
   "RH12": "news items of 4 February 2009 (Emirates 24/7 after Reuters); the report's file was closed that morning; its finance report is an exhibit to the Schedule TO of 9 February 2009",
   "RH13": "The Pharma Letter, 16 April 2009; the reprint is dated 22 April 2009",
   "RH14": "the release's own dateline as a search result shows it; the reprint is dated 16 October 2009"
+ },
+ "_doc_2010_2013": "2010-2013 appended by retro/generators/rho/gen_rho_2010.py (retro/README.md, 'RHO 2010-2013').",
+ "price_basis_2010_2013": {
+  "years": {
+   "2009": {
+    "source": "RH21",
+    "high_low_close": [
+     182.1,
+     130.3,
+     181.0
+    ]
+   },
+   "2010": {
+    "source": "RH28",
+    "high_low_close": [
+     191.7,
+     134.3,
+     142.8
+    ]
+   },
+   "2011": {
+    "source": "RH34",
+    "high_low_close": [
+     167.0,
+     123.8,
+     166.6
+    ]
+   },
+   "2012": {
+    "source": "RH46",
+    "high_low_close": [
+     191.7,
+     157.1,
+     186.9
+    ]
+   }
+  },
+  "note": "each year's highest, lowest and last closing price of the bearer share as the finance reports print them; the series equals all twelve"
+ },
+ "theme_reads": [
+  {
+   "theme": "CLOUD",
+   "published": "2010-02-03",
+   "source": "RH21",
+   "applies": false,
+   "text": "the Annual Report 2009 nowhere names cloud computing",
+   "searched": "cloud"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2011-02-02",
+   "source": "RH28",
+   "applies": false,
+   "text": "the Business Report and the Finance Report 2010 nowhere name cloud computing",
+   "searched": "cloud"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2012-02-01",
+   "source": "RH34",
+   "applies": false,
+   "text": "the Annual Report 2011 nowhere names cloud computing",
+   "searched": "cloud"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2013-01-30",
+   "source": "RH46",
+   "applies": false,
+   "text": "the Finance Report 2012 and the release on the 2012 results nowhere name cloud computing",
+   "searched": "cloud"
+  }
+ ],
+ "release_dates_2010_2013": {
+  "RH21": "news items of 3 February 2010 (swissinfo.ch 07:10 UTC, thepharmaletter.com); the finance report's own file was made on 26 January 2010",
+  "RH22": "news item of 15 April 2010 (thepharmaletter.com 10:03 UTC); the reprint is dated 28 April 2010",
+  "RH23": "the Half-Year Report 2010 was approved for issue on 21 July 2010; the reprint is dated 23 July 2010",
+  "RH24": "approved for issue by the board on 21 July 2010, published with the release",
+  "RH25": "the release's own dateline (Basel, 14 October 2010) as a search result shows it; the reprint is dated 20 October 2010",
+  "RH26": "the reprint's date; the Annual Report 2010 names 17 November 2010",
+  "RH27": "World Pharma News reprints the results release under 2 February 2011",
+  "RH28": "the file was closed on 31 January 2011",
+  "RH29": "the company's own copy is dated Basel, 14 April 2011; the reprint is dated 18 April 2011",
+  "RH30": "dated Basel, 21 July 2011",
+  "RH31": "the company's own copy is dated Basel, 13 October 2011; the reprint is dated 14 October 2011",
+  "RH32": "dated Basel, 13 October 2011",
+  "RH34": "the file was closed on 27 January 2012; the results release is dated Basel, 1 February 2012",
+  "RH35": "the file was closed on the morning of 1 February 2012",
+  "RH36": "the company's own copy is dated Basel, 1 February 2012; the reprint is dated 7 February 2012",
+  "RH37": "the company's own copy is dated Basel, 12 April 2012; the reprint is dated 13 April 2012",
+  "RH38": "dated Basel, 12 April 2012",
+  "RH41": "the reprint's date",
+  "RH42": "dated Basel, 26 July 2012",
+  "RH43": "the file was closed on 24 July 2012, published with the release",
+  "RH44": "the reprint's date and the company's own copy",
+  "RH45": "dated Basel, 16 October 2012",
+  "RH46": "the file was closed on the morning of 30 January 2013",
+  "RH47": "the reprint is stamped 30 January 2013, 07:02",
+  "RH48": "the reprint is stamped 21 March 2013, 07:13; the Half-Year Report 2013 names the update of 21 March 2013",
+  "RH49": "the reprint's date and the company's own copy",
+  "RH50": "dated Basel, 11 April 2013",
+  "RH51": "dated Basel, 25 July 2013",
+  "RH52": "the file was closed on 24 July 2013, published with the release",
+  "RH53": "the reprint's date and the company's own copy",
+  "RH54": "dated Basel, 17 October 2013"
  }
 }
