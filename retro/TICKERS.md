@@ -5441,6 +5441,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   of 2020 fall short of the mirror test). Each 10-K counts from the same day as its Q4 release. EV and CRYPTO are out of scope (text only). The FY2018 print moves the EPS from $6.15 to $20.14, and every date
   from 2019-02-01 is CHEAP and BUY against a window that still holds 2013 on $0.59 and 2015 on $1.25: read CHEAP with that in mind. CHEAP 157, FAIR 1, RICH 51; 2014's days kept move 42 classes, the two
   thin years out 23, FY2017 without its tax benefit 5 (retro/README.md, "AMZN 2018-2021").
+  **2022-2026** (259 dates, 2022-01-07 to 2026-12-18, none refused; `gen_amzn_2022.py`, sources AMZ94-AMZ119): the 20-for-1 split of 2022-06-06 has the NFLX encoding (`on_basis`; earlier dates keep prices and
+  figures as traded and published). FY2022 is excluded as a loss with no published figure without its Rivian losses, so FY2021's $3.24 stands through January 2024 and the window reads "ex-FY22". FY2021 and FY2025 stay at
+  GAAP with their equity gains. The 10-Ks have no five-year table. GENAI and GLP1 are out of scope (text only). **All 259 dates are CHEAP and BUY** against a window that holds the thin years 2015-2017, so the class says
+  nothing about timing here. FY2022 kept at a derived $1.10 moves 34 classes, the thin years out 15, everything else 0 (retro/README.md, "AMZN 2022-2026").
 <!-- AMZN notes end -->
 <!-- HLT notes start -->
   HLT (Hilton Worldwide Holdings Inc., NYSE: HLT, CIK 1585689), the hundred-and-forty-sixth ticker, sits in `staging/retrospective/HLT`

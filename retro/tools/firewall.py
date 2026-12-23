@@ -8229,7 +8229,11 @@ try:
                  pe_window_start="1990-01-02", kind="CYCLICAL", margin_signal_name="PLANTED", fy_label="PLANTED",
                  eps_first_excluded={"1990": "PLANTED"}, cloud_quote="PLANTED", cloud_doc="PLANTED",
                  ecommerce_quote="PLANTED", streaming_quote="PLANTED", energy_quote="PLANTED",
-                 stores_note="PLANTED", ev_note="PLANTED", crypto_quote="PLANTED")
+                 stores_note="PLANTED", ev_note="PLANTED", crypto_quote="PLANTED", energy_note="PLANTED", genai_note="PLANTED",
+                 glp1_note="PLANTED")
+        for x in f["splits"]:          # a split the sheet dates to CUTOFF or later: another ratio, other words
+            if x["effective"] >= cutoff:
+                x.update(ratio=99, label="PLANTED", quote="PLANTED", note="PLANTED")
     # </AMZN firewall block>
     # <HLT firewall block>
     if TICKER == "HLT":    # (retro/README.md, "HLT") first the gate's test (the PSX encoding): in memory, a later history vintage with a

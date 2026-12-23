@@ -97266,7 +97266,7 @@ The hindsight results are in `staging/retrospective/ABNB/FINDINGS.md` (computed 
 
 <!-- end of ABNB -->
 
-## AMZN (Amazon.com, Inc.): the hundred-and-forty-fifth ticker, in staging, 2008-2021
+## AMZN (Amazon.com, Inc.): the hundred-and-forty-fifth ticker, in staging, 2008-2026
 
 The AMZN series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/AMZN.json`), generator
 (`retro/generators/amzn/gen_amzn.py`), builder (`retro/build_amzn.py`, the NFLX builder without its subscriber fields) and engine
@@ -97654,6 +97654,103 @@ in the statements. The builder stops at the next live theme (GENAI, 2022-11-30, 
 10-K date of the range, 2020-01-01 (EV), 2020-10-21 (CRYPTO) and 2022-01-01 (522 to 731 dates each). The planted vintage now also carries words on EV, CRYPTO and the physical stores. A first attempt ran two
 cutoffs at once by mistake: the tool's backup then held the other run's tenfold prices and put them back in the local price cache. The cache was deleted and downloaded again, all 731 models rebuilt byte for byte from it, and
 every cutoff from 2019-10-25 was run again, one at a time. Never run this tool twice at once, and compare the checksums of `retro/.cache` before and after.
+
+### AMZN 2022-2026: the FY2021-FY2025 vintages, the 20-for-1 split, FY2022 excluded as a loss year, GENAI and GLP1 out of scope
+
+259 weekly dates, 2022-01-07 to 2026-12-18, none refused, on the same method (r2), engine and rule-T thresholds. The fact sheet only gains facts: `gen_amzn_2022.py`
+strips its own additions, requires the rest to be the 2008-2021 sheet byte for byte (a SHA-256), and appends. The 731 earlier models rebuild byte for byte.
+
+```bash
+python3 retro/tools/edgar.py fetch 1018724 <dir> --from 2022-01-01 --to 2026-12-18 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/amzn/gen_amzn_2022.py --filings <dir> --check     # the sheet on disk, byte for byte
+python3 -I retro/generators/amzn/gen_amzn_2022.py --filings <dir> --write-base <copy>     # a sheet gen_amzn_2018.py --base <copy> --out <copy> --check can read
+python3 -I retro/tools/verbatim.py <dir>/checklist_amzn_2022.json             # 744/744
+python3 retro/build_amzn.py --weekly 2022-01-03 2026-12-18                    # 259 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AMZN/202[2-6]-*/ --no-index
+python3 retro/generators/amzn/controls_amzn.py --start 2022-01-03 --end 2026-12-18 --from 2022-01-01
+python3 retro/generators/amzn/sens_amzn_2022.py <scratch>
+```
+
+A full-data batch. Read, by script on labelled rows and in targeted excerpts: the 20 earnings releases of Q4 2021 to Q3 2026, the FY2021-FY2025 10-Ks, the 15 10-Qs (net sales, operating
+income and EPS equal the releases'), the first items of the other 8-Ks, and by search for guidance words the five shareholder letters. **Not read:** the calls, the proxy statements and the
+10-Qs' notes. The new sources are `AMZ94`-`AMZ119`. Decided on 2026-12-23, before any 2022-2026 outcome was computed and without opening the earlier outcomes or findings:
+
+- **Release timing.** Every earnings 8-K was accepted after the close (16:05-16:27 ET) and counts from the next trading day. Each 10-K was accepted on the evening of its Q4 release, so both count
+  from one day: 2022-02-04, 2023-02-03, 2024-02-02, 2025-02-07, 2026-02-06.
+- **The 20-for-1 split** (effective 2022-06-06, the first split-adjusted trading day; source `AMZ119`, the 8-K of 2022-05-27). Every date to 2022-06-03 keeps prices as traded and per-share figures as published. From
+  2022-06-10 the builder divides each per-share figure published before the split by 20 and multiplies the share counts (`on_basis`, the NFLX and GOOG helper, each figure by its own filing's date), and the texts say
+  which figures stand as first published. The board's approval (the 8-K of 2022-03-09) changes nothing before that.
+- **History.** Item 6 of the 10-Ks is "Reserved", so there is no five-year table: each 10-K gives the three years of its statement, and an older year keeps the latest 10-K that reported it. No net sales figure was
+  restated, and EPS and shares only for the split, within the figures' rounding (asserted). FY21 $64.81, or $3.24 after the split, FY23 $2.90, FY24 $5.53, FY25 $7.17. FY2012 leaves with the FY2022 vintage and FY2014 with the FY2024 one.
+- **FY2022 is excluded: a loss with no published figure without its one-offs.** GAAP is $(0.27) a share, a $2,722M loss. Its 10-K lists $13,870M of losses on marketable equity securities ($12.7B on Rivian) and $2,132M on warrants,
+  all before tax. Neither the Q4 2022 release nor any 10-K to FY2025 prints a full-year figure without them, and none is derived. Its days leave the window ("ex-FY22"), its sales, shares and
+  margins stay, and **FY2021's $3.24 stands for FY2023E from 2023-02-03 to 2024-01-26**. A pre-tax loss has no tax rate, so FY2021's stands.
+- **FY2021 and FY2023 to FY2025 stay,** each tested on its own 10-K with the listed items before tax against net income, which overstates them:
+  - FY2021: $14,707M of gains on equity stakes and warrants ($11.8B on Rivian) against $18,657M without them. **This is the closest call of the range:** a mirror test met would need $16,682M.
+  - FY2023: $1,050M of gains against $29,375M. FY2024: $1,421M of losses against $60,669M.
+  - FY2025: $15,301M of gains (primarily Anthropic) against $62,369M, beside $2.5B for a settlement with the Federal Trade Commission and $2.7B of severance.
+- **BASE** is the next-quarter net sales guide less the currency effect it states, both given in every release. No release gives a full-year range.
+- **Items inside the guides.** Each published range stands and the release's words go in the note: longer server lives (Q1 2022, Q1 2024), the leap year (Q2 2024, Q1 2025), Amazon Leo costs (Q1 2026) and the dates of Prime Day (Q2 2022,
+  Q2 2026). The Q3 2026 guide says growth "would be nearly 400 basis points higher" without Prime Day in either year; BASE keeps the published range.
+- **Items inside the prints.** Where a headline bullet names a one-off (Rivian, severance, the settlement, impairments, Prime Day), the note quotes it; the signals stay as published.
+- **Renamed lines.** Marketing becomes "Sales and marketing" from the Q1 2022 release and Technology and content "Technology and infrastructure" from the Q2 2023 one, with no figure restated.
+- **GENAI and GLP1 are out of scope** from their live dates (first on 2022-12-02 and 2023-08-11). GENAI's scope names no online shop and no cloud service, and the 10-Ks put the company on the side that sells
+  the technology. They also name AI as a source of competition: from FY2023 among the technologies that "continue to increase our competition", and in FY2025 as something that helps rivals enter and shoppers compare. The "why" quotes both sides; the
+  watch list stays empty (the COST and META reading). No 10-K names an obesity drug, a snack or a beverage (asserted). Text only.
+- **EV reads differently from FY2021:** the 10-Ks name electric vehicles the company buys and its stake in Rivian, so the "why" no longer says that none is named. The other themes read as before, each on the vintage's own words. Text only.
+- **No dividend** (the cash flow statements show none, asserted). **DURABLE, risk 2:** no 10-K contains "cyclical" (asserted).
+- **Prices.** The 10-Ks print no price table, so the closes rest on Yahoo alone, with its 20-for-1 factor undone before the split.
+- **Adds nothing:** the $10B buyback authority of 2022-03-09 (in the FY2022 10-K), the bond, loan and credit agreements, the $13B of convertible notes of 2026-12-04, the OpenAI commitment (2026-02-27) and the Globalstar
+  agreement (2026-04-14), none of which gives a guide; the shareholder letters; the bylaw, officer, director and vote 8-Ks.
+- **Anachronism list:** Prime Big Deal Days, Amazon Haul, Amazon Nova, Amazon Leo and Alexa for Shopping, dated by EDGAR full-text search. No other ticker's fact sheet, builder, generator or template contains one.
+
+**Checks.** `run` passes on 259 of 259 dates; 48 carry a false calendar-year warning (a trading-day count or a price such as 2082.00). `leak_scan --show 9999`: 41 hits in 229,089 pairs, none a leak. 34 are
+FY2014's exclusion note on 2022-06-10 to 2023-01-27, which the FY2022 vintage repeats in the same words, and 7 are coincidences (six P/E percentiles or medians and the 2022-12-09 close, $89.09). Positive control 259 of 259. `forward_refs`: 0.
+`selftext`: 54 misses of 1,124, all the script's own sums, year-ago inventories from the year-ago release, or the 2017 Tax Act, whose 10-K is outside this batch's downloads. Controls: 120 altered facts, none
+changes an earlier date, 115 change later ones; the five inert ones are the Q4 releases' full-year EPS, replaced by the 10-K of the same date. Firewall: at the end of this part.
+
+Seen in the build (method behaviour, not tuned):
+- **Every one of the 259 dates is CHEAP and BUY.** With 2019-2021 that makes 412 weeks without another class, so in this range the class says nothing about when to buy.
+- **The yardstick still explains it.** The price is 26-82x the EPS in use, against a window median of 98-100x in early 2022 and 51x at the end, and a 75th percentile that still reflects 2015-2018. CHEAP here means cheap against the company's own
+  thin-earnings years, not against the market.
+- **The multiple moves with the base:** 78x FY20's $41.83 in January 2022, 26x FY21's $3.24 on 2022-12-30 (the low), 82x FY23's $2.90 on 2025-01-31 (the high), 37x FY25's $7.17 at the end (34th percentile).
+- **The EPP floor** falls from 77x to 42x. The price is below it on 203 dates.
+- **BASE** runs from +5.4%/yr (2022-04-29) to +17.5% (2022-07-29) and ends at +13.5%. BULL is the EPS CAGR, +45.5% to +79.9%, which starts from the thin years. XBULL is +121.8% (FY15 to FY17), then +102.7%.
+- **BEAR is the 0% cap throughout,** because no consecutive pair in the history falls: the FY2022 loss is excluded, and with it the changes into and out of it. Ratio B is therefore -0.04 to 0.12x; below zero, the price is under the BEAR scenario's.
+- **Net sales growth scores BEAR on 163 dates,** the first BEAR score of any signal in the series: growth of 7-13% is under the 13% of 2001, the worst year of rule T's decade.
+
+How far each call moves the classes (259 dates rebuilt with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| **FY2022 kept at $1.10**, derived without the $15,926M of pre-tax valuation losses at FY2021's 12.6% rate | 34 (CHEAP to FAIR 22, CHEAP to RICH 12), 2023-06-02 to 2024-01-26 | 0 |
+| **FY2013 and FY2015 to FY2017, the thin-earnings years, out too** (no rule asks for it) | 15 (CHEAP to FAIR 12, CHEAP to RICH 3), 2024-07-05 to 2025-01-31 | 9 |
+| FY2021 at $1.99 without its equity gains, or excluded | 0 | 0 |
+| FY2025 at $6.04 without its equity gains, or at $6.42 without its settlement and severance charges as well | 0 | 0 |
+| FY2022's days kept at $3.24; 2014's days kept at $0.59; FY2017 without its tax benefit | 0 | 0 |
+| BASE on either end of the guides, on reported growth, on growth excluding exchange rates, or with the currency effect left in | 0 | 0 |
+| the Q3 2026 guide 4 points higher, without the Prime Day shift | 0 | 0 |
+| every data signal at its BEAR or its XBULL value; rule T on 2000-2006; the sales signal excluding exchange rates | 0 | 0 |
+
+The zeros are not a sign of precision. The inputs do move the gap (every signal at BEAR takes 2025-01-31 from +0.73 to -0.27), but a Ratio B near zero holds the class.
+
+Judgement calls that could carry hindsight:
+- FY2022 out and FY2021's $3.24 carried through January 2024, a rule applied as written. **It is the one call that decides classes** (34): at a derived $1.10, the second half of 2023 would be mostly FAIR or RICH;
+- FY2021 in at GAAP with $14.7B of gains, close to the mirror test's line (0 classes on the other readings);
+- the thin years 2013 and 2015-2017 in the window, inherited (15 classes);
+- the last full year's EPS as the current one, inherited;
+- the guide midpoint as BASE, and the published range kept where the release says what Prime Day moves (0);
+- GENAI, GLP1 and the earlier themes out of scope, and DURABLE (text and label only);
+- the parts of the filings listed as not read.
+
+**The series ends here:** 990 weekly dates, 2008-01-04 to 2026-12-18. The next print is the Q4 2026 release (January or February 2027). FY2026 will need the one-off tests on its own 10-K: its releases to Q3 already show large gains outside
+operating income.
+
+**Firewall** (after the build, validation outputs and this section were committed, before any outcome): 0 files changed and no planted text at all 26 cutoffs: 2022-01-03, every print and
+10-K date of the range, 2022-05-31 and 2022-06-06 (the split's filing and its first day), 2022-11-30 (GENAI), 2023-08-08 (GLP1) and 2026-12-19 (731 to 990 dates each), one at a time, with the checksums of `retro/.cache` the
+same before and after. The planted vintage now also carries words on energy, GENAI and GLP1, and a split the sheet dates to the cutoff or later gets another ratio. A first pass stopped at 2022-07-29: the split helper
+rescaled every record of the sheet, later ones included, and met the planted vintage. No model had used such a record. It now reads only facts public on the date, every model rebuilt byte for byte, and all cutoffs, the sensitivities and
+the controls were run again.
 
 <!-- end of AMZN -->
 

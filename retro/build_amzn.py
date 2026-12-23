@@ -28,6 +28,11 @@ The method r2 inputs map as follows (retro/README.md, "AMZN"; decided before any
     and CRYPTO (from 2020-10-21): the 10-K in force names no electric vehicle and no crypto, and the company pays the card fees (text only).
   - a guide that states the guided quarter's own currency effect ('fx_bp') enters BASE and the growth factor without it, method r2's local
     currency; the segment bridge keeps the reported growth.
+  - a split after the first per-share fact (the 20-for-1 split effective 2022-06-06): from its first trading day every per-share figure
+    published before it is divided by its ratio and every share count multiplied by it (on_basis, the NFLX and GOOG helper); every earlier date
+    keeps the figures and the prices as published and as traded.
+  - GENAI (from 2022-11-30) and GLP1 (from 2023-08-08) are out of scope too: GENAI's scope names no online shop and no cloud service, and the
+    10-Ks put the company on the side that sells the technology; no 10-K names the drugs (text only).
   - a segment change that moves no consolidated figure is a vintage of its own from its filing (the segment lines only).
 
     python3 retro/build_amzn.py 2008-07-03 [...] [--out DIR]
@@ -35,6 +40,7 @@ The method r2 inputs map as follows (retro/README.md, "AMZN"; decided before any
     python3 retro/build_amzn.py --weekly 2010-01-04 2013-12-31
     python3 retro/build_amzn.py --weekly 2014-01-01 2017-12-31
     python3 retro/build_amzn.py --weekly 2018-01-01 2021-12-31
+    python3 retro/build_amzn.py --weekly 2022-01-03 2026-12-18
 """
 import argparse
 import copy
@@ -130,8 +136,8 @@ def check_guide(g):
 
 
 def check_splits(facts, as_of, yahoo_splits):
-    """Every split of the price data on or before AS_OF is encoded, and none falls after a per-share fact a model reads (the three of
-    1998-1999 precede them all); a split that does needs its encoding first (the NFLX on_basis helper)."""
+    """Every split of the price data on or before AS_OF is encoded. The three of 1998-1999 precede every per-share fact a model reads; a
+    later one is applied by on_basis, from a filing public before it."""
     encoded = {s["effective"] for s in facts["splits"]}
     if any(d <= as_of and d not in encoded for d in yahoo_splits):
         sys.exit(f"{as_of}: the price data has a split on or before AS_OF that the fact sheet does not encode; encode it first")
@@ -139,7 +145,48 @@ def check_splits(facts, as_of, yahoo_splits):
     first = min(x["published"] for x in facts["history_vintages"] + facts["prints"] + facts["guides"])
     for s in facts["splits"]:
         if s["effective"] <= as_of:
-            assert s["effective"] < first and s["effective"] < facts["history_vintages"][0]["pe_window_start"], (s, "needs a share-basis encoding")
+            assert s["effective"] < min(first, facts["history_vintages"][0]["pe_window_start"]) or s["published"] < s["effective"], s
+
+
+def on_basis(facts, as_of):
+    """The fact sheet with every per-share fact on the AS_OF share basis (the NFLX and GOOG helper): a split effective on or before AS_OF
+    divides the per-share figures published before it by its ratio and multiplies the share counts by it. A figure's basis is its filing's date (a
+    history year's, the filing it comes from: 'eps_sources', 'shares_sources'). A figure whose factor is 1 is left untouched, so a model
+    dated before the split does not change. Only facts public on AS_OF are read. Returns the sheet and the splits in force."""
+    splits = [s for s in facts["splits"] if facts["history_vintages"][0]["pe_window_start"] < s["effective"] <= as_of]
+    if not splits:
+        return facts, []
+    f = {**facts, **{kind: copy.deepcopy([x for x in facts[kind] if x["published"] <= as_of]) for kind in ("history_vintages", "prints")}}
+    k = lambda basis: math.prod(s["ratio"] for s in splits if basis < s["effective"])
+    when = lambda v, src, y: f["sources"][v[src][y]]["published"]
+    for v in f["history_vintages"]:
+        for s in splits:
+            ys = [y for y in sorted(v["eps_normalized"]) if when(v, "eps_sources", y) < s["effective"]]
+            if ys:
+                v["normalization"] += (f"; per share ÷{s['ratio']:g} for the {s['label']} split effective {s['effective']} ({s['source']}) on FY{ys[0][2:]}-FY{ys[-1][2:]}, "
+                                       "as first published")
+            if v["published"] < s["effective"]:       # the words of a 10-K that precedes the split keep its share basis
+                v["eps_excluded"] = {y: f"{t} (the EPS as first published, before the {s['label']} split)" for y, t in v["eps_excluded"].items()}
+                v["cash_return_text"] += f" (share counts as published, before the {s['label']} split)"
+        for kind, src, up in (("eps_normalized", "eps_sources", False), ("diluted_shares_m", "shares_sources", True)):
+            for y in v[kind]:
+                q = k(when(v, src, y))
+                if q != 1:
+                    v[kind][y] = v[kind][y] * q if up else v[kind][y] / q
+    for p in f["prints"]:
+        q = k(p["published"])
+        if q == 1:
+            continue
+        p.update(eps_q=p["eps_q"] / q, eps_q_prior=p["eps_q_prior"] / q, diluted_shares_m=p["diluted_shares_m"] * q)
+        p["shares_note"] += "; the per-share figures and share count in this note are as published, before the " + " and the ".join(
+            f"{s['label']} split effective {s['effective']}" for s in splits if p["published"] < s["effective"])
+        a = p.get("fy_actual")
+        if a:
+            a["diluted_shares_m"] *= q
+            if a["eps_normalized"] is not None:
+                a["eps_normalized"] /= q
+            a["normalization_note"] += f" (÷{q:g} for the split)"
+    return f, splits
 
 
 def _range(v):
@@ -179,6 +226,7 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for v in facts["history_vintages"]:
         assert v["fiscal_year"] == "ends December 31"
+    facts, splits = on_basis(facts, as_of)
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -311,7 +359,7 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  costs reach the margins first; the EPS follows.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
-    THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+    THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]
     assert [k for _, k, _ in live] == THEMES_READ[:len(live)], (as_of, live, "a theme with no encoding is live: decide its encoding first")
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for an online retailer on this date (OFFSHORE, the one theme live, is "
            "scoped to IT services), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)")
@@ -328,11 +376,12 @@ def build(as_of, facts, raw, spx, engine, out):
         if "STREAMING" in keys:
             reads.append(f"'{h['streaming_quote']}' names its own streaming service, the displacing side")
         if "ENERGY_TRANSITION" in keys:
-            reads.append(f"the filing names fuel and energy as a cost ('{h['energy_quote']}'), not as reserves or refining it owns")
+            reads.append(h.get("energy_note") or f"the filing names fuel and energy as a cost ('{h['energy_quote']}'), not as reserves or refining it owns")
         if "EV" in keys:
             reads.append(h["ev_note"])
         if "CRYPTO" in keys:
             reads.append(f"it names no cryptocurrency, and the company pays the card networks' fees ('{h['crypto_quote']}') rather than living on them")
+        reads += [h[n] for key, n in (("GENAI", "genai_note"), ("GLP1", "glp1_note")) if key in keys]
         why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live against an online retailer on this date (of the live themes, {scopes}). In the "
                f"{h['cloud_doc']}, " + "; ".join(reads) + ". So the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.0f}bp YoY): what growth, "
@@ -349,6 +398,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange = h["company"], h["exchange"]
     ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + guide_src
+    ids += [s["source"] for s in splits]
     ids += [latest["inventories_prior_source"]] if latest.get("inventories_prior_source") else []      # the year-ago balance sheet
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, AMZN and S&P 500, truncated at AS_OF",
