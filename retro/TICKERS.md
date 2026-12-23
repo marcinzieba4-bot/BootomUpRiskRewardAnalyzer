@@ -4938,7 +4938,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   MDLZ (in progress)
 <!-- MDLZ notes end -->
 <!-- OR notes start -->
-  OR (L'Oréal S.A., Euronext Paris: OR, Yahoo OR.PA, euros), the hundred-and-thirty-second ticker, sits in `staging/retrospective/OR` (2008-2021, 732 dates). No SEC filings;
+  OR (L'Oréal S.A., Euronext Paris: OR, Yahoo OR.PA, euros), the hundred-and-thirty-second ticker, sits in `staging/retrospective/OR` (2008-2026, 991 dates). No SEC filings;
   its own site reserves its content against AI training, so facts come from the AMF database, info-financiere.gouv.fr, the BALO and, for five releases, reprints on
   francebourse.com (`retro/generators/or/fetch_or.py`; README "OR"). EPS is diluted before non-recurrent items (€2.98, €3.36, €3.49 for 2006-2008; as reported €3.35, €4.38,
   €3.30); French GAAP to 2003, IFRS from 2004: that seam (-6.5%) sets BEAR on every date. BASE takes the year's like-for-like sales objective (7-8% for 2007; 6-8%, 6%,
@@ -4958,5 +4958,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018-2021 (209 dates, README "OR 2018-2021", `gen_or_2018.py`): RICH on all (AVOID 208, WATCHLIST 1). EPS €6.65, €7.08, €7.74, €7.30 for 2017-2020; 2015 without The Body Shop is €6.08 from 2018-02-08, nothing else is
   restated (IFRS 9, 15, 16 change no reported year). BASE is one quarter's like-for-like growth: -18.8% (Q2 2020) and +33.5% (Q2 2021) moved no class. A three-year window moves 9 classes, a five-year one 2. The dividend cut to
   €3.85 enters on 2020-05-25 (gazette). From July 2021 the Europe zone replaces Western Europe (`weu_name`). Two releases are read in English (government file server), three as reprints (bnains.org). EV, CRYPTO read: no.
-  Next: the 2021 annual results (February 2022), the 2021 document; Nestlé's 22.26M shares; GENAI, GLP1.
+  2022-2026 (259 dates, README "OR 2022-2026", `gen_or_2022.py`): RICH 150, CHEAP 82, FAIR 27 (2026-12-18: RICH, AVOID). EPS €8.82, €11.26, €12.08, €12.66, €12.71 for 2021-2025, nothing restated, every document on a register.
+  BASE keeps the plain like-for-like rate; the "adjusted" one (IT order phasing, from 2024) is shown beside it (6 classes). The classes are fragile from September 2024: a three-year window moves 144, a five-year one 134, EPS as
+  reported 47. Q1 2025 came out after the close before Good Friday, so it is dated 2025-04-22. GENAI, GLP1 read: neither applies. A later range starts from the 2026 annual results (February 2027).
 <!-- OR notes end -->
