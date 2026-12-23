@@ -27,24 +27,24 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Target: 'We offer our customers, referred to as \"guests,\" everyday essentials and fashionable, differentiated merchandise at discounted prices.'; 'We compete with traditional and internet retailers, including off-price general merchandise retailers, apparel retailers, wholesale clubs, category specific retailers, drug stores, supermarkets, and other forms of retail commerce.'; 'Our earnings depend on the state of macroeconomic conditions and consumer confidence in the United States.' (the FY2017 10-K's own words): a discount-store chain in the United States with small-format stores and digital channels, whose demand follows consumer spending by its own account; ECOMMERCE is live (from 2015-01-01) and its risk factor on online retailing puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Target. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.36x; +19% to EPP floor; model-vs-market gap -1.52; conservative 2yr +9%.",
+  "quality_note": "Target: 'We offer our customers, referred to as \"guests,\" everyday essentials and fashionable, differentiated merchandise at discounted prices.'; 'We compete with traditional and internet retailers, including off-price general merchandise retailers, apparel retailers, wholesale clubs, category specific retailers, drug stores, supermarkets, and other forms of retail commerce.'; 'Our earnings depend on the state of macroeconomic conditions and consumer confidence in the United States.' (the FY2017 10-K's own words): a discount-store chain in the United States with small-format stores and digital channels, whose demand follows consumer spending by its own account; ECOMMERCE is live (from 2015-01-01) and its risk factor on online retailing puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Target. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.89x; +19% to EPP floor; model-vs-market gap -0.65; conservative 2yr +20%.",
   "theme": null
  },
- "legacy_signal_short": "WATCHLIST",
- "legacy_signal": "◐ WATCHLIST",
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
  "metrics": {
-  "ratio_b": 1.36,
-  "ratio_b_fmt": "1.36x",
+  "ratio_b": 0.89,
+  "ratio_b_fmt": "0.89x",
   "epp": 63.6,
   "epp_gap_pct": 19.4,
   "epp_adj": 0.0,
-  "proxy_composite": 1.5,
-  "sca": 0.124,
-  "adj_composite": 1.623,
-  "market_composite": 3.14,
-  "adj_gap": -1.52,
+  "proxy_composite": 1.8,
+  "sca": 0.188,
+  "adj_composite": 1.988,
+  "market_composite": 2.64,
+  "adj_gap": -0.65,
   "valuation": "OVERVALUED",
-  "cons_return_2yr": 9.2,
+  "cons_return_2yr": 20.2,
   "scenarios": {
    "BEAR": {
     "eps": 4.31,
@@ -53,16 +53,16 @@
     "desc": "EPS -9.9%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 6.21,
+    "eps": 6.87,
     "pe": 13.9,
-    "price": 86,
-    "desc": "EPS +8.3%/yr (Q4 revenues + margin + buyback); P/E at its 10-yr median"
+    "price": 95,
+    "desc": "EPS +13.9%/yr (Q4 revenues + margin + buyback); P/E at its 10-yr median"
    },
    "BULL": {
-    "eps": 6.21,
+    "eps": 6.87,
     "pe": 15.3,
-    "price": 95,
-    "desc": "EPS +8.3%/yr (FY08-FY17 CAGR); P/E holds its 75th pct"
+    "price": 105,
+    "desc": "EPS +13.9%/yr (FY08-FY17 CAGR); P/E holds its 75th pct"
    },
    "XBULL": {
     "eps": 7.17,
@@ -75,89 +75,91 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 1.36,
+   "ratio_b": 0.89,
    "epp_gap_pct": 19.4,
-   "adj_gap": -1.52,
+   "adj_gap": -0.65,
    "verdict": "OVERVALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 9.2,
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 20.2,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.82,
+   "ratio_b": 0.59,
    "epp_gap_pct": 19.4,
-   "adj_gap": -0.89,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 9.2,
-   "price_state": "RICH"
+   "adj_gap": -0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 20.2,
+   "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 2.78,
-   "epp_gap_pct": 19.4,
-   "adj_gap": -1.93,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "AVOID",
-   "cons_return_2yr": 9.2,
-   "price_state": "RICH"
-  },
-  {
-   "variant": "Scenario EPS +1.5pp/yr",
-   "ratio_b": 1.13,
+   "ratio_b": 1.47,
    "epp_gap_pct": 19.4,
    "adj_gap": -1.38,
    "verdict": "OVERVALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 9.2,
+   "cons_return_2yr": 20.2,
    "price_state": "RICH"
   },
   {
-   "variant": "Scenario EPS -1.5pp/yr",
-   "ratio_b": 1.74,
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.78,
    "epp_gap_pct": 19.4,
-   "adj_gap": -1.66,
+   "adj_gap": -0.49,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 20.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.07,
+   "epp_gap_pct": 19.4,
+   "adj_gap": -0.91,
    "verdict": "OVERVALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 9.2,
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 20.2,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 1.36,
+   "ratio_b": 0.89,
    "epp_gap_pct": 19.4,
-   "adj_gap": -1.22,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 9.2,
-   "price_state": "RICH"
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 20.2,
+   "price_state": "FAIR"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 1.36,
+   "ratio_b": 0.89,
    "epp_gap_pct": -4.5,
-   "adj_gap": -1.32,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 9.2,
-   "price_state": "RICH"
+   "adj_gap": -0.45,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 20.2,
+   "price_state": "FAIR"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 1.36,
+   "ratio_b": 0.89,
    "epp_gap_pct": 19.4,
-   "adj_gap": -0.98,
-   "verdict": "OVERVALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 9.2,
-   "price_state": "RICH"
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 20.2,
+   "price_state": "FAIR"
   }
  ],
  "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
   "RICH"
  ],
- "summary": "TGT (retrospective, 2018-05-18) ◐ WATCHLIST — Ratio B 1.36x (34.2% downside to Bear $50 / +25.1% upside to Bull $95) | Adj composite 1.62 vs market 3.14: gap -1.52 [OVERVALUED] | +19% above the EPP floor $64 (12x FY18E $5.30) | Conservative 2-yr case: +9.2% total (+4.6%/yr) | At 14.3x FY18E the 15% hurdle price $100 sits above the BULL case; comparable-store sales +3.6% in Q4 FY17, forward revenue +4.4% (no FY18 sales guide in numbers, Q4 FY17 total revenues on equal weeks); e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "summary": "TGT (retrospective, 2018-05-18) ◎ ACCUMULATE — Ratio B 0.89x (34.2% downside to Bear $50 / +38.3% upside to Bull $105) | Adj composite 1.99 vs market 2.64: gap -0.65 [OVERVALUED] | +19% above the EPP floor $64 (12x FY18E $5.30) | Conservative 2-yr case: +20.2% total (+10.1%/yr) | At 14.3x FY18E the 15% hurdle price $100 sits between the BASE and BULL cases; comparable-store sales +3.6% in Q4 FY17, forward revenue +10% (no FY18 sales guide in numbers, Q4 FY17 total revenues); e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it.",
  "sources": [
   {
    "id": "TG108",

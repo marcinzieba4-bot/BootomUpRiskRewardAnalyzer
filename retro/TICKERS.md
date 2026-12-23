@@ -5037,9 +5037,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   reported through the pharmacy sale (December 2015). ECOMMERCE is on the watch list from 2015-01-02 (the WMT encoding). The unfiled guidance cut of January 18, 2017 is in no model until 2017-02-28 (six CHEAP
   dates). RICH 195, CHEAP 9, FAIR 4; reported EPS would move 9 classes, a five-year P/E window 10. Next: Q4 FY17 (14 weeks) and the FY2017 10-K.
   2018-2021 (209 dates to 2021-12-31, none refused; `gen_tgt_2018.py`, "TGT 2018-2021"): two recasts for the new accounting standards are vintages of their own (2018-05-11 and 2018-05-23); total revenue is sales
-  plus other revenue, EBIT is operating income less net other expense. Q4 FY17's extra week comes out in the release's own points (+4.4%, not +10.0%: ten classes), Q4 FY18 stays at +0.0% (six classes). The fiscal
+  plus other revenue, EBIT is operating income less net other expense. Growth stays as published over the extra week: Q4 FY17 +10.0% (first built at +4.4%, corrected on the PEP precedent: ten classes), Q4 FY18 +0.0% (six classes). The fiscal
   2020 guide ($6.70-7.00) is withdrawn from 2020-05-20, the first filing that says so; the last full year's EPS stands from then to the end of 2021, because no later release guides in numbers. EV and CRYPTO
-  don't cover it. RICH 201, CHEAP 4, FAIR 4; a five-year P/E window would move 15 classes. Next: Q4 FY21 and the FY2021 10-K.
+  don't cover it. RICH 191, CHEAP 14, FAIR 4; a five-year P/E window would move 15 classes. Next: Q4 FY21 and the FY2021 10-K.
 <!-- TGT notes end -->
 <!-- MO notes start -->
   MO (Altria Group, Inc., NYSE: MO, CIK 764180), the hundred-and-thirtieth ticker, sits in `staging/retrospective/MO` (105 dates, 2008-01-04 to
