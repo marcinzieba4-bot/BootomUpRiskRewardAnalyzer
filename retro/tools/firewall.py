@@ -1365,6 +1365,11 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                              pti_prior_m=5, eps_printed=0.01, eps_prior_printed=9.99, dil_sh_printed_m=1.0, split_factor=1)),
          # </PH plant>
          # <TT plant>
+         "TT": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0, clim_pct=-60.0,
+                    ind_pct=-60.0, sec_pct=-60.0, op_margin=1.0, op_margin_prior=11.0, op_margin_bp=-1000.0, margin_quote="PLANTED", eps_q=0.01,
+                    eps_q_prior=9.99, eps_gaap=0.01, eps_gaap_prior=9.99, items_note="PLANTED", diluted_shares_m=1.0, debt_b=99.0,
+                    debt_date="PLANTED", outlook="PLANTED", buyback_quote="PLANTED", next_print="PLANTED",
+                    raw={k + s_: 1.0 for k in ("rev", "clim", "ind", "sec", "trane", "op") for s_ in ("_m", "_prior_m")}),
          # </TT plant>
          # <GEV plant>
          # </GEV plant>
@@ -1727,6 +1732,9 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                           seg_sales_guide={"na": [-99.0, -98.0]}, seg_margin_guide={"na": [-99.0, -98.0]}),
                # </PH guide plant>
                # <TT guide plant>
+               "TT": dict(also_sources=[], quotes=["PLANTED"], also_quotes={}, eps_note="PLANTED", fy_growth=[-50, -40], fy_growth_note="PLANTED",
+                          fy_revenue_b=[0.1, 0.2], trane_revenue_b=0.01, op_margin_step_bp=[-999, -998], op_margin_guide=None, op_margin_scope="PLANTED",
+                          q_guide={"quarter": "Q4 2099", "growth": [-60, -50], "basis": "PLANTED"}),
                # </TT guide plant>
                # <GEV guide plant>
                # </GEV guide plant>
@@ -8719,6 +8727,31 @@ try:
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     # </PH firewall block>
     # <TT firewall block>
+    if TICKER == "TT":     # absurd full-year actuals on a later Q4 print that restates every earlier year; a later vintage whose every text and
+                           # figure the models quote is planted; a later guide with every field for every guided year, the cutoff's year and
+                           # the next, one for each quarter of those years; a later name, dividend, split and event (TT 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        texts = dict(sales_growth=-60.0, op_margin=-50.0, op_margin_note="PLANTED", pretax_margin=-50.0, pretax_margin_note="PLANTED")
+        more = dict(fy_label="FY99", tax_rate=0.99, tax_note="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED")
+        for k in ("restates", "restates_note"):
+            last.pop(k, None)
+        q4 = copy.deepcopy(last)
+        q4.update(quarter=f"Q4 {y0 + 1}", fy=y0 + 1, q=4, fy_actual={"fy": y0 + 1, "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+                                                                     "eps_note": "PLANTED", **texts, **more},
+                  restates={y: {"eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0} for y in v0["eps_normalized"]}, restates_note="PLANTED")
+        f["prints"].append(q4)
+        v.update({"prev_fy_" + k: x for k, x in texts.items()}, **more, business_line="PLANTED", normalization="PLANTED", why="PLANTED", doc="PLANTED",
+                 theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")},
+                 eps_normalized={y: 0.01 for y in v["eps_normalized"]}, revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]},
+                 diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
+        ys = sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1})
+        f["guides"] = [g for g in f["guides"] if g["published"] < cutoff] + [
+            {"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.1, 0.2],
+             **{**GUIDE_PLANT, "q_guide": {"quarter": f"Q{q} {y}", "growth": [-60, -50], "basis": "PLANTED"}}} for y in ys for q in (1, 2, 3, 4)]
+        f["company_names"] = [x for x in f["company_names"] if x["published"] < cutoff] + [
+            {"published": later, "source": last["source"], "company": "PLANTED", "symbol": "PLANTED", "exchange": "PLANTED", "quote": "PLANTED"}]
+        f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     # </TT firewall block>
     # <GEV firewall block>
     # </GEV firewall block>
