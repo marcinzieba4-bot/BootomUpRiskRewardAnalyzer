@@ -135,3 +135,62 @@ The classes, split by the EPS anchor in force (medians):
 
 **Limits.** Four years of one stock are about two independent two-year spans, and one event, the pandemic, drives most of these results. The split by EPS
 anchor was made after looking at the outcomes. The seven blocks are closer to three observations than to 209.
+
+# PSX 2022-2026: findings (HINDSIGHT)
+
+Computed on 2026-12-23, after the 2022-2026 models, the README part and the firewall result were committed. Labels and hypotheses, **never
+inputs**, as above. Tables by `python3 retro/generators/psx/findings_tables.py --from 2022-01-01 --to 2026-12-31`. A two-year outcome exists to
+2024-12-20 (155 dates), a one-year outcome to 2025-12-19 (207); medians use the dates that have one.
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 144 | +18.7 | -0.6 | +38.2 | -4.9 | +73.0 | +17.2 | +29.8 | -36.1 | 80/139 |
+| FAIR | 15 | +10.9 | +1.1 | +21.2 | -23.7 | +40.1 | -37.9 | +27.5 | -36.1 | 3/15 |
+| RICH | 100 | +68.8 | +45.9 | +22.6 | -31.0 | +38.4 | -38.2 | +93.8 | -22.7 | 1/1 |
+| 2022 H1 | 25 | +20.6 | +26.4 | +74.8 | +59.3 | +52.4 | +10.5 | +33.4 | -32.7 | 25/25 |
+| 2022 H2 | 27 | +28.5 | +11.1 | +55.9 | +9.0 | +55.3 | -9.0 | +48.2 | -27.6 | 19/27 |
+| 2023 H1 | 26 | +52.6 | +27.7 | +27.8 | -17.2 | +83.2 | +9.2 | +31.2 | -39.5 | 10/26 |
+| 2023 H2 | 26 | +17.8 | -16.1 | +21.8 | -32.5 | +122.7 | +45.6 | +5.7 | -46.2 | 2/26 |
+| 2024 H1 | 26 | -14.1 | -30.1 | +15.3 | -20.4 | n/a | n/a | -9.8 | -45.9 | 3/26 |
+| 2024 H2 | 26 | +3.6 | -14.1 | +100.7 | +65.0 | n/a | n/a | +30.8 | -33.1 | 25/25 |
+| 2025 H1 | 26 | +43.9 | +23.4 | n/a | n/a | n/a | n/a | +81.8 | -24.0 | 0/0 |
+| 2025 H2 | 26 | +87.0 | +72.9 | n/a | n/a | n/a | n/a | +94.9 | -22.7 | 0/0 |
+| 2026 H1 | 26 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -22.7 | 0/0 |
+| 2026 H2 | 25 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -22.7 | 0/0 |
+| all | 259 | +25.1 | +9.7 | +36.1 | -8.6 | +65.1 | +9.7 | +33.7 | -30.5 | 84/155 |
+
+2-year scenario landing by class: CHEAP BASE 105, CHEAP BEAR 18, CHEAP BULL 16, CHEAP None 5, FAIR BASE 14, FAIR BEAR 1, RICH BASE 1, RICH None 99
+
+The classes, split by the EPS anchor in force (medians):
+
+| Dates | dates | price range | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|
+| CHEAP, 2022-01-07 to 2023-01-13 ($8.05, then $5.70) | 43 | $76-103 | +26.8 | +25.2 | +68.3 | +31.8 | +57.3 | 41/43 |
+| FAIR, 2022-06-03 to 2023-01-27 ($5.70) | 12 | $103-111 | +21.5 | +2.5 | +26.4 | -26.8 | +40.1 | 2/12 |
+| CHEAP, 2023-02-01 to 2024-01-26 ($18.79) | 52 | $91-140 | +31.9 | +8.1 | +24.6 | -25.4 | +103.6 | 12/52 |
+| CHEAP, 2024-02-01 to 2025-01-24 ($15.81) | 49 | $110-159 | -4.7 | -18.6 | +51.8 | +11.8 | n/a | 27/44 |
+| RICH, 2025-01-31 to 2026-01-30 ($6.15) | 53 | $97-144 | +69.0 | +48.6 | n/a | n/a | n/a | none yet |
+| RICH, 2026-02-05 to 2026-12-18 ($6.44) | 46 | $154-293 | n/a | n/a | n/a | n/a | n/a | none yet |
+
+Not in the split: three FAIR dates of March and April 2024 (1 of 3 right) and one RICH date, 2022-11-11 (right).
+
+**What happened**
+- **84 of the 155 calls with a two-year outcome were right.** The median date returned +36.1% in two years, 8.6 points behind SPY; 83 of 155 cleared
+  the 15%/yr hurdle and 63 beat SPY.
+- **RICH on low earnings has been wrong so far.** All 47 dates from 2025-01-31 that have a one-year outcome rose, by at least 22.8% and +69.0% at the median, 48.6
+  points ahead of SPY. None has a two-year outcome yet, and the check is made at two years.
+- **CHEAP on the best earnings mostly missed the hurdle.** On $18.79 (2023) 12 of 52 calls were right: the stock rose, but +24.6% in two years is less than
+  the hurdle and 25.4 points behind SPY.
+- **CHEAP in 2022 worked (41 of 43),** at $76 to $103, on a BASE of +53 to +103%/yr. As in 2021, the growth input behind it was a price rebound.
+- **The tiers did not rank the dates.** AVOID has the best one-year median (+69.0%), ACCUMULATE and WATCHLIST the worst (-4.2%, -27.8%).
+
+**Hypotheses for the live model** (to test on other tickers, not to apply here)
+1. For a cyclical, the multiple reads the cycle backwards at both ends. High on trough EPS came before the largest rises here (2025), and low on peak EPS
+   came before returns under the hurdle (2023, and 2019 in the range before). A multiple of average earnings over the cycle may serve better.
+2. The rollover rule keeps last year's EPS until the next Q4 release. When quarters move as fast as in 2026 ($9.41 and $14.08 against $6.44 for a year), the
+   last four reported quarters would be a fresher anchor, and all of them are public.
+3. The stock's own P/E percentile did not separate these dates the way it did in 2014-2021: the 51st to 85th percentile did best (+62.5% in two years
+   on 54 dates), the lowest fifth worst (+26.4% on 44). That earlier hypothesis fails here.
+
+**Limits.** Three independent two-year spans at most, and the 2025-2026 dates are open: their verdict can still change. The split by EPS anchor was made after looking
+at the outcomes.

@@ -1,0 +1,42 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "PSX",
+ "as_of": "2026-01-09",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (PSX, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-07-09",
+   "price": 189.82,
+   "dividends": 2.54,
+   "total_return_pct": 35.3,
+   "benchmark_total_return_pct": 8.8,
+   "excess_pct": 26.5,
+   "hurdle_pct": 7.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-10-14",
+   "price": 297.29
+  },
+  "low": {
+   "date": "2026-01-13",
+   "price": 137.7
+  },
+  "max_drawdown_pct": -22.7,
+  "return_to_avg_price_m12_m24_pct": null
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 2,
+   "why": "Phillips 66: refining + midstream; crack-spread peak",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
