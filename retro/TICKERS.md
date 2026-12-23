@@ -4796,6 +4796,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   with 2009. 12 dates price without refining over EPS with it (all CHEAP); on 76 the window still pairs prices with refining and EPS without (48 classes on one
   footing). Petroleum products sales n/r from Q2 2012; production from continuing operations from Q4 2012. CLOUD out of scope. RICH 119, CHEAP 59, FAIR 31.
   Next: the Q4 2013 print and the FY2013 10-K; themes from 2015. `build_cop.py` rewords the engine after the spin-off (ENGINE_AFTER, ENGINE_NR), not the template.
+  **2014-2017** (209 dates, none refused, `gen_cop_2014.py`; README "COP 2014-2017"): FY2015 and FY2016 are losses on the adjusted figure too and excluded, so FY2014's
+  $5.30 is current EPS on 153 dates to 2017-12-29 (stale anchor). The window still pairs prices with refining and EPS without it on every date (72 classes on Yahoo's adjusted
+  basis). Dividend cut from 2016-02-04; Cenovus, San Juan, Barnett and the Ecuador award are `deals` text. ENERGY_TRANSITION on the watch list from 2015-12-18; CYCLICAL from the
+  FY2016 10-K. CHEAP 135, RICH 48, FAIR 26. Next: the Q4 2017 print and FY2017 10-K (tax law), EV and CRYPTO readings from 2020.
 <!-- COP notes end -->
 <!-- SLB notes start -->
   SLB (in progress)
