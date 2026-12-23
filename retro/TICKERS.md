@@ -5550,7 +5550,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   PH (in progress)
 <!-- PH notes end -->
 <!-- TT notes start -->
-  TT (in progress)
+  TT (Ingersoll-Rand, NYSE: IR; TT is the series key, never printed as the listing), the hundred-and-fifty-sixth ticker, sits in `staging/retrospective/TT` (2008-01-04 to 2009-12-31, 105 dates,
+  none refused), a full-data batch from three registrants (CIK 1160497, 50485, 1466258): Ingersoll-Rand Company Limited, from 2009-07-01 Ingersoll-Rand plc. EPS is diluted, from continuing operations, each
+  year from the latest filing that reports it; 2004-2006 without the businesses sold in 2007 from the 8-K of 2007-12-04; 2008 at the company's $3.34 (GAAP $(8.54), an impairment); 2001 at GAAP $0.45, which sets BEAR at -63%/yr.
+  Current-year EPS is the latest guide's midpoint, the FY2008 one with Trane before the purchase closed. BASE is the next quarter's growth as stated, pro forma for Trane from Q4 2008, plus the buyback and a guided margin
+  step in 2008; the signals (Climate Control, Industrial, Security, total revenue, operating margin) keep reported growth. The 2005 split halves earlier per-share figures; Yahoo's factors of 2013-12-02 and 2020-03-02
+  are undone and dates from the first are refused. DURABLE, no live theme. CHEAP 80, RICH 24 (from 2009-07-24), FAIR 1; no EPS guide moves 35 classes, a three-year window 20. The slides and transcripts in forms 425 are
+  filed sources. From 2010 the segments change (8-K of 2010-01-15), which ends the Climate Control signal. Details: retro/README.md, "TT".
 <!-- TT notes end -->
 <!-- GEV notes start -->
   GEV (in progress)

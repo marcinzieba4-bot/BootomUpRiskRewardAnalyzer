@@ -6089,6 +6089,24 @@
     "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-19-003629; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
    },
    {
+    "term": "Allegion",
+    "first_seen": "2013-06-28",
+    "approx": true,
+    "note": "a later name or business of the company listed as NYSE: IR in 2008-2009 (NOT 2008-2009): the security business spun off in 2013 (an 11-K; no hit before it); the earliest file date in EDGAR full-text search results for filings under CIK 1466258 (searched 2026-12-23), 0001445305-13-001567; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Frigoblock",
+    "first_seen": "2015-04-23",
+    "approx": true,
+    "note": "a later name or business of the company listed as NYSE: IR in 2008-2009 (NOT 2008-2009): a transport refrigeration business bought in 2015 (no hit before it); the earliest file date in EDGAR full-text search results for filings under CIK 1466258 (searched 2026-12-23), 0001466258-15-000180; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "CALMAC",
+    "first_seen": "2018-02-12",
+    "approx": true,
+    "note": "a later name or business of the company listed as NYSE: IR in 2008-2009 (NOT 2008-2009): an energy storage business (no hit before it); the earliest file date in EDGAR full-text search results for filings under CIK 1466258 (searched 2026-12-23), 0001466258-18-000063; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
     "term": "Beovu",
     "first_seen": "2019-10-08",
     "approx": true,

@@ -219,7 +219,7 @@ def build(as_of, facts, raw, spx, engine, out):
         fy_rev, fy_rev_label = last_rev * (1 + sum(g_) / 200), f"{fy_now} revenue guide, {gy['fy_growth_note']}" if gy else f"{fwd_label}, applied to the year"
     groups, groups_basis = h["groups"], h["groups_basis"]
     if gr and gr["trane_revenue_b"]:               # the bridge (display only): Trane's part of the year as guided, the rest split on the last full year's segments
-        groups = [["Air Conditioning Systems and Services", round(sum(g[1] for g in groups) * gr["trane_revenue_b"] / (fy_rev - gr["trane_revenue_b"]), 1), None], *groups]
+        groups = [["Trane", round(sum(g[1] for g in groups) * gr["trane_revenue_b"] / (fy_rev - gr["trane_revenue_b"]), 1), None], *groups]
         groups_basis += f", with Trane from its closing at ${gr['trane_revenue_b']}B of the ${fy_rev:.1f}B guided"
     bits = [f"EPS ${rng(*ge['eps_guide'])} ({ge['doc']}: {ge['eps_note']})" if ge else "no EPS guide in numbers",
             f"net revenues {pct_range(*gq['q_guide']['growth'])} in {next_q} ({gq['doc']}, {gq['q_guide']['basis']})" if gq else f"no growth stated for the whole company for {next_q}"]
