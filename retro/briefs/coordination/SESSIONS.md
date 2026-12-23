@@ -5,7 +5,7 @@
 | DE | 2008-2009 | session_01XUZFMirxU7d6wkHeXyeDuD | 2026-12-23 21:55 | checked and merged (105) |
 | DE | 2010-2013 | session_01XUZFMm7561GeQvyGfHFxje | 2026-12-23 22:22 | running |
 | UBER | 2008-2026 | session_01XUZFMjHhFKxWDY4VRgaeSA | 2026-12-23 21:55 | checked and merged (46 built, 944 refused); complete |
-| DSV | 2008-2009 | session_01XUZFMn7Z8ez91i1krYFYzP | 2026-12-23 21:55 | running |
+| DSV | 2008-2009 | session_01XUZFMn7Z8ez91i1krYFYzP | 2026-12-23 21:55 | first DONE a4d84f6fe checked (101 built, 4 refused), NOT merged: net profit outlooks as EPS guides to be settled; source question with the owner |
 | FER | 2008-2013 (branch claude/fer-retro-2008-2009) | session_01XUZFMhksKimxDBbRYd4RoA | 2026-12-23 21:55 | checked and merged (0 of 314 dates; gate only) |
 | FER | 2014-2017 | session_01XUZFMhsFo6UCrspm8KB18P | 2026-12-23 22:20 | running |
 | EMR | 2008-2009 | session_01XUZFMksNpiHKH9aMFMV7PM | 2026-12-23 21:55 | checked and merged (105) |
@@ -38,3 +38,5 @@
 - 2026-12-23, FER 2014-2017 (interim note): FY2013 fails the mirror test too (EUR 382M against 345M); FY2014 EUR 0.55 is ordinary. First date 2015-02-27; 60 dates refused before it.
 - 2026-12-23, DE 2010-2013: found that Deere's slides print full-year EPS without one-offs for FY2006 ($6.47, $3.235 after the split) and FY2009 ($2.84). Told to correct the
   105 models of 2008-2009 in its own branch as one commit (ACN rule, a fact correction; 0 classes and 0 tiers move by its count). chk.sh must expect changed earlier models.
+- 2026-12-23, DSV: a net profit outlook in kroner is an EPS guide too (KMI, IBE, DE). Sent back to list and apply them. No 2010-2013 session until the owner has answered the
+  source question or other hosts for the 2010-2015 reports are found: later ids would need the closed list again.
