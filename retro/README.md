@@ -83353,6 +83353,7 @@ python3 retro/generators/slb/controls_slb.py              # 28 controls: 0 chang
 python3 retro/generators/slb/sens_slb.py SCRATCH          # the calls below, classified offline
 for c in 2008-01-04 2008-01-18 2008-02-13 2008-04-18 2008-07-18 2008-10-17 2008-12-03 2009-01-23 2009-02-11 2009-04-24 2009-07-24 2009-10-23 \
          2010-01-01; do python3 retro/tools/firewall.py $c SLB; done   # one at a time
+# after the lines above are committed: 'retro_tool.py outcome' on the same folders, 'series SLB', findings_tables.py (labels: staging/retrospective/SLB/FINDINGS.md)
 ```
 
 **Filings read** (CIK 87347; sources `SL1`-`SL25`). The five-year tables, income statements, segment notes, price tables and the quoted sentences of the
