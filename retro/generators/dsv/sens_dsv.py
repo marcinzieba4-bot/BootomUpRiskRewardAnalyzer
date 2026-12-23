@@ -103,10 +103,19 @@ g_ = copy.deepcopy(facts0)
 g_["np_guides"] = []
 V["the last full year's EPS stands throughout (the first build)"] = (g_, engine0, B)
 g_ = copy.deepcopy(facts0)
-SH = {"2009-07-31": 201.936, "2009-10-30": 200.078}      # the period's diluted average shares of each report
-g_["np_guides"] += [{"fy": 2009, "published": n["published"], "source": n["source"], "doc": "unsplit", "total_m": n["total_m"], "shareholders_m": n["total_m"], "shares_m": SH[n["published"]],
-                     "eps": round(n["total_m"] / SH[n["published"]], 3)} for n in facts0["np_unsplit"]]
-V["the 2009 outlooks before minority interests used too (400M, 300M)"] = (g_, engine0, B)
+for n in g_["np_guides"]:
+    if not n["shareholders_m"]:
+        n.update(shareholders_m=round(n["total_m"] * 493 / 500, 1))
+        n["eps"] = round(n["shareholders_m"] / n["shares_m"], 3)
+V["the 2009 budget's minority share (7M of 500M) deducted from the 400M and 300M"] = (g_, engine0, B)
+g_ = copy.deepcopy(facts0)
+for n in g_["np_guides"]:
+    if n["total_m"] == 300:
+        n.update(shares_m=200.078, eps=round(300 / 200.078, 3))
+V["the nine-month report's period shares (200.078M) in place of the quarter's"] = (g_, engine0, B)
+g_ = copy.deepcopy(facts0)
+g_["np_guides"] = [n for n in g_["np_guides"] if n["shareholders_m"]]
+V["the 400M and 300M left out, their minority share not being printed (the second build)"] = (g_, engine0, B)
 g_ = copy.deepcopy(facts0)
 g_["np_guides"] = [n for n in g_["np_guides"] if n["fy"] != 2007]
 V["the 2007 net profit budget ended by the raised outlook of October 2007"] = (g_, engine0, B)

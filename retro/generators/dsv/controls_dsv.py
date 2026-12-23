@@ -74,6 +74,12 @@ def outlook(g):
         q["pct"] = B.growth((q["budget_m"], q["year_ago_m"]))
 
 
+def profit(n):
+    k = "shareholders_m" if n["shareholders_m"] else "total_m"
+    n[k] += 100
+    n["eps"] = round(n[k] / n["shares_m"], 3)
+
+
 inside = lambda x: a.frm <= x["published"] <= a.to
 cs = []
 for i, p in enumerate(facts0["prints"]):
@@ -92,8 +98,7 @@ for i, g in enumerate(facts0["guides"]):
                    lambda f, i=i: f["guides"][i].update(words="CONTROL", doc="CONTROL")))
 for i, n in enumerate(facts0["np_guides"]):
     if inside(n):
-        cs.append((f"FY{n['fy']} net profit outlook ({n['doc']}), +100", n["published"], lambda f, i=i: f["np_guides"][i].update(
-            shareholders_m=f["np_guides"][i]["shareholders_m"] + 100, eps=round((f["np_guides"][i]["shareholders_m"] + 100) / f["np_guides"][i]["shares_m"], 3))))
+        cs.append((f"FY{n['fy']} net profit outlook ({n['doc']}), +100", n["published"], lambda f, i=i: profit(f["np_guides"][i])))
 for i, n in enumerate(facts0["np_ends"]):
     cs.append((f"FY{n['fy']} net profit outlook's end of {n['published']}, left out", n["published"], lambda f, i=i: f["np_ends"].pop(i)))
 for i, x in enumerate(facts0["notes"]):

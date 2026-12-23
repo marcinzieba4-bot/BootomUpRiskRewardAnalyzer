@@ -14,54 +14,54 @@
   "evidence": []
  },
  "classification": {
-  "quality_class": "CYCLICAL, RISK PRICED IN",
-  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
-  "quality_color": "#f0b429",
-  "quality_tone": "amber",
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
-  "price_state": "CHEAP",
-  "quality_note": "'eksponeret over for aktivitetsudviklingen i samfundet' (exposed to the level of activity in society, Annual Report 2008's first risk factor); no disruption theme in the registry is live for a freight forwarder on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.08x; -3% to EPP floor; model-vs-market gap +0.99; conservative 2yr +67%.",
+  "price_state": "RICH",
+  "quality_note": "'eksponeret over for aktivitetsudviklingen i samfundet' (exposed to the level of activity in society, Annual Report 2008's first risk factor); no disruption theme in the registry is live for a freight forwarder on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; Ratio B 7.14x; +129% to EPP floor; model-vs-market gap -1.82; conservative 2yr -44%.",
   "theme": null
  },
- "legacy_signal_short": "BUY",
- "legacy_signal": "◉ BUY",
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": 0.08,
-  "ratio_b_fmt": "0.08x",
-  "epp": 79.2,
-  "epp_gap_pct": -2.8,
-  "epp_adj": 0.2,
+  "ratio_b": 7.14,
+  "ratio_b_fmt": "7.14x",
+  "epp": 33.68,
+  "epp_gap_pct": 128.6,
+  "epp_adj": -0.2,
   "proxy_composite": 2.0,
-  "sca": 0.15,
-  "adj_composite": 2.35,
-  "market_composite": 1.36,
-  "adj_gap": 0.99,
-  "valuation": "UNDERVALUED",
-  "cons_return_2yr": 66.9,
+  "sca": -0.1,
+  "adj_composite": 1.7,
+  "market_composite": 3.52,
+  "adj_gap": -1.82,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -44.3,
   "scenarios": {
    "BEAR": {
-    "eps": 6.6,
-    "pe": 9.5,
-    "price": 63,
+    "eps": 1.98,
+    "pe": 13.8,
+    "price": 27,
     "desc": "EPS +0.0%/yr (worst year FY05-FY08, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 7.42,
-    "pe": 18.6,
-    "price": 138,
+    "eps": 2.23,
+    "pe": 20.6,
+    "price": 46,
     "desc": "EPS +6.0%/yr (FY09 revenue outlook + margin + buyback); P/E at its 4.6-yr median"
    },
    "BULL": {
-    "eps": 10.88,
-    "pe": 23.2,
-    "price": 252,
+    "eps": 3.26,
+    "pe": 25.7,
+    "price": 84,
     "desc": "EPS +28.4%/yr (FY05-FY08 CAGR, at least BASE); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 12.81,
-    "pe": 28.2,
-    "price": 361,
+    "eps": 3.85,
+    "pe": 30.6,
+    "price": 118,
     "desc": "EPS +39.3%/yr (best 2-yr run FY05-FY08, at least BULL); P/E at its 90th pct"
    }
   }
@@ -69,89 +69,89 @@
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 0.08,
-   "epp_gap_pct": -2.8,
-   "adj_gap": 0.99,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 66.9,
-   "price_state": "CHEAP"
+   "ratio_b": 7.14,
+   "epp_gap_pct": 128.6,
+   "adj_gap": -1.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": -0.07,
-   "epp_gap_pct": -2.8,
-   "adj_gap": 1.13,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 66.9,
-   "price_state": "CHEAP"
+   "ratio_b": 2.0,
+   "epp_gap_pct": 128.6,
+   "adj_gap": -1.29,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 0.18,
-   "epp_gap_pct": -2.8,
-   "adj_gap": 0.7,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 66.9,
-   "price_state": "CHEAP"
+   "ratio_b": Infinity,
+   "epp_gap_pct": 128.6,
+   "adj_gap": -2.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS +1.5pp/yr",
-   "ratio_b": 0.07,
-   "epp_gap_pct": -2.8,
-   "adj_gap": 1.02,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 66.9,
-   "price_state": "CHEAP"
+   "ratio_b": 5.44,
+   "epp_gap_pct": 128.6,
+   "adj_gap": -1.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS -1.5pp/yr",
-   "ratio_b": 0.1,
-   "epp_gap_pct": -2.8,
-   "adj_gap": 0.95,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 66.9,
-   "price_state": "CHEAP"
+   "ratio_b": 12.5,
+   "epp_gap_pct": 128.6,
+   "adj_gap": -1.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 0.08,
-   "epp_gap_pct": -2.8,
-   "adj_gap": 1.29,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 66.9,
-   "price_state": "CHEAP"
+   "ratio_b": 7.14,
+   "epp_gap_pct": 128.6,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.3,
+   "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 0.08,
-   "epp_gap_pct": -22.2,
-   "adj_gap": 0.99,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 66.9,
-   "price_state": "CHEAP"
+   "ratio_b": 7.14,
+   "epp_gap_pct": 94.3,
+   "adj_gap": -1.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.3,
+   "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 0.08,
-   "epp_gap_pct": -2.8,
-   "adj_gap": 1.11,
-   "verdict": "UNDERVALUED",
-   "legacy_tier": "BUY",
-   "cons_return_2yr": 66.9,
-   "price_state": "CHEAP"
+   "ratio_b": 7.14,
+   "epp_gap_pct": 128.6,
+   "adj_gap": -1.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -44.3,
+   "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
-  "CHEAP"
+  "RICH"
  ],
- "summary": "DSV (retrospective, 2009-08-07) ◉ BUY — Ratio B 0.08x (18.2% downside to Bear DKK 63 / +227.3% upside to Bull DKK 252) | Adj composite 2.35 vs market 1.36: gap +0.99 [UNDERVALUED] | -3% above the EPP floor DKK 79 (12x FY09E DKK 6.60) | Conservative 2-yr case: +66.9% total (+33.5%/yr) | At 11.7x FY09E the 15% hurdle price DKK 102 sits at or below the BASE case; revenue +4.6% in the first half of 2009, forward revenues +1.5% (FY09 revenue outlook); no disruption theme has dated evidence.",
+ "summary": "DSV (retrospective, 2009-08-07) ✕ AVOID — Ratio B 7.14x (64.9% downside to Bear DKK 27 / +9.1% upside to Bull DKK 84) | Adj composite 1.70 vs market 3.52: gap -1.82 [OVERVALUED] | +129% above the EPP floor DKK 34 (17x FY09E DKK 1.98) | Conservative 2-yr case: -44.3% total (-22.2%/yr) | At 38.9x FY09E the 15% hurdle price DKK 102 sits above the BULL case; revenue +4.6% in the first half of 2009, forward revenues +1.5% (FY09 revenue outlook); no disruption theme has dated evidence.",
  "sources": [
   {
    "id": "DV14",

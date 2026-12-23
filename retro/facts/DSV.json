@@ -1172,7 +1172,7 @@
    ],
    "quarter": null,
    "margin": null,
-   "words": "revenue DKK 38,000M and profit before special items DKK 1,750M, both lowered; net profit DKK 400M before minority interests (fills no field)",
+   "words": "revenue DKK 38,000M and profit before special items DKK 1,750M, both lowered; net profit DKK 400M (minority interests in, their share not printed)",
    "margin_words": null
   },
   {
@@ -1191,7 +1191,7 @@
    ],
    "quarter": null,
    "margin": null,
-   "words": "revenue DKK 36,000-36,500M, lowered; profit before special items DKK 1,750M maintained; net profit DKK 300M before minority interests (fills no field)",
+   "words": "revenue DKK 36,000-36,500M, lowered; profit before special items DKK 1,750M maintained; net profit DKK 300M (minority interests in, their share not printed)",
    "margin_words": null
   }
  ],
@@ -1225,6 +1225,26 @@
    "shareholders_m": 493,
    "shares_m": 184.955,
    "eps": 2.666
+  },
+  {
+   "fy": 2009,
+   "published": "2009-07-31",
+   "source": "DV16",
+   "doc": "DSV half-year report 2009",
+   "total_m": 400,
+   "shareholders_m": null,
+   "shares_m": 201.936,
+   "eps": 1.981
+  },
+  {
+   "fy": 2009,
+   "published": "2009-10-30",
+   "source": "DV17",
+   "doc": "DSV nine-month report 2009",
+   "total_m": 300,
+   "shareholders_m": null,
+   "shares_m": 212.237,
+   "eps": 1.414
   }
  ],
  "np_ends": [
@@ -1239,22 +1259,6 @@
    "published": "2009-04-29",
    "source": "DV15",
    "why": "the first-quarter report withdrew the budget's other details"
-  }
- ],
- "np_unsplit": [
-  {
-   "fy": 2009,
-   "published": "2009-07-31",
-   "source": "DV16",
-   "total_m": 400,
-   "why": "before minority interests, whose share is not printed: fills no field"
-  },
-  {
-   "fy": 2009,
-   "published": "2009-10-30",
-   "source": "DV17",
-   "total_m": 300,
-   "why": "before minority interests, whose share is not printed: fills no field"
   }
  ],
  "dividends": [],

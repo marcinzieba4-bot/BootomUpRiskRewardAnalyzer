@@ -84,10 +84,10 @@ PIT_PROFILE = {
 CURRENT_PRICE   = 75.50   # DKK, NASDAQ OMX Copenhagen close 2009-08-21, as traded
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
-PE_PCTL         = {'p5': 8.4, 'p10': 9.5, 'p25': 14.0, 'median': 18.5, 'p75': 23.1, 'p90': 28.1, 'max': 32.3}   # current-FY P/E over the window below
-PE_NOW_PCTL     = 18    # share of those daily P/Es at or below the AS_OF one
+PE_PCTL         = {'p5': 11.4, 'p10': 13.8, 'p25': 15.9, 'median': 20.6, 'p75': 26.2, 'p90': 31.0, 'max': 39.1}   # current-FY P/E over the window below
+PE_NOW_PCTL     = 100    # share of those daily P/Es at or below the AS_OF one
 WINDOW_LABEL    = '4.6-yr'   # P/E window: 2005-01-03 .. AS_OF
-YEARLY_MIN_PE   = [('2005', 12.1, '2005-01-03'), ('2006', 22.6, '2006-01-10'), ('2007', 17.0, '2007-03-05'), ('2008', 7.9, '2008-11-21'), ('2009', 5.6, '2009-03-09')]   # (calendar year, lowest P/E, date)
+YEARLY_MIN_PE   = [('2005', 12.1, '2005-01-03'), ('2006', 22.6, '2006-01-10'), ('2007', 17.0, '2007-03-05'), ('2008', 7.9, '2008-11-21'), ('2009', 18.7, '2009-03-09')]   # (calendar year, lowest P/E, date)
 VOL_ANNUAL_PCT  = 0.673   # 1-yr realized, daily log returns
 VOL_BETA        = 0.59    # 1-yr beta vs S&P 500
 VOL_52W_LOW     = 35.40
@@ -110,11 +110,11 @@ MARGIN_SIGNAL_NAME = 'Margin before special items'
 # ── FACTS: latest print (DV16, published 2009-07-31) and FY09 guide ──
 LATEST          = {'quarter': 'Q2 2009', 'release': 'Jul 31, half-year report', 'span': 'first half of 2009', 'period': 'H1 2009', 'sales_b': 18.267, 'sales_pct': 4.6, 'op_margin': 4.4, 'op_margin_bp': -79.6, 'gross_margin': 25.04, 'gross_margin_bp': 401.2, 'road_pct': -36.1, 'airsea_pct': 17.5}
 PREV_SALES      = (10.9, 'first quarter of 2009')   # revenue growth in the report before
-EPP_TODAY_EPS   = 6.6   # FY2009E: no outlook in force for the shareholders' reported profit, FY08's DKK 6.60 stands
-EPS_LABEL       = "FY2009E: no outlook in force for the shareholders' reported profit, FY08's DKK 6.60 stands"
+EPP_TODAY_EPS   = 1.981   # FY2009E: net profit outlook DKK 400M (minority interests in) / 201.9M diluted shares (DSV half-year report 2009)
+EPS_LABEL       = 'FY2009E: net profit outlook DKK 400M (minority interests in) / 201.9M diluted shares (DSV half-year report 2009)'
 FWD_GUIDE       = (1.5, 1.5)   # FY09 revenue outlook DKK 38,000M against DKK 37,435M (DSV half-year report 2009)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'FY09 revenue outlook', 'FY09', 'FY09 revenue outlook'
-GUIDE_TEXT      = 'FY09 outlook (DSV half-year report 2009): revenue DKK 38,000M and profit before special items DKK 1,750M, both lowered; net profit DKK 400M before minority interests (fills no field)'
+GUIDE_TEXT      = 'FY09 outlook (DSV half-year report 2009): revenue DKK 38,000M and profit before special items DKK 1,750M, both lowered; net profit DKK 400M (minority interests in, their share not printed)'
 MARGIN_GUIDED   = False   # False: the outlook in force states no margin, so no guided step; the signal uses the latest report's change
 FY_MARGIN_BASE  = 5.2
 FY_REVENUE_B    = 38.00
@@ -133,7 +133,7 @@ THEME_SIGNAL_NAME    = 'Disruption theme: none live'
 THEME_SIGNAL_TRIGGER = 'No live disruption theme'
 THEME_SUMMARY        = 'no disruption theme has dated evidence'
 KEY_TRIGGER_TAIL     = 'Falling volumes and freight rates drive the decline; the bear needs them to\n  outrun the vehicles and capacity DSV can hand back.'
-CATALYST_3      = '(3) The FY09 outlook: revenue DKK 38,000M and profit before special items DKK 1,750M, both lowered; net profit DKK 400M before minority interests (fills no field) (DSV half-year report 2009)'
+CATALYST_3      = '(3) The FY09 outlook: revenue DKK 38,000M and profit before special items DKK 1,750M, both lowered; net profit DKK 400M (minority interests in, their share not printed) (DSV half-year report 2009)'
 CATALYST_4      = "(4) The divisions — profit before special items Road -36.1%, Air & Sea +17.5% in H1 2009: Europe's road freight against world trade"
 
 # ═════════════════════════════════════════════════════════════════════════════
