@@ -91186,7 +91186,8 @@ PART=0/4 python3 retro/generators/rho/sens_rho_2010.py SCRATCH        # the call
 
 **Checks.** Verbatim 252/252; point-in-time validation passes on all 209 dates (its only warning is the year 2012 in the programme's plan of November 2010); 94 controls, 92 change dates on or after their publication, 2 inert (the CLOUD readings of 2009 and 2010,
 replaced before the theme went live), 0 change an earlier date; leak scan 0 hits in 41,505 pairs (positive control 209 of 209); forward references 1, that same plan; self-text scan 6 misses, all read: five of 2008-2009 and "Core EPS CHF". Models of each vintage were read by eye.
-**Firewall:** run after the models and this section are committed; the result is added here.
+**Firewall** (after the models and this section were committed, before any outcome): 0 files changed and no planted text at all 25 cutoffs: 2010-01-01, the 22 source dates of the range, 2012-10-30 and 2014-01-01 (79 to 288 models). A print planted on
+2013-06-03 reaches the model of 2013-06-07 and not that of 2013-05-31, and one whose source is dated after AS_OF is refused.
 
 **Judgement calls that could carry hindsight.** Each follows an existing rule and was made before any outcome:
 - the full ten-year window, which keeps the high multiples of 2001-2004 (100 classes against five years);
