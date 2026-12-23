@@ -4805,6 +4805,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   company's figures; no year excluded, ten usable years at every vintage); the write-downs of 2019 and 2020 enter with the releases that book them; dividend $0.125 a quarter from 2020-04-17; the four Divisions from 2021-01-22;
   businesses sold (OneStim, Sensia) stay in growth as published (0 classes); no guide in numbers ("flat sequential revenue" of 2020-07-24 is words: 3); the Q1 2018 table's "8.38" is a misprint of $0.38; no theme in scope, EV and CRYPTO included.
   38 CHEAP, 56 FAIR, 115 RICH; the four loss years left out move 120, a five-year window 75, the last four quarters' EPS 51, 2020 alone left out 28.
+  2022-2026 (259 more dates, 2022-01-07 to 2026-12-18, none refused; `gen_slb_2022.py`; retro/README.md, "SLB 2022-2026"): EPS before charges $1.28, $2.18, $2.98, $3.41 and $2.93; 10-Ks without the five-year table (each gives three years);
+  no guide sets a field ("at least $27 billion" of 2022-07-22 is a bound: 6 classes); dividend increases count from the board's approval; the Aker subsea business (Q4 2023) and ChampionX (Q3 2025) stay in growth as published (0 classes);
+  Digital reported apart from Q3 2025; SLB Limited from 2025-10-08 (`company_names`); no theme in scope, GENAI and GLP1 included. 210 CHEAP, 34 FAIR, 15 RICH (the last date, 2026-12-18, is CHEAP and BUY): the ten-year window still holds
+  2016-2021 at depressed EPS, so the four loss years left out move 88, a five-year window 85, 2016 alone 71, GAAP EPS 51, the last four quarters' EPS 42.
 <!-- SLB notes end -->
 <!-- DVN notes start -->
   DVN (in progress)
