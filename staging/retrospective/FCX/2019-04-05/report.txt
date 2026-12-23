@@ -1,0 +1,159 @@
+
+════════════════════════════════════════════════════════════════════════
+  FCX  ·  Freeport-McMoRan Inc.  ·  $13.33  ·  RETROSPECTIVE as of 2019-04-05
+  Signal: ◐ WATCHLIST   Ratio B: 1.14x   Adj gap: -0.71  [OVERVALUED]
+  Point-in-time: 17 sources, latest published 2019-04-05; latest print Q4 2018 (Feb 7)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenue, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2019E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Copper concentrate            $  4.52  $ 4.52  $ 4.74    +0.00    +0.22
+    +10.3% revenue in FY18
+  Copper cathode                $  3.19  $ 3.19  $ 3.35    +0.00    +0.16
+    +16.1% revenue in FY18
+  Rod and other refined copper  $  1.75  $ 1.75  $ 1.84    +0.00    +0.09
+    +0.4% revenue in FY18
+  Purchased copper              $  0.77  $ 0.77  $ 0.81    +0.00    +0.04
+    +33.5% revenue in FY18
+  Gold                          $  2.36  $ 2.36  $ 2.48    +0.00    +0.12
+    +52.0% revenue in FY18
+  Molybdenum                    $  0.87  $ 0.87  $ 0.91    +0.00    +0.04
+    +32.8% revenue in FY18
+  Other, less charges, duties   $  0.15  $ 0.15  $ 0.16    +0.00    +0.01
+    -74.8% revenue in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 13.61  $13.61  $14.29    +0.00    +0.68
+  FY2019E = FY18 $18.628B × (1 − 26.9%: the Q4 2018 revenue growth (no revenue guide), YoY, applied to the year (no FY19 revenue guide)); split pro rata to FY18 revenues by product (FY2018 10-K, copper and gold gross of treatment charges, royalties and export duties, which are netted in the last line with the embedded derivatives)
+  Q4 2018 (Feb 7): revenue $3.684B -26.9% YoY; copper sold -22.8%; unit net cash cost 154¢ a pound of copper (+51¢);
+  pre-tax margin -4.91% (-3119.8bp); EPS $0.33 vs $0.70 (-52.9%)
+  Revenue: revenues $3,684M vs $5,041M a year earlier; copper sold from the mines 785M pounds vs 1,017M, gold 266K ounces vs 593K; consolidated unit net cash cost $1.54 a pound of copper vs $1.03; GAAP diluted EPS from continuing operations $0.33 vs $0.70, as revised by the 8-K/A of 2019-02-07 ($0.09 in the release): 'The adjustment to PT-FI's deferred tax liability increased fourth-quarter net income by $345 million and resulted in net income attributable to common stock totaling $485 million ($0.33 per share) in fourth-quarter 2018 and $2.6 billion ($1.78 per share) for the year 2018.'; diluted shares 1,457M; shown only: the company says 'adjusted net income attributable to common stock totaled $161 million, $0.11 per share' for the quarter
+  FY19 outlook (Q4 2018 release, 2019-01-24, display only): 'Consolidated sales for the year 2019, which reflects a transition year, are expected to approximate 3.3 billion pounds of copper, 0.8 million ounces of gold and 94 million pounds of molybdenum, including 0.8 billion pounds of copper, 255 thousand ounces of gold and 24 million pounds of molybdenum in first-quarter 2019.' — a volume outlook, no input of method r2 (the XOM production rule); BASE takes Q4 2018 revenue growth; PT Freeport Indonesia ownership completed, in the figures as published (PT-FI stays consolidated): 'PT Inalum and the provincial/regional government’s share ownership of PT-FI approximates 51.2 percent of PT-FI and FCX's share ownership approximates 48.8 percent.'
+
+  FY2019E EPS check:  $13.610B × 20.9% pre-tax × (1−25.5%) ÷ 1.457B  =  $1.45  (FY2019E: no EPS guide in numbers, FY18's $1.79 (GAAP) stands)
+  FY2021E BEAR check: $13.610B × 20.9% ÷ 1.600B  =  $1.32  (scenario $0.75)
+  FY2021E BULL check: $14.290B × 21.3% ÷ 1.600B  =  $1.42  (scenario $1.60)
+  Every 1pp of pre-tax margin ≈ $0.070 EPS ≈ $0.77/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Copper sales volume                   -48.0%   ≥-23.0%     ≥1.0%    ≥47.0%    -22.8%  ◦ BASE  ██░░
+  Unit net cash cost per lb            +106.0¢    ≤53.0¢     ≤0.0¢   ≤-33.0¢    +51.0¢  ◦ BASE  ██░░
+  Revenue growth                        -30.0%   ≥-12.0%     ≥6.0%    ≥76.0%    -26.9%  ⚠ BEAR  █░░░
+  EPS growth                           -135.0%   ≥-57.0%    ≥20.0%   ≥449.0%    -52.9%  ◦ BASE  ██░░
+  Pre-tax margin change               -1090.0bp  ≥-560.0bp  ≥-20.0bp  ≥2450.0bp  -3119.8bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.70 / 4.00
+  Market composite:   2.56 / 4.00  (back-solved from $13.33 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 1.85  →  Gap -0.71  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 copper sold 3,811M pounds (+3.0%), unit net cash cost 107¢ a pound (-12¢) (FY2018 10-K; the unit cost from the Q4 2018 release); Q4 154¢ (+51¢ YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 7.4x FY19E vs a 11.0x 10-yr ex-FY14 ex-FY15 ex-FY16 median (11th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q4 2018 revenue growth (no revenue guide) -26.9% vs a 3.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and cash equivalents $4.217B, consolidated debt totaled $11.1 billion (Q4 2018), FY18 free cash flow $1.892B (operating cash flow $3,863M less capital expenditures $1,971M (FY2018 10-K)), dividend $0.20 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Copper sales volume                   -22.8%    -48.0%  -25.2%  Grades, mine sequencing and curtailments
+  Unit net cash cost per lb             +51.0¢   +106.0¢  +55.0¢  Energy, acid and lost by-product credits
+  Revenue growth                        -26.9%    -30.0%   -3.1%  Copper, gold and molybdenum prices fall
+  EPS growth                            -52.9%   -135.0%  -82.1%  Write-downs and costs outrun metal pr…
+  Pre-tax margin change               -3119.8bp  -1090.0bp  +2029.8bp  Costs and charges outrun metal prices
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$7.55  (model)  /  $5.55 (defined)
+  Bear probability (proxy model):  36.7%
+
+  KEY TRIGGER: copper sold went from +12.0% (Q3 2018) to -22.8% YoY (Q4 2018), revenue -26.9%;
+  the bear case needs unit costs (+51¢ a pound now) rising faster than the metal
+  price, with the pre-tax margin (-3119.8bp now) giving way. A copper miner's downturn shows up in the metal price first;
+  the bear needs prices to stop covering costs, debt and capital spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.79  (FY2019E: no EPS guide in numbers, FY18's $1.79 (GAAP) stands)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2009 6.5x, 2010 6.4x, 2011 6.6x, 2012 10.5x, 2013 11.0x, 2017 9.3x, 2018 5.5x, 2019 5.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $10.74/share
+  Current $13.33 vs Updated EPP $10.74:  +24%  moderate distance to floor
+  Bear $5.55 vs Updated EPP $10.74:  -48%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Copper sales volume                          -23.0       -0.2   BASE floor (vs -23 now)
+  Unit net cash cost per lb                     53.0       +2.0   BASE floor (vs +51 now)
+  Revenue growth                               -12.0      +14.9   BASE floor (vs -27 now)
+  EPS growth                                   -57.0       -4.1   BASE floor (vs -53 now)
+  Pre-tax margin change                       -560.0    +2559.8   BASE floor (vs -3120 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.79 × (1+0.0%)² = $1.79
+  At 11x P/E (conservative):  $19.69/share
+  + Cumul. dividends (2yr):  +$0.41/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $19.69  (▲6.36 from $13.33)
+  Conservative total return:  +51% over 2yr  = +25%/yr
+
+  At 7.4x the multiple is already near its 11x median, so the conservative
+  case is a growth question: breakeven at 11x needs FY2021E EPS of $1.17,
+  i.e. -19.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $9.60  –  $19.70  (at 37th pct of range)
+  Annual dividend:      $0.20/share  (yield 1.5%)
+  Realized vol:         46% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.61
+  1-sigma range (1yr):  $7.16  –  $19.50  ($13.33 ± 46%)
+  2-sigma range (1yr):  $0.99  –  $25.67
+  ────────────────────────────────────────────────────────────
+  Bear $5.55 requires:  ~1.3σ price move  (within normal vol range)
+  A copper producer whose revenue follows metal prices: the stock is +36% off its December
+  low (52 weeks) while copper sold went from +12.0% (Q3 2018) to -22.8% YoY (Q4 2018), revenue -26.9%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.75    7.4x  $   5.55    36.7%      8.2%   +28.5pp  EPS -35.2%/yr (worst year FY09-FY18 ex-FY14 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        0.84   11.0x  $   9.24    47.2%     28.7%   +18.5pp  EPS -31.7%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY14 ex-FY15 ex-FY16 median
+  BULL        1.60   12.6x  $  20.16    13.5%     53.1%   -39.6pp  EPS -5.3%/yr (FY09-FY18 ex-FY14 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.77   13.8x  $  38.23     2.6%     10.0%    -7.5pp  EPS +24.5%/yr (best 2-yr run FY09-FY18 ex-FY14 ex-FY15 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $10.10  /  Market EV: $17.64  /  Current: $13.33
+  Conservative EV (2yr, ④): $19.69 + $0.41 divs = $20.10 total value
+  Downside (→ Bear $5.55): 58.4%   Upside (→ Bull $20.16): 51.2%   Ratio B 1.14x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $13.33 the market needs $17.63 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.56 against a model
+  read of 1.85: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.14x     +24%    -0.71  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.77x     +24%    -0.55  OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     1.93x     +24%    -0.96  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.02x     +24%    -0.66  OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.28x     +24%    -0.76  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.14x     +24%    -0.41  MODESTLY OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.14x     -17%    -0.51  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.14x     +24%    -0.58  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (late April) — revenue against the Q4 2018 revenue growth (no revenue guide): -26.9% YoY
+  (2) Unit costs — net cash cost +51¢ a pound of copper in Q4 2018: what must hold if the copper price does not
+  (3) The FY19 outlook — metal sales volumes, not revenue or EPS (Q4 2018 release): metal prices set revenue
+  (4) Volumes — copper sold -22.8% in Q4 2018 against revenue -26.9%: the gap is the price of metals and the gold and molybdenum volumes
+  (5) Capital structure at 7x — dividend reinstated at $0.20 a year after its suspension of December 2015
+  ◐ WATCHLIST  |  EPP floor $10.74  |  ADD below ~$7.85  |  TRIM above $20.16
+════════════════════════════════════════════════════════════════════════
+

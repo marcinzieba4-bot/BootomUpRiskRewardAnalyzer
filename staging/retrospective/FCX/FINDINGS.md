@@ -155,3 +155,54 @@ fall between 2015-08-07 and 2016-10-14: one episode, the collapse and recovery o
    Its score was not computed.
 4. **A CHEAP that changes class in a robustness variant was weaker again** (median -63.0% against +17.5%), as in 2010-2013.
 5. **BUY meant little:** 142 dates carried it, across returns from -42% to +407%.
+
+# FCX 2018-2021: findings (HINDSIGHT)
+
+**Everything here uses prices from after the as-of dates:** labels and hypotheses, never inputs to a fact sheet, a builder, a threshold or
+another ticker's models. Nothing in the build was changed after they were computed (2026-12-23). Tables:
+`retro/generators/fcx/findings_tables.py 2018,2019,2020,2021`; per date: `SERIES.md`.
+
+The 209 dates (2018-01-05 to 2021-12-31) were 132 RICH, 65 CHEAP and 12 FAIR. The call held on 64 of them: 41 of the CHEAP, 23 of the RICH, no FAIR.
+
+## Two-year total returns
+
+| Group | Dates | Median | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| all | 209 | +75.7% | -67.0% to +777.8% | 123 | 162 | +27.7% | 64 |
+| 2018 | 52 | -25.2% | -67.0% to +149.9% | 12 | 15 | -35.3% | 25 |
+| 2019 | 52 | +225.8% | +143.2% to +342.3% | 52 | 52 | +140.3% | 7 |
+| 2020 | 53 | +158.5% | +49.2% to +777.8% | 53 | 53 | +196.5% | 22 |
+| 2021 | 52 | +11.7% | -16.2% to +77.6% | 6 | 42 | +3.8% | 10 |
+| CHEAP | 65 | +88.4% | -46.8% to +777.8% | 38 | 41 | +18.6% | 41 |
+| FAIR | 12 | +143.2% | +51.1% to +328.2% | 12 | 12 | +120.9% | 0 |
+| RICH | 132 | +59.1% | -67.0% to +305.2% | 73 | 109 | +30.1% | 23 |
+| RICH, 2018 | 13 | -51.6% | -67.0% to -30.6% | 0 | 0 | -39.2% | 13 |
+| RICH, 2019 and 2020 | 67 | | +49.2% to +305.2% | 67 | 67 | | 0 |
+| RICH, 2021 | 52 | +11.7% | -16.2% to +77.6% | 6 | 42 | +3.8% | 10 |
+
+Over three years 160 dates cleared the hurdle and 181 beat SPY. The largest drawdown within two years was -72.9% (2018 dates) and -32.0% at best.
+The two-year price landed at or above the XBULL scenario on 132 dates, at BULL on 35, BASE on 16 and BEAR on 26.
+
+## By distance to the EPP floor, and by robustness
+
+| Group | Dates | Median 2-yr return | Range | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|---|
+| below the floor | 50 | +286.3% | +75.7% to +777.8% | 50 | 50 |
+| up to 30% above | 65 | +137.6% | +3.1% to +285.4% | 59 | 62 |
+| 30-100% above | 44 | -32.9% | -67.0% to +174.0% | 10 | 10 |
+| more than 100% above | 50 | +11.4% | -16.2% to +77.6% | 4 | 40 |
+| CHEAP, one class in all eight variants | 35 | +137.6% | -42.7% to +777.8% | 21 | 24 |
+| CHEAP, class changes in a variant | 30 | +78.9% | -46.8% to +342.9% | 17 | 17 |
+
+## Hypotheses, to be tested on other tickers and periods, never fitted here
+
+1. **RICH failed in 2019 and 2020.** All 67 dates cleared the hurdle. BASE carried the latest quarter's falling revenue forward for two years, just before
+   Grasberg's underground ramp-up and the copper price turned it. In 2014-2015 the same rule was right. A cyclical's last quarter is not a trend.
+2. **The distance to the floor beat the class again.** All 50 dates below the floor cleared the hurdle, whatever their class, and 59 of the 65 up
+   to 30% above it did. The order broke at the top: beyond 100% (2021, on trough earnings) was better than 30-100% (2018). It is now four ranges
+   of one stock, still a handful of independent episodes.
+3. **A trough anchor misreads the multiple as a peak anchor does, the other way.** 2021's 63-107x on $0.41 read as RICH throughout; the stock returned a
+   median +11.7% and beat SPY on 42 of 52 dates, while clearing the hurdle on 6. AVOID was wrong against the index, mostly right against 15% a year.
+4. **CHEAP on the back of a revenue jump was early.** The dates from 2018-04-25 to 2018-07-20 (+45.7% revenue growth) lost 13-47%.
+5. **BUY was the better label this time:** 58 dates, none with a loss, median +272.8%, against +13.9% for AVOID. In 2014-2017 it meant little.
+6. **One turning point drives it all.** The returns of 2019 and 2020 share the same two events, the fall of March 2020 and the copper rally after it.

@@ -32,6 +32,9 @@ other live theme, a distribution and an unencoded split until an encoding is dec
 2012-12-05 are text only ('deals') until a print reports them; from Q2 2013 they are in the figures as published (the Phelps Dodge rule);
 the disposals of 2014-2016 follow the same rule. The change of name of July 2014 ('company_names') applies from its effective date.
 FY2014, FY2015 and FY2016 are losses, excluded like FY2008, so FY2013's EPS stands from 2014 to 2017.
+From 2018 (FCX 2018-2021): FY2017, FY2018 and FY2020 are kept, FY2019 is a loss and a gap; a filing that revises a print's statements
+('corrects': the 8-K/A of 2019-02-07) replaces that print from its own date; a print whose year-ago EPS is $0.00 (Q4 2020) has no EPS
+growth (None, n/m, the F rule) and uses fcx0_engine.py.tmpl; EV and CRYPTO are read on each 10-K's own words ('theme_reads').
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
@@ -39,7 +42,7 @@ is the first trading day after the date the release counts from (EDGAR's accepta
 Output goes to staging/retrospective/FCX until the series is added to the archive (--out archive/retrospective/FCX).
 
 Usage
-  python3 retro/build_fcx.py --weekly 2008-01-01 2017-12-31
+  python3 retro/build_fcx.py --weekly 2008-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/FCX/<AS_OF>
 """
 import argparse
@@ -59,6 +62,7 @@ from build_unp import money  # noqa: E402
 
 FACTS = os.path.join(HERE, "facts", "FCX.json")
 ENGINE = os.path.join(HERE, "templates", "fcx_engine.py.tmpl")
+ENGINE0 = os.path.join(HERE, "templates", "fcx0_engine.py.tmpl")      # a print whose year-ago EPS is $0.00 (FCX 2018-2021)
 OUT = os.path.join(ROOT, "staging", "retrospective", "FCX")
 SYMBOL = "FCX"
 YAHOO_FACTORS = {"2011-02-02": 2.0}        # the 2-for-1 split of February 2011
@@ -117,11 +121,10 @@ def check_print(p):
     r = p["raw"]
     pct = lambda a, b: round((b / a - 1) * 100, 1) + 0.0
     g = lambda a, b: pct(a, b) if a > 0 else round((b - a) / abs(a) * 100 + 0.0, 1)   # over a year-ago loss's absolute value (CAT)
-    assert p["eps_q_prior"] != 0, (p["quarter"], "a year-ago EPS of zero needs its encoding first")
     m, m0 = r["pretax_m"] / r["rev_m"] * 100, r["pretax_prior_m"] / r["rev_prior_m"] * 100
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), "cu_pct": pct(r["cu_prior_mlb"], r["cu_mlb"]),
             "cost_chg": round(r["cost_c"] - r["cost_prior_c"] + 0.0, 1), "pretax_margin": round(m + 0.0, 2),
-            "pretax_margin_prior": round(m0 + 0.0, 2), "margin_bp": round((m - m0) * 100 + 0.0, 1), "eps_pct": g(p["eps_q_prior"], p["eps_q"])}
+            "pretax_margin_prior": round(m0 + 0.0, 2), "margin_bp": round((m - m0) * 100 + 0.0, 1), "eps_pct": g(p["eps_q_prior"], p["eps_q"]) if p["eps_q_prior"] != 0 else None}   # $0.00 a year ago: n/m
     for k, v in want.items():
         assert p[k] == v, (p["quarter"], k, p[k], v)
     a = p.get("fy_actual")                # a Q4 print ahead of its 10-K: its full year
@@ -189,6 +192,9 @@ def build(as_of, facts, raw, spx, engine, out):
         check_print(p)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     facts, split_ids = on_basis(copy.deepcopy(facts), as_of)
+    # a filing that revises a print's statements ('corrects', the revised print's source) replaces that print once public
+    revised = {p["corrects"] for p in facts["prints"] if p["published"] <= as_of and p.get("corrects")}
+    facts["prints"] = [p for p in facts["prints"] if p["source"] not in revised]
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -198,7 +204,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # encoding); a year without positive EPS enters as an excluded year
     for p in [p for p in facts["prints"] if p["published"] <= as_of and p.get("fy_actual")]:
         a = p["fy_actual"]
-        if a["fy"] in reported(h):                    # the 10-K vintage, once out, wins
+        if a["fy"] <= max(reported(h)):               # the 10-K vintage, once out, wins; a year older than its ten stays out (FCX 2018-2021)
             continue
         y = str(a["fy"])
         h = copy.deepcopy(h)
@@ -321,7 +327,9 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"], ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"], ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
         (as_of, "a live theme needs its scope reading for a copper miner first", live)
     why = h["why"]
     if len(live) > 2:                              # from ECOMMERCE's 2015-01-01: each live theme read on the vintage 10-K's own words (FCX 2014-2017)
@@ -361,10 +369,11 @@ def build(as_of, facts, raw, spx, engine, out):
         rt = same_day[-1].get("release_time", "")
         assert "before the open" in rt or f"after the close: counts from {as_of}" in rt, (as_of, same_day[-1]["quarter"],
                                                                                          "released on AS_OF, not before the open")
-        tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
+        tag = (f"(day the revised {same_day[-1]['quarter']} statements count from)" if same_day[-1].get("corrects") else
+               f"(day of the {same_day[-1]['quarter']} print, public before the open)")
 
     company = names[-1]["company"] if names else h["company"]
-    ids = (list(h["sources"]) + h.get("note_sources", []) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
+    ids = (list(h["sources"]) + h.get("note_sources", []) + [p["source"] for p in prints] + [p["corrects"] for p in prints if p.get("corrects")] + [public[i - 1]["source"]] + guide_ids
            + [dividend_src] + listing_ids + split_ids + ([names[-1]["source"]] if names and h["company"] != company else []))
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, FCX and S&P 500, truncated at AS_OF",
@@ -476,7 +485,11 @@ CATALYST_4      = {R(cat4)}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
-        fh.write(head + engine)
+        if latest["eps_pct"] is None:              # no EPS growth rate over a year-ago $0.00: the None-tolerant copy (the NEM nem3 encoding)
+            with open(ENGINE0, encoding="utf-8") as fe:
+                fh.write(head + fe.read())
+        else:
+            fh.write(head + engine)
     return tag, latest["quarter"], stage
 
 
