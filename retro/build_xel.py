@@ -2,7 +2,7 @@
 """
 Build XEL retrospective models from the dated fact sheet (retro/facts/XEL.json).
 
-Xcel Energy Inc., NYSE: XEL (CIK 72903): the holding company formed in 2000 by the merger of Northern States Power and New Century
+Xcel Energy Inc., NYSE: XEL, from 2018-01-02 Nasdaq: XEL (CIK 72903): the holding company formed in 2000 by the merger of Northern States Power and New Century
 Energies, with regulated electric and natural gas utilities (NSP-Minnesota, NSP-Wisconsin, Public Service Company of Colorado,
 Southwestern Public Service). Its consolidated figures and per-share data are read; the subsidiaries' own filings and securities are never
 used. The WEC sibling (the AEP and EIX builder for a utility holding company, with ETR's Q4 extension): the same frozen rules (retro
@@ -35,15 +35,34 @@ distribution and any later live theme until an encoding is decided.
 (XEL 2010-2013) The FY2009-FY2012 10-Ks are four more vintages; 2009, 2010 and 2012 are the company's ongoing EPS from the Q4 releases
 (every reconciling item a one-off: the COLI program's legal costs, settlement and IRS adjustments, the Medicare Part D write-off and its
 2012 restoration), 2011 GAAP (no item); a print's EPS is the release's ongoing figure where it reconciles both quarters, else GAAP.
+(XEL 2014-2017) The FY2013-FY2016 10-Ks are four more vintages (EPS on net income, no business discontinued); 2013 and 2015 are the
+company's ongoing EPS (the SPS FERC refund of earlier periods, the Monticello project loss), 2014 and 2016 GAAP; every earnings 8-K from
+the Q4 2013 release was accepted after the close and counts from the next trading day; ECOMMERCE, STREAMING and ENERGY_TRANSITION are
+read on each vintage's 10-K ('theme_reads'), all out of scope; the transfer of the listing to Nasdaq (effective 2018-01-02) is recorded.
+(XEL 2018-2021) The FY2017-FY2020 10-Ks are four more vintages, in whole millions of dollars and shares; 2017 is the company's ongoing
+EPS (the Tax Act's revaluation of deferred taxes), 2018-2020 GAAP, equal to the ongoing figure; the Q3 2019 release alone was accepted
+before the open; the releases' rounded dividends take the exact rate the last 10-K announced; EV (from 2020-01-01) and CRYPTO (from
+2020-10-21) are read on each vintage's 10-K too, out of scope; every model names Nasdaq, the engine's comment line included.
+(XEL 2022-2026) The FY2021-FY2025 10-Ks are five more vintages, their three years from the statement of income (Item 6 reserved); 2023,
+2024 and 2025 are the company's ongoing EPS (a jury verdict and a workforce reduction, an earlier outage's refunds, one wildfire's settled
+claims), 2021 and 2022 GAAP, equal to the ongoing figure; GENAI (from 2022-11-30) and GLP1 (from 2023-08-08) are read on each vintage's
+10-K too, out of scope; the Q3 2023 release, accepted after a Thursday's close, counts from the Friday and meets that day's close.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. Every earnings 8-K of 2007-2013 was accepted before the open, none on a Friday.
+is the first trading day after it. Every earnings 8-K of 2007-2013 was accepted before the open, none on a Friday; from the Q4 2013
+release (2014-01-29) to the Q3 2021 release every one but the Q3 2019 release (2019-10-24, before the open) was accepted after the close, so it
+counts from the next trading day (none a Friday). Every one of the Q4 2021 to Q3 2026 releases was accepted after the close too; the Q3
+2023 release alone counts from a Friday (2023-10-27), the week's last trading day, so that week's date is the day it counts from (the NKE
+and AVGO rule).
 
 Output goes to staging/retrospective/XEL until the series is added to the archive (--out archive/retrospective/XEL).
 
 Usage
   python3 retro/build_xel.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_xel.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_xel.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_xel.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_xel.py --weekly 2022-01-03 2026-12-18
   python3 retro/build_xel.py 2008-01-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/XEL/<AS_OF>
 """
@@ -80,6 +99,9 @@ RAW_KEYS = {"rev_k", "rev_prior_k", "oi_k", "oi_prior_k", "pti_k", "pti_prior_k"
             "dil_sh_k", "dps_q"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_gaap", "revenue_usd_b", "diluted_shares_m", "sales_growth", "normalization_note"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote", "display_only_from"}
+READ_THEMES = {"ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}   # (XEL 2014-2017) read on each vintage's 10-K ('theme_reads')
+READ_THEMES |= {"EV", "CRYPTO"}                                  # (XEL 2018-2021) read on the vintages in force while they are live
+READ_THEMES |= {"GENAI", "GLP1"}                                 # (XEL 2022-2026) from 2022-11-30 and 2023-08-08, read the same way
 
 
 def fiscal_year_end(n):
@@ -165,7 +187,11 @@ def num_lit(x, as_of):
     """repr(x), with a digit separator where a number reads as a calendar year after AS_OF's (2095.0 is written 2_095.0)."""
     t = repr(x)
     m = re.fullmatch(r"()((?:19|20)\d\d)(\.\d+)?", t) if isinstance(x, (int, float)) and not isinstance(x, bool) else None
-    return f"{m.group(1)}{m.group(2)[0]}_{m.group(2)[1:]}{m.group(3) or ''}" if m and m.group(2) > as_of[:4] else t
+    if m and m.group(2) > as_of[:4]:
+        return f"{m.group(1)}{m.group(2)[0]}_{m.group(2)[1:]}{m.group(3) or ''}"
+    # (XEL 2014-2017) a fraction whose digits read as a later year (3.2026 is written 3.202_6); the value is unchanged
+    d = re.fullmatch(r"(-?\d+\.\d*?)((?:19|20)\d\d)", t) if isinstance(x, float) else None
+    return f"{d.group(1)}{d.group(2)[:3]}_{d.group(2)[3]}" if d and d.group(2) > as_of[:4] else t
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -210,7 +236,7 @@ def build(as_of, facts, raw, spx, engine, out):
     h["extended"] = ""
     for p in prints:
         a = p.get("fy_actual")
-        if a and a["fy"] not in reported(h):
+        if a and a["fy"] > max(reported(h)):
             y = str(a["fy"])
             keep = lambda d: {k: v for k, v in d.items() if int(k) > a["fy"] - 10}
             h.update(fy_label=a["fy_label"], eps_normalized=keep({**h["eps_normalized"], y: a["eps_normalized"]}),
@@ -320,9 +346,15 @@ def build(as_of, facts, raw, spx, engine, out):
     # (XEL 2010-2013) CLOUD, live from 2012-10-30, is scoped to on-premise IT: out of scope for an electric and gas utility holding
     # company, and the vintage's 10-K is read for its words ('cloud_reading', asserted by the generator: no 'offshore', and every 'cloud'
     # is the city of St. Cloud, Minnesota); any later theme needs its reading first
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for XEL first",
-                                                                            live)
+    # (XEL 2014-2017) ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) are read on the vintage's own
+    # 10-K ('theme_reads', the WEC, D, AEP and ETR encoding; asserted by the generator: no e-commerce or streaming words, no reserves,
+    # mine or refinery of its own, the FY2015 10-K's gas reserves a proposal awaiting approval), all out of scope
+    later = [k for _, k, _ in live if k not in ("OFFSHORE", "CLOUD")]
+    assert [k for _, k, _ in live][:2] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]) and set(later) <= READ_THEMES, \
+        (as_of, "a live theme needs its scope reading for XEL first", live)
     assert len(live) == 1 or "cloud_reading" in h, (as_of, "CLOUD is live: the vintage's 10-K words must be read first")
+    assert not later or set(k for _, k, _ in live if k != "OFFSHORE") <= set(h.get("theme_reads", {})), \
+        (as_of, "the vintage needs its own reading of every live theme")
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for an electric and gas utility holding company on this date; none has dated evidence"
@@ -336,6 +368,12 @@ def build(as_of, facts, raw, spx, engine, out):
                       "; no live disruption theme's scope names an electric and gas utility ("
                       + "; ".join(f"{k} (live from {d}) is scoped to '{sc}'" for d, k, sc in live)
                       + f"), and {h['cloud_reading']}, so the watch list is empty")
+    if later:          # (XEL 2014-2017) every live theme with its registered scope and the vintage's own reading of its 10-K's words
+        reads = h["theme_reads"]
+        why = h["why"] + ("; no live disruption theme's scope names an electric and gas utility (OFFSHORE (live from "
+                          f"{live[0][0]}) is scoped to '{live[0][2]}', and the {h['fy_label']} vintage's 10-K contains no 'offshore'; "
+                          "read on that 10-K: " + "; ".join(f"{k} (live from {d}): {reads[k]}" for d, k, _ in live if k != "OFFSHORE")
+                          + "), so the watch list is empty")
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
             f"(3) The {fy_now} outlook — no usable EPS guide for the year in any filing public on this date: Xcel Energy guides EPS, not "
@@ -347,7 +385,10 @@ def build(as_of, facts, raw, spx, engine, out):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
-        assert "before the open" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
+        # (XEL 2022-2026) a release accepted after the previous day's close is public before AS_OF's open too (the NKE and AVGO Friday)
+        eve = re.match(r"accepted (\d{4}-\d\d-\d\d) \d\d:\d\d ET, after the close: counts from (\d{4}-\d\d-\d\d)$", rt)
+        assert "before the open" in rt or (eve and eve.group(1) < as_of == eve.group(2)), \
+            (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company = h["company"]
@@ -470,7 +511,9 @@ CATALYST_4      = {R(cat4)}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
-        fh.write(head + engine)
+        # (XEL 2018-2021) the engine's own comment names the exchange too: as listed on the day (the text as it is while NYSE)
+        assert engine.count("(NYSE: XEL)") == 1, "the engine's comment line"
+        fh.write(head + engine.replace("(NYSE: XEL)", f"({exchange}: {listed})"))
     return tag, latest["quarter"], stage
 
 
