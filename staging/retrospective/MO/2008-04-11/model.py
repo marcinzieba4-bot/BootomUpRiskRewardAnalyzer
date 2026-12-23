@@ -195,7 +195,7 @@ CATALYST_4      = "(4) Tobacco litigation — the FY2007 10-K: 'There is substan
 # MO (Altria Group, Inc., NYSE: MO) tobacco engine: a copy of pm_engine.py.tmpl (rules R1-R5, scoring, robustness and export the
 # same); the signals (PM USA's cigarette shipment volume, its revenues without excise taxes and its operating companies income, then
 # the company's revenues without excise taxes and its operating margin), their thresholds (rule T on the annual reports of fiscal
-# 1997-2006) and the report wording differ. Two spin-offs change what one share holds, so EPS_NORM and REVENUE_HIST above are
+# 1997-2006) and the report wording differ. A spin-off changes what one share holds, so EPS_NORM and REVENUE_HIST above are
 # like for like (each year's change measured inside one filing) and the P/E window pairs each day's price with the EPS of the same
 # businesses (EPS_BY_BASIS; retro/README.md, "MO"). No fact or threshold of another ticker is carried here.
 # ═════════════════════════════════════════════════════════════════════════════

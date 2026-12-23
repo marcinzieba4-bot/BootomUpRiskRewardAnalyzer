@@ -171,7 +171,7 @@ FY_MARGIN_BASE  = 35.83
 FY_REVENUE_B    = 37.0830
 FY_REVENUE_LABEL = 'no FY07 revenue guide in numbers: the Q3 2007 growth excluding excise taxes and currency on FY06 (display)'
 SHARES_DIL_B    = 2.117   # diluted shares, bn (Q3 2007)
-GROUPS          = [('U.S. tobacco', 18.474, 1.9), ('European Union', 23.752, -0.5), ('E. Europe, Mid. East, Africa', 9.972, 12.4), ('Asia', 10.142, 17.8), ('Latin America', 4.394, 11.6), ('Financial services', 0.317, -0.6)]
+GROUPS          = [('U.S. tobacco', 18.474, 1.9), ('European Union', 23.752, -0.5), ('Eastern Europe, Middle East and Africa', 9.972, 12.4), ('Asia', 10.142, 17.8), ('Latin America', 4.394, 11.6), ('Financial services', 0.317, -0.6)]
 GROUPS_BASIS    = 'FY06 net revenues including excise taxes, by segment (8-K of 2007-10-03)'
 NEXT_PRINT      = 'Q4 2007 results (late January 2008)'
 SHARE_GAIN_TEXT = 'Franchise: FY06 net revenues excl. excise +3.3% (with Philip Morris International, without Kraft Foods); Q3 PM USA volume -1.0%, its revenues excl. excise +3.2%'
@@ -195,7 +195,7 @@ CATALYST_4      = "(4) Tobacco litigation — the FY2006 10-K: 'There is substan
 # MO (Altria Group, Inc., NYSE: MO) tobacco engine: a copy of pm_engine.py.tmpl (rules R1-R5, scoring, robustness and export the
 # same); the signals (PM USA's cigarette shipment volume, its revenues without excise taxes and its operating companies income, then
 # the company's revenues without excise taxes and its operating margin), their thresholds (rule T on the annual reports of fiscal
-# 1997-2006) and the report wording differ. Two spin-offs change what one share holds, so EPS_NORM and REVENUE_HIST above are
+# 1997-2006) and the report wording differ. A spin-off changes what one share holds, so EPS_NORM and REVENUE_HIST above are
 # like for like (each year's change measured inside one filing) and the P/E window pairs each day's price with the EPS of the same
 # businesses (EPS_BY_BASIS; retro/README.md, "MO"). No fact or threshold of another ticker is carried here.
 # ═════════════════════════════════════════════════════════════════════════════

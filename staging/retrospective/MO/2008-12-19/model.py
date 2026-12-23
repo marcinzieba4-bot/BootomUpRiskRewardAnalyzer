@@ -203,7 +203,7 @@ FY_MARGIN_BASE  = 28.75
 FY_REVENUE_B    = 16.2616
 FY_REVENUE_LABEL = 'no FY08 revenue guide in numbers: the Q3 2008 growth excluding excise taxes and currency on FY07 (display)'
 SHARES_DIL_B    = 2.07   # diluted shares, bn (Q3 2008)
-GROUPS          = [('Cigarettes and other tobacco', 18.47, -0.0), ('Cigars', 0.015, None), ('Financial services', 0.179, -43.4)]
+GROUPS          = [('Cigarettes and other tobacco', 18.47, 0.0), ('Cigars', 0.015, None), ('Financial services', 0.179, -43.4)]
 GROUPS_BASIS    = 'FY07 net revenues including excise taxes, by segment (8-K of 2008-06-05)'
 NEXT_PRINT      = 'Q4 2008 results (late January 2009)'
 SHARE_GAIN_TEXT = 'Franchise: FY07 net revenues excl. excise +0.3% (without Kraft Foods and Philip Morris International); Q3 PM USA volume -4.8%, its revenues excl. excise +4.6%'
@@ -227,7 +227,7 @@ CATALYST_4      = "(4) Tobacco litigation — the FY2007 10-K: 'There is substan
 # MO (Altria Group, Inc., NYSE: MO) tobacco engine: a copy of pm_engine.py.tmpl (rules R1-R5, scoring, robustness and export the
 # same); the signals (PM USA's cigarette shipment volume, its revenues without excise taxes and its operating companies income, then
 # the company's revenues without excise taxes and its operating margin), their thresholds (rule T on the annual reports of fiscal
-# 1997-2006) and the report wording differ. Two spin-offs change what one share holds, so EPS_NORM and REVENUE_HIST above are
+# 1997-2006) and the report wording differ. A spin-off changes what one share holds, so EPS_NORM and REVENUE_HIST above are
 # like for like (each year's change measured inside one filing) and the P/E window pairs each day's price with the EPS of the same
 # businesses (EPS_BY_BASIS; retro/README.md, "MO"). No fact or threshold of another ticker is carried here.
 # ═════════════════════════════════════════════════════════════════════════════

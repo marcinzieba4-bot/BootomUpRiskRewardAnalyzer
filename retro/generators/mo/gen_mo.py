@@ -268,7 +268,7 @@ def full(sid, words_from, fy_label, doc, groups_rel, groups, groups_basis, cash_
     g = []
     for name, lab in groups:
         v = row(groups_rel, lab, groups_after)
-        g.append([name, b(v[0]), round((v[0] / v[1] - 1) * 100, 1) if len(v) > 1 and v[1] > v[0] / 5 else None])   # (Middleton: 20 days of 2007, no growth rate)
+        g.append([name, b(v[0]), round((v[0] / v[1] - 1) * 100, 1) + 0.0 if len(v) > 1 and v[1] > v[0] / 5 else None])   # (Middleton: 20 days of 2007, no growth rate)
     assert abs(sum(x[1] for x in g) - a[y]["nr_m"] / 1000) < 0.002, (sid, g)
     r.update({"doc": doc, "words_source": words_from, "business_quote": Q_BUS[words_from], "litigation_quote": Q_LIT[words_from],
               "competition_quote": Q_COMP, "regulation_quote": Q_REG[words_from], "groups": g, "groups_basis": groups_basis,
@@ -279,7 +279,7 @@ def full(sid, words_from, fy_label, doc, groups_rel, groups, groups_basis, cash_
 
 
 G6 = [("U.S. tobacco", "U.S. tobacco"), ("European Union", "European Union"),
-      ("E. Europe, Mid. East, Africa", "Eastern Europe, Middle East and Africa"), ("Asia", "Asia"), ("Latin America", "Latin America"),
+      ("Eastern Europe, Middle East and Africa", "Eastern Europe, Middle East and Africa"), ("Asia", "Asia"), ("Latin America", "Latin America"),
       ("Financial services", "Financial services")]
 G3 = [("Cigarettes and other tobacco", "Cigarettes and other tobacco products"), ("Cigars", "Cigars"), ("Financial services", "Financial services")]
 e10 = f"eightk/{ACC['MO10'][0]}/"
@@ -356,7 +356,7 @@ def prnt(sid, quarter, q, vol_label, layout, next_print, vol_ix=0, vol_nth=0, sc
     assert abs(now[-1 if layout != "2008" else 3] - nr[0]) < 0.5 and abs((v[0] / v[1] - 1) * 100 - v[2]) < 0.35, (quarter, now, v)
     p = {"quarter": quarter, "fy": y, "q": q, "published": PUB[sid], "source": sid, "release": dt.date.fromisoformat(
          dt.datetime.fromisoformat(ALLROWS[ACC[sid][0]][1].replace("Z", "+00:00")).astimezone(ET).date().isoformat()).isoformat(),
-         "release_time": SOURCES[sid]["filed"].split(", ")[1], "basis": "with_pmi" if y == 2007 else "altria", "raw": r, **derived(r),
+         "release_time": SOURCES[sid]["filed"], "basis": "with_pmi" if y == 2007 else "altria", "raw": r, **derived(r),
          "next_print": next_print}
     return p
 

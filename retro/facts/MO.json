@@ -501,7 +501,7 @@
      -0.5
     ],
     [
-     "E. Europe, Mid. East, Africa",
+     "Eastern Europe, Middle East and Africa",
      9.972,
      12.4
     ],
@@ -588,7 +588,7 @@
      12.3
     ],
     [
-     "E. Europe, Mid. East, Africa",
+     "Eastern Europe, Middle East and Africa",
      12.149,
      21.8
     ],
@@ -667,7 +667,7 @@
     [
      "Cigarettes and other tobacco",
      18.47,
-     -0.0
+     0.0
     ],
     [
      "Cigars",
@@ -844,7 +844,7 @@
    "published": "2007-07-18",
    "source": "MO8",
    "release": "2007-07-18",
-   "release_time": "before the open",
+   "release_time": "2007-07-18 09:02 ET, before the open",
    "basis": "with_pmi",
    "raw": {
     "nr_m": 18809.0,
@@ -886,7 +886,7 @@
    "published": "2007-10-17",
    "source": "MO11",
    "release": "2007-10-17",
-   "release_time": "before the open",
+   "release_time": "2007-10-17 08:08 ET, before the open",
    "basis": "with_pmi",
    "raw": {
     "nr_m": 19207.0,
@@ -928,7 +928,7 @@
    "published": "2008-01-30",
    "source": "MO12",
    "release": "2008-01-30",
-   "release_time": "during the session",
+   "release_time": "2008-01-30 10:41 ET, during the session",
    "basis": "with_pmi",
    "raw": {
     "nr_m": 18229.0,
@@ -1000,7 +1000,7 @@
    "published": "2008-04-25",
    "source": "MO15",
    "release": "2008-04-24",
-   "release_time": "after the close",
+   "release_time": "2008-04-24 16:16 ET, after the close",
    "basis": "altria",
    "raw": {
     "nr_m": 4410.0,
@@ -1042,7 +1042,7 @@
    "published": "2008-07-31",
    "source": "MO18",
    "release": "2008-07-31",
-   "release_time": "before the open",
+   "release_time": "2008-07-31 08:53 ET, before the open",
    "basis": "altria",
    "raw": {
     "nr_m": 5054.0,
@@ -1084,7 +1084,7 @@
    "published": "2008-10-23",
    "source": "MO20",
    "release": "2008-10-23",
-   "release_time": "before the open",
+   "release_time": "2008-10-23 07:16 ET, before the open",
    "basis": "altria",
    "raw": {
     "nr_m": 5238.0,
@@ -1126,7 +1126,7 @@
    "published": "2009-01-29",
    "source": "MO22",
    "release": "2009-01-29",
-   "release_time": "before the open",
+   "release_time": "2009-01-29 07:22 ET, before the open",
    "basis": "altria",
    "raw": {
     "nr_m": 4654.0,
@@ -1187,7 +1187,7 @@
    "published": "2009-04-22",
    "source": "MO24",
    "release": "2009-04-22",
-   "release_time": "before the open",
+   "release_time": "2009-04-22 07:10 ET, before the open",
    "basis": "altria",
    "raw": {
     "nr_m": 4523.0,
@@ -1229,7 +1229,7 @@
    "published": "2009-07-22",
    "source": "MO25",
    "release": "2009-07-22",
-   "release_time": "before the open",
+   "release_time": "2009-07-22 07:09 ET, before the open",
    "basis": "altria",
    "raw": {
     "nr_m": 6719.0,
@@ -1271,7 +1271,7 @@
    "published": "2009-10-21",
    "source": "MO27",
    "release": "2009-10-21",
-   "release_time": "before the open",
+   "release_time": "2009-10-21 07:12 ET, before the open",
    "basis": "altria",
    "raw": {
     "nr_m": 6300.0,

@@ -56,7 +56,7 @@ ENGINE_THRESHOLDS = {"volume": (-15, -9, -2, 2), "cig_revenue": (-27, -12, 3, 7)
 DERIVED = ("sales_b", "sales_pct", "sales_xc_pct", "vol_pct", "cig_pct", "oci_pct", "op_margin", "op_margin_bp")
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "basis", "raw", "next_print", "scope_note", "xc_note",
               "fy_actual", *DERIVED}
-INTERNATIONAL = ("European Union", "E. Europe, Mid. East, Africa", "Asia", "Latin America")
+INTERNATIONAL = ("European Union", "Eastern Europe, Middle East and Africa", "Asia", "Latin America")
 # options of sens_mo.py, never changed in a build
 OPT = {"history": "like", "guide": "reported", "growth": "linked", "dividend": "announced", "window": 10, "q1_print": "published"}
 
@@ -253,6 +253,8 @@ def build(as_of, facts, raw, spx, engine, out):
     window = [d for d in days if d > minus_years(as_of, OPT["window"])]
     if OPT["history"] == "since_spin":             # sensitivity: only the days on the basis the share trades on
         window = [d for d in window if d >= since]
+    if OPT["history"] == "matched_years":          # sensitivity: the January to March days with no year of their own basis left out
+        window = [d for d in window if eps_of(d)[1] == min(int(d[:4]), cur_fy) or d >= since]
     used = {d: eps_of(d) for d in window}
     pe = {d: px[d][2] / used[d][2] for d in window}
     if OPT["history"] == "adjusted_price":         # sensitivity: the spun-off value taken out of the earlier prices, latest basis's EPS
@@ -294,7 +296,7 @@ def build(as_of, facts, raw, spx, engine, out):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         p = same_day[-1]
-        assert p["release"] < as_of or p["release_time"] in ("before the open", "during the session"), (as_of, p["quarter"], "not public before the close")
+        assert p["release"] < as_of or "after the close" not in p["release_time"], (as_of, p["quarter"], "not public before the close")
         tag = f"(day of the {p['quarter']} print, public before the close)"
 
     deal, deal_ids = "", []
