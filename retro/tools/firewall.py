@@ -1693,7 +1693,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # </FER guide plant>
                # <EMR guide plant>
                "EMR": dict(eps_guide=[0.01, 0.02], eps_note="PLANTED", underlying=[-50, -40], reported=[-60, -50], op_margin=[1.0, 2.0],
-                           op_margin_base=[99.0, "PLANTED"], margin_words="PLANTED", quote="PLANTED"),
+                           op_margin_base=[99.0, "PLANTED"], margin_words="PLANTED", margin_name="PLANTED", eps_words="PLANTED", quote="PLANTED"),
                # </EMR guide plant>
                # <TDG guide plant>
                # </TDG guide plant>
@@ -8493,7 +8493,7 @@ try:
                   tax_note="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED")
         last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
                              "sales_growth": -60.0, "op_margin": -50.0, "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "tax_rate": 0.99,
-                             "tax_note": "PLANTED", "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED"}
+                             "tax_note": "PLANTED", "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED", "eps_gaap": 99.0, "eps_basis": "PLANTED"}
         v.update(vt, company="PLANTED", exchange="PLANTED", symbol="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED",
                  fy_label="FY99", pe_window_start="2099-01-01",
                  theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")},
