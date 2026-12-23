@@ -538,8 +538,8 @@ for y in (2006, 2007, 2008):
         "dividend_annual": round(DIVQ[y] * 4, 2),
         "dividend_note": f"${DIVQ[y]:.2f} a quarter, the rate paid in the fourth quarter of {y} ({sid})", "dividend_row": dvt,
         "groups": gr, "groups_basis": f"{y} net sales by operating segment, as reported",
-        "why": f"a leading consumer products company: Colgate '{who.rstrip('.')}'; a risk factor: '{risk}'; and '{comp}'. Material costs move margins: "
-               f"'{rawm}' The FY{y} 10-K does not contain the word cyclical",
+        "why": f"the FY{y} 10-K: Colgate '{who.rstrip('.')}'; '{comp}'; its risk factors: '{risk.rstrip('.')}' and '{rawm.rstrip('.')}'; "
+               f"the 10-K does not contain the word cyclical",
         "ocf_b": round(oc[0] / 1000, 4), "capex_b": round(-cp[0] / 1000, 4), "fcf_b": round((oc[0] + cp[0]) / 1000, 4), "fcf_label": f"FY{y % 100:02d}",
         "cash_return_text": quote(p, BUY[y])[:-1], "pe_window_start": None})
 assert [v["dividend_annual"] for v in VINT] == [1.28, 1.44, 1.60]
