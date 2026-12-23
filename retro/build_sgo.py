@@ -18,7 +18,8 @@ The method r2 inputs map as follows (retro/README.md, "SGO"):
   - guided margin step: none; the margin signal takes the latest half's operating margin change,
   - prices are as traded and per-share figures as published: the rights issue of February 2009 restates neither,
   - from the 2013 results EPS is recurring net income over the shares in issue at year-end, the basis of the company's own ten-year table
-    (last printed in the 2013 document); the count comes from its notice of capital and voting rights.
+    (last printed in the 2013 document); the count comes from its notice of capital and voting rights,
+  - from the 2019 results the cash measure is EBITDA less net financial expense and tax: the company no longer prints its cash flow.
 
 Output goes to staging/retrospective/SGO until the series is added to the archive (--out archive/retrospective/SGO).
 
@@ -26,6 +27,7 @@ Usage
   python3 retro/build_sgo.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_sgo.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_sgo.py --weekly 2014-01-01 2017-12-31
+  python3 retro/build_sgo.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SGO/20*/ --no-index
 """
 import argparse
@@ -61,7 +63,8 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "translation"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the register's file names carry later deposit dates: never printed
 # what a results release's full year replaces in the vintage until the next document de référence
-NOTE_KINDS = ("fine", "rights", "shares", "packaging", "basis", "sika", "cyber")      # shares and packaging from 2010, the last three from 2014
+NOTE_KINDS = ("fine", "rights", "shares", "packaging", "basis", "sika", "cyber",      # shares and packaging from 2010, the next three from 2014
+              "portfolio", "writedown", "asbestos")      # from 2018
 ACTUAL_KEYS = ("prev_fy_op_margin", "prev_fy_op_margin_note", "prev_fy_rec_margin", "prev_fy_sales_growth", "prev_fy_op_growth",
                "prev_fy_rec_growth", "tax_rate", "tax_note", "fcf_label", "cf_b", "fcf_b", "net_debt_b", "groups", "groups_basis")
 
@@ -121,7 +124,7 @@ def check_price_basis(facts, px, as_of):
         dd = sorted(d for d in px if d[:4] == y)
         have = [max(px[d][0] for d in dd), min(px[d][1] for d in dd), px[dd[-1]][2]]
         assert all(abs(a - b) < 0.011 for a, b in zip(have, want)), (y, "the SGO.PA prices are not as traded", have, want)
-    for k in ("price_basis_2010_2013", "price_basis_2014_2017"):      # highs and lows: Yahoo lacks the last session of 2010, 2012 and 2015
+    for k in ("price_basis_2010_2013", "price_basis_2014_2017", "price_basis_2018_2021"):      # highs and lows: Yahoo lacks the last session of 2010, 2012 and 2015
         pb = facts[k]
         for y, want in pb["yearly_high_low"].items():
             if facts["sources"][pb["sources"][y]]["published"] <= as_of:
@@ -268,7 +271,7 @@ def build(as_of, facts, raw, spx, engine, out):
     empty = "so the watch list is empty"
     ec = reads["ECOMMERCE"] if any(k == "ECOMMERCE" for _, k, _ in live) else None
     if ec:                                             # (SGO 2014-2017) live 2015-01-01, STREAMING 2015-08-04, ENERGY_TRANSITION 2015-12-12
-        others = [reads[k]["text"] for _, k, _ in live if k in ("STREAMING", "ENERGY_TRANSITION")]
+        others = [reads[k]["text"] for _, k, _ in live if k in ("STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")]      # the last two live from 2020-01-01 and 2020-10-21
         scoped = "; ".join(["of the live themes, OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases",
                             reads["CLOUD"]["text"], *others, ec["text"]])
     if ec and ec["applies"]:
@@ -281,7 +284,7 @@ def build(as_of, facts, raw, spx, engine, out):
                              f"time {ec['offering']}. The stock trades at {close / eps_now:.1f}x {fy_e_s}: {val_word}. Re-file as "
                              "DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing online substitution of its building "
                              "distribution specifically.")}]
-        factors = [(f"Online sales: {ec['offering']}", 0.2, 0.10), (f"Online competition ({ec['doc']}): lower barriers to entry", -0.2, 0.10)]
+        factors = [(f"Online sales: {ec['offering']}", 0.2, 0.10), (f"Online competition ({ec['doc']}): {ec.get('factor', 'lower barriers to entry')}", -0.2, 0.10)]
         sig_name = "E-commerce: effect on distribution"
         trigger = "Online sellers take building distribution"
         theme_summary = "e-commerce is live and named by the company; no dated evidence ties the multiple to it"

@@ -11,8 +11,10 @@ Three official French registers, a generic client name, no contact address:
 Four releases of 2016 and 2017 are missing from the first; the company's own PDFs are read on the site of its shareholder Wendel.
 Each file keeps the register's own name; URLS below is the whole list. Later ranges append to it.
 """
+import html
 import json
 import os
+import re
 import subprocess
 import sys
 import urllib.parse
@@ -22,6 +24,7 @@ from concurrent.futures import ThreadPoolExecutor
 UA = {"User-Agent": "retro-research/1.0"}
 REG = "https://fr.ftp.opendatasoft.com/datadila/INFOFI/"
 WENDEL = "https://www.wendelgroup.com/sites/default/files/pdfs/presse/"
+BNAINS = "https://www.bnains.org/archives/communiques/Saint_Gobain/"
 AMF = "https://bdif.amf-france.org/back/api/v1/documents/"
 URLS = {
     "2007-024700": AMF + "2007/D.07-0247/D4E0BDEB77817EF77D6BCF3084870D9F6154AEB33770A96BAF5793449EAF7EAA.pdf",
@@ -131,7 +134,74 @@ URLS = {
     "sgo_cp_resultats_2016_vf": WENDEL + "sgo_cp_resultats_2016_vf.pdf",
     "resultats_du_1er_semestre_2017": WENDEL + "resultats_du_1er_semestre_2017.pdf",
     "chiffre_daffaires_des_9_premiers_mois_2017": WENDEL + "chiffre_daffaires_des_9_premiers_mois_2017.pdf",
+    # 2018-2021 (gen_sgo_2018.py); three releases of 2018 are on no register: two on Wendel's site, one on a glaziers' trade library, with
+    # Wendel's English copy of it for a check
+    "2018-014600": AMF + "2018/D.18-0146/C0DBC8FF0FFE14FE8F775576BF9FC2325DEEE4E693C139D7F8B4ED152AA48F29.pdf",
+    "2019-015300": AMF + "2019/D.19-0153/EBB6FAF80946D67D344513F2D02705C642907A1A0C96C778BB35431471B90F5F.pdf",
+    "2020-016100": AMF + "2020/D.20-0161/B5C90FFED3CBB948B52E6D6B4321A1CFCA470F9A1E5A46B2231AE80A2A51C0F0.pdf",
+    "2021-015200": AMF + "2021/D.21-0152/8B4FC1F9A26B0E6AD2339490CBB2291DAAF2E0C20B0D683BEF7E9597DA8894AE.pdf",
+    "FCECO045574_20180109": REG + "ECO/2018/01/FCECO045574_20180109.pdf",
+    "FCECO046262_20180319": REG + "ECO/2018/03/FCECO046262_20180319.pdf",
+    "FCECO046502_20180406": REG + "ECO/2018/04/FCECO046502_20180406.pdf",
+    "FCECO046742_20180426": REG + "ECO/2018/04/FCECO046742_20180426.pdf",
+    "FCECO046945_20180511": REG + "ECO/2018/05/FCECO046945_20180511.pdf",
+    "FCECO047308_20180615": REG + "ECO/2018/06/FCECO047308_20180615.pdf",
+    "FCECO048987_20181123": REG + "ECO/2018/11/FCECO048987_20181123.pdf",
+    "FCECO048994_20181126": REG + "ECO/2018/11/FCECO048994_20181126.pdf",
+    "FCECO049065_20181130": REG + "ECO/2018/11/FCECO049065_20181130.pdf",
+    "FCECO049411_20190107": REG + "ECO/2019/01/FCECO049411_20190107.pdf",
+    "FCECO049938_20190221": REG + "ECO/2019/02/FCECO049938_20190221.pdf",
+    "FCECO050230_20190315": REG + "ECO/2019/03/FCECO050230_20190315.pdf",
+    "FCECO050507_20190404": REG + "ECO/2019/04/FCECO050507_20190404.pdf",
+    "FCECO050787_20190425": REG + "ECO/2019/04/FCECO050787_20190425.pdf",
+    "FCECO051123_20190520": REG + "ECO/2019/05/FCECO051123_20190520.pdf",
+    "FCECO051441_20190614": REG + "ECO/2019/06/FCECO051441_20190614.pdf",
+    "FCECO051571_20190701": REG + "ECO/2019/07/FCECO051571_20190701.pdf",
+    "FCECO051693_20190705": REG + "ECO/2019/07/FCECO051693_20190705.pdf",
+    "FCECO051930_20190725": REG + "ECO/2019/07/FCECO051930_20190725.pdf",
+    "FCECO052267_20190906": REG + "ECO/2019/09/FCECO052267_20190906.pdf",
+    "FCECO052841_20191024": REG + "ECO/2019/10/FCECO052841_20191024.pdf",
+    "FCECO053031_20191112": REG + "ECO/2019/11/FCECO053031_20191112.pdf",
+    "FCECO053150_20191129": REG + "ECO/2019/11/FCECO053150_20191129.pdf",
+    "FCECO053504_20200107": REG + "ECO/2020/01/FCECO053504_20200107.pdf",
+    "FCECO053669_20200123": REG + "ECO/2020/01/FCECO053669_20200123.pdf",
+    "FCECO053714_20200130": REG + "ECO/2020/01/FCECO053714_20200130.pdf",
+    "FCECO053798_20200207": REG + "ECO/2020/02/FCECO053798_20200207.pdf",
+    "FCECO053989_20200227": REG + "ECO/2020/02/FCECO053989_20200227.pdf",
+    "FCECO054849_20200423": REG + "ECO/2020/04/FCECO054849_20200423.pdf",
+    "FCECO055708_20200707": REG + "ECO/2020/07/FCECO055708_20200707.pdf",
+    "FCECO055999_20200730": REG + "ECO/2020/07/FCECO055999_20200730.pdf",
+    "FCECO056151_20200813": REG + "ECO/2020/08/FCECO056151_20200813.pdf",
+    "FCECO056640_20201006": REG + "ECO/2020/10/FCECO056640_20201006.pdf",
+    "FCECO056831_20201029": REG + "ECO/2020/10/FCECO056831_20201029.pdf",
+    "FCECO056871_20201103": REG + "ECO/2020/11/FCECO056871_20201103.pdf",
+    "FCECO057094_20201126": REG + "ECO/2020/11/FCECO057094_20201126.pdf",
+    "FCECO057121_20201201": REG + "ECO/2020/12/FCECO057121_20201201.pdf",
+    "FCECO057391_20210104": REG + "ECO/2021/01/FCECO057391_20210104.pdf",
+    "FCECO057450_20210106": REG + "ECO/2021/01/FCECO057450_20210106.pdf",
+    "FCECO057471_20210107": REG + "ECO/2021/01/FCECO057471_20210107.pdf",
+    "FCECO057929_20210225": REG + "ECO/2021/02/FCECO057929_20210225.pdf",
+    "FCECO058190_20210318": REG + "ECO/2021/03/FCECO058190_20210318.pdf",
+    "FCECO058441_20210407": REG + "ECO/2021/04/FCECO058441_20210407.pdf",
+    "FCECO058799_20210429": REG + "ECO/2021/04/FCECO058799_20210429.pdf",
+    "FCECO059094_20210520": REG + "ECO/2021/05/FCECO059094_20210520.pdf",
+    "FCECO059219_20210603": REG + "ECO/2021/06/FCECO059219_20210603.pdf",
+    "FCECO059325_20210611": REG + "ECO/2021/06/FCECO059325_20210611.pdf",
+    "FCECO059529_20210705": REG + "ECO/2021/07/FCECO059529_20210705.pdf",
+    "FCECO059837_20210729": REG + "ECO/2021/07/FCECO059837_20210729.pdf",
+    "FCECO060381_20210929": REG + "ECO/2021/09/FCECO060381_20210929.pdf",
+    "FCECO060480_20211005": REG + "ECO/2021/10/FCECO060480_20211005.pdf",
+    "FCECO060493_20211006": REG + "ECO/2021/10/FCECO060493_20211006.pdf",
+    "FCECO060705_20211028": REG + "ECO/2021/10/FCECO060705_20211028.pdf",
+    "FCECO061030_20211206": REG + "ECO/2021/12/FCECO061030_20211206.pdf",
+    "FCECO061136_20211213": REG + "ECO/2021/12/FCECO061136_20211213.pdf",
+    "resultats_2017": WENDEL + "resultats_2017.pdf",
+    "chiffre_daffaires_des_9_premiers_mois_2018": WENDEL + "chiffre_daffaires_des_9_premiers_mois_2018.pdf",
+    "saint-gobain_first-half_2018_results": WENDEL + "saint-gobain_first-half_2018_results.pdf",
+    "20180726_Communique_resultats_semestriels_2018_Saint_Gobain": BNAINS + "20180726_Communique_resultats_semestriels_2018_Saint_Gobain.pdf",
 }
+# a release of May 2020 that the register lacks, as London's regulated news service carries it (a web page, its tags stripped)
+PAGES = {"rns_sika_20200527": "https://www.investegate.co.uk/announcement/rns/compagnie-de-st-gobain-sa--cod/completion-of-sale-of-sika-shares-for-chf2-56-bn/6108583"}
 BALO = ["200709050713986", "200710310716207", "200804300804782", "200807300810882"]
 balo_url = lambda n: f"https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/{n[:4]}/{n[4:8]}/{n}.pdf"
 
@@ -159,7 +229,16 @@ def main(d):
         with open(os.path.join(d, n + ".txt"), "w", encoding="utf-8") as fh:
             fh.write(f"BALO {r['results'][0]['dateparution']}\n{r['results'][0]['ftcontent']}\n")
 
+    def page(x):
+        name, url = x
+        p = os.path.join(d, name + ".txt")
+        if not os.path.exists(p):
+            t = re.sub(r"(?s)<(script|style).*?</\1>", " ", get(url).decode("utf-8", "replace"))
+            with open(p, "w", encoding="utf-8") as fh:
+                fh.write(re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<[^>]+>", " ", t))) + "\n")
+
     with ThreadPoolExecutor(6) as ex:
+        list(ex.map(page, PAGES.items()))
         list(ex.map(pdf, URLS.items()))
         list(ex.map(notice, BALO))
 
