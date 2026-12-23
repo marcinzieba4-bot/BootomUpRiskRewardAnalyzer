@@ -83530,7 +83530,7 @@ python3 retro/generators/dvn/controls_dvn.py 2010-01-01 2013-12-31; python3 retr
 **Read,** in scripted excerpts: the sixteen earnings releases of Q4 2009 to Q3 2013 (headlines, analysts' items, production, statements of
 operations, cash, debt); Item 6, the results tables, the price and dividend tables and the quoted sentences of the FY2009-FY2012 10-Ks; the
 forecast 8-Ks' production and dividend lines; the opening items of the other 8-Ks that the facts name; and the 10-Qs' dividend, repurchase and joint
-venture sentences. **Not read:** the rest of the 10-Ks, 10-Qs and exhibits, the proxy statements, the FY2009 10-K/A of 2010-08-18, and most 8-Ks on
+venture sentences. **Not read:** the rest of the 10-Ks, 10-Qs and exhibits, the proxy statements, the FY2009 10-K/A of 2010-08-18 beyond its statement that it only revises the reserve reports, and most 8-Ks on
 officers, credit facilities and notes beyond their item lines. The source ids are `DV32`-`DV67`. Decided before any model of the range was scored:
 
 - **FY2009 and FY2012 are excluded, like FY2008.** Both are losses from continuing operations: $(6.20) after a $6,408M write-down and $(0.47) after
