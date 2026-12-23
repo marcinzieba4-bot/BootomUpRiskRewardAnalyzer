@@ -7095,6 +7095,11 @@ try:
         f["dividends"].append({"published": later, "quarterly": 99.0, "source": last["source"], "note": "PLANTED"})
         f["listings"].append({"symbol": "PLANTED", "exchange": "PLANTED", "published": later, "effective": later, "source": last["source"],
                               "note": "PLANTED"})
+        # (KMB 2014-2017) a later statement of the spin-off, a later distribution, later theme readings, a later range from continuing operations
+        v["theme_reads"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
+        f["spin_off_updates"].append({"published": later, "source": last["source"], "status": "pending", "text": "PLANTED", "doc": "PLANTED"})
+        f["distributions"].append({"effective": later, "yahoo_factor": 9.0, "published": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
+        f["guides"] += [dict(g, eps_guide=[0.05, 0.06], basis="continuing") for g in f["guides"] if g["doc"] == "PLANTED" and g.get("basis") == "adjusted"]
     # </KMB firewall block>
     # <CL firewall block>
     if TICKER == "CL":     # absurd full-year actuals (with the year before restated) on the planted print for the year after the latest

@@ -7,8 +7,8 @@ the same weekly dates and the same market statistics, with Kimberly-Clark's own 
 (retro/templates/kmb_engine.py.tmpl). For each as-of date the builder
   1. selects only the history vintage, prints, guides and dividends whose 'published' date is <= AS_OF,
   2. computes every market statistic from daily prices truncated at AS_OF, each price multiplied by the factors Yahoo dates after AS_OF
-     (one, of 2014-11-03: a distribution of shares), so the close is the close as traded; it refuses dates from that factor until it is
-     encoded, and no model names it,
+     (one, of 2014-11-03: the health care spin-off, a 'distributions' record), so the close is the close as traded; from that date the
+     factor is undone for the days before it (the SO, OKE, HON and MMM rule), and no model of an earlier date names it,
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 The method r2 inputs map as follows (retro/README.md, "KMB"; decided before any KMB model was built or scored):
@@ -22,13 +22,16 @@ The method r2 inputs map as follows (retro/README.md, "KMB"; decided before any 
     release's own table); words keep the last range (the ACN words rule);
   - no filing states an operating margin range, so there is no guided step and the margin signal is the latest quarter's change;
   - dividend: the latest quarterly rate, from the first filing read that states it.
+From 2014 (retro/README.md, "KMB 2014-2017"): the 8-K of 2014-11-05 recasting 2010-2013 without the health care business is a vintage of its
+own, and from it the current-FY EPS is the range from continuing operations ('continuing'); 'spin_off_updates' are the filings' own statements
+of the spin-off (text only; the completed one until the next 10-K); organic sales words show beside the last range in numbers.
 The kind is DURABLE (each 10-K uses 'cyclical' of its fiber markets only, or not at all; label only). No theme in the registry is live for a health and
 hygiene products company on these dates: the watch list is empty; the builder refuses events, a change of name and any other live theme
-until an encoding is decided.
+until an encoding is decided. ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are read on each vintage's 10-K ('theme_reads').
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. Every earnings 8-K of 2008-2013 was accepted before the open or during the session
-(2011-10-24, 2012-01-24, 2012-04-20, 2012-07-26, 2012-10-24), so a Friday release's own close is after it.
+(2011-10-24, 2012-01-24, 2012-04-20, 2012-07-26, 2012-10-24), and every one of 2014-2017 before it, so a Friday release's own close is after it.
 
 Output goes to staging/retrospective/KMB until the series is added to the archive (--out archive/retrospective/KMB).
 
@@ -75,10 +78,11 @@ GUIDE_BASE = {"kind", "fy", "published", "source", "doc", "quote"}
 # required fields, optional fields
 GUIDE_KINDS = {"eps": ({"eps_guide", "basis"}, {"note"}), "fy_org": ({"org_pct"}, set()), "fy_org_words": ({"why"}, set()),
                "fy_sales": ({"sales_pct"}, {"for_base"}), "op_words": ({"why"}, set())}
-EPS_BASIS = {"adjusted": "adjusted EPS", "reported": "EPS"}
+EPS_BASIS = {"adjusted": "adjusted EPS", "reported": "EPS", "continuing": "adjusted EPS from continuing operations"}
 # the registry themes live by the last date built and Kimberly-Clark's reading of each (retro/README.md, "KMB"): out of its business
-THEMES_READ = ["OFFSHORE", "CLOUD"]
-# Yahoo's factors. The two splits precede the P/E window and every per-share fact (the 'splits' records); the third is after the range
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+# Yahoo's factors. The two splits precede the P/E window and every per-share fact (the 'splits' records); the third is the health care
+# spin-off (the 'distributions' record)
 YAHOO_FACTORS = {"1992-01-03": 2.0, "1997-04-03": 2.0, "2014-11-03": 1.043}
 
 
@@ -185,15 +189,19 @@ def build(as_of, facts, raw, spx, engine, out):
              for v in chart.get("events", {}).get("splits", {}).values()}
     assert {d: round(x, 4) for d, x in yahoo.items()} == YAHOO_FACTORS, (as_of, "Yahoo's factors differ from the encoded ones")
     splits = {s["effective"]: s for s in facts["splits"] if s.get("published", "") <= as_of}
-    encoded = set(splits) | {x["effective"] for x in facts.get("distributions", [])}
+    dists = [x for x in facts["distributions"] if x["effective"] <= as_of]
+    encoded = set(splits) | {x["effective"] for x in dists}
     unencoded = sorted(d for d in yahoo if d not in encoded)
     if unencoded and as_of >= unencoded[0]:
         sys.exit(f"{as_of}: Yahoo's factor of {unencoded[0]} needs its encoding first")
     for d, s in splits.items():
         assert round(yahoo[d], 4) == s["ratio"], (d, "a split's ratio differs from Yahoo's")
-    assert not [x for x in facts.get("distributions", []) if x["effective"] <= as_of], (as_of, "a distribution needs its encoding first")
+    for x in dists:
+        assert x["published"] <= x["effective"] and round(yahoo[x["effective"]], 4) == x["yahoo_factor"], (x["effective"], "Yahoo's distribution factor")
     fx = retro_tool.split_factor(chart, as_of)
-    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the later factors: the price as traded on AS_OF
+    # Yahoo's close times the later factors, and for the days before a distribution its factor too: every price as traded (a spin-off is no split)
+    before = lambda d: math.prod(x["yahoo_factor"] for x in dists if d < x["effective"])
+    px = {d: tuple(v * fx * before(d) for v in hlc) for d, hlc in raw.items()}
     facts = copy.deepcopy(facts)
     for k in ("history_vintages", "prints", "guides", "dividends"):      # "the latest" below is the last one listed
         ds = [x["published"] for x in facts[k] if x["published"] <= as_of]
@@ -329,6 +337,13 @@ def build(as_of, facts, raw, spx, engine, out):
         mtxt += f" ('{ow[-1]['quote']}', {ow[-1]['doc']}, {ow[-1]['why']})"
         guide_ids.append(ow[-1]["source"])
     guide_text = f"{fy_now}: {rev_txt}; {mtxt}; {eps_txt}"
+    # the latest filing's statement of the health care spin-off; the completed one until the next vintage
+    su = [x for x in facts["spin_off_updates"] if x["published"] <= as_of]
+    if su and (su[-1]["status"] == "pending" or h["published"] <= su[-1]["published"]):
+        guide_text += f"; {su[-1]['text']} ({su[-1]['doc']})"
+        if su[-1]["status"] == "completed" and latest["published"] < su[-1]["published"]:
+            guide_text += f"; {latest['quarter']}'s figures, released before it, still include it"
+        guide_ids.append(su[-1]["source"])
 
     # ── dividend: the latest quarterly rate ──
     dv = [d for d in facts["dividends"] if d["published"] <= as_of]
@@ -372,7 +387,8 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     assert [k for _, k, _ in live] == THEMES_READ[:len(live)], (as_of, "a live theme needs its scope reading for KMB first", live)
     why = (h["why"] + "; live themes: " + "; ".join(f"{k} (from {lf}), scoped to '{sc}'" for lf, k, sc in live)
-           + ": not Kimberly-Clark's business (health and hygiene products), so the watch list is empty")
+           + ": not Kimberly-Clark's business (health and hygiene products), so the watch list is empty"
+           + "".join(f"; {k} read on the 10-K: {h['theme_reads'][k]}" for _, k, _ in live if k not in ("OFFSHORE", "CLOUD")))
     watch, factors = [], []
     sig_name, trigger = "Disruption: none live in scope", "A registry theme comes to cover health and hygiene products"
     theme_summary = "no disruption theme in the registry is live for a health and hygiene products company on this date"
@@ -403,7 +419,8 @@ def build(as_of, facts, raw, spx, engine, out):
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
-                                f"distribution from {window[0]} (prices as traded on each day)"})
+                                f"distribution from {window[0]} (prices as traded on each day"
+                                + "".join(f"; the days before {x['effective']} with the health care business" for x in dists if x["effective"] > window[0]) + ")"})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 
