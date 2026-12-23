@@ -4,6 +4,7 @@ MPC (Marathon Petroleum Corporation) retrospective builder: the buildability gat
 
     python3 retro/build_mpc.py --weekly 2011-07-01 2013-12-31      # 12 refused (2011-07-01 .. 2011-09-16), 120 built (2011-09-23 .. 2013-12-31)
     python3 retro/build_mpc.py --weekly 2014-01-06 2017-12-31      # 208 built (2014-01-10 .. 2017-12-29)
+    python3 retro/build_mpc.py --weekly 2018-01-01 2021-12-31      # 209 built (2018-01-05 .. 2021-12-31)
     python3 retro/build_mpc.py --gate-md                           # rewrite staging/retrospective/MPC/GATE.md (every range)
     python3 retro/build_mpc.py --check START END --json            # the dates that pass the gate as JSON
     python3 retro/build_mpc.py 2011-09-23                          # one date
@@ -31,12 +32,17 @@ release, 2012 from the Q4 2012 release), else GAAP diluted EPS (the XOM rule); n
 revenue, EPS or margin in numbers, so current-FY EPS is the last full year's, and BASE is the latest quarter's sales growth as reported plus
 the net buyback (none until two share counts of the company's own span a year), with no margin step.
 Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first trading day
-after its 'published' date (every release of 2011-2017 came before the open, on a Tuesday to a Thursday).
+after its 'published' date (every release of 2011-2021 came before the open).
 
 2014-2017 (retro/README.md, "MPC 2014-2017"): from 2014 no release publishes an adjusted EPS, so those years are GAAP; the two-for-one split
 effective 2015-06-11 restates every per-share fact published before it (on_share_basis, the UNP rule); a deal's text is pending from its
 agreement's filing and closed until the next 10-K; ENERGY_TRANSITION, whose scope names refining, is on the watch list from its live date
 (the XOM, LYB and PSX rule); the pipeline segment takes its new name, Midstream, from the first release that uses it.
+
+2018-2021 (retro/README.md, "MPC 2018-2021"): 2017 and, to 2020-01-28, 2018 are GAAP; the Q4 2019 release publishes adjusted figures for 2018 and
+2019; 2020 is a loss on the company's own figure too and leaves the EPS history (method r2), so 2019's stands through 2021; from the Q3 2020
+release revenues are those of continuing operations, without Speedway; once its sale has closed a release prints no Speedway volumes (n/r,
+scored BASE); EV, whose scope names fuel retail, is on the watch list from its live date; a planned separation is text until a sale replaces it.
 """
 import argparse
 import copy
@@ -57,8 +63,8 @@ FACTS = os.path.join(HERE, "facts", "MPC.json")
 ENGINE = os.path.join(HERE, "templates", "mpc_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "MPC")
 SYMBOL = "MPC"
-GATE_RANGES = [("2008-01-01", "2011-12-31"), ("2012-01-01", "2013-12-31"), ("2014-01-06", "2017-12-31")]
-LAST_BUILT = "2017-12-31"   # the filings were read to 2017-12-31: later dates need the next batch's facts first
+GATE_RANGES = [("2008-01-01", "2011-12-31"), ("2012-01-01", "2013-12-31"), ("2014-01-06", "2017-12-31"), ("2018-01-01", "2021-12-31")]
+LAST_BUILT = "2021-12-31"   # the filings were read to 2021-12-31: later dates need the next batch's facts first
 PRE_PRINT_END = "2011-07-31"   # the last Sunday before the first release's week: until then the gate's own weekly dates
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"throughput": (-8, 0, 8, 16), "gallons": (0, 1, 1, 2), "revenue": (-68, -30, 8, 37), "pipeline": (-10, -5, 0, 5),
@@ -68,9 +74,10 @@ DERIVED = ("sales_b", "sales_pct", "thru_pct", "gallons_pct", "pipe_pct", "preta
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "eps_adjusted", "shares_note", "next_print",
               "guide", "prior_quarter", "fy_actual", "production_note", "items_note", "midstream", *DERIVED}
 GUIDE_KEYS = {"fy", "eps", "none_given", "shown_only"}
-# the themes live by 2017-12-31 (OFFSHORE names IT services; the others are read on the 10-Ks' words, ENERGY_TRANSITION in scope)
-LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
-DEAL_KEYS = {"published", "source", "deal", "status", "quote"}
+# the themes live by 2021-12-31 (OFFSHORE names IT services; the others are read on the 10-Ks' words, ENERGY_TRANSITION and EV in scope)
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}
+DEAL_KEYS = {"published", "source", "deal", "status", "quote", "replaces"}
+SPEEDWAY_SALE = "Speedway sale"   # once closed, the models no longer describe a fuel retailer
 
 
 def trading_days(symbol):
@@ -145,7 +152,8 @@ def derived(r):
     pct = lambda a, b: round(round((b / a - 1) * 100, 2), 1)
     m = lambda a, b: a / b * 100
     return {"sales_b": round(r["ns_m"] / 1000, 4), "sales_pct": pct(r["ns_prior_m"], r["ns_m"]),
-            "thru_pct": pct(r["thru_prior"], r["thru"]), "gallons_pct": pct(r["gallons_prior"], r["gallons"]),
+            "thru_pct": pct(r["thru_prior"], r["thru"]),
+            "gallons_pct": pct(r["gallons_prior"], r["gallons"]) if r["gallons"] is not None else None,   # none: the release prints none
             "pipe_pct": pct(r["pipe_prior"], r["pipe"]), "pretax_margin": round(m(r["pti_m"], r["ns_m"]), 2),
             "pretax_margin_bp": round((m(r["pti_m"], r["ns_m"]) - m(r["pti_prior_m"], r["ns_prior_m"])) * 100, 1)}
 
@@ -157,7 +165,7 @@ def check_print(p):
     assert p["guide"]["eps"] is None and p["guide"]["none_given"], (p["quarter"], "an EPS guide in numbers needs its encoding first")
     d = derived(p["raw"])
     for k in DERIVED:
-        assert abs(p[k] - d[k]) < 1e-9, (p["quarter"], k, p[k], d[k])
+        assert p[k] is d[k] is None or abs(p[k] - d[k]) < 1e-9, (p["quarter"], k, p[k], d[k])
     assert "before the open" in p["release_time"], (p["quarter"], "a release at another hour needs its date rule read first")
 
 
@@ -331,7 +339,7 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     live_k = [k for _, k, _ in live]
     et = next((x for x in live if x[1] == "ENERGY_TRANSITION"), None)   # its scope names refining: read apart, below
-    live = [x for x in live if x is not et]
+    live = [x for x in live if x is not et and x[1] != "EV"]   # EV's scope names fuel retail: its reading says why it is on the list
     assert set(live_k) <= LIVE_READ, (as_of, "a live theme the MPC filings were not read for", live_k)
     scopes = ", ".join(f"{k} {'is scoped to' if n == 0 else 'to'} '{sc}'" for n, (_, k, sc) in enumerate(live))
     why += (f"; of the live disruption themes, {scopes}: none names a refining, fuel retail or pipeline business"
@@ -361,6 +369,14 @@ def build(as_of, facts, raw, spx, engine, out):
         why += (f"; ENERGY_TRANSITION is live (from {et[0]}, scoped to '{et[2]}'): the company '{t['refining_quote']}' ({t['doc']}, {t['source']}, "
                 f"{t['published']}), and its words on greenhouse gas measures, '{t['transition_quote']}', put the theme on the watch list, "
                 "company-acknowledged, with no dated evidence that the market prices it for Marathon Petroleum")
+        ev = [x for x in reads if x["theme"] == "EV"][-1:]   # live from 2020-01-01, in the latest 10-K's own words (the PSX encoding)
+        if ev:
+            ev = ev[0]
+            watch.append({"theme": "EV", "status": "live, company-acknowledged; no market read",
+                          "reason": (f"Live: the {ev['doc']} says '{ev['ev_quote']}' Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence "
+                                     "shows the market pricing electric vehicles into Marathon Petroleum's fuel sales specifically.")})
+            theme_summary = ("the energy transition and electric vehicles are live and company-acknowledged; no dated evidence ties the multiple "
+                             "to either")
     key_tail = ("Refining margins and crude oil differentials set the\n"
                 "  cycle; one quarter's special items do not.")
     cat3 = f"(3) The {fy_now} outlook — no revenue, EPS or margin guide in numbers in a filing"
@@ -386,12 +402,17 @@ def build(as_of, facts, raw, spx, engine, out):
     balance_tail = f", dividend ${div['annual']:.2f} a year; {buy_txt}"
     state = {}   # a deal is text while pending (its agreement's filing), then, once closed, until the next vintage
     for x in [x for x in facts["deals"] if x["published"] <= as_of]:
-        assert set(x) <= DEAL_KEYS and x["status"] in ("agreed", "closed"), (x, "needs its encoding first")
+        assert set(x) <= DEAL_KEYS and x["status"] in ("planned", "agreed", "closed"), (x, "needs its encoding first")
+        state.pop(x.get("replaces"), None)      # a sale agreed in place of a planned separation
         state[x["deal"]] = x
-    state = {k: x for k, x in state.items() if x["status"] == "agreed" or x["published"] >= h["published"]}
+    sold = state.get(SPEEDWAY_SALE, {}).get("status") == "closed"
+    state = {k: x for k, x in state.items() if x["status"] != "closed" or x["published"] >= h["published"]}
     for x in state.values():
         if x["status"] == "closed":
             balance_tail += f"; closed, text only: the {x['deal']} ({x['source']}, {x['published']}: '{x['quote']}')"
+            continue
+        if x["status"] == "planned":
+            balance_tail += f"; announced, text only: the {x['deal']} plan ({x['source']}, {x['published']}: '{x['quote']}')"
             continue
         balance_tail += f"; pending, text only: the {x['deal']} agreement ({x['source']}, {x['published']}: '{x['quote']}')"
     ids = [h["source"]] + h.get("also_sources", []) + [p["source"] for p in prints] + facts["rule_t_sources"]   # rule T's years
@@ -415,8 +436,9 @@ def build(as_of, facts, raw, spx, engine, out):
     adj_q = latest["eps_adjusted"]
     adj_txt = (latest.get("items_note") or "the release lists no special items, so no adjusted EPS") if adj_q is None else (
                f"the quarter's adjusted EPS {f'${adj_q:.2f}' if adj_q >= 0 else f'$({-adj_q:.2f})'} (special items out)")
+    gal_txt = f"{r_['gallons']:,.0f} million gallons" if r_["gallons"] is not None else "not reported"
     activity = (f"Activity: refinery throughputs {r_['thru']:,.0f} thousand barrels a day, Speedway gasoline and distillate sales "
-                f"{r_['gallons']:,.0f} million gallons, pipeline volumes {r_['pipe']:,.0f} thousand barrels a day; {adj_txt}")
+                f"{gal_txt}, pipeline volumes {r_['pipe']:,.0f} thousand barrels a day; {adj_txt}")
     if latest.get("production_note"):   # a growth rate across a purchase
         activity += "; " + latest["production_note"]
     last_rev_y = max(rev)
@@ -431,7 +453,7 @@ def build(as_of, facts, raw, spx, engine, out):
 """
 MPC Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
 ──────────────────────────────────────────────────────────────────────
-{company} (NYSE: MPC)  ·  Refining and marketing, Speedway convenience stores and {"pipeline transportation" if seg == "pipeline" else "midstream"}
+{company} (NYSE: MPC)  ·  {"Refining and marketing, and midstream" if sold else "Refining and marketing, Speedway convenience stores and " + ("pipeline transportation" if seg == "pipeline" else "midstream")}
 Generated by retro/build_mpc.py from retro/facts/MPC.json: the constants below are the facts public on
 AS_OF; the engine underneath derives every scenario input from them by frozen rules. Do not edit by hand.
 
@@ -488,7 +510,7 @@ TAX_RATE      = {h["tax_rate"]}   # FY{h["check_year"] % 100:02d}'s provision fo
 {div_line}
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = "Pre-tax margin change"
-KIND_TEXT     = "A refining, fuel retail and {seg} company"
+KIND_TEXT     = "A refining{' and' if sold else ', fuel retail and'} {seg} company"
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} outlook ──
 LATEST          = {R(LATEST)}
@@ -520,7 +542,8 @@ CATALYST_4      = {R(cat4)}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
-        fh.write(head + engine)
+        # no Speedway volumes in the latest release: the signal's value is None (n/r, scored BASE by the engine's own rule), the rest unchanged
+        fh.write(head + (engine if latest["gallons_pct"] is not None else engine.replace('float(LATEST["gallons_pct"])', "None")))
     return tag, latest["quarter"], stage
 
 

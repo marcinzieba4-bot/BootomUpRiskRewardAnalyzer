@@ -7524,9 +7524,13 @@ try:
         f["deals"].append({"published": later, "source": last["source"], "deal": "PLANTED", "status": "agreed", "quote": "PLANTED"})
         for deal in sorted({x["deal"] for x in f0["deals"]}):
             f["deals"].append({"published": later, "source": last["source"], "deal": deal, "status": "closed", "quote": "PLANTED"})
+        for deal in sorted({x["deal"] for x in f0["deals"]}):           # and a plan that takes the place of every real one
+            f["deals"].append({"published": later, "source": last["source"], "deal": "PLANTED PLAN", "status": "planned", "replaces": deal,
+                               "quote": "PLANTED"})
         f["splits"].append({"published": later, "source": last["source"], "ratio": 7, "effective": later, "quote": "PLANTED"})
         for th in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"):
-            f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "reading": "PLANTED"})
+            f["theme_reads"].append({"theme": th, "published": later, "source": last["source"],
+                                     **{k: "PLANTED" for k in ("reading", "doc", "refining_quote", "transition_quote", "ev_quote")}})
         for k in ("guides", "guide_words", "restatements", "events", "company_names"):
             f[k].append({"published": later, "source": last["source"], "fy": 2099, "quote": "PLANTED"})
         with open(FACTS, "w", encoding="utf-8") as fh:
