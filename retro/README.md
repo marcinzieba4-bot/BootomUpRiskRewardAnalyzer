@@ -83639,7 +83639,7 @@ downloaded. The new ids are `CP59`-`CP82`. The generator asserts the SHA-256 of 
 - **EPS: the company's adjusted earnings per share,** which every Q4 release prints on the 10-Ks' basis: 2013 $5.70 (GAAP $6.43 from continuing operations), 2014 $5.30 (GAAP $4.60). 2009 and 2010 stay at GAAP
   ($2.44, $6.88), as before.
 - **FY2015 and FY2016 are excluded: losses on the company's figure too,** $(1.40) (GAAP $(3.58)) and $(2.66) (GAAP $(2.91)), the XOM FY2020 rule. Each leaves on its Q4 print, with its own days out of the window
-  ("8.1-yr ex-FY15 ex-FY16"); its revenue, shares and margins stay, and EPS growth is measured only between years in the history. Six usable years remain at every vintage.
+  ("8.1-yr ex-FY15 ex-FY16"); its revenue, shares and margins stay, and EPS growth is measured only between years in the history. Six usable years remain from the Q4 2014 print on (five on the dates before it, four before the Q4 2013 print).
 - **Current-FY EPS: the last full year in the history** (no filing guides EPS): FY12 $5.37 on 4 dates, FY13 $5.70 on 52, FY14 $5.30 on 153. **From 2016-02-05 (100 dates) the P/E is a price over earnings of 2014, made
   at an average oil price of $92.80 a barrel, while no quarter earned more than $0.16.** The rules set no limit on how long the last usable year stands (FCX 2015-2017 is the precedent).
 - **The P/E window still pairs prices with refining and EPS without it on all 209 dates.** The 838 trading days from 2009-01-02 to 2012-04-30 are 67% of the window on 2014-01-03 and 48% on 2017-12-29. Their multiples are about 31% too
