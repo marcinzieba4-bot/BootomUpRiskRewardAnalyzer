@@ -4809,6 +4809,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $7.67, 2016 $2.82). PSPI's recast restates 2012 ($8.38) from the Q4 2013 release and 2009 ($0.72) from the FY2013 10-K; its exchange is text.
   Two share counts give a net buyback from 2014-01-30. ENERGY_TRANSITION is on the watch list from 2015-12-18 (text only). BEAR is still the
   2009 trough, which makes every date RICH: leaving it out moves 0 classes alone, 21 with BASE on production growth.
+  2018-2021 (209 dates, 2018-01-05 to 2021-12-31; CHEAP 92, RICH 83, FAIR 34): appended by gen_psx_1821.py. Adjusted EPS 2017 $4.38 (GAAP $9.85 holds the
+  tax law's benefit), 2018 $11.71, 2019 $8.05; 2020 is a loss on both figures and excluded, so $8.05 stands through 2021. Sales are net of excise
+  taxes from 2018 against 2017 with them, as reported. From Q4 2018 CPChem's volumes come from the 10-Q (a Q4's are not reported: BASE). EV is on
+  the watch list from the FY2020 10-K (text only). From 2021-08-04 BASE is +95 to +152%/yr, the price rebound from 2020: read those 22 CHEAP
+  dates with care. GAAP EPS moves 81 classes. The Phillips 66 Partners merger is pending text in the last models.
 <!-- PSX notes end -->
 <!-- COP notes start -->
   COP (ConocoPhillips, NYSE: COP, CIK 1163165), the hundred-and-twenty-first ticker, sits in `staging/retrospective/COP` (2008-01-04 to

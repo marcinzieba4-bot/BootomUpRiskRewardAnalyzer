@@ -3,7 +3,8 @@
 folder, and require that no model dated before the fact's publication changes and that the first weekly date on or after it does.
 
     python3 retro/generators/psx/controls_psx.py [--from 2012-01-01] [--to 2013-12-31] [--part 1/4]
-    (2014-2017: --from 2014-01-01 --to 2017-12-31; only the facts published in the range are altered, and only its dates rebuilt)
+    (2014-2017: --from 2014-01-01 --to 2017-12-31; only the facts published in the range are altered, and only its dates rebuilt;
+     2018-2021: --from 2018-01-01 --to 2021-12-31)
 
 One control per fact: each print's refinery production (its growth re-derived), petroleum product sales, sales and pre-tax income, its
 adjusted quarter EPS (display) and its no-guide words shown, the Q4 release's full year (its EPS, a restated earlier year), each dividend, each
@@ -61,12 +62,20 @@ def main():
     for i, p in enumerate(facts["prints"]):
         for name, key, by in (("refinery production", "prod", 50), ("petroleum product sales", "products", 50), ("sales", "ns_m", 500),
                               ("pre-tax income", "pti_m", 100), ("CPChem volumes", "chem", 100)):
+            if p["raw"][key] is None:
+                continue   # not reported (a fourth quarter's CPChem volumes from 2018)
             ctl.append((f"{p['quarter']} {name}", p["published"], lambda f, i=i, k=key, b=by: bump(f["prints"][i], k, b)))
         ctl.append((f"{p['quarter']} adjusted EPS (display)", p["published"], lambda f, i=i: f["prints"][i].update(eps_adjusted=9.99)))
         if p["guide"].get("shown_only"):
             ctl.append((f"{p['quarter']} words shown", p["published"], lambda f, i=i: f["prints"][i]["guide"].update(shown_only="CONTROL")))
+        if p.get("excise_prior_m"):
+            ctl.append((f"{p['quarter']} year-ago excise taxes (text)", p["published"], lambda f, i=i: f["prints"][i].update(excise_prior_m=1.0)))
         if p.get("fy_actual"):
-            ctl.append((f"{p['quarter']} full year's EPS", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(eps=9.0)))
+            if p["fy_actual"]["excluded"]:
+                ctl.append((f"{p['quarter']} excluded year's note", p["published"],
+                            lambda f, i=i: f["prints"][i]["fy_actual"].update(excluded_note="CONTROL")))
+            else:
+                ctl.append((f"{p['quarter']} full year's EPS", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(eps=9.0)))
             y0 = next(iter(p["fy_actual"]["restates_eps"]), str(p["fy"] - 1))   # the year it restates, else the year before
             ctl.append((f"{p['quarter']} restated {y0}", p["published"],
                         lambda f, i=i, y0=y0: f["prints"][i]["fy_actual"].update(restates_eps={y0: 6.0})))
@@ -90,6 +99,9 @@ def main():
             ctl.append((f"{r['theme']} words of {r['published']}", max(r["published"], live[r["theme"]]),
                         lambda f, k=k: f["theme_reads"][k].update(transition_quote="CONTROL")))
             continue
+        if r.get("ev_quote"):
+            ctl.append((f"{r['theme']} words of {r['published']}", max(r["published"], live[r["theme"]]),
+                        lambda f, k=k: f["theme_reads"][k].update(ev_quote="CONTROL")))
         ctl.append((f"{r['theme']} reading of {r['published']}", max(r["published"], live[r["theme"]]),
                     lambda f, k=k: f["theme_reads"][k].update(reading="CONTROL")))
     ctl = [c for c in ctl if dates[0] <= c[1] <= dates[-1] or a.start <= c[1] <= a.end][part - 1::parts]

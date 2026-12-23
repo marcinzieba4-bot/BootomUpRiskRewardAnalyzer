@@ -83674,7 +83674,7 @@ reading, and ENERGY_TRANSITION's market-pricing date (2020-08-31) a decision on 
 
 <!-- end of CVX -->
 
-## PSX (Phillips 66): the hundred-and-twentieth ticker, in staging, from its 2012 spin-off, 2012-08-02 to 2017-12-29 (2008 to 2012-07-27: every date refused)
+## PSX (Phillips 66): the hundred-and-twentieth ticker, in staging, from its 2012 spin-off, 2012-08-02 to 2021-12-31 (2008 to 2012-07-27: every date refused)
 
 The PSX series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/PSX.json`, generated from the filings by `retro/generators/psx/gen_psx.py`), builder (`retro/build_psx.py`, the ABBV
@@ -83915,6 +83915,120 @@ Judgement calls that could carry hindsight, beside the 2012-2013 list, which sta
 is encoded. A 2018-2021 batch starts with the Q4 2017 release and the FY2017 10-K, appended by its own generator that asserts this sheet. The
 FY2016 10-K announces that revenue will be presented net of sales-based taxes under the new standard: decide when that seam enters. With the
 FY2017 year the ten-year window starts at 2008, and with FY2018's the 2008-2009 fall that sets BEAR leaves it.
+
+The hindsight results are in `staging/retrospective/PSX/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### PSX 2018-2021: the tax law's benefit out of 2017, the 2020 loss out of the history, sales net of excise taxes, EV on the watch list
+
+209 weekly dates, 2018-01-05 to 2021-12-31, none refused, on the same fact sheet, builder, engine and method (r2), with the rule-T thresholds
+of 2012-08-02 frozen. Built on 2026-12-23 in a session that did not open the earlier outcomes, `SERIES.md` or `FINDINGS.md`, or any file of
+COP. The 284 earlier models rebuild byte for byte. Every decision below applies an earlier rule, or is disclosed as a call, and was made
+before any outcome was computed.
+
+```bash
+python3 retro/tools/edgar.py fetch 1534701 <dir> --from 2011-11-01 --to 2021-12-31 \
+        --forms 10-12B 10-12B/A 8-K 8-K/A 10-K 10-K/A 10-Q S-4 424B3 424B2 S-3ASR
+python3 -I retro/generators/psx/gen_psx_1821.py --filings <dir>             # runs gen_psx_1417.py, asserts its sheet by hash, then appends
+python3 -I retro/tools/verbatim.py <dir>/checklist_psx_1821.json            # 305/305
+python3 retro/build_psx.py --weekly 2018-01-01 2021-12-31                   # 209 dates
+python3 retro/generators/psx/controls_psx.py --from 2018-01-01 --to 2021-12-31 [--part k/12]    # 147 controls
+python3 retro/generators/psx/sens_psx_1821.py <scratch> [k/6]               # the sensitivity below
+python3 retro/tools/firewall.py 2022-01-01 PSX                              # and the 53 other cutoffs named below
+```
+
+**A full-data batch.** `www.sec.gov` served every document to `edgar.py`'s generic client name. Read by the session's model, with no delegated
+transcription: the sixteen earnings releases from Q4 2017 to Q3 2021 with their supplemental data, the FY2017-FY2020 10-Ks, the 10-Qs (CPChem's
+volumes, dividends, guides) and every other 8-K by item text. Source ids `PSX34`-`PSX66`.
+
+- **Still no guide in numbers** of revenue, EPS or a margin. The 8-K of 2021-04-05 gives a range for a quarter already ended (a net loss, in
+  dollars only), so it adds nothing. Four company-wide figures about the period ahead (capital budgets, emission targets) are shown only.
+- **FY2017 is $4.38, not $9.85.** The Q4 2017 release (2018-02-02) is the first Phillips 66 filing in the sheet to carry the tax law of December
+  2017: a $2,735M provisional benefit. The year's net benefits ($2,837M) exceed its income without them ($2,269M), so it fails the mirror test
+  at GAAP; the company publishes the full year without the items, so that figure stands (the rule excludes only a year with none).
+- **FY2018 $11.71** (GAAP $11.80) and **FY2019 $8.05** (GAAP $6.77, with DCP Midstream's $853M impairment in it) are the releases' adjusted
+  figures. The impairment enters on 2019-10-25, with the Q3 2019 release. FY2019 also leaves out $65M before tax of inventory adjustments.
+- **FY2020 is excluded.** Adjusted EPS is itself a loss, $(0.89) (GAAP $(9.06)): the XOM FY2020 rule. From 2021-01-29 the year and its own
+  days leave the history and the P/E window ("8.7-yr ex-FY20"), and 2019's $8.05 stands as current EPS through 2021. Until then the days of 2020
+  carry $8.05 too.
+- **Sales net of excise taxes from 2018, a seam as published.** The company adopted the new revenue standard without restating earlier years
+  (its 10-Qs say the two "are not presented on a comparable basis"), and its own text gives the growth across the seam ("increased 3 percent"
+  in Q1 2018). So 2018's quarters are compared with 2017's as the releases print them ($3.0-3.4 billion of excise taxes a quarter in the
+  base), the models say so, and the revenue history steps in 2018 (the ACN FY19 and MNST ASC 606 readings). It lowers BASE by 13 to 19pp on the four 2018 prints.
+- **2008 leaves with FY2018** (2019-02-08) and 2009 with FY2019 (2020-01-31). BEAR is no longer 2009's -83%/yr but 2016's -63.2%/yr. XBULL
+  stays 2009 to 2011's +180%/yr until 2009 leaves, then is 2016 to 2018's +103.8%/yr.
+- **CPChem's volumes move to the 10-Q.** From the Q4 2018 release the supplemental data has no such table. The Q1-Q3 figures come from the 10-Q
+  of the same day (Q2 2021's was accepted after the close, so it dates 2021-08-04, the week's own date). No filing prints a fourth quarter's,
+  so on the prints of Q4 2018, Q4 2019 and Q4 2020 the signal is not reported and scores BASE. Year-ago quarters are as each 10-Q shows them (the 2020 and 2021 ones
+  revise three).
+- **Recasts:** no 10-K of the range restates a year's EPS, sales or share count (asserted). The FY2020 10-K has no selected data, so it supplies
+  its income statement's three years (the ACN FY21 rule).
+- **Net buyback:** the first count (2012) to the latest: +4.2%/yr with FY2017, then +5.0%, +5.0% and +4.7%. The 35 million shares bought from a Berkshire
+  Hathaway subsidiary (8-K of 2018-02-14) are a repurchase-program text, then inside the counts.
+- **Deal:** the agreement to merge with Phillips 66 Partners is text, pending, from 2021-10-27. The exchange of the partnership's incentive
+  distribution rights (2019) stays inside the group and adds nothing.
+- **Refineries:** the plan for Rodeo (8-K of 2020-08-12) and the conversion of Alliance (8-K accepted 2021-11-08 after the close) change no guided number
+  and are not deals, so they add nothing; no model names them. The later releases' special items carry the costs.
+- **Dividends:** $0.80 (Q2 2018 10-Q, 2018-07-27; the release says "14 percent"), $0.90 (Q2 2019 release), $0.92 (Q3 2021 release). Repurchases
+  are shown as suspended from the 8-K of 2020-03-24.
+- **Release timing.** Fourteen releases came on a Friday, before the open or during the session, and date their own day. Q1 2019 and Q2 2021 came on a Tuesday
+  and date the Wednesday.
+- **Durability: CYCLICAL, risk 2.** The FY2020 10-K rewrites its risk factors and no longer says "cyclical"; the kind now rests on "Our financial
+  results are affected by changing commodity prices and margins" and "Historically, margins have been volatile".
+- **Themes.** ENERGY_TRANSITION stays on the watch list, not re-filed: the FY2020 10-K's new risk factor on "Investor sentiment towards climate
+  change" says what could happen, not that the market prices it. **EV (live from 2020-01-01) names fuel retail in its scope.** The FY2018 and
+  FY2019 10-Ks name no electric vehicles, so the models say why it is not on the list. From the FY2020 10-K (2021-02-24) it is:
+  "Advanced technology and increased use of vehicles that do not use petroleum-based transportation fuels ... would reduce demand for motor
+  fuel." (The FY2016 and FY2017 10-Ks name electric vehicles among technologies to monitor, before the theme is live.) CRYPTO is out of scope.
+  CLOUD's reading now says that the 10-Ks name it only among service providers. All text only.
+
+Controls and checks (before any outcome):
+- **Controls:** 147 of 147 change the first weekly date on or after their fact and none before. The 55 of 2012-2013 and the 142 of 143 of
+  2014-2017 (one inert, as before) were rerun and still pass.
+- **Leak scan:** 58,014 pairs, 15 hits, all read and cleared. Twelve are a year's sales from its Q4 release before the 10-K repeats them; three
+  (2062, 2097, 2141) are trading-day counts of the P/E window. `forward_refs.py`: 1, "2030" inside the Q3 2021 release's own quoted target.
+  `selftext.py`: 4 misses, the token "Ks" of "10-Ks".
+- **Wording read by hand:** one engine comment said on 2019-02-08 that no fourth quarter has CPChem volumes, which spoke for later reports. It now
+  speaks for the print in force. Changed before outcomes; no number moved.
+- **`retro_tool run`:** passes on all 209 dates. 42 warnings: "2030" as above on 10 dates, trading-day counts read as years on 32.
+- **Firewall:** 54 cutoffs pass, 0 files changed in up to 493 models: 2018-01-01, 2019-01-01, 2020-01-01, 2020-10-21, 2020-10-22, 2021-01-01, 2021-08-05,
+  2022-01-01, and each release, 10-K, dividend, program and deal date with the day after it. The plants now include EV and CRYPTO readings
+  and a closing of the Phillips 66 Partners merger. Three cutoffs were repeated after the comment above changed.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 92, RICH 83, FAIR 34; tiers BUY 90, WATCHLIST 46, AVOID 42, ACCUMULATE 31.** All eight robustness variants agree on 124 dates.
+- **The class follows the EPS anchor more than the price.** It is RICH on every date but one to 2019-02-01, on $2.82 and $4.38. On 2019-02-08 the $11.71 of 2018
+  enters and all 51 dates to 2020-01-24 read CHEAP at about 7-10x.
+- **BASE swings with sales against a base distorted by the pandemic.** It is -36% to -56%/yr from 2020-07-31 to 2021-04-23. The Q2 2021 print's sales
+  growth of +147.4% makes it **+152%/yr** (+95%/yr after Q3), above the best two-year run, so BULL and XBULL take it and all 22 dates from
+  2021-08-04 read CHEAP with a Ratio B of 0.09-0.20. Those 22 dates measure the rebound of prices from 2020, not the company.
+- **In 2020 and 2021 the anchor is 2019's $8.05,** by rule, although 2020 itself was a loss. "6-11x earnings" on those dates is a multiple of
+  the last profitable year.
+- **Display:** the engine's EPS check uses the last year's margin and tax rate, so it reads (1−-47.6%) on FY2017 and gives a loss on FY2020. It feeds no result.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| GAAP EPS in every year (2017 at $9.85, the tax benefit in) | 81 (2018-02-02 to 2021-07-30, both ways) | 114 |
+| 2017 excluded instead of its adjusted figure | 24 (21 FAIR to RICH) | 87 |
+| BASE on refinery production growth instead of sales growth; the same with 2008-2010 left out | 17 each (both ways) | 34; 38 |
+| 2018's sales growth and margin change without 2017's excise taxes | 12 (RICH to FAIR, 2018-10-19 to 2019-02-01) | 28 |
+| the unreported CPChem volumes at the XBULL value; at the BEAR value | 12; 0 | 0 |
+| no net buyback in BASE | 9 (FAIR to RICH) | 21 |
+| 2008-2010 left out of the EPS history; the when-issued days in the window | 0 each | 6; 7 |
+| every signal at its XBULL value; at its BEAR value | 51; 27 | 0 |
+
+Judgement calls that could carry hindsight, beside the earlier lists, which stand:
+- adjusted EPS (81 classes against GAAP: the call that matters most here), and within it 2017 kept at $4.38 (24);
+- FY2020 excluded as a loss, so that 2019's EPS stands for two years: the rule's own result, but it decides every date of 2021;
+- sales growth as BASE for a refiner (17), with 2018 measured across the excise-tax seam (12);
+- unreported CPChem volumes scored BASE rather than derived from the 10-Ks' yearly totals (0 to 12);
+- EV on the watch list only from the FY2020 10-K, ENERGY_TRANSITION not re-filed, the refinery plans left out of the text (text only).
+
+**Ready to extend.** The builder refuses dates after 2021-12-31, new themes (GENAI goes live on 2022-11-30, GLP1 in 2023), splits and numeric guides until each is
+encoded. A 2022-2026 batch starts with the Q4 2021 release and the FY2021 10-K, appended by its own generator that asserts this sheet. The Phillips 66 Partners merger is
+pending in the last models. FY2020 stays in the ten-year window, excluded, to the FY2029 vintage; 2011 leaves with FY2021. Look first for changes in the
+segments, in the special items the adjusted figure removes, and in what CPChem's table prints.
 
 The hindsight results are in `staging/retrospective/PSX/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
