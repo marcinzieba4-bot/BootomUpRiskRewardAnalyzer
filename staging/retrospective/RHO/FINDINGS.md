@@ -415,7 +415,7 @@ The bearer share closed at CHF 404.20 on 2022-01-07, peaked at 433.00 on 2022-04
 3. **It came early.** The first CHEAP date (2023-02-10, CHF 307.00) was followed by another fall of about a quarter. All eight dates that cleared the hurdle lie between 2023-11-24 and 2024-01-26, near the low.
 4. **Class and tier disagreed in 2023.** Between May and September 14 RICH dates carried ACCUMULATE or BUY: the P/E sat just above the line while the EPP gap was already small. They returned -6.5% to +9.1%, so RICH was the better word there.
 5. **The gap sits where the shares were cheapest.** The lowest close of the range, CHF 231.60, falls among the 52 refused dates. Results for CHEAP in this range are therefore incomplete, and probably look worse than a full series would: the shares stood at 293.00 on the last refused date.
-6. **An early look at 2025.** The one-year view of the 29 CHEAP dates is +29.2% at the median and that of the 19 RICH dates with one is +23.7%: a rising share lifted both, and CHEAP by a little more. One year is not the horizon the call is judged on.
+6. **An early look at 2025.** The one-year view of the 29 CHEAP dates is +29.2% at the median and that of the 18 RICH dates with one is +22.8%: a rising share lifted both, and CHEAP by a little more. One year is not the horizon the call is judged on.
 7. **The CHEAP dates rest on leaving impairments out of EPS** (41 of the 61 change with EPS as reported). Nothing here says which basis is better: only 32 of them have a result.
 
 ## Tables
@@ -548,6 +548,6 @@ The same split for both labels, read from the models' own fields:
 - **Against the index the share lost most of the time:** 28% of all dates beat SPY over two years, and 28% cleared 15% a year.
 - **Labels that hold in every robustness variant were right more often than the others** (67% against 51%).
 - **The kind** is DURABLE throughout; no disruption theme ever applied.
-- **Not scored yet:** the 48 dates from 2025-01-31 to 2025-12-23 have a one-year view (CHEAP +29.2%, RICH +23.7% at the median); the 51 of 2025-12-30 to 2026-12-18 have none. The last, 2026-12-18, is RICH, AVOID at CHF 410.80.
+- **Not scored yet:** the 47 dates from 2025-01-31 to 2025-12-19 have a one-year view (CHEAP +29.2%, RICH +22.8% at the median); the 52 of 2025-12-23 to 2026-12-18 have none. The last, 2026-12-18, is RICH, AVOID at CHF 410.80.
 - **Hypotheses, to test elsewhere and never to fold into RHO's method:** (1) RICH is worth acting on when the EPS in use is below its peak, and worth little on record EPS; (2) the distance to the EPP floor ranks entries within a year better than the class does; (3) a
   ten-year median that rests on an older regime (the bearer share's premium of 1998-2003, the multiples of 2004-2007) makes CHEAP last for years without a payoff.

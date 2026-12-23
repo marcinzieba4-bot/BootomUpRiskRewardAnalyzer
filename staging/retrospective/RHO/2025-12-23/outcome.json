@@ -13,15 +13,6 @@
    "benchmark_total_return_pct": 7.2,
    "excess_pct": -5.8,
    "hurdle_pct": 7.2
-  },
-  "1y": {
-   "date": "2026-12-23",
-   "price": 418.6,
-   "dividends": 10.8,
-   "total_return_pct": 27.3,
-   "benchmark_total_return_pct": 7.3,
-   "excess_pct": 20.1,
-   "hurdle_pct": 15.0
   }
  },
  "within_2y": {

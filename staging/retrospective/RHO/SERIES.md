@@ -817,53 +817,53 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2024-01-12 | $272.00 | - | 1.45 | -0.32 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +35.8% | -13.1pp | +7.8% | ✓ |
 | 2024-01-19 | $263.40 | - | 1.45 | -0.14 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +41.7% | -4.6pp | +11.8% | ✓ |
 | 2024-01-26 | $263.60 | - | 1.45 | -0.15 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +42.6% | -2.5pp | +12.3% | ✓ |
-| 2025-01-31 | $303.40 | Roche investor update on the 2024 results | 2.05 | -0.58 | 0.90x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +19.1% | - |
-| 2025-02-07 | $308.20 | Roche investor update on the 2024 results | 2.05 | -0.71 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +17.2% | - |
-| 2025-02-14 | $317.00 | Roche investor update on the 2024 results | 2.05 | -0.90 | 1.20x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +13.9% | - |
-| 2025-02-21 | $317.60 | Roche investor update on the 2024 results | 2.05 | -0.92 | 1.25x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +13.6% | - |
-| 2025-02-28 | $316.20 | Roche investor update on the 2024 results | 2.05 | -0.89 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +14.0% | - |
-| 2025-03-07 | $323.60 | Roche investor update on the 2024 results | 2.05 | -1.04 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +11.3% | - |
-| 2025-03-14 | $323.80 | Roche investor update on the 2024 results | 2.05 | -1.04 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +11.4% | - |
-| 2025-03-21 | $328.20 | Roche investor update on the 2024 results | 2.05 | -1.12 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.3% | - |
-| 2025-03-28 | $313.20 | Roche investor update on the 2024 results | 2.05 | -0.83 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +15.9% | - |
-| 2025-04-04 | $277.80 | Roche investor update on the 2024 results | 2.05 | -0.00 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +30.9% | - |
-| 2025-04-11 | $257.60 | Roche investor update on the 2024 results | 2.05 | +0.64 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +41.5% | - |
-| 2025-04-17 | $269.80 | Roche investor update on the 2024 results | 2.05 | +0.17 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +35.5% | - |
-| 2025-04-25 | $279.20 | Roche investor update on the 2024 results | 2.25 | +0.05 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +31.3% | - |
-| 2025-05-02 | $291.80 | Roche investor update on the 2024 results | 2.25 | -0.24 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +26.0% | - |
-| 2025-05-09 | $277.40 | Roche investor update on the 2024 results | 2.25 | +0.09 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +33.0% | - |
-| 2025-05-16 | $274.40 | Roche investor update on the 2024 results | 2.25 | +0.14 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +34.8% | - |
-| 2025-05-23 | $277.00 | Roche investor update on the 2024 results | 2.25 | +0.08 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +34.0% | - |
-| 2025-05-30 | $280.00 | Roche investor update on the 2024 results | 2.25 | +0.01 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +32.9% | - |
-| 2025-06-06 | $286.60 | Roche investor update on the 2024 results | 2.25 | -0.15 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +30.4% | - |
-| 2025-06-13 | $286.40 | Roche investor update on the 2024 results | 2.25 | -0.15 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +31.0% | - |
-| 2025-06-20 | $275.60 | Roche investor update on the 2024 results | 2.25 | +0.10 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +36.8% | - |
-| 2025-06-27 | $277.80 | Roche investor update on the 2024 results | 2.25 | +0.05 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +36.3% | - |
-| 2025-07-04 | $276.40 | Roche investor update on the 2024 results | 2.25 | +0.07 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +37.5% | - |
-| 2025-07-11 | $273.80 | Roche investor update on the 2024 results | 2.25 | +0.12 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +39.5% | - |
-| 2025-07-18 | $273.40 | Roche investor update on the 2024 results | 2.25 | +0.14 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +40.4% | - |
-| 2025-07-25 | $274.40 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.00 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +40.5% | - |
-| 2025-07-31 | $272.80 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.05 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +41.6% | - |
-| 2025-08-08 | $257.80 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.59 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +50.3% | - |
-| 2025-08-15 | $267.60 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.36 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +45.2% | - |
-| 2025-08-22 | $273.60 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.00 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +42.4% | - |
-| 2025-08-29 | $274.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.01 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +42.4% | - |
-| 2025-09-05 | $289.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.37 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +35.6% | - |
-| 2025-09-12 | $279.80 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.14 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +41.1% | - |
-| 2025-09-19 | $276.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.07 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +43.6% | - |
-| 2025-09-26 | $265.40 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.40 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +50.1% | - |
-| 2025-10-03 | $301.00 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.73 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +33.4% | - |
-| 2025-10-10 | $305.00 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.82 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +32.9% | - |
-| 2025-10-17 | $296.00 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.61 | 0.88x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +37.9% | - |
-| 2025-10-24 | $284.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.30 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +44.2% | - |
-| 2025-10-31 | $271.80 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.01 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +50.9% | - |
-| 2025-11-07 | $279.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.18 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +47.4% | - |
-| 2025-11-14 | $300.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.75 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +37.1% | - |
-| 2025-11-21 | $326.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.27 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +26.4% | - |
-| 2025-11-28 | $319.40 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.14 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.2% | - |
-| 2025-12-05 | $321.60 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.19 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +27.7% | - |
-| 2025-12-12 | $326.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.28 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +25.1% | - |
-| 2025-12-19 | $334.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.45 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +24.3% | - |
+| 2025-01-31 | $303.40 | Roche investor update on the 2024 results | 2.05 | -0.58 | 0.90x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +19.0% | - |
+| 2025-02-07 | $308.20 | Roche investor update on the 2024 results | 2.05 | -0.71 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +17.1% | - |
+| 2025-02-14 | $317.00 | Roche investor update on the 2024 results | 2.05 | -0.90 | 1.20x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +13.8% | - |
+| 2025-02-21 | $317.60 | Roche investor update on the 2024 results | 2.05 | -0.92 | 1.25x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +13.5% | - |
+| 2025-02-28 | $316.20 | Roche investor update on the 2024 results | 2.05 | -0.89 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +13.9% | - |
+| 2025-03-07 | $323.60 | Roche investor update on the 2024 results | 2.05 | -1.04 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +11.2% | - |
+| 2025-03-14 | $323.80 | Roche investor update on the 2024 results | 2.05 | -1.04 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +11.3% | - |
+| 2025-03-21 | $328.20 | Roche investor update on the 2024 results | 2.05 | -1.12 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.2% | - |
+| 2025-03-28 | $313.20 | Roche investor update on the 2024 results | 2.05 | -0.83 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +15.8% | - |
+| 2025-04-04 | $277.80 | Roche investor update on the 2024 results | 2.05 | -0.00 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +30.8% | - |
+| 2025-04-11 | $257.60 | Roche investor update on the 2024 results | 2.05 | +0.64 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +41.4% | - |
+| 2025-04-17 | $269.80 | Roche investor update on the 2024 results | 2.05 | +0.17 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +35.4% | - |
+| 2025-04-25 | $279.20 | Roche investor update on the 2024 results | 2.25 | +0.05 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +31.2% | - |
+| 2025-05-02 | $291.80 | Roche investor update on the 2024 results | 2.25 | -0.24 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +25.9% | - |
+| 2025-05-09 | $277.40 | Roche investor update on the 2024 results | 2.25 | +0.09 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +32.9% | - |
+| 2025-05-16 | $274.40 | Roche investor update on the 2024 results | 2.25 | +0.14 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +34.7% | - |
+| 2025-05-23 | $277.00 | Roche investor update on the 2024 results | 2.25 | +0.08 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +33.9% | - |
+| 2025-05-30 | $280.00 | Roche investor update on the 2024 results | 2.25 | +0.01 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +32.8% | - |
+| 2025-06-06 | $286.60 | Roche investor update on the 2024 results | 2.25 | -0.15 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +30.3% | - |
+| 2025-06-13 | $286.40 | Roche investor update on the 2024 results | 2.25 | -0.15 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +30.9% | - |
+| 2025-06-20 | $275.60 | Roche investor update on the 2024 results | 2.25 | +0.10 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +36.7% | - |
+| 2025-06-27 | $277.80 | Roche investor update on the 2024 results | 2.25 | +0.05 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +36.2% | - |
+| 2025-07-04 | $276.40 | Roche investor update on the 2024 results | 2.25 | +0.07 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +37.4% | - |
+| 2025-07-11 | $273.80 | Roche investor update on the 2024 results | 2.25 | +0.12 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +39.3% | - |
+| 2025-07-18 | $273.40 | Roche investor update on the 2024 results | 2.25 | +0.14 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +40.3% | - |
+| 2025-07-25 | $274.40 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.00 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +40.4% | - |
+| 2025-07-31 | $272.80 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.05 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +41.5% | - |
+| 2025-08-08 | $257.80 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.59 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +50.2% | - |
+| 2025-08-15 | $267.60 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.36 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +45.1% | - |
+| 2025-08-22 | $273.60 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.00 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +42.2% | - |
+| 2025-08-29 | $274.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.01 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +42.3% | - |
+| 2025-09-05 | $289.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.37 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +35.5% | - |
+| 2025-09-12 | $279.80 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.14 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +41.0% | - |
+| 2025-09-19 | $276.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.07 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +43.5% | - |
+| 2025-09-26 | $265.40 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.40 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +50.0% | - |
+| 2025-10-03 | $301.00 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.73 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +33.3% | - |
+| 2025-10-10 | $305.00 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.82 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +32.8% | - |
+| 2025-10-17 | $296.00 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.61 | 0.88x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +37.8% | - |
+| 2025-10-24 | $284.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.30 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +44.1% | - |
+| 2025-10-31 | $271.80 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.01 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +50.8% | - |
+| 2025-11-07 | $279.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.18 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +47.3% | - |
+| 2025-11-14 | $300.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.75 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +37.0% | - |
+| 2025-11-21 | $326.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.27 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +26.3% | - |
+| 2025-11-28 | $319.40 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.14 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.1% | - |
+| 2025-12-05 | $321.60 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.19 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +27.5% | - |
+| 2025-12-12 | $326.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.28 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +24.7% | - |
+| 2025-12-19 | $334.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.45 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +23.9% | - |
 | 2025-12-23 | $337.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.50 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2025-12-30 | $335.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.47 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-01-09 | $348.80 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.66 | 3.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
