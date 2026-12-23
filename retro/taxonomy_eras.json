@@ -1661,6 +1661,21 @@
     "note": "NVIDIA's notebook graphics-switching technology; first in an NVIDIA filing in its Q4 FY10 earnings 8-K (accepted 2010-02-17 16:50 ET, after the close, so it counts from the next trading day), EDGAR full-text search"
    },
    {
+    "term": "Halyard",
+    "first_seen": "2014-07-22",
+    "note": "the company formed for Kimberly-Clark's health care spin-off; first in a Kimberly-Clark filing on this date (approx: the earliest date on the first page of EDGAR full-text search results under CIK 55785)"
+   },
+   {
+    "term": "Softex",
+    "first_seen": "2020-09-03",
+    "note": "the Indonesian personal care company Kimberly-Clark acquired in 2020; first in a Kimberly-Clark filing on this date (approx: the earliest date on the first page of EDGAR full-text search results under CIK 55785)"
+   },
+   {
+    "term": "Thinx",
+    "first_seen": "2022-04-15",
+    "note": "the underwear company in which Kimberly-Clark took a majority stake in 2022; first in a Kimberly-Clark filing on this date (approx: the earliest date on the first page of EDGAR full-text search results under CIK 55785)"
+   },
+   {
     "term": "Kepler",
     "first_seen": "2012-02-16",
     "note": "NVIDIA's GPU architecture after Fermi; first in an NVIDIA filing in its Q4 FY12 earnings 8-K (accepted 2012-02-15 16:40 ET, after the close, so it counts from the next trading day), EDGAR full-text search"

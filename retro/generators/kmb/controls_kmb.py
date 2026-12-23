@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Controls for the KMB series (in memory; nothing on disk changes): alter one value of each dated fact, rebuild every weekly date of
+the range, and require that no model dated before the fact's publication changes; report whether the first weekly date on or after it
+changes (a fact that changes nothing is 'inert').
+
+    python3 retro/generators/kmb/controls_kmb.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+
+Each print's net sales are raised 10% with every derived field re-derived (a Q4 print's full-year EPS +$0.01 as well), each vintage's
+last-year EPS and net sales are raised, each guide's numbers moved (EPS +$0.10, a sales range +1 point; words: their text), and each
+dividend set to $0.99 a quarter. The controls run in four processes.
+"""
+import argparse
+import contextlib
+import copy
+import io
+import json
+import multiprocessing as mp
+import os
+import sys
+import tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(os.path.dirname(HERE)))
+import build_kmb as B  # noqa: E402
+
+ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+ap.add_argument("--from", dest="frm", default="2007-01-01")
+ap.add_argument("--to", default="2009-12-31")
+ap.add_argument("--start", default="2008-01-01")
+ap.add_argument("--end", default="2009-12-31")
+a = ap.parse_args()
+facts0 = json.load(open(B.FACTS, encoding="utf-8"))
+engine = open(B.ENGINE, encoding="utf-8").read()
+raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
+dates = B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"])
+
+
+def build_all(f):
+    with tempfile.TemporaryDirectory() as out, contextlib.redirect_stdout(io.StringIO()):
+        for d in dates:
+            B.build(d, f, raw, spx, engine, out)
+        return {d: open(os.path.join(out, d, "model.py"), encoding="utf-8").read() for d in dates}
+
+
+def bump_print(p):
+    if "fy_actual" in p:
+        p["fy_actual"]["eps"] = round(p["fy_actual"]["eps"] + 0.01, 4)
+    r = p["raw"]
+    r["sales_m"] = round(r["sales_m"] * 1.1, 6)
+    mg = lambda x, s: round(x / s * 100 + 0.0, 2)
+    sp = round((r["sales_m"] / r["sales_prior_m"] - 1) * 100 + 0.0, 1)
+    r["table_total"] = sp
+    gm, opm = mg(r["gross_m"], r["sales_m"]), mg(r["op_m"], r["sales_m"])
+    p.update(sales_b=round(r["sales_m"] / 1000, 4), sales_pct=sp, org_pct=round(sp - r["currency"], 1), gm=gm,
+             gm_bp=round((gm - mg(r["gross_prior_m"], r["sales_prior_m"])) * 100, 1), opm=opm,
+             opm_bp=round((opm - mg(r["op_prior_m"], r["sales_prior_m"])) * 100, 1))
+
+
+def bump_vintage(v):
+    y = max(v["eps_normalized"])
+    v["eps_normalized"][y] = round(v["eps_normalized"][y] + 0.01, 4)
+    v["revenue_usd_b"][y] = round(v["revenue_usd_b"][y] + 0.5, 4)
+
+
+def bump_guide(g):
+    if g["kind"] == "eps":
+        g["eps_guide"] = [round(x + 0.10, 4) for x in g["eps_guide"]]
+    elif g["kind"] in ("fy_org", "fy_sales"):
+        k = "org_pct" if g["kind"] == "fy_org" else "sales_pct"
+        g[k] = [x + 1 for x in g[k]]
+    else:
+        g["quote"] += " (control)"
+
+
+LISTS = [("prints", bump_print, lambda x: f"{x['quarter']} print, net sales +10%"),
+         ("history_vintages", bump_vintage, lambda x: f"{x['fy_label']} vintage, last year's EPS +0.01 and net sales +0.5"),
+         ("guides", bump_guide, lambda x: f"FY{x['fy']} {x['kind']} guide ({x['doc']})"),
+         ("dividends", lambda x: x.update(quarterly=0.99), lambda x: "dividend, $0.99 a quarter")]
+CS = [(k, i, name(x), x["published"]) for k, _, name in LISTS for i, x in enumerate(facts0[k]) if a.frm <= x["published"] <= a.to]
+BUMP = {k: fn for k, fn, _ in LISTS}
+
+
+def one(c):
+    f = copy.deepcopy(facts0)
+    BUMP[c[0]](f[c[0]][c[1]])
+    r = build_all(f)
+    return [d for d in dates if r[d] != BASE[d]]
+
+
+BASE = build_all(facts0)
+with mp.get_context("fork").Pool(4) as pool:
+    res = pool.map(one, CS, chunksize=1)
+bad = live = miss = 0
+for (k, i, name, pub), ch in zip(CS, res):
+    early = [d for d in ch if d < pub]
+    first = min((d for d in dates if d >= pub), default=None)
+    bad += bool(early)
+    live += bool(ch)
+    miss += bool(ch) and first not in ch
+    print(f"{name} (published {pub}): {len(ch)} dates change, {ch[0] if ch else '-'} to {ch[-1] if ch else '-'}; before publication "
+          f"{len(early)}; first weekly date on/after it {first} {'changes' if first in ch else 'unchanged'}")
+print(f"KMB {len(dates)} dates, {len(CS)} controls: {live} change dates on or after their publication ({miss} of them not from the first "
+      f"weekly date), {len(CS) - live} inert, {bad} change an earlier date")
+sys.exit(1 if bad else 0)

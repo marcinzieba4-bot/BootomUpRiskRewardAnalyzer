@@ -1071,6 +1071,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <KO plant>
          # </KO plant>
          # <KMB plant>
+         "KMB": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period="PLANTED", sales_b=0.01,
+                     sales_pct=-60.0, org_pct=-61.0, vol_pct=-60.0, price_pct=-60.0, gm=10.0, gm_bp=-4000.0, opm=-50.0, opm_bp=-10000.0,
+                     eps_q=0.01, eps_q_prior=9.99, diluted_shares_m=1.0, sales_note="PLANTED", org_note="PLANTED", margin_note="PLANTED",
+                     eps_note="PLANTED", next_print="PLANTED", rows={"change": "PLANTED"},
+                     raw=dict(sales_m=4, sales_prior_m=10, gross_m=1, gross_prior_m=5, op_m=-2, op_prior_m=5, op_reported_m=-2, table_total=-60.0,
+                              volume=-60.0, price=-60.0, mix=0.0, currency=1.0, eps_q=0.01, eps_q_prior=9.99, dil_sh_m=1.0)),
          # </KMB plant>
          # <CL plant>
          # </CL plant>
@@ -6945,6 +6951,35 @@ try:
     # <KO firewall block>
     # </KO firewall block>
     # <KMB firewall block>
+    if TICKER == "KMB":    # a later vintage whose every text and figure the models quote is planted; later guides of every kind for every
+                           # fiscal year guided before CUTOFF and for the cutoff's fiscal year and the next; a later Q4 print with absurd
+                           # full-year actuals for the year after the latest vintage; a later dividend and listing (KMB 2008-2009)
+        f["guides"] = [g for g in f["guides"] if "kind" in g]      # the generic plant's guide: fields this builder refuses (it is never read)
+        v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", prev_fy_op_margin_note="PLANTED",
+                 check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", prev_fy_sales_growth=-60.0,
+                 fcf_b=99.0, fcf_label="PLANTED", fcf_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]],
+                 groups_basis="PLANTED", margin_signal_name="PLANTED", kind_text="PLANTED", why="PLANTED", pe_window_start="2099-01-01",
+                 op_margins={y: -50.0 for y in v["eps_normalized"]}, revenue_usd_b={y: 0.01 for y in v["eps_normalized"]},
+                 diluted_shares_m={y: 1.0 for y in v["eps_normalized"]}, eps_gaap={y: 0.01 for y in v["eps_normalized"]},
+                 fiscal_year_ends={y: f"{y}-12-31" for y in v["eps_normalized"]},
+                 **{k: {y: last["source"] for y in v["eps_normalized"]} for k in ("eps_sources", "revenue_sources", "shares_sources")})
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            base = {"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"}
+            f["guides"] += [{**base, "kind": "eps", "eps_guide": [0.01, 0.02], "basis": "adjusted", "note": "PLANTED"},
+                            {**base, "kind": "eps", "eps_guide": [0.03, 0.04], "basis": "reported"},
+                            {**base, "kind": "fy_org", "org_pct": [-99, -98]}, {**base, "kind": "fy_org_words", "why": "PLANTED"},
+                            {**base, "kind": "fy_sales", "sales_pct": [-99, -98], "for_base": "PLANTED"},
+                            {**base, "kind": "op_words", "why": "PLANTED"}]
+        y = max(int(k) for x in f["history_vintages"] if x["published"] < cutoff for k in x["eps_normalized"]) + 1
+        q4 = copy.deepcopy(last)
+        q4.update(quarter=f"Q4 {y}", fy=y, q=4, fy_actual=dict(
+            fy=y, fy_label="PLANTED", eps=0.01, eps_gaap=0.01, revenue_usd_b=0.01, diluted_shares_m=1.0, margin=-50.0, margin_note="PLANTED",
+            pretax_margin=-50.0, pretax_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", sales_growth=-60.0, note="PLANTED",
+            rows=["PLANTED"]))
+        f["prints"].append(q4)
+        f["dividends"].append({"published": later, "quarterly": 99.0, "source": last["source"], "note": "PLANTED"})
+        f["listings"].append({"symbol": "PLANTED", "exchange": "PLANTED", "published": later, "effective": later, "source": last["source"],
+                              "note": "PLANTED"})
     # </KMB firewall block>
     # <CL firewall block>
     # </CL firewall block>
