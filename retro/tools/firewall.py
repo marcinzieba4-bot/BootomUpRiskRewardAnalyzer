@@ -6972,14 +6972,16 @@ try:
                  eps_gaap={**v["eps_gaap"], "2099": 0.01}, kind="CYCLICAL" if v["kind"] == "DURABLE" else "DURABLE", cloud_note="PLANTED",
                  eps_basis={y: "GAAP" for y in v["eps_normalized"]}, eps_company={y: 0.01 for y in v["eps_normalized"]},
                  eps_company_sources=dict(v["eps_sources"]),
-                 theme_notes={t: "PLANTED" for t in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}, recast=False)      # (2014-2017)
+                 theme_notes={t: "PLANTED" for t in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}, recast=False,
+                 eps_excluded={"2099": "PLANTED"})      # (2014-2017; EV, CRYPTO and the excluded year 2018-2021)
         f["company_names"] = [n for n in f["company_names"] if n["published"] < cutoff] + [
             {"published": later, "effective": later, "company": "PLANTED", "source": last["source"], "quote": "PLANTED"}]
         f["listings"] = [x for x in f["listings"] if x["published"] < cutoff] + [
             {"published": later, "effective": later, "exchange": "PLANTED", "symbol": "PLANTED", "source": last["source"], "note": "PLANTED"}]
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]
         for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
-            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "off_basis": "PLANTED organic", **GUIDE_PLANT})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "off_basis": "PLANTED organic", "revenue_guide": [99, 99],
+                                "revenue_fx": [-99, -99], **GUIDE_PLANT})      # (2018-2021) a revenue guide
         f["dividends"] = [d for d in f["dividends"] if d["published"] < cutoff] + [
             {"published": later, "source": last["source"], "rate_source": last["source"], "quarterly": q, "note": "PLANTED", "capital": "PLANTED"}
             for q in (9.99, 0.0)]
