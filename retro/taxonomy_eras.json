@@ -2257,6 +2257,21 @@
     "note": "salesforce.com's collaboration application; first in its Q4 FY10 release (8-K accepted 2010-02-24 16:32 ET, after the close); EDGAR full-text search, CIK 1108524"
    },
    {
+    "term": "Optic White",
+    "first_seen": "2011-07-28",
+    "note": "Colgate-Palmolive's whitening toothpaste line; first in its Q2 2011 release (8-K of 2011-07-28); EDGAR full-text search, CIK 21665"
+   },
+   {
+    "term": "Filorga",
+    "first_seen": "2019-07-11",
+    "note": "the skin care business Colgate-Palmolive agreed to buy; first in its 8-K of 2019-07-11; EDGAR full-text search, CIK 21665"
+   },
+   {
+    "term": "Hello Products",
+    "first_seen": "2020-01-31",
+    "note": "the oral care business Colgate-Palmolive bought; first in its Q4 2019 release (8-K of 2020-01-31); EDGAR full-text search, CIK 21665"
+   },
+   {
     "term": "Heroku",
     "first_seen": "2010-12-08",
     "note": "the platform salesforce.com acquired; first in a salesforce.com filing in its 8-K of 2010-12-08 (accepted 06:38 ET, before the open); EDGAR full-text search, CIK 1108524"

@@ -4935,7 +4935,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   hindsight only.
 <!-- KMB notes end -->
 <!-- CL notes start -->
-  CL (in progress)
+  CL (Colgate-Palmolive Company, NYSE: CL, CIK 21665), the hundred-and-twenty-seventh ticker, sits in `staging/retrospective/CL`: 105 weekly dates,
+  2008-01-04 to 2009-12-31, none refused. Own fact sheet (`gen_cl.py`), builder (the ECL builder with Colgate's fields) and engine. EPS is the
+  company's figure excluding the 2004 Restructuring Program and a few listed items for 2004-2008, as reported before; 2006 is $3.00 until the Q4 2007
+  release prints $2.91 (`prior_eps`). All guidance is in words or a gross margin range (text only), so the last full year's EPS stands and BASE takes
+  the latest quarter's organic sales growth (volume excluding divested businesses plus pricing). Yahoo's prices are multiplied back for the 2013 split
+  (`LATER_SPLITS`; no model names it); the 10-Ks' price tables are closing prices and match to the cent. Signals: organic sales, volume, net sales, the
+  operating and the gross margin. DURABLE, no theme in scope. CHEAP and BUY on all 105 dates, on the ten-year window's 1998-2001 multiples (a
+  five-year window moves 54 classes). A later range adds its own generator (`gen_cl_2010.py`) and needs a `splits` record for 2013.
+  Details: retro/README.md, "CL"; outcomes and FINDINGS.md are hindsight only.
 <!-- CL notes end -->
 <!-- KHC notes start -->
   KHC (The Kraft Heinz Company, CIK 0001637459, Nasdaq; in staging, 2017-02-17 to 2017-12-29, 46 dates): the stock lists on 2015-07-06. 392 dates before it

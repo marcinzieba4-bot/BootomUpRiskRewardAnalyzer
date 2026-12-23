@@ -1087,6 +1087,13 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                               volume=-60.0, price=-60.0, mix=0.0, currency=1.0, eps_q=0.01, eps_q_prior=9.99, dil_sh_m=1.0)),
          # </KMB plant>
          # <CL plant>
+         "CL": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
+                    organic_pct=-60.0, volume_pct=-50.0, price_pct=-10.0, fx_pct=-60.0, op_margin=-50.0, op_margin_bp=-9999.0,
+                    gross_margin=1.0, gross_margin_bp=-9999.0, eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0,
+                    note="PLANTED", next_print="PLANTED", rows=["PLANTED"],
+                    raw=dict(rev_m=4, rev_prior_m=10, ex_rev_m=4, ex_rev_prior_m=10, ex_cogs_m=4, ex_cogs_prior_m=1, ex_oi_m=-2, ex_oi_prior_m=5,
+                             eps_q=0.01, eps_q_prior=9.99, eps_gaap=0.01, eps_gaap_prior=9.99, dil_sh_m=1.0, volume_pct=-50.0, price_pct=-10.0,
+                             fx_pct=-60.0, ex_divest_pct=-99.0, organic_stated=None)),
          # </CL plant>
          # <KHC plant>
          # </KHC plant>
@@ -1378,6 +1385,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <KMB guide plant>
                # </KMB guide plant>
                # <CL guide plant>
+               "CL": dict(eps_words="PLANTED", gm_words="PLANTED"),
                # </CL guide plant>
                # <KHC guide plant>
                # </KHC guide plant>
@@ -7031,6 +7039,30 @@ try:
                               "note": "PLANTED"})
     # </KMB firewall block>
     # <CL firewall block>
+    if TICKER == "CL":     # absurd full-year actuals (with the year before restated) on the planted print for the year after the latest
+                           # vintage before CUTOFF, a later vintage whose every text and figure the models quote is planted, later words
+                           # for every guided year, the cutoff's year and the next, and a later dividend rate (CL 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max(int(y) for y in v0["eps_normalized"])
+        last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+                             "op_margin": -50.0, "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED",
+                             "sales_growth": -60.0, "organic_growth": -60.0, "normalization_note": "PLANTED", "rows": ["PLANTED"],
+                             "prior_eps": {"fy": y0, "eps": 0.01, "was": v0["eps_normalized"][str(y0)], "note": "PLANTED"}}
+        v.update(business_line="PLANTED", normalization="PLANTED", prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED",
+                 prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED", tax_rate=0.99, tax_note="PLANTED",
+                 prev_fy_sales_growth=-60.0, prev_fy_organic_growth=-60.0, dividend_annual=9.99, dividend_note="PLANTED", ocf_b=99.0,
+                 capex_b=99.0, fcf_b=99.0, fcf_label="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]],
+                 groups_basis="PLANTED", pe_window_start="2099-01-01", fy_label="FY99", why="PLANTED",
+                 revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
+                 eps_published={y: later for y in v["eps_normalized"]}, shares_published={y: later for y in v["diluted_shares_m"]})
+        v["shares_published"]["2099"] = later
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED"})
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
+        f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED"})
+        f["listings"].append({"published": later, "effective": later, "source": last["source"], "exchange": "PLANTED", "symbol": "PLANTED"})
+        if cutoff <= "2013-05-16" and not [x for x in f["splits"] if x["effective"] == "2013-05-16"]:     # a record on the price data's next factor
+            f["splits"].append({"effective": "2013-05-16", "ratio": 2, "source": last["source"], "quote": "PLANTED"})
     # </CL firewall block>
     # <KHC firewall block>
     if TICKER == "KHC":    # (retro/README.md, "KHC") first the gate's test (the PSX encoding): in memory, a later history vintage with a
