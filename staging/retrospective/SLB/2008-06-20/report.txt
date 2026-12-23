@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  SLB  ·  Schlumberger Limited  ·  $104.10  ·  RETROSPECTIVE as of 2008-06-20
+  Signal: ◉ BUY   Ratio B: 0.31x   Adj gap: +1.22  [UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2008-06-20; latest print Q1 2008 (2008-04-18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenues, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2008E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Oilfield Services         $    23.4  $  23.4  $  27.6      +0.0      +4.2
+    +21.1% revenues in FY07
+  WesternGeco               $     3.4  $   3.4  $   4.0      +0.0      +0.6
+    +19.7% revenues in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    26.8  $  26.8  $  31.6      +0.0      +4.8
+  FY2008E = FY07 $23.28B × (1 + 15.1%: no Q2 2008 revenue guide, Q1 2008 revenue as reported, applied to the year); split pro rata to FY07 revenue by segment, $M (SL16)
+  Q1 2008 (2008-04-18): total revenue $6.29B +15.1%; Oilfield Services in North America +3%, outside it +24%;
+  Oilfield Services pretax margin 26.80% (-272.6bp); pretax margin 25.68% (-276.5bp); EPS $1.06 vs $0.96, before charges and credits
+  Activity: Oilfield Services revenue $5,605M vs $4,759M (Latin America +27%, Europe/CIS/Africa +24%, Middle East & Asia +22%); WesternGeco $676M vs $706M, its pretax income $196M vs $266M; charges: no charges or credits in either quarter; gross margin with any charges 30.71% (-300.1bp)
+  FY08: no EPS, revenue or margin guide in numbers (BASE takes Q1 2008 revenue growth); the Q1 2008 release's outlook, in words, display only: 'We remain convinced that current investment levels are insufficient to both stem decline and to explore and develop new reserves and, as a result, we anticipate that the current cycle of exploration and production spending will remain stronger for a longer period than we originally anticipated.'
+
+  FY2008E EPS check:  $26.8B × 28.4% pre-tax × (1−21.8%) ÷ 1.233B  =  $4.82  (FY2008E: no EPS guide in numbers, FY07's $4.18 before charges and credits stands)
+  FY2010E BEAR check: $26.8B × 28.4% ÷ 1.260B  =  $4.71  (scenario $1.09)
+  FY2010E BULL check: $31.6B × 28.8% ÷ 1.260B  =  $5.64  (scenario $6.64)
+  Every 1pp of pre-tax margin ≈ $0.17 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  North America revenue              -80.0%  ≥-30.0%   ≥20.0%   ≥49.0%     +3.0%  ◦ BASE  ██░░
+  Revenue outside North America      -57.0%  ≥-22.0%   ≥13.0%   ≥30.0%    +24.0%  ▲ BULL  ███░
+  Revenue growth                     -58.0%  ≥-22.0%   ≥15.0%   ≥34.0%    +15.1%  ▲ BULL  ███░
+  Oilfield Services margin change   -1500.0bp  ≥-620.0bp  ≥260.0bp  ≥530.0bp  -272.6bp  ◦ BASE  ██░░
+  Pretax margin change              -1270.0bp  ≥-500.0bp  ≥270.0bp  ≥640.0bp  -276.5bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   1.55 / 4.00  (back-solved from $104 + 15% hurdle)
+  SCA adjustment:    +0.22  ·  EPP-distance adj +0.20  →  Adj composite 2.77  →  Gap +1.22  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 revenue +21.0%, Oilfield Services +21.1%, WesternGeco +19.7%; Q1 Oilfield Services margin 26.80% (-273bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 24.9x FY08E vs a 32.9x 10-yr median (30th percentile of its own range)  (+0.33 × 25%  =  +0.083)
+    +  Growth vs own history: no Q2 2008 revenue guide, Q1 2008 revenue as reported +15.1% vs a 14.6% 9-yr median  (+0.05 × 20%  =  +0.010)
+    +  Net debt $2.16B at March 31, 2008 (the release's own measure), dividend $0.84 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  North America revenue                +3.0%    -80.0%  -83.0%  Gas drilling in the US and Canada falls
+  Revenue outside North America       +24.0%    -57.0%  -81.0%  Overseas spending follows oil prices
+  Revenue growth                      +15.1%    -58.0%  -73.1%  Customers cut exploration and drilling
+  Oilfield Services margin change   -272.6bp  -1500.0bp  -1227.4bp  Pricing falls faster than costs
+  Pretax margin change              -276.5bp  -1270.0bp  -993.5bp  Seismic and fixed costs weigh as well
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers oilfield services
+
+  Bear composite:  1.00  →  Bear scenario price: ~$85  (model)  /  $22 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: North America revenue went from -7.0% (Q4 2007) to +3.0% (Q1 2008);
+  the bear case needs customers' drilling budgets to fall far enough that revenue outside North
+  America (+24.0% now) and the pretax margin (-276.5bp now) give way. Demand follows
+  the oil and gas industry's expenditures, by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.18  (FY2008E: no EPS guide in numbers, FY07's $4.18 before charges and credits stands)
+  Min viable P/E at panic:          26x  [median of calendar-year P/E lows: 1998 39.7x, 1999 87.6x, 2000 43.2x, 2001 30.4x, 2002 40.8x, 2003 25.2x, 2004 26.0x, 2005 19.0x, 2006 17.0x, 2007 13.5x, 2008 17.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $109/share
+  Current $104 vs Updated EPP $109:  -4%  ✓ BELOW panic floor — deep-value zone
+  Bear $22 vs Updated EPP $109:  -80%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  North America revenue                      -30.0      -33.0   BASE floor (vs +3 now)
+  Revenue outside North America              -22.0      -46.0   BASE floor (vs +24 now)
+  Revenue growth                             -22.0      -37.1   BASE floor (vs +15 now)
+  Oilfield Services margin change           -620.0     -347.4   BASE floor (vs -273 now)
+  Pretax margin change                      -500.0     -223.5   BASE floor (vs -276 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.18 × (1+12.0%)² = $5.25
+  At 32x P/E (conservative):  $168/share
+  + Cumul. dividends (2yr):  +$1.73/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $168  (▲64 from $104)
+  Conservative total return:  +63% over 2yr  = +31%/yr
+
+  At 24.9x the multiple is already near its 32x median, so the conservative
+  case is a growth question: breakeven at 32x needs FY2010E EPS of $3.20,
+  i.e. -12.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $72.30  –  $114.84  (at 75th pct of range)
+  Annual dividend:      $0.84/share  (yield 0.8%)
+  Realized vol (1yr):   38% annualized
+  Beta vs broad market: 1.16
+  1-sigma range (1yr):  $65  –  $143  ($104 ± 38%)
+  2-sigma range (1yr):  $25  –  $183
+  ────────────────────────────────────────────────────────────
+  Bear $22 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  An oilfield services company with a 1.2 beta: the stock is +39% off its February
+  low while North America revenue went from -7.0% (Q4 2007) to +3.0% (Q1 2008).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.09  20.1x  $     22    12.0%     48.9%   -36.9pp  EPS -49.0%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE        5.43  32.9x  $    179    42.0%     38.1%    +3.9pp  EPS +14.0%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        6.64  55.5x  $    369    38.7%     10.9%   +27.7pp  EPS +26.1%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      12.52  73.2x  $    916     7.3%      2.1%    +5.2pp  EPS +73.1%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $287  /  Market EV: $138  /  Current: $104
+  Conservative EV (2yr, ④): $168 + $1.73 divs = $170 total value
+  Downside (→ Bear $22): 78.9%   Upside (→ Bull $369): 254.5%   Ratio B 0.31x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $104 the market needs $138 in two years —
+  at or below the BASE case. That is a market composite of 1.55 against a model
+  read of 2.77: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.31x      -4%    +1.22  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.21x      -4%    +1.48  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.74x      -4%    +0.83  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.29x      -4%    +1.24  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.33x      -4%    +1.20  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.31x      -4%    +1.52  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.31x     -14%    +1.22  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.31x      -4%    +1.28  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2008 results (the next quarterly release) — the next read on North America revenue (+3.0% now); no revenue or EPS guide to read it against
+  (2) Oilfield Services margin — -272.6bp in Q1 2008: pricing and utilization against costs
+  (3) A FY08 guide — none in numbers; the Q1 2008 outlook: 'We remain convinced that current investment levels are insufficient to both stem decline and to explore and develop new reserves and, as a result, we anticipate that the current cycle of exploration and production spending will remain stronger for a longer period than we originally anticipated'
+  (4) Capital expenditures — 'Oilfield Services capex is expected to approach $3.0 billion for the full year 2008, an increase of 16% over 2007'
+  (5) Capital return at 25x — a dividend of $0.84 a year; 'On April 17, 2008, the Schlumberger Board of Directors approved a new share repurchase program of $8 billion in shares of common stock to be acquired before December 2011': management's own read of the multiple
+  ◉ BUY  |  EPP floor $109  |  ADD below ~$152  |  TRIM above $369
+════════════════════════════════════════════════════════════════════════
+
