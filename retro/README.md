@@ -86463,6 +86463,7 @@ Judgement calls that could carry hindsight:
 - the growth range of 2013 converted on $5.36 (0 classes, 15 tiers), DURABLE and CLOUD's reading (label only);
 - the parts of the filings listed as not read.
 
+The hindsight results are in `staging/retrospective/CL/FINDINGS.md`, "2010-2013": hypotheses, never inputs.
 
 <!-- end of CL -->
 
