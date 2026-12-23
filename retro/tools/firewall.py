@@ -159,6 +159,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 CL           # CL 2010-2013: also an organic volume, a growth range and the CLOUD note
     python3 retro/tools/firewall.py 2018-01-01 CL           # CL 2014-2017: also the readings of ECOMMERCE, STREAMING and ENERGY_TRANSITION
     python3 retro/tools/firewall.py 2022-01-01 CL           # CL 2018-2021: also the yearly organic and net sales ranges, a withdrawal, EV and CRYPTO
+    python3 retro/tools/firewall.py 2026-12-19 CL           # CL 2022-2026: also the readings of GENAI and GLP1
     python3 retro/tools/firewall.py 2009-01-01 TGT          # the TGT series (Target Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 MO           # the MO series (Altria Group, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 MO           # its 2010-2013 dates (cutoffs at each print, vintage, guide 8-K, dividend and CLOUD)

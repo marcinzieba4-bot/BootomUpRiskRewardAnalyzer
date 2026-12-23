@@ -4999,6 +4999,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   releases. From 2019-01-25 BASE takes the year's organic sales range (`organic_guide`); the 2020 one is withdrawn on 2020-05-01 (`withdrawn`), and the latest quarter stands to 2021-01-22.
   The 2018 margins are measured against year-ago quarters restated for ASU 2017-07; no vintage. EV and CRYPTO are out of scope. RICH 209; tiers AVOID 185, WATCHLIST 19,
   ACCUMULATE 5. A later range adds `gen_cl_2022.py` and needs readings for GENAI and GLP1 as they go live. Details: retro/README.md, "CL 2018-2021".
+  2022-2026: 259 more dates (2022-01-07 to 2026-12-18), `gen_cl_2022.py`; none refused; 990 dates in all. EPS as before ($3.21, $2.97, $3.23, $3.60, $3.69), without the impairments of 2021, 2022
+  and 2025 (GAAP moves 45 classes). BASE takes each year's organic sales range; the Q3 2026 release speaks in words, so 1-4% stands. Growth ranges for EPS in the Q3 2022, Q2-Q3 2024 and Q3 2026
+  releases. The ten-year summary is gone from the FY2021 10-K on. Recasts of 2024-10-25 and 2026-03-18 are vintages. GENAI and GLP1 are out of scope. RICH 259; tiers AVOID 136, WATCHLIST 71,
+  ACCUMULATE 30, BUY 22; RICH and WATCHLIST on 2026-12-18. Details: retro/README.md, "CL 2022-2026".
 <!-- CL notes end -->
 <!-- KHC notes start -->
   KHC (The Kraft Heinz Company, CIK 0001637459, Nasdaq, NYSE from 2026-09-14; in staging, 2017-02-17 to 2026-12-18, 514 dates): the stock lists on 2015-07-06. 392 dates before it
