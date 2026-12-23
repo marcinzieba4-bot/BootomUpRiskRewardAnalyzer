@@ -107,3 +107,58 @@ By the P/E's percentile in its own ten years, and by the proxy composite of the 
 
 One stock in one rising market. The two-year windows overlap almost entirely, so 209 dates are perhaps two independent observations. The 2008-2009 dates, where CHEAP
 before the crash lost money, show how far the sign of these results depends on the years.
+
+# COST retrospective, 2014-2017: findings (HINDSIGHT)
+
+Labels only, computed after every model of the range was built, validated, committed and firewall-tested. No rule, parameter or encoding changes because of them.
+
+## The numbers
+
+208 weekly dates, 2014-01-10 to 2017-12-29 (`python3 retro/generators/cost/findings_tables.py --from 2014-01-01 --to 2017-12-31`), medians per group, columns as
+above.
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RICH | 208 | +17.2 | +6.2 | +36.2 | +14.6 | +64.5 | +24.2 | +22.9 | -17.5 | 40/208 |
+| 2014 H1 | 25 | +32.2 | +17.6 | +38.5 | +27.2 | +58.2 | +24.5 | +30.3 | -15.2 | 0/25 |
+| 2014 H2 | 26 | +21.1 | +17.6 | +26.2 | +12.8 | +42.1 | +9.6 | +22.8 | -16.3 | 0/26 |
+| 2015 H1 | 26 | +3.2 | +4.8 | +20.3 | +4.2 | +42.7 | +4.4 | +8.8 | -16.3 | 6/26 |
+| 2015 H2 | 27 | +6.0 | -8.2 | +16.6 | -11.6 | +58.3 | +16.6 | +11.0 | -17.5 | 26/27 |
+| 2016 H1 | 25 | +14.0 | -6.3 | +36.0 | -5.1 | +65.5 | +20.8 | +14.0 | -17.5 | 8/25 |
+| 2016 H2 | 27 | +12.4 | -8.5 | +52.2 | +17.9 | +95.1 | +51.2 | +28.6 | -17.5 | 0/27 |
+| 2017 H1 | 26 | +16.8 | +0.2 | +44.0 | +20.6 | +85.8 | +52.6 | +28.0 | -22.2 | 0/26 |
+| 2017 H2 | 26 | +42.5 | +27.4 | +80.4 | +56.2 | +119.5 | +79.6 | +50.2 | -22.2 | 0/26 |
+
+2-year scenario landing: RICH BULL 19, RICH XBULL 189
+
+By the P/E's percentile in its own ten years, by Ratio B and by the proxy composite of the signals (2-year medians; the hurdle is 15%/yr, +32.25% in two years):
+
+| group | dates | 2y total % | 2y vs SPY | cleared the hurdle | beat SPY |
+|---|---|---|---|---|---|
+| percentile 74-89 | 22 | +59.5 | +34.5 | 22 | 22 |
+| percentile 90-96 | 69 | +40.4 | +23.4 | 54 | 55 |
+| percentile 97-99 | 69 | +33.5 | +10.7 | 37 | 51 |
+| percentile 100 | 48 | +20.6 | +3.8 | 13 | 32 |
+| Ratio B finite | 119 | +41.6 | +26.0 | 93 | 96 |
+| Ratio B infinite | 89 | +24.4 | +4.8 | 33 | 64 |
+| proxy composite up to 1.70 | 63 | +40.6 | +23.2 | 51 | 56 |
+| proxy composite 1.71-2.05 | 111 | +34.8 | +5.7 | 62 | 71 |
+| proxy composite above 2.05 | 34 | +22.4 | +7.5 | 13 | 33 |
+
+## What the series suggests (hypotheses)
+
+- **RICH on every date carried no information about when to own the stock.** 126 of the 208 dates cleared the hurdle and 160 beat SPY; 40 missed both and count as hits.
+  None lost money over two years (the lowest is +7.3%, 2015-10-09).
+- **The percentile ranked returns again,** as in 2010-2013: the higher the P/E in its own ten years, the lower the median return, on every step. The 48 dates at the very top of the
+  range still returned a median +20.6%. An infinite Ratio B again marked the weaker group.
+- **The one stretch where RICH worked was the second half of 2015** (26 of 27 calls hit). The P/E was mostly near the top of its window then, but it was there in 2017 too, when the call failed.
+- **The weakest RICH dates were the best to buy.** The five WATCHLIST dates of October and November 2017 returned a median +88.6% over two years. They followed the 53-week
+  year's EPS step and a fall in the price: five neighbouring dates, one event.
+- **Signals did not help here.** The lowest composites went with the better returns, the opposite of 2010-2013. Neither sign should be used.
+- **The anchor lagged less, the multiple did the rest.** EPS grew 9.3% a year from fiscal 2014 to 2017, near the models' BULL rate, yet 189 dates landed in XBULL.
+  Test on other tickers whether a P/E held at its own ten-year percentiles is too low for a steady grower whose multiple keeps rising.
+
+## Not concluded
+
+One stock in one rising market, with two-year windows that overlap almost entirely: perhaps two independent observations. The percentile result now holds in two
+ranges, but they share the same rise of one multiple.
