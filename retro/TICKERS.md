@@ -4947,6 +4947,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   release, so that range is current-FY EPS. FY2016 ($7.28, $4.61 of it the gain on the AB InBev/SABMiller combination) is out of the history and the
   window from 2017-02-01 (the mirror test); it stays a gap. In early 2017 the window's Kraft Foods days read FY2006 from outside the ten years.
   ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope. RICH 208; the mixed bases would move 88 classes, FY2016 none.
+  **2018-2021** (209 dates, 2018-01-05 to 2021-12-31, none refused; `gen_mo_2018.py`) keeps every rule. FY2019 (a GAAP loss of $(0.70) after $8.6 billion of
+  JUUL write-downs; the adjusted $4.22 also drops recurring items) is out from 2020-01-30. FY2017 ($5.31, a tax benefit in it) and FY2020 ($2.40) pass
+  the tests and stay. The FY2020 guide is withdrawn on 2020-04-30, so FY2018's $3.68 stands for 13 dates. Deals, impairments and the FTC complaint are
+  text; EV and CRYPTO out of scope. CHEAP 171, FAIR 23, RICH 15; adjusted guides over a GAAP history decide 112 classes.
 <!-- MO notes end -->
 <!-- MDLZ notes start -->
   MDLZ (in progress)
