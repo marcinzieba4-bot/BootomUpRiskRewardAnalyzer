@@ -84,7 +84,7 @@
    "fy_label": "FY11",
    "periods": {
     "2007": {
-     "issuer": "Phillips 66 (to 2012-04-30 the combined downstream businesses of ConocoPhillips)",
+     "issuer": "the combined downstream businesses of ConocoPhillips, to be Phillips 66",
      "start": "2007-01-01",
      "end": "2007-12-31",
      "months": 12,
@@ -94,7 +94,7 @@
      "eps_pro_forma": null
     },
     "2008": {
-     "issuer": "Phillips 66 (to 2012-04-30 the combined downstream businesses of ConocoPhillips)",
+     "issuer": "the combined downstream businesses of ConocoPhillips, to be Phillips 66",
      "start": "2008-01-01",
      "end": "2008-12-31",
      "months": 12,
@@ -104,7 +104,7 @@
      "eps_pro_forma": null
     },
     "2009": {
-     "issuer": "Phillips 66 (to 2012-04-30 the combined downstream businesses of ConocoPhillips)",
+     "issuer": "the combined downstream businesses of ConocoPhillips, to be Phillips 66",
      "start": "2009-01-01",
      "end": "2009-12-31",
      "months": 12,
@@ -114,7 +114,7 @@
      "eps_pro_forma": null
     },
     "2010": {
-     "issuer": "Phillips 66 (to 2012-04-30 the combined downstream businesses of ConocoPhillips)",
+     "issuer": "the combined downstream businesses of ConocoPhillips, to be Phillips 66",
      "start": "2010-01-01",
      "end": "2010-12-31",
      "months": 12,
@@ -124,7 +124,7 @@
      "eps_pro_forma": null
     },
     "2011": {
-     "issuer": "Phillips 66 (to 2012-04-30 the combined downstream businesses of ConocoPhillips)",
+     "issuer": "the combined downstream businesses of ConocoPhillips, to be Phillips 66",
      "start": "2011-01-01",
      "end": "2011-12-31",
      "months": 12,
@@ -177,7 +177,7 @@
    "groups_basis": "2011 sales and other operating revenues by segment (the Form 10's segment note)",
    "diluted_shares_m": {},
    "revenue_note": "sales and other operating revenues, excise taxes in, the Form 10's selected data (2007-2011)",
-   "shares_note": "every year to 2011 carries the shares distributed on 2012-04-30, assumed outstanding: not a count, so no net buyback (the PM, PYPL and ABBV reading)",
+   "shares_note": "no share count of its own",
    "words_from": "Form 10, Amendment No. 3 (PSX1)",
    "why_quotes": [
     "Our operating results and our future rate of growth are exposed to the effects of changing commodity prices and refining and petrochemical margins.",

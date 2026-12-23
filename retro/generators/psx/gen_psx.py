@@ -364,7 +364,7 @@ tests_k = {
 assert [y for y, t in tests_k.items() if not t["kept"]] == ["2010"], tests_k
 x10 = tests_k["2010"]
 
-per = lambda y, rev, ni, eps, pf=None: {"issuer": "Phillips 66 (to 2012-04-30 the combined downstream businesses of ConocoPhillips)",
+per = lambda y, rev, ni, eps, pf=None, who="Phillips 66 (to 2012-04-30 the combined downstream businesses of ConocoPhillips)": {"issuer": who,
                                         "start": f"{y}-01-01", "end": f"{y}-12-31", "months": 12, "revenue_m": rev, "net_income_m": ni,
                                         "eps_diluted": eps, "eps_pro_forma": pf}
 b = lambda d, ys: {y: round(d[y] / 1000, 4) for y in ys}
@@ -387,10 +387,11 @@ base11 = {
     "energy_quote": quote(f10, "Renewable fuels and alternative energy mandates could reduce demand for refined products.")}
 vint = [
     {"published": d_f10, "source": "PSX1", "kind": "Form 10", "fy_label": "FY11",
-     "periods": {y: per(y, f_rev[y], f_ni[y], None, pro_forma_eps if y == "2011" else None) for y in sorted(Y5)},
+     "periods": {y: per(y, f_rev[y], f_ni[y], None, pro_forma_eps if y == "2011" else None,
+                         "the combined downstream businesses of ConocoPhillips, to be Phillips 66") for y in sorted(Y5)},
      "eps_normalized": {}, "eps_gaap": {}, "eps_excluded": {}, "one_off_tests": {},
      "normalization": "no historical earnings per share: a pro forma 2011 figure only, on ConocoPhillips' share count adjusted for the "
-                      "distribution ratio (unused)", **base11},
+                      "distribution ratio (unused)", **{**base11, "shares_note": "no share count of its own"}},
     {"published": rel["Q2 2012"]["day"], "source": "PSX3", "kind": "Form 10 statements with the first release's 2011 EPS", "fy_label": "FY11",
      "also_sources": ["PSX1"], "periods": {**{y: per(y, f_rev[y], f_ni[y], None) for y in sorted(Y5)[:-1]}, "2011": per("2011", f_rev["2011"], ni11, eps11)},
      "eps_normalized": {"2011": eps11}, "eps_gaap": {"2011": eps11}, "eps_excluded": {}, "one_off_tests": {"2011": tests_k["2011"]},
