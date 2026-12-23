@@ -79848,8 +79848,9 @@ client name. Sources `EC73`-`EC99`. Decided on 2026-12-23, before any outcome of
   Upstream Energy and a downstream part of Global Industrial, Healthcare and Life Sciences on its own; no consolidated figure moves), 2020-07-24 (2018 and
   2019 from continuing operations) and 2020-09-28 (2017 too, in a recast of the 2019 10-K). With the four 10-Ks that makes eight. The 8-Ks of 2019-04-25
   and 2021-03-30 restate the same segment lines at new fixed rates and move no net sales or operating income: not vintages.
-- **The energy business, by its filings' own dates.** 2019-02-04: a plan to spin off Upstream Energy to shareholders by mid-2020. 2019-12-19: instead
-  a merger with Apergy (a Reverse Morris Trust), the business named ChampionX. 2020-06-03: an exchange offer, 4,955,552 Ecolab shares taken in for all of ChampionX (8-K of
+- **The energy business, by its filings' own dates.** 2019-02-04: a plan to spin off Upstream Energy to shareholders by mid-2020. 2019-12-19: a
+  merger with Apergy instead of a company of its own (a Reverse Morris Trust, still by a spin-off), the business renamed ChampionX. 2020-05-01: the
+  exchange offer opens (Schedule TO, seen in the filing list). 2020-06-03: it closes, 4,955,552 Ecolab shares taken in for all of ChampionX (8-K of
   2020-06-09). The first two change no guided number and the ranges "continue to include" the business, so they add only words. In a split-off by
   exchange nobody receives shares pro rata: Yahoo shows no factor, and its lows and highs bracket the average prices paid in the 10-Ks'
   fourth-quarter repurchase tables of 2018-2020, after the split-off too.
@@ -79915,6 +79916,8 @@ Judgement calls that could carry hindsight:
 - the five signals, chosen in the 2008-2009 session (38 classes at XBULL); merger shares as dilution (no class);
 - ENERGY_TRANSITION and EV out of scope for a supplier to refineries, and DURABLE in a year of closed restaurants (label only);
 - the ten-year window (4 classes on five years); the 8-Ks searched rather than read; the December dividends from the 10-Ks.
+
+The hindsight results are in `staging/retrospective/ECL/FINDINGS.md`: hypotheses, never inputs.
 
 <!-- end of ECL -->
 
