@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  MDLZ  ·  Mondelēz International, Inc.  ·  $27.78  ·  RETROSPECTIVE as of 2013-01-25
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.09  [OVERVALUED]
+  Point-in-time: 10 sources, latest published 2013-01-25; latest print Q3 FY12 (2012-11-08)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenues, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2012E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Continuing operations     $    36.4  $  36.4  $  43.3      +0.0      +6.9
+    +13.7% revenues in FY11
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    36.4  $  36.4  $  43.3      +0.0      +6.9
+  FY2012E = FY11 $35.81B × (1 + 1.5%: no numeric organic guide, Q3 FY12 organic growth, applied to the year (no FY12 net revenue guide)); split pro rata to FY11 net revenues without Kraft Foods Group (8-K of 2012-10-05, no segment split)
+  Q3 FY12 (2012-11-08): net revenues $8.33B -5.1%; organic +1.5%, volume/mix -0.7pp;
+  gross margin 37.47% (+48.0bp); operating margin 10.06% (-57.0bp); EPS $0.36 vs $0.52
+  Activity: net revenues $8,326M vs $8,778M a year earlier; the release's figures without Kraft Foods Group, which the share no longer holds (the statement with it: $12,909M vs $13,226M, organic +2.1%); organic net revenues +1.5%: volume/mix -0.7pp, price +2.2pp (the release's text and Schedule 19); gross margin 37.47% (+48bp), operating income $838M, a 10.06% operating margin (-57bp); EPS diluted $0.36 vs $0.52 as reported, with Kraft Foods Group; Operating EPS $0.64, shown only (it leaves out the integration, restructuring and other costs the company lists)
+  FY12: no numeric organic net revenue guide (BASE takes Q3 FY12's organic growth, +1.5%); shown only: 'Our first half results are on-track with our previous annual guidance of Organic Net Revenue growth of approximately 5 percent and Operating EPS growth of at least 9 percent on a constant currency basis' (Q2 FY12 release: a guide for the company with the grocery business the share no longer holds); no operating margin guide; no numeric EPS guide for the year (FY11's $0.97 stands)
+
+  FY2012E EPS check:  $36.4B × 5.2% pre-tax × (1−7.5%) ÷ 1.789B  =  $0.99  (FY2012E: no numeric EPS guide for the year in scope, FY11's $0.97 stands (the rollover rule))
+  FY2014E BEAR check: $36.4B × 5.2% ÷ 1.797B  =  $0.98  (scenario $0.54)
+  FY2014E BULL check: $43.3B × 5.6% ÷ 1.797B  =  $1.26  (scenario $1.09)
+  Every 1pp of pre-tax margin ≈ $0.19 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic net revenue growth          +0.0%    ≥1.0%    ≥3.0%    ≥5.0%     +1.5%  ◦ BASE  ██░░
+  Volume/mix contribution            -1.0pp   ≥0.0pp   ≥2.0pp   ≥3.0pp    -0.7pp  ⚠ BEAR  █░░░
+  Net revenue growth                  -8.0%   ≥-3.0%    ≥2.0%   ≥26.0%     -5.1%  ⚠ BEAR  █░░░
+  Gross margin change               -510.0bp  ≥-230.0bp  ≥50.0bp  ≥220.0bp   +48.0bp  ◦ BASE  ██░░
+  Operating margin change           -930.0bp  ≥-490.0bp  ≥-40.0bp  ≥400.0bp   -57.0bp  ◦ BASE  ██░░
+  Disruption: none live in scope     +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   3.55 / 4.00  (back-solved from $28 + 15% hurdle)
+  SCA adjustment:    -0.09  ·  EPP-distance adj -0.10  →  Adj composite 1.46  →  Gap -2.09  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 net revenues +13.7%; Q3 organic net revenues +1.5%, volume/mix -0.7pp, gross margin 37.47% (+48bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 28.6x FY12E vs a 20.3x 10-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no numeric organic guide, Q3 FY12 organic growth +1.5% vs a 6.2% 9-yr median  (-0.47 × 20%  =  -0.094)
+    +  FY11 free cash flow $2.75B, dividend $0.52 a year, no share repurchase program authorized (the FY2011 10-K)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic net revenue growth           +1.5%     +0.0%   -1.5%  Pricing stops covering lost volume
+  Volume/mix contribution             -0.7pp    -1.0pp  -0.3pp  Consumers trade down to private label
+  Net revenue growth                   -5.1%     -8.0%   -2.9%  The dollar and volume both turn again…
+  Gross margin change                +48.0bp  -510.0bp  -558.0bp  Commodity costs outrun pricing and sa…
+  Operating margin change            -57.0bp  -930.0bp  -873.0bp  Marketing and overhead do not come down
+  Disruption: none live in scope      +2.0/4    +1.0/4  -1.0/4  A registry theme comes to cover packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$12  (model)  /  $8 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: organic net revenue growth went from +3.4% (Q2 FY12) to +1.5% (Q3 FY12);
+  the bear case needs volume/mix (-0.7pp now) and net revenues
+  (-5.1% now) to give way as well. Brands, pricing and cost savings carry the margin; the bear needs
+  volume losses that pricing and savings cannot cover.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.97  (FY2012E: no numeric EPS guide for the year in scope, FY11's $0.97 stands (the rollover rule))
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2003 13.8x, 2004 20.4x, 2005 17.8x, 2006 17.0x, 2007 20.7x, 2008 22.6x, 2009 11.1x, 2010 19.0x, 2011 15.3x, 2012 18.5x, 2013 27.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $17/share
+  Current $28 vs Updated EPP $17:  +59%  ⚠ far above floor — large drawdown room
+  Bear $8 vs Updated EPP $17:  -54%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic net revenue growth                   1.0       -0.5   BASE floor (vs +2 now)
+  Volume/mix contribution                      0.0       +0.7   BASE floor (vs -1 now)
+  Net revenue growth                          -3.0       +2.1   BASE floor (vs -5 now)
+  Gross margin change                       -230.0     -278.0   BASE floor (vs +48 now)
+  Operating margin change                   -490.0     -433.0   BASE floor (vs -57 now)
+  Disruption: none live in scope               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.97 × (1+0.0%)² = $0.97
+  At 20x P/E (conservative):  $19/share
+  + Cumul. dividends (2yr):  +$1.07/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $19  (▼8 from $28)
+  Conservative total return:  -26% over 2yr  = -13%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (28.6x)
+  mean-reverts to 20x. Breakeven at 20x needs FY2014E EPS of $1.34,
+  i.e. 17.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  Since 2012-10-02:     $24.50  –  $28.48  (at 82th pct of range)
+  Annual dividend:      $0.52/share  (yield 1.9%)
+  Realized vol (1yr):   15% annualized
+  Beta vs broad market: 0.60
+  1-sigma range (1yr):  $24  –  $32  ($28 ± 15%)
+  2-sigma range (1yr):  $19  –  $36
+  ────────────────────────────────────────────────────────────
+  Bear $8 requires:  ~4.7σ price move  (unusual — requires fundamental break)
+  A branded snack food and beverage company with a 0.6 beta: the stock is +11% off its November
+  low while organic net revenue growth went from +3.4% (Q2 FY12) to +1.5% (Q3 FY12).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.54  14.8x  $      8    40.7%      2.0%   +38.7pp  EPS -25.6%/yr (worst year FY02-FY11 ex-FY10, capped at 0%); P/E to its 10th pct
+  BASE        0.99  20.3x  $     20    44.2%      7.0%   +37.2pp  EPS +1.3%/yr (Q3 organic + margin + buyback); P/E at its 10-yr median
+  BULL        1.09  22.3x  $     24    12.7%     24.5%   -11.8pp  EPS +6.0%/yr (FY02-FY11 ex-FY10 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.65  26.4x  $     44     2.4%     66.5%   -64.1pp  EPS +30.5%/yr (best 2-yr run FY02-FY11 ex-FY10, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $16  /  Market EV: $37  /  Current: $28
+  Conservative EV (2yr, ④): $19 + $1.07 divs = $20 total value
+  Downside (→ Bear $8): 71.2%   Upside (→ Bull $24): -13.6%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $28 the market needs $37 in two years —
+  above the BULL case. That is a market composite of 3.55 against a model
+  read of 1.46: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +59%    -2.09  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    15.39x     +59%    -1.77  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +59%    -2.31  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +59%    -2.03  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +59%    -2.19  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +59%    -1.79  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +36%    -1.99  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +59%    -1.91  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY12 print (February) — the next read on organic net revenues (+1.5% now) and volume/mix (-0.7pp now)
+  (2) Margins — gross +48.0bp and operating -57.0bp in Q3 FY12: commodities, pricing and cost savings
+  (3) The FY12 outlook — EPS $0.97 (last full year); organic net revenues 1.5% (Q3 organic); no operating margin guide
+  (4) Free cash flow — FY11 net cash provided by operating activities $4,520M less capital expenditures $1,771M (the statement of cash flows), with Kraft Foods Group
+  (5) Capital return at 29x — no share repurchase program authorized (the FY2011 10-K): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $17  |  ADD below ~$17  |  TRIM above $24
+════════════════════════════════════════════════════════════════════════
+

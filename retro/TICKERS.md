@@ -5005,13 +5005,18 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- MO notes end -->
 <!-- MDLZ notes start -->
   MDLZ (Kraft Foods Inc., NYSE: KFT, CIK 1103982; MDLZ is the series key and Yahoo's symbol), the hundred-and-thirty-first ticker, sits in
-  `staging/retrospective/MDLZ` (2008-01-04 to 2009-12-31 so far, 105 dates, none refused). Fact sheet `retro/facts/MDLZ.json` from
+  `staging/retrospective/MDLZ` (2008-01-04 to 2013-12-31 so far, 313 dates; 2012-10-05 refused). Fact sheet `retro/facts/MDLZ.json` from
   `retro/generators/mdlz/gen_mdlz.py`, builder `retro/build_mdlz.py`, engine `retro/templates/mdlz_engine.py.tmpl`. Diluted GAAP EPS from
   continuing operations; the EPS "excluding items" is shown only (it removes the 2004-2008 Restructuring Program's yearly costs). The P/E window
   runs from the listing (2001-06-13). "At least" guides are bounds with no field: the last numeric figure for the year stands, else the last full
   year's EPS. BASE takes the fiscal-year organic guide. Four vintages (the FY2006-FY2008 10-Ks and the recast 8-K of 2009-11-03) and three
   restatement 8-Ks. Yahoo's closes equal the 10-Ks' price tables for 2001-2008: no factor to 2009. The models print no later name, exchange or
   separation. Details and the class counts of each call: `retro/README.md`, "MDLZ". Its FINDINGS.md, SERIES.md and outcomes are hindsight only.
+  2010-2013 (208 dates, `gen_mdlz_2010.py`): the company is Mondelēz International, Inc. (NASDAQ: MDLZ) from 2012-10-02. The grocery spin-off of that day is
+  not a Yahoo factor ($14.173 as a dividend), so each annual figure carries its basis: the P/E window pairs each day's close with the EPS of the businesses
+  the share held, and growth is measured inside one basis (earlier years scaled at FY09). FY08 and FY10 are left out on the basis without the grocery business
+  (distorted). Operating or Adjusted EPS guides are shown only, so the last full year's GAAP EPS stands from 2010-02-16; that rule moves 95-103 of the 208
+  classes. The builder refuses dates after `LAST_BUILT` (2013-12-31). Details: `retro/README.md`, "MDLZ 2010-2013".
 <!-- MDLZ notes end -->
 <!-- OR notes start -->
   OR (L'Oréal S.A., Euronext Paris: OR, Yahoo OR.PA, euros), the hundred-and-thirty-second ticker, sits in `staging/retrospective/OR` (2008-2009, 105 dates). No SEC filings;
