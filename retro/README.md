@@ -86245,8 +86245,8 @@ components, the headlines and the outlook); the ten-year summaries, statements, 
 sentences of the FY2005-FY2008 10-Ks; the statements, EPS notes and net sales sentences of the FY1997-FY2004 10-Ks; the dividend
 sentences of the three first-quarter 10-Qs; and the item text of every other 8-K of 2007-2009 (officers, directors, by-laws, annual
 meetings, an accountant of the savings plan, a benefit plan's trading suspension). **Not read:** the rest of the 10-Qs and 10-Ks, the proxy
-statements, the webcasts the releases point to (never filed) and the Q4 2003 to Q4 2004 releases beyond a search for adjusted figures. Nothing accepted
-after 2009-12-31 was downloaded. Each source's date is EDGAR's acceptance time (before 2003 the filing date only); the source ids are
+statements, the webcasts the releases point to (never filed), the Q4 2003 release beyond its EPS lines and the other releases before Q4 2006 but Q4 2005's. Nothing
+accepted after 2009-12-31 was downloaded (the full-text search for the anachronism dates returned later filings' names and dates only). Each source's date is EDGAR's acceptance time (before 2003 the filing date only); the source ids are
 `CL1`-`CL28`. Decided on 2026-12-23, before any CL outcome was computed:
 
 - **The company, its listing and the price series.** Colgate-Palmolive Company, NYSE: CL on every date. Yahoo's series carries a
@@ -86359,6 +86359,9 @@ Judgement calls that could carry hindsight:
 
 Later ranges need, before 2010-2013 can be built: Q4 2009 and the FY2009 10-K; an encoding for the two-for-one split of 2013 (a `splits` record, with the entry leaving
 `LATER_SPLITS`' effect from its date by itself); and the themes and one-off items as they come. The FY2010 wording of the Q3 2009 release is already in the sheet.
+
+The hindsight results are in `staging/retrospective/CL/FINDINGS.md`: hypotheses, never inputs.
+
 
 <!-- end of CL -->
 
