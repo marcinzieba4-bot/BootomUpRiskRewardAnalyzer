@@ -10,7 +10,7 @@
 | TDG | 2008-2009 | session_01XUZFMmZJf7NC8qmxzvPKsP | 2026-12-23 21:55 | running |
 | PH | 2008-2009 | session_01XUZFMjeND9P69rzZqZ7k5x | 2026-12-23 21:55 | running |
 | TT | 2008-2009 | session_01XUZFMjLxhYzdDt13hprL4k | 2026-12-23 21:55 | running |
-| GEV | 2008-2026 | session_01XUZFMjt3Ur6LLHpe9a54CY | 2026-12-23 21:55 | running |
+| GEV | 2008-2026 | session_01XUZFMjt3Ur6LLHpe9a54CY | 2026-12-23 21:55 | checked and merged (0 of 990 dates; gate only). Keep the session: the owner may allow FY2024 |
 
 ## Decisions given to sessions
 

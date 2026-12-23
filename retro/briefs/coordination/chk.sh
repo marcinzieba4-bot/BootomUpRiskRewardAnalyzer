@@ -43,6 +43,8 @@ echo "-- dates: new $(echo "$ND" | grep -c .), all $(echo "$AD" | wc -l), $(echo
 git ls-tree -r --name-only origin/$BR -- $A/$T | awk -F/ '$4~/^20/{n[$4]++; if($5=="model.py")m[$4]=1} END{for(k in n){t++; if(n[k]!=4||!m[k]) {b++; print "!! folder " k " holds " n[k] " files"}} print "date folders: " t ", not with four files: " b+0}'
 echo "earlier models changed: $(git diff --name-only --diff-filter=MD $MB origin/$BR -- "$A/$T/20*/" | grep -vc x^)"
 [ -n "$(git diff --name-only --diff-filter=MD $MB origin/$BR -- "$A/$T/20*/")" ] && git diff --name-only --diff-filter=MD $MB origin/$BR -- "$A/$T/20*/" | sed 's/.*\///' | sort | uniq -c
+if [ -z "$ND" ]; then echo "== no new dates (gate only): run --weekly, --gate-md (git status must stay empty), controls, firewall and forward_refs by hand"
+  ls $A/$T | tr '\n' ' '; echo; echo "== end $T $RG"; exit 0; fi
 F=$(echo "$ND" | head -1); python3 retro/retro_tool.py --archive $A run $F --no-index > $S/r0 2>&1 || tail -5 $S/r0
 echo "-- rebuild (all dates) and point-in-time run (new dates)"
 rm -rf $W/.rb; mkdir $W/.rb; echo "$AD" | split -n l/3 - $W/.rb/d_; echo "$ND" | sed 1d | split -n l/3 - $W/.rb/n_
