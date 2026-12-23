@@ -86635,7 +86635,8 @@ drugs). 566 strings pass `verbatim.py`. The five 10-Ks print one closing price e
 - **Adds nothing:** the 8-K of 2026-02-11 (it confirms the guide without numbers), the chief executive's succession and other officer, director, vote and bylaw 8-Ks, the debt offerings, the credit agreements.
 
 **Checks.** `run` passes on 259 of 259 dates, no warnings. The 731 earlier models rebuild byte for byte. `leak_scan --show 9999`: 8 hits, one coincidence (fiscal 2020 revenue plus 13.3% is $106.00B, later the fiscal 2021
-revenue). `forward_refs`: 5, all year ends the 10-Ks state. `selftext`: 0 misses. Controls: 64 altered facts, none changes an earlier date, all 64 change the first weekly date on or after publication.
+revenue). `forward_refs`: 5, all year ends the 10-Ks state. `selftext`: 0 misses. Controls: 64 altered facts, none changes an earlier date, all 64 change the first weekly date on or after publication. Firewall: 0 files changed
+at 29 cutoffs, the 25 source dates of the range, its first day, the GENAI and GLP1 dates and 2026-12-19, with a later margin guide and a new gross margin base among the planted facts.
 
 Seen in the build (method behaviour, not tuned):
 - **RICH 201, FAIR 44, CHEAP 14; AVOID 147, WATCHLIST 45, BUY 41, ACCUMULATE 26.** 2022: RICH 43, FAIR 9. 2023 and 2024: RICH on all 104 dates. 2025: FAIR 22, RICH 21, CHEAP 9. 2026: RICH 33, FAIR 13, CHEAP 5.
@@ -86654,7 +86655,7 @@ How far each call moves the classes (259 dates re-run with one input changed; no
 | of these, fiscal 2026 | 18 (13 FAIR and 5 CHEAP to RICH) | 18 |
 | no EPS guide read, last year's EPS standing | 52 | 51 |
 | every data signal at its BEAR value | 48 | 0 |
-| every data signal at its XBULL value | 82 (59 toward CHEAP from RICH, 23 FAIR to CHEAP) | 0 |
+| every data signal at its XBULL value | 82 (64 to CHEAP, 18 to FAIR) | 0 |
 | EPS as reported throughout, with the reported ranges | 33 (toward CHEAP) | 20 |
 | fiscal 2026 without the tariff refunds, EPS and the November margin (derived) | 18 (all to RICH) | 18 |
 | fiscal 2026: only the EPS without them (derived) | 16 | 18 |
