@@ -96115,7 +96115,7 @@ operating income and EPS equal the releases'), the first item of every other 8-K
 the November 2012 note prospectuses. The 10-K/A of 2011-02-28 only adds an exhibit index. **Not read:** the calls, the proxy statements and the 10-Qs' notes. The new sources
 are `AMZ34`-`AMZ53`. Decided on 2026-12-23, before any 2010-2013 outcome was computed and without opening the 2008-2009 outcomes or findings:
 
-- **Release timing.** Every earnings 8-K was accepted after the close (16:07-16:40 ET) and counts from the next trading day. Each 10-K was accepted on the evening of its Q4 release, so
+- **Release timing.** Every earnings 8-K was accepted after the close (16:07-16:39 ET) and counts from the next trading day. Each 10-K was accepted on the evening of its Q4 release, so
   both count from one day: 2010-01-29, 2011-01-28, 2012-02-01, 2013-01-30.
 - **History.** Each year from the latest 10-K that reports it; a year the five-year table no longer reaches keeps the latest earlier 10-K. No figure was restated (asserted): FY09 $2.04,
   FY10 $2.53, FY11 $1.37. The history and window still start with FY2004.
@@ -96127,7 +96127,7 @@ are `AMZ34`-`AMZ53`. Decided on 2026-12-23, before any 2010-2013 outcome was com
 - **BASE** is the next-quarter net sales guide, given in every release. No release gives a full-year range, so the segment bridge applies the quarter's growth to the year.
 - **Operating income guides reach into losses from the Q3 2011 release.** Each end prints on its own, a loss in parentheses. The Q2 2013 release guides an "Operating loss ... between $440 million and
   $65 million", stored as $(440)M to $(65)M. Display only: no margin step.
-- **Statement changes.** The gross profit row ends with the Q1 2010 release, so gross profit is net sales less cost of sales, the same definition (asserted where both print). From the Q4 2010 to the Q3
+- **Statement changes.** The releases print no gross profit row from Q1 2010, so gross profit is net sales less cost of sales, the same definition (asserted on the Q4 2009 release). From the Q4 2010 to the Q3
   2012 release the balance sheet has one long-term liabilities line and no debt line; the balance text names it so.
 - **CLOUD is out of scope** (live from 2012-10-30, first on 2012-11-02). Its scope is public cloud displacing on-premise systems, and Amazon sells that service: "We serve developers and enterprises
   of all sizes through AWS, which provides access to technology infrastructure that enables virtually any type of business." (the FY2011 and FY2012 10-Ks). The "why" quotes it; the watch list stays
@@ -96140,7 +96140,7 @@ are `AMZ34`-`AMZ53`. Decided on 2026-12-23, before any 2010-2013 outcome was com
 **Checks.** `run` passes on 209 of 209 dates; 31 carry one false calendar-year warning (a trading-day count such as 2042). `leak_scan --show 9999`: 1 hit in 111,199 pairs, a coincidence (the
 2011-09-16 close, $239.30, and the Q3 2013 gross margin change, 239.3bp); positive control 209 of 209. `forward_refs`: 0. `selftext`: 7 misses of 760, each the script's own sum of the four published
 expense lines (checked). Controls: 43 altered facts, none changes an earlier date, 39 change later ones; the four inert ones are the Q4 releases' full-year figures, replaced by the 10-K of the
-same date. Firewall: see the end of this part.
+same date. Firewall: at the end of this part.
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP 29, FAIR 13, RICH 167 of 209 dates; tiers BUY 1, ACCUMULATE 33, WATCHLIST 49, AVOID 126.** By year (CHEAP/FAIR/RICH): 2010 24/1/27, 2011 4/9/39, 2012 1/3/48, 2013 0/0/53.
@@ -96178,7 +96178,8 @@ Judgement calls that could carry hindsight:
 `eps_excluded` with a note that no longer calls it so. The generator's exclusion assertion names FY2012 only, so a later loss year stops it until tested. The builder still refuses ECOMMERCE, STREAMING
 and ENERGY_TRANSITION, a full stop until each is read on Amazon's own words, and events, dividends, an EPS guide and a split.
 
-Firewall result: pending.
+**Firewall** (after the build, validation outputs and this section were committed, before any outcome): 0 files changed and no planted text at all 20 cutoffs: 2010-01-04, every print and 10-K date
+of the range, 2012-10-30 and 2012-11-02 (CLOUD), and 2014-01-01 (105 to 314 dates each). The planted vintage and print now also carry cloud words and a debt label.
 
 <!-- end of AMZN -->
 
