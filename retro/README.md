@@ -99741,7 +99741,8 @@ from 2008-12-19. In November, before the Q4 release, the year just ended stays t
   income from continuing operations without a debt tender's cost and a factory closing, 2009 net income without the goodwill impairment and the voluntary separations. A second 2009 line that also takes out the Welland closing ($2.91) is not used.
 - **Every other year is GAAP.** 1999 and 2008 have listed one-offs and pass the one-off test and its mirror. Their Q4 releases and slides print a figure without the item for the quarter at most (2008's $0.89); the Q4 filings of
   1998 to 2008 were searched, and no other year has a full-year one.
-- **Corrected on 2026-12-23,** before the 2010-2013 models were scored: 2006 and 2009 first stood at GAAP, because only the slides' outlook pages had been read. All 105 models were rebuilt: 0 classes and 0 tiers moved, nor any robustness count.
+- **Corrected on 2026-12-23:** 2006 and 2009 first stood at GAAP, because only the slides' outlook pages had been read. All 105 models were rebuilt: 0 classes and 0 tiers moved, nor any robustness count. The figures were found, reported and used in
+  the 2010-2013 models before any 2010-2013 outcome was computed; the rebuild of these 105 came after both ranges had been scored, and changed no outcome file.
 - **Current-year EPS: the net income outlook over diluted shares** (the KMI, OKE, TRGP and VMC rule). Each release forecasts the year's consolidated GAAP net income as "about" a dollar figure; it is read over the
   diluted shares of the same release's quarter. The working brief first said such a guide is not an EPS guide; the coordinating session withdrew that before any model was built, and the other reading is measured below.
   - The Q3 FY2008 release forecasts the fourth quarter alone ("about $425 million"), so the May figure for the year stands until November.
@@ -99826,6 +99827,7 @@ rounded from $3,123.8M). Models of each vintage were read by eye for sentences a
 
 **Firewall** (after the build was committed, before any outcome; one cutoff at a time). 2008-01-04 has no model before it. At the 16 cutoffs above 0 files changed and 0 models hold planted text (6, 19, 21, 32, 35, 47, 50, 59, 67, 72, 78, 85, 91,
 99, 102 and 105 models before them). Positive controls: a print, outlook and vintage planted on 2008-06-03 reach 2008-06-06 and not 2008-05-30, and a print whose source is dated after AS_OF is refused.
+Repeated at the same cutoffs after the EPS correction of 2026-12-23: 0 files changed.
 
 **Regression.** The shared files gain only DE's entries; no shared code changes.
 
@@ -99951,12 +99953,12 @@ How far each call moves the classes (`sens_de_2010.py`; no outcome consulted):
 | every data signal at BEAR / at XBULL | 98 / 3 | 0 / 0 |
 
 **Validation.** Verbatim 551/551. The generator asserts the identities of the first range, that each year-ago quarter equals that quarter's own release, that no year of a ten-year table is restated and that each full year agrees between release and
-10-K. The sheet's earlier facts are asserted unchanged (`BASE_SHA`). `retro_tool run` passes on all 209; 25 dates draw a warning for the next year named in the release's own outlook. Controls: @@N, none changes an earlier date, 5 inert (three of the Q3 FY2009
+10-K. The sheet's earlier facts are asserted unchanged (`BASE_SHA`). `retro_tool run` passes on all 209; 25 dates draw a warning for the next year named in the release's own outlook. Controls: 96, none changes an earlier date, 5 inert (three of the Q3 FY2009
 release, the Q4 FY2009 full-year EPS and a note of September 2009, all replaced before the first date). `leak_scan`: 8 hits, read and false (on the eight dates when a Q4 release
 has moved the ten years, the sentence on the EPS basis, whose figures are all public, reads like the next vintage's), positive control 209 of 209. `forward_refs`: 4, the company's own outlook sentences. `selftext`: 0 misses. Models of each vintage were read by eye.
 
 **Firewall** (after the build was committed, before any outcome). At 33 cutoffs (2010-01-08, the 30 days of the range's sources, 2012-10-30 and 2014-01-01) 0 files changed and 0 models hold planted text, from 105 models before the first to 314 before the
-last. They ran in four separate worktrees, one cutoff at a time in each. Positive controls: a print, outlook and vintage planted on 2012-06-05 reach 2012-06-08 and not 2012-06-01, and a source dated after AS_OF is refused.
+last. They ran in four separate worktrees, one cutoff at a time in each, and once more, with the 16 cutoffs of the first range, after the EPS correction: 49 cutoffs, 0 changes. Positive controls: a print, outlook and vintage planted on 2012-06-05 reach 2012-06-08 and not 2012-06-01, and a source dated after AS_OF is refused.
 
 **Regression.** No shared code changes; `firewall.py` and `taxonomy_eras.json` needed no new entry.
 
