@@ -91519,7 +91519,7 @@ Controls and checks (before any outcome):
   quotations were lengthened or renamed after that and every model rebuilt.
 - **Firewall:** 0 files changed and no planted text at all 38 cutoffs (2022-01-01, every source date from 2022-01-27 to 2026-10-30, the theme dates 2022-11-30 and 2023-08-08, and 2026-12-19: 731 to 990 dates each); the price caches are
   unchanged after the runs. They ran as four streams, each one at a time in its own full copy of the checkout. The plant gains a later vintage's words on lenders, artificial intelligence and obesity drugs.
-- **Regression:** the 731 models of 2008-2021 rebuild byte for byte. No shared code changed but VLO's firewall entries.
+- **Regression:** the 731 models of 2008-2021 rebuild byte for byte. After scoring, all 990 models rebuilt byte for byte again. No shared code changed but VLO's firewall entries.
 
 Seen in the build (method behaviour, not tuned): **141 RICH, 108 CHEAP and 10 FAIR; 131 AVOID, 115 BUY, 7 WATCHLIST and 6 ACCUMULATE; 222 dates keep one class in all eight robustness variants. The last date, 2026-12-18, is RICH, tier AVOID**
 ($357.36, 33.7x FY25's $10.61, 98th percentile, +181% above the EPP floor, Ratio B 5.81).
