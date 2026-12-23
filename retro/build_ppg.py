@@ -51,10 +51,15 @@ sales growth (method r2's first BASE input), an EPS range on the basis of the hi
 and, shown only, EPS growth excluding currency (no dollar figure, the PEP rule), EPS ranges that leave out amortization, which recurs, and
 sales volumes alone. A withdrawal voids what was given before it for its year. A release after the close counts from the next trading day.
 
+2022-2026 (gen_ppg_2022.py) adds: GAAP EPS from 2021, as the company's adjusted figure leaves out amortization from then on, which recurs; the
+fiscal-year EPS ranges of 2023-2026 on that definition (shown only) and organic sales in words ('rev_basis'); the U.S. and Canada
+architectural coatings business out of the figures from the Q4 2024 release (2025-01-31), which prints 2022 and 2023 without it, and three
+segments from that day; and 'theme_reads' for GENAI and GLP1 (out of scope).
+
 Output goes to staging/retrospective/PPG until the series is added to the archive (--out archive/retrospective/PPG).
 
 Usage
-  python3 retro/build_ppg.py --weekly 2008-01-01 2021-12-31
+  python3 retro/build_ppg.py --weekly 2008-01-01 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PPG/<AS_OF>
 """
 import argparse
@@ -94,7 +99,7 @@ NO_OPTICAL_TEXT = [OPTICAL_TEXT[0], ('"Caustic soda and chlorine prices fall"', 
                    ("A coatings, chemicals and glass company with", "A coatings and glass company with")]
 NO_GLASS_TEXT = [("A coatings and glass company with", "A coatings company with")]      # after NO_OPTICAL_TEXT, from the Q2 2017 print
 # a fiscal-year guide's fields (2018-2021); any other needs its reading first
-GUIDE_KEYS = {"published", "source", "doc", "fy", "rev_lc", "rev_quote", "rev_words", "q_sales", "eps_guide", "eps_quote", "eps_words", "eps_exam", "volume",
+GUIDE_KEYS = {"published", "source", "doc", "fy", "rev_lc", "rev_quote", "rev_words", "rev_basis", "q_sales", "eps_guide", "eps_quote", "eps_words", "eps_exam", "volume",
               "withdrawn"}
 LATER_SPLITS = {"2015-06-15": 2.0}         # Yahoo's splits after every built date: prices are multiplied back to the AS_OF basis
 
@@ -351,7 +356,7 @@ def build(as_of, facts, raw, spx, engine, out):
            ([f"EPS ${eps_rng(*ga['eps_exam'])} without amortization of acquired intangibles, shown only ('{ga['eps_quote']}', {ga['doc']})"] if ga else []) + \
            ([f"EPS growth excluding currency, shown only ('{gx['eps_words']}', {gx['doc']})"] if gx else []) + \
            ([f"net sales growth of {gr['rev_lc'][0]:g}-{gr['rev_lc'][1]:g}% in constant currencies ({gr['doc']})"] if gr else []) + \
-           ([f"net sales in words ('{gw['rev_words']}', {gw['doc']})"] if gw else []) + \
+           ([f"{gw.get('rev_basis', 'net sales')} in words ('{gw['rev_words']}', {gw['doc']})"] if gw else []) + \
            ([f"{nq} net sales up {gq['q_sales']['range'][0]:g}-{gq['q_sales']['range'][1]:g}% ({gq['doc']})"] if gq else []) + \
            ([f"{nq} in words or volumes, shown only ('{gv['volume']['words']}', {gv['doc']})"] if gv else [])
     guide_text = (f"{fy_now} guides: " + "; ".join(said) if said else f"{fy_now}: no fiscal-year EPS or sales guide in numbers") + "".join(
@@ -470,7 +475,7 @@ def build(as_of, facts, raw, spx, engine, out):
                "".join(f"; {n['text']}" for n in notices))
     lead_name, lead_v = groups[0][0], groups[0][1]       # the largest segment
     lead = lead_v / sum(v for _, v, _ in groups) * 100
-    business_line = h["business_line"] if not latest.get("no_glass") else "coatings and specialty materials"
+    business_line = "coatings and specialty materials" if latest.get("no_glass") and "glass" in h["business_line"] else h["business_line"]
     chem_text = "" if h["prev_fy_chem_pct"] is None else f", {h.get('chem_label', 'chemicals and optical')} {pv(h['prev_fy_chem_pct'])}"
     wording = OPTICAL_TEXT if latest.get("optical_only") else NO_OPTICAL_TEXT + (NO_GLASS_TEXT if latest.get("no_glass") else []) \
         if latest.get("no_optical") else []

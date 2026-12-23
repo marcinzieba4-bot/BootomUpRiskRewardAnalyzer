@@ -7,6 +7,7 @@ after it changes (a fact that changes nothing is 'inert').
     python3 retro/generators/ppg/controls_ppg.py --from 2010-01-01 --to 2013-12-31 --start 2009-10-01 --end 2013-12-31 --jobs 4
     python3 retro/generators/ppg/controls_ppg.py --from 2014-01-01 --to 2017-12-31 --start 2013-12-15 --end 2017-12-31 --jobs 4
     python3 retro/generators/ppg/controls_ppg.py --from 2018-01-01 --to 2021-12-31 --start 2017-12-15 --end 2021-12-31 --jobs 4
+    python3 retro/generators/ppg/controls_ppg.py --from 2022-01-01 --to 2026-12-18 --start 2021-12-15 --end 2026-12-18 --jobs 4
 
 Each print's net sales are raised by 3% (its growth rates and margins re-derived) and its quarter EPS by $0.01, each Q4 print's
 full-year EPS by $0.10, each vintage's last-year EPS and revenue, the recasts of 2006, 2013 and 2015, each currency effect by 3 points, each
