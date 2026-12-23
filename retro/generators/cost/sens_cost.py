@@ -4,7 +4,7 @@ and classify offline with retro_tool's own classifier. No outcome is read.
 
     python3 retro/generators/cost/sens_cost.py <scratch-out> [START END [PART PARTS]]      # default 2008-01-01 2009-12-31
 
-From 2010 on, and again from 2014 and 2018 on, the list is the later range's own; PART of PARTS (1 2, then 2 2) runs a share of it, so that no run is long.
+From 2010 on, and again from 2014, 2018 and 2022 on, the list is the later range's own; PART of PARTS (1 2, then 2 2) runs a share of it, so that no run is long.
 """
 import collections, contextlib, copy, functools, io, json, multiprocessing, os, re, runpy, shutil, sys, types
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -152,6 +152,35 @@ if START >= "2018":          # ── 2018-2021: the calls of that range (retro/
          ("Q4 FY18 growth at equal weeks", lambda f: growth(f, {"Q4 FY18": scale(17, 16)}), NOCHECK, None),
          ("current-FY EPS as the last four quarters' EPS instead of the last full year's", None,
           ("        eps_now = eps_hist[last_fy]\n", '        eps_now = round(sum(p["eps_q"] for p in public[-4:]), 2)\n'), None),
+         ("closes before each special dividend's ex-date less the dividend, in proportion", None,
+          ("    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}\n",
+           "    _cut = lambda d: math.prod(1 - a / raw[max(x for x in raw if x < e)][2] for e, a in %r.items() if d < e <= as_of)\n"
+           "    _f = {e: _cut(e) for e in [min(raw)] + sorted(%r)}\n"
+           "    px = {d: tuple(v * fx * _f[max(e for e in _f if e <= d)] for v in hlc) for d, hlc in raw.items()}\n" % (SPECIAL, SPECIAL)), None)]
+if START >= "2022":          # ── 2022-2026: the calls of that range (retro/README.md, "COST 2022-2026") ──
+    SPECIAL = {**SPECIAL, "2023-12-27": 15, "2026-11-24": 30}
+    LATE = {"2022": 13.26, "2023": 14.69, "2024": 16.11, "2025": 17.99, "2026": 20.45}
+    keep = [v for v in V if v[0].startswith(("BASE growth", "a five-year", "every data", "comparable sales without", "ECOMMERCE left", "current-FY EPS as"))]
+
+    def no_ev(f):            # EV read as out of scope instead of on the watch list
+        f["events"] = [e for e in f["events"] if e["theme"] != "EV"]
+        for v in f["history_vintages"]:
+            v.setdefault("theme_reads", {}).setdefault("EV", "EV is read as out of scope")
+
+    CHARTER = 298 / 52604 * 1e4            # Q3 FY23's charge to merchandise costs, bp of net sales; the next year's quarter is read against it
+    V = [V[0], *keep,
+         ("fiscal 2022 without its priced items ($13.26)", many({"2022": 13.26}), None, None),
+         ("fiscal 2023 without its charter shipping charges and tax benefit ($14.69)", many({"2023": 14.69}), None, None),
+         ("fiscal 2024 without its tax benefits ($16.11)", many({"2024": 16.11}), None, None),
+         ("fiscal 2025 without its tax benefit ($17.99)", many({"2025": 17.99}), None, None),
+         ("fiscal 2026 without its tax benefit and tariff refunds ($20.45)", many({"2026": 20.45}), None, None),
+         ("fiscal 2013, 2015 and 2017 to 2026 without their priced items", many({**ITEMS, **LATE}), None, None),
+         ("fiscal 2023 at 52/53 of its 53-week EPS ($13.89)", many({"2023": 13.89}), None, None),
+         ("Q4 FY23 and Q4 FY24 growth at equal weeks", lambda f: growth(f, {"Q4 FY23": scale(16, 17), "Q4 FY24": scale(17, 16)}), NOCHECK, None),
+         ("Q3 FY23 margins without the charter shipping charge", lambda f: growth(f, {
+             "Q3 FY23": lambda p: dict(gross_margin_bp=r1(p["gross_margin_bp"] + CHARTER), op_margin_bp=r1(p["op_margin_bp"] + CHARTER)),
+             "Q3 FY24": lambda p: dict(gross_margin_bp=r1(p["gross_margin_bp"] - CHARTER), op_margin_bp=r1(p["op_margin_bp"] - CHARTER))}), NOCHECK, None),
+         ("EV left off the watch list", no_ev, None, None),
          ("closes before each special dividend's ex-date less the dividend, in proportion", None,
           ("    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}\n",
            "    _cut = lambda d: math.prod(1 - a / raw[max(x for x in raw if x < e)][2] for e, a in %r.items() if d < e <= as_of)\n"

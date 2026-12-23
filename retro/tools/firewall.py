@@ -6972,7 +6972,7 @@ try:
         f["dividends"] = [d for d in f["dividends"] if d["published"] < cutoff] + [
             {"published": later, "source": last["source"], "quarterly": 9.99, "annual": 39.96, "quote": "PLANTED"}]
         f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "note": "PLANTED"})
-        v.update(warehouses_basis="PLANTED", theme_reads={k: "PLANTED" for k in ("CLOUD", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")})   # (COST 2010-2013 to 2018-2021) and a later special dividend
+        v.update(warehouses_basis="PLANTED", theme_reads={k: "PLANTED" for k in ("CLOUD", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")})   # (COST 2010-2013 to 2022-2026) and a later special dividend
         f["special_dividends"] = [d for d in f.get("special_dividends", []) if d["published"] < cutoff] + [
             {"published": later, "source": last["source"], "amount": 9.99, "quote": "PLANTED"}]
     # </COST firewall block>
