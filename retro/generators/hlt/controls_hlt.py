@@ -2,10 +2,10 @@
 """Controls for the HLT models (retro/README.md, "HLT"): alter one value of each dated fact, rebuild every built date into a scratch
 folder, and require that no model dated before the fact's publication changes and that the first weekly date on or after it does.
 
-    python3 retro/generators/hlt/controls_hlt.py [--from 2014-02-24] [--to 2017-12-31] [--part 1/4]
+    python3 retro/generators/hlt/controls_hlt.py [--from 2014-02-24] [--to 2017-12-31] [--part 1/4]        (2018-2021: --from 2017-10-01 --to 2021-12-31)
 
 One control per fact: each print's RevPAR growth, fee line, revenues, occupancy and Adjusted EBITDA, its adjusted quarter EPS, its comparison
-note, the EPS and fee ranges it guides for the year and the fee range for the next quarter; each dividend, the repurchase program, each deal,
+note, the fee lines and the withdrawal that stand where no guide does, the EPS and fee ranges it guides for the year and the fee range for the next quarter; each dividend, the repurchase program, each deal,
 the reverse split's source and the distributions' name (from their effective date), each theme reading (from its theme's live date), and each
 vintage's last EPS and last revenue. A later fact can stand in front of a changed one (reported as inert). Nothing on disk changes.
 """
@@ -62,13 +62,17 @@ def main():
         for name, key, by in (("RevPAR", "revpar_pct", 1), ("fees and other", "fees_m", 20), ("revenues", "rev_m", 100), ("occupancy change", "occupancy_pts", 1),
                               ("Adjusted EBITDA", "aebitda_m", 20), ("adjusted quarter EPS", "eps_adj", 1)):
             ctl.append((f"{p['quarter']} {name}", p["published"], lambda f, i=i, k=key, b=by: bump(f["prints"][i], k, b)))
-        for name, key, v in (("year's EPS guide", "eps", [8.0, 9.0]), ("year's fee guide", "fees", [50.0, 60.0]), ("quarter's fee guide", "q_fees", [50.0, 60.0]),
+        if p["guide"] is None:       # no outlook: BASE reads the quarter's own management and franchise fees
+            ctl.append((f"{p['quarter']} management and franchise fees", p["published"], lambda f, i=i: bump(f["prints"][i], "mf_fees_m", 20)))
+        for name, key, v in () if p["guide"] is None else (("year's EPS guide", "eps", [8.0, 9.0]), ("year's fee guide", "fees", [50.0, 60.0]), ("quarter's fee guide", "q_fees", [50.0, 60.0]),
                              ("quarter's RevPAR guide", "q_revpar", [50.0, 60.0])):
             ctl.append((f"{p['quarter']} {name}", p["published"], lambda f, i=i, k=key, v=v: f["prints"][i]["guide"].update({k: v})))
         if p.get("comparison_note"):
             ctl.append((f"{p['quarter']} comparison note", p["published"], lambda f, i=i: f["prints"][i].update(comparison_note="CONTROL")))
         if p.get("fy_actual"):   # superseded on every built date by the 10-K, which came on the release's day or the day after
-            ctl.append((f"{p['quarter']} full year's EPS", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(eps=9.0)))
+            ctl.append((f"{p['quarter']} full year's EPS", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(note="CONTROL")))
+    for k, x in enumerate(facts["guides"]):      # a withdrawal removed: the outlook it voids stands again
+        ctl.append((f"withdrawal of {x['published']}", x["published"], lambda f, k=k: f["guides"].pop(k)))
     for k, dv in enumerate(facts["dividends"]):
         ctl.append((f"dividend of {dv['published']}", dv["published"], lambda f, k=k: f["dividends"][k].update(annual=9.0)))
     for k, b in enumerate(facts["buyback_programs"]):
@@ -79,6 +83,8 @@ def main():
         if not v["eps_normalized"]:
             continue   # the S-1 and the prospectus: no EPS (their dates are refused by the gate)
         y = max(v["eps_normalized"], key=int)
+        for z in v["eps_excluded"]:
+            ctl.append((f"{v['source']} vintage FY{z} exclusion note", v["published"], lambda f, k=k, z=z: f["history_vintages"][k]["eps_excluded"].update({z: "CONTROL"})))
         ctl.append((f"{v['source']} vintage FY{y} EPS", v["published"],
                     lambda f, k=k, y=y: f["history_vintages"][k]["eps_normalized"].update({y: f["history_vintages"][k]["eps_normalized"][y] + 0.10})))
         ctl.append((f"{v['source']} vintage FY{y} revenue", v["published"],
