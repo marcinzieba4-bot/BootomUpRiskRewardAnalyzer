@@ -5532,7 +5532,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   DE (in progress)
 <!-- DE notes end -->
 <!-- UBER notes start -->
-  UBER (in progress)
+  UBER (Uber Technologies, Inc., CIK 0001543151, NYSE; in staging, 2026-02-05 to 2026-12-18, 46 dates): the stock lists on 2019-05-10. 592 dates before it have no
+  close and 352 after it no usable full year of positive EPS, so all are refused (`GATE.md`). GAAP diluted EPS: losses to 2022 ($0.00 in 2018); 2023 ($0.87, equity
+  revaluation gains) and 2024 ($4.56, a $6.4 billion tax release) fail the mirror test; **2025 ($4.73) passes by $31M** ($5,011M of tax release against $5,042M without it).
+  Counting a $620M tax benefit that the release names without an amount would leave no buildable date. The non-GAAP EPS keeps stock-based compensation in but removes
+  amortization, so it is not used. One EPS year: BEAR flat, BULL and XBULL at BASE's rate, no buyback, growth score 0, and the class is the same at any EPS level.
+  BASE is the release's constant-currency revenue growth; the outlooks guide gross bookings and non-GAAP EPS only. Signals: trips, gross bookings, revenue, gross and
+  GAAP operating margin changes; rule T over 2015-2025, start-up years in. DURABLE; GENAI (scope: mobility) on the watch list in the 10-Ks' words on driverless rivals.
+  CHEAP 46, BUY 46. Details: retro/README.md, "UBER". `FINDINGS.md` and the outcomes are hindsight only.
 <!-- UBER notes end -->
 <!-- DSV notes start -->
   DSV (in progress)
