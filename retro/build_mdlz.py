@@ -45,6 +45,11 @@ Added for 2014-2017 (retro/README.md, "MDLZ 2014-2017"; no earlier output change
   - ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) are read on each vintage's 10-K ('theme_reads', printed once
     live): out of scope, so the watch list stays empty.
 
+Added for 2018-2021 (retro/README.md, "MDLZ 2018-2021"; no earlier output changes):
+  - a withdrawn outlook ('withdrawn', 2020-04-29) voids every earlier guide for its year until the company guides the year again;
+  - once the ten years no longer reach the years before the spin-off's link year, or a year left out, the notes on them end;
+  - EV (2020-01-01) and CRYPTO (2020-10-21) are read on each vintage's 10-K: out of scope.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the
 first trading day after it. Output goes to staging/retrospective/MDLZ until the series is added to the archive.
 
@@ -52,6 +57,7 @@ Usage
   python3 retro/build_mdlz.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_mdlz.py --weekly 2010-01-01 2013-12-31        # 209 dates: 208 built, 2012-10-05 refused
   python3 retro/build_mdlz.py --weekly 2014-01-06 2017-12-31        # 208 dates
+  python3 retro/build_mdlz.py --weekly 2018-01-01 2021-12-31        # 209 dates
   python3 retro/build_mdlz.py --gate-md                             # rewrite GATE.md
   python3 retro/build_mdlz.py 2008-05-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MDLZ/<AS_OF>
@@ -92,10 +98,10 @@ FY_ACTUAL_OPT = {"rows", "excluded"}
 GUIDE_BASE = {"kind", "fy", "published", "source", "doc", "quote"}
 GUIDE_KINDS = {"eps": {"eps_guide", "ex_items", "note"}, "eps_bound": {"why", "level", "ex_items"}, "fy_org": {"org_pct"},
                "org_bound": {"why", "level"}, "op_eps": {"why", "level"},
-               "op_margin": {"why", "level", "base"}}
+               "op_margin": {"why", "level", "base"}, "withdrawn": set()}
 # the registry themes read for a packaged food company so far (retro/README.md, "MDLZ")
-THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
-LAST_BUILT = "2017-12-31"              # the filings are read to this date
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+LAST_BUILT = "2021-12-31"              # the filings are read to this date
 # Yahoo lists no factor for the series; any factor it comes to list refuses the build until it is encoded
 YAHOO_FACTORS = {}
 
@@ -253,7 +259,7 @@ def build(as_of, facts, raw, spx, engine, out):
             (g.get("doc"), "a guide field with no encoding yet; decide one first")
         assert src_pub(g["source"]) <= g["published"], (g["doc"], "a guide before its source")
         if g["kind"].endswith("_bound"):
-            assert re.search(r"at least|-plus|or more|%\+", g["quote"], re.I), (g["doc"], "a bound without its words")
+            assert re.search(r"at least|-plus|or more|%\+|\d\+ percent", g["quote"], re.I), (g["doc"], "a bound without its words")
     names = [n for n in facts["company_names"] if n["published"] <= as_of and n["effective"] <= as_of]
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     public = [p for p in facts["prints"] if p["published"] <= as_of]
@@ -337,6 +343,10 @@ def build(as_of, facts, raw, spx, engine, out):
     if dist:                                           # a guide for the company with the spun-off business is not set against the share without it
         other = [g for g in gl if g["fy"] == cur_fy and g.get("basis") == dist["basis_before"] and g["kind"] == "fy_org"]
         gl = [g for g in gl if g.get("basis") == dist["basis_after"]]
+    wd = [g for g in gl if g["kind"] == "withdrawn" and g["fy"] == cur_fy]     # a withdrawn outlook voids every earlier guide for its year
+    if wd:
+        gl = [g for g in gl if g["fy"] != cur_fy or g["published"] > wd[-1]["published"]]
+    voided = bool(wd) and not [g for g in gl if g["fy"] == cur_fy]              # until the company guides the year again
     guide_ids = []
 
     # ── current-FY EPS: the latest numeric guide for the year (midpoint, GAAP), else the last full year's EPS; one-sided bounds shown only ──
@@ -386,6 +396,9 @@ def build(as_of, facts, raw, spx, engine, out):
     if fb and (not fg or fb[-1]["published"] > fg[-1]["published"]):
         rev_txt += f"; shown only: '{fb[-1]['quote']}' ({fb[-1]['doc']}: {fb[-1]['why']})"
         guide_ids.append(fb[-1]["source"])
+    if voided:
+        rev_txt += f"; the outlook for the year is withdrawn: '{wd[-1]['quote']}' ({wd[-1]['doc']})"
+        guide_ids.append(wd[-1]["source"])
     rev_now = h["revenue_usd_b"][str(base_fy)]
     fy_rev = rev_now * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} net revenue guide)"
@@ -521,10 +534,13 @@ def build(as_of, facts, raw, spx, engine, out):
     if dist:
         (ye, ke), (yr0, kr) = ratio["eps_normalized"], ratio["revenue_usd_b"]
         last_k, first_k = max(k_eps), min(k_eps)
-        norm_note += (f"; FY{int(ye) % 100:02d} is the first year on this basis in the history, so earlier years are the {kv['doc']}'s with the grocery business "
-                      f"times {ke:.4f}, the two bases' ratio in FY{int(ye) % 100:02d}: each year's change is one inside a single basis"
-                      + "".join(f"; FY{int(y) % 100:02d} (${x['eps']:.2f}) is left out, distorted: {x['why']}" for y, x in excluded.items()))
-        rev_note = f"; years before FY{int(yr0) % 100:02d} are the {kv['doc']}'s with the grocery business times {kr:.4f}"
+        scaled = lambda hist, y0: min(hist) < int(y0)      # earlier years, scaled, are still among the ten
+        first = base_fy - 9                                # the first of the ten fiscal years
+        norm_note += ("" if not scaled(eps_hist, ye) else
+                      f"; FY{int(ye) % 100:02d} is the first year on this basis in the history, so earlier years are the {kv['doc']}'s with the grocery business "
+                      f"times {ke:.4f}, the two bases' ratio in FY{int(ye) % 100:02d}: each year's change is one inside a single basis")
+        norm_note += ("".join(f"; FY{int(y) % 100:02d} (${x['eps']:.2f}) is left out, distorted: {x['why']}" for y, x in excluded.items() if int(y) >= first))
+        rev_note = "" if not scaled(rev, yr0) else f"; years before FY{int(yr0) % 100:02d} are the {kv['doc']}'s with the grocery business times {kr:.4f}"
         by = {"with the grocery business": {y: k_eps[y] for y in sorted(k_eps)}, "without it": {y: own[y] for y in sorted(own) if y != cur_fy}}
         basis_facts = (f"EPS_BY_BASIS  = {by!r}   # as published; the P/E window reads the first for days before {since} (FY{last_k % 100:02d}'s for 2012, "
                        f"which has no full year with it) and the second, with the current year's EPS, from then\n")

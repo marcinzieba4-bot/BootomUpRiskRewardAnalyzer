@@ -1,0 +1,247 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MDLZ",
+ "company": "Mondelēz International, Inc.",
+ "as_of": "2020-12-24",
+ "price_date": "2020-12-24",
+ "price": 57.85,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged food signals with the company's rule-T thresholds; calendar fiscal years",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We make and sell primarily snacks, including biscuits (cookies, crackers and salted snacks), chocolate, gum & candy, as well as various cheese & grocery and powdered beverage products.' 'We operate in a highly competitive industry and we face risks related to the execution of our strategy and our timely response to pricing and other competitive pressures.' (the FY2019 10-K, which does not call the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': not this company's business (packaged food), so the watch list is empty; the FY2019 10-K names the cloud only for its own systems ('Our use of new and emerging technologies such as cloud-based services and mobile applications continues to'); ECOMMERCE: the company makes packaged food and sells it through retailers, so it is not a business e-commerce displaces, and no heading of the FY2019 10-K's risk factors names e-commerce; a sentence there does: 'The rapid evolution of new distribution channels, in particular in e-commerce, may disrupt our current operations or strategies more quickly than we planned for, create consumer price deflation, alter the buying behavior of consumers or disrupt our retail customer relationships.'; STREAMING: the FY2019 10-K does not contain the word streaming; ENERGY_TRANSITION: the FY2019 10-K names 'the potential longer-term consequences of climate change on agricultural productivity' among the influences on commodity costs, and the company holds no fuel reserves; EV: the FY2019 10-K does not mention electric vehicles, and the company makes no vehicle, vehicle part or fuel; CRYPTO: the FY2019 10-K does not mention cryptocurrencies, blockchain or digital currencies, and the company runs no payment or trading network",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We make and sell primarily snacks, including biscuits (cookies, crackers and salted snacks), chocolate, gum & candy, as well as various cheese & grocery and powdered beverage products.' 'We operate in a highly competitive industry and we face risks related to the execution of our strategy and our timely response to pricing and other competitive pressures.' (the FY2019 10-K, which does not call the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': not this company's business (packaged food), so the watch list is empty; the FY2019 10-K names the cloud only for its own systems ('Our use of new and emerging technologies such as cloud-based services and mobile applications continues to'); ECOMMERCE: the company makes packaged food and sells it through retailers, so it is not a business e-commerce displaces, and no heading of the FY2019 10-K's risk factors names e-commerce; a sentence there does: 'The rapid evolution of new distribution channels, in particular in e-commerce, may disrupt our current operations or strategies more quickly than we planned for, create consumer price deflation, alter the buying behavior of consumers or disrupt our retail customer relationships.'; STREAMING: the FY2019 10-K does not contain the word streaming; ENERGY_TRANSITION: the FY2019 10-K names 'the potential longer-term consequences of climate change on agricultural productivity' among the influences on commodity costs, and the company holds no fuel reserves; EV: the FY2019 10-K does not mention electric vehicles, and the company makes no vehicle, vehicle part or fuel; CRYPTO: the FY2019 10-K does not mention cryptocurrencies, blockchain or digital currencies, and the company runs no payment or trading network. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.63x; +13% to EPP floor; model-vs-market gap +1.02; conservative 2yr +11%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.63,
+  "ratio_b_fmt": "0.63x",
+  "epp": 51.11,
+  "epp_gap_pct": 13.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.0,
+  "sca": 0.212,
+  "adj_composite": 3.212,
+  "market_composite": 2.19,
+  "adj_gap": 1.02,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 10.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.13,
+    "pe": 17.5,
+    "price": 37,
+    "desc": "EPS -11.1%/yr (worst year FY11-FY19 ex-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.04,
+    "pe": 21.3,
+    "price": 65,
+    "desc": "EPS +6.3%/yr (Q3 organic + margin + buyback); P/E at its 10-yr ex-FY15 median"
+   },
+   "BULL": {
+    "eps": 3.45,
+    "pe": 26.3,
+    "price": 91,
+    "desc": "EPS +13.3%/yr (FY11-FY19 ex-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.77,
+    "pe": 39.0,
+    "price": 225,
+    "desc": "EPS +46.4%/yr (best 2-yr run FY11-FY19 ex-FY15, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.63,
+   "epp_gap_pct": 13.2,
+   "adj_gap": 1.02,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 10.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.22,
+   "epp_gap_pct": 13.2,
+   "adj_gap": 1.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 10.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.44,
+   "epp_gap_pct": 13.2,
+   "adj_gap": 0.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 10.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 13.2,
+   "adj_gap": 1.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 10.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.72,
+   "epp_gap_pct": 13.2,
+   "adj_gap": 0.96,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 10.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.63,
+   "epp_gap_pct": 13.2,
+   "adj_gap": 1.32,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 10.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.63,
+   "epp_gap_pct": -2.2,
+   "adj_gap": 1.22,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 10.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.63,
+   "epp_gap_pct": 13.2,
+   "adj_gap": 1.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 10.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "MDLZ (retrospective, 2020-12-24) ◉ BUY — Ratio B 0.63x (36.0% downside to Bear $37 / +57.3% upside to Bull $91) | Adj composite 3.21 vs market 2.19: gap +1.02 [UNDERVALUED] | +13% above the EPP floor $51 (19x FY20E $2.69) | Conservative 2-yr case: +10.6% total (+5.3%/yr) | At 21.5x FY20E the 15% hurdle price $77 sits between the BASE and BULL cases; organic net revenues +4.4% and volume/mix +2.4pp in Q3 FY20, forward revenues +4.4% (no numeric organic guide, Q3 FY20 organic growth); no disruption theme in the registry is live for a packaged food company on this date.",
+ "sources": [
+  {
+   "id": "KFT114",
+   "published": "2020-02-07",
+   "filed": "accepted 2020-02-07 11:22 ET, during the session",
+   "title": "Mondelēz International, Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000110398220000003/0001103982-20-000003.txt",
+   "supports": "the five-year selected financial data; history vintage"
+  },
+  {
+   "id": "KFT57",
+   "published": "2012-10-02",
+   "filed": "accepted 2012-10-01 17:12 ET, after the close: counts from 2012-10-02",
+   "title": "Mondelēz International, Inc. 8-K: the spin-off of Kraft Foods Group completed; the change of name (Items 1.01, 2.01, 5.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312512411522/0001193125-12-411522.txt",
+   "supports": "the spin-off, effective after the close of 2012-10-01, and the company's name"
+  },
+  {
+   "id": "KFT46",
+   "published": "2012-02-27",
+   "filed": "accepted 2012-02-27 10:45 ET, during the session",
+   "title": "Kraft Foods Inc. FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312512080318/0001193125-12-080318.txt",
+   "supports": "the five-year selected financial data; history vintage"
+  },
+  {
+   "id": "KFT117",
+   "published": "2020-07-10",
+   "filed": "accepted 2020-07-09 16:13 ET, after the close: counts from 2020-07-10",
+   "title": "Mondelēz International, Inc. 8-K: EPS of 2018-2020 with JDE Peet's earnings a quarter late (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312520190451/0001193125-20-190451.txt",
+   "supports": "FY18 and FY19 diluted EPS, recast"
+  },
+  {
+   "id": "KFT103",
+   "published": "2020-01-30",
+   "filed": "accepted 2020-01-29 16:13 ET, after the close: counts from 2020-01-30",
+   "title": "Mondelēz International, Inc. Q4 FY19 results (October - December 2019; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312520018413/0001193125-20-018413.txt",
+   "supports": "Q4 FY19: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares, the fiscal year; the outlook"
+  },
+  {
+   "id": "KFT104",
+   "published": "2020-04-29",
+   "filed": "accepted 2020-04-28 16:16 ET, after the close: counts from 2020-04-29",
+   "title": "Mondelēz International, Inc. Q1 FY20 results (January - March 2020; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312520123078/0001193125-20-123078.txt",
+   "supports": "Q1 FY20: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares; the outlook"
+  },
+  {
+   "id": "KFT105",
+   "published": "2020-07-29",
+   "filed": "accepted 2020-07-28 16:21 ET, after the close: counts from 2020-07-29",
+   "title": "Mondelēz International, Inc. Q2 FY20 results (April - June 2020; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312520201004/0001193125-20-201004.txt",
+   "supports": "Q2 FY20: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares; the outlook"
+  },
+  {
+   "id": "KFT106",
+   "published": "2020-11-03",
+   "filed": "accepted 2020-11-02 16:12 ET, after the close: counts from 2020-11-03",
+   "title": "Mondelēz International, Inc. Q3 FY20 results (July - September 2020; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312520283923/0001193125-20-283923.txt",
+   "supports": "Q3 FY20: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares; the outlook"
+  },
+  {
+   "id": "KFT56",
+   "published": "2012-09-14",
+   "filed": "accepted 2012-09-14 08:37 ET, before the open",
+   "title": "Kraft Foods Inc. 8-K: trading of the two companies' shares through the spin-off (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312512391742/0001193125-12-391742.txt",
+   "supports": "the symbol MDLZ from 2012-10-02"
+  },
+  {
+   "id": "KFT122",
+   "published": "2020-04-07",
+   "filed": "accepted 2020-04-07 09:22 ET, before the open",
+   "title": "Mondelēz International, Inc. 8-K: supplemental disclosure on COVID-19 (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312520100062/0001193125-20-100062.txt",
+   "supports": "COVID-19: the company expects higher sales in the United States and some European markets and lower ones in some emerging markets, travel retail and foodservice"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-12-24",
+   "title": "Yahoo Finance daily prices, Mondelēz International, Inc. common stock (NASDAQ: MDLZ) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MDLZ/history",
+   "supports": "close $57.85 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY15 P/E distribution from 2010-12-27"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

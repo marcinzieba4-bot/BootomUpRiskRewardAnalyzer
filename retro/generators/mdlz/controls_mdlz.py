@@ -6,6 +6,7 @@ after it changes (a fact that changes nothing is 'inert').
     python3 retro/generators/mdlz/controls_mdlz.py [--from 2007-06-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/mdlz/controls_mdlz.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31     # 2010-2013
     python3 retro/generators/mdlz/controls_mdlz.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31     # 2014-2017
+    python3 retro/generators/mdlz/controls_mdlz.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31     # 2018-2021
 
 Each print's net revenues are raised 10% with every derived field re-derived (and a Q4 print's fiscal-year EPS +0.01), each vintage's
 last-year EPS and net revenues are raised, each restatement's EPS +0.01 and net revenues +0.5, each guide's numbers moved (an EPS figure +$0.10,
@@ -72,7 +73,8 @@ def bump_guide(g):
         g["org_pct"] = [x + 1 for x in g["org_pct"]]
     else:                                   # words: their text
         g["quote"] = g["quote"] + " (control)"
-        g["why"] = g["why"] + " (control)"
+        if "why" in g:                      # a withdrawal has its quotation alone
+            g["why"] = g["why"] + " (control)"
 
 
 inside = lambda x: a.frm <= x["published"] <= a.to
