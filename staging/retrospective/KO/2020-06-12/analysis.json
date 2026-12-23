@@ -1,0 +1,263 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "KO",
+ "company": "The Coca-Cola Company",
+ "as_of": "2020-06-12",
+ "price_date": "2020-06-12",
+ "price": 45.6,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); beverage company signals with Coca-Cola's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'The Coca-Cola Company is the world's largest nonalcoholic beverage company.' 'The nonalcoholic beverage segment of the commercial beverage industry is highly competitive' 'Obesity and other health-related concerns may reduce demand for some of our products.' (the FY2019 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule); no live disruption theme covers a beverage company (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': an IT-services theme; CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': the FY2019 10-K names cloud only as a service the company buys: 'third-party providers of data hosting or cloud services'; ECOMMERCE is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': the FY2019 10-K names e-commerce in the text of its risk factors, as a channel its drinks are sold through and in no heading: 'Our industry is also being affected by the rapid growth in sales through e-commerce retailers, e-commerce websites, mobile commerce applications and subscription services, which may result in a shift away from physical retail operations to digital channels'; STREAMING is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': the FY2019 10-K does not contain the word (asserted); ENERGY_TRANSITION is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the FY2019 10-K names no business in crude oil, coal or refining (asserted); EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the FY2019 10-K does not mention electric vehicles (asserted)), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'The Coca-Cola Company is the world's largest nonalcoholic beverage company.' 'The nonalcoholic beverage segment of the commercial beverage industry is highly competitive' 'Obesity and other health-related concerns may reduce demand for some of our products.' (the FY2019 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule); no live disruption theme covers a beverage company (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': an IT-services theme; CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': the FY2019 10-K names cloud only as a service the company buys: 'third-party providers of data hosting or cloud services'; ECOMMERCE is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': the FY2019 10-K names e-commerce in the text of its risk factors, as a channel its drinks are sold through and in no heading: 'Our industry is also being affected by the rapid growth in sales through e-commerce retailers, e-commerce websites, mobile commerce applications and subscription services, which may result in a shift away from physical retail operations to digital channels'; STREAMING is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': the FY2019 10-K does not contain the word (asserted); ENERGY_TRANSITION is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the FY2019 10-K names no business in crude oil, coal or refining (asserted); EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the FY2019 10-K does not mention electric vehicles (asserted)), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.18x; +10% to EPP floor; model-vs-market gap -1.14; conservative 2yr +16%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.18,
+  "ratio_b_fmt": "2.18x",
+  "epp": 41.4,
+  "epp_gap_pct": 10.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.1,
+  "sca": 0.236,
+  "adj_composite": 2.336,
+  "market_composite": 3.48,
+  "adj_gap": -1.14,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 16.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.11,
+    "pe": 17.5,
+    "price": 19.43,
+    "desc": "EPS -26.9%/yr (worst year FY10-FY19 ex-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.15,
+    "pe": 24.0,
+    "price": 51.6,
+    "desc": "EPS +1.9%/yr (Q1 net revenue YoY ex currency + margin + buyback); P/E at its 10-yr ex-FY17 median"
+   },
+   "BULL": {
+    "eps": 2.15,
+    "pe": 26.8,
+    "price": 57.62,
+    "desc": "EPS +1.9%/yr (FY10-FY19 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.15,
+    "pe": 29.9,
+    "price": 64.28,
+    "desc": "EPS +1.9%/yr (best 2-yr run FY10-FY19 ex-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.18,
+   "epp_gap_pct": 10.1,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.29,
+   "epp_gap_pct": 10.1,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 16.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 5.27,
+   "epp_gap_pct": 10.1,
+   "adj_gap": -1.43,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.86,
+   "epp_gap_pct": 10.1,
+   "adj_gap": -0.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.6,
+   "epp_gap_pct": 10.1,
+   "adj_gap": -1.4,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.18,
+   "epp_gap_pct": 10.1,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.18,
+   "epp_gap_pct": -4.2,
+   "adj_gap": -0.94,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.18,
+   "epp_gap_pct": 10.1,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 16.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "KO (retrospective, 2020-06-12) ✕ AVOID — Ratio B 2.18x (57.4% downside to Bear $19.43 / +26.4% upside to Bull $57.62) | Adj composite 2.34 vs market 3.48: gap -1.14 [OVERVALUED] | +10% above the EPP floor $41.40 (20x FY20E $2.07) | Conservative 2-yr case: +16.4% total (+8.2%/yr) | At 22.0x FY20E the 15% hurdle price $60.31 sits above the BULL case; net revenue -1.1% YoY in Q1 2020, forward revenues +1% (Q1 2020 net revenue growth excluding currency (no revenue guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "KO100",
+   "published": "2020-02-25",
+   "filed": "accepted 2020-02-24 16:08 ET, after the close: counts from 2020-02-25",
+   "title": "The Coca-Cola Company FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134420000006/0000021344-20-000006.txt",
+   "supports": "history vintage FY2019 (2015-2019); the dividend; the 'why'; the theme readings"
+  },
+  {
+   "id": "KO49",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-27 12:22 ET, during the session",
+   "title": "The Coca-Cola Company FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134413000007/0000021344-13-000007.txt",
+   "supports": "history vintage FY2012 (2008-2012, as adjusted); the dividend; the 'why'"
+  },
+  {
+   "id": "KO55",
+   "published": "2014-02-27",
+   "filed": "accepted 2014-02-27 13:24 ET, during the session",
+   "title": "The Coca-Cola Company FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134414000008/0000021344-14-000008.txt",
+   "supports": "history vintage FY2013 (2009-2013); the dividend; the 'why'; the theme readings"
+  },
+  {
+   "id": "KO61",
+   "published": "2015-02-25",
+   "filed": "accepted 2015-02-25 15:11 ET, during the session",
+   "title": "The Coca-Cola Company FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134415000005/0000021344-15-000005.txt",
+   "supports": "history vintage FY2014 (2010-2014); the dividend; the 'why'; the theme readings; the African bottler"
+  },
+  {
+   "id": "KO67",
+   "published": "2016-02-25",
+   "filed": "accepted 2016-02-25 14:48 ET, during the session",
+   "title": "The Coca-Cola Company FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134416000050/0000021344-16-000050.txt",
+   "supports": "history vintage FY2015 (2011-2015); the dividend; the 'why'; the theme readings"
+  },
+  {
+   "id": "KO74",
+   "published": "2017-02-24",
+   "filed": "accepted 2017-02-24 11:34 ET, during the session",
+   "title": "The Coca-Cola Company FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134417000009/0000021344-17-000009.txt",
+   "supports": "history vintage FY2016 (2012-2016); the dividend; the 'why'; the theme readings"
+  },
+  {
+   "id": "KO83",
+   "published": "2018-02-23",
+   "filed": "accepted 2018-02-23 11:20 ET, during the session",
+   "title": "The Coca-Cola Company FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134418000008/0000021344-18-000008.txt",
+   "supports": "history vintage FY2017 (2013-2017); the dividend; the 'why'; the theme readings"
+  },
+  {
+   "id": "KO92",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-21 16:55 ET, after the close: counts from 2019-02-22",
+   "title": "The Coca-Cola Company FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134419000014/0000021344-19-000014.txt",
+   "supports": "history vintage FY2018 (2014-2018); the dividend; the 'why'; the theme readings"
+  },
+  {
+   "id": "KO99",
+   "published": "2020-01-30",
+   "filed": "accepted 2020-01-30 06:59 ET, before the open",
+   "title": "Coca-Cola Q4 2019 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134420000002/0000021344-20-000002.txt",
+   "supports": "Q4 2019: unit case volume, net operating revenues, costs, operating income and EPS as reported and after items impacting comparability, cash and debt"
+  },
+  {
+   "id": "KO102",
+   "published": "2020-04-21",
+   "filed": "accepted 2020-04-21 06:25 ET, before the open",
+   "title": "Coca-Cola Q1 2020 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000002134420000011/0000021344-20-000011.txt",
+   "supports": "Q1 2020: unit case volume, net operating revenues, costs, operating income and EPS as reported and after items impacting comparability, cash and debt"
+  },
+  {
+   "id": "KO45",
+   "published": "2012-07-27",
+   "filed": "accepted 2012-07-27 13:57 ET, during the session",
+   "title": "Coca-Cola 8-K of 2012-07-27 (Item 5.03): the two-for-one stock split",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000110465912051772/0001104659-12-051772.txt",
+   "supports": "the split's record and distribution dates"
+  },
+  {
+   "id": "KO13",
+   "published": "2007-02-21",
+   "filed": "accepted 2007-02-21 15:53 ET, during the session",
+   "title": "The Coca-Cola Company FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21344/000104746907001328/0001047469-07-001328.txt",
+   "supports": "history vintage FY2006 (2002-2006); rule T: 2003-2006, unit case volume 2005 and 2006; the dividend; the 'why'"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-06-12",
+   "title": "Yahoo Finance daily prices, KO and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/KO/history",
+   "supports": "close $45.60 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY17 P/E distribution from 2010-06-14"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

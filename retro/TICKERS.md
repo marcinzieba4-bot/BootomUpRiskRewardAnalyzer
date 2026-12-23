@@ -4942,6 +4942,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017 built, 208 dates (2014-01-10 to 2017-12-29), none refused (`gen_ko_2014.py`, `sens_ko_2014.py`): GAAP throughout (FY13-FY16 $1.90, $1.60, $1.67, $1.49), RICH and AVOID on
   every date; no judgement call moves a class. Outlooks for organic revenue and comparable EPS are display only (`off_basis`, the PEP rule), refranchised bottlers stay in growth (-14% in
   2017), and two segment recasts are vintages (`recast`). ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope (`theme_notes`). Next range: README, "KO 2014-2017", "Ready to extend".
+  2018-2021 built, 209 dates (2018-01-05 to 2021-12-31), none refused (`gen_ko_2018.py`, `sens_ko_2018.py`): RICH 187, CHEAP 20, FAIR 2. FY2017 is out of the EPS history (the tax law's
+  charge exceeds the year's income), so FY16's $1.49 stands through 2018; then GAAP $1.57 (continuing operations; $1.50 from the recast of 2019-06-28), $2.07, $1.79. The 2019 outlooks guide net
+  revenues with acquisitions in: a `revenue_guide`. Organic and comparable outlooks stay display only. Every CHEAP date rests on one quarter's growth carried forward (+18% in 2020, +37% against the
+  lockdowns in 2021). All themes are out of scope, EV and CRYPTO included. Next range: README, "KO 2018-2021", "Ready to extend".
 <!-- KO notes end -->
 <!-- KMB notes start -->
   KMB (Kimberly-Clark Corporation, NYSE: KMB) covers 2008-01-04 to 2021-12-31 (731 weekly dates) in staging; the PG builder and engine with a

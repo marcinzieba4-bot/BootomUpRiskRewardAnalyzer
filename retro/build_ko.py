@@ -41,6 +41,16 @@ than OFFSHORE until an encoding is decided.
   - two segment recasts are vintages of their own ('recast'); a completed deal leaves with the next annual report, not with a recast;
   - ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are read on each 10-K's own words ('theme_notes'): none is in scope.
 
+2018-2021 (retro/README.md, "KO 2018-2021"; decided before any model of the range was built or scored):
+  - FY2017 fails the AAPL FY2002 test on its own Q4 release (the tax law's charge exceeds the year's income) and no published figure leaves out
+    one-offs only: the year leaves the EPS history as NKE FY2018 did ('excluded' on the Q4 print, 'eps_excluded' on the vintage). Its days leave the
+    P/E window, FY2016's EPS stands until the Q4 2018 release, and its revenues and shares stay;
+  - EPS is from continuing operations (the UNP and LOW rule) while the African bottler is a discontinued operation, to the recast of 2019-06-28;
+  - the 2019 outlooks guide net revenues excluding currency with acquisitions and divestitures in, the measure of the growth row itself: a full-year
+    revenue guide ('revenue_guide', with the guided currency effect 'revenue_fx' in the bridge), which method r2 puts before the latest quarter's growth;
+  - a quarter's EPS change from a loss is taken over the loss's absolute value (the AEP rule);
+  - EV (live 2020) and CRYPTO (2020-10-21) are read on each 10-K's own words, like the themes of 2015: none is in scope.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
 
@@ -76,6 +86,7 @@ ENGINE_THRESHOLDS = {"volume": (0, 2, 4, 9), "gross": (-440, -190, 70, 430), "re
                      "margin": (-1330, -670, -10, 920)}
 RULE_T_KEYS = {"volume": (1, False), "gross": (10, False), "revenue": (1, False), "sga_gap": (1, True), "margin": (10, False)}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "display", "unused"}      # display only: no guide field has an encoding
+REVENUE_GUIDE = {"revenue_guide", "revenue_fx"}      # (2018-2021) a guide's optional keys: full-year growth excluding currency and the currency effect, percent
 OFF_BASIS = "off_basis"          # (2014-2017) a guide's optional key: what its numeric outlook measures, a measure the method does not use
 
 
@@ -133,11 +144,12 @@ def check_print(p):
     m, m0 = r["oi_m"] / r["rev_m"] * 100, r["oi_prior_m"] / r.get("oi_rev_prior_m", r["rev_prior_m"]) * 100
     if p.get("basis") == "GAAP":          # (2010-2013) the PEP 2008 core rule: the quarter as reported
         assert (r["oi_m"], r["oi_prior_m"], p["eps_q"], p["eps_q_prior"]) == (r["oi_gaap_m"], r["oi_gaap_prior_m"], p["eps_q_gaap"], p["eps_q_gaap_prior"])
-    assert p["eps_q_prior"] > 0, (p["quarter"], "growth over a loss needs its encoding first")
+    e0, e1 = p["eps_q_prior"], p["eps_q"]
+    eps_pct = pct(e0, e1) if e0 > 0 else round((e1 - e0) / abs(e0) * 100 + 0.0, 1)      # (2018-2021) over a loss's absolute value (the AEP rule)
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), "gross_margin": round(gm, 2),
             "gross_margin_prior": round(gm0, 2), "gross_bp": round((gm - gm0) * 100 + 0.0, 1), "sga_pct": pct(r["sga_prior_m"], r["sga_m"]),
             "sga_gap": round((r["sga_m"] / r["sga_prior_m"] - r["rev_m"] / r["rev_prior_m"]) * 100 + 0.0, 1), "op_margin": round(m, 2),
-            "op_margin_prior": round(m0, 2), "margin_bp": round((m - m0) * 100 + 0.0, 1), "eps_pct": pct(p["eps_q_prior"], p["eps_q"]),
+            "op_margin_prior": round(m0, 2), "margin_bp": round((m - m0) * 100 + 0.0, 1), "eps_pct": eps_pct,
             "sales_exfx_pct": r["stated_exfx"] if "stated_exfx" in r else r["stated_growth"] - r["stated_currency"]}
     for k, v in want.items():
         assert p[k] == v, (p["quarter"], k, p[k], v)
@@ -212,7 +224,7 @@ def build(as_of, facts, raw, spx, engine, out):
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
     assert not [g for g in facts.get("eps_guides", []) if g["published"] <= as_of], "an EPS guide with a field needs its encoding first"
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:   # a guide public on AS_OF: display only
-        assert set(g) - {OFF_BASIS} == GUIDE_KEYS, (g["doc"], "a guide field the builder has no encoding for", set(g) ^ GUIDE_KEYS)
+        assert set(g) - {OFF_BASIS} - REVENUE_GUIDE == GUIDE_KEYS, (g["doc"], "a guide field the builder has no encoding for", set(g) ^ GUIDE_KEYS)
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
@@ -229,13 +241,17 @@ def build(as_of, facts, raw, spx, engine, out):
             continue
         y = str(a["fy"])
         h = copy.deepcopy(h)
-        h["eps_normalized"][y], h["eps_gaap"][y] = a["eps"], a["eps_gaap"]
+        h["eps_gaap"][y] = a["eps_gaap"]
+        if a.get("excluded"):                         # (2018-2021) a year the one-off test leaves out: a gap with its reason
+            h["eps_excluded"][y] = a["excluded"]
+        else:
+            h["eps_normalized"][y] = a["eps"]
         h["revenue_usd_b"][y], h["diluted_shares_m"][y] = a["revenue_usd_b"], a["diluted_shares_m"]
         h.update(fy_label=a["fy_label"], prev_fy_margin=a["margin"], prev_fy_margin_note=a["margin_note"], tax_rate=a["tax_rate"],
                  tax_note=a["tax_note"], check_pretax_margin=a["check_pretax_margin"], check_note=a["check_note"],
                  prev_fy_sales_growth=a["sales_growth"], prev_fy_volume=a["volume"], franchise_source=f'{p["quarter"]} release',
                  cash_b=a["cash_b"], fcf_b=a["fcf_b"], fcf_label=a["fy_label"], fcf_note=a["fcf_note"],
-                 eps_basis={**h.get("eps_basis", {}), **({y: "GAAP"} if a.get("basis") == "GAAP" else {})},
+                 eps_basis={**h.get("eps_basis", {}), **({y: "GAAP"} if a.get("basis") == "GAAP" and not a.get("excluded") else {})},
                  eps_company={**h.get("eps_company", {}), **({y: a["eps_company"]} if a.get("eps_company") else {})},
                  normalization=f'{h["normalization"]}; FY{y[2:]} from {p["source"]} ({p["published"]}): {a["note"]}',
                  sources=h["sources"] + [p["source"]])
@@ -269,17 +285,20 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── current-FY EPS: no EPS guide in any filing of the period, so the last full year's EPS stands ──
     eps_now = eps_hist[last_fy]
-    assert last_fy == cur_fy - 1, (as_of, "an excluded latest year needs its reason in the label")
+    assert last_fy == cur_fy - 1 or cur_fy - 1 in excluded, (as_of, "an excluded latest year needs its reason in the label")
     gaap = h["eps_gaap"][str(last_fy)]
     eps_label = (f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} after items impacting comparability "
                  f"(GAAP ${money(gaap)}) stands")
     if h.get("eps_basis", {}).get(str(last_fy)) == "GAAP":      # (2010-2013) the PEP 2008 core rule
         eps_label = (f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s GAAP ${money(eps_now)} stands (the company's "
                      f"${money(h['eps_company'][str(last_fy)])} after items impacting comparability also leaves out a hedge mark-to-market, a timing item)")
+    eps_label += "".join(f" (FY{y % 100:02d} is left out: {excluded[y]})" for y in range(last_fy + 1, cur_fy))
     # ── forward revenue growth: no revenue guide in any filing, so the latest quarter's growth excluding currency (the NKE and PEP rule) ──
     fwd = [latest["sales_exfx_pct"]] * 2
     fwd_label = f"{latest['quarter']} net revenue growth excluding currency (no revenue guide)"
     fwd_short, fwd_period = f"{latest['quarter'].split()[0]} net revenue YoY ex currency", latest["quarter"]
+    fwd_note = "no revenue guide in any filing public on AS_OF: the latest quarter's growth excluding currency (the NKE and PEP rule)"
+    fy_growth, fy_label = sum(fwd) / 2, None       # the bridge's: the same, unless a guide gives a currency effect too
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     guide_ids = []
     if guides:
@@ -298,6 +317,16 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = eps_label.replace("no EPS guide in numbers", "no GAAP EPS guide")
         if "organic" in g[OFF_BASIS]:
             fwd_label = fwd_label.replace("(no revenue guide)", "(the outlook is for organic revenue)")
+    if guides and guides[-1].get("revenue_guide"):  # (2018-2021) a full-year guide of the growth row's own measure: method r2's revenue guide
+        g = guides[-1]
+        fwd = list(g["revenue_guide"])
+        fx_mid = sum(g["revenue_fx"]) / 2
+        fwd_label, fwd_short, fwd_period = f"{fy_now} net revenue guide excluding currency ({g['doc']})", f"{fy_now} net revenue guide ex currency", fy_now
+        fwd_note = "the full-year guide of net revenue growth excluding currency, acquisitions and divestitures in (method r2)"
+        fy_growth = sum(fwd) / 2 + fx_mid
+        fy_label = f"the {fwd_label}, {sum(fwd) / 2:g}% at the midpoint, with the guided currency effect of {fx_mid:+g}%"
+        guide_text = (f"{fy_now}: the revenue guide ({g['doc']}, {g['published']}): '{g['display']}', BASE's growth; no guide of GAAP EPS or of a margin: {g['unused']}")
+        cat3 = f"(3) The {fy_now} revenue guide ({g['doc']}) — net revenue growth excluding currency, acquisitions and divestitures in"
     deals = [x for x in facts.get("deals", []) if x["published"] <= as_of]     # pending or lapsed deals: text only
     annual = max(v["published"] for v in vintages if not v.get("recast"))
     if deals and deals[-1]["status"] == "completed" and annual > deals[-1]["published"]:
@@ -363,7 +392,7 @@ def build(as_of, facts, raw, spx, engine, out):
                 "watch list is empty")
     elif len(live) > 2:            # (2014-2017) from ECOMMERCE's live date: each live theme's registered scope with its reading on the vintage 10-K's words
         notes = {"OFFSHORE": "an IT-services theme", "CLOUD": h.get("cloud_note"), **h.get("theme_notes", {})}
-        assert {k for _, k, _ in live} <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}, (as_of, "a live theme needs its scope reading first", live)
+        assert {k for _, k, _ in live} <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}, (as_of, "a live theme needs its scope reading first", live)
         assert all(notes.get(k) for _, k, _ in live), (as_of, "the vintage needs a reading of each live theme")
         why += ("; no live disruption theme covers a beverage company (" + "; ".join(f"{k} is scoped to '{sc}': {notes[k]}" for _, k, sc in live)
                 + "), so the watch list is empty")
@@ -470,13 +499,13 @@ LATEST          = {R(L)}
 PREV_SALES      = {R(prev)}   # the previous print's unit case volume growth
 EPP_TODAY_EPS   = {round(eps_now, 6)}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide in any filing public on AS_OF: the latest quarter's growth excluding currency (the NKE and PEP rule)
+FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_note}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = {margin_guided}   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = {fy_margin_base}
-FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fwd) / 2 / 100):.4f}
-FY_REVENUE_LABEL = {R(f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide)")}
+FY_REVENUE_B    = {rev[max(rev)] * (1 + fy_growth / 100):.4f}
+FY_REVENUE_LABEL = {R(fy_label or f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide)")}
 SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}

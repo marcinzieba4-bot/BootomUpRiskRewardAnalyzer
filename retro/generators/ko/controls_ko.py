@@ -50,6 +50,10 @@ for i, p in enumerate(facts0["prints"]):
     if inside(p):
         C.append((f"{p['quarter']} print, its net revenue", p["published"], lambda f, i=i: sales(f, i)))
         if p.get("fy_actual"):
+            if p["fy_actual"].get("excluded"):          # (2018-2021) a year left out of the EPS history: its reason
+                C.append((f"{p['quarter']} reason for leaving the year out", p["published"],
+                          lambda f, i=i: f["prints"][i]["fy_actual"].update(excluded=f["prints"][i]["fy_actual"]["excluded"] + " CTRL")))
+                continue
             C.append((f"{p['quarter']} full-year EPS", p["published"],
                       lambda f, i=i: f["prints"][i]["fy_actual"].update(eps=round(f["prints"][i]["fy_actual"]["eps"] + 0.1, 2))))
 for i, v in enumerate(facts0["history_vintages"]):
