@@ -45,12 +45,17 @@ so dated the next trading day, may meet that day's close when it is the week's l
 (the April 2020 cost estimate, a one-sided bound like the July 2008 warning). EV (2020-01-01, its scope names fuel retail) and CRYPTO (2020-10-21) are read on each 10-K in force ('theme_reads')
 and stay out of scope, because no 10-K names electric vehicles or crypto; a theme put on the watch list needs the company's own words (the WMT rule).
 
+2022-2026 adds one encoding (decided before any of its dates was built or scored): from the FY2022 10-K the company's own words name the policies for zero-emission
+vehicles, so EV joins ECOMMERCE on the watch list ('events', kind ev_company_acknowledged, by the rule above): an entry in the text, with no factor and no signal.
+GENAI (2022-11-30, its scope names no retailer) and GLP1 (2023-08-08, no 10-K names the drugs) are read on each 10-K in force ('theme_reads') and stay out of scope.
+
 Usage
   python3 retro/build_cost.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_cost.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_cost.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_cost.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_cost.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_cost.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COST/<AS_OF>
 """
 import argparse
@@ -81,8 +86,8 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "note", "eps_guide", "eps_quot
 ENGINE_THRESHOLDS = {"comps": (1, 4, 8, 11), "gross_margin": (-30, -10, 0, 20), "sales": (4, 8, 11, 17), "membership": (6, 9, 13, 21),
                      "op_margin": (-70, -40, 0, 60)}
 RULE_T_KEYS = {"comps": 1, "gross_margin": 10, "sales": 1, "membership": 1, "op_margin": 10}       # rounding unit
-# the live themes this builder has read for a membership-warehouse retailer (ECOMMERCE to ENERGY_TRANSITION in 2014-2017, EV and CRYPTO in 2018-2021)
-THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+# the live themes this builder has read for a membership-warehouse retailer (ECOMMERCE to ENERGY_TRANSITION in 2014-2017, EV and CRYPTO in 2018-2021, GENAI and GLP1 in 2022-2026)
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]
 
 
 def fiscal_year_end(n):
@@ -162,7 +167,7 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: a split after {LAST_SPLIT} needs its encoding first (the per-share facts published before it)")
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
     events = [e for e in facts["events"] if e["published"] <= as_of]
-    if [e for e in events if e["kind"] != "ecommerce_company_acknowledged"]:
+    if [e for e in events if e["kind"] not in ("ecommerce_company_acknowledged", "ev_company_acknowledged")]:
         sys.exit(f"{as_of}: the COST builder has no encoding for this kind of event; decide one first")
     for kind in ("distributions", "company_names"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
@@ -310,9 +315,10 @@ def build(as_of, facts, raw, spx, engine, out):
         # ECOMMERCE, live from 2015-01-01 and scoped to physical retail: the vintage 10-K's competition risk factor puts it on the watch list
         # (company-acknowledged, no market read). The factor pair nets to zero and the theme signal stays at 2/4, so only text changes. The
         # registry's market-pricing event does not name Costco: quoted from its date, it re-files nothing. The other live themes are out of scope
-        e = next(e for e in reversed(events) if e["published"] == h["published"])
+        e = next(e for e in reversed(events) if e["published"] == h["published"] and e["theme"] == "ECOMMERCE")
+        ev = next((e for e in events if e["published"] == h["published"] and e["theme"] == "EV"), None)          # from the FY2022 10-K
         reads = h.get("theme_reads", {})
-        rest = [(k, sc) for _, k, sc in live if k != "ECOMMERCE"]
+        rest = [(k, sc) for _, k, sc in live if k != "ECOMMERCE" and not (ev and k == "EV")]
         assert all(k in reads for k, _ in rest if k != "OFFSHORE"), (as_of, "a live theme the vintage has not read")
         mp = [x for x in TAXO["themes"]["ECOMMERCE"]["pit_evidence"] if x["date"] <= as_of]
         mp_txt = (f" The theme registry dates the market's pricing of e-commerce to {mp[-1]['date']} ({mp[-1]['event']}), evidence that "
@@ -333,6 +339,13 @@ def build(as_of, facts, raw, spx, engine, out):
                "puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Costco; the other live "
                "themes are out of scope (" + "; ".join(f"{k} is scoped to '{sc}'" + (f", and {reads[k]}" if k in reads else "") for k, sc in rest)
                + "; Costco sells goods in its warehouses and online, and fuel at its gas stations)")
+        if ev:                               # a second watch item, text only: no factor and no signal of its own
+            t = TAXO["themes"]["EV"]
+            watch.append({"theme": "EV", "status": "live, company-acknowledged; no market read",
+                          "reason": (f"Live: scoped to '{t['scope']}', and Costco sells gasoline. Its own {ev['doc']} says '{ev['risk_quote']}' "
+                                     "Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing the loss of fuel sales at Costco specifically.")})
+            why += (f"; EV is live (from {t['live_from']}, scoped to '{t['scope']}') and is on the watch list as well, for the gasoline Costco sells, "
+                    f"on the {ev['doc']}'s own words, with no dated evidence that the market prices it for Costco")
     cat3 = (f"(3) The {fy_now} EPS guide — {rng(ge['eps_guide'], usd=True)} ({ge['doc']})" if ge else
             f"(3) {fy_now} EPS against {fy_last}'s ${money(eps_now)} — the company gives no fiscal-year EPS guide in numbers")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp): "
