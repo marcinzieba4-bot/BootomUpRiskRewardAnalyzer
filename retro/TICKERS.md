@@ -4793,6 +4793,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   rule T over 1997-2006; the gross margin is not used (the 2002 goodwill write-down sits in cost of goods sold). CYCLICAL on the 10-K's "periodic downturns"; no theme in scope;
   13 later names join the anachronism list. Releases come before the open on Fridays, so each is dated its own day. CHEAP and BUY on all 105 dates; only a five-year window
   moves classes (7). Any SLB profile, report or root signal model is a 2026 analysis, never an input (retro/README.md, "SLB").
+  2010-2013 (209 more dates to 2013-12-31, none refused; `gen_slb_2010.py`; retro/README.md, "SLB 2010-2013"): the last full year's EPS before charges ($2.78, $2.86, $3.66, $4.17); 2011 restated to $3.61
+  without Distribution from 2013-01-18; Smith International in revenue growth as published from Q3 2010 (40 classes without it); Oilfield Services is the three product groups from Q1 2011; the
+  year-ago areas of Q1-Q3 2011 are pro forma on the release day and as reported from the 10-Q (`area_update`, no class moves); the 2013 "double-digit" EPS goal is display only; CLOUD does not
+  apply. 186 CHEAP and 23 FAIR (most from September 2013); a five-year window moves 94.
 <!-- SLB notes end -->
 <!-- DVN notes start -->
   DVN (in progress)
