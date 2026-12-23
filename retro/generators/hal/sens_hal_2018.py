@@ -72,6 +72,7 @@ V = [
     ("the year-ago margins of Q3 and Q4 2018 from those quarters' own releases", facts_with(lambda f: margins(f, True)), engine0, [], None),
     ("BASE at the last full year's revenue growth", facts0, engine0, [(FWD, '    fwd = [h["prev_fy_sales_growth"]] * 2\n')], None),
     ("no net buyback in BASE", facts0, sub(engine0, [("BUYBACK           = _cagr(SHARES_HIST[max(SHARES_HIST)], SHARES_HIST[min(SHARES_HIST)], max(SHARES_HIST) - min(SHARES_HIST))", "BUYBACK           = 0.0")]), [], None),
+    ("the dividend at $0.18 a quarter throughout (no cut)", facts_with(lambda f: f["dividends"].pop()), engine0, [], None),
     ("every data signal at BEAR", facts0, sub(engine0, sig("-9999.0")), [], None),
     ("every data signal at XBULL", facts0, sub(engine0, sig("9999.0")), [], None),
 ]
