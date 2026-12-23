@@ -478,6 +478,7 @@ SPEC += [
     ("share buybacks", 2025, r"We returned \$8\.5 billion to our shareholders through dividends and \$13\.9 billion through share buybacks in 2025\."),
     ("share buybacks", "pause", r"the programme is suspended from, and including, June 12, 2026 until, and including, market close on July 14, 2026, being the published date of the ARC shareholder meeting\."),
     ("share buybacks", "Q2 2026", r"comprising \$3\.0 billion of new share buybacks, plus \$1\.2 billion of share buybacks that were not undertaken during the previous programme\."),
+    ("share buybacks", "Q3 2026", r"Today, Shell announces a share buyback programme of \$5\.0 billion which is expected to be completed by the fourth quarter 2026 results announcement\."),
     ("dividend", "day23", r"15% increase in dividend per share effective Q2 2023"),
     ("windfall taxes", "Q4 2022", r"Fourth quarter 2022 income attributable to Shell plc shareholders also included net gains of \$4\.2 billion due to the fair value accounting of commodity derivatives, partly offset by charges of \$1\.9 billion related to the EU solidarity contribution and the UK Energy Profits Levy" + X),
     ("Nigeria onshore", "Q4 2023", r"In January 2024, we reached an agreement to sell The Shell Petroleum Development Company of Nigeria Limited \(SPDC\) to Renaissance\."),
