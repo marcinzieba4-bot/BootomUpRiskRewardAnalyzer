@@ -91391,7 +91391,7 @@ and the sentence on the sector's risk premium.
 - the floor dividend and the dividend for 2021 used from the releases that state them (0), ENERGY_TRANSITION not re-filed, EV on the watch list, and which matters are quoted (text only).
 
 **Extending to 2022 and later.** Write a `gen_eni_2022.py` on top of `gen_eni_2018.py`. The Q4 2021 release is due in mid-February 2022 (2022-02-18 by the calendar of 2022-01-19). Test FY2021 on both sides (special items and very large inventory holding gains), and FY2015, FY2016, FY2019 and FY2020 on every filing that lists them.
-From the FY2024 history an excluded year (2015) leaves the ten and the builder stops there until its text is decided. Watch for: the dividend policy of each plan, Plenitude and Enilive as new names and segments, Azule Energy (2022), Vår Energi's listing, treasury shares and cancellations, windfall taxes,
+From the FY2025 history (the Q4 2025 release) an excluded year, 2015, leaves the ten, and the builder stops there until its text is decided. Watch for: the dividend policy of each plan, Plenitude and Enilive as new names and segments, Azule Energy (2022), Vår Energi's listing, treasury shares and cancellations, windfall taxes,
 ENERGY_TRANSITION's later course, GENAI (2022-11-30) and GLP1 (2023-08-08), and whether the 20-Fs still print five years of selected data.
 
 <!-- end of ENI -->
