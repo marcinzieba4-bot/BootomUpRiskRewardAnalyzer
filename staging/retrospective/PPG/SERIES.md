@@ -736,3 +736,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $164.59 | - | 2.50 | -0.53 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -6.7% | -11.5pp | -17.8% | ✓ |
 | 2021-12-23 | $167.06 | - | 2.50 | -0.58 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -8.0% | -11.4pp | -18.8% | ✓ |
 | 2021-12-31 | $172.44 | - | 2.50 | -0.67 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.4% | -13.2pp | -21.1% | ✓ |
+| 2022-01-07 | $167.71 | - | 2.50 | -0.58 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.0% | -13.2pp | -18.7% | ✓ |
+| 2022-01-14 | $165.00 | - | 2.50 | -0.52 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -8.8% | -14.1pp | -17.2% | ✓ |
+| 2022-01-21 | $154.74 | - | 2.30 | -0.58 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -5.4% | -18.5pp | -11.5% | ✓ |
+| 2022-01-28 | $154.83 | - | 2.30 | -0.57 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -4.4% | -17.6pp | -11.4% | ✓ |
+| 2022-02-04 | $152.99 | - | 2.30 | -0.52 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -5.2% | -18.3pp | -10.2% | ✓ |
+| 2022-02-11 | $149.90 | - | 2.30 | -0.41 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -3.6% | -20.3pp | -8.2% | ✗ |
+| 2022-02-18 | $149.64 | - | 2.30 | -0.39 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -1.8% | -19.8pp | -7.9% | ✗ |
+| 2022-02-25 | $141.09 | - | 2.30 | -0.12 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +5.9% | -13.1pp | -2.1% | ✓ |
+| 2022-03-04 | $123.95 | - | 2.30 | +0.49 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +16.4% | -5.2pp | +11.5% | ✗ |
+| 2022-03-11 | $120.23 | - | 2.30 | +0.60 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.7% | -2.1pp | +15.1% | ✗ |
+| 2022-03-18 | $130.93 | - | 2.30 | +0.24 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +10.1% | -8.3pp | +5.9% | ✗ |
+| 2022-03-25 | $129.46 | - | 2.30 | +0.28 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +12.9% | -4.8pp | +7.4% | ✗ |
+| 2022-04-01 | $134.01 | - | 2.30 | +0.06 | 0.73x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +10.7% | -7.5pp | +4.0% | ✓ |
+| 2022-04-08 | $132.53 | - | 2.30 | +0.19 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.4% | -9.5pp | +5.2% | ✗ |
+| 2022-04-14 | $128.27 | - | 2.30 | +0.31 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +8.7% | -11.0pp | +8.6% | ✗ |
+| 2022-04-22 | $132.85 | - | 2.15 | +0.00 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +2.5% | -17.9pp | +4.8% | ✗ |
+| 2022-04-29 | $127.99 | - | 2.15 | +0.25 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +6.1% | -20.9pp | +8.6% | ✗ |
+| 2022-05-06 | $128.53 | - | 2.15 | +0.22 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +7.4% | -21.4pp | +8.0% | ✗ |
+| 2022-05-13 | $122.36 | - | 2.15 | +0.44 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.1% | -17.9pp | +13.4% | ✗ |
+| 2022-05-20 | $119.68 | - | 2.15 | +0.52 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.0% | -23.4pp | +15.9% | ✗ |
+| 2022-05-27 | $130.03 | - | 2.15 | +0.18 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +5.0% | -25.7pp | +6.6% | ✗ |
+| 2022-06-03 | $125.46 | - | 2.15 | +0.35 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.0% | -22.8pp | +10.4% | ✗ |
+| 2022-06-10 | $115.90 | - | 2.15 | +0.62 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.2% | -25.6pp | +19.3% | ✗ |
+| 2022-06-17 | $110.02 | - | 2.15 | +0.79 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.2% | -31.5pp | +25.5% | ✗ |
+| 2022-06-24 | $121.01 | - | 2.15 | +0.48 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.1% | -32.5pp | +13.9% | ✗ |
+| 2022-07-01 | $117.86 | - | 2.15 | +0.56 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.5% | -37.0pp | +16.6% | ✗ |
+| 2022-07-08 | $117.87 | - | 2.15 | +0.56 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.1% | -34.2pp | +16.3% | ✗ |
+| 2022-07-15 | $116.80 | - | 2.15 | +0.59 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.4% | -32.9pp | +17.0% | ✗ |
+| 2022-07-22 | $127.73 | - | 1.95 | -0.07 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +4.5% | -39.3pp | +6.7% | ✗ |
+| 2022-07-29 | $129.29 | - | 1.95 | -0.13 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +2.7% | -32.7pp | +5.1% | ✗ |
+| 2022-08-05 | $127.36 | - | 1.95 | -0.06 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -2.3% | -30.6pp | +6.5% | ✗ |
+| 2022-08-12 | $135.55 | - | 1.95 | -0.40 | 0.82x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -8.9% | -36.8pp | -0.3% | ✗ |
+| 2022-08-19 | $131.94 | - | 1.95 | -0.21 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -2.7% | -38.4pp | +2.2% | ✗ |
+| 2022-08-26 | $126.04 | - | 1.95 | -0.02 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +4.8% | -36.9pp | +6.8% | ✗ |
+| 2022-09-02 | $123.76 | - | 1.95 | +0.05 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.0% | -38.1pp | +8.5% | ✗ |
+| 2022-09-09 | $128.11 | - | 1.95 | -0.09 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +2.5% | -35.2pp | +4.7% | ✗ |
+| 2022-09-16 | $117.48 | - | 1.95 | +0.27 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.8% | -36.3pp | +14.0% | ✗ |
+| 2022-09-23 | $112.32 | - | 1.95 | +0.43 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.9% | -40.6pp | +19.2% | ✗ |
+| 2022-09-30 | $110.69 | - | 1.95 | +0.48 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.3% | -40.1pp | +21.0% | ✗ |
+| 2022-10-07 | $114.37 | - | 1.95 | +0.35 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.1% | -43.2pp | +17.1% | ✗ |
+| 2022-10-14 | $110.33 | - | 1.95 | +0.47 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.1% | -46.0pp | +21.3% | ✗ |
+| 2022-10-21 | $112.59 | - | 2.15 | +0.46 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.0% | -40.6pp | +18.9% | ✗ |
+| 2022-10-28 | $114.16 | - | 2.15 | +0.38 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.1% | -36.7pp | +17.4% | ✗ |
+| 2022-11-04 | $115.46 | - | 2.15 | +0.33 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +12.6% | -42.4pp | +16.1% | ✗ |
+| 2022-11-11 | $130.09 | - | 2.15 | -0.13 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +0.3% | -53.3pp | +3.0% | ✗ |
+| 2022-11-18 | $128.47 | - | 2.15 | -0.08 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +0.1% | -51.8pp | +4.1% | ✗ |
+| 2022-11-25 | $133.36 | - | 2.15 | -0.33 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -1.8% | -53.7pp | +0.1% | ✗ |
+| 2022-12-02 | $137.30 | - | 2.15 | -0.44 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -4.5% | -56.1pp | -3.0% | ✗ |
+| 2022-12-09 | $130.41 | - | 2.15 | -0.15 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +1.3% | -55.9pp | +1.9% | ✗ |
+| 2022-12-16 | $126.17 | - | 2.15 | -0.02 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +1.3% | -60.1pp | +4.9% | ✗ |
+| 2022-12-23 | $126.72 | - | 2.15 | -0.04 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -1.1% | -60.0pp | +4.1% | ✗ |
+| 2022-12-30 | $125.74 | - | 2.15 | -0.02 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -1.2% | -58.5pp | +4.5% | ✗ |
+| 2023-01-06 | $128.50 | - | 2.15 | -0.11 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -6.4% | -63.3pp | +1.9% | ✗ |
+| 2023-01-13 | $132.40 | - | 2.15 | -0.23 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -9.4% | -58.7pp | -1.6% | ✗ |
+| 2023-01-20 | $131.00 | - | 2.55 | -0.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.2% | -58.7pp | -0.8% | ✓ |
+| 2023-01-27 | $127.35 | - | 2.55 | -0.81 | 32.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.7% | -49.4pp | +1.7% | ✓ |
+| 2023-02-03 | $130.73 | - | 2.55 | -0.86 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.4% | -58.6pp | -1.2% | ✓ |
+| 2023-02-10 | $126.23 | - | 2.55 | -0.79 | 22.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.5% | -57.1pp | +1.9% | ✓ |
+| 2023-02-17 | $129.91 | - | 2.55 | -0.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.8% | -58.9pp | -1.3% | ✓ |
+| 2023-02-24 | $129.71 | - | 2.55 | -0.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.4% | -62.5pp | -1.6% | ✓ |
+| 2023-03-03 | $137.46 | - | 2.55 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.9% | -62.7pp | -7.5% | ✓ |
+| 2023-03-10 | $126.00 | - | 2.55 | -0.87 | 21.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.8% | -53.6pp | +0.5% | ✓ |
+| 2023-03-17 | $122.49 | - | 2.55 | -0.81 | 10.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.8% | -51.3pp | +2.9% | ✓ |
+| 2023-03-24 | $125.44 | - | 2.55 | -0.86 | 18.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.7% | -54.3pp | +0.0% | ✓ |
+| 2023-03-31 | $133.58 | - | 2.55 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.6% | -54.8pp | -6.5% | ✓ |
+| 2023-04-06 | $138.07 | - | 2.55 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -24.4% | -51.3pp | -10.0% | ✓ |
+| 2023-04-14 | $138.42 | - | 2.55 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.9% | -57.0pp | -10.9% | ✓ |
+| 2023-04-21 | $141.98 | - | 2.55 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -26.3% | -54.3pp | -13.5% | ✓ |
+| 2023-04-28 | $140.26 | - | 2.55 | -1.25 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.8% | -58.6pp | -12.9% | ✓ |
+| 2023-05-05 | $138.03 | - | 2.55 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.3% | -56.3pp | -11.8% | ✓ |
+| 2023-05-12 | $138.10 | - | 2.55 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.4% | -58.5pp | -12.2% | ✓ |
+| 2023-05-19 | $142.40 | - | 2.55 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.0% | -61.4pp | -15.1% | ✓ |
+| 2023-05-26 | $133.73 | - | 2.55 | -1.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.7% | -54.9pp | -9.9% | ✓ |
+| 2023-06-02 | $139.58 | - | 2.55 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.1% | -58.9pp | -14.0% | ✓ |
+| 2023-06-09 | $139.67 | - | 2.55 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.0% | -57.7pp | -14.3% | ✓ |
+| 2023-06-16 | $143.08 | - | 2.55 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.1% | -60.0pp | -16.6% | ✓ |
+| 2023-06-23 | $138.89 | - | 2.55 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.3% | -57.1pp | -14.3% | ✓ |
+| 2023-06-30 | $148.30 | - | 2.55 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.7% | -62.3pp | -19.9% | ✓ |
+| 2023-07-07 | $146.77 | - | 2.55 | -1.34 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.7% | -62.4pp | -19.1% | ✓ |
+| 2023-07-14 | $149.74 | - | 2.55 | -1.44 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.7% | -60.9pp | -20.9% | ✓ |
+| 2023-07-21 | $149.35 | - | 2.55 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.8% | -61.9pp | -20.9% | ✓ |
+| 2023-07-28 | $145.41 | - | 2.55 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.0% | -60.4pp | -18.9% | ✓ |
+| 2023-08-04 | $140.57 | - | 2.55 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.5% | -65.9pp | -16.4% | ✓ |
+| 2023-08-11 | $136.64 | - | 2.55 | -1.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.1% | -63.9pp | -14.2% | ✓ |
+| 2023-08-18 | $139.53 | - | 2.55 | -1.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.6% | -67.2pp | -16.1% | ✓ |
+| 2023-08-25 | $138.37 | - | 2.55 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.1% | -64.3pp | -15.5% | ✓ |
+| 2023-09-01 | $142.01 | - | 2.55 | -1.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.9% | -64.0pp | -17.9% | ✓ |
+| 2023-09-08 | $135.70 | - | 2.55 | -1.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.8% | -62.6pp | -14.3% | ✓ |
+| 2023-09-15 | $133.80 | - | 2.55 | -0.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.2% | -66.0pp | -13.3% | ✓ |
+| 2023-09-22 | $130.13 | - | 2.55 | -0.91 | 103.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.7% | -70.0pp | -11.2% | ✓ |
+| 2023-09-29 | $129.80 | - | 2.55 | -0.90 | 40.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.7% | -74.3pp | -11.4% | ✓ |
+| 2023-10-06 | $133.13 | - | 2.55 | -0.96 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.2% | -77.9pp | -14.0% | ✓ |
+| 2023-10-13 | $128.46 | - | 2.55 | -0.88 | 24.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.9% | -75.8pp | -11.3% | ✓ |
+| 2023-10-20 | $124.72 | - | 2.55 | -0.89 | 37.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.8% | -76.5pp | -9.1% | ✓ |
+| 2023-10-27 | $120.72 | - | 2.55 | -0.82 | 12.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.2% | -78.5pp | -6.4% | ✓ |
+| 2023-11-03 | $128.31 | - | 2.55 | -0.94 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.8% | -82.3pp | -12.4% | ✓ |
+| 2023-11-10 | $128.81 | - | 2.55 | -0.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.3% | -79.2pp | -13.2% | ✓ |
+| 2023-11-17 | $135.87 | - | 2.55 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -25.8% | -76.6pp | -18.1% | ✓ |
+| 2023-11-24 | $136.45 | - | 2.55 | -1.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -24.8% | -74.8pp | -18.8% | ✓ |
+| 2023-12-01 | $143.63 | - | 2.55 | -1.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -26.7% | -78.0pp | -23.2% | ✓ |
+| 2023-12-08 | $143.98 | - | 2.55 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -26.5% | -78.2pp | -23.7% | ✓ |
+| 2023-12-15 | $148.68 | - | 2.55 | -1.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -26.6% | -74.3pp | -26.4% | ✓ |
+| 2023-12-22 | $148.75 | - | 2.55 | -1.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -26.9% | -74.5pp | -26.7% | ✓ |
+| 2023-12-29 | $149.55 | - | 2.55 | -1.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -26.7% | -74.4pp | -27.3% | ✓ |
+| 2024-01-05 | $145.94 | - | 2.55 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -24.2% | -74.2pp | -25.6% | ✓ |
+| 2024-01-12 | $145.55 | - | 2.55 | -1.31 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.0% | -70.9pp | -25.5% | ✓ |
+| 2024-01-19 | $141.39 | - | 2.40 | -0.89 | 6.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.2% | -64.5pp | -23.4% | ✓ |
+| 2024-01-26 | $143.04 | - | 2.40 | -0.92 | 7.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.4% | -62.5pp | -24.4% | ✓ |
+| 2024-02-02 | $140.09 | - | 2.40 | -0.85 | 5.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.0% | -56.6pp | -22.9% | ✓ |
+| 2024-02-09 | $139.58 | - | 2.40 | -0.84 | 5.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.7% | -46.0pp | -22.5% | ✓ |
+| 2024-02-16 | $141.91 | - | 2.40 | -1.08 | 6.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.1% | -43.4pp | -23.6% | ✓ |
+| 2024-02-23 | $144.37 | - | 2.40 | -1.13 | 8.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.4% | -46.6pp | -24.8% | ✓ |
+| 2024-03-01 | $139.52 | - | 2.40 | -1.02 | 5.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.7% | -44.3pp | -22.1% | ✓ |
+| 2024-03-08 | $140.73 | - | 2.40 | -1.05 | 6.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.3% | -54.5pp | -22.7% | ✓ |
+| 2024-03-15 | $137.86 | - | 2.40 | -0.98 | 4.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.1% | -54.5pp | -21.2% | ✓ |
+| 2024-03-22 | $142.56 | - | 2.40 | -1.10 | 6.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -27.9% | -55.2pp | -24.0% | ✓ |
+| 2024-03-28 | $144.90 | - | 2.40 | -1.15 | 8.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -24.6% | -48.6pp | -25.3% | ✓ |
+| 2024-04-05 | $139.04 | - | 2.40 | -1.00 | 5.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.8% | -51.1pp | -22.2% | ✓ |
+| 2024-04-12 | $134.43 | - | 2.40 | -0.88 | 3.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.8% | -49.7pp | -19.4% | ✓ |
+| 2024-04-19 | $130.90 | - | 2.55 | -0.81 | 4.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.1% | -54.4pp | -17.0% | ✓ |
+| 2024-04-26 | $130.16 | - | 2.55 | -0.80 | 3.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.4% | -54.7pp | -16.4% | ✓ |
+| 2024-05-03 | $132.92 | - | 2.55 | -0.86 | 4.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.0% | -58.8pp | -18.1% | ✓ |
+| 2024-05-10 | $135.33 | - | 2.55 | -0.92 | 5.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.4% | -59.8pp | -19.6% | ✓ |
+| 2024-05-17 | $134.44 | - | 2.55 | -0.90 | 5.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.5% | -61.9pp | -19.2% | ✓ |
+| 2024-05-24 | $131.42 | - | 2.55 | -0.82 | 4.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.8% | -57.3pp | -17.4% | ✓ |
+| 2024-05-31 | $131.41 | - | 2.55 | -0.82 | 4.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.8% | -56.0pp | -17.4% | ✓ |
+| 2024-06-07 | $128.41 | - | 2.55 | -0.76 | 3.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.0% | -47.9pp | -15.5% | ✓ |
+| 2024-06-14 | $127.32 | - | 2.55 | -0.74 | 3.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.9% | -41.2pp | -14.7% | ✓ |
+| 2024-06-21 | $128.59 | - | 2.55 | -0.76 | 3.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.7% | -43.6pp | -15.4% | ✓ |
+| 2024-06-28 | $125.89 | - | 2.55 | -0.71 | 3.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.3% | -34.3pp | -13.5% | ✓ |
+| 2024-07-05 | $125.23 | - | 2.55 | -0.70 | 3.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.5% | -32.4pp | -12.9% | ✓ |
+| 2024-07-12 | $130.62 | - | 2.55 | -0.83 | 4.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.4% | -43.8pp | -16.5% | ✓ |
+| 2024-07-19 | $128.04 | - | 2.55 | -0.73 | 3.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.0% | -42.1pp | -14.8% | ✓ |
+| 2024-07-26 | $127.55 | - | 2.55 | -0.72 | 3.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.7% | -43.1pp | -14.5% | ✓ |
+| 2024-08-02 | $123.46 | - | 2.55 | -0.63 | 2.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.0% | -48.9pp | -11.6% | ✓ |
+| 2024-08-09 | $119.24 | - | 2.55 | -0.43 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.1% | -42.8pp | -8.2% | ✓ |
+| 2024-08-16 | $122.40 | - | 2.55 | -0.62 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -2.2% | -44.9pp | -10.5% | ✓ |
+| 2024-08-23 | $126.53 | - | 2.55 | -0.71 | 3.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.8% | -44.6pp | -13.4% | ✓ |
+| 2024-08-30 | $129.73 | - | 2.55 | -0.79 | 4.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.6% | -46.7pp | -15.5% | ✓ |
+| 2024-09-06 | $124.78 | - | 2.55 | -0.68 | 3.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.3% | -50.6pp | -12.2% | ✓ |
+| 2024-09-13 | $126.98 | - | 2.55 | -0.72 | 3.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.5% | -51.1pp | -13.7% | ✓ |
+| 2024-09-20 | $126.50 | - | 2.55 | -0.71 | 3.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.9% | -49.6pp | -13.5% | ✓ |
+| 2024-09-27 | $134.56 | - | 2.55 | -0.90 | 5.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.9% | -53.5pp | -18.6% | ✓ |
+| 2024-10-04 | $128.57 | - | 2.55 | -0.76 | 3.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.8% | -50.8pp | -14.8% | ✓ |
+| 2024-10-11 | $128.25 | - | 2.55 | -0.75 | 3.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.6% | -51.5pp | -14.6% | ✓ |
+| 2024-10-18 | $130.93 | - | 2.55 | -0.84 | 4.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.7% | -46.8pp | -16.2% | ✓ |
+| 2024-10-25 | $126.45 | - | 2.55 | -0.73 | 3.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.1% | -41.9pp | -13.1% | ✓ |
+| 2024-11-01 | $124.41 | - | 2.55 | -0.69 | 3.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.6% | -34.4pp | -11.5% | ✓ |
+| 2024-11-08 | $125.52 | - | 2.55 | -0.72 | 3.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.0% | -23.4pp | -11.8% | ✓ |
+| 2024-11-15 | $122.53 | - | 2.55 | -0.65 | 2.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.7% | -26.7pp | -9.2% | ✓ |
+| 2024-11-22 | $122.65 | - | 2.55 | -0.65 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +0.1% | -18.2pp | -8.9% | ✓ |
+| 2024-11-29 | $124.37 | - | 2.55 | -0.69 | 3.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.0% | -18.4pp | -9.9% | ✓ |
+| 2024-12-06 | $125.57 | - | 2.55 | -0.72 | 3.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.4% | -17.8pp | -10.3% | ✓ |
+| 2024-12-13 | $124.17 | - | 2.55 | -0.70 | 3.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.6% | -17.6pp | -9.0% | ✓ |
+| 2024-12-20 | $120.21 | - | 2.55 | -0.60 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.2% | -24.5pp | -5.8% | ✓ |
+| 2024-12-27 | $120.38 | - | 2.55 | -0.61 | 2.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -5.8% | - |
+| 2025-01-03 | $114.27 | - | 2.55 | -0.34 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | -0.6% | - |
+| 2025-01-10 | $113.18 | - | 2.55 | -0.31 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +0.5% | - |
+| 2025-01-17 | $120.24 | - | 2.55 | -0.61 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -5.3% | - |
+| 2025-01-24 | $122.78 | - | 2.55 | -0.67 | 3.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -7.3% | - |
+| 2025-01-31 | $115.38 | - | 2.00 | -0.68 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | -1.3% | - |
+| 2025-02-07 | $114.84 | - | 2.00 | -0.67 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | -1.0% | - |
+| 2025-02-14 | $117.75 | - | 2.00 | -0.77 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | -3.8% | - |
+| 2025-02-21 | $114.80 | - | 2.00 | -0.88 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -1.6% | - |
+| 2025-02-28 | $113.22 | - | 2.00 | -0.82 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -0.4% | - |
+| 2025-03-07 | $115.48 | - | 2.00 | -0.91 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -2.4% | - |
+| 2025-03-14 | $113.47 | - | 2.00 | -0.83 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -0.5% | - |
+| 2025-03-21 | $110.73 | - | 2.00 | -0.72 | 1.60x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +2.3% | - |
+| 2025-03-28 | $107.44 | - | 2.00 | -0.57 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +5.6% | - |
+| 2025-04-04 | $99.15 | - | 2.00 | -0.30 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +14.6% | - |
+| 2025-04-11 | $100.73 | - | 2.00 | -0.34 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +13.0% | - |
+| 2025-04-17 | $100.05 | - | 2.00 | -0.33 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +13.9% | - |
+| 2025-04-25 | $102.57 | - | 2.00 | -0.39 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +11.1% | - |
+| 2025-05-01 | $108.77 | - | 2.15 | -0.39 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +5.0% | - |
+| 2025-05-09 | $109.44 | - | 2.15 | -0.42 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +4.5% | - |
+| 2025-05-16 | $114.08 | - | 2.15 | -0.62 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +0.5% | - |
+| 2025-05-23 | $110.08 | - | 2.15 | -0.44 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +4.5% | - |
+| 2025-05-30 | $110.80 | - | 2.15 | -0.48 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +3.9% | - |
+| 2025-06-06 | $112.60 | - | 2.15 | -0.57 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +2.3% | - |
+| 2025-06-13 | $106.30 | - | 2.15 | -0.28 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +8.3% | - |
+| 2025-06-20 | $108.67 | - | 2.15 | -0.39 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +5.8% | - |
+| 2025-06-27 | $114.15 | - | 2.15 | -0.64 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +0.5% | - |
+| 2025-07-03 | $118.28 | - | 2.15 | -0.76 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -3.2% | - |
+| 2025-07-11 | $117.30 | - | 2.15 | -0.74 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -2.5% | - |
+| 2025-07-18 | $114.53 | - | 2.15 | -0.65 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -0.2% | - |
+| 2025-07-25 | $115.95 | - | 2.15 | -0.70 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -1.5% | - |
+| 2025-07-31 | $105.50 | - | 2.00 | -0.38 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +8.2% | - |
+| 2025-08-08 | $106.95 | - | 2.00 | -0.45 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +6.6% | - |
+| 2025-08-15 | $111.80 | - | 2.00 | -0.67 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +1.9% | - |
+| 2025-08-22 | $114.27 | - | 2.00 | -0.78 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -0.2% | - |
+| 2025-08-29 | $111.23 | - | 2.00 | -0.64 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +2.5% | - |
+| 2025-09-05 | $109.98 | - | 2.00 | -0.58 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +3.8% | - |
+| 2025-09-12 | $110.72 | - | 2.00 | -0.62 | 1.60x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +3.5% | - |
+| 2025-09-19 | $109.42 | - | 2.00 | -0.56 | 1.51x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +5.4% | - |
+| 2025-09-26 | $103.65 | - | 2.00 | -0.31 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +12.0% | - |
+| 2025-10-03 | $104.43 | - | 2.00 | -0.33 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +12.1% | - |
+| 2025-10-10 | $98.48 | - | 2.00 | -0.15 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +20.1% | - |
+| 2025-10-17 | $101.57 | - | 2.00 | -0.24 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +17.8% | - |
+| 2025-10-24 | $103.50 | - | 2.00 | -0.29 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +16.7% | - |
+| 2025-10-30 | $97.45 | - | 2.15 | +0.03 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +24.7% | - |
+| 2025-11-07 | $96.25 | - | 2.15 | +0.06 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +25.8% | - |
+| 2025-11-14 | $97.03 | - | 2.15 | +0.04 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +24.2% | - |
+| 2025-11-21 | $98.70 | - | 2.15 | -0.01 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +22.2% | - |
+| 2025-11-28 | $100.04 | - | 2.15 | -0.05 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +19.9% | - |
+| 2025-12-05 | $101.03 | - | 2.15 | -0.07 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +16.8% | - |
+| 2025-12-12 | $103.54 | - | 2.15 | -0.16 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +11.0% | - |
+| 2025-12-19 | $102.68 | - | 2.15 | -0.12 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +12.3% | - |
+| 2025-12-26 | $104.32 | - | 2.15 | -0.19 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-01-02 | $104.35 | - | 2.15 | -0.19 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-01-09 | $107.41 | - | 2.15 | -0.32 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-01-16 | $110.22 | - | 2.15 | -0.45 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-01-23 | $112.29 | - | 2.15 | -0.54 | 1.72x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-01-29 | $116.51 | - | 2.50 | +0.77 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-02-06 | $126.51 | - | 2.50 | +0.49 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-02-13 | $131.34 | - | 2.50 | +0.34 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | - | - |
+| 2026-02-20 | $126.53 | - | 2.50 | +0.49 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-02-27 | $123.27 | - | 2.50 | +0.59 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-03-06 | $106.70 | - | 2.50 | +1.20 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-13 | $101.89 | - | 2.50 | +1.28 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-20 | $97.22 | - | 2.50 | +1.35 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-27 | $103.82 | - | 2.50 | +1.25 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-02 | $103.24 | - | 2.50 | +1.26 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-10 | $110.33 | - | 2.50 | +1.12 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-17 | $114.85 | - | 2.50 | +0.81 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-24 | $109.80 | - | 2.50 | +1.13 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-30 | $108.50 | - | 2.50 | +0.87 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-08 | $109.61 | - | 2.50 | +0.84 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-15 | $102.64 | - | 2.50 | +1.03 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-22 | $107.78 | - | 2.50 | +0.89 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-29 | $112.98 | - | 2.50 | +0.56 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-06-05 | $113.80 | - | 2.50 | +0.54 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-06-12 | $119.34 | - | 2.50 | +0.40 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-06-18 | $118.25 | - | 2.50 | +0.44 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-06-26 | $123.24 | - | 2.50 | +0.30 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | - | - |
+| 2026-07-02 | $125.33 | - | 2.50 | +0.23 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-07-10 | $116.76 | - | 2.50 | +0.47 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-07-17 | $117.36 | - | 2.50 | +0.46 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-07-24 | $116.00 | - | 2.50 | +0.49 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-07-30 | $112.03 | - | 1.95 | +0.34 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-07 | $119.72 | - | 1.95 | +0.13 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-08-14 | $114.11 | - | 1.95 | +0.28 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-21 | $113.63 | - | 1.95 | +0.30 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-28 | $114.22 | - | 1.95 | +0.28 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-04 | $112.53 | - | 1.95 | +0.32 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-11 | $105.50 | - | 1.95 | +0.67 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-18 | $104.52 | - | 1.95 | +0.68 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-25 | $107.52 | - | 1.95 | +0.63 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-02 | $105.15 | - | 1.95 | +0.67 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-09 | $103.96 | - | 1.95 | +0.69 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-16 | $107.39 | - | 1.95 | +0.63 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-23 | $110.61 | - | 1.95 | +0.56 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-29 | $120.00 | - | 2.50 | +0.68 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-06 | $122.38 | - | 2.50 | +0.61 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-13 | $122.56 | - | 2.50 | +0.61 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-20 | $117.12 | - | 2.50 | +0.77 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $124.88 | - | 2.50 | +0.53 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $125.44 | - | 2.50 | +0.52 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $120.52 | - | 2.50 | +0.66 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $115.92 | - | 2.50 | +0.80 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
