@@ -91269,7 +91269,8 @@ RICH from 2015-02-20 on is firm: no change of EPS basis, window of five years or
 
 **Checks.** Verbatim 252/252; point-in-time validation passes on all 208 dates (its only warnings, the years 2018 and, on three dates, 2055, were read: parts of source URLs, and the year MabThera's US patents begin to expire); 96 controls, all change dates on or after their
 publication, 0 change an earlier date; leak scan 0 hits in 37,341 pairs (positive control 208 of 208); forward references 0; self-text scan 3 misses, all the theme's name "ENERGY". Models of each vintage were read by eye.
-@RHO-FIREWALL@
+**Firewall** (after the models and this section were committed, before any outcome): 0 files changed and no planted text at all 27 cutoffs: 2014-01-01, the 22 source dates of the range, 2015-01-01, 2015-08-04, 2015-12-12 and 2018-01-01 (288 to 496 models). Four separate copies
+of the checkout ran them, one run at a time in each. A print planted on 2016-06-06 reaches the model of 2016-06-10 and not that of 2016-06-03, and one whose source is dated after AS_OF is refused. The price files are unchanged after the runs.
 
 **Judgement calls that could carry hindsight.** Each follows an existing rule and was made before any outcome:
 - the full ten-year window (21 classes against five years) and the bearer share as the line priced (21);
