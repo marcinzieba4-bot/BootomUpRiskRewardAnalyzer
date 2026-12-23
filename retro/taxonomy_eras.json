@@ -1839,6 +1839,21 @@
     "note": "Ford's low-cost EV platform; first in a Ford filing in its 8-K of 2025-12-15 (accepted 16:07 ET, after the close, so it counts from the next trading day), EDGAR full-text search"
    },
    {
+    "term": "Diamond Green Diesel",
+    "first_seen": "2011-07-26",
+    "note": "Valero's renewable diesel venture with Darling; first in a Valero filing in its Q2 2011 earnings 8-K of 2011-07-26, EDGAR full-text search"
+   },
+   {
+    "term": "CST Brands",
+    "first_seen": "2013-01-24",
+    "note": "Valero's retail business, distributed in 2013; first in a Valero filing in its 8-K of 2013-01-24, EDGAR full-text search"
+   },
+   {
+    "term": "Valero Energy Partners",
+    "first_seen": "2013-09-26",
+    "note": "Valero's logistics partnership; first in a Valero filing in its 8-K of 2013-09-26, EDGAR full-text search"
+   },
+   {
     "term": "Ford Energy",
     "first_seen": "2026-02-11",
     "note": "Ford's energy-storage business; first in a Ford filing in its Q4 2025 earnings 8-K (accepted 2026-02-10 16:08 ET, after the close, so it counts from the next trading day), EDGAR full-text search"

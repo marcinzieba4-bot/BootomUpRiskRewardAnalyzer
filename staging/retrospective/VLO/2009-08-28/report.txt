@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  VLO  ·  Valero Energy Corporation  ·  $19.00  ·  RETROSPECTIVE as of 2009-08-28
+  Signal: ◉ BUY   Ratio B: 0.18x   Adj gap: +0.53  [UNDERVALUED]
+  Point-in-time: 18 sources, latest published 2009-08-28; latest print Q2 2009 (Jul 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenues, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2009E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Refining                  $    53.1  $  53.1  $  96.9      +0.0     +43.8
+    +25.6% revenues in FY08
+  Retail                    $     5.1  $   5.1  $   9.4      +0.0      +4.3
+    +18.5% revenues in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    58.2  $  58.2  $ 106.3      +0.0     +48.1
+  FY2009E = FY08 $119.11B × (1 − 51.1%: no Q3 2009 revenue guide, Q2 2009 revenue as reported, applied to the year (no FY09 revenue guide)); split pro rata to FY08 operating revenues from external customers (FY2008 10-K)
+  Q2 2009 (Jul 28): revenues $17.93B -51.1%; throughput -9.4%; throughput margin per barrel -57.1%;
+  refining cost per barrel -5.1%; pre-tax margin -2.36% (-533.5bp); EPS -$0.48 vs $1.37
+  Refining: throughput -9.4% (2,489 thousand barrels a day vs 2,746); throughput margin per barrel -57.1% ($4.64 vs $10.82); operating expense per barrel -5.1% ($4.30 vs $4.53); by region, thousand barrels a day and margin per barrel: Gulf Coast 1,395 at $3.94 ($13.25 a year earlier); Mid-Continent 370 at $6.03 ($7.85 a year earlier); Northeast 440 at $2.88 ($5.81 a year earlier); West Coast 284 at $9.03 ($11.92 a year earlier); operating revenues $17,925M vs $36,640M, U.S. retail excise taxes included
+  FY09: no guide of the year's earnings, revenue or margin in numbers in any filing yet (BASE takes Q2 2009 revenue growth)
+
+  FY2009E EPS check:  $58.2B × 0.3% pre-tax × (1−436.6%) ÷ 0.530B  =  -$1.03  (FY2009E: no EPS guide in numbers, FY08's $5.42 stands)
+  FY2011E BEAR check: $58.2B × 0.3% ÷ 0.628B  =  -$0.87  (scenario $0.05)
+  FY2011E BULL check: $106.3B × 0.7% ÷ 0.628B  =  -$3.87  (scenario $14.61)
+  Every 1pp of pre-tax margin before tax ≈ $1.10 a share
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Refinery throughput volumes        +11.0%   ≥15.0%   ≥19.0%   ≥59.0%     -9.4%  ⚠ BEAR  █░░░
+  Throughput margin per barrel       -89.0%  ≥-34.0%   ≥21.0%   ≥75.0%    -57.1%  ⚠ BEAR  █░░░
+  Revenue growth                     -51.0%   ≥-4.0%   ≥44.0%   ≥94.0%    -51.1%  ⚠ BEAR  █░░░
+  Refining cost per barrel           +31.0%   ≤19.0%    ≤8.0%  ≤-10.0%     -5.1%  ▲ BULL  ███░
+  Pre-tax margin change             -1300.0bp  ≥-550.0bp  ≥210.0bp  ≥330.0bp  -533.5bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $19 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 1.75  →  Gap +0.53  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 revenue +25.0%, throughput volumes -5.5% (2,643 thousand barrels a day vs 2,798, FY2008 10-K); Q2 pre-tax margin -2.36% (-534bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 3.5x FY09E vs a 6.6x 10-yr median (5th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no Q3 2009 revenue guide, Q2 2009 revenue as reported -51.1% vs a 30.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash $1.62B, total debt $7.37B, FY08 free cash flow -$0.21B, dividend $0.60 a year, $955M of common stock purchases and $299M of dividends paid in FY08  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Refinery throughput volumes          -9.4%    +11.0%  +20.4%  Run cuts and outages, no new refineries
+  Throughput margin per barrel        -57.1%    -89.0%  -31.9%  Product prices lag crude oil
+  Revenue growth                      -51.1%    -51.0%   +0.1%  Product prices and volumes fall together
+  Refining cost per barrel             -5.1%    +31.0%  +36.1%  Energy and maintenance on fewer barrels
+  Pre-tax margin change             -533.5bp  -1300.0bp  -766.5bp  Costs stay up while refining margins …
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$98  (model)  /  $0 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: the change in throughput margin per barrel went from +3.4% (Q1 2009) to -57.1% (Q2 2009);
+  the bear case needs weak refining margins that the pre-tax margin (-533.5bp now)
+  and throughput (-9.4% now) no longer absorb. Refining margins drive earnings, by the company's own account; the bear needs product
+  prices to lag crude oil, not only lower volumes.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.42  (FY2009E: no EPS guide in numbers, FY08's $5.42 stands)
+  Min viable P/E at panic:          3x  [median of calendar-year P/E lows: 1999 69.5x, 2000 3.4x, 2001 3.7x, 2002 27.9x, 2003 6.4x, 2004 3.5x, 2005 3.1x, 2006 6.0x, 2007 6.2x, 2008 2.6x, 2009 2.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $16/share
+  Current $19 vs Updated EPP $16:  +17%  moderate distance to floor
+  Bear $0 vs Updated EPP $16:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Refinery throughput volumes                 15.0      +24.4   BASE floor (vs -9 now)
+  Throughput margin per barrel               -34.0      +23.1   BASE floor (vs -57 now)
+  Revenue growth                              -4.0      +47.1   BASE floor (vs -51 now)
+  Refining cost per barrel                    19.0      +24.1   BASE floor (vs -5 now)
+  Pre-tax margin change                     -550.0      -16.5   BASE floor (vs -534 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.42 × (1+0.0%)² = $5.42
+  At 6x P/E (conservative):  $33/share
+  + Cumul. dividends (2yr):  +$1.24/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $33  (▲14 from $19)
+  Conservative total return:  +78% over 2yr  = +39%/yr
+
+  At 3.5x the multiple is already near its 6x median, so the conservative
+  case is a growth question: breakeven at 6x needs FY2011E EPS of $2.96,
+  i.e. -26.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $13.94  –  $36.22  (at 23th pct of range)
+  Annual dividend:      $0.60/share  (yield 3.2%)
+  Realized vol (1yr):   83% annualized
+  Beta vs broad market: 1.47
+  1-sigma range (1yr):  $3  –  $35  ($19 ± 83%)
+  2-sigma range (1yr):  $-13  –  $51
+  ────────────────────────────────────────────────────────────
+  Bear $0 requires:  ~1.2σ price move  (within normal vol range)
+  A refiner with a 1.5 beta: the stock is +35% off its November
+  low while the change in throughput margin per barrel went from +3.4% (Q1 2009) to -57.1% (Q2 2009).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.05   3.9x  $      0    44.8%     72.2%   -27.5pp  EPS -90.5%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct
+  BASE        0.87   6.6x  $      6    41.2%     20.7%   +20.5pp  EPS -60.0%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median
+  BULL       14.61   8.5x  $    124    11.8%      5.9%    +5.9pp  EPS +64.2%/yr (FY99-FY08 CAGR); P/E holds its 75th pct
+  XBULL     191.65  41.6x  $  7,973     2.2%      1.1%    +1.1pp  EPS +494.6%/yr (best 2-yr run FY99-FY08); P/E at its 90th pct
+
+  Proxy EV (2yr): $195  /  Market EV: $98  /  Current: $19
+  Conservative EV (2yr, ④): $33 + $1.24 divs = $34 total value
+  Downside (→ Bear $0): 100.0%   Upside (→ Bull $124): 552.6%   Ratio B 0.18x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $19 the market needs $25 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.22 against a model
+  read of 1.75: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.18x     +17%    +0.53  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.03x     +17%    +0.53  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.25x     +17%    +0.49  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.17x     +17%    +0.53  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.19x     +17%    +0.53  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.18x     +17%    +0.83  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.18x     -42%    +0.73  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.18x     +17%    +0.53  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2009 print (late October or early November) — the next read on the throughput margin per barrel (-57.1% now); no guide of the year to read it against
+  (2) Pre-tax margin — -533.5bp in Q2 2009: refining margins against costs
+  (3) A FY09 guide — none in numbers yet: no filing guides the year's earnings or revenue
+  (4) Capital spending — '$698 million for capital expenditures, of which $82 million was for turnaround and catalyst expenditures.' (Q2 2009 release): the projects against the cash
+  (5) Capital return at 4x — no common stock purchase in the Q2 2009 release: management's own read of the multiple
+  ◉ BUY  |  EPP floor $16  |  ADD below ~$5  |  TRIM above $124
+════════════════════════════════════════════════════════════════════════
+
