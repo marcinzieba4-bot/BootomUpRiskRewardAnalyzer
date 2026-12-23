@@ -99938,6 +99938,9 @@ How far each call moves the classes (`sens_tdg_2010.py`; no outcome consulted):
 price ranges from the 10-Ks against Yahoo's (within 3%). `retro_tool run` passes on all 209. Controls: 82, none changes an earlier date, 4 inert (the Q4 releases' full-year figures, replaced by the 10-K before the first weekly date).
 `leak_scan`: 0 hits in 106,819 pairs; its positive control shows in 183 of 209, and the other 26 are the dates after the two 10-Q figures, whose only token is one short number. `forward_refs`: 4 hits, read: each is the guided year. `selftext`: 0 misses in 732 tokens. Models of each vintage were read by eye.
 
+**Firewall** (after the build and this part were committed, before any outcome; one cutoff at a time). At all 49 cutoffs (each source date of the range, 2010-01-01, 2010-01-08, 2012-10-30 and 2014-01-01) 0 files changed and 0 models hold planted text. TDG's block now also plants an excluded year,
+a guide set aside, a 10-Q figure, a special dividend and a CLOUD reading. Positive controls: a print planted on 2012-06-05 reaches 2012-06-08 and leaves 2012-06-01 unchanged, and a source dated after AS_OF is refused.
+
 **Judgement calls that could carry hindsight.** The session knew that TransDigm kept compounding with bought growth, debt and special dividends.
 - GAAP over adjusted EPS (77 classes): the 2008-2009 rule, kept although the adjusted figure would make 2011 and 2013 look far cheaper.
 - Continuing operations (18), and FY2010 and FY2011 kept with their one-offs because they pass the test (30).
