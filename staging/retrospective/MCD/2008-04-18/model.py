@@ -156,7 +156,7 @@ REF_LOW         = 47.56   # lowest close of the last 52 weeks, 2007-08-15
 REF_LOW_LABEL   = 'August'
 
 # ── FACTS: company history (MC13, MC2, MC6, MC8, MC4, MC5, MC7, MC9, MC10, MC11, MC12, vintage 2008-02-25) ──
-EPS_NORM      = {1998: 1.26, 1999: 1.39, 2000: 1.46, 2001: 1.36, 2002: 1.32, 2003: 1.18, 2004: 1.8, 2005: 2.02, 2006: 2.29, 2007: 3.23}   # diluted EPS from continuing operations, each year from the latest 10-K that reports it; 1998 $1.26, the company's figure without the Made For You costs and the special charge (MC2; $1.10 reported); 2001 $1.36, the company's figure without its special items (MC6; $1.25 reported); 2002 $1.32, the company's figure without its special items (MC8; $0.78 reported); 2007 $3.23, the figure 'Excluding Latam Transaction' ($1.30 of net expense on the sale of 18 Latin American and Caribbean markets; $1.93 reported) (MC13)
+EPS_NORM      = {1998: 1.26, 1999: 1.39, 2000: 1.46, 2001: 1.36, 2002: 1.32, 2003: 1.18, 2004: 1.8, 2005: 2.02, 2006: 2.29, 2007: 3.23}   # diluted EPS from continuing operations, each year from the latest 10-K that reports it; 1998 $1.26, the company's figure without the Made For You costs and the special charge (MC2; $1.10 reported); 2001 $1.36, the company's figure without its special items (MC6; $1.25 reported); 2002 $1.32, the company's figure without its special items (MC8; $0.78 reported); 2007 $3.23, the figure 'Excluding Latam Transaction' ($1.30 of net expense on the sale of 18 Latin American and Caribbean markets; $1.93 reported), with a $0.26 income tax benefit left in (MC13)
 REVENUE_HIST  = {1998: 12.421, 1999: 13.251, 2000: 13.794, 2001: 14.074, 2002: 14.527, 2003: 16.154, 2004: 17.889, 2005: 19.117, 2006: 20.895, 2007: 22.787}   # total revenues, USD bn
 SHARES_HIST   = {1998: 1405.7, 1999: 1404.2, 2000: 1356.5, 2001: 1309.3, 2002: 1281.5, 2003: 1276.5, 2004: 1273.7, 2005: 1274.2, 2006: 1251.7, 2007: 1211.8}   # diluted, millions
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2008E', 'FY08E', 'FY2010E', 'FY07'
@@ -174,7 +174,7 @@ EPP_TODAY_EPS   = 3.23   # FY2008E EPS, FY07's figure standing (no numeric guide
 EPS_LABEL       = "FY2008E EPS, FY07's figure standing (no numeric guide)"
 FWD_GUIDE       = (0.0, 0.0)   # no revenue guide in numbers: Q4 FY07 revenue growth excluding currency translation, as the release states it (+5.7% reported)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY08 revenue guide, Q4 FY07 revenue ex-currency', 'Q4 FY07', 'Q4 revenue ex-currency'
-GUIDE_TEXT      = "FY08 outlook (Q4 FY07 release): 'While the Company does not provide specific guidance on earnings per share'; 'The Company expects net restaurant additions to add slightly more than 1 percentage point to 2008 Systemwide sales growth (in constant currencies)'; 'The Company expects full-year 2008 selling, general & administrative expenses to decline, in constant currencies'"
+GUIDE_TEXT      = "FY08 outlook (Q4 FY07 release): 'the Company does not provide specific guidance on earnings per share'; 'The Company expects net restaurant additions to add slightly more than 1 percentage point to 2008 Systemwide sales growth (in constant currencies)'; 'The Company expects full-year 2008 selling, general & administrative expenses to decline, in constant currencies'"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 24.22
 FY_REVENUE_B    = 22.79

@@ -931,7 +931,7 @@
     "2006": "MC13",
     "2007": "MC13"
    },
-   "normalization": "diluted EPS from continuing operations, each year from the latest 10-K that reports it; 1998 $1.26, the company's figure without the Made For You costs and the special charge (MC2; $1.10 reported); 2001 $1.36, the company's figure without its special items (MC6; $1.25 reported); 2002 $1.32, the company's figure without its special items (MC8; $0.78 reported); 2007 $3.23, the figure 'Excluding Latam Transaction' ($1.30 of net expense on the sale of 18 Latin American and Caribbean markets; $1.93 reported) (MC13)",
+   "normalization": "diluted EPS from continuing operations, each year from the latest 10-K that reports it; 1998 $1.26, the company's figure without the Made For You costs and the special charge (MC2; $1.10 reported); 2001 $1.36, the company's figure without its special items (MC6; $1.25 reported); 2002 $1.32, the company's figure without its special items (MC8; $0.78 reported); 2007 $3.23, the figure 'Excluding Latam Transaction' ($1.30 of net expense on the sale of 18 Latin American and Caribbean markets; $1.93 reported), with a $0.26 income tax benefit left in (MC13)",
    "prev_fy_op_margin": 24.22,
    "prev_fy_op_margin_note": "FY07 operating income over total revenues (MC13), without the Latam transaction as the 10-K shows it",
    "prev_fy_sales_growth": 9.05,
@@ -1062,7 +1062,7 @@
     "2007": "MC14",
     "2008": "MC14"
    },
-   "normalization": "diluted EPS from continuing operations, each year from the latest 10-K that reports it; 2001 $1.36, the company's figure without its special items (MC6; $1.25 reported); 2002 $1.32, the company's figure without its special items (MC8; $0.78 reported); 2007 $3.23, the figure 'Excluding Latam Transaction' ($1.30 of net expense on the sale of 18 Latin American and Caribbean markets; $1.93 reported) (MC14)",
+   "normalization": "diluted EPS from continuing operations, each year from the latest 10-K that reports it; 2001 $1.36, the company's figure without its special items (MC6; $1.25 reported); 2002 $1.32, the company's figure without its special items (MC8; $0.78 reported); 2007 $3.23, the figure 'Excluding Latam Transaction' ($1.30 of net expense on the sale of 18 Latin American and Caribbean markets; $1.93 reported), with a $0.26 income tax benefit left in (MC14); 2008 $3.76 as reported (MC14), with a $0.09 gain on the sale of the interest in Pret A Manger that no published figure leaves out",
    "prev_fy_op_margin": 27.39,
    "prev_fy_op_margin_note": "FY08 operating income over total revenues (MC14)",
    "prev_fy_sales_growth": 3.23,
@@ -1364,7 +1364,7 @@
     "eps_reported": 1.93,
     "revenue_usd_b": 22.7866,
     "diluted_shares_m": 1211.8,
-    "normalization_note": "2007 $3.23, the figure 'Excluding Latam Transaction' ($1.30 of net expense on the sale of 18 Latin American and Caribbean markets; $1.93 reported) (MC17)",
+    "normalization_note": "2007 $3.23, the figure 'Excluding Latam Transaction' ($1.30 of net expense on the sale of 18 Latin American and Caribbean markets; $1.93 reported), with a $0.26 income tax benefit left in (MC17)",
     "op_margin": 24.22,
     "op_margin_note": "FY07 operating income over total revenues (MC17), without the Latam transaction as the release shows it",
     "sales_growth": 9.05,
@@ -1954,7 +1954,7 @@
    "source": "MC15",
    "doc": "Q2 FY07 release",
    "words": "'The Company expects net restaurant additions to add slightly more than 1 percentage point to 2007 Systemwide sales growth (in constant currencies)'; 'The Company expects full-year 2007 selling, general & administrative expenses to decline as a percent of revenues and Systemwide sales compared with 2006'",
-   "no_figure": "While the Company does not provide specific guidance on earnings per share"
+   "no_figure": "the Company does not provide specific guidance on earnings per share"
   },
   {
    "fy": 2007,
@@ -1962,7 +1962,7 @@
    "source": "MC16",
    "doc": "Q3 FY07 release",
    "words": "'The Company expects net restaurant additions to add slightly more than 1 percentage point to 2007 Systemwide sales growth (in constant currencies)'; 'The Company expects full-year 2007 selling, general & administrative expenses to decline as a percent of revenues and Systemwide sales compared with 2006'",
-   "no_figure": "While the Company does not provide specific guidance on earnings per share"
+   "no_figure": "the Company does not provide specific guidance on earnings per share"
   },
   {
    "fy": 2008,
@@ -1970,7 +1970,7 @@
    "source": "MC17",
    "doc": "Q4 FY07 release",
    "words": "'The Company expects net restaurant additions to add slightly more than 1 percentage point to 2008 Systemwide sales growth (in constant currencies)'; 'The Company expects full-year 2008 selling, general & administrative expenses to decline, in constant currencies'",
-   "no_figure": "While the Company does not provide specific guidance on earnings per share"
+   "no_figure": "the Company does not provide specific guidance on earnings per share"
   },
   {
    "fy": 2008,
@@ -1978,7 +1978,7 @@
    "source": "MC18",
    "doc": "Q1 FY08 release",
    "words": "'The Company expects net restaurant additions to add slightly more than 1 percentage point to 2008 Systemwide sales growth (in constant currencies)'; 'The Company expects full-year 2008 selling, general & administrative expenses to decline, in constant currencies'",
-   "no_figure": "While the Company does not provide specific guidance on earnings per share"
+   "no_figure": "the Company does not provide specific guidance on earnings per share"
   },
   {
    "fy": 2008,
@@ -1986,7 +1986,7 @@
    "source": "MC19",
    "doc": "Q2 FY08 release",
    "words": "'The Company expects net restaurant additions to add slightly more than 1 percentage point to 2008 Systemwide sales growth (in constant currencies)'; 'The Company expects full-year 2008 selling, general & administrative expenses to decline, in constant currencies'",
-   "no_figure": "While the Company does not provide specific guidance on earnings per share"
+   "no_figure": "the Company does not provide specific guidance on earnings per share"
   },
   {
    "fy": 2008,
@@ -1994,7 +1994,7 @@
    "source": "MC20",
    "doc": "Q3 FY08 release",
    "words": "'The Company expects net restaurant additions to add slightly more than 1 percentage point to 2008 Systemwide sales growth (in constant currencies)'; 'The Company expects full-year 2008 selling, general & administrative expenses to decline, in constant currencies'",
-   "no_figure": "While the Company does not provide specific guidance on earnings per share"
+   "no_figure": "the Company does not provide specific guidance on earnings per share"
   },
   {
    "fy": 2009,
@@ -2002,7 +2002,7 @@
    "source": "MC21",
    "doc": "Q4 FY08 release",
    "words": "'The Company expects net restaurant additions to add nearly 2 percentage points to 2009 Systemwide sales growth (in constant currencies)'; 'The Company expects full-year 2009 selling, general & administrative expenses to decline, in constant currencies'",
-   "no_figure": "While the Company does not provide specific guidance on earnings per share"
+   "no_figure": "the Company does not provide specific guidance on earnings per share"
   },
   {
    "fy": 2009,
@@ -2010,7 +2010,7 @@
    "source": "MC22",
    "doc": "Q1 FY09 release",
    "words": "'The Company expects net restaurant additions to add nearly 2 percentage points to 2009 Systemwide sales growth (in constant currencies)'; 'The Company expects full-year 2009 selling, general & administrative expenses to decline, in constant currencies'",
-   "no_figure": "While the Company does not provide specific guidance on earnings per share"
+   "no_figure": "the Company does not provide specific guidance on earnings per share"
   },
   {
    "fy": 2009,
@@ -2018,7 +2018,7 @@
    "source": "MC23",
    "doc": "Q2 FY09 release",
    "words": "'The Company expects net restaurant additions to add nearly 2 percentage points to 2009 Systemwide sales growth (in constant currencies)'; 'The Company expects full-year 2009 selling, general & administrative expenses to decline, in constant currencies'",
-   "no_figure": "While the Company does not provide specific guidance on earnings per share"
+   "no_figure": "the Company does not provide specific guidance on earnings per share"
   },
   {
    "fy": 2009,
@@ -2026,7 +2026,7 @@
    "source": "MC24",
    "doc": "Q3 FY09 release",
    "words": "'The Company expects net restaurant additions to add nearly 2 percentage points to 2009 Systemwide sales growth (in constant currencies)'; 'The Company expects full-year 2009 selling, general & administrative expenses to decline, in constant currencies'",
-   "no_figure": "While the Company does not provide specific guidance on earnings per share"
+   "no_figure": "the Company does not provide specific guidance on earnings per share"
   }
  ],
  "quarter_words": [

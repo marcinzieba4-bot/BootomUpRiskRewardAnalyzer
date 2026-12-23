@@ -289,7 +289,7 @@ for k, u in (("comps", 1), ("restaurant_margin", 10), ("revenue_cc", 1), ("syste
 RULE_T["comps"]["note"] = "2001-2006: no 10-K before FY2003 prints a comparable-sales figure for the whole company"
 
 # ── the history vintages ──
-LATAM = "the figure 'Excluding Latam Transaction' ($1.30 of net expense on the sale of 18 Latin American and Caribbean markets; $1.93 reported)"
+LATAM = "the figure 'Excluding Latam Transaction' ($1.30 of net expense on the sale of 18 Latin American and Caribbean markets; $1.93 reported), with a $0.26 income tax benefit left in"
 SEG = {2006: ("U.S.", "Europe", "APMEA", "Latin America", "Canada", "Corporate & Other"), 2007: ("U.S.", "Europe", "APMEA", "Other Countries & Corporate"),
        2008: ("U.S.", "Europe", "APMEA", "Other Countries & Corporate")}
 FULL = {"U.S.": "United States", "Other Countries & Corporate": "Other Countries/Corp."}
@@ -327,6 +327,10 @@ for y in (2006, 2007, 2008):
         assert ex07 == 3.23 and (y == 2007 and v[1] == -1.30 or v[2] == -1.30)
         eps[2007], eps_src[2007] = ex07, sid
         notes.append(f"2007 ${ex07:.2f}, {LATAM} ({sid})")
+        find(p, r"\$0\.26 per share of income tax benefit resulting from the completion of (?:the Internal Revenue Service’s \(IRS\)|an Internal Revenue Service \(IRS\)) examination")
+    if y == 2008:
+        quote(p, "$0.09 per share gain on the sale of the Company’s minority interest in Pret A Manger")
+        notes.append(f"2008 ${eps[2008]:.2f} as reported ({sid}), with a $0.09 gain on the sale of the interest in Pret A Manger that no published figure leaves out")
     if y == 2007:                                                        # the year on the same basis: operating income and tax without the transaction
         v = row(p, r"Total excluding Latam transaction\*", 7, has=[5520.0]); op = v[0]
         opn += ", without the Latam transaction as the 10-K shows it"
@@ -424,13 +428,13 @@ for q, sid, acc in REL:
          "franchised_margin": r2((1 - occ[0] / fr[0]) * 100), "op_margin": r2(op[0] / rev[0] * 100), "op_margin_bp": bp(op[1] / rev[1], op[0] / rev[0]), "op_margin_note": opn,
          "eps_q": e[0], "eps_q_prior": e[1], "eps_note": note, "diluted_shares_m": sh[0], "segments": seg,
          "cash_return_text": quote(p1, CASH[q]) if CASH[q] else "", "next_print": f"Q{qn % 4 + 1} {fy + (qn == 4)} results (due in {MON[qn]} {fy + (qn >= 3)})"}
-    quote(p2, "While the Company does not provide specific guidance on earnings per share")
+    quote(p2, "the Company does not provide specific guidance on earnings per share")
     unit = find(p2, r"The Company expects net restaurant additions to add (?:slightly more than|nearly) \d percentage points? to \d{4} Systemwide sales growth \(in constant currencies\)")
     sga = find(p2, r"The Company expects full-year \d{4} selling, general & administrative expenses to decline[^.]*?(?:in constant currencies|compared with 2006)")
     gfy = fy + (qn == 4)
     assert str(gfy) in unit and str(gfy) in sga
     GUIDES.append({"fy": gfy, "published": SOURCES[sid]["published"], "source": sid, "doc": f"{q} release", "words": f"'{unit}'; '{sga}'",
-                   "no_figure": "While the Company does not provide specific guidance on earnings per share"})
+                   "no_figure": "the Company does not provide specific guidance on earnings per share"})
     if qn == 4:                                                         # the full year joins the history until the 10-K; the year before on the release's basis
         y = fy
         R4 = row(p1, "TOTAL REVENUES", 4, nth=1); S4 = row(p1, r"Weighted average shares outstanding-diluted", 4, nth=1)

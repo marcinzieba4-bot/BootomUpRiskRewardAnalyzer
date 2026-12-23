@@ -5361,7 +5361,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   HD (in progress)
 <!-- HD notes end -->
 <!-- MCD notes start -->
-  MCD (in progress)
+  MCD (McDonald's Corporation, NYSE: MCD, CIK 63908), the hundred-and-forty-third ticker, sits in `staging/retrospective/MCD` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data
+  batch from the filings. `retro/build_mcd.py`, `retro/templates/mcd_engine.py.tmpl`, `retro/facts/MCD.json`; `retro/generators/mcd/` regenerates the sheet and holds the controls and sensitivities.
+  EPS is diluted, from continuing operations; 1998, 2001, 2002 and 2007 take the company's own figure without one-off items (2007 $3.23, not $1.93: the largest call, 52 classes). 2003-2006 and 2008 stay as
+  reported, because the filings give only the size of each item. No release guides EPS, revenue or a margin, so the last full year's EPS stands and BASE is the latest quarter's revenue growth excluding currency,
+  which refranchising lowers. Signals: comparable sales, Company-operated margin, revenue and Systemwide sales growth excluding currency, operating margin. The monthly sales releases (8-K) are neither prints
+  nor signals; three that speak of a quarter's earnings are shown as text. DURABLE, risk 2, no live theme. The split of 1999-03-08 precedes every per-share source, so nothing is restated.
+  CHEAP 81, FAIR 20, RICH 4: RICH only in January 2008, while 2006's $2.30 was the anchor. Details, sensitivities and notes for 2010-2013: retro/README.md, "MCD".
 <!-- MCD notes end -->
 <!-- ABNB notes start -->
   ABNB (in progress)
