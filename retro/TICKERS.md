@@ -5379,6 +5379,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   of 2017-05-24, as no filing to 2017-12-31 prints a full year's adjusted EPS without them (18 classes). Prices as traded move 31 classes, 2011 in the history 24.
   CYCLICAL on the company's own word; no theme in scope. Keep Hilton Hotels Corporation's facts and prices out. Method, checks and calls:
   retro/README.md, "HLT". FINDINGS.md and every outcome.json are hindsight.
+  2018-01-05 to 2021-12-31 adds 209 dates: FAIR 85, RICH 72, CHEAP 52. The Q4 2017 release restates 2016 without the two businesses ($1.16); 2012-2015 keep them, so
+  BEAR is the seam's -52.5%/yr (98-100 classes). EPS and guides are GAAP from the new revenue standard (2018), as the adjusted figure then drops recurring items (68).
+  The outlook is withdrawn from 2020-03-11 (FY19's $3.04 stands, BASE on the quarter's fees), the dividend suspended from 2020-04-16, FY2020 out as a loss. The CHEAP dates
+  from 2021-07-30 are +220% and +93% fee growth on the 2020 trough. EV and CRYPTO are out of scope. See "HLT 2018-2021".
 <!-- HLT notes end -->
 <!-- BKNG notes start -->
   BKNG (in progress)

@@ -95989,7 +95989,7 @@ of the checkout ran them, one run at a time in each. A print planted on 2026-06-
 
 <!-- end of AMZN -->
 
-## HLT (Hilton Worldwide Holdings Inc.): the hundred-and-forty-sixth ticker, in staging, from its 2013 listing, 2014-02-28 to 2017-12-29 (2008 to 2014-02-21: every date refused)
+## HLT (Hilton Worldwide Holdings Inc.): the hundred-and-forty-sixth ticker, in staging, from its 2013 listing, 2014-02-28 to 2021-12-31 (2008 to 2014-02-21: every date refused)
 
 The HLT series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/HLT.json`, generated from the filings by `retro/generators/hlt/gen_hlt.py`), builder (`retro/build_hlt.py`, the MPC new-listing
@@ -96138,6 +96138,119 @@ Judgement calls that could carry hindsight, made by a builder who knows how the 
 or factor, and any date after 2017-12-31. A 2018-2021 batch starts with the Q4 2017 release (2018-02-14) and the FY2017 10-K, appended by a
 `gen_hlt_1821.py` that asserts this sheet unchanged. It must test 2017 for the December 2017 tax law, look for the first full-year adjusted EPS without
 the spun-off businesses (it would restate 2016), read the new revenue standard's recast, encode a withdrawn guide, and read EV and CRYPTO in 2020.
+
+The hindsight results are in `staging/retrospective/HLT/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### HLT 2018-2021: 209 dates, 2018-01-05 to 2021-12-31; GAAP EPS from the new revenue standard, the spin-off seam, the 2020 withdrawal and loss
+
+```bash
+python3 retro/tools/edgar.py fetch 1585689 <dir> --from 2018-01-01 --to 2021-12-31 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 -I retro/generators/hlt/gen_hlt_1821.py --filings <dir> --check     # after gen_hlt.py's sheet: 22 sources, 4 vintages, 16 prints appended
+python3 -I retro/tools/verbatim.py <dir>/checklist_hlt_1821.json            # 384/384
+python3 retro/build_hlt.py --weekly 2018-01-01 2021-12-31                   # 209 built, none refused
+python3 retro/generators/hlt/controls_hlt.py --from 2017-10-01 --to 2021-12-31      # 194 controls (--part k/4)
+python3 retro/generators/hlt/sens_hlt_1821.py <scratch>                     # the sensitivity below (0,4,8,... in shares)
+```
+
+Same method, engine template, signals and rule-T thresholds. The generator asserts every fact of 2013-2017 unchanged, and the 201 earlier models
+rebuild byte for byte. SEC served every document to `edgar.py`'s generic client name. Read by the session's model, with no delegated transcription:
+the sixteen releases of Q4 2017 to Q3 2021, the FY2017-FY2020 10-Ks by targeted excerpts, the 8-Ks of 2020-03-10 and 2020-04-16, and every
+other 8-K by item and opening text (`adds_nothing_1821`). Source ids `HLT29`-`HLT50`. No filing recasts 2017 before the FY2018 10-K. Decided on
+2026-12-23, before any outcome was computed:
+
+- **2016 without the spun-off businesses.** The Q4 2017 release (2018-02-14) prints the first full-year adjusted EPS without Park and Hilton Grand
+  Vacations: 2016 $1.16 (with them $2.68). It restates 2016 from that day. The pro forma $1.57 beside it stays unused.
+- **2012-2015 keep the two businesses, a seam as published.** No filing to 2021 prints an adjusted figure of those years without them. The 10-Ks print GAAP
+  EPS of continuing operations (2013 $(0.14), 2014 $0.53, 2015 $2.66), which hold one-offs, so the section's rule keeps the company's figures
+  (the 2017 recast's reading). The step from 2015's $2.44 to 2016's $1.16 is a change of perimeter, not of business, yet it is the history's
+  worst year: **BEAR is -52.5%/yr on every date from 2018-02-15** (the PEP and MSFT rule for seams that set BEAR). It is the largest call of the range.
+- **2017 is $2.00,** the Q4 2017 release's adjusted figure. It leaves out a provisional $665 million benefit of the December 2017 tax law, $60 million of
+  debt extinguishment and spin-off costs (GAAP $3.85). It stays at $2.00 after the 2018 recast: the recast's GAAP $3.32 holds the tax benefit and its adjusted
+  $1.98 fails the next test.
+- **GAAP EPS from 2018.** Under the new revenue standard the company's adjusted figure also leaves out "Net other expenses from managed and franchised
+  properties", a balance of every quarter, and from 2019 the amortization of 2007's intangible assets and FF&E replacement reserves. It no longer excludes only
+  one-offs, so it is not used (the NKE FY2007, MSFT and MAR 2018 rule): 2018 $2.50 (adjusted $2.79, redefined $3.42), 2019 $3.04 (adjusted $3.90). Both
+  years pass the one-off test on the release's listed lines.
+- **The guide is on the same basis:** every release gives a GAAP range, "Diluted EPS, before special items", beside the adjusted one (the DHR reading, where
+  MAR had only an adjusted range). Midpoints: FY18 $2.545 (both ranges equal), $2.615, $2.645, $2.445; FY19 $3.06, $3.025, $3.055, $3.185; FY20 $3.515, which
+  "excludes any potential impact of the coronavirus". The adjusted ranges are kept in the sheet and shown in the models.
+- **FY2020 is out as a loss,** $(2.56). Without the $375 million of one-off lines the release lists it is still a loss. The company's $0.10 also leaves out the
+  recurring items above, so it is not a figure without one-offs only (the MAR FY2020 case). Its days leave the P/E window ("ex-FY20" from 2021-02-18),
+  its revenue and shares stay, and FY2019's $3.04 stands through 2021.
+- **The withdrawal.** The 8-K of 2020-03-10 (17:46 ET, public on 03-11) announces "the withdrawal of its previously announced first quarter and full year
+  2020 outlook". It voids every guided field (the LOW and RCL rule), and no release to Q3 2021 gives an outlook. EPS is then FY2019's $3.04, and BASE is the latest
+  quarter's growth of the guided lines, management and franchise fees: +4.9% (Q4 2019), -18.4%, -77.2%, -52.9%, -50.4%, -33.6%, +220.0% (Q2 2021) and +93.4%.
+- **The next quarter's fee guide** is BASE before that: +8-10% (Q1 2018), +7-9%, +8-10%, +9-11%, +7-9% (Q1 2019), +6-8%, +6-8%, +3-5%, +3-5% (Q1 2020).
+- **Comparisons.** Q4 2017 is read against the pro forma 2016 quarter (as the 2017 quarters); from Q1 2018 each release's own year-ago column, recast by the company.
+- **Revenue seams as published:** 2011 with the spun-off businesses, and the new standard from 2016 once the FY2018 10-K recasts it.
+- **Dividends and repurchases:** $0.15 a quarter stands until the 8-K of 2020-04-16 (09:00 ET), the first filing to say "temporarily suspending dividend payments and
+  share repurchases"; $1 billion added to the program (2018-02-14), $1.5 billion (2019-05-01) and $2.0 billion (2020-05-07, with its suspension).
+- **Release timing:** all sixteen before the open and none on a Friday, so each week is dated the next trading day. The 10-Ks came during the session of the
+  same day, so no date falls between a Q4 release and its 10-K.
+- **Themes:** EV (2020-01-01) and CRYPTO (2020-10-21) go live and are read as out of scope on every 10-K, like the five before them. CYCLICAL, risk 2, stands on the
+  10-Ks' sentence. COVID enters only through the prints, the withdrawal and the dividend.
+- **Adds nothing:** the preliminary ranges of 2018-04-09, 2020-04-16 and 2021-01-19 (no quarter's full statement, no guide of a year; the RCL rule), HNA's exit in
+  April 2018 (the 16.5 million shares Hilton bought are in the later counts), the notes, loans, votes and officers.
+- **Names:** "Motto by Hilton", "LXR Hotels & Resorts", "Tempo by Hilton", "Signia by Hilton" and "Hilton CleanStay" join the anachronism list.
+
+Controls and checks (before any outcome):
+- **Controls:** 194, none changes an earlier date. Seven are inert: the four Q4 releases' own full years, which the 10-K of the same day replaces, and three
+  theme readings replaced before their theme went live.
+- **Leak scan:** 1 hit in 31,332 pairs, read: the 1,749 trading days of a P/E window. `forward_refs.py` 0, `selftext.py` 0 misses.
+- **`retro_tool run`** passes on all 209 dates, no warnings. One model of each vintage and the dates around each event were read by eye.
+- **Firewall:** passes at 22 cutoffs (2018-01-01, every source date of the range, the theme dates 2020-01-01 and 2020-10-21, and 2022-01-01): 0 refusals and 0
+  files changed, no planted text. It now also plants a later withdrawal of every year's outlook.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: FAIR 85, RICH 72, CHEAP 52; tiers WATCHLIST 81, ACCUMULATE 50, AVOID 41, BUY 37.** All robustness variants agree on 104 dates (13 in 2018, 7 in 2019, 32 in
+  2020, 52 in 2021).
+
+  | Year | CHEAP | FAIR | RICH |
+  |---|---|---|---|
+  | 2018 | 7 | 39 | 6 |
+  | 2019 | 12 | 38 | 2 |
+  | 2020 | 10 | 8 | 35 |
+  | 2021 | 23 | 0 | 29 |
+
+- **2018 and 2019 are FAIR on most dates.** CHEAP comes near the floor (October 2018, and 2019-02-14 to 2019-04-26 on the first FY19 guide).
+- **2020 is CHEAP from 2020-03-06 to 2020-05-01,** RICH from 2020-07-02 without a break to 2021-07-23, as fee growth of -18% to -77% sets BASE.
+- **2021 turns from RICH to CHEAP in one step on 2021-07-30.** Q2 2021's fees are 220% above the 2020 trough, and the frozen rule carries that rate forward: BASE, BULL and
+  XBULL EPS of $31.34 from $3.04. That compares with a quarter of suspended hotels and is no forecast. Treat the 23 CHEAP dates to the end of 2021 as an artefact.
+- **Multiples of 2016 are 44-72x** in the window: prices with the spun-off businesses over $1.16 without them.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| GAAP EPS of continuing operations for 2012-2015 (the losses and 2015's tax benefit out) | 100 (cheaper) | 166 |
+| 2011-2015 out: no year with the spun-off businesses | 98 (cheaper) | 166 |
+| the company's adjusted EPS in guides and history, FY2020's $0.10 in | 91 (68 cheaper, 23 richer) | 128 |
+| the same with FY2020 out | 68 (cheaper) | 128 |
+| adjusted guides beside the GAAP history (the MAR reading) | 52 (cheaper) | 70 |
+| Yahoo's whole factor of 2017-01-04 kept | 51 (richer) | 87 |
+| FY2020 in the history at $0.10 | 23 (richer) | 23 |
+| 2021's fee growth against the same quarter of 2019 | 23 (CHEAP to RICH) | 23 |
+| the withdrawal ignored | 23 (cheaper) | 29 |
+| 2016 kept at $2.68, with the businesses | 14 (13 richer) | 57 |
+| BASE on the latest quarter's fees and other revenues | 11 (cheaper) | 0 |
+| Q4 2017 against 2016 as reported | 9 (cheaper) | 0 |
+| 2017 at the new standard's GAAP $3.32 | 8 (richer) | 22 |
+| BASE on the latest quarter's total revenue growth | 7 (6 cheaper) | 0 |
+| BASE on the year's fee guide | 2 (cheaper) | 0 |
+| 2017 out of the history from the FY2018 10-K | 0 | 9 |
+| the no-guide BASE on fees with other revenues | 0 | 0 |
+| every signal at its BEAR value | 106 (richer) | 0 |
+| every signal at its XBULL value | 101 (cheaper) | 0 |
+
+Judgement calls that could carry hindsight, made by a builder who knows how the stock did:
+- the seam between 2015 and 2016 kept (98 to 100 classes): the rule for seams, but it leaves BEAR far below any year of the business itself;
+- GAAP EPS from 2018 in history and guides (68 classes on the company's figures, 52 with adjusted guides alone);
+- the 2021 fallback to fee growth against the 2020 trough (23 classes), the 8-K of 2020-03-10 read as voiding every field (23), FY2020 out (23);
+- prices as traded through the spin-offs (51), carried over from 2017, and the choice of signals (up to 106).
+
+**Ready to extend.** A 2022-2026 batch starts with the Q4 2021 release (2022-02-16) and the FY2021 10-K, appended by a `gen_hlt_2226.py` that asserts this sheet
+unchanged. It must test 2021 for one-offs on its own release (GAAP, the section's basis), read any new outlook and dividend, look at each new share or brand
+transaction as a deal, and read GENAI and GLP1 when they go live. The seam leaves the ten-year history only when 2015 does, with the FY2025 10-K.
 
 The hindsight results are in `staging/retrospective/HLT/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
