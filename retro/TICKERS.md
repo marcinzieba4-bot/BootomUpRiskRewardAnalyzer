@@ -5538,12 +5538,16 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   DSV (in progress)
 <!-- DSV notes end -->
 <!-- FER notes start -->
-  FER (Ferrovial, S.A., Madrid; Yahoo FER.MC, euros; CNMV, nif A81939209; in staging, gate only): 2008-01-04 to 2013-12-31, 314 weekly dates, all
+  FER (Ferrovial, S.A., Madrid; Yahoo FER.MC, euros; CNMV, nif A81939209; in staging, first model 2015-02-26): 2008-01-04 to 2013-12-31, 314 weekly dates, all
   refused, no model; see its GATE.md. Yahoo's closes from 2004-10-27 to 2009-12-04 are Cintra's, not Grupo Ferrovial's, and must never be read; the
   series starts with the merged share on 2009-12-07. FY2009 is a loss; FY2010, FY2011 and FY2012 fail the mirror of the AAPL FY2002 test (one-off
   gains larger than the rest of the year). 2012 is the close call: 46 dates pass only if impairments are netted and the listed derivative gain is
   left out. The next range starts with the FY2013 results of February 2014 and writes the engine with the first date that passes. Open to the
   owner: Grupo Ferrovial's official closes, or 2008-2009 as Cintra. Method, checks and calls: retro/README.md, "FER".
+  2014-2017: 60 dates refused to 2015-02-20 (FY2013 fails the one-off test too), 149 built from 2015-02-26, all RICH. EPS history is FY2014 alone (EUR 0.55):
+  FY2015 and FY2016 fail the test; FY2016 is the close call (0 classes). BASE is the stated like-for-like sales growth, year to date (54 classes against growth as
+  reported). Signals: like-for-like sales, 407 ETR traffic, construction order book, EBITDA and EBIT margins. Yahoo's scrip values equal the company's
+  guaranteed prices. `gen_fer.py` then `gen_fer_2014.py`; the firewall needs `ln -sfn FER.MC.json retro/.cache/FER.json`. The next range tests FY2017 first.
 <!-- FER notes end -->
 <!-- EMR notes start -->
   EMR (in progress)
