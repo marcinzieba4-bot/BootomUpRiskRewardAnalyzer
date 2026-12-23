@@ -1,6 +1,6 @@
-# COP 2008-2013: findings (HINDSIGHT)
+# COP 2008-2017: findings (HINDSIGHT)
 
-*2008-2009 first; 2010-2013 is the last section.*
+*2008-2009 first, then 2010-2013; 2014-2017 is the last section.*
 
 **Everything here uses prices from after the as-of dates.** These are labels and hypotheses. They are never inputs to a fact sheet, a
 builder, a threshold or another ticker's models, and nothing in the COP build was changed after they were computed (2026-12-23). Tables:
@@ -95,3 +95,53 @@ By stretch of the accounts:
 4. **A class that turns when the accounts change is not a call.** RICH, CHEAP, RICH and CHEAP followed one another between April and December 2012 while the price stayed between $51 and $61 after the spin-off.
 
 The four years are one recovery, one spin-off and the start of one oil-price fall: a handful of episodes, not 209 independent observations.
+
+---
+
+# 2014-2017
+
+Computed on 2026-12-23, after the 209 models, the README part and the firewall result were committed and pushed. Nothing was changed after them. Tables:
+`retro/generators/cop/findings_tables.py 2014,2015,2016,2017`.
+
+| Group | Dates | Median 2-yr return | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| all | 209 | +14.3% | -48.0% to +96.4% | 77 | 89 | +3.9% | 138 |
+| 2014 | 52 | -36.0% | -48.0% to -11.4% | 0 | 0 | -38.2% | 22 |
+| 2015 | 53 | -16.7% | -25.4% to +22.0% | 0 | 0 | -24.6% | 26 |
+| 2016 | 52 | +61.9% | +20.7% to +96.4% | 49 | 48 | +30.8% | 49 |
+| 2017 | 52 | +35.6% | +12.3% to +54.9% | 28 | 41 | +41.4% | 41 |
+| CHEAP | 135 | +36.5% | -40.9% to +96.4% | 74 | 86 | +26.9% | 90 |
+| FAIR | 26 | -31.9% | -44.7% to +83.0% | 3 | 3 | -31.3% | 0 |
+| RICH | 48 | -24.3% | -48.0% to +0.2% | 0 | 0 | -32.4% | 48 |
+
+Over three years 28 of 209 cleared the hurdle and 46 beat SPY; none of 2014's or 2017's 104 dates did either. The largest drawdown within two years was -63.3% (2014-02-14), the
+smallest -19.3% (2016-01-15).
+
+**The class ranked the dates the right way, unlike 2010-2013, but it follows the calendar.** All 48 RICH calls (March 2014 to November 2015) held. CHEAP splits in two:
+
+| CHEAP dates | Dates | Median 2-yr return | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|
+| to 2016-01-29 | 38 | -5.1% | 4 | 3 |
+| from 2016-02-05 (FY2015 out, FY2014's $5.30 kept) | 97 | see the 2016 and 2017 rows | 70 | 83 |
+
+By distance to the EPP floor on the as-of date (the reading of 2008-2009, hypothesis 2 there):
+
+| Price against the floor | Dates | Median 2-yr return | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|
+| above it | 93 | -25.4% | 3 | 4 |
+| at or below it | 116 | +40.3% | 74 | 85 |
+| of these, to 2016-01-29 | 22 | +4.2% | 4 | 3 |
+
+Prices were first below the floor on 2015-07-24, six months before the low of January and February 2016.
+
+## Hypotheses, to be tested on other tickers and periods, never fitted here
+
+1. **A stale pre-loss EPS worked as a mid-cycle anchor here.** The 100 dates priced on 2014's $5.30 while the company lost money did well because oil recovered. The same rule would have called a
+   company cheap that never earned that again. The mean of the six usable years was $5.24, so on this ticker the accident and a mid-cycle figure are the same number.
+2. **The distance to the EPP floor separated good from bad entries a second time** (2008-2009 was the first), and was again early: the 22 dates below it before February 2016 cleared the hurdle 4 times. Two episodes of one
+   stock; no threshold follows from them.
+3. **An oil company near its median multiple on good earnings was a poor buy again.** 2014's dates stood at 11-15x adjusted earnings, 36th to 82nd percentile; none cleared the hurdle or beat SPY, whatever their class. 2008 to July read the same.
+4. **The dividend cut came near the low.** The 12 dates of the Q4 2015 print, after the cut to $0.25, cleared the hurdle 12 times. One event.
+5. **BASE on the quarter's revenue growth turned the 2015 calls RICH while prices fell,** which held, and pushed BASE to +49.5%/yr in 2017 on the rebound, when the calls were CHEAP in any case.
+
+The four years are one oil-price fall and one recovery: two episodes, not 209 independent observations.

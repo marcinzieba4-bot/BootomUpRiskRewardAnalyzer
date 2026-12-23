@@ -5708,6 +5708,9 @@ try:
         next(p for p in f["prints"] if (p.get("fy_actual") or {}).get("restates") and p["published"] == later)["fy_actual"].update(
             restates_revenue={str(max(rep_y)): 0.02}, **new)
         v["cloud_words"] = "PLANTED"
+        # (COP 2014-2017) the theme readings and the watch list's words
+        v.update(theme_reads={k: "in scope PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")},
+                 reserves_words="PLANTED", transition_quote="PLANTED")
     if TICKER == "WM":     # a later vintage whose every text and figure the models quote is planted, excluding a year; a later EPS guide and a
                            # later margin guide for every year guided before CUTOFF and for the cutoff's year and the next; a later Q4 print
                            # with absurd full-year actuals for the year after the latest vintage before CUTOFF (WM 2008-2009)
