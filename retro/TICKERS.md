@@ -4611,7 +4611,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- NOV notes end -->
 <!-- FCX notes start -->
   FCX (Freeport-McMoRan Copper & Gold Inc., NYSE: FCX, CIK 831259), the hundred-and-thirteenth ticker, sits in `staging/retrospective/FCX`
-  (2008-01-04 to 2017-12-29, 523 dates). Its builder is `retro/build_fcx.py` (the NEM builder), its sheet comes from
+  (2008-01-04 to 2021-12-31, 732 dates). Its builder is `retro/build_fcx.py` (the NEM builder), its sheet comes from
   `retro/generators/fcx/gen_fcx.py`. Yahoo's one line is the former Class B stock; prices are x2 for the 2011 split and per-share facts are as
   published before it. EPS is GAAP diluted from continuing operations before
   accounting changes; FY2008 (a loss, whose adjusted figure also removes recurring items) is excluded, so FY07's $7.41 anchors all of 2009.
@@ -4628,6 +4628,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY2016 would move 57 classes, a five-year window 42. Freeport-McMoRan Inc. from 2014-07-14. Dividend $0.20 from 2015-04-23, suspended 2015-12-09.
   Disposals are text until reported. ENERGY_TRANSITION is on the watch list from 2015-12-18 to 2017-02-17 (oil and gas reserves), then out of scope.
   For 2018: Q4 2017 and the FY2017 10-K are unread; EV and CRYPTO go live in 2020.
+  2018-2021 is built too (209 dates to 2021-12-31, `gen_fcx_2018.py`): FY2017 $1.21, FY2018 $1.79 and FY2020 $0.41 are kept, FY2019 is a loss and a gap, so
+  FY18 anchors 2020 and FY20 anchors 2021 (all RICH at 63-107x). The 8-K/A of 2019-02-07 revises the Q4 2018 print (`corrects`). `fcx0_engine.py.tmpl` serves the
+  one print over a year-ago $0.00. The builder no longer re-applies an old Q4 print whose year has left the vintage. EV and CRYPTO are out of scope (text).
+  Dividend $0.20 from 2018-02-07, suspended 2020-03-23, $0.30 from 2021-02-05; the 2022 variable dividend is text. FY2014 and FY2016 at the adjusted figures
+  would move 77 classes, BASE on copper sold 49, FY2019's adjusted $0.02 35. For 2022: Q4 2021 and the FY2021 10-K are unread; GENAI and GLP1 need `theme_reads`.
 <!-- FCX notes end -->
 <!-- LIN notes start -->
   LIN (in progress)

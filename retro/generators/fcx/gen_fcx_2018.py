@@ -511,7 +511,7 @@ def div(sid, quarterly, note, capital):
 SD, B = ek("0000831259-18-000005", "the common stock dividend reinstated (exhibit 99.1)", "the dividend reinstated at $0.05 a quarter")
 div(SD, 0.05, "$0.20 a year: '" + quote(B, "its Board of Directors has reinstated a cash dividend on its common stock. The Board intends to declare a quarterly "
     "dividend of $0.05 per share, with the initial quarterly dividend expected to be paid on May 1, 2018.") + "'",
-    "dividend reinstated at $0.20 a year, suspended since December 2015")
+    "dividend reinstated at $0.20 a year after its suspension of December 2015")
 SD, B = ek("0000831259-20-000012", "the dividend suspended, operating plans under review (exhibit 99.1)", "the dividend suspended")
 div(SD, 0.0, "suspended: '" + quote(B, "its Board of Directors will suspend the quarterly cash dividend of $0.05 per share previously planned for May 1, 2020.") + "'",
     "dividend suspended; operating plans under review: '" + quote(B, "Revised operating plans may result in temporary reductions in copper and molybdenum production at "
