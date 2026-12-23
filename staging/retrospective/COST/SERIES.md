@@ -109,3 +109,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2009-12-18 | $58.43 | Costco Q1 FY2010 results | 1.50 | -1.67 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.3% | +29.5pp | +34.1% | ✗ |
 | 2009-12-24 | $60.40 | Costco Q1 FY2010 results | 1.50 | -1.81 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.0% | +26.3pp | +30.0% | ✗ |
 | 2009-12-31 | $59.17 | Costco Q1 FY2010 results | 1.50 | -1.75 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.7% | +26.8pp | +33.0% | ✗ |
+| 2010-01-08 | $59.28 | Costco Q1 FY2010 results | 1.50 | -1.77 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.8% | +24.1pp | +33.2% | ✗ |
+| 2010-01-15 | $58.79 | Costco Q1 FY2010 results | 1.50 | -1.74 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.0% | +22.4pp | +34.6% | ✗ |
+| 2010-01-22 | $57.07 | Costco Q1 FY2010 results | 1.50 | -1.62 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.7% | +20.4pp | +38.9% | ✗ |
+| 2010-01-29 | $57.43 | Costco Q1 FY2010 results | 1.50 | -1.64 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.1% | +17.9pp | +38.4% | ✗ |
+| 2010-02-05 | $58.58 | Costco Q1 FY2010 results | 1.50 | -1.74 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.7% | +18.0pp | +36.0% | ✗ |
+| 2010-02-12 | $59.28 | Costco Q1 FY2010 results | 1.50 | -1.80 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.0% | +16.2pp | +34.7% | ✗ |
+| 2010-02-19 | $61.14 | Costco Q1 FY2010 results | 1.50 | -1.94 | 3.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.1% | +14.0pp | +30.9% | ✗ |
+| 2010-02-26 | $60.97 | Costco Q1 FY2010 results | 1.50 | -1.94 | 3.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.3% | +13.3pp | +31.6% | ✗ |
+| 2010-03-04 | $60.80 | Costco Q2 FY2010 results | 2.75 | -0.38 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +44.8% | +18.6pp | +32.4% | ✗ |
+| 2010-03-12 | $60.17 | Costco Q2 FY2010 results | 2.75 | -0.34 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +51.6% | +28.2pp | +34.3% | ✗ |
+| 2010-03-19 | $60.72 | Costco Q2 FY2010 results | 2.75 | -0.39 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +51.2% | +25.4pp | +33.7% | ✗ |
+| 2010-03-26 | $60.13 | Costco Q2 FY2010 results | 2.75 | -0.34 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +55.2% | +29.4pp | +35.7% | ✗ |
+| 2010-04-01 | $60.14 | Costco Q2 FY2010 results | 2.75 | -0.34 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +53.9% | +30.2pp | +36.2% | ✗ |
+| 2010-04-09 | $61.21 | Costco Q2 FY2010 results | 2.75 | -0.47 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +46.5% | +26.7pp | +34.3% | ✗ |
+| 2010-04-16 | $59.19 | Costco Q2 FY2010 results | 2.75 | -0.25 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +49.8% | +30.8pp | +39.2% | ✗ |
+| 2010-04-23 | $60.20 | Costco Q2 FY2010 results | 2.75 | -0.36 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +46.8% | +30.5pp | +37.2% | ✗ |
+| 2010-04-30 | $59.08 | Costco Q2 FY2010 results | 2.75 | -0.24 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +52.3% | +30.4pp | +40.0% | ✗ |
+| 2010-05-07 | $57.31 | Costco Q2 FY2010 results | 2.75 | -0.01 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +47.8% | +20.1pp | +44.5% | ✗ |
+| 2010-05-14 | $57.74 | Costco Q2 FY2010 results | 2.75 | -0.08 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +48.7% | +26.6pp | +43.5% | ✗ |
+| 2010-05-21 | $57.44 | Costco Q2 FY2010 results | 2.75 | -0.04 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +48.5% | +23.0pp | +44.2% | ✗ |
+| 2010-05-28 | $58.25 | Costco Q3 FY2010 results | 2.45 | -0.37 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +48.2% | +22.9pp | +42.3% | ✗ |
+| 2010-06-04 | $56.17 | Costco Q3 FY2010 results | 2.45 | -0.02 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +57.4% | +32.8pp | +47.8% | ✗ |
+| 2010-06-11 | $57.52 | Costco Q3 FY2010 results | 2.45 | -0.25 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +56.1% | +31.7pp | +44.6% | ✗ |
+| 2010-06-18 | $58.21 | Costco Q3 FY2010 results | 2.45 | -0.37 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +61.3% | +36.4pp | +43.3% | ✗ |
+| 2010-06-25 | $56.44 | Costco Q3 FY2010 results | 2.45 | -0.06 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +64.3% | +37.8pp | +48.2% | ✗ |
+| 2010-07-02 | $54.23 | Costco Q3 FY2010 results | 2.45 | +0.22 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +77.5% | +38.9pp | +54.7% | ✓ |
+| 2010-07-09 | $56.19 | Costco Q3 FY2010 results | 2.45 | -0.03 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +70.5% | +40.4pp | +49.6% | ✗ |
+| 2010-07-16 | $54.98 | Costco Q3 FY2010 results | 2.45 | +0.13 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +76.4% | +44.6pp | +53.4% | ✗ |
+| 2010-07-23 | $55.95 | Costco Q3 FY2010 results | 2.45 | +0.01 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +72.0% | +45.0pp | +51.3% | ✗ |
+| 2010-07-30 | $56.71 | Costco Q3 FY2010 results | 2.45 | -0.10 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +73.4% | +42.9pp | +49.8% | ✗ |
+| 2010-08-06 | $56.54 | Costco Q3 FY2010 results | 2.45 | -0.08 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +73.6% | +44.8pp | +50.9% | ✗ |
+| 2010-08-13 | $55.31 | Costco Q3 FY2010 results | 2.45 | +0.08 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +76.4% | +41.7pp | +55.1% | ✗ |
+| 2010-08-20 | $55.04 | Costco Q3 FY2010 results | 2.45 | +0.12 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +77.9% | +40.9pp | +56.7% | ✗ |
+| 2010-08-27 | $56.19 | Costco Q3 FY2010 results | 2.45 | -0.08 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +75.4% | +38.1pp | +54.1% | ✗ |
+| 2010-09-03 | $58.57 | Costco Q3 FY2010 results | 2.45 | -0.47 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +70.4% | +38.5pp | +48.5% | ✗ |
+| 2010-09-10 | $59.54 | Costco Q3 FY2010 results | 2.45 | -0.60 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +71.9% | +38.6pp | +46.6% | ✗ |
+| 2010-09-17 | $61.29 | Costco Q3 FY2010 results | 2.45 | -0.77 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +70.0% | +35.5pp | +43.1% | ✗ |
+| 2010-09-24 | $64.05 | Costco Q3 FY2010 results | 2.45 | -1.10 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +63.2% | +31.7pp | +37.5% | ✗ |
+| 2010-10-01 | $65.05 | Costco Q3 FY2010 results | 2.45 | -1.19 | 2.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +57.5% | +26.9pp | +35.9% | ✗ |
+| 2010-10-07 | $65.26 | Costco Q4 FY2010 results | 2.05 | -0.91 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +58.9% | +28.2pp | +36.0% | ✗ |
+| 2010-10-15 | $63.70 | Costco Q4 FY2010 results | 2.05 | -0.76 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +54.5% | +27.6pp | +39.9% | ✗ |
+| 2010-10-22 | $64.03 | Costco Q4 FY2010 results | 2.05 | -0.79 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +51.4% | +25.7pp | +39.6% | ✗ |
+| 2010-10-29 | $62.77 | Costco Q4 FY2010 results | 2.05 | -0.65 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +57.2% | +33.4pp | +42.7% | ✗ |
+| 2010-11-05 | $65.40 | Costco Q4 FY2010 results | 2.05 | -0.92 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +52.1% | +32.1pp | +37.3% | ✗ |
+| 2010-11-12 | $65.20 | Costco Q4 FY2010 results | 2.05 | -0.91 | 1.36x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +49.8% | +30.4pp | +38.2% | ✗ |
+| 2010-11-19 | $66.56 | Costco Q4 FY2010 results | 2.05 | -1.03 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +48.1% | +28.0pp | +35.7% | ✗ |
+| 2010-11-26 | $67.22 | Costco Q4 FY2010 results | 2.05 | -1.08 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.2% | +23.0pp | +34.8% | ✗ |
+| 2010-12-03 | $68.39 | Costco Q4 FY2010 results | 2.05 | -1.18 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +55.8% | +36.4pp | +33.0% | ✗ |
+| 2010-12-09 | $71.02 | Costco Q1 FY2011 results | 2.50 | -0.75 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +51.4% | +32.1pp | +28.4% | ✗ |
+| 2010-12-17 | $71.84 | Costco Q1 FY2011 results | 2.50 | -0.81 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +50.0% | +30.6pp | +27.4% | ✗ |
+| 2010-12-23 | $72.24 | Costco Q1 FY2011 results | 2.50 | -0.83 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +50.2% | +32.0pp | +27.1% | ✗ |
+| 2010-12-31 | $72.21 | Costco Q1 FY2011 results | 2.50 | -0.83 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.7% | +30.9pp | +27.4% | ✗ |
+| 2011-01-07 | $70.65 | Costco Q1 FY2011 results | 2.50 | -0.73 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +56.2% | +36.9pp | +30.7% | ✗ |
+| 2011-01-14 | $72.51 | Costco Q1 FY2011 results | 2.50 | -0.87 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +50.8% | +32.8pp | +27.9% | ✗ |
+| 2011-01-21 | $72.77 | Costco Q1 FY2011 results | 2.50 | -0.89 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +51.4% | +31.4pp | +27.9% | ✗ |
+| 2011-01-28 | $71.93 | Costco Q1 FY2011 results | 2.50 | -0.84 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +55.0% | +33.0pp | +30.0% | ✗ |
+| 2011-02-04 | $74.13 | Costco Q1 FY2011 results | 2.50 | -1.08 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +50.4% | +32.0pp | +26.7% | ✗ |
+| 2011-02-11 | $75.04 | Costco Q1 FY2011 results | 2.50 | -1.15 | 2.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +48.0% | +29.7pp | +25.6% | ✗ |
+| 2011-02-18 | $75.43 | Costco Q1 FY2011 results | 2.50 | -1.22 | 2.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.5% | +30.2pp | +25.4% | ✗ |
+| 2011-02-25 | $73.57 | Costco Q1 FY2011 results | 2.50 | -0.98 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +48.4% | +31.5pp | +28.9% | ✗ |
+| 2011-03-03 | $72.49 | Costco Q2 FY2011 results | 2.50 | -0.92 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.4% | +34.2pp | +31.2% | ✗ |
+| 2011-03-11 | $72.55 | Costco Q2 FY2011 results | 2.50 | -0.93 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +53.7% | +30.1pp | +31.6% | ✗ |
+| 2011-03-18 | $70.66 | Costco Q2 FY2011 results | 2.50 | -0.79 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +56.7% | +30.9pp | +35.4% | ✗ |
+| 2011-03-25 | $71.46 | Costco Q2 FY2011 results | 2.50 | -0.85 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +60.3% | +37.8pp | +34.3% | ✗ |
+| 2011-04-01 | $74.25 | Costco Q2 FY2011 results | 2.50 | -1.16 | 2.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +54.7% | +33.1pp | +29.6% | ✗ |
+| 2011-04-08 | $76.41 | Costco Q2 FY2011 results | 2.50 | -1.50 | 3.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +51.9% | +30.0pp | +26.4% | ✗ |
+| 2011-04-15 | $76.97 | Costco Q2 FY2011 results | 2.50 | -1.50 | 3.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.2% | +25.3pp | +25.9% | ✗ |
+| 2011-04-21 | $78.87 | Costco Q2 FY2011 results | 2.50 | -1.50 | 4.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.9% | +23.3pp | +23.3% | ✗ |
+| 2011-04-29 | $80.89 | Costco Q2 FY2011 results | 2.50 | -1.50 | 6.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.5% | +24.5pp | +20.8% | ✗ |
+| 2011-05-06 | $80.45 | Costco Q2 FY2011 results | 2.50 | -1.50 | 6.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.9% | +22.0pp | +22.0% | ✗ |
+| 2011-05-13 | $82.72 | Costco Q2 FY2011 results | 2.50 | -1.50 | 9.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.7% | +17.3pp | +19.3% | ✗ |
+| 2011-05-20 | $83.40 | Costco Q2 FY2011 results | 2.50 | -1.50 | 11.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.3% | +16.0pp | +19.0% | ✗ |
+| 2011-05-26 | $80.81 | Costco Q3 FY2011 results | 2.35 | -1.42 | 2.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.9% | +24.2pp | +23.5% | ✗ |
+| 2011-06-03 | $77.81 | Costco Q3 FY2011 results | 2.35 | -1.34 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +54.2% | +23.8pp | +28.8% | ✗ |
+| 2011-06-10 | $78.30 | Costco Q3 FY2011 results | 2.35 | -1.42 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.5% | +18.8pp | +28.6% | ✗ |
+| 2011-06-17 | $79.63 | Costco Q3 FY2011 results | 2.35 | -1.42 | 2.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +51.7% | +18.2pp | +27.0% | ✗ |
+| 2011-06-24 | $79.13 | Costco Q3 FY2011 results | 2.35 | -1.42 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +50.1% | +21.5pp | +28.3% | ✗ |
+| 2011-07-01 | $81.54 | Costco Q3 FY2011 results | 2.35 | -1.42 | 3.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.6% | +21.6pp | +24.9% | ✗ |
+| 2011-07-08 | $81.41 | Costco Q3 FY2011 results | 2.35 | -1.42 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.6% | +23.1pp | +25.5% | ✗ |
+| 2011-07-15 | $79.86 | Costco Q3 FY2011 results | 2.35 | -1.42 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +56.5% | +24.3pp | +28.4% | ✗ |
+| 2011-07-22 | $81.67 | Costco Q3 FY2011 results | 2.35 | -1.42 | 3.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.7% | +25.3pp | +26.1% | ✗ |
+| 2011-07-29 | $78.25 | Costco Q3 FY2011 results | 2.35 | -1.40 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +61.4% | +26.3pp | +32.2% | ✗ |
+| 2011-08-05 | $76.74 | Costco Q3 FY2011 results | 2.35 | -1.27 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +68.0% | +20.9pp | +35.4% | ✗ |
+| 2011-08-12 | $72.79 | Costco Q3 FY2011 results | 2.35 | -0.76 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +71.6% | +23.4pp | +43.3% | ✗ |
+| 2011-08-19 | $74.36 | Costco Q3 FY2011 results | 2.35 | -1.02 | 1.62x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +63.1% | +11.5pp | +40.7% | ✗ |
+| 2011-08-26 | $77.21 | Costco Q3 FY2011 results | 2.35 | -1.42 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +56.8% | +11.0pp | +36.0% | ✗ |
+| 2011-09-02 | $78.56 | Costco Q3 FY2011 results | 2.35 | -1.42 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.1% | +10.1pp | +34.0% | ✗ |
+| 2011-09-09 | $78.90 | Costco Q3 FY2011 results | 2.35 | -1.42 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.9% | +8.0pp | +33.7% | ✗ |
+| 2011-09-16 | $84.24 | Costco Q3 FY2011 results | 2.35 | -1.42 | 4.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.2% | +5.6pp | +25.7% | ✗ |
+| 2011-09-23 | $83.37 | Costco Q3 FY2011 results | 2.35 | -1.42 | 3.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.1% | -3.1pp | +27.3% | ✗ |
+| 2011-09-30 | $82.13 | Costco Q3 FY2011 results | 2.35 | -1.42 | 3.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.4% | -2.6pp | +29.6% | ✗ |
+| 2011-10-06 | $79.20 | Costco Q4 FY2011 results | 2.35 | -0.56 | 1.19x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +56.1% | +5.8pp | +34.7% | ✗ |
+| 2011-10-14 | $81.77 | Costco Q4 FY2011 results | 2.35 | -0.92 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +53.4% | +8.9pp | +30.9% | ✗ |
+| 2011-10-21 | $85.30 | Costco Q4 FY2011 results | 2.35 | -1.42 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +48.4% | +2.7pp | +26.0% | ✗ |
+| 2011-10-28 | $84.93 | Costco Q4 FY2011 results | 2.35 | -1.42 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +49.0% | +7.1pp | +27.0% | ✗ |
+| 2011-11-04 | $83.81 | Costco Q4 FY2011 results | 2.35 | -1.31 | 1.63x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +54.6% | +8.7pp | +29.1% | ✗ |
+| 2011-11-11 | $83.04 | Costco Q4 FY2011 results | 2.35 | -1.09 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +58.9% | +14.0pp | +31.0% | ✗ |
+| 2011-11-18 | $81.72 | Costco Q4 FY2011 results | 2.35 | -0.92 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +62.2% | +10.0pp | +33.7% | ✗ |
+| 2011-11-25 | $80.82 | Costco Q4 FY2011 results | 2.35 | -0.80 | 1.33x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +66.3% | +5.7pp | +35.8% | ✗ |
+| 2011-12-02 | $86.73 | Costco Q4 FY2011 results | 2.35 | -1.42 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.3% | +3.7pp | +27.1% | ✗ |
+| 2011-12-09 | $84.37 | Costco Q1 FY2012 results | 2.00 | -1.81 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.2% | +6.3pp | +31.1% | ✗ |
+| 2011-12-16 | $82.57 | Costco Q1 FY2012 results | 2.00 | -1.71 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.1% | +2.2pp | +34.5% | ✗ |
+| 2011-12-23 | $84.66 | Costco Q1 FY2012 results | 2.00 | -1.81 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.1% | +1.6pp | +31.6% | ✗ |
+| 2011-12-30 | $83.32 | Costco Q1 FY2012 results | 2.00 | -1.81 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.7% | +2.1pp | +34.1% | ✗ |
+| 2012-01-06 | $81.13 | Costco Q1 FY2012 results | 2.00 | -1.71 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.9% | +7.1pp | +38.0% | ✗ |
+| 2012-01-13 | $80.61 | Costco Q1 FY2012 results | 2.00 | -1.75 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.9% | +7.8pp | +39.3% | ✗ |
+| 2012-01-20 | $81.41 | Costco Q1 FY2012 results | 2.00 | -1.75 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.2% | +10.2pp | +38.3% | ✗ |
+| 2012-01-27 | $81.62 | Costco Q1 FY2012 results | 2.00 | -1.75 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.9% | +10.0pp | +38.1% | ✗ |
+| 2012-02-03 | $85.36 | Costco Q1 FY2012 results | 2.00 | -1.85 | 2.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.9% | +5.7pp | +32.3% | ✗ |
+| 2012-02-10 | $84.20 | Costco Q1 FY2012 results | 2.00 | -1.85 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.9% | +7.2pp | +34.4% | ✗ |
+| 2012-02-17 | $84.47 | Costco Q1 FY2012 results | 2.00 | -1.85 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.5% | +8.9pp | +34.2% | ✗ |
+| 2012-02-24 | $84.40 | Costco Q1 FY2012 results | 2.00 | -1.85 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.1% | +6.3pp | +34.6% | ✗ |
+| 2012-03-01 | $86.16 | Costco Q2 FY2012 results | 1.85 | -2.02 | 4.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.4% | +6.5pp | +32.2% | ✗ |
+| 2012-03-09 | $89.34 | Costco Q2 FY2012 results | 1.85 | -2.02 | 7.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.5% | -4.0pp | +27.8% | ✗ |
+| 2012-03-16 | $90.44 | Costco Q2 FY2012 results | 1.85 | -2.02 | 9.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.8% | -0.0pp | +26.5% | ✗ |
+| 2012-03-23 | $90.27 | Costco Q2 FY2012 results | 1.85 | -2.02 | 9.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.4% | -1.7pp | +26.9% | ✗ |
+| 2012-03-30 | $90.80 | Costco Q2 FY2012 results | 1.85 | -2.02 | 10.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.3% | -3.2pp | +26.3% | ✗ |
+| 2012-04-05 | $88.65 | Costco Q2 FY2012 results | 1.85 | -2.02 | 6.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.4% | -2.8pp | +29.5% | ✗ |
+| 2012-04-13 | $86.32 | Costco Q2 FY2012 results | 1.85 | -2.02 | 4.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.7% | +3.4pp | +33.1% | ✗ |
+| 2012-04-20 | $87.58 | Costco Q2 FY2012 results | 1.85 | -2.02 | 5.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.3% | +0.3pp | +31.4% | ✗ |
+| 2012-04-27 | $88.69 | Costco Q2 FY2012 results | 1.85 | -2.02 | 6.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.2% | +2.8pp | +29.9% | ✗ |
+| 2012-05-04 | $83.39 | Costco Q2 FY2012 results | 1.85 | -2.02 | 3.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.3% | +7.2pp | +38.3% | ✗ |
+| 2012-05-11 | $84.60 | Costco Q2 FY2012 results | 1.85 | -2.02 | 3.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.4% | +3.9pp | +36.5% | ✗ |
+| 2012-05-18 | $82.94 | Costco Q2 FY2012 results | 1.85 | -1.92 | 3.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.1% | +1.0pp | +39.3% | ✗ |
+| 2012-05-25 | $84.48 | Costco Q3 FY2012 results | 2.35 | -1.56 | 5.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.2% | -1.9pp | +36.8% | ✗ |
+| 2012-06-01 | $85.49 | Costco Q3 FY2012 results | 2.35 | -1.56 | 6.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.7% | -8.8pp | +35.2% | ✗ |
+| 2012-06-08 | $88.74 | Costco Q3 FY2012 results | 2.35 | -1.56 | 13.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.8% | -8.0pp | +30.4% | ✗ |
+| 2012-06-15 | $91.44 | Costco Q3 FY2012 results | 2.35 | -1.56 | 81.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.4% | -12.8pp | +26.7% | ✗ |
+| 2012-06-22 | $90.93 | Costco Q3 FY2012 results | 2.35 | -1.56 | 41.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.2% | -14.8pp | +27.5% | ✗ |
+| 2012-06-29 | $95.00 | Costco Q3 FY2012 results | 2.35 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.5% | -17.5pp | +22.2% | ✓ |
+| 2012-07-06 | $93.68 | Costco Q3 FY2012 results | 2.35 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.3% | -17.1pp | +24.0% | ✗ |
+| 2012-07-13 | $94.81 | Costco Q3 FY2012 results | 2.35 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | -15.1pp | +22.5% | ✗ |
+| 2012-07-20 | $95.61 | Costco Q3 FY2012 results | 2.35 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.4% | -16.6pp | +21.5% | ✗ |
+| 2012-07-27 | $97.11 | Costco Q3 FY2012 results | 2.35 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.1% | -16.4pp | +19.6% | ✓ |
+| 2012-08-03 | $97.21 | Costco Q3 FY2012 results | 2.35 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.3% | -11.8pp | +19.5% | ✓ |
+| 2012-08-10 | $95.30 | Costco Q3 FY2012 results | 2.35 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.0% | -7.1pp | +21.9% | ✗ |
+| 2012-08-17 | $96.14 | Costco Q3 FY2012 results | 2.35 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.2% | -9.3pp | +21.0% | ✗ |
+| 2012-08-24 | $96.25 | Costco Q3 FY2012 results | 2.35 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.9% | -9.8pp | +21.0% | ✗ |
+| 2012-08-31 | $97.87 | Costco Q3 FY2012 results | 2.35 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.4% | -13.7pp | +19.2% | ✗ |
+| 2012-09-07 | $99.72 | Costco Q3 FY2012 results | 2.35 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.9% | -7.2pp | +17.2% | ✗ |
+| 2012-09-14 | $102.18 | Costco Q3 FY2012 results | 2.35 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.0% | -7.9pp | +14.5% | ✓ |
+| 2012-09-21 | $102.36 | Costco Q3 FY2012 results | 2.35 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.9% | -9.6pp | +14.5% | ✗ |
+| 2012-09-28 | $100.16 | Costco Q3 FY2012 results | 2.35 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | -7.5pp | +17.2% | ✗ |
+| 2012-10-05 | $101.79 | Costco Q3 FY2012 results | 2.35 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.2% | -5.1pp | +15.5% | ✗ |
+| 2012-10-11 | $98.32 | Costco Q4 FY2012 results | 2.45 | -1.39 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.8% | +2.9pp | +19.8% | ✗ |
+| 2012-10-19 | $94.78 | Costco Q4 FY2012 results | 2.45 | -1.29 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.5% | +5.2pp | +24.5% | ✗ |
+| 2012-10-26 | $96.94 | Costco Q4 FY2012 results | 2.45 | -1.29 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.4% | +0.4pp | +22.0% | ✗ |
+| 2012-11-02 | $96.12 | Costco Q4 FY2012 results | 2.45 | -1.29 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.6% | +1.2pp | +23.3% | ✗ |
+| 2012-11-09 | $95.46 | Costco Q4 FY2012 results | 2.45 | -1.29 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +54.2% | +1.9pp | +24.5% | ✗ |
+| 2012-11-16 | $95.69 | Costco Q4 FY2012 results | 2.45 | -1.29 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +54.7% | -0.2pp | +24.5% | ✗ |
+| 2012-11-23 | $97.92 | Costco Q4 FY2012 results | 2.45 | -1.29 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.5% | +1.2pp | +21.9% | ✗ |
+| 2012-11-30 | $103.92 | Costco Q4 FY2012 results | 2.45 | -1.39 | 3.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.0% | -4.8pp | +15.1% | ✗ |
+| 2012-12-07 | $98.56 | Costco Q4 FY2012 results | 2.45 | -1.39 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.0% | -3.1pp | +21.8% | ✗ |
+| 2012-12-13 | $97.85 | Costco Q1 FY2013 results | 2.50 | -1.31 | 3.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.5% | -2.3pp | +23.1% | ✗ |
+| 2012-12-21 | $99.49 | Costco Q1 FY2013 results | 2.50 | -1.41 | 3.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.1% | -4.6pp | +21.5% | ✗ |
+| 2012-12-28 | $96.97 | Costco Q1 FY2013 results | 2.50 | -1.31 | 3.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.6% | -3.4pp | +25.1% | ✗ |
+| 2013-01-04 | $102.16 | Costco Q1 FY2013 results | 2.50 | -1.41 | 5.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.1% | -4.1pp | +19.1% | ✗ |
+| 2013-01-11 | $100.28 | Costco Q1 FY2013 results | 2.50 | -1.41 | 4.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.5% | +1.7pp | +21.9% | ✗ |
+| 2013-01-18 | $101.20 | Costco Q1 FY2013 results | 2.50 | -1.41 | 4.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.6% | -0.2pp | +21.3% | ✗ |
+| 2013-01-25 | $102.36 | Costco Q1 FY2013 results | 2.50 | -1.41 | 5.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.3% | +0.1pp | +20.3% | ✗ |
+| 2013-02-01 | $104.15 | Costco Q1 FY2013 results | 2.50 | -1.41 | 7.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.8% | +3.1pp | +18.8% | ✗ |
+| 2013-02-08 | $102.79 | Costco Q1 FY2013 results | 2.50 | -1.41 | 5.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.8% | +11.6pp | +21.1% | ✗ |
+| 2013-02-15 | $102.17 | Costco Q1 FY2013 results | 2.50 | -1.41 | 5.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.5% | +8.8pp | +22.5% | ✗ |
+| 2013-02-22 | $101.16 | Costco Q1 FY2013 results | 2.50 | -1.41 | 4.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.4% | +9.6pp | +24.2% | ✗ |
+| 2013-03-01 | $101.42 | Costco Q1 FY2013 results | 2.50 | -1.41 | 4.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.5% | +9.2pp | +24.5% | ✗ |
+| 2013-03-08 | $103.04 | Costco Q1 FY2013 results | 2.50 | -1.41 | 6.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.6% | +14.4pp | +23.2% | ✗ |
+| 2013-03-13 | $103.42 | Costco Q2 FY2013 results | 2.50 | -1.44 | 6.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.8% | +15.1pp | +23.4% | ✗ |
+| 2013-03-22 | $105.11 | Costco Q2 FY2013 results | 2.50 | -1.44 | 8.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.5% | +12.5pp | +22.1% | ✗ |
+| 2013-03-28 | $106.11 | Costco Q2 FY2013 results | 2.50 | -1.44 | 10.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.0% | +13.0pp | +21.7% | ✗ |
+| 2013-04-05 | $105.80 | Costco Q2 FY2013 results | 2.50 | -1.44 | 9.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.6% | +12.7pp | +22.8% | ✗ |
+| 2013-04-12 | $106.13 | Costco Q2 FY2013 results | 2.50 | -1.44 | 8.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.2% | +11.3pp | +23.1% | ✗ |
+| 2013-04-19 | $104.45 | Costco Q2 FY2013 results | 2.50 | -1.44 | 6.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.7% | +7.2pp | +25.7% | ✗ |
+| 2013-04-26 | $109.27 | Costco Q2 FY2013 results | 2.50 | -1.44 | 20.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.6% | +4.1pp | +20.7% | ✗ |
+| 2013-05-03 | $109.75 | Costco Q2 FY2013 results | 2.50 | -1.44 | 24.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.8% | +4.6pp | +20.7% | ✗ |
+| 2013-05-10 | $109.99 | Costco Q2 FY2013 results | 2.50 | -1.44 | 27.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.0% | +5.9pp | +21.0% | ✗ |
+| 2013-05-17 | $113.05 | Costco Q2 FY2013 results | 2.50 | -1.44 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.0% | +3.3pp | +18.3% | ✗ |
+| 2013-05-24 | $114.39 | Costco Q2 FY2013 results | 2.50 | -1.44 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.4% | -1.0pp | +17.4% | ✗ |
+| 2013-05-31 | $109.63 | Costco Q3 FY2013 results | 2.20 | -1.74 | 23.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.1% | +3.4pp | +22.9% | ✗ |
+| 2013-06-07 | $110.58 | Costco Q3 FY2013 results | 2.20 | -1.74 | 39.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.5% | +0.7pp | +22.3% | ✗ |
+| 2013-06-14 | $111.00 | Costco Q3 FY2013 results | 2.20 | -1.74 | 57.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.0% | -1.2pp | +22.2% | ✓ |
+| 2013-06-21 | $108.65 | Costco Q3 FY2013 results | 2.20 | -1.74 | 16.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.3% | -1.1pp | +25.3% | ✗ |
+| 2013-06-28 | $110.57 | Costco Q3 FY2013 results | 2.20 | -1.74 | 39.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.9% | -3.7pp | +23.5% | ✓ |
+| 2013-07-05 | $111.76 | Costco Q3 FY2013 results | 2.20 | -1.74 | 240.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.0% | -2.9pp | +22.5% | ✓ |
+| 2013-07-12 | $116.46 | Costco Q3 FY2013 results | 2.20 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.2% | +0.8pp | +17.9% | ✗ |
+| 2013-07-19 | $118.07 | Costco Q3 FY2013 results | 2.20 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.1% | -1.0pp | +16.8% | ✓ |
+| 2013-07-26 | $116.57 | Costco Q3 FY2013 results | 2.20 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.0% | +3.5pp | +18.8% | ✗ |
+| 2013-08-02 | $119.37 | Costco Q3 FY2013 results | 2.20 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.2% | +0.6pp | +16.4% | ✗ |
+| 2013-08-09 | $115.63 | Costco Q3 FY2013 results | 2.20 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.1% | +4.7pp | +20.7% | ✗ |
+| 2013-08-16 | $111.90 | Costco Q3 FY2013 results | 2.20 | -1.74 | 579.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.6% | +6.7pp | +25.2% | ✗ |
+| 2013-08-23 | $113.07 | Costco Q3 FY2013 results | 2.20 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.9% | +6.6pp | +24.3% | ✗ |
+| 2013-08-30 | $111.87 | Costco Q3 FY2013 results | 2.20 | -1.74 | 51.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.1% | +5.7pp | +25.9% | ✗ |
+| 2013-09-06 | $114.35 | Costco Q3 FY2013 results | 2.20 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.0% | +7.4pp | +23.4% | ✗ |
+| 2013-09-13 | $117.03 | Costco Q3 FY2013 results | 2.20 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.2% | +6.5pp | +20.8% | ✗ |
+| 2013-09-20 | $117.94 | Costco Q3 FY2013 results | 2.20 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.9% | +7.8pp | +20.1% | ✗ |
+| 2013-09-27 | $115.72 | Costco Q3 FY2013 results | 2.20 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.6% | +13.8pp | +22.8% | ✗ |
+| 2013-10-04 | $114.44 | Costco Q3 FY2013 results | 2.20 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.3% | +14.2pp | +24.5% | ✗ |
+| 2013-10-10 | $115.70 | Costco Q4 FY2013 results | 1.90 | -2.00 | 3.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.9% | +16.2pp | +23.5% | ✗ |
+| 2013-10-18 | $117.64 | Costco Q4 FY2013 results | 1.90 | -2.10 | 3.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.9% | +14.9pp | +21.9% | ✗ |
+| 2013-10-25 | $116.44 | Costco Q4 FY2013 results | 1.90 | -2.00 | 3.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.5% | +18.1pp | +23.6% | ✗ |
+| 2013-11-01 | $119.62 | Costco Q4 FY2013 results | 1.90 | -2.10 | 4.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.7% | +16.3pp | +20.7% | ✗ |
+| 2013-11-08 | $122.78 | Costco Q4 FY2013 results | 1.90 | -2.10 | 7.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.7% | +11.8pp | +18.0% | ✗ |
+| 2013-11-15 | $124.29 | Costco Q4 FY2013 results | 1.90 | -2.10 | 8.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.0% | +13.2pp | +16.8% | ✗ |
+| 2013-11-22 | $125.21 | Costco Q4 FY2013 results | 1.90 | -2.10 | 10.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.6% | +16.5pp | +16.3% | ✗ |
+| 2013-11-29 | $125.43 | Costco Q4 FY2013 results | 1.90 | -2.23 | 9.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.7% | +16.6pp | +16.4% | ✗ |
+| 2013-12-06 | $122.06 | Costco Q4 FY2013 results | 1.90 | -2.13 | 5.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.2% | +23.0pp | +19.9% | ✗ |
+| 2013-12-12 | $118.22 | Costco Q1 FY2014 results | 1.70 | -2.19 | 3.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.1% | +24.3pp | +24.2% | ✗ |
+| 2013-12-20 | $118.53 | Costco Q1 FY2014 results | 1.70 | -2.19 | 3.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.7% | +25.1pp | +24.2% | ✗ |
+| 2013-12-27 | $118.53 | Costco Q1 FY2014 results | 1.70 | -2.19 | 3.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.2% | +26.9pp | +24.5% | ✗ |
+| 2013-12-31 | $119.02 | Costco Q1 FY2014 results | 1.70 | -2.29 | 4.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.4% | +27.5pp | +24.1% | ✗ |
