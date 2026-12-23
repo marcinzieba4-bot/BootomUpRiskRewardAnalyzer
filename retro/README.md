@@ -96601,6 +96601,9 @@ Controls and checks (before any outcome):
   **Forward references** 0. **Self-text** 0 misses of 1,263 tokens. **Leak scan** (all 990 models) 7 hits, all in 2008-2010
   models, the ones read in the earlier ranges (a model's own price or 52-week low); 0 in the models of this range; positive control 990 of 990.
 - **Controls:** 52, none changes a model dated before its publication; 47 change from the first weekly date, 5 are inert (the Q4 releases' full-year columns).
+- **Firewall:** passes at 25 cutoffs (every source date of the range, 2022-01-07, the two theme dates and 2026-12-19: 731 to 990 dates each), 0 files changed, no planted text, the price cache unchanged. Its first run
+  stopped at the four cutoffs after the split: `on_basis` walked through planted facts not yet public. The helper now reads only facts public on the date (no model changed), and the four pass. The BKNG plants gain a later
+  dividend, a later split, the yearly guide figure and the two new theme readings. In memory, a planted print dated 2026-06-10 reaches 2026-06-12 and leaves 2026-06-05 as it was; citing a later source, it stops at the builder.
 
 Seen in the build (method behaviour, not tuned):
 - **RICH 57, FAIR 112, CHEAP 90 of 259; legacy tier BUY 114, AVOID 57, WATCHLIST 52, ACCUMULATE 36.** By year (RICH/FAIR/CHEAP): 2022 9/36/7, 2023 15/14/23, 2024 26/19/7, 2025 7/34/11, 2026 0/9/42.
