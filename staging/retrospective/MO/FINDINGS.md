@@ -1,10 +1,10 @@
-# MO retrospective, 2008-2009: findings (HINDSIGHT)
+# MO retrospective, 2008-2013: findings (HINDSIGHT)
 
 Everything below is computed from `outcome.json` (market data after each date). These are hypotheses for the live model, never inputs: no
 rule, parameter or encoding of the MO series, or any other ticker's, changes because of them (retro/README.md, "The one rule", point 3).
 The outcomes were computed after every model was built, validated, committed and run through the firewall.
 
-## The numbers
+## 2008-2009: the numbers
 
 105 weekly dates, 2008-01-04 to 2009-12-31, medians per group. Returns are total returns with dividends; both spin-offs count as cash at
 their value on the ex-date. "To avg m12-m24" is the return to the average price of months 12-24. "Call hit 2y" is the share of dates whose
@@ -28,7 +28,7 @@ counted on 2008-03-31), but `outcome.json` and `SERIES.md` also show price-only 
 drawdown, the BEAR landing), which compare a share with PMI to one without it. The table leaves those labels out. The value of PMI's shares
 after the ex-date is not followed.
 
-## What the series suggests (hypotheses)
+## 2008-2009: what the series suggests (hypotheses)
 
 - **CHEAP worked in absolute terms.** All 22 CHEAP dates cleared the 32.2% two-year hurdle, with a median total return of +76%. They fell in
   October 2008 to April 2009, when Altria traded at 9-11 times earnings.
@@ -47,3 +47,40 @@ after the ex-date is not followed.
 
 Caveats: 105 dates of one stock, overlapping two-year windows and one regime (the 2008-2009 crash and recovery). This records how the rules
 read one company through two spin-offs; it says little about their skill at selection.
+
+## 2010-2013: the numbers
+
+209 weekly dates, 2010-01-08 to 2013-12-31, the same measures (`findings_tables.py --from 2010-01-01 --to 2013-12-31`).
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| FAIR | 22 | +32.2 | +18.1 | +64.4 | +40.2 | +95.0 | +48.8 | +36.0 | -13.2 | 0/22 |
+| RICH | 187 | +22.1 | +6.9 | +49.5 | +19.0 | +87.7 | +27.9 | +28.8 | -15.7 | 15/187 |
+| 2010 H1 | 25 | +31.9 | +16.1 | +64.3 | +40.7 | +93.8 | +49.0 | +35.2 | -13.2 | 0/25 |
+| 2010 H2 | 27 | +21.1 | +11.2 | +55.0 | +25.5 | +71.8 | +15.2 | +31.1 | -13.2 | 0/27 |
+| 2011 H1 | 25 | +25.7 | +20.9 | +47.1 | +24.8 | +66.8 | +18.0 | +28.9 | -15.7 | 0/25 |
+| 2011 H2 | 27 | +30.0 | +8.0 | +45.2 | -2.9 | +87.6 | +17.6 | +27.7 | -15.7 | 0/27 |
+| 2012 H1 | 26 | +18.5 | +2.5 | +33.0 | -7.2 | +82.5 | +25.6 | +16.3 | -15.7 | 9/26 |
+| 2012 H2 | 26 | +10.4 | -11.2 | +47.7 | +6.6 | +81.2 | +36.1 | +17.1 | -11.8 | 6/26 |
+| 2013 H1 | 26 | +14.2 | -6.6 | +58.6 | +20.4 | +94.8 | +59.5 | +30.2 | -11.8 | 0/26 |
+| 2013 H2 | 27 | +33.5 | +18.2 | +64.0 | +44.5 | +96.7 | +65.8 | +42.3 | -15.9 | 0/27 |
+| all | 209 | +23.6 | +8.0 | +51.8 | +21.1 | +88.7 | +32.8 | +29.7 | -15.7 | 15/209 |
+
+## 2010-2013: what the range suggests (hypotheses)
+
+- **RICH was wrong.** 187 of 209 dates read RICH. 172 of them cleared the 32.2% two-year hurdle, 135 beat SPY and only 15 count as hits. No date lost money
+  over two years; the worst returned +23%. The model never read CHEAP.
+- **Why it missed.** BASE carries the latest quarter's revenue growth plus the buyback, between -5% and +8% a year, and takes the multiple back to a 12-14x
+  median. Altria's reported EPS rose from $1.54 to $2.06 between FY2009 and FY2012 while revenues without excise taxes grew 4% in total. The growth
+  came from pricing, cost cuts and margins, which BASE cannot see without a guided margin. Hypothesis: for a business with falling
+  volume and rising margins, a revenue-only BASE is too low.
+- **The order of the calls held up better than their level.** Dates in the top third by adjusted gap beat SPY by a median 34 points over two years, the
+  middle third by 19 and the bottom third by 2. FAIR dates beat it by 40 points, RICH dates by 19. The windows overlap, so this is weak evidence.
+- **The hits cluster in 2012.** All 15 fall between 2012-02-03 and 2012-08-17, after the price had risen by half in two years. The 52 dates that lagged SPY over two
+  years lie between 2011-08-19 and 2012-09-07.
+- **The one-off EPS items made little difference.** Using the adjusted guides moves 9 classes, the lease charge in BASE none.
+- **The history decides the calls.** On mixed bases all 209 dates would have read CHEAP and nearly all would have scored as hits. As in 2008-2009, that is a
+  rising share, not evidence for the mixed history.
+
+Caveats: one stock, overlapping windows, a rising market and falling interest rates. The labels say how these rules read Altria, not that high-yield
+tobacco beats the market.
