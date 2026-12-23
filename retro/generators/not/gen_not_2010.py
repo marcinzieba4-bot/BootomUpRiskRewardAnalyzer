@@ -540,7 +540,6 @@ for q, sid, acc, day, nxt in REL:
     PRINTS.append(pr)
 
 # ═══ 3. The outlook: words, or 'in line with' the year before (0% in constant currencies, the AZN and RCL reading) ═════════════════
-FLAT = "sales growth in constant currencies"
 OUTLOOK = [("Q4 2009", 2010, r"Novartis expects to maintain momentum in 2010 and increase Group net sales at a mid-single-digit percentage rate in local currencies", 0),
            ("Q1 2010", 2010, r"reaffirms expectations for Group net sales to grow at a mid-single-digit percentage rate in constant currencies \(excluding Alcon\)", 0),
            ("Q2 2010", 2010, r"Novartis expects to deliver constant currency Group sales growth at mid- to high-single-digits \(excluding Alcon\)", 0),
@@ -564,7 +563,7 @@ for q, fy, pat, kind in OUTLOOK:
     w = find(PP[q], pat).group(0)
     gd = {"fy": fy, "published": pr["published"], "source": pr["source"], "doc": f"{q} release", "words": w}
     if kind == 1:
-        gd.update(rev_lc_pct=[0.0, 0.0], rev_label=FLAT, rev_quote=w)
+        gd.update(rev_lc_pct=[0.0, 0.0], rev_quote=w)
     if kind == 2:                                           # words again: the number is gone (the withdrawn-range rule)
         gd["rev_withdrawn"] = w
     GUIDES.append(gd)

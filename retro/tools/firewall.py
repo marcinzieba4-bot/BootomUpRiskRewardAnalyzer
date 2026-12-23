@@ -7508,6 +7508,13 @@ try:
             for n in (1, 2):
                 f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=n)).isoformat(),
                                     "source": last["source"], "doc": "PLANTED", "words": "PLANTED"})
+            # (NOT 2010-2013) a later sales guide in numbers, words that withdraw it, and another guide in numbers after them
+            for n, extra in ((3, {"rev_lc_pct": [0.0, 0.0], "rev_quote": "in line with PLANTED"}), (4, {"rev_withdrawn": "PLANTED"}),
+                             (5, {"rev_lc_pct": [0.0, 0.0], "rev_quote": "in line with PLANTED"})):
+                f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=n)).isoformat(),
+                                    "source": last["source"], "doc": "PLANTED", "words": "PLANTED", **extra})
+        last.update(lc_term="PLANTED currencies", note="PLANTED")
+        v["geo_suffix"] = "PLANTED"
     # </NOT firewall block>
     # <RHO firewall block>
     # </RHO firewall block>

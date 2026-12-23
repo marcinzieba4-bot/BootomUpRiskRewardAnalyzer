@@ -220,7 +220,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── the outlook for the current fiscal year, from the latest release that gives one: words, or sales 'in line with' the year before ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     known = {"fy", "published", "source", "doc", "words"}
-    assert all(known <= set(g) <= known | {"rev_lc_pct", "rev_label", "rev_quote", "rev_withdrawn"} for g in guides), \
+    assert all(known <= set(g) <= known | {"rev_lc_pct", "rev_quote", "rev_withdrawn"} for g in guides), \
         (as_of, "this kind of guide needs its NOT encoding first")
     said = guides[-1] if guides else None
     # no EPS guide in numbers: the last full year's EPS stands (the rollover rule)
@@ -237,8 +237,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if gr:
         # the fiscal-year sales guide in constant currencies: method r2's local-currency guide (no next-quarter guide; the AZN encoding)
         fwd = list(gr["rev_lc_pct"])
-        fwd_label, fwd_short, fwd_period = f"{fy_now} {gr['rev_label']}, guided", f"{fy_now} guide", fy_now
-        fwd_kind = f"fiscal-year {gr['rev_label']}: '{gr['rev_quote']}' ({gr['doc']}), read as 0%; no next-quarter guide"
+        fwd_label, fwd_short, fwd_period = f"{fy_now} sales growth in constant currencies, guided", f"{fy_now} guide", fy_now
+        fwd_kind = f"fiscal-year sales growth in constant currencies: '{gr['rev_quote']}' ({gr['doc']}), read as 0%; no next-quarter guide"
         assert fwd == [0.0, 0.0] and "in line with" in gr["rev_quote"], (as_of, "another sales guide in numbers needs its reading first")
         fy_rev_b = last_rev * (1 + sum(fwd) / 200)
         fy_rev_label = f"{fy_now} outlook 'in line with' the year before, in constant currencies"
