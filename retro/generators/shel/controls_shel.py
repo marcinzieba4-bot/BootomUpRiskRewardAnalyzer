@@ -93,7 +93,7 @@ for i, v in enumerate(facts0["history_vintages"]):
     if inside(v) and v.get("theme_words"):
         cs.append((f"{v['fy_label']} vintage, its document's name in the theme readings replaced", v["published"], lambda f, i=i: f["history_vintages"][i].update(theme_doc="CONTROL")))
     if inside(v) and v.get("eps_excluded"):
-        cs.append((f"{v['fy_label']} vintage, excluded year's note replaced", v["published"], lambda f, i=i: f["history_vintages"][i].update(eps_excluded={y: "CONTROL" for y in v["eps_excluded"]})))
+        cs.append((f"{v['fy_label']} vintage, excluded year's note replaced", v["published"], lambda f, i=i, v=v: f["history_vintages"][i].update(eps_excluded={y: "CONTROL" for y in v["eps_excluded"]})))
 for i, e in enumerate(facts0["events"]):
     if inside(e):
         cs.append((f"{e['theme']} words of the {e['doc']} replaced", max(e["published"], "2015-12-12"), lambda f, i=i: f["events"][i].update(risk_quote="CONTROL")))
