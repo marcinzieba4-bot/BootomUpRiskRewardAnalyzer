@@ -79898,7 +79898,10 @@ Controls and checks (before any outcome):
   $62M discontinued) and method words ("AAPL FY2002", "late April", "ICE").
 - **Regression:** the 523 models of 2008-2017 rebuild byte for byte. No shared code changed; `firewall.py`'s FCX plant gains a later revision of the
   latest print.
-- **Firewall:** to be run once this section is committed and pushed, before any outcome.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at all
+  19 cutoffs (2018-01-25, 2018-02-07, 2018-02-21, 2018-12-28, 2019-01-24, 2019-02-08, 2019-02-15, 2019-07-01, 2020-01-01, 2020-01-24, 2020-02-14,
+  2020-03-23, 2020-04-24, 2020-10-21, 2021-01-26, 2021-02-05, 2021-02-16, 2021-11-05 and 2022-01-01: 526 to 732 dates each), 0 files changed and
+  no planted text. A script also found no loss, revision, suspension, disposal or tax act named before its filing.
 
 Seen in the build (method behaviour, not tuned): **132 RICH, 65 CHEAP and 12 FAIR; 83 AVOID, 58 BUY, 44 ACCUMULATE and 24 WATCHLIST; 119 dates keep one
 class in all eight robustness variants.**
