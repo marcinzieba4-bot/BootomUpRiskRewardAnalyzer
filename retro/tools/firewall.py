@@ -6241,6 +6241,8 @@ try:
                                 "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "rev_guide_usd_b": [0.01, 0.02],
                                 "eps_guide": [0.01, 0.01], "eps_guide_note": "PLANTED", "rev_note": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED"})   # (LIN 2010-2013)
+        v["theme_reads"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}   # (LIN 2014-2017) the later themes'
+        f.setdefault("pending_deals", []).append({"published": later, "source": last["source"], "note": "PLANTED"})   # readings, a deal text
     if TICKER == "TMO":    # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, a later
                            # vintage whose every text and figure the models quote is planted, and a later guide for every guided year and the
                            # cutoff's year with only the fields TMO's guides carry (TMO 2008-2009)

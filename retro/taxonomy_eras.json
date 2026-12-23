@@ -6230,13 +6230,13 @@
     "term": "Linde plc",
     "first_seen": "2017-06-01",
     "approx": true,
-    "note": "the holding company of the later combination (LIN); earliest hit of EDGAR full-text search for filings under CIK 884905 (from 2001), first page of results: the 425 0001193125-17-191350; not read beyond the search result"
+    "note": "the holding company of the combination agreed that day (LIN); in Praxair's 8-K of 2017-06-01 (0001193125-17-191218, accepted 16:27 ET), read for LIN 2014-2017; approx because the 425s filed earlier the same day were not read"
    },
    {
     "term": "Zamalight",
     "first_seen": "2017-06-01",
     "approx": true,
-    "note": "the same company's first name (LIN); earliest hit of EDGAR full-text search for filings under CIK 884905 (from 2001), first page of results: the 425 0000950157-17-000759; not read beyond the search result"
+    "note": "the same company's first name (LIN); in the same 8-K of 2017-06-01 (0001193125-17-191218), read for LIN 2014-2017; a 425 filed at 14:13 ET that day (0000950157-17-000759) is full-text search's first hit"
    },
    {
     "term": "NuCO2",
