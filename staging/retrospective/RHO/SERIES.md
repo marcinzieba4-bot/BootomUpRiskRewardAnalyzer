@@ -709,3 +709,210 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $403.40 | - | 2.15 | -1.66 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -30.9% | -35.8pp | -27.6% | ✓ |
 | 2021-12-23 | $404.80 | - | 2.15 | -1.66 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -31.1% | -34.5pp | -28.4% | ✓ |
 | 2021-12-30 | $408.80 | - | 2.15 | -1.66 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -31.5% | -34.0pp | -29.5% | ✓ |
+| 2022-01-07 | $404.20 | - | 2.15 | -1.66 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -28.0% | -31.2pp | -29.0% | ✓ |
+| 2022-01-14 | $396.20 | - | 2.15 | -1.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -26.6% | -32.0pp | -27.9% | ✓ |
+| 2022-01-21 | $388.00 | - | 2.15 | -1.59 | 37.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -27.3% | -40.4pp | -26.8% | ✓ |
+| 2022-01-28 | $378.20 | - | 2.15 | -1.59 | 11.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -25.3% | -38.5pp | -25.4% | ✓ |
+| 2022-02-04 | $366.60 | - | 2.50 | -1.12 | 3.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -27.2% | -40.3pp | -23.4% | ✓ |
+| 2022-02-11 | $378.40 | - | 2.50 | -1.34 | 4.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -32.0% | -48.7pp | -26.3% | ✓ |
+| 2022-02-18 | $372.00 | - | 2.50 | -1.34 | 3.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -30.0% | -48.0pp | -25.3% | ✓ |
+| 2022-02-25 | $389.00 | - | 2.50 | -1.18 | 6.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -31.5% | -50.4pp | -28.8% | ✓ |
+| 2022-03-04 | $363.80 | - | 2.50 | -1.06 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -27.1% | -48.6pp | -24.2% | ✓ |
+| 2022-03-11 | $382.80 | - | 2.50 | -1.18 | 5.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -28.3% | -53.1pp | -28.1% | ✓ |
+| 2022-03-18 | $396.20 | - | 2.50 | -1.18 | 9.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -34.1% | -52.4pp | -30.7% | ✓ |
+| 2022-03-25 | $404.40 | - | 2.50 | -1.18 | 16.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -36.3% | -54.1pp | -32.3% | ✓ |
+| 2022-04-01 | $411.80 | - | 2.50 | -1.28 | 32.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -36.4% | -54.6pp | -33.6% | ✓ |
+| 2022-04-08 | $433.00 | - | 2.50 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -41.8% | -60.7pp | -37.1% | ✓ |
+| 2022-04-14 | $424.40 | - | 2.50 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -38.5% | -58.2pp | -36.0% | ✓ |
+| 2022-04-22 | $398.00 | - | 2.50 | -1.18 | 9.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -33.8% | -54.2pp | -32.0% | ✓ |
+| 2022-04-26 | $383.00 | - | 2.50 | -1.17 | 3.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -32.3% | -57.7pp | -29.6% | ✓ |
+| 2022-05-06 | $378.60 | - | 2.50 | -1.17 | 3.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -32.3% | -61.0pp | -29.2% | ✓ |
+| 2022-05-13 | $349.80 | - | 2.50 | -0.71 | 1.70x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -23.3% | -56.3pp | -23.7% | ✓ |
+| 2022-05-20 | $360.00 | - | 2.50 | -0.88 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -23.0% | -62.4pp | -26.1% | ✓ |
+| 2022-05-27 | $375.20 | - | 2.50 | -1.20 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -27.0% | -57.7pp | -29.4% | ✓ |
+| 2022-06-03 | $370.00 | - | 2.50 | -1.06 | 2.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -25.6% | -57.4pp | -28.7% | ✓ |
+| 2022-06-10 | $361.60 | - | 2.50 | -0.90 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -21.3% | -62.1pp | -27.3% | ✓ |
+| 2022-06-17 | $346.20 | - | 2.50 | -0.63 | 1.53x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -16.1% | -68.8pp | -24.2% | ✓ |
+| 2022-06-24 | $361.80 | - | 2.50 | -0.90 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -17.6% | -60.2pp | -27.6% | ✓ |
+| 2022-07-01 | $372.00 | - | 2.50 | -1.10 | 2.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.0% | -67.6pp | -29.7% | ✓ |
+| 2022-07-08 | $379.20 | - | 2.50 | -1.33 | 3.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -24.3% | -70.6pp | -31.1% | ✓ |
+| 2022-07-15 | $395.20 | - | 2.50 | -1.33 | 4.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.0% | -72.3pp | -33.9% | ✓ |
+| 2022-07-22 | $394.60 | - | 2.55 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.2% | -61.9pp | -33.8% | ✓ |
+| 2022-07-29 | $387.20 | - | 2.55 | -1.22 | 61.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.3% | -50.7pp | -32.5% | ✓ |
+| 2022-08-05 | $391.80 | - | 2.55 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.0% | -49.4pp | -33.2% | ✓ |
+| 2022-08-12 | $385.40 | - | 2.55 | -1.22 | 25.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.5% | -45.4pp | -32.0% | ✓ |
+| 2022-08-19 | $384.20 | - | 2.55 | -1.22 | 21.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.0% | -51.7pp | -31.7% | ✓ |
+| 2022-08-26 | $378.20 | - | 2.55 | -1.22 | 11.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.9% | -55.5pp | -30.5% | ✓ |
+| 2022-09-02 | $379.00 | - | 2.55 | -1.22 | 10.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.3% | -60.4pp | -30.4% | ✓ |
+| 2022-09-09 | $388.80 | - | 2.55 | -1.22 | 33.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.1% | -58.8pp | -32.1% | ✓ |
+| 2022-09-16 | $390.00 | - | 2.55 | -1.22 | 29.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.3% | -71.4pp | -32.3% | ✓ |
+| 2022-09-23 | $370.20 | - | 2.55 | -1.22 | 6.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.3% | -75.8pp | -28.6% | ✓ |
+| 2022-09-30 | $387.80 | - | 2.55 | -1.22 | 20.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.4% | -84.9pp | -31.7% | ✓ |
+| 2022-10-07 | $390.20 | - | 2.55 | -1.22 | 30.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.1% | -83.4pp | -32.0% | ✓ |
+| 2022-10-14 | $390.80 | - | 2.55 | -1.22 | 24.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.7% | -86.8pp | -32.1% | ✓ |
+| 2022-10-19 | $392.00 | - | 2.25 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.6% | -81.0pp | -32.1% | ✓ |
+| 2022-10-28 | $402.20 | - | 2.25 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.4% | -72.1pp | -33.5% | ✓ |
+| 2022-11-04 | $397.80 | - | 2.25 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.7% | -75.7pp | -32.6% | ✓ |
+| 2022-11-11 | $393.20 | - | 2.25 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.2% | -75.8pp | -31.6% | ✓ |
+| 2022-11-18 | $364.80 | - | 2.25 | -1.45 | 5.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.1% | -73.0pp | -26.2% | ✓ |
+| 2022-11-25 | $372.20 | - | 2.25 | -1.73 | 7.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.5% | -73.3pp | -27.5% | ✓ |
+| 2022-12-02 | $376.60 | - | 2.25 | -1.74 | 9.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.1% | -74.7pp | -28.3% | ✓ |
+| 2022-12-09 | $375.20 | - | 2.25 | -1.74 | 8.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.3% | -79.5pp | -28.0% | ✓ |
+| 2022-12-16 | $369.80 | - | 2.25 | -1.52 | 6.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.6% | -82.9pp | -26.9% | ✓ |
+| 2022-12-23 | $366.80 | - | 2.25 | -1.47 | 5.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.7% | -81.5pp | -26.3% | ✓ |
+| 2022-12-30 | $358.40 | - | 2.25 | -1.35 | 3.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.2% | -76.6pp | -24.5% | ✓ |
+| 2023-01-06 | $357.00 | - | 2.25 | -1.32 | 3.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.9% | -74.8pp | -24.3% | ✓ |
+| 2023-01-13 | $348.00 | - | 2.25 | -1.20 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.3% | -62.6pp | -22.2% | ✓ |
+| 2023-01-20 | $348.00 | - | 2.25 | -1.20 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.5% | -66.9pp | -22.1% | ✓ |
+| 2023-01-27 | $342.20 | - | 2.25 | -1.12 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.5% | -58.6pp | -20.6% | ✓ |
+| 2023-02-03 | $327.20 | - | 2.05 | -0.88 | 1.25x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -0.6% | -48.9pp | -16.7% | ✓ |
+| 2023-02-10 | $307.00 | - | 2.05 | -0.31 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +7.1% | -44.5pp | -10.8% | ✗ |
+| 2023-02-17 | $295.60 | - | 2.05 | -0.07 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +13.4% | -39.6pp | -6.8% | ✗ |
+| 2023-02-24 | $293.00 | - | 2.05 | -0.03 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +15.0% | -39.1pp | -5.5% | ✗ |
+| 2023-03-03 | $289.60 | - | 2.05 | +0.03 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.4% | -30.4pp | -3.9% | ✗ |
+| 2023-03-10 | $280.80 | - | 2.05 | +0.19 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.4% | -26.4pp | -0.4% | ✗ |
+| 2023-03-17 | $282.40 | - | 2.05 | +0.16 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.3% | -29.2pp | -0.4% | ✗ |
+| 2023-03-24 | $277.00 | - | 2.05 | +0.27 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.9% | -28.7pp | +2.1% | ✗ |
+| 2023-03-31 | $275.00 | - | 2.05 | +0.31 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.9% | -18.2pp | +3.3% | ✗ |
+| 2023-04-06 | $291.60 | - | 2.05 | +0.00 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +1.9% | -25.0pp | -2.2% | ✗ |
+| 2023-04-14 | $293.00 | - | 2.05 | -0.03 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -2.6% | -36.7pp | -2.6% | ✗ |
+| 2023-04-21 | $301.80 | - | 2.05 | -0.19 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -4.2% | -32.2pp | -5.2% | ✗ |
+| 2023-04-27 | $297.20 | - | 1.85 | -0.47 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +0.4% | -36.4pp | -3.5% | ✗ |
+| 2023-05-05 | $307.80 | - | 1.85 | -0.67 | 0.80x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +0.9% | -39.1pp | -6.5% | ✓ |
+| 2023-05-12 | $315.60 | - | 1.85 | -1.00 | 0.96x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.0% | -51.0pp | -8.6% | ✓ |
+| 2023-05-19 | $316.80 | - | 1.85 | -1.02 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.5% | -51.9pp | -8.9% | ✓ |
+| 2023-05-26 | $314.80 | - | 1.85 | -0.99 | 0.94x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.9% | -46.0pp | -8.2% | ✓ |
+| 2023-06-02 | $313.00 | - | 1.85 | -0.96 | 0.90x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.1% | -45.8pp | -7.5% | ✓ |
+| 2023-06-09 | $306.40 | - | 1.85 | -0.64 | 0.78x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -0.2% | -42.9pp | -5.3% | ✓ |
+| 2023-06-16 | $302.40 | - | 1.85 | -0.56 | 0.71x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -1.0% | -40.9pp | -3.9% | ✓ |
+| 2023-06-23 | $297.80 | - | 1.85 | -0.48 | 0.64x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -0.6% | -42.3pp | -2.4% | ✗ |
+| 2023-06-30 | $293.60 | - | 1.85 | -0.41 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +0.2% | -42.3pp | -1.0% | ✗ |
+| 2023-07-07 | $283.60 | - | 1.85 | -0.27 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +3.3% | -41.4pp | +2.5% | ✗ |
+| 2023-07-14 | $289.60 | - | 1.85 | -0.35 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +1.4% | -40.8pp | +0.3% | ✗ |
+| 2023-07-21 | $297.20 | - | 1.85 | -0.47 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -2.7% | -44.8pp | -2.4% | ✗ |
+| 2023-07-28 | $289.20 | - | 1.45 | -0.72 | 0.52x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +2.1% | -40.4pp | +0.1% | ✓ |
+| 2023-08-04 | $282.00 | - | 1.45 | -0.62 | 0.43x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +1.9% | -42.5pp | +2.5% | ✓ |
+| 2023-08-11 | $286.00 | - | 1.45 | -0.67 | 0.47x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -2.9% | -48.7pp | +0.8% | ✓ |
+| 2023-08-18 | $272.60 | - | 1.45 | -0.48 | 0.33x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +5.7% | -44.9pp | +5.5% | ✗ |
+| 2023-08-25 | $274.80 | - | 1.45 | -0.51 | 0.35x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +6.0% | -43.2pp | +4.4% | ✓ |
+| 2023-09-01 | $278.00 | - | 1.45 | -0.56 | 0.38x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +5.7% | -40.4pp | +3.0% | ✓ |
+| 2023-09-08 | $279.20 | - | 1.45 | -0.58 | 0.40x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +9.1% | -39.7pp | +2.4% | ✓ |
+| 2023-09-15 | $280.80 | - | 1.45 | -0.60 | 0.41x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +4.7% | -47.2pp | +1.8% | ✓ |
+| 2023-09-22 | $268.40 | - | 1.45 | -0.42 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +12.9% | -45.4pp | +6.4% | ✗ |
+| 2023-09-29 | $269.40 | - | 1.45 | -0.44 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +6.7% | -51.9pp | +5.9% | ✗ |
+| 2023-10-06 | $268.20 | - | 1.45 | -0.42 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +20.4% | -39.3pp | +6.5% | ✗ |
+| 2023-10-13 | $271.80 | - | 1.45 | -0.47 | 0.33x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +18.5% | -38.5pp | +5.2% | ✗ |
+| 2023-10-20 | $253.00 | - | 1.45 | +0.01 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.3% | -38.5pp | +13.0% | ✗ |
+| 2023-10-27 | $251.00 | - | 1.45 | +0.04 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.2% | -51.1pp | +13.8% | ✗ |
+| 2023-11-03 | $252.80 | - | 1.45 | +0.01 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +15.2% | -45.3pp | +12.7% | ✗ |
+| 2023-11-10 | $251.60 | - | 1.45 | +0.03 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.9% | -35.0pp | +13.2% | ✗ |
+| 2023-11-17 | $253.00 | - | 1.45 | +0.01 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +26.2% | -24.6pp | +12.7% | ✗ |
+| 2023-11-24 | $252.40 | - | 1.45 | +0.01 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.9% | -15.1pp | +13.4% | ✓ |
+| 2023-12-01 | $253.00 | - | 1.45 | +0.01 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.2% | -17.1pp | +13.6% | ✓ |
+| 2023-12-08 | $272.00 | - | 1.45 | -0.32 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +27.5% | -24.1pp | +6.1% | ✗ |
+| 2023-12-15 | $260.00 | - | 1.45 | -0.09 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +35.0% | -12.6pp | +11.4% | ✓ |
+| 2023-12-22 | $260.00 | - | 1.45 | -0.09 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.2% | -11.4pp | +11.9% | ✓ |
+| 2023-12-29 | $261.40 | - | 1.45 | -0.11 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +37.2% | -10.5pp | +11.5% | ✓ |
+| 2024-01-05 | $272.20 | - | 1.45 | -0.33 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +29.5% | -20.5pp | +7.3% | ✗ |
+| 2024-01-12 | $272.00 | - | 1.45 | -0.32 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +35.8% | -13.1pp | +7.8% | ✓ |
+| 2024-01-19 | $263.40 | - | 1.45 | -0.14 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +41.7% | -4.6pp | +11.8% | ✓ |
+| 2024-01-26 | $263.60 | - | 1.45 | -0.15 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +42.6% | -2.5pp | +12.3% | ✓ |
+| 2025-01-31 | $303.40 | Roche investor update on the 2024 results | 2.05 | -0.58 | 0.90x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +19.1% | - |
+| 2025-02-07 | $308.20 | Roche investor update on the 2024 results | 2.05 | -0.71 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +17.2% | - |
+| 2025-02-14 | $317.00 | Roche investor update on the 2024 results | 2.05 | -0.90 | 1.20x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +13.9% | - |
+| 2025-02-21 | $317.60 | Roche investor update on the 2024 results | 2.05 | -0.92 | 1.25x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +13.6% | - |
+| 2025-02-28 | $316.20 | Roche investor update on the 2024 results | 2.05 | -0.89 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +14.0% | - |
+| 2025-03-07 | $323.60 | Roche investor update on the 2024 results | 2.05 | -1.04 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +11.3% | - |
+| 2025-03-14 | $323.80 | Roche investor update on the 2024 results | 2.05 | -1.04 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +11.4% | - |
+| 2025-03-21 | $328.20 | Roche investor update on the 2024 results | 2.05 | -1.12 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.3% | - |
+| 2025-03-28 | $313.20 | Roche investor update on the 2024 results | 2.05 | -0.83 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +15.9% | - |
+| 2025-04-04 | $277.80 | Roche investor update on the 2024 results | 2.05 | -0.00 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +30.9% | - |
+| 2025-04-11 | $257.60 | Roche investor update on the 2024 results | 2.05 | +0.64 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +41.5% | - |
+| 2025-04-17 | $269.80 | Roche investor update on the 2024 results | 2.05 | +0.17 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +35.5% | - |
+| 2025-04-25 | $279.20 | Roche investor update on the 2024 results | 2.25 | +0.05 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +31.3% | - |
+| 2025-05-02 | $291.80 | Roche investor update on the 2024 results | 2.25 | -0.24 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +26.0% | - |
+| 2025-05-09 | $277.40 | Roche investor update on the 2024 results | 2.25 | +0.09 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +33.0% | - |
+| 2025-05-16 | $274.40 | Roche investor update on the 2024 results | 2.25 | +0.14 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +34.8% | - |
+| 2025-05-23 | $277.00 | Roche investor update on the 2024 results | 2.25 | +0.08 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +34.0% | - |
+| 2025-05-30 | $280.00 | Roche investor update on the 2024 results | 2.25 | +0.01 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +32.9% | - |
+| 2025-06-06 | $286.60 | Roche investor update on the 2024 results | 2.25 | -0.15 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +30.4% | - |
+| 2025-06-13 | $286.40 | Roche investor update on the 2024 results | 2.25 | -0.15 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +31.0% | - |
+| 2025-06-20 | $275.60 | Roche investor update on the 2024 results | 2.25 | +0.10 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +36.8% | - |
+| 2025-06-27 | $277.80 | Roche investor update on the 2024 results | 2.25 | +0.05 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +36.3% | - |
+| 2025-07-04 | $276.40 | Roche investor update on the 2024 results | 2.25 | +0.07 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +37.5% | - |
+| 2025-07-11 | $273.80 | Roche investor update on the 2024 results | 2.25 | +0.12 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +39.5% | - |
+| 2025-07-18 | $273.40 | Roche investor update on the 2024 results | 2.25 | +0.14 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +40.4% | - |
+| 2025-07-25 | $274.40 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.00 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +40.5% | - |
+| 2025-07-31 | $272.80 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.05 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +41.6% | - |
+| 2025-08-08 | $257.80 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.59 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +50.3% | - |
+| 2025-08-15 | $267.60 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.36 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +45.2% | - |
+| 2025-08-22 | $273.60 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.00 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +42.4% | - |
+| 2025-08-29 | $274.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.01 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +42.4% | - |
+| 2025-09-05 | $289.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.37 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +35.6% | - |
+| 2025-09-12 | $279.80 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.14 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +41.1% | - |
+| 2025-09-19 | $276.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.07 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +43.6% | - |
+| 2025-09-26 | $265.40 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.40 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +50.1% | - |
+| 2025-10-03 | $301.00 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.73 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +33.4% | - |
+| 2025-10-10 | $305.00 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.82 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +32.9% | - |
+| 2025-10-17 | $296.00 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.61 | 0.88x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +37.9% | - |
+| 2025-10-24 | $284.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.30 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +44.2% | - |
+| 2025-10-31 | $271.80 | Roche appendix tables on the half-year 2025 results | 2.05 | +0.01 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +50.9% | - |
+| 2025-11-07 | $279.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.18 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +47.4% | - |
+| 2025-11-14 | $300.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -0.75 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +37.1% | - |
+| 2025-11-21 | $326.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.27 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +26.4% | - |
+| 2025-11-28 | $319.40 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.14 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.2% | - |
+| 2025-12-05 | $321.60 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.19 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +27.7% | - |
+| 2025-12-12 | $326.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.28 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +25.1% | - |
+| 2025-12-19 | $334.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.45 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +24.3% | - |
+| 2025-12-23 | $337.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.50 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2025-12-30 | $335.20 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.47 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $348.80 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.66 | 3.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $356.40 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.66 | 4.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $356.40 | Roche appendix tables on the half-year 2025 results | 2.05 | -1.66 | 4.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $356.00 | Roche appendix tables on the 2025 results | 2.05 | -1.52 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $364.80 | Roche appendix tables on the 2025 results | 2.05 | -1.68 | 3.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $370.80 | Roche appendix tables on the 2025 results | 2.05 | -1.68 | 4.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $375.80 | Roche appendix tables on the 2025 results | 2.05 | -1.68 | 5.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $381.40 | Roche appendix tables on the 2025 results | 2.05 | -1.68 | 7.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $352.40 | Roche appendix tables on the 2025 results | 2.05 | -1.45 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $329.40 | Roche appendix tables on the 2025 results | 2.05 | -1.03 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-03-20 | $309.60 | Roche appendix tables on the 2025 results | 2.05 | -0.64 | 0.91x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2026-03-27 | $323.00 | Roche appendix tables on the 2025 results | 2.05 | -0.92 | 1.23x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-04-02 | $332.00 | Roche appendix tables on the 2025 results | 2.05 | -1.09 | 1.51x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $329.00 | Roche appendix tables on the 2025 results | 2.05 | -1.03 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-04-17 | $332.20 | Roche appendix tables on the 2025 results | 2.05 | -1.09 | 1.51x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $331.80 | Roche appendix tables on the 2025 results | 1.85 | -1.34 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-30 | $326.60 | Roche appendix tables on the 2025 results | 1.85 | -1.24 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $323.00 | Roche appendix tables on the 2025 results | 1.85 | -1.18 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $331.80 | Roche appendix tables on the 2025 results | 1.85 | -1.34 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $339.40 | Roche appendix tables on the 2025 results | 1.85 | -1.48 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $336.60 | Roche appendix tables on the 2025 results | 1.85 | -1.43 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $332.20 | Roche appendix tables on the 2025 results | 1.85 | -1.36 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $334.00 | Roche appendix tables on the 2025 results | 1.85 | -1.40 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-19 | $325.00 | Roche appendix tables on the 2025 results | 1.85 | -1.23 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $342.00 | Roche appendix tables on the 2025 results | 1.85 | -1.53 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-03 | $346.20 | Roche appendix tables on the 2025 results | 1.85 | -1.60 | 2.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $341.00 | Roche appendix tables on the 2025 results | 1.85 | -1.52 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $339.60 | Roche appendix tables on the 2025 results | 1.85 | -1.49 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $360.00 | Roche appendix tables on the half-year 2026 results | 1.65 | -2.09 | 3.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $358.60 | Roche appendix tables on the half-year 2026 results | 1.65 | -2.02 | 3.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $372.60 | Roche appendix tables on the half-year 2026 results | 1.65 | -2.09 | 6.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $361.80 | Roche appendix tables on the half-year 2026 results | 1.65 | -2.09 | 4.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $379.60 | Roche appendix tables on the half-year 2026 results | 1.65 | -2.09 | 10.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $366.00 | Roche appendix tables on the half-year 2026 results | 1.65 | -2.09 | 5.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $364.20 | Roche appendix tables on the half-year 2026 results | 1.65 | -2.09 | 4.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $352.60 | Roche appendix tables on the half-year 2026 results | 1.65 | -1.90 | 2.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $364.80 | Roche appendix tables on the half-year 2026 results | 1.65 | -2.09 | 4.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $375.20 | Roche appendix tables on the half-year 2026 results | 1.65 | -2.09 | 7.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $355.80 | Roche appendix tables on the half-year 2026 results | 1.65 | -1.96 | 3.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $366.60 | Roche appendix tables on the half-year 2026 results | 1.65 | -2.09 | 4.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $384.60 | Roche appendix tables on the half-year 2026 results | 1.65 | -2.09 | 11.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $397.40 | Roche appendix tables on the half-year 2026 results | 2.00 | -1.84 | 287.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $411.20 | Roche appendix tables on the half-year 2026 results | 2.00 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $400.00 | Roche appendix tables on the half-year 2026 results | 2.00 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $412.00 | Roche appendix tables on the half-year 2026 results | 2.00 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $402.60 | Roche appendix tables on the half-year 2026 results | 2.00 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $412.80 | Roche appendix tables on the half-year 2026 results | 2.00 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $421.40 | Roche appendix tables on the half-year 2026 results | 2.00 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $404.20 | Roche appendix tables on the half-year 2026 results | 2.00 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $410.80 | Roche appendix tables on the half-year 2026 results | 2.00 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
