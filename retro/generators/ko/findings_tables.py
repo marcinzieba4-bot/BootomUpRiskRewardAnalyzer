@@ -26,7 +26,7 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     o = json.load(open(os.path.join(d, "outcome.json")))
     m = open(os.path.join(d, "model.py"), encoding="utf-8").read()
     eps = re.search(r'EPS_LABEL\s+= "([^"]+)"', m).group(1)
-    fy = re.search(r"(FY\d{4}E): .*, (FY\d\d)'s \$([\d.]+)", eps)
+    fy = re.search(r"(FY\d{4}E): .*, (FY\d\d)'s (?:GAAP )?\$([\d.]+)", eps)
     q = re.search(r"latest print (Q\d \d{4})", a["summary"]) or re.search(r'"quarter": "(Q\d \d{4})"', m)
     lq = re.search(r"LATEST\s+= \{'quarter': '(Q\d \d{4})'", m).group(1)
     h2, h3 = o["horizons"].get("2y"), o["horizons"].get("3y")
