@@ -4,10 +4,11 @@ of the range, and require that no model dated before the fact's publication chan
 after it changes (a fact that changes nothing there is 'inert').
 
     python3 retro/generators/cvx/controls_cvx.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    python3 retro/generators/cvx/controls_cvx.py --from 2010-01-01 --to 2013-12-31 --start 2009-07-01 --end 2013-12-31
 
 Each print's total revenues are raised by $1,000M (with the figures derived from them) and its production by 10 thousand barrels a
 day; each Q4 print's full-year EPS by $0.10; each vintage's latest and earliest EPS by $0.01; each outlook's and interim update's
-words are replaced; each dividend is set to $0.99 a quarter; the split's source is replaced."""
+words and each company matter's are replaced; each dividend is set to $0.99 a quarter."""
 import argparse
 import contextlib
 import copy
@@ -75,6 +76,9 @@ for i, u in enumerate(facts0["interim_updates"]):
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']} at $0.99", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))
+for i, m in enumerate(facts0.get("company_matters", [])):
+    if inside(m):
+        cs.append((f"company matter {m['key']} ({m['doc']}) replaced", m["published"], lambda f, i=i: f["company_matters"][i].update(quote="CONTROL")))
 base = build_all(facts0)
 
 

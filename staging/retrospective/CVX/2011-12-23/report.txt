@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  CVX  ·  Chevron Corporation  ·  $107.50  ·  RETROSPECTIVE as of 2011-12-23
+  Signal: ◐ WATCHLIST   Ratio B: 1.41x   Adj gap: +0.17  [FAIRLY VALUED]
+  Point-in-time: 17 sources, latest published 2011-12-23; latest print Q3 2011 (Oct 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2011E revenues, USD bn  →  FY2013E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2011E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Upstream                  $    73.6  $  73.6  $  85.3      +0.0     +11.7
+    +26.9% revenues in FY10
+  Downstream                $   191.9  $ 191.9  $ 222.4      +0.0     +30.5
+    +18.0% revenues in FY10
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   265.5  $ 265.5  $ 307.7      +0.0     +42.2
+  FY2011E = FY10 $204.93B × (1 + 29.6%: no Q4 2011 revenue guide, Q3 2011 revenue as reported, applied to the year (no FY11 revenue guide)); split pro rata to FY10 segment sales and other operating revenues, intersegment sales included (FY2010 10-K; all other not shown)
+  Q3 2011 (Oct 28): total revenues $64.43B +29.6%; oil-equivalent production -5.1%; product sales -8.4%;
+  refinery input -6.7%; pre-tax margin 20.70% (+688.0bp); EPS $3.92 vs $1.87
+  Volumes: oil-equivalent production -5.1% ('Worldwide net oil-equivalent production was 2.60 million barrels per day in the third quarter 2011, down from 2.74 million barrels per day in the 2010 third quarter.'); refined product sales -8.4%; refinery crude input -6.7%; revenue +29.6% as reported (total revenues and other income $64,432M vs $49,718M); the release names, among other items: 'Earnings benefited from gains on asset sales, including approximately $500 million from the sale of the Pembroke Refinery and related marketing assets in the United Kingdom and Ireland.'
+  FY11: no earnings, revenue or margin guide in numbers (BASE takes Q3 2011 revenue growth); production outlook (FY2010 10-K): 'The company estimates its average worldwide oil-equivalent production in 2011 will be approximately 2.790 million barrels per day based on the average West Texas Intermediate crude oil price of $79 per barrel in 2010.' (a level, against 2010's 2,763 thousand barrels a day; display only: method r2 has no volume input)
+
+  FY2011E EPS check:  $265.5B × 15.6% pre-tax × (1−40.3%) ÷ 1.999B  =  $12.40  (FY2011E: no EPS guide in numbers, FY10's $9.48 stands)
+  FY2013E BEAR check: $265.5B × 15.6% ÷ 1.973B  =  $12.56  (scenario $1.91)
+  FY2013E BULL check: $307.7B × 16.0% ÷ 1.973B  =  $14.93  (scenario $16.08)
+  Every 1pp of pre-tax margin ≈ $0.79 EPS ≈ $7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil-equivalent production           -8.0%   ≥-5.0%   ≥-2.0%    ≥6.0%     -5.1%  ⚠ BEAR  █░░░
+  Refined product sales              -16.0%   ≥-9.0%   ≥-1.0%    ≥7.0%     -8.4%  ◦ BASE  ██░░
+  Revenue growth                     -74.0%  ≥-28.0%   ≥17.0%   ≥39.0%    +29.6%  ▲ BULL  ███░
+  Refinery crude input               -15.0%   ≥-9.0%   ≥-2.0%    ≥6.0%     -6.7%  ◦ BASE  ██░░
+  Pre-tax margin change             -1270.0bp  ≥-510.0bp  ≥250.0bp  ≥630.0bp  +688.0bp  ★ XBULL  ████
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.25 / 4.00
+  Market composite:   2.09 / 4.00  (back-solved from $108 + 15% hurdle)
+  SCA adjustment:    +0.11  ·  EPP-distance adj -0.10  →  Adj composite 2.25  →  Gap +0.17  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY10 revenue +19.4%, oil-equivalent production +2.2% (2,763 thousand barrels a day vs 2,704, FY2010 10-K); Q3 pre-tax margin 20.70% (+688bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 11.3x FY11E vs a 9.1x 10-yr median (79th percentile of its own range)  (-0.48 × 25%  =  -0.120)
+    +  Growth vs own history: no Q4 2011 revenue guide, Q3 2011 revenue as reported +29.6% vs a 19.4% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $14.23B, FY10 free cash flow $11.75B, dividend $3.24 a year, $306M of net purchases of treasury shares and $5,674M of dividends paid in FY10  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Oil-equivalent production            -5.1%     -8.0%   -2.9%  Field decline and entitlements outrun…
+  Refined product sales                -8.4%    -16.0%   -7.6%  Fuel demand falls with the economy
+  Revenue growth                      +29.6%    -74.0%  -103.6%  Crude, gas and product prices fall to…
+  Refinery crude input                 -6.7%    -15.0%   -8.3%  Weak refining margins or outages cut …
+  Pre-tax margin change             +688.0bp  -1270.0bp  -1958.0bp  Costs stay up while prices and margin…
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$55  (model)  /  $14 (defined)
+  Bear probability (proxy model):  13.8%
+
+  KEY TRIGGER: oil-equivalent production went from -1.9% (Q2 2011) to -5.1% (Q3 2011);
+  the bear case needs a commodity-price fall that the pre-tax margin (+688.0bp now)
+  and product sales (-8.4% now) no longer absorb. Prices drive earnings, by the company's own account; the bear needs crude oil
+  and gas realizations to fall, not only volumes.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $9.48  (FY2011E: no EPS guide in numbers, FY10's $9.48 stands)
+  Min viable P/E at panic:          7x  [median of calendar-year P/E lows: 2001 13.8x, 2002 15.7x, 2003 8.7x, 2004 6.9x, 2005 7.7x, 2006 6.9x, 2007 7.6x, 2008 5.0x, 2009 10.8x, 2010 7.1x, 2011 9.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $66/share
+  Current $108 vs Updated EPP $66:  +62%  ⚠ far above floor — large drawdown room
+  Bear $14 vs Updated EPP $66:  -79%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Oil-equivalent production                   -5.0       +0.1   BASE floor (vs -5 now)
+  Refined product sales                       -9.0       -0.6   BASE floor (vs -8 now)
+  Revenue growth                             -28.0      -57.6   BASE floor (vs +30 now)
+  Refinery crude input                        -9.0       -2.3   BASE floor (vs -7 now)
+  Pre-tax margin change                     -510.0    -1198.0   BASE floor (vs +688 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $9.48 × (1+28.2%)² = $15.59
+  At 9x P/E (conservative):  $140/share
+  + Cumul. dividends (2yr):  +$6.67/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $140  (▲33 from $108)
+  Conservative total return:  +37% over 2yr  = +18%/yr
+
+  28.2% EPS growth is what is left once the premium multiple (11.3x)
+  mean-reverts to 9x. Breakeven at 9x needs FY2013E EPS of $11.20,
+  i.e. 8.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $86.68  –  $110.01  (at 89th pct of range)
+  Annual dividend:      $3.24/share  (yield 3.0%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 1.03
+  1-sigma range (1yr):  $78  –  $137  ($108 ± 28%)
+  2-sigma range (1yr):  $48  –  $167
+  ────────────────────────────────────────────────────────────
+  Bear $14 requires:  ~3.2σ price move  (unusual — requires fundamental break)
+  An integrated oil and gas company with a 1.0 beta: the stock is +20% off its October
+  low while oil-equivalent production went from -1.9% (Q2 2011) to -5.1% (Q3 2011).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.91   7.4x  $     14    13.8%     16.4%    -2.6pp  EPS -55.1%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct
+  BASE       16.08   9.1x  $    146    48.3%     57.3%    -9.0pp  EPS +30.2%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median
+  BULL       16.08  10.8x  $    174    31.8%     22.1%    +9.7pp  EPS +30.2%/yr (FY01-FY10 CAGR); P/E holds its 75th pct
+  XBULL      27.65  15.2x  $    420     6.0%      4.2%    +1.8pp  EPS +70.8%/yr (best 2-yr run FY01-FY10); P/E at its 90th pct
+
+  Proxy EV (2yr): $153  /  Market EV: $142  /  Current: $108
+  Conservative EV (2yr, ④): $140 + $6.67 divs = $147 total value
+  Downside (→ Bear $14): 87.0%   Upside (→ Bull $174): 61.9%   Ratio B 1.41x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $108 the market needs $142 in two years —
+  at or below the BASE case. That is a market composite of 2.09 against a model
+  read of 2.25: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.41x     +62%    +0.17  FAIRLY VALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.68x     +62%    +0.51  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.43x     +62%    -0.24  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.29x     +62%    +0.25  MODESTLY UNDERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.55x     +62%    +0.09  FAIRLY VALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.41x     +62%    +0.47  MODESTLY UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.41x     +13%    +0.27  MODESTLY UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.41x     +62%    +0.34  MODESTLY UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2011 print (late January or early February) — the next read on oil-equivalent production (-5.1% now); no guide to read it against
+  (2) Pre-tax margin — +688.0bp in Q3 2011: realizations against costs, and refining margins
+  (3) The FY11 production outlook — 'The company estimates its average worldwide oil-equivalent production in 2011 will be approximately 2.790 million barrels per day based on the average West Texas Intermediate crude oil price of $79 per barrel in 2010.' (FY2010 10-K; display only): no earnings or revenue guide
+  (4) Capital and exploratory expenditures — $7,413M vs $6,112M in Q3 2011: the projects the volumes need
+  (5) Capital return at 11x — 'The company purchased $1.25 billion of its common stock in the third quarter 2011 under its share repurchase program' (Q3 2011 release); $0.78 a share of dividends in the quarter: management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $66  |  ADD below ~$124  |  TRIM above $174
+════════════════════════════════════════════════════════════════════════
+
