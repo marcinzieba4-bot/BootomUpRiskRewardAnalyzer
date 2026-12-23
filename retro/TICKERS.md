@@ -4193,7 +4193,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $2.64 and $2.79 after it, equal to ongoing; the ranges raised or narrowed in numbers each used from its release; dividends at the 10-Ks'
   exact rates where the releases round them; EV and CRYPTO read, out of scope; RICH 194, FAIR 13, CHEAP 2, all 15 on 2021's +26.0% and
   +18.6% revenue growth, a fuel cost pass-through (at 0% growth all RICH) (retro/README.md, "XEL 2018-2021").
-<!-- XEL 2022-2026 notes go here -->
+  From 2022, the last range (full data, `gen_xel_2226.py`): 259 dates, 2022-01-07 to 2026-12-18, none refused; five vintages without Item 6; EPS GAAP $2.96
+  and $3.17, then the ongoing $3.35, $3.50 and $3.80 for 2023-2025 (a jury verdict and a workforce reduction, an old outage's refunds, the Marshall fire's
+  settled claims; GAAP $3.21, $3.44, $3.42; 11 classes); the Q3 2023 release counts from a Friday and meets that close; GENAI and GLP1 read, out of scope;
+  CHEAP 133, RICH 109, FAIR 17, the class following each print's signals (149 classes at BEAR, 98 at XBULL); 2026-12-18 CHEAP, BUY, 18.9x FY26E $4.13
+  (retro/README.md, "XEL 2022-2026").
   IBE (Iberdrola, S.A., Mercado Continuo: IBE; Yahoo IBE.MC, euros), the ninety-third ticker, sits in `staging/retrospective/IBE` (2008-01-04 to 2026-12-11),
   the second ticker without SEC filings: www.iberdrola.com answered 403 to curl and the headless browser on 2026-12-17, so every fact comes
   from the CNMV's register of Iberdrola's filings (NIF A-48010615): relevant-fact notices with their registration date and time (results
