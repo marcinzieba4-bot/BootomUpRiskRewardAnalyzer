@@ -280,3 +280,117 @@ drawdown -22.1 -15.2
 drawdown -22.1 -16.8
 
 Landing at two years: BASE 176, BULL 30, XBULL 2.
+
+# RHO 2018-2021: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It was written after the 209 models were built, validated, firewalled, committed and pushed (retro/README.md, "RHO 2018-2021"). These are hypotheses to test on other tickers and periods; none may feed the fact sheet, the
+builder, the engine or any rule. Tables: `python3 retro/generators/rho/findings_tables.py 2018,2019,2020,2021` (2-year total returns in Swiss francs, dividends in, against SPY in dollars). The weekly dates overlap heavily: 209 dates hold about two independent two-year periods.
+
+## What happened, in one paragraph
+
+The bearer share closed at CHF 254.20 on 2018-01-05 and at 408.80 on 2021-12-30, then lost up to 43% within two years of the last dates. The models said CHEAP on 4 dates, FAIR on 32 and RICH on 173. Over two years the median return was +29.8%; 89 dates of 209 cleared the 15%/yr hurdle and
+73 beat SPY. The call held on 95: 78 of 173 RICH, 14 of 32 FAIR and 3 of 4 CHEAP. RICH failed on almost every date of 2018 and 2019 and held on 46 of 52 in 2021.
+
+## Observations (hypotheses)
+
+1. **RICH was wrong for two years, then right.** Of the 55 RICH dates up to January 2019 only 5 held (median +41.0%, 24 points ahead of SPY at the median). In 2020 26 of 50 held, in 2021 46 of 52 (median -17.7%). Together with 2015-2017 the share was RICH for most of seven years, and the timing inside that run did not come from the class.
+2. **What the model missed in 2018 was the EPS step.** EPS on this basis stood still from 2013 to 2017 and rose 20.5% in 2018, more than half of it the US tax reform. The Core EPS target of high single digits, then mid-teens, was public from February and July 2018, but the rule reads no target on another basis, so EPS stood at 2017's CHF 13.99 all year.
+   A hypothesis for other tickers: does a published target far above the standing EPS's growth predict a failed RICH?
+3. **The tiers ranked the returns in this range.** Median two-year return: ACCUMULATE +45.9% (31 dates), WATCHLIST +41.0% (60), AVOID +16.5% (117), BUY +44.5% (1). They did not in 2014-2017. AVOID covers nearly all of 2021, so this is mostly one fall.
+4. **The firm part of the series was the better one again, but less clearly than it looks.** On the 90 dates from 2020-04-17, which no one-input change but the best signals moves, the call held on 64 (71%); on the 119 before, on 31 (26%). In 2014-2017 the split was 91% against 81%. The calendar explains much of it: the firm dates are those before the fall.
+5. **The dates off RICH beat the hurdle and lost to SPY.** The 36 CHEAP and FAIR dates returned +36.1% at the median, and 5 beat SPY, which rose more after the spring of 2020. The franc price cleared 15% a year on 19 of them.
+6. **The highest multiple came with the worst returns.** From August to December 2021 the P/E stood at 21.6 to 23.1 times on COVID-19 test sales the company itself expected to fall (release of 22 July 2021). The price landed at BEAR on 17 dates, all from 2021-08-20 on. The model shows the test sales in a note and does not take them out of growth.
+7. **The half-year 2019 results left at the full year 2018 cost little:** 24 of those 27 dates cleared the hurdle whatever the class. The figures published a year later would have moved 7 from FAIR to RICH, the worse call.
+8. **The repurchase from Novartis changed no class,** and it is text only in the models, so this series says nothing about what it was worth.
+
+## Tables
+
+### 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-12-14) | 22 | +37.4% | +24.1% to +49.6% | 16 | 16 | +28.0% | 5 |
+| class RICH, legacy tier WATCHLIST (2018-02-02 to 2018-12-28) | 23 | +50.0% | +31.5% to +62.5% | 22 | 21 | +31.2% | 0 |
+| class RICH, legacy tier ACCUMULATE (2018-02-09 to 2018-06-15) | 6 | +60.0% | +33.0% to +65.9% | 6 | 6 | +34.5% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2018-06-08 to 2018-06-08) | 1 | +63.0% | +63.0% to +63.0% | 1 | 1 | +41.7% | 1 |
+| FY17E CHF 13.49 (2018-01-05 to 2018-01-26) | 4 | +42.9% | +28.7% to +43.1% | 3 | 4 | +16.8% | 0 |
+| FY18E CHF 13.99 (2018-02-02 to 2018-12-28) | 48 | +44.4% | +24.1% to +65.9% | 42 | 40 | +29.5% | 6 |
+| latest print Q3 2017 (2018-01-05 to 2018-01-26) | 4 | +42.9% | +28.7% to +43.1% | 3 | 4 | +16.8% | 0 |
+| latest print Q4 2017 (2018-02-02 to 2018-04-20) | 12 | +47.6% | +31.5% to +59.4% | 11 | 12 | +29.5% | 0 |
+| latest print Q1 2018 (2018-04-27 to 2018-07-20) | 13 | +60.0% | +47.6% to +65.9% | 13 | 13 | +33.6% | 1 |
+| latest print Q2 2018 (2018-07-27 to 2018-10-12) | 12 | +39.0% | +36.2% to +50.0% | 12 | 12 | +29.4% | 0 |
+| latest print Q3 2018 (2018-10-18 to 2018-12-28) | 11 | +32.5% | +24.1% to +37.2% | 6 | 3 | +29.1% | 5 |
+
+3y (52 dates with one): 41 of 52 cleared, 34 beat SPY; range +31.6% to +84.1%
+
+1y range 1.1 34.0 excess 2y -22.3 53.3
+
+drawdown -22.5 -9.9
+
+### 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2019-01-04 to 2019-12-27) | 7 | +32.6% | +31.6% to +37.8% | 6 | 0 | +25.5% | 1 |
+| class FAIR, legacy tier ACCUMULATE (2019-02-01 to 2019-09-13) | 21 | +36.1% | +26.2% to +59.4% | 12 | 4 | +21.8% | 11 |
+| class FAIR, legacy tier WATCHLIST (2019-02-15 to 2019-10-17) | 10 | +24.5% | +18.4% to +45.0% | 3 | 0 | +18.2% | 3 |
+| class CHEAP, legacy tier ACCUMULATE (2019-05-10 to 2019-05-10) | 1 | +31.5% | +31.5% to +31.5% | 0 | 0 | +24.4% | 0 |
+| class RICH, legacy tier WATCHLIST (2019-06-21 to 2019-12-13) | 13 | +42.2% | +36.2% to +45.8% | 13 | 0 | +18.8% | 0 |
+| FY18E CHF 13.99 (2019-01-04 to 2019-01-25) | 4 | +32.6% | +32.4% to +36.6% | 4 | 0 | +26.4% | 0 |
+| FY19E CHF 16.86 (2019-02-01 to 2019-12-27) | 48 | +38.8% | +18.4% to +59.4% | 30 | 4 | +19.7% | 15 |
+| latest print Q3 2018 (2019-01-04 to 2019-01-25) | 4 | +32.6% | +32.4% to +36.6% | 4 | 0 | +26.4% | 0 |
+| latest print Q4 2018 (2019-02-01 to 2019-04-12) | 11 | +24.5% | +18.4% to +29.1% | 0 | 0 | +18.4% | 1 |
+| latest print Q1 2019 (2019-04-18 to 2019-07-19) | 14 | +36.1% | +26.7% to +53.7% | 8 | 2 | +20.3% | 4 |
+| latest print Q2 2019 (2019-07-26 to 2019-10-11) | 12 | +52.4% | +40.1% to +59.4% | 12 | 2 | +22.1% | 8 |
+| latest print Q3 2019 (2019-10-17 to 2019-12-27) | 11 | +40.5% | +31.6% to +45.8% | 10 | 0 | +18.2% | 2 |
+
+3y (52 dates with one): 23 of 52 cleared, 31 beat SPY; range +25.1% to +72.4%
+
+1y range -0.5 35.8 excess 2y -24.6 6.9
+
+drawdown -22.5 -22.5
+
+### 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2020-01-03 to 2020-12-30) | 37 | +22.4% | +4.5% to +36.8% | 2 | 12 | +17.7% | 23 |
+| class RICH, legacy tier WATCHLIST (2020-01-31 to 2020-12-23) | 13 | +30.1% | +23.0% to +47.3% | 5 | 7 | +25.7% | 3 |
+| class CHEAP, legacy tier BUY (2020-03-13 to 2020-03-13) | 1 | +44.5% | +44.5% to +44.5% | 1 | 0 | +35.4% | 1 |
+| class CHEAP, legacy tier ACCUMULATE (2020-03-20 to 2020-03-20) | 1 | +45.9% | +45.9% to +45.9% | 1 | 0 | +32.7% | 1 |
+| class FAIR, legacy tier ACCUMULATE (2020-03-27 to 2020-03-27) | 1 | +43.3% | +43.3% to +43.3% | 1 | 0 | +28.3% | 0 |
+| FY19E CHF 16.86 (2020-01-03 to 2020-01-24) | 4 | +32.5% | +21.6% to +36.8% | 2 | 0 | +15.2% | 2 |
+| FY20E CHF 18.57 (2020-01-31 to 2020-12-30) | 49 | +25.1% | +4.5% to +47.3% | 8 | 19 | +21.0% | 26 |
+| latest print Q3 2019 (2020-01-03 to 2020-01-24) | 4 | +32.5% | +21.6% to +36.8% | 2 | 0 | +15.2% | 2 |
+| latest print Q4 2019 (2020-01-31 to 2020-04-17) | 12 | +35.1% | +15.3% to +47.3% | 6 | 0 | +20.6% | 8 |
+| latest print Q1 2020 (2020-04-23 to 2020-07-17) | 13 | +17.2% | +4.5% to +22.5% | 0 | 0 | +15.1% | 13 |
+| latest print Q2 2020 (2020-07-24 to 2020-10-09) | 12 | +27.2% | +17.5% to +30.3% | 0 | 7 | +22.0% | 5 |
+| latest print Q3 2020 (2020-10-16 to 2020-12-30) | 12 | +30.1% | +21.5% to +42.5% | 2 | 12 | +25.9% | 0 |
+
+3y (53 dates with one): 0 of 53 cleared, 1 beat SPY; range -12.1% to +25.6%
+
+1y range -6.1 37.2 excess 2y -53.4 26.2
+
+drawdown -22.5 -16.2
+
+### 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2021-01-08 to 2021-01-08) | 1 | +22.2% | +22.2% to +22.2% | 0 | 1 | +24.4% | 0 |
+| class RICH, legacy tier AVOID (2021-01-15 to 2021-12-30) | 51 | -18.3% | -33.7% to +14.8% | 0 | 5 | -9.8% | 46 |
+| FY20E CHF 18.57 (2021-01-08 to 2021-01-29) | 4 | +14.8% | +12.6% to +22.2% | 0 | 4 | +21.0% | 0 |
+| FY21E CHF 17.70 (2021-02-05 to 2021-12-30) | 48 | -20.7% | -33.7% to +9.0% | 0 | 2 | -12.1% | 46 |
+| latest print Q3 2020 (2021-01-08 to 2021-01-29) | 4 | +14.8% | +12.6% to +22.2% | 0 | 4 | +21.0% | 0 |
+| latest print Q4 2020 (2021-02-05 to 2021-04-16) | 11 | -3.5% | -8.8% to +9.0% | 0 | 0 | +16.9% | 11 |
+| latest print Q1 2021 (2021-04-22 to 2021-07-16) | 13 | -3.5% | -21.3% to +2.6% | 0 | 2 | +2.3% | 11 |
+| latest print Q2 2021 (2021-07-23 to 2021-10-15) | 13 | -25.0% | -28.3% to -18.3% | 0 | 0 | -17.0% | 13 |
+| latest print Q3 2021 (2021-10-21 to 2021-12-30) | 11 | -31.1% | -33.7% to -27.9% | 0 | 0 | -25.2% | 11 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -27.6% to -2.7%
+
+1y range -10.1 35.8 excess 2y -35.8 17.3
+
+drawdown -42.9 -20.8
+
+Landing at two years: BULL 84, BASE 60, XBULL 48, BEAR 17.
