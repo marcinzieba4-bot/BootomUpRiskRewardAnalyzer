@@ -5490,7 +5490,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2021-12-31, 209 dates, none refused; `gen_bkng_2018.py`): Booking Holdings Inc. from 2018-02-23, BKNG from 2018-03-01; GAAP $46.86 (Tax Act in it), $83.26, $111.82;
   FY2020 ($1.44) excluded as distorted; BASE on the constant-currency revenue guides until the withdrawal of 2020-03-10, then the latest quarter's growth (-84% to
   +243%); no gross profit from Q1 2018, so that signal is n/r and scores BASE; six live themes out of scope. RICH 74, FAIR 1, CHEAP 134; trailing EPS moves 79 classes,
-  non-GAAP EPS 68, FY2017 without the Tax Act 55, FY2020 kept 35. Next range: FY2021's one-offs, GENAI and GLP1 readings, the split of 2026-04-06.
+  non-GAAP EPS 68, FY2017 without the Tax Act 55, FY2020 kept 35. **2022-2026** (2022-01-07 to
+  2026-12-18, 259 dates, none refused; `gen_bkng_2022.py`): GAAP $28.17, $76.35, $117.40, $172.69, $165.57 (no year meets the one-off tests); no guide in numbers to the Q1 2025
+  release, then the constant-currency guides; dividends from 2024-02-23 (`dividends`); the 25-for-one split of 2026-04-06 (`on_basis`); Q3 2026 GAAP with the FTC matter in it; GENAI and GLP1
+  out of scope. RICH 57, FAIR 112, CHEAP 90; last date 2026-12-18 CHEAP, tier BUY; FY2021 left out moves 133 classes, the signals at BEAR 133, trailing EPS 124, FY2016-FY2017 without
+  their items 101, non-GAAP EPS 67. All 990 dates built; results across all years in `FINDINGS.md` (hindsight).
 <!-- BKNG notes end -->
 <!-- CMG notes start -->
   CMG (Chipotle Mexican Grill, Inc., NYSE: CMG): 2008-01-04 to 2009-12-31, 105 dates, none refused. README "CMG"; generator `retro/generators/cmg/`.

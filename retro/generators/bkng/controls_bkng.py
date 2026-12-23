@@ -11,7 +11,8 @@ re-derived (build_bkng.py checks each print against its raw figures), each Q4 pr
 last-year EPS and revenue are raised, each fiscal-year EPS range by $0.10, each next-quarter revenue growth guide by 5 points, and each
 guidance-policy and repurchase-authorization sentence's text is changed, and so are (2014-2017) each gross profit guide's text, the company's
 name and each vintage's theme readings. For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31 (2014-2017 and
-2018-2021 alike); for 2018-2021 also the withdrawal of the Q1 2020 guide (removed) and the excluded year's note. --part i/n runs every n-th control, so that parts can run side by side.
+2018-2021 alike); for 2018-2021 also the withdrawal of the Q1 2020 guide (removed) and the excluded year's note. For 2022-2026 (--from 2022-01-01 --to 2026-12-18 --start 2022-01-03 --end 2026-12-18) also each dividend (+10%), the ratio of
+the 2026 split and each yearly guide column (its text and, where it has one, its figure). --part i/n runs every n-th control, so that parts can run side by side.
 """
 import argparse
 import contextlib
@@ -116,6 +117,16 @@ for i, v in enumerate(facts0["history_vintages"]):
     if inside(v) and v.get("theme_reads"):
         cs.append((f"{v['fy_label']} vintage, its theme readings changed", v["published"],
                    lambda f, i=i: f["history_vintages"][i].update(theme_reads={t: "CONTROL" for t in f["history_vintages"][i]["theme_reads"]})))
+for i, g in enumerate(facts0["guides"]):
+    if inside(g) and not g.get("quarter") and g.get("eps_guide") is None:
+        cs.append((f"FY{g['fy']} guide column of {g['published']} ({g['doc']}), changed", g["published"],
+                   lambda f, i=i: f["guides"][i].update(display="CONTROL", **({"fy_growth_stated": 99.0} if "fy_growth_stated" in f["guides"][i] else {}))))
+for i, x in enumerate(facts0.get("dividends", [])):
+    if inside(x):
+        cs.append((f"dividend of {x['published']}, +10%", x["published"], lambda f, i=i: f["dividends"][i].update(quarterly=f["dividends"][i]["quarterly"] * 1.1)))
+for i, x in enumerate(facts0["splits"]):
+    if inside(x):
+        cs.append((f"{x['label']} split effective {x['effective']}, ratio 25 to 20", x["published"], lambda f, i=i: f["splits"][i].update(ratio=20)))
 k, n = map(int, a.part.split("/"))
 cs = cs[k - 1::n]
 try:
