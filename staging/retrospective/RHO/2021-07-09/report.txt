@@ -1,0 +1,164 @@
+
+════════════════════════════════════════════════════════════════════════
+  RO  ·  Roche Holding Ltd  ·  CHF 381.40  ·  RETROSPECTIVE as of 2021-07-09
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.96  [OVERVALUED]
+  Point-in-time: 21 sources, latest published 2021-07-09; latest print Q1 2021 (Apr 21, first-quarter sales)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, CHF bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Division                     FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Pharmaceuticals                 45.9      45.9      49.2      +0.0      +3.3
+    -2.4% revenues in FY20
+  Diagnostics                     14.2      14.2      15.2      +0.0      +1.0
+    +13.9% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                           60.1      60.1      64.4      +0.0      +4.3
+  FY2021E = FY20 CHF 58.32B × (1 + 3.0%: sales growth in local currencies in the first quarter of 2021, applied to the year); split pro rata to FY20 sales by division, growth in local currencies (the company's 'constant exchange rates')
+  Q1 2021 (Apr 21, first-quarter sales): first quarter of 2021 sales CHF 14.9B, -1.0% in francs, +3.0% in local currencies (Pharmaceuticals -9.0%, Diagnostics +55.0%);
+  FY 2020 results: operating margin before exceptional items 33.92% (-15.4bp); EPS before one-offs CHF 17.70 vs CHF 18.57 (-4.7%)
+  Growth read: sales in local currencies +3% in the first quarter of 2021, as stated at constant exchange rates; -1% in Swiss francs
+  FY21 outlook (first-quarter 2021 sales release): confirmed: low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow broadly in line with sales (no field filled)
+  Results: the full year 2020, Core EPS (CHF 19.16) with amortisation put back; as reported diluted EPS was CHF 16.52 (15.62). The stronger franc took 9 points off the growth of Core EPS
+  Genentech: fully owned since March 2009; 74% of the debt raised for it had been repaid by the end of 2014
+  Ventana: bought in February 2008, the Tissue Diagnostics business of Diagnostics; the first half of 2014 holds impairments of CHF 414 million on it
+  Tamiflu: high sales at the start of 2018 on a severe influenza season
+  Manufacturing: on 12 November 2015 Roche announced it would leave four sites that make small-molecule medicines
+  Illumina: Roche's offer of $51.00 a share expired on 20 April 2012; it bought no shares
+  InterMune: bought in September 2014; its goodwill was written down in 2018 and the medicine Esbriet written up to CHF 2.4 billion, which is amortised
+  Foundation Medicine: Roche accepted the shares tendered at $137.00 each on 31 July 2018 and completes the purchase of the rest by a merger
+  Biosimilars: US sales of Herceptin, Avastin and MabThera/Rituxan were CHF 3.8 billion lower in 2020
+  Ignyta: Roche accepted the shares tendered at $27.00 each on 8 February 2018; the cancer medicine developer is bought
+  US tax reform: Core EPS grew 19% at constant exchange rates in 2018, 8% without it; it took more than 7 points off the core tax rate of 19.7%
+  Flatiron Health: the cancer records software company was bought for $1.9 billion on 6 April 2018
+  Spark Therapeutics: the purchase of the gene therapy company at $114.50 a share was completed on 17 December 2019
+  COVID-19: tests for the virus lifted Diagnostics sales 55% in the first quarter of 2021; the pandemic held Pharmaceuticals sales down
+  GenMark Diagnostics: Roche accepted the shares tendered at $24.05 each on 22 April 2021; the maker of tests for many pathogens at once is bought
+
+  FY2021E EPS check:  CHF 60.1B × 26.3% net margin before one-offs ÷ 0.865B diluted shares  =  CHF 18.25  (FY2021E: no EPS target on this basis in francs, FY20's CHF 17.70 before one-offs stands)
+  FY2023E BEAR check: CHF 60.1B × 26.3% ÷ 0.868B  =  CHF 18.18  (scenario CHF 14.65)
+  FY2023E BULL check: CHF 64.4B × 26.7% ÷ 0.868B  =  CHF 19.78  (scenario CHF 19.33)
+  Every 1pp of operating margin ≈ CHF 0.58 EPS ≈ CHF 10/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth in francs              -6.0%    ≥0.0%    ≥6.0%   ≥31.0%     -1.0%  ⚠ BEAR  █░░░
+  Operating margin change           -510.0bp  ≥-200.0bp  ≥100.0bp  ≥250.0bp   -15.4bp  ◦ BASE  ██░░
+  Pharmaceuticals, local currencies   -11.0%    ≥1.0%   ≥13.0%   ≥25.0%     -9.0%  ⚠ BEAR  █░░░
+  Diagnostics, local currencies       +0.0%    ≥4.0%    ≥8.0%   ≥12.0%    +55.0%  ★ XBULL  ████
+  EPS growth (before one-offs)       -49.0%  ≥-17.0%   ≥16.0%   ≥38.0%     -4.7%  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.95 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from CHF 381 + 15% hurdle)
+  SCA adjustment:    -0.04  ·  EPP-distance adj -0.10  →  Adj composite 1.81  →  Gap -1.96  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 sales -5.1% in francs, operating profit -5.5%, EPS before one-offs -4.7%; Pharmaceuticals 76% of sales; FY 2020 operating margin 33.92% (-15.4bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 21.5x FY21E vs a 17.5x 10-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY21 sales outlook in numbers, sales growth in local currencies in the first quarter of 2021 +3% vs a 5.0% 9-yr median  (-0.20 × 20%  =  -0.040)
+    +  FY20 year-end net debt CHF 1.88B, FY20 cash flow CHF 18.57B, CHF 11.88B after investment, dividend CHF 9.10 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth in francs               -1.0%     -6.0%   -5.0%  The franc rises, pandemic orders end
+  Operating margin change            -15.4bp  -510.0bp  -494.6bp  Research spending on slower sales
+  Pharmaceuticals, local currencies     -9.0%    -11.0%   -2.0%  Cancer medicines stop growing
+  Diagnostics, local currencies       +55.0%     +0.0%  -55.0%  Price pressure in diabetes care
+  EPS growth (before one-offs)         -4.7%    -49.0%  -44.3%  Margin falls, less financial income
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~CHF 233  (model)  /  CHF 192 (defined)
+  Bear probability (proxy model):  20.2%
+
+  KEY TRIGGER: local-currency sales growth went from +1.0% (full year 2020) to +3.0% (first quarter of 2021);
+  the bear case needs sales to weaken faster than costs can follow (operating
+  margin 33.92% in FY 2020, -15.4bp). Lost pandemic orders, price cuts and new competitors drive the decline;
+  the bear needs the cancer medicines and new tests to stop covering it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          CHF 17.70  (FY2021E: no EPS target on this basis in francs, FY20's CHF 17.70 before one-offs stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2011 10.4x, 2012 12.0x, 2013 13.8x, 2014 17.4x, 2015 19.5x, 2016 16.6x, 2017 16.5x, 2018 12.6x, 2019 13.2x, 2020 15.1x, 2021 17.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     CHF 266/share
+  Current CHF 381 vs Updated EPP CHF 266:  +44%  ⚠ far above floor — large drawdown room
+  Bear CHF 192 vs Updated EPP CHF 266:  -28%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth in francs                       0.0       +1.0   BASE floor (vs -1 now)
+  Operating margin change                   -200.0     -184.6   BASE floor (vs -15 now)
+  Pharmaceuticals, local currencies             1.0      +10.0   BASE floor (vs -9 now)
+  Diagnostics, local currencies                4.0      -51.0   BASE floor (vs +55 now)
+  EPS growth (before one-offs)               -17.0      -12.3   BASE floor (vs -5 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   CHF 17.70 × (1+0.8%)² = CHF 17.99
+  At 17x P/E (conservative):  CHF 306/share
+  + Cumul. dividends (2yr):  +CHF 18.75/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     CHF 306  (▼76 from CHF 381)
+  Conservative total return:  -15% over 2yr  = -7%/yr
+
+  0.8% EPS growth is what is left once the premium multiple (21.5x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2023E EPS of CHF 21.33,
+  i.e. 9.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        CHF 292.40  –  CHF 385.20  (at 96th pct of range)
+  Annual dividend:      CHF 9.10/share  (yield 2.4%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 0.33
+  1-sigma range (1yr):  CHF 306  –  CHF 457  (CHF 381 ± 20%)
+  2-sigma range (1yr):  CHF 231  –  CHF 532
+  ────────────────────────────────────────────────────────────
+  Bear CHF 192 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  A drug and diagnostics group with a 0.3 beta: the stock is +29% off its October
+  low while local-currency sales growth went from +1.0% (full year 2020) to +3.0% (first quarter of 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E       CHF   Proxy%   Market%     Gap  Description
+  BEAR       14.65  13.1x       192    20.2%      1.2%   +18.9pp  EPS -9.0%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE       18.71  17.5x       327    59.6%      4.3%   +55.3pp  EPS +2.8%/yr (first quarter of 2021 in local currencies + margin + buyback); P/E at its 10-yr median
+  BULL       19.33  18.7x       361    17.1%     15.0%    +2.1pp  EPS +4.5%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      23.49  20.5x       482     3.2%     79.5%   -76.2pp  EPS +15.2%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): CHF 311  /  Market EV: CHF 454  /  Current: CHF 381
+  Conservative EV (2yr, ④): CHF 306 + CHF 18.75 divs = CHF 325 total value
+  Downside (→ Bear CHF 192): 49.7%   Upside (→ Bull CHF 361): -5.3%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from CHF 381 the market needs CHF 504 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.81: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +44%    -1.96  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    11.67x     +44%    -1.96  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +44%    -1.96  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +44%    -1.96  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +44%    -1.96  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +44%    -1.66  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +20%    -1.86  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +44%    -1.96  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2021 print (half-year results, July) — the next read on sales (+3.0% in local currencies now) and the outlook
+  (2) Operating margin — -15.4bp in FY 2020: cancer medicines and cost control against research spending
+  (3) The FY21 outlook: confirmed: low- to mid-single-digit sales growth at constant exchange rates; Core EPS to grow broadly in line with sales (first-quarter 2021 sales release)
+  (4) EPS before one-offs — CHF 17.70 in FY 2020 (-4.7%): what margin, financial income, tax and the minority interests leave
+  (5) Capital return at 22x — dividend CHF 9.10 a year: management's own read of the multiple
+  ✕ AVOID  |  EPP floor CHF 266  |  ADD below ~CHF 278  |  TRIM above CHF 361
+════════════════════════════════════════════════════════════════════════
+
