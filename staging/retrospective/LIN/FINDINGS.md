@@ -464,3 +464,70 @@ to 2024-12-20 that have a full two years; the 104 later ones do not, and are rea
   months. In 2022, the quarter with the Russia charge (-54% EPS) preceded the range's best returns. One case each way.
 - **Hypotheses to test on other tickers, not inputs:** (1) a class becomes informative again only once the P/E window and the EPS share one accounting basis; (2) a steady compounder's
   relative return is worst when its multiple stands near the top of its own range and its currency-free growth is near zero, as in 2023. One stock, one cycle: neither is shown here.
+
+# LIN across 2008-2026 (HINDSIGHT)
+
+Computed on 2026-12-23 by `python3 retro/tools/all_years_summary.py LIN` from the archived models and outcomes; nothing was rebuilt. Labels and
+hypotheses, **never inputs**. "The same call on every date" is the share of all scored dates on which that label would have been right: a label adds
+information only above it. "EPS of the history" compares the EPS a model uses with the yearly figures it holds. The 887 scored dates overlap heavily:
+they span about nine separate two-year periods, so small differences mean nothing.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 124 | 59 (48%) | 60% | +28.1% | -6.8 | 36% |
+| FAIR | 48 | 21 (44%) | 41% | +17.6% | -16.1 | 23% |
+| RICH | 715 | 255 (36%) | 40% | +31.2% | +6.8 | 58% |
+| All | 887 | 335 (38%) |  | +28.4% | +2.6 | 53% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 53.78-97.59 | 14/5/33 | +0.8% | +12.2 | 12 | 22 of 52 |
+| 2009 | 55.24-84.09 | 10/0/43 | +42.5% | +5.6 | 36 | 10 of 53 |
+| 2010 | 74.01-95.51 | 39/7/6 | +35.0% | +8.2 | 27 | 31 of 52 |
+| 2011 | 90.16-110.47 | 44/6/2 | +22.2% | -14.4 | 5 | 16 of 52 |
+| 2012 | 103.51-115.33 | 17/3/32 | +24.5% | -20.0 | 2 | 35 of 52 |
+| 2013 | 109.75-130.03 | 0/0/53 | +7.3% | -26.1 | 0 | 53 of 53 |
+| 2014 | 120.77-134.67 | 0/0/52 | -7.3% | -21.0 | 0 | 52 of 52 |
+| 2015 | 100.92-129.95 | 0/0/53 | +16.5% | -4.4 | 18 | 32 of 53 |
+| 2016 | 97.39-123.92 | 0/0/52 | +43.0% | +8.4 | 48 | 3 of 52 |
+| 2017 | 116.20-154.68 | 0/0/52 | +47.5% | +24.1 | 52 | 0 of 52 |
+| 2018 | 142.55-166.80 | 0/0/52 | +43.7% | +20.4 | 36 | 0 of 52 |
+| 2019 | 156.63-212.26 | 0/0/52 | +63.7% | +12.2 | 52 | 0 of 52 |
+| 2020 | 151.30-263.51 | 0/0/53 | +38.2% | +15.5 | 32 | 10 of 53 |
+| 2021 | 244.27-346.43 | 0/0/52 | +27.6% | +24.7 | 12 | 0 of 52 |
+| 2022 | 269.15-344.42 | 0/1/51 | +48.0% | +16.8 | 46 | 2 of 52 |
+| 2023 | 316.16-414.22 | 0/0/52 | +26.8% | -18.9 | 12 | 40 of 52 |
+| 2024 | 404.04-486.45 | 0/26/25 | +14.1% | -23.8 | 0 | 29 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 211 | +26.5% | -13.3 | 32% |
+| tier ACCUMULATE | 115 | +11.6% | -18.0 | 17% |
+| tier WATCHLIST | 100 | +16.1% | -15.0 | 35% |
+| tier AVOID | 461 | +36.5% | +13.9 | 75% |
+| price below the EPP floor | 8 | +75.4% | +25.6 | 88% |
+| price above the EPP floor | 879 | +28.2% | +2.3 | 53% |
+| CHEAP on the highest EPS of the history | 118 | +27.7% | -6.3 | 38% |
+| CHEAP on a lower EPS | 6 | +60.4% | -13.8 | 0% |
+| label holds in every robustness variant | 632 | +35.1% | +10.2 | 65% |
+| label changes in some variant | 255 | +19.7% | -15.7 | 22% |
+
+- **The calls held on 335 of 887 dates, and mostly below their base rates.** CHEAP was right on 48% of its dates against 60% for calling every date
+  CHEAP, RICH on 36% against 40%. FAIR (44% against 41%) is 48 dates.
+- **One label explains it: RICH on 715 of 887 dates.** It held on 85 of 85 in 2012 and 2013 and on 52 of 52 in 2014, then the calls held on 15 of 365
+  dates from 2016 to 2022 while the stock kept rising.
+- **No signal has the right sign across all dates:** Ratio B +0.25, EPP gap +0.18, P/E percentile +0.09, entry price +0.03, adjusted gap -0.15, proxy
+  composite -0.08. Inside single years the P/E percentile is right in all seventeen, so the multiple sorted neighbouring weeks but not the years. Read
+  the year counts with care: the end prices of one year's dates overlap, so a lower entry price raises the return by arithmetic. The figure across all
+  dates is the harder test.
+- **The tiers ranked the dates upside down.** AVOID has the best result (median +36.5%, 75% beat SPY), BUY and ACCUMULATE the weakest against SPY (32%
+  and 17%).
+- **RICH split on the EPS in use:** right on 227 of 315 dates when it was the highest of the history, on 28 of 400 when it was lower. 354 of those 400
+  run from 2015 to early 2022, across the 2018 merger; the 2018-2021 section tested the reading of EPS after the merger and found it is not what made
+  the call wrong.
+- **The EPP floor says nothing here:** the price was below it on 8 dates, all in 2008 and 2009.
+- **The kind** is DURABLE throughout.
+- **Not scored yet:** 41 FAIR dates from late December 2024 returned a median of +8.3% in one year and 1 beat SPY; 10 CHEAP dates returned +23.7% and
+  8 did.
+- **Hypotheses, to test elsewhere and never to fold into LIN's method:** (1) for a steady compounder whose multiple is re-rated for years, a ten-year
+  median multiple keeps saying RICH; (2) the multiple is then a guide to timing within a year, not to whether to own the stock.

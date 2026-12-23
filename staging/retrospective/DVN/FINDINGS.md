@@ -373,3 +373,69 @@ Reading it (hypotheses):
 | latest print Q1 2024 (2024-05-03 to 2024-08-02) | 14 | -0.6% | -9.3% to +10.6% | 0 | 0 | -16.4% | 13 |
 | latest print Q2 2024 (2024-08-08 to 2024-11-01) | 13 | +21.5% | +0.1% to +41.5% | 2 | 2 | +0.5% | 2 |
 | latest print Q3 2024 (2024-11-07 to 2024-12-20) | 7 | +26.2% | +10.5% to +40.0% | 1 | 3 | +17.6% | 5 |
+
+## DVN across 2008-2026 (HINDSIGHT)
+
+Computed on 2026-12-23 by `python3 retro/tools/all_years_summary.py DVN` from the archived models and outcomes; nothing was rebuilt. Labels and
+hypotheses, **never inputs**. "The same call on every date" is the share of all scored dates on which that label would have been right: a label adds
+information only above it. "EPS of the history" compares the EPS a model uses with the yearly figures it holds. The 887 scored dates overlap heavily:
+they span about nine separate two-year periods, so small differences mean nothing.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 515 | 139 (27%) | 20% | -8.3% | -42.6 | 25% |
+| FAIR | 86 | 7 (8%) | 9% | -9.1% | -40.9 | 1% |
+| RICH | 286 | 253 (88%) | 80% | -8.7% | -31.6 | 8% |
+| All | 887 | 399 (45%) |  | -8.4% | -39.6 | 17% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 60.00-121.38 | 9/2/41 | -31.2% | -25.9 | 0 | 36 of 52 |
+| 2009 | 39.92-73.50 | 17/0/36 | +31.2% | -13.5 | 26 | 40 of 53 |
+| 2010 | 60.71-78.51 | 17/17/18 | -4.3% | -33.6 | 0 | 18 of 52 |
+| 2011 | 55.37-93.01 | 22/1/29 | -27.8% | -55.2 | 0 | 29 of 52 |
+| 2012 | 51.15-75.19 | 8/18/26 | +14.7% | -31.6 | 9 | 30 of 52 |
+| 2013 | 51.44-64.54 | 21/2/30 | +3.7% | -33.7 | 0 | 31 of 53 |
+| 2014 | 53.01-79.50 | 41/0/11 | -48.8% | -61.7 | 0 | 11 of 52 |
+| 2015 | 28.67-68.61 | 23/1/29 | -26.9% | -48.0 | 1 | 30 of 53 |
+| 2016 | 19.70-48.07 | 52/0/0 | +13.1% | -21.9 | 10 | 10 of 52 |
+| 2017 | 29.54-48.67 | 43/0/9 | -27.0% | -49.6 | 0 | 9 of 52 |
+| 2018 | 21.91-44.72 | 45/1/6 | -68.8% | -82.0 | 0 | 6 of 52 |
+| 2019 | 19.80-33.55 | 30/0/22 | +8.9% | -42.0 | 16 | 22 of 52 |
+| 2020 | 6.08-26.10 | 46/0/7 | +481.0% | +454.9 | 53 | 46 of 53 |
+| 2021 | 16.46-44.05 | 51/1/0 | +112.4% | +107.7 | 43 | 51 of 52 |
+| 2022 | 46.12-77.02 | 19/33/0 | -17.4% | -52.4 | 0 | 1 of 52 |
+| 2023 | 43.70-65.27 | 51/1/0 | -26.1% | -72.0 | 0 | 0 of 52 |
+| 2024 | 30.77-53.42 | 20/9/22 | +4.4% | -32.4 | 3 | 29 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 569 | -13.8% | -44.8 | 23% |
+| tier ACCUMULATE | 64 | +0.8% | -23.2 | 6% |
+| tier WATCHLIST | 89 | +2.0% | -31.6 | 7% |
+| tier AVOID | 165 | -26.5% | -34.3 | 7% |
+| price below the EPP floor | 220 | +6.5% | -27.5 | 39% |
+| price above the EPP floor | 667 | -9.7% | -40.6 | 10% |
+| CHEAP on the highest EPS of the history | 149 | +4.1% | -26.1 | 39% |
+| CHEAP on a lower EPS | 366 | -16.6% | -44.5 | 19% |
+| label holds in every robustness variant | 635 | -12.9% | -41.5 | 18% |
+| label changes in some variant | 252 | -2.5% | -34.5 | 15% |
+
+- **The labels beat their base rates, on a stock that rarely rewarded anyone.** CHEAP was right on 27% of its dates against 20% for calling every date
+  CHEAP, RICH on 88% against 80%. DVN beat SPY on 17% of all dates and the median two-year return is -8.4%.
+- **Two years made nearly all of CHEAP's successes.** 2020 and 2021 hold 97 of its 139 right calls; outside them CHEAP held on 42 of 418 dates.
+- **The entry price (Spearman -0.46), the EPP gap (-0.31) and the P/E percentile (-0.22) have the right sign, Ratio B (-0.11) barely.** The adjusted
+  gap (+0.00) and the proxy composite (-0.02) say nothing.
+- **The EPP floor worked in the same two years only:** 76 of the 76 dates below it in 2020 and 2021 beat SPY, and 9 of the other 144.
+- **BUY was the wrong tier most of the time:** right on 28% of its 569 dates. AVOID was right on 92% of 165.
+- **The split by EPS level misleads here.** CHEAP looks better on the highest EPS of the history (right on 61 of 149 dates) than on a lower one (78 of
+  366), but 45 of those 61 are 2021 dates on FY2011's $5.10, an old figure that stood in for the loss years. On FY2022's record $9.12, none of 53
+  CHEAP dates held.
+- **The kind** is DURABLE to 2010-02-18, CYCLICAL to 2018-02-16 and DURABLE again from 2018-02-22, each time from the words of the latest 10-K. It
+  changes the label only.
+- **Not scored yet:** the 52 dates from late December 2024 rose whatever the label said: medians in one year of +31.7% for CHEAP, +63.4% for FAIR and
+  +33.5% for RICH.
+- **The 20 dates from 2026-08-06** set Coterra's revenue against a share count from before the deal and make DVN look too cheap. Leave them out of any
+  use of these labels.
+- **Hypotheses, to test elsewhere and never to fold into DVN's method:** (1) a producer with loss years in its history needs an anchor other than its
+  last good year; (2) CHEAP that rests on such an anchor pays only when the commodity itself turns.

@@ -260,3 +260,68 @@ One year on, the 51 RICH dates of 2025 with an outcome returned a median +60.3% 
    it neither helped nor hurt the call, which was RICH before and after.
 6. **BUY was again the better label:** 19 dates, median +54.4%, 15 cleared, against +20.9% and 32 of 108 for AVOID.
 7. **Few independent episodes.** One low (July 2022), one flat stretch (2023) and one rally (2025-2026) explain nearly all of it.
+
+# FCX across 2008-2026 (HINDSIGHT)
+
+Computed on 2026-12-23 by `python3 retro/tools/all_years_summary.py FCX` from the archived models and outcomes; nothing was rebuilt. Labels and
+hypotheses, **never inputs**. "The same call on every date" is the share of all scored dates on which that label would have been right: a label adds
+information only above it. "EPS of the history" compares the EPS a model uses with the yearly figures it holds. The 887 scored dates overlap heavily:
+they span about nine separate two-year periods, so small differences mean nothing.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 526 | 168 (32%) | 37% | +2.0% | -23.2 | 31% |
+| FAIR | 67 | 8 (12%) | 19% | -12.7% | -41.0 | 27% |
+| RICH | 294 | 149 (51%) | 63% | +17.2% | -3.6 | 47% |
+| All | 887 | 325 (37%) |  | +6.6% | -21.0 | 36% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 16.80-124.18 | 52/0/0 | -18.0% | -4.2 | 14 | 22 of 52 |
+| 2009 | 22.81-84.57 | 53/0/0 | +95.9% | +50.2 | 36 | 38 of 53 |
+| 2010 | 58.54-120.09 | 45/7/0 | +3.5% | -24.7 | 2 | 3 of 52 |
+| 2011 | 30.45-118.35 | 50/2/0 | -28.9% | -55.5 | 0 | 0 of 52 |
+| 2012 | 31.70-46.48 | 45/7/0 | -6.0% | -45.5 | 0 | 0 of 52 |
+| 2013 | 27.34-37.74 | 47/6/0 | -36.4% | -76.2 | 0 | 0 of 53 |
+| 2014 | 21.78-38.71 | 8/8/36 | -64.8% | -78.6 | 0 | 36 of 52 |
+| 2015 | 6.21-23.66 | 29/6/18 | -16.9% | -31.5 | 16 | 35 of 53 |
+| 2016 | 3.94-16.00 | 52/0/0 | +38.5% | -0.9 | 30 | 30 of 52 |
+| 2017 | 11.29-18.96 | 52/0/0 | -17.6% | -41.2 | 0 | 0 of 52 |
+| 2018 | 10.05-19.96 | 36/3/13 | -27.9% | -46.8 | 12 | 25 of 52 |
+| 2019 | 8.83-14.00 | 7/5/40 | +225.1% | +176.1 | 52 | 7 of 52 |
+| 2020 | 5.52-26.02 | 22/4/27 | +158.5% | +132.7 | 53 | 22 of 53 |
+| 2021 | 25.79-43.97 | 0/0/52 | +11.6% | +7.8 | 6 | 10 of 52 |
+| 2022 | 25.82-51.93 | 24/14/14 | +29.1% | -5.8 | 25 | 35 of 52 |
+| 2023 | 33.67-45.45 | 4/4/44 | +11.6% | -36.1 | 0 | 44 of 52 |
+| 2024 | 37.36-54.23 | 0/1/50 | +41.0% | +5.4 | 31 | 18 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 508 | +4.9% | -19.6 | 34% |
+| tier ACCUMULATE | 103 | -32.9% | -50.3 | 27% |
+| tier WATCHLIST | 71 | -4.8% | -36.0 | 37% |
+| tier AVOID | 205 | +15.9% | -8.3 | 44% |
+| price below the EPP floor | 250 | +54.4% | +23.5 | 60% |
+| price above the EPP floor | 637 | -2.8% | -34.6 | 26% |
+| CHEAP on the highest EPS of the history | 205 | -2.0% | -25.1 | 29% |
+| CHEAP on a lower EPS | 321 | +6.4% | -22.8 | 32% |
+| label holds in every robustness variant | 609 | +10.3% | -12.9 | 38% |
+| label changes in some variant | 278 | -13.0% | -44.5 | 32% |
+
+- **No label beat its own base rate.** CHEAP was right on 32% of its dates, against 37% for calling every date CHEAP; FAIR 12% against 19%; RICH 51%
+  against 63%. The class carried no usable information across the seventeen years.
+- **The misses come in blocks at the turns.** CHEAP held on none of its 142 dates in 2011, 2012 and 2013 and on none of 52 in 2017. RICH held on none
+  of its 67 dates in 2019 and 2020, just before the best returns of the history (medians of +225.1% and +158.5%).
+- **The distance to the EPP floor ranked the returns best (Spearman -0.47), ahead of the P/E percentile (-0.44), the entry price (-0.34) and Ratio B
+  (-0.14).** The adjusted gap (-0.16) and the proxy composite (-0.25) have the wrong sign; the composite is wrong inside twelve of seventeen years.
+  Read the year counts with care: the end prices of one year's dates overlap, so a lower entry price raises the return by arithmetic. The figure
+  across all dates is the harder test.
+- **Below the floor the stock beat SPY on 151 of 250 dates, above it on 168 of 637.** It was no rule: 2017 had 36 dates below the floor and none beat
+  SPY, 2016 had 49 and 25 did.
+- **The tiers do not rank.** BUY beat SPY on 34% of its dates, AVOID on 44%. CHEAP did equally badly on the highest EPS of the history (29%) and on a
+  lower one (32%).
+- **The kind** is DURABLE to 2009-02-20 and CYCLICAL from the FY2008 10-K (2009-02-27). It changes the label only.
+- **Not scored yet:** the 52 RICH dates from 2024-12-27 to 2025-12-19 returned a median of +59.6% in one year and 51 beat SPY.
+- **Hypotheses, to test elsewhere and never to fold into FCX's method:** (1) for a miner the last year's EPS marks the point in the copper cycle, so
+  CHEAP and RICH arrive late at both ends; (2) a trough multiple is a better yardstick than the ten-year median, but only while the EPS it multiplies
+  is not itself falling.

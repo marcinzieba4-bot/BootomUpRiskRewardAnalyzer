@@ -386,3 +386,69 @@ opened before that. The same rules hold: labels and hypotheses, never inputs. Th
 Hypotheses for other tickers and periods, not for this archive: a commodity producer looks cheapest on its last full year's earnings just after a price peak, so a multiple far below its median on record earnings
 is a warning rather than a bargain; a near-zero earnings year in the history empties the scenario tails of meaning and should be flagged wherever it occurs. The weekly starts overlap heavily: 155 dates are about
 one plateau and one rise, not 155 tests.
+
+# CVX across 2008-2026 (HINDSIGHT)
+
+Computed on 2026-12-23 by `python3 retro/tools/all_years_summary.py CVX` from the archived models and outcomes; nothing was rebuilt. Labels and
+hypotheses, **never inputs**. "The same call on every date" is the share of all scored dates on which that label would have been right: a label adds
+information only above it. "EPS of the history" compares the EPS a model uses with the yearly figures it holds. The 887 scored dates overlap heavily:
+they span about nine separate two-year periods, so small differences mean nothing.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 322 | 165 (51%) | 39% | +23.9% | -8.2 | 42% |
+| FAIR | 100 | 14 (14%) | 34% | +21.8% | -21.4 | 37% |
+| RICH | 465 | 319 (69%) | 61% | +10.3% | -11.6 | 29% |
+| All | 887 | 498 (56%) |  | +18.0% | -11.6 | 35% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 57.83-100.73 | 51/1/0 | -4.8% | +2.1 | 5 | 34 of 52 |
+| 2009 | 58.27-78.17 | 53/0/0 | +48.0% | +15.2 | 51 | 52 of 53 |
+| 2010 | 67.31-91.25 | 8/19/25 | +47.8% | +20.2 | 45 | 9 of 52 |
+| 2011 | 90.01-109.66 | 22/21/9 | +26.5% | -7.0 | 9 | 29 of 52 |
+| 2012 | 96.41-117.80 | 10/42/0 | +19.2% | -25.2 | 5 | 5 of 52 |
+| 2013 | 110.50-127.56 | 0/7/46 | -13.5% | -41.7 | 0 | 46 of 53 |
+| 2014 | 102.38-133.57 | 0/0/52 | -12.6% | -24.7 | 0 | 51 of 52 |
+| 2015 | 75.76-112.78 | 0/7/46 | +18.2% | +0.4 | 22 | 26 of 53 |
+| 2016 | 82.13-118.42 | 0/1/51 | +29.1% | -7.4 | 15 | 37 of 52 |
+| 2017 | 103.11-125.19 | 0/0/52 | +16.4% | -7.0 | 0 | 43 of 52 |
+| 2018 | 104.21-133.60 | 0/0/52 | -19.9% | -38.5 | 0 | 52 of 52 |
+| 2019 | 110.82-126.42 | 0/0/52 | -5.4% | -53.6 | 0 | 52 of 52 |
+| 2020 | 59.39-121.01 | 0/2/51 | +101.5% | +62.0 | 47 | 6 of 53 |
+| 2021 | 85.20-118.34 | 23/0/29 | +62.7% | +60.0 | 51 | 23 of 52 |
+| 2022 | 125.03-186.46 | 52/0/0 | +2.1% | -31.9 | 0 | 7 of 52 |
+| 2023 | 142.95-180.90 | 52/0/0 | +2.5% | -44.8 | 0 | 0 of 52 |
+| 2024 | 138.56-165.89 | 51/0/0 | +32.1% | -5.5 | 25 | 26 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 243 | +13.8% | -9.7 | 43% |
+| tier ACCUMULATE | 100 | +29.0% | -13.6 | 27% |
+| tier WATCHLIST | 85 | +25.4% | +0.1 | 51% |
+| tier AVOID | 459 | +10.1% | -11.8 | 29% |
+| price below the EPP floor | 111 | +35.6% | -19.2 | 42% |
+| price above the EPP floor | 776 | +17.7% | -11.5 | 34% |
+| CHEAP on the highest EPS of the history | 170 | +14.2% | -7.5 | 42% |
+| CHEAP on a lower EPS | 152 | +28.4% | -8.8 | 41% |
+| label holds in every robustness variant | 537 | +12.0% | -10.5 | 31% |
+| label changes in some variant | 350 | +25.5% | -13.6 | 39% |
+
+- **CHEAP and RICH beat their base rates, FAIR did not.** CHEAP was right on 51% of its dates against 39% for calling every date CHEAP, RICH on 69%
+  against 61%, FAIR on 14% against 34%.
+- **CHEAP is two histories.** Before 2022 it held on 132 of 167 dates; in 2022-2024, when every scored date was CHEAP, on 33 of 155.
+- **RICH held through the falls of 2014 and 2018 and failed at the 2020 low:** the calls of 2020 held on 6 of 53 dates, with a median two-year return
+  of +101.5%.
+- **The entry price ranked the returns best (Spearman -0.61), then the P/E percentile (-0.32), the EPP gap (-0.16) and Ratio B (-0.14).** The adjusted
+  gap (-0.04) says nothing. The proxy composite (-0.31) has the wrong sign and is wrong inside eleven of seventeen years. Read the year counts with
+  care: the end prices of one year's dates overlap, so a lower entry price raises the return by arithmetic. The figure across all dates is the harder
+  test.
+- **The EPP floor worked once.** In 2008-2010 44 of the 55 dates below it beat SPY; in 2023 and 2024 it was 3 of 56.
+- **The tiers do not rank:** WATCHLIST beat SPY most often (51%), then BUY (43%), AVOID (29%) and ACCUMULATE (27%).
+- **FY2020's nine cents distorts the models from 2022-01-28.** They count 2020 at the recast $0.09, which empties the BEAR and XBULL scenarios of
+  meaning and raises the P/E window. Leaving 2020 out moves 50 of the 259 classes of 2022-2026, all toward RICH. The robustness line in the table
+  includes those dates and should not be used.
+- **The kind** is CYCLICAL throughout.
+- **Not scored yet:** 47 CHEAP dates from late December 2024 returned a median of +32.2% in one year and 39 beat SPY.
+- **Hypotheses, to test elsewhere and never to fold into CVX's method:** (1) for an oil major the price paid mattered more than the multiple; (2) a
+  near-zero year in the history should be read as missing information, not as a data point.

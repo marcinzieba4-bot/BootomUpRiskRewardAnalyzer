@@ -244,3 +244,67 @@ One year only, incomplete: the 50 CHEAP dates of 2025 with a one-year return (to
 5. **2025's CHEAP cannot be judged yet.** It rests on FY2017's $0.60 as the first year of the growth rate (`sens_cop_2022.py`), so even a good result would not support the arithmetic.
 
 The dates are one oil and gas price peak, its decline and the start of a recovery: two or three episodes, not 155 independent observations.
+
+# COP across 2008-2026 (HINDSIGHT)
+
+Computed on 2026-12-23 by `python3 retro/tools/all_years_summary.py COP` from the archived models and outcomes; nothing was rebuilt. Labels and
+hypotheses, **never inputs**. "The same call on every date" is the share of all scored dates on which that label would have been right: a label adds
+information only above it. "EPS of the history" compares the EPS a model uses with the yearly figures it holds. The 887 scored dates overlap heavily:
+they span about nine separate two-year periods, so small differences mean nothing.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 482 | 241 (50%) | 46% | +26.6% | -6.2 | 45% |
+| FAIR | 130 | 29 (22%) | 26% | +9.1% | -32.4 | 25% |
+| RICH | 275 | 154 (56%) | 54% | +21.6% | -12.7 | 37% |
+| All | 887 | 424 (48%) |  | +23.0% | -11.7 | 40% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 46.84-94.26 | 50/2/0 | -27.5% | -16.9 | 6 | 6 of 52 |
+| 2009 | 35.36-54.85 | 53/0/0 | +61.5% | +34.8 | 52 | 52 of 53 |
+| 2010 | 47.98-68.10 | 3/0/49 | +43.1% | +13.8 | 42 | 3 of 52 |
+| 2011 | 62.51-80.79 | 0/13/39 | +23.6% | -7.0 | 22 | 39 of 52 |
+| 2012 | 50.82-77.65 | 16/5/31 | +39.7% | -2.3 | 36 | 28 of 52 |
+| 2013 | 57.02-74.06 | 40/13/0 | +6.2% | -26.3 | 1 | 1 of 53 |
+| 2014 | 62.45-86.40 | 13/17/22 | -36.4% | -50.0 | 0 | 22 of 52 |
+| 2015 | 45.39-69.88 | 21/6/26 | -16.7% | -35.6 | 0 | 26 of 53 |
+| 2016 | 32.87-51.94 | 49/3/0 | +61.6% | +24.4 | 49 | 49 of 52 |
+| 2017 | 42.65-55.50 | 52/0/0 | +35.6% | +10.0 | 28 | 41 of 52 |
+| 2018 | 52.02-78.39 | 4/0/48 | -37.1% | -54.3 | 0 | 48 of 52 |
+| 2019 | 50.42-70.18 | 14/29/9 | +2.4% | -47.1 | 6 | 14 of 52 |
+| 2020 | 26.84-65.70 | 18/11/24 | +177.1% | +142.1 | 51 | 20 of 53 |
+| 2021 | 40.03-75.72 | 35/1/16 | +96.3% | +92.5 | 52 | 35 of 52 |
+| 2022 | 80.64-133.96 | 46/6/0 | +21.3% | -13.2 | 16 | 17 of 52 |
+| 2023 | 94.39-124.86 | 52/0/0 | -10.4% | -57.4 | 0 | 0 of 52 |
+| 2024 | 95.12-133.52 | 16/24/11 | +9.2% | -26.5 | 9 | 23 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 465 | +24.8% | -7.4 | 44% |
+| tier ACCUMULATE | 96 | -17.6% | -39.7 | 25% |
+| tier WATCHLIST | 97 | +24.0% | -19.0 | 24% |
+| tier AVOID | 229 | +26.4% | -8.2 | 44% |
+| price below the EPP floor | 255 | +42.2% | +12.2 | 62% |
+| price above the EPP floor | 632 | +14.4% | -17.7 | 31% |
+| CHEAP on the highest EPS of the history | 209 | +3.1% | -16.9 | 30% |
+| CHEAP on a lower EPS | 273 | +36.5% | +9.0 | 57% |
+| label holds in every robustness variant | 518 | +27.0% | -5.0 | 46% |
+| label changes in some variant | 369 | +10.3% | -23.6 | 31% |
+
+- **The labels added almost nothing.** CHEAP was right on 50% of its dates against 46% for calling every date CHEAP, RICH on 56% against 54%; FAIR
+  (22% against 26%) did worse.
+- **Whole years went one way whatever the label said.** 2016 (49 of 52) and 2018 (48 of 52) were right almost throughout; 2008 (6 of 52), 2013 (1 of
+  53) and 2023 (0 of 52) were CHEAP on most dates and wrong.
+- **The entry price ranked the returns best (Spearman -0.64), then the P/E percentile (-0.35), the EPP gap (-0.26) and Ratio B (-0.18); the adjusted
+  gap (+0.21) has the right sign.** The first three are right inside all seventeen years. The proxy composite (-0.18) has the wrong sign. Read the
+  year counts with care: the end prices of one year's dates overlap, so a lower entry price raises the return by arithmetic. The figure across all
+  dates is the harder test.
+- **Below the EPP floor 157 of 255 dates beat SPY, above it 196 of 632.** The floor worked in 2009 (48 of 51), 2016 (48 of 52), 2017 (37 of 45) and
+  2020 (17 of 17). It failed in 2008 (0 of 12), 2015 (0 of 18) and 2023 (0 of 48), each time as the company's earnings were turning down.
+- **CHEAP did worse on record earnings:** 30% of 209 dates beat SPY when the EPS in use was the highest of the history, 57% of 273 when it was lower.
+- **The tiers do not rank:** BUY and AVOID both beat SPY on 44% of their dates.
+- **The kind** is DURABLE to 2017-02-17 and CYCLICAL from the FY2016 10-K (2017-02-24). It changes the label only.
+- **Not scored yet:** 51 CHEAP dates from late December 2024 returned a median of +35.1% in one year and 39 beat SPY.
+- **Hypotheses, to test elsewhere and never to fold into COP's method:** (1) for a producer the floor is worth reading only once earnings have already
+  fallen; (2) CHEAP on a record year is a poor entry.

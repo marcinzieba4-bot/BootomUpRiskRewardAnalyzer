@@ -86750,6 +86750,11 @@ filings go in the session scratchpad, not the repo (every source's URL is in the
    other sheets, `forward_refs.py` also lists words copied from filings outside single quotes and dates the filings
    state themselves (notes due 2018, buybacks through 2009): review aids, not findings, and not yet reviewed there.
 10. **Commit and push**; report the judgement calls plainly.
+11. **Once a ticker's last range is scored,** close its `FINDINGS.md` with a section across all years. `python3 retro/tools/all_years_summary.py T`
+    prints the numbers (each label against the same call on every date, how each signal ranked the two-year return, years, tiers, EPP floor),
+    `--tables` the tables to paste, and `--check` proves the published tables still match the archive. It reads outcomes: hindsight only, never an
+    input. Its figures reproduce the hand-made MU section "Across 2008-2026". First used for FCX, LIN, PPG, ECL, BAS, SGO, CVX, PSX, COP, SLB, DVN
+    and WMB on 2026-12-23.
 
 Shell pitfall: write any text with a `$` in it (findings, README sections, notes) through a quoted heredoc (`<<'EOF'`)
 or a file, never an unquoted one. Unquoted, the shell expands `$0`, `$1`, ... inside it: the SCHW findings once lost
