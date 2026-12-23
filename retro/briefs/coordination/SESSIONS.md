@@ -11,3 +11,8 @@
 | PH | 2008-2009 | session_01XUZFMjeND9P69rzZqZ7k5x | 2026-12-23 21:55 | running |
 | TT | 2008-2009 | session_01XUZFMjLxhYzdDt13hprL4k | 2026-12-23 21:55 | running |
 | GEV | 2008-2026 | session_01XUZFMjt3Ur6LLHpe9a54CY | 2026-12-23 21:55 | running |
+
+## Decisions given to sessions
+
+- 2026-12-23, DE: the brief wrongly said a dollar net-income guide is not an EPS guide. The README rule holds (KMI, OKE, TRGP, VMC, IBE): midpoint over
+  the release's diluted shares is current-FY EPS. The other reading goes into the README section as a sensitivity.
