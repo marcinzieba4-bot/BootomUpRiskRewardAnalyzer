@@ -4944,7 +4944,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2017), and two segment recasts are vintages (`recast`). ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope (`theme_notes`). Next range: README, "KO 2014-2017", "Ready to extend".
 <!-- KO notes end -->
 <!-- KMB notes start -->
-  KMB (Kimberly-Clark Corporation, NYSE: KMB) covers 2008-01-04 to 2017-12-29 (522 weekly dates) in staging; the PG builder and engine with a
+  KMB (Kimberly-Clark Corporation, NYSE: KMB) covers 2008-01-04 to 2021-12-31 (731 weekly dates) in staging; the PG builder and engine with a
   calendar fiscal year. EPS is the company's adjusted figure (the 2005-2008 strategic cost reduction plan read as one dated one-off; 1997-1999
   excluding unusual items; 2000-2004 as reported from continuing operations, Neenah Paper out). Current-FY EPS is the latest range's midpoint;
   2009's ranges include the severance costs, as published. BASE is the fiscal year's organic sales range, else the latest quarter's net sales
@@ -4960,6 +4960,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   range from continuing operations is used from it. 2010-2012 keep the adjusted EPS with Health Care, as no filing prints them without it;
   2013 is $5.24 from then. The filings' statements of the spin-off are text (`spin_off_updates`). The 2017 table of causes prints whole points, so net sales
   growth is computed. ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope, each 10-K quoted. Every date is RICH.
+  2018-2021 (209 dates, `gen_kmb_2018.py`): the 8-K of 2018-02-22 recasting 2014-2017 is a vintage of its own (no class). EPS is $6.23, $6.61, $6.89 and
+  $7.74 for 2017-2020, the 2018 restructuring read as the fifth dated one-off (as reported in every year moves 139 classes). The outlook for 2020 was
+  withdrawn on 2020-04-22 (guide kind `withdrawn`): 13 dates stand on 2019's EPS and Q1 2020's organic growth. BEAR is -0.2%/yr, the Health Care seam of
+  2013 against 2012. EV and CRYPTO are out of scope. RICH on 177 dates, CHEAP on 19, FAIR on 13; 45 RICH dates carry the BUY tier.
 <!-- KMB notes end -->
 <!-- CL notes start -->
   CL (Colgate-Palmolive Company, NYSE: CL, CIK 21665), the hundred-and-twenty-seventh ticker, sits in `staging/retrospective/CL`: 105 weekly dates,

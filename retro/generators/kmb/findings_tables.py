@@ -28,7 +28,7 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     eps = eval(re.search(r'^EPS_LABEL\s+= (.+)$', m, re.M).group(1))
     now = float(re.search(r'^EPP_TODAY_EPS\s+= ([\d.]+)', m, re.M).group(1))
     fyl = re.match(r"(FY\d{4}E)", eps).group(1)
-    n = re.search(r"no EPS range for the year in scope, (FY\d\d)'s", eps)
+    n = re.search(r"(?:no EPS range for the year in scope|the year's EPS range is withdrawn \([^)]*\)), (FY\d\d)'s", eps)
     src = f"last full year, {n.group(1)}" if n else re.search(r"'s (adjusted EPS from continuing operations|adjusted EPS|EPS) \$", eps).group(1) + " guide"
     lq = re.search(r"LATEST\s+= \{'quarter': '(Q\d \d{4})'", m).group(1)
     h2, h3 = o["horizons"].get("2y"), o["horizons"].get("3y")
