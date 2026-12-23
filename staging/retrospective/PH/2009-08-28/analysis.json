@@ -1,0 +1,240 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PH",
+ "company": "Parker-Hannifin Corporation",
+ "as_of": "2009-08-28",
+ "price_date": "2009-08-28",
+ "price": 49.36,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals with Parker's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: a diversified manufacturer that no 10-K to date calls cyclical. The FY2009 10-K: 'Parker-Hannifin Corporation is a leading worldwide full-line diversified manufacturer of motion and control technologies and systems, including fluid power systems, electromechanical controls and related components'; its risk factors: 'The Company is subject to adverse changes in worldwide economic conditions and volatility in and tightening of the capital and credit markets'; no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "DURABLE: a diversified manufacturer that no 10-K to date calls cyclical. The FY2009 10-K: 'Parker-Hannifin Corporation is a leading worldwide full-line diversified manufacturer of motion and control technologies and systems, including fluid power systems, electromechanical controls and related components'; its risk factors: 'The Company is subject to adverse changes in worldwide economic conditions and volatility in and tightening of the capital and credit markets'; no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +199% to EPP floor; model-vs-market gap -2.33; conservative 2yr -53%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 16.5,
+  "epp_gap_pct": 199.2,
+  "epp_adj": -0.2,
+  "proxy_composite": 1.15,
+  "sca": -0.1,
+  "adj_composite": 0.85,
+  "market_composite": 3.18,
+  "adj_gap": -2.33,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -53.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.21,
+    "pe": 11.7,
+    "price": 2,
+    "desc": "EPS -62.2%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.66,
+    "pe": 14.3,
+    "price": 9,
+    "desc": "EPS -33.6%/yr (Q4 sales YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.62,
+    "pe": 20.7,
+    "price": 34,
+    "desc": "EPS +4.0%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.1,
+    "pe": 32.1,
+    "price": 132,
+    "desc": "EPS +65.3%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 199.2,
+   "adj_gap": -2.33,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 17.56,
+   "epp_gap_pct": 199.2,
+   "adj_gap": -1.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 199.2,
+   "adj_gap": -2.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 199.2,
+   "adj_gap": -2.3,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 199.2,
+   "adj_gap": -2.35,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 199.2,
+   "adj_gap": -2.03,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 135.0,
+   "adj_gap": -2.33,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 199.2,
+   "adj_gap": -2.26,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -53.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PH (retrospective, 2009-08-28) ✕ AVOID — Ratio B infx (95.9% downside to Bear $2 / +-31.1% upside to Bull $34) | Adj composite 0.85 vs market 3.18: gap -2.33 [OVERVALUED] | +199% above the EPP floor $16 (11x FY10E $1.50) | Conservative 2-yr case: -53.3% total (-26.6%/yr) | At 32.9x FY10E the 15% hurdle price $65 sits above the BULL case; Industrial North America sales -33.3% and Industrial International sales -42.6% in Q4 FY09, forward revenues -33.9% (Q4 FY09 sales growth (no total FY10 guide)); no theme in the registry is live for a diversified industrial on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PN20",
+   "published": "2009-08-27",
+   "filed": "accepted 2009-08-27 11:59 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2009 Form 10-K, exhibit 13 (accession 0001193125-09-182706)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312509182706/d10k.htm",
+   "supports": "the FY2009 history vintage: fiscal 2005-2009"
+  },
+  {
+   "id": "PN15",
+   "published": "2008-08-28",
+   "filed": "accepted 2008-08-28 11:31 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2008 Form 10-K, exhibit 13 (accession 0001193125-08-186353)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312508186353/d10k.htm",
+   "supports": "the FY2008 history vintage: fiscal 2004-2008; the dividend rate of $1.00 a year"
+  },
+  {
+   "id": "PN14",
+   "published": "2008-07-31",
+   "filed": "accepted 2008-07-31 08:31 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2008 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-08-162083)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312508162083/d8k.htm",
+   "supports": "the Q4 FY08 print, the FY2008 figures (EPS with and without the litigation reserve) and the first FY2009 EPS range"
+  },
+  {
+   "id": "PN10",
+   "published": "2007-08-29",
+   "filed": "accepted 2007-08-29 14:19 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2007 Form 10-K, exhibit 13 (accession 0001193125-07-191627)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312507191627/d10k.htm",
+   "supports": "the FY2007 history vintage: fiscal 2003-2007; EPS after the 3-for-2 split for fiscal 2005-2007; rule T's fiscal 2006 and 2007 changes"
+  },
+  {
+   "id": "PN8",
+   "published": "2006-09-06",
+   "filed": "accepted 2006-09-06 12:01 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2006 Form 10-K, exhibit 13 (accession 0001193125-06-185778)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312506185778/d10k.htm",
+   "supports": "fiscal 2002 as last reported; rule T's fiscal 2005 changes"
+  },
+  {
+   "id": "PN7",
+   "published": "2005-09-02",
+   "filed": "accepted 2005-09-02 13:03 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2005 Form 10-K, exhibit 13 (accession 0001193125-05-179715)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312505179715/d10k.htm",
+   "supports": "fiscal 2001 as last reported; rule T's fiscal 2004 changes"
+  },
+  {
+   "id": "PN6",
+   "published": "2004-09-03",
+   "filed": "accepted 2004-09-03 10:19 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2004 Form 10-K, exhibit 13 (accession 0001193125-04-151808)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312504151808/d10k.htm",
+   "supports": "fiscal 2000 as last reported; rule T's fiscal 2003 changes"
+  },
+  {
+   "id": "PN19",
+   "published": "2009-07-30",
+   "filed": "accepted 2009-07-30 09:19 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2009 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-09-159005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312509159005/d8k.htm",
+   "supports": "the Q4 FY09 print, the FY2009 figures and the first FY2010 EPS range"
+  },
+  {
+   "id": "PN18",
+   "published": "2009-04-16",
+   "filed": "accepted 2009-04-16 09:24 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q3 FY2009 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-09-080306)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312509080306/d8k.htm",
+   "supports": "the Q3 FY09 print and the lowered FY2009 EPS range"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-08-28",
+   "title": "Yahoo Finance daily prices, Parker-Hannifin Corporation common stock (NYSE: PH) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PH/history",
+   "supports": "close $49.36 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 1999-08-30 (days before 2007-10-02 adjusted for the 3-for-2 split)"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2067 after 2009 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}
