@@ -90946,7 +90946,7 @@ every source date of the range, 2022-01-01, 2022-11-30, 2023-08-08 and 2026-12-1
 
 <!-- end of VLO -->
 
-## MPC (Marathon Petroleum Corporation): the hundred-and-thirty-sixth ticker, in staging, from its 2011 spin-off, 2011-09-23 to 2017-12-29 (2008 to 2011-09-16: every date refused)
+## MPC (Marathon Petroleum Corporation): the hundred-and-thirty-sixth ticker, in staging, from its 2011 spin-off, 2011-09-23 to 2021-12-31 (2008 to 2011-09-16: every date refused)
 
 The MPC series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/MPC.json`, generated from the filings by `retro/generators/mpc/gen_mpc.py`), builder (`retro/build_mpc.py`, the PSX new-listing
@@ -91197,6 +91197,126 @@ and a new theme (EV and CRYPTO go live in 2020). A 2018-2021 batch starts with t
 generator that asserts this sheet. The Q4 2017 release is the first that can carry the tax law of December 2017: put 2017 through both one-off
 tests. Read the new revenue standard's effect on excise taxes, any segment recast and any merger on their own filings. With the FY2017 year the
 ten-year window starts at 2008, and with FY2018's the 2008-2009 fall that sets BEAR leaves it.
+
+The hindsight results are in `staging/retrospective/MPC/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### MPC 2018-2021: the 2017 tax law, Andeavor, adjusted EPS back from January 2020, the 2020 loss out of the history, Speedway sold, EV on the watch list
+
+209 weekly dates, 2018-01-05 to 2021-12-31, none refused, on the same fact sheet, builder, engine and method (r2), with the rule-T thresholds
+of the Form 10 and the S-4 frozen. Built on 2026-12-23 in a session that did not open the earlier outcomes, `SERIES.md` or `FINDINGS.md`, or
+any file of another ticker's facts. The 328 earlier models rebuild byte for byte. Every decision below applies an earlier rule, or is disclosed as
+a call, and was made before any outcome was computed.
+
+```bash
+python3 retro/tools/edgar.py fetch 1510295 <dir> --from 2011-01-01 --to 2021-12-31 \
+        --forms 10-12B 10-12B/A 8-K 8-K/A 10-K 10-K/A 10-Q S-4 S-4/A 424B3 S-3ASR
+python3 -I retro/generators/mpc/gen_mpc_1821.py --filings <dir>             # runs gen_mpc_1417.py, asserts its sheet by hash, then appends
+python3 -I retro/tools/verbatim.py <dir>/checklist_mpc_1821.json            # 285/285
+python3 retro/build_mpc.py --weekly 2018-01-01 2021-12-31                   # 209 dates
+python3 retro/build_mpc.py --gate-md                                        # GATE.md: 731 dates, 194 refused (all before 2011-09-23)
+python3 retro/generators/mpc/controls_mpc.py --from 2018-01-01 --to 2021-12-31 [--part k/4]     # 166 controls
+python3 retro/generators/mpc/sens_mpc_1821.py <scratch> [0,1,2,3]           # the sensitivity below (16 variants)
+python3 retro/tools/firewall.py 2022-01-01 MPC                              # and the 27 other cutoffs named below
+```
+
+**A full-data batch.** `www.sec.gov` served every document to `edgar.py`'s generic client name. Read by the session's model, with no delegated
+transcription: the sixteen earnings releases from Q4 2017 to Q3 2021, the FY2017-FY2020 10-Ks (Item 6, statements, segment note, risk factors),
+the 10-Qs (guides, dividends, repurchases), and the other 8-Ks and the Andeavor S-4 by item text and by search. Source ids `MPC44`-`MPC67`.
+
+- **Still no guide in numbers** of a year's revenue, EPS or margin. From Q1 2019 the releases give an outlook for the next quarter's throughputs, unit
+  costs and fuel volumes only. Five statements about the period ahead are shown only. The S-4's management forecasts were given to the bankers for
+  their opinions and are not a guide (the filing says the company does not make such figures public as a matter of course). The 8-K of 2020-04-22
+  gives ranges for one finished quarter: a statement about one quarter.
+- **2017 is GAAP, $6.70, and passes both one-off tests.** The Q4 2017 release puts the tax law's benefit at approximately $1.5 billion, $2.93 a share. That
+  is less than the year's income without it (about $2.0 billion), so the mirror test keeps the year. The release prints no EPS without it, so the
+  section's rule leaves it in, as it left in the per-share items of 2015 and 2016 (52 classes at $3.77: the EPS call that matters most).
+- **2018 is GAAP, $5.28, to 2020-01-29, then the company's $6.78.** The Q4 2018 release names costs of $1.50 a share and no adjusted figure. The Q4
+  2019 release publishes adjusted EPS for whole years again, the first since 2013's: **2019 $4.94** (GAAP $3.97) and 2018 $6.78. Its table names the
+  items: impairments, purchase accounting inventory effects, transaction costs, gains on joint ventures, a debt extinguishment, a tax credit.
+- **2020 is out as a loss on the company's own figure too:** $(3.44) adjusted, $(15.28) GAAP in the release and $(15.13) in the 10-K ($93 million more
+  tax benefit). So 2019's $4.94 stands from 2020-01-30 to the end of the range, and from 2021-02-03 the P/E window leaves out 2020's days
+  ("10-yr ex-FY20"). Counting 2020 at $4.94 instead moves no class. A later Q4 release or 10-K that restates 2020 to a profit would bring it back.
+- **Excise taxes leave revenues in 2018** (the new revenue standard, no restatement). The year-ago quarters of 2018 hold $1.8-2.0 billion of them each,
+  so growth is 14 to 16 points lower than on like figures; as reported, with the amount in each model (27 classes, cheaper without).
+- **Andeavor stays in the growth rates, as reported,** from Q4 2018 to Q3 2019, with a note in each model. The 240 million shares issued for it make
+  the ten-year share count rise: the net share change in BASE falls from +5.7% a year (2017) to +0.9% once 2019's average is in.
+- **Speedway is discontinued from the Q3 2020 release (2020-11-02), the first that recasts it.** From then on revenues and pre-tax income are those of
+  continuing operations in both quarters. The Q4 2020 release restates 2019's revenues ($111.1B from $123.9B) and the FY2020 10-K 2016-2018's, so
+  the revenue history has a seam at 2015-2016. EPS holds both parts throughout, as the company's adjusted figure does.
+- **Deals are text,** each from its first company filing: Andeavor agreed 2018-04-30 and closed 2018-10-02 (accepted 2018-10-01 17:18 ET); the Speedway
+  separation planned 2019-10-31, replaced by the sale agreed 2020-08-03 and closed 2021-05-17 (accepted 2021-05-14 16:43 ET). From that date
+  the models no longer describe a fuel retailer.
+- **Signals:** unchanged. The releases of Q2 and Q3 2021 print no Speedway volumes, so that signal reads n/r and scores BASE by the engine's own rule: the
+  builder writes None in the place of the figure in those 22 models, the only change to the engine's text. From Q1 2020 the
+  throughput line is the net one. Each year-ago quarter is as its own release shows it.
+- **Two revisions after a release add nothing:** the third quarter of 2020 with $132 million more tax benefit (8-K 2020-11-06) and the fourth with $93
+  million (8-K 2021-02-26); neither moves a pre-tax or adjusted figure. The FY2019 10-K prints $67 million less revenue than its release.
+- **Segments:** Retail takes Speedway's place with the FY2018 10-K (Andeavor's stores and direct dealers in it) and leaves with the FY2020 10-K. FY2020's
+  free cash flow, $(1.98)B, is that of continuing operations, the only one with its own capital spending line.
+- **Dividends:** $0.46 (Q4 2017 release), $0.53 (Q4 2018), $0.58 (Q4 2019), unchanged through 2021. Repurchases: $5 billion authorized 2018-04-30,
+  suspended in the Q1 2020 release, $7.1 billion authorized with the close of the Speedway sale.
+- **Release timing.** All sixteen came before the open. Three came on a Monday (2018-04-30, 2020-08-03, 2020-11-02), each week dated the next
+  trading day. The FY2019 10-K was accepted after the close of Friday 2020-02-28 and counts from 2020-03-02.
+- **Prices as traded** match the FY2017 10-K's quarterly highs and lows of 2016 and 2017 to the cent; later 10-Ks print no such table.
+- **Durability: CYCLICAL, risk 2,** on the same sentence in each 10-K.
+- **Themes, each read on the 10-Ks.** ENERGY_TRANSITION stays on the watch list. **EV joins it from 2020-01-03:** its scope names fuel retail, and each
+  10-K from FY2018 says demand "may decrease as a result of low carbon fuel standard programs or electric vehicle mandates". CRYPTO (2020-10-21), CLOUD
+  and STREAMING are out of scope. ECOMMERCE is still read as out of scope, a call. Company-acknowledged, no market read, text only.
+- **Names:** "Andeavor" joins the anachronism list from Tesoro's own filing of the name (2017-06-02). The clone is blobless, so other tickers' models
+  were not searched here.
+
+Controls and checks (before any outcome):
+- **Controls:** 166 of 166, each changing the first weekly date on or after its fact and none before. The 90 and 171 of the earlier ranges still pass.
+- **Leak scan:** 58,833 pairs, 12 hits, read and cleared: ten are a year's revenue from its Q4 release before the 10-K repeats it, two are trading-day
+  counts of the P/E window. `forward_refs.py`: 1, "by the end of 2022", quoted from the Q3 2021 release. `selftext.py`: 0 misses in 571 tokens.
+- **Read by eye:** a model of each vintage and of each deal's stages.
+- **`retro_tool run`:** passes on all 209 dates; 26 warnings, read as year-like numbers (trading-day counts, or dates inside quoted plans).
+- **Firewall:** 28 cutoffs pass, 0 refusals and 0 files changed in up to 537 models, no planted text: 2018-01-05, 2020-01-01, 01-03, 10-21, 10-23,
+  2022-01-01 and every publication day of the 24 sources. The block now also plants a plan that replaces every real deal.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 119, RICH 60, FAIR 30; tiers BUY 92, AVOID 53, ACCUMULATE 35, WATCHLIST 29.** 2018: 27 FAIR, 13 CHEAP, 12 RICH. 2019: CHEAP on all 52. 2020: 32
+  CHEAP, 18 RICH, 3 FAIR. 2021: 30 RICH, then 22 CHEAP. All eight robustness variants agree on 119 dates.
+- **The class follows revenue growth as reported, which is no forecast here.** BASE is +40% to +58%/yr in 2019 (Andeavor), -54%/yr after Q2 2020, and +144% and
+  +87%/yr after Q2 and Q3 2021, against the locked-down quarters of 2020: a BASE price near $300 on a $56 stock. The CHEAP dates of
+  2019 and of August to December 2021 rest on a purchase and on a rebound in fuel prices; read them with care.
+- **Class and tier part in late 2020 and 2021:** RICH with BUY or ACCUMULATE, because BULL stays at the ten-year EPS growth while BASE falls.
+- **The 2008-2009 fall leaves with FY2018, but the tail stays:** BEAR moves from -63.1% to -58.0%/yr, 2015 to 2016, still a price of $4 to $5.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| BASE on refinery throughput growth instead of revenue growth | 69 (66 richer, 3 cheaper) | 59 |
+| 2017 at $3.77, without the $2.93 tax benefit | 52 (45 richer, 7 cheaper) | 53 |
+| 2016's $2.21, the weakest later year, at 2015's $5.26 | 38 (richer) | 23 |
+| 2008-2010 left out of the EPS history | 34 (33 richer, 1 cheaper) | 41 |
+| GAAP EPS in every year | 31 (28 richer, 3 cheaper) | 23 |
+| no net share change in BASE | 31 (richer) | 19 |
+| 2018 and 2019 at GAAP | 30 (richer) | 21 |
+| 2018's growth on year-ago revenues without their excise taxes | 27 (cheaper) | 40 |
+| revenue growth held at Q1 2021's in Q2 and Q3 2021 | 22 (richer) | 22 |
+| revenue growth held at Q3 2018's through the Andeavor year | 19 (richer) | 46 |
+| 2016-2019 without Speedway's EPS from the FY2020 10-K on (own estimate) | 15 (richer) | 0 |
+| 2009 alone left out | 3 (cheaper) | 2 |
+| 2018 at $6.78 from its own release | 0 | 9 |
+| 2020 counted at 2019's $4.94 instead of left out | 0 | 0 |
+| every signal at its BEAR value | 100 (richer) | 0 |
+| every signal at its XBULL value | 24 (cheaper) | 0 |
+
+Judgement calls that could carry hindsight, beside the earlier lists, which stand:
+- revenue growth as BASE for a refiner (69 classes), with Andeavor (19) and the rebound of 2021 (22) in it as reported;
+- 2017 kept at GAAP with the tax benefit in it, though the release states its size a share (52);
+- the company's adjusted figures used again from 2020-01-29 (30), and growth measured across the change in excise taxes (27);
+- EPS with Speedway in it to the end of 2021, after the business was sold (15);
+- 2020 left out as a loss (0), the two tax revisions left to the 10-K (0), the S-4's forecasts not read as a guide;
+- the planned separation of Speedway carried as text, and EV on the watch list and not re-filed (text only).
+
+**Ready to extend.** The builder refuses dates after 2021-12-31, any split without its record, a distribution, an excluded year without its encoding,
+and a new theme (GENAI goes live on 2022-11-30, GLP1 on 2023-08-08). A 2022-2026 batch starts with the Q4 2021 release and the FY2021 10-K, appended by
+its own generator that asserts this sheet. Read there how the adjusted figure treats 2021's gain on the Speedway sale, whether 2020 is restated,
+and any change to the segments or to the volumes the releases print; the rebuilt EPS year replaces 2019's anchor. Build no `--weekly` range across the
+end of 2013: it writes 2014-01-03, which is not part of the series.
 
 The hindsight results are in `staging/retrospective/MPC/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
