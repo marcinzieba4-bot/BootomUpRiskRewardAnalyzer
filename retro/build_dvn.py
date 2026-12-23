@@ -23,7 +23,7 @@ built or scored):
   - a Q4 release comes about three weeks before its 10-K: its full year ('fy_actual') extends the vintage until the 10-K.
 The kind is DURABLE to the FY2008 10-K: none of those 10-Ks calls the business or its markets cyclical (the MU rule). No disruption theme in
 taxonomy_eras.json is live for an oil and gas producer in 2008-2013, so the builder refuses events, a change of name, a later split and
-a live theme other than OFFSHORE and CLOUD until an encoding is decided.
+a live theme without a reading until an encoding is decided.
 
 2010-2013 (retro/README.md, "DVN 2010-2013"; decided before any model of those years was built or scored): FY2009 and FY2012 are losses
 too, gaps like FY2008; the current-FY EPS is FY07's until the Q4 2010 print, then FY10's, then FY11's (all of 2013 included); from the
@@ -31,13 +31,18 @@ FY2009 10-K the kind is CYCLICAL, on the 10-K's own word for oil and gas prices;
 the live themes' registered scopes and what the 10-K says of cloud (the NEM and FCX reading); asset sales, joint ventures and pending
 deals are dated records ('deals'), text only, until a print reports them.
 
+2014-2017 (retro/README.md, "DVN 2014-2017"; decided before any model of those years was built or scored): FY2013, FY2015 and FY2016 are
+losses, gaps like the earlier ones; the current-FY EPS is FY11's until the Q4 2014 print, then FY14's. ECOMMERCE (2015-01-01) and STREAMING
+(2015-08-04) are read as out of scope, on what each 10-K says; ENERGY_TRANSITION (2015-12-12) goes on the watch list, on each 10-K's climate
+change section (the XOM and FANG rule), text and labels only. From Q1 2014 production is the releases' daily rate over the quarter's days.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
 
 Output goes to staging/retrospective/DVN until the series is added to the archive (--out archive/retrospective/DVN).
 
 Usage
-  python3 retro/build_dvn.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31
+  python3 retro/build_dvn.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31, 2014-01-01 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DVN/<AS_OF>
 """
 import argparse
@@ -123,6 +128,8 @@ def check_print(p):
             "pretax_margin_prior": round(m0 + 0.0, 2), "margin_bp": round((m - m0) * 100 + 0.0, 1), "eps_pct": g(p["eps_q_prior"], p["eps_q"])}
     for k, v in want.items():
         assert p[k] == v, (p["quarter"], k, p[k], v)
+    if "boe_d" in r:                      # from Q1 2014 the releases print production per day only: over the quarter's own days
+        assert (r["boe_mm"], r["boe_prior_mm"]) == (round(r["boe_d"] * r["days"] / 1000, 4), round(r["boe_d_prior"] * r["days_prior"] / 1000, 4)), p["quarter"]
     a = p.get("fy_actual")                # a Q4 print ahead of its 10-K: its full year
     if a:
         assert p["q"] == 4 and a["fy"] == p["fy"], (p["quarter"], "full-year actuals belong to a Q4 print")
@@ -209,7 +216,7 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_now = eps_hist[last_fy]
     between = list(range(last_fy + 1, cur_fy))
     gap_text = " (" + "; ".join(f"FY{y % 100:02d} excluded: a loss" for y in between) + ")" if between else ""
-    assert between in ([], [2008], [2008, 2009], [2012]), (as_of, "an excluded year needs its reason in the label")
+    assert between in ([], [2008], [2008, 2009], [2012], [2012, 2013], [2015], [2015, 2016]), (as_of, "an excluded year needs its reason in the label")
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} (GAAP) stands" + gap_text
     # ── forward revenue growth: no revenue guide in any filing, so the latest quarter's revenue growth (the UNP rule) ──
     fwd = [latest["sales_pct"]] * 2
@@ -282,13 +289,37 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  first; the bear needs prices to stop covering costs, debt and drilling.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
+    live_k = [k for _, k, _ in live]
+    assert live_k and live_k == ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"][:len(live_k)], \
+        (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
     why = h["why"]
     if len(live) > 1:                              # from CLOUD's 2012-10-30: every live theme with its registered scope (NEM and FCX 2010-2013)
         assert h.get("cloud_words"), (as_of, "CLOUD's reading states what the vintage's 10-K says of cloud")
-        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
-        why += ("; no disruption theme in the registry is live for an oil and gas producer on this date (of the live themes, "
-                f"{scopes}: none names an oil and gas producer, and {h['cloud_words']}), so the watch list is empty")
+        out_live = [x for x in live if x[1] != "ENERGY_TRANSITION"]
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(out_live))
+        words = ", ".join([h["cloud_words"]] + [h["theme_words"][k] for _, k, _ in out_live[2:]])   # each 10-K read for the themes live on AS_OF
+        if "ENERGY_TRANSITION" not in live_k:
+            why += ("; no disruption theme in the registry is live for an oil and gas producer on this date (of the live themes, "
+                    f"{scopes}: none names an oil and gas producer, and {words}), so the watch list is empty")
+        else:
+            why += f"; of the live disruption themes, {scopes}: none names an oil and gas producer, and {words}"
+    if "ENERGY_TRANSITION" in live_k:
+        # live from 2015-12-12 and scoped to oil, gas and coal reserves and refining; Devon's reserves are oil, gas and NGLs, and each 10-K's
+        # climate change section says demand for them could fall, so the theme goes on the watch list (the XOM and FANG rule:
+        # company-acknowledged, no market read; text and labels only, no factor pair)
+        et = retro_tool.load_taxonomy()["themes"]["ENERGY_TRANSITION"]
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        stage = "transition"
+        watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: Devon's own {h['cloud_words'].split()[1]} 10-K says '{h['transition_quote']}' The stock trades at "
+                             f"{close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated "
+                             "evidence shows the market pricing decarbonisation of Devon's oil and gas reserves specifically.")}]
+        sig_name = "Energy transition: oil, gas demand"
+        trigger = "Climate rules raise costs and cut demand"
+        theme_summary = "the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it"
+        why += (f"; ENERGY_TRANSITION is live (from {et['live_from']}, scoped to '{et['scope']}'): Devon's reserves are oil, gas and NGLs and its "
+                "10-K's climate change section puts the theme on the watch list, company-acknowledged, with no dated evidence that the market "
+                "prices it for Devon")
     cat4 = (f"(4) Volumes — production {latest['boe_pct']:+.1f}% in {latest['quarter']} against revenue {latest['sales_pct']:+.1f}%: "
             "the gap is oil and gas prices, derivatives and marketing")
 
