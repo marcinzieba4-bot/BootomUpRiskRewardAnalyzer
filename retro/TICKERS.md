@@ -5553,5 +5553,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   TT (in progress)
 <!-- TT notes end -->
 <!-- GEV notes start -->
-  GEV (in progress)
+  GEV (GE Vernova Inc., NYSE: GEV, CIK 1996810), the hundred-and-fifty-seventh ticker, has a gate and no models: all 990 weekly dates from
+  2008-01-04 to 2026-12-18 are refused under method r2, each with its reason in `staging/retrospective/GEV/GATE.md`. Regular-way trading began on
+  2024-04-02 (Yahoo's when-issued days from 2024-03-27 are not read). 2021-2023 are losses, on the company's adjusted net income too. FY2024
+  ($5.58) and FY2025 ($17.69) both fail the mirror of the AAPL FY2002 test: gains on business sales and an arbitration refund in 2024, the release of
+  the U.S. valuation allowance in 2025. No filing gives a full-year EPS without only those items, and a distorted year can leave the history only
+  while another usable year stays in it. FY2024 is the deciding call: kept, 100 dates from 2025-01-24 would pass the gate. The fact sheet holds only
+  what decides the gate; no print, guide or signal is transcribed, and the builder (`retro/build_gev.py`) stops at a date that passes. The firewall
+  is `retro/generators/gev/firewall_gev.py`, because the shared one needs a sheet with model fields. FY2026 has to pass both tests before a date can be
+  built; its first quarter holds a large gain on the Prolec GE purchase. See retro/README.md, "GEV".
 <!-- GEV notes end -->

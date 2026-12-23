@@ -6449,6 +6449,12 @@
     "note": "the Rush Creek wind project of Xcel Energy's later filings (XEL 2008-2009): the earliest file date in EDGAR full-text search results for filings under CIK 72903 (from 2001; 41 hits to 2026-12-11, all returned); an upper bound, so approx; no model of any ticker contains it"
    },
    {
+    "term": "GE Vernova",
+    "first_seen": "2022-07-26",
+    "approx": true,
+    "note": "General Electric's name for its energy businesses: the earliest file date in EDGAR full-text search results (from 2001; the 8-K and 10-Q of General Electric, CIK 40545, of that day); an upper bound, so approx; no fact sheet, builder or engine template of another ticker contains it"
+   },
+   {
     "term": "Marshall Fire",
     "first_seen": "2022-02-23",
     "approx": true,

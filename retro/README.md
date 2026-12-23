@@ -99741,9 +99741,119 @@ The hindsight results are in `staging/retrospective/CMG/FINDINGS.md`: hypotheses
 
 <!-- end of TT -->
 
-## GEV (GE Vernova Inc.): the hundred-and-fifty-seventh ticker, in staging, from its 2024 spin-off
+## GEV (GE Vernova Inc.): the hundred-and-fifty-seventh ticker, in staging, from its 2024 spin-off (2008-01-04 to 2026-12-18: every date refused)
 
-<!-- GEV section: in progress -->
+The GEV series has its own fact sheet (`retro/facts/GEV.json`, generated from the filings by `retro/generators/gev/gen_gev.py`) and its own
+builder (`retro/build_gev.py`), which is a gate: it decides whether method r2 can build a date. **No date can be built, so there is no model,
+no outcome and no `FINDINGS.md`.** `staging/retrospective/GEV/` holds only `GATE.md`, the reason for each date. The method is unchanged (r2).
+No other ticker's facts or outcomes and no 2026 analysis were used, and General Electric's price and EPS never stand in.
+
+```bash
+python3 retro/tools/edgar.py index 1996810 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1996810 <dir> --from 2024-01-01 --to 2026-12-18 \
+        --forms 10-12B 10-12B/A S-1 S-1/A 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/gev/gen_gev.py --filings <dir>                  # retro/facts/GEV.json and <dir>/checklist_gev.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_gev.json                 # 92/92
+python3 retro/build_gev.py --weekly 2008-01-01 2026-12-18                   # 990 dates, every one refused, nothing written
+python3 retro/build_gev.py --gate-md                                        # staging/retrospective/GEV/GATE.md
+python3 retro/generators/gev/controls_gev.py                                # 18 controls
+python3 retro/generators/gev/firewall_gev.py                                # 23 cutoffs
+python3 retro/generators/gev/sens_gev.py                                    # the readings below
+```
+
+### GEV 2008-2026: requested, no date can be built
+
+**The 990 weekly dates from 2008-01-04 to 2026-12-18 are refused:**
+
+| Dates | Number | Why |
+|---|---:|---|
+| 2008-01-04 to 2024-03-22 | 847 | no GEV share trades |
+| 2024-03-28 | 1 | a when-issued close only: not read (the CTVA, DOW, CEG and MPC rule) |
+| 2024-04-05 to 2025-01-17 | 42 | a regular-way close, but 2021-2023 are losses |
+| 2025-01-24 to 2026-12-18 | 100 | FY2024, and from 2026-01-30 FY2025 too, is positive but distorted by one-off benefits |
+
+- **Listing.** Yahoo's series starts on 2024-03-27 with when-issued trading. "On April 2, 2024, our common stock began regular-way trading on the
+  New York Stock Exchange" (S-1/A of 2024-05-06). No split, so the close is the price as traded.
+- **2021-2023 are losses:** $(633)M, $(2,736)M and $(438)M attributable to GE Vernova, and $(422)M, $(1,698)M and $(569)M on the company's
+  adjusted net income. The information statements print no historical per-share figure. The Q4 2024 release first gives 2023, $(1.60), and the FY2024
+  10-K 2022, $(10.00). The pro forma 2023 figure, $(1.98), is a loss too and is never used.
+- **FY2024 ($5.58) and FY2025 ($17.69) both fail the mirror of the AAPL FY2002 test** (listed one-off benefits larger than the income without them):
+
+  | $M | FY2024 | FY2025 |
+  |---|---:|---:|
+  | Net income attributable to GE Vernova | 1,552 | 4,884 |
+  | Listed benefits | 1,287 | 3,188 |
+  | of which | gains on business sales 1,024, arbitration refund 254, net separation benefit 9 | U.S. valuation allowance release 2,907 (the 10-K; the release says $2.9 billion), gains on business sales 281 |
+  | Income without them (r2's text) | 265 | 1,696 |
+  | Listed charges | restructuring 426 | restructuring 277, separation 180 |
+  | Net benefits against income without the items (the netted reading) | 861 against 691 | 2,731 against 2,153 |
+
+- **No published figure stands in.** The company gave an adjusted EPS once, for a quarter (Q1 2024, $(0.41)). No later release and neither 10-K gives
+  one. Adjusted EBITDA is not a per-share figure, and it also removes recurring items. Nothing is derived (the UNH 2017 and ABNB 2023 rule).
+- **Excluding a year needs another usable year.** The NKE FY2018 rule lets a distorted latest year leave alone while the history keeps a good
+  one. Here nothing is left, so the date is refused (the CEG, CHTR, MRNA and VST reading).
+- **The first buildable date lies after 2026-12-18.** It needs a full year that passes both tests. The nine months of 2026 ($24.81) are not a year.
+
+**How close it is** (`sens_gev.py`; reported net income over net income without the items, distorted above 2.00; no outcome consulted):
+
+| Reading | FY2024 | FY2025 |
+|---|---:|---:|
+| benefits only, before tax (r2's text) | 5.86 | 2.88 |
+| the largest item alone (the $964M gain on the sale to EDF; the allowance) | 2.64 | 2.47 |
+| net of the charges, before tax | 2.25 | 2.27 |
+| net, the taxable items taxed at 25%, charges relieved | 2.33 | 2.32 |
+| net, benefits taxed at 25%, no relief on the charges | 2.01 | 2.20 |
+| net, every item taxed at 21%, the sale to EDF included | 1.78 | not run |
+
+The last row is the only one that would keep FY2024. It contradicts the filings, which give that gain "an insignificant tax impact" (the Q2 2024
+10-Q, public before the year's release, and the FY2024 10-K).
+
+The arithmetic for FY2024. Benefits only: 1,024 + 254 + 9 = 1,287, and 1,552 - 1,287 = 265. Net: 1,287 - 426 = 861, and 1,552 - 861 = 691. The near
+case taxes the other benefits (323) at 25% and gives the charges no relief: 964 + 242 - 426 = 780, and 1,552 - 780 = 772, so it still fails by $8M.
+
+**What other readings would admit** (`build_gev.py --reading`, nothing written):
+
+| Reading | Dates that pass the gate |
+|---|---:|
+| the rule | 0 |
+| FY2024 kept | 100 (2025-01-24 to 2026-12-18) |
+| FY2025 kept alone | 47 (from 2026-01-30) |
+| a trailing-twelve-month EPS counted as a year, untested for one-offs | 75 (from 2025-04-25) |
+| the pro forma EPS | 0 |
+
+**No guide could set the current year's EPS.** The guides in the releases are for revenue, adjusted EBITDA margin, free cash flow and the segments. No
+release, 10-Q or 10-K read guides net income or EPS in numbers (searched; a GAAP net income guide would count under the KMI and OKE rule). So if
+FY2024 were kept, its $5.58 would stand as the current year's EPS on all 100 dates (the rollover rule), while FY2025 stays out by its own test.
+
+No classes can be given for these: they would need models, and no print, guide, dividend, signal or engine was prepared for dates the rules refuse
+(the CEG 2008-2023 stop). The builder stops with an error at a date that passes.
+
+**A full-data batch.** SEC served every document to `edgar.py`'s generic client name on 2026-12-23 (the owner's email was not used). Read: the
+three versions of the information statement, the S-1/A for the listing sentence, the eleven earnings releases, the Q2 2024 10-Q's tax note, both
+10-Ks, and the other 8-Ks by search. The March 2024 S-1 repeats the same three years and is no vintage. Source ids `GV1`-`GV19`, dated by EDGAR's
+acceptance time: the FY2025 10-K came after the close of 2026-01-29, so it counts from 2026-01-30. The orders, backlog, margins and guides that
+the releases also print are not transcribed, as no model would read them.
+
+Checks (no model exists, so `retro_tool.py run`, outcomes and the leak scan have nothing to process):
+- **Verbatim** 92 of 92. **Forward references** 0 in 40 dated facts. **Self-text** 0 misses in 85 tokens.
+- **Controls** 18 of 18: a usable year planted in each vintage and Q4 release, each interim and the listing date each change exactly the dates that
+  read them. The Q4 2025 release is vacuous: its 10-K came in the same week.
+- **Firewall** 23 of 23 cutoffs (every source date and six others): planted later facts, the later real facts removed and later prices times ten
+  change no earlier refusal. At 2025-01-22 and 2026-12-19 no date follows the plant, so the control is empty there.
+- **The shared `firewall.py` can't run GEV.** It reads a vintage's model fields before it reaches GEV's block, and this sheet has none. The same test
+  is therefore in `firewall_gev.py`, and the GEV blocks in the shared file stay empty until a model exists.
+- "GE Vernova" joins the anachronism list from 2022-07-26, the earliest hit in EDGAR's full-text search. No other ticker's fact sheet, builder or
+  template contains it.
+
+Judgement calls that could carry hindsight, made by a builder who knows how the stock did:
+- **FY2024 read as distorted:** the call that decides 100 dates. Both readings of the test in use agree, and the netted one is the closer;
+- restructuring read as a listed one-off in the netted reading (read as recurring, FY2024 fails by more);
+- quarters and trailing twelve months not read as a year (75 dates), as for CEG and CTVA;
+- stopping at the gate rather than preparing prints and signals that no model would use.
+
+**To extend.** Once a full year passes both tests, append it to the sheet, then transcribe the prints, guides and dividends, choose the signals and
+their rule-T thresholds from the filings public on the first date that passes, and add an engine. FY2026 has to be tested first: its first quarter
+holds "$4.5B pre-tax M&A net gains, primarily from Prolec GE" (the Q1 2026 release).
 
 <!-- end of GEV -->
 

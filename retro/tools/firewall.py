@@ -8484,40 +8484,6 @@ try:
     # <TT firewall block>
     # </TT firewall block>
     # <GEV firewall block>
-    if TICKER == "GEV":    # (retro/README.md, "GEV") no date is built, so the test is the gate's, in memory: a later 10-K vintage with a usable
-                           # year, a later Q4 release with one, a later interim, a later listing fact, and every GEV price from the cutoff on
-                           # times 10. Every weekly date before CUTOFF must keep its exact refusal, and the planted year must change the gate's
-                           # result on every weekly date after it
-        sys.path.insert(0, os.path.join(ROOT, "retro"))
-        import build_gev
-        with open(FACTS, encoding="utf-8") as fh:
-            f0 = json.load(fh)
-        f1 = copy.deepcopy(f0)
-        usable = {"issuer": "PLANTED", "start": "2099-01-01", "end": "2099-12-31", "months": 12, "revenue_m": 0.01, "net_income_m": 99.0,
-                  "net_income_basis": "PLANTED", "eps_diluted": 99.99, "diluted_shares_m": 1.0,
-                  "one_off_test": {"net_income_m": 99.0, "listed_benefits": {}, "listed_charges": {}, "benefits_m": 0, "charges_m": 0,
-                                   "distorted": False, "kept": True}}
-        f1["history_vintages"].append({"published": later, "source": "PLANTED", "kind": "10-K", "fy_label": "FY99", "periods": {"2099": usable}})
-        f1["prints"].append({"published": later, "source": "PLANTED", "quarter": "Q4 2098", "fy": 2098, "q": 4, "months": 12, "eps_q": 99.99,
-                             "eps_q_prior": -99.99, "ytd_eps_diluted": 99.99, "prior_ytd_eps_diluted": -99.99,
-                             "fy_actual": {"fy": 2098, "period": usable}})
-        for y in range(2024, 2028):      # and an interim of each year a refusal could name
-            f1["prints"].append({"published": later, "source": "PLANTED", "quarter": f"Q3 {y}", "fy": y, "q": 3, "months": 9, "eps_q": 99.99,
-                                 "eps_q_prior": -99.99, "ytd_eps_diluted": 99.99, "prior_ytd_eps_diluted": -99.99})
-        f1["listings"].append({"published": later, "source": "PLANTED", "kind": "PLANTED", "issuer": "PLANTED", "quote": "PLANTED"})
-        gevp, spx = build_gev.trading_days("GEV"), build_gev.trading_days("^GSPC")
-        gevx = {k: c * (10 if k >= cutoff else 1) for k, c in gevp.items()}
-        g = lambda d, x, px: build_gev.gate(d, x, {k: c for k, c in px.items() if k <= d})
-        before = build_gev.weekly_dates("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat(), spx)
-        after = build_gev.weekly_dates(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat(), spx)
-        gchanged = [d for d in before if g(d, f0, gevp) != g(d, f1, gevx)]
-        gplanted = [d for d in before if "PLANTED" in " ".join(g(d, f1, gevx))]
-        nxt = min([v["published"] for v in f0["history_vintages"] if v["published"] > later] + ["9999-12-31"])
-        after = [d for d in after if d < nxt]
-        moved = [d for d in after if g(d, f0, gevp) != g(d, f1, gevx)]
-        print(f"{len(before)} weekly dates before {cutoff}: {len(gchanged)} refusals changed, {len(gplanted)} name a planted fact; "
-              f"control: {len(moved)} of {len(after)} dates after {later} changed; {len(dates)} models before the cutoff")
-        sys.exit(1 if gchanged or gplanted or dates or len(moved) != len(after) else 0)
     # </GEV firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:
