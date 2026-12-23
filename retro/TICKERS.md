@@ -5151,7 +5151,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- SHEL notes end -->
 <!-- NOT notes start -->
   NOT (Novartis AG, NYSE: NVS, CIK 1114448; NOT is its Xetra symbol, the series key only), the hundred-and-thirty-ninth ticker, sits in
-  `staging/retrospective/NOT` (2008-01-04 to 2009-12-31): 105 weekly dates, none refused. The US line in dollars, one ADS to one share; the ADS split
+  `staging/retrospective/NOT` (2008-01-04 to 2013-12-31): 314 weekly dates, none refused. The US line in dollars, one ADS to one share; the ADS split
   of 2000-05-11 has its `splits` record, the 2001 split of the Swiss share changed the ratio only, and Yahoo's later factor is undone. AZN machinery
   (`build_not.py`, `not_engine.py.tmpl`, `retro/generators/not/`). EPS is diluted IFRS EPS of continuing operations (2006 $2.88, 2007 $2.80, 2008 $3.56);
   adjusted or core EPS also removes recurring amortization and is shown only. No EPS figure or sales growth is guided in numbers, so the last full
@@ -5159,6 +5159,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Releases count from their own dateline, not the later 6-K. DURABLE, no live theme; 41 later product names in the anachronism list. CHEAP 88, FAIR 12,
   RICH 5; a five-year P/E window moves 35 classes, the largest call. For the firewall, link `retro/.cache/NOT.json` to `NVS.json` first
   (retro/README.md, "NOT"). FINDINGS.md and outcome.json are hindsight.
+  2010-2013 (`gen_not_2010.py`, 209 dates; the counts above are 2008-2009's): EPS $3.69, $4.26, $3.78, $3.89 as reported, core EPS shown only. Sales "in line
+  with" the year before are a figure, 0% (2012, and 2013 to the Q1 release); other outlooks are words. Alcon (from 2010-08-25) stays in growth. The Q2-Q4 2011
+  releases print no regions: both signals "n/r", scored BASE. IAS 19 restates the 2012 quarters only. CLOUD out of scope. CHEAP 128, FAIR 1, RICH 80;
+  core EPS moves 44 classes, a five-year window 41.
 <!-- NOT notes end -->
 <!-- RHO notes start -->
   RHO (in progress)
