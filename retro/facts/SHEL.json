@@ -9,7 +9,26 @@
    "One Class A ADR represents two Class A ordinary shares of €0.07 each."
   ],
   "source": "RS6",
-  "price_checks": "16 annual and quarterly New York price ranges of the 20-Fs (1999-2001, 2004-2008) match Yahoo's highs, lows and year-end closes: 14 within a cent, the widest gap $0.05"
+  "price_checks": "16 annual and quarterly New York price ranges of the 20-Fs (1999-2001, 2004-2008) match Yahoo's highs, lows and year-end closes: 14 within a cent, the widest gap $0.05",
+  "quotes_2010_2013": [
+   {
+    "source": "RS33",
+    "quote": "One Class A ADR represents two Class A ordinary shares of €0.07 each"
+   },
+   {
+    "source": "RS44",
+    "quote": "One Class A ADS represents two Class A shares of €0.07 each"
+   },
+   {
+    "source": "RS53",
+    "quote": "Each Class A ADS represents two Class A shares of €0.07 each"
+   },
+   {
+    "source": "RS63",
+    "quote": "Each A ADS represents two A shares of €0.07 each"
+   }
+  ],
+  "price_checks_2010_2013": "15 annual and quarterly New York price ranges of the FY2010-FY2012 20-Fs (2009-2012) match Yahoo's highs, lows and year-end closes: 13 within a cent, the widest gap $0.03; one more differs: Q4 2011, high $74.05 at Yahoo (one day, 2011-10-27, close $73.73) against $73.50 in the 20-F; Yahoo's bar is kept"
  },
  "sources": {
   "RS1": {
@@ -214,6 +233,286 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012309054700/u07812exv99w2.htm",
    "filed": "2009-10-29 12:59 ET, during the session",
    "supports": "Q3 2009 and Q3 2008 production and oil products sales"
+  },
+  "RS31": {
+   "published": "2010-02-04",
+   "title": "Royal Dutch Shell Q4 2009 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012310008569/u08318e6vk.htm",
+   "filed": "2010-02-04 09:46 ET, during the session",
+   "supports": "Q4 2009 results, volumes, capital investment"
+  },
+  "RS32": {
+   "published": "2010-02-04",
+   "title": "Royal Dutch Shell Q4 2009 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901410000082/htm_4744.htm",
+   "filed": "2010-02-04 07:29 ET, before the open",
+   "supports": "the Q4 2009 interim dividend per share"
+  },
+  "RS34": {
+   "published": "2010-03-08",
+   "title": "Royal Dutch Shell, discussions to acquire Arrow Energy (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901410000166/htm_4831.htm",
+   "filed": "2010-03-08 10:15 ET, during the session",
+   "supports": "the first filing on Arrow Energy"
+  },
+  "RS33": {
+   "published": "2010-03-16",
+   "title": "Royal Dutch Shell FY2009 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012310024947/u07660e20vf.htm",
+   "filed": "2010-03-16 06:10 ET, before the open",
+   "supports": "FY2009 history vintage: five-year data, statements, revenue by segment, production, risk factors; the production outlook"
+  },
+  "RS35": {
+   "published": "2010-04-28",
+   "title": "Royal Dutch Shell Q1 2010 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012310039212/u08841e6vk.htm",
+   "filed": "2010-04-28 07:47 ET, before the open",
+   "supports": "Q1 2010 results, volumes, capital investment"
+  },
+  "RS36": {
+   "published": "2010-04-28",
+   "title": "Royal Dutch Shell Q1 2010 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901410000289/htm_4955.htm",
+   "filed": "2010-04-28 06:36 ET, before the open",
+   "supports": "the Q1 2010 interim dividend per share"
+  },
+  "RS37": {
+   "published": "2010-05-28",
+   "title": "Royal Dutch Shell, agreement to acquire East Resources (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901410000367/htm_5035.htm",
+   "filed": "2010-05-28 09:51 ET, during the session",
+   "supports": "the first filing on East Resources"
+  },
+  "RS38": {
+   "published": "2010-07-29",
+   "title": "Royal Dutch Shell Q2 2010 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012310069492/u09446e6vk.htm",
+   "filed": "2010-07-29 09:46 ET, during the session",
+   "supports": "Q2 2010 results, volumes, capital investment"
+  },
+  "RS39": {
+   "published": "2010-07-29",
+   "title": "Royal Dutch Shell Q2 2010 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901410000505/htm_5193.htm",
+   "filed": "2010-07-29 07:38 ET, before the open",
+   "supports": "the Q2 2010 interim dividend per share"
+  },
+  "RS40": {
+   "published": "2010-10-28",
+   "title": "Royal Dutch Shell Q3 2010 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012310097133/u10007e6vk.htm",
+   "filed": "2010-10-28 09:42 ET, during the session",
+   "supports": "Q3 2010 results, volumes, capital investment"
+  },
+  "RS41": {
+   "published": "2010-10-28",
+   "title": "Royal Dutch Shell Q3 2010 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901410000672/htm_5366.htm",
+   "filed": "2010-10-28 08:15 ET, before the open",
+   "supports": "the Q3 2010 interim dividend per share"
+  },
+  "RS42": {
+   "published": "2011-02-03",
+   "title": "Royal Dutch Shell Q4 2010 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012311008526/u10551e6vk.htm",
+   "filed": "2011-02-03 08:01 ET, before the open",
+   "supports": "Q4 2010 results, volumes, capital investment"
+  },
+  "RS43": {
+   "published": "2011-02-03",
+   "title": "Royal Dutch Shell Q4 2010 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901411000051/htm_5582.htm",
+   "filed": "2011-02-03 06:39 ET, before the open",
+   "supports": "the Q4 2010 interim dividend per share"
+  },
+  "RS44": {
+   "published": "2011-03-15",
+   "title": "Royal Dutch Shell FY2010 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012311025398/u09838e20vf.htm",
+   "filed": "2011-03-15 07:49 ET, before the open",
+   "supports": "FY2010 history vintage: five-year data, statements, revenue by segment, production, risk factors; the production outlook"
+  },
+  "RS45": {
+   "published": "2011-04-28",
+   "title": "Royal Dutch Shell Q1 2011 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012311040580/u11048exv99w2.htm",
+   "filed": "2011-04-28 08:55 ET, before the open",
+   "supports": "Q1 2011 results, volumes, capital investment"
+  },
+  "RS46": {
+   "published": "2011-04-28",
+   "title": "Royal Dutch Shell Q1 2011 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901411000238/htm_5773.htm",
+   "filed": "2011-04-28 07:22 ET, before the open",
+   "supports": "the Q1 2011 interim dividend per share"
+  },
+  "RS47": {
+   "published": "2011-07-28",
+   "title": "Royal Dutch Shell Q2 2011 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312511199717/dex992.htm",
+   "filed": "2011-07-28 06:28 ET, before the open",
+   "supports": "Q2 2011 results, volumes, capital investment"
+  },
+  "RS48": {
+   "published": "2011-07-28",
+   "title": "Royal Dutch Shell Q2 2011 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901411000483/htm_6026.htm",
+   "filed": "2011-07-28 06:20 ET, before the open",
+   "supports": "the Q2 2011 interim dividend per share"
+  },
+  "RS49": {
+   "published": "2011-10-27",
+   "title": "Royal Dutch Shell Q3 2011 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312511282948/d247331d6k.htm",
+   "filed": "2011-10-27 06:24 ET, before the open",
+   "supports": "Q3 2011 results, volumes, capital investment"
+  },
+  "RS50": {
+   "published": "2011-10-27",
+   "title": "Royal Dutch Shell Q3 2011 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901411000683/htm_6224.htm",
+   "filed": "2011-10-27 07:13 ET, before the open",
+   "supports": "the Q3 2011 interim dividend per share"
+  },
+  "RS51": {
+   "published": "2012-02-02",
+   "title": "Royal Dutch Shell Q4 2011 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312512036012/d295165d6k.htm",
+   "filed": "2012-02-02 11:41 ET, during the session",
+   "supports": "Q4 2011 results, volumes, capital investment"
+  },
+  "RS52": {
+   "published": "2012-02-02",
+   "title": "Royal Dutch Shell Q4 2011 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901412000079/htm_6512.htm",
+   "filed": "2012-02-02 08:43 ET, before the open",
+   "supports": "the Q4 2011 interim dividend per share"
+  },
+  "RS53": {
+   "published": "2012-03-15",
+   "title": "Royal Dutch Shell FY2011 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000095012312004791/u11387e20vf.htm",
+   "filed": "2012-03-15 06:13 ET, before the open",
+   "supports": "FY2011 history vintage: five-year data, statements, revenue by segment, production, risk factors; the production outlook"
+  },
+  "RS54": {
+   "published": "2012-04-26",
+   "title": "Royal Dutch Shell Q1 2012 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312512183678/d339674dex992.htm",
+   "filed": "2012-04-26 06:27 ET, before the open",
+   "supports": "Q1 2012 results, volumes, capital investment"
+  },
+  "RS55": {
+   "published": "2012-04-26",
+   "title": "Royal Dutch Shell Q1 2012 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901412000304/htm_6757.htm",
+   "filed": "2012-04-26 08:56 ET, before the open",
+   "supports": "the Q1 2012 interim dividend per share"
+  },
+  "RS56": {
+   "published": "2012-07-26",
+   "title": "Royal Dutch Shell Q2 2012 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312512315799/d386143d6k.htm",
+   "filed": "2012-07-26 08:44 ET, before the open",
+   "supports": "Q2 2012 results, volumes, capital investment"
+  },
+  "RS57": {
+   "published": "2012-07-26",
+   "title": "Royal Dutch Shell Q2 2012 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901412000459/htm_6916.htm",
+   "filed": "2012-07-26 06:55 ET, before the open",
+   "supports": "the Q2 2012 interim dividend per share"
+  },
+  "RS58": {
+   "published": "2012-09-12",
+   "title": "Royal Dutch Shell, acreage in Texas from Chesapeake Energy (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901412000553/htm_7014.htm",
+   "filed": "2012-09-12 09:06 ET, before the open",
+   "supports": "the first filing on the Permian acreage"
+  },
+  "RS59": {
+   "published": "2012-11-01",
+   "title": "Royal Dutch Shell Q3 2012 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312512445622/d430841dex992.htm",
+   "filed": "2012-11-01 10:51 ET, during the session",
+   "supports": "Q3 2012 results, volumes, capital investment"
+  },
+  "RS60": {
+   "published": "2012-11-01",
+   "title": "Royal Dutch Shell Q3 2012 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901412000682/htm_7151.htm",
+   "filed": "2012-11-01 07:26 ET, before the open",
+   "supports": "the Q3 2012 interim dividend per share"
+  },
+  "RS61": {
+   "published": "2013-01-31",
+   "title": "Royal Dutch Shell Q4 2012 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312513032050/d478760d6k.htm",
+   "filed": "2013-01-31 13:37 ET, during the session",
+   "supports": "Q4 2012 results, volumes, capital investment"
+  },
+  "RS62": {
+   "published": "2013-01-31",
+   "title": "Royal Dutch Shell Q4 2012 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901413000075/htm_7388.htm",
+   "filed": "2013-01-31 06:26 ET, before the open",
+   "supports": "the Q4 2012 interim dividend per share"
+  },
+  "RS64": {
+   "published": "2013-02-27",
+   "title": "Royal Dutch Shell, agreement to acquire part of Repsol's LNG portfolio (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901413000138/htm_7452.htm",
+   "filed": "2013-02-27 06:20 ET, before the open",
+   "supports": "the first filing on the Repsol LNG portfolio"
+  },
+  "RS63": {
+   "published": "2013-03-14",
+   "title": "Royal Dutch Shell FY2012 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312513106084/d449950d20f.htm",
+   "filed": "2013-03-14 06:30 ET, before the open",
+   "supports": "FY2012 history vintage: five-year data, statements, revenue by segment, production, risk factors; the production outlook"
+  },
+  "RS65": {
+   "published": "2013-05-02",
+   "title": "Royal Dutch Shell Q1 2013 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312513194956/d530398dex992.htm",
+   "filed": "2013-05-02 11:23 ET, during the session",
+   "supports": "Q1 2013 results, volumes, capital investment"
+  },
+  "RS66": {
+   "published": "2013-05-02",
+   "title": "Royal Dutch Shell Q1 2013 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901413000333/htm_7654.htm",
+   "filed": "2013-05-02 07:00 ET, before the open",
+   "supports": "the Q1 2013 interim dividend per share"
+  },
+  "RS67": {
+   "published": "2013-08-01",
+   "title": "Royal Dutch Shell Q2 2013 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312513314564/d577847d6k.htm",
+   "filed": "2013-08-01 12:41 ET, during the session",
+   "supports": "Q2 2013 results, volumes, capital investment"
+  },
+  "RS68": {
+   "published": "2013-08-01",
+   "title": "Royal Dutch Shell Q2 2013 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901413000537/htm_7884.htm",
+   "filed": "2013-08-01 09:52 ET, during the session",
+   "supports": "the Q2 2013 interim dividend per share"
+  },
+  "RS69": {
+   "published": "2013-10-31",
+   "title": "Royal Dutch Shell Q3 2013 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312513420129/d618778dex992.htm",
+   "filed": "2013-10-31 11:01 ET, during the session",
+   "supports": "Q3 2013 results, volumes, capital investment"
+  },
+  "RS70": {
+   "published": "2013-10-31",
+   "title": "Royal Dutch Shell Q3 2013 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901413000727/htm_8084.htm",
+   "filed": "2013-10-31 09:36 ET, during the session",
+   "supports": "the Q3 2013 interim dividend per share"
   }
  },
  "history_vintages": [
@@ -599,6 +898,500 @@
    "dividend_annual": 3.2,
    "dividend_note": "$0.40 per ordinary share, $0.80 per ADR for Q4 2008 (interim dividend announcement of the same day as the results)",
    "dividend_published": "2009-01-29"
+  },
+  {
+   "published": "2010-03-16",
+   "source": "RS33",
+   "sources": [
+    "RS33",
+    "RS20",
+    "RS6",
+    "RS5",
+    "RS4",
+    "RS2"
+   ],
+   "company": "Royal Dutch Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "RDS.A",
+   "fy_label": "FY09",
+   "kind": "DURABLE",
+   "why": "'Shell is one of the world’s largest independent oil and gas companies in terms of market capitalisation, operating cash flow and oil and gas production.'; 'Shell’s operating results and financial condition are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face significant competition in each of our businesses. While we try to differentiate our products, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns could lead to additional regulatory measures that may result in project delays and higher costs.' (its own FY2009 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings; no disruption theme is live for an oil and gas producer, so the climate wording stays here",
+   "fiscal_year_ends": {
+    "2009": "2009-12-31"
+   },
+   "eps_normalized": {
+    "2000": 3.7524,
+    "2001": 2.9,
+    "2002": 2.78,
+    "2003": 3.54,
+    "2004": 5.54,
+    "2005": 7.66,
+    "2006": 7.9,
+    "2007": 9.98,
+    "2008": 8.52,
+    "2009": 4.08
+   },
+   "eps_sources": {
+    "2000": "RS4",
+    "2001": "RS5",
+    "2002": "RS6",
+    "2003": "RS6",
+    "2004": "RS20",
+    "2005": "RS33",
+    "2006": "RS33",
+    "2007": "RS33",
+    "2008": "RS33",
+    "2009": "RS33"
+   },
+   "revenue_usd_b": {
+    "2000": 136.236,
+    "2001": 122.453,
+    "2002": 160.797,
+    "2003": 195.236,
+    "2004": 266.386,
+    "2005": 306.731,
+    "2006": 318.845,
+    "2007": 355.782,
+    "2008": 458.361,
+    "2009": 278.188
+   },
+   "revenue_sources": {
+    "2000": "RS4",
+    "2001": "RS5",
+    "2002": "RS6",
+    "2003": "RS6",
+    "2004": "RS20",
+    "2005": "RS33",
+    "2006": "RS33",
+    "2007": "RS33",
+    "2008": "RS33",
+    "2009": "RS33"
+   },
+   "diluted_shares_m": {
+    "2001": 3552.958,
+    "2002": 3439.206,
+    "2003": 3406.722,
+    "2004": 3388.198,
+    "2005": 3347.214,
+    "2006": 3219.989,
+    "2007": 3141.88,
+    "2008": 3085.745,
+    "2009": 3064.461
+   },
+   "shares_sources": {
+    "2001": "RS5",
+    "2002": "RS5",
+    "2003": "RS5",
+    "2004": "RS20",
+    "2005": "RS33",
+    "2006": "RS33",
+    "2007": "RS33",
+    "2008": "RS33",
+    "2009": "RS33"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 7.56,
+   "prev_fy_pretax_margin_note": "FY09 income before taxation $21,020M / revenue $278,188M (FY2009 20-F)",
+   "prev_fy_sales_growth": -39.3,
+   "prev_fy_production_pct": -3.3,
+   "prev_fy_production_note": "3,142 thousand boe a day available for sale vs 3,248, FY2009 20-F",
+   "tax_rate": 0.395,
+   "tax_note": "FY09 effective rate: taxation $8,302M / income before taxation $21,020M (FY2009 20-F)",
+   "fcf_b": -5.03,
+   "fcf_label": "FY09",
+   "fcf_note": "operating cash flow $21,488M less capital expenditure $26,516M",
+   "cash_return_text": "no share repurchases and $10,526M of dividends paid in FY09",
+   "business_line": "oil and gas exploration and production (Upstream), refining, marketing and chemicals (Downstream)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the Class A ADR (two ordinary shares; one Royal Dutch share before the 2005 unification), each year from the latest annual report that gives it: IFRS from 2004, US GAAP before; 2000 is 60% of the Group's income ($13,321M from continuing operations) over Royal Dutch's own diluted shares, as the filings give no dollar EPS on this basis; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs",
+   "groups": [
+    [
+     "Upstream",
+     27.996,
+     -39.1
+    ],
+    [
+     "Downstream",
+     250.104,
+     -39.3
+    ]
+   ],
+   "groups_basis": "FY09 revenue from third parties by segment (FY2009 20-F; corporate not shown)",
+   "dividend_annual": 3.36,
+   "dividend_note": "$0.42 per ordinary share, $0.84 per ADR for Q4 2009 (interim dividend announcement of the same day as the results)",
+   "dividend_published": "2010-02-04"
+  },
+  {
+   "published": "2011-03-15",
+   "source": "RS44",
+   "sources": [
+    "RS44",
+    "RS33",
+    "RS20",
+    "RS6",
+    "RS5"
+   ],
+   "company": "Royal Dutch Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "RDS.A",
+   "fy_label": "FY10",
+   "kind": "DURABLE",
+   "why": "'Shell is one of the world’s largest independent oil and gas companies in terms of market capitalisation, operating cash flow and oil and gas production.'; 'Our operating results and financial condition are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. While we seek to differentiate our products, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns could lead to additional regulatory measures that may result in project delays and higher costs.' (its own FY2010 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings; no disruption theme is live for an oil and gas producer, so the climate wording stays here",
+   "fiscal_year_ends": {
+    "2010": "2010-12-31"
+   },
+   "eps_normalized": {
+    "2001": 2.9,
+    "2002": 2.78,
+    "2003": 3.54,
+    "2004": 5.54,
+    "2005": 7.66,
+    "2006": 7.9,
+    "2007": 9.98,
+    "2008": 8.52,
+    "2009": 4.08,
+    "2010": 6.56
+   },
+   "eps_sources": {
+    "2001": "RS5",
+    "2002": "RS6",
+    "2003": "RS6",
+    "2004": "RS20",
+    "2005": "RS33",
+    "2006": "RS44",
+    "2007": "RS44",
+    "2008": "RS44",
+    "2009": "RS44",
+    "2010": "RS44"
+   },
+   "revenue_usd_b": {
+    "2001": 122.453,
+    "2002": 160.797,
+    "2003": 195.236,
+    "2004": 266.386,
+    "2005": 306.731,
+    "2006": 318.845,
+    "2007": 355.782,
+    "2008": 458.361,
+    "2009": 278.188,
+    "2010": 368.056
+   },
+   "revenue_sources": {
+    "2001": "RS5",
+    "2002": "RS6",
+    "2003": "RS6",
+    "2004": "RS20",
+    "2005": "RS33",
+    "2006": "RS44",
+    "2007": "RS44",
+    "2008": "RS44",
+    "2009": "RS44",
+    "2010": "RS44"
+   },
+   "diluted_shares_m": {
+    "2001": 3552.958,
+    "2002": 3439.206,
+    "2003": 3406.722,
+    "2004": 3388.198,
+    "2005": 3347.214,
+    "2006": 3219.989,
+    "2007": 3141.88,
+    "2008": 3085.745,
+    "2009": 3064.461,
+    "2010": 3069.65
+   },
+   "shares_sources": {
+    "2001": "RS5",
+    "2002": "RS5",
+    "2003": "RS5",
+    "2004": "RS20",
+    "2005": "RS33",
+    "2006": "RS44",
+    "2007": "RS44",
+    "2008": "RS44",
+    "2009": "RS44",
+    "2010": "RS44"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 9.6,
+   "prev_fy_pretax_margin_note": "FY10 income before taxation $35,344M / revenue $368,056M (FY2010 20-F)",
+   "prev_fy_sales_growth": 32.3,
+   "prev_fy_production_pct": 5.5,
+   "prev_fy_production_note": "3,314 thousand boe a day available for sale vs 3,142, FY2010 20-F",
+   "tax_rate": 0.4207,
+   "tax_note": "FY10 effective rate: taxation $14,870M / income before taxation $35,344M (FY2010 20-F)",
+   "fcf_b": 0.41,
+   "fcf_label": "FY10",
+   "fcf_note": "operating cash flow $27,350M less capital expenditure $26,940M",
+   "cash_return_text": "no share repurchases and $9,584M of dividends paid in FY10",
+   "business_line": "oil and gas exploration and production (Upstream), refining, marketing and chemicals (Downstream)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the Class A ADR (two ordinary shares; one Royal Dutch share before the 2005 unification), each year from the latest annual report that gives it: IFRS from 2004, US GAAP before; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs",
+   "groups": [
+    [
+     "Upstream",
+     32.395,
+     15.7
+    ],
+    [
+     "Downstream",
+     335.604,
+     34.2
+    ]
+   ],
+   "groups_basis": "FY10 revenue from third parties by segment (FY2010 20-F; corporate not shown)",
+   "dividend_annual": 3.36,
+   "dividend_note": "$0.42 per ordinary share, $0.84 per ADR for Q4 2010 (interim dividend announcement of the same day as the results)",
+   "dividend_published": "2011-02-03"
+  },
+  {
+   "published": "2012-03-15",
+   "source": "RS53",
+   "sources": [
+    "RS53",
+    "RS44",
+    "RS33",
+    "RS20",
+    "RS6",
+    "RS5"
+   ],
+   "company": "Royal Dutch Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "RDS.A",
+   "fy_label": "FY11",
+   "kind": "DURABLE",
+   "why": "'Shell is one of the world’s largest independent oil and gas companies in terms of market capitalisation, operating cash flow and oil and gas production.'; 'Our operating results and financial condition are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. While we seek to differentiate our products, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns could lead to additional regulatory measures that may result in project delays and higher costs.' (its own FY2011 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings; no disruption theme is live for an oil and gas producer, so the climate wording stays here",
+   "fiscal_year_ends": {
+    "2011": "2011-12-31"
+   },
+   "eps_normalized": {
+    "2002": 2.78,
+    "2003": 3.54,
+    "2004": 5.54,
+    "2005": 7.66,
+    "2006": 7.9,
+    "2007": 9.98,
+    "2008": 8.52,
+    "2009": 4.08,
+    "2010": 6.56,
+    "2011": 9.94
+   },
+   "eps_sources": {
+    "2002": "RS6",
+    "2003": "RS6",
+    "2004": "RS20",
+    "2005": "RS33",
+    "2006": "RS44",
+    "2007": "RS53",
+    "2008": "RS53",
+    "2009": "RS53",
+    "2010": "RS53",
+    "2011": "RS53"
+   },
+   "revenue_usd_b": {
+    "2002": 160.797,
+    "2003": 195.236,
+    "2004": 266.386,
+    "2005": 306.731,
+    "2006": 318.845,
+    "2007": 355.782,
+    "2008": 458.361,
+    "2009": 278.188,
+    "2010": 368.056,
+    "2011": 470.171
+   },
+   "revenue_sources": {
+    "2002": "RS6",
+    "2003": "RS6",
+    "2004": "RS20",
+    "2005": "RS33",
+    "2006": "RS44",
+    "2007": "RS53",
+    "2008": "RS53",
+    "2009": "RS53",
+    "2010": "RS53",
+    "2011": "RS53"
+   },
+   "diluted_shares_m": {
+    "2002": 3439.206,
+    "2003": 3406.722,
+    "2004": 3388.198,
+    "2005": 3347.214,
+    "2006": 3219.989,
+    "2007": 3141.88,
+    "2008": 3085.745,
+    "2009": 3064.461,
+    "2010": 3069.65,
+    "2011": 3110.828
+   },
+   "shares_sources": {
+    "2002": "RS5",
+    "2003": "RS5",
+    "2004": "RS20",
+    "2005": "RS33",
+    "2006": "RS44",
+    "2007": "RS53",
+    "2008": "RS53",
+    "2009": "RS53",
+    "2010": "RS53",
+    "2011": "RS53"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 11.84,
+   "prev_fy_pretax_margin_note": "FY11 income before taxation $55,660M / revenue $470,171M (FY2011 20-F)",
+   "prev_fy_sales_growth": 27.7,
+   "prev_fy_production_pct": -3.0,
+   "prev_fy_production_note": "3,215 thousand boe a day available for sale vs 3,314, FY2011 20-F",
+   "tax_rate": 0.4397,
+   "tax_note": "FY11 effective rate: taxation $24,475M / income before taxation $55,660M (FY2011 20-F)",
+   "fcf_b": 10.47,
+   "fcf_label": "FY11",
+   "fcf_note": "operating cash flow $36,771M less capital expenditure $26,301M",
+   "cash_return_text": "$1,106M of share repurchases and $6,877M of dividends paid in FY11",
+   "business_line": "oil and gas exploration and production (Upstream), refining, marketing and chemicals (Downstream)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the Class A ADR (two ordinary shares; one Royal Dutch share before the 2005 unification), each year from the latest annual report that gives it: IFRS from 2004, US GAAP before; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs",
+   "groups": [
+    [
+     "Upstream",
+     42.26,
+     30.5
+    ],
+    [
+     "Downstream",
+     427.864,
+     27.5
+    ]
+   ],
+   "groups_basis": "FY11 revenue from third parties by segment (FY2011 20-F; corporate not shown)",
+   "dividend_annual": 3.36,
+   "dividend_note": "$0.42 per ordinary share, $0.84 per ADR for Q4 2011 (interim dividend announcement of the same day as the results)",
+   "dividend_published": "2012-02-02"
+  },
+  {
+   "published": "2013-03-14",
+   "source": "RS63",
+   "sources": [
+    "RS63",
+    "RS53",
+    "RS44",
+    "RS33",
+    "RS20",
+    "RS6",
+    "RS5"
+   ],
+   "company": "Royal Dutch Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "RDS.A",
+   "fy_label": "FY12",
+   "kind": "DURABLE",
+   "why": "'Shell is one of the world’s largest independent oil and gas companies in terms of market capitalisation, operating cash flow and oil and gas production.'; 'We are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. While we seek to differentiate our products, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns could lead to additional regulatory measures that may result in project delays and higher costs.' (its own FY2012 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings; no disruption theme is live for an oil and gas producer, so the climate wording stays here",
+   "fiscal_year_ends": {
+    "2012": "2012-12-31"
+   },
+   "eps_normalized": {
+    "2003": 3.54,
+    "2004": 5.54,
+    "2005": 7.66,
+    "2006": 7.9,
+    "2007": 9.98,
+    "2008": 8.52,
+    "2009": 4.08,
+    "2010": 6.56,
+    "2011": 9.94,
+    "2012": 8.48
+   },
+   "eps_sources": {
+    "2003": "RS6",
+    "2004": "RS20",
+    "2005": "RS33",
+    "2006": "RS44",
+    "2007": "RS53",
+    "2008": "RS63",
+    "2009": "RS63",
+    "2010": "RS63",
+    "2011": "RS63",
+    "2012": "RS63"
+   },
+   "revenue_usd_b": {
+    "2003": 195.236,
+    "2004": 266.386,
+    "2005": 306.731,
+    "2006": 318.845,
+    "2007": 355.782,
+    "2008": 458.361,
+    "2009": 278.188,
+    "2010": 368.056,
+    "2011": 470.171,
+    "2012": 467.153
+   },
+   "revenue_sources": {
+    "2003": "RS6",
+    "2004": "RS20",
+    "2005": "RS33",
+    "2006": "RS44",
+    "2007": "RS53",
+    "2008": "RS63",
+    "2009": "RS63",
+    "2010": "RS63",
+    "2011": "RS63",
+    "2012": "RS63"
+   },
+   "diluted_shares_m": {
+    "2003": 3406.722,
+    "2004": 3388.198,
+    "2005": 3347.214,
+    "2006": 3219.989,
+    "2007": 3141.88,
+    "2008": 3085.745,
+    "2009": 3064.461,
+    "2010": 3069.65,
+    "2011": 3110.828,
+    "2012": 3133.92
+   },
+   "shares_sources": {
+    "2003": "RS5",
+    "2004": "RS20",
+    "2005": "RS33",
+    "2006": "RS44",
+    "2007": "RS53",
+    "2008": "RS63",
+    "2009": "RS63",
+    "2010": "RS63",
+    "2011": "RS63",
+    "2012": "RS63"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 10.76,
+   "prev_fy_pretax_margin_note": "FY12 income before taxation $50,289M / revenue $467,153M (FY2012 20-F)",
+   "prev_fy_sales_growth": -0.6,
+   "prev_fy_production_pct": 1.5,
+   "prev_fy_production_note": "3,262 thousand boe a day available for sale vs 3,215, FY2012 20-F",
+   "tax_rate": 0.4663,
+   "tax_note": "FY12 effective rate: taxation $23,449M / income before taxation $50,289M (FY2012 20-F)",
+   "fcf_b": 13.56,
+   "fcf_label": "FY12",
+   "fcf_note": "operating cash flow $46,140M less capital expenditure $32,576M",
+   "cash_return_text": "$1,492M of share repurchases and $7,390M of dividends paid in FY12",
+   "business_line": "oil and gas exploration and production (Upstream), refining, marketing and chemicals (Downstream)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the Class A ADR (two ordinary shares; one Royal Dutch share before the 2005 unification), each year from the latest annual report that gives it: IFRS from 2004, US GAAP before; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs",
+   "groups": [
+    [
+     "Upstream",
+     43.431,
+     2.8
+    ],
+    [
+     "Downstream",
+     423.638,
+     -1.0
+    ]
+   ],
+   "groups_basis": "FY12 revenue from third parties by segment (FY2012 20-F; corporate not shown)",
+   "dividend_annual": 3.44,
+   "dividend_note": "$0.43 per ordinary share, $0.86 per ADR for Q4 2012 (interim dividend announcement of the same day as the results)",
+   "dividend_published": "2013-01-31"
   }
  ],
  "prints": [
@@ -1044,6 +1837,724 @@
    "extra_sources": [
     "RS30"
    ]
+  },
+  {
+   "quarter": "Q4 2009",
+   "fy": 2009,
+   "q": 4,
+   "published": "2010-02-04",
+   "source": "RS31",
+   "release": "February 4",
+   "release_time": "announced February 4, 2010; 6-K accepted 09:46 ET, during the session",
+   "period_end": "2009-12-31",
+   "raw": {
+    "rev_m": 81075.0,
+    "rev_prior_m": 81073.0,
+    "pretax_m": 4874.0,
+    "pretax_prior_m": -470.0,
+    "oe_kbd": 3331.0,
+    "oe_prior_kbd": 3415.0,
+    "pps_kbd": 6296.0,
+    "pps_prior_kbd": 6400.0,
+    "chem_kt": 4835.0,
+    "chem_prior_kt": 4483.0
+   },
+   "sales_note": "revenue $81,075M vs $81,073M",
+   "pretax_margin_note": "income before taxation $4,874M vs -$470M",
+   "production_note": "Fourth quarter 2009 production was 3,331 thousand boe/d compared to 3,415 thousand boe/d a year ago.",
+   "eps_q": 0.64,
+   "eps_q_prior": -0.88,
+   "eps_note": "diluted EPS $0.32 vs -$0.44 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.19 vs $0.78 (basic), and identified items of -$1,597M in it",
+   "diluted_shares_m": 3066.0,
+   "cash_b": 9.719,
+   "cash_note": "cash and cash equivalents $9,719M",
+   "capex_note": "$8.8 billion",
+   "next_print": "Q1 2010 results (scheduled for April 28, 2010)",
+   "cash_return_text": "'Total dividends paid to shareholders during the fourth quarter 2009 were $2.6 billion.'",
+   "sales_b": 81.075,
+   "sales_pct": 0.0,
+   "pretax_margin": 6.01,
+   "pretax_margin_bp": 659.1,
+   "production_pct": -2.5,
+   "product_sales_pct": -1.6,
+   "chemical_sales_pct": 7.9,
+   "fy_actual": {
+    "fy": 2009,
+    "fy_label": "FY09",
+    "eps_normalized": 4.08,
+    "revenue_usd_b": 278.188,
+    "diluted_shares_m": 3064.45,
+    "normalization_note": "FY09 $4.08, twice the Q4 2009 release's diluted $2.04 per ordinary share",
+    "pretax_margin": 7.56,
+    "pretax_margin_note": "FY09 income before taxation $21,020M / revenue $278,188M (Q4 2009 release)",
+    "sales_growth": -39.3,
+    "production_pct": -3.0,
+    "production_note": "3,152 thousand boe a day vs 3,248, Q4 2009 release",
+    "tax_rate": 0.395,
+    "tax_note": "FY09 effective rate: taxation $8,302M / income before taxation $21,020M"
+   }
+  },
+  {
+   "quarter": "Q1 2010",
+   "fy": 2010,
+   "q": 1,
+   "published": "2010-04-28",
+   "source": "RS35",
+   "release": "April 28",
+   "release_time": "announced April 28, 2010; 6-K accepted 07:47 ET, before the open",
+   "period_end": "2010-03-31",
+   "raw": {
+    "rev_m": 86062.0,
+    "rev_prior_m": 58222.0,
+    "pretax_m": 9966.0,
+    "pretax_prior_m": 5734.0,
+    "oe_kbd": 3594.0,
+    "oe_prior_kbd": 3385.0,
+    "pps_kbd": 6163.0,
+    "pps_prior_kbd": 6029.0,
+    "chem_kt": 4769.0,
+    "chem_prior_kt": 4294.0
+   },
+   "sales_note": "revenue $86,062M vs $58,222M",
+   "pretax_margin_note": "income before taxation $9,966M vs $5,734M",
+   "production_note": "First quarter 2010 production was 3,594 thousand boe/d compared to 3,385 thousand boe/d a year ago.",
+   "eps_q": 1.78,
+   "eps_q_prior": 1.14,
+   "eps_note": "diluted EPS $0.89 vs $0.57 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.80 vs $0.54 (basic), and identified items of +$75M in it",
+   "diluted_shares_m": 3066.4,
+   "cash_b": 8.448,
+   "cash_note": "cash and cash equivalents $8,448M",
+   "capex_note": "$6.6 billion",
+   "next_print": "Q2 2010 results (scheduled for July 29, 2010)",
+   "cash_return_text": "'Total dividends paid to shareholders during the first quarter 2010 were $2.6 billion.'",
+   "sales_b": 86.062,
+   "sales_pct": 47.8,
+   "pretax_margin": 11.58,
+   "pretax_margin_bp": 173.2,
+   "production_pct": 6.2,
+   "product_sales_pct": 2.2,
+   "chemical_sales_pct": 11.1
+  },
+  {
+   "quarter": "Q2 2010",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-07-29",
+   "source": "RS38",
+   "release": "July 29",
+   "release_time": "announced July 29, 2010; 6-K accepted 09:46 ET, during the session",
+   "period_end": "2010-06-30",
+   "raw": {
+    "rev_m": 90568.0,
+    "rev_prior_m": 63882.0,
+    "pretax_m": 8732.0,
+    "pretax_prior_m": 5843.0,
+    "oe_kbd": 3110.0,
+    "oe_prior_kbd": 2949.0,
+    "pps_kbd": 6615.0,
+    "pps_prior_kbd": 6174.0,
+    "chem_kt": 5254.0,
+    "chem_prior_kt": 4459.0
+   },
+   "sales_note": "revenue $90,568M vs $63,882M",
+   "pretax_margin_note": "income before taxation $8,732M vs $5,843M",
+   "production_note": "Second quarter 2010 production was 3,110 thousand boe/d compared to 2,949 thousand boe/d a year ago.",
+   "eps_q": 1.44,
+   "eps_q_prior": 1.24,
+   "eps_note": "diluted EPS $0.72 vs $0.62 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.74 vs $0.38 (basic), and identified items of +$321M in it",
+   "diluted_shares_m": 3071.85,
+   "cash_b": 12.008,
+   "cash_note": "cash and cash equivalents $12,008M",
+   "capex_note": "$6.8 billion",
+   "next_print": "Q3 2010 results (scheduled for October 28, 2010)",
+   "cash_return_text": "'Total dividends paid to shareholders during the second quarter 2010 were $2.4 billion.'",
+   "sales_b": 90.568,
+   "sales_pct": 41.8,
+   "pretax_margin": 9.64,
+   "pretax_margin_bp": 49.5,
+   "production_pct": 5.5,
+   "product_sales_pct": 7.1,
+   "chemical_sales_pct": 17.8
+  },
+  {
+   "quarter": "Q3 2010",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-10-28",
+   "source": "RS40",
+   "release": "October 28",
+   "release_time": "announced October 28, 2010; 6-K accepted 09:42 ET, during the session",
+   "period_end": "2010-09-30",
+   "raw": {
+    "rev_m": 90712.0,
+    "rev_prior_m": 75009.0,
+    "pretax_m": 5385.0,
+    "pretax_prior_m": 4569.0,
+    "oe_kbd": 3058.0,
+    "oe_prior_kbd": 2917.0,
+    "pps_kbd": 6385.0,
+    "pps_prior_kbd": 6121.0,
+    "chem_kt": 5333.0,
+    "chem_prior_kt": 4723.0
+   },
+   "sales_note": "revenue $90,712M vs $75,009M",
+   "pretax_margin_note": "income before taxation $5,385M vs $4,569M",
+   "production_note": "Third quarter 2010 production was 3,058 thousand boe/d compared to 2,917 thousand boe/d a year ago.",
+   "eps_q": 1.12,
+   "eps_q_prior": 1.06,
+   "eps_note": "diluted EPS $0.56 vs $0.53 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.57 vs $0.49 (basic), and identified items of -$1,412M in it",
+   "diluted_shares_m": 3069.15,
+   "cash_b": 11.282,
+   "cash_note": "cash and cash equivalents $11,282M",
+   "capex_note": "$11.0 billion",
+   "next_print": "Q4 2010 results (scheduled for February 3, 2011)",
+   "cash_return_text": "'Total dividends paid to shareholders during the third quarter 2010 were $2.6 billion.'",
+   "sales_b": 90.712,
+   "sales_pct": 20.9,
+   "pretax_margin": 5.94,
+   "pretax_margin_bp": -15.5,
+   "production_pct": 4.8,
+   "product_sales_pct": 4.3,
+   "chemical_sales_pct": 12.9
+  },
+  {
+   "quarter": "Q4 2010",
+   "fy": 2010,
+   "q": 4,
+   "published": "2011-02-03",
+   "source": "RS42",
+   "release": "February 3",
+   "release_time": "announced February 3, 2011; 6-K accepted 08:01 ET, before the open",
+   "period_end": "2010-12-31",
+   "raw": {
+    "rev_m": 100714.0,
+    "rev_prior_m": 81075.0,
+    "pretax_m": 11261.0,
+    "pretax_prior_m": 4874.0,
+    "oe_kbd": 3496.0,
+    "oe_prior_kbd": 3320.0,
+    "pps_kbd": 6670.0,
+    "pps_prior_kbd": 6296.0,
+    "chem_kt": 5297.0,
+    "chem_prior_kt": 4835.0
+   },
+   "sales_note": "revenue $100,714M vs $81,075M",
+   "pretax_margin_note": "income before taxation $11,261M vs $4,874M",
+   "production_note": "Fourth quarter 2010 production was 3,496 thousand boe/d compared to 3,320 thousand boe/d a year ago.",
+   "eps_q": 2.2,
+   "eps_q_prior": 0.64,
+   "eps_note": "diluted EPS $1.10 vs $0.32 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.93 vs $0.19 (basic), and identified items of +$1,586M in it",
+   "diluted_shares_m": 3073.7,
+   "cash_b": 13.444,
+   "cash_note": "cash and cash equivalents $13,444M",
+   "capex_note": "$6.2 billion",
+   "next_print": "Q1 2011 results (scheduled for April 28, 2011)",
+   "cash_return_text": "'Total cash dividends paid to shareholders during the fourth quarter 2010 were $2.0 billion.'",
+   "sales_b": 100.714,
+   "sales_pct": 24.2,
+   "pretax_margin": 11.18,
+   "pretax_margin_bp": 516.9,
+   "production_pct": 5.3,
+   "product_sales_pct": 5.9,
+   "chemical_sales_pct": 9.6,
+   "fy_actual": {
+    "fy": 2010,
+    "fy_label": "FY10",
+    "eps_normalized": 6.56,
+    "revenue_usd_b": 368.056,
+    "diluted_shares_m": 3069.65,
+    "normalization_note": "FY10 $6.56, twice the Q4 2010 release's diluted $3.28 per ordinary share",
+    "pretax_margin": 9.6,
+    "pretax_margin_note": "FY10 income before taxation $35,344M / revenue $368,056M (Q4 2010 release)",
+    "sales_growth": 32.3,
+    "production_pct": 5.5,
+    "production_note": "3,314 thousand boe a day vs 3,142, Q4 2010 release",
+    "tax_rate": 0.4207,
+    "tax_note": "FY10 effective rate: taxation $14,870M / income before taxation $35,344M"
+   }
+  },
+  {
+   "quarter": "Q1 2011",
+   "fy": 2011,
+   "q": 1,
+   "published": "2011-04-28",
+   "source": "RS45",
+   "release": "April 28",
+   "release_time": "announced April 28, 2011; 6-K accepted 08:55 ET, before the open",
+   "period_end": "2011-03-31",
+   "raw": {
+    "rev_m": 109923.0,
+    "rev_prior_m": 86062.0,
+    "pretax_m": 16423.0,
+    "pretax_prior_m": 9966.0,
+    "oe_kbd": 3504.0,
+    "oe_prior_kbd": 3594.0,
+    "pps_kbd": 6167.0,
+    "pps_prior_kbd": 6163.0,
+    "chem_kt": 5010.0,
+    "chem_prior_kt": 4769.0
+   },
+   "sales_note": "revenue $109,923M vs $86,062M",
+   "pretax_margin_note": "income before taxation $16,423M vs $9,966M",
+   "production_note": "First quarter 2011 production was 3,504 thousand boe/d compared with 3,594 thousand boe/d a year ago.",
+   "eps_q": 2.84,
+   "eps_q_prior": 1.78,
+   "eps_note": "diluted EPS $1.42 vs $0.89 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $1.12 vs $0.80 (basic), and identified items of +$637M in it",
+   "diluted_shares_m": 3087.0,
+   "cash_b": 16.608,
+   "cash_note": "cash and cash equivalents $16,608M",
+   "capex_note": "$4.9 billion",
+   "next_print": "Q2 2011 results (scheduled for July 28, 2011)",
+   "cash_return_text": "'Total cash dividends paid to shareholders during the first quarter 2011 were $1.6 billion.'",
+   "sales_b": 109.923,
+   "sales_pct": 27.7,
+   "pretax_margin": 14.94,
+   "pretax_margin_bp": 336.0,
+   "production_pct": -2.5,
+   "product_sales_pct": 0.1,
+   "chemical_sales_pct": 5.1
+  },
+  {
+   "quarter": "Q2 2011",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-07-28",
+   "source": "RS47",
+   "release": "July 28",
+   "release_time": "announced July 28, 2011; 6-K accepted 06:28 ET, before the open",
+   "period_end": "2011-06-30",
+   "raw": {
+    "rev_m": 121261.0,
+    "rev_prior_m": 90568.0,
+    "pretax_m": 14894.0,
+    "pretax_prior_m": 8732.0,
+    "oe_kbd": 3046.0,
+    "oe_prior_kbd": 3110.0,
+    "pps_kbd": 6088.0,
+    "pps_prior_kbd": 6615.0,
+    "chem_kt": 4549.0,
+    "chem_prior_kt": 5254.0
+   },
+   "sales_note": "revenue $121,261M vs $90,568M",
+   "pretax_margin_note": "income before taxation $14,894M vs $8,732M",
+   "production_note": "Second quarter 2011 production was 3,046 thousand boe/d compared with 3,110 thousand boe/d a year ago.",
+   "eps_q": 2.78,
+   "eps_q_prior": 1.44,
+   "eps_note": "diluted EPS $1.39 vs $0.72 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $1.29 vs $0.74 (basic), and identified items of +$1,443M in it",
+   "diluted_shares_m": 3113.6,
+   "cash_b": 19.465,
+   "cash_note": "cash and cash equivalents $19,465M",
+   "capex_note": "$7.3 billion",
+   "next_print": "Q3 2011 results (scheduled for October 27, 2011)",
+   "cash_return_text": "'Total cash dividends paid to shareholders during the second quarter 2011 were $1.8 billion.'",
+   "sales_b": 121.261,
+   "sales_pct": 33.9,
+   "pretax_margin": 12.28,
+   "pretax_margin_bp": 264.1,
+   "production_pct": -2.1,
+   "product_sales_pct": -8.0,
+   "chemical_sales_pct": -13.4
+  },
+  {
+   "quarter": "Q3 2011",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-10-27",
+   "source": "RS49",
+   "release": "October 27",
+   "release_time": "announced October 27, 2011; 6-K accepted 06:24 ET, before the open",
+   "period_end": "2011-09-30",
+   "raw": {
+    "rev_m": 123412.0,
+    "rev_prior_m": 90712.0,
+    "pretax_m": 12538.0,
+    "pretax_prior_m": 5385.0,
+    "oe_kbd": 3012.0,
+    "oe_prior_kbd": 3058.0,
+    "pps_kbd": 6374.0,
+    "pps_prior_kbd": 6385.0,
+    "chem_kt": 4832.0,
+    "chem_prior_kt": 5333.0
+   },
+   "sales_note": "revenue $123,412M vs $90,712M",
+   "pretax_margin_note": "income before taxation $12,538M vs $5,385M",
+   "production_note": "Third quarter 2011 production was 3,012 thousand boe/d compared with 3,058 thousand boe/d a year ago.",
+   "eps_q": 2.24,
+   "eps_q_prior": 1.12,
+   "eps_note": "diluted EPS $1.12 vs $0.56 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $1.16 vs $0.57 (basic), and identified items of +$245M in it",
+   "diluted_shares_m": 3123.55,
+   "cash_b": 19.256,
+   "cash_note": "cash and cash equivalents $19,256M",
+   "capex_note": "$7.9 billion",
+   "next_print": "Q4 2011 results (scheduled for February 2, 2012)",
+   "cash_return_text": "'Total cash dividends paid to shareholders during the third quarter 2011 were $1.9 billion.' 'Some 25.3 million shares, equivalent to $0.8 billion, were bought back for cancellation during the quarter under our share buyback programme.'",
+   "sales_b": 123.412,
+   "sales_pct": 36.0,
+   "pretax_margin": 10.16,
+   "pretax_margin_bp": 422.3,
+   "production_pct": -1.5,
+   "product_sales_pct": -0.2,
+   "chemical_sales_pct": -9.4
+  },
+  {
+   "quarter": "Q4 2011",
+   "fy": 2011,
+   "q": 4,
+   "published": "2012-02-02",
+   "source": "RS51",
+   "release": "February 2",
+   "release_time": "announced February 2, 2012; 6-K accepted 11:41 ET, during the session",
+   "period_end": "2011-12-31",
+   "raw": {
+    "rev_m": 115575.0,
+    "rev_prior_m": 100714.0,
+    "pretax_m": 11805.0,
+    "pretax_prior_m": 11261.0,
+    "oe_kbd": 3305.0,
+    "oe_prior_kbd": 3496.0,
+    "pps_kbd": 6155.0,
+    "pps_prior_kbd": 6670.0,
+    "chem_kt": 4440.0,
+    "chem_prior_kt": 5297.0
+   },
+   "sales_note": "revenue $115,575M vs $100,714M",
+   "pretax_margin_note": "income before taxation $11,805M vs $11,261M",
+   "production_note": "Fourth quarter 2011 production was 3,305 thousand boe/d compared with 3,496 thousand boe/d a year ago.",
+   "eps_q": 2.08,
+   "eps_q_prior": 2.2,
+   "eps_note": "diluted EPS $1.04 vs $1.10 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $1.04 vs $0.93 (basic), and identified items of +$1,613M in it",
+   "diluted_shares_m": 3120.5,
+   "cash_b": 11.292,
+   "cash_note": "cash and cash equivalents $11,292M",
+   "capex_note": "Upstream $7,363M vs $522M, Downstream $2,362M vs $991M",
+   "next_print": "Q1 2012 results (scheduled for April 26, 2012)",
+   "cash_return_text": "'Total dividends distributed in the fourth quarter 2011 were $2.6 billion of which some $0.9 billion were settled by issuing some 27.3 million Class A shares under the scrip dividend programme for the third quarter 2011.' 'Some 9.1 million Class B shares, equivalent to $0.3 billion, were bought back for cancellation during the quarter under our share buyback programme.'",
+   "sales_b": 115.575,
+   "sales_pct": 14.8,
+   "pretax_margin": 10.21,
+   "pretax_margin_bp": -96.7,
+   "production_pct": -5.5,
+   "product_sales_pct": -7.7,
+   "chemical_sales_pct": -16.2,
+   "capex_name": "Net capital investment",
+   "fy_actual": {
+    "fy": 2011,
+    "fy_label": "FY11",
+    "eps_normalized": 9.94,
+    "revenue_usd_b": 470.171,
+    "diluted_shares_m": 3110.85,
+    "normalization_note": "FY11 $9.94, twice the Q4 2011 release's diluted $4.97 per ordinary share",
+    "pretax_margin": 11.84,
+    "pretax_margin_note": "FY11 income before taxation $55,660M / revenue $470,171M (Q4 2011 release)",
+    "sales_growth": 27.7,
+    "production_pct": -3.0,
+    "production_note": "3,215 thousand boe a day vs 3,314, Q4 2011 release",
+    "tax_rate": 0.4397,
+    "tax_note": "FY11 effective rate: taxation $24,475M / income before taxation $55,660M"
+   }
+  },
+  {
+   "quarter": "Q1 2012",
+   "fy": 2012,
+   "q": 1,
+   "published": "2012-04-26",
+   "source": "RS54",
+   "release": "April 26",
+   "release_time": "announced April 26, 2012; 6-K accepted 06:27 ET, before the open",
+   "period_end": "2012-03-31",
+   "raw": {
+    "rev_m": 119920.0,
+    "rev_prior_m": 109923.0,
+    "pretax_m": 15356.0,
+    "pretax_prior_m": 16423.0,
+    "oe_kbd": 3552.0,
+    "oe_prior_kbd": 3504.0,
+    "pps_kbd": 5960.0,
+    "pps_prior_kbd": 6167.0,
+    "chem_kt": 4679.0,
+    "chem_prior_kt": 5010.0
+   },
+   "sales_note": "revenue $119,920M vs $109,923M",
+   "pretax_margin_note": "income before taxation $15,356M vs $16,423M",
+   "production_note": "First quarter 2012 production was 3,552 thousand boe/d compared with 3,504 thousand boe/d a year ago.",
+   "eps_q": 2.8,
+   "eps_q_prior": 2.84,
+   "eps_note": "diluted EPS $1.40 vs $1.42 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $1.23 vs $1.12 (basic), and identified items of +$380M in it",
+   "diluted_shares_m": 3119.55,
+   "cash_b": 15.024,
+   "cash_note": "cash and cash equivalents $15,024M",
+   "capex_note": "$7.0 billion",
+   "next_print": "Q2 2012 results (scheduled for July 26, 2012)",
+   "cash_return_text": "'Total dividends distributed in the first quarter 2012 were $2.7 billion of which $1.0 billion were settled by issuing some 27.5 million Class A shares under the Scrip Dividend Programme for the fourth quarter 2011.'",
+   "sales_b": 119.92,
+   "sales_pct": 9.1,
+   "pretax_margin": 12.81,
+   "pretax_margin_bp": -213.5,
+   "production_pct": 1.4,
+   "product_sales_pct": -3.4,
+   "chemical_sales_pct": -6.6
+  },
+  {
+   "quarter": "Q2 2012",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-07-26",
+   "source": "RS56",
+   "release": "July 26",
+   "release_time": "announced July 26, 2012; 6-K accepted 08:44 ET, before the open",
+   "period_end": "2012-06-30",
+   "raw": {
+    "rev_m": 117068.0,
+    "rev_prior_m": 121261.0,
+    "pretax_m": 9942.0,
+    "pretax_prior_m": 14894.0,
+    "oe_kbd": 3103.0,
+    "oe_prior_kbd": 3046.0,
+    "pps_kbd": 6321.0,
+    "pps_prior_kbd": 6088.0,
+    "chem_kt": 4671.0,
+    "chem_prior_kt": 4549.0
+   },
+   "sales_note": "revenue $117,068M vs $121,261M",
+   "pretax_margin_note": "income before taxation $9,942M vs $14,894M",
+   "production_note": "Second quarter 2012 production was 3,103 thousand boe/d compared with 3,046 thousand boe/d a year ago.",
+   "eps_q": 1.3,
+   "eps_q_prior": 2.78,
+   "eps_note": "diluted EPS $0.65 vs $1.39 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.95 vs $1.29 (basic), and identified items of +$245M in it",
+   "diluted_shares_m": 3136.6,
+   "cash_b": 17.282,
+   "cash_note": "cash and cash equivalents $17,282M",
+   "capex_note": "$8.1 billion",
+   "next_print": "Q3 2012 results (scheduled for November 1, 2012)",
+   "cash_return_text": "'Total dividends distributed in the second quarter 2012 were $2.8 billion, of which some $0.6 billion were settled by issuing some 19.8 million Class A shares under the Scrip Dividend Programme for the first quarter 2012.' 'Some 26.5 million shares were bought back for cancellation during the quarter for a consideration of $0.9 billion.'",
+   "sales_b": 117.068,
+   "sales_pct": -3.5,
+   "pretax_margin": 8.49,
+   "pretax_margin_bp": -379.0,
+   "production_pct": 1.9,
+   "product_sales_pct": 3.8,
+   "chemical_sales_pct": 2.7
+  },
+  {
+   "quarter": "Q3 2012",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-11-01",
+   "source": "RS59",
+   "release": "November 1",
+   "release_time": "announced November 1, 2012; 6-K accepted 10:51 ET, during the session",
+   "period_end": "2012-09-30",
+   "raw": {
+    "rev_m": 112118.0,
+    "rev_prior_m": 123412.0,
+    "pretax_m": 12628.0,
+    "pretax_prior_m": 12538.0,
+    "oe_kbd": 2982.0,
+    "oe_prior_kbd": 3012.0,
+    "pps_kbd": 6290.0,
+    "pps_prior_kbd": 6374.0,
+    "chem_kt": 4699.0,
+    "chem_prior_kt": 4832.0
+   },
+   "sales_note": "revenue $112,118M vs $123,412M",
+   "pretax_margin_note": "income before taxation $12,628M vs $12,538M",
+   "production_note": "Third quarter 2012 production was 2,982 thousand boe/d compared with 3,012 thousand boe/d a year ago.",
+   "eps_q": 2.28,
+   "eps_q_prior": 2.24,
+   "eps_note": "diluted EPS $1.14 vs $1.12 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.98 vs $1.16 (basic), and identified items of -$432M in it",
+   "diluted_shares_m": 3136.95,
+   "cash_b": 18.839,
+   "cash_note": "cash and cash equivalents $18,839M",
+   "capex_note": "$8.8 billion",
+   "next_print": "Q4 2012 results (scheduled for January 31, 2013)",
+   "cash_return_text": "'Total dividends distributed in the third quarter 2012 were $2.8 billion, of which some $0.8 billion were settled by issuing some 22.3 million Class A shares under the Scrip Dividend Programme for the second quarter 2012.' '4.3 million shares were bought back for cancellation for a consideration of some $0.1 billion.'",
+   "sales_b": 112.118,
+   "sales_pct": -9.2,
+   "pretax_margin": 11.26,
+   "pretax_margin_bp": 110.4,
+   "production_pct": -1.0,
+   "product_sales_pct": -1.3,
+   "chemical_sales_pct": -2.8
+  },
+  {
+   "quarter": "Q4 2012",
+   "fy": 2012,
+   "q": 4,
+   "published": "2013-01-31",
+   "source": "RS61",
+   "release": "January 31",
+   "release_time": "announced January 31, 2013; 6-K accepted 13:37 ET, during the session",
+   "period_end": "2012-12-31",
+   "raw": {
+    "rev_m": 118047.0,
+    "rev_prior_m": 115575.0,
+    "pretax_m": 12363.0,
+    "pretax_prior_m": 11805.0,
+    "oe_kbd": 3414.0,
+    "oe_prior_kbd": 3305.0,
+    "pps_kbd": 6367.0,
+    "pps_prior_kbd": 6155.0,
+    "chem_kt": 4620.0,
+    "chem_prior_kt": 4440.0
+   },
+   "sales_note": "revenue $118,047M vs $115,575M",
+   "pretax_margin_note": "income before taxation $12,363M vs $11,805M",
+   "production_note": "Fourth quarter 2012 production was 3,414 thousand boe/d compared with 3,305 thousand boe/d a year ago, an increase of 3%.",
+   "eps_q": 2.12,
+   "eps_q_prior": 2.08,
+   "eps_note": "diluted EPS $1.06 vs $1.04 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $1.16 vs $1.04 (basic), and identified items of +$1,712M in it",
+   "diluted_shares_m": 3144.6,
+   "cash_b": 18.55,
+   "cash_note": "cash and cash equivalents $18,550M",
+   "capex_note": "Upstream $9,323M vs $7,363M, Downstream $1,471M vs $2,362M",
+   "next_print": "Q1 2013 results (scheduled for May 2, 2013)",
+   "cash_return_text": "'Total dividends distributed in the fourth quarter 2012 were $2.8 billion, of which some $1.1 billion were settled by issuing some 34.2 million Class A shares under the Scrip Dividend Programme for the third quarter 2012.' '13.0 million Class B shares were bought back for cancellation during the quarter for a consideration of $0.5 billion.'",
+   "sales_b": 118.047,
+   "sales_pct": 2.1,
+   "pretax_margin": 10.47,
+   "pretax_margin_bp": 25.9,
+   "production_pct": 3.3,
+   "product_sales_pct": 3.4,
+   "chemical_sales_pct": 4.1,
+   "capex_name": "Net capital investment",
+   "fy_actual": {
+    "fy": 2012,
+    "fy_label": "FY12",
+    "eps_normalized": 8.48,
+    "revenue_usd_b": 467.153,
+    "diluted_shares_m": 3133.9,
+    "normalization_note": "FY12 $8.48, twice the Q4 2012 release's diluted $4.24 per ordinary share",
+    "pretax_margin": 10.76,
+    "pretax_margin_note": "FY12 income before taxation $50,289M / revenue $467,153M (Q4 2012 release)",
+    "sales_growth": -0.6,
+    "production_pct": 1.5,
+    "production_note": "3,262 thousand boe a day vs 3,215, Q4 2012 release",
+    "tax_rate": 0.4663,
+    "tax_note": "FY12 effective rate: taxation $23,449M / income before taxation $50,289M"
+   }
+  },
+  {
+   "quarter": "Q1 2013",
+   "fy": 2013,
+   "q": 1,
+   "published": "2013-05-02",
+   "source": "RS65",
+   "release": "May 2",
+   "release_time": "announced May 2, 2013; 6-K accepted 11:23 ET, during the session",
+   "period_end": "2013-03-31",
+   "raw": {
+    "rev_m": 112810.0,
+    "rev_prior_m": 119920.0,
+    "pretax_m": 13298.0,
+    "pretax_prior_m": 15398.0,
+    "oe_kbd": 3559.0,
+    "oe_prior_kbd": 3552.0,
+    "pps_kbd": 6004.0,
+    "pps_prior_kbd": 5960.0,
+    "chem_kt": 4143.0,
+    "chem_prior_kt": 4679.0
+   },
+   "sales_note": "revenue $112,810M vs $119,920M",
+   "pretax_margin_note": "income before taxation $13,298M vs $15,398M",
+   "production_note": "First quarter 2013 production was 3,559 thousand boe/d compared with 3,552 thousand boe/d a year ago.",
+   "eps_q": 2.58,
+   "eps_q_prior": 2.8,
+   "eps_note": "diluted EPS $1.29 vs $1.40 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $1.26 vs $1.23 (basic), and identified items of +$431M in it",
+   "diluted_shares_m": 3156.85,
+   "cash_b": 17.614,
+   "cash_note": "cash and cash equivalents $17,614M",
+   "capex_note": "$8.8 billion",
+   "next_print": "Q2 2013 results (scheduled for August 1, 2013)",
+   "cash_return_text": "'Total dividends distributed in the first quarter 2013 were some $2.7 billion of which $0.8 billion were settled by issuing some 25.6 million A shares under the Scrip Dividend Programme for the fourth quarter 2012.' '16.1 million shares were bought back for cancellation for a consideration of some $0.5 billion.'",
+   "sales_b": 112.81,
+   "sales_pct": -5.9,
+   "pretax_margin": 11.79,
+   "pretax_margin_bp": -105.2,
+   "production_pct": 0.2,
+   "product_sales_pct": 0.7,
+   "chemical_sales_pct": -11.5
+  },
+  {
+   "quarter": "Q2 2013",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-08-01",
+   "source": "RS67",
+   "release": "August 1",
+   "release_time": "announced August 1, 2013; 6-K accepted 12:41 ET, during the session",
+   "period_end": "2013-06-30",
+   "raw": {
+    "rev_m": 112669.0,
+    "rev_prior_m": 117068.0,
+    "pretax_m": 5372.0,
+    "pretax_prior_m": 9984.0,
+    "oe_kbd": 3062.0,
+    "oe_prior_kbd": 3103.0,
+    "pps_kbd": 6212.0,
+    "pps_prior_kbd": 6321.0,
+    "chem_kt": 4211.0,
+    "chem_prior_kt": 4671.0
+   },
+   "sales_note": "revenue $112,669M vs $117,068M",
+   "pretax_margin_note": "income before taxation $5,372M vs $9,984M",
+   "production_note": "Second quarter 2013 production was 3,062 thousand boe/d compared with 3,103 thousand boe/d a year ago.",
+   "eps_q": 0.54,
+   "eps_q_prior": 1.32,
+   "eps_note": "diluted EPS $0.27 vs $0.66 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.38 vs $0.96 (basic), and identified items of -$2,206M in it",
+   "diluted_shares_m": 3158.45,
+   "cash_b": 12.54,
+   "cash_note": "cash and cash equivalents $12,540M",
+   "capex_note": "$11.3 billion",
+   "next_print": "Q3 2013 results (scheduled for October 31, 2013)",
+   "cash_return_text": "'Total dividends distributed in the second quarter 2013 were $2.8 billion of which $0.8 billion were settled by issuing some 23.6 million A shares under the Scrip Dividend Programme for the first quarter 2013.' '56.2 million shares were bought back for cancellation for a consideration of $1.9 billion.'",
+   "sales_b": 112.669,
+   "sales_pct": -3.8,
+   "pretax_margin": 4.77,
+   "pretax_margin_bp": -376.0,
+   "production_pct": -1.3,
+   "product_sales_pct": -1.7,
+   "chemical_sales_pct": -9.8
+  },
+  {
+   "quarter": "Q3 2013",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-10-31",
+   "source": "RS69",
+   "release": "October 31",
+   "release_time": "announced October 31, 2013; 6-K accepted 11:01 ET, during the session",
+   "period_end": "2013-09-30",
+   "raw": {
+    "rev_m": 116513.0,
+    "rev_prior_m": 112118.0,
+    "pretax_m": 8962.0,
+    "pretax_prior_m": 12683.0,
+    "oe_kbd": 2931.0,
+    "oe_prior_kbd": 2982.0,
+    "pps_kbd": 6398.0,
+    "pps_prior_kbd": 6290.0,
+    "chem_kt": 4620.0,
+    "chem_prior_kt": 4699.0
+   },
+   "sales_note": "revenue $116,513M vs $112,118M",
+   "pretax_margin_note": "income before taxation $8,962M vs $12,683M",
+   "production_note": "Third quarter 2013 production was 2,931 thousand boe/d compared with 2,982 thousand boe/d a year ago.",
+   "eps_q": 1.5,
+   "eps_q_prior": 2.28,
+   "eps_note": "diluted EPS $0.75 vs $1.14 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.68 vs $0.98 (basic), and identified items of -$209M in it",
+   "diluted_shares_m": 3136.25,
+   "cash_b": 14.278,
+   "cash_note": "cash and cash equivalents $14,278M",
+   "capex_note": "$9.7 billion",
+   "next_print": "Q4 2013 results (scheduled for January 30, 2014)",
+   "cash_return_text": "'Total dividends distributed in the third quarter 2013 were $2.8 billion, of which $1.2 billion were settled by issuing some 39.1 million A shares under the Scrip Dividend Programme for the second quarter 2013.' '45.5 million shares were bought back for cancellation for a consideration of $1.5 billion.'",
+   "sales_b": 116.513,
+   "sales_pct": 3.9,
+   "pretax_margin": 7.69,
+   "pretax_margin_bp": -362.0,
+   "production_pct": -1.7,
+   "product_sales_pct": 1.7,
+   "chemical_sales_pct": -1.7
   }
  ],
  "guides": [
@@ -1070,6 +2581,38 @@
    "doc": "FY2008 20-F",
    "production_quote": "Oil and gas production in 2009 is expected to be broadly similar to, or slightly down on, 2008 levels.",
    "note": "words, no figure"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-03-16",
+   "source": "RS33",
+   "doc": "FY2009 20-F",
+   "production_quote": "Oil and gas production is expected to average 3.5 million boe/d in 2012, compared to 3.1 million boe/d in 2009, an increase of 11%, and with confidence of further growth to 2014.",
+   "note": "a level for a later year; the report gives no figure for the current one"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-03-15",
+   "source": "RS44",
+   "doc": "FY2010 20-F",
+   "production_quote": "Oil and gas production is expected to average 3.5 million boe/d in 2012, compared with 3.3 million boe/d in 2010.",
+   "note": "a level for a later year; the report gives no figure for the current one"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-03-15",
+   "source": "RS53",
+   "doc": "FY2011 20-F",
+   "production_quote": "In Upstream we have the potential to reach an average production of some 4.0 million boe/d in 2017-2018, compared with 3.2 million boe/d in 2011.",
+   "note": "a level for a later year; the report gives no figure for the current one"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-03-14",
+   "source": "RS63",
+   "doc": "FY2012 20-F",
+   "production_quote": "In Upstream we have the potential to reach an average production of some 4.0 million boe/d in 2017-2018, compared with 3.3 million boe/d in 2012.",
+   "note": "a level for a later year; the report gives no figure for the current one"
   }
  ],
  "dividends": [
@@ -1132,6 +2675,102 @@
    "source": "RS29",
    "quarterly": 0.84,
    "note": "$0.42 per ordinary share, $0.84 per ADR for Q3 2009 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2010-02-04",
+   "source": "RS32",
+   "quarterly": 0.84,
+   "note": "$0.42 per ordinary share, $0.84 per ADR for Q4 2009 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2010-04-28",
+   "source": "RS36",
+   "quarterly": 0.84,
+   "note": "$0.42 per ordinary share, $0.84 per ADR for Q1 2010 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2010-07-29",
+   "source": "RS39",
+   "quarterly": 0.84,
+   "note": "$0.42 per ordinary share, $0.84 per ADR for Q2 2010 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2010-10-28",
+   "source": "RS41",
+   "quarterly": 0.84,
+   "note": "$0.42 per ordinary share, $0.84 per ADR for Q3 2010 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2011-02-03",
+   "source": "RS43",
+   "quarterly": 0.84,
+   "note": "$0.42 per ordinary share, $0.84 per ADR for Q4 2010 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2011-04-28",
+   "source": "RS46",
+   "quarterly": 0.84,
+   "note": "$0.42 per ordinary share, $0.84 per ADR for Q1 2011 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2011-07-28",
+   "source": "RS48",
+   "quarterly": 0.84,
+   "note": "$0.42 per ordinary share, $0.84 per ADR for Q2 2011 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2011-10-27",
+   "source": "RS50",
+   "quarterly": 0.84,
+   "note": "$0.42 per ordinary share, $0.84 per ADR for Q3 2011 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2012-02-02",
+   "source": "RS52",
+   "quarterly": 0.84,
+   "note": "$0.42 per ordinary share, $0.84 per ADR for Q4 2011 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2012-04-26",
+   "source": "RS55",
+   "quarterly": 0.86,
+   "note": "$0.43 per ordinary share, $0.86 per ADR for Q1 2012 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2012-07-26",
+   "source": "RS57",
+   "quarterly": 0.86,
+   "note": "$0.43 per ordinary share, $0.86 per ADR for Q2 2012 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2012-11-01",
+   "source": "RS60",
+   "quarterly": 0.86,
+   "note": "$0.43 per ordinary share, $0.86 per ADR for Q3 2012 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2013-01-31",
+   "source": "RS62",
+   "quarterly": 0.86,
+   "note": "$0.43 per ordinary share, $0.86 per ADR for Q4 2012 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2013-05-02",
+   "source": "RS66",
+   "quarterly": 0.9,
+   "note": "$0.45 per ordinary share, $0.90 per ADR for Q1 2013 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2013-08-01",
+   "source": "RS68",
+   "quarterly": 0.9,
+   "note": "$0.45 per ordinary share, $0.90 per ADR for Q2 2013 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2013-10-31",
+   "source": "RS70",
+   "quarterly": 0.9,
+   "note": "$0.45 per ordinary share, $0.90 per ADR for Q3 2013 (interim dividend announcement of the same day as the results)"
   }
  ],
  "splits": [],
@@ -1442,5 +3081,166 @@
     "XBULL": 260
    }
   }
- }
+ },
+ "recast_comparatives": {
+  "note": "a release's year-ago column that differs from the year-ago release: [quarter, field, first reported, as compared]; each print keeps its own release's two columns",
+  "rows": [
+   [
+    "Q1 2010",
+    "oe_kbd",
+    3396.0,
+    3385.0
+   ],
+   [
+    "Q2 2010",
+    "oe_kbd",
+    2960.0,
+    2949.0
+   ],
+   [
+    "Q3 2010",
+    "oe_kbd",
+    2926.0,
+    2917.0
+   ],
+   [
+    "Q4 2010",
+    "oe_kbd",
+    3331.0,
+    3320.0
+   ],
+   [
+    "Q1 2013",
+    "pretax_m",
+    15356.0,
+    15398.0
+   ],
+   [
+    "Q2 2013",
+    "pretax_m",
+    9942.0,
+    9984.0
+   ],
+   [
+    "Q3 2013",
+    "pretax_m",
+    12628.0,
+    12683.0
+   ]
+  ]
+ },
+ "company_matters": [
+  {
+   "key": "Arrow Energy",
+   "published": "2010-03-08",
+   "source": "RS34",
+   "doc": "6-K of 2010-03-08",
+   "quote": "it is participating in discussions to acquire Arrow Energy Limited (Arrow), excluding its international assets."
+  },
+  {
+   "key": "Arrow Energy",
+   "published": "2010-03-16",
+   "source": "RS33",
+   "doc": "FY2009 20-F",
+   "quote": "This excludes any impact of the indicative offer to acquire Arrow Energy Limited."
+  },
+  {
+   "key": "Cosan joint venture",
+   "published": "2010-03-16",
+   "source": "RS33",
+   "doc": "FY2009 20-F",
+   "quote": "In early 2010 we announced our intention to form a $12 billion joint venture with Cosan in Brazil for the production, supply, distribution and retailing of ethanol-based transport fuels."
+  },
+  {
+   "key": "Arrow Energy",
+   "published": "2010-04-28",
+   "source": "RS35",
+   "doc": "Q1 2010 release",
+   "quote": "In Australia, Shell has entered into an agreement (Shell share 50%) with Arrow Energy Limited (Arrow) for the proposed acquisition, together with our partner PetroChina, of all of the shares in Arrow, representing a total consideration of some $3.2 billion."
+  },
+  {
+   "key": "East Resources",
+   "published": "2010-05-28",
+   "source": "RS37",
+   "doc": "6-K of 2010-05-28",
+   "quote": "Shell has agreed to acquire subsidiaries which own substantially all of the business of East Resources, Inc (“East Resources”) for a cash consideration of $4.7 billion"
+  },
+  {
+   "key": "Arrow Energy",
+   "published": "2010-10-28",
+   "source": "RS40",
+   "doc": "Q3 2010 release",
+   "quote": "Shell and PetroChina announced the successful completion of their joint acquisition of the Australian coal seam gas company, Arrow Energy Limited."
+  },
+  {
+   "key": "East Resources",
+   "published": "2010-10-28",
+   "source": "RS40",
+   "doc": "Q3 2010 release",
+   "quote": "Net capital investment for the quarter was $10.3 billion, including the business acquisition of East Resources, Inc. in the USA and the joint acquisition of Arrow Energy Limited in Australia."
+  },
+  {
+   "key": "East Resources",
+   "published": "2011-03-15",
+   "source": "RS44",
+   "doc": "FY2010 20-F",
+   "quote": "In the USA we acquired the majority of assets held by East Resources for a cash consideration of $4.5 billion."
+  },
+  {
+   "key": "Cosan joint venture",
+   "published": "2011-03-15",
+   "source": "RS44",
+   "doc": "FY2010 20-F",
+   "quote": "We also signed binding agreements with Cosan to form a marketing and biofuels joint venture in Brazil."
+  },
+  {
+   "key": "Cosan joint venture",
+   "published": "2011-07-28",
+   "source": "RS47",
+   "doc": "Q2 2011 release",
+   "quote": "In Brazil, Shell and Cosan launched a multi-billion dollar joint venture named Raízen (Shell interest 50%) for the production of ethanol, sugar and power, and the supply, distribution and retail of transportation fuels."
+  },
+  {
+   "key": "Permian acreage",
+   "published": "2012-09-12",
+   "source": "RS58",
+   "doc": "6-K of 2012-09-12",
+   "quote": "it acquired acreage in Texas from Chesapeake Energy in a further step to build a leading portfolio of shale assets rich in oil and natural gas liquids."
+  },
+  {
+   "key": "Permian acreage",
+   "published": "2012-11-01",
+   "source": "RS59",
+   "doc": "Q3 2012 release",
+   "quote": "In the United States, Shell agreed to acquire 618 thousand net acres (equivalent to some 2,500 square kilometres) in the Permian basin in West Texas from Chesapeake Energy for a consideration of some $1.9 billion."
+  },
+  {
+   "key": "LNG portfolio of Repsol",
+   "published": "2013-02-27",
+   "source": "RS64",
+   "doc": "6-K of 2013-02-27",
+   "quote": "today agreeing to acquire part of Repsol S.A’s (“Repsol”) LNG portfolio outside of North America, including supply positions in Peru and Trinidad & Tobago, for a cash consideration of $4.4 billion."
+  },
+  {
+   "key": "LNG portfolio of Repsol",
+   "published": "2013-03-14",
+   "source": "RS63",
+   "doc": "FY2012 20-F",
+   "quote": "In February 2013, we agreed to acquire part of Repsol S.A.’s LNG portfolio, subject to regulatory approval and other conditions precedent."
+  },
+  {
+   "key": "shale impairments",
+   "published": "2013-08-01",
+   "source": "RS67",
+   "doc": "Q2 2013 release",
+   "quote": "Upstream earnings included a net charge of $1,845 million, including impairments of $2,071 million, predominantly related to liquids-rich shales properties in North America, reflecting the latest insights from exploration and appraisal drilling results and production information."
+  },
+  {
+   "key": "LNG portfolio of Repsol",
+   "published": "2013-10-31",
+   "source": "RS69",
+   "doc": "Q3 2013 release",
+   "quote": "These estimates include some $10 billion of announced acquisitions, including the impact of the agreement to acquire part of Repsol’s LNG portfolio, our pre-emption for an additional interest in the BC-10 project and the entry into the Libra discovery, both in deepwater in Brazil."
+  }
+ ]
 }
