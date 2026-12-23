@@ -6631,6 +6631,9 @@ try:
         f["interim_updates"].append({"quarter": "PLANTED", "published": later, "source": last["source"], "quote": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         f["splits"].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "note": "PLANTED"})
+        v["cloud_words"] = "PLANTED"           # a later 10-K's words on cloud, and a later statement of every company matter (CVX 2010-2013)
+        for key in dict.fromkeys([m["key"] for m in f.get("company_matters", [])] + ["PLANTED"]):
+            f.setdefault("company_matters", []).append({"key": key, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
     if TICKER == "XOM":    # the excluded-year and restatement fields (XOM 2021-2023): a later vintage excluding a year, and the planted
                            # print's full-year actuals excluding its own year and restating every earlier one
         v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}

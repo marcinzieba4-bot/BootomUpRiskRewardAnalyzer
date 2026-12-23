@@ -1,0 +1,266 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CVX",
+ "company": "Chevron Corporation",
+ "as_of": "2012-02-24",
+ "price_date": "2012-02-24",
+ "price": 109.08,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Chevron 'manages its investments in subsidiaries and affiliates and provides administrative, financial, management and technology support to U.S. and international subsidiaries that engage in fully integrated petroleum operations, chemicals operations, mining operations, power generation and energy services'; 'Chevron is exposed to the effects of changing commodity prices' 'Chevron is primarily in a commodities business with a history of price volatility. The single largest variable that affects the company’s results of operations is the price of crude oil'; 'Strong competition exists in all sectors of the petroleum and petrochemical industries'; and among its risk factors 'Regulation of greenhouse gas emissions could increase Chevron’s operational costs and reduce demand for Chevron’s products' (its own FY2011 10-K): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here; shown only, no field: downstream restructuring: 'Total terminations under the programs are expected to be approximately 2,700 employees.' (FY2011 10-K); downstream disposals: 'On August 1, 2011, the company completed the sale of its 220,000-barrel-per-day Pembroke Refinery and its fuels marketing and aviation assets in the United Kingdom and Ireland.' (FY2011 10-K); Ecuador judgment: 'On January 3, 2012, an appellate panel in the provincial court affirmed the February 14, 2011 decision' (FY2011 10-K); Frade Field: 'In early November 2011, while drilling a development well in the deepwater Frade Field in Brazil, an unanticipated pressure spike caused oil to migrate from the well bore through a series of fissures to the sea floor, emitting approximately 2,400 barrels of oil.' (FY2011 10-K)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "Chevron 'manages its investments in subsidiaries and affiliates and provides administrative, financial, management and technology support to U.S. and international subsidiaries that engage in fully integrated petroleum operations, chemicals operations, mining operations, power generation and energy services'; 'Chevron is exposed to the effects of changing commodity prices' 'Chevron is primarily in a commodities business with a history of price volatility. The single largest variable that affects the company’s results of operations is the price of crude oil'; 'Strong competition exists in all sectors of the petroleum and petrochemical industries'; and among its risk factors 'Regulation of greenhouse gas emissions could increase Chevron’s operational costs and reduce demand for Chevron’s products' (its own FY2011 10-K): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here; shown only, no field: downstream restructuring: 'Total terminations under the programs are expected to be approximately 2,700 employees.' (FY2011 10-K); downstream disposals: 'On August 1, 2011, the company completed the sale of its 220,000-barrel-per-day Pembroke Refinery and its fuels marketing and aviation assets in the United Kingdom and Ireland.' (FY2011 10-K); Ecuador judgment: 'On January 3, 2012, an appellate panel in the provincial court affirmed the February 14, 2011 decision' (FY2011 10-K); Frade Field: 'In early November 2011, while drilling a development well in the deepwater Frade Field in Brazil, an unanticipated pressure spike caused oil to migrate from the well bore through a series of fissures to the sea floor, emitting approximately 2,400 barrels of oil.' (FY2011 10-K). cyclical (obsolescence risk 2/5); price fair; Ratio B 0.89x; +16% to EPP floor; model-vs-market gap -0.43; conservative 2yr +25%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.89,
+  "ratio_b_fmt": "0.89x",
+  "epp": 94.08,
+  "epp_gap_pct": 15.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.45,
+  "sca": 0.075,
+  "adj_composite": 1.525,
+  "market_composite": 1.95,
+  "adj_gap": -0.43,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 24.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.71,
+    "pe": 7.2,
+    "price": 20,
+    "desc": "EPS -55.1%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 16.76,
+    "pe": 8.6,
+    "price": 144,
+    "desc": "EPS +11.7%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 20.29,
+    "pe": 10.3,
+    "price": 209,
+    "desc": "EPS +22.9%/yr (FY02-FY11 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 39.2,
+    "pe": 14.7,
+    "price": 576,
+    "desc": "EPS +70.8%/yr (best 2-yr run FY02-FY11); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.89,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 24.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.47,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.39,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 24.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.84,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 24.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.96,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.48,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 24.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.89,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 24.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.89,
+   "epp_gap_pct": -18.8,
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 24.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.89,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 24.7,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "CVX (retrospective, 2012-02-24) ◎ ACCUMULATE — Ratio B 0.89x (81.7% downside to Bear $20 / +91.6% upside to Bull $209) | Adj composite 1.52 vs market 1.95: gap -0.43 [MODESTLY OVERVALUED] | +16% above the EPP floor $94 (7x FY12E $13.44) | Conservative 2-yr case: +24.7% total (+12.3%/yr) | At 8.1x FY12E the 15% hurdle price $144 sits between the BASE and BULL cases; oil-equivalent production -5.2% in Q4 2011, forward revenues +11% (no Q1 2012 revenue guide, Q4 2011 revenue as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "CV57",
+   "published": "2012-02-23",
+   "title": "Chevron FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095012312002976/f60351e10vk.htm",
+   "filed": "2012-02-23 13:51 ET, during the session",
+   "supports": "FY2011 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2012 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV46",
+   "published": "2011-02-24",
+   "title": "Chevron FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095012311017688/f56670e10vk.htm",
+   "filed": "2011-02-24 12:52 ET, during the session",
+   "supports": "FY2010 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2011 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV35",
+   "published": "2010-02-25",
+   "title": "Chevron FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095012310016846/f54086e10vk.htm",
+   "filed": "2010-02-25 12:56 ET, during the session",
+   "supports": "FY2009 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2010 production outlook; the company's words on the matters listed"
+  },
+  {
+   "id": "CV32",
+   "published": "2006-01-27",
+   "title": "Chevron Q4 2005 release (8-K of 2006-01-27, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013406001295/f16580exv99w1.htm",
+   "filed": "2006-01-27 09:00 ET, before the open",
+   "supports": "2004's net special-item gains, in dollars and per share"
+  },
+  {
+   "id": "CV24",
+   "published": "2009-02-26",
+   "title": "Chevron FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000089161809000054/f50714e10vk.htm",
+   "filed": "filed 2009-02-26 (EDGAR gives the filing date only)",
+   "supports": "FY2008 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2009 production outlook"
+  },
+  {
+   "id": "CV14",
+   "published": "2008-02-28",
+   "title": "Chevron FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013408003672/f37829e10vk.htm",
+   "filed": "2008-02-28 08:31 ET, before the open",
+   "supports": "FY2007 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2008 production outlook"
+  },
+  {
+   "id": "CV9",
+   "published": "2007-03-01",
+   "title": "Chevron FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095014907000074/f27542e10vk.htm",
+   "filed": "2007-02-28 17:24 ET, after the close",
+   "supports": "FY2006 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2007 production outlook"
+  },
+  {
+   "id": "CV8",
+   "published": "2006-03-01",
+   "title": "Chevron FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095014906000076/f16935e10vk.htm",
+   "filed": "2006-03-01 12:24 ET, during the session",
+   "supports": "2001 revenue; diluted shares; rule T"
+  },
+  {
+   "id": "CV7",
+   "published": "2005-03-03",
+   "title": "ChevronTexaco FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013405004137/f04196e10vk.htm",
+   "filed": "2005-03-03 08:36 ET, before the open",
+   "supports": "2000 revenue; diluted shares; rule T"
+  },
+  {
+   "id": "CV4",
+   "published": "2003-02-03",
+   "title": "ChevronTexaco Q4 2002 release (8-K of 2003-01-31, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095014903000197/f87323exv99w1.txt",
+   "filed": "2003-01-31 17:10 ET, after the close",
+   "supports": "2001 and 2002 operating earnings per share, excluding special items and merger effects"
+  },
+  {
+   "id": "CV56",
+   "published": "2012-01-27",
+   "title": "Chevron Q4 2011 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000119312512026250/d288046dex991.htm",
+   "filed": "2012-01-27 09:06 ET, before the open",
+   "supports": "Q4 2011 results, operating statistics, capital and exploratory expenditures"
+  },
+  {
+   "id": "CV6",
+   "published": "2004-07-29",
+   "title": "ChevronTexaco 8-K of 2004-07-29 (two-for-one stock split)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013404010822/f00628e8vk.htm",
+   "filed": "2004-07-29 11:32 ET, during the session",
+   "supports": "the two-for-one stock split announced on July 28, 2004"
+  },
+  {
+   "id": "C0",
+   "published": "2012-02-24",
+   "title": "Yahoo Finance daily prices, CVX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CVX/history",
+   "supports": "close $109.08 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2050 after 2012 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}
