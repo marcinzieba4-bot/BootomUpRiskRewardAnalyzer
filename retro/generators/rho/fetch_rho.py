@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Download the documents behind retro/facts/RHO.json (2008-2017) and convert each to DIR/<name>.txt.
+Download the documents behind retro/facts/RHO.json (2008-2021) and convert each to DIR/<name>.txt.
 
     python3 retro/generators/rho/fetch_rho.py DIR
 
@@ -70,6 +70,19 @@ URLS.update({
     "foundation1": WPN + "2984-roche-enters-a-broad-strategic-collaboration-with-foundation-medicine-in-the-field-of-molecular-information-in-oncology",
     "foundation2": SEC + "1488613/000095010315002789/dp55110_sctota-6.htm", "network": WPN + "3273-roche-to-restructure-its-manufacturing-network-for-small-molecules",
     "ignyta": WPN + "4241-roche-and-ignyta-reach-definitive-merger-agreement",
+})
+
+# 2018-2021 (gen_rho_2018.py). Releases are pages of www.roche.com; the company's file server gives the reports, figures only
+UPD = "https://www.roche.com/investors/updates/inv-update-"
+URLS.update({
+    "fr2017": VSL + "2017-Roche-fb17e.pdf", "fr2018": CWP + "x/76260d5548/fb18e.pdf", "fr2019": CWP + "dc13dd5d97/fb19e.pdf", "fr2020": CWP + "84508b6936/fb20e.pdf",
+    "hy2018": CWP + "6252e62297/hy18e.pdf", "hy2020": CWP + "7be139597b/hy20e.pdf", "hy2021": CWP + "x/b06e53fd15/hy21e.pdf",
+    "fy2017": RCH + "2018-02-01", "q12018": RCH + "2018-04-26", "h12018": RCH + "2018-07-26", "9m2018": RCH + "2018-10-17", "fy2018": RCH + "2019-01-31", "q12019": RCH + "2019-04-17",
+    "h12019": RCH + "2019-07-25", "9m2019": RCH + "2019-10-16", "fy2019": RCH + "2020-01-30", "q12020": RCH + "2020-04-22", "h12020": RCH + "2020-07-23", "9m2020": UPD + "2020-10-15",
+    "fy2020": RCH + "2021-02-04", "q12021": RCH + "2021-04-21", "h12021": RCH + "2021-07-22", "9m2021": RCH + "2021-10-20",
+    "ignyta2": RCH + "2018-02-08", "flatiron1": RCH + "2018-02-15", "flatiron2": RCH + "2018-04-06", "fmi1": RCH + "2018-06-19", "fmi2": RCH + "2018-07-31", "spark1": RCH + "2019-02-25",
+    "spark2": RCH + "2019-12-17b", "covidtest": RCH + "2020-03-13", "genmark1": RCH + "2021-03-15b", "genmark2": RCH + "2021-04-22", "novartis1": RCH + "2021-11-04", "novartis2": RCH + "2021-11-26",
+    "novartis3": UPD + "2021-12-06c",
 })
 
 

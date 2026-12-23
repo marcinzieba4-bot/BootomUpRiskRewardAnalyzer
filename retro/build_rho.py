@@ -19,7 +19,7 @@ The method r2 inputs map as follows (retro/README.md, "RHO"):
   - Yahoo's closes before 8 June 2000 are put back to the price as traded (the Givaudan spin-off, a factor Yahoo does not list),
   - Yahoo's rows without volume (exchange holidays) are no trading days.
 
-  python3 retro/build_rho.py --weekly 2008-01-01 2013-12-31 (2014-2017: --weekly 2014-01-06 2017-12-31)
+  python3 retro/build_rho.py --weekly 2008-01-01 2013-12-31 (2014-2017: --weekly 2014-01-06 2017-12-31; 2018-2021: --weekly 2018-01-01 2021-12-31)
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RHO/20*/ --no-index
 """
 import argparse
@@ -50,9 +50,11 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "also"}      # 'also': the other documents that state the print's figures (from 2010)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
-NOTE_KINDS = ("results", "genentech", "ventana", "tamiflu", "programme", "illumina", "intermune", "foundation", "biosimilars", "ignyta")      # "programme" and "illumina" from 2010, the last four from 2014
+NOTE_KINDS = ("results", "genentech", "ventana", "tamiflu", "programme", "illumina", "intermune", "foundation", "biosimilars", "ignyta",
+              "taxreform", "flatiron", "spark", "covid", "genmark", "novartis")      # "programme" and "illumina" from 2010, the next four from 2014, the last six from 2018
 THEME_SCOPES = {"CLOUD": "on-premise hardware, storage and databases", "ECOMMERCE": "physical retail and distribution", "STREAMING": "linear television",
-                "ENERGY_TRANSITION": "fossil fuel reserves and refining"}      # what each live theme displaces: none sells medicines or tests
+                "ENERGY_TRANSITION": "fossil fuel reserves and refining", "EV": "combustion engines, their parts and fuel",
+                "CRYPTO": "payment networks, banks and exchanges"}      # what each live theme displaces: none sells medicines or tests
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")
 
 

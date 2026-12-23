@@ -7490,9 +7490,9 @@ try:
         f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED"})
-        for k in ("results", "genentech", "ventana", "tamiflu", "programme", "illumina", "intermune", "foundation", "biosimilars", "ignyta"):
+        for k in ("results", "genentech", "ventana", "tamiflu", "programme", "illumina", "intermune", "foundation", "biosimilars", "ignyta", "taxreform", "flatiron", "spark", "covid", "genmark", "novartis"):
             f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
-        for t in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"):      # a later reading of the themes (RHO 2010-2017)
+        for t in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"):      # a later reading of the themes (RHO 2010-2021)
             f.setdefault("theme_reads", []).append({"theme": t, "published": later, "source": last["source"], "applies": True, "text": "PLANTED", "searched": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
         f["unreached_prints"].append({"quarter": "Q2 2098", "published": later, "what": "PLANTED", "evidence": "PLANTED"})
