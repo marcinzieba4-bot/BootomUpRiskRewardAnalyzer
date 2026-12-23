@@ -5150,7 +5150,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   SHEL (in progress)
 <!-- SHEL notes end -->
 <!-- NOT notes start -->
-  NOT (in progress)
+  NOT (Novartis AG, NYSE: NVS, CIK 1114448; NOT is its Xetra symbol, the series key only), the hundred-and-thirty-ninth ticker, sits in
+  `staging/retrospective/NOT` (2008-01-04 to 2009-12-31): 105 weekly dates, none refused. The US line in dollars, one ADS to one share; the ADS split
+  of 2000-05-11 has its `splits` record, the 2001 split of the Swiss share changed the ratio only, and Yahoo's later factor is undone. AZN machinery
+  (`build_not.py`, `not_engine.py.tmpl`, `retro/generators/not/`). EPS is diluted IFRS EPS of continuing operations (2006 $2.88, 2007 $2.80, 2008 $3.56);
+  adjusted or core EPS also removes recurring amortization and is shown only. No EPS figure or sales growth is guided in numbers, so the last full
+  year's EPS stands and BASE is the latest quarter's growth in local currencies. History and P/E window from 1999, the first year in dollars.
+  Releases count from their own dateline, not the later 6-K. DURABLE, no live theme; 41 later product names in the anachronism list. CHEAP 88, FAIR 12,
+  RICH 5; a five-year P/E window moves 35 classes, the largest call. For the firewall, link `retro/.cache/NOT.json` to `NVS.json` first
+  (retro/README.md, "NOT"). FINDINGS.md and outcome.json are hindsight.
 <!-- NOT notes end -->
 <!-- RHO notes start -->
   RHO (in progress)
