@@ -5364,7 +5364,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   MCD (in progress)
 <!-- MCD notes end -->
 <!-- ABNB notes start -->
-  ABNB (in progress)
+  ABNB (Airbnb, Inc., CIK 0001559720, Nasdaq; in staging, 2023-02-16 to 2026-12-18, 201 dates): the stock lists on 2020-12-10. 675 dates before it have no
+  close and 114 after it no full year of positive EPS (every year to 2021 is a loss), so all are refused (`GATE.md`). GAAP diluted EPS: 2022 $2.79, 2024 $4.11,
+  2025 $4.03. **2023 ($7.24) is out** by the mirror test, on a $2.8 billion valuation allowance release: 105 classes move if it is kept, as a test net of the year's
+  charges would. The history and the P/E window start with 2022. No EPS or margin guide: the last kept year stands. BASE is the letter's next-quarter
+  revenue growth range, without currency effects where the letter gives them in numbers. Signals: nights booked, average daily rate, revenue, GAAP gross and operating
+  margin changes; rule T over 2016-2022, start-up and pandemic years in, so the bands are wide. DURABLE; GENAI on the watch list from the FY2024 10-K.
+  The letters' text runs table figures together: the generator reads runs after a label and ties every quarter to its 10-Q. CHEAP 116, RICH 71, FAIR 14.
+  Details: retro/README.md, "ABNB". `FINDINGS.md` and the outcomes are hindsight only.
 <!-- ABNB notes end -->
 <!-- AMZN notes start -->
   AMZN (in progress)
