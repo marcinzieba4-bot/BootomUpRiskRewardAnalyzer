@@ -6,6 +6,7 @@ Build MO (Altria Group, Inc.) retrospective models from the dated fact sheet (re
     python3 retro/build_mo.py --weekly 2010-01-04 2013-12-31        # 209 dates, 2010-01-08 .. 2013-12-31
     python3 retro/build_mo.py --weekly 2014-01-06 2017-12-31        # 208 dates, 2014-01-10 .. 2017-12-29
     python3 retro/build_mo.py --weekly 2018-01-01 2021-12-31        # 209 dates, 2018-01-05 .. 2021-12-31
+    python3 retro/build_mo.py --weekly 2022-01-03 2026-12-18        # 259 dates, 2022-01-07 .. 2026-12-18
     python3 retro/build_mo.py 2008-04-04                            # one date
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MO/<AS_OF> --no-index
 
@@ -53,7 +54,7 @@ FACTS = os.path.join(HERE, "facts", "MO.json")
 ENGINE = os.path.join(HERE, "templates", "mo_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "MO")
 SYMBOL = "MO"
-LAST_BUILT = "2021-12-31"      # the facts were read to this day: a later range needs its own facts first
+LAST_BUILT = "2026-12-18"      # the facts were read to this day: a later range needs its own facts first
 YAHOO_FACTORS = {"1997-04-11": 3.0}                             # the 3-for-1 split of 1997, before every P/E window
 BASES = ("with_kraft", "with_pmi", "altria")                    # in the order the shares traded on them
 BASIS_TEXT = {"with_kraft": "with Kraft Foods and Philip Morris International", "with_pmi": "with Philip Morris International, without Kraft Foods",
@@ -65,7 +66,8 @@ DERIVED = ("sales_b", "sales_pct", "sales_xc_pct", "vol_pct", "cig_pct", "oci_pc
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "basis", "raw", "next_print", "scope_note", "xc_note",
               "fy_actual", "segment", "revised", *DERIVED}
 TENK_YEAR = {"MO6": "FY2006", "MO13": "FY2007", "MO23": "FY2008", "MO31": "FY2009", "MO37": "FY2010", "MO45": "FY2011", "MO55": "FY2012",
-             "MO67": "FY2013", "MO73": "FY2014", "MO81": "FY2015", "MO87": "FY2016", "MO92": "FY2017", "MO100": "FY2018", "MO108": "FY2019", "MO114": "FY2020"}
+             "MO67": "FY2013", "MO73": "FY2014", "MO81": "FY2015", "MO87": "FY2016", "MO92": "FY2017", "MO100": "FY2018", "MO108": "FY2019", "MO114": "FY2020",
+             "MO121": "FY2021", "MO129": "FY2022", "MO139": "FY2023", "MO146": "FY2024", "MO151": "FY2025"}
 INTERNATIONAL = ("European Union", "Eastern Europe, Middle East and Africa", "Asia", "Latin America")
 # options of sens_mo.py, never changed in a build
 OPT = {"history": "like", "guide": "reported", "growth": "linked", "dividend": "announced", "window": 10, "q1_print": "published", "excluded": "out"}
@@ -177,12 +179,15 @@ def engine_text(engine, latest, h):
             engine = sub(engine, [("(charges in; both quarters recast by the release)", "(charges in)", 1)])
     r = latest["raw"]
     if r.get("one_off_m") or r.get("one_off_prior_m"):
-        engine = sub(engine, [("% excl. currency); PM USA volume", "% excl. currency and the leveraged lease charge); PM USA volume", 1),
-                              ("% without excise taxes and currency in", "% without excise taxes, currency and the leveraged lease charge in", 1)])
+        item = "the leveraged lease charge" if latest["fy"] <= 2013 else "acquisition-related items"
+        engine = sub(engine, [("% excl. currency); PM USA volume", f"% excl. currency and {item}); PM USA volume", 1),
+                              ("% without excise taxes and currency in", f"% without excise taxes, currency and {item} in", 1)])
     if any(n == "Financial services" and g is None for n, _, g in h["groups"]):
         engine = sub(engine, [('f"new in {GROUPS_BASIS.split()[0]} (no prior year)"', '"no growth rate: FY11 net revenues were negative after the leveraged lease charge"', 1)])
     neg = [n for n, v, g in h["groups"] if g is None and v < 0 and n != "Financial services"]
-    if neg:                                        # a line whose net revenues are negative has no growth rate; it is not a new one
+    if h["published"] >= "2022" and any(g is None for _, _, g in h["groups"]):        # negative in this year or in the year before it
+        engine = sub(engine, [('f"new in {GROUPS_BASIS.split()[0]} (no prior year)"', 'f"no growth rate: net revenues were negative in {GROUPS_BASIS.split()[0]} or the year before"', 1)])
+    elif neg:                                      # a line whose net revenues are negative has no growth rate; it is not a new one
         engine = sub(engine, [('f"new in {GROUPS_BASIS.split()[0]} (no prior year)"', 'f"no growth rate: {GROUPS_BASIS.split()[0]} net revenues were negative"', 1)])
     return engine
 

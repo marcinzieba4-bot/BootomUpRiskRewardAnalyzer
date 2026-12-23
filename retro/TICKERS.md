@@ -5070,6 +5070,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   JUUL write-downs; the adjusted $4.22 also drops recurring items) is out from 2020-01-30. FY2017 ($5.31, a tax benefit in it) and FY2020 ($2.40) pass
   the tests and stay. The FY2020 guide is withdrawn on 2020-04-30, so FY2018's $3.68 stands for 13 dates. Deals, impairments and the FTC complaint are
   text; EV and CRYPTO out of scope. CHEAP 171, FAIR 23, RICH 15; adjusted guides over a GAAP history decide 112 classes.
+  **2022-2026** (259 dates, 2022-01-07 to 2026-12-18, none refused; `gen_mo_2022.py`) keeps every rule. FY2021 ($1.34 after $3.30 of listed charges, mostly the
+  Anheuser-Busch InBev impairment) is out from 2022-01-27, so seven of ten years are used; FY2022-FY2025 pass. From 2025-04-29 the adjusted guides also leave out
+  amortization (a recast). Acquisition-related items the releases take out of 2025's net revenues are left out of BASE only. Deals, impairments and the NJOY import
+  ban are text; GENAI and GLP1 out of scope. CHEAP 201, RICH 32 (all 2026), FAIR 26; on 2026-12-18 RICH, tier AVOID. Adjusted guides over a GAAP history decide 132 classes.
 <!-- MO notes end -->
 <!-- MDLZ notes start -->
   MDLZ (Kraft Foods Inc., NYSE: KFT, CIK 1103982; MDLZ is the series key and Yahoo's symbol), the hundred-and-thirty-first ticker, sits in

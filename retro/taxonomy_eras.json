@@ -4305,6 +4305,18 @@
     "note": "the e-vapor company Altria agreed to buy (MO 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 764180 (from 2001): the filing 0000764180-23-000041; not read beyond the search result; no fact sheet of any ticker contains it"
    },
    {
+    "term": "Horizon Innovations",
+    "first_seen": "2022-10-27",
+    "approx": false,
+    "note": "Altria's joint venture with Japan Tobacco for heated tobacco sticks (MO 2022-2026); first named in the 8-K 0000764180-22-000100, the first filing read that names it"
+   },
+   {
+    "term": "Optimize & Accelerate",
+    "first_seen": "2024-10-31",
+    "approx": false,
+    "note": "Altria's restructuring initiative (MO 2022-2026); first named in the 8-K 0000764180-24-000100, the first filing read that names it"
+   },
+   {
     "term": "Panther Lake",
     "first_seen": "2024-03-28",
     "approx": true,

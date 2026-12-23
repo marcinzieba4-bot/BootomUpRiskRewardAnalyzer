@@ -61,9 +61,10 @@ print("2-year scenario landing by class: " + ", ".join(f"{c} {l} {n}" for (c, l)
 for key, name in (("tier", "tier"), ("cls", "class")):
     for y in sorted({r["d"][:4] for r in rows}):
         for c in sorted({r[key] for r in rows}):
-            rs = [r for r in rows if r[key] == c and r["d"].startswith(y)]
+            rs = [r for r in rows if r[key] == c and r["d"].startswith(y) and r["r2"] is not None]       # dates of the last two years have no 2-year label yet
             if rs:
                 print(f"{name} {y} {c}: {len(rs)} dates, 2y total {st.median([r['r2'] for r in rs]):+.1f}, vs SPY {st.median([r['x2'] for r in rs]):+.1f}")
 pre, post = [r for r in rows if r["d"] < "2008-03-31"], [r for r in rows if r["d"] >= "2008-03-31"]
 print(summary("before the PMI spin-off", pre)); print(summary("after it", post))
+rows = [r for r in rows if r["r2"] is not None]
 print(f"2-year total return at or above the 32.2% hurdle: {sum(r['r2'] >= 32.2 for r in rows)} of {len(rows)}; ahead of SPY: {sum(r['x2'] > 0 for r in rows)}")
