@@ -86460,7 +86460,7 @@ for the ten-year table and the market wording. **Not read:** slides, calls, the 
 
 **The section's list, item by item.**
 
-- **Nothing was restated.** Each release and document repeats the older years' sales, EPS and share counts, and each half-year the half before; the generator
+- **No sales, EPS or share count was restated.** Each release and document repeats the older years' sales, EPS and share counts, and each half-year the half before; the generator
   asserts it. The one exception is gross profit:
   the reclassified exchange gains and losses lift 2008's from €12,301.7M to €12,354.6M, and the 2009 release compares 2009 with that reclassified 2008.
 - **One-offs, each year on its own release.** Reported against EPS before non-recurrent items: €3.07 against €3.42 (2009), €3.79 against €4.01 (2010), €4.08 against
