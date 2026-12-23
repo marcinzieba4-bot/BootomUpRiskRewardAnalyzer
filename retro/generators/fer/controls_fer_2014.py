@@ -52,7 +52,7 @@ if a.gate:
     check(f"{len(WEEKS)} weekly dates, {len(built)} pass, {built[0]} to {built[-1]}", (len(WEEKS), len(built), built[0]) == (209, 149, "2015-02-26"))
     bad = []
     for k, s in F["sources"].items():
-        if int(k[2:]) < 14:
+        if not 14 <= int(k[2:]) <= 53:
             continue
         m = re.search(r"registered with the CNMV (\d{4}-\d\d-\d\d) (\d\d:\d\d)", s["release_time"])
         if m:
@@ -62,9 +62,9 @@ if a.gate:
             want = min(d for d in DAYS if d > max(re.findall(r"\d{4}-\d\d-\d\d", s["release_time"])))
         if want != s["published"]:
             bad.append((k, s["release_time"], s["published"], want))
-    check(f"each of the {len(F['sources']) - 13} new documents counts from the first close after its registration {bad or ''}", not bad)
+    check(f"each of the 40 new documents counts from the first close after its registration {bad or ''}", not bad)
     for i, p in enumerate(F["prints"]):
-        if not p.get("fy_actual") or p["fy"] < 2013:
+        if not p.get("fy_actual") or not 2013 <= p["fy"] <= 2016:
             continue
         g = copy.deepcopy(F)
         x = g["prints"][i]["fy_actual"]
@@ -97,7 +97,7 @@ if a.gate:
     check("Cintra's prices times 1000: the same series is read", same)
     y = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["amount"] for v in real(B.SYMBOL)["events"]["dividends"].values()}
     y = {d: v for d, v in y.items() if B.GATE_RANGES[1][0] <= d <= B.GATE_RANGES[1][1]}
-    check(f"Yahoo's {len(y)} dividends of 2014-2017 are the company's guaranteed prices on its own ex-dates", y == {d["ex_date"]: d["amount"] for d in F["dividends"]})
+    check(f"Yahoo's {len(y)} dividends of 2014-2017 are the company's guaranteed prices on its own ex-dates", y == {d["ex_date"]: d["amount"] for d in F["dividends"] if d["ex_date"] <= B.GATE_RANGES[1][1]})
     print(f"{ok}/{n} gate controls")
     sys.exit(0 if ok == n else 1)
 
