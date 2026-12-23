@@ -4877,4 +4877,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   published, with EnLink's marketing, derivatives and, from Q3 2016, asset sale gains in it. ENERGY_TRANSITION on the watch list from 2015-12-18. CHEAP
   159, RICH 49, FAIR 1; the largest calls: the company's figures for the loss years 97 classes, production behind BASE 84, product sales 63.
   Next: Q4 2017 and the FY2017 10-K (test for one-offs, look for a change of accounting method), FY2007 leaving the window, EV's and CRYPTO's readings.
+  2018-2021 (2018-01-05 to 2021-12-31, 209 more dates, none refused; `gen_dvn_2018.py`): successful efforts from 2018-02-21 turns FY14 into a loss. The one-off test, on all listed
+  items and each restated basis, excludes FY17 and FY18; FY19 and FY20 are losses. EPS is FY11's $5.10 in 2018, FY18's $1.52 in 2019 and FY11's again from 2020-02-20, so CHEAP there rests on an
+  old year. Continuing operations: EnLink, Canada and Barnett out as each release restates; WPX in from Q1 2021. The rate is the fixed dividend. DURABLE. CHEAP 172, RICH 35, FAIR 2; the largest
+  calls: a five-year window 115 classes, core figures 81, FY18 kept 49, the test without fair value changes 41. Next: FY2011 leaves with the FY2021 10-K: test FY2021 or refuse.
 <!-- DVN notes end -->

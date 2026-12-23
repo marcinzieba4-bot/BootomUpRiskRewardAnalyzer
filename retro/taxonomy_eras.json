@@ -6632,6 +6632,12 @@
     "first_seen": "2022-11-01",
     "approx": true,
     "note": "An Eagle Ford producer Devon bought; Devon's 8-K of 2022-11-01 (DVN 2014-2017): the earliest date on the first page of EDGAR full-text search results under CIK 1090012, searched 2026-12-23; no DVN model of 2008-2017 contains it"
+   },
+   {
+    "term": "BKV Barnett",
+    "first_seen": "2019-12-18",
+    "approx": true,
+    "note": "The buyer of Devon's Barnett Shale assets, a Banpu company; Devon's 8-K of 2019-12-18 (DVN 2018-2021), accepted after the close: the first of the Devon filings of 2018-2021 read that names it; other issuers' filings not searched; no DVN model before 2019-12-20 contains it"
    }
   ]
  }

@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  DVN  ·  Devon Energy Corporation  ·  $28.24  ·  RETROSPECTIVE as of 2019-06-21
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.95  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2019-06-21; latest print Q1 2019 (Apr 30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenue, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2019E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Oil, gas and natural gas liq  $  3.88  $ 3.88  $ 4.14    +0.00    +0.26
+    +10.2% revenue in FY18
+  Marketing and derivatives     $  3.45  $ 3.45  $ 3.69    +0.00    +0.24
+    +35.6% revenue in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  7.33  $ 7.33  $ 7.83    +0.00    +0.50
+  FY2019E = FY18 $10.734B × (1 − 31.7%: the Q1 2019 revenue growth (no revenue guide), YoY, applied to the year (no FY19 revenue guide)); split pro rata to FY18 revenues by product (FY2018 10-K)
+  Q1 2019 (Apr 30): revenue $1.501B -31.7% YoY; production -2.8%; lease operating expense $4.62 a Boe (-6.1%);
+  pre-tax margin -28.45% (-1730.1bp); EPS $(0.74) vs $(0.41) (-80.5%)
+  Revenue: revenues $1,501M vs $2,198M a year earlier, with oil and gas derivatives of $(709)M vs $(41)M in them; production 47.6 MMBoe vs 49.0 (529 vs 544 MBoe a day); lease operating expenses $220M, $4.62 a Boe vs $4.92; GAAP diluted EPS from continuing operations $(0.74) vs $(0.41); diluted shares 434M; shown only: the company's figure without the items it says analysts exclude, $0.36 per diluted share for the quarter
+  FY19 forecast (Q1 2019 release's guidance table, MBoe a day, low and high for the second quarter and for the full year, 2019-05-01, display only): 'Total | 489 | 524 | 506 | 540' — a volume forecast, no input of method r2 (the XOM production rule); BASE takes Q1 2019 revenue growth; asset sales and deals (2019-06-03, text only): pending, Canada still in every figure shown: 'agreed to sell substantially all of their oil and gas assets and operations in Canada to the Purchaser for CAD$3,775,000,000 in cash' (Canadian Natural Resources); the separation of the Barnett Shale assets planned
+
+  FY2019E EPS check:  $7.330B × 8.6% pre-tax × (1−17.0%) ÷ 0.434B  =  $1.20  (FY2019E: no EPS guide in numbers, FY18's $1.52 (GAAP) stands)
+  FY2021E BEAR check: $7.330B × 8.6% ÷ 0.446B  =  $1.17  (scenario $1.41)
+  FY2021E BULL check: $7.830B × 9.0% ÷ 0.446B  =  $1.31  (scenario $1.11)
+  Every 1pp of pre-tax margin ≈ $0.140 EPS ≈ $2.51/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil-equivalent production             -34.0%    ≥-9.0%    ≥15.0%    ≥49.0%     -2.8%  ◦ BASE  ██░░
+  Lease operating expense per Boe       +27.0%    ≤17.0%     ≤8.0%   ≤-14.0%     -6.1%  ▲ BULL  ███░
+  Revenue growth                        -81.0%   ≥-30.0%    ≥21.0%   ≥127.0%    -31.7%  ⚠ BEAR  █░░░
+  EPS growth                             -4.0%     ≥2.0%     ≥7.0%    ≥42.0%    -80.5%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -12430.0bp  ≥-6200.0bp   ≥30.0bp  ≥6360.0bp  -1730.1bp  ◦ BASE  ██░░
+  Energy transition: oil, gas demand    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.90 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $28.24 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj -0.10  →  Adj composite 1.82  →  Gap -1.95  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 production 195 MMBoe (-1.5%), lease operating expense $5.10 a Boe (+9.2%) (FY2018 10-K); Q1 $4.62 (-6.1% YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.6x FY19E vs a 17.9x 9.5-yr ex-FY09 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 median (52nd percentile of its own range)  (-0.03 × 25%  =  -0.007)
+    -  Growth vs own history: Q1 2019 revenue growth (no revenue guide) -31.7% vs a 15.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and short-term investments $1.327B, total debt $5.786B (Q1 2019), FY18 free cash flow $-0.223B (operating cash flow $2,228M less capital expenditures $2,451M, continuing operations (FY2018 10-K)), dividend $0.36 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Oil-equivalent production              -2.8%    -34.0%  -31.2%  Decline rates, asset sales, curtailments
+  Lease operating expense per Boe        -6.1%    +27.0%  +33.1%  Field services, power and currency
+  Revenue growth                        -31.7%    -81.0%  -49.3%  Oil and gas prices fall
+  EPS growth                            -80.5%     -4.0%  +76.5%  Write-downs and costs outrun prices
+  Pre-tax margin change               -1730.1bp  -12430.0bp  -10699.9bp  Costs and write-downs outrun prices
+  Energy transition: oil, gas demand    +2.0/4    +1.0/4  -1.0/4  Climate rules raise costs and cut demand
+
+  Bear composite:  1.00  →  Bear scenario price: ~$16.96  (model)  /  $17.20 (defined)
+  Bear probability (proxy model):  23.0%
+
+  KEY TRIGGER: production went from -2.9% (Q4 2018) to -2.8% YoY (Q1 2019), revenue -31.7%;
+  the bear case needs unit costs (-6.1% a Boe now) rising faster than oil and gas
+  prices, with the pre-tax margin (-1730.1bp now) giving way. An oil and gas producer's downturn shows up in commodity prices
+  first; the bear needs prices to stop covering costs, debt and drilling.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.52  (FY2019E: no EPS guide in numbers, FY18's $1.52 (GAAP) stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2010 11.3x, 2011 10.5x, 2017 20.7x, 2018 13.8x, 2019 15.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $19.76/share
+  Current $28.24 vs Updated EPP $19.76:  +43%  ⚠ far above floor — large drawdown room
+  Bear $17.20 vs Updated EPP $19.76:  -13%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Oil-equivalent production                     -9.0       -6.2   BASE floor (vs -3 now)
+  Lease operating expense per Boe               17.0      +23.1   BASE floor (vs -6 now)
+  Revenue growth                               -30.0       +1.7   BASE floor (vs -32 now)
+  EPS growth                                     2.0      +82.5   BASE floor (vs -80 now)
+  Pre-tax margin change                      -6200.0    -4469.9   BASE floor (vs -1730 now)
+  Energy transition: oil, gas demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.52 × (1+0.0%)² = $1.52
+  At 17x P/E (conservative):  $25.84/share
+  + Cumul. dividends (2yr):  +$0.74/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $25.84  (▼2.40 from $28.24)
+  Conservative total return:  -6% over 2yr  = -3%/yr
+
+  At 18.6x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2021E EPS of $1.62,
+  i.e. 3.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $20.37  –  $46.54  (at 30th pct of range)
+  Annual dividend:      $0.36/share  (yield 1.3%)
+  Realized vol:         39% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.53
+  1-sigma range (1yr):  $17.23  –  $39.25  ($28.24 ± 39%)
+  2-sigma range (1yr):  $6.21  –  $50.27
+  ────────────────────────────────────────────────────────────
+  Bear $17.20 requires:  ~1.0σ price move  (within normal vol range)
+  An oil and gas producer whose revenue follows prices: the stock is +35% off its December
+  low (52 weeks) while production went from -2.9% (Q4 2018) to -2.8% YoY (Q1 2019), revenue -31.7%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.41   12.2x  $  17.20    23.0%      1.2%   +21.7pp  EPS -3.6%/yr (worst year FY10-FY18 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        0.68   17.9x  $  12.17    57.5%      4.3%   +53.2pp  EPS -33.1%/yr (Q1 revenue YoY + margin + buyback); P/E at its 9.5-yr ex-FY09 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 median
+  BULL        1.11   25.3x  $  28.08    16.5%     15.0%    +1.5pp  EPS -14.4%/yr (FY10-FY18 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.11   28.4x  $  31.52     3.1%     79.5%   -76.4pp  EPS -14.4%/yr (no 2-yr run in FY10-FY18 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $16.55  /  Market EV: $30.00  /  Current: $28.24
+  Conservative EV (2yr, ④): $25.84 + $0.74 divs = $26.58 total value
+  Downside (→ Bear $17.20): 39.1%   Upside (→ Bull $28.08): -0.6%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $28.24 the market needs $37.35 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.82: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +43%    -1.95  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.89x     +43%    -1.93  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +43%    -1.95  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         15.25x     +43%    -2.11  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +43%    -1.95  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +43%    -1.65  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +16%    -1.85  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +43%    -1.95  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (early August) — revenue against the Q1 2019 revenue growth (no revenue guide): -31.7% YoY
+  (2) Unit costs — lease operating expense -6.1% a Boe in Q1 2019: what must hold if prices do not
+  (3) The FY19 forecast — oil, gas and NGL production, not revenue or EPS (Q1 2019 release's guidance table, MBoe a day, low and high for the second quarter and for the full year): prices set revenue
+  (4) Volumes — production -2.8% in Q1 2019 against revenue -31.7%: the gap is oil and gas prices, derivatives and marketing
+  (5) Capital structure at 19x — dividend raised to $0.09 a quarter; 'authorized a $1 billion increase to the company’s previously announced $4 billion share-repurchase program, bringing the total repurchase program to $5 billion.'
+  ✕ AVOID  |  EPP floor $19.76  |  ADD below ~$10.34  |  TRIM above $28.08
+════════════════════════════════════════════════════════════════════════
+
