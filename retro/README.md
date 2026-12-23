@@ -99816,7 +99816,7 @@ February 2009, the code of conduct): none states a guide. The 10-Qs were searche
 - **Low EPS and falling sales count twice in 2009.** The EPS guide already holds the downturn, and BASE then carries the quarter's sales fall forward for two more years ($1.80 to $0.97). Every date from
   2009-04-17 is RICH for that reason; the class turns on one release and the next day's price.
 - **Falling guides lag the price.** In late 2008 the multiple is the lowest of the window on EPS ranges that the next two releases cut from $5.55 to $4.05 and $3.05.
-- BEAR is FY2002 (-62.2%/yr) on every date, so the bear price is $9 or less from an EPS of $5.20: the downside in ratio B is large even when the class is CHEAP.
+- BEAR is FY2002 (-62.2%/yr) on every date, so the bear price is $10 or less throughout: the downside in ratio B is large even when the class is CHEAP.
 
 How far each call moves the classes (`sens_ph.py`; no outcome consulted):
 
@@ -99845,8 +99845,8 @@ the dates above. Positive controls: a print planted on 2008-06-03 reaches 2008-0
 
 **Judgement calls that could carry hindsight.** The session knew that industrial demand collapsed in late 2008 and recovered from 2010.
 - The two industrial segments and two margins as signals, after HON (19 classes at most). Aerospace, which held up longest, is shown and not scored.
-- Segment guides not summed (7 classes). They were lower than the reported growth in 2008 and less negative in 2009, so the choice raises 2008's BASE and lowers 2009's.
-- Orders left unscored (4 classes with borrowed thresholds), although they turned a quarter before sales did.
+- Segment guides not summed (7 classes). Their sum lies below the reported growth to January 2009 and above it (less negative) from April 2009, so the choice raises BASE first and lowers it later.
+- Orders left unscored (4 classes with borrowed thresholds), although they had slowed to +1% in Q1 FY2009 while sales still grew 10%.
 - FY2002 kept, with its trough EPS as BEAR and its high multiples in the window (1 class, 41 tiers).
 - DURABLE without a 10-K calling the business cyclical (label only).
 
