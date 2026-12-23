@@ -83488,6 +83488,8 @@ Judgement calls that could carry hindsight:
 Later ranges need, before 2010-2013 can be built: the encoding of Yahoo's 2012-05-01 factor (share basis and discontinued operations), the Q4 2009
 print and the FY2009 10-K (which drops 1999), and the later names, themes and deals as they come.
 
+The hindsight results are in `staging/retrospective/COP/FINDINGS.md`: hypotheses, never inputs.
+
 <!-- end of COP -->
 
 ## SLB (Schlumberger Limited, later SLB): the hundred-and-twenty-second ticker, in staging
