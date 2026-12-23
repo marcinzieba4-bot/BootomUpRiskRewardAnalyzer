@@ -41,6 +41,14 @@ From 2018 (gen_eni_2018.py):
   - EV (2020-01-01) names fuel retail, and the 20-F's own risk factor names electric vehicles, so it goes on the watch list, company-acknowledged,
     with no market read (the PSX reading); CRYPTO (2020-10-21) is out of scope; from a theme's market-pricing date the text says whom its registered
     evidence names; the word cloud, in the 20-Fs from FY2017, is of the company's own computer systems ('cloud_quote').
+From 2022 (gen_eni_2022.py):
+  - the shareholders' meeting of each May resolves the whole year's dividend and its four payments, so the rate changes with that resolution, from
+    the next trading day; an extraordinary dividend is quoted and is no part of the rate,
+  - from the Q1 2026 release Plenitude is a discontinued operation: sales, margin and EPS of the quarter are those of continuing operations (the Snam
+    encoding); no document restates FY2025, so its EPS stands with Plenitude,
+  - GENAI (2022-11-30) and GLP1 (2023-08-08) are out of scope: neither registered scope names an oil and gas producer,
+  - where the excluded years leave no two-year run (2023-02-24 to 2024-02-09), XBULL is BULL's rate (the bounds rule; eni2_engine.py.tmpl),
+  - an excluded year older than the ten leaves them like any other (FY2015 with the FY2025 history), and its sentence with it.
 A release counts from its own dateline, not from the 6-K that collects it weeks later. One made on the last trading day of a week
 meets that day's close only on the company's own evidence of the hour ('release_time').
 
@@ -51,6 +59,7 @@ Usage
   python3 retro/build_eni.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_eni.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_eni.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_eni.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ENI/20*/ --no-index
 """
 import argparse
@@ -70,6 +79,7 @@ from build_unp import money  # noqa: E402
 
 FACTS = os.path.join(HERE, "facts", "ENI.json")
 ENGINE = os.path.join(HERE, "templates", "eni_engine.py.tmpl")
+ENGINE2 = os.path.join(HERE, "templates", "eni2_engine.py.tmpl")      # a history with no two-year run (from the Q4 2022 release to the Q4 2023 one)
 OUT = os.path.join(ROOT, "staging", "retrospective", "ENI")
 SYMBOL = "ENI.MI"                     # Yahoo's symbol (retro_tool reads YAHOO_SYMBOL from each model)
 # the one factor Yahoo lists: the grouping of two shares into one on 2001-06-18; the fact sheet's documents already restate for it
@@ -80,6 +90,18 @@ ENGINE_THRESHOLDS = {"production": (-3, 2, 6, 15), "gas": (0, 2, 4, 14), "revenu
 RULE_T_KEYS = {"production": (1, False), "gas": (1, False), "revenue": (1, False), "refining": (1, False),
                "pretax_margin": (10, False)}           # (rounding unit, lower is better)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "production_quote"}      # a production outlook, display only
+
+
+def no_run_engine(engine):
+    """The bounds rule of method r2 ("No two-year run: XBULL is BULL's rate"; the BSX, PPG and JNJ encoding): the excluded years leave 2013, 2014, 2017,
+    2018, 2021 and 2022, no two of them two years apart. Every other line is the engine's own, so the earlier dates keep theirs; an edited copy (a
+    sensitivity's) is transformed the same way, and templates/eni2_engine.py.tmpl must equal no_run_engine(ENGINE)."""
+    for a, b in (('''    "XBULL": max(_cagr(EPS_NORM[y - 2], EPS_NORM[y], 2) for y in _FY[2:] if y - 2 in EPS_NORM),   # best 2-yr run of the history
+''', '''    "XBULL": -math.inf,                                                 # no 2-yr run in the history (method r2, the bounds rule): BULL's rate, below
+'''), ("(best 2-yr run {_SPAN})", "(no 2-yr run in {_SPAN}: BULL's rate)")):
+        assert engine.count(a) == 1, a
+        engine = engine.replace(a, b)
+    return engine
 
 
 def fiscal_year(day):
@@ -150,10 +172,10 @@ def build(as_of, facts, raw, spx, engine, out):
         if [x for x in facts[k] if x["published"] <= as_of]:
             sys.exit(f"{as_of}: the ENI builder has no encoding for {k} yet; decide one first")
     # OFFSHORE, scoped to IT services, CLOUD (from 2012-10-30), ECOMMERCE and STREAMING are out of scope; ENERGY_TRANSITION is on the watch list,
-    # and so is EV (from 2020-01-01); CRYPTO (from 2020-10-21) is out of scope
+    # and so is EV (from 2020-01-01); CRYPTO (from 2020-10-21), GENAI (from 2022-11-30) and GLP1 (from 2023-08-08) are out of scope
     themes = retro_tool.load_taxonomy()["themes"]
     live = sorted((k for k, t in themes.items() if t["live_from"] <= as_of), key=lambda k: themes[k]["live_from"])
-    if set(live) - {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}:
+    if set(live) - {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}:
         sys.exit(f"{as_of}: live themes {live} need their reading for Eni decided first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -207,11 +229,16 @@ def build(as_of, facts, raw, spx, engine, out):
                     else:
                         h[k] = {**h[k], yy: z}
     while len(reported(h)) > 10:                       # the ten fiscal years to the latest one (the IBE rule), an excluded year counted
-        y0 = str(min(reported(h)))
-        assert y0 not in h.get("eps_excluded", {}), (as_of, y0, "an excluded year leaves the ten: decide its text first")
+        y0, gone_too = str(min(reported(h))), ""
+        if y0 in h.get("eps_excluded", {}):            # an excluded year: its note and its sentence leave with it
+            seg = [z for z in h["normalization"].split("; ") if z.startswith(f"FY{y0[2:]} ") and " is excluded: " in z]
+            text = f"{seg[0].split(' is excluded: ')[0]} is excluded: {h['eps_excluded'][y0]}; "
+            assert len(seg) == 1 and h["normalization"].count(text) == 1, (as_of, y0, "the sentence on the excluded year is not where it is expected")
+            h.update(normalization=h["normalization"].replace(text, ""), eps_excluded={y: v for y, v in h["eps_excluded"].items() if y != y0})
+            gone_too = ", an excluded year,"
         for k in ("eps_normalized", "revenue_eur_b", "diluted_shares_m"):
             h[k] = {y: v for y, v in h[k].items() if y != y0}
-        h["extended"] += f" (FY{y0[2:]} leaves: the ten fiscal years to the latest one)"
+        h["extended"] += f" (FY{y0[2:]}{gone_too} leaves: the ten fiscal years to the latest one)"
     latest = prints[-1]
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     i = public.index(latest)
@@ -219,6 +246,8 @@ def build(as_of, facts, raw, spx, engine, out):
     prev = (public[i - 1]["production_pct"], public[i - 1]["quarter"])
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
     excluded = {int(k): v for k, v in h.get("eps_excluded", {}).items()}
+    if not any(y - 2 in eps_hist for y in eps_hist):
+        engine = no_run_engine(engine)
     last_fy = max(eps_hist)                            # the last full year in the history: cur_fy - 1 unless that year is excluded
     cur_fy = max(reported(h)) + 1
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
@@ -293,7 +322,9 @@ def build(as_of, facts, raw, spx, engine, out):
         why += ("; of the live themes, " + " and ".join(f"{k} is scoped to '{themes[k]['scope']}'" for k in far)
                 + f": none names an oil and gas producer, and neither its own 20-F for FY{vintage_fy} nor the {latest['quarter']} release contains {words}"
                 + ("" if transition else ", so the watch list is empty"))
-        if h.get("cloud_quote"):                   # the 20-Fs from FY2017 use the word cloud once, in the risk factor on cyber attacks
+        if h.get("cloud_uses", 1) > 1:             # the 20-Fs from FY2023 use it five times
+            why += f"; that 20-F uses the word cloud of computer systems only, never of a product it sells ('{h['cloud_quote']}')"
+        elif h.get("cloud_quote"):                 # the 20-Fs from FY2017 use the word cloud once, in the risk factor on cyber attacks
             why += f"; that 20-F's one use of the word cloud is of the company's own computer systems ('{h['cloud_quote']}')"
         if transition:
             t = h["transition"]
@@ -469,6 +500,8 @@ def main():
         facts = json.load(fh)
     with open(ENGINE, encoding="utf-8") as fh:
         engine = fh.read()
+    with open(ENGINE2, encoding="utf-8") as fh:
+        assert fh.read() == no_run_engine(engine), "templates/eni2_engine.py.tmpl must equal no_run_engine(eni_engine.py.tmpl)"
     raw, spx = load_series(SYMBOL), load_series("^GSPC")
     dates = list(a.dates)
     if a.weekly:

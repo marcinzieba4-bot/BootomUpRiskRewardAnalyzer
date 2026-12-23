@@ -1016,6 +1016,314 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465921133439/tm2131375d1_6k.htm",
    "filed": "dated 2021-10-29",
    "supports": "Q3 2021 results, operating data, outlook"
+  },
+  "EN146": {
+   "published": "2022-02-18",
+   "title": "Eni Q4 2021 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465922025502/tm227172d1_6k.htm",
+   "filed": "dated 2022-02-18",
+   "supports": "Q4 2021 results, operating data, outlook"
+  },
+  "EN147": {
+   "published": "2022-03-18",
+   "title": "Eni, consolidated financial statements for 2021 (press release of 2022-03-17)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465922036336/tm229742d1_6k.htm",
+   "filed": "dated 2022-03-17, no hour given: used from the next trading day",
+   "supports": "FY2021 as approved by the Board"
+  },
+  "EN148": {
+   "published": "2022-03-21",
+   "title": "Eni, strategic plan (press release of 2022-03-18)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465922036336/tm229742d1_6k.htm",
+   "filed": "dated 2022-03-18, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN149": {
+   "published": "2022-04-11",
+   "title": "Eni 20-F for FY2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465922043979/e-20211231x20f.htm",
+   "filed": "accepted by EDGAR 2022-04-08 17:34 Milan time, after the 17:30 close",
+   "supports": "FY2021 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN150": {
+   "published": "2022-04-29",
+   "title": "Eni Q1 2022 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465922055680/tm2214031d1_6k.htm",
+   "filed": "dated 2022-04-29",
+   "supports": "Q1 2022 results, operating data, outlook"
+  },
+  "EN151": {
+   "published": "2022-05-12",
+   "title": "Eni, resolutions of the shareholders' meeting (press release of 2022-05-11)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494722000669/form6k-28072_eni.htm",
+   "filed": "dated 2022-05-11, no hour given: used from the next trading day",
+   "supports": "the dividend for 2022"
+  },
+  "EN152": {
+   "published": "2022-05-27",
+   "title": "Eni, share buyback programme (press release of 2022-05-26)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465922065446/tm2217042d1_6k.htm",
+   "filed": "dated 2022-05-26, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN153": {
+   "published": "2022-07-29",
+   "title": "Eni Q2 2022 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465922085880/tm2222153d1_6k.htm",
+   "filed": "dated 2022-07-29",
+   "supports": "Q2 2022 results, operating data, outlook"
+  },
+  "EN154": {
+   "published": "2022-10-28",
+   "title": "Eni Q3 2022 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465922113871/tm2229167d1_6k.htm",
+   "filed": "dated 2022-10-28",
+   "supports": "Q3 2022 results, operating data, outlook"
+  },
+  "EN155": {
+   "published": "2023-02-23",
+   "title": "Eni Q4 2022 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465923027768/tm237708d1_6k.htm",
+   "filed": "dated 2023-02-23",
+   "supports": "Q4 2022 results, operating data, outlook"
+  },
+  "EN156": {
+   "published": "2023-02-24",
+   "title": "Eni, strategic plan (press release of 2023-02-23)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465923027768/tm237708d1_6k.htm",
+   "filed": "dated 2023-02-23, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN157": {
+   "published": "2023-03-17",
+   "title": "Eni, consolidated financial statements for 2022 (press release of 2023-03-16)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494723000375/form6k-29689_eni.htm",
+   "filed": "dated 2023-03-16, no hour given: used from the next trading day",
+   "supports": "FY2022 as approved by the Board"
+  },
+  "EN158": {
+   "published": "2023-04-05",
+   "title": "Eni 20-F for FY2022",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000155485523000224/e-20221231.htm",
+   "filed": "accepted by EDGAR 2023-04-05 15:38 Milan time, before the close",
+   "supports": "FY2022 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN159": {
+   "published": "2023-04-28",
+   "title": "Eni Q1 2023 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465923055284/tm2314108d1_6k.htm",
+   "filed": "dated 2023-04-28",
+   "supports": "Q1 2023 results, operating data, outlook"
+  },
+  "EN160": {
+   "published": "2023-05-11",
+   "title": "Eni, resolutions of the shareholders' meeting (press release of 2023-05-10)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494723000766/form6k-30195_eni.htm",
+   "filed": "dated 2023-05-10, no hour given: used from the next trading day",
+   "supports": "the dividend for 2023"
+  },
+  "EN161": {
+   "published": "2023-06-26",
+   "title": "Eni, agreement to acquire Neptune (press release of 2023-06-23)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465923074124/tm2319544d1_6k.htm",
+   "filed": "dated 2023-06-23, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN162": {
+   "published": "2023-07-28",
+   "title": "Eni Q2 2023 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465923086667/tm2322318d1_6k.htm",
+   "filed": "dated 2023-07-28",
+   "supports": "Q2 2023 results, operating data, outlook"
+  },
+  "EN163": {
+   "published": "2023-10-27",
+   "title": "Eni Q3 2023 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465923114160/tm2329290d1_6k.htm",
+   "filed": "dated 2023-10-27",
+   "supports": "Q3 2023 results, operating data, outlook"
+  },
+  "EN164": {
+   "published": "2024-02-16",
+   "title": "Eni Q4 2023 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465924025930/tm246522d1_6k.htm",
+   "filed": "dated 2024-02-16",
+   "supports": "Q4 2023 results, operating data, outlook"
+  },
+  "EN165": {
+   "published": "2024-03-14",
+   "title": "Eni, consolidated financial statements for 2023 (press release of 2024-03-13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494724000382/form6k-31796_eni.htm",
+   "filed": "dated 2024-03-13, no hour given: used from the next trading day",
+   "supports": "FY2023 as approved by the Board"
+  },
+  "EN166": {
+   "published": "2024-03-15",
+   "title": "Eni, strategic plan (press release of 2024-03-14)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494724000382/form6k-31796_eni.htm",
+   "filed": "dated 2024-03-14, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN167": {
+   "published": "2024-04-05",
+   "title": "Eni 20-F for FY2023",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000155485524000249/e-20231231.htm",
+   "filed": "accepted by EDGAR 2024-04-05 16:31 Milan time, before the close",
+   "supports": "FY2023 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN168": {
+   "published": "2024-04-24",
+   "title": "Eni Q1 2024 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465924051048/tm2412553d1_6k.htm",
+   "filed": "dated 2024-04-24",
+   "supports": "Q1 2024 results, operating data, outlook"
+  },
+  "EN169": {
+   "published": "2024-05-16",
+   "title": "Eni, resolutions of the shareholders' meeting (press release of 2024-05-15)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494724000749/form6k-32328_eni.htm",
+   "filed": "dated 2024-05-15, no hour given: used from the next trading day",
+   "supports": "the dividend for 2024"
+  },
+  "EN170": {
+   "published": "2024-07-26",
+   "title": "Eni Q2 2024 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465924084198/tm2420273d1_6k.htm",
+   "filed": "dated 2024-07-26",
+   "supports": "Q2 2024 results, operating data, outlook"
+  },
+  "EN171": {
+   "published": "2024-10-25",
+   "title": "Eni Q3 2024 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465924112945/tm2426872d1_6k.htm",
+   "filed": "dated 2024-10-25",
+   "supports": "Q3 2024 results, operating data, outlook"
+  },
+  "EN172": {
+   "published": "2024-10-25",
+   "title": "Eni, agreement with KKR on Enilive (press release of 2024-10-24)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465924112945/tm2426872d1_6k.htm",
+   "filed": "dated 2024-10-24, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN173": {
+   "published": "2025-02-27",
+   "title": "Eni Q4 2024 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494725000264/form6k-33689_eni.htm",
+   "filed": "dated 2025-02-27",
+   "supports": "Q4 2024 results, operating data, outlook"
+  },
+  "EN174": {
+   "published": "2025-02-28",
+   "title": "Eni, strategic plan (press release of 2025-02-27)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494725000264/form6k-33689_eni.htm",
+   "filed": "dated 2025-02-27, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN175": {
+   "published": "2025-03-19",
+   "title": "Eni, consolidated financial statements for 2024 (press release of 2025-03-18)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494725000355/form6k-33845_eni.htm",
+   "filed": "dated 2025-03-18, no hour given: used from the next trading day",
+   "supports": "FY2024 as approved by the Board"
+  },
+  "EN176": {
+   "published": "2025-04-04",
+   "title": "Eni 20-F for FY2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000155485525000286/e-20241231.htm",
+   "filed": "accepted by EDGAR 2025-04-04 14:23 Milan time, before the close",
+   "supports": "FY2024 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN177": {
+   "published": "2025-04-24",
+   "title": "Eni Q1 2025 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465925038393/tm2513010d1_6k.htm",
+   "filed": "dated 2025-04-24",
+   "supports": "Q1 2025 results, operating data, outlook"
+  },
+  "EN178": {
+   "published": "2025-05-15",
+   "title": "Eni, resolutions of the shareholders' meeting (press release of 2025-05-14)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494725000766/form6k-34257_eni.htm",
+   "filed": "dated 2025-05-14, no hour given: used from the next trading day",
+   "supports": "the dividend for 2025"
+  },
+  "EN179": {
+   "published": "2025-07-25",
+   "title": "Eni Q2 2025 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494725001100/form6k-34501_eni.htm",
+   "filed": "dated 2025-07-25",
+   "supports": "Q2 2025 results, operating data, outlook"
+  },
+  "EN180": {
+   "published": "2025-10-24",
+   "title": "Eni Q3 2025 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465925103429/tm2529419d1_6k.htm",
+   "filed": "dated 2025-10-24",
+   "supports": "Q3 2025 results, operating data, outlook"
+  },
+  "EN181": {
+   "published": "2026-02-26",
+   "title": "Eni Q4 2025 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726000271/form6k-35369_eni.htm",
+   "filed": "dated 2026-02-26",
+   "supports": "Q4 2025 results, operating data, outlook"
+  },
+  "EN182": {
+   "published": "2026-03-19",
+   "title": "Eni, consolidated financial statements for 2025 (press release of 2026-03-18)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726000417/form6k-35579_eni.htm",
+   "filed": "dated 2026-03-18, no hour given: used from the next trading day",
+   "supports": "FY2025 as approved by the Board, unchanged"
+  },
+  "EN183": {
+   "published": "2026-03-20",
+   "title": "Eni, reorganization of Plenitude (press release of 2026-03-19)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726000417/form6k-35579_eni.htm",
+   "filed": "dated 2026-03-19, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN184": {
+   "published": "2026-03-20",
+   "title": "Eni, strategic plan (press release of 2026-03-19)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726000417/form6k-35579_eni.htm",
+   "filed": "dated 2026-03-19, no hour given: used from the next trading day",
+   "supports": "the company's words on the matter"
+  },
+  "EN185": {
+   "published": "2026-03-24",
+   "title": "Eni 20-F for FY2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000155485526000390/e-20251231.htm",
+   "filed": "accepted by EDGAR 2026-03-23 19:03 Milan time, after the 17:30 close",
+   "supports": "FY2025 history vintage: selected data, statements, segment sales, operating data, risk factors"
+  },
+  "EN186": {
+   "published": "2026-04-24",
+   "title": "Eni Q1 2026 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465926048393/tm2612669d1_6k.htm",
+   "filed": "dated 2026-04-24",
+   "supports": "Q1 2026 results, operating data, outlook"
+  },
+  "EN187": {
+   "published": "2026-05-07",
+   "title": "Eni, resolutions of the shareholders' meeting (press release of 2026-05-06)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726000560/form6k-35878_eni.htm",
+   "filed": "dated 2026-05-06, no hour given: used from the next trading day",
+   "supports": "the dividend for 2026"
+  },
+  "EN188": {
+   "published": "2026-07-29",
+   "title": "Eni Q2 2026 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726000742/form6k-36145_eni.htm",
+   "filed": "dated 2026-07-29",
+   "supports": "Q2 2026 results, operating data, outlook"
+  },
+  "EN189": {
+   "published": "2026-10-23",
+   "title": "Eni Q3 2026 results (press release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002242/000110465926119043/tm2628195d1_6k.htm",
+   "filed": "dated 2026-10-23",
+   "supports": "Q3 2026 results, operating data, outlook"
   }
  },
  "history_vintages": [
@@ -3129,6 +3437,795 @@
    "groups_basis": "FY20 net sales from operations, inter-segment sales included (20-F for FY2020; corporate and other activities and eliminations not shown)",
    "dividend_annual": 0.36,
    "dividend_note": "the FY2020 dividend, €0.36 (20-F for FY2020)"
+  },
+  {
+   "published": "2022-04-11",
+   "source": "EN149",
+   "sources": [
+    "EN149",
+    "EN140",
+    "EN128",
+    "EN119",
+    "EN111",
+    "EN101"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY21",
+   "why": "Eni 'engages in the exploration and production of oil and natural gas, processing, transportation and refining of crude oil, transport of natural gas, storage and distribution of petroleum products and the production of base chemicals, plastics, and elastomers'; 'The price of crude oil has a history of volatility because, like other commodities, it is influenced by the ups and downs in the economic cycle and several other macro-variables that are beyond management’s control. Lower hydrocarbon prices from one year to another negatively affect the Group’s consolidated results of operations and cash flow'; 'There is strong competition worldwide, both within the oil industry and with other industries, to supply energy and petroleum products to the industrial, commercial and residential energy markets'; and among its risk factors, climate rules 'are expected to bring about a gradual reduction in the use of fossil fuels over the medium to long-term, notably through the diversification of the energy mix, likely reducing local demand for fossil fuels and negatively affecting global demand for oil and natural gas' (its own 20-F for FY2021): earnings that move with the commodity cycle, by the company's own account",
+   "theme_words": {
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "crypto",
+    "GENAI": "generative AI",
+    "GLP1": "GLP-1"
+   },
+   "cloud_quote": "The adoption of new technologies, such as the Internet of Things (IoT) or the migration to the cloud",
+   "cloud_uses": 1,
+   "transition": {
+    "doc": "20-F for FY2021",
+    "risk_quote": "are expected to bring about a gradual reduction in the use of fossil fuels over the medium to long-term, notably through the diversification of the energy mix, likely reducing local demand for fossil fuels and negatively affecting global demand for oil and natural gas",
+    "more": null
+   },
+   "ev": {
+    "doc": "20-F for FY2021",
+    "risk_quote": "mass adoption of electric vehicles trigger a structural decline in worldwide demand for oil and natural gas",
+    "stations": "4,078 service stations in Italy at the end of 2021"
+   },
+   "eps_normalized": {
+    "2012": 1.34,
+    "2013": 1.6,
+    "2014": 0.48,
+    "2017": 0.94,
+    "2018": 1.15,
+    "2021": 1.6
+   },
+   "eps_sources": {
+    "2012": "EN101",
+    "2013": "EN111",
+    "2014": "EN119",
+    "2015": "EN128",
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN149",
+    "2020": "EN149",
+    "2021": "EN149"
+   },
+   "eps_excluded": {
+    "2015": "a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items",
+    "2016": "a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them",
+    "2019": "its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them",
+    "2020": "a loss of €(2.42) a share from continuing operations, and still a loss without the €6,940M of special items after tax; no published figure excludes only them"
+   },
+   "eps_reported": {
+    "2015": -2.21,
+    "2016": -0.29,
+    "2019": 0.04,
+    "2020": -2.42
+   },
+   "revenue_eur_b": {
+    "2012": 115.419,
+    "2013": 104.117,
+    "2014": 98.218,
+    "2015": 72.286,
+    "2016": 55.762,
+    "2017": 66.919,
+    "2018": 75.822,
+    "2019": 69.881,
+    "2020": 43.987,
+    "2021": 76.575
+   },
+   "revenue_sources": {
+    "2012": "EN101",
+    "2013": "EN111",
+    "2014": "EN119",
+    "2015": "EN128",
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN149",
+    "2020": "EN149",
+    "2021": "EN149"
+   },
+   "diluted_shares_m": {
+    "2012": 3623.0,
+    "2013": 3623.0,
+    "2014": 3610.0,
+    "2015": 3601.0,
+    "2016": 3601.0,
+    "2017": 3601.0,
+    "2018": 3601.0,
+    "2019": 3594.5,
+    "2020": 3572.5,
+    "2021": 3573.6
+   },
+   "shares_sources": {
+    "2012": "EN101",
+    "2013": "EN111",
+    "2014": "EN119",
+    "2015": "EN128",
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN149",
+    "2020": "EN149",
+    "2021": "EN149"
+   },
+   "eps_basis": "",
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 13.95,
+   "prev_fy_pretax_margin_note": "FY21 profit before income taxes €10,685M / sales from operations €76,575M (20-F for FY2021)",
+   "prev_fy_sales_growth": 74.1,
+   "prev_fy_production_pct": -2.7,
+   "prev_fy_production_note": "1,566 thousand barrels of oil equivalent a day available for sale vs 1,609, 20-F for FY2021",
+   "tax_rate": 0.4534,
+   "tax_note": "FY21 effective rate: income taxes €4,845M / profit before income taxes €10,685M (20-F for FY2021)",
+   "fcf_b": 7.63,
+   "fcf_label": "FY21",
+   "fcf_note": "operating cash flow €12,861M less capital expenditures €5,234M",
+   "cash_b": 8.265,
+   "cash_return_text": "€400M of purchases of treasury shares and €2,358M of dividends paid to Eni's shareholders in FY21",
+   "business_line": "Exploration & Production, Global Gas & LNG Portfolio, Refining & Marketing and Chemicals, Plenitude & Power",
+   "normalization": "reported net profit per share, fully diluted, each year from the latest 20-F that reports it, IFRS throughout: 2012-2021 without the operations discontinued in those years, exploration on the successful-effort method; the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; FY15 €(2.21) is excluded: a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items; FY16 €(0.29) is excluded: a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them; FY19 €0.04 is excluded: its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them; FY20 €(2.42) is excluded: a loss of €(2.42) a share from continuing operations, and still a loss without the €6,940M of special items after tax; no published figure excludes only them",
+   "groups": [
+    [
+     "Exploration & Production",
+     21.742,
+     60.0
+    ],
+    [
+     "Global Gas & LNG Portfolio",
+     20.843,
+     195.6
+    ],
+    [
+     "Refining & Marketing and Chemicals",
+     40.374,
+     59.3
+    ],
+    [
+     "Plenitude & Power",
+     11.187,
+     48.4
+    ]
+   ],
+   "groups_basis": "FY21 sales from operations, inter-segment sales included (20-F for FY2021; corporate and other activities and eliminations not shown)",
+   "dividend_annual": 0.86,
+   "dividend_note": "the FY2021 dividend, €0.86 (20-F for FY2021)"
+  },
+  {
+   "published": "2023-04-05",
+   "source": "EN158",
+   "sources": [
+    "EN158",
+    "EN149",
+    "EN140",
+    "EN128",
+    "EN119",
+    "EN111"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY22",
+   "why": "Eni 'engages in the exploration and production of oil and natural gas, processing, transportation and refining of crude oil, transport of natural gas, storage and distribution of petroleum products and the production of base chemicals, plastics, and elastomers'; 'The price of crude oil has a history of volatility because, like other commodities, it is influenced by the ups and downs in the economic cycle and several other macro-variables that are beyond management’s control. Lower hydrocarbon prices from one year to another negatively affect the Group’s consolidated results of operations and cash flow'; 'There is strong competition worldwide, both within the oil industry and with other industries, to supply energy and petroleum products to the industrial, commercial, and residential energy markets'; and among its risk factors, climate rules 'are expected to bring about a gradual reduction in the use of fossil fuels over the medium to long-term, notably through the diversification of the energy mix, likely reducing local demand for fossil fuels and negatively affecting global demand for oil and natural gas' (its own 20-F for FY2022): earnings that move with the commodity cycle, by the company's own account",
+   "theme_words": {
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "crypto",
+    "GENAI": "generative AI",
+    "GLP1": "GLP-1"
+   },
+   "cloud_quote": "The adoption of new technologies, such as the Internet of Things (IoT) or the migration to the cloud",
+   "cloud_uses": 1,
+   "transition": {
+    "doc": "20-F for FY2022",
+    "risk_quote": "are expected to bring about a gradual reduction in the use of fossil fuels over the medium to long-term, notably through the diversification of the energy mix, likely reducing local demand for fossil fuels and negatively affecting global demand for oil and natural gas",
+    "more": null
+   },
+   "ev": {
+    "doc": "20-F for FY2022",
+    "risk_quote": "mass adoption of electric vehicles trigger a structural decline in worldwide demand for oil and natural gas",
+    "stations": "4,003 service stations in Italy at the end of 2022"
+   },
+   "eps_normalized": {
+    "2013": 1.6,
+    "2014": 0.48,
+    "2017": 0.94,
+    "2018": 1.15,
+    "2021": 1.6,
+    "2022": 3.95
+   },
+   "eps_sources": {
+    "2013": "EN111",
+    "2014": "EN119",
+    "2015": "EN128",
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN149",
+    "2020": "EN158",
+    "2021": "EN158",
+    "2022": "EN158"
+   },
+   "eps_excluded": {
+    "2015": "a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items",
+    "2016": "a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them",
+    "2019": "its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them",
+    "2020": "a loss of €(2.42) a share from continuing operations, and still a loss without the €6,940M of special items after tax; no published figure excludes only them"
+   },
+   "eps_reported": {
+    "2015": -2.21,
+    "2016": -0.29,
+    "2019": 0.04,
+    "2020": -2.42
+   },
+   "revenue_eur_b": {
+    "2013": 104.117,
+    "2014": 98.218,
+    "2015": 72.286,
+    "2016": 55.762,
+    "2017": 66.919,
+    "2018": 75.822,
+    "2019": 69.881,
+    "2020": 43.987,
+    "2021": 76.575,
+    "2022": 132.512
+   },
+   "revenue_sources": {
+    "2013": "EN111",
+    "2014": "EN119",
+    "2015": "EN128",
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN149",
+    "2020": "EN158",
+    "2021": "EN158",
+    "2022": "EN158"
+   },
+   "diluted_shares_m": {
+    "2013": 3623.0,
+    "2014": 3610.0,
+    "2015": 3601.0,
+    "2016": 3601.0,
+    "2017": 3601.0,
+    "2018": 3601.0,
+    "2019": 3594.5,
+    "2020": 3572.5,
+    "2021": 3573.6,
+    "2022": 3490.0
+   },
+   "shares_sources": {
+    "2013": "EN111",
+    "2014": "EN119",
+    "2015": "EN128",
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN149",
+    "2020": "EN158",
+    "2021": "EN158",
+    "2022": "EN158"
+   },
+   "eps_basis": "",
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 16.64,
+   "prev_fy_pretax_margin_note": "FY22 profit before income taxes €22,049M / sales from operations €132,512M (20-F for FY2022)",
+   "prev_fy_sales_growth": 73.0,
+   "prev_fy_production_pct": -5.0,
+   "prev_fy_production_note": "1,487 thousand barrels of oil equivalent a day available for sale vs 1,566, 20-F for FY2022",
+   "tax_rate": 0.3668,
+   "tax_note": "FY22 effective rate: income taxes €8,088M / profit before income taxes €22,049M (20-F for FY2022)",
+   "fcf_b": 9.4,
+   "fcf_label": "FY22",
+   "fcf_note": "operating cash flow €17,460M less capital expenditures €8,056M",
+   "cash_b": 10.181,
+   "cash_return_text": "€2,400M of purchases of treasury shares and €3,009M of dividends paid to Eni's shareholders in FY22",
+   "business_line": "Exploration & Production, Global Gas & LNG Portfolio, Refining & Marketing and Chemicals, Plenitude & Power",
+   "normalization": "reported net profit per share, fully diluted, each year from the latest 20-F that reports it, IFRS throughout: 2013-2022 without the operations discontinued in those years, exploration on the successful-effort method; the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; FY15 €(2.21) is excluded: a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items; FY16 €(0.29) is excluded: a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them; FY19 €0.04 is excluded: its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them; FY20 €(2.42) is excluded: a loss of €(2.42) a share from continuing operations, and still a loss without the €6,940M of special items after tax; no published figure excludes only them",
+   "groups": [
+    [
+     "Exploration & Production",
+     31.2,
+     43.5
+    ],
+    [
+     "Global Gas & LNG Portfolio",
+     48.586,
+     133.1
+    ],
+    [
+     "Refining & Marketing and Chemicals",
+     59.178,
+     46.6
+    ],
+    [
+     "Plenitude & Power",
+     20.883,
+     86.7
+    ]
+   ],
+   "groups_basis": "FY22 sales from operations, inter-segment sales included (20-F for FY2022; corporate and other activities and eliminations not shown)",
+   "dividend_annual": 0.88,
+   "dividend_note": "the FY2022 dividend, €0.88 (20-F for FY2022)"
+  },
+  {
+   "published": "2024-04-05",
+   "source": "EN167",
+   "sources": [
+    "EN167",
+    "EN158",
+    "EN149",
+    "EN140",
+    "EN128",
+    "EN119"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY23",
+   "why": "Eni 'engages in the exploration and production of oil and natural gas, processing, transportation and refining of crude oil, transport of natural gas, storage and distribution of petroleum products and the production of base chemicals, plastics, and elastomers'; 'The price of crude oil has a history of volatility because, like other commodities, it is influenced by the ups and downs in the economic cycle and by several macro-variables that are beyond management’s control. Lower hydrocarbon prices from one year to another negatively affect the Group’s consolidated results of operations and cash flow'; 'There is strong competition worldwide, both within the oil industry and with other industries, to supply energy and petroleum products to the industrial, commercial, and residential energy markets'; and among its risk factors, climate rules 'could negatively affect our investment returns, make our hydrocarbon-based products more expensive or less competitive, lengthen project implementation times, and reduce demand for hydrocarbons, as well as shift hydrocarbon demand toward relatively lower-carbon alternatives' (its own 20-F for FY2023): earnings that move with the commodity cycle, by the company's own account",
+   "theme_words": {
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "crypto",
+    "GENAI": "generative AI",
+    "GLP1": "GLP-1"
+   },
+   "cloud_quote": "The adoption of new technologies, such as the Internet of Things (IoT) or the migration to the cloud",
+   "cloud_uses": 5,
+   "transition": {
+    "doc": "20-F for FY2023",
+    "risk_quote": "could negatively affect our investment returns, make our hydrocarbon-based products more expensive or less competitive, lengthen project implementation times, and reduce demand for hydrocarbons, as well as shift hydrocarbon demand toward relatively lower-carbon alternatives",
+    "more": null
+   },
+   "ev": {
+    "doc": "20-F for FY2023",
+    "risk_quote": "mass adoption of electric vehicles trigger a structural decline in worldwide demand for oil and natural gas",
+    "stations": "3,976 service stations in Italy at the end of 2023"
+   },
+   "eps_normalized": {
+    "2014": 0.48,
+    "2017": 0.94,
+    "2018": 1.15,
+    "2021": 1.6,
+    "2022": 3.95,
+    "2023": 1.4
+   },
+   "eps_sources": {
+    "2014": "EN119",
+    "2015": "EN128",
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN149",
+    "2020": "EN158",
+    "2021": "EN167",
+    "2022": "EN167",
+    "2023": "EN167"
+   },
+   "eps_excluded": {
+    "2015": "a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items",
+    "2016": "a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them",
+    "2019": "its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them",
+    "2020": "a loss of €(2.42) a share from continuing operations, and still a loss without the €6,940M of special items after tax; no published figure excludes only them"
+   },
+   "eps_reported": {
+    "2015": -2.21,
+    "2016": -0.29,
+    "2019": 0.04,
+    "2020": -2.42
+   },
+   "revenue_eur_b": {
+    "2014": 98.218,
+    "2015": 72.286,
+    "2016": 55.762,
+    "2017": 66.919,
+    "2018": 75.822,
+    "2019": 69.881,
+    "2020": 43.987,
+    "2021": 76.575,
+    "2022": 132.512,
+    "2023": 93.717
+   },
+   "revenue_sources": {
+    "2014": "EN119",
+    "2015": "EN128",
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN149",
+    "2020": "EN158",
+    "2021": "EN167",
+    "2022": "EN167",
+    "2023": "EN167"
+   },
+   "diluted_shares_m": {
+    "2014": 3610.0,
+    "2015": 3601.0,
+    "2016": 3601.0,
+    "2017": 3601.0,
+    "2018": 3601.0,
+    "2019": 3594.5,
+    "2020": 3572.5,
+    "2021": 3573.6,
+    "2022": 3490.0,
+    "2023": 3327.1
+   },
+   "shares_sources": {
+    "2014": "EN119",
+    "2015": "EN128",
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN149",
+    "2020": "EN158",
+    "2021": "EN167",
+    "2022": "EN167",
+    "2023": "EN167"
+   },
+   "eps_basis": "",
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 10.91,
+   "prev_fy_pretax_margin_note": "FY23 profit before income taxes €10,228M / sales from operations €93,717M (20-F for FY2023)",
+   "prev_fy_sales_growth": -29.3,
+   "prev_fy_production_pct": 2.8,
+   "prev_fy_production_note": "1,529 thousand barrels of oil equivalent a day available for sale vs 1,487, 20-F for FY2023",
+   "tax_rate": 0.5248,
+   "tax_note": "FY23 effective rate: income taxes €5,368M / profit before income taxes €10,228M (20-F for FY2023)",
+   "fcf_b": 5.9,
+   "fcf_label": "FY23",
+   "fcf_note": "operating cash flow €15,119M less capital expenditures €9,215M",
+   "cash_b": 10.205,
+   "cash_return_text": "€1,803M of purchases of treasury shares and €3,046M of dividends paid to Eni's shareholders in FY23",
+   "business_line": "Exploration & Production, Global Gas & LNG Portfolio, Enilive, Refining and Chemicals, Plenitude & Power",
+   "normalization": "reported net profit per share, fully diluted, each year from the latest 20-F that reports it, IFRS throughout: 2014-2023 without the operations discontinued in those years, exploration on the successful-effort method; the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; FY15 €(2.21) is excluded: a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items; FY16 €(0.29) is excluded: a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them; FY19 €0.04 is excluded: its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them; FY20 €(2.42) is excluded: a loss of €(2.42) a share from continuing operations, and still a loss without the €6,940M of special items after tax; no published figure excludes only them",
+   "groups": [
+    [
+     "Exploration & Production",
+     23.903,
+     -23.4
+    ],
+    [
+     "Global Gas & LNG Portfolio",
+     20.139,
+     -58.5
+    ],
+    [
+     "Enilive, Refining and Chemicals",
+     52.558,
+     -11.2
+    ],
+    [
+     "Plenitude & Power",
+     14.256,
+     -31.7
+    ]
+   ],
+   "groups_basis": "FY23 sales from operations, inter-segment sales included (20-F for FY2023; corporate and other activities and eliminations not shown)",
+   "dividend_annual": 0.94,
+   "dividend_note": "the FY2023 dividend, €0.94 (20-F for FY2023)"
+  },
+  {
+   "published": "2025-04-04",
+   "source": "EN176",
+   "sources": [
+    "EN176",
+    "EN167",
+    "EN158",
+    "EN149",
+    "EN140",
+    "EN128"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY24",
+   "why": "Eni 'engages in the exploration and production of oil and natural gas, processing, transportation and refining of crude oil, transport of natural gas, storage and distribution of petroleum products and the production of base chemicals, plastics, and elastomers'; 'Eni is primarily in a commodities business that by nature is exposed to the price volatility of the relevant commodities. Lower hydrocarbon prices negatively affect the Group’s consolidated results of operations and cash flow'; 'There is strong competition worldwide, both within the oil industry and with other industries, to supply energy and petroleum products to the industrial, commercial, and residential energy markets'; and among its risk factors, climate rules 'could negatively affect our investment returns, make our hydrocarbon-based products more expensive or less competitive, lengthen project implementation times, and reduce demand for hydrocarbons, as well as shift hydrocarbon demand toward relatively lower-carbon alternatives' (its own 20-F for FY2024): earnings that move with the commodity cycle, by the company's own account",
+   "theme_words": {
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "crypto",
+    "GENAI": "generative AI",
+    "GLP1": "GLP-1"
+   },
+   "cloud_quote": "The adoption of new technologies, such as the Internet of Things (IoT) or the migration to the cloud",
+   "cloud_uses": 5,
+   "transition": {
+    "doc": "20-F for FY2024",
+    "risk_quote": "could negatively affect our investment returns, make our hydrocarbon-based products more expensive or less competitive, lengthen project implementation times, and reduce demand for hydrocarbons, as well as shift hydrocarbon demand toward relatively lower-carbon alternatives",
+    "more": "Rising concerns about climate change and the effects of the energy transition could lead to a decline in demand for hydrocarbons and potentially lower prices"
+   },
+   "ev": {
+    "doc": "20-F for FY2024",
+    "risk_quote": "mass adoption of electric vehicles trigger a structural decline in worldwide demand for oil and natural gas",
+    "stations": "3,925 service stations in Italy at the end of 2024"
+   },
+   "eps_normalized": {
+    "2017": 0.94,
+    "2018": 1.15,
+    "2021": 1.6,
+    "2022": 3.95,
+    "2023": 1.4,
+    "2024": 0.78
+   },
+   "eps_sources": {
+    "2015": "EN128",
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN149",
+    "2020": "EN158",
+    "2021": "EN167",
+    "2022": "EN176",
+    "2023": "EN176",
+    "2024": "EN176"
+   },
+   "eps_excluded": {
+    "2015": "a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items",
+    "2016": "a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them",
+    "2019": "its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them",
+    "2020": "a loss of €(2.42) a share from continuing operations, and still a loss without the €6,940M of special items after tax; no published figure excludes only them"
+   },
+   "eps_reported": {
+    "2015": -2.21,
+    "2016": -0.29,
+    "2019": 0.04,
+    "2020": -2.42
+   },
+   "revenue_eur_b": {
+    "2015": 72.286,
+    "2016": 55.762,
+    "2017": 66.919,
+    "2018": 75.822,
+    "2019": 69.881,
+    "2020": 43.987,
+    "2021": 76.575,
+    "2022": 132.512,
+    "2023": 93.717,
+    "2024": 88.797
+   },
+   "revenue_sources": {
+    "2015": "EN128",
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN149",
+    "2020": "EN158",
+    "2021": "EN167",
+    "2022": "EN176",
+    "2023": "EN176",
+    "2024": "EN176"
+   },
+   "diluted_shares_m": {
+    "2015": 3601.0,
+    "2016": 3601.0,
+    "2017": 3601.0,
+    "2018": 3601.0,
+    "2019": 3594.5,
+    "2020": 3572.5,
+    "2021": 3573.6,
+    "2022": 3490.0,
+    "2023": 3327.1,
+    "2024": 3230.4
+   },
+   "shares_sources": {
+    "2015": "EN128",
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN149",
+    "2020": "EN158",
+    "2021": "EN167",
+    "2022": "EN176",
+    "2023": "EN176",
+    "2024": "EN176"
+   },
+   "eps_basis": "",
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 7.31,
+   "prev_fy_pretax_margin_note": "FY24 profit before income taxes €6,489M / sales from operations €88,797M (20-F for FY2024)",
+   "prev_fy_sales_growth": -5.2,
+   "prev_fy_production_pct": 2.8,
+   "prev_fy_production_note": "1,572 thousand barrels of oil equivalent a day available for sale vs 1,529, 20-F for FY2024",
+   "tax_rate": 0.574,
+   "tax_note": "FY24 effective rate: income taxes €3,725M / profit before income taxes €6,489M (20-F for FY2024)",
+   "fcf_b": 4.61,
+   "fcf_label": "FY24",
+   "fcf_note": "operating cash flow €13,092M less capital expenditures €8,485M",
+   "cash_b": 8.183,
+   "cash_return_text": "€2,012M of purchases of treasury shares and €3,068M of dividends paid to Eni's shareholders in FY24",
+   "business_line": "Exploration & Production, Global Gas & LNG Portfolio and Power, Enilive and Plenitude, Refining and Chemicals",
+   "normalization": "reported net profit per share, fully diluted, each year from the latest 20-F that reports it, IFRS throughout: 2015-2024 without the operations discontinued in those years, exploration on the successful-effort method; the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; FY15 €(2.21) is excluded: a loss of €(2.21) a share from continuing operations; no published figure excludes only its special items; FY16 €(0.29) is excluded: a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them; FY19 €0.04 is excluded: its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them; FY20 €(2.42) is excluded: a loss of €(2.42) a share from continuing operations, and still a loss without the €6,940M of special items after tax; no published figure excludes only them",
+   "groups": [
+    [
+     "Exploration & Production",
+     54.44,
+     -2.4
+    ],
+    [
+     "Global Gas & LNG Portfolio and Power",
+     18.876,
+     -21.9
+    ],
+    [
+     "Enilive and Plenitude",
+     31.301,
+     -4.8
+    ],
+    [
+     "Refining and Chemicals",
+     21.21,
+     -8.0
+    ]
+   ],
+   "groups_basis": "FY24 sales from operations, inter-segment sales included (20-F for FY2024; corporate and other activities and eliminations not shown)",
+   "dividend_annual": 1.0,
+   "dividend_note": "the FY2024 dividend, €1.00 (20-F for FY2024)"
+  },
+  {
+   "published": "2026-03-24",
+   "source": "EN185",
+   "sources": [
+    "EN185",
+    "EN176",
+    "EN167",
+    "EN158",
+    "EN149",
+    "EN140"
+   ],
+   "company": "Eni S.p.A.",
+   "exchange": "Borsa Italiana",
+   "listed_symbol": "ENI",
+   "fy_label": "FY25",
+   "why": "Eni 'engages in the exploration and production of oil and natural gas, processing, transportation and refining of crude oil, transport of natural gas, storage and distribution of petroleum products and the production of base chemicals, plastics, and elastomers'; 'Eni is primarily in a commodities business that has a history of price volatility. Lower hydrocarbon prices negatively affect the Group’s consolidated results of operations and cash flow'; 'There is strong competition worldwide, both within the oil industry and with other industries, to supply energy and petroleum products to the industrial, commercial, and residential energy markets'; and among its risk factors, climate rules 'could negatively affect our investment returns, make our hydrocarbon-based products more expensive or less competitive, lengthen project implementation times, and reduce demand for hydrocarbons, as well as shift hydrocarbon demand toward relatively lower-carbon alternatives' (its own 20-F for FY2025): earnings that move with the commodity cycle, by the company's own account",
+   "theme_words": {
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "crypto",
+    "GENAI": "generative AI",
+    "GLP1": "GLP-1"
+   },
+   "cloud_quote": "The adoption of new technologies, such as the Internet of Things (IoT) or the migration to the cloud",
+   "cloud_uses": 5,
+   "transition": {
+    "doc": "20-F for FY2025",
+    "risk_quote": "could negatively affect our investment returns, make our hydrocarbon-based products more expensive or less competitive, lengthen project implementation times, and reduce demand for hydrocarbons, as well as shift hydrocarbon demand toward relatively lower-carbon alternatives",
+    "more": "Rising concerns about climate change and the effects of the energy transition could lead to a decline in demand for hydrocarbons and potentially lower prices"
+   },
+   "ev": {
+    "doc": "20-F for FY2025",
+    "risk_quote": "mass adoption of electric vehicles trigger a structural decline in worldwide demand for oil and natural gas",
+    "stations": "3,982 service stations in Italy at the end of 2025"
+   },
+   "eps_normalized": {
+    "2017": 0.94,
+    "2018": 1.15,
+    "2021": 1.6,
+    "2022": 3.95,
+    "2023": 1.4,
+    "2024": 0.78,
+    "2025": 0.78
+   },
+   "eps_sources": {
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN149",
+    "2020": "EN158",
+    "2021": "EN167",
+    "2022": "EN176",
+    "2023": "EN185",
+    "2024": "EN185",
+    "2025": "EN185"
+   },
+   "eps_excluded": {
+    "2016": "a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them",
+    "2019": "its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them",
+    "2020": "a loss of €(2.42) a share from continuing operations, and still a loss without the €6,940M of special items after tax; no published figure excludes only them"
+   },
+   "eps_reported": {
+    "2016": -0.29,
+    "2019": 0.04,
+    "2020": -2.42
+   },
+   "revenue_eur_b": {
+    "2016": 55.762,
+    "2017": 66.919,
+    "2018": 75.822,
+    "2019": 69.881,
+    "2020": 43.987,
+    "2021": 76.575,
+    "2022": 132.512,
+    "2023": 93.717,
+    "2024": 88.797,
+    "2025": 82.151
+   },
+   "revenue_sources": {
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN149",
+    "2020": "EN158",
+    "2021": "EN167",
+    "2022": "EN176",
+    "2023": "EN185",
+    "2024": "EN185",
+    "2025": "EN185"
+   },
+   "diluted_shares_m": {
+    "2016": 3601.0,
+    "2017": 3601.0,
+    "2018": 3601.0,
+    "2019": 3594.5,
+    "2020": 3572.5,
+    "2021": 3573.6,
+    "2022": 3490.0,
+    "2023": 3327.1,
+    "2024": 3230.4,
+    "2025": 3088.1
+   },
+   "shares_sources": {
+    "2016": "EN140",
+    "2017": "EN140",
+    "2018": "EN140",
+    "2019": "EN149",
+    "2020": "EN158",
+    "2021": "EN167",
+    "2022": "EN176",
+    "2023": "EN185",
+    "2024": "EN185",
+    "2025": "EN185"
+   },
+   "eps_basis": "",
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 7.03,
+   "prev_fy_pretax_margin_note": "FY25 profit before income taxes €5,778M / sales from operations €82,151M (20-F for FY2025)",
+   "prev_fy_sales_growth": -7.5,
+   "prev_fy_production_pct": 1.4,
+   "prev_fy_production_note": "1,594 thousand barrels of oil equivalent a day available for sale vs 1,572, 20-F for FY2025",
+   "tax_rate": 0.5227,
+   "tax_note": "FY25 effective rate: income taxes €3,020M / profit before income taxes €5,778M (20-F for FY2025)",
+   "fcf_b": 4.68,
+   "fcf_label": "FY25",
+   "fcf_note": "operating cash flow €13,330M less capital expenditures €8,647M",
+   "cash_b": 8.421,
+   "cash_return_text": "€1,896M of purchases of treasury shares and €3,080M of dividends paid to Eni's shareholders in FY25",
+   "business_line": "Exploration & Production, Global Gas & LNG Portfolio and Power, Enilive and Plenitude, Refining and Chemicals",
+   "normalization": "reported net profit per share, fully diluted, each year from the latest 20-F that reports it, IFRS throughout: 2016-2025 without the operations discontinued in those years, exploration on the successful-effort method; the company's adjusted net profit also leaves out inventory holding gains and losses, which recur every year, so it is not used; FY16 €(0.29) is excluded: a loss of €(0.29) a share from continuing operations, and still a loss without the €831M of special items after tax; no published figure excludes only them; FY19 €0.04 is excluded: its special items after tax, a net charge of €2,885M, exceed its €148M net profit, and no published figure excludes only them; FY20 €(2.42) is excluded: a loss of €(2.42) a share from continuing operations, and still a loss without the €6,940M of special items after tax; no published figure excludes only them",
+   "groups": [
+    [
+     "Exploration & Production",
+     50.367,
+     -7.5
+    ],
+    [
+     "Global Gas & LNG Portfolio and Power",
+     17.12,
+     -9.3
+    ],
+    [
+     "Enilive and Plenitude",
+     29.278,
+     -6.5
+    ],
+    [
+     "Refining and Chemicals",
+     18.179,
+     -14.3
+    ]
+   ],
+   "groups_basis": "FY25 sales from operations, inter-segment sales included (20-F for FY2025; corporate and other activities and eliminations not shown)",
+   "dividend_annual": 1.05,
+   "dividend_note": "the FY2025 dividend, €1.05 (20-F for FY2025)"
   }
  ],
  "prints": [
@@ -5540,6 +6637,838 @@
    "gas_pct": 7.3,
    "refining_pct": 19.5,
    "refining_note": "with Eni's 20% of ADNOC Refining in both quarters"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-18",
+   "source": "EN146",
+   "release": "Feb 18",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '18 February 2022 - 7:45 AM CET'",
+   "raw": {
+    "rev_m": 26761.0,
+    "rev_prior_m": 11631.0,
+    "pretax_m": 5390.0,
+    "pretax_prior_m": -301.0,
+    "oe_kbd": 1737.0,
+    "oe_prior_kbd": 1713.0,
+    "gas_bcm": 18.88,
+    "gas_prior_bcm": 18.57,
+    "ref_mt": 6.96,
+    "ref_prior_mt": 6.41
+   },
+   "sales_note": "sales from operations €26,761M vs €11,631M",
+   "pretax_margin_note": "profit before income taxes €5,390M vs €(301)M",
+   "production_note": "1,737 vs 1,713 thousand barrels of oil equivalent a day; +2.7% net of price effects, the company's own figure, shown only",
+   "eps_q": 1.06,
+   "eps_q_prior": -0.22,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €2,110M vs €50M, shown only",
+   "diluted_shares_m": 3556.5,
+   "capex_note": "€1,645M vs €1,187M",
+   "next_print": "Q1 2022 print (late April)",
+   "sales_b": 26.761,
+   "sales_pct": 130.1,
+   "pretax_margin": 20.14,
+   "pretax_margin_bp": 2272.9,
+   "production_pct": 1.4,
+   "gas_pct": 1.7,
+   "refining_pct": 8.6,
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 1.69,
+    "revenue_eur_b": 76.57,
+    "diluted_shares_m": 3573.6,
+    "normalization_note": "FY21 €1.69 net profit per share, fully diluted, from the Q4 2021 release",
+    "pretax_margin": 14.5,
+    "pretax_margin_note": "FY21 profit before income taxes €11,103M / sales from operations €76,570M (Q4 2021 release)",
+    "sales_growth": 74.1,
+    "production_pct": -2.9,
+    "production_note": "1,682 thousand barrels of oil equivalent a day vs 1,733, Q4 2021 release",
+    "tax_rate": 0.4464,
+    "tax_note": "FY21 effective rate: income taxes €4,956M / profit before income taxes €11,103M",
+    "eps_basis": ""
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-29",
+   "source": "EN150",
+   "release": "Apr 29",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '29 April 2022 - 7:45 AM CEST'",
+   "raw": {
+    "rev_m": 32129.0,
+    "rev_prior_m": 14494.0,
+    "pretax_m": 5884.0,
+    "pretax_prior_m": 1761.0,
+    "oe_kbd": 1654.0,
+    "oe_prior_kbd": 1704.0,
+    "gas_bcm": 18.26,
+    "gas_prior_bcm": 17.48,
+    "ref_mt": 6.07,
+    "ref_prior_mt": 6.4
+   },
+   "sales_note": "sales from operations €32,129M vs €14,494M",
+   "pretax_margin_note": "profit before income taxes €5,884M vs €1,761M",
+   "production_note": "1,654 vs 1,704 thousand barrels of oil equivalent a day",
+   "eps_q": 1.0,
+   "eps_q_prior": 0.24,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €3,270M vs €270M, shown only",
+   "diluted_shares_m": 3547.4,
+   "capex_note": "€1,364M vs €1,139M",
+   "next_print": "Q2 2022 print (late July)",
+   "sales_b": 32.129,
+   "sales_pct": 121.7,
+   "pretax_margin": 18.31,
+   "pretax_margin_bp": 616.4,
+   "production_pct": -2.9,
+   "gas_pct": 4.5,
+   "refining_pct": -5.2
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-29",
+   "source": "EN153",
+   "release": "Jul 29",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '29 July 2022 - 7:42 AM CEST'",
+   "raw": {
+    "rev_m": 31556.0,
+    "rev_prior_m": 16294.0,
+    "pretax_m": 6419.0,
+    "pretax_prior_m": 1196.0,
+    "oe_kbd": 1578.0,
+    "oe_prior_kbd": 1597.0,
+    "gas_bcm": 13.38,
+    "gas_prior_bcm": 16.95,
+    "ref_mt": 7.41,
+    "ref_prior_mt": 6.75
+   },
+   "sales_note": "sales from operations €31,556M vs €16,294M",
+   "pretax_margin_note": "profit before income taxes €6,419M vs €1,196M",
+   "production_note": "1,578 vs 1,597 thousand barrels of oil equivalent a day",
+   "eps_q": 1.07,
+   "eps_q_prior": 0.06,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €3,808M vs €929M, shown only",
+   "diluted_shares_m": 3544.5,
+   "capex_note": "€1,829M vs €1,248M",
+   "next_print": "Q3 2022 print (late October)",
+   "sales_b": 31.556,
+   "sales_pct": 93.7,
+   "pretax_margin": 20.34,
+   "pretax_margin_bp": 1300.1,
+   "production_pct": -1.2,
+   "gas_pct": -21.1,
+   "refining_pct": 9.8
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-28",
+   "source": "EN154",
+   "release": "Oct 28",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '28 October 2022 - 7:45 AM CEST'",
+   "raw": {
+    "rev_m": 37302.0,
+    "rev_prior_m": 19021.0,
+    "pretax_m": 9303.0,
+    "pretax_prior_m": 2756.0,
+    "oe_kbd": 1578.0,
+    "oe_prior_kbd": 1688.0,
+    "gas_bcm": 13.33,
+    "gas_prior_bcm": 17.14,
+    "ref_mt": 7.05,
+    "ref_prior_mt": 7.28
+   },
+   "sales_note": "sales from operations €37,302M vs €19,021M",
+   "pretax_margin_note": "profit before income taxes €9,303M vs €2,756M",
+   "production_note": "1,578 vs 1,688 thousand barrels of oil equivalent a day, as published; the gas conversion rate updated on 2022-01-01 adds 8 of them",
+   "eps_q": 1.67,
+   "eps_q_prior": 0.33,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €3,730M vs €1,431M, shown only",
+   "diluted_shares_m": 3493.6,
+   "capex_note": "€2,099M vs €1,200M",
+   "next_print": "Q4 2022 print (February)",
+   "sales_b": 37.302,
+   "sales_pct": 96.1,
+   "pretax_margin": 24.94,
+   "pretax_margin_bp": 1045.0,
+   "production_pct": -6.5,
+   "gas_pct": -22.2,
+   "refining_pct": -3.2
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-02-23",
+   "source": "EN155",
+   "release": "Feb 23",
+   "release_time": "no hour given: used from the next trading day",
+   "raw": {
+    "rev_m": 31250.0,
+    "rev_prior_m": 26766.0,
+    "pretax_m": 460.0,
+    "pretax_prior_m": 4972.0,
+    "oe_kbd": 1617.0,
+    "oe_prior_kbd": 1737.0,
+    "gas_bcm": 15.55,
+    "gas_prior_bcm": 18.88,
+    "ref_mt": 6.59,
+    "ref_prior_mt": 6.97
+   },
+   "sales_note": "sales from operations €31,250M vs €26,766M",
+   "pretax_margin_note": "profit before income taxes €460M vs €4,972M",
+   "production_note": "1,617 vs 1,737 thousand barrels of oil equivalent a day, as published; the gas conversion rate updated on 2022-01-01 adds 8 of them",
+   "eps_q": 0.19,
+   "eps_q_prior": 0.97,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €2,503M vs €1,700M, shown only",
+   "diluted_shares_m": 3378.2,
+   "capex_note": "€2,764M vs €1,647M",
+   "next_print": "Q1 2023 print (late April)",
+   "sales_b": 31.25,
+   "sales_pct": 16.8,
+   "pretax_margin": 1.47,
+   "pretax_margin_bp": -1710.4,
+   "production_pct": -6.9,
+   "gas_pct": -17.6,
+   "refining_pct": -5.5,
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": 3.93,
+    "revenue_eur_b": 132.237,
+    "diluted_shares_m": 3490.0,
+    "normalization_note": "FY22 €3.93 net profit per share, fully diluted, from the Q4 2022 release",
+    "pretax_margin": 16.69,
+    "pretax_margin_note": "FY22 profit before income taxes €22,066M / sales from operations €132,237M (Q4 2022 release)",
+    "sales_growth": 72.7,
+    "production_pct": -4.3,
+    "production_note": "1,610 thousand barrels of oil equivalent a day vs 1,682, Q4 2022 release",
+    "tax_rate": 0.3708,
+    "tax_note": "FY22 effective rate: income taxes €8,182M / profit before income taxes €22,066M",
+    "eps_basis": ""
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-28",
+   "source": "EN159",
+   "release": "Apr 28",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '28 April 2023 - 7:45 AM CEST'",
+   "raw": {
+    "rev_m": 27185.0,
+    "rev_prior_m": 32129.0,
+    "pretax_m": 3581.0,
+    "pretax_prior_m": 5884.0,
+    "oe_kbd": 1656.0,
+    "oe_prior_kbd": 1662.0,
+    "gas_bcm": 14.84,
+    "gas_prior_bcm": 18.26,
+    "ref_mt": 6.71,
+    "ref_prior_mt": 6.07
+   },
+   "sales_note": "sales from operations €27,185M vs €32,129M",
+   "pretax_margin_note": "profit before income taxes €3,581M vs €5,884M",
+   "production_note": "1,656 vs 1,662 thousand barrels of oil equivalent a day",
+   "eps_q": 0.7,
+   "eps_q_prior": 1.0,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €2,907M vs €3,270M, shown only",
+   "diluted_shares_m": 3351.7,
+   "capex_note": "€2,119M vs €1,364M",
+   "next_print": "Q2 2023 print (late July)",
+   "sales_b": 27.185,
+   "sales_pct": -15.4,
+   "pretax_margin": 13.17,
+   "pretax_margin_bp": -514.1,
+   "production_pct": -0.4,
+   "gas_pct": -18.7,
+   "refining_pct": 10.5
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-28",
+   "source": "EN162",
+   "release": "Jul 28",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '28 July 2023 - 7:45 AM CEST'",
+   "raw": {
+    "rev_m": 19591.0,
+    "rev_prior_m": 31556.0,
+    "pretax_m": 2057.0,
+    "pretax_prior_m": 6419.0,
+    "oe_kbd": 1611.0,
+    "oe_prior_kbd": 1586.0,
+    "gas_bcm": 11.15,
+    "gas_prior_bcm": 13.38,
+    "ref_mt": 6.7,
+    "ref_prior_mt": 7.41
+   },
+   "sales_note": "sales from operations €19,591M vs €31,556M",
+   "pretax_margin_note": "profit before income taxes €2,057M vs €6,419M",
+   "production_note": "1,611 vs 1,586 thousand barrels of oil equivalent a day",
+   "eps_q": 0.08,
+   "eps_q_prior": 1.07,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €1,935M vs €3,808M, shown only",
+   "diluted_shares_m": 3344.3,
+   "capex_note": "€2,557M vs €1,829M",
+   "next_print": "Q3 2023 print (late October)",
+   "sales_b": 19.591,
+   "sales_pct": -37.9,
+   "pretax_margin": 10.5,
+   "pretax_margin_bp": -984.2,
+   "production_pct": 1.6,
+   "gas_pct": -16.7,
+   "refining_pct": -9.6
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-10-27",
+   "source": "EN163",
+   "release": "Oct 27",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '27 October 2023 - 7:45 AM CEST'",
+   "raw": {
+    "rev_m": 22319.0,
+    "rev_prior_m": 37302.0,
+    "pretax_m": 3438.0,
+    "pretax_prior_m": 9303.0,
+    "oe_kbd": 1635.0,
+    "oe_prior_kbd": 1578.0,
+    "gas_bcm": 10.91,
+    "gas_prior_bcm": 13.33,
+    "ref_mt": 7.07,
+    "ref_prior_mt": 7.05
+   },
+   "sales_note": "sales from operations €22,319M vs €37,302M",
+   "pretax_margin_note": "profit before income taxes €3,438M vs €9,303M",
+   "production_note": "1,635 vs 1,578 thousand barrels of oil equivalent a day, as published; the gas conversion rate updated on 2023-01-01 adds 5 of them",
+   "eps_q": 0.57,
+   "eps_q_prior": 1.67,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €1,818M vs €3,730M, shown only",
+   "diluted_shares_m": 3300.0,
+   "capex_note": "€1,873M vs €2,099M",
+   "next_print": "Q4 2023 print (February)",
+   "sales_b": 22.319,
+   "sales_pct": -40.2,
+   "pretax_margin": 15.4,
+   "pretax_margin_bp": -953.6,
+   "production_pct": 3.6,
+   "gas_pct": -18.2,
+   "refining_pct": 0.3
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-02-16",
+   "source": "EN164",
+   "release": "Feb 16",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '16 February 2024 - 7:45 AM CET'",
+   "raw": {
+    "rev_m": 24622.0,
+    "rev_prior_m": 31525.0,
+    "pretax_m": 1130.0,
+    "pretax_prior_m": 443.0,
+    "oe_kbd": 1708.0,
+    "oe_prior_kbd": 1617.0,
+    "gas_bcm": 13.61,
+    "gas_prior_bcm": 15.55,
+    "ref_mt": 6.92,
+    "ref_prior_mt": 6.59
+   },
+   "sales_note": "sales from operations €24,622M vs €31,525M",
+   "pretax_margin_note": "profit before income taxes €1,130M vs €443M",
+   "production_note": "1,708 vs 1,617 thousand barrels of oil equivalent a day, as published; the gas conversion rate updated on 2023-01-01 adds 5 of them",
+   "eps_q": 0.05,
+   "eps_q_prior": 0.21,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €1,638M vs €2,493M, shown only",
+   "diluted_shares_m": 3306.1,
+   "capex_note": "€2,666M vs €2,764M",
+   "next_print": "Q1 2024 print (late April)",
+   "sales_b": 24.622,
+   "sales_pct": -21.9,
+   "pretax_margin": 4.59,
+   "pretax_margin_bp": 318.4,
+   "production_pct": 5.6,
+   "gas_pct": -12.5,
+   "refining_pct": 5.0,
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": 1.4,
+    "revenue_eur_b": 93.717,
+    "diluted_shares_m": 3327.1,
+    "normalization_note": "FY23 €1.40 net profit per share, fully diluted, from the Q4 2023 release",
+    "pretax_margin": 10.89,
+    "pretax_margin_note": "FY23 profit before income taxes €10,206M / sales from operations €93,717M (Q4 2023 release)",
+    "sales_growth": -29.3,
+    "production_pct": 2.8,
+    "production_note": "1,655 thousand barrels of oil equivalent a day vs 1,610, Q4 2023 release",
+    "tax_rate": 0.5262,
+    "tax_note": "FY23 effective rate: income taxes €5,370M / profit before income taxes €10,206M",
+    "eps_basis": ""
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-24",
+   "source": "EN168",
+   "release": "Apr 24",
+   "release_time": "no hour given: used from the next trading day",
+   "raw": {
+    "rev_m": 22936.0,
+    "rev_prior_m": 27185.0,
+    "pretax_m": 2725.0,
+    "pretax_prior_m": 3581.0,
+    "oe_kbd": 1741.0,
+    "oe_prior_kbd": 1661.0,
+    "gas_bcm": 15.45,
+    "gas_prior_bcm": 14.84,
+    "ref_mt": 6.39,
+    "ref_prior_mt": 6.71
+   },
+   "sales_note": "sales from operations €22,936M vs €27,185M",
+   "pretax_margin_note": "profit before income taxes €2,725M vs €3,581M",
+   "production_note": "1,741 vs 1,661 thousand barrels of oil equivalent a day",
+   "eps_q": 0.37,
+   "eps_q_prior": 0.7,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €1,582M vs €2,907M, shown only",
+   "diluted_shares_m": 3264.6,
+   "capex_note": "€1,931M vs €2,119M",
+   "next_print": "Q2 2024 print (late July)",
+   "sales_b": 22.936,
+   "sales_pct": -15.6,
+   "pretax_margin": 11.88,
+   "pretax_margin_bp": -129.2,
+   "production_pct": 4.8,
+   "gas_pct": 4.1,
+   "refining_pct": -4.8
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-26",
+   "source": "EN170",
+   "release": "Jul 26",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '26 July 2024 - 7:30 AM CEST'",
+   "raw": {
+    "rev_m": 21715.0,
+    "rev_prior_m": 19591.0,
+    "pretax_m": 2072.0,
+    "pretax_prior_m": 2057.0,
+    "oe_kbd": 1712.0,
+    "oe_prior_kbd": 1616.0,
+    "gas_bcm": 9.38,
+    "gas_prior_bcm": 11.15,
+    "ref_mt": 5.81,
+    "ref_prior_mt": 6.69
+   },
+   "sales_note": "sales from operations €21,715M vs €19,591M",
+   "pretax_margin_note": "profit before income taxes €2,072M vs €2,057M",
+   "production_note": "1,712 vs 1,616 thousand barrels of oil equivalent a day",
+   "eps_q": 0.19,
+   "eps_q_prior": 0.08,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €1,519M vs €1,935M, shown only",
+   "diluted_shares_m": 3254.4,
+   "capex_note": "€2,021M vs €2,557M",
+   "next_print": "Q3 2024 print (late October)",
+   "sales_b": 21.715,
+   "sales_pct": 10.8,
+   "pretax_margin": 9.54,
+   "pretax_margin_bp": -95.8,
+   "production_pct": 5.9,
+   "gas_pct": -15.9,
+   "refining_pct": -13.2
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-25",
+   "source": "EN171",
+   "release": "Oct 25",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '25 October 2024 - 7:31 AM CEST'",
+   "raw": {
+    "rev_m": 20658.0,
+    "rev_prior_m": 22319.0,
+    "pretax_m": 1648.0,
+    "pretax_prior_m": 3438.0,
+    "oe_kbd": 1661.0,
+    "oe_prior_kbd": 1635.0,
+    "gas_bcm": 10.79,
+    "gas_prior_bcm": 10.91,
+    "ref_mt": 5.97,
+    "ref_prior_mt": 7.07
+   },
+   "sales_note": "sales from operations €20,658M vs €22,319M",
+   "pretax_margin_note": "profit before income taxes €1,648M vs €3,438M",
+   "production_note": "1,661 vs 1,635 thousand barrels of oil equivalent a day",
+   "eps_q": 0.16,
+   "eps_q_prior": 0.57,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €1,271M vs €1,818M, shown only",
+   "diluted_shares_m": 3223.1,
+   "capex_note": "€2,001M vs €1,873M",
+   "next_print": "Q4 2024 print (February)",
+   "sales_b": 20.658,
+   "sales_pct": -7.4,
+   "pretax_margin": 7.98,
+   "pretax_margin_bp": -742.6,
+   "production_pct": 1.6,
+   "gas_pct": -1.1,
+   "refining_pct": -15.6
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-02-27",
+   "source": "EN173",
+   "release": "Feb 27",
+   "release_time": "no hour given: used from the next trading day",
+   "raw": {
+    "rev_m": 23488.0,
+    "rev_prior_m": 24622.0,
+    "pretax_m": 61.0,
+    "pretax_prior_m": 1152.0,
+    "oe_kbd": 1716.0,
+    "oe_prior_kbd": 1708.0,
+    "gas_bcm": 15.26,
+    "gas_prior_bcm": 13.61,
+    "ref_mt": 6.04,
+    "ref_prior_mt": 6.92
+   },
+   "sales_note": "sales from operations €23,488M vs €24,622M",
+   "pretax_margin_note": "profit before income taxes €61M vs €1,152M",
+   "production_note": "1,716 vs 1,708 thousand barrels of oil equivalent a day",
+   "eps_q": 0.07,
+   "eps_q_prior": 0.05,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €892M vs €1,662M, shown only",
+   "diluted_shares_m": 3179.2,
+   "capex_note": "€2,532M vs €2,666M",
+   "next_print": "Q1 2025 print (late April)",
+   "sales_b": 23.488,
+   "sales_pct": -4.6,
+   "pretax_margin": 0.26,
+   "pretax_margin_bp": -441.9,
+   "production_pct": 0.5,
+   "gas_pct": 12.1,
+   "refining_pct": -12.7,
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": 0.79,
+    "revenue_eur_b": 88.797,
+    "diluted_shares_m": 3230.4,
+    "normalization_note": "FY24 €0.79 net profit per share, fully diluted, from the Q4 2024 release",
+    "pretax_margin": 7.33,
+    "pretax_margin_note": "FY24 profit before income taxes €6,506M / sales from operations €88,797M (Q4 2024 release)",
+    "sales_growth": -5.2,
+    "production_pct": 3.1,
+    "production_note": "1,707 thousand barrels of oil equivalent a day vs 1,655, Q4 2024 release",
+    "tax_rate": 0.5725,
+    "tax_note": "FY24 effective rate: income taxes €3,725M / profit before income taxes €6,506M",
+    "eps_basis": ""
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-04-24",
+   "source": "EN177",
+   "release": "Apr 24",
+   "release_time": "no hour given: used from the next trading day",
+   "raw": {
+    "rev_m": 22565.0,
+    "rev_prior_m": 22936.0,
+    "pretax_m": 2430.0,
+    "pretax_prior_m": 2725.0,
+    "oe_kbd": 1647.0,
+    "oe_prior_kbd": 1741.0,
+    "gas_bcm": 12.12,
+    "gas_prior_bcm": 15.45,
+    "ref_mt": 5.86,
+    "ref_prior_mt": 6.38
+   },
+   "sales_note": "sales from operations €22,565M vs €22,936M",
+   "pretax_margin_note": "profit before income taxes €2,430M vs €2,725M",
+   "production_note": "1,647 vs 1,741 thousand barrels of oil equivalent a day",
+   "eps_q": 0.36,
+   "eps_q_prior": 0.37,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €1,412M vs €1,582M, shown only",
+   "diluted_shares_m": 3126.0,
+   "capex_note": "€1,819M vs €1,931M",
+   "next_print": "Q2 2025 print (late July)",
+   "sales_b": 22.565,
+   "sales_pct": -1.6,
+   "pretax_margin": 10.77,
+   "pretax_margin_bp": -111.2,
+   "production_pct": -5.4,
+   "gas_pct": -21.6,
+   "refining_pct": -8.2
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-25",
+   "source": "EN179",
+   "release": "Jul 25",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '25 July 2025 - 7:30 AM CEST'",
+   "raw": {
+    "rev_m": 18767.0,
+    "rev_prior_m": 21715.0,
+    "pretax_m": 1405.0,
+    "pretax_prior_m": 2072.0,
+    "oe_kbd": 1668.0,
+    "oe_prior_kbd": 1712.0,
+    "gas_bcm": 9.01,
+    "gas_prior_bcm": 9.38,
+    "ref_mt": 6.38,
+    "ref_prior_mt": 5.82
+   },
+   "sales_note": "sales from operations €18,767M vs €21,715M",
+   "pretax_margin_note": "profit before income taxes €1,405M vs €2,072M",
+   "production_note": "1,668 vs 1,712 thousand barrels of oil equivalent a day",
+   "eps_q": 0.16,
+   "eps_q_prior": 0.19,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €1,134M vs €1,519M, shown only",
+   "diluted_shares_m": 3112.3,
+   "capex_note": "€1,954M vs €2,021M",
+   "next_print": "Q3 2025 print (late October)",
+   "sales_b": 18.767,
+   "sales_pct": -13.6,
+   "pretax_margin": 7.49,
+   "pretax_margin_bp": -205.5,
+   "production_pct": -2.6,
+   "gas_pct": -3.9,
+   "refining_pct": 9.6
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-24",
+   "source": "EN180",
+   "release": "Oct 24",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '24 October 2025 - 7:31 AM CEST'",
+   "raw": {
+    "rev_m": 20204.0,
+    "rev_prior_m": 20658.0,
+    "pretax_m": 1645.0,
+    "pretax_prior_m": 1648.0,
+    "oe_kbd": 1756.0,
+    "oe_prior_kbd": 1661.0,
+    "gas_bcm": 9.18,
+    "gas_prior_bcm": 10.79,
+    "ref_mt": 6.6,
+    "ref_prior_mt": 5.97
+   },
+   "sales_note": "sales from operations €20,204M vs €20,658M",
+   "pretax_margin_note": "profit before income taxes €1,645M vs €1,648M",
+   "production_note": "1,756 vs 1,661 thousand barrels of oil equivalent a day",
+   "eps_q": 0.24,
+   "eps_q_prior": 0.16,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €1,247M vs €1,271M, shown only",
+   "diluted_shares_m": 3073.8,
+   "capex_note": "€2,017M vs €2,001M",
+   "next_print": "Q4 2025 print (February)",
+   "sales_b": 20.204,
+   "sales_pct": -2.2,
+   "pretax_margin": 8.14,
+   "pretax_margin_bp": 16.4,
+   "production_pct": 5.7,
+   "gas_pct": -14.9,
+   "refining_pct": 10.6
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-02-26",
+   "source": "EN181",
+   "release": "Feb 26",
+   "release_time": "no hour given: used from the next trading day",
+   "raw": {
+    "rev_m": 20615.0,
+    "rev_prior_m": 23488.0,
+    "pretax_m": 298.0,
+    "pretax_prior_m": 44.0,
+    "oe_kbd": 1839.0,
+    "oe_prior_kbd": 1716.0,
+    "gas_bcm": 13.41,
+    "gas_prior_bcm": 15.26,
+    "ref_mt": 6.12,
+    "ref_prior_mt": 6.04
+   },
+   "sales_note": "sales from operations €20,615M vs €23,488M",
+   "pretax_margin_note": "profit before income taxes €298M vs €44M",
+   "production_note": "1,839 vs 1,716 thousand barrels of oil equivalent a day",
+   "eps_q": 0.01,
+   "eps_q_prior": 0.06,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €1,196M vs €885M, shown only",
+   "diluted_shares_m": 3039.8,
+   "capex_note": "€2,857M vs €2,532M",
+   "next_print": "Q1 2026 print (late April)",
+   "sales_b": 20.615,
+   "sales_pct": -12.2,
+   "pretax_margin": 1.45,
+   "pretax_margin_bp": 125.8,
+   "production_pct": 7.2,
+   "gas_pct": -12.1,
+   "refining_pct": 1.3,
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": 0.78,
+    "revenue_eur_b": 82.151,
+    "diluted_shares_m": 3088.1,
+    "normalization_note": "FY25 €0.78 net profit per share, fully diluted, from the Q4 2025 release",
+    "pretax_margin": 7.03,
+    "pretax_margin_note": "FY25 profit before income taxes €5,778M / sales from operations €82,151M (Q4 2025 release)",
+    "sales_growth": -7.5,
+    "production_pct": 1.2,
+    "production_note": "1,728 thousand barrels of oil equivalent a day vs 1,707, Q4 2025 release",
+    "tax_rate": 0.5227,
+    "tax_note": "FY25 effective rate: income taxes €3,020M / profit before income taxes €5,778M",
+    "eps_basis": ""
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-24",
+   "source": "EN186",
+   "release": "Apr 24",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '24 April 2026 - 7:32 AM CEST'",
+   "raw": {
+    "rev_m": 19742.0,
+    "rev_prior_m": 18858.0,
+    "pretax_m": 830.0,
+    "pretax_prior_m": 710.0,
+    "oe_kbd": 1798.0,
+    "oe_prior_kbd": 1647.0,
+    "gas_bcm": 13.9,
+    "gas_prior_bcm": 12.12,
+    "ref_mt": 5.01,
+    "ref_prior_mt": 5.84
+   },
+   "sales_note": "sales from operations €19,742M vs €18,858M (continuing operations: Plenitude is a discontinued operation)",
+   "pretax_margin_note": "profit before income taxes €830M vs €710M",
+   "production_note": "1,798 vs 1,647 thousand barrels of oil equivalent a day",
+   "eps_q": 0.04,
+   "eps_q_prior": -0.15,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €1,302M vs €1,412M, shown only, with Plenitude; the quarter's net profit per share is €0.04 vs €(0.15) from continuing operations, €0.34 vs €0.36 with Plenitude; no document to date restates FY2025's €0.78 without Plenitude",
+   "diluted_shares_m": 3008.8,
+   "capex_note": "€1,967M vs €1,819M",
+   "next_print": "Q2 2026 print (late July)",
+   "sales_b": 19.742,
+   "sales_pct": 4.7,
+   "pretax_margin": 4.2,
+   "pretax_margin_bp": 43.9,
+   "production_pct": 9.2,
+   "gas_pct": 14.7,
+   "refining_pct": -14.2,
+   "sales_with_plenitude_m": [
+    22962.0,
+    22565.0
+   ]
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-29",
+   "source": "EN188",
+   "release": "Jul 29",
+   "release_time": "no hour given: used from the next trading day",
+   "raw": {
+    "rev_m": 22314.0,
+    "rev_prior_m": 16894.0,
+    "pretax_m": 3984.0,
+    "pretax_prior_m": 787.0,
+    "oe_kbd": 1789.0,
+    "oe_prior_kbd": 1668.0,
+    "gas_bcm": 10.75,
+    "gas_prior_bcm": 9.01,
+    "ref_mt": 5.1,
+    "ref_prior_mt": 6.4
+   },
+   "sales_note": "sales from operations €22,314M vs €16,894M (continuing operations: Plenitude is a discontinued operation)",
+   "pretax_margin_note": "profit before income taxes €3,984M vs €787M",
+   "production_note": "1,789 vs 1,668 thousand barrels of oil equivalent a day; +11% net of price effects, the company's own figure, shown only",
+   "eps_q": 0.92,
+   "eps_q_prior": -0.02,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €2,333M vs €1,134M, shown only, with Plenitude; the quarter's net profit per share is €0.92 vs €(0.02) from continuing operations, €1.09 vs €0.16 with Plenitude; no document to date restates FY2025's €0.78 without Plenitude",
+   "diluted_shares_m": 3000.2,
+   "capex_note": "€2,041M vs €1,954M",
+   "next_print": "Q3 2026 print (late October)",
+   "sales_b": 22.314,
+   "sales_pct": 32.1,
+   "pretax_margin": 17.85,
+   "pretax_margin_bp": 1319.6,
+   "production_pct": 7.3,
+   "gas_pct": 19.3,
+   "refining_pct": -20.3,
+   "sales_with_plenitude_m": [
+    24375.0,
+    18767.0
+   ]
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-23",
+   "source": "EN189",
+   "release": "Oct 23",
+   "release_time": "public by that day's Milan close: the release's page on eni.com shows '23 October 2026 - 7:29 AM CEST'",
+   "raw": {
+    "rev_m": 25645.0,
+    "rev_prior_m": 18400.0,
+    "pretax_m": 2489.0,
+    "pretax_prior_m": 1140.0,
+    "oe_kbd": 1829.0,
+    "oe_prior_kbd": 1756.0,
+    "gas_bcm": 10.68,
+    "gas_prior_bcm": 9.18,
+    "ref_mt": 6.61,
+    "ref_prior_mt": 6.6
+   },
+   "sales_note": "sales from operations €25,645M vs €18,400M (continuing operations: Plenitude is a discontinued operation)",
+   "pretax_margin_note": "profit before income taxes €2,489M vs €1,140M",
+   "production_note": "1,829 vs 1,756 thousand barrels of oil equivalent a day; +7% net of price effects, the company's own figure, shown only",
+   "eps_q": 0.47,
+   "eps_q_prior": 0.1,
+   "eps_note": "the company's adjusted net result (before inventory holding gains or losses and special items) €2,801M vs €1,247M, shown only, with Plenitude; the quarter's net profit per share is €0.47 vs €0.10 from continuing operations, €1.07 vs €0.24 with Plenitude; no document to date restates FY2025's €0.78 without Plenitude",
+   "diluted_shares_m": 2952.2,
+   "capex_note": "€1,415M vs €2,017M",
+   "next_print": "Q4 2026 print (February)",
+   "sales_b": 25.645,
+   "sales_pct": 39.4,
+   "pretax_margin": 9.71,
+   "pretax_margin_bp": 351.0,
+   "production_pct": 4.2,
+   "gas_pct": 16.3,
+   "refining_pct": 0.2,
+   "sales_with_plenitude_m": [
+    28072.0,
+    20204.0
+   ]
   }
  ],
  "guides": [
@@ -5962,6 +7891,153 @@
    "source": "EN145",
    "doc": "Q3 2021 release",
    "production_quote": "Reaffirmed the guidance for hydrocarbon production at almost 1.7 mln boe/d for the FY 2021"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-03-21",
+   "source": "EN148",
+   "doc": "press release of 2022-03-18",
+   "production_quote": "Production: growing at average of 3% per year (1.7Mboe/d in 2022; 1.66Mboe/d in 1Q22) to a plateau of around 1.9Mboe/d in 2025"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-04-11",
+   "source": "EN149",
+   "doc": "20-F for FY2021",
+   "production_quote": "In 2022, we expect production to be flat year-over-year"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-04-29",
+   "source": "EN150",
+   "doc": "Q1 2022 release",
+   "production_quote": "Hydrocarbon production is confirmed as expected at 1.7 million boe/d at the Company’s price deck of 80 $/bbl in 2022"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-29",
+   "source": "EN153",
+   "doc": "Q2 2022 release",
+   "production_quote": "Hydrocarbon production is expected at 1.67 million boe/d, in line with previous guidance of 1.7 million boe/d adjusted for force majeure effects and at the Company’s updated price deck of 105 $/bbl"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-28",
+   "source": "EN154",
+   "doc": "Q3 2022 release",
+   "production_quote": "hydrocarbon production is expected at 1.63 million boe/d, in line with previous guidance of 1.67 million boe/d once adjusted for worsening force majeure impact mainly related to Nigeria"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-02-24",
+   "source": "EN156",
+   "doc": "press release of 2023-02-23",
+   "production_quote": "Eni expects a production growth CAGR of 3-4% over the 4-year plan period"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-05",
+   "source": "EN158",
+   "doc": "20-F for FY2022",
+   "production_quote": "expect hydrocarbons production to achieve 1.63-1.67 million boe/d (slightly lower on an available-for-sale basis), projecting a small increase compared to the 2022 production level"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-28",
+   "source": "EN159",
+   "doc": "Q1 2023 release",
+   "production_quote": "Hydrocarbon production for 2023 is confirmed in the range of 1.63-1.67 million boe/d at the Company’s price scenario of $85/bbl"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-28",
+   "source": "EN162",
+   "doc": "Q2 2023 release",
+   "production_quote": "Hydrocarbon production for 2023 is confirmed in the range of 1.63-1.67 mln boe/d in a price scenario of $80/bbl"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-10-27",
+   "source": "EN163",
+   "doc": "Q3 2023 release",
+   "production_quote": "2023 guidance for hydrocarbon production is narrowed to between 1.64-1.66 mln boe/d"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-03-15",
+   "source": "EN166",
+   "doc": "press release of 2024-03-14",
+   "production_quote": "Upstream production is expected to grow by an underlying 3-4% CAGR through 2027, extending by a further year the growth rate of last year’s Plan, with a reported growth of 2% after the effect of net portfolio activity"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-04-24",
+   "source": "EN168",
+   "doc": "Q1 2024 release",
+   "production_quote": "full-year hydrocarbon production is confirmed in a range of 1.69 - 1.71 mln boe/d at the revised Brent price of 86 $/bbl"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-26",
+   "source": "EN170",
+   "doc": "Q2 2024 release",
+   "production_quote": "full-year hydrocarbon production is expected towards the top of the anticipated range of 1.69 - 1.71 mln boe/d at the forecast Brent price of 86 $/bbl"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-25",
+   "source": "EN171",
+   "doc": "Q3 2024 release",
+   "production_quote": "full-year hydrocarbon production is expected at around 1.70 mln boe/d at the forecast average Brent price of 83 $/bbl"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-02-28",
+   "source": "EN174",
+   "doc": "press release of 2025-02-27",
+   "production_quote": "Reported production, after the effects of portfolio management and high-grading transactions will be between 2-3% per annum"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-04-24",
+   "source": "EN177",
+   "doc": "Q1 2025 release",
+   "production_quote": "Oil and gas production is still expected at 1.7 mln boe/d, assuming a FY Brent price of 65 $/bbl"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-25",
+   "source": "EN179",
+   "doc": "Q2 2025 release",
+   "production_quote": "Continue to expect oil and gas production at 1.7 mln boe/d, in line with original assumptions"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-24",
+   "source": "EN180",
+   "doc": "Q3 2025 release",
+   "production_quote": "Raising our expected oil and gas production guidance for 2025 to a 1.71-1.72 mln boe/d range, implying a Q4 level of around 1.8 mln boe/d"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-03-20",
+   "source": "EN184",
+   "doc": "press release of 2026-03-19",
+   "production_quote": "Reported production is expected to grow by 3-4% per annum"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-29",
+   "source": "EN188",
+   "doc": "Q2 2026 release",
+   "production_quote": "FY’26 underlying oil & gas production growth is now expected to be around 5%, compared with the previously announced 3–4% target range"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-23",
+   "source": "EN189",
+   "doc": "Q3 2026 release",
+   "production_quote": "FY’26 underlying oil & gas production growth is raised to a range of 6-7%"
   }
  ],
  "dividends": [
@@ -6060,6 +8136,42 @@
    "source": "EN143",
    "annual": 0.86,
    "note": "the FY2021 dividend (Q2 2021 release: 'an annual dividend of €0.86/sh. for the fiscal year 2021')"
+  },
+  {
+   "published": "2022-02-18",
+   "source": "EN146",
+   "annual": 0.86,
+   "note": "the FY2021 dividend (Q4 2021 release: 'Confirmed the 2021 dividend proposal already disclosed to the market of €0.86 per share')"
+  },
+  {
+   "published": "2022-05-12",
+   "source": "EN151",
+   "annual": 0.88,
+   "note": "the FY2022 dividend (press release of 2022-05-11: 'to approve the distribution of €0.88 in tranches of equal amount in September 2022, November 2022, March 2023 and May 2023 by way of and in place of the payment of the dividend for the year 2022')"
+  },
+  {
+   "published": "2023-05-11",
+   "source": "EN160",
+   "annual": 0.94,
+   "note": "the FY2023 dividend (press release of 2023-05-10: 'to approve the distribution by way of and in place of the payment of the dividend for the year 2023 of €0.94 per share in tranches')"
+  },
+  {
+   "published": "2024-05-16",
+   "source": "EN169",
+   "annual": 1.0,
+   "note": "the FY2024 dividend (press release of 2024-05-15: 'to approve the distribution for and in place of the payment of the dividend relating to financial year 2024 of a sum of € 1 per share in tranches of an equal amount (€ 0.25 per share)')"
+  },
+  {
+   "published": "2025-05-15",
+   "source": "EN178",
+   "annual": 1.05,
+   "note": "the FY2025 dividend (press release of 2025-05-14: 'to approve the distribution for and in place of the payment of the dividend relating to financial year 2025 of a sum of € 1.05 per share in tranches')"
+  },
+  {
+   "published": "2026-05-07",
+   "source": "EN187",
+   "annual": 1.1,
+   "note": "the FY2026 dividend (press release of 2026-05-06: 'to approve the distribution for and in place of the payment of the dividend relating to financial year 2026 of a sum of € 1.1 per share in tranches')"
   }
  ],
  "interim_dividends": [
@@ -6198,7 +8310,12 @@
   "2017": 860.0,
   "2018": -297.0,
   "2019": -2885.0,
-  "2020": -6884.0
+  "2020": -6884.0,
+  "2021": 328.0,
+  "2022": 98.0,
+  "2023": -3149.0,
+  "2024": -2315.0,
+  "2025": -1873.0
  },
  "price_basis": {
   "yahoo_symbol": "ENI.MI",
@@ -6807,7 +8924,46 @@
   "EN142": "2021-05-04 13:42 Milan time",
   "EN143": "2021-08-04 14:31 Milan time",
   "EN144": "2021-10-07 19:19 Milan time",
-  "EN145": "2021-11-03 15:22 Milan time"
+  "EN145": "2021-11-03 15:22 Milan time",
+  "EN146": "2022-02-22 17:46 Milan time",
+  "EN147": "2022-03-22 13:20 Milan time",
+  "EN148": "2022-03-22 13:20 Milan time",
+  "EN150": "2022-05-04 18:56 Milan time",
+  "EN151": "2022-05-12 15:06 Milan time",
+  "EN152": "2022-05-27 12:04 Milan time",
+  "EN153": "2022-08-04 13:31 Milan time",
+  "EN154": "2022-11-02 18:43 Milan time",
+  "EN155": "2023-03-02 17:53 Milan time",
+  "EN156": "2023-03-02 17:53 Milan time",
+  "EN157": "2023-03-20 18:24 Milan time",
+  "EN159": "2023-05-03 14:32 Milan time",
+  "EN160": "2023-05-12 15:16 Milan time",
+  "EN161": "2023-06-23 17:10 Milan time",
+  "EN162": "2023-08-02 17:06 Milan time",
+  "EN163": "2023-11-03 18:06 Milan time",
+  "EN164": "2024-02-21 19:37 Milan time",
+  "EN165": "2024-03-22 14:50 Milan time",
+  "EN166": "2024-03-22 14:50 Milan time",
+  "EN168": "2024-04-24 17:38 Milan time",
+  "EN169": "2024-05-15 16:51 Milan time",
+  "EN170": "2024-07-31 16:39 Milan time",
+  "EN171": "2024-10-31 17:21 Milan time",
+  "EN172": "2024-10-31 17:21 Milan time",
+  "EN173": "2025-03-04 19:37 Milan time",
+  "EN174": "2025-03-04 19:37 Milan time",
+  "EN175": "2025-03-19 18:44 Milan time",
+  "EN177": "2025-04-24 15:29 Milan time",
+  "EN178": "2025-05-14 16:15 Milan time",
+  "EN179": "2025-07-30 16:11 Milan time",
+  "EN180": "2025-10-29 11:51 Milan time",
+  "EN181": "2026-03-04 14:34 Milan time",
+  "EN182": "2026-03-24 14:25 Milan time",
+  "EN183": "2026-03-24 14:25 Milan time",
+  "EN184": "2026-03-24 14:25 Milan time",
+  "EN186": "2026-04-24 18:07 Milan time",
+  "EN187": "2026-05-07 20:18 Milan time",
+  "EN188": "2026-08-04 13:33 Milan time",
+  "EN189": "2026-10-27 16:45 Milan time"
  },
  "recasts": [
   {
@@ -6973,6 +9129,58 @@
    "eps_basis": "from continuing operations",
    "eps_reported": -2.42,
    "excluded_note": "a loss of €(2.42) a share from continuing operations; no published figure excludes only its special items"
+  },
+  {
+   "fy": 2021,
+   "published": "2022-03-18",
+   "source": "EN147",
+   "eps_normalized": 1.6,
+   "revenue_eur_b": 76.575,
+   "normalization_note": "FY21 €1.60 net profit per share, fully diluted, as approved by the Board (consolidated financial statements for 2021)",
+   "pretax_margin": 13.95,
+   "pretax_margin_note": "FY21 profit before income taxes €10,685M / sales from operations €76,575M (consolidated financial statements for 2021)",
+   "tax_rate": 0.4534,
+   "tax_note": "FY21 effective rate: income taxes €4,845M / profit before income taxes €10,685M (consolidated financial statements for 2021)",
+   "eps_basis": ""
+  },
+  {
+   "fy": 2022,
+   "published": "2023-03-17",
+   "source": "EN157",
+   "eps_normalized": 3.95,
+   "revenue_eur_b": 132.265,
+   "normalization_note": "FY22 €3.95 net profit per share, fully diluted, as approved by the Board (consolidated financial statements for 2022)",
+   "pretax_margin": 16.67,
+   "pretax_margin_note": "FY22 profit before income taxes €22,049M / sales from operations €132,265M (consolidated financial statements for 2022)",
+   "tax_rate": 0.3668,
+   "tax_note": "FY22 effective rate: income taxes €8,088M / profit before income taxes €22,049M (consolidated financial statements for 2022)",
+   "eps_basis": ""
+  },
+  {
+   "fy": 2023,
+   "published": "2024-03-14",
+   "source": "EN165",
+   "eps_normalized": 1.4,
+   "revenue_eur_b": 93.717,
+   "normalization_note": "FY23 €1.40 net profit per share, fully diluted, as approved by the Board (consolidated financial statements for 2023)",
+   "pretax_margin": 10.91,
+   "pretax_margin_note": "FY23 profit before income taxes €10,228M / sales from operations €93,717M (consolidated financial statements for 2023)",
+   "tax_rate": 0.5248,
+   "tax_note": "FY23 effective rate: income taxes €5,368M / profit before income taxes €10,228M (consolidated financial statements for 2023)",
+   "eps_basis": ""
+  },
+  {
+   "fy": 2024,
+   "published": "2025-03-19",
+   "source": "EN175",
+   "eps_normalized": 0.78,
+   "revenue_eur_b": 88.797,
+   "normalization_note": "FY24 €0.78 net profit per share, fully diluted, as approved by the Board (consolidated financial statements for 2024)",
+   "pretax_margin": 7.31,
+   "pretax_margin_note": "FY24 profit before income taxes €6,489M / sales from operations €88,797M (consolidated financial statements for 2024)",
+   "tax_rate": 0.574,
+   "tax_note": "FY24 effective rate: income taxes €3,725M / profit before income taxes €6,489M (consolidated financial statements for 2024)",
+   "eps_basis": ""
   }
  ],
  "total_eps": {
@@ -7773,6 +9981,377 @@
    "source": "EN145",
    "doc": "Q3 2021 release",
    "quote": "as of October 22, 2021, 17.63 mln shares were purchased at a cost of €197 mln"
+  },
+  {
+   "key": "Norway",
+   "published": "2022-02-18",
+   "source": "EN146",
+   "doc": "Q4 2021 release",
+   "quote": "Floated about 12.7% interest (including the greenshoe option) in the Vår Energi venture on the Norwegian stock exchange"
+  },
+  {
+   "key": "Plenitude",
+   "published": "2022-02-18",
+   "source": "EN146",
+   "doc": "Q4 2021 release",
+   "quote": "Started the listing process for Plenitude, newly created entity comprising renewable generation, customers and e-mobility"
+  },
+  {
+   "key": "dividend",
+   "published": "2022-03-21",
+   "source": "EN148",
+   "doc": "press release of 2022-03-18",
+   "quote": "The annual total dividend is raised to €0.88 per share from €0.86, based on the 2022 Brent Reference between $80/bbl to $90/bbl"
+  },
+  {
+   "key": "Plenitude",
+   "published": "2022-04-11",
+   "source": "EN149",
+   "doc": "20-F for FY2021",
+   "quote": "In 2022, we are planning to divest a minority stake in Plenitude though an initial public offering of share and the listing at the Italian stock exchange"
+  },
+  {
+   "key": "Russian gas",
+   "published": "2022-04-11",
+   "source": "EN149",
+   "doc": "20-F for FY2021",
+   "quote": "The Group has announced the intention to divest its interest in the Blue Stream joint operation which manages the gas pipeline that transports natural gas produced in Russia to Turkey through the Black Sea"
+  },
+  {
+   "key": "block OPL 245, Nigeria",
+   "published": "2022-04-11",
+   "source": "EN149",
+   "doc": "20-F for FY2021",
+   "quote": "The acquisition of the OPL 245 property made by Eni in 2011 is the subject of certain judicial proceedings"
+  },
+  {
+   "key": "Angola",
+   "published": "2022-04-29",
+   "source": "EN150",
+   "doc": "Q1 2022 release",
+   "quote": "In March, Eni signed an agreement with BP to establish a financially independent, equally-owned joint venture in Angola, Azule Energy"
+  },
+  {
+   "key": "share buyback",
+   "published": "2022-05-27",
+   "source": "EN152",
+   "doc": "press release of 2022-05-26",
+   "quote": "has approved measures to execute the buyback program for an outlay of minimum €1.1 billion, that can be increase for a maximum amount of €2.5 billion according to the Brent price scenario"
+  },
+  {
+   "key": "Plenitude",
+   "published": "2022-07-29",
+   "source": "EN153",
+   "doc": "Q2 2022 release",
+   "quote": "given market condition, the IPO has been postponed but remains our intention"
+  },
+  {
+   "key": "windfall taxes",
+   "published": "2022-07-29",
+   "source": "EN153",
+   "doc": "Q2 2022 release",
+   "quote": "a charge relating to an Italian windfall tax levied on energy companies for fiscal year 2022 enacted by Law 51/2022"
+  },
+  {
+   "key": "share buyback",
+   "published": "2022-07-29",
+   "source": "EN153",
+   "doc": "Q2 2022 release",
+   "quote": "the buy-back commitment has been raised by €1.3 billion to €2.4 billion"
+  },
+  {
+   "key": "Angola",
+   "published": "2022-10-28",
+   "source": "EN154",
+   "doc": "Q3 2022 release",
+   "quote": "In August, Azule Energy, the equally-owned joint venture between bp and Eni started operations"
+  },
+  {
+   "key": "windfall taxes",
+   "published": "2022-10-28",
+   "source": "EN154",
+   "doc": "Q3 2022 release",
+   "quote": "the Italian operations incurred a net loss of about €1 billion mainly due to the accrued windfall tax for the energy sector"
+  },
+  {
+   "key": "share buyback",
+   "published": "2023-02-23",
+   "source": "EN155",
+   "doc": "Q4 2022 release",
+   "quote": "In November, Eni completed the announced buy-back program of €2.4 bln, repurchasing 196 mln shares"
+  },
+  {
+   "key": "dividend",
+   "published": "2023-02-24",
+   "source": "EN156",
+   "doc": "press release of 2023-02-23",
+   "quote": "In line with the policy the 2023 annual dividend is raised to €0.94 per share, a 7% increase on 2022"
+  },
+  {
+   "key": "Angola",
+   "published": "2023-04-05",
+   "source": "EN158",
+   "doc": "20-F for FY2022",
+   "quote": "Azule Energy combines both companies’ Angolan upstream, LNG and solar businesses and is Angola’s largest independent oil and gas producer"
+  },
+  {
+   "key": "windfall taxes",
+   "published": "2023-04-05",
+   "source": "EN158",
+   "doc": "20-F for FY2022",
+   "quote": "In Italy, law n.51 of May 20, 2022, enacted a solidarity contribution for energy companies by establishing a one-off, windfall tax on the profits of those businesses"
+  },
+  {
+   "key": "block OPL 245, Nigeria",
+   "published": "2023-04-05",
+   "source": "EN158",
+   "doc": "20-F for FY2022",
+   "quote": "The acquisition of the OPL 245 property made by Eni in 2011 is the subject of certain judicial proceedings"
+  },
+  {
+   "key": "Neptune",
+   "published": "2023-06-26",
+   "source": "EN161",
+   "doc": "press release of 2023-06-23",
+   "quote": "it has reached an agreement to acquire Neptune Energy Group Limited"
+  },
+  {
+   "key": "share buyback",
+   "published": "2023-07-28",
+   "source": "EN162",
+   "doc": "Q2 2023 release",
+   "quote": "The planned €2.2 bln share buyback, commenced in May after authorization at the AGM of a total of up to €3.5 bln"
+  },
+  {
+   "key": "Neptune",
+   "published": "2024-02-16",
+   "source": "EN164",
+   "doc": "Q4 2023 release",
+   "quote": "In January 2024, the Neptune acquisition was finalized and will contribute to 2024 results"
+  },
+  {
+   "key": "dividend",
+   "published": "2024-03-15",
+   "source": "EN166",
+   "doc": "press release of 2024-03-14",
+   "quote": "The proposed 2024 dividend is raised by over 6% to €1.00 per share, and share buyback set at €1.1 billion"
+  },
+  {
+   "key": "Neptune",
+   "published": "2024-04-05",
+   "source": "EN167",
+   "doc": "20-F for FY2023",
+   "quote": "At the beginning of 2024, Eni completed the acquisition of the group Neptune Energy with a transaction value of €2 billion"
+  },
+  {
+   "key": "Plenitude",
+   "published": "2024-04-24",
+   "source": "EN168",
+   "doc": "Q1 2024 release",
+   "quote": "In March, Plenitude and Energy Infrastructure Partners (EIP) finalized the agreement for EIP to enter Plenitude's share capital through a reserved capital increase of approximately €0.6 bln"
+  },
+  {
+   "key": "United Kingdom",
+   "published": "2024-04-24",
+   "source": "EN168",
+   "doc": "Q1 2024 release",
+   "quote": "Eni reached an agreement on the combination of substantially all its upstream assets in the UK, excluding East Irish Sea assets and CCUS activities with Ithaca Energy"
+  },
+  {
+   "key": "share buyback",
+   "published": "2024-04-24",
+   "source": "EN168",
+   "doc": "Q1 2024 release",
+   "quote": "the 2024 share buy-back is now expected to be €1.6 bln, a 45% increase versus the €1.1 bln guidance"
+  },
+  {
+   "key": "Enilive",
+   "published": "2024-10-25",
+   "source": "EN172",
+   "doc": "press release of 2024-10-24",
+   "quote": "Eni and KKR have signed an agreement under which KKR will take a 25% stake in Enilive’s share capital, for a total agreed consideration of €2.938 billion"
+  },
+  {
+   "key": "United Kingdom",
+   "published": "2024-10-25",
+   "source": "EN171",
+   "doc": "Q3 2024 release",
+   "quote": "In October, completed the combination of the upstream assets in the UK, excluding East Irish Sea assets and CCUS activities, with Ithaca Energy plc"
+  },
+  {
+   "key": "chemicals",
+   "published": "2024-10-25",
+   "source": "EN171",
+   "doc": "Q3 2024 release",
+   "quote": "Eni finalized its transformation, decarbonization and relaunch plan for its chemicals business first announced in March"
+  },
+  {
+   "key": "share buyback",
+   "published": "2024-10-25",
+   "source": "EN171",
+   "doc": "Q3 2024 release",
+   "quote": "an additional increase in the 2024 share buyback to €2 bln"
+  },
+  {
+   "key": "dividend",
+   "published": "2025-02-28",
+   "source": "EN174",
+   "doc": "press release of 2025-02-27",
+   "quote": "Eni intends to raise the 2025 dividend by 5% to €1.05/share"
+  },
+  {
+   "key": "Indonesia and Malaysia",
+   "published": "2025-02-28",
+   "source": "EN174",
+   "doc": "press release of 2025-02-27",
+   "quote": "Eni and PETRONAS have announced today a Memorandum of Understanding to progress detailed discussions on establishing a joint venture holding company to oversee selected upstream assets in Indonesia and Malaysia"
+  },
+  {
+   "key": "United Kingdom",
+   "published": "2025-04-04",
+   "source": "EN176",
+   "doc": "20-F for FY2024",
+   "quote": "In October 2024, we closed the combination of our North Sea oil&gas assets with Ithaca Energy, receiving in exchange a 37% interest in the newly formed entity"
+  },
+  {
+   "key": "chemicals",
+   "published": "2025-04-04",
+   "source": "EN176",
+   "doc": "20-F for FY2024",
+   "quote": "In order to reduce Versalis’ exposure to basic chemicals, in October 2024, Eni announced a transformation and relaunch plan"
+  },
+  {
+   "key": "Enilive",
+   "published": "2025-04-24",
+   "source": "EN177",
+   "doc": "Q1 2025 release",
+   "quote": "30% investment by KKR into Enilive closed, generating €3.6 bln"
+  },
+  {
+   "key": "Plenitude",
+   "published": "2025-07-25",
+   "source": "EN179",
+   "doc": "Q2 2025 release",
+   "quote": "In June, Eni signed an agreement with Ares Management Alternative Credit funds (“Ares”), affiliates of leading global alternative investment manager Ares Management Corporation (NYSE: ARES), for the sale of a 20% stake in the share capital of Plenitude"
+  },
+  {
+   "key": "share buyback",
+   "published": "2025-10-24",
+   "source": "EN180",
+   "doc": "Q3 2025 release",
+   "quote": "Eni is raising its 2025 share buy-back commitment by €0.3 bln to €1.8 bln"
+  },
+  {
+   "key": "Plenitude",
+   "published": "2026-02-26",
+   "source": "EN181",
+   "doc": "Q4 2025 release",
+   "quote": "In November, Plenitude closed the 20% equity investment by Ares Alternative Credit funds, affiliates of Ares Management Corporation, for €2 bln"
+  },
+  {
+   "key": "Indonesia and Malaysia",
+   "published": "2026-02-26",
+   "source": "EN181",
+   "doc": "Q4 2025 release",
+   "quote": "A binding agreement signed with Petronas to establish a jointly-controlled E&P satellite over Indonesia/Malaysia"
+  },
+  {
+   "key": "Plenitude",
+   "published": "2026-03-20",
+   "source": "EN183",
+   "doc": "press release of 2026-03-19",
+   "quote": "The aim is to establish a new governance framework based on joint control between Eni and Ares, resulting in the deconsolidation of Plenitude from Eni's financial statements"
+  },
+  {
+   "key": "dividend",
+   "published": "2026-03-20",
+   "source": "EN184",
+   "doc": "press release of 2026-03-19",
+   "quote": "For 2026 this means we will propose a dividend of €1.10, up around 5%, and a share buyback initially set at €1.5 Bln"
+  },
+  {
+   "key": "Plenitude",
+   "published": "2026-03-24",
+   "source": "EN185",
+   "doc": "20-F for FY2025",
+   "quote": "Eni initiated a reorganization of the shareholding structure of its subsidiary Plenitude, involving noncontrolling shareholders Ares Alternative Credit (affiliates of Ares Management Corporation) and Energy Infrastructure Partners"
+  },
+  {
+   "key": "Indonesia and Malaysia",
+   "published": "2026-03-24",
+   "source": "EN185",
+   "doc": "20-F for FY2025",
+   "quote": "we signed a binding agreement with Petronas to combine the two shareholders’ gas assets in Indonesia/Malaysia"
+  },
+  {
+   "key": "block OPL 245, Nigeria",
+   "published": "2026-03-24",
+   "source": "EN185",
+   "doc": "20-F for FY2025",
+   "quote": "In March 2026, Eni signed an agreement between the Federal Government of Nigeria and Eni on the conversion of Oil Prospecting Licence 245 (OPL 245)"
+  },
+  {
+   "key": "Plenitude",
+   "published": "2026-04-24",
+   "source": "EN186",
+   "doc": "Q1 2026 release",
+   "quote": "from 1Q 2026, Plenitude has been accounted for as discontinued operation ex IFRS 5 in the Group consolidated statutory accounts because it represents a major business line"
+  },
+  {
+   "key": "share buyback",
+   "published": "2026-04-24",
+   "source": "EN186",
+   "doc": "Q1 2026 release",
+   "quote": "the proposed share buyback is raised by around 90% to €2.8 bln"
+  },
+  {
+   "key": "Indonesia and Malaysia",
+   "published": "2026-07-29",
+   "source": "EN188",
+   "doc": "Q2 2026 release",
+   "quote": "Established Searah JV with Petronas, a regional leader in Southeast Asia’s LNG market"
+  },
+  {
+   "key": "share buyback",
+   "published": "2026-07-29",
+   "source": "EN188",
+   "doc": "Q2 2026 release",
+   "quote": "increases its distribution policy to €3.4 bln of share buyback"
+  },
+  {
+   "key": "extraordinary dividend",
+   "published": "2026-07-29",
+   "source": "EN188",
+   "doc": "Q2 2026 release",
+   "quote": "an extraordinary dividend is expected to be defined in October and paid in the fourth quarter"
+  },
+  {
+   "key": "Plenitude",
+   "published": "2026-10-23",
+   "source": "EN189",
+   "doc": "Q3 2026 release",
+   "quote": "Completed the agreement with Ares to establish joint control over Plenitude by means of a non-proportional share capital increase diluting Eni’s interest from 70% to 65%"
+  },
+  {
+   "key": "share buyback",
+   "published": "2026-10-23",
+   "source": "EN189",
+   "doc": "Q3 2026 release",
+   "quote": "a further increase of 12% in the buyback program to €3.8 bln"
+  },
+  {
+   "key": "extraordinary dividend",
+   "published": "2026-10-23",
+   "source": "EN189",
+   "doc": "Q3 2026 release",
+   "quote": "Eni has resolved to distribute an extraordinary dividend of €0.46 per sh. (ca. €1.3 bln) in December"
+  },
+  {
+   "key": "Venezuela",
+   "published": "2026-10-23",
+   "source": "EN189",
+   "doc": "Q3 2026 release",
+   "quote": "we signed strategic agreements with PDVSA to revitalize the giant Junin 5 oilfield under revised contractual terms and to export gas from the Perla field"
   }
  ],
  "one_off_tests": [
@@ -7943,6 +10522,146 @@
    "net_m": -8635.0,
    "special_items_m": -6940.0,
    "kept": false
+  },
+  {
+   "fy": 2021,
+   "source": "EN146",
+   "net_m": 6128.0,
+   "special_items_m": 328.0,
+   "kept": true
+  },
+  {
+   "fy": 2019,
+   "source": "EN149",
+   "net_m": 148.0,
+   "special_items_m": -2885.0,
+   "kept": false
+  },
+  {
+   "fy": 2020,
+   "source": "EN149",
+   "net_m": -8635.0,
+   "special_items_m": -6940.0,
+   "kept": false
+  },
+  {
+   "fy": 2021,
+   "source": "EN149",
+   "net_m": 5821.0,
+   "special_items_m": 431.0,
+   "kept": true
+  },
+  {
+   "fy": 2022,
+   "source": "EN155",
+   "net_m": 13810.0,
+   "special_items_m": 98.0,
+   "kept": true
+  },
+  {
+   "fy": 2020,
+   "source": "EN158",
+   "net_m": -8635.0,
+   "special_items_m": -6940.0,
+   "kept": false
+  },
+  {
+   "fy": 2021,
+   "source": "EN158",
+   "net_m": 5821.0,
+   "special_items_m": 431.0,
+   "kept": true
+  },
+  {
+   "fy": 2022,
+   "source": "EN158",
+   "net_m": 13887.0,
+   "special_items_m": 185.0,
+   "kept": true
+  },
+  {
+   "fy": 2023,
+   "source": "EN164",
+   "net_m": 4747.0,
+   "special_items_m": -3149.0,
+   "kept": true
+  },
+  {
+   "fy": 2021,
+   "source": "EN167",
+   "net_m": 5821.0,
+   "special_items_m": 431.0,
+   "kept": true
+  },
+  {
+   "fy": 2022,
+   "source": "EN167",
+   "net_m": 13887.0,
+   "special_items_m": 185.0,
+   "kept": true
+  },
+  {
+   "fy": 2023,
+   "source": "EN167",
+   "net_m": 4771.0,
+   "special_items_m": -3149.0,
+   "kept": true
+  },
+  {
+   "fy": 2024,
+   "source": "EN173",
+   "net_m": 2641.0,
+   "special_items_m": -2315.0,
+   "kept": true
+  },
+  {
+   "fy": 2022,
+   "source": "EN176",
+   "net_m": 13887.0,
+   "special_items_m": 185.0,
+   "kept": true
+  },
+  {
+   "fy": 2023,
+   "source": "EN176",
+   "net_m": 4771.0,
+   "special_items_m": -3149.0,
+   "kept": true
+  },
+  {
+   "fy": 2024,
+   "source": "EN176",
+   "net_m": 2624.0,
+   "special_items_m": -2325.0,
+   "kept": true
+  },
+  {
+   "fy": 2025,
+   "source": "EN181",
+   "net_m": 2608.0,
+   "special_items_m": -1873.0,
+   "kept": true
+  },
+  {
+   "fy": 2023,
+   "source": "EN185",
+   "net_m": 4771.0,
+   "special_items_m": -3149.0,
+   "kept": true
+  },
+  {
+   "fy": 2024,
+   "source": "EN185",
+   "net_m": 2624.0,
+   "special_items_m": -2325.0,
+   "kept": true
+  },
+  {
+   "fy": 2025,
+   "source": "EN185",
+   "net_m": 2608.0,
+   "special_items_m": -1873.0,
+   "kept": true
   }
  ],
  "total_eps_by_20f": {
@@ -8001,6 +10720,31 @@
    "2018": 1.15,
    "2019": 0.04,
    "2020": -2.42
+  },
+  "2021": {
+   "2019": 0.04,
+   "2020": -2.42,
+   "2021": 1.6
+  },
+  "2022": {
+   "2020": -2.42,
+   "2021": 1.6,
+   "2022": 3.95
+  },
+  "2023": {
+   "2021": 1.6,
+   "2022": 3.95,
+   "2023": 1.4
+  },
+  "2024": {
+   "2022": 3.95,
+   "2023": 1.4,
+   "2024": 0.78
+  },
+  "2025": {
+   "2023": 1.4,
+   "2024": 0.78,
+   "2025": 0.78
   }
  }
 }
