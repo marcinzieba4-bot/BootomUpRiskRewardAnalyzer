@@ -1,7 +1,7 @@
 # LIN retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the LIN weekly dates: 523 from 2008-01-04 to 2017-12-29 in three batches (2008-2009 here, 2010-2013 and 2014-2017 below), all Praxair, Inc. (NYSE: PX; LIN is the series
-key). They are **labels and hypotheses**: never feed them back into the method or the fact sheet. The batch was scored only after its
+Patterns seen in `outcome.json` for the LIN weekly dates: 732 from 2008-01-04 to 2021-12-31 in four batches (2008-2009 here, 2010-2013, 2014-2017 and 2018-2021 below), Praxair, Inc. (NYSE: PX; LIN is the
+series key) to 2018-10-30 and Linde plc (NYSE: LIN) after. They are **labels and hypotheses**: never feed them back into the method or the fact sheet. The batch was scored only after its
 point-in-time build, validation outputs, firewall result and README section were committed and pushed, on 2026-12-22. Every date has its
 6-month, 1-, 2- and 3-year horizons. Total returns include the dividends ($0.375-0.55 a quarter over the horizons). The 15%/yr hurdle is
 +32.2% over two years. "Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat the benchmark (SPY), RICH should miss the hurdle
@@ -297,3 +297,83 @@ Every date of the batch is RICH, so the class cannot separate good dates from ba
 - **Hypotheses to test on other tickers, not inputs:** (1) for a steady compounder with large foreign sales, a dollar sales guide in a year of a rising dollar
   sets BASE too low; (2) a multiple in the lowest fifth of its own ten years outranks the growth rate as a signal. Four years of overlapping windows
   on one stock hold only two or three independent cases, so neither is shown here.
+
+# 2018-2021 (209 dates)
+
+Scored on 2026-12-23, only after the point-in-time build, validation outputs, README part and firewall result were committed and pushed. Every date has its 6-month, 1-,
+2- and 3-year horizons. Returns run through the one-for-one exchange of 2018-10-31 and include the dividends. "FY17's, a bound or no range" means that no usable EPS range
+existed and the named year's EPS stood.
+
+## 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-12-28) | 52 | +44.7% | +7.1% to +71.1% | 36 | 52 | +28.5% | 0 |
+| FY17E $5.805 (the Q3 2017 release's $5.78-5.83) (2018-01-05 to 2018-01-19) | 3 | +31.5% | +31.4% to +36.5% | 1 | 3 | +16.4% | 0 |
+| FY18E $5.85 (FY17's, a bound or no range) (2018-01-26 to 2018-12-28) | 49 | +47.5% | +7.1% to +71.1% | 35 | 49 | +28.9% | 0 |
+| latest print Q3 2017 (2018-01-05 to 2018-01-19) | 3 | +31.5% | +31.4% to +36.5% | 1 | 3 | +16.4% | 0 |
+| latest print Q4 2017 (2018-01-26 to 2018-04-20) | 13 | +30.8% | +7.1% to +49.4% | 5 | 13 | +28.9% | 0 |
+| latest print Q1 2018 (2018-04-27 to 2018-07-20) | 13 | +34.4% | +22.7% to +49.4% | 7 | 13 | +23.8% | 0 |
+| latest print Q2 2018 (2018-07-27 to 2018-11-02) | 15 | +52.6% | +42.6% to +64.6% | 15 | 15 | +29.6% | 0 |
+| latest print Q3 2018 (2018-11-09 to 2018-12-28) | 8 | +66.2% | +63.0% to +71.1% | 8 | 8 | +38.7% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +60.8% to +127.4%
+
+## 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2019-01-04 to 2019-12-27) | 52 | +63.7% | +43.8% to +74.0% | 52 | 45 | +38.2% | 0 |
+| FY18E $5.85 (FY17's, a bound or no range) (2019-01-04 to 2019-03-15) | 11 | +56.7% | +48.9% to +71.6% | 11 | 11 | +35.1% | 0 |
+| FY19E $5.85 (FY17's, a bound or no range) (2019-03-19 to 2019-12-27) | 41 | +63.7% | +43.8% to +74.0% | 41 | 34 | +38.4% | 0 |
+| latest print Q3 2018 (2019-01-04 to 2019-03-15) | 11 | +56.7% | +48.9% to +71.6% | 11 | 11 | +35.1% | 0 |
+| latest print Q4 2018 (2019-03-19 to 2019-05-03) | 7 | +63.7% | +58.7% to +66.6% | 7 | 7 | +33.1% | 0 |
+| latest print Q1 2019 (2019-05-10 to 2019-08-02) | 13 | +49.6% | +43.8% to +70.2% | 13 | 6 | +29.1% | 0 |
+| latest print Q2 2019 (2019-08-06 to 2019-11-08) | 14 | +66.5% | +55.9% to +74.0% | 14 | 14 | +42.6% | 0 |
+| latest print Q3 2019 (2019-11-14 to 2019-12-27) | 7 | +63.7% | +59.4% to +65.6% | 7 | 7 | +39.1% | 0 |
+3y (52 dates with one): 43 of 52 cleared, 52 beat SPY; range +39.7% to +127.5%
+
+## 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2020-01-03 to 2020-12-31) | 53 | +38.2% | +15.6% to +111.5% | 32 | 43 | +38.9% | 10 |
+| FY19E $5.85 (FY17's, a bound or no range) (2020-01-03 to 2020-02-07) | 6 | +59.0% | +42.2% to +68.9% | 6 | 6 | +42.4% | 0 |
+| FY20E $4.00 (FY19's, a bound or no range) (2020-02-14 to 2020-12-31) | 47 | +36.3% | +15.6% to +111.5% | 26 | 37 | +32.8% | 10 |
+| latest print Q3 2019 (2020-01-03 to 2020-02-07) | 6 | +59.0% | +42.2% to +68.9% | 6 | 6 | +42.4% | 0 |
+| latest print Q4 2019 (2020-02-14 to 2020-05-01) | 12 | +73.3% | +35.5% to +111.5% | 12 | 12 | +70.4% | 0 |
+| latest print Q1 2020 (2020-05-08 to 2020-07-24) | 12 | +53.8% | +17.7% to +73.7% | 9 | 9 | +51.1% | 3 |
+| latest print Q2 2020 (2020-07-31 to 2020-10-30) | 14 | +21.9% | +15.6% to +40.9% | 1 | 7 | +27.5% | 7 |
+| latest print Q3 2020 (2020-11-06 to 2020-12-31) | 9 | +31.8% | +26.9% to +38.2% | 4 | 9 | +19.2% | 0 |
+3y (53 dates with one): 53 of 53 cleared, 53 beat SPY; range +54.5% to +132.6%
+
+## 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2021-01-08 to 2021-12-31) | 52 | +27.7% | +19.1% to +49.5% | 12 | 52 | +11.0% | 0 |
+| FY20E $4.00 (FY19's, a bound or no range) (2021-01-08 to 2021-01-29) | 4 | +34.2% | +20.2% to +35.9% | 3 | 4 | +21.2% | 0 |
+| FY21E $4.70 (FY20's, a bound or no range) (2021-02-05 to 2021-12-31) | 48 | +27.5% | +19.1% to +49.5% | 9 | 48 | +10.6% | 0 |
+| latest print Q3 2020 (2021-01-08 to 2021-01-29) | 4 | +34.2% | +20.2% to +35.9% | 3 | 4 | +21.2% | 0 |
+| latest print Q4 2020 (2021-02-05 to 2021-04-30) | 13 | +29.8% | +25.8% to +49.5% | 4 | 13 | +15.4% | 0 |
+| latest print Q1 2021 (2021-05-07 to 2021-07-23) | 12 | +27.7% | +21.5% to +36.4% | 4 | 12 | +10.6% | 0 |
+| latest print Q2 2021 (2021-07-30 to 2021-10-22) | 13 | +26.6% | +19.7% to +29.5% | 0 | 13 | +10.3% | 0 |
+| latest print Q3 2021 (2021-10-29 to 2021-12-31) | 10 | +24.0% | +19.1% to +32.2% | 1 | 10 | +9.1% | 0 |
+3y (52 dates with one): 34 of 52 cleared, 49 beat SPY; range +25.0% to +91.4%
+no 2-year horizon yet: 0 [] []
+
+## What the 2018-2021 labels suggest (hypotheses only)
+
+- **The call was RICH and AVOID on all 209 dates and held on 10** (July to September 2020). 132 dates cleared the 15%/yr hurdle, 192 beat SPY and none lost money
+  over two years (+7.1% to +111.5%).
+- **One call cannot rank anything.** With a single class and tier for four years, the class carries no information here. The adjusted gap was between -0.45 and -2.68
+  throughout.
+- **The reading of EPS after the merger is not what made the call wrong.** On the company's adjusted EPS and ranges the class changes on 2 of the 209 dates, both in
+  March-April 2020 (`sens_lin_2018.py`). The bigger cause is that the market kept paying more than the stock's own ten-year multiple, on either basis.
+- **The multiple still sorts the dates, loosely.** At 24-30x, 47 of 63 cleared; at 30-40x, 48 of 48; at 40-55x, 20 of 22; at 55-65x, 16 of 53; above 65x, 1 of 23. The first and
+  the later groups are on different bases (GAAP with purchase accounting from 2019's figures), so this is partly a sort by calendar.
+- **The merger window paid.** The 20 dates between the close and Linde plc's first 10-K returned +47.5% to +71.6%, and all cleared. These are the dates on which the model
+  held Praxair's figures alone. The 47 dates on 2017's $5.85 after that 10-K all cleared too.
+- **March 2020 was the best entry** (+111.5% from 2020-03-20). The model said RICH at 37.8x GAAP EPS; the one sensitivity that says CHEAP that day uses the adjusted figures.
+- **Hypotheses to test on other tickers, not inputs:** (1) after a stock-funded merger with large purchase accounting, a GAAP multiple against a pre-merger history says little
+  about price for years; a flag for "history and EPS on different bases" may serve better than a class; (2) the months between a merger's close and the first combined accounts may be
+  a period of underpriced uncertainty. This is one stock with overlapping windows and one crash, so perhaps two independent cases: neither is shown here.

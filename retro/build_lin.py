@@ -2,8 +2,8 @@
 """
 Build LIN retrospective models from the dated fact sheet (retro/facts/LIN.json).
 
-LIN is the series key (the folder, TICKER and Yahoo's symbol). In 2008-2017 the company is Praxair, Inc., NYSE: PX (CIK 884905), and
-every model prints that name and symbol. The MMM sibling for an industrial gas company: the same frozen rules (retro method r2), the
+LIN is the series key (the folder, TICKER and Yahoo's symbol). To 2018-10-30 the company is Praxair, Inc., NYSE: PX (CIK 884905), and
+from 2018-10-31 its successor Linde plc, NYSE: LIN (CIK 1707925), one share for one; every model prints the name and symbol of its date. The MMM sibling for an industrial gas company: the same frozen rules (retro method r2), the
 same weekly dates and the same market statistics, with Praxair's own signals and rule-T thresholds (retro/templates/
 lin_engine.py.tmpl). For each as-of date the builder
   1. selects only the history vintage, prints and guides whose 'published' date is <= AS_OF,
@@ -29,10 +29,19 @@ quarter of 2012), the same day's 10-Q gives it in whole percent (fx_pct, fx_sour
 currency (lc_pct None, scored at BASE, printed "n/r").
 A Q4 print's full-year actuals extend the history from the release until the 10-K (the rollover rule). The kind is DURABLE: the 10-Ks
 call some customers' businesses cyclical, not Praxair's own (the MU, CAT and MMM rule). No disruption theme in taxonomy_eras.json is
-live for an industrial gas company in 2008-2017 (OFFSHORE is scoped to IT services; CLOUD, from 2012-10-30, to IT vendors; ECOMMERCE,
+live for an industrial gas company in 2008-2021 (OFFSHORE is scoped to IT services; CLOUD, from 2012-10-30, to IT vendors; ECOMMERCE,
 STREAMING and ENERGY_TRANSITION, live in 2015, are read on each 10-K's own words, 'theme_reads'; the 'why' says so from each live date),
-so the builder refuses events, a change of name and any other live theme until an encoding is decided. The combination with Linde AG is
+so the builder refuses events and any other live theme until an encoding is decided. The combination with Linde AG is
 text only while pending ('pending_deals', the EXC and D encoding): the latest step public on AS_OF, in the 'why'.
+From 2018 (retro/README.md, "LIN 2018-2021"):
+  - the close of 2018-10-31: 'company_names' and 'listings' change the name and symbol, the pending text stops, and 'completed_deals' says whose
+    figures the model holds until Linde plc's first 10-K. Praxair is the accounting acquirer, so its history continues as Linde plc's;
+  - FY2018 is excluded from the EPS history ('eps_excluded', the NKE and AVGO FY2018 encoding): one-off benefits exceed its EPS without them;
+  - Linde plc's adjusted figures also leave out recurring purchase accounting, so its years are as reported and its adjusted EPS ranges
+    ('adj_eps_guide') are display only: the last full year's EPS in the history stands (the rollover rule);
+  - a print's 'basis': 2019's compares both quarters on the company's pro forma basis, the others as reported; the signals' names say which. The
+    fourth quarter of 2018 comes from the FY2018 10-K and has no comparable year-ago quarter: every change is n/r, scored at BASE;
+  - EV and CRYPTO, live in 2020, are read on each 10-K's own words like the themes before them.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it (a release on a Friday, both of them before the open, dates its own day).
@@ -41,6 +50,7 @@ Usage
   python3 retro/build_lin.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_lin.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_lin.py --weekly 2014-01-01 2017-12-31
+  python3 retro/build_lin.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_lin.py 2008-01-24
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/LIN/20*/ --no-index
 """
@@ -65,13 +75,14 @@ SYMBOL = "LIN"        # the series key and Yahoo's symbol; the models print the 
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"lc": (-3, 2, 7, 14), "eps": (-52, -17, 18, 26), "sales": (-16, -4, 8, 17), "op_margin": (-340, -160, 20, 140),
                      "roc": (-330, -160, 10, 180)}
-READ_THEMES = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]   # live by 2017-12-31, in the order they went live
+READ_THEMES = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]   # live by 2021-12-31, in this order
 RULE_T_KEYS = {"lc": (1, False), "eps": (1, False), "sales": (1, False), "op_margin": (10, False), "roc": (10, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "release", "raw", "sales_b", "sales_pct", "lc_pct",
               "op_margin", "op_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "roc", "roc_bp", "diluted_shares_m", "rows", "next_print",
-              "note", "fy_actual", "fx_source"}
+              "note", "fy_actual", "fx_source", "basis", "tables_source"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "rev_guide_pct", "rev_guide_usd_b", "rev_note",
-              "q_eps_guide"}
+              "q_eps_guide", "adj_eps_guide"}
+BASIS_NAMES = {"as reported": "reported", "pro forma": "pro forma"}     # (LIN 2018-2021) a print's basis, as the signals name it
 
 
 def fiscal_year_end(n):
@@ -130,18 +141,51 @@ def lc_of(r):
     return None
 
 
+def basis_engine(engine, basis, prior):
+    """(LIN 2018-2021) the engine text for a print on Linde plc's figures: the same rules; the signals' names and comments say the basis, and
+    a figure no filing gives prints n/r."""
+    name = BASIS_NAMES[basis]
+    words = {"as reported": "the figures as reported, both quarters from one filing",
+             "pro forma": "the company's pro forma figures, both quarters from one filing"}[basis]
+    if not prior:
+        words = "the figures as reported, with no year-ago quarter on the same basis in the filing"
+    for a, b, n in (
+            ("# Sibling of mmm_engine.py.tmpl for Praxair, Inc. (NYSE: PX): rules", "# Sibling of mmm_engine.py.tmpl for Praxair, Inc., now Linde plc: rules", 1),
+            ("# return on capital, the company's adjusted figures) and the report wording differ.",
+             f"# return on capital; {words}) and the report wording differ.", 1),
+            ("diluted EPS and the operating margin at the company's adjusted figures where the release", "diluted EPS and the operating margin on", 1),
+            ("# gives them (the ACN rule; as reported in a quarter with no item) and the after-tax return on capital the release prints",
+             f"# {words} (the adjusted ones also leave out recurring purchase accounting), and the after-tax return on capital on reported profit", 1),
+            ('"EPS growth (adjusted)"', f'"EPS growth ({name})"', 1), ('"Op. margin chg (adjusted)"', f'"Op. margin chg ({name})"', 1),
+            ('    return f"${v:.2f}" if v >= 0 else', '    return "n/r" if v is None else f"${v:.2f}" if v >= 0 else', 1),
+            ("sales ${L['sales_b']:.2f}B {L['sales_pct']:+.1f}%; without", "sales ${L['sales_b']:.2f}B {_now(L['sales_pct'], '%')}; without", 1),
+            ("return on capital {L['roc']:.1f}% (", "return on capital {_level(L['roc'])} (", 1),
+            ("{L['op_margin']:.2f}% ({L['op_margin_bp']:+.1f}bp); EPS", "{L['op_margin']:.2f}% ({_now(L['op_margin_bp'], 'bp')}); EPS", 1),
+            ("the company's adjusted figures where given", words, 1),
+            ("({L['sales_pct']:+.1f}% now)", "({_now(L['sales_pct'], '%')} now)", 1),
+            ("return on capital ({L['roc']:.1f}% now)", "return on capital ({_level(L['roc'])} now)", 1),
+            ("operating {L['op_margin_bp']:+.1f}bp in {L['quarter']} (adjusted)", "operating {_now(L['op_margin_bp'], 'bp')} in {L['quarter']} (" + name + ")", 1),
+            ("(adjusted) in {L['quarter']}", f"({name}) in {{L['quarter']}}", 1),
+            ("def _usd(v):", 'def _level(v):\n    return "n/r" if v is None else f"{v:.1f}%"\n\ndef _usd(v):', 1)):
+        assert engine.count(a) == n, (a, engine.count(a), "the engine text this basis changes")
+        engine = engine.replace(a, b)
+    return engine
+
+
 def check_print(p):
     """Re-derive a print's growth rates and margins from its raw published figures (they must match the fact sheet)."""
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
     r = p["raw"]
-    m, m0 = round(r["oi_m"] / r["rev_m"] * 100, 2), round(r["oi_prior_m"] / r["rev_prior_m"] * 100, 2)
-    g = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
+    # a year-ago figure no filing gives on the quarter's basis is None, and so is the change (LIN 2018-2021)
+    m, m0 = round(r["oi_m"] / r["rev_m"] * 100, 2), None if r["oi_prior_m"] is None else round(r["oi_prior_m"] / r["rev_prior_m"] * 100, 2)
+    g = lambda a, b: None if a is None else round((b / a - 1) * 100 + 0.0, 1)
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": g(r["rev_prior_m"], r["rev_m"]),
-            "lc_pct": lc_of(r), "op_margin": m, "op_margin_bp": round((m - m0) * 100, 1),
+            "lc_pct": lc_of(r), "op_margin": m, "op_margin_bp": None if m0 is None else round((m - m0) * 100, 1),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "eps_pct": g(r["eps_q_prior"], r["eps_q"]), "roc": r["roc"],
-            "roc_bp": round((r["roc"] - r["roc_prior"]) * 100 + 0.0, 1), "diluted_shares_m": r["dil_sh_m"]}
+            "roc_bp": None if r["roc_prior"] is None else round((r["roc"] - r["roc_prior"]) * 100 + 0.0, 1), "diluted_shares_m": r["dil_sh_m"]}
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+    assert p.get("basis", "as reported") in BASIS_NAMES, (p["quarter"], "an unknown basis")
     assert ("fx_source" in p) == ("fx_pct" in r), (p["quarter"], "a currency effect in percent names its source")
 
 
@@ -166,16 +210,25 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
         assert set(g) <= GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first", set(g) - GUIDE_KEYS)
-    assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
+    assert {n["name"] for n in facts["company_names"] if n["published"] <= as_of} <= {"Linde plc"}, "a change of company name needs its encoding first"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
         check_print(p)
+    # (LIN 2018-2021) a 10-Q filed after its release's day gives the currency effect only once it is public
+    late = lambda p: "fx_source" in p and facts["sources"][p["fx_source"]]["published"] > as_of
+    facts = {**facts, "prints": [{**{k: v for k, v in p.items() if k != "fx_source"}, "lc_pct": None} if late(p) else p for p in facts["prints"]]}
+    # the shared split helper divides every print's year-ago EPS; one with none gets a NaN there and None after (the NKE pattern)
+    facts = {**facts, "prints": [{**p, "eps_q_prior": math.nan} if p["eps_q_prior"] is None else p for p in facts["prints"]]}
     facts, split_ids = on_basis(facts, as_of)
+    for p in facts["prints"]:
+        p["eps_q_prior"] = None if math.isnan(p["eps_q_prior"]) else p["eps_q_prior"]
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     window_splits = [s for s in facts["splits"] if s["effective"] > minus_years(as_of, 10) and s["effective"] <= as_of]
     h = vintages[-1]                                   # latest annual history public on AS_OF
-    first_fy = max(int(k) for k in h["eps_normalized"]) + 1
+    # a year excluded from the EPS history ('eps_excluded': a distorted year with no published figure without its one-offs) is still reported
+    reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
+    first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
     events = [e for e in facts["events"] if e["published"] <= as_of]
@@ -187,7 +240,7 @@ def build(as_of, facts, raw, spx, engine, out):
     h = {**h, "extended": ""}
     for p in prints:
         a = p.get("fy_actual")
-        if a and str(a["fy"]) not in h["eps_normalized"]:          # the 10-K vintage, once out, wins
+        if a and a["fy"] not in reported(h):                       # the 10-K vintage, once out, wins
             y, sid = str(a["fy"]), p["source"]
             h.update(eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]}, fy_label=a["fy_label"],
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
@@ -195,15 +248,17 @@ def build(as_of, facts, raw, spx, engine, out):
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}', prev_fy_op_margin=a["op_margin"],
                      prev_fy_op_margin_note=f'{a["fy_label"]} operating profit on sales, the company\'s adjusted figure where given ({sid})',
                      prev_fy_pretax_margin=a["pretax_margin"], prev_fy_sales_growth=a["sales_growth"], prev_fy_lc_growth=a["lc_growth"],
-                     tax_rate=a["tax_rate"], extended=f', {a["fy_label"]} from {sid} ({p["published"]})')
+                     tax_rate=a["tax_rate"], growth_basis=a.get("growth_basis"), extended=f', {a["fy_label"]} from {sid} ({p["published"]})')
     latest = prints[-1]
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     i = public.index(latest)
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
     prev_lc = (public[i - 1]["lc_pct"], public[i - 1]["quarter"])
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
-    last_fy = max(eps_hist)
-    cur_fy = last_fy + 1
+    excluded = {int(k): v for k, v in h.get("eps_excluded", {}).items()}
+    last_fy = max(eps_hist)                            # the last full year in the history: cur_fy - 1 unless that year is excluded
+    cur_fy = max(reported(h)) + 1
+    gap = "".join(f" (FY{y % 100:02d} is excluded)" for y in range(last_fy + 1, cur_fy))
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     last_rev = rev[max(rev)]
@@ -212,6 +267,8 @@ def build(as_of, facts, raw, spx, engine, out):
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     stated = lambda *k: next((g for g in reversed(guides) if any(x in g for x in k)), None)
     ge, gr, gq = stated("eps_guide"), stated("rev_guide_pct", "rev_guide_usd_b"), stated("q_eps_guide")
+    ga = stated("adj_eps_guide")                       # (LIN 2018-2021) an adjusted range that leaves out recurring costs: display only
+    adj_fig = f"${money(ga['adj_eps_guide'][0])}-{money(ga['adj_eps_guide'][1])}" if ga else None
     if ge:
         lo, hi = ge["eps_guide"]
         eps_now = round((lo + hi) / 2, 3)
@@ -220,7 +277,10 @@ def build(as_of, facts, raw, spx, engine, out):
                     ("" if lo == hi else f", midpoint = ${money(eps_now)}")
     else:
         eps_now, eps_fig = eps_hist[last_fy], None
-        eps_label = f"{fy_e}: no EPS range for the year yet, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+        eps_label = f"{fy_e}: no EPS range for the year yet, FY{last_fy % 100:02d}'s ${money(eps_now)} stands{gap}"
+        if ga:
+            eps_label = (f"{fy_e}: no EPS range on the history's basis (the {ga['doc']}'s {adj_fig} is adjusted and also leaves out the merger's purchase "
+                         f"accounting), FY{last_fy % 100:02d}'s ${money(eps_now)} stands{gap}")
     if gr:
         note = f"; {gr['rev_note']}" if "rev_note" in gr else ""
         if "rev_guide_usd_b" in gr:                    # a fiscal-year sales range in dollars, read as growth
@@ -245,6 +305,8 @@ def build(as_of, facts, raw, spx, engine, out):
             src = next(p for p in reversed(public) if p["lc_pct"] is not None)
             fwd, fq, none = [src["lc_pct"]] * 2, src["quarter"], f" and no currency effect in numbers for {latest['quarter']}"
         fwd_kind = f"no {fy_now} sales guide{none}: {fq} sales growth without currency"
+        if next(p for p in public if p["quarter"] == fq).get("basis") == "pro forma":
+            fwd_kind += " on the company's pro forma basis"
         fwd_label = f"no {fy_now} sales guide, {fq} sales ex currency"
         fwd_short, fwd_period = f"{fq[:2]} sales ex currency", fq
         fy_rev_label = f"no {fy_now} sales guide, {fq} growth without currency, applied to the year"
@@ -252,7 +314,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if gq and gq["published"] < latest["published"]:
         gq = None                                      # a quarter's EPS guide, shown until that quarter's print
     if guides:
-        bits = ([f"EPS {eps_fig} ({ge['doc']}; {ge['eps_guide_note']})"] if ge else []) + [rev_txt] + \
+        bits = ([f"EPS {eps_fig} ({ge['doc']}; {ge['eps_guide_note']})"] if ge else []) + \
+               ([f"adjusted EPS {adj_fig} ({ga['doc']}; without the merger's purchase accounting too, so display only)"] if ga else []) + [rev_txt] + \
                ([f"{gq['q_eps_guide']['quarter']} EPS ${money(gq['q_eps_guide']['range'][0])}-{money(gq['q_eps_guide']['range'][1])} "
                  f"({gq['doc']}; display only)"] if gq else [])
         guide_text = f"{fy_now} guide: " + "; ".join(bits)
@@ -280,9 +343,11 @@ def build(as_of, facts, raw, spx, engine, out):
     eps = {**eps_hist, cur_fy: eps_now}                                # + current-FY EPS, for the P/E series
     fy = lambda d: min(fiscal_year(d), cur_fy)     # a day past the last guided year keeps that year's EPS
     window = [d for d in days if d > minus_years(as_of, 10) and (not h["pe_window_start"] or d >= h["pe_window_start"])]
+    gone = sorted({fy(d) for d in window} & set(excluded))        # an excluded year's own days leave the window (the NKE FY2018 rule)
+    window = [d for d in window if fy(d) not in excluded]
     assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
-    window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr")
+    window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr") + "".join(f" ex-FY{y % 100:02d}" for y in gone)
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -316,9 +381,16 @@ def build(as_of, facts, raw, spx, engine, out):
     # latest public step
     pending = [d for d in facts.get("pending_deals", []) if d["published"] <= as_of][-1:]
     assert all(set(d) == {"published", "source", "note"} for d in pending), (as_of, "pending_deals")
-    why += "".join(f"; {d['note']}" for d in pending)
+    # (LIN 2018-2021) from the close that text stops; until the new company's first 10-K the 'why' says whose figures the model holds
+    completed = [d for d in facts.get("completed_deals", []) if d["published"] <= as_of]
+    assert all(set(d) == {"published", "effective", "source", "note"} and d["effective"] <= d["published"] for d in completed), (as_of, "completed_deals")
+    if completed:
+        pending = []
+    completed = [d for d in completed if h["published"] < d["effective"]][-1:]
+    why += "".join(f"; {d['note']}" for d in pending + completed)
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS {eps_fig} ({ge['doc']}, {ge['eps_guide_note']})" if ge else
+            f"(3) The {fy_now} outlook — adjusted EPS {adj_fig} ({ga['doc']}), without the merger's purchase accounting too: display only" if ga else
             f"(3) The {fy_now} outlook — none yet")
     cat4 = f"(4) {fy_now} sales guide {rev_fig} ({gr['doc']})" if gr else f"(4) A {fy_now} sales guide — none yet"
 
@@ -327,20 +399,26 @@ def build(as_of, facts, raw, spx, engine, out):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
-        assert "before the open" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
-        tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
+        # a release accepted during the session meets its own day's close only on the week's last trading day (the UNP Good Friday rule)
+        wk = lambda d: dt.date.fromisoformat(d).isocalendar()[:2]
+        last_day = not [d for d in raw if d > as_of and wk(d) == wk(as_of)]
+        assert "before the open" in rt or ("during the session" in rt and last_day), (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
+        tag = f"(day of the {same_day[-1]['quarter']} print, " + ("public before the open)" if "before the open" in rt else "public before the close)")
 
-    company = h["company"]
+    renames = [n for n in facts["company_names"] if h["published"] < n["published"] <= as_of]     # the ACN rule: from its filing date
+    company = renames[-1]["name"] if renames else h["company"]
     listing = [x for x in facts["listings"] if x["published"] <= as_of and x.get("effective", x["published"]) <= as_of]
     assert listing, (as_of, "no listing in scope")
     exchange, listed = listing[-1]["exchange"], listing[-1]["symbol"]
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]]
            + [p["fx_source"] for p in [public[i - 1]] + prints if "fx_source" in p] + guide_ids + split_ids
-           + [d["source"] for d in declared] + [d["source"] for d in pending] + [listing[-1]["source"]])
+           + [d["source"] for d in declared] + [d["source"] for d in pending] + [listing[-1]["source"]]
+           + [p["tables_source"] for p in [public[i - 1]] + prints if "tables_source" in p] + [d["source"] for d in completed + renames])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
-                    "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
+                    "title": f"Yahoo Finance daily prices, {company} {'ordinary shares' if company == 'Linde plc' else 'common stock'} ({exchange}: {listed}) and S&P 500, truncated at AS_OF"
+                             + ("; before 2018-10-31 Praxair, Inc.'s, exchanged one for one" if company == "Linde plc" else ""),
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, "
                                 f"beta, the {window_label} P/E distribution from {window[0]}"})
@@ -353,10 +431,17 @@ def build(as_of, facts, raw, spx, engine, out):
     split_txt = (f"; per-share figures published before the {window_splits[0]['ratio']}-for-1 split effective "
                  f"{window_splits[0]['effective']} halved ({window_splits[0]['source']})") if window_splits else ""
     lcp = lambda v: "n/r" if v is None else f"{v:+.1f}%"    # n/r: not reported (no figure in the filings public on AS_OF)
-    activity = (f"Activity: {latest['quarter']} sales {latest['sales_pct']:+.1f}%, without currency {lcp(latest['lc_pct'])}; "
+    bp = lambda v: "n/r" if v is None else f"{v:+.0f}bp"
+    basis = latest.get("basis")
+    pf = " pro forma" if basis == "pro forma" else ""
+    activity = (f"Activity: {latest['quarter']}{pf} sales {lcp(latest['sales_pct'])}, without currency {lcp(latest['lc_pct'])}; "
                 f"{latest['note']}")
-    franchise_q = (f"{latest['quarter'].split()[0]} ex currency {lcp(latest['lc_pct'])}, operating margin {latest['op_margin']:.2f}% "
-                   f"({latest['op_margin_bp']:+.0f}bp)")
+    franchise_q = (f"{latest['quarter'].split()[0]}{pf} ex currency {lcp(latest['lc_pct'])}, operating margin {latest['op_margin']:.2f}% "
+                   f"({bp(latest['op_margin_bp'])})")
+    fy_pf = f" ({h['growth_basis']})" if h.get("growth_basis") else ""
+    if basis:
+        engine = basis_engine(engine, basis, latest["eps_q_prior"] is not None)
+    norm = h["normalization"] + "".join(f"; FY{y % 100:02d} excluded: {t}" for y, t in sorted(excluded.items()))
     LATEST = {k: latest.get(k) for k in latest_keys}
     R = repr
     head = f'''#!/usr/bin/env python3
@@ -408,7 +493,7 @@ REF_LOW         = {px[ref][2]:.2f}   # lowest close of the last 52 weeks, {ref}
 REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 
 # ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
-EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}{split_txt}
+EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {norm}{split_txt}
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # sales, USD bn
 SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # diluted, millions{" (after the split)" if window_splits else ""}
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
@@ -435,7 +520,7 @@ SHARES_DIL_B    = {round(latest["diluted_shares_m"] / 1000, 4)!r}   # diluted sh
 GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}%, without currency {lcp(h['prev_fy_lc_growth'])}; {franchise_q}")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales{fy_pf} {lcp(h['prev_fy_sales_growth'])}, without currency {lcp(h['prev_fy_lc_growth'])}; {franchise_q}")}
 BALANCE_TEXT    = {R(f"{h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B (operating cash flow ${h['ocf_b']:.3f}B less capital spending ${h['capex_b']:.3f}B), dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
 ACTIVITY_TEXT   = {R(activity)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}
