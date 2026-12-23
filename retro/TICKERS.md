@@ -4936,7 +4936,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- MO notes end -->
 <!-- MDLZ notes start -->
   MDLZ (Kraft Foods Inc., NYSE: KFT, CIK 1103982; MDLZ is the series key and Yahoo's symbol), the hundred-and-thirty-first ticker, sits in
-  `staging/retrospective/MDLZ` (2008-01-04 to 2013-12-31 so far, 313 dates; 2012-10-05 refused). Fact sheet `retro/facts/MDLZ.json` from
+  `staging/retrospective/MDLZ` (2008-01-04 to 2017-12-29 so far, 521 dates; 2012-10-05 refused). Fact sheet `retro/facts/MDLZ.json` from
   `retro/generators/mdlz/gen_mdlz.py`, builder `retro/build_mdlz.py`, engine `retro/templates/mdlz_engine.py.tmpl`. Diluted GAAP EPS from
   continuing operations; the EPS "excluding items" is shown only (it removes the 2004-2008 Restructuring Program's yearly costs). The P/E window
   runs from the listing (2001-06-13). "At least" guides are bounds with no field: the last numeric figure for the year stands, else the last full
@@ -4947,7 +4947,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   not a Yahoo factor ($14.173 as a dividend), so each annual figure carries its basis: the P/E window pairs each day's close with the EPS of the businesses
   the share held, and growth is measured inside one basis (earlier years scaled at FY09). FY08 and FY10 are left out on the basis without the grocery business
   (distorted). Operating or Adjusted EPS guides are shown only, so the last full year's GAAP EPS stands from 2010-02-16; that rule moves 95-103 of the 208
-  classes. The builder refuses dates after `LAST_BUILT` (2013-12-31). Details: `retro/README.md`, "MDLZ 2010-2013".
+  classes. Details: `retro/README.md`, "MDLZ 2010-2013".
+  2014-2017 (208 dates, `gen_mdlz_2014.py`): FY2015 is out of the EPS history (the $4.05 gain on the coffee business transactions in its $4.44: the mirror
+  test), its own days leave the P/E window, and FY14's $1.28 stands to 2017-02-07. FY16 stays at $1.05 (0.54 times the EPS without the listed items). The Adjusted
+  Operating Income margin guides are shown only (`op_margin`). ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope (`theme_reads`). Every date is RICH and
+  AVOID. The builder refuses dates after `LAST_BUILT` (2017-12-31). Details: `retro/README.md`, "MDLZ 2014-2017".
 <!-- MDLZ notes end -->
 <!-- OR notes start -->
   OR (in progress)
