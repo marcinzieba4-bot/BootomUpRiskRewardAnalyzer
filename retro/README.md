@@ -96115,7 +96115,9 @@ Q4 release's year equals the 10-K's. `retro_tool run` passes on all 105, with 21
 the first weekly date on or after publication; the two inert ones are fields of the superseded Q2 2007 print. `leak_scan --show 9999`: 0 hits in 19,150 pairs (positive control 105 of 105). `forward_refs`: 0.
 `selftext --allow CG` (the source prefix): 0 misses in 163 tokens. Models of each vintage were read by eye for sentences about later filings.
 
-**Firewall:** run after the build and this section are committed (next commit).
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time). 2008-01-04 has no model before it. At the other 13 cutoffs 0 files changed and 0 models
+hold planted text: 6, 8, 16, 29, 42, 58, 59, 68, 81, 94, 97, 103 and 105 models, in the order of the cutoffs above. Positive controls: a print and a vintage planted on 2008-06-03 reach 2008-06-06 and not
+2008-05-30, and a print whose source is dated after AS_OF is refused.
 
 **Regression.** The shared files gain only CMG's entries; no shared code changes.
 
