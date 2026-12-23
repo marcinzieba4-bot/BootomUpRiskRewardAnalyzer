@@ -4,6 +4,7 @@ model dated before its publication changes, and whether the first weekly date on
 
     python3 retro/generators/dvn/controls_dvn.py                              # 2008-2009
     python3 retro/generators/dvn/controls_dvn.py 2010-01-01 2013-12-31
+    python3 retro/generators/dvn/controls_dvn.py 2014-01-01 2017-12-31
 
 A print's control alters its production and re-derives its rate and the cost per Boe (build_dvn.py's check_print re-derives every rate from the raw
 figures; the FCX encoding), a Q4 print's also its full-year revenue; a vintage's last-year revenue, an forecast's quoted text and a
@@ -35,8 +36,12 @@ def build_all(facts):
 
 def boe(f, i):
     p = f["prints"][i]
-    p["raw"]["boe_mm"] += 10.0
     r = p["raw"]
+    if "boe_d" in r:                  # from Q1 2014: the release's daily rate, over the quarter's days
+        r["boe_d"] += 100.0
+        r["boe_mm"] = round(r["boe_d"] * r["days"] / 1000, 4)
+    else:
+        r["boe_mm"] += 10.0
     u, u0 = r["loe_m"] / r["boe_mm"], r["loe_prior_m"] / r["boe_prior_mm"]
     p.update(boe_pct=round((r["boe_mm"] / r["boe_prior_mm"] - 1) * 100, 1) + 0.0, loe_boe=round(u, 2), loe_pct=round((u / u0 - 1) * 100, 1) + 0.0)
 

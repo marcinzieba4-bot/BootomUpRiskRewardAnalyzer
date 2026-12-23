@@ -1037,7 +1037,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, shares_label="PLANTED", cash_b=99.0, debt_note="PLANTED",
                      rev_note="PLANTED", boe_note="PLANTED", loe_note="PLANTED", eps_note="PLANTED", adj_note="PLANTED", next_print="PLANTED",
                      rows=["PLANTED"], raw=dict(rev_m=4, rev_prior_m=10, pretax_m=-2, pretax_prior_m=5, boe_mm=4, boe_prior_mm=10,
-                                                loe_m=4000, loe_prior_m=10, deriv_m=-99, deriv_prior_m=99)),
+                                                loe_m=4000, loe_prior_m=10, deriv_m=-99, deriv_prior_m=99, gains_m=-99, gains_prior_m=99)),
          "OKE": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      nm_pct=-60.0, dist_pct=-60.0, opm=-50.0, opm_bp=-999.0, ptm=-50.0, ptm_bp=-999.0, eps_q=0.01, eps_q_prior=9.99,
                      diluted_shares_m=1.0, sales_note="PLANTED", nm_note="PLANTED", dist_note="PLANTED", margin_note="PLANTED",
@@ -5523,6 +5523,7 @@ try:
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"}, note_sources=[last["source"]],
                  cloud_words="PLANTED",                          # (DVN 2010-2013) CLOUD's reading
+                 theme_words={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING")}, transition_quote="PLANTED",   # (DVN 2014-2017) the later themes' readings
                  kind="CYCLICAL" if v["kind"] == "DURABLE" else "DURABLE")
         f["company_names"] = [n for n in f["company_names"] if n["published"] < cutoff] + [
             {"published": later, "effective": later, "company": "PLANTED", "source": last["source"], "quote": "PLANTED"}]
