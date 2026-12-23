@@ -96093,6 +96093,8 @@ Judgement calls that could carry hindsight:
 unchanged. The builder refuses, until an encoding is decided: a missing next-quarter guide, any theme but OFFSHORE (CLOUD is live from 2012-10-30, and Amazon sells the service), an EPS guide,
 events, dividends and a split after the first fact. Test FY2012 and any later loss year on its own 10-K. The restated-quarter field of NFLX is not carried over.
 
+The hindsight results are in `staging/retrospective/AMZN/FINDINGS.md`: hypotheses, never inputs.
+
 <!-- end of AMZN -->
 
 ## HLT (Hilton Worldwide Holdings Inc.): the hundred-and-forty-sixth ticker, in staging, from its 2013 listing
