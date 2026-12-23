@@ -96510,6 +96510,10 @@ that each year-ago column equals that quarter's own release, and that four quart
 ones are the full-year EPS of the Q4 2018 and Q4 2019 releases, replaced by the 10-K before the week's date. `leak_scan --show 9999`: 0 hits in 90,004 pairs (positive control 209 of 209). `forward_refs`: 0. `selftext --allow CG`: 4 misses
 in 370 tokens, all the plural "10-Ks". Models of each vintage were read by eye.
 
+**Firewall:** 0 files changed and no planted text at all 23 cutoffs (522 to 731 models). CMG's block now also plants the EV and CRYPTO readings, words on the landlord financing and a Q4 release that restates the year before it.
+Positive controls: a vintage with every theme reading and an EPS guide, planted on 2020-11-24, reach 2020-11-27 and not 2020-11-20; the $6.81 for 2017 is in a model built for 2019-02-07 and not in one for 2019-02-06; a print whose
+source is dated after AS_OF is refused.
+
 **Regression.** Outside CMG's own files only its firewall block changes. `taxonomy_eras.json`: Chipotlane moves from 2019-10-23 to 2019-02-08, because the FY2018 10-K already uses it, and Chipotle Rewards (2019-02-08) is new. No CMG
 model holds either before that date; the other tickers' models are not in this checkout.
 
