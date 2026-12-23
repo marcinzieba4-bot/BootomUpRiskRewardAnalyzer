@@ -5577,12 +5577,16 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   starts with the amended FY2009 filings of February 2010 (read them first: never an input before their date) and the Q1 FY10 release. Any TDG profile in the repository is a 2026 analysis, never an input.
 <!-- TDG notes end -->
 <!-- PH notes start -->
-  PH (Parker-Hannifin, CIK 76334, NYSE): 2008-01-04 to 2009-12-31, 105 weekly dates in staging, none refused. Fact sheet `retro/facts/PH.json` from
+  PH (Parker-Hannifin, CIK 76334, NYSE): 2008-01-04 to 2013-12-31, 314 weekly dates in staging, none refused. Fact sheet `retro/facts/PH.json` from
   `retro/generators/ph/gen_ph.py`, builder `retro/build_ph.py`, engine `retro/templates/ph_engine.py.tmpl`. Fiscal year to 30 June, the company's labels. The
   3-for-2 split of 2007-10-02 is converted in the generator (dates before it are refused). EPS from continuing operations at GAAP, but FY2008 the company's
   $5.61 without the litigation reserve; current-year EPS from the guide midpoint in every release. Sales and margins are guided by segment only and not
   summed (the MSFT segment rule), so BASE takes the latest quarter's sales growth. Signals: Industrial North America and International sales, net sales,
   segment and pre-tax margin change, rule T over FY1998-FY2007; orders are shown, not scored. DURABLE (no 10-K says cyclical), no live theme.
+  2010-2013 (`gen_ph_2010.py`, README "PH 2010-2013"): from the Q3 FY13 slides (2013-04-25) the company states total sales and segment margin ranges:
+  BASE uses them with a guided margin step. The FY2014 EPS guide includes a joint-venture gain until 2013-10-18, when the slides first exclude it ($6.40).
+  Climate & Industrial Controls joins the industrial lines from the 8-K of 2013-08-05; the signals take the new line names from the Q1 FY14 print.
+  A release accepted during a Friday session dates its own week. CLOUD is out of scope on the 10-Ks' words.
 <!-- PH notes end -->
 <!-- TT notes start -->
   TT (Ingersoll-Rand, NYSE: IR; TT is the series key, never printed as the listing), the hundred-and-fifty-sixth ticker, sits in `staging/retrospective/TT` (2008-01-04 to 2009-12-31, 105 dates,
