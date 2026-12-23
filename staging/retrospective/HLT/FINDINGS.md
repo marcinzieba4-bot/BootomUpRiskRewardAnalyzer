@@ -41,3 +41,48 @@ Computed on 2026-12-23, after the 201 models, the README section and the firewal
 3. One quarter's guide moves BASE and with it the class; the year's guide would be steadier (it changed 2 classes here).
 
 **Limits.** The 201 weekly dates overlap almost entirely: one stock, one fall and one recovery, close to a single observation and not a hit rate.
+
+# HLT 2018-2021: findings (HINDSIGHT)
+
+Computed on 2026-12-23, after the 209 models, the README part and the firewall result were committed. Labels and hypotheses, **never inputs**. Tables by
+`python3 retro/generators/hlt/findings_tables.py --from 2018-01-01 --to 2021-12-31`; medians, "vs SPY" is total return less SPY's.
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 52 | +3.4 | +11.2 | +25.9 | +10.1 | +74.4 | +32.6 | +9.4 | -32.7 | 47/52 |
+| FAIR | 85 | +6.7 | -1.5 | +32.2 | -11.2 | +51.6 | +1.2 | +18.4 | -50.9 | 47/85 |
+| RICH | 72 | +31.1 | +9.4 | +31.9 | +17.9 | +69.4 | +36.5 | +20.6 | -32.7 | 2/72 |
+| 2018 H1 | 26 | +7.9 | +0.7 | -3.8 | -11.8 | +52.7 | -4.3 | +15.1 | -50.5 | 8/26 |
+| 2018 H2 | 26 | +26.7 | +18.4 | +20.7 | -3.6 | +75.0 | +10.9 | +17.9 | -50.9 | 15/26 |
+| 2019 H1 | 26 | -11.6 | -12.0 | +43.0 | -1.0 | +72.0 | +12.2 | +9.8 | -50.9 | 21/26 |
+| 2019 H2 | 26 | -5.5 | -20.9 | +36.1 | -16.5 | +35.5 | -0.4 | +20.2 | -50.9 | 12/26 |
+| 2020 H1 | 26 | +59.1 | +14.3 | +64.5 | +30.6 | +79.9 | +29.9 | +76.2 | -26.2 | 17/26 |
+| 2020 H2 | 27 | +46.4 | +14.1 | +39.0 | +25.2 | +71.4 | +37.4 | +54.5 | -32.7 | 0/27 |
+| 2021 H1 | 25 | +20.7 | +12.4 | +15.1 | +11.2 | +68.3 | +37.2 | +9.0 | -32.7 | 0/25 |
+| 2021 H2 | 27 | -3.4 | +8.2 | +18.0 | +15.5 | +69.7 | +40.0 | +4.8 | -32.7 | 23/27 |
+| all | 209 | +12.2 | +8.1 | +31.6 | +6.4 | +65.7 | +25.2 | +16.9 | -32.7 | 96/209 |
+
+2-year scenario landing by class: CHEAP BASE 20, CHEAP BEAR 23, CHEAP BULL 9, FAIR BASE 66, FAIR BULL 19, RICH BULL 72
+
+**What happened**
+- **The classes again did not order the returns.** Over two years CHEAP dates returned +25.9%, FAIR +32.2% and RICH +31.9%. Against SPY the order is RICH +17.9 points,
+  CHEAP +10.1 and FAIR -11.2. The check counts 47 of 52 CHEAP calls as right and 2 of 72 RICH ones.
+- **The 10 CHEAP dates of March to May 2020 were the best of the range:** bought at $56 to $90, +113.7% in two years, 48.3 points ahead of SPY. The class rested on the
+  price falling to the EPP floor, not on a view of the pandemic.
+- **RICH from 2020-07-02 to 2021-07-23 was the costly label.** The 56 dates ($75 to $129) returned +28.3% in two years, 18.8 points ahead of SPY, and none counts as right. BASE read
+  the collapse of fees as a rate that would go on for two years.
+- **The CHEAP dates from 2021-07-30 are right by accident.** All 23 count as right (+17.9%, 15.5 ahead), on a BASE of +220% and then +93% a year. The 13 RICH dates before
+  them, at $120 to $129, did about the same (+15.1%, 10.9 ahead). The flip carried no information.
+- **2018 and 2019 lagged SPY** by 5.9 and 10.9 points: every two-year window from March 2018 to December 2019 ends in or after the fall of 2020.
+- **The floor helped again.** The 28 dates at or under the EPP floor returned +60.9% (29.9 ahead), the 181 above it +30.4% (4.9 ahead). The floor's distance ranks the raw two-year
+  return at -0.45, but SPY's excess at +0.09, so much of that is the market's own rebound in 2020.
+- **BEAR never came close.** At $16 to $23 it assumed a halving of earnings a year, which is the spin-off seam. The lowest close of the range, $55.94 on 2020-04-03, was more than twice
+  that. The 23 CHEAP dates listed as BEAR landings are those of 2021-07-30 on: BASE stood at $382 to $1,040, so BEAR was the nearest scenario.
+
+**Hypotheses for the live model** (to test on other tickers, not to apply here)
+1. Without a guide, one quarter's growth against a shutdown is not a two-year rate. A comparison with the last normal year, or a cap, would be steadier: it moves
+   23 classes here, all of them the late-2021 flip.
+2. A change of perimeter in the EPS history should not set BEAR. A history on one perimeter would move 98 to 100 of the 209 classes.
+3. When a cyclical company withdraws its outlook, the distance to a floor on the last normal year's EPS said more than the class.
+
+**Limits.** The 209 weekly dates overlap almost entirely: one stock, one shock and one recovery. The CHEAP hit rate is mostly two episodes.
