@@ -7,10 +7,11 @@ fact that changes nothing is 'inert').
 
 Each print's net sales are raised 10% with every derived field re-derived, and its orders note is changed; each Q4 print's full-year EPS is raised
 by $0.01; each vintage's last-year EPS and net sales are raised; each guide's EPS range is raised by $0.10 and, apart, a segment range is changed
-(text only); a year restated by a later release and a stated total sales range are raised; each dividend is set to $0.99 a quarter.
+(text only); a guide's withdrawal is undone; a year restated by a later release and a stated total sales range are raised; each dividend is set to $0.99 a quarter.
 """
 import argparse
 import contextlib
+import functools
 import copy
 import io
 import json
@@ -24,12 +25,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(os.path.dirname(HERE)))
 import build_ph as B  # noqa: E402
 
+B.retro_tool.chart = functools.lru_cache(None)(B.retro_tool.chart)      # the same price file for every build of this process
+
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--from", dest="frm", default="2007-08-01")
 ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
 ap.add_argument("--jobs", type=int, default=4)
+ap.add_argument("--part", default="1/1", help="k/n: every nth control from the kth, to split a run")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -66,10 +70,14 @@ KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, net sales +10%", 
          "total": ("guides", lambda x: f"FY{x['fy']} total sales range ({x['doc']}), +1 point", lambda x: x.update(total_sales_guide=[v + 1 for v in x["total_sales_guide"]])),
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} vintage, last year's EPS +0.01 and net sales +$0.5B", bump_vintage),
          "guide": ("guides", lambda x: f"FY{x['fy']} EPS range ({x['doc']}), +$0.10", lambda x: x.update(eps_guide=[e + 0.10 for e in x["eps_guide"]])),
+         "withdrawal": ("guides", lambda x: f"FY{x['fy']} guide withdrawn ({x['doc']}), the withdrawal's words changed", lambda x: x.update(quote="CTRL.")),
          "segment": ("guides", lambda x: f"FY{x['fy']} segment sales range ({x['doc']})", lambda x: x["seg_sales_guide"].update(na=[77.0, 78.0])),
          "dividend": ("dividends", lambda x: f"dividend of {x['published']}, $0.99 a quarter", lambda x: x.update(quarterly=0.99))}
 CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0[key]) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x)
-      and (k != "restated" or "eps_restated" in x.get("fy_actual", {})) and (k != "total" or "total_sales_guide" in x)]
+      and (k != "restated" or "eps_restated" in x.get("fy_actual", {})) and (k != "total" or "total_sales_guide" in x)
+      and (k not in ("guide", "segment") or "eps_guide" in x) and (k != "withdrawal" or x.get("withdrawn"))]
+_k, _n = map(int, a.part.split("/"))
+CS = CS[_k - 1::_n]
 BASE = {}
 
 

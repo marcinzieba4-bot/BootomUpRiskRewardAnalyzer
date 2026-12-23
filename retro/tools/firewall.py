@@ -1699,7 +1699,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                "PH": dict(quote="PLANTED", eps_guide_note="PLANTED", seg_guide_doc="PLANTED", seg_base_m={"na": 1.0},
                           seg_sales_guide={"na": [-99.0, -98.0]}, seg_margin_guide={"na": [-99.0, -98.0]},
                           total_sales_guide=[-99.0, -98.0], total_margin_guide=[-99.0, -98.0], seg_names={"na": "PLANTED"},   # PH 2010-2013
-                          eps_guide_published=[0.01, 0.02], total_note="PLANTED", total_sales_base_b=0.01),   # PH 2014-2017
+                          eps_guide_published=[0.01, 0.02], total_note="PLANTED", total_sales_base_b=0.01,   # PH 2014-2017
+                          eps_guide_company=[0.01, 0.02], total_margin_company=[-99.0, -98.0], total_margin_reported=[-99.0, -98.0]),   # PH 2018-2021
                # </PH guide plant>
                # <TT guide plant>
                # </TT guide plant>
@@ -8508,10 +8509,12 @@ try:
                  fcf_label="PLANTED", fcf_b=99.0, fcf_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", dividend_annual=9.99, dividend_note="PLANTED", margin_signal_name="PLANTED", cloud_note="PLANTED",
                  ecommerce_note="PLANTED", streaming_note="PLANTED", transition_note="PLANTED",   # PH 2014-2017
+                 ev_note="PLANTED", crypto_note="PLANTED",   # PH 2018-2021
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
         f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]   # the generic plant's guide: fields this builder refuses
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {y0 + 1, y0 + 2}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02], **GUIDE_PLANT})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "withdrawn": True})   # PH 2018-2021
         f["listings"].append({"published": later, "effective": later, "exchange": "PLANTED", "symbol": "PLANTED", "source": last["source"], "note": "PLANTED"})
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     # </PH firewall block>
