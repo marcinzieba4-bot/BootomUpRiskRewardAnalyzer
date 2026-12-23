@@ -86193,7 +86193,7 @@ The next range needs: the Q4 2026 release and the FY2026 10-K (merger costs and 
 
 <!-- end of DVN -->
 
-## COST (Costco Wholesale Corporation): the hundred-and-twenty-fourth ticker, in staging, 2008-2009
+## COST (Costco Wholesale Corporation): the hundred-and-twenty-fourth ticker, in staging, 2008-2013
 
 The COST series shares only the machinery with the other tickers: its own fact sheet (`retro/facts/COST.json`, generated from the filings
 by `retro/generators/cost/gen_cost.py`), builder (`retro/build_cost.py`) and engine (`retro/templates/cost_engine.py.tmpl`, the LOW signal
@@ -86321,6 +86321,96 @@ $ millions from Q1 FY10 and report net income after noncontrolling interests. Fi
 the builder refuses dates from then until it is read. Check whether each Q4 release is on EDGAR.
 
 The hindsight results are in `staging/retrospective/COST/FINDINGS.md`: hypotheses, never inputs.
+
+### COST 2010-2013: Mexico consolidated, a 53-week year, the $7.00 special dividend, CLOUD out of scope
+
+209 dates, 2010-01-08 to 2013-12-31, none refused; the 105 models of 2008-2009 rebuild byte for byte. Built without opening their outcomes, series or
+findings. `gen_cost_2010.py` loads `gen_cost.py`, which regenerates the 2008-2009 sheet from the filings, and asserts every earlier fact on disk equal to it.
+
+```bash
+python3 retro/tools/edgar.py fetch 909832 DIR --from 2010-01-01 --to 2013-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q     # next to the downloads above
+python3 -I retro/generators/cost/gen_cost_2010.py --filings DIR     # writes the sheet and DIR/checklist_cost_2010.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_cost_2010.json     # 337/337
+python3 retro/build_cost.py --weekly 2010-01-04 2013-12-31          # 209 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COST/201[0-3]*/ --no-index
+python3 retro/generators/cost/controls_cost.py 2010-01-04 2013-12-31                 # 47 controls
+python3 retro/generators/cost/sens_cost.py SCRATCH 2010-01-04 2013-12-31 1 2         # then 2 2: the calls below, in two halves
+for c in 2010-01-01 2010-03-03 2010-04-23 2010-05-27 2010-10-06 2010-10-18 2010-12-08 2011-03-02 2011-04-27 2011-05-25 2011-10-05 2011-10-17 \
+         2011-12-08 2012-02-29 2012-05-10 2012-05-24 2012-10-10 2012-10-22 2012-10-30 2012-11-29 2012-12-12 2013-03-12 2013-05-01 2013-05-30 \
+         2013-10-09 2013-10-16 2013-12-11 2014-01-01; do python3 retro/tools/firewall.py $c COST; done
+```
+
+`gen_cost.py --check` now reports a difference, because the sheet on disk holds the later range too; use `gen_cost_2010.py --check`.
+
+Read: the sixteen earnings releases of Q2 FY10 to Q1 FY14; the same passages of the FY2010 to FY2013 10-Ks as before; every other 8-K of 2010-2013 by its
+release or item. The 10-Qs were searched for forecasts only (none). **Not read:** the proxy statements, the conference calls and the sales recordings the
+releases point to. Sources `CO23`-`CO47`. Decided on 2026-12-23, before any date of the range was built or scored:
+
+- **Every Q4 release is on EDGAR** (2010-10-06, 2011-10-05, 2012-10-10, 2013-10-09), so each extends the history until its 10-K: dated 2010-10-18,
+  2011-10-17 and 2012-10-22 (accepted after the close) and 2013-10-16 (accepted at 15:39 ET, so that day's).
+- **EPS of fiscal 2010-2013 as reported:** $2.92, $3.30, $3.89, $4.63. The releases price single items, but none gives the year's EPS without them (the ACN FY22 rule):
+  - fiscal 2011: LIFO charges of $.12, a recurring item of Costco's own inventory method, as in fiscal 2008;
+  - fiscal 2013: a $62 million tax benefit ($.14) on the part of the special dividend paid to the 401(k) plan.
+
+  Fiscal 2007 stays at the company's $2.63 and fiscal 2005 at $2.04; the FY2010 and later 10-Ks no longer print either figure. No year is excluded.
+- **Fiscal 2012 has 53 weeks,** as published. Q4 FY12 (17 weeks against 16) grows 14.3% and Q4 FY13 (16 against 17) 0.8%, and each sets BASE until the next
+  release (the SBUX 2010 rule). The comparable sales are the company's own, on comparable periods.
+- **Mexico.** The 50% joint venture is consolidated from fiscal 2011, prospectively: the year-ago quarters of fiscal 2011 leave it out, and net sales growth is
+  read as published, with the releases' words beside it ("approximately three percentage points of the increase"). The 10-K's warehouse counts include Mexico from
+  FY2011 (`warehouses_basis`). The purchase of the other half (8-K of 2012-06-18) changes no consolidated revenue line and adds nothing.
+- **Still no guide in numbers,** in any filing of the range: current-FY EPS is the last full year's, BASE the latest quarter's net sales growth.
+- **Dividends** from the first filing that states each rate: $0.82 (2010-04-23), $0.96 (2011-04-27), $1.10 (2012-05-10), $1.24 (2013-05-01).
+- **The $7.00 special dividend** (8-K accepted 2012-11-28 after the close, so public from 2012-11-29) is not a rate (the SPGI 2012 rule): words beside the
+  dividend until the next rate. Yahoo's closes are not adjusted for it and equal the FY2013 10-K's closing high and low of the quarter it was paid in.
+- **Sales releases filed on an 8-K** (2011-09-01: Q4 FY11 net sales and comparable sales; 2012-11-28: those of Q1 FY13) stay neither print nor event, by the rule of
+  2008-2009. Seven dates therefore rest on the quarter before although the next one's sales were public: 2011-09-02 to 2011-09-30, 2012-11-30 and 2012-12-07.
+- **CLOUD, live from 2012-10-30,** is scoped to on-premise IT: out of scope, watch list empty. From then the "why" quotes both live scopes and the 10-K's own words
+  (`theme_reads`): the FY2012 10-K does not contain the word cloud; the FY2013 10-K names cloud service providers once, among those it entrusts with members' data.
+- **Adds nothing:** the 8-Ks that repeat a dividend rate, the $4 billion repurchase program of 2011-04-26, the $3.5 billion notes of December 2012 (the balance
+  sheet line stays the FY2012 10-K's until the next one), the change of chief executive, and the officer, bylaw, pay, settlement and vote 8-Ks. The
+  membership fee increase announced on 2011-10-05 is in that print's note.
+
+Checks, all before any outcome: `retro_tool run` passes on 209 of 209 dates, with 18 year warnings, all fiscal labels in quoted opening plans. Verbatim
+337/337. Leak scan: 0 hits in 72,302 pairs (positive control 209 of 209). `forward_refs.py`: two hits, the Q4 FY10 and Q4 FY11 releases' own opening plans.
+`selftext.py`: 0 misses in 242 tokens. Controls: 47, none changes an earlier date, all change the first date on or after publication. **Firewall:** 0 files changed
+and no planted text at all 28 cutoffs; COST's block now also plants a later special dividend, warehouse basis and cloud reading.
+
+Seen in the build (method behaviour, not tuned):
+- **Classes: RICH 183, FAIR 25, CHEAP 1** (2010: 26, 25, 1; every date of 2011-2013 is RICH). Tiers: AVOID 166, WATCHLIST 31, ACCUMULATE 12, BUY none.
+- **2010** is FAIR from 2010-03-04 to 2010-09-03, apart from 2010-04-09 (RICH) and 2010-07-02 (CHEAP). **From 2010-09-10 every date is RICH.** With no guide, the P/E sits on
+  the last full year's EPS while the price runs ahead of it.
+- Ratio B is infinite on 28 dates (2012: 15, 2013: 13): the price is above the BULL price.
+- The proxy composite is 1.50 on Q1 FY10, 2.75 and 2.45 on Q2 and Q3, 2.05 on Q4, 2.35-2.50 in fiscal 2011, 1.85-2.45 in fiscal 2012, 2.50 on Q1 and Q2 FY13, then 2.20,
+  1.90 and 1.70.
+- Robustness is 8 of 8 on 130 dates, 7 on 37, 6 on 20 and lower on 22.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| fiscal 2007 as reported ($2.37) | 2 | 9 |
+| fiscal 2005 as reported ($2.18) | 3 | 7 |
+| fiscal 2011 without its LIFO charges ($3.42) | 2 | 8 |
+| fiscal 2013 without the tax benefit ($4.49) | 0 | 0 |
+| fiscal 2012 at 52/53 of its EPS ($3.82) | 0 | 0 |
+| Q4 FY12 and Q4 FY13 growth at equal weeks | 0 | 0 |
+| fiscal 2011 quarters without Mexico (3 points of net sales growth) | 0 | 6 |
+| closes before 2012-12-06 reduced in proportion to the special dividend | 0 | 0 |
+| BASE plus the stated currency and gasoline effect on comparable sales | 26 | 39 |
+| comparable sales without currency and gasoline as the signal | 11 | 0 |
+| BASE growth 3 points lower / higher | 13 / 17 | 25 / 49 |
+| a five-year P/E window | 22 | 22 |
+| every data signal at BEAR / at XBULL | 26 / 42 | 0 / 0 |
+
+Judgement calls that could carry hindsight:
+- BASE on net sales growth as reported, with currency and gasoline in it (26 classes, all from March to September 2010): the rule of 2008-2009, kept;
+- fiscal 2013 with its tax benefit and fiscal 2011 with its LIFO charges (0 and 2 classes);
+- the 53-week year and the Mexico consolidation as published, and the special dividend as no rate (no class each);
+- the two sales releases on 8-Ks left out (seven dates, all RICH; not tested);
+- CLOUD out of scope, DURABLE rather than CYCLICAL, and the unread documents.
+
+For the next range (2014-2017): write `gen_cost_2014.py` the same way on top of `gen_cost_2010.py`, and dates from 2015-01-01 need `THEMES_READ` and each vintage's
+`theme_reads` for ECOMMERCE, STREAMING and ENERGY_TRANSITION. The existing branch for two live themes builds its text from CLOUD alone.
 
 <!-- end of COST -->
 
