@@ -3,7 +3,8 @@
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
 | DE | 2008-2009 | session_01XUZFMirxU7d6wkHeXyeDuD | 2026-12-23 21:55 | checked and merged (105) |
-| DE | 2010-2013 | session_01XUZFMm7561GeQvyGfHFxje | 2026-12-23 22:22 | running |
+| DE | 2010-2013 | session_01XUZFMm7561GeQvyGfHFxje | 2026-12-23 22:22 | checked and merged (209, 2008-2009 corrected) |
+| DE | 2014-2017 | session_01XUZFMkQNccMsEc4k5BzQVA | 2026-12-23 23:07 | running |
 | UBER | 2008-2026 | session_01XUZFMjHhFKxWDY4VRgaeSA | 2026-12-23 21:55 | checked and merged (46 built, 944 refused); complete |
 | DSV | 2008-2009 | session_01XUZFMn7Z8ez91i1krYFYzP | 2026-12-23 21:55 | first DONE a4d84f6fe checked (101 built, 4 refused), NOT merged: net profit outlooks as EPS guides to be settled; source question with the owner |
 | FER | 2008-2013 (branch claude/fer-retro-2008-2009) | session_01XUZFMhksKimxDBbRYd4RoA | 2026-12-23 21:55 | checked and merged (0 of 314 dates; gate only) |
@@ -19,7 +20,8 @@
 | PH | 2010-2013 | session_01XUZFMjdiGbuJQAxCgZ7rNt | 2026-12-23 22:19 | checked and merged (209) |
 | PH | 2014-2017 | session_01XUZFMhdHARG5Xfck9fv7Xi | 2026-12-23 22:43 | running |
 | TT | 2008-2009 | session_01XUZFMjLxhYzdDt13hprL4k | 2026-12-23 21:55 | checked and merged (105) |
-| TT | 2010-2013 | session_01XUZFMm8H1gsLUyYGpm7SFv | 2026-12-23 22:27 | running |
+| TT | 2010-2013 | session_01XUZFMm8H1gsLUyYGpm7SFv | 2026-12-23 22:27 | checked and merged (209) |
+| TT | 2014-2017 | session_01XUZFMirzT5C564XWYABXkv | 2026-12-23 23:00 | running |
 | GEV | 2008-2026 | session_01XUZFMjt3Ur6LLHpe9a54CY | 2026-12-23 21:55 | checked and merged (0 of 990 dates; gate only). Keep the session: the owner may allow FY2024 |
 
 ## Decisions given to sessions
@@ -47,3 +49,6 @@
 - 2026-12-23, DSV: net profit outlooks applied (18 classes moved, 469e78c79). Ruled by the VST precedent (minorities not stated in the guide are not deducted): the 400M and
   300M outlooks of 2009 count too, 23 dates from 2009-07-31. Nasdaq's announcement archive is not used (its general terms seem to bar capture). The business register's own article,
   seen as a search excerpt, calls the queried interface its system-to-system channel. Owner's yes or no still open; no later DSV range before it.
+- 2026-12-23, DSV 2008-2009: aeb6efba6 applies the VST ruling (CHEAP 76, RICH 23, FAIR 2) and passes chk.sh. Kept off this branch until the owner answers on the source.
+  Both corrections came after the first outcomes were computed, so the DSV series is not a clean blind test (its README says so): repeat that wherever DSV is compared.
+- 2026-12-23, chk.sh: the count of changed earlier files matched nothing and always printed 0. Fixed (control: DE 2010-2013 gives 315); every range merged before was counted again, 0 changed.
