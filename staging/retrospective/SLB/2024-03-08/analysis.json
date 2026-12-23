@@ -1,0 +1,326 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SLB",
+ "company": "Schlumberger Limited",
+ "as_of": "2024-03-08",
+ "price_date": "2024-03-08",
+ "price": 50.4,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); oilfield services signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "CYCLICAL, on the 10-K's own words: 'The oil and gas industry has historically experienced periodic downturns, which have been characterized by diminished demand for our products and services and downward pressure on the prices that we are able to charge'; 'Demand for our products and services is substantially dependent on the levels of expenditures by our customers'. The business: 'We are SLB, a global technology company driving energy innovation for a balanced planet'; 'The principal methods of competition within the energy services industry are technological innovation, quality of service, and price differentiation'; 'our non-US operations accounted for approximately 84% of our consolidated revenue in 2023 and 2022'; 'Russia represented approximately 5% of our worldwide revenue during 2023'. On greenhouse gas rules: 'to limit greenhouse gas emissions or relating to climate change may reduce demand for our products and services'. No disruption theme in the registry covers oilfield services on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2023 10-K names the cloud as a platform for SLB's own software ('the adoption of our proprietary cloud offering Delfi™'), and SLB sells no hardware, storage, databases or data-center outsourcing that it displaces; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2023 10-K does not contain the word 'e-commerce', and SLB has no retail or distribution business; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2023 10-K does not contain the word 'streaming', and SLB has no television business; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: SLB owns no reserves or refineries as its business ('Demand for our products and services depends substantially on expenditures by our customers for the exploration, development and production of oil and gas reserves'); the FY2023 10-K names greenhouse gas rules as a risk to that demand, in the words quoted above, and says 'Failure to effectively and timely address the energy transition could adversely affect our business, results of operations, and cash flows'; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', does not apply: the FY2023 10-K does not name electric vehicles, and SLB makes no powertrains or auto parts and sells no fuel; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', does not apply: the FY2023 10-K does not name crypto-assets, and SLB has no payments or banking business; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', does not apply: SLB's core products are oilfield services and equipment; the FY2023 10-K does not name generative artificial intelligence, and names artificial intelligence as a feature of what it sells ('domain-specific application of innovative digital capabilities, such as artificial intelligence and machine learning'), not as a substitute for it; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', does not apply: the FY2023 10-K names no obesity drug, and SLB sells no food, drink or medical devices)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "CYCLICAL, on the 10-K's own words: 'The oil and gas industry has historically experienced periodic downturns, which have been characterized by diminished demand for our products and services and downward pressure on the prices that we are able to charge'; 'Demand for our products and services is substantially dependent on the levels of expenditures by our customers'. The business: 'We are SLB, a global technology company driving energy innovation for a balanced planet'; 'The principal methods of competition within the energy services industry are technological innovation, quality of service, and price differentiation'; 'our non-US operations accounted for approximately 84% of our consolidated revenue in 2023 and 2022'; 'Russia represented approximately 5% of our worldwide revenue during 2023'. On greenhouse gas rules: 'to limit greenhouse gas emissions or relating to climate change may reduce demand for our products and services'. No disruption theme in the registry covers oilfield services on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2023 10-K names the cloud as a platform for SLB's own software ('the adoption of our proprietary cloud offering Delfi™'), and SLB sells no hardware, storage, databases or data-center outsourcing that it displaces; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2023 10-K does not contain the word 'e-commerce', and SLB has no retail or distribution business; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2023 10-K does not contain the word 'streaming', and SLB has no television business; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: SLB owns no reserves or refineries as its business ('Demand for our products and services depends substantially on expenditures by our customers for the exploration, development and production of oil and gas reserves'); the FY2023 10-K names greenhouse gas rules as a risk to that demand, in the words quoted above, and says 'Failure to effectively and timely address the energy transition could adversely affect our business, results of operations, and cash flows'; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', does not apply: the FY2023 10-K does not name electric vehicles, and SLB makes no powertrains or auto parts and sells no fuel; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', does not apply: the FY2023 10-K does not name crypto-assets, and SLB has no payments or banking business; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', does not apply: SLB's core products are oilfield services and equipment; the FY2023 10-K does not name generative artificial intelligence, and names artificial intelligence as a feature of what it sells ('domain-specific application of innovative digital capabilities, such as artificial intelligence and machine learning'), not as a substitute for it; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', does not apply: the FY2023 10-K names no obesity drug, and SLB sells no food, drink or medical devices). cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.42x; -0% to EPP floor; model-vs-market gap +1.21; conservative 2yr +79%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.42,
+  "ratio_b_fmt": "0.42x",
+  "epp": 50.66,
+  "epp_gap_pct": -0.5,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.2,
+  "sca": 0.35,
+  "adj_composite": 2.75,
+  "market_composite": 1.54,
+  "adj_gap": 1.21,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 79.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.34,
+    "pe": 17.3,
+    "price": 6,
+    "desc": "EPS -66.2%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.81,
+    "pe": 24.8,
+    "price": 94,
+    "desc": "EPS +13.0%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.81,
+    "pe": 41.3,
+    "price": 157,
+    "desc": "EPS +13.0%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 9.55,
+    "pe": 57.6,
+    "price": 550,
+    "desc": "EPS +79.0%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.42,
+   "epp_gap_pct": -0.5,
+   "adj_gap": 1.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.26,
+   "epp_gap_pct": -0.5,
+   "adj_gap": 1.44,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.02,
+   "epp_gap_pct": -0.5,
+   "adj_gap": 0.95,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.4,
+   "epp_gap_pct": -0.5,
+   "adj_gap": 1.23,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.43,
+   "epp_gap_pct": -0.5,
+   "adj_gap": 1.19,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.42,
+   "epp_gap_pct": -0.5,
+   "adj_gap": 1.51,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.42,
+   "epp_gap_pct": -15.4,
+   "adj_gap": 1.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.42,
+   "epp_gap_pct": -0.5,
+   "adj_gap": 1.26,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 79.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "SLB (retrospective, 2024-03-08) ◉ BUY — Ratio B 0.42x (88.1% downside to Bear $6 / +211.5% upside to Bull $157) | Adj composite 2.75 vs market 1.54: gap +1.21 [UNDERVALUED] | -1% above the EPP floor $51 (17x FY24E $2.98) | Conservative 2-yr case: +79.4% total (+39.7%/yr) | At 16.9x FY24E the 15% hurdle price $67 sits at or below the BASE case; North America revenue +0.0% and revenue outside North America +18.0% in Q4 2023, forward revenues +14.1% (no Q1 2024 revenue guide, Q4 2023 revenue as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SL122",
+   "published": "2024-01-24",
+   "filed": "accepted 2024-01-24 12:15 ET, before the close",
+   "title": "Schlumberger Limited, FY2023 Form 10-K (accession 0000950170-24-006884)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000095017024006884/slb-20231231.htm",
+   "supports": "the FY2023 history vintage: the three years of its income statement; the business and risk sentences"
+  },
+  {
+   "id": "SL121",
+   "published": "2024-01-19",
+   "filed": "accepted 2024-01-19 07:08 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2023 results (8-K, exhibit 99) (accession 0001193125-24-010748)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312524010748/d142783d8k.htm",
+   "supports": "the Q4 2023 print, the 2023 figures and the $0.275 dividend"
+  },
+  {
+   "id": "SL117",
+   "published": "2023-01-25",
+   "filed": "accepted 2023-01-25 10:10 ET, before the close",
+   "title": "Schlumberger Limited, FY2022 Form 10-K (accession 0001564590-23-000762)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000156459023000762/slb-10k_20221231.htm",
+   "supports": "the FY2022 history vintage: the three years of its income statement; the business and risk sentences"
+  },
+  {
+   "id": "SL116",
+   "published": "2023-01-20",
+   "filed": "accepted 2023-01-20 07:11 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2022 results (8-K, exhibit 99) (accession 0001193125-23-011445)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312523011445/d425971d8k.htm",
+   "supports": "the Q4 2022 print, the 2022 figures and the $0.25 dividend"
+  },
+  {
+   "id": "SL110",
+   "published": "2022-01-26",
+   "filed": "accepted 2022-01-26 12:11 ET, before the close",
+   "title": "Schlumberger Limited, FY2021 Form 10-K (accession 0001564590-22-002421)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000156459022002421/slb-10k_20211231.htm",
+   "supports": "the FY2021 history vintage: the three years of its income statement; the business and risk sentences"
+  },
+  {
+   "id": "SL109",
+   "published": "2022-01-21",
+   "filed": "accepted 2022-01-21 07:02 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2021 results (8-K, exhibit 99) (accession 0001193125-22-014338)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312522014338/d270822d8k.htm",
+   "supports": "the Q4 2021 print and the 2021 figures"
+  },
+  {
+   "id": "SL105",
+   "published": "2021-01-27",
+   "filed": "accepted 2021-01-27 09:53 ET, before the close",
+   "title": "Schlumberger Limited, FY2020 Form 10-K (accession 0001564590-21-002477)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000156459021002477/slb-10k_20201231.htm",
+   "supports": "the FY2020 history vintage: 2016-2020; the business and risk sentences"
+  },
+  {
+   "id": "SL104",
+   "published": "2021-01-22",
+   "filed": "accepted 2021-01-22 07:57 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2020 results (8-K, exhibit 99) (accession 0001193125-21-014161)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312521014161/d114244d8k.htm",
+   "supports": "the Q4 2020 print and the 2020 figures"
+  },
+  {
+   "id": "SL97",
+   "published": "2020-01-22",
+   "filed": "accepted 2020-01-22 11:46 ET, before the close",
+   "title": "Schlumberger Limited, FY2019 Form 10-K (accession 0001564590-20-001578)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000156459020001578/slb-10k_20191231.htm",
+   "supports": "the FY2019 history vintage: 2015-2019; the business and risk sentences"
+  },
+  {
+   "id": "SL96",
+   "published": "2020-01-17",
+   "filed": "accepted 2020-01-17 07:26 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2019 results (8-K, exhibit 99) (accession 0001193125-20-009501)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312520009501/d690474d8k.htm",
+   "supports": "the Q4 2019 print and the 2019 figures"
+  },
+  {
+   "id": "SL90",
+   "published": "2019-01-23",
+   "filed": "accepted 2019-01-23 11:24 ET, before the close",
+   "title": "Schlumberger Limited, FY2018 Form 10-K (accession 0001564590-19-000928)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000156459019000928/slb-10k_20181231.htm",
+   "supports": "the FY2018 history vintage: 2014-2018; the business and risk sentences"
+  },
+  {
+   "id": "SL89",
+   "published": "2019-01-18",
+   "filed": "accepted 2019-01-18 07:04 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2018 results (8-K, exhibit 99) (accession 0001193125-19-012016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312519012016/d660453d8k.htm",
+   "supports": "the Q4 2018 print and the 2018 figures"
+  },
+  {
+   "id": "SL85",
+   "published": "2018-01-24",
+   "filed": "accepted 2018-01-24 11:35 ET, before the close",
+   "title": "Schlumberger Limited, FY2017 Form 10-K (accession 0001564590-18-000821)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000156459018000821/slb-10k_20171231.htm",
+   "supports": "the FY2017 history vintage: 2013-2017; the business and risk sentences"
+  },
+  {
+   "id": "SL84",
+   "published": "2018-01-19",
+   "filed": "accepted 2018-01-19 07:08 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2017 results (8-K, exhibit 99) (accession 0001193125-18-013992)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312518013992/d504704d8k.htm",
+   "supports": "the Q4 2017 print and the 2017 figures"
+  },
+  {
+   "id": "SL80",
+   "published": "2017-01-25",
+   "filed": "accepted 2017-01-25 11:34 ET, before the close",
+   "title": "Schlumberger Limited, FY2016 Form 10-K (accession 0001564590-17-000589)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000156459017000589/slb-10k_20161231.htm",
+   "supports": "the FY2016 history vintage: 2012-2016; the business and risk sentences"
+  },
+  {
+   "id": "SL79",
+   "published": "2017-01-20",
+   "filed": "accepted 2017-01-20 06:01 ET, before the open",
+   "title": "Schlumberger Limited, Q4 and full-year 2016 results (8-K, exhibit 99.1) (accession 0001193125-17-013485)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312517013485/d326274d8k.htm",
+   "supports": "the Q4 2016 print and the 2016 figures"
+  },
+  {
+   "id": "SL72",
+   "published": "2016-01-22",
+   "filed": "accepted 2016-01-21 16:29 ET, after the close: counted from the next trading day",
+   "title": "Schlumberger Limited, Q4 and full-year 2015 results (8-K, exhibit 99.1) (accession 0001193125-16-434629)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312516434629/d101672d8k.htm",
+   "supports": "the Q4 2015 print and the 2015 figures"
+  },
+  {
+   "id": "SL64",
+   "published": "2015-01-16",
+   "filed": "accepted 2015-01-15 16:26 ET, after the close: counted from the next trading day",
+   "title": "Schlumberger Limited, Q4 and full-year 2014 results (8-K, exhibit 99.1) (accession 0001193125-15-011936)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312515011936/d852325d8k.htm",
+   "supports": "the Q4 2014 print, the 2014 figures and the $0.50 dividend"
+  },
+  {
+   "id": "SL120",
+   "published": "2023-10-20",
+   "filed": "accepted 2023-10-20 07:06 ET, before the open",
+   "title": "Schlumberger Limited, Q3 2023 results (8-K, exhibit 99) (accession 0001193125-23-259572)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312523259572/d543242d8k.htm",
+   "supports": "the Q3 2023 print"
+  },
+  {
+   "id": "SL123",
+   "published": "2024-01-31",
+   "filed": "accepted 2024-01-30 19:25 ET, after the close: counted from the next trading day",
+   "title": "Schlumberger Limited, Statement on Saudi Aramco's production capacity decision (8-K) (accession 0001193125-24-019756)",
+   "url": "https://www.sec.gov/Archives/edgar/data/87347/000119312524019756/d763020d8k.htm",
+   "supports": "the statement on Saudi Arabia, in words"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-03-08",
+   "title": "Yahoo Finance daily prices, Schlumberger Limited common stock (NYSE: SLB) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SLB/history",
+   "supports": "close $50.40 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

@@ -1,0 +1,287 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DVN",
+ "company": "Devon Energy Corporation",
+ "as_of": "2012-02-16",
+ "price_date": "2012-02-16",
+ "price": 75.02,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); oil and gas producer's signals with Devon's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Devon is one of North America’s leading independent oil and gas exploration and production companies.' 'Our financial results are highly dependent on the general supply and demand for oil, gas and NGLs, which impact the prices we ultimately realize on our sales of these commodities.' 'Oil and gas prices have historically been cyclical and, for any particular 12-month period, can be either higher or lower than our long-term price forecast' (the FY2010 10-K's own words; it calls the prices it sells at cyclical, so CYCLICAL, the CB rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Devon is one of North America’s leading independent oil and gas exploration and production companies.' 'Our financial results are highly dependent on the general supply and demand for oil, gas and NGLs, which impact the prices we ultimately realize on our sales of these commodities.' 'Oil and gas prices have historically been cyclical and, for any particular 12-month period, can be either higher or lower than our long-term price forecast' (the FY2010 10-K's own words; it calls the prices it sells at cyclical, so CYCLICAL, the CB rule). cyclical (obsolescence risk 2/5); price rich; Ratio B 2.04x; +47% to EPP floor; model-vs-market gap -0.76; conservative 2yr +9%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.04,
+  "ratio_b_fmt": "2.04x",
+  "epp": 51.0,
+  "epp_gap_pct": 47.1,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.3,
+  "sca": 0.1,
+  "adj_composite": 2.3,
+  "market_composite": 3.06,
+  "adj_gap": -0.76,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 9.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.94,
+    "pe": 6.4,
+    "price": 25.22,
+    "desc": "EPS -12.1%/yr (worst year FY03-FY11 ex-FY08 ex-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.53,
+    "pe": 11.8,
+    "price": 88.85,
+    "desc": "EPS +21.5%/yr (Q4 revenue YoY + margin + buyback); P/E at its 9.1-yr ex-FY08 ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 7.53,
+    "pe": 13.2,
+    "price": 99.4,
+    "desc": "EPS +21.5%/yr (FY03-FY11 ex-FY08 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.53,
+    "pe": 15.4,
+    "price": 115.96,
+    "desc": "EPS +21.5%/yr (best 2-yr run FY03-FY11 ex-FY08 ex-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.04,
+   "epp_gap_pct": 47.1,
+   "adj_gap": -0.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.08,
+   "epp_gap_pct": 47.1,
+   "adj_gap": -0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 9.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.72,
+   "epp_gap_pct": 47.1,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.79,
+   "epp_gap_pct": 47.1,
+   "adj_gap": -0.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.36,
+   "epp_gap_pct": 47.1,
+   "adj_gap": -0.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.04,
+   "epp_gap_pct": 47.1,
+   "adj_gap": -0.46,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.04,
+   "epp_gap_pct": 13.2,
+   "adj_gap": -0.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.04,
+   "epp_gap_pct": 47.1,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "DVN (retrospective, 2012-02-16) ✕ AVOID — Ratio B 2.04x (66.4% downside to Bear $25.22 / +32.5% upside to Bull $99.40) | Adj composite 2.30 vs market 3.06: gap -0.76 [OVERVALUED] | +47% above the EPP floor $51.00 (10x FY12E $5.10) | Conservative 2-yr case: +9.1% total (+4.5%/yr) | At 14.7x FY12E the 15% hurdle price $99.21 sits between the BASE and BULL cases; revenue +21.1% YoY in Q4 2011, forward revenues +21.1% (Q4 2011 revenue growth (no revenue guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "DV49",
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-25 14:34 ET, during the session",
+   "title": "Devon Energy Corporation FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095012311018537/0000950123-11-018537.txt",
+   "supports": "history vintage FY2010 (2006-2010); the 'why' and the kind"
+  },
+  {
+   "id": "DV48",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-25 16:31 ET, after the close: counts from 2010-02-26",
+   "title": "Devon Energy Corporation FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095012310017093/0000950123-10-017093.txt",
+   "supports": "history vintage FY2009 (2005-2009); the 'why' and the kind"
+  },
+  {
+   "id": "DV9",
+   "published": "2009-02-27",
+   "filed": "accepted 2009-02-27 06:01 ET, before the open",
+   "title": "Devon Energy Corporation FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013409003904/0000950134-09-003904.txt",
+   "supports": "history vintage FY2008 (2004-2008); the dividend; the 'why'"
+  },
+  {
+   "id": "DV8",
+   "published": "2008-02-28",
+   "filed": "accepted 2008-02-28 13:45 ET, during the session",
+   "title": "Devon Energy Corporation FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013408003698/0000950134-08-003698.txt",
+   "supports": "history vintage FY2007 (2003-2007); the dividend; the 'why'"
+  },
+  {
+   "id": "DV36",
+   "published": "2011-02-16",
+   "filed": "accepted 2011-02-16 09:39 ET, during the session",
+   "title": "Devon Q4 2010 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095012311014526/0000950123-11-014526.txt",
+   "supports": "Q4 2010: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt"
+  },
+  {
+   "id": "DV32",
+   "published": "2010-02-17",
+   "filed": "accepted 2010-02-17 10:36 ET, during the session",
+   "title": "Devon Q4 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095012310013583/0000950123-10-013583.txt",
+   "supports": "Q4 2009: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt"
+  },
+  {
+   "id": "DV40",
+   "published": "2012-02-15",
+   "filed": "accepted 2012-02-15 10:12 ET, during the session",
+   "title": "Devon Q4 2011 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312512062523/0001193125-12-062523.txt",
+   "supports": "Q4 2011: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt"
+  },
+  {
+   "id": "DV6",
+   "published": "2006-03-03",
+   "filed": "accepted 2006-03-03 15:07 ET, during the session",
+   "title": "Devon Energy Corporation FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013406004215/0000950134-06-004215.txt",
+   "supports": "rule T: 2002 against 2001 (Item 6), 2004 against 2003 (lease operating expense per Boe); the 2001 exclusion"
+  },
+  {
+   "id": "DV3",
+   "published": "2003-03-07",
+   "filed": "accepted 2003-03-07 13:14 ET, during the session",
+   "title": "Devon Energy Corporation FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013403003538/0000950134-03-003538.txt",
+   "supports": "rule T: 1999 against 1998 (Item 6), 2001 against 2000 (lease operating expense per Boe); the 2002 write-downs"
+  },
+  {
+   "id": "DV2",
+   "published": "2002-03-19",
+   "filed": "filed 2002-03-19 (EDGAR gives the date only; counted as before the open)",
+   "title": "Devon Energy Corporation FY2001 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013402002253/0000950134-02-002253.txt",
+   "supports": "rule T: 1998 against 1997 (Item 6), 2000 against 1999 (lease operating expense per Boe)"
+  },
+  {
+   "id": "DV23",
+   "published": "2009-02-04",
+   "filed": "accepted 2009-02-04 10:12 ET, during the session",
+   "title": "Devon Q4 2008 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013409001801/0000950134-09-001801.txt",
+   "supports": "Q4 2008: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt"
+  },
+  {
+   "id": "DV39",
+   "published": "2011-11-02",
+   "filed": "accepted 2011-11-02 09:34 ET, during the session",
+   "title": "Devon Q3 2011 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095012311094196/0000950123-11-094196.txt",
+   "supports": "Q3 2011: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt"
+  },
+  {
+   "id": "DV55",
+   "published": "2012-02-15",
+   "filed": "accepted 2012-02-15 12:14 ET, during the session",
+   "title": "Devon 8-K: forward-looking estimates, February 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312512062803/0001193125-12-062803.txt",
+   "supports": "forecast of production; dividend rate"
+  },
+  {
+   "id": "DV38",
+   "published": "2011-08-03",
+   "filed": "accepted 2011-08-03 09:47 ET, during the session",
+   "title": "Devon Q2 2011 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095012311071973/0000950123-11-071973.txt",
+   "supports": "Q2 2011: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt"
+  },
+  {
+   "id": "DV5",
+   "published": "2005-03-09",
+   "filed": "accepted 2005-03-08 17:48 ET, after the close: counts from 2005-03-09",
+   "title": "Devon Energy Corporation FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013405004427/0000950134-05-004427.txt",
+   "supports": "rule T: 2001 against 2000 (Item 6), 2003 against 2002 (lease operating expense per Boe); the listing, the 2004 stock split"
+  },
+  {
+   "id": "Y0",
+   "published": "2012-02-16",
+   "title": "Yahoo Finance daily prices, DVN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DVN/history",
+   "supports": "close $75.02 as traded on AS_OF, 52-week range, realized vol, beta, the 9.1-yr ex-FY08 ex-FY09 P/E distribution from 2003-01-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

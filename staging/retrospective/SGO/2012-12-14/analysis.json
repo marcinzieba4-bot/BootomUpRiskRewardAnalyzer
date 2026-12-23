@@ -1,0 +1,231 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SGO",
+ "company": "Compagnie de Saint-Gobain",
+ "as_of": "2012-12-14",
+ "price_date": "2012-12-14",
+ "price": 31.69,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); building-materials signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "glass, building materials and their distribution, sold mostly to construction and renovation; 'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2011, risk factors); no disruption theme in the registry is live for a building-materials company on this date (of the live themes, OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document de référence 2011 nowhere names cloud computing), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "glass, building materials and their distribution, sold mostly to construction and renovation; 'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2011, risk factors); no disruption theme in the registry is live for a building-materials company on this date (of the live themes, OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document de référence 2011 nowhere names cloud computing), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; Ratio B 2.41x; -2% to EPP floor; model-vs-market gap -0.68; conservative 2yr +31%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.41,
+  "ratio_b_fmt": "2.41x",
+  "epp": 32.4,
+  "epp_gap_pct": -2.2,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.35,
+  "sca": 0.15,
+  "adj_composite": 1.7,
+  "market_composite": 2.38,
+  "adj_gap": -0.68,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 30.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.19,
+    "pe": 8.7,
+    "price": 2,
+    "desc": "EPS -76.0%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.7,
+    "pe": 12.2,
+    "price": 33,
+    "desc": "EPS -8.7%/yr (Q3 like-for-like sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.28,
+    "pe": 13.3,
+    "price": 44,
+    "desc": "EPS +0.6%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.75,
+    "pe": 15.6,
+    "price": 136,
+    "desc": "EPS +64.3%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.41,
+   "epp_gap_pct": -2.2,
+   "adj_gap": -0.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 30.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.54,
+   "epp_gap_pct": -2.2,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 30.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.57,
+   "epp_gap_pct": -2.2,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 30.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.23,
+   "epp_gap_pct": -2.2,
+   "adj_gap": -0.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 30.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.88,
+   "epp_gap_pct": -2.2,
+   "adj_gap": -0.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 30.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.41,
+   "epp_gap_pct": -2.2,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 30.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.41,
+   "epp_gap_pct": -24.8,
+   "adj_gap": -0.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 30.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.41,
+   "epp_gap_pct": -2.2,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 30.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "SGO (retrospective, 2012-12-14) ✕ AVOID — Ratio B 2.41x (93.7% downside to Bear €2 / +38.8% upside to Bull €44) | Adj composite 1.70 vs market 2.38: gap -0.68 [OVERVALUED] | -2% above the EPP floor €32 (10x FY12E €3.24) | Conservative 2-yr case: +30.7% total (+15.4%/yr) | At 9.8x FY12E the 15% hurdle price €42 sits between the BASE and BULL cases; sales +1.8% in Q3 2012, forward revenues -3.8% (no FY12 sales guide, Q3 2012 like-for-like sales growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SG32",
+   "published": "2012-03-27",
+   "filed": "announced available 2012-03-26 18:27 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document de référence 2011 (AMF D.12-0212)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "ten-year table of consolidated data, share prices, car-glass provision"
+  },
+  {
+   "id": "SG31",
+   "published": "2012-02-16",
+   "filed": "released 2012-02-16 17:49 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2011 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2011 figures, sales by division, dividend, 2012 objectives"
+  },
+  {
+   "id": "SG33",
+   "published": "2012-05-03",
+   "filed": "released 2012-05-03 17:36 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2012 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2012 sales, 2012 objectives"
+  },
+  {
+   "id": "SG35",
+   "published": "2012-07-26",
+   "filed": "released 2012-07-26 17:41 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-half 2012 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2012 figures, sales by quarter, 2012 objectives"
+  },
+  {
+   "id": "SG36",
+   "published": "2012-10-25",
+   "filed": "released 2012-10-25 18:10 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain nine-month 2012 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "nine-month and Q3 2012 sales, 2012 objectives"
+  },
+  {
+   "id": "SG17",
+   "published": "2010-02-25",
+   "filed": "released 2010-02-25 17:51 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2009 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2009 figures, sales by division, dividend, 2010 objectives"
+  },
+  {
+   "id": "SG34",
+   "published": "2012-06-01",
+   "filed": "released 2012-06-01 17:50 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the cancellation of 9.5 million shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "531,052,614 shares in issue"
+  },
+  {
+   "id": "SG28",
+   "published": "2011-06-20",
+   "filed": "released 2011-06-20 21:07 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the postponed listing of Verallia",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the offer postponed"
+  },
+  {
+   "id": "W0",
+   "published": "2012-12-14",
+   "title": "Yahoo Finance daily prices, SGO.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SGO.PA/history",
+   "supports": "close €31.69 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

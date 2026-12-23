@@ -1,0 +1,214 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SGO",
+ "company": "Compagnie de Saint-Gobain",
+ "as_of": "2010-03-05",
+ "price_date": "2010-03-05",
+ "price": 36.47,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); building-materials signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "glass, building materials and their distribution, sold mostly to construction and renovation; 'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2008, risk factors); no disruption theme in the registry is live for a building-materials company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "glass, building materials and their distribution, sold mostly to construction and renovation; 'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2008, risk factors); no disruption theme in the registry is live for a building-materials company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; +204% to EPP floor; model-vs-market gap -3.02; conservative 2yr -55%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 12.0,
+  "epp_gap_pct": 203.9,
+  "epp_adj": -0.3,
+  "proxy_composite": 1.15,
+  "sca": -0.1,
+  "adj_composite": 0.75,
+  "market_composite": 3.77,
+  "adj_gap": -3.02,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -54.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.07,
+    "pe": 9.3,
+    "price": 1,
+    "desc": "EPS -76.0%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.9,
+    "pe": 12.5,
+    "price": 11,
+    "desc": "EPS -13.3%/yr (Q4 like-for-like sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 0.98,
+    "pe": 13.6,
+    "price": 13,
+    "desc": "EPS -9.7%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.82,
+    "pe": 19.6,
+    "price": 36,
+    "desc": "EPS +23.2%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 203.9,
+   "adj_gap": -3.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -54.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 203.9,
+   "adj_gap": -2.89,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -54.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 203.9,
+   "adj_gap": -3.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -54.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 203.9,
+   "adj_gap": -3.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -54.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 203.9,
+   "adj_gap": -3.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -54.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 203.9,
+   "adj_gap": -2.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -54.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 133.8,
+   "adj_gap": -2.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -54.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 203.9,
+   "adj_gap": -3.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -54.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "SGO (retrospective, 2010-03-05) ✕ AVOID — Ratio B infx (97.3% downside to Bear €1 / +-64.4% upside to Bull €13) | Adj composite 0.75 vs market 3.77: gap -3.02 [OVERVALUED] | +204% above the EPP floor €12 (10x FY10E €1.20) | Conservative 2-yr case: -54.9% total (-27.4%/yr) | At 30.4x FY10E the 15% hurdle price €48 sits above the BULL case; sales -9.8% in Q4 2009, forward revenues -8.8% (no FY10 sales guide, Q4 2009 like-for-like sales growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SG13",
+   "published": "2009-03-26",
+   "filed": "made available 2009-03-26 15:00 Paris time, during the session",
+   "title": "Saint-Gobain document de référence 2008 (AMF D.09-0149)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "ten-year table of consolidated data, dividend, share prices"
+  },
+  {
+   "id": "SG11",
+   "published": "2009-02-20",
+   "filed": "released 2009-02-20 02:40 Paris time, before the open, public by that day's Paris close",
+   "title": "Saint-Gobain 2008 results and capital increase release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2008 figures, sales by division, dividend, rights issue terms, outlook"
+  },
+  {
+   "id": "SG14",
+   "published": "2009-04-29",
+   "filed": "released 2009-04-29 17:49 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2009 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2009 sales, outlook"
+  },
+  {
+   "id": "SG15",
+   "published": "2009-07-23",
+   "filed": "released 2009-07-23 18:02 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-half 2009 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2009 figures, like-for-like sales by quarter, outlook"
+  },
+  {
+   "id": "SG16",
+   "published": "2009-10-22",
+   "filed": "released 2009-10-22 17:42 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain nine-month 2009 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "nine-month and Q3 2009 sales, outlook"
+  },
+  {
+   "id": "SG17",
+   "published": "2010-02-25",
+   "filed": "released 2010-02-25 17:51 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2009 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2009 figures, sales by division, dividend, 2010 objectives"
+  },
+  {
+   "id": "W0",
+   "published": "2010-03-05",
+   "title": "Yahoo Finance daily prices, SGO.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SGO.PA/history",
+   "supports": "close €36.47 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

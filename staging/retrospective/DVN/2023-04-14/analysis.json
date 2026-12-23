@@ -1,0 +1,316 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DVN",
+ "company": "Devon Energy Corporation",
+ "as_of": "2023-04-14",
+ "price_date": "2023-04-14",
+ "price": 55.7,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); oil and gas producer's signals with Devon's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Devon is a leading independent energy company engaged primarily in the exploration, development and production of oil, natural gas and NGLs.' 'Our financial condition, results of operations and the value of our properties are highly dependent on the general supply and demand for oil, gas and NGLs, which impact the prices we ultimately realize on our sales of these commodities.' (the FY2022 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names an oil and gas producer, and the FY2022 10-K uses 'cloud' only in naming 'third-party cloud and IT service providers' among its vendors, the FY2022 10-K contains none of the words 'retail', 'e-commerce' and 'Amazon', nor 'television', 'broadcast' or 'streaming', and names electric vehicles only among the 'technological advances affecting energy consumption and production' that move prices, nor does it contain 'crypto', 'blockchain' or 'bitcoin', and speaks of artificial intelligence only as a tool of its own operations ('including through artificial intelligence, process automation and data analytics'); ENERGY_TRANSITION is live (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): Devon's reserves are oil, gas and NGLs and its 10-K's climate change section puts the theme on the watch list, company-acknowledged, with no dated evidence that the market prices it for Devon",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Devon's own FY2022 10-K says 'These and the other risks discussed above could result in additional costs, new restrictions on our operations and reputational harm to us, as well as reduce the actual and forecasted demand for our products.' The stock trades at 6.1x FY23E — near its own median. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Devon's oil and gas reserves specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Devon is a leading independent energy company engaged primarily in the exploration, development and production of oil, natural gas and NGLs.' 'Our financial condition, results of operations and the value of our properties are highly dependent on the general supply and demand for oil, gas and NGLs, which impact the prices we ultimately realize on our sales of these commodities.' (the FY2022 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names an oil and gas producer, and the FY2022 10-K uses 'cloud' only in naming 'third-party cloud and IT service providers' among its vendors, the FY2022 10-K contains none of the words 'retail', 'e-commerce' and 'Amazon', nor 'television', 'broadcast' or 'streaming', and names electric vehicles only among the 'technological advances affecting energy consumption and production' that move prices, nor does it contain 'crypto', 'blockchain' or 'bitcoin', and speaks of artificial intelligence only as a tool of its own operations ('including through artificial intelligence, process automation and data analytics'); ENERGY_TRANSITION is live (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): Devon's reserves are oil, gas and NGLs and its 10-K's climate change section puts the theme on the watch list, company-acknowledged, with no dated evidence that the market prices it for Devon. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.03x; +53% to EPP floor; model-vs-market gap +0.31; conservative 2yr +1%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.03,
+  "ratio_b_fmt": "0.03x",
+  "epp": 36.48,
+  "epp_gap_pct": 52.7,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.65,
+  "sca": 0.095,
+  "adj_composite": 1.645,
+  "market_composite": 1.33,
+  "adj_gap": 0.31,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 1.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 9.12,
+    "pe": 5.2,
+    "price": 47.42,
+    "desc": "EPS +0.0%/yr (worst year FY21-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.29,
+    "pe": 6.6,
+    "price": 54.71,
+    "desc": "EPS -4.6%/yr (Q4 revenue YoY + margin + buyback); P/E at its 2.3-yr ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 43.21,
+    "pe": 7.5,
+    "price": 324.07,
+    "desc": "EPS +117.7%/yr (FY21-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 43.21,
+    "pe": 9.3,
+    "price": 401.85,
+    "desc": "EPS +117.7%/yr (no 2-yr run in FY21-FY22: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.03,
+   "epp_gap_pct": 52.7,
+   "adj_gap": 0.31,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": 52.7,
+   "adj_gap": 0.42,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": 52.7,
+   "adj_gap": 0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.02,
+   "epp_gap_pct": 52.7,
+   "adj_gap": 0.35,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 52.7,
+   "adj_gap": 0.27,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": 52.7,
+   "adj_gap": 0.61,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -12.8,
+   "adj_gap": 0.61,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.03,
+   "epp_gap_pct": 52.7,
+   "adj_gap": 0.64,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "DVN (retrospective, 2023-04-14) ◉ BUY — Ratio B 0.03x (14.9% downside to Bear $47.42 / +481.8% upside to Bull $324.07) | Adj composite 1.64 vs market 1.33: gap +0.31 [MODESTLY UNDERVALUED] | +53% above the EPP floor $36.48 (4x FY23E $9.12) | Conservative 2-yr case: +1.2% total (+0.6%/yr) | At 6.1x FY23E the 15% hurdle price $73.66 sits between the BASE and BULL cases; revenue +0.6% YoY in Q4 2022, forward revenues +0.6% (Q4 2022 revenue growth (no revenue guide)); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "DV149",
+   "published": "2023-02-15",
+   "filed": "accepted 2023-02-15 12:01 ET, during the session",
+   "title": "Devon Energy Corporation FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095017023002852/0000950170-23-002852.txt",
+   "supports": "history vintage FY2022 (2020-2022); the 'why' and the kind"
+  },
+  {
+   "id": "DV148",
+   "published": "2022-02-16",
+   "filed": "accepted 2022-02-16 12:02 ET, during the session",
+   "title": "Devon Energy Corporation FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000156459022005321/0001564590-22-005321.txt",
+   "supports": "history vintage FY2021 (2019-2021); the 'why' and the kind"
+  },
+  {
+   "id": "DV116",
+   "published": "2021-02-17",
+   "filed": "accepted 2021-02-17 11:02 ET, during the session",
+   "title": "Devon Energy Corporation FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000156459021006239/0001564590-21-006239.txt",
+   "supports": "history vintage FY2020 (2018-2020); the 'why' and the kind"
+  },
+  {
+   "id": "DV115",
+   "published": "2020-02-19",
+   "filed": "accepted 2020-02-19 12:03 ET, during the session",
+   "title": "Devon Energy Corporation FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000156459020005182/0001564590-20-005182.txt",
+   "supports": "history vintage FY2019 (2015-2019); the 'why' and the kind"
+  },
+  {
+   "id": "DV114",
+   "published": "2019-02-20",
+   "filed": "accepted 2019-02-20 12:18 ET, during the session",
+   "title": "Devon Energy Corporation FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000156459019003382/0001564590-19-003382.txt",
+   "supports": "history vintage FY2018 (2014-2018); the 'why' and the kind"
+  },
+  {
+   "id": "DV113",
+   "published": "2018-02-21",
+   "filed": "accepted 2018-02-21 12:03 ET, during the session",
+   "title": "Devon Energy Corporation FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000156459018002582/0001564590-18-002582.txt",
+   "supports": "history vintage FY2017 (2013-2017); the 'why' and the kind"
+  },
+  {
+   "id": "DV105",
+   "published": "2020-02-19",
+   "filed": "accepted 2020-02-18 16:48 ET, after the close: counts from 2020-02-19",
+   "title": "Devon Q4 2019 results (8-K exhibits 99.1 and 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312520040578/0001193125-20-040578.txt",
+   "supports": "Q4 2019: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt; production guidance"
+  },
+  {
+   "id": "DV101",
+   "published": "2019-02-20",
+   "filed": "accepted 2019-02-19 17:17 ET, after the close: counts from 2019-02-20",
+   "title": "Devon Q4 2018 results (8-K exhibits 99.1 and 99.4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312519044388/0001193125-19-044388.txt",
+   "supports": "Q4 2018: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt; production guidance"
+  },
+  {
+   "id": "DV97",
+   "published": "2018-02-21",
+   "filed": "accepted 2018-02-20 17:27 ET, after the close: counts from 2018-02-21",
+   "title": "Devon Q4 2017 results (8-K exhibits 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312518050576/0001193125-18-050576.txt",
+   "supports": "Q4 2017: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt; production guidance"
+  },
+  {
+   "id": "DV87",
+   "published": "2017-02-15",
+   "filed": "accepted 2017-02-15 12:02 ET, during the session",
+   "title": "Devon Energy Corporation FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000156459017001607/0001564590-17-001607.txt",
+   "supports": "history vintage FY2016 (2012-2016); the 'why' and the kind"
+  },
+  {
+   "id": "DV68",
+   "published": "2014-02-19",
+   "filed": "accepted 2014-02-19 10:06 ET, during the session",
+   "title": "Devon Q4 2013 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312514058126/0001193125-14-058126.txt",
+   "supports": "Q4 2013: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt"
+  },
+  {
+   "id": "DV72",
+   "published": "2015-02-18",
+   "filed": "accepted 2015-02-17 20:10 ET, after the close: counts from 2015-02-18",
+   "title": "Devon Q4 2014 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095012315003326/0000950123-15-003326.txt",
+   "supports": "Q4 2014: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt; production guidance"
+  },
+  {
+   "id": "DV76",
+   "published": "2016-02-17",
+   "filed": "accepted 2016-02-16 16:26 ET, after the close: counts from 2016-02-17",
+   "title": "Devon Q4 2015 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312516465383/0001193125-16-465383.txt",
+   "supports": "Q4 2015: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt; production guidance"
+  },
+  {
+   "id": "DV80",
+   "published": "2017-02-15",
+   "filed": "accepted 2017-02-14 16:13 ET, after the close: counts from 2017-02-15",
+   "title": "Devon Q4 2016 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312517043410/0001193125-17-043410.txt",
+   "supports": "Q4 2016: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt; production guidance"
+  },
+  {
+   "id": "DV109",
+   "published": "2021-02-17",
+   "filed": "accepted 2021-02-16 18:21 ET, after the close: counts from 2021-02-17",
+   "title": "Devon Q4 2020 results (8-K exhibits 99.1 and 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312521045354/0001193125-21-045354.txt",
+   "supports": "Q4 2020: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt; production guidance"
+  },
+  {
+   "id": "DV132",
+   "published": "2023-02-15",
+   "filed": "accepted 2023-02-14 16:12 ET, after the close: counts from 2023-02-15",
+   "title": "Devon Q4 2022 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312523039127/0001193125-23-039127.txt",
+   "supports": "Q4 2022: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS, cash and debt; production guidance"
+  },
+  {
+   "id": "DV131",
+   "published": "2022-11-02",
+   "filed": "accepted 2022-11-01 16:15 ET, after the close: counts from 2022-11-02",
+   "title": "Devon Q3 2022 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095017022020850/0000950170-22-020850.txt",
+   "supports": "Q3 2022: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS, cash and debt; production guidance"
+  },
+  {
+   "id": "DV5",
+   "published": "2005-03-09",
+   "filed": "accepted 2005-03-08 17:48 ET, after the close: counts from 2005-03-09",
+   "title": "Devon Energy Corporation FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013405004427/0000950134-05-004427.txt",
+   "supports": "rule T: 2001 against 2000 (Item 6), 2003 against 2002 (lease operating expense per Boe); the listing, the 2004 stock split"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-04-14",
+   "title": "Yahoo Finance daily prices, DVN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DVN/history",
+   "supports": "close $55.70 as traded on AS_OF, 52-week range, realized vol, beta, the 2.3-yr ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 P/E distribution from 2021-01-04"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

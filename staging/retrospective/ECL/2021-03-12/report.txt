@@ -1,0 +1,156 @@
+
+════════════════════════════════════════════════════════════════════════
+  ECL  ·  Ecolab Inc.  ·  $214.72  ·  RETROSPECTIVE as of 2021-03-12
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.92  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2021-03-12; latest print Q4 2020 (2021-02-16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Global Industrial         $     5.5  $   5.5  $   6.2      +0.0      +0.7
+    -0.6% revenues in 2020
+  Global Institutional & S  $     3.3  $   3.3  $   3.8      +0.0      +0.5
+    -18.9% revenues in 2020
+  Global Healthcare & Life  $     1.1  $   1.1  $   1.2      +0.0      +0.1
+    +21.5% revenues in 2020
+  Other                     $     1.0  $   1.0  $   1.1      +0.0      +0.1
+    -9.8% revenues in 2020
+  Corporate                 $     0.1  $   0.1  $   0.1      +0.0      +0.0
+    new in 2020 (no prior year)
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    11.0  $  11.0  $  12.4      +0.0      +1.4
+  FY2021E = FY20 $11.79B × (1 − 6.2%: no FY21 sales guide in numbers, Q4 2020 fixed-currency growth, applied to the year (from continuing operations)); split pro rata to 2020 net sales from continuing operations by reportable segment at management's fixed currency rates
+  Q4 2020 (2021-02-16): net sales $3.07B -5.5%; fixed currency -6.2%;
+  gross margin 42.01% (-271.0bp), operating margin 15.59% (-183.0bp);
+  EPS $1.23 vs $1.45 (-15.2%), all before special gains and charges
+  Activity: Q4 2020 fixed-currency sales -6.2%, net sales -5.5%; special gains and charges a $61.9M net charge (a year ago a $47.1M net charge); diluted EPS $1.04 as reported ($1.35 a year ago); the release: 'Ecolab's fourth quarter reported and fixed currency sales both decreased 6%. Acquisition and divestiture adjusted fixed currency sales decreased 8% when compared to the prior year.'; continuing operations in both quarters, without the separated ChampionX business; Corporate's $41.9M of supply sales to it are in (none a year ago)
+  FY21 guide (Q4 2020 release): no EPS range (Q4 2020 release: 'does not yet present an adequate basis for us to provide either quarterly or annual earnings forecasts'); no sales guide in numbers; in words (Q4 2020 release): 'we believe that our strengthened business will deliver full year 2021 earnings above 2019 results from continuing operations'
+
+  FY2021E EPS check:  $11.0B × 9.8% pre-tax × (1−15.2%) ÷ 0.289B  =  $3.18  (FY2021E: no EPS range for the year yet, FY20's $4.02 stands)
+  FY2023E BEAR check: $11.0B × 9.8% ÷ 0.300B  =  $3.06  (scenario $2.48)
+  FY2023E BULL check: $12.4B × 10.2% ÷ 0.300B  =  $3.59  (scenario $4.45)
+  Every 1pp of pre-tax margin ≈ $0.32 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Fixed-currency sales growth         -1.0%    ≥4.0%    ≥8.0%   ≥18.0%     -6.2%  ⚠ BEAR  █░░░
+  EPS growth (ex special items)      -35.0%  ≥-11.0%   ≥14.0%   ≥30.0%    -15.2%  ⚠ BEAR  █░░░
+  Sales growth                        -1.0%    ≥4.0%    ≥9.0%   ≥15.0%     -5.5%  ⚠ BEAR  █░░░
+  Op. margin chg (ex special)       -210.0bp  ≥-100.0bp  ≥10.0bp  ≥80.0bp  -183.0bp  ⚠ BEAR  █░░░
+  Gross margin chg (ex special)     -190.0bp  ≥-100.0bp  ≥-10.0bp  ≥120.0bp  -271.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.15 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $215 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 0.85  →  Gap -2.92  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 net sales -6.1%, fixed currency -5.4% (from continuing operations); Q4 fixed currency -6.2%, operating margin 15.59% (-183bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 53.4x FY21E vs a 27.2x 10-yr median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY21 sales guide in numbers, Q4 2020 fixed-currency sales from continuing operations -6.2% vs a 2.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY20 (continuing operations) free cash flow $1.25B (operating cash flow $1.742B less capital spending $0.489B), dividend $1.92 a year, As of December 31, 2020, 6,239,946 shares remained to be repurchased under the Company’s repurchase authorization  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Fixed-currency sales growth          -6.2%     -1.0%   +5.2%  Customers clean fewer rooms and serve…
+  EPS growth (ex special items)       -15.2%    -35.0%  -19.8%  Lost volume outruns the cost savings
+  Sales growth                         -5.5%     -1.0%   +4.5%  Volumes and a stronger dollar cut sales
+  Op. margin chg (ex special)       -183.0bp  -210.0bp  -27.0bp  Service costs held while sales fall
+  Gross margin chg (ex special)     -271.0bp  -190.0bp  +81.0bp  Raw material costs outrun pricing
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers water, hygiene a…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$69  (model)  /  $53 (defined)
+  Bear probability (proxy model):  72.2%
+
+  KEY TRIGGER: Fixed-currency sales growth went from -5.8% (Q3 2020) to -6.2% (Q4 2020);
+  the bear case needs EPS (-15.2% now) and sales
+  (-5.5% now) to give way as well. Restaurants, hotels, hospitals, food
+  plants and paper mills buy the products every day; the bear needs their activity to fall and raw materials to outrun price.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.02  (FY2021E: no EPS range for the year yet, FY20's $4.02 stands)
+  Min viable P/E at panic:          23x  [median of calendar-year P/E lows: 2011 17.5x, 2012 19.5x, 2013 20.4x, 2014 23.5x, 2015 22.6x, 2016 22.9x, 2017 28.7x, 2018 27.9x, 2019 27.6x, 2020 31.1x, 2021 50.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $92/share
+  Current $215 vs Updated EPP $92:  +132%  ⚠ far above floor — large drawdown room
+  Bear $53 vs Updated EPP $92:  -43%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Fixed-currency sales growth                  4.0      +10.2   BASE floor (vs -6 now)
+  EPS growth (ex special items)              -11.0       +4.2   BASE floor (vs -15 now)
+  Sales growth                                 4.0       +9.5   BASE floor (vs -6 now)
+  Op. margin chg (ex special)               -100.0      +83.0   BASE floor (vs -183 now)
+  Gross margin chg (ex special)             -100.0     +171.0   BASE floor (vs -271 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.02 × (1+0.0%)² = $4.02
+  At 27x P/E (conservative):  $109/share
+  + Cumul. dividends (2yr):  +$3.96/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $109  (▼106 from $215)
+  Conservative total return:  -48% over 2yr  = -24%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (53.4x)
+  mean-reverts to 27x. Breakeven at 27x needs FY2023E EPS of $7.81,
+  i.e. 39.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $124.60  –  $231.36  (at 84th pct of range)
+  Annual dividend:      $1.92/share  (yield 0.9%)
+  Realized vol (1yr):   45% annualized
+  Beta vs broad market: 1.17
+  1-sigma range (1yr):  $118  –  $311  ($215 ± 45%)
+  2-sigma range (1yr):  $21  –  $408
+  ────────────────────────────────────────────────────────────
+  Bear $53 requires:  ~1.7σ price move  (unusual — requires fundamental break)
+  A water, hygiene and infection prevention services company with a 1.2 beta: the stock is +71% off its March
+  low while Fixed-currency sales growth went from -5.8% (Q3 2020) to -6.2% (Q4 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.48  21.2x  $     53    72.2%      1.2%   +71.0pp  EPS -21.5%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        3.39  27.2x  $     92    20.7%      4.3%   +16.4pp  EPS -8.2%/yr (Q4 fixed-currency sales + margin + buyback); P/E at its 10-yr median
+  BULL        4.45  32.5x  $    145     5.9%     15.0%    -9.1pp  EPS +5.2%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.64  47.2x  $    266     1.1%     79.5%   -78.3pp  EPS +18.4%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $69  /  Market EV: $238  /  Current: $215
+  Conservative EV (2yr, ④): $109 + $3.96 divs = $112 total value
+  Downside (→ Bear $53): 75.3%   Upside (→ Bull $145): -32.5%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $215 the market needs $284 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 0.85: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +132%    -2.92  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +132%    -2.79  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +132%    -2.92  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +132%    -2.92  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +132%    -2.92  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +132%    -2.62  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +105%    -2.92  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +132%    -2.92  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2021 print — the next read on fixed-currency sales (-6.2% now) and the gross margin (-271.0bp now)
+  (2) Margins — operating -183.0bp in Q4 2020 (before special gains and charges): volume, raw materials and pricing
+  (3) The FY21 outlook — none yet
+  (4) Q1 2021 sales against the release's words
+  (5) Capital return at 53x — As of December 31, 2020, 6,239,946 shares remained to be repurchased under the Company’s repurchase authorization: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $92  |  ADD below ~$78  |  TRIM above $145
+════════════════════════════════════════════════════════════════════════
+

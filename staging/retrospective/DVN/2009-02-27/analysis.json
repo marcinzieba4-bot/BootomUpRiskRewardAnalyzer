@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DVN",
+ "company": "Devon Energy Corporation",
+ "as_of": "2009-02-27",
+ "price_date": "2009-02-27",
+ "price": 43.67,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); oil and gas producer's signals with Devon's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Devon is one of the world’s leading independent oil and gas exploration and production companies.' 'Our financial results are highly dependent on the prices of and demand for oil, gas and NGLs.' (the FY2008 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Devon is one of the world’s leading independent oil and gas exploration and production companies.' 'Our financial results are highly dependent on the prices of and demand for oil, gas and NGLs.' (the FY2008 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.10x; +4% to EPP floor; model-vs-market gap -0.01; conservative 2yr +47%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.1,
+  "ratio_b_fmt": "0.10x",
+  "epp": 41.82,
+  "epp_gap_pct": 4.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.9,
+  "sca": 0.15,
+  "adj_composite": 2.05,
+  "market_composite": 2.06,
+  "adj_gap": -0.01,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 46.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 6.27,
+    "pe": 6.1,
+    "price": 38.25,
+    "desc": "EPS -5.2%/yr (worst year FY03-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.95,
+    "pe": 9.0,
+    "price": 44.55,
+    "desc": "EPS -15.7%/yr (Q4 revenue YoY + margin + buyback); P/E at its 6.2-yr ex-FY08 median"
+   },
+   "BULL": {
+    "eps": 9.24,
+    "pe": 10.6,
+    "price": 97.94,
+    "desc": "EPS +15.1%/yr (FY03-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.87,
+    "pe": 11.5,
+    "price": 125.0,
+    "desc": "EPS +24.9%/yr (best 2-yr run FY03-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.1,
+   "epp_gap_pct": 4.4,
+   "adj_gap": -0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": 4.4,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.15,
+   "epp_gap_pct": 4.4,
+   "adj_gap": -0.26,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 4.4,
+   "adj_gap": 0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.13,
+   "epp_gap_pct": 4.4,
+   "adj_gap": -0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.1,
+   "epp_gap_pct": 4.4,
+   "adj_gap": 0.29,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.1,
+   "epp_gap_pct": -30.4,
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.1,
+   "epp_gap_pct": 4.4,
+   "adj_gap": 0.26,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "DVN (retrospective, 2009-02-27) ◉ BUY — Ratio B 0.10x (12.4% downside to Bear $38.25 / +124.3% upside to Bull $97.94) | Adj composite 2.05 vs market 2.06: gap -0.01 [FAIRLY VALUED] | +4% above the EPP floor $41.82 (6x FY09E $6.97) | Conservative 2-yr case: +46.7% total (+23.3%/yr) | At 6.3x FY09E the 15% hurdle price $57.75 sits between the BASE and BULL cases; revenue -15.2% YoY in Q4 2008, forward revenues -15.2% (Q4 2008 revenue growth (no revenue guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "DV9",
+   "published": "2009-02-27",
+   "filed": "accepted 2009-02-27 06:01 ET, before the open",
+   "title": "Devon Energy Corporation FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013409003904/0000950134-09-003904.txt",
+   "supports": "history vintage FY2008 (2004-2008); the dividend; the 'why'"
+  },
+  {
+   "id": "DV8",
+   "published": "2008-02-28",
+   "filed": "accepted 2008-02-28 13:45 ET, during the session",
+   "title": "Devon Energy Corporation FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013408003698/0000950134-08-003698.txt",
+   "supports": "history vintage FY2007 (2003-2007); the dividend; the 'why'"
+  },
+  {
+   "id": "DV6",
+   "published": "2006-03-03",
+   "filed": "accepted 2006-03-03 15:07 ET, during the session",
+   "title": "Devon Energy Corporation FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013406004215/0000950134-06-004215.txt",
+   "supports": "rule T: 2002 against 2001 (Item 6), 2004 against 2003 (lease operating expense per Boe); the 2001 exclusion"
+  },
+  {
+   "id": "DV3",
+   "published": "2003-03-07",
+   "filed": "accepted 2003-03-07 13:14 ET, during the session",
+   "title": "Devon Energy Corporation FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013403003538/0000950134-03-003538.txt",
+   "supports": "rule T: 1999 against 1998 (Item 6), 2001 against 2000 (lease operating expense per Boe); the 2002 write-downs"
+  },
+  {
+   "id": "DV2",
+   "published": "2002-03-19",
+   "filed": "filed 2002-03-19 (EDGAR gives the date only; counted as before the open)",
+   "title": "Devon Energy Corporation FY2001 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013402002253/0000950134-02-002253.txt",
+   "supports": "rule T: 1998 against 1997 (Item 6), 2000 against 1999 (lease operating expense per Boe)"
+  },
+  {
+   "id": "DV23",
+   "published": "2009-02-04",
+   "filed": "accepted 2009-02-04 10:12 ET, during the session",
+   "title": "Devon Q4 2008 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013409001801/0000950134-09-001801.txt",
+   "supports": "Q4 2008: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt"
+  },
+  {
+   "id": "DV22",
+   "published": "2008-11-05",
+   "filed": "accepted 2008-11-05 09:50 ET, during the session",
+   "title": "Devon Q3 2008 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013408019428/0000950134-08-019428.txt",
+   "supports": "Q3 2008: revenues, production, lease operating expenses, pre-tax earnings, diluted EPS from continuing operations, cash and debt"
+  },
+  {
+   "id": "DV24",
+   "published": "2009-02-04",
+   "filed": "accepted 2009-02-04 12:05 ET, during the session",
+   "title": "Devon 8-K: forward-looking estimates, February 2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013409001809/0000950134-09-001809.txt",
+   "supports": "forecast of production"
+  },
+  {
+   "id": "DV5",
+   "published": "2005-03-09",
+   "filed": "accepted 2005-03-08 17:48 ET, after the close: counts from 2005-03-09",
+   "title": "Devon Energy Corporation FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095013405004427/0000950134-05-004427.txt",
+   "supports": "rule T: 2001 against 2000 (Item 6), 2003 against 2002 (lease operating expense per Boe); the listing, the 2004 stock split"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-02-27",
+   "title": "Yahoo Finance daily prices, DVN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DVN/history",
+   "supports": "close $43.67 as traded on AS_OF, 52-week range, realized vol, beta, the 6.2-yr ex-FY08 P/E distribution from 2003-01-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

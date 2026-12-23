@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ECL",
+ "company": "Ecolab Inc.",
+ "as_of": "2021-04-28",
+ "price_date": "2021-04-28",
+ "price": 222.07,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); cleaning and sanitizing signals with Ecolab's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'With 2020 sales of $11.8 billion, we believe we are the global leader in water, hygiene and infection prevention solutions and services.' A risk factor: 'Our results depend upon the continued vitality of the markets we serve'; on competition: 'First, we compete with a small number of large companies selling directly or through distributors on a national or international scale.' The FY2020 10-K does not contain the word cyclical; no disruption theme in the registry is live for a water, hygiene and infection prevention services company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names one), so the watch list is empty; the FY2020 10-K has the word cloud only in an accounting standard's entry ('Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That Is a Service Contract') and an officer's biography; ECOMMERCE: retail is one of the sectors whose hygiene it serves, and the FY2020 10-K names Amazon and e-commerce only in an officer's biography ('Mr. Duijser joined RB from Amazon.com, Inc.'); ENERGY_TRANSITION names the reserves and the refining, which it does not own: without the separated upstream business it is among the 'leading global providers of specialty chemicals to downstream refineries and petrochemical operations', and of climate-change laws the FY2020 10-K says 'We have not determined that any of these laws directly impact Ecolab at the present time'; EV: the FY2020 10-K does not mention electric vehicles, and it sells treatment chemicals to refineries ('leading global providers of specialty chemicals to downstream refineries and petrochemical operations'), not fuel or vehicle parts; CRYPTO: it processes no payments, and the FY2020 10-K names no cryptocurrency or blockchain",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'With 2020 sales of $11.8 billion, we believe we are the global leader in water, hygiene and infection prevention solutions and services.' A risk factor: 'Our results depend upon the continued vitality of the markets we serve'; on competition: 'First, we compete with a small number of large companies selling directly or through distributors on a national or international scale.' The FY2020 10-K does not contain the word cyclical; no disruption theme in the registry is live for a water, hygiene and infection prevention services company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names one), so the watch list is empty; the FY2020 10-K has the word cloud only in an accounting standard's entry ('Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That Is a Service Contract') and an officer's biography; ECOMMERCE: retail is one of the sectors whose hygiene it serves, and the FY2020 10-K names Amazon and e-commerce only in an officer's biography ('Mr. Duijser joined RB from Amazon.com, Inc.'); ENERGY_TRANSITION names the reserves and the refining, which it does not own: without the separated upstream business it is among the 'leading global providers of specialty chemicals to downstream refineries and petrochemical operations', and of climate-change laws the FY2020 10-K says 'We have not determined that any of these laws directly impact Ecolab at the present time'; EV: the FY2020 10-K does not mention electric vehicles, and it sells treatment chemicals to refineries ('leading global providers of specialty chemicals to downstream refineries and petrochemical operations'), not fuel or vehicle parts; CRYPTO: it processes no payments, and the FY2020 10-K names no cryptocurrency or blockchain. durable franchise (obsolescence risk 2/5); price rich; +140% to EPP floor; model-vs-market gap -2.92; conservative 2yr -49%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 92.46,
+  "epp_gap_pct": 140.2,
+  "epp_adj": -0.2,
+  "proxy_composite": 1.15,
+  "sca": -0.1,
+  "adj_composite": 0.85,
+  "market_composite": 3.77,
+  "adj_gap": -2.92,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -49.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.48,
+    "pe": 21.4,
+    "price": 53,
+    "desc": "EPS -21.5%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.37,
+    "pe": 27.4,
+    "price": 92,
+    "desc": "EPS -8.4%/yr (Q1 fixed-currency sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.45,
+    "pe": 32.8,
+    "price": 146,
+    "desc": "EPS +5.2%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.64,
+    "pe": 48.4,
+    "price": 273,
+    "desc": "EPS +18.4%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 140.2,
+   "adj_gap": -2.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -49.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 140.2,
+   "adj_gap": -2.89,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -49.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 140.2,
+   "adj_gap": -2.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -49.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 140.2,
+   "adj_gap": -2.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -49.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 140.2,
+   "adj_gap": -2.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -49.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 140.2,
+   "adj_gap": -2.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -49.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 112.5,
+   "adj_gap": -2.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -49.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 140.2,
+   "adj_gap": -2.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -49.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ECL (retrospective, 2021-04-28) ✕ AVOID — Ratio B infx (76.1% downside to Bear $53 / +-34.3% upside to Bull $146) | Adj composite 0.85 vs market 3.77: gap -2.92 [OVERVALUED] | +140% above the EPP floor $92 (23x FY21E $4.02) | Conservative 2-yr case: -49.3% total (-24.7%/yr) | At 55.2x FY21E the 15% hurdle price $294 sits above the BULL case; fixed-currency sales -6.4% and EPS -18.2% (excluding special items) in Q1 2021, forward revenues -6.4% (no FY21 sales guide in numbers, Q1 2021 fixed-currency sales from continuing operations); no theme in the registry is live for a water, hygiene and infection prevention services company on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV, CRYPTO: none names its business).",
+ "sources": [
+  {
+   "id": "EC96",
+   "published": "2021-02-26",
+   "filed": "accepted 2021-02-26 07:33 ET, before the open",
+   "title": "Ecolab Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837021001916/0001558370-21-001916.txt",
+   "supports": "history vintage FY2020"
+  },
+  {
+   "id": "EC93",
+   "published": "2020-09-28",
+   "filed": "accepted 2020-09-25 16:05 ET, after the close: counts from 2020-09-28",
+   "title": "Ecolab 8-K of 2020-09-25 (Item 8.01, exhibit 99.1: the 2019 Form 10-K recast for discontinued operations and the segments of 2020)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837020011283/0001558370-20-011283.txt",
+   "supports": "history vintage: 2017 to 2019 from continuing operations"
+  },
+  {
+   "id": "EC82",
+   "published": "2019-03-01",
+   "filed": "accepted 2019-03-01 06:25 ET, before the open",
+   "title": "Ecolab Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837019001379/0001558370-19-001379.txt",
+   "supports": "history vintage FY2018"
+  },
+  {
+   "id": "EC75",
+   "published": "2018-02-23",
+   "filed": "accepted 2018-02-23 08:46 ET, before the open",
+   "title": "Ecolab Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837018000999/0001558370-18-000999.txt",
+   "supports": "history vintage FY2017"
+  },
+  {
+   "id": "EC68",
+   "published": "2017-02-24",
+   "filed": "accepted 2017-02-24 08:25 ET, before the open",
+   "title": "Ecolab Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837017000944/0001558370-17-000944.txt",
+   "supports": "history vintage FY2016"
+  },
+  {
+   "id": "EC63",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-26 08:46 ET, before the open",
+   "title": "Ecolab Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837016003581/0001558370-16-003581.txt",
+   "supports": "history vintage FY2015"
+  },
+  {
+   "id": "EC95",
+   "published": "2021-02-16",
+   "filed": "accepted 2021-02-16 08:42 ET, before the open",
+   "title": "Ecolab Q4 2020 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837021001022/0001558370-21-001022.txt",
+   "supports": "the Q4 2020 print: the statement of income, the reportable segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "EC97",
+   "published": "2021-04-27",
+   "filed": "accepted 2021-04-27 08:49 ET, before the open",
+   "title": "Ecolab Q1 2021 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837021004851/0001558370-21-004851.txt",
+   "supports": "the Q1 2021 print: the statement of income, the reportable segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "EC9",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 17:28 ET, after the close: counts from 2007-03-01",
+   "title": "Ecolab Inc. FY2006 10-K (exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465907015053/0001104659-07-015053.txt",
+   "supports": "history vintage FY2006 (1997-2006, restated for SFAS No. 123R); rule T"
+  },
+  {
+   "id": "EC6",
+   "published": "2004-03-05",
+   "filed": "accepted 2004-03-05 14:19 ET, during the session",
+   "title": "Ecolab Inc. FY2003 10-K (exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465904006565/0001104659-04-006565.txt",
+   "supports": "rule T: 2002's sales growth excluding Europe; the 2003 split"
+  },
+  {
+   "id": "EC14",
+   "published": "2007-10-22",
+   "filed": "accepted 2007-10-22 09:26 ET, before the open",
+   "title": "Ecolab Q3 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465907076005/0001104659-07-076005.txt",
+   "supports": "the Q3 2007 print: the statement of income, the operating segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-04-28",
+   "title": "Yahoo Finance daily prices, Ecolab Inc. common stock (NYSE: ECL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ECL/history",
+   "supports": "close $222.07 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2011-04-29"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

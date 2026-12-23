@@ -888,61 +888,61 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2024-11-15 | $56.55 | Williams Q3 2024 results | 2.15 | -0.19 | 0.87x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.3% | -2.0pp | +24.3% | ✓ |
 | 2024-11-22 | $59.65 | Williams Q3 2024 results | 2.15 | -0.28 | 1.03x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.6% | -3.7pp | +18.1% | ✓ |
 | 2024-11-29 | $58.52 | Williams Q3 2024 results | 2.15 | -0.28 | 1.03x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.6% | -1.7pp | +20.5% | ✓ |
-| 2024-12-06 | $56.85 | Williams Q3 2024 results | 2.15 | -0.28 | 0.97x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +24.4% | - |
-| 2024-12-13 | $54.43 | Williams Q3 2024 results | 2.15 | -0.22 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +30.3% | - |
-| 2024-12-20 | $53.49 | Williams Q3 2024 results | 2.15 | -0.21 | 0.83x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +33.0% | - |
+| 2024-12-06 | $56.85 | Williams Q3 2024 results | 2.15 | -0.28 | 0.97x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.7% | +13.5pp | +24.4% | ✗ |
+| 2024-12-13 | $54.43 | Williams Q3 2024 results | 2.15 | -0.22 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +33.6% | +14.5pp | +30.3% | ✓ |
+| 2024-12-20 | $53.49 | Williams Q3 2024 results | 2.15 | -0.21 | 0.83x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +42.5% | +16.9pp | +33.0% | ✗ |
 | 2024-12-27 | $53.94 | Williams Q3 2024 results | 2.15 | -0.22 | 0.85x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +32.3% | - |
 | 2025-01-03 | $56.60 | Williams Q3 2024 results | 2.15 | -0.30 | 1.01x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +26.4% | - |
 | 2025-01-10 | $55.52 | Williams Q3 2024 results | 2.15 | -0.27 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.3% | - |
 | 2025-01-17 | $59.14 | Williams Q3 2024 results | 2.15 | -0.39 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +21.8% | - |
 | 2025-01-24 | $59.57 | Williams Q3 2024 results | 2.15 | -0.42 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +21.2% | - |
-| 2025-01-31 | $55.43 | Williams Q3 2024 results | 2.15 | -0.30 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +30.6% | - |
-| 2025-02-07 | $55.94 | Williams Q3 2024 results | 2.15 | -0.32 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.6% | - |
-| 2025-02-14 | $56.98 | Williams Q4 2024 results | 2.00 | -0.44 | 0.46x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +27.3% | - |
-| 2025-02-21 | $57.44 | Williams Q4 2024 results | 2.00 | -0.45 | 0.47x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +26.3% | - |
-| 2025-02-28 | $58.18 | Williams Q4 2024 results | 2.00 | -0.48 | 0.51x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +24.6% | - |
-| 2025-03-07 | $54.38 | Williams Q4 2024 results | 2.00 | -0.37 | 0.39x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +33.2% | - |
-| 2025-03-14 | $57.27 | Williams Q4 2024 results | 2.00 | -0.46 | 0.49x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +26.4% | - |
-| 2025-03-21 | $59.60 | Williams Q4 2024 results | 2.00 | -0.53 | 0.57x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +21.4% | - |
-| 2025-03-28 | $59.19 | Williams Q4 2024 results | 2.00 | -0.52 | 0.57x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +22.2% | - |
-| 2025-04-04 | $54.57 | Williams Q4 2024 results | 2.00 | -0.39 | 0.42x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +32.6% | - |
-| 2025-04-11 | $56.39 | Williams Q4 2024 results | 2.00 | -0.44 | 0.48x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +28.2% | - |
-| 2025-04-17 | $58.62 | Williams Q4 2024 results | 2.00 | -0.52 | 0.57x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +23.4% | - |
-| 2025-04-25 | $59.03 | Williams Q4 2024 results | 2.00 | -0.54 | 0.60x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +22.6% | - |
-| 2025-05-02 | $60.00 | Williams Q4 2024 results | 2.00 | -0.57 | 0.64x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +20.6% | - |
-| 2025-05-07 | $58.94 | Williams Q1 2025 results | 2.15 | -0.14 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +22.6% | - |
-| 2025-05-16 | $58.79 | Williams Q1 2025 results | 2.15 | -0.15 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +22.7% | - |
-| 2025-05-23 | $58.99 | Williams Q1 2025 results | 2.15 | -0.15 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +21.9% | - |
+| 2025-01-31 | $55.43 | Williams Q3 2024 results | 2.15 | -0.30 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +30.4% | - |
+| 2025-02-07 | $55.94 | Williams Q3 2024 results | 2.15 | -0.32 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.5% | - |
+| 2025-02-14 | $56.98 | Williams Q4 2024 results | 2.00 | -0.44 | 0.46x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +27.2% | - |
+| 2025-02-21 | $57.44 | Williams Q4 2024 results | 2.00 | -0.45 | 0.47x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +26.2% | - |
+| 2025-02-28 | $58.18 | Williams Q4 2024 results | 2.00 | -0.48 | 0.51x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +24.5% | - |
+| 2025-03-07 | $54.38 | Williams Q4 2024 results | 2.00 | -0.37 | 0.39x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +33.1% | - |
+| 2025-03-14 | $57.27 | Williams Q4 2024 results | 2.00 | -0.46 | 0.49x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +26.3% | - |
+| 2025-03-21 | $59.60 | Williams Q4 2024 results | 2.00 | -0.53 | 0.57x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +21.3% | - |
+| 2025-03-28 | $59.19 | Williams Q4 2024 results | 2.00 | -0.52 | 0.57x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +22.1% | - |
+| 2025-04-04 | $54.57 | Williams Q4 2024 results | 2.00 | -0.39 | 0.42x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +32.4% | - |
+| 2025-04-11 | $56.39 | Williams Q4 2024 results | 2.00 | -0.44 | 0.48x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +28.1% | - |
+| 2025-04-17 | $58.62 | Williams Q4 2024 results | 2.00 | -0.52 | 0.57x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +23.3% | - |
+| 2025-04-25 | $59.03 | Williams Q4 2024 results | 2.00 | -0.54 | 0.60x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +22.5% | - |
+| 2025-05-02 | $60.00 | Williams Q4 2024 results | 2.00 | -0.57 | 0.64x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +20.4% | - |
+| 2025-05-07 | $58.94 | Williams Q1 2025 results | 2.15 | -0.14 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +22.5% | - |
+| 2025-05-16 | $58.79 | Williams Q1 2025 results | 2.15 | -0.15 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +22.6% | - |
+| 2025-05-23 | $58.99 | Williams Q1 2025 results | 2.15 | -0.15 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +21.8% | - |
 | 2025-05-30 | $60.51 | Williams Q1 2025 results | 2.15 | -0.21 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +18.7% | - |
-| 2025-06-06 | $60.56 | Williams Q1 2025 results | 2.15 | -0.22 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +18.7% | - |
-| 2025-06-13 | $59.78 | Williams Q1 2025 results | 2.15 | -0.19 | 0.67x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +20.2% | - |
-| 2025-06-20 | $60.49 | Williams Q1 2025 results | 2.15 | -0.22 | 0.72x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +18.8% | - |
+| 2025-06-06 | $60.56 | Williams Q1 2025 results | 2.15 | -0.22 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +18.6% | - |
+| 2025-06-13 | $59.78 | Williams Q1 2025 results | 2.15 | -0.19 | 0.67x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +20.1% | - |
+| 2025-06-20 | $60.49 | Williams Q1 2025 results | 2.15 | -0.22 | 0.72x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +18.7% | - |
 | 2025-06-27 | $62.67 | Williams Q1 2025 results | 2.15 | -0.30 | 0.83x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +14.3% | - |
 | 2025-07-03 | $58.64 | Williams Q1 2025 results | 2.15 | -0.16 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +22.0% | - |
-| 2025-07-11 | $58.22 | Williams Q1 2025 results | 2.15 | -0.15 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +22.6% | - |
-| 2025-07-18 | $59.35 | Williams Q1 2025 results | 2.15 | -0.19 | 0.68x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +20.0% | - |
-| 2025-07-25 | $57.82 | Williams Q1 2025 results | 2.15 | -0.14 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +22.9% | - |
+| 2025-07-11 | $58.22 | Williams Q1 2025 results | 2.15 | -0.15 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +22.7% | - |
+| 2025-07-18 | $59.35 | Williams Q1 2025 results | 2.15 | -0.19 | 0.68x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +20.1% | - |
+| 2025-07-25 | $57.82 | Williams Q1 2025 results | 2.15 | -0.14 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +23.0% | - |
 | 2025-08-01 | $60.27 | Williams Q1 2025 results | 2.15 | -0.24 | 0.75x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +18.0% | - |
-| 2025-08-06 | $58.64 | Williams Q2 2025 results | 2.45 | +0.24 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | +21.2% | - |
-| 2025-08-15 | $57.46 | Williams Q2 2025 results | 2.45 | +0.30 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +23.5% | - |
-| 2025-08-22 | $57.07 | Williams Q2 2025 results | 2.45 | +0.31 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +24.1% | - |
-| 2025-08-29 | $57.88 | Williams Q2 2025 results | 2.45 | +0.28 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | +22.0% | - |
-| 2025-09-05 | $57.20 | Williams Q2 2025 results | 2.45 | +0.30 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +22.9% | - |
-| 2025-09-12 | $58.81 | Williams Q2 2025 results | 2.45 | +0.22 | 0.66x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | +19.1% | - |
-| 2025-09-19 | $60.11 | Williams Q2 2025 results | 2.45 | +0.17 | 0.72x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | +16.2% | - |
-| 2025-09-26 | $64.01 | Williams Q2 2025 results | 2.45 | +0.01 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +9.0% | - |
-| 2025-10-03 | $64.48 | Williams Q2 2025 results | 2.45 | -0.01 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +8.3% | - |
-| 2025-10-10 | $62.61 | Williams Q2 2025 results | 2.45 | +0.05 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +11.1% | - |
-| 2025-10-17 | $62.46 | Williams Q2 2025 results | 2.45 | +0.06 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +10.6% | - |
-| 2025-10-24 | $57.48 | Williams Q2 2025 results | 2.45 | +0.27 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | +19.4% | - |
-| 2025-10-31 | $57.87 | Williams Q2 2025 results | 2.45 | +0.24 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | +16.3% | - |
-| 2025-11-05 | $57.54 | Williams Q3 2025 results | 2.30 | +0.01 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +16.3% | - |
-| 2025-11-14 | $60.99 | Williams Q3 2025 results | 2.30 | -0.15 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +9.1% | - |
-| 2025-11-21 | $59.61 | Williams Q3 2025 results | 2.30 | -0.10 | 0.78x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +11.6% | - |
-| 2025-11-28 | $60.93 | Williams Q3 2025 results | 2.30 | -0.16 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +11.0% | - |
-| 2025-12-05 | $62.81 | Williams Q3 2025 results | 2.30 | -0.24 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
-| 2025-12-12 | $59.74 | Williams Q3 2025 results | 2.30 | -0.11 | 0.82x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
-| 2025-12-19 | $58.26 | Williams Q3 2025 results | 2.30 | -0.06 | 0.73x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2025-08-06 | $58.64 | Williams Q2 2025 results | 2.45 | +0.24 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | +21.3% | - |
+| 2025-08-15 | $57.46 | Williams Q2 2025 results | 2.45 | +0.30 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +23.6% | - |
+| 2025-08-22 | $57.07 | Williams Q2 2025 results | 2.45 | +0.31 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +24.3% | - |
+| 2025-08-29 | $57.88 | Williams Q2 2025 results | 2.45 | +0.28 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | +22.3% | - |
+| 2025-09-05 | $57.20 | Williams Q2 2025 results | 2.45 | +0.30 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +23.3% | - |
+| 2025-09-12 | $58.81 | Williams Q2 2025 results | 2.45 | +0.22 | 0.66x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | +19.6% | - |
+| 2025-09-19 | $60.11 | Williams Q2 2025 results | 2.45 | +0.17 | 0.72x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | +16.8% | - |
+| 2025-09-26 | $64.01 | Williams Q2 2025 results | 2.45 | +0.01 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +9.6% | - |
+| 2025-10-03 | $64.48 | Williams Q2 2025 results | 2.45 | -0.01 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +9.0% | - |
+| 2025-10-10 | $62.61 | Williams Q2 2025 results | 2.45 | +0.05 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +12.0% | - |
+| 2025-10-17 | $62.46 | Williams Q2 2025 results | 2.45 | +0.06 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +11.8% | - |
+| 2025-10-24 | $57.48 | Williams Q2 2025 results | 2.45 | +0.27 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | +21.2% | - |
+| 2025-10-31 | $57.87 | Williams Q2 2025 results | 2.45 | +0.24 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | +19.4% | - |
+| 2025-11-05 | $57.54 | Williams Q3 2025 results | 2.30 | +0.01 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +20.1% | - |
+| 2025-11-14 | $60.99 | Williams Q3 2025 results | 2.30 | -0.15 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +13.9% | - |
+| 2025-11-21 | $59.61 | Williams Q3 2025 results | 2.30 | -0.10 | 0.78x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +17.8% | - |
+| 2025-11-28 | $60.93 | Williams Q3 2025 results | 2.30 | -0.16 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +16.9% | - |
+| 2025-12-05 | $62.81 | Williams Q3 2025 results | 2.30 | -0.24 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +13.2% | - |
+| 2025-12-12 | $59.74 | Williams Q3 2025 results | 2.30 | -0.11 | 0.82x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +17.9% | - |
+| 2025-12-19 | $58.26 | Williams Q3 2025 results | 2.30 | -0.06 | 0.73x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +26.5% | - |
 | 2025-12-26 | $59.52 | Williams Q3 2025 results | 2.30 | -0.11 | 0.80x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
 | 2026-01-02 | $60.85 | Williams Q3 2025 results | 2.30 | -0.17 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
 | 2026-01-09 | $60.32 | Williams Q3 2025 results | 2.30 | -0.15 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
@@ -992,3 +992,6 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-13 | $69.09 | Williams Q3 2026 results | 2.00 | -0.48 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-11-20 | $64.31 | Williams Q3 2026 results | 2.00 | -0.27 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
 | 2026-11-27 | $67.13 | Williams Q3 2026 results | 2.00 | -0.39 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-12-04 | $73.10 | Williams Q3 2026 results | 2.00 | -0.77 | 1.51x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $68.64 | Williams Q3 2026 results | 2.00 | -0.47 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-18 | $72.11 | Williams Q3 2026 results | 2.00 | -0.63 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |

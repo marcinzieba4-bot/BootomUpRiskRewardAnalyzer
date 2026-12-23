@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "COP",
+ "company": "ConocoPhillips",
+ "as_of": "2011-12-09",
+ "price_date": "2011-12-09",
+ "price": 71.95,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated-oil signals with ConocoPhillips' rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'ConocoPhillips is an international, integrated energy company.' 'Our operating results, our future rate of growth and the carrying value of our assets are exposed to the effects of changing commodity prices and refining margins.' 'Our revenues, operating results and future rate of growth are highly dependent on the prices we receive for our crude oil, bitumen, natural gas, natural gas liquids, LNG and refined products.' (the FY2010 10-K's own words; it does not contain the word cyclical, so DURABLE)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'ConocoPhillips is an international, integrated energy company.' 'Our operating results, our future rate of growth and the carrying value of our assets are exposed to the effects of changing commodity prices and refining margins.' 'Our revenues, operating results and future rate of growth are highly dependent on the prices we receive for our crude oil, bitumen, natural gas, natural gas liquids, LNG and refined products.' (the FY2010 10-K's own words; it does not contain the word cyclical, so DURABLE). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.96x; +103% to EPP floor; model-vs-market gap -0.31; conservative 2yr +4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 1.96,
+  "ratio_b_fmt": "1.96x",
+  "epp": 35.52,
+  "epp_gap_pct": 102.6,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.1,
+  "sca": 0.103,
+  "adj_composite": 2.002,
+  "market_composite": 2.31,
+  "adj_gap": -0.31,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 4.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.56,
+    "pe": 6.0,
+    "price": 3.36,
+    "desc": "EPS -69.2%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.99,
+    "pe": 8.3,
+    "price": 74.62,
+    "desc": "EPS +23.2%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 8.99,
+    "pe": 11.9,
+    "price": 106.98,
+    "desc": "EPS +23.2%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 22.04,
+    "pe": 15.6,
+    "price": 343.82,
+    "desc": "EPS +93.0%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.96,
+   "epp_gap_pct": 102.6,
+   "adj_gap": -0.31,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.0,
+   "epp_gap_pct": 102.6,
+   "adj_gap": 0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 4.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 25.79,
+   "epp_gap_pct": 102.6,
+   "adj_gap": -0.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.79,
+   "epp_gap_pct": 102.6,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.16,
+   "epp_gap_pct": 102.6,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.96,
+   "epp_gap_pct": 102.6,
+   "adj_gap": -0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.96,
+   "epp_gap_pct": 35.0,
+   "adj_gap": -0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.96,
+   "epp_gap_pct": 102.6,
+   "adj_gap": -0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 4.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "COP (retrospective, 2011-12-09) ✕ AVOID — Ratio B 1.96x (95.3% downside to Bear $3.36 / +48.7% upside to Bull $106.98) | Adj composite 2.00 vs market 2.31: gap -0.31 [MODESTLY OVERVALUED] | +103% above the EPP floor $35.52 (6x FY11E $5.92) | Conservative 2-yr case: +4.3% total (+2.1%/yr) | At 12.2x FY11E the 15% hurdle price $95.15 sits between the BASE and BULL cases; revenue +33.0% YoY in Q3 2011, forward revenues +33% (Q3 2011 revenue growth (no revenue guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "CP48",
+   "published": "2011-02-23",
+   "filed": "accepted 2011-02-23 12:43 ET, during the session",
+   "title": "ConocoPhillips FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000095012311016957/0000950123-11-016957.txt",
+   "supports": "history vintage FY2010; dividend; the 'why'"
+  },
+  {
+   "id": "CP47",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-25 17:30 ET, after the close: counts from 2010-02-26",
+   "title": "ConocoPhillips FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000095012310017187/0000950123-10-017187.txt",
+   "supports": "history vintage FY2009; dividend; the 'why'"
+  },
+  {
+   "id": "CP11",
+   "published": "2009-02-26",
+   "filed": "accepted 2009-02-25 17:24 ET, after the close: counts from 2009-02-26",
+   "title": "ConocoPhillips FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000136231009002769/0001362310-09-002769.txt",
+   "supports": "history vintage FY2008 (2004-2008); dividend; the 'why'"
+  },
+  {
+   "id": "CP10",
+   "published": "2008-02-22",
+   "filed": "accepted 2008-02-21 21:49 ET, after the close: counts from 2008-02-22",
+   "title": "ConocoPhillips FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000095012908001094/0000950129-08-001094.txt",
+   "supports": "history vintage FY2007 (2003-2007); dividend; the 'why'"
+  },
+  {
+   "id": "CP9",
+   "published": "2007-02-23",
+   "filed": "accepted 2007-02-23 10:38 ET, during the session",
+   "title": "ConocoPhillips FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465907013338/0001104659-07-013338.txt",
+   "supports": "history vintage FY2006 (2002-2006); rule T: 2003-2006 (revenue), 2005-2006 (production, product sales, pre-tax margin); dividend; the 'why'"
+  },
+  {
+   "id": "CP8",
+   "published": "2006-02-27",
+   "filed": "accepted 2006-02-27 06:22 ET, before the open",
+   "title": "ConocoPhillips FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465906012015/0001104659-06-012015.txt",
+   "supports": "history: 2001 revenue, 2003 diluted shares; rule T: 2002 against 2001 (revenue), 2004 against 2003 (production, product sales, pre-tax margin)"
+  },
+  {
+   "id": "CP12",
+   "published": "2003-01-30",
+   "filed": "accepted 2003-01-30 15:00 ET, during the session",
+   "title": "ConocoPhillips 8-K: fourth-quarter and full-year 2002 results (Item 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000095012903000395/0000950129-03-000395.txt",
+   "supports": "2001 and 2002 net operating income per share, excluding special items, as the company published them"
+  },
+  {
+   "id": "CP19",
+   "published": "2009-01-28",
+   "filed": "accepted 2009-01-28 09:10 ET, before the open",
+   "title": "ConocoPhillips Q4 2008 results (8-K exhibits 99.1 to 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000115752309000542/0001157523-09-000542.txt",
+   "supports": "Q4 2008: revenues, pre-tax income, diluted EPS, E&P production, petroleum products sales, cash and debt; the full year"
+  },
+  {
+   "id": "CP31",
+   "published": "2010-01-27",
+   "filed": "accepted 2010-01-27 08:38 ET, before the open",
+   "title": "ConocoPhillips Q4 2009 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000115752310000342/0001157523-10-000342.txt",
+   "supports": "Q4 2009: revenues, pre-tax income, diluted EPS, production, petroleum products sales, cash and debt; the full year"
+  },
+  {
+   "id": "CP35",
+   "published": "2011-01-26",
+   "filed": "accepted 2011-01-26 08:47 ET, before the open",
+   "title": "ConocoPhillips Q4 2010 results (8-K exhibits 99.2 and 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000115752311000360/0001157523-11-000360.txt",
+   "supports": "Q4 2010: revenues, pre-tax income, diluted EPS, production, petroleum products sales, cash and debt; the full year"
+  },
+  {
+   "id": "CP36",
+   "published": "2011-04-27",
+   "filed": "accepted 2011-04-27 08:46 ET, before the open",
+   "title": "ConocoPhillips Q1 2011 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000115752311002303/0001157523-11-002303.txt",
+   "supports": "Q1 2011: revenues, pre-tax income, diluted EPS, production, petroleum products sales, cash and debt"
+  },
+  {
+   "id": "CP37",
+   "published": "2011-07-27",
+   "filed": "accepted 2011-07-27 09:17 ET, before the open",
+   "title": "ConocoPhillips Q2 2011 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000115752311004285/0001157523-11-004285.txt",
+   "supports": "Q2 2011: revenues, pre-tax income, diluted EPS, production, petroleum products sales, cash and debt"
+  },
+  {
+   "id": "CP38",
+   "published": "2011-10-26",
+   "filed": "accepted 2011-10-26 08:45 ET, before the open",
+   "title": "ConocoPhillips Q3 2011 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000115752311005979/0001157523-11-005979.txt",
+   "supports": "Q3 2011: revenues, pre-tax income, diluted EPS, production, petroleum products sales, cash and debt"
+  },
+  {
+   "id": "CP56",
+   "published": "2011-07-14",
+   "filed": "accepted 2011-07-14 08:17 ET, before the open",
+   "title": "ConocoPhillips 8-K: the plan to separate into two companies (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000095012311065569/0000950123-11-065569.txt",
+   "supports": "the plan to separate refining and marketing"
+  },
+  {
+   "id": "Y0",
+   "published": "2011-12-09",
+   "title": "Yahoo Finance daily prices, COP and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/COP/history",
+   "supports": "close $71.95 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2001-12-10"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

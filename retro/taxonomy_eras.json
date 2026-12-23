@@ -1093,6 +1093,24 @@
     "note": "ExxonMobil's thermoset resin product line; first in an ExxonMobil filing in its annual report to shareholders (ARS accepted 2024-04-11 09:00 ET, before the open)"
    },
    {
+    "term": "Rodeo Renewed",
+    "first_seen": "2020-08-12",
+    "approx": true,
+    "note": "A Phillips 66 refinery conversion; EDGAR full-text search over CIK 1534701 (Phillips 66), 2012 to 2026-12-22, read 2026-12-23: the earliest filing naming it; no existing model contains it"
+   },
+   {
+    "term": "Pinnacle Midland",
+    "first_seen": "2024-07-31",
+    "approx": true,
+    "note": "A midstream company Phillips 66 bought; EDGAR full-text search over CIK 1534701 (Phillips 66), 2012 to 2026-12-22, read 2026-12-23: the earliest filing naming it; no existing model contains it"
+   },
+   {
+    "term": "EPIC NGL",
+    "first_seen": "2025-01-07",
+    "approx": true,
+    "note": "Pipelines Phillips 66 agreed to buy; EDGAR full-text search over CIK 1534701 (Phillips 66), 2012 to 2026-12-22, read 2026-12-23: the earliest filing naming it; no existing model contains it"
+   },
+   {
     "term": "Global Finishes Group",
     "first_seen": "2008-10-16",
     "note": "Sherwin-Williams' renamed Global Group; first in a Sherwin-Williams filing in its Q3 2008 earnings 8-K (accepted 2008-10-16 09:48 ET, during the session)"
@@ -2296,6 +2314,52 @@
     "term": "Nevada Gold Mines",
     "first_seen": "2019-07-01",
     "note": "the Barrick-Newmont Nevada joint venture; first in Newmont's 8-K accepted 2019-07-01 09:11 ET, before the open; EDGAR full-text search, CIK 1164727"
+   },
+   {
+    "term": "Freeport-McMoRan Inc.",
+    "first_seen": "2014-07-03",
+    "note": "the company's name from July 2014 (FCX 2008-2009), the 8-K accepted 2014-07-02 16:28 ET, after the close; the former parent of 1995 had the same name; no model of any ticker contains it"
+   },
+   {
+    "term": "Freeport-McMoRan Oil & Gas",
+    "first_seen": "2013-06-03",
+    "approx": true,
+    "note": "FCX's oil and gas business (FCX 2008-2009); the earliest file date among the EDGAR full-text search results for CIK 831259 (first page), an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Freeport Cobalt",
+    "first_seen": "2013-04-18",
+    "approx": true,
+    "note": "FCX's cobalt business (FCX 2008-2009); the earliest file date among the EDGAR full-text search results for CIK 831259 (first page), an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Freeport Minerals Corporation",
+    "first_seen": "2014-10-07",
+    "approx": true,
+    "note": "the former Phelps Dodge (FCX 2008-2009); the earliest file date among the EDGAR full-text search results for CIK 831259 (first page), an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "PT Indonesia Asahan Aluminium",
+    "first_seen": "2018-01-25",
+    "approx": true,
+    "note": "the Indonesian state holding of PT-FI (FCX 2008-2009); the earliest file date among the EDGAR full-text search results for CIK 831259 (first page), an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Cenovus",
+    "first_seen": "2010-02-26",
+    "note": "the former EnCana oil sands business, ConocoPhillips' partner (COP 2008-2009); first in the FY2009 10-K, accepted 2010-02-25 17:30 ET, after the close; EDGAR full-text search, CIK 1163165; no model of any ticker contains it"
+   },
+   {
+    "term": "Eldfisk II",
+    "first_seen": "2012-02-21",
+    "approx": true,
+    "note": "a North Sea project of ConocoPhillips (COP 2008-2009); the earliest file date among the EDGAR full-text search results for CIK 1163165 (first page), an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Concho Resources",
+    "first_seen": "2020-10-19",
+    "approx": true,
+    "note": "a company ConocoPhillips agreed to buy (COP 2008-2009); the earliest file date among the EDGAR full-text search results for CIK 1163165 (first page), an upper bound, so approx; not read beyond the search result; no model of any ticker contains it"
    },
    {
     "term": "Advanced Polymer Solutions",
@@ -6172,6 +6236,420 @@
     "first_seen": "2025-02-11",
     "approx": true,
     "note": "Vertex's brand name for suzetrigine (VRTX 2022-2026); first in Vertex's Q4 2024 release among the filings downloaded for that batch, so approx"
+   },
+   {
+    "term": "ChampionX",
+    "first_seen": "2019-12-19",
+    "approx": true,
+    "note": "name of Ecolab's upstream energy business, later the separated company (ECL 2008-2009); earliest file date in EDGAR full-text search results under CIK 31462 (approx)"
+   },
+   {
+    "term": "CID Lines",
+    "first_seen": "2020-02-19",
+    "approx": true,
+    "note": "an acquired livestock hygiene company (ECL 2008-2009); earliest file date in EDGAR full-text search results under CIK 31462 (approx)"
+   },
+   {
+    "term": "Purolite",
+    "first_seen": "2021-10-28",
+    "approx": true,
+    "note": "an acquired resins company (ECL 2008-2009); earliest file date in EDGAR full-text search results under CIK 31462 (approx)"
+   },
+   {
+    "term": "Ecolab3D",
+    "first_seen": "2022-06-07",
+    "approx": true,
+    "note": "Ecolab's digital platform (ECL 2008-2009); earliest file date in EDGAR full-text search results under CIK 31462 (approx)"
+   },
+   {
+    "term": "Linde plc",
+    "first_seen": "2017-06-01",
+    "approx": true,
+    "note": "the holding company of the combination agreed that day (LIN); in Praxair's 8-K of 2017-06-01 (0001193125-17-191218, accepted 16:27 ET), read for LIN 2014-2017; approx because the 425s filed earlier the same day were not read"
+   },
+   {
+    "term": "Zamalight",
+    "first_seen": "2017-06-01",
+    "approx": true,
+    "note": "the same company's first name (LIN); in the same 8-K of 2017-06-01 (0001193125-17-191218), read for LIN 2014-2017; a 425 filed at 14:13 ET that day (0000950157-17-000759) is full-text search's first hit"
+   },
+   {
+    "term": "NuCO2",
+    "first_seen": "2013-02-05",
+    "note": "a business Praxair bought in 2013 (LIN); first in Praxair's 8-K of 2013-02-05 announcing the agreement (0001157523-13-000474; accepted 07:13 ET), read for LIN 2010-2013; the earlier entry's approximate 2013-04-24 was full-text search's first hit"
+   },
+   {
+    "term": "Revysol",
+    "first_seen": "2017-02-24",
+    "approx": true,
+    "note": "BASF's brand name for its fungicide mefentrifluconazole (BAS 2008-2009); first in the BASF Report 2016 among six later BASF reports searched for the name (the date is the finder's), so approx"
+   },
+   {
+    "term": "Wintershall Dea",
+    "first_seen": "2018-02-27",
+    "approx": true,
+    "note": "BASF's planned, later formed, oil and gas joint venture with LetterOne (BAS 2008-2009); first in the BASF Report 2017 among six later BASF reports searched for the name (the date is the finder's), so approx"
+   },
+   {
+    "term": "ChemCycling",
+    "first_seen": "2019-02-26",
+    "approx": true,
+    "note": "BASF's chemical recycling project (BAS 2008-2009); first in the BASF Report 2018 among six later BASF reports searched for the name (the date is the finder's), so approx"
+   },
+   {
+    "term": "xarvio",
+    "first_seen": "2019-02-26",
+    "approx": true,
+    "note": "BASF's digital farming brand (BAS 2008-2009); first in the BASF Report 2018 among six later BASF reports searched for the name (the date is the finder's), so approx"
+   },
+   {
+    "term": "Solar Gard",
+    "first_seen": "2011-08-10",
+    "approx": true,
+    "note": "A window-film business Saint-Gobain bought (SGO 2008-2009); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, 1,785 documents from 2007, searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Verallia",
+    "first_seen": "2011-06-07",
+    "approx": true,
+    "note": "The packaging division's later name (SGO 2008-2009); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, 1,785 documents from 2007, searched 2026-12-22); an upper bound, so approx; only SGO models from that date on contain it"
+   },
+   {
+    "term": "Sika",
+    "first_seen": "2014-12-08",
+    "approx": true,
+    "note": "The Swiss chemicals group whose control Saint-Gobain sought (SGO 2008-2009); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, 1,785 documents from 2007, searched 2026-12-22); an upper bound, so approx; only SGO models from that date on contain it"
+   },
+   {
+    "term": "Transform & Grow",
+    "first_seen": "2018-11-26",
+    "approx": true,
+    "note": "A Saint-Gobain programme (SGO 2008-2009); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, 1,785 documents from 2007, searched 2026-12-22); an upper bound, so approx; only SGO models from that date on contain it"
+   },
+   {
+    "term": "Continental Building Products",
+    "first_seen": "2019-11-12",
+    "approx": true,
+    "note": "A U.S. plasterboard maker Saint-Gobain bought (SGO 2008-2009); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, 1,785 documents from 2007, searched 2026-12-22); an upper bound, so approx; only SGO models from that date on contain it"
+   },
+   {
+    "term": "Chryso",
+    "first_seen": "2021-05-20",
+    "approx": true,
+    "note": "A construction-chemicals company Saint-Gobain bought (SGO 2008-2009); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, 1,785 documents from 2007, searched 2026-12-22); an upper bound, so approx; only SGO models from that date on contain it"
+   },
+   {
+    "term": "Kaycan",
+    "first_seen": "2022-05-31",
+    "approx": true,
+    "note": "A Canadian siding maker Saint-Gobain bought (SGO 2008-2009); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, 1,785 documents from 2007, searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Building Products of Canada",
+    "first_seen": "2023-06-12",
+    "approx": true,
+    "note": "A Canadian roofing maker Saint-Gobain bought (SGO 2008-2009); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, 1,785 documents from 2007, searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Fosroc",
+    "first_seen": "2024-06-27",
+    "approx": true,
+    "note": "A construction-chemicals company Saint-Gobain bought (SGO 2008-2009); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, 1,785 documents from 2007, searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Architectural Coatings EMEA",
+    "first_seen": "2008-04-17",
+    "note": "PPG's reporting segment for the acquired SigmaKalon architectural business; first in PPG's Q1 2008 release, 8-K 0001193125-08-083216, accepted 2008-04-17 08:12 ET (PPG 2008-2009)"
+   },
+   {
+    "term": "Architectural Coatings - EMEA",
+    "first_seen": "2008-04-17",
+    "note": "the same segment, as later filings write it (PPG 2008-2009)"
+   },
+   {
+    "term": "Axiall",
+    "first_seen": "2013-01-14",
+    "approx": true,
+    "note": "the company PPG's commodity chemicals business merged into (PPG 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 79879 (the 425 0001193125-13-011617); not read beyond the search result; no model of any other ticker found with it"
+   },
+   {
+    "term": "Homax",
+    "first_seen": "2014-07-23",
+    "approx": true,
+    "note": "an acquired consumer products company (PPG 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 79879 (the 10-Q 0000079879-14-000054); not read beyond the search result; no model of any other ticker found with it"
+   },
+   {
+    "term": "Tikkurila",
+    "first_seen": "2018-02-15",
+    "approx": true,
+    "note": "a Nordic paint company (PPG 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 79879 (the 10-K 0000079879-18-000010); not read beyond the search result; no model of any other ticker found with it"
+   },
+   {
+    "term": "Ennis-Flint",
+    "first_seen": "2021-01-21",
+    "approx": true,
+    "note": "an acquired traffic paint company (PPG 2008-2009); the earliest file date of EDGAR full-text search results for filings under CIK 79879 (the 8-K 0000079879-21-000002); not read beyond the search result; no model of any other ticker found with it"
+   },
+   {
+    "term": "Dyrup",
+    "first_seen": "2011-07-21",
+    "note": "a European architectural coatings company PPG agreed to buy; first in PPG's Q2 2011 release, 8-K 0001193125-11-193207, accepted 2011-07-21 10:05 ET (PPG 2010-2013); no model of any other ticker found with it"
+   },
+   {
+    "term": "Eagle Spinco",
+    "first_seen": "2012-07-20",
+    "note": "the PPG subsidiary holding the commodity chemicals business for its split-off; first in PPG's filings in the merger agreement 8-K 0001193125-12-307560, accepted 2012-07-19 16:57 ET, after the close (PPG 2010-2013); no model of any other ticker found with it"
+   },
+   {
+    "term": "Spraylat",
+    "first_seen": "2012-10-29",
+    "note": "an acquired coatings company; first in PPG's filings in the Q3 2012 10-Q 0000079879-12-000018, accepted 2012-10-29 13:37 ET (PPG 2010-2013); no model of any other ticker found with it"
+   },
+   {
+    "term": "REVOCOAT",
+    "first_seen": "2015-04-16",
+    "note": "an acquired automotive adhesives and sealants company, as PPG's releases write it; first in the PPG filings of 2014-2017 read in the Q1 2015 release, 8-K 0000079879-15-000018, accepted 2015-04-16 13:35 ET (PPG 2014-2017); no model of any other ticker found with it"
+   },
+   {
+    "term": "MetoKote",
+    "first_seen": "2016-07-21",
+    "note": "an acquired coatings services company; first in the PPG filings of 2014-2017 read in the Q2 2016 release, 8-K 0000079879-16-000090, accepted 2016-07-21 12:20 ET (PPG 2014-2017); no model of any other ticker found with it"
+   },
+   {
+    "term": "DEUTEK",
+    "first_seen": "2017-02-17",
+    "note": "an acquired Romanian paint company; first in the PPG filings of 2014-2017 read in the FY2016 10-K 0000079879-17-000009, accepted 2017-02-16 16:25 ET, after the close (PPG 2014-2017); no model of any other ticker found with it"
+   },
+   {
+    "term": "Grow & Impact",
+    "first_seen": "2021-10-06",
+    "approx": true,
+    "note": "A Saint-Gobain plan (SGO 2018-2021); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, titles of 2018-2021 searched 2026-12-23); an upper bound, so approx"
+   },
+   {
+    "term": "DBMP",
+    "first_seen": "2020-01-23",
+    "approx": true,
+    "note": "The U.S. affiliate that holds the former CertainTeed Corporation's asbestos liabilities (SGO 2018-2021); the earliest Saint-Gobain release naming it among the documents read; an upper bound, so approx; only SGO models from that date on contain it"
+   },
+   {
+    "term": "Hemmelrath",
+    "first_seen": "2019-01-17",
+    "note": "an acquired automotive coatings company; first in the PPG filings of 2018-2021 read in the Q4 2018 release, 8-K 0000079879-19-000004, accepted 2019-01-17 13:36 ET (PPG 2018-2021); no model of any other ticker found with it"
+   },
+   {
+    "term": "Whitford",
+    "first_seen": "2019-01-17",
+    "note": "an acquired low-friction coatings company; first in the PPG filings of 2018-2021 read in the Q4 2018 release, 8-K 0000079879-19-000004, accepted 2019-01-17 13:36 ET (PPG 2018-2021); no model of any other ticker found with it"
+   },
+   {
+    "term": "Dexmet",
+    "first_seen": "2019-10-17",
+    "note": "an acquired specialty materials company; first in the PPG filings of 2018-2021 read in the Q3 2019 release, 8-K 0000079879-19-000041, accepted 2019-10-17 09:50 ET (PPG 2018-2021); no model of any other ticker found with it"
+   },
+   {
+    "term": "Texstars",
+    "first_seen": "2020-01-16",
+    "note": "an acquired aerospace transparencies company; first in the PPG filings of 2018-2021 read in the Q4 2019 release, 8-K 0000079879-20-000002, accepted 2020-01-16 13:27 ET (PPG 2018-2021); no model of any other ticker found with it"
+   },
+   {
+    "term": "VersaFlex",
+    "first_seen": "2021-02-18",
+    "note": "an acquired protective coatings company; first in the PPG filings of 2018-2021 read in the FY2020 10-K 0000079879-21-000008, accepted 2021-02-18 13:00 ET (PPG 2018-2021); no model of any other ticker found with it"
+   },
+   {
+    "term": "Wörwag",
+    "first_seen": "2021-02-18",
+    "note": "an acquired automotive and industrial coatings company; first in the PPG filings of 2018-2021 read in the FY2020 10-K 0000079879-21-000008, accepted 2021-02-18 13:00 ET (PPG 2018-2021); no model of any other ticker found with it"
+   },
+   {
+    "term": "Ovivo",
+    "first_seen": "2025-08-18",
+    "approx": true,
+    "note": "an acquired ultrapure water business (ECL 2022-2026); earliest file date in EDGAR full-text search results under CIK 31462 (approx)"
+   },
+   {
+    "term": "CoolIT",
+    "first_seen": "2026-03-20",
+    "approx": true,
+    "note": "an acquired liquid cooling company (ECL 2022-2026); earliest file date in EDGAR full-text search results under CIK 31462 (approx)"
+   },
+   {
+    "term": "Arsonsisi",
+    "first_seen": "2022-02-17",
+    "note": "an Italian powder coatings business PPG bought; first in the PPG filings of 2022-2026 read in the FY2021 10-K 0000079879-22-000009, accepted 2022-02-17 11:55 ET (PPG 2022-2026); no model of any other ticker found with it"
+   },
+   {
+    "term": "QEMETICA",
+    "first_seen": "2024-10-18",
+    "note": "the buyer of PPG's silicas products business; first in the PPG filings of 2022-2026 read in the Q3 2024 10-Q 0000079879-24-000217, accepted 2024-10-17 16:02 ET, after the close (PPG 2022-2026); no model of any other ticker found with it"
+   },
+   {
+    "term": "Global Architectural Coatings",
+    "first_seen": "2025-01-31",
+    "note": "PPG's reporting segment from its Q4 2024 release, 8-K 0000079879-25-000016, accepted 2025-01-30 18:36 ET, after the close (PPG 2022-2026); no model of any other ticker found with it"
+   },
+   {
+    "term": "CSR Limited",
+    "first_seen": "2024-02-21",
+    "approx": true,
+    "note": "An Australian maker of building materials Saint-Gobain bought (SGO 2022-2026); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, titles of 2022-2026 searched 2026-12-23); an upper bound, so approx; only SGO models from that date on contain it"
+   },
+   {
+    "term": "OVNIVER",
+    "first_seen": "2024-08-15",
+    "approx": true,
+    "note": "A construction-chemicals company Saint-Gobain bought (SGO 2022-2026); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, titles of 2022-2026 searched 2026-12-23); an upper bound, so approx; only SGO models from that date on contain it"
+   },
+   {
+    "term": "Lead & Grow",
+    "first_seen": "2025-10-06",
+    "approx": true,
+    "note": "A Saint-Gobain plan (SGO 2022-2026); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, titles of 2022-2026 searched 2026-12-23); an upper bound, so approx; only SGO models from that date on contain it"
+   },
+   {
+    "term": "Xypex",
+    "first_seen": "2026-07-06",
+    "approx": true,
+    "note": "A waterproofing-admixture maker Saint-Gobain bought (SGO 2022-2026); the earliest title naming it in the French register of regulated information, ISIN FR0000125007 (info-financiere.gouv.fr, titles of 2022-2026 searched 2026-12-23); an upper bound, so approx; only SGO models from that date on contain it"
+   },
+   {
+    "term": "Geoservices",
+    "first_seen": "2010-04-23",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-10-090649, accepted 2010-04-23 06:55 ET"
+   },
+   {
+    "term": "PowerDrive Archer",
+    "first_seen": "2010-10-22",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-10-234061, accepted 2010-10-22 06:06 ET"
+   },
+   {
+    "term": "ThruBit",
+    "first_seen": "2012-01-20",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-12-017658, accepted 2012-01-20 06:15 ET"
+   },
+   {
+    "term": "IsoMetrix",
+    "first_seen": "2012-07-20",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-12-308062, accepted 2012-07-20 06:31 ET"
+   },
+   {
+    "term": "Saturn 3D",
+    "first_seen": "2012-10-19",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-12-427824, accepted 2012-10-19 06:10 ET"
+   },
+   {
+    "term": "OneSubsea",
+    "first_seen": "2013-01-18",
+    "approx": true,
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-13-016649, accepted 2013-01-18 07:05 ET; the search returned 100 of 150 hits, so an upper bound (approx)"
+   },
+   {
+    "term": "Broadband Sequence",
+    "first_seen": "2014-07-18",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-14-271624, accepted 2014-07-17 16:12 ET"
+   },
+   {
+    "term": "Quanta Geo",
+    "first_seen": "2015-07-17",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-15-254888, accepted 2015-07-16 16:35 ET"
+   },
+   {
+    "term": "DELFI",
+    "first_seen": "2017-10-20",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-17-314639, accepted 2017-10-20 07:03 ET"
+   },
+   {
+    "term": "Sensia",
+    "first_seen": "2019-04-18",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-19-109852, accepted 2019-04-18 07:12 ET"
+   },
+   {
+    "term": "Genvia",
+    "first_seen": "2021-01-22",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-21-014161, accepted 2021-01-22 07:57 ET"
+   },
+   {
+    "term": "Celsius Energy",
+    "first_seen": "2021-01-22",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-21-014161, accepted 2021-01-22 07:57 ET"
+   },
+   {
+    "term": "Capturi",
+    "first_seen": "2024-10-18",
+    "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-24-239201, accepted 2024-10-18 07:08 ET"
+   },
+   {
+    "term": "GeoSouthern Energy",
+    "first_seen": "2013-11-22",
+    "approx": true,
+    "note": "A private oil producer Devon agreed to buy; Devon's 8-K of 2013-11-22 (DVN 2008-2009): the earliest date on the first page of EDGAR full-text search results under CIK 1090012, searched 2026-12-23; no DVN model of 2008-2009 contains it"
+   },
+   {
+    "term": "EnLink Midstream",
+    "first_seen": "2014-01-15",
+    "approx": true,
+    "note": "The midstream company formed from Devon's and Crosstex's assets; the earliest hit is a form 425 of 2014-01-15 (DVN 2008-2009): the earliest date on the first page of EDGAR full-text search results under CIK 1090012, searched 2026-12-23; no DVN model of 2008-2009 contains it"
+   },
+   {
+    "term": "Grayson Mill",
+    "first_seen": "2024-07-08",
+    "approx": true,
+    "note": "A Williston Basin producer Devon agreed to buy; Devon's 8-K of 2024-07-08 (DVN 2008-2009): the earliest date on the first page of EDGAR full-text search results under CIK 1090012, searched 2026-12-23; no DVN model of 2008-2009 contains it"
+   },
+   {
+    "term": "Ballymore",
+    "first_seen": "2018-02-22",
+    "approx": true,
+    "note": "A Chevron discovery in the deepwater Gulf of Mexico; the earliest file date of EDGAR full-text search results under CIK 93410 (searched 2026-12-23); an upper bound, so approx"
+   },
+   {
+    "term": "ACES Delta",
+    "first_seen": "2021-11-04",
+    "approx": true,
+    "note": "A hydrogen storage joint venture Chevron joined; the earliest file date of EDGAR full-text search results under CIK 93410 (searched 2026-12-23); an upper bound, so approx"
+   },
+   {
+    "term": "Chevron New Energies",
+    "first_seen": "2022-01-28",
+    "approx": true,
+    "note": "Chevron's lower-carbon business organization; the earliest file date of EDGAR full-text search results under CIK 93410 (searched 2026-12-23); an upper bound, so approx"
+   },
+   {
+    "term": "Felix Energy",
+    "first_seen": "2015-12-07",
+    "approx": true,
+    "note": "An Oklahoma producer Devon agreed to buy; Devon's 8-K of 2015-12-07 (DVN 2010-2013): the earliest date on the first page of EDGAR full-text search results under CIK 1090012, searched 2026-12-23; no DVN model of 2008-2013 contains it"
+   },
+   {
+    "term": "Banpu",
+    "first_seen": "2019-12-18",
+    "approx": true,
+    "note": "The Thai group whose affiliate agreed to buy Devon's Barnett Shale assets; Devon's 8-K of 2019-12-18 (DVN 2014-2017): the earliest date on the first page of EDGAR full-text search results under CIK 1090012, searched 2026-12-23; no DVN model of 2008-2017 contains it"
+   },
+   {
+    "term": "Validus Energy",
+    "first_seen": "2022-11-01",
+    "approx": true,
+    "note": "An Eagle Ford producer Devon bought; Devon's 8-K of 2022-11-01 (DVN 2014-2017): the earliest date on the first page of EDGAR full-text search results under CIK 1090012, searched 2026-12-23; no DVN model of 2008-2017 contains it"
+   },
+   {
+    "term": "BKV Barnett",
+    "first_seen": "2019-12-18",
+    "approx": true,
+    "note": "The buyer of Devon's Barnett Shale assets, a Banpu company; Devon's 8-K of 2019-12-18 (DVN 2018-2021), accepted after the close: the first of the Devon filings of 2018-2021 read that names it; other issuers' filings not searched; no DVN model before 2019-12-20 contains it"
+   },
+   {
+    "term": "Coterra Energy",
+    "first_seen": "2021-09-29",
+    "approx": true,
+    "note": "The producer Devon merged with in 2026, Cabot Oil & Gas until EDGAR's change of name of 2021-09-29 (CIK 858470, submissions index); Devon's first filing read that names it is its 8-K of 2026-02-02 (DVN 2022-2026); no DVN model before 2026-02-06 contains it"
+   },
+   {
+    "term": "Solitude Pipeline",
+    "first_seen": "2026-11-05",
+    "approx": true,
+    "note": "A gas pipeline system Devon bought a quarter of; Devon's 8-K of 2026-11-05 (DVN 2022-2026), accepted after the close: the first of the Devon filings of 2022-2026 read that names it; other issuers' filings not searched; no DVN model before 2026-11-06 contains it"
    }
   ]
  }

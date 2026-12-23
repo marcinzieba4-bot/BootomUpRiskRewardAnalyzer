@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PPG",
+ "company": "PPG Industries, Inc.",
+ "as_of": "2009-10-30",
+ "price_date": "2009-10-30",
+ "price": 56.43,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); coatings and chemicals signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'PPG Industries, Inc., incorporated in Pennsylvania in 1883, is comprised of six reportable business segments: Performance Coatings, Industrial Coatings, Architectural Coatings – EMEA (Europe, Middle East and Africa), Optical and Specialty Materials, Commodity Chemicals and Glass.' (FY2008 10-K); 'Each of the business segments in which PPG is engaged is highly competitive. However, the diversification of product lines and worldwide markets served tend to minimize the impact on PPG’s total sales and earnings from changes in demand for a particular product line or in a particular geographic area.' (FY2008 10-K); 'The current U.S. and worldwide recession and credit crisis could have a continuing negative impact on our results of operations and cash flows.' (FY2008 10-K)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'PPG Industries, Inc., incorporated in Pennsylvania in 1883, is comprised of six reportable business segments: Performance Coatings, Industrial Coatings, Architectural Coatings – EMEA (Europe, Middle East and Africa), Optical and Specialty Materials, Commodity Chemicals and Glass.' (FY2008 10-K); 'Each of the business segments in which PPG is engaged is highly competitive. However, the diversification of product lines and worldwide markets served tend to minimize the impact on PPG’s total sales and earnings from changes in demand for a particular product line or in a particular geographic area.' (FY2008 10-K); 'The current U.S. and worldwide recession and credit crisis could have a continuing negative impact on our results of operations and cash flows.' (FY2008 10-K). durable franchise (obsolescence risk 2/5); price rich; Ratio B 11.04x; +24% to EPP floor; model-vs-market gap -1.28; conservative 2yr -0%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 11.04,
+  "ratio_b_fmt": "11.04x",
+  "epp": 45.5,
+  "epp_gap_pct": 24.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.05,
+  "sca": -0.012,
+  "adj_composite": 2.037,
+  "market_composite": 3.32,
+  "adj_gap": -1.28,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -0.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.29,
+    "pe": 12.8,
+    "price": 17,
+    "desc": "EPS -37.0%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.1,
+    "pe": 16.3,
+    "price": 34,
+    "desc": "EPS +-19.5%/yr (Q3 sales ex currency + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.16,
+    "pe": 19.1,
+    "price": 60,
+    "desc": "EPS +-1.4%/yr (FY99-FY08 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.89,
+    "pe": 20.3,
+    "price": 99,
+    "desc": "EPS +22.6%/yr (best 2-yr run FY99-FY08); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 11.04,
+   "epp_gap_pct": 24.0,
+   "adj_gap": -1.28,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 4.94,
+   "epp_gap_pct": 24.0,
+   "adj_gap": -0.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 24.0,
+   "adj_gap": -1.45,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 7.08,
+   "epp_gap_pct": 24.0,
+   "adj_gap": -1.22,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 15.73,
+   "epp_gap_pct": 24.0,
+   "adj_gap": -1.33,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 11.04,
+   "epp_gap_pct": 24.0,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 11.04,
+   "epp_gap_pct": 2.1,
+   "adj_gap": -1.28,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 11.04,
+   "epp_gap_pct": 24.0,
+   "adj_gap": -1.11,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -0.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PPG (retrospective, 2009-10-30) ✕ AVOID — Ratio B 11.04x (69.9% downside to Bear $17 / +6.3% upside to Bull $60) | Adj composite 2.04 vs market 3.32: gap -1.28 [OVERVALUED] | +24% above the EPP floor $46 (14x FY09E $3.25) | Conservative 2-yr case: -0.1% total (-0.1%/yr) | At 17.4x FY09E the 15% hurdle price $75 sits above the BULL case; coatings sales -14.7% in Q3 2009, forward revenues -20.2% (no FY09 sales guide in numbers, Q3 2009 net sales growth less currency); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PP3",
+   "published": "2001-02-16",
+   "filed": "filed 2001-02-16 (EDGAR gives the filing date only)",
+   "title": "PPG Industries FY2000 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000095013201000119/0000950132-01-000119.txt",
+   "supports": "statements of income 1998-2000 (net sales reclassified for freight, EITF 00-10), segments, EPS note and the EPS excluding charges of 1998 and 1999"
+  },
+  {
+   "id": "PP4",
+   "published": "2002-02-22",
+   "filed": "filed 2002-02-22 (EDGAR gives the filing date only)",
+   "title": "PPG Industries FY2001 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000102140802002741/0001021408-02-002741.txt",
+   "supports": "statements of income 1999-2001, segments, EPS note, eleven-year digest"
+  },
+  {
+   "id": "PP5",
+   "published": "2003-02-24",
+   "filed": "2003-02-21 16:01 ET, after the close",
+   "title": "PPG Industries FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000092701603000839/0000927016-03-000839.txt",
+   "supports": "statements of income 2000-2002, segments, EPS note, EPS excluding non-recurring items 2000-2002, selected data"
+  },
+  {
+   "id": "PP6",
+   "published": "2004-02-20",
+   "filed": "2004-02-20 09:19 ET, before the open",
+   "title": "PPG Industries FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000119312504026989/0001193125-04-026989.txt",
+   "supports": "statements of income 2001-2003, segments, EPS note, selected data"
+  },
+  {
+   "id": "PP7",
+   "published": "2005-02-17",
+   "filed": "2005-02-17 13:34 ET, during the session",
+   "title": "PPG Industries FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000119312505031817/0001193125-05-031817.txt",
+   "supports": "statements of income 2002-2004, segments, EPS note, selected data"
+  },
+  {
+   "id": "PP8",
+   "published": "2006-02-16",
+   "filed": "2006-02-16 13:56 ET, during the session",
+   "title": "PPG Industries FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000119312506033428/0001193125-06-033428.txt",
+   "supports": "statements of income 2003-2005, segments, EPS note, selected data"
+  },
+  {
+   "id": "PP9",
+   "published": "2007-02-21",
+   "filed": "2007-02-21 15:28 ET, during the session",
+   "title": "PPG Industries FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000119312507036001/0001193125-07-036001.txt",
+   "supports": "statements of income 2004-2006, segments, EPS note, selected data, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP16",
+   "published": "2008-02-21",
+   "filed": "2008-02-21 14:45 ET, during the session",
+   "title": "PPG Industries FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000119312508035206/0001193125-08-035206.txt",
+   "supports": "selected data and statements of income (automotive glass and fine chemicals discontinued), segments, business description, risk factors"
+  },
+  {
+   "id": "PP25",
+   "published": "2009-02-19",
+   "filed": "2009-02-19 11:39 ET, during the session",
+   "title": "PPG Industries FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000119312509032796/0001193125-09-032796.txt",
+   "supports": "selected data and statements of income (automotive glass back in continuing operations), segments, dividend, business description, risk factors"
+  },
+  {
+   "id": "PP24",
+   "published": "2009-01-16",
+   "filed": "2009-01-16 08:46 ET, before the open",
+   "title": "PPG Industries Q4 2008 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000119312509007163/0001193125-09-007163.txt",
+   "supports": "Q4 2008 statement of operations, business segment information, Regulation G reconciliation"
+  },
+  {
+   "id": "PP27",
+   "published": "2009-04-16",
+   "filed": "2009-04-16 10:22 ET, during the session",
+   "title": "PPG Industries Q1 2009 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000119312509080343/0001193125-09-080343.txt",
+   "supports": "Q1 2009 statement of operations, business segment information, Regulation G reconciliation"
+  },
+  {
+   "id": "PP29",
+   "published": "2009-07-16",
+   "filed": "2009-07-16 08:08 ET, before the open",
+   "title": "PPG Industries Q2 2009 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000119312509149821/0001193125-09-149821.txt",
+   "supports": "Q2 2009 statement of operations, business segment information, Regulation G reconciliation"
+  },
+  {
+   "id": "PP31",
+   "published": "2009-10-15",
+   "filed": "2009-10-15 08:15 ET, before the open",
+   "title": "PPG Industries Q3 2009 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000119312509208165/0001193125-09-208165.txt",
+   "supports": "Q3 2009 statement of operations, business segment information, Regulation G reconciliation"
+  },
+  {
+   "id": "PP32",
+   "published": "2009-10-26",
+   "filed": "2009-10-26 14:12 ET, during the session",
+   "title": "PPG Industries Q3 2009 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/79879/000119312509213623/0001193125-09-213623.txt",
+   "supports": "Q3 2009 results discussion: the currency effect on the quarter's sales"
+  },
+  {
+   "id": "W0",
+   "published": "2009-10-30",
+   "title": "Yahoo Finance daily prices, PPG and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PPG/history",
+   "supports": "close $56.43 as traded on AS_OF (Yahoo's adjusted close x2), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

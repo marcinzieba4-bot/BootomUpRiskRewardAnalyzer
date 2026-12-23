@@ -1,0 +1,230 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ECL",
+ "company": "Ecolab Inc.",
+ "as_of": "2016-08-26",
+ "price_date": "2016-08-26",
+ "price": 122.93,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); cleaning and sanitizing signals with Ecolab's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'With 2015 sales of $13.5 billion, we are the global leader in water, hygiene and energy technologies and services that protect people and vital resources.' A risk factor: 'Our results depend upon the continued vitality of the markets we serve'; another: 'Our competitive market is made up of numerous global, national, regional and local competitors.' The FY2015 10-K does not contain the word cyclical; no disruption theme in the registry is live for a water, hygiene and energy services company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names one), so the watch list is empty; the FY2015 10-K has the word cloud only in an accounting standard's entry ('Customer's Accounting for Fees Paid in a Cloud Computing Arrangement'); ECOMMERCE: retail is one of the sectors whose hygiene it serves, and the FY2015 10-K names neither e-commerce nor Amazon; ENERGY_TRANSITION names the reserves and the refining, which it does not own: Global Energy (28% of 2015 net sales at fixed rates) 'serves the process chemicals and water treatment needs of the global petroleum and petrochemical industries', and of climate-change laws the FY2015 10-K says 'None of these laws and regulations directly apply to Ecolab at the present time'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'With 2015 sales of $13.5 billion, we are the global leader in water, hygiene and energy technologies and services that protect people and vital resources.' A risk factor: 'Our results depend upon the continued vitality of the markets we serve'; another: 'Our competitive market is made up of numerous global, national, regional and local competitors.' The FY2015 10-K does not contain the word cyclical; no disruption theme in the registry is live for a water, hygiene and energy services company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names one), so the watch list is empty; the FY2015 10-K has the word cloud only in an accounting standard's entry ('Customer's Accounting for Fees Paid in a Cloud Computing Arrangement'); ECOMMERCE: retail is one of the sectors whose hygiene it serves, and the FY2015 10-K names neither e-commerce nor Amazon; ENERGY_TRANSITION names the reserves and the refining, which it does not own: Global Energy (28% of 2015 net sales at fixed rates) 'serves the process chemicals and water treatment needs of the global petroleum and petrochemical industries', and of climate-change laws the FY2015 10-K says 'None of these laws and regulations directly apply to Ecolab at the present time'. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.42x; +39% to EPP floor; model-vs-market gap -1.99; conservative 2yr -11%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.42,
+  "ratio_b_fmt": "1.42x",
+  "epp": 88.5,
+  "epp_gap_pct": 38.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.8,
+  "sca": -0.1,
+  "adj_composite": 1.7,
+  "market_composite": 3.69,
+  "adj_gap": -1.99,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -11.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.42,
+    "pe": 19.5,
+    "price": 86,
+    "desc": "EPS +0.0%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.38,
+    "pe": 24.0,
+    "price": 105,
+    "desc": "EPS -0.6%/yr (Q2 fixed-currency sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.67,
+    "pe": 26.3,
+    "price": 149,
+    "desc": "EPS +13.2%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.21,
+    "pe": 27.6,
+    "price": 171,
+    "desc": "EPS +18.4%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.42,
+   "epp_gap_pct": 38.9,
+   "adj_gap": -1.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.87,
+   "epp_gap_pct": 38.9,
+   "adj_gap": -1.43,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.06,
+   "epp_gap_pct": 38.9,
+   "adj_gap": -2.05,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.09,
+   "epp_gap_pct": 38.9,
+   "adj_gap": -1.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.76,
+   "epp_gap_pct": 38.9,
+   "adj_gap": -2.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.42,
+   "epp_gap_pct": 38.9,
+   "adj_gap": -1.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.42,
+   "epp_gap_pct": 20.8,
+   "adj_gap": -1.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.42,
+   "epp_gap_pct": 38.9,
+   "adj_gap": -1.48,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ECL (retrospective, 2016-08-26) ◐ WATCHLIST — Ratio B 1.42x (30.0% downside to Bear $86 / +21.2% upside to Bull $149) | Adj composite 1.70 vs market 3.69: gap -1.99 [OVERVALUED] | +39% above the EPP floor $88 (20x FY16E $4.42) | Conservative 2-yr case: -11.3% total (-5.6%/yr) | At 27.8x FY16E the 15% hurdle price $163 sits above the BULL case; fixed-currency sales +1.2% and EPS +0.0% (excluding special items) in Q2 2016, forward revenues +1.2% (no FY16 sales guide in numbers, Q2 2016 fixed-currency sales); no theme in the registry is live for a water, hygiene and energy services company on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION: none names its business).",
+ "sources": [
+  {
+   "id": "EC63",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-26 08:46 ET, before the open",
+   "title": "Ecolab Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837016003581/0001558370-16-003581.txt",
+   "supports": "history vintage FY2015"
+  },
+  {
+   "id": "EC58",
+   "published": "2015-02-27",
+   "filed": "accepted 2015-02-27 08:50 ET, before the open",
+   "title": "Ecolab Inc. FY2014 10-K (exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465915014788/0001104659-15-014788.txt",
+   "supports": "history vintage FY2014"
+  },
+  {
+   "id": "EC62",
+   "published": "2016-02-23",
+   "filed": "accepted 2016-02-23 08:36 ET, before the open",
+   "title": "Ecolab Q4 2015 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465916099071/0001104659-16-099071.txt",
+   "supports": "the Q4 2015 print: the statement of income, the reportable segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "EC64",
+   "published": "2016-05-03",
+   "filed": "accepted 2016-05-03 08:30 ET, before the open",
+   "title": "Ecolab Q1 2016 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837016005144/0001558370-16-005144.txt",
+   "supports": "the Q1 2016 print: the statement of income, the reportable segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "EC65",
+   "published": "2016-08-02",
+   "filed": "accepted 2016-08-02 08:35 ET, before the open",
+   "title": "Ecolab Q2 2016 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000155837016007080/0001558370-16-007080.txt",
+   "supports": "the Q2 2016 print: the statement of income, the reportable segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "EC9",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 17:28 ET, after the close: counts from 2007-03-01",
+   "title": "Ecolab Inc. FY2006 10-K (exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465907015053/0001104659-07-015053.txt",
+   "supports": "history vintage FY2006 (1997-2006, restated for SFAS No. 123R); rule T"
+  },
+  {
+   "id": "EC6",
+   "published": "2004-03-05",
+   "filed": "accepted 2004-03-05 14:19 ET, during the session",
+   "title": "Ecolab Inc. FY2003 10-K (exhibit 13, the annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465904006565/0001104659-04-006565.txt",
+   "supports": "rule T: 2002's sales growth excluding Europe; the 2003 split"
+  },
+  {
+   "id": "EC14",
+   "published": "2007-10-22",
+   "filed": "accepted 2007-10-22 09:26 ET, before the open",
+   "title": "Ecolab Q3 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31462/000110465907076005/0001104659-07-076005.txt",
+   "supports": "the Q3 2007 print: the statement of income, the operating segment information, the diluted EPS table, the business outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2016-08-26",
+   "title": "Yahoo Finance daily prices, Ecolab Inc. common stock (NYSE: ECL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ECL/history",
+   "supports": "close $122.93 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2006-08-28"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-22"
+}

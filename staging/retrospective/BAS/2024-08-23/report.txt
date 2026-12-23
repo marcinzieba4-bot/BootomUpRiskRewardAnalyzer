@@ -1,0 +1,159 @@
+
+════════════════════════════════════════════════════════════════════════
+  BAS  ·  BASF SE  ·  €44.95  ·  RETROSPECTIVE as of 2024-08-23
+  Signal: ◉ BUY   Ratio B: 0.28x   Adj gap: +1.08  [UNDERVALUED]
+  Point-in-time: 19 sources, latest published 2024-08-23; latest print Q2 2024 (released 2024-07-26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, EUR bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Surface Technologies      €    15.2  €  15.2  €  15.0      +0.0      -0.2
+    -23.9% revenues in FY23
+  Materials                 €    13.3  €  13.3  €  13.1      +0.0      -0.2
+    -23.3% revenues in FY23
+  Chemicals                 €     9.7  €   9.7  €   9.6      +0.0      -0.1
+    -30.4% revenues in FY23
+  Agricultural Solutions    €     9.5  €   9.5  €   9.3      +0.0      -0.2
+    -1.8% revenues in FY23
+  Industrial Solutions      €     7.5  €   7.5  €   7.4      +0.0      -0.1
+    -19.8% revenues in FY23
+  Nutrition & Care          €     6.4  €   6.4  €   6.3      +0.0      -0.1
+    -15.0% revenues in FY23
+  Other                     €     3.0  €   3.0  €   3.0      +0.0      +0.0
+    -26.3% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    64.6  €  64.6  €  63.7      +0.0      -0.9
+  FY2024E = FY23 €68.90B × (1 − 6.0%: Q2 2024 sales growth ex-currency, applied to the year); split pro rata to FY23 sales by segment (BASF Report 2023)
+  Q2 2024 (released 2024-07-26): sales €16.11B -6.9%; EBIT: Oil & Gas n/r, Chemicals +8.0%; EBIT margin 3.20% (-242.6bp);
+  pre-tax margin 2.47% (-244.7bp); EPS €0.48 vs €0.56
+  Factors influencing sales: volumes +0.5%, prices -6.4%, acquisitions and divestitures -0.1%, currencies -0.9%; the report prints no Oil & Gas segment
+  FY24 outlook (BASF Half-Year Financial Report 2024): 'The BASF Group’s forecast for the 2024 business year published in the BASF Report 2023 also remains unchanged' — words, no figure
+
+  FY2024E EPS check:  €64.6B × 2.1% pre-tax × (1−73.3%) ÷ 0.892B  =  €0.40  (FY2024E: no EPS outlook, FY21's €6.05 stands)
+  FY2026E BEAR check: €64.6B × 2.1% ÷ 0.887B  =  €0.40  (scenario €2.47)
+  FY2026E BULL check: €63.7B × 2.5% ÷ 0.887B  =  €0.47  (scenario €6.18)
+  Every 1pp of pre-tax margin ≈ €0.19 EPS ≈ €3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil & Gas EBIT growth             -103.0%  ≥-42.0%   ≥20.0%  ≥168.0%       n/r  ◦ BASE  ██░░
+  Chemicals EBIT growth              -84.0%  ≥-43.0%   ≥-3.0%  ≥216.0%     +8.0%  ▲ BULL  ███░
+  Sales growth                       -26.0%  ≥-10.0%    ≥7.0%   ≥23.0%     -6.9%  ◦ BASE  ██░░
+  EBIT margin change                -940.0bp  ≥-480.0bp  ≥-20.0bp  ≥500.0bp  -242.6bp  ◦ BASE  ██░░
+  Pre-tax margin change             -1100.0bp  ≥-600.0bp  ≥-100.0bp  ≥630.0bp  -244.7bp  ◦ BASE  ██░░
+  EV shift: automotive catalysts only   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   1.48 / 4.00  (back-solved from €45 + 15% hurdle)
+  SCA adjustment:    +0.16  ·  EPP-distance adj +0.20  →  Adj composite 2.56  →  Gap +1.08  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 sales -21.1% (EBIT: Chemicals -79.3%), Surface Technologies 24% of FY23 sales; Q2 EBIT margin 3.20% (-242.6bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 7.4x FY24E vs a 15.8x 10-yr ex-FY20 ex-FY22 ex-FY23 median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no FY24 sales figure, Q2 2024 sales growth ex-currency -6% vs a -1.5% 9-yr median  (-0.45 × 20%  =  -0.090)
+    +  FY23 year-end cash and cash equivalents €2.62B, FY23 free cash flow €2.72B, dividend €3.40 a year, 892.5 million shares outstanding at the end of 2023 after buybacks, 893.9 million a year before  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Oil & Gas EBIT growth                  n/r   -103.0%     n/r  Oil price falls, gas trading margins …
+  Chemicals EBIT growth                +8.0%    -84.0%  -92.0%  Cracker margins and volumes fall
+  Sales growth                         -6.9%    -26.0%  -19.1%  Demand and selling prices fall together
+  EBIT margin change                -242.6bp  -940.0bp  -697.4bp  Fixed costs on idle plants
+  Pre-tax margin change             -244.7bp  -1100.0bp  -855.3bp  Restructuring, interest and falling EBIT
+  EV shift: automotive catalysts only    +2.0/4    +1.0/4  -1.0/4  Electric cars displace catalysts fast…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€46  (model)  /  €24 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: Oil & Gas EBIT is no longer reported (n/r, scored BASE); Chemicals EBIT growth is +8.0% (Q2 2024);
+  the bear case needs Chemicals EBIT (+8.0% now) and the other segments to fall
+  with it. BASF's Report 2017 still set out to reduce the cyclicality of its
+  earnings; the bear needs the steadier businesses to stop covering for it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €6.05  (FY2024E: no EPS outlook, FY21's €6.05 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2014 11.7x, 2015 15.1x, 2016 12.8x, 2017 13.6x, 2018 13.7x, 2019 20.7x, 2021 9.6x, 2024 6.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €79/share
+  Current €45 vs Updated EPP €79:  -43%  ✓ BELOW panic floor — deep-value zone
+  Bear €24 vs Updated EPP €79:  -69%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Oil & Gas EBIT growth                      -42.0        n/r   BASE floor (not reported now)
+  Chemicals EBIT growth                      -43.0      -51.0   BASE floor (vs +8 now)
+  Sales growth                               -10.0       -3.1   BASE floor (vs -7 now)
+  EBIT margin change                        -480.0     -237.4   BASE floor (vs -243 now)
+  Pre-tax margin change                     -600.0     -355.3   BASE floor (vs -245 now)
+  EV shift: automotive catalysts only             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €6.05 × (1+0.0%)² = €6.05
+  At 15x P/E (conservative):  €91/share
+  + Cumul. dividends (2yr):  +€7.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €91  (▲46 from €45)
+  Conservative total return:  +117% over 2yr  = +59%/yr
+
+  At 7.4x the multiple is already near its 15x median, so the conservative
+  case is a growth question: breakeven at 15x needs FY2026E EPS of €2.53,
+  i.e. -35.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €40.17  –  €54.93  (at 32th pct of range)
+  Annual dividend:      €3.40/share  (yield 7.6%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.37
+  1-sigma range (1yr):  €35  –  €55  (€45 ± 22%)
+  2-sigma range (1yr):  €25  –  €65
+  ────────────────────────────────────────────────────────────
+  Bear €24 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  A chemicals group with a 0.4 beta: the stock is +11% off its October
+  low while Oil & Gas EBIT is no longer reported (n/r, scored BASE); Chemicals EBIT growth is +8.0% (Q2 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.47   9.9x  €     24    14.7%     54.7%   -40.0pp  EPS -36.2%/yr (worst year FY14-FY21 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        5.38  15.8x  €     85    51.3%     33.8%   +17.5pp  EPS -5.7%/yr (Q2 sales growth + margin + buyback); P/E at its 10-yr ex-FY20 ex-FY22 ex-FY23 median
+  BULL        6.18  19.5x  €    121    28.6%      9.7%   +18.9pp  EPS +1.1%/yr (FY14-FY21 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.46  22.9x  €    308     5.4%      1.8%    +3.6pp  EPS +49.1%/yr (best 2-yr run FY14-FY21 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €98  /  Market EV: €59  /  Current: €45
+  Conservative EV (2yr, ④): €91 + €7.00 divs = €98 total value
+  Downside (→ Bear €24): 46.6%   Upside (→ Bull €121): 169.2%   Ratio B 0.28x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from €45 the market needs €59 in two years —
+  at or below the BASE case. That is a market composite of 1.48 against a model
+  read of 2.56: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.28x     -43%    +1.08  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.14x     -43%    +1.27  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.49x     -43%    +0.84  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.25x     -43%    +1.11  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.29x     -43%    +1.05  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.28x     -43%    +1.38  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.28x     -54%    +1.08  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.28x     -43%    +1.16  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2024 print (October 30, 2024) — the next read on Chemicals EBIT (+8.0% now) and the outlook
+  (2) EBIT margin — -242.6bp in Q2 2024: selling prices against raw material costs and plant utilization
+  (3) The FY24 outlook in words: 'The BASF Group’s forecast for the 2024 business year published in the BASF Report 2023 also remains unchanged' (BASF Half-Year Financial Report 2024)
+  (4) Pre-tax margin — 2.47% in Q2 2024 (-244.7bp): where restructuring costs and interest land
+  (5) Capital return at 7x — dividend €3.40 a year; 892.5 million shares outstanding at the end of 2023 after buybacks, 893.9 million a year before: management's own read of the multiple
+  ◉ BUY  |  EPP floor €79  |  ADD below ~€72  |  TRIM above €121
+════════════════════════════════════════════════════════════════════════
+

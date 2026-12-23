@@ -1,0 +1,300 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SGO",
+ "company": "Compagnie de Saint-Gobain",
+ "as_of": "2018-05-25",
+ "price_date": "2018-05-25",
+ "price": 44.11,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); building-materials signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "glass, building materials and their distribution, sold mostly to construction and renovation; 'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2017, risk factors); online trade is the one live theme in the registry that touches the group (of the live themes, OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document de référence 2017 names the cloud only as a tool of the Group's own services and information systems; STREAMING is scoped to television networks and pay-TV; ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining; the document de référence 2017 says that online trade has lowered the barriers to entry), so ECOMMERCE is on the watch list, for the distribution division",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Saint-Gobain's own document de référence 2017 says that online trade 'a réduit les barrières à l’entrée' (translation: [the low investment needed to launch an online trading platform] has lowered the barriers to entry). At the same time the distribution brands develop e-commerce services of their own. The stock trades at 15.0x FY18E: near its own median. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing online substitution of its building distribution specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "glass, building materials and their distribution, sold mostly to construction and renovation; 'La plupart des marchés sur lesquels le Groupe est présent sont cycliques' (translation: most of the markets in which the Group is present are cyclical; document de référence 2017, risk factors); online trade is the one live theme in the registry that touches the group (of the live themes, OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document de référence 2017 names the cloud only as a tool of the Group's own services and information systems; STREAMING is scoped to television networks and pay-TV; ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining; the document de référence 2017 says that online trade has lowered the barriers to entry), so ECOMMERCE is on the watch list, for the distribution division. cyclical (obsolescence risk 2/5); price rich; Ratio B 3.87x; +7% to EPP floor; model-vs-market gap +0.18; conservative 2yr +13%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.87,
+  "ratio_b_fmt": "3.87x",
+  "epp": 41.3,
+  "epp_gap_pct": 6.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.5,
+  "sca": 0.168,
+  "adj_composite": 2.667,
+  "market_composite": 2.49,
+  "adj_gap": 0.18,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 13.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.17,
+    "pe": 10.8,
+    "price": 2,
+    "desc": "EPS -76.0%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.81,
+    "pe": 16.0,
+    "price": 45,
+    "desc": "EPS -2.4%/yr (Q1 like-for-like sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.81,
+    "pe": 19.6,
+    "price": 55,
+    "desc": "EPS -2.4%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.97,
+    "pe": 23.1,
+    "price": 184,
+    "desc": "EPS +64.3%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.87,
+   "epp_gap_pct": 6.8,
+   "adj_gap": 0.18,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 13.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.02,
+   "epp_gap_pct": 6.8,
+   "adj_gap": 0.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 13.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 48.44,
+   "epp_gap_pct": 6.8,
+   "adj_gap": -0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 13.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.27,
+   "epp_gap_pct": 6.8,
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 13.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 4.74,
+   "epp_gap_pct": 6.8,
+   "adj_gap": 0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 13.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.87,
+   "epp_gap_pct": 6.8,
+   "adj_gap": 0.48,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 13.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.87,
+   "epp_gap_pct": -12.0,
+   "adj_gap": 0.38,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 13.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.87,
+   "epp_gap_pct": 6.8,
+   "adj_gap": 0.33,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 13.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "SGO (retrospective, 2018-05-25) ✕ AVOID — Ratio B 3.87x (95.5% downside to Bear €2 / +24.7% upside to Bull €55) | Adj composite 2.67 vs market 2.49: gap +0.18 [FAIRLY VALUED] | +7% above the EPP floor €41 (14x FY18E €2.95) | Conservative 2-yr case: +13.1% total (+6.5%/yr) | At 15.0x FY18E the 15% hurdle price €58 sits above the BULL case; sales -1.8% in Q1 2018, forward revenues +1.6% (no FY18 sales guide, Q1 2018 like-for-like sales growth); e-commerce is live and named by the company; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "SG101",
+   "published": "2018-03-20",
+   "filed": "announced available 2018-03-19 18:19 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document de référence 2017 (AMF D.18-0146)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "2017 and 2016 figures, share prices, online trade"
+  },
+  {
+   "id": "SG100",
+   "published": "2018-02-22",
+   "filed": "dated 2018-02-22, announced beforehand for after the close, so used from the next trading day (on no French register; the company's PDF as its shareholder Wendel hosts it)",
+   "title": "Saint-Gobain 2017 results release",
+   "url": "https://www.wendelgroup.com/",
+   "supports": "2017 figures, sales by division, dividend, 2018 objectives"
+  },
+  {
+   "id": "SG49",
+   "published": "2014-03-31",
+   "filed": "announced available 2014-03-31 16:13 Paris time, during the session",
+   "title": "Saint-Gobain document de référence 2013 (AMF D.14-0224)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "ten-year table of consolidated data, share prices, car-glass provision"
+  },
+  {
+   "id": "SG46",
+   "published": "2014-01-10",
+   "filed": "released 2014-01-10 18:12 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2013",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "555,176,790 shares in issue"
+  },
+  {
+   "id": "SG59",
+   "published": "2015-01-12",
+   "filed": "released 2015-01-12 18:47 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2014",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "561,895,566 shares in issue"
+  },
+  {
+   "id": "SG74",
+   "published": "2016-01-08",
+   "filed": "released 2016-01-08 12:06 Paris time, during the session",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2015",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "560,943,439 shares in issue"
+  },
+  {
+   "id": "SG86",
+   "published": "2017-01-05",
+   "filed": "released 2017-01-05 14:22 Paris time, during the session",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2016",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "555,280,358 shares in issue"
+  },
+  {
+   "id": "SG99",
+   "published": "2018-01-09",
+   "filed": "released 2018-01-09 14:46 Paris time, during the session",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2017",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "553,557,091 shares in issue"
+  },
+  {
+   "id": "SG103",
+   "published": "2018-04-26",
+   "filed": "released 2018-04-26 17:39 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2018 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2018 sales, 2018 objectives"
+  },
+  {
+   "id": "SG102",
+   "published": "2018-04-06",
+   "filed": "released 2018-04-06 15:02 Paris time, during the session",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 March 2018",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "553,595,954 shares in issue"
+  },
+  {
+   "id": "SG63",
+   "published": "2015-04-24",
+   "filed": "announced available 2015-04-23 17:54 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document de référence 2014 (AMF D.15-0389)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "2014 and restated 2013 figures, share prices, end of the car-glass case, online trade"
+  },
+  {
+   "id": "SG17",
+   "published": "2010-02-25",
+   "filed": "released 2010-02-25 17:51 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2009 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2009 figures, sales by division, dividend, 2010 objectives"
+  },
+  {
+   "id": "SG98",
+   "published": "2017-11-30",
+   "filed": "released 2017-11-30 17:47 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the cancellation of 2 million shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "553.5 million shares in issue"
+  },
+  {
+   "id": "SG72",
+   "published": "2015-10-29",
+   "filed": "released 2015-10-29 17:49 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the completed sale of Verallia",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the sale to Apollo and BPI France"
+  },
+  {
+   "id": "SG104",
+   "published": "2018-05-11",
+   "filed": "released 2018-05-11 06:47 Paris time, before the open",
+   "title": "Saint-Gobain release on the overall agreement with Sika and the Burkard family",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "end of the Sika case, a 10.75% holding"
+  },
+  {
+   "id": "SG94",
+   "published": "2017-07-27",
+   "filed": "dated 2017-07-27, announced beforehand for after the close, so used from the next trading day (on no French register; the company's PDF as its shareholder Wendel hosts it)",
+   "title": "Saint-Gobain first-half 2017 results release",
+   "url": "https://www.wendelgroup.com/",
+   "supports": "H1 2017 figures, sales by quarter, cost of the cyber-attack, 2017 objectives"
+  },
+  {
+   "id": "W0",
+   "published": "2018-05-25",
+   "title": "Yahoo Finance daily prices, SGO.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SGO.PA/history",
+   "supports": "close €44.11 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

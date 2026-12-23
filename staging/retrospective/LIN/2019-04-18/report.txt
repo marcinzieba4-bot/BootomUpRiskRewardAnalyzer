@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  LIN  ·  Linde plc  ·  $180.40  ·  RETROSPECTIVE as of 2019-04-18
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.82  [OVERVALUED]
+  Point-in-time: 20 sources, latest published 2019-04-18; latest print Q4 2018 (2019-03-18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  North America             $     6.9  $   6.9  $   7.7      +0.0      +0.8
+    +6.6% revenues in 2018
+  Europe                    $     1.7  $   1.7  $   1.9      +0.0      +0.2
+    +2.2% revenues in 2018
+  South America             $     1.5  $   1.5  $   1.6      +0.0      +0.1
+    -8.8% revenues in 2018
+  Asia                      $     2.1  $   2.1  $   2.4      +0.0      +0.3
+    +13.0% revenues in 2018
+  Surface Technologies      $     0.7  $   0.7  $   0.8      +0.0      +0.1
+    +10.5% revenues in 2018
+  Linde AG                  $     3.1  $   3.1  $   3.5      +0.0      +0.4
+    new in 2018 (no prior year)
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    16.0  $  16.0  $  17.9      +0.0      +1.9
+  FY2019E = FY18 $14.90B × (1 + 7.5%: no FY19 sales guide, Q3 2018 growth without currency, applied to the year); split pro rata to 2018 sales by segment
+  Q4 2018 (2019-03-18): sales $5.82B n/r; without currency n/r, return on capital n/r (n/r);
+  operating margin 55.64% (n/r); EPS $6.22 vs n/r (n/r), the figures as reported, with no year-ago quarter on the same basis in the filing
+  Activity: Q4 2018 sales n/r, without currency n/r; as the FY2018 10-K's quarterly data report it: Praxair, with Linde AG from November, the $3,294 million net gain on sale of business and the purchase accounting in; the year-ago quarter there is Praxair alone, so no growth or change is read
+  FY19: no guide yet
+
+  FY2019E EPS check:  $16.0B × 33.9% pre-tax × (1−16.2%) ÷ 0.461B  =  $9.85  (FY2019E: no EPS range for the year yet, FY17's $5.85 stands (FY18 is excluded))
+  FY2021E BEAR check: $16.0B × 33.9% ÷ 0.468B  =  $9.71  (scenario $5.01)
+  FY2021E BULL check: $17.9B × 34.3% ÷ 0.468B  =  $10.99  (scenario $6.67)
+  Every 1pp of pre-tax margin ≈ $0.29 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth ex currency            -3.0%    ≥2.0%    ≥7.0%   ≥14.0%       n/r  ◦ BASE  ██░░
+  EPS growth (reported)              -52.0%  ≥-17.0%   ≥18.0%   ≥26.0%       n/r  ◦ BASE  ██░░
+  Sales growth                       -16.0%   ≥-4.0%    ≥8.0%   ≥17.0%       n/r  ◦ BASE  ██░░
+  Op. margin chg (reported)         -340.0bp  ≥-160.0bp  ≥20.0bp  ≥140.0bp       n/r  ◦ BASE  ██░░
+  After-tax ROC change              -330.0bp  ≥-160.0bp  ≥10.0bp  ≥180.0bp       n/r  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $180 + 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj -0.10  →  Adj composite 1.93  →  Gap -1.82  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 sales n/r, without currency n/r; Q4 ex currency n/r, operating margin 55.64% (n/r)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 30.8x FY19E vs a 19.9x 10-yr ex-FY18 median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY19 sales guide, Q3 2018 sales ex currency +7.5% vs a 6.2% 9-yr median  (+0.13 × 20%  =  +0.026)
+    +  FY18 free cash flow $1.77B (operating cash flow $3.654B less capital spending $1.883B), dividend $3.30 a year, On January 22, 2019 the company's board of directors approved the repurchase of $6.0 billion of its ordinary shares  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth ex currency               n/r     -3.0%     n/r  Volumes fall with industrial output
+  EPS growth (reported)                  n/r    -52.0%     n/r  Volume deleverage outruns cost actions
+  Sales growth                           n/r    -16.0%     n/r  Volumes and a stronger dollar cut sales
+  Op. margin chg (reported)              n/r  -340.0bp     n/r  Deleverage and energy costs hit margins
+  After-tax ROC change                   n/r  -330.0bp     n/r  New plants earn less than planned
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers industrial gases
+
+  Bear composite:  1.00  →  Bear scenario price: ~$102  (model)  /  $89 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: Sales growth ex currency went from +7.5% (Q3 2018) to n/r (Q4 2018);
+  the bear case needs EPS (n/r now) and sales
+  (n/r now) to give way as well. On-site gases are
+  sold under long-term contracts; the bear needs volume to fall in most regions at once.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.85  (FY2019E: no EPS range for the year yet, FY17's $5.85 stands (FY18 is excluded))
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2009 16.4x, 2010 15.6x, 2011 16.4x, 2012 18.3x, 2013 18.2x, 2014 18.9x, 2015 17.1x, 2016 17.5x, 2017 19.8x, 2019 26.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $99/share
+  Current $180 vs Updated EPP $99:  +81%  ⚠ far above floor — large drawdown room
+  Bear $89 vs Updated EPP $99:  -11%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth ex currency                     2.0        n/r   BASE floor (not reported now)
+  EPS growth (reported)                      -17.0        n/r   BASE floor (not reported now)
+  Sales growth                                -4.0        n/r   BASE floor (not reported now)
+  Op. margin chg (reported)                 -160.0        n/r   BASE floor (not reported now)
+  After-tax ROC change                      -160.0        n/r   BASE floor (not reported now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.85 × (1+4.8%)² = $6.42
+  At 19x P/E (conservative):  $122/share
+  + Cumul. dividends (2yr):  +$6.80/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $122  (▼58 from $180)
+  Conservative total return:  -29% over 2yr  = -14%/yr
+
+  4.8% EPS growth is what is left once the premium multiple (30.8x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2021E EPS of $9.14,
+  i.e. 25.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $144.90  –  $185.92  (at 87th pct of range)
+  Annual dividend:      $3.30/share  (yield 1.8%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.80
+  1-sigma range (1yr):  $140  –  $221  ($180 ± 22%)
+  2-sigma range (1yr):  $100  –  $261
+  ────────────────────────────────────────────────────────────
+  Bear $89 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  An industrial gas company with a 0.8 beta: the stock is +23% off its April
+  low while Sales growth ex currency went from +7.5% (Q3 2018) to n/r (Q4 2018).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.01  17.8x  $     89    17.6%      1.2%   +16.4pp  EPS -7.5%/yr (worst year FY09-FY17, capped at 0%); P/E to its 10th pct
+  BASE        6.67  19.9x  $    133    61.5%      4.3%   +57.2pp  EPS +6.8%/yr (Q3 sales ex currency + margin + buyback); P/E at its 10-yr ex-FY18 median
+  BULL        6.67  21.0x  $    140    17.6%     15.0%    +2.6pp  EPS +6.8%/yr (FY09-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.96  22.4x  $    178     3.3%     79.5%   -76.1pp  EPS +16.7%/yr (best 2-yr run FY09-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $128  /  Market EV: $169  /  Current: $180
+  Conservative EV (2yr, ④): $122 + $6.80 divs = $129 total value
+  Downside (→ Bear $89): 50.7%   Upside (→ Bull $140): -22.4%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $180 the market needs $239 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 1.93: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +81%    -1.82  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +81%    -2.00  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +81%    -1.82  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +81%    -1.84  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +81%    -2.00  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +81%    -1.52  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +54%    -1.82  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +81%    -1.82  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2019 print — the next read on sales ex currency (n/r now) and return on capital (n/r now)
+  (2) Margins — operating n/r in Q4 2018 (reported): volume, price against energy costs, productivity
+  (3) The FY19 outlook — none yet
+  (4) A FY19 sales guide — none yet
+  (5) Capital return at 31x — On January 22, 2019 the company's board of directors approved the repurchase of $6.0 billion of its ordinary shares: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $99  |  ADD below ~$113  |  TRIM above $140
+════════════════════════════════════════════════════════════════════════
+

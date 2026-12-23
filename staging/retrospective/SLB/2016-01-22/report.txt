@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  SLB  ·  Schlumberger Limited  ·  $65.20  ·  RETROSPECTIVE as of 2016-01-22
+  Signal: ✕ AVOID   Ratio B: 3.61x   Adj gap: -1.85  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2016-01-22; latest print Q4 2015 (2016-01-22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenues, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2016E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Reservoir Characterizati  $     5.8  $   5.8  $   6.6      +0.0      +0.8
+    -26.4% revenues in FY15
+  Drilling                  $     8.3  $   8.3  $   9.5      +0.0      +1.2
+    -25.2% revenues in FY15
+  Production                $     7.7  $   7.7  $   8.8      +0.0      +1.1
+    -29.4% revenues in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    21.8  $  21.8  $  24.9      +0.0      +3.1
+  FY2016E = FY15 $35.48B × (1 − 38.7%: no Q1 2016 revenue guide, Q4 2015 revenue as reported, applied to the year); split pro rata to FY15 revenue by product group, $M (SL72)
+  Q4 2015 (2016-01-22): total revenue $7.74B -38.7%; Oilfield Services in North America -55%, outside it -30%;
+  Oilfield Services pretax margin 16.63% (-536.8bp); pretax margin 13.35% (-633.0bp); EPS $0.65 vs $1.50, before charges and credits
+  Activity: Oilfield Services revenue $7,744M vs $12,641M (Latin America $1,407M, Europe/CIS/Africa $2,059M, Middle East & Asia $2,248M); Reservoir Characterization $2,154M, Production $2,671M, Drilling $2,953M; charges: before $2,136M of pretax charges (fixed asset impairments, a workforce reduction, inventory write-downs and other items); Q4 2014 before $1,773M of pretax charges (the restructuring of the WesternGeco marine fleet, a currency devaluation loss in Venezuela, a workforce reduction and the impairment of a production management project); with charges and credits $(0.81) vs $0.23; gross margin with any charges 18.75% (-458.7bp); 'As the pending Cameron transaction progresses, pre-close integration plans are substantially complete, and we will be ready to close once all regulatory approvals are received'
+  FY16: no EPS, revenue or margin guide in numbers (BASE takes Q4 2015 revenue growth); the Q4 2015 release's outlook, in words, display only: 'We remain constructive in our view of the market outlook in the medium term, and continue to believe that the underlying balance of supply and demand will tighten, driven by growth in demand, weakening supply as E&P investment cuts take effect, and by the size of the annual supply replacement challenge.'
+
+  FY2016E EPS check:  $21.8B × 15.4% pre-tax × (1−20.2%) ÷ 1.264B  =  $2.12  (FY2016E: no EPS guide in numbers, FY15's $3.37 before charges and credits stands)
+  FY2018E BEAR check: $21.8B × 15.4% ÷ 1.271B  =  $2.10  (scenario $1.23)
+  FY2018E BULL check: $24.9B × 15.8% ÷ 1.271B  =  $2.47  (scenario $3.45)
+  Every 1pp of pre-tax margin ≈ $0.14 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  North America revenue              -80.0%  ≥-30.0%   ≥20.0%   ≥49.0%    -55.0%  ⚠ BEAR  █░░░
+  Revenue outside North America      -57.0%  ≥-22.0%   ≥13.0%   ≥30.0%    -30.0%  ⚠ BEAR  █░░░
+  Revenue growth                     -58.0%  ≥-22.0%   ≥15.0%   ≥34.0%    -38.7%  ⚠ BEAR  █░░░
+  Oilfield Services margin change   -1500.0bp  ≥-620.0bp  ≥260.0bp  ≥530.0bp  -536.8bp  ◦ BASE  ██░░
+  Pretax margin change              -1270.0bp  ≥-500.0bp  ≥270.0bp  ≥640.0bp  -633.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.30 / 4.00
+  Market composite:   3.20 / 4.00  (back-solved from $65 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj +0.00  →  Adj composite 1.35  →  Gap -1.85  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 revenue -27.0%, Reservoir Characterization -26.4%, Drilling -25.2%, Production -29.4%; Q4 Oilfield Services margin 16.63% (-537bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 19.3x FY16E vs a 19.9x 10-yr median (44th percentile of its own range)  (+0.10 × 25%  =  +0.025)
+    -  Growth vs own history: no Q1 2016 revenue guide, Q4 2015 revenue as reported -38.7% vs a 14.1% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Net debt $5.55B at December 31, 2015 (the release's own measure), dividend $2.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  North America revenue               -55.0%    -80.0%  -25.0%  Gas drilling in the US and Canada falls
+  Revenue outside North America       -30.0%    -57.0%  -27.0%  Overseas spending follows oil prices
+  Revenue growth                      -38.7%    -58.0%  -19.3%  Customers cut exploration and drilling
+  Oilfield Services margin change   -536.8bp  -1500.0bp  -963.2bp  Pricing falls faster than costs
+  Pretax margin change              -633.0bp  -1270.0bp  -637.0bp  Seismic and fixed costs weigh as well
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers oilfield services
+
+  Bear composite:  1.00  →  Bear scenario price: ~$25  (model)  /  $19 (defined)
+  Bear probability (proxy model):  68.8%
+
+  KEY TRIGGER: North America revenue went from -47.0% (Q3 2015) to -55.0% (Q4 2015);
+  the bear case needs customers' drilling budgets to fall far enough that revenue outside North
+  America (-30.0% now) and the pretax margin (-633.0bp now) give way. Demand follows
+  the oil and gas industry's expenditures, by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.37  (FY2016E: no EPS guide in numbers, FY15's $3.37 before charges and credits stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2006 17.9x, 2007 13.5x, 2008 8.4x, 2009 12.7x, 2010 18.1x, 2011 16.0x, 2012 14.9x, 2013 14.7x, 2014 14.3x, 2015 20.0x, 2016 18.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $47/share
+  Current $65 vs Updated EPP $47:  +38%  moderate distance to floor
+  Bear $19 vs Updated EPP $47:  -60%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  North America revenue                      -30.0      +25.0   BASE floor (vs -55 now)
+  Revenue outside North America              -22.0       +8.0   BASE floor (vs -30 now)
+  Revenue growth                             -22.0      +16.7   BASE floor (vs -39 now)
+  Oilfield Services margin change           -620.0      -83.2   BASE floor (vs -537 now)
+  Pretax margin change                      -500.0     +133.0   BASE floor (vs -633 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.37 × (1+0.0%)² = $3.37
+  At 19x P/E (conservative):  $64/share
+  + Cumul. dividends (2yr):  +$4.12/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $64  (▼1 from $65)
+  Conservative total return:  +5% over 2yr  = +2%/yr
+
+  At 19.3x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2018E EPS of $3.21,
+  i.e. -2.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $59.60  –  $95.13  (at 16th pct of range)
+  Annual dividend:      $2.00/share  (yield 3.1%)
+  Realized vol (1yr):   26% annualized
+  Beta vs broad market: 0.92
+  1-sigma range (1yr):  $49  –  $82  ($65 ± 26%)
+  2-sigma range (1yr):  $32  –  $99
+  ────────────────────────────────────────────────────────────
+  Bear $19 requires:  ~2.8σ price move  (unusual — requires fundamental break)
+  An oilfield services company with a 0.9 beta: the stock is +7% off its January
+  low while North America revenue went from -47.0% (Q3 2015) to -55.0% (Q4 2015).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.23  15.7x  $     19    68.8%      3.7%   +65.1pp  EPS -39.5%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE        1.25  19.9x  $     25    23.3%     12.9%   +10.3pp  EPS -39.0%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        3.45  22.6x  $     78     6.7%     45.1%   -38.5pp  EPS +1.2%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.99  24.7x  $    123     1.3%     38.2%   -37.0pp  EPS +21.7%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $26  /  Market EV: $86  /  Current: $65
+  Conservative EV (2yr, ④): $64 + $4.12 divs = $68 total value
+  Downside (→ Bear $19): 70.9%   Upside (→ Bull $78): 19.6%   Ratio B 3.61x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $65 the market needs $86 in two years —
+  above the BULL case. That is a market composite of 3.20 against a model
+  read of 1.35: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.61x     +38%    -1.85  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.18x     +38%    -1.62  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)    12.42x     +38%    -2.03  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.05x     +38%    -1.80  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.28x     +38%    -1.90  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.61x     +38%    -1.55  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.61x     +14%    -1.85  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.61x     +38%    -1.68  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2016 results (the next quarterly release) — the next read on North America revenue (-55.0% now); no revenue or EPS guide to read it against
+  (2) Oilfield Services margin — -536.8bp in Q4 2015: pricing and utilization against costs
+  (3) A FY16 guide — none in numbers; the Q4 2015 outlook: 'We remain constructive in our view of the market outlook in the medium term, and continue to believe that the underlying balance of supply and demand will tighten, driven by growth in demand, weakening supply as E&P investment cuts take effect, and by the size of the annual supply replacement challenge'
+  (4) Capital expenditures — 'Capex (excluding multiclient and SPM investments) is expected to be $2.4 billion for 2016. Capex for the full year 2015 was $2.4 billion'
+  (5) Capital return at 19x — a dividend of $2.00 a year; 'During the quarter, Schlumberger repurchased 5.4 million shares of its common stock at an average price of $73.86 per share for a total purchase price of $398 million': management's own read of the multiple
+  ✕ AVOID  |  EPP floor $47  |  ADD below ~$21  |  TRIM above $78
+════════════════════════════════════════════════════════════════════════
+

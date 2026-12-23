@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "FCX",
+ "as_of": "2010-12-03",
+ "computed": "2026-12-22",
+ "data_source": "Yahoo Finance daily closes + dividends (FCX, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2011-06-03",
+   "price": 99.86,
+   "dividends": 3.0,
+   "total_return_pct": -5.6,
+   "benchmark_total_return_pct": 7.1,
+   "excess_pct": -12.7,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2011-12-02",
+   "price": 78.6,
+   "dividends": 4.0,
+   "total_return_pct": -24.2,
+   "benchmark_total_return_pct": 3.6,
+   "excess_pct": -27.8,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2012-12-03",
+   "price": 76.8,
+   "dividends": 6.38,
+   "total_return_pct": -23.7,
+   "benchmark_total_return_pct": 19.4,
+   "excess_pct": -43.1,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2013-12-03",
+   "price": 68.44,
+   "dividends": 11.51,
+   "total_return_pct": -26.6,
+   "benchmark_total_return_pct": 53.4,
+   "excess_pct": -80.0,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2011-01-12",
+   "price": 121.84
+  },
+  "low": {
+   "date": "2011-10-03",
+   "price": 59.74
+  },
+  "max_drawdown_pct": -51.0,
+  "return_to_avg_price_m12_m24_pct": -30.3
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 2,
+   "why": "Freeport: copper/gold miner; copper price",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

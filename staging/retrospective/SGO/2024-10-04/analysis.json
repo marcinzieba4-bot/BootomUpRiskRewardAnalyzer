@@ -1,0 +1,375 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SGO",
+ "company": "Compagnie de Saint-Gobain",
+ "as_of": "2024-10-04",
+ "price_date": "2024-10-04",
+ "price": 81.64,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); building-materials signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "glass, building materials and their distribution, sold mostly to construction and renovation; 'Les résultats du Groupe sont dès lors sensibles aux conditions macro-économiques' (translation: the Group's results are therefore sensitive to macroeconomic conditions, the paragraph tying them to investment in construction; document d'enregistrement universel 2023, risk factors); no disruption theme in the registry is live for a building-materials company on this date (of the live themes, OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document d'enregistrement universel 2023 names the cloud only as a tool of the Group's own information systems; STREAMING is scoped to television networks and pay-TV; ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining; EV is scoped to combustion powertrains, their parts suppliers and fuel retail, and the document d'enregistrement universel 2023 names electric vehicles only as customers for the Group's glazing and materials; CRYPTO is scoped to payments, banks and exchanges; GENAI is scoped to software, IT services, information and search, and the document d'enregistrement universel 2023 names artificial intelligence only as a tool of the Group's own plants and sales teams; GLP1 is scoped to food, drinks and medical devices; the document d'enregistrement universel 2023 no longer names online trade as a threat to building distribution), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "glass, building materials and their distribution, sold mostly to construction and renovation; 'Les résultats du Groupe sont dès lors sensibles aux conditions macro-économiques' (translation: the Group's results are therefore sensitive to macroeconomic conditions, the paragraph tying them to investment in construction; document d'enregistrement universel 2023, risk factors); no disruption theme in the registry is live for a building-materials company on this date (of the live themes, OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document d'enregistrement universel 2023 names the cloud only as a tool of the Group's own information systems; STREAMING is scoped to television networks and pay-TV; ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining; EV is scoped to combustion powertrains, their parts suppliers and fuel retail, and the document d'enregistrement universel 2023 names electric vehicles only as customers for the Group's glazing and materials; CRYPTO is scoped to payments, banks and exchanges; GENAI is scoped to software, IT services, information and search, and the document d'enregistrement universel 2023 names artificial intelligence only as a tool of the Group's own plants and sales teams; GLP1 is scoped to food, drinks and medical devices; the document d'enregistrement universel 2023 no longer names online trade as a threat to building distribution), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; Ratio B 0.97x; +60% to EPP floor; model-vs-market gap -0.65; conservative 2yr -8%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.97,
+  "ratio_b_fmt": "0.97x",
+  "epp": 51.2,
+  "epp_gap_pct": 59.5,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.85,
+  "sca": -0.012,
+  "adj_composite": 1.738,
+  "market_composite": 2.39,
+  "adj_gap": -0.65,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -8.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.93,
+    "pe": 8.1,
+    "price": 32,
+    "desc": "EPS -21.6%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.05,
+    "pe": 11.6,
+    "price": 70,
+    "desc": "EPS -2.7%/yr (Q2 like-for-like sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 8.56,
+    "pe": 15.5,
+    "price": 133,
+    "desc": "EPS +15.6%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 15.0,
+    "pe": 18.7,
+    "price": 280,
+    "desc": "EPS +53.1%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.97,
+   "epp_gap_pct": 59.5,
+   "adj_gap": -0.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -8.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 59.5,
+   "adj_gap": -0.34,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -8.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.09,
+   "epp_gap_pct": 59.5,
+   "adj_gap": -1.09,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.88,
+   "epp_gap_pct": 59.5,
+   "adj_gap": -0.61,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -8.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.07,
+   "epp_gap_pct": 59.5,
+   "adj_gap": -0.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -8.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.97,
+   "epp_gap_pct": 59.5,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -8.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.97,
+   "epp_gap_pct": 16.0,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -8.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.97,
+   "epp_gap_pct": 59.5,
+   "adj_gap": -0.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -8.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "SGO (retrospective, 2024-10-04) ◎ ACCUMULATE — Ratio B 0.97x (60.8% downside to Bear €32 / +62.9% upside to Bull €133) | Adj composite 1.74 vs market 2.39: gap -0.65 [OVERVALUED] | +59% above the EPP floor €51 (8x FY24E €6.40) | Conservative 2-yr case: -8.5% total (-4.2%/yr) | At 12.8x FY24E the 15% hurdle price €108 sits between the BASE and BULL cases; sales -3.5% in Q2 2024, forward revenues -3.9% (no FY24 sales guide, Q2 2024 like-for-like sales growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SG191",
+   "published": "2024-03-13",
+   "filed": "announced available 2024-03-12 18:52 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document d'enregistrement universel 2023 (AMF D.24-0100)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "2023 and 2022 figures, share prices, economic conditions, electric vehicles"
+  },
+  {
+   "id": "SG190",
+   "published": "2024-02-29",
+   "filed": "dated 2024-02-29, announced beforehand for after the close, so used from the next trading day (the English text reached the register at 18:01 that day, the French one in July 2024)",
+   "title": "Saint-Gobain 2023 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2023 figures, sales by segment, dividend, 2024 objective"
+  },
+  {
+   "id": "SG49",
+   "published": "2014-03-31",
+   "filed": "announced available 2014-03-31 16:13 Paris time, during the session",
+   "title": "Saint-Gobain document de référence 2013 (AMF D.14-0224)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "ten-year table of consolidated data, share prices, car-glass provision"
+  },
+  {
+   "id": "SG46",
+   "published": "2014-01-10",
+   "filed": "released 2014-01-10 18:12 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2013",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "555,176,790 shares in issue"
+  },
+  {
+   "id": "SG59",
+   "published": "2015-01-12",
+   "filed": "released 2015-01-12 18:47 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2014",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "561,895,566 shares in issue"
+  },
+  {
+   "id": "SG74",
+   "published": "2016-01-08",
+   "filed": "released 2016-01-08 12:06 Paris time, during the session",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2015",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "560,943,439 shares in issue"
+  },
+  {
+   "id": "SG86",
+   "published": "2017-01-05",
+   "filed": "released 2017-01-05 14:22 Paris time, during the session",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2016",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "555,280,358 shares in issue"
+  },
+  {
+   "id": "SG99",
+   "published": "2018-01-09",
+   "filed": "released 2018-01-09 14:46 Paris time, during the session",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2017",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "553,557,091 shares in issue"
+  },
+  {
+   "id": "SG111",
+   "published": "2019-01-07",
+   "filed": "released 2019-01-07 21:18 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2018",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "546,585,004 shares in issue"
+  },
+  {
+   "id": "SG125",
+   "published": "2020-01-07",
+   "filed": "released 2020-01-07 18:06 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2019",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "544,683,451 shares in issue"
+  },
+  {
+   "id": "SG142",
+   "published": "2021-01-07",
+   "filed": "released 2021-01-07 18:02 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2020",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "532,683,713 shares in issue"
+  },
+  {
+   "id": "SG158",
+   "published": "2022-01-06",
+   "filed": "released 2022-01-06 17:41 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2021",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "524,017,595 shares in issue"
+  },
+  {
+   "id": "SG173",
+   "published": "2023-02-06",
+   "filed": "released 2023-02-06 23:17 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 January 2023",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "515,781,821 shares in issue"
+  },
+  {
+   "id": "SG187",
+   "published": "2024-01-05",
+   "filed": "released 2024-01-05 18:44 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 December 2023",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "506,438,012 shares in issue"
+  },
+  {
+   "id": "SG194",
+   "published": "2024-04-25",
+   "filed": "released 2024-04-25 17:57 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain first-quarter 2024 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2024 sales, 2024 objective"
+  },
+  {
+   "id": "SG193",
+   "published": "2024-04-05",
+   "filed": "released 2024-04-05 18:12 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain notice of capital and voting rights at 31 March 2024",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "506,453,012 shares in issue"
+  },
+  {
+   "id": "SG199",
+   "published": "2024-07-25",
+   "filed": "dated 2024-07-25, announced beforehand for after the close, so used from the next trading day (deposited on the register the morning after; the half-year report was there that evening)",
+   "title": "Saint-Gobain first-half 2024 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2024 figures, sales by quarter, 2024 objective"
+  },
+  {
+   "id": "SG197",
+   "published": "2024-07-08",
+   "filed": "released 2024-07-08 08:26 Paris time, before the open",
+   "title": "Saint-Gobain notice of capital and voting rights at 30 June 2024",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "504,005,802 shares in issue"
+  },
+  {
+   "id": "SG63",
+   "published": "2015-04-24",
+   "filed": "announced available 2015-04-23 17:54 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain document de référence 2014 (AMF D.15-0389)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "2014 and restated 2013 figures, share prices, end of the car-glass case, online trade"
+  },
+  {
+   "id": "SG17",
+   "published": "2010-02-25",
+   "filed": "released 2010-02-25 17:51 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain 2009 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2009 figures, sales by division, dividend, 2010 objectives"
+  },
+  {
+   "id": "SG185",
+   "published": "2023-10-10",
+   "filed": "released 2023-10-10 18:01 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the cancellation of 7.6 million shares",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "506 million shares in issue"
+  },
+  {
+   "id": "SG72",
+   "published": "2015-10-29",
+   "filed": "released 2015-10-29 17:49 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the completed sale of Verallia",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the sale to Apollo and BPI France"
+  },
+  {
+   "id": "SG132",
+   "published": "2020-05-27",
+   "filed": "released 2020-05-27 08:00 Paris time, before the open (on no French register; as London's regulated news service carries it)",
+   "title": "Saint-Gobain release on the completed sale of its Sika shares",
+   "url": "https://www.investegate.co.uk/",
+   "supports": "the sale of the 10.75% holding"
+  },
+  {
+   "id": "SG94",
+   "published": "2017-07-27",
+   "filed": "dated 2017-07-27, announced beforehand for after the close, so used from the next trading day (on no French register; the company's PDF as its shareholder Wendel hosts it)",
+   "title": "Saint-Gobain first-half 2017 results release",
+   "url": "https://www.wendelgroup.com/",
+   "supports": "H1 2017 figures, sales by quarter, cost of the cyber-attack, 2017 objectives"
+  },
+  {
+   "id": "SG200",
+   "published": "2024-08-15",
+   "filed": "released 2024-08-15 19:00 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the agreement to acquire OVNIVER Group",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "terms of the purchase"
+  },
+  {
+   "id": "SG126",
+   "published": "2020-01-23",
+   "filed": "released 2020-01-23 20:26 Paris time, after the close, so used from the next trading day",
+   "title": "Saint-Gobain release on the Chapter 11 filing of DBMP LLC",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the U.S. asbestos liabilities"
+  },
+  {
+   "id": "W0",
+   "published": "2024-10-04",
+   "title": "Yahoo Finance daily prices, SGO.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SGO.PA/history",
+   "supports": "close €81.64 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

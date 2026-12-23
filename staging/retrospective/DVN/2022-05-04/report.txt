@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  DVN  ·  Devon Energy Corporation  ·  $67.74  ·  RETROSPECTIVE as of 2022-05-04
+  Signal: ◉ BUY   Ratio B: 0.58x   Adj gap: +1.02  [UNDERVALUED]
+  Point-in-time: 20 sources, latest published 2022-05-04; latest print Q1 2022 (May 2)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2022E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Oil                           $ 13.01  $13.01  $13.75    +0.00    +0.74
+    +244.0% revenue in FY21
+  Gas                           $  2.05  $ 2.05  $ 2.17    +0.00    +0.12
+    +238.7% revenue in FY21
+  Natural gas liquids           $  2.66  $ 2.66  $ 2.81    +0.00    +0.15
+    +327.2% revenue in FY21
+  Marketing, midstream and der  $  4.98  $ 4.98  $ 5.26    +0.00    +0.28
+    +25.4% revenue in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 22.70  $22.70  $23.99    +0.00    +1.29
+  FY2022E = FY21 $12.206B × (1 + 86.0%: the Q1 2022 revenue growth (no revenue guide), YoY, applied to the year (no FY22 revenue guide)); split pro rata to FY21 revenues by product (FY2021 10-K)
+  Q1 2022 (May 2): revenue $3.812B +86.0% YoY; production +15.2%; lease operating expense $4.33 a Boe (-2.3%);
+  pre-tax margin 33.11% (+3466.7bp); EPS $1.48 vs $0.32 (+362.5%)
+  Revenue: revenues $3,812M vs $2,050M a year earlier, with oil and gas derivatives of $(683)M vs $(528)M in them; production 51.8 MMBoe vs 44.9 (575 vs 499 MBoe a day); lease operating expenses $224M, $4.33 a Boe vs $4.43; GAAP diluted EPS from continuing operations $1.48 vs $0.32; diluted shares 665M; shown only: the company's figure without the items it says analysts exclude, $1.88 per diluted share for the quarter
+  FY22 forecast (Q1 2022 release's guidance table, MBoe a day, low and high for the second quarter and for the full year, 2022-05-03, display only): 'Total oil equivalent (MBoe/d) | 585 | 604 | 570 | 600' — a volume forecast, no input of method r2 (the XOM production rule); BASE takes Q1 2022 revenue growth; asset sales and deals (2021-05-05, text only): completed on January 7, 2021: the all-stock merger with WPX Energy, in the figures and the share count from that day
+
+  FY2022E EPS check:  $22.700B × 23.7% pre-tax × (1−2.2%) ÷ 0.665B  =  $7.92  (FY2022E: no EPS guide in numbers, FY21's $4.19 (GAAP) stands)
+  FY2024E BEAR check: $22.700B × 23.7% ÷ 0.740B  =  $7.12  (scenario $4.19)
+  FY2024E BULL check: $23.990B × 24.1% ÷ 0.740B  =  $7.65  (scenario $13.65)
+  Every 1pp of pre-tax margin ≈ $0.334 EPS ≈ $2.37/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil-equivalent production             -34.0%    ≥-9.0%    ≥15.0%    ≥49.0%    +15.2%  ▲ BULL  ███░
+  Lease operating expense per Boe       +27.0%    ≤17.0%     ≤8.0%   ≤-14.0%     -2.3%  ▲ BULL  ███░
+  Revenue growth                        -81.0%   ≥-30.0%    ≥21.0%   ≥127.0%    +86.0%  ▲ BULL  ███░
+  EPS growth                             -4.0%     ≥2.0%     ≥7.0%    ≥42.0%   +362.5%  ★ XBULL  ████
+  Pre-tax margin change               -12430.0bp  ≥-6200.0bp   ≥30.0bp  ≥6360.0bp  +3466.7bp  ▲ BULL  ███░
+  Energy transition: oil, gas demand    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.00 / 4.00
+  Market composite:   1.88 / 4.00  (back-solved from $67.74 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 2.90  →  Gap +1.02  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 production 209 MMBoe (+71.3%), lease operating expense $4.12 a Boe (+18.1%) (FY2021 10-K); Q1 $4.33 (-2.3% YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 16.2x FY22E vs a 7.1x 1.3-yr ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q1 2022 revenue growth (no revenue guide) +86% vs a -1.6% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and short-term investments $2.459B, total debt $6.471B (Q1 2022), FY21 free cash flow $2.910B (operating cash flow $4,899M less capital expenditures $1,989M (FY2021 10-K)), dividend $0.64 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Oil-equivalent production             +15.2%    -34.0%  -49.2%  Decline rates, asset sales, curtailments
+  Lease operating expense per Boe        -2.3%    +27.0%  +29.3%  Field services, power and currency
+  Revenue growth                        +86.0%    -81.0%  -167.0%  Oil and gas prices fall
+  EPS growth                           +362.5%     -4.0%  -366.5%  Write-downs and costs outrun prices
+  Pre-tax margin change               +3466.7bp  -12430.0bp  -15896.7bp  Costs and write-downs outrun prices
+  Energy transition: oil, gas demand    +2.0/4    +1.0/4  -1.0/4  Climate rules raise costs and cut demand
+
+  Bear composite:  1.00  →  Bear scenario price: ~$46.16  (model)  /  $20.95 (defined)
+  Bear probability (proxy model):  4.6%
+
+  KEY TRIGGER: production went from +83.5% (Q4 2021) to +15.2% YoY (Q1 2022), revenue +86.0%;
+  the bear case needs unit costs (-2.3% a Boe now) rising faster than oil and gas
+  prices, with the pre-tax margin (+3466.7bp now) giving way. An oil and gas producer's downturn shows up in commodity prices
+  first; the bear needs prices to stop covering costs, debt and drilling.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.19  (FY2022E: no EPS guide in numbers, FY21's $4.19 (GAAP) stands)
+  Min viable P/E at panic:          7x  [median of calendar-year P/E lows: 2021 3.8x, 2022 10.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $29.33/share
+  Current $67.74 vs Updated EPP $29.33:  +131%  ⚠ far above floor — large drawdown room
+  Bear $20.95 vs Updated EPP $29.33:  -29%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Oil-equivalent production                     -9.0      -24.2   BASE floor (vs +15 now)
+  Lease operating expense per Boe               17.0      +19.3   BASE floor (vs -2 now)
+  Revenue growth                               -30.0     -116.0   BASE floor (vs +86 now)
+  EPS growth                                     2.0     -360.5   BASE floor (vs +362 now)
+  Pre-tax margin change                      -6200.0    -9666.7   BASE floor (vs +3467 now)
+  Energy transition: oil, gas demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.19 × (1+78.5%)² = $13.35
+  At 7x P/E (conservative):  $93.46/share
+  + Cumul. dividends (2yr):  +$1.32/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $93.46  (▲25.72 from $67.74)
+  Conservative total return:  +40% over 2yr  = +20%/yr
+
+  78.5% EPS growth is what is left once the premium multiple (16.2x)
+  mean-reverts to 7x. Breakeven at 7x needs FY2024E EPS of $9.49,
+  i.e. 50.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $23.67  –  $67.91  (at 100th pct of range)
+  Annual dividend:      $0.64/share  (yield 0.9%)
+  Realized vol:         51% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.13
+  1-sigma range (1yr):  $33.46  –  $102.02  ($67.74 ± 51%)
+  2-sigma range (1yr):  $-0.81  –  $136.29
+  ────────────────────────────────────────────────────────────
+  Bear $20.95 requires:  ~1.4σ price move  (within normal vol range)
+  An oil and gas producer whose revenue follows prices: the stock is +174% off its May
+  low (52 weeks) while production went from +83.5% (Q4 2021) to +15.2% YoY (Q1 2022), revenue +86.0%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        4.19    5.0x  $  20.95     4.6%     24.2%   -19.6pp  Flat EPS (no EPS change in FY21-FY21 to measure: the 0% cap); P/E to its 10th pct
+  BASE       13.65    7.1x  $  96.91    15.9%     56.6%   -40.7pp  EPS +80.5%/yr (Q1 revenue YoY + margin + buyback); P/E at its 1.3-yr ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 median
+  BULL       13.65   10.9x  $ 148.78    55.5%     16.2%   +39.3pp  EPS +80.5%/yr (no FY21-FY21 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL      13.65   14.0x  $ 191.10    24.1%      3.1%   +21.0pp  EPS +80.5%/yr (no 2-yr run in FY21-FY21: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $144.92  /  Market EV: $89.84  /  Current: $67.74
+  Conservative EV (2yr, ④): $93.46 + $1.32 divs = $94.77 total value
+  Downside (→ Bear $20.95): 69.1%   Upside (→ Bull $148.78): 119.6%   Ratio B 0.58x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $67.74 the market needs $89.59 in two years —
+  at or below the BASE case. That is a market composite of 1.88 against a model
+  read of 2.90: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.58x    +131%    +1.02  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.35x    +131%    +1.39  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.69x    +131%    +0.39  MODESTLY UNDERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.54x    +131%    +1.07  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.62x    +131%    +0.97  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.58x    +131%    +1.32  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.58x     +62%    +1.12  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.58x    +131%    +1.15  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (early August) — revenue against the Q1 2022 revenue growth (no revenue guide): +86% YoY
+  (2) Unit costs — lease operating expense -2.3% a Boe in Q1 2022: what must hold if prices do not
+  (3) The FY22 forecast — oil, gas and NGL production, not revenue or EPS (Q1 2022 release's guidance table, MBoe a day, low and high for the second quarter and for the full year): prices set revenue
+  (4) Volumes — production +15.2% in Q1 2022 against revenue +86.0%: the gap is oil and gas prices, derivatives and marketing
+  (5) Capital structure at 16x — fixed dividend $0.16 a quarter; 'Devon declared a fixed-plus-variable dividend payout of $1.27 per share payable on Jun. 30, 2022.'; 'As of the end of April, Devon repurchased 19.1 million shares at a total cost of $891 million.'
+  ◉ BUY  |  EPP floor $29.33  |  ADD below ~$82.37  |  TRIM above $148.78
+════════════════════════════════════════════════════════════════════════
+

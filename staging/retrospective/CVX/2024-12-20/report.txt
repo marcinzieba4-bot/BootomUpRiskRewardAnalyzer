@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  CVX  ·  Chevron Corporation  ·  $142.85  ·  RETROSPECTIVE as of 2024-12-20
+  Signal: ◎ ACCUMULATE   Ratio B: 0.75x   Adj gap: +2.08  [UNDERVALUED]
+  Point-in-time: 20 sources, latest published 2024-12-20; latest print Q3 2024 (Nov 1)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Upstream                  $    43.8  $  43.8  $  43.3      +0.0      -0.5
+    -27.7% revenues in FY23
+  Downstream                $   144.5  $ 144.5  $ 142.8      +0.0      -1.7
+    -12.3% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   188.3  $ 188.3  $ 186.1      +0.0      -2.2
+  FY2024E = FY23 $200.95B × (1 − 6.3%: no Q4 2024 revenue guide, Q3 2024 revenue as reported, applied to the year (no FY24 revenue guide)); split pro rata to FY23 segment sales and other operating revenues, after intersegment eliminations (FY2023 10-K; all other not shown)
+  Q3 2024 (Nov 1): total revenues $50.67B -6.3%; oil-equivalent production +6.9%; product sales +3.1%;
+  refinery input +0.4%; pre-tax margin 12.81% (-335.1bp); EPS $2.48 vs $3.48
+  Volumes: oil-equivalent production +6.9% ('Worldwide net oil-equivalent production was up 7 percent from a year ago primarily due to record production in the Permian Basin and the acquisition of PDC Energy, Inc. (PDC).'); refined product sales +3.1%; refinery crude input +0.4%; revenue -6.3% as reported (total revenues and other income $50,669M vs $54,080M); The release's earnings per share excluding special items and foreign currency effects: $2.51 vs $3.05 for the quarter (shown only).
+  FY24: no earnings, revenue or margin guide in numbers (BASE takes Q3 2024 revenue growth); production outlook (FY2023 10-K): 'The company estimates its average worldwide oil-equivalent production in 2024 to increase four to seven percent over 2023, assuming a Brent crude oil price of $80 per barrel and including expected asset sales.' (a growth range, against 2023's 3,120 thousand barrels a day; display only: method r2 has no volume input)
+
+  FY2024E EPS check:  $188.3B × 14.7% pre-tax × (1−27.6%) ÷ 1.807B  =  $11.10  (FY2024E: no EPS guide in numbers, FY23's $13.13 stands)
+  FY2026E BEAR check: $188.3B × 14.7% ÷ 1.803B  =  $11.12  (scenario $0.00)
+  FY2026E BULL check: $186.1B × 15.1% ÷ 1.803B  =  $11.29  (scenario $13.91)
+  Every 1pp of pre-tax margin ≈ $0.75 EPS ≈ $11/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil-equivalent production           -8.0%   ≥-5.0%   ≥-2.0%    ≥6.0%     +6.9%  ★ XBULL  ████
+  Refined product sales              -16.0%   ≥-9.0%   ≥-1.0%    ≥7.0%     +3.1%  ▲ BULL  ███░
+  Revenue growth                     -74.0%  ≥-28.0%   ≥17.0%   ≥39.0%     -6.3%  ◦ BASE  ██░░
+  Refinery crude input               -15.0%   ≥-9.0%   ≥-2.0%    ≥6.0%     +0.4%  ▲ BULL  ███░
+  Pre-tax margin change             -1270.0bp  ≥-510.0bp  ≥250.0bp  ≥630.0bp  -335.1bp  ◦ BASE  ██░░
+  Energy transition: net effect on hydrocarbon demand   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.75 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $143 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 3.30  →  Gap +2.08  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenue -18.4%, oil-equivalent production +4.0% (3,120 thousand barrels a day vs 2,999, FY2023 10-K); Q3 pre-tax margin 12.81% (-335bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 10.9x FY24E vs a 14.9x 10-yr ex-FY16 median (12th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no Q4 2024 revenue guide, Q3 2024 revenue as reported -6.3% vs a -11.9% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $4.70B, FY23 free cash flow $19.78B, dividend $6.52 a year, $14,678M of net purchases of treasury shares and $11,336M of dividends paid in FY23  (+0.30 × 15%  =  +0.045)
+    +  Lower-carbon businesses (FY2023 10-K): 'a majority interest in ACES Delta, LLC'  (+0.20 × 10%  =  +0.020)
+    -  Greenhouse-gas rules (FY2023 10-K): 'reduce demand for hydrocarbons and the company’s hydrocarbon-based products'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Oil-equivalent production            +6.9%     -8.0%  -14.9%  Field decline and entitlements outrun…
+  Refined product sales                +3.1%    -16.0%  -19.1%  Fuel demand falls with the economy
+  Revenue growth                       -6.3%    -74.0%  -67.7%  Crude, gas and product prices fall to…
+  Refinery crude input                 +0.4%    -15.0%  -15.4%  Weak refining margins or outages cut …
+  Pre-tax margin change             -335.1bp  -1270.0bp  -934.9bp  Costs stay up while prices and margin…
+  Energy transition: net effect on hydrocarbon demand    +2.0/4    +1.0/4  -1.0/4  Greenhouse-gas rules cut hydrocarbon …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$24,639  (model)  /  $0 (defined)
+  Bear probability (proxy model):  5.3%
+
+  KEY TRIGGER: oil-equivalent production went from +11.3% (Q2 2024) to +6.9% (Q3 2024);
+  the bear case needs a commodity-price fall that the pre-tax margin (-335.1bp now)
+  and product sales (+3.1% now) no longer absorb. Prices drive earnings, by the company's own account; the bear needs crude oil
+  and gas realizations to fall, not only volumes.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $13.13  (FY2024E: no EPS guide in numbers, FY23's $13.13 stands)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2014 11.0x, 2015 28.6x, 2017 21.2x, 2018 12.5x, 2019 17.3x, 2020 602.4x, 2021 10.4x, 2022 6.3x, 2023 10.8x, 2024 10.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $144/share
+  Current $143 vs Updated EPP $144:  -1%  ✓ BELOW panic floor — deep-value zone
+  Bear $0 vs Updated EPP $144:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Oil-equivalent production                   -5.0      -11.9   BASE floor (vs +7 now)
+  Refined product sales                       -9.0      -12.1   BASE floor (vs +3 now)
+  Revenue growth                             -28.0      -21.7   BASE floor (vs -6 now)
+  Refinery crude input                        -9.0       -9.4   BASE floor (vs +0 now)
+  Pre-tax margin change                     -510.0     -174.9   BASE floor (vs -335 now)
+  Energy transition: net effect on hydrocarbon demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $13.13 × (1+0.0%)² = $13.13
+  At 14x P/E (conservative):  $184/share
+  + Cumul. dividends (2yr):  +$13.43/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $184  (▲41 from $143)
+  Conservative total return:  +38% over 2yr  = +19%/yr
+
+  At 10.9x the multiple is already near its 14x median, so the conservative
+  case is a growth question: breakeven at 14x needs FY2026E EPS of $9.24,
+  i.e. -16.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $135.37  –  $167.11  (at 24th pct of range)
+  Annual dividend:      $6.52/share  (yield 4.6%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 0.41
+  1-sigma range (1yr):  $115  –  $170  ($143 ± 19%)
+  2-sigma range (1yr):  $88  –  $198
+  ────────────────────────────────────────────────────────────
+  Bear $0 requires:  ~5.2σ price move  (unusual — requires fundamental break)
+  An integrated oil and gas company with a 0.4 beta: the stock is +4% off its September
+  low while oil-equivalent production went from +11.3% (Q2 2024) to +6.9% (Q3 2024).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.00   9.5x  $      0     5.3%     72.2%   -67.0pp  EPS -98.6%/yr (worst year FY14-FY23 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE       11.55  14.9x  $    172    18.4%     20.7%    -2.3pp  EPS -6.2%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median
+  BULL       13.91  24.0x  $    334    64.2%      5.9%   +58.3pp  EPS +2.9%/yr (FY14-FY23 ex-FY16 CAGR); P/E holds its 75th pct
+  XBULL     2747.09  798.9x  $2,194,650    12.1%      1.1%   +11.0pp  EPS +1346.5%/yr (best 2-yr run FY14-FY23 ex-FY16); P/E at its 90th pct
+
+  Proxy EV (2yr): $266,394  /  Market EV: $24,639  /  Current: $143
+  Conservative EV (2yr, ④): $184 + $13.43 divs = $197 total value
+  Downside (→ Bear $0): 100.0%   Upside (→ Bull $334): 133.8%   Ratio B 0.75x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $143 the market needs $189 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.22 against a model
+  read of 3.30: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.75x      -1%    +2.08  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.01x      -1%    +2.08  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.23x      -1%    +2.08  UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.71x      -1%    +2.08  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.79x      -1%    +2.08  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.75x      -1%    +2.38  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.75x     -22%    +2.08  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.75x      -1%    +2.08  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2024 print (late January or early February) — the next read on oil-equivalent production (+6.9% now); no guide to read it against
+  (2) Pre-tax margin — -335.1bp in Q3 2024: realizations against costs, and refining margins
+  (3) The FY24 production outlook — 'The company estimates its average worldwide oil-equivalent production in 2024 to increase four to seven percent over 2023, assuming a Brent crude oil price of $80 per barrel and including expected asset sales.' (FY2023 10-K; display only): no earnings or revenue guide
+  (4) Capital expenditures — $4,055M vs $4,673M in Q3 2024: the projects the volumes need
+  (5) Capital return at 11x — 'share repurchases of $4.7 billion and dividends of $2.9 billion' (Q3 2024 release): management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $144  |  ADD below ~$146  |  TRIM above $334
+════════════════════════════════════════════════════════════════════════
+

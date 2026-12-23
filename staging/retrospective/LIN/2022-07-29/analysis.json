@@ -1,0 +1,318 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "LIN",
+ "company": "Linde plc",
+ "as_of": "2022-07-29",
+ "price_date": "2022-07-29",
+ "price": 302.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); industrial gas signals with Praxair's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Linde is the largest industrial gas company worldwide and is a major technological innovator in the industrial gases industry.' The 10-K's risk factors: 'many of Linde’s customers are in businesses that are cyclical in nature, such as the chemicals, metals and energy industries.' It calls its customers' businesses cyclical, not its own; no disruption theme in the registry is live for an industrial gas company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names industrial gases), so the watch list is empty; the FY2021 10-K (PX125) never uses the word 'cloud'; ECOMMERCE is out of scope: the FY2021 10-K names no e-commerce, and Linde serves 'a diverse group of industries'; STREAMING is out of scope: the FY2021 10-K names no streaming or television; ENERGY_TRANSITION is read as out of scope: Linde supplies refiners and energy producers and the FY2021 10-K names no reserves or refinery of its own; it describes the 'application of hydrogen which supports the transition to clean energy' and reads climate rules as a cost: 'such regulations are expected to raise the cost of energy, which is a significant cost for Linde'; EV is out of scope: the FY2021 10-K names no electric vehicle and no automotive business; CRYPTO is out of scope: the FY2021 10-K names no crypto asset, and Linde runs no payments network, bank or exchange",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Linde is the largest industrial gas company worldwide and is a major technological innovator in the industrial gases industry.' The 10-K's risk factors: 'many of Linde’s customers are in businesses that are cyclical in nature, such as the chemicals, metals and energy industries.' It calls its customers' businesses cyclical, not its own; no disruption theme in the registry is live for an industrial gas company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names industrial gases), so the watch list is empty; the FY2021 10-K (PX125) never uses the word 'cloud'; ECOMMERCE is out of scope: the FY2021 10-K names no e-commerce, and Linde serves 'a diverse group of industries'; STREAMING is out of scope: the FY2021 10-K names no streaming or television; ENERGY_TRANSITION is read as out of scope: Linde supplies refiners and energy producers and the FY2021 10-K names no reserves or refinery of its own; it describes the 'application of hydrogen which supports the transition to clean energy' and reads climate rules as a cost: 'such regulations are expected to raise the cost of energy, which is a significant cost for Linde'; EV is out of scope: the FY2021 10-K names no electric vehicle and no automotive business; CRYPTO is out of scope: the FY2021 10-K names no crypto asset, and Linde runs no payments network, bank or exchange. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.43x; +117% to EPP floor; model-vs-market gap -0.72; conservative 2yr -37%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.43,
+  "ratio_b_fmt": "2.43x",
+  "epp": 139.08,
+  "epp_gap_pct": 117.1,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.35,
+  "sca": 0.13,
+  "adj_composite": 2.28,
+  "market_composite": 3.0,
+  "adj_gap": -0.72,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -36.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 6.26,
+    "pe": 19.1,
+    "price": 120,
+    "desc": "EPS -7.5%/yr (worst year FY12-FY21 ex-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.95,
+    "pe": 21.8,
+    "price": 195,
+    "desc": "EPS +10.6%/yr (Q2 sales ex currency + margin + buyback); P/E at its 10-yr ex-FY18 median"
+   },
+   "BULL": {
+    "eps": 8.95,
+    "pe": 42.1,
+    "price": 377,
+    "desc": "EPS +10.6%/yr (FY12-FY21 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 13.4,
+    "pe": 47.9,
+    "price": 642,
+    "desc": "EPS +35.3%/yr (best 2-yr run FY12-FY21 ex-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.43,
+   "epp_gap_pct": 117.1,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -36.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.38,
+   "epp_gap_pct": 117.1,
+   "adj_gap": -0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -36.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 117.1,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -36.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.08,
+   "epp_gap_pct": 117.1,
+   "adj_gap": -0.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -36.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.91,
+   "epp_gap_pct": 117.1,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -36.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.43,
+   "epp_gap_pct": 117.1,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -36.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.43,
+   "epp_gap_pct": 87.5,
+   "adj_gap": -0.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -36.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.43,
+   "epp_gap_pct": 117.1,
+   "adj_gap": -0.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -36.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "LIN (retrospective, 2022-07-29) ✕ AVOID — Ratio B 2.43x (60.3% downside to Bear $120 / +24.8% upside to Bull $377) | Adj composite 2.28 vs market 3.00: gap -0.72 [OVERVALUED] | +117% above the EPP floor $139 (19x FY22E $7.32) | Conservative 2-yr case: -36.8% total (-18.4%/yr) | At 41.3x FY22E the 15% hurdle price $399 sits above the BULL case; sales ex currency +16.5% and EPS -53.8% (reported) in Q2 2022, forward revenues +16.5% (no FY22 sales guide, Q2 2022 sales ex currency); no theme in the registry is live for an industrial gas company on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV, CRYPTO are scoped to other industries).",
+ "sources": [
+  {
+   "id": "PX125",
+   "published": "2022-02-28",
+   "filed": "accepted 2022-02-28 14:42 ET, during the session",
+   "title": "Linde plc FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828022004180/0001628280-22-004180.txt",
+   "supports": "history vintage FY2021"
+  },
+  {
+   "id": "PX45",
+   "published": "2013-01-23",
+   "filed": "accepted 2013-01-23 06:47 ET, before the open",
+   "title": "Praxair Q4 2012 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000115752313000219/0001157523-13-000219.txt",
+   "supports": "the Q4 2012 print: the statement of income, the company's adjusted figures, the return on capital by quarter, the outlook"
+  },
+  {
+   "id": "PX53",
+   "published": "2014-01-29",
+   "filed": "accepted 2014-01-29 07:00 ET, before the open",
+   "title": "Praxair Q4 2013 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000115752314000254/0001157523-14-000254.txt",
+   "supports": "the Q4 2013 print: the statement of income, the company's adjusted figures, the return on capital by quarter, the outlook; exhibit 99.2 of the same 8-K: the dividend declared"
+  },
+  {
+   "id": "PX61",
+   "published": "2015-01-28",
+   "filed": "accepted 2015-01-28 06:24 ET, before the open",
+   "title": "Praxair Q4 2014 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000115752315000224/0001157523-15-000224.txt",
+   "supports": "the Q4 2014 print: the statement of income, the company's adjusted figures, the return on capital by quarter, the outlook"
+  },
+  {
+   "id": "PX69",
+   "published": "2016-01-29",
+   "filed": "accepted 2016-01-29 06:40 ET, before the open",
+   "title": "Praxair Q4 2015 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000115752316004356/0001157523-16-004356.txt",
+   "supports": "the Q4 2015 print: the statement of income, the company's adjusted figures, the return on capital by quarter, the outlook"
+  },
+  {
+   "id": "PX78",
+   "published": "2017-01-26",
+   "filed": "accepted 2017-01-26 10:41 ET, during the session",
+   "title": "Praxair Q4 2016 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000115752317000180/0001157523-17-000180.txt",
+   "supports": "the Q4 2016 print: the statement of income, the company's adjusted figures, the return on capital by quarter, the outlook"
+  },
+  {
+   "id": "PX79",
+   "published": "2017-03-01",
+   "filed": "accepted 2017-03-01 11:54 ET, during the session",
+   "title": "Praxair, Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000088490517000007/0000884905-17-000007.txt",
+   "supports": "history vintage FY2016"
+  },
+  {
+   "id": "PX88",
+   "published": "2018-01-25",
+   "filed": "accepted 2018-01-25 06:30 ET, before the open",
+   "title": "Praxair Q4 2017 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000115752318000107/0001157523-18-000107.txt",
+   "supports": "the Q4 2017 print: the statement of income, the reconciliations"
+  },
+  {
+   "id": "PX91",
+   "published": "2018-02-28",
+   "filed": "accepted 2018-02-28 13:17 ET, during the session",
+   "title": "Praxair, Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000088490518000014/0000884905-18-000014.txt",
+   "supports": "history vintage FY2017"
+  },
+  {
+   "id": "PX102",
+   "published": "2019-03-18",
+   "filed": "accepted 2019-03-18 12:53 ET, during the session",
+   "title": "Linde plc FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828019003050/0001628280-19-003050.txt",
+   "supports": "history vintage FY2018; the fourth quarter of 2018, which no release prints"
+  },
+  {
+   "id": "PX109",
+   "published": "2020-03-02",
+   "filed": "accepted 2020-03-02 15:19 ET, during the session",
+   "title": "Linde plc FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000170792520000015/0001707925-20-000015.txt",
+   "supports": "history vintage FY2019"
+  },
+  {
+   "id": "PX117",
+   "published": "2021-03-01",
+   "filed": "accepted 2021-03-01 13:29 ET, during the session",
+   "title": "Linde plc FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828021003574/0001628280-21-003574.txt",
+   "supports": "history vintage FY2020"
+  },
+  {
+   "id": "PX124",
+   "published": "2022-02-10",
+   "filed": "accepted 2022-02-10 08:07 ET, before the open",
+   "title": "Linde plc Q4 2021 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495422001380/0001654954-22-001380.txt",
+   "supports": "the Q4 2021 print: the statement of income, the return on capital"
+  },
+  {
+   "id": "PX126",
+   "published": "2022-04-28",
+   "filed": "accepted 2022-04-28 07:18 ET, before the open",
+   "title": "Linde plc Q1 2022 earnings release (8-K Item 2.02, exhibit 95.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495422005503/0001654954-22-005503.txt",
+   "supports": "the Q1 2022 print: the statement of income, the return on capital"
+  },
+  {
+   "id": "PX128",
+   "published": "2022-07-28",
+   "filed": "accepted 2022-07-28 06:34 ET, before the open",
+   "title": "Linde plc Q2 2022 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000165495422010130/0001654954-22-010130.txt",
+   "supports": "the Q2 2022 print: the statement of income, the return on capital"
+  },
+  {
+   "id": "PX127",
+   "published": "2022-05-03",
+   "filed": "accepted 2022-05-02 16:09 ET, after the close: counts from 2022-05-03",
+   "title": "Linde plc Q1 2022 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828022011722/0001628280-22-011722.txt",
+   "supports": "the currency effect on the quarter's sales, in whole percent"
+  },
+  {
+   "id": "PX129",
+   "published": "2022-07-28",
+   "filed": "accepted 2022-07-28 14:19 ET, during the session",
+   "title": "Linde plc Q2 2022 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828022019683/0001628280-22-019683.txt",
+   "supports": "the currency effect on the quarter's sales, in whole percent"
+  },
+  {
+   "id": "PX10",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 16:08 ET, after the close: counts from 2007-03-01",
+   "title": "Praxair, Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/884905/000119312507042590/0001193125-07-042590.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 sales, operating margin and return on capital"
+  },
+  {
+   "id": "PX98",
+   "published": "2018-10-31",
+   "filed": "accepted 2018-10-31 10:10 ET, during the session",
+   "title": "Linde plc 8-K of 2018-10-31 (Items 2.01, 3.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312518313073/0001193125-18-313073.txt",
+   "supports": "the completed combination, the one-for-one exchange, the successor's listing"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-07-29",
+   "title": "Yahoo Finance daily prices, Linde plc ordinary shares (NYSE: LIN) and S&P 500, truncated at AS_OF; before 2018-10-31 Praxair, Inc.'s, exchanged one for one",
+   "url": "https://finance.yahoo.com/quote/LIN/history",
+   "supports": "close $302.00 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY18 P/E distribution from 2012-07-30"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

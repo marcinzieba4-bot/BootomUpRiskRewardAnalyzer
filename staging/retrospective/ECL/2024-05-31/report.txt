@@ -1,0 +1,156 @@
+
+════════════════════════════════════════════════════════════════════════
+  ECL  ·  Ecolab Inc.  ·  $232.20  ·  RETROSPECTIVE as of 2024-05-31
+  Signal: ✕ AVOID   Ratio B: 2.53x   Adj gap: -0.04  [FAIRLY VALUED]
+  Point-in-time: 13 sources, latest published 2024-05-31; latest print Q1 2024 (2024-04-30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Global Industrial         $     8.0  $   8.0  $   8.1      +0.0      +0.1
+    +6.5% revenues in 2023
+  Global Institutional & S  $     5.3  $   5.3  $   5.3      +0.0      +0.0
+    +13.1% revenues in 2023
+  Global Healthcare & Life  $     1.7  $   1.7  $   1.7      +0.0      +0.0
+    +4.8% revenues in 2023
+  Global Pest Elimination   $     1.1  $   1.1  $   1.1      +0.0      +0.0
+    +11.1% revenues in 2023
+  Corporate                 $     0.0  $   0.0  $   0.0      +0.0      +0.0
+    -52.1% revenues in 2023
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    16.1  $  16.1  $  16.2      +0.0      +0.1
+  FY2024E = FY23 $15.32B × (1 + 5.1%: no FY24 sales guide in numbers, Q1 2024 fixed-currency growth, applied to the year); split pro rata to 2023 net sales by the reportable segments of 2024, at management's 2024 fixed currency rates
+  Q1 2024 (2024-04-30): net sales $3.75B +5.0%; fixed currency +5.1%;
+  gross margin 43.32% (+497.0bp), operating margin 14.60% (+398.0bp);
+  EPS $1.34 vs $0.88 (+52.3%), all before special gains and charges
+  Activity: Q1 2024 fixed-currency sales +5.1%, net sales +5.0%; special gains and charges a $29.8M net charge (a year ago a $27.7M net charge); diluted EPS $1.43 as reported ($0.82 a year ago); the release: 'Ecolab’s first quarter reported sales and organic sales both increased 5% when compared to the prior year.'
+  FY24 guide (Q4 2023 release, Q1 2024 release): EPS $6.40-6.70 (excluding special gains and charges and discrete tax items); no sales guide in numbers; Q2 2024 EPS: 'adjusted diluted earnings per share in the $1.62 to $1.72 range' (the quarter's range: display only)
+
+  FY2024E EPS check:  $16.1B × 11.5% pre-tax × (1−20.6%) ÷ 0.288B  =  $5.09  (FY2024E: the Q1 2024 release's $6.40-6.70 a diluted share (excluding special gains and charges and discrete tax items), midpoint = $6.55)
+  FY2026E BEAR check: $16.1B × 11.5% ÷ 0.284B  =  $5.16  (scenario $4.04)
+  FY2026E BULL check: $16.2B × 11.9% ÷ 0.284B  =  $5.38  (scenario $7.34)
+  Every 1pp of pre-tax margin ≈ $0.44 EPS ≈ $14/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Fixed-currency sales growth         -1.0%    ≥4.0%    ≥8.0%   ≥18.0%     +5.1%  ◦ BASE  ██░░
+  EPS growth (ex special items)      -35.0%  ≥-11.0%   ≥14.0%   ≥30.0%    +52.3%  ★ XBULL  ████
+  Sales growth                        -1.0%    ≥4.0%    ≥9.0%   ≥15.0%     +5.0%  ◦ BASE  ██░░
+  Op. margin chg (ex special)       -210.0bp  ≥-100.0bp  ≥10.0bp  ≥80.0bp  +398.0bp  ★ XBULL  ████
+  Gross margin chg (ex special)     -190.0bp  ≥-100.0bp  ≥-10.0bp  ≥120.0bp  +497.0bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.00 / 4.00
+  Market composite:   3.15 / 4.00  (back-solved from $232 + 15% hurdle)
+  SCA adjustment:    +0.11  ·  EPP-distance adj +0.00  →  Adj composite 3.11  →  Gap -0.04  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY23 net sales +8.0%, fixed currency +8.3%; Q1 fixed currency +5.1%, operating margin 14.60% (+398bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 35.5x FY24E vs a 32.5x 10-yr median (65th percentile of its own range)  (-0.25 × 25%  =  -0.062)
+    +  Growth vs own history: no FY24 sales guide in numbers, Q1 2024 fixed-currency sales +5.1% vs a 2.8% 9-yr median  (+0.23 × 20%  =  +0.046)
+    +  FY23 free cash flow $1.64B (operating cash flow $2.412B less capital spending $0.775B), dividend $2.28 a year, As of December 31, 2023, 12,917,097 shares remained to be repurchased under the Company’s repurchase authorization  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Fixed-currency sales growth          +5.1%     -1.0%   -6.1%  Customers clean fewer rooms and serve…
+  EPS growth (ex special items)       +52.3%    -35.0%  -87.3%  Lost volume outruns the cost savings
+  Sales growth                         +5.0%     -1.0%   -6.0%  Volumes and a stronger dollar cut sales
+  Op. margin chg (ex special)       +398.0bp  -210.0bp  -608.0bp  Service costs held while sales fall
+  Gross margin chg (ex special)     +497.0bp  -190.0bp  -687.0bp  Raw material costs outrun pricing
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers water, hygiene a…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$147  (model)  /  $106 (defined)
+  Bear probability (proxy model):  4.6%
+
+  KEY TRIGGER: Fixed-currency sales growth went from +6.0% (Q4 2023) to +5.1% (Q1 2024);
+  the bear case needs EPS (+52.3% now) and sales
+  (+5.0% now) to give way as well. Restaurants, hotels, hospitals, food
+  plants and paper mills buy the products every day; the bear needs their activity to fall and raw materials to outrun price.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.55  (FY2024E: the Q1 2024 release's $6.40-6.70 a diluted share (excluding special gains and charges and discrete tax items), midpoint = $6.55)
+  Min viable P/E at panic:          27x  [median of calendar-year P/E lows: 2014 24.3x, 2015 22.6x, 2016 22.9x, 2017 28.7x, 2018 27.9x, 2019 27.6x, 2020 31.1x, 2021 43.6x, 2022 29.3x, 2023 27.8x, 2024 29.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $177/share
+  Current $232 vs Updated EPP $177:  +31%  moderate distance to floor
+  Bear $106 vs Updated EPP $177:  -40%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Fixed-currency sales growth                  4.0       -1.1   BASE floor (vs +5 now)
+  EPS growth (ex special items)              -11.0      -63.3   BASE floor (vs +52 now)
+  Sales growth                                 4.0       -1.0   BASE floor (vs +5 now)
+  Op. margin chg (ex special)               -100.0     -498.0   BASE floor (vs +398 now)
+  Gross margin chg (ex special)             -100.0     -597.0   BASE floor (vs +497 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.55 × (1+3.8%)² = $7.06
+  At 32x P/E (conservative):  $226/share
+  + Cumul. dividends (2yr):  +$4.70/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $226  (▼6 from $232)
+  Conservative total return:  -1% over 2yr  = -0%/yr
+
+  3.8% EPS growth is what is left once the premium multiple (35.5x)
+  mean-reverts to 32x. Breakeven at 32x needs FY2026E EPS of $7.11,
+  i.e. 4.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $156.72  –  $236.00  (at 95th pct of range)
+  Annual dividend:      $2.28/share  (yield 1.0%)
+  Realized vol (1yr):   18% annualized
+  Beta vs broad market: 0.59
+  1-sigma range (1yr):  $191  –  $274  ($232 ± 18%)
+  2-sigma range (1yr):  $150  –  $315
+  ────────────────────────────────────────────────────────────
+  Bear $106 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  A water, hygiene and infection prevention services company with a 0.6 beta: the stock is +47% off its October
+  low while Fixed-currency sales growth went from +6.0% (Q4 2023) to +5.1% (Q1 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.04  26.2x  $    106     4.6%      3.9%    +0.6pp  EPS -21.5%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE        7.34  32.5x  $    239    15.9%     13.7%    +2.1pp  EPS +5.8%/yr (Q1 fixed-currency sales + margin + buyback); P/E at its 10-yr median
+  BULL        7.34  38.4x  $    282    55.5%     48.0%    +7.5pp  EPS +5.8%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       8.18  48.0x  $    393    24.1%     34.4%   -10.3pp  EPS +11.7%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $294  /  Market EV: $307  /  Current: $232
+  Conservative EV (2yr, ④): $226 + $4.70 divs = $231 total value
+  Downside (→ Bear $106): 54.3%   Upside (→ Bull $282): 21.4%   Ratio B 2.53x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $232 the market needs $307 in two years —
+  above the BULL case. That is a market composite of 3.15 against a model
+  read of 3.11: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.53x     +31%    -0.04  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.99x     +31%    +0.71  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)    19.15x     +31%    -0.66  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.13x     +31%    +0.06  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.17x     +31%    -0.13  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.53x     +31%    +0.26  MODESTLY UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.53x     +18%    -0.04  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.53x     +31%    +0.31  MODESTLY UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2024 print — the next read on fixed-currency sales (+5.1% now) and the gross margin (+497.0bp now)
+  (2) Margins — operating +398.0bp in Q1 2024 (before special gains and charges): volume, raw materials and pricing
+  (3) The FY24 outlook — EPS $6.40-6.70 (Q1 2024 release, excluding special gains and charges and discrete tax items)
+  (4) A FY24 sales guide in numbers — none yet
+  (5) Capital return at 35x — As of December 31, 2023, 12,917,097 shares remained to be repurchased under the Company’s repurchase authorization: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $177  |  ADD below ~$203  |  TRIM above $282
+════════════════════════════════════════════════════════════════════════
+

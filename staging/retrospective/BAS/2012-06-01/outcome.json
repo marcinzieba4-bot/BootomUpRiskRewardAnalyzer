@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BAS",
+ "as_of": "2012-06-01",
+ "computed": "2026-12-22",
+ "data_source": "Yahoo Finance daily closes + dividends (BAS, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2012-11-30",
+   "price": 68.9,
+   "dividends": 0,
+   "total_return_pct": 27.5,
+   "benchmark_total_return_pct": 12.1,
+   "excess_pct": 15.4,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2013-05-31",
+   "price": 75.23,
+   "dividends": 2.6,
+   "total_return_pct": 44.0,
+   "benchmark_total_return_pct": 30.0,
+   "excess_pct": 14.0,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2014-05-30",
+   "price": 84.47,
+   "dividends": 5.3,
+   "total_return_pct": 66.1,
+   "benchmark_total_return_pct": 55.5,
+   "excess_pct": 10.5,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2015-06-01",
+   "price": 84.16,
+   "dividends": 8.1,
+   "total_return_pct": 70.7,
+   "benchmark_total_return_pct": 73.4,
+   "excess_pct": -2.7,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2014-05-28",
+   "price": 84.81
+  },
+  "low": {
+   "date": "2012-06-28",
+   "price": 51.89
+  },
+  "max_drawdown_pct": -14.6,
+  "return_to_avg_price_m12_m24_pct": 39.4
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 2,
+   "why": "BASF: chemicals; China overcapacity, EU energy costs",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

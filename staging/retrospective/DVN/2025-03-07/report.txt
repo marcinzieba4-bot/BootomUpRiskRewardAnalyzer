@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  DVN  ·  Devon Energy Corporation  ·  $34.71  ·  RETROSPECTIVE as of 2025-03-07
+  Signal: ✕ AVOID   Ratio B: 2.38x   Adj gap: -0.45  [MODESTLY OVERVALUED]
+  Point-in-time: 17 sources, latest published 2025-03-07; latest print Q4 2024 (Feb 18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenue, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2025E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Oil                           $  9.95  $ 9.95  $11.75    +0.00    +1.80
+    +5.5% revenue in FY24
+  Gas                           $  0.42  $ 0.42  $ 0.50    +0.00    +0.08
+    -43.4% revenue in FY24
+  Natural gas liquids           $  1.50  $ 1.50  $ 1.77    +0.00    +0.27
+    +16.6% revenue in FY24
+  Marketing, midstream and der  $  5.06  $ 5.06  $ 5.97    +0.00    +0.91
+    +6.6% revenue in FY24
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 16.93  $16.93  $19.99    +0.00    +3.06
+  FY2025E = FY24 $15.940B × (1 + 6.2%: the Q4 2024 revenue growth (no revenue guide), YoY, applied to the year (no FY25 revenue guide)); split pro rata to FY24 revenues by product (FY2024 10-K)
+  Q4 2024 (Feb 18): revenue $4.403B +6.2% YoY; production +28.1%; lease operating expense $5.70 a Boe (-8.8%);
+  pre-tax margin 19.08% (-1542.1bp); EPS $0.98 vs $1.81 (-45.9%)
+  Revenue: revenues $4,403M vs $4,145M a year earlier, with oil and gas derivatives of $(84)M vs $324M in them; Grayson Mill is in the figures from its closing of September 27, 2024, and not in the year-ago quarter; production 78.0 MMBoe vs 60.9 (848 vs 662 MBoe a day); lease operating expenses $445M, $5.70 a Boe vs $6.26; GAAP diluted EPS from continuing operations $0.98 vs $1.81; diluted shares 651M; shown only: the company's figure without the items it says analysts exclude, $1.16 per diluted share for the quarter
+  FY25 forecast (Q4 2024 release's guidance table, MBoe a day, low and high for the first quarter and for the full year, 2025-02-19, display only): 'Total oil equivalent (MBoe/d) | 805 | 825 | 805 | 825' — a volume forecast, no input of method r2 (the XOM production rule); BASE takes Q4 2024 revenue growth; asset sales and deals (2025-02-19, text only): pending: 'On Jan. 31, 2025, Devon and BPX, its partner in the Blackhawk Field in the Eagle Ford, agreed to dissolve the partnership within the play.'; 'The transaction is expected to close on Apr. 1, 2025'
+
+  FY2025E EPS check:  $16.930B × 23.3% pre-tax × (1−20.7%) ÷ 0.651B  =  $4.80  (FY2025E: no EPS guide in numbers, FY24's $4.56 (GAAP) stands)
+  FY2027E BEAR check: $16.930B × 23.3% ÷ 0.713B  =  $4.38  (scenario $1.87)
+  FY2027E BULL check: $19.990B × 23.7% ÷ 0.713B  =  $5.26  (scenario $4.82)
+  Every 1pp of pre-tax margin ≈ $0.206 EPS ≈ $1.65/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil-equivalent production             -34.0%    ≥-9.0%    ≥15.0%    ≥49.0%    +28.1%  ▲ BULL  ███░
+  Lease operating expense per Boe       +27.0%    ≤17.0%     ≤8.0%   ≤-14.0%     -8.8%  ▲ BULL  ███░
+  Revenue growth                        -81.0%   ≥-30.0%    ≥21.0%   ≥127.0%     +6.2%  ◦ BASE  ██░░
+  EPS growth                             -4.0%     ≥2.0%     ≥7.0%    ≥42.0%    -45.9%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -12430.0bp  ≥-6200.0bp   ≥30.0bp  ≥6360.0bp  -1542.1bp  ◦ BASE  ██░░
+  Energy transition: oil, gas demand    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.25 / 4.00
+  Market composite:   2.90 / 4.00  (back-solved from $34.71 + 15% hurdle)
+  SCA adjustment:    +0.20  ·  EPP-distance adj +0.00  →  Adj composite 2.45  →  Gap -0.45  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 production 270 MMBoe (+12.3%), lease operating expense $5.83 a Boe (-2.0%) (FY2024 10-K); Q4 $5.70 (-8.8% YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 7.6x FY25E vs a 8.0x 4.2-yr ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 median (40th percentile of its own range)  (+0.17 × 25%  =  +0.043)
+    +  Growth vs own history: Q4 2024 revenue growth (no revenue guide) +6.2% vs a 4.5% 9-yr median  (+0.17 × 20%  =  +0.034)
+    +  Cash and short-term investments $0.811B, total debt $8.883B (Q4 2024), FY24 free cash flow $2.955B (operating cash flow $6,600M less capital expenditures $3,645M (FY2024 10-K)), dividend $0.96 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Oil-equivalent production             +28.1%    -34.0%  -62.1%  Decline rates, asset sales, curtailments
+  Lease operating expense per Boe        -8.8%    +27.0%  +35.8%  Field services, power and currency
+  Revenue growth                         +6.2%    -81.0%  -87.2%  Oil and gas prices fall
+  EPS growth                            -45.9%     -4.0%  +41.9%  Write-downs and costs outrun prices
+  Pre-tax margin change               -1542.1bp  -12430.0bp  -10887.9bp  Costs and write-downs outrun prices
+  Energy transition: oil, gas demand    +2.0/4    +1.0/4  -1.0/4  Climate rules raise costs and cut demand
+
+  Bear composite:  1.00  →  Bear scenario price: ~$18.88  (model)  /  $10.66 (defined)
+  Bear probability (proxy model):  13.8%
+
+  KEY TRIGGER: production went from +9.5% (Q3 2024) to +28.1% YoY (Q4 2024), revenue +6.2%;
+  the bear case needs unit costs (-8.8% a Boe now) rising faster than oil and gas
+  prices, with the pre-tax margin (-1542.1bp now) giving way. An oil and gas producer's downturn shows up in commodity prices
+  first; the bear needs prices to stop covering costs, debt and drilling.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.56  (FY2025E: no EPS guide in numbers, FY24's $4.56 (GAAP) stands)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2021 3.8x, 2022 5.0x, 2023 7.3x, 2024 6.7x, 2025 7.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $27.36/share
+  Current $34.71 vs Updated EPP $27.36:  +27%  moderate distance to floor
+  Bear $10.66 vs Updated EPP $27.36:  -61%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Oil-equivalent production                     -9.0      -37.1   BASE floor (vs +28 now)
+  Lease operating expense per Boe               17.0      +25.8   BASE floor (vs -9 now)
+  Revenue growth                               -30.0      -36.2   BASE floor (vs +6 now)
+  EPS growth                                     2.0      +47.9   BASE floor (vs -46 now)
+  Pre-tax margin change                      -6200.0    -4657.9   BASE floor (vs -1542 now)
+  Energy transition: oil, gas demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.56 × (1+0.0%)² = $4.56
+  At 8x P/E (conservative):  $36.48/share
+  + Cumul. dividends (2yr):  +$1.98/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $36.48  (▲1.77 from $34.71)
+  Conservative total return:  +11% over 2yr  = +5%/yr
+
+  At 7.6x the multiple is already near its 8x median, so the conservative
+  case is a growth question: breakeven at 8x needs FY2027E EPS of $4.09,
+  i.e. -5.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $30.39  –  $55.09  (at 17th pct of range)
+  Annual dividend:      $0.96/share  (yield 2.8%)
+  Realized vol:         28% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.55
+  1-sigma range (1yr):  $24.96  –  $44.46  ($34.71 ± 28%)
+  2-sigma range (1yr):  $15.20  –  $54.22
+  ────────────────────────────────────────────────────────────
+  Bear $10.66 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  An oil and gas producer whose revenue follows prices: the stock is +14% off its December
+  low (52 weeks) while production went from +9.5% (Q3 2024) to +28.1% YoY (Q4 2024), revenue +6.2%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.87    5.7x  $  10.66    13.8%      4.9%    +9.0pp  EPS -36.0%/yr (worst year FY21-FY24, capped at 0%); P/E to its 10th pct
+  BASE        4.70    8.0x  $  37.60    48.3%     17.1%   +31.2pp  EPS +1.5%/yr (Q4 revenue YoY + margin + buyback); P/E at its 4.2-yr ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 median
+  BULL        4.82    9.3x  $  44.83    31.8%     59.5%   -27.7pp  EPS +2.9%/yr (FY21-FY24 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.36   10.4x  $  66.14     6.0%     18.5%   -12.5pp  EPS +18.1%/yr (best 2-yr run FY21-FY24, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $37.89  /  Market EV: $45.88  /  Current: $34.71
+  Conservative EV (2yr, ④): $36.48 + $1.98 divs = $38.46 total value
+  Downside (→ Bear $10.66): 69.3%   Upside (→ Bull $44.83): 29.2%   Ratio B 2.38x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $34.71 the market needs $45.90 in two years —
+  above the BULL case. That is a market composite of 2.90 against a model
+  read of 2.45: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.38x     +27%    -0.45  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.44x     +27%    +0.03  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     6.44x     +27%    -0.83  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.07x     +27%    -0.33  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.78x     +27%    -0.55  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.38x     +27%    -0.15  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.38x     -15%    -0.25  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.38x     +27%    -0.10  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (early May) — revenue against the Q4 2024 revenue growth (no revenue guide): +6.2% YoY
+  (2) Unit costs — lease operating expense -8.8% a Boe in Q4 2024: what must hold if prices do not
+  (3) The FY25 forecast — oil, gas and NGL production, not revenue or EPS (Q4 2024 release's guidance table, MBoe a day, low and high for the first quarter and for the full year): prices set revenue
+  (4) Volumes — production +28.1% in Q4 2024 against revenue +6.2%: the gap is oil and gas prices, derivatives and marketing
+  (5) Capital structure at 8x — fixed dividend raised to $0.24 a quarter; 'Since the inception of the share repurchase program, the company has repurchased 69.0 million shares, at a total cost of $3.3 billion.'
+  ✕ AVOID  |  EPP floor $27.36  |  ADD below ~$31.96  |  TRIM above $44.83
+════════════════════════════════════════════════════════════════════════
+

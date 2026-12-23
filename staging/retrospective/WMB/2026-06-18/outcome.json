@@ -2,9 +2,19 @@
  "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
  "ticker": "WMB",
  "as_of": "2026-06-18",
- "computed": "2026-12-01",
+ "computed": "2026-12-23",
  "data_source": "Yahoo Finance daily closes + dividends (WMB, benchmark SPY)",
- "horizons": {},
+ "horizons": {
+  "6m": {
+   "date": "2026-12-18",
+   "price": 72.11,
+   "dividends": 1.05,
+   "total_return_pct": 0.1,
+   "benchmark_total_return_pct": -2.0,
+   "excess_pct": 2.1,
+   "hurdle_pct": 7.2
+  }
+ },
  "within_2y": {
   "high": {
    "date": "2026-06-26",

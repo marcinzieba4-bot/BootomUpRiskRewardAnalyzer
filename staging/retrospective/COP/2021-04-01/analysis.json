@@ -1,0 +1,333 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "COP",
+ "company": "ConocoPhillips",
+ "as_of": "2021-04-01",
+ "price_date": "2021-04-01",
+ "price": 54.02,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated-oil signals with ConocoPhillips' rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'ConocoPhillips is an independent E&P company headquartered in Houston, Texas with operations and activities in 15 countries.' 'The oil and gas business is fundamentally a commodity business and our revenues, operating results and future rate of growth are highly dependent on the prices we receive for crude oil, bitumen, natural gas, NGLs and LNG.' 'We believe balance sheet strength is critical in a cyclical business such as ours.' (the FY2020 10-K's own words; it calls the business cyclical, so CYCLICAL); the live themes, each with its registered scope, read on the FY2020 10-K's own words: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope, offshore delivery of consulting and IT services is not an oil and gas producer's business; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope, the 10-K does not contain the word cloud; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): out of scope, the 10-K names neither e-commerce nor Amazon; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): out of scope, the 10-K does not contain the word streaming; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining'): in scope, the 10-K counts 4,459 million barrels of oil equivalent of net proved oil and gas reserves and names climate policy as a risk; EV ('battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'): out of scope, the company makes no vehicles or parts and retails no fuel, and the 10-K does not name electric vehicles; CRYPTO ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'): out of scope, the company runs no payments network, bank or exchange, and the 10-K names neither cryptocurrencies nor blockchains; ENERGY_TRANSITION goes on the watch list, company-acknowledged, with no dated evidence that the market prices it for ConocoPhillips",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: ConocoPhillips' own FY2020 10-K counts 4,459 million barrels of oil equivalent of net proved reserves at the end of 2020 and says 'The implementation of current agreements and regulatory measures, as well as any future agreements or measures addressing climate change and GHG emissions, may adversely impact the demand for our products, impose taxes on our products or operations or require us to purchase emission credits or reduce emission of GHGs from our operations.' The stock trades at 15.0x FY21E — near its own median. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of ConocoPhillips' oil and gas reserves specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'ConocoPhillips is an independent E&P company headquartered in Houston, Texas with operations and activities in 15 countries.' 'The oil and gas business is fundamentally a commodity business and our revenues, operating results and future rate of growth are highly dependent on the prices we receive for crude oil, bitumen, natural gas, NGLs and LNG.' 'We believe balance sheet strength is critical in a cyclical business such as ours.' (the FY2020 10-K's own words; it calls the business cyclical, so CYCLICAL); the live themes, each with its registered scope, read on the FY2020 10-K's own words: OFFSHORE ('lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope, offshore delivery of consulting and IT services is not an oil and gas producer's business; CLOUD ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope, the 10-K does not contain the word cloud; ECOMMERCE ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): out of scope, the 10-K names neither e-commerce nor Amazon; STREAMING ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): out of scope, the 10-K does not contain the word streaming; ENERGY_TRANSITION ('decarbonisation strands oil, gas and coal reserves and refining'): in scope, the 10-K counts 4,459 million barrels of oil equivalent of net proved oil and gas reserves and names climate policy as a risk; EV ('battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'): out of scope, the company makes no vehicles or parts and retails no fuel, and the 10-K does not name electric vehicles; CRYPTO ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'): out of scope, the company runs no payments network, bank or exchange, and the 10-K names neither cryptocurrencies nor blockchains; ENERGY_TRANSITION goes on the watch list, company-acknowledged, with no dated evidence that the market prices it for ConocoPhillips. cyclical (obsolescence risk 2/5); price rich; +37% to EPP floor; model-vs-market gap -0.39; conservative 2yr -7%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 39.49,
+  "epp_gap_pct": 36.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.35,
+  "sca": -0.025,
+  "adj_composite": 1.325,
+  "market_composite": 1.72,
+  "adj_gap": -0.39,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -7.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.24,
+    "pe": 10.6,
+    "price": 23.74,
+    "desc": "EPS -20.9%/yr (worst year FY11-FY19 ex-FY15 ex-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.97,
+    "pe": 13.8,
+    "price": 27.19,
+    "desc": "EPS -26.0%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY16 ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 3.19,
+    "pe": 16.5,
+    "price": 52.63,
+    "desc": "EPS -5.7%/yr (FY11-FY19 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 21.48,
+    "pe": 75.9,
+    "price": 1630.33,
+    "desc": "EPS +144.6%/yr (best 2-yr run FY11-FY19 ex-FY15 ex-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.8,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.14,
+   "epp_gap_pct": 36.8,
+   "adj_gap": -0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -7.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.8,
+   "adj_gap": -1.3,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 140.76,
+   "epp_gap_pct": 36.8,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.8,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.8,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 7.5,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.8,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "COP (retrospective, 2021-04-01) ✕ AVOID — Ratio B infx (56.1% downside to Bear $23.74 / -2.6% upside to Bull $52.63) | Adj composite 1.33 vs market 1.72: gap -0.39 [MODESTLY OVERVALUED] | +37% above the EPP floor $39.49 (11x FY21E $3.59) | Conservative 2-yr case: -7.0% total (-3.5%/yr) | At 15.0x FY21E the 15% hurdle price $71.44 sits above the BULL case; revenue -28.8% YoY in Q4 2020, forward revenues -28.8% (Q4 2020 revenue growth (no revenue guide)); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "CP102",
+   "published": "2021-02-16",
+   "filed": "accepted 2021-02-16 12:04 ET, during the session",
+   "title": "ConocoPhillips FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000156276221000027/0001562762-21-000027.txt",
+   "supports": "history vintage FY2020; dividend; the 'why'; the live themes"
+  },
+  {
+   "id": "CP43",
+   "published": "2013-01-31",
+   "filed": "accepted 2013-01-31 09:06 ET, before the open",
+   "title": "ConocoPhillips Q4 2012 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000115752313000399/0001157523-13-000399.txt",
+   "supports": "Q4 2012: revenues, pre-tax income, diluted EPS, production, cash and debt; the full year"
+  },
+  {
+   "id": "CP59",
+   "published": "2014-01-30",
+   "filed": "accepted 2014-01-30 10:12 ET, during the session",
+   "title": "ConocoPhillips Q4 2013 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000115752314000299/0001157523-14-000299.txt",
+   "supports": "Q4 2013: revenues, pre-tax income, diluted EPS, production, cash and debt; the full year"
+  },
+  {
+   "id": "CP63",
+   "published": "2015-01-29",
+   "filed": "accepted 2015-01-29 08:01 ET, before the open",
+   "title": "ConocoPhillips Q4 2014 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000115752315000254/0001157523-15-000254.txt",
+   "supports": "Q4 2014: revenues, pre-tax income, diluted EPS, production, cash and debt; the full year"
+  },
+  {
+   "id": "CP83",
+   "published": "2018-02-01",
+   "filed": "accepted 2018-02-01 07:53 ET, before the open",
+   "title": "ConocoPhillips Q4 2017 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000115752318000186/0001157523-18-000186.txt",
+   "supports": "Q4 2017: revenues, pre-tax income, diluted EPS, production, cash and debt; the full year"
+  },
+  {
+   "id": "CP87",
+   "published": "2019-01-31",
+   "filed": "accepted 2019-01-31 08:01 ET, before the open",
+   "title": "ConocoPhillips Q4 2018 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000115752319000196/0001157523-19-000196.txt",
+   "supports": "Q4 2018: revenues, pre-tax income, diluted EPS, production, cash and debt; the full year"
+  },
+  {
+   "id": "CP91",
+   "published": "2020-02-04",
+   "filed": "accepted 2020-02-04 08:07 ET, before the open",
+   "title": "ConocoPhillips Q4 2019 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000115752320000143/0001157523-20-000143.txt",
+   "supports": "Q4 2019: revenues, pre-tax income, diluted EPS, production, cash and debt; the full year"
+  },
+  {
+   "id": "CP77",
+   "published": "2016-02-23",
+   "filed": "accepted 2016-02-23 11:56 ET, during the session",
+   "title": "ConocoPhillips FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312516472901/0001193125-16-472901.txt",
+   "supports": "history vintage FY2015; dividend; the 'why'; the live themes"
+  },
+  {
+   "id": "CP78",
+   "published": "2017-02-21",
+   "filed": "accepted 2017-02-21 12:34 ET, during the session",
+   "title": "ConocoPhillips FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312517050077/0001193125-17-050077.txt",
+   "supports": "history vintage FY2016; dividend; the 'why'; the live themes"
+  },
+  {
+   "id": "CP99",
+   "published": "2018-02-20",
+   "filed": "accepted 2018-02-20 10:03 ET, during the session",
+   "title": "ConocoPhillips FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312518049729/0001193125-18-049729.txt",
+   "supports": "history vintage FY2017; dividend; the 'why'; the live themes"
+  },
+  {
+   "id": "CP100",
+   "published": "2019-02-19",
+   "filed": "accepted 2019-02-19 11:23 ET, during the session",
+   "title": "ConocoPhillips FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312519043841/0001193125-19-043841.txt",
+   "supports": "history vintage FY2018; dividend; the 'why'; the live themes"
+  },
+  {
+   "id": "CP101",
+   "published": "2020-02-18",
+   "filed": "accepted 2020-02-18 12:23 ET, during the session",
+   "title": "ConocoPhillips FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312520039954/0001193125-20-039954.txt",
+   "supports": "history vintage FY2019; dividend; the 'why'; the live themes"
+  },
+  {
+   "id": "CP75",
+   "published": "2014-02-25",
+   "filed": "accepted 2014-02-25 10:09 ET, during the session",
+   "title": "ConocoPhillips FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312514066358/0001193125-14-066358.txt",
+   "supports": "history vintage FY2013; dividend; the 'why'; the live themes"
+  },
+  {
+   "id": "CP76",
+   "published": "2015-02-24",
+   "filed": "accepted 2015-02-24 09:22 ET, before the open",
+   "title": "ConocoPhillips FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312515059281/0001193125-15-059281.txt",
+   "supports": "history vintage FY2014; dividend; the 'why'; the live themes"
+  },
+  {
+   "id": "CP95",
+   "published": "2021-02-02",
+   "filed": "accepted 2021-02-02 07:55 ET, before the open",
+   "title": "ConocoPhillips Q4 2020 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000115752321000121/0001157523-21-000121.txt",
+   "supports": "Q4 2020: revenues, pre-tax income, diluted EPS, production, cash and debt; the full year"
+  },
+  {
+   "id": "CP94",
+   "published": "2020-10-29",
+   "filed": "accepted 2020-10-29 07:30 ET, before the open",
+   "title": "ConocoPhillips Q3 2020 results (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000115752320001371/0001157523-20-001371.txt",
+   "supports": "Q3 2020: revenues, pre-tax income, diluted EPS, production, cash and debt"
+  },
+  {
+   "id": "CP108",
+   "published": "2020-11-03",
+   "filed": "accepted 2020-11-03 11:40 ET, during the session",
+   "title": "ConocoPhillips 10-Q for the third quarter of 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000156276220000367/0001562762-20-000367.txt",
+   "supports": "$0.43 a quarter"
+  },
+  {
+   "id": "CP9",
+   "published": "2007-02-23",
+   "filed": "accepted 2007-02-23 10:38 ET, during the session",
+   "title": "ConocoPhillips FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465907013338/0001104659-07-013338.txt",
+   "supports": "history vintage FY2006 (2002-2006); rule T: 2003-2006 (revenue), 2005-2006 (production, product sales, pre-tax margin); dividend; the 'why'"
+  },
+  {
+   "id": "CP8",
+   "published": "2006-02-27",
+   "filed": "accepted 2006-02-27 06:22 ET, before the open",
+   "title": "ConocoPhillips FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465906012015/0001104659-06-012015.txt",
+   "supports": "history: 2001 revenue, 2003 diluted shares; rule T: 2002 against 2001 (revenue), 2004 against 2003 (production, product sales, pre-tax margin)"
+  },
+  {
+   "id": "CP57",
+   "published": "2012-04-04",
+   "filed": "accepted 2012-04-04 15:50 ET, during the session",
+   "title": "ConocoPhillips 8-K: the board approves the spin-off of Phillips 66 (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312512149905/0001193125-12-149905.txt",
+   "supports": "the ratio, the record date and the expected distribution date"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-04-01",
+   "title": "Yahoo Finance daily prices, COP and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/COP/history",
+   "supports": "close $54.02 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY15 ex-FY16 ex-FY20 P/E distribution from 2011-04-04 (days before 2012-05-01 as traded, with Phillips 66)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

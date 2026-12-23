@@ -1,0 +1,201 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PSX",
+ "company": "Phillips 66",
+ "as_of": "2013-04-26",
+ "price_date": "2013-04-26",
+ "price": 61.6,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); refining and chemicals signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "FY2012 10-K (PSX6): 'Our operating results and our future rate of growth are exposed to the effects of changing commodity prices and refining and petrochemical margins.' 'The refining and marketing industry is highly competitive with respect to both feedstock supply and refined product markets.' 'The chemicals and plastics industry is mainly a commodity-based industry where the margins for key products are based on market factors.' The kind is CYCLICAL: earnings follow commodity prices and refining and petrochemical margins. Risk factors also say: 'Renewable fuels, alternative energy mandates and energy conservation efforts could reduce demand for refined products.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names a refining, midstream or chemicals business, so the watch list is empty; CLOUD read on the filings (PSX6, 2013-02-22): out of scope: its scope names on-premise hardware, storage, databases and data-center outsourcing, and the FY2012 10-K contains no word 'cloud'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY2012 10-K (PSX6): 'Our operating results and our future rate of growth are exposed to the effects of changing commodity prices and refining and petrochemical margins.' 'The refining and marketing industry is highly competitive with respect to both feedstock supply and refined product markets.' 'The chemicals and plastics industry is mainly a commodity-based industry where the margins for key products are based on market factors.' The kind is CYCLICAL: earnings follow commodity prices and refining and petrochemical margins. Risk factors also say: 'Renewable fuels, alternative energy mandates and energy conservation efforts could reduce demand for refined products.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names a refining, midstream or chemicals business, so the watch list is empty; CLOUD read on the filings (PSX6, 2013-02-22): out of scope: its scope names on-premise hardware, storage, databases and data-center outsourcing, and the FY2012 10-K contains no word 'cloud'. cyclical (obsolescence risk 2/5); price rich; Ratio B 3.12x; +82% to EPP floor; model-vs-market gap -1.08; conservative 2yr -27%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.12,
+  "ratio_b_fmt": "3.12x",
+  "epp": 33.84,
+  "epp_gap_pct": 82.0,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.45,
+  "sca": -0.1,
+  "adj_composite": 1.25,
+  "market_composite": 2.33,
+  "adj_gap": -1.08,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -27.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.27,
+    "pe": 3.8,
+    "price": 1,
+    "desc": "EPS -82.1%/yr (worst year FY08-FY12 ex-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.07,
+    "pe": 5.5,
+    "price": 39,
+    "desc": "EPS -8.6%/yr (Q4 sales growth + margin + buyback); P/E at its 248-trading-day median"
+   },
+   "BULL": {
+    "eps": 12.02,
+    "pe": 6.7,
+    "price": 81,
+    "desc": "EPS +19.2%/yr (FY08-FY12 ex-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 63.84,
+    "pe": 7.6,
+    "price": 485,
+    "desc": "EPS +174.7%/yr (best 2-yr run FY08-FY12 ex-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.12,
+   "epp_gap_pct": 82.0,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.06,
+   "epp_gap_pct": 82.0,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 13.77,
+   "epp_gap_pct": 82.0,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.83,
+   "epp_gap_pct": 82.0,
+   "adj_gap": -1.06,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.7,
+   "epp_gap_pct": 82.0,
+   "adj_gap": -1.11,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.12,
+   "epp_gap_pct": 82.0,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.12,
+   "epp_gap_pct": 4.0,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.12,
+   "epp_gap_pct": 82.0,
+   "adj_gap": -1.01,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PSX (retrospective, 2013-04-26) ✕ AVOID — Ratio B 3.12x (98.4% downside to Bear $1 / +31.5% upside to Bull $81) | Adj composite 1.25 vs market 2.33: gap -1.08 [OVERVALUED] | +82% above the EPP floor $34 (4x FY13E $8.46) | Conservative 2-yr case: -27.2% total (-13.6%/yr) | At 7.3x FY13E the 15% hurdle price $81 sits above the BULL case; refinery production -4.1% and revenues -8.6% in Q4 2012, forward revenues -8.6% (Q4 2012 sales and other operating revenues growth, as reported); no theme in the registry is live for a refining, midstream and chemicals company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PSX6",
+   "published": "2013-02-22",
+   "filed": "2013-02-22 13:23 ET (during the session)",
+   "title": "Phillips 66 FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000153470113000006/psx_20121231-10k.htm"
+  },
+  {
+   "id": "PSX5",
+   "published": "2013-01-30",
+   "filed": "2013-01-30 09:12 ET (before the open)",
+   "title": "Phillips 66 Q4 2012 earnings release and supplemental data (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000115752313000332/a50546460ex99_2.htm"
+  },
+  {
+   "id": "PSX1",
+   "published": "2012-04-05",
+   "filed": "2012-04-05 09:44 ET (during the session)",
+   "title": "Phillips 66 Form 10, Amendment No. 3, exhibit 99.1 (information statement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000119312512151117/d319224dex991.htm"
+  },
+  {
+   "id": "PSX4",
+   "published": "2012-10-31",
+   "filed": "2012-10-31 09:28 ET (before the open)",
+   "title": "Phillips 66 Q3 2012 earnings release and supplemental data (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000115752312005550/a50460250ex99_2.htm"
+  },
+  {
+   "id": "PSX2",
+   "published": "2012-05-02",
+   "filed": "2012-05-01 16:29 ET (after the close)",
+   "title": "Phillips 66 8-K, exhibit 99.1: press release of 2012-05-01 on the completed spin-off",
+   "url": "https://www.sec.gov/Archives/edgar/data/1534701/000119312512200916/d341711dex991.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-04-26",
+   "title": "Yahoo Finance daily prices, Phillips 66 common stock (NYSE: PSX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PSX/history",
+   "supports": "close $61.60 as traded on AS_OF, the since the listing range, realized vol, beta, the 248-trading-day P/E distribution from the listing (2012-05-01)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

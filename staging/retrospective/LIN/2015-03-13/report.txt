@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  PX  ·  Praxair, Inc.  ·  $123.80  ·  RETROSPECTIVE as of 2015-03-13
+  Signal: ◎ ACCUMULATE   Ratio B: 0.78x   Adj gap: -1.17  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2015-03-13; latest print Q4 2014 (2015-01-28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenues, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2015E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  North America             $     6.4  $   6.4  $   7.1      +0.0      +0.7
+    +4.4% revenues in 2014
+  Europe                    $     1.5  $   1.5  $   1.7      +0.0      +0.2
+    +0.3% revenues in 2014
+  South America             $     2.0  $   2.0  $   2.2      +0.0      +0.2
+    -2.4% revenues in 2014
+  Asia                      $     1.6  $   1.6  $   1.8      +0.0      +0.2
+    +6.2% revenues in 2014
+  Surface Technologies      $     0.7  $   0.7  $   0.7      +0.0      +0.0
+    +4.1% revenues in 2014
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    12.2  $  12.2  $  13.5      +0.0      +1.3
+  FY2015E = FY14 $12.27B × (1 − 0.6%: FY15 sales guide midpoint); split pro rata to 2014 sales by segment
+  Q4 2014 (2015-01-28): sales $2.99B -0.7%; without currency +3.0%, return on capital 12.7% (-10.0bp);
+  operating margin 22.17% (-75.0bp); EPS $1.57 vs $1.55 (+1.3%), the company's adjusted figures where given
+  Activity: Q4 2014 sales -0.7%, without currency +3.0%; operating profit $663M and diluted EPS $1.57 excluding the Venezuela currency devaluation charge ($0.45 a share), a bond redemption and a pension settlement; the year-ago quarter excluding its bond redemption and income tax benefit; $525M and $1.03 as reported; sales growth without currency as the release states it ('3% above the prior-year quarter excluding negative currency translation effects')
+  FY15 guide: EPS $6.15-6.50 (Q4 2014 release; as guided, with no item excluded); sales $12-12.4B (Q4 2014 release; 'assumes a negative currency impact of about 6% versus 2014'), -2.22% to +1.03% on FY14's $12.273B; Q1 2015 EPS $1.39-1.47 (Q4 2014 release; display only)
+
+  FY2015E EPS check:  $12.2B × 19.5% pre-tax × (1−28.8%) ÷ 0.294B  =  $5.77  (FY2015E: the Q4 2014 release's $6.15-6.50 a diluted share (as guided, with no item excluded), midpoint = $6.325)
+  FY2017E BEAR check: $12.2B × 19.5% ÷ 0.286B  =  $5.91  (scenario $5.71)
+  FY2017E BULL check: $13.5B × 19.9% ÷ 0.286B  =  $6.68  (scenario $7.76)
+  Every 1pp of pre-tax margin ≈ $0.30 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth ex currency            -3.0%    ≥2.0%    ≥7.0%   ≥14.0%     +3.0%  ◦ BASE  ██░░
+  EPS growth (adjusted)              -52.0%  ≥-17.0%   ≥18.0%   ≥26.0%     +1.3%  ◦ BASE  ██░░
+  Sales growth                       -16.0%   ≥-4.0%    ≥8.0%   ≥17.0%     -0.7%  ◦ BASE  ██░░
+  Op. margin chg (adjusted)         -340.0bp  ≥-160.0bp  ≥20.0bp  ≥140.0bp   -75.0bp  ◦ BASE  ██░░
+  After-tax ROC change              -330.0bp  ≥-160.0bp  ≥10.0bp  ≥180.0bp   -10.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.16 / 4.00  (back-solved from $124 + 15% hurdle)
+  SCA adjustment:    -0.01  ·  EPP-distance adj +0.00  →  Adj composite 1.99  →  Gap -1.17  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 sales +2.9%, without currency +5.9%; Q4 ex currency +3.0%, operating margin 22.17% (-75bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 19.6x FY15E vs a 19.3x 10-yr median (59th percentile of its own range)  (-0.15 × 25%  =  -0.037)
+    -  Growth vs own history: FY15 sales guide -2.22% to +1.03% vs a 8.7% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY14 free cash flow $1.18B (operating cash flow $2.868B less capital spending $1.689B), dividend $2.86 a year, On January 28, 2014, the Company's board of directors approved the repurchase of $1.5 billion of its common stock  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth ex currency             +3.0%     -3.0%   -6.0%  Volumes fall with industrial output
+  EPS growth (adjusted)                +1.3%    -52.0%  -53.3%  Volume deleverage outruns cost actions
+  Sales growth                         -0.7%    -16.0%  -15.3%  Volumes and a stronger dollar cut sales
+  Op. margin chg (adjusted)          -75.0bp  -340.0bp  -265.0bp  Deleverage and energy costs hit margins
+  After-tax ROC change               -10.0bp  -330.0bp  -320.0bp  New plants earn less than planned
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers industrial gases
+
+  Bear composite:  1.00  →  Bear scenario price: ~$107  (model)  /  $97 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: Sales growth ex currency went from +5.3% (Q3 2014) to +3.0% (Q4 2014);
+  the bear case needs EPS (+1.3% now) and sales
+  (-0.7% now) to give way as well. On-site gases are
+  sold under long-term contracts; the bear needs volume to fall in most regions at once.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.33  (FY2015E: the Q4 2014 release's $6.15-6.50 a diluted share (as guided, with no item excluded), midpoint = $6.325)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2005 17.5x, 2006 17.0x, 2007 16.3x, 2008 11.4x, 2009 13.5x, 2010 15.6x, 2011 16.4x, 2012 18.3x, 2013 18.2x, 2014 18.9x, 2015 19.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $108/share
+  Current $124 vs Updated EPP $108:  +15%  moderate distance to floor
+  Bear $97 vs Updated EPP $108:  -10%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth ex currency                     2.0       -1.0   BASE floor (vs +3 now)
+  EPS growth (adjusted)                      -17.0      -18.3   BASE floor (vs +1 now)
+  Sales growth                                -4.0       -3.3   BASE floor (vs -1 now)
+  Op. margin chg (adjusted)                 -160.0      -85.0   BASE floor (vs -75 now)
+  After-tax ROC change                      -160.0     -150.0   BASE floor (vs -10 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.33 × (1+0.0%)² = $6.33
+  At 19x P/E (conservative):  $120/share
+  + Cumul. dividends (2yr):  +$5.89/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $120  (▼4 from $124)
+  Conservative total return:  +2% over 2yr  = +1%/yr
+
+  At 19.6x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2017E EPS of $6.21,
+  i.e. -0.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $117.32  –  $134.84  (at 37th pct of range)
+  Annual dividend:      $2.86/share  (yield 2.3%)
+  Realized vol (1yr):   15% annualized
+  Beta vs broad market: 0.92
+  1-sigma range (1yr):  $106  –  $142  ($124 ± 15%)
+  2-sigma range (1yr):  $88  –  $160
+  ────────────────────────────────────────────────────────────
+  Bear $97 requires:  ~1.5σ price move  (within normal vol range)
+  An industrial gas company with a 0.9 beta: the stock is +4% off its October
+  low while Sales growth ex currency went from +5.3% (Q3 2014) to +3.0% (Q4 2014).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.71  17.0x  $     97    17.6%      3.9%   +13.7pp  EPS -5.0%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
+  BASE        6.40  19.3x  $    124    61.5%     13.6%   +47.9pp  EPS +0.6%/yr (FY15 sales guide + margin + buyback); P/E at its 10-yr median
+  BULL        7.76  20.4x  $    158    17.6%     47.4%   -29.8pp  EPS +10.8%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.16  21.2x  $    194     3.3%     35.1%   -31.8pp  EPS +20.3%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $128  /  Market EV: $164  /  Current: $124
+  Conservative EV (2yr, ④): $120 + $5.89 divs = $126 total value
+  Downside (→ Bear $97): 21.6%   Upside (→ Bull $158): 27.6%   Ratio B 0.78x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $124 the market needs $164 in two years —
+  above the BULL case. That is a market composite of 3.16 against a model
+  read of 1.99: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.78x     +15%    -1.17  OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.48x     +15%    -0.76  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.18x     +15%    -1.37  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.61x     +15%    -1.02  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.99x     +15%    -1.30  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.78x     +15%    -0.87  OVERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.78x      -2%    -0.97  OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.78x     +15%    -0.66  OVERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2015 print — the next read on sales ex currency (+3.0% now) and return on capital (12.7% now)
+  (2) Margins — operating -75.0bp in Q4 2014 (adjusted): volume, price against energy costs, productivity
+  (3) The FY15 outlook — EPS $6.15-6.50 (Q4 2014 release, as guided, with no item excluded)
+  (4) FY15 sales guide $12-12.4B (Q4 2014 release)
+  (5) Capital return at 20x — On January 28, 2014, the Company's board of directors approved the repurchase of $1.5 billion of its common stock: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $108  |  ADD below ~$105  |  TRIM above $158
+════════════════════════════════════════════════════════════════════════
+
