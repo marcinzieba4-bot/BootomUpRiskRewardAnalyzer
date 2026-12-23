@@ -6,6 +6,7 @@ source is dated after AS_OF is refused. In memory; nothing in the repository cha
     python3 retro/generators/mcd/controls_mcd.py [--from 2008-01-01] [--to 2009-12-31] [--facts-from 2007-01-01]
     python3 retro/generators/mcd/controls_mcd.py --from 2010-01-01 --to 2013-12-31 --facts-from 2010-01-01
     python3 retro/generators/mcd/controls_mcd.py --from 2014-01-06 --to 2017-12-31 --facts-from 2014-01-01
+    python3 retro/generators/mcd/controls_mcd.py --from 2018-01-01 --to 2021-12-31 --facts-from 2018-01-01
 """
 import argparse
 import contextlib
@@ -61,7 +62,7 @@ def latest_eps(v, by=0.1):
 KINDS = {"comps": ("prints", lambda x: f"{x['quarter']} comparable sales", lambda x: x.update(comps_pct=x["comps_pct"] + 1)),
          "margin": ("prints", lambda x: f"{x['quarter']} restaurant expenses", expenses),
          "fy": ("prints", lambda x: f"{x['quarter']} full-year EPS", lambda x: x["fy_actual"].update(eps_normalized=x["fy_actual"]["eps_normalized"] + 0.1)),
-         "restates": ("prints", lambda x: f"{x['quarter']} restated 2006 EPS", lambda x: x["fy_actual"]["restates"]["2006"].update(eps_normalized=2.0)),
+         "restates": ("prints", lambda x: f"{x['quarter']} restated {min(x['fy_actual']['restates'])} EPS", lambda x: min(x["fy_actual"]["restates"].items())[1].update(eps_normalized=2.0)),
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} 10-K, latest EPS", latest_eps),
          "outlook": ("guides", lambda x: f"{x['doc']} outlook", lambda x: x.update(words="CTRL", **({"standing": "CTRL"} if "standing" in x else {}))),
          "words": ("quarter_words", lambda x: f"{x['doc']} words", lambda x: x.update(words="CTRL")),

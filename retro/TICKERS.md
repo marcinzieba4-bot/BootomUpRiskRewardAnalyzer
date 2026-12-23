@@ -5403,6 +5403,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   in an EPS. Still no guide in numbers; the 2016 targets (Systemwide sales, operating income) are text. The 8-K of 2015-09-18 recasts the segments and is a vintage for the bridge only. ECOMMERCE, STREAMING and
   ENERGY_TRANSITION are out of scope. RICH on all 208 dates; AVOID 154, BUY 34 (all in 2014), ACCUMULATE 12, WATCHLIST 8. BASE turns negative in late 2014 and late 2017, because selling restaurants cuts revenue.
   Details: retro/README.md, "MCD 2014-2017".
+  **2018-2021** (209 dates, none refused; `gen_mcd_2018.py`): from 2017 EPS is the company's own figure without one-off items ($6.66, $7.90, $7.84, $6.05); 2016 stays at $5.44, as no filing prints one for it. The 8-K of
+  2019-02-25 recasts the segments (bridge only); "Other revenues" joins total revenues in 2020. The 2020 outlook is withdrawn on 2020-04-08; the 2021 outlook gives growth and margin in words, so there is still no guide in
+  numbers. EV and CRYPTO are out of scope. RICH 206, FAIR 2, CHEAP 1 (2020-03-20); AVOID 196. 2020 stays in the history and anchors 2021 (34-44x), and Q2 2021's +49% enters BASE without a cap: those 13 dates are the
+  least reliable. Details: retro/README.md, "MCD 2018-2021".
 <!-- MCD notes end -->
 <!-- ABNB notes start -->
   ABNB (Airbnb, Inc., CIK 0001559720, Nasdaq; in staging, 2023-02-16 to 2026-12-18, 201 dates): the stock lists on 2020-12-10. 675 dates before it have no
