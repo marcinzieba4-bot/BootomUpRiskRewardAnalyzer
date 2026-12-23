@@ -1,4 +1,4 @@
-# OXY 2008-2021: findings (HINDSIGHT)
+# OXY 2008-2026: findings (HINDSIGHT)
 
 **Everything here uses prices from after the as-of dates.** These are labels and hypotheses. They are never inputs to a fact sheet, a
 builder, a threshold or another ticker's models, and nothing in the OXY build was changed after they were computed (2026-12-23). Tables:
@@ -271,3 +271,130 @@ Two-year windows overlap: this is one episode (the purchase of Anadarko, the slu
    (to 2020-02-21) and 40 cleared.
 5. **FAIR carried nothing here.** Its 14 dates of the winter of 2018-2019 returned a median of -64.6%, its 18 of 2021 +133.3%; the call failed on all 32.
 6. **Leaving FY2019 out for its marks to market would have scored better in 2021 and is no evidence for it.** That variant turns 25 dates from 2021-02-12 to 07-30 CHEAP; they returned a median of +129.9%, as did every date of the recovery.
+
+# 2022-2026
+
+Computed on 2026-12-23, after the build, the validation outputs, the README section and the firewall result were committed. Tables:
+`retro/generators/oxy/findings_tables.py 2022,2023,2024,2025,2026`; per date: `SERIES.md`. Yahoo's dividends of 2022-2026 equal the amounts declared in the filings, quarter by quarter. The 104 dates from 2024-12-27 have no two-year horizon yet and are
+in none of these tables; 52 of them have one year.
+
+The call failed on almost every scored date. It held on 10 of 155: 10 of 139 CHEAP and none of 16 FAIR. The first seven dates of 2022, at $33-43, did well (median +58.7%, all seven beat SPY). The 148 after them, at $39-74, returned a median of -16.4% and two beat SPY. The tier
+said BUY on all 155.
+
+## Two-year total returns, 2022-2026
+
+| Group | Dates | Median | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| all | 155 | -15.1% | -38.6% to +81.2% | 9 | 9 | -13.4% | 10 |
+| 2022 | 52 | +2.4% | -28.9% to +81.2% | 8 | 9 | -1.4% | 9 |
+| 2023 | 52 | -24.8% | -38.6% to -12.8% | 0 | 0 | -16.0% | 0 |
+| 2024 | 51 | -2.2% | -26.9% to +33.1% | 1 | 0 | -20.9% | 1 |
+| FAIR, 2022 | 14 | -22.0% | -28.9% to -10.7% | 0 | 0 | -14.9% | 0 |
+| FAIR, 2024 | 2 | -9.9% | -13.3% to -6.4% | 0 | 0 | -34.8% | 0 |
+| CHEAP, 2022 | 38 | +9.1% | -22.9% to +81.2% | 8 | 9 | +3.8% | 9 |
+| CHEAP, 2023 | 52 | -24.8% | -38.6% to -12.8% | 0 | 0 | -16.0% | 0 |
+| CHEAP, 2024 | 49 | -2.0% | -26.9% to +33.1% | 1 | 0 | -20.6% | 1 |
+| tier BUY | 155 | -15.1% | -38.6% to +81.2% | 9 | 9 | -13.4% | 10 |
+| Q3 2021 print (2022-01-07 to 2022-02-18) | 7 | +58.7% | +36.6% to +81.2% | 7 | 7 | +62.4% | 7 |
+| Q4 2021 print (2022-02-25 to 2022-05-06) | 11 | +14.7% | +2.2% to +58.1% | 1 | 2 | +4.9% | 2 |
+| Q1 2022 print (2022-05-12 to 2022-07-29) | 12 | +2.7% | -11.9% to +12.4% | 0 | 0 | +2.0% | 0 |
+| Q2 2022 print (2022-08-04 to 2022-11-04) | 14 | -17.6% | -28.9% to +2.8% | 0 | 0 | -10.2% | 0 |
+| Q3 2022 print (2022-11-10 to 2023-02-24) | 16 | -22.2% | -26.4% to -12.8% | 0 | 0 | -10.7% | 0 |
+| Q4 2022 print (2023-03-01 to 2023-05-05) | 10 | -25.3% | -38.6% to -14.8% | 0 | 0 | -12.3% | 0 |
+| Q1 2023 print (2023-05-11 to 2023-07-28) | 12 | -24.5% | -27.8% to -18.5% | 0 | 0 | -14.7% | 0 |
+| Q2 2023 print (2023-08-04 to 2023-11-03) | 14 | -28.5% | -34.3% to -22.2% | 0 | 0 | -27.4% | 0 |
+| Q3 2023 print (2023-11-09 to 2024-02-09) | 14 | -25.9% | -30.8% to -15.6% | 0 | 0 | -24.4% | 0 |
+| Q4 2023 print (2024-02-16 to 2024-05-03) | 12 | -8.9% | -20.8% to +3.4% | 0 | 0 | -30.1% | 0 |
+| Q1 2024 print (2024-05-09 to 2024-08-02) | 13 | -6.4% | -17.7% to +2.3% | 0 | 0 | -21.6% | 0 |
+| Q2 2024 print (2024-08-09 to 2024-11-08) | 14 | +15.4% | -1.0% to +33.1% | 1 | 0 | -1.8% | 1 |
+| Q3 2024 print (2024-11-14 to 2024-12-20) | 6 | +10.8% | +7.6% to +19.9% | 0 | 0 | +11.0% | 0 |
+
+Over three years 3 of 103 dates cleared the hurdle and 3 beat SPY. The largest drawdown within two years was -47.9% (from 2023-04-14 on), the smallest -26.9%.
+
+## By distance to the EPP floor on the as-of date, 2022-2026
+
+| Price against the floor | Dates | Median | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| at or below the floor | 65 | -23.6% | -38.6% to +33.1% | 1 | 0 | -15.9% | 1 |
+| up to 40% above | 31 | -5.9% | -20.8% to +58.1% | 1 | 1 | -23.7% | 1 |
+| 40% to 100% above | 45 | +2.8% | -23.8% to +81.2% | 7 | 8 | +2.2% | 8 |
+| more than 100% above | 14 | -22.0% | -28.9% to -10.7% | 0 | 0 | -14.9% | 0 |
+
+Two-year windows overlap: this is one episode (the oil price's peak of 2022 and the slide to 2025), not 155 independent observations.
+
+## One year on, for the dates without two
+
+The 51 dates of 2025 returned a median of +30.4% in one year, 12 points ahead of SPY; 41 cleared 15% and 35 beat SPY. All were CHEAP. The 52 dates from 2025-12-26 have no one-year return, so the 37 RICH dates and the 7 FAIR ones of 2026 are untested.
+
+## Hypotheses, to be tested on other tickers and periods, never fitted here
+
+1. **CHEAP on a peak year's earnings was the worst group.** The 50 dates on FY2022's $9.35, at 6-7 times it and at the bottom of their own range, returned a median of -25.6%, 71 points behind SPY; none cleared the hurdle or beat it. The quarters already earned a fifth to a half of the
+   year before. It is 2019 again (FY2018's $5.01, 54 dates, none right).
+2. **Unanimity of the robustness variants pointed the wrong way.** The 82 unanimous dates returned a median of -20.6%, the 73 split ones -10.1%. The variants move the inputs of r2 together; none asks whether the year in use is a peak.
+3. **Below the EPP floor was no floor.** The 65 dates at or below it had a median of -23.6%, the 45 from 40% to 100% above it +2.8%. The floor is a multiple of the same peak earnings.
+4. **Better-argued variants would have been right more often here, which is no evidence for them.** Without FY2015 and FY2017, 118 of the 199 CHEAP dates turn FAIR or RICH, on a five-year window 71, and from late February 2022 to December 2024 almost any cautious label held. The same variants would have
+   to be judged on all tickers and years, not on this one slide.
+5. **The entry price ordered the returns inside the range:** the seven dates at $33-43 did best, and the 20 from August to December 2024, at $47-58, did better (median +14.4%, still behind SPY) than the 91 between November 2022 and early August 2024. That is one price path, seen from its end.
+
+# OXY across 2008-2026 (HINDSIGHT)
+
+Computed on 2026-12-23 by `python3 retro/tools/all_years_summary.py OXY` from the archived models and outcomes; nothing was rebuilt. Labels and
+hypotheses, **never inputs**. "The same call on every date" is the share of all scored dates on which that label would have been right: a label adds
+information only above it. "EPS of the history" compares the EPS a model uses with the yearly figures it holds. The 886 scored dates overlap heavily:
+they span about nine separate two-year periods, so small differences mean nothing.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 315 | 124 (39%) | 24% | +8.0% | -30.6 | 38% |
+| FAIR | 106 | 9 (8%) | 13% | +11.9% | -27.1 | 29% |
+| RICH | 465 | 405 (87%) | 76% | -4.4% | -28.5 | 13% |
+| All | 886 | 538 (61%) |  | -0.5% | -28.6 | 24% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 43.90-94.99 | 18/10/24 | +12.1% | +21.6 | 13 | 24 of 52 |
+| 2009 | 50.06-82.47 | 22/3/28 | +57.9% | +11.3 | 32 | 33 of 53 |
+| 2010 | 75.06-98.10 | 0/0/52 | +10.6% | -16.9 | 5 | 41 of 52 |
+| 2011 | 71.50-114.29 | 3/9/40 | -5.7% | -37.0 | 2 | 42 of 52 |
+| 2012 | 73.81-104.36 | 7/32/13 | +17.8% | -28.1 | 2 | 14 of 52 |
+| 2013 | 78.37-99.37 | 0/3/50 | -6.8% | -36.6 | 0 | 50 of 53 |
+| 2014 | 74.22-104.00 | 0/1/50 | -15.1% | -27.6 | 0 | 51 of 51 |
+| 2015 | 65.96-83.11 | 0/0/53 | -5.4% | -27.9 | 0 | 53 of 53 |
+| 2016 | 62.79-77.51 | 0/0/52 | +13.4% | -21.6 | 0 | 52 of 52 |
+| 2017 | 58.68-73.66 | 0/0/52 | -6.7% | -30.9 | 0 | 52 of 52 |
+| 2018 | 59.98-85.47 | 0/8/44 | -72.3% | -90.9 | 0 | 44 of 52 |
+| 2019 | 37.71-68.04 | 46/6/0 | -40.6% | -94.2 | 0 | 0 of 52 |
+| 2020 | 9.13-45.90 | 53/0/0 | +307.8% | +258.1 | 45 | 45 of 53 |
+| 2021 | 20.06-33.93 | 27/18/7 | +125.9% | +124.4 | 52 | 27 of 52 |
+| 2022 | 33.21-73.55 | 38/14/0 | +2.4% | -41.3 | 8 | 9 of 52 |
+| 2023 | 56.07-66.91 | 52/0/0 | -24.8% | -72.1 | 0 | 0 of 52 |
+| 2024 | 47.13-69.25 | 49/2/0 | -2.2% | -41.6 | 1 | 1 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 356 | +3.1% | -29.6 | 38% |
+| tier ACCUMULATE | 52 | +19.0% | -23.6 | 29% |
+| tier WATCHLIST | 67 | +14.7% | -20.9 | 48% |
+| tier AVOID | 411 | -6.2% | -30.1 | 7% |
+| price below the EPP floor | 153 | -19.1% | -66.3 | 28% |
+| price above the EPP floor | 733 | +1.4% | -27.4 | 23% |
+| CHEAP on the highest EPS of the history | 90 | -18.3% | -61.3 | 44% |
+| CHEAP on a lower EPS | 225 | +10.3% | -29.1 | 36% |
+| label holds in every robustness variant | 560 | -4.1% | -28.7 | 21% |
+| label changes in some variant | 326 | +4.7% | -28.4 | 29% |
+
+- **The stock itself decided most calls.** Over two years OXY returned a median of -0.5% and trailed SPY on 76% of the dates. RICH was right on 87% of its dates against 76% for calling every date RICH, CHEAP on 39% against 24%; FAIR (8% against 13%) did worse. Two labels carry some
+  information, and a constant "will lag" would have beaten the model (76% against 61%).
+- **CHEAP was right in two crashes and wrong everywhere else.** The 35 CHEAP dates from October 2008 to 2009 and the 79 from 2020-02-28 to 2022-02-18 were right on all 114. The other 201 were right on 10 and returned a median of -17.9%, 66 points behind SPY. In the crashes the price
+  had fallen; in 2019 and 2023 the earnings in use were about to.
+- **All 99 dates below $34 cleared the hurdle,** and 98 beat SPY. They are one episode, 2020-02-28 to 2022-01-21.
+- **The entry price ranked the returns best (Spearman -0.31), then Ratio B (-0.19), the EPP gap (-0.16) and the P/E percentile (-0.15).** The entry price is right inside all seventeen years. The adjusted gap (-0.02) carries nothing and the proxy composite (-0.21) has the wrong sign: strong quarters came near the
+  tops. Read the year counts with care: the end prices of one year's dates overlap, so a lower entry price raises the return by arithmetic. The figure across all dates is the harder test.
+- **The EPP floor did not work for this producer.** Below it 43 of 153 dates beat SPY, 40 of them in 2020 and 3 in 2009; none did in 2019 (0 of 37), 2023 (0 of 44) or 2024 (0 of 21). The floor is a multiple of the last full year's EPS and falls after the earnings do. More than 100% above it 4 of 292 dates cleared the
+  hurdle.
+- **BUY meant little:** 356 dates carried it and 38% beat SPY, with a median 30 points behind. AVOID was the useful tier: 93% of its 411 calls held and 7% of the dates beat SPY.
+- **Agreement of the robustness variants** made the calls right more often (73% against 40%), because most unanimous dates are RICH; the return itself was no better (-4.1% against +4.7%).
+- **The kind** is DURABLE on every date, by the rule that reads the 10-K's own words. A producer whose adjusted EPS went from $4.83 to $0.12 and from $1.45 to a loss to $9.35 is cyclical in all but the wording. The label moves no price state.
+- **Not scored yet:** 52 CHEAP dates from late December 2024 to December 2025 returned a median of +30.1% in one year and 35 beat SPY. The last date, 2026-12-18 ($50.14), is RICH with an AVOID tier.
+- **Hypotheses, to test elsewhere and never to fold into OXY's method:** (1) for a producer, CHEAP is worth reading when the price has fallen and not when the last year was a peak; (2) a panic floor built on one year's EPS needs earnings that have already fallen; (3) debt and pending purchases, which r2
+  does not read, preceded the worst group (2018-2019).
