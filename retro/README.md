@@ -100244,7 +100244,9 @@ How far each call moves the classes (`sens_emr_2018.py`; no outcome consulted):
 a deal). `leak_scan`: 0 hits in 81,914 pairs, positive control 209 of 209. `forward_refs`: 1, read: April 2020's sentence on demand "through the first half of 2021". `selftext`: 4 misses in 958 tokens (`--allow EMO`), all read: two
 profits before restructuring (`$2,954M`, `$2,632M`), each the sum of lines in the cited statement. Models of each vintage were read by eye.
 
-**Firewall:** PENDING
+**Firewall** (after the build and this section were committed, before any outcome): 30 cutoffs, one at a time in each of four copies of the checkout; 0 files changed and 0 models hold planted text at every one. They are the range's first day and its
+first model's, every print, 10-K, guide and deal date, the 10-Qs of 2018-02-07 and 2019-02-06, EV's 2020-01-01, CRYPTO's 2020-10-21 and 2022-01-01. Positive controls: a print, a guide and a vintage planted on 2019-03-12 reach 2019-03-15 and not
+2019-03-08, and a source dated after AS_OF is refused. Every date folder holds the same files and no stray date is left at the seam.
 
 **Regression.** Shared files gain only EMR's entries. No anachronism entry was added; AspenTech first appears in the model of 2021-10-15, three days after the 8-K that names it, and no model names Aventics or Vertiv.
 
