@@ -99962,7 +99962,8 @@ How far each call moves the classes (`sens_tt_2010.py`; no outcome consulted):
 
 **Scoring.** `retro_tool.py outcome` needs no change for the distribution: Yahoo's 1252:1000 already lowers the closes before 2013-12-02, so a return across that day holds Allegion's value once, as if kept in the shares, and Yahoo lists no dividend for it. The outcomes of 2008-2009 end by 2012-12-31 and do not meet the day.
 
-**Firewall.** Runs after this section is committed; the result is added below before any outcome is computed.
+**Firewall** (after the build and this part were committed, before any outcome; one cutoff at a time). At all 32 cutoffs, 2010-01-08, the 29 source dates, 2012-10-30 (CLOUD) and 2014-01-01, 0 files changed and 0 of the 105 to 314 models before each hold planted text. The planted facts include a year left out of the
+history and a distribution of shares. Positive controls: a vintage and a guide planted on 2012-06-05 reach 2012-06-08 and not 2012-06-01; a guide whose source is dated after AS_OF, and a price factor without a record, are refused.
 
 **Regression.** The 105 earlier models are unchanged. Of the shared files only TT's own block in `firewall.py` changes; `taxonomy_eras.json` needs no new entry (Allegion, 2013-06-28, stands).
 
