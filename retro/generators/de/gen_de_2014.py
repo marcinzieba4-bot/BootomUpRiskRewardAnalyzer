@@ -244,10 +244,14 @@ exec(compile(_v, "gen_de_2010.py (vintages)", "exec"))
 for k in ("history_vintages", "prints", "guides", "dividends", "notes"):
     assert [x["published"] for x in sheet[k]] == sorted(x["published"] for x in sheet[k]), k
 
-# ── prices: the 10-Ks' quarterly highs and lows (the year-end closes are no longer printed), against Yahoo's ──
+# ── prices: the 10-Ks' quarterly highs and lows and closes at the fiscal year's last trading day, against Yahoo's ──
 _p = _part("# ── prices: the 10-Ks' quarterly", "for sid, d, v in ((", _src10)
 exec(compile(_sub(_p, ('(("DR39", (2010, 2009)), ("DR52", (2012, 2011)), ("DR61", (2013, 2012)))', '(("DR69", (2014, 2013)), ("DR80", (2016, 2015)), ("DR87", (2017, 2016)))'),
                   ("sx[1] + 12]", "sx[1] + 16]"), ('need(sid, R_[n][j]).split(" | ")[1:5]', '[x for x in need(sid, R_[n][j]).split(" | ")[1:] if is_num(norm(x))]')), "gen_de_2010.py (prices)", "exec"))
+for sid, d, v in (("DR69", "2014-10-31", "85.54"), ("DR74", "2015-10-30", "78.00"), ("DR80", "2016-10-28", "87.17"), ("DR87", "2017-10-27", "133.25")):
+    need(sid, f"closing common stock price of ${v} per share")
+    assert f"{PX[d][2]:.2f}" == v, (d, PX[d])
+need("DR74", "historically and continues to use a 52/53 week fiscal year ending on the last Sunday in the reporting period"), need("DR74", "Fiscal year 2014 contained 53 weeks.")
 print("price checks:", pc, "off by more than 1.2%:", off_)
 
 exec(compile(_sub(_src10[_src10.index('if "--check" in sys.argv:'):], ("checklist_2010.json", "checklist_2014.json")), "gen_de_2010.py (write)", "exec"))

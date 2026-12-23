@@ -99978,7 +99978,7 @@ Same method (r2), encodings, engine, signals and thresholds as the two earlier r
 ```bash
 python3 retro/tools/edgar.py index 315189 DIR                 # then the fetch command in gen_de_2014.py's docstring
 python3 -I retro/generators/de/gen_de_2014.py DIR             # -> retro/facts/DE.json, DIR/checklist_2014.json (--check compares)
-python3 -I retro/tools/verbatim.py DIR/checklist_2014.json    # 578/578
+python3 -I retro/tools/verbatim.py DIR/checklist_2014.json    # 584/584
 python3 retro/build_de.py --weekly 2014-01-06 2017-12-29      # 208 dates, 2014-01-10 .. 2017-12-29, none refused
 python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DE/201[4-7]*/ --no-index
 python3 retro/generators/de/controls_de.py --start 2014-01-01 --end 2017-12-31 --from 2013-08-01 --to 2017-12-31
@@ -99995,11 +99995,12 @@ item text (retail comments, call notices, directors, bylaws, votes). The 10-K/A 
 **Dates.** The releases were accepted before the open: at 09:00-09:09 ET to February 2016, at 06:04-06:56 from May 2016. Nine of the 16 came on a Friday, the week's last trading day, so those weeks are dated the release day; the other seven are dated the
 next trading day (2014-11-28, 2015-11-27, 2016-11-25 and 2017-11-24 in Thanksgiving weeks). The four 10-Ks were accepted during the session.
 
-**The fiscal calendar, a correction.** The first range's part says there is no 53-week year. From 2016 the company states that it "has historically and continues to use" a 52/53-week year ending on the last Sunday of the period, with
-53 weeks in fiscal 2014 (10-K/A of 2016-02-01, then the 10-Qs); reports before that are dated to calendar month-ends "for ease of presentation". The releases print the actual dates from Q1 FY2017 (January 29, 2017). The builder keeps
+**The fiscal calendar, a correction.** The first range's part says there is no 53-week year. The FY2015 10-K (2015-12-18) states that the company "has historically and continues to use" a 52/53-week year ending on the last Sunday of the period, with
+53 weeks in fiscal 2014; the statements to fiscal 2016 are dated to calendar month-ends "for ease of presentation". The releases print the actual dates from Q1 FY2017 (January 29, 2017). The builder keeps
 November 1 as the first day of a fiscal year, in every range: using the stated year-ends of 2013 to 2017 moves 0 classes and 0 tiers.
 
-**Prices.** Of 48 quarterly highs and lows (fiscal 2013-2017 as printed in three 10-Ks) one is off by more than 1.2%, the same one as before (the quarter to January 2013). These 10-Ks no longer print a year-end close.
+**Prices.** Of 48 quarterly highs and lows (fiscal 2013-2017 as printed in three 10-Ks) one is off by more than 1.2%, the same one as before (the quarter to January 2013). Yahoo's closes
+equal the four year-end closes the 10-Ks print ($85.54, $78.00, $87.17 and $133.25, the last two on the Fridays before the fiscal year-ends).
 
 **Encodings new in this range.**
 
@@ -100091,7 +100092,7 @@ How far each call moves the classes (`sens_de_2014.py`; no outcome consulted):
 | no net buyback in BASE / total revenue for equipment sales | 0 / 0 | 0 / 0 |
 | every data signal at BEAR / at XBULL | 46 / 14 | 0 / 0 |
 
-**Validation.** Verbatim 578/578. The generator asserts the identities of the earlier ranges (divisions, year-ago quarters against their own release, quarters against the year, release against 10-K, no year restated) and the sheet's earlier facts unchanged (`BASE_SHA`).
+**Validation.** Verbatim 584/584. The generator asserts the identities of the earlier ranges (divisions, year-ago quarters against their own release, quarters against the year, release against 10-K, no year restated) and the sheet's earlier facts unchanged (`BASE_SHA`).
 `retro_tool run` passes on all 208; 34 dates draw a warning for the next year named in the release's own outlook. Controls: 96, on the 208 dates and 2014-01-03; none changes an earlier date, 7 inert (the Q3 FY2013 release's, the Q4 FY2013 full-year EPS, a note of
 October 2013 and the 2001 and 2002 figures, all out of force before the range). `leak_scan`: 0 hits, positive control 208 of 208. `forward_refs`: 4, the company's own outlook sentences. `selftext`: 2 misses, read and false ($1,174M and $2,771M,
 rounded from $1,173.9M and $2,770.7M). Models of each vintage were read by eye.
