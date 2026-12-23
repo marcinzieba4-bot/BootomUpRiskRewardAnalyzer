@@ -96491,7 +96491,7 @@ The hindsight results are in `staging/retrospective/ABNB/FINDINGS.md` (computed 
 
 <!-- end of ABNB -->
 
-## AMZN (Amazon.com, Inc.): the hundred-and-forty-fifth ticker, in staging, 2008-2009
+## AMZN (Amazon.com, Inc.): the hundred-and-forty-fifth ticker, in staging, 2008-2013
 
 The AMZN series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/AMZN.json`), generator
 (`retro/generators/amzn/gen_amzn.py`), builder (`retro/build_amzn.py`, the NFLX builder without its subscriber fields) and engine
@@ -96602,6 +96602,92 @@ unchanged. The builder refuses, until an encoding is decided: a missing next-qua
 events, dividends and a split after the first fact. Test FY2012 and any later loss year on its own 10-K. The restated-quarter field of NFLX is not carried over.
 
 The hindsight results are in `staging/retrospective/AMZN/FINDINGS.md`: hypotheses, never inputs.
+
+### AMZN 2010-2013: the FY2009-FY2012 vintages, FY2012 excluded as a loss year, loss-making guides, CLOUD out of scope
+
+209 weekly dates, 2010-01-08 to 2013-12-31, none refused, on the same method (r2), engine and rule-T thresholds. The fact sheet only gains facts: `gen_amzn_2010.py`
+strips its own additions, requires the rest to be the 2008-2009 sheet byte for byte (a SHA-256), and appends. The 105 earlier models rebuild byte for byte.
+
+```bash
+python3 retro/tools/edgar.py fetch 1018724 <dir> --from 1997-01-01 --to 2013-12-31 --forms 8-K 8-K/A 10-K 10-K405 10-K/A 10-Q
+python3 -I retro/generators/amzn/gen_amzn_2010.py --filings <dir> --check     # the sheet on disk, byte for byte
+python3 -I retro/tools/verbatim.py <dir>/checklist_amzn_2010.json             # 540/540
+python3 retro/build_amzn.py --weekly 2010-01-04 2013-12-31                    # 209 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AMZN/201[0-3]-*/ --no-index
+python3 retro/generators/amzn/controls_amzn.py --start 2010-01-04 --end 2013-12-31 --from 2010-01-01
+python3 retro/generators/amzn/sens_amzn_2010.py <scratch>
+```
+
+A full-data batch. Read, by script on labelled rows and in targeted excerpts: the 16 earnings releases of Q4 2009 to Q3 2013, the FY2009-FY2012 10-Ks, the 12 10-Qs (net sales,
+operating income and EPS equal the releases'), the first item of every other 8-K, and by search for guidance words the four shareholder letters, the Quidsi and Kiva announcements and
+the November 2012 note prospectuses. The 10-K/A of 2011-02-28 only adds an exhibit index. **Not read:** the calls, the proxy statements and the 10-Qs' notes. The new sources
+are `AMZ34`-`AMZ53`. Decided on 2026-12-23, before any 2010-2013 outcome was computed and without opening the 2008-2009 outcomes or findings:
+
+- **Release timing.** Every earnings 8-K was accepted after the close (16:07-16:39 ET) and counts from the next trading day. Each 10-K was accepted on the evening of its Q4 release, so
+  both count from one day: 2010-01-29, 2011-01-28, 2012-02-01, 2013-01-30.
+- **History.** Each year from the latest 10-K that reports it; a year the five-year table no longer reaches keeps the latest earlier 10-K. No figure was restated (asserted): FY09 $2.04,
+  FY10 $2.53, FY11 $1.37. The history and window still start with FY2004.
+- **FY2012 is excluded: a loss with no published figure without its one-offs.** GAAP is $(0.09) a share, a $39M loss. The FY2012 10-K lists $170M of impairment charges at LivingSocial,
+  an equity-method investee, beside $75M and $37M of gains in the same line. The Q3 2012 release gives $0.37 a share for that quarter alone. No filing prints a full-year figure without
+  the items, and none is derived from a per-share effect (the PEP and SCHW rule). As the latest year it takes the NKE FY2018 encoding: its days leave the window ("ex-FY12"), its
+  sales, shares and margins stay, and **FY2011's $1.37 stands for FY2013E on every date from 2013-01-31**.
+- **FY2009 to FY2011 pass the one-off tests:** the $51M settlement of 2009, and $163M of dilution and sale gains in 2011 against $631M of net income.
+- **BASE** is the next-quarter net sales guide, given in every release. No release gives a full-year range, so the segment bridge applies the quarter's growth to the year.
+- **Operating income guides reach into losses from the Q3 2011 release.** Each end prints on its own, a loss in parentheses. The Q2 2013 release guides an "Operating loss ... between $440 million and
+  $65 million", stored as $(440)M to $(65)M. Display only: no margin step.
+- **Statement changes.** The releases print no gross profit row from Q1 2010, so gross profit is net sales less cost of sales, the same definition (asserted on the Q4 2009 release). From the Q4 2010 to the Q3
+  2012 release the balance sheet has one long-term liabilities line and no debt line; the balance text names it so.
+- **CLOUD is out of scope** (live from 2012-10-30, first on 2012-11-02). Its scope is public cloud displacing on-premise systems, and Amazon sells that service: "We serve developers and enterprises
+  of all sizes through AWS, which provides access to technology infrastructure that enables virtually any type of business." (the FY2011 and FY2012 10-Ks). The "why" quotes it; the watch list stays
+  empty (the NFLX and GOOG reading). Text only.
+- **No dividend. DURABLE, risk 2:** no 10-K contains "cyclical" (asserted). No split or distribution in the range.
+- **Prices.** From the FY2009 10-K the tables give sale prices, not closes. All 32 quarterly highs and lows of 2009-2012 match the price data's daily highs and lows to the cent.
+- **Adds nothing:** Quidsi, Kiva, the Seattle office purchase and the $3.0B of notes of November 2012 (each in the next balance sheet), director and vote 8-Ks.
+- **Anachronism list:** unchanged.
+
+**Checks.** `run` passes on 209 of 209 dates; 31 carry one false calendar-year warning (a trading-day count such as 2042). `leak_scan --show 9999`: 1 hit in 111,199 pairs, a coincidence (the
+2011-09-16 close, $239.30, and the Q3 2013 gross margin change, 239.3bp); positive control 209 of 209. `forward_refs`: 0. `selftext`: 7 misses of 760, each the script's own sum of the four published
+expense lines (checked). Controls: 43 altered facts, none changes an earlier date, 39 change later ones; the four inert ones are the Q4 releases' full-year figures, replaced by the 10-K of the
+same date. Firewall: at the end of this part.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 29, FAIR 13, RICH 167 of 209 dates; tiers BUY 1, ACCUMULATE 33, WATCHLIST 49, AVOID 126.** By year (CHEAP/FAIR/RICH): 2010 24/1/27, 2011 4/9/39, 2012 1/3/48, 2013 0/0/53.
+- **2010** moves with the price: 54-93x FY09's $2.04, CHEAP on 2010-01-29 and through most of March to August. **2011** runs at 64-98x FY10's $2.53.
+- **From 2012-02-02 every date is RICH and AVOID.** FY2011's EPS fell 46%, and the price is 131-207x $1.37 in 2012 and 186-294x in 2013, above the BULL price, so Ratio B is `inf`. In 2013 the $1.37 is
+  the EPS of a year before the last one: the multiple says more about the missing earnings than about the price.
+- **BASE** falls from +36.8%/yr (2010-01-29) to +16.8%, with a peak of +40.3% in mid-2011. BULL equals BASE throughout. BEAR is FY04 to FY05 (-43.9%) until FY2011 replaces it (-45.8%).
+- **The EPP floor** is 32x, then 36x, then 40-41x. No signal scores BEAR.
+
+How far each call moves the classes (209 dates rebuilt with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| **FY2003 kept at $0.08**, history and window from 2003 | 79 (RICH to FAIR 40, RICH to CHEAP 26, FAIR to CHEAP 13) | 125 |
+| every data signal at its BEAR value | 42 (to RICH 41) | 0 |
+| FY2004 at $0.81, derived without the tax benefit | 40 (RICH to FAIR 29) | 13 |
+| **FY2004 excluded too**, history and window from 2005 | 33 (RICH to FAIR 19) | 29 |
+| BASE on the low end of each guide | 27 (CHEAP to FAIR 20, FAIR to RICH 7) | 45 |
+| BASE on the high end of each guide | 22 | 54 |
+| BASE on the latest quarter's reported growth | 18 | 49 |
+| BASE on the latest quarter's growth excluding exchange rates | 9 | 30 |
+| every data signal at its XBULL value | 5 | 0 |
+| rule T on 2000-2006 | 5 | 0 |
+| FY2012 kept at a derived $0.28 or $0.04, or its days kept at $1.37 | 0 | 0 |
+| the growth factor on ten years of net sales; the sales signal excluding exchange rates | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- FY2003 out and FY2004 in, inherited from 2008-2009 and still the largest call (79, 33 and 40 classes); every other reading gives fewer RICH dates;
+- FY2012 out and FY2011's EPS carried through 2013, a rule applied as written (0 classes on any reading tried);
+- the guide midpoint as BASE, and no margin derived from guides that point to losses;
+- CLOUD out of scope (text only), and DURABLE (the label only);
+- the parts of the filings listed as not read.
+
+**For the range after 2013.** The next prints are the Q4 2013 release and the FY2013 10-K, both accepted on 2014-01-30 (counting from 2014-01-31). FY2012 will then no longer be the latest year: keep it in
+`eps_excluded` with a note that no longer calls it so. The generator's exclusion assertion names FY2012 only, so a later loss year stops it until tested. The builder still refuses ECOMMERCE, STREAMING
+and ENERGY_TRANSITION, a full stop until each is read on Amazon's own words, and events, dividends, an EPS guide and a split.
+
+**Firewall** (after the build, validation outputs and this section were committed, before any outcome): 0 files changed and no planted text at all 20 cutoffs: 2010-01-04, every print and 10-K date
+of the range, 2012-10-30 and 2012-11-02 (CLOUD), and 2014-01-01 (105 to 314 dates each). The planted vintage and print now also carry cloud words and a debt label.
 
 <!-- end of AMZN -->
 

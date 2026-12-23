@@ -1274,7 +1274,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                       opex_gap_pp=999.0, inventory_pct=999.0, inventory_gap_pp=999.0, op_margin=-50.0, op_margin_bp=-999.0, eps_q=0.01,
                       eps_q_prior=9.99, diluted_shares_m=1.0, cash_b=99.0, debt_b=99.0, sales_note="PLANTED", opex_note="PLANTED",
                       eps_note="PLANTED", shares_note="PLANTED", next_print="PLANTED", note="PLANTED", rows={"rev": "PLANTED"},
-                      header=["PLANTED"],
+                      header=["PLANTED"], debt_label="PLANTED",
                       raw=dict(sales_m=1, sales_prior_m=99, sales_prev_q_m=99, gross_profit_m=1, gross_profit_prior_m=1, op_income_m=-99,
                                op_income_prior_m=99, opex_m=99, opex_prior_m=1, inventories_m=99, inventories_prior_m=1, cash_m=1,
                                securities_m=1, debt_m=99, pretax_m=-99)),
@@ -8222,7 +8222,7 @@ try:
                  tax_rate=0.99, tax_note="PLANTED", fcf_b=-99.0, fcf_note="PLANTED", fcf_label="PLANTED", dividend_note="PLANTED",
                  cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED",
                  pe_window_start="1990-01-02", kind="CYCLICAL", margin_signal_name="PLANTED", fy_label="PLANTED",
-                 eps_first_excluded={"1990": "PLANTED"})
+                 eps_first_excluded={"1990": "PLANTED"}, cloud_quote="PLANTED", cloud_doc="PLANTED")
     # </AMZN firewall block>
     # <HLT firewall block>
     if TICKER == "HLT":    # (retro/README.md, "HLT") first the gate's test (the PSX encoding): in memory, a later history vintage with a

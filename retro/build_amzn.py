@@ -19,9 +19,15 @@ The method r2 inputs map as follows (retro/README.md, "AMZN"; decided before any
   - no margin step: the operating income guides, for the quarter and the year, are dollar ranges and display only (no margin is derived from
     two guided figures: the MSFT, AAPL and AVGO rule); the fiscal-year net sales range sets the segment bridge's total only.
   - no dividend. A Q4 release's twelve-month columns extend the history until the next 10-K.
+  - a year that is a loss with no published figure without its one-offs, as the latest year, leaves the EPS history and the P/E window alone
+    ('excluded_note' on the Q4 print, 'eps_excluded' in the vintage: the NKE FY2018 and XOM FY2020 encoding); its net sales, shares and
+    margins stay, and the last full year in the history stands for the current one.
+  - CLOUD (live from 2012-10-30, scoped to public cloud displacing on-premise systems) is out of scope: the 10-K's own words put the company
+    on the side that sells the service ('cloud_quote', text only).
 
     python3 retro/build_amzn.py 2008-07-03 [...] [--out DIR]
     python3 retro/build_amzn.py --weekly 2008-01-01 2009-12-31
+    python3 retro/build_amzn.py --weekly 2010-01-04 2013-12-31
 """
 import argparse
 import copy
@@ -132,6 +138,8 @@ def _range(v):
 
 
 def _usd_m(v):
+    if min(v) < 0:       # a range that reaches into losses: each end on its own, a loss in parentheses
+        return " to ".join(f"${x:,.0f}M" if x >= 0 else f"$({-x:,.0f})M" for x in v)
     return f"${v[0]:,.0f}-{v[1]:,.0f}M"
 
 
@@ -180,8 +188,12 @@ def build(as_of, facts, raw, spx, engine, out):
         # only a year after the history: one already in it is the 10-K's, one older than the vintage's years stays out
         if a and a["fy"] > max(reported(h)):
             y = str(a["fy"])
+            if a["eps_normalized"] is None:      # a year out of the EPS history: reported, with no EPS
+                h.update(eps_excluded={**h.get("eps_excluded", {}), y: a["excluded_note"]})
+            else:
+                assert a["eps_normalized"] > 0, (p["quarter"], "a loss year needs its excluded_note")
+                h.update(eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]})
             h.update(fy_label=a["fy_label"],
-                     eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]},
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}',
@@ -210,6 +222,9 @@ def build(as_of, facts, raw, spx, engine, out):
     # no filing guides EPS in numbers: the last full year's EPS stands (the rollover rule)
     eps_now = eps_hist[last_fy]
     eps_label = f"{fy_e}: no EPS guide in any filing, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+    if last_fy != cur_fy - 1:
+        assert set(range(last_fy + 1, cur_fy)) <= set(excluded), (as_of, "a year without EPS that is not excluded")
+        eps_label += " (" + ", ".join(f"FY{y % 100:02d}" for y in range(last_fy + 1, cur_fy)) + ", a loss, is excluded)"
     # ── forward revenue growth: the latest net sales guide for the quarter after the latest print, as growth on the year-ago quarter ──
     qg = [g for g in facts["guides"] if g["published"] <= as_of and g.get("quarter") == next_q and g.get("level_stated")]
     if not qg:
@@ -280,9 +295,13 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  costs reach the margins first; the EPS follows.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, live, "a theme with no encoding is live: decide its encoding first")
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, live, "a theme with no encoding is live: decide its encoding first")
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for an online retailer on this date (OFFSHORE, the one theme live, is "
            "scoped to IT services), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)")
+    if len(live) > 1:      # CLOUD, read on the 10-K's own words: the company sells the service the theme says displaces others' systems
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live against an online retailer on this date: OFFSHORE is scoped to IT services, and "
+               f"CLOUD, live from {live[1][0]}, to '{live[1][2]}', where the 10-K puts the company on the side that sells the service ('{h['cloud_quote']}', the "
+               f"{h['cloud_doc']}). So the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.0f}bp YoY): what growth, "
             "lower prices and technology spending leave")
 
@@ -309,6 +328,7 @@ def build(as_of, facts, raw, spx, engine, out):
                    "opex_gap_pp", "inventory_pct", "inventory_gap_pp", "op_margin", "op_margin_bp", "eps_q", "eps_q_prior")
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
+    excl_line = "".join(f"# FY{y % 100:02d}: {t}\n" for y, t in sorted(excluded.items()))
     rev_text = (f"{latest['quarter']}: {latest['sales_note']}; {latest['opex_note']}; {latest['eps_note']}; {latest['shares_note']}"
                 + (f"; {latest['note']}" if latest.get("note") else ""))
     share_gain = (f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}%, gross margin {h['prev_fy_gross_margin']:.1f}%; "
@@ -363,7 +383,7 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 # ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
 EPS_FIRST_EXCLUDED = {R(first_excl)}
-REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # net sales, USD bn
+{excl_line}REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # net sales, USD bn
 SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # diluted, millions
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {h["prev_fy_op_margin"]}   # operating margin, {h["prev_fy_op_margin_note"]}
@@ -390,7 +410,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(share_gain)}
-BALANCE_TEXT    = {R(f"Cash, cash equivalents and marketable securities ${latest['cash_b']:.3f}B and long-term debt ${latest['debt_b']:.3f}B ({latest['quarter']}), {h['fcf_label']} free cash flow ${h['fcf_b']:.3f}B ({h['fcf_note']}), no dividend")}
+BALANCE_TEXT    = {R(f"Cash, cash equivalents and marketable securities ${latest['cash_b']:.3f}B and {latest.get('debt_label', 'long-term debt')} ${latest['debt_b']:.3f}B ({latest['quarter']}), {h['fcf_label']} free cash flow ${h['fcf_b']:.3f}B ({h['fcf_note']}), no dividend")}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}
 THEME_FACTORS   = {R(factors)}
