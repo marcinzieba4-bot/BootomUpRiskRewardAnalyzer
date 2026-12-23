@@ -78,5 +78,5 @@ CHEAP by what stood behind it:
 1. CHEAP against a multiple set years earlier, while the EPS used is itself one or more years old, is a warning rather than a call. Show the age of the anchor EPS beside the class.
 2. A year left out of the EPS history as distorted removes the bad news with the noise. When the latest year is out, show the class with the company's own adjusted figure next to it.
 3. After a large impairment is public, the same CHEAP label did much better than before it. Test whether "CHEAP, first date after an impairment" differs from "CHEAP" on other tickers.
-4. Several quarters of falling gross margin (Q4 2017 and Q2 2018 to Q3 2019, all but Q1 2018) came before and during the fall while volume/mix improved: volume bought with price. Test price down with
-   volume up as a negative pair, not as two separate scores.
+4. In Q3 and Q4 2018, the two quarters before the impairments were announced, price fell (-0.9%, -1.6%), volume/mix rose (+3.5%, +4.0%) and the gross margin fell (-204bp, -123bp):
+   volume bought with price, which the signals scored as strong volume and organic growth. Test that combination as one negative reading.
