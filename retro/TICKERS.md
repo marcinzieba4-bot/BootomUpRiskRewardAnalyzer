@@ -5155,7 +5155,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   dollars over Royal Dutch's shares; 1998 is excluded, so history and window start in 1999. Current-cost-of-supplies EPS and identified items are
   shown only. No numeric guide: the last full year's EPS stands and BASE takes the quarter's revenue growth. Dividend: the latest declaration x 4.
   DURABLE (the 20-Fs' wording), no live theme. CHEAP and BUY on all 105 dates, resting on the long window: five years of prices, or IFRS years
-  only, would move 39-40 classes. Three later names in the anachronism list. For 2010-2013 see the end of the README section "SHEL".
+  only, would move 39-40 classes. Three later names in the anachronism list. **2010-2013** (`gen_shel_2010.py`, 209 dates to
+  2013-12-31, none refused): same encodings. EPS $4.08, $6.56, $9.94, $8.48. The history is cut to ten years at each Q4 release (1999 left on 2010-02-04).
+  2012 stays as first reported (the revised IAS 19 restates only quarters). Deals are text only (`company_matters`); CLOUD out of scope.
+  CHEAP 132, RICH 53, FAIR 24: BASE follows one quarter's revenue growth and often sets BULL too; IFRS years only would move 109 classes.
+  For 2014-2017 see the end of the README part "SHEL 2010-2013".
 <!-- SHEL notes end -->
 <!-- NOT notes start -->
   NOT (in progress)
