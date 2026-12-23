@@ -3,11 +3,12 @@
 model dated before its publication changes, and whether the first weekly date on or after it does. In memory; nothing on disk changes.
 
     python3 retro/generators/oxy/controls_oxy.py                           # 2008-2009
-    python3 retro/generators/oxy/controls_oxy.py 2010-01-01 2010-12-31     # 2010-2013 a year at a time: the models from six months before
+    python3 retro/generators/oxy/controls_oxy.py 2010-01-01 2010-12-31     # 2010-2017 a year at a time: the models from six months before
 
 A print's control alters its production and re-derives the rate (build_oxy.py's check_print re-derives every rate from the raw
 figures; the NEM encoding), a Q4 print's also its full-year EPS and, where it restates one, the year before; a vintage's last-year EPS, an
-outlook's or deal's quoted text and a dividend record's rate are altered as they stand. The controls run in parallel processes.
+outlook's or deal's quoted text and a dividend record's rate are altered as they stand. From 2014 also a year excluded as a loss (its reason),
+a restated revenue, a distribution (what it was of) and each 10-K's theme readings. The controls run in parallel processes.
 """
 import contextlib, copy, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -46,8 +47,15 @@ for i, p in enumerate(facts0["prints"]):
     if inside(p):
         C.append((f"{p['quarter']} print, its production", p["published"], lambda f, i=i: prod(f, i)))
         if p.get("fy_actual"):
-            C.append((f"{p['quarter']} full-year EPS", p["published"],
-                      lambda f, i=i: f["prints"][i]["fy_actual"].update(eps=f["prints"][i]["fy_actual"]["eps"] + 0.5)))
+            if p["fy_actual"]["eps"] > 0:
+                C.append((f"{p['quarter']} full-year EPS", p["published"],
+                          lambda f, i=i: f["prints"][i]["fy_actual"].update(eps=f["prints"][i]["fy_actual"]["eps"] + 0.5)))
+            else:
+                C.append((f"{p['quarter']} full-year loss, its reason", p["published"],
+                          lambda f, i=i: f["prints"][i]["fy_actual"].update(eps_excluded=f["prints"][i]["fy_actual"]["eps_excluded"] + " CTRL")))
+            for yy in p["fy_actual"].get("restates_revenue", {}):
+                C.append((f"{p['quarter']} restated revenue of {yy}", p["published"],
+                          lambda f, i=i, yy=yy: f["prints"][i]["fy_actual"]["restates_revenue"].update({yy: f["prints"][i]["fy_actual"]["restates_revenue"][yy] + 0.5})))
             for yy in p["fy_actual"].get("restates", {}):
                 C.append((f"{p['quarter']} restatement of {yy}", p["published"],
                           lambda f, i=i, yy=yy: f["prints"][i]["fy_actual"]["restates"].update({yy: f["prints"][i]["fy_actual"]["restates"][yy] + 0.5})))
@@ -56,6 +64,15 @@ for i, v in enumerate(facts0["history_vintages"]):
         y = max(v["eps_normalized"])
         C.append((f"{v['fy_label']} vintage, its {y} EPS", v["published"],
                   lambda f, i=i, y=y: f["history_vintages"][i]["eps_normalized"].update({y: f["history_vintages"][i]["eps_normalized"][y] + 0.5})))
+        for k in v.get("theme_reads", {}):
+            C.append((f"{v['fy_label']} vintage, its reading of {k}", v["published"],
+                      lambda f, i=i, k=k: f["history_vintages"][i]["theme_reads"].update({k: f["history_vintages"][i]["theme_reads"][k] + " CTRL"})))
+        if v.get("transition_quote"):
+            C.append((f"{v['fy_label']} vintage, its climate quotation", v["published"],
+                      lambda f, i=i: f["history_vintages"][i].update(transition_quote=f["history_vintages"][i]["transition_quote"] + " CTRL")))
+for i, x in enumerate(facts0["distributions"]):
+    if inside(x):
+        C.append((f"distribution effective {x['effective']}", x["published"], lambda f, i=i: f["distributions"][i].update(of=f["distributions"][i]["of"] + " CTRL")))
 for i, g in enumerate(facts0["guides"]):
     if inside(g):
         C.append((f"FY{g['fy']}{' Q' + str(g['q']) if g['q'] else ''} {g['kind']} outlook of {g['published']} ({g['doc']})", g["published"],

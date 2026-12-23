@@ -5173,6 +5173,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Argentina from 2011-01-26), $5.72, $8.39, $7.09; no year excluded, no date refused. 2009's trough stands as 2010's earnings (52 RICH dates at 20-26x). A five-year P/E window moves 87 classes,
   GAAP EPS 27. Sales and projects are text (`deals`) until a filing restates the figures or the next 10-K. CLOUD read: out of scope. Next: the Q4 2013 release (2014-01-30), the FY2013 10-K
   (2014-03-03), the strategic review's separations, the Yahoo factor of 2014-12-01 (the builder refuses dates from there until it is encoded) and the themes from 2015.
+  2014-2017 (208 dates from 2014-01-10, README "OXY 2014-2017", `gen_oxy_2014.py`): RICH 207, FAIR 1. California Resources (2014-12-01, Yahoo 1.042) and the shares kept (2016-02-25, 1.0017) are `distributions`: prices stay
+  as traded, and EPS and net sales leave California from the Q4 2014 release. Core EPS $6.95 (2013, then $5.76), $4.83, $0.12; 2016 is a core loss, $(1.01), and excluded. The $0.12 stays by the rule and is the current EPS on
+  100 dates (489-646x, RICH by construction; 31 classes if left out, 46 on a mean, 72 on GAAP). ENERGY_TRANSITION on the watch list from 2015-12-18; ECOMMERCE, STREAMING and CLOUD out of scope. DURABLE. Next: the Q4 2017
+  release and the FY2017 10-K (the tax law of December 2017), EV and CRYPTO.
 <!-- OXY notes end -->
 <!-- VLO notes start -->
   VLO (Valero Energy Corporation, NYSE: VLO, CIK 1035002), the hundred-and-thirty-fifth ticker, sits in `staging/retrospective/VLO` (2008-01-04 to

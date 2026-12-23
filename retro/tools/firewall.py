@@ -171,6 +171,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 HAL          # the HAL series (Halliburton Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 OXY          # the OXY series (Occidental Petroleum Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 OXY          # OXY 2010-2013: also a later cloud reading and later sale and purchase texts
+    python3 retro/tools/firewall.py 2018-01-01 OXY          # OXY 2014-2017: also later theme readings, a restated revenue and distributions
     python3 retro/tools/firewall.py 2009-01-01 VLO          # the VLO series (Valero Energy Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 MPC          # the MPC series (Marathon Petroleum Corporation) in staging/retrospective (from its 2011 listing)
     python3 retro/tools/firewall.py 2009-01-01 ENI          # the ENI series (Eni S.p.A.) in staging/retrospective
@@ -7536,14 +7537,15 @@ try:
                            # one with a loss; a later vintage whose every text and figure the models quote is planted, excluding a year; a
                            # later display-only outlook for every guided year and the cutoff's year and the next (the generic plant's guide
                            # carries fields the builder refuses); later dividend records, split, distribution and change of name (OXY 2008-2009)
-                           # and, for 2010-2013, a later cloud reading and later sale and purchase texts
+                           # and, for 2010-2013, a later cloud reading and later sale and purchase texts; for 2014-2017, later theme
+                           # readings and watch-list words, a restated revenue and a distribution's words
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         rep_y = {int(y) for y in [*v0["eps_normalized"], *v0["eps_excluded"]]}
         rep_y |= {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
         fya = {"fy_label": "FY99", "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "margin": -50.0, "margin_note": "PLANTED", "tax_rate": 0.99,
                "tax_note": "PLANTED", "sales_growth": -60.0, "prod": 1.0, "prod_pct": -60.0, "chem": 1.0, "chem_pct": -60.0, "cash_b": 99.0,
                "fcf_b": 99.0, "fcf_note": "PLANTED", "note": "PLANTED", "eps_basis": "PLANTED"}
-        for k, extra in enumerate(({"eps": 0.01, "restates": {str(max(rep_y)): 0.02}}, {"eps": -9.99, "eps_excluded": "PLANTED"})):
+        for k, extra in enumerate(({"eps": 0.01, "restates": {str(max(rep_y)): 0.02}, "restates_revenue": {str(max(rep_y)): 0.01}}, {"eps": -9.99, "eps_excluded": "PLANTED"})):
             q4 = copy.deepcopy(last)
             q4.update(quarter=f"Q4 {max(rep_y) + 1 + k}", fy=max(rep_y) + 1 + k, q=4, fy_actual={"fy": max(rep_y) + 1 + k, **fya, **extra})
             f["prints"].append(q4)
@@ -7565,8 +7567,10 @@ try:
         f["dividends"] = [d for d in f["dividends"] if d["published"] < cutoff] + [
             {"published": later, "source": last["source"], "quarterly": q, "note": "PLANTED", "capital": "PLANTED"} for q in (9.99, 0.0)]
         for k in ("splits", "distributions"):
-            f[k].append({"published": later, "effective": later, "ratio": 10, "yahoo_factor": 10, "source": last["source"], "note": "PLANTED"})
-        v["cloud_words"] = "PLANTED"
+            f[k].append({"published": later, "effective": later, "ratio": 10, "yahoo_factor": 10, "source": last["source"], "note": "PLANTED",
+                         "of": "PLANTED", "why": "PLANTED", "eps_note": "PLANTED"})
+        v.update(cloud_words="PLANTED", theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")},
+                 transition_quote="PLANTED", reserves_words="PLANTED")
         f["deals"] = [d for d in f.get("deals", []) if d["published"] < cutoff] + [{"published": later, "source": last["source"], "text": "PLANTED"}]
     # </OXY firewall block>
     # <VLO firewall block>
