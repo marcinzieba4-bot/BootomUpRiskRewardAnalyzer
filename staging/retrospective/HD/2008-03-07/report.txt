@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  HD  ·  The Home Depot, Inc.  ·  $25.88  ·  RETROSPECTIVE as of 2008-03-07
+  Signal: ◉ BUY   Ratio B: 0.09x   Adj gap: -0.16  [FAIRLY VALUED]
+  Point-in-time: 5 sources, latest published 2008-03-07; latest print Q4 FY07 (February 26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E net sales, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Product group                FY2008E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Building materials, lumb  $    17.4  $  17.4  $  21.5      +0.0      +4.1
+    +0.1% in FY06
+  Plumbing, electrical and  $    22.8  $  22.8  $  28.0      +0.0      +5.2
+    +7.5% in FY06
+  Hardware and seasonal     $    19.9  $  19.9  $  24.6      +0.0      +4.7
+    +2.2% in FY06
+  Paint, flooring and wall  $    13.7  $  13.7  $  16.9      +0.0      +3.2
+    -1.1% in FY06
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    73.8  $  73.8  $  91.0      +0.0     +17.2
+  FY2008E = FY07 $77.35B × (1 − 4.5%: FY08 sales growth guide); split pro rata to FY06 Retail segment product groups (FY2006 10-K)
+  Q4 FY07 (February 26): net sales $17.66B -4.7%; comparable store sales -8.3%; gross margin 34.28% (+67.0bp);
+  operating margin 7.07% (-129.9bp); EPS $0.40 vs $0.42; inventory growth n/r
+  Volumes: customer transactions 314M (+3.3%), average ticket $54.96 (-2.3%); comparable store sales -8.3%; inventory $11.73B (the year-ago $12.82B includes HD Supply, so no growth rate); growth: 13 weeks against 13; +1.5% as reported with the 14th week
+  FY08 guide: EPS $1.73-1.84 (-19% to -24% from fiscal 2007's $2.27 from continuing operations; Q4 FY07 release); sales -5% to -4% (comparable store sales down in the mid to high single digits; Q4 FY07 release); operating margin -210 to -170bp (year-on-year change; Q4 FY07 release)
+
+  FY2008E EPS check:  ($73.8B × 7.46% − $0.62B interest) × (1−36.4%) ÷ 1.680B  =  $1.85  (FY2008E EPS, guide midpoint $1.78)
+  FY2010E BEAR check: ($73.8B × 7.46% − interest) ÷ 1.597B  =  $1.95  (scenario $1.41)
+  FY2010E BULL check: ($91.0B × 7.86% − interest) ÷ 1.597B  =  $2.60  (scenario $2.31)
+  Every 1pp of operating margin ≈ $0.28 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                 BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable store sales                -9.0%   ≥-3.0%    ≥4.0%   ≥10.0%     -8.3%  ⚠ BEAR  █░░░
+  Gross margin change                 -180.0bp  ≥-70.0bp  ≥30.0bp  ≥120.0bp   +67.0bp  ▲ BULL  ███░
+  Net sales growth                      +7.0%   ≥11.0%   ≥14.0%   ≥27.0%     -4.7%  ⚠ BEAR  █░░░
+  Inventory growth less sales growth  +26.0pp  ≤13.0pp   ≤1.0pp  ≤-13.0pp       n/r  ◦ BASE  ██░░
+  Operating margin change             -220.0bp  ≥-80.0bp  ≥50.0bp  ≥110.0bp  -190.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none live          +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.70 / 4.00
+  Market composite:   2.01 / 4.00  (back-solved from $26 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 1.85  →  Gap -0.16  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY07 net sales -2.1% on comparable store sales -6.7%, 2,234 stores; Q4 gross margin 34.28% (+67.0bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.5x FY08E vs a 18.5x 10-yr median (13th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: FY08 sales growth guide -5% to -4% vs a 11.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash $0.46B at 2008-02-03, FY06 free cash flow $4.12B, dividend $0.90 a year, $8.1 billion of share repurchases and dividends in 2006  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Comparable store sales                 -8.3%     -9.0%   -0.7%  Housing slump cuts big-ticket projects
+  Gross margin change                  +67.0bp  -180.0bp  -247.0bp  Markdowns and promotions compress it
+  Net sales growth                       -4.7%     +7.0%  +11.7%  Comps fall and new stores add less
+  Inventory growth less sales growth       n/r   +26.0pp     n/r  Inventory outruns sales; markdowns fo…
+  Operating margin change             -190.0bp  -220.0bp  -30.0bp  Expense deleverage on falling comps
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$25  (model)  /  $20 (defined)
+  Bear probability (proxy model):  36.7%
+
+  KEY TRIGGER: comparable store sales went from -6.2% (Q3 FY07) to -8.3% (Q4 FY07);
+  the bear case needs a demand recession that gross margin (+67.0bp now)
+  and expense control no longer cover. Housing and home improvement spending drive demand, by the
+  company's own account; the bear needs expenses to deleverage while comparable store sales fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.78  (FY2008E EPS, guide midpoint)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 1998 30.7x, 1999 36.2x, 2000 31.7x, 2001 25.4x, 2002 15.2x, 2003 11.0x, 2004 14.5x, 2005 12.9x, 2006 13.0x, 2007 11.4x, 2008 10.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $25/share
+  Current $26 vs Updated EPP $25:  +4%  moderate distance to floor
+  Bear $20 vs Updated EPP $25:  -20%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Comparable store sales                        -3.0       +5.3   BASE floor (vs -8 now)
+  Gross margin change                          -70.0     -137.0   BASE floor (vs +67 now)
+  Net sales growth                              11.0      +15.7   BASE floor (vs -5 now)
+  Inventory growth less sales growth            13.0        n/r   BASE floor (not reported now)
+  Operating margin change                      -80.0     +110.0   BASE floor (vs -190 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.78 × (1+0.0%)² = $1.78
+  At 18x P/E (conservative):  $32/share
+  + Cumul. dividends (2yr):  +$1.85/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $32  (▲6 from $26)
+  Conservative total return:  +31% over 2yr  = +16%/yr
+
+  At 14.5x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2010E EPS of $1.33,
+  i.e. -13.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $23.77  –  $41.19  (at 12th pct of range)
+  Annual dividend:      $0.90/share  (yield 3.5%)
+  Realized vol (1yr):   30% annualized
+  Beta vs broad market: 1.09
+  1-sigma range (1yr):  $18  –  $34  ($26 ± 30%)
+  2-sigma range (1yr):  $10  –  $42
+  ────────────────────────────────────────────────────────────
+  Bear $20 requires:  ~0.7σ price move  (within normal vol range)
+  A home improvement retailer with a 1.1 beta: the stock is +5% off its January
+  low while comparable store sales went from -6.2% (Q3 FY07) to -8.3% (Q4 FY07).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.41  14.1x  $     20    36.7%     17.5%   +19.3pp  EPS -11.0%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE        0.94  18.5x  $     17    47.2%     61.0%   -13.8pp  EPS -27.5%/yr (FY08 guide + margin + buyback); P/E at its 10-yr median
+  BULL        2.31  38.4x  $     89    13.5%     18.1%    -4.6pp  EPS +13.8%/yr (FY98-FY07 CAGR); P/E holds its 75th pct
+  XBULL       2.77  46.8x  $    130     2.6%      3.4%    -0.9pp  EPS +24.5%/yr (best 2-yr run FY98-FY07); P/E at its 90th pct
+
+  Proxy EV (2yr): $31  /  Market EV: $34  /  Current: $26
+  Conservative EV (2yr, ④): $32 + $1.85 divs = $34 total value
+  Downside (→ Bear $20): 22.7%   Upside (→ Bull $89): 243.9%   Ratio B 0.09x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $26 the market needs $34 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.01 against a model
+  read of 1.85: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.09x      +4%    -0.16  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.05x      +4%    +0.51  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.40x      +4%    -0.54  OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.09x      +4%    -0.06  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.11x      +4%    -0.18  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.09x      +4%    +0.14  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.09x     -15%    +0.04  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.09x      +4%    +0.10  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY08 print (mid-to-late May) — the next read on comparable store sales (-8.3% now) and the guide
+  (2) Gross margin — +67.0bp in Q4 FY07: markdowns and mix against price and sourcing, what must hold if comparable store sales do not
+  (3) FY08 EPS guide $1.73-1.84 (Q4 FY07 release)
+  (4) Operating margin — 7.07% in Q4 FY07 (-129.9bp): where expense deleverage shows first
+  (5) Capital return at 14x — no share repurchase mentioned in the release: management's own read of the multiple
+  ◉ BUY  |  EPP floor $25  |  ADD below ~$14  |  TRIM above $89
+════════════════════════════════════════════════════════════════════════
+

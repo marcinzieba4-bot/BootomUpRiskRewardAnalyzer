@@ -5358,7 +5358,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   TSLA (in progress)
 <!-- TSLA notes end -->
 <!-- HD notes start -->
-  HD (in progress)
+  HD (The Home Depot, Inc., NYSE: HD, CIK 354950), the hundred-and-forty-second ticker, sits in `staging/retrospective/HD` (2008-01-04 to 2009-12-31, 105 dates,
+  none refused). Its builder is `retro/build_hd.py` (LOW's signal layout, a Sunday fiscal calendar), its sheet comes from `retro/generators/hd/gen_hd.py`. HD Supply, sold in
+  August 2007, stays in the FY2006 vintage as filed; the Q4 FY07 release restates fiscal 2006 to $2.55 and the FY2007 10-K carries 2003 on without it. Percent-change guides
+  become dollars on the figure they are measured from; the operating margin guides of 2007 and 2008 are the guided step. EPS and margins leave out the charges the company sets
+  apart (fiscal 2008 $1.78, reported $1.37); fiscal 2009's guide is GAAP ($1.27) until the adjusted one of 2009-08-18. Inventory growth is n/r for Q3 and Q4 FY07.
+  CHEAP 62, FAIR 11, RICH 32; BUY on 94. A five-year P/E window moves 67 classes, no encoding choice more than 7. Next: Q4 FY09 and the FY2009 10-K
+  (from 2010-03-26). Outcomes and FINDINGS.md are hindsight only.
 <!-- HD notes end -->
 <!-- MCD notes start -->
   MCD (in progress)
