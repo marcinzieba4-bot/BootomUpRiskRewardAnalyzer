@@ -5144,7 +5144,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   MPC (in progress)
 <!-- MPC notes end -->
 <!-- ENI notes start -->
-  ENI (in progress)
+  ENI (Eni S.p.A., Borsa Italiana: ENI, Yahoo ENI.MI, euros, CIK 1002242), the hundred-and-thirty-seventh ticker, sits in `staging/retrospective/ENI`
+  (2008-01-04 to 2009-12-30, 105 dates, none refused): the CVX rules on Milan trading days (`build_eni.py`, `eni_engine.py.tmpl`, `retro/generators/eni/`).
+  A release counts from its own dateline, not from the 6-K that collects it; five Friday releases meet that day's close on the company's own words. The FY2001 20-F is
+  on paper at EDGAR and read from a university archive. EPS is reported net profit per share: the adjusted figure also removes inventory holding gains, which
+  recur. Ten years across Italian GAAP (to 2003) and IFRS, as Eni prints them; no year excluded (2001 holds a €1,994M disposal gain). No guide of
+  earnings, sales or margin: the last full year stands, BASE is the quarter's reported sales growth, production outlooks are text. Signals: production, natural
+  gas sales, revenue, refining throughputs, pre-tax margin. CYCLICAL, no live theme; CHEAP 80, RICH 17, FAIR 8. Adjusted EPS moves 15 classes, IFRS
+  years only 16, BASE on production 23. The firewall needs the link `retro/.cache/ENI.json` to ENI.MI.json. The builder refuses events, splits, renames and
+  other live themes until encoded. `eni_signal_model.py` is a 2026 analysis, never an input (retro/README.md, "ENI").
 <!-- ENI notes end -->
 <!-- SHEL notes start -->
   SHEL (in progress)
