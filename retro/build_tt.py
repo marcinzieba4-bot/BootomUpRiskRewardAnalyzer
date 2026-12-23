@@ -2,7 +2,7 @@
 """
 Build TT retrospective models from the dated fact sheet (retro/facts/TT.json).
 
-TT is the series key only. On the dates of 2008-2013 the company is Ingersoll-Rand, NYSE: IR (Ingersoll-Rand Company Limited; from
+TT is the series key only. On the dates of 2008-2017 the company is Ingersoll-Rand, NYSE: IR (Ingersoll-Rand Company Limited; from
 2009-07-01 Ingersoll-Rand plc), and each model prints the name and symbol of its own date. The builder is the sibling of build_hon.py
 (fiscal-year EPS guides) and build_hal.py (recasts from the release that prints them): the same frozen rules (retro method r2), the same
 weekly dates and market statistics, with this company's signals (retro/templates/tt_engine.py.tmpl). For each as-of date it
@@ -33,12 +33,21 @@ years, is scoped to IT services; any other live theme, any event, and any price 
   - the spin-off of Allegion (Yahoo's 1252:1000 of 2013-12-02) is a 'distributions' record: its factor is undone for the days before it, so
     every price stays as traded (the MAR, PFE, HON and OKE rule); dates from Yahoo's next factor, 2020-03-02, are refused.
 
+2014-2017 (no output of 2008-2013 changes; retro/README.md, "TT 2014-2017"):
+  - from the Q4 2013 release the company reports two segments, Climate and Industrial. Security Technologies is no longer published: its
+    signal is n/r too, through tt3_engine.py.tmpl, the wording copy that nr_engine2() gives;
+  - from the Q4 2014 release the guides give growth with and without currency and purchases: BASE takes the one without (method r2's
+    local-currency guide, the MMM and WMT reading), the segment bridge the revenue as reported, and the signals keep reported growth;
+  - ten years are counted by fiscal year, so that a year left out of the EPS history makes no room for an eleventh;
+  - the kind follows the latest 10-K's own words (the CAT, CB, NEM and HON rule): CYCLICAL from the FY2016 10-K. Label only.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a print in a print's week. A
 print on a Friday dates its own week: its 8-K was accepted before the open or during the session, so it is public before that close.
 
 Usage
   python3 retro/build_tt.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_tt.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
+  python3 retro/build_tt.py --weekly 2014-01-01 2017-12-31      # 209 dates, 2014-01-03 .. 2017-12-29
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TT/20*/ --no-index
 """
 import argparse
@@ -59,6 +68,7 @@ from build_unp import money, pct_range  # noqa: E402
 FACTS = os.path.join(HERE, "facts", "TT.json")
 ENGINE = os.path.join(HERE, "templates", "tt_engine.py.tmpl")
 ENGINE2 = os.path.join(HERE, "templates", "tt2_engine.py.tmpl")      # (2010-2013) no Climate Control figure: nr_engine(ENGINE)
+ENGINE3 = os.path.join(HERE, "templates", "tt3_engine.py.tmpl")      # (2014-2017) nor a Security Technologies figure: nr_engine2(ENGINE2)
 OUT = os.path.join(ROOT, "staging", "retrospective", "TT")
 SYMBOL = "TT"                   # Yahoo's series and the series key; never printed as the company's symbol
 SPLIT = "2005-09-02"
@@ -69,6 +79,7 @@ ENGINE_THRESHOLDS = {"clim": (-4, 1, 6, 67), "ind": (-21, -7, 7, 14), "sec": (-1
 RULE_T_UNITS = {"clim": 1, "ind": 1, "sec": 1, "revenue": 1, "op_margin": 10}
 RAW_KEYS = {k + s for k in ("rev", "clim", "ind", "sec", "trane", "op") for s in ("_m", "_prior_m")}
 RAW_KEYS2 = {k + s for k in ("rev", "csol", "res", "ind", "sec", "op") for s in ("_m", "_prior_m")}     # (2010-2013) the segments from the Q4 2009 release on
+RAW_KEYS3 = {k + s for k in ("rev", "climate", "ind", "op") for s in ("_m", "_prior_m")}     # (2014-2017) the two segments from the Q4 2013 release on
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "clim_pct", "ind_pct", "sec_pct", "op_margin", "op_margin_prior",
               "op_margin_bp", "margin_quote", "eps_q", "eps_q_prior", "eps_gaap", "eps_gaap_prior", "items_note", "diluted_shares_m", "debt_b", "debt_date", "outlook", "buyback_quote",
               "next_print", "fy_actual", "restates", "restates_note"}
@@ -94,6 +105,21 @@ def nr_engine(engine):
              "the bear case needs Security Technologies ({_now(L['sec_pct'], '%')} now) and Industrial Technologies\n  ({_now(L['ind_pct'], '%')} now) to give way as well."),
             ("the next read on Climate Control ({_now(L['clim_pct'], '%')} now) and", "the next read on Security Technologies ({_now(L['sec_pct'], '%')} now) and"),
             ("Climate Control revenues {_now(L['clim_pct'], '%')} and Industrial", "Security Technologies revenues {_now(L['sec_pct'], '%')} and Industrial")):
+        assert engine.count(old) == 1, old
+        engine = engine.replace(old, new)
+    return engine
+
+
+def nr_engine2(engine):
+    """(2014-2017) nr_engine()'s copy for a print without a Security Technologies figure either: the sentences name net revenues and Industrial."""
+    for old, new in (
+            ("report wording differ. Climate Control is no longer a segment the\n# company reports: its signal has no value (n/r), keeps its thresholds and weight, and scores BASE.\n",
+             "report wording differ. Climate Control and Security Technologies are no longer\n# segments the company reports: their signals have no value (n/r), keep their thresholds and weights, and score BASE.\n"),
+            ("Climate Control not reported, \"\n      f\"Industrial {_now(L['ind_pct'], '%')}, Security {_now(L['sec_pct'], '%')};",
+             "Industrial {_now(L['ind_pct'], '%')}, \"\n      f\"Climate Control and Security not reported;"),
+            ("the bear case needs Security Technologies ({_now(L['sec_pct'], '%')} now) and Industrial Technologies\n", "the bear case needs net revenues ({_now(L['sales_pct'], '%')} now) and the Industrial segment\n"),
+            ("the next read on Security Technologies ({_now(L['sec_pct'], '%')} now) and Industrial Technologies (", "the next read on net revenues ({_now(L['sales_pct'], '%')} now) and the Industrial segment ("),
+            ("Security Technologies revenues {_now(L['sec_pct'], '%')} and Industrial Technologies revenues", "net revenues {_now(L['sales_pct'], '%')} and Industrial segment revenues")):
         assert engine.count(old) == 1, old
         engine = engine.replace(old, new)
     return engine
@@ -127,8 +153,9 @@ def check_print(p):
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
     r = p["raw"]
     new = p["clim_pct"] is None                    # (2010-2013) the segments from the Q4 2009 release on
-    assert set(r) == (RAW_KEYS2 if new else RAW_KEYS), (p["quarter"], sorted(set(r) ^ RAW_KEYS), "a raw field with no encoding yet")
-    want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), **{f"{k}_pct": pct(r[f"{k}_prior_m"], r[f"{k}_m"]) for k in ("clim", "ind", "sec")[new:]},
+    two = new and p["sec_pct"] is None             # (2014-2017) the two segments from the Q4 2013 release on
+    assert set(r) == (RAW_KEYS3 if two else RAW_KEYS2 if new else RAW_KEYS), (p["quarter"], sorted(set(r) ^ RAW_KEYS), "a raw field with no encoding yet")
+    want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), **{f"{k}_pct": pct(r[f"{k}_prior_m"], r[f"{k}_m"]) for k in (("ind",) if two else ("clim", "ind", "sec")[new:])},
             "op_margin_bp": round((p["op_margin"] - p["op_margin_prior"]) * 100 + 0.0, 1)}
     for k, v in want.items():
         assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
@@ -185,7 +212,7 @@ def build(as_of, facts, raw, spx, engine, out):
             y = str(a["fy"])
             for k in RESTATE_KEYS:
                 d = {**h[k], y: a[k]}
-                h[k] = {yy: d[yy] for yy in sorted(d, key=int)[-10:]}
+                h[k] = {yy: d[yy] for yy in sorted(d, key=int) if int(yy) > a["fy"] - 10}
             h.update({"prev_fy_" + k: a[k] for k in ("sales_growth", "op_margin", "op_margin_note", "pretax_margin", "pretax_margin_note")}, fy_label=a["fy_label"], tax_rate=a["tax_rate"],
                      tax_note=f'{a["tax_note"]} ({p["source"]})', groups=a["groups"], groups_basis=a["groups_basis"], normalization=f'{h["normalization"]}; {a["eps_note"]}',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
@@ -307,7 +334,12 @@ def build(as_of, facts, raw, spx, engine, out):
     r_ = {"trane_m": 0, **latest["raw"]}
     trane = f"Trane's businesses (Air Conditioning Systems and Services) ${r_['trane_m']:,.0f}M" + (f" vs ${r_['trane_prior_m']:,.0f}M" if r_["trane_prior_m"] else ", not owned a year earlier") if r_["trane_m"] else ""
     chg = "" if latest["eps_q"] == latest["eps_gaap"] else f"; EPS from continuing operations as reported {usd(latest['eps_gaap'])}"
-    if latest["clim_pct"] is None:                 # (2010-2013) the segments from the Q4 2009 release on
+    if latest["clim_pct"] is None and latest["sec_pct"] is None:      # (2014-2017) the two segments from the Q4 2013 release on
+        two = lambda k: f"${r_[k + '_m']:,.0f}M vs ${r_[k + '_prior_m']:,.0f}M"
+        activity = f"Activity: Climate {two('climate')}, Industrial {two('ind')}; items: {latest['items_note']}{chg}"
+        engine = nr_engine2(nr_engine(engine))
+        assert engine == open(ENGINE3, encoding="utf-8").read() or facts.get("variant"), "tt3_engine.py.tmpl must be nr_engine2() of tt2_engine.py.tmpl"
+    elif latest["clim_pct"] is None:               # (2010-2013) the segments from the Q4 2009 release on
         two = lambda k: f"${r_[k + '_m']:,.0f}M vs ${r_[k + '_prior_m']:,.0f}M"
         activity = (f"Activity: Climate Solutions {two('csol')}, Residential {two('res')}, Industrial {two('ind')}, Security {two('sec')}; items: {latest['items_note']}{chg}")
         engine = nr_engine(engine)
@@ -360,7 +392,7 @@ SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
 
 # Durability as judged on AS_OF from the dated facts above.
 PIT_PROFILE = {{
-    "kind": "DURABLE",
+    "kind": "{h.get("kind", "DURABLE")}",
     "risk": 2,
     "why": {R(why)},
     "theme_watch": [],

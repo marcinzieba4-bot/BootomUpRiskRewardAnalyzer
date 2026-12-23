@@ -8517,6 +8517,7 @@ try:
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
         # (TT 2010-2013) a later year left out of the EPS history and a later distribution of shares
         v["eps_excluded"] = {str(y0): "PLANTED"}
+        v["kind"] = "PLANTED"                      # (TT 2014-2017) the kind of a later 10-K
         f["distributions"] = [x for x in f.get("distributions", []) if x["published"] < cutoff] + [
             {"published": later, "source": last["source"], "effective": later, "yahoo_factor": 9.0, "shares_per_share": "PLANTED", "quote": "PLANTED", "note": "PLANTED"}]
     # </TT firewall block>
