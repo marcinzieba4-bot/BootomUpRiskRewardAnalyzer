@@ -1,0 +1,286 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CVX",
+ "company": "Chevron Corporation",
+ "as_of": "2008-07-18",
+ "price_date": "2008-07-18",
+ "price": 86.05,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Chevron 'manages its investments in subsidiaries and affiliates and provides administrative, financial, management and technology support to U.S. and international subsidiaries that engage in fully integrated petroleum operations, chemicals operations, mining operations, power generation and energy services'; 'Chevron is exposed to the effects of changing commodity prices.' 'Chevron is primarily in a commodities business with a history of price volatility. The single largest variable that affects the company’s results of operations is crude-oil prices.'; 'Strong competition exists in all sectors of the petroleum and petrochemical industries'; and among its risk factors 'Regulation of greenhouse gas emissions could increase Chevron’s operational costs and reduce demand for Chevron’s products.' (its own FY2007 10-K): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Chevron 'manages its investments in subsidiaries and affiliates and provides administrative, financial, management and technology support to U.S. and international subsidiaries that engage in fully integrated petroleum operations, chemicals operations, mining operations, power generation and energy services'; 'Chevron is exposed to the effects of changing commodity prices.' 'Chevron is primarily in a commodities business with a history of price volatility. The single largest variable that affects the company’s results of operations is crude-oil prices.'; 'Strong competition exists in all sectors of the petroleum and petrochemical industries'; and among its risk factors 'Regulation of greenhouse gas emissions could increase Chevron’s operational costs and reduce demand for Chevron’s products.' (its own FY2007 10-K): earnings that move with the commodity cycle, by the company's own account; no disruption theme is live for an oil and gas producer, so the greenhouse-gas wording stays here. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.35x; +23% to EPP floor; model-vs-market gap +1.50; conservative 2yr +91%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.35,
+  "ratio_b_fmt": "0.35x",
+  "epp": 70.16,
+  "epp_gap_pct": 22.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.7,
+  "sca": 0.263,
+  "adj_composite": 2.963,
+  "market_composite": 1.46,
+  "adj_gap": 1.5,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 91.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.78,
+    "pe": 7.7,
+    "price": 29,
+    "desc": "EPS -34.3%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 16.38,
+    "pe": 10.4,
+    "price": 170,
+    "desc": "EPS +36.7%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 16.38,
+    "pe": 15.1,
+    "price": 247,
+    "desc": "EPS +36.7%/yr (FY98-FY07 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 37.94,
+    "pe": 28.3,
+    "price": 1074,
+    "desc": "EPS +108.0%/yr (best 2-yr run FY98-FY07); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.35,
+   "epp_gap_pct": 22.6,
+   "adj_gap": 1.5,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 91.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.14,
+   "epp_gap_pct": 22.6,
+   "adj_gap": 1.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 91.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.69,
+   "epp_gap_pct": 22.6,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 91.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.33,
+   "epp_gap_pct": 22.6,
+   "adj_gap": 1.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 91.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.38,
+   "epp_gap_pct": 22.6,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 91.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.35,
+   "epp_gap_pct": 22.6,
+   "adj_gap": 1.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 91.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.35,
+   "epp_gap_pct": -10.8,
+   "adj_gap": 1.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 91.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.35,
+   "epp_gap_pct": 22.6,
+   "adj_gap": 1.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 91.1,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "CVX (retrospective, 2008-07-18) ◉ BUY — Ratio B 0.35x (66.3% downside to Bear $29 / +187.0% upside to Bull $247) | Adj composite 2.96 vs market 1.46: gap +1.50 [UNDERVALUED] | +23% above the EPP floor $70 (8x FY08E $8.77) | Conservative 2-yr case: +91.1% total (+45.5%/yr) | At 9.8x FY08E the 15% hurdle price $114 sits at or below the BASE case; oil-equivalent production -1.7% in Q1 2008, forward revenues +36.7% (no Q2 2008 revenue guide, Q1 2008 revenue as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "CV14",
+   "published": "2008-02-28",
+   "title": "Chevron FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013408003672/f37829e10vk.htm",
+   "filed": "2008-02-28 08:31 ET, before the open",
+   "supports": "FY2007 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2008 production outlook"
+  },
+  {
+   "id": "CV32",
+   "published": "2006-01-27",
+   "title": "Chevron Q4 2005 release (8-K of 2006-01-27, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013406001295/f16580exv99w1.htm",
+   "filed": "2006-01-27 09:00 ET, before the open",
+   "supports": "2004's net special-item gains, in dollars and per share"
+  },
+  {
+   "id": "CV9",
+   "published": "2007-03-01",
+   "title": "Chevron FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095014907000074/f27542e10vk.htm",
+   "filed": "2007-02-28 17:24 ET, after the close",
+   "supports": "FY2006 history vintage: five-year summary, statements, segment note, selected operating data, risk factors; the 2007 production outlook"
+  },
+  {
+   "id": "CV8",
+   "published": "2006-03-01",
+   "title": "Chevron FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095014906000076/f16935e10vk.htm",
+   "filed": "2006-03-01 12:24 ET, during the session",
+   "supports": "2001 revenue; diluted shares; rule T"
+  },
+  {
+   "id": "CV7",
+   "published": "2005-03-03",
+   "title": "ChevronTexaco FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013405004137/f04196e10vk.htm",
+   "filed": "2005-03-03 08:36 ET, before the open",
+   "supports": "2000 revenue; diluted shares; rule T"
+  },
+  {
+   "id": "CV5",
+   "published": "2004-03-09",
+   "title": "ChevronTexaco FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013404003128/f96742e10vk.htm",
+   "filed": "2004-03-09 12:55 ET, during the session",
+   "supports": "1999 revenue; rule T"
+  },
+  {
+   "id": "CV4",
+   "published": "2003-02-03",
+   "title": "ChevronTexaco Q4 2002 release (8-K of 2003-01-31, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095014903000197/f87323exv99w1.txt",
+   "filed": "2003-01-31 17:10 ET, after the close",
+   "supports": "2001 and 2002 operating earnings per share, excluding special items and merger effects"
+  },
+  {
+   "id": "CV3",
+   "published": "2003-03-18",
+   "title": "ChevronTexaco FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095014903000567/f87939e10vk.htm",
+   "filed": "2003-03-17 17:23 ET, after the close",
+   "supports": "1998 EPS and revenue; rule T"
+  },
+  {
+   "id": "CV2",
+   "published": "2002-03-27",
+   "title": "ChevronTexaco FY2001 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095014902000568/f80065e10-k405.htm",
+   "filed": "filed 2002-03-27 (EDGAR gives the filing date only)",
+   "supports": "1997 EPS and revenue, 1999 and 2000 EPS excluding special items and merger effects; rule T"
+  },
+  {
+   "id": "CV1",
+   "published": "2001-11-19",
+   "title": "ChevronTexaco 8-K of 2001-11-19, exhibit 99.1 (combined Chevron and Texaco statements 1998-2000)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095014901501835/f77003ex99-1.txt",
+   "filed": "filed 2001-11-19 (EDGAR gives the filing date only)",
+   "supports": "1998 diluted shares; 1998 and 1999 volumes on the combined basis (rule T)"
+  },
+  {
+   "id": "CV13",
+   "published": "2008-02-01",
+   "title": "Chevron Q4 2007 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013408001467/f37574exv99w1.htm",
+   "filed": "2008-02-01 09:05 ET, before the open",
+   "supports": "Q4 2007 results, operating statistics, capital and exploratory expenditures"
+  },
+  {
+   "id": "CV16",
+   "published": "2008-05-02",
+   "title": "Chevron Q1 2008 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013408008271/f40365exv99w1.htm",
+   "filed": "2008-05-02 09:05 ET, before the open",
+   "supports": "Q1 2008 results, operating statistics, capital and exploratory expenditures"
+  },
+  {
+   "id": "CV17",
+   "published": "2008-05-08",
+   "title": "Chevron Q1 2008 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013408008862/f40423e10vq.htm",
+   "filed": "2008-05-08 08:32 ET, before the open",
+   "supports": "the quarterly dividend rate"
+  },
+  {
+   "id": "CV18",
+   "published": "2008-07-11",
+   "title": "Chevron interim update for Q2 2008 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013408012590/f42094exv99w1.htm",
+   "filed": "2008-07-10 17:02 ET, after the close",
+   "supports": "the company's words on Q2 2008 earnings before the release"
+  },
+  {
+   "id": "CV6",
+   "published": "2004-07-29",
+   "title": "ChevronTexaco 8-K of 2004-07-29 (two-for-one stock split)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93410/000095013404010822/f00628e8vk.htm",
+   "filed": "2004-07-29 11:32 ET, during the session",
+   "supports": "the two-for-one stock split announced on July 28, 2004"
+  },
+  {
+   "id": "C0",
+   "published": "2008-07-18",
+   "title": "Yahoo Finance daily prices, CVX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CVX/history",
+   "supports": "close $86.05 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
