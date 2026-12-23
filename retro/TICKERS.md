@@ -5150,6 +5150,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   sales growth (44 classes on production). Signals: production, chemical net sales, net sales, core EPS, pre-tax margin. DURABLE. RICH 52, CHEAP 40,
   FAIR 13. Next: Q4 2009 and the FY2009 10-K; FY1999 leaves the ten years then, which moves BULL, XBULL and the window's top.
   Outcomes and FINDINGS.md are hindsight only.
+  2010-2013 (209 dates, README "OXY 2010-2013", `gen_oxy_2010.py`): RICH 155, FAIR 44, CHEAP 10. FY1999 left the history with the Q4 2009 release. Core EPS $3.78 (2009, $3.92 without
+  Argentina from 2011-01-26), $5.72, $8.39, $7.09; no year excluded, no date refused. 2009's trough stands as 2010's earnings (52 RICH dates at 20-26x). A five-year P/E window moves 87 classes,
+  GAAP EPS 27. Sales and projects are text (`deals`) until a filing restates the figures or the next 10-K. CLOUD read: out of scope. Next: the Q4 2013 release (2014-01-30), the FY2013 10-K
+  (2014-03-03), the strategic review's separations, the Yahoo factor of 2014-12-01 (the builder refuses dates from there until it is encoded) and the themes from 2015.
 <!-- OXY notes end -->
 <!-- VLO notes start -->
   VLO (Valero Energy Corporation, NYSE: VLO, CIK 1035002), the hundred-and-thirty-fifth ticker, sits in `staging/retrospective/VLO` (2008-01-04 to

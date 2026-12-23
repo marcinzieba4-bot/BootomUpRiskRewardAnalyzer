@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  OXY  ·  Occidental Petroleum Corporation  ·  $85.05  ·  RETROSPECTIVE as of 2012-06-08
+  Signal: ◎ ACCUMULATE   Ratio B: 1.04x   Adj gap: -0.17  [FAIRLY VALUED]
+  Point-in-time: 20 sources, latest published 2012-06-08; latest print Q1 2012 (Apr 26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenue, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2012E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Oil and Gas                   $ 20.17  $20.17  $26.38    +0.00    +6.21
+    +29.0% revenue in FY11
+  Chemical                      $  5.27  $ 5.27  $ 6.90    +0.00    +1.63
+    +19.9% revenue in FY11
+  Midstream and marketing, net  $  0.77  $ 0.77  $ 1.01    +0.00    +0.24
+    -6.4% revenue in FY11
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 26.21  $26.21  $34.29    +0.00    +8.08
+  FY2012E = FY11 $23.939B × (1 + 9.5%: the Q1 2012 revenue growth (no revenue guide), YoY, applied to the year (no FY12 revenue guide)); split pro rata to FY11 net sales by segment (FY2011 10-K)
+  Q1 2012 (Apr 26): net sales $6.268B +9.5% YoY; production 755 MBOE a day (+3.4%); chemical net sales $1.148B (-1.5%);
+  pre-tax margin 43.06% (+11.6bp); EPS $1.92 vs $1.96 (-2.0%)
+  Revenue: net sales $6,268M vs $5,726M a year earlier; production 755 thousand BOE a day vs 730, continuing operations; chemical net sales $1,148M vs $1,165M; core results per diluted share $1.92 vs $1.96 (GAAP from continuing operations $1.92 vs $1.72); diluted shares 811M
+  FY12 outlook (display only; BASE takes Q1 2012 net sales growth): 'If the production growth rate continued at a comparable pace in the second half of the year, our year-over-year average domestic production growth would be between 8 and 10 percent in 2012.' (Q4 2011 remarks, 2012-01-25) — a volume outlook, no input of method r2 (the XOM production rule); 'We expect our domestic production to grow by 3,000 to 4,000 barrels per day each month from the current quarterly average' (Q1 2012 remarks, 2012-04-26) — a volume outlook, no input of method r2 (the XOM production rule); 'The chemical segment second quarter earnings are estimated to be about $175 million.' (Q1 2012 remarks, 2012-04-26) — one segment's earnings, no input of method r2 (the MSFT segment rule)
+
+  FY2012E EPS check:  $26.210B × 43.7% pre-tax × (1−40.2%) ÷ 0.811B  =  $8.44  (FY2012E: no EPS guide in numbers, FY11's $8.39 (core results per diluted share) stands)
+  FY2014E BEAR check: $26.210B × 43.7% ÷ 0.824B  =  $8.32  (scenario $1.61)
+  FY2014E BULL check: $34.290B × 44.1% ÷ 0.824B  =  $10.98  (scenario $12.63)
+  Every 1pp of pre-tax margin ≈ $0.193 EPS ≈ $1.93/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil and gas production                -11.0%    ≥-3.0%     ≥5.0%    ≥14.0%     +3.4%  ◦ BASE  ██░░
+  Chemical net sales                    -66.0%   ≥-32.0%     ≥3.0%    ≥26.0%     -1.5%  ◦ BASE  ██░░
+  Revenue growth                        -53.0%   ≥-18.0%    ≥16.0%    ≥52.0%     +9.5%  ◦ BASE  ██░░
+  EPS growth                            -85.0%   ≥-21.0%    ≥44.0%   ≥422.0%     -2.0%  ◦ BASE  ██░░
+  Pre-tax margin change               -1850.0bp  ≥-720.0bp  ≥420.0bp  ≥1090.0bp   +11.6bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   2.19 / 4.00  (back-solved from $85.05 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj +0.00  →  Adj composite 2.02  →  Gap -0.17  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY11 production 733 thousand BOE a day (+3.1%), chemical net sales $4.815B (+19.9%) (FY2011 10-K); Q1 755 and $1.148B (+3.4% and -1.5% YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 10.1x FY12E vs a 10.0x 10-yr median (52nd percentile of its own range)  (-0.03 × 25%  =  -0.007)
+    -  Growth vs own history: Q1 2012 revenue growth (no revenue guide) +9.5% vs a 21.0% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and cash equivalents $3.800B, total debt $5.873B (Q1 2012), FY11 free cash flow $4.763B (operating cash flow $12,281M less capital expenditures $7,518M (FY2011 10-K)), dividend $2.16 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Oil and gas production                 +3.4%    -11.0%  -14.4%  Decline, contract terms and disruptions
+  Chemical net sales                     -1.5%    -66.0%  -64.5%  Housing and industrial demand fall
+  Revenue growth                         +9.5%    -53.0%  -62.5%  Oil and gas prices fall
+  EPS growth                             -2.0%    -85.0%  -83.0%  Prices fall faster than costs and taxes
+  Pre-tax margin change                +11.6bp  -1850.0bp  -1861.6bp  Costs and impairments outrun prices
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$41.45  (model)  /  $11.59 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: production went from +4.8% (Q4 2011) to +3.4% YoY (Q1 2012), revenue +9.5%;
+  the bear case needs revenue (+9.5% now) falling faster than costs and taxes,
+  with the pre-tax margin (+11.6bp now) giving way. An oil and gas producer's downturn shows up in commodity prices
+  first; the bear needs prices to stop covering costs, taxes and capital spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.39  (FY2012E: no EPS guide in numbers, FY11's $8.39 (core results per diluted share) stands)
+  Min viable P/E at panic:          8x  [median of calendar-year P/E lows: 2002 8.8x, 2003 6.4x, 2004 6.7x, 2005 6.1x, 2006 8.8x, 2007 8.2x, 2008 4.6x, 2009 12.1x, 2010 12.6x, 2011 8.2x, 2012 9.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $67.12/share
+  Current $85.05 vs Updated EPP $67.12:  +27%  moderate distance to floor
+  Bear $11.59 vs Updated EPP $67.12:  -83%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Oil and gas production                        -3.0       -6.4   BASE floor (vs +3 now)
+  Chemical net sales                           -32.0      -30.5   BASE floor (vs -2 now)
+  Revenue growth                               -18.0      -27.5   BASE floor (vs +10 now)
+  EPS growth                                   -21.0      -19.0   BASE floor (vs -2 now)
+  Pre-tax margin change                       -720.0     -731.6   BASE floor (vs +12 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.39 × (1+6.7%)² = $9.56
+  At 10x P/E (conservative):  $95.59/share
+  + Cumul. dividends (2yr):  +$4.45/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $95.59  (▲10.54 from $85.05)
+  Conservative total return:  +18% over 2yr  = +9%/yr
+
+  At 10.1x the multiple is already near its 10x median, so the conservative
+  case is a growth question: breakeven at 10x needs FY2014E EPS of $8.06,
+  i.e. -2.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $66.36  –  $109.08  (at 44th pct of range)
+  Annual dividend:      $2.16/share  (yield 2.5%)
+  Realized vol:         38% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.45
+  1-sigma range (1yr):  $52.56  –  $117.54  ($85.05 ± 38%)
+  2-sigma range (1yr):  $20.07  –  $150.03
+  ────────────────────────────────────────────────────────────
+  Bear $11.59 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  An oil and gas producer with a chemicals business, whose revenue follows prices: the stock is +24% off its October
+  low (52 weeks) while production went from +4.8% (Q4 2011) to +3.4% YoY (Q1 2012), revenue +9.5%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.61    7.2x  $  11.59    17.6%     14.9%    +2.7pp  EPS -56.2%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct
+  BASE        9.92   10.0x  $  99.20    61.5%     51.9%    +9.6pp  EPS +8.7%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       12.63   12.3x  $ 155.35    17.6%     28.0%   -10.4pp  EPS +22.7%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      19.93   14.9x  $ 296.96     3.3%      5.3%    -2.0pp  EPS +54.1%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $100.24  /  Market EV: $112.36  /  Current: $85.05
+  Conservative EV (2yr, ④): $95.59 + $4.45 divs = $100.04 total value
+  Downside (→ Bear $11.59): 86.4%   Upside (→ Bull $155.35): 82.7%   Ratio B 1.04x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $85.05 the market needs $112.48 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.19 against a model
+  read of 2.02: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.04x     +27%    -0.17  FAIRLY VALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.69x     +27%    +0.18  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.80x     +27%    -0.48  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.97x     +27%    -0.13  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.12x     +27%    -0.22  MODESTLY OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.04x     +27%    +0.13  FAIRLY VALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 1.04x      -8%    +0.03  FAIRLY VALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    1.04x     +27%    -0.03  FAIRLY VALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July) — revenue against the Q1 2012 revenue growth (no revenue guide): +9.5% YoY
+  (2) Pre-tax margin — +12bp in Q1 2012: what must hold if oil and gas prices do not
+  (3) The FY12 outlook — production volumes and chemical earnings, not revenue or EPS (Q1 2012 remarks): oil and gas prices set revenue
+  (4) Volumes — production +3.4% and chemical net sales -1.5% in Q1 2012 against net sales +9.5%: the gap is mostly oil and gas prices
+  (5) Capital structure at 10x — dividend raised to $0.54 a quarter; 'Occidental has had a 95 million share repurchase program authorized since 2008'
+  ◎ ACCUMULATE  |  EPP floor $67.12  |  ADD below ~$84.32  |  TRIM above $155.35
+════════════════════════════════════════════════════════════════════════
+

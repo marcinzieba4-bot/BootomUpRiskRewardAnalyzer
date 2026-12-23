@@ -170,6 +170,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 OR           # the OR series (L'Oréal S.A.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 HAL          # the HAL series (Halliburton Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 OXY          # the OXY series (Occidental Petroleum Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2014-01-01 OXY          # OXY 2010-2013: also a later cloud reading and later sale and purchase texts
     python3 retro/tools/firewall.py 2009-01-01 VLO          # the VLO series (Valero Energy Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 MPC          # the MPC series (Marathon Petroleum Corporation) in staging/retrospective (from its 2011 listing)
     python3 retro/tools/firewall.py 2009-01-01 ENI          # the ENI series (Eni S.p.A.) in staging/retrospective
@@ -7529,6 +7530,7 @@ try:
                            # one with a loss; a later vintage whose every text and figure the models quote is planted, excluding a year; a
                            # later display-only outlook for every guided year and the cutoff's year and the next (the generic plant's guide
                            # carries fields the builder refuses); later dividend records, split, distribution and change of name (OXY 2008-2009)
+                           # and, for 2010-2013, a later cloud reading and later sale and purchase texts
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         rep_y = {int(y) for y in [*v0["eps_normalized"], *v0["eps_excluded"]]}
         rep_y |= {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
@@ -7558,6 +7560,8 @@ try:
             {"published": later, "source": last["source"], "quarterly": q, "note": "PLANTED", "capital": "PLANTED"} for q in (9.99, 0.0)]
         for k in ("splits", "distributions"):
             f[k].append({"published": later, "effective": later, "ratio": 10, "yahoo_factor": 10, "source": last["source"], "note": "PLANTED"})
+        v["cloud_words"] = "PLANTED"
+        f["deals"] = [d for d in f.get("deals", []) if d["published"] < cutoff] + [{"published": later, "source": last["source"], "text": "PLANTED"}]
     # </OXY firewall block>
     # <VLO firewall block>
     if TICKER == "VLO":    # a later Q4 print with absurd full-year actuals restating every earlier year; a 10-Q changing the figures of the last print
