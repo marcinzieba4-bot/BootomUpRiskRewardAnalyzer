@@ -5385,7 +5385,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   stays at $9.88 ($183.3M tax benefit against $306.2M without it); no yearly guide, so the last full year's EPS stands; from the Q3 2010 release the
   bookings and room-night growth are the release's own rates (rounded levels); CLOUD out of scope; repurchase authorizations and KAYAK (from the
   Q2 2013 print) in the text only. RICH 100, FAIR 79, CHEAP 30; the signals at BEAR move 107 classes, the FY2005 reading 55-96, trailing EPS 79,
-  FY2009's benefit 42-58. Next range: a change of the registrant's name needs `company_names`; ECOMMERCE, STREAMING and ENERGY_TRANSITION need readings.
+  FY2009's benefit 42-58. **2014-2017** (2014-01-10 to 2017-12-29, 208 dates, none refused; `gen_bkng_2014.py`): The Priceline Group Inc. from
+  2014-04-04 (`company_names`), still PCLN; GAAP EPS $36.11, $45.67, $49.45, $42.65, the last with the $940.7M OpenTable impairment in it (only its per-share
+  effect is published); the releases guide gross profit, not revenue, from Q3 2016, so the latest quarter's revenue growth stands in (60 dates); no
+  international split from Q1 2016; the four live themes out of scope. RICH 96, FAIR 108, CHEAP 4; the signals at BEAR move 112 classes, trailing EPS 40,
+  FY2016 without the impairment 27. Next range: the name and symbol in early 2018, FY2017's tax law items, a new revenue standard, EV and CRYPTO readings.
 <!-- BKNG notes end -->
 <!-- CMG notes start -->
   CMG (in progress)
