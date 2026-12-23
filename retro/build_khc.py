@@ -3,6 +3,7 @@
 KHC (The Kraft Heinz Company) retrospective builder: the buildability gate, then the models of the dates that pass it.
 
     python3 retro/build_khc.py --weekly 2008-01-01 2017-12-31      # 522 dates: 476 refused (2008-01-04 .. 2017-02-10), 46 built
+    python3 retro/build_khc.py --weekly 2018-01-01 2021-12-31      # 209 dates, all built
     python3 retro/build_khc.py --gate-md                           # rewrite staging/retrospective/KHC/GATE.md
     python3 retro/build_khc.py --check START END --json            # the dates that pass the gate as JSON
     python3 retro/build_khc.py 2017-02-17                          # one date
@@ -23,12 +24,14 @@ The model (method r2; retro/README.md, "KHC"). For each date that passes the gat
   2. every market statistic from Yahoo's daily prices truncated at AS_OF, from the listing (no split or distribution of shares); the P/E
      window starts after the loss year 2015, whose days have no P/E;
   3. <OUT>/<AS_OF>/model.py = those facts + the frozen engine (retro/templates/khc_engine.py.tmpl).
+A year that fails the one-off test with no company figure that removes only one-offs leaves the EPS history and its days the window (2017 and
+2018), and keeps its net sales and share count; 2020 stands at the company's figure (README, "KHC 2018-2021").
 EPS is GAAP diluted EPS: the company's Adjusted EPS also removes recurring items (restructuring each year, unrealized commodity hedge gains
 and losses: the PEP core rule), and is shown only. No filing guides net sales, EPS or a margin in numbers, so current-FY EPS is the last full
 year's, and BASE is the latest quarter's stated net sales growth less the stated currency effect (the PEP and NKE rule), plus the net
 buyback (none from one share count), with no margin step.
 Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first trading day
-after its 'published' date. Every release of the range came after the close on a Wednesday or a Thursday: its date is the next trading day;
+after its 'published' date. A release after the close is dated the next trading day, one before the open its own day;
 a release dated a Friday has no trading day after it in its week and is met by that Friday's close (the AVGO, CRM and PYPL rule).
 """
 import argparse
@@ -49,8 +52,8 @@ FACTS = os.path.join(HERE, "facts", "KHC.json")
 ENGINE = os.path.join(HERE, "templates", "khc_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "KHC")
 SYMBOL = "KHC"
-GATE_RANGES = [("2008-01-01", "2017-12-31")]
-LAST_BUILT = "2017-12-31"   # the filings were read to the last week of 2017: later dates need the next batch's facts first
+GATE_RANGES = [("2008-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31")]
+LAST_BUILT = "2021-12-31"   # the filings were read to the last week of 2021: later dates need the next batch's facts first
 PRE_PRINT_END = "2017-02-12"   # the last Sunday before the first usable release's week: until then the gate's own weekly dates
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"volume": (-4, -3, -1, 0), "price": (0, 0, 1, 1), "organic": (-3, -2, -1, 0), "gross_margin": (-30, 140, 310, 480),
@@ -60,10 +63,10 @@ DERIVED = ("sales_b", "sales_pct", "exfx_pct", "organic_pct", "price_pct", "volu
            "op_margin_bp")
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "eps_adjusted", "eps_adjusted_prior",
               "shares_note", "next_print", "guide", "prior_quarter", "fy_actual", "weeks_note", *DERIVED}
-GUIDE_KEYS = {"fy", "eps", "none_given"}
-# the themes live by the end of 2017 (OFFSHORE names IT services; the others read on the filings' words, ECOMMERCE from the FY2016 10-K in scope)
-LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
-NOTE_KINDS = {"proposal", "cash_flow"}   # text only
+GUIDE_KEYS = {"fy", "eps", "none_given", "words"}
+# the themes live by the end of 2021 (OFFSHORE names IT services; the others read on the filings' words, ECOMMERCE from the FY2016 10-K in scope)
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}
+NOTE_KINDS = {"proposal", "cash_flow", "sale", "investigation", "late_filing", "restatement", "business_update"}   # text only
 
 
 def trading_days(symbol):
@@ -151,6 +154,11 @@ def check_print(p):
         assert abs(p[k] - d[k]) < 1e-9, (p["quarter"], k, p[k], d[k])
 
 
+def replace_once(text, old, new):
+    assert text.count(old) == 1, old
+    return text.replace(old, new)
+
+
 def history(as_of, facts):
     """The latest vintage public on AS_OF, extended by a Q4 release's year until the next 10-K."""
     h = json.loads(json.dumps([v for v in facts["history_vintages"] if v["published"] <= as_of][-1]))
@@ -164,14 +172,19 @@ def history(as_of, facts):
         a = p.get("fy_actual")
         if not a or a["fy"] <= max(reported()):   # only a year after the latest one: an older year that left the window stays out
             continue
-        assert a["one_off_test"]["kept"] and not a["excluded"] and a["eps"] > 0, (p["quarter"], "an excluded latest year needs its encoding first")
+        assert a["one_off_test"]["kept"] != a["excluded"] and (a["eps"] is None) == a["excluded"], p["quarter"]
         y = str(a["fy"])
-        h["eps_normalized"] = {**h["eps_normalized"], y: a["eps"]}
+        if a["excluded"]:       # out of the EPS history as the latest year (method r2); its net sales and share count stay
+            h["eps_excluded"] = {**h["eps_excluded"], y: a["excluded_note"]}
+        else:
+            h["eps_normalized"] = {**h["eps_normalized"], y: a["eps"]}
         h["eps_gaap"] = {**h["eps_gaap"], y: a["eps_gaap"]}
         h["revenue_usd_b"] = {**h["revenue_usd_b"], y: round(a["revenue_m"] / 1000, 4)}
         h["diluted_shares_m"] = {**h["diluted_shares_m"], y: a["diluted_shares_m"]}
-        h.update({k: a[k] for k in ("revenue_note", "shares_note", "normalization", "groups", "groups_basis", "tax_rate")})
-        h.update(prev_fy_pretax_margin=a["pretax_margin"], check_year=a["fy"], prev_fy_sales_growth=a["sales_growth"], fy_label=f"FY{a['fy'] % 100:02d}")
+        h.update({k: a[k] for k in ("revenue_note", "shares_note", "normalization", "groups", "groups_basis")})
+        h.update(prev_fy_sales_growth=a["sales_growth"], fy_label=f"FY{a['fy'] % 100:02d}")
+        if not a["excluded"]:   # the display-only EPS check runs on the last year in the EPS history
+            h.update(prev_fy_pretax_margin=a["pretax_margin"], check_year=a["fy"], tax_rate=a["tax_rate"])
         h["extended"] += f"; from the {p['quarter']} release ({p['source']}, {p['published']}): {a['note']}"
     last = max(reported())
     for k in ("eps_normalized", "eps_gaap", "eps_excluded", "revenue_usd_b", "diluted_shares_m"):   # the ten fiscal years to the latest
@@ -213,8 +226,11 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── current-FY EPS: no guide in numbers, so the last full year's EPS stands (the rollover rule) ──
     eps_now, eps_gaap = eps_hist[last_fy], h["eps_gaap"][str(last_fy)]
-    assert eps_now == eps_gaap, "an EPS other than GAAP needs its encoding first"
-    basis = f"GAAP ${money(eps_now)}"
+    company_eps = eps_now != eps_gaap      # a distorted year at the company's figure, which removes only one-offs in that year
+    if company_eps:
+        t = next(p["fy_actual"]["one_off_test"] for p in facts["prints"] if p["published"] <= as_of and p.get("fy_actual", {}).get("fy") == last_fy)
+        assert t["distorted"] and t["company_figure_only_one_offs"] and t["eps_company"] == eps_now, (as_of, "an EPS other than GAAP needs its encoding first")
+    basis = f"${money(eps_now)} without one-offs (the company's figure; GAAP ${money(eps_gaap)})" if company_eps else f"GAAP ${money(eps_now)}"
     eps_label = f"{fy_e}: no EPS guide in a filing ({src_doc}), so FY{last_fy % 100:02d}'s {basis} stands (the rollover rule)"
     eps_label += "".join(f"; FY{y % 100:02d} is excluded: {excluded[y]}" for y in range(last_fy + 1, cur_fy))
     per = latest["quarter"]
@@ -224,7 +240,8 @@ def build(as_of, facts, raw, spx, engine, out):
                                         latest["next_print"].split(" results")[0])
     fwd_comment = (f"no net sales guide in numbers: the latest quarter's stated growth ({latest['raw']['stated_pct']:+.1f}%) less its stated currency "
                    f"effect ({latest['raw']['fx_pp']:+.1f} points)" + (f"; the release: '{latest['weeks_note']}', left in" if latest.get("weeks_note") else ""))
-    guide_text = f"{fy_now} outlook ({src_doc}): no net sales, EPS or margin guide in numbers"
+    guide_text = f"{fy_now} outlook ({src_doc}): no net sales, EPS or margin guide in numbers" + (
+        f"; in words: '{g['words']}'" if g.get("words") else "")
 
     # ── market statistics, prices truncated at AS_OF, from the listing (the listing rule) ──
     days = sorted(d for d in px if d <= as_of)
@@ -248,8 +265,9 @@ def build(as_of, facts, raw, spx, engine, out):
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
     window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr" if years >= 1 else f"{len(window)}-trading-day") + "".join(
         f" ex-FY{y % 100:02d}" for y in gone)
-    win_note = "; the days of the loss year 2015 have no P/E" if gone == [2015] else ""
-    assert gone in ([], [2015]), (as_of, gone, "an excluded year inside the window needs its wording first")
+    win_note = "" if not gone else "; the days of the loss year 2015 have no P/E" if gone == [2015] else (
+        f"; the days of {' and '.join(str(y) for y in gone)}, out of the EPS history, have no P/E")
+    assert set(gone) <= {2015, 2017, 2018}, (as_of, gone, "an excluded year inside the window needs its wording first")
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -294,9 +312,12 @@ def build(as_of, facts, raw, spx, engine, out):
         why += ", so the watch list is empty"
     key_tail = ("Integration savings carry the margin; one quarter's\n"
                 "  integration costs and calendar shifts do not decide it.")
+    if h["published"] >= "2018-01-01":
+        key_tail = ("Impairment losses, integration costs and calendar\n"
+                    "  shifts move the GAAP margin; one quarter does not decide it.")
+        engine = replace_once(engine, "after the last loss per share", "after the losses per share of 2014 and 2015")
     cat3 = f"(3) The {fy_now} outlook — no net sales, EPS or margin guide in numbers in a filing"
-    fcf = f"${h['fcf_b']:.2f}B"
-    assert h["fcf_b"] > 0
+    fcf = f"{'-' if h['fcf_b'] < 0 else ''}${abs(h['fcf_b']):.2f}B"
     cat4 = f"(4) Free cash flow — {h['fcf_label']} {fcf}: operating cash flow less capital expenditures"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -315,11 +336,15 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     buy_txt = "net share change in BASE" if len(shares) > 1 else "one share count of the combined company: no net buyback in BASE"
     balance_tail = f", dividend ${div['annual']:.2f} a year; {buy_txt}"
-    notes = [n for n in facts["notes"] if n["published"] <= as_of]
+    # a note stands until the next 10-K, whose own words replace it, or a later note that replaces it; a preview of a quarter until the next print
+    last_10k = max(v["published"] for v in facts["history_vintages"] if v["published"] <= as_of and v["kind"].endswith("10-K"))
+    notes = [n for n in facts["notes"] if last_10k <= n["published"] <= as_of]
+    done = {n.get("replaces") for n in notes}
+    notes = [n for n in notes if n["source"] not in done and not (n["kind"] == "business_update" and latest["published"] > n["published"])]
     for n in notes:
         assert n["kind"] in NOTE_KINDS, (n, "needs its encoding first")
         balance_tail += f"; text only: {n['text']} ({n['source']}, {n['published']})"
-    ids = [h["source"]] + [p["source"] for p in prints] + ["KHC2", "KHC5"]   # KHC2 and KHC5: rule T's years
+    ids = [h["source"]] + h.get("also_sources", []) + [p["source"] for p in prints] + ["KHC2", "KHC5"]   # KHC2 and KHC5: rule T's years
     ids += [prev["source"], facts["listing"]["source"], div["source"]] + [n["source"] for n in notes]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
@@ -334,7 +359,7 @@ def build(as_of, facts, raw, spx, engine, out):
     LATEST["eps_q"], LATEST["eps_q_prior"] = latest["raw"]["eps_q"], latest["raw"]["eps_q_prior"]
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     r_ = latest["raw"]
-    activity = (f"GAAP EPS stands; the quarter's Adjusted EPS, shown only: ${latest['eps_adjusted']:.2f} against ${latest['eps_adjusted_prior']:.2f}"
+    activity = (f"{'The quarter is GAAP' if company_eps else 'GAAP EPS stands'}; the quarter's Adjusted EPS, shown only: ${latest['eps_adjusted']:.2f} against ${latest['eps_adjusted_prior']:.2f}"
                 + (f"; the quarter's growth is '{latest['weeks_note']}'" if latest.get("weeks_note") else ""))
     last_rev_y = max(rev)
     fy_rev = rev[last_rev_y] * (1 + gr / 100)
