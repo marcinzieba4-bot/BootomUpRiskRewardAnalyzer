@@ -84,7 +84,7 @@ Hindsight only, computed after the 209 models, the README part and the firewall 
   | ACCUMULATE | 15 | +34.0 | +22.9 | 7 of 15 | 5 of 15 |
   | BUY | 45 | +36.2 | +19.4 | 14 of 45 | 11 of 45 |
 
-  Read with care: 42 of the 45 BUY dates run from February 2018 to early January 2019, one episode of a share between 16 and 19 euros before the rise of 2019.
+  Read with care: 43 of the 45 BUY dates run from February 2018 to early January 2019, one episode of a share between 16 and 19 euros before the rise of 2019.
 - **The price level did most of the work, as in 2015-2017.** Rank correlation with the two-year return: price -0.71. The anchor moved only between 0.55, 0.62 and 0.61, so the P/E is still close to being the price.
 - **The adjusted gap ranked the dates better than before** (+0.46; it was -0.23 in 2015-2017), so its sign is not stable.
 - **The signals were weak:** 407 ETR traffic +0.27, order book +0.15, like-for-like sales +0.14, EBIT margin -0.07, EBITDA margin -0.12.
