@@ -317,6 +317,489 @@
    "title": "Emerson Electric Co., November 2009 orders (8-K) (accession 0000950138-09-000820)",
    "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013809000820/form8k.htm",
    "supports": "trailing three-month orders (display only)"
+  },
+  "EM29": {
+   "published": "2010-02-02",
+   "filed": "accepted 2010-02-02 06:45 ET, before the open",
+   "title": "Emerson Electric Co., Q1 FY2010 results (8-K) (accession 0001144204-10-004808)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420410004808/v172766_8k.htm",
+   "supports": "the Q1 FY2010 print and the FY2010 guide; December 2009 orders; Avocent completed"
+  },
+  "EM30": {
+   "published": "2010-05-04",
+   "filed": "accepted 2010-05-04 06:45 ET, before the open",
+   "title": "Emerson Electric Co., Q2 FY2010 results (8-K) (accession 0000950138-10-000316)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013810000316/may8k.htm",
+   "supports": "the Q2 FY2010 print and the FY2010 guide; March 2010 orders"
+  },
+  "EM31": {
+   "published": "2010-05-05",
+   "filed": "accepted 2010-05-05 15:56 ET, before the close",
+   "title": "Emerson Electric Co., Q2 FY2010 Form 10-Q (accession 0001144204-10-024596)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420410024596/v183131_10q.htm",
+   "supports": "the proposal to buy Chloride (display only)"
+  },
+  "EM32": {
+   "published": "2010-05-19",
+   "filed": "accepted 2010-05-19 11:30 ET, before the close",
+   "title": "Emerson Electric Co., FY2010 outlook slides (8-K) (accession 0001144204-10-028962)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420410028962/v185753_8k.htm",
+   "supports": "the FY2010 guide"
+  },
+  "EM33": {
+   "published": "2010-08-03",
+   "filed": "accepted 2010-08-03 06:45 ET, before the open",
+   "title": "Emerson Electric Co., Q3 FY2010 results (8-K) (accession 0001144204-10-040779)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420410040779/v191851_8k.htm",
+   "supports": "the Q3 FY2010 print and the FY2010 guide; June 2010 orders"
+  },
+  "EM34": {
+   "published": "2010-08-04",
+   "filed": "accepted 2010-08-04 11:34 ET, before the close",
+   "title": "Emerson Electric Co., Q3 FY2010 Form 10-Q (accession 0001144204-10-041096)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420410041096/v191417_10q.htm",
+   "supports": "the FY2010 underlying sales outlook"
+  },
+  "EM35": {
+   "published": "2010-09-09",
+   "filed": "accepted 2010-09-09 14:53 ET, before the close",
+   "title": "Emerson Electric Co., Chloride and the pending divestitures (8-K) (accession 0001144204-10-048691)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420410048691/v196269_8-k.htm",
+   "supports": "Chloride completed; two sales pending (display only)"
+  },
+  "EM36": {
+   "published": "2010-11-02",
+   "filed": "accepted 2010-11-02 06:45 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2010 results (8-K) (accession 0001144204-10-056777)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420410056777/v200570_8k.htm",
+   "supports": "the Q4 FY2010 print, the FY2010 figures, FY2009 without the motors businesses and the FY2011 guide"
+  },
+  "EM37": {
+   "published": "2010-11-24",
+   "filed": "accepted 2010-11-23 17:12 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2010 Form 10-K (accession 0001144204-10-063258)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420410063258/v203504_10k.htm",
+   "supports": "the FY2010 history vintage: FY2006-FY2010; the business and risk sentences; the FY2011 outlook; the $0.345 dividend"
+  },
+  "EM38": {
+   "published": "2011-02-01",
+   "filed": "accepted 2011-02-01 06:45 ET, before the open",
+   "title": "Emerson Electric Co., Q1 FY2011 results (8-K) (accession 0001144204-11-005115)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420411005115/v209518_8k.htm",
+   "supports": "the Q1 FY2011 print and the FY2011 guide"
+  },
+  "EM39": {
+   "published": "2011-05-03",
+   "filed": "accepted 2011-05-03 06:45 ET, before the open",
+   "title": "Emerson Electric Co., Q2 FY2011 results (8-K) (accession 0001144204-11-025635)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420411025635/v220498_8k.htm",
+   "supports": "the Q2 FY2011 print and the FY2011 guide"
+  },
+  "EM40": {
+   "published": "2011-08-02",
+   "filed": "accepted 2011-08-02 06:45 ET, before the open",
+   "title": "Emerson Electric Co., Q3 FY2011 results (8-K) (accession 0001144204-11-043261)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420411043261/v230400_8k.htm",
+   "supports": "the Q3 FY2011 print and the FY2011 guide"
+  },
+  "EM41": {
+   "published": "2011-11-01",
+   "filed": "accepted 2011-11-01 06:46 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2011 results (8-K) (accession 0001144204-11-060418)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420411060418/v238620_8k.htm",
+   "supports": "the Q4 FY2011 print, the FY2011 figures, the FY2012 guide and the $0.40 dividend"
+  },
+  "EM42": {
+   "published": "2011-11-22",
+   "filed": "accepted 2011-11-21 21:41 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2011 Form 10-K (accession 0001144204-11-066373)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420411066373/v236587_10k.htm",
+   "supports": "the FY2011 history vintage: FY2007-FY2011; the business and risk sentences; the FY2012 outlook"
+  },
+  "EM43": {
+   "published": "2012-02-07",
+   "filed": "accepted 2012-02-07 06:30 ET, before the open",
+   "title": "Emerson Electric Co., Q1 FY2012 results (8-K) (accession 0001144204-12-006233)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420412006233/v301389_8k.htm",
+   "supports": "the Q1 FY2012 print and the FY2012 guide"
+  },
+  "EM44": {
+   "published": "2012-05-01",
+   "filed": "accepted 2012-05-01 06:30 ET, before the open",
+   "title": "Emerson Electric Co., Q2 FY2012 results (8-K) (accession 0001144204-12-025137)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420412025137/v311213_8k.htm",
+   "supports": "the Q2 FY2012 print and the FY2012 guide"
+  },
+  "EM45": {
+   "published": "2012-08-07",
+   "filed": "accepted 2012-08-07 06:30 ET, before the open",
+   "title": "Emerson Electric Co., Q3 FY2012 results (8-K) (accession 0001144204-12-043187)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420412043187/v320486_8k.htm",
+   "supports": "the Q3 FY2012 print and the FY2012 guide"
+  },
+  "EM46": {
+   "published": "2012-11-06",
+   "filed": "accepted 2012-11-06 06:42 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2012 results (8-K) (accession 0001144204-12-059592)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420412059592/v327422_8k.htm",
+   "supports": "the Q4 FY2012 print, the FY2012 figures, the FY2013 guide and the $0.41 dividend"
+  },
+  "EM47": {
+   "published": "2012-11-20",
+   "filed": "accepted 2012-11-20 11:55 ET, before the close",
+   "title": "Emerson Electric Co., FY2012 Form 10-K (accession 0000032604-12-000012)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260412000012/emr930201210-k.htm",
+   "supports": "the FY2012 history vintage: FY2008-FY2012; the business and risk sentences; the FY2013 outlook"
+  },
+  "EM48": {
+   "published": "2013-02-05",
+   "filed": "accepted 2013-02-05 06:30 ET, before the open",
+   "title": "Emerson Electric Co., Q1 FY2013 results (8-K) (accession 0001144204-13-005942)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420413005942/v333775_8k.htm",
+   "supports": "the Q1 FY2013 print and the FY2013 guide"
+  },
+  "EM49": {
+   "published": "2013-05-07",
+   "filed": "accepted 2013-05-07 06:24 ET, before the open",
+   "title": "Emerson Electric Co., Q2 FY2013 results (8-K) (accession 0000032604-13-000013)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000013/a2013q2release_8k.htm",
+   "supports": "the Q2 FY2013 print and the FY2013 guide"
+  },
+  "EM50": {
+   "published": "2013-08-06",
+   "filed": "accepted 2013-08-06 06:23 ET, before the open",
+   "title": "Emerson Electric Co., Q3 FY2013 results (8-K) (accession 0000032604-13-000028)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000028/a2013q3release_8k.htm",
+   "supports": "the Q3 FY2013 print and the FY2013 guide; the agreed sale of the embedded computing and power business"
+  },
+  "EM51": {
+   "published": "2013-11-05",
+   "filed": "accepted 2013-11-05 06:33 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2013 results (8-K) (accession 0000032604-13-000040)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000040/a2013q4release_8k.htm",
+   "supports": "the Q4 FY2013 print, the FY2013 figures, the FY2014 guide and the $0.43 dividend"
+  },
+  "EM52": {
+   "published": "2013-11-19",
+   "filed": "accepted 2013-11-19 12:06 ET, before the close",
+   "title": "Emerson Electric Co., FY2013 Form 10-K (accession 0000032604-13-000044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000044/emr930201310-k.htm",
+   "supports": "the FY2013 history vintage: FY2009-FY2013; the business and risk sentences; the FY2014 outlook"
+  },
+  "EMO18": {
+   "published": "2010-02-24",
+   "filed": "accepted 2010-02-24 07:00 ET, before the open",
+   "title": "Emerson Electric Co., January 2010 orders (8-K) (accession 0001144204-10-009590)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420410009590/v175253_8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO19": {
+   "published": "2010-03-23",
+   "filed": "accepted 2010-03-23 07:00 ET, before the open",
+   "title": "Emerson Electric Co., February 2010 orders (8-K) (accession 0000950138-10-000190)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013810000190/march8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO20": {
+   "published": "2010-05-18",
+   "filed": "accepted 2010-05-18 07:30 ET, before the open",
+   "title": "Emerson Electric Co., April 2010 orders (8-K) (accession 0000950138-10-000360)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013810000360/aprilcy108k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO21": {
+   "published": "2010-06-25",
+   "filed": "accepted 2010-06-25 07:00 ET, before the open",
+   "title": "Emerson Electric Co., May 2010 orders (8-K) (accession 0000950138-10-000467)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013810000467/maycy10rev2wcc2.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO22": {
+   "published": "2010-08-24",
+   "filed": "accepted 2010-08-24 07:00 ET, before the open",
+   "title": "Emerson Electric Co., July 2010 orders (8-K) (accession 0001144204-10-046314)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420410046314/v195058_8-k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO23": {
+   "published": "2010-09-24",
+   "filed": "accepted 2010-09-24 07:00 ET, before the open",
+   "title": "Emerson Electric Co., August 2010 orders (8-K) (accession 0000950138-10-000588)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013810000588/augustcy10r2.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO24": {
+   "published": "2010-10-28",
+   "filed": "accepted 2010-10-28 07:00 ET, before the open",
+   "title": "Emerson Electric Co., September 2010 orders (8-K) (accession 0000950138-10-000695)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013810000695/septemberorders8k1.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO25": {
+   "published": "2010-11-23",
+   "filed": "accepted 2010-11-23 07:00 ET, before the open",
+   "title": "Emerson Electric Co., October 2010 orders (8-K) (accession 0000950138-10-000769)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013810000769/octobercy10r1.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO26": {
+   "published": "2010-12-17",
+   "filed": "accepted 2010-12-17 07:00 ET, before the open",
+   "title": "Emerson Electric Co., November 2010 orders (8-K) (accession 0000950138-10-000786)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013810000786/novembercreditagreementorder.htm",
+   "supports": "trailing three-month orders (display only); the year's guide"
+  },
+  "EMO27": {
+   "published": "2011-01-26",
+   "filed": "accepted 2011-01-26 07:00 ET, before the open",
+   "title": "Emerson Electric Co., December 2010 orders (8-K) (accession 0000950138-11-000038)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013811000038/decembercy10r4.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO28": {
+   "published": "2011-02-22",
+   "filed": "accepted 2011-02-22 07:01 ET, before the open",
+   "title": "Emerson Electric Co., January 2011 orders (8-K) (accession 0001144204-11-009987)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420411009987/v212118_8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO29": {
+   "published": "2011-03-17",
+   "filed": "accepted 2011-03-17 06:59 ET, before the open",
+   "title": "Emerson Electric Co., February 2011 orders (8-K) (accession 0000950138-11-000151)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013811000151/ee8k03172011.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO30": {
+   "published": "2011-04-27",
+   "filed": "accepted 2011-04-27 07:01 ET, before the open",
+   "title": "Emerson Electric Co., March 2011 orders (8-K) (accession 0000950138-11-000247)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013811000247/marchcy11r31.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO31": {
+   "published": "2011-05-18",
+   "filed": "accepted 2011-05-17 16:45 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., April 2011 orders (8-K) (accession 0000950138-11-000313)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013811000313/aprilcy11-r3.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO32": {
+   "published": "2011-06-23",
+   "filed": "accepted 2011-06-23 06:58 ET, before the open",
+   "title": "Emerson Electric Co., May 2011 orders (8-K) (accession 0000950138-11-000406)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013811000406/maycy11-r32.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO33": {
+   "published": "2011-07-27",
+   "filed": "accepted 2011-07-27 07:01 ET, before the open",
+   "title": "Emerson Electric Co., June 2011 orders (8-K) (accession 0000950138-11-000421)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013811000421/form8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO34": {
+   "published": "2011-08-24",
+   "filed": "accepted 2011-08-24 07:01 ET, before the open",
+   "title": "Emerson Electric Co., July 2011 orders (8-K) (accession 0000950138-11-000462)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013811000462/form8k08242011.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO35": {
+   "published": "2011-09-20",
+   "filed": "accepted 2011-09-20 07:00 ET, before the open",
+   "title": "Emerson Electric Co., August 2011 orders (8-K) (accession 0000950138-11-000494)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013811000494/emerson8k09202011.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO36": {
+   "published": "2011-10-24",
+   "filed": "accepted 2011-10-24 07:00 ET, before the open",
+   "title": "Emerson Electric Co., September 2011 orders (8-K) (accession 0000950138-11-000557)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013811000557/form8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO37": {
+   "published": "2011-11-23",
+   "filed": "accepted 2011-11-23 07:00 ET, before the open",
+   "title": "Emerson Electric Co., October 2011 orders (8-K) (accession 0000950138-11-000657)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013811000657/emerson8k_11212011.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO38": {
+   "published": "2011-12-21",
+   "filed": "accepted 2011-12-21 08:00 ET, before the open",
+   "title": "Emerson Electric Co., November 2011 orders (8-K) (accession 0001144204-11-070856)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420411070856/v243563_8k.htm",
+   "supports": "trailing three-month orders (display only); the year's guide"
+  },
+  "EMO39": {
+   "published": "2012-01-25",
+   "filed": "accepted 2012-01-25 07:00 ET, before the open",
+   "title": "Emerson Electric Co., December 2011 orders (8-K) (accession 0000950138-12-000021)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013812000021/eeform8k01252012.htm",
+   "supports": "trailing three-month orders (display only); the year's guide"
+  },
+  "EMO40": {
+   "published": "2012-02-24",
+   "filed": "accepted 2012-02-24 07:00 ET, before the open",
+   "title": "Emerson Electric Co., January 2012 orders (8-K) (accession 0000950138-12-000160)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013812000160/emerson8k02072012.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO41": {
+   "published": "2012-03-21",
+   "filed": "accepted 2012-03-21 07:00 ET, before the open",
+   "title": "Emerson Electric Co., February 2012 orders (8-K) (accession 0001144204-12-016253)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420412016253/v306579_8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO42": {
+   "published": "2012-04-25",
+   "filed": "accepted 2012-04-25 07:00 ET, before the open",
+   "title": "Emerson Electric Co., March 2012 orders (8-K) (accession 0000950138-12-000238)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013812000238/emersonelectric8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO43": {
+   "published": "2012-05-23",
+   "filed": "accepted 2012-05-22 16:00 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., April 2012 orders (8-K) (accession 0000950138-12-000293)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013812000293/emerson8k_05222012.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO44": {
+   "published": "2012-06-26",
+   "filed": "accepted 2012-06-26 07:00 ET, before the open",
+   "title": "Emerson Electric Co., May 2012 orders (8-K) (accession 0000950138-12-000321)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013812000321/emersonform8k_06252012.htm",
+   "supports": "trailing three-month orders (display only); the year's guide"
+  },
+  "EMO45": {
+   "published": "2012-07-25",
+   "filed": "accepted 2012-07-25 07:01 ET, before the open",
+   "title": "Emerson Electric Co., June 2012 orders (8-K) (accession 0000950138-12-000348)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013812000348/emerson8k_07252012.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO46": {
+   "published": "2012-08-22",
+   "filed": "accepted 2012-08-22 07:00 ET, before the open",
+   "title": "Emerson Electric Co., July 2012 orders (8-K) (accession 0000950138-12-000405)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013812000405/emersonelectric8k082212.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO47": {
+   "published": "2012-09-25",
+   "filed": "accepted 2012-09-25 07:03 ET, before the open",
+   "title": "Emerson Electric Co., August 2012 orders (8-K) (accession 0001144204-12-052737)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420412052737/v324311_8k.htm",
+   "supports": "trailing three-month orders (display only); the year's guide"
+  },
+  "EMO48": {
+   "published": "2012-10-23",
+   "filed": "accepted 2012-10-23 07:00 ET, before the open",
+   "title": "Emerson Electric Co., September 2012 orders (8-K) (accession 0000950138-12-000503)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013812000503/form8k2_10232012.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO49": {
+   "published": "2012-11-20",
+   "filed": "accepted 2012-11-20 07:00 ET, before the open",
+   "title": "Emerson Electric Co., October 2012 orders (8-K) (accession 0000950138-12-000551)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013812000551/emersonform8k_11192012.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO50": {
+   "published": "2012-12-20",
+   "filed": "accepted 2012-12-20 08:11 ET, before the open",
+   "title": "Emerson Electric Co., November 2012 orders (8-K) (accession 0000950138-12-000595)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013812000595/emersonform8k_12202012.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO51": {
+   "published": "2013-01-22",
+   "filed": "accepted 2013-01-22 07:00 ET, before the open",
+   "title": "Emerson Electric Co., December 2012 orders (8-K) (accession 0001144204-13-003234)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420413003234/v332618_8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO52": {
+   "published": "2013-02-21",
+   "filed": "accepted 2013-02-21 06:50 ET, before the open",
+   "title": "Emerson Electric Co., January 2013 orders (8-K) (accession 0000032604-13-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000005/a2013janorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO53": {
+   "published": "2013-03-26",
+   "filed": "accepted 2013-03-26 07:07 ET, before the open",
+   "title": "Emerson Electric Co., February 2013 orders (8-K) (accession 0000032604-13-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000007/a2013feborders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO54": {
+   "published": "2013-04-23",
+   "filed": "accepted 2013-04-23 07:07 ET, before the open",
+   "title": "Emerson Electric Co., March 2013 orders (8-K) (accession 0000032604-13-000011)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000011/a2013marorders8k.htm",
+   "supports": "trailing three-month orders (display only); the year's guide"
+  },
+  "EMO55": {
+   "published": "2013-05-20",
+   "filed": "accepted 2013-05-20 06:58 ET, before the open",
+   "title": "Emerson Electric Co., April 2013 orders (8-K) (accession 0000032604-13-000018)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000018/a2013aprorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO56": {
+   "published": "2013-06-25",
+   "filed": "accepted 2013-06-25 06:24 ET, before the open",
+   "title": "Emerson Electric Co., May 2013 orders (8-K) (accession 0000032604-13-000020)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000020/a2013mayorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO57": {
+   "published": "2013-07-22",
+   "filed": "accepted 2013-07-22 06:54 ET, before the open",
+   "title": "Emerson Electric Co., June 2013 orders (8-K) (accession 0000032604-13-000025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000025/a2013juneorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO58": {
+   "published": "2013-08-21",
+   "filed": "accepted 2013-08-21 07:00 ET, before the open",
+   "title": "Emerson Electric Co., July 2013 orders (8-K) (accession 0000032604-13-000034)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000034/a2013julyorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO59": {
+   "published": "2013-09-20",
+   "filed": "accepted 2013-09-20 07:00 ET, before the open",
+   "title": "Emerson Electric Co., August 2013 orders (8-K) (accession 0000032604-13-000036)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000036/a2013augorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO60": {
+   "published": "2013-10-21",
+   "filed": "accepted 2013-10-21 07:04 ET, before the open",
+   "title": "Emerson Electric Co., September 2013 orders (8-K) (accession 0000032604-13-000038)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000038/a2013septorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO61": {
+   "published": "2013-11-25",
+   "filed": "accepted 2013-11-25 06:57 ET, before the open",
+   "title": "Emerson Electric Co., October 2013 orders (8-K) (accession 0000032604-13-000046)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000046/a2014octorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO62": {
+   "published": "2013-12-20",
+   "filed": "accepted 2013-12-20 07:11 ET, before the open",
+   "title": "Emerson Electric Co., November 2013 orders (8-K) (accession 0000032604-13-000048)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000048/a2014novorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
   }
  },
  "rule_t": {
@@ -1589,6 +2072,995 @@
    ],
    "groups_basis": "FY09 segment sales before eliminations, $M (EM28)",
    "why": "DURABLE: the 10-K does not call its business cyclical. The business: 'Having expanded its product lines through internal growth and acquisition, Emerson today is designing and supplying product technology and delivering engineering services and solutions in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'Segment revenues, operating results and cash flows have varied in the past and may be exposed to significant volatility from quarter to quarter in the future due to changes in general economic conditions, recessions or adverse conditions in the end markets we serve'"
+  },
+  {
+   "published": "2010-11-24",
+   "doc": "FY2010 Form 10-K",
+   "sources": [
+    "EM37",
+    "EM28",
+    "EM21",
+    "EM12",
+    "EM9",
+    "EM8",
+    "EM7",
+    "EM6",
+    "EM5",
+    "EM3"
+   ],
+   "fy_label": "FY10",
+   "company": "Emerson Electric Co.",
+   "exchange": "NYSE",
+   "symbol": "EMR",
+   "business_line": "industrial technology (Process Management; Industrial Automation; Network Power; Climate Technologies; Tools and Storage)",
+   "eps_normalized": {
+    "2001": 1.505,
+    "2002": 1.28,
+    "2003": 1.2,
+    "2004": 1.48,
+    "2005": 1.775,
+    "2006": 2.19,
+    "2007": 2.6,
+    "2008": 3.1,
+    "2009": 2.26,
+    "2010": 2.6
+   },
+   "revenue_usd_b": {
+    "2001": 15.311,
+    "2002": 13.748,
+    "2003": 13.958,
+    "2004": 15.226,
+    "2005": 16.902,
+    "2006": 18.588,
+    "2007": 21.013,
+    "2008": 23.751,
+    "2009": 20.102,
+    "2010": 21.039
+   },
+   "diluted_shares_m": {
+    "2001": 859.0,
+    "2002": 841.8,
+    "2003": 841.8,
+    "2004": 844.4,
+    "2005": 837.7,
+    "2006": 824.5,
+    "2007": 803.9,
+    "2008": 789.4,
+    "2009": 758.7,
+    "2010": 757.0
+   },
+   "eps_detail": {
+    "2001": {
+     "printed": 3.01,
+     "source": "EM3",
+     "divided_by": 2,
+     "gaap": 1.22,
+     "gaap_source": "EM7",
+     "basis": "without the $260M after-tax repositioning charge, as the company published it"
+    },
+    "2002": {
+     "printed": 2.56,
+     "source": "EM9",
+     "divided_by": 2,
+     "gaap": 1.28,
+     "gaap_source": "EM9",
+     "basis": "GAAP"
+    },
+    "2003": {
+     "printed": 1.2,
+     "source": "EM12",
+     "divided_by": 1,
+     "gaap": 1.2,
+     "gaap_source": "EM12",
+     "basis": "GAAP"
+    },
+    "2004": {
+     "printed": 1.48,
+     "source": "EM21",
+     "divided_by": 1,
+     "gaap": 1.48,
+     "gaap_source": "EM21",
+     "basis": "GAAP"
+    },
+    "2005": {
+     "printed": 3.55,
+     "source": "EM8",
+     "divided_by": 2,
+     "gaap": 1.69,
+     "gaap_source": "EM28",
+     "basis": "without the $63M tax on repatriated foreign earnings, as the company published it"
+    },
+    "2006": {
+     "printed": 2.19,
+     "source": "EM37",
+     "divided_by": 1,
+     "gaap": 2.19,
+     "gaap_source": "EM37",
+     "basis": "GAAP"
+    },
+    "2007": {
+     "printed": 2.6,
+     "source": "EM37",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM37",
+     "basis": "GAAP"
+    },
+    "2008": {
+     "printed": 3.1,
+     "source": "EM37",
+     "divided_by": 1,
+     "gaap": 3.1,
+     "gaap_source": "EM37",
+     "basis": "GAAP"
+    },
+    "2009": {
+     "printed": 2.26,
+     "source": "EM37",
+     "divided_by": 1,
+     "gaap": 2.26,
+     "gaap_source": "EM37",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "printed": 2.6,
+     "source": "EM37",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM37",
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2001": {
+     "printed_m": 429.5,
+     "source": "EM5",
+     "times": 2
+    },
+    "2002": {
+     "printed_m": 420.9,
+     "source": "EM6",
+     "times": 2
+    },
+    "2003": {
+     "printed_m": 420.9,
+     "source": "EM7",
+     "times": 2
+    },
+    "2004": {
+     "printed_m": 422.2,
+     "source": "EM9",
+     "times": 2
+    },
+    "2005": {
+     "printed_m": 837.7,
+     "source": "EM12",
+     "times": 1
+    },
+    "2006": {
+     "printed_m": 824.5,
+     "source": "EM21",
+     "times": 1
+    },
+    "2007": {
+     "printed_m": 803.9,
+     "source": "EM28",
+     "times": 1
+    },
+    "2008": {
+     "printed_m": 789.4,
+     "source": "EM37",
+     "times": 1
+    },
+    "2009": {
+     "printed_m": 758.7,
+     "source": "EM37",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 757.0,
+     "source": "EM37",
+     "times": 1
+    }
+   },
+   "normalization": "GAAP diluted EPS from continuing operations before the 2002 accounting change, but 2001 ($1.505, reported $1.22) is the company's own figure without the repositioning charge, and 2005 ($1.775, reported $1.69) is the company's own figure without the tax on repatriated earnings; figures printed before the 2-for-1 split of 2006-12-12 are halved",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2001": {
+     "source": "EM5",
+     "item_m": -248,
+     "income_m": 1049,
+     "note": "the repositioning charge within continuing operations"
+    },
+    "2002": {
+     "source": "EM5",
+     "item_m": -187,
+     "income_m": 1076,
+     "note": "rationalization and related costs, against $135M of gains on divestitures"
+    },
+    "2005": {
+     "source": "EM7",
+     "item_m": -63,
+     "income_m": 1422,
+     "note": "the tax on repatriated foreign earnings"
+    }
+   },
+   "prev_fy_sales_growth": 4.7,
+   "prev_fy_op_margin": 16.68,
+   "prev_fy_pretax_margin": 13.68,
+   "prev_fy_pretax_margin_note": "earnings from continuing operations before income taxes, $2,879M on $21,039M of net sales",
+   "tax_rate": 0.2945,
+   "tax_note": "$848M on the same earnings (EM37)",
+   "groups": [
+    [
+     "Process Management",
+     6022.0,
+     -1.8
+    ],
+    [
+     "Industrial Automation",
+     4289.0,
+     2.8
+    ],
+    [
+     "Network Power",
+     5828.0,
+     6.8
+    ],
+    [
+     "Climate Technologies",
+     3801.0,
+     18.9
+    ],
+    [
+     "Tools and Storage",
+     1755.0,
+     1.7
+    ]
+   ],
+   "groups_basis": "FY10 segment sales before eliminations, $M (EM37)",
+   "why": "DURABLE: the 10-K does not call its business cyclical. The business: 'Having expanded its product lines through internal growth and acquisitions, Emerson today is designing and supplying product technology and delivering engineering services and solutions in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'Segment revenues, operating results and cash flows have varied in the past and may be exposed to significant volatility from quarter to quarter in the future due to changes in general economic conditions, recessions or adverse conditions in the end markets we serve'"
+  },
+  {
+   "published": "2011-11-22",
+   "doc": "FY2011 Form 10-K",
+   "sources": [
+    "EM42",
+    "EM37",
+    "EM28",
+    "EM21",
+    "EM12",
+    "EM9",
+    "EM8",
+    "EM7",
+    "EM6"
+   ],
+   "fy_label": "FY11",
+   "company": "Emerson Electric Co.",
+   "exchange": "NYSE",
+   "symbol": "EMR",
+   "business_line": "industrial technology (Process Management; Industrial Automation; Network Power; Climate Technologies; Tools and Storage)",
+   "eps_normalized": {
+    "2002": 1.28,
+    "2003": 1.2,
+    "2004": 1.48,
+    "2005": 1.775,
+    "2006": 2.19,
+    "2007": 2.6,
+    "2008": 3.1,
+    "2009": 2.26,
+    "2010": 2.6,
+    "2011": 3.24
+   },
+   "revenue_usd_b": {
+    "2002": 13.748,
+    "2003": 13.958,
+    "2004": 15.226,
+    "2005": 16.902,
+    "2006": 18.588,
+    "2007": 21.013,
+    "2008": 23.751,
+    "2009": 20.102,
+    "2010": 21.039,
+    "2011": 24.222
+   },
+   "diluted_shares_m": {
+    "2002": 841.8,
+    "2003": 841.8,
+    "2004": 844.4,
+    "2005": 837.7,
+    "2006": 824.5,
+    "2007": 803.9,
+    "2008": 789.4,
+    "2009": 758.7,
+    "2010": 757.0,
+    "2011": 753.5
+   },
+   "eps_detail": {
+    "2002": {
+     "printed": 2.56,
+     "source": "EM9",
+     "divided_by": 2,
+     "gaap": 1.28,
+     "gaap_source": "EM9",
+     "basis": "GAAP"
+    },
+    "2003": {
+     "printed": 1.2,
+     "source": "EM12",
+     "divided_by": 1,
+     "gaap": 1.2,
+     "gaap_source": "EM12",
+     "basis": "GAAP"
+    },
+    "2004": {
+     "printed": 1.48,
+     "source": "EM21",
+     "divided_by": 1,
+     "gaap": 1.48,
+     "gaap_source": "EM21",
+     "basis": "GAAP"
+    },
+    "2005": {
+     "printed": 3.55,
+     "source": "EM8",
+     "divided_by": 2,
+     "gaap": 1.69,
+     "gaap_source": "EM28",
+     "basis": "without the $63M tax on repatriated foreign earnings, as the company published it"
+    },
+    "2006": {
+     "printed": 2.19,
+     "source": "EM37",
+     "divided_by": 1,
+     "gaap": 2.19,
+     "gaap_source": "EM37",
+     "basis": "GAAP"
+    },
+    "2007": {
+     "printed": 2.6,
+     "source": "EM42",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM42",
+     "basis": "GAAP"
+    },
+    "2008": {
+     "printed": 3.1,
+     "source": "EM42",
+     "divided_by": 1,
+     "gaap": 3.1,
+     "gaap_source": "EM42",
+     "basis": "GAAP"
+    },
+    "2009": {
+     "printed": 2.26,
+     "source": "EM42",
+     "divided_by": 1,
+     "gaap": 2.26,
+     "gaap_source": "EM42",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "printed": 2.6,
+     "source": "EM42",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM42",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 3.24,
+     "source": "EM42",
+     "divided_by": 1,
+     "gaap": 3.24,
+     "gaap_source": "EM42",
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2002": {
+     "printed_m": 420.9,
+     "source": "EM6",
+     "times": 2
+    },
+    "2003": {
+     "printed_m": 420.9,
+     "source": "EM7",
+     "times": 2
+    },
+    "2004": {
+     "printed_m": 422.2,
+     "source": "EM9",
+     "times": 2
+    },
+    "2005": {
+     "printed_m": 837.7,
+     "source": "EM12",
+     "times": 1
+    },
+    "2006": {
+     "printed_m": 824.5,
+     "source": "EM21",
+     "times": 1
+    },
+    "2007": {
+     "printed_m": 803.9,
+     "source": "EM28",
+     "times": 1
+    },
+    "2008": {
+     "printed_m": 789.4,
+     "source": "EM37",
+     "times": 1
+    },
+    "2009": {
+     "printed_m": 758.7,
+     "source": "EM42",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 757.0,
+     "source": "EM42",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 753.5,
+     "source": "EM42",
+     "times": 1
+    }
+   },
+   "normalization": "GAAP diluted EPS from continuing operations before the 2002 accounting change, but 2005 ($1.775, reported $1.69) is the company's own figure without the tax on repatriated earnings; figures printed before the 2-for-1 split of 2006-12-12 are halved",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2002": {
+     "source": "EM5",
+     "item_m": -187,
+     "income_m": 1076,
+     "note": "rationalization and related costs, against $135M of gains on divestitures"
+    },
+    "2005": {
+     "source": "EM7",
+     "item_m": -63,
+     "income_m": 1422,
+     "note": "the tax on repatriated foreign earnings"
+    }
+   },
+   "prev_fy_sales_growth": 15.1,
+   "prev_fy_op_margin": 17.46,
+   "prev_fy_pretax_margin": 14.99,
+   "prev_fy_pretax_margin_note": "earnings from continuing operations before income taxes, $3,631M on $24,222M of net sales",
+   "tax_rate": 0.3104,
+   "tax_note": "$1,127M on the same earnings (EM42)",
+   "groups": [
+    [
+     "Process Management",
+     7000.0,
+     16.2
+    ],
+    [
+     "Industrial Automation",
+     5294.0,
+     23.4
+    ],
+    [
+     "Network Power",
+     6811.0,
+     16.9
+    ],
+    [
+     "Climate Technologies",
+     3995.0,
+     5.1
+    ],
+    [
+     "Tools and Storage",
+     1837.0,
+     4.7
+    ]
+   ],
+   "groups_basis": "FY11 segment sales before eliminations, $M (EM42)",
+   "why": "DURABLE: the 10-K does not call its business cyclical. The business: 'Having expanded its product lines through internal growth and acquisitions, Emerson today is designing and supplying products and technology, and delivering engineering services and solutions in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'Segment revenues, operating results and cash flows have varied in the past and may be exposed to significant volatility from quarter to quarter in the future due to changes in general economic conditions, recessions or adverse conditions in the end markets we serve'",
+   "theme_reads": {
+    "CLOUD": "does not apply: the FY2011 10-K does not contain the word 'cloud', and Emerson's own part in data centers is electric power conditioning, power reliability and environmental control"
+   }
+  },
+  {
+   "published": "2012-11-20",
+   "doc": "FY2012 Form 10-K",
+   "sources": [
+    "EM47",
+    "EM46",
+    "EM42",
+    "EM37",
+    "EM28",
+    "EM21",
+    "EM12",
+    "EM9",
+    "EM8",
+    "EM7"
+   ],
+   "fy_label": "FY12",
+   "company": "Emerson Electric Co.",
+   "exchange": "NYSE",
+   "symbol": "EMR",
+   "business_line": "industrial technology (Process Management; Industrial Automation; Network Power; Climate Technologies; Commercial & Residential Solutions)",
+   "eps_normalized": {
+    "2003": 1.2,
+    "2004": 1.48,
+    "2005": 1.775,
+    "2006": 2.19,
+    "2007": 2.6,
+    "2008": 3.1,
+    "2009": 2.26,
+    "2010": 2.6,
+    "2011": 3.24,
+    "2012": 3.39
+   },
+   "revenue_usd_b": {
+    "2003": 13.958,
+    "2004": 15.226,
+    "2005": 16.902,
+    "2006": 18.588,
+    "2007": 21.013,
+    "2008": 23.751,
+    "2009": 20.102,
+    "2010": 21.039,
+    "2011": 24.222,
+    "2012": 24.412
+   },
+   "diluted_shares_m": {
+    "2003": 841.8,
+    "2004": 844.4,
+    "2005": 837.7,
+    "2006": 824.5,
+    "2007": 803.9,
+    "2008": 789.4,
+    "2009": 758.7,
+    "2010": 757.0,
+    "2011": 753.5,
+    "2012": 734.6
+   },
+   "eps_detail": {
+    "2003": {
+     "printed": 1.2,
+     "source": "EM12",
+     "divided_by": 1,
+     "gaap": 1.2,
+     "gaap_source": "EM12",
+     "basis": "GAAP"
+    },
+    "2004": {
+     "printed": 1.48,
+     "source": "EM21",
+     "divided_by": 1,
+     "gaap": 1.48,
+     "gaap_source": "EM21",
+     "basis": "GAAP"
+    },
+    "2005": {
+     "printed": 3.55,
+     "source": "EM8",
+     "divided_by": 2,
+     "gaap": 1.69,
+     "gaap_source": "EM28",
+     "basis": "without the $63M tax on repatriated foreign earnings, as the company published it"
+    },
+    "2006": {
+     "printed": 2.19,
+     "source": "EM37",
+     "divided_by": 1,
+     "gaap": 2.19,
+     "gaap_source": "EM37",
+     "basis": "GAAP"
+    },
+    "2007": {
+     "printed": 2.6,
+     "source": "EM42",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM42",
+     "basis": "GAAP"
+    },
+    "2008": {
+     "printed": 3.1,
+     "source": "EM47",
+     "divided_by": 1,
+     "gaap": 3.1,
+     "gaap_source": "EM47",
+     "basis": "GAAP"
+    },
+    "2009": {
+     "printed": 2.26,
+     "source": "EM47",
+     "divided_by": 1,
+     "gaap": 2.26,
+     "gaap_source": "EM47",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "printed": 2.6,
+     "source": "EM47",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM47",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 3.24,
+     "source": "EM47",
+     "divided_by": 1,
+     "gaap": 3.24,
+     "gaap_source": "EM47",
+     "basis": "GAAP"
+    },
+    "2012": {
+     "printed": 3.39,
+     "source": "EM46",
+     "divided_by": 1,
+     "gaap": 2.67,
+     "gaap_source": "EM47",
+     "basis": "without the goodwill impairment, as the company published it"
+    }
+   },
+   "shares_detail": {
+    "2003": {
+     "printed_m": 420.9,
+     "source": "EM7",
+     "times": 2
+    },
+    "2004": {
+     "printed_m": 422.2,
+     "source": "EM9",
+     "times": 2
+    },
+    "2005": {
+     "printed_m": 837.7,
+     "source": "EM12",
+     "times": 1
+    },
+    "2006": {
+     "printed_m": 824.5,
+     "source": "EM21",
+     "times": 1
+    },
+    "2007": {
+     "printed_m": 803.9,
+     "source": "EM28",
+     "times": 1
+    },
+    "2008": {
+     "printed_m": 789.4,
+     "source": "EM37",
+     "times": 1
+    },
+    "2009": {
+     "printed_m": 758.7,
+     "source": "EM42",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 757.0,
+     "source": "EM47",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 753.5,
+     "source": "EM47",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 734.6,
+     "source": "EM47",
+     "times": 1
+    }
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, but 2005 ($1.775, reported $1.69) is the company's own figure without the tax on repatriated earnings, and 2012 ($3.39, reported $2.67) is the company's own figure without the goodwill impairment; figures printed before the 2-for-1 split of 2006-12-12 are halved",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2005": {
+     "source": "EM7",
+     "item_m": -63,
+     "income_m": 1422,
+     "note": "the tax on repatriated foreign earnings"
+    },
+    "2012": {
+     "source": "EM47",
+     "item_m": -528,
+     "income_m": 1968,
+     "note": "the goodwill impairment, after tax"
+    }
+   },
+   "prev_fy_sales_growth": 0.8,
+   "prev_fy_op_margin": 17.75,
+   "prev_fy_pretax_margin": 15.19,
+   "prev_fy_pretax_margin_note": "earnings from continuing operations before income taxes and goodwill impairment, $3,707M on $24,412M of net sales",
+   "tax_rate": 0.3116,
+   "tax_note": "$1,155M on the same earnings: $1,091M and the $64M of tax the impairment saved (EM47)",
+   "groups": [
+    [
+     "Process Management",
+     7899.0,
+     12.8
+    ],
+    [
+     "Industrial Automation",
+     5188.0,
+     -2.0
+    ],
+    [
+     "Network Power",
+     6399.0,
+     -6.0
+    ],
+    [
+     "Climate Technologies",
+     3766.0,
+     -5.7
+    ],
+    [
+     "Commercial & Residential Solutions",
+     1877.0,
+     2.2
+    ]
+   ],
+   "groups_basis": "FY12 segment sales before eliminations, $M (EM47)",
+   "why": "DURABLE: the 10-K does not call its business cyclical. The business: 'Having expanded its product lines through internal growth and acquisitions, Emerson today is designing and supplying products and technology, and delivering engineering services and solutions in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'Segment revenues, operating results and cash flows have varied in the past and may be exposed to significant volatility from quarter to quarter in the future due to changes in general economic conditions, recessions or adverse conditions in the end markets we serve'",
+   "theme_reads": {
+    "CLOUD": "does not apply: the FY2012 10-K does not contain the word 'cloud', and Emerson's own part in data centers is electric power conditioning, power reliability and environmental control"
+   }
+  },
+  {
+   "published": "2013-11-19",
+   "doc": "FY2013 Form 10-K",
+   "sources": [
+    "EM52",
+    "EM51",
+    "EM47",
+    "EM46",
+    "EM42",
+    "EM37",
+    "EM28",
+    "EM21",
+    "EM12",
+    "EM9",
+    "EM8"
+   ],
+   "fy_label": "FY13",
+   "company": "Emerson Electric Co.",
+   "exchange": "NYSE",
+   "symbol": "EMR",
+   "business_line": "industrial technology (Process Management; Industrial Automation; Network Power; Climate Technologies; Commercial & Residential Solutions)",
+   "eps_normalized": {
+    "2004": 1.48,
+    "2005": 1.775,
+    "2006": 2.19,
+    "2007": 2.6,
+    "2008": 3.1,
+    "2009": 2.26,
+    "2010": 2.6,
+    "2011": 3.24,
+    "2012": 3.39,
+    "2013": 3.54
+   },
+   "revenue_usd_b": {
+    "2004": 15.226,
+    "2005": 16.902,
+    "2006": 18.588,
+    "2007": 21.013,
+    "2008": 23.751,
+    "2009": 20.102,
+    "2010": 21.039,
+    "2011": 24.222,
+    "2012": 24.412,
+    "2013": 24.669
+   },
+   "diluted_shares_m": {
+    "2004": 844.4,
+    "2005": 837.7,
+    "2006": 824.5,
+    "2007": 803.9,
+    "2008": 789.4,
+    "2009": 758.7,
+    "2010": 757.0,
+    "2011": 753.5,
+    "2012": 734.6,
+    "2013": 722.9
+   },
+   "eps_detail": {
+    "2004": {
+     "printed": 1.48,
+     "source": "EM21",
+     "divided_by": 1,
+     "gaap": 1.48,
+     "gaap_source": "EM21",
+     "basis": "GAAP"
+    },
+    "2005": {
+     "printed": 3.55,
+     "source": "EM8",
+     "divided_by": 2,
+     "gaap": 1.69,
+     "gaap_source": "EM28",
+     "basis": "without the $63M tax on repatriated foreign earnings, as the company published it"
+    },
+    "2006": {
+     "printed": 2.19,
+     "source": "EM37",
+     "divided_by": 1,
+     "gaap": 2.19,
+     "gaap_source": "EM37",
+     "basis": "GAAP"
+    },
+    "2007": {
+     "printed": 2.6,
+     "source": "EM42",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM42",
+     "basis": "GAAP"
+    },
+    "2008": {
+     "printed": 3.1,
+     "source": "EM47",
+     "divided_by": 1,
+     "gaap": 3.1,
+     "gaap_source": "EM47",
+     "basis": "GAAP"
+    },
+    "2009": {
+     "printed": 2.26,
+     "source": "EM52",
+     "divided_by": 1,
+     "gaap": 2.26,
+     "gaap_source": "EM52",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "printed": 2.6,
+     "source": "EM52",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM52",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 3.24,
+     "source": "EM52",
+     "divided_by": 1,
+     "gaap": 3.24,
+     "gaap_source": "EM52",
+     "basis": "GAAP"
+    },
+    "2012": {
+     "printed": 3.39,
+     "source": "EM46",
+     "divided_by": 1,
+     "gaap": 2.67,
+     "gaap_source": "EM52",
+     "basis": "without the goodwill impairment, as the company published it"
+    },
+    "2013": {
+     "printed": 3.54,
+     "source": "EM51",
+     "divided_by": 1,
+     "gaap": 2.76,
+     "gaap_source": "EM52",
+     "basis": "without the goodwill impairments and the tax on repatriated cash, as the company published it"
+    }
+   },
+   "shares_detail": {
+    "2004": {
+     "printed_m": 422.2,
+     "source": "EM9",
+     "times": 2
+    },
+    "2005": {
+     "printed_m": 837.7,
+     "source": "EM12",
+     "times": 1
+    },
+    "2006": {
+     "printed_m": 824.5,
+     "source": "EM21",
+     "times": 1
+    },
+    "2007": {
+     "printed_m": 803.9,
+     "source": "EM28",
+     "times": 1
+    },
+    "2008": {
+     "printed_m": 789.4,
+     "source": "EM37",
+     "times": 1
+    },
+    "2009": {
+     "printed_m": 758.7,
+     "source": "EM42",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 757.0,
+     "source": "EM47",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 753.5,
+     "source": "EM52",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 734.6,
+     "source": "EM52",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 722.9,
+     "source": "EM52",
+     "times": 1
+    }
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, but 2005 ($1.775, reported $1.69) is the company's own figure without the tax on repatriated earnings, and 2012 ($3.39, reported $2.67) is the company's own figure without the goodwill impairment, and 2013 ($3.54, reported $2.76) is the company's own figure without the goodwill impairments and the tax on repatriated cash; figures printed before the 2-for-1 split of 2006-12-12 are halved",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2005": {
+     "source": "EM7",
+     "item_m": -63,
+     "income_m": 1422,
+     "note": "the tax on repatriated foreign earnings"
+    },
+    "2012": {
+     "source": "EM47",
+     "item_m": -528,
+     "income_m": 1968,
+     "note": "the goodwill impairment, after tax"
+    },
+    "2013": {
+     "source": "EM52",
+     "item_m": -566,
+     "income_m": 2004,
+     "note": "the goodwill impairments and the tax on repatriated cash, after tax"
+    }
+   },
+   "prev_fy_sales_growth": 1.1,
+   "prev_fy_op_margin": 17.45,
+   "prev_fy_pretax_margin": 15.1,
+   "prev_fy_pretax_margin_note": "earnings from continuing operations before income taxes and goodwill impairment, $3,724M on $24,669M of net sales",
+   "tax_rate": 0.2932,
+   "tax_note": "$1,092M on the same earnings: $1,130M less the $38M by which the charges after tax exceed the impairments (EM52)",
+   "groups": [
+    [
+     "Process Management",
+     8610.0,
+     9.0
+    ],
+    [
+     "Industrial Automation",
+     4885.0,
+     -5.8
+    ],
+    [
+     "Network Power",
+     6155.0,
+     -3.8
+    ],
+    [
+     "Climate Technologies",
+     3876.0,
+     2.9
+    ],
+    [
+     "Commercial & Residential Solutions",
+     1865.0,
+     -0.6
+    ]
+   ],
+   "groups_basis": "FY13 segment sales before eliminations, $M (EM52)",
+   "why": "DURABLE: the 10-K does not call its business cyclical. The business: 'Having expanded its product lines through internal growth and acquisitions, Emerson today designs and supplies products and technology, and delivers engineering services and solutions around the world in a wide range of industrial, commercial and consumer markets'; the risk: 'Segment revenues, operating results and cash flows have varied in the past and may be exposed to significant volatility from quarter to quarter in the future due to changes in general economic conditions, recessions or adverse conditions in the end markets we serve'",
+   "theme_reads": {
+    "CLOUD": "does not apply: the FY2013 10-K does not contain the word 'cloud', and Emerson's own part in data centers is electric power conditioning, power reliability and environmental control"
+   }
   }
  ],
  "recasts": [
@@ -1612,6 +3084,14 @@
     "tax_rate": 0.3119,
     "tax_note": "$965M on the same earnings (EM16)"
    }
+  },
+  {
+   "published": "2010-11-02",
+   "source": "EM36",
+   "fy": 2009,
+   "eps_normalized": 2.26,
+   "revenue_usd_b": 20.102,
+   "note": "2009 $2.26 without the appliance motors and U.S. commercial and industrial motors businesses, from the Q4 FY2010 release"
   }
  ],
  "prints": [
@@ -2157,6 +3637,852 @@
     ],
     "groups_basis": "FY09 segment sales before eliminations, $M (EM27)"
    }
+  },
+  {
+   "quarter": "Q1 FY10",
+   "fy": 2010,
+   "q": 1,
+   "published": "2010-02-02",
+   "source": "EM29",
+   "release": "2010-02-02",
+   "release_time": "8-K accepted 2010-02-02 06:45 ET, before the open",
+   "raw": {
+    "sales": 5011.0,
+    "sales_prior": 5415.0,
+    "cogs": 3108.0,
+    "cogs_prior": 3419.0,
+    "sga": 1161.0,
+    "sga_prior": 1193.0,
+    "pt": 584.0,
+    "pt_prior": 681.0,
+    "eps": 0.56,
+    "eps_prior": 0.6,
+    "underlying_pct": -13
+   },
+   "sales_b": 5.011,
+   "sales_pct": -7.5,
+   "underlying_pct": -13,
+   "underlying_quote": "Underlying sales in the quarter declined 13 percent",
+   "op_margin": 14.81,
+   "op_margin_bp": -2.2,
+   "pt_margin": 11.65,
+   "pt_margin_bp": -92.2,
+   "eps_q": 0.56,
+   "eps_q_prior": 0.6,
+   "eps_pct": -6.7,
+   "segments_note": "Process Management -9.4%, Industrial Automation -20.6%, Network Power -5.5%, Climate Technologies +13.3%, Appliance and Tools -5.2%",
+   "items_note": "rationalization of operations $38M vs $43M; gains in other deductions $4M vs $4M",
+   "diluted_shares_m": 755.5,
+   "net_debt_m": 3958.0,
+   "net_debt_date": "December 31, 2009",
+   "capex_note": "$89M in the three months to December 31, 2009",
+   "buyback_note": "$0M of shares bought in the three months to December 31, 2009",
+   "outlook": "To successfully manage through the uncertain economic conditions that remain in most of our markets, we are focused on accelerating new product programs, investing in emerging markets, and making strategic acquisitions in our core and adjacent markets.",
+   "next_print": "Q2 FY10 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY10",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-05-04",
+   "source": "EM30",
+   "release": "2010-05-04",
+   "release_time": "8-K accepted 2010-05-04 06:45 ET, before the open",
+   "raw": {
+    "sales": 5144.0,
+    "sales_prior": 5087.0,
+    "cogs": 3144.0,
+    "cogs_prior": 3250.0,
+    "sga": 1230.0,
+    "sga_prior": 1119.0,
+    "pt": 611.0,
+    "pt_prior": 558.0,
+    "eps": 0.54,
+    "eps_prior": 0.49,
+    "underlying_pct": -6
+   },
+   "sales_b": 5.144,
+   "sales_pct": 1.1,
+   "underlying_pct": -6,
+   "underlying_quote": "For the quarter, underlying sales declined 6 percent",
+   "op_margin": 14.97,
+   "op_margin_bp": 85.4,
+   "pt_margin": 11.88,
+   "pt_margin_bp": 90.9,
+   "eps_q": 0.54,
+   "eps_q_prior": 0.49,
+   "eps_pct": 10.2,
+   "segments_note": "Process Management -5.1%, Industrial Automation -9.7%, Network Power +3.6%, Climate Technologies +23.9%, Appliance and Tools +4.5%",
+   "items_note": "rationalization of operations $36M vs $64M; gains in other deductions a $1M loss vs $25M",
+   "diluted_shares_m": 757.4,
+   "net_debt_m": 3691.0,
+   "net_debt_date": "March 31, 2010",
+   "capex_note": "$178M in the six months to March 31, 2010",
+   "buyback_note": "$24M of shares bought in the six months to March 31, 2010",
+   "outlook": "We believe that industrial markets around the world have bottomed and are beginning to recover",
+   "next_print": "Q3 FY10 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY10",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-08-03",
+   "source": "EM33",
+   "release": "2010-08-03",
+   "release_time": "8-K accepted 2010-08-03 06:45 ET, before the open",
+   "raw": {
+    "sales": 5641.0,
+    "sales_prior": 5091.0,
+    "cogs": 3430.0,
+    "cogs_prior": 3253.0,
+    "sga": 1194.0,
+    "sga_prior": 1089.0,
+    "pt": 883.0,
+    "pt_prior": 553.0,
+    "eps": 0.78,
+    "eps_prior": 0.51,
+    "underlying_pct": 7
+   },
+   "sales_b": 5.641,
+   "sales_pct": 10.8,
+   "underlying_pct": 7,
+   "underlying_quote": "Underlying sales increased 7 percent",
+   "op_margin": 18.03,
+   "op_margin_bp": 331.6,
+   "pt_margin": 15.65,
+   "pt_margin_bp": 479.1,
+   "eps_q": 0.78,
+   "eps_q_prior": 0.51,
+   "eps_pct": 52.9,
+   "segments_note": "Process Management +2.0%, Industrial Automation +17.6%, Network Power +6.6%, Climate Technologies +28.8%, Appliance and Tools +10.2%",
+   "items_note": "rationalization of operations $27M vs $83M; gains in other deductions $0M vs $6M",
+   "diluted_shares_m": 757.7,
+   "net_debt_m": 3452.0,
+   "net_debt_date": "June 30, 2010",
+   "capex_note": "$300M in the nine months to June 30, 2010",
+   "buyback_note": "$71M of shares bought in the nine months to June 30, 2010",
+   "outlook": "“Global markets continue to recover, at a slower pace than previous economic cycles, but in-line with our expectations.",
+   "next_print": "Q4 FY10 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY10",
+   "fy": 2010,
+   "q": 4,
+   "published": "2010-11-02",
+   "source": "EM36",
+   "release": "2010-11-02",
+   "release_time": "8-K accepted 2010-11-02 06:45 ET, before the open",
+   "raw": {
+    "sales": 5841.0,
+    "sales_prior": 5130.0,
+    "cogs": 3510.0,
+    "cogs_prior": 3134.0,
+    "sga": 1312.0,
+    "sga_prior": 1103.0,
+    "pt": 838.0,
+    "pt_prior": 668.0,
+    "eps": 0.75,
+    "eps_prior": 0.67,
+    "underlying_pct": 12
+   },
+   "sales_b": 5.841,
+   "sales_pct": 13.9,
+   "underlying_pct": 12,
+   "underlying_quote": "Underlying sales in the quarter increased 12 percent",
+   "op_margin": 17.45,
+   "op_margin_bp": 3.8,
+   "pt_margin": 14.35,
+   "pt_margin_bp": 132.5,
+   "eps_q": 0.75,
+   "eps_q_prior": 0.67,
+   "eps_pct": 11.9,
+   "segments_note": "Process Management +4.8%, Industrial Automation +23.6%, Network Power +23.2%, Climate Technologies +9.9%, Tools and Storage +2.1%",
+   "items_note": "rationalization of operations $25M vs $103M; gains in other deductions $1M vs $4M",
+   "diluted_shares_m": 757.4,
+   "net_debt_m": 3474.0,
+   "net_debt_date": "September 30, 2010",
+   "capex_note": "$524M in the twelve months to September 30, 2010",
+   "buyback_note": "$100M of shares bought in the twelve months to September 30, 2010",
+   "outlook": "“Our fourth quarter results reflect continued strengthening in the global economy and improved demand for Emerson’s products",
+   "next_print": "Q1 FY11 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2010,
+    "fy_label": "FY10",
+    "eps_normalized": 2.6,
+    "revenue_usd_b": 21.039,
+    "diluted_shares_m": 757.0,
+    "sales_growth": 4.7,
+    "op_margin": 16.68,
+    "pretax_margin": 13.68,
+    "pretax_margin_note": "earnings from continuing operations before income taxes, $2,879M on $21,039M of net sales",
+    "tax_rate": 0.2945,
+    "tax_note": "$848M on the same earnings",
+    "groups": [
+     [
+      "Process Management",
+      6022.0,
+      -1.8
+     ],
+     [
+      "Industrial Automation",
+      4289.0,
+      2.8
+     ],
+     [
+      "Network Power",
+      5828.0,
+      6.8
+     ],
+     [
+      "Climate Technologies",
+      3801.0,
+      18.9
+     ],
+     [
+      "Tools and Storage",
+      1755.0,
+      1.7
+     ]
+    ],
+    "groups_basis": "FY10 segment sales before eliminations, $M (EM36)"
+   }
+  },
+  {
+   "quarter": "Q1 FY11",
+   "fy": 2011,
+   "q": 1,
+   "published": "2011-02-01",
+   "source": "EM38",
+   "release": "2011-02-01",
+   "release_time": "8-K accepted 2011-02-01 06:45 ET, before the open",
+   "raw": {
+    "sales": 5535.0,
+    "sales_prior": 4828.0,
+    "cogs": 3372.0,
+    "cogs_prior": 2960.0,
+    "sga": 1311.0,
+    "sga_prior": 1134.0,
+    "pt": 713.0,
+    "pt_prior": 577.0,
+    "eps": 0.63,
+    "eps_prior": 0.55,
+    "underlying_pct": 11
+   },
+   "sales_b": 5.535,
+   "sales_pct": 14.6,
+   "underlying_pct": 11,
+   "underlying_quote": "Underlying sales increased 11 percent in the quarter",
+   "op_margin": 15.39,
+   "op_margin_bp": 19.0,
+   "pt_margin": 12.88,
+   "pt_margin_bp": 93.1,
+   "eps_q": 0.63,
+   "eps_q_prior": 0.55,
+   "eps_pct": 14.5,
+   "segments_note": "Process Management +11.6%, Industrial Automation +22.7%, Network Power +20.9%, Climate Technologies +3.3%, Tools and Storage +2.8%",
+   "items_note": "rationalization of operations $17M vs $38M; gains in other deductions $3M vs $4M",
+   "diluted_shares_m": 758.1,
+   "net_debt_m": 3659.0,
+   "net_debt_date": "December 31, 2010",
+   "capex_note": "$82M in the three months to December 31, 2010",
+   "buyback_note": "$51M of shares bought in the three months to December 31, 2010",
+   "outlook": "“Emerson performed well in the first quarter as economies around the world continued to recover",
+   "next_print": "Q2 FY11 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY11",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-05-03",
+   "source": "EM39",
+   "release": "2011-05-03",
+   "release_time": "8-K accepted 2011-05-03 06:45 ET, before the open",
+   "raw": {
+    "sales": 5854.0,
+    "sales_prior": 4953.0,
+    "cogs": 3548.0,
+    "cogs_prior": 2990.0,
+    "sga": 1315.0,
+    "sga_prior": 1203.0,
+    "pt": 833.0,
+    "pt_prior": 601.0,
+    "eps": 0.73,
+    "eps_prior": 0.54,
+    "underlying_pct": 14
+   },
+   "sales_b": 5.854,
+   "sales_pct": 18.2,
+   "underlying_pct": 14,
+   "underlying_quote": "Underlying sales increased 14 percent",
+   "op_margin": 16.93,
+   "op_margin_bp": 158.4,
+   "pt_margin": 14.23,
+   "pt_margin_bp": 209.6,
+   "eps_q": 0.73,
+   "eps_q_prior": 0.54,
+   "eps_pct": 35.2,
+   "segments_note": "Process Management +15.8%, Industrial Automation +29.5%, Network Power +19.6%, Climate Technologies +11.7%, Tools and Storage +7.8%",
+   "items_note": "rationalization of operations $16M vs $36M; gains in other deductions $19M vs a $1M loss",
+   "diluted_shares_m": 757.3,
+   "net_debt_m": 3531.0,
+   "net_debt_date": "March 31, 2011",
+   "capex_note": "$208M in the six months to March 31, 2011",
+   "buyback_note": "$176M of shares bought in the six months to March 31, 2011",
+   "outlook": "The global economy is growing and our proven business strategy will again drive us through these complexities and uncertainties.",
+   "next_print": "Q3 FY11 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY11",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-08-02",
+   "source": "EM40",
+   "release": "2011-08-02",
+   "release_time": "8-K accepted 2011-08-02 06:45 ET, before the open",
+   "raw": {
+    "sales": 6288.0,
+    "sales_prior": 5417.0,
+    "cogs": 3790.0,
+    "cogs_prior": 3253.0,
+    "sga": 1363.0,
+    "sga_prior": 1168.0,
+    "pt": 992.0,
+    "pt_prior": 863.0,
+    "eps": 0.9,
+    "eps_prior": 0.76,
+    "underlying_pct": 10
+   },
+   "sales_b": 6.288,
+   "sales_pct": 16.1,
+   "underlying_pct": 10,
+   "underlying_quote": "Underlying sales increased 10 percent",
+   "op_margin": 18.05,
+   "op_margin_bp": -33.6,
+   "pt_margin": 15.78,
+   "pt_margin_bp": -15.5,
+   "eps_q": 0.9,
+   "eps_q_prior": 0.76,
+   "eps_pct": 18.4,
+   "segments_note": "Process Management +18.4%, Industrial Automation +23.8%, Network Power +18.7%, Climate Technologies +5.9%, Tools and Storage +4.4%",
+   "items_note": "rationalization of operations $21M vs $27M; gains in other deductions $0M vs $0M",
+   "diluted_shares_m": 753.3,
+   "net_debt_m": 3434.0,
+   "net_debt_date": "June 30, 2011",
+   "capex_note": "$403M in the nine months to June 30, 2011",
+   "buyback_note": "$495M of shares bought in the nine months to June 30, 2011",
+   "outlook": "The industrial-led recovery will continue, although the pace and momentum have slowed, with a weakening trend in general business conditions in the U.S. and Europe in June and July and confidence within the business community dampening.",
+   "next_print": "Q4 FY11 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY11",
+   "fy": 2011,
+   "q": 4,
+   "published": "2011-11-01",
+   "source": "EM41",
+   "release": "2011-11-01",
+   "release_time": "8-K accepted 2011-11-01 06:46 ET, before the open",
+   "raw": {
+    "sales": 6545.0,
+    "sales_prior": 5841.0,
+    "cogs": 3955.0,
+    "cogs_prior": 3510.0,
+    "sga": 1339.0,
+    "sga_prior": 1312.0,
+    "pt": 1093.0,
+    "pt_prior": 838.0,
+    "eps": 0.98,
+    "eps_prior": 0.75,
+    "underlying_pct": 9
+   },
+   "sales_b": 6.545,
+   "sales_pct": 12.1,
+   "underlying_pct": 9,
+   "underlying_quote": "Underlying sales remained strong and increased 9 percent",
+   "op_margin": 19.11,
+   "op_margin_bp": 166.8,
+   "pt_margin": 16.7,
+   "pt_margin_bp": 235.3,
+   "eps_q": 0.98,
+   "eps_q_prior": 0.75,
+   "eps_pct": 30.7,
+   "segments_note": "Process Management +18.5%, Industrial Automation +18.5%, Network Power +9.8%, Climate Technologies -0.3%, Tools and Storage +3.8%",
+   "items_note": "rationalization of operations $27M vs $25M; gains in other deductions $2M vs $1M",
+   "diluted_shares_m": 745.3,
+   "net_debt_m": 3149.0,
+   "net_debt_date": "September 30, 2011",
+   "capex_note": "$647M in the twelve months to September 30, 2011",
+   "buyback_note": "$935M of shares bought in the twelve months to September 30, 2011",
+   "outlook": "We do not expect another U.S. recession, but instead anticipate slow, uneven growth.",
+   "next_print": "Q1 FY12 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2011,
+    "fy_label": "FY11",
+    "eps_normalized": 3.24,
+    "revenue_usd_b": 24.222,
+    "diluted_shares_m": 753.5,
+    "sales_growth": 15.1,
+    "op_margin": 17.46,
+    "pretax_margin": 14.99,
+    "pretax_margin_note": "earnings from continuing operations before income taxes, $3,631M on $24,222M of net sales",
+    "tax_rate": 0.3104,
+    "tax_note": "$1,127M on the same earnings",
+    "groups": [
+     [
+      "Process Management",
+      7000.0,
+      16.2
+     ],
+     [
+      "Industrial Automation",
+      5294.0,
+      23.4
+     ],
+     [
+      "Network Power",
+      6811.0,
+      16.9
+     ],
+     [
+      "Climate Technologies",
+      3995.0,
+      5.1
+     ],
+     [
+      "Tools and Storage",
+      1837.0,
+      4.7
+     ]
+    ],
+    "groups_basis": "FY11 segment sales before eliminations, $M (EM41)"
+   }
+  },
+  {
+   "quarter": "Q1 FY12",
+   "fy": 2012,
+   "q": 1,
+   "published": "2012-02-07",
+   "source": "EM43",
+   "release": "2012-02-07",
+   "release_time": "8-K accepted 2012-02-07 06:30 ET, before the open",
+   "raw": {
+    "sales": 5309.0,
+    "sales_prior": 5535.0,
+    "cogs": 3254.0,
+    "cogs_prior": 3372.0,
+    "sga": 1354.0,
+    "sga_prior": 1311.0,
+    "pt": 553.0,
+    "pt_prior": 713.0,
+    "eps": 0.5,
+    "eps_prior": 0.63,
+    "underlying_pct": -4
+   },
+   "sales_b": 5.309,
+   "sales_pct": -4.1,
+   "underlying_pct": -4,
+   "underlying_quote": "Underlying sales also declined 4 percent",
+   "op_margin": 13.2,
+   "op_margin_bp": -218.9,
+   "pt_margin": 10.42,
+   "pt_margin_bp": -246.5,
+   "eps_q": 0.5,
+   "eps_q_prior": 0.63,
+   "eps_pct": -20.6,
+   "segments_note": "Process Management -1.0%, Industrial Automation +1.6%, Network Power -10.4%, Climate Technologies -9.5%, Tools and Storage +2.5%",
+   "items_note": "rationalization of operations $23M vs $17M; gains in other deductions $2M vs $3M",
+   "diluted_shares_m": 738.3,
+   "net_debt_m": 3543.0,
+   "net_debt_date": "December 31, 2011",
+   "capex_note": "$130M in the three months to December 31, 2011",
+   "buyback_note": "$244M of shares bought in the three months to December 31, 2011",
+   "outlook": "The good news is that most of these challenges are temporary, and our businesses and end markets remain fundamentally solid.",
+   "next_print": "Q2 FY12 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY12",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-05-01",
+   "source": "EM44",
+   "release": "2012-05-01",
+   "release_time": "8-K accepted 2012-05-01 06:30 ET, before the open",
+   "raw": {
+    "sales": 5919.0,
+    "sales_prior": 5854.0,
+    "cogs": 3583.0,
+    "cogs_prior": 3548.0,
+    "sga": 1359.0,
+    "sga_prior": 1315.0,
+    "pt": 814.0,
+    "pt_prior": 833.0,
+    "eps": 0.74,
+    "eps_prior": 0.73,
+    "underlying_pct": 2
+   },
+   "sales_b": 5.919,
+   "sales_pct": 1.1,
+   "underlying_pct": 2,
+   "underlying_quote": "Underlying sales increased 2 percent",
+   "op_margin": 16.51,
+   "op_margin_bp": -42.2,
+   "pt_margin": 13.75,
+   "pt_margin_bp": -47.7,
+   "eps_q": 0.74,
+   "eps_q_prior": 0.73,
+   "eps_pct": 1.4,
+   "segments_note": "Process Management +13.1%, Industrial Automation -1.8%, Network Power -4.1%, Climate Technologies -8.7%, Commercial & Residential Solutions +4.4%",
+   "items_note": "rationalization of operations $31M vs $16M; gains in other deductions $5M vs $19M",
+   "diluted_shares_m": 736.8,
+   "net_debt_m": 3693.0,
+   "net_debt_date": "March 31, 2012",
+   "capex_note": "$287M in the six months to March 31, 2012",
+   "buyback_note": "$329M of shares bought in the six months to March 31, 2012",
+   "outlook": "Underlying growth will accelerate in the second half, but Europe and China will not improve to the degree we expected 90 days ago.",
+   "next_print": "Q3 FY12 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY12",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-08-07",
+   "source": "EM45",
+   "release": "2012-08-07",
+   "release_time": "8-K accepted 2012-08-07 06:30 ET, before the open",
+   "raw": {
+    "sales": 6484.0,
+    "sales_prior": 6288.0,
+    "cogs": 3856.0,
+    "cogs_prior": 3790.0,
+    "sga": 1338.0,
+    "sga_prior": 1363.0,
+    "pt": 1155.0,
+    "pt_prior": 992.0,
+    "eps": 1.04,
+    "eps_prior": 0.9,
+    "underlying_pct": 6
+   },
+   "sales_b": 6.484,
+   "sales_pct": 3.1,
+   "underlying_pct": 6,
+   "underlying_quote": "Underlying sales grew 6 percent",
+   "op_margin": 19.9,
+   "op_margin_bp": 184.5,
+   "pt_margin": 17.81,
+   "pt_margin_bp": 203.7,
+   "eps_q": 1.04,
+   "eps_q_prior": 0.9,
+   "eps_pct": 15.6,
+   "segments_note": "Process Management +18.6%, Industrial Automation -0.9%, Network Power -5.6%, Climate Technologies -2.1%, Commercial & Residential Solutions +1.9%",
+   "items_note": "rationalization of operations $35M vs $21M; gains in other deductions $43M vs $0M",
+   "diluted_shares_m": 734.3,
+   "net_debt_m": 3557.0,
+   "net_debt_date": "June 30, 2012",
+   "capex_note": "$428M in the nine months to June 30, 2012",
+   "buyback_note": "$527M of shares bought in the nine months to June 30, 2012",
+   "outlook": "Economies around the world are slowing as uncertainty builds and visibility deteriorates, resulting in many consumers and businesses becoming less confident.",
+   "next_print": "Q4 FY12 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY12",
+   "fy": 2012,
+   "q": 4,
+   "published": "2012-11-06",
+   "source": "EM46",
+   "release": "2012-11-06",
+   "release_time": "8-K accepted 2012-11-06 06:42 ET, before the open",
+   "raw": {
+    "sales": 6700.0,
+    "sales_prior": 6545.0,
+    "cogs": 3951.0,
+    "cogs_prior": 3955.0,
+    "sga": 1385.0,
+    "sga_prior": 1339.0,
+    "pt": 593.0,
+    "pt_prior": 1093.0,
+    "eps": 1.11,
+    "eps_prior": 1.04,
+    "underlying_pct": 5,
+    "impairment": 592.0,
+    "impairment_prior": 19.0
+   },
+   "sales_b": 6.7,
+   "sales_pct": 2.4,
+   "underlying_pct": 5,
+   "underlying_quote": "Underlying sales grew 5 percent",
+   "op_margin": 20.36,
+   "op_margin_bp": 124.4,
+   "pt_margin": 17.69,
+   "pt_margin_bp": 69.6,
+   "eps_q": 1.11,
+   "eps_q_prior": 1.04,
+   "eps_pct": 6.7,
+   "segments_note": "Process Management +18.1%, Industrial Automation -6.4%, Network Power -4.1%, Climate Technologies -3.9%, Commercial & Residential Solutions +0.0%",
+   "items_note": "rationalization of operations $30M vs $27M; gains in other deductions $0M vs $2M; EPS as the company states it without the $592M goodwill impairment ($0.39 reported; the year-ago $1.04 is without a $19M one and holds $0.03 of a divested business), and the pre-tax margins before them",
+   "diluted_shares_m": 729.1,
+   "net_debt_m": 2926.0,
+   "net_debt_date": "September 30, 2012",
+   "capex_note": "$665M in the twelve months to September 30, 2012",
+   "buyback_note": "$797M of shares bought in the twelve months to September 30, 2012",
+   "outlook": "Orders have slowed as near-term business investment has become more cautious and market visibility has deteriorated due to economic uncertainty in the U.S., China and Europe.",
+   "next_print": "Q1 FY13 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2012,
+    "fy_label": "FY12",
+    "eps_normalized": 3.39,
+    "eps_gaap": 2.67,
+    "eps_basis": "without the goodwill impairment",
+    "revenue_usd_b": 24.412,
+    "diluted_shares_m": 734.6,
+    "sales_growth": 0.8,
+    "op_margin": 17.75,
+    "pretax_margin": 15.19,
+    "pretax_margin_note": "earnings from continuing operations before income taxes and goodwill impairment, $3,707M on $24,412M of net sales",
+    "tax_rate": 0.3116,
+    "tax_note": "$1,155M on the same earnings: $1,091M and the $64M of tax the impairment saved",
+    "groups": [
+     [
+      "Process Management",
+      7899.0,
+      12.8
+     ],
+     [
+      "Industrial Automation",
+      5188.0,
+      -2.0
+     ],
+     [
+      "Network Power",
+      6399.0,
+      -6.0
+     ],
+     [
+      "Climate Technologies",
+      3766.0,
+      -5.7
+     ],
+     [
+      "Commercial & Residential Solutions",
+      1877.0,
+      2.2
+     ]
+    ],
+    "groups_basis": "FY12 segment sales before eliminations, $M (EM46)"
+   }
+  },
+  {
+   "quarter": "Q1 FY13",
+   "fy": 2013,
+   "q": 1,
+   "published": "2013-02-05",
+   "source": "EM48",
+   "release": "2013-02-05",
+   "release_time": "8-K accepted 2013-02-05 06:30 ET, before the open",
+   "raw": {
+    "sales": 5553.0,
+    "sales_prior": 5309.0,
+    "cogs": 3346.0,
+    "cogs_prior": 3254.0,
+    "sga": 1394.0,
+    "sga_prior": 1354.0,
+    "pt": 673.0,
+    "pt_prior": 553.0,
+    "eps": 0.62,
+    "eps_prior": 0.5,
+    "underlying_pct": 6
+   },
+   "sales_b": 5.553,
+   "sales_pct": 4.6,
+   "underlying_pct": 6,
+   "underlying_quote": "Underlying sales grew 6 percent",
+   "op_margin": 14.64,
+   "op_margin_bp": 143.7,
+   "pt_margin": 12.12,
+   "pt_margin_bp": 170.3,
+   "eps_q": 0.62,
+   "eps_q_prior": 0.5,
+   "eps_pct": 24.0,
+   "segments_note": "Process Management +24.2%, Industrial Automation -7.5%, Network Power -2.4%, Climate Technologies +2.6%, Commercial & Residential Solutions -0.9%",
+   "items_note": "rationalization of operations $16M vs $23M; gains in other deductions $0M vs $2M",
+   "diluted_shares_m": 726.9,
+   "net_debt_m": 2927.0,
+   "net_debt_date": "December 31, 2012",
+   "capex_note": "$115M in the three months to December 31, 2012",
+   "buyback_note": "$113M of shares bought in the three months to December 31, 2012",
+   "outlook": "Business investment remains slow and cautious globally, particularly in Europe, but there have been indications of thawing demand in certain markets.",
+   "next_print": "Q2 FY13 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY13",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-05-07",
+   "source": "EM49",
+   "release": "2013-05-07",
+   "release_time": "8-K accepted 2013-05-07 06:24 ET, before the open",
+   "raw": {
+    "sales": 5960.0,
+    "sales_prior": 5919.0,
+    "cogs": 3587.0,
+    "cogs_prior": 3583.0,
+    "sga": 1426.0,
+    "sga_prior": 1359.0,
+    "pt": 831.0,
+    "pt_prior": 814.0,
+    "eps": 0.77,
+    "eps_prior": 0.74,
+    "underlying_pct": 2
+   },
+   "sales_b": 5.96,
+   "sales_pct": 0.7,
+   "underlying_pct": 2,
+   "underlying_quote": "Underlying sales grew 2 percent",
+   "op_margin": 15.89,
+   "op_margin_bp": -61.7,
+   "pt_margin": 13.94,
+   "pt_margin_bp": 19.1,
+   "eps_q": 0.77,
+   "eps_q_prior": 0.74,
+   "eps_pct": 4.1,
+   "segments_note": "Process Management +8.1%, Industrial Automation -5.5%, Network Power -4.4%, Climate Technologies +6.7%, Commercial & Residential Solutions -3.8%",
+   "items_note": "rationalization of operations $16M vs $31M; gains in other deductions $1M vs $5M",
+   "diluted_shares_m": 725.3,
+   "net_debt_m": 2929.0,
+   "net_debt_date": "March 31, 2013",
+   "capex_note": "$235M in the six months to March 31, 2013",
+   "buyback_note": "$271M of shares bought in the six months to March 31, 2013",
+   "outlook": "There is no clear catalyst to improve global economic growth over the next six to nine months.",
+   "next_print": "Q3 FY13 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY13",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-08-06",
+   "source": "EM50",
+   "release": "2013-08-06",
+   "release_time": "8-K accepted 2013-08-06 06:23 ET, before the open",
+   "raw": {
+    "sales": 6344.0,
+    "sales_prior": 6484.0,
+    "cogs": 3776.0,
+    "cogs_prior": 3856.0,
+    "sga": 1396.0,
+    "sga_prior": 1338.0,
+    "pt": 511.0,
+    "pt_prior": 1155.0,
+    "eps": 0.97,
+    "eps_prior": 1.04,
+    "underlying_pct": -1,
+    "impairment": 503.0,
+    "impairment_prior": 0.0
+   },
+   "sales_b": 6.344,
+   "sales_pct": -2.2,
+   "underlying_pct": -1,
+   "underlying_quote": "Underlying sales declined 1 percent",
+   "op_margin": 18.47,
+   "op_margin_bp": -142.1,
+   "pt_margin": 15.98,
+   "pt_margin_bp": -182.9,
+   "eps_q": 0.97,
+   "eps_q_prior": 1.04,
+   "eps_pct": -6.7,
+   "segments_note": "Process Management +2.8%, Industrial Automation -7.3%, Network Power -5.2%, Climate Technologies -2.4%, Commercial & Residential Solutions -1.9%",
+   "items_note": "rationalization of operations $33M vs $35M; gains in other deductions $0M vs $43M; EPS as the company states it without the $503M goodwill impairment and a $33M tax charge ($0.27 reported), and the pre-tax margin before the impairment",
+   "diluted_shares_m": 722.2,
+   "net_debt_m": 2735.0,
+   "net_debt_date": "June 30, 2013",
+   "capex_note": "$380M in the nine months to June 30, 2013",
+   "buyback_note": "$573M of shares bought in the nine months to June 30, 2013",
+   "outlook": "Business investment remains cautious but appears to be improving, supported by orders growth resuming in June after being down since February.",
+   "next_print": "Q4 FY13 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY13",
+   "fy": 2013,
+   "q": 4,
+   "published": "2013-11-05",
+   "source": "EM51",
+   "release": "2013-11-05",
+   "release_time": "8-K accepted 2013-11-05 06:33 ET, before the open",
+   "raw": {
+    "sales": 6812.0,
+    "sales_prior": 6700.0,
+    "cogs": 4008.0,
+    "cogs_prior": 3951.0,
+    "sga": 1432.0,
+    "sga_prior": 1385.0,
+    "pt": 1181.0,
+    "pt_prior": 593.0,
+    "eps": 1.18,
+    "eps_prior": 1.11,
+    "underlying_pct": 1,
+    "impairment": 25.0,
+    "impairment_prior": 592.0
+   },
+   "sales_b": 6.812,
+   "sales_pct": 1.7,
+   "underlying_pct": 1,
+   "underlying_quote": "Underlying sales grew 1 percent",
+   "op_margin": 20.14,
+   "op_margin_bp": -21.7,
+   "pt_margin": 17.7,
+   "pt_margin_bp": 1.7,
+   "eps_q": 1.18,
+   "eps_q_prior": 1.11,
+   "eps_pct": 6.3,
+   "segments_note": "Process Management +5.5%, Industrial Automation -3.0%, Network Power -3.3%, Climate Technologies +5.8%, Commercial & Residential Solutions +4.1%",
+   "items_note": "rationalization of operations $13M vs $30M; gains in other deductions $0M vs $0M; EPS as the company states it without a $25M goodwill impairment and a $37M tax charge ($1.10 reported; the year-ago $1.11 is without a $592M impairment), and the pre-tax margins before the impairments",
+   "diluted_shares_m": 717.3,
+   "net_debt_m": 2367.0,
+   "net_debt_date": "September 30, 2013",
+   "capex_note": "$678M in the twelve months to September 30, 2013",
+   "buyback_note": "$1,110M of shares bought in the twelve months to September 30, 2013",
+   "outlook": "Global economic indicators remain mixed and uncertain, but momentum appears to be on a slightly favorable trend.",
+   "next_print": "Q1 FY14 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": 3.54,
+    "eps_gaap": 2.76,
+    "eps_basis": "without the goodwill impairments and the tax on repatriated cash",
+    "revenue_usd_b": 24.669,
+    "diluted_shares_m": 722.9,
+    "sales_growth": 1.1,
+    "op_margin": 17.45,
+    "pretax_margin": 15.1,
+    "pretax_margin_note": "earnings from continuing operations before income taxes and goodwill impairment, $3,724M on $24,669M of net sales",
+    "tax_rate": 0.2922,
+    "tax_note": "$1,088M on the same earnings: $1,130M, less $70M of tax charges, plus the $28M of tax the third quarter's impairment saved",
+    "groups": [
+     [
+      "Process Management",
+      8610.0,
+      9.0
+     ],
+     [
+      "Industrial Automation",
+      4885.0,
+      -5.8
+     ],
+     [
+      "Network Power",
+      6155.0,
+      -3.8
+     ],
+     [
+      "Climate Technologies",
+      3876.0,
+      2.9
+     ],
+     [
+      "Commercial & Residential Solutions",
+      1865.0,
+      -0.6
+     ]
+    ],
+    "groups_basis": "FY13 segment sales before eliminations, $M (EM51)"
+   }
   }
  ],
  "guides": [
@@ -2489,6 +4815,665 @@
     2
    ],
    "margin_words": "flat to slightly down"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-02-02",
+   "source": "EM29",
+   "doc": "Q1 FY10 release",
+   "quote": "Emerson expects full year earnings per share in the range of $2.20 to $2.40, which includes the impact of the Avocent acquisition. This estimate is based on an anticipated underlying sales decline in the range of negative 3 percent to negative 6 percent. / resulting in reported sales which are flat to up 3 percent, or $20.9 to $21.5 billion. Operating profit margin and pretax margin are expected to be in the range of 15.1 to 15.6 percent and 11.7 to 12.3 percent respectively.",
+   "eps_guide": [
+    2.2,
+    2.4
+   ],
+   "eps_note": "full-year earnings per share",
+   "underlying": [
+    -6,
+    -3
+   ],
+   "reported": [
+    0,
+    3
+   ],
+   "op_margin": [
+    15.1,
+    15.6
+   ],
+   "op_margin_base": [
+    15.14,
+    "FY09's, $3,167M on $20,915M"
+   ]
+  },
+  {
+   "fy": 2010,
+   "published": "2010-05-04",
+   "source": "EM30",
+   "doc": "Q2 FY10 release",
+   "quote": "Emerson now expects full year earnings per share in the range of $2.40 to $2.55. This estimate is based on anticipated underlying sales that are flat to down 3 percent. / resulting in net sales that are up 2 percent to 5 percent, or $21.3 to $21.9 billion. Operating profit margin and pretax margin are expected to be in the range of 15.7 to 16.0 percent and 12.5 to 12.8 percent, respectively.",
+   "eps_guide": [
+    2.4,
+    2.55
+   ],
+   "eps_note": "full-year earnings per share",
+   "underlying": [
+    -3,
+    0
+   ],
+   "reported": [
+    2,
+    5
+   ],
+   "op_margin": [
+    15.7,
+    16.0
+   ],
+   "op_margin_base": [
+    15.14,
+    "FY09's, $3,167M on $20,915M"
+   ]
+  },
+  {
+   "fy": 2010,
+   "published": "2010-05-19",
+   "source": "EM32",
+   "doc": "8-K of 2010-05-19",
+   "quote": "$2.40 to $2.60 / ~15.7-16.1% / (3%)-0% / +2% to +5%",
+   "eps_guide": [
+    2.4,
+    2.6
+   ],
+   "eps_note": "full-year earnings per share",
+   "underlying": [
+    -3,
+    0
+   ],
+   "reported": [
+    2,
+    5
+   ],
+   "op_margin": [
+    15.7,
+    16.1
+   ],
+   "op_margin_base": [
+    15.14,
+    "FY09's, $3,167M on $20,915M"
+   ]
+  },
+  {
+   "fy": 2010,
+   "published": "2010-08-03",
+   "source": "EM33",
+   "doc": "Q3 FY10 release",
+   "quote": "Emerson now expects full year earnings per share in the range of $2.60 to $2.70. This does not include any impact from the recently announced offer to purchase Chloride Group PLC or any potential divestitures of LANDesk or our North American motors and controls businesses. / For the year, underlying sales are expected to be approximately flat. / resulting in net sales that are up approximately 4 to 5 percent. Operating profit margin and pretax margin are expected to be in the range of 16.2 to 16.5 percent and 13.3 to 13.7 percent, respectively.",
+   "eps_guide": [
+    2.6,
+    2.7
+   ],
+   "eps_note": "full-year earnings per share",
+   "underlying": [
+    0,
+    0
+   ],
+   "reported": [
+    4,
+    5
+   ],
+   "op_margin": [
+    16.2,
+    16.5
+   ],
+   "op_margin_base": [
+    15.14,
+    "FY09's, $3,167M on $20,915M"
+   ]
+  },
+  {
+   "fy": 2010,
+   "published": "2010-08-04",
+   "source": "EM34",
+   "doc": "Q3 FY10 10-Q",
+   "quote": "Underlying sales are expected to be flat to negative 1 percent",
+   "underlying": [
+    -1,
+    0
+   ]
+  },
+  {
+   "fy": 2011,
+   "published": "2010-11-02",
+   "source": "EM36",
+   "doc": "Q4 FY10 release",
+   "quote": "Underlying sales growth 7 to 10 percent / Reported sales growth 12 to 15 percent / Operating profit margin in the range of 17.2 to 17.5 percent",
+   "underlying": [
+    7,
+    10
+   ],
+   "reported": [
+    12,
+    15
+   ],
+   "op_margin": [
+    17.2,
+    17.5
+   ],
+   "op_margin_base": [
+    16.68,
+    "FY10's, $3,509M on $21,039M"
+   ]
+  },
+  {
+   "fy": 2011,
+   "published": "2010-11-24",
+   "source": "EM37",
+   "doc": "FY2010 10-K",
+   "quote": "Underlying sales for fiscal year 2011 are expected to increase in the range of positive 7 percent to 10 percent / Net sales for the year are forecast to be in the range of positive 12 percent to 15 percent compared with 2010 sales of $21 billion. / The Company also expects operating profit margin in the range of 17.2 percent to 17.5 percent",
+   "underlying": [
+    7,
+    10
+   ],
+   "reported": [
+    12,
+    15
+   ],
+   "op_margin": [
+    17.2,
+    17.5
+   ],
+   "op_margin_base": [
+    16.68,
+    "FY10's, $3,509M on $21,039M"
+   ]
+  },
+  {
+   "fy": 2011,
+   "published": "2010-12-17",
+   "source": "EMO26",
+   "doc": "8-K of 2010-12-17",
+   "quote": "Underlying sales growth 7 to 10 percent / Reported sales growth 12 to 15 percent / Operating profit margin in the range of 17.2 to 17.5 percent",
+   "underlying": [
+    7,
+    10
+   ],
+   "reported": [
+    12,
+    15
+   ],
+   "op_margin": [
+    17.2,
+    17.5
+   ],
+   "op_margin_base": [
+    16.68,
+    "FY10's, $3,509M on $21,039M"
+   ]
+  },
+  {
+   "fy": 2011,
+   "published": "2011-02-01",
+   "source": "EM38",
+   "doc": "Q1 FY11 release",
+   "quote": "Emerson expects full-year fiscal 2011 earnings per share in the range of $3.15 to $3.30, with earnings per share from continuing operations growth of 21 to 27 percent / Reported sales are expected to be approximately $24 to $24.5 billion, an increase of 14 to 17 percent compared with fiscal year 2010 sales of $21.0 billion. Underlying sales are expected to grow 10 to 13 percent. Operating profit margin and pretax margin are expected to be in the range of 17.4 to 17.7 percent and 14.8 to 15.1 percent, respectively.",
+   "eps_guide": [
+    3.15,
+    3.3
+   ],
+   "eps_note": "continuing operations",
+   "underlying": [
+    10,
+    13
+   ],
+   "reported": [
+    14,
+    17
+   ],
+   "op_margin": [
+    17.4,
+    17.7
+   ],
+   "op_margin_base": [
+    16.68,
+    "FY10's, $3,509M on $21,039M"
+   ]
+  },
+  {
+   "fy": 2011,
+   "published": "2011-05-03",
+   "source": "EM39",
+   "doc": "Q2 FY11 release",
+   "quote": "Emerson expects underlying sales to increase 10 to 13 percent and now expects net sales to increase 15 to 18 percent. Earnings per share is expected to be in the range of $3.20 to $3.30 for fiscal 2011, representing earnings per share from continuing operations growth of 23 to 27 percent over last year.",
+   "eps_guide": [
+    3.2,
+    3.3
+   ],
+   "eps_note": "continuing operations",
+   "underlying": [
+    10,
+    13
+   ],
+   "reported": [
+    15,
+    18
+   ]
+  },
+  {
+   "fy": 2011,
+   "published": "2011-08-02",
+   "source": "EM40",
+   "doc": "Q3 FY11 release",
+   "quote": "Emerson still expects earnings per share to be in the range of $3.20 to $3.30, underlying sales to increase 10 to 13 percent and net sales to increase 15 to 18 percent for fiscal 2011. / Operating profit margin and pretax margin are expected to be in the range of 17.4 to 17.6 percent and 14.8 to 15.0 percent, respectively.",
+   "eps_guide": [
+    3.2,
+    3.3
+   ],
+   "eps_note": "continuing operations",
+   "underlying": [
+    10,
+    13
+   ],
+   "reported": [
+    15,
+    18
+   ],
+   "op_margin": [
+    17.4,
+    17.6
+   ],
+   "op_margin_base": [
+    16.68,
+    "FY10's, $3,509M on $21,039M"
+   ]
+  },
+  {
+   "fy": 2012,
+   "published": "2011-11-01",
+   "source": "EM41",
+   "doc": "Q4 FY11 release",
+   "quote": "Underlying sales and orders increasing 5 to 7 percent / Reported sales growth of 4 to 6 percent / Operating profit margin approximately 18 percent and pretax margin approximately 15.5 percent / Earnings per share growth of 8 to 12 percent",
+   "eps_guide": [
+    3.4992,
+    3.6288
+   ],
+   "eps_note": "8 to 12 percent above FY11's $3.24 from continuing operations",
+   "underlying": [
+    5,
+    7
+   ],
+   "reported": [
+    4,
+    6
+   ],
+   "op_margin": [
+    18,
+    18
+   ],
+   "op_margin_base": [
+    17.46,
+    "FY11's, $4,229M on $24,222M"
+   ]
+  },
+  {
+   "fy": 2012,
+   "published": "2011-11-22",
+   "source": "EM42",
+   "doc": "FY2011 10-K",
+   "quote": "Underlying sales for fiscal year 2012 are expected to increase in the range of 5 percent to 7 percent / Net sales for the year are forecast to be in the range of positive 4 percent to 6 percent compared with 2011 sales of $24.2 billion. / The Company also expects operating profit margin of approximately 18 percent / Earnings per share growth is expected in the range of 8 percent to 12 percent.",
+   "eps_guide": [
+    3.4992,
+    3.6288
+   ],
+   "eps_note": "8 to 12 percent above FY11's $3.24 from continuing operations",
+   "underlying": [
+    5,
+    7
+   ],
+   "reported": [
+    4,
+    6
+   ],
+   "op_margin": [
+    18,
+    18
+   ],
+   "op_margin_base": [
+    17.46,
+    "FY11's, $4,229M on $24,222M"
+   ]
+  },
+  {
+   "fy": 2012,
+   "published": "2011-12-21",
+   "source": "EMO38",
+   "doc": "8-K of 2011-12-21",
+   "quote": "Underlying sales* and orders up 5 to 7 percent / Reported sales up 4 to 6 percent / Operating profit margin* ~18 percent and pretax margin ~15.5 percent / Earnings per share up 8 to 12 percent / Sales are expected to be down 3 to 5 percent compared to the prior year quarter",
+   "eps_guide": [
+    3.4992,
+    3.6288
+   ],
+   "eps_note": "8 to 12 percent above FY11's $3.24 from continuing operations",
+   "underlying": [
+    5,
+    7
+   ],
+   "reported": [
+    4,
+    6
+   ],
+   "op_margin": [
+    18,
+    18
+   ],
+   "op_margin_base": [
+    17.46,
+    "FY11's, $4,229M on $24,222M"
+   ]
+  },
+  {
+   "fy": 2012,
+   "published": "2012-01-25",
+   "source": "EMO39",
+   "doc": "8-K of 2012-01-25",
+   "quote": "Expectations for underlying sales growth in 2012 remain at 5 to 7 percent.",
+   "underlying": [
+    5,
+    7
+   ]
+  },
+  {
+   "fy": 2012,
+   "published": "2012-02-07",
+   "source": "EM43",
+   "doc": "Q1 FY12 release",
+   "quote": "Underlying sales and orders growth 4 to 6 percent / Reported sales growth 2 to 4 percent / Operating profit margin approximately 18 percent, and pretax margin approximately 15.5 percent / Earnings per share $3.45 to $3.60",
+   "eps_guide": [
+    3.45,
+    3.6
+   ],
+   "eps_note": "full-year earnings per share",
+   "underlying": [
+    4,
+    6
+   ],
+   "reported": [
+    2,
+    4
+   ],
+   "op_margin": [
+    18,
+    18
+   ],
+   "op_margin_base": [
+    17.46,
+    "FY11's, $4,229M on $24,222M"
+   ]
+  },
+  {
+   "fy": 2012,
+   "published": "2012-05-01",
+   "source": "EM44",
+   "doc": "Q2 FY12 release",
+   "quote": "Underlying sales and orders growth rates reduced to 3 to 5 percent / Reported sales growth 2 to 4 percent / Operating profit margin 17.5 to 17.8 percent, and pretax margin 15.0 to 15.3 percent / Earnings per share of $3.35 to $3.50",
+   "eps_guide": [
+    3.35,
+    3.5
+   ],
+   "eps_note": "full-year earnings per share",
+   "underlying": [
+    3,
+    5
+   ],
+   "reported": [
+    2,
+    4
+   ],
+   "op_margin": [
+    17.5,
+    17.8
+   ],
+   "op_margin_base": [
+    17.46,
+    "FY11's, $4,229M on $24,222M"
+   ]
+  },
+  {
+   "fy": 2012,
+   "published": "2012-06-26",
+   "source": "EMO44",
+   "doc": "8-K of 2012-06-26",
+   "quote": "Full year EPS guidance remains within the previously communicated range of $3.35 to $3.50.",
+   "eps_guide": [
+    3.35,
+    3.5
+   ],
+   "eps_note": "full-year earnings per share"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-08-07",
+   "source": "EM45",
+   "doc": "Q3 FY12 release",
+   "quote": "Underlying sales growth 3 to 4 percent / Reported sales growth 1 to 2 percent / Operating profit margin 17.5 to 17.8 percent, and pretax margin 15.0 to 15.3 percent / Earnings per share of $3.35 to $3.40",
+   "eps_guide": [
+    3.35,
+    3.4
+   ],
+   "eps_note": "full-year earnings per share",
+   "underlying": [
+    3,
+    4
+   ],
+   "reported": [
+    1,
+    2
+   ],
+   "op_margin": [
+    17.5,
+    17.8
+   ],
+   "op_margin_base": [
+    17.46,
+    "FY11's, $4,229M on $24,222M"
+   ]
+  },
+  {
+   "fy": 2012,
+   "published": "2012-09-25",
+   "source": "EMO47",
+   "doc": "8-K of 2012-09-25",
+   "quote": "This means full year underlying sales growth will be approximately 2.5 percent.",
+   "underlying": [
+    2.5,
+    2.5
+   ]
+  },
+  {
+   "fy": 2013,
+   "published": "2012-11-06",
+   "source": "EM46",
+   "doc": "Q4 FY12 release",
+   "quote": "reported and underlying sales in 2013 are expected to grow at a rate in a low-single-digit range of 0 to 5 percent. Excluding the goodwill impairment, EBIT margin is expected to improve 10 to 20 basis points / which would result in earnings per share growth in the mid-to-high single digits from $3.39 in 2012. / EBIT Excl. Goodwill Impairment* | 16.1% | 16.2-16.3% | 10-20 bps",
+   "underlying": [
+    0,
+    5
+   ],
+   "reported": [
+    0,
+    5
+   ],
+   "eps_words": "growth in the mid-to-high single digits from $3.39 in 2012",
+   "op_margin": [
+    16.2,
+    16.3
+   ],
+   "op_margin_base": [
+    16.1,
+    "FY12's without the goodwill impairment, $3,931M on $24,412M"
+   ],
+   "margin_name": "EBIT margin without the goodwill impairment"
+  },
+  {
+   "fy": 2013,
+   "published": "2012-11-20",
+   "source": "EM47",
+   "doc": "FY2012 10-K",
+   "quote": "reported and underlying sales in 2013 are expected to grow at a rate in a low single-digit range of 0 to 5 percent / Excluding the 2012 goodwill impairment charge, EBIT margin is expected to improve 10 to 20 basis points / which would result in earnings per share growth in the mid-to-high single digits from $3.39 in 2012.",
+   "underlying": [
+    0,
+    5
+   ],
+   "reported": [
+    0,
+    5
+   ],
+   "eps_words": "growth in the mid-to-high single digits from $3.39 in 2012",
+   "op_margin": [
+    16.2,
+    16.3
+   ],
+   "op_margin_base": [
+    16.1,
+    "FY12's without the goodwill impairment, $3,931M on $24,412M"
+   ],
+   "margin_name": "EBIT margin without the goodwill impairment"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-02-05",
+   "source": "EM48",
+   "doc": "Q1 FY13 release",
+   "quote": "reported and underlying sales in 2013 are expected to grow 2 to 5 percent, with EBIT margin expansion of 10 to 20 basis points / Earnings per share are expected to be between $3.53 and $3.63",
+   "eps_guide": [
+    3.53,
+    3.63
+   ],
+   "eps_note": "full-year earnings per share",
+   "underlying": [
+    2,
+    5
+   ],
+   "reported": [
+    2,
+    5
+   ],
+   "op_margin": [
+    16.2,
+    16.3
+   ],
+   "op_margin_base": [
+    16.1,
+    "FY12's without the goodwill impairment, $3,931M on $24,412M"
+   ],
+   "margin_name": "EBIT margin without the goodwill impairment"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-04-23",
+   "source": "EMO54",
+   "doc": "8-K of 2013-04-23",
+   "quote": "The previously communicated full year 2013 earnings per share range of $3.53 to $3.63 remains intact / underlying and reported sales growth is now expected to be at the low end of the 2 to 5 percent range previously provided",
+   "eps_guide": [
+    3.53,
+    3.63
+   ],
+   "eps_note": "full-year earnings per share",
+   "underlying": [
+    2,
+    5
+   ],
+   "reported": [
+    2,
+    5
+   ]
+  },
+  {
+   "fy": 2013,
+   "published": "2013-05-07",
+   "source": "EM49",
+   "doc": "Q2 FY13 release",
+   "quote": "reported and underlying sales growth is now expected to be only 1.5 to 2.5 percent, with EBIT and pretax margin approximately equal to the prior year. Earnings per share are expected to be between $3.48 and $3.58 / (Prior year comparisons exclude the impact of the goodwill impairment in 2012.)",
+   "eps_guide": [
+    3.48,
+    3.58
+   ],
+   "eps_note": "full-year earnings per share",
+   "underlying": [
+    1.5,
+    2.5
+   ],
+   "reported": [
+    1.5,
+    2.5
+   ],
+   "op_margin": [
+    16.1,
+    16.1
+   ],
+   "op_margin_base": [
+    16.1,
+    "FY12's without the goodwill impairment, $3,931M on $24,412M"
+   ],
+   "margin_name": "EBIT margin without the goodwill impairment"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-08-06",
+   "source": "EM50",
+   "doc": "Q3 FY13 release",
+   "quote": "Reported and underlying sales growth are expected to be approximately 1 percent, slightly lower than previous expectations, with EBIT and pretax margin approximately equal to prior year (excluding goodwill impairments). Earnings per share are trending toward the lower end of the range of $3.48 to $3.55, excluding the goodwill and tax charges related to the embedded computing and power business, or $2.78 to $2.85 including charges.",
+   "eps_guide": [
+    3.48,
+    3.55
+   ],
+   "eps_note": "the company's figure without the charges",
+   "underlying": [
+    1,
+    1
+   ],
+   "reported": [
+    1,
+    1
+   ],
+   "op_margin": [
+    16.1,
+    16.1
+   ],
+   "op_margin_base": [
+    16.1,
+    "FY12's without the goodwill impairment, $3,931M on $24,412M"
+   ],
+   "margin_name": "EBIT margin without the goodwill impairment"
+  },
+  {
+   "fy": 2014,
+   "published": "2013-11-05",
+   "source": "EM51",
+   "doc": "Q4 FY13 release",
+   "quote": "Emerson underlying sales are expected to grow 3 to 5 percent in 2014, with reported sales expected to change (1) to 1 percent / resulting in only slight underlying margin expansion. Excluding impairments and repatriation charges, earnings per share are expected to increase 4 to 7 percent / Earnings per share excl. charges* | 3.54 | $3.68-3.80 | 4-7%",
+   "eps_guide": [
+    3.68,
+    3.8
+   ],
+   "eps_note": "4 to 7 percent above FY13's $3.54 without the charges",
+   "underlying": [
+    3,
+    5
+   ],
+   "reported": [
+    -1,
+    1
+   ],
+   "margin_words": "only slight underlying margin expansion"
+  },
+  {
+   "fy": 2014,
+   "published": "2013-11-19",
+   "source": "EM52",
+   "doc": "FY2013 10-K",
+   "quote": "Emerson underlying sales are expected to grow 3 to 5 percent in 2014 / Earnings per share are expected to increase 4 to 7 percent excluding an approximate 30 percent impact from impairment and repatriation charges",
+   "underlying": [
+    3,
+    5
+   ]
   }
  ],
  "notes": [
@@ -2642,6 +5627,435 @@
    "topic": "deal",
    "text": "The agreed purchase of Avocent",
    "quote": "Emerson agreed to acquire Avocent Corporation for approximately $1.2 billion in cash."
+  },
+  {
+   "published": "2010-02-02",
+   "source": "EM29",
+   "topic": "orders",
+   "month": "December 2009",
+   "total": "-5 to 0",
+   "text": "Emerson's orders in the three months to December 2009, currency included, against a year earlier (percent): -5 to 0, after -10 to -5 the month before"
+  },
+  {
+   "published": "2010-02-02",
+   "source": "EM29",
+   "topic": "deal",
+   "text": "The purchase of Avocent, completed",
+   "quote": "The acquisition of Avocent Corporation was completed on December 11, 2009 and it is being integrated into the Network Power business.",
+   "ends": true
+  },
+  {
+   "published": "2010-02-24",
+   "source": "EMO18",
+   "topic": "orders",
+   "month": "January 2010",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to January 2010, currency included, against a year earlier (percent): 0 to +5, after -5 to 0 the month before"
+  },
+  {
+   "published": "2010-03-23",
+   "source": "EMO19",
+   "topic": "orders",
+   "month": "February 2010",
+   "total": "+5 to +10",
+   "text": "Emerson's orders in the three months to February 2010, currency included, against a year earlier (percent): +5 to +10, after 0 to +5 the month before"
+  },
+  {
+   "published": "2010-05-04",
+   "source": "EM30",
+   "topic": "orders",
+   "month": "March 2010",
+   "total": "+10 to +15",
+   "text": "Emerson's orders in the three months to March 2010, currency included, against a year earlier (percent): +10 to +15, after +5 to +10 the month before"
+  },
+  {
+   "published": "2010-05-05",
+   "source": "EM31",
+   "topic": "deal",
+   "text": "A proposal to buy Chloride Group, which its board rejected",
+   "quote": "On April 23, 2010, Emerson made an indicative proposal to the Board of Directors of Chloride Group PLC, a provider of uninterruptible power supply systems, which could lead to an offer to acquire Chloride for 275 pence per share in cash, or approximately £723 million ($1.1 billion)."
+  },
+  {
+   "published": "2010-05-18",
+   "source": "EMO20",
+   "topic": "orders",
+   "month": "April 2010",
+   "total": "+15 to +20",
+   "text": "Emerson's orders in the three months to April 2010, currency included, against a year earlier (percent): +15 to +20, after +10 to +15 the month before"
+  },
+  {
+   "published": "2010-06-25",
+   "source": "EMO21",
+   "topic": "orders",
+   "month": "May 2010",
+   "total": "+10 to +15",
+   "text": "Emerson's orders in the three months to May 2010, currency included, against a year earlier (percent): +10 to +15, after +15 to +20 the month before"
+  },
+  {
+   "published": "2010-08-03",
+   "source": "EM33",
+   "topic": "orders",
+   "month": "June 2010",
+   "total": "+10 to +15",
+   "text": "Emerson's orders in the three months to June 2010, currency included, against a year earlier (percent): +10 to +15, after +10 to +15 the month before"
+  },
+  {
+   "published": "2010-08-24",
+   "source": "EMO22",
+   "topic": "orders",
+   "month": "July 2010",
+   "total": "+10",
+   "text": "Emerson's orders in the three months to July 2010, currency included, against a year earlier (percent): +10, after +10 to +15 the month before"
+  },
+  {
+   "published": "2010-09-09",
+   "source": "EM35",
+   "topic": "deal",
+   "text": "The purchase of Chloride, completed, and two sales pending",
+   "quote": "Based on the completed Chloride acquisition and the expected completion of these dispositions by September 30, 2010, reported FY2010 earnings per share is now expected to be in the range of $2.70 to $2.85, a $0.10 to $0.15 positive net impact from the transactions over the previous guidance of $2.60 to $2.70."
+  },
+  {
+   "published": "2010-09-24",
+   "source": "EMO23",
+   "topic": "orders",
+   "month": "August 2010",
+   "total": "+10 to +15",
+   "text": "Emerson's orders in the three months to August 2010, currency included, against a year earlier (percent): +10 to +15, after +10 the month before"
+  },
+  {
+   "published": "2010-10-28",
+   "source": "EMO24",
+   "topic": "orders",
+   "month": "September 2010",
+   "total": "+15 to +20",
+   "text": "Emerson's orders in the three months to September 2010, currency included, against a year earlier (percent): +15 to +20, after +10 to +15 the month before"
+  },
+  {
+   "published": "2010-11-02",
+   "source": "EM36",
+   "topic": "deal",
+   "text": "The motors sale, completed",
+   "quote": "Net earnings per share increased 25 percent to $2.84, and includes a $0.20 gain from the sale of Motors and a positive $0.04 impact from the results of divested businesses.",
+   "ends": true
+  },
+  {
+   "published": "2010-11-23",
+   "source": "EMO25",
+   "topic": "orders",
+   "month": "October 2010",
+   "total": "+15 to +20",
+   "text": "Emerson's orders in the three months to October 2010, currency included, against a year earlier (percent): +15 to +20, after +15 to +20 the month before"
+  },
+  {
+   "published": "2010-12-17",
+   "source": "EMO26",
+   "topic": "orders",
+   "month": "November 2010",
+   "total": "+15 to +20",
+   "text": "Emerson's orders in the three months to November 2010, currency included, against a year earlier (percent): +15 to +20, after +15 to +20 the month before"
+  },
+  {
+   "published": "2011-01-26",
+   "source": "EMO27",
+   "topic": "orders",
+   "month": "December 2010",
+   "total": "+10 to +15",
+   "text": "Emerson's orders in the three months to December 2010, currency included, against a year earlier (percent): +10 to +15, after +15 to +20 the month before"
+  },
+  {
+   "published": "2011-02-22",
+   "source": "EMO28",
+   "topic": "orders",
+   "month": "January 2011",
+   "total": "+15",
+   "text": "Emerson's orders in the three months to January 2011, currency included, against a year earlier (percent): +15, after +10 to +15 the month before"
+  },
+  {
+   "published": "2011-03-17",
+   "source": "EMO29",
+   "topic": "orders",
+   "month": "February 2011",
+   "total": "+10 to +15",
+   "text": "Emerson's orders in the three months to February 2011, currency included, against a year earlier (percent): +10 to +15, after +15 the month before"
+  },
+  {
+   "published": "2011-04-27",
+   "source": "EMO30",
+   "topic": "orders",
+   "month": "March 2011",
+   "total": "+10 to +15",
+   "text": "Emerson's orders in the three months to March 2011, currency included, against a year earlier (percent): +10 to +15, after +10 to +15 the month before"
+  },
+  {
+   "published": "2011-05-18",
+   "source": "EMO31",
+   "topic": "orders",
+   "month": "April 2011",
+   "total": "+10 to +15",
+   "text": "Emerson's orders in the three months to April 2011, currency included, against a year earlier (percent): +10 to +15, after +10 to +15 the month before"
+  },
+  {
+   "published": "2011-06-23",
+   "source": "EMO32",
+   "topic": "orders",
+   "month": "May 2011",
+   "total": "+15",
+   "text": "Emerson's orders in the three months to May 2011, currency included, against a year earlier (percent): +15, after +10 to +15 the month before"
+  },
+  {
+   "published": "2011-07-27",
+   "source": "EMO33",
+   "topic": "orders",
+   "month": "June 2011",
+   "total": "+10 to +15",
+   "text": "Emerson's orders in the three months to June 2011, currency included, against a year earlier (percent): +10 to +15, after +15 the month before"
+  },
+  {
+   "published": "2011-08-24",
+   "source": "EMO34",
+   "topic": "orders",
+   "month": "July 2011",
+   "total": "+10 to +15",
+   "text": "Emerson's orders in the three months to July 2011, currency included, against a year earlier (percent): +10 to +15, after +10 to +15 the month before"
+  },
+  {
+   "published": "2011-09-20",
+   "source": "EMO35",
+   "topic": "orders",
+   "month": "August 2011",
+   "total": "+10 to +15",
+   "text": "Emerson's orders in the three months to August 2011, currency included, against a year earlier (percent): +10 to +15, after +10 to +15 the month before"
+  },
+  {
+   "published": "2011-10-24",
+   "source": "EMO36",
+   "topic": "orders",
+   "month": "September 2011",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to September 2011, currency included, against a year earlier (percent): 0 to +5, after +10 to +15 the month before"
+  },
+  {
+   "published": "2011-11-23",
+   "source": "EMO37",
+   "topic": "orders",
+   "month": "October 2011",
+   "total": "+5",
+   "text": "Emerson's orders in the three months to October 2011, currency included, against a year earlier (percent): +5, after 0 to +5 the month before"
+  },
+  {
+   "published": "2011-12-21",
+   "source": "EMO38",
+   "topic": "orders",
+   "month": "November 2011",
+   "total": "0",
+   "text": "Emerson's orders in the three months to November 2011, currency included, against a year earlier (percent): 0, after +5 the month before"
+  },
+  {
+   "published": "2012-01-25",
+   "source": "EMO39",
+   "topic": "orders",
+   "month": "December 2011",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to December 2011, currency included, against a year earlier (percent): 0 to +5, after 0 the month before"
+  },
+  {
+   "published": "2012-02-24",
+   "source": "EMO40",
+   "topic": "orders",
+   "month": "January 2012",
+   "total": "0",
+   "text": "Emerson's orders in the three months to January 2012, currency included, against a year earlier (percent): 0, after 0 to +5 the month before"
+  },
+  {
+   "published": "2012-03-21",
+   "source": "EMO41",
+   "topic": "orders",
+   "month": "February 2012",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to February 2012, currency included, against a year earlier (percent): 0 to +5, after 0 the month before"
+  },
+  {
+   "published": "2012-04-25",
+   "source": "EMO42",
+   "topic": "orders",
+   "month": "March 2012",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to March 2012, currency included, against a year earlier (percent): 0 to +5, after 0 to +5 the month before"
+  },
+  {
+   "published": "2012-05-23",
+   "source": "EMO43",
+   "topic": "orders",
+   "month": "April 2012",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to April 2012, currency included, against a year earlier (percent): 0 to +5, after 0 to +5 the month before"
+  },
+  {
+   "published": "2012-06-26",
+   "source": "EMO44",
+   "topic": "orders",
+   "month": "May 2012",
+   "total": "-5 to 0",
+   "text": "Emerson's orders in the three months to May 2012, currency included, against a year earlier (percent): -5 to 0, after 0 to +5 the month before"
+  },
+  {
+   "published": "2012-07-25",
+   "source": "EMO45",
+   "topic": "orders",
+   "month": "June 2012",
+   "total": "-5 to 0",
+   "text": "Emerson's orders in the three months to June 2012, currency included, against a year earlier (percent): -5 to 0, after -5 to 0 the month before"
+  },
+  {
+   "published": "2012-08-22",
+   "source": "EMO46",
+   "topic": "orders",
+   "month": "July 2012",
+   "total": "-5 to 0",
+   "text": "Emerson's orders in the three months to July 2012, currency included, against a year earlier (percent): -5 to 0, after -5 to 0 the month before"
+  },
+  {
+   "published": "2012-09-25",
+   "source": "EMO47",
+   "topic": "orders",
+   "month": "August 2012",
+   "total": "-5",
+   "text": "Emerson's orders in the three months to August 2012, currency included, against a year earlier (percent): -5, after -5 to 0 the month before"
+  },
+  {
+   "published": "2012-10-23",
+   "source": "EMO48",
+   "topic": "orders",
+   "month": "September 2012",
+   "total": "-5 to 0",
+   "text": "Emerson's orders in the three months to September 2012, currency included, against a year earlier (percent): -5 to 0, after -5 the month before"
+  },
+  {
+   "published": "2012-11-20",
+   "source": "EMO49",
+   "topic": "orders",
+   "month": "October 2012",
+   "total": "-5 to 0",
+   "text": "Emerson's orders in the three months to October 2012, currency included, against a year earlier (percent): -5 to 0, after -5 to 0 the month before"
+  },
+  {
+   "published": "2012-12-20",
+   "source": "EMO50",
+   "topic": "orders",
+   "month": "November 2012",
+   "total": "0",
+   "text": "Emerson's orders in the three months to November 2012, currency included, against a year earlier (percent): 0, after -5 to 0 the month before"
+  },
+  {
+   "published": "2013-01-22",
+   "source": "EMO51",
+   "topic": "orders",
+   "month": "December 2012",
+   "total": "0",
+   "text": "Emerson's orders in the three months to December 2012, currency included, against a year earlier (percent): 0, after 0 the month before"
+  },
+  {
+   "published": "2013-02-21",
+   "source": "EMO52",
+   "topic": "orders",
+   "month": "January 2013",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to January 2013, currency included, against a year earlier (percent): 0 to +5, after 0 the month before"
+  },
+  {
+   "published": "2013-03-26",
+   "source": "EMO53",
+   "topic": "orders",
+   "month": "February 2013",
+   "total": "0",
+   "text": "Emerson's orders in the three months to February 2013, currency included, against a year earlier (percent): 0, after 0 to +5 the month before"
+  },
+  {
+   "published": "2013-04-23",
+   "source": "EMO54",
+   "topic": "orders",
+   "month": "March 2013",
+   "total": "-5 to 0",
+   "text": "Emerson's orders in the three months to March 2013, currency included, against a year earlier (percent): -5 to 0, after 0 the month before"
+  },
+  {
+   "published": "2013-05-20",
+   "source": "EMO55",
+   "topic": "orders",
+   "month": "April 2013",
+   "total": "-5",
+   "text": "Emerson's orders in the three months to April 2013, currency included, against a year earlier (percent): -5, after -5 to 0 the month before"
+  },
+  {
+   "published": "2013-06-25",
+   "source": "EMO56",
+   "topic": "orders",
+   "month": "May 2013",
+   "total": "-5 to 0",
+   "text": "Emerson's orders in the three months to May 2013, currency included, against a year earlier (percent): -5 to 0, after -5 the month before"
+  },
+  {
+   "published": "2013-07-22",
+   "source": "EMO57",
+   "topic": "orders",
+   "month": "June 2013",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to June 2013, currency included, against a year earlier (percent): 0 to +5, after -5 to 0 the month before"
+  },
+  {
+   "published": "2013-08-06",
+   "source": "EM50",
+   "topic": "deal",
+   "text": "The agreed sale of 51 percent of the embedded computing and power business",
+   "quote": "In a separate news release today, Emerson announced an agreement to sell a 51 percent stake in the embedded computing and power business to Platinum Equity."
+  },
+  {
+   "published": "2013-08-21",
+   "source": "EMO58",
+   "topic": "orders",
+   "month": "July 2013",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to July 2013, currency included, against a year earlier (percent): 0 to +5, after 0 to +5 the month before"
+  },
+  {
+   "published": "2013-09-20",
+   "source": "EMO59",
+   "topic": "orders",
+   "month": "August 2013",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to August 2013, currency included, against a year earlier (percent): 0 to +5, after 0 to +5 the month before"
+  },
+  {
+   "published": "2013-10-21",
+   "source": "EMO60",
+   "topic": "orders",
+   "month": "September 2013",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to September 2013, currency included, against a year earlier (percent): 0 to +5, after 0 to +5 the month before"
+  },
+  {
+   "published": "2013-11-25",
+   "source": "EMO61",
+   "topic": "orders",
+   "month": "October 2013",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to October 2013, currency included and without the embedded computing and power business, against a year earlier (percent): 0 to +5, after 0 to +5 the month before"
+  },
+  {
+   "published": "2013-11-25",
+   "source": "EMO61",
+   "topic": "deal",
+   "text": "The sale of 51 percent of the embedded computing and power business, completed",
+   "quote": "*Excludes the embedded computing and power business, 51 percent of which was divested as of November 22, 2013.",
+   "ends": true
+  },
+  {
+   "published": "2013-12-20",
+   "source": "EMO62",
+   "topic": "orders",
+   "month": "November 2013",
+   "total": "0 to +5",
+   "text": "Emerson's orders in the three months to November 2013, currency included and without the embedded computing and power business, against a year earlier (percent): 0 to +5, after 0 to +5 the month before"
   }
  ],
  "dividends": [
@@ -2665,6 +6079,34 @@
    "quarterly": 0.335,
    "quote": "The Board of Directors voted yesterday to increase the quarterly cash dividend from thirty-three cents ($0.33) to thirty-three and a half cents ($0.335) per share of common stock, an increase of 1.5 percent.",
    "note": "$0.335 a quarter, raised in November 2009"
+  },
+  {
+   "published": "2010-11-24",
+   "source": "EM37",
+   "quarterly": 0.345,
+   "quote": "In November 2010, the Board of Directors voted to increase the quarterly cash dividend 3 percent to an annualized rate of $1.38 per share.",
+   "note": "$0.345 a quarter, raised in November 2010"
+  },
+  {
+   "published": "2011-11-01",
+   "source": "EM41",
+   "quarterly": 0.4,
+   "quote": "the Board of Directors voted to increase the quarterly cash dividend from thirty-four and one-half cents ($0.345) to forty cents ($0.40) per share of common stock",
+   "note": "$0.40 a quarter, raised in November 2011"
+  },
+  {
+   "published": "2012-11-06",
+   "source": "EM46",
+   "quarterly": 0.41,
+   "quote": "the Board of Directors voted to increase the first quarter cash dividend from forty cents ($0.40) to forty-one cents ($0.41) per share of common stock, representing an annual rate of $1.64 per share.",
+   "note": "$0.41 a quarter, raised in November 2012"
+  },
+  {
+   "published": "2013-11-05",
+   "source": "EM51",
+   "quarterly": 0.43,
+   "quote": "the Board of Directors voted to increase the first quarter cash dividend to 43 cents from 41 cents, representing an annual rate of $1.72.",
+   "note": "$0.43 a quarter, raised in November 2013"
   }
  ],
  "events": [],
