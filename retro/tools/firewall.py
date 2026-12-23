@@ -6829,7 +6829,7 @@ try:
         v.update(company="PLANTED", exchange="PLANTED", symbol="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED",
                  fy_label="FY99", pe_window_start="2099-01-01", prev_fy_sales_growth=-60.0, prev_fy_pretax_margin=-50.0,
                  prev_fy_pretax_margin_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", groups=[["PLANTED", 1, -99]],
-                 groups_basis="PLANTED", theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")},
+                 groups_basis="PLANTED", theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")},
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             for n in range(1, 5):                            # with an absurd revenue guide for each of the year's quarters (SLB 2014-2017)

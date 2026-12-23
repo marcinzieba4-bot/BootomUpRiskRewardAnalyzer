@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  SLB  ·  Schlumberger Limited  ·  $41.28  ·  RETROSPECTIVE as of 2019-05-03
+  Signal: ◐ WATCHLIST   Ratio B: 1.68x   Adj gap: -0.60  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2019-05-03; latest print Q1 2019 (2019-04-18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Reservoir Characterizati  $     6.5  $   6.5  $   7.0      +0.0      +0.5
+    -4.0% revenues in FY18
+  Drilling                  $     9.2  $   9.2  $  10.0      +0.0      +0.8
+    +10.2% revenues in FY18
+  Production                $    12.3  $  12.3  $  13.4      +0.0      +1.1
+    +16.6% revenues in FY18
+  Cameron                   $     5.1  $   5.1  $   5.6      +0.0      +0.5
+    -0.7% revenues in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    33.1  $  33.1  $  36.0      +0.0      +2.9
+  FY2019E = FY18 $32.81B × (1 + 0.6%: no Q2 2019 revenue guide, Q1 2019 revenue as reported, applied to the year); split pro rata to FY18 revenue by product group, $M (SL90)
+  Q1 2019 (2019-04-18): total revenue $7.88B +0.6%; Oilfield Services in North America -3%, outside it +3%;
+  Oilfield Services pretax margin 11.52% (-91.7bp); pretax margin 6.46% (-175.3bp); EPS $0.30 vs $0.38, before charges and credits
+  Activity: Oilfield Services revenue $7,879M vs $7,829M (Latin America $992M, Europe/CIS/Africa $1,707M, Middle East & Asia $2,338M); Reservoir Characterization $1,543M, Production $2,890M, Drilling $2,387M, Cameron $1,174M; charges: no charges or credits in either quarter; gross margin with any charges 11.77% (-135.2bp); 'On February 19, 2019, Schlumberger and Rockwell Automation announced they had entered into an agreement to create a new joint venture, Sensia, the first fully integrated digital oilfield automation solutions provider'
+  FY19: no EPS, revenue or margin guide in numbers (BASE takes Q1 2019 revenue growth); the Q1 2019 release's outlook, in words, display only: 'From a macro perspective, we expect the oil market sentiments to steadily improve over the course of 2019, supported by a solid demand outlook combined with the OPEC and Russia production cuts taking full effect, slowing shale oil production growth in North America, and a further weakening of the international production base as the impact of four years of underinvestment becomes increasingly evident.'
+
+  FY2019E EPS check:  $33.1B × 8.4% pre-tax × (1−16.8%) ÷ 1.397B  =  $1.66  (FY2019E: no EPS guide in numbers, FY18's $1.62 before charges and credits stands)
+  FY2021E BEAR check: $33.1B × 8.4% ÷ 1.440B  =  $1.61  (scenario $0.19)
+  FY2021E BULL check: $36.0B × 8.8% ÷ 1.440B  =  $1.84  (scenario $1.59)
+  Every 1pp of pre-tax margin ≈ $0.20 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  North America revenue              -80.0%  ≥-30.0%   ≥20.0%   ≥49.0%     -3.0%  ◦ BASE  ██░░
+  Revenue outside North America      -57.0%  ≥-22.0%   ≥13.0%   ≥30.0%     +3.0%  ◦ BASE  ██░░
+  Revenue growth                     -58.0%  ≥-22.0%   ≥15.0%   ≥34.0%     +0.6%  ◦ BASE  ██░░
+  Oilfield Services margin change   -1500.0bp  ≥-620.0bp  ≥260.0bp  ≥530.0bp   -91.7bp  ◦ BASE  ██░░
+  Pretax margin change              -1270.0bp  ≥-500.0bp  ≥270.0bp  ≥640.0bp  -175.3bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   2.47 / 4.00  (back-solved from $41 + 15% hurdle)
+  SCA adjustment:    -0.02  ·  EPP-distance adj -0.10  →  Adj composite 1.88  →  Gap -0.60  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 revenue +7.8%, Reservoir Characterization -4.0%, Drilling +10.2%, Production +16.6%, Cameron -0.7%; Q1 Oilfield Services margin 11.52% (-92bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 25.5x FY19E vs a 23.0x 10-yr median (62nd percentile of its own range)  (-0.20 × 25%  =  -0.050)
+    -  Growth vs own history: no Q2 2019 revenue guide, Q1 2019 revenue as reported +0.6% vs a 8.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Net debt $14.39B at March 31, 2019 (the release's own measure), dividend $2.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  North America revenue                -3.0%    -80.0%  -77.0%  Gas drilling in the US and Canada falls
+  Revenue outside North America        +3.0%    -57.0%  -60.0%  Overseas spending follows oil prices
+  Revenue growth                       +0.6%    -58.0%  -58.6%  Customers cut exploration and drilling
+  Oilfield Services margin change    -91.7bp  -1500.0bp  -1408.3bp  Pricing falls faster than costs
+  Pretax margin change              -175.3bp  -1270.0bp  -1094.7bp  Seismic and fixed costs weigh as well
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers oilfield services
+
+  Bear composite:  1.00  →  Bear scenario price: ~$15  (model)  /  $3 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: North America revenue went from +0.0% (Q4 2018) to -3.0% (Q1 2019);
+  the bear case needs customers' drilling budgets to fall far enough that revenue outside North
+  America (+3.0% now) and the pretax margin (-175.3bp now) give way. Demand follows
+  the oil and gas industry's expenditures, by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.62  (FY2019E: no EPS guide in numbers, FY18's $1.62 before charges and credits stands)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2009 17.7x, 2010 18.1x, 2011 16.0x, 2012 14.9x, 2013 14.7x, 2014 14.3x, 2015 20.0x, 2016 53.6x, 2017 40.9x, 2018 21.7x, 2019 23.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $29/share
+  Current $41 vs Updated EPP $29:  +42%  ⚠ far above floor — large drawdown room
+  Bear $3 vs Updated EPP $29:  -90%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  North America revenue                      -30.0      -27.0   BASE floor (vs -3 now)
+  Revenue outside North America              -22.0      -25.0   BASE floor (vs +3 now)
+  Revenue growth                             -22.0      -22.6   BASE floor (vs +1 now)
+  Oilfield Services margin change           -620.0     -528.3   BASE floor (vs -92 now)
+  Pretax margin change                      -500.0     -324.7   BASE floor (vs -175 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.62 × (1+0.0%)² = $1.62
+  At 23x P/E (conservative):  $37/share
+  + Cumul. dividends (2yr):  +$4.12/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $37  (▼4 from $41)
+  Conservative total return:  +0% over 2yr  = +0%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (25.5x)
+  mean-reverts to 23x. Breakeven at 23x needs FY2021E EPS of $1.62,
+  i.e. -0.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $34.99  –  $75.43  (at 16th pct of range)
+  Annual dividend:      $2.00/share  (yield 4.8%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 0.96
+  1-sigma range (1yr):  $30  –  $53  ($41 ± 28%)
+  2-sigma range (1yr):  $19  –  $64
+  ────────────────────────────────────────────────────────────
+  Bear $3 requires:  ~3.4σ price move  (unusual — requires fundamental break)
+  An oilfield services company with a 1.0 beta: the stock is +17% off its December
+  low while North America revenue went from +0.0% (Q4 2018) to -3.0% (Q1 2019).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.19  16.7x  $      3    17.6%      9.8%    +7.8pp  EPS -66.2%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE        1.59  23.0x  $     37    61.5%     34.3%   +27.2pp  EPS -0.9%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        1.59  40.5x  $     64    17.6%     47.0%   -29.4pp  EPS -0.9%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.30  56.9x  $    131     3.3%      8.9%    -5.6pp  EPS +19.2%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $39  /  Market EV: $55  /  Current: $41
+  Conservative EV (2yr, ④): $37 + $4.12 divs = $41 total value
+  Downside (→ Bear $3): 92.7%   Upside (→ Bull $64): 55.0%   Ratio B 1.68x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $41 the market needs $55 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.47 against a model
+  read of 1.88: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.68x     +42%    -0.60  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.77x     +42%    +0.05  FAIRLY VALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +42%    -1.29  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.55x     +42%    -0.54  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.85x     +42%    -0.65  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.68x     +42%    -0.30  MODESTLY OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.68x     +21%    -0.50  MODESTLY OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.68x     +42%    -0.46  MODESTLY OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2019 results (the next quarterly release) — the next read on North America revenue (-3.0% now); no revenue or EPS guide to read it against
+  (2) Oilfield Services margin — -91.7bp in Q1 2019: pricing and utilization against costs
+  (3) A FY19 guide — none in numbers; the Q1 2019 outlook: 'From a macro perspective, we expect the oil market sentiments to steadily improve over the course of 2019, supported by a solid demand outlook combined with the OPEC and Russia production cuts taking full effect, slowing shale oil production growth in North America, and a further weakening of the international production base as the impact of four years of underinvestment becomes increasingly evident'
+  (4) Capital expenditures — 'Capex (excluding multiclient and SPM investments) for the full year 2019 is still expected to be approximately $1.5 to $1.7 billion, compared to $2.2 billion that was spent in 2018'
+  (5) Capital return at 25x — a dividend of $2.00 a year; 'During the quarter, Schlumberger repurchased 2.3 million shares of its common stock at an average price of $42.79 per share, for a total purchase price of $98 million': management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $29  |  ADD below ~$31  |  TRIM above $64
+════════════════════════════════════════════════════════════════════════
+
