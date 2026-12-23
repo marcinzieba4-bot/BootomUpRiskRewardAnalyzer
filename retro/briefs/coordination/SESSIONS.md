@@ -9,11 +9,14 @@
 | FER | 2008-2013 (branch claude/fer-retro-2008-2009) | session_01XUZFMhksKimxDBbRYd4RoA | 2026-12-23 21:55 | checked and merged (0 of 314 dates; gate only) |
 | FER | 2014-2017 | session_01XUZFMhsFo6UCrspm8KB18P | 2026-12-23 22:20 | running |
 | EMR | 2008-2009 | session_01XUZFMksNpiHKH9aMFMV7PM | 2026-12-23 21:55 | checked and merged (105) |
-| EMR | 2010-2013 | session_01XUZFMkP4jRd8RxULtRMQri | 2026-12-23 22:24 | running |
+| EMR | 2010-2013 | session_01XUZFMkP4jRd8RxULtRMQri | 2026-12-23 22:24 | checked and merged (209) |
+| EMR | 2014-2017 | session_01XUZFMmNkuLx5too3cVqBCZ | 2026-12-23 22:51 | running |
 | TDG | 2008-2009 | session_01XUZFMmZJf7NC8qmxzvPKsP | 2026-12-23 21:55 | checked and merged (105) |
-| TDG | 2010-2013 | session_01XUZFMm1qodbsvNKAJxynqz | 2026-12-23 22:16 | running |
+| TDG | 2010-2013 | session_01XUZFMm1qodbsvNKAJxynqz | 2026-12-23 22:16 | checked and merged (209) |
+| TDG | 2014-2017 | session_01XUZFMjfq1weGEYC7cMF1hi | 2026-12-23 22:47 | running |
 | PH | 2008-2009 | session_01XUZFMjeND9P69rzZqZ7k5x | 2026-12-23 21:55 | checked and merged (105) |
-| PH | 2010-2013 | session_01XUZFMjdiGbuJQAxCgZ7rNt | 2026-12-23 22:19 | running |
+| PH | 2010-2013 | session_01XUZFMjdiGbuJQAxCgZ7rNt | 2026-12-23 22:19 | checked and merged (209) |
+| PH | 2014-2017 | session_01XUZFMhdHARG5Xfck9fv7Xi | 2026-12-23 22:43 | running |
 | TT | 2008-2009 | session_01XUZFMjLxhYzdDt13hprL4k | 2026-12-23 21:55 | checked and merged (105) |
 | TT | 2010-2013 | session_01XUZFMm8H1gsLUyYGpm7SFv | 2026-12-23 22:27 | running |
 | GEV | 2008-2026 | session_01XUZFMjt3Ur6LLHpe9a54CY | 2026-12-23 21:55 | checked and merged (0 of 990 dates; gate only). Keep the session: the owner may allow FY2024 |
@@ -40,3 +43,6 @@
   105 models of 2008-2009 in its own branch as one commit (ACN rule, a fact correction; 0 classes and 0 tiers move by its count). chk.sh must expect changed earlier models.
 - 2026-12-23, DSV: a net profit outlook in kroner is an EPS guide too (KMI, IBE, DE). Sent back to list and apply them. No 2010-2013 session until the owner has answered the
   source question or other hosts for the 2010-2015 reports are found: later ids would need the closed list again.
+- 2026-12-23, DSV: net profit outlooks applied (18 classes moved, 469e78c79). Ruled by the VST precedent (minorities not stated in the guide are not deducted): the 400M and
+  300M outlooks of 2009 count too, 23 dates from 2009-07-31. Nasdaq's announcement archive is not used (its general terms seem to bar capture). The business register's own article,
+  seen as a search excerpt, calls the queried interface its system-to-system channel. Owner's yes or no still open; no later DSV range before it.
