@@ -322,7 +322,7 @@ for f, p in KP.items():
                         f"architectural coatings of Europe, the Middle East and Africa); the FY{f} 10-K contains none of 'e-commerce', 'internet', 'online' "
                         "and 'Amazon'")}
     if f >= 2014:
-        READS[f]["STREAMING"] = no(f"PPG has no television network or pay-TV bundle; the FY{f} 10-K does not contain the word 'streaming'")
+        READS[f]["STREAMING"] = no(f"PPG has no television network; the FY{f} 10-K does not contain the word 'streaming'")
         READS[f]["ENERGY_TRANSITION"] = no(f"PPG holds no oil, gas or coal reserves and no refinery; the FY{f} 10-K's words on climate are about emissions "
                                            f"rules ('{quote(p, GHG)}')")
 OLDS = "2008-2011 GAAP on that basis ($2.01, $1.47, $3.96, $5.40)"
@@ -572,8 +572,7 @@ EFFECT = [("Q2 2014", "PP74", QP["Q2 2014"], 1.0, "Net sales increased $199 mill
 FX = []
 for q, sid, p, cur_, sq in EFFECT:
     FX.append({"quarter": q, "published": pub(sid), "source": sid, "total_pct": by[q]["sales_pct"], "fx_pct": cur_,
-               "lc_pct": round(by[q]["sales_pct"] - cur_ + 0.0, 1), "doc": "its 10-Q states" if sid == "PP74" else "the release states",
-               "note": f"'{quote(p, sq)}'"})
+               "lc_pct": round(by[q]["sales_pct"] - cur_ + 0.0, 1), "note": f"'{quote(p, sq)}'", **({} if sid == "PP74" else {"doc": "the release states"})})   # (no doc: its 10-Q)
     m = re.search(r"\$(\d+) million\.$", sq)
     if m:                          # the dollar figure agrees with the points to one
         assert abs(int(m.group(1)) / by[q]["raw"]["rev_prior_m"] * 100 - abs(cur_)) < 1.0, q

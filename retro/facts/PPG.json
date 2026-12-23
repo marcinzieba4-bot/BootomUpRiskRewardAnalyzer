@@ -2265,7 +2265,7 @@
     "STREAMING": {
      "in_scope": false,
      "acknowledged": false,
-     "reading": "out of scope: PPG has no television network or pay-TV bundle; the FY2014 10-K does not contain the word 'streaming'"
+     "reading": "out of scope: PPG has no television network; the FY2014 10-K does not contain the word 'streaming'"
     },
     "ENERGY_TRANSITION": {
      "in_scope": false,
@@ -2428,7 +2428,7 @@
     "STREAMING": {
      "in_scope": false,
      "acknowledged": false,
-     "reading": "out of scope: PPG has no television network or pay-TV bundle; the FY2015 10-K does not contain the word 'streaming'"
+     "reading": "out of scope: PPG has no television network; the FY2015 10-K does not contain the word 'streaming'"
     },
     "ENERGY_TRANSITION": {
      "in_scope": false,
@@ -2608,7 +2608,7 @@
     "STREAMING": {
      "in_scope": false,
      "acknowledged": false,
-     "reading": "out of scope: PPG has no television network or pay-TV bundle; the FY2016 10-K does not contain the word 'streaming'"
+     "reading": "out of scope: PPG has no television network; the FY2016 10-K does not contain the word 'streaming'"
     },
     "ENERGY_TRANSITION": {
      "in_scope": false,
@@ -4758,7 +4758,6 @@
    "total_pct": 5.1,
    "fx_pct": 1.0,
    "lc_pct": 4.1,
-   "doc": "its 10-Q states",
    "note": "'Net sales increased $199 million, or 5% from the second quarter of 2014, to $4,082 million primarily due to higher sales volumes (3%), higher selling prices (1%) and positive currency translation (1%).'"
   },
   {
@@ -4768,8 +4767,8 @@
    "total_pct": 5.9,
    "fx_pct": -4.0,
    "lc_pct": 9.9,
-   "doc": "the release states",
-   "note": "'Unfavorable currency translation impacted net sales by 4 percent, or about $130 million.'"
+   "note": "'Unfavorable currency translation impacted net sales by 4 percent, or about $130 million.'",
+   "doc": "the release states"
   },
   {
    "quarter": "Q1 2015",
@@ -4778,8 +4777,8 @@
    "total_pct": 0.7,
    "fx_pct": -7.0,
    "lc_pct": 7.7,
-   "doc": "the release states",
-   "note": "'Unfavorable currency translation reduced year-over-year net sales by 7 percent, or about $260 million.'"
+   "note": "'Unfavorable currency translation reduced year-over-year net sales by 7 percent, or about $260 million.'",
+   "doc": "the release states"
   },
   {
    "quarter": "Q2 2015",
@@ -4788,8 +4787,8 @@
    "total_pct": 0.4,
    "fx_pct": -7.0,
    "lc_pct": 7.4,
-   "doc": "the release states",
-   "note": "'Unfavorable foreign currency translation reduced year-over-year net sales by more than 7 percent, or nearly $320 million.'"
+   "note": "'Unfavorable foreign currency translation reduced year-over-year net sales by more than 7 percent, or nearly $320 million.'",
+   "doc": "the release states"
   },
   {
    "quarter": "Q3 2015",
@@ -4798,8 +4797,8 @@
    "total_pct": -1.6,
    "fx_pct": -8.0,
    "lc_pct": 6.4,
-   "doc": "the release states",
-   "note": "'Unfavorable foreign currency translation reduced year-over-year net sales by about 8 percent, or about $310 million.'"
+   "note": "'Unfavorable foreign currency translation reduced year-over-year net sales by about 8 percent, or about $310 million.'",
+   "doc": "the release states"
   },
   {
    "quarter": "Q4 2015",
@@ -4808,8 +4807,8 @@
    "total_pct": -0.3,
    "fx_pct": -7.0,
    "lc_pct": 6.7,
-   "doc": "the release states",
-   "note": "'Unfavorable foreign currency translation impacted net sales by 7 percent, or about $250 million.'"
+   "note": "'Unfavorable foreign currency translation impacted net sales by 7 percent, or about $250 million.'",
+   "doc": "the release states"
   },
   {
    "quarter": "Q1 2016",
@@ -4818,8 +4817,8 @@
    "total_pct": 0.3,
    "fx_pct": -4.0,
    "lc_pct": 4.3,
-   "doc": "the release states",
-   "note": "'Unfavorable foreign currency translation impacted net sales by nearly 4 percent, or about $140 million.'"
+   "note": "'Unfavorable foreign currency translation impacted net sales by nearly 4 percent, or about $140 million.'",
+   "doc": "the release states"
   },
   {
    "quarter": "Q2 2016",
@@ -4828,8 +4827,8 @@
    "total_pct": -0.9,
    "fx_pct": -2.0,
    "lc_pct": 1.1,
-   "doc": "the release states",
-   "note": "'Unfavorable foreign currency translation impacted net sales by more than 2 percent, or about $95 million.'"
+   "note": "'Unfavorable foreign currency translation impacted net sales by more than 2 percent, or about $95 million.'",
+   "doc": "the release states"
   },
   {
    "quarter": "Q3 2016",
@@ -4838,8 +4837,8 @@
    "total_pct": 1.7,
    "fx_pct": -2.0,
    "lc_pct": 3.7,
-   "doc": "the release states",
-   "note": "'Unfavorable foreign currency translation impacted net sales by nearly 2 percent, or about $65 million.'"
+   "note": "'Unfavorable foreign currency translation impacted net sales by nearly 2 percent, or about $65 million.'",
+   "doc": "the release states"
   },
   {
    "quarter": "Q4 2016",
@@ -4848,8 +4847,8 @@
    "total_pct": -1.5,
    "fx_pct": -3.0,
    "lc_pct": 1.5,
-   "doc": "the release states",
-   "note": "'These aggregate net sales gains were more than offset by unfavorable foreign currency translation which reduced net sales by about 3 percent, or approximately $100 million.'"
+   "note": "'These aggregate net sales gains were more than offset by unfavorable foreign currency translation which reduced net sales by about 3 percent, or approximately $100 million.'",
+   "doc": "the release states"
   },
   {
    "quarter": "Q1 2017",
@@ -4858,8 +4857,8 @@
    "total_pct": 0.7,
    "fx_pct": -2.0,
    "lc_pct": 2.7,
-   "doc": "the release states",
-   "note": "'Unfavorable foreign currency translation impacted net sales by nearly 2 percent, or about $65 million.'"
+   "note": "'Unfavorable foreign currency translation impacted net sales by nearly 2 percent, or about $65 million.'",
+   "doc": "the release states"
   },
   {
    "quarter": "Q2 2017",
@@ -4868,8 +4867,8 @@
    "total_pct": 0.6,
    "fx_pct": -2.0,
    "lc_pct": 2.6,
-   "doc": "the release states",
-   "note": "'Unfavorable foreign currency translation impacted net sales by nearly 2 percent, or about $65 million.'"
+   "note": "'Unfavorable foreign currency translation impacted net sales by nearly 2 percent, or about $65 million.'",
+   "doc": "the release states"
   },
   {
    "quarter": "Q3 2017",
@@ -4878,8 +4877,8 @@
    "total_pct": 3.2,
    "fx_pct": 2.0,
    "lc_pct": 1.2,
-   "doc": "the release states",
-   "note": "'Favorable foreign currency translation improved net sales by nearly 2 percent, or about $65 million.'"
+   "note": "'Favorable foreign currency translation improved net sales by nearly 2 percent, or about $65 million.'",
+   "doc": "the release states"
   }
  ],
  "guides": [],
