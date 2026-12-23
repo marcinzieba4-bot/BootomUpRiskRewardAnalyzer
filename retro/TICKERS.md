@@ -5153,7 +5153,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   NOT (in progress)
 <!-- NOT notes end -->
 <!-- RHO notes start -->
-  RHO (Roche Holding Ltd, the bearer share on SIX, Yahoo RO.SW, francs): 2008-2013. 2008-2009: 79 dates built, 26 refused (README "RHO", `gen_rho.py`, `build_rho.py`). No SEC reports: KU Leuven's copies
+  RHO (Roche Holding Ltd, the bearer share on SIX, Yahoo RO.SW, francs): 2008-2017. 2008-2009: 79 dates built, 26 refused (README "RHO", `gen_rho.py`, `build_rho.py`). No SEC reports: KU Leuven's copies
   of the annual reports, reprinted releases (worldpharmanews.com, pharmanews.eu, swiss-press.com), two files of assets.cwp.roche.com, tender offer exhibits on EDGAR. Never assets.roche.com (ai-train=no),
   annualreports.com's PDFs or yumpu.com. Refused: 2008-04-18 to 07-18 (Q1 2008 sales not reached) and 2009-07-24 to 10-09 (H1 2009 results not reached); the gate is `unreached_prints` in the sheet.
   EPS is diluted before the one-offs the company lists, amortisation kept: CHF 9.03, 11.16, 10.28 for 2006-2008, ten years back to 1997; Core EPS is not used. BASE is the latest growth in local currencies,
@@ -5163,5 +5163,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010-2013: 209 dates, none refused (README "RHO 2010-2013", `gen_rho_2010.py`). The company drops EPS "before exceptional items" after 2009: EPS is Core EPS with the amortisation column of its own table put back,
   CHF 11.81, 12.30, 11.90, 13.21 for 2009-2012; 2012 restated to 13.08 on 2013-03-21 (IAS 19). CLOUD read, does not apply. CHEAP on all 209, BUY on 208. The class rests on the ten-year window: a five-year one moves 100
   dates, EPS as reported 34, the non-voting line 12, impairments kept 7. New sources: vanslingerlandt.com (finance reports), marktpuls.ch, assets.cwp.roche.com/imported/en/med-cor-DATE-e.pdf (from 2011, figures only).
-  Next (2014-2017): the 2013 report and release of 2014-01-30, InterMune, the 2015 themes; README, end of the RHO section.
+  2014-2017: 208 dates, none refused (README "RHO 2014-2017", `gen_rho_2014.py`). EPS as before: CHF 13.88, 13.75, 12.51, 13.49 for 2013-2016. The half-year 2015 results stand at the full year 2014: the release gives no
+  amortisation and the report was not reached. CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION read, none applies. CHEAP on 11, FAIR on 10, RICH on 187 (every date from 2015-02-20): the high multiples of 2004-2007 leave the
+  window, the price does not move much. A five-year window moves 21 dates, EPS as reported 21, the non-voting line 21, Core EPS 14. New source: www.roche.com's releases (from 2016 on).
+  Next (2018-2021): the 2017 report and release of 2018-02-01; README, end of the RHO section.
 <!-- RHO notes end -->
