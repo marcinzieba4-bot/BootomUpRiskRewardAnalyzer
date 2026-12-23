@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  COP  ·  ConocoPhillips  ·  $54.75  ·  RETROSPECTIVE as of 2010-09-10
+  Signal: ✕ AVOID   Ratio B: 22.86x   Adj gap: -0.94  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2010-09-10; latest print Q2 2010 (Jul 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2010E revenue, USD bn  →  FY2012E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2010E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Refining and Marketing (R&M)  $138.22  $138.22  $211.22    +0.00   +73.00
+    -34.7% revenue in FY09
+  Exploration and Production (  $ 47.82  $47.82  $73.07    +0.00   +25.25
+    -46.9% revenue in FY09
+  Midstream                     $  6.31  $ 6.31  $ 9.64    +0.00    +3.33
+    -25.5% revenue in FY09
+  Other                         $  0.15  $ 0.15  $ 0.23    +0.00    +0.08
+    -48.3% revenue in FY09
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $192.50  $192.50  $294.16    +0.00   +101.66
+  FY2010E = FY09 $149.341B × (1 + 28.9%: the Q2 2010 revenue growth (no revenue guide), YoY, applied to the year (no FY10 revenue guide)); split pro rata to FY09 sales and other operating revenues by segment after intersegment eliminations (FY2009 10-K)
+  Q2 2010 (Jul 28): revenue $45.686B +28.9% YoY; E&P production 1,733 MBOE/D (-7.4%); petroleum products sales 3,044 MB/D (-2.2%);
+  pre-tax margin 13.56% (+809.1bp); EPS $1.67 vs $0.66 (+153.0%)
+  Revenue: sales and other operating revenues $45,686M vs $35,448M a year earlier; the year-ago pre-tax income recast for LUKOIL's earnings on a one-quarter lag, as the release shows it; E&P production 1,733 thousand BOE a day (equity affiliates and Syncrude in, LUKOIL's share out) vs 1,872; petroleum products sales 3,044 thousand barrels a day vs 3,112; diluted EPS on the company's adjusted earnings, $1.67 vs $0.66 (GAAP $2.77 vs $0.57); diluted shares 1,501M
+  FY10 outlook (FY2009 10-K, 2010-02-26, display only): 'Our production in 2010, including the impact of anticipated dispositions, is expected to be in the range of 2.2 million BOE per day, similar to 2008 production levels.' — a production outlook, no input of method r2 (a volume, not revenue, EPS or a margin); BASE takes Q2 2010 revenue growth; LUKOIL: 'The remaining 60 percent owned by ConocoPhillips are depositary receipts and are expected to be sold in open market transactions or to LUKOIL by the end of 2011.' (the stake is outside E&P production; its earnings and gains are in the figures as published)
+
+  FY2010E EPS check:  $192.500B × 6.7% pre-tax × (1−50.8%) ÷ 1.501B  =  $4.24  (FY2010E: no EPS guide in numbers, FY09's $3.58 (the company's adjusted earnings; GAAP $3.24) stands)
+  FY2012E BEAR check: $192.500B × 6.7% ÷ 1.857B  =  $3.43  (scenario $0.40)
+  FY2012E BULL check: $294.160B × 7.1% ÷ 1.857B  =  $5.55  (scenario $4.96)
+  Every 1pp of pre-tax margin ≈ $0.631 EPS ≈ $5.24/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  E&P production                        -15.0%    ≥-3.0%     ≥9.0%    ≥49.0%     -7.4%  ⚠ BEAR  █░░░
+  Petroleum products sales               -8.0%    ≥-2.0%     ≥3.0%   ≥129.0%     -2.2%  ⚠ BEAR  █░░░
+  Revenue growth                        -63.0%   ≥-20.0%    ≥23.0%   ≥128.0%    +28.9%  ▲ BULL  ███░
+  EPS growth                           -218.0%   ≥-76.0%    ≥66.0%   ≥204.0%   +153.0%  ▲ BULL  ███░
+  Pre-tax margin change               -2090.0bp  ≥-920.0bp  ≥240.0bp  ≥890.0bp  +809.1bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.05 / 4.00
+  Market composite:   2.80 / 4.00  (back-solved from $54.75 + 15% hurdle)
+  SCA adjustment:    +0.01  ·  EPP-distance adj -0.20  →  Adj composite 1.86  →  Gap -0.94  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY09 E&P production 1,854 thousand BOE a day (+3.6%), petroleum products sales 2,974 thousand barrels a day (-2.2%) (FY2009 10-K); Q2 1,733 and 3,044 (-7.4% and -2.2% YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.3x FY10E vs a 8.3x 10-yr median (89th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q2 2010 revenue growth (no revenue guide) +28.9% vs a 28.5% 9-yr median  (+0.04 × 20%  =  +0.008)
+    +  Cash and cash equivalents $4.120B, total debt $26.279B (Q2 2010), FY09 free cash flow $1.618B (operating cash flow $12,479M less capital expenditures and investments $10,861M (FY2009 10-K)), dividend $2.20 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  E&P production                         -7.4%    -15.0%   -7.6%  Decline, downtime and lost concessions
+  Petroleum products sales               -2.2%     -8.0%   -5.8%  Run cuts, disposals and weak demand
+  Revenue growth                        +28.9%    -63.0%  -91.9%  Oil, gas and product prices fall
+  EPS growth                           +153.0%   -218.0%  -371.0%  Prices and refining margins fall
+  Pre-tax margin change               +809.1bp  -2090.0bp  -2899.1bp  Costs, taxes and impairments outrun p…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$15.95  (model)  /  $2.40 (defined)
+  Bear probability (proxy model):  17.0%
+
+  KEY TRIGGER: E&P production went from -5.0% (Q1 2010) to -7.4% YoY (Q2 2010), revenue +28.9%;
+  the bear case needs revenue (+28.9% now) falling faster than costs and taxes,
+  with the pre-tax margin (+809.1bp now) giving way. An integrated oil company's downturn shows up in oil, gas and
+  refining margins first; the bear needs them to stop covering costs, taxes and capital spending.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.58  (FY2010E: no EPS guide in numbers, FY09's $3.58 (the company's adjusted earnings; GAAP $3.24) stands)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2000 7.3x, 2001 8.9x, 2002 14.4x, 2003 6.8x, 2004 5.6x, 2005 4.3x, 2006 5.8x, 2007 6.7x, 2008 3.9x, 2009 9.8x, 2010 13.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $21.48/share
+  Current $54.75 vs Updated EPP $21.48:  +155%  ⚠ far above floor — large drawdown room
+  Bear $2.40 vs Updated EPP $21.48:  -89%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  E&P production                                -3.0       +4.4   BASE floor (vs -7 now)
+  Petroleum products sales                      -2.0       +0.2   BASE floor (vs -2 now)
+  Revenue growth                               -20.0      -48.9   BASE floor (vs +29 now)
+  EPS growth                                   -76.0     -229.0   BASE floor (vs +153 now)
+  Pre-tax margin change                       -920.0    -1729.1   BASE floor (vs +809 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.58 × (1+15.7%)² = $4.79
+  At 8x P/E (conservative):  $38.32/share
+  + Cumul. dividends (2yr):  +$4.53/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $38.32  (▼16.43 from $54.75)
+  Conservative total return:  -22% over 2yr  = -11%/yr
+
+  15.7% EPS growth is what is left once the premium multiple (15.3x)
+  mean-reverts to 8x. Breakeven at 8x needs FY2012E EPS of $6.28,
+  i.e. 32.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $44.53  –  $60.53  (at 64th pct of range)
+  Annual dividend:      $2.20/share  (yield 4.0%)
+  Realized vol:         25% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.09
+  1-sigma range (1yr):  $40.95  –  $68.55  ($54.75 ± 25%)
+  2-sigma range (1yr):  $27.16  –  $82.34
+  ────────────────────────────────────────────────────────────
+  Bear $2.40 requires:  ~3.8σ price move  (unusual — requires fundamental break)
+  An integrated oil company whose revenue follows oil, gas and product prices: the stock is +22% off its September
+  low (52 weeks) while E&P production went from -5.0% (Q1 2010) to -7.4% YoY (Q2 2010), revenue +28.9%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.40    6.0x  $   2.40    17.0%      5.2%   +11.8pp  EPS -66.4%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct
+  BASE        4.96    8.3x  $  41.17    59.2%     18.0%   +41.2pp  EPS +17.7%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        4.96   11.5x  $  57.04    20.0%     62.8%   -42.8pp  EPS +17.7%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.33   15.5x  $ 206.62     3.8%     14.0%   -10.2pp  EPS +93.0%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $44.04  /  Market EV: $72.33  /  Current: $54.75
+  Conservative EV (2yr, ④): $38.32 + $4.53 divs = $42.85 total value
+  Downside (→ Bear $2.40): 95.6%   Upside (→ Bull $57.04): 4.2%   Ratio B 22.86x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $54.75 the market needs $72.41 in two years —
+  above the BULL case. That is a market composite of 2.80 against a model
+  read of 1.86: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      22.86x    +155%    -0.94  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.35x    +155%    -0.46  MODESTLY OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +155%    -1.23  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         13.04x    +155%    -0.91  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         88.85x    +155%    -0.98  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            22.86x    +155%    -0.64  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                22.86x     +70%    -0.84  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   22.86x    +155%    -0.79  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October) — revenue against the Q2 2010 revenue growth (no revenue guide): +28.9% YoY
+  (2) Pre-tax margin — +809bp in Q2 2010: what must hold if oil prices and refining margins do not
+  (3) The FY10 outlook — production volumes, not revenue or EPS (FY2009 10-K): oil, gas and product prices set revenue
+  (4) Volumes — E&P production -7.4% and petroleum products sales -2.2% in Q2 2010 against revenue +28.9%: the gap is mostly price
+  (5) Capital structure at 15x — 'On March 24, 2010, the company announced plans to repurchase up to a total of $5 billion of the company’s common stock over the next 24 months.'; dividend $0.55 a quarter
+  ✕ AVOID  |  EPP floor $21.48  |  ADD below ~$34.99  |  TRIM above $57.04
+════════════════════════════════════════════════════════════════════════
+

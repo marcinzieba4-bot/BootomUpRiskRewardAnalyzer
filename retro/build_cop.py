@@ -23,8 +23,17 @@ model was built or scored):
   - a Q4 release comes about a month before its 10-K: its full year ('fy_actual') extends the vintage from the print until the 10-K.
 The history is Phillips Petroleum Company's, the acquirer for accounting purposes, before the merger with Conoco (2002-08-30); that
 merger and Burlington Resources (2006-03-31) are in the figures as published. The kind is DURABLE (the MU rule). No disruption theme in
-taxonomy_eras.json is live for an oil company in 2008-2009, so the builder refuses events, a change of name, a distribution, a live
-theme other than OFFSHORE and any date on or after a Yahoo factor without its record until an encoding is decided.
+taxonomy_eras.json is live for an oil company in 2008-2013: from CLOUD's live date (2012-10-30) the 'why' quotes the live themes' scopes and
+says that no 10-K names cloud (the NEM 2010-2013 reading). The builder refuses events, a change of name, any other live theme and any date
+on or after a Yahoo factor without its record until an encoding is decided.
+
+2010-2013 (retro/README.md, "COP 2010-2013"):
+  - the Phillips 66 spin-off (2012-05-01) is a 'distributions' record: Yahoo's factor is undone for the days before it, so every price stays
+    as traded (the SO, OKE, HON, WMB and ABT rule); per-share facts are not restated by it;
+  - the history keeps the refining business until a filing restates it: the Q2 2012 release restates 2011 alone ('fy_restated' on the print),
+    the 8-K of 2012-12-03 and the FY2012 10-K restate 2008 on; 2008 is a loss on that basis, so the history and the window start with 2009;
+  - petroleum products sales are not reported after the separation: n/r, scored at BASE (the OKE Distribution and WMB rule);
+  - announced and completed separations and disposals are text ('deals') until a filing restates the figures.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
@@ -32,7 +41,7 @@ is the first trading day after the date the release counts from (EDGAR's accepta
 Output goes to staging/retrospective/COP until the series is added to the archive (--out archive/retrospective/COP).
 
 Usage
-  python3 retro/build_cop.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_cop.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COP/<AS_OF>
 """
 import argparse
@@ -54,12 +63,29 @@ FACTS = os.path.join(HERE, "facts", "COP.json")
 ENGINE = os.path.join(HERE, "templates", "cop_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "COP")
 SYMBOL = "COP"
-YAHOO_FACTORS = {"2005-06-02": 2.0, "2012-05-01": 1.311791}     # the 2-for-1 split of June 2005; a factor after every built date
+YAHOO_FACTORS = {"2005-06-02": 2.0, "2012-05-01": 1.311791}     # the 2-for-1 split of June 2005; the Phillips 66 spin-off
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"prod": (-15, -3, 9, 49), "pps": (-8, -2, 3, 129), "revenue": (-63, -20, 23, 128), "eps": (-218, -76, 66, 204),
                      "margin": (-2090, -920, 240, 890)}
 RULE_T_KEYS = {"prod": (1, False), "pps": (1, False), "revenue": (1, False), "eps": (1, False), "margin": (10, False)}
 GUIDE_KEYS = {"fy", "q", "published", "source", "doc", "display", "unused"}      # display only: no guide field has an encoding
+
+
+# the engine's words and formats once the refining business is separated: ENGINE_AFTER from the distribution's date, ENGINE_NR once the latest
+# print has no petroleum products sales. The template itself, which every earlier model carries, is unchanged
+ENGINE_AFTER = [
+    ("An integrated oil company whose revenue follows oil, gas and product prices", "An oil and gas producer whose revenue follows oil and gas prices"),
+    ("what must hold if oil prices and refining margins do not", "what must hold if oil and gas prices do not"),
+    ("     \"Oil, gas and product prices fall\"),", "     \"Oil and gas prices fall\"),"),
+    ("     \"Prices and refining margins fall\"),", "     \"Oil and gas prices fall\"),")]
+ENGINE_NR = [
+    ("# out), petroleum products sales, sales and other operating revenues,", "# out), petroleum products sales (not reported since the refining business was separated: n/r, scored at BASE), sales and other operating revenues,"),
+    ('float(LATEST["pps_pct"]), True,\n     "Run cuts, disposals and weak demand"),', 'None, True,\n     "Not reported since the separation"),'),
+    ('f"BASE floor (vs {s[6]:+.0f} now)")', '"BASE floor (n/r now)" if s[6] is None else f"BASE floor (vs {s[6]:+.0f} now)")'),
+    ('f"new in {GROUPS_BASIS.split()[0]}, no prior-year revenue")', 'f"{GROUPS_BASIS.split()[0]}: no prior year on this basis yet")'),
+    ('      f"petroleum products sales {L[\'pps\']:,.0f} MB/D ({L[\'pps_pct\']:+.1f}%);")', '      "petroleum products sales n/r;")'),
+    ("{_now(bv - cv, u):>6}", "{_now(None if cv is None else bv - cv, u):>6}"),
+    ("{sval-sig[6]:>+9.1f}", "{'n/r' if sig[6] is None else format(sval - sig[6], '+.1f'):>9}")]
 
 
 def fiscal_year_end(n):
@@ -114,7 +140,7 @@ def check_print(p):
     assert p["eps_q_prior"] != 0, (p["quarter"], "a year-ago EPS of zero needs its encoding first")
     m, m0 = r["pretax_m"] / r["rev_m"] * 100, r["pretax_prior_m"] / r["rev_prior_m"] * 100
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), "prod_pct": pct(r["prod_prior_mboed"], r["prod_mboed"]),
-            "pps_pct": pct(r["pps_prior_mbd"], r["pps_mbd"]), "pretax_margin": round(m + 0.0, 2),
+            "pps_pct": pct(r["pps_prior_mbd"], r["pps_mbd"]) if r["pps_mbd"] is not None else None, "pretax_margin": round(m + 0.0, 2),
             "pretax_margin_prior": round(m0 + 0.0, 2), "margin_bp": round((m - m0) * 100 + 0.0, 1), "eps_pct": g(p["eps_q_prior"], p["eps_q"])}
     for k, v in want.items():
         assert p[k] == v, (p["quarter"], k, p[k], v)
@@ -122,6 +148,9 @@ def check_print(p):
     if a:
         assert p["q"] == 4 and a["fy"] == p["fy"], (p["quarter"], "full-year actuals belong to a Q4 print")
         assert a["eps"] > 0 or a.get("eps_excluded"), (p["quarter"], "a year without positive EPS is excluded")
+    a = p.get("fy_restated")              # an earlier full year restated in a quarterly release, ahead of any annual filing
+    if a:
+        assert p["q"] != 4 and a["fy"] < p["fy"] and a["eps"] > 0, (p["quarter"], "a restated year precedes the print's own")
 
 
 def on_basis(facts, as_of):
@@ -145,6 +174,7 @@ def on_basis(facts, as_of):
     for p in public(f["prints"]):
         r = k(p["published"])
         if r != 1:
+            assert not p.get("fy_restated"), (p["quarter"], "a restated year before a split needs its encoding first")
             p["eps_q"], p["eps_q_prior"], p["diluted_shares_m"] = p["eps_q"] / r, p["eps_q_prior"] / r, p["diluted_shares_m"] * r
             p["eps_note"] += f" as published, before {of}"
             if p.get("fy_actual"):
@@ -162,12 +192,17 @@ def build(as_of, facts, raw, spx, engine, out):
     yahoo = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
              for v in chart.get("events", {}).get("splits", {}).values()}
     assert yahoo == YAHOO_FACTORS, (as_of, "Yahoo's factors differ from the encoded ones", yahoo)
+    dists = [x for x in facts.get("distributions", []) if x["published"] <= as_of and x["effective"] <= as_of]
     public_splits = {s["effective"]: float(s["ratio"]) for s in facts["splits"] if s["published"] <= as_of and s["effective"] <= as_of}
+    public_splits.update({x["effective"]: x["yahoo_factor"] for x in dists})
     if public_splits != {d: x for d, x in yahoo.items() if d <= as_of}:     # a date on or after a factor needs its record (on_basis)
-        sys.exit(f"{as_of}: Yahoo's factors and the split records in effect differ: {public_splits}")
+        sys.exit(f"{as_of}: Yahoo's factors and the split and distribution records in effect differ: {public_splits}")
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the later factors: the price as traded
-    assert not [x for x in facts.get("distributions", []) if x["published"] <= as_of], (as_of, "no distribution encoding")
+    # the Phillips 66 spin-off is not a split: Yahoo books it as one on 2012-05-01, so from that date its factor is undone for the days
+    # before it and every price stays as traded (the SO, OKE, HON, WMB and ABT 'distributions' rule; the drop stays in the series)
+    for x in dists:
+        px = {d: (tuple(v * x["yahoo_factor"] for v in hlc) if d < x["effective"] else hlc) for d, hlc in px.items()}
     for v in facts["history_vintages"]:
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
@@ -185,9 +220,12 @@ def build(as_of, facts, raw, spx, engine, out):
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     # a Q4 print's full-year actuals extend the annual history from its release until the 10-K vintage (the NEE and LYB
     # encoding); a year without positive EPS enters as an excluded year
-    for p in [p for p in facts["prints"] if p["published"] <= as_of and p.get("fy_actual")]:
-        a = p["fy_actual"]
-        if a["fy"] <= max(reported(h)):               # the 10-K vintage, once out, wins; a year older than its ten stays out
+    for p in [p for p in facts["prints"] if p["published"] <= as_of and (p.get("fy_actual") or p.get("fy_restated"))]:
+        a = p.get("fy_actual") or p["fy_restated"]
+        if p.get("fy_restated"):                      # the history's last year restated in a later release, until an annual filing restates it
+            if a["fy"] != max(reported(h)) or p["published"] <= h["published"]:
+                continue
+        elif a["fy"] <= max(reported(h)):             # the 10-K vintage, once out, wins; a year older than its ten stays out
             continue
         y = str(a["fy"])
         h = copy.deepcopy(h)
@@ -198,12 +236,16 @@ def build(as_of, facts, raw, spx, engine, out):
         for yy, e in a.get("restates", {}).items():   # an earlier year on the company's new basis, first published in this release (XOM)
             assert yy in h["eps_normalized"], (p["quarter"], yy, "restates a year outside the history")
             h["eps_normalized"][yy] = e
+        for yy, e in a.get("restates_revenue", {}).items():
+            assert yy in h["revenue_usd_b"], (p["quarter"], yy, "restates a year outside the history")
+            h["revenue_usd_b"][yy] = e
+        h.update({k: a[k] for k in ("groups", "groups_basis", "business_line") if k in a})
         h["revenue_usd_b"][y], h["diluted_shares_m"][y] = a["revenue_usd_b"], a["diluted_shares_m"]
         h.update(fy_label=a["fy_label"], prev_fy_margin=a["margin"], prev_fy_margin_note=a["margin_note"], tax_rate=a["tax_rate"],
                  tax_note=a["tax_note"], prev_fy_sales_growth=a["sales_growth"], prev_fy_prod=a["prod"], prev_fy_prod_pct=a["prod_pct"],
                  prev_fy_pps=a["pps"], prev_fy_pps_pct=a["pps_pct"], franchise_source=f'{p["quarter"]} release', last_eps_basis=a["eps_basis"],
                  cash_b=a["cash_b"], fcf_b=a["fcf_b"], fcf_label=a["fy_label"], fcf_note=a["fcf_note"],
-                 normalization=f'{h["normalization"]}; FY{y[2:]} from {p["source"]} ({p["published"]}): {a["note"]}',
+                 normalization=f'{h["normalization"]}; FY{y[2:]} from {p["source"]} ({p["published"]}): {a["note"]}', year_source=p["published"],
                  sources=h["sources"] + [p["source"]])
         for k in [k for k in h["eps_normalized"] if int(k) <= a["fy"] - 10]:     # the ten fiscal years to the latest one
             del h["eps_normalized"][k]
@@ -241,6 +283,10 @@ def build(as_of, facts, raw, spx, engine, out):
     gap_text = " (" + "; ".join(f"FY{y % 100:02d} excluded: a loss" for y in between) + ")" if between else ""
     assert between == [], (as_of, "an excluded year needs its reason in the label")
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} ({h['last_eps_basis']}) stands" + gap_text
+    # a distribution the history's last full year still holds: price without the business, EPS with it (the ABT and HON reading)
+    held = [x for x in dists if h.get("year_source", h["published"]) < x["effective"]]
+    if held:
+        eps_label += f", {held[-1]['eps_note']}"
     # ── forward revenue growth: no revenue guide in any filing, so the latest quarter's revenue growth (the UNP rule) ──
     fwd = [latest["sales_pct"]] * 2
     fwd_label = f"{latest['quarter']} revenue growth (no revenue guide)"
@@ -254,11 +300,16 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text = (f"{fy_now} outlook ({g['doc']}, {g['published']}, display only): '{g['display']}' — {g['unused']}; BASE takes "
                       f"{latest['quarter']} revenue growth")
         guide_ids = [g["source"]]
-        cat3 = (f"(3) The {fy_now} outlook — production volumes, not revenue or EPS ({g['doc']}): oil, gas and product prices set revenue")
+        cat3 = (f"(3) The {fy_now} outlook — production volumes, not revenue or EPS ({g['doc']}): oil"
+                f"{' and gas' if dists else ', gas and product'} prices set revenue")
     else:
         guide_text = (f"{fy_now}: no outlook in scope; no filing public on AS_OF guides revenue, EPS or a margin (BASE takes {latest['quarter']} "
                       "revenue growth)")
         cat3 = f"(3) A {fy_now} outlook — none yet: ConocoPhillips guides production volumes, not revenue or EPS"
+    deals = [x for x in facts.get("deals", []) if x["published"] <= as_of]     # announced or completed separations and disposals: text only
+    if deals:
+        guide_text += f"; {deals[-1]['label']} {deals[-1]['text']}"
+        guide_ids.append(deals[-1]["source"])
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_margin"]
 
@@ -308,12 +359,22 @@ def build(as_of, facts, raw, spx, engine, out):
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
     key_tail = ("An integrated oil company's downturn shows up in oil, gas and\n"
                 "  refining margins first; the bear needs them to stop covering costs, taxes and capital spending.")
+    if dists:
+        key_tail = ("An oil and gas producer's downturn shows up in oil and gas\n"
+                    "  prices first; the bear needs them to stop covering costs, taxes and capital spending.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for an oil company first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for an oil company first", live)
     why = h["why"]
-    cat4 = (f"(4) Volumes — E&P production {latest['prod_pct']:+.1f}% and petroleum products sales {latest['pps_pct']:+.1f}% in {latest['quarter']} against "
-            f"revenue {latest['sales_pct']:+.1f}%: the gap is mostly price")
+    if dists and h["published"] < dists[-1]["effective"]:      # the vintage's own words are from before the separation
+        why += f"; {dists[-1]['why']}"
+    if len(live) > 1:                                # from CLOUD's 2012-10-30: every live theme with its registered scope (the NEM and FCX 2010-2013 reading)
+        assert h.get("cloud_words"), (as_of, "CLOUD's reading states what the vintage's filing says of cloud")
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += (f"; no live theme of the registry reaches an oil and gas producer ({scopes}: none names one, and {h['cloud_words']}), so the watch list is empty")
+    pps = latest["pps_pct"]
+    cat4 = (f"(4) Volumes — E&P production {latest['prod_pct']:+.1f}%" + (f" and petroleum products sales {pps:+.1f}%" if pps is not None else "") + f" in {latest['quarter']} against "
+            f"revenue {latest['sales_pct']:+.1f}%: the gap is " + ("price, mix and purchased volumes" if dists else "mostly price"))
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
@@ -324,14 +385,21 @@ def build(as_of, facts, raw, spx, engine, out):
                                                                                          "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
+    if dists:                                        # the words and formats of the engine without a refining business; the numbers' rules are the same
+        for a, b in ENGINE_AFTER + (ENGINE_NR if pps is None else []):
+            assert engine.count(a) == 1, (as_of, "an engine line to reword is gone", a)
+            engine = engine.replace(a, b)
+    assert pps is not None or dists, (latest["quarter"], "petroleum products sales n/r before the separation")
+    business = dists[-1]["business_line"] if dists else h["business_line"]
     company = h["company"]
     ids = (list(h["sources"]) + h.get("note_sources", []) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
-           + [dividend_src] + listing_ids + split_ids)
+           + [dividend_src] + listing_ids + split_ids + [x["source"] for x in dists])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, COP and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/COP/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
-                                f"distribution from {window[0]}"})
+                                f"distribution from {window[0]}" + "".join(f" (days before {x['effective']} as traded, with {x['of']})"
+                                                                           for x in dists if window[0] < x["effective"])})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 
@@ -344,12 +412,17 @@ def build(as_of, facts, raw, spx, engine, out):
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
     rev_text = (f"Revenue: {latest['rev_note']}; {latest['prod_note']}; {latest['pps_note']}; {latest['eps_note']}; diluted shares "
                 f"{latest['diluted_shares_m']:,.0f}M" + (f"; shown only: {latest['adj_note']}" if latest.get("adj_note") else ""))
+    gain_text = (f"Franchise: {h['fy_label']} E&P production {h['prev_fy_prod']:,.0f} thousand BOE a day ({h['prev_fy_prod_pct']:+.1f}%), petroleum products sales "
+                 f"{h['prev_fy_pps']:,.0f} thousand barrels a day ({h['prev_fy_pps_pct']:+.1f}%) ({h['franchise_source']}); {latest['quarter'].split()[0]} "
+                 f"{latest['raw']['prod_mboed']:,.0f} and {latest['raw']['pps_mbd']:,.0f} ({latest['prod_pct']:+.1f}% and {latest['pps_pct']:+.1f}% YoY)" if pps is not None else
+                 f"Franchise: {h['fy_label']} E&P production {h['prev_fy_prod']:,.0f} thousand BOE a day ({'no prior year on this basis' if h['prev_fy_prod_pct'] is None else format(h['prev_fy_prod_pct'], '+.1f') + '%'}) "
+                 f"({h['franchise_source']}); {latest['quarter'].split()[0]} {latest['raw']['prod_mboed']:,.0f} ({latest['prod_pct']:+.1f}% YoY); petroleum products sales no longer reported")
     R = repr
     head = f'''#!/usr/bin/env python3
 """
 COP Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
 ──────────────────────────────────────────────────────────────────────
-{company} ({exchange}: {listed})  ·  {h["business_line"]}
+{company} ({exchange}: {listed})  ·  {business}
 Generated by retro/build_cop.py from retro/facts/COP.json: the constants below are the facts public on
 AS_OF; the engine underneath derives every scenario input from them by frozen rules. Do not edit by hand.
 
@@ -422,7 +495,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} E&P production {h['prev_fy_prod']:,.0f} thousand BOE a day ({h['prev_fy_prod_pct']:+.1f}%), petroleum products sales {h['prev_fy_pps']:,.0f} thousand barrels a day ({h['prev_fy_pps_pct']:+.1f}%) ({h['franchise_source']}); {latest['quarter'].split()[0]} {latest['raw']['prod_mboed']:,.0f} and {latest['raw']['pps_mbd']:,.0f} ({latest['prod_pct']:+.1f}% and {latest['pps_pct']:+.1f}% YoY)")}
+SHARE_GAIN_TEXT = {R(gain_text)}
 BALANCE_TEXT    = {R(f"Cash and cash equivalents ${latest['cash_b']:.3f}B, {latest['debt_note']} ({latest['quarter']}), {h['fcf_label']} free cash flow ${h['fcf_b']:.3f}B ({h['fcf_note']}), dividend ${dividend:.2f} a year")}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(div["capital"])}

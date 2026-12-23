@@ -1,4 +1,6 @@
-# COP 2008-2009: findings (HINDSIGHT)
+# COP 2008-2013: findings (HINDSIGHT)
+
+*2008-2009 first; 2010-2013 is the last section.*
 
 **Everything here uses prices from after the as-of dates.** These are labels and hypotheses. They are never inputs to a fact sheet, a
 builder, a threshold or another ticker's models, and nothing in the COP build was changed after they were computed (2026-12-23). Tables:
@@ -47,3 +49,49 @@ Prices were first below the floor on 2008-10-10. The two groups are almost the s
    so the tier never moved.
 4. **The adjusted anchor did not hurt in 2009.** The price was read on 2008's $10.66 while quarters earned $0.56 to $1.00; the recovery of 2010-2011
    made that look right. A slower recovery would have left the same CHEAP calls wrong.
+
+---
+
+# 2010-2013
+
+Computed on 2026-12-23, after the 209 models, the README part and the firewall result were committed and pushed. Nothing was changed after them. Tables:
+`retro/generators/cop/findings_tables.py 2010,2011,2012,2013`. The Phillips 66 distribution counts as value kept in the returns that cross 2012-05-01.
+
+| Group | Dates | Median 2-yr return | Range | Cleared 15%/yr | Beat SPY | Median return to the average price of months 12-24 | Call held |
+|---|---|---|---|---|---|---|---|
+| all | 209 | +31.6% | -26.0% to +69.9% | 101 | 87 | +20.4% | 71 |
+| 2010 | 52 | +43.9% | +18.6% to +68.5% | 42 | 52 | +30.2% | 3 |
+| 2011 | 52 | +23.6% | +1.0% to +58.6% | 22 | 11 | +6.8% | 39 |
+| 2012 | 52 | +39.7% | +17.9% to +69.9% | 36 | 24 | +28.6% | 28 |
+| 2013 | 53 | +6.2% | -26.0% to +32.4% | 1 | 0 | +12.6% | 1 |
+| CHEAP | 59 | +17.5% | -25.9% to +69.9% | 17 | 15 | +24.8% | 17 |
+| FAIR | 31 | +28.5% | -26.0% to +58.6% | 15 | 7 | +17.4% | 18 |
+| RICH | 119 | +35.8% | +1.0% to +68.5% | 69 | 65 | +20.0% | 36 |
+
+**The class pointed the wrong way: RICH dates returned more than CHEAP ones.** Over three years 70 of 209 cleared the hurdle and 67 beat SPY.
+The largest drawdown within two years was -51.4% (2013-08-30), the smallest -14.6%.
+
+By stretch of the accounts:
+
+| Dates | Class | Median 2-yr return | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|
+| 2010-01-08 to 01-22 (3) | CHEAP on 2008's $10.66 | +45.4% | 3 | 3 |
+| 2010-01-28 to 2011-01-21 (52) | RICH on 2009's $3.58 | +42.2% | 39 | 52 |
+| 2011-01-27 to 2012-01-20 (52) | RICH 39, FAIR 13 | +27.5% | 25 | 8 |
+| 2012-01-26 to 04-27 (14) | RICH 9, FAIR 5 | +28.5% | 4 | 2 |
+| 2012-05-04 to 07-20 (12) | CHEAP, price without refining over EPS with it | +62.9% | 12 | 12 |
+| 2012-07-26 to 11-30 (19) | RICH once 2011 is restated | +44.2% | 16 | 10 |
+| 2012-12-07 to 2013-01-25 (8) | CHEAP once the window starts in 2009 | +24.5% | 1 | 0 |
+| 2013-02-01 to 12-31 (49) | CHEAP 36, FAIR 13 | -5.8% | 1 | 0 |
+
+## Hypotheses, to be tested on other tickers and periods, never fitted here
+
+1. **A trough year's EPS makes an oil company look dear just when it is not.** All 52 dates on 2009's $3.58 were RICH and all 52 beat SPY. With the 2008 calls (cheap on record
+   earnings, then a loss) this is the same error twice, in both directions: the last full year's EPS is a poor anchor for a cyclical.
+2. **A window that mixes prices with the spun-off business and EPS without it flatters what comes after.** 36 of 2013's 49 dates on $5.37 read CHEAP, one cleared the hurdle and none beat SPY.
+   The encoding decided before outcomes stands; this is one stock before one oil-price fall, so it is no evidence for changing it.
+3. **The 12 best dates rested on a mismatch, not an insight.** The CHEAP calls of May to July 2012 divided a price without refining by an EPS with it. They worked because the share was at its low
+   after the spin-off (May 2012), which the model did not know.
+4. **A class that turns when the accounts change is not a call.** RICH, CHEAP, RICH and CHEAP followed one another between April and December 2012 while the price stayed between $51 and $61 after the spin-off.
+
+The four years are one recovery, one spin-off and the start of one oil-price fall: a handful of episodes, not 209 independent observations.

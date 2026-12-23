@@ -4815,6 +4815,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   updates are display only, and BASE takes the quarter's revenue growth. Signals: E&P production, petroleum products sales, revenue, EPS,
   pre-tax margin. DURABLE. CHEAP on 103 dates, FAIR on 2. A window from 2003 would move 20 classes, GAAP EPS 15.
   The outcomes and FINDINGS.md are hindsight only.
+  **2010-2013** (209 dates, `gen_cop_2010.py`; README "COP 2010-2013"): the Phillips 66 spin-off (2012-05-01) is a `distributions` record, prices as traded.
+  EPS leaves refining only when restated: 2011 from 2012-07-25 ($5.33), 2009-2011 from the 8-K of 2012-12-03; 2008 is then a loss, so history and window start
+  with 2009. 12 dates price without refining over EPS with it (all CHEAP); on 76 the window still pairs prices with refining and EPS without (48 classes on one
+  footing). Petroleum products sales n/r from Q2 2012; production from continuing operations from Q4 2012. CLOUD out of scope. RICH 119, CHEAP 59, FAIR 31.
+  Next: the Q4 2013 print and the FY2013 10-K; themes from 2015. `build_cop.py` rewords the engine after the spin-off (ENGINE_AFTER, ENGINE_NR), not the template.
 <!-- COP notes end -->
 <!-- SLB notes start -->
   SLB (Schlumberger Limited, NYSE: SLB, CIK 87347), the hundred-and-twenty-second ticker, sits in `staging/retrospective/SLB` (2008-01-04 to 2009-12-31, 105 dates, none refused),
