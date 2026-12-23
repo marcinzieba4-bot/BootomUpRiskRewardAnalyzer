@@ -3474,6 +3474,42 @@
     "note": "an Intel processor code name (INTC 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the 8-K 0000050863-12-000113; not read beyond the search result; no model of any ticker dated before it contains it"
    },
    {
+    "term": "REDcard Rewards",
+    "first_seen": "2010-08-27",
+    "approx": true,
+    "note": "the 5% card discount (TGT 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 27419 (from 2001): the 10-Q 0001104659-10-046222; not read beyond the search result"
+   },
+   {
+    "term": "Zellers",
+    "first_seen": "2011-01-13",
+    "approx": true,
+    "note": "the Canadian store leases (TGT 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 27419 (from 2001): the 8-K 0001104659-11-001371; not read beyond the search result"
+   },
+   {
+    "term": "CityTarget",
+    "first_seen": "2012-02-23",
+    "approx": true,
+    "note": "the urban store format (TGT 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 27419 (from 2001): the 8-K 0001104659-12-011928; not read beyond the search result"
+   },
+   {
+    "term": "Shipt",
+    "first_seen": "2018-03-14",
+    "approx": true,
+    "note": "the same-day delivery company (TGT 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 27419 (from 2001): the 10-K 0000027419-18-000010; not read beyond the search result"
+   },
+   {
+    "term": "Target Circle",
+    "first_seen": "2020-03-11",
+    "approx": true,
+    "note": "the loyalty program (TGT 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 27419 (from 2001): the 10-K 0000027419-20-000008; not read beyond the search result"
+   },
+   {
+    "term": "Good & Gather",
+    "first_seen": "2020-03-11",
+    "approx": true,
+    "note": "the food brand (TGT 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 27419 (from 2001): the 10-K 0000027419-20-000008; not read beyond the search result"
+   },
+   {
     "term": "Xeon Phi",
     "first_seen": "2013-02-19",
     "approx": true,

@@ -1077,6 +1077,13 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <KHC plant>
          # </KHC plant>
          # <TGT plant>
+         "TGT": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0, comps_pct=-60.0,
+                     comps_note="PLANTED", gross_margin=1.0, gross_margin_bp=-999.0, op_margin=-50.0, op_margin_bp=-999.0,
+                     inventory_pct=99.0, inventory_gap_pp=99.0, eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED", diluted_shares_m=1.0,
+                     cash_b=99.0, next_print="PLANTED", cash_return_text="PLANTED", period_end="PLANTED", segments=[["PLANTED", 0.01, -99.0]],
+                     op_margin_note="PLANTED", growth_note="PLANTED", growth_quote="PLANTED", rows=["PLANTED"], quotes=["PLANTED"],
+                     raw=dict(rev_m=2, rev_prior_m=99, sales_m=1, sales_prior_m=98, card_m=1, card_prior_m=1, cogs_m=1, cogs_prior_m=1,
+                              ebit_m=-9, ebit_prior_m=98, inv_m=99, inv_prior_m=1, diluted_shares_m=1.0, company_growth_pct=-60.0)),
          # </TGT plant>
          # <MO plant>
          # </MO plant>
@@ -1360,6 +1367,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <KHC guide plant>
                # </KHC guide plant>
                # <TGT guide plant>
+               "TGT": dict(eps_guide_note="PLANTED", rev_guide_note="PLANTED", fy_words="PLANTED", rev_words="PLANTED", quotes=["PLANTED"]),
                # </TGT guide plant>
                # <MO guide plant>
                # </MO guide plant>
@@ -6951,6 +6959,27 @@ try:
     # <KHC firewall block>
     # </KHC firewall block>
     # <TGT firewall block>
+    if TICKER == "TGT":    # absurd full-year actuals on the planted print and on later Q4 prints for the years after the history public before
+                           # CUTOFF; a later vintage whose every text and figure the models quote is planted; a later guide for the cutoff's
+                           # fiscal years; a later split (TGT 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        rep_y = {int(y) for y in v0["eps_normalized"]} | {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
+        fya = {"fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED",
+               "op_margin": -50.0, "op_margin_note": "PLANTED", "gross_margin": 1.0, "sales_growth": -60.0, "comps_pct": -60.0, "stores": "PLANTED",
+               "tax_rate": 0.99, "tax_note": "PLANTED", "net_interest_b": 99.0, "fcf_b": 99.0, "fcf_note": "PLANTED"}
+        last["fy_actual"] = {"fy": 2099, **fya}
+        for y in (max(rep_y) + 1, max(rep_y) + 2):
+            q4 = copy.deepcopy(last)
+            q4.update(quarter=f"Q4 FY{y % 100:02d}", fy=y, q=4, fy_actual={"fy": y, **fya})
+            f["prints"].append(q4)
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.1, 0.2],
+                                "rev_guide": [-40, -30], **GUIDE_PLANT})
+        v.update(business_line="PLANTED", normalization="PLANTED", margin_signal_name="PLANTED", pe_window_start="2099-01-01", prev_fy_op_margin=-50.0,
+                 prev_fy_op_margin_note="PLANTED", prev_fy_gross_margin=1.0, prev_fy_sales_growth=-60.0, prev_fy_comps=-60.0, prev_fy_stores="PLANTED",
+                 tax_rate=0.99, tax_note="PLANTED", net_interest_b=99.0, net_interest_note="PLANTED", cash_b=99.0, fcf_b=99.0, fcf_note="PLANTED",
+                 dividend_annual=99.0, dividend_note="PLANTED", cash_return_text="PLANTED", capital_quote="PLANTED", groups=[["PLANTED", 1, -99]],
+                 groups_basis="PLANTED", exchange="PLANTED", revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01},
+                 diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
     # </TGT firewall block>
     # <MO firewall block>
     # </MO firewall block>
