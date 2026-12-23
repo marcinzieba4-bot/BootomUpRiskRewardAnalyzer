@@ -5363,6 +5363,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   margin, revenue, operating expense gap, operating margin. The updates' tables are images, transcribed and asserted against the 10-Qs and 10-K.
   DURABLE; EV on the watch list as beneficiary; bitcoin text only. RICH 18, FAIR 25, CHEAP 6, at 908x to 1,910x earnings: read the
   README's caution. Extend with `gen_tsla_2226.py`; the builder stops at the next split until it is encoded (retro/README.md, "TSLA").
+  2022-2026 (`gen_tsla_2226.py`): 259 dates, none refused. The three-for-one split of 2022-08-25 is on on_basis(). GAAP EPS in every year: FY2023's
+  $5,927M tax benefit is under the year's income without it, so it stays (33 classes if excluded). No guide in numbers; vehicle counts have no field.
+  Tables are images to Q1 2023, text after. GENAI joins EV on the watch list (autonomy is Tesla's own product). CHEAP 148, FAIR 17, RICH 94; BUY 209:
+  the tiers rest on an uncapped EPS CAGR from FY2020's $0.21 (42 classes, 87 tiers without it), so read them with care. Last date RICH / WATCHLIST.
 <!-- TSLA notes end -->
 <!-- HD notes start -->
   HD (The Home Depot, Inc., NYSE: HD, CIK 354950), the hundred-and-forty-second ticker, sits in `staging/retrospective/HD` (2008-01-04 to 2009-12-31, 105 dates,

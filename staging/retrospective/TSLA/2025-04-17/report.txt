@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  TSLA  ·  Tesla, Inc.  ·  $241.37  ·  RETROSPECTIVE as of 2025-04-17
+  Signal: ◉ BUY   Ratio B: 0.25x   Adj gap: +0.30  [MODESTLY UNDERVALUED]
+  Point-in-time: 7 sources, latest published 2025-04-17; latest print Q4 2024 (2025-01-30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenues, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2025E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Automotive                $  78.688  $78.688  $138.495    +0.000    +59.807
+    -6.5% revenues in FY2024
+  Energy generation and st  $  10.298  $10.298  $18.125    +0.000    +7.827
+    +67.1% revenues in FY2024
+  Services and other        $  10.755  $10.755  $18.930    +0.000    +8.175
+    +26.6% revenues in FY2024
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  99.741  $99.741  $175.550    +0.000    +75.809
+  FY2025E = FY2024 $97.690B × (1 + 2.1%: no FY25 revenue guide in numbers, Q4 2024 revenue as reported, applied to the year); split pro rata to FY2024 revenues (the 10-K's statement of operations)
+  Q4 2024 (2025-01-30): revenue $25.707B +2.1%; vehicle deliveries +2.3%;
+  automotive gross margin 16.6% (-224.4bp); operating margin 6.16% (-204.3bp); EPS $0.66 vs $2.27
+  Activity: 495,570 vehicles delivered vs 484,507, 459,445 produced; on the average selling price the update lists 'reduced S3XY vehicle average selling price (ASP)'; automotive revenue $19,798M vs $21,563M (regulatory credits $692M vs $433M), energy $3,061M vs $1,438M, services and other $2,848M vs $2,166M; operating income $1,583M vs $2,064M; EPS GAAP, diluted (the company's non-GAAP $0.73 adds back stock-based compensation, display only); since the update: Q1 2025 deliveries 336,681, production 362,615 (TS119, 2025-04-02; the company's early count of the quarter; display only until the update)
+  FY25: no revenue, EPS or margin guide in numbers (BASE takes Q4 2024 revenue growth as reported). Outlook: 'With the advancements in vehicle autonomy and the introduction of new products, we expect the vehicle business to return to growth in 2025.' (TS117, 2025-01-30: words on vehicle volume, no number: no field); 'over time, we expect our hardware-related profits to be accompanied by an acceleration of AI, software and fleet-based profits' (TS117: words only: no field); 'we currently expect our capital expenditures to exceed $11.00 billion in 2025 and in each of the following two fiscal years' (TS118: capital spending is a component: display only)
+
+  FY2025E EPS check:  $99.741B × 9.2% pre-tax × (1−20.4%) ÷ 3.517B  =  $2.08  (FY2025E: no EPS guide, FY24's GAAP $2.04 stands)
+  FY2027E BEAR check: $99.741B × 9.2% ÷ 3.647B  =  $2.00  (scenario $0.46)
+  FY2027E BULL check: $175.550B × 9.6% ÷ 3.647B  =  $3.68  (scenario $6.36)
+  Every 1pp of pre-tax margin ≈ $0.23 EPS ≈ $25/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Vehicle deliveries growth          +20.0%   ≥35.0%   ≥50.0%  ≥753.0%     +2.3%  ⚠ BEAR  █░░░
+  Automotive gross margin change    -3790.0bp  ≥-1860.0bp  ≥60.0bp  ≥1910.0bp  -224.4bp  ◦ BASE  ██░░
+  Revenue growth                     -41.0%   ≥15.0%   ≥71.0%  ≥387.0%     +2.1%  ⚠ BEAR  █░░░
+  Opex growth less revenue          +114.0pp  ≤48.0pp  ≤-19.0pp  ≤-365.0pp    +7.2pp  ◦ BASE  ██░░
+  Operating margin change           -2840.0bp  ≥-1190.0bp  ≥460.0bp  ≥9240.0bp  -204.3bp  ◦ BASE  ██░░
+  EV shift: adoption less new rivals   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   1.36 / 4.00  (back-solved from $241 + 15% hurdle)
+  SCA adjustment:    +0.01  ·  EPP-distance adj +0.00  →  Adj composite 1.66  →  Gap +0.30  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY2024 revenue +0.9%; Q4 deliveries +2.3%, automotive gross margin 16.6%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 118.3x FY25E vs a 111.8x 5.3-yr median (53rd percentile of its own range)  (-0.05 × 25%  =  -0.013)
+    -  Growth vs own history: no FY25 revenue guide in numbers, Q4 2024 revenue as reported +2.1% vs a 35.1% 4-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and investments $36.6B (Q4 2024 update); digital assets (FY2024 10-K): 'remeasurement of our bitcoin digital assets to fair value in 2024', no dividend; share issues and awards reach BASE only through the diluted share count (their net change over FY20-FY24)  (+0.30 × 15%  =  +0.045)
+    +  EV adoption: battery-electric vehicles are Tesla's own product  (+0.20 × 10%  =  +0.020)
+    -  EV rivals (FY2024 10-K): established and new manufacturers enter the same market  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Vehicle deliveries growth            +2.3%    +20.0%  +17.7%  Demand or capacity stops the growth
+  Automotive gross margin change    -224.4bp  -3790.0bp  -3565.6bp  Price cuts and new plants outrun costs
+  Revenue growth                       +2.1%    -41.0%  -43.1%  Lower prices offset the added vehicles
+  Opex growth less revenue            +7.2pp  +114.0pp  +106.8pp  R&D and SG&A grow ahead of revenue
+  Operating margin change           -204.3bp  -2840.0bp  -2635.7bp  Losses return as plants ramp
+  EV shift: adoption less new rivals    +2.0/4    +1.0/4  -1.0/4  Rivals' electric vehicles take the gr…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$255  (model)  /  $23 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: revenue growth went from +7.8% (Q3 2024) to +2.1% (Q4 2024);
+  the bear case needs vehicle deliveries (+2.3% now) and the automotive
+  gross margin (-224bp now) to give way as well. Deliveries move with plant ramps
+  and model changeovers: one quarter's count is not a trend.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.04  (FY2025E: no EPS guide, FY24's GAAP $2.04 stands)
+  Min viable P/E at panic:          89x  [median of calendar-year P/E lows: 2020 114.7x, 2021 115.1x, 2022 30.1x, 2023 25.1x, 2024 69.6x, 2025 108.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $182/share
+  Current $241 vs Updated EPP $182:  +33%  moderate distance to floor
+  Bear $23 vs Updated EPP $182:  -87%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Vehicle deliveries growth                   35.0      +32.7   BASE floor (vs +2 now)
+  Automotive gross margin change           -1860.0    -1635.6   BASE floor (vs -224 now)
+  Revenue growth                              15.0      +12.9   BASE floor (vs +2 now)
+  Opex growth less revenue                    48.0      +40.8   BASE floor (vs +7 now)
+  Operating margin change                  -1190.0     -985.7   BASE floor (vs -204 now)
+  EV shift: adoption less new rivals             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.04 × (1+0.0%)² = $2.04
+  At 111x P/E (conservative):  $226/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $226  (▼15 from $241)
+  Conservative total return:  -6% over 2yr  = -3%/yr
+
+  At 118.3x the multiple is already near its 111x median, so the conservative
+  case is a growth question: breakeven at 111x needs FY2027E EPS of $2.17,
+  i.e. 3.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $138.80  –  $488.54  (at 29th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   72% annualized
+  Beta vs broad market: 2.43
+  1-sigma range (1yr):  $67  –  $416  ($241 ± 72%)
+  2-sigma range (1yr):  $-108  –  $590
+  ────────────────────────────────────────────────────────────
+  Bear $23 requires:  ~1.3σ price move  (within normal vol range)
+  An electric vehicle maker with a 2.4 beta: the stock is +70% off its April
+  low while revenue growth went from +7.8% (Q3 2024) to +2.1% (Q4 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.46  49.8x  $     23    40.7%     64.3%   -23.6pp  EPS -52.6%/yr (worst year FY20-FY24, capped at 0%); P/E to its 10th pct
+  BASE        2.05  111.8x  $    229    44.2%     26.6%   +17.6pp  EPS +0.3%/yr (Q4 revenue + margin + buyback); P/E at its 5.3-yr median
+  BULL        6.36  173.8x  $  1,105    12.7%      7.6%    +5.1pp  EPS +76.5%/yr (FY20-FY24 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      35.17  317.7x  $ 11,174     2.4%      1.4%    +1.0pp  EPS +315.2%/yr (best 2-yr run FY20-FY24, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $518  /  Market EV: $321  /  Current: $241
+  Conservative EV (2yr, ④): $226 + $0.00 divs = $226 total value
+  Downside (→ Bear $23): 90.5%   Upside (→ Bull $1105): 357.8%   Ratio B 0.25x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $241 the market needs $319 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.36 against a model
+  read of 1.66: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.25x     +33%    +0.30  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.12x     +33%    +0.44  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.47x     +33%    -0.03  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.24x     +33%    +0.32  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.26x     +33%    +0.29  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.25x     +33%    +0.60  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.25x     +29%    +0.30  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.25x     +33%    +0.35  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q1 2025 update — the next read on deliveries (+2.3% now) and revenue (+2.1% now)
+  (2) Automotive gross margin — -224.4bp in Q4 2024: vehicle prices and regulatory credits against unit costs
+  (3) The FY25 outlook — 'With the advancements in vehicle autonomy and the introduction of new products, we expect the vehicle business to return to growth in 2025.' (TS117)
+  (4) Regulatory credits — $692M of Q4 2024 automotive revenue ($433M a year earlier), inside the automotive gross margin as published
+  (5) Capital return at 118x — no dividend and no buyback: management's own read of the multiple
+  ◉ BUY  |  EPP floor $182  |  ADD below ~$195  |  TRIM above $1,105
+════════════════════════════════════════════════════════════════════════
+

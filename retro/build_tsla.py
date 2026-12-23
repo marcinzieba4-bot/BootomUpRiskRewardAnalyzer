@@ -34,6 +34,12 @@ EPS is GAAP diluted EPS. Tesla guides no EPS, revenue or margin in numbers (a mu
 capital spending), so the last full year's EPS stands and BASE is the latest quarter's revenue growth plus the net buyback (none: one
 share count). No dividend. Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings update, where
 it is the first trading day after its 'published' date (dates the gate refuses in 2008-2020 are each ISO week's last trading day).
+
+(2022-2026) python3 retro/build_tsla.py --weekly 2022-01-03 2026-12-18    # 259 built, none refused
+The three-for-one split effective 2022-08-25 is the second `splits` record: from that day on_basis() puts every per-share fact published before it
+on the new basis (the NFLX pattern). A Q4 update's year joins the history until its 10-K. FY2023's tax benefit is tested against net income, where
+it is booked (`net_m`). GENAI (from 2022-11-30) is read on the 10-Ks' words: autonomy is Tesla's own product, so it joins EV on the watch list
+(label only, no factor); GLP1 (from 2023-08-08) names no maker of vehicles.
 """
 import argparse
 import datetime as dt
@@ -53,14 +59,16 @@ FACTS = os.path.join(HERE, "facts", "TSLA.json")
 ENGINE = os.path.join(HERE, "templates", "tsla_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "TSLA")
 SYMBOL = "TSLA"
-GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31")]
+GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"),
+               ("2022-01-03", "2026-12-18")]
 MODEL_FROM = "2021-01-01"   # from here the weekly dates are the builder's (the earnings-week rule); no earlier date can pass
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"deliveries": (20, 35, 50, 753), "auto_gm": (-3790, -1860, 60, 1910), "revenue": (-41, 15, 71, 387),
                      "opex_gap": (114, 48, -19, -365), "op_margin": (-2840, -1190, 460, 9240)}
 RULE_T_KEYS = {"deliveries": (1, False), "auto_gm": (10, False), "revenue": (1, False), "opex_gap": (1, True), "op_margin": (10, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "deliveries_pct", "auto_gm",
-              "auto_gm_bp", "opex_gap_pp", "op_margin", "op_margin_bp", "asp_quote", "revenue_quote", "next_print", "prior_quarter", "fy_actual"}
+              "auto_gm_bp", "opex_gap_pp", "op_margin", "op_margin_bp", "asp_quote", "revenue_quote", "next_print", "prior_quarter", "fy_actual",
+              "asp_text", "non_gaap_text", "cash_label", "quarter_note"}
 
 
 def trading_days(symbol):
@@ -214,9 +222,36 @@ def check_print(p):
     a = p.get("fy_actual")
     if a:
         t = a["one_off_test"]
-        ch, be, pti = t["listed_charges_m"], t["listed_benefits_m"], t["pretax_m"]
+        ch, be, pti = t["listed_charges_m"], t["listed_benefits_m"], t.get("net_m", t["pretax_m"])     # method r2's test is on net income
         assert t["loss"] == (a["eps_gaap"] <= 0) and t["distorted"] == ((ch > pti if ch >= be else be > pti - be) and not t["loss"]), p["quarter"]
         assert t["kept"] and not t["loss"] and not t["distorted"], (p["quarter"], "a loss or distorted latest year needs its encoding (the MRNA pattern)")
+
+
+def on_basis(facts, as_of):
+    """The fact sheet with every per-share fact on the AS_OF share basis (the NFLX helper): a split after the five-for-one one, effective on or
+    before AS_OF, divides the per-share values the filings published before it and multiplies their share counts. A figure's basis is its filing's
+    date; every history year of a vintage is on that 10-K's own basis (the generator checks it). Without such a split the sheet is returned as is."""
+    splits = [s for s in facts["splits"] if "2020-08-31" < s["effective"] <= as_of and s["published"] <= as_of]
+    if not splits:
+        return facts
+    f = {**facts, "history_vintages": [dict(v) for v in facts["history_vintages"]],      # what changes below is replaced, never changed in place
+         "prints": [{**p, **({"fy_actual": dict(p["fy_actual"])} if p.get("fy_actual") else {})} for p in facts["prints"]]}
+    k = lambda pub: math.prod(s["ratio"] for s in splits if pub < s["effective"])
+    for v in f["history_vintages"]:
+        r = k(v["published"])
+        if r != 1 and "words" in v and v["eps_normalized"]:
+            v["eps_normalized"] = {y: round(x / r, 4) for y, x in v["eps_normalized"].items()}
+            v["diluted_shares_m"] = {y: x * r for y, x in v["diluted_shares_m"].items()}
+            v["normalization"] += "".join(f"; per share \u00f7{s['ratio']} for the {s['label']} split effective {s['effective']} ({s['source']})"
+                                          for s in splits if v["published"] < s["effective"])
+    for p in f["prints"]:
+        r = k(p["published"])
+        if r != 1:
+            p["raw"] = {**p["raw"], **{x: round(p["raw"][x] / r, 4) for x in ("eps_q", "eps_q_prior", "eps_non_gaap")}, "dil_sh_m": p["raw"]["dil_sh_m"] * r}
+            if p.get("fy_actual"):
+                a = p["fy_actual"]
+                a["eps_gaap"], a["diluted_shares_m"] = round(a["eps_gaap"] / r, 4), a["diluted_shares_m"] * r
+    return f
 
 
 def history(as_of, facts):
@@ -245,7 +280,10 @@ def history(as_of, facts):
             h["groups"] = [[n, round(v / 1000, 3), round(round((v / v0 - 1) * 100, 2), 1)] for n, v, v0 in a["groups_m"]]
             h["groups_basis"] = f"FY{y} revenues (the {p['quarter']} update's lines)"
             h["fy_label"] = f"FY{y}"
-            h["normalization"] = f"GAAP diluted EPS of FY{y}, the first year with income; the years before it are losses per share (a loss has no P/E)"
+            if len(h["eps_normalized"]) == 1:
+                h["normalization"] = f"GAAP diluted EPS of FY{y}, the first year with income; the years before it are losses per share (a loss has no P/E)"
+            else:
+                h["normalization"] += f"; FY{y} is GAAP too" + (f": {a['normalization_note']}" if a.get("normalization_note") else "")
             h["extended"] += f", FY{y} from {p['source']} ({p['published']})"
     return h, public, prints
 
@@ -258,8 +296,9 @@ def build(as_of, facts, raw, spx, engine, out):
     yahoo = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat()
              for v in chart.get("events", {}).get("splits", {}).values()}
     encoded = {s["effective"] for s in facts["splits"] if s["published"] <= as_of}
-    if {d for d in yahoo if d <= as_of} - encoded or any(s["effective"] > "2020-08-31" and s["effective"] <= as_of for s in facts["splits"]):
+    if {d for d in yahoo if d <= as_of} - encoded:
         sys.exit(f"{as_of}: a split effective on or before AS_OF is not encoded (prints and history on the AS_OF share basis); encode it first")
+    facts = on_basis(facts, as_of)
     first_day = facts["series_start"]
     assert min(raw) == first_day
     fx = retro_tool.split_factor(chart, as_of)          # the splits after AS_OF: every price on the AS_OF share basis
@@ -333,21 +372,30 @@ def build(as_of, facts, raw, spx, engine, out):
            "kind is DURABLE (label only)")
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     live_k = [k for _, k, _ in live]
-    assert set(live_k) == {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}, \
+    genai, glp1 = "GENAI" in live_k, "GLP1" in live_k
+    assert set(live_k) - {"GENAI", "GLP1"} == {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}, \
         (as_of, "a live theme the Tesla 10-Ks were not read for", live_k)
     why += ("; EV is live and scoped to '" + dict((k, sc) for _, k, sc in live)["EV"] + "': Tesla sells the battery-electric vehicles, so it is on the side that displaces, and EV "
             "stays on the watch list, never the disrupted franchise")
     why += ("; ENERGY_TRANSITION is scoped to reserves and refining, which Tesla does not own (it sells solar and storage)")
-    why += (f"; CRYPTO is scoped to payments networks, banks and exchanges: the {wl} 10-K holds bitcoin as a treasury asset ('{w['crypto']}'), which is "
+    why += (f"; CRYPTO is scoped to payments networks, banks and exchanges: the {wl} 10-K holds {w.get('crypto_what', 'bitcoin')} as a treasury asset ('{w['crypto']}'), which is "
             "not a payments business at risk (text only)" if "crypto" in w else
             f"; CRYPTO is scoped to payments networks, banks and exchanges, and the {wl} 10-K names no digital asset")
-    why += "; OFFSHORE, CLOUD, ECOMMERCE and STREAMING name no maker of vehicles"
+    why += "; OFFSHORE, CLOUD, ECOMMERCE" + (", STREAMING and GLP1" if glp1 else " and STREAMING") + " name no maker of vehicles"
+    if genai:
+        why += (f"; GENAI is scoped to software, services, information and mobility: autonomous driving is Tesla's own development ('{w['ai']}'), so it is on the side that would "
+                "displace, and GENAI stays on the watch list")
     val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
     stage = "beneficiary"
     watch = [{"theme": "EV", "status": "live; Tesla on the displacing side",
               "reason": (f"Live: battery-electric vehicles displace combustion powertrains, and they are Tesla's product. The {wl} 10-K names the condition ('{w['ev_demand']}') "
                          f"and the rivals ('{w['ev_rivals']}'). The stock trades at {close / eps_now:.0f}x {fy_e_s}, {val_word} within its own window. "
                          "Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing rivals' electric vehicles as a substitute for Tesla's.")}]
+    if genai:
+        watch.append({"theme": "GENAI", "status": "live; Tesla on the displacing side (autonomy)",
+                      "reason": (f"Live: autonomous AI could replace driven vehicles in mobility. The {wl} 10-K has it as Tesla's own product line ('{w['ai']}') and says others "
+                                 f"have entered or plan to enter the electric vehicle market '{w['ai_rivals']}'. No factor: label only. Re-file as DISRUPTION_EXPOSED (GENAI) only if "
+                                 "dated evidence shows the market pricing rivals' autonomy as a substitute for Tesla's vehicles.")})
     factors = [("EV adoption: battery-electric vehicles are Tesla's own product", 0.2, 0.10),
                (f"EV rivals ({wl} 10-K): established and new manufacturers enter the same market", -0.2, 0.10)]
     sig_name, trigger = "EV shift: adoption less new rivals", "Rivals' electric vehicles take the growth"
@@ -369,8 +417,10 @@ def build(as_of, facts, raw, spx, engine, out):
     assert not [p for p in prints if p["published"] == as_of], (as_of, "a print dated AS_OF needs its tag first")
 
     company = company_on(as_of, facts)
-    balance = (f"Cash and cash equivalents ${r_['cash_m'] / 1000:.1f}B ({q_} update)" + (f"; digital assets ({wl} 10-K): '{w['crypto']}'" if "crypto" in w else "")
-               + ", no dividend; share issues and awards reach BASE only through the diluted share count (one count in the history: no term)")
+    n_sh = sorted(int(y) for y in h["diluted_shares_m"])
+    sh_txt = "one count in the history: no term" if len(n_sh) == 1 else f"their net change over FY{n_sh[0] % 100:02d}-FY{n_sh[-1] % 100:02d}"
+    balance = (f"{latest_p.get('cash_label', 'Cash and cash equivalents')} ${r_['cash_m'] / 1000:.1f}B ({q_} update)" + (f"; digital assets ({wl} 10-K): '{w['crypto']}'" if "crypto" in w else "")
+               + f", no dividend; share issues and awards reach BASE only through the diluted share count ({sh_txt})")
     div_line = f"CONS_DIVIDEND = 0.00   # no dividend: '{h['no_dividend_quote']}' ({wl} 10-K)"
     ids = [h["source"]] + [p["source"] for p in prints] + [prev_src, ws] + [g["source"] for g in (g_del, g_mar, g_cap) if g] + [e["source"] for e in after[-1:]] + \
         [s["source"] for s in facts["splits"] if s["published"] <= as_of and s["effective"] > window[0]]
@@ -389,11 +439,12 @@ def build(as_of, facts, raw, spx, engine, out):
     LATEST["eps_q"], LATEST["eps_q_prior"] = r_["eps_q"], r_["eps_q_prior"]
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
-    activity = (f"Activity: {r_['deliveries']:,} vehicles delivered vs {r_['deliveries_prior']:,}, {r_['production']:,} produced; the vehicle average selling price '{latest_p['asp_quote']}'; automotive revenue "
+    asp = latest_p.get("asp_text") or f"the vehicle average selling price '{latest_p['asp_quote']}'"
+    activity = (f"Activity: {r_['deliveries']:,} vehicles delivered vs {r_['deliveries_prior']:,}, {r_['production']:,} produced; {asp}; automotive revenue "
                 f"${r_['auto_m']:,.0f}M vs ${r_['auto_prior_m']:,.0f}M (regulatory credits ${r_['credits_m']:,.0f}M vs ${r_['credits_prior_m']:,.0f}M), energy "
                 f"${r_['energy_m']:,.0f}M vs ${r_['energy_prior_m']:,.0f}M, services and other ${r_['services_m']:,.0f}M vs ${r_['services_prior_m']:,.0f}M; operating income "
-                f"${r_['op_m']:,.0f}M vs ${r_['op_prior_m']:,.0f}M; EPS GAAP, diluted (the company's non-GAAP ${r_['eps_non_gaap']:.2f} adds back stock-based compensation, "
-                f"display only)" + d_txt)
+                f"${r_['op_m']:,.0f}M vs ${r_['op_prior_m']:,.0f}M; EPS GAAP, diluted (the company's non-GAAP ${r_['eps_non_gaap']:.2f} {latest_p.get('non_gaap_text', 'adds back stock-based compensation')}, "
+                f"display only)" + (f"; {latest_p['quarter_note']}" if latest_p.get("quarter_note") else "") + d_txt)
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     franchise = (f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%; {q_.split()[0]} deliveries {latest_p['deliveries_pct']:+.1f}%, automotive gross margin "
                  f"{latest_p['auto_gm']:.1f}%")

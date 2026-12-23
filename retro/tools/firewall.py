@@ -8017,6 +8017,7 @@ try:
             y = 2099 if q4 else int(cutoff[:4])        # a later Q4 print with its year, and a later print of the cutoff's own year
             f["prints"].append({"quarter": f"Q{4 if q4 else 3} {y}", "fy": y, "q": 4 if q4 else 3, "published": later, "source": src, "release": later,
                                 "release_time": "PLANTED", "raw": dict(r), **build_tsla.derived(r), "asp_quote": "PLANTED", "revenue_quote": "PLANTED",
+                                "asp_text": "PLANTED", "non_gaap_text": "PLANTED", "cash_label": "PLANTED", "quarter_note": "PLANTED",
                                 "next_print": "PLANTED", "prior_quarter": {"quarter": "PLANTED", "source": src, "sales_pct": -99.0},
                                 **({"fy_actual": fa} if q4 else {})})
         v = copy.deepcopy(f0["history_vintages"][-1])
@@ -8033,7 +8034,7 @@ try:
                                 "why": "PLANTED"})
         f["deliveries"].append({"published": later, "source": src, "quarter": "Q4 2099", "fy": 2099, "q": 4, "production": 1, "deliveries": 1,
                                 "quote": "PLANTED", "note": "PLANTED"})
-        for d in [f0["splits"][0]["effective"], later]:    # a later split, even one that says it took effect long before
+        for d in [f0["splits"][0]["effective"], "2020-09-01", later]:    # a later split, even one that says it took effect long before
             f["splits"].append({"published": later, "source": src, "effective": d, "ratio": 10, "label": "PLANTED", "quote": "PLANTED"})
         for k in ("company_names", "listings", "no_dividend", "dividends", "non_gaap_basis"):
             f[k].append({"published": later, "source": src, "name": "PLANTED", "kind": "PLANTED", "quote": "PLANTED", "quarterly": 9.99})
