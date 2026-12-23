@@ -7507,6 +7507,15 @@ try:
         # SHEL 2010-2013: a later statement of every company matter known before the cutoff, and a new one
         for k in sorted({m["key"] for m in f.get("company_matters", [])}) + ["PLANTED"]:
             f.setdefault("company_matters", []).append({"key": k, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
+        # SHEL 2014-2017: a later correction of every print known before the cutoff, a later report's words on the energy transition, and theme texts
+        v.update(why="PLANTED", why_theme_tail=True, theme_doc="PLANTED", theme_words={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING")})
+        for p in f["prints"]:
+            if p["published"] < cutoff:
+                p["corrected"] = [c for c in p.get("corrected", []) if c["published"] < cutoff] + [
+                    {"published": later, "source": last["source"], "eps_q": 0.01, "eps_note": "PLANTED", "sales_note": "PLANTED",
+                     **({"fy_actual": {"eps_normalized": 0.01, "normalization_note": "PLANTED"}} if p.get("fy_actual") else {})}]
+        f["events"].append({"published": later, "source": last["source"], "doc": "PLANTED", "theme": "ENERGY_TRANSITION", "kind": "transition_company_acknowledged",
+                            **{k: "PLANTED" for k in ("heading", "risk_quote", "risk_short", "offering", "offering_short")}})
     # </SHEL firewall block>
     # <NOT firewall block>
     # </NOT firewall block>

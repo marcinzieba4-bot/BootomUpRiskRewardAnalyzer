@@ -7,7 +7,7 @@ after it changes (a fact that changes nothing there is 'inert').
 
 Each print's revenue is raised by $1,000M (with the figures derived from it) and its production by 10 thousand barrels a day; each Q4 print's
 full-year EPS by $0.10; each vintage's latest and earliest EPS by $0.01; each outlook's words are replaced; each dividend is set to $0.99 a
-quarter; each company matter's words are replaced (from 2010). --part K/N runs every Nth control only."""
+quarter; each company matter's words are replaced (from 2010); from 2014 also the corrections of the Q4 2014 release and each report's theme words. --part K/N runs every Nth control only."""
 import argparse
 import contextlib
 import copy
@@ -82,6 +82,21 @@ for i, d in enumerate(facts0["dividends"]):
 for i, m in enumerate(facts0.get("company_matters", [])):
     if inside(m):
         cs.append((f"matter '{m['key']}' of {m['published']} replaced", m["published"], lambda f, i=i: f["company_matters"][i].update(quote="CONTROL")))
+for i, p in enumerate(facts0["prints"]):          # corrections of a results release and a report's words on a theme (from 2014)
+    for j, c in enumerate(p.get("corrected", [])):
+        if inside(c):
+            cs.append((f"{p['quarter']} correction of {c['published']}, full-year EPS +$0.10", c["published"], lambda f, i=i, j=j: f["prints"][i]["corrected"][j]["fy_actual"].update(
+                eps_normalized=round((f["prints"][i]["corrected"][j]["fy_actual"].get("eps_normalized") or 0) + 0.10, 2))))
+            if "raw" in c:
+                cs.append((f"{p['quarter']} correction of {c['published']}, revenue +$1,000M and production +10", c["published"], lambda f, i=i, j=j: raise_print(f["prints"][i]["corrected"][j])))
+for i, v in enumerate(facts0["history_vintages"]):
+    if inside(v) and v.get("theme_words"):
+        cs.append((f"{v['fy_label']} vintage, its document's name in the theme readings replaced", v["published"], lambda f, i=i: f["history_vintages"][i].update(theme_doc="CONTROL")))
+    if inside(v) and v.get("eps_excluded"):
+        cs.append((f"{v['fy_label']} vintage, excluded year's note replaced", v["published"], lambda f, i=i: f["history_vintages"][i].update(eps_excluded={y: "CONTROL" for y in v["eps_excluded"]})))
+for i, e in enumerate(facts0["events"]):
+    if inside(e):
+        cs.append((f"{e['theme']} words of the {e['doc']} replaced", max(e["published"], "2015-12-12"), lambda f, i=i: f["events"][i].update(risk_quote="CONTROL")))
 _k, _n = map(int, a.part.split("/"))
 cs = cs[_k - 1::_n]
 base = build_all(facts0)

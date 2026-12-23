@@ -28,7 +28,26 @@
     "quote": "Each A ADS represents two A shares of €0.07 each"
    }
   ],
-  "price_checks_2010_2013": "15 annual and quarterly New York price ranges of the FY2010-FY2012 20-Fs (2009-2012) match Yahoo's highs, lows and year-end closes: 13 within a cent, the widest gap $0.03; one more differs: Q4 2011, high $74.05 at Yahoo (one day, 2011-10-27, close $73.73) against $73.50 in the 20-F; Yahoo's bar is kept"
+  "price_checks_2010_2013": "15 annual and quarterly New York price ranges of the FY2010-FY2012 20-Fs (2009-2012) match Yahoo's highs, lows and year-end closes: 13 within a cent, the widest gap $0.03; one more differs: Q4 2011, high $74.05 at Yahoo (one day, 2011-10-27, close $73.73) against $73.50 in the 20-F; Yahoo's bar is kept",
+  "quotes_2014_2017": [
+   {
+    "source": "RS76",
+    "quote": "Each ADS represents two €0.07 shares of Royal Dutch Shell plc deposited under the agreement."
+   },
+   {
+    "source": "RS92",
+    "quote": "Each ADS represents two €0.07 shares of Royal Dutch Shell plc deposited under the agreement."
+   },
+   {
+    "source": "RS109",
+    "quote": "Each ADS represents two €0.07 shares of Royal Dutch Shell plc deposited under the agreement."
+   },
+   {
+    "source": "RS120",
+    "quote": "Each ADS represents two €0.07 shares of Royal Dutch Shell plc deposited under the agreement."
+   }
+  ],
+  "price_checks_2014_2017": "20 annual and quarterly New York price ranges of the FY2013-FY2016 20-Fs (2013-2016) match Yahoo's highs, lows and year-end closes: 20 within a cent, the widest gap $0.01"
  },
  "sources": {
   "RS1": {
@@ -513,6 +532,412 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901413000727/htm_8084.htm",
    "filed": "2013-10-31 09:36 ET, during the session",
    "supports": "the Q3 2013 interim dividend per share"
+  },
+  "RS71": {
+   "published": "2014-01-06",
+   "title": "Royal Dutch Shell, completion of the purchase of Repsol's LNG portfolio (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901414000008/htm_8232.htm",
+   "filed": "2014-01-06 08:05 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS72": {
+   "published": "2014-01-17",
+   "title": "Royal Dutch Shell, update on the fourth quarter 2013 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901414000039/htm_8263.htm",
+   "filed": "2014-01-17 08:02 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS73": {
+   "published": "2014-01-30",
+   "title": "Royal Dutch Shell Q4 2013 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901414000070/htm_8296.htm",
+   "filed": "2014-01-30 06:26 ET, before the open",
+   "supports": "the Q4 2013 interim dividend per share"
+  },
+  "RS74": {
+   "published": "2014-01-30",
+   "title": "Royal Dutch Shell, priorities of the new chief executive (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901414000072/htm_8298.htm",
+   "filed": "2014-01-30 07:10 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS75": {
+   "published": "2014-01-30",
+   "title": "Royal Dutch Shell Q4 2013 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312514027679/d660447d6k.htm",
+   "filed": "2014-01-30 10:32 ET, during the session",
+   "supports": "Q4 2013 results, volumes, capital investment"
+  },
+  "RS76": {
+   "published": "2014-03-13",
+   "title": "Royal Dutch Shell FY2013 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312514096790/d605787d20f.htm",
+   "filed": "2014-03-13 08:35 ET, before the open",
+   "supports": "FY2013 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  "RS77": {
+   "published": "2014-04-30",
+   "title": "Royal Dutch Shell Q1 2014 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901414000291/htm_8543.htm",
+   "filed": "2014-04-30 08:29 ET, before the open",
+   "supports": "the Q1 2014 interim dividend per share"
+  },
+  "RS78": {
+   "published": "2014-04-30",
+   "title": "Royal Dutch Shell Q1 2014 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312514169372/d716740dex992.htm",
+   "filed": "2014-04-30 08:55 ET, before the open",
+   "supports": "Q1 2014 results, volumes, capital investment"
+  },
+  "RS79": {
+   "published": "2014-05-22",
+   "title": "Royal Dutch Shell, cancellation of the Scrip Dividend Programme (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901414000355/htm_8608.htm",
+   "filed": "2014-05-22 09:27 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS80": {
+   "published": "2014-06-17",
+   "title": "Royal Dutch Shell, sale of shares in Woodside (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901414000417/htm_8672.htm",
+   "filed": "2014-06-17 10:09 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS81": {
+   "published": "2014-06-18",
+   "title": "Royal Dutch Shell, registration of Shell Midstream Partners' offering (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901414000421/htm_8676.htm",
+   "filed": "2014-06-18 08:24 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS82": {
+   "published": "2014-07-31",
+   "title": "Royal Dutch Shell Q2 2014 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901414000499/htm_8756.htm",
+   "filed": "2014-07-31 06:18 ET, before the open",
+   "supports": "the Q2 2014 interim dividend per share"
+  },
+  "RS83": {
+   "published": "2014-07-31",
+   "title": "Royal Dutch Shell Q2 2014 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312514288443/d765363d6k.htm",
+   "filed": "2014-07-31 09:06 ET, before the open",
+   "supports": "Q2 2014 results, volumes, capital investment"
+  },
+  "RS84": {
+   "published": "2014-08-01",
+   "title": "Royal Dutch Shell, Woodside shareholders' vote on the buy-back (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901414000505/htm_8762.htm",
+   "filed": "2014-08-01 07:46 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS85": {
+   "published": "2014-10-30",
+   "title": "Royal Dutch Shell Q3 2014 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901414000700/htm_8959.htm",
+   "filed": "2014-10-30 08:35 ET, before the open",
+   "supports": "the Q3 2014 interim dividend per share"
+  },
+  "RS86": {
+   "published": "2014-10-30",
+   "title": "Royal Dutch Shell Q3 2014 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312514388949/d813104dex992.htm",
+   "filed": "2014-10-30 12:48 ET, during the session",
+   "supports": "Q3 2014 results, volumes, capital investment"
+  },
+  "RS87": {
+   "published": "2015-01-29",
+   "title": "Royal Dutch Shell Q4 2014 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901415000071/htm_9172.htm",
+   "filed": "2015-01-29 06:04 ET, before the open",
+   "supports": "the Q4 2014 interim dividend per share"
+  },
+  "RS88": {
+   "published": "2015-01-29",
+   "title": "Royal Dutch Shell, update on 2014 performance and 2015 priorities (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901415000072/htm_9173.htm",
+   "filed": "2015-01-29 06:14 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS89": {
+   "published": "2015-01-29",
+   "title": "Royal Dutch Shell Q4 2014 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515024615/d862412d6k.htm",
+   "filed": "2015-01-29 08:40 ET, before the open",
+   "supports": "Q4 2014 results, volumes, capital investment"
+  },
+  "RS90": {
+   "published": "2015-01-30",
+   "title": "Royal Dutch Shell, correction of the Q4 2014 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901415000078/htm_9179.htm",
+   "filed": "2015-01-30 11:07 ET, during the session",
+   "supports": "corrected Q4 and full-year 2014 income and earnings per share"
+  },
+  "RS91": {
+   "published": "2015-02-02",
+   "title": "Royal Dutch Shell Q4 2014 results as amended (6-K/A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515029170/d863929d6ka.htm",
+   "filed": "2015-02-02 12:15 ET, during the session",
+   "supports": "Q4 2014 results with the corrected statements"
+  },
+  "RS92": {
+   "published": "2015-03-12",
+   "title": "Royal Dutch Shell FY2014 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515088212/d798573d20f.htm",
+   "filed": "2015-03-12 06:45 ET, before the open",
+   "supports": "FY2014 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  "RS93": {
+   "published": "2015-04-08",
+   "title": "Royal Dutch Shell, recommended cash and share offer for BG Group (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901415000261/htm_9372.htm",
+   "filed": "2015-04-08 06:15 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS94": {
+   "published": "2015-04-30",
+   "title": "Royal Dutch Shell Q1 2015 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901415000319/htm_9431.htm",
+   "filed": "2015-04-30 09:12 ET, before the open",
+   "supports": "the Q1 2015 interim dividend per share"
+  },
+  "RS95": {
+   "published": "2015-04-30",
+   "title": "Royal Dutch Shell Q1 2015 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515159945/d919389dex992.htm",
+   "filed": "2015-04-30 11:19 ET, during the session",
+   "supports": "Q1 2015 results, volumes, capital investment"
+  },
+  "RS96": {
+   "published": "2015-07-30",
+   "title": "Royal Dutch Shell, planning for a prolonged downturn (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901415000506/htm_9619.htm",
+   "filed": "2015-07-30 07:48 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS97": {
+   "published": "2015-07-30",
+   "title": "Royal Dutch Shell Q2 2015 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130901415000507/htm_9620.htm",
+   "filed": "2015-07-30 07:52 ET, before the open",
+   "supports": "the Q2 2015 interim dividend per share"
+  },
+  "RS98": {
+   "published": "2015-07-30",
+   "title": "Royal Dutch Shell Q2 2015 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515269426/d74562dex992.htm",
+   "filed": "2015-07-30 08:18 ET, before the open",
+   "supports": "Q2 2015 results, volumes, capital investment"
+  },
+  "RS99": {
+   "published": "2015-09-28",
+   "title": "Royal Dutch Shell, update on Alaska exploration (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515330204/d64643d6k.htm",
+   "filed": "2015-09-28 11:05 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS100": {
+   "published": "2015-10-28",
+   "title": "Royal Dutch Shell, halt of the Carmon Creek project (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515355809/d20101d6k.htm",
+   "filed": "2015-10-28 11:50 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS101": {
+   "published": "2015-10-29",
+   "title": "Royal Dutch Shell Q3 2015 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515357240/d83105d6k.htm",
+   "filed": "2015-10-29 09:16 ET, before the open",
+   "supports": "the Q3 2015 interim dividend per share"
+  },
+  "RS102": {
+   "published": "2015-10-29",
+   "title": "Royal Dutch Shell Q3 2015 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515357517/d31047dex992.htm",
+   "filed": "2015-10-29 12:20 ET, during the session",
+   "supports": "Q3 2015 results, volumes, capital investment"
+  },
+  "RS103": {
+   "published": "2015-11-04",
+   "title": "Royal Dutch Shell, management day of November 2015 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515365218/d28937d6k.htm",
+   "filed": "2015-11-04 07:27 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS104": {
+   "published": "2015-12-14",
+   "title": "Royal Dutch Shell, Chinese clearance of the BG combination (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515402127/d30518d6k.htm",
+   "filed": "2015-12-14 09:36 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS105": {
+   "published": "2016-01-20",
+   "title": "Royal Dutch Shell, update on the fourth quarter and full year 2015 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312516433086/d247185d6k.htm",
+   "filed": "2016-01-20 08:35 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS106": {
+   "published": "2016-02-04",
+   "title": "Royal Dutch Shell Q4 2015 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312516450121/d74542dex992.htm",
+   "filed": "2016-02-04 09:50 ET, during the session",
+   "supports": "Q4 2015 results, volumes, capital investment"
+  },
+  "RS107": {
+   "published": "2016-02-04",
+   "title": "Royal Dutch Shell Q4 2015 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312516450147/d128638d6k.htm",
+   "filed": "2016-02-04 10:12 ET, during the session",
+   "supports": "the Q4 2015 interim dividend per share"
+  },
+  "RS108": {
+   "published": "2016-02-16",
+   "title": "Royal Dutch Shell, scheme of arrangement for BG becomes effective (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312516463741/d145206d6k.htm",
+   "filed": "2016-02-16 06:25 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS109": {
+   "published": "2016-03-10",
+   "title": "Royal Dutch Shell FY2015 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312516499117/d943478d20f.htm",
+   "filed": "2016-03-10 06:38 ET, before the open",
+   "supports": "FY2015 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  "RS110": {
+   "published": "2016-05-04",
+   "title": "Royal Dutch Shell Q1 2016 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312516576278/d190389d6k.htm",
+   "filed": "2016-05-04 08:11 ET, before the open",
+   "supports": "the Q1 2016 interim dividend per share"
+  },
+  "RS111": {
+   "published": "2016-05-04",
+   "title": "Royal Dutch Shell Q1 2016 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312516576437/d163280dex992.htm",
+   "filed": "2016-05-04 09:13 ET, before the open",
+   "supports": "Q1 2016 results, volumes, capital investment"
+  },
+  "RS112": {
+   "published": "2016-06-07",
+   "title": "Royal Dutch Shell, strategy update of June 2016 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312516614917/d202752d6k.htm",
+   "filed": "2016-06-07 11:12 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS113": {
+   "published": "2016-07-28",
+   "title": "Royal Dutch Shell Q2 2016 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312516661422/d189541d6k.htm",
+   "filed": "2016-07-28 10:08 ET, during the session",
+   "supports": "the Q2 2016 interim dividend per share"
+  },
+  "RS114": {
+   "published": "2016-07-28",
+   "title": "Royal Dutch Shell Q2 2016 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312516661659/d234971dex992.htm",
+   "filed": "2016-07-28 12:07 ET, during the session",
+   "supports": "Q2 2016 results, volumes, capital investment"
+  },
+  "RS115": {
+   "published": "2016-11-01",
+   "title": "Royal Dutch Shell Q3 2016 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312516754591/d285195d6k.htm",
+   "filed": "2016-11-01 08:45 ET, before the open",
+   "supports": "the Q3 2016 interim dividend per share"
+  },
+  "RS116": {
+   "published": "2016-11-01",
+   "title": "Royal Dutch Shell Q3 2016 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312516754811/d284676dex992.htm",
+   "filed": "2016-11-01 12:13 ET, during the session",
+   "supports": "Q3 2016 results, volumes, capital investment"
+  },
+  "RS117": {
+   "published": "2017-02-02",
+   "title": "Royal Dutch Shell Q4 2016 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312517028329/d339026d6k.htm",
+   "filed": "2017-02-02 08:30 ET, before the open",
+   "supports": "the Q4 2016 interim dividend per share"
+  },
+  "RS118": {
+   "published": "2017-02-02",
+   "title": "Royal Dutch Shell Q4 2016 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312517028501/d341242dex992.htm",
+   "filed": "2017-02-02 11:40 ET, during the session",
+   "supports": "Q4 2016 results, volumes, capital investment"
+  },
+  "RS119": {
+   "published": "2017-03-09",
+   "title": "Royal Dutch Shell, sale of oil sands interests in Canada (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312517075690/d359272d6k.htm",
+   "filed": "2017-03-09 08:09 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS120": {
+   "published": "2017-03-09",
+   "title": "Royal Dutch Shell FY2016 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459017003822/rdsa-20f_20161231.htm",
+   "filed": "2017-03-09 14:28 ET, during the session",
+   "supports": "FY2016 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  "RS121": {
+   "published": "2017-05-04",
+   "title": "Royal Dutch Shell Q1 2017 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312517157519/d355760d6k.htm",
+   "filed": "2017-05-04 09:26 ET, before the open",
+   "supports": "the Q1 2017 interim dividend per share"
+  },
+  "RS122": {
+   "published": "2017-05-04",
+   "title": "Royal Dutch Shell Q1 2017 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312517157813/d392866dex992.htm",
+   "filed": "2017-05-04 11:28 ET, during the session",
+   "supports": "Q1 2017 results, volumes, capital investment"
+  },
+  "RS123": {
+   "published": "2017-07-27",
+   "title": "Royal Dutch Shell Q2 2017 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312517237623/d430540d6k.htm",
+   "filed": "2017-07-27 09:53 ET, during the session",
+   "supports": "the Q2 2017 interim dividend per share"
+  },
+  "RS124": {
+   "published": "2017-07-27",
+   "title": "Royal Dutch Shell Q2 2017 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312517237776/d414222dex992.htm",
+   "filed": "2017-07-27 11:19 ET, during the session",
+   "supports": "Q2 2017 results, volumes, capital investment"
+  },
+  "RS125": {
+   "published": "2017-11-02",
+   "title": "Royal Dutch Shell Q3 2017 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312517330479/d484895d6k.htm",
+   "filed": "2017-11-02 11:13 ET, during the session",
+   "supports": "the Q3 2017 interim dividend per share"
+  },
+  "RS126": {
+   "published": "2017-11-02",
+   "title": "Royal Dutch Shell Q3 2017 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312517330541/d486816dex992.htm",
+   "filed": "2017-11-02 12:08 ET, during the session",
+   "supports": "Q3 2017 results, volumes, capital investment"
+  },
+  "RS127": {
+   "published": "2017-11-13",
+   "title": "Royal Dutch Shell, sale of part of the stake in Woodside (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312517340386/d493962d6k.htm",
+   "filed": "2017-11-13 11:55 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS128": {
+   "published": "2017-11-28",
+   "title": "Royal Dutch Shell, management day of November 2017 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312517353195/d490080d6k.htm",
+   "filed": "2017-11-28 08:41 ET, before the open",
+   "supports": "company matters, text only"
   }
  },
  "history_vintages": [
@@ -1392,6 +1817,537 @@
    "dividend_annual": 3.44,
    "dividend_note": "$0.43 per ordinary share, $0.86 per ADR for Q4 2012 (interim dividend announcement of the same day as the results)",
    "dividend_published": "2013-01-31"
+  },
+  {
+   "published": "2014-03-13",
+   "source": "RS76",
+   "sources": [
+    "RS76",
+    "RS63",
+    "RS53",
+    "RS44",
+    "RS33",
+    "RS20"
+   ],
+   "company": "Royal Dutch Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "RDS.A",
+   "fy_label": "FY13",
+   "kind": "DURABLE",
+   "why": "'Shell is one of the world’s largest independent oil and gas companies in terms of market capitalisation, operating cash flow and oil and gas production.'; 'We are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. While we seek to differentiate our products, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns could lead to additional regulatory measures that may result in project delays and higher costs.' (its own FY2013 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings",
+   "why_theme_tail": true,
+   "theme_doc": "FY2013 20-F",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming"
+   },
+   "fiscal_year_ends": {
+    "2013": "2013-12-31"
+   },
+   "eps_normalized": {
+    "2004": 5.54,
+    "2005": 7.66,
+    "2006": 7.9,
+    "2007": 9.98,
+    "2008": 8.52,
+    "2009": 4.08,
+    "2010": 6.56,
+    "2011": 9.92,
+    "2012": 8.52,
+    "2013": 5.2
+   },
+   "eps_sources": {
+    "2004": "RS20",
+    "2005": "RS33",
+    "2006": "RS44",
+    "2007": "RS53",
+    "2008": "RS63",
+    "2009": "RS76",
+    "2010": "RS76",
+    "2011": "RS76",
+    "2012": "RS76",
+    "2013": "RS76"
+   },
+   "revenue_usd_b": {
+    "2004": 266.386,
+    "2005": 306.731,
+    "2006": 318.845,
+    "2007": 355.782,
+    "2008": 458.361,
+    "2009": 278.188,
+    "2010": 368.056,
+    "2011": 470.171,
+    "2012": 467.153,
+    "2013": 451.235
+   },
+   "revenue_sources": {
+    "2004": "RS20",
+    "2005": "RS33",
+    "2006": "RS44",
+    "2007": "RS53",
+    "2008": "RS63",
+    "2009": "RS76",
+    "2010": "RS76",
+    "2011": "RS76",
+    "2012": "RS76",
+    "2013": "RS76"
+   },
+   "diluted_shares_m": {
+    "2004": 3388.198,
+    "2005": 3347.214,
+    "2006": 3219.989,
+    "2007": 3141.88,
+    "2008": 3085.745,
+    "2009": 3064.461,
+    "2010": 3069.65,
+    "2011": 3110.828,
+    "2012": 3133.92,
+    "2013": 3146.691
+   },
+   "shares_sources": {
+    "2004": "RS20",
+    "2005": "RS33",
+    "2006": "RS44",
+    "2007": "RS53",
+    "2008": "RS63",
+    "2009": "RS76",
+    "2010": "RS76",
+    "2011": "RS76",
+    "2012": "RS76",
+    "2013": "RS76"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 7.44,
+   "prev_fy_pretax_margin_note": "FY13 income before taxation $33,592M / revenue $451,235M (FY2013 20-F)",
+   "prev_fy_sales_growth": -3.4,
+   "prev_fy_production_pct": -1.9,
+   "prev_fy_production_note": "3,199 thousand boe a day available for sale vs 3,262, FY2013 20-F",
+   "tax_rate": 0.508,
+   "tax_note": "FY13 effective rate: taxation $17,066M / income before taxation $33,592M (FY2013 20-F)",
+   "fcf_b": 0.29,
+   "fcf_label": "FY13",
+   "fcf_note": "operating cash flow $40,440M less capital expenditure $40,145M",
+   "cash_return_text": "$5,000M of share repurchases and $7,198M of dividends paid in FY13",
+   "business_line": "oil and gas exploration and production (Upstream), refining, marketing and chemicals (Downstream)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the Class A ADS (two ordinary shares; one Royal Dutch share before the 2005 unification), each year from the latest annual report that gives it, all on IFRS; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs",
+   "groups": [
+    [
+     "Upstream",
+     47.357,
+     9.0
+    ],
+    [
+     "Downstream",
+     403.725,
+     -4.7
+    ]
+   ],
+   "groups_basis": "FY13 revenue from third parties by segment (FY2013 20-F; corporate not shown)",
+   "dividend_annual": 3.6,
+   "dividend_note": "$0.45 per ordinary share, $0.90 per ADR for Q4 2013 (interim dividend announcement of the same day as the results)",
+   "dividend_published": "2014-01-30"
+  },
+  {
+   "published": "2015-03-12",
+   "source": "RS92",
+   "sources": [
+    "RS92",
+    "RS76",
+    "RS63",
+    "RS53",
+    "RS44",
+    "RS33"
+   ],
+   "company": "Royal Dutch Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "RDS.A",
+   "fy_label": "FY14",
+   "kind": "DURABLE",
+   "why": "'Shell is one of the world’s largest independent oil and gas companies in terms of market capitalisation, operating cash flow and production.'; 'We are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. While we seek to differentiate our products, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns could lead to additional regulatory measures that may result in project delays and higher costs.' (its own FY2014 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings",
+   "why_theme_tail": true,
+   "theme_doc": "FY2014 20-F",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming"
+   },
+   "fiscal_year_ends": {
+    "2014": "2014-12-31"
+   },
+   "eps_normalized": {
+    "2005": 7.66,
+    "2006": 7.9,
+    "2007": 9.98,
+    "2008": 8.52,
+    "2009": 4.08,
+    "2010": 6.56,
+    "2011": 9.92,
+    "2012": 8.52,
+    "2013": 5.2,
+    "2014": 4.72
+   },
+   "eps_sources": {
+    "2005": "RS33",
+    "2006": "RS44",
+    "2007": "RS53",
+    "2008": "RS63",
+    "2009": "RS76",
+    "2010": "RS92",
+    "2011": "RS92",
+    "2012": "RS92",
+    "2013": "RS92",
+    "2014": "RS92"
+   },
+   "revenue_usd_b": {
+    "2005": 306.731,
+    "2006": 318.845,
+    "2007": 355.782,
+    "2008": 458.361,
+    "2009": 278.188,
+    "2010": 368.056,
+    "2011": 470.171,
+    "2012": 467.153,
+    "2013": 451.235,
+    "2014": 421.105
+   },
+   "revenue_sources": {
+    "2005": "RS33",
+    "2006": "RS44",
+    "2007": "RS53",
+    "2008": "RS63",
+    "2009": "RS76",
+    "2010": "RS92",
+    "2011": "RS92",
+    "2012": "RS92",
+    "2013": "RS92",
+    "2014": "RS92"
+   },
+   "diluted_shares_m": {
+    "2005": 3347.214,
+    "2006": 3219.989,
+    "2007": 3141.88,
+    "2008": 3085.745,
+    "2009": 3064.461,
+    "2010": 3069.65,
+    "2011": 3110.828,
+    "2012": 3133.92,
+    "2013": 3146.691,
+    "2014": 3155.803
+   },
+   "shares_sources": {
+    "2005": "RS33",
+    "2006": "RS44",
+    "2007": "RS53",
+    "2008": "RS63",
+    "2009": "RS76",
+    "2010": "RS92",
+    "2011": "RS92",
+    "2012": "RS92",
+    "2013": "RS92",
+    "2014": "RS92"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 6.72,
+   "prev_fy_pretax_margin_note": "FY14 income before taxation $28,314M / revenue $421,105M (FY2014 20-F)",
+   "prev_fy_sales_growth": -6.7,
+   "prev_fy_production_pct": -3.7,
+   "prev_fy_production_note": "3,080 thousand boe a day available for sale vs 3,199, FY2014 20-F",
+   "tax_rate": 0.4798,
+   "tax_note": "FY14 effective rate: taxation $13,584M / income before taxation $28,314M (FY2014 20-F)",
+   "fcf_b": 13.19,
+   "fcf_label": "FY14",
+   "fcf_note": "operating cash flow $45,044M less capital expenditure $31,854M",
+   "cash_return_text": "$3,328M of share repurchases and $9,444M of dividends paid in FY14",
+   "business_line": "oil and gas exploration and production (Upstream), refining, marketing and chemicals (Downstream)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the Class A ADS (two ordinary shares; one Royal Dutch share before the 2005 unification), each year from the latest annual report that gives it, all on IFRS; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs",
+   "groups": [
+    [
+     "Upstream",
+     45.24,
+     -4.5
+    ],
+    [
+     "Downstream",
+     375.752,
+     -6.9
+    ]
+   ],
+   "groups_basis": "FY14 revenue from third parties by segment (FY2014 20-F; corporate not shown)",
+   "dividend_annual": 3.76,
+   "dividend_note": "$0.47 per ordinary share, $0.94 per ADR for Q4 2014 (interim dividend announcement of the same day as the results)",
+   "dividend_published": "2015-01-29"
+  },
+  {
+   "published": "2016-03-10",
+   "source": "RS109",
+   "sources": [
+    "RS109",
+    "RS92",
+    "RS76",
+    "RS63",
+    "RS53",
+    "RS44"
+   ],
+   "company": "Royal Dutch Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "RDS.A",
+   "fy_label": "FY15",
+   "kind": "DURABLE",
+   "why": "'Shell is one of the world’s largest independent oil and gas companies in terms of market capitalisation, operating cash flow and production.'; 'We are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. We seek to differentiate our products, however many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels and additional compliance obligations, and therefore could adversely impact our costs and/or revenue.' (its own FY2015 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings",
+   "why_theme_tail": true,
+   "theme_doc": "FY2015 20-F",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming"
+   },
+   "fiscal_year_ends": {
+    "2015": "2015-12-31"
+   },
+   "eps_normalized": {
+    "2006": 7.9,
+    "2007": 9.98,
+    "2008": 8.52,
+    "2009": 4.08,
+    "2010": 6.56,
+    "2011": 9.92,
+    "2012": 8.52,
+    "2013": 5.2,
+    "2014": 4.72
+   },
+   "eps_sources": {
+    "2006": "RS44",
+    "2007": "RS53",
+    "2008": "RS63",
+    "2009": "RS76",
+    "2010": "RS92",
+    "2011": "RS109",
+    "2012": "RS109",
+    "2013": "RS109",
+    "2014": "RS109"
+   },
+   "eps_excluded": {
+    "2015": "distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)"
+   },
+   "revenue_usd_b": {
+    "2006": 318.845,
+    "2007": 355.782,
+    "2008": 458.361,
+    "2009": 278.188,
+    "2010": 368.056,
+    "2011": 470.171,
+    "2012": 467.153,
+    "2013": 451.235,
+    "2014": 421.105,
+    "2015": 264.96
+   },
+   "revenue_sources": {
+    "2006": "RS44",
+    "2007": "RS53",
+    "2008": "RS63",
+    "2009": "RS76",
+    "2010": "RS92",
+    "2011": "RS109",
+    "2012": "RS109",
+    "2013": "RS109",
+    "2014": "RS109",
+    "2015": "RS109"
+   },
+   "diluted_shares_m": {
+    "2006": 3219.989,
+    "2007": 3141.88,
+    "2008": 3085.745,
+    "2009": 3064.461,
+    "2010": 3069.65,
+    "2011": 3110.85,
+    "2012": 3133.9,
+    "2013": 3146.7,
+    "2014": 3155.8,
+    "2015": 3196.9
+   },
+   "shares_sources": {
+    "2006": "RS44",
+    "2007": "RS53",
+    "2008": "RS63",
+    "2009": "RS76",
+    "2010": "RS92",
+    "2011": "RS109",
+    "2012": "RS109",
+    "2013": "RS109",
+    "2014": "RS109",
+    "2015": "RS109"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 0.77,
+   "prev_fy_pretax_margin_note": "FY15 income before taxation $2,047M / revenue $264,960M (FY2015 20-F)",
+   "prev_fy_sales_growth": -37.1,
+   "prev_fy_production_pct": -4.1,
+   "prev_fy_production_note": "2,954 thousand boe a day available for sale vs 3,080, FY2015 20-F",
+   "tax_rate": -0.0747,
+   "tax_note": "FY15 effective rate: taxation -$153M / income before taxation $2,047M (FY2015 20-F)",
+   "fcf_b": 3.68,
+   "fcf_label": "FY15",
+   "fcf_note": "operating cash flow $29,810M less capital expenditure $26,131M",
+   "cash_return_text": "$409M of share repurchases and $9,370M of dividends paid in FY15",
+   "business_line": "oil and gas exploration and production (Upstream), refining, marketing and chemicals (Downstream)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the Class A ADS (two ordinary shares; one Royal Dutch share before the 2005 unification), each year from the latest annual report that gives it, all on IFRS; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs; 2015 is excluded: distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)",
+   "groups": [
+    [
+     "Upstream",
+     28.48,
+     -37.0
+    ],
+    [
+     "Downstream",
+     236.384,
+     -37.1
+    ]
+   ],
+   "groups_basis": "FY15 revenue from third parties by segment (FY2015 20-F; corporate not shown)",
+   "dividend_annual": 3.76,
+   "dividend_note": "$0.47 per ordinary share, $0.94 per ADR for Q4 2015 (interim dividend announcement of the same day as the results)",
+   "dividend_published": "2016-02-04"
+  },
+  {
+   "published": "2017-03-09",
+   "source": "RS120",
+   "sources": [
+    "RS120",
+    "RS109",
+    "RS92",
+    "RS76",
+    "RS63",
+    "RS53"
+   ],
+   "company": "Royal Dutch Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "RDS.A",
+   "fy_label": "FY16",
+   "kind": "DURABLE",
+   "why": "'We explore for crude oil and natural gas worldwide, both in conventional fields and from sources such as tight rock, shale and coal formations.'; 'We are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. We seek to differentiate our products; however, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels and additional compliance obligations, and therefore could adversely impact our costs and/or revenue.' (its own FY2016 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings",
+   "why_theme_tail": true,
+   "theme_doc": "FY2016 20-F",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming"
+   },
+   "fiscal_year_ends": {
+    "2016": "2016-12-31"
+   },
+   "eps_normalized": {
+    "2007": 9.98,
+    "2008": 8.52,
+    "2009": 4.08,
+    "2010": 6.56,
+    "2011": 9.92,
+    "2012": 8.52,
+    "2013": 5.2,
+    "2014": 4.72,
+    "2016": 1.16
+   },
+   "eps_sources": {
+    "2007": "RS53",
+    "2008": "RS63",
+    "2009": "RS76",
+    "2010": "RS92",
+    "2011": "RS109",
+    "2012": "RS120",
+    "2013": "RS120",
+    "2014": "RS120",
+    "2016": "RS120"
+   },
+   "eps_excluded": {
+    "2015": "distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)"
+   },
+   "revenue_usd_b": {
+    "2007": 355.782,
+    "2008": 458.361,
+    "2009": 278.188,
+    "2010": 368.056,
+    "2011": 470.171,
+    "2012": 467.153,
+    "2013": 451.235,
+    "2014": 421.105,
+    "2015": 264.96,
+    "2016": 233.591
+   },
+   "revenue_sources": {
+    "2007": "RS53",
+    "2008": "RS63",
+    "2009": "RS76",
+    "2010": "RS92",
+    "2011": "RS109",
+    "2012": "RS120",
+    "2013": "RS120",
+    "2014": "RS120",
+    "2015": "RS120",
+    "2016": "RS120"
+   },
+   "diluted_shares_m": {
+    "2007": 3141.88,
+    "2008": 3085.745,
+    "2009": 3064.461,
+    "2010": 3069.65,
+    "2011": 3110.85,
+    "2012": 3133.9,
+    "2013": 3146.7,
+    "2014": 3155.8,
+    "2015": 3196.9,
+    "2016": 3945.85
+   },
+   "shares_sources": {
+    "2007": "RS53",
+    "2008": "RS63",
+    "2009": "RS76",
+    "2010": "RS92",
+    "2011": "RS109",
+    "2012": "RS120",
+    "2013": "RS120",
+    "2014": "RS120",
+    "2015": "RS120",
+    "2016": "RS120"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 2.4,
+   "prev_fy_pretax_margin_note": "FY16 income before taxation $5,606M / revenue $233,591M (FY2016 20-F)",
+   "prev_fy_sales_growth": -11.8,
+   "prev_fy_production_pct": 24.2,
+   "prev_fy_production_note": "3,668 thousand boe a day available for sale vs 2,954, FY2016 20-F",
+   "tax_rate": 0.1479,
+   "tax_note": "FY16 effective rate: taxation $829M / income before taxation $5,606M (FY2016 20-F)",
+   "fcf_b": -1.5,
+   "fcf_label": "FY16",
+   "fcf_note": "operating cash flow $20,615M less capital expenditure $22,116M",
+   "cash_return_text": "no share repurchases and $9,677M of dividends paid in FY16",
+   "business_line": "liquefied natural gas (Integrated Gas), oil and gas exploration and production (Upstream), refining, marketing and chemicals (Downstream)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the Class A ADS (two ordinary shares; one Royal Dutch share before the 2005 unification), each year from the latest annual report that gives it, all on IFRS; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs; 2015 is excluded: distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)",
+   "groups": [
+    [
+     "Integrated Gas",
+     25.282,
+     16.3
+    ],
+    [
+     "Upstream",
+     6.412,
+     -4.9
+    ],
+    [
+     "Downstream",
+     201.823,
+     -14.6
+    ]
+   ],
+   "groups_basis": "FY16 revenue from third parties by segment (FY2016 20-F; corporate not shown)",
+   "dividend_annual": 3.76,
+   "dividend_note": "$0.47 per ordinary share, $0.94 per ADR for Q4 2016 (interim dividend announcement of the same day as the results)",
+   "dividend_published": "2017-02-02"
   }
  ],
  "prints": [
@@ -2555,6 +3511,775 @@
    "production_pct": -1.7,
    "product_sales_pct": 1.7,
    "chemical_sales_pct": -1.7
+  },
+  {
+   "quarter": "Q4 2013",
+   "fy": 2013,
+   "q": 4,
+   "published": "2014-01-30",
+   "source": "RS75",
+   "release": "January 30",
+   "release_time": "announced January 30, 2014; 6-K accepted 10:32 ET, during the session",
+   "period_end": "2013-12-31",
+   "raw": {
+    "rev_m": 109243.0,
+    "rev_prior_m": 118047.0,
+    "pretax_m": 5960.0,
+    "pretax_prior_m": 12447.0,
+    "oe_kbd": 3251.0,
+    "oe_prior_kbd": 3414.0,
+    "pps_kbd": 6038.0,
+    "pps_prior_kbd": 6367.0,
+    "chem_kt": 4412.0,
+    "chem_prior_kt": 4620.0
+   },
+   "sales_note": "revenue $109,243M vs $118,047M",
+   "pretax_margin_note": "income before taxation $5,960M vs $12,447M",
+   "production_note": "Fourth quarter 2013 production was 3,251 thousand boe/d compared with 3,414 thousand boe/d a year ago.",
+   "eps_q": 0.56,
+   "eps_q_prior": 2.14,
+   "eps_note": "diluted EPS $0.28 vs $1.07 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.34 vs $1.17 (basic), and identified items of -$763M in it",
+   "diluted_shares_m": 3137.55,
+   "cash_b": 9.696,
+   "cash_note": "cash and cash equivalents $9,696M",
+   "capex_note": "$16.3 billion",
+   "next_print": "Q1 2014 results (scheduled for May 1, 2014)",
+   "cash_return_text": "'Total dividends distributed in the fourth quarter 2013 were some $2.8 billion, of which $1.2 billion were settled by issuing some 37.3 million A shares under the Scrip Dividend Programme for the third quarter 2013.' 'During the fourth quarter some 27.2 million shares were bought back for cancellation for a consideration of $1.0 billion.'",
+   "sales_b": 109.243,
+   "sales_pct": -7.5,
+   "pretax_margin": 5.46,
+   "pretax_margin_bp": -508.8,
+   "production_pct": -4.8,
+   "product_sales_pct": -5.2,
+   "chemical_sales_pct": -4.5,
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": 5.2,
+    "revenue_usd_b": 451.235,
+    "diluted_shares_m": 3146.7,
+    "normalization_note": "FY13 $5.20, twice the Q4 2013 release's diluted $2.60 per ordinary share; 2012 $8.52, as the same release restates it for the revised IAS 19",
+    "pretax_margin": 7.44,
+    "pretax_margin_note": "FY13 income before taxation $33,592M / revenue $451,235M (Q4 2013 release)",
+    "sales_growth": -3.4,
+    "production_pct": -1.9,
+    "production_note": "3,199 thousand boe a day vs 3,262, Q4 2013 release",
+    "tax_rate": 0.508,
+    "tax_note": "FY13 effective rate: taxation $17,066M / income before taxation $33,592M",
+    "restates": {
+     "2012": 8.52
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2014",
+   "fy": 2014,
+   "q": 1,
+   "published": "2014-04-30",
+   "source": "RS78",
+   "release": "April 30",
+   "release_time": "announced April 30, 2014; 6-K accepted 08:55 ET, before the open",
+   "period_end": "2014-03-31",
+   "raw": {
+    "rev_m": 109658.0,
+    "rev_prior_m": 112810.0,
+    "pretax_m": 8545.0,
+    "pretax_prior_m": 13298.0,
+    "oe_kbd": 3245.0,
+    "oe_prior_kbd": 3559.0,
+    "pps_kbd": 6319.0,
+    "pps_prior_kbd": 6004.0,
+    "chem_kt": 4285.0,
+    "chem_prior_kt": 4143.0
+   },
+   "sales_note": "revenue $109,658M vs $112,810M",
+   "pretax_margin_note": "income before taxation $8,545M vs $13,298M",
+   "production_note": "First quarter 2014 production was 3,245 thousand boe/d compared with 3,559 thousand boe/d a year ago.",
+   "eps_q": 1.44,
+   "eps_q_prior": 2.58,
+   "eps_note": "diluted EPS $0.72 vs $1.29 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.71 vs $1.26 (basic), and identified items of -$2,862M in it",
+   "diluted_shares_m": 3144.45,
+   "cash_b": 11.924,
+   "cash_note": "cash and cash equivalents $11,924M",
+   "capex_note": "$10.7 billion",
+   "next_print": "Q2 2014 results (scheduled for July 31, 2014)",
+   "cash_return_text": "'Total dividends distributed in the quarter were some $2.8 billion, of which $1.3 billion were settled under the Scrip Dividend Programme.' 'During the first quarter some 32.4 million shares were bought back for cancellation for a consideration of some $1.2 billion.'",
+   "sales_b": 109.658,
+   "sales_pct": -2.8,
+   "pretax_margin": 7.79,
+   "pretax_margin_bp": -399.6,
+   "production_pct": -8.8,
+   "product_sales_pct": 5.2,
+   "chemical_sales_pct": 3.4
+  },
+  {
+   "quarter": "Q2 2014",
+   "fy": 2014,
+   "q": 2,
+   "published": "2014-07-31",
+   "source": "RS83",
+   "release": "July 31",
+   "release_time": "announced July 31, 2014; 6-K accepted 09:06 ET, before the open",
+   "period_end": "2014-06-30",
+   "raw": {
+    "rev_m": 111222.0,
+    "rev_prior_m": 112669.0,
+    "pretax_m": 9123.0,
+    "pretax_prior_m": 5372.0,
+    "oe_kbd": 3077.0,
+    "oe_prior_kbd": 3062.0,
+    "pps_kbd": 6453.0,
+    "pps_prior_kbd": 6212.0,
+    "chem_kt": 4387.0,
+    "chem_prior_kt": 4211.0
+   },
+   "sales_note": "revenue $111,222M vs $112,669M",
+   "pretax_margin_note": "income before taxation $9,123M vs $5,372M",
+   "production_note": "Second quarter 2014 production was 3,077 thousand boe/d compared with 3,062 thousand boe/d a year ago.",
+   "eps_q": 1.68,
+   "eps_q_prior": 0.54,
+   "eps_note": "diluted EPS $0.84 vs $0.27 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.81 vs $0.38 (basic), and identified items of -$979M in it",
+   "diluted_shares_m": 3161.7,
+   "cash_b": 15.419,
+   "cash_note": "cash and cash equivalents $15,419M",
+   "capex_note": "$8.5 billion",
+   "next_print": "Q3 2014 results (scheduled for October 30, 2014)",
+   "cash_return_text": "'Total dividends distributed in the quarter were $3.0 billion, of which $1.0 billion were settled under the Scrip Dividend Programme.' 'During the second quarter some 8.6 million A shares were bought back for cancellation for a consideration of $0.3 billion.'",
+   "sales_b": 111.222,
+   "sales_pct": -1.3,
+   "pretax_margin": 8.2,
+   "pretax_margin_bp": 343.5,
+   "production_pct": 0.5,
+   "product_sales_pct": 3.9,
+   "chemical_sales_pct": 4.2
+  },
+  {
+   "quarter": "Q3 2014",
+   "fy": 2014,
+   "q": 3,
+   "published": "2014-10-30",
+   "source": "RS86",
+   "release": "October 30",
+   "release_time": "announced October 30, 2014; 6-K accepted 12:48 ET, during the session",
+   "period_end": "2014-09-30",
+   "raw": {
+    "rev_m": 107851.0,
+    "rev_prior_m": 116513.0,
+    "pretax_m": 8118.0,
+    "pretax_prior_m": 8962.0,
+    "oe_kbd": 2790.0,
+    "oe_prior_kbd": 2931.0,
+    "pps_kbd": 6295.0,
+    "pps_prior_kbd": 6398.0,
+    "chem_kt": 4441.0,
+    "chem_prior_kt": 4620.0
+   },
+   "sales_note": "revenue $107,851M vs $116,513M",
+   "pretax_margin_note": "income before taxation $8,118M vs $8,962M",
+   "production_note": "Third quarter 2014 production was 2,790 thousand boe/d compared with 2,931 thousand boe/d a year ago.",
+   "eps_q": 1.4,
+   "eps_q_prior": 1.5,
+   "eps_note": "diluted EPS $0.70 vs $0.75 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.83 vs $0.68 (basic), and identified items of -$581M in it",
+   "diluted_shares_m": 3167.05,
+   "cash_b": 19.027,
+   "cash_note": "cash and cash equivalents $19,027M",
+   "capex_note": "$8.5 billion",
+   "next_print": "Q4 2014 results (scheduled for January 29, 2015)",
+   "cash_return_text": "'Total cash dividends paid to shareholders in the third quarter 2014 were $3.0 billion.' 'During the third quarter some 18.5 million shares were bought back for cancellation for a consideration of $0.8 billion.'",
+   "sales_b": 107.851,
+   "sales_pct": -7.4,
+   "pretax_margin": 7.53,
+   "pretax_margin_bp": -16.5,
+   "production_pct": -4.8,
+   "product_sales_pct": -1.6,
+   "chemical_sales_pct": -3.9
+  },
+  {
+   "quarter": "Q4 2014",
+   "fy": 2014,
+   "q": 4,
+   "published": "2015-01-29",
+   "source": "RS89",
+   "release": "January 29",
+   "release_time": "announced January 29, 2015; 6-K accepted 08:40 ET, before the open",
+   "period_end": "2014-12-31",
+   "raw": {
+    "rev_m": 92374.0,
+    "rev_prior_m": 109243.0,
+    "pretax_m": 2808.0,
+    "pretax_prior_m": 5960.0,
+    "oe_kbd": 3213.0,
+    "oe_prior_kbd": 3251.0,
+    "pps_kbd": 6392.0,
+    "pps_prior_kbd": 6038.0,
+    "chem_kt": 3895.0,
+    "chem_prior_kt": 4412.0
+   },
+   "sales_note": "revenue $92,374M vs $109,243M",
+   "pretax_margin_note": "income before taxation $2,808M vs $5,960M",
+   "production_note": "Fourth quarter 2014 production was 3,213 thousand boe/d compared with 3,251 thousand boe/d a year ago.",
+   "eps_q": 0.24,
+   "eps_q_prior": 0.56,
+   "eps_note": "diluted EPS $0.12 vs $0.28 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.66 vs $0.34 (basic), and identified items of +$901M in it",
+   "diluted_shares_m": 3150.55,
+   "cash_b": 21.607,
+   "cash_note": "cash and cash equivalents $21,607M",
+   "capex_note": "$9.7 billion",
+   "next_print": "Q1 2015 results (scheduled for April 30, 2015)",
+   "cash_return_text": "'Total cash dividends paid to shareholders in the fourth quarter 2014 were $3.0 billion.' 'During the fourth quarter some 27.4 million shares were bought back for cancellation for a consideration of $1.0 billion.'",
+   "sales_b": 92.374,
+   "sales_pct": -15.4,
+   "pretax_margin": 3.04,
+   "pretax_margin_bp": -241.6,
+   "production_pct": -1.2,
+   "product_sales_pct": 5.9,
+   "chemical_sales_pct": -11.7,
+   "fy_actual": {
+    "fy": 2014,
+    "fy_label": "FY14",
+    "eps_normalized": 4.76,
+    "revenue_usd_b": 421.105,
+    "diluted_shares_m": 3155.8,
+    "normalization_note": "FY14 $4.76, twice the Q4 2014 release's diluted $2.38 per ordinary share",
+    "pretax_margin": 6.79,
+    "pretax_margin_note": "FY14 income before taxation $28,594M / revenue $421,105M (Q4 2014 release)",
+    "sales_growth": -6.7,
+    "production_pct": -3.7,
+    "production_note": "3,080 thousand boe a day vs 3,199, Q4 2014 release",
+    "tax_rate": 0.4786,
+    "tax_note": "FY14 effective rate: taxation $13,686M / income before taxation $28,594M"
+   },
+   "corrected": [
+    {
+     "published": "2015-01-30",
+     "source": "RS90",
+     "eps_q": 0.18,
+     "eps_note": "diluted EPS $0.09 vs $0.28 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.66 vs $0.34 (basic), and identified items of +$901M in it; earnings per share as corrected on 2015-01-30 for a stock valuation error (RS90)",
+     "fy_actual": {
+      "eps_normalized": 4.72,
+      "normalization_note": "FY14 $4.72, twice the corrected diluted $2.36 per ordinary share (6-K of 2015-01-30)"
+     }
+    },
+    {
+     "published": "2015-02-02",
+     "source": "RS91",
+     "raw": {
+      "rev_m": 92374.0,
+      "rev_prior_m": 109243.0,
+      "pretax_m": 2528.0,
+      "pretax_prior_m": 5960.0,
+      "oe_kbd": 3213.0,
+      "oe_prior_kbd": 3251.0,
+      "pps_kbd": 6392.0,
+      "pps_prior_kbd": 6038.0,
+      "chem_kt": 3895.0,
+      "chem_prior_kt": 4412.0
+     },
+     "eps_q": 0.18,
+     "sales_b": 92.374,
+     "sales_pct": -15.4,
+     "pretax_margin": 2.74,
+     "pretax_margin_bp": -271.9,
+     "production_pct": -1.2,
+     "product_sales_pct": 5.9,
+     "chemical_sales_pct": -11.7,
+     "pretax_margin_note": "income before taxation $2,528M vs $5,960M (as amended on 2015-02-02)",
+     "eps_note": "diluted EPS $0.09 vs $0.28 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.66 vs $0.34 (basic), and identified items of +$901M in it; earnings per share as corrected on 2015-01-30 for a stock valuation error (RS91)",
+     "fy_actual": {
+      "eps_normalized": 4.72,
+      "normalization_note": "FY14 $4.72, twice the amended Q4 2014 release's diluted $2.36 per ordinary share",
+      "pretax_margin": 6.72,
+      "pretax_margin_note": "FY14 income before taxation $28,314M / revenue $421,105M (Q4 2014 release)",
+      "tax_rate": 0.4798,
+      "tax_note": "FY14 effective rate: taxation $13,584M / income before taxation $28,314M"
+     }
+    }
+   ]
+  },
+  {
+   "quarter": "Q1 2015",
+   "fy": 2015,
+   "q": 1,
+   "published": "2015-04-30",
+   "source": "RS95",
+   "release": "April 30",
+   "release_time": "announced April 30, 2015; 6-K accepted 11:19 ET, during the session",
+   "period_end": "2015-03-31",
+   "raw": {
+    "rev_m": 65706.0,
+    "rev_prior_m": 109658.0,
+    "pretax_m": 5839.0,
+    "pretax_prior_m": 8545.0,
+    "oe_kbd": 3166.0,
+    "oe_prior_kbd": 3245.0,
+    "pps_kbd": 6313.0,
+    "pps_prior_kbd": 6319.0,
+    "chem_kt": 4192.0,
+    "chem_prior_kt": 4285.0
+   },
+   "sales_note": "revenue $65,706M vs $109,658M",
+   "pretax_margin_note": "income before taxation $5,839M vs $8,545M",
+   "production_note": "First quarter 2015 production was 3,166 thousand boe/d compared with 3,245 thousand boe/d a year ago.",
+   "eps_q": 1.38,
+   "eps_q_prior": 1.44,
+   "eps_note": "diluted EPS $0.69 vs $0.72 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.76 vs $0.71 (basic), and identified items of +$1,515M in it",
+   "diluted_shares_m": 3188.5,
+   "cash_b": 19.867,
+   "cash_note": "cash and cash equivalents $19,867M",
+   "capex_note": "$6.8 billion",
+   "next_print": "Q2 2015 results (scheduled for July 30, 2015)",
+   "cash_return_text": "'Cash dividends paid to Royal Dutch Shell plc shareholders in the first quarter 2015 were $2.9 billion.' 'During the first quarter some 12.7 million shares were bought back for cancellation for a consideration of $0.4 billion.'",
+   "sales_b": 65.706,
+   "sales_pct": -40.1,
+   "pretax_margin": 8.89,
+   "pretax_margin_bp": 109.4,
+   "production_pct": -2.4,
+   "product_sales_pct": -0.1,
+   "chemical_sales_pct": -2.2
+  },
+  {
+   "quarter": "Q2 2015",
+   "fy": 2015,
+   "q": 2,
+   "published": "2015-07-30",
+   "source": "RS98",
+   "release": "July 30",
+   "release_time": "announced July 30, 2015; 6-K accepted 08:18 ET, before the open",
+   "period_end": "2015-06-30",
+   "raw": {
+    "rev_m": 72402.0,
+    "rev_prior_m": 111222.0,
+    "pretax_m": 5572.0,
+    "pretax_prior_m": 9123.0,
+    "oe_kbd": 2731.0,
+    "oe_prior_kbd": 3077.0,
+    "pps_kbd": 6531.0,
+    "pps_prior_kbd": 6453.0,
+    "chem_kt": 4326.0,
+    "chem_prior_kt": 4387.0
+   },
+   "sales_note": "revenue $72,402M vs $111,222M",
+   "pretax_margin_note": "income before taxation $5,572M vs $9,123M",
+   "production_note": "Second quarter 2015 production was 2,731 thousand boe/d compared with 3,077 thousand boe/d a year ago.",
+   "eps_q": 1.24,
+   "eps_q_prior": 1.68,
+   "eps_note": "diluted EPS $0.62 vs $0.84 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.53 vs $0.81 (basic), and identified items of -$474M in it",
+   "diluted_shares_m": 3191.95,
+   "cash_b": 26.981,
+   "cash_note": "cash and cash equivalents $26,981M",
+   "capex_note": "$7.1 billion",
+   "next_print": "Q3 2015 results (scheduled for October 29, 2015)",
+   "cash_return_text": "'Total dividends distributed to Royal Dutch Shell plc shareholders in the quarter were $3.0 billion, of which $0.7 billion were settled under the Scrip Dividend Programme.'",
+   "sales_b": 72.402,
+   "sales_pct": -34.9,
+   "pretax_margin": 7.7,
+   "pretax_margin_bp": -50.7,
+   "production_pct": -11.2,
+   "product_sales_pct": 1.2,
+   "chemical_sales_pct": -1.4
+  },
+  {
+   "quarter": "Q3 2015",
+   "fy": 2015,
+   "q": 3,
+   "published": "2015-10-29",
+   "source": "RS102",
+   "release": "October 29",
+   "release_time": "announced October 29, 2015; 6-K accepted 12:20 ET, during the session",
+   "period_end": "2015-09-30",
+   "raw": {
+    "rev_m": 68706.0,
+    "rev_prior_m": 107851.0,
+    "pretax_m": -9123.0,
+    "pretax_prior_m": 8118.0,
+    "oe_kbd": 2880.0,
+    "oe_prior_kbd": 2790.0,
+    "pps_kbd": 6586.0,
+    "pps_prior_kbd": 6295.0,
+    "chem_kt": 4452.0,
+    "chem_prior_kt": 4441.0
+   },
+   "sales_note": "revenue $68,706M vs $107,851M",
+   "pretax_margin_note": "income before taxation -$9,123M vs $8,118M",
+   "production_note": "Third quarter 2015 production was 2,880 thousand boe/d compared with 2,790 thousand boe/d a year ago.",
+   "eps_q": -2.32,
+   "eps_q_prior": 1.4,
+   "eps_note": "diluted EPS -$1.16 vs $0.70 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis -$0.97 vs $0.83 (basic), and identified items of -$7,890M in it",
+   "diluted_shares_m": 3198.45,
+   "cash_b": 31.846,
+   "cash_note": "cash and cash equivalents $31,846M",
+   "capex_note": "$7.1 billion",
+   "next_print": "Q4 2015 results (scheduled for February 4, 2016)",
+   "cash_return_text": "'Total dividends distributed to Royal Dutch Shell plc shareholders in the quarter were $3.0 billion, of which $0.7 billion were settled under the Scrip Dividend Programme.'",
+   "sales_b": 68.706,
+   "sales_pct": -36.3,
+   "pretax_margin": -13.28,
+   "pretax_margin_bp": -2080.5,
+   "production_pct": 3.2,
+   "product_sales_pct": 4.6,
+   "chemical_sales_pct": 0.2
+  },
+  {
+   "quarter": "Q4 2015",
+   "fy": 2015,
+   "q": 4,
+   "published": "2016-02-04",
+   "source": "RS106",
+   "release": "February 4",
+   "release_time": "announced February 4, 2016; 6-K accepted 09:50 ET, during the session",
+   "period_end": "2015-12-31",
+   "raw": {
+    "rev_m": 58146.0,
+    "rev_prior_m": 92374.0,
+    "pretax_m": -241.0,
+    "pretax_prior_m": 2528.0,
+    "oe_kbd": 3039.0,
+    "oe_prior_kbd": 3213.0,
+    "pps_kbd": 6297.0,
+    "pps_prior_kbd": 6392.0,
+    "chem_kt": 4178.0,
+    "chem_prior_kt": 3895.0
+   },
+   "sales_note": "revenue $58,146M vs $92,374M",
+   "pretax_margin_note": "income before taxation -$241M vs $2,528M",
+   "production_note": "Fourth quarter 2015 production was 3,039 thousand boe/d compared with 3,213 thousand boe/d a year ago.",
+   "eps_q": 0.3,
+   "eps_q_prior": 0.18,
+   "eps_note": "diluted EPS $0.15 vs $0.09 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.29 vs $0.66 (basic), and identified items of +$15M in it",
+   "diluted_shares_m": 3208.05,
+   "cash_b": 31.752,
+   "cash_note": "cash and cash equivalents $31,752M",
+   "capex_note": "$7.9 billion",
+   "next_print": "Q1 2016 results (scheduled for May 4, 2016)",
+   "cash_return_text": "'Total dividends distributed to Royal Dutch Shell plc shareholders in the quarter were $3.0 billion, of which $1.2 billion were settled under the Scrip Dividend Programme.' 'some 12.7 million shares were bought back for cancellation for a consideration of $0.4 billion.'",
+   "sales_b": 58.146,
+   "sales_pct": -37.1,
+   "pretax_margin": -0.41,
+   "pretax_margin_bp": -315.1,
+   "production_pct": -5.4,
+   "product_sales_pct": -1.5,
+   "chemical_sales_pct": 7.3,
+   "fy_actual": {
+    "fy": 2015,
+    "fy_label": "FY15",
+    "eps_normalized": null,
+    "revenue_usd_b": 264.96,
+    "diluted_shares_m": 3196.9,
+    "normalization_note": "FY15 is excluded",
+    "pretax_margin": 0.77,
+    "pretax_margin_note": "FY15 income before taxation $2,047M / revenue $264,960M (Q4 2015 release)",
+    "sales_growth": -37.1,
+    "production_pct": -4.1,
+    "production_note": "2,954 thousand boe a day vs 3,080, Q4 2015 release",
+    "tax_rate": -0.0747,
+    "tax_note": "FY15 effective rate: taxation -$153M / income before taxation $2,047M",
+    "excluded_note": "distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)"
+   }
+  },
+  {
+   "quarter": "Q1 2016",
+   "fy": 2016,
+   "q": 1,
+   "published": "2016-05-04",
+   "source": "RS111",
+   "release": "May 4",
+   "release_time": "announced May 4, 2016; 6-K accepted 09:13 ET, before the open",
+   "period_end": "2016-03-31",
+   "raw": {
+    "rev_m": 48554.0,
+    "rev_prior_m": 65706.0,
+    "pretax_m": -642.0,
+    "pretax_prior_m": 5839.0,
+    "oe_kbd": 3661.0,
+    "oe_prior_kbd": 3166.0,
+    "pps_kbd": 6225.0,
+    "pps_prior_kbd": 6313.0,
+    "chem_kt": 4050.0,
+    "chem_prior_kt": 4192.0
+   },
+   "sales_note": "revenue $48,554M vs $65,706M",
+   "pretax_margin_note": "income before taxation -$642M vs $5,839M",
+   "production_note": "Oil and gas production for the first quarter 2016 was 3,661 thousand boe/d, an increase of 16% compared with the first quarter 2015.",
+   "eps_q": 0.14,
+   "eps_q_prior": 1.38,
+   "eps_note": "diluted EPS $0.07 vs $0.69 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.11 vs $0.76 (basic), and identified items of -$739M in it",
+   "diluted_shares_m": 3615.2,
+   "cash_b": 11.019,
+   "cash_note": "cash and cash equivalents $11,019M",
+   "capex_note": "$59.0 billion including $52.9 billion for BG Group",
+   "next_print": "Q2 2016 results (scheduled for July 28, 2016)",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $3.7 billion, of which $1.5 billion were settled by issuing 65.7 million A shares under the Scrip Dividend Programme.'",
+   "sales_b": 48.554,
+   "sales_pct": -26.1,
+   "pretax_margin": -1.32,
+   "pretax_margin_bp": -1020.9,
+   "production_pct": 15.6,
+   "product_sales_pct": -1.4,
+   "chemical_sales_pct": -3.4
+  },
+  {
+   "quarter": "Q2 2016",
+   "fy": 2016,
+   "q": 2,
+   "published": "2016-07-28",
+   "source": "RS114",
+   "release": "July 28",
+   "release_time": "announced July 28, 2016; 6-K accepted 12:07 ET, during the session",
+   "period_end": "2016-06-30",
+   "raw": {
+    "rev_m": 58415.0,
+    "rev_prior_m": 72402.0,
+    "pretax_m": 961.0,
+    "pretax_prior_m": 5572.0,
+    "oe_kbd": 3508.0,
+    "oe_prior_kbd": 2731.0,
+    "pps_kbd": 6595.0,
+    "pps_prior_kbd": 6531.0,
+    "chem_kt": 4248.0,
+    "chem_prior_kt": 4326.0
+   },
+   "sales_note": "revenue $58,415M vs $72,402M",
+   "pretax_margin_note": "income before taxation $961M vs $5,572M",
+   "production_note": "Oil and gas production for the second quarter 2016 was 3,508 thousand boe/d, an increase of 28% compared with the second quarter 2015.",
+   "eps_q": 0.3,
+   "eps_q_prior": 1.24,
+   "eps_note": "diluted EPS $0.15 vs $0.62 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.03 vs $0.53 (basic), and identified items of -$806M in it",
+   "diluted_shares_m": 4026.65,
+   "cash_b": 15.222,
+   "cash_note": "cash and cash equivalents $15,222M",
+   "capex_note": "$6.3 billion",
+   "next_print": "Q3 2016 results (scheduled for November 1, 2016)",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $3.7 billion, of which $1.2 billion were settled by issuing 50.5 million A shares under the Scrip Dividend Programme.'",
+   "sales_b": 58.415,
+   "sales_pct": -19.3,
+   "pretax_margin": 1.65,
+   "pretax_margin_bp": -605.1,
+   "production_pct": 28.5,
+   "product_sales_pct": 1.0,
+   "chemical_sales_pct": -1.8
+  },
+  {
+   "quarter": "Q3 2016",
+   "fy": 2016,
+   "q": 3,
+   "published": "2016-11-01",
+   "source": "RS116",
+   "release": "November 1",
+   "release_time": "announced November 1, 2016; 6-K accepted 12:13 ET, during the session",
+   "period_end": "2016-09-30",
+   "raw": {
+    "rev_m": 61855.0,
+    "rev_prior_m": 68706.0,
+    "pretax_m": 1859.0,
+    "pretax_prior_m": -9123.0,
+    "oe_kbd": 3595.0,
+    "oe_prior_kbd": 2880.0,
+    "pps_kbd": 6647.0,
+    "pps_prior_kbd": 6586.0,
+    "chem_kt": 4580.0,
+    "chem_prior_kt": 4452.0
+   },
+   "sales_note": "revenue $61,855M vs $68,706M",
+   "pretax_margin_note": "income before taxation $1,859M vs -$9,123M",
+   "production_note": "Oil and gas production for the third quarter 2016 was 3,595 thousand boe/d, an increase of 25% compared with the third quarter 2015.",
+   "eps_q": 0.34,
+   "eps_q_prior": -2.32,
+   "eps_note": "diluted EPS $0.17 vs -$1.16 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.18 vs -$0.97 (basic), and identified items of -$1,344M in it",
+   "diluted_shares_m": 4053.85,
+   "cash_b": 19.984,
+   "cash_note": "cash and cash equivalents $19,984M",
+   "capex_note": "$7.7 billion",
+   "next_print": "Q4 2016 results (scheduled for February 2, 2017)",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $3.8 billion, of which $1.1 billion were settled by issuing 44.1 million A shares under the Scrip Dividend Programme.'",
+   "sales_b": 61.855,
+   "sales_pct": -10.0,
+   "pretax_margin": 3.01,
+   "pretax_margin_bp": 1628.4,
+   "production_pct": 24.8,
+   "product_sales_pct": 0.9,
+   "chemical_sales_pct": 2.9
+  },
+  {
+   "quarter": "Q4 2016",
+   "fy": 2016,
+   "q": 4,
+   "published": "2017-02-02",
+   "source": "RS118",
+   "release": "February 2",
+   "release_time": "announced February 2, 2017; 6-K accepted 11:40 ET, during the session",
+   "period_end": "2016-12-31",
+   "raw": {
+    "rev_m": 64767.0,
+    "rev_prior_m": 58146.0,
+    "pretax_m": 3428.0,
+    "pretax_prior_m": -241.0,
+    "oe_kbd": 3905.0,
+    "oe_prior_kbd": 3039.0,
+    "pps_kbd": 6464.0,
+    "pps_prior_kbd": 6297.0,
+    "chem_kt": 4414.0,
+    "chem_prior_kt": 4178.0
+   },
+   "sales_note": "revenue $64,767M vs $58,146M",
+   "pretax_margin_note": "income before taxation $3,428M vs -$241M",
+   "production_note": "Oil and gas production for the fourth quarter 2016 was 3,905 thousand boe/d, an increase of 28% compared with the fourth quarter 2015.",
+   "eps_q": 0.38,
+   "eps_q_prior": 0.3,
+   "eps_note": "diluted EPS $0.19 vs $0.15 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.13 vs $0.29 (basic), and identified items of -$763M in it",
+   "diluted_shares_m": 4085.05,
+   "cash_b": 19.13,
+   "cash_note": "cash and cash equivalents $19,130M",
+   "capex_note": "$6.9 billion",
+   "next_print": "Q1 2017 results (scheduled for May 4, 2017)",
+   "cash_return_text": "'Total dividends distributed to shareholders in the fourth quarter 2016 were $3.8 billion, of which $1.5 billion were settled by issuing 58.9 million A shares under the Scrip Dividend Programme.'",
+   "sales_b": 64.767,
+   "sales_pct": 11.4,
+   "pretax_margin": 5.29,
+   "pretax_margin_bp": 570.7,
+   "production_pct": 28.5,
+   "product_sales_pct": 2.7,
+   "chemical_sales_pct": 5.6,
+   "fy_actual": {
+    "fy": 2016,
+    "fy_label": "FY16",
+    "eps_normalized": 1.16,
+    "revenue_usd_b": 233.591,
+    "diluted_shares_m": 3945.85,
+    "normalization_note": "FY16 $1.16, twice the Q4 2016 release's diluted $0.58 per ordinary share",
+    "pretax_margin": 2.4,
+    "pretax_margin_note": "FY16 income before taxation $5,606M / revenue $233,591M (Q4 2016 release)",
+    "sales_growth": -11.8,
+    "production_pct": 24.2,
+    "production_note": "3,668 thousand boe a day vs 2,954, Q4 2016 release",
+    "tax_rate": 0.1479,
+    "tax_note": "FY16 effective rate: taxation $829M / income before taxation $5,606M"
+   }
+  },
+  {
+   "quarter": "Q1 2017",
+   "fy": 2017,
+   "q": 1,
+   "published": "2017-05-04",
+   "source": "RS122",
+   "release": "May 4",
+   "release_time": "announced May 4, 2017; 6-K accepted 11:28 ET, during the session",
+   "period_end": "2017-03-31",
+   "raw": {
+    "rev_m": 71796.0,
+    "rev_prior_m": 48554.0,
+    "pretax_m": 3370.0,
+    "pretax_prior_m": -642.0,
+    "oe_kbd": 3752.0,
+    "oe_prior_kbd": 3661.0,
+    "pps_kbd": 6508.0,
+    "pps_prior_kbd": 6225.0,
+    "chem_kt": 4546.0,
+    "chem_prior_kt": 4050.0
+   },
+   "sales_note": "revenue $71,796M vs $48,554M",
+   "pretax_margin_note": "income before taxation $3,370M vs -$642M",
+   "production_note": "3,752 thousand boe a day available for sale against 3,661 a year earlier",
+   "eps_q": 0.86,
+   "eps_q_prior": 0.14,
+   "eps_note": "diluted EPS $0.43 vs $0.07 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.41 vs $0.11 (basic), and identified items of -$373M in it",
+   "diluted_shares_m": 4111.45,
+   "cash_b": 19.595,
+   "cash_note": "cash and cash equivalents $19,595M",
+   "capex_note": "$4,720M vs $58,975M",
+   "next_print": "Q2 2017 results",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $3.9 billion, of which $1.2 billion were settled by issuing 47.8 million A shares under the Scrip Dividend Programme.'",
+   "sales_b": 71.796,
+   "sales_pct": 47.9,
+   "pretax_margin": 4.69,
+   "pretax_margin_bp": 601.6,
+   "production_pct": 2.5,
+   "product_sales_pct": 4.5,
+   "chemical_sales_pct": 12.2,
+   "production_own_words": true
+  },
+  {
+   "quarter": "Q2 2017",
+   "fy": 2017,
+   "q": 2,
+   "published": "2017-07-27",
+   "source": "RS124",
+   "release": "July 27",
+   "release_time": "announced July 27, 2017; 6-K accepted 11:19 ET, during the session",
+   "period_end": "2017-06-30",
+   "raw": {
+    "rev_m": 72131.0,
+    "rev_prior_m": 58415.0,
+    "pretax_m": 2546.0,
+    "pretax_prior_m": 961.0,
+    "oe_kbd": 3495.0,
+    "oe_prior_kbd": 3508.0,
+    "pps_kbd": 6467.0,
+    "pps_prior_kbd": 6595.0,
+    "chem_kt": 4465.0,
+    "chem_prior_kt": 4248.0
+   },
+   "sales_note": "revenue $72,131M vs $58,415M",
+   "pretax_margin_note": "income before taxation $2,546M vs $961M",
+   "production_note": "3,495 thousand boe a day available for sale against 3,508 a year earlier",
+   "eps_q": 0.38,
+   "eps_q_prior": 0.3,
+   "eps_note": "diluted EPS $0.19 vs $0.15 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.23 vs $0.03 (basic), and identified items of -$1,684M in it",
+   "diluted_shares_m": 4146.15,
+   "cash_b": 23.992,
+   "cash_note": "cash and cash equivalents $23,992M",
+   "capex_note": "$6,766M vs $6,284M",
+   "next_print": "Q3 2017 results",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $3.9 billion, of which $0.9 billion were settled by issuing 33.9 million A shares under the Scrip Dividend Programme.'",
+   "sales_b": 72.131,
+   "sales_pct": 23.5,
+   "pretax_margin": 3.53,
+   "pretax_margin_bp": 188.5,
+   "production_pct": -0.4,
+   "product_sales_pct": -1.9,
+   "chemical_sales_pct": 5.1,
+   "production_own_words": true
+  },
+  {
+   "quarter": "Q3 2017",
+   "fy": 2017,
+   "q": 3,
+   "published": "2017-11-02",
+   "source": "RS126",
+   "release": "November 2",
+   "release_time": "announced November 2, 2017; 6-K accepted 12:08 ET, during the session",
+   "period_end": "2017-09-30",
+   "raw": {
+    "rev_m": 75830.0,
+    "rev_prior_m": 61855.0,
+    "pretax_m": 5662.0,
+    "pretax_prior_m": 1859.0,
+    "oe_kbd": 3657.0,
+    "oe_prior_kbd": 3595.0,
+    "pps_kbd": 6557.0,
+    "pps_prior_kbd": 6647.0,
+    "chem_kt": 4540.0,
+    "chem_prior_kt": 4580.0
+   },
+   "sales_note": "revenue $75,830M vs $61,855M",
+   "pretax_margin_note": "income before taxation $5,662M vs $1,859M",
+   "production_note": "3,657 thousand boe a day available for sale against 3,595 a year earlier",
+   "eps_q": 0.98,
+   "eps_q_prior": 0.34,
+   "eps_note": "diluted EPS $0.49 vs $0.17 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.45 vs $0.18 (basic), and identified items of -$405M in it",
+   "diluted_shares_m": 4162.45,
+   "cash_b": 20.699,
+   "cash_note": "cash and cash equivalents $20,699M",
+   "capex_note": "$5,742M vs $7,705M",
+   "next_print": "Q4 2017 results (scheduled for February 1, 2018)",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $4.0 billion, of which $0.9 billion were settled by issuing 33.8 million A shares under the Scrip Dividend Programme.'",
+   "sales_b": 75.83,
+   "sales_pct": 22.6,
+   "pretax_margin": 7.47,
+   "pretax_margin_bp": 446.1,
+   "production_pct": 1.7,
+   "product_sales_pct": -1.4,
+   "chemical_sales_pct": -0.9,
+   "production_own_words": true
   }
  ],
  "guides": [
@@ -2771,11 +4496,144 @@
    "source": "RS70",
    "quarterly": 0.9,
    "note": "$0.45 per ordinary share, $0.90 per ADR for Q3 2013 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2014-01-30",
+   "source": "RS73",
+   "quarterly": 0.9,
+   "note": "$0.45 per ordinary share, $0.90 per ADR for Q4 2013 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2014-04-30",
+   "source": "RS77",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q1 2014 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2014-07-31",
+   "source": "RS82",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q2 2014 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2014-10-30",
+   "source": "RS85",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q3 2014 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2015-01-29",
+   "source": "RS87",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q4 2014 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2015-04-30",
+   "source": "RS94",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q1 2015 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2015-07-30",
+   "source": "RS97",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q2 2015 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2015-10-29",
+   "source": "RS101",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q3 2015 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2016-02-04",
+   "source": "RS107",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q4 2015 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2016-05-04",
+   "source": "RS110",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q1 2016 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2016-07-28",
+   "source": "RS113",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q2 2016 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2016-11-01",
+   "source": "RS115",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q3 2016 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2017-02-02",
+   "source": "RS117",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q4 2016 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2017-05-04",
+   "source": "RS121",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q1 2017 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2017-07-27",
+   "source": "RS123",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q2 2017 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2017-11-02",
+   "source": "RS125",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q3 2017 (interim dividend announcement of the same day as the results)"
   }
  ],
  "splits": [],
  "company_names": [],
- "events": [],
+ "events": [
+  {
+   "published": "2015-03-12",
+   "source": "RS92",
+   "doc": "FY2014 20-F",
+   "theme": "ENERGY_TRANSITION",
+   "kind": "transition_company_acknowledged",
+   "heading": "Rising climate change concerns could lead to additional regulatory measures that may result in project delays and higher costs.",
+   "risk_quote": "If we are unable to find economically viable, as well as publicly acceptable, solutions that reduce our CO2 emissions for new and existing projects or products, we may experience additional costs, delayed projects, reduced production and reduced demand for hydrocarbons.",
+   "risk_short": "'reduced demand for hydrocarbons'",
+   "offering": "Raízen, our joint venture in Brazil, produces ethanol from sugar cane, and manages a retail network. With an annual production capacity of more than 2 billion litres, it is one of the largest biofuel producers in the world.",
+   "offering_short": "Raízen, its joint venture in Brazil, 'one of the largest biofuel producers in the world'"
+  },
+  {
+   "published": "2016-03-10",
+   "source": "RS109",
+   "doc": "FY2015 20-F",
+   "theme": "ENERGY_TRANSITION",
+   "kind": "transition_company_acknowledged",
+   "heading": "Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels and additional compliance obligations, and therefore could adversely impact our costs and/or revenue.",
+   "risk_quote": "We also expect that GHG regulation will focus more on suppressing demand for fossil fuels. This could result in lower revenue.",
+   "risk_short": "'a decrease in demand for fossil fuels'",
+   "offering": "For example, we are now one of the world’s largest suppliers of low-carbon biofuel through our Raízen joint venture in Brazil, which produces ethanol from sugar cane.",
+   "offering_short": "low-carbon biofuel through Raízen, its joint venture in Brazil"
+  },
+  {
+   "published": "2017-03-09",
+   "source": "RS120",
+   "doc": "FY2016 20-F",
+   "theme": "ENERGY_TRANSITION",
+   "kind": "transition_company_acknowledged",
+   "heading": "Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels and additional compliance obligations, and therefore could adversely impact our costs and/or revenue.",
+   "risk_quote": "We also expect that GHG regulation will focus more on suppressing demand for fossil fuels. This could result in lower revenue.",
+   "risk_short": "'a decrease in demand for fossil fuels'",
+   "offering": "We created a New Energies business in 2016 to further explore opportunities in alternative transport fuels, such as biofuels and hydrogen, along with new ways to connect energy producers and consumers, including through increased use of digital technology.",
+   "offering_short": "the New Energies business created in 2016"
+  }
+ ],
  "rule_t": {
   "production": {
    "unit": 1,
@@ -3126,6 +4984,12 @@
     "pretax_m",
     12628.0,
     12683.0
+   ],
+   [
+    "Q4 2013",
+    "pretax_m",
+    12363.0,
+    12447.0
    ]
   ]
  },
@@ -3241,6 +5105,475 @@
    "source": "RS69",
    "doc": "Q3 2013 release",
    "quote": "These estimates include some $10 billion of announced acquisitions, including the impact of the agreement to acquire part of Repsol’s LNG portfolio, our pre-emption for an additional interest in the BC-10 project and the entry into the Libra discovery, both in deepwater in Brazil."
+  },
+  {
+   "key": "LNG portfolio of Repsol",
+   "published": "2014-01-06",
+   "source": "RS71",
+   "doc": "6-K of 2014-01-06",
+   "quote": "today announces the successful completion of the acquisition of Repsol S.A.'s (\"Repsol\") liquefied natural gas (LNG) portfolio outside North America for a headline cash consideration of $4.1 billion."
+  },
+  {
+   "key": "results update",
+   "published": "2014-01-17",
+   "source": "RS72",
+   "doc": "6-K of 2014-01-17",
+   "quote": "Shell’s fourth quarter 2013 earnings on a current cost of supplies (“CCS”) basis excluding identified items are expected to be approximately $2.9 billion and were impacted by weak industry conditions in downstream oil products, higher exploration expenses and lower upstream volumes."
+  },
+  {
+   "key": "LNG portfolio of Repsol",
+   "published": "2014-01-30",
+   "source": "RS75",
+   "doc": "Q4 2013 release",
+   "quote": "In January 2014, Shell completed the acquisition of Repsol S.A.’s LNG portfolio outside of North America, including supply positions in Peru and Trinidad & Tobago, for a net cash purchase price of $3.8 billion, subject to post-closing adjustments."
+  },
+  {
+   "key": "results update",
+   "published": "2014-01-30",
+   "source": "RS75",
+   "doc": "Q4 2013 release",
+   "quote": "Fourth quarter 2013 CCS earnings excluding identified items (see page 8) were $2.9 billion compared with $5.6 billion in the fourth quarter of 2012."
+  },
+  {
+   "key": "asset sales",
+   "published": "2014-01-30",
+   "source": "RS74",
+   "doc": "6-K of 2014-01-30",
+   "quote": "The company will increase the pace of asset sales, which are expected to be $15 billion for 2014-15 combined in Upstream and Downstream."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2014-01-30",
+   "source": "RS74",
+   "doc": "6-K of 2014-01-30",
+   "quote": "In 2014, Shell expects total capital spending of around $37 billion, including $2 billion of previously announced acquisitions."
+  },
+  {
+   "key": "Alaska",
+   "published": "2014-01-30",
+   "source": "RS74",
+   "doc": "6-K of 2014-01-30",
+   "quote": "As a result, Shell has decided to stop its exploration programme for Alaska in 2014."
+  },
+  {
+   "key": "LNG portfolio of Repsol",
+   "published": "2014-03-13",
+   "source": "RS76",
+   "doc": "FY2013 20-F",
+   "quote": "In January 2014, we completed the purchase from Repsol of new LNG positions in the Atlantic and Pacific regions, increasing Shell’s worldwide equity LNG capacity by around one-fifth."
+  },
+  {
+   "key": "asset sales",
+   "published": "2014-03-13",
+   "source": "RS76",
+   "doc": "FY2013 20-F",
+   "quote": "In 2014 and 2015, our total divestments across the company could total some $15 billion."
+  },
+  {
+   "key": "Alaska",
+   "published": "2014-03-13",
+   "source": "RS76",
+   "doc": "FY2013 20-F",
+   "quote": "In Alaska, we decided to suspend our exploration programme for 2014 following a court ruling against a government department."
+  },
+  {
+   "key": "impairments",
+   "published": "2014-04-30",
+   "source": "RS78",
+   "doc": "Q1 2014 release",
+   "quote": "First quarter 2014 CCS earnings included an identified net charge of $2.9 billion after tax, mainly reflecting impairments related to refineries in Asia and Europe (see page 11)."
+  },
+  {
+   "key": "scrip dividend",
+   "published": "2014-05-22",
+   "source": "RS79",
+   "doc": "6-K of 2014-05-22",
+   "quote": "As a result of the Programme cancellation, no scrip dividend will be offered for Shell's second quarter 2014 interim dividend, to be announced on 31 July 2014."
+  },
+  {
+   "key": "Woodside",
+   "published": "2014-06-17",
+   "source": "RS80",
+   "doc": "6-K of 2014-06-17",
+   "quote": "today announced the sale of a total of approximately 156.5 million shares in Woodside Petroleum Limited (“Woodside”) representing a total estimated value to Shell of around US$5.0 billion on an after tax basis."
+  },
+  {
+   "key": "Shell Midstream Partners",
+   "published": "2014-06-18",
+   "source": "RS81",
+   "doc": "6-K of 2014-06-18",
+   "quote": "announced today that its wholly-owned subsidiary, Shell Midstream Partners, L.P. (“Shell Midstream Partners”), has filed a Registration Statement on Form S-1 with the U."
+  },
+  {
+   "key": "impairments",
+   "published": "2014-07-31",
+   "source": "RS83",
+   "doc": "Q2 2014 release",
+   "quote": "Upstream earnings included a net charge of $902 million, reflecting impairments of $1,943 million, predominantly related to dry gas properties in the United States, triggered by a reduced capital allocation to these assets."
+  },
+  {
+   "key": "scrip dividend",
+   "published": "2014-07-31",
+   "source": "RS83",
+   "doc": "Q2 2014 release",
+   "quote": "Shell has now cancelled the Scrip Dividend Programme and scrip dividends will not be offered for the second quarter 2014 dividend."
+  },
+  {
+   "key": "Woodside",
+   "published": "2014-07-31",
+   "source": "RS83",
+   "doc": "Q2 2014 release",
+   "quote": "During the quarter Shell completed a sell-down of 78.27 million shares in Woodside Petroleum Limited (“Woodside”) in Australia for a consideration of $3 billion, reducing Shell’s interest from 23% to approximately 14%."
+  },
+  {
+   "key": "Woodside",
+   "published": "2014-08-01",
+   "source": "RS84",
+   "doc": "6-K of 2014-08-01",
+   "quote": "acknowledges the outcome of Woodside Petroleum Limited’s (“Woodside”) shareholders’ negative vote on the selective buy-back proposal announced on the 17th of June 2014."
+  },
+  {
+   "key": "Shell Midstream Partners",
+   "published": "2014-10-30",
+   "source": "RS86",
+   "doc": "Q3 2014 release",
+   "quote": "On October 28, 2014 Shell Midstream Partners, L.P., a limited partnership formed by Shell in the United States earlier this year, announced the pricing of its initial public offering of 40,000,000 common units representing limited partner interests at $23.00 per common unit."
+  },
+  {
+   "key": "asset sales",
+   "published": "2015-01-29",
+   "source": "RS88",
+   "doc": "6-K of 2015-01-29",
+   "quote": "Increased asset sales – some $15 billion in 2014, completed before markets weakened across the end of the year, and reduced capital spending, as we make decisions on portfolio to improve Shell’s capital efficiency."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2015-01-29",
+   "source": "RS88",
+   "doc": "6-K of 2015-01-29",
+   "quote": "Organic capital investment in 2015 is expected to be lower than 2014 levels, and we have curtailed over $15 billion of potential spending over the next three years."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2015-03-12",
+   "source": "RS92",
+   "doc": "FY2014 20-F",
+   "quote": "We expect organic capital investment to be lower in 2015 than 2014 levels of around $35 billion."
+  },
+  {
+   "key": "scrip dividend",
+   "published": "2015-03-12",
+   "source": "RS92",
+   "doc": "FY2014 20-F",
+   "quote": "In March 2015, we announced that the Scrip Dividend Programme is being reintroduced with effect from the first quarter 2015 interim dividend onwards."
+  },
+  {
+   "key": "asset sales",
+   "published": "2015-04-08",
+   "source": "RS93",
+   "doc": "6-K of 2015-04-08",
+   "quote": "Shell expects asset sales to increase and to total $30 billion for the period 2016 to 2018."
+  },
+  {
+   "key": "BG Group",
+   "published": "2015-04-08",
+   "source": "RS93",
+   "doc": "6-K of 2015-04-08",
+   "quote": "The Boards of Shell and BG are pleased to announce that they have reached agreement on the terms of a recommended cash and share offer to be made by Shell for the entire issued and to be issued share capital of BG."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2015-04-08",
+   "source": "RS93",
+   "doc": "6-K of 2015-04-08",
+   "quote": "Shell expects to commence a share buyback programme in 2017 of at least $25 billion for the period 2017 to 2020, with the number of shares to be repurchased under this programme intended to offset the shares issued under the Shell scrip dividend programme, and to significantly reduce the equity issued in connection with the Combination."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2015-04-30",
+   "source": "RS95",
+   "doc": "Q1 2015 release",
+   "quote": "Organic capital investment for 2015 is expected to be $33 billion or less, a reduction of some $2 billion from earlier guidance for 2015, and from 2014 levels."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2015-07-30",
+   "source": "RS96",
+   "doc": "6-K of 2015-07-30",
+   "quote": "2015 capital investment is expected to be around $30 billion, a reduction of $3 billion since Shell's last update in April, and $7 billion from 2014 levels, reflecting cost reductions, project cancellations and re-phasing of growth options."
+  },
+  {
+   "key": "job reductions",
+   "published": "2015-07-30",
+   "source": "RS96",
+   "doc": "6-K of 2015-07-30",
+   "quote": "We are anticipating some 6,500 staff and direct contractor reductions in 2015"
+  },
+  {
+   "key": "Alaska",
+   "published": "2015-09-28",
+   "source": "RS99",
+   "doc": "6-K of 2015-09-28",
+   "quote": "Shell will now cease further exploration activity in offshore Alaska for the foreseeable future."
+  },
+  {
+   "key": "Carmon Creek",
+   "published": "2015-10-28",
+   "source": "RS100",
+   "doc": "6-K of 2015-10-28",
+   "quote": "today announces that the company will not continue construction of the 80,000 barrel per day Carmon Creek thermal in situ project located in Alberta, Canada."
+  },
+  {
+   "key": "Alaska",
+   "published": "2015-10-29",
+   "source": "RS102",
+   "doc": "Q3 2015 release",
+   "quote": "We have halted exploration activities offshore Alaska, and stopped the construction of the Carmon Creek in-situ oil project in Canada."
+  },
+  {
+   "key": "Carmon Creek",
+   "published": "2015-10-29",
+   "source": "RS102",
+   "doc": "Q3 2015 release",
+   "quote": "This net charge included $4,616 million related to impairments, redundancy and restructuring, and other items such as contract provisions and well write-offs associated with management’s decision to cease Alaska drilling activities for the foreseeable future and the Carmon Creek project."
+  },
+  {
+   "key": "BG Group",
+   "published": "2015-10-29",
+   "source": "RS102",
+   "doc": "Q3 2015 release",
+   "quote": "The BG deal, which remains on track for completion in early 2016, is a springboard to focus Shell into fewer and more profitable themes, especially deep water and integrated gas."
+  },
+  {
+   "key": "job reductions",
+   "published": "2015-11-04",
+   "source": "RS103",
+   "doc": "6-K of 2015-11-04",
+   "quote": "We have now announced some 7,500 staff and direct contractor headcount reductions in Shell in 2015."
+  },
+  {
+   "key": "upstream organisation",
+   "published": "2015-11-04",
+   "source": "RS103",
+   "doc": "6-K of 2015-11-04",
+   "quote": "Shell is announcing a new, simpler upstream organisation that reflects recent changes in the company’s portfolio, facilitates our planning for the integration of BG post-completion of the recommended combination and that will facilitate subsequent streamlining of the portfolio."
+  },
+  {
+   "key": "BG Group",
+   "published": "2015-12-14",
+   "source": "RS104",
+   "doc": "6-K of 2015-12-14",
+   "quote": "Following previously announced approvals in Brazil, the EU and Australia, MOFCOM clearance marks the final pre-conditional approval required for the combination."
+  },
+  {
+   "key": "asset sales",
+   "published": "2016-01-20",
+   "source": "RS105",
+   "doc": "6-K of 2016-01-20",
+   "quote": "Asset sales for 2014 and 2015 now exceed $20 billion, well above the original plan of $15 billion set out in early 2014."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2016-01-20",
+   "source": "RS105",
+   "doc": "6-K of 2016-01-20",
+   "quote": "Capital investment for Shell and BG combined in 2016 is currently expected to be $33 billion, around a 45% reduction from combined spending, which peaked in 2013."
+  },
+  {
+   "key": "results update",
+   "published": "2016-01-20",
+   "source": "RS105",
+   "doc": "6-K of 2016-01-20",
+   "quote": "Income attributable to Royal Dutch Shell plc shareholders is expected to be in the region of $0.6 – 1.0 billion for the fourth quarter 2015 and for the full year 2015 expected to be in the region of $1.6 – 2.0 billion."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2016-02-04",
+   "source": "RS106",
+   "doc": "Q4 2015 release",
+   "quote": "Capital investment for Shell and BG combined for the full year 2016 is expected to be $33 billion, down some 45% from combined spending, which peaked in 2013."
+  },
+  {
+   "key": "job reductions",
+   "published": "2016-02-04",
+   "source": "RS106",
+   "doc": "Q4 2015 release",
+   "quote": "As we have previously indicated, this will include a reduction of some 10,000 staff and direct contractor positions in 2015-16 across both companies."
+  },
+  {
+   "key": "results update",
+   "published": "2016-02-04",
+   "source": "RS106",
+   "doc": "Q4 2015 release",
+   "quote": "Fourth quarter 2015 CCS earnings excluding identified items (see page 11) were $1.8 billion compared with $3.3 billion for the fourth quarter of 2014, a decrease of 44%."
+  },
+  {
+   "key": "BG Group",
+   "published": "2016-02-16",
+   "source": "RS108",
+   "doc": "6-K of 2016-02-16",
+   "quote": "is pleased to announce that the Scheme has become effective and that the entire issued ordinary share capital of BG Group plc (“BG”) is now owned by Shell."
+  },
+  {
+   "key": "asset sales",
+   "published": "2016-03-10",
+   "source": "RS109",
+   "doc": "FY2015 20-F",
+   "quote": "Divestments amounted to $5.5 billion in 2015, and to more than $20 billion for 2014-2015."
+  },
+  {
+   "key": "BG Group",
+   "published": "2016-03-10",
+   "source": "RS109",
+   "doc": "FY2015 20-F",
+   "quote": "In January 2016, shareholders of both the Company and BG voted in favour of the transaction, which was completed on February 15, 2016."
+  },
+  {
+   "key": "upstream organisation",
+   "published": "2016-05-04",
+   "source": "RS111",
+   "doc": "Q1 2016 release",
+   "quote": "Integrated Gas is engaged in the liquefaction and transportation of gas, and the conversion of natural gas to liquids to provide fuels and other products, as well as projects with an integrated activity from producing to commercialising gas."
+  },
+  {
+   "key": "Motiva",
+   "published": "2016-05-04",
+   "source": "RS111",
+   "doc": "Q1 2016 release",
+   "quote": "In the United States, Shell announced that it has signed a non-binding Letter of Intent to divide the assets of Motiva Enterprises LLC."
+  },
+  {
+   "key": "asset sales",
+   "published": "2016-06-07",
+   "source": "RS112",
+   "doc": "6-K of 2016-06-07",
+   "quote": "Asset sales, as planned, are expected to be $30 billion for 2016-18."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2016-07-28",
+   "source": "RS114",
+   "doc": "Q2 2016 release",
+   "quote": "Organic capital investment for the full year 2016 is expected to be $29 billion, compared with combined capital investment of $47 billion in 2014."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2016-11-01",
+   "source": "RS116",
+   "doc": "Q3 2016 release",
+   "quote": "Capital investment for 2017 is expected to be around $25 billion which is at the low end of our $25-$30 billion range."
+  },
+  {
+   "key": "BG Group",
+   "published": "2016-11-01",
+   "source": "RS116",
+   "doc": "Q3 2016 release",
+   "quote": "The integration of Shell and BG is now essentially done and has been completed well ahead of plan."
+  },
+  {
+   "key": "asset sales",
+   "published": "2017-02-02",
+   "source": "RS118",
+   "doc": "Q4 2016 release",
+   "quote": "We are gaining momentum on divestments, with some $15 billion completed in 2016, announced, or in progress, and we are on track to complete our overall $30 billion divestment programme as planned."
+  },
+  {
+   "key": "UK North Sea",
+   "published": "2017-02-02",
+   "source": "RS118",
+   "doc": "Q4 2016 release",
+   "quote": "In January, Shell agreed to sell its interest in a package of United Kingdom North Sea assets for a total cash consideration of up to $3.8 billion, including an initial consideration of $3.0 billion and a payment of up to $600 million between 2018-2021 subject to commodity price, with potential further payments of up to $180 million for future discoveries."
+  },
+  {
+   "key": "asset sales",
+   "published": "2017-03-09",
+   "source": "RS120",
+   "doc": "FY2016 20-F",
+   "quote": "Our divestment drive gained momentum during the year and we plan to continue selling assets in 2017 as part of our overall divestment programme of $30 billion for the 2016-18 period."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2017-03-09",
+   "source": "RS120",
+   "doc": "FY2016 20-F",
+   "quote": "We will maintain strict capital discipline and expect capital investment to be around $25 billion in 2017, at the lower end of our $25-30 billion range for 2017-2020."
+  },
+  {
+   "key": "BG Group",
+   "published": "2017-03-09",
+   "source": "RS120",
+   "doc": "FY2016 20-F",
+   "quote": "The acquisition of BG Group plc (BG) was completed on February 15, 2016."
+  },
+  {
+   "key": "Canadian oil sands",
+   "published": "2017-03-09",
+   "source": "RS119",
+   "doc": "6-K of 2017-03-09",
+   "quote": "The combination of these transactions will result in a net consideration of $7.25 billion to Shell."
+  },
+  {
+   "key": "Canadian oil sands",
+   "published": "2017-03-09",
+   "source": "RS120",
+   "doc": "FY2016 20-F",
+   "quote": "In March 2017, we agreed to sell, in a series of transactions, all of our in-situ and undeveloped oil sands interests in Canada and to reduce our interest in the Athabasca Oil Sands Project from 60% to 10%."
+  },
+  {
+   "key": "Motiva",
+   "published": "2017-05-04",
+   "source": "RS122",
+   "doc": "Q1 2017 release",
+   "quote": "In April, Shell completed the sale of its interest in Vivo Energy in Africa, and in May Shell completed the separation of Motiva assets in the United States."
+  },
+  {
+   "key": "Canadian oil sands",
+   "published": "2017-05-04",
+   "source": "RS122",
+   "doc": "Q1 2017 release",
+   "quote": "First quarter identified items primarily reflected the impact of the divestment of Shell’s oil sands interests in Canada, including an impairment loss of $1,436 million partly offset by a gain of $329 million related to the recognition of a deferred tax asset."
+  },
+  {
+   "key": "Canadian oil sands",
+   "published": "2017-07-27",
+   "source": "RS124",
+   "doc": "Q2 2017 release",
+   "quote": "Upstream divestments completed during the quarter totalled $8,084 million and included the sale of Shell’s oil sands and in-situ interests in Canada."
+  },
+  {
+   "key": "UK North Sea",
+   "published": "2017-11-02",
+   "source": "RS126",
+   "doc": "Q3 2017 release",
+   "quote": "In November, Shell completed the divestments of its onshore assets in Gabon and the package of UK North Sea assets."
+  },
+  {
+   "key": "Woodside",
+   "published": "2017-11-13",
+   "source": "RS127",
+   "doc": "6-K of 2017-11-13",
+   "quote": "announces an agreement to sell part of its stake in Woodside Petroleum Limited (“Woodside”) to equity investors."
+  },
+  {
+   "key": "scrip dividend",
+   "published": "2017-11-28",
+   "source": "RS128",
+   "doc": "6-K of 2017-11-28",
+   "quote": "Scrip dividend programme to be cancelled with effect from the fourth quarter 2017 dividend."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2017-11-28",
+   "source": "RS128",
+   "doc": "6-K of 2017-11-28",
+   "quote": "the company is confirming the plans for share buybacks of at least $25 billion in the period 2017-2020, subject to progress with debt reduction and recovery in oil prices."
+  },
+  {
+   "key": "net carbon footprint",
+   "published": "2017-11-28",
+   "source": "RS128",
+   "doc": "6-K of 2017-11-28",
+   "quote": "“Shell aims to cut the net carbon footprint of its energy products – expressed in grams of CO2 per megajoule consumed – by around half by 2050."
   }
  ]
 }
