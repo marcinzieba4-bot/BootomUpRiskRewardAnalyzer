@@ -28,9 +28,10 @@ The method r2 inputs (decided before any PH model was built; retro/README.md, "P
   - a guide the company withdraws (FY2020, 2020-04-30) voids every earlier one for its year: the last full year's EPS, the latest quarter's sales
     growth and no margin step stand in (the LOW 2020 rule);
   - a Q4 release's twelve months extend the history from its date until the 10-K, and the first of eleven years leaves (ten fiscal years);
+  - from the Q4 FY25 release (2025-08-07) no slides are filed: the releases state the company's totals and no range by segment;
   - dividend: the latest quarterly rate from the first filing that states it in numbers, else the vintage's.
 The kind is DURABLE: no 10-K to the date calls the business cyclical (the MU and MMM rule; the class label only). No disruption theme in
-taxonomy_eras.json covers a diversified industrial to 2021 (OFFSHORE is scoped to IT services; CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV and CRYPTO are
+taxonomy_eras.json covers a diversified industrial to 2026 (OFFSHORE is scoped to IT services; CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV, CRYPTO, GENAI and GLP1 are
 read on the 10-Ks' own words from the day each goes live: THEME_NOTES), so the builder refuses events, a change of name, a later split and any other live theme until an
 encoding is decided. From the Q1 FY14 print the two industrial signals carry the names the release gives those lines (the renamed-line rule).
 
@@ -44,6 +45,7 @@ Usage
   python3 retro/build_ph.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_ph.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_ph.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_ph.py --weekly 2022-01-03 2026-12-18
   python3 retro/build_ph.py 2008-01-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PH/<AS_OF>
 """
@@ -72,16 +74,16 @@ RULE_T_KEYS = {"na": 1, "intl": 1, "revenue": 1, "seg_margin": 10, "pretax_margi
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "na_pct", "intl_pct",
               "segm", "segm_bp", "ptm", "ptm_bp", "orders_pct", "eps_q", "eps_q_prior", "diluted_shares_m", "sales_note", "seg_note",
               "margin_note", "eps_note", "cash_note", "next_print", "fy_actual", "seg_names"}
-GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "seg_sales_guide", "seg_margin_guide", "seg_base_m",
-              "seg_guide_doc"}
+SEG_GUIDE_KEYS = {"seg_sales_guide", "seg_margin_guide", "seg_base_m"}      # together, or none where the release states only totals (from Q4 FY25)
+GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "seg_guide_doc"}
 # optional: the company's own totals (from the Q3 FY13 slides), the range as published beside the one without an item, renamed lines
-GUIDE_OPTIONAL = {"total_sales_guide", "total_margin_guide", "eps_guide_published", "seg_names",
+GUIDE_OPTIONAL = SEG_GUIDE_KEYS | {"total_sales_guide", "total_margin_guide", "eps_guide_published", "seg_names",
                   "total_note", "total_sales_base_b",      # 2014-2017: what the stated totals leave out; the sales base when it is not last year's
                   "eps_guide_company", "total_margin_company", "total_margin_reported"}      # 2018-2021: the ranges on the basis not used (checked, not built on)
 WITHDRAWN_KEYS = {"fy", "published", "source", "doc", "quote", "withdrawn"}      # a guide that withdraws the year's guide (the LOW 2020 rule)
 # themes that go live after OFFSHORE, in order, and the vintage field that holds each one's reading on Parker's own words
 THEME_NOTES = [("CLOUD", "cloud_note"), ("ECOMMERCE", "ecommerce_note"), ("STREAMING", "streaming_note"), ("ENERGY_TRANSITION", "transition_note"),
-               ("EV", "ev_note"), ("CRYPTO", "crypto_note")]
+               ("EV", "ev_note"), ("CRYPTO", "crypto_note"), ("GENAI", "genai_note"), ("GLP1", "glp1_note")]
 YAHOO_SPLITS = {"1997-09-08": 1.5, "2007-10-02": 1.5}     # Yahoo's splits since 1997; the builder refuses any other
 SEG_NAMES = {"na": "Industrial North America", "intl": "Industrial International", "aero": "Aerospace", "cic": "Climate & Industrial Controls"}
 RENAMED = {"na": "Diversified Industrial North America", "intl": "Diversified Industrial International"}
@@ -133,7 +135,7 @@ def derive(r):
     """A print's growth rates and margins from its raw published figures."""
     g = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
     mg = lambda x, rev: round(x / rev * 100 + 0.0, 2)
-    segm, segm0 = mg(r["sp_m"], r["rev_m"]), mg(r["sp_prior_m"], r["rev_prior_m"])
+    segm, segm0 = mg(r["sp_m"], r.get("seg_rev_m", r["rev_m"])), mg(r["sp_prior_m"], r["rev_prior_m"])
     ptm, ptm0 = mg(r["pti_m"], r["rev_m"]), mg(r["pti_prior_m"], r["rev_prior_m"])
     return {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": g(r["rev_prior_m"], r["rev_m"]), "na_pct": g(r["na_prior_m"], r["na_m"]),
             "intl_pct": g(r["intl_prior_m"], r["intl_m"]), "segm": segm, "segm_bp": round((segm - segm0) * 100, 1), "ptm": ptm,
@@ -176,6 +178,7 @@ def build(as_of, facts, raw, spx, engine, out):
             assert set(g) == WITHDRAWN_KEYS, (g["doc"], "a withdrawal with other fields needs an encoding first")
             continue
         assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_OPTIONAL, (g["doc"], "a guide field with no encoding yet; decide one first", set(g) ^ GUIDE_KEYS)
+        assert len(SEG_GUIDE_KEYS & set(g)) == 3 or not SEG_GUIDE_KEYS & set(g) and "total_sales_guide" in g, (g["doc"], "segment ranges in part, or neither totals nor segments")
         assert ("total_sales_guide" in g) == ("total_margin_guide" in g), (g["doc"], "one total without the other needs an encoding first")
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
@@ -252,7 +255,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if gt:     # the company states totals: the sales range's midpoint and method r2's guided margin step
         fwd = list(gt["total_sales_guide"])
         fwd_label = fwd_short = f"{fy_now} sales guide"
-        fwd_period, fwd_kind = fy_now, f"total sales against {fy_prev_s}, as {gt['seg_guide_doc']} state it"
+        fwd_period, fwd_kind = fy_now, f"total sales against {fy_prev_s}, as {gt['seg_guide_doc']} {'state' if 'seg_sales_guide' in gt else 'states'} it"
         fy_rev_b, fy_rev_label = last_rev * (1 + sum(fwd) / 200), f"{fy_now} sales guide midpoint"
         if "total_sales_base_b" in gt:     # growth stated against last year's sales without a business: the dollar base is the stated one
             assert 0.9 < gt["total_sales_base_b"] / last_rev <= 1, (as_of, gt["total_sales_base_b"], last_rev)
@@ -267,8 +270,9 @@ def build(as_of, facts, raw, spx, engine, out):
                  f"{h['prev_fy_op_margin']:.2f}%" + (f" ({gt['total_note']})" if gt.get("total_note") else "") if gt else "no consolidated sales or margin guide")
         seg = lambda key: ", ".join(f"{gname[k]} {pct_range(*v) if key == 'seg_sales_guide' else mrng(v)}" for k, v in ge[key].items())
         guide_text = (f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): EPS ${eps_rng(*ge['eps_guide'])} ({ge['doc']}: "
-                      f"{ge['eps_guide_note']}); {total}; by segment, in {ge['seg_guide_doc']}: sales against "
-                      f"{fy_prev_s} {seg('seg_sales_guide')}; operating margins {seg('seg_margin_guide')}")
+                      f"{ge['eps_guide_note']}); {total}; " + (f"by segment, in {ge['seg_guide_doc']}: sales against "
+                      f"{fy_prev_s} {seg('seg_sales_guide')}; operating margins {seg('seg_margin_guide')}" if "seg_sales_guide" in ge else
+                      f"no range by segment in {ge['seg_guide_doc']}"))
     elif gone_guide:
         guide_text = (f"{fy_now}: the guide is withdrawn ({gone_guide['doc']}: '{gone_guide['quote'].rstrip('.')}'), so no earlier range stands: "
                       f"FY{last_fy % 100:02d}'s ${money(eps_now)} is the current-year EPS and the latest quarter's sales growth stands in")

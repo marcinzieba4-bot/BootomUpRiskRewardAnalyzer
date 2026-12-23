@@ -8510,11 +8510,15 @@ try:
                  groups_basis="PLANTED", dividend_annual=9.99, dividend_note="PLANTED", margin_signal_name="PLANTED", cloud_note="PLANTED",
                  ecommerce_note="PLANTED", streaming_note="PLANTED", transition_note="PLANTED",   # PH 2014-2017
                  ev_note="PLANTED", crypto_note="PLANTED",   # PH 2018-2021
+                 genai_note="PLANTED", glp1_note="PLANTED",   # PH 2022-2026
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
         f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]   # the generic plant's guide: fields this builder refuses
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {y0 + 1, y0 + 2}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02], **GUIDE_PLANT})
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "withdrawn": True})   # PH 2018-2021
+            f["guides"].append({k: x for k, x in f["guides"][-2].items() if k not in ("seg_sales_guide", "seg_margin_guide", "seg_base_m")})   # PH 2022-2026: totals only
+        q4["raw"] = {**q4["raw"], "seg_rev_m": 1}   # PH 2022-2026: segment sales apart from net sales
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED"})   # PH 2022-2026: a rate of its own filing
         f["listings"].append({"published": later, "effective": later, "exchange": "PLANTED", "symbol": "PLANTED", "source": last["source"], "note": "PLANTED"})
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     # </PH firewall block>
