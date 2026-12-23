@@ -3,6 +3,7 @@
 HLT (Hilton Worldwide Holdings Inc.) retrospective builder: the buildability gate, then the models of the dates that pass it.
 
     python3 retro/build_hlt.py --weekly 2013-12-12 2017-12-31      # 11 refused (2013-12-13 .. 2014-02-21), 201 built (2014-02-28 .. 2017-12-29)
+    python3 retro/build_hlt.py --weekly 2018-01-01 2021-12-31      # 209 built
     python3 retro/build_hlt.py --gate-md                           # rewrite staging/retrospective/HLT/GATE.md (from 2008-01-04)
     python3 retro/build_hlt.py --check START END --json            # the dates that pass the gate as JSON
     python3 retro/build_hlt.py 2014-02-28                          # one date
@@ -49,8 +50,8 @@ FACTS = os.path.join(HERE, "facts", "HLT.json")
 ENGINE = os.path.join(HERE, "templates", "hlt_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "HLT")
 SYMBOL = "HLT"
-GATE_RANGES = [("2008-01-01", "2013-12-11"), ("2013-12-12", "2017-12-31")]
-LAST_BUILT = "2017-12-31"      # the filings were read to this date: later dates need new facts first
+GATE_RANGES = [("2008-01-01", "2013-12-11"), ("2013-12-12", "2017-12-31"), ("2018-01-01", "2021-12-31")]
+LAST_BUILT = "2021-12-31"      # the filings were read to this date: later dates need new facts first
 PRE_PRINT_END = "2014-02-23"   # the last Sunday before the first release's week: until then the gate's own weekly dates
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"revpar": (5, 5, 6, 6), "fees": (-29, -10, 8, 13), "revenue": (-35, -15, 6, 9), "occupancy": (70, 130, 190, 210),
@@ -60,8 +61,11 @@ DERIVED = ("sales_b", "sales_pct", "fees_pct", "revpar_pct", "occupancy", "occup
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "shares_note", "shares_source", "next_print",
               "guide", "prior_quarter", "fy_actual", "comparison_note", *DERIVED}
 GUIDE_KEYS = {"fy", "eps", "fees", "revpar", "quarter", "q_eps", "q_fees", "q_revpar", "q_fees_quote"}
-# the themes live by 2017-12-31 (OFFSHORE names IT services; the others are read on the 10-Ks' words)
-LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
+GUIDE_EXTRA = {"eps_basis", "eps_adj", "q_eps_adj", "caveat"}   # from Q4 2017: the EPS basis, the adjusted ranges beside it, a stated exclusion
+GUIDE_FIELDS = {"eps", "fees", "revpar", "q_eps", "q_fees", "q_revpar"}
+WITHDRAWAL_KEYS = {"published", "source", "doc", "fy", "withdrawn", "withdrawn_quote"}
+# the themes live by 2021-12-31 (OFFSHORE names IT services; the others are read on the 10-Ks' words)
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}
 DEAL_KEYS = {"published", "source", "deal", "status", "quote"}
 
 
@@ -140,9 +144,12 @@ def check_print(p):
     """Re-derive a print's signal values from its raw published figures (they must match the fact sheet)."""
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
     g = p["guide"]
-    assert set(g) == GUIDE_KEYS, (p["quarter"], sorted(set(g) ^ GUIDE_KEYS), "a guide field with no encoding yet, or a guide left out")
-    assert all(len(g[k]) == 2 and g[k][0] <= g[k][1] for k in ("eps", "fees", "revpar", "q_eps", "q_fees", "q_revpar")), p["quarter"]
-    assert g["fy"] == p["fy"] + (p["q"] == 4) and g["quarter"] == f"Q{p['q'] % 4 + 1} {g['fy']}", (p["quarter"], "the guide's periods")
+    if g is None:                # a release without an outlook: the no-guide rules apply (the LOW, RCL and MAR 2020 rule)
+        assert "mf_fees_m" in p["raw"], (p["quarter"], "a print without a guide needs its management and franchise fee lines")
+    else:
+        assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_EXTRA, (p["quarter"], sorted(set(g) ^ GUIDE_KEYS), "a guide field with no encoding yet, or a guide left out")
+        assert all(len(g[k]) == 2 and g[k][0] <= g[k][1] for k in GUIDE_FIELDS), p["quarter"]
+        assert g["fy"] == p["fy"] + (p["q"] == 4) and g["quarter"] == f"Q{p['q'] % 4 + 1} {g['fy']}", (p["quarter"], "the guide's periods")
     d = derived(p["raw"])
     for k in DERIVED:
         assert abs(p[k] - d[k]) < 1e-9, (p["quarter"], k, p[k], d[k])
@@ -251,7 +258,7 @@ def build(as_of, facts, raw, spx, engine, out):
         part = booked[x["effective"]] / x["split_ratio"]
         px = {d: (tuple(v * part for v in c) if d < x["effective"] else c) for d, c in px.items()}
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
-    for k in ("events", "company_names", "restatements", "guide_words", "guides"):
+    for k in ("events", "company_names", "restatements", "guide_words"):
         assert not [e for e in facts[k] if e["published"] <= as_of], (k, "needs its encoding first")
     h, public = history(as_of, facts)
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
@@ -264,28 +271,58 @@ def build(as_of, facts, raw, spx, engine, out):
     i = public.index(latest)
     prev = public[i - 1] if i > 0 else latest["prior_quarter"]   # the first release's previous quarter comes from its own tables
     prev_seg = (prev["revpar_pct"], prev["quarter"])
-    g = latest["guide"]
-    assert g["fy"] == cur_fy, (as_of, latest["quarter"], "the latest print must be of the current year, or the Q4 print before it")
     last_fy = max(eps_hist)       # the last full year in the history: the year before the current one unless that year is excluded
     assert all(y in excluded for y in range(last_fy + 1, cur_fy)), (as_of, "a year missing from the history")
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     src_doc = f"{latest['quarter']} release"
-
-    # ── current-FY EPS: the midpoint of the year's guide of EPS adjusted for special items, from the latest release ──
     per = latest["quarter"]
-    eps_rng = f"${money(g['eps'][0])}-{money(g['eps'][1])}"
-    restated = latest["published"] < min([x["effective"] for x in facts["splits"] if x["effective"] <= as_of], default="")
-    eps_now = round(sum(g["eps"]) / 2, 4)
-    eps_label = f"{fy_e} EPS adjusted for special items, guide midpoint of {eps_rng}" + (", on the reverse split's basis" if restated else "")
-    # ── forward growth: the next quarter's guide of management and franchise fee growth, as the release states it (the MAR rule) ──
-    assert g["quarter"] == latest["next_print"].split(" results")[0]
-    fwd = g["q_fees"]
-    mid = sum(fwd) / 2
-    fwd_label, fwd_short, fwd_period = f"{g['quarter']} fee guide", f"{g['quarter'][:2]} fee guide", g["quarter"]
-    fwd_comment = f"next-quarter growth of management and franchise fees: '{g['q_fees_quote']}' ({src_doc})"
-    pr = lambda r: (f"{r[0]:+g}%" if r[0] == r[1] else f"{r[0]:+g}% to {r[1]:+g}%") if r[0] else f"0% to {r[1]:+g}%"
-    guide_text = (f"{fy_now} guide ({src_doc}): EPS {eps_rng} adjusted for special items, management and franchise fees {pr(g['fees'])}, system-wide RevPAR {pr(g['revpar'])}; "
-                  f"{g['quarter']}: EPS ${money(g['q_eps'][0])}-{money(g['q_eps'][1])}, fees {pr(g['q_fees'])}, RevPAR {pr(g['q_revpar'])}")
+    next_q = latest["next_print"].split(" results")[0]
+    g, gone_guide = latest["guide"], None
+    assert g is None or g["fy"] == cur_fy, (as_of, per, "the latest print must be of the current year, or the Q4 print before it")
+    for x in [x for x in facts["guides"] if x["published"] <= as_of]:   # a withdrawal voids every field of its year's earlier guides
+        assert set(x) == WITHDRAWAL_KEYS and set(x["withdrawn"]) == GUIDE_FIELDS, (x["source"], "a guide record needs its encoding first")
+        if x["fy"] == cur_fy:
+            gone_guide = x
+            g = None if latest["published"] <= x["published"] else g
+    pr = lambda r: "0%" if r[0] == r[1] == 0 else (f"{r[0]:+g}%" if r[0] == r[1] else f"{r[0]:+g}% to {r[1]:+g}%") if r[0] else f"0% to {r[1]:+g}%"
+    if g:
+        # ── current-FY EPS: the midpoint of the year's guide, from the latest release: adjusted for special items, and GAAP ("before special
+        #    items") once the company's adjusted figure leaves out more than one-offs ──
+        gaap = g.get("eps_basis") == "GAAP"
+        eps_rng = f"${money(g['eps'][0])}-{money(g['eps'][1])}"
+        restated = latest["published"] < min([x["effective"] for x in facts["splits"] if x["effective"] <= as_of], default="")
+        eps_now = round(sum(g["eps"]) / 2, 4)
+        measure = "before special items (GAAP)" if gaap else "adjusted for special items"
+        eps_label = f"{fy_e} EPS {measure}, guide midpoint of {eps_rng}" + (", on the reverse split's basis" if restated else "")
+        # ── forward growth: the next quarter's guide of management and franchise fee growth, as the release states it (the MAR rule) ──
+        assert g["quarter"] == next_q
+        fwd = g["q_fees"]
+        fwd_label, fwd_short, fwd_period = f"{g['quarter']} fee guide", f"{g['quarter'][:2]} fee guide", g["quarter"]
+        fwd_comment = f"next-quarter growth of management and franchise fees: '{g['q_fees_quote']}' ({src_doc})"
+        beside = f" (${money(g['eps_adj'][0])}-{money(g['eps_adj'][1])} adjusted for special items)" if gaap else ""
+        guide_text = (f"{fy_now} guide ({src_doc}): EPS {eps_rng} {measure}{beside}, management and franchise fees {pr(g['fees'])}, system-wide RevPAR {pr(g['revpar'])}; "
+                      f"{g['quarter']}: EPS ${money(g['q_eps'][0])}-{money(g['q_eps'][1])}, fees {pr(g['q_fees'])}, RevPAR {pr(g['q_revpar'])}")
+        if g.get("caveat"):
+            guide_text += f"; '{g['caveat']}'"
+        revpar_guide, year_fees = pr(g["q_revpar"]), g["fees"]
+        year_fees_text = f"the {fy_now} guide of management and franchise fees, {pr(g['fees'])}, applied to total revenues (display)"
+        eps_guide_text = f"The {fy_now} EPS guide \u2014 {eps_rng} {measure} ({src_doc})"
+    else:
+        # ── no guide in numbers: the last full year in the history stands, and the latest quarter's growth of the guided fee lines (the MAR 2020 rule) ──
+        eps_now = round(eps_hist[last_fy], 4)
+        stands = f"FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+        why_none = f"the outlook withdrawn ({gone_guide['doc']})" if gone_guide else "no guide in numbers"
+        eps_label = f"{fy_e}: {why_none}, {stands}" + "".join(f"; FY{y % 100:02d} was a loss" for y in range(last_fy + 1, cur_fy))
+        rw = latest["raw"]
+        growth = round(round((rw["mf_fees_m"] / rw["mf_fees_prior_m"] - 1) * 100, 2), 1)
+        fwd = [growth, growth]
+        fwd_label, fwd_short, fwd_period = f"{per} fee growth", f"{per[:2]} fee growth", next_q
+        fwd_comment = (f"no fee guide in force: the latest quarter's management and franchise fees, ${rw['mf_fees_m']:,.0f}M against ${rw['mf_fees_prior_m']:,.0f}M ({src_doc})")
+        guide_text = (f"{fy_now}: " + (f"the outlook withdrawn ({gone_guide['source']}, {gone_guide['published']}: '{gone_guide['withdrawn_quote']}')" if gone_guide else "no guide yet")
+                      + ("" if latest["guide"] else f"; the {src_doc} gives no outlook"))
+        revpar_guide, year_fees = "none in force", fwd
+        year_fees_text = f"{fwd_label} {pr(fwd)}, applied to total revenues (no {fy_now} fee guide in force; display)"
+        eps_guide_text = f"A numeric {fy_now} EPS guide \u2014 " + (f"withdrawn ({gone_guide['doc']})" if gone_guide else "none yet")
 
     # ── market statistics, prices truncated at AS_OF, from the listing (the listing rule) ──
     days = sorted(d for d in px if d <= as_of)
@@ -338,7 +375,7 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no theme in the registry is live for a hotel company on this date; none has dated evidence"
     key_tail = ("RevPAR sets the cycle; one\n"
                 "  quarter's special items do not.")
-    cat3 = f"(3) The {fy_now} EPS guide — {eps_rng} adjusted for special items ({src_doc})"
+    cat3 = f"(3) {eps_guide_text}"
     fcf = f"${h['fcf_b']:.2f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.2f})B"   # a negative figure in parentheses, as the filings print it
     fcf += f" ({h['fcf_note']})" if h.get("fcf_note") else ""
     cat4 = f"(4) Free cash flow — {h['fcf_label']} {fcf}: operating cash flow less capital expenditures for property and equipment"
@@ -357,6 +394,8 @@ def build(as_of, facts, raw, spx, engine, out):
         div_line = (f"CONS_DIVIDEND = {div['annual']:.2f}   # ${quarterly} a quarter ({div['note']}): '{div['quote']}' ({div['source']}, "
                     f"{div['published']})")
         div_text, div_tail = f"a dividend of ${div['annual']:.2f} a year (${quarterly} a quarter)", f", dividend ${div['annual']:.2f} a year"
+        if not div["annual"]:
+            div_text, div_tail = f"the dividend {div['note']} ({div['source']}, {div['published']})", f", the dividend {div['note']}"
     else:
         div_line, div_text, div_tail = "CONS_DIVIDEND = 0.00   # no dividend declared in a filing to date", "no dividend declared to date", ", no dividend"
     progs = [x for x in facts["buyback_programs"] if x["published"] <= as_of]
@@ -374,6 +413,7 @@ def build(as_of, facts, raw, spx, engine, out):
     ids = [h["source"]] + h.get("also_sources", []) + [p["source"] for p in prints] + facts["rule_t_sources"]   # rule T's years
     if i > 0:
         ids += [public[i - 1]["source"]]
+    ids += [gone_guide["source"]] if gone_guide else []
     ids += [r["source"] for r in reads][-1:] + [x["source"] for x in progs][-1:]
     ids += [facts["listing"]["source"]] + [d["source"] for d in divs[-1:]] + [x["source"] for x in state.values()] + split_ids
     ids += [latest["shares_source"]] if latest.get("shares_source") else []
@@ -395,11 +435,15 @@ def build(as_of, facts, raw, spx, engine, out):
     if latest.get("comparison_note"):
         activity += "; " + latest["comparison_note"]
     last_rev_y = max(rev)
-    fy_rev = rev[last_rev_y] * (1 + sum(g["fees"]) / 200)
-    fy_rev_label = f"the {fy_now} guide of management and franchise fees, {pr(g['fees'])}, applied to total revenues (display)"
+    fy_rev, fy_rev_label = rev[last_rev_y] * (1 + sum(year_fees) / 200), year_fees_text
     sh_now = r_["dil_sh_m"]
     franchise_q = f"{per.split()[0]} system-wide RevPAR {latest['revpar_pct']:+.1f}%, fees and other {latest['fees_pct']:+.1f}%"
     R = repr
+    gaap_year = h.get("eps_basis") == "GAAP"
+    if gaap_year:      # the display check's margin is GAAP with the history's EPS (words only: no rule reads them)
+        for a, b in (("net income adjusted for special items as a share of its revenues", "GAAP net income as a share of its revenues"), ("% adjusted net margin", "% net margin")):
+            assert engine.count(a) == 1, a
+            engine = engine.replace(a, b)
     norm_note = h["normalization"] + h["extended"]
     excl_note = "; ".join(f"FY{y % 100:02d} excluded: {t}" for y, t in sorted(excluded.items())) or "no year excluded"
     basis_note = "".join(f"; prices before {x['effective']} are those traded, with {x['name']} in, times {round(1 / x['split_ratio'])} for the reverse split" for x in dists)
@@ -459,7 +503,7 @@ REVENUE_HIST  = {R({y: v for y, v in sorted(rev.items())})}   # USD bn; {h["reve
 SHARES_HIST   = {R({y: round(v, 1) for y, v in sorted(shares.items())})}   # {h["shares_note"]}
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {h["prev_fy_pretax_margin"]}   # income before income taxes on revenues, FY{h["check_year"] % 100:02d}
-CHECK_NET_MARGIN = {h["adj_net_margin"]}   # net income adjusted for special items on revenues, FY{h["check_year"] % 100:02d}, as its Q4 release prints them
+CHECK_NET_MARGIN = {h["adj_net_margin"]}   # net income {"attributable to stockholders (GAAP)" if gaap_year else "adjusted for special items"} on revenues, FY{h["check_year"] % 100:02d}, as its Q4 release prints them
 {div_line}
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = "Adjusted EBITDA margin change"
@@ -473,7 +517,7 @@ EPS_LABEL       = {R(eps_label)}
 FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_comment}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-RVP_GUIDE_TEXT  = {R(pr(g["q_revpar"]))}
+RVP_GUIDE_TEXT  = {R(revpar_guide)}
 MARGIN_GUIDED   = False   # no margin guide: no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = {h["prev_fy_pretax_margin"]}
 FY_REVENUE_B    = {fy_rev:.4f}
