@@ -258,7 +258,7 @@ for v in TENK:
     comp = quote(p, "Strong competition exists in all sectors of the petroleum and petrochemical industries")
     biz = sentence(p, r"manages its investments in subsidiaries and affiliates and provides administrative, financial, management and technology support to U\.S\. and international subsidiaries that engage in fully integrated petroleum operations, chemicals operations, mining (operations|activities), power generation and energy services")
     ops = {y: EX_EPS[y] for y in sorted(EX_EPS) if y in e}
-    note = ("diluted EPS (net income attributable to Chevron in the 10-Ks from FY2009, income from continuing operations in the earlier ones), before extraordinary items and the cumulative effect of "
+    note = ("diluted EPS (net income attributable to Chevron where the filing reports it so, income from continuing operations otherwise), before extraordinary items and the cumulative effect of "
             "accounting changes, each year from the latest filing that reports it"
             + (", Chevron and Texaco combined before the 2001 merger (a pooling of interests)" if v - 9 <= 2001 else "")
             + ("; the company's earnings per share excluding special items and merger effects (its 'operating earnings') replace it where a filing publishes them, before the 2004 split: "

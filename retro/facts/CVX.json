@@ -1099,7 +1099,7 @@
    "fcf_note": "operating cash flow $19,373M less capital expenditures $19,843M",
    "cash_return_text": "$168M of net sales of treasury shares and $5,302M of dividends paid in FY09",
    "business_line": "Upstream, Downstream and Chemicals",
-   "normalization": "diluted EPS (net income attributable to Chevron in the 10-Ks from FY2009, income from continuing operations in the earlier ones), before extraordinary items and the cumulative effect of accounting changes, each year from the latest filing that reports it, Chevron and Texaco combined before the 2001 merger (a pooling of interests); the company's earnings per share excluding special items and merger effects (its 'operating earnings') replace it where a filing publishes them, before the 2004 split: 2000 $7.57 (FY2001 10-K); 2001 $6.41 (Q4 2002 release); 2002 $4.21 (Q4 2002 release); 2004 stays GAAP: the Q4 2005 release gives its net special-item gains ($1.2 billion, $0.54 a share) but no EPS without them; no year is excluded (2002's special items and merger effects, $3,334M, exceed its $1,132M net income, but the company's own figure without them is published)",
+   "normalization": "diluted EPS (net income attributable to Chevron where the filing reports it so, income from continuing operations otherwise), before extraordinary items and the cumulative effect of accounting changes, each year from the latest filing that reports it, Chevron and Texaco combined before the 2001 merger (a pooling of interests); the company's earnings per share excluding special items and merger effects (its 'operating earnings') replace it where a filing publishes them, before the 2004 split: 2000 $7.57 (FY2001 10-K); 2001 $6.41 (Q4 2002 release); 2002 $4.21 (Q4 2002 release); 2004 stays GAAP: the Q4 2005 release gives its net special-item gains ($1.2 billion, $0.54 a share) but no EPS without them; no year is excluded (2002's special items and merger effects, $3,334M, exceed its $1,132M net income, but the company's own figure without them is published)",
    "groups": [
     [
      "Upstream",
@@ -1253,7 +1253,7 @@
    "fcf_note": "operating cash flow $31,359M less capital expenditures $19,612M",
    "cash_return_text": "$306M of net purchases of treasury shares and $5,674M of dividends paid in FY10",
    "business_line": "Upstream and Downstream",
-   "normalization": "diluted EPS (net income attributable to Chevron in the 10-Ks from FY2009, income from continuing operations in the earlier ones), before extraordinary items and the cumulative effect of accounting changes, each year from the latest filing that reports it, Chevron and Texaco combined before the 2001 merger (a pooling of interests); the company's earnings per share excluding special items and merger effects (its 'operating earnings') replace it where a filing publishes them, before the 2004 split: 2001 $6.41 (Q4 2002 release); 2002 $4.21 (Q4 2002 release); 2004 stays GAAP: the Q4 2005 release gives its net special-item gains ($1.2 billion, $0.54 a share) but no EPS without them; no year is excluded (2002's special items and merger effects, $3,334M, exceed its $1,132M net income, but the company's own figure without them is published)",
+   "normalization": "diluted EPS (net income attributable to Chevron where the filing reports it so, income from continuing operations otherwise), before extraordinary items and the cumulative effect of accounting changes, each year from the latest filing that reports it, Chevron and Texaco combined before the 2001 merger (a pooling of interests); the company's earnings per share excluding special items and merger effects (its 'operating earnings') replace it where a filing publishes them, before the 2004 split: 2001 $6.41 (Q4 2002 release); 2002 $4.21 (Q4 2002 release); 2004 stays GAAP: the Q4 2005 release gives its net special-item gains ($1.2 billion, $0.54 a share) but no EPS without them; no year is excluded (2002's special items and merger effects, $3,334M, exceed its $1,132M net income, but the company's own figure without them is published)",
    "groups": [
     [
      "Upstream",
@@ -1402,7 +1402,7 @@
    "fcf_note": "operating cash flow $41,098M less capital expenditures $26,500M",
    "cash_return_text": "$3,193M of net purchases of treasury shares and $6,139M of dividends paid in FY11",
    "business_line": "Upstream and Downstream",
-   "normalization": "diluted EPS (net income attributable to Chevron in the 10-Ks from FY2009, income from continuing operations in the earlier ones), before extraordinary items and the cumulative effect of accounting changes, each year from the latest filing that reports it; the company's earnings per share excluding special items and merger effects (its 'operating earnings') replace it where a filing publishes them, before the 2004 split: 2002 $4.21 (Q4 2002 release); 2004 stays GAAP: the Q4 2005 release gives its net special-item gains ($1.2 billion, $0.54 a share) but no EPS without them; no year is excluded (2002's special items and merger effects, $3,334M, exceed its $1,132M net income, but the company's own figure without them is published)",
+   "normalization": "diluted EPS (net income attributable to Chevron where the filing reports it so, income from continuing operations otherwise), before extraordinary items and the cumulative effect of accounting changes, each year from the latest filing that reports it; the company's earnings per share excluding special items and merger effects (its 'operating earnings') replace it where a filing publishes them, before the 2004 split: 2002 $4.21 (Q4 2002 release); 2004 stays GAAP: the Q4 2005 release gives its net special-item gains ($1.2 billion, $0.54 a share) but no EPS without them; no year is excluded (2002's special items and merger effects, $3,334M, exceed its $1,132M net income, but the company's own figure without them is published)",
    "groups": [
     [
      "Upstream",
@@ -1551,7 +1551,7 @@
    "fcf_note": "operating cash flow $38,812M less capital expenditures $30,938M",
    "cash_return_text": "$4,142M of net purchases of treasury shares and $6,844M of dividends paid in FY12",
    "business_line": "Upstream and Downstream",
-   "normalization": "diluted EPS (net income attributable to Chevron in the 10-Ks from FY2009, income from continuing operations in the earlier ones), before extraordinary items and the cumulative effect of accounting changes, each year from the latest filing that reports it; 2004 stays GAAP: the Q4 2005 release gives its net special-item gains ($1.2 billion, $0.54 a share) but no EPS without them; no year is excluded",
+   "normalization": "diluted EPS (net income attributable to Chevron where the filing reports it so, income from continuing operations otherwise), before extraordinary items and the cumulative effect of accounting changes, each year from the latest filing that reports it; 2004 stays GAAP: the Q4 2005 release gives its net special-item gains ($1.2 billion, $0.54 a share) but no EPS without them; no year is excluded",
    "groups": [
     [
      "Upstream",
