@@ -6,10 +6,12 @@ after it changes (a fact that changes nothing is 'inert').
     python3 retro/generators/ppg/controls_ppg.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/ppg/controls_ppg.py --from 2010-01-01 --to 2013-12-31 --start 2009-10-01 --end 2013-12-31 --jobs 4
     python3 retro/generators/ppg/controls_ppg.py --from 2014-01-01 --to 2017-12-31 --start 2013-12-15 --end 2017-12-31 --jobs 4
+    python3 retro/generators/ppg/controls_ppg.py --from 2018-01-01 --to 2021-12-31 --start 2017-12-15 --end 2021-12-31 --jobs 4
 
 Each print's net sales are raised by 3% (its growth rates and margins re-derived) and its quarter EPS by $0.01, each Q4 print's
 full-year EPS by $0.10, each vintage's last-year EPS and revenue, the recasts of 2006, 2013 and 2015, each currency effect by 3 points, each
-quarter EPS range by $0.10, a 10-Q's words on currency ('fx_words') replaced and each dividend rate by $0.01.
+quarter EPS range by $0.10, a 10-Q's words on currency ('fx_words') replaced and each dividend rate by $0.01. From 2018 also: each guide's ranges by
+one point or $0.10 (its words replaced), a revised print's sales growth by 3 points and a notice's words replaced.
 """
 import argparse
 import contextlib
@@ -107,6 +109,40 @@ for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']} ({d['source']}), +$0.01 a quarter", d["published"],
                    lambda f, i=i: f["dividends"][i].update(quarterly=round(f["dividends"][i]["quarterly"] + 0.01, 3))))
+
+
+def bump_guide(g):
+    for k, step in (("rev_lc", 1.0), ("eps_guide", 0.10), ("eps_exam", 0.10)):
+        if k in g:
+            g[k] = [round(x + step, 2) for x in g[k]]
+    if "q_sales" in g:
+        g["q_sales"]["range"] = [x + 1.0 for x in g["q_sales"]["range"]]
+    for k in ("rev_words", "eps_words", "withdrawn"):
+        if k in g:
+            g[k] = "CONTROL"
+    if "volume" in g:
+        g["volume"]["words"] = "CONTROL"
+
+
+def bump_revision(r):
+    r["raw"]["rev_m"] += 100
+    r["raw"]["coat_m"] += 100
+    p = {"raw": copy.deepcopy(r["raw"]), "eps_q": r["eps_q"]}
+    p["raw"]["rev_m"] = round(p["raw"]["rev_m"] / 1.03)
+    p["raw"]["coat_m"] = p["raw"]["rev_m"]
+    bump(p)
+    r.update(p)
+
+
+for i, g in enumerate(facts0["guides"]):
+    if inside(g):
+        cs.append((f"FY{g['fy']} guide of {g['published']} ({g['doc']})", g["published"], lambda f, i=i: bump_guide(f["guides"][i])))
+for i, r in enumerate(facts0.get("print_revisions", [])):
+    if inside(r):
+        cs.append((f"{r['quarter']} as revised ({r['source']})", r["published"], lambda f, i=i: bump_revision(f["print_revisions"][i]["fields"])))
+for i, n in enumerate(facts0.get("notices", [])):
+    if inside(n):
+        cs.append((f"notice of {n['published']} ({n['source']})", n["published"], lambda f, i=i: f["notices"][i].update(text="CONTROL")))
 
 
 def altered(i):
