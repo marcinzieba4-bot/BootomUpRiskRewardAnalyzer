@@ -37,9 +37,14 @@ From 2014 (retro/README.md, "CL 2014-2017"): ECOMMERCE, STREAMING and ENERGY_TRA
 ('theme_reads', printed only once live) and are out of scope; from Q1 2016 the volume excluding divested businesses also leaves out the
 deconsolidation of the Venezuelan operations, as the releases define it; the segments recast on 2016-07-28 are a vintage of their own.
 
+From 2018 (retro/README.md, "CL 2018-2021"): a range for the year's organic sales growth ('organic_guide', from the Q4 2018 release) is BASE's
+forward revenue growth while it stands (method r2's yearly local-currency guide, the PG rule), and a range for the year's net sales
+('sales_guide') sets the segment bridge only; a release that withdraws the year's guidance ('withdrawn') voids every earlier range for that
+year (the LOW, SHW and CAT rule), and the latest quarter's organic growth stands again; EV and CRYPTO, live from 2020, are out of scope.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. No earnings 8-K of 2007-2013 came on a Friday; eight of 2014-2017 did, each before the open, so that
-Friday, the week's last trading day, is the date.
+is the first trading day after it. No earnings 8-K of 2007-2013 came on a Friday; eight of 2014-2017 and all sixteen of 2018-2021 did, each
+before the open, so that Friday, the week's last trading day, is the date.
 
 Output goes to staging/retrospective/CL until the series is added to the archive (--out archive/retrospective/CL).
 
@@ -73,7 +78,8 @@ RULE_T_KEYS = {"organic": (1, False), "volume": (1, False), "sales": (1, False),
 PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "release", "raw", "sales_b", "sales_pct", "organic_pct", "volume_pct",
               "price_pct", "fx_pct", "op_margin", "op_margin_bp", "gross_margin", "gross_margin_bp", "eps_q", "eps_q_prior", "eps_pct",
               "diluted_shares_m", "rows", "next_print", "note", "fy_actual", "organic_volume_pct"}
-GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_words", "gm_words", "eps_growth", "growth_base", "eps_guide"}
+GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_words", "gm_words", "eps_growth", "growth_base", "eps_guide", "organic_words", "organic_guide",
+              "sales_words", "sales_guide", "withdrawn"}
 LATER_SPLITS = {"2013-05-16": 2.0}      # Yahoo's factors after every built date: prices are multiplied back to the AS_OF basis
 
 
@@ -162,6 +168,8 @@ def build(as_of, facts, raw, spx, engine, out):
         assert ("eps_growth" in g) == ("eps_guide" in g) == ("growth_base" in g), g["doc"]
         if "eps_growth" in g:
             assert g["eps_guide"] == [round(g["growth_base"] * (1 + x / 100), 4) for x in g["eps_growth"]], (g["doc"], "the converted range differs")
+        for k in ("organic", "sales"):             # a range needs its own words, and a withdrawal carries none
+            assert (k + "_guide" not in g) or (k + "_words" in g and not g.get("withdrawn")), (g["doc"], k)
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     for d in [d for d in facts["dividends"] if d["published"] <= as_of]:   # the OKE encoding: a rate from the first filing that states it
         assert set(d) == {"published", "source", "quarterly", "quote", "note"}, (d["source"], "a dividend field with no encoding yet")
@@ -239,17 +247,38 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label = f"no {fy_now} sales guide in numbers, {latest['quarter']} organic sales"
     fwd_short, fwd_period = f"{latest['quarter'][:2]} organic sales", latest["quarter"]
     fy_rev_label = f"no {fy_now} sales guide in numbers, {latest['quarter']} organic growth, applied to the year"
-    fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
+    fy_growth = fwd
+    go = gs = None                                 # the year's standing ranges for organic and net sales growth; a withdrawal voids them
+    for g in guides:
+        if g.get("withdrawn"):
+            go = gs = None
+        go, gs = (g if "organic_guide" in g else go), (g if "sales_guide" in g else gs)
+    if go:                                         # (CL 2018-2021) the yearly organic range, where one stands
+        fwd = fy_growth = go["organic_guide"]
+        fwd_kind = f"the {go['doc']}'s {fy_now} organic sales growth range: '{go['organic_words']}'"
+        fwd_label, fwd_short, fwd_period = f"{fy_now} organic sales guide", f"{fy_now} organic guide", fy_now
+        fy_rev_label = f"the {go['doc']}'s {fy_now} organic sales growth range of {go['organic_guide'][0]:g}-{go['organic_guide'][1]:g}% (no net sales range in numbers)"
+    if gs:
+        fy_growth = gs["sales_guide"]
+        fy_rev_label = f"the {gs['doc']}'s {fy_now} net sales growth range of {gs['sales_guide'][0]:g}-{gs['sales_guide'][1]:g}%"
+    fy_rev_b = last_rev * (1 + sum(fy_growth) / 2 / 100)
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]
     margin_name, margin_note = "Op. margin chg (ex items)", "no operating margin guide in numbers, so no guided step; the signal uses the latest quarter's change"
-    if gw:
+    if gw and gw.get("withdrawn"):
+        guide_text = f"{fy_now} guide: none stands ({gw['doc']}): '{gw['eps_words']}'"
+    elif gw:
         bits = ([f"EPS growth of {ge['eps_growth'][0]:g}-{ge['eps_growth'][1]:g}%: '{ge['eps_words']}'", "no sales range in numbers"] if ge else
-                ["no EPS or sales range in numbers"] + ([f"in words: '{gw['eps_words']}'"] if "eps_words" in gw else [])) + \
+                ["no EPS range in numbers" if go else "no EPS or sales range in numbers"] + ([f"in words: '{gw['eps_words']}'"] if "eps_words" in gw else [])) + \
                ([f"gross margin (a component: display only): '{gw['gm_words']}'"] if "gm_words" in gw else [])
+        if "organic_words" in gw:
+            bits.append("organic sales growth" + (f" of {gw['organic_guide'][0]:g}-{gw['organic_guide'][1]:g}%" if "organic_guide" in gw else " in words") +
+                        f": '{gw['organic_words']}'")
+        if "sales_guide" in gw and gw["sales_words"] != gw.get("organic_words"):
+            bits.append(f"net sales growth of {gw['sales_guide'][0]:g}-{gw['sales_guide'][1]:g}% (the segment bridge only): '{gw['sales_words']}'")
         guide_text = f"{fy_now} guide ({gw['doc']}): " + "; ".join(bits)
     else:
         guide_text = f"{fy_now}: no guide yet"
-    guide_ids = [gw["source"]] if gw else []
+    guide_ids = ([gw["source"]] if gw else []) + [g["source"] for g in (go, gs) if g]
 
     # ── dividend: the rate the latest 10-K's table shows for the fourth quarter, or a later filing's annualized rate ──
     dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
@@ -293,7 +322,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a consumer products company on these dates
     # (OFFSHORE is scoped to IT services) ──
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]     # each read for CL below (retro/README.md, "CL"); a later range adds its readings
+    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]     # each read for CL below (retro/README.md, "CL"); a later range adds its readings
     assert live and [k for _, k, _ in live] == order[:len(live)], (as_of, "a live theme needs its scope reading for CL first", live)
     trade = "consumer products"
     stage, watch, factors = "none", [], []
@@ -305,11 +334,13 @@ def build(as_of, facts, raw, spx, engine, out):
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why += (f"; no disruption theme in the registry is live for a {trade} company on this date (of the live themes, {scopes}: "
                 f"{'neither' if len(live) == 2 else 'none'} names one), so the watch list is empty; {h['cloud_note']}")
-    for _, k, _ in live[2:]:                       # (CL 2014-2017) each later theme with the reading of the 10-K in force
+    for _, k, _ in live[2:]:                       # (CL 2014-2017, 2018-2021) each later theme with the reading of the 10-K in force
         why += f"; {k}: {h['theme_reads'][k]}"
     kind, pit_risk = "DURABLE", 2
     nq = f"Q{latest['q'] % 4 + 1} {latest['fy'] + (1 if latest['q'] == 4 else 0)}"
-    cat3 = (f"(3) The {fy_now} outlook — EPS growth of {ge['eps_growth'][0]:g}-{ge['eps_growth'][1]:g}% ({ge['doc']})" if ge else
+    cat3 = (f"(3) The {fy_now} outlook — withdrawn or not given ({gw['doc']}): '{gw['eps_words']}'" if gw and gw.get("withdrawn") else
+            f"(3) The {fy_now} outlook — EPS growth of {ge['eps_growth'][0]:g}-{ge['eps_growth'][1]:g}% ({ge['doc']})" if ge else
+            f"(3) The {fy_now} outlook — organic sales growth of {go['organic_guide'][0]:g}-{go['organic_guide'][1]:g}% ({go['doc']}); EPS in words: '{gw['eps_words']}'" if go else
             f"(3) The {fy_now} outlook, in words only ({gw['doc']}): '{gw['eps_words']}'" if gw and "eps_words" in gw else
             f"(3) The {fy_now} outlook — none yet")
     cat4 = f"(4) {nq} volume against pricing — {latest['volume_pct']:+.1f}% and {latest['price_pct']:+.1f}% in {latest['quarter']}"
