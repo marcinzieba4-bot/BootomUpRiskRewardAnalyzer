@@ -526,3 +526,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $64.70 | Royal Dutch Shell Q3 2017 results | 2.65 | -0.99 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.4% | -22.1pp | -6.0% | ✓ |
 | 2017-12-22 | $65.75 | Royal Dutch Shell Q3 2017 results | 2.65 | -1.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.1% | -24.0pp | -7.5% | ✓ |
 | 2017-12-29 | $66.71 | Royal Dutch Shell Q3 2017 results | 2.65 | -1.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.1% | -25.2pp | -8.8% | ✓ |
+| 2018-01-05 | $69.04 | Royal Dutch Shell Q3 2017 results | 2.65 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.9% | -23.7pp | -11.8% | ✓ |
+| 2018-01-12 | $70.88 | Royal Dutch Shell Q3 2017 results | 2.65 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.1% | -27.2pp | -14.2% | ✓ |
+| 2018-01-19 | $69.83 | Royal Dutch Shell Q3 2017 results | 2.65 | -1.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.4% | -27.6pp | -12.9% | ✓ |
+| 2018-01-26 | $71.42 | Royal Dutch Shell Q3 2017 results | 2.65 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.4% | -27.9pp | -14.9% | ✓ |
+| 2018-02-02 | $67.30 | Royal Dutch Shell Q4 2017 results | 2.65 | +0.08 | 3.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -11.3% | -32.0pp | -9.8% | ✓ |
+| 2018-02-09 | $63.03 | Royal Dutch Shell Q4 2017 results | 2.65 | +0.18 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -5.9% | -37.0pp | -4.1% | ✓ |
+| 2018-02-16 | $63.89 | Royal Dutch Shell Q4 2017 results | 2.65 | +0.16 | 2.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -9.2% | -36.7pp | -5.7% | ✓ |
+| 2018-02-23 | $63.93 | Royal Dutch Shell Q4 2017 results | 2.65 | +0.16 | 2.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -11.3% | -36.6pp | -6.1% | ✓ |
+| 2018-03-02 | $63.09 | Royal Dutch Shell Q4 2017 results | 2.65 | +0.18 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -17.0% | -35.9pp | -5.5% | ✓ |
+| 2018-03-09 | $63.25 | Royal Dutch Shell Q4 2017 results | 2.65 | +0.17 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -33.3% | -35.5pp | -6.4% | ✓ |
+| 2018-03-16 | $62.17 | Royal Dutch Shell Q4 2017 results | 2.65 | +0.31 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -47.2% | -38.2pp | -5.7% | ✓ |
+| 2018-03-23 | $62.41 | Royal Dutch Shell Q4 2017 results | 2.65 | +0.20 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -45.0% | -35.6pp | -7.3% | ✓ |
+| 2018-03-29 | $63.81 | Royal Dutch Shell Q4 2017 results | 2.65 | +0.17 | 2.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -38.6% | -39.1pp | -10.1% | ✓ |
+| 2018-04-06 | $65.80 | Royal Dutch Shell Q4 2017 results | 2.65 | +0.13 | 2.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -31.8% | -38.1pp | -13.8% | ✓ |
+| 2018-04-13 | $68.17 | Royal Dutch Shell Q4 2017 results | 2.65 | +0.07 | 3.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -34.1% | -42.3pp | -17.5% | ✓ |
+| 2018-04-20 | $70.65 | Royal Dutch Shell Q4 2017 results | 2.65 | +0.01 | 3.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.0% | -51.7pp | -21.2% | ✓ |
+| 2018-04-27 | $69.76 | Royal Dutch Shell Q1 2018 results | 2.85 | +0.09 | 7.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -37.9% | -49.7pp | -21.0% | ✓ |
+| 2018-05-04 | $69.84 | Royal Dutch Shell Q1 2018 results | 2.85 | +0.09 | 7.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.3% | -53.1pp | -21.9% | ✓ |
+| 2018-05-11 | $71.99 | Royal Dutch Shell Q1 2018 results | 2.85 | +0.02 | 11.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -45.4% | -56.6pp | -25.1% | ✓ |
+| 2018-05-18 | $72.63 | Royal Dutch Shell Q1 2018 results | 2.85 | +0.00 | 12.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -45.3% | -58.1pp | -26.7% | ✓ |
+| 2018-05-25 | $68.17 | Royal Dutch Shell Q1 2018 results | 2.85 | +0.15 | 5.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.6% | -55.2pp | -22.7% | ✓ |
+| 2018-06-01 | $69.70 | Royal Dutch Shell Q1 2018 results | 2.85 | +0.10 | 6.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.5% | -58.2pp | -25.1% | ✓ |
+| 2018-06-08 | $69.94 | Royal Dutch Shell Q1 2018 results | 2.85 | +0.10 | 7.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -34.0% | -54.1pp | -26.2% | ✓ |
+| 2018-06-15 | $67.24 | Royal Dutch Shell Q1 2018 results | 2.85 | +0.17 | 5.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -38.4% | -52.7pp | -24.0% | ✓ |
+| 2018-06-22 | $69.36 | Royal Dutch Shell Q1 2018 results | 2.85 | +0.11 | 6.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -40.4% | -57.6pp | -27.2% | ✓ |
+| 2018-06-29 | $69.23 | Royal Dutch Shell Q1 2018 results | 2.85 | +0.12 | 6.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -41.7% | -58.1pp | -28.0% | ✓ |
+| 2018-07-06 | $69.46 | Royal Dutch Shell Q1 2018 results | 2.85 | +0.11 | 6.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -41.9% | -61.1pp | -29.0% | ✓ |
+| 2018-07-13 | $70.00 | Royal Dutch Shell Q1 2018 results | 2.85 | +0.11 | 6.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -43.8% | -60.4pp | -30.4% | ✓ |
+| 2018-07-20 | $69.53 | Royal Dutch Shell Q1 2018 results | 2.85 | +0.12 | 6.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -43.5% | -63.4pp | -30.8% | ✓ |
+| 2018-07-27 | $68.03 | Royal Dutch Shell Q2 2018 results | 2.80 | +0.29 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.2% | -61.0pp | -30.2% | ✓ |
+| 2018-08-03 | $66.32 | Royal Dutch Shell Q2 2018 results | 2.80 | +0.32 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -43.9% | -63.8pp | -29.3% | ✓ |
+| 2018-08-10 | $64.87 | Royal Dutch Shell Q2 2018 results | 2.80 | +0.36 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.3% | -64.8pp | -28.5% | ✓ |
+| 2018-08-17 | $63.19 | Royal Dutch Shell Q2 2018 results | 2.80 | +0.40 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -41.1% | -63.5pp | -27.4% | ✓ |
+| 2018-08-24 | $65.61 | Royal Dutch Shell Q2 2018 results | 2.80 | +0.35 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -43.9% | -67.0pp | -30.9% | ✓ |
+| 2018-08-31 | $65.23 | Royal Dutch Shell Q2 2018 results | 2.80 | +0.36 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -44.1% | -68.7pp | -31.1% | ✓ |
+| 2018-09-07 | $63.36 | Royal Dutch Shell Q2 2018 results | 2.80 | +0.41 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -44.5% | -67.5pp | -29.9% | ✓ |
+| 2018-09-14 | $64.48 | Royal Dutch Shell Q2 2018 results | 2.80 | +0.39 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -47.3% | -67.5pp | -32.0% | ✓ |
+| 2018-09-21 | $67.28 | Royal Dutch Shell Q2 2018 results | 2.80 | +0.32 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -51.6% | -67.4pp | -35.7% | ✓ |
+| 2018-09-28 | $68.14 | Royal Dutch Shell Q2 2018 results | 2.80 | +0.30 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -52.5% | -71.3pp | -37.5% | ✓ |
+| 2018-10-05 | $68.35 | Royal Dutch Shell Q2 2018 results | 2.80 | +0.30 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -53.6% | -75.6pp | -38.6% | ✓ |
+| 2018-10-12 | $65.26 | Royal Dutch Shell Q2 2018 results | 2.80 | +0.38 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -50.1% | -81.8pp | -36.6% | ✓ |
+| 2018-10-19 | $65.53 | Royal Dutch Shell Q2 2018 results | 2.80 | +0.37 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -52.2% | -80.1pp | -37.9% | ✓ |
+| 2018-10-26 | $61.91 | Royal Dutch Shell Q2 2018 results | 2.80 | +0.56 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -49.7% | -81.9pp | -35.3% | ✗ |
+| 2018-11-02 | $62.25 | Royal Dutch Shell Q3 2018 results | 2.35 | +0.07 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -47.1% | -72.6pp | -36.8% | ✓ |
+| 2018-11-09 | $63.00 | Royal Dutch Shell Q3 2018 results | 2.35 | -0.06 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.0% | -73.7pp | -38.6% | ✓ |
+| 2018-11-16 | $62.02 | Royal Dutch Shell Q3 2018 results | 2.35 | +0.08 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -37.3% | -73.9pp | -38.5% | ✓ |
+| 2018-11-23 | $58.98 | Royal Dutch Shell Q3 2018 results | 2.35 | +0.17 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -30.7% | -70.7pp | -36.2% | ✗ |
+| 2018-11-30 | $60.40 | Royal Dutch Shell Q3 2018 results | 2.35 | +0.14 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -34.6% | -70.0pp | -38.2% | ✗ |
+| 2018-12-07 | $59.31 | Royal Dutch Shell Q3 2018 results | 2.35 | +0.17 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -27.3% | -71.6pp | -37.8% | ✗ |
+| 2018-12-14 | $58.23 | Royal Dutch Shell Q3 2018 results | 2.35 | +0.21 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -27.7% | -72.0pp | -37.3% | ✗ |
+| 2018-12-21 | $56.68 | Royal Dutch Shell Q3 2018 results | 2.35 | +0.25 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -27.3% | -84.8pp | -36.3% | ✗ |
+| 2018-12-28 | $58.11 | Royal Dutch Shell Q3 2018 results | 2.35 | +0.22 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -28.5% | -83.2pp | -38.5% | ✗ |
+| 2019-01-04 | $60.55 | Royal Dutch Shell Q3 2018 results | 2.35 | +0.16 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -31.1% | -81.7pp | -41.6% | ✗ |
+| 2019-01-11 | $60.54 | Royal Dutch Shell Q3 2018 results | 2.35 | +0.16 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -24.1% | -74.7pp | -42.3% | ✗ |
+| 2019-01-18 | $61.07 | Royal Dutch Shell Q3 2018 results | 2.35 | +0.14 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -24.9% | -70.1pp | -43.4% | ✗ |
+| 2019-01-25 | $59.17 | Royal Dutch Shell Q3 2018 results | 2.35 | +0.20 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -25.8% | -74.7pp | -42.0% | ✗ |
+| 2019-02-01 | $62.84 | Royal Dutch Shell Q4 2018 results | 2.05 | +0.74 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -32.7% | -76.2pp | -45.9% | ✗ |
+| 2019-02-08 | $62.90 | Royal Dutch Shell Q4 2018 results | 2.05 | +0.74 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -29.7% | -78.3pp | -46.5% | ✗ |
+| 2019-02-15 | $62.56 | Royal Dutch Shell Q4 2018 results | 2.05 | +0.74 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -30.9% | -76.5pp | -46.6% | ✗ |
+| 2019-02-22 | $62.67 | Royal Dutch Shell Q4 2018 results | 2.05 | +0.74 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -27.4% | -70.1pp | -46.9% | ✗ |
+| 2019-03-01 | $62.32 | Royal Dutch Shell Q4 2018 results | 2.05 | +0.74 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -26.1% | -69.0pp | -46.8% | ✗ |
+| 2019-03-08 | $60.80 | Royal Dutch Shell Q4 2018 results | 2.05 | +0.76 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -20.4% | -63.6pp | -45.5% | ✗ |
+| 2019-03-15 | $63.29 | Royal Dutch Shell Q4 2018 results | 2.05 | +0.72 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -23.0% | -67.5pp | -47.3% | ✗ |
+| 2019-03-22 | $62.88 | Royal Dutch Shell Q4 2018 results | 2.05 | +0.74 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -26.1% | -70.8pp | -46.4% | ✗ |
+| 2019-03-29 | $62.59 | Royal Dutch Shell Q4 2018 results | 2.05 | +0.74 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -27.2% | -71.3pp | -45.9% | ✗ |
+| 2019-04-05 | $64.52 | Royal Dutch Shell Q4 2018 results | 2.05 | +0.70 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -30.4% | -75.2pp | -47.4% | ✗ |
+| 2019-04-12 | $64.50 | Royal Dutch Shell Q4 2018 results | 2.05 | +0.70 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -32.1% | -77.9pp | -47.3% | ✗ |
+| 2019-04-18 | $64.20 | Royal Dutch Shell Q4 2018 results | 2.05 | +0.70 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -30.8% | -78.6pp | -47.0% | ✗ |
+| 2019-04-26 | $63.06 | Royal Dutch Shell Q4 2018 results | 2.05 | +0.73 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -31.2% | -77.4pp | -45.8% | ✗ |
+| 2019-05-03 | $64.29 | Royal Dutch Shell Q1 2019 results | 2.00 | +0.15 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -31.6% | -77.7pp | -46.8% | ✗ |
+| 2019-05-10 | $63.55 | Royal Dutch Shell Q1 2019 results | 2.00 | +0.18 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -29.0% | -78.0pp | -45.9% | ✗ |
+| 2019-05-17 | $64.27 | Royal Dutch Shell Q1 2019 results | 2.00 | +0.15 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -29.3% | -78.6pp | -46.3% | ✗ |
+| 2019-05-24 | $63.30 | Royal Dutch Shell Q1 2019 results | 2.00 | +0.19 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -29.3% | -81.5pp | -45.2% | ✗ |
+| 2019-05-31 | $61.81 | Royal Dutch Shell Q1 2019 results | 2.00 | +0.23 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -30.3% | -87.0pp | -43.7% | ✗ |
+| 2019-06-07 | $64.48 | Royal Dutch Shell Q1 2019 results | 2.00 | +0.15 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -31.5% | -82.2pp | -45.9% | ✗ |
+| 2019-06-14 | $63.43 | Royal Dutch Shell Q1 2019 results | 2.00 | +0.18 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -27.9% | -78.9pp | -44.9% | ✗ |
+| 2019-06-21 | $65.70 | Royal Dutch Shell Q1 2019 results | 2.00 | +0.11 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -31.6% | -78.6pp | -46.6% | ✗ |
+| 2019-06-28 | $65.07 | Royal Dutch Shell Q1 2019 results | 2.00 | +0.13 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -31.1% | -80.9pp | -45.8% | ✗ |
+| 2019-07-05 | $64.59 | Royal Dutch Shell Q1 2019 results | 2.00 | +0.15 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -29.1% | -78.2pp | -45.2% | ✗ |
+| 2019-07-12 | $65.06 | Royal Dutch Shell Q1 2019 results | 2.00 | +0.13 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -30.8% | -79.9pp | -45.4% | ✗ |
+| 2019-07-19 | $63.65 | Royal Dutch Shell Q1 2019 results | 2.00 | +0.18 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -34.7% | -81.5pp | -44.0% | ✗ |
+| 2019-07-26 | $63.02 | Royal Dutch Shell Q1 2019 results | 2.00 | +0.20 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -30.6% | -80.4pp | -43.3% | ✗ |
+| 2019-08-02 | $58.41 | Royal Dutch Shell Q1 2019 results | 2.00 | +0.52 | 1.04x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -22.9% | -76.3pp | -38.5% | ✗ |
+| 2019-08-06 | $57.30 | Royal Dutch Shell Q2 2019 results | 2.05 | +0.60 | 0.99x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -20.0% | -77.7pp | -37.0% | ✗ |
+| 2019-08-16 | $55.56 | Royal Dutch Shell Q2 2019 results | 2.05 | +0.63 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -21.3% | -80.0pp | -34.7% | ✗ |
+| 2019-08-23 | $55.13 | Royal Dutch Shell Q2 2019 results | 2.05 | +0.64 | 0.89x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -21.1% | -82.1pp | -33.8% | ✗ |
+| 2019-08-30 | $55.60 | Royal Dutch Shell Q2 2019 results | 2.05 | +0.62 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -20.9% | -79.4pp | -34.1% | ✗ |
+| 2019-09-06 | $55.60 | Royal Dutch Shell Q2 2019 results | 2.05 | +0.62 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -20.6% | -76.4pp | -33.7% | ✗ |
+| 2019-09-13 | $56.87 | Royal Dutch Shell Q2 2019 results | 2.05 | +0.59 | 0.97x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -22.0% | -74.1pp | -34.8% | ✗ |
+| 2019-09-20 | $58.48 | Royal Dutch Shell Q2 2019 results | 2.05 | +0.56 | 1.05x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -25.6% | -74.9pp | -36.2% | ✗ |
+| 2019-09-27 | $59.11 | Royal Dutch Shell Q2 2019 results | 2.05 | +0.53 | 1.08x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -18.5% | -72.2pp | -36.3% | ✗ |
+| 2019-10-04 | $57.30 | Royal Dutch Shell Q2 2019 results | 2.05 | +0.58 | 0.99x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -13.3% | -62.8pp | -33.6% | ✗ |
+| 2019-10-11 | $57.85 | Royal Dutch Shell Q2 2019 results | 2.05 | +0.57 | 1.02x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -11.6% | -62.2pp | -33.6% | ✗ |
+| 2019-10-18 | $57.72 | Royal Dutch Shell Q2 2019 results | 2.05 | +0.57 | 1.01x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -8.8% | -62.7pp | -32.6% | ✗ |
+| 2019-10-25 | $59.68 | Royal Dutch Shell Q2 2019 results | 2.05 | +0.52 | 1.11x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -11.1% | -65.9pp | -34.1% | ✗ |
+| 2019-11-01 | $58.64 | Royal Dutch Shell Q3 2019 results | 1.90 | +0.31 | 1.06x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -14.4% | -68.4pp | -32.1% | ✗ |
+| 2019-11-08 | $60.25 | Royal Dutch Shell Q3 2019 results | 1.90 | +0.26 | 1.14x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -17.3% | -72.8pp | -33.3% | ✗ |
+| 2019-11-15 | $59.57 | Royal Dutch Shell Q3 2019 results | 1.90 | +0.28 | 1.10x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -18.0% | -71.6pp | -32.1% | ✗ |
+| 2019-11-22 | $58.44 | Royal Dutch Shell Q3 2019 results | 1.90 | +0.31 | 1.05x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -20.1% | -74.1pp | -30.4% | ✗ |
+| 2019-11-29 | $57.49 | Royal Dutch Shell Q3 2019 results | 1.90 | +0.35 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -20.0% | -71.4pp | -29.1% | ✗ |
+| 2019-12-06 | $57.29 | Royal Dutch Shell Q3 2019 results | 1.90 | +0.35 | 0.99x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -16.1% | -65.5pp | -28.6% | ✗ |
+| 2019-12-13 | $57.44 | Royal Dutch Shell Q3 2019 results | 1.90 | +0.34 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -19.2% | -69.9pp | -28.5% | ✗ |
+| 2019-12-20 | $58.18 | Royal Dutch Shell Q3 2019 results | 1.90 | +0.31 | 1.03x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -21.8% | -67.2pp | -29.3% | ✗ |
+| 2019-12-27 | $59.09 | Royal Dutch Shell Q3 2019 results | 1.90 | +0.28 | 1.08x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -19.0% | -70.3pp | -30.2% | ✗ |
+| 2020-01-03 | $60.21 | Royal Dutch Shell Q3 2019 results | 1.90 | +0.04 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -20.0% | -71.7pp | -31.2% | ✗ |
+| 2020-01-10 | $59.01 | Royal Dutch Shell Q3 2019 results | 1.90 | +0.09 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -14.3% | -60.7pp | -29.6% | ✗ |
+| 2020-01-17 | $58.54 | Royal Dutch Shell Q3 2019 results | 1.90 | +0.10 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -8.4% | -51.9pp | -28.8% | ✗ |
+| 2020-01-24 | $57.17 | Royal Dutch Shell Q3 2019 results | 1.90 | +0.14 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -9.8% | -47.1pp | -26.7% | ✗ |
+| 2020-01-31 | $52.15 | Royal Dutch Shell Q4 2019 results | 1.90 | -0.25 | 7.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.7% | -36.2pp | -19.3% | ✓ |
+| 2020-02-07 | $51.79 | Royal Dutch Shell Q4 2019 results | 1.90 | -0.25 | 6.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.4% | -23.6pp | -18.0% | ✓ |
+| 2020-02-14 | $50.49 | Royal Dutch Shell Q4 2019 results | 1.90 | -0.22 | 5.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.9% | -20.5pp | -15.2% | ✓ |
+| 2020-02-21 | $49.17 | Royal Dutch Shell Q4 2019 results | 1.90 | -0.18 | 4.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.6% | -19.1pp | -12.5% | ✓ |
+| 2020-02-28 | $44.03 | Royal Dutch Shell Q4 2019 results | 1.90 | -0.05 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.0% | -25.2pp | -1.8% | ✓ |
+| 2020-03-06 | $41.87 | Royal Dutch Shell Q4 2019 results | 1.90 | +0.20 | 1.91x | AVOID | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +25.3% | -23.8pp | +3.7% | ✗ |
+| 2020-03-13 | $30.08 | Royal Dutch Shell Q4 2019 results | 1.90 | +0.67 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +79.6% | +19.4pp | +44.8% | ✓ |
+| 2020-03-20 | $25.08 | Royal Dutch Shell Q4 2019 results | 1.90 | +0.82 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +116.3% | +17.1pp | +74.3% | ✓ |
+| 2020-03-27 | $31.64 | Royal Dutch Shell Q4 2019 results | 1.90 | +0.62 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +85.5% | +2.4pp | +39.0% | ✓ |
+| 2020-04-03 | $36.24 | Royal Dutch Shell, update on the first quarter 2020 results | 1.90 | +0.44 | 1.16x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +62.3% | -24.8pp | +22.2% | ✓ |
+| 2020-04-09 | $37.91 | Royal Dutch Shell, update on the first quarter 2020 results | 1.90 | +0.37 | 1.34x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +56.1% | -8.9pp | +17.6% | ✓ |
+| 2020-04-17 | $35.48 | Royal Dutch Shell, update on the first quarter 2020 results | 1.90 | +0.47 | 1.09x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +69.7% | +13.0pp | +26.5% | ✓ |
+| 2020-04-24 | $35.03 | Royal Dutch Shell, update on the first quarter 2020 results | 1.90 | +0.48 | 1.05x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +67.2% | +12.7pp | +29.2% | ✓ |
+| 2020-05-01 | $31.29 | Royal Dutch Shell Q1 2020 results | 1.70 | +0.35 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.6% | +30.9pp | +45.6% | ✓ |
+| 2020-05-08 | $33.91 | Royal Dutch Shell Q1 2020 results | 1.70 | +0.24 | 0.95x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +79.3% | +34.7pp | +35.3% | ✓ |
+| 2020-05-15 | $30.13 | Royal Dutch Shell Q1 2020 results | 1.70 | +0.39 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +97.4% | +53.1pp | +53.3% | ✓ |
+| 2020-05-22 | $32.24 | Royal Dutch Shell Q1 2020 results | 1.70 | +0.32 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +91.1% | +55.4pp | +44.4% | ✓ |
+| 2020-05-29 | $31.95 | Royal Dutch Shell Q1 2020 results | 1.70 | +0.33 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +98.1% | +57.9pp | +47.0% | ✓ |
+| 2020-06-05 | $37.77 | Royal Dutch Shell Q1 2020 results | 1.70 | +0.04 | 1.32x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +66.6% | +34.5pp | +25.2% | ✓ |
+| 2020-06-12 | $34.45 | Royal Dutch Shell Q1 2020 results | 1.70 | +0.20 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +77.8% | +45.9pp | +38.4% | ✓ |
+| 2020-06-19 | $33.94 | Royal Dutch Shell Q1 2020 results | 1.70 | +0.24 | 0.95x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +56.8% | +34.5pp | +41.2% | ✓ |
+| 2020-06-26 | $32.91 | Royal Dutch Shell Q1 2020 results | 1.70 | +0.28 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +64.6% | +30.8pp | +46.2% | ✓ |
+| 2020-07-02 | $32.90 | Royal Dutch Shell Q1 2020 results | 1.70 | +0.29 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +67.7% | +41.9pp | +46.9% | ✓ |
+| 2020-07-10 | $32.21 | Royal Dutch Shell Q1 2020 results | 1.70 | +0.32 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.4% | +36.4pp | +50.5% | ✓ |
+| 2020-07-17 | $32.91 | Royal Dutch Shell Q1 2020 results | 1.70 | +0.28 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +54.2% | +30.9pp | +47.7% | ✓ |
+| 2020-07-24 | $32.29 | Royal Dutch Shell Q1 2020 results | 1.70 | +0.32 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +61.2% | +34.5pp | +51.3% | ✓ |
+| 2020-07-31 | $29.81 | Royal Dutch Shell Q2 2020 results | 1.50 | -0.15 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +90.0% | +60.3pp | +64.6% | ✓ |
+| 2020-08-07 | $30.84 | Royal Dutch Shell Q2 2020 results | 1.50 | -0.17 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +78.9% | +51.8pp | +59.8% | ✓ |
+| 2020-08-14 | $31.11 | Royal Dutch Shell Q2 2020 results | 1.50 | -0.17 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +85.6% | +55.4pp | +59.2% | ✓ |
+| 2020-08-21 | $29.63 | Royal Dutch Shell Q2 2020 results | 1.50 | -0.15 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +90.1% | +62.3pp | +68.1% | ✓ |
+| 2020-08-28 | $30.19 | Royal Dutch Shell Q2 2020 results | 1.50 | -0.16 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +93.2% | +74.3pp | +66.0% | ✓ |
+| 2020-09-04 | $28.91 | Royal Dutch Shell Q2 2020 results | 1.50 | -0.10 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +96.1% | +78.2pp | +74.2% | ✓ |
+| 2020-09-11 | $28.08 | Royal Dutch Shell Q2 2020 results | 1.50 | -0.04 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +103.4% | +78.2pp | +80.1% | ✓ |
+| 2020-09-18 | $26.98 | Royal Dutch Shell Q2 2020 results | 1.50 | +0.02 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +107.5% | +87.3pp | +88.4% | ✓ |
+| 2020-09-25 | $25.74 | Royal Dutch Shell Q2 2020 results | 1.50 | +0.09 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +100.3% | +84.8pp | +98.3% | ✓ |
+| 2020-10-02 | $24.60 | Royal Dutch Shell Q2 2020 results | 1.50 | +0.15 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +116.3% | +105.8pp | +107.8% | ✓ |
+| 2020-10-09 | $26.66 | Royal Dutch Shell Q2 2020 results | 1.50 | +0.03 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +107.9% | +99.9pp | +92.3% | ✓ |
+| 2020-10-16 | $25.27 | Royal Dutch Shell Q2 2020 results | 1.50 | +0.10 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +113.6% | +107.2pp | +103.1% | ✓ |
+| 2020-10-23 | $25.61 | Royal Dutch Shell Q2 2020 results | 1.50 | +0.09 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +120.4% | +108.7pp | +100.6% | ✓ |
+| 2020-10-30 | $25.55 | Royal Dutch Shell Q3 2020 results | 1.30 | -0.01 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +133.4% | +110.6pp | +101.6% | ✓ |
+| 2020-11-06 | $26.67 | Royal Dutch Shell Q3 2020 results | 1.30 | -0.06 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +126.9% | +116.0pp | +93.9% | ✓ |
+| 2020-11-13 | $31.21 | Royal Dutch Shell Q3 2020 results | 1.30 | -0.29 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +90.3% | +75.7pp | +66.3% | ✓ |
+| 2020-11-20 | $33.66 | Royal Dutch Shell Q3 2020 results | 1.30 | -0.40 | 0.97x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +76.9% | +62.2pp | +54.9% | ✓ |
+| 2020-11-27 | $36.27 | Royal Dutch Shell Q3 2020 results | 1.30 | -0.45 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +66.6% | +52.8pp | +44.3% | ✗ |
+| 2020-12-04 | $38.23 | Royal Dutch Shell Q3 2020 results | 1.30 | -0.48 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +60.4% | +47.2pp | +37.7% | ✗ |
+| 2020-12-11 | $37.81 | Royal Dutch Shell Q3 2020 results | 1.30 | -0.47 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +56.7% | +46.1pp | +39.9% | ✗ |
+| 2020-12-18 | $37.30 | Royal Dutch Shell Q3 2020 results | 1.30 | -0.47 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +57.1% | +50.0pp | +42.5% | ✗ |
+| 2020-12-24 | $35.83 | Royal Dutch Shell, update on the fourth quarter 2020 results | 1.30 | -0.44 | 1.17x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +71.4% | +64.3pp | +49.0% | ✓ |
+| 2020-12-31 | $35.14 | Royal Dutch Shell, update on the fourth quarter 2020 results | 1.30 | -0.43 | 1.10x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +72.4% | +66.9pp | +52.5% | ✓ |
+| 2021-01-08 | $40.24 | Royal Dutch Shell, update on the fourth quarter 2020 results | 1.30 | -0.51 | 1.70x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +51.3% | +46.3pp | +33.8% | ✗ |
+| 2021-01-15 | $40.19 | Royal Dutch Shell, update on the fourth quarter 2020 results | 1.30 | -0.50 | 1.70x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +57.3% | +48.1pp | +34.4% | ✗ |
+| 2021-01-22 | $39.28 | Royal Dutch Shell, update on the fourth quarter 2020 results | 1.30 | -0.50 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +59.2% | +52.6pp | +37.9% | ✗ |
+| 2021-01-29 | $36.89 | Royal Dutch Shell, update on the fourth quarter 2020 results | 1.30 | -0.46 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +68.4% | +55.5pp | +47.3% | ✗ |
+| 2021-02-05 | $37.48 | Royal Dutch Shell Q4 2020 results | 1.45 | -0.27 | 1.71x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +65.2% | +55.7pp | +45.2% | ✓ |
+| 2021-02-12 | $38.51 | Royal Dutch Shell Q4 2020 results | 1.45 | -0.29 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +69.8% | +62.8pp | +41.6% | ✗ |
+| 2021-02-19 | $39.55 | Royal Dutch Shell Q4 2020 results | 1.45 | -0.30 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +63.1% | +55.6pp | +38.3% | ✗ |
+| 2021-02-26 | $41.03 | Royal Dutch Shell Q4 2020 results | 1.45 | -0.32 | 2.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +57.2% | +49.8pp | +33.6% | ✗ |
+| 2021-03-05 | $43.85 | Royal Dutch Shell Q4 2020 results | 1.45 | -0.37 | 3.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +50.9% | +42.4pp | +25.4% | ✗ |
+| 2021-03-12 | $44.35 | Royal Dutch Shell Q4 2020 results | 1.45 | -0.38 | 3.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.8% | +43.8pp | +24.4% | ✗ |
+| 2021-03-19 | $41.96 | Royal Dutch Shell Q4 2020 results | 1.45 | -0.33 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.8% | +34.5pp | +31.8% | ✗ |
+| 2021-03-26 | $40.80 | Royal Dutch Shell Q4 2020 results | 1.45 | -0.32 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +43.2% | +40.2pp | +35.6% | ✗ |
+| 2021-04-01 | $40.19 | Royal Dutch Shell Q4 2020 results | 1.45 | -0.31 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.8% | +47.5pp | +37.8% | ✗ |
+| 2021-04-09 | $38.91 | Royal Dutch Shell, update on the first quarter 2021 results | 1.45 | -0.28 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +65.6% | +63.2pp | +42.5% | ✗ |
+| 2021-04-16 | $39.38 | Royal Dutch Shell, update on the first quarter 2021 results | 1.45 | -0.29 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +67.4% | +65.6pp | +41.1% | ✗ |
+| 2021-04-23 | $38.03 | Royal Dutch Shell, update on the first quarter 2021 results | 1.45 | -0.27 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +71.8% | +69.9pp | +46.3% | ✗ |
+| 2021-04-30 | $38.00 | Royal Dutch Shell Q1 2021 results | 1.95 | +0.70 | 1.69x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +73.3% | +70.7pp | +46.8% | ✓ |
+| 2021-05-07 | $40.89 | Royal Dutch Shell Q1 2021 results | 1.95 | +0.61 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +58.9% | +58.3pp | +36.6% | ✗ |
+| 2021-05-14 | $40.40 | Royal Dutch Shell Q1 2021 results | 1.95 | +0.63 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +58.1% | +56.4pp | +38.6% | ✗ |
+| 2021-05-21 | $39.85 | Royal Dutch Shell Q1 2021 results | 1.95 | +0.65 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +61.9% | +58.0pp | +40.6% | ✗ |
+| 2021-05-28 | $38.61 | Royal Dutch Shell Q1 2021 results | 1.95 | +0.68 | 1.79x | AVOID | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +62.8% | +59.9pp | +45.1% | ✓ |
+| 2021-06-04 | $40.15 | Royal Dutch Shell Q1 2021 results | 1.95 | +0.64 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +55.3% | +51.1pp | +39.4% | ✗ |
+| 2021-06-11 | $40.42 | Royal Dutch Shell Q1 2021 results | 1.95 | +0.63 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +54.7% | +50.5pp | +38.4% | ✗ |
+| 2021-06-18 | $39.08 | Royal Dutch Shell Q1 2021 results | 1.95 | +0.68 | 1.82x | AVOID | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +64.9% | +56.0pp | +43.4% | ✓ |
+| 2021-06-25 | $41.89 | Royal Dutch Shell Q1 2021 results | 1.95 | +0.59 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.0% | +47.6pp | +34.2% | ✗ |
+| 2021-07-02 | $41.33 | Royal Dutch Shell Q1 2021 results | 1.95 | +0.61 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +56.0% | +50.9pp | +36.3% | ✗ |
+| 2021-07-09 | $40.95 | Royal Dutch Shell, update on the second quarter 2021 results | 1.95 | +0.62 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +55.7% | +52.1pp | +38.0% | ✗ |
+| 2021-07-16 | $38.38 | Royal Dutch Shell, update on the second quarter 2021 results | 1.95 | +0.71 | 1.69x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +68.8% | +61.7pp | +48.0% | ✓ |
+| 2021-07-23 | $37.87 | Royal Dutch Shell, update on the second quarter 2021 results | 1.95 | +0.72 | 1.60x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +77.1% | +71.5pp | +50.7% | ✓ |
+| 2021-07-30 | $40.62 | Royal Dutch Shell Q2 2021 results | 2.80 | +2.24 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.1% | +53.0pp | +41.0% | ✓ |
+| 2021-08-06 | $41.35 | Royal Dutch Shell Q2 2021 results | 2.80 | +2.23 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.8% | +54.0pp | +38.9% | ✓ |
+| 2021-08-13 | $40.45 | Royal Dutch Shell Q2 2021 results | 2.80 | +2.24 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +64.9% | +62.1pp | +42.5% | ✓ |
+| 2021-08-20 | $38.18 | Royal Dutch Shell Q2 2021 results | 2.80 | +2.25 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +71.5% | +70.2pp | +51.3% | ✓ |
+| 2021-08-27 | $40.30 | Royal Dutch Shell Q2 2021 results | 2.80 | +2.24 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.0% | +61.5pp | +43.7% | ✓ |
+| 2021-09-03 | $40.15 | Royal Dutch Shell Q2 2021 results | 2.80 | +2.25 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +67.2% | +64.8pp | +44.7% | ✓ |
+| 2021-09-10 | $39.47 | Royal Dutch Shell Q2 2021 results | 2.80 | +2.25 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +70.9% | +68.1pp | +47.6% | ✓ |
+| 2021-09-17 | $40.36 | Royal Dutch Shell Q2 2021 results | 2.80 | +2.24 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +70.8% | +67.4pp | +44.9% | ✓ |
+| 2021-09-24 | $41.98 | Royal Dutch Shell Q2 2021 results | 2.80 | +2.23 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +63.9% | +64.1pp | +39.9% | ✓ |
+| 2021-10-01 | $45.39 | Royal Dutch Shell Q2 2021 results | 2.80 | +2.21 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +51.2% | +49.9pp | +30.1% | ✓ |
+| 2021-10-08 | $46.57 | Royal Dutch Shell, update on the third quarter 2021 results | 2.80 | +2.20 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.7% | +46.7pp | +27.2% | ✓ |
+| 2021-10-15 | $48.71 | Royal Dutch Shell, update on the third quarter 2021 results | 2.80 | +1.97 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.1% | +47.5pp | +22.3% | ✓ |
+| 2021-10-22 | $48.69 | Royal Dutch Shell, update on the third quarter 2021 results | 2.80 | +1.97 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.5% | +50.7pp | +23.0% | ✓ |
+| 2021-10-29 | $45.92 | Royal Dutch Shell Q3 2021 results | 2.35 | +1.42 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.8% | +61.6pp | +31.0% | ✓ |
+| 2021-11-05 | $45.76 | Royal Dutch Shell Q3 2021 results | 2.35 | +1.42 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.9% | +58.4pp | +31.9% | ✓ |
+| 2021-11-12 | $44.17 | Royal Dutch Shell Q3 2021 results | 2.35 | +1.45 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.1% | +60.1pp | +37.1% | ✓ |
+| 2021-11-19 | $43.21 | Royal Dutch Shell Q3 2021 results | 2.35 | +1.48 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.7% | +63.9pp | +40.6% | ✓ |
+| 2021-11-26 | $42.07 | Royal Dutch Shell Q3 2021 results | 2.35 | +1.51 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +67.4% | +65.5pp | +44.8% | ✓ |
+| 2021-12-03 | $43.58 | Royal Dutch Shell Q3 2021 results | 2.35 | +1.47 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.4% | +56.3pp | +40.1% | ✓ |
+| 2021-12-10 | $44.15 | Royal Dutch Shell Q3 2021 results | 2.35 | +1.47 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.4% | +54.9pp | +38.7% | ✓ |
+| 2021-12-17 | $42.11 | Royal Dutch Shell Q3 2021 results | 2.35 | +1.50 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.7% | +57.9pp | +45.8% | ✓ |
+| 2021-12-23 | $43.84 | Royal Dutch Shell Q3 2021 results | 2.35 | +1.47 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.3% | +56.9pp | +40.4% | ✓ |
+| 2021-12-31 | $43.40 | Royal Dutch Shell Q3 2021 results | 2.35 | +1.48 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +61.9% | +59.1pp | +42.2% | ✓ |
