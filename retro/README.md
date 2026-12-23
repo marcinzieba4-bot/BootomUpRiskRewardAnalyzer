@@ -86354,6 +86354,8 @@ For the next range (2010-2013): write a sibling generator that reads this sheet 
 FY2009 enters with the Q4 2009 release (2010-01-22). From then decide whether EPS that includes the 2009 severance costs needs a figure without them, and
 read each 10-K's words on cyclicality. CLOUD goes live on 2012-10-30 and needs its reading added to `THEMES_READ`.
 
+The hindsight results are in `staging/retrospective/KMB/FINDINGS.md`: hypotheses, never inputs.
+
 <!-- end of KMB -->
 
 ## CL (Colgate-Palmolive Company): the hundred-and-twenty-seventh ticker, in staging
