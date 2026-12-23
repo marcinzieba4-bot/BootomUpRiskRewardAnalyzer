@@ -32,6 +32,8 @@ a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
+_chart = B.retro_tool.chart(B.SYMBOL)      # read once: nothing here changes a price
+B.retro_tool.chart = lambda *a, **k: _chart
 dates = B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"])
 tmp = tempfile.mkdtemp()
 

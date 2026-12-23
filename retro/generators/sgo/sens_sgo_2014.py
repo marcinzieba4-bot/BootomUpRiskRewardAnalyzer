@@ -2,7 +2,7 @@
 """How far each SGO 2014-2017 judgement call moves the classes: rebuild the 209 dates with one encoding changed (in memory, into a
 scratch folder) and classify offline with retro_tool's own classifier. No outcome is read.
 
-    python3 retro/generators/sgo/sens_sgo_2014.py <scratch-out>
+    python3 retro/generators/sgo/sens_sgo_2014.py <scratch-out>      # PART=k/n: every nth variant; ONLY=text: those whose name holds it
 """
 import contextlib, copy, io, json, os, runpy, shutil, sys, types
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -118,9 +118,9 @@ V["2014 with packaging still in it, as first published"] = (f, engine0, B)
 f = copy.deepcopy(facts0)
 w = {k for k, x in f["sources"].items() if "wendelgroup" in x["url"]}
 assert len(w) == 4
-f["prints"] = [p for p in f["prints"] if p["source"] not in w]
+f["prints"] = [p for p in f["prints"] if p["source"] not in w or p["quarter"] == "Q4 2016"]      # the 2016 document repeats the 2016 results
 f["guides"], f["dividends"], f["notes"] = ([x for x in f[k] if x["source"] not in w] for k in ("guides", "dividends", "notes"))
-V["without the four releases read on Wendel's site"] = (f, engine0, B)
+V["without the sales of Q3 2016, H1 2017 and Q3 2017 read on Wendel's site"] = (f, engine0, B)
 f = copy.deepcopy(facts0)
 for t in f["theme_reads"]:
     if t["theme"] == "ECOMMERCE":
@@ -142,7 +142,7 @@ for lab, vals in (("BEAR", ("-14.0", "-120.0", "-19.0", "-16.0", "-21.0")), ("XB
         blk = blk.replace(key, val)
     V[f"every data signal at its {lab} value"] = (facts0, e[:i0] + blk + e[i1:], B)
 PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]      # PART=k/n runs every nth variant (independent parts)
-for name, (f, e, m) in list(V.items())[PART[0]::PART[1]]:
+for name, (f, e, m) in [x for x in V.items() if os.environ.get("ONLY", "") in x[0]][PART[0]::PART[1]]:
     r = classify_all(f, e, f"v{PART[0]}", m)
     c, t, mv, span = diff(base, r)
     print(f"{name}: {c} classes, {t} tiers {mv} {span or ''}", flush=True)

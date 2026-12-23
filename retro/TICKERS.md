@@ -4637,4 +4637,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   H1 2012 restated for IAS 19 enters with the H1 2013 release only. Objectives are all words. Dividends paid in shares, the packaging division and the fine's provision are dated
   notes. CYCLICAL throughout; CLOUD does not apply (no document names it). RICH 181, CHEAP 23, FAIR 5. A three-year window would move 49 classes, EPS as reported 27, 2009 left out
   of the growth rules 22. Yahoo has no bar for 2010-12-31 and 2012-12-31. Next: the 2013 document (IAS 19), the car-glass ruling, ECOMMERCE from 2015-01-01.
+  2014-2017 (209 dates, 523 in all; `gen_sgo_2014.py` appends, README "SGO 2014-2017"): the company stops printing EPS on the shares in issue, so from the 2013 results it is recurring net income over the
+  count in its January notice (2013 €1.85, 2014 €1.96, 2015 €2.08, 2016 €2.52). Packaging leaves the figures as restated (2014 becomes €1.73 with the 2015 document). Four releases (nine-month 2016, results
+  2016, H1 2017, nine-month 2017) are on no register and read on Wendel's site, dated by their dateline, after the close. ECOMMERCE on the watch list from 2015-04-24 (text only); the 5-10% range of October
+  2014 for the operating result fills no field. RICH 209, AVOID 209; EPS as reported would move 3 classes, no other call any. Yahoo has no bar for 2015-12-31. 2013-12-31 and 2014-01-03 share a week.
+  Next: the 2017 results of 2018-02-22, IFRS 9 and 15, the end of the Sika case, new segments.
 <!-- SGO notes end -->
