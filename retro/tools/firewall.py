@@ -8482,7 +8482,7 @@ try:
                            # positive EPS and nothing against it, a later rewriting of every earlier year as an ordinary one, and every price
                            # from the cutoff on times 10. Every weekly date before CUTOFF must keep its exact refusal, and every date with a
                            # close of the merged share from the plant on that the real facts refuse must pass. Then the models (FER
-                           # 2014-2017): on disk, every kind of fact the builder reads planted after the cutoff with absurd values (a Q4
+                           # from 2015): on disk, every kind of fact the builder reads planted after the cutoff with absurd values (a Q4
                            # print with its year and its accounts' later figures, accounts that rewrite every year, flexible dividends,
                            # buyback programmes, notes that replace each earlier one, readings of every theme, and the lists the builder
                            # refuses until encoded), and every price of FER.MC and the S&P 500 from the cutoff on times 10; every model
@@ -8518,7 +8518,10 @@ try:
                 "accounts_later": {"published": later, "source": k, "comparable_pct": -99.0, "traffic_pct": -99.0},
                 "fy_actual": {"fy": fy, "eps": 99.99, "net_income_m": 9.0, "accounts": k, "accounts_published": later, "benefits_m": {}, "charges_m": {},
                               "one_off_test": {**test, "kept": kept}, "release_test": {**test, "kept": kept}, "excluded": not kept, "excluded_note": "PLANTED",
-                              "excluded_note_release": "PLANTED", "revenue_m": 1.0, "sales_growth": -99.0, "pretax_margin": -99.0, "tax_rate": 0.99, "quotes": []}})
+                              "excluded_note_release": "PLANTED", "revenue_m": 1.0, "sales_growth": -99.0, "pretax_margin": -99.0, "tax_rate": 0.99, "quotes": [],
+                              "restates_revenue": {str(y): 0.01 for y in range(2014, 2024)}, "restates_margin": [-99.0, 0.99],
+                              "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED"},
+                "also_sources": [k]})
         for x in f["prints"]:       # and later accounts' figures for each print whose own accounts are not public at the cutoff
             if x["published"] < cutoff and x.get("accounts_later", {}).get("published", "") >= cutoff:
                 x["accounts_later"].update(comparable_pct=-99.0, traffic_pct=-99.0, source=k)
