@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   CVX  ·  Chevron Corporation  ·  $179.45  ·  RETROSPECTIVE as of 2023-01-27
-  Signal: ◉ BUY   Ratio B: 0.49x   Adj gap: +1.82  [UNDERVALUED]
+  Signal: ◉ BUY   Ratio B: 0.40x   Adj gap: +2.18  [UNDERVALUED]
   Point-in-time: 17 sources, latest published 2023-01-27; latest print Q4 2022 (Jan 27)
 ════════════════════════════════════════════════════════════════════════
 
@@ -22,9 +22,9 @@
   FY23: no guide in numbers in any filing yet (BASE takes Q4 2022 revenue growth)
 
   FY2023E EPS check:  $288.8B × 20.2% pre-tax × (1−28.3%) ÷ 1.920B  =  $21.75  (FY2023E: no EPS guide in numbers, FY22's $18.83 stands)
-  FY2025E BEAR check: $288.8B × 20.2% ÷ 1.915B  =  $21.81  (scenario $1.10)
+  FY2025E BEAR check: $288.8B × 20.2% ÷ 1.915B  =  $21.81  (scenario $0.00)
   FY2025E BULL check: $289.9B × 20.6% ÷ 1.915B  =  $22.32  (scenario $25.96)
-  Every 1pp of pre-tax margin ≈ $1.08 EPS ≈ $15/share at the median P/E
+  Every 1pp of pre-tax margin ≈ $1.08 EPS ≈ $16/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
@@ -37,12 +37,12 @@
   Energy transition: net effect on hydrocarbon demand   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.85 / 4.00
-  Market composite:   1.58 / 4.00  (back-solved from $179 + 15% hurdle)
-  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 3.40  →  Gap +1.82  [UNDERVALUED]
+  Market composite:   1.22 / 4.00  (back-solved from $179 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 3.40  →  Gap +2.18  [UNDERVALUED]
 
   Structural factors:
     +  Franchise: FY22 revenue +51.6%, oil-equivalent production -3.2% (2,999 thousand barrels a day vs 3,099, Q4 2022 release); Q4 pre-tax margin 17.37% (+286bp)  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 9.5x FY23E vs a 14.0x 10-yr ex-FY16 ex-FY20 median (12th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Multiple: 9.5x FY23E vs a 14.9x 10-yr ex-FY16 median (10th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     +  Growth vs own history: no Q1 2023 revenue guide, Q4 2022 revenue as reported +17.3% vs a -6.4% 10-yr median  (+0.50 × 20%  =  +0.100)
     +  Cash and cash equivalents $17.68B, FY21 free cash flow $21.13B, dividend $6.04 a year, $38M of net sales of treasury shares and $10,179M of dividends paid in FY21  (+0.30 × 15%  =  +0.045)
     +  Lower-carbon businesses (FY2021 10-K): 'production of renewable fuels' at the El Segundo Refinery  (+0.20 × 10%  =  +0.020)
@@ -58,7 +58,7 @@
   Pre-tax margin change             +285.5bp  -1270.0bp  -1555.5bp  Costs stay up while prices and margin…
   Energy transition: net effect on hydrocarbon demand    +2.0/4    +1.0/4  -1.0/4  Greenhouse-gas rules cut hydrocarbon …
 
-  Bear composite:  1.00  →  Bear scenario price: ~$128  (model)  /  $10 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$35,372  (model)  /  $0 (defined)
   Bear probability (proxy model):  5.0%
 
   KEY TRIGGER: oil-equivalent production went from -0.2% (Q3 2022) to -3.4% (Q4 2022);
@@ -69,11 +69,11 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $18.83  (FY2023E: no EPS guide in numbers, FY22's $18.83 stands)
-  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2013 10.2x, 2014 9.9x, 2015 28.6x, 2017 21.2x, 2018 12.5x, 2019 17.3x, 2021 10.4x, 2022 6.3x, 2023 9.1x]
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2013 10.2x, 2014 9.9x, 2015 28.6x, 2017 21.2x, 2018 12.5x, 2019 17.3x, 2020 602.4x, 2021 10.4x, 2022 6.3x, 2023 9.1x]
   ────────────────────────────────────────────────────────────
-  UPDATED EPP:                     $188/share
-  Current $179 vs Updated EPP $188:  -5%  ✓ BELOW panic floor — deep-value zone
-  Bear $10 vs Updated EPP $188:  -95%  ← bear sits below the floor (multiple-driven)
+  UPDATED EPP:                     $207/share
+  Current $179 vs Updated EPP $207:  -13%  ✓ BELOW panic floor — deep-value zone
+  Bear $0 vs Updated EPP $207:  -100%  ← bear sits below the floor (multiple-driven)
   EPP-distance adjustment (v2):    +0.20 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -106,7 +106,7 @@
   1-sigma range (1yr):  $120  –  $239  ($179 ± 33%)
   2-sigma range (1yr):  $60  –  $299
   ────────────────────────────────────────────────────────────
-  Bear $10 requires:  ~2.8σ price move  (unusual — requires fundamental break)
+  Bear $0 requires:  ~3.0σ price move  (unusual — requires fundamental break)
   An integrated oil and gas company with a 0.6 beta: the stock is +37% off its January
   low while oil-equivalent production went from -0.2% (Q3 2022) to -3.4% (Q4 2022).
   The rally is in the multiple, not the numbers.
@@ -114,30 +114,30 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
-  BEAR        1.10   9.2x  $     10     5.0%     46.4%   -41.4pp  EPS -75.8%/yr (worst year FY12-FY22 ex-FY16 ex-FY20, capped at 0%); P/E to its 10th pct
-  BASE       25.96  14.0x  $    363    17.6%     40.0%   -22.4pp  EPS +17.4%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY20 median
-  BULL       25.96  20.2x  $    524    61.3%     11.4%   +49.8pp  EPS +17.4%/yr (FY12-FY22 ex-FY16 ex-FY20 CAGR); P/E holds its 75th pct
-  XBULL      37.28  35.8x  $  1,335    16.1%      2.2%   +14.0pp  EPS +40.7%/yr (best 2-yr run FY12-FY22 ex-FY16 ex-FY20); P/E at its 90th pct
+  BEAR        0.00   9.4x  $      0     5.0%     72.2%   -67.2pp  EPS -98.6%/yr (worst year FY12-FY22 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE       25.96  14.9x  $    387    17.6%     20.7%    -3.1pp  EPS +17.4%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median
+  BULL       25.96  24.0x  $    623    61.3%      5.9%   +55.3pp  EPS +17.4%/yr (FY12-FY22 ex-FY16 CAGR); P/E holds its 75th pct
+  XBULL     3939.65  798.9x  $3,147,386    16.1%      1.1%   +15.0pp  EPS +1346.5%/yr (best 2-yr run FY12-FY22 ex-FY16); P/E at its 90th pct
 
-  Proxy EV (2yr): $601  /  Market EV: $239  /  Current: $179
+  Proxy EV (2yr): $508,750  /  Market EV: $35,372  /  Current: $179
   Conservative EV (2yr, ④): $351 + $12.44 divs = $364 total value
-  Downside (→ Bear $10): 94.4%   Upside (→ Bull $524): 192.0%   Ratio B 0.49x  →  ◉ BUY
+  Downside (→ Bear $0): 100.0%   Upside (→ Bull $623): 247.2%   Ratio B 0.40x  →  ◉ BUY
 
   To earn the 15%/yr hurdle from $179 the market needs $237 in two years —
-  at or below the BASE case. That is a market composite of 1.58 against a model
+  at or below the BASE case. That is a market composite of 1.22 against a model
   read of 3.40: the numbers support more than the price asks.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.49x      -5%    +1.82  UNDERVALUED / BUY
-  Multiples one band richer (p25/p75/p90/max)     0.22x      -5%    +2.05  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.93x      -5%    +1.57  UNDERVALUED / ACCUMULATE
-  Scenario EPS +1.5pp/yr                          0.47x      -5%    +1.84  UNDERVALUED / BUY
-  Scenario EPS -1.5pp/yr                          0.51x      -5%    +1.80  UNDERVALUED / BUY
-  Structural read +0.30 (bullish SCA)             0.49x      -5%    +2.12  UNDERVALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.49x     -27%    +1.82  UNDERVALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.49x      -5%    +1.88  UNDERVALUED / BUY
+  Main case                                       0.40x     -13%    +2.18  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.01x     -13%    +2.18  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.86x     -13%    +2.18  UNDERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.39x     -13%    +2.18  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.42x     -13%    +2.18  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.40x     -13%    +2.48  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.40x     -32%    +2.18  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.40x     -13%    +2.18  UNDERVALUED / BUY
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -146,6 +146,6 @@
   (3) A FY23 guide — none in numbers yet: no filing gives earnings or revenue guidance
   (4) Capital and exploratory expenditures — $4,057M vs $2,751M in Q4 2022: the projects the volumes need
   (5) Capital return at 10x — 'approved a new $75 billion share repurchase program' (Q4 2022 release): management's own read of the multiple
-  ◉ BUY  |  EPP floor $188  |  ADD below ~$309  |  TRIM above $524
+  ◉ BUY  |  EPP floor $207  |  ADD below ~$329  |  TRIM above $623
 ════════════════════════════════════════════════════════════════════════
 

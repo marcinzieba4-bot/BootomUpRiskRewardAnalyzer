@@ -29,137 +29,138 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "Chevron 'manages its investments in subsidiaries and affiliates and provides administrative, financial, management and technology support to U.S. and international subsidiaries that engage in integrated energy and chemicals operations'; 'Chevron is exposed to the effects of changing commodity prices' 'Chevron is primarily in a commodities business that has a history of price volatility. The most significant factor that affects the company’s results of operations are the prices of crude oil, natural gas, and natural gas liquids'; 'Strong competition exists in all sectors of the petroleum and petrochemical industries'; and among its risk factors 'Legislation, regulation, and other government actions and shifting customer and consumer preferences and other private efforts related to greenhouse gas (GHG) emissions and climate change could continue to increase Chevron’s operational costs and reduce demand for Chevron’s hydrocarbon and other products' (its own FY2025 10-K): earnings that move with the commodity cycle, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names an oil and gas producer, and the FY2025 10-K does not contain the words e-commerce, streaming, cryptocurrency or GLP-1 and uses the word cloud only of its own computer systems ('the IT systems of cloud providers') and uses the words artificial intelligence of tools it applies in its own operations, never of a substitute for its products ('Chevron is incorporating artificial intelligence technologies into its processes and these technologies may present business, compliance, and reputational risks'); EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and Chevron sells fuel at retail ('the company supplied directly or through retailers and marketers approximately 8,600 Chevron- and Texaco-branded service stations'), but the FY2025 10-K names electric vehicles only among the effects its long-range price and demand forecasts reflect ('These forecasts reflect estimates of long-range effects from climate change-related policy actions, such as electric vehicle and renewable fuel penetration, energy efficiency standards and demand response to oil and natural gas prices.'), so EV is not recorded apart: that demand risk is what ENERGY_TRANSITION already covers; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the greenhouse-gas risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Chevron (the registry's market evidence, of 2020-08-31, is 'ExxonMobil removed from the Dow Jones Industrial Average': it does not name Chevron); shown only, no field: capital spending: 'The company estimates that 2026 organic capex will range from $18 to $19 billion.' (FY2025 10-K); share repurchases: 'The company repurchased $12.1 billion of its common stock in 2025 under its stock repurchase program.' (FY2025 10-K); Hess: 'The aggregate purchase price of Hess was approximately $48 billion, including 15.38 million shares of Hess common stock purchased in open market transactions in the first quarter of 2025 and 301.25 million shares of Chevron common stock issued as closing consideration in July.' (FY2025 10-K); Tengiz expansion: 'In 2025, TCO completed the Future Growth Project (FGP) at the Tengiz oil field, which increased crude oil production by 260,000 barrels per day with a total gross output of one million barrels of oil-equivalent per day.' (FY2025 10-K); Middle East: 'Recent geopolitical conditions in the Middle East have impacted, and are expected to continue to impact, the company’s business.' (Q1 2026 10-Q); cost reductions: 'the company achieved its structural cost reduction target six months early by capturing $3 billion in annual run-rate savings.' (Q2 2026 release); asset sales: 'Chevron to divest its ownership interests in Hess Midstream and DJ Basin crude oil midstream assets in exchange for extended and improved Bakken midstream commercial terms' (8-K of 2026-10-06); Venezuela: 'In Venezuela, Chevron’s joint ventures plan to invest $7 billion over the next five years' (Q3 2026 release). cyclical (obsolescence risk 2/5); price rich; Ratio B 2.77x; +132% to EPP floor; model-vs-market gap -0.81; conservative 2yr -4%.",
+  "quality_note": "Chevron 'manages its investments in subsidiaries and affiliates and provides administrative, financial, management and technology support to U.S. and international subsidiaries that engage in integrated energy and chemicals operations'; 'Chevron is exposed to the effects of changing commodity prices' 'Chevron is primarily in a commodities business that has a history of price volatility. The most significant factor that affects the company’s results of operations are the prices of crude oil, natural gas, and natural gas liquids'; 'Strong competition exists in all sectors of the petroleum and petrochemical industries'; and among its risk factors 'Legislation, regulation, and other government actions and shifting customer and consumer preferences and other private efforts related to greenhouse gas (GHG) emissions and climate change could continue to increase Chevron’s operational costs and reduce demand for Chevron’s hydrocarbon and other products' (its own FY2025 10-K): earnings that move with the commodity cycle, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names an oil and gas producer, and the FY2025 10-K does not contain the words e-commerce, streaming, cryptocurrency or GLP-1 and uses the word cloud only of its own computer systems ('the IT systems of cloud providers') and uses the words artificial intelligence of tools it applies in its own operations, never of a substitute for its products ('Chevron is incorporating artificial intelligence technologies into its processes and these technologies may present business, compliance, and reputational risks'); EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and Chevron sells fuel at retail ('the company supplied directly or through retailers and marketers approximately 8,600 Chevron- and Texaco-branded service stations'), but the FY2025 10-K names electric vehicles only among the effects its long-range price and demand forecasts reflect ('These forecasts reflect estimates of long-range effects from climate change-related policy actions, such as electric vehicle and renewable fuel penetration, energy efficiency standards and demand response to oil and natural gas prices.'), so EV is not recorded apart: that demand risk is what ENERGY_TRANSITION already covers; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the greenhouse-gas risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Chevron (the registry's market evidence, of 2020-08-31, is 'ExxonMobil removed from the Dow Jones Industrial Average': it does not name Chevron); shown only, no field: capital spending: 'The company estimates that 2026 organic capex will range from $18 to $19 billion.' (FY2025 10-K); share repurchases: 'The company repurchased $12.1 billion of its common stock in 2025 under its stock repurchase program.' (FY2025 10-K); Hess: 'The aggregate purchase price of Hess was approximately $48 billion, including 15.38 million shares of Hess common stock purchased in open market transactions in the first quarter of 2025 and 301.25 million shares of Chevron common stock issued as closing consideration in July.' (FY2025 10-K); Tengiz expansion: 'In 2025, TCO completed the Future Growth Project (FGP) at the Tengiz oil field, which increased crude oil production by 260,000 barrels per day with a total gross output of one million barrels of oil-equivalent per day.' (FY2025 10-K); Middle East: 'Recent geopolitical conditions in the Middle East have impacted, and are expected to continue to impact, the company’s business.' (Q1 2026 10-Q); cost reductions: 'the company achieved its structural cost reduction target six months early by capturing $3 billion in annual run-rate savings.' (Q2 2026 release); asset sales: 'Chevron to divest its ownership interests in Hess Midstream and DJ Basin crude oil midstream assets in exchange for extended and improved Bakken midstream commercial terms' (8-K of 2026-10-06); Venezuela: 'In Venezuela, Chevron’s joint ventures plan to invest $7 billion over the next five years' (Q3 2026 release). cyclical (obsolescence risk 2/5); price rich; Ratio B 2.58x; +101% to EPP floor; model-vs-market gap +1.28; conservative 2yr +2%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
  "legacy_signal": "✕ AVOID",
  "metrics": {
-  "ratio_b": 2.77,
-  "ratio_b_fmt": "2.77x",
-  "epp": 94.77,
-  "epp_gap_pct": 132.0,
+  "ratio_b": 2.58,
+  "ratio_b_fmt": "2.58x",
+  "epp": 109.35,
+  "epp_gap_pct": 101.1,
   "epp_adj": -0.2,
   "proxy_composite": 2.6,
   "sca": 0.1,
   "adj_composite": 2.5,
-  "market_composite": 3.31,
-  "adj_gap": -0.81,
-  "valuation": "OVERVALUED",
-  "cons_return_2yr": -3.5,
+  "market_composite": 1.22,
+  "adj_gap": 1.28,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 2.5,
   "scenarios": {
    "BEAR": {
-    "eps": 3.54,
-    "pe": 9.5,
-    "price": 34,
-    "desc": "EPS -30.3%/yr (worst year FY17-FY25 ex-FY20, capped at 0%); P/E to its 10th pct"
+    "eps": 0.0,
+    "pe": 9.9,
+    "price": 0,
+    "desc": "EPS -98.6%/yr (worst year FY17-FY25, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
     "eps": 13.56,
-    "pe": 15.6,
-    "price": 212,
-    "desc": "EPS +36.4%/yr (Q3 revenue + margin + buyback); P/E at its 9.9-yr ex-FY16 ex-FY20 median"
+    "pe": 16.3,
+    "price": 221,
+    "desc": "EPS +36.4%/yr (Q3 revenue + margin + buyback); P/E at its 9.9-yr ex-FY16 median"
    },
    "BULL": {
     "eps": 13.56,
-    "pe": 21.2,
-    "price": 287,
-    "desc": "EPS +36.4%/yr (FY17-FY25 ex-FY20 CAGR); P/E holds its 75th pct"
+    "pe": 22.5,
+    "price": 305,
+    "desc": "EPS +36.4%/yr (FY17-FY25 CAGR); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 13.56,
-    "pe": 24.3,
-    "price": 330,
-    "desc": "EPS +36.4%/yr (best 2-yr run FY17-FY25 ex-FY20); P/E at its 90th pct"
+    "eps": 1525.23,
+    "pe": 739.4,
+    "price": 1127755,
+    "desc": "EPS +1346.5%/yr (best 2-yr run FY17-FY25); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 2.77,
-   "epp_gap_pct": 132.0,
-   "adj_gap": -0.81,
-   "verdict": "OVERVALUED",
+   "ratio_b": 2.58,
+   "epp_gap_pct": 101.1,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -3.5,
+   "cons_return_2yr": 2.5,
    "price_state": "RICH"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 1.59,
-   "epp_gap_pct": 132.0,
-   "adj_gap": 0.09,
-   "verdict": "FAIRLY VALUED",
-   "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": -3.5,
-   "price_state": "RICH"
+   "ratio_b": 0.02,
+   "epp_gap_pct": 101.1,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 2.5,
+   "price_state": "FAIR"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": Infinity,
-   "epp_gap_pct": 132.0,
-   "adj_gap": -1.25,
-   "verdict": "OVERVALUED",
+   "ratio_b": 198.1,
+   "epp_gap_pct": 101.1,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -3.5,
+   "cons_return_2yr": 2.5,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS +1.5pp/yr",
-   "ratio_b": 2.43,
-   "epp_gap_pct": 132.0,
-   "adj_gap": -0.67,
-   "verdict": "OVERVALUED",
+   "ratio_b": 2.34,
+   "epp_gap_pct": 101.1,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -3.5,
+   "cons_return_2yr": 2.5,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS -1.5pp/yr",
-   "ratio_b": 3.16,
-   "epp_gap_pct": 132.0,
-   "adj_gap": -0.95,
-   "verdict": "OVERVALUED",
+   "ratio_b": 2.89,
+   "epp_gap_pct": 101.1,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -3.5,
+   "cons_return_2yr": 2.5,
    "price_state": "RICH"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 2.77,
-   "epp_gap_pct": 132.0,
-   "adj_gap": -0.51,
-   "verdict": "OVERVALUED",
+   "ratio_b": 2.58,
+   "epp_gap_pct": 101.1,
+   "adj_gap": 1.58,
+   "verdict": "UNDERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -3.5,
+   "cons_return_2yr": 2.5,
    "price_state": "RICH"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 2.77,
-   "epp_gap_pct": 88.5,
-   "adj_gap": -0.71,
-   "verdict": "OVERVALUED",
+   "ratio_b": 2.58,
+   "epp_gap_pct": 67.6,
+   "adj_gap": 1.38,
+   "verdict": "UNDERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -3.5,
+   "cons_return_2yr": 2.5,
    "price_state": "RICH"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 2.77,
-   "epp_gap_pct": 132.0,
-   "adj_gap": -0.29,
-   "verdict": "MODESTLY OVERVALUED",
+   "ratio_b": 2.58,
+   "epp_gap_pct": 101.1,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": -3.5,
+   "cons_return_2yr": 2.5,
    "price_state": "RICH"
   }
  ],
  "robustness_price_states": [
+  "FAIR",
   "RICH"
  ],
- "summary": "CVX (retrospective, 2026-11-13) ✕ AVOID — Ratio B 2.77x (84.5% downside to Bear $34 / +30.5% upside to Bull $287) | Adj composite 2.50 vs market 3.31: gap -0.81 [OVERVALUED] | +132% above the EPP floor $95 (13x FY26E $7.29) | Conservative 2-yr case: -3.5% total (-1.7%/yr) | At 30.2x FY26E the 15% hurdle price $291 sits above the BULL case; oil-equivalent production -2.6% in Q3 2026, forward revenues +36.3% (no Q4 2026 revenue guide, Q3 2026 revenue as reported); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "summary": "CVX (retrospective, 2026-11-13) ✕ AVOID — Ratio B 2.58x (100.0% downside to Bear $0 / +38.7% upside to Bull $305) | Adj composite 2.50 vs market 1.22: gap +1.28 [UNDERVALUED] | +101% above the EPP floor $109 (15x FY26E $7.29) | Conservative 2-yr case: +2.5% total (+1.2%/yr) | At 30.2x FY26E the 15% hurdle price $291 sits between the BASE and BULL cases; oil-equivalent production -2.6% in Q3 2026, forward revenues +36.3% (no Q4 2026 revenue guide, Q3 2026 revenue as reported); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
  "sources": [
   {
    "id": "CV175",
@@ -326,7 +327,7 @@
    "published": "2026-11-13",
    "title": "Yahoo Finance daily prices, CVX and S&P 500, truncated at AS_OF",
    "url": "https://finance.yahoo.com/quote/CVX/history",
-   "supports": "close $219.89 as traded on AS_OF, 52-week range, realized vol, beta, the 9.9-yr ex-FY16 ex-FY20 P/E distribution"
+   "supports": "close $219.89 as traded on AS_OF, 52-week range, realized vol, beta, the 9.9-yr ex-FY16 P/E distribution"
   }
  ],
  "warnings": [],

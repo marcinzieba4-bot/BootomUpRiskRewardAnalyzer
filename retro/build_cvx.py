@@ -27,7 +27,7 @@ the P/E window alone with its own days (the NKE FY2018 rule): FY2016, a net loss
 FY2020, a loss even on the company's adjusted figure (the XOM FY2020 rule); none before them. The release of 2020-01-31 is the first to
 publish full-year earnings per share excluding special items and foreign currency effects: they replace GAAP from that date for the two
 years it gives (2019, and 2018 by the print's 'restates', the XOM encoding), never before it; each Q4 release after it does the same for its
-year (2021 to 2025). The Q4 2021 release recasts 2020's figure to $0.09; FY2020 stays excluded, and the notes state the recast.
+year (2021 to 2025). The Q4 2021 release recasts 2020's figure to $0.09, so FY2020 returns to the history from its date (an excluded year 'restates' names comes back).
 From 2010 (gen_cvx_2010.py) the durability 'why' also quotes the company's own words on a deal, a disposal, an accident or a
 judgment ('company_matters'), text only: from the first filing that states them until the next 10-K, the latest statement of each
 matter (the r2 scope of events). From CLOUD's live date (2012-10-30) it names every live theme's registered scope and what the
@@ -201,8 +201,13 @@ def build(as_of, facts, raw, spx, engine, out):
                 h.update(eps_excluded={**h.get("eps_excluded", {}), y: a["excluded_note"]},
                          normalization=h["normalization"].replace("; no year is excluded", ""))
             for yy, e in a.get("restates", {}).items():   # an earlier year's company figure, first published in this release (XOM 2021-2023)
-                assert yy in eps_n, (p["quarter"], yy, "restates a year outside the history")
+                gone_yy = h.get("eps_excluded", {})
+                assert yy in eps_n or yy in gone_yy, (p["quarter"], yy, "restates a year outside the history")
+                if yy in gone_yy:                     # an excluded year returns once the company's figure for it is no loss (CVX FY2020)
+                    assert e > 0, (p["quarter"], yy, "a year returns on a positive figure only")
+                    h["eps_excluded"] = {k: x for k, x in gone_yy.items() if k != yy}
                 eps_n[yy] = e
+            eps_n = dict(sorted(eps_n.items(), key=lambda kv: int(kv[0])))
             h.update(fy_label=a["fy_label"],
                      eps_normalized=eps_n,
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},

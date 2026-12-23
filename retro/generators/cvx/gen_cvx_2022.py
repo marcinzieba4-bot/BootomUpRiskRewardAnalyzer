@@ -250,12 +250,13 @@ for q, sid, acc in PRINT_SPEC:
             "tax_rate": round(tax[2] / pre[2], 4),
             "tax_note": f"{L} effective rate: income tax expense (benefit) {usd(tax[2])} / income (loss) before income tax expense {usd(pre[2])}"}
         if fy == 2021:
-            # the release recasts 2020 without pension settlement costs: $0.09 instead of $(0.20). The year stays out of the history (the range's brief;
-            # a GAAP loss of $2.96): the recast is stated, never used, and nothing is restated for 2019
+            # the release recasts 2020 without pension settlement costs: $0.09 instead of $(0.20). The figure is no longer a loss, so the r2 exclusion
+            # ("a loss even on the company's figure") ends and the year returns to the history from this date (the D 2012 case); 2019 is not restated
             part(p, r"Adjusted earnings of \$15\.6 billion \(\$8\.13 per share - diluted\) in 2021 compares to adjusted earnings of \$172 million \(\$0\.09 per share - diluted\) in 2020\.")
             part(p, r"Amounts recast to conform with the current presentation of excluding pension settlement costs\.")
-            P["fy_actual"]["normalization_note"] += (f"; the release recasts FY20's figure on this basis to ${RECAST20:.2f} by also leaving out pension settlement costs (first published as a loss of $0.20); "
-                                                     "FY20 stays excluded (a net loss of $2.96 a share)")
+            P["fy_actual"]["restates"] = {"2020": RECAST20}
+            P["fy_actual"]["normalization_note"] += (f"; the release recasts FY20's figure on this basis to ${RECAST20:.2f} by also leaving out pension settlement costs (first published as a loss of $0.20; "
+                                                     "GAAP a net loss of $2.96), so FY20 returns to the history from here")
     PRINTS.append(P)
 allp = {p["quarter"]: p for p in OLD["prints"] + PRINTS}
 SEAMS = {}
@@ -293,8 +294,8 @@ AIW = {2023: r"the company accelerated its application of artificial intelligenc
        2025: r"Chevron is incorporating artificial intelligence technologies into its processes and these technologies may present business, compliance, and reputational risks"}
 # the company's figures excluding special items and foreign currency effects, each from the release that first publishes the year
 SID = {q: sid for q, sid, _ in PRINT_SPEC}
-ADJUSTED = {**o["ADJUSTED"], **{y: (a, SID[f"Q4 {y}"]) for y, (_, a) in ANNUAL.items()}}
-assert {y: x[0] for y, x in ADJUSTED.items()} == {2018: 8.07, 2019: 6.27, 2021: 8.13, 2022: 18.83, 2023: 13.13, 2024: 10.05, 2025: 7.29}
+ADJUSTED = {**o["ADJUSTED"], 2020: (RECAST20, SID["Q4 2021"]), **{y: (a, SID[f"Q4 {y}"]) for y, (_, a) in ANNUAL.items()}}
+assert {y: x[0] for y, x in ADJUSTED.items()} == {2018: 8.07, 2019: 6.27, 2020: 0.09, 2021: 8.13, 2022: 18.83, 2023: 13.13, 2024: 10.05, 2025: 7.29}
 QOF = {**{sid: q for q, sid in SID.items()}, "CV120": "Q4 2019"}
 allsrc = lambda i: (SOURCES.get(i) or OLD["sources"][i])["published"]
 VINTAGES, GUIDES = [], []
@@ -304,7 +305,7 @@ for v in TENK:
     gaap = dict(e)
     e.update({y: x for y, x in ADJUSTED.items() if y in e})      # no 10-K gives the company's figure: the release that publishes it does
     gone = {y: x for y, x in e.items() if x[0] <= 0}
-    assert set(gone) == {2016, 2020}                             # net losses: 2020 on the company's figure too, as first published
+    assert set(gone) == {2016}                                   # a net loss with no company figure
     e = {y: x for y, x in e.items() if y not in gone}
     assert all(gaap[y][0] == GA for y, (GA, _) in ANNUAL.items() if y <= v), v
     lk = lambda y: max(k for k in FIVE if k <= v and y in FIVE[k])
@@ -332,12 +333,11 @@ for v in TENK:
     assert not re.search(r"excluding special items|adjusted (earnings|loss)", norm(text(p)), re.I), v
     note = ("diluted EPS (net income attributable to Chevron where the filing reports it so, income from continuing operations otherwise), before extraordinary items and the cumulative effect of "
             "accounting changes, each year from the latest filing that reports it"
-            + "".join(f"; {y} is the company's earnings per share excluding special items and foreign currency effects, ${e[y][0]:.2f} (GAAP ${gaap[y][0]:.2f}), from the {QOF[x[1]]} release"
+            + "".join(f"; {y} is the company's earnings per share excluding special items and foreign currency effects, ${e[y][0]:.2f} (GAAP {eps2(gaap[y][0])}), from the {QOF[x[1]]} release"
                       for y, x in ADJUSTED.items() if y in e)
             + "; from 2021 that figure also leaves out pension settlement costs"
             + f"; 2016 (a net loss of ${-gone[2016][0]:.2f} a share, diluted) is excluded, with no company figure excluding its items"
-            + f"; 2020 (a net loss of ${-gone[2020][0]:.2f} a share, diluted) is excluded: the company's figure excluding special items and foreign currency effects was first published as a loss of $0.20 "
-              f"and recast in the Q4 2021 release to ${RECAST20:.2f} by also leaving out pension settlement costs")
+            + f"; 2020's figure was first published as a loss of $0.20 and recast in the Q4 2021 release to ${RECAST20:.2f}")
     V = {"published": pub(K[v]), "source": K[v],
          "sources": list(dict.fromkeys([K[v]] + sorted({x[1] for d in (e, r, s) for x in d.values()}, key=lambda t: -int(t[2:])))),
          "company": "Chevron Corporation", "exchange": "NYSE", "fy_label": L,
@@ -363,8 +363,7 @@ for v in TENK:
          "cash_return_text": (f"${bb:,.0f}M of net purchases" if bb > 0 else f"${-bb:,.0f}M of net sales") + f" of treasury shares and ${paid:,.0f}M of dividends paid in {L}",
          "business_line": "Upstream and Downstream", "normalization": note, "groups": seg,
          "groups_basis": f"{L} segment sales and other operating revenues, after intersegment eliminations (FY{v} 10-K; all other not shown)",
-         "eps_excluded": {"2016": f"a net loss of ${-gone[2016][0]:.2f} a share, diluted, with no company figure excluding its items, FY{v} 10-K",
-                          "2020": f"a net loss of ${-gone[2020][0]:.2f} a share, diluted, FY{v} 10-K; a loss of $0.20 on the company's figure excluding special items and foreign currency effects as first published"}}
+         "eps_excluded": {"2016": f"a net loss of ${-gone[2016][0]:.2f} a share, diluted, with no company figure excluding its items, FY{v} 10-K"}}
     d8 = rown(p, r"Dividends per share", 8)
     V.update(dividend_annual=round(d8[0] * 4, 2), dividend_note=f"${d8[0]:.2f} in the fourth quarter of {v} (FY{v} 10-K's quarterly table)")
     # the themes whose registered scope names no oil and gas producer are read on the 10-K in force; the builder quotes the live ones only
@@ -390,10 +389,10 @@ for v in TENK:
     VINTAGES.append(V)
     GUIDES.append({"fy": v + 1, "published": pub(K[v]), "source": K[v], "doc": f"FY{v} 10-K", "production_quote": quote(p, OUTLOOK[v]),
                    "note": "a growth range" + f", against {v}'s {oe[0]:,.0f} thousand barrels a day"})
-EXPECT = {2012: 13.32, 2013: 11.09, 2014: 10.14, 2015: 2.45, 2017: 4.85, 2018: 8.07, 2019: 6.27, 2021: 8.13, 2022: 18.83, 2023: 13.13, 2024: 10.05, 2025: 7.29}
+EXPECT = {2012: 13.32, 2013: 11.09, 2014: 10.14, 2015: 2.45, 2017: 4.85, 2018: 8.07, 2019: 6.27, 2020: 0.09, 2021: 8.13, 2022: 18.83, 2023: 13.13, 2024: 10.05, 2025: 7.29}
 for v, V in zip(TENK, VINTAGES):
     want = {y: x for y, x in EXPECT.items() if v - 9 <= y <= v}
-    assert {int(y): x for y, x in V["eps_normalized"].items()} == want and len(want) == 8, v
+    assert {int(y): x for y, x in V["eps_normalized"].items()} == want and len(want) == 9, v
 # no release, 8-K or 10-Q of the range gives a production outlook for a year or revises the 10-K's: the 10-Ks are the only ones ('guides')
 for q, p in {**PREL, **{f"10-Q {k}": x for k, x in P10Q.items()}}.items():
     for l in re.split(r"(?<=\.)\s+(?=[A-Z])", norm(text(p))):
@@ -538,7 +537,7 @@ MATTERS.sort(key=lambda m: m["published"])              # stable: statements of 
 # 8. Append to the 2008-2021 sheet
 # ══════════════════════════════════════════════════════════════════
 F["_doc"] += (" 2022-2026 (gen_cvx_2022.py) only appends: the company's earnings per share excluding special items and foreign currency effects for 2021 to 2025, each from its Q4 release; "
-              "FY2020 stays excluded though the Q4 2021 release recasts that year's figure to $0.09 (stated in the notes, never used); from Q1 2023 the releases give refined product sales and refinery "
+              "FY2020 returns to the history from the Q4 2021 release, which recasts that year's figure to $0.09 (that print's 'restates'); from Q1 2023 the releases give refined product sales and refinery "
               "inputs by U.S. and International only, so a print's worldwide figure is their sum, and capital expenditures without exploratory ones ('capex_name'); 'interim_updates' holds three later "
               "8-Ks on a quarter not yet released; 'ev_words' and the third item of 'theme_own_words' carry the 10-K's words on electric vehicles and artificial intelligence.")
 F["sources"] = dict(sorted({**F["sources"], **SOURCES}.items(), key=lambda kv: int(kv[0][2:])))

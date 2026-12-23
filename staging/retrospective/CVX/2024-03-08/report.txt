@@ -1,7 +1,7 @@
 
 ════════════════════════════════════════════════════════════════════════
   CVX  ·  Chevron Corporation  ·  $149.88  ·  RETROSPECTIVE as of 2024-03-08
-  Signal: ◎ ACCUMULATE   Ratio B: 1.09x   Adj gap: +0.56  [UNDERVALUED]
+  Signal: ◎ ACCUMULATE   Ratio B: 0.81x   Adj gap: +1.54  [UNDERVALUED]
   Point-in-time: 14 sources, latest published 2024-03-08; latest print Q4 2023 (Feb 2)
 ════════════════════════════════════════════════════════════════════════
 
@@ -22,9 +22,9 @@
   FY24: no earnings, revenue or margin guide in numbers (BASE takes Q4 2023 revenue growth); production outlook (FY2023 10-K): 'The company estimates its average worldwide oil-equivalent production in 2024 to increase four to seven percent over 2023, assuming a Brent crude oil price of $80 per barrel and including expected asset sales.' (a growth range, against 2023's 3,120 thousand barrels a day; display only: method r2 has no volume input)
 
   FY2024E EPS check:  $167.8B × 14.7% pre-tax × (1−27.6%) ÷ 1.868B  =  $9.57  (FY2024E: no EPS guide in numbers, FY23's $13.13 stands)
-  FY2026E BEAR check: $167.8B × 14.7% ÷ 1.864B  =  $9.59  (scenario $0.77)
+  FY2026E BEAR check: $167.8B × 14.7% ÷ 1.864B  =  $9.59  (scenario $0.00)
   FY2026E BULL check: $165.8B × 15.1% ÷ 1.864B  =  $9.73  (scenario $13.91)
-  Every 1pp of pre-tax margin ≈ $0.65 EPS ≈ $9/share at the median P/E
+  Every 1pp of pre-tax margin ≈ $0.65 EPS ≈ $10/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
@@ -37,12 +37,12 @@
   Energy transition: net effect on hydrocarbon demand   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.60 / 4.00
-  Market composite:   2.20 / 4.00  (back-solved from $150 + 15% hurdle)
-  SCA adjustment:    +0.16  ·  EPP-distance adj +0.00  →  Adj composite 2.76  →  Gap +0.56  [UNDERVALUED]
+  Market composite:   1.22 / 4.00  (back-solved from $150 + 15% hurdle)
+  SCA adjustment:    +0.16  ·  EPP-distance adj +0.00  →  Adj composite 2.76  →  Gap +1.54  [UNDERVALUED]
 
   Structural factors:
     +  Franchise: FY23 revenue -18.4%, oil-equivalent production +4.0% (3,120 thousand barrels a day vs 2,999, FY2023 10-K); Q4 pre-tax margin 7.40% (-997bp)  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 11.4x FY24E vs a 14.0x 10-yr ex-FY16 ex-FY20 median (19th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Multiple: 11.4x FY24E vs a 14.9x 10-yr ex-FY16 median (17th percentile of its own range)  (+0.50 × 25%  =  +0.125)
     -  Growth vs own history: no Q1 2024 revenue guide, Q4 2023 revenue as reported -16.5% vs a -11.9% 9-yr median  (-0.46 × 20%  =  -0.092)
     +  Cash and cash equivalents $8.18B, FY23 free cash flow $19.78B, dividend $6.52 a year, $14,678M of net purchases of treasury shares and $11,336M of dividends paid in FY23  (+0.30 × 15%  =  +0.045)
     +  Lower-carbon businesses (FY2023 10-K): 'a majority interest in ACES Delta, LLC'  (+0.20 × 10%  =  +0.020)
@@ -58,7 +58,7 @@
   Pre-tax margin change             -997.0bp  -1270.0bp  -273.0bp  Costs stay up while prices and margin…
   Energy transition: net effect on hydrocarbon demand    +2.0/4    +1.0/4  -1.0/4  Greenhouse-gas rules cut hydrocarbon …
 
-  Bear composite:  1.00  →  Bear scenario price: ~$59  (model)  /  $7 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$24,631  (model)  /  $0 (defined)
   Bear probability (proxy model):  7.5%
 
   KEY TRIGGER: oil-equivalent production went from +3.9% (Q3 2023) to +12.7% (Q4 2023);
@@ -69,11 +69,11 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $13.13  (FY2024E: no EPS guide in numbers, FY23's $13.13 stands)
-  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2014 9.9x, 2015 28.6x, 2017 21.2x, 2018 12.5x, 2019 17.3x, 2021 10.4x, 2022 6.3x, 2023 10.8x, 2024 10.8x]
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2014 9.9x, 2015 28.6x, 2017 21.2x, 2018 12.5x, 2019 17.3x, 2020 602.4x, 2021 10.4x, 2022 6.3x, 2023 10.8x, 2024 10.8x]
   ────────────────────────────────────────────────────────────
-  UPDATED EPP:                     $131/share
-  Current $150 vs Updated EPP $131:  +14%  moderate distance to floor
-  Bear $7 vs Updated EPP $131:  -95%  ← bear sits below the floor (multiple-driven)
+  UPDATED EPP:                     $144/share
+  Current $150 vs Updated EPP $144:  +4%  moderate distance to floor
+  Bear $0 vs Updated EPP $144:  -100%  ← bear sits below the floor (multiple-driven)
   EPP-distance adjustment (v2):    +0.00 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
@@ -106,7 +106,7 @@
   1-sigma range (1yr):  $117  –  $183  ($150 ± 22%)
   2-sigma range (1yr):  $84  –  $216
   ────────────────────────────────────────────────────────────
-  Bear $7 requires:  ~4.3σ price move  (unusual — requires fundamental break)
+  Bear $0 requires:  ~4.5σ price move  (unusual — requires fundamental break)
   An integrated oil and gas company with a 0.5 beta: the stock is +6% off its November
   low while oil-equivalent production went from +3.9% (Q3 2023) to +12.7% (Q4 2023).
   Near the low: the multiple has de-rated alongside the numbers.
@@ -114,30 +114,30 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
-  BEAR        0.77   9.2x  $      7     7.5%     14.7%    -7.2pp  EPS -75.8%/yr (worst year FY14-FY23 ex-FY16 ex-FY20, capped at 0%); P/E to its 10th pct
-  BASE        9.18  14.0x  $    129    26.3%     51.3%   -25.0pp  EPS -16.4%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY20 median
-  BULL       13.91  20.2x  $    281    55.7%     28.6%   +27.0pp  EPS +2.9%/yr (FY14-FY23 ex-FY16 ex-FY20 CAGR); P/E holds its 75th pct
-  XBULL      25.99  35.8x  $    930    10.5%      5.4%    +5.1pp  EPS +40.7%/yr (best 2-yr run FY14-FY23 ex-FY16 ex-FY20); P/E at its 90th pct
+  BEAR        0.00   9.5x  $      0     7.5%     72.2%   -64.7pp  EPS -98.6%/yr (worst year FY14-FY23 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        9.18  14.9x  $    137    26.3%     20.7%    +5.6pp  EPS -16.4%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median
+  BULL       13.91  24.0x  $    334    55.7%      5.9%   +49.7pp  EPS +2.9%/yr (FY14-FY23 ex-FY16 CAGR); P/E holds its 75th pct
+  XBULL     2747.09  798.9x  $2,194,650    10.5%      1.1%    +9.4pp  EPS +1346.5%/yr (best 2-yr run FY14-FY23 ex-FY16); P/E at its 90th pct
 
-  Proxy EV (2yr): $289  /  Market EV: $198  /  Current: $150
+  Proxy EV (2yr): $230,947  /  Market EV: $24,631  /  Current: $150
   Conservative EV (2yr, ④): $184 + $13.43 divs = $197 total value
-  Downside (→ Bear $7): 95.3%   Upside (→ Bull $281): 87.5%   Ratio B 1.09x  →  ◎ ACCUMULATE
+  Downside (→ Bear $0): 100.0%   Upside (→ Bull $334): 122.8%   Ratio B 0.81x  →  ◎ ACCUMULATE
 
   To earn the 15%/yr hurdle from $150 the market needs $198 in two years —
-  between the BASE and BULL cases. That is a market composite of 2.20 against a model
+  between the BASE and BULL cases. That is a market composite of 1.22 against a model
   read of 2.76: the numbers support more than the price asks.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       1.09x     +14%    +0.56  UNDERVALUED / ACCUMULATE
-  Multiples one band richer (p25/p75/p90/max)     0.40x     +14%    +1.01  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     3.19x     +14%    +0.11  FAIRLY VALUED / AVOID
-  Scenario EPS +1.5pp/yr                          1.03x     +14%    +0.58  UNDERVALUED / ACCUMULATE
-  Scenario EPS -1.5pp/yr                          1.16x     +14%    +0.53  UNDERVALUED / WATCHLIST
-  Structural read +0.30 (bullish SCA)             1.09x     +14%    +0.86  UNDERVALUED / ACCUMULATE
-  EPP P/E +3 turns (softer floor)                 1.09x     -12%    +0.76  UNDERVALUED / ACCUMULATE
-  Hurdle 10%/yr instead of 15%                    1.09x     +14%    +0.64  UNDERVALUED / ACCUMULATE
+  Main case                                       0.81x      +4%    +1.54  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.01x      +4%    +1.54  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.62x      +4%    +1.54  UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.77x      +4%    +1.54  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          0.86x      +4%    +1.54  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.81x      +4%    +1.84  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.81x     -18%    +1.74  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.81x      +4%    +1.54  UNDERVALUED / ACCUMULATE
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -146,6 +146,6 @@
   (3) The FY24 production outlook — 'The company estimates its average worldwide oil-equivalent production in 2024 to increase four to seven percent over 2023, assuming a Brent crude oil price of $80 per barrel and including expected asset sales.' (FY2023 10-K; display only): no earnings or revenue guide
   (4) Capital expenditures — $4,361M vs $3,835M in Q4 2023: the projects the volumes need
   (5) Capital return at 11x — 'returned a record $26.3 billion of cash to shareholders during 2023, including dividends of $11.3 billion (3 percent higher than 2022) and share repurchases of $14.9 billion' (Q4 2023 release): management's own read of the multiple
-  ◎ ACCUMULATE  |  EPP floor $131  |  ADD below ~$110  |  TRIM above $281
+  ◎ ACCUMULATE  |  EPP floor $144  |  ADD below ~$116  |  TRIM above $334
 ════════════════════════════════════════════════════════════════════════
 

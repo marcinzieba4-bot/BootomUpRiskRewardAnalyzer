@@ -175,7 +175,7 @@ SOURCES = [
         "published": "2025-01-10",
         "title": "Yahoo Finance daily prices, CVX and S&P 500, truncated at AS_OF",
         "url": "https://finance.yahoo.com/quote/CVX/history",
-        "supports": "close $153.14 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY16 ex-FY20 P/E distribution"
+        "supports": "close $153.14 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY16 P/E distribution"
     }
 ]
 
@@ -192,10 +192,10 @@ PIT_PROFILE = {
 CURRENT_PRICE   = 153.14   # USD, NYSE close 2025-01-10
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
-PE_PCTL         = {'p5': 8.3, 'p10': 9.2, 'p25': 11.8, 'median': 14.0, 'p75': 20.1, 'p90': 35.3, 'max': 46.0}   # current-FY P/E over the window below
-PE_NOW_PCTL     = 23    # share of those daily P/Es at or below the AS_OF one
-WINDOW_LABEL    = '10-yr ex-FY16 ex-FY20'   # P/E window: 2015-01-12 .. AS_OF
-YEARLY_MIN_PE   = [('2015', 28.6, '2015-08-25'), ('2017', 21.2, '2017-07-10'), ('2018', 12.5, '2018-12-24'), ('2019', 17.3, '2019-01-03'), ('2021', 10.4, '2021-01-04'), ('2022', 6.3, '2022-01-03'), ('2023', 10.8, '2023-11-16'), ('2024', 10.5, '2024-09-11'), ('2025', 11.2, '2025-01-02')]   # (calendar year, lowest P/E, date)
+PE_PCTL         = {'p5': 8.5, 'p10': 9.5, 'p25': 11.9, 'median': 14.8, 'p75': 24.0, 'p90': 798.9, 'max': 1349.2}   # current-FY P/E over the window below
+PE_NOW_PCTL     = 20    # share of those daily P/Es at or below the AS_OF one
+WINDOW_LABEL    = '10-yr ex-FY16'   # P/E window: 2015-01-12 .. AS_OF
+YEARLY_MIN_PE   = [('2015', 28.6, '2015-08-25'), ('2017', 21.2, '2017-07-10'), ('2018', 12.5, '2018-12-24'), ('2019', 17.3, '2019-01-03'), ('2020', 602.4, '2020-03-23'), ('2021', 10.4, '2021-01-04'), ('2022', 6.3, '2022-01-03'), ('2023', 10.8, '2023-11-16'), ('2024', 10.5, '2024-09-11'), ('2025', 11.2, '2025-01-02')]   # (calendar year, lowest P/E, date)
 VOL_ANNUAL_PCT  = 0.191   # 1-yr realized, daily log returns
 VOL_BETA        = 0.37    # 1-yr beta vs S&P 500
 VOL_52W_LOW     = 135.37
@@ -204,7 +204,7 @@ REF_LOW         = 137.88   # lowest close of the last 52 weeks, 2024-09-11
 REF_LOW_LABEL   = 'September'
 
 # ── FACTS: company history (CV155, CV154, CV144, CV143, CV137, CV136, CV130, CV121, CV120, CV112, CV106, CV97, vintage 2024-02-27) ──
-EPS_NORM      = {2014: 10.14, 2015: 2.45, 2017: 4.85, 2018: 8.07, 2019: 6.27, 2021: 8.13, 2022: 18.83, 2023: 13.13}   # diluted EPS (net income attributable to Chevron where the filing reports it so, income from continuing operations otherwise), before extraordinary items and the cumulative effect of accounting changes, each year from the latest filing that reports it; 2018 is the company's earnings per share excluding special items and foreign currency effects, $8.07 (GAAP $7.74), from the Q4 2019 release; 2019 is the company's earnings per share excluding special items and foreign currency effects, $6.27 (GAAP $1.54), from the Q4 2019 release; 2021 is the company's earnings per share excluding special items and foreign currency effects, $8.13 (GAAP $8.14), from the Q4 2021 release; 2022 is the company's earnings per share excluding special items and foreign currency effects, $18.83 (GAAP $18.28), from the Q4 2022 release; 2023 is the company's earnings per share excluding special items and foreign currency effects, $13.13 (GAAP $11.36), from the Q4 2023 release; from 2021 that figure also leaves out pension settlement costs; 2016 (a net loss of $0.27 a share, diluted) is excluded, with no company figure excluding its items; 2020 (a net loss of $2.96 a share, diluted) is excluded: the company's figure excluding special items and foreign currency effects was first published as a loss of $0.20 and recast in the Q4 2021 release to $0.09 by also leaving out pension settlement costs
+EPS_NORM      = {2014: 10.14, 2015: 2.45, 2017: 4.85, 2018: 8.07, 2019: 6.27, 2020: 0.09, 2021: 8.13, 2022: 18.83, 2023: 13.13}   # diluted EPS (net income attributable to Chevron where the filing reports it so, income from continuing operations otherwise), before extraordinary items and the cumulative effect of accounting changes, each year from the latest filing that reports it; 2018 is the company's earnings per share excluding special items and foreign currency effects, $8.07 (GAAP $7.74), from the Q4 2019 release; 2019 is the company's earnings per share excluding special items and foreign currency effects, $6.27 (GAAP $1.54), from the Q4 2019 release; 2020 is the company's earnings per share excluding special items and foreign currency effects, $0.09 (GAAP -$2.96), from the Q4 2021 release; 2021 is the company's earnings per share excluding special items and foreign currency effects, $8.13 (GAAP $8.14), from the Q4 2021 release; 2022 is the company's earnings per share excluding special items and foreign currency effects, $18.83 (GAAP $18.28), from the Q4 2022 release; 2023 is the company's earnings per share excluding special items and foreign currency effects, $13.13 (GAAP $11.36), from the Q4 2023 release; from 2021 that figure also leaves out pension settlement costs; 2016 (a net loss of $0.27 a share, diluted) is excluded, with no company figure excluding its items; 2020's figure was first published as a loss of $0.20 and recast in the Q4 2021 release to $0.09
 REVENUE_HIST  = {2014: 211.97, 2015: 138.477, 2016: 114.472, 2017: 141.722, 2018: 166.339, 2019: 146.516, 2020: 94.692, 2021: 162.465, 2022: 246.252, 2023: 200.949}   # total revenues and other income, USD bn
 SHARES_HIST   = {2014: 1898.0, 2015: 1875.0, 2016: 1873.0, 2017: 1898.0, 2018: 1914.0, 2019: 1895.0, 2020: 1870.0, 2021: 1920.0, 2022: 1940.0, 2023: 1880.0}   # diluted, millions, on the AS_OF share basis
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2024E', 'FY24E', 'FY2026E', 'FY23'

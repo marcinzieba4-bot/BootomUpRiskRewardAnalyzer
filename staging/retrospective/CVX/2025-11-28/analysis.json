@@ -29,130 +29,130 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "Chevron 'manages its investments in subsidiaries and affiliates and provides administrative, financial, management and technology support to U.S. and international subsidiaries that engage in integrated energy and chemicals operations'; 'Chevron is exposed to the effects of changing commodity prices' 'Chevron is primarily in a commodities business that has a history of price volatility. The most significant factor that affects the company’s results of operations are the prices of crude oil, natural gas, and natural gas liquids'; 'Strong competition exists in all sectors of the petroleum and petrochemical industries'; and among its risk factors 'Legislation, regulation, and other government actions and shifting customer and consumer preferences and other private efforts related to greenhouse gas (GHG) emissions and climate change could continue to increase Chevron’s operational costs and reduce demand for Chevron’s hydrocarbon and other products' (its own FY2024 10-K): earnings that move with the commodity cycle, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names an oil and gas producer, and the FY2024 10-K does not contain the words e-commerce, streaming, cryptocurrency or GLP-1 and uses the word cloud only of its own computer systems ('the IT systems of cloud providers') and uses the words artificial intelligence of tools it applies in its own operations, never of a substitute for its products ('Chevron is applying artificial intelligence (AI) to drive productivity, efficiency and value to its global operations'); EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and Chevron sells fuel at retail ('the company supplied directly or through retailers and marketers approximately 8,500 Chevron- and Texaco-branded service stations'), but the FY2024 10-K names electric vehicles only among the effects its long-range price and demand forecasts reflect ('These forecasts reflect estimates of long-range effects from climate change-related policy actions, such as electric vehicle and renewable fuel penetration, energy efficiency standards and demand response to oil and natural gas prices.'), so EV is not recorded apart: that demand risk is what ENERGY_TRANSITION already covers; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the greenhouse-gas risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Chevron (the registry's market evidence, of 2020-08-31, is 'ExxonMobil removed from the Dow Jones Industrial Average': it does not name Chevron); shown only, no field: capital spending: 'The company estimates that 2025 Capex will range from $14.5 to $15.5 billion.' (FY2024 10-K); share repurchases: 'The company repurchased $15.2 billion of its common stock in 2024 under its stock repurchase program.' (FY2024 10-K); cost reductions: 'In fourth quarter 2024, the company announced plans to achieve $2-3 billion in structural cost reductions by the end of 2026.' (FY2024 10-K); asset sales: 'The company is targeting $10-15 billion of asset sales over the five-year period ending in 2028.' (FY2024 10-K); Tengiz expansion: 'In early 2025, TCO started oil production at the Future Growth Project (FGP).' (FY2024 10-K); Hess: 'The shares issued represented approximately 15 percent of the shares of Chevron common stock outstanding immediately after the transaction closed on July 18, 2025.' (Q2 2025 10-Q); Venezuela: 'As of July 21, 2025, Chevron is maintaining its presence in Venezuela consistent with the U.S. government sanctions policy' (Q2 2025 10-Q); lower-carbon spending: 'Due to evolving market conditions, the company has determined that it will no longer provide forward-looking guidance with respect to planned lower carbon capital spend.' (Q3 2025 10-Q). cyclical (obsolescence risk 2/5); price cheap; Ratio B 1.08x; +16% to EPP floor; model-vs-market gap +0.51; conservative 2yr +2%.",
+  "quality_note": "Chevron 'manages its investments in subsidiaries and affiliates and provides administrative, financial, management and technology support to U.S. and international subsidiaries that engage in integrated energy and chemicals operations'; 'Chevron is exposed to the effects of changing commodity prices' 'Chevron is primarily in a commodities business that has a history of price volatility. The most significant factor that affects the company’s results of operations are the prices of crude oil, natural gas, and natural gas liquids'; 'Strong competition exists in all sectors of the petroleum and petrochemical industries'; and among its risk factors 'Legislation, regulation, and other government actions and shifting customer and consumer preferences and other private efforts related to greenhouse gas (GHG) emissions and climate change could continue to increase Chevron’s operational costs and reduce demand for Chevron’s hydrocarbon and other products' (its own FY2024 10-K): earnings that move with the commodity cycle, by the company's own account; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names an oil and gas producer, and the FY2024 10-K does not contain the words e-commerce, streaming, cryptocurrency or GLP-1 and uses the word cloud only of its own computer systems ('the IT systems of cloud providers') and uses the words artificial intelligence of tools it applies in its own operations, never of a substitute for its products ('Chevron is applying artificial intelligence (AI) to drive productivity, efficiency and value to its global operations'); EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and Chevron sells fuel at retail ('the company supplied directly or through retailers and marketers approximately 8,500 Chevron- and Texaco-branded service stations'), but the FY2024 10-K names electric vehicles only among the effects its long-range price and demand forecasts reflect ('These forecasts reflect estimates of long-range effects from climate change-related policy actions, such as electric vehicle and renewable fuel penetration, energy efficiency standards and demand response to oil and natural gas prices.'), so EV is not recorded apart: that demand risk is what ENERGY_TRANSITION already covers; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the greenhouse-gas risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Chevron (the registry's market evidence, of 2020-08-31, is 'ExxonMobil removed from the Dow Jones Industrial Average': it does not name Chevron); shown only, no field: capital spending: 'The company estimates that 2025 Capex will range from $14.5 to $15.5 billion.' (FY2024 10-K); share repurchases: 'The company repurchased $15.2 billion of its common stock in 2024 under its stock repurchase program.' (FY2024 10-K); cost reductions: 'In fourth quarter 2024, the company announced plans to achieve $2-3 billion in structural cost reductions by the end of 2026.' (FY2024 10-K); asset sales: 'The company is targeting $10-15 billion of asset sales over the five-year period ending in 2028.' (FY2024 10-K); Tengiz expansion: 'In early 2025, TCO started oil production at the Future Growth Project (FGP).' (FY2024 10-K); Hess: 'The shares issued represented approximately 15 percent of the shares of Chevron common stock outstanding immediately after the transaction closed on July 18, 2025.' (Q2 2025 10-Q); Venezuela: 'As of July 21, 2025, Chevron is maintaining its presence in Venezuela consistent with the U.S. government sanctions policy' (Q2 2025 10-Q); lower-carbon spending: 'Due to evolving market conditions, the company has determined that it will no longer provide forward-looking guidance with respect to planned lower carbon capital spend.' (Q3 2025 10-Q). cyclical (obsolescence risk 2/5); price cheap; Ratio B 1.25x; +16% to EPP floor; model-vs-market gap +1.93; conservative 2yr +9%.",
   "theme": null
  },
- "legacy_signal_short": "ACCUMULATE",
- "legacy_signal": "◎ ACCUMULATE",
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
  "metrics": {
-  "ratio_b": 1.08,
-  "ratio_b_fmt": "1.08x",
+  "ratio_b": 1.25,
+  "ratio_b_fmt": "1.25x",
   "epp": 130.65,
   "epp_gap_pct": 15.7,
   "epp_adj": 0.0,
   "proxy_composite": 2.9,
-  "sca": 0.057,
-  "adj_composite": 2.957,
-  "market_composite": 2.45,
-  "adj_gap": 0.51,
+  "sca": 0.082,
+  "adj_composite": 2.982,
+  "market_composite": 1.05,
+  "adj_gap": 1.93,
   "valuation": "UNDERVALUED",
-  "cons_return_2yr": 2.4,
+  "cons_return_2yr": 9.1,
   "scenarios": {
    "BEAR": {
-    "eps": 4.89,
-    "pe": 9.2,
-    "price": 45,
-    "desc": "EPS -30.3%/yr (worst year FY15-FY24 ex-FY16 ex-FY20, capped at 0%); P/E to its 10th pct"
+    "eps": 0.0,
+    "pe": 9.5,
+    "price": 0,
+    "desc": "EPS -98.6%/yr (worst year FY15-FY24 ex-FY16, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
     "eps": 9.74,
-    "pe": 14.8,
-    "price": 144,
-    "desc": "EPS -1.6%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY20 median"
+    "pe": 15.2,
+    "price": 148,
+    "desc": "EPS -1.6%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median"
    },
    "BULL": {
     "eps": 13.75,
-    "pe": 18.1,
-    "price": 249,
-    "desc": "EPS +17.0%/yr (FY15-FY24 ex-FY16 ex-FY20 CAGR); P/E holds its 75th pct"
+    "pe": 19.8,
+    "price": 272,
+    "desc": "EPS +17.0%/yr (FY15-FY24 ex-FY16 CAGR); P/E holds its 75th pct"
    },
    "XBULL": {
-    "eps": 16.23,
-    "pe": 22.0,
-    "price": 357,
-    "desc": "EPS +27.1%/yr (best 2-yr run FY15-FY24 ex-FY16 ex-FY20); P/E at its 90th pct"
+    "eps": 2102.68,
+    "pe": 798.9,
+    "price": 1679831,
+    "desc": "EPS +1346.5%/yr (best 2-yr run FY15-FY24 ex-FY16); P/E at its 90th pct"
    }
   }
  },
  "robustness": [
   {
    "variant": "Main case",
-   "ratio_b": 1.08,
+   "ratio_b": 1.25,
    "epp_gap_pct": 15.7,
-   "adj_gap": 0.51,
+   "adj_gap": 1.93,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 2.4,
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 9.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
-   "ratio_b": 0.6,
+   "ratio_b": 0.01,
    "epp_gap_pct": 15.7,
-   "adj_gap": 0.9,
+   "adj_gap": 1.76,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 2.4,
+   "cons_return_2yr": 9.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
-   "ratio_b": 2.08,
+   "ratio_b": 2.61,
    "epp_gap_pct": 15.7,
-   "adj_gap": 0.04,
-   "verdict": "FAIRLY VALUED",
+   "adj_gap": 1.76,
+   "verdict": "UNDERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 2.4,
+   "cons_return_2yr": 9.1,
    "price_state": "RICH"
   },
   {
    "variant": "Scenario EPS +1.5pp/yr",
-   "ratio_b": 1.0,
+   "ratio_b": 1.17,
    "epp_gap_pct": 15.7,
-   "adj_gap": 0.56,
+   "adj_gap": 1.76,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 2.4,
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 9.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Scenario EPS -1.5pp/yr",
-   "ratio_b": 1.19,
+   "ratio_b": 1.34,
    "epp_gap_pct": 15.7,
-   "adj_gap": 0.46,
-   "verdict": "MODESTLY UNDERVALUED",
+   "adj_gap": 1.76,
+   "verdict": "UNDERVALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 2.4,
+   "cons_return_2yr": 9.1,
    "price_state": "FAIR"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
-   "ratio_b": 1.08,
+   "ratio_b": 1.25,
    "epp_gap_pct": 15.7,
-   "adj_gap": 0.81,
+   "adj_gap": 2.23,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 2.4,
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 9.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
-   "ratio_b": 1.08,
+   "ratio_b": 1.25,
    "epp_gap_pct": -6.0,
-   "adj_gap": 0.71,
+   "adj_gap": 2.13,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 2.4,
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 9.1,
    "price_state": "CHEAP"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
-   "ratio_b": 1.08,
+   "ratio_b": 1.25,
    "epp_gap_pct": 15.7,
-   "adj_gap": 0.66,
+   "adj_gap": 1.93,
    "verdict": "UNDERVALUED",
-   "legacy_tier": "ACCUMULATE",
-   "cons_return_2yr": 2.4,
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 9.1,
    "price_state": "CHEAP"
   }
  ],
@@ -161,7 +161,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "CVX (retrospective, 2025-11-28) ◎ ACCUMULATE — Ratio B 1.08x (70.2% downside to Bear $45 / +64.8% upside to Bull $249) | Adj composite 2.96 vs market 2.45: gap +0.51 [UNDERVALUED] | +16% above the EPP floor $131 (13x FY25E $10.05) | Conservative 2-yr case: +2.4% total (+1.2%/yr) | At 15.0x FY25E the 15% hurdle price $200 sits between the BASE and BULL cases; oil-equivalent production +21.5% in Q3 2025, forward revenues -1.9% (no Q4 2025 revenue guide, Q3 2025 revenue as reported); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "summary": "CVX (retrospective, 2025-11-28) ◐ WATCHLIST — Ratio B 1.25x (100.0% downside to Bear $0 / +80.0% upside to Bull $272) | Adj composite 2.98 vs market 1.05: gap +1.93 [UNDERVALUED] | +16% above the EPP floor $131 (13x FY25E $10.05) | Conservative 2-yr case: +9.1% total (+4.5%/yr) | At 15.0x FY25E the 15% hurdle price $200 sits between the BASE and BULL cases; oil-equivalent production +21.5% in Q3 2025, forward revenues -1.9% (no Q4 2025 revenue guide, Q3 2025 revenue as reported); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
  "sources": [
   {
    "id": "CV164",
@@ -320,7 +320,7 @@
    "published": "2025-11-28",
    "title": "Yahoo Finance daily prices, CVX and S&P 500, truncated at AS_OF",
    "url": "https://finance.yahoo.com/quote/CVX/history",
-   "supports": "close $151.13 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY16 ex-FY20 P/E distribution"
+   "supports": "close $151.13 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY16 P/E distribution"
   }
  ],
  "warnings": [

@@ -75,6 +75,7 @@ def without(y):
     for p in f["prints"]:
         if p.get("fy_actual", {}).get("fy") == int(y):
             p["fy_actual"].update(eps_normalized=None, excluded_note="variant")
+        p.get("fy_actual", {}).get("restates", {}).pop(y, None)
     return f
 
 
@@ -95,8 +96,8 @@ GAAP = {"2018": 7.74, "2019": 1.54, "2021": 8.14, "2022": 18.28, "2023": 11.36, 
 
 
 def gaap_only():
-    """GAAP for every year the company also gives without special items (2019, distorted at GAAP, kept in)"""
-    f = copy.deepcopy(facts0)
+    """GAAP for every year the company also gives without special items (2019, distorted at GAAP, kept in; 2020, a loss at GAAP, out)"""
+    f = without("2020")
     for v in f["history_vintages"]:
         v["eps_normalized"].update({y: x for y, x in GAAP.items() if y in v["eps_normalized"]})
     for p in f["prints"]:
@@ -107,19 +108,9 @@ def gaap_only():
     return f
 
 
-def recast20():
-    """FY2020 at the $0.09 of the Q4 2021 release, from that release on (the FY2020 vintage keeps it excluded until then)"""
-    f = copy.deepcopy(facts0)
-    for v in f["history_vintages"]:
-        if v["published"] > "2022-01-28":
-            v["eps_normalized"]["2020"] = 0.09
-            v["eps_excluded"].pop("2020")
-    return f
-
-
 # 1. the company's figures replaced by GAAP
 V["GAAP for 2018 to 2025 in the place of the company's figures"] = (gaap_only(), engine0, None)
-V["2020 kept in at the recast $0.09, from the FY2021 10-K"] = (recast20(), engine0, None)
+V["2020 left out (commit 4b24ea97d6)"] = (without("2020"), engine0, None)
 # 2. years out of the history, their days out of the window
 V["2015 excluded: out of the history, its days out of the window"] = (without("2015"), engine0, None)
 V["2022 excluded: out of the history, its days out of the window"] = (without("2022"), engine0, None)
