@@ -5283,6 +5283,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2015-02-02 (`corrected` in the print). BG and the other deals are text only; ENERGY_TRANSITION on the watch list from 2015-12-18, ECOMMERCE and STREAMING out of
   scope. RICH and AVOID on all 208 dates: the EPS history falls, so BULL lies below the price. Excluding 2016 too would move 24 classes. Build in one --weekly call (a
   build by calendar year adds 2014-12-31). For 2018-2021 see the end of the README part "SHEL 2014-2017".
+  **2018-2021** (`gen_shel_2018.py`, 209 dates, 2018-01-05 to 2021-12-31, none refused): same encodings. EPS $3.12, $5.60, $3.90; FY2020 excluded as a loss (the company's
+  $1.24 is on the current-cost basis; taking it would move 29 classes), 2015 still out. Contracts reported net from 2020 cut that year's revenue growth, kept as reported (8 classes). The Q2 2019
+  report was filed after the close on 2019-08-02 and counts from 2019-08-05. EV on the watch list from 2020-01-03, CRYPTO out, nothing re-filed on 2020-08-31. CHEAP 104, RICH 72, FAIR 33, and fragile:
+  the CHEAP and BUY from 2021-07-30 is BASE at +84%/yr on one rebound quarter. Build in one
+  --weekly call. Scoring adds the $0.48 dividend of 2022-02-17 that Yahoo lacks (`add_unlisted_dividend`). For 2022-2026 see the end of the README part "SHEL 2018-2021".
 <!-- SHEL notes end -->
 <!-- NOT notes start -->
   NOT (Novartis AG, NYSE: NVS, CIK 1114448; NOT is its Xetra symbol, the series key only), the hundred-and-thirty-ninth ticker, sits in

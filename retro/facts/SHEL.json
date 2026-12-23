@@ -47,7 +47,26 @@
     "quote": "Each ADS represents two €0.07 shares of Royal Dutch Shell plc deposited under the agreement."
    }
   ],
-  "price_checks_2014_2017": "20 annual and quarterly New York price ranges of the FY2013-FY2016 20-Fs (2013-2016) match Yahoo's highs, lows and year-end closes: 20 within a cent, the widest gap $0.01"
+  "price_checks_2014_2017": "20 annual and quarterly New York price ranges of the FY2013-FY2016 20-Fs (2013-2016) match Yahoo's highs, lows and year-end closes: 20 within a cent, the widest gap $0.01",
+  "quotes_2018_2021": [
+   {
+    "source": "RS132",
+    "quote": "Each ADS represents two €0.07 shares of Royal Dutch Shell plc deposited under the agreement."
+   },
+   {
+    "source": "RS143",
+    "quote": "Each ADS represents two €0.07 shares of Royal Dutch Shell plc deposited under the agreement."
+   },
+   {
+    "source": "RS153",
+    "quote": "Each ADS represents two €0.07 shares of Royal Dutch Shell plc deposited under the agreement."
+   },
+   {
+    "source": "RS166",
+    "quote": "Each ADS represents two €0.07 shares of Royal Dutch Shell plc deposited under the agreement."
+   }
+  ],
+  "price_checks_2018_2021": "5 annual and quarterly New York price ranges of 2017 in the FY2017 20-F match Yahoo's highs, lows and year-end close: 5 within a cent, the widest gap $0.00; the later 20-Fs print no price table"
  },
  "sources": {
   "RS1": {
@@ -937,6 +956,377 @@
    "title": "Royal Dutch Shell, management day of November 2017 (6-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312517353195/d490080d6k.htm",
    "filed": "2017-11-28 08:41 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS129": {
+   "published": "2018-01-04",
+   "title": "Royal Dutch Shell, implications of the United States tax reform legislation (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312518002517/d516177d6k.htm",
+   "filed": "2018-01-04 11:00 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS130": {
+   "published": "2018-02-01",
+   "title": "Royal Dutch Shell Q4 2017 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312518028656/d532021dex992.htm",
+   "filed": "2018-02-01 10:52 ET, during the session",
+   "supports": "Q4 2017 results, volumes, capital investment"
+  },
+  "RS131": {
+   "published": "2018-02-01",
+   "title": "Royal Dutch Shell Q4 2017 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312518028666/d534612d6k.htm",
+   "filed": "2018-02-01 10:55 ET, during the session",
+   "supports": "the Q4 2017 interim dividend per share"
+  },
+  "RS132": {
+   "published": "2018-03-15",
+   "title": "Royal Dutch Shell FY2017 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459018005735/rdsa-20f_20171231.htm",
+   "filed": "2018-03-15 09:42 ET, during the session",
+   "supports": "FY2017 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  "RS133": {
+   "published": "2018-04-26",
+   "title": "Royal Dutch Shell Q1 2018 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312518133075/d576516d6k.htm",
+   "filed": "2018-04-26 08:50 ET, before the open",
+   "supports": "the Q1 2018 interim dividend per share"
+  },
+  "RS134": {
+   "published": "2018-04-26",
+   "title": "Royal Dutch Shell Q1 2018 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312518133274/d545995dex992.htm",
+   "filed": "2018-04-26 09:43 ET, during the session",
+   "supports": "Q1 2018 results, volumes, capital investment"
+  },
+  "RS135": {
+   "published": "2018-07-26",
+   "title": "Royal Dutch Shell Q2 2018 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312518226713/d558124d6k.htm",
+   "filed": "2018-07-26 07:10 ET, before the open",
+   "supports": "the Q2 2018 interim dividend per share"
+  },
+  "RS136": {
+   "published": "2018-07-26",
+   "title": "Royal Dutch Shell, start of a share buyback programme (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312518226728/d558126d6k.htm",
+   "filed": "2018-07-26 07:17 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS137": {
+   "published": "2018-07-26",
+   "title": "Royal Dutch Shell Q2 2018 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312518226958/d563726dex992.htm",
+   "filed": "2018-07-26 09:44 ET, during the session",
+   "supports": "Q2 2018 results, volumes, capital investment"
+  },
+  "RS138": {
+   "published": "2018-10-04",
+   "title": "Royal Dutch Shell, investment decision on LNG Canada (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312518292936/d597453d6k.htm",
+   "filed": "2018-10-04 10:48 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS139": {
+   "published": "2018-11-01",
+   "title": "Royal Dutch Shell Q3 2018 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312518314891/d638377d6k.htm",
+   "filed": "2018-11-01 08:28 ET, before the open",
+   "supports": "the Q3 2018 interim dividend per share"
+  },
+  "RS140": {
+   "published": "2018-11-01",
+   "title": "Royal Dutch Shell Q3 2018 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312518315511/d645625dex992.htm",
+   "filed": "2018-11-01 14:29 ET, during the session",
+   "supports": "Q3 2018 results, volumes, capital investment"
+  },
+  "RS141": {
+   "published": "2019-01-31",
+   "title": "Royal Dutch Shell Q4 2018 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312519023268/d702966d6k.htm",
+   "filed": "2019-01-31 08:43 ET, before the open",
+   "supports": "the Q4 2018 interim dividend per share"
+  },
+  "RS142": {
+   "published": "2019-01-31",
+   "title": "Royal Dutch Shell Q4 2018 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312519023413/d674800dex992.htm",
+   "filed": "2019-01-31 10:53 ET, during the session",
+   "supports": "Q4 2018 results, volumes, capital investment"
+  },
+  "RS143": {
+   "published": "2019-03-14",
+   "title": "Royal Dutch Shell FY2018 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459019007740/rdsa-20f_20181231.htm",
+   "filed": "2019-03-14 14:01 ET, during the session",
+   "supports": "FY2018 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  "RS144": {
+   "published": "2019-05-02",
+   "title": "Royal Dutch Shell Q1 2019 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312519134093/d726006d6k.htm",
+   "filed": "2019-05-02 09:40 ET, during the session",
+   "supports": "the Q1 2019 interim dividend per share"
+  },
+  "RS145": {
+   "published": "2019-05-02",
+   "title": "Royal Dutch Shell Q1 2019 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312519134271/d683898dex992.htm",
+   "filed": "2019-05-02 10:40 ET, during the session",
+   "supports": "Q1 2019 results, volumes, capital investment"
+  },
+  "RS146": {
+   "published": "2019-06-04",
+   "title": "Royal Dutch Shell, management day of June 2019 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312519164775/d759312d6k.htm",
+   "filed": "2019-06-04 10:48 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS147": {
+   "published": "2019-08-01",
+   "title": "Royal Dutch Shell Q2 2019 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312519209714/d783482d6k.htm",
+   "filed": "2019-08-01 07:16 ET, before the open",
+   "supports": "the Q2 2019 interim dividend per share"
+  },
+  "RS148": {
+   "published": "2019-08-05",
+   "title": "Royal Dutch Shell Q2 2019 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459019028411/rdsa-6k_20190630.htm",
+   "filed": "2019-08-02 16:35 ET, after the close",
+   "supports": "Q2 2019 results, volumes, capital investment"
+  },
+  "RS149": {
+   "published": "2019-10-31",
+   "title": "Royal Dutch Shell Q3 2019 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312519279838/d823085d6k.htm",
+   "filed": "2019-10-31 09:44 ET, during the session",
+   "supports": "the Q3 2019 interim dividend per share"
+  },
+  "RS150": {
+   "published": "2019-10-31",
+   "title": "Royal Dutch Shell Q3 2019 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312519280010/d818405dex992.htm",
+   "filed": "2019-10-31 12:03 ET, during the session",
+   "supports": "Q3 2019 results, volumes, capital investment"
+  },
+  "RS151": {
+   "published": "2020-01-30",
+   "title": "Royal Dutch Shell Q4 2019 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184320000589/f6k_013020.htm",
+   "filed": "2020-01-30 08:20 ET, before the open",
+   "supports": "the Q4 2019 interim dividend per share"
+  },
+  "RS152": {
+   "published": "2020-01-30",
+   "title": "Royal Dutch Shell Q4 2019 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184320000590/exh_992.htm",
+   "filed": "2020-01-30 08:27 ET, before the open",
+   "supports": "Q4 2019 results, volumes, capital investment"
+  },
+  "RS153": {
+   "published": "2020-03-12",
+   "title": "Royal Dutch Shell FY2019 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696520000014/royaldutchshell20-f2019.htm",
+   "filed": "2020-03-12 08:10 ET, before the open",
+   "supports": "FY2019 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  "RS154": {
+   "published": "2020-03-31",
+   "title": "Royal Dutch Shell, update on the first quarter 2020 results (6-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184320002186/exh_991.htm",
+   "filed": "2020-03-31 13:11 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS155": {
+   "published": "2020-03-31",
+   "title": "Royal Dutch Shell, measures of March 2020 (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184320002186/exh_992.htm",
+   "filed": "2020-03-31 13:11 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS156": {
+   "published": "2020-04-30",
+   "title": "Royal Dutch Shell Q1 2020 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184320003086/f6k_043020.htm",
+   "filed": "2020-04-30 06:49 ET, before the open",
+   "supports": "Q1 2020 results, volumes, capital investment"
+  },
+  "RS157": {
+   "published": "2020-04-30",
+   "title": "Royal Dutch Shell Q1 2020 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184320003095/f6k_043020.htm",
+   "filed": "2020-04-30 08:25 ET, before the open",
+   "supports": "the Q1 2020 interim dividend per share"
+  },
+  "RS158": {
+   "published": "2020-07-30",
+   "title": "Royal Dutch Shell Q2 2020 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696520000020/exhibit992.htm",
+   "filed": "2020-07-30 06:22 ET, before the open",
+   "supports": "Q2 2020 results, volumes, capital investment"
+  },
+  "RS159": {
+   "published": "2020-07-30",
+   "title": "Royal Dutch Shell Q2 2020 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184320005386/f6k_073020.htm",
+   "filed": "2020-07-30 07:03 ET, before the open",
+   "supports": "the Q2 2020 interim dividend per share"
+  },
+  "RS160": {
+   "published": "2020-10-29",
+   "title": "Royal Dutch Shell Q3 2020 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696520000029/q32020exhibit992.htm",
+   "filed": "2020-10-29 06:09 ET, before the open",
+   "supports": "Q3 2020 results, volumes, capital investment"
+  },
+  "RS161": {
+   "published": "2020-10-29",
+   "title": "Royal Dutch Shell Q3 2020 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184320007359/f6k_102920.htm",
+   "filed": "2020-10-29 08:33 ET, before the open",
+   "supports": "the Q3 2020 interim dividend per share"
+  },
+  "RS162": {
+   "published": "2020-10-29",
+   "title": "Royal Dutch Shell, strategic direction and cash allocation of October 2020 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184320007363/f6k_102920.htm",
+   "filed": "2020-10-29 09:14 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS163": {
+   "published": "2020-12-21",
+   "title": "Royal Dutch Shell, update on the fourth quarter 2020 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184320008667/f6k_122120.htm",
+   "filed": "2020-12-21 10:31 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS164": {
+   "published": "2021-02-04",
+   "title": "Royal Dutch Shell Q4 2020 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321000732/f6k_020421.htm",
+   "filed": "2021-02-04 07:03 ET, before the open",
+   "supports": "the Q4 2020 interim dividend per share"
+  },
+  "RS165": {
+   "published": "2021-02-04",
+   "title": "Royal Dutch Shell Q4 2020 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696521000004/q42020exhibit992.htm",
+   "filed": "2021-02-04 07:49 ET, before the open",
+   "supports": "Q4 2020 results, volumes, capital investment"
+  },
+  "RS166": {
+   "published": "2021-03-11",
+   "title": "Royal Dutch Shell FY2020 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696521000025/rdsa-20201231.htm",
+   "filed": "2021-03-11 06:35 ET, before the open",
+   "supports": "FY2020 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  "RS167": {
+   "published": "2021-04-07",
+   "title": "Royal Dutch Shell, update on the first quarter 2021 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321002354/f6k_040721.htm",
+   "filed": "2021-04-07 06:55 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS168": {
+   "published": "2021-04-29",
+   "title": "Royal Dutch Shell Q1 2021 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696521000032/q12021exhibit992.htm",
+   "filed": "2021-04-29 06:06 ET, before the open",
+   "supports": "Q1 2021 results, volumes, capital investment, interim dividend"
+  },
+  "RS169": {
+   "published": "2021-07-07",
+   "title": "Royal Dutch Shell, update on the second quarter 2021 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321004764/f6k_070721.htm",
+   "filed": "2021-07-07 08:02 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS170": {
+   "published": "2021-07-29",
+   "title": "Royal Dutch Shell Q2 2021 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696521000043/rdsa-20210630_d2.htm",
+   "filed": "2021-07-29 06:19 ET, before the open",
+   "supports": "Q2 2021 results, volumes, capital investment"
+  },
+  "RS171": {
+   "published": "2021-07-29",
+   "title": "Royal Dutch Shell Q2 2021 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321005233/f6k_072921.htm",
+   "filed": "2021-07-29 06:35 ET, before the open",
+   "supports": "the Q2 2021 interim dividend per share"
+  },
+  "RS172": {
+   "published": "2021-10-07",
+   "title": "Royal Dutch Shell, update on the third quarter 2021 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321006891/f6k_100721.htm",
+   "filed": "2021-10-07 07:12 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS173": {
+   "published": "2021-10-20",
+   "title": "Royal Dutch Shell, agreement to sell the Permian business (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321007034/f6k_092121.htm",
+   "filed": "2021-10-20 08:57 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS174": {
+   "published": "2021-10-28",
+   "title": "Royal Dutch Shell Q3 2021 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696521000047/q32021exhibit992.htm",
+   "filed": "2021-10-28 06:09 ET, before the open",
+   "supports": "Q3 2021 results, volumes, capital investment"
+  },
+  "RS175": {
+   "published": "2021-10-28",
+   "title": "Royal Dutch Shell Q3 2021 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321007236/f6k_102821.htm",
+   "filed": "2021-10-28 07:10 ET, before the open",
+   "supports": "the Q3 2021 interim dividend per share"
+  },
+  "RS176": {
+   "published": "2021-10-28",
+   "title": "Royal Dutch Shell, emissions target of October 2021 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321007235/f6k_102821.htm",
+   "filed": "2021-10-28 07:10 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS177": {
+   "published": "2021-10-28",
+   "title": "Royal Dutch Shell, statement on the letter of Third Point LLC (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321007249/f6k_102821.htm",
+   "filed": "2021-10-28 09:25 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS178": {
+   "published": "2021-11-15",
+   "title": "Royal Dutch Shell, circular on the share structure (6-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321007928/exh_991.htm",
+   "filed": "2021-11-15 12:03 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS179": {
+   "published": "2021-12-02",
+   "title": "Royal Dutch Shell, share buybacks from the Permian proceeds (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321008275/f6k_120221.htm",
+   "filed": "2021-12-02 08:46 ET, before the open",
+   "supports": "company matters, text only"
+  },
+  "RS180": {
+   "published": "2021-12-10",
+   "title": "Royal Dutch Shell, result of the general meeting of December 2021 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321008452/f6k_121021.htm",
+   "filed": "2021-12-10 10:57 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  "RS181": {
+   "published": "2021-12-20",
+   "title": "Royal Dutch Shell, timetable of the share structure change (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184321008633/f6k_122021.htm",
+   "filed": "2021-12-20 12:06 ET, during the session",
    "supports": "company matters, text only"
   }
  },
@@ -2348,6 +2738,569 @@
    "dividend_annual": 3.76,
    "dividend_note": "$0.47 per ordinary share, $0.94 per ADR for Q4 2016 (interim dividend announcement of the same day as the results)",
    "dividend_published": "2017-02-02"
+  },
+  {
+   "published": "2018-03-15",
+   "source": "RS132",
+   "sources": [
+    "RS132",
+    "RS120",
+    "RS109",
+    "RS92",
+    "RS76",
+    "RS63"
+   ],
+   "company": "Royal Dutch Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "RDS.A",
+   "fy_label": "FY17",
+   "kind": "DURABLE",
+   "why": "'We are one of the world’s largest independent energy companies in terms of market capitalisation, cash flow from operating activities, and production levels.'; 'We are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. We seek to differentiate our products; however, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels, potential litigation and additional compliance obligations.' (its own FY2017 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings",
+   "why_theme_tail": true,
+   "theme_doc": "FY2017 20-F",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "cryptocurrency"
+   },
+   "fiscal_year_ends": {
+    "2017": "2017-12-31"
+   },
+   "eps_normalized": {
+    "2008": 8.52,
+    "2009": 4.08,
+    "2010": 6.56,
+    "2011": 9.92,
+    "2012": 8.52,
+    "2013": 5.2,
+    "2014": 4.72,
+    "2016": 1.16,
+    "2017": 3.12
+   },
+   "eps_sources": {
+    "2008": "RS63",
+    "2009": "RS76",
+    "2010": "RS92",
+    "2011": "RS109",
+    "2012": "RS120",
+    "2013": "RS132",
+    "2014": "RS132",
+    "2016": "RS132",
+    "2017": "RS132"
+   },
+   "eps_excluded": {
+    "2015": "distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)"
+   },
+   "revenue_usd_b": {
+    "2008": 458.361,
+    "2009": 278.188,
+    "2010": 368.056,
+    "2011": 470.171,
+    "2012": 467.153,
+    "2013": 451.235,
+    "2014": 421.105,
+    "2015": 264.96,
+    "2016": 233.591,
+    "2017": 305.179
+   },
+   "revenue_sources": {
+    "2008": "RS63",
+    "2009": "RS76",
+    "2010": "RS92",
+    "2011": "RS109",
+    "2012": "RS120",
+    "2013": "RS132",
+    "2014": "RS132",
+    "2015": "RS132",
+    "2016": "RS132",
+    "2017": "RS132"
+   },
+   "diluted_shares_m": {
+    "2008": 3085.745,
+    "2009": 3064.461,
+    "2010": 3069.65,
+    "2011": 3110.85,
+    "2012": 3133.9,
+    "2013": 3146.7,
+    "2014": 3155.8,
+    "2015": 3196.9,
+    "2016": 3945.85,
+    "2017": 4149.5
+   },
+   "shares_sources": {
+    "2008": "RS63",
+    "2009": "RS76",
+    "2010": "RS92",
+    "2011": "RS109",
+    "2012": "RS120",
+    "2013": "RS132",
+    "2014": "RS132",
+    "2015": "RS132",
+    "2016": "RS132",
+    "2017": "RS132"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 5.94,
+   "prev_fy_pretax_margin_note": "FY17 income before taxation $18,130M / revenue $305,179M (FY2017 20-F)",
+   "prev_fy_sales_growth": 30.6,
+   "prev_fy_production_pct": -0.1,
+   "prev_fy_production_note": "3,664 thousand boe a day available for sale vs 3,668, FY2017 20-F",
+   "tax_rate": 0.259,
+   "tax_note": "FY17 effective rate: taxation $4,695M / income before taxation $18,130M (FY2017 20-F)",
+   "fcf_b": 14.8,
+   "fcf_label": "FY17",
+   "fcf_note": "operating cash flow $35,650M less capital expenditure $20,845M",
+   "cash_return_text": "no share repurchases and $10,877M of dividends paid in FY17",
+   "business_line": "liquefied natural gas (Integrated Gas), oil and gas exploration and production (Upstream), refining, marketing and chemicals (Downstream)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the Class A ADS (two ordinary shares), each year from the latest annual report that gives it, all on IFRS; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs; 2015 is excluded: distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)",
+   "groups": [
+    [
+     "Integrated Gas",
+     32.674,
+     29.2
+    ],
+    [
+     "Upstream",
+     7.723,
+     20.4
+    ],
+    [
+     "Downstream",
+     264.731,
+     31.2
+    ]
+   ],
+   "groups_basis": "FY17 revenue from third parties by segment (FY2017 20-F; corporate not shown)",
+   "dividend_annual": 3.76,
+   "dividend_note": "$0.47 per ordinary share, $0.94 per ADR for Q4 2017 (interim dividend announcement)",
+   "dividend_published": "2018-02-01"
+  },
+  {
+   "published": "2019-03-14",
+   "source": "RS143",
+   "sources": [
+    "RS143",
+    "RS132",
+    "RS120",
+    "RS109",
+    "RS92",
+    "RS76"
+   ],
+   "company": "Royal Dutch Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "RDS.A",
+   "fy_label": "FY18",
+   "kind": "DURABLE",
+   "why": "'We are one of the world’s largest independent energy companies in terms of market capitalisation, cash flow from operating activities, and production levels.'; 'We are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. We seek to differentiate our products; however, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels, potential litigation and additional compliance obligations.' (its own FY2018 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings",
+   "why_theme_tail": true,
+   "theme_doc": "FY2018 20-F",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "cryptocurrency"
+   },
+   "fiscal_year_ends": {
+    "2018": "2018-12-31"
+   },
+   "eps_normalized": {
+    "2009": 4.08,
+    "2010": 6.56,
+    "2011": 9.92,
+    "2012": 8.52,
+    "2013": 5.2,
+    "2014": 4.72,
+    "2016": 1.16,
+    "2017": 3.12,
+    "2018": 5.6
+   },
+   "eps_sources": {
+    "2009": "RS76",
+    "2010": "RS92",
+    "2011": "RS109",
+    "2012": "RS120",
+    "2013": "RS132",
+    "2014": "RS143",
+    "2016": "RS143",
+    "2017": "RS143",
+    "2018": "RS143"
+   },
+   "eps_excluded": {
+    "2015": "distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)"
+   },
+   "revenue_usd_b": {
+    "2009": 278.188,
+    "2010": 368.056,
+    "2011": 470.171,
+    "2012": 467.153,
+    "2013": 451.235,
+    "2014": 421.105,
+    "2015": 264.96,
+    "2016": 233.591,
+    "2017": 305.179,
+    "2018": 388.379
+   },
+   "revenue_sources": {
+    "2009": "RS76",
+    "2010": "RS92",
+    "2011": "RS109",
+    "2012": "RS120",
+    "2013": "RS132",
+    "2014": "RS143",
+    "2015": "RS143",
+    "2016": "RS143",
+    "2017": "RS143",
+    "2018": "RS143"
+   },
+   "diluted_shares_m": {
+    "2009": 3064.461,
+    "2010": 3069.65,
+    "2011": 3110.85,
+    "2012": 3133.9,
+    "2013": 3146.7,
+    "2014": 3155.8,
+    "2015": 3196.9,
+    "2016": 3945.85,
+    "2017": 4149.5,
+    "2018": 4174.35
+   },
+   "shares_sources": {
+    "2009": "RS76",
+    "2010": "RS92",
+    "2011": "RS109",
+    "2012": "RS120",
+    "2013": "RS132",
+    "2014": "RS143",
+    "2015": "RS143",
+    "2016": "RS143",
+    "2017": "RS143",
+    "2018": "RS143"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 9.17,
+   "prev_fy_pretax_margin_note": "FY18 income before taxation $35,621M / revenue $388,379M (FY2018 20-F)",
+   "prev_fy_sales_growth": 27.3,
+   "prev_fy_production_pct": 0.1,
+   "prev_fy_production_note": "3,666 thousand boe a day available for sale vs 3,664, FY2018 20-F",
+   "tax_rate": 0.3289,
+   "tax_note": "FY18 effective rate: taxation $11,715M / income before taxation $35,621M (FY2018 20-F)",
+   "fcf_b": 30.07,
+   "fcf_label": "FY18",
+   "fcf_note": "operating cash flow $53,085M less capital expenditure $23,011M",
+   "cash_return_text": "$3,947M of share repurchases and $15,675M of dividends paid in FY18",
+   "business_line": "liquefied natural gas (Integrated Gas), oil and gas exploration and production (Upstream), refining, marketing and chemicals (Downstream)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the Class A ADS (two ordinary shares), each year from the latest annual report that gives it, all on IFRS; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs; 2015 is excluded: distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)",
+   "groups": [
+    [
+     "Integrated Gas",
+     43.764,
+     33.9
+    ],
+    [
+     "Upstream",
+     9.892,
+     28.1
+    ],
+    [
+     "Downstream",
+     334.68,
+     26.4
+    ]
+   ],
+   "groups_basis": "FY18 revenue from third parties by segment (FY2018 20-F; corporate not shown)",
+   "dividend_annual": 3.76,
+   "dividend_note": "$0.47 per ordinary share, $0.94 per ADR for Q4 2018 (interim dividend announcement)",
+   "dividend_published": "2019-01-31"
+  },
+  {
+   "published": "2020-03-12",
+   "source": "RS153",
+   "sources": [
+    "RS153",
+    "RS143",
+    "RS132",
+    "RS120",
+    "RS109",
+    "RS92"
+   ],
+   "company": "Royal Dutch Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "RDS.A",
+   "fy_label": "FY19",
+   "kind": "DURABLE",
+   "why": "'Shell is an international energy company engaged in the principal aspects of the oil and gas industry and reports its business through the segments: Integrated Gas, Upstream, Downstream, and Corporate.'; 'We are exposed to macroeconomic risks including fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. We seek to differentiate our products; however, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels, potential litigation and additional compliance obligations.' (its own FY2019 20-F); the report calls neither the business cyclical nor itself a commodity business (its one 'cyclical' is of economic growth in some regions: 'stronger than expected cyclical recoveries'), though prices move its earnings",
+   "why_theme_tail": true,
+   "theme_doc": "FY2019 20-F",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "cryptocurrency"
+   },
+   "fiscal_year_ends": {
+    "2019": "2019-12-31"
+   },
+   "eps_normalized": {
+    "2010": 6.56,
+    "2011": 9.92,
+    "2012": 8.52,
+    "2013": 5.2,
+    "2014": 4.72,
+    "2016": 1.16,
+    "2017": 3.12,
+    "2018": 5.6,
+    "2019": 3.9
+   },
+   "eps_sources": {
+    "2010": "RS92",
+    "2011": "RS109",
+    "2012": "RS120",
+    "2013": "RS132",
+    "2014": "RS143",
+    "2016": "RS153",
+    "2017": "RS153",
+    "2018": "RS153",
+    "2019": "RS153"
+   },
+   "eps_excluded": {
+    "2015": "distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)"
+   },
+   "revenue_usd_b": {
+    "2010": 368.056,
+    "2011": 470.171,
+    "2012": 467.153,
+    "2013": 451.235,
+    "2014": 421.105,
+    "2015": 264.96,
+    "2016": 233.591,
+    "2017": 305.179,
+    "2018": 388.379,
+    "2019": 344.877
+   },
+   "revenue_sources": {
+    "2010": "RS92",
+    "2011": "RS109",
+    "2012": "RS120",
+    "2013": "RS132",
+    "2014": "RS143",
+    "2015": "RS153",
+    "2016": "RS153",
+    "2017": "RS153",
+    "2018": "RS153",
+    "2019": "RS153"
+   },
+   "diluted_shares_m": {
+    "2010": 3069.65,
+    "2011": 3110.85,
+    "2012": 3133.9,
+    "2013": 3146.7,
+    "2014": 3155.8,
+    "2015": 3196.9,
+    "2016": 3945.85,
+    "2017": 4149.5,
+    "2018": 4174.35,
+    "2019": 4056.25
+   },
+   "shares_sources": {
+    "2010": "RS92",
+    "2011": "RS109",
+    "2012": "RS120",
+    "2013": "RS132",
+    "2014": "RS143",
+    "2015": "RS153",
+    "2016": "RS153",
+    "2017": "RS153",
+    "2018": "RS153",
+    "2019": "RS153"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 7.39,
+   "prev_fy_pretax_margin_note": "FY19 income before taxation $25,485M / revenue $344,877M (FY2019 20-F)",
+   "prev_fy_sales_growth": -11.2,
+   "prev_fy_production_pct": -0.0,
+   "prev_fy_production_note": "3,665 thousand boe a day available for sale vs 3,666, FY2019 20-F",
+   "tax_rate": 0.3552,
+   "tax_note": "FY19 effective rate: taxation $9,053M / income before taxation $25,485M (FY2019 20-F)",
+   "fcf_b": 19.21,
+   "fcf_label": "FY19",
+   "fcf_note": "operating cash flow $42,178M less capital expenditure $22,971M",
+   "cash_return_text": "$10,188M of share repurchases and $15,198M of dividends paid in FY19",
+   "business_line": "liquefied natural gas (Integrated Gas), oil and gas exploration and production (Upstream), refining, marketing and chemicals (Downstream)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the Class A ADS (two ordinary shares), each year from the latest annual report that gives it, all on IFRS; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs; 2015 is excluded: distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)",
+   "groups": [
+    [
+     "Integrated Gas",
+     41.322,
+     -5.6
+    ],
+    [
+     "Upstream",
+     9.965,
+     0.7
+    ],
+    [
+     "Downstream",
+     293.545,
+     -12.3
+    ]
+   ],
+   "groups_basis": "FY19 revenue from third parties by segment (FY2019 20-F; corporate not shown)",
+   "dividend_annual": 3.76,
+   "dividend_note": "$0.47 per ordinary share, $0.94 per ADR for Q4 2019 (interim dividend announcement)",
+   "dividend_published": "2020-01-30"
+  },
+  {
+   "published": "2021-03-11",
+   "source": "RS166",
+   "sources": [
+    "RS166",
+    "RS153",
+    "RS143",
+    "RS132",
+    "RS120",
+    "RS109"
+   ],
+   "company": "Royal Dutch Shell plc",
+   "exchange": "NYSE",
+   "listed_symbol": "RDS.A",
+   "fy_label": "FY20",
+   "kind": "DURABLE",
+   "why": "'Shell is an international energy company engaged in the principal aspects of the oil and gas industry and reports its business through segments.'; 'We are exposed to macroeconomic risks including fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'In the crude oil, natural gas, Oil Products and Chemicals businesses we seek to differentiate our products, but many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns and the effects of the energy transition have led and could lead to a decrease in demand and potentially affect prices for fossil fuels.' (its own FY2020 20-F); the report calls neither the business cyclical nor itself a commodity business (its one 'cyclical' is of executive pay: 'balancing cyclical performance'), though prices move its earnings",
+   "why_theme_tail": true,
+   "theme_doc": "FY2020 20-F",
+   "theme_words": {
+    "CLOUD": "cloud",
+    "ECOMMERCE": "e-commerce",
+    "STREAMING": "streaming",
+    "CRYPTO": "cryptocurrency"
+   },
+   "theme_own_words": {
+    "ECOMMERCE": [
+     "e-commerce",
+     "the forefront of retailing and customer service, which extended in more recent years to e-commerce and the digital arena",
+     "only of a director's career"
+    ]
+   },
+   "fiscal_year_ends": {
+    "2020": "2020-12-31"
+   },
+   "eps_normalized": {
+    "2011": 9.92,
+    "2012": 8.52,
+    "2013": 5.2,
+    "2014": 4.72,
+    "2016": 1.16,
+    "2017": 3.12,
+    "2018": 5.6,
+    "2019": 3.9
+   },
+   "eps_sources": {
+    "2011": "RS109",
+    "2012": "RS120",
+    "2013": "RS132",
+    "2014": "RS143",
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS166"
+   },
+   "eps_excluded": {
+    "2015": "distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis)",
+    "2020": "a loss, reported -$5.56 an ADR: the Q4 2020 release lists net charges of $24,767M in identified items against a loss of $21,680M, and gives no figure without only them (its $0.62 per ordinary share is on the current-cost-of-supplies basis)"
+   },
+   "revenue_usd_b": {
+    "2011": 470.171,
+    "2012": 467.153,
+    "2013": 451.235,
+    "2014": 421.105,
+    "2015": 264.96,
+    "2016": 233.591,
+    "2017": 305.179,
+    "2018": 388.379,
+    "2019": 344.877,
+    "2020": 180.543
+   },
+   "revenue_sources": {
+    "2011": "RS109",
+    "2012": "RS120",
+    "2013": "RS132",
+    "2014": "RS143",
+    "2015": "RS153",
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS166",
+    "2020": "RS166"
+   },
+   "diluted_shares_m": {
+    "2011": 3110.85,
+    "2012": 3133.9,
+    "2013": 3146.7,
+    "2014": 3155.8,
+    "2015": 3196.9,
+    "2016": 3945.85,
+    "2017": 4149.5,
+    "2018": 4174.35,
+    "2019": 4056.25,
+    "2020": 3897.8
+   },
+   "shares_sources": {
+    "2011": "RS109",
+    "2012": "RS120",
+    "2013": "RS132",
+    "2014": "RS143",
+    "2015": "RS153",
+    "2016": "RS166",
+    "2017": "RS166",
+    "2018": "RS166",
+    "2019": "RS166",
+    "2020": "RS166"
+   },
+   "pe_window_start": null,
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": -14.94,
+   "prev_fy_pretax_margin_note": "FY20 income before taxation -$26,967M / revenue $180,543M (FY2020 20-F)",
+   "prev_fy_sales_growth": -47.7,
+   "prev_fy_production_pct": -7.6,
+   "prev_fy_production_note": "3,386 thousand boe a day available for sale vs 3,665, FY2020 20-F",
+   "tax_rate": 0.2015,
+   "tax_note": "FY20 effective rate: taxation -$5,433M / income before taxation -$26,967M (FY2020 20-F)",
+   "fcf_b": 17.52,
+   "fcf_label": "FY20",
+   "fcf_note": "operating cash flow $34,105M less capital expenditure $16,585M",
+   "cash_return_text": "$1,702M of share repurchases and $7,424M of dividends paid in FY20",
+   "business_line": "liquefied natural gas (Integrated Gas), oil and gas exploration and production (Upstream), refining and marketing (Oil Products), chemicals (Chemicals)",
+   "normalization": "diluted EPS from continuing operations before accounting changes, on the Class A ADS (two ordinary shares), each year from the latest annual report that gives it, all on IFRS; current-cost-of-supplies figures are not used: they leave out the effect of price changes on inventory, which recurs; 2015 is excluded: distorted, reported $0.60 an ADR: the Q4 2015 release lists net charges of $6,834M in identified items against $1,939M of income, and gives no figure without only them (its $1.69 per ordinary share is on the current-cost-of-supplies basis); 2020 is excluded: a loss, reported -$5.56 an ADR: the Q4 2020 release lists net charges of $24,767M in identified items against a loss of $21,680M, and gives no figure without only them (its $0.62 per ordinary share is on the current-cost-of-supplies basis)",
+   "groups": [
+    [
+     "Integrated Gas",
+     33.287,
+     -19.4
+    ],
+    [
+     "Upstream",
+     6.767,
+     -28.6
+    ],
+    [
+     "Oil Products",
+     128.717,
+     -54.1
+    ],
+    [
+     "Chemicals",
+     11.721,
+     -13.6
+    ]
+   ],
+   "groups_basis": "FY20 revenue from third parties by segment (FY2020 20-F; corporate not shown)",
+   "dividend_annual": 1.332,
+   "dividend_note": "$0.1665 per ordinary share, $0.333 per ADR for Q4 2020 (interim dividend announcement)",
+   "dividend_published": "2021-02-04"
   }
  ],
  "prints": [
@@ -4280,6 +5233,762 @@
    "product_sales_pct": -1.4,
    "chemical_sales_pct": -0.9,
    "production_own_words": true
+  },
+  {
+   "quarter": "Q4 2017",
+   "fy": 2017,
+   "q": 4,
+   "published": "2018-02-01",
+   "source": "RS130",
+   "release": "February 1",
+   "release_time": "6-K accepted 2018-02-01 10:52 ET, during the session",
+   "period_end": "2017-12-31",
+   "raw": {
+    "rev_m": 85422.0,
+    "rev_prior_m": 64767.0,
+    "pretax_m": 6552.0,
+    "pretax_prior_m": 3428.0,
+    "oe_kbd": 3756.0,
+    "oe_prior_kbd": 3905.0,
+    "pps_kbd": 6861.0,
+    "pps_prior_kbd": 6464.0,
+    "chem_kt": 4688.0,
+    "chem_prior_kt": 4414.0
+   },
+   "sales_note": "revenue $85,422M vs $64,767M",
+   "pretax_margin_note": "income before taxation $6,552M vs $3,428M",
+   "production_note": "3,756 thousand boe a day available for sale against 3,905 a year earlier",
+   "production_own_words": true,
+   "eps_q": 0.92,
+   "eps_q_prior": 0.38,
+   "eps_note": "diluted EPS $0.46 vs $0.19 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.37 vs $0.13 (basic), and identified items of -$1,221M in it",
+   "diluted_shares_m": 4177.25,
+   "cash_b": 20.312,
+   "cash_note": "cash and cash equivalents $20,312M",
+   "capex_note": "$6,778M vs $6,913M",
+   "next_print": "Q1 2018 results (scheduled for April 26, 2018)",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $3.9 billion, of which $1.6 billion were settled by issuing 52.7 million A shares under the Scrip Dividend Programme.'",
+   "outlook_quote": "Compared with the first quarter 2017, Upstream earnings are expected to be negatively impacted by a reduction of some 270 thousand boe/d associated with completed divestments, and positively impacted by some 40 thousand boe/d associated with lower maintenance activities.",
+   "sales_b": 85.422,
+   "sales_pct": 31.9,
+   "pretax_margin": 7.67,
+   "pretax_margin_bp": 237.7,
+   "production_pct": -3.8,
+   "product_sales_pct": 6.1,
+   "chemical_sales_pct": 6.2,
+   "fy_actual": {
+    "fy": 2017,
+    "fy_label": "FY17",
+    "eps_normalized": 3.12,
+    "revenue_usd_b": 305.179,
+    "diluted_shares_m": 4149.5,
+    "normalization_note": "FY17 $3.12, twice the Q4 2017 release's diluted $1.56 per ordinary share",
+    "pretax_margin": 5.94,
+    "pretax_margin_note": "FY17 income before taxation $18,130M / revenue $305,179M (Q4 2017 release)",
+    "sales_growth": 30.6,
+    "production_pct": -0.1,
+    "production_note": "3,664 thousand boe a day vs 3,668, Q4 2017 release",
+    "tax_rate": 0.259,
+    "tax_note": "FY17 effective rate: taxation $4,695M / income before taxation $18,130M"
+   }
+  },
+  {
+   "quarter": "Q1 2018",
+   "fy": 2018,
+   "q": 1,
+   "published": "2018-04-26",
+   "source": "RS134",
+   "release": "April 26",
+   "release_time": "6-K accepted 2018-04-26 09:43 ET, during the session",
+   "period_end": "2018-03-31",
+   "raw": {
+    "rev_m": 89235.0,
+    "rev_prior_m": 71796.0,
+    "pretax_m": 8367.0,
+    "pretax_prior_m": 3370.0,
+    "oe_kbd": 3839.0,
+    "oe_prior_kbd": 3752.0,
+    "pps_kbd": 6785.0,
+    "pps_prior_kbd": 6508.0,
+    "chem_kt": 4514.0,
+    "chem_prior_kt": 4546.0
+   },
+   "sales_note": "revenue $89,235M vs $71,796M",
+   "pretax_margin_note": "income before taxation $8,367M vs $3,370M",
+   "production_note": "3,839 thousand boe a day available for sale against 3,752 a year earlier",
+   "production_own_words": true,
+   "eps_q": 1.4,
+   "eps_q_prior": 0.86,
+   "eps_note": "diluted EPS $0.70 vs $0.43 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.69 vs $0.41 (basic), and identified items of +$381M in it",
+   "diluted_shares_m": 4188.6,
+   "cash_b": 21.927,
+   "cash_note": "cash and cash equivalents $21,927M",
+   "capex_note": "$5,183M vs $4,720M",
+   "next_print": "Q2 2018 results",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $4.0 billion.'",
+   "outlook_quote": "Compared with the second quarter 2017, Upstream production is expected to be 230 to 260 thousand boe/d lower.",
+   "sales_b": 89.235,
+   "sales_pct": 24.3,
+   "pretax_margin": 9.38,
+   "pretax_margin_bp": 468.3,
+   "production_pct": 2.3,
+   "product_sales_pct": 4.3,
+   "chemical_sales_pct": -0.7
+  },
+  {
+   "quarter": "Q2 2018",
+   "fy": 2018,
+   "q": 2,
+   "published": "2018-07-26",
+   "source": "RS137",
+   "release": "July 26",
+   "release_time": "6-K accepted 2018-07-26 09:44 ET, during the session",
+   "period_end": "2018-06-30",
+   "raw": {
+    "rev_m": 96765.0,
+    "rev_prior_m": 72131.0,
+    "pretax_m": 9610.0,
+    "pretax_prior_m": 2546.0,
+    "oe_kbd": 3442.0,
+    "oe_prior_kbd": 3495.0,
+    "pps_kbd": 6745.0,
+    "pps_prior_kbd": 6467.0,
+    "chem_kt": 4875.0,
+    "chem_prior_kt": 4465.0
+   },
+   "sales_note": "revenue $96,765M vs $72,131M",
+   "pretax_margin_note": "income before taxation $9,610M vs $2,546M",
+   "production_note": "3,442 thousand boe a day available for sale against 3,495 a year earlier",
+   "production_own_words": true,
+   "eps_q": 1.44,
+   "eps_q_prior": 0.38,
+   "eps_note": "diluted EPS $0.72 vs $0.19 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.63 vs $0.23 (basic), and identified items of +$535M in it",
+   "diluted_shares_m": 4188.0,
+   "cash_b": 19.468,
+   "cash_note": "cash and cash equivalents $19,468M",
+   "capex_note": "$5,771M vs $6,766M",
+   "next_print": "Q3 2018 results",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $3.9 billion.'",
+   "outlook_quote": "Compared with the third quarter 2017, Upstream production is expected to be 210 – 240 thousand boe/d lower, mainly due to divestments, field decline and higher maintenance, partly offset by volumes from new fields.",
+   "sales_b": 96.765,
+   "sales_pct": 34.2,
+   "pretax_margin": 9.93,
+   "pretax_margin_bp": 640.2,
+   "production_pct": -1.5,
+   "product_sales_pct": 4.3,
+   "chemical_sales_pct": 9.2
+  },
+  {
+   "quarter": "Q3 2018",
+   "fy": 2018,
+   "q": 3,
+   "published": "2018-11-01",
+   "source": "RS140",
+   "release": "November 1",
+   "release_time": "6-K accepted 2018-11-01 14:29 ET, during the session",
+   "period_end": "2018-09-30",
+   "raw": {
+    "rev_m": 100151.0,
+    "rev_prior_m": 75830.0,
+    "pretax_m": 9737.0,
+    "pretax_prior_m": 5662.0,
+    "oe_kbd": 3596.0,
+    "oe_prior_kbd": 3657.0,
+    "pps_kbd": 6697.0,
+    "pps_prior_kbd": 6557.0,
+    "chem_kt": 4145.0,
+    "chem_prior_kt": 4540.0
+   },
+   "sales_note": "revenue $100,151M vs $75,830M",
+   "pretax_margin_note": "income before taxation $9,737M vs $5,662M",
+   "production_note": "3,596 thousand boe a day available for sale against 3,657 a year earlier",
+   "production_own_words": true,
+   "eps_q": 1.4,
+   "eps_q_prior": 0.98,
+   "eps_note": "diluted EPS $0.70 vs $0.49 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.67 vs $0.45 (basic), and identified items of -$54M in it",
+   "diluted_shares_m": 4176.55,
+   "cash_b": 19.112,
+   "cash_note": "cash and cash equivalents $19,112M",
+   "capex_note": "$5,830M vs $5,742M",
+   "next_print": "Q4 2018 results (scheduled for January 31, 2019)",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $3.9 billion.' 'In October, the first tranche of the share buyback programme was completed, with almost 61 million A ordinary shares bought back for cancellation for an aggregate consideration of $2.0 billion.'",
+   "outlook_quote": "Compared with the fourth quarter 2017, Upstream production is expected to be 80 – 120 thousand boe/d higher, mainly due to lower maintenance activity and growth from new fields more than offsetting the impacts of field decline and divestments.",
+   "sales_b": 100.151,
+   "sales_pct": 32.1,
+   "pretax_margin": 9.72,
+   "pretax_margin_bp": 225.6,
+   "production_pct": -1.7,
+   "product_sales_pct": 2.1,
+   "chemical_sales_pct": -8.7
+  },
+  {
+   "quarter": "Q4 2018",
+   "fy": 2018,
+   "q": 4,
+   "published": "2019-01-31",
+   "source": "RS142",
+   "release": "January 31",
+   "release_time": "6-K accepted 2019-01-31 10:53 ET, during the session",
+   "period_end": "2018-12-31",
+   "raw": {
+    "rev_m": 102228.0,
+    "rev_prior_m": 85422.0,
+    "pretax_m": 7907.0,
+    "pretax_prior_m": 6552.0,
+    "oe_kbd": 3788.0,
+    "oe_prior_kbd": 3756.0,
+    "pps_kbd": 6906.0,
+    "pps_prior_kbd": 6861.0,
+    "chem_kt": 4110.0,
+    "chem_prior_kt": 4688.0
+   },
+   "sales_note": "revenue $102,228M vs $85,422M",
+   "pretax_margin_note": "income before taxation $7,907M vs $6,552M",
+   "production_note": "3,788 thousand boe a day available for sale against 3,756 a year earlier",
+   "production_own_words": true,
+   "eps_q": 1.34,
+   "eps_q_prior": 0.92,
+   "eps_note": "diluted EPS $0.67 vs $0.46 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.89 vs $0.37 (basic), and identified items of +$1,646M in it",
+   "diluted_shares_m": 4144.7,
+   "cash_b": 26.741,
+   "cash_note": "cash and cash equivalents $26,741M",
+   "capex_note": "$7,995M vs $6,778M",
+   "next_print": "Q1 2019 results (scheduled for May 2, 2019)",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $3.9 billion.' 'In January 2019, the second tranche of the share buyback programme was completed, with 83.5 million A ordinary shares bought back for cancellation for an aggregate consideration of $2.5 billion.'",
+   "outlook_quote": "Compared with the first quarter 2018, Upstream production is expected to be 10 – 50 thousand boe/d lower, mainly due to divestments and field decline, partly offset by ramp-ups of existing fields.",
+   "sales_b": 102.228,
+   "sales_pct": 19.7,
+   "pretax_margin": 7.73,
+   "pretax_margin_bp": 6.5,
+   "production_pct": 0.9,
+   "product_sales_pct": 0.7,
+   "chemical_sales_pct": -12.3,
+   "fy_actual": {
+    "fy": 2018,
+    "fy_label": "FY18",
+    "eps_normalized": 5.6,
+    "revenue_usd_b": 388.379,
+    "diluted_shares_m": 4174.35,
+    "normalization_note": "FY18 $5.60, twice the Q4 2018 release's diluted $2.80 per ordinary share",
+    "pretax_margin": 9.17,
+    "pretax_margin_note": "FY18 income before taxation $35,621M / revenue $388,379M (Q4 2018 release)",
+    "sales_growth": 27.3,
+    "production_pct": 0.1,
+    "production_note": "3,666 thousand boe a day vs 3,664, Q4 2018 release",
+    "tax_rate": 0.3289,
+    "tax_note": "FY18 effective rate: taxation $11,715M / income before taxation $35,621M"
+   }
+  },
+  {
+   "quarter": "Q1 2019",
+   "fy": 2019,
+   "q": 1,
+   "published": "2019-05-02",
+   "source": "RS145",
+   "release": "May 2",
+   "release_time": "6-K accepted 2019-05-02 10:40 ET, during the session",
+   "period_end": "2019-03-31",
+   "raw": {
+    "rev_m": 83735.0,
+    "rev_prior_m": 89235.0,
+    "pretax_m": 9406.0,
+    "pretax_prior_m": 8367.0,
+    "oe_kbd": 3752.0,
+    "oe_prior_kbd": 3839.0,
+    "pps_kbd": 6467.0,
+    "pps_prior_kbd": 6785.0,
+    "chem_kt": 4137.0,
+    "chem_prior_kt": 4514.0
+   },
+   "sales_note": "revenue $83,735M vs $89,235M",
+   "pretax_margin_note": "income before taxation $9,406M vs $8,367M",
+   "production_note": "3,752 thousand boe a day available for sale against 3,839 a year earlier",
+   "production_own_words": true,
+   "eps_q": 1.46,
+   "eps_q_prior": 1.4,
+   "eps_note": "diluted EPS $0.73 vs $0.70 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.65 vs $0.69 (basic), and identified items of -$8M in it",
+   "diluted_shares_m": 4105.35,
+   "cash_b": 21.47,
+   "cash_note": "cash and cash equivalents $21,470M",
+   "capex_note": "$6,685M vs $5,532M",
+   "next_print": "Q2 2019 results",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $3.9 billion.' 'In aggregate, since the launch of the share buyback programme, 215.7 million A ordinary shares were bought back for cancellation for a consideration of $6.75 billion.'",
+   "outlook_quote": "Compared with the second quarter 2018, Upstream production is expected to be higher by some 150 – 200 thousand boe/d, mainly due to new field ramp-ups and lower maintenance activities.",
+   "sales_b": 83.735,
+   "sales_pct": -6.2,
+   "pretax_margin": 11.23,
+   "pretax_margin_bp": 185.7,
+   "production_pct": -2.3,
+   "product_sales_pct": -4.7,
+   "chemical_sales_pct": -8.4
+  },
+  {
+   "quarter": "Q2 2019",
+   "fy": 2019,
+   "q": 2,
+   "published": "2019-08-05",
+   "source": "RS148",
+   "release": "August 5",
+   "release_time": "6-K accepted 2019-08-02 16:35 ET, after the close",
+   "period_end": "2019-06-30",
+   "raw": {
+    "rev_m": 90544.0,
+    "rev_prior_m": 96765.0,
+    "pretax_m": 4917.0,
+    "pretax_prior_m": 9610.0,
+    "oe_kbd": 3583.0,
+    "oe_prior_kbd": 3442.0,
+    "pps_kbd": 6608.0,
+    "pps_prior_kbd": 6745.0,
+    "chem_kt": 3787.0,
+    "chem_prior_kt": 4875.0
+   },
+   "sales_note": "revenue $90,544M vs $96,765M",
+   "pretax_margin_note": "income before taxation $4,917M vs $9,610M",
+   "production_note": "3,583 thousand boe a day available for sale against 3,442 a year earlier",
+   "production_own_words": true,
+   "eps_q": 0.74,
+   "eps_q_prior": 1.44,
+   "eps_note": "diluted EPS $0.37 vs $0.72 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.37 vs $0.63 (basic), and identified items of -$437M in it",
+   "diluted_shares_m": 4076.85,
+   "cash_b": 18.47,
+   "cash_note": "cash and cash equivalents $18,470M",
+   "capex_note": "$6,341M vs $5,750M",
+   "next_print": "Q3 2019 results",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $3.8 billion.' 'In aggregate, since the launch of the share buyback programme, almost 294 million A ordinary shares have been bought back for cancellation for a consideration of $9.25 billion'",
+   "outlook_quote": "Compared with the third quarter 2018, Upstream production is expected to be higher by some 50 – 100 thousand boe/d, mainly due to field ramp-ups and the transfer of the Salym asset from the Integrated Gas segment, partly offset by field decline and divestments.",
+   "sales_b": 90.544,
+   "sales_pct": -6.4,
+   "pretax_margin": 5.43,
+   "pretax_margin_bp": -450.1,
+   "production_pct": 4.1,
+   "product_sales_pct": -2.0,
+   "chemical_sales_pct": -22.3
+  },
+  {
+   "quarter": "Q3 2019",
+   "fy": 2019,
+   "q": 3,
+   "published": "2019-10-31",
+   "source": "RS150",
+   "release": "October 31",
+   "release_time": "6-K accepted 2019-10-31 12:03 ET, during the session",
+   "period_end": "2019-09-30",
+   "raw": {
+    "rev_m": 86592.0,
+    "rev_prior_m": 100151.0,
+    "pretax_m": 8372.0,
+    "pretax_prior_m": 9737.0,
+    "oe_kbd": 3563.0,
+    "oe_prior_kbd": 3596.0,
+    "pps_kbd": 6731.0,
+    "pps_prior_kbd": 6697.0,
+    "chem_kt": 3845.0,
+    "chem_prior_kt": 4145.0
+   },
+   "sales_note": "revenue $86,592M vs $100,151M",
+   "pretax_margin_note": "income before taxation $8,372M vs $9,737M",
+   "production_note": "3,563 thousand boe a day available for sale against 3,596 a year earlier",
+   "production_own_words": true,
+   "eps_q": 1.46,
+   "eps_q_prior": 1.4,
+   "eps_note": "diluted EPS $0.73 vs $0.70 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.76 vs $0.67 (basic), and identified items of +$1,313M in it",
+   "diluted_shares_m": 4033.8,
+   "cash_b": 15.417,
+   "cash_note": "cash and cash equivalents $15,417M",
+   "capex_note": "$7,759M vs $5,717M",
+   "next_print": "Q4 2019 results (scheduled for January 30, 2020)",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $3.8 billion.' 'Since the launch of the programme, Shell has bought back $12 billion in shares for cancellation.'",
+   "outlook_quote": "Upstream production is expected to be 2,650 – 2,800 thousand boe/d.",
+   "sales_b": 86.592,
+   "sales_pct": -13.5,
+   "pretax_margin": 9.67,
+   "pretax_margin_bp": -5.4,
+   "production_pct": -0.9,
+   "product_sales_pct": 0.5,
+   "chemical_sales_pct": -7.2
+  },
+  {
+   "quarter": "Q4 2019",
+   "fy": 2019,
+   "q": 4,
+   "published": "2020-01-30",
+   "source": "RS152",
+   "release": "January 30",
+   "release_time": "6-K accepted 2020-01-30 08:27 ET, before the open",
+   "period_end": "2019-12-31",
+   "raw": {
+    "rev_m": 84006.0,
+    "rev_prior_m": 102228.0,
+    "pretax_m": 2791.0,
+    "pretax_prior_m": 7907.0,
+    "oe_kbd": 3763.0,
+    "oe_prior_kbd": 3788.0,
+    "pps_kbd": 6435.0,
+    "pps_prior_kbd": 6906.0,
+    "chem_kt": 3454.0,
+    "chem_prior_kt": 4110.0
+   },
+   "sales_note": "revenue $84,006M vs $102,228M",
+   "pretax_margin_note": "income before taxation $2,791M vs $7,907M",
+   "production_note": "3,763 thousand boe a day available for sale against 3,788 a year earlier",
+   "production_own_words": true,
+   "eps_q": 0.24,
+   "eps_q_prior": 1.34,
+   "eps_note": "diluted EPS $0.12 vs $0.67 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.11 vs $0.89 (basic), and identified items of -$2,060M in it",
+   "diluted_shares_m": 3981.25,
+   "cash_b": 18.054,
+   "cash_note": "cash and cash equivalents $18,054M",
+   "capex_note": "$8,003M vs $7,879M",
+   "next_print": "Q1 2020 results (scheduled for April 30, 2020)",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $3.7 billion.' 'Since the launch of the programme, Shell has bought back almost $15 billion in shares for cancellation.'",
+   "outlook_quote": "Upstream production is expected to be 2,625 - 2,775 thousand boe/d.",
+   "sales_b": 84.006,
+   "sales_pct": -17.8,
+   "pretax_margin": 3.32,
+   "pretax_margin_bp": -441.2,
+   "production_pct": -0.7,
+   "product_sales_pct": -6.8,
+   "chemical_sales_pct": -16.0,
+   "fy_actual": {
+    "fy": 2019,
+    "fy_label": "FY19",
+    "eps_normalized": 3.9,
+    "revenue_usd_b": 344.877,
+    "diluted_shares_m": 4056.25,
+    "normalization_note": "FY19 $3.90, twice the Q4 2019 release's diluted $1.95 per ordinary share",
+    "pretax_margin": 7.39,
+    "pretax_margin_note": "FY19 income before taxation $25,486M / revenue $344,877M (Q4 2019 release)",
+    "sales_growth": -11.2,
+    "production_pct": -0.0,
+    "production_note": "3,665 thousand boe a day vs 3,666, Q4 2019 release",
+    "tax_rate": 0.3552,
+    "tax_note": "FY19 effective rate: taxation $9,053M / income before taxation $25,486M"
+   }
+  },
+  {
+   "quarter": "Q1 2020",
+   "fy": 2020,
+   "q": 1,
+   "published": "2020-04-30",
+   "source": "RS156",
+   "release": "April 30",
+   "release_time": "6-K accepted 2020-04-30 06:49 ET, before the open",
+   "period_end": "2020-03-31",
+   "raw": {
+    "rev_m": 60029.0,
+    "rev_prior_m": 83735.0,
+    "pretax_m": 623.0,
+    "pretax_prior_m": 9406.0,
+    "oe_kbd": 3719.0,
+    "oe_prior_kbd": 3752.0,
+    "pps_kbd": 5278.0,
+    "pps_prior_kbd": 6467.0,
+    "chem_kt": 3871.0,
+    "chem_prior_kt": 4137.0
+   },
+   "sales_note": "revenue $60,029M vs $83,735M; additional trading contracts are reported net from 2020-01-01 and the year-ago figure is not restated: 'The effect on revenue for the first quarter 2020 is a reduction of $16,313 million'; of oil products: 'Sales volumes would be 5,937 thousand b/d in the first quarter 2020 on a comparable basis with 2019.'",
+   "pretax_margin_note": "income before taxation $623M vs $9,406M",
+   "production_note": "3,719 thousand boe a day available for sale against 3,752 a year earlier",
+   "production_own_words": true,
+   "eps_q": 0.0,
+   "eps_q_prior": 1.46,
+   "eps_note": "diluted EPS $0.00 vs $0.73 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis $0.35 vs $0.65 (basic), and identified items of -$104M in it",
+   "diluted_shares_m": 3909.9,
+   "cash_b": 21.811,
+   "cash_note": "cash and cash equivalents $21,811M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$4,970M vs $5,601M",
+   "next_print": "Q2 2020 results",
+   "cash_return_text": "'Total dividends distributed to shareholders in the quarter were $3.5 billion.' 'Since the launch of the programme, Shell has bought back almost $16 billion in shares for cancellation.'",
+   "outlook_quote": "Upstream production is expected to be approximately 1,750 - 2,250 thousand boe/d.",
+   "sales_b": 60.029,
+   "sales_pct": -28.3,
+   "pretax_margin": 1.04,
+   "pretax_margin_bp": -1019.5,
+   "production_pct": -0.9,
+   "product_sales_pct": -18.4,
+   "chemical_sales_pct": -6.4
+  },
+  {
+   "quarter": "Q2 2020",
+   "fy": 2020,
+   "q": 2,
+   "published": "2020-07-30",
+   "source": "RS158",
+   "release": "July 30",
+   "release_time": "6-K accepted 2020-07-30 06:22 ET, before the open",
+   "period_end": "2020-06-30",
+   "raw": {
+    "rev_m": 32504.0,
+    "rev_prior_m": 90544.0,
+    "pretax_m": -23907.0,
+    "pretax_prior_m": 4917.0,
+    "oe_kbd": 3379.0,
+    "oe_prior_kbd": 3583.0,
+    "pps_kbd": 4041.0,
+    "pps_prior_kbd": 6608.0,
+    "chem_kt": 3623.0,
+    "chem_prior_kt": 3787.0
+   },
+   "sales_note": "revenue $32,504M vs $90,544M; additional trading contracts are reported net from 2020-01-01 and the year-ago figure is not restated: 'The effect on revenue for the second quarter 2020 is a reduction of $8,028 million'; of oil products: 'Sales volumes would be 4,742 thousand b/d in the second quarter 2020 on a comparable basis with 2019.'",
+   "pretax_margin_note": "income before taxation -$23,907M vs $4,917M",
+   "production_note": "3,379 thousand boe a day available for sale against 3,583 a year earlier",
+   "production_own_words": true,
+   "eps_q": -4.66,
+   "eps_q_prior": 0.74,
+   "eps_note": "diluted EPS -$2.33 vs $0.37 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis and without identified items $638M vs $3,462M (Adjusted Earnings); identified items of -$19,015M",
+   "diluted_shares_m": 3894.9,
+   "cash_b": 27.939,
+   "cash_note": "cash and cash equivalents $27,939M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$3,617M vs $5,337M",
+   "next_print": "Q3 2020 results",
+   "cash_return_text": "'Total dividends distributed to Royal Dutch Shell plc shareholders in the quarter were $1.2 billion.'",
+   "outlook_quote": "Upstream production is expected to be approximately 2,100 - 2,400 thousand boe/d.",
+   "sales_b": 32.504,
+   "sales_pct": -64.1,
+   "pretax_margin": -73.55,
+   "pretax_margin_bp": -7898.1,
+   "production_pct": -5.7,
+   "product_sales_pct": -38.8,
+   "chemical_sales_pct": -4.3
+  },
+  {
+   "quarter": "Q3 2020",
+   "fy": 2020,
+   "q": 3,
+   "published": "2020-10-29",
+   "source": "RS160",
+   "release": "October 29",
+   "release_time": "6-K accepted 2020-10-29 06:09 ET, before the open",
+   "period_end": "2020-09-30",
+   "raw": {
+    "rev_m": 44021.0,
+    "rev_prior_m": 86592.0,
+    "pretax_m": 442.0,
+    "pretax_prior_m": 8372.0,
+    "oe_kbd": 3081.0,
+    "oe_prior_kbd": 3563.0,
+    "pps_kbd": 4740.0,
+    "pps_prior_kbd": 6731.0,
+    "chem_kt": 3823.0,
+    "chem_prior_kt": 3845.0
+   },
+   "sales_note": "revenue $44,021M vs $86,592M; additional trading contracts are reported net from 2020-01-01 and the year-ago figure is not restated: 'The effect on revenue for the third quarter 2020 is a reduction of $11,478 million'; of oil products: 'Sales volumes would be 5,413 thousand b/d in the third quarter 2020 on a comparable basis with 2019.'",
+   "pretax_margin_note": "income before taxation $442M vs $8,372M",
+   "production_note": "3,081 thousand boe a day available for sale against 3,563 a year earlier",
+   "production_own_words": true,
+   "eps_q": 0.12,
+   "eps_q_prior": 1.46,
+   "eps_note": "diluted EPS $0.06 vs $0.73 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis and without identified items $955M vs $4,767M (Adjusted Earnings); identified items of -$778M",
+   "diluted_shares_m": 3911.8,
+   "cash_b": 35.714,
+   "cash_note": "cash and cash equivalents $35,714M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$3,737M vs $6,098M",
+   "next_print": "Q4 2020 results (scheduled for February 4, 2021)",
+   "cash_return_text": "'Total dividends distributed to Royal Dutch Shell plc shareholders in the quarter were $1.2 billion.'",
+   "outlook_quote": "Upstream production is expected to be approximately 2,300 - 2,500 thousand boe/d.",
+   "sales_b": 44.021,
+   "sales_pct": -49.2,
+   "pretax_margin": 1.0,
+   "pretax_margin_bp": -866.4,
+   "production_pct": -13.5,
+   "product_sales_pct": -29.6,
+   "chemical_sales_pct": -0.6
+  },
+  {
+   "quarter": "Q4 2020",
+   "fy": 2020,
+   "q": 4,
+   "published": "2021-02-04",
+   "source": "RS165",
+   "release": "February 4",
+   "release_time": "6-K accepted 2021-02-04 07:49 ET, before the open",
+   "period_end": "2020-12-31",
+   "raw": {
+    "rev_m": 43989.0,
+    "rev_prior_m": 84006.0,
+    "pretax_m": -4124.0,
+    "pretax_prior_m": 2791.0,
+    "oe_kbd": 3371.0,
+    "oe_prior_kbd": 3763.0,
+    "pps_kbd": 4781.0,
+    "pps_prior_kbd": 6435.0,
+    "chem_kt": 3718.0,
+    "chem_prior_kt": 3454.0
+   },
+   "sales_note": "revenue $43,989M vs $84,006M; additional trading contracts are reported net from 2020-01-01 and the year-ago figure is not restated: 'The effect on revenue for the fourth quarter 2020 is a reduction of $10,469 million'; of oil products: 'Sales volumes would be 5,256 thousand b/d in the fourth quarter 2020 on a comparable basis with 2019.'",
+   "pretax_margin_note": "income before taxation -$4,124M vs $2,791M",
+   "production_note": "3,371 thousand boe a day available for sale against 3,763 a year earlier",
+   "production_own_words": true,
+   "eps_q": -1.04,
+   "eps_q_prior": 0.24,
+   "eps_note": "diluted EPS -$0.52 vs $0.12 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis and without identified items $0.05 vs $0.37 (Adjusted Earnings, basic); identified items of -$4,871M",
+   "diluted_shares_m": 3892.2,
+   "cash_b": 31.83,
+   "cash_note": "cash and cash equivalents $31,830M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$5,503M vs $6,883M",
+   "next_print": "Q1 2021 results (scheduled for April 29, 2021)",
+   "cash_return_text": "'Total dividends distributed to Royal Dutch Shell plc shareholders in the quarter were $1.3 billion.'",
+   "outlook_quote": "Upstream production is expected to be approximately 2,400 - 2,600 thousand boe/d.",
+   "sales_b": 43.989,
+   "sales_pct": -47.6,
+   "pretax_margin": -9.38,
+   "pretax_margin_bp": -1269.7,
+   "production_pct": -10.4,
+   "product_sales_pct": -25.7,
+   "chemical_sales_pct": 7.6,
+   "fy_actual": {
+    "fy": 2020,
+    "fy_label": "FY20",
+    "eps_normalized": null,
+    "revenue_usd_b": 180.543,
+    "diluted_shares_m": 3897.8,
+    "normalization_note": "FY20 is excluded",
+    "pretax_margin": -14.94,
+    "pretax_margin_note": "FY20 income before taxation -$26,966M / revenue $180,543M (Q4 2020 release)",
+    "sales_growth": -47.7,
+    "production_pct": -7.6,
+    "production_note": "3,386 thousand boe a day vs 3,665, Q4 2020 release",
+    "tax_rate": 0.2015,
+    "tax_note": "FY20 effective rate: taxation -$5,433M / income before taxation -$26,966M",
+    "excluded_note": "a loss, reported -$5.56 an ADR: the Q4 2020 release lists net charges of $24,767M in identified items against a loss of $21,680M, and gives no figure without only them (its $0.62 per ordinary share is on the current-cost-of-supplies basis)"
+   }
+  },
+  {
+   "quarter": "Q1 2021",
+   "fy": 2021,
+   "q": 1,
+   "published": "2021-04-29",
+   "source": "RS168",
+   "release": "April 29",
+   "release_time": "6-K accepted 2021-04-29 06:06 ET, before the open",
+   "period_end": "2021-03-31",
+   "raw": {
+    "rev_m": 55665.0,
+    "rev_prior_m": 60029.0,
+    "pretax_m": 8237.0,
+    "pretax_prior_m": 623.0,
+    "oe_kbd": 3489.0,
+    "oe_prior_kbd": 3719.0,
+    "pps_kbd": 4164.0,
+    "pps_prior_kbd": 5278.0,
+    "chem_kt": 3583.0,
+    "chem_prior_kt": 3871.0
+   },
+   "sales_note": "revenue $55,665M vs $60,029M",
+   "pretax_margin_note": "income before taxation $8,237M vs $623M",
+   "production_note": "3,489 thousand boe a day available for sale against 3,719 a year earlier",
+   "production_own_words": true,
+   "eps_q": 1.44,
+   "eps_q_prior": 0.0,
+   "eps_note": "diluted EPS $0.72 vs $0.00 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis and without identified items $0.42 vs $0.37 (Adjusted Earnings, basic); identified items of +$1,112M",
+   "diluted_shares_m": 3916.15,
+   "cash_b": 30.985,
+   "cash_note": "cash and cash equivalents $30,985M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$3,974M vs $4,970M",
+   "next_print": "Q2 2021 results",
+   "cash_return_text": "'Cash dividends paid to Royal Dutch Shell plc shareholders were $1.3 billion in the first quarter 2021 compared with $3.5 billion in the first quarter 2020.'",
+   "outlook_quote": "Upstream production is expected to be approximately 2,150 - 2,350 thousand boe/d, reflecting lower seasonal gas demand and divestment impacts.",
+   "sales_b": 55.665,
+   "sales_pct": -7.3,
+   "pretax_margin": 14.8,
+   "pretax_margin_bp": 1376.0,
+   "production_pct": -6.2,
+   "product_sales_pct": -21.1,
+   "chemical_sales_pct": -7.4
+  },
+  {
+   "quarter": "Q2 2021",
+   "fy": 2021,
+   "q": 2,
+   "published": "2021-07-29",
+   "source": "RS170",
+   "release": "July 29",
+   "release_time": "6-K accepted 2021-07-29 06:19 ET, before the open",
+   "period_end": "2021-06-30",
+   "raw": {
+    "rev_m": 60515.0,
+    "rev_prior_m": 32504.0,
+    "pretax_m": 4130.0,
+    "pretax_prior_m": -23907.0,
+    "oe_kbd": 3254.0,
+    "oe_prior_kbd": 3379.0,
+    "pps_kbd": 4552.0,
+    "pps_prior_kbd": 4041.0,
+    "chem_kt": 3609.0,
+    "chem_prior_kt": 3623.0
+   },
+   "sales_note": "revenue $60,515M vs $32,504M",
+   "pretax_margin_note": "income before taxation $4,130M vs -$23,907M",
+   "production_note": "3,254 thousand boe a day available for sale against 3,379 a year earlier",
+   "production_own_words": true,
+   "eps_q": 0.88,
+   "eps_q_prior": -4.66,
+   "eps_note": "diluted EPS $0.44 vs -$2.33 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis and without identified items $0.71 vs $0.08 (Adjusted Earnings, basic); identified items of -$2,899M",
+   "diluted_shares_m": 3917.95,
+   "cash_b": 34.104,
+   "cash_note": "cash and cash equivalents $34,104M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$4,383M vs $3,617M",
+   "next_print": "Q3 2021 results",
+   "cash_return_text": "'Cash dividends paid to Royal Dutch Shell plc shareholders were $1.3 billion in the second quarter 2021 compared with $1.4 billion in the second quarter 2020.' 'Share buybacks of $2 billion launched today which is targeted to be completed by the end of 2021.'",
+   "outlook_quote": "Upstream production is expected to be approximately 2,100 - 2,250 thousand boe/d.",
+   "sales_b": 60.515,
+   "sales_pct": 86.2,
+   "pretax_margin": 6.82,
+   "pretax_margin_bp": 8037.6,
+   "production_pct": -3.7,
+   "product_sales_pct": 12.6,
+   "chemical_sales_pct": -0.4
+  },
+  {
+   "quarter": "Q3 2021",
+   "fy": 2021,
+   "q": 3,
+   "published": "2021-10-28",
+   "source": "RS174",
+   "release": "October 28",
+   "release_time": "6-K accepted 2021-10-28 06:09 ET, before the open",
+   "period_end": "2021-09-30",
+   "raw": {
+    "rev_m": 60044.0,
+    "rev_prior_m": 44021.0,
+    "pretax_m": 1193.0,
+    "pretax_prior_m": 442.0,
+    "oe_kbd": 3068.0,
+    "oe_prior_kbd": 3081.0,
+    "pps_kbd": 4665.0,
+    "pps_prior_kbd": 4740.0,
+    "chem_kt": 3549.0,
+    "chem_prior_kt": 3823.0
+   },
+   "sales_note": "revenue $60,044M vs $44,021M",
+   "pretax_margin_note": "income before taxation $1,193M vs $442M",
+   "production_note": "3,068 thousand boe a day available for sale against 3,081 a year earlier",
+   "production_own_words": true,
+   "eps_q": -0.12,
+   "eps_q_prior": 0.12,
+   "eps_note": "diluted EPS -$0.06 vs $0.06 per ordinary share, two to one ADR; shown only: on the company's current-cost-of-supplies basis and without identified items $0.53 vs $0.12 (Adjusted Earnings, basic); identified items of -$5,118M",
+   "diluted_shares_m": 3886.65,
+   "cash_b": 38.073,
+   "cash_note": "cash and cash equivalents $38,073M",
+   "capex_name": "Cash capital expenditure",
+   "capex_note": "$4,840M vs $3,737M",
+   "next_print": "Q4 2021 results (scheduled for February 3, 2022)",
+   "cash_return_text": "'Cash dividends paid to Royal Dutch Shell plc shareholders were $1.8 billion in the third quarter 2021 compared with $1.2 billion in the third quarter 2020.' 'During the quarter, $1.0 billion of share buybacks were completed out of a total target of $2 billion in the second half of 2021.'",
+   "outlook_quote": "Upstream production is expected to be approximately 2,100 - 2,350 thousand boe/d.",
+   "sales_b": 60.044,
+   "sales_pct": 36.4,
+   "pretax_margin": 1.99,
+   "pretax_margin_bp": 98.3,
+   "production_pct": -0.4,
+   "product_sales_pct": -1.6,
+   "chemical_sales_pct": -7.2
   }
  ],
  "guides": [
@@ -4592,6 +6301,102 @@
    "source": "RS125",
    "quarterly": 0.94,
    "note": "$0.47 per ordinary share, $0.94 per ADR for Q3 2017 (interim dividend announcement of the same day as the results)"
+  },
+  {
+   "published": "2018-02-01",
+   "source": "RS131",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q4 2017 (interim dividend announcement)"
+  },
+  {
+   "published": "2018-04-26",
+   "source": "RS133",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q1 2018 (interim dividend announcement)"
+  },
+  {
+   "published": "2018-07-26",
+   "source": "RS135",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q2 2018 (interim dividend announcement)"
+  },
+  {
+   "published": "2018-11-01",
+   "source": "RS139",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q3 2018 (interim dividend announcement)"
+  },
+  {
+   "published": "2019-01-31",
+   "source": "RS141",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q4 2018 (interim dividend announcement)"
+  },
+  {
+   "published": "2019-05-02",
+   "source": "RS144",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q1 2019 (interim dividend announcement)"
+  },
+  {
+   "published": "2019-08-01",
+   "source": "RS147",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q2 2019 (interim dividend announcement)"
+  },
+  {
+   "published": "2019-10-31",
+   "source": "RS149",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q3 2019 (interim dividend announcement)"
+  },
+  {
+   "published": "2020-01-30",
+   "source": "RS151",
+   "quarterly": 0.94,
+   "note": "$0.47 per ordinary share, $0.94 per ADR for Q4 2019 (interim dividend announcement)"
+  },
+  {
+   "published": "2020-04-30",
+   "source": "RS157",
+   "quarterly": 0.32,
+   "note": "$0.16 per ordinary share, $0.32 per ADR for Q1 2020 (interim dividend announcement)"
+  },
+  {
+   "published": "2020-07-30",
+   "source": "RS159",
+   "quarterly": 0.32,
+   "note": "$0.16 per ordinary share, $0.32 per ADR for Q2 2020 (interim dividend announcement)"
+  },
+  {
+   "published": "2020-10-29",
+   "source": "RS161",
+   "quarterly": 0.333,
+   "note": "$0.1665 per ordinary share, $0.333 per ADR for Q3 2020 (interim dividend announcement)"
+  },
+  {
+   "published": "2021-02-04",
+   "source": "RS164",
+   "quarterly": 0.333,
+   "note": "$0.1665 per ordinary share, $0.333 per ADR for Q4 2020 (interim dividend announcement)"
+  },
+  {
+   "published": "2021-04-29",
+   "source": "RS168",
+   "quarterly": 0.347,
+   "note": "$0.1735 per ordinary share, $0.347 per ADR for Q1 2021 (results release)"
+  },
+  {
+   "published": "2021-07-29",
+   "source": "RS171",
+   "quarterly": 0.48,
+   "note": "$0.24 per ordinary share, $0.48 per ADR for Q2 2021 (interim dividend announcement)"
+  },
+  {
+   "published": "2021-10-28",
+   "source": "RS175",
+   "quarterly": 0.48,
+   "note": "$0.24 per ordinary share, $0.48 per ADR for Q3 2021 (interim dividend announcement)"
   }
  ],
  "splits": [],
@@ -4632,6 +6437,85 @@
    "risk_short": "'a decrease in demand for fossil fuels'",
    "offering": "We created a New Energies business in 2016 to further explore opportunities in alternative transport fuels, such as biofuels and hydrogen, along with new ways to connect energy producers and consumers, including through increased use of digital technology.",
    "offering_short": "the New Energies business created in 2016"
+  },
+  {
+   "published": "2018-03-15",
+   "source": "RS132",
+   "doc": "FY2017 20-F",
+   "theme": "ENERGY_TRANSITION",
+   "kind": "transition_company_acknowledged",
+   "heading": "Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels, potential litigation and additional compliance obligations.",
+   "risk_quote": "We also expect that GHG regulation will focus more on suppressing demand for fossil fuels, either through taxes, fees, incentives to promote the sale of electric vehicles or even through the future prohibition of sales of new diesel or gasoline vehicles. This could result in lower revenue and, in the long term, potential impairment of certain assets.",
+   "risk_short": "'a decrease in demand for fossil fuels'",
+   "offering": "Our New Energies unit, which we created in 2016, invested in commercial opportunities linked to the energy transition in 2017.",
+   "offering_short": "the New Energies unit created in 2016",
+   "pricing_words": "some groups are pressuring certain investors to divest their investments in fossil fuel companies. If this were to continue, it could have a material adverse effect on the price of our securities"
+  },
+  {
+   "published": "2019-03-14",
+   "source": "RS143",
+   "doc": "FY2018 20-F",
+   "theme": "ENERGY_TRANSITION",
+   "kind": "transition_company_acknowledged",
+   "heading": "Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels, potential litigation and additional compliance obligations.",
+   "risk_quote": "We also expect that GHG regulation, as well as emission reduction actions by customers, will continue to focus more on suppressing demand for fossil fuels, either through taxes, fees, incentives to promote the sale of electric vehicles or even through the future prohibition of sales of new diesel or gasoline vehicles. This could result in lower revenue and, in the long term, potential impairment of certain assets.",
+   "risk_short": "'a decrease in demand for fossil fuels'",
+   "offering": "Our New Energies business explores emerging opportunities linked to the energy transition and invests in those where we believe sufficient value is available.",
+   "offering_short": "the New Energies business",
+   "pricing_words": "some groups are pressuring certain investors to divest their investments in fossil fuel companies. If this were to continue, it could have a material adverse effect on the price of our securities"
+  },
+  {
+   "published": "2019-03-14",
+   "source": "RS143",
+   "doc": "FY2018 20-F",
+   "theme": "EV",
+   "kind": "ev_company_acknowledged",
+   "ev_quote": "We also expect that GHG regulation, as well as emission reduction actions by customers, will continue to focus more on suppressing demand for fossil fuels, either through taxes, fees, incentives to promote the sale of electric vehicles or even through the future prohibition of sales of new diesel or gasoline vehicles. This could result in lower revenue and, in the long term, potential impairment of certain assets.",
+   "retail_quote": "There were more than 44,000 Shell-branded retail stations operating in over 75 countries at the end of 2018."
+  },
+  {
+   "published": "2020-03-12",
+   "source": "RS153",
+   "doc": "FY2019 20-F",
+   "theme": "ENERGY_TRANSITION",
+   "kind": "transition_company_acknowledged",
+   "heading": "Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels, potential litigation and additional compliance obligations.",
+   "risk_quote": "We also expect that GHG regulation, as well as emission reduction actions by customers, will continue to result in suppression of demand for fossil fuels, either through taxes, fees and/or incentives to promote the sale of lower-carbon electric vehicles or even through the future prohibition of sales of new diesel or gasoline vehicles, such as the prohibition in the United Kingdom (UK) beginning in 2035. This could result in lower revenue and, in the long term, potential impairment of certain assets.",
+   "risk_short": "'a decrease in demand for fossil fuels'",
+   "offering": "Our New Energies business explores emerging opportunities linked to the energy transition and invests in those where we see sufficient value.",
+   "offering_short": "the New Energies business",
+   "pricing_words": "some groups are pressuring certain investors to divest their investments in fossil fuel companies. If this were to continue, it could have a material adverse effect on the price of our securities"
+  },
+  {
+   "published": "2020-03-12",
+   "source": "RS153",
+   "doc": "FY2019 20-F",
+   "theme": "EV",
+   "kind": "ev_company_acknowledged",
+   "ev_quote": "Government actions may also affect the prices of crude oil, natural gas, oil products and chemicals. This could happen, for example, by promoting the sale of lower-carbon electric vehicles or even through the future prohibition of sales of new diesel or gasoline vehicles, such as the prohibition in the United Kingdom (UK) beginning in 2035.",
+   "retail_quote": "Shell is the world’s largest mobility retailer, by number of sites, with 45,000 service stations operating in close to 80 countries at the end of 2019."
+  },
+  {
+   "published": "2021-03-11",
+   "source": "RS166",
+   "doc": "FY2020 20-F",
+   "theme": "ENERGY_TRANSITION",
+   "kind": "transition_company_acknowledged",
+   "heading": "Rising climate change concerns and the effects of the energy transition have led and could lead to a decrease in demand and potentially affect prices for fossil fuels.",
+   "risk_quote": "We also expect that actions by customers to reduce their emissions will continue to lower demand and potentially affect prices for fossil fuels, as will GHG emissions regulation through taxes, fees and/or other incentives.",
+   "risk_short": "'a decrease in demand' for fossil fuels",
+   "offering": "In New Energies, which was rebranded to Renewables and Energy Solutions in 2021, we are exploring emerging opportunities and investing in those where we believe sufficient commercial value is available.",
+   "offering_short": "New Energies, rebranded to Renewables and Energy Solutions in 2021",
+   "pricing_words": "Some groups are putting pressure on certain investors to divest their investments in fossil fuel companies. If this were to continue, it could have a material adverse effect on the price of our securities"
+  },
+  {
+   "published": "2021-03-11",
+   "source": "RS166",
+   "doc": "FY2020 20-F",
+   "theme": "EV",
+   "kind": "ev_company_acknowledged",
+   "ev_quote": "Government actions may also affect the prices of crude oil, natural gas, oil products and chemicals. This could happen, for example, if governments promote the sale of lower-carbon electric vehicles or even prohibit future sales of new diesel or gasoline vehicles, such as the prohibition in the United Kingdom (UK) that is expected to come into force in 2030.",
+   "retail_quote": "Shell is the world’s largest mobility retailer, by number of sites, with almost 46,000 service stations operating in nearly 80 countries at the end of 2020."
   }
  ],
  "rule_t": {
@@ -5574,6 +7458,461 @@
    "source": "RS128",
    "doc": "6-K of 2017-11-28",
    "quote": "“Shell aims to cut the net carbon footprint of its energy products – expressed in grams of CO2 per megajoule consumed – by around half by 2050."
+  },
+  {
+   "key": "US tax law",
+   "published": "2018-01-04",
+   "source": "RS129",
+   "doc": "6-K of 2018-01-04",
+   "quote": "on the basis of the third quarter 2017 financial statements, Shell would have incurred an estimated charge to earnings of $2.0 to 2.5 billion primarily driven by a re-measurement of its deferred tax position to reflect the lower corporate income tax rate."
+  },
+  {
+   "key": "US tax law",
+   "published": "2018-02-01",
+   "source": "RS130",
+   "doc": "Q4 2017 release",
+   "quote": "Fourth quarter 2017 includes a non-cash charge of $2,014 million related to the impact of the US tax reform legislation."
+  },
+  {
+   "key": "scrip dividend",
+   "published": "2018-02-01",
+   "source": "RS130",
+   "doc": "Q4 2017 release",
+   "quote": "In November, Shell announced the cancellation of the Scrip Dividend Programme from the fourth quarter 2017."
+  },
+  {
+   "key": "US tax law",
+   "published": "2018-03-15",
+   "source": "RS132",
+   "doc": "FY2017 20-F",
+   "quote": "There was also a charge in 2017 as a result of US tax reform legislation."
+  },
+  {
+   "key": "asset sales",
+   "published": "2018-03-15",
+   "source": "RS132",
+   "doc": "FY2017 20-F",
+   "quote": "Our $30 billion divestment programme for 2016-18 made good progress in 2017."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2018-03-15",
+   "source": "RS132",
+   "doc": "FY2017 20-F",
+   "quote": "We expect our annual organic capital investment to remain between $25 billion and $30 billion until 2020."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2018-03-15",
+   "source": "RS132",
+   "doc": "FY2017 20-F",
+   "quote": "we confirmed our intention to undertake a share buyback programme of at least $25 billion in the period 2017 to 2020, subject to progress with debt reduction and a recovery in oil prices."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2018-07-26",
+   "source": "RS136",
+   "doc": "6-K of 2018-07-26",
+   "quote": "today announces the immediate start of a share buyback programme in accordance with authority granted by shareholders at the company’s 2018 Annual General Meeting [1]."
+  },
+  {
+   "key": "LNG Canada",
+   "published": "2018-10-04",
+   "source": "RS138",
+   "doc": "6-K of 2018-10-04",
+   "quote": "today announced it has taken a final investment decision (FID) on LNG Canada, a major liquified natural gas (LNG) project in Kitimat, British Columbia, Canada, in which Shell has a 40% working interest."
+  },
+  {
+   "key": "asset sales",
+   "published": "2019-01-31",
+   "source": "RS142",
+   "doc": "Q4 2018 release",
+   "quote": "We delivered on our promises for the year, including the completion of the $30 billion divestment programme and starting up key growth projects while maintaining discipline on capital investment."
+  },
+  {
+   "key": "asset sales",
+   "published": "2019-03-14",
+   "source": "RS143",
+   "doc": "FY2018 20-F",
+   "quote": "We delivered on our promises for the year, including completing our $30-billion divestment programme and starting up key growth projects, while maintaining discipline on capital investment."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2019-03-14",
+   "source": "RS143",
+   "doc": "FY2018 20-F",
+   "quote": "Our capital investment outlook remains between $25 billion and $30 billion a year until 2020."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2019-03-14",
+   "source": "RS143",
+   "doc": "FY2018 20-F",
+   "quote": "our healthy free cash flow outlook and stronger balance sheet gave us the confidence to start our share buyback programme in mid-2018."
+  },
+  {
+   "key": "LNG Canada",
+   "published": "2019-03-14",
+   "source": "RS143",
+   "doc": "FY2018 20-F",
+   "quote": "This is one of the driving forces behind our taking the final investment decision in 2018 on LNG Canada, a major project in which Shell has a 40% interest."
+  },
+  {
+   "key": "lease accounting",
+   "published": "2019-05-02",
+   "source": "RS145",
+   "doc": "Q1 2019 release",
+   "quote": "As a result of the implementation of IFRS 16, net debt increased by $16,170 million."
+  },
+  {
+   "key": "outlook to 2025",
+   "published": "2019-06-04",
+   "source": "RS146",
+   "doc": "6-K of 2019-06-04",
+   "quote": "The company is on track to deliver on its 2020 commitments; now increases organic free cash flow outlook to around $35 billion for 2025 at $60 per barrel (real terms, 2016)"
+  },
+  {
+   "key": "share buybacks",
+   "published": "2019-10-31",
+   "source": "RS150",
+   "doc": "Q3 2019 release",
+   "quote": "The prevailing weak macroeconomic conditions and challenging outlook inevitably create uncertainty about the pace of reducing gearing to 25% and completing the share buyback programme within the 2020 timeframe."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2020-01-30",
+   "source": "RS152",
+   "doc": "Q4 2019 release",
+   "quote": "Our intention to complete the $25 billion share buyback programme is unchanged, but the pace remains subject to macro conditions and further debt reduction."
+  },
+  {
+   "key": "asset sales",
+   "published": "2020-03-12",
+   "source": "RS153",
+   "doc": "FY2019 20-F",
+   "quote": "Following the successful delivery of our $30 billion divestment programme during 2016-18, divestments are expected to amount to more than $10 billion over the 2019-2020 period."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2020-03-12",
+   "source": "RS153",
+   "doc": "FY2019 20-F",
+   "quote": "Our cash capital expenditure is expected to be at the lower end of the $24 billion to $29 billion range in 2020."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2020-03-12",
+   "source": "RS153",
+   "doc": "FY2019 20-F",
+   "quote": "We launched our $25 billion share buyback programme in 2018, and we have completed about $15 billion of buybacks as of February 20, 2020."
+  },
+  {
+   "key": "lease accounting",
+   "published": "2020-03-12",
+   "source": "RS153",
+   "doc": "FY2019 20-F",
+   "quote": "IFRS 16 was adopted as from January 1, 2019."
+  },
+  {
+   "key": "COVID-19",
+   "published": "2020-03-12",
+   "source": "RS153",
+   "doc": "FY2019 20-F",
+   "quote": "As a result of COVID-19, we have seen macro-economic uncertainty with regards to prices and demand for oil, gas and products."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2020-03-31",
+   "source": "RS155",
+   "doc": "6-K of 2020-03-31",
+   "quote": "reduction of cash capital expenditure to $20 billion or below for 2020 from a planned level of around $25 billion"
+  },
+  {
+   "key": "COVID-19",
+   "published": "2020-03-31",
+   "source": "RS155",
+   "doc": "6-K of 2020-03-31",
+   "quote": "we have embarked on a series of operational and financial initiatives that are expected to result in: reduction of underlying operating costs by $3-4 billion per annum over the next 12 months compared to 2019 levels"
+  },
+  {
+   "key": "results update",
+   "published": "2020-03-31",
+   "source": "RS154",
+   "doc": "6-K of 2020-03-31",
+   "quote": "Based on changes to our oil price outlook for 2020, post-tax impairment charges in the range of $400-800 million are expected for the first quarter."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2020-04-30",
+   "source": "RS156",
+   "doc": "Q1 2020 release",
+   "quote": "Shell has decided not to continue with the next tranche of the share buyback programme following the completion of the most recent tranche."
+  },
+  {
+   "key": "COVID-19",
+   "published": "2020-04-30",
+   "source": "RS156",
+   "doc": "Q1 2020 release",
+   "quote": "As a result of COVID-19, there is significant uncertainty in the expected macroeconomic conditions with an expected negative impact on demand for oil, gas and related products."
+  },
+  {
+   "key": "results update",
+   "published": "2020-04-30",
+   "source": "RS156",
+   "doc": "Q1 2020 release",
+   "quote": "CCS earnings attributable to shareholders excluding identified items were $2.9 billion, reflecting lower realised oil, gas and LNG prices, weaker realised refining and chemicals margins as well as lower sales volumes, compared with the first quarter 2019."
+  },
+  {
+   "key": "dividend",
+   "published": "2020-04-30",
+   "source": "RS156",
+   "doc": "Q1 2020 release",
+   "quote": "the Board has also decided to reduce the first quarter 2020 dividend and reset to 16 US cents per share."
+  },
+  {
+   "key": "reporting segments",
+   "published": "2020-04-30",
+   "source": "RS156",
+   "doc": "Q1 2020 release",
+   "quote": "With effect from 2020, Shell's reporting segments consist of Integrated Gas, Upstream, Oil Products, Chemicals and Corporate, reflecting the way Shell reviews and assesses its performance."
+  },
+  {
+   "key": "impairments",
+   "published": "2020-07-30",
+   "source": "RS158",
+   "doc": "Q2 2020 release",
+   "quote": "Income attributable to Royal Dutch Shell plc shareholders was a loss of $18.1 billion for the second quarter 2020, which included an impairment charge of $16.8 billion post-tax ($22.3 billion pre-tax), as a result of revised medium- and long-term price and refining margin outlook assumptions in response to the COVID-19 pandemic and macroeconomic conditions as well as energy market demand and supply fundamentals."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2020-10-29",
+   "source": "RS162",
+   "doc": "6-K of 2020-10-29",
+   "quote": "Shell will continue with its strong capital discipline, including annual Cash capex of between $19 and $22 billion in the near term and a focus on reducing net debt."
+  },
+  {
+   "key": "dividend",
+   "published": "2020-10-29",
+   "source": "RS162",
+   "doc": "6-K of 2020-10-29",
+   "quote": "In confirming its progressive dividend policy, Shell announces a dividend per share growth by around 4% to 16.65 US cents for the third quarter 2020 and annually thereafter, subject to Board approval."
+  },
+  {
+   "key": "refining portfolio",
+   "published": "2020-10-29",
+   "source": "RS162",
+   "doc": "6-K of 2020-10-29",
+   "quote": "Transform the Refining portfolio from the current fourteen sites into six high-value energy and chemicals parks, integrated with Chemicals."
+  },
+  {
+   "key": "emissions target",
+   "published": "2020-10-29",
+   "source": "RS162",
+   "doc": "6-K of 2020-10-29",
+   "quote": "Ambition to be a net-zero emissions energy business by 2050 or sooner, in step with society and its customers."
+  },
+  {
+   "key": "results update",
+   "published": "2020-12-21",
+   "source": "RS163",
+   "doc": "6-K of 2020-12-21",
+   "quote": "UPSTREAM Adjusted Earnings are expected to show a loss in the current price environment."
+  },
+  {
+   "key": "results update",
+   "published": "2021-02-04",
+   "source": "RS165",
+   "doc": "Q4 2020 release",
+   "quote": "Adjusted Earnings were $0.4 billion for the fourth quarter 2020, reflecting lower realised prices for oil and LNG as well as lower production volumes and realised refining margins compared with the fourth quarter 2019."
+  },
+  {
+   "key": "impairments",
+   "published": "2021-02-04",
+   "source": "RS165",
+   "doc": "Q4 2020 release",
+   "quote": "Income attributable to Royal Dutch Shell plc shareholders amounted to a loss of $4.0 billion for the fourth quarter 2020, which included post-tax impairment charges of $2.7 billion and charges of $1.1 billion mainly due to onerous contract provisions."
+  },
+  {
+   "key": "asset sales",
+   "published": "2021-03-11",
+   "source": "RS166",
+   "doc": "FY2020 20-F",
+   "quote": "In addition, we expect operating costs to be no higher than $35 billion and to deliver a divestment programme totalling around $4 billion a year in this period."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2021-03-11",
+   "source": "RS166",
+   "doc": "FY2020 20-F",
+   "quote": "For cash capital expenditure, we plan to spend between $19 and 22 billion per annum in the near term."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2021-03-11",
+   "source": "RS166",
+   "doc": "FY2020 20-F",
+   "quote": "Once our net debt level has reached $65 billion, we will target the distribution of 20-30% of cash flow from operations to shareholders, and may choose to return cash to shareholders through a combination of dividends and share buybacks."
+  },
+  {
+   "key": "COVID-19",
+   "published": "2021-03-11",
+   "source": "RS166",
+   "doc": "FY2020 20-F",
+   "quote": "As a result of COVID-19, there continues to be significant uncertainty in the macroeconomic conditions with an expected negative impact on demand for oil, gas and related products."
+  },
+  {
+   "key": "refining portfolio",
+   "published": "2021-03-11",
+   "source": "RS166",
+   "doc": "FY2020 20-F",
+   "quote": "This is part of our strategy to integrate our refining portfolio with Chemicals, resulting in approximately six high-value energy and chemicals parks, of which Bukom will be one."
+  },
+  {
+   "key": "emissions target",
+   "published": "2021-03-11",
+   "source": "RS166",
+   "doc": "FY2020 20-F",
+   "quote": "That is why we have set a target to become a net-zero emissions energy business by 2050, in step with society."
+  },
+  {
+   "key": "results update",
+   "published": "2021-04-07",
+   "source": "RS167",
+   "doc": "6-K of 2021-04-07",
+   "quote": "The Texas winter storm had an impact on our operations and is expected to have an aggregate adverse impact of up to $200 million on Adjusted Earnings, individual segmental impacts are further detailed below."
+  },
+  {
+   "key": "results update",
+   "published": "2021-04-29",
+   "source": "RS168",
+   "doc": "Q1 2021 release",
+   "quote": "Adjusted Earnings for the quarter were $3.2 billion."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2021-07-07",
+   "source": "RS169",
+   "doc": "6-K of 2021-07-07",
+   "quote": "Shell will move to the next phase of its capital allocation framework and, subject to final Board approval, increase total shareholder distributions to within the range of 20-30% of CFFO, starting at the Q2 results announcement."
+  },
+  {
+   "key": "results update",
+   "published": "2021-07-07",
+   "source": "RS169",
+   "doc": "6-K of 2021-07-07",
+   "quote": "In the second quarter, Shell expects to have further reduced its net debt, although the extent of the reduction will be moderated by working capital movements."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2021-07-29",
+   "source": "RS170",
+   "doc": "Q2 2021 release",
+   "quote": "Share buybacks of $2 billion launched today which is targeted to be completed by the end of 2021."
+  },
+  {
+   "key": "results update",
+   "published": "2021-07-29",
+   "source": "RS170",
+   "doc": "Q2 2021 release",
+   "quote": "Adjusted Earnings for the quarter were $5.5 billion."
+  },
+  {
+   "key": "refining portfolio",
+   "published": "2021-07-29",
+   "source": "RS170",
+   "doc": "Q2 2021 release",
+   "quote": "In May 2021, Shell Oil Company reached an agreement for the sale of its interest in Deer Park Refining Limited Partnership"
+  },
+  {
+   "key": "Dutch climate case",
+   "published": "2021-07-29",
+   "source": "RS170",
+   "doc": "Q2 2021 release",
+   "quote": "In May 2021 the District Court in The Hague delivered its ruling in the climate change case filed against Royal Dutch Shell plc (“Shell”) by Milieudefensie (Friends of the Earth Netherlands), other NGOs and a group of private individuals."
+  },
+  {
+   "key": "results update",
+   "published": "2021-10-07",
+   "source": "RS172",
+   "doc": "6-K of 2021-10-07",
+   "quote": "Hurricane Ida in the US Gulf of Mexico had an impact on our operations and is expected to have an aggregate adverse impact of around $400 million on Adjusted Earnings and CFFO in the third quarter 2021."
+  },
+  {
+   "key": "Permian",
+   "published": "2021-10-20",
+   "source": "RS173",
+   "doc": "6-K of 2021-10-20",
+   "quote": "has reached an agreement for the sale of its Permian business to ConocoPhillips, a leading shales developer in the basin, for $9.5 billion in cash."
+  },
+  {
+   "key": "capital investment plan",
+   "published": "2021-10-28",
+   "source": "RS174",
+   "doc": "Q3 2021 release",
+   "quote": "Cash capital expenditure was $13.2 billion for the first nine months 2021 and is expected to be around $20 billion for the full year 2021."
+  },
+  {
+   "key": "results update",
+   "published": "2021-10-28",
+   "source": "RS174",
+   "doc": "Q3 2021 release",
+   "quote": "Adjusted Earnings for the quarter were $4.1 billion."
+  },
+  {
+   "key": "emissions target",
+   "published": "2021-10-28",
+   "source": "RS176",
+   "doc": "6-K of 2021-10-28",
+   "quote": "today announces an absolute emissions reduction target of 50% by 2030, compared to 2016 levels on a net basis."
+  },
+  {
+   "key": "Dutch climate case",
+   "published": "2021-10-28",
+   "source": "RS176",
+   "doc": "6-K of 2021-10-28",
+   "quote": "It is also an important step as we rise to meet the challenge of the Dutch Court’s ruling for our scope 1 and 2 emissions, which Shell expects to meet by 2030."
+  },
+  {
+   "key": "Permian",
+   "published": "2021-10-28",
+   "source": "RS174",
+   "doc": "Q3 2021 release",
+   "quote": "Additional shareholder distributions of $7 billion related to the Permian sale to start in 2022, post deal completion."
+  },
+  {
+   "key": "investor letter",
+   "published": "2021-10-28",
+   "source": "RS177",
+   "doc": "6-K of 2021-10-28",
+   "quote": "notes the Third Quarter 2021 Investor letter published today, 27 October 2021, by Third Point LLC"
+  },
+  {
+   "key": "share structure",
+   "published": "2021-11-15",
+   "source": "RS178",
+   "doc": "6-K of 2021-11-15",
+   "quote": "establishing a single line of shares to eliminate the complexity of Shell’s A/B Share Structure; and ■ aligning Shell’s tax residence with its country of incorporation in the UK by relocating Board and Executive Committee (“EC”) meetings, and the CEO and CFO, to the UK; and consequently changing the Company’s name from Royal Dutch Shell plc to Shell plc."
+  },
+  {
+   "key": "share buybacks",
+   "published": "2021-12-02",
+   "source": "RS179",
+   "doc": "6-K of 2021-12-02",
+   "quote": "announces the commencement of up to $1.5 billion of share buybacks today, being the first tranche of the $7 billion shareholder distributions from the sale of the company’s Permian business in the United States."
+  },
+  {
+   "key": "share structure",
+   "published": "2021-12-10",
+   "source": "RS180",
+   "doc": "6-K of 2021-12-10",
+   "quote": "A final Board decision will be taken following completion of the consultation with the relevant Shell staff councils."
+  },
+  {
+   "key": "share structure",
+   "published": "2021-12-20",
+   "source": "RS181",
+   "doc": "6-K of 2021-12-20",
+   "quote": "has today decided to proceed with its proposal to simplify the company’s share structure and align its tax residence with its country of incorporation in the UK. As a result, the Board has also decided to change the company’s name to Shell plc which will be implemented in January 2022, with a further announcement to be made at the time."
   }
  ]
 }

@@ -4733,6 +4733,18 @@
     "note": "Shell's electric-vehicle charging company (SHEL 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 1306965 (from 2001): the FY2017 20-F 0001564590-18-005735; not read; no SHEL model of 2008-2017 contains it"
    },
    {
+    "term": "Greenlots",
+    "first_seen": "2019-03-14",
+    "approx": true,
+    "note": "Shell's American electric-vehicle charging company (SHEL 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 1306965 (from 2001): the FY2018 20-F 0001564590-19-007740, which dates the purchase to January 2019; only the SHEL models were checked: none dated before contains it"
+   },
+   {
+    "term": "ubitricity",
+    "first_seen": "2021-03-11",
+    "approx": true,
+    "note": "Shell's on-street electric-vehicle charging company (SHEL 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 1306965 (from 2001): the FY2020 20-F 0001306965-21-000025, which dates the purchase to February 2021; only the SHEL models were checked: none dated before contains it"
+   },
+   {
     "term": "ProGlide",
     "first_seen": "2010-08-03",
     "approx": true,

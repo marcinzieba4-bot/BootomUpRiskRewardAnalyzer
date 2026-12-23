@@ -234,6 +234,30 @@ def drop_unpaid_dividend(symbol, data):
     return data
 
 
+def add_unlisted_dividend(symbol, data):
+    """Add the one dividend Shell paid that Yahoo's SHEL list lacks, in the decoded chart only (the cache stays intact).
+
+    Shell's interim dividend for the fourth quarter of 2021 was US$ 0.24 per ordinary share, $0.48 an ADS, with an ex-date of 2022-02-17 for the ADSs
+    (6-K 0001171843-22-000724 of 2022-02-03). Yahoo goes from 2021-11-10 to 2022-05-19 without it. Its other 27 dividends with ex-dates in 2018-2024 have the
+    amounts and dates that Shell's announcements give. Scoring only: no model reads dividends from Yahoo, and the source is dated after the models of
+    2018-2021, so it is in no fact sheet (retro/README.md, "SHEL 2018-2021").
+    """
+    if symbol != "SHEL":
+        return data
+    ex, amount = "2022-02-17", 0.48
+    offset = data["meta"]["gmtoffset"]
+    day = lambda t: dt.datetime.fromtimestamp(t + offset, dt.timezone.utc).date().isoformat()
+    divs = data.setdefault("events", {}).setdefault("dividends", {})
+    listed = [(day(v["date"]), v["amount"]) for v in divs.values() if "2022-02-01" <= day(v["date"]) <= "2022-03-31"]
+    if listed:
+        raise ValueError(f"Yahoo now lists a SHEL dividend for the fourth quarter of 2021 itself ({listed}): review this correction")
+    stamp = [t for t in data["timestamp"] if day(t) == ex]
+    if len(stamp) != 1:
+        raise ValueError(f"No SHEL trading day on {ex}: review this correction")
+    divs[str(stamp[0])] = {"amount": amount, "date": stamp[0]}
+    return data
+
+
 def chart(symbol):
     """The cached Yahoo chart result for the full history (from 1990; prices split-adjusted, with dividends and splits)."""
     if symbol == "EA":
@@ -256,7 +280,8 @@ def chart(symbol):
         with urllib.request.urlopen(req, timeout=30) as r, open(fp, "wb") as fh:
             fh.write(r.read())
     with open(fp, encoding="utf-8") as fh:
-        return drop_unpaid_dividend(symbol, add_unlisted_factor(symbol, correct_adr_quotes(symbol, json.load(fh)["chart"]["result"][0])))
+        return add_unlisted_dividend(symbol, drop_unpaid_dividend(symbol, add_unlisted_factor(symbol, correct_adr_quotes(
+            symbol, json.load(fh)["chart"]["result"][0]))))
 
 
 def split_factor(d, date):

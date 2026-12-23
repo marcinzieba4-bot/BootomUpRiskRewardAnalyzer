@@ -7,10 +7,12 @@ after it changes (a fact that changes nothing there is 'inert').
 
 Each print's revenue is raised by $1,000M (with the figures derived from it) and its production by 10 thousand barrels a day; each Q4 print's
 full-year EPS by $0.10; each vintage's latest and earliest EPS by $0.01; each outlook's words are replaced; each dividend is set to $0.99 a
-quarter; each company matter's words are replaced (from 2010); from 2014 also the corrections of the Q4 2014 release and each report's theme words. --part K/N runs every Nth control only."""
+quarter; each company matter's words are replaced (from 2010); from 2014 also the corrections of the Q4 2014 release and each report's theme words;
+from 2018 its words on electric vehicles and each release's outlook. --part K/N runs every Nth control only."""
 import argparse
 import contextlib
 import copy
+import functools
 import io
 import json
 import multiprocessing
@@ -21,6 +23,9 @@ import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 import build_shel as B  # noqa: E402
+
+# the builder only reads the decoded price data and the theme registry: parsed once here instead of once a model (the models are the same)
+B.retro_tool.chart, B.retro_tool.load_taxonomy = functools.cache(B.retro_tool.chart), functools.cache(B.retro_tool.load_taxonomy)
 
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--from", dest="frm", default="2007-01-01")
@@ -96,7 +101,11 @@ for i, v in enumerate(facts0["history_vintages"]):
         cs.append((f"{v['fy_label']} vintage, excluded year's note replaced", v["published"], lambda f, i=i, v=v: f["history_vintages"][i].update(eps_excluded={y: "CONTROL" for y in v["eps_excluded"]})))
 for i, e in enumerate(facts0["events"]):
     if inside(e):
-        cs.append((f"{e['theme']} words of the {e['doc']} replaced", max(e["published"], "2015-12-12"), lambda f, i=i: f["events"][i].update(risk_quote="CONTROL")))
+        key, live = ("ev_quote", "2020-01-01") if e["theme"] == "EV" else ("risk_quote", "2015-12-12")
+        cs.append((f"{e['theme']} words of the {e['doc']} replaced", max(e["published"], live), lambda f, i=i, key=key: f["events"][i].update({key: "CONTROL"})))
+for i, p in enumerate(facts0["prints"]):          # the outlook of a release for the next quarter (from the Q4 2017 release)
+    if inside(p) and p.get("outlook_quote"):
+        cs.append((f"{p['quarter']} print, outlook's words replaced", p["published"], lambda f, i=i: f["prints"][i].update(outlook_quote="CONTROL")))
 _k, _n = map(int, a.part.split("/"))
 cs = cs[_k - 1::_n]
 base = build_all(facts0)
