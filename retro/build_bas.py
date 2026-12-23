@@ -19,13 +19,16 @@ The method r2 inputs map as follows (retro/README.md, "BAS"):
     March 2013 are a vintage of their own; CLOUD, live from 2012-10-30, is read on the annual report in force (the vintage's theme_reads),
   - (BAS 2014-2017) BASF's preliminary 2015 sales (release of 2016-01-27, 'EUR 70.4 billion') are read as a sales figure until the Report 2015; 2013
     as BASF restated it comes with the Report 2014; ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on the annual report in force,
+  - (BAS 2018-2021) from the Q3 2018 statement EPS is the figure from continuing operations and no report prints the Oil & Gas segment: its signal is
+    n/r (BASE); a sales outlook given as a range is read as the range; a withdrawn outlook voids the ones before it (the LOW 2020 rule); a loss
+    as the latest year (2020) leaves the EPS history and the window, and the year before it stands (the NKE FY2018 and XOM FY2020 rules),
   - guided margin step: none,
   - the two-for-one split of 2008-06-27: per-share figures published before it are divided by two, share counts doubled.
 
 Output goes to staging/retrospective/BAS until the series is added to the archive (--out archive/retrospective/BAS).
 
 Usage
-  python3 retro/build_bas.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31, 2014-01-01 2017-12-31
+  python3 retro/build_bas.py --weekly 2008-01-01 2009-12-31      # and 2010-01-01 2013-12-31, 2014-01-01 2017-12-31, 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BAS/20*/ --no-index
 """
 import argparse
@@ -54,7 +57,8 @@ RULE_T_KEYS = {"oil_gas": 1, "chemicals": 1, "sales": 1, "ebit_margin": 10, "pre
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "og_pct", "ch_pct",
               "ebit_margin", "ebit_margin_bp", "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior", "shares_m", "shares_basis",
               "lc_pct", "lc_note", "factors_note", "next_print", "fy_actual"}
-GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "sales_b", "sales_growth", "sales_quote", "sales_word"}
+GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "sales_b", "sales_growth", "sales_quote", "sales_word",
+              "sales_range_b", "sales_range_growth", "withdrawn"}
 
 
 def fiscal_year(day):
@@ -96,13 +100,13 @@ def check_print(p):
     g = lambda x: round((x[0] / x[1] - 1) * 100 + 0.0, 1)
     m = lambda k: (r[k][0] / r["sales_m"][0] * 100, r[k][1] / r["sales_m"][1] * 100)
     # (BAS 2014-2017) growth over a year-ago loss is measured on the loss's absolute value (the CAT rule)
-    g_seg = lambda x: g(x) if x[1] > 0 else round((x[0] - x[1]) / abs(x[1]) * 100, 1)
+    g_seg = lambda x: None if x is None else g(x) if x[1] > 0 else round((x[0] - x[1]) / abs(x[1]) * 100, 1)
     (e, e0), (t, t0) = m("ebit_m"), m("pretax_m")
     want = {"sales_b": round(r["sales_m"][0] / 1000, 3), "sales_pct": g(r["sales_m"]), "og_pct": g_seg(r["og_ebit_m"]), "ch_pct": g_seg(r["ch_ebit_m"]),
             "ebit_margin": round(e, 2), "ebit_margin_bp": round((e - e0) * 100, 1), "pretax_margin": round(t, 2),
             "pretax_margin_bp": round((t - t0) * 100, 1), "lc_pct": round(g(r["sales_m"]) - (r["fx_points"] or 0.0), 1)}
     for k, v in want.items():
-        assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+        assert (p[k] is None and v is None and k == "og_pct") if None in (p[k], v) else abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
 
 
 def check_price_basis(facts, raw, as_of):
@@ -152,7 +156,8 @@ def build(as_of, facts, raw, spx, engine, out):
     split_note = f"; ÷{k_:g} for the {k_:g}-for-1 split of {splits[-1]['effective']}, published before it" if k_ != 1 else ""
     pre_split = " (share counts before the split)" if k_ != 1 else ""
     excluded = {int(y) for y in h["excluded_years"]}
-    reported = lambda h: {int(k) for k in h["eps_normalized"]}
+    # (BAS 2018-2021) an excluded year is a reported one: as the latest year (2020) it leaves the EPS history, not the calendar
+    reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h["excluded_years"]}
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
@@ -183,7 +188,7 @@ def build(as_of, facts, raw, spx, engine, out):
     r_ = ratio(latest["published"])
     latest.update(eps_q=latest["eps_q"] / r_, eps_q_prior=latest["eps_q_prior"] / r_, shares_m=latest["shares_m"] * r_)
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
-    cur_fy = max(eps_hist) + 1
+    cur_fy = max(reported(h)) + 1
     last_fy = max(eps_hist)
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     rev = {int(k): v for k, v in h["revenue_eur_b"].items()}
@@ -197,13 +202,17 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_now = eps_hist[last_fy]
     eps_label = f"{fy_e}: no EPS outlook, FY{last_fy % 100:02d}'s €{money(round(eps_now, 3))} stands"
     q2 = latest["quarter"][:2]
-    sg = [g for g in guides if g.get("sales_growth") is not None]
+    void = max((i for i, g in enumerate(guides) if g.get("withdrawn")), default=-1)      # (BAS 2018-2021) a withdrawal voids the outlooks before it
+    sg = [g for g in guides[void + 1:] if g.get("sales_growth") is not None]
     if sg:
         sg = sg[-1]
         assert abs(sg["sales_growth"] - round((sg["sales_b"] / last_rev - 1) * 100, 1)) < 1e-9, (sg["doc"], "the sales figure's growth")
+        rng = sg.get("sales_range_b")                               # (BAS 2018-2021) a range: BASE takes its midpoint
+        if rng:
+            assert abs(sum(rng) / 2 - sg["sales_b"]) < 1e-9 and sg["sales_range_growth"] == [round((x / last_rev - 1) * 100, 1) for x in rng], sg["doc"]
         g_now = sg["sales_growth"]
         fwd_label, fwd_short, fwd_period = f"{fy_now} sales outlook", f"{fy_now} sales outlook", fy_now
-        fwd_kind = f"the {sg['doc']}: '{sg['sales_quote']}' against FY{last_fy % 100:02d}'s €{last_rev:.2f}B"
+        fwd_kind = f"the {sg['doc']}: '{sg['sales_quote']}' against FY{max(rev) % 100:02d}'s €{last_rev:.2f}B"
         fy_rev_label = f"{fy_now} sales outlook of {sg.get('sales_word', 'close to')} €{sg['sales_b']:g}B"
     else:
         g_now = latest["lc_pct"]
@@ -213,6 +222,10 @@ def build(as_of, facts, raw, spx, engine, out):
         fy_rev_label = f"{latest['quarter']} sales growth {how}, applied to the year"
     fwd = [g_now] * 2
     fy_rev_b = last_rev * (1 + g_now / 100)
+    if sg and sg.get("sales_range_b"):
+        fwd = list(sg["sales_range_growth"])
+        fy_rev_b = sg["sales_b"]
+        fy_rev_label = f"midpoint of the {fy_now} sales outlook of €{sg['sales_range_b'][0]:g}B to €{sg['sales_range_b'][1]:g}B"
     if ga:
         guide_text = (f"{fy_now} outlook ({ga['doc']}): " + (f"'{sg['sales_quote']}', used for BASE; " if sg else "") + f"'{ga['words']}' — words, no figure")
     else:
@@ -255,6 +268,9 @@ def build(as_of, facts, raw, spx, engine, out):
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
     key_tail = ("BASF's own reports describe its industry as cyclical;\n"
                 "  the bear needs the less cyclical businesses to stop covering for it.")
+    if "does not use the word" in h["why"]:         # (BAS 2018-2021) the report in force no longer speaks of cyclicality
+        key_tail = ("BASF's Report 2017 still set out to reduce the cyclicality of its\n"
+                    "  earnings; the bear needs the steadier businesses to stop covering for it.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     reads = h.get("theme_reads", {})                                # (BAS 2010-2013) by theme, on the words of the annual report in force
@@ -289,6 +305,12 @@ def build(as_of, facts, raw, spx, engine, out):
     if renames:
         company = renames[-1]["name"]
     groups = [tuple(g) for g in h["groups"]]
+    if latest["og_pct"] is None:                   # (BAS 2018-2021) the segment is no longer reported: the text must not announce its next figure
+        for a, b in (("the next read on Oil & Gas EBIT ({_now(L['og_pct'], '%')} now)", "the next read on Chemicals EBIT ({_now(L['ch_pct'], '%')} now)"),
+                     ("""_pr_move = f"Oil & Gas EBIT growth went from {_now(PREV_OG[0], '%')} ({PREV_OG[1]}) to {_now(L['og_pct'], '%')} ({L['quarter']})\"""",
+                      """_pr_move = f"Oil & Gas EBIT is no longer reported (n/r, scored BASE); Chemicals EBIT growth is {_now(L['ch_pct'], '%')} ({L['quarter']})\"""")):
+            assert engine.count(a) == 1, a
+            engine = engine.replace(a, b)
     rt_ids = sorted({r["source"] for v in facts["rule_t"].values() for r in v["raw"].values()}, key=lambda s: int(s[2:]))
     ids = (rt_ids + list(h["sources"]) + [x["source"] for x in h["excluded_years"].values()] + [p["source"] for p in prints]
            + [public[i - 1]["source"]] + [g["source"] for g in guides] + [x["source"] for x in renames[-1:] + splits])
@@ -302,6 +324,7 @@ def build(as_of, facts, raw, spx, engine, out):
     latest_keys = ("quarter", "release", "sales_b", "sales_pct", "lc_pct", "og_pct", "ch_pct", "ebit_margin", "ebit_margin_bp",
                    "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior")
     shares = {int(k): v for k, v in h["shares_m"].items()}
+    og_text = f"Oil & Gas {h['prev_fy_og_pct']:+.1f}%, " if h["prev_fy_og_pct"] is not None else ""
     volumes = f"Factors influencing sales: {latest['factors_note']}"
     lead_name, lead_v = groups[0][0], groups[0][1]
     lead = lead_v / sum(v for _, v, _ in groups) * 100
@@ -382,7 +405,7 @@ SHARES_DIL_B    = {latest["shares_m"] / 1000:.4f}   # {latest["shares_basis"]}
 GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}% (EBIT: Oil & Gas {h['prev_fy_og_pct']:+.1f}%, Chemicals {h['prev_fy_ch_pct']:+.1f}%), {lead_name} {lead:.0f}% of {h['groups_basis'].split()[0]} sales; {q2} EBIT margin {latest['ebit_margin']:.2f}% ({latest['ebit_margin_bp']:+.1f}bp)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}% (EBIT: {og_text}Chemicals {h['prev_fy_ch_pct']:+.1f}%), {lead_name} {lead:.0f}% of {h['groups_basis'].split()[0]} sales; {q2} EBIT margin {latest['ebit_margin']:.2f}% ({latest['ebit_margin_bp']:+.1f}bp)")}
 BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end cash and cash equivalents €{h['cash_b']:.2f}B, {h['fcf_label']} free cash flow €{h['fcf_b']:.2f}B, dividend €{dividend:.2f} a year, {cash_return}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(f"dividend €{dividend:.2f} a year; {cash_return}")}
