@@ -1,5 +1,7 @@
 # UBER 2026: findings (HINDSIGHT)
 
+**The whole series rests on one call:** 2025's GAAP EPS is kept in the history, by $31M on a $10 billion profit. On the other reading 44 of the 46 dates would not exist (`retro/README.md`, "The FY2025 test in full").
+
 Computed on 2026-12-23, after the models, the README section and the firewall result were committed. These are labels and hypotheses,
 **never inputs**: nothing here may change a rule, a fact or an UBER model (CLAUDE.md, "Outcomes"). Figures by
 `python3 retro/generators/uber/findings_tables.py`; "vs SPY" is the return less SPY's over the same span. Completed closes only: the cache was

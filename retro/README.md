@@ -99711,16 +99711,19 @@ repository were not read. Outputs go to `staging/retrospective/UBER/`. One sessi
 python3 retro/tools/edgar.py index 1543151 <dir>                            # the downloads (outside the repository)
 python3 retro/tools/edgar.py fetch 1543151 <dir> --from 2019-04-01 --to 2026-12-20 --forms 8-K 10-K 10-Q S-1 S-1/A 424B4 8-A12B
 python3 -I retro/generators/uber/gen_uber.py --filings <dir>                # retro/facts/UBER.json and <dir>/checklist_uber.json
-python3 -I retro/tools/verbatim.py <dir>/checklist_uber.json                # 212/212
+python3 -I retro/tools/verbatim.py <dir>/checklist_uber.json                # 213/213
 python3 retro/build_uber.py --weekly 2008-01-01 2026-12-18                  # 990 dates: 944 refused, 46 built
 python3 retro/build_uber.py --gate-md                                       # staging/retrospective/UBER/GATE.md
 python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/UBER/20*/ --no-index
 python3 retro/generators/uber/controls_uber.py --part 1/4                   # ... 4/4: 83 controls
 python3 retro/generators/uber/sens_uber.py <scratch>                        # the sensitivity below
+python3 retro/build_uber.py --stock-loss-one-off --check 2026-02-01 2026-12-18   # 2025 on its other reading: 44 refused
 python3 retro/tools/firewall.py 2026-12-19 UBER                             # and the 24 other cutoffs named below
 ```
 
 ### UBER 2008-2026: 46 dates, 2026-02-05 to 2026-12-18; every date before refused; FY2025 the only usable year, by $31M
+
+**The whole series rests on one call: 2025 is kept, by $31M on a $10 billion profit.** If a further $620M tax benefit counts as a one-off, 44 of the 46 dates fall away ("The FY2025 test in full", below).
 
 **What was asked and what could be built.** The owner asked for every year from 2008. The first buildable date is **2026-02-05**. The 944 earlier
 weekly dates are refused, each with its reason in `GATE.md`:
@@ -99742,12 +99745,28 @@ weekly dates are refused, each with its reason in `GATE.md`:
   2023 and 2024 fail on the benefits alone and also net of the $9M and $1,123M of legal, tax and regulatory reserve charges.
 - **2026-02-05 is the first date that passes.** The Q4 2025 release (8-K accepted 2026-02-04 06:56 ET, before the open) prints the first usable year.
 
-**FY2025 is the call that the series stands on, and a very close one.** The filings give amounts for two items that 2025's net income "includes": the $5.0 billion
-release and a $97M net revaluation loss. On them the mirror test is not met. But the release's non-GAAP footnote also names "tax effects from a stock loss in Q1 2025", with no
-amount, and the 10-K's tax rate table shows a $620M benefit on a "Loss on subsidiary stock". Read as a listed one-off on the benefits alone, it makes $5,631M against $4,422M: 2025
-would fail and **no UBER date could be built at all**. Kept, because (1) on the release date no filing gives the item an amount (the rule of NVDA's FY2011 write-down: an item without
-an amount is not listed); (2) the 10-K leaves it out of the items its net income "includes" and shows it only among the rate table's lines, with $590M of tax charges beside it; (3) with
-the year's $661M of listed charges netted, the reading of the PFE, AMD and MMM sections, 2025 passes even with it. The coordinator was told before the build.
+**The FY2025 test in full.** Each year is tested on what its own release or 10-K lists with an amount. The release's note to the year's figures: "Net income for the year ended December 31, 2025 includes a $5.0 billion benefit
+from a tax valuation release and a $97 million net headwind (pre-tax) from revaluations of Uber’s equity investments." A second tax item is named in both filings, with an amount only in the 10-K:
+
+- the release (2026-02-04), under the non-GAAP table: "Income tax effects include the impact of the release of our valuation allowance on the U.S. federal and state deferred tax assets in Q4 2024, tax effects from a stock loss in
+  Q1 2025, and a release of our valuation allowance on the Netherlands deferred tax assets in Q3 2025.";
+- the 10-K (public 2026-02-17), a row of the tax rate table: "Loss on subsidiary stock | (620) | (10.7)" ($ millions, points of the tax rate).
+
+  | Reading, on $10,053M of net income | Benefits | Income without them | 2025 |
+  |---|---|---|---|
+  | release, benefits only (**used**) | $5,000M | $5,053M | kept |
+  | release, net of $661M of listed charges | $4,339M | $5,714M | kept |
+  | 10-K, benefits only (**used**) | $5,011M | $5,042M | **kept, by $31M** |
+  | 10-K, net of the charges | $4,350M | $5,703M | kept |
+  | 10-K, benefits only, with the $620M | $5,631M | $4,422M | **out** |
+  | 10-K, net of the charges, with the $620M | $4,970M | $5,083M | kept, by $113M |
+
+  The charges are $564M of legal, non-income tax and regulatory reserves and the $97M revaluation loss, before tax; the table's four smaller lines ($56M of acquisition, restructuring, impairment and lease costs) only widen the net margins.
+- **The $620M is not counted,** because the release gives it no amount (the rule of NVDA's FY2011 write-down) and the 10-K leaves it out of the items that it says net income "includes", showing it only in the rate table, where $590M
+  of charges for unrecognized tax benefits stand beside it.
+- **The other reading is one switch** in the builder (`STOCK_LOSS_ONE_OFF`, `--stock-loss-one-off`). It can start only with the 10-K that gives the amount, so it would refuse **44 of the 46 dates** (2026-02-20 to 2026-12-18) and leave
+  2026-02-05 and 2026-02-13. The coordinator agreed on 2026-12-23 to keep FY2025 and is reporting the call to the owner. The choice was made and committed before any outcome; the switch, this table and the count of 44 were added
+  after the outcomes were computed, and changed no model.
 
 **The company's own figure is not used.** From the 8-K of 2026-01-12 Uber publishes non-GAAP EPS (2024 $1.82, 2025 $2.45). Unlike most, it keeps stock-based compensation in. But it also
 removes the amortization of acquired intangible assets, which recurs ($268M in 2025), and all of "other income (expense), net" with its currency effects, so it is not a figure without
@@ -99763,7 +99782,7 @@ computed:
   2025-01-02: 1.1 years on the first date, 2.0 on the last.
 - **The bounds rule does most of the work.** One year of EPS, revenue and shares: BEAR is flat EPS, BULL and XBULL take BASE's rate, the growth score is 0 and there is no buyback term, although Uber
   bought back $6.5 billion of stock in 2025 and its diluted shares fell.
-- **The anchor.** No filing guides GAAP EPS, so 2025's $4.73 stands to the end (the rollover rule), with the tax release in it. Every model says so beside the figure.
+- **The anchor.** No release, 10-Q, 10-K or other 8-K of 2026 guides GAAP EPS or GAAP net income for a full year (searched for; the outlooks are of the next quarter and non-GAAP), so 2025's $4.73 stands to the end (the rollover rule), with the tax release in it. Every model says so beside the figure.
 - **BASE is the latest quarter's revenue growth in constant currency, as each release states it:** +19% (Q4 2025), +10%, +11%, +10% (Q3 2026). The outlooks guide gross bookings (17-21%, then 18-22% three
   times) and non-GAAP EPS, not revenue; a bookings guide does not stand in for revenue (the BKNG 2016 rule). From Q1 2026 each release says that business model changes took 8 points
   off constant-currency revenue growth; the figure stays as published. No margin guide, no margin step.
@@ -99796,7 +99815,7 @@ computed:
 
 Controls and checks (before any outcome):
 - **Controls:** 83, none changing an earlier date; 1 is inert (the February 2024 authorization, superseded before the first date).
-- **Scans:** `leak_scan.py --show 9999` 3 hits in 4,560 pairs, read and cleared (2025's revenue on the two dates between the release and the 10-K; a share price of $65.25 equal to a later outlook figure);
+- **Scans:** `leak_scan.py --show 9999` 3 hits in 4,578 pairs, read and cleared (2025's revenue on the two dates between the release and the 10-K; a share price of $65.25 equal to a later outlook figure);
   `forward_refs.py` 4, each the quarter that an outlook names; `selftext.py` 5 misses: the theme names ENERGY_TRANSITION and GLP1, and the derived $5,042M.
 - **`retro_tool run`:** passes on all 46 dates, no warnings.
 - **Firewall:** passes at 25 cutoffs: 0 refusals changed, 0 files changed, no planted text. They are every source date from 2020-02-07 to 2026-11-04, 2022-11-30 and 2026-12-19. The planted vintage opens every refused
@@ -99816,7 +99835,7 @@ Sensitivity (each call changed alone, the 46 dates rebuilt and reclassified offl
 
 | Encoding changed | Classes | Tiers |
 |---|---|---|
-| **2025 excluded (the $620M item a listed benefit)** | **no date can be built** | |
+| **2025 excluded from the 10-K on (the $620M item a listed benefit)** | **44 dates refused, 2 left** | |
 | every signal at its BEAR value | 23 (19 to RICH, 4 to FAIR; 2026-05-07 to 2026-11-13) | 0 |
 | 2024 kept at GAAP ($4.56) | 5 (4 to RICH, 1 to FAIR) | 0 |
 | the revenue and share counts of 2023 and 2024 kept | 2 (to FAIR) | 0 |
@@ -99830,7 +99849,7 @@ Sensitivity (each call changed alone, the 46 dates rebuilt and reclassified offl
 The gate: 2023 kept at GAAP would open 104 more dates (from 2024-02-08), 2024 alone 52 (from 2025-02-06).
 
 Judgement calls that could carry hindsight, made by a builder who knows how the stock did:
-- **2025 kept although a $620M tax benefit named by the company would fail it:** it decides whether the series exists;
+- **2025 kept although a $620M tax benefit named by the company would fail it:** it decides 44 of the 46 dates;
 - 2023 and 2024 out on equity gains and a tax release (104 dates refused); the CRM and AMZN sections count such gains as listed items, the PYPL section reads them as recurring;
 - the non-GAAP EPS not used, for its amortization (no class);
 - BASE on published revenue growth that the business model changes hold down, not on bookings (no class);
