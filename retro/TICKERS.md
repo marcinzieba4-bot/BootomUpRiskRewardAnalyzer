@@ -5271,6 +5271,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2019-03-15 to the end of 2021. FY2015 stays out: two rows of the 20-F for FY2017 would leave a derived €0.01 (59 classes). RICH 143, CHEAP 53, FAIR 13; CHEAP from 2021-02-19, on sales growth of up to +99.8% in BASE from
   2021-07-30 (an artefact of the no-guide rule). Refining throughputs of Q1 and Q2 2020 are the releases' comparison without ADNOC Refining (14 classes). From 2020-07-31 the dividend is the €0.36 floor, from 2021-07-30 €0.86, each
   stated by a release. EV is on the watch list from 2020-01-03, CRYPTO out of scope, ENERGY_TRANSITION not re-filed. From the FY2025 history an excluded year (2015) leaves the ten: the builder stops there.
+  2022-2026 (259 dates, 2022-01-07 to 2026-12-18, none refused; `gen_eni_2022.py`): FY2021 to FY2025 pass the one-off test (FY2024 nearest: items 89% of the profit, 1 class) and FY2015 leaves the ten years with the FY2025 history.
+  CHEAP 111 (all of 2022 and 2023), FAIR 34, RICH 114 (one date in April 2024, then every date from 2024-10-25); the last date is RICH, AVOID. The company's adjusted EPS moves 105 classes, mostly away from RICH. On 51 dates of 2023-2024 the history has no two-year run and XBULL
+  is BULL's rate (`eni2_engine.py.tmpl`). The dividend changes with each May meeting's resolution; the €0.46 extraordinary one of 2026 is no part of it. From the Q1 2026 release Plenitude is a discontinued operation, while FY2025's EPS stands with
+  it. GENAI and GLP1 are out of scope. The Q4 2026 release will restate FY2025 without Plenitude, a loss on nine months' figures: decide its exclusion then.
 <!-- ENI notes end -->
 <!-- SHEL notes start -->
   SHEL (Royal Dutch Shell plc, Class A ADR, NYSE: RDS.A on these dates; CIK 1306965, before 2005 Royal Dutch Petroleum, CIK 85486), the
