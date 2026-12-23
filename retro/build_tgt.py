@@ -15,7 +15,8 @@ Target's fiscal year N ends on the Saturday nearest January 31 of N+1 (fiscal 20
     figure for the year: the last full year's EPS stands),
   - forward revenue growth: the fiscal-year sales growth guide in numbers, else the latest quarter's total revenue growth as published (on
     equal weeks where the release states it),
-  - no margin guide in numbers: no guided step, and the margin signal takes the latest quarter's change.
+  - no margin guide in numbers: no guided step, and the margin signal takes the latest quarter's change; from 2022 a guide in numbers is
+    the guided step (below).
 Total revenues (retail sales and credit card revenues together) are the revenue line of the history, the growth signal and the forward
 growth; the gross margin is on retail sales, the company's own rate; the operating margin is earnings before interest and taxes on total
 revenues. A monthly sales release is not a print: one filed with words on earnings is a dated guide in words, text only.
@@ -24,6 +25,9 @@ factor on online retailing (the WMT encoding); the factor pair nets to zero and 
 From 2018 (retro/README.md, "TGT 2018-2021"): total revenues are sales and other revenue (the standards adopted on 2018-02-04; earnings
 before interest and taxes are operating income less net other expense); a recast 8-K is a vintage; an extra week stays in
 the growth as published; a guide may withdraw its year ('withdrawn': the Q1 FY20 release).
+From 2022 (retro/README.md, "TGT 2022-2026"): an operating margin guide in numbers is method r2's guided margin step (the LOW encoding), a level
+or a change in basis points, measured from the base the guide states; from the Q4 FY24 release the one revenue line is net sales, and the gross
+margin is on it.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it.
@@ -35,6 +39,7 @@ Usage
   python3 retro/build_tgt.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_tgt.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_tgt.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_tgt.py --weekly 2022-01-03 2026-12-18
   python3 retro/build_tgt.py 2008-02-27
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TGT/<AS_OF>
 """
@@ -61,6 +66,7 @@ ENGINE_THRESHOLDS = {"comps": (-2, 1, 5, 6), "gross_margin": (-80, -20, 40, 90),
 RULE_T_KEYS = {"comps": (1, False), "gross_margin": (10, False), "revenue": (1, False), "inventory_gap": (1, True),
                "op_margin": (10, False)}           # (rounding unit, lower is better)
 
+GM_BASE = "the gross margin is on retail sales"                 # the engine's comment while the company's rate was on (merchandise) sales
 CARD_TRIGGER = '"Expense deleverage and card write-offs"'      # the engine's trigger text while Target owned its credit card receivables
 
 
@@ -79,6 +85,14 @@ def fiscal_year(day):
 def eps_rng(lo, hi):
     """an EPS range: '3.13-3.17', or one figure for a point"""
     return money(lo) if lo == hi else f"{money(lo)}-{money(hi)}"
+
+
+def pct_level(lo, hi):
+    return f"{lo:g}%" if lo == hi else f"{lo:g}-{hi:g}%"
+
+
+def bp_range(lo, hi):
+    return f"{lo:+g}bp" if lo == hi else f"{lo:+g} to {hi:+g}bp"
 
 
 def rule_t(rt):
@@ -201,6 +215,9 @@ def build(as_of, facts, raw, spx, engine, out):
     void = {k: wd["published"] for k in wd["withdrawn"] + ["fy_words"]} if wd else {}
     stated = lambda k: next((g for g in reversed(guides) if k in g and g["published"] >= void.get(k, "")), None)
     ge, gr, gw, grw = stated("eps_guide"), stated("rev_guide"), stated("fy_words"), stated("rev_words")
+    # the operating margin guide in numbers (TGT 2022-2026, the LOW rule): one field in either form, a level in percent or a change in basis
+    # points; the last figure stands through words, one-sided bounds and a single quarter's figure
+    gm = next((g for g in reversed(guides) for k in ("op_margin_guide_pct", "op_margin_guide_bp") if k in g and g["published"] >= void.get(k, "")), None)
     if gw and ge and gw["published"] < ge["published"]:
         gw = None                            # a later figure replaces words about an earlier one
     if grw and gr and grw["published"] < gr["published"]:
@@ -228,6 +245,9 @@ def build(as_of, facts, raw, spx, engine, out):
                 f"no {fy_now} EPS figure: '{wd['withdrawn_quote']}' ({wd['doc']})" if wd else f"no {fy_now} EPS figure"]
         if gr:
             bits.append(f"sales {pct_range(*gr['rev_guide'])} ({gr['rev_guide_note']}; {gr['doc']})")
+        if gm:
+            bits.append("operating margin " + (pct_level(*gm["op_margin_guide_pct"]) if "op_margin_guide_pct" in gm else bp_range(*gm["op_margin_guide_bp"]))
+                        + f" ({gm['margin_note']}; {gm['doc']})")
         if gw:
             bits.append(f"{gw['fy_words']} ({gw['doc']}; words, " + ("the figure stands)" if ge else "no figure)"))
         if grw:
@@ -235,8 +255,14 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text = f"{fy_now} guide: " + "; ".join(bits)
     else:
         guide_text = f"{fy_now}: no guide yet"
-    margin_guided = False                          # no margin guide in numbers: no guided step
-    fy_margin_base = h["prev_fy_op_margin"]
+    margin_guided = bool(gm)                       # no margin guide in numbers: no guided step
+    fy_margin_base = prev_margin = h["prev_fy_op_margin"]
+    prev_margin_note, margin_note = h["prev_fy_op_margin_note"], "False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change"
+    if gm:                                         # the step runs from the base the guide states (the ACN and LOW restated-base rule)
+        prev_margin = gm["fy_margin_guide_base"]
+        fy_margin_base = round(sum(gm["op_margin_guide_pct"]) / 2 if "op_margin_guide_pct" in gm else prev_margin + sum(gm["op_margin_guide_bp"]) / 200, 3)
+        prev_margin_note = f"{gm['fy_margin_guide_note']}; {h['prev_fy_op_margin']} in the history: {h['prev_fy_op_margin_note']}"
+        margin_note = f"True: a numeric operating margin guide ({gm['doc']}), so BASE adds the guided step and the signal uses it"
 
     # ── dividend: the latest declared rate ──
     divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
@@ -280,6 +306,9 @@ def build(as_of, facts, raw, spx, engine, out):
     if not card:
         assert engine.count(CARD_TRIGGER) == 1, "the engine's operating-margin trigger changed"
         engine = engine.replace(CARD_TRIGGER, '"Expense deleverage"')
+    if latest.get("gross_margin_on"):              # the company's own rate is on net sales from the Q4 FY24 release (TGT 2022-2026)
+        assert engine.count(GM_BASE) == 1, "the engine's gross margin comment changed"
+        engine = engine.replace(GM_BASE, f"the gross margin is on {latest['gross_margin_on']}")
     theme_summary = "no disruption theme has dated evidence"
     why = h["why"]
     if h.get("why_theme_tail"):                    # from the FY2013 vintage the theme clause follows the theme's status on AS_OF
@@ -392,7 +421,7 @@ EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["norma
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # total revenues, USD bn
 SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # diluted, millions
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
-PREV_FY_MARGIN = {h["prev_fy_op_margin"]}   # operating margin, {h["prev_fy_op_margin_note"]}
+PREV_FY_MARGIN = {prev_margin}   # operating margin, {prev_margin_note}
 TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
 NET_INTEREST_B = {h["net_interest_b"]}   # {h["net_interest_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
@@ -407,7 +436,7 @@ EPS_LABEL       = {R(eps_label)}
 FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_kind}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-MARGIN_GUIDED   = {margin_guided}   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
+MARGIN_GUIDED   = {margin_guided}   # {margin_note}
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fy_rev) / 2 / 100):.2f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
