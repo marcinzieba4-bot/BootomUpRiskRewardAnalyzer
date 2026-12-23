@@ -5,10 +5,12 @@ after it changes (a fact that changes nothing there is 'inert').
 
     python3 retro/generators/cvx/controls_cvx.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/cvx/controls_cvx.py --from 2010-01-01 --to 2013-12-31 --start 2009-07-01 --end 2013-12-31
+    python3 retro/generators/cvx/controls_cvx.py --from 2014-01-01 --to 2017-12-31 --start 2013-07-01 --end 2017-12-31
 
 Each print's total revenues are raised by $1,000M (with the figures derived from them) and its production by 10 thousand barrels a
 day; each Q4 print's full-year EPS by $0.10; each vintage's latest and earliest EPS by $0.01; each outlook's and interim update's
-words and each company matter's are replaced; each dividend is set to $0.99 a quarter."""
+words and each company matter's are replaced; each dividend is set to $0.99 a quarter. An excluded year's note is replaced (it has no
+EPS to raise); an energy-transition event's words are replaced and it is visible from the theme's live date (2014-2017)."""
 import argparse
 import contextlib
 import copy
@@ -60,6 +62,9 @@ for i, p in enumerate(facts0["prints"]):
     if inside(p):
         cs.append((f"{p['quarter']} print, revenue +$1,000M and production +10", p["published"], lambda f, i=i: raise_print(f["prints"][i])))
         if p.get("fy_actual"):
+            if p["fy_actual"]["eps_normalized"] is None:
+                cs.append((f"{p['quarter']} print, excluded year's note replaced", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(excluded_note="CONTROL")))
+                continue
             cs.append((f"{p['quarter']} print, full-year EPS +$0.10", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(
                 eps_normalized=round(f["prints"][i]["fy_actual"]["eps_normalized"] + 0.10, 2))))
 for i, v in enumerate(facts0["history_vintages"]):
@@ -79,6 +84,11 @@ for i, d in enumerate(facts0["dividends"]):
 for i, m in enumerate(facts0.get("company_matters", [])):
     if inside(m):
         cs.append((f"company matter {m['key']} ({m['doc']}) replaced", m["published"], lambda f, i=i: f["company_matters"][i].update(quote="CONTROL")))
+live = {k: t["live_from"] for k, t in B.retro_tool.load_taxonomy()["themes"].items()}
+for i, e in enumerate(facts0["events"]):
+    if inside(e):
+        cs.append((f"{e['theme']} event ({e['doc']}) replaced", max(e["published"], live[e["theme"]]), lambda f, i=i: f["events"][i].update(
+            heading="CONTROL", risk_quote="CONTROL", offering="CONTROL")))
 base = build_all(facts0)
 
 

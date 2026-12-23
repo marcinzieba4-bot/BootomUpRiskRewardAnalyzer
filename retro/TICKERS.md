@@ -4789,6 +4789,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010-2013 (`gen_cvx_2010.py` appends, `sens_cvx_2010.py`): EPS GAAP in 2009-2012, no year excluded; CLOUD out of scope; Atlas, the downstream
   restructuring and disposals, Ecuador, Frade, Richmond and Browse are text only (`company_matters`, to the next 10-K); two updates of 2013 say
   nothing of earnings; FAIR 89, RICH 80, CHEAP 40; keeping 2009 in decides 119 classes, production growth as BASE 77, 2002's treatment 57-75.
+  2014-2017 (`gen_cvx_2014.py` appends, `sens_cvx_2014.py`; 209 dates, 2014-01-03 to 2017-12-29, none refused): EPS GAAP in 2013-2015; FY2016, a loss
+  with no company figure, excluded (FY15's $2.45 anchors 2016 and 2017; "10-yr ex-FY16"); the interim updates end in July 2014; 10-Q outlook revisions are
+  display only; ECOMMERCE and STREAMING out of scope, ENERGY_TRANSITION on the watch list from 2015-12-18 (text only; the builder now refuses from EV,
+  2020-01-01); RICH 201, FAIR 8; excluding 2015 too would move 25 classes, 2009 out 10, production growth as BASE 0. The tax law of December 2017 is in no
+  filing of the range.
 <!-- CVX notes end -->
 <!-- PSX notes start -->
   PSX (Phillips 66, NYSE: PSX, CIK 1534701), the hundred-and-twentieth ticker, sits in `staging/retrospective/PSX` (2012-08-02 to 2013-12-31,
