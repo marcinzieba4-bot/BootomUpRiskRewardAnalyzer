@@ -17,7 +17,8 @@ The fiscal year is the calendar year. The method r2 inputs map as follows (retro
   - a Q4 release extends the history, and restates the year before, until the next 10-K.
 The outlook's parts (openings, overhead, tax, capital spending) and the monthly sales releases are text or left out, never inputs.
 The kind is DURABLE. The builder refuses events, and guides in numbers, until their encoding is decided. An outlook sentence on the results as a
-whole that gives no figure of its own (July 2012, July and October 2013) is text like the rest of the outlook.
+whole that gives no figure of its own (July 2012, July and October 2013) is text like the rest of the outlook. So are the targets for 2016 of
+2015-11-10 (Systemwide sales and operating income growth), figures that no input of the method takes.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it.
@@ -27,6 +28,7 @@ Output goes to staging/retrospective/MCD until the series is added to the archiv
 Usage
   python3 retro/build_mcd.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_mcd.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_mcd.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_mcd.py 2008-01-29
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MCD/<AS_OF>
 """
@@ -118,8 +120,9 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(int(k) for k in h["eps_normalized"]) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json that is live by the end of 2013 is scoped to restaurants (OFFSHORE is scoped to IT services, CLOUD to
-    # on-premise computing, and no 10-K to FY2012 uses either word), so the watch list is empty and an event needs its encoding decided first
+    # no disruption theme in taxonomy_eras.json that is live by the end of 2017 is scoped to restaurants (OFFSHORE is scoped to IT services, CLOUD to
+    # on-premise computing, ECOMMERCE to physical retail, STREAMING to television, ENERGY_TRANSITION to fossil fuels, and no 10-K to FY2016 names a cloud,
+    # offshoring, e-commerce or streaming), so the watch list is empty and an event needs its encoding decided first
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the MCD builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
@@ -162,9 +165,12 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label, fwd_short, fwd_period = f"no {fy_now} revenue guide, {latest['quarter']} revenue ex-currency", f"{latest['quarter'][:2]} revenue ex-currency", latest["quarter"]
     fwd_kind = f"no revenue guide in numbers: {latest['quarter']} revenue growth excluding currency translation, as the release states it ({latest['revenue_pct']:+.1f}% reported)"
     fy_rev, fy_rev_label = fwd, f"{latest['quarter']} revenue growth excluding currency applied to the year (no {fy_now} revenue guide in numbers)"
+    standing = []
     if guides:
         g = guides[-1]
-        guide_text = f"{fy_now} outlook ({g['doc']}): '{g['no_figure']}'; {g['words']}"
+        guide_text = f"{fy_now} outlook ({g['doc']}): " + (f"'{g['no_figure']}'; " if g.get("no_figure") else "") + g["words"]
+        standing += [x for x in guides[:-1] if x.get("standing")]       # targets for the year itself in figures no input uses (2016: Systemwide sales, operating income)
+        guide_text += "".join(f"; targets of the {x['doc']}, standing: {x['standing']}" for x in standing)
     else:
         guide_text = f"{fy_now}: no outlook yet"
     # words on the current quarter's earnings in a monthly sales release, shown until that quarter is reported
@@ -227,7 +233,7 @@ def build(as_of, facts, raw, spx, engine, out):
     renames = [n for n in facts.get("company_names", []) if h["published"] < n["published"] <= as_of]
     company = renames[-1]["name"] if renames else h["company"]
     exchange = h["exchange"]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides[-1:]] + [w["source"] for w in words]
+    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides[-1:] + standing] + [w["source"] for w in words]
            + ([dividend_src] if dividend_src else []) + [n["source"] for n in renames] + [public[i - 1]["source"]])
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "MC0", "published": as_of, "title": "Yahoo Finance daily prices, MCD and S&P 500, truncated at AS_OF",
@@ -244,6 +250,12 @@ def build(as_of, facts, raw, spx, engine, out):
                (f"; EPS: {latest['eps_note']}" if latest.get("eps_note") else "")
     segs = ", ".join(f"{n} ${b:.2f}B {g:+.0f}%" for n, b, g in latest["segments"])
     volumes = f"Segments (growth ex-currency): {segs}; comparable sales a year earlier {latest['comps_prior']:+.1f}%{eps_note}"
+    # a shareholders' deficit (from the FY2016 10-K) is named as one
+    equity = f"${h['equity_b']:.2f}B of equity" if h["equity_b"] >= 0 else f"a shareholders' deficit of ${-h['equity_b']:.2f}B"
+    if h.get("groups_reported"):                  # the segments recast by an 8-K that gives revenues but no growth excluding currency
+        label = '% ex-currency in {GROUPS_BASIS.split()[0]}"'
+        assert engine.count(label) == 1
+        engine = engine.replace(label, '% as reported in {GROUPS_BASIS.split()[0]}"')
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -319,7 +331,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} total revenues {h['prev_fy_sales_growth']:+.1f}% on comparable sales {h['prev_fy_comps']:+.1f}%, {h['prev_fy_restaurants']}; {latest['quarter'].split()[0]} Company-operated margin {latest['restaurant_margin']:.2f}% ({latest['restaurant_margin_bp']:+.1f}bp)")}
-BALANCE_TEXT    = {R(f"Total debt ${h['debt_b']:.2f}B against ${h['equity_b']:.2f}B of equity at the end of {h['fcf_label']}, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B ({h['fcf_note']}), dividend ${dividend:.2f} a year")}
+BALANCE_TEXT    = {R(f"Total debt ${h['debt_b']:.2f}B against {equity} at the end of {h['fcf_label']}, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B ({h['fcf_note']}), dividend ${dividend:.2f} a year")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(latest["cash_return_text"])}
 THEME_FACTORS   = {R(factors)}

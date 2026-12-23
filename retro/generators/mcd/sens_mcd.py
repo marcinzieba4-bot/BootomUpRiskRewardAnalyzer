@@ -4,6 +4,7 @@ classify offline with retro_tool's own classifier. No outcome is read.
 
     python3 retro/generators/mcd/sens_mcd.py SCRATCH                              # 2008-2009, 105 dates
     python3 retro/generators/mcd/sens_mcd.py SCRATCH 2010-01-01 2013-12-31       # 2010-2013, 209 dates
+    python3 retro/generators/mcd/sens_mcd.py SCRATCH 2014-01-06 2017-12-31       # 2014-2017, 208 dates
 """
 import contextlib
 import copy
@@ -86,9 +87,12 @@ sig = lambda v: [(f'float(LATEST["{k}"])', v) for k in KEYS] + [('3.0, 7.0, LATE
 
 
 def without_items():
-    """The operating margin change of Q4 2009 to Q1 2011 without impairment and other charges (credits), from the releases' own rows (derived)."""
+    """The operating margin change without the one-off items the releases list (derived): Q4 2009 to Q1 2011 from the impairment row, 2015 to 2017 from the
+    amounts in the releases' own words (Q4 2015's from the Q4 2016 release)."""
     f = copy.deepcopy(facts0)
-    items = {"Q4 FY09": (-62.0, 5.0), "Q1 FY10": (30.8, 1.2), "Q4 FY10": (-12.1, -62.0), "Q1 FY11": (0.0, 30.8)}
+    items = {"Q4 FY09": (-62.0, 5.0), "Q1 FY10": (30.8, 1.2), "Q4 FY10": (-12.1, -62.0), "Q1 FY11": (0.0, 30.8),
+             "Q1 FY15": (195.0, 0.0), "Q2 FY15": (45.0, 0.0), "Q4 FY15": (-61.0, 0.0), "Q1 FY16": (0.0, 195.0), "Q2 FY16": (230.0, 45.0), "Q3 FY16": (128.0, 0.0),
+             "Q4 FY16": (-16.0, -61.0), "Q2 FY17": (0.0, 230.0), "Q3 FY17": (-739.0, 128.0)}
     for p in f["prints"]:
         if p["quarter"] in items:
             r = p["raw"]
@@ -111,7 +115,12 @@ V = [
     ("every item the 10-Ks list per share out of 2003-2010 (derived)", eps(y2003=1.44, y2004=1.92, y2005=1.97, y2006=2.37, y2007=2.97, y2008=3.67, y2009=3.98, y2010=4.60), engine0, []),
     ("2009 without its $0.13 of listed gains ($3.98, derived)", eps(y2009=3.98), engine0, []),
     ("2010 without its $0.02 net charge ($4.60, derived)", eps(y2010=4.60), engine0, []),
-    ("operating margin change without impairment items, Q4 2009 to Q1 2011 (derived)", without_items(), engine0, []),
+    ("2014 without its $0.54 of listed items ($5.36, derived)", eps(y2014=5.36), engine0, []),
+    ("2015 without its $0.18 of listed items ($4.98, derived)", eps(y2015=4.98), engine0, []),
+    ("2016 without its $0.32 of charges in Q2 and Q3 ($5.76, derived)", eps(y2016=5.76), engine0, []),
+    ("2014, 2015 and 2016 without them (derived)", eps(y2014=5.36, y2015=4.98, y2016=5.76), engine0, []),
+    ("the 2016 target of 5-7% operating income growth as BASE growth in 2016", facts0, engine0, [(FWD, '    fwd = [6.0 if cur_fy == 2016 else latest["revenue_cc"]] * 2\n')]),
+    ("operating margin change without the listed one-off items (derived)", without_items(), engine0, []),
     ("the July 2012 words on operating income as 6% growth in BASE", facts0, engine0, [(FWD, '    fwd = [6.0 if latest["quarter"] == "Q2 FY12" else latest["revenue_cc"]] * 2\n')]),
     ("the last four quarters' EPS as current-year EPS", facts0, engine0, [("    eps_now = eps_hist[cur_fy - 1]\n", f"    eps_now = {TTM!r}[latest['quarter']]\n")]),
     ("BASE on revenue growth as reported", facts0, engine0, [(FWD, '    fwd = [latest["revenue_pct"]] * 2\n')]),
