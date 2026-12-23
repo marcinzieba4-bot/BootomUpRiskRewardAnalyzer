@@ -41,11 +41,16 @@ to zero, the theme signal at 2/4, text only), while the other live themes are na
 Other International comparable sales are shown apart from the first release that splits them (Q4 FY15); and a print accepted after the close,
 so dated the next trading day, may meet that day's close when it is the week's last (the MU rule).
 
+2018-2021 adds one field and no encoding: words on one quarter ('quarter', with their own 'words_label') leave the text once that quarter's print is out
+(the April 2020 cost estimate, a one-sided bound like the July 2008 warning). EV (2020-01-01, its scope names fuel retail) and CRYPTO (2020-10-21) are read on each 10-K in force ('theme_reads')
+and stay out of scope, because no 10-K names electric vehicles or crypto; a theme put on the watch list needs the company's own words (the WMT rule).
+
 Usage
   python3 retro/build_cost.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_cost.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_cost.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_cost.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_cost.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COST/<AS_OF>
 """
 import argparse
@@ -71,13 +76,13 @@ SYMBOL = "COST"
 HISTORY_YEARS = 10
 LAST_SPLIT = "2000-01-14"          # Yahoo's date of the last split; every per-share fact comes from a filing after it
 # the guide fields this builder has an encoding for; any other field needs its encoding decided first
-GUIDE_KEYS = {"fy", "published", "source", "doc", "note", "eps_guide", "eps_quote", "sales_guide_pct", "sales_quote", "eps_words"}
+GUIDE_KEYS = {"fy", "published", "source", "doc", "note", "eps_guide", "eps_quote", "sales_guide_pct", "sales_quote", "eps_words", "quarter", "words_label"}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"comps": (1, 4, 8, 11), "gross_margin": (-30, -10, 0, 20), "sales": (4, 8, 11, 17), "membership": (6, 9, 13, 21),
                      "op_margin": (-70, -40, 0, 60)}
 RULE_T_KEYS = {"comps": 1, "gross_margin": 10, "sales": 1, "membership": 1, "op_margin": 10}       # rounding unit
-# the live themes this builder has read for a membership-warehouse retailer (the last three in 2014-2017)
-THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+# the live themes this builder has read for a membership-warehouse retailer (ECOMMERCE to ENERGY_TRANSITION in 2014-2017, EV and CRYPTO in 2018-2021)
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
 
 
 def fiscal_year_end(n):
@@ -217,7 +222,8 @@ def build(as_of, facts, raw, spx, engine, out):
     guides = [g for g in pub_guides if g["fy"] == cur_fy]
     stated = lambda k: next((g for g in reversed(guides) if k in g), None)
     ge, gs = stated("eps_guide"), stated("sales_guide_pct")
-    words = [g for g in guides if g.get("eps_words") and (not ge or g["published"] > ge["published"])]
+    words = [g for g in guides if g.get("eps_words") and (not ge or g["published"] > ge["published"])
+             and g.get("quarter") not in {p["quarter"] for p in public}]          # words on one quarter stand until its print
     if ge:
         eps_now = round(sum(ge["eps_guide"]) / 2, 4)
         eps_label = f"{fy_e} EPS, guide midpoint ({rng(ge['eps_guide'], usd=True)}, {ge['doc']})"
@@ -237,7 +243,7 @@ def build(as_of, facts, raw, spx, engine, out):
             if latest["sales_pct"] != latest["sales_pct_reported"] else " as reported")
     fy_rev_label = f"{fy_now} net sales guide" if gs else f"{latest['quarter']} net sales growth applied to the year (no {fy_now} net sales guide in numbers)"
     bits = [f"EPS {rng(ge['eps_guide'], usd=True)} ('{ge['eps_quote']}', {ge['doc']})" if ge else f"no {fy_now} EPS guide in numbers"]
-    bits += [f"EPS words, no field: '{g['eps_words']}' ({g['doc']}; {g['note']})" for g in words]
+    bits += [f"{g.get('words_label', 'EPS words')}, no field: '{g['eps_words']}' ({g['doc']}; {g['note']})" for g in words]
     bits += [f"net sales {rng(gs['sales_guide_pct'])} ('{gs['sales_quote']}', {gs['doc']})" if gs else f"no {fy_now} net sales or margin guide in numbers"]
     if latest.get("warehouse_plan"):
         bits.append(f"openings, display only: '{latest['warehouse_plan']}' ({latest['source']})")

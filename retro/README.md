@@ -86193,7 +86193,7 @@ The next range needs: the Q4 2026 release and the FY2026 10-K (merger costs and 
 
 <!-- end of DVN -->
 
-## COST (Costco Wholesale Corporation): the hundred-and-twenty-fourth ticker, in staging, 2008-2017
+## COST (Costco Wholesale Corporation): the hundred-and-twenty-fourth ticker, in staging, 2008-2021
 
 The COST series shares only the machinery with the other tickers: its own fact sheet (`retro/facts/COST.json`, generated from the filings
 by `retro/generators/cost/gen_cost.py`), builder (`retro/build_cost.py`) and engine (`retro/templates/cost_engine.py.tmpl`, the LOW signal
@@ -86510,6 +86510,104 @@ Judgement calls that could carry hindsight:
 For the next range (2018-2021): write `gen_cost_2018.py` the same way on top of `gen_cost_2014.py`; the next source id is `CO73`. The history starts from the FY2017 10-K (fiscal 2008-2017).
 EV and CRYPTO go live in 2020: the builder refuses dates from then until `THEMES_READ` and each vintage's `theme_reads` cover them, and each 10-K needs its ECOMMERCE event. Test the fiscal
 year in which the tax law of December 2017 takes effect on its own Q4 release.
+
+### COST 2018-2021: the tax law, the pandemic, a fourth special dividend, EV and CRYPTO out of scope, every date RICH
+
+209 dates, 2018-01-05 to 2021-12-31, none refused; the 522 models of 2008-2017 rebuild byte for byte. Built without opening their outcomes, series or
+findings. `gen_cost_2018.py` loads `gen_cost_2014.py`, which regenerates the 2008-2017 sheet from the filings, and asserts every earlier fact on disk equal to it.
+
+```bash
+python3 retro/tools/edgar.py fetch 909832 DIR --from 2018-01-01 --to 2021-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q     # next to the downloads above
+python3 -I retro/generators/cost/gen_cost_2018.py --filings DIR     # writes the sheet and DIR/checklist_cost_2018.json (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_cost_2018.json     # 393/393
+python3 retro/build_cost.py --weekly 2018-01-01 2021-12-31          # 209 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COST/201[89]*/ staging/retrospective/COST/202[01]*/ --no-index
+python3 retro/generators/cost/controls_cost.py 2018-01-01 2021-12-31                 # 83 controls
+python3 retro/generators/cost/sens_cost.py SCRATCH 2018-01-01 2021-12-31 1 2         # then 2 2: the calls below, in two halves
+for c in 2018-01-01 2018-03-08 2018-04-25 2018-06-01 2018-10-05 2018-10-26 2018-12-14 2019-03-08 2019-04-30 2019-05-31 2019-10-04 2019-10-11 \
+         2019-12-13 2020-01-01 2020-03-06 2020-04-16 2020-04-20 2020-05-29 2020-09-25 2020-10-07 2020-10-21 2020-11-18 2020-12-11 2021-03-05 2021-04-15 \
+         2021-05-28 2021-09-24 2021-10-06 2021-12-10 2022-01-01; do python3 retro/tools/firewall.py $c COST; done
+```
+
+`--check` of the three earlier generators now reports a difference, because the sheet on disk holds the later ranges too; use `gen_cost_2018.py --check`.
+Rebuild with the ranges given above only: a range cut or joined at another year end writes dates that are not in the archive (2009-01-02, 2014-01-03, 2018-12-31).
+
+Read: the sixteen earnings releases of Q2 FY18 to Q1 FY22; the same passages of the FY2018 to FY2021 10-Ks as before; every other 8-K of 2018-2021 by its
+release or item. The 10-Qs were searched for forecasts (warehouse openings, no figure for EPS, sales or margin), the pandemic, electric vehicles and crypto.
+**Not read:** the proxy statements, the conference calls and the sales recordings. Sources `CO73`-`CO98`. Decided on 2026-12-23, before any date of the
+range was built or scored:
+
+- **Every earnings release was accepted after the close** and is dated the next trading day. Fifteen of the sixteen land on a Friday, the week's last day, and meet
+  that day's close (the MU rule); Q2 FY18 is dated Thursday, 2018-03-08. The 10-Ks are dated 2018-10-26 (accepted at 09:21 ET), 2019-10-11,
+  2020-10-07 and 2021-10-06.
+- **EPS of fiscal 2018-2021 as reported:** $7.09, $8.26, $9.02, $11.27. The releases price single items, but none gives the year's EPS without them (the rule of fiscal
+  2011, 2013, 2015 and 2017). No year is excluded: every listed item is a small part of its year.
+  - fiscal 2018, the year of the December 2017 tax law: the FY2018 10-K gives $142 million and $43 million of expense against a $166 million benefit, close to nothing
+    net. The Q2 FY18 release's $0.17 stays in that quarter, and the year's one priced item is a $0.09 tax benefit on stock-based compensation;
+  - fiscal 2019: a net benefit of $0.07 "from primarily non-recurring items";
+  - fiscal 2020: COVID-19 wage and sanitation costs of $0.47 in the third quarter and $0.47 in the fourth;
+  - fiscal 2021: COVID-19 premium wages of $0.35, $0.41 and $0.09, a write-off of $0.14, and $0.16 of tax benefit on the special dividend.
+- **Q4 FY18 has 16 weeks against 17,** as published: its 5.0% sets BASE from 2018-10-05 to 2018-12-07 (the Q4 FY13 rule).
+- **The new revenue standard** (ASC 606) applies from fiscal 2019 without restating fiscal 2018, so net sales growth is read as published. The releases of fiscal 2019 give comparable
+  sales without gasoline, currency and that change in one column: shown beside the signal, as before.
+- **Still no guide in numbers** for a year's EPS, sales or margin, in any filing of the range: current-FY EPS is the last full year's, BASE the latest quarter's net sales growth.
+- **The pandemic enters with the 8-K of 2020-04-17** (accepted after the close, so public from 2020-04-20). Its one figure, operating expenses that "we currently estimate will exceed $250 million
+  for the fiscal quarter ending May 10, 2020", is a one-sided bound on one quarter: words and no field, like the warning of 2008-07-23, shown on 2020-04-24 to 2020-05-22 until the quarter's own
+  release prices it ($0.47 a share, public 2020-05-29). The Q2 FY20 release (2020-03-06) speaks of the virus only about February's sales, a monthly figure that the
+  monthly-sales rule leaves out; the dividend 8-K of 2020-04-16 names it only among its risk factors.
+- **The FY2021 10-K has no five-year table** (Item 6 reserved, the ACN rule): it supplies fiscal 2019-2021 from its statement of income; fiscal 2016-2018 keep the FY2020 10-K.
+- **Dividends** from the first filing that states each rate: $2.28 (2018-04-25), $2.60 (2019-04-30), $2.80 (2020-04-16), $3.16 (2021-04-15).
+- **The $10.00 special dividend** (public 2020-11-18) is words beside the rate until the next one, as before. The 10-Ks print no quarterly price ranges after FY2018's, so
+  Yahoo's closes are checked against them only to September 2018 (two quarters, equal to the cent).
+- **ECOMMERCE stays on the watch list** in each 10-K's competition risk factor (from FY2019 without "with digital devices"), against its share of online sales: 4%, 4%, 6%
+  and 7% of net sales. Text only.
+- **EV (live from 2020-01-01) and CRYPTO (2020-10-21) are out of scope** (`theme_reads`). EV's scope names fuel retail and Costco sells gasoline, but no 10-K or 10-Q of the range names electric
+  vehicles, and a watch item needs the company's own words (the WMT and PSX rule). No 10-K mentions crypto. CLOUD, STREAMING and ENERGY_TRANSITION as before.
+- **Adds nothing:** the 8-Ks that repeat a dividend rate, the repurchase reauthorization of 2019-04-30, the notes of April 2020 and the purchase of Innovel (the balance sheet line stays the
+  last 10-K's), and the officer, bylaw, pay and vote 8-Ks. The material weakness in internal control is in the Q4 FY18 print's note. No sales release came on an 8-K of its own.
+
+Checks, all before any outcome: `retro_tool run` passes on 209 of 209 dates, with 3 year warnings (December 2018), all the Q1 FY19 release's own "prior to Fiscal Year 2019". Verbatim 393/393.
+Leak scan: 0 hits in 76,718 pairs (positive control 209 of 209). `forward_refs.py`: 0 hits. `selftext.py`: 0 misses in 253 tokens. Controls: 83, none changes an earlier date, all
+change the first date on or after publication. **Firewall:** 0 files changed and no planted text at all 30 cutoffs; COST's block now also plants the EV and CRYPTO readings.
+
+Seen in the build (method behaviour, not tuned):
+- **Classes: RICH 209.** Tiers: AVOID 207, WATCHLIST 2 (2018-12-21 and 2018-12-28). RICH now runs unbroken from 2010-09-10.
+- The price is 27.4x (2018-12-21) to 51.6x (2021-09-10) the last full year's EPS, never below the 80th percentile of its own ten years.
+- Ratio B is infinite on 134 dates (2018: 16, 2019: 35, 2020: 49, 2021: 34). The adjusted gap runs from -2.46 (2019-09-06) to -0.81 (2021-02-12).
+- The proxy composite is 2.15 on Q1 FY18, 2.35 and 2.30 on Q2 and Q3, 1.70 on Q4, 1.70-2.25 in fiscal 2019, 2.25 and 1.85 on Q1 and Q2 FY20, 2.10 on Q3, then 2.40-2.95.
+- Robustness: RICH in all eight variants on 208 dates, in seven on 2021-02-26.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| fiscal 2018 without its stock-compensation tax benefit ($7.00) | 0 | 1 |
+| fiscal 2019 without its non-recurring net benefit ($8.19) | 0 | 0 |
+| fiscal 2020 without its COVID-19 costs ($9.96) | 0 | 2 |
+| fiscal 2021 without its COVID-19 wages, write-off and special-dividend tax benefit ($12.10) | 0 | 0 |
+| fiscal 2013, 2015 and 2017 to 2021 without their priced items | 0 | 2 |
+| fiscal 2012 or 2017 at 52/53 of its EPS | 0 | 0 |
+| Q4 FY18 growth at equal weeks | 0 | 0 |
+| current-FY EPS as the last four quarters' EPS | 0 | 11 |
+| closes before each special dividend reduced in proportion | 0 | 2 |
+| BASE plus the stated currency and gasoline effect on comparable sales | 0 | 0 |
+| comparable sales without currency and gasoline as the signal | 0 | 0 |
+| ECOMMERCE left off the watch list | 0 | 0 |
+| BASE growth 3 points lower / higher | 0 / 0 | 0 / 0 |
+| a five-year P/E window | 1 | 18 |
+| every data signal at BEAR / at XBULL | 0 / 2 | 0 / 0 |
+
+The classes that move are 2021-02-26 (the window) and 2018-12-21 and 2018-12-28 (the signals), each to FAIR.
+
+Judgement calls that could carry hindsight:
+- EV out of scope for a gasoline retailer, by a builder who knows how that theme developed: the 10-Ks' silence decides it, text only;
+- the February 2020 words left out, so the 7 dates from 2020-03-06 to 2020-04-17 do not mention the pandemic although a release did: the monthly-sales rule, text only;
+- fiscal 2020 and 2021 with their COVID-19 costs, and fiscal 2018 with the tax law's effects (no class each);
+- ECOMMERCE as a watch item, DURABLE rather than CYCLICAL (class label only), and the unread documents.
+
+For the next range (2022-2026): write `gen_cost_2022.py` the same way on top of `gen_cost_2018.py`; the next source id is `CO99`. The history starts from the FY2021 10-K (fiscal 2012-2021), and
+that 10-K has no five-year table: check the next ones, and without one keep each year older than the three of the statement of income from the 10-K that last reported it. GENAI
+(2022-11-30) and GLP1 (2023-08-08) go live: `THEMES_READ` and each vintage's `theme_reads`.
 
 <!-- end of COST -->
 

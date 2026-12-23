@@ -4,7 +4,7 @@ and classify offline with retro_tool's own classifier. No outcome is read.
 
     python3 retro/generators/cost/sens_cost.py <scratch-out> [START END [PART PARTS]]      # default 2008-01-01 2009-12-31
 
-From 2010 on, and again from 2014 on, the list is the later range's own; PART of PARTS (1 2, then 2 2) runs a share of it, so that no run is long.
+From 2010 on, and again from 2014 and 2018 on, the list is the later range's own; PART of PARTS (1 2, then 2 2) runs a share of it, so that no run is long.
 """
 import collections, contextlib, copy, functools, io, json, multiprocessing, os, re, runpy, shutil, sys, types
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -139,6 +139,24 @@ if START >= "2014":          # ── 2014-2017: the calls of that range (retro/
            "    _f = {e: _cut(e) for e in [min(raw)] + sorted(%r)}\n"
            "    px = {d: tuple(v * fx * _f[max(e for e in _f if e <= d)] for v in hlc) for d, hlc in raw.items()}\n" % (SPECIAL, SPECIAL)), None),
          ("ECOMMERCE left off the watch list", None, ('    if "ECOMMERCE" in [k for _, k, _ in live]:\n', '    if False:\n'), None)]
+if START >= "2018":          # ── 2018-2021: the calls of that range (retro/README.md, "COST 2018-2021") ──
+    SPECIAL = {**SPECIAL, "2020-12-01": 10}
+    ITEMS = {"2013": 4.49, "2015": 5.24, "2017": 5.82, "2018": 7.00, "2019": 8.19, "2020": 9.96, "2021": 12.10}
+    keep = [v for v in V if v[0].startswith(("BASE growth", "a five-year", "every data", "comparable sales without", "ECOMMERCE left", "fiscal 2012 at", "fiscal 2017 at"))]
+    V = [V[0], *keep,
+         ("fiscal 2018 without its stock-compensation tax benefit ($7.00)", many({"2018": 7.00}), None, None),
+         ("fiscal 2019 without its non-recurring net benefit ($8.19)", many({"2019": 8.19}), None, None),
+         ("fiscal 2020 without its COVID-19 costs ($9.96)", many({"2020": 9.96}), None, None),
+         ("fiscal 2021 without its COVID-19 wages, asset write-off and special-dividend tax benefit ($12.10)", many({"2021": 12.10}), None, None),
+         ("fiscal 2013, 2015 and 2017 to 2021 without their priced items", many(ITEMS), None, None),
+         ("Q4 FY18 growth at equal weeks", lambda f: growth(f, {"Q4 FY18": scale(17, 16)}), NOCHECK, None),
+         ("current-FY EPS as the last four quarters' EPS instead of the last full year's", None,
+          ("        eps_now = eps_hist[last_fy]\n", '        eps_now = round(sum(p["eps_q"] for p in public[-4:]), 2)\n'), None),
+         ("closes before each special dividend's ex-date less the dividend, in proportion", None,
+          ("    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}\n",
+           "    _cut = lambda d: math.prod(1 - a / raw[max(x for x in raw if x < e)][2] for e, a in %r.items() if d < e <= as_of)\n"
+           "    _f = {e: _cut(e) for e in [min(raw)] + sorted(%r)}\n"
+           "    px = {d: tuple(v * fx * _f[max(e for e in _f if e <= d)] for v in hlc) for d, hlc in raw.items()}\n" % (SPECIAL, SPECIAL)), None)]
 if len(sys.argv) > 5:
     part, parts = int(sys.argv[4]), int(sys.argv[5])
     V = [V[0]] + V[1:][part - 1::parts]

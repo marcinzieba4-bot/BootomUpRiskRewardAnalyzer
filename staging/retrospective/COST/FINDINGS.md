@@ -162,3 +162,58 @@ By the P/E's percentile in its own ten years, by Ratio B and by the proxy compos
 
 One stock in one rising market, with two-year windows that overlap almost entirely: perhaps two independent observations. The percentile result now holds in two
 ranges, but they share the same rise of one multiple.
+
+# COST retrospective, 2018-2021: findings (HINDSIGHT)
+
+Labels only, computed after every model of the range was built, validated, committed and firewall-tested. No rule, parameter or encoding changes because of them.
+
+## The numbers
+
+209 weekly dates, 2018-01-05 to 2021-12-31 (`python3 retro/generators/cost/findings_tables.py --from 2018-01-01 --to 2021-12-31`), medians per group, columns as
+above.
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RICH | 209 | +27.2 | +15.9 | +55.9 | +28.5 | +95.3 | +47.1 | +40.0 | -22.2 | 0/209 |
+| 2018 H1 | 26 | +25.9 | +17.8 | +59.2 | +44.3 | +98.2 | +41.6 | +46.4 | -22.2 | 0/26 |
+| 2018 H2 | 26 | +29.9 | +19.1 | +56.3 | +32.4 | +109.2 | +46.5 | +37.4 | -21.0 | 0/26 |
+| 2019 H1 | 26 | +28.9 | +24.2 | +59.5 | +11.4 | +139.0 | +76.3 | +42.2 | -20.5 | 0/26 |
+| 2019 H2 | 26 | +24.5 | +8.5 | +66.7 | +11.9 | +80.4 | +45.0 | +33.2 | -20.5 | 0/26 |
+| 2020 H1 | 26 | +26.1 | -10.7 | +70.9 | +28.0 | +70.3 | +29.8 | +56.6 | -20.5 | 0/26 |
+| 2020 H2 | 27 | +37.0 | +3.0 | +41.7 | +27.1 | +67.6 | +30.6 | +45.5 | -31.5 | 0/27 |
+| 2021 H1 | 25 | +45.4 | +32.4 | +37.3 | +33.1 | +111.4 | +79.2 | +37.5 | -31.5 | 0/25 |
+| 2021 H2 | 27 | +4.6 | +20.1 | +21.0 | +19.7 | +95.7 | +66.3 | +9.2 | -31.5 | 0/27 |
+
+2-year scenario landing: RICH XBULL 209
+
+By the P/E's percentile in its own ten years, by Ratio B and by the proxy composite of the signals (2-year medians; the hurdle is 15%/yr, +32.25% in two years):
+
+| group | dates | 2y total % | 2y vs SPY | cleared the hurdle | beat SPY |
+|---|---|---|---|---|---|
+| percentile 80-89 | 2 | +93.3 | +37.1 | 2 | 2 |
+| percentile 90-96 | 32 | +69.5 | +36.2 | 32 | 31 |
+| percentile 97-99 | 72 | +62.5 | +31.7 | 65 | 72 |
+| percentile 100 | 103 | +51.6 | +25.4 | 78 | 103 |
+| Ratio B finite | 75 | +60.6 | +36.3 | 71 | 74 |
+| Ratio B infinite | 134 | +52.8 | +25.4 | 106 | 134 |
+| proxy composite up to 2.00 | 62 | +70.9 | +23.5 | 62 | 61 |
+| proxy composite 2.01-2.40 | 92 | +57.6 | +34.5 | 91 | 92 |
+| proxy composite above 2.40 | 55 | +30.4 | +24.0 | 24 | 55 |
+
+## What the series suggests (hypotheses)
+
+- **RICH failed on every date.** 177 of the 209 dates cleared the hurdle, 208 beat SPY and none missed both, so no call is a hit. The lowest two-year return is
+  +9.5% (2021-11-19). Every date landed in the XBULL scenario: the models' whole range of outcomes was too low.
+- **The percentile ranked returns for the third range in a row:** the median two-year return falls on every step from 80 to 100. It ranks, it does not warn: the 103 dates at the top of
+  the window still returned a median +51.6%. An infinite Ratio B again marked the weaker group, by a small margin.
+- **The weakest RICH dates were again the best to buy.** The two WATCHLIST dates of December 2018 returned a median +93.3%, as those of late 2017 had done: one market
+  low each time, not independent evidence.
+- **Strong signals came late.** The proxy composite above 2.40 (from the Q4 FY20 print) went with the lowest median return, the opposite of 2010-2013 and the same as 2014-2017.
+- **Neither the pandemic nor the tax law shows in the calls.** The classes did not move, and the one-off items of those years would not have moved them.
+- **Growth and the multiple both ran past the models.** EPS went from $7.09 to $11.27 in three fiscal years, 16.7% a year, and the P/E on the last full year's EPS
+  from 27.4x (2018-12-21) to 51.6x (2021-09-10). Test on other tickers whether a cap at the 90th percentile of its own past fits a steady grower.
+
+## Not concluded
+
+One stock whose multiple rose for a decade, with two-year windows that overlap almost entirely: perhaps two independent observations. A class that never changes can't be tested inside this
+range. The one-year return of the last date is -19.0% (2021-12-31), so the sign of the short horizon already depends on the year.
