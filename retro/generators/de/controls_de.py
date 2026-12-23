@@ -51,8 +51,15 @@ def bump_print(p):
     r = p["raw"]
     add = round(r["ns_m"] * 0.1)
     for k in ("ag_m", "ns_m", "rev_m"):
-        r[k] += add
-    p.update(sales_b=round(r["ns_m"] / 1000, 4), sales_pct=B.pct(r["ns_prior_m"], r["ns_m"]), ag_pct=B.pct(r["ag_prior_m"], r["ag_m"]))
+        if r[k] is not None:
+            r[k] += add
+    p.update(sales_b=round(r["ns_m"] / 1000, 4), sales_pct=B.pct(r["ns_prior_m"], r["ns_m"]))
+    if r["ag_m"] is None:                                    # from fiscal 2021: the first of the two segments that replace the farm division
+        x = p["ag_split"][0]
+        x[1] += add
+        x[3] = B.pct(x[2], x[1])
+    else:
+        p["ag_pct"] = B.pct(r["ag_prior_m"], r["ag_m"])
     for k, s in (("eop", "ns"), ("pt", "rev")):
         a_, b_ = r[k + "_m"] / r[s + "_m"] * 100, r[k + "_prior_m"] / r[s + "_prior_m"] * 100
         p.update({k + "_margin": round(a_, 2), k + "_margin_bp": round((a_ - b_) * 100 + 0.0, 1)})
@@ -60,10 +67,18 @@ def bump_print(p):
 
 def bump_ni(g):
     g["ni_m"] += 100
+    if "ni_range" in g:
+        g["ni_range"] = [x + 100 for x in g["ni_range"]]
     g["eps"] = round(g["ni_m"] / g["shares_m"], 3)
 
 
 def bump_guide(g):
+    if g.get("withdrawn"):
+        g["quote"] = "CTRL"
+        return
+    if g["q_sales_pct"] is None:                             # the year's growth where none is given for a quarter; the sentences where there is none at all
+        g.update(fy_sales_pct=g["fy_sales_pct"] + 5) if g["fy_sales_pct"] is not None else g.update(quotes=["CTRL"])
+        return
     g.update(q_sales_pct=g["q_sales_pct"] + 5, q_sales_lc=g["q_sales_lc"] + 5)
     if "q_sales_range" in g:
         g["q_sales_range"] = [x + 5 for x in g["q_sales_range"]]
@@ -92,13 +107,14 @@ def bump_vintage(v):
 
 KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, sales +10%", bump_print),
          "text": ("prints", lambda x: f"{x['quarter']} print, sentence on markets", lambda x: x.update(outlook="CTRL")),
-         "guide": ("guides", lambda x: f"{x['doc']}, next quarter's sales +5 points", bump_guide),
+         "guide": ("guides", lambda x: f"{x['doc']}, sales outlook +5 points (or its text)", bump_guide),
          "ni": ("guides", lambda x: f"{x['doc']}, net income outlook +$100M", bump_ni),
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} vintage, last year's EPS and revenue up", bump_vintage),
+         "void": ("guides", lambda x: f"{x['doc']}, the withdrawal taken out", lambda x: x.update(fy=1900)),
          "dividend": ("dividends", lambda x: f"dividend of {x['published']}", lambda x: x.update(quarterly=9.99)),
          "fy": ("prints", lambda x: f"{x['quarter']} full-year EPS +0.10", lambda x: x["fy_actual"].update(eps_normalized=x["fy_actual"]["eps_normalized"] + 0.1)),
          "note": ("notes", lambda x: f"note of {x['published']}", lambda x: x.update(quote="CTRL"))}
-CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "ni" or x["ni_m"])]
+CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "void" or x.get("withdrawn")) and (k != "ni" or x.get("ni_m"))]
 
 
 CO = {y: facts0["sources"][d["source"]]["published"] for v in facts0["history_vintages"] for y, d in v["eps_detail"].items() if d["basis"] != "GAAP"}
