@@ -96050,13 +96050,15 @@ notes. 476 strings pass `verbatim.py`. Decided on 2026-12-23, before any AMZN ou
 
 **Checks.** `run` passes on 105 of 105 dates with no warning. `leak_scan --show 9999`: 0 hits in 22,543 pairs, positive control 105 of 105. `forward_refs`: 0. `selftext`: 0 misses of
 542. Controls: 31 altered facts, none changes an earlier date, 28 change the first weekly date on or after publication; the three inert ones were superseded before
-their use (the two July 2007 guides, and the Q4 2008 release's full-year EPS, replaced by the 10-K of the same date). The firewall result follows below once run.
+their use (the two July 2007 guides, and the Q4 2008 release's full-year EPS, replaced by the 10-K of the same date). Firewall (after the build, validation outputs and this section were
+committed, before any outcome): 0 files changed and no planted text at all ten cutoffs above (4 to 105 dates each). In memory, a planted print dated 2008-07-01 reaches 2008-07-03 and
+leaves 2008-06-27 byte-identical; the same print citing a later source is stopped by the builder.
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP 46, FAIR 33, RICH 26 of 105 dates; tiers BUY 20, ACCUMULATE 36, WATCHLIST 23, AVOID 26.**
 - **January 2008 is RICH** (172-197x FY06's $0.45). The Q4 2007 print moves the base to $1.12 and the class to CHEAP in one week with the price down 4%.
-- **2008:** 58-77x to September, CHEAP or FAIR as the price moves through $64-86; CHEAP from 2008-09-05 but for one date, down to 34x on 2008-11-21 (17th percentile).
-- **2009:** on $1.49, CHEAP to 2009-03-06 (40-45x), FAIR from 2009-03-13, RICH on 2009-04-24, in June and on 2009-07-17, and RICH from 2009-09-18 (60-93x).
+- **2008:** 57-77x to September, CHEAP or FAIR as the price moves through $64-86; CHEAP from 2008-09-05 but for one date, down to 34x on 2008-11-21 (17th percentile).
+- **2009:** on $1.49, CHEAP to 2009-03-06 (39-45x), FAIR from 2009-03-13, RICH on 2009-04-24, in June and on 2009-07-17, and RICH from 2009-09-18 (60-93x).
 - **BASE** is +32.4%/yr, then +34.4%, +37.8%, +32.3%, +14.7%, +13.8%, +10.9%, +16.8% and +28.2% as the guides move. BULL equals BASE on every date, because the EPS history since FY2004's
   $1.39 has grown more slowly. XBULL jumps to +82.0%/yr with FY2008 (FY2006 to FY2008).
 - **The EPP floor** is 57x on $0.45, 32-40x on $1.12 and 32x on $1.49. The price is above it on every date.
