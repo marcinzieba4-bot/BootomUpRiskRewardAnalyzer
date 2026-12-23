@@ -9,8 +9,8 @@ after it changes (a fact that changes nothing is 'inert').
 The generic retro/tools/controls.py alters a print's eps_q alone; here each print's revenues are raised 10% with every derived field
 re-derived (build_bkng.py checks each print against its raw figures), each Q4 print's full-year EPS is raised by $0.10, each vintage's
 last-year EPS and revenue are raised, each fiscal-year EPS range by $0.10, each next-quarter revenue growth guide by 5 points, and each
-guidance-policy and repurchase-authorization sentence's text is changed. For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-01
---end 2013-12-31. --part i/n runs every n-th control, so that parts can run side by side.
+guidance-policy and repurchase-authorization sentence's text is changed, and so are (2014-2017) each gross profit guide's text, the company's
+name and each vintage's theme readings. For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31 (2014-2017 alike). --part i/n runs every n-th control, so that parts can run side by side.
 """
 import argparse
 import contextlib
@@ -93,6 +93,17 @@ for i, x in enumerate(facts0.get("buyback_programs", [])):
     if inside(x):
         cs.append((f"repurchase authorization of {x['published']}, text changed", x["published"],
                    lambda f, i=i: f["buyback_programs"][i].update(quote="CONTROL")))
+for i, g in enumerate(facts0["guides"]):
+    if inside(g) and g.get("quarter") and not g.get("growth_stated"):
+        cs.append((f"{g['quarter']} gross profit guide of {g['published']} ({g['doc']}), text changed", g["published"],
+                   lambda f, i=i: f["guides"][i].update(display="CONTROL")))
+for i, x in enumerate(facts0.get("company_names", [])):
+    if inside(x):
+        cs.append((f"company name of {x['published']}, changed", x["published"], lambda f, i=i: f["company_names"][i].update(name="CONTROL")))
+for i, v in enumerate(facts0["history_vintages"]):
+    if inside(v) and v.get("theme_reads"):
+        cs.append((f"{v['fy_label']} vintage, its theme readings changed", v["published"],
+                   lambda f, i=i: f["history_vintages"][i].update(theme_reads={t: "CONTROL" for t in f["history_vintages"][i]["theme_reads"]})))
 k, n = map(int, a.part.split("/"))
 cs = cs[k - 1::n]
 try:

@@ -8319,6 +8319,8 @@ try:
             x = {**copy.deepcopy(g), "published": later, "doc": "PLANTED", "note": "PLANTED", "display": "PLANTED"}
             if g.get("growth_stated"):
                 x.update(yoy_pct=[-99.9, -99.8], quote="PLANTED")
+            elif g.get("quarter"):      # (2016-2017) a gross profit guide, display only: a table row
+                x.update(quote="PLANTED | PLANTED | PLANTED")
             if g.get("eps_guide") is not None:
                 x.update(eps_guide=[0.01, 0.02], eps_quote="PLANTED", eps_guide_note="PLANTED")
             f["guides"].append(x)
@@ -8329,7 +8331,7 @@ try:
         f.setdefault("guidance_policy", []).append({"published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
         # (2010-2013) a later repurchase authorization, and a later vintage's reading of a live theme
         f.setdefault("buyback_programs", []).append({"published": later, "source": last["source"], "quote": "PLANTED"})
-        v["theme_reads"] = {"CLOUD": "PLANTED"}
+        v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         q4s = [p for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff]
         y0 = max([int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]] + [p["fy_actual"]["fy"] for p in q4s]) + 1
