@@ -145,6 +145,393 @@
    "supports": "Q3 2009 sales, outlook",
    "file": "FCCNS023487_20091105.txt",
    "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2009/11/FCCNS023487_20091105.pdf"
+  },
+  "OR16": {
+   "published": "2010-01-05",
+   "filed": "deposited 2010-01-05 00:30 Paris time, before the open",
+   "title": "L'Oréal release: L'Oréal USA acquires two salon distributors",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS024439_20100105.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2010/01/FCCNS024439_20100105.pdf"
+  },
+  "OR17": {
+   "published": "2010-02-15",
+   "filed": "released 2010-02-15 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2009 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2009 sales, 2009 results, dividend",
+   "file": "FCCNS025389_20100215.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2010/02/FCCNS025389_20100215.pdf"
+  },
+  "OR18": {
+   "published": "2010-03-23",
+   "filed": "filed with the AMF 2010-03-22, no hour given, so used from the next trading day",
+   "title": "L'Oréal document de référence 2009 (AMF D.10-0131)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices",
+   "file": "D.10-0131.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2010/D.10-0131/DEC78A6D6A67AB07E3B083A0BC3553D9BA1330B58E1CA750A50F9DA8FA724B8D.pdf"
+  },
+  "OR19": {
+   "published": "2010-04-22",
+   "filed": "deposited 2010-04-21 18:30 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: L'Oréal USA agrees to acquire Essie Cosmetics",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS026690_20100421.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2010/04/FCCNS026690_20100421.pdf"
+  },
+  "OR20": {
+   "published": "2010-04-22",
+   "filed": "released 2010-04-22 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2010 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2010 sales, outlook",
+   "file": "FCCNS026739_20100422.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2010/04/FCCNS026739_20100422.pdf"
+  },
+  "OR21": {
+   "published": "2010-06-02",
+   "filed": "deposited 2010-06-01 20:44 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: L'Oréal USA acquires C.B. Sullivan",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS027942_20100601.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2010/06/FCCNS027942_20100601.pdf"
+  },
+  "OR22": {
+   "published": "2010-07-12",
+   "filed": "released 2010-07-12 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2010 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 and H1 2010 sales, outlook",
+   "file": "FCCNS028794_20100712.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2010/07/FCCNS028794_20100712.pdf"
+  },
+  "OR23": {
+   "published": "2010-08-25",
+   "filed": "released 2010-08-25 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2010 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2010 and H1 2009 results, outlook",
+   "file": "FCCNS029600_20100825.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2010/08/FCCNS029600_20100825.pdf"
+  },
+  "OR24": {
+   "published": "2010-10-21",
+   "filed": "released 2010-10-21 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2010 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2010 sales, outlook",
+   "file": "FCCNS030722_20101021.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2010/10/FCCNS030722_20101021.pdf"
+  },
+  "OR25": {
+   "published": "2010-12-13",
+   "filed": "deposited 2010-12-13 08:55 Paris time, before the open",
+   "title": "L'Oréal release: Galderma's offer for Q-Med",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS100345_20101213.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2010/12/FCCNS100345_20101213.pdf"
+  },
+  "OR26": {
+   "published": "2010-12-14",
+   "filed": "deposited 2010-12-13 18:55 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: L'Oréal USA acquires Peel's Salon Services",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS100378_20101213.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2010/12/FCCNS100378_20101213.pdf"
+  },
+  "OR27": {
+   "published": "2011-02-10",
+   "filed": "released 2011-02-10 19:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2010 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2010 sales, 2010 results, dividend",
+   "file": "FCCNS101337_20110210.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2011/02/FCCNS101337_20110210.pdf"
+  },
+  "OR28": {
+   "published": "2011-02-28",
+   "filed": "deposited 2011-02-25 19:18 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: Galderma declares its offer for Q-Med unconditional",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS101606_20110225.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2011/02/FCCNS101606_20110225.pdf"
+  },
+  "OR29": {
+   "published": "2011-03-18",
+   "filed": "filed with the AMF 2011-03-17, no hour given, so used from the next trading day",
+   "title": "L'Oréal document de référence 2010 (AMF D.11-0143)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices",
+   "file": "D.11-0143.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2011/D.11-0143/6150168126A2AAF626B6ECE5642B4A318AF8C67616BB35FEE3E37F9C178A3592.pdf"
+  },
+  "OR30": {
+   "published": "2011-04-19",
+   "filed": "released 2011-04-19 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2011 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2011 sales, outlook",
+   "file": "FCCNS102653_20110419.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2011/04/FCCNS102653_20110419.pdf"
+  },
+  "OR31": {
+   "published": "2011-07-12",
+   "filed": "released 2011-07-12 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2011 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 and H1 2011 sales, outlook",
+   "file": "FCCNS104787_20110712.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2011/07/FCCNS104787_20110712.pdf"
+  },
+  "OR32": {
+   "published": "2011-08-30",
+   "filed": "released 2011-08-30 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2011 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2011 and H1 2010 results, outlook",
+   "file": "FCCNS105647_20110830.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2011/08/FCCNS105647_20110830.pdf"
+  },
+  "OR33": {
+   "published": "2011-11-07",
+   "filed": "released 2011-11-07 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2011 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2011 sales, outlook",
+   "file": "FCCNS106994_20111107.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2011/11/FCCNS106994_20111107.pdf"
+  },
+  "OR34": {
+   "published": "2011-11-10",
+   "filed": "deposited 2011-11-10 08:11 Paris time, before the open",
+   "title": "L'Oréal release: L'Oréal USA agrees to acquire Pacific Bioscience Laboratories (Clarisonic)",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS107132_20111110.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2011/11/FCCNS107132_20111110.pdf"
+  },
+  "OR35": {
+   "published": "2011-12-16",
+   "filed": "deposited 2011-12-15 18:49 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the acquisition of Pacific Bioscience Laboratories is completed",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS107653_20111215.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2011/12/FCCNS107653_20111215.pdf"
+  },
+  "OR36": {
+   "published": "2012-02-13",
+   "filed": "released 2012-02-13 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2011 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2011 sales, 2011 results, dividend",
+   "file": "FCCNS108525_20120213.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2012/02/FCCNS108525_20120213.pdf"
+  },
+  "OR37": {
+   "published": "2012-03-15",
+   "filed": "filed with the AMF 2012-03-14, no hour given, so used from the next trading day",
+   "title": "L'Oréal document de référence 2011 (AMF D.12-0155)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices",
+   "file": "D.12-0155.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2012/D.12-0155/FC08D2E61F0D5885E96E54279B5540F311EE2F3BF64A8A7FF03D65596AB0C9EB.pdf"
+  },
+  "OR38": {
+   "published": "2012-04-12",
+   "filed": "released 2012-04-12 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2012 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2012 sales, outlook",
+   "file": "FCCNS109681_20120412.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2012/04/FCCNS109681_20120412.pdf"
+  },
+  "OR39": {
+   "published": "2012-04-27",
+   "filed": "deposited 2012-04-26 18:01 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: L'Oréal acquires Cadum",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS110020_20120426.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2012/04/FCCNS110020_20120426.pdf"
+  },
+  "OR40": {
+   "published": "2012-07-16",
+   "filed": "deposited 2012-07-13 17:45 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: Cadum's home-care business is sold",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS111846_20120713.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2012/07/FCCNS111846_20120713.pdf"
+  },
+  "OR41": {
+   "published": "2012-07-26",
+   "filed": "released 2012-07-26 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2012 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 and H1 2012 sales, outlook",
+   "file": "FCCNS112095_20120726.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2012/07/FCCNS112095_20120726.pdf"
+  },
+  "OR42": {
+   "published": "2012-08-28",
+   "filed": "released 2012-08-28 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2012 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2012 and H1 2011 results, outlook",
+   "file": "FCCNS112610_20120828.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2012/08/FCCNS112610_20120828.pdf"
+  },
+  "OR43": {
+   "published": "2012-10-25",
+   "filed": "deposited 2012-10-24 18:05 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: L'Oréal USA agrees to acquire Emiliani Enterprises",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS113660_20121024.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2012/10/FCCNS113660_20121024.pdf"
+  },
+  "OR44": {
+   "published": "2012-10-31",
+   "filed": "deposited 2012-10-31 08:30 Paris time, before the open",
+   "title": "L'Oréal release: L'Oréal agrees to acquire Vogue in Colombia",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS113821_20121031.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2012/10/FCCNS113821_20121031.pdf"
+  },
+  "OR45": {
+   "published": "2012-11-06",
+   "filed": "released 2012-11-06 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2012 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2012 sales, outlook",
+   "file": "FCCNS113935_20121106.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2012/11/FCCNS113935_20121106.pdf"
+  },
+  "OR46": {
+   "published": "2012-11-26",
+   "filed": "deposited 2012-11-26 08:15 Paris time, before the open",
+   "title": "L'Oréal release: L'Oréal agrees to acquire Urban Decay",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS114299_20121126.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2012/11/FCCNS114299_20121126.pdf"
+  },
+  "OR47": {
+   "published": "2013-02-11",
+   "filed": "released 2013-02-11 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2012 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2012 sales, 2012 results, dividend",
+   "file": "FCCNS115546_20130211.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2013/02/FCCNS115546_20130211.pdf"
+  },
+  "OR48": {
+   "published": "2013-03-19",
+   "filed": "filed with the AMF 2013-03-18, no hour given, so used from the next trading day",
+   "title": "L'Oréal document de référence 2012 (AMF D.13-0171)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices",
+   "file": "D.13-0171.txt",
+   "document_url": "https://bdif.amf-france.org/back/api/v1/documents/2013/D.13-0171/FFB5F0E76FB9A346B27B24173DAC1B67A350165CD86A7E651DF2FBFFB7165626.pdf"
+  },
+  "OR49": {
+   "published": "2013-04-15",
+   "filed": "deposited 2013-04-15 08:33 Paris time, before the open",
+   "title": "L'Oréal release: L'Oréal acquires Interconsumer Products' beauty business in Kenya",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS116816_20130415.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2013/04/FCCNS116816_20130415.pdf"
+  },
+  "OR50": {
+   "published": "2013-04-18",
+   "filed": "released 2013-04-18 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2013 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2013 sales, outlook",
+   "file": "FCCNS116941_20130418.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2013/04/FCCNS116941_20130418.pdf"
+  },
+  "OR51": {
+   "published": "2013-07-16",
+   "filed": "released 2013-07-16 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2013 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 and H1 2013 sales, outlook",
+   "file": "FCCNS119077_20130716.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2013/07/FCCNS119077_20130716.pdf"
+  },
+  "OR52": {
+   "published": "2013-08-16",
+   "filed": "deposited 2013-08-15 18:45 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: L'Oréal proposes to acquire Magic Holdings in China",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS119868_20130815.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2013/08/FCCNS119868_20130815.pdf"
+  },
+  "OR53": {
+   "published": "2013-08-29",
+   "filed": "released 2013-08-29 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2013 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2013 and H1 2012 results, outlook, the Magic Holdings offer",
+   "file": "FCCNS120012_20130829.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2013/08/FCCNS120012_20130829.pdf"
+  },
+  "OR54": {
+   "published": "2013-10-16",
+   "filed": "deposited 2013-10-15 18:45 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: The Body Shop takes 51% of Emporio Body Store in Brazil",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS120916_20131015.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2013/10/FCCNS120916_20131015.pdf"
+  },
+  "OR55": {
+   "published": "2013-10-18",
+   "filed": "deposited 2013-10-17 18:45 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: an offer to Shiseido for Decléor and Carita",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS120977_20131017.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2013/10/FCCNS120977_20131017.pdf"
+  },
+  "OR56": {
+   "published": "2013-10-30",
+   "filed": "released 2013-10-30 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2013 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2013 sales, outlook",
+   "file": "FCCNS121212_20131030.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2013/10/FCCNS121212_20131030.pdf"
+  },
+  "OR57": {
+   "published": "2013-11-20",
+   "filed": "deposited 2013-11-19 18:30 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: the mail-order business Beauté Créateurs is to close",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS121744_20131119.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2013/11/FCCNS121744_20131119.pdf"
+  },
+  "OR58": {
+   "published": "2013-12-13",
+   "filed": "deposited 2013-12-13 08:30 Paris time, before the open",
+   "title": "L'Oréal release: The Body Shop completes the purchase of 51% of Emporio Body Store",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced",
+   "file": "FCCNS122179_20131213.txt",
+   "document_url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/CNS/2013/12/FCCNS122179_20131213.pdf"
   }
  },
  "history_vintages": [
@@ -466,6 +853,448 @@
    "kind": "DURABLE",
    "why": "'le marché cosmétique a toujours démontré une capacité de résistance en temps de crise' (translation: the cosmetics market has always shown a capacity to resist in times of crisis; document de référence 2008)",
    "pe_window_start": "1999-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share"
+  },
+  {
+   "published": "2010-03-23",
+   "sources": [
+    "OR18",
+    "OR17"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY09",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes; The Body Shop; half of Galderma (dermatology)",
+   "eps_normalized": {
+    "2000": 1.52,
+    "2001": 1.82,
+    "2002": 2.15,
+    "2003": 2.45,
+    "2004": 2.29,
+    "2005": 2.6,
+    "2006": 2.98,
+    "2007": 3.36,
+    "2008": 3.49,
+    "2009": 3.42
+   },
+   "eps_reported": {
+    "2004": 2.21,
+    "2005": 3.13,
+    "2006": 3.35,
+    "2007": 4.38,
+    "2008": 3.3,
+    "2009": 3.07
+   },
+   "revenue_eur_b": {
+    "2000": 12.671,
+    "2001": 13.74,
+    "2002": 14.288,
+    "2003": 14.029,
+    "2004": 13.6413,
+    "2005": 14.5325,
+    "2006": 15.7901,
+    "2007": 17.0626,
+    "2008": 17.5418,
+    "2009": 17.4726
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2000": 676.062,
+    "2001": 676.062,
+    "2002": 675.991,
+    "2003": 676.022,
+    "2004": 649.598,
+    "2005": 630.892,
+    "2006": 615.723,
+    "2007": 606.012,
+    "2008": 590.92,
+    "2009": 583.798
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 14.75,
+   "prev_fy_op_margin_note": "FY09 operating profit €2,578M / sales €17,473M",
+   "prev_fy_rec_margin": 11.43,
+   "prev_fy_sales_growth": -0.4,
+   "prev_fy_op_growth": -5.4,
+   "prev_fy_eps_growth": -2.0,
+   "tax_rate": 0.2725,
+   "tax_note": "FY09 income tax €749M / pre-tax profit €2,749M, both before non-recurrent items",
+   "fcf_label": "FY09",
+   "cf_b": 2.7582,
+   "fcf_b": 2.1302,
+   "net_debt_b": 1.958,
+   "groups": [
+    [
+     "Professional Products",
+     2.3885,
+     -3.3
+    ],
+    [
+     "Consumer Products",
+     8.5552,
+     3.2
+    ],
+    [
+     "Luxury Products",
+     4.0796,
+     -9.0
+    ],
+    [
+     "Active Cosmetics",
+     1.2338,
+     -1.5
+    ],
+    [
+     "The Body Shop",
+     0.7263,
+     0.7
+    ],
+    [
+     "Dermatology",
+     0.4891,
+     10.8
+    ]
+   ],
+   "groups_basis": "FY09 sales by division, The Body Shop and dermatology, growth at comparable structure and exchange rates",
+   "dividend_annual": 1.5,
+   "dividend_note": "the dividend for 2009",
+   "kind": "DURABLE",
+   "why": "'En 2009, le marché cosmétique mondial résiste bien' (translation: in 2009 the world cosmetics market is holding up well; document de référence 2009)",
+   "pe_window_start": "2000-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share"
+  },
+  {
+   "published": "2011-03-18",
+   "sources": [
+    "OR29",
+    "OR27"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY10",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes; The Body Shop; half of Galderma (dermatology)",
+   "eps_normalized": {
+    "2001": 1.82,
+    "2002": 2.15,
+    "2003": 2.45,
+    "2004": 2.29,
+    "2005": 2.6,
+    "2006": 2.98,
+    "2007": 3.36,
+    "2008": 3.49,
+    "2009": 3.42,
+    "2010": 4.01
+   },
+   "eps_reported": {
+    "2004": 2.21,
+    "2005": 3.13,
+    "2006": 3.35,
+    "2007": 4.38,
+    "2008": 3.3,
+    "2009": 3.07,
+    "2010": 3.79
+   },
+   "revenue_eur_b": {
+    "2001": 13.74,
+    "2002": 14.288,
+    "2003": 14.029,
+    "2004": 13.6413,
+    "2005": 14.5325,
+    "2006": 15.7901,
+    "2007": 17.0626,
+    "2008": 17.5418,
+    "2009": 17.4726,
+    "2010": 19.4958
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2001": 676.062,
+    "2002": 675.991,
+    "2003": 676.022,
+    "2004": 649.598,
+    "2005": 630.892,
+    "2006": 615.723,
+    "2007": 606.012,
+    "2008": 590.92,
+    "2009": 583.798,
+    "2010": 591.392
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 15.68,
+   "prev_fy_op_margin_note": "FY10 operating profit €3,057M / sales €19,496M",
+   "prev_fy_rec_margin": 12.16,
+   "prev_fy_sales_growth": 11.6,
+   "prev_fy_op_growth": 18.6,
+   "prev_fy_eps_growth": 17.3,
+   "tax_rate": 0.282,
+   "tax_note": "FY10 income tax €932M / pre-tax profit €3,305M, both before non-recurrent items",
+   "fcf_label": "FY10",
+   "cf_b": 3.1711,
+   "fcf_b": 2.4932,
+   "net_debt_b": 0.041,
+   "groups": [
+    [
+     "Professional Products",
+     2.7171,
+     4.1
+    ],
+    [
+     "Consumer Products",
+     9.5299,
+     5.5
+    ],
+    [
+     "Luxury Products",
+     4.5066,
+     7.0
+    ],
+    [
+     "Active Cosmetics",
+     1.3856,
+     4.7
+    ],
+    [
+     "The Body Shop",
+     0.7549,
+     -1.1
+    ],
+    [
+     "Dermatology",
+     0.6017,
+     16.1
+    ]
+   ],
+   "groups_basis": "FY10 sales by division, The Body Shop and dermatology, growth at comparable structure and exchange rates",
+   "dividend_annual": 1.8,
+   "dividend_note": "the dividend for 2010",
+   "kind": "DURABLE",
+   "why": "'Après deux années de crise, il enregistre une croissance d’environ + 4 % hors effets monétaires, très proche' de son rythme historique (translation: after two years of crisis the cosmetics market grew about 4% before currency effects, very close to its historical pace; document de référence 2010)",
+   "pe_window_start": "2001-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share"
+  },
+  {
+   "published": "2012-03-15",
+   "sources": [
+    "OR37",
+    "OR36"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY11",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes; The Body Shop; half of Galderma (dermatology)",
+   "eps_normalized": {
+    "2002": 2.15,
+    "2003": 2.45,
+    "2004": 2.29,
+    "2005": 2.6,
+    "2006": 2.98,
+    "2007": 3.36,
+    "2008": 3.49,
+    "2009": 3.42,
+    "2010": 4.01,
+    "2011": 4.32
+   },
+   "eps_reported": {
+    "2004": 2.21,
+    "2005": 3.13,
+    "2006": 3.35,
+    "2007": 4.38,
+    "2008": 3.3,
+    "2009": 3.07,
+    "2010": 3.79,
+    "2011": 4.08
+   },
+   "revenue_eur_b": {
+    "2002": 14.288,
+    "2003": 14.029,
+    "2004": 13.6413,
+    "2005": 14.5325,
+    "2006": 15.7901,
+    "2007": 17.0626,
+    "2008": 17.5418,
+    "2009": 17.4726,
+    "2010": 19.4958,
+    "2011": 20.3431
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2002": 675.991,
+    "2003": 676.022,
+    "2004": 649.598,
+    "2005": 630.892,
+    "2006": 615.723,
+    "2007": 606.012,
+    "2008": 590.92,
+    "2009": 583.798,
+    "2010": 591.392,
+    "2011": 597.633
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 16.19,
+   "prev_fy_op_margin_note": "FY11 operating profit €3,293M / sales €20,343M",
+   "prev_fy_rec_margin": 12.7,
+   "prev_fy_sales_growth": 4.3,
+   "prev_fy_op_growth": 7.7,
+   "prev_fy_eps_growth": 7.7,
+   "tax_rate": 0.2744,
+   "tax_note": "FY11 income tax €978M / pre-tax profit €3,563M, both before non-recurrent items",
+   "fcf_label": "FY11",
+   "cf_b": 3.2262,
+   "fcf_b": 2.3605,
+   "net_debt_b": -0.504,
+   "groups": [
+    [
+     "Professional Products",
+     2.8138,
+     2.5
+    ],
+    [
+     "Consumer Products",
+     9.8352,
+     4.5
+    ],
+    [
+     "L'Oréal Luxe",
+     4.8001,
+     8.2
+    ],
+    [
+     "Active Cosmetics",
+     1.4217,
+     3.2
+    ],
+    [
+     "The Body Shop",
+     0.7676,
+     4.2
+    ],
+    [
+     "Dermatology",
+     0.7047,
+     8.4
+    ]
+   ],
+   "groups_basis": "FY11 sales by division, The Body Shop and dermatology, growth at comparable structure and exchange rates",
+   "dividend_annual": 2.0,
+   "dividend_note": "the dividend for 2011",
+   "kind": "DURABLE",
+   "why": "the cosmetics market grows steadily, 'tout en étant très résistant dans les moments économiques les plus difficiles' (translation: while being very resilient in the hardest economic times; document de référence 2011)",
+   "pe_window_start": "2002-01-01",
+   "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share"
+  },
+  {
+   "published": "2013-03-19",
+   "sources": [
+    "OR48",
+    "OR47"
+   ],
+   "company": "L'Oréal S.A.",
+   "exchange": "Euronext Paris",
+   "listed_symbol": "OR",
+   "fy_label": "FY12",
+   "business_line": "hair care, hair colour, skin care, make-up and perfumes; The Body Shop; half of Galderma (dermatology)",
+   "eps_normalized": {
+    "2003": 2.45,
+    "2004": 2.29,
+    "2005": 2.6,
+    "2006": 2.98,
+    "2007": 3.36,
+    "2008": 3.49,
+    "2009": 3.42,
+    "2010": 4.01,
+    "2011": 4.32,
+    "2012": 4.91
+   },
+   "eps_reported": {
+    "2004": 2.21,
+    "2005": 3.13,
+    "2006": 3.35,
+    "2007": 4.38,
+    "2008": 3.3,
+    "2009": 3.07,
+    "2010": 3.79,
+    "2011": 4.08,
+    "2012": 4.74
+   },
+   "revenue_eur_b": {
+    "2003": 14.029,
+    "2004": 13.6413,
+    "2005": 14.5325,
+    "2006": 15.7901,
+    "2007": 17.0626,
+    "2008": 17.5418,
+    "2009": 17.4726,
+    "2010": 19.4958,
+    "2011": 20.3431,
+    "2012": 22.4627
+   },
+   "revenue_label": "consolidated sales (chiffre d'affaires consolidé)",
+   "shares_m": {
+    "2003": 676.022,
+    "2004": 649.598,
+    "2005": 630.892,
+    "2006": 615.723,
+    "2007": 606.012,
+    "2008": 590.92,
+    "2009": 583.798,
+    "2010": 591.392,
+    "2011": 597.633,
+    "2012": 605.305
+   },
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 16.46,
+   "prev_fy_op_margin_note": "FY12 operating profit €3,697M / sales €22,463M",
+   "prev_fy_rec_margin": 13.23,
+   "prev_fy_sales_growth": 10.4,
+   "prev_fy_op_growth": 12.3,
+   "prev_fy_eps_growth": 13.7,
+   "tax_rate": 0.2563,
+   "tax_note": "FY12 income tax €1,025M / pre-tax profit €4,000M, both before non-recurrent items",
+   "fcf_label": "FY12",
+   "cf_b": 3.6614,
+   "fcf_b": 2.7064,
+   "net_debt_b": -1.575,
+   "groups": [
+    [
+     "Professional Products",
+     3.0026,
+     2.1
+    ],
+    [
+     "Consumer Products",
+     10.7132,
+     5.0
+    ],
+    [
+     "L'Oréal Luxe",
+     5.5681,
+     8.3
+    ],
+    [
+     "Active Cosmetics",
+     1.528,
+     5.8
+    ],
+    [
+     "The Body Shop",
+     0.8553,
+     4.9
+    ],
+    [
+     "Dermatology",
+     0.7955,
+     5.9
+    ]
+   ],
+   "groups_basis": "FY12 sales by division, The Body Shop and dermatology, growth at comparable structure and exchange rates",
+   "dividend_annual": 2.3,
+   "dividend_note": "the dividend for 2012",
+   "kind": "DURABLE",
+   "why": "the cosmetics market shows 'un développement régulier, tout en étant très résistant dans les' moments économiques les plus difficiles (translation: steady growth, while being very resilient in the hardest economic times; document de référence 2012)",
+   "pe_window_start": "2003-01-01",
    "normalization": "the company's net profit per share before non-recurrent items, diluted (résultat net dilué par action hors éléments non récurrents, part du groupe): it leaves out capital gains and losses, asset impairment and restructuring costs with their tax; to 2003 the French GAAP 'bénéfice net opérationnel part du groupe' per share, also before goodwill amortisation; from 2004 IFRS, 2004 pro forma with Sanofi's dividend in place of its equity share"
   }
  ],
@@ -1151,6 +1980,1178 @@
    "eps_pct": -1.5,
    "shares_m": 583.140468,
    "next_print": "Q4 2009 print (annual sales and results, January to February)"
+  },
+  {
+   "quarter": "Q4 2009",
+   "fy": 2009,
+   "q": 4,
+   "published": "2010-02-15",
+   "source": "OR17",
+   "release": "Feb 15, annual sales and results",
+   "release_time": "released 2010-02-15 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 4468.5,
+    "rev_prior_m": 4629.5,
+    "results": {
+     "sales": [
+      17472.6,
+      17541.8
+     ],
+     "gm": [
+      12311.0,
+      12354.6
+     ],
+     "op": [
+      2577.6,
+      2724.6
+     ],
+     "eps": [
+      3.42,
+      3.49
+     ]
+    }
+   },
+   "sales_b": 4.4685,
+   "sales_pct": -3.5,
+   "lfl_pct": 1.5,
+   "lfl_basis": "quarter",
+   "weu_pct": -6.1,
+   "fwd_note": "like-for-like sales +1.5% in the quarter as stated (comparable structure and exchange rates); -3.5% as reported in the quarter",
+   "period": "FY 2009",
+   "results_new": true,
+   "gross_margin": 70.46,
+   "gross_margin_bp": 2.9,
+   "op_margin": 14.75,
+   "op_margin_bp": -78.0,
+   "eps": 3.42,
+   "eps_prior": 3.49,
+   "eps_pct": -2.1,
+   "shares_m": 583.797566,
+   "next_print": "Q1 2010 print (first-quarter sales, spring)",
+   "fy_actual": {
+    "fy": 2009,
+    "fy_label": "FY09",
+    "eps_normalized": 3.42,
+    "revenue_eur_b": 17.4726,
+    "shares_m": 583.798,
+    "prev_fy_op_margin": 14.75,
+    "prev_fy_op_margin_note": "FY09 operating profit €2,578M / sales €17,473M",
+    "prev_fy_rec_margin": 11.43,
+    "prev_fy_sales_growth": -0.4,
+    "prev_fy_op_growth": -5.4,
+    "prev_fy_eps_growth": -2.0,
+    "tax_rate": 0.2725,
+    "tax_note": "FY09 income tax €749M / pre-tax profit €2,749M, both before non-recurrent items",
+    "fcf_label": "FY09",
+    "cf_b": 2.7582,
+    "fcf_b": 2.1302,
+    "net_debt_b": 1.958,
+    "groups": [
+     [
+      "Professional Products",
+      2.3885,
+      -3.3
+     ],
+     [
+      "Consumer Products",
+      8.5552,
+      3.2
+     ],
+     [
+      "Luxury Products",
+      4.0796,
+      -9.0
+     ],
+     [
+      "Active Cosmetics",
+      1.2338,
+      -1.5
+     ],
+     [
+      "The Body Shop",
+      0.7263,
+      0.7
+     ],
+     [
+      "Dermatology",
+      0.4891,
+      10.8
+     ]
+    ],
+    "groups_basis": "FY09 sales by division, The Body Shop and dermatology, growth at comparable structure and exchange rates",
+    "normalization_note": "FY09 from the annual results release (€3.42 before non-recurrent items)"
+   }
+  },
+  {
+   "quarter": "Q1 2010",
+   "fy": 2010,
+   "q": 1,
+   "published": "2010-04-22",
+   "source": "OR20",
+   "release": "Apr 22, first-quarter sales",
+   "release_time": "released 2010-04-22 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 4722.0,
+    "rev_prior_m": 4370.0,
+    "results": {
+     "sales": [
+      17472.6,
+      17541.8
+     ],
+     "gm": [
+      12311.0,
+      12354.6
+     ],
+     "op": [
+      2577.6,
+      2724.6
+     ],
+     "eps": [
+      3.42,
+      3.49
+     ]
+    }
+   },
+   "sales_b": 4.722,
+   "sales_pct": 8.0,
+   "lfl_pct": 7.4,
+   "lfl_basis": "quarter",
+   "weu_pct": 2.8,
+   "fwd_note": "like-for-like sales +7.4% in the quarter as stated (comparable structure and exchange rates); +8.0% as reported in the quarter",
+   "period": "FY 2009",
+   "results_new": false,
+   "gross_margin": 70.46,
+   "gross_margin_bp": 2.9,
+   "op_margin": 14.75,
+   "op_margin_bp": -78.0,
+   "eps": 3.42,
+   "eps_prior": 3.49,
+   "eps_pct": -2.1,
+   "shares_m": 583.797566,
+   "next_print": "Q2 2010 print (first-half sales, July)"
+  },
+  {
+   "quarter": "Q2 2010",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-07-12",
+   "source": "OR22",
+   "release": "Jul 12, first-half sales",
+   "release_time": "released 2010-07-12 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 4945.1,
+    "rev_prior_m": 4399.0,
+    "results": {
+     "sales": [
+      17472.6,
+      17541.8
+     ],
+     "gm": [
+      12311.0,
+      12354.6
+     ],
+     "op": [
+      2577.6,
+      2724.6
+     ],
+     "eps": [
+      3.42,
+      3.49
+     ]
+    }
+   },
+   "sales_b": 4.9451,
+   "sales_pct": 12.4,
+   "lfl_pct": 5.2,
+   "lfl_basis": "quarter",
+   "weu_pct": 1.1,
+   "fwd_note": "like-for-like sales +5.2% in the quarter as stated (comparable structure and exchange rates); +12.4% as reported in the quarter",
+   "period": "FY 2009",
+   "results_new": false,
+   "gross_margin": 70.46,
+   "gross_margin_bp": 2.9,
+   "op_margin": 14.75,
+   "op_margin_bp": -78.0,
+   "eps": 3.42,
+   "eps_prior": 3.49,
+   "eps_pct": -2.1,
+   "shares_m": 583.797566,
+   "next_print": "Q3 2010 print (nine-month sales, autumn)"
+  },
+  {
+   "quarter": "Q2 2010",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-08-25",
+   "source": "OR23",
+   "release": "Aug 25, half-year results",
+   "release_time": "released 2010-08-25 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 4945.1,
+    "rev_prior_m": 4399.0,
+    "results": {
+     "sales": [
+      9666.8,
+      8769.4
+     ],
+     "gm": [
+      6890.4,
+      6159.3
+     ],
+     "op": [
+      1668.6,
+      1373.9
+     ],
+     "eps": [
+      2.39,
+      2.08
+     ]
+    }
+   },
+   "sales_b": 4.9451,
+   "sales_pct": 12.4,
+   "lfl_pct": 5.2,
+   "lfl_basis": "quarter",
+   "weu_pct": 1.1,
+   "fwd_note": "like-for-like sales +5.2% in the quarter as stated (comparable structure and exchange rates); +12.4% as reported in the quarter",
+   "period": "H1 2010",
+   "results_new": true,
+   "gross_margin": 71.28,
+   "gross_margin_bp": 104.3,
+   "op_margin": 17.26,
+   "op_margin_bp": 159.4,
+   "eps": 2.39,
+   "eps_prior": 2.08,
+   "eps_pct": 15.3,
+   "shares_m": 589.549689,
+   "next_print": "Q3 2010 print (nine-month sales, autumn)"
+  },
+  {
+   "quarter": "Q3 2010",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-10-21",
+   "source": "OR24",
+   "release": "Oct 21, nine-month sales",
+   "release_time": "released 2010-10-21 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 4851.7,
+    "rev_prior_m": 4234.8,
+    "results": {
+     "sales": [
+      9666.8,
+      8769.4
+     ],
+     "gm": [
+      6890.4,
+      6159.3
+     ],
+     "op": [
+      1668.6,
+      1373.9
+     ],
+     "eps": [
+      2.39,
+      2.08
+     ]
+    }
+   },
+   "sales_b": 4.8517,
+   "sales_pct": 14.6,
+   "lfl_pct": 5.8,
+   "lfl_basis": "quarter",
+   "weu_pct": 1.5,
+   "fwd_note": "like-for-like sales +5.8% in the quarter as stated (comparable structure and exchange rates); +14.6% as reported in the quarter",
+   "period": "H1 2010",
+   "results_new": false,
+   "gross_margin": 71.28,
+   "gross_margin_bp": 104.3,
+   "op_margin": 17.26,
+   "op_margin_bp": 159.4,
+   "eps": 2.39,
+   "eps_prior": 2.08,
+   "eps_pct": 15.3,
+   "shares_m": 589.549689,
+   "next_print": "Q4 2010 print (annual sales and results, February)"
+  },
+  {
+   "quarter": "Q4 2010",
+   "fy": 2010,
+   "q": 4,
+   "published": "2011-02-10",
+   "source": "OR27",
+   "release": "Feb 10, annual sales and results",
+   "release_time": "released 2011-02-10 19:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 4977.3,
+    "rev_prior_m": 4468.5,
+    "results": {
+     "sales": [
+      19495.8,
+      17472.6
+     ],
+     "gm": [
+      13799.3,
+      12311.0
+     ],
+     "op": [
+      3056.9,
+      2577.6
+     ],
+     "eps": [
+      4.01,
+      3.42
+     ]
+    }
+   },
+   "sales_b": 4.9773,
+   "sales_pct": 11.4,
+   "lfl_pct": 4.1,
+   "lfl_basis": "quarter",
+   "weu_pct": 1.5,
+   "fwd_note": "like-for-like sales +4.1% in the quarter as stated (comparable structure and exchange rates); +11.4% as reported in the quarter",
+   "period": "FY 2010",
+   "results_new": true,
+   "gross_margin": 70.78,
+   "gross_margin_bp": 32.2,
+   "op_margin": 15.68,
+   "op_margin_bp": 92.8,
+   "eps": 4.01,
+   "eps_prior": 3.42,
+   "eps_pct": 17.2,
+   "shares_m": 591.392449,
+   "next_print": "Q1 2011 print (first-quarter sales, spring)",
+   "fy_actual": {
+    "fy": 2010,
+    "fy_label": "FY10",
+    "eps_normalized": 4.01,
+    "revenue_eur_b": 19.4958,
+    "shares_m": 591.392,
+    "prev_fy_op_margin": 15.68,
+    "prev_fy_op_margin_note": "FY10 operating profit €3,057M / sales €19,496M",
+    "prev_fy_rec_margin": 12.16,
+    "prev_fy_sales_growth": 11.6,
+    "prev_fy_op_growth": 18.6,
+    "prev_fy_eps_growth": 17.3,
+    "tax_rate": 0.282,
+    "tax_note": "FY10 income tax €932M / pre-tax profit €3,305M, both before non-recurrent items",
+    "fcf_label": "FY10",
+    "cf_b": 3.1711,
+    "fcf_b": 2.4932,
+    "net_debt_b": 0.041,
+    "groups": [
+     [
+      "Professional Products",
+      2.7171,
+      4.1
+     ],
+     [
+      "Consumer Products",
+      9.5299,
+      5.5
+     ],
+     [
+      "Luxury Products",
+      4.5066,
+      7.0
+     ],
+     [
+      "Active Cosmetics",
+      1.3856,
+      4.7
+     ],
+     [
+      "The Body Shop",
+      0.7549,
+      -1.1
+     ],
+     [
+      "Dermatology",
+      0.6017,
+      16.1
+     ]
+    ],
+    "groups_basis": "FY10 sales by division, The Body Shop and dermatology, growth at comparable structure and exchange rates",
+    "normalization_note": "FY10 from the annual results release (€4.01 before non-recurrent items)"
+   }
+  },
+  {
+   "quarter": "Q1 2011",
+   "fy": 2011,
+   "q": 1,
+   "published": "2011-04-19",
+   "source": "OR30",
+   "release": "Apr 19, first-quarter sales",
+   "release_time": "released 2011-04-19 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5160.0,
+    "rev_prior_m": 4722.0,
+    "results": {
+     "sales": [
+      19495.8,
+      17472.6
+     ],
+     "gm": [
+      13799.3,
+      12311.0
+     ],
+     "op": [
+      3056.9,
+      2577.6
+     ],
+     "eps": [
+      4.01,
+      3.42
+     ]
+    }
+   },
+   "sales_b": 5.16,
+   "sales_pct": 9.3,
+   "lfl_pct": 5.8,
+   "lfl_basis": "quarter",
+   "weu_pct": 0.5,
+   "fwd_note": "like-for-like sales +5.8% in the quarter as stated (comparable structure and exchange rates); +9.3% as reported in the quarter",
+   "period": "FY 2010",
+   "results_new": false,
+   "gross_margin": 70.78,
+   "gross_margin_bp": 32.2,
+   "op_margin": 15.68,
+   "op_margin_bp": 92.8,
+   "eps": 4.01,
+   "eps_prior": 3.42,
+   "eps_pct": 17.2,
+   "shares_m": 591.392449,
+   "next_print": "Q2 2011 print (first-half sales, July)"
+  },
+  {
+   "quarter": "Q2 2011",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-07-12",
+   "source": "OR31",
+   "release": "Jul 12, first-half sales",
+   "release_time": "released 2011-07-12 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 4989.3,
+    "rev_prior_m": 4945.1,
+    "results": {
+     "sales": [
+      19495.8,
+      17472.6
+     ],
+     "gm": [
+      13799.3,
+      12311.0
+     ],
+     "op": [
+      3056.9,
+      2577.6
+     ],
+     "eps": [
+      4.01,
+      3.42
+     ]
+    }
+   },
+   "sales_b": 4.9893,
+   "sales_pct": 0.9,
+   "lfl_pct": 4.6,
+   "lfl_basis": "quarter",
+   "weu_pct": 1.2,
+   "fwd_note": "like-for-like sales +4.6% in the quarter as stated (comparable structure and exchange rates); +0.9% as reported in the quarter",
+   "period": "FY 2010",
+   "results_new": false,
+   "gross_margin": 70.78,
+   "gross_margin_bp": 32.2,
+   "op_margin": 15.68,
+   "op_margin_bp": 92.8,
+   "eps": 4.01,
+   "eps_prior": 3.42,
+   "eps_pct": 17.2,
+   "shares_m": 591.392449,
+   "next_print": "Q3 2011 print (nine-month sales, autumn)"
+  },
+  {
+   "quarter": "Q2 2011",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-08-30",
+   "source": "OR32",
+   "release": "Aug 30, half-year results",
+   "release_time": "released 2011-08-30 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 4989.3,
+    "rev_prior_m": 4945.1,
+    "results": {
+     "sales": [
+      10149.6,
+      9666.8
+     ],
+     "gm": [
+      7260.1,
+      6890.4
+     ],
+     "op": [
+      1702.3,
+      1668.6
+     ],
+     "eps": [
+      2.52,
+      2.39
+     ]
+    }
+   },
+   "sales_b": 4.9893,
+   "sales_pct": 0.9,
+   "lfl_pct": 4.6,
+   "lfl_basis": "quarter",
+   "weu_pct": 1.2,
+   "fwd_note": "like-for-like sales +4.6% in the quarter as stated (comparable structure and exchange rates); +0.9% as reported in the quarter",
+   "period": "H1 2011",
+   "results_new": true,
+   "gross_margin": 71.53,
+   "gross_margin_bp": 25.2,
+   "op_margin": 16.77,
+   "op_margin_bp": -48.9,
+   "eps": 2.52,
+   "eps_prior": 2.39,
+   "eps_pct": 5.4,
+   "shares_m": 596.970041,
+   "next_print": "Q3 2011 print (nine-month sales, autumn)"
+  },
+  {
+   "quarter": "Q3 2011",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-11-07",
+   "source": "OR33",
+   "release": "Nov 7, nine-month sales",
+   "release_time": "released 2011-11-07 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 4937.8,
+    "rev_prior_m": 4851.7,
+    "results": {
+     "sales": [
+      10149.6,
+      9666.8
+     ],
+     "gm": [
+      7260.1,
+      6890.4
+     ],
+     "op": [
+      1702.3,
+      1668.6
+     ],
+     "eps": [
+      2.52,
+      2.39
+     ]
+    }
+   },
+   "sales_b": 4.9378,
+   "sales_pct": 1.8,
+   "lfl_pct": 4.8,
+   "lfl_basis": "quarter",
+   "weu_pct": 1.1,
+   "fwd_note": "like-for-like sales +4.8% in the quarter as stated (comparable structure and exchange rates); +1.8% as reported in the quarter",
+   "period": "H1 2011",
+   "results_new": false,
+   "gross_margin": 71.53,
+   "gross_margin_bp": 25.2,
+   "op_margin": 16.77,
+   "op_margin_bp": -48.9,
+   "eps": 2.52,
+   "eps_prior": 2.39,
+   "eps_pct": 5.4,
+   "shares_m": 596.970041,
+   "next_print": "Q4 2011 print (annual sales and results, February)"
+  },
+  {
+   "quarter": "Q4 2011",
+   "fy": 2011,
+   "q": 4,
+   "published": "2012-02-13",
+   "source": "OR36",
+   "release": "Feb 13, annual sales and results",
+   "release_time": "released 2012-02-13 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5255.7,
+    "rev_prior_m": 4977.3,
+    "results": {
+     "sales": [
+      20343.1,
+      19495.8
+     ],
+     "gm": [
+      14491.6,
+      13799.3
+     ],
+     "op": [
+      3292.6,
+      3056.9
+     ],
+     "eps": [
+      4.32,
+      4.01
+     ]
+    }
+   },
+   "sales_b": 5.2557,
+   "sales_pct": 5.6,
+   "lfl_pct": 5.1,
+   "lfl_basis": "quarter",
+   "weu_pct": -0.6,
+   "fwd_note": "like-for-like sales +5.1% in the quarter as stated (comparable structure and exchange rates); +5.6% as reported in the quarter",
+   "period": "FY 2011",
+   "results_new": true,
+   "gross_margin": 71.24,
+   "gross_margin_bp": 45.5,
+   "op_margin": 16.19,
+   "op_margin_bp": 50.6,
+   "eps": 4.32,
+   "eps_prior": 4.01,
+   "eps_pct": 7.8,
+   "shares_m": 597.633103,
+   "next_print": "Q1 2012 print (first-quarter sales, spring)",
+   "fy_actual": {
+    "fy": 2011,
+    "fy_label": "FY11",
+    "eps_normalized": 4.32,
+    "revenue_eur_b": 20.3431,
+    "shares_m": 597.633,
+    "prev_fy_op_margin": 16.19,
+    "prev_fy_op_margin_note": "FY11 operating profit €3,293M / sales €20,343M",
+    "prev_fy_rec_margin": 12.7,
+    "prev_fy_sales_growth": 4.3,
+    "prev_fy_op_growth": 7.7,
+    "prev_fy_eps_growth": 7.7,
+    "tax_rate": 0.2744,
+    "tax_note": "FY11 income tax €978M / pre-tax profit €3,563M, both before non-recurrent items",
+    "fcf_label": "FY11",
+    "cf_b": 3.2262,
+    "fcf_b": 2.3605,
+    "net_debt_b": -0.504,
+    "groups": [
+     [
+      "Professional Products",
+      2.8138,
+      2.5
+     ],
+     [
+      "Consumer Products",
+      9.8352,
+      4.5
+     ],
+     [
+      "L'Oréal Luxe",
+      4.8001,
+      8.2
+     ],
+     [
+      "Active Cosmetics",
+      1.4217,
+      3.2
+     ],
+     [
+      "The Body Shop",
+      0.7676,
+      4.2
+     ],
+     [
+      "Dermatology",
+      0.7047,
+      8.4
+     ]
+    ],
+    "groups_basis": "FY11 sales by division, The Body Shop and dermatology, growth at comparable structure and exchange rates",
+    "normalization_note": "FY11 from the annual results release (€4.32 before non-recurrent items)"
+   }
+  },
+  {
+   "quarter": "Q1 2012",
+   "fy": 2012,
+   "q": 1,
+   "published": "2012-04-12",
+   "source": "OR38",
+   "release": "Apr 12, first-quarter sales",
+   "release_time": "released 2012-04-12 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5643.0,
+    "rev_prior_m": 5160.0,
+    "results": {
+     "sales": [
+      20343.1,
+      19495.8
+     ],
+     "gm": [
+      14491.6,
+      13799.3
+     ],
+     "op": [
+      3292.6,
+      3056.9
+     ],
+     "eps": [
+      4.32,
+      4.01
+     ]
+    }
+   },
+   "sales_b": 5.643,
+   "sales_pct": 9.4,
+   "lfl_pct": 6.4,
+   "lfl_basis": "quarter",
+   "weu_pct": 1.7,
+   "fwd_note": "like-for-like sales +6.4% in the quarter as stated (comparable structure and exchange rates); +9.4% as reported in the quarter",
+   "period": "FY 2011",
+   "results_new": false,
+   "gross_margin": 71.24,
+   "gross_margin_bp": 45.5,
+   "op_margin": 16.19,
+   "op_margin_bp": 50.6,
+   "eps": 4.32,
+   "eps_prior": 4.01,
+   "eps_pct": 7.8,
+   "shares_m": 597.633103,
+   "next_print": "Q2 2012 print (first-half sales, July)"
+  },
+  {
+   "quarter": "Q2 2012",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-07-26",
+   "source": "OR41",
+   "release": "Jul 26, first-half sales",
+   "release_time": "released 2012-07-26 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5570.2,
+    "rev_prior_m": 4989.3,
+    "results": {
+     "sales": [
+      20343.1,
+      19495.8
+     ],
+     "gm": [
+      14491.6,
+      13799.3
+     ],
+     "op": [
+      3292.6,
+      3056.9
+     ],
+     "eps": [
+      4.32,
+      4.01
+     ]
+    }
+   },
+   "sales_b": 5.5702,
+   "sales_pct": 11.6,
+   "lfl_pct": 5.7,
+   "lfl_basis": "quarter",
+   "weu_pct": -0.1,
+   "fwd_note": "like-for-like sales +5.7% in the quarter as stated (comparable structure and exchange rates); +11.6% as reported in the quarter",
+   "period": "FY 2011",
+   "results_new": false,
+   "gross_margin": 71.24,
+   "gross_margin_bp": 45.5,
+   "op_margin": 16.19,
+   "op_margin_bp": 50.6,
+   "eps": 4.32,
+   "eps_prior": 4.01,
+   "eps_pct": 7.8,
+   "shares_m": 597.633103,
+   "next_print": "Q3 2012 print (nine-month sales, autumn)"
+  },
+  {
+   "quarter": "Q2 2012",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-08-28",
+   "source": "OR42",
+   "release": "Aug 28, half-year results",
+   "release_time": "released 2012-08-28 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5570.2,
+    "rev_prior_m": 4989.3,
+    "results": {
+     "sales": [
+      11213.2,
+      10149.6
+     ],
+     "gm": [
+      7966.0,
+      7260.1
+     ],
+     "op": [
+      1896.5,
+      1702.3
+     ],
+     "eps": [
+      2.75,
+      2.52
+     ]
+    }
+   },
+   "sales_b": 5.5702,
+   "sales_pct": 11.6,
+   "lfl_pct": 5.7,
+   "lfl_basis": "quarter",
+   "weu_pct": -0.1,
+   "fwd_note": "like-for-like sales +5.7% in the quarter as stated (comparable structure and exchange rates); +11.6% as reported in the quarter",
+   "period": "H1 2012",
+   "results_new": true,
+   "gross_margin": 71.04,
+   "gross_margin_bp": -49.0,
+   "op_margin": 16.91,
+   "op_margin_bp": 14.1,
+   "eps": 2.75,
+   "eps_prior": 2.52,
+   "eps_pct": 8.9,
+   "shares_m": 603.384895,
+   "next_print": "Q3 2012 print (nine-month sales, autumn)"
+  },
+  {
+   "quarter": "Q3 2012",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-11-06",
+   "source": "OR45",
+   "release": "Nov 6, nine-month sales",
+   "release_time": "released 2012-11-06 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5519.3,
+    "rev_prior_m": 4937.8,
+    "results": {
+     "sales": [
+      11213.2,
+      10149.6
+     ],
+     "gm": [
+      7966.0,
+      7260.1
+     ],
+     "op": [
+      1896.5,
+      1702.3
+     ],
+     "eps": [
+      2.75,
+      2.52
+     ]
+    }
+   },
+   "sales_b": 5.5193,
+   "sales_pct": 11.8,
+   "lfl_pct": 4.6,
+   "lfl_basis": "quarter",
+   "weu_pct": -0.6,
+   "fwd_note": "like-for-like sales +4.6% in the quarter as stated (comparable structure and exchange rates); +11.8% as reported in the quarter",
+   "period": "H1 2012",
+   "results_new": false,
+   "gross_margin": 71.04,
+   "gross_margin_bp": -49.0,
+   "op_margin": 16.91,
+   "op_margin_bp": 14.1,
+   "eps": 2.75,
+   "eps_prior": 2.52,
+   "eps_pct": 8.9,
+   "shares_m": 603.384895,
+   "next_print": "Q4 2012 print (annual sales and results, February)"
+  },
+  {
+   "quarter": "Q4 2012",
+   "fy": 2012,
+   "q": 4,
+   "published": "2013-02-11",
+   "source": "OR47",
+   "release": "Feb 11, annual sales and results",
+   "release_time": "released 2013-02-11 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5730.2,
+    "rev_prior_m": 5255.7,
+    "results": {
+     "sales": [
+      22462.7,
+      20343.1
+     ],
+     "gm": [
+      15875.0,
+      14491.6
+     ],
+     "op": [
+      3697.3,
+      3292.6
+     ],
+     "eps": [
+      4.91,
+      4.32
+     ]
+    }
+   },
+   "sales_b": 5.7302,
+   "sales_pct": 9.0,
+   "lfl_pct": 5.3,
+   "lfl_basis": "quarter",
+   "weu_pct": 1.4,
+   "fwd_note": "like-for-like sales +5.3% in the quarter as stated (comparable structure and exchange rates); +9.0% as reported in the quarter",
+   "period": "FY 2012",
+   "results_new": true,
+   "gross_margin": 70.67,
+   "gross_margin_bp": -56.3,
+   "op_margin": 16.46,
+   "op_margin_bp": 27.4,
+   "eps": 4.91,
+   "eps_prior": 4.32,
+   "eps_pct": 13.6,
+   "shares_m": 605.305458,
+   "next_print": "Q1 2013 print (first-quarter sales, spring)",
+   "fy_actual": {
+    "fy": 2012,
+    "fy_label": "FY12",
+    "eps_normalized": 4.91,
+    "revenue_eur_b": 22.4627,
+    "shares_m": 605.305,
+    "prev_fy_op_margin": 16.46,
+    "prev_fy_op_margin_note": "FY12 operating profit €3,697M / sales €22,463M",
+    "prev_fy_rec_margin": 13.23,
+    "prev_fy_sales_growth": 10.4,
+    "prev_fy_op_growth": 12.3,
+    "prev_fy_eps_growth": 13.7,
+    "tax_rate": 0.2563,
+    "tax_note": "FY12 income tax €1,025M / pre-tax profit €4,000M, both before non-recurrent items",
+    "fcf_label": "FY12",
+    "cf_b": 3.6614,
+    "fcf_b": 2.7064,
+    "net_debt_b": -1.575,
+    "groups": [
+     [
+      "Professional Products",
+      3.0026,
+      2.1
+     ],
+     [
+      "Consumer Products",
+      10.7132,
+      5.0
+     ],
+     [
+      "L'Oréal Luxe",
+      5.5681,
+      8.3
+     ],
+     [
+      "Active Cosmetics",
+      1.528,
+      5.8
+     ],
+     [
+      "The Body Shop",
+      0.8553,
+      4.9
+     ],
+     [
+      "Dermatology",
+      0.7955,
+      5.9
+     ]
+    ],
+    "groups_basis": "FY12 sales by division, The Body Shop and dermatology, growth at comparable structure and exchange rates",
+    "normalization_note": "FY12 from the annual results release (€4.91 before non-recurrent items)"
+   }
+  },
+  {
+   "quarter": "Q1 2013",
+   "fy": 2013,
+   "q": 1,
+   "published": "2013-04-18",
+   "source": "OR50",
+   "release": "Apr 18, first-quarter sales",
+   "release_time": "released 2013-04-18 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5931.6,
+    "rev_prior_m": 5643.0,
+    "results": {
+     "sales": [
+      22462.7,
+      20343.1
+     ],
+     "gm": [
+      15875.0,
+      14491.6
+     ],
+     "op": [
+      3697.3,
+      3292.6
+     ],
+     "eps": [
+      4.91,
+      4.32
+     ]
+    }
+   },
+   "sales_b": 5.9316,
+   "sales_pct": 5.1,
+   "lfl_pct": 5.5,
+   "lfl_basis": "quarter",
+   "weu_pct": 1.7,
+   "fwd_note": "like-for-like sales +5.5% in the quarter as stated (comparable structure and exchange rates); +5.1% as reported in the quarter",
+   "period": "FY 2012",
+   "results_new": false,
+   "gross_margin": 70.67,
+   "gross_margin_bp": -56.3,
+   "op_margin": 16.46,
+   "op_margin_bp": 27.4,
+   "eps": 4.91,
+   "eps_prior": 4.32,
+   "eps_pct": 13.6,
+   "shares_m": 605.305458,
+   "next_print": "Q2 2013 print (first-half sales, July)"
+  },
+  {
+   "quarter": "Q2 2013",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-07-16",
+   "source": "OR51",
+   "release": "Jul 16, first-half sales",
+   "release_time": "released 2013-07-16 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5806.5,
+    "rev_prior_m": 5570.2,
+    "results": {
+     "sales": [
+      22462.7,
+      20343.1
+     ],
+     "gm": [
+      15875.0,
+      14491.6
+     ],
+     "op": [
+      3697.3,
+      3292.6
+     ],
+     "eps": [
+      4.91,
+      4.32
+     ]
+    }
+   },
+   "sales_b": 5.8065,
+   "sales_pct": 4.2,
+   "lfl_pct": 5.2,
+   "lfl_basis": "quarter",
+   "weu_pct": 1.7,
+   "fwd_note": "like-for-like sales +5.2% in the quarter as stated (comparable structure and exchange rates); +4.2% as reported in the quarter",
+   "period": "FY 2012",
+   "results_new": false,
+   "gross_margin": 70.67,
+   "gross_margin_bp": -56.3,
+   "op_margin": 16.46,
+   "op_margin_bp": 27.4,
+   "eps": 4.91,
+   "eps_prior": 4.32,
+   "eps_pct": 13.6,
+   "shares_m": 605.305458,
+   "next_print": "Q3 2013 print (nine-month sales, autumn)"
+  },
+  {
+   "quarter": "Q2 2013",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-08-29",
+   "source": "OR53",
+   "release": "Aug 29, half-year results",
+   "release_time": "released 2013-08-29 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5806.5,
+    "rev_prior_m": 5570.2,
+    "results": {
+     "sales": [
+      11738.1,
+      11213.2
+     ],
+     "gm": [
+      8419.4,
+      7966.0
+     ],
+     "op": [
+      2042.9,
+      1896.5
+     ],
+     "eps": [
+      2.94,
+      2.75
+     ]
+    }
+   },
+   "sales_b": 5.8065,
+   "sales_pct": 4.2,
+   "lfl_pct": 5.2,
+   "lfl_basis": "quarter",
+   "weu_pct": 1.7,
+   "fwd_note": "like-for-like sales +5.2% in the quarter as stated (comparable structure and exchange rates); +4.2% as reported in the quarter",
+   "period": "H1 2013",
+   "results_new": true,
+   "gross_margin": 71.73,
+   "gross_margin_bp": 68.6,
+   "op_margin": 17.4,
+   "op_margin_bp": 49.1,
+   "eps": 2.94,
+   "eps_prior": 2.75,
+   "eps_pct": 7.1,
+   "shares_m": 607.829132,
+   "next_print": "Q3 2013 print (nine-month sales, autumn)"
+  },
+  {
+   "quarter": "Q3 2013",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-10-30",
+   "source": "OR56",
+   "release": "Oct 30, nine-month sales",
+   "release_time": "released 2013-10-30 18:00 Paris time, after the close, so used from the next trading day",
+   "raw": {
+    "rev_m": 5475.1,
+    "rev_prior_m": 5519.3,
+    "results": {
+     "sales": [
+      11738.1,
+      11213.2
+     ],
+     "gm": [
+      8419.4,
+      7966.0
+     ],
+     "op": [
+      2042.9,
+      1896.5
+     ],
+     "eps": [
+      2.94,
+      2.75
+     ]
+    }
+   },
+   "sales_b": 5.4751,
+   "sales_pct": -0.8,
+   "lfl_pct": 4.1,
+   "lfl_basis": "quarter",
+   "weu_pct": 2.6,
+   "fwd_note": "like-for-like sales +4.1% in the quarter as stated (comparable structure and exchange rates); -0.8% as reported in the quarter",
+   "period": "H1 2013",
+   "results_new": false,
+   "gross_margin": 71.73,
+   "gross_margin_bp": 68.6,
+   "op_margin": 17.4,
+   "op_margin_bp": 49.1,
+   "eps": 2.94,
+   "eps_prior": 2.75,
+   "eps_pct": 7.1,
+   "shares_m": 607.829132,
+   "next_print": "Q4 2013 print (annual sales and results, February)"
   }
  ],
  "guides": [
@@ -1265,6 +3266,166 @@
    "doc": "nine-month 2009 sales release",
    "words": "nous rendent confiants dans la poursuite de l’amélioration des ventes",
    "translation": "make us confident that sales will go on improving"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-02-15",
+   "source": "OR17",
+   "doc": "annual results release 2009",
+   "words": "s’est bien préparé pour repartir, dès 2010, en croissance de son chiffre d’affaires et de ses résultats",
+   "translation": "is well prepared to return, from 2010, to growth in sales and profits"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-04-22",
+   "source": "OR20",
+   "doc": "first-quarter 2010 sales release",
+   "words": "Ces premiers mois nous rendent confiants pour l’ensemble de l’année 2010",
+   "translation": "these first months make us confident for 2010 as a whole"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-07-12",
+   "source": "OR22",
+   "doc": "first-half 2010 sales release",
+   "words": "nous permettent d’aborder le second semestre avec confiance",
+   "translation": "allow us to approach the second half with confidence"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-08-25",
+   "source": "OR23",
+   "doc": "half-year results release 2010",
+   "words": "l’ambition de continuer à renforcer sur l'ensemble de l'année nos positions mondiales et la rentabilité de nos activités",
+   "translation": "the ambition of strengthening our worldwide positions and our profitability further over the year as a whole"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-10-21",
+   "source": "OR24",
+   "doc": "nine-month 2010 sales release",
+   "words": "nous confirmons notre ambition de renforcer nos positions mondiales et la rentabilité de nos activités sur l’ensemble de l’année",
+   "translation": "we confirm our ambition of strengthening our worldwide positions and our profitability over the year as a whole"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-02-10",
+   "source": "OR27",
+   "doc": "annual results release 2010",
+   "words": "réaliser en 2011 une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "make 2011 another year of growth in sales and profits"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-04-19",
+   "source": "OR30",
+   "doc": "first-quarter 2011 sales release",
+   "words": "confiants dans notre capacité à surperformer le marché en 2011, à renforcer nos positions mondiales",
+   "translation": "confident in our ability to outperform the market in 2011 and to strengthen our worldwide positions"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-07-12",
+   "source": "OR31",
+   "doc": "first-half 2011 sales release",
+   "words": "notre ambition de surperformer le marché en 2011 et de réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "our ambition of outperforming the market in 2011 and achieving another year of growth in sales and profits"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-08-30",
+   "source": "OR32",
+   "doc": "half-year results release 2011",
+   "words": "Nous confirmons pour 2011 notre ambition de surperformer le marché et d’améliorer la rentabilité du groupe",
+   "translation": "we confirm for 2011 our ambition of outperforming the market and improving the group's profitability"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-11-07",
+   "source": "OR33",
+   "doc": "nine-month 2011 sales release",
+   "words": "Nous confirmons notre ambition de surperformer le marché en 2011 et de réaliser une nouvelle année de",
+   "translation": "we confirm our ambition of outperforming the market in 2011 and achieving another year of growth in sales and profits"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-02-13",
+   "source": "OR36",
+   "doc": "annual results release 2011",
+   "words": "réaliser en 2012 une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "make 2012 another year of growth in sales and profits"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-04-12",
+   "source": "OR38",
+   "doc": "first-quarter 2012 sales release",
+   "words": "surperformer le marché en 2012, améliorer ses positions mondiales, et réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the market in 2012, improve its worldwide positions and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-07-26",
+   "source": "OR41",
+   "doc": "first-half 2012 sales release",
+   "words": "surperformer le marché en 2012, et à réaliser une nouvelle année de croissance solide du chiffre d’affaires et des résultats",
+   "translation": "outperform the market in 2012 and achieve another year of solid growth in sales and profits"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-08-28",
+   "source": "OR42",
+   "doc": "half-year results release 2012",
+   "words": "notre ambition de surperformer le marché, et de réaliser une nouvelle année de croissance du chiffre d’affaires, des résultats et de la rentabilité",
+   "translation": "our ambition of outperforming the market and achieving another year of growth in sales, profits and profitability"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-11-06",
+   "source": "OR45",
+   "doc": "nine-month 2012 sales release",
+   "words": "Nous confirmons nos objectifs pour 2012, et notre ambition de réaliser une nouvelle année de croissance du chiffre d’affaires, des résultats et de la rentabilité",
+   "translation": "we confirm our objectives for 2012 and our ambition of achieving another year of growth in sales, profits and profitability"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-02-11",
+   "source": "OR47",
+   "doc": "annual results release 2012",
+   "words": "surperformer le marché en 2013 et réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the market in 2013 and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-04-18",
+   "source": "OR50",
+   "doc": "first-quarter 2013 sales release",
+   "words": "surperformer le marché en 2013, et à réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "outperform the market in 2013 and achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-07-16",
+   "source": "OR51",
+   "doc": "first-half 2013 sales release",
+   "words": "nous restons confiants en notre capacité à réaliser une nouvelle année de croissance du chiffre d’affaires et des résultats",
+   "translation": "we remain confident in our ability to achieve another year of growth in sales and profits"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-08-29",
+   "source": "OR53",
+   "doc": "half-year results release 2013",
+   "words": "Nous confirmons nos objectifs pour 2013 et restons confiants dans la capacité du Groupe à surperformer de nouveau le marché",
+   "translation": "we confirm our objectives for 2013 and remain confident in the group's ability to outperform the market again"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-10-30",
+   "source": "OR56",
+   "doc": "nine-month 2013 sales release",
+   "words": "Nous confirmons nos objectifs pour 2013 et notre ambition de réaliser une nouvelle année de croissance du chiffre d’affaires, des résultats et de la rentabilité",
+   "translation": "we confirm our objectives for 2013 and our ambition of achieving another year of growth in sales, profits and profitability"
   }
  ],
  "dividends": [
@@ -1279,6 +3440,30 @@
    "source": "OR10",
    "annual": 1.44,
    "note": "the dividend for 2008 the board proposed"
+  },
+  {
+   "published": "2010-02-15",
+   "source": "OR17",
+   "annual": 1.5,
+   "note": "the dividend for 2009 the board proposed"
+  },
+  {
+   "published": "2011-02-10",
+   "source": "OR27",
+   "annual": 1.8,
+   "note": "the dividend for 2010 the board proposed"
+  },
+  {
+   "published": "2012-02-13",
+   "source": "OR36",
+   "annual": 2.0,
+   "note": "the dividend for 2011 the board proposed"
+  },
+  {
+   "published": "2013-02-11",
+   "source": "OR47",
+   "annual": 2.3,
+   "note": "the dividend for 2012 the board proposed"
   }
  ],
  "notes": [
@@ -1311,6 +3496,210 @@
    "published": "2008-07-17",
    "source": "OR8",
    "text": "YSL Beauté is consolidated from 30 June 2008: like-for-like growth leaves it out, reported growth holds it in its first four quarters"
+  },
+  {
+   "kind": "salon",
+   "published": "2010-01-05",
+   "source": "OR16",
+   "text": "L'Oréal USA has acquired the salon distributors Maly's Midwest and Marshall Salon Services (together about $130M of 2009 sales)"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2010-02-15",
+   "source": "OR17",
+   "text": "Sanofi-Aventis: its €260M dividend is 9% of FY09 pre-tax profit before non-recurrent items (€2,749M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2010-02-15",
+   "source": "OR17",
+   "text": "Acquisitions (YSL Beauté, CollaGenex Pharmaceuticals, the rest of Club des Créateurs de Beauté) added 1.9% to 2009 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "loyalty",
+   "published": "2010-03-23",
+   "source": "OR18",
+   "text": "A dividend 10% higher is due from 2012 to holders registered for at least two years: the ordinary dividend is used here"
+  },
+  {
+   "kind": "brand",
+   "published": "2010-04-22",
+   "source": "OR19",
+   "text": "L'Oréal USA has agreed to acquire Essie Cosmetics, nail make-up ($28M of sales in the last twelve months), subject to antitrust clearance"
+  },
+  {
+   "kind": "salon",
+   "published": "2010-06-02",
+   "source": "OR21",
+   "text": "L'Oréal USA has acquired the salon distributor C.B. Sullivan (about $50M of 2009 sales)"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2010-08-25",
+   "source": "OR23",
+   "text": "Sanofi-Aventis: its €284M dividend, received in the first half, is 15% of H1 2010 pre-tax profit before non-recurrent items (€1,934M) and part of the EPS used here"
+  },
+  {
+   "kind": "qmed",
+   "published": "2010-12-13",
+   "source": "OR25",
+   "text": "Galderma, half owned, has launched a friendly offer for Q-Med at 75 Swedish kronor a share"
+  },
+  {
+   "kind": "salon",
+   "published": "2010-12-14",
+   "source": "OR26",
+   "text": "L'Oréal USA has acquired the salon distribution business of Peel's Salon Services (about $100M of sales)"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2011-02-10",
+   "source": "OR27",
+   "text": "Sanofi-Aventis: its €284M dividend is 9% of FY10 pre-tax profit before non-recurrent items (€3,305M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2011-02-10",
+   "source": "OR27",
+   "text": "Changes in structure (acquisitions) added 0.4% to 2010 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "qmed",
+   "published": "2011-02-28",
+   "source": "OR28",
+   "text": "Galderma, half owned, has declared its offer for Q-Med unconditional and buys all the shares tendered"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2011-08-30",
+   "source": "OR32",
+   "text": "Sanofi: its €296M dividend, received in the first half, is 15% of H1 2011 pre-tax profit before non-recurrent items (€1,989M) and part of the EPS used here"
+  },
+  {
+   "kind": "brand",
+   "published": "2011-11-10",
+   "source": "OR34",
+   "text": "L'Oréal USA has agreed to acquire Pacific Bioscience Laboratories, maker of the Clarisonic skin-care devices"
+  },
+  {
+   "kind": "brand",
+   "published": "2011-12-16",
+   "source": "OR35",
+   "text": "L'Oréal has completed the acquisition of Pacific Bioscience Laboratories, maker of the Clarisonic skin-care devices"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2012-02-13",
+   "source": "OR36",
+   "text": "Sanofi: its €296M dividend is 8% of FY11 pre-tax profit before non-recurrent items (€3,563M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2012-02-13",
+   "source": "OR36",
+   "text": "Changes in structure (acquisitions) added 0.6% to 2011 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "loyalty",
+   "published": "2012-02-13",
+   "source": "OR36",
+   "text": "Holders registered for more than two years receive a dividend 10% higher, for the first time in 2012: the ordinary dividend is used here"
+  },
+  {
+   "kind": "brand",
+   "published": "2012-04-27",
+   "source": "OR39",
+   "text": "L'Oréal has acquired Cadum (€58M of 2011 sales, €49M of them in France)"
+  },
+  {
+   "kind": "brand",
+   "published": "2012-07-16",
+   "source": "OR40",
+   "text": "L'Oréal has sold the home-care business of Cadum (€17M of 2011 sales)"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2012-08-28",
+   "source": "OR42",
+   "text": "Sanofi: its €313M dividend, received in the first half, is 14% of H1 2012 pre-tax profit before non-recurrent items (€2,205M) and part of the EPS used here"
+  },
+  {
+   "kind": "salon",
+   "published": "2012-10-25",
+   "source": "OR43",
+   "text": "L'Oréal USA has agreed to acquire the salon distribution business of Emiliani Enterprises (New York area; no price or sales given)"
+  },
+  {
+   "kind": "brand",
+   "published": "2012-10-31",
+   "source": "OR44",
+   "text": "L'Oréal has agreed to acquire Vogue, a Colombian make-up brand (about €30M of 2011 sales), subject to approvals"
+  },
+  {
+   "kind": "brand",
+   "published": "2012-11-26",
+   "source": "OR46",
+   "text": "L'Oréal has agreed to acquire Urban Decay, a U.S. make-up brand ($130M of sales in the year to June 2012)"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2013-02-11",
+   "source": "OR47",
+   "text": "Sanofi: its €313M dividend is 8% of FY12 pre-tax profit before non-recurrent items (€4,000M) and part of the EPS used here"
+  },
+  {
+   "kind": "ysl",
+   "published": "2013-02-11",
+   "source": "OR47",
+   "text": "Changes in structure (acquisitions) added 0.7% to 2012 sales: like-for-like growth leaves them out"
+  },
+  {
+   "kind": "brand",
+   "published": "2013-04-15",
+   "source": "OR49",
+   "text": "L'Oréal acquires the beauty business of Interconsumer Products in Kenya (about €15M of 2012 sales)"
+  },
+  {
+   "kind": "magic",
+   "published": "2013-08-16",
+   "source": "OR52",
+   "text": "L'Oréal proposes to acquire Magic Holdings in China"
+  },
+  {
+   "kind": "sanofi",
+   "published": "2013-08-29",
+   "source": "OR53",
+   "text": "Sanofi: its €328M dividend, received in the first half, is 14% of H1 2013 pre-tax profit before non-recurrent items (€2,352M) and part of the EPS used here"
+  },
+  {
+   "kind": "magic",
+   "published": "2013-08-29",
+   "source": "OR53",
+   "text": "L'Oréal proposes to acquire Magic Holdings (Hong Kong; about €150M of 2012 sales) at HK$6.30 a share, subject to approval by China's commerce ministry"
+  },
+  {
+   "kind": "retail",
+   "published": "2013-10-16",
+   "source": "OR54",
+   "text": "The Body Shop has agreed to take 51% of Emporio Body Store in Brazil (about €7M of 2012 sales)"
+  },
+  {
+   "kind": "brand",
+   "published": "2013-10-18",
+   "source": "OR55",
+   "text": "L'Oréal has made Shiseido an offer for Decléor and Carita (about €100M of 2012 sales) and has exclusive talks"
+  },
+  {
+   "kind": "mail",
+   "published": "2013-11-20",
+   "source": "OR57",
+   "text": "L'Oréal intends to close Beauté Créateurs, its mail-order business (€87M of sales in the last twelve months), in the first half of 2014"
+  },
+  {
+   "kind": "retail",
+   "published": "2013-12-13",
+   "source": "OR58",
+   "text": "The Body Shop has completed the purchase of 51% of Emporio Body Store in Brazil"
   }
  ],
  "events": [],
@@ -1700,5 +4089,105 @@
    "eps": 2.11
   },
   "note": "the first half of 2008 as the release of 2009-08-27 prints it: its own release was not reached; for the sensitivity run only, in no model"
+ },
+ "_doc_2010_2013": "2010-2013 appended by retro/generators/or/gen_or_2010.py (retro/README.md, 'OR 2010-2013').",
+ "price_basis_2010_2013": {
+  "years": {
+   "2009": {
+    "source": "OR18",
+    "high_low_close": [
+     79.32,
+     46.0,
+     78.0
+    ]
+   },
+   "2010": {
+    "source": "OR29",
+    "high_low_close": [
+     88.0,
+     70.9,
+     83.08
+    ],
+    "series_ends": "2010-12-30"
+   },
+   "2011": {
+    "source": "OR37",
+    "high_low_close": [
+     91.24,
+     68.83,
+     80.7
+    ]
+   },
+   "2012": {
+    "source": "OR48",
+    "high_low_close": [
+     106.4,
+     79.22,
+     104.9
+    ],
+    "series_ends": "2012-12-28"
+   }
+  },
+  "note": "each year's high, low and last price on Euronext Paris as the documents de référence print them; Yahoo's series has no session on 24 and 31 December 2010 and 2012, so those two last prices are not compared"
+ },
+ "theme_reads": [
+  {
+   "theme": "CLOUD",
+   "published": "2010-03-23",
+   "source": "OR18",
+   "applies": false,
+   "text": "the document de référence 2009 nowhere names cloud computing",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage informatique"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2011-03-18",
+   "source": "OR29",
+   "applies": false,
+   "text": "the document de référence 2010 nowhere names cloud computing",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage informatique"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2012-03-15",
+   "source": "OR37",
+   "applies": false,
+   "text": "the document de référence 2011 nowhere names cloud computing",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage informatique"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2013-03-19",
+   "source": "OR48",
+   "applies": false,
+   "text": "the document de référence 2012 nowhere names cloud computing",
+   "searched": "cloud, informatique en nuage, infonuagique, nuage informatique"
+  }
+ ],
+ "one_off_tests_2010_2013": {
+  "2009": {
+   "eps_reported": 3.07,
+   "eps_before_non_recurrent": 3.42,
+   "source": "OR17",
+   "kept": true
+  },
+  "2010": {
+   "eps_reported": 3.79,
+   "eps_before_non_recurrent": 4.01,
+   "source": "OR27",
+   "kept": true
+  },
+  "2011": {
+   "eps_reported": 4.08,
+   "eps_before_non_recurrent": 4.32,
+   "source": "OR36",
+   "kept": true
+  },
+  "2012": {
+   "eps_reported": 4.74,
+   "eps_before_non_recurrent": 4.91,
+   "source": "OR47",
+   "kept": true
+  }
  }
 }

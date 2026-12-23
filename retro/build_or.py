@@ -18,6 +18,7 @@ The method r2 inputs map as follows (retro/README.md, "OR"):
   - prices are as traded; the only factor is the 10-for-1 split of July 2000.
 
   python3 retro/build_or.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_or.py --weekly 2010-01-01 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/OR/20*/ --no-index
 """
 import argparse
@@ -49,7 +50,7 @@ GUIDE_OPTIONAL = {"sales_lfl_pct",    # the year's like-for-like sales objective
                   "eps_words", "eps_translation"}      # the EPS objective of the same document: shown, never a field
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "translation"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
-NOTE_KINDS = ("sanofi", "ysl")
+NOTE_KINDS = ("sanofi", "ysl", "loyalty", "salon", "brand", "qmed", "magic", "retail", "mail")      # 'ysl': what acquisitions add to sales; the rest from 2010
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the register's file names carry later deposit dates: never printed
 # what a results release's full year replaces in the vintage until the next document de référence
 ACTUAL_KEYS = ("prev_fy_op_margin", "prev_fy_op_margin_note", "prev_fy_rec_margin", "prev_fy_sales_growth", "prev_fy_op_growth", "prev_fy_eps_growth", "tax_rate",
@@ -106,11 +107,15 @@ def check_print(p):
 def check_price_basis(facts, px, as_of):
     """The prices must be as traded: the yearly high, low and last price the document de référence prints."""
     pb = facts["price_basis"]
+    more = [facts["price_basis_2010_2013"]] if "price_basis_2010_2013" in facts else []      # (OR 2010-2013)
     of = lambda y: sorted(d for d in px if d[:4] == y)
-    for y, x in pb["years"].items():
+    for y, x in [*pb["years"].items(), *(i for m in more for i in m["years"].items())]:
         if facts["sources"][x["source"]]["published"] <= as_of:
             dd, want = of(y), x["high_low_close"]
             have = [max(px[d][0] for d in dd), min(px[d][1] for d in dd), px[dd[-1]][2]]
+            if "series_ends" in x:                 # the series lacks the year's last session: its high and low are compared, its last price can't be
+                assert dd[-1] == x["series_ends"], (y, "the OR.PA series ends the year on another day")
+                have, want = have[:2], want[:2]
             assert all(abs(a - b) < 0.011 for a, b in zip(have, want)), (y, "the OR.PA prices are not as traded", have, want)
     if facts["sources"][pb["year_end_close"]["source"]]["published"] <= as_of:
         for y, want in pb["year_end_close"]["values"].items():
@@ -251,12 +256,18 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = ("Consumers trading down and retailers cutting stocks drive the decline;\n  the bear needs new products and the new markets to stop covering it.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    assert all(k == "OFFSHORE" for _, k, _ in live), (as_of, "read the live themes on the company's own documents first", live)
+    # (OR 2010-2013) CLOUD (live 2012-10-30) is read on the words of the document de référence in force: the reading of the vintage's date
+    reads = {t["theme"]: t for t in facts.get("theme_reads", []) if t["published"] == h["published"]}
+    assert all(k == "OFFSHORE" or (k == "CLOUD" and k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
+        as_of, "read the live themes on the company's own documents first", live)
+    scoped = "OFFSHORE is scoped to IT services"
+    if any(k == "CLOUD" for _, k, _ in live):
+        scoped += f" and CLOUD to on-premise hardware, storage and databases; {reads['CLOUD']['text']}"
     why = ("hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; " + h["why"]
-           + "; no disruption theme in the registry is live for a cosmetics company on this date (OFFSHORE is scoped to IT services), so the watch list is empty")
+           + f"; no disruption theme in the registry is live for a cosmetics company on this date ({scoped}), so the watch list is empty")
     cat3 = f"(3) The {fy_now} objective: {ga['translation']} ({ga['doc']})" if ga else f"(3) The {fy_now} objective — none given yet"
     cat4 = (f"(4) EPS before non-recurrent items — €{latest['eps']:.2f} in {latest['period']} ({latest['eps_pct']:+.1f}%): what margin, interest, the "
-            "Sanofi-Aventis dividend and buybacks leave")
+            f"{kinds['sanofi']['text'].split(':')[0] if 'sanofi' in kinds else 'Sanofi-Aventis'} dividend and buybacks leave")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print'].split(' print')[0]} print)"
@@ -283,6 +294,7 @@ def build(as_of, facts, raw, spx, engine, out):
     volumes = f"Sales in {latest['quarter']}: {latest['fwd_note']}"
     lead_name, lead_v = max(((n, v) for n, v, _ in groups), key=lambda x: x[1])
     lead = lead_v / sum(v for _, v, _ in groups) * 100
+    debt = f"net debt €{h['net_debt_b']:.2f}B" if h["net_debt_b"] >= 0 else f"net cash €{-h['net_debt_b']:.2f}B"      # net cash from the FY11 year-end
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -360,7 +372,7 @@ GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}%, operating profit {h['prev_fy_op_growth']:+.1f}%, EPS before non-recurrent items {h['prev_fy_eps_growth']:+.1f}%; {lead_name} {lead:.0f}% of sales; {latest['period']} operating margin {latest['op_margin']:.2f}% ({latest['op_margin_bp']:+.1f}bp)")}
-BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end net debt €{h['net_debt_b']:.2f}B, {h['fcf_label']} cash flow €{h['cf_b']:.2f}B, €{h['fcf_b']:.2f}B after investment, dividend €{dividend:.2f} a year")}
+BALANCE_TEXT    = {R(f"{h['fcf_label']} year-end {debt}, {h['fcf_label']} cash flow €{h['cf_b']:.2f}B, €{h['fcf_b']:.2f}B after investment, dividend €{dividend:.2f} a year")}
 VOLUMES_TEXT    = {R(volumes)}
 DATED_NOTES     = {R([n["text"] for n in notes])}
 CAPITAL_RETURN  = {R(f"dividend €{dividend:.2f} a year")}
