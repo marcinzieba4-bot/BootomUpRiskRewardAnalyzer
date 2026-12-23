@@ -91444,7 +91444,8 @@ CHF 410.80 is 21.9x the standing EPS, the 97th percentile of its ten years.
 
 **Checks.** Verbatim 322/322; point-in-time validation passes on all 207 dates (its only warning, the year 2026 on 24 dates of 2025, is the general meeting the release of 22 July 2025 announces); 136 controls, 125 change dates on or after their publication, 11 inert (facts of 2024 that fall among the refused
 dates), 0 change an earlier date; all 52 refused dates refuse; leak scan 0 hits in 49,921 pairs (positive control 207 of 207); forward references 2, that same meeting and the gate's own `until`, which no model prints; self-text scan 4 misses, all the theme's name "ENERGY". Models of each vintage were read by eye.
-**Firewall:** run after this section is committed; the result follows here.
+**Firewall** (after the models and this section were committed, before any outcome): 0 files changed and no planted text at all 36 cutoffs: 2022-01-01, the 31 source dates of the range, 2022-11-30, 2023-08-08, 2026-03-17 (the new symbol) and 2026-12-19 (705 to 912 models). Four separate copies
+of the checkout ran them, one run at a time in each. A print planted on 2026-06-01 reaches the model of 2026-06-05 and not that of 2026-05-29, and one whose source is dated after AS_OF is refused. The price files are unchanged after the runs.
 
 **Judgement calls that could carry hindsight.** Each follows an existing rule and was made before any outcome:
 - EPS without the listed one-offs rather than as reported (62 classes), with impairments left out (71) and amortisation kept (9);
