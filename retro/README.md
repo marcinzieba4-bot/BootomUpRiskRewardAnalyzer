@@ -83321,7 +83321,7 @@ theme is live), 0 change an earlier date; leak scan of all 991 models 104 hits o
 
 <!-- end of CVX -->
 
-## PSX (Phillips 66): the hundred-and-twentieth ticker, in staging, from its 2012 spin-off, 2012-08-02 to 2013-12-31 (2008 to 2012-07-27: every date refused)
+## PSX (Phillips 66): the hundred-and-twentieth ticker, in staging, from its 2012 spin-off, 2012-08-02 to 2017-12-29 (2008 to 2012-07-27: every date refused)
 
 The PSX series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/PSX.json`, generated from the filings by `retro/generators/psx/gen_psx.py`), builder (`retro/build_psx.py`, the ABBV
@@ -83464,6 +83464,104 @@ Judgement calls that could carry hindsight, made by a builder who knows how the 
 split, new theme or date after 2013-12-31 until it is encoded. A 2014-2017 batch starts with the Q4 2013 release and the FY2013 10-K, appended
 by a `gen_psx_1417.py` that asserts this sheet unchanged. It must decide whether PSPI's reclassification restates earlier years and when two
 share counts give a net buyback, and read ECOMMERCE, STREAMING and ENERGY_TRANSITION (live in 2015).
+
+The hindsight results are in `staging/retrospective/PSX/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### PSX 2014-2017: PSPI recast and exchanged, adjusted EPS each year, a net buyback from the second share count, ENERGY_TRANSITION on the watch list
+
+209 weekly dates, 2014-01-03 to 2017-12-29, none refused, on the same fact sheet, builder, engine and method (r2), with the rule-T thresholds
+of 2012-08-02 frozen. Built on 2026-12-23 in a session that did not open the 2012-2013 outcomes, `SERIES.md` or `FINDINGS.md`, or any file of
+COP. 2014-01-03 lies in the ISO week of 2013-12-31; the weekly rule gives it, so it is built, as for most tickers. The 75 earlier models rebuild
+byte for byte. Every decision below applies an earlier rule, or is disclosed as a call, and was made before any outcome was computed.
+
+```bash
+python3 retro/tools/edgar.py fetch 1534701 <dir> --from 2011-11-01 --to 2017-12-31 \
+        --forms 10-12B 10-12B/A 8-K 8-K/A 10-K 10-K/A 10-Q S-4 424B3 424B2 S-3ASR
+python3 -I retro/generators/psx/gen_psx_1417.py --filings <dir>             # runs gen_psx.py, asserts its sheet by hash, then appends
+python3 -I retro/tools/verbatim.py <dir>/checklist_psx_1417.json            # 427/427
+python3 retro/build_psx.py --weekly 2014-01-01 2017-12-31                   # 209 dates
+python3 retro/generators/psx/controls_psx.py --from 2014-01-01 --to 2017-12-31 [--part k/8]     # 143 controls
+python3 retro/generators/psx/sens_psx_1417.py <scratch> [k/4]               # the sensitivity below
+python3 retro/tools/firewall.py 2018-01-01 PSX                              # and the 54 other cutoffs named below
+```
+
+**A full-data batch.** `www.sec.gov` served every document to `edgar.py`'s generic client name. Read by the session's model, with no delegated
+transcription: the sixteen earnings releases from Q4 2013 to Q3 2017 with their supplemental data, the FY2013-FY2016 10-Ks (Item 6, statements,
+share counts, segment note, risk factors), the 10-Qs (guides and dividends) and every other 8-K by item text. Source ids `PSX11`-`PSX33`.
+
+- **Still no guide in numbers** of revenue, EPS or a margin, so the last full year's EPS stands, BASE is the latest quarter's sales growth as
+  reported plus the net buyback, and there is no margin step. Seven company-wide figures about the period ahead (export capability, capital
+  spending) are shown only. The FY2015 10-K's "We expect 2016 utilization to be in the mid 90-percent range" is a volume figure and adds nothing.
+- **EPS: the company's full-year adjusted figure,** from each Q4 release: 2013 **$5.89** (GAAP $6.02), 2014 **$6.62** ($8.33), 2015 **$7.67**
+  ($7.73), 2016 **$2.82** ($2.92). The tables remove named items: asset sales, impairments, claims, pension settlements, tax items, the
+  discontinued operations. In 2014 and 2015 they also remove lower-of-cost-or-market inventory adjustments ($30M and $33M after tax, about 1% of
+  the year). For LYB such a line recurred in nine of twelve quarters and kept GAAP; here it appears in two fourth quarters, so the 2012 rule
+  stands. No year fails the one-off tests: 2014's net benefits are $980M (PSPI's $706M of discontinued income among them) against $3,782M without them.
+- **PSPI does restate earlier years.** The Q4 2013 release recasts 2012 with Phillips Specialty Products as a discontinued operation: adjusted
+  EPS $8.38 ($8.46 first published), sales $179,290M ($179,460M). The FY2013 10-K's Item 6 recasts sales from 2009 and gives EPS from continuing
+  operations, used for the GAAP years: 2009 is $0.72 ($0.75), and 2010, still excluded by the same test, $1.12. By the latest-filing rule each
+  vintage takes them from its own date. No filing recasts 2007, 2008 or 2011's adjusted $5.66: a seam, as published.
+- **The exchange is text:** pending to its closing, "completed on February 25, 2014, and resulted in 17,422,615 shares" (8-K accepted 2014-02-26
+  16:10 ET, so public 2014-02-27), then closed until the FY2014 10-K. A closed deal stays only until the next vintage (the events rule).
+- **Net buyback from 2014-01-30.** The Q4 2013 release gives the second share count of the company's own (2012 636.8M, 2013 619.0M), so BASE takes
+  the change from the first count to the last: +2.9%/yr, then +5.6%, +5.2% and +4.7%. From 2014 it includes the shares received for PSPI.
+- **Signals:** unchanged. From Q1 2016 the pre-tax line is "Income before income taxes" again (nothing discontinued). The 2017 exhibits put the
+  current year first; the generator reads the columns from the header. Each year-ago quarter is as that release shows it. The Q1 2017 release's
+  marketing sales, 2,188 thousand barrels a day, were revised to 2,005 in the Q2 release; the Q1 print keeps its own (0 classes).
+- **Dividends,** each from the first filing that states the rate: $0.50 (Q2 2014 10-Q, 2014-07-31; the release gives no figure), $0.56 (Q2 2015
+  release), $0.63 (Q2 2016 10-Q, accepted 15:59 ET that Friday; the morning's release says "12.5 percent"), $0.70 (Q2 2017 release).
+  Repurchase authorizations: Q4 2013, Q2 2014, Q3 2015 and Q3 2017 releases (text).
+- **Release timing.** Eight releases were accepted during the session (09:31 to 10:18 ET). Fridays without a later trading day (Q2 2015 to Q1 2017,
+  Q3 2017) meet their own close, the CAT and LYB rule; the others date the next day. The 10-Ks came on Fridays during the session.
+- **Durability: CYCLICAL, risk 2.** From the FY2013 10-K the company uses the word: "In addition, the petrochemicals industry is both cyclical and
+  volatile."
+- **Themes.** ECOMMERCE and STREAMING are read as out of scope (no 10-K names online retailing or streaming). **ENERGY_TRANSITION is on the watch
+  list from 2015-12-18:** its scope names refining, and each 10-K ties climate rules to demand ("reduced demand for the refined products we
+  produce", FY2015). Company-acknowledged, no market read; text only (the XOM, KMI and LYB rule). The FY2016 10-K says the company
+  monitors "disruptive technologies such as electric vehicles"; EV is live only from 2020, so the models do not quote it.
+- **Adds nothing:** votes, directors, officers, bylaws, senior notes, the shelf; DCP Midstream's and CPChem's changes and Phillips 66 Partners'
+  acquisitions, which stay inside the published figures; the storm costs of Q3 2017, removed by name from that quarter's adjusted EPS
+  (display). The tax law of December 2017 is in no Phillips 66 filing before 2018, so no model names it.
+
+Controls and checks (before any outcome):
+- **Controls:** 142 of 143 change the first weekly date on or after their fact and none before. One is inert, as it must be: the FY2013 10-K's
+  STREAMING reading, replaced by the FY2014 one before the theme is live. The 55 controls of 2012-2013 still pass.
+- **Leak scan:** 105,900 pairs, 15 hits, all read and cleared. Fourteen are a year's sales from its Q4 release before the 10-K repeats them. One
+  ('40.42', 2013-08-16) is that date's 52-week low. `forward_refs.py`: 2, both "2016" inside the releases' own quoted plans. `selftext.py`: 5
+  misses, the computed "$1,085M" of 2010 and the token "Ks" of "10-Ks".
+- **`retro_tool run`:** passes on all 209 dates; 23 warnings, the same two "2016" quotations.
+- **Firewall:** 55 cutoffs pass, 0 files changed in up to 284 models: 2012-04-06, 06-01, 08-02, 10-31, 2013-02-22, 12-31, 2014-01-01, 2015-01-01,
+  08-04, 12-12, 12-19, 2018-01-01, and each release, 10-K and the PSPI closing with the day after it.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH on all 209 dates; tiers AVOID 195, WATCHLIST 14** (2017-04-28 to 2017-07-28). All eight robustness variants agree on 208 dates.
+- **The 2009 trough decides it.** BEAR is 2008 to 2009's -82%/yr on every date, a BEAR price of $0-1, so Ratio B counts about 99% of the price as
+  downside. It is 1.2 at its lowest and infinite on 27 dates. The class says little about the stock's own changes: on 2016-07-22 it was at the 25th
+  percentile of its range with an adjusted gap of +0.41 and still RICH. XBULL (+175 to +180%/yr) is the same trough's rebound.
+- **BASE follows oil prices.** Sales fell 16-44% on the year from Q1 2015 to Q3 2016, so BASE was -11% to -38%/yr while adjusted EPS rose to $7.67.
+  From Q4 2016 rising prices put BASE at +12% to +36%/yr on the $2.82 anchor (27-36x), above the history's own CAGR.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| BASE on refinery production growth instead of sales growth | 4 (RICH to FAIR, July 2016) | 14 |
+| GAAP headline EPS in every year | 1 (RICH to FAIR, 2015-01-30) | 0 |
+| 2008-2010 left out of the EPS history | 0 | 4 |
+| both the first and the third | 21 (RICH to FAIR, May to October 2016) | 39 |
+| GAAP EPS from continuing operations; 2010 kept; 2012 and 2009 as first published; no net buyback; the distributed shares as counts; the when-issued days; Q1 2017's revised sales; every signal at BEAR; every signal at XBULL | 0 each | 0 each |
+
+Judgement calls that could carry hindsight, beside the 2012-2013 list, which stands:
+- the 2008 and 2009 combined years kept (0 classes alone, 21 together with production growth): their trough makes every date RICH;
+- sales growth as BASE for a refiner (4 classes);
+- adjusted EPS although 2014 and 2015 also leave out small inventory adjustments (1 class against GAAP);
+- the shares received for PSPI counted in the net buyback (0), and the recast years taken as restated (0);
+- ENERGY_TRANSITION on the watch list and not re-filed, and which plans are "shown only" (text only).
+
+**Ready to extend.** The builder refuses dates after 2017-12-31, new themes (EV and CRYPTO go live in 2020) and an excluded latest year until each
+is encoded. A 2018-2021 batch starts with the Q4 2017 release and the FY2017 10-K, appended by its own generator that asserts this sheet. The
+FY2016 10-K announces that revenue will be presented net of sales-based taxes under the new standard: decide when that seam enters. With the
+FY2017 year the ten-year window starts at 2008, and with FY2018's the 2008-2009 fall that sets BEAR leaves it.
 
 The hindsight results are in `staging/retrospective/PSX/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
