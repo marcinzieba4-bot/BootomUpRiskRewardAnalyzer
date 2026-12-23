@@ -318,3 +318,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $60.12 | Ingersoll-Rand plc, Q3 2013 results | 2.00 | -1.24 | 7.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.9% | -23.5pp | +4.5% | ✓ |
 | 2013-12-27 | $61.17 | Ingersoll-Rand plc, Q3 2013 results | 2.00 | -1.27 | 9.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.5% | -21.8pp | +2.5% | ✓ |
 | 2013-12-31 | $61.60 | Ingersoll-Rand plc, Q3 2013 results | 2.00 | -1.28 | 10.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.9% | -21.7pp | +1.6% | ✓ |
+| 2014-01-03 | $61.32 | Ingersoll-Rand plc, Q3 2013 results | 2.00 | -1.27 | 9.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.3% | -22.2pp | +2.0% | ✓ |
+| 2014-01-10 | $62.65 | Ingersoll-Rand plc, Q3 2013 results | 2.00 | -1.31 | 13.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.7% | -23.2pp | -0.4% | ✓ |
+| 2014-01-17 | $62.32 | Ingersoll-Rand plc, Q3 2013 results | 2.00 | -1.30 | 12.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.5% | -20.2pp | -0.2% | ✓ |
+| 2014-01-24 | $58.11 | Ingersoll-Rand plc, Q3 2013 results | 2.00 | -1.17 | 5.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.4% | -20.4pp | +6.7% | ✓ |
+| 2014-01-31 | $58.79 | Ingersoll-Rand plc, Q3 2013 results | 2.00 | -1.19 | 6.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.8% | -22.0pp | +4.9% | ✓ |
+| 2014-02-07 | $59.76 | Ingersoll-Rand plc, Q3 2013 results | 2.00 | -1.22 | 7.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.5% | -19.6pp | +2.7% | ✓ |
+| 2014-02-12 | $58.20 | Ingersoll-Rand plc, Q4 and full-year 2013 results | 2.00 | -0.71 | 3.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -8.1% | -15.0pp | +4.9% | ✓ |
+| 2014-02-21 | $59.41 | Ingersoll-Rand plc, Q4 and full-year 2013 results | 2.00 | -0.70 | 3.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.8% | -17.6pp | +2.3% | ✓ |
+| 2014-02-28 | $61.14 | Ingersoll-Rand plc, Q4 and full-year 2013 results | 2.00 | -0.81 | 3.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.0% | -13.0pp | -1.0% | ✓ |
+| 2014-03-07 | $61.94 | Ingersoll-Rand plc, Q4 and full-year 2013 results | 2.00 | -0.86 | 3.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.4% | -13.2pp | -2.7% | ✓ |
+| 2014-03-14 | $56.90 | Ingersoll-Rand plc, Q4 and full-year 2013 results | 2.00 | -0.54 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.8% | -6.2pp | +5.6% | ✓ |
+| 2014-03-21 | $58.86 | Ingersoll-Rand plc, Q4 and full-year 2013 results | 2.00 | -0.67 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.0% | -5.3pp | +1.9% | ✓ |
+| 2014-03-28 | $56.54 | Ingersoll-Rand plc, Q4 and full-year 2013 results | 2.00 | -0.52 | 2.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.3% | -1.7pp | +5.8% | ✓ |
+| 2014-04-04 | $56.49 | Ingersoll-Rand plc, Q4 and full-year 2013 results | 2.00 | -0.52 | 2.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.7% | -2.4pp | +5.8% | ✓ |
+| 2014-04-11 | $54.39 | Ingersoll-Rand plc, Q4 and full-year 2013 results | 2.00 | -0.40 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.6% | -1.3pp | +9.6% | ✓ |
+| 2014-04-17 | $57.82 | Ingersoll-Rand plc, Q4 and full-year 2013 results | 2.00 | -0.60 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.1% | -1.8pp | +2.8% | ✓ |
+| 2014-04-24 | $59.60 | Ingersoll-Rand plc, Q1 2014 results | 2.00 | -0.66 | 3.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.9% | -3.8pp | -0.4% | ✓ |
+| 2014-05-02 | $59.85 | Ingersoll-Rand plc, Q1 2014 results | 2.00 | -0.69 | 3.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.2% | -0.7pp | -0.8% | ✓ |
+| 2014-05-09 | $58.17 | Ingersoll-Rand plc, Q1 2014 results | 2.00 | -0.57 | 2.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.0% | +2.1pp | +2.0% | ✗ |
+| 2014-05-16 | $57.60 | Ingersoll-Rand plc, Q1 2014 results | 2.00 | -0.53 | 2.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.0% | +4.7pp | +2.9% | ✗ |
+| 2014-05-23 | $58.35 | Ingersoll-Rand plc, Q1 2014 results | 2.00 | -0.59 | 2.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.5% | +2.3pp | +1.4% | ✗ |
+| 2014-05-30 | $59.82 | Ingersoll-Rand plc, Q1 2014 results | 2.00 | -0.70 | 3.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.9% | +1.5pp | -1.1% | ✗ |
+| 2014-06-06 | $61.97 | Ingersoll-Rand plc, Q1 2014 results | 2.00 | -0.82 | 3.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.9% | -2.5pp | -4.7% | ✓ |
+| 2014-06-13 | $62.30 | Ingersoll-Rand plc, Q1 2014 results | 2.00 | -0.84 | 3.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.7% | -5.9pp | -5.3% | ✓ |
+| 2014-06-20 | $63.99 | Ingersoll-Rand plc, Q1 2014 results | 2.00 | -0.93 | 4.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.7% | -3.7pp | -7.9% | ✓ |
+| 2014-06-27 | $62.70 | Ingersoll-Rand plc, Q1 2014 results | 2.00 | -0.86 | 3.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.9% | -8.2pp | -6.2% | ✓ |
+| 2014-07-03 | $63.10 | Ingersoll-Rand plc, Q1 2014 results | 2.00 | -0.89 | 4.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.1% | -5.1pp | -6.9% | ✓ |
+| 2014-07-11 | $61.35 | Ingersoll-Rand plc, Q1 2014 results | 2.00 | -0.79 | 3.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.1% | -1.7pp | -4.3% | ✓ |
+| 2014-07-18 | $62.20 | Ingersoll-Rand plc, Q1 2014 results | 2.00 | -0.84 | 3.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.6% | -2.1pp | -5.6% | ✓ |
+| 2014-07-23 | $64.23 | Ingersoll-Rand plc, Q2 2014 results | 2.15 | -0.71 | 3.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.0% | -4.6pp | -8.6% | ✓ |
+| 2014-08-01 | $59.15 | Ingersoll-Rand plc, Q2 2014 results | 2.15 | -0.39 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.1% | -1.0pp | -0.6% | ✓ |
+| 2014-08-08 | $59.93 | Ingersoll-Rand plc, Q2 2014 results | 2.15 | -0.45 | 2.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.9% | -0.3pp | -1.7% | ✓ |
+| 2014-08-15 | $60.55 | Ingersoll-Rand plc, Q2 2014 results | 2.15 | -0.49 | 2.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.6% | +0.4pp | -2.5% | ✗ |
+| 2014-08-22 | $61.47 | Ingersoll-Rand plc, Q2 2014 results | 2.15 | -0.56 | 3.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.1% | -0.9pp | -3.7% | ✓ |
+| 2014-08-29 | $60.20 | Ingersoll-Rand plc, Q2 2014 results | 2.15 | -0.47 | 2.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.8% | +4.9pp | -1.2% | ✗ |
+| 2014-09-05 | $60.16 | Ingersoll-Rand plc, Q2 2014 results | 2.15 | -0.48 | 2.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.7% | +5.0pp | -0.8% | ✗ |
+| 2014-09-12 | $59.86 | Ingersoll-Rand plc, Q2 2014 results | 2.15 | -0.46 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +13.1% | +0.2pp | +0.1% | ✗ |
+| 2014-09-19 | $59.27 | Ingersoll-Rand plc, Q2 2014 results | 2.15 | -0.42 | 2.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.0% | +1.4pp | +1.3% | ✗ |
+| 2014-09-26 | $57.48 | Ingersoll-Rand plc, Q2 2014 results | 2.15 | -0.29 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.9% | +5.3pp | +4.9% | ✗ |
+| 2014-10-03 | $56.41 | Ingersoll-Rand plc, Q2 2014 results | 2.15 | -0.22 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.3% | +10.1pp | +7.5% | ✗ |
+| 2014-10-10 | $54.67 | Ingersoll-Rand plc, Q2 2014 results | 2.15 | -0.13 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.3% | +9.4pp | +11.4% | ✗ |
+| 2014-10-17 | $56.48 | Ingersoll-Rand plc, Q2 2014 results | 2.15 | -0.24 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.8% | +2.5pp | +8.2% | ✗ |
+| 2014-10-23 | $60.01 | Ingersoll-Rand plc, Q3 2014 results | 2.00 | -0.64 | 2.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +13.5% | -0.6pp | +2.2% | ✓ |
+| 2014-10-31 | $62.62 | Ingersoll-Rand plc, Q3 2014 results | 2.00 | -0.82 | 3.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.7% | +1.1pp | -1.8% | ✗ |
+| 2014-11-07 | $63.51 | Ingersoll-Rand plc, Q3 2014 results | 2.00 | -0.86 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.1% | +6.1pp | -2.9% | ✗ |
+| 2014-11-14 | $62.59 | Ingersoll-Rand plc, Q3 2014 results | 2.00 | -0.84 | 3.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.7% | +13.5pp | -1.0% | ✗ |
+| 2014-11-21 | $63.47 | Ingersoll-Rand plc, Q3 2014 results | 2.00 | -0.88 | 3.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.1% | +11.4pp | -1.8% | ✗ |
+| 2014-11-28 | $63.06 | Ingersoll-Rand plc, Q3 2014 results | 2.00 | -0.87 | 3.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.3% | +11.7pp | -0.7% | ✗ |
+| 2014-12-05 | $63.60 | Ingersoll-Rand plc, Q3 2014 results | 2.00 | -0.89 | 3.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.5% | +11.1pp | -1.1% | ✗ |
+| 2014-12-12 | $62.07 | Ingersoll-Rand plc, Q3 2014 results | 2.00 | -0.80 | 3.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.3% | +12.4pp | +2.1% | ✗ |
+| 2014-12-19 | $63.99 | Ingersoll-Rand plc, Q3 2014 results | 2.00 | -0.91 | 4.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.2% | +10.8pp | -0.2% | ✗ |
+| 2014-12-26 | $64.59 | Ingersoll-Rand plc, Q3 2014 results | 2.00 | -0.93 | 4.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.9% | +10.4pp | -0.6% | ✗ |
+| 2015-01-02 | $63.26 | Ingersoll-Rand plc, Q3 2014 results | 2.00 | -0.89 | 4.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.6% | +9.5pp | +2.0% | ✗ |
+| 2015-01-09 | $61.75 | Ingersoll-Rand plc, Q3 2014 results | 2.00 | -0.81 | 3.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.4% | +10.2pp | +5.2% | ✗ |
+| 2015-01-16 | $61.62 | Ingersoll-Rand plc, Q3 2014 results | 2.00 | -0.79 | 3.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.5% | +12.5pp | +6.1% | ✗ |
+| 2015-01-23 | $64.66 | Ingersoll-Rand plc, Q3 2014 results | 2.00 | -0.95 | 4.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.2% | +10.6pp | +1.9% | ✗ |
+| 2015-01-30 | $66.40 | Ingersoll-Rand plc, Q4 and full-year 2014 results | 2.15 | -0.20 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +23.6% | +5.1pp | +0.1% | ✗ |
+| 2015-02-06 | $66.59 | Ingersoll-Rand plc, Q4 and full-year 2014 results | 2.15 | -0.21 | 2.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +23.8% | +8.2pp | +0.7% | ✗ |
+| 2015-02-13 | $67.69 | Ingersoll-Rand plc, Q4 and full-year 2014 results | 2.15 | -0.27 | 2.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.8% | +9.7pp | -0.0% | ✗ |
+| 2015-02-20 | $68.81 | Ingersoll-Rand plc, Q4 and full-year 2014 results | 2.15 | -0.34 | 2.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.4% | +5.9pp | -1.0% | ✗ |
+| 2015-02-27 | $67.19 | Ingersoll-Rand plc, Q4 and full-year 2014 results | 2.15 | -0.24 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.4% | +7.7pp | +2.2% | ✗ |
+| 2015-03-06 | $66.86 | Ingersoll-Rand plc, Q4 and full-year 2014 results | 2.15 | -0.22 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.4% | +3.7pp | +3.4% | ✗ |
+| 2015-03-13 | $67.22 | Ingersoll-Rand plc, Q4 and full-year 2014 results | 2.15 | -0.24 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.4% | +2.6pp | +3.4% | ✗ |
+| 2015-03-20 | $68.21 | Ingersoll-Rand plc, Q4 and full-year 2014 results | 2.15 | -0.30 | 2.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +23.0% | +6.3pp | +2.5% | ✗ |
+| 2015-03-27 | $67.77 | Ingersoll-Rand plc, Q4 and full-year 2014 results | 2.15 | -0.29 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.8% | +2.0pp | +3.7% | ✗ |
+| 2015-04-02 | $67.53 | Ingersoll-Rand plc, Q4 and full-year 2014 results | 2.15 | -0.27 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.3% | +5.8pp | +4.5% | ✗ |
+| 2015-04-10 | $68.59 | Ingersoll-Rand plc, Q4 and full-year 2014 results | 2.15 | -0.33 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.2% | +9.0pp | +3.6% | ✗ |
+| 2015-04-17 | $67.34 | Ingersoll-Rand plc, Q4 and full-year 2014 results | 2.15 | -0.25 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.0% | +9.0pp | +6.0% | ✗ |
+| 2015-04-24 | $68.63 | Ingersoll-Rand plc, Q1 2015 results | 2.00 | -0.48 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.5% | +10.3pp | +4.6% | ✗ |
+| 2015-05-01 | $66.85 | Ingersoll-Rand plc, Q1 2015 results | 2.00 | -0.38 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.7% | +19.3pp | +8.1% | ✗ |
+| 2015-05-08 | $67.44 | Ingersoll-Rand plc, Q1 2015 results | 2.00 | -0.41 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.5% | +19.0pp | +7.8% | ✗ |
+| 2015-05-15 | $70.91 | Ingersoll-Rand plc, Q1 2015 results | 2.00 | -0.26 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.6% | +11.3pp | +3.2% | ✗ |
+| 2015-05-22 | $69.27 | Ingersoll-Rand plc, Q1 2015 results | 2.00 | -0.20 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +32.6% | +16.0pp | +6.3% | ✗ |
+| 2015-05-29 | $68.78 | Ingersoll-Rand plc, Q1 2015 results | 2.00 | -0.16 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +33.7% | +15.1pp | +7.6% | ✗ |
+| 2015-06-05 | $69.11 | Ingersoll-Rand plc, Q1 2015 results | 2.00 | -0.18 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +33.1% | +12.6pp | +7.7% | ✗ |
+| 2015-06-12 | $69.86 | Ingersoll-Rand plc, Q1 2015 results | 2.00 | -0.21 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.7% | +9.6pp | +7.2% | ✗ |
+| 2015-06-19 | $68.99 | Ingersoll-Rand plc, Q1 2015 results | 2.00 | -0.17 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +38.2% | +17.9pp | +9.3% | ✗ |
+| 2015-06-26 | $68.43 | Ingersoll-Rand plc, Q1 2015 results | 2.00 | -0.14 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +36.9% | +16.6pp | +11.0% | ✗ |
+| 2015-07-02 | $67.51 | Ingersoll-Rand plc, Q1 2015 results | 2.00 | -0.11 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +39.4% | +18.5pp | +13.3% | ✗ |
+| 2015-07-10 | $66.41 | Ingersoll-Rand plc, Q1 2015 results | 2.00 | -0.04 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +45.3% | +24.1pp | +15.9% | ✗ |
+| 2015-07-17 | $67.63 | Ingersoll-Rand plc, Q1 2015 results | 2.00 | -0.11 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +41.7% | +21.9pp | +14.6% | ✗ |
+| 2015-07-24 | $66.00 | Ingersoll-Rand plc, Q1 2015 results | 2.00 | -0.02 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +42.1% | +19.1pp | +18.2% | ✗ |
+| 2015-07-29 | $61.50 | Ingersoll-Rand plc, Q2 2015 results | 1.85 | +0.04 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +48.4% | +27.0pp | +27.4% | ✗ |
+| 2015-08-07 | $60.25 | Ingersoll-Rand plc, Q2 2015 results | 1.85 | +0.09 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +50.8% | +27.2pp | +30.8% | ✗ |
+| 2015-08-14 | $61.55 | Ingersoll-Rand plc, Q2 2015 results | 1.85 | +0.02 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +44.0% | +22.0pp | +28.6% | ✗ |
+| 2015-08-21 | $57.78 | Ingersoll-Rand plc, Q2 2015 results | 1.85 | +0.17 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +52.1% | +24.7pp | +37.6% | ✗ |
+| 2015-08-28 | $55.73 | Ingersoll-Rand plc, Q2 2015 results | 1.85 | +0.22 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +55.4% | +28.1pp | +43.3% | ✗ |
+| 2015-09-04 | $52.84 | Ingersoll-Rand plc, Q2 2015 results | 1.85 | +0.27 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +66.2% | +32.8pp | +51.7% | ✗ |
+| 2015-09-11 | $55.00 | Ingersoll-Rand plc, Q2 2015 results | 1.85 | +0.22 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +66.2% | +35.0pp | +46.4% | ✗ |
+| 2015-09-18 | $54.95 | Ingersoll-Rand plc, Q2 2015 results | 1.85 | +0.22 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +70.0% | +37.5pp | +47.5% | ✗ |
+| 2015-09-25 | $52.52 | Ingersoll-Rand plc, Q2 2015 results | 1.85 | +0.28 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +74.7% | +40.8pp | +55.2% | ✗ |
+| 2015-10-02 | $51.39 | Ingersoll-Rand plc, Q2 2015 results | 1.85 | +0.50 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.7% | +46.6pp | +59.5% | ✓ |
+| 2015-10-09 | $54.85 | Ingersoll-Rand plc, Q2 2015 results | 1.85 | +0.23 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +73.1% | +42.4pp | +50.3% | ✗ |
+| 2015-10-16 | $53.60 | Ingersoll-Rand plc, Q2 2015 results | 1.85 | +0.25 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +75.7% | +45.6pp | +54.7% | ✗ |
+| 2015-10-23 | $56.58 | Ingersoll-Rand plc, Q2 2015 results | 1.85 | +0.19 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +70.8% | +43.0pp | +47.5% | ✗ |
+| 2015-10-28 | $58.66 | Ingersoll-Rand plc, Q3 2015 results | 2.00 | +0.10 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +60.3% | +32.6pp | +43.1% | ✗ |
+| 2015-11-06 | $60.05 | Ingersoll-Rand plc, Q3 2015 results | 2.00 | +0.04 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +48.3% | +20.7pp | +40.5% | ✗ |
+| 2015-11-13 | $56.86 | Ingersoll-Rand plc, Q3 2015 results | 2.00 | +0.19 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +54.2% | +22.1pp | +48.7% | ✗ |
+| 2015-11-20 | $58.70 | Ingersoll-Rand plc, Q3 2015 results | 2.00 | +0.10 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +49.3% | +21.5pp | +44.4% | ✗ |
+| 2015-11-27 | $58.53 | Ingersoll-Rand plc, Q3 2015 results | 2.00 | +0.11 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +49.7% | +21.1pp | +45.1% | ✗ |
+| 2015-12-04 | $58.43 | Ingersoll-Rand plc, Q3 2015 results | 2.00 | +0.11 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +50.6% | +20.2pp | +45.7% | ✗ |
+| 2015-12-11 | $54.56 | Ingersoll-Rand plc, Q3 2015 results | 2.00 | +0.25 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +66.6% | +30.1pp | +56.4% | ✗ |
+| 2015-12-18 | $52.62 | Ingersoll-Rand plc, Q3 2015 results | 2.00 | +0.30 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +70.5% | +31.7pp | +62.5% | ✗ |
+| 2015-12-24 | $55.63 | Ingersoll-Rand plc, Q3 2015 results | 2.00 | +0.22 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +66.9% | +32.3pp | +54.1% | ✗ |
+| 2015-12-31 | $55.29 | Ingersoll-Rand plc, Q3 2015 results | 2.00 | +0.23 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +66.8% | +31.4pp | +55.4% | ✗ |
+| 2016-01-08 | $51.31 | Ingersoll-Rand plc, Q3 2015 results | 2.00 | +0.53 | 1.03x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +82.2% | +34.6pp | +68.0% | ✓ |
+| 2016-01-15 | $51.74 | Ingersoll-Rand plc, Q3 2015 results | 2.00 | +0.52 | 1.05x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +82.0% | +29.0pp | +67.1% | ✓ |
+| 2016-01-22 | $50.46 | Ingersoll-Rand plc, Q3 2015 results | 2.00 | +0.55 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +84.1% | +30.8pp | +71.8% | ✓ |
+| 2016-01-29 | $51.47 | Ingersoll-Rand plc, Q3 2015 results | 2.00 | +0.53 | 1.04x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +88.3% | +36.5pp | +68.9% | ✓ |
+| 2016-02-05 | $51.34 | Ingersoll-Rand plc, Q3 2015 results | 2.00 | +0.53 | 1.04x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +82.3% | +36.9pp | +69.9% | ✓ |
+| 2016-02-10 | $49.55 | Ingersoll-Rand plc, Q4 and full-year 2015 results | 2.00 | +0.63 | 0.98x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.1% | +39.9pp | +76.4% | ✓ |
+| 2016-02-19 | $52.02 | Ingersoll-Rand plc, Q4 and full-year 2015 results | 2.00 | +0.57 | 1.09x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.9% | +33.8pp | +68.4% | ✓ |
+| 2016-02-26 | $56.55 | Ingersoll-Rand plc, Q4 and full-year 2015 results | 2.00 | +0.25 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +65.7% | +18.5pp | +55.2% | ✗ |
+| 2016-03-04 | $57.43 | Ingersoll-Rand plc, Q4 and full-year 2015 results | 2.00 | +0.21 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +55.6% | +16.7pp | +53.0% | ✗ |
+| 2016-03-11 | $58.79 | Ingersoll-Rand plc, Q4 and full-year 2015 results | 2.00 | +0.16 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +57.9% | +15.7pp | +49.8% | ✗ |
+| 2016-03-18 | $61.69 | Ingersoll-Rand plc, Q4 and full-year 2015 results | 2.00 | +0.04 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +50.2% | +11.5pp | +43.0% | ✓ |
+| 2016-03-24 | $61.28 | Ingersoll-Rand plc, Q4 and full-year 2015 results | 2.00 | +0.06 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +42.1% | +10.4pp | +44.2% | ✓ |
+| 2016-04-01 | $62.08 | Ingersoll-Rand plc, Q4 and full-year 2015 results | 2.00 | +0.02 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +42.9% | +11.2pp | +42.6% | ✓ |
+| 2016-04-08 | $60.35 | Ingersoll-Rand plc, Q4 and full-year 2015 results | 2.00 | +0.10 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +43.1% | +11.5pp | +46.7% | ✓ |
+| 2016-04-15 | $63.77 | Ingersoll-Rand plc, Q4 and full-year 2015 results | 2.00 | -0.04 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +36.9% | +4.8pp | +38.8% | ✗ |
+| 2016-04-22 | $64.44 | Ingersoll-Rand plc, Q4 and full-year 2015 results | 2.00 | -0.07 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +34.6% | +2.5pp | +37.5% | ✗ |
+| 2016-04-27 | $66.06 | Ingersoll-Rand plc, Q1 2016 results | 2.00 | -0.01 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +35.2% | +3.4pp | +34.0% | ✗ |
+| 2016-05-06 | $65.53 | Ingersoll-Rand plc, Q1 2016 results | 2.00 | +0.02 | 1.71x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +37.1% | +3.3pp | +35.0% | ✓ |
+| 2016-05-13 | $65.59 | Ingersoll-Rand plc, Q1 2016 results | 2.00 | +0.02 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +40.3% | +2.4pp | +34.8% | ✓ |
+| 2016-05-20 | $64.20 | Ingersoll-Rand plc, Q1 2016 results | 2.00 | +0.07 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +45.0% | +8.4pp | +37.8% | ✓ |
+| 2016-05-27 | $66.48 | Ingersoll-Rand plc, Q1 2016 results | 2.00 | -0.03 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +39.9% | +6.0pp | +33.1% | ✗ |
+| 2016-06-03 | $65.80 | Ingersoll-Rand plc, Q1 2016 results | 2.00 | +0.00 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.0% | +4.4pp | +34.5% | ✓ |
+| 2016-06-10 | $64.49 | Ingersoll-Rand plc, Q1 2016 results | 2.00 | +0.05 | 1.64x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +45.8% | +8.9pp | +37.2% | ✓ |
+| 2016-06-17 | $65.14 | Ingersoll-Rand plc, Q1 2016 results | 2.00 | +0.03 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +46.5% | +7.7pp | +35.9% | ✓ |
+| 2016-06-24 | $62.87 | Ingersoll-Rand plc, Q1 2016 results | 2.00 | +0.12 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +49.6% | +9.8pp | +40.8% | ✓ |
+| 2016-07-01 | $64.01 | Ingersoll-Rand plc, Q1 2016 results | 2.00 | +0.07 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +45.4% | +11.6pp | +38.3% | ✓ |
+| 2016-07-08 | $65.74 | Ingersoll-Rand plc, Q1 2016 results | 2.00 | -0.00 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +41.8% | +7.7pp | +34.6% | ✓ |
+| 2016-07-15 | $67.94 | Ingersoll-Rand plc, Q1 2016 results | 2.00 | -0.08 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +38.9% | +4.9pp | +30.1% | ✗ |
+| 2016-07-22 | $67.72 | Ingersoll-Rand plc, Q1 2016 results | 2.00 | -0.07 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +40.5% | +7.3pp | +30.5% | ✗ |
+| 2016-07-28 | $66.46 | Ingersoll-Rand plc, Q2 2016 results | 2.00 | -0.11 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.0% | +17.8pp | +33.2% | ✗ |
+| 2016-08-05 | $68.35 | Ingersoll-Rand plc, Q2 2016 results | 2.00 | -0.19 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.7% | +12.3pp | +29.8% | ✗ |
+| 2016-08-12 | $68.00 | Ingersoll-Rand plc, Q2 2016 results | 2.00 | -0.18 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.4% | +12.4pp | +30.8% | ✗ |
+| 2016-08-19 | $67.44 | Ingersoll-Rand plc, Q2 2016 results | 2.00 | -0.15 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.9% | +18.1pp | +32.2% | ✗ |
+| 2016-08-26 | $67.64 | Ingersoll-Rand plc, Q2 2016 results | 2.00 | -0.17 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.1% | +15.4pp | +32.2% | ✗ |
+| 2016-09-02 | $68.53 | Ingersoll-Rand plc, Q2 2016 results | 2.00 | -0.19 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.6% | +15.3pp | +31.0% | ✗ |
+| 2016-09-09 | $63.10 | Ingersoll-Rand plc, Q2 2016 results | 2.00 | +0.02 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +64.5% | +25.2pp | +42.7% | ✗ |
+| 2016-09-16 | $63.31 | Ingersoll-Rand plc, Q2 2016 results | 2.00 | +0.02 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +68.9% | +28.6pp | +42.6% | ✗ |
+| 2016-09-23 | $64.65 | Ingersoll-Rand plc, Q2 2016 results | 2.00 | -0.04 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +66.4% | +26.7pp | +40.1% | ✗ |
+| 2016-09-30 | $67.94 | Ingersoll-Rand plc, Q2 2016 results | 2.00 | -0.17 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +55.8% | +16.8pp | +33.7% | ✗ |
+| 2016-10-07 | $67.45 | Ingersoll-Rand plc, Q2 2016 results | 2.00 | -0.15 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +58.1% | +19.7pp | +35.1% | ✗ |
+| 2016-10-14 | $65.79 | Ingersoll-Rand plc, Q2 2016 results | 2.00 | -0.09 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +53.0% | +18.9pp | +38.7% | ✗ |
+| 2016-10-21 | $65.76 | Ingersoll-Rand plc, Q2 2016 results | 2.00 | -0.08 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +48.1% | +14.4pp | +38.9% | ✗ |
+| 2016-10-27 | $67.04 | Ingersoll-Rand plc, Q3 2016 results | 2.00 | -0.14 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +46.0% | +16.9pp | +36.3% | ✗ |
+| 2016-11-04 | $68.75 | Ingersoll-Rand plc, Q3 2016 results | 2.00 | -0.21 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.9% | +12.9pp | +33.2% | ✗ |
+| 2016-11-11 | $75.83 | Ingersoll-Rand plc, Q3 2016 results | 2.00 | -0.45 | 2.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.3% | +7.4pp | +21.2% | ✗ |
+| 2016-11-18 | $74.46 | Ingersoll-Rand plc, Q3 2016 results | 2.00 | -0.39 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.9% | +15.1pp | +23.9% | ✗ |
+| 2016-11-25 | $76.12 | Ingersoll-Rand plc, Q3 2016 results | 2.00 | -0.45 | 2.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.5% | +15.3pp | +21.5% | ✗ |
+| 2016-12-02 | $74.50 | Ingersoll-Rand plc, Q3 2016 results | 2.00 | -0.39 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +43.7% | +13.8pp | +24.6% | ✗ |
+| 2016-12-09 | $78.45 | Ingersoll-Rand plc, Q3 2016 results | 2.00 | -0.54 | 3.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.6% | +8.9pp | +18.7% | ✗ |
+| 2016-12-16 | $77.14 | Ingersoll-Rand plc, Q3 2016 results | 2.00 | -0.50 | 3.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.2% | +9.6pp | +21.0% | ✗ |
+| 2016-12-23 | $76.86 | Ingersoll-Rand plc, Q3 2016 results | 2.00 | -0.48 | 3.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.5% | +9.5pp | +21.5% | ✗ |
+| 2016-12-30 | $75.04 | Ingersoll-Rand plc, Q3 2016 results | 2.00 | -0.41 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.2% | +11.0pp | +24.5% | ✗ |
+| 2017-01-06 | $75.06 | Ingersoll-Rand plc, Q3 2016 results | 2.00 | -0.41 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.9% | +13.5pp | +24.5% | ✗ |
+| 2017-01-13 | $77.27 | Ingersoll-Rand plc, Q3 2016 results | 2.00 | -0.50 | 3.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.6% | +9.2pp | +21.0% | ✗ |
+| 2017-01-20 | $78.64 | Ingersoll-Rand plc, Q3 2016 results | 2.00 | -0.55 | 3.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.9% | +5.0pp | +19.0% | ✗ |
+| 2017-01-27 | $80.00 | Ingersoll-Rand plc, Q3 2016 results | 2.00 | -0.61 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.7% | +2.3pp | +17.0% | ✗ |
+| 2017-02-02 | $78.00 | Ingersoll-Rand plc, Q4 and full-year 2016 results | 1.85 | -0.42 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +34.3% | +11.4pp | +20.1% | ✗ |
+| 2017-02-10 | $81.19 | Ingersoll-Rand plc, Q4 and full-year 2016 results | 1.85 | -0.54 | 2.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.0% | +8.9pp | +15.7% | ✗ |
+| 2017-02-17 | $80.99 | Ingersoll-Rand plc, Q4 and full-year 2016 results | 1.85 | -0.53 | 2.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +33.8% | +11.6pp | +16.3% | ✗ |
+| 2017-02-24 | $81.32 | Ingersoll-Rand plc, Q4 and full-year 2016 results | 1.85 | -0.53 | 2.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.3% | +13.2pp | +16.1% | ✗ |
+| 2017-03-03 | $79.96 | Ingersoll-Rand plc, Q4 and full-year 2016 results | 1.85 | -0.48 | 2.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +37.2% | +15.4pp | +18.5% | ✗ |
+| 2017-03-10 | $79.49 | Ingersoll-Rand plc, Q4 and full-year 2016 results | 1.85 | -0.46 | 2.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +36.0% | +16.3pp | +19.7% | ✗ |
+| 2017-03-17 | $80.99 | Ingersoll-Rand plc, Q4 and full-year 2016 results | 1.85 | -0.53 | 2.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.7% | +12.7pp | +17.9% | ✗ |
+| 2017-03-24 | $79.18 | Ingersoll-Rand plc, Q4 and full-year 2016 results | 1.85 | -0.45 | 2.61x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +36.4% | +12.7pp | +21.0% | ✗ |
+| 2017-03-31 | $81.32 | Ingersoll-Rand plc, Q4 and full-year 2016 results | 1.85 | -0.53 | 2.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.4% | +13.3pp | +18.3% | ✗ |
+| 2017-04-07 | $82.62 | Ingersoll-Rand plc, Q4 and full-year 2016 results | 1.85 | -0.59 | 3.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.9% | +13.9pp | +17.1% | ✗ |
+| 2017-04-13 | $81.86 | Ingersoll-Rand plc, Q4 and full-year 2016 results | 1.85 | -0.56 | 2.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.4% | +15.3pp | +18.9% | ✗ |
+| 2017-04-21 | $83.03 | Ingersoll-Rand plc, Q4 and full-year 2016 results | 1.85 | -0.60 | 3.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.4% | +12.5pp | +17.8% | ✗ |
+| 2017-04-27 | $89.25 | Ingersoll-Rand plc, Q1 2017 results | 2.00 | -0.75 | 4.55x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.0% | +3.8pp | +10.3% | ✗ |
+| 2017-05-05 | $90.01 | Ingersoll-Rand plc, Q1 2017 results | 2.00 | -0.78 | 4.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +42.7% | +15.9pp | +10.1% | ✗ |
+| 2017-05-12 | $88.01 | Ingersoll-Rand plc, Q1 2017 results | 2.00 | -0.60 | 3.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.8% | +19.1pp | +13.4% | ✗ |
+| 2017-05-19 | $89.24 | Ingersoll-Rand plc, Q1 2017 results | 2.00 | -0.64 | 3.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.6% | +15.5pp | +12.6% | ✗ |
+| 2017-05-26 | $89.35 | Ingersoll-Rand plc, Q1 2017 results | 2.00 | -0.65 | 3.46x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.8% | +17.6pp | +13.1% | ✗ |
+| 2017-06-02 | $89.48 | Ingersoll-Rand plc, Q1 2017 results | 2.00 | -0.65 | 3.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.5% | +19.6pp | +13.5% | ✗ |
+| 2017-06-09 | $88.11 | Ingersoll-Rand plc, Q1 2017 results | 2.00 | -0.59 | 3.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +46.7% | +24.4pp | +16.0% | ✗ |
+| 2017-06-16 | $92.34 | Ingersoll-Rand plc, Q1 2017 results | 2.00 | -0.74 | 4.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.3% | +16.4pp | +11.4% | ✗ |
+| 2017-06-23 | $91.08 | Ingersoll-Rand plc, Q1 2017 results | 2.00 | -0.69 | 3.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.7% | +16.5pp | +13.7% | ✗ |
+| 2017-06-30 | $91.39 | Ingersoll-Rand plc, Q1 2017 results | 2.00 | -0.71 | 3.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +42.9% | +17.4pp | +14.1% | ✗ |
+| 2017-07-07 | $93.25 | Ingersoll-Rand plc, Q1 2017 results | 2.00 | -0.78 | 4.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.0% | +10.5pp | +12.4% | ✗ |
+| 2017-07-14 | $92.83 | Ingersoll-Rand plc, Q1 2017 results | 2.00 | -0.75 | 4.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.6% | +14.0pp | +13.7% | ✗ |
+| 2017-07-21 | $91.67 | Ingersoll-Rand plc, Q1 2017 results | 2.00 | -0.72 | 3.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.3% | +15.7pp | +15.9% | ✗ |
+| 2017-07-27 | $87.78 | Ingersoll-Rand plc, Q2 2017 results | 2.00 | -0.38 | 2.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +44.1% | +17.8pp | +21.7% | ✗ |
+| 2017-08-04 | $88.18 | Ingersoll-Rand plc, Q2 2017 results | 2.00 | -0.39 | 2.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +41.5% | +19.1pp | +21.7% | ✗ |
+| 2017-08-11 | $85.09 | Ingersoll-Rand plc, Q2 2017 results | 2.00 | -0.29 | 2.39x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +44.9% | +21.2pp | +26.7% | ✗ |
+| 2017-08-18 | $85.18 | Ingersoll-Rand plc, Q2 2017 results | 2.00 | -0.29 | 2.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.0% | +19.7pp | +27.0% | ✗ |
+| 2017-08-25 | $84.63 | Ingersoll-Rand plc, Q2 2017 results | 2.00 | -0.28 | 2.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +40.5% | +19.8pp | +28.2% | ✗ |
+| 2017-09-01 | $85.08 | Ingersoll-Rand plc, Q2 2017 results | 2.00 | -0.29 | 2.39x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +46.9% | +24.8pp | +28.0% | ✗ |
+| 2017-09-08 | $87.46 | Ingersoll-Rand plc, Q2 2017 results | 2.00 | -0.37 | 2.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.6% | +18.5pp | +24.8% | ✗ |
+| 2017-09-15 | $89.44 | Ingersoll-Rand plc, Q2 2017 results | 2.00 | -0.53 | 2.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.5% | +19.0pp | +22.5% | ✗ |
+| 2017-09-22 | $88.92 | Ingersoll-Rand plc, Q2 2017 results | 2.00 | -0.51 | 2.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.0% | +19.2pp | +23.7% | ✗ |
+| 2017-09-29 | $89.17 | Ingersoll-Rand plc, Q2 2017 results | 2.00 | -0.52 | 2.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.1% | +21.3pp | +23.8% | ✗ |
+| 2017-10-06 | $92.05 | Ingersoll-Rand plc, Q2 2017 results | 2.00 | -0.61 | 3.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +33.1% | +13.3pp | +20.3% | ✗ |
+| 2017-10-13 | $91.32 | Ingersoll-Rand plc, Q2 2017 results | 2.00 | -0.58 | 3.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.7% | +10.4pp | +21.6% | ✗ |
+| 2017-10-20 | $93.51 | Ingersoll-Rand plc, Q2 2017 results | 2.00 | -0.65 | 3.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.7% | +9.7pp | +19.1% | ✗ |
+| 2017-10-26 | $90.66 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.57 | 3.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.9% | +15.8pp | +23.4% | ✗ |
+| 2017-11-03 | $86.25 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.33 | 2.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +54.1% | +31.5pp | +30.5% | ✗ |
+| 2017-11-10 | $84.96 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.29 | 2.38x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +58.2% | +34.5pp | +33.1% | ✗ |
+| 2017-11-17 | $85.12 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.30 | 2.39x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +55.9% | +30.9pp | +33.5% | ✗ |
+| 2017-11-24 | $84.23 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.26 | 2.31x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +59.2% | +35.7pp | +35.5% | ✗ |
+| 2017-12-01 | $86.21 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.33 | 2.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +56.7% | +33.9pp | +33.0% | ✗ |
+| 2017-12-08 | $87.61 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.37 | 2.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +55.0% | +32.4pp | +31.4% | ✗ |
+| 2017-12-15 | $86.75 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.35 | 2.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +59.0% | +36.5pp | +33.5% | ✗ |
+| 2017-12-22 | $89.77 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.54 | 2.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.9% | +31.0pp | +30.0% | ✗ |
+| 2017-12-29 | $89.19 | Ingersoll-Rand plc, Q3 2017 results | 2.00 | -0.52 | 2.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +55.2% | +30.2pp | +31.6% | ✗ |

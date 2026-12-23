@@ -1,6 +1,6 @@
 # TT retrospective findings (hindsight)
 
-The first part covers 2008-2009, the second 2010-2013.
+The first part covers 2008-2009, the second 2010-2013, the third 2014-2017.
 
 Patterns seen in `outcome.json` for the TT weekly dates: 105 from 2008-01-04 to 2009-12-31, all Ingersoll-Rand (NYSE: IR). They are **labels and hypotheses**: never feed them back into the method
 or the fact sheet, and never into another ticker's. The batch was scored only after its point-in-time build, validation outputs, README section and firewall result were committed and pushed (8b2cd8e7a, 9ddea4050,
@@ -178,3 +178,105 @@ Deepest fall inside the two years: -28.6% to -16.9%.
 **What could be used from this, once tested elsewhere:** the distance to the floor as the first sort, ahead of the class: a price 40% or more above it never cleared the hurdle in either range (0 of 28),
 and one far under it paid where the guide behind the floor was not about to be cut (20 of 20 here at 20% under, but 28 of 60 in 2008-2009); and an EPS guide that rises while the
 multiple stays below its median (2012 and early 2013) as a reason not to leave on a RICH reading. One stock in one recovery, with overlapping windows (about two independent two-year observations): not evidence for a rule.
+
+# 2014-2017 (hindsight)
+
+209 dates from 2014-01-03 to 2017-12-29, all Ingersoll-Rand plc (NYSE: IR), scored on 2026-12-23 after the build, validation outputs, README part and firewall result were committed and pushed. Labels and hypotheses only, as above. Every date has its four horizons. Three-year windows that cross 2020-03-02 hold the value of what Yahoo's
+factor of that day stands for once, as if kept in the shares. The tables come from `retro/generators/tt/findings_tables.py 2014,2015,2016,2017`.
+
+## 2014 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-03 to 2014-12-26) | 52 | +13.1% | -14.7% to +29.3% | 0 | 22 | -0.4% | 30 |
+| FY13E $2.58 (2014-01-03 to 2014-02-07) | 6 | -9.4% | -14.7% to -6.3% | 0 | 0 | +2.7% | 6 |
+| FY14E $3.12 (2014-02-12 to 2014-07-18) | 23 | +11.1% | -8.8% to +19.0% | 0 | 4 | -0.4% | 19 |
+| FY14E $3.22 (2014-07-23 to 2014-12-26) | 23 | +17.8% | +9.0% to +29.3% | 0 | 18 | -0.7% | 5 |
+| latest print Q3 2013 (2014-01-03 to 2014-02-07) | 6 | -9.4% | -14.7% to -6.3% | 0 | 0 | +2.7% | 6 |
+| latest print Q4 2013 (2014-02-12 to 2014-04-17) | 10 | +9.0% | -8.8% to +15.6% | 0 | 0 | +4.9% | 10 |
+| latest print Q1 2014 (2014-04-24 to 2014-07-18) | 13 | +11.6% | -1.9% to +19.0% | 0 | 4 | -4.3% | 9 |
+| latest print Q2 2014 (2014-07-23 to 2014-10-17) | 13 | +16.9% | +9.0% to +27.3% | 0 | 9 | -0.6% | 4 |
+| latest print Q3 2014 (2014-10-23 to 2014-12-26) | 10 | +22.3% | +10.7% to +29.3% | 0 | 9 | -0.7% | 1 |
+
+3y (52 dates with one): 17 of 52 cleared, 49 beat SPY; range +26.9% to +74.5%
+
+1-year total returns: -16.0% to 28.0%. 2-year return less SPY: -23.2 to 13.5 points.
+Deepest fall inside the two years: -31.2% to -28.6%.
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-07-17) | 28 | +26.0% | +19.8% to +41.7% | 9 | 28 | +4.6% | 0 |
+| class FAIR, legacy tier WATCHLIST (2015-07-10 to 2015-12-31) | 16 | +50.8% | +42.1% to +70.8% | 16 | 16 | +44.4% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2015-08-28 to 2015-12-18) | 8 | +70.5% | +55.4% to +75.7% | 8 | 8 | +51.7% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2015-10-02 to 2015-10-02) | 1 | +80.7% | +80.7% to +80.7% | 1 | 1 | +59.5% | 1 |
+| FY14E $3.22 (2015-01-02 to 2015-01-23) | 4 | +25.4% | +22.6% to +29.5% | 0 | 4 | +5.2% | 0 |
+| FY15E $3.73 (2015-01-30 to 2015-10-23) | 39 | +36.7% | +19.8% to +80.7% | 24 | 39 | +8.1% | 1 |
+| FY15E $3.71 (2015-10-28 to 2015-12-31) | 10 | +60.3% | +48.3% to +70.5% | 10 | 10 | +48.7% | 0 |
+| latest print Q3 2014 (2015-01-02 to 2015-01-23) | 4 | +25.4% | +22.6% to +29.5% | 0 | 4 | +5.2% | 0 |
+| latest print Q4 2014 (2015-01-30 to 2015-04-17) | 12 | +23.8% | +19.8% to +26.0% | 0 | 12 | +3.4% | 0 |
+| latest print Q1 2015 (2015-04-24 to 2015-07-24) | 14 | +36.7% | +26.5% to +45.3% | 11 | 14 | +8.1% | 0 |
+| latest print Q2 2015 (2015-07-29 to 2015-10-23) | 13 | +66.2% | +44.0% to +80.7% | 13 | 13 | +47.5% | 1 |
+| latest print Q3 2015 (2015-10-28 to 2015-12-31) | 10 | +60.3% | +48.3% to +70.5% | 10 | 10 | +48.7% | 0 |
+
+3y (53 dates with one): 25 of 53 cleared, 42 beat SPY; range +23.5% to +111.5%
+
+1-year total returns: -22.7% to 49.2%. 2-year return less SPY: 2.0 to 46.6 points.
+Deepest fall inside the two years: -31.2% to -12.8%.
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier ACCUMULATE (2016-01-08 to 2016-02-19) | 7 | +82.3% | +80.9% to +88.3% | 7 | 7 | +68.9% | 7 |
+| class FAIR, legacy tier WATCHLIST (2016-02-26 to 2016-09-16) | 18 | +45.8% | +37.1% to +68.9% | 18 | 18 | +42.6% | 13 |
+| class RICH, legacy tier AVOID (2016-04-15 to 2016-12-30) | 27 | +44.9% | +20.5% to +66.4% | 23 | 27 | +32.2% | 0 |
+| FY15E $3.71 (2016-01-08 to 2016-02-05) | 5 | +82.3% | +82.0% to +88.3% | 5 | 5 | +68.9% | 5 |
+| FY16E $3.9 (2016-02-10 to 2016-04-22) | 11 | +50.2% | +34.6% to +86.1% | 11 | 11 | +46.7% | 6 |
+| FY16E $4.03 (2016-04-27 to 2016-07-22) | 13 | +40.5% | +35.2% to +49.6% | 13 | 13 | +34.8% | 9 |
+| FY16E $4.05 (2016-07-28 to 2016-10-21) | 13 | +52.9% | +46.4% to +68.9% | 13 | 13 | +33.7% | 0 |
+| FY16E $4.2 (2016-10-27 to 2016-12-30) | 10 | +40.3% | +20.5% to +47.9% | 6 | 10 | +23.9% | 0 |
+| latest print Q3 2015 (2016-01-08 to 2016-02-05) | 5 | +82.3% | +82.0% to +88.3% | 5 | 5 | +68.9% | 5 |
+| latest print Q4 2015 (2016-02-10 to 2016-04-22) | 11 | +50.2% | +34.6% to +86.1% | 11 | 11 | +46.7% | 6 |
+| latest print Q1 2016 (2016-04-27 to 2016-07-22) | 13 | +40.5% | +35.2% to +49.6% | 13 | 13 | +34.8% | 9 |
+| latest print Q2 2016 (2016-07-28 to 2016-10-21) | 13 | +52.9% | +46.4% to +68.9% | 13 | 13 | +33.7% | 0 |
+| latest print Q3 2016 (2016-10-27 to 2016-12-30) | 10 | +40.3% | +20.5% to +47.9% | 6 | 10 | +23.9% | 0 |
+
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +74.7% to +115.8%
+
+1-year total returns: 12.8% to 66.6%. 2-year return less SPY: 2.4 to 39.9 points.
+Deepest fall inside the two years: -18.3% to -12.8%.
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +40.6% | +22.7% to +59.2% | 44 | 52 | +20.1% | 0 |
+| FY16E $4.2 (2017-01-06 to 2017-01-27) | 4 | +27.6% | +22.7% to +28.9% | 0 | 4 | +21.0% | 0 |
+| FY17E $4.4 (2017-02-02 to 2017-04-21) | 12 | +36.4% | +30.0% to +44.4% | 11 | 12 | +18.3% | 0 |
+| FY17E $4.42 (2017-04-27 to 2017-07-21) | 13 | +40.3% | +31.0% to +46.7% | 12 | 13 | +13.4% | 0 |
+| FY17E $4.5 (2017-07-27 to 2017-12-29) | 23 | +44.1% | +29.7% to +59.2% | 21 | 23 | +27.0% | 0 |
+| latest print Q3 2016 (2017-01-06 to 2017-01-27) | 4 | +27.6% | +22.7% to +28.9% | 0 | 4 | +21.0% | 0 |
+| latest print Q4 2016 (2017-02-02 to 2017-04-21) | 12 | +36.4% | +30.0% to +44.4% | 11 | 12 | +18.3% | 0 |
+| latest print Q1 2017 (2017-04-27 to 2017-07-21) | 13 | +40.3% | +31.0% to +46.7% | 12 | 13 | +13.4% | 0 |
+| latest print Q2 2017 (2017-07-27 to 2017-10-20) | 13 | +43.0% | +29.7% to +46.9% | 11 | 13 | +23.7% | 0 |
+| latest print Q3 2017 (2017-10-26 to 2017-12-29) | 10 | +55.9% | +37.9% to +59.2% | 10 | 10 | +33.0% | 0 |
+
+3y (52 dates with one): 35 of 52 cleared, 45 beat SPY; range +19.3% to +133.0%
+
+1-year total returns: -1.8% to 24.8%. 2-year return less SPY: 2.3 to 36.5 points.
+Deepest fall inside the two years: -18.3% to -18.3%.
+
+## What the labels of 2014-2017 suggest (hypotheses only)
+
+- **RICH was wrong from 2015 on.** It held on 30 of 159 dates, all of them from 2014-01-03 to 2014-10-23. All 107 RICH dates of 2015-2017 beat SPY and 76 of them cleared the hurdle (+20% to +66% in two years). The company's guided EPS rose from $3.74 to $4.50 over them, and the price followed.
+- **CHEAP was right and rare.** All 8 dates, 2015-10-02 to 2016-02-19 at $50 to $52, cleared the hurdle (median +82%). FAIR understated the rest of that low: all 42 dates cleared it (median +51%), so only 13 count as held.
+- **The largest judgement call of the range decides this result.** RICH rests on 2008 at $3.34 beside a 2009 without Allegion (retro/README.md, "TT 2014-2017"). The call was made by the rule of the earlier ranges, before any outcome, and it stays: that the labels turned out wrong is no reason to change it. It is a reason to look at how a seam between two sets of
+  operations feeds the bear case, on other stocks and for a new method version.
+- **The distance to the panic floor sorted the low end only.** Under the floor 8 of 8 cleared the hurdle (median +82%), up to 10% above it 18 of 18 (+66%), 10% to 20% above 38 of 46 (+45%), 20% to 40% above 42 of 108 (+26%). At 40% or more above it 20 of 29 cleared it (+39%), all in 2017, against 0 of 28 in the two earlier ranges: that pattern broke here.
+  The rank correlation with the two-year return is -0.46 (-0.50 in 2008-2009, -0.75 in 2010-2013).
+- **The adjusted gap ordered the dates best here, 0.74,** after -0.01 and 0.34 in the earlier ranges; the proxy composite was -0.39, the price alone 0.03. A score whose sign or strength changes from range to range is not a finding.
+
+**What could be used from this, once tested elsewhere:** a price at or near the panic floor (up to 10% above it) with a guide that is not being cut cleared the hurdle on all 26 dates here; and a RICH reading while the EPS guide keeps rising was a poor reason to sell, as in 2012 and early 2013.
+One stock in one long rise, with overlapping windows (about two independent two-year observations): not evidence for a rule.

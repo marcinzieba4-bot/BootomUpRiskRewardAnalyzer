@@ -4,6 +4,7 @@ range, and require that no model dated before the fact's publication changes; re
 
     python3 retro/generators/tt/controls_tt.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-01-01] [--to 2009-12-31]
     python3 retro/generators/tt/controls_tt.py --start 2010-01-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31
+    python3 retro/generators/tt/controls_tt.py --start 2014-01-01 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31
 """
 import argparse
 import contextlib
@@ -90,6 +91,7 @@ KINDS = {"print": ("prints", lambda x: True, lambda x: f"{x['quarter']} print, r
          "excluded": ("history_vintages", lambda x: x.get("eps_excluded"), lambda x: f"{x['fy_label']} vintage, the year left out", lambda x: x.update(eps_excluded={y: "CTRL" for y in ("2004", *x["eps_excluded"])})),
          "groups": ("history_vintages", lambda x: True, lambda x: f"{x['fy_label']} vintage of {x['published']}, a segment's revenue", lambda x: x["groups"][0].__setitem__(1, 9.99)),
          "read": ("history_vintages", lambda x: x.get("theme_reads"), lambda x: f"{x['fy_label']} vintage of {x['published']}, the theme reading", lambda x: x.update(theme_reads={k: "CTRL" for k in x["theme_reads"]})),
+         "kind": ("history_vintages", lambda x: x.get("kind"), lambda x: f"{x['fy_label']} vintage of {x['published']}, the kind", lambda x: x.update(kind="CTRL")),
          "name": ("company_names", lambda x: True, lambda x: f"name {x['company']}", lambda x: x.update(company="CTRL"))}
 CS = [(k, i) for k, (key, ok, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and ok(x)]
 
