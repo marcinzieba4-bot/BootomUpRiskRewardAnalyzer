@@ -5268,7 +5268,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $1.24 is on the current-cost basis; taking it would move 29 classes), 2015 still out. Contracts reported net from 2020 cut that year's revenue growth, kept as reported (8 classes). The Q2 2019
   report was filed after the close on 2019-08-02 and counts from 2019-08-05. EV on the watch list from 2020-01-03, CRYPTO out, nothing re-filed on 2020-08-31. CHEAP 104, RICH 72, FAIR 33, and fragile:
   the CHEAP and BUY from 2021-07-30 is BASE at +84%/yr on one rebound quarter. Build in one
-  --weekly call. For 2022-2026 see the end of the README part "SHEL 2018-2021".
+  --weekly call. Scoring adds the $0.48 dividend of 2022-02-17 that Yahoo lacks (`add_unlisted_dividend`). For 2022-2026 see the end of the README part "SHEL 2018-2021".
 <!-- SHEL notes end -->
 <!-- NOT notes start -->
   NOT (Novartis AG, NYSE: NVS, CIK 1114448; NOT is its Xetra symbol, the series key only), the hundred-and-thirty-ninth ticker, sits in

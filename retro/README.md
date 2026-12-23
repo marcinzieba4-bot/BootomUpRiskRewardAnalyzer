@@ -93892,6 +93892,13 @@ Judgement calls that could carry hindsight:
 - which matters and sentences to quote, chosen by a builder who knows how they ended (text only);
 - the parts of the filings listed as not read.
 
+**Scoring only: one dividend that Yahoo's list lacks** (added after every model of the range was built, checked and pushed). Shell's interim dividend for the fourth quarter of 2021, $0.48 an ADS with an ex-date of 2022-02-17
+(6-K 0001171843-22-000724 of 2022-02-03), is missing from Yahoo's SHEL events. `add_unlisted_dividend` in `retro/retro_tool.py` adds that one event for SHEL, in the decoded chart only (the cache stays intact), and raises an error if Yahoo itself
+lists a dividend between 2022-02-01 and 2022-03-31. The source is dated after the range, so it is in no fact sheet and no model; all 731 models rebuild byte for byte with it. Checked: the other 27 dividends with ex-dates in
+2018-2024 match Shell's announcements in amount and date; 158 other symbols pass through untouched; the 522 outcomes of 2008-2017 recompute to the same values. It moves 98 two-year returns by 1.0-1.9 points and flips no two-year call.
+
+Hindsight results are in `staging/retrospective/SHEL/FINDINGS.md`: hypotheses, never inputs.
+
 **For the next range (2022-2026):** the Q4 2021 release (scheduled for 2022-02-03) and the FY2021 20-F come next. The name becomes Shell plc, one line of shares, a new symbol: the builder refuses a change of name or listing until it
 has an encoding. 2020 returns only if a later Q4 release or 20-F restates it to a profit. 2016 leaves when FY2026 would enter; 2015 with FY2025. GENAI (2022-11-30) and GLP1 (2023-08-08) need readings. Look for new segments, new quarterly
 volume tables and the end of the current-cost figures' labels. Build the range in one call.
