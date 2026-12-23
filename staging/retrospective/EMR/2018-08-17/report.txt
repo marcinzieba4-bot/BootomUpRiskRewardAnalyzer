@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  EMR  ·  Emerson Electric Co.  ·  $74.86  ·  RETROSPECTIVE as of 2018-08-17
+  Signal: ✕ AVOID   Ratio B: 4.48x   Adj gap: -0.25  [MODESTLY OVERVALUED]
+  Point-in-time: 17 sources, latest published 2018-08-17; latest print Q3 FY18 (2018-08-07)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E net sales, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2018E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Automation Solutions      $    10.7  $  10.7  $   9.7      +0.0      -1.0
+    +4.9% sales in FY17
+  Climate Technologies      $     4.8  $   4.8  $   4.3      +0.0      -0.5
+    +6.8% sales in FY17
+  Tools & Home Products     $     1.9  $   1.9  $   1.7      +0.0      -0.2
+    +2.1% sales in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    17.4  $  17.4  $  15.7      +0.0      -1.7
+  FY2018E = FY17 $15.26B × (1 + 14.0%: FY18 reported sales guide 14% (Q3 FY18 release), midpoint); split pro rata to FY17 segment sales before eliminations, $M (EM80)
+  Q3 FY18 (2018-08-07): net sales $4.46B +10.3%, underlying +8.0%;
+  operating margin 20.09% (+159.1bp); pre-tax margin 17.24% (+186.0bp); EPS $0.88 vs $0.63 (+39.7%), continuing operations
+  Segment sales: Automation Solutions +17.6%, Climate Technologies +4.1%, Tools & Home Products -14.2%; restructuring costs $14M vs $21M; EPS as the company states it without a $0.24 one-time benefit of the U.S. tax law ($1.12 reported)
+  FY18 guide: EPS $3.30-3.40 (Q3 FY18 release); underlying sales 7.5% (Q3 FY18 release); reported sales 14% (Q3 FY18 release), the segment bridge only
+  Emerson's orders in the three months to May 2018, currency included, against a year earlier (percent): 5 to 10, after 5 to 10 the month before (EMO102, 2018-06-22, display only)
+
+  FY2018E EPS check:  $17.4B × 15.3% pre-tax × (1−28.3%) ÷ 0.633B  =  $3.02  (FY2018E: the Q3 FY18 release's $3.30-3.40 (full-year GAAP earnings per share, a further $0.24 one-time benefit and the earlier ones of tax-law benefits in it; no range without them is printed), midpoint $3.35)
+  FY2020E BEAR check: $17.4B × 15.3% ÷ 0.604B  =  $3.16  (scenario $1.78)
+  FY2020E BULL check: $15.7B × 15.7% ÷ 0.604B  =  $2.93  (scenario $4.04)
+  Every 1pp of pre-tax margin ≈ $0.20 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Underlying sales growth            -29.0%  ≥-11.0%    ≥7.0%   ≥12.0%     +8.0%  ▲ BULL  ███░
+  EPS growth                         -40.0%  ≥-15.0%   ≥10.0%   ≥26.0%    +39.7%  ★ XBULL  ████
+  Net sales growth                   -29.0%  ≥-10.0%    ≥8.0%   ≥16.0%    +10.3%  ▲ BULL  ███░
+  Operating margin change           -340.0bp  ≥-160.0bp  ≥20.0bp  ≥60.0bp  +159.1bp  ★ XBULL  ████
+  Pre-tax margin change             -760.0bp  ≥-370.0bp  ≥10.0bp  ≥170.0bp  +186.0bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.35 / 4.00
+  Market composite:   3.60 / 4.00  (back-solved from $75 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 3.35  →  Gap -0.25  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 net sales +5.1%, Automation Solutions +4.9%, Climate Technologies +6.8%, Tools & Home Products +2.1%; Q3 FY18 underlying sales +8%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.3x FY18E vs a 18.5x 10-yr median (92nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY18 underlying sales guide +7.5% vs a -1.1% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Net debt $2.58B at June 30, 2018 (borrowings less cash and equivalents), dividend $1.94 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Underlying sales growth              +8.0%    -29.0%  -37.0%  Capital goods demand falls worldwide
+  EPS growth                          +39.7%    -40.0%  -79.7%  Lost volume outruns the cost actions
+  Net sales growth                    +10.3%    -29.0%  -39.3%  Volume and a stronger dollar both cut
+  Operating margin change           +159.1bp  -340.0bp  -499.1bp  Volume and materials squeeze the margin
+  Pre-tax margin change             +186.0bp  -760.0bp  -946.0bp  Rationalization costs weigh as well
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers an industrial
+
+  Bear composite:  1.00  →  Bear scenario price: ~$40  (model)  /  $25 (defined)
+  Bear probability (proxy model):  3.0%
+
+  KEY TRIGGER: Underlying sales growth went from +8.0% (Q2 FY18) to +8.0% (Q3 FY18);
+  the bear case needs EPS growth (+39.7% now) and the pre-tax margin
+  (+186.0bp now) to give way as well. Three segments sell
+  to different end markets: the bear needs most of them to fall together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.35  (FY2018E: the Q3 FY18 release's $3.30-3.40 (full-year GAAP earnings per share, a further $0.24 one-time benefit and the earlier ones of tax-law benefits in it; no range without them is printed), midpoint $3.35)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2008 12.4x, 2009 11.0x, 2010 16.0x, 2011 12.0x, 2012 13.0x, 2013 15.1x, 2014 19.9x, 2015 15.3x, 2016 17.3x, 2017 17.6x, 2018 19.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $50/share
+  Current $75 vs Updated EPP $50:  +49%  ⚠ far above floor — large drawdown room
+  Bear $25 vs Updated EPP $50:  -50%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Underlying sales growth                    -11.0      -19.0   BASE floor (vs +8 now)
+  EPS growth                                 -15.0      -54.7   BASE floor (vs +40 now)
+  Net sales growth                           -10.0      -20.3   BASE floor (vs +10 now)
+  Operating margin change                   -160.0     -319.1   BASE floor (vs +159 now)
+  Pre-tax margin change                     -370.0     -556.0   BASE floor (vs +186 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.35 × (1+7.8%)² = $3.89
+  At 18x P/E (conservative):  $70/share
+  + Cumul. dividends (2yr):  +$4.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $70  (▼5 from $75)
+  Conservative total return:  -1% over 2yr  = -1%/yr
+
+  7.8% EPS growth is what is left once the premium multiple (22.3x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2020E EPS of $3.94,
+  i.e. 8.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $57.47  –  $75.25  (at 98th pct of range)
+  Annual dividend:      $1.94/share  (yield 2.6%)
+  Realized vol (1yr):   21% annualized
+  Beta vs broad market: 1.16
+  1-sigma range (1yr):  $59  –  $90  ($75 ± 21%)
+  2-sigma range (1yr):  $44  –  $106
+  ────────────────────────────────────────────────────────────
+  Bear $25 requires:  ~3.2σ price move  (unusual — requires fundamental break)
+  A diversified industrial with a 1.2 beta: the stock is +29% off its August
+  low while underlying sales growth went from +8.0% (Q2 FY18) to +8.0% (Q3 FY18).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.78  14.2x  $     25     3.0%      1.8%    +1.2pp  EPS -27.1%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct
+  BASE        4.04  18.5x  $     75    10.4%      6.3%    +4.1pp  EPS +9.8%/yr (FY18 underlying guide + margin + buyback); P/E at its 10-yr median
+  BULL        4.04  21.2x  $     86    36.2%     21.8%   +14.3pp  EPS +9.8%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.80  22.2x  $    107    50.5%     70.1%   -19.6pp  EPS +19.7%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $94  /  Market EV: $99  /  Current: $75
+  Conservative EV (2yr, ④): $70 + $4.00 divs = $74 total value
+  Downside (→ Bear $25): 66.6%   Upside (→ Bull $86): 14.9%   Ratio B 4.48x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $75 the market needs $99 in two years —
+  above the BULL case. That is a market composite of 3.60 against a model
+  read of 3.35: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       4.48x     +49%    -0.25  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.10x     +49%    +0.09  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)   363.29x     +49%    -0.42  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.72x     +49%    -0.13  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          6.13x     +49%    -0.42  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             4.48x     +49%    +0.05  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 4.48x     +24%    -0.15  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    4.48x     +49%    +0.14  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY18 results (the next quarterly release) — the next read on underlying sales (+8.0% now) against FY18 underlying sales guide +7.5%
+  (2) Operating margin — +159.1bp in Q3 FY18: volume and price against materials and rationalization costs
+  (3) The FY18 outlook — EPS $3.30-3.40 (Q3 FY18 release); the Q3 FY18 release: 'Underlying economics in air conditioning markets remain positive, and we expect strong demand through the end of the year'
+  (4) Capital expenditures — $314M in the nine months to June 30, 2018
+  (5) Capital return at 22x — a dividend of $1.94 a year; $1,000M of shares bought in the nine months to June 30, 2018: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $50  |  ADD below ~$64  |  TRIM above $86
+════════════════════════════════════════════════════════════════════════
+
