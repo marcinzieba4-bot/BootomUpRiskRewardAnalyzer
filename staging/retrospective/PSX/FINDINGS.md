@@ -81,3 +81,56 @@ Every date reads RICH, so the class separates nothing. Two of the model's own re
 **Limits.** The dates overlap heavily: four years of one stock are about two independent two-year spans, not 209 observations. The percentile
 split was found after looking at the outcomes, and 28 of its 30 dates come from 2016 alone, so it is
 close to one observation.
+
+# PSX 2018-2021: findings (HINDSIGHT)
+
+Computed on 2026-12-23, after the 2018-2021 models, the README part and the firewall result were committed. Labels and hypotheses, **never
+inputs**, as above. Tables by `python3 retro/generators/psx/findings_tables.py --from 2018-01-01 --to 2021-12-31`.
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 92 | -4.0 | -16.2 | +9.4 | -41.8 | +22.4 | -15.5 | -19.5 | -62.7 | 39/92 |
+| FAIR | 34 | +16.4 | -6.8 | +32.0 | +13.8 | +75.5 | +40.9 | +14.9 | -32.7 | 13/34 |
+| RICH | 83 | +6.2 | -11.0 | -17.3 | -40.0 | -5.9 | -68.7 | -8.6 | -64.8 | 57/83 |
+| 2018 H1 | 26 | -8.3 | -7.9 | -27.9 | -38.6 | -15.1 | -66.3 | -5.6 | -65.9 | 26/26 |
+| 2018 H2 | 26 | -4.5 | -8.7 | -40.3 | -64.0 | -16.2 | -88.2 | -24.5 | -64.8 | 26/26 |
+| 2019 H1 | 26 | -9.5 | -23.6 | -6.1 | -50.9 | +4.1 | -62.0 | -29.0 | -64.8 | 4/26 |
+| 2019 H2 | 26 | -37.9 | -54.8 | -23.8 | -78.7 | -0.6 | -37.9 | -30.0 | -64.8 | 0/26 |
+| 2020 H1 | 26 | +16.9 | -21.1 | +33.3 | -9.6 | +42.6 | -1.1 | +5.3 | -50.7 | 14/26 |
+| 2020 H2 | 27 | +23.3 | -11.8 | +61.7 | +44.6 | +110.7 | +77.7 | +34.9 | -32.7 | 12/27 |
+| 2021 H1 | 25 | +12.0 | +4.8 | +30.2 | +22.7 | +92.8 | +63.6 | +14.9 | -32.7 | 4/25 |
+| 2021 H2 | 27 | +32.2 | +41.8 | +68.3 | +67.2 | +100.2 | +68.4 | +40.0 | -32.7 | 23/27 |
+| all | 209 | +7.7 | -12.0 | +7.9 | -26.5 | +24.2 | -15.5 | +0.5 | -50.7 | 109/209 |
+
+2-year scenario landing by class: CHEAP BASE 58, CHEAP BEAR 26, CHEAP BULL 8, FAIR BASE 27, FAIR BULL 7, RICH BASE 52, RICH BEAR 1, RICH BULL 30
+
+The classes, split by the EPS anchor in force (medians):
+
+| Dates | dates | price range | 1y total % | 2y total % | 2y vs SPY | 3y total % | call hit 2y |
+|---|---|---|---|---|---|---|---|
+| RICH, 2018-01-05 to 2019-02-01 ($2.82, then $4.38) | 56 | $82-123 | -4.5 | -30.8 | -56.9 | -14.7 | 56/56 |
+| CHEAP, 2019-02-08 to 2020-01-24 ($11.71) | 51 | $81-120 | -33.8 | -13.1 | -59.9 | +0.5 | 0/51 |
+| CHEAP, 2020 ($8.05) | 19 | $47-75 | +49.2 | +67.2 | +16.0 | +120.8 | 17/19 |
+| FAIR, 2020 ($8.05) | 19 | $59-91 | +17.5 | +41.2 | +8.2 | +56.0 | 8/19 |
+| RICH, 2020-05-29 to 2021-04-23 ($8.05) | 27 | $59-89 | +11.2 | +47.5 | +41.1 | +102.1 | 1/27 |
+| FAIR, 2021 ($8.05) | 14 | $72-91 | +15.1 | +21.9 | +17.4 | +80.5 | 5/14 |
+| CHEAP, 2021-08-04 to 2021-12-31 ($8.05) | 22 | $66-83 | +38.1 | +79.1 | +78.5 | +99.4 | 22/22 |
+
+**What happened**
+- **Overall the calls were near a coin toss (109 of 209),** and each block was almost all right or almost all wrong. The median date returned
+  +7.9% in two years, 26.5 points behind SPY; 75 of 209 cleared the 15%/yr hurdle and 83 beat SPY.
+- **CHEAP failed on peak earnings.** On all 51 dates anchored on 2018's $11.71 the two-year call was wrong: 7-10x a record year was not cheap. The
+  pandemic did most of the damage, and nothing in a filing of 2019 could show it.
+- **RICH failed after the fall.** On 26 of the 27 dates from 2020-05-29 to 2021-04-23 the call was wrong. Collapsed sales growth, not the price, made them RICH.
+- **CHEAP worked where the price was low:** 39 of 41 dates in 2020 and 2021, at $47 to $83. The 2021 block rested on a BASE of +95 to +152%/yr, so it was right for a poor reason.
+- **AVOID was right on all 42 dates, BUY on 37 of 90.** All 42 AVOID dates cost $87 or more.
+
+**Hypotheses for the live model** (to test on other tickers, not to apply here)
+1. For a cyclical, a low multiple on the best year of the decade is a warning: check where current EPS stands in its own ten-year range
+   before trusting CHEAP.
+2. Year-on-year sales growth misleads for about four quarters after a shock, first down and then up. A two-year comparison would cancel most of it.
+3. When the latest year is excluded as a loss, the class rests on an old anchor and on the growth input alone: give it less weight, whichever way it points.
+4. Entry price against the stock's own multi-year range separated the outcomes better than the class did.
+
+**Limits.** Four years of one stock are about two independent two-year spans, and one event, the pandemic, drives most of these results. The split by EPS
+anchor was made after looking at the outcomes. The seven blocks are closer to three observations than to 209.
