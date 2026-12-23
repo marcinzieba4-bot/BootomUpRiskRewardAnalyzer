@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  LIN  ·  Linde plc  ·  $288.32  ·  RETROSPECTIVE as of 2022-10-21
+  Signal: ✕ AVOID   Ratio B: 1.88x   Adj gap: -0.57  [OVERVALUED]
+  Point-in-time: 20 sources, latest published 2022-10-21; latest print Q2 2022 (2022-07-28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Americas                  $    14.1  $  14.1  $  17.6      +0.0      +3.5
+    +15.7% revenues in 2021
+  EMEA                      $     8.9  $   8.9  $  11.1      +0.0      +2.2
+    +18.5% revenues in 2021
+  APAC                      $     7.1  $   7.1  $   8.9      +0.0      +1.8
+    +7.8% revenues in 2021
+  Engineering               $     3.3  $   3.3  $   4.2      +0.0      +0.9
+    +0.6% revenues in 2021
+  Other                     $     2.4  $   2.4  $   3.0      +0.0      +0.6
+    +13.9% revenues in 2021
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    35.8  $  35.8  $  44.8      +0.0      +9.0
+  FY2022E = FY21 $30.79B × (1 + 16.5%: no FY22 sales guide, Q2 2022 growth without currency, applied to the year); split pro rata to 2021 sales by segment
+  Q2 2022 (2022-07-28): sales $8.46B +11.5%; without currency +16.5%, return on capital 6.6% (+80.0bp);
+  operating margin 6.96% (-810.0bp); EPS $0.74 vs $1.60 (-53.8%), the figures as reported, both quarters from one filing
+  Activity: Q2 2022 sales +11.5%, without currency +16.5%; operating profit $589M and diluted EPS $0.74 as reported from continuing operations, with the amortization of the merger's purchase accounting in both quarters; Russia-Ukraine conflict and other charges of $993 million are in the quarter; currency took 5% from sales (the quarter's 10-Q, PX129); the return on capital is on reported profit (the release's adjusted one also leaves out the purchase accounting)
+  FY22 guide: adjusted EPS $11.73-11.93 (Q2 2022 release; without the merger's purchase accounting too, so display only); no sales guide
+
+  FY2022E EPS check:  $35.8B × 16.6% pre-tax × (1−24.8%) ÷ 0.505B  =  $8.83  (FY2022E: no EPS range on the history's basis (the Q2 2022 release's $11.73-11.93 is adjusted and also leaves out the merger's purchase accounting), FY21's $7.32 stands)
+  FY2024E BEAR check: $35.8B × 16.6% ÷ 0.567B  =  $7.87  (scenario $6.26)
+  FY2024E BULL check: $44.8B × 17.0% ÷ 0.567B  =  $10.09  (scenario $8.95)
+  Every 1pp of pre-tax margin ≈ $0.53 EPS ≈ $12/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Sales growth ex currency            -3.0%    ≥2.0%    ≥7.0%   ≥14.0%    +16.5%  ★ XBULL  ████
+  EPS growth (reported)              -52.0%  ≥-17.0%   ≥18.0%   ≥26.0%    -53.8%  ⚠ BEAR  █░░░
+  Sales growth                       -16.0%   ≥-4.0%    ≥8.0%   ≥17.0%    +11.5%  ▲ BULL  ███░
+  Op. margin chg (reported)         -340.0bp  ≥-160.0bp  ≥20.0bp  ≥140.0bp  -810.0bp  ⚠ BEAR  █░░░
+  After-tax ROC change              -330.0bp  ≥-160.0bp  ≥10.0bp  ≥180.0bp   +80.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   2.88 / 4.00  (back-solved from $288 + 15% hurdle)
+  SCA adjustment:    +0.16  ·  EPP-distance adj -0.20  →  Adj composite 2.31  →  Gap -0.57  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 sales +13.0%, without currency +11.0%; Q2 ex currency +16.5%, operating margin 6.96% (-810bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 39.4x FY22E vs a 22.3x 10-yr ex-FY18 median (66th percentile of its own range)  (-0.27 × 25%  =  -0.068)
+    +  Growth vs own history: no FY22 sales guide, Q2 2022 sales ex currency +16.5% vs a 6.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY21 free cash flow $6.64B (operating cash flow $9.725B less capital spending $3.086B), dividend $4.68 a year, On February 28, 2022 the company's board of directors approved the repurchase of $10.0 billion of its ordinary shares  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Sales growth ex currency            +16.5%     -3.0%  -19.5%  Volumes fall with industrial output
+  EPS growth (reported)               -53.8%    -52.0%   +1.8%  Volume deleverage outruns cost actions
+  Sales growth                        +11.5%    -16.0%  -27.5%  Volumes and a stronger dollar cut sales
+  Op. margin chg (reported)         -810.0bp  -340.0bp  +470.0bp  Deleverage and energy costs hit margins
+  After-tax ROC change               +80.0bp  -330.0bp  -410.0bp  New plants earn less than planned
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers industrial gases
+
+  Bear composite:  1.00  →  Bear scenario price: ~$158  (model)  /  $120 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: Sales growth ex currency went from +16.4% (Q1 2022) to +16.5% (Q2 2022);
+  the bear case needs EPS (-53.8% now) and sales
+  (+11.5% now) to give way as well. On-site gases are
+  sold under long-term contracts; the bear needs volume to fall in most regions at once.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.32  (FY2022E: no EPS range on the history's basis (the Q2 2022 release's $11.73-11.93 is adjusted and also leaves out the merger's purchase accounting), FY21's $7.32 stands)
+  Min viable P/E at panic:          19x  [median of calendar-year P/E lows: 2012 18.7x, 2013 18.2x, 2014 18.9x, 2015 17.1x, 2016 17.5x, 2017 19.8x, 2019 38.1x, 2020 31.9x, 2021 33.2x, 2022 36.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $139/share
+  Current $288 vs Updated EPP $139:  +107%  ⚠ far above floor — large drawdown room
+  Bear $120 vs Updated EPP $139:  -14%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Sales growth ex currency                     2.0      -14.5   BASE floor (vs +16 now)
+  EPS growth (reported)                      -17.0      +36.8   BASE floor (vs -54 now)
+  Sales growth                                -4.0      -15.5   BASE floor (vs +12 now)
+  Op. margin chg (reported)                 -160.0     +650.0   BASE floor (vs -810 now)
+  After-tax ROC change                      -160.0     -240.0   BASE floor (vs +80 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.32 × (1+8.6%)² = $8.63
+  At 22x P/E (conservative):  $190/share
+  + Cumul. dividends (2yr):  +$9.64/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $190  (▼98 from $288)
+  Conservative total return:  -31% over 2yr  = -15%/yr
+
+  8.6% EPS growth is what is left once the premium multiple (39.4x)
+  mean-reverts to 22x. Breakeven at 22x needs FY2024E EPS of $12.67,
+  i.e. 31.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $262.47  –  $352.18  (at 29th pct of range)
+  Annual dividend:      $4.68/share  (yield 1.6%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 0.93
+  1-sigma range (1yr):  $207  –  $369  ($288 ± 28%)
+  2-sigma range (1yr):  $126  –  $450
+  ────────────────────────────────────────────────────────────
+  Bear $120 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  An industrial gas company with a 0.9 beta: the stock is +9% off its September
+  low while Sales growth ex currency went from +16.4% (Q1 2022) to +16.5% (Q2 2022).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        6.26  19.2x  $    120    12.0%      4.9%    +7.1pp  EPS -7.5%/yr (worst year FY12-FY21 ex-FY18, capped at 0%); P/E to its 10th pct
+  BASE        8.95  22.3x  $    200    42.0%     17.3%   +24.8pp  EPS +10.6%/yr (Q2 sales ex currency + margin + buyback); P/E at its 10-yr ex-FY18 median
+  BULL        8.95  42.2x  $    378    38.7%     60.2%   -21.6pp  EPS +10.6%/yr (FY12-FY21 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      13.40  47.9x  $    642     7.3%     17.6%   -10.2pp  EPS +35.3%/yr (best 2-yr run FY12-FY21 ex-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $291  /  Market EV: $381  /  Current: $288
+  Conservative EV (2yr, ④): $190 + $9.64 divs = $200 total value
+  Downside (→ Bear $120): 58.4%   Upside (→ Bull $378): 31.1%   Ratio B 1.88x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $288 the market needs $381 in two years —
+  above the BULL case. That is a market composite of 2.88 against a model
+  read of 2.31: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.88x    +107%    -0.57  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.14x    +107%    +0.07  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +107%    -1.04  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.63x    +107%    -0.50  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.21x    +107%    -0.65  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.88x    +107%    -0.27  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.88x     +79%    -0.47  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.88x    +107%    -0.34  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2022 print — the next read on sales ex currency (+16.5% now) and return on capital (6.6% now)
+  (2) Margins — operating -810.0bp in Q2 2022 (reported): volume, price against energy costs, productivity
+  (3) The FY22 outlook — adjusted EPS $11.73-11.93 (Q2 2022 release), without the merger's purchase accounting too: display only
+  (4) A FY22 sales guide — none yet
+  (5) Capital return at 39x — On February 28, 2022 the company's board of directors approved the repurchase of $10.0 billion of its ordinary shares: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $139  |  ADD below ~$170  |  TRIM above $378
+════════════════════════════════════════════════════════════════════════
+

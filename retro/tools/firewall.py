@@ -5962,7 +5962,7 @@ try:
                                 "eps_guide": [0.01, 0.01], "eps_guide_note": "PLANTED", "rev_note": "PLANTED",
                                 "adj_eps_guide": [0.01, 0.02]})
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED"})   # (LIN 2010-2013)
-        v["theme_reads"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}   # (LIN 2014-2021) the later
+        v["theme_reads"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}   # (LIN 2014-2026) the later
         f.setdefault("pending_deals", []).append({"published": later, "source": last["source"], "note": "PLANTED"})   # themes' readings, a deal text
         f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED"})   # (LIN 2018-2021) a name, a listing, a
         f["listings"].append({"published": later, "effective": later, "source": last["source"], "exchange": "PLANTED", "symbol": "PLANTED"})   # closed deal

@@ -29,7 +29,7 @@ quarter of 2012), the same day's 10-Q gives it in whole percent (fx_pct, fx_sour
 currency (lc_pct None, scored at BASE, printed "n/r").
 A Q4 print's full-year actuals extend the history from the release until the 10-K (the rollover rule). The kind is DURABLE: the 10-Ks
 call some customers' businesses cyclical, not Praxair's own (the MU, CAT and MMM rule). No disruption theme in taxonomy_eras.json is
-live for an industrial gas company in 2008-2021 (OFFSHORE is scoped to IT services; CLOUD, from 2012-10-30, to IT vendors; ECOMMERCE,
+live for an industrial gas company in 2008-2026 (OFFSHORE is scoped to IT services; CLOUD, from 2012-10-30, to IT vendors; ECOMMERCE,
 STREAMING and ENERGY_TRANSITION, live in 2015, are read on each 10-K's own words, 'theme_reads'; the 'why' says so from each live date),
 so the builder refuses events and any other live theme until an encoding is decided. The combination with Linde AG is
 text only while pending ('pending_deals', the EXC and D encoding): the latest step public on AS_OF, in the 'why'.
@@ -42,6 +42,8 @@ From 2018 (retro/README.md, "LIN 2018-2021"):
   - a print's 'basis': 2019's compares both quarters on the company's pro forma basis, the others as reported; the signals' names say which. The
     fourth quarter of 2018 comes from the FY2018 10-K and has no comparable year-ago quarter: every change is n/r, scored at BASE;
   - EV and CRYPTO, live in 2020, are read on each 10-K's own words like the themes before them.
+From 2022 (retro/README.md, "LIN 2022-2026"): as reported in both quarters throughout; the holding company of 2023-03-01 keeps the name and symbol
+('completed_deals' says so until the next 10-K) and the listing moves to Nasdaq on 2023-11-07 ('listings'); GENAI and GLP1 are read like the others.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it (a release on a Friday, both of them before the open, dates its own day).
@@ -51,6 +53,7 @@ Usage
   python3 retro/build_lin.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_lin.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_lin.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_lin.py --weekly 2022-01-01 2026-12-18
   python3 retro/build_lin.py 2008-01-24
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/LIN/20*/ --no-index
 """
@@ -75,11 +78,11 @@ SYMBOL = "LIN"        # the series key and Yahoo's symbol; the models print the 
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"lc": (-3, 2, 7, 14), "eps": (-52, -17, 18, 26), "sales": (-16, -4, 8, 17), "op_margin": (-340, -160, 20, 140),
                      "roc": (-330, -160, 10, 180)}
-READ_THEMES = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]   # live by 2021-12-31, in this order
+READ_THEMES = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]   # live by 2026-12-18, in this order
 RULE_T_KEYS = {"lc": (1, False), "eps": (1, False), "sales": (1, False), "op_margin": (10, False), "roc": (10, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "release", "raw", "sales_b", "sales_pct", "lc_pct",
               "op_margin", "op_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "roc", "roc_bp", "diluted_shares_m", "rows", "next_print",
-              "note", "fy_actual", "fx_source", "basis", "tables_source"}
+              "note", "fy_actual", "fx_source", "basis", "tables_source", "note_before_10q"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "rev_guide_pct", "rev_guide_usd_b", "rev_note",
               "q_eps_guide", "adj_eps_guide"}
 BASIS_NAMES = {"as reported": "reported", "pro forma": "pro forma"}     # (LIN 2018-2021) a print's basis, as the signals name it
@@ -215,7 +218,9 @@ def build(as_of, facts, raw, spx, engine, out):
         check_print(p)
     # (LIN 2018-2021) a 10-Q filed after its release's day gives the currency effect only once it is public
     late = lambda p: "fx_source" in p and facts["sources"][p["fx_source"]]["published"] > as_of
-    facts = {**facts, "prints": [{**{k: v for k, v in p.items() if k != "fx_source"}, "lc_pct": None} if late(p) else p for p in facts["prints"]]}
+    facts = {**facts, "prints": [{**{k: v for k, v in p.items() if k != "fx_source"}, "lc_pct": None, "note": p.get("note_before_10q", p["note"])} if late(p) else p for p in facts["prints"]]}
+    # (LIN 2022-2026) and its note then quotes nothing of that 10-Q; a print with no such note may not meet a day before its 10-Q
+    assert not any("note_before_10q" not in p for p in facts["prints"] if p["published"] <= as_of and "fx_pct" in p["raw"] and "fx_source" not in p), as_of
     # the shared split helper divides every print's year-ago EPS; one with none gets a NaN there and None after (the NKE pattern)
     facts = {**facts, "prints": [{**p, "eps_q_prior": math.nan} if p["eps_q_prior"] is None else p for p in facts["prints"]]}
     facts, split_ids = on_basis(facts, as_of)
@@ -441,6 +446,10 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_pf = f" ({h['growth_basis']})" if h.get("growth_basis") else ""
     if basis:
         engine = basis_engine(engine, basis, latest["eps_q_prior"] is not None)
+    if excluded and as_of >= "2022-01-01":             # (LIN 2022-2026) comments only: the template's words date from a history with no gap
+        for a, b in (("The history above holds ten years with no year\n# excluded (retro/README.md, \"LIN\")", "The history above leaves out a distorted year\n# (retro/README.md, \"LIN\")"),):
+            assert engine.count(a) == 1, a
+            engine = engine.replace(a, b)
     norm = h["normalization"] + "".join(f"; FY{y % 100:02d} excluded: {t}" for y, t in sorted(excluded.items()))
     LATEST = {k: latest.get(k) for k in latest_keys}
     R = repr
