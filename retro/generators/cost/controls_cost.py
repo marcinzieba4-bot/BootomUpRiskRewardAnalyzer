@@ -3,7 +3,7 @@
 changes, and whether the first weekly date on or after it does. In memory; nothing on disk changes.
 
     python3 retro/generators/cost/controls_cost.py [START END]      # default 2008-01-01 2009-12-31; then 2010-01-04 2013-12-31, 2014-01-06 2017-12-31,
-                                                                    # 2018-01-01 2021-12-31
+                                                                    # 2018-01-01 2021-12-31, 2022-01-03 2026-12-18
 """
 import contextlib, copy, functools, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))

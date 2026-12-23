@@ -4915,7 +4915,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- DVN notes end -->
 <!-- COST notes start -->
   COST (Costco Wholesale Corporation, Nasdaq: COST, CIK 909832), the hundred-and-twenty-fourth ticker, sits in `staging/retrospective/COST`
-  (2008-01-04 to 2021-12-31 so far, 731 dates), built by `retro/build_cost.py` from the sheet that `retro/generators/cost/gen_cost.py` writes.
+  (2008-01-04 to 2026-12-18, 990 dates), built by `retro/build_cost.py` from the sheet that `retro/generators/cost/gen_cost.py` writes.
   - No fiscal-year guide in numbers: current-FY EPS is the last full year's, BASE the latest quarter's net sales growth.
   - EPS at the company's figure without listed non-recurring items: FY99 $1.18, FY05 $2.04, FY07 $2.63 (the largest call, 30 classes); FY08 as reported.
   - The fiscal year ends on the Sunday nearest August 31 (quarters of 12, 12, 12 and 16-17 weeks). Monthly sales releases are never prints.
@@ -4930,6 +4930,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   - 2018-2021 (209 dates, `gen_cost_2018.py`): EPS as reported ($7.09, $8.26, $9.02, $11.27), tax-law and COVID-19 items left in; every date RICH, no call moves more than 2.
   - EV (2020-01-01, its scope names fuel retail) and CRYPTO (2020-10-21) are out of scope: no 10-K of the range names either. The pandemic enters with the 8-K of 2020-04-17 (words, no field).
   - The FY2021 10-K has no five-year table: fiscal 2019-2021 come from its statement of income. The $10.00 special dividend of 2020 is words, not a rate.
+  - 2022-2026 (259 dates, `gen_cost_2022.py`): EPS as reported ($13.14, $14.16, $16.56, $18.21, $20.76), fiscal 2023 with 53 weeks, no 10-K with a five-year table;
+    every date RICH, moved only by a five-year P/E window (8) or every signal at XBULL (12). RICH runs unbroken from 2010-09-10; the last date is RICH, AVOID.
+  - EV joins ECOMMERCE on the watch list from 2022-10-07 (the FY2022 10-K is the first to name zero-emission vehicle policies; Costco sells gasoline): text only.
+  - GENAI (2022-11-30) and GLP1 (2023-08-08) are out of scope, read on each 10-K. The special dividends of 2023 ($15.00) and 2026 ($30.00) are words, not rates.
+  - The membership fee increase of September 2024 came on a dividend 8-K (2024-07-10): words, no field, until the Q4 FY24 print.
 <!-- COST notes end -->
 <!-- KO notes start -->
   KO (The Coca-Cola Company, NYSE; CIK 21344): built 2008-2009, 105 dates (2008-01-04 to 2009-12-31), none refused. `retro/build_ko.py`,
