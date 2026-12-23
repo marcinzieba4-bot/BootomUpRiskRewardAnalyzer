@@ -5156,6 +5156,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $1.45 stands from 2020-02-28 to the end of 2021. From Q3 2019 the company's list also leaves out marks to market (25 classes if 2019 is left out, 6 at $1.60 with them in). FY2015's $0.12 keeps XBULL extreme (34 classes without it). Production
   is that of continuing operations from Q3 2019. Anadarko, its financing, the sales and the warrants of 2020-08-03 (no Yahoo factor) are text. Dividend $0.11 (2020-05-06), then $0.01. EV and CRYPTO out of scope, ENERGY_TRANSITION on the
   watch list, DURABLE. Next: the Q4 2021 release and the FY2021 10-K (a positive 2021 ends FY2019's stand), GENAI and GLP1.
+  2022-2026 (259 dates to 2026-12-18, README "OXY 2022-2026", `gen_oxy_2022.py`): CHEAP 199, RICH 37, FAIR 23; the last date is RICH, AVOID. Adjusted EPS $2.55 (2021), $9.35, $3.70, $3.46, $2.21, all profits; 2025 is restated to $1.67 without
+  OxyChem from 2026-05-06 (a print's `recast`; 16 classes if not). OxyChem, sold on 2026-01-02, leaves the figures with the Q4 2025 release: the chemical signal is n/r (BASE) on 44 dates. The Q4 2022 release repeats 2020's net sales in its 2021 columns;
+  the year-ago quarter comes from the Q4 2021 release. CrownRock (2024-08-01) is text until the Q3 2024 print. GAAP EPS moves 147 classes, a five-year window 84, FY2015's $0.12 left out 48. GENAI and GLP1 out of scope, ENERGY_TRANSITION on the watch
+  list, DURABLE. The section across all years is in FINDINGS.md (hindsight). Next: the Q4 2026 release and the FY2026 10-K.
 <!-- OXY notes end -->
 <!-- VLO notes start -->
   VLO (in progress)
