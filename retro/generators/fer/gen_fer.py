@@ -234,7 +234,9 @@ facts = dict(
          "retro/generators/fer/gen_fer.py (retro/README.md, 'FER'). Never type a number here by hand. It holds what the gate reads; the "
          "range that builds the first model adds the quarters, signals and thresholds.",
     ticker="FER", company="Ferrovial, S.A.", price_basis="Yahoo's close as traded (no split or factor recorded), read from the merged share's first session on",
-    series_start=listing["first_trading_day"], listing=listing, sources=SOURCES, prints=prints, history_vintages=[], splits=[], dividends=[], events=[])
+    series_start=listing["first_trading_day"], listing=listing, sources=SOURCES, prints=prints,
+    history_vintages=[dict(published=SOURCES["FR2"]["published"], source="FR2", kind="admission notice", eps_normalized={},   # no year yet
+                           note="the merged share's first record: it has reported no full year")], dividends=[], events=[])
 with open(os.path.join(ROOT, "retro", "facts", "FER.json"), "w", encoding="utf-8") as fh:
     json.dump(facts, fh, indent=1, ensure_ascii=False)
     fh.write("\n")

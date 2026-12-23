@@ -315,8 +315,15 @@
    }
   }
  ],
- "history_vintages": [],
- "splits": [],
+ "history_vintages": [
+  {
+   "published": "2009-12-03",
+   "source": "FR2",
+   "kind": "admission notice",
+   "eps_normalized": {},
+   "note": "the merged share's first record: it has reported no full year"
+  }
+ ],
  "dividends": [],
  "events": []
 }
