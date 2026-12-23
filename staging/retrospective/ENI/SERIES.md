@@ -109,3 +109,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2009-12-18 | $17.00 | Eni Q3 2009 results | 1.85 | -0.15 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.8% | -11.9pp | -6.0% | ✗ |
 | 2009-12-23 | $17.73 | Eni Q3 2009 results | 1.85 | -0.39 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.2% | -15.0pp | -10.0% | ✓ |
 | 2009-12-30 | $17.80 | Eni Q3 2009 results | 1.85 | -0.40 | 0.89x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +3.3% | -12.5pp | -10.4% | ✓ |
+| 2010-01-08 | $18.37 | Eni Q3 2009 results | 1.85 | -0.45 | 0.98x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +1.9% | -13.8pp | -13.2% | ✓ |
+| 2010-01-15 | $18.35 | Eni Q3 2009 results | 1.85 | -0.45 | 0.98x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +1.8% | -15.9pp | -13.2% | ✗ |
+| 2010-01-22 | $17.50 | Eni Q3 2009 results | 1.85 | -0.38 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +11.7% | -13.5pp | -9.1% | ✗ |
+| 2010-01-29 | $16.93 | Eni Q3 2009 results | 1.85 | -0.15 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.7% | -13.6pp | -6.1% | ✗ |
+| 2010-02-05 | $16.01 | Eni Q3 2009 results | 1.85 | -0.10 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +22.6% | -8.1pp | -0.8% | ✗ |
+| 2010-02-12 | $16.65 | Eni Q4 2009 results | 1.90 | -1.86 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.9% | -12.0pp | -4.7% | ✓ |
+| 2010-02-19 | $17.07 | Eni Q4 2009 results | 1.90 | -1.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.5% | -11.6pp | -7.2% | ✓ |
+| 2010-02-26 | $16.57 | Eni Q4 2009 results | 1.90 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.4% | -7.6pp | -4.4% | ✓ |
+| 2010-03-05 | $17.39 | Eni Q4 2009 results | 1.90 | -1.95 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.3% | -9.7pp | -8.9% | ✓ |
+| 2010-03-12 | $17.46 | Eni Q4 2009 results | 1.90 | -2.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.7% | -6.6pp | -9.2% | ✓ |
+| 2010-03-19 | $17.09 | Eni Q4 2009 results | 1.90 | -2.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.2% | -2.6pp | -7.1% | ✓ |
+| 2010-03-26 | $17.41 | Eni Q4 2009 results | 1.90 | -2.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.5% | -8.2pp | -8.7% | ✓ |
+| 2010-04-01 | $17.56 | Eni Q4 2009 results | 1.90 | -2.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.7% | -10.0pp | -9.5% | ✓ |
+| 2010-04-09 | $17.59 | Eni Q4 2009 results | 1.90 | -2.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.3% | -8.5pp | -9.7% | ✓ |
+| 2010-04-16 | $17.52 | Eni Q4 2009 results | 1.90 | -2.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.2% | -11.8pp | -9.4% | ✓ |
+| 2010-04-23 | $17.67 | Eni Q1 2010 results | 1.95 | -1.98 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.3% | -12.1pp | -10.3% | ✓ |
+| 2010-04-30 | $16.86 | Eni Q1 2010 results | 1.95 | -1.83 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.6% | -8.3pp | -6.0% | ✓ |
+| 2010-05-07 | $15.31 | Eni Q1 2010 results | 1.95 | -1.62 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.1% | -3.6pp | +3.3% | ✓ |
+| 2010-05-14 | $15.76 | Eni Q1 2010 results | 1.95 | -1.68 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.6% | -2.6pp | +0.3% | ✓ |
+| 2010-05-21 | $15.55 | Eni Q1 2010 results | 1.95 | -1.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.5% | -8.0pp | +1.5% | ✓ |
+| 2010-05-28 | $15.35 | Eni Q1 2010 results | 1.95 | -1.63 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.1% | -7.2pp | +2.7% | ✓ |
+| 2010-06-04 | $14.95 | Eni Q1 2010 results | 1.95 | -1.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.8% | -5.8pp | +5.4% | ✓ |
+| 2010-06-11 | $15.37 | Eni Q1 2010 results | 1.95 | -1.63 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.9% | -5.4pp | +2.5% | ✓ |
+| 2010-06-18 | $16.02 | Eni Q1 2010 results | 1.95 | -1.71 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.8% | -10.1pp | -1.7% | ✓ |
+| 2010-06-25 | $15.50 | Eni Q1 2010 results | 1.95 | -1.61 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.9% | -9.6pp | +1.7% | ✓ |
+| 2010-07-02 | $14.91 | Eni Q1 2010 results | 1.95 | -1.54 | 143.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.1% | -8.5pp | +5.7% | ✓ |
+| 2010-07-09 | $15.61 | Eni Q1 2010 results | 1.95 | -1.63 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.8% | -6.3pp | +1.1% | ✓ |
+| 2010-07-16 | $15.28 | Eni Q1 2010 results | 1.95 | -1.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.1% | -6.7pp | +3.4% | ✓ |
+| 2010-07-23 | $15.59 | Eni Q1 2010 results | 1.95 | -1.62 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.9% | -11.1pp | +1.5% | ✓ |
+| 2010-07-29 | $15.69 | Eni Q2 2010 results | 2.20 | -0.54 | 2.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +21.3% | -9.1pp | +0.9% | ✓ |
+| 2010-08-06 | $16.34 | Eni Q2 2010 results | 2.20 | -0.79 | 2.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +23.0% | -5.8pp | -2.8% | ✓ |
+| 2010-08-13 | $16.05 | Eni Q2 2010 results | 2.20 | -0.69 | 2.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +25.6% | -9.1pp | -0.4% | ✓ |
+| 2010-08-20 | $15.66 | Eni Q2 2010 results | 2.20 | -0.43 | 1.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +29.1% | -7.9pp | +2.6% | ✓ |
+| 2010-08-27 | $15.65 | Eni Q2 2010 results | 2.20 | -0.43 | 1.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +27.2% | -10.1pp | +3.2% | ✓ |
+| 2010-09-03 | $16.39 | Eni Q2 2010 results | 2.20 | -0.64 | 2.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +21.6% | -10.4pp | -1.0% | ✓ |
+| 2010-09-10 | $16.47 | Eni Q2 2010 results | 2.20 | -0.67 | 2.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +23.0% | -10.3pp | -1.0% | ✓ |
+| 2010-09-17 | $16.07 | Eni Q2 2010 results | 2.20 | -0.51 | 2.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +30.1% | -4.3pp | +2.0% | ✓ |
+| 2010-09-24 | $15.73 | Eni Q2 2010 results | 2.20 | -0.44 | 1.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +29.9% | -1.6pp | +5.0% | ✓ |
+| 2010-10-01 | $15.97 | Eni Q2 2010 results | 2.20 | -0.49 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +23.9% | -6.7pp | +3.9% | ✓ |
+| 2010-10-08 | $16.20 | Eni Q2 2010 results | 2.20 | -0.54 | 2.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +20.9% | -8.6pp | +2.9% | ✓ |
+| 2010-10-15 | $16.23 | Eni Q2 2010 results | 2.20 | -0.55 | 2.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +22.9% | -4.1pp | +3.0% | ✓ |
+| 2010-10-22 | $16.19 | Eni Q2 2010 results | 2.20 | -0.54 | 2.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +21.4% | -4.3pp | +3.5% | ✓ |
+| 2010-10-29 | $16.19 | Eni Q3 2010 results | 1.90 | -1.27 | 2.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.9% | -3.9pp | +3.6% | ✓ |
+| 2010-11-05 | $16.41 | Eni Q3 2010 results | 1.90 | -1.32 | 3.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.7% | -0.2pp | +2.5% | ✓ |
+| 2010-11-12 | $16.18 | Eni Q3 2010 results | 1.90 | -1.27 | 2.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.5% | +1.0pp | +4.1% | ✗ |
+| 2010-11-19 | $16.29 | Eni Q3 2010 results | 1.90 | -1.30 | 3.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.2% | +1.2pp | +3.6% | ✗ |
+| 2010-11-26 | $15.64 | Eni Q3 2010 results | 1.90 | -1.13 | 2.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +27.1% | +3.9pp | +8.3% | ✗ |
+| 2010-12-03 | $15.75 | Eni Q3 2010 results | 1.90 | -1.16 | 2.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +28.3% | +8.8pp | +7.9% | ✗ |
+| 2010-12-10 | $16.21 | Eni Q3 2010 results | 1.90 | -1.28 | 2.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.8% | +4.1pp | +5.0% | ✗ |
+| 2010-12-17 | $16.26 | Eni Q3 2010 results | 1.90 | -1.29 | 3.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.0% | +5.6pp | +5.0% | ✗ |
+| 2010-12-23 | $16.67 | Eni Q3 2010 results | 1.90 | -1.38 | 3.39x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.6% | +5.4pp | +2.8% | ✗ |
+| 2010-12-30 | $16.34 | Eni Q3 2010 results | 1.90 | -1.31 | 3.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.0% | +9.1pp | +5.0% | ✗ |
+| 2011-01-07 | $17.15 | Eni Q3 2010 results | 1.90 | -1.49 | 3.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.5% | +2.2pp | +0.3% | ✗ |
+| 2011-01-14 | $17.71 | Eni Q3 2010 results | 1.90 | -1.52 | 4.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.9% | +1.9pp | -2.5% | ✗ |
+| 2011-01-21 | $17.64 | Eni Q3 2010 results | 1.90 | -1.51 | 4.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.3% | +1.3pp | -1.9% | ✗ |
+| 2011-01-28 | $17.37 | Eni Q3 2010 results | 1.90 | -1.38 | 3.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.6% | +0.6pp | -0.1% | ✗ |
+| 2011-02-04 | $18.13 | Eni Q3 2010 results | 1.90 | -1.54 | 4.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.1% | -8.3pp | -4.1% | ✓ |
+| 2011-02-11 | $18.26 | Eni Q3 2010 results | 1.90 | -1.57 | 4.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.2% | -12.1pp | -4.7% | ✓ |
+| 2011-02-17 | $18.33 | Eni Q4 2010 results | 2.10 | +0.06 | 1.44x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +7.9% | -9.7pp | -5.1% | ✓ |
+| 2011-02-25 | $17.56 | Eni Q4 2010 results | 2.10 | +0.25 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +11.7% | -5.2pp | -0.9% | ✓ |
+| 2011-03-04 | $17.61 | Eni Q4 2010 results | 2.10 | +0.25 | 1.28x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +9.8% | -10.0pp | -1.2% | ✓ |
+| 2011-03-11 | $17.46 | Eni Q4 2010 results | 2.10 | +0.26 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.2% | -8.4pp | -0.3% | ✓ |
+| 2011-03-18 | $16.73 | Eni Q4 2010 results | 2.10 | +0.39 | 1.12x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +20.7% | -5.1pp | +4.1% | ✓ |
+| 2011-03-25 | $17.33 | Eni Q4 2010 results | 2.10 | +0.30 | 1.23x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.8% | -6.7pp | +0.4% | ✓ |
+| 2011-04-01 | $17.65 | Eni Q4 2010 results | 2.10 | +0.24 | 1.29x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +11.1% | -10.5pp | -1.4% | ✓ |
+| 2011-04-08 | $17.72 | Eni Q4 2010 results | 2.10 | +0.22 | 1.30x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +10.9% | -11.0pp | -1.8% | ✓ |
+| 2011-04-15 | $17.15 | Eni Q4 2010 results | 2.10 | +0.32 | 1.19x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.0% | -6.9pp | +1.7% | ✓ |
+| 2011-04-21 | $17.37 | Eni Q4 2010 results | 2.10 | +0.28 | 1.24x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.1% | -8.5pp | +0.5% | ✓ |
+| 2011-04-28 | $17.93 | Eni Q1 2011 results | 2.45 | -0.13 | 2.46x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +11.2% | -9.3pp | -2.5% | ✓ |
+| 2011-05-06 | $17.47 | Eni Q1 2011 results | 2.45 | -0.01 | 2.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +17.2% | -7.7pp | +0.2% | ✓ |
+| 2011-05-13 | $17.20 | Eni Q1 2011 results | 2.45 | +0.07 | 2.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +19.7% | -6.7pp | +2.0% | ✓ |
+| 2011-05-20 | $17.05 | Eni Q1 2011 results | 2.45 | +0.11 | 2.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +23.8% | -5.5pp | +3.2% | ✓ |
+| 2011-05-27 | $16.34 | Eni Q1 2011 results | 2.45 | +0.32 | 1.74x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.4% | -4.8pp | +8.0% | ✓ |
+| 2011-06-03 | $16.11 | Eni Q1 2011 results | 2.45 | +0.39 | 1.66x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.3% | -8.1pp | +9.8% | ✓ |
+| 2011-06-10 | $16.03 | Eni Q1 2011 results | 2.45 | +0.42 | 1.63x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +20.7% | -13.0pp | +10.6% | ✓ |
+| 2011-06-17 | $15.99 | Eni Q1 2011 results | 2.45 | +0.42 | 1.62x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.3% | -17.2pp | +10.9% | ✗ |
+| 2011-06-24 | $15.58 | Eni Q1 2011 results | 2.45 | +0.56 | 1.49x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.5% | -16.1pp | +13.8% | ✗ |
+| 2011-07-01 | $16.49 | Eni Q1 2011 results | 2.45 | +0.27 | 1.80x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +9.7% | -15.3pp | +7.5% | ✗ |
+| 2011-07-08 | $15.94 | Eni Q1 2011 results | 2.45 | +0.44 | 1.61x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.8% | -13.7pp | +11.0% | ✓ |
+| 2011-07-15 | $15.45 | Eni Q1 2011 results | 2.45 | +0.63 | 1.34x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.8% | -13.4pp | +14.4% | ✓ |
+| 2011-07-22 | $15.95 | Eni Q1 2011 results | 2.45 | +0.46 | 1.48x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +17.9% | -12.6pp | +10.8% | ✓ |
+| 2011-07-29 | $15.18 | Eni Q2 2011 results | 1.70 | -0.61 | 1.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +22.3% | -12.7pp | +16.6% | ✓ |
+| 2011-08-05 | $13.80 | Eni Q2 2011 results | 1.70 | -0.12 | 1.36x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +39.8% | -7.4pp | +28.2% | ✓ |
+| 2011-08-12 | $13.11 | Eni Q2 2011 results | 1.70 | +0.05 | 1.15x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +46.4% | -1.9pp | +34.8% | ✓ |
+| 2011-08-19 | $12.48 | Eni Q2 2011 results | 1.70 | +0.15 | 1.00x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.4% | +1.8pp | +41.6% | ✓ |
+| 2011-08-26 | $13.08 | Eni Q2 2011 results | 1.70 | +0.06 | 1.15x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +47.9% | +2.1pp | +35.0% | ✓ |
+| 2011-09-02 | $13.77 | Eni Q2 2011 results | 1.70 | -0.12 | 1.35x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +42.6% | -1.4pp | +28.2% | ✓ |
+| 2011-09-09 | $13.36 | Eni Q2 2011 results | 1.70 | -0.02 | 1.23x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +45.0% | -4.8pp | +32.1% | ✓ |
+| 2011-09-16 | $13.57 | Eni Q2 2011 results | 1.70 | -0.07 | 1.29x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +45.0% | +0.4pp | +30.0% | ✓ |
+| 2011-09-23 | $12.37 | Eni Q2 2011 results | 1.70 | +0.17 | 0.97x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.5% | +2.3pp | +42.5% | ✓ |
+| 2011-09-30 | $13.22 | Eni Q2 2011 results | 1.70 | +0.02 | 1.19x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +44.5% | -9.5pp | +33.2% | ✓ |
+| 2011-10-07 | $14.54 | Eni Q2 2011 results | 1.70 | -0.48 | 1.63x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +32.7% | -17.4pp | +21.1% | ✗ |
+| 2011-10-14 | $15.65 | Eni Q2 2011 results | 1.70 | -0.74 | 2.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +25.4% | -19.1pp | +12.5% | ✓ |
+| 2011-10-21 | $16.08 | Eni Q2 2011 results | 1.70 | -0.89 | 2.46x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +23.6% | -22.1pp | +9.5% | ✓ |
+| 2011-10-28 | $16.37 | Eni Q3 2011 results | 1.75 | -0.39 | 1.62x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +22.1% | -19.8pp | +7.6% | ✗ |
+| 2011-11-04 | $15.55 | Eni Q3 2011 results | 1.75 | -0.12 | 1.37x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +32.7% | -13.2pp | +13.4% | ✓ |
+| 2011-11-11 | $15.70 | Eni Q3 2011 results | 1.75 | -0.17 | 1.41x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +28.7% | -16.3pp | +12.4% | ✗ |
+| 2011-11-18 | $15.85 | Eni Q3 2011 results | 1.75 | -0.23 | 1.45x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.7% | -22.6pp | +11.4% | ✗ |
+| 2011-11-25 | $14.67 | Eni Q3 2011 results | 1.75 | +0.09 | 1.14x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +36.5% | -24.2pp | +20.4% | ✗ |
+| 2011-12-02 | $15.85 | Eni Q3 2011 results | 1.75 | -0.23 | 1.45x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.3% | -25.3pp | +11.4% | ✗ |
+| 2011-12-09 | $16.10 | Eni Q3 2011 results | 1.75 | -0.31 | 1.53x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +19.5% | -29.4pp | +9.5% | ✗ |
+| 2011-12-16 | $15.09 | Eni Q3 2011 results | 1.75 | +0.00 | 1.24x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.8% | -27.1pp | +16.7% | ✗ |
+| 2011-12-23 | $15.74 | Eni Q3 2011 results | 1.75 | -0.18 | 1.42x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.5% | -26.0pp | +11.7% | ✗ |
+| 2011-12-30 | $16.01 | Eni Q3 2011 results | 1.75 | -0.28 | 1.50x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.7% | -28.9pp | +9.7% | ✗ |
+| 2012-01-06 | $16.34 | Eni Q3 2011 results | 1.75 | -0.39 | 1.61x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +20.7% | -27.1pp | +7.4% | ✗ |
+| 2012-01-13 | $16.29 | Eni Q3 2011 results | 1.75 | -0.37 | 1.59x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +19.6% | -26.4pp | +7.5% | ✗ |
+| 2012-01-20 | $17.17 | Eni Q3 2011 results | 1.75 | -0.63 | 1.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +13.7% | -30.4pp | +1.8% | ✓ |
+| 2012-01-27 | $16.86 | Eni Q3 2011 results | 1.75 | -0.54 | 1.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +13.5% | -26.5pp | +3.4% | ✓ |
+| 2012-02-03 | $17.24 | Eni Q3 2011 results | 1.75 | -0.64 | 1.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +8.2% | -26.0pp | +0.9% | ✓ |
+| 2012-02-10 | $17.08 | Eni Q3 2011 results | 1.75 | -0.60 | 1.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +9.7% | -29.1pp | +1.7% | ✓ |
+| 2012-02-16 | $17.27 | Eni Q4 2011 results | 1.60 | -1.02 | 2.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.4% | -27.6pp | +0.5% | ✓ |
+| 2012-02-24 | $17.57 | Eni Q4 2011 results | 1.60 | -1.14 | 3.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.4% | -28.4pp | -1.2% | ✓ |
+| 2012-03-02 | $17.50 | Eni Q4 2011 results | 1.60 | -1.13 | 3.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.2% | -28.2pp | -0.8% | ✓ |
+| 2012-03-09 | $17.75 | Eni Q4 2011 results | 1.60 | -1.20 | 3.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.8% | -31.7pp | -2.3% | ✓ |
+| 2012-03-16 | $18.51 | Eni Q4 2011 results | 1.60 | -1.38 | 4.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.2% | -31.6pp | -6.4% | ✓ |
+| 2012-03-23 | $17.78 | Eni Q4 2011 results | 1.60 | -1.21 | 3.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.3% | -24.8pp | -2.6% | ✓ |
+| 2012-03-30 | $17.59 | Eni Q4 2011 results | 1.60 | -1.16 | 3.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.6% | -20.9pp | -1.5% | ✓ |
+| 2012-04-05 | $17.20 | Eni Q4 2011 results | 1.60 | -1.04 | 2.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.9% | -19.2pp | +0.8% | ✓ |
+| 2012-04-13 | $16.15 | Eni Q4 2011 results | 1.60 | -0.74 | 2.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +25.6% | -11.6pp | +7.4% | ✓ |
+| 2012-04-20 | $16.52 | Eni Q4 2011 results | 1.60 | -0.83 | 2.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +26.9% | -13.1pp | +5.1% | ✓ |
+| 2012-04-27 | $16.92 | Eni Q1 2012 results | 1.75 | -0.13 | 1.42x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +21.6% | -15.9pp | +2.7% | ✗ |
+| 2012-05-04 | $16.32 | Eni Q1 2012 results | 1.75 | +0.04 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +27.8% | -14.3pp | +6.5% | ✓ |
+| 2012-05-11 | $16.90 | Eni Q1 2012 results | 1.75 | -0.13 | 1.42x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.7% | -18.8pp | +2.9% | ✗ |
+| 2012-05-18 | $15.93 | Eni Q1 2012 results | 1.75 | +0.12 | 1.18x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.4% | -19.7pp | +9.1% | ✗ |
+| 2012-05-25 | $15.75 | Eni Q1 2012 results | 1.75 | +0.14 | 1.15x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.5% | -16.6pp | +10.4% | ✗ |
+| 2012-06-01 | $15.39 | Eni Q1 2012 results | 1.75 | +0.18 | 1.07x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +35.6% | -19.9pp | +13.1% | ✗ |
+| 2012-06-08 | $15.93 | Eni Q1 2012 results | 1.75 | +0.12 | 1.18x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.1% | -18.7pp | +9.4% | ✗ |
+| 2012-06-15 | $16.23 | Eni Q1 2012 results | 1.75 | +0.06 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.8% | -15.4pp | +7.7% | ✗ |
+| 2012-06-22 | $16.13 | Eni Q1 2012 results | 1.75 | +0.08 | 1.23x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +37.2% | -14.8pp | +8.8% | ✓ |
+| 2012-06-29 | $16.78 | Eni Q1 2012 results | 1.75 | -0.10 | 1.39x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.3% | -17.6pp | +5.1% | ✗ |
+| 2012-07-06 | $16.87 | Eni Q1 2012 results | 1.75 | -0.13 | 1.41x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +32.9% | -18.5pp | +5.1% | ✗ |
+| 2012-07-13 | $16.89 | Eni Q1 2012 results | 1.75 | -0.15 | 1.41x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.6% | -22.3pp | +5.4% | ✗ |
+| 2012-07-20 | $16.29 | Eni Q1 2012 results | 1.75 | +0.03 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.5% | -16.4pp | +9.7% | ✗ |
+| 2012-07-27 | $16.63 | Eni Q1 2012 results | 1.75 | -0.06 | 1.35x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.6% | -15.9pp | +7.8% | ✗ |
+| 2012-08-02 | $16.49 | Eni Q2 2012 results | 1.85 | +0.37 | 1.00x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.1% | -18.8pp | +9.0% | ✗ |
+| 2012-08-10 | $17.85 | Eni Q2 2012 results | 1.85 | +0.09 | 1.24x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +14.2% | -27.9pp | +0.8% | ✗ |
+| 2012-08-17 | $17.92 | Eni Q2 2012 results | 1.85 | +0.07 | 1.26x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +14.7% | -27.8pp | +0.5% | ✗ |
+| 2012-08-24 | $17.41 | Eni Q2 2012 results | 1.85 | +0.19 | 1.16x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +18.3% | -27.3pp | +3.7% | ✗ |
+| 2012-08-31 | $17.62 | Eni Q2 2012 results | 1.85 | +0.14 | 1.20x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +20.1% | -27.0pp | +2.6% | ✗ |
+| 2012-09-07 | $17.99 | Eni Q2 2012 results | 1.85 | +0.09 | 1.16x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +20.2% | -23.9pp | +0.7% | ✗ |
+| 2012-09-14 | $18.70 | Eni Q2 2012 results | 1.85 | -0.12 | 1.43x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +12.1% | -27.9pp | -3.0% | ✗ |
+| 2012-09-21 | $18.56 | Eni Q2 2012 results | 1.85 | -0.08 | 1.39x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +14.1% | -28.3pp | -2.1% | ✗ |
+| 2012-09-28 | $17.02 | Eni Q2 2012 results | 1.85 | +0.29 | 1.09x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +21.9% | -20.5pp | +6.9% | ✗ |
+| 2012-10-05 | $17.41 | Eni Q2 2012 results | 1.85 | +0.20 | 1.16x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.3% | -24.0pp | +4.6% | ✗ |
+| 2012-10-12 | $17.29 | Eni Q2 2012 results | 1.85 | +0.23 | 1.13x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +8.8% | -29.5pp | +5.3% | ✗ |
+| 2012-10-19 | $17.67 | Eni Q2 2012 results | 1.85 | +0.15 | 1.21x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +5.0% | -31.3pp | +2.9% | ✗ |
+| 2012-10-26 | $17.50 | Eni Q2 2012 results | 1.85 | +0.18 | 1.17x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.3% | -37.7pp | +3.8% | ✗ |
+| 2012-10-31 | $17.71 | Eni Q3 2012 results | 2.90 | +1.14 | 1.21x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +6.0% | -40.1pp | +2.4% | ✗ |
+| 2012-11-09 | $17.45 | Eni Q3 2012 results | 2.90 | +1.19 | 1.16x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +6.6% | -45.6pp | +3.6% | ✗ |
+| 2012-11-16 | $17.15 | Eni Q3 2012 results | 2.90 | +1.26 | 1.11x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +7.5% | -47.5pp | +5.3% | ✗ |
+| 2012-11-23 | $18.02 | Eni Q3 2012 results | 2.90 | +1.03 | 1.28x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +7.6% | -43.6pp | +0.0% | ✗ |
+| 2012-11-30 | $18.18 | Eni Q3 2012 results | 2.90 | +0.97 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +0.5% | -50.2pp | -1.0% | ✗ |
+| 2012-12-07 | $17.81 | Eni Q3 2012 results | 2.90 | +1.10 | 1.23x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -0.6% | -51.6pp | +0.9% | ✗ |
+| 2012-12-14 | $18.18 | Eni Q3 2012 results | 2.90 | +0.95 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -12.2% | -58.5pp | -1.4% | ✗ |
+| 2012-12-21 | $18.53 | Eni Q3 2012 results | 2.90 | +0.84 | 1.39x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -8.0% | -57.7pp | -3.5% | ✗ |
+| 2012-12-28 | $18.34 | Eni Q3 2012 results | 2.90 | +0.90 | 1.35x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -6.5% | -60.5pp | -2.6% | ✗ |
+| 2013-01-04 | $19.01 | Eni Q3 2012 results | 2.90 | +0.70 | 1.50x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -11.7% | -56.9pp | -6.2% | ✗ |
+| 2013-01-11 | $19.33 | Eni Q3 2012 results | 2.90 | +0.63 | 1.59x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -18.2% | -61.9pp | -8.2% | ✗ |
+| 2013-01-18 | $19.29 | Eni Q3 2012 results | 2.90 | +0.64 | 1.57x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -13.6% | -54.4pp | -8.3% | ✗ |
+| 2013-01-25 | $19.21 | Eni Q3 2012 results | 2.90 | +0.66 | 1.55x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -10.2% | -51.4pp | -8.2% | ✗ |
+| 2013-02-01 | $18.49 | Eni Q3 2012 results | 2.90 | +0.84 | 1.38x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -7.5% | -44.1pp | -4.8% | ✗ |
+| 2013-02-08 | $17.43 | Eni Q3 2012 results | 2.90 | +1.19 | 1.16x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +1.9% | -38.2pp | +0.8% | ✗ |
+| 2013-02-15 | $17.69 | Eni Q4 2012 results | 1.95 | -2.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.0% | -40.7pp | -0.8% | ✓ |
+| 2013-02-22 | $17.48 | Eni Q4 2012 results | 1.95 | -1.88 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.2% | -37.6pp | +0.2% | ✓ |
+| 2013-03-01 | $17.23 | Eni Q4 2012 results | 1.95 | -1.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.6% | -33.6pp | +1.6% | ✓ |
+| 2013-03-08 | $18.09 | Eni Q4 2012 results | 1.95 | -1.95 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.0% | -36.1pp | -3.4% | ✓ |
+| 2013-03-15 | $18.23 | Eni Q4 2012 results | 1.95 | -1.98 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.5% | -38.7pp | -4.2% | ✓ |
+| 2013-03-22 | $18.17 | Eni Q4 2012 results | 1.95 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.5% | -38.5pp | -4.1% | ✓ |
+| 2013-03-28 | $17.53 | Eni Q4 2012 results | 1.95 | -1.86 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.1% | -32.0pp | -0.8% | ✓ |
+| 2013-04-05 | $17.46 | Eni Q4 2012 results | 1.95 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.7% | -33.1pp | -0.6% | ✓ |
+| 2013-04-12 | $17.84 | Eni Q4 2012 results | 1.95 | -1.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.7% | -29.2pp | -2.9% | ✓ |
+| 2013-04-19 | $17.39 | Eni Q4 2012 results | 1.95 | -1.84 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.6% | -28.9pp | -0.5% | ✓ |
+| 2013-04-25 | $17.98 | Eni Q1 2013 results | 1.45 | -2.50 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.0% | -31.2pp | -3.9% | ✓ |
+| 2013-05-03 | $18.42 | Eni Q1 2013 results | 1.45 | -2.50 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.2% | -30.0pp | -6.4% | ✓ |
+| 2013-05-10 | $18.59 | Eni Q1 2013 results | 1.45 | -2.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.5% | -29.5pp | -7.4% | ✓ |
+| 2013-05-17 | $18.98 | Eni Q1 2013 results | 1.45 | -2.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.9% | -30.8pp | -9.5% | ✓ |
+| 2013-05-24 | $17.75 | Eni Q1 2013 results | 1.45 | -2.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.4% | -25.9pp | -3.4% | ✓ |
+| 2013-05-31 | $17.50 | Eni Q1 2013 results | 1.45 | -2.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.3% | -27.4pp | -2.3% | ✓ |
+| 2013-06-07 | $17.30 | Eni Q1 2013 results | 1.45 | -2.41 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.3% | -27.5pp | -1.4% | ✓ |
+| 2013-06-14 | $16.84 | Eni Q1 2013 results | 1.45 | -2.36 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.4% | -24.8pp | +0.9% | ✓ |
+| 2013-06-21 | $15.48 | Eni Q1 2013 results | 1.45 | -2.21 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.0% | -19.4pp | +9.2% | ✓ |
+| 2013-06-28 | $15.78 | Eni Q1 2013 results | 1.45 | -2.24 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.7% | -14.8pp | +6.8% | ✓ |
+| 2013-07-05 | $15.75 | Eni Q1 2013 results | 1.45 | -2.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.0% | -17.9pp | +6.4% | ✓ |
+| 2013-07-12 | $16.00 | Eni Q1 2013 results | 1.45 | -2.26 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.9% | -15.5pp | +4.2% | ✓ |
+| 2013-07-19 | $16.64 | Eni Q1 2013 results | 1.45 | -2.33 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.2% | -20.9pp | -0.2% | ✓ |
+| 2013-07-26 | $16.73 | Eni Q1 2013 results | 1.45 | -2.34 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.8% | -19.7pp | -1.2% | ✓ |
+| 2013-08-02 | $17.26 | Eni Q2 2013 results | 1.45 | -2.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.3% | -22.3pp | -4.7% | ✓ |
+| 2013-08-09 | $17.09 | Eni Q2 2013 results | 1.45 | -2.37 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.4% | -19.9pp | -4.0% | ✓ |
+| 2013-08-16 | $17.36 | Eni Q2 2013 results | 1.45 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.4% | -28.5pp | -5.7% | ✓ |
+| 2013-08-23 | $17.43 | Eni Q2 2013 results | 1.45 | -2.41 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.3% | -28.6pp | -6.5% | ✓ |
+| 2013-08-30 | $17.28 | Eni Q2 2013 results | 1.45 | -2.37 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.8% | -30.2pp | -6.3% | ✓ |
+| 2013-09-06 | $17.41 | Eni Q2 2013 results | 1.45 | -2.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.3% | -24.8pp | -7.5% | ✓ |
+| 2013-09-13 | $17.52 | Eni Q2 2013 results | 1.45 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.3% | -25.0pp | -8.6% | ✓ |
+| 2013-09-20 | $17.95 | Eni Q2 2013 results | 1.45 | -2.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.8% | -25.9pp | -11.2% | ✓ |
+| 2013-09-27 | $17.11 | Eni Q2 2013 results | 1.45 | -2.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.1% | -24.9pp | -7.4% | ✓ |
+| 2013-10-04 | $17.20 | Eni Q2 2013 results | 1.45 | -2.36 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.7% | -24.7pp | -8.4% | ✓ |
+| 2013-10-11 | $17.47 | Eni Q2 2013 results | 1.45 | -2.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.6% | -22.2pp | -10.0% | ✓ |
+| 2013-10-18 | $17.77 | Eni Q2 2013 results | 1.45 | -2.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.2% | -20.9pp | -11.6% | ✓ |
+| 2013-10-25 | $17.90 | Eni Q2 2013 results | 1.45 | -2.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.7% | -24.1pp | -12.3% | ✓ |
+| 2013-10-31 | $18.65 | Eni Q3 2013 results | 1.75 | -2.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.2% | -31.9pp | -16.0% | ✓ |
+| 2013-11-08 | $17.97 | Eni Q3 2013 results | 1.75 | -2.15 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.6% | -28.4pp | -13.0% | ✓ |
+| 2013-11-15 | $18.06 | Eni Q3 2013 results | 1.75 | -2.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.0% | -25.8pp | -13.6% | ✓ |
+| 2013-11-22 | $17.94 | Eni Q3 2013 results | 1.75 | -2.15 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.9% | -25.9pp | -13.3% | ✓ |
+| 2013-11-29 | $17.71 | Eni Q3 2013 results | 1.75 | -2.11 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.9% | -22.0pp | -12.3% | ✓ |
+| 2013-12-06 | $17.02 | Eni Q3 2013 results | 1.75 | -2.01 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.0% | -22.2pp | -8.8% | ✓ |
+| 2013-12-13 | $16.30 | Eni Q3 2013 results | 1.75 | -1.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.6% | -21.4pp | -4.8% | ✓ |
+| 2013-12-20 | $17.09 | Eni Q3 2013 results | 1.75 | -2.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -8.9% | -23.5pp | -9.3% | ✓ |
+| 2013-12-27 | $17.57 | Eni Q3 2013 results | 1.75 | -2.09 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -8.8% | -25.0pp | -11.9% | ✓ |
+| 2013-12-30 | $17.49 | Eni Q3 2013 results | 1.75 | -2.08 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.3% | -25.7pp | -11.5% | ✓ |

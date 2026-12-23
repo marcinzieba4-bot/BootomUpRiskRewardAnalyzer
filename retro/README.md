@@ -91188,6 +91188,8 @@ The ENI entry now also plants a restatement and a statement of every matter; pla
 **Extending to 2014 and later.** Write a `gen_eni_2014.py` on top of `gen_eni_2010.py`. The Q4 2013 release is due in mid-February 2014; the 20-F for FY2013 follows. Watch for: a revised prior year in the March statement and in the Q1 releases, further
 changes of the gas conversion rate, new segment names, businesses that become discontinued operations, and which rows then carry continuing figures. ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12, which names oil
 and gas) need their readings: the builder refuses them until then, as it refuses events, splits and renames. The total EPS of 2008-2012 is kept in the sheet (`total_eps`) for the sensitivity test only. eni.com's release pages show the hour from 2011 on.
+Scoring only: Yahoo's dividend list for ENI.MI holds €0.3625 on 2010-10-18, which Eni never paid (€3,622M of dividends in 2010, €1.00 a share). It raises 104 two-year returns of 2008-2010 by 2.0 to 2.9 points. No model reads that list. The shared
+outcome tool was left as it is; the effect is stated in FINDINGS.md.
 
 <!-- end of ENI -->
 
