@@ -2,7 +2,7 @@
 """COST controls (retro/README.md, "COST"): alter one value of each fact published by END and check that no model dated before its publication
 changes, and whether the first weekly date on or after it does. In memory; nothing on disk changes.
 
-    python3 retro/generators/cost/controls_cost.py [START END]      # default 2008-01-01 2009-12-31
+    python3 retro/generators/cost/controls_cost.py [START END]      # default 2008-01-01 2009-12-31; then 2010-01-04 2013-12-31
 """
 import contextlib, copy, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -52,7 +52,13 @@ for i, g in enumerate(facts0["guides"]):
     C.append((f"words of {g['published']}", g["published"], lambda f, i=i: f["guides"][i].update(eps_words="CTRL")))
 for i, d in enumerate(facts0["dividends"]):
     C.append((f"dividend of {d['published']}", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=1.0, annual=4.0)))
-C = [c for c in C if c[1] <= END]
+for i, d in enumerate(facts0.get("special_dividends", [])):
+    C.append((f"special dividend of {d['published']}", d["published"], lambda f, i=i: f["special_dividends"][i].update(amount=99.0)))
+for i, v in enumerate(facts0["history_vintages"]):
+    if "theme_reads" in v:          # shown from CLOUD's live date on
+        C.append((f"{v['fy_label']} vintage, its cloud reading", max(v["published"], "2012-10-30"),
+                  lambda f, i=i: f["history_vintages"][i].update(theme_reads={"CLOUD": "CTRL"})))
+C = [c for c in C if (START if START > "2008-01-01" else "") <= c[1] <= END]       # a later range alters the facts of its own years
 base = build_all(facts0)
 
 

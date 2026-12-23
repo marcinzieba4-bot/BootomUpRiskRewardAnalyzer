@@ -30,9 +30,15 @@ The kind is DURABLE. The builder refuses events until a theme encoding is decide
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with a print, where it is the first
 trading day after it (the print's own day if it falls on the week's last trading day and was public before the close).
 
+2010-2013 adds three encodings (decided before any of its dates was built or scored): a special dividend is no rate, only words beside the
+rate it was declared under ('special_dividends', the SPGI 2012 rule); a vintage states whether its warehouse count holds Mexico
+('warehouses_basis'); and from CLOUD's 2012-10-30 the 'why' quotes both live themes' scopes and the vintage 10-K's own cloud words
+('theme_reads', the SBUX rule): CLOUD is scoped to on-premise IT, so the watch list stays empty.
+
 Usage
   python3 retro/build_cost.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_cost.py --weekly 2009-01-05 2009-12-31
+  python3 retro/build_cost.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/COST/<AS_OF>
 """
 import argparse
@@ -63,7 +69,7 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "note", "eps_guide", "eps_quot
 ENGINE_THRESHOLDS = {"comps": (1, 4, 8, 11), "gross_margin": (-30, -10, 0, 20), "sales": (4, 8, 11, 17), "membership": (6, 9, 13, 21),
                      "op_margin": (-70, -40, 0, 60)}
 RULE_T_KEYS = {"comps": 1, "gross_margin": 10, "sales": 1, "membership": 1, "op_margin": 10}       # rounding unit
-THEMES_READ = ["OFFSHORE"]         # the live themes this builder has read for a membership-warehouse retailer
+THEMES_READ = ["OFFSHORE", "CLOUD"]        # the live themes this builder has read for a membership-warehouse retailer
 
 
 def fiscal_year_end(n):
@@ -235,6 +241,9 @@ def build(as_of, facts, raw, spx, engine, out):
     div = divs[-1]
     dividend = div["annual"]
     dividend_note = f"${div['quarterly']:g} a quarter x4 ('{div['quote']}', {div['source']})"
+    specials = [d for d in facts.get("special_dividends", []) if div["published"] <= d["published"] <= as_of]     # no rate: words only
+    for d in specials:
+        dividend_note += f"; the special dividend of ${d['amount']:.2f} a share ('{d['quote']}', {d['source']}) is not a rate"
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -265,7 +274,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: no disruption theme is live for a membership-warehouse retailer on AS_OF ──
     live = sorted((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of)
-    if [k for _, k, _ in live] != THEMES_READ:
+    if [k for _, k, _ in live] != THEMES_READ[:len(live)]:
         sys.exit(f"{as_of}: {[k for _, k, _ in live]} live: the COST builder has read {THEMES_READ} alone; decide the others first")
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
@@ -274,6 +283,12 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for a warehouse retailer on this date (OFFSHORE, the one theme live, "
            f"is scoped to '{live[0][2]}'), so the watch list is empty and the electronic commerce competitors its 10-K names stay in these words")
+    if len(live) == 2:                       # CLOUD, live from 2012-10-30: out of scope, read on the vintage 10-K's own words
+        assert "CLOUD" in h.get("theme_reads", {}), (as_of, "CLOUD is live: the vintage needs its 10-K's cloud reading")
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a warehouse retailer on this date ("
+               + "; ".join(f"{k} is scoped to '{sc}'" for _, k, sc in live)
+               + f"; Costco sells goods in its warehouses, not IT, and {h['theme_reads']['CLOUD']}), so the watch list is empty and the "
+               "internet-based competitors its 10-K names stay in these words")
     cat3 = (f"(3) The {fy_now} EPS guide — {rng(ge['eps_guide'], usd=True)} ({ge['doc']})" if ge else
             f"(3) {fy_now} EPS against {fy_last}'s ${money(eps_now)} — the company gives no fiscal-year EPS guide in numbers")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp): "
@@ -289,7 +304,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange = h["company"], h["exchange"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p["extra_sources"]] + [public[i - 1]["source"]]
-           + [g["source"] for g in guides] + [div["source"]])
+           + [g["source"] for g in guides] + [div["source"]] + [d["source"] for d in specials])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "CO0", "published": as_of, "title": "Yahoo Finance daily prices, COST and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/COST/history",
@@ -316,7 +331,7 @@ def build(as_of, facts, raw, spx, engine, out):
     vol_bits.append(f"EPS {L['eps_note']}")
     if L["note"] and L["comps_pct"] is not None:
         vol_bits.append(L["note"])
-    wh_txt = (f"{h['prev_fy_warehouses']} warehouses at the year's end (Mexico excluded)" if h["prev_fy_warehouses"] else
+    wh_txt = (f"{h['prev_fy_warehouses']} warehouses at the year's end ({h.get('warehouses_basis', 'Mexico excluded')})" if h["prev_fy_warehouses"] else
               f"{L['warehouses']} warehouses at the release (Mexico included)")
     fy_rev_b = rev[last_fy] * (1 + sum(fwd) / 2 / 100)
     R = repr
