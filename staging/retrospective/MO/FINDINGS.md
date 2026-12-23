@@ -1,4 +1,4 @@
-# MO retrospective, 2008-2013: findings (HINDSIGHT)
+# MO retrospective, 2008-2017: findings (HINDSIGHT)
 
 Everything below is computed from `outcome.json` (market data after each date). These are hypotheses for the live model, never inputs: no
 rule, parameter or encoding of the MO series, or any other ticker's, changes because of them (retro/README.md, "The one rule", point 3).
@@ -84,3 +84,40 @@ read one company through two spin-offs; it says little about their skill at sele
 
 Caveats: one stock, overlapping windows, a rising market and falling interest rates. The labels say how these rules read Altria, not that high-yield
 tobacco beats the market.
+
+## 2014-2017: the numbers
+
+208 weekly dates, 2014-01-10 to 2017-12-29, the same measures (`findings_tables.py --from 2014-01-01 --to 2017-12-31`).
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RICH | 208 | +18.5 | +5.8 | +19.9 | -16.4 | +4.7 | -36.5 | +17.1 | -21.2 | 121/208 |
+| 2014 H1 | 25 | +41.2 | +28.1 | +71.5 | +59.1 | +105.4 | +72.6 | +46.1 | -15.9 | 0/25 |
+| 2014 H2 | 26 | +25.2 | +22.6 | +46.8 | +35.2 | +57.8 | +22.9 | +36.3 | -15.9 | 0/26 |
+| 2015 H1 | 26 | +24.4 | +24.4 | +48.4 | +31.4 | +33.2 | -3.3 | +29.2 | -12.4 | 0/26 |
+| 2015 H2 | 27 | +20.8 | +8.4 | +26.7 | -3.2 | +21.6 | -25.8 | +24.3 | -21.2 | 17/27 |
+| 2016 H1 | 25 | +21.2 | +0.4 | +7.1 | -30.1 | -4.0 | -50.8 | +10.2 | -23.7 | 25/25 |
+| 2016 H2 | 27 | +5.4 | -13.5 | -2.9 | -34.8 | -16.6 | -61.4 | -5.3 | -29.8 | 27/27 |
+| 2017 H1 | 26 | -13.2 | -28.4 | -21.1 | -43.8 | -33.2 | -64.7 | -21.4 | -44.2 | 26/26 |
+| 2017 H2 | 26 | -4.0 | -20.1 | -20.8 | -43.6 | -24.6 | -66.0 | -21.9 | -45.2 | 26/26 |
+| all | 208 | +18.5 | +5.8 | +19.9 | -16.4 | +4.7 | -36.5 | +17.1 | -21.2 | 121/208 |
+
+## 2014-2017: what the range suggests (hypotheses)
+
+- **One call, right in the second half only.** All 208 dates read RICH. 121 count as hits, none of them before 2015-08-28 and all of them from
+  2015-12-24 on. A call that never changes cannot time anything: the hits record when the share stopped rising, not a signal from the model.
+- **2014 and early 2015 were expensive to miss.** 84 dates, up to 2015-12-18, cleared the 32.2% two-year hurdle, and the 2014 dates returned a median +67%,
+  54 points more than SPY. The multiple rose from 14 to above 20 times earnings while EPS grew 6-9.5% a year as guided.
+- **2016 and 2017 were the first dates of this series to lose money over two years.** 78 dates did, from 2016-04-29 on; the worst returned -29.9%
+  (2017-01-27). They were bought at 19-24 times guided EPS against a median of 15-16.
+- **The gap did not rank the dates.** By adjusted gap, the third with the worst gap returned a median +34.5% over two years, the middle third -13.4%, the
+  best third +31.6%. That does not repeat the ordering seen in 2010-2013.
+- **The least negative calls did best.** The eight WATCHLIST dates (2014-01-31 to 2014-03-21, 14 times earnings) returned +79% to +85%. They are eight weeks of one
+  episode, so this is an anecdote.
+- **BASE missed the same thing as in 2010-2013.** It stayed between -1% and +7% a year while the company guided 6-9.5% and met it. Hypothesis, carried over: for a
+  business with falling volume and rising margins, a revenue-only BASE is too low, and the RICH label then says little until the multiple is
+  far above its own history.
+- **Leaving FY2016 out changed no class,** nor did any choice between reported and adjusted EPS.
+
+Caveats: one stock, one class on every date and overlapping two-year windows, so the hit rate measures a single turn in the share. The 2017 dates' two- and
+three-year windows run into 2019 and 2020.

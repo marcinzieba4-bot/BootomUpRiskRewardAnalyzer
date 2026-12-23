@@ -59,7 +59,7 @@ for r in rows:
     lands[(r["cls"], r["land"])] = lands.get((r["cls"], r["land"]), 0) + 1
 print("2-year scenario landing by class: " + ", ".join(f"{c} {l} {n}" for (c, l), n in sorted(lands.items(), key=lambda x: (x[0][0], str(x[0][1])))))
 for key, name in (("tier", "tier"), ("cls", "class")):
-    for y in ("2008", "2009"):
+    for y in sorted({r["d"][:4] for r in rows}):
         for c in sorted({r[key] for r in rows}):
             rs = [r for r in rows if r[key] == c and r["d"].startswith(y)]
             if rs:
