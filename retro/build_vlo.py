@@ -11,7 +11,7 @@ statistics, with a refiner's signals (retro/templates/vlo_engine.py.tmpl). For e
      once,
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
-Valero's fiscal year is the calendar year. No filing of 2007-2013 guides a year's earnings, revenue or margin in numbers, so the
+Valero's fiscal year is the calendar year. No filing of 2007-2017 guides a year's earnings, revenue or margin in numbers, so the
 no-guide rules of method r2 apply on every date (retro/README.md, "VLO"):
   - current-FY EPS: the last full year's EPS stands (the rollover rule),
   - forward revenue growth: the latest quarter's revenue growth, as reported,
@@ -20,8 +20,8 @@ Four times the company gave an EPS figure for a quarter before its release ('int
 feeds no input (the UNP 2008 rule): its words are shown until the quarter's release is out. 'company_matters' (refineries sold, shut or
 under review, ethanol, a share issue) are text only, the latest statement of each, until the next 10-K.
 EPS is diluted EPS from continuing operations, each year from the latest filing that reports it; the company's own figure without its
-special items replaces it where a filing publishes one for the whole year (the ACN rule: 1998 and 2003-2008), from that filing's date.
-A Q4 release may restate an earlier year that way ('restates': 2006 in the Q4 2007 release, 2008 in the Q4 2009 release). FY2009 is a loss
+special items replaces it where a filing publishes one for the whole year (the ACN rule: 1998, 2003-2008 and 2013-2016), from that filing's date.
+A Q4 release may restate an earlier year that way ('restates': 2006 in the Q4 2007 release, 2008 in the Q4 2009 release, 2013 in the Q4 2014 release). FY2009 is a loss
 even on the company's own figure: from the Q4 2009 release it is excluded ('eps_excluded', the NKE FY2018 and XOM FY2020 rules), its own
 days leave the P/E window and the last full year in the history stands; its revenue and shares stay. A quarter whose 10-Q changes the release's
 figures takes the 10-Q's from the 10-Q's date ('restated', the GOOG Q3 2008 encoding: Q3 2009).
@@ -30,20 +30,23 @@ The distribution of the retail business (2013-05-02, the first day without it) i
 its factor is undone for the days before it, so every price stays as traded (the SO, HON, WMB and COP rule). The company did not recast its
 history, so EPS and revenue of the years to 2012 still hold the retail business, and the labels say so.
 From CLOUD's live date (2012-10-30) the durability 'why' names each live theme's registered scope and what the 10-K in force says of cloud
-(the CVX and COP 2010-2013 encoding).
+(the CVX and COP 2010-2013 encoding). From the FY2013 vintage the words follow the themes live on the date ('theme_words': ECOMMERCE from
+2015-01-01, STREAMING from 2015-08-04, both out of scope). ENERGY_TRANSITION (2015-12-12), whose scope names refining, goes on the watch list in the
+10-K's own words on climate rules ('transition_quote'), company-acknowledged, with no market read (the PSX, CVX and COP rule): text and labels only.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release,
-where it is the first trading day after it. Every Valero release came out on a Tuesday, so its week is dated the Wednesday, but for the Q4
+where it is the first trading day after it. Every Valero release to 2013 came out on a Tuesday, so its week is dated the Wednesday, but for the Q4
 releases of 2009 and 2010 (Wednesdays) and that of Q3 2012, made while the exchange was closed (2012-10-30, dated the 31st).
 
-The builder refuses, until an encoding is decided: a guide, an event, a change of name, any live theme but OFFSHORE and CLOUD, a factor in
-Yahoo's series without its record, and a date after 2013-12-31 (the fact sheet's range).
+The builder refuses, until an encoding is decided: a guide, an event, a change of name, any live theme but the five read above, a factor in
+Yahoo's series without its record, and a date after 2017-12-31 (the fact sheet's range).
 
 Output goes to staging/retrospective/VLO until the series is added to the archive (--out archive/retrospective/VLO).
 
 Usage
   python3 retro/build_vlo.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_vlo.py --weekly 2010-01-01 2013-12-31
+  python3 retro/build_vlo.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/VLO/20*/ --no-index
 """
 import argparse
@@ -51,6 +54,7 @@ import datetime as dt
 import json
 import math
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -66,7 +70,7 @@ OUT = os.path.join(ROOT, "staging", "retrospective", "VLO")
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"throughput": (11, 15, 19, 59), "tmargin": (-89, -34, 21, 75), "revenue": (-51, -4, 44, 94),
                      "opex": (31, 19, 8, -10), "pretax_margin": (-1300, -550, 210, 330)}
-LAST_DATE = "2013-12-31"                               # the range the fact sheet covers
+LAST_DATE = "2017-12-31"                               # the range the fact sheet covers
 RULE_T_KEYS = {"throughput": (1, False), "tmargin": (1, False), "revenue": (1, False), "opex": (1, True),
                "pretax_margin": (10, False)}           # (rounding unit, lower is better)
 
@@ -179,9 +183,10 @@ def build(as_of, facts, raw, spx, engine, out):
     # no disruption theme in taxonomy_eras.json is live for a refiner on these dates: OFFSHORE, the one live theme, is scoped to IT services;
     # the 10-K's greenhouse-gas wording stays in the durability 'why' (the PEP obesity rule)
     # CLOUD (live from 2012-10-30) is read as out of scope: its registered scope names no refiner, and no Valero 10-K or 10-Q of 2010-2013
-    # contains the word cloud (the generator asserts it for the 10-Ks)
+    # contains the word cloud (the generator asserts it for the 10-Ks); ECOMMERCE and STREAMING are read the same way on the 10-Ks and 10-Qs of
+    # 2014-2017. ENERGY_TRANSITION's scope names refining: the 10-K's own words on climate rules put it on the watch list
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    if {k for _, k, _ in live} - {"OFFSHORE", "CLOUD"}:
+    if {k for _, k, _ in live} - {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}:
         sys.exit(f"{as_of}: live themes {[k for _, k, _ in live]} need their reading for Valero decided first")
     if [e for e in facts["events"] if e["published"] <= as_of] or [n for n in facts["company_names"] if n["published"] <= as_of]:
         sys.exit(f"{as_of}: the VLO builder has no encoding for an event or a change of company name; decide one first")
@@ -288,7 +293,29 @@ def build(as_of, facts, raw, spx, engine, out):
     why = h["why"]
     if dists and h["published"] < dists[-1]["effective"]:      # the vintage's own words are from before the distribution
         why += f"; {dists[-1]['why']}"
-    if len(live) > 1:                              # from CLOUD's 2012-10-30: each live theme with its registered scope
+    et = next((x for x in live if x[1] == "ENERGY_TRANSITION"), None)      # its scope names refining: read apart, below
+    if h.get("why_theme_tail"):                    # from the FY2013 vintage the clause on themes follows their status on AS_OF
+        others = [x for x in live if x is not et]
+        ws = [h["theme_words"][k] for _, k, _ in others if k != "OFFSHORE"]
+        said = f"word{'s' if len(ws) > 1 else ''} " + (", ".join(ws[:-1]) + " or " if len(ws) > 1 else "") + ws[-1]
+        tenk = re.search(r"FY20\d\d 10-K", why).group(0)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(others))
+        why += ("" if et else "; no disruption theme is live for a refiner, so the greenhouse-gas wording stays here")
+        why += (f"; of the live themes, {scopes}: none names a refiner, and the {tenk} does not contain the {said}"
+                + ("" if et else ", so the watch list is empty"))
+        if et:
+            val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+            stage, said = "transition", h["transition_quote"]
+            watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: Valero's own {tenk} says '{said}'. The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as "
+                                 "DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Valero's refining specifically.")}]
+            sig_name = "Energy transition: refined product demand"
+            trigger = "Climate rules raise refining costs and cut demand for refined products"
+            theme_summary = "the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it"
+            why += (f"; ENERGY_TRANSITION is live from {et[0]} and scoped to '{et[2]}': the 10-K's words on climate rules, '{said}', put it on the watch list, "
+                    "company-acknowledged, with no dated evidence that the market prices it for Valero"
+                    + (f"; the same 10-K says that '{h['paris_quote']}'" if h.get("paris_quote") else ""))
+    elif len(live) > 1:                            # from CLOUD's 2012-10-30: each live theme with its registered scope
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why += f"; of the live themes, {scopes}: none names a refiner, and {h['cloud_words']}, so the watch list is empty"
     # company matters public since the vintage (the r2 scope of events), the latest statement of each, text only
@@ -332,7 +359,7 @@ def build(as_of, facts, raw, spx, engine, out):
                + (f"; {latest['eps_note']}" if latest["eps_note"] else ""))
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
-    business = dists[-1]["business_line"] if dists else h["business_line"]
+    business = dists[-1]["business_line"] if dists and h["published"] < dists[-1]["effective"] else h["business_line"]
     if dists and latest["published"] > dists[-1]["effective"]:
         for a, b in ENGINE_NO_RETAIL:
             assert engine.count(a) == 1, a

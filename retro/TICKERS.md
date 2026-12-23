@@ -5190,13 +5190,17 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   latest quarter's revenue growth less the acquisitions' share growth. Two EPS figures for a quarter (Q1 2008, Q2 2009) are text only. Signals:
   throughput volumes, throughput margin and operating expense per barrel, revenue, pre-tax margin as reported; the regions are text. Q3 2009 takes
   its 10-Q's figures from 2009-11-06. 1999's $0.0625 makes BEAR $0 and XBULL thousands of dollars, so the class says little. CYCLICAL. The builder
-  refuses dates after 2013, guides, events and new themes until encoded. Method, checks and calls: retro/README.md, "VLO". FINDINGS.md and
+  refuses dates after 2017, guides, events and new themes until encoded. Method, checks and calls: retro/README.md, "VLO". FINDINGS.md and
   every outcome.json are hindsight.
   2010-2013 (209 dates to 2013-12-31, none refused; RICH 99, CHEAP 85, FAIR 25): FY2009 is a loss on the company's own figure ($0.10) and excluded with its days
   from 2010-01-28, so 2008's republished $5.35 stands until FY10's $1.62 (2011-01-27); 2010-2012 are GAAP ($1.62, $3.69, $3.75), no filing giving a figure without their items.
   Delaware City and Paulsboro leave the recast years as each filing prints them. The retail business (CST Brands) is a `distributions` record of 2013-05-02:
   prices as traded, and EPS and revenue to 2012 still hold it, because Valero recast nothing. CLOUD is out of scope. The Q3 2012 release met a closed
   exchange (2012-10-30) and counts from the 31st. The 10-Ks' price tables from 2009 give closes, not intraday extremes. The class follows the EPS anchor.
+  2014-2017 (208 dates to 2017-12-29, none refused; RICH 201, FAIR 6, CHEAP 1): FY2013-FY2016 are the company's figures without special items from each Q4 release ($4.42, then
+  $4.41; $6.68; $9.24; $3.72). The Aruba refinery leaves 2010-2012 with the FY2014 10-K of 2015-02-26 ($2.07, $4.11, $5.61, GAAP); 2009 stays out. BASE is negative from the Q3 2014
+  to the Q3 2016 print, because revenue follows the oil price. ENERGY_TRANSITION is on the watch list from 2015-12-18 (its scope names refining; text only); ECOMMERCE and STREAMING are
+  out of scope. Inventory write-downs stay in the pre-tax margin and out of EPS. The VLP segment (2017) is text until a 10-K gives a year with it. Start the build on 2014-01-06.
 <!-- VLO notes end -->
 <!-- MPC notes start -->
   MPC (Marathon Petroleum Corporation, NYSE: MPC, CIK 1510295), the hundred-and-thirty-sixth ticker, sits in `staging/retrospective/MPC`
