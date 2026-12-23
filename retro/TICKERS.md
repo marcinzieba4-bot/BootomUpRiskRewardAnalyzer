@@ -5149,6 +5149,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   reported revenue growth. The 2009 trough sets BEAR (-63%/yr): leaving 2006-2009 out moves 91 classes. The Galveston Bay purchase is in 2013's
   growth as reported (15 classes). Yahoo's 2015 split is undone by the builder and named in no model; encode it for 2014-2017. CYCLICAL. Keep
   Marathon Oil's facts and prices out. Method, checks and calls: retro/README.md, "MPC". FINDINGS.md and every outcome.json are hindsight.
+  2014-2017 (2014-01-10 to 2017-12-29, 208 dates: RICH 190, FAIR 18; none refused), built by `gen_mpc_1417.py`: the two-for-one split of 2015-06-11
+  is a `splits` record and halves every per-share fact published before it; EPS is adjusted for 2013 ($6.84) and GAAP from 2014 ($4.39, $5.26,
+  $2.21 on the split basis), because no later release publishes an adjusted figure; Hess's retail operations and MarkWest are in the growth rates
+  as reported (0 classes). Leaving 2006-2009 out moves 116 classes. ENERGY_TRANSITION is on the watch list from 2015-12-18; ECOMMERCE is read as
+  out of scope. Details: retro/README.md, "MPC 2014-2017".
 <!-- MPC notes end -->
 <!-- ENI notes start -->
   ENI (in progress)

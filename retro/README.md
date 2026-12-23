@@ -90946,7 +90946,7 @@ every source date of the range, 2022-01-01, 2022-11-30, 2023-08-08 and 2026-12-1
 
 <!-- end of VLO -->
 
-## MPC (Marathon Petroleum Corporation): the hundred-and-thirty-sixth ticker, in staging, from its 2011 spin-off, 2011-09-23 to 2013-12-31 (2008 to 2011-09-16: every date refused)
+## MPC (Marathon Petroleum Corporation): the hundred-and-thirty-sixth ticker, in staging, from its 2011 spin-off, 2011-09-23 to 2017-12-29 (2008 to 2011-09-16: every date refused)
 
 The MPC series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/MPC.json`, generated from the filings by `retro/generators/mpc/gen_mpc.py`), builder (`retro/build_mpc.py`, the PSX new-listing
@@ -91079,6 +91079,124 @@ the built range, event, new theme, release after the open or date after 2013-12-
 (2014-01-29) and the FY2013 10-K, appended by a `gen_mpc_1417.py` that asserts this sheet unchanged. It must encode the split of
 2015-06-11 (per-share facts published before it), read ECOMMERCE, STREAMING and ENERGY_TRANSITION (live in 2015), and decide the Hess
 retail and MarkWest purchases and any recast of the segments.
+
+The hindsight results are in `staging/retrospective/MPC/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### MPC 2014-2017: the 2015 split on the as-of basis, GAAP from 2014, Hess retail and MarkWest, ENERGY_TRANSITION on the watch list
+
+208 weekly dates, 2014-01-10 to 2017-12-29, none refused, on the same fact sheet, builder, engine and method (r2), with the rule-T thresholds
+of the Form 10 and the S-4 frozen. Built on 2026-12-23 in a session that did not open the 2011-2013 outcomes, `SERIES.md` or `FINDINGS.md`, or
+any file of another ticker's facts. The range starts on Monday 2014-01-06, the first after the last built week: 2013-12-31 lies in the ISO week of
+2014-01-03, so that Friday is not built (the RCL, CAT and UNP boundary; PSX and others built it). The 120 earlier models rebuild byte for byte.
+Every decision below applies an earlier rule, or is disclosed as a call, and was made before any outcome was computed.
+
+```bash
+python3 retro/tools/edgar.py fetch 1510295 <dir> --from 2011-01-01 --to 2017-12-31 \
+        --forms 10-12B 10-12B/A 8-K 8-K/A 10-K 10-K/A 10-Q S-4 S-4/A 424B3 S-3ASR
+python3 -I retro/generators/mpc/gen_mpc_1417.py --filings <dir>             # runs gen_mpc.py, asserts its sheet by hash, then appends
+python3 -I retro/tools/verbatim.py <dir>/checklist_mpc_1417.json            # 261/261
+python3 retro/build_mpc.py --weekly 2014-01-06 2017-12-31                   # 208 dates
+python3 retro/build_mpc.py --gate-md                                        # GATE.md: 522 dates, 194 refused (all before 2011-09-23)
+python3 retro/generators/mpc/controls_mpc.py --from 2014-01-06 --to 2017-12-31 [--part k/8]     # 171 controls
+python3 retro/generators/mpc/sens_mpc_1417.py <scratch> [0,1,2]             # the sensitivity below
+python3 retro/tools/firewall.py 2018-01-01 MPC                              # and the 32 other cutoffs named below
+```
+
+**A full-data batch.** `www.sec.gov` served every document to `edgar.py`'s generic client name. Read by the session's model, with no delegated
+transcription: the sixteen earnings releases from Q4 2013 to Q3 2017, the FY2013-FY2016 10-Ks (Item 6, statements, segment note, risk factors),
+the 10-Qs (guides, dividends, repurchases) and every other 8-K by item text and by search. Source ids `MPC19`-`MPC43`.
+
+- **Still no guide in numbers** of revenue, EPS or a margin, so the last full year's EPS stands, BASE is the latest quarter's revenue growth as
+  reported plus the net buyback, and there is no margin step. Four figures about the period ahead (capital plans, planned repurchases) are shown
+  only. The investor slides give outlooks for capital spending and for MPLX's and Speedway's EBITDA only.
+- **EPS: adjusted for 2013, GAAP from 2014 (the section's rule, unchanged).** The Q4 2013 release gives 2013 **$6.84** (GAAP $6.64, pension
+  settlements out). It is the last with an adjusted figure: the Q1 2014 release says such costs "have historically been excluded" and publishes
+  none, nor does any later one. So 2014 is **$8.78** ($4.39 after the split), 2015 **$5.26**, 2016 **$2.21**. The items the releases name stay in and
+  are quoted in each model: $96M of pension settlements (2014), a $370M inventory charge and a $144M impairment (2015), $486M of impairments less
+  the $370M inventory reversal (2016), all before tax. No year fails the one-off tests.
+- **The two-for-one split of 2015-06-11** is the `splits` record, from the Q1 2015 release ("expected to begin trading on a split basis June 11").
+  From that date every per-share figure published before it is halved and every share count doubled (`on_share_basis`, the UNP rule). A year that a
+  vintage carries from an older filing goes by that filing's date, so from the FY2015 10-K only 2006-2013 are halved. The P/E percentiles do not
+  move across the split: median 9.7x on 2015-06-05 ($100.92 on $8.78) and on 2015-06-12 ($51.03 on $4.39).
+- **The 8-K of 2015-07-30 is not a vintage.** It restates the selected data of 2010-2014 for the split and changes nothing else: its revenues are
+  the 10-K's and its EPS the halves, to the cent (asserted by the generator).
+- **Net buyback from the share counts, unchanged:** 2011's 714 million to 2016's 530 million on today's basis, +4.4% to about +7.5% a year in BASE as each
+  year's count arrives.
+- **Purchases stay in the growth rates, as reported,** with a note in each model: Galveston Bay (the year-ago quarter of Q1 2014 holds two months of
+  it), Hess's retail operations (closed 2014-09-30; in Q4 2014 to Q3 2015), MarkWest (merged into MPLX on 2015-12-04; in Q4 2015 to Q4 2016).
+  From Q1 2017 Speedway's gallons no longer hold 41 travel centers contributed to a joint venture, while the year-ago quarters do.
+- **Deals are text,** each from its first company filing: Hess agreed 2014-05-28 (8-K accepted 2014-05-27 16:57 ET) and closed 2014-10-06, MarkWest
+  agreed 2015-07-16 and closed 2015-12-11 (accepted 2015-12-10 16:55 ET). A closed deal stays until the next 10-K. The two amendments that raised
+  MarkWest's cash part add nothing, as the text quotes no price.
+- **No segment recast is a vintage.** The segment's name, Midstream, enters with the Q4 2015 release that announces it. The moves of the marine
+  business (Q1 2016) and of terminals and pipelines (Q1 2017) into Midstream change segment income only; no filing before the next 10-K restates a
+  year's revenue by segment. The segment lines of each 10-K are its own.
+- **Signals:** unchanged. From Q4 2015 the releases print pipeline volumes in one line. From Q1 2017 that line adds the private pipelines moved
+  to MPLX, in both quarters of the comparison (year-ago 2,818 against 2,181 first printed). Each year-ago quarter is as its own release shows it.
+- **The Q2 2017 10-Q** (2017-08-03) books $824M before tax against the release's $870M a week earlier (a larger litigation charge). The print keeps
+  its own release's figures, as PSX's Q1 2017 does (0 classes).
+- **Dividends:** $0.50 (Q2 2014 release), $0.32 (Q2 2015, the first after the split), $0.36 (Q2 2016), $0.40 (Q2 2017). Repurchase
+  authorizations: Q2 2014 and Q2 2015 releases, and the Q2 2017 10-Q, the first periodic report of the $3.0 billion approved on 2017-05-31.
+- **Release timing.** All sixteen came before the open, on a Wednesday or a Thursday, so each such week is dated the next trading day. The four
+  10-Ks came on Fridays during the session and count that day.
+- **Prices as traded** match the 10-Ks' tables of quarterly highs and lows in all twelve quarters of 2014-2016, but for one cent on Q2 2015's low.
+- **Durability: CYCLICAL, risk 2,** on the same sentence in each 10-K.
+- **Themes, each read on the 10-Ks.** CLOUD and STREAMING are out of scope. **ECOMMERCE is read as out of scope, a call:** its scope names physical
+  retail, which Speedway's stores are, but the 10-Ks name "supermarkets, club stores and mass merchants" as the new competitors and no online
+  retailer. **ENERGY_TRANSITION is on the watch list from 2015-12-18:** its scope names refining, and each 10-K says greenhouse gas measures could
+  "reduce the demand for the products we sell". Company-acknowledged, no market read, text only (the XOM, LYB and PSX rule).
+- **Adds nothing:** votes, directors, officers, by-laws, notes and credit facilities; the strategic actions of 2016-2017 (sales of assets to MPLX, the
+  Speedway review), which stay inside the group; MarkWest's pro forma figures. The tax law of December 2017 is in no MPC filing before 2018.
+- **Names:** "ROUX project" and "PFJ Southeast" join the anachronism list. The clone is blobless, so other tickers' models were not searched here.
+
+Controls and checks (before any outcome):
+- **Controls:** 171 of 171, each changing the first weekly date on or after its fact and none before. The 90 of 2011-2013 still pass.
+- **Leak scan:** 50,290 pairs, 13 hits, read and cleared: a year's revenue from its Q4 release before the 10-K repeats it. `forward_refs.py`: 1, the
+  July 2016 end of the 2014 repurchase authorization. `selftext.py`: 0 misses in 490 tokens.
+- **Read by eye:** a model of each vintage, of each deal's stages and of both sides of the split.
+- **`retro_tool run`:** passes on all 208 dates; 81 warnings, for the years 2015 and 2016 inside quoted plans and authorizations.
+- **Firewall:** 33 cutoffs pass, 0 refusals and 0 files changed in up to 328 models, no planted text: 2014-01-10, 2015-01-01, 06-11, 06-12, 08-04,
+  12-12, 12-18, 2018-01-01 and the day of each of the 25 sources. The block now also plants a later split.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 190, FAIR 18; tiers AVOID 191, WATCHLIST 17** (2016-02-04 to 2016-07-15). FAIR is one date in January 2014 and 17 between
+  February and July 2016. All eight robustness variants agree on 168 dates.
+- **The 2009 trough still sets the tails.** BEAR is 2008 to 2009's -63.1%/yr on every date, a BEAR price of $1 to $6, and XBULL the rebound's
+  +131.9%/yr. Ratio B counts over 90% of the price as downside, and is infinite whenever the price is above BULL.
+- **BASE follows oil prices.** Revenues fell 11-30% on the year from Q4 2014 to Q3 2016, so BASE was -3% to -23%/yr while 2015 was a strong
+  earnings year. In 2017 rising prices put BASE at +14% to +34%/yr on an anchor of $2.21, the weakest year since 2010.
+- **2017's multiples are of a poor year:** 22-30x on $2.21 from February, at or above the window's 90th percentile on 48 of 52 dates, and RICH
+  on all 52.
+
+Sensitivity (each call changed alone, the 208 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| 2006-2009 left out of the EPS history, and BASE on refinery throughput growth | 122 (cheaper) | 160 |
+| 2006-2009 left out of the EPS history | 116 (cheaper) | 160 |
+| the years before 2011 left out | 40 (35 cheaper, 5 richer) | 46 |
+| 2014-2016 without the items the releases name (own estimate, no filing gives it) | 21 (cheaper) | 16 |
+| BASE on refinery throughput growth instead of revenue growth | 10 (cheaper) | 10 |
+| 2009 alone left out | 6 (cheaper) | 7 |
+| GAAP EPS in every year | 1 | 3 |
+| no net buyback in BASE | 1 | 0 |
+| revenue growth held through the Hess year, or the MarkWest year; Q2 2017 as the 10-Q prints it; the when-issued days | 0 each | 0 each |
+| every signal at its BEAR value | 18 (richer) | 0 |
+| every signal at its XBULL value | 7 (cheaper) | 0 |
+
+Judgement calls that could carry hindsight, beside the 2011-2013 list, which stands:
+- the combined years 2006-2009 kept in the EPS history (116 classes: still the call that matters most);
+- GAAP from 2014, once the company stopped publishing an adjusted figure, with the inventory charge and its reversal inside 2015 and 2016 (21 classes);
+- revenue growth as BASE for a refiner (10 classes);
+- the Q2 2017 release kept over its 10-Q (0), and the purchases left in the growth rates (0);
+- ECOMMERCE read as out of scope, and ENERGY_TRANSITION on the watch list and not re-filed (text only);
+- which plans are "shown only", and the slides read for guided numbers only (text only).
+
+**Ready to extend.** The builder refuses dates after 2017-12-31, any split without its record, a distribution, an excluded year without its encoding,
+and a new theme (EV and CRYPTO go live in 2020). A 2018-2021 batch starts with the Q4 2017 release and the FY2017 10-K, appended by its own
+generator that asserts this sheet. The Q4 2017 release is the first that can carry the tax law of December 2017: put 2017 through both one-off
+tests. Read the new revenue standard's effect on excise taxes, any segment recast and any merger on their own filings. With the FY2017 year the
+ten-year window starts at 2008, and with FY2018's the 2008-2009 fall that sets BEAR leaves it.
 
 The hindsight results are in `staging/retrospective/MPC/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
