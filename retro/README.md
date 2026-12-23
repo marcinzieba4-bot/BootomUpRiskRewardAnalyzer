@@ -91391,7 +91391,7 @@ Controls and checks (before any outcome):
   by eye; two quotations were lengthened or cut for sense after that.
 - **Firewall:** 0 files changed and no planted text at all 30 cutoffs (2018-01-01, every source date from 2018-02-01 to 2021-10-21, the theme dates 2020-01-01, 2020-08-31, 2020-10-21 and 2020-12-21, and 2022-01-01: 522 to 731 dates each);
   the price caches are unchanged after the runs. The plant gains a later vintage's words on investors, vehicles, outlets and cloud.
-- **Regression:** the 522 models of 2008-2017 rebuild byte for byte. No shared code changed but VLO's firewall entries.
+- **Regression:** the 522 models of 2008-2017 rebuild byte for byte. After scoring, all 731 models rebuilt byte for byte again. No shared code changed but VLO's firewall entries.
 
 Seen in the build (method behaviour, not tuned): **172 RICH, 30 CHEAP and 7 FAIR; 104 AVOID, 56 WATCHLIST, 33 BUY and 16 ACCUMULATE; 157 dates keep one class in all eight robustness variants.**
 
