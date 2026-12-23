@@ -1,0 +1,256 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "COST",
+ "company": "Costco Wholesale Corporation",
+ "as_of": "2008-06-13",
+ "price_date": "2008-06-13",
+ "price": 70.32,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); membership-warehouse signals with Costco's rule-T thresholds; fiscal years ending on the Sunday nearest August 31",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "A membership warehouse operator (the FY2007 10-K: 'We operate membership warehouses based on the concept that offering our members very low prices on a limited selection of nationally branded and selected private-label products in a wide range of merchandise categories will produce high sales volumes and rapid inventory turnover'). 'Our industry is highly competitive, based on factors such as price, merchandise quality and selection, warehouse location and member service'; next to other membership warehouse operators 'such as Wal-Mart’s Sam’s Club and BJ’s Wholesale Club, we compete with a wide range of national and regional retailers and wholesalers', 'including supermarkets, supercenters, general merchandise chains, specialty chains, gasoline stations, as well as electronic commerce businesses'. Its risk factors: 'Higher interest rates, energy costs, inflation, levels of unemployment, healthcare costs, fluctuations of certain commodity prices, consumer debt levels, and other economic factors could adversely affect demand for our products and services'; no disruption theme in taxonomy_eras.json is live for a warehouse retailer on this date (OFFSHORE, the one theme live, is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty and the electronic commerce competitors its 10-K names stay in these words",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "A membership warehouse operator (the FY2007 10-K: 'We operate membership warehouses based on the concept that offering our members very low prices on a limited selection of nationally branded and selected private-label products in a wide range of merchandise categories will produce high sales volumes and rapid inventory turnover'). 'Our industry is highly competitive, based on factors such as price, merchandise quality and selection, warehouse location and member service'; next to other membership warehouse operators 'such as Wal-Mart’s Sam’s Club and BJ’s Wholesale Club, we compete with a wide range of national and regional retailers and wholesalers', 'including supermarkets, supercenters, general merchandise chains, specialty chains, gasoline stations, as well as electronic commerce businesses'. Its risk factors: 'Higher interest rates, energy costs, inflation, levels of unemployment, healthcare costs, fluctuations of certain commodity prices, consumer debt levels, and other economic factors could adversely affect demand for our products and services'; no disruption theme in taxonomy_eras.json is live for a warehouse retailer on this date (OFFSHORE, the one theme live, is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty and the electronic commerce competitors its 10-K names stay in these words. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.03x; +41% to EPP floor; model-vs-market gap -0.32; conservative 2yr +6%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 1.03,
+  "ratio_b_fmt": "1.03x",
+  "epp": 49.97,
+  "epp_gap_pct": 40.7,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.7,
+  "sca": 0.056,
+  "adj_composite": 2.656,
+  "market_composite": 2.98,
+  "adj_gap": -0.32,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 5.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.4,
+    "pe": 19.8,
+    "price": 48,
+    "desc": "EPS -4.4%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.28,
+    "pe": 23.7,
+    "price": 78,
+    "desc": "EPS +11.7%/yr (Q3 sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.28,
+    "pe": 28.0,
+    "price": 92,
+    "desc": "EPS +11.7%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.52,
+    "pe": 32.7,
+    "price": 115,
+    "desc": "EPS +15.6%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.03,
+   "epp_gap_pct": 40.7,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 5.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.53,
+   "epp_gap_pct": 40.7,
+   "adj_gap": 0.48,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 5.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.3,
+   "epp_gap_pct": 40.7,
+   "adj_gap": -1.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.86,
+   "epp_gap_pct": 40.7,
+   "adj_gap": -0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 5.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.3,
+   "epp_gap_pct": 40.7,
+   "adj_gap": -0.48,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 5.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.03,
+   "epp_gap_pct": 40.7,
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 5.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.03,
+   "epp_gap_pct": 21.5,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 5.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.03,
+   "epp_gap_pct": 40.7,
+   "adj_gap": 0.18,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 5.5,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "COST (retrospective, 2008-06-13) ◎ ACCUMULATE — Ratio B 1.03x (31.7% downside to Bear $48 / +30.8% upside to Bull $92) | Adj composite 2.66 vs market 2.98: gap -0.32 [MODESTLY OVERVALUED] | +41% above the EPP floor $50 (19x FY08E $2.63) | Conservative 2-yr case: +5.5% total (+2.7%/yr) | At 26.7x FY08E the 15% hurdle price $93 sits above the BULL case; comparable sales +8.0% in Q3 FY08, forward sales +11.6% (no FY08 net sales guide in numbers, Q3 FY08 net sales); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "CO1",
+   "published": "2001-11-16",
+   "title": "Costco FY2001 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000091205701540243/0000912057-01-540243-index.htm",
+   "supports": "fiscal 1999 net income without the two charges ($1.18 per diluted share)",
+   "filed": "accepted 2001-11-16 (EDGAR gives the date only; treated as before the open)"
+  },
+  {
+   "id": "CO2",
+   "published": "2005-11-11",
+   "title": "Costco FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312505223245/0001193125-05-223245-index.htm",
+   "supports": "ten-year selected data, fiscal 1996-2005: net sales, membership fees, merchandise costs, operating income, diluted EPS and shares",
+   "filed": "accepted 2005-11-10 17:04 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO3",
+   "published": "2006-11-20",
+   "title": "Costco FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312506238399/0001193125-06-238399-index.htm",
+   "supports": "five-year selected data, fiscal 2002-2006; fiscal 2005 EPS without its non-recurring items ($2.04)",
+   "filed": "accepted 2006-11-17 16:59 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO7",
+   "published": "2007-10-10",
+   "title": "Costco Q4 FY2007 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312507215721/0001193125-07-215721-index.htm",
+   "supports": "Q4 FY07 and fiscal 2007 results; fiscal 2007 EPS without its non-recurring items ($2.63)",
+   "filed": "accepted 2007-10-10 06:15 ET (before the open)"
+  },
+  {
+   "id": "CO8",
+   "published": "2007-10-25",
+   "title": "Costco FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312507225805/0001193125-07-225805-index.htm",
+   "supports": "five-year selected data, fiscal 2003-2007; the unusual items of fiscal 2007; segments, balance sheet, cash flow, business and risk text",
+   "filed": "accepted 2007-10-25 15:39 ET (during market hours)"
+  },
+  {
+   "id": "CO9",
+   "published": "2007-12-13",
+   "title": "Costco Q1 FY2008 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312507264245/0001193125-07-264245-index.htm",
+   "supports": "Q1 FY08 results",
+   "filed": "accepted 2007-12-13 06:07 ET (before the open)"
+  },
+  {
+   "id": "CO10",
+   "published": "2008-03-05",
+   "title": "Costco Q2 FY2008 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312508046951/0001193125-08-046951-index.htm",
+   "supports": "Q2 FY08 results",
+   "filed": "accepted 2008-03-05 06:06 ET (before the open)"
+  },
+  {
+   "id": "CO4",
+   "published": "2007-03-30",
+   "title": "Costco Q2 FY2007 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312507070474/0001193125-07-070474-index.htm",
+   "supports": "the unusual items of the second quarter of fiscal 2007, line by line",
+   "filed": "accepted 2007-03-30 15:53 ET (during market hours)"
+  },
+  {
+   "id": "CO12",
+   "published": "2008-05-29",
+   "title": "Costco Q3 FY2008 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312508124049/0001193125-08-124049-index.htm",
+   "supports": "Q3 FY08 results",
+   "filed": "accepted 2008-05-29 06:08 ET (before the open)"
+  },
+  {
+   "id": "CO5",
+   "published": "2007-06-18",
+   "title": "Costco Q3 FY2007 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312507136818/0001193125-07-136818-index.htm",
+   "supports": "the unusual items of the third quarter of fiscal 2007, line by line",
+   "filed": "accepted 2007-06-15 16:50 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO11",
+   "published": "2008-04-30",
+   "title": "Costco 8-K, dividend of April 29, 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000119312508095934/0001193125-08-095934-index.htm",
+   "supports": "the quarterly dividend raised to $.16",
+   "filed": "accepted 2008-04-29 21:33 ET (after the close), so dated the next trading day"
+  },
+  {
+   "id": "CO0",
+   "published": "2008-06-13",
+   "title": "Yahoo Finance daily prices, COST and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/COST/history",
+   "supports": "close $70.32 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
