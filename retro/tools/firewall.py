@@ -1121,7 +1121,8 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      cash_b=99.0, next_print="PLANTED", cash_return_text="PLANTED", period_end="PLANTED", segments=[["PLANTED", 0.01, -99.0]],
                      op_margin_note="PLANTED", growth_note="PLANTED", growth_quote="PLANTED", rows=["PLANTED"], quotes=["PLANTED"],
                      raw=dict(rev_m=2, rev_prior_m=99, sales_m=1, sales_prior_m=98, card_m=1, card_prior_m=1, cogs_m=1, cogs_prior_m=1,
-                              ebit_m=-9, ebit_prior_m=98, inv_m=99, inv_prior_m=1, diluted_shares_m=1.0, company_growth_pct=-60.0)),
+                              ebit_m=-9, ebit_prior_m=98, inv_m=99, inv_prior_m=1, diluted_shares_m=1.0, company_growth_pct=-60.0),
+                     gross_margin_on="PLANTED"),              # the base of the gross margin (TGT 2022-2026)
          # </TGT plant>
          # <MO plant>
          "MO": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="before the open", basis="altria", sales_b=0.002,
@@ -1427,7 +1428,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # </KHC guide plant>
                # <TGT guide plant>
                "TGT": dict(eps_guide_note="PLANTED", rev_guide_note="PLANTED", fy_words="PLANTED", rev_words="PLANTED", quotes=["PLANTED"],
-                           withdrawn=["eps_guide", "rev_guide"], withdrawn_quote="PLANTED"),    # a later withdrawal (TGT 2018-2021)
+                           withdrawn=["eps_guide", "rev_guide"], withdrawn_quote="PLANTED",     # a later withdrawal (TGT 2018-2021)
+                           op_margin_guide_pct=[-9.0, -9.0], fy_margin_guide_base=50.0, fy_margin_guide_note="PLANTED", margin_note="PLANTED"),    # (TGT 2022-2026)
                # </TGT guide plant>
                # <MO guide plant>
                "MO": dict(basis="altria", measure="reported", eps_quote="PLANTED", note="PLANTED"),

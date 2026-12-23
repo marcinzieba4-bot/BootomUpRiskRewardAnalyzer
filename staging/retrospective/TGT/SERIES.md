@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $223.31 | Target Corporation Q3 FY21 results | 2.35 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -34.3% | -39.2pp | -37.1% | ✓ |
 | 2021-12-23 | $221.01 | Target Corporation Q3 FY21 results | 2.35 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -32.8% | -36.2pp | -36.5% | ✓ |
 | 2021-12-31 | $231.44 | Target Corporation Q3 FY21 results | 2.35 | -1.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -34.9% | -37.7pp | -39.4% | ✓ |
+| 2022-01-07 | $230.78 | Target Corporation Q3 FY21 results | 2.35 | -1.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -35.4% | -38.6pp | -39.3% | ✓ |
+| 2022-01-14 | $221.40 | Target Corporation Q3 FY21 results | 2.35 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -32.6% | -38.0pp | -36.9% | ✓ |
+| 2022-01-21 | $217.25 | Target Corporation Q3 FY21 results | 2.35 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -32.6% | -45.7pp | -35.8% | ✓ |
+| 2022-01-28 | $217.67 | Target Corporation Q3 FY21 results | 2.35 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -30.7% | -43.9pp | -36.2% | ✓ |
+| 2022-02-04 | $214.04 | Target Corporation Q3 FY21 results | 2.35 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -28.1% | -41.2pp | -35.4% | ✓ |
+| 2022-02-11 | $211.56 | Target Corporation Q3 FY21 results | 2.35 | -1.12 | 49.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -26.8% | -43.5pp | -34.9% | ✓ |
+| 2022-02-18 | $204.39 | Target Corporation Q3 FY21 results | 2.35 | -1.03 | 11.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.2% | -41.2pp | -32.9% | ✓ |
+| 2022-02-25 | $199.22 | Target Corporation Q3 FY21 results | 2.35 | -0.97 | 7.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -19.7% | -38.7pp | -31.3% | ✓ |
+| 2022-03-02 | $224.90 | Target Corporation Q4 FY21 results | 2.20 | -0.45 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -27.2% | -47.2pp | -39.2% | ✗ |
+| 2022-03-11 | $206.97 | Target Corporation Q4 FY21 results | 2.20 | -0.04 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -14.7% | -39.5pp | -33.9% | ✗ |
+| 2022-03-18 | $226.05 | Target Corporation Q4 FY21 results | 2.20 | -0.46 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -22.1% | -40.4pp | -39.4% | ✗ |
+| 2022-03-25 | $218.61 | Target Corporation Q4 FY21 results | 2.20 | -0.28 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -17.1% | -34.9pp | -37.2% | ✗ |
+| 2022-04-01 | $210.54 | Target Corporation Q4 FY21 results | 2.20 | -0.10 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -11.5% | -29.7pp | -34.7% | ✗ |
+| 2022-04-08 | $233.34 | Target Corporation Q4 FY21 results | 2.20 | -0.67 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -23.6% | -42.5pp | -41.0% | ✓ |
+| 2022-04-14 | $237.20 | Target Corporation Q4 FY21 results | 2.20 | -0.71 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -26.4% | -46.1pp | -42.0% | ✓ |
+| 2022-04-22 | $241.68 | Target Corporation Q4 FY21 results | 2.20 | -0.75 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -27.3% | -47.7pp | -43.0% | ✓ |
+| 2022-04-29 | $228.65 | Target Corporation Q4 FY21 results | 2.20 | -0.60 | 1.73x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -24.7% | -51.7pp | -39.7% | ✓ |
+| 2022-05-06 | $225.21 | Target Corporation Q4 FY21 results | 2.20 | -0.44 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -25.9% | -54.7pp | -38.7% | ✗ |
+| 2022-05-13 | $219.73 | Target Corporation Q4 FY21 results | 2.20 | -0.30 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -22.9% | -55.8pp | -37.2% | ✗ |
+| 2022-05-19 | $153.43 | Target Corporation Q1 FY22 results | 1.35 | -0.76 | 0.16x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +10.1% | -29.3pp | -10.0% | ✓ |
+| 2022-05-27 | $167.14 | Target Corporation Q1 FY22 results | 1.35 | -0.86 | 0.30x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.9% | -38.6pp | -17.4% | ✓ |
+| 2022-06-03 | $161.04 | Target Corporation Q1 FY22 results | 1.35 | -0.61 | 0.23x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +0.4% | -31.3pp | -14.0% | ✓ |
+| 2022-06-10 | $149.67 | Target Corporation Q1 FY22 results | 1.35 | -0.53 | 0.13x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +5.1% | -35.7pp | -7.3% | ✓ |
+| 2022-06-17 | $139.30 | Target Corporation Q1 FY22 results | 1.35 | -0.45 | 0.04x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +10.3% | -42.4pp | -0.2% | ✗ |
+| 2022-06-24 | $150.42 | Target Corporation Q1 FY22 results | 1.35 | -0.54 | 0.13x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +5.3% | -37.2pp | -7.4% | ✓ |
+| 2022-07-01 | $142.38 | Target Corporation Q1 FY22 results | 1.35 | -0.48 | 0.07x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +8.5% | -38.1pp | -2.0% | ✗ |
+| 2022-07-08 | $147.99 | Target Corporation Q1 FY22 results | 1.35 | -0.52 | 0.11x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +6.4% | -39.9pp | -5.6% | ✓ |
+| 2022-07-15 | $146.67 | Target Corporation Q1 FY22 results | 1.35 | -0.51 | 0.11x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +9.1% | -40.2pp | -4.5% | ✓ |
+| 2022-07-22 | $157.74 | Target Corporation Q1 FY22 results | 1.35 | -0.59 | 0.21x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +1.3% | -42.5pp | -10.9% | ✓ |
+| 2022-07-29 | $163.38 | Target Corporation Q1 FY22 results | 1.35 | -0.83 | 0.26x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.8% | -40.3pp | -13.8% | ✓ |
+| 2022-08-05 | $166.13 | Target Corporation Q1 FY22 results | 1.35 | -0.85 | 0.29x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.2% | -42.5pp | -15.1% | ✓ |
+| 2022-08-12 | $172.48 | Target Corporation Q1 FY22 results | 1.35 | -0.90 | 0.37x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.7% | -44.7pp | -18.2% | ✓ |
+| 2022-08-18 | $173.05 | Target Corporation Q2 FY22 results | 1.35 | -0.92 | 0.38x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.3% | -45.0pp | -18.4% | ✓ |
+| 2022-08-26 | $160.62 | Target Corporation Q2 FY22 results | 1.35 | -0.63 | 0.24x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.4% | -37.3pp | -11.7% | ✓ |
+| 2022-09-02 | $164.60 | Target Corporation Q2 FY22 results | 1.35 | -0.85 | 0.28x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.3% | -48.5pp | -13.5% | ✓ |
+| 2022-09-09 | $173.65 | Target Corporation Q2 FY22 results | 1.35 | -0.92 | 0.38x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.2% | -45.9pp | -17.7% | ✓ |
+| 2022-09-16 | $164.09 | Target Corporation Q2 FY22 results | 1.35 | -0.85 | 0.27x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.5% | -50.5pp | -12.6% | ✓ |
+| 2022-09-23 | $152.61 | Target Corporation Q2 FY22 results | 1.35 | -0.57 | 0.17x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +7.5% | -51.0pp | -5.5% | ✓ |
+| 2022-09-30 | $148.39 | Target Corporation Q2 FY22 results | 1.35 | -0.54 | 0.13x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +10.9% | -53.5pp | -2.2% | ✓ |
+| 2022-10-07 | $152.34 | Target Corporation Q2 FY22 results | 1.35 | -0.57 | 0.16x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +3.6% | -56.7pp | -4.2% | ✓ |
+| 2022-10-14 | $145.69 | Target Corporation Q2 FY22 results | 1.35 | -0.52 | 0.11x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +14.4% | -52.7pp | +0.8% | ✓ |
+| 2022-10-21 | $159.19 | Target Corporation Q2 FY22 results | 1.35 | -0.62 | 0.23x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +0.3% | -59.2pp | -7.1% | ✓ |
+| 2022-10-28 | $167.52 | Target Corporation Q2 FY22 results | 1.35 | -0.88 | 0.32x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.6% | -58.4pp | -11.3% | ✓ |
+| 2022-11-04 | $159.63 | Target Corporation Q2 FY22 results | 1.35 | -0.62 | 0.23x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.6% | -55.5pp | -6.4% | ✓ |
+| 2022-11-11 | $173.32 | Target Corporation Q2 FY22 results | 1.35 | -0.92 | 0.39x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.5% | -60.1pp | -13.3% | ✓ |
+| 2022-11-17 | $162.01 | Target Corporation Q3 FY22 results | 1.35 | -0.64 | 0.26x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -1.4% | -53.4pp | -6.9% | ✓ |
+| 2022-11-25 | $163.38 | Target Corporation Q3 FY22 results | 1.35 | -0.85 | 0.27x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.7% | -66.6pp | -7.7% | ✓ |
+| 2022-12-02 | $164.16 | Target Corporation Q3 FY22 results | 1.35 | -0.85 | 0.28x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.0% | -66.7pp | -8.1% | ✓ |
+| 2022-12-09 | $152.28 | Target Corporation Q3 FY22 results | 1.35 | -0.57 | 0.16x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -5.4% | -62.6pp | -1.0% | ✓ |
+| 2022-12-16 | $146.45 | Target Corporation Q3 FY22 results | 1.35 | -0.52 | 0.12x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -3.6% | -64.9pp | +2.9% | ✓ |
+| 2022-12-23 | $143.15 | Target Corporation Q3 FY22 results | 1.35 | -0.50 | 0.09x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -1.7% | -60.6pp | +5.2% | ✓ |
+| 2022-12-30 | $149.04 | Target Corporation Q3 FY22 results | 1.35 | -0.54 | 0.14x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -3.5% | -60.9pp | +0.9% | ✓ |
+| 2023-01-06 | $160.15 | Target Corporation Q3 FY22 results | 1.35 | -0.82 | 0.25x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.5% | -64.5pp | -6.1% | ✓ |
+| 2023-01-13 | $164.60 | Target Corporation Q3 FY22 results | 1.35 | -0.85 | 0.29x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.3% | -59.7pp | -8.6% | ✓ |
+| 2023-01-20 | $162.21 | Target Corporation Q3 FY22 results | 1.35 | -0.84 | 0.27x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.2% | -66.6pp | -7.3% | ✓ |
+| 2023-01-27 | $168.51 | Target Corporation Q3 FY22 results | 1.35 | -0.88 | 0.34x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.2% | -61.3pp | -10.8% | ✓ |
+| 2023-02-03 | $176.76 | Target Corporation Q3 FY22 results | 1.35 | -0.96 | 0.44x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.1% | -67.4pp | -15.0% | ✓ |
+| 2023-02-10 | $170.02 | Target Corporation Q3 FY22 results | 1.35 | -0.89 | 0.36x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.6% | -69.2pp | -11.8% | ✓ |
+| 2023-02-17 | $173.22 | Target Corporation Q3 FY22 results | 1.35 | -0.93 | 0.40x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.1% | -74.1pp | -13.6% | ✓ |
+| 2023-02-24 | $166.96 | Target Corporation Q3 FY22 results | 1.35 | -0.87 | 0.32x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.4% | -73.5pp | -10.6% | ✓ |
+| 2023-03-01 | $162.40 | Target Corporation Q4 FY22 results | 1.45 | -1.79 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.1% | -72.0pp | -8.4% | ✓ |
+| 2023-03-10 | $158.18 | Target Corporation Q4 FY22 results | 1.45 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.4% | -71.2pp | -6.7% | ✓ |
+| 2023-03-17 | $159.36 | Target Corporation Q4 FY22 results | 1.45 | -1.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -28.1% | -76.7pp | -8.1% | ✓ |
+| 2023-03-24 | $156.22 | Target Corporation Q4 FY22 results | 1.45 | -1.73 | 174.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -25.0% | -73.6pp | -7.1% | ✓ |
+| 2023-03-31 | $165.63 | Target Corporation Q4 FY22 results | 1.45 | -1.81 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -32.1% | -71.2pp | -13.0% | ✓ |
+| 2023-04-06 | $165.58 | Target Corporation Q4 FY22 results | 1.45 | -1.81 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -36.9% | -63.7pp | -13.9% | ✓ |
+| 2023-04-14 | $161.00 | Target Corporation Q4 FY22 results | 1.45 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -35.7% | -69.8pp | -12.5% | ✓ |
+| 2023-04-21 | $162.18 | Target Corporation Q4 FY22 results | 1.45 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -36.7% | -64.8pp | -13.9% | ✓ |
+| 2023-04-28 | $157.75 | Target Corporation Q4 FY22 results | 1.45 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -33.3% | -69.1pp | -12.4% | ✓ |
+| 2023-05-05 | $156.30 | Target Corporation Q4 FY22 results | 1.45 | -1.73 | 80.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -34.2% | -74.1pp | -12.4% | ✓ |
+| 2023-05-12 | $157.99 | Target Corporation Q4 FY22 results | 1.45 | -1.74 | 13799.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -30.4% | -75.4pp | -14.2% | ✓ |
+| 2023-05-18 | $154.18 | Target Corporation Q1 FY23 results | 2.15 | -1.04 | 73.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -30.3% | -75.4pp | -12.8% | ✓ |
+| 2023-05-26 | $138.93 | Target Corporation Q1 FY23 results | 2.15 | -0.73 | 6.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -25.7% | -66.9pp | -4.0% | ✓ |
+| 2023-06-02 | $133.22 | Target Corporation Q1 FY23 results | 2.15 | -0.62 | 4.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.3% | -65.0pp | -0.6% | ✓ |
+| 2023-06-09 | $126.99 | Target Corporation Q1 FY23 results | 2.15 | -0.46 | 3.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -16.3% | -59.1pp | +3.4% | ✓ |
+| 2023-06-16 | $133.81 | Target Corporation Q1 FY23 results | 2.15 | -0.63 | 5.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.6% | -60.5pp | -2.5% | ✓ |
+| 2023-06-23 | $131.83 | Target Corporation Q1 FY23 results | 2.15 | -0.59 | 4.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.0% | -61.8pp | -1.7% | ✓ |
+| 2023-06-30 | $131.90 | Target Corporation Q1 FY23 results | 2.15 | -0.59 | 4.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.5% | -61.0pp | -2.5% | ✓ |
+| 2023-07-07 | $130.05 | Target Corporation Q1 FY23 results | 2.15 | -0.55 | 4.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -15.0% | -59.8pp | -1.6% | ✓ |
+| 2023-07-14 | $130.92 | Target Corporation Q1 FY23 results | 2.15 | -0.56 | 4.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.1% | -55.3pp | -3.0% | ✓ |
+| 2023-07-21 | $134.08 | Target Corporation Q1 FY23 results | 2.15 | -0.64 | 5.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.5% | -59.7pp | -6.0% | ✓ |
+| 2023-07-28 | $135.00 | Target Corporation Q1 FY23 results | 2.15 | -0.65 | 5.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.6% | -57.1pp | -7.3% | ✓ |
+| 2023-08-04 | $132.53 | Target Corporation Q1 FY23 results | 2.15 | -0.61 | 4.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.0% | -62.4pp | -6.2% | ✓ |
+| 2023-08-11 | $131.05 | Target Corporation Q1 FY23 results | 2.15 | -0.58 | 4.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.9% | -59.7pp | -5.6% | ✓ |
+| 2023-08-17 | $130.11 | Target Corporation Q2 FY23 results | 2.65 | -0.31 | 9.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -14.0% | -64.7pp | -5.4% | ✓ |
+| 2023-08-25 | $121.79 | Target Corporation Q2 FY23 results | 2.65 | -0.14 | 5.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -12.9% | -62.1pp | +0.1% | ✓ |
+| 2023-09-01 | $125.52 | Target Corporation Q2 FY23 results | 2.65 | -0.22 | 6.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -16.4% | -62.5pp | -3.7% | ✓ |
+| 2023-09-08 | $123.69 | Target Corporation Q2 FY23 results | 2.65 | -0.19 | 5.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -18.8% | -67.6pp | -3.1% | ✓ |
+| 2023-09-15 | $123.05 | Target Corporation Q2 FY23 results | 2.65 | -0.17 | 5.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -20.8% | -72.6pp | -3.6% | ✓ |
+| 2023-09-22 | $112.60 | Target Corporation Q2 FY23 results | 2.65 | +0.10 | 3.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -15.2% | -73.4pp | +4.2% | ✓ |
+| 2023-09-29 | $110.57 | Target Corporation Q2 FY23 results | 2.65 | +0.16 | 2.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -11.6% | -70.2pp | +4.9% | ✓ |
+| 2023-10-06 | $105.01 | Target Corporation Q2 FY23 results | 2.65 | +0.30 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -6.8% | -66.5pp | +9.2% | ✓ |
+| 2023-10-13 | $111.98 | Target Corporation Q2 FY23 results | 2.65 | +0.11 | 3.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -14.0% | -71.0pp | +1.3% | ✓ |
+| 2023-10-20 | $108.83 | Target Corporation Q2 FY23 results | 2.65 | +0.20 | 2.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -7.7% | -70.5pp | +3.0% | ✓ |
+| 2023-10-27 | $107.23 | Target Corporation Q2 FY23 results | 2.65 | +0.24 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.5% | -70.8pp | +3.5% | ✓ |
+| 2023-11-03 | $112.85 | Target Corporation Q2 FY23 results | 2.65 | +0.09 | 3.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -11.1% | -71.5pp | -2.7% | ✓ |
+| 2023-11-10 | $108.33 | Target Corporation Q2 FY23 results | 2.65 | +0.21 | 2.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -8.0% | -65.9pp | +0.3% | ✓ |
+| 2023-11-16 | $129.94 | Target Corporation Q3 FY23 results | 2.50 | -0.45 | 9.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.9% | -76.3pp | -17.3% | ✓ |
+| 2023-11-24 | $131.46 | Target Corporation Q3 FY23 results | 2.50 | -0.48 | 10.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -28.9% | -78.9pp | -19.1% | ✓ |
+| 2023-12-01 | $134.78 | Target Corporation Q3 FY23 results | 2.50 | -0.53 | 16.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -25.6% | -76.8pp | -21.5% | ✓ |
+| 2023-12-08 | $135.19 | Target Corporation Q3 FY23 results | 2.50 | -0.54 | 17.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -24.5% | -76.2pp | -22.4% | ✓ |
+| 2023-12-15 | $138.37 | Target Corporation Q3 FY23 results | 2.50 | -0.67 | 33.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.0% | -70.7pp | -24.7% | ✓ |
+| 2023-12-22 | $140.20 | Target Corporation Q3 FY23 results | 2.50 | -0.68 | 43.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -25.7% | -73.3pp | -26.2% | ✓ |
+| 2023-12-29 | $142.42 | Target Corporation Q3 FY23 results | 2.50 | -0.70 | 214.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -24.8% | -72.6pp | -27.7% | ✓ |
+| 2024-01-05 | $140.75 | Target Corporation Q3 FY23 results | 2.50 | -0.69 | 54.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.1% | -71.1pp | -27.3% | ✓ |
+| 2024-01-12 | $140.91 | Target Corporation Q3 FY23 results | 2.50 | -0.69 | 58.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.3% | -67.2pp | -27.8% | ✓ |
+| 2024-01-19 | $138.14 | Target Corporation Q3 FY23 results | 2.50 | -0.66 | 24.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.0% | -59.3pp | -26.7% | ✓ |
+| 2024-01-26 | $142.53 | Target Corporation Q3 FY23 results | 2.50 | -0.70 | 264.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.8% | -65.8pp | -29.3% | ✓ |
+| 2024-02-02 | $145.49 | Target Corporation Q3 FY23 results | 2.50 | -0.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.6% | -62.1pp | -31.2% | ✓ |
+| 2024-02-09 | $146.53 | Target Corporation Q3 FY23 results | 2.50 | -0.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.0% | -56.4pp | -32.0% | ✓ |
+| 2024-02-16 | $149.61 | Target Corporation Q3 FY23 results | 2.50 | -0.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.9% | -55.2pp | -33.6% | ✓ |
+| 2024-02-23 | $151.48 | Target Corporation Q3 FY23 results | 2.50 | -0.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.2% | -56.4pp | -34.5% | ✓ |
+| 2024-03-01 | $155.29 | Target Corporation Q3 FY23 results | 2.50 | -0.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.9% | -57.5pp | -36.3% | ✓ |
+| 2024-03-06 | $173.54 | Target Corporation Q4 FY23 results | 2.65 | -0.51 | 16.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -25.2% | -59.9pp | -42.9% | ✓ |
+| 2024-03-15 | $164.22 | Target Corporation Q4 FY23 results | 2.65 | -0.42 | 6.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.1% | -55.5pp | -39.6% | ✓ |
+| 2024-03-22 | $168.63 | Target Corporation Q4 FY23 results | 2.65 | -0.46 | 7.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -27.5% | -54.7pp | -41.1% | ✓ |
+| 2024-03-28 | $177.21 | Target Corporation Q4 FY23 results | 2.65 | -0.54 | 14.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -27.3% | -51.3pp | -43.8% | ✓ |
+| 2024-04-05 | $171.77 | Target Corporation Q4 FY23 results | 2.65 | -0.49 | 9.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -24.6% | -53.9pp | -41.8% | ✓ |
+| 2024-04-12 | $166.12 | Target Corporation Q4 FY23 results | 2.65 | -0.43 | 6.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.2% | -57.1pp | -39.5% | ✓ |
+| 2024-04-19 | $168.30 | Target Corporation Q4 FY23 results | 2.65 | -0.45 | 7.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.7% | -65.0pp | -40.0% | ✓ |
+| 2024-04-26 | $164.74 | Target Corporation Q4 FY23 results | 2.65 | -0.42 | 6.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.1% | -59.4pp | -38.2% | ✓ |
+| 2024-05-03 | $158.04 | Target Corporation Q4 FY23 results | 2.65 | -0.31 | 4.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.7% | -56.5pp | -35.2% | ✓ |
+| 2024-05-10 | $163.13 | Target Corporation Q4 FY23 results | 2.65 | -0.39 | 5.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.7% | -62.1pp | -36.8% | ✓ |
+| 2024-05-17 | $160.13 | Target Corporation Q4 FY23 results | 2.65 | -0.34 | 4.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.5% | -60.8pp | -35.4% | ✓ |
+| 2024-05-23 | $144.41 | Target Corporation Q1 FY24 results | 2.20 | -0.45 | 2.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -6.8% | -51.3pp | -27.9% | ✓ |
+| 2024-05-31 | $156.16 | Target Corporation Q1 FY24 results | 2.20 | -0.81 | 4.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.8% | -59.0pp | -33.0% | ✓ |
+| 2024-06-07 | $146.00 | Target Corporation Q1 FY24 results | 2.20 | -0.49 | 2.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -9.9% | -50.7pp | -28.0% | ✓ |
+| 2024-06-14 | $141.16 | Target Corporation Q1 FY24 results | 2.20 | -0.38 | 2.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +2.2% | -37.1pp | -25.1% | ✓ |
+| 2024-06-21 | $146.13 | Target Corporation Q1 FY24 results | 2.20 | -0.49 | 2.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.3% | -44.2pp | -27.2% | ✓ |
+| 2024-06-28 | $148.04 | Target Corporation Q1 FY24 results | 2.20 | -0.54 | 3.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +0.9% | -35.7pp | -27.6% | ✓ |
+| 2024-07-05 | $145.65 | Target Corporation Q1 FY24 results | 2.20 | -0.48 | 2.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.4% | -41.3pp | -26.1% | ✓ |
+| 2024-07-12 | $152.85 | Target Corporation Q1 FY24 results | 2.20 | -0.64 | 3.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.7% | -43.1pp | -29.2% | ✓ |
+| 2024-07-19 | $149.73 | Target Corporation Q1 FY24 results | 2.20 | -0.58 | 3.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.7% | -38.8pp | -27.3% | ✓ |
+| 2024-07-26 | $149.00 | Target Corporation Q1 FY24 results | 2.20 | -0.56 | 3.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -2.1% | -40.6pp | -26.5% | ✓ |
+| 2024-08-02 | $139.17 | Target Corporation Q1 FY24 results | 2.20 | -0.33 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +10.3% | -32.6pp | -20.7% | ✓ |
+| 2024-08-09 | $135.50 | Target Corporation Q1 FY24 results | 2.20 | -0.25 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.2% | -30.7pp | -17.9% | ✓ |
+| 2024-08-16 | $144.04 | Target Corporation Q1 FY24 results | 2.20 | -0.43 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.3% | -28.4pp | -22.1% | ✓ |
+| 2024-08-22 | $156.82 | Target Corporation Q2 FY24 results | 2.70 | -0.03 | 3.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.3% | -29.0pp | -27.7% | ✓ |
+| 2024-08-30 | $153.62 | Target Corporation Q2 FY24 results | 2.70 | +0.05 | 3.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.1% | -27.0pp | -25.4% | ✓ |
+| 2024-09-06 | $151.28 | Target Corporation Q2 FY24 results | 2.70 | +0.12 | 3.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.7% | -30.6pp | -23.3% | ✓ |
+| 2024-09-13 | $151.36 | Target Corporation Q2 FY24 results | 2.70 | +0.12 | 3.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +9.0% | -29.7pp | -22.6% | ✓ |
+| 2024-09-20 | $154.75 | Target Corporation Q2 FY24 results | 2.70 | +0.03 | 3.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.1% | -28.6pp | -23.4% | ✓ |
+| 2024-09-27 | $155.18 | Target Corporation Q2 FY24 results | 2.70 | +0.01 | 3.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.3% | -30.3pp | -22.7% | ✓ |
+| 2024-10-04 | $152.88 | Target Corporation Q2 FY24 results | 2.70 | +0.08 | 3.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.0% | -28.9pp | -20.7% | ✓ |
+| 2024-10-11 | $158.46 | Target Corporation Q2 FY24 results | 2.70 | -0.16 | 3.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +2.7% | -34.2pp | -22.6% | ✓ |
+| 2024-10-18 | $156.84 | Target Corporation Q2 FY24 results | 2.70 | -0.02 | 3.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.1% | -29.0pp | -21.0% | ✓ |
+| 2024-10-25 | $151.16 | Target Corporation Q2 FY24 results | 2.70 | +0.13 | 3.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.1% | -26.7pp | -17.3% | ✓ |
+| 2024-11-01 | $150.84 | Target Corporation Q2 FY24 results | 2.70 | +0.14 | 3.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.4% | -26.6pp | -16.3% | ✓ |
+| 2024-11-08 | $149.78 | Target Corporation Q2 FY24 results | 2.70 | +0.17 | 2.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +11.8% | -13.6pp | -14.8% | ✓ |
+| 2024-11-15 | $152.13 | Target Corporation Q2 FY24 results | 2.70 | +0.11 | 3.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.9% | -18.5pp | -15.2% | ✓ |
+| 2024-11-21 | $121.59 | Target Corporation Q3 FY24 results | 1.30 | -0.87 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +43.9% | +25.2pp | +7.3% | ✗ |
+| 2024-11-29 | $132.31 | Target Corporation Q3 FY24 results | 1.30 | -1.10 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.9% | +13.5pp | -0.3% | ✗ |
+| 2024-12-06 | $132.39 | Target Corporation Q3 FY24 results | 1.30 | -1.11 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.5% | +18.2pp | +0.9% | ✗ |
+| 2024-12-13 | $134.52 | Target Corporation Q3 FY24 results | 1.30 | -1.17 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.9% | +9.7pp | +0.4% | ✗ |
+| 2024-12-20 | $131.48 | Target Corporation Q3 FY24 results | 1.30 | -1.09 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.8% | +8.2pp | +3.7% | ✗ |
+| 2024-12-27 | $135.50 | Target Corporation Q3 FY24 results | 1.30 | -1.19 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.2% | - |
+| 2025-01-03 | $135.79 | Target Corporation Q3 FY24 results | 1.30 | -1.20 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.4% | - |
+| 2025-01-10 | $141.62 | Target Corporation Q3 FY24 results | 1.30 | -1.36 | 3.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -2.3% | - |
+| 2025-01-17 | $133.61 | Target Corporation Q3 FY24 results | 1.30 | -1.15 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +4.0% | - |
+| 2025-01-24 | $137.89 | Target Corporation Q3 FY24 results | 1.30 | -1.26 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.2% | - |
+| 2025-01-31 | $137.91 | Target Corporation Q3 FY24 results | 1.30 | -1.26 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.8% | - |
+| 2025-02-07 | $131.35 | Target Corporation Q3 FY24 results | 1.30 | -1.10 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +7.4% | - |
+| 2025-02-14 | $127.88 | Target Corporation Q3 FY24 results | 1.30 | -1.02 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.8% | - |
+| 2025-02-21 | $124.27 | Target Corporation Q3 FY24 results | 1.30 | -0.95 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +14.4% | - |
+| 2025-02-28 | $124.24 | Target Corporation Q3 FY24 results | 1.30 | -0.95 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +14.9% | - |
+| 2025-03-05 | $116.56 | Target Corporation Q4 FY24 results | 1.35 | -0.53 | 1.29x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +22.9% | - |
+| 2025-03-14 | $104.70 | Target Corporation Q4 FY24 results | 1.35 | -0.33 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +37.6% | - |
+| 2025-03-21 | $104.06 | Target Corporation Q4 FY24 results | 1.35 | -0.32 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +39.1% | - |
+| 2025-03-28 | $103.65 | Target Corporation Q4 FY24 results | 1.35 | -0.32 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +40.4% | - |
+| 2025-04-04 | $95.72 | Target Corporation Q4 FY24 results | 1.35 | -0.02 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +52.6% | - |
+| 2025-04-11 | $92.78 | Target Corporation Q4 FY24 results | 1.35 | +0.02 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +58.2% | - |
+| 2025-04-17 | $93.11 | Target Corporation Q4 FY24 results | 1.35 | +0.01 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +58.4% | - |
+| 2025-04-25 | $96.58 | Target Corporation Q4 FY24 results | 1.35 | -0.03 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +53.2% | - |
+| 2025-05-02 | $97.37 | Target Corporation Q4 FY24 results | 1.35 | -0.04 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +52.6% | - |
+| 2025-05-09 | $96.40 | Target Corporation Q4 FY24 results | 1.35 | -0.03 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +54.8% | - |
+| 2025-05-16 | $98.58 | Target Corporation Q4 FY24 results | 1.35 | -0.06 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +52.4% | - |
+| 2025-05-22 | $95.06 | Target Corporation Q1 FY25 results | 1.45 | -0.33 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +58.9% | - |
+| 2025-05-30 | $94.01 | Target Corporation Q1 FY25 results | 1.45 | -0.31 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +61.4% | - |
+| 2025-06-06 | $97.32 | Target Corporation Q1 FY25 results | 1.45 | -0.38 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +57.0% | - |
+| 2025-06-13 | $95.37 | Target Corporation Q1 FY25 results | 1.45 | -0.34 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +61.1% | - |
+| 2025-06-20 | $95.54 | Target Corporation Q1 FY25 results | 1.45 | -0.34 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +61.5% | - |
+| 2025-06-27 | $99.23 | Target Corporation Q1 FY25 results | 1.45 | -0.45 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +56.3% | - |
+| 2025-07-03 | $104.06 | Target Corporation Q1 FY25 results | 1.45 | -0.57 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +49.8% | - |
+| 2025-07-11 | $104.24 | Target Corporation Q1 FY25 results | 1.45 | -0.57 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +50.6% | - |
+| 2025-07-18 | $103.46 | Target Corporation Q1 FY25 results | 1.45 | -0.54 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +52.6% | - |
+| 2025-07-25 | $106.05 | Target Corporation Q1 FY25 results | 1.45 | -0.62 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +49.8% | - |
+| 2025-08-01 | $99.77 | Target Corporation Q1 FY25 results | 1.45 | -0.46 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +60.0% | - |
+| 2025-08-08 | $105.40 | Target Corporation Q1 FY25 results | 1.45 | -0.61 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +52.0% | - |
+| 2025-08-15 | $103.02 | Target Corporation Q1 FY25 results | 1.45 | -0.56 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +55.8% | - |
+| 2025-08-21 | $97.06 | Target Corporation Q2 FY25 results | 1.30 | -0.56 | 1.24x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +65.6% | - |
+| 2025-08-29 | $95.98 | Target Corporation Q2 FY25 results | 1.30 | -0.53 | 1.20x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +67.2% | - |
+| 2025-09-05 | $93.17 | Target Corporation Q2 FY25 results | 1.30 | -0.46 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +72.0% | - |
+| 2025-09-12 | $89.96 | Target Corporation Q2 FY25 results | 1.30 | -0.40 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +78.3% | - |
+| 2025-09-19 | $88.13 | Target Corporation Q2 FY25 results | 1.30 | -0.37 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +82.3% | - |
+| 2025-09-26 | $87.85 | Target Corporation Q2 FY25 results | 1.30 | -0.17 | 0.95x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +83.2% | - |
+| 2025-10-03 | $89.03 | Target Corporation Q2 FY25 results | 1.30 | -0.39 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +81.2% | - |
+| 2025-10-10 | $85.53 | Target Corporation Q2 FY25 results | 1.30 | -0.14 | 0.89x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +89.5% | - |
+| 2025-10-17 | $90.84 | Target Corporation Q2 FY25 results | 1.30 | -0.43 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +79.4% | - |
+| 2025-10-24 | $94.26 | Target Corporation Q2 FY25 results | 1.30 | -0.49 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +74.0% | - |
+| 2025-10-31 | $92.72 | Target Corporation Q2 FY25 results | 1.30 | -0.47 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +79.0% | - |
+| 2025-11-07 | $91.24 | Target Corporation Q2 FY25 results | 1.30 | -0.44 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +83.3% | - |
+| 2025-11-14 | $89.90 | Target Corporation Q2 FY25 results | 1.30 | -0.42 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +87.1% | - |
+| 2025-11-20 | $83.68 | Target Corporation Q3 FY25 results | 1.50 | -0.20 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +102.3% | - |
+| 2025-11-28 | $90.62 | Target Corporation Q3 FY25 results | 1.50 | -0.36 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +86.1% | - |
+| 2025-12-05 | $92.19 | Target Corporation Q3 FY25 results | 1.50 | -0.40 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +80.1% | - |
+| 2025-12-12 | $97.09 | Target Corporation Q3 FY25 results | 1.50 | -0.54 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +67.0% | - |
+| 2025-12-19 | $98.01 | Target Corporation Q3 FY25 results | 1.50 | -0.56 | 1.51x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +62.4% | - |
+| 2025-12-26 | $99.55 | Target Corporation Q3 FY25 results | 1.50 | -0.60 | 1.59x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-01-02 | $100.51 | Target Corporation Q3 FY25 results | 1.50 | -0.64 | 1.63x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-01-09 | $105.52 | Target Corporation Q3 FY25 results | 1.50 | -0.78 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-16 | $111.28 | Target Corporation Q3 FY25 results | 1.50 | -0.93 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-23 | $108.10 | Target Corporation Q3 FY25 results | 1.50 | -0.85 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-30 | $105.47 | Target Corporation Q3 FY25 results | 1.50 | -0.78 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-02-06 | $115.55 | Target Corporation Q3 FY25 results | 1.50 | -1.14 | 2.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $115.76 | Target Corporation Q3 FY25 results | 1.50 | -1.16 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $116.69 | Target Corporation Q3 FY25 results | 1.50 | -1.18 | 2.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $113.79 | Target Corporation Q3 FY25 results | 1.50 | -0.99 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-03-04 | $120.08 | Target Corporation Q4 FY25 results | 1.80 | -0.53 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-03-13 | $117.34 | Target Corporation Q4 FY25 results | 1.80 | -0.49 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-03-20 | $113.26 | Target Corporation Q4 FY25 results | 1.80 | -0.39 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-03-27 | $119.84 | Target Corporation Q4 FY25 results | 1.80 | -0.56 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-04-02 | $120.45 | Target Corporation Q4 FY25 results | 1.80 | -0.57 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-04-10 | $121.89 | Target Corporation Q4 FY25 results | 1.80 | -0.61 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-04-17 | $127.84 | Target Corporation Q4 FY25 results | 1.80 | -0.86 | 2.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-04-24 | $129.26 | Target Corporation Q4 FY25 results | 1.80 | -0.91 | 3.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-05-01 | $128.89 | Target Corporation Q4 FY25 results | 1.80 | -0.90 | 2.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-05-08 | $125.25 | Target Corporation Q4 FY25 results | 1.80 | -0.80 | 2.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-05-15 | $121.54 | Target Corporation Q4 FY25 results | 1.80 | -0.60 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-05-21 | $126.15 | Target Corporation Q1 FY26 results | 2.70 | +0.20 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-05-29 | $127.07 | Target Corporation Q1 FY26 results | 2.70 | +0.17 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-06-05 | $122.57 | Target Corporation Q1 FY26 results | 2.70 | +0.39 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-06-12 | $135.23 | Target Corporation Q1 FY26 results | 2.70 | -0.04 | 3.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-06-18 | $130.74 | Target Corporation Q1 FY26 results | 2.70 | +0.09 | 2.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-06-26 | $140.39 | Target Corporation Q1 FY26 results | 2.70 | -0.17 | 3.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-07-02 | $130.21 | Target Corporation Q1 FY26 results | 2.70 | +0.10 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-07-10 | $135.14 | Target Corporation Q1 FY26 results | 2.70 | -0.03 | 3.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-07-17 | $139.60 | Target Corporation Q1 FY26 results | 2.70 | -0.16 | 3.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-07-24 | $136.78 | Target Corporation Q1 FY26 results | 2.70 | -0.09 | 3.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-07-31 | $144.49 | Target Corporation Q1 FY26 results | 2.70 | -0.25 | 4.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $149.70 | Target Corporation Q1 FY26 results | 2.70 | -0.32 | 5.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $154.48 | Target Corporation Q1 FY26 results | 2.70 | -0.38 | 7.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-20 | $158.25 | Target Corporation Q2 FY26 results | 2.40 | +0.33 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-08-28 | $163.18 | Target Corporation Q2 FY26 results | 2.40 | +0.14 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-09-04 | $164.44 | Target Corporation Q2 FY26 results | 2.40 | +0.11 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-09-11 | $155.83 | Target Corporation Q2 FY26 results | 2.40 | +0.38 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-09-18 | $158.19 | Target Corporation Q2 FY26 results | 2.40 | +0.35 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-09-25 | $157.45 | Target Corporation Q2 FY26 results | 2.40 | +0.36 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-10-02 | $156.00 | Target Corporation Q2 FY26 results | 2.40 | +0.39 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-10-09 | $153.64 | Target Corporation Q2 FY26 results | 2.40 | +0.43 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-10-16 | $154.26 | Target Corporation Q2 FY26 results | 2.40 | +0.42 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-10-23 | $152.76 | Target Corporation Q2 FY26 results | 2.40 | +0.46 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-10-30 | $154.38 | Target Corporation Q2 FY26 results | 2.40 | +0.42 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-06 | $158.41 | Target Corporation Q2 FY26 results | 2.40 | +0.34 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-13 | $161.45 | Target Corporation Q2 FY26 results | 2.40 | +0.18 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-19 | $167.46 | Target Corporation Q3 FY26 results | 2.75 | +1.15 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $171.97 | Target Corporation Q3 FY26 results | 2.75 | +1.00 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $176.84 | Target Corporation Q3 FY26 results | 2.75 | +0.94 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $164.30 | Target Corporation Q3 FY26 results | 2.75 | +1.18 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $166.83 | Target Corporation Q3 FY26 results | 2.75 | +1.15 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
