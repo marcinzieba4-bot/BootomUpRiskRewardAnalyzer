@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  CMG  ·  Chipotle Mexican Grill, Inc.  ·  $1,453.24  ·  RETROSPECTIVE as of 2021-03-12
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.56  [OVERVALUED]
+  The line: common stock, a single class: 'all trading in Chipotle common stock will be under the ticker symbol CMG'
+  Point-in-time: 13 sources, latest published 2021-03-12; latest print Q4 2020 (public 2021-02-03)
+════════════════════════════════════════════════════════════════════════
+
+  REVENUE BRIDGE  (FY2021E revenue, USD m  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Line                             FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Food and beverage revenue     $  6607.4  $6607.4  $8196.1      +0.0    +1588.7
+    +6.5% in FY20
+  Delivery service revenue      $    71.5  $  71.5  $  88.7      +0.0     +17.2
+    +153.0% in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  6678.9  $6678.9  $8284.8      +0.0    +1605.9
+  FY2021E = FY20 $5,984.6M × (1 + 11.6%: Q4 2020 revenue growth applied to the year (no FY21 revenue guide in numbers)); split pro rata to FY20 revenue by line of the statement of income
+  Q4 2020 (public 2021-02-03): revenue $1607.7M +11.6%; comparable restaurant sales +5.7%; 2768 restaurants (+5.6%);
+  restaurant level margin 19.48% (+28.8bp); operating margin 7.27% (+45.5bp); diluted EPS $3.48 vs $2.86
+  'Comparable restaurant sales were fairly consistent in each month of the fourth quarter due to a combination of factors including healthy demand for Carne Asada, strength in digital sales, and the benefit of a delivery menu price increase.'; average restaurant sales $2.223M over twelve months; EPS is the company's adjusted figure, without the one-offs the release lists; as reported $6.69 against $2.55: 'Diluted earnings per share was $6.69, which included an income tax benefit of $3.77, partially offset by a $0.56 after-tax impact from expenses related to legal, corporate restructuring, and certain other costs, a 162.4% increase from $2.55'
+  No FY21 EPS, revenue or margin guide in numbers. Outlook (CG86), components, no field: 2021: 'Given on-going uncertainty surrounding the future impact of COVID-19 on the broader US economy and any specific impact to our company, we are not providing fiscal 2021 comparable restaurant sales growth guidance', 'Around 200 new restaurant openings, which assumes minimal construction and permit delays related to COVID-19', 'An estimated effective full year tax rate between 25% and 27%'
+
+  FY2021E EPS check:  $6,678.9M × 4.91% pre-tax × (1−-21.1%) ÷ 28.55M  =  $13.91  (FY2021E: no EPS guide in numbers, FY20's $10.73 stands)
+  FY2023E BEAR check: $6,678.9M × 4.91% ÷ 27.84M  =  $14.26  (scenario $0.03)
+  FY2023E BULL check: $8,284.8M × 5.31% ÷ 27.84M  =  $19.13  (scenario $13.66)
+  Every 1pp of pre-tax margin ≈ $2.83 EPS ≈ $135/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable restaurant sales         +7.0%   ≥10.0%   ≥14.0%   ≥24.0%     +5.7%  ⚠ BEAR  █░░░
+  Restaurant level margin change    -60.0bp  ≥90.0bp  ≥230.0bp  ≥540.0bp   +28.8bp  ⚠ BEAR  █░░░
+  Revenue growth                     +11.0%   ≥31.0%   ≥52.0%   ≥94.0%    +11.6%  ⚠ BEAR  █░░░
+  Restaurants in operation           +13.0%   ≥19.0%   ≥26.0%   ≥35.0%     +5.6%  ⚠ BEAR  █░░░
+  Operating margin change           +20.0bp  ≥260.0bp  ≥500.0bp  ≥1160.0bp   +45.5bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.15 / 4.00
+  Market composite:   2.35 / 4.00  (back-solved from $1,453 + 15% hurdle)
+  SCA adjustment:    -0.06  ·  EPP-distance adj -0.30  →  Adj composite 0.79  →  Gap -1.56  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenue +7.1% on comparable restaurant sales +1.8%, 2768 company-operated restaurants at the year's end; Q4 restaurants +5.6%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 135.4x FY21E vs a 47.7x 10-yr median (89th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY21 revenue guide in numbers, Q4 2020 revenue +11.6% vs a 14.7% 9-yr median  (-0.31 × 20%  =  -0.062)
+    +  Balance sheet (FY2020 10-K): cash and marketable investments $1053.9M, deemed landlord financing $1.8M, free cash flow $290.5M, no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Comparable restaurant sales          +5.7%     +7.0%   +1.3%  Customer visits fall faster than pric…
+  Restaurant level margin change     +28.8bp   -60.0bp  -88.8bp  Food and labor costs outrun menu prices
+  Revenue growth                      +11.6%    +11.0%   -0.6%  Openings slow and comparable sales stall
+  Restaurants in operation             +5.6%    +13.0%   +7.4%  Fewer openings from a larger base
+  Operating margin change            +45.5bp   +20.0bp  -25.5bp  Overheads stop falling as a share of …
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$389  (model)  /  $1 (defined)
+  Bear probability (proxy model):  72.2%
+
+  KEY TRIGGER: comparable restaurant sales went from +8.3% (Q3 2020) to +5.7% (Q4 2020);
+  the bear case needs fewer customer visits while the restaurant level margin (+28.8bp now)
+  and new restaurants no longer cover it. The release: 'Comparable restaurant sales were fairly consistent in each month of the fourth quarter due to a combination of factors including healthy demand for Carne Asada, strength in digital sales, and the benefit of a delivery menu price increase.'
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $10.73  (FY2021E: no EPS guide in numbers, FY20's $10.73 stands)
+  Min viable P/E at panic:          33x  [median of calendar-year P/E lows: 2011 36.1x, 2012 27.0x, 2013 26.8x, 2014 33.7x, 2015 31.8x, 2016 467.4x, 2017 39.5x, 2018 27.7x, 2019 31.3x, 2020 43.4x, 2021 122.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $354/share
+  Current $1,453 vs Updated EPP $354:  +310%  ⚠ far above floor — large drawdown room
+  Bear $1 vs Updated EPP $354:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Comparable restaurant sales                 10.0       +4.3   BASE floor (vs +6 now)
+  Restaurant level margin change              90.0      +61.2   BASE floor (vs +29 now)
+  Revenue growth                              31.0      +19.4   BASE floor (vs +12 now)
+  Restaurants in operation                    19.0      +13.4   BASE floor (vs +6 now)
+  Operating margin change                    260.0     +214.5   BASE floor (vs +46 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $10.73 × (1+10.8%)² = $13.18
+  At 47x P/E (conservative):  $620/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $620  (▼834 from $1,453)
+  Conservative total return:  -57% over 2yr  = -29%/yr
+
+  10.8% EPS growth is what is left once the premium multiple (135.4x)
+  mean-reverts to 47x. Breakeven at 47x needs FY2023E EPS of $30.92,
+  i.e. 69.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $415.00  –  $1,564.91  (at 90th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%; none paid)
+  Realized vol (1yr):   46% annualized
+  Beta vs broad market: 0.82
+  1-sigma range (1yr):  $785  –  $2,122  ($1,453 ± 46%)
+  2-sigma range (1yr):  $116  –  $2,790
+  ────────────────────────────────────────────────────────────
+  Bear $1 requires:  ~2.2σ price move  (unusual — requires fundamental break)
+  A fast-casual restaurant company with a 0.8 beta: the stock is +212% off its March
+  low while comparable restaurant sales went from +8.3% (Q3 2020) to +5.7% (Q4 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.03  35.1x  $      1    72.2%     12.0%   +60.2pp  EPS -94.9%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE       13.66  47.7x  $    652    20.7%     42.0%   -21.3pp  EPS +12.8%/yr (Q4 revenue + buyback); P/E at its 10-yr median
+  BULL       13.66  60.9x  $    832     5.9%     38.7%   -32.7pp  EPS +12.8%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL     126.25  144.5x  $ 18,243     1.1%      7.3%    -6.2pp  EPS +243.0%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $389  /  Market EV: $1,927  /  Current: $1,453
+  Conservative EV (2yr, ④): $620 + $0.00 divs = $620 total value
+  Downside (→ Bear $1): 99.9%   Upside (→ Bull $832): -42.7%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $1,453 the market needs $1,922 in two years —
+  above the BULL case. That is a market composite of 2.35 against a model
+  read of 0.79: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +310%    -1.56  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.79x    +310%    -0.65  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +310%    -2.11  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +310%    -1.54  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +310%    -1.58  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +310%    -1.26  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +276%    -1.56  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +310%    -1.49  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2021 results — the next read on comparable restaurant sales (+5.7% now) and customer visits
+  (2) Restaurant level margin — +28.8bp in Q4 2020: menu prices against food, labor and occupancy costs
+  (3) FY21 EPS against FY20's $10.73 — the company gives no fiscal-year EPS guide in numbers
+  (4) Food costs — 31.0% of revenue in Q4 2020 against 33.1% a year before; labor 25.4% against 26.5%
+  (5) Capital return at 135x — 'we proactively implemented a number of actions to reduce cash outlays and expenses, including the suspension of our stock buyback program' (Q1 2020 release); no dividend
+  ✕ AVOID  |  EPP floor $354  |  ADD below ~$554  |  TRIM above $832
+════════════════════════════════════════════════════════════════════════
+

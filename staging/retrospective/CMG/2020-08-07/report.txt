@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  CMG  ·  Chipotle Mexican Grill, Inc.  ·  $1,180.62  ·  RETROSPECTIVE as of 2020-08-07
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.46  [OVERVALUED]
+  The line: common stock, a single class: 'all trading in Chipotle common stock will be under the ticker symbol CMG'
+  Point-in-time: 12 sources, latest published 2020-08-07; latest print Q2 2020 (public 2020-07-23)
+════════════════════════════════════════════════════════════════════════
+
+  REVENUE BRIDGE  (FY2020E revenue, USD m  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Line                             FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Revenue                       $  5318.2  $5318.2  $6810.2      +0.0    +1492.0
+    +14.8% in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  5318.2  $5318.2  $6810.2      +0.0    +1492.0
+  FY2020E = FY19 $5,586.4M × (1 − 4.8%: Q2 2020 revenue growth applied to the year (no FY20 revenue guide in numbers)); split pro rata to FY19 revenue by line of the statement of income
+  Q2 2020 (public 2020-07-23): revenue $1364.7M -4.8%; comparable restaurant sales -9.8%; 2669 restaurants (+5.8%);
+  restaurant level margin 12.22% (-867.4bp); operating margin -0.36% (-873.0bp); diluted EPS $0.40 vs $3.99
+  'Revenue in the second quarter was $1.4 billion, a decrease of 4.8% compared to the second quarter of 2019 and includes a decline of 9.8% in comparable restaurant sales.'; average restaurant sales $2.177M over twelve months; EPS is the company's adjusted figure, without the one-offs the release lists; as reported $0.29 against $3.22: 'Diluted earnings per share was $0.29, net of a $0.11 after-tax impact from expenses related to restaurant asset impairment and closure costs, as well as corporate restructuring, a 91.0% decrease from $3.22'
+  No FY20 EPS, revenue or margin guide in numbers. Outlook (CG84), components, no field: 2020: 'we are not providing fiscal 2020 guidance related to comparable restaurant sales growth, new restaurant openings, and effective full year tax rate.'
+
+  FY2020E EPS check:  $5,318.2M × 8.20% pre-tax × (1−23.6%) ÷ 28.33M  =  $11.76  (FY2020E: no EPS guide in numbers, FY19's $14.05 stands)
+  FY2022E BEAR check: $5,318.2M × 8.20% ÷ 27.61M  =  $12.07  (scenario $0.04)
+  FY2022E BULL check: $6,810.2M × 8.60% ÷ 27.61M  =  $16.21  (scenario $17.21)
+  Every 1pp of pre-tax margin ≈ $1.43 EPS ≈ $67/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable restaurant sales         +7.0%   ≥10.0%   ≥14.0%   ≥24.0%     -9.8%  ⚠ BEAR  █░░░
+  Restaurant level margin change    -60.0bp  ≥90.0bp  ≥230.0bp  ≥540.0bp  -867.4bp  ⚠ BEAR  █░░░
+  Revenue growth                     +11.0%   ≥31.0%   ≥52.0%   ≥94.0%     -4.8%  ⚠ BEAR  █░░░
+  Restaurants in operation           +13.0%   ≥19.0%   ≥26.0%   ≥35.0%     +5.8%  ⚠ BEAR  █░░░
+  Operating margin change           +20.0bp  ≥260.0bp  ≥500.0bp  ≥1160.0bp  -873.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.15 / 4.00
+  Market composite:   2.31 / 4.00  (back-solved from $1,181 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 0.85  →  Gap -1.46  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenue +14.8% on comparable restaurant sales +11.1%, 2622 company-operated restaurants at the year's end; Q2 restaurants +5.8%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 84.0x FY20E vs a 46.5x 10-yr median (90th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY20 revenue guide in numbers, Q2 2020 revenue -4.8% vs a 14.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Balance sheet (FY2019 10-K): cash and short-term investments $880.8M, deemed landlord financing payments due $2.6M, free cash flow $387.7M, no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Comparable restaurant sales          -9.8%     +7.0%  +16.8%  Customer visits fall faster than pric…
+  Restaurant level margin change    -867.4bp   -60.0bp  +807.4bp  Food and labor costs outrun menu prices
+  Revenue growth                       -4.8%    +11.0%  +15.8%  Openings slow and comparable sales stall
+  Restaurants in operation             +5.8%    +13.0%   +7.2%  Fewer openings from a larger base
+  Operating margin change           -873.0bp   +20.0bp  +893.0bp  Overheads stop falling as a share of …
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$338  (model)  /  $1 (defined)
+  Bear probability (proxy model):  72.2%
+
+  KEY TRIGGER: comparable restaurant sales went from +3.3% (Q1 2020) to -9.8% (Q2 2020);
+  the bear case needs fewer customer visits while the restaurant level margin (-867.4bp now)
+  and new restaurants no longer cover it. The release: 'Revenue in the second quarter was $1.4 billion, a decrease of 4.8% compared to the second quarter of 2019 and includes a decline of 9.8% in comparable restaurant sales.'
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $14.05  (FY2020E: no EPS guide in numbers, FY19's $14.05 stands)
+  Min viable P/E at panic:          31x  [median of calendar-year P/E lows: 2010 25.3x, 2011 32.2x, 2012 27.0x, 2013 26.8x, 2014 33.7x, 2015 31.8x, 2016 467.4x, 2017 39.5x, 2018 27.7x, 2019 31.3x, 2020 33.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $436/share
+  Current $1,181 vs Updated EPP $436:  +171%  ⚠ far above floor — large drawdown room
+  Bear $1 vs Updated EPP $436:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Comparable restaurant sales                 10.0      +19.8   BASE floor (vs -10 now)
+  Restaurant level margin change              90.0     +957.4   BASE floor (vs -867 now)
+  Revenue growth                              31.0      +35.8   BASE floor (vs -5 now)
+  Restaurants in operation                    19.0      +13.2   BASE floor (vs +6 now)
+  Operating margin change                    260.0    +1133.0   BASE floor (vs -873 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $14.05 × (1+0.0%)² = $14.05
+  At 46x P/E (conservative):  $646/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $646  (▼534 from $1,181)
+  Conservative total return:  -45% over 2yr  = -23%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (84.0x)
+  mean-reverts to 46x. Breakeven at 46x needs FY2022E EPS of $25.67,
+  i.e. 35.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $415.00  –  $1,193.25  (at 98th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%; none paid)
+  Realized vol (1yr):   48% annualized
+  Beta vs broad market: 0.86
+  1-sigma range (1yr):  $615  –  $1,746  ($1,181 ± 48%)
+  2-sigma range (1yr):  $50  –  $2,312
+  ────────────────────────────────────────────────────────────
+  Bear $1 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  A fast-casual restaurant company with a 0.9 beta: the stock is +154% off its March
+  low while comparable restaurant sales went from +3.3% (Q1 2020) to -9.8% (Q2 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.04  33.9x  $      1    72.2%     12.8%   +59.5pp  EPS -94.9%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE       13.08  46.5x  $    608    20.7%     44.6%   -23.9pp  EPS -3.5%/yr (Q2 revenue + buyback); P/E at its 10-yr median
+  BULL       17.21  54.2x  $    933     5.9%     35.9%   -30.0pp  EPS +10.7%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL     165.32  84.5x  $ 13,970     1.1%      6.8%    -5.7pp  EPS +243.0%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $338  /  Market EV: $1,553  /  Current: $1,181
+  Conservative EV (2yr, ④): $646 + $0.00 divs = $646 total value
+  Downside (→ Bear $1): 99.9%   Upside (→ Bull $933): -21.0%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $1,181 the market needs $1,561 in two years —
+  above the BULL case. That is a market composite of 2.31 against a model
+  read of 0.85: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +171%    -1.46  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     4.31x    +171%    -0.41  MODESTLY OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +171%    -1.78  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +171%    -1.44  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +171%    -1.49  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +171%    -1.16  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +147%    -1.46  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +171%    -1.40  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2020 results — the next read on comparable restaurant sales (-9.8% now) and customer visits
+  (2) Restaurant level margin — -867.4bp in Q2 2020: menu prices against food, labor and occupancy costs
+  (3) FY20 EPS against FY19's $14.05 — the company gives no fiscal-year EPS guide in numbers
+  (4) Food costs — 33.3% of revenue in Q2 2020 against 33.7% a year before; labor 28.2% against 25.7%
+  (5) Capital return at 84x — 'we proactively implemented a number of actions to reduce cash outlays and expenses, including the suspension of our stock buyback program' (Q1 2020 release); no dividend
+  ✕ AVOID  |  EPP floor $436  |  ADD below ~$517  |  TRIM above $933
+════════════════════════════════════════════════════════════════════════
+
