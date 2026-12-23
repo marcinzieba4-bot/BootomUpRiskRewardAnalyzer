@@ -7599,7 +7599,7 @@ try:
                            # change the gate's result on the dates after it that the real facts refuse. Then the models: on disk, every kind of
                            # fact the builder reads planted after the cutoff with absurd values (a Q4 print with its full year and a
                            # restatement of every earlier year, a vintage with an excluded year, a dividend, a repurchase program, deals and
-                           # the closing of every real one, theme readings, and the lists the builder refuses until encoded), and every price
+                           # the closing of every real one, a 7-for-1 split, theme readings, and the lists the builder refuses until encoded), and every price
                            # of MPC and the S&P 500 from the cutoff on times 10; every model dated before the cutoff must rebuild byte for
                            # byte with no planted text
         sys.path.insert(0, os.path.join(ROOT, "retro"))
@@ -7630,7 +7630,7 @@ try:
         f["prints"].append({
             "quarter": "Q4 2099", "fy": 2099, "q": 4, "published": later, "source": last["source"], "release": later,
             "release_time": "PLANTED (before the open)", "raw": r, "eps_adjusted": 9.99, "shares_note": "PLANTED", "next_print": "PLANTED",
-            "production_note": "PLANTED", "prior_quarter": {"quarter": "PLANTED", "thru_pct": -99.0}, **build_mpc.derived(r),
+            "production_note": "PLANTED", "items_note": "PLANTED", "midstream": True, "prior_quarter": {"quarter": "PLANTED", "thru_pct": -99.0}, **build_mpc.derived(r),
             "guide": {"fy": 2100, "eps": None, "none_given": "PLANTED", "shown_only": "PLANTED"},
             "fy_actual": {"fy": 2099, "eps": 99.99, "eps_gaap": 99.99, "revenue_m": 1.0, "revenue_prior_m": 2.0, "net_income_m": 9.0,
                           "diluted_shares_m": 1.0, "pretax_margin": -99.0, "tax_rate": 0.99, "sales_growth": -99.0,
@@ -7651,6 +7651,7 @@ try:
         f["deals"].append({"published": later, "source": last["source"], "deal": "PLANTED", "status": "agreed", "quote": "PLANTED"})
         for deal in sorted({x["deal"] for x in f0["deals"]}):
             f["deals"].append({"published": later, "source": last["source"], "deal": deal, "status": "closed", "quote": "PLANTED"})
+        f["splits"].append({"published": later, "source": last["source"], "ratio": 7, "effective": later, "quote": "PLANTED"})
         for th in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"):
             f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "reading": "PLANTED"})
         for k in ("guides", "guide_words", "restatements", "events", "company_names"):

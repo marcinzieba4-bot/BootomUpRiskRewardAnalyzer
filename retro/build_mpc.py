@@ -3,6 +3,7 @@
 MPC (Marathon Petroleum Corporation) retrospective builder: the buildability gate, then the models of the dates that pass it.
 
     python3 retro/build_mpc.py --weekly 2011-07-01 2013-12-31      # 12 refused (2011-07-01 .. 2011-09-16), 120 built (2011-09-23 .. 2013-12-31)
+    python3 retro/build_mpc.py --weekly 2014-01-06 2017-12-31      # 208 built (2014-01-10 .. 2017-12-29)
     python3 retro/build_mpc.py --gate-md                           # rewrite staging/retrospective/MPC/GATE.md (every range)
     python3 retro/build_mpc.py --check START END --json            # the dates that pass the gate as JSON
     python3 retro/build_mpc.py 2011-09-23                          # one date
@@ -30,9 +31,15 @@ release, 2012 from the Q4 2012 release), else GAAP diluted EPS (the XOM rule); n
 revenue, EPS or margin in numbers, so current-FY EPS is the last full year's, and BASE is the latest quarter's sales growth as reported plus
 the net buyback (none until two share counts of the company's own span a year), with no margin step.
 Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first trading day
-after its 'published' date (every release of 2011-2013 came before the open, on a Tuesday to a Thursday).
+after its 'published' date (every release of 2011-2017 came before the open, on a Tuesday to a Thursday).
+
+2014-2017 (retro/README.md, "MPC 2014-2017"): from 2014 no release publishes an adjusted EPS, so those years are GAAP; the two-for-one split
+effective 2015-06-11 restates every per-share fact published before it (on_share_basis, the UNP rule); a deal's text is pending from its
+agreement's filing and closed until the next 10-K; ENERGY_TRANSITION, whose scope names refining, is on the watch list from its live date
+(the XOM, LYB and PSX rule); the pipeline segment takes its new name, Midstream, from the first release that uses it.
 """
 import argparse
+import copy
 import datetime as dt
 import json
 import math
@@ -50,8 +57,8 @@ FACTS = os.path.join(HERE, "facts", "MPC.json")
 ENGINE = os.path.join(HERE, "templates", "mpc_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "MPC")
 SYMBOL = "MPC"
-GATE_RANGES = [("2008-01-01", "2011-12-31"), ("2012-01-01", "2013-12-31")]
-LAST_BUILT = "2013-12-31"   # the filings were read to 2013-12-31: later dates need the next batch's facts first
+GATE_RANGES = [("2008-01-01", "2011-12-31"), ("2012-01-01", "2013-12-31"), ("2014-01-06", "2017-12-31")]
+LAST_BUILT = "2017-12-31"   # the filings were read to 2017-12-31: later dates need the next batch's facts first
 PRE_PRINT_END = "2011-07-31"   # the last Sunday before the first release's week: until then the gate's own weekly dates
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"throughput": (-8, 0, 8, 16), "gallons": (0, 1, 1, 2), "revenue": (-68, -30, 8, 37), "pipeline": (-10, -5, 0, 5),
@@ -59,10 +66,10 @@ ENGINE_THRESHOLDS = {"throughput": (-8, 0, 8, 16), "gallons": (0, 1, 1, 2), "rev
 RULE_T_KEYS = {"throughput": (1, False), "gallons": (1, False), "revenue": (1, False), "pipeline": (1, False), "pretax_margin": (10, False)}
 DERIVED = ("sales_b", "sales_pct", "thru_pct", "gallons_pct", "pipe_pct", "pretax_margin", "pretax_margin_bp")
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "eps_adjusted", "shares_note", "next_print",
-              "guide", "prior_quarter", "fy_actual", "production_note", *DERIVED}
+              "guide", "prior_quarter", "fy_actual", "production_note", "items_note", "midstream", *DERIVED}
 GUIDE_KEYS = {"fy", "eps", "none_given", "shown_only"}
-# the themes live by 2013-12-31 (OFFSHORE names IT services; CLOUD is read on the 10-Ks' words)
-LIVE_READ = {"OFFSHORE", "CLOUD"}
+# the themes live by 2017-12-31 (OFFSHORE names IT services; the others are read on the 10-Ks' words, ENERGY_TRANSITION in scope)
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
 DEAL_KEYS = {"published", "source", "deal", "status", "quote"}
 
 
@@ -193,6 +200,46 @@ def history(as_of, facts):
     return h, public
 
 
+def on_share_basis(facts, as_of):
+    """The facts with every per-share figure and share count on the AS_OF share basis (the UNP rule): a split effective on or before AS_OF
+    divides the per-share figures published before its effective date by its ratio and multiplies the share counts. A year that a vintage
+    carries from an older filing goes by that filing's date (eps_published, gaap_published, shares_published)."""
+    splits = [s for s in facts["splits"] if s["effective"] <= as_of]
+    if not splits:
+        return facts, []
+    f = copy.deepcopy(facts)
+    k = lambda pub: math.prod(s["ratio"] for s in splits if pub < s["effective"])
+    for v in f["history_vintages"]:
+        for key, dates, div in (("eps_normalized", "eps_published", True), ("eps_gaap", "gaap_published", True),
+                                ("diluted_shares_m", "shares_published", False)):
+            pub = lambda y: v.get(dates, {}).get(y, v["published"])
+            v[key] = {y: x / k(pub(y)) if div else x * k(pub(y)) for y, x in v[key].items()}
+        for s in splits:
+            old = [y for y in sorted(v["eps_normalized"]) if v.get("eps_published", {}).get(y, v["published"]) < s["effective"]]
+            if old:
+                v["normalization"] += (f"; per share \u00f7{s['ratio']} for the {s['ratio']}-for-1 split effective {s['effective']} ({s['source']}) on "
+                                       f"{old[0]}-{old[-1]} (published before it)")
+    for p in f["prints"]:
+        r = k(p["published"])
+        w = p["raw"]
+        w["eps_q"], w["eps_q_prior"], w["dil_sh_m"] = w["eps_q"] / r, w["eps_q_prior"] / r, w["dil_sh_m"] * r
+        if p["eps_adjusted"] is not None:
+            p["eps_adjusted"] /= r
+        if r != 1:
+            p["shares_note"] += f", times {r} for the split"
+        a = p.get("fy_actual")
+        if a:
+            a["eps_gaap"], a["diluted_shares_m"] = a["eps_gaap"] / r, a["diluted_shares_m"] * r
+            a["eps"] = a["eps"] / r if a["eps"] is not None else None
+            a["restates_eps"] = {y: e / r for y, e in a["restates_eps"].items()}
+    for d in f["dividends"]:
+        r = k(d["published"])
+        if r != 1:
+            d["quarterly"], d["annual"] = d["quarterly"] / r, d["annual"] / r
+            d["note"] += "; the rate quoted is before the 2-for-1 split, halved here"
+    return f, [s["source"] for s in splits]
+
+
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
@@ -200,10 +247,13 @@ def build(as_of, facts, raw, spx, engine, out):
     listing = facts["listing"]["first_trading_day"]
     chart = retro_tool.chart(SYMBOL)
     off = chart["meta"]["gmtoffset"]
-    splits = [dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat()
-              for v in chart.get("events", {}).get("splits", {}).values()]
-    assert all(d > LAST_BUILT for d in splits) and not facts["splits"] and not facts["distributions"], \
-        "a split or distribution inside the built range needs its encoding first"
+    yahoo = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
+             for v in chart.get("events", {}).get("splits", {}).values()}
+    # a split of the price data on or before AS_OF needs its record, on the same day and at the same ratio
+    assert {d: r for d, r in yahoo.items() if d <= as_of} == {s["effective"]: s["ratio"] for s in facts["splits"] if s["effective"] <= as_of}, \
+        (as_of, "the split records and the price data differ")
+    assert not [d for d in facts["distributions"] if d["published"] <= as_of], "a distribution needs its encoding first"
+    facts, split_ids = on_share_basis(facts, as_of)
     fx = retro_tool.split_factor(chart, as_of)   # Yahoo scales its whole series by a later split: back to the price as traded
     assert min(raw) == facts["series_start"] == facts["listing"]["when_issued_from"]
     px = {d: tuple(x * fx for x in c) for d, c in raw.items() if d >= listing}   # the close as traded, from regular-way trading (when-issued days not read)
@@ -280,17 +330,37 @@ def build(as_of, facts, raw, spx, engine, out):
            f"earnings that follow crude differentials and refining margins. Risk factors also say: '{h['energy_quote']}'")
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     live_k = [k for _, k, _ in live]
+    et = next((x for x in live if x[1] == "ENERGY_TRANSITION"), None)   # its scope names refining: read apart, below
+    live = [x for x in live if x is not et]
     assert set(live_k) <= LIVE_READ, (as_of, "a live theme the MPC filings were not read for", live_k)
     scopes = ", ".join(f"{k} {'is scoped to' if n == 0 else 'to'} '{sc}'" for n, (_, k, sc) in enumerate(live))
-    why += (f"; of the live disruption themes, {scopes}: none names a refining, fuel retail or pipeline business, so the watch list is empty")
+    why += (f"; of the live disruption themes, {scopes}: none names a refining, fuel retail or pipeline business"
+            + (", so the watch list is empty" if not et else ""))
     reads = [r for r in facts["theme_reads"] if r["published"] <= as_of and r["theme"] in live_k]
-    for k in sorted({r["theme"] for r in reads}):
+    for k in sorted({r["theme"] for r in reads} - {"ENERGY_TRANSITION"}):
         r = [x for x in reads if x["theme"] == k][-1]
         why += f"; {k} read on the filings ({r['source']}, {r['published']}): {r['reading']}"
     assert all(k == "OFFSHORE" or any(r["theme"] == k for r in reads) for k in live_k), (as_of, "a live theme with no reading")
     stage, watch = "none", []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a refiner, fuel retailer and pipeline owner"
+    seg = "midstream" if any(p.get("midstream") for p in public) else "pipeline"   # the segment's name, as the releases public on AS_OF print it
     theme_summary = "no theme in the registry is live for a refining, fuel retail and pipeline company on this date; none has dated evidence"
+    if et:
+        # ENERGY_TRANSITION is live from 2015-12-12 and its scope names refining: on the watch list in the latest 10-K's own words, with no
+        # market read (the XOM, LYB and PSX rule); text and labels only, no factor pair, the theme slot stays at 2/4
+        t = [x for x in reads if x["theme"] == "ENERGY_TRANSITION"][-1]
+        val_word = ("a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median")
+        stage = "transition"
+        watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: the {t['doc']} says of greenhouse gas measures: '{t['transition_quote']}' The stock trades at "
+                             f"{close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated "
+                             "evidence shows the market pricing decarbonisation of Marathon Petroleum's refining specifically.")}]
+        sig_name = "Energy transition: refined product demand"
+        trigger = "Greenhouse gas rules raise costs and cut demand for refined products"
+        theme_summary = "the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it"
+        why += (f"; ENERGY_TRANSITION is live (from {et[0]}, scoped to '{et[2]}'): the company '{t['refining_quote']}' ({t['doc']}, {t['source']}, "
+                f"{t['published']}), and its words on greenhouse gas measures, '{t['transition_quote']}', put the theme on the watch list, "
+                "company-acknowledged, with no dated evidence that the market prices it for Marathon Petroleum")
     key_tail = ("Refining margins and crude oil differentials set the\n"
                 "  cycle; one quarter's special items do not.")
     cat3 = f"(3) The {fy_now} outlook — no revenue, EPS or margin guide in numbers in a filing"
@@ -328,7 +398,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if i > 0:
         ids += [public[i - 1]["source"]]
     ids += [r["source"] for r in reads][-1:] + [x["source"] for x in progs][-1:]
-    ids += [facts["listing"]["source"], div["source"]] + [x["source"] for x in state.values()]
+    ids += [facts["listing"]["source"], div["source"]] + [x["source"] for x in state.values()] + split_ids
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": "Yahoo Finance daily prices, Marathon Petroleum common stock (NYSE: MPC) and S&P 500, truncated at AS_OF",
@@ -343,7 +413,7 @@ def build(as_of, facts, raw, spx, engine, out):
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     r_ = latest["raw"]
     adj_q = latest["eps_adjusted"]
-    adj_txt = ("the release lists no special items, so no adjusted EPS" if adj_q is None else
+    adj_txt = (latest.get("items_note") or "the release lists no special items, so no adjusted EPS") if adj_q is None else (
                f"the quarter's adjusted EPS {f'${adj_q:.2f}' if adj_q >= 0 else f'$({-adj_q:.2f})'} (special items out)")
     activity = (f"Activity: refinery throughputs {r_['thru']:,.0f} thousand barrels a day, Speedway gasoline and distillate sales "
                 f"{r_['gallons']:,.0f} million gallons, pipeline volumes {r_['pipe']:,.0f} thousand barrels a day; {adj_txt}")
@@ -361,7 +431,7 @@ def build(as_of, facts, raw, spx, engine, out):
 """
 MPC Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
 ──────────────────────────────────────────────────────────────────────
-{company} (NYSE: MPC)  ·  Refining and marketing, Speedway convenience stores and pipeline transportation
+{company} (NYSE: MPC)  ·  Refining and marketing, Speedway convenience stores and {"pipeline transportation" if seg == "pipeline" else "midstream"}
 Generated by retro/build_mpc.py from retro/facts/MPC.json: the constants below are the facts public on
 AS_OF; the engine underneath derives every scenario input from them by frozen rules. Do not edit by hand.
 
@@ -418,7 +488,7 @@ TAX_RATE      = {h["tax_rate"]}   # FY{h["check_year"] % 100:02d}'s provision fo
 {div_line}
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = "Pre-tax margin change"
-KIND_TEXT     = "A refining, fuel retail and pipeline company"
+KIND_TEXT     = "A refining, fuel retail and {seg} company"
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} outlook ──
 LATEST          = {R(LATEST)}
