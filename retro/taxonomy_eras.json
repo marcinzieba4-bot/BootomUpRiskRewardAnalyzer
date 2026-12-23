@@ -1676,6 +1676,42 @@
     "note": "the July sales event (AMZN 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-15-000085; not read beyond the search result"
    },
    {
+    "term": "Amazon Go",
+    "first_seen": "2017-02-02",
+    "approx": true,
+    "note": "the checkout-free store (AMZN 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-17-000003; not read beyond the search result"
+   },
+   {
+    "term": "Echo Show",
+    "first_seen": "2017-07-27",
+    "approx": true,
+    "note": "the speaker with a screen (AMZN 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-17-000098; not read beyond the search result"
+   },
+   {
+    "term": "HQ2",
+    "first_seen": "2017-10-26",
+    "approx": true,
+    "note": "the second headquarters (AMZN 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-17-000131; not read beyond the search result"
+   },
+   {
+    "term": "Prime Wardrobe",
+    "first_seen": "2018-04-18",
+    "approx": true,
+    "note": "the try-before-you-buy service (AMZN 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001193125-18-121161; not read beyond the search result"
+   },
+   {
+    "term": "Project Kuiper",
+    "first_seen": "2020-10-29",
+    "approx": true,
+    "note": "the satellite broadband programme (AMZN 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-20-000028; not read beyond the search result"
+   },
+   {
+    "term": "Amazon Pharmacy",
+    "first_seen": "2021-02-02",
+    "approx": true,
+    "note": "the online pharmacy (AMZN 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1018724 (from 2001): the 8-K 0001018724-21-000002; not read beyond the search result"
+   },
+   {
     "term": "Celebrity River Cruises",
     "first_seen": "2025-01-28",
     "note": "Celebrity's river-cruise brand; first in a Royal Caribbean filing in its Q4 2024 earnings 8-K (accepted 2025-01-28 06:33 ET, before the open)"
