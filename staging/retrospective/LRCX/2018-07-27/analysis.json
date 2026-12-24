@@ -1,0 +1,327 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "LRCX",
+ "company": "Lam Research Corporation",
+ "as_of": "2018-07-27",
+ "price_date": "2018-07-27",
+ "price": 190.02,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Lam's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Lam 'has been an innovative supplier of wafer fabrication equipment and services to the semiconductor industry for more than 35 years'. CYCLICAL on its own words: 'The semiconductor industry is cyclical in nature and has historically experienced periodic downturns and upturns' and 'Our business depends on the capital equipment expenditures of semiconductor manufacturers'. 'The semiconductor capital equipment industry is characterized by rapid change and is highly competitive throughout the world' (FY2017 10-K). No disruption theme in the registry covers wafer fabrication equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2017 10-K names the cloud as a source of demand ('Demand from cloud computing (the “Cloud”), the Internet of Things (“IoT”), and other markets is driving the need for increasingly powerful and cost-efficient semiconductors') and as technology its service providers use, and Lam sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2017 10-K does not name e-commerce, and Lam sells to chipmakers; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2017 10-K does not name streaming, and Lam sells to chipmakers; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: the FY2017 10-K does not name the energy transition, and Lam sells to chipmakers)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Lam 'has been an innovative supplier of wafer fabrication equipment and services to the semiconductor industry for more than 35 years'. CYCLICAL on its own words: 'The semiconductor industry is cyclical in nature and has historically experienced periodic downturns and upturns' and 'Our business depends on the capital equipment expenditures of semiconductor manufacturers'. 'The semiconductor capital equipment industry is characterized by rapid change and is highly competitive throughout the world' (FY2017 10-K). No disruption theme in the registry covers wafer fabrication equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2017 10-K names the cloud as a source of demand ('Demand from cloud computing (the “Cloud”), the Internet of Things (“IoT”), and other markets is driving the need for increasingly powerful and cost-efficient semiconductors') and as technology its service providers use, and Lam sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2017 10-K does not name e-commerce, and Lam sells to chipmakers; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2017 10-K does not name streaming, and Lam sells to chipmakers; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: the FY2017 10-K does not name the energy transition, and Lam sells to chipmakers). cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.78x; +31% to EPP floor; model-vs-market gap +0.95; conservative 2yr +2%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.78,
+  "ratio_b_fmt": "0.78x",
+  "epp": 144.87,
+  "epp_gap_pct": 31.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.7,
+  "sca": 0.043,
+  "adj_composite": 2.743,
+  "market_composite": 1.79,
+  "adj_gap": 0.95,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 1.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.72,
+    "pe": 9.2,
+    "price": 6.62,
+    "desc": "EPS -76.7%/yr (worst year FY10-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 10.4,
+    "pe": 14.7,
+    "price": 152.88,
+    "desc": "EPS -11.1%/yr (Q1 FY19 guide YoY + margin + buyback); P/E at its 9.1-yr ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 19.55,
+    "pe": 21.7,
+    "price": 424.24,
+    "desc": "EPS +21.9%/yr (FY10-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 73.83,
+    "pe": 51.0,
+    "price": 3765.33,
+    "desc": "EPS +136.8%/yr (best 2-yr run FY10-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.78,
+   "epp_gap_pct": 31.2,
+   "adj_gap": 0.95,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 1.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.22,
+   "epp_gap_pct": 31.2,
+   "adj_gap": 1.31,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.89,
+   "epp_gap_pct": 31.2,
+   "adj_gap": 0.49,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 1.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.74,
+   "epp_gap_pct": 31.2,
+   "adj_gap": 0.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.83,
+   "epp_gap_pct": 31.2,
+   "adj_gap": 0.92,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 1.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.78,
+   "epp_gap_pct": 31.2,
+   "adj_gap": 1.25,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 1.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.78,
+   "epp_gap_pct": 3.1,
+   "adj_gap": 0.95,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 1.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.78,
+   "epp_gap_pct": 31.2,
+   "adj_gap": 1.03,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 1.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "LRCX (retrospective, 2018-07-27) ◎ ACCUMULATE — Ratio B 0.78x (96.5% downside to Bear $6.62 / +123.3% upside to Bull $424.24) | Adj composite 2.74 vs market 1.79: gap +0.95 [UNDERVALUED] | +31% above the EPP floor $144.87 (11x FY19E $13.17) | Conservative 2-yr case: +1.8% total (+0.9%/yr) | At 14.4x FY19E the 15% hurdle price $251.30 sits between the BASE and BULL cases; revenue +33.3% YoY in Q4 FY18, forward revenues -13.2% to -1.1% (Q1 FY19 revenue guide (Q4 FY18 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "LR93",
+   "published": "2017-08-16",
+   "filed": "accepted 2017-08-15 16:08 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2017 Form 10-K (accession 0000707549-17-000100)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754917000100/lrcx_10kx2017xdocument.htm",
+   "supports": "the FY2017 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR37",
+   "published": "2010-08-23",
+   "filed": "accepted 2010-08-20 18:37 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2010 Form 10-K (accession 0001193125-10-194304)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312510194304/d10k.htm",
+   "supports": "the FY2010 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR46",
+   "published": "2011-08-22",
+   "filed": "accepted 2011-08-19 17:10 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2011 Form 10-K (accession 0001193125-11-227691)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312511227691/d10k.htm",
+   "supports": "the FY2011 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR54",
+   "published": "2012-08-23",
+   "filed": "accepted 2012-08-22 17:01 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2012 Form 10-K (accession 0001193125-12-365446)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312512365446/d365655d10k.htm",
+   "supports": "the FY2012 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR60",
+   "published": "2013-08-28",
+   "filed": "accepted 2013-08-27 16:11 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2013 Form 10-K (accession 0001193125-13-348269)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312513348269/d556924d10k.htm",
+   "supports": "the FY2013 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR67",
+   "published": "2014-08-27",
+   "filed": "accepted 2014-08-26 17:02 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2014 Form 10-K (accession 0001193125-14-321759)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312514321759/d741932d10k.htm",
+   "supports": "the FY2014 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR75",
+   "published": "2015-08-14",
+   "filed": "accepted 2015-08-13 16:16 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2015 Form 10-K (accession 0001193125-15-290023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312515290023/d937085d10k.htm",
+   "supports": "the FY2015 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR86",
+   "published": "2016-08-17",
+   "filed": "accepted 2016-08-16 19:26 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2016 Form 10-K (accession 0000707549-16-000050)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754916000050/lrcx_10kx2016xdocument.htm",
+   "supports": "the FY2016 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR92",
+   "published": "2017-07-27",
+   "filed": "accepted 2017-07-26 16:10 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q4 and full-year FY17 results (8-K) (accession 0000707549-17-000095)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754917000095/lrcx_8kxjunex2017xdocument.htm",
+   "supports": "the Q4 FY17 print, the FY2017 figures and the revenue guide for the September 2017 quarter"
+  },
+  {
+   "id": "LR84",
+   "published": "2016-07-28",
+   "filed": "accepted 2016-07-27 16:05 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q4 and full-year FY16 results (8-K) (accession 0000707549-16-000042)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754916000042/lrcx_8kxjunex2016xdocument.htm",
+   "supports": "the Q4 FY16 print, the FY2016 figures and the revenue guide for the September 2016 quarter"
+  },
+  {
+   "id": "LR94",
+   "published": "2017-10-18",
+   "filed": "accepted 2017-10-17 16:17 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q1 FY18 results (8-K) (accession 0000707549-17-000129)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754917000129/lrcx_8-kx1qx2018.htm",
+   "supports": "the Q1 FY18 print and the revenue guide for the December 2017 quarter"
+  },
+  {
+   "id": "LR88",
+   "published": "2016-10-20",
+   "filed": "accepted 2016-10-19 16:05 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q1 FY17 results (8-K) (accession 0000707549-16-000081)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754916000081/lrcx_8-kx1qx2017.htm",
+   "supports": "the Q1 FY17 print and the revenue guide for the December 2016 quarter"
+  },
+  {
+   "id": "LR97",
+   "published": "2018-01-25",
+   "filed": "accepted 2018-01-24 16:07 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q2 FY18 results (8-K) (accession 0000707549-18-000010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754918000010/lrcx_8-kx2qx2018.htm",
+   "supports": "the Q2 FY18 print and the revenue guide for the March 2018 quarter"
+  },
+  {
+   "id": "LR90",
+   "published": "2017-01-26",
+   "filed": "accepted 2017-01-25 16:04 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q2 FY17 results (8-K) (accession 0000707549-17-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754917000007/lrcx_8-kx2qx2017.htm",
+   "supports": "the Q2 FY17 print and the revenue guide for the March 2017 quarter"
+  },
+  {
+   "id": "LR99",
+   "published": "2018-04-18",
+   "filed": "accepted 2018-04-17 16:05 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q3 FY18 results (8-K) (accession 0000707549-18-000077)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754918000077/lrcx_8-kx3qx2018.htm",
+   "supports": "the Q3 FY18 print and the revenue guide for the June 2018 quarter"
+  },
+  {
+   "id": "LR91",
+   "published": "2017-04-19",
+   "filed": "accepted 2017-04-18 16:01 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q3 FY17 results (8-K) (accession 0000707549-17-000052)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754917000052/lrcx_8-kx3qx2017.htm",
+   "supports": "the Q3 FY17 print and the revenue guide for the June 2017 quarter"
+  },
+  {
+   "id": "LR100",
+   "published": "2018-07-27",
+   "filed": "accepted 2018-07-26 16:14 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q4 and full-year FY18 results (8-K) (accession 0000707549-18-000108)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754918000108/lrcx_8kxjunex2018xdocument.htm",
+   "supports": "the Q4 FY18 print, the FY2018 figures and the revenue guide for the September 2018 quarter"
+  },
+  {
+   "id": "LR95",
+   "published": "2017-10-24",
+   "filed": "accepted 2017-10-23 16:27 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q1 FY18 Form 10-Q (accession 0000707549-17-000139)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754917000139/lrcx_10qx1qx2018xdocument.htm",
+   "supports": "the acquisition of Coventor"
+  },
+  {
+   "id": "LR96",
+   "published": "2017-11-15",
+   "filed": "accepted 2017-11-14 17:09 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Form 8-K of November 14, 2017 (accession 0000707549-17-000162)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754917000162/a8-kxannualstockholdermtgr.htm",
+   "supports": "the quarterly dividend of $0.50 and the further $2 billion repurchase authorization"
+  },
+  {
+   "id": "LR98",
+   "published": "2018-03-06",
+   "filed": "accepted 2018-03-06 12:36 ET, before the close",
+   "title": "Lam Research Corporation, Form 8-K of March 6, 2018 (accession 0000707549-18-000058)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754918000058/a8-kxitem801otherevents.htm",
+   "supports": "the quarterly dividend of $1.10 and the further $2 billion repurchase authorization"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-07-27",
+   "title": "Yahoo Finance daily prices, LRCX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/LRCX/history",
+   "supports": "close $190.02 as traded on AS_OF, 52-week range, realized vol, beta, the 9.1-yr ex-FY09 P/E distribution from 2009-06-29"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}
