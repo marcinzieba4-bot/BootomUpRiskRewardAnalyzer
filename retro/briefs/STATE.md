@@ -27,7 +27,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | ORLY | 2010-2013 | session_01XUZFMk8fJA1hWvmpdLbSkW | 12-24 02:03 | merged 12-24: 209 dates, CHEAP 140, RICH 52, FAIR 17 |
 | ADS | 2010-2013 | session_01XUZFMm837w48myYw2nibHZ | 12-24 02:03 | merged 12-24: 46 dates, 163 refused; RICH 43, FAIR 3 (FY2009 in the history holds 18 of them) |
 | BA | 2010-2013 | session_01XUZFMmEvsEvp99m36bRVYy | 12-24 02:11 | merged 12-24: 209 dates, RICH 85, CHEAP 80, FAIR 44 (FY2009 excluded holds 39) |
-| RTX | 2010-2013 | session_01XUZFMkzZRUSdAx6fKc7rBX | 12-24 02:11 | running |
+| RTX | 2010-2013 | session_01XUZFMkzZRUSdAx6fKc7rBX | 12-24 02:11 | merged 12-24: 209 dates, RICH 98, FAIR 56, CHEAP 55 |
 | SIE | 2010-2013 | session_01XUZFMnJt1dQqSDoqDAPieq | 12-24 02:11 | running |
 | SU | 2010-2013 | session_01XUZFMmxnnooTScmzSNjwJs | 12-24 02:25 | running |
 | AIR | 2010-2013 | session_01XUZFMkbohdphsivegFjc5a | 12-24 02:25 | running |
