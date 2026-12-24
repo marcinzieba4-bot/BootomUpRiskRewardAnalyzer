@@ -103540,6 +103540,8 @@ PART=0/4 python3 retro/generators/rhm/controls_rhm.py                 # 59 contr
 python3 retro/tools/controls.py RHM 2008-01-01 2009-12-31             # 10 controls: 0 change an earlier date
 PART=0/4 python3 retro/generators/rhm/sens_rhm.py SCRATCH             # the calls below, offline
 python3 retro/tools/leak_scan.py RHM --show 9999; python3 retro/tools/forward_refs.py RHM      # 0 hits, 0 references
+python3 retro/retro_tool.py --archive staging/retrospective outcome staging/retrospective/RHM/20*/ --no-index; python3 retro/retro_tool.py --archive staging/retrospective series RHM
+python3 retro/generators/rhm/findings_tables.py 2008,2009             # hindsight tables of FINDINGS.md
 python3 -I retro/tools/docs_corpus.py RHM DIR CORPUS; python3 -I retro/tools/selftext.py RHM --filings CORPUS --allow RM "For Automotive"      # 0 misses
 ln -sfn RHM.DE.json retro/.cache/RHM.json                             # once: firewall.py looks for the cache under the ticker's name
 for c in CUTOFFS; do python3 retro/tools/firewall.py $c RHM; done     # 15 cutoffs, one at a time: 0 files changed
