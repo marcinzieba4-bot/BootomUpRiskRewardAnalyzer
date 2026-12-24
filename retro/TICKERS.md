@@ -5699,7 +5699,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   RTX (in progress)
 <!-- RTX notes end -->
 <!-- SIE notes start -->
-  SIE (in progress)
+  SIE (Siemens AG, Xetra, euros; 2008-2009, 105 weekly dates, 2008-01-04 to 2009-12-30, none refused). Facts only from its 20-Fs and results 6-Ks (CIK 1135644).
+  Fiscal years end on 30 September. EPS is diluted, continuing operations, from the latest 20-F public on the date: German GAAP FY1998, U.S. GAAP FY1999-FY2004, IFRS from
+  FY2005. FY2000 and FY2001 use the company's EPS without special items (2.97 and 0.10); the 0.10 is kept by the near-zero rule, so BEAR, XBULL and the size of the gap carry no
+  information until it leaves with the Q4 FY2010 release. FY2008 fails the one-off test and is excluded with its days (53 classes: the largest call), so FY2007's 3.99 stands for
+  FY2009; FY2010 uses the outlook of +20% on income from continuing operations (3.40). BASE is the release's revenue growth adjusted for currency and portfolio effects.
+  Signals: new orders, segment profit margin (Group profit from Operations, then Total Sectors profit), revenue, gross and pre-tax margins. CHEAP 100, RICH 5.
+  Prices: two factors Yahoo does not list are restored in retro_tool.py; the builder stops at the first (2013-07-08) until it is encoded. No SEC filings after 2014-05-16.
+  Before the firewall: ln -sfn SIE.DE.json retro/.cache/SIE.json. Method, sources and checks: retro/README.md, "SIE". Outcomes and FINDINGS.md are hindsight only.
 <!-- SIE notes end -->
 <!-- SU notes start -->
   SU (in progress)
