@@ -53,5 +53,5 @@ with that correction: two-year returns rose by 0.1 to 0.7 points and three-year 
 - For a cyclical company, a change from CHEAP to RICH that comes from a new, lower EPS while the price barely moves says little about value. The change of the anchor and the change of the price should be read apart.
 - A RICH label at a P/E near its median (16-19x here, percentiles 33-50) was the weakest label of the series: it came from the growth inputs, not from the multiple.
 - Orders turned before the label did: net bookings rose from €127M (Q4 2008) to €207M, €394M and €777M during 2009, while the class stayed RICH. The model shows these figures and does not score them.
-- Within each year the entry price ranked the two-year returns best (Spearman -0.92 in 2008, -0.91 in 2009). The adjusted gap had the right sign (+0.76, +0.69) but not across the two years together (+0.25), as the anchor changed between them; the proxy composite says nothing (0.00, +0.13).
+- Within each year the entry price ranked the two-year returns best (Spearman -0.92 in 2008, -0.91 in 2009). The adjusted gap had the right sign (+0.77, +0.69) but not across the two years together (+0.25), as the anchor changed between them; the proxy composite says nothing (0.00, +0.13).
 - One stock and one cycle: 105 overlapping weekly dates are about two independent two-year observations, not 105.
