@@ -88,14 +88,20 @@ def bump_guide(g):
         g["fy_growth_pct"] = [x + 5 for x in g["fy_growth_pct"]]
 
 
+def bump_restated(p):
+    for x in p["fy_actual"]["restates"].values():
+        x["eps"], x["revenue_eur_b"] = round(x["eps"] + 0.1, 2), x["revenue_eur_b"] + 0.5
+
+
 KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, revenue +10%", bump_print),
          "text": ("prints", lambda x: f"{x['quarter']} print, sentence on sales", lambda x: x.update(sales_note="CTRL")),
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} vintage, last year's EPS and revenue up", bump_vintage),
          "guide": ("guides", lambda x: f"guide for {x['quarter']} ({x['doc']})", bump_guide),
          "fy": ("prints", lambda x: f"{x['quarter']} full-year EPS +0.10", bump_fy),
+         "restated": ("prints", lambda x: f"{x['quarter']} restated earlier years, EPS and revenue up", bump_restated),
          "note": ("notes", lambda x: f"note of {x['published']} ({x['topic']})", lambda x: x.update(text="CTRL")),
          "dividend": ("dividends", lambda x: f"dividend rate of {x['published']}", lambda x: x.update(annual=round(x["annual"] + 0.1, 2)))}
-CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x)]
+CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "restated" or "restates" in x.get("fy_actual", {}))]
 
 
 K, N = map(int, os.environ.get("PART", "0/1").split("/"))
