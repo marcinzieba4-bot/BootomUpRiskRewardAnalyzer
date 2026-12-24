@@ -28,6 +28,7 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 | ASML | 2014-2017 | session_01XUZFMmAPWctLZ7W72wmmsy | 12-24 14:23 | running |
 | MRVL | 2018-2021 | session_01XUZFMjwz78i64ygUHM8hvN | 12-24 14:39 | running |
 | QCOM | 2018-2021 | session_01XUZFMiDGKeASdDUnF4dEJ8 | 12-24 14:40 | running |
+| TXN | 2018-2021 | session_01XUZFMkMJZUfYrgZJzGVziL | 12-24 14:42 | running |
 
 ## Decisions given to sessions
 
