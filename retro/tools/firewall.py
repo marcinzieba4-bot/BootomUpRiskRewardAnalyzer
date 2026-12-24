@@ -1488,6 +1488,9 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <PANW plant>
          # </PANW plant>
          # <SAP plant>
+         "SAP": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.002, sales_pct=-99.0, software_pct=-99.0, support_pct=-99.0,
+                     services_pct=-99.0, ssrs_pct=-99.0, op_margin=-50.0, op_margin_bp=-9999.0, pretax_margin=-50.0, pretax_margin_bp=-9999.0, eps_q=0.01, eps_q_prior=99.0,
+                     eps_basis="PLANTED", shares_m=1.0, shares_basis="PLANTED", ssrs_cc_pct=-99.0, ssrs_note="PLANTED", factors_note="PLANTED", next_print="PLANTED print"),
          # </SAP plant>
          # <CSCO plant>
          "CSCO": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
@@ -1915,6 +1918,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <PANW guide plant>
                # </PANW guide plant>
                # <SAP guide plant>
+               "SAP": dict(words="PLANTED", growth=[-99.0, -98.0], growth_quote="PLANTED", margin=[1.0, 2.0], margin_quote="PLANTED", margin_base=99.0,
+                           margin_base_note="PLANTED", margin_item_pp=0.0, reading="PLANTED"),
                # </SAP guide plant>
                # <CSCO guide plant>
                "CSCO": dict(quarter="Q9 FY99", words="PLANTED"),   # (CSCO 2008-2009) words only; numeric fields are refused
@@ -9390,6 +9395,29 @@ try:
     # <PANW firewall block>
     # </PANW firewall block>
     # <SAP firewall block>
+    if TICKER == "SAP":    # a later Q4 print with absurd full-year actuals for the year after the latest one public before the cutoff; a later vintage whose
+                           # every text and figure the models quote is planted; a later outlook with every figure for each year guided and for the
+                           # cutoff's and the next; a later dividend, event, name, split and distribution
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        q4 = copy.deepcopy(last)
+        q4.update(quarter=f"Q4 {y0 + 1}", fy=y0 + 1, q=4, fy_actual={
+            "fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "excluded": None, "normalization_note": "PLANTED", "revenue_eur_b": 0.01, "shares_m": 1.0,
+            "op_margin": -50.0, "op_margin_note": "PLANTED", "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "sales_growth": -60.0, "software_pct": -60.0,
+            "support_pct": -60.0, "tax_rate": 0.99, "tax_note": "PLANTED"})
+        f["prints"].append(q4)
+        w = {k: ("PLANTED" if isinstance(x, str) else x) for k, x in copy.deepcopy(v0).items()}
+        w.update(published=later, sources=[last["source"]], pe_window_start="2099-01-01", prev_fy_op_margin=-50.0, prev_fy_pretax_margin=-50.0, prev_fy_sales_growth=-60.0,
+                 prev_fy_software_pct=-60.0, prev_fy_support_pct=-60.0, tax_rate=0.99, fcf_b=99.0, cash_b=99.0, dividend_annual=9.99, services_share=99.0,
+                 excluded_years={}, groups=[["PLANTED", 1, -99]], **{k: {y: 0.01 for y in v0[k]} for k in ("eps_normalized", "revenue_eur_b", "shares_m")})
+        f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
+        f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]      # the generic plant's guides carry fields the builder refuses
+        for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
+        f["dividends"].append({"published": later, "source": last["source"], "annual": 9.99, "note": "PLANTED"})
+        f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED"})
+        for k in ("events", "splits", "distributions"):
+            f[k].append({"published": later, "effective": later, "ratio": 10, "in_price_series": True, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
     # </SAP firewall block>
     # <CSCO firewall block>
     if TICKER == "CSCO":   # (CSCO 2008-2009) planted words for every quarter a model can look ahead to, in the builder's own form, so a leak

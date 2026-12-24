@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  SAP  ·  SAP AG  ·  €34.12  ·  RETROSPECTIVE as of 2008-01-04
+  Signal: ◉ BUY   Ratio B: 0.04x   Adj gap: +1.64  [UNDERVALUED]
+  Point-in-time: 11 sources, latest published 2008-01-04; latest print Q3 FY07 (released 2007-10-18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2007E revenues, EUR bn  →  FY2009E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2007E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Software                  €     3.5  €   3.5  €   4.5      +0.0      +1.0
+    +10.4% revenues in FY06
+  Maintenance               €     4.0  €   4.0  €   5.1      +0.0      +1.1
+    +11.3% revenues in FY06
+  Consulting                €     2.6  €   2.6  €   3.4      +0.0      +0.8
+    +9.4% revenues in FY06
+  Training                  €     0.4  €   0.4  €   0.6      +0.0      +0.2
+    +11.8% revenues in FY06
+  Other                     €     0.1  €   0.1  €   0.1      +0.0      +0.0
+    +3.4% revenues in FY06
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    10.6  €  10.6  €  13.7      +0.0      +3.1
+  FY2007E = FY06 €9.40B × (1 + 13.0%: midpoint of the FY07 software and software-related service revenue outlook, applied to total revenue); split pro rata to FY06 revenue by line (SAP FY2006 20-F)
+  Q3 FY07 (released 2007-10-18): revenue €2.42B +9.4%; software +11.4%, support +12.9%, services +3.1%;
+  software and software-related service revenue +12.6% (+16% at constant currencies); operating margin 24.81% (+1.7bp); EPS €0.34 vs €0.30, basic, net income
+  By line: software €715M against €642M, support €978M against €866M, professional services €674M against €654M
+  FY07 outlook (Q3 FY07 release): 'refined its expectations by indicating that it now expects to reach the upper end of the range' — the 12% to 14% range for software and software-related service revenue at constant currencies stands, as the words give no new figure; no figure for EPS
+
+  FY2007E EPS check:  €10.6B × 28.4% pre-tax × (1−30.0%) ÷ 1.206B  =  €1.75  (FY2007E: no EPS outlook, FY06's €1.52 stands)
+  FY2009E BEAR check: €10.6B × 28.4% ÷ 1.199B  =  €1.76  (scenario €1.19)
+  FY2009E BULL check: €13.7B × 28.8% ÷ 1.199B  =  €2.31  (scenario €2.10)
+  Every 1pp of pre-tax margin ≈ €0.06 EPS ≈ €2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Software revenue growth            -30.0%  ≥-11.0%    ≥7.0%   ≥27.0%    +11.4%  ▲ BULL  ███░
+  Support revenue growth              -1.0%    ≥6.0%   ≥13.0%   ≥44.0%    +12.9%  ◦ BASE  ██░░
+  Total revenue growth               -22.0%   ≥-5.0%   ≥12.0%   ≥23.0%     +9.4%  ◦ BASE  ██░░
+  Services revenue growth            -35.0%  ≥-14.0%    ≥7.0%   ≥27.0%     +3.1%  ◦ BASE  ██░░
+  Operating margin change           -1200.0bp  ≥-530.0bp  ≥140.0bp  ≥510.0bp   -80.0bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   1.00 / 4.00  (back-solved from €34 + 15% hurdle)
+  SCA adjustment:    +0.24  ·  EPP-distance adj +0.20  →  Adj composite 2.64  →  Gap +1.64  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY06 software revenue +10.4%, support +11.3%, total +10.5%, operating margin 27.29%; Software 33% of FY06 revenue; Q3 operating margin 24.81% (+1.7bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 22.4x FY07E vs a 36.1x 9.7-yr median (2nd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: FY07 software and software-related service revenue outlook at constant currencies +12-14% vs a 13.3% 9-yr median  (-0.03 × 20%  =  -0.006)
+    +  FY06 year-end cash and cash equivalents €2.40B, FY06 free cash flow €1.48B, dividend €0.46 a year, SAP bought back shares for €1.15 billion in 2006  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Software revenue growth             +11.4%    -30.0%  -41.4%  New licences are the first thing cut
+  Support revenue growth              +12.9%     -1.0%  -13.9%  The installed base stops paying more
+  Total revenue growth                 +9.4%    -22.0%  -31.4%  Licences and projects fall together
+  Services revenue growth              +3.1%    -35.0%  -38.1%  Fewer installations, fewer projects
+  Operating margin change            -80.0bp  -1200.0bp  -1120.0bp  Costs run ahead of licence revenue
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€48  (model)  /  €29 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: software revenue growth went from +18.4% (Q2 FY07) to +11.4% (Q3 FY07);
+  the bear case needs the operating margin (+1.7bp on the year now) to
+  follow licence revenue down. The bear needs customers to stop
+  paying for support as well as for new licences.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €1.52  (FY2007E: no EPS outlook, FY06's €1.52 stands)
+  Min viable P/E at panic:          25x  [median of calendar-year P/E lows: 1998 56.1x, 1999 41.3x, 2000 57.8x, 2001 54.3x, 2002 25.5x, 2003 19.4x, 2004 27.6x, 2005 23.9x, 2006 22.7x, 2007 22.0x, 2008 22.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €38/share
+  Current €34 vs Updated EPP €38:  -10%  ✓ BELOW panic floor — deep-value zone
+  Bear €29 vs Updated EPP €38:  -24%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Software revenue growth                    -11.0      -22.4   BASE floor (vs +11 now)
+  Support revenue growth                       6.0       -6.9   BASE floor (vs +13 now)
+  Total revenue growth                        -5.0      -14.4   BASE floor (vs +9 now)
+  Services revenue growth                    -14.0      -17.1   BASE floor (vs +3 now)
+  Operating margin change                   -530.0     -450.0   BASE floor (vs -80 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €1.52 × (1+8.3%)² = €1.78
+  At 36x P/E (conservative):  €64/share
+  + Cumul. dividends (2yr):  +€0.95/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €64  (▲30 from €34)
+  Conservative total return:  +91% over 2yr  = +45%/yr
+
+  At 22.4x the multiple is already near its 36x median, so the conservative
+  case is a growth question: breakeven at 36x needs FY2009E EPS of €0.92,
+  i.e. -22.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €32.83  –  €43.03  (at 13th pct of range)
+  Annual dividend:      €0.46/share  (yield 1.3%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.32
+  1-sigma range (1yr):  €27  –  €42  (€34 ± 22%)
+  2-sigma range (1yr):  €19  –  €49
+  ────────────────────────────────────────────────────────────
+  Bear €29 requires:  ~0.7σ price move  (within normal vol range)
+  A business software company with a 0.3 beta: the stock is +2% off its March
+  low while software revenue growth went from +18.4% (Q2 FY07) to +11.4% (Q3 FY07).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.19  24.6x  €     29    14.7%     72.2%   -57.6pp  EPS -11.4%/yr (worst year FY97-FY06, capped at 0%); P/E to its 10th pct
+  BASE        1.85  36.1x  €     67    51.3%     20.7%   +30.6pp  EPS +10.3%/yr (FY07 software and support outlook + margin + buyback); P/E at its 9.7-yr median
+  BULL        2.10  75.7x  €    159    28.6%      5.9%   +22.7pp  EPS +17.6%/yr (FY97-FY06 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.89  95.7x  €    372     5.4%      1.1%    +4.3pp  EPS +60.0%/yr (best 2-yr run FY97-FY06, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €104  /  Market EV: €48  /  Current: €34
+  Conservative EV (2yr, ④): €64 + €0.95 divs = €65 total value
+  Downside (→ Bear €29): 15.0%   Upside (→ Bull €159): 366.0%   Ratio B 0.04x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from €34 the market needs €45 in two years —
+  at or below the BASE case. That is a market composite of 1.00 against a model
+  read of 2.64: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.04x     -10%    +1.64  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.01x     -10%    +1.59  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.15x     -10%    +1.16  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.03x     -10%    +1.42  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.05x     -10%    +1.42  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.04x     -10%    +1.94  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.04x     -20%    +1.64  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.04x     -10%    +1.64  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY07 print (the release gives no date) — the next read on software revenue (+11.4% now) and the outlook
+  (2) Support revenue — +12.9% in Q3 FY07: the recurring base under the licence cycle
+  (3) The FY07 outlook: 'refined its expectations by indicating that it now expects to reach the upper end of the range' (Q3 FY07 release)
+  (4) Operating margin — 24.81% in Q3 FY07 (+1.7bp); FY07 operating margin outlook 26-27% against 27.3%, Q3 FY07 release
+  (5) Capital return at 22x — dividend €0.46 a year; SAP bought back shares for €1.15 billion in 2006: management's own read of the multiple
+  ◉ BUY  |  EPP floor €38  |  ADD below ~€57  |  TRIM above €159
+════════════════════════════════════════════════════════════════════════
+

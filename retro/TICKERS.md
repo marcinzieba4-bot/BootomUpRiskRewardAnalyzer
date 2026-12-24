@@ -5951,7 +5951,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   PANW (in progress)
 <!-- PANW notes end -->
 <!-- SAP notes start -->
-  SAP (in progress)
+  SAP (SAP AG, Xetra: SAP, Yahoo SAP.DE, euros; CIK 1000184), the hundred-and-seventy-first ticker, sits in `staging/retrospective/SAP` (2008-01-04 to 2009-12-30, 105 weekly dates).
+  Facts only from its 20-Fs and results 6-Ks. Calendar years; U.S. GAAP diluted EPS throughout (IFRS starts with the FY2009 report, in the next range), years printed before the bonus shares of December
+  2006 divided by four. Yahoo's closes before 2000-01-03 are a third too high (divided by nine, not twelve): `price_series_fix` corrects them in `build_sap.py` only, retro_tool.py is unchanged.
+  No outlook gives EPS, so the last full year's stands. BASE is the outlook for software and software-related service revenue at constant currencies plus the operating margin step; from 2008-10-28 the
+  range under the margin outlook serves, and the 2009 restructuring points SAP states are added back. FY2002 is a near case of the one-off test and is kept.
+  Signals: software, support, total and services revenue, operating margin. CHEAP and BUY on all 105 dates, because the ten-year window holds the multiples of 1998-2002: the class says nothing about timing
+  (a three-year window moves 23 dates to RICH). Before the firewall: ln -sfn SAP.DE.json retro/.cache/SAP.json. Method, sources and checks: retro/README.md, "SAP". Outcomes and FINDINGS.md are hindsight only.
 <!-- SAP notes end -->
 <!-- CSCO notes start -->
   CSCO (Cisco Systems, Inc., Nasdaq: CSCO, CIK 858877), the hundred-and-seventy-second ticker, sits in `staging/retrospective/CSCO` (2008-01-04 to 2009-12-31, 105 dates,
