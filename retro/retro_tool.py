@@ -639,7 +639,7 @@ def cmd_series(ticker):
     # Match the most recent full report by source ID. An exhibit title
     # can omit the quarter or say "preliminary results" for the next one.
     print_ids = {}
-    if ticker.upper() in ("TTWO", "TMUS", "VZ", "T", "DTEGY", "EA"):
+    if ticker.upper() in ("TTWO", "TMUS", "VZ", "T", "DTEGY", "EA", "ADS", "MBG", "RHM"):
         path = os.path.join(ROOT, "retro", "facts", ticker.upper() + ".json")
         with open(path, encoding="utf-8") as fh:
             print_ids = {p["source"]: p["quarter"] for p in json.load(fh)["prints"]}
