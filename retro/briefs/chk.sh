@@ -47,7 +47,7 @@ if [ -z "$ND" ]; then echo "== no new dates (gate only): run --weekly, --gate-md
   ls $A/$T | tr '\n' ' '; echo; echo "== end $T $RG"; exit 0; fi
 F=$(echo "$ND" | head -1); python3 retro/retro_tool.py --archive $A run $F --no-index > $S/r0 2>&1 || tail -5 $S/r0
 echo "-- rebuild (all dates) and point-in-time run (new dates)"
-rm -rf $W/.rb; mkdir $W/.rb; echo "$AD" | split -n l/3 - $W/.rb/d_; echo "$ND" | sed 1d | split -n l/3 - $W/.rb/n_
+rm -rf $W/.rb; mkdir $W/.rb; echo "$AD" | split -n l/4 - $W/.rb/d_; echo "$ND" | sed 1d | split -n l/4 - $W/.rb/n_
 python3 retro/build_$lo.py $(echo "$AD" | head -1) --out $W/.rb/warm > $W/.rb/warm.log 2>&1 || echo "!! first build failed"   # fills the price cache once, before the parallel parts
 for p in $W/.rb/d_*; do ( python3 retro/build_$lo.py $(cat $p) --out $W/.rb/out > $p.log 2>&1 || { echo "!! build failed $p"; tail -3 $p.log; } ) & done; wait
 bad=0; for d in $AD; do cmp -s $A/$T/$d/model.py $W/.rb/out/$d/model.py || { bad=$((bad+1)); [ $bad -le 5 ] && echo "!! differs $d"; }; done; echo "rebuild: $(echo "$AD" | wc -l) dates, $bad differ"
@@ -55,8 +55,9 @@ for p in $W/.rb/n_*; do ( [ -s $p ] && { python3 retro/retro_tool.py --archive $
 git checkout -q -- $A/index.json 2>/dev/null
 echo "run: files changed beside the day stamp: $(git diff -U0 -- $A/$T | grep -E '^[+-] ' | grep -v '"generated"' | wc -l)"; git status --short | grep -v '^ M' | grep -v '.rb' | head -5
 S0=$(echo "$ND" | head -1 | xargs -r basename)
-echo "-- leak_scan"; ( python3 retro/tools/leak_scan.py $T --from $S0 --show 60 2>&1 | cut -c1-260 | tail -40 ) 
-echo "-- forward_refs"; ( python3 retro/tools/forward_refs.py $T --from $S0 2>&1 | cut -c1-260 | tail -15 )
+python3 retro/tools/leak_scan.py $T --from $S0 --show 60 > $W/.rb/leak.log 2>&1 & python3 retro/tools/forward_refs.py $T --from $S0 > $W/.rb/fwd.log 2>&1 & wait
+echo "-- leak_scan"; cut -c1-260 $W/.rb/leak.log | tail -40
+echo "-- forward_refs"; cut -c1-260 $W/.rb/fwd.log | tail -15
 echo "-- outcomes with a bar of today or later, classes, tiers"
 grep -lE "\"date\": \"(2026-12-2[4-9]|2026-12-3|2027)" $A/$T/20*/outcome.json 2>/dev/null | wc -l
 python3 -I - $A/$T $S0 <<'PY'
