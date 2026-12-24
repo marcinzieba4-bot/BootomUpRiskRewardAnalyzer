@@ -328,6 +328,7 @@ MISSTATED_DIVIDENDS = {
     "FER.MC": (("2023-07-05", 0.244, 0.2871),),
     "ETN": (("2020-05-13", 0.073, 0.73),),
     "SU.PA": (("2014-05-14", 2.292, 1.87), ("2018-05-02", 0.19, 2.20)),
+    "ASML.AS": (("2008-04-07", 0.275974, 0.25 * 100 / 77), ("2010-03-26", 0.220779, 0.20 * 100 / 77), ("2011-04-26", 0.441558, 0.40 * 100 / 77)),
 }
 
 
@@ -342,6 +343,9 @@ def gross_dividend(symbol, data):
     SU.PA: Schneider Electric's release of 2014-05-07 on its shareholders' meeting (FCECO033504_20140507.pdf on echanges.dila.gouv.fr) states a dividend
     of EUR 1.87 a share, payable on 2014-05-19; Yahoo lists EUR 2.292. The Annual Report 2018 (se.com) states EUR 2.20 a share paid in 2018 for 2017;
     Yahoo lists EUR 0.19. Scoring only.
+    ASML.AS: ASML's 20-F for 2011 (0001193125-12-058548) prints dividends of EUR 0.25, 0.20 and 0.40 a share for 2007, 2009 and 2010; they were paid in
+    May 2008 (20-F 0001156973-09-000036), April 2010 (0000950123-11-013996) and 2011 (EUR 172.6 million). Yahoo lists 85% of each, net of the 15% Dutch
+    withholding tax, on the basis of its closes, which the 77-for-100 exchange of November 2012 divides by 0.77. The other amounts are gross. Scoring only.
     """
     offset = data["meta"]["gmtoffset"]
     divs = data.get("events", {}).get("dividends", {})

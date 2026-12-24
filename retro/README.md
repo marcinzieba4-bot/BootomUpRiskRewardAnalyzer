@@ -113389,7 +113389,8 @@ Friday's model still has the release's figures (€1.47 instead of €1.44). FY2
 **Prices.** Yahoo `ASML.AS`, Euronext Amsterdam. Yahoo books a factor of 8:9 on 2007-10-01.
 - **What it was:** nine shares became eight and €2.04 a share was repaid; the FY2007 20-F says the steps "in substance constitute a synthetic share buyback".
 - **EPS was not restated:** the FY2007 and FY2008 20-Fs print €0.49 and €0.64 for FY2004 and FY2005, as before. Their price tables are not restated either.
-- **So one basis means closes as traded against EPS as printed.** `price_series_fix` undoes the factor on the days before 2007-10-01, in the builder only; `retro_tool.py` is unchanged and its checks and outcomes use no day before 2008.
+- **So one basis means closes as traded against EPS as printed.** `price_series_fix` undoes the factor on the days before 2007-10-01, in the builder only; `retro_tool.py`'s checks and outcomes use no day before 2008.
+- **Scoring only:** `retro_tool.py` holds two entries for ASML.AS, which no model or fact uses: `UNLISTED_DIVIDENDS` adds the repayment of €9.18 a share of 2012-11-26, and `MISSTATED_DIVIDENDS` puts back the gross dividends paid in 2008, 2010 and 2011, which Yahoo lists after 15% withholding tax.
 - **Proof:** the highest and lowest close of each year 2004-2008 and of each of the 20 quarters, and the five year-end closes, equal the 20-Fs' to the cent. The builder checks the years a public 20-F prints.
 - **Before 2004 the vendor's series is not reliable:** its closes before 2000 are a third of the printed ones (the split of April 2000 taken twice) and those of 2000-2003 differ by up to 14%. No day before 2004-01-01 enters a model.
 - Volatility and beta take the one-day step of 2007-10-01 as traded (+1.9%; about -0.7% with the repayment).
@@ -113438,7 +113439,7 @@ Friday's model still has the release's figures (€1.47 instead of €1.44). FY2
 - **CYCLICAL, risk 2,** on each 20-F's "The Semiconductor Industry is Highly Cyclical and We May Be Adversely Affected" and "we are subject to the industry's business cycles" (label only; a stricter reading of the MU rule would say DURABLE).
   OFFSHORE is scoped to IT services. The builder refuses events, changes of name, new price factors and later themes until encoded.
 - **Net share change:** diluted counts include the convertible notes in some years (543 million in FY2005, 434 million in FY2008), as published; the term is between -2.0% and +2.8% a year and moves no class.
-- **Anachronisms:** TWINSCAN NXT, TWINSCAN NXE, YieldStar and TWINSCAN EXE, each from its earliest EDGAR full-text hit under the CIK. No fact sheet, builder or template holds one; the models of other tickers are not in this checkout, so the coordinator's merge must search them.
+- **Anachronisms:** TWINSCAN NXT, TWINSCAN NXE, YieldStar and TWINSCAN EXE, each from its earliest EDGAR full-text hit under the CIK. No fact sheet, builder or template holds one; the coordinating session searched every other ticker's models (2026-12-24) and found none.
 
 **Results.** CHEAP and BUY on the 54 dates to 2009-01-09, RICH on the 51 from 2009-01-16 (AVOID 39, WATCHLIST 10, ACCUMULATE 2).
 

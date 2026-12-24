@@ -26,19 +26,19 @@
   "2y": {
    "date": "2011-01-14",
    "price": 29.95,
-   "dividends": 0.37,
-   "total_return_pct": 144.5,
+   "dividends": 0.4,
+   "total_return_pct": 144.8,
    "benchmark_total_return_pct": 57.2,
-   "excess_pct": 87.3,
+   "excess_pct": 87.5,
    "hurdle_pct": 32.2
   },
   "3y": {
    "date": "2012-01-16",
    "price": 33.35,
-   "dividends": 0.71,
-   "total_return_pct": 174.7,
+   "dividends": 0.8,
+   "total_return_pct": 175.4,
    "benchmark_total_return_pct": 59.7,
-   "excess_pct": 115.0,
+   "excess_pct": 115.7,
    "hurdle_pct": 52.1
   }
  },

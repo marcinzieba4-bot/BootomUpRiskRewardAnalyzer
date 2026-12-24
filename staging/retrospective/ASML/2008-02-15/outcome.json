@@ -8,37 +8,37 @@
   "6m": {
    "date": "2008-08-15",
    "price": 16.78,
-   "dividends": 0.21,
-   "total_return_pct": 1.1,
+   "dividends": 0.25,
+   "total_return_pct": 1.4,
    "benchmark_total_return_pct": -2.7,
-   "excess_pct": 3.9,
+   "excess_pct": 4.1,
    "hurdle_pct": 7.2
   },
   "1y": {
    "date": "2009-02-13",
    "price": 13.91,
-   "dividends": 0.21,
-   "total_return_pct": -15.9,
+   "dividends": 0.25,
+   "total_return_pct": -15.7,
    "benchmark_total_return_pct": -36.7,
-   "excess_pct": 20.8,
+   "excess_pct": 21.1,
    "hurdle_pct": 15.0
   },
   "2y": {
    "date": "2010-02-15",
    "price": 22.61,
-   "dividends": 0.41,
-   "total_return_pct": 37.1,
+   "dividends": 0.45,
+   "total_return_pct": 37.3,
    "benchmark_total_return_pct": -16.4,
-   "excess_pct": 53.5,
+   "excess_pct": 53.7,
    "hurdle_pct": 32.2
   },
   "3y": {
    "date": "2011-02-15",
    "price": 32.15,
-   "dividends": 0.58,
-   "total_return_pct": 94.8,
+   "dividends": 0.65,
+   "total_return_pct": 95.2,
    "benchmark_total_return_pct": 3.7,
-   "excess_pct": 91.1,
+   "excess_pct": 91.5,
    "hurdle_pct": 52.1
   }
  },
