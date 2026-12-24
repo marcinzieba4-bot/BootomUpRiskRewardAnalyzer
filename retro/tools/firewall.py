@@ -1578,6 +1578,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                                sga_k=50, sga_prior_k=50, inventory_k=900, inventory_prior_k=100)),
          # </MRVL plant>
          # <ASML plant>
+         "ASML": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", sales_b=0.00001, sales_pct=-99.0, seq_pct=-99.0, gross_margin=10.0, gross_margin_bp=-4000.0, op_margin=-90.0,
+                      op_margin_bp=-11000.0, opex_pct=0.0, opex_gap_pp=99.0, inventory_b=0.0009, inventory_pct=800.0, inventory_gap_pp=899.0, eps_q=0.01, eps_q_prior=9.99,
+                      sales_note="PLANTED", margin_note="PLANTED", inventory_note="PLANTED", eps_note="PLANTED", activity_note="PLANTED", diluted_shares_m=1.0, cash_text="PLANTED",
+                      debt_note="PLANTED", next_print="PLANTED", cash_return_text="PLANTED", note="PLANTED", outlook="PLANTED",
+                      raw=dict(sales_k=10, sales_prior_k=1000, sales_m=1.0, sales_prev_q_m=100.0, gross_profit_k=1, gross_profit_prior_k=500, op_income_k=-9, op_income_prior_k=200,
+                               rd_k=100, rd_prior_k=100, sga_k=100, sga_prior_k=100, inventory_m=0.9, inventory_prior_m=0.1)),   # (ASML 2008-2009)
          # </ASML plant>
          "DVN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
@@ -2020,6 +2026,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                "MRVL": dict(doc="PLANTED", quarter="Q2 FY99", words="PLANTED"),
                # </MRVL guide plant>
                # <ASML guide plant>
+               "ASML": dict(quarter="Q1 FY99", quote="PLANTED", display="PLANTED"),   # (ASML 2008-2009)
                # </ASML guide plant>
                "DVN": dict(display="PLANTED", unused="PLANTED"),
                "COP": dict(display="PLANTED", unused="PLANTED", q=None),
@@ -9980,6 +9987,34 @@ try:
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
     # </MRVL firewall block>
     # <ASML firewall block>
+    if TICKER == "ASML":   # absurd full-year actuals on a later Q4 print for the year after the latest one public before CUTOFF and on one that excludes its own
+                           # year; a later vintage whose every text and figure the models quote is planted, excluding a year; a later outlook in each form for
+                           # every quarter and year guided and for those after the latest print; a later dividend, note, event and change of name (ASML 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        public_ = [p for p in f["prints"] if p["published"] < cutoff]
+        y0 = max([int(y) for y in [*v0["eps_normalized"], *v0["eps_excluded"]]] + [p["fy_actual"]["fy"] for p in public_ if p.get("fy_actual")]) + 1
+        fa = {"fy_label": "FY99", "eps_normalized": 0.01, "revenue_eur_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED",
+              "pretax_margin": -99.0, "pretax_margin_note": "PLANTED", "gross_margin": 1.0, "sales_growth": -99.0, "tax_rate": 0.99, "tax_note": "PLANTED"}
+        for y, extra in ((y0, {}), (2098, {"eps_normalized": None, "excluded_note": "PLANTED"})):
+            q4 = copy.deepcopy(last)
+            q4.update(quarter=f"Q4 FY{y % 100:02d}", fy=y, q=4, fy_actual={"fy": y, **fa, **extra})
+            f["prints"].append(q4)
+        lp = max(public_, key=lambda p: p["published"])
+        nxt_ = f"Q{lp['q'] % 4 + 1} FY{(lp['fy'] + (lp['q'] == 4)) % 100:02d}"
+        f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]
+        for q in sorted({g["quarter"] for g in f["guides"]} | {nxt_}):
+            for form in ({}, {"bound": True}, {"fy_growth_pct": [-99, -98]},
+                         {"level_m": [10, 20], "prior_label": "PLANTED", "prior_sales_m": 1000.0, "prior_source": last["source"], "yoy_pct": [-99.0, -98.0]}):
+                f["guides"].append({"fy": 2000 + int(q[-2:]), "published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "quote": "PLANTED", "display": "PLANTED", **form})
+        f["dividends"].append({"published": later, "source": last["source"], "annual": 9.99, "note": "PLANTED"})
+        for t_ in ("history", "action"):
+            f["notes"].append({"published": later, "source": last["source"], "topic": t_, "text": "PLANTED"})
+        for k_ in ("events", "company_names"):
+            f[k_].append({"published": later, "source": last["source"], "name": "PLANTED", "note": "PLANTED"})
+        v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "pe_window_start")})
+        v.update(kind="DURABLE", prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_gross_margin=1.0, prev_fy_sales_growth=-99.0, tax_rate=0.99, fcf_b=-99.0, dividend_annual=9.99,
+                 groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"},
+                 revenue_eur_b={y: 0.01 for y in v["revenue_eur_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
     # </ASML firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:

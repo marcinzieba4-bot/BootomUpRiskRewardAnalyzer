@@ -1,0 +1,198 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ASML",
+ "company": "ASML Holding N.V.",
+ "as_of": "2009-01-30",
+ "price_date": "2009-01-30",
+ "price": 13.01,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with ASML's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "The FY2008 20-F calls ASML 'one of the world’s leading providers of advanced technology systems for the semiconductor industry' and names as a risk: 'The Semiconductor Industry is Highly Cyclical and We May Be Adversely Affected by Any Downturn'; 'As a supplier to the global semiconductor industry, we are subject to the industry’s business cycles, the timing, duration and volatility of which are difficult to predict.' It adds: 'A High Percentage of Net Sales Is Derived from a Few Customers'. No disruption theme in the registry covers lithography systems on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "The FY2008 20-F calls ASML 'one of the world’s leading providers of advanced technology systems for the semiconductor industry' and names as a risk: 'The Semiconductor Industry is Highly Cyclical and We May Be Adversely Affected by Any Downturn'; 'As a supplier to the global semiconductor industry, we are subject to the industry’s business cycles, the timing, duration and volatility of which are difficult to predict.' It adds: 'A High Percentage of Net Sales Is Derived from a Few Customers'. No disruption theme in the registry covers lithography systems on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'). cyclical (obsolescence risk 2/5); price rich; Ratio B 1.32x; +17% to EPP floor; model-vs-market gap -0.90; conservative 2yr +11%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.32,
+  "ratio_b_fmt": "1.32x",
+  "epp": 11.1,
+  "epp_gap_pct": 17.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.65,
+  "sca": 0.045,
+  "adj_composite": 1.695,
+  "market_composite": 2.59,
+  "adj_gap": -0.9,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 11.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.2,
+    "pe": 13.3,
+    "price": 2.66,
+    "desc": "EPS -47.5%/yr (worst year FY04-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.04,
+    "pe": 19.4,
+    "price": 0.78,
+    "desc": "EPS -76.5%/yr (Q1 FY09 outlook YoY + margin + buyback); P/E at its 5.1-yr median"
+   },
+   "BULL": {
+    "eps": 0.91,
+    "pe": 22.9,
+    "price": 20.84,
+    "desc": "EPS +10.9%/yr (FY04-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.9,
+    "pe": 26.6,
+    "price": 50.54,
+    "desc": "EPS +60.4%/yr (best 2-yr run FY04-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.32,
+   "epp_gap_pct": 17.2,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.9,
+   "epp_gap_pct": 17.2,
+   "adj_gap": -0.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 11.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.26,
+   "epp_gap_pct": 17.2,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.21,
+   "epp_gap_pct": 17.2,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.45,
+   "epp_gap_pct": 17.2,
+   "adj_gap": -0.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.32,
+   "epp_gap_pct": 17.2,
+   "adj_gap": -0.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.32,
+   "epp_gap_pct": -2.3,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.32,
+   "epp_gap_pct": 17.2,
+   "adj_gap": -0.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ASML (retrospective, 2009-01-30) ◐ WATCHLIST — Ratio B 1.32x (79.6% downside to Bear €2.66 / +60.2% upside to Bull €20.84) | Adj composite 1.69 vs market 2.59: gap -0.90 [OVERVALUED] | +17% above the EPP floor €11.10 (15x FY09E €0.74) | Conservative 2-yr case: +11.2% total (+5.6%/yr) | At 17.6x FY09E the 15% hurdle price €17.21 sits between the BASE and BULL cases; revenue -48.3% YoY in Q4 FY08, forward revenues -80.4% to -78.2% (Q1 FY09 net sales outlook (release of 2009-01-15)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AM17",
+   "published": "2009-01-26",
+   "filed": "accepted 2009-01-24 02:20 Amsterdam time, not a trading day: counted from the next one",
+   "title": "ASML Holding N.V., FY2008 Form 20-F (accession 0001156973-09-000036)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000115697309000036/u06035e20vf.htm",
+   "supports": "the FY2008 history vintage, with FY2006 and FY2007 as restated; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM16",
+   "published": "2009-01-15",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Q4 and full-year 2008 results (Form 6-K, accession 0001156973-09-000018)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000115697309000018/u06089exv99w1.htm",
+   "supports": "the Q4 2008 print, the FY2008 figures, the dividend proposed for 2008 and the outlook for Q1 2009"
+  },
+  {
+   "id": "AM14",
+   "published": "2008-10-15",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Q3 2008 results (Form 6-K, accession 0001156973-08-000868)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000115697308000868/u56735exv99w1.htm",
+   "supports": "the Q3 2008 print, FY2008 net sales and the outlook for Q4 2008"
+  },
+  {
+   "id": "AM7",
+   "published": "2007-09-25",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Confirms Record Date for Capital Repayment and Reverse Stock Split (Form 6-K, accession 0001156973-07-001476)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000115697307001476/u53770exv99w5.htm",
+   "supports": "the repayment of EUR 2.04 a share and the exchange of shares"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-01-30",
+   "title": "Yahoo Finance daily prices, ASML.AS and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ASML.AS/history",
+   "supports": "close €13.01 as traded on AS_OF (the exchange of shares of 2007-10-01 undone on the days before it), 52-week range, realized vol, beta, the 5.1-yr P/E distribution from 2004-01-01"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}
