@@ -10,6 +10,7 @@ fields too; the dividend becomes $9.99; each note's text and each new name chang
 
     --start 2010-01-01 --end 2013-12-31 --from 2009-07-01 --to 2013-12-31      # ETN 2010-2013
     --start 2014-01-01 --end 2017-12-31 --from 2013-07-01 --to 2017-12-31      # ETN 2014-2017
+    --start 2018-01-01 --end 2021-12-31 --from 2017-07-01 --to 2021-12-31      # ETN 2018-2021 (PART/PARTS as --part 0 --parts 4 runs a share)
 """
 import argparse
 import contextlib
@@ -35,6 +36,8 @@ ap.add_argument("--from", dest="frm", default="2007-07-01")
 ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
+ap.add_argument("--part", type=int, default=0)
+ap.add_argument("--parts", type=int, default=1)
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -74,7 +77,10 @@ def bump_recast(x):
 
 def bump(k, by):
     def f(g):
-        if k in ("outgrow_m", "core_m", "fx"):
+        if k == "withdrawn":
+            g[k] = []
+            return
+        if k in ("outgrow_m", "core_m", "fx", "deals"):
             g[k] += by
             return
         t = g[k]["pct"] if k == "q_markets" else g[k]
@@ -82,7 +88,7 @@ def bump(k, by):
     return f
 
 
-G = {"core_m": 500, "eps_guide": 0.1, "op_eps_guide": 0.1, "markets": 5, "outgrow_m": 500, "reported": 5, "q_markets": 5, "organic": 5, "fx": -5}
+G = {"core_m": 500, "eps_guide": 0.1, "op_eps_guide": 0.1, "markets": 5, "outgrow_m": 500, "reported": 5, "q_markets": 5, "organic": 5, "fx": -5, "deals": -5, "withdrawn": 0}
 KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, net sales +10%", bump_print),
          "text": ("prints", lambda x: f"{x['quarter']} print, sentence on markets", lambda x: x.update(outlook="CTRL")),
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} vintage, last year's EPS and net sales up", bump_vintage),
@@ -107,11 +113,11 @@ if __name__ == "__main__":
     base = build_all(facts0)
     bad = inert = 0
     with Pool(min(4, os.cpu_count() or 1)) as pool:
-        for name, published, res in pool.imap(control, CS):
+        for name, published, res in pool.imap(control, CS[a.part::a.parts]):
             ch = [d for d in dates if res[d] != base[d]]
             early = [d for d in ch if d < published]
             bad += bool(early)
             inert += not ch
             print(f"{name:<52} {published}  changed {len(ch):>3}  {ch[0] + ' .. ' + ch[-1] if ch else 'inert'}{'  EARLIER DATES CHANGED: ' + str(early[:3]) if early else ''}")
-    print(f"{len(CS)} controls: {bad} change an earlier date, {inert} inert")
+    print(f"{len(CS[a.part::a.parts])} controls: {bad} change an earlier date, {inert} inert")
     sys.exit(bool(bad))
