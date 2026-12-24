@@ -6100,7 +6100,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 375, FAIR 51, RICH 564.
 <!-- INTU notes end -->
 <!-- QCOM notes start -->
-  QCOM (in progress)
+  QCOM (Qualcomm, Nasdaq; fiscal year to the last Sunday in September) **2008-2009** (105 dates, none refused; `gen_qcom.py`): EPS is GAAP diluted from continuing operations (the pro forma
+  figures also leave out share-based compensation: display only). FY2001 is a loss and takes the years before it, so the history and the P/E window start with FY2002 (2001-10-01); FY2009's $0.95 is
+  kept (the Broadcom settlement and the Korean fine are below the one-off test). Current-FY EPS is the GAAP range's midpoint; from 2009-01-29 to the Q4 FY09 release the company gives no EPS guidance,
+  so FY2008's $1.90 stands. BASE is the next quarter's GAAP revenue range against the year-ago quarter; the July 2008 release gives none, so its own growth stands in. No margin is derived from the
+  operating income ranges. Signals: the MU, NVDA and LRCX set; MSM shipments, device sales and segments are text. DURABLE, no theme live. Dividend from the first filing that states each rate.
+  CHEAP on 96 dates, FAIR on the last 9 (from 2009-11-06, when FY2009's halved EPS becomes the worst year). Largest calls: FY2009 (9 classes), FY2002 kept (15), no derived margin (9).
+  Every Q4 print has its 10-K the same evening. The 10-K/A of 2009-12-22 changes no figure. Details: README, "QCOM".
 <!-- QCOM notes end -->
 <!-- TXN notes start -->
   TXN (in progress)
