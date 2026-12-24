@@ -267,7 +267,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if dists:
         assert not gate(as_of, facts), gate(as_of, facts)
         px = {d: (tuple(v * yahoo[since] for v in hlc) if d < since else hlc) for d, hlc in px.items()}
-    names = [x for x in facts["company_names"] if x["effective"] <= as_of and x["published"] <= as_of]
+    names = [x for x in facts["company_names"] if x["published"] <= as_of and x["effective"] <= as_of]
     for kind in ("events",):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the RTX builder has no encoding for {kind}; decide one first")
