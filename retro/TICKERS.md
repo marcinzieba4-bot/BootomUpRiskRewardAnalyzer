@@ -5705,6 +5705,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   are under half of each year, and the adjusted figures of the January 2016 slides leave out pension cost too. The anchor stays the GAAP guide, with $3.47 of charges in it from July 2016 (48 classes with 2015's charges added back). Four 8-Ks on
   charges are words. The services segment of the Q3 2017 release is a recast vintage of 2017-10-25 (segment lines only). ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope; the builder refuses dates from 2020 (EV).
   RICH 133, FAIR 70, CHEAP 5 (January and February 2016); 2017 is RICH on all 52 dates, and no tested call moves one after 2017-02-10 (README, "BA 2014-2017"). The tax law of December 2017 enters with the Q4 2017 release, in the next range.
+  2018-2021: 209 more weekly dates to 2021-12-31, none refused (`gen_ba_2018.py`). 2017 ($13.43, restated to $13.85 from 2019-01-30) and 2018 ($17.85) are GAAP; the 2018 guide is read on 2017 as restated for the new revenue standard.
+  The 2019 range is void from the Q1 2019 release ("does not reflect 737 MAX impacts"), and 2019 and 2020 are excluded as losses, on core EPS too. So 2018's $17.85 is the anchor from 2019-04-25 to the end, and BASE the latest quarter's
+  revenue growth. No dividend from 2020-03-23. EV and CRYPTO are out of scope; the builder refuses dates from 2022-11-30 (GENAI). RICH 110, CHEAP 85, FAIR 14; CHEAP in 2020-2021 means cheap against 2018's earnings (78 classes move with
+  a derived 2019 EPS, 33 if the 2019 range stood). RICH often comes with tier BUY: the class reads a negative BASE, the tier does not (README, "BA 2018-2021").
 <!-- BA notes end -->
 <!-- ETN notes start -->
   ETN (Eaton Corporation, NYSE: ETN, CIK 31277) is in staging for 2008-2009: 105 weekly dates, 2008-01-04 to 2009-12-31, none refused. Calendar year; the EMR
