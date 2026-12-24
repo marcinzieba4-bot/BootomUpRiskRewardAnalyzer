@@ -4,9 +4,10 @@ the range, and require that no model dated before the fact's publication changes
 does (a fact that changes nothing is 'inert').
 
     python3 retro/generators/ads/controls_ads.py [--from 2006-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    python3 retro/generators/ads/controls_ads.py --from 2010-01-01 --to 2013-12-31 --start 2008-01-01 --end 2013-12-31      # the facts of 2010-2013
 
 Each print's gross profit is raised EUR 100M (its margin re-derived), its currency-neutral growth lowered 5 points and its order backlogs 9; a named
-operating margin is raised one point; each vintage's last-year EPS is raised 0.01; each outlook's words and each dated note are replaced; each
+operating margin is raised one point; an earnings range is raised 0.50 and an operating margin outlook one point; each vintage's last-year EPS is raised 0.01; each outlook's words and each dated note are replaced; each
 dividend is set to 9.99. The last part also asserts that every weekly date behind a print that was not reached is refused.
 PART=k/n runs every nth control (independent parts, so they can run side by side).
 """
@@ -77,6 +78,8 @@ for i, p in enumerate(facts0["prints"]):
     if inside(p):
         for what, fn in (("gross profit +100", gross), ("currency-neutral growth -5 points", forward), ("order backlogs -9 points", backlog)) + (
                 (("named operating margin +1 point", margin),) if p["margin_guide"] is not None else ()):
+            if fn is backlog and p["backlog_pct"] is None:
+                continue
             cs.append((f"{p['quarter']} print of {p['published']}, {what}", p["published"], lambda f, i=i, fn=fn: fn(f["prints"][i])))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
@@ -87,6 +90,9 @@ for i, g in enumerate(facts0["guides"]):
     if inside(g):
         cs.append((f"FY{g['fy']} outlook ({g['doc']}), words replaced", g["published"],
                    lambda f, i=i: f["guides"][i].update(words="CONTROL", doc="CONTROL")))
+        for k, x in (("eps", 0.5), ("op_margin", 1.0)):
+            if k in g:
+                cs.append((f"FY{g['fy']} outlook ({g['doc']}), {k} +{x}", g["published"], lambda f, i=i, k=k, x=x: f["guides"][i].update({k: [v + x for v in f["guides"][i][k]]})))
 for i, x in enumerate(facts0["notes"]):
     if inside(x):
         cs.append((f"{x['kind']} note of {x['published']}, text replaced", x["published"], lambda f, i=i: f["notes"][i].update(text="CONTROL")))
