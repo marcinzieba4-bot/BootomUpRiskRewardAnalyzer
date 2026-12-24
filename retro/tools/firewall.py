@@ -1408,6 +1408,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <RHM plant>
          # </RHM plant>
          # <ORLY plant>
+         "ORLY": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0, comps_pct=-60.0,
+                      comps_note="PLANTED", gross_margin=1.0, gross_margin_bp=-999.0, op_margin=-50.0, op_margin_bp=-999.0,
+                      inventory_pct=99.0, inventory_gap_pp=99.0, eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED", diluted_shares_m=1.0,
+                      cash_b=99.0, debt_b=99.0, next_print="PLANTED", cash_return_text="PLANTED", period_end="PLANTED", op_margin_note="PLANTED",
+                      growth_note="PLANTED", rows=["PLANTED"], quotes=["PLANTED"],
+                      raw=dict(sales_k=1, sales_prior_k=99, gross_k=1, gross_prior_k=98, opinc_k=1, opinc_prior_k=90, inv_k=9, inv_prior_k=1, diluted_shares_k=1)),
          # </ORLY plant>
          # <ADS plant>
          # </ADS plant>
@@ -1796,6 +1802,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <RHM guide plant>
                # </RHM guide plant>
                # <ORLY guide plant>
+               "ORLY": dict(eps_guide_note="PLANTED", eps_guide_gaap=[0.1, 0.2], fy_words="PLANTED", quotes=["PLANTED"]),
                # </ORLY guide plant>
                # <ADS guide plant>
                # </ADS guide plant>
@@ -8921,6 +8928,26 @@ try:
     # <RHM firewall block>
     # </RHM firewall block>
     # <ORLY firewall block>
+    if TICKER == "ORLY":   # absurd full-year actuals on the planted print and on later Q4 prints for the years after the history public before
+                           # CUTOFF; a later vintage whose every text and figure the models quote is planted; a later guide for the cutoff's
+                           # fiscal years; a later step of the CSK Auto purchase (ORLY 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        rep_y = {int(y) for y in v0["eps_normalized"]} | {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
+        fya = {"fy_label": "FY99", "eps_normalized": 0.01, "eps_gaap": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED",
+               "op_margin": -50.0, "op_margin_note": "PLANTED", "gross_margin": 1.0, "sales_growth": -60.0, "comps_pct": -60.0, "stores": "PLANTED",
+               "tax_rate": 0.99, "tax_note": "PLANTED", "other_expense_b": 99.0, "fcf_b": 99.0, "fcf_note": "PLANTED"}
+        last["fy_actual"] = {"fy": 2099, **fya}
+        for y in (max(rep_y) + 1, max(rep_y) + 2):
+            q4 = copy.deepcopy(last)
+            q4.update(quarter=f"Q4 FY{y % 100:02d}", fy=y, q=4, fy_actual={"fy": y, **fya})
+            f["prints"].append(q4)
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.1, 0.2], **GUIDE_PLANT})
+        v.update(business_line="PLANTED", normalization="PLANTED", why="PLANTED", prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED", prev_fy_gross_margin=1.0,
+                 prev_fy_sales_growth=-60.0, prev_fy_comps=-60.0, prev_fy_stores="PLANTED", tax_rate=0.99, tax_note="PLANTED", other_expense_b=99.0,
+                 other_expense_note="PLANTED", cash_b=99.0, fcf_b=99.0, fcf_note="PLANTED", cash_return_text="PLANTED", capital_quotes=["PLANTED"],
+                 groups=[["PLANTED", 1, "PLANTED"]], groups_basis="PLANTED", exchange="PLANTED", revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01},
+                 diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
+        f["deal"].append({"published": later, "source": last["source"], "text": "PLANTED", "quotes": ["PLANTED"]})
     # </ORLY firewall block>
     # <ADS firewall block>
     # </ADS firewall block>
