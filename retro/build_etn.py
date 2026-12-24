@@ -137,12 +137,13 @@ def on_basis(facts, as_of):
     """The sheet with every per-share fact on AS_OF's share basis. A fact's basis is its own date, or the split its 'split_basis' names. A split effective
     by AS_OF divides the figures published before it; figures already on the basis of a split still to come are multiplied back."""
     f = {**facts}
+    splits = [s for s in facts["splits"] if s["published"] <= as_of]
     lists = {"history_vintages": (), "recasts": (), "prints": (), "guides": (), "dividends": ()}
 
     def factor(x):
         b = x.get("split_basis", x["published"])
-        up = [s for s in facts["splits"] if b < s["effective"] <= as_of]
-        down = [s for s in facts["splits"] if s["published"] <= as_of < s["effective"] <= b]
+        up = [s for s in splits if b < s["effective"] <= as_of]
+        down = [s for s in splits if as_of < s["effective"] <= b]
         words = [f"÷{s['ratio']} for the {s['ratio']}-for-1 split effective {s['effective']}" for s in up] + \
                 [f"×{s['ratio']}: stated after the {s['ratio']}-for-1 split announced but not yet effective" for s in down]
         return math.prod(s["ratio"] for s in up) / math.prod(s["ratio"] for s in down), "; ".join(words), [s["source"] for s in up + down]
@@ -186,7 +187,7 @@ def build(as_of, facts, raw, spx, engine, out):
     # prices on AS_OF's share basis: later factors undone; a distribution before AS_OF is not a split, so its factor is undone for the days before it
     off = chart["meta"]["gmtoffset"]
     factors = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"] for v in chart["events"]["splits"].values()}
-    assert LAST_SPLIT <= as_of and {d: r for d, r in factors.items() if LAST_SPLIT < d <= as_of} == {x["effective"]: x["ratio"] for x in facts["splits"] if x["effective"] <= as_of}, "a split needs its encoding first"
+    assert LAST_SPLIT <= as_of and {d: r for d, r in factors.items() if LAST_SPLIT < d <= as_of} == {x["effective"]: x["ratio"] for x in facts["splits"] if x["published"] <= as_of and x["effective"] <= as_of}, "a split needs its encoding first"
     fx = retro_tool.split_factor(chart, as_of)
     dists = facts["distributions"]
     for x in dists:

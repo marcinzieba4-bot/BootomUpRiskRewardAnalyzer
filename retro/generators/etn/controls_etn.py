@@ -6,7 +6,9 @@ range, and require that no model dated before the fact's publication changes; re
 
 A print's control raises net sales by a tenth (the rates re-derived, as the builder checks them), its text control changes the sentence on
 markets; full-year actuals raise EPS $0.10; each vintage's last-year EPS and net sales are raised, each recast's figure and each guide's own
-fields too; the dividend becomes $9.99; each note's text changes. Four processes, under a minute.
+fields too; the dividend becomes $9.99; each note's text and each new name changes. Four processes, under a minute for two years.
+
+    --start 2010-01-01 --end 2013-12-31 --from 2009-07-01 --to 2013-12-31      # ETN 2010-2013
 """
 import argparse
 import contextlib
@@ -71,7 +73,7 @@ def bump_recast(x):
 
 def bump(k, by):
     def f(g):
-        if k == "outgrow_m":
+        if k in ("outgrow_m", "core_m"):
             g[k] += by
             return
         t = g[k]["pct"] if k == "q_markets" else g[k]
@@ -79,13 +81,14 @@ def bump(k, by):
     return f
 
 
-G = {"eps_guide": 0.1, "op_eps_guide": 0.1, "markets": 5, "outgrow_m": 500, "reported": 5, "q_markets": 5}
+G = {"core_m": 500, "eps_guide": 0.1, "op_eps_guide": 0.1, "markets": 5, "outgrow_m": 500, "reported": 5, "q_markets": 5}
 KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, net sales +10%", bump_print),
          "text": ("prints", lambda x: f"{x['quarter']} print, sentence on markets", lambda x: x.update(outlook="CTRL")),
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} vintage, last year's EPS and net sales up", bump_vintage),
          "recast": ("recasts", lambda x: f"FY{x['fy']} recast ({x['source']})", bump_recast),
          "dividend": ("dividends", lambda x: f"dividend of {x['published']}", lambda x: x.update(quarterly=9.99)),
          "fy": ("prints", lambda x: f"{x['quarter']} full-year EPS +0.10", bump_fy),
+         "name": ("company_names", lambda x: f"name of {x['published']}", lambda x: x.update(name="CTRL")),
          "note": ("notes", lambda x: f"{x['topic']} note of {x['published']}", lambda x: x.update(text="CTRL")),
          **{"g_" + k: ("guides", (lambda k_: lambda x: f"{x['doc']}, {k_}")(k), bump(k, by)) for k, by in G.items()}}
 HAS = {"fy": "fy_actual", **{"g_" + k: k for k in G}}
