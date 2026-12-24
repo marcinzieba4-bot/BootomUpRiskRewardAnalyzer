@@ -14,7 +14,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
 | BA | 2008-2009 | session_01XUZFMnFeJFx619FtUstU8R | 12-24 01:36 | running |
-| ETN | 2008-2009 | session_01XUZFMnJ5QHVaHYDBEug34S | 12-24 01:36 | running |
+| ETN | 2008-2009 | session_01XUZFMnJ5QHVaHYDBEug34S | 12-24 01:36 | merged 12-24 (203f0cf2be0): 105 dates, CHEAP 54, RICH 39, FAIR 12 |
 | RTX | 2008-2009 | session_01XUZFMkpK2KmGWYZNvQw6FU | 12-24 01:36 | running |
 | SIE | 2008-2009 | session_01XUZFMmXvJnnBSCDGtbwY5R | 12-24 01:36 | running |
 | SU | 2008-2009 | session_01XUZFMjTU7aoHanQ6Bgwyvt | 12-24 01:37 | running |
