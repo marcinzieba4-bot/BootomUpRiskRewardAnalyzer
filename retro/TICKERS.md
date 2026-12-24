@@ -6122,7 +6122,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   RICH on 199 dates, FAIR 10 (2020-03-20 and from 2021-11-05). Largest calls: FY2017 out too (93 classes), $3.13 for it (53), the 2018 estimate (48), non-GAAP EPS (47), a three-year window (46).
 <!-- QCOM notes end -->
 <!-- TXN notes start -->
-  TXN (Texas Instruments Incorporated, NYSE, Nasdaq from January 2012: TXN, CIK 97476, hundred-and-seventy-sixth ticker): 2008-2021, 731 weekly dates (2008-01-04 to 2021-12-31), none refused. `gen_txn.py`, `build_txn.py`, own rule-T thresholds.
+  TXN (Texas Instruments Incorporated, NYSE, Nasdaq from January 2012: TXN, CIK 97476, hundred-and-seventy-sixth ticker): 2008-2026, 990 weekly dates (2008-01-04 to 2026-12-18), none refused. `gen_txn.py`, `build_txn.py`, own rule-T thresholds.
   Closes as traded; the annual reports' 176 quarterly highs and lows of 1996-2008 agree within 0.05%. All splits precede the P/E window (from 2003).
   EPS is GAAP diluted from continuing operations (Sensors & Controls, sold in 2006, is out). 2001 and 2002, losses, take the years before them, so the history starts with 2003 ($0.60, $0.96, $1.30, $1.69, $1.83, $1.45).
   Quarters use the company's figures without restructuring charges where a release prints them; no full year's EPS without them is published, so 2008 stays at $1.45, the anchor through 2009.
@@ -6144,6 +6144,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Largest calls: a two-year window 52 classes, three-year 27, the last four quarters' EPS 12, both changed 69. The next range starts with the Q4 2021 results (8-K of 2022-01-25).
   Largest call: the last four quarters' EPS with a two-year window, 13 classes; each alone 3 or 4. The class rests on BASE and BULL growth against the 15% hurdle, also at 17.7 times earnings.
   The next range starts with the Q4 2017 results (8-K of 2018-01-23), which hold the first figures for the tax law of December 2017.
+  2022-2026 (`gen_txn_2022.py`, 259 dates): RICH 182, CHEAP 66, FAIR 11; the last date, 2026-12-18, is RICH and AVOID at $299.90, 55.0 times $5.45. GAAP EPS $8.26, $9.41, $7.07, $5.20, $5.45; no EPS without one-off items is published.
+  From the FY2021 10-K there is no five-year table: three years a 10-K, earlier years from the latest 10-K that reported them. Costs of the Lehi factory before production are in "restructuring charges/other"; credits for factories lower depreciation (text).
+  The agreement to buy Silicon Labs (8-K of 2026-02-04, not closed) outlasts the 10-K of two days later through `notes_since`. Dividends $1.15, $1.24, $1.30, $1.36, $1.42 from the Q4 releases; the $1.52 planned in September 2026 is a note. GENAI and GLP1 do not apply.
+  The class turns on the Q4 releases of January 2022 (to CHEAP) and January 2024 (to RICH). Largest calls: the last four quarters' EPS with a two-year window 85 classes, a two-, three- or five-year window 64, 46 or 24, BULL at BASE's rate 61, the last four quarters' EPS 25.
 <!-- TXN notes end -->
 <!-- PLTR notes start -->
   PLTR (Palantir Technologies Inc., CIK 0001321655, New York Stock Exchange, Nasdaq from 2024-11-26; in staging, 2024-02-07 to 2026-12-18, 150 dates): the stock lists on
