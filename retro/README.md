@@ -109775,8 +109775,7 @@ lows that the 10-Ks print for FY2000-FY2009 agree with Yahoo's within 0.2% (FY20
 - **Kind CYCLICAL, risk 2,** on the 10-Ks' own "the cyclical nature of our business" (the NVDA and CAT reading; label only). OFFSHORE is scoped to IT services. The builder refuses a later theme until it is read on Lam's words.
 - **Segment bridge** (display only): one operating segment, so revenue by region. In January to March 2008 it grows FY06's $1.64 billion, though the four FY2007 releases add to about $2.57 billion.
 - **Adds nothing:** the 8-Ks on directors, officers, bylaws, the delisting notices of 2007-2008, the SEZ purchase and its loan, and the restructuring plans (their charges reach the prints).
-- **Anachronisms:** Coronus, Syndion, DV-Prime and Vantex, each from its earliest EDGAR full-text hit under CIK 707549. No fact sheet, generator, builder or template holds one. The older models of other tickers were not searched: this
-  checkout fetches file contents one by one.
+- **Anachronisms:** Coronus, Syndion, DV-Prime and Vantex, each from its earliest EDGAR full-text hit under CIK 707549. No fact sheet, generator, builder or template holds one. A search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 **Results.** CHEAP and BUY on all 105 dates.
 
@@ -109888,7 +109887,7 @@ rule), the proxy statements, the rest of the 10-Ks and 10-Qs, and the conference
 - **Notes** gain a topic, `action`, for the convertible notes of May 2011 ($900 million, due 2016 and 2018) and the merger; each ends with the next 10-K. Buyback notes: 2010-02-04, 2010-09-13, 2011-09-02, 2011-12-16, 2013-04-25 and 2013-05-10. No dividend.
 - **CLOUD,** live from 2012-10-30, does not apply: neither the FY2012 nor the FY2013 10-K contains the word, and Lam sells nothing in that scope. The kind stays CYCLICAL, risk 2; the watch list is empty.
 - **Adds nothing:** the 8-Ks on directors, officers, bylaws and votes, the settlement of the merger lawsuits, and the 425s (one reaffirms the December 2011 outlook without a figure).
-- **Anachronisms added:** Silfex (2009-08-27) and Sense.i (2021-06-01), each from its earliest EDGAR full-text hit under CIK 707549. No fact sheet, builder or template holds either; the older models of other tickers were not searched (sparse checkout).
+- **Anachronisms added:** Silfex (2009-08-27) and Sense.i (2021-06-01), each from its earliest EDGAR full-text hit under CIK 707549. No fact sheet, builder or template holds either; a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 **Results.** CHEAP 123, FAIR 10, RICH 76; BUY 122, ACCUMULATE 20, WATCHLIST 18, AVOID 49. The last date is RICH, AVOID.
 
@@ -110008,8 +110007,7 @@ and AVGO rule), the pro forma statements of May 2016, the proxy statements, and 
 - **CYCLICAL, risk 2,** on the 10-Ks' "The semiconductor industry is cyclical in nature". The FY2014 10-K adds that "the cyclical behavior appears to have diminished somewhat", the FY2015 and FY2016 ones that it "has been mitigated in recent years":
   the models quote both sides (label only).
 - **Adds nothing:** the 8-Ks on directors, officers, bylaws and votes, leases, credit facilities, commercial paper, the quarterly conversion-rate notices and the settlement of the merger lawsuits.
-- **Anachronisms added:** Coventor (2017-10-24) and ALTUS Halo (2025-08-12), each from its earliest EDGAR full-text hit under CIK 707549. No fact sheet, builder, generator or template of another ticker holds either; the older models of other tickers were
-  not searched (sparse checkout).
+- **Anachronisms added:** Coventor (2017-10-24) and ALTUS Halo (2025-08-12), each from its earliest EDGAR full-text hit under CIK 707549. No fact sheet, builder, generator or template of another ticker holds either; a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 **Results.** CHEAP 28, FAIR 24, RICH 156; BUY 22, ACCUMULATE 21, WATCHLIST 32, AVOID 133. The last date is CHEAP, ACCUMULATE.
 
@@ -110126,7 +110124,7 @@ inside Yahoo's range of their period. No split falls in the range.
 - **Themes.** None applies. The 10-Ks name the cloud as a source of chip demand and as technology service providers use. EV and CRYPTO, live in 2020, are not named, nor are e-commerce and streaming. The FY2021 10-K names climate change as a risk to
   operations and suppliers and as a subject of regulation, not as a threat to a product: ENERGY_TRANSITION does not apply. The kind stays CYCLICAL, risk 2, on the same sentences.
 - **Adds nothing:** the 8-Ks on directors, officers, bylaws and votes, among them the change of chief executive of 2018-12-06 (it reaffirms the guide without a number), the credit agreements and their amendments, and the other conversion-rate notices.
-- **Anachronisms added:** Selis (2022-05-31) and SEMSYSCO (2023-08-15), each from its earliest EDGAR full-text hit under CIK 707549. No fact sheet, builder, generator or template holds either; the models of other tickers were not searched (sparse checkout).
+- **Anachronisms added:** Selis (2022-05-31) and SEMSYSCO (2023-08-15), each from its earliest EDGAR full-text hit under CIK 707549. No fact sheet, builder, generator or template holds either; a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 **Results.** CHEAP 63, FAIR 41, RICH 105; BUY 34, ACCUMULATE 51, WATCHLIST 53, AVOID 71. The last date is RICH, WATCHLIST.
 
@@ -110248,7 +110246,7 @@ of their period, on the share basis each filing prints. The fall from a close of
   The kind stays CYCLICAL, risk 2, on the same sentences.
 - **Deferred revenue** is back in the releases from the December 2021 quarter: display only, as before.
 - **Adds nothing:** the 8-Ks on directors, officers, bylaws, votes and the auditor, the credit agreement of January 2025, and the new CUSIP number of 2024-09-25.
-- **Anachronisms added:** ALTUS Halo (2025-08-12) and Akara (2025-09-24), each from its earliest EDGAR full-text hit under CIK 707549. No fact sheet, builder, generator or template holds either; the models of other tickers were not searched (sparse checkout).
+- **Anachronisms added:** ALTUS Halo (2025-08-12) and Akara (2025-09-24), each from its earliest EDGAR full-text hit under CIK 707549. No fact sheet, builder, generator or template holds either; a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 **Results.** CHEAP 39, FAIR 24, RICH 196; BUY 75, ACCUMULATE 28, WATCHLIST 17, AVOID 139. The last date is RICH, ACCUMULATE.
 
@@ -110384,8 +110382,7 @@ $13.25 against $13.16 (spring 2001) and $12.42 against $12.77 (spring 2006).
 - **Kind CYCLICAL, risk 2** (the GOOG reading): each 10-K speaks of the "cyclicality" of "our revenues and expenses" and of weak economies that hurt revenue. Label only.
 - **Themes.** OFFSHORE, the one theme live, is scoped to IT services. Consulting is 14-16% of revenue and no 10-K names an offshore competitor, so the watch list is empty. The 10-Ks' software-as-a-service words are quoted in the "why".
 - **Display text by rule:** the release's first quoted sentence, so that no one picks it.
-- **Anachronisms:** 12 later Oracle names (Exadata, Exalogic, Oracle Cloud Infrastructure and others), each from its earliest EDGAR full-text hit under CIK 1341439. No other ticker's fact sheet, builder or template holds one; the
-  models themselves are outside this checkout and were not searched.
+- **Anachronisms:** 12 later Oracle names (Exadata, Exalogic, Oracle Cloud Infrastructure and others), each from its earliest EDGAR full-text hit under CIK 1341439. No other ticker's fact sheet, builder or template holds one; a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 **Results.** CHEAP on 104 of 105 dates and FAIR on one (2008-05-30). Tiers: BUY 95, ACCUMULATE 7, WATCHLIST 3.
 
@@ -110997,8 +110994,8 @@ the proxy statements and the 10-Qs' notes. The eleven quarters with a 10-Q equal
 - **Release timing.** Every release came after the close; the one of Thursday 2025-02-13 is met by the Friday's close (the PYPL rule).
 - **Vintages:** the FY2022 to FY2026 10-Ks (2022-09-07, 2023-09-05, 2024-09-09, 2025-09-02, 2026-09-11). None restates a year but for the split and the FY2026 10-K's rounding to whole millions.
 - **No dividend** (each 10-K). Repurchase authority, the QRadar, CyberArk and Chronosphere deals are text.
-- **Names:** "Cortex Cloud", "Prisma AIRS" and "Idira" join the anachronism list, each from the first filing that has it. A search of the archive's models was started and stopped (this partial clone fetches each
-  file); no other fact sheet, builder, template or generator contains them. **The coordinator should run it in a full checkout.**
+- **Names:** "Cortex Cloud", "Prisma AIRS" and "Idira" join the anachronism list, each from the first filing that has it. No other fact sheet, builder, template or generator contains them, and
+  a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 Controls and checks (before any outcome):
 - **Controls:** 245, none changing an earlier date; 1 is inert (the FY2022 10-K's revenue lines, replaced by the Q4 FY2023 release before the first date).
@@ -111177,8 +111174,9 @@ How far each call moves the 105 classes (offline, before any outcome):
 **Checks.** Verbatim 298/298. Point-in-time validation passes on all 105 dates with no warning. Controls: 72, of which 67 change dates on or after their publication, 5 are inert (all of the Q2 2007 release, before the range) and 0 change
 an earlier date. Leak scan: 30 hits, all read, one coincidence (FY08 revenue of €12.85B from April to October 2008 against Q1 2009's 12.85% pre-tax margin); positive control 105 of 105. Forward references 0; self-text scan 0 misses.
 **Firewall:** 0 files changed and no planted text at all 15 cutoffs: 2008-01-05, 01-14, 01-15, 01-30, 04-03, 04-30, 07-29, 10-06 and 10-28, 2009-01-28, 03-27, 04-29, 07-29 and 10-28, and 2010-01-01 (1 to 105 models).
-**One check was done differently:** the search of every other ticker's models for the new anachronisms (`git grep` on HEAD) needs about 149,000 files this checkout does not hold, and was stopped. The facts, builders and
-templates that generate them were searched instead: only FISV's sheet holds one ("SAP SE", from its 2018 vintage on, after the term's date).
+**The search of every other ticker's models for the new anachronisms** needs about 149,000 files this checkout does not hold;
+a search of every ticker's models on the merged branch (2026-12-24) found none before its date. The facts, builders and
+templates that generate them were searched here: only FISV's sheet holds one ("SAP SE", from its 2018 vintage on, after the term's date).
 
 **Judgement calls that could carry hindsight.** The builder knows what followed 2008. Each call follows an existing rule and was made before any outcome:
 - the ten-year window with its 1998-2002 multiples, by the frozen rule: it alone makes every date CHEAP (23 classes on three years);
@@ -111312,7 +111310,7 @@ How far each call moves the 209 classes (offline, before any outcome):
 Leak scan over all 314 models: 31 hits, all read: the 30 known ones, and 2010-04-29's own close of €35.99, which equals a later pre-tax margin. Forward references 0; self-text scan 0 misses. One model of each vintage read by eye.
 **Firewall:** 0 files changed and no planted text at all 32 cutoffs: every publication day of SA23 to SA50, the first day, CLOUD's date and the first weekly date after it, and 2014-01-01 (105 to 314 models). With the outlook filter removed
 on purpose, the builder stops on the planted source. The cutoffs ran in four isolated copies of the tree, one at a time in each.
-**Not done here:** the search of every other ticker's models for the three new terms (the checkout does not hold them).
+**New terms (three):** a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
 - the TomorrowNow provision left in EPS both ways (30 classes, all of them FAIR dates), and IFRS rather than non-IFRS EPS (60);
@@ -111447,7 +111445,7 @@ Leak scan of the 208 models: 0 hits (positive control 208 of 208); over all 522 
 engine's own line name, which now follows the quarter's release).
 **Firewall:** 0 files changed and no planted text at all 35 cutoffs: every publication day of SA51 to SA77, the first day, the three theme dates and the first weekly date after each, and 2018-01-01 (314 to 522 models).
 With the outlook filter removed on purpose, the builder stops on the planted source. The cutoffs ran in four isolated copies of the tree, one at a time in each.
-**Not done here:** the search of every other ticker's models for the four new terms (the checkout does not hold them); no other fact sheet, builder or template holds them.
+**New terms (four):** a search of every ticker's models on the merged branch (2026-12-24) found none before its date; no other fact sheet, builder or template holds them.
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
 - IFRS rather than non-IFRS EPS: it alone makes most of 2014 to early 2016 one class richer (99 classes), and SAP itself speaks of non-IFRS figures;
@@ -111582,7 +111580,7 @@ Leak scan of the 209 models: 0 hits (positive control 209 of 209); over all 731 
 figure of 2020. Forward references 0; self-text scan 0 misses. Models of each vintage read by eye.
 **Firewall:** 0 files changed and no planted text at all 37 cutoffs: every publication day of SA78 to SA107, 2018-01-01 and the first day, the EV and CRYPTO dates and the first weekly date after each, and 2022-01-01
 (522 to 731 models). With the outlook filter removed on purpose, the builder stops at the first outlook published after a model's date. The cutoffs ran in four isolated copies of the tree, one at a time in each.
-**Not done here:** the search of every other ticker's models for the six new terms (the checkout does not hold them); no other fact sheet, builder or template holds them.
+**New terms (six):** a search of every ticker's models on the merged branch (2026-12-24) found none before its date; no other fact sheet, builder or template holds them.
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
 - IFRS rather than non-IFRS EPS (0 classes, 56 tiers), with FY2019's restructuring and FY2020's equity gains left in (0 each);
@@ -111733,7 +111731,7 @@ Leak scan of the 259 models: 52 hits, all read, one coincidence: revenue of €2
 taken out of 52 models, text only).
 **Firewall:** 0 files changed and no planted text at all 36 cutoffs: every publication day of SA108 to SA136, 2022-01-01 and the first day, the GENAI and GLP1 dates and the first weekly date after each, and 2026-12-19
 (731 to 990 models). With the outlook filter removed on purpose, the builder stops at the first outlook published after a model's date. The cutoffs ran in four isolated copies of the tree, one at a time in each.
-**Not done here:** the search of every other ticker's models for the seven new terms (the checkout does not hold them); no other fact sheet, builder or template holds them.
+**New terms (seven):** a search of every ticker's models on the merged branch (2026-12-24) found none before its date; no other fact sheet, builder or template holds them.
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
 - FY2021's equity gains read net of the losses and kept: it alone makes 2022 CHEAP (58 classes), and the gains alone before tax would have crossed the line;
@@ -111848,8 +111846,8 @@ present); every rate, margin and rule-T value is computed; every quotation is as
 - **Anachronism list:** Unified Computing System (2009-05-07), Internet of Everything (2012-11-14), Application Centric Infrastructure
   (2013-08-15), HyperFlex and Tetration (2016-09-09), Cisco DNA (2017-09-08), Silicon One (2020-09-04) and Hypershield (2024-10-18), each
   the first filing under Cisco's CIK that EDGAR's full-text search finds. Companies Cisco bought later are left out (the NVDA Mellanox
-  reading). The other tickers' models are not in this partial checkout (a `git grep` over them has to download each one and did not finish), so the terms were
-  checked, ignoring case, against what every model is generated from: all fact sheets, builders and engine templates. None holds one.
+  reading). A search of every ticker's models on the merged branch (2026-12-24) found none before its date.
+  The terms were also checked, ignoring case, against what every model is generated from: all fact sheets, builders and engine templates. None holds one.
 
 Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 105 dates.** Its warnings are digits, not dates (a P/E window of 2,042 trading days, a tax rate of 0.2027,
@@ -111975,8 +111973,7 @@ outcome of the range computed:
   EPS in the first full year on a non-GAAP basis" is not a guide), the end of the Flip business, the workforce plans of 2011-07-18 and 2013-08-14
   and the TiVo settlement of 2013-06-07 (sizes of charges to come), notes, credit lines, officers, votes and trading plans.
 - **Anachronism list:** Nexus 9000 (2014-08-14), Cisco Spark (2015-05-14), Catalyst 9000 (2017-09-08) and SecureX (2020-09-04), each the earliest
-  filing under Cisco's CIK in EDGAR's full-text search. No fact sheet, builder or engine holds one (ignoring case); the partial checkout leaves
-  the other tickers' models to the coordinating session.
+  filing under Cisco's CIK in EDGAR's full-text search. No fact sheet, builder or engine holds one (ignoring case); a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 209 dates.** Its warnings are digits (tax rates of 0.2027 and 0.2085) and the filings' own fiscal-year words
@@ -112095,7 +112092,7 @@ and their slides (not filed). Decided on 2026-12-24, before any 2014-2017 model 
 - **Adds nothing:** the restructuring plans of 2014-08-13 and 2016-08-17 (sizes of charges to come), the video equipment sale (in the figures from its
   closing), the BroadSoft agreement of 2017-10-23 (the Q2 FY18 guide leaves it out), notes, credit lines, officers, votes, bylaws and trading plans.
 - **Anachronism list:** SP Video CPE (2015-11-13), intent-based networking and Cisco Umbrella (both 2017-09-08). No fact sheet, builder or engine of
-  another ticker holds one (ignoring case); the partial checkout leaves the other tickers' models to the coordinating session.
+  another ticker holds one (ignoring case); a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 208 dates.** Its 29 warnings are the filings' own fiscal-year words ("the first quarter of fiscal 2015", and so on).
@@ -112214,8 +112211,7 @@ conference calls and their slides (not filed). Decided on 2026-12-24, before any
 - **Adds nothing:** the Arista term sheet of 2018-08-06 (one item, not a year's EPS), the Acacia agreement of 2019-07-09 and the other acquisitions (in the
   figures from their closings), the restructuring plans, the credit agreement of 2021-05-14, officers, votes, bylaws and trading plans.
 - **Anachronism list:** SPVSS (2018-05-17), Internet for the Future and Cisco 8000 (both 2020-09-04), each the earliest hit under Cisco's CIK in EDGAR's full-text
-  search. No fact sheet, builder or engine of another ticker holds one (ignoring case); the partial checkout leaves the other tickers' models to the
-  coordinating session.
+  search. No fact sheet, builder or engine of another ticker holds one (ignoring case); a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 209 dates.** Its warnings are digits (a tax rate of 0.2025) and the filings' own fiscal-year words.
@@ -112332,7 +112328,7 @@ the annual reports to shareholders, and the conference calls and their slides (n
 - **Adds nothing:** the Splunk agreement and its "non-GAAP EPS accretive in year 2", the Fiscal 2023-2026 restructuring plans (sizes of charges to come), the AI order figures of the releases (no signal of the
   frozen set reads orders), notes, credit lines, the commercial paper programme, officers, votes, bylaws and trading plans.
 - **Anachronism list:** Optimized Application Experiences (2021-09-10), Cisco Security Cloud (2022-09-09) and Cisco AI Defense (2025-10-28), each the earliest hit under Cisco's CIK in EDGAR's full-text search. No fact
-  sheet, builder or engine of another ticker holds one (ignoring case); the partial checkout leaves the other tickers' models to the coordinating session.
+  sheet, builder or engine of another ticker holds one (ignoring case); a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 259 dates.** Its warnings are the guided fiscal year in the releases' own words, and digits (a share count of 4.2050).
@@ -112483,7 +112479,7 @@ prospectus, proxy statements, conference calls and the investor presentation nam
 - **Durability: DURABLE, risk 2.** The filings head a section "Seasonality, Cyclicality and Quarterly Trends" but describe a season in signings and no cycle (the META reading).
 - **Themes: none in scope.** CLOUD names what ServiceNow sells, the side that displaces on-premise software (the CRM reading). The 10-Ks name none of the subjects of ECOMMERCE, STREAMING, ENERGY_TRANSITION or OFFSHORE.
 - **No dividend.** The only repurchase is $55.0M in Q2 2017, with the 2022 convertible notes. **Adds nothing:** the 8-Ks on leases, directors, officers, votes, both note offerings and the settlements (in the Q1 2016 figures). None guides a number.
-- **Names:** "ServiceNow Store" (2015-07-30), "Now Assist" (2023-07-27) and "ServiceNow AI Platform" (2025-07-24) join the anachronism list. No fact sheet, builder, template or generator of another ticker holds them. The stored models of other tickers were not searched: this checkout would fetch each one.
+- **Names:** "ServiceNow Store" (2015-07-30), "Now Assist" (2023-07-27) and "ServiceNow AI Platform" (2025-07-24) join the anachronism list. No fact sheet, builder, template or generator of another ticker holds them. A search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 **Results (no outcome consulted).** CHEAP 197, FAIR 66, RICH 25; BUY 283, ACCUMULATE 5.
 
@@ -112719,7 +112715,7 @@ python3 retro/tools/firewall.py <cutoff> NOW                                # th
 - **GLP1 (2023-08-08): out of scope.** No 10-K uses its words. The other themes stay out: the FY2021 10-K's "greenhouse" is its own emissions goal, the FY2025 10-K's "streaming" a kind of data. DURABLE, risk 2: each 10-K names a season in signings, no cycle.
 - **Repurchases** (display): the first programme, $1.5 billion, from the 8-K of 2023-05-16; $3 billion more in January 2025 and $5 billion in January 2026. Each release's sentence is quoted from its own day. They reach BASE through the diluted shares. No dividend.
 - **Adds nothing:** the 8-K/A of 2026-10-28 (data tags only), the credit agreement, commercial paper and term loan of April 2026, the notes of May 2026, the resale prospectuses, and the officer, vote and bylaw 8-Ks.
-- **Names:** "Moveworks" (2025-03-10) and "ServiceNow Otto" (2026-07-23) join the anachronism list. No fact sheet, builder or template of another ticker holds them; the stored models of other tickers were not searched.
+- **Names:** "Moveworks" (2025-03-10) and "ServiceNow Otto" (2026-07-23) join the anachronism list. No fact sheet, builder or template of another ticker holds them; a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 **Read:** 20 releases and 5 10-Ks, by script on labelled rows and in short excerpts; the item text of the 8-Ks; the 10-Qs' repurchase tables and their sentences on AI and competition. **Not read:** the rest of the 10-Qs and 10-Ks, proxy statements, the S-4, conference calls and the investor presentations. Source ids `NW49`-`NW75`.
 
@@ -112869,7 +112865,8 @@ number). **Not read:** the 10-Qs, the proxy statements, the segment guidance the
   FinanceWorks, Intuit Partner Platform, QuickBooks 2010, Intuit Payment Network, QuickBooks Self-Employed, ProConnect, QuickBooks Capital, QuickBooks Live,
   Intuit Assist, Intuit Enterprise Suite). Acquired companies' names are left out. **Checked differently from the usual scan:** in a partial clone a
   `git grep` over every model fetches 149,000 files one by one, so it was stopped; instead every fact sheet, builder, template and generator in `retro/`, from which
-  all models are generated, was searched, and only INTU's contain any of the names.
+  all models are generated, was searched, and only INTU's contain any of the names;
+  a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 105 dates.** Its year check warns on 40, all false: the guidance table's own headers ("Twelve Months Ending July 31, 2009").
@@ -112960,7 +112957,7 @@ the range was built, except where said:
 - **Read, adds nothing:** the repurchase programmes and the accelerated repurchase (text only; they reach BASE through the diluted shares), the credit agreement of February 2012, the July 2013 agreement to
   sell Intuit Financial Services (no guided number), the realignment of May 2013, and the officer, director, bylaw and trading-plan 8-Ks.
 - **Anachronism list:** Intuit Websites (2010-02-19), Intuit Health (2010-09-16), QuickBooks 2011 (2010-11-19), Intuit Full Service Payroll (2011-09-14). No other ticker's fact sheet, builder, template or
-  generator holds them; the models themselves are for the coordinating session to search (this checkout is partial).
+  generator holds them; a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 209 dates.** 82 carry a year warning, all false: the guidance tables' own headers and trading-day counts.
@@ -113061,8 +113058,7 @@ statements, the prepared remarks and conference calls (not filed). Decided befor
   note says so. Deferring desktop revenue lowers revenue, margins and EPS and raises deferred revenue in FY2015, and reverses the comparisons in FY2016: as published.
 - **Read, adds nothing:** TurboTax unit updates (April 2017 repeats the guidance without numbers), the February 2015 pause of state e-filing, the San Diego campus purchase, the February 2016 credit agreement, the QuickBooks
   Online milestone of August 2016, the fiscal 2017 targets of August 2014 ("approximately $4.25", adjusted, three years out), and the officer, director, bylaw and plan 8-Ks.
-- **Anachronism list:** QuickBooks Connect (2014-11-21), Mint Bills (2015-02-20), Strategic Partner Group (2017-08-23). No other ticker's fact sheet, builder, template or generator holds them; the models themselves are for the
-  coordinating session to search (this checkout is partial).
+- **Anachronism list:** QuickBooks Connect (2014-11-21), Mint Bills (2015-02-20), Strategic Partner Group (2017-08-23). No other ticker's fact sheet, builder, template or generator holds them; a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 208 dates.** 77 carry a year warning, all false: the guidance tables' own headers.
@@ -113162,7 +113158,7 @@ company's website that the releases point to. Decided before any model of the ra
   to buy Credit Karma (2020-02-24) and Mailchimp (2021-09-13) and their closings (no guided number), the credit agreements, the 2020 notes, the paused buyback of April 2020, the QuickBooks Online customer note of June
   2021, the 2021 sale of shares by Mailchimp's co-founder, and the officer, director and annual meeting 8-Ks.
 - **Anachronism list:** QuickBooks Advanced (2018-09-04), QuickBooks Online Advanced (2019-02-22), QuickBooks Commerce (2020-11-23), Credit Karma Money (2021-02-24). No other ticker's fact sheet, builder, template or
-  generator holds them; the models themselves are for the coordinating session to search (this checkout is partial).
+  generator holds them; a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 209 dates.** 64 carry a year warning, all false: the guidance tables' own headers.
@@ -113255,7 +113251,7 @@ proxy statements, the investor day material, the prepared remarks and conference
 - **Read, adds nothing:** the settlement of May 2022 before its release, the chief financial officer's succession, the 2023 and 2026 notes, the credit agreements (tax refund facilities included), the restructuring plan of July 2024,
   the accelerated buyback of March 2026, and the officer, director, bylaw and annual meeting 8-Ks.
 - **Anachronism list:** GenOS (2023-08-14), Global Business Solutions (2024-08-23), QuickBooks Solopreneur (2024-09-05), Intuit Accountant Suite (2026-09-10). No other ticker's fact sheet, builder, template or generator holds
-  them; the models themselves are for the coordinating session to search (this checkout is partial).
+  them; a search of every ticker's models on the merged branch (2026-12-24) found none before its date.
 
 Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 259 dates.** 93 carry a year warning, all false: the guidance tables' own headers, dividend payment dates and the company's own fiscal-year words.
@@ -113843,6 +113839,7 @@ metric, class or tier. Outcomes were known by then and played no part.
   - Where the pointer stood in one fixed note, it is gone from every date that uses the note, so 704 models whose text was already right lost
     a clause too (664 of them CRM's, on the 2013 split).
 - **The 43 tickers of pull requests 18 to 23** were scanned the same way on 2026-12-24, and none has the problem.
+- **LRCX, ORCL, PANW, SAP, CSCO, NOW and INTU** (5,881 dates) were scanned for annual reports named before their publication on 2026-12-24, and none has the problem.
 - **When you write a builder or a sheet:** a sentence about a company's reports ends at the vintage's own year, and names the 10-K it quotes, not
   `fy_label`. `forward_refs.py` and `leak_scan.py` do not catch either case.
 

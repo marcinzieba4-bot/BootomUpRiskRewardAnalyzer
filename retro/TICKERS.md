@@ -5962,6 +5962,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY2012 and FY2013 leave the ten years in July 2022 and July 2023. The export rules (Q1 FY23 10-Q) and the workforce cut of January 2023 are text. GENAI and GLP1 do not apply; the FY2026 10-K's sentence on AI and obsolescence is quoted.
   Dividend $1.725, $2.00, $0.23 (after the split), $0.26, $0.33. CHEAP 39, FAIR 24, RICH 196; last date RICH, ACCUMULATE. A three-year window moves 93 classes, a five-year one 50, the last four quarters' EPS 38, BULL at BASE's rate 34.
   Next: Q2 FY22 (January 2022), FY2012 and FY2013 leaving with FY2022 and FY2023, GENAI and GLP1 readings. Details: README, "LRCX" and its parts by range. FINDINGS.md and outcome.json are hindsight.
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 358, FAIR 99, RICH 533.
 <!-- LRCX notes end -->
 <!-- ORCL notes start -->
   ORCL (Oracle Corporation, CIK 1341439; to January 2006 CIK 777676) 2008-2009: 105 dates (2008-01-04 to 2009-12-31), none refused. Fact sheet `retro/facts/ORCL.json` from `retro/generators/orcl/gen_orcl.py`
@@ -5983,7 +5984,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2022-2026 (259 dates, to 2026-12-16; `gen_orcl_2022.py`): EPS $2.41, $3.07, $3.71, $4.34, $5.83 (FY2022-FY2026). FY2022's $4.7 billion litigation charge passes the one-off test (0.59) and stays in; it makes BEAR -47%/yr to the end; leaving the year out moves 44 classes.
   From the Q1 FY26 print the statement reports cloud and software: signal 1 stays licenses, signal 2 is cloud plus software support (`sup_parts`; the old line to the dollar). Revenue guides in numbers set BASE: FY26's +15% from 2025-06-13, the next quarter's from 2026-03-12
   (+18-20% to +38-42%). EPS guides are non-GAAP: display only. GENAI is on the watch list from the FY2024 10-K beside CLOUD. RICH 219, CHEAP 34, FAIR 6; AVOID 207, BUY 33, ACCUMULATE 10, WATCHLIST 9. Last date CHEAP, BUY. Non-GAAP EPS would move 76 classes.
-  *Status 2026-12-24:* 991 weekly dates, 2008-01-04 to 2026-12-16, 0 refused.
+  *Status 2026-12-24:* 991 weekly dates, 2008-01-04 to 2026-12-16, none refused. CHEAP 372, FAIR 22, RICH 597.
 <!-- ORCL notes end -->
 <!-- PANW notes start -->
   PANW (Palo Alto Networks, Inc., CIK 0001327567, New York Stock Exchange, Nasdaq from 2021-10-22; in staging, 2023-08-22 to 2026-12-18, 174 dates): the stock lists on
@@ -5994,6 +5995,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Signals: subscription and support revenue, deferred revenue, gross margin, expense gap, operating margin; rule T over FY2014-FY2023. DURABLE; GENAI on the watch list from
   the FY2026 10-K. RICH 128, CHEAP 39, FAIR 7: RICH turns CHEAP on 2025-08-20 because the anchor goes from $0.64 to $1.60 and BULL's floor to +58.1% a year.
   Details: retro/README.md, "PANW". `FINDINGS.md` and the outcomes are hindsight only.
+  *Status 2026-12-24:* 174 weekly dates, 2023-08-22 to 2026-12-18, 816 refused (every date before 2023-08-22). CHEAP 39, FAIR 7, RICH 128.
 <!-- PANW notes end -->
 <!-- SAP notes start -->
   SAP (SAP AG, Xetra: SAP, Yahoo SAP.DE, euros; CIK 1000184), the hundred-and-seventy-first ticker, sits in `staging/retrospective/SAP` (2008-01-04 to 2026-12-18, 990 weekly dates).
@@ -6017,6 +6019,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   gen_sap_2022.py). GENAI is on the watch list from 2026-02-27, the first 20-F to name AI as a rival. RICH 180, CHEAP 51, FAIR 28; last date FAIR, WATCHLIST. The class follows the EPS anchor: all 31 CHEAP dates of 2022
   rest on the equity gains, and a five-year window moves 35 classes.
   Regenerate the sheet with gen_sap_2022.py, never the four earlier generators without --check. Rebuild earlier ranges one by one: one run over the 2013-2014 seam leaves a stray 2014-01-03.
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 321, FAIR 114, RICH 555.
 <!-- SAP notes end -->
 <!-- CSCO notes start -->
   CSCO (Cisco Systems, Inc., Nasdaq: CSCO, CIK 858877), the hundred-and-seventy-second ticker, sits in `staging/retrospective/CSCO` (2008-01-04 to 2009-12-31, 105 dates,
@@ -6047,6 +6050,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   August 2023, read on the reported year-ago quarter) and the year's GAAP EPS (its midpoint is the current EPS; $4.41 for FY27). The FY2025 10-K revises the Q4 FY25 release ($2.61 to $2.55): the print is `restated` from
   2025-09-04. Splunk (closed 2024-03-18) as published. Dividends $0.38 to $0.42 from each Q2 release. GENAI and GLP1 out of scope (text only). RICH 208, FAIR 50, CHEAP 1; AVOID 188, WATCHLIST 45, ACCUMULATE 26; on the last
   date RICH and AVOID. A five-year window moves 88 classes, non-GAAP EPS 73, the quarters' margin guides as a step 68, the signals at BEAR 51. Source ids to CSC120; next print Q2 FY27 (February 2027).
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 354, FAIR 153, RICH 483.
 <!-- CSCO notes end -->
 <!-- NOW notes start -->
   NOW (ServiceNow, Inc., NYSE: NOW, CIK 1373715), the hundred-and-seventy-third ticker: 2008-2017, 288 dates built (2012-06-29 to 2017-12-29), 234
@@ -6066,6 +6070,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   `on_basis`). BASE is the subscription guide in constant currency; the margin step runs on every date and is negative from April 2026 (10-11% guided on
   13.74%). GENAI is on the watch list from the FY2024 10-K (text only). CHEAP 238, FAIR 18, RICH 3; BUY 258: the window keeps 2020-2022's 214-958x, so
   CHEAP means far below its own old multiple, not cheap on earnings. Last date CHEAP / BUY ($79.49, 47.6x, below the bear case and the floor).
+  *Status 2026-12-24:* 756 weekly dates, 2012-06-29 to 2026-12-18, 234 refused (every date before 2012-06-29). CHEAP 524, FAIR 148, RICH 84.
 <!-- NOW notes end -->
 <!-- INTU notes start -->
   INTU (Intuit Inc., Nasdaq: INTU, CIK 896878), the hundred-and-seventy-fourth ticker, sits in `staging/retrospective/INTU` (2008-01-04 to 2009-12-31, 105 dates,
@@ -6092,4 +6097,5 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   ranges between releases (2022-02-14, 2022-11-01). GENAI is on the watch list from the FY2023 10-K (text only), never re-filed. RICH 135, CHEAP 81, FAIR 43; the last date (2026-12-18, $277.76) is CHEAP / BUY at 13.7x
   against a 43.6x median: far below its own old multiple. FY2015's fall leaves BEAR on 2024-08-23 (-50.7% to -3.7% a year), a window effect that moves 50 classes to August 2025. Non-GAAP ranges would move 167.
   Details: README, "INTU 2022-2026".
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 375, FAIR 51, RICH 564.
 <!-- INTU notes end -->
