@@ -24,7 +24,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | ADS | 2008-2009 | session_01XUZFMmxPEVXvMpkB7NBqC6 | 12-24 01:37 | merged 12-24 (fa998557a64): 35 dates, 70 refused; CHEAP 26, FAIR 6, RICH 3 |
 | MBG | 2008-2009 | session_01XUZFMhwfTcLkFQcTMokD68 | 12-24 01:37 | merged 12-24 (c1a8efcf858): 105 dates, CHEAP 87, RICH 16, FAIR 2; FY2008 excluded holds 46 of them |
 | ETN | 2010-2013 | session_01XUZFMjQS4Evmpr41cZbW6M | 12-24 02:00 | merged 12-24: 209 dates, RICH 93, CHEAP 87, FAIR 29 |
-| ORLY | 2010-2013 | session_01XUZFMk8fJA1hWvmpdLbSkW | 12-24 02:03 | running |
+| ORLY | 2010-2013 | session_01XUZFMk8fJA1hWvmpdLbSkW | 12-24 02:03 | merged 12-24: 209 dates, CHEAP 140, RICH 52, FAIR 17 |
 | ADS | 2010-2013 | session_01XUZFMm837w48myYw2nibHZ | 12-24 02:03 | merged 12-24: 46 dates, 163 refused; RICH 43, FAIR 3 (FY2009 in the history holds 18 of them) |
 | BA | 2010-2013 | session_01XUZFMmEvsEvp99m36bRVYy | 12-24 02:11 | running |
 | RTX | 2010-2013 | session_01XUZFMkzZRUSdAx6fKc7rBX | 12-24 02:11 | running |
@@ -33,6 +33,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | AIR | 2010-2013 | session_01XUZFMkbohdphsivegFjc5a | 12-24 02:25 | running |
 | RHM | 2010-2013 | session_01XUZFMiMbsd7A1UhLCLYi4o | 12-24 02:25 | running |
 | MBG | 2010-2013 | session_01XUZFMnN5zffFNRDHCRvptg | 12-24 02:25 | running |
+| ADS | 2014-2017 | session_01XUZFMmBYTk8a1iG8XUFCtT | 12-24 02:27 | running |
 
 ## Decisions given to sessions
 
@@ -65,3 +66,5 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 - 2026-12-24: `retro_tool.py series` names the latest results by source for ADS, MBG and RHM (their source titles don't carry the word it looks for). At the
   final step rerun `series` for these three, because sessions opened before that change write the old column.
 - 2026-12-24: 2008-2009 is complete: 980 models of the ten (945 with all 105 dates each for nine, 35 for ADS). SU's 2014 and 2018 dividends are still open.
+- 2026-12-24, ADS 2014-2017: every document has a permitted source (company.adidas.com press releases), 0 of about 209 dates refused. The same site holds the ad hoc
+  release of 2013-09-19, so the seven refused dates 2013-09-20 to 11-01 are reopened in that session, as a commit of their own. Its sitemap begins in May 2013: the other gaps of 2008-2013 stay.
