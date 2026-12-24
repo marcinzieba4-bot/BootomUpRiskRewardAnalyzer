@@ -5690,7 +5690,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   built; its first quarter holds a large gain on the Prolec GE purchase. See retro/README.md, "GEV".
 <!-- GEV notes end -->
 <!-- BA notes start -->
-  BA (in progress)
+  BA (The Boeing Company, NYSE: BA, CIK 12927), the hundred-and-fifty-eighth ticker, sits in `staging/retrospective/BA` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on
+  the LMT machinery (`build_ba.py`, `ba_engine.py.tmpl`, `retro/generators/ba/`). Prices as traded; no split in any window. EPS is diluted from continuing operations, or the company's figure before
+  one-offs where it publishes one (2003 $1.90, 2005 $2.39, 2006 $3.62, then $3.83 from 2008-01-30); 1997, a loss, is excluded, so history and window start with 1998; 2008 is GAAP, $3.65. Current-year EPS is
+  the midpoint of the GAAP guide in the release's outlook table, BASE the revenue guide against the last full year. The Q3 2008 release (strike) has no table and withdraws nothing, so the range stands; four 8-Ks of
+  2009 on charges are words. Signals: contractual backlog, revenue, commercial deliveries, diluted EPS, operating margin; rule T over 1997-2006. CYCLICAL on the 10-K's own word; no theme in scope; six
+  later names join the anachronism list. CHEAP and BUY on 94 dates, RICH on the 11 from 2009-10-22, when the guide falls to $1.35-1.55 with the 787 and 747 charges in it: on the guide before them all 11 are CHEAP.
+  The next range must test FY2009 for one-offs first. Any BA profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "BA").
 <!-- BA notes end -->
 <!-- ETN notes start -->
   ETN (Eaton Corporation, NYSE: ETN, CIK 31277) is in staging for 2008-2009: 105 weekly dates, 2008-01-04 to 2009-12-31, none refused. Calendar year; the EMR
