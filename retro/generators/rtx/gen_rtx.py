@@ -173,7 +173,7 @@ for sid, (acc, folder, typ, title, supports) in SRC.items():
                            f"https://www.sec.gov/Archives/edgar/data/101829/{acc}.txt", "supports": supports}
 pub = lambda sid: SOURCES[sid]["published"]
 for s in SPLITS:
-    s["published"] = min(pub(s["source"]), s["effective"])     # the split was public on its own effective date, before the annual report that describes it
+    s["published"] = pub(s["source"])     # the annual report that describes it; 'effective' is the date the builder uses
 f_ = lambda sid: math.prod(s["ratio"] for s in SPLITS if pub(sid) < s["effective"])
 r4 = lambda v: round(v, 4)
 pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
@@ -481,7 +481,7 @@ for sid in ("UT9", "UT14", "UT19"):
         "fcf_label": k, "fcf_b": fcf, "fcf_note": f"cash flow from operations ${d['cfo']:,.0f}M less capital expenditures ${abs(o['capex']):,.0f}M ({doc})",
         "cash_return_text": f"share repurchase ${o['rep']:,.0f}M in {y}",
         "groups": [[n, round(s[n][0][0] / 1000, 3), pct(s[n][0][1], s[n][0][0])] for n in names], "groups_basis": f"{k} segment revenues ({doc})",
-        "margin_signal_name": "Pre-tax margin change", "kind": "CYCLICAL", "kind_text": "A maker of building systems and aerospace products whose aerospace markets are cyclical",
+        "margin_signal_name": "Pre-tax margin change", "kind": "CYCLICAL", "kind_text": "A building systems and aerospace company",
         "why": f"'{BIZ}' The aerospace businesses, '{share}': '{cyc}' (the {doc}'s own word, so CYCLICAL; the kind changes the class label only)"})
 for p in prints:                                # the full year of a Q4 release is the 10-K's that follows
     a = p.get("fy_actual")

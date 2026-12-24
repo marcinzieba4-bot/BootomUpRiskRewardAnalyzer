@@ -1398,6 +1398,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <ETN plant>
          # </ETN plant>
          # <RTX plant>
+         "RTX": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
+                     carrier_pct=-60.0, pw_pct=-60.0, segm=-50.0, segm_bp=-999.0, ptm=-50.0, ptm_bp=-999.0, eps_q=0.01, eps_q_prior=9.99,
+                     diluted_shares_m=1.0, sales_note="PLANTED", seg_note="PLANTED", margin_note="PLANTED", eps_note="PLANTED",
+                     orders_note="PLANTED", cash_note="PLANTED", next_print="PLANTED", source_title="PLANTED", rows={"PLANTED": "PLANTED"},
+                     raw=dict(rev_m=4, rev_prior_m=10, carrier_m=4, carrier_prior_m=10, pw_m=4, pw_prior_m=10, segrev_m=4, segrev_prior_m=10,
+                              sp_m=-2, sp_prior_m=5, pti_m=-2, pti_prior_m=5, eps_q=0.01, eps_q_prior=9.99, dil_sh_m=1.0)),
          # </RTX plant>
          # <SIE plant>
          # </SIE plant>
@@ -8911,6 +8917,32 @@ try:
     # <ETN firewall block>
     # </ETN firewall block>
     # <RTX firewall block>
+    if TICKER == "RTX":    # absurd full-year actuals on the planted print for the year after the latest vintage or Q4 print, a later vintage whose
+                           # every text and figure is planted, and a later EPS range, point and revenue figure for every guided year, a later
+                           # listing, name, split, distribution and event (RTX 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        yt = dict(tax_rate=0.99, tax_note="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED")
+        last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+                             "op_margin": -50.0, "op_margin_note": "PLANTED", "pretax_margin": -50.0, "pretax_margin_note": "PLANTED",
+                             "sales_growth": -60.0, "normalization_note": "PLANTED", **yt}
+        v.update(yt, company="PLANTED", exchange="PLANTED", symbol="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED",
+                 fy_label="FY99", doc="PLANTED", shares_note="PLANTED", prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED",
+                 check_pretax_margin=-50.0, check_pretax_note="PLANTED", prev_fy_sales_growth=-60.0, dividend_annual=9.99, dividend_note="PLANTED",
+                 fcf_b=99.0, fcf_label="PLANTED", fcf_note="PLANTED", cash_return_text="PLANTED", margin_signal_name="PLANTED", kind_text="PLANTED",
+                 pe_window_start="2099-01-01", kind="DURABLE", revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]},
+                 diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]}, eps_excluded={str(y0 + 1): "PLANTED"})
+        f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            for eps_, rev_ in (([0.01, 0.02], [0.1, 0.2]), ([0.01, 0.01], None), (None, [0.01, 0.01])):
+                f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "more_quotes": ["PLANTED"],
+                                    "eps_guide": eps_, "eps_guide_note": "PLANTED", "rev_guide_usd_b": rev_, "note": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
+        f["listings"].append({"published": later, "effective": later, "source": last["source"], "exchange": "PLANTED", "symbol": "PLANTED", "note": "PLANTED"})
+        f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED"})
+        f["splits"].append({"effective": later, "ratio": 0.01, "published": later, "source": last["source"], "note": "PLANTED"})
+        f["distributions"].append({"effective": later, "yahoo_factor": 9.99, "published": later, "source": last["source"], "note": "PLANTED"})
+        f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     # </RTX firewall block>
     # <SIE firewall block>
     # </SIE firewall block>

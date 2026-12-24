@@ -418,7 +418,7 @@
    "groups_basis": "FY06 segment revenues (FY2006 10-K)",
    "margin_signal_name": "Pre-tax margin change",
    "kind": "CYCLICAL",
-   "kind_text": "A maker of building systems and aerospace products whose aerospace markets are cyclical",
+   "kind_text": "A building systems and aerospace company",
    "why": "'UTC provides high technology products and services to the building systems and aerospace industries worldwide.' The aerospace businesses, 'which generated 37 percent of our revenues in 2006': 'The aviation industry is cyclical, and capital spending by airlines and aircraft manufacturers may be influenced by a wide variety of factors' (the FY2006 10-K's own word, so CYCLICAL; the kind changes the class label only)"
   },
   {
@@ -652,7 +652,7 @@
    "groups_basis": "FY07 segment revenues (FY2007 10-K)",
    "margin_signal_name": "Pre-tax margin change",
    "kind": "CYCLICAL",
-   "kind_text": "A maker of building systems and aerospace products whose aerospace markets are cyclical",
+   "kind_text": "A building systems and aerospace company",
    "why": "'UTC provides high technology products and services to the building systems and aerospace industries worldwide.' The aerospace businesses, 'which generated approximately 37 percent of our consolidated revenues in 2007': 'The aerospace industry is cyclical, and capital spending by airlines and aircraft manufacturers may be influenced by a wide variety of factors' (the FY2007 10-K's own word, so CYCLICAL; the kind changes the class label only)"
   },
   {
@@ -886,7 +886,7 @@
    "groups_basis": "FY08 segment revenues (FY2008 10-K)",
    "margin_signal_name": "Pre-tax margin change",
    "kind": "CYCLICAL",
-   "kind_text": "A maker of building systems and aerospace products whose aerospace markets are cyclical",
+   "kind_text": "A building systems and aerospace company",
    "why": "'UTC provides high technology products and services to the building systems and aerospace industries worldwide.' The aerospace businesses, 'which generated approximately 38 percent of our consolidated revenues in 2008': 'are directly tied to the economic conditions in the commercial aviation and defense industries, which are cyclical in nature' (the FY2008 10-K's own word, so CYCLICAL; the kind changes the class label only)"
   }
  ],
@@ -2448,14 +2448,14 @@
   {
    "effective": "1999-05-18",
    "ratio": 2,
-   "published": "1999-05-18",
+   "published": "2000-02-14",
    "source": "UT2",
    "note": "In April 1999, the Corporation announced a two-for-one stock split"
   },
   {
    "effective": "2005-06-13",
    "ratio": 2,
-   "published": "2005-06-13",
+   "published": "2006-02-09",
    "source": "UT8",
    "note": "On April 13, 2005, the Board of Directors approved a 2-for-1 split of our common stock in the form of a stock dividend. The stock dividend was issued June 10, 2005 to shareowners of record at the close of business on May 20, 2005."
   }
