@@ -13,7 +13,7 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
-| LRCX | 2008-2009 | session_01XUZFMiQTmVrunop1kFD1kV | 12-24 10:06 | DONE 5f28496faa, to check |
+| LRCX | 2008-2009 | session_01XUZFMiQTmVrunop1kFD1kV | 12-24 10:06 | merged: 105 dates, CHEAP 105 (BULL at BASE's rate would move 76, a history from FY2005 40) |
 | ORCL | 2008-2009 | session_01XUZFMizHjvruhP5g16MSpb | 12-24 10:06 | merged |
 | PANW | 2008-2026 | session_01XUZFMmUqWytSpDvCH2CZXr | 12-24 10:06 | merged: 174 dates from 2023-08-22, 816 refused; FY2024 out (79 classes), FY2026 out (3) |
 | SAP | 2008-2009 | session_01XUZFMiycoezpBaq5d9PJjC | 12-24 10:06 | merged |
@@ -22,6 +22,8 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 | INTU | 2008-2009 | session_01XUZFMmbsw2t18Qo54Dgthm | 12-24 10:06 | merged 12-24: 105 dates, CHEAP 105 (every signal at BEAR would move 25; FY2002 kept 0) |
 | CSCO | 2010-2013 | session_01XUZFMk9bMnWtpVAGWQmniB | 12-24 10:29 | running |
 | INTU | 2010-2013 | session_01XUZFMmpQVqWRohAy2KCgps | 12-24 10:31 | running |
+| SAP | 2010-2013 | session_01XUZFMjrL3TnBRG12e1B48E | 12-24 10:36 | running |
+| ORCL | 2010-2013 | session_01XUZFMmT8pgsFY13y4n9sha | 12-24 10:36 | running |
 
 ## Decisions given to sessions
 
