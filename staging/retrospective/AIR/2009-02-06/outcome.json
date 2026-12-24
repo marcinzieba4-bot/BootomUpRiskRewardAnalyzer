@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "AIR",
+ "as_of": "2009-02-06",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (AIR, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2009-08-06",
+   "price": 13.35,
+   "dividends": 0.2,
+   "total_return_pct": -3.4,
+   "benchmark_total_return_pct": 16.1,
+   "excess_pct": -19.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2010-02-05",
+   "price": 14.1,
+   "dividends": 0.2,
+   "total_return_pct": 2.0,
+   "benchmark_total_return_pct": 25.1,
+   "excess_pct": -23.2,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2011-02-04",
+   "price": 20.33,
+   "dividends": 0.2,
+   "total_return_pct": 46.4,
+   "benchmark_total_return_pct": 55.9,
+   "excess_pct": -9.5,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2012-02-06",
+   "price": 27.23,
+   "dividends": 0.42,
+   "total_return_pct": 97.1,
+   "benchmark_total_return_pct": 62.6,
+   "excess_pct": 34.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2011-01-28",
+   "price": 21.66
+  },
+  "low": {
+   "date": "2009-03-30",
+   "price": 8.47
+  },
+  "max_drawdown_pct": -41.1,
+  "return_to_avg_price_m12_m24_pct": 22.6
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Airbus: aircraft duopoly with 9,000+ backlog; delivery pace is the swing",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
