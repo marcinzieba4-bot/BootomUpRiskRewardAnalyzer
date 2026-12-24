@@ -17,7 +17,7 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 | ORCL | 2008-2009 | session_01XUZFMizHjvruhP5g16MSpb | 12-24 10:06 | running |
 | PANW | 2008-2026 | session_01XUZFMmUqWytSpDvCH2CZXr | 12-24 10:06 | running |
 | SAP | 2008-2009 | session_01XUZFMiycoezpBaq5d9PJjC | 12-24 10:06 | running |
-| CSCO | 2008-2009 | session_01XUZFMi8ruJZHDKFUdKiEkK | 12-24 10:06 | running |
+| CSCO | 2008-2009 | session_01XUZFMi8ruJZHDKFUdKiEkK | 12-24 10:06 | merged 12-24: 105 dates, CHEAP 105 (every signal at BEAR would move 22, a five-year window 18) |
 | NOW | 2008-2021 | session_01XUZFMkyiZUnab7ScbkTahm | 12-24 10:06 | running; builds 2012-06-29 to 2017-12-29 |
 | INTU | 2008-2009 | session_01XUZFMmbsw2t18Qo54Dgthm | 12-24 10:06 | running |
 
