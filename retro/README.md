@@ -106382,6 +106382,8 @@ On 103 dates it is above the BULL price. FAIR comes on 2022-07-01 and 2022-09-23
 (the GLP1 reading of 2022, replaced before the theme went live) and two readings show from their theme's first day on.
 Leak scan 39 hits in 86,802 pairs, all read and all coincidence: the figures 18.26 and 18.56 are the middle or top of one year's margin objective and, by chance, a later year's (positive control 259 of 259). Forward references 18, the same stated years. Self-text scan 19 misses, all read:
 "Pending", "The French", "The Russian", and the search words ChatGPT, LLM and GLP-1, which no model prints. Models of each vintage and print season were read by eye.
+**Firewall** (after the models and this section were committed, before any outcome): 0 files changed and no planted text at all 60 cutoffs: 2022-01-03, every source date from 2022-02-17 to 2026-12-08, 2022-11-30 (GENAI), 2023-08-08 (GLP1) and 2026-12-19
+(731 to 990 models). They ran in four separate copies of the repository, one at a time in each. The price files are unchanged after the runs.
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
 - the ten-year P/E window, unchanged since 2008, in a stretch where the multiple doubled (62 to 94 classes);
