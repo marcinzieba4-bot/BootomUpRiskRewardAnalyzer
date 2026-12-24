@@ -527,3 +527,182 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $126.17 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.55 | 22.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.7% | +0.2pp | +3.7% | ✗ |
 | 2017-12-22 | $127.23 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.55 | 36.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.0% | -1.9pp | +3.4% | ✓ |
 | 2017-12-29 | $127.57 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.55 | 45.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.3% | -2.7pp | +3.7% | ✓ |
+| 2018-01-05 | $131.57 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.9% | -0.9pp | +1.1% | ✓ |
+| 2018-01-12 | $136.58 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.4% | -5.6pp | -1.9% | ✓ |
+| 2018-01-19 | $135.90 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.9% | -4.3pp | -0.9% | ✓ |
+| 2018-01-25 | $137.75 | United Technologies Corporation, Q4 and full-year 2017 results | 2.35 | -1.43 | 13.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.4% | -4.4pp | -1.7% | ✓ |
+| 2018-02-02 | $134.61 | United Technologies Corporation, Q4 and full-year 2017 results | 2.35 | -1.33 | 8.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.9% | -4.8pp | +1.1% | ✓ |
+| 2018-02-09 | $125.03 | United Technologies Corporation, Q4 and full-year 2017 results | 2.35 | -1.29 | 3.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.1% | -1.1pp | +9.3% | ✓ |
+| 2018-02-16 | $129.26 | United Technologies Corporation, Q4 and full-year 2017 results | 2.35 | -1.33 | 4.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.2% | -4.3pp | +6.2% | ✓ |
+| 2018-02-23 | $133.15 | United Technologies Corporation, Q4 and full-year 2017 results | 2.35 | -1.33 | 6.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.2% | -7.1pp | +3.4% | ✓ |
+| 2018-03-02 | $129.94 | United Technologies Corporation, Q4 and full-year 2017 results | 2.35 | -1.33 | 4.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.6% | -11.2pp | +6.1% | ✓ |
+| 2018-03-09 | $134.07 | United Technologies Corporation, Q4 and full-year 2017 results | 2.35 | -1.33 | 7.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.6% | -11.8pp | +2.9% | ✓ |
+| 2018-03-16 | $128.33 | United Technologies Corporation, Q4 and full-year 2017 results | 2.35 | -1.33 | 4.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -24.6% | -15.6pp | +7.1% | ✓ |
+| 2018-03-23 | $122.31 | United Technologies Corporation, Q4 and full-year 2017 results | 2.35 | -1.12 | 2.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -34.0% | -24.6pp | +11.7% | ✓ |
+| 2018-03-29 | $125.82 | United Technologies Corporation, Q4 and full-year 2017 results | 2.35 | -1.33 | 3.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -18.2% | -18.7pp | +8.2% | ✓ |
+| 2018-04-06 | $122.76 | United Technologies Corporation, Q4 and full-year 2017 results | 2.35 | -1.14 | 2.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -15.8% | -22.0pp | +10.1% | ✓ |
+| 2018-04-13 | $122.71 | United Technologies Corporation, Q4 and full-year 2017 results | 2.35 | -1.13 | 2.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.8% | -18.0pp | +9.8% | ✓ |
+| 2018-04-20 | $123.08 | United Technologies Corporation, Q4 and full-year 2017 results | 2.35 | -1.15 | 2.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.8% | -15.5pp | +9.1% | ✓ |
+| 2018-04-25 | $121.45 | United Technologies Corporation, Q1 2018 results | 2.40 | -0.89 | 2.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.7% | -18.2pp | +10.1% | ✓ |
+| 2018-05-04 | $119.51 | United Technologies Corporation, Q1 2018 results | 2.40 | -0.79 | 1.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -11.7% | -22.4pp | +11.2% | ✓ |
+| 2018-05-11 | $124.48 | United Technologies Corporation, Q1 2018 results | 2.40 | -1.07 | 2.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.2% | -28.5pp | +6.2% | ✓ |
+| 2018-05-18 | $125.19 | United Technologies Corporation, Q1 2018 results | 2.40 | -1.11 | 2.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.9% | -29.7pp | +4.9% | ✓ |
+| 2018-05-25 | $127.03 | United Technologies Corporation, Q1 2018 results | 2.40 | -1.23 | 2.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -15.3% | -27.9pp | +3.0% | ✓ |
+| 2018-06-01 | $125.81 | United Technologies Corporation, Q1 2018 results | 2.40 | -1.15 | 2.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -8.9% | -24.6pp | +3.7% | ✓ |
+| 2018-06-08 | $127.61 | United Technologies Corporation, Q1 2018 results | 2.40 | -1.31 | 3.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.2% | -17.0pp | +2.0% | ✓ |
+| 2018-06-15 | $126.91 | United Technologies Corporation, Q1 2018 results | 2.40 | -1.22 | 2.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.8% | -20.1pp | +2.4% | ✓ |
+| 2018-06-22 | $124.87 | United Technologies Corporation, Q1 2018 results | 2.40 | -1.08 | 2.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.0% | -24.1pp | +3.8% | ✓ |
+| 2018-06-29 | $125.03 | United Technologies Corporation, Q1 2018 results | 2.40 | -1.09 | 2.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -11.3% | -27.6pp | +3.3% | ✓ |
+| 2018-07-06 | $125.40 | United Technologies Corporation, Q1 2018 results | 2.40 | -1.11 | 2.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.7% | -28.8pp | +2.7% | ✓ |
+| 2018-07-13 | $129.51 | United Technologies Corporation, Q1 2018 results | 2.40 | -1.44 | 3.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.7% | -34.3pp | -1.0% | ✓ |
+| 2018-07-20 | $130.26 | United Technologies Corporation, Q1 2018 results | 2.40 | -1.44 | 3.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -15.5% | -35.5pp | -2.0% | ✓ |
+| 2018-07-25 | $134.75 | United Technologies Corporation, Q2 2018 results | 2.65 | -1.03 | 3.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.5% | -34.4pp | -5.6% | ✓ |
+| 2018-08-03 | $133.89 | United Technologies Corporation, Q2 2018 results | 2.65 | -1.03 | 3.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -22.8% | -42.6pp | -5.6% | ✓ |
+| 2018-08-10 | $133.10 | United Technologies Corporation, Q2 2018 results | 2.65 | -1.03 | 3.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -13.7% | -36.2pp | -5.4% | ✓ |
+| 2018-08-17 | $134.44 | United Technologies Corporation, Q2 2018 results | 2.65 | -1.03 | 3.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.4% | -38.8pp | -6.7% | ✓ |
+| 2018-08-24 | $133.36 | United Technologies Corporation, Q2 2018 results | 2.65 | -1.03 | 3.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.8% | -40.0pp | -6.2% | ✓ |
+| 2018-08-31 | $131.70 | United Technologies Corporation, Q2 2018 results | 2.65 | -1.03 | 2.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -15.3% | -39.9pp | -5.3% | ✓ |
+| 2018-09-07 | $132.01 | United Technologies Corporation, Q2 2018 results | 2.65 | -1.03 | 3.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.9% | -39.9pp | -6.0% | ✓ |
+| 2018-09-14 | $137.80 | United Technologies Corporation, Q2 2018 results | 2.65 | -1.03 | 4.70x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -19.4% | -39.6pp | -10.4% | ✓ |
+| 2018-09-21 | $142.08 | United Technologies Corporation, Q2 2018 results | 2.65 | -1.13 | 7.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -24.1% | -39.9pp | -13.6% | ✓ |
+| 2018-09-28 | $139.81 | United Technologies Corporation, Q2 2018 results | 2.65 | -1.03 | 5.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -24.3% | -43.1pp | -12.7% | ✓ |
+| 2018-10-05 | $139.06 | United Technologies Corporation, Q2 2018 results | 2.65 | -1.19 | 5.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -23.1% | -45.0pp | -12.7% | ✓ |
+| 2018-10-12 | $129.63 | United Technologies Corporation, Q2 2018 results | 2.65 | -0.94 | 2.58x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.2% | -48.0pp | -6.8% | ✓ |
+| 2018-10-19 | $128.68 | United Technologies Corporation, Q2 2018 results | 2.65 | -0.87 | 2.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.3% | -42.2pp | -6.7% | ✓ |
+| 2018-10-24 | $122.07 | United Technologies Corporation, Q3 2018 results | 2.55 | -0.49 | 1.49x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -8.2% | -42.7pp | -2.1% | ✗ |
+| 2018-11-02 | $127.43 | United Technologies Corporation, Q3 2018 results | 2.55 | -0.81 | 1.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -21.1% | -46.7pp | -7.1% | ✓ |
+| 2018-11-09 | $130.71 | United Technologies Corporation, Q3 2018 results | 2.55 | -1.03 | 2.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -11.1% | -42.8pp | -10.2% | ✓ |
+| 2018-11-16 | $130.13 | United Technologies Corporation, Q3 2018 results | 2.55 | -0.98 | 2.26x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.9% | -42.4pp | -10.3% | ✓ |
+| 2018-11-23 | $129.04 | United Technologies Corporation, Q3 2018 results | 2.55 | -0.91 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.2% | -39.9pp | -10.0% | ✓ |
+| 2018-11-30 | $121.84 | United Technologies Corporation, Q3 2018 results | 2.55 | -0.48 | 1.40x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +4.8% | -30.6pp | -5.0% | ✗ |
+| 2018-12-07 | $119.45 | United Technologies Corporation, Q3 2018 results | 2.55 | -0.31 | 1.24x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +8.8% | -35.5pp | -3.5% | ✗ |
+| 2018-12-14 | $118.80 | United Technologies Corporation, Q3 2018 results | 2.55 | -0.26 | 1.20x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.2% | -38.1pp | -3.3% | ✗ |
+| 2018-12-21 | $106.18 | United Technologies Corporation, Q3 2018 results | 2.55 | +0.67 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +17.0% | -40.5pp | +7.6% | ✗ |
+| 2018-12-28 | $105.34 | United Technologies Corporation, Q3 2018 results | 2.55 | +0.71 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +19.5% | -35.3pp | +8.0% | ✗ |
+| 2019-01-04 | $107.02 | United Technologies Corporation, Q3 2018 results | 2.55 | +0.62 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +14.1% | -36.5pp | +5.8% | ✗ |
+| 2019-01-11 | $109.95 | United Technologies Corporation, Q3 2018 results | 2.55 | +0.46 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +13.2% | -37.4pp | +2.4% | ✗ |
+| 2019-01-18 | $113.90 | United Technologies Corporation, Q3 2018 results | 2.55 | +0.19 | 0.95x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +8.4% | -36.9pp | -1.8% | ✗ |
+| 2019-01-24 | $115.56 | United Technologies Corporation, Q4 and full-year 2018 results | 2.55 | +1.20 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.4% | -45.2pp | -3.7% | ✗ |
+| 2019-02-01 | $118.98 | United Technologies Corporation, Q4 and full-year 2018 results | 2.55 | +1.12 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.5% | -43.0pp | -7.1% | ✗ |
+| 2019-02-08 | $122.49 | United Technologies Corporation, Q4 and full-year 2018 results | 2.55 | +0.98 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +5.3% | -43.3pp | -10.3% | ✗ |
+| 2019-02-15 | $127.76 | United Technologies Corporation, Q4 and full-year 2018 results | 2.55 | +0.65 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.5% | -45.1pp | -14.5% | ✗ |
+| 2019-02-22 | $127.77 | United Technologies Corporation, Q4 and full-year 2018 results | 2.55 | +0.66 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.1% | -41.6pp | -14.8% | ✗ |
+| 2019-03-01 | $125.77 | United Technologies Corporation, Q4 and full-year 2018 results | 2.55 | +0.83 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +5.1% | -37.8pp | -13.7% | ✗ |
+| 2019-03-08 | $124.02 | United Technologies Corporation, Q4 and full-year 2018 results | 2.55 | +0.93 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +8.3% | -34.9pp | -12.5% | ✗ |
+| 2019-03-15 | $125.92 | United Technologies Corporation, Q4 and full-year 2018 results | 2.55 | +0.83 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.0% | -32.5pp | -13.5% | ✗ |
+| 2019-03-22 | $125.15 | United Technologies Corporation, Q4 and full-year 2018 results | 2.55 | +0.87 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.1% | -35.5pp | -12.2% | ✗ |
+| 2019-03-29 | $128.89 | United Technologies Corporation, Q4 and full-year 2018 results | 2.55 | +0.58 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +7.0% | -37.2pp | -14.2% | ✗ |
+| 2019-04-05 | $133.72 | United Technologies Corporation, Q4 and full-year 2018 results | 2.55 | +0.24 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +3.4% | -41.4pp | -16.8% | ✗ |
+| 2019-04-12 | $135.30 | United Technologies Corporation, Q4 and full-year 2018 results | 2.55 | +0.14 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +3.2% | -42.6pp | -17.3% | ✗ |
+| 2019-04-18 | $137.00 | United Technologies Corporation, Q4 and full-year 2018 results | 2.55 | +0.01 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +1.3% | -46.5pp | -18.1% | ✗ |
+| 2019-04-24 | $139.59 | United Technologies Corporation, Q1 2019 results | 2.15 | -0.63 | 0.58x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +2.2% | -44.3pp | -19.2% | ✓ |
+| 2019-05-03 | $141.63 | United Technologies Corporation, Q1 2019 results | 2.15 | -0.92 | 0.65x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +5.1% | -41.0pp | -19.9% | ✓ |
+| 2019-05-10 | $137.17 | United Technologies Corporation, Q1 2019 results | 2.15 | -0.33 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +9.6% | -39.4pp | -16.6% | ✗ |
+| 2019-05-17 | $133.75 | United Technologies Corporation, Q1 2019 results | 2.15 | -0.09 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +13.8% | -35.5pp | -13.7% | ✗ |
+| 2019-05-24 | $131.40 | United Technologies Corporation, Q1 2019 results | 2.15 | +0.08 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +16.4% | -35.9pp | -11.5% | ✗ |
+| 2019-05-31 | $126.30 | United Technologies Corporation, Q1 2019 results | 2.15 | +0.48 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.1% | -32.7pp | -7.5% | ✗ |
+| 2019-06-07 | $132.15 | United Technologies Corporation, Q1 2019 results | 2.15 | +0.03 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +18.9% | -31.8pp | -11.0% | ✗ |
+| 2019-06-14 | $125.30 | United Technologies Corporation, Q1 2019 results | 2.15 | +0.53 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.1% | -25.9pp | -5.6% | ✗ |
+| 2019-06-21 | $128.75 | United Technologies Corporation, Q1 2019 results | 2.15 | +0.30 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.8% | -26.2pp | -7.6% | ✗ |
+| 2019-06-28 | $130.20 | United Technologies Corporation, Q1 2019 results | 2.15 | +0.18 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.7% | -34.1pp | -8.0% | ✗ |
+| 2019-07-05 | $132.54 | United Technologies Corporation, Q1 2019 results | 2.15 | +0.00 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +15.6% | -33.5pp | -9.1% | ✗ |
+| 2019-07-12 | $133.72 | United Technologies Corporation, Q1 2019 results | 2.15 | -0.09 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +14.0% | -35.1pp | -9.3% | ✗ |
+| 2019-07-19 | $132.39 | United Technologies Corporation, Q1 2019 results | 2.15 | +0.02 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +8.5% | -38.3pp | -7.8% | ✗ |
+| 2019-07-24 | $134.25 | United Technologies Corporation, Q2 2019 results | 1.85 | -0.33 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +13.1% | -36.6pp | -8.6% | ✗ |
+| 2019-08-02 | $130.81 | United Technologies Corporation, Q2 2019 results | 1.85 | -0.05 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +17.1% | -36.3pp | -5.4% | ✗ |
+| 2019-08-09 | $131.24 | United Technologies Corporation, Q2 2019 results | 1.85 | -0.09 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +17.3% | -38.2pp | -5.0% | ✗ |
+| 2019-08-16 | $125.05 | United Technologies Corporation, Q2 2019 results | 1.85 | +0.31 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +22.6% | -36.1pp | +0.4% | ✗ |
+| 2019-08-23 | $123.42 | United Technologies Corporation, Q2 2019 results | 1.85 | +0.38 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.9% | -39.1pp | +2.4% | ✗ |
+| 2019-08-30 | $130.24 | United Technologies Corporation, Q2 2019 results | 1.85 | -0.00 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +15.3% | -43.2pp | -2.4% | ✗ |
+| 2019-09-06 | $133.69 | United Technologies Corporation, Q2 2019 results | 1.85 | -0.27 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +10.9% | -44.9pp | -4.4% | ✗ |
+| 2019-09-13 | $138.06 | United Technologies Corporation, Q2 2019 results | 1.85 | -0.58 | 0.45x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +7.4% | -44.7pp | -6.9% | ✓ |
+| 2019-09-20 | $135.57 | United Technologies Corporation, Q2 2019 results | 1.85 | -0.41 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +9.1% | -40.2pp | -4.7% | ✗ |
+| 2019-09-27 | $136.39 | United Technologies Corporation, Q2 2019 results | 1.85 | -0.45 | 0.41x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +13.3% | -40.4pp | -4.6% | ✗ |
+| 2019-10-04 | $133.21 | United Technologies Corporation, Q2 2019 results | 1.85 | -0.21 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +16.4% | -33.1pp | -1.6% | ✗ |
+| 2019-10-11 | $136.15 | United Technologies Corporation, Q2 2019 results | 1.85 | -0.44 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +16.7% | -33.9pp | -2.9% | ✗ |
+| 2019-10-18 | $136.80 | United Technologies Corporation, Q2 2019 results | 1.85 | -0.48 | 0.42x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +17.2% | -36.7pp | -2.7% | ✗ |
+| 2019-10-23 | $139.91 | United Technologies Corporation, Q3 2019 results | 2.45 | -0.00 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +15.9% | -39.0pp | -4.2% | ✗ |
+| 2019-11-01 | $146.68 | United Technologies Corporation, Q3 2019 results | 2.45 | -0.84 | 0.66x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +6.7% | -47.2pp | -7.8% | ✓ |
+| 2019-11-08 | $148.88 | United Technologies Corporation, Q3 2019 results | 2.45 | -1.08 | 0.75x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +7.6% | -47.8pp | -8.4% | ✓ |
+| 2019-11-15 | $149.36 | United Technologies Corporation, Q3 2019 results | 2.45 | -1.15 | 0.76x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +5.2% | -48.3pp | -8.2% | ✓ |
+| 2019-11-22 | $147.70 | United Technologies Corporation, Q3 2019 results | 2.45 | -0.93 | 0.70x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +4.1% | -49.9pp | -6.7% | ✓ |
+| 2019-11-29 | $148.34 | United Technologies Corporation, Q3 2019 results | 2.45 | -1.01 | 0.72x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -0.8% | -52.2pp | -6.9% | ✓ |
+| 2019-12-06 | $146.99 | United Technologies Corporation, Q3 2019 results | 2.45 | -0.86 | 0.67x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +1.1% | -48.2pp | -5.9% | ✓ |
+| 2019-12-13 | $149.07 | United Technologies Corporation, Q3 2019 results | 2.45 | -1.10 | 0.75x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +0.3% | -50.3pp | -6.9% | ✓ |
+| 2019-12-20 | $149.49 | United Technologies Corporation, Q3 2019 results | 2.45 | -1.17 | 0.77x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -3.7% | -49.1pp | -6.9% | ✓ |
+| 2019-12-27 | $150.28 | United Technologies Corporation, Q3 2019 results | 2.45 | -1.20 | 0.80x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +0.5% | -50.8pp | -7.1% | ✓ |
+| 2020-01-03 | $153.35 | United Technologies Corporation, Q3 2019 results | 2.45 | -1.20 | 0.94x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +0.4% | -51.3pp | -8.7% | ✓ |
+| 2020-01-10 | $151.86 | United Technologies Corporation, Q3 2019 results | 2.45 | -1.20 | 0.83x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +4.5% | -41.9pp | -7.4% | ✓ |
+| 2020-01-17 | $154.40 | United Technologies Corporation, Q3 2019 results | 2.45 | -1.22 | 0.95x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +5.6% | -37.8pp | -8.5% | ✓ |
+| 2020-01-24 | $153.19 | United Technologies Corporation, Q3 2019 results | 2.45 | -1.22 | 0.89x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +1.8% | -35.5pp | -7.4% | ✓ |
+| 2020-01-29 | $152.82 | United Technologies Corporation, Q4 and full-year 2019 results | 1.95 | -1.72 | 1.57x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.5% | -34.3pp | -6.7% | ✓ |
+| 2020-02-07 | $156.83 | United Technologies Corporation, Q4 and full-year 2019 results | 1.95 | -1.74 | 2.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.8% | -32.2pp | -8.5% | ✓ |
+| 2020-02-14 | $153.46 | United Technologies Corporation, Q4 and full-year 2019 results | 1.95 | -1.74 | 1.60x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.2% | -26.3pp | -6.1% | ✓ |
+| 2020-02-21 | $151.52 | United Technologies Corporation, Q4 and full-year 2019 results | 1.95 | -1.74 | 1.39x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.3% | -25.3pp | -4.5% | ✓ |
+| 2020-02-28 | $130.59 | United Technologies Corporation, Q4 and full-year 2019 results | 1.95 | -0.43 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +38.4% | -12.8pp | +11.4% | ✓ |
+| 2020-03-06 | $126.48 | United Technologies Corporation, Q4 and full-year 2019 results | 1.95 | -0.13 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +38.8% | -10.3pp | +15.6% | ✓ |
+| 2020-03-13 | $105.40 | United Technologies Corporation, Q4 and full-year 2019 results | 1.95 | +1.05 | -0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +62.2% | +2.0pp | +39.4% | ✓ |
+| 2020-03-20 | $82.53 | United Technologies Corporation, Q4 and full-year 2019 results | 1.95 | +1.48 | -0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +108.4% | +9.2pp | +78.8% | ✓ |
+| 2020-03-27 | $97.15 | United Technologies Corporation, Q4 and full-year 2019 results | 1.95 | +1.48 | -0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +85.6% | +2.5pp | +52.8% | ✓ |
+| 2020-10-28 | $52.34 | Raytheon Technologies Corporation, Q3 2020 results | 1.80 | +0.87 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +89.5% | +66.8pp | +75.4% | ✓ |
+| 2020-11-06 | $58.56 | Raytheon Technologies Corporation, Q3 2020 results | 1.80 | +0.56 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.6% | +58.7pp | +57.0% | ✓ |
+| 2020-11-13 | $66.15 | Raytheon Technologies Corporation, Q3 2020 results | 1.80 | +0.35 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +47.0% | +32.4pp | +39.2% | ✓ |
+| 2020-11-20 | $69.76 | Raytheon Technologies Corporation, Q3 2020 results | 1.80 | +0.18 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +42.7% | +27.9pp | +32.2% | ✓ |
+| 2020-11-27 | $73.91 | Raytheon Technologies Corporation, Q3 2020 results | 1.80 | +0.01 | 0.94x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +37.5% | +23.6pp | +25.0% | ✗ |
+| 2020-12-04 | $73.91 | Raytheon Technologies Corporation, Q3 2020 results | 1.80 | +0.01 | 0.94x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +42.3% | +29.1pp | +25.5% | ✗ |
+| 2020-12-11 | $72.89 | Raytheon Technologies Corporation, Q3 2020 results | 1.80 | +0.04 | 0.90x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +40.5% | +29.9pp | +27.6% | ✗ |
+| 2020-12-18 | $70.17 | Raytheon Technologies Corporation, Q3 2020 results | 1.80 | +0.17 | 0.80x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +46.1% | +39.0pp | +33.0% | ✓ |
+| 2020-12-24 | $70.27 | Raytheon Technologies Corporation, Q3 2020 results | 1.80 | +0.17 | 0.80x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +47.2% | +40.2pp | +33.2% | ✓ |
+| 2020-12-31 | $71.51 | Raytheon Technologies Corporation, Q3 2020 results | 1.80 | +0.11 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +47.0% | +41.4pp | +31.2% | ✓ |
+| 2021-01-08 | $69.86 | Raytheon Technologies Corporation, Q3 2020 results | 1.80 | +0.17 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +52.6% | +47.7pp | +34.6% | ✓ |
+| 2021-01-15 | $69.20 | Raytheon Technologies Corporation, Q3 2020 results | 1.80 | +0.20 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +48.6% | +39.3pp | +36.2% | ✓ |
+| 2021-01-22 | $67.58 | Raytheon Technologies Corporation, Q3 2020 results | 1.80 | +0.28 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +45.8% | +39.3pp | +39.6% | ✓ |
+| 2021-01-27 | $65.50 | Raytheon Technologies Corporation, Q4 and full-year 2020 results | 1.80 | -0.28 | 1.53x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +58.4% | +46.9pp | +44.3% | ✗ |
+| 2021-02-05 | $72.33 | Raytheon Technologies Corporation, Q4 and full-year 2020 results | 1.80 | -0.78 | 2.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.1% | +29.7pp | +30.9% | ✗ |
+| 2021-02-12 | $72.61 | Raytheon Technologies Corporation, Q4 and full-year 2020 results | 1.80 | -0.80 | 2.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.3% | +37.3pp | +30.4% | ✗ |
+| 2021-02-19 | $74.26 | Raytheon Technologies Corporation, Q4 and full-year 2020 results | 1.80 | -0.89 | 2.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +42.3% | +34.8pp | +27.7% | ✗ |
+| 2021-02-26 | $71.99 | Raytheon Technologies Corporation, Q4 and full-year 2020 results | 1.80 | -0.74 | 2.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.3% | +36.9pp | +31.9% | ✗ |
+| 2021-03-05 | $75.18 | Raytheon Technologies Corporation, Q4 and full-year 2020 results | 1.80 | -0.92 | 3.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.4% | +28.9pp | +26.2% | ✗ |
+| 2021-03-12 | $78.52 | Raytheon Technologies Corporation, Q4 and full-year 2020 results | 1.80 | -1.01 | 4.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.7% | +26.7pp | +20.9% | ✗ |
+| 2021-03-19 | $78.36 | Raytheon Technologies Corporation, Q4 and full-year 2020 results | 1.80 | -1.01 | 4.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.6% | +24.3pp | +21.1% | ✗ |
+| 2021-03-26 | $78.17 | Raytheon Technologies Corporation, Q4 and full-year 2020 results | 1.80 | -1.00 | 4.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.8% | +25.8pp | +21.3% | ✗ |
+| 2021-04-01 | $77.28 | Raytheon Technologies Corporation, Q4 and full-year 2020 results | 1.80 | -0.98 | 3.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +32.2% | +27.0pp | +22.6% | ✗ |
+| 2021-04-09 | $78.29 | Raytheon Technologies Corporation, Q4 and full-year 2020 results | 1.80 | -1.00 | 4.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.9% | +28.4pp | +21.0% | ✗ |
+| 2021-04-16 | $78.22 | Raytheon Technologies Corporation, Q4 and full-year 2020 results | 1.80 | -1.00 | 4.26x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.4% | +33.6pp | +21.1% | ✗ |
+| 2021-04-23 | $80.54 | Raytheon Technologies Corporation, Q4 and full-year 2020 results | 1.80 | -1.16 | 5.55x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +32.2% | +30.4pp | +17.6% | ✗ |
+| 2021-04-28 | $83.08 | Raytheon Technologies Corporation, Q1 2021 results | 1.95 | -1.06 | 7.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.3% | +22.8pp | +14.0% | ✗ |
+| 2021-05-07 | $85.71 | Raytheon Technologies Corporation, Q1 2021 results | 1.95 | -1.11 | 13.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.6% | +17.0pp | +10.6% | ✗ |
+| 2021-05-14 | $85.88 | Raytheon Technologies Corporation, Q1 2021 results | 1.95 | -1.12 | 14.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.7% | +15.0pp | +10.5% | ✗ |
+| 2021-05-21 | $85.81 | Raytheon Technologies Corporation, Q1 2021 results | 1.95 | -1.11 | 13.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.1% | +13.2pp | +10.7% | ✗ |
+| 2021-05-28 | $88.71 | Raytheon Technologies Corporation, Q1 2021 results | 1.95 | -1.17 | 47.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.0% | +7.1pp | +7.0% | ✗ |
+| 2021-06-04 | $89.02 | Raytheon Technologies Corporation, Q1 2021 results | 1.95 | -1.17 | 62.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.8% | +8.6pp | +6.6% | ✗ |
+| 2021-06-11 | $88.81 | Raytheon Technologies Corporation, Q1 2021 results | 1.95 | -1.17 | 51.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.7% | +12.5pp | +6.9% | ✗ |
+| 2021-06-18 | $85.92 | Raytheon Technologies Corporation, Q1 2021 results | 1.95 | -1.12 | 14.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.8% | +9.9pp | +10.7% | ✗ |
+| 2021-06-25 | $86.72 | Raytheon Technologies Corporation, Q1 2021 results | 1.95 | -1.13 | 17.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.7% | +12.2pp | +9.7% | ✗ |
+| 2021-07-02 | $86.70 | Raytheon Technologies Corporation, Q1 2021 results | 1.95 | -1.13 | 17.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.0% | +12.9pp | +9.8% | ✗ |
+| 2021-07-09 | $86.38 | Raytheon Technologies Corporation, Q1 2021 results | 1.95 | -1.12 | 16.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.8% | +14.2pp | +10.3% | ✗ |
+| 2021-07-16 | $83.53 | Raytheon Technologies Corporation, Q1 2021 results | 1.95 | -1.06 | 8.58x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.3% | +13.2pp | +14.2% | ✗ |
+| 2021-07-23 | $85.81 | Raytheon Technologies Corporation, Q1 2021 results | 1.95 | -1.11 | 13.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.4% | +11.7pp | +11.2% | ✗ |
+| 2021-07-28 | $87.20 | Raytheon Technologies Corporation, Q2 2021 results | 3.15 | +0.06 | 21.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.1% | -1.9pp | +9.3% | ✓ |
+| 2021-08-06 | $87.58 | Raytheon Technologies Corporation, Q2 2021 results | 3.15 | +0.06 | 17.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.5% | -2.3pp | +8.7% | ✓ |
+| 2021-08-13 | $87.25 | Raytheon Technologies Corporation, Q2 2021 results | 3.15 | +0.07 | 15.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.5% | +1.7pp | +9.0% | ✗ |
+| 2021-08-20 | $84.05 | Raytheon Technologies Corporation, Q2 2021 results | 3.15 | +0.14 | 8.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.3% | +6.0pp | +12.9% | ✗ |
+| 2021-08-27 | $85.40 | Raytheon Technologies Corporation, Q2 2021 results | 3.15 | +0.11 | 10.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.3% | +3.8pp | +10.9% | ✗ |
+| 2021-09-03 | $83.65 | Raytheon Technologies Corporation, Q2 2021 results | 3.15 | +0.15 | 7.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.4% | +6.1pp | +13.1% | ✗ |
+| 2021-09-10 | $83.00 | Raytheon Technologies Corporation, Q2 2021 results | 3.15 | +0.16 | 6.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.9% | +3.0pp | +14.0% | ✗ |
+| 2021-09-17 | $83.39 | Raytheon Technologies Corporation, Q2 2021 results | 3.15 | +0.15 | 7.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.8% | -7.1pp | +13.2% | ✓ |
+| 2021-09-24 | $87.16 | Raytheon Technologies Corporation, Q2 2021 results | 3.15 | +0.08 | 15.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -12.8% | -12.6pp | +8.1% | ✓ |
+| 2021-10-01 | $87.48 | Raytheon Technologies Corporation, Q2 2021 results | 3.15 | +0.08 | 16.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -12.7% | -14.1pp | +7.4% | ✓ |
+| 2021-10-08 | $90.62 | Raytheon Technologies Corporation, Q2 2021 results | 3.15 | +0.02 | 164.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -18.2% | -19.1pp | +3.4% | ✓ |
+| 2021-10-15 | $90.92 | Raytheon Technologies Corporation, Q2 2021 results | 3.15 | +0.02 | 786.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.6% | -14.2pp | +2.8% | ✓ |
+| 2021-10-22 | $91.86 | Raytheon Technologies Corporation, Q2 2021 results | 3.15 | +0.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.2% | -12.0pp | +1.5% | ✓ |
+| 2021-10-27 | $89.16 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | -0.11 | 33.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.3% | +0.5pp | +4.3% | ✗ |
+| 2021-11-05 | $91.18 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | -0.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.5% | +0.1pp | +1.7% | ✗ |
+| 2021-11-12 | $88.86 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | -0.10 | 28.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.5% | +0.5pp | +4.0% | ✗ |
+| 2021-11-19 | $85.43 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | -0.03 | 10.31x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.5% | -0.3pp | +7.9% | ✓ |
+| 2021-11-26 | $83.00 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | +0.02 | 6.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.8% | -0.2pp | +10.7% | ✓ |
+| 2021-12-03 | $81.11 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | +0.06 | 5.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.0% | +3.0pp | +12.8% | ✗ |
+| 2021-12-10 | $86.16 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | -0.04 | 12.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.4% | -0.9pp | +5.8% | ✓ |
+| 2021-12-17 | $82.28 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | +0.04 | 6.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.0% | -1.9pp | +10.4% | ✓ |
+| 2021-12-23 | $84.90 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | -0.02 | 9.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.3% | -0.1pp | +6.6% | ✓ |
+| 2021-12-31 | $86.06 | Raytheon Technologies Corporation, Q3 2021 results | 3.00 | -0.04 | 11.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.0% | +0.2pp | +4.9% | ✗ |

@@ -105012,7 +105012,7 @@ statements, the merger registration statement (S-4), Rockwell Collins' and Rayth
 
 - **2019's CHEAP rests on a purchase.** BASE of +16.2% a year reads Rockwell Collins as growth and carries it two years on, just above the 15% hurdle. Without a sales guide 38 classes move over the range.
 - **2021's RICH rests on one figure.** $4.06 of 2019 stands because 2020 is out and the guide is text. The 2021 ranges would move one class.
-- All eight robustness variants agree on 86 dates, two classes show on 54 and all three on 39, most of them in 2019: those are not calls.
+- All eight robustness variants agree on 118 dates, two classes show on 51 and all three on 10 (2018-10-24, 2018-12-07 and 12-14, six from 2019-09-27 to 2020-01-10, 2021-01-27): those are not calls. (First written as 86, 54 and 39, a counting error put right after the outcomes; no model changed.)
 
 How far each call moves the classes (`sens_rtx_2018.py`; no outcome consulted):
 
