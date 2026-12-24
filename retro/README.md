@@ -110769,7 +110769,7 @@ builder refuses a split, a listing change, a restated print, an excluded latest 
 
 <!-- end of CSCO -->
 
-## NOW (ServiceNow, Inc.): the hundred-and-seventy-third ticker, in staging, 2008-2017, from its 2012 listing, built 2012-06-29 to 2017-12-29 (2008 to 2012-06-22: every date refused)
+## NOW (ServiceNow, Inc.): the hundred-and-seventy-third ticker, in staging, 2008-2021, from its 2012 listing, built 2012-06-29 to 2021-12-31 (2008 to 2012-06-22: every date refused)
 
 The NOW series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet (`retro/facts/NOW.json`, generated from the
 filings by `retro/generators/now/gen_now.py`), builder (`retro/build_now.py`: a gate, then the models) and engine (`retro/templates/now_engine.py.tmpl`, method r2's
@@ -110934,6 +110934,125 @@ The hindsight results are in `staging/retrospective/NOW/FINDINGS.md` (computed a
     they were not read here. If the year passes, it anchors 2021, and fiscal 2011 stays in the ten years as the first year of BULL's CAGR.
   - The builder asserts a loss year, a single EPS year and the $0.08 anchor. Encode the tests before lifting those assertions;
 - fiscal 2011 leaves the ten years with the FY2021 history; EV and CRYPTO need their scope readings.
+
+### NOW 2018-2021: 209 dates, $0.08 to January 2021, then 2020's $0.59
+
+209 weekly dates, 2018-01-05 to 2021-12-31, none refused. Same method (r2), signals, weights and rule-T thresholds. The 288 earlier models rebuild byte for byte.
+
+```bash
+python3 retro/tools/edgar.py fetch 1373715 <dir> --from 2018-01-01 --to 2022-01-01 --forms 10-K 10-Q 8-K
+python3 -I retro/generators/now/gen_now_2018.py --filings <dir>             # after gen_now.py: asserts every earlier fact unchanged, then appends
+python3 -I retro/tools/verbatim.py <dir>/checklist_now_2018.json            # 542/542
+python3 retro/build_now.py --weekly 2018-01-01 2021-12-31                   # 209 built
+python3 retro/generators/now/controls_now.py <scratch> --from 2018-01-01 --part 1/4       # ... 4/4: 98 controls
+python3 retro/generators/now/sens_now.py <scratch> --part 1/4               # ... 4/4: the table below (--range for the first range)
+python3 retro/tools/firewall.py <cutoff> NOW                                # the 24 cutoffs below
+```
+
+**What the outputs can and cannot tell.** To 2021-01-22 (160 dates) the anchor is still the $0.08 of the year to June 2011. It is up to nine and a half years old, and the price is 1,688x to 7,068x it.
+
+- **To 2021-01-22:** the class says where the price sits in its own range since January and how fast revenue is guided to grow, nothing about value on earnings. The tier says little (BUY on 156 of the 160).
+- **In 2020** BASE runs at +65% to +97% a year, because the margin guide steps from 1.22% to 2-5% and the frozen step reads that as EPS growth. Without the step, 39 classes of 2020 and January 2021 turn RICH. Those CHEAP and FAIR labels rest on a rounding-size margin.
+- **From 2021-01-29 (49 dates)** 2020's $0.59 anchors, at 780x to 1,183x. Two years of EPS nine years apart set BULL (+24.9% a year). The change of anchor turns CHEAP to RICH within one week.
+- With $0.08 kept through 2021 instead, 16 classes of 2021 would differ.
+
+**Calls made before any class was computed**
+
+- **Every year tested** on its own Q4 release and again on its 10-K:
+
+  | Year | GAAP diluted | Listed one-offs | Used |
+  |---|---|---|---|
+  | 2017 | $(0.87); $(0.68) on Topic 606 | none that turn it positive | no: a loss |
+  | 2018 | $(0.15) | $4.1M loss on early note conversions | no: a loss without it too |
+  | 2019 | $3.18 | $574.2M tax benefit from a released valuation allowance; $0.6M of deal costs | **no: mirror test.** $626.7M of net income is $52.5M without it |
+  | 2020 | $0.59 | $46.6M loss on the 2022 Notes and $6.1M of deal costs, before tax | **yes:** $52.8M of charges against $118.5M of net income |
+
+  - The non-GAAP figures ($1.19, $2.49, $3.32, $4.63) also remove stock-based compensation, so they anchor nothing, as before. No filing prints 2019 without the tax benefit alone.
+  - **A misplaced row.** The Q1 2021 release prints $(51)M for Q1 2020 on the valuation allowance row. The Q1 2020 release and the Q2 2021 release both have that amount as the tax effect of the adjustments, so it is no one-off. Read as a benefit, 2020 would still pass ($51.6M against $66.9M without it).
+- **BASE from 2018-02-02: the subscription revenue guide.** Total revenue is no longer guided. The next quarter's subscription range is read against the same line a year earlier (GILD's product sales rule); it is 91% to 95% of revenue. Growth is in constant currency, as the release's reconciliation
+  states it. The two releases of 2021 with an outlook state the currency effect but no adjusted growth, so growth is computed from it.
+- **No outlook in figures: the releases of 2021-01-27 and 2021-04-28** leave it to the conference call, which is not filed. BASE takes the latest quarter's total revenue growth in constant currency (+29%, +26%) on 26 dates.
+- **The guided margin step needs both ends above zero.** The fiscal-year GAAP operating margin guides are 0%, -2%, -2%, -2% (2018); 0%, 0%, 0%, 1% (2019); 2%, 3%, 4%, 5% (2020); 4.3%, 4% (2021).
+  - At zero the step divides by zero, so there is none (the BMW 2026 rule, which the subsection above cites as MBG 2026).
+  - The 1% of October 2019 follows 2018's -1.63%: growth from a loss has no rate, so none (12 classes the other way).
+  - From 2020-01-31 the frozen step applies as written, however large (BMW 2024-2026 and CRM 2022-2026), and the margin signal takes it. A cap would be a new method version.
+- **Topic 606** was adopted on January 1, 2018 with full restatement. Each 2018 release restates its own year-ago column, which is used. 2017 revenue is restated from the Q4 2018 release and 2016 from the FY2018 10-K; 2015 and earlier stay as published.
+  Q1-Q3 2017 deferred revenue balances are restated nowhere, so those three prints compare with the first-published ones (a seam: 0 classes at an estimated level).
+- **Signals** keep their thresholds from fiscal 2008-2011, so subscription growth of 30-45% scores BEAR on every date.
+- **Statements in millions** from the Q1 2021 release: growth rates carry that rounding.
+- **Themes: none in scope.** EV (2020-01-01) and CRYPTO (2020-10-21) name vehicles, payments and exchanges. No 10-K mentions either; the FY2020 10-K's one "streaming" is a customer example. DURABLE, risk 2: the 10-Ks name a season in signings, no cycle.
+- **Adds nothing:** the 8-K of 2019-10-22 (a new chief executive, preliminary Q3 figures) came one day before the full release, with no weekly date between. Nor do the $1.5 billion note offering of August 2020, the Element AI purchase (about $230 million, January 2021), or the option awards of December 2021. No dividend, no
+  repurchase programme.
+- **Names:** no new anachronism term; the models carry no product name newer than "Now Platform".
+
+**Read:** 16 releases and 4 10-Ks, by script on labelled rows and in short excerpts, and the item text of the 8-Ks with items 1.01, 2.01, 2.02 or 8.01. The Q1 2020 and Q1 2021 10-Qs were searched for tax items and guidance only. **Not read:** the other 10-Qs, the rest of the 10-Ks, proxy statements, 8-Ks with item 5
+alone, conference calls and the investor presentations. Source ids `NW29`-`NW48`.
+
+**Results (no outcome consulted).** CHEAP 89, FAIR 64, RICH 56; BUY 168, WATCHLIST 19, ACCUMULATE 12, AVOID 10.
+
+| | CHEAP | FAIR | RICH | price / anchor | BASE a year |
+|---|---|---|---|---|---|
+| 2018 (52) | 32 | 15 | 5 | 1,688-2,537x | +26% to +31% |
+| 2019 (52) | 11 | 36 | 5 | 2,240-3,764x | +28% to +30% |
+| 2020 (53) | 38 | 12 | 3 | 3,120-7,068x | +30%, then +65% to +97% |
+| 2021 to 01-22 (3) | 3 | 0 | 0 | 6,422-6,764x | +97% |
+| 2021 from 01-29 (49) | 5 | 1 | 43 | 780-1,183x on $0.59 | +13% to +23% |
+
+- The last date, 2021-12-31, is RICH / WATCHLIST: $649.11, ratio B 1.40, gap -1.64.
+- One class holds under all eight robustness variants on 125 of 209 dates. On 24 dates the P/E window holds fewer than 60 trading days, as it restarts each January.
+
+Checks:
+- **Verbatim** 542/542. Every year-ago column equals that quarter's own release except in 2018 (20 cells restated for Topic 606). Every Q4 release's year equals its 10-K.
+- **Prices:** the FY2017 10-K's 8 quarterly ranges and the 20 year-end values of the performance graphs match the closes as traded.
+- **Validation** 209 of 209. The warnings about later calendar years are P/E multiples, threshold differences and the "2022 Notes".
+- **Leak scan** 2 hits in 863,458 pairs over all 497 models, both closing prices ($27.72, $76.24); positive control 497 of 497. **Forward references:** 4, all the "2022 Notes". **Self-text:** 15 misses, all method words or sums of two balance sheet lines.
+- **Controls** 98, none changes an earlier date, all move the first date on or after publication.
+- **Firewall:** 0 refusals changed, 0 files changed, no planted text at 24 cutoffs: 2018-01-01, the 20 source dates, the live dates of EV and CRYPTO, and 2022-01-01.
+- Models of each vintage were read by eye.
+
+Sensitivity (each call changed alone, the 209 dates reclassified offline; no outcome consulted):
+
+| Call changed | Classes | Tiers |
+|---|---|---|
+| fiscal 2011 excluded for its accounting change | 160 refused (to 2021-01-22), 1 more moves | 181 |
+| 2019 kept, at $3.18 or at the non-GAAP $3.32 | 35 (CHEAP to FAIR 29, to RICH 6) | 39 |
+| 2020 excluded too, $0.08 to the end | 16 | 27 |
+| BULL at BASE's rate, no CAGR over 2011-2020 | 1 | 21 |
+| the company's non-GAAP EPS from 2015 | 89 | 41 |
+| excluded years' own days kept in the window | 173 | 197 |
+| **no guided margin step, or as the signal only** | **39 (all to RICH)** | 36 |
+| the step from 2018's loss margin too | 12 | 0 |
+| every non-zero margin guide through the step | 53 | 44 |
+| BASE on the latest total growth in constant currency | 11 | 3 |
+| BASE on the latest total growth as reported | 24 | 6 |
+| BASE on the latest subscription growth as reported | 14 | 4 |
+| BASE on the fiscal-year subscription guide | 15 | 0 |
+| every growth as reported, no constant currency | 20 | 5 |
+| share counts as published from fiscal 2011 | 110 | 91 |
+| the same, on the 18 months between the two year-ends | 101 | 85 |
+| share counts from 2012 | 87 | 21 |
+| no share term at all | 20 | 6 |
+| rule T without fiscal 2008 | 64 | 0 |
+| scenario EPS to four decimals | 13 | 0 |
+| fiscal 2011 at the pro forma $0.09 | 23 | 6 |
+| Q1-Q3 2017 deferred revenue at an estimated Topic 606 level | 0 | 0 |
+| 2011 revenue at fiscal 2011's $92.6M | 0 | 0 |
+| every data signal at BEAR / at XBULL | 119 / 98 | 0 / 0 |
+
+Judgement calls that could carry hindsight (the builder knows how the stock did, and chose before any class was seen):
+- the calls kept from the first range: fiscal 2011 as published (160 dates), the pre-conversion share counts left out (110);
+- the frozen margin step on guides of 2-5% (39); no step at zero or from a loss (12);
+- 2019 excluded (35) and 2020 kept (16): existing tests, wide margins on both;
+- subscription for total revenue in BASE (11 to 24), and the fallback on the two releases without an outlook.
+
+The hindsight results are in `staging/retrospective/NOW/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+**To extend (2022 on):** a generator that asserts this sheet unchanged and appends; move `LAST_BUILT`, `GATE_RANGES` and `CUT`. Watch for:
+- the Q4 2021 release (2022-01-26, after the close) and its 10-K: run both one-off tests on 2021 before it joins the history. `one_off_check` refuses a profitable year without them, and the builder accepts only the EPS years 2011 and 2020 until you extend it;
+- fiscal 2011 leaves the ten years with the FY2021 history, and then no CAGR starts at $0.08;
+- `ENGINE_TWO_YEARS` in the builder rewrites two engine comments that name the EPS years: extend it;
+- whether each release gives an outlook in figures, and whether it states adjusted growth or only the currency effect;
+- GENAI (2022-11-30) and GLP1 (2023-08-08) need scope readings from the company's own words; the release tables are in millions.
 
 <!-- end of NOW -->
 

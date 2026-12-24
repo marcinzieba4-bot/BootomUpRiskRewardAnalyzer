@@ -2,7 +2,7 @@
 """Controls: alter one value of every dated fact a NOW model reads and rebuild every date (in memory, into a scratch folder). No model dated before
 the fact's publication may change, and the first weekly date on or after it must (or the fact is inert, and is listed).
 
-    python3 retro/generators/now/controls_now.py <scratch-out> [--part K/N]
+    python3 retro/generators/now/controls_now.py <scratch-out> [--part K/N] [--from 2018-01-01]     # --from: facts published from that day only
 """
 import contextlib, copy, glob, io, json, os, shutil, sys
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -10,6 +10,7 @@ sys.path.insert(0, os.path.join(REPO, "retro"))
 import build_now as B  # noqa: E402
 OUT = sys.argv[1]
 K, N = (int(x) for x in (sys.argv[sys.argv.index("--part") + 1] if "--part" in sys.argv else "1/1").split("/"))
+FROM = sys.argv[sys.argv.index("--from") + 1] if "--from" in sys.argv else ""
 F0 = json.load(open(B.FACTS, encoding="utf-8"))
 ENG = open(B.ENGINE, encoding="utf-8").read()
 RAW, SPX = B.load_series("NOW"), B.load_series("^GSPC")
@@ -50,8 +51,32 @@ for i, p in enumerate(F0["prints"]):
         C.append((f"print {p['quarter']} full-year revenue", p["published"], alter))
         def alter(f, i=i):
             f["prints"][i]["fy_actual"]["excluded_note"] += " ALTERED"
-        C.append((f"print {p['quarter']} full-year loss", p["published"], alter))
+        if "excluded_note" in p["fy_actual"]:
+            C.append((f"print {p['quarter']} full-year loss", p["published"], alter))
+        else:
+            def alter(f, i=i):
+                f["prints"][i]["fy_actual"]["eps_gaap"] = 0.70
+            C.append((f"print {p['quarter']} full-year EPS", p["published"], alter))
+        if "restates" in p["fy_actual"]:
+            def alter(f, i=i):
+                f["prints"][i]["fy_actual"]["restates"]["revenue_usd_b"] *= 1.1
+            C.append((f"print {p['quarter']} restated year", p["published"], alter))
+    if p.get("no_outlook_quote"):
+        def alter(f, i=i):
+            f["prints"][i]["cc_sales_pct"] += 5
+        C.append((f"print {p['quarter']} constant-currency growth", p["published"], alter))
 for i, g in enumerate(F0["guides"]):
+    if g.get("line"):
+        def alter(f, i=i):
+            f["guides"][i]["cc_growth_pct"] = [x + 5 for x in f["guides"][i]["cc_growth_pct"]]
+        C.append((f"guide {g['quarter']}", g["published"], alter))
+        def alter(f, i=i):
+            f["guides"][i]["fy_sub_k"] = [x * 1.1 for x in f["guides"][i]["fy_sub_k"]]
+        C.append((f"guide {g['quarter']} fiscal-year subscription revenue", g["published"], alter))
+        def alter(f, i=i):
+            f["guides"][i]["fy_gaap_margin_pct"] = [x + 3 for x in f["guides"][i]["fy_gaap_margin_pct"]]
+        C.append((f"guide {g['quarter']} fiscal-year margin", g["published"], alter))
+        continue
     def alter(f, i=i):
         f["guides"][i]["rev_k"] = [x * 1.1 for x in f["guides"][i]["rev_k"]]
         if "cc_growth_pct" in f["guides"][i]:
@@ -71,6 +96,11 @@ for i, v in enumerate(F0["history_vintages"]):
     def alter(f, i=i):
         f["history_vintages"][i]["why"] = "ALTERED"
     C.append((f"vintage {v['fy_label']} words", v["published"], alter))
+    if "2020" in v["eps_normalized"]:
+        def alter(f, i=i):
+            f["history_vintages"][i]["eps_normalized"]["2020"] = 0.70
+        C.append((f"vintage {v['fy_label']} 2020 EPS", v["published"], alter))
+C = [c for c in C if c[1] >= FROM]
 base = build_all(F0, f"base{K}")
 for d, m in base.items():
     assert m == open(os.path.join(B.OUT, d, "model.py"), encoding="utf-8").read(), (d, "the stored model does not rebuild")

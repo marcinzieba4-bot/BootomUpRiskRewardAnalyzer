@@ -6010,8 +6010,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   stock converted (fiscal 2011, 2012) are left out as not comparable (TRGP's rule, against META's): 227 classes the other way. The P/E window drops
   each loss year, so it restarts every January. BASE is each release's next-quarter total revenue guide, in constant currency where stated; GAAP margin
   guides are below zero and give no step. Signals: CRM's set. DURABLE, no theme in scope. CHEAP 197, FAIR 66, RICH 25; BUY 283: at 302x to 1,630x
-  earnings the class only says where the price sits in its own recent range. 2018-2021 is a batch of its own: extend the sheet by a new generator,
-  and read the README's list first (new revenue standard, no total revenue guide, FY2019's tax benefit).
+  earnings the class only says where the price sits in its own recent range. README, "NOW".
+  2018-2021: 209 dates, none refused (`gen_now_2018.py`). $0.08 stands to 2021-01-22, as 2017 and 2018 are losses and 2019's $3.18 fails the mirror
+  test (a $574M tax benefit); 2020's $0.59 passes both tests and anchors from 2021-01-29. BASE reads the subscription revenue guide in constant
+  currency (total revenue is not guided). The margin step runs only where the guide and the last year's margin are above zero: it lifts BASE to
+  +65-97% in 2020 (39 classes). CHEAP 89, FAIR 64, RICH 56; BUY 168. 2022-2026 next: one-off tests of 2021 first, then GENAI's reading.
 <!-- NOW notes end -->
 <!-- INTU notes start -->
   INTU (Intuit Inc., Nasdaq: INTU, CIK 896878), the hundred-and-seventy-fourth ticker, sits in `staging/retrospective/INTU` (2008-01-04 to 2009-12-31, 105 dates,

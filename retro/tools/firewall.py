@@ -1521,7 +1521,8 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          "NOW": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", next_print="PLANTED", sales_pct=-99.0, seq_pct=-99.0,
                      sub_pct=-99.0, deferred_pct=-99.0, gross_margin=1.0, gross_margin_bp=-9999.0, op_margin=-999.0, op_margin_bp=-9999.0, opex_pct=999.0,
                      opex_gap_pp=999.0, eps_q=-9.99, eps_q_prior=9.99, cash_b=99.0, cash_label="PLANTED", debt_note="PLANTED", sales_note="PLANTED",
-                     deferred_note="PLANTED", eps_note="PLANTED", shares_note="PLANTED", note="PLANTED", cash_return_text="PLANTED", diluted_shares_m=1.0),
+                     deferred_note="PLANTED", eps_note="PLANTED", shares_note="PLANTED", note="PLANTED", cash_return_text="PLANTED", diluted_shares_m=1.0,
+                     cc_sales_pct=-99.0, no_outlook_quote="PLANTED"),
          # </NOW plant>
          # <INTU plant>
          "INTU": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
@@ -1945,7 +1946,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # </CSCO guide plant>
                # <NOW guide plant>
                "NOW": dict(rev_k=[1.0, 2.0], cc_growth_pct=[-99.0, -98.0], quote="PLANTED", fy_rev_k=[1.0, 2.0], fy_quote="PLANTED",
-                           q_gaap_margin_pct=[-99.0], fy_gaap_margin_pct=[-99.0]),
+                           q_gaap_margin_pct=[-99.0], fy_gaap_margin_pct=[99.0], line="PLANTED", sub_k=[1.0, 2.0], year_ago_sub_k=99999.0,
+                           stated_growth_pct=[-99.0, -98.0], cc_basis="PLANTED", fy_sub_k=[1.0, 2.0], fy_year_ago_sub_k=99999.0),
                # </NOW guide plant>
                # <INTU guide plant>
                "INTU": dict(quarter="Q9 FY99", level_stated=True, level_m=[0.5, 0.6], prior_label="PLANTED", prior_sales_m=1,
@@ -9623,6 +9625,8 @@ try:
         f1 = copy.deepcopy(f0)
         f1["history_vintages"].append({**copy.deepcopy(f0["history_vintages"][-1]), "published": later, "doc": "PLANTED", "eps_normalized": {}})
         f1["history_vintages"].sort(key=lambda x: x["published"])
+        for x in f1["prints"]:                    # the usable years a Q4 release prints (the gate reads them too)
+            x.get("fy_actual", {}).pop("one_off_test", None)
         nxt = min([x["published"] for x in f0["history_vintages"] if x["published"] > later] + ["9999-12-31"])
         g = lambda d, x: build_now.gate(d, x, cut(d))
         weekly = build_now.dates_of("2008-01-01", build_now.LAST_BUILT, f0, now, spx)
@@ -9637,7 +9641,8 @@ try:
         texts = {k: "PLANTED" for k in ("prev_fy_op_margin_note", "prev_fy_pretax_margin_note", "tax_note", "groups_basis")}
         nums = {"prev_fy_op_margin": -99.0, "prev_fy_pretax_margin": -99.0, "prev_fy_gross_margin": 1.0, "prev_fy_sales_growth": -99.0, "tax_rate": 0.99}
         fa = {"fy": y0, "fy_label": "FY99", "eps_gaap": -9.99, "excluded_note": "PLANTED", "revenue_usd_b": 0.01, "prior_revenue_usd_b": 0.01,
-              "diluted_shares_m": 1.0, "shares_comparable": True, "groups": [["PLANTED", 1, -99]], **texts, **nums}
+              "diluted_shares_m": 1.0, "shares_comparable": True, "groups": [["PLANTED", 1, -99]], "sub_k": 1.0, "normalization": "PLANTED",
+              "restates": {"fy": y0 - 1, "revenue_usd_b": 0.01, "eps_gaap": -9.99, "excluded_note": "PLANTED", "revenue_note": "PLANTED"}, **texts, **nums}
         last["fy_actual"] = fa
         q4 = copy.deepcopy(last)
         q4.update(quarter=f"Q4 {y0}", fy=y0, q=4)
@@ -9646,7 +9651,7 @@ try:
                  eps_first_excluded={"2010": "PLANTED"}, revenue_usd_b={y: 0.01 for y in ("2011", "2012", "2098")}, revenue_note="PLANTED",
                  diluted_shares_m={"2011": 9999.0, "2098": 1.0}, shares_note="PLANTED", business_line="PLANTED", exchange="PLANTED", listed_symbol="PLANTED",
                  kind="CYCLICAL", dividend_annual=9.99, dividend_note="PLANTED", cash_return_text="PLANTED", cfo_b=99.0, cfo_label="PLANTED",
-                 pe_window_start="1990-01-02", groups=[["PLANTED", 1, -99]], margin_signal_name="PLANTED", **texts, **nums)
+                 pe_window_start="1990-01-02", groups=[["PLANTED", 1, -99]], margin_signal_name="PLANTED", sub_k=1.0, **texts, **nums)
         p0 = max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: (p["published"], p["fy"], p["q"]))
         nq = f"Q{p0['q'] % 4 + 1} {p0['fy'] + (1 if p0['q'] == 4 else 0)}"
         for q in sorted({x["quarter"] for x in f["guides"] if "quarter" in x} | {nq}):
