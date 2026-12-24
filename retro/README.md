@@ -105923,6 +105923,8 @@ the price is set against 2020's €4.72.
 
 **Checks.** Verbatim 321/321; point-in-time validation passes on all 209 dates (its warnings are years in the company's own statements: programmes to 2021 and 2022, bonds due 2026); 159 controls all change dates from their publication on and none an earlier one.
 Leak scan 0 hits in 49,712 pairs (positive control 209 of 209); forward references 5, the same stated years; self-text scan 9 misses, all "Pending". Models of each vintage and print season were read by eye.
+**Firewall** (after the models and this section were committed, before any outcome): 0 files changed and no planted text at all 42 cutoffs: 2018-01-01, every source date from 2018-01-25 to 2021-10-27, 2020-01-01 (EV), 2020-10-21 (CRYPTO) and 2022-01-01
+(522 to 731 models). They ran side by side in separate copies of the repository, one at a time in each. The price files are unchanged after the runs.
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
 - the company's adjusted EPS through both definitions (27 classes, 46 tiers);
