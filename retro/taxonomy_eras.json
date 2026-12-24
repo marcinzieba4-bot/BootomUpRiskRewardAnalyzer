@@ -5029,6 +5029,18 @@
     "note": "a later version of Parker's Win Strategy (PH 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 76334 (from 2001): the filing 0000076334-19-000127; not read beyond the search result; no fact sheet, builder or template of any ticker contains it"
    },
    {
+    "term": "Filtration Group Corporation",
+    "first_seen": "2025-11-12",
+    "approx": true,
+    "note": "the filtration company Parker agreed to buy; Parker had a group of its own called Filtration Group, so the full name is the term (PH 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 76334 (from 2001): the filing 0001193125-25-275641; no fact sheet, builder or template of any other ticker contains it"
+   },
+   {
+    "term": "CIRCOR",
+    "first_seen": "2026-08-06",
+    "approx": true,
+    "note": "the company whose aerospace business Parker agreed to buy (PH 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 76334 (from 2001): the filing 0000076334-26-000082; no fact sheet, builder or template of any other ticker contains it"
+   },
+   {
     "term": "Meteor Lake",
     "first_seen": "2021-03-23",
     "approx": true,

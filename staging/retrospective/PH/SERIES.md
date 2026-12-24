@@ -736,3 +736,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $302.61 | Parker-Hannifin Corporation, Q1 FY2022 results | 3.00 | -0.30 | 3.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +53.5% | +48.6pp | +21.0% | ✗ |
 | 2021-12-23 | $311.89 | Parker-Hannifin Corporation, Q1 FY2022 results | 3.00 | -0.40 | 4.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.4% | +47.0pp | +18.5% | ✗ |
 | 2021-12-31 | $318.12 | Parker-Hannifin Corporation, Q1 FY2022 results | 3.00 | -0.47 | 5.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.2% | +45.4pp | +17.0% | ✗ |
+| 2022-01-07 | $323.74 | Parker-Hannifin Corporation, Q1 FY2022 results | 3.00 | -0.52 | 5.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.4% | +40.3pp | +15.7% | ✗ |
+| 2022-01-14 | $326.93 | Parker-Hannifin Corporation, Q1 FY2022 results | 3.00 | -0.56 | 6.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.1% | +38.7pp | +15.5% | ✗ |
+| 2022-01-21 | $313.48 | Parker-Hannifin Corporation, Q1 FY2022 results | 3.00 | -0.40 | 4.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.5% | +40.4pp | +21.3% | ✗ |
+| 2022-01-28 | $308.56 | Parker-Hannifin Corporation, Q1 FY2022 results | 3.00 | -0.34 | 3.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +56.3% | +43.1pp | +24.2% | ✗ |
+| 2022-02-04 | $302.97 | Parker-Hannifin Corporation, Q2 FY2022 results | 2.65 | -0.56 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +72.0% | +59.0pp | +27.5% | ✗ |
+| 2022-02-11 | $300.53 | Parker-Hannifin Corporation, Q2 FY2022 results | 2.65 | -0.53 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +77.2% | +60.5pp | +29.7% | ✗ |
+| 2022-02-18 | $300.03 | Parker-Hannifin Corporation, Q2 FY2022 results | 2.65 | -0.51 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +77.1% | +59.1pp | +31.0% | ✗ |
+| 2022-02-25 | $297.99 | Parker-Hannifin Corporation, Q2 FY2022 results | 2.65 | -0.48 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +82.0% | +63.0pp | +32.8% | ✗ |
+| 2022-03-04 | $283.85 | Parker-Hannifin Corporation, Q2 FY2022 results | 2.65 | -0.24 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +92.6% | +71.1pp | +40.9% | ✗ |
+| 2022-03-11 | $270.98 | Parker-Hannifin Corporation, Q2 FY2022 results | 2.65 | +0.06 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +102.0% | +77.2pp | +48.9% | ✗ |
+| 2022-03-18 | $290.39 | Parker-Hannifin Corporation, Q2 FY2022 results | 2.65 | -0.36 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +88.5% | +70.2pp | +40.4% | ✗ |
+| 2022-03-25 | $290.43 | Parker-Hannifin Corporation, Q2 FY2022 results | 2.65 | -0.36 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +93.4% | +75.7pp | +42.0% | ✗ |
+| 2022-04-01 | $282.20 | Parker-Hannifin Corporation, Q2 FY2022 results | 2.65 | -0.16 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +99.2% | +81.0pp | +47.5% | ✗ |
+| 2022-04-08 | $274.06 | Parker-Hannifin Corporation, Q2 FY2022 results | 2.65 | +0.02 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +110.6% | +91.8pp | +53.5% | ✗ |
+| 2022-04-14 | $273.87 | Parker-Hannifin Corporation, Q2 FY2022 results | 2.65 | +0.03 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +105.0% | +85.3pp | +55.1% | ✗ |
+| 2022-04-22 | $277.07 | Parker-Hannifin Corporation, Q2 FY2022 results | 2.65 | -0.04 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +98.9% | +78.5pp | +55.1% | ✗ |
+| 2022-04-29 | $270.82 | Parker-Hannifin Corporation, Q2 FY2022 results | 2.65 | +0.11 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +108.9% | +81.9pp | +60.3% | ✗ |
+| 2022-05-06 | $271.54 | Parker-Hannifin Corporation, Q3 FY2022 results | 2.50 | -0.53 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +107.0% | +78.2pp | +61.5% | ✗ |
+| 2022-05-13 | $265.35 | Parker-Hannifin Corporation, Q3 FY2022 results | 2.50 | -0.43 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +112.0% | +79.1pp | +66.9% | ✗ |
+| 2022-05-20 | $258.77 | Parker-Hannifin Corporation, Q3 FY2022 results | 2.50 | -0.29 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +116.2% | +76.8pp | +72.9% | ✗ |
+| 2022-05-27 | $272.72 | Parker-Hannifin Corporation, Q3 FY2022 results | 2.50 | -0.54 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +98.5% | +67.8pp | +65.4% | ✗ |
+| 2022-06-03 | $276.84 | Parker-Hannifin Corporation, Q3 FY2022 results | 2.50 | -0.59 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +89.5% | +57.7pp | +64.2% | ✗ |
+| 2022-06-10 | $263.61 | Parker-Hannifin Corporation, Q3 FY2022 results | 2.50 | -0.38 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +103.9% | +63.1pp | +73.7% | ✗ |
+| 2022-06-17 | $236.37 | Parker-Hannifin Corporation, Q3 FY2022 results | 2.50 | +0.29 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +119.0% | +66.3pp | +95.0% | ✗ |
+| 2022-06-24 | $253.10 | Parker-Hannifin Corporation, Q3 FY2022 results | 2.50 | -0.15 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +106.2% | +63.6pp | +82.9% | ✗ |
+| 2022-07-01 | $249.06 | Parker-Hannifin Corporation, Q3 FY2022 results | 2.50 | -0.04 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +105.8% | +59.2pp | +86.9% | ✗ |
+| 2022-07-08 | $248.04 | Parker-Hannifin Corporation, Q3 FY2022 results | 2.50 | -0.02 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +109.8% | +63.5pp | +88.4% | ✗ |
+| 2022-07-15 | $248.36 | Parker-Hannifin Corporation, Q3 FY2022 results | 2.50 | -0.03 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +124.0% | +74.7pp | +89.3% | ✗ |
+| 2022-07-22 | $267.87 | Parker-Hannifin Corporation, Q3 FY2022 results | 2.50 | -0.44 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +110.4% | +66.7pp | +76.6% | ✗ |
+| 2022-07-29 | $289.09 | Parker-Hannifin Corporation, Q3 FY2022 results | 2.50 | -0.74 | 2.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +93.7% | +58.3pp | +64.7% | ✗ |
+| 2022-08-05 | $292.82 | Parker-Hannifin Corporation, Q4 and full-year FY2022 results | 2.15 | -0.77 | 3.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +76.8% | +48.5pp | +63.4% | ✗ |
+| 2022-08-12 | $308.00 | Parker-Hannifin Corporation, Q4 and full-year FY2022 results | 2.15 | -0.99 | 6.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +88.1% | +60.1pp | +56.2% | ✗ |
+| 2022-08-19 | $295.76 | Parker-Hannifin Corporation, Q4 and full-year FY2022 results | 2.15 | -0.79 | 4.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +102.2% | +66.5pp | +63.8% | ✗ |
+| 2022-08-26 | $276.20 | Parker-Hannifin Corporation, Q4 and full-year FY2022 results | 2.15 | -0.54 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +117.8% | +76.1pp | +76.8% | ✗ |
+| 2022-09-02 | $264.87 | Parker-Hannifin Corporation, Q4 and full-year FY2022 results | 2.15 | -0.35 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +131.1% | +84.0pp | +85.5% | ✗ |
+| 2022-09-09 | $278.99 | Parker-Hannifin Corporation, Q4 and full-year FY2022 results | 2.15 | -0.59 | 2.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +112.2% | +74.5pp | +77.2% | ✗ |
+| 2022-09-16 | $260.10 | Parker-Hannifin Corporation, Q4 and full-year FY2022 results | 2.15 | -0.27 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +134.0% | +85.0pp | +91.5% | ✗ |
+| 2022-09-23 | $244.62 | Parker-Hannifin Corporation, Q4 and full-year FY2022 results | 2.15 | +0.01 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +157.8% | +99.3pp | +105.5% | ✗ |
+| 2022-09-30 | $242.31 | Parker-Hannifin Corporation, Q4 and full-year FY2022 results | 2.15 | +0.04 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +165.6% | +101.2pp | +109.4% | ✗ |
+| 2022-10-07 | $254.19 | Parker-Hannifin Corporation, Q4 and full-year FY2022 results | 2.15 | -0.16 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +152.4% | +92.2pp | +101.5% | ✗ |
+| 2022-10-14 | $254.24 | Parker-Hannifin Corporation, Q4 and full-year FY2022 results | 2.15 | -0.16 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +157.8% | +90.6pp | +103.3% | ✗ |
+| 2022-10-21 | $269.39 | Parker-Hannifin Corporation, Q4 and full-year FY2022 results | 2.15 | -0.45 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +141.7% | +82.1pp | +93.8% | ✗ |
+| 2022-10-28 | $291.65 | Parker-Hannifin Corporation, Q4 and full-year FY2022 results | 2.15 | -0.75 | 3.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +117.9% | +65.1pp | +80.7% | ✗ |
+| 2022-11-04 | $298.88 | Parker-Hannifin Corporation, Q1 FY2023 results | 2.35 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +117.4% | +62.4pp | +78.0% | ✗ |
+| 2022-11-11 | $308.57 | Parker-Hannifin Corporation, Q1 FY2023 results | 2.35 | -1.11 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +133.4% | +79.8pp | +74.2% | ✗ |
+| 2022-11-18 | $305.63 | Parker-Hannifin Corporation, Q1 FY2023 results | 2.35 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +130.3% | +78.4pp | +77.7% | ✗ |
+| 2022-11-25 | $306.03 | Parker-Hannifin Corporation, Q1 FY2023 results | 2.35 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +134.1% | +82.3pp | +79.0% | ✗ |
+| 2022-12-02 | $297.38 | Parker-Hannifin Corporation, Q1 FY2023 results | 2.35 | -1.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +139.7% | +88.0pp | +85.8% | ✗ |
+| 2022-12-09 | $289.44 | Parker-Hannifin Corporation, Q1 FY2023 results | 2.35 | -0.99 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +141.2% | +84.0pp | +92.7% | ✗ |
+| 2022-12-16 | $285.75 | Parker-Hannifin Corporation, Q1 FY2023 results | 2.35 | -0.96 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +140.0% | +78.6pp | +96.8% | ✗ |
+| 2022-12-23 | $290.96 | Parker-Hannifin Corporation, Q1 FY2023 results | 2.35 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +126.1% | +67.2pp | +94.6% | ✗ |
+| 2022-12-30 | $291.00 | Parker-Hannifin Corporation, Q1 FY2023 results | 2.35 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +123.0% | +65.6pp | +95.6% | ✗ |
+| 2023-01-06 | $308.55 | Parker-Hannifin Corporation, Q1 FY2023 results | 2.35 | -1.11 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +111.7% | +54.7pp | +85.4% | ✗ |
+| 2023-01-13 | $317.49 | Parker-Hannifin Corporation, Q1 FY2023 results | 2.35 | -1.16 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +104.8% | +55.4pp | +81.2% | ✗ |
+| 2023-01-20 | $305.32 | Parker-Hannifin Corporation, Q1 FY2023 results | 2.35 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +123.2% | +68.8pp | +89.5% | ✗ |
+| 2023-01-27 | $319.80 | Parker-Hannifin Corporation, Q1 FY2023 results | 2.35 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +111.0% | +59.9pp | +82.2% | ✗ |
+| 2023-02-03 | $350.00 | Parker-Hannifin Corporation, Q2 FY2023 results | 2.35 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +102.3% | +54.0pp | +67.6% | ✗ |
+| 2023-02-10 | $348.88 | Parker-Hannifin Corporation, Q2 FY2023 results | 2.35 | -1.24 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +98.7% | +47.1pp | +69.1% | ✗ |
+| 2023-02-17 | $355.48 | Parker-Hannifin Corporation, Q2 FY2023 results | 2.35 | -1.24 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +100.5% | +47.4pp | +66.9% | ✗ |
+| 2023-02-24 | $348.03 | Parker-Hannifin Corporation, Q2 FY2023 results | 2.35 | -1.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +92.9% | +38.8pp | +71.3% | ✗ |
+| 2023-03-03 | $359.85 | Parker-Hannifin Corporation, Q2 FY2023 results | 2.35 | -1.24 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +84.2% | +36.4pp | +66.3% | ✗ |
+| 2023-03-10 | $338.47 | Parker-Hannifin Corporation, Q2 FY2023 results | 2.35 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.9% | +34.1pp | +77.4% | ✗ |
+| 2023-03-17 | $304.92 | Parker-Hannifin Corporation, Q2 FY2023 results | 2.35 | -0.92 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +107.9% | +59.4pp | +97.4% | ✗ |
+| 2023-03-24 | $320.87 | Parker-Hannifin Corporation, Q2 FY2023 results | 2.35 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +104.1% | +55.6pp | +88.1% | ✗ |
+| 2023-03-31 | $336.11 | Parker-Hannifin Corporation, Q2 FY2023 results | 2.35 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.6% | +43.5pp | +79.9% | ✗ |
+| 2023-04-06 | $312.47 | Parker-Hannifin Corporation, Q2 FY2023 results | 2.35 | -0.96 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +69.5% | +42.6pp | +93.7% | ✗ |
+| 2023-04-14 | $319.11 | Parker-Hannifin Corporation, Q2 FY2023 results | 2.35 | -0.99 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.4% | +48.3pp | +89.6% | ✗ |
+| 2023-04-21 | $320.80 | Parker-Hannifin Corporation, Q2 FY2023 results | 2.35 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +74.5% | +46.4pp | +88.8% | ✗ |
+| 2023-04-28 | $324.88 | Parker-Hannifin Corporation, Q2 FY2023 results | 2.35 | -1.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +87.6% | +51.8pp | +86.6% | ✗ |
+| 2023-05-05 | $333.30 | Parker-Hannifin Corporation, Q3 FY2023 results | 2.50 | -0.78 | 10.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +88.7% | +48.8pp | +82.3% | ✗ |
+| 2023-05-12 | $323.99 | Parker-Hannifin Corporation, Q3 FY2023 results | 2.50 | -0.71 | 6.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +110.4% | +65.3pp | +88.1% | ✗ |
+| 2023-05-19 | $332.84 | Parker-Hannifin Corporation, Q3 FY2023 results | 2.50 | -0.77 | 9.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +107.9% | +62.5pp | +83.9% | ✗ |
+| 2023-05-26 | $332.88 | Parker-Hannifin Corporation, Q3 FY2023 results | 2.50 | -0.77 | 9.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +100.6% | +59.4pp | +84.5% | ✗ |
+| 2023-06-02 | $340.73 | Parker-Hannifin Corporation, Q3 FY2023 results | 2.50 | -0.82 | 14.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +97.5% | +55.8pp | +81.0% | ✗ |
+| 2023-06-09 | $356.13 | Parker-Hannifin Corporation, Q3 FY2023 results | 2.50 | -0.92 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +91.7% | +49.0pp | +74.0% | ✗ |
+| 2023-06-16 | $369.10 | Parker-Hannifin Corporation, Q3 FY2023 results | 2.50 | -1.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.8% | +42.8pp | +68.7% | ✗ |
+| 2023-06-23 | $370.12 | Parker-Hannifin Corporation, Q3 FY2023 results | 2.50 | -0.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.9% | +41.1pp | +68.9% | ✗ |
+| 2023-06-30 | $390.04 | Parker-Hannifin Corporation, Q3 FY2023 results | 2.50 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.3% | +39.8pp | +61.2% | ✗ |
+| 2023-07-07 | $384.17 | Parker-Hannifin Corporation, Q3 FY2023 results | 2.50 | -1.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +87.2% | +42.5pp | +64.5% | ✗ |
+| 2023-07-14 | $396.20 | Parker-Hannifin Corporation, Q3 FY2023 results | 2.50 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +83.0% | +40.8pp | +60.4% | ✗ |
+| 2023-07-21 | $397.65 | Parker-Hannifin Corporation, Q3 FY2023 results | 2.50 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.1% | +39.9pp | +60.7% | ✗ |
+| 2023-07-28 | $399.57 | Parker-Hannifin Corporation, Q3 FY2023 results | 2.50 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +88.2% | +45.7pp | +60.8% | ✗ |
+| 2023-08-04 | $414.15 | Parker-Hannifin Corporation, Q4 and full-year FY2023 results | 2.60 | -0.78 | 10.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +76.7% | +32.3pp | +56.0% | ✗ |
+| 2023-08-11 | $416.51 | Parker-Hannifin Corporation, Q4 and full-year FY2023 results | 2.60 | -0.80 | 11.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +78.5% | +32.6pp | +56.0% | ✗ |
+| 2023-08-18 | $397.76 | Parker-Hannifin Corporation, Q4 and full-year FY2023 results | 2.60 | -0.70 | 5.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +88.3% | +37.7pp | +64.2% | ✗ |
+| 2023-08-25 | $403.21 | Parker-Hannifin Corporation, Q4 and full-year FY2023 results | 2.60 | -0.72 | 6.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +88.9% | +39.7pp | +62.8% | ✗ |
+| 2023-09-01 | $422.46 | Parker-Hannifin Corporation, Q4 and full-year FY2023 results | 2.60 | -0.82 | 14.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.4% | +36.3pp | +56.1% | ✗ |
+| 2023-09-08 | $409.20 | Parker-Hannifin Corporation, Q4 and full-year FY2023 results | 2.60 | -0.75 | 8.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +89.0% | +40.2pp | +62.0% | ✗ |
+| 2023-09-15 | $392.12 | Parker-Hannifin Corporation, Q4 and full-year FY2023 results | 2.60 | -0.66 | 4.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +97.1% | +45.3pp | +69.9% | ✗ |
+| 2023-09-22 | $387.30 | Parker-Hannifin Corporation, Q4 and full-year FY2023 results | 2.60 | -0.62 | 4.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +99.6% | +41.4pp | +72.8% | ✗ |
+| 2023-09-29 | $389.52 | Parker-Hannifin Corporation, Q4 and full-year FY2023 results | 2.60 | -0.64 | 4.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +96.8% | +38.2pp | +72.4% | ✗ |
+| 2023-10-06 | $391.72 | Parker-Hannifin Corporation, Q4 and full-year FY2023 results | 2.60 | -0.65 | 4.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +98.2% | +38.6pp | +72.1% | ✗ |
+| 2023-10-13 | $392.93 | Parker-Hannifin Corporation, Q4 and full-year FY2023 results | 2.60 | -0.66 | 4.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +88.8% | +31.8pp | +72.1% | ✗ |
+| 2023-10-20 | $372.92 | Parker-Hannifin Corporation, Q4 and full-year FY2023 results | 2.60 | -0.52 | 3.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +101.9% | +39.2pp | +81.9% | ✗ |
+| 2023-10-27 | $366.24 | Parker-Hannifin Corporation, Q4 and full-year FY2023 results | 2.60 | -0.46 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +115.0% | +44.6pp | +85.9% | ✗ |
+| 2023-11-03 | $401.19 | Parker-Hannifin Corporation, Q1 FY2024 results | 2.45 | -0.77 | 3.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +95.7% | +35.2pp | +70.4% | ✗ |
+| 2023-11-10 | $419.45 | Parker-Hannifin Corporation, Q1 FY2024 results | 2.45 | -0.87 | 5.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +103.6% | +45.7pp | +63.7% | ✗ |
+| 2023-11-17 | $432.64 | Parker-Hannifin Corporation, Q1 FY2024 results | 2.45 | -0.94 | 8.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +92.9% | +42.0pp | +59.3% | ✗ |
+| 2023-11-24 | $433.67 | Parker-Hannifin Corporation, Q1 FY2024 results | 2.45 | -0.94 | 7.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +96.8% | +46.8pp | +59.5% | ✗ |
+| 2023-12-01 | $440.16 | Parker-Hannifin Corporation, Q1 FY2024 results | 2.45 | -0.98 | 9.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +97.5% | +46.3pp | +57.7% | ✗ |
+| 2023-12-08 | $438.63 | Parker-Hannifin Corporation, Q1 FY2024 results | 2.45 | -0.97 | 9.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +103.6% | +52.0pp | +59.1% | ✗ |
+| 2023-12-15 | $453.60 | Parker-Hannifin Corporation, Q1 FY2024 results | 2.45 | -1.05 | 18.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +97.7% | +50.0pp | +54.7% | ✗ |
+| 2023-12-22 | $458.19 | Parker-Hannifin Corporation, Q1 FY2024 results | 2.45 | -1.07 | 21.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +96.4% | +48.8pp | +54.1% | ✗ |
+| 2023-12-29 | $460.70 | Parker-Hannifin Corporation, Q1 FY2024 results | 2.45 | -1.08 | 26.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +96.2% | +48.5pp | +54.1% | ✗ |
+| 2024-01-05 | $453.55 | Parker-Hannifin Corporation, Q1 FY2024 results | 2.45 | -1.04 | 16.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +102.9% | +52.9pp | +57.5% | ✗ |
+| 2024-01-12 | $460.32 | Parker-Hannifin Corporation, Q1 FY2024 results | 2.45 | -1.08 | 20.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +104.7% | +55.9pp | +56.3% | ✗ |
+| 2024-01-19 | $470.37 | Parker-Hannifin Corporation, Q1 FY2024 results | 2.45 | -1.12 | 67.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +103.6% | +57.3pp | +54.0% | ✗ |
+| 2024-01-26 | $471.59 | Parker-Hannifin Corporation, Q1 FY2024 results | 2.45 | -1.12 | 92.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +100.7% | +55.6pp | +54.6% | ✗ |
+| 2024-02-02 | $510.36 | Parker-Hannifin Corporation, Q2 FY2024 results | 2.45 | -1.16 | 20.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +89.2% | +45.6pp | +43.9% | ✗ |
+| 2024-02-09 | $521.38 | Parker-Hannifin Corporation, Q2 FY2024 results | 2.45 | -1.18 | 63.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +90.4% | +49.1pp | +41.9% | ✗ |
+| 2024-02-16 | $520.06 | Parker-Hannifin Corporation, Q2 FY2024 results | 2.45 | -1.13 | 51.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +95.3% | +55.9pp | +43.3% | ✗ |
+| 2024-02-23 | $531.07 | Parker-Hannifin Corporation, Q2 FY2024 results | 2.45 | -1.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +92.6% | +55.4pp | +41.5% | ✗ |
+| 2024-03-01 | $537.80 | Parker-Hannifin Corporation, Q2 FY2024 results | 2.45 | -1.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +90.2% | +53.6pp | +40.8% | ✗ |
+| 2024-03-08 | $537.35 | Parker-Hannifin Corporation, Q2 FY2024 results | 2.45 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +74.5% | +40.3pp | +42.2% | ✗ |
+| 2024-03-15 | $535.42 | Parker-Hannifin Corporation, Q2 FY2024 results | 2.45 | -1.14 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +68.8% | +36.4pp | +43.9% | ✗ |
+| 2024-03-22 | $554.89 | Parker-Hannifin Corporation, Q2 FY2024 results | 2.45 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.7% | +36.4pp | +39.8% | ✗ |
+| 2024-03-28 | $555.79 | Parker-Hannifin Corporation, Q2 FY2024 results | 2.45 | -1.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.3% | +38.3pp | +40.6% | ✗ |
+| 2024-04-05 | $566.67 | Parker-Hannifin Corporation, Q2 FY2024 results | 2.45 | -1.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.7% | +33.4pp | +38.9% | ✗ |
+| 2024-04-12 | $550.32 | Parker-Hannifin Corporation, Q2 FY2024 results | 2.45 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +81.3% | +45.5pp | +44.5% | ✗ |
+| 2024-04-19 | $534.65 | Parker-Hannifin Corporation, Q2 FY2024 results | 2.45 | -1.09 | 1053.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +87.5% | +41.2pp | +50.1% | ✗ |
+| 2024-04-26 | $553.64 | Parker-Hannifin Corporation, Q2 FY2024 results | 2.45 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +78.5% | +35.2pp | +46.4% | ✗ |
+| 2024-05-03 | $536.18 | Parker-Hannifin Corporation, Q3 FY2024 results | 2.10 | -1.39 | 14.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.1% | +23.3pp | +52.4% | ✗ |
+| 2024-05-10 | $561.13 | Parker-Hannifin Corporation, Q3 FY2024 results | 2.10 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.1% | +14.7pp | +46.5% | ✗ |
+| 2024-05-17 | $545.11 | Parker-Hannifin Corporation, Q3 FY2024 results | 2.10 | -1.42 | 23.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +60.9% | +18.5pp | +51.6% | ✗ |
+| 2024-05-24 | $529.83 | Parker-Hannifin Corporation, Q3 FY2024 results | 2.10 | -1.35 | 10.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +66.3% | +22.7pp | +56.7% | ✗ |
+| 2024-05-31 | $531.52 | Parker-Hannifin Corporation, Q3 FY2024 results | 2.10 | -1.35 | 11.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +61.6% | +15.4pp | +56.7% | ✗ |
+| 2024-06-07 | $516.14 | Parker-Hannifin Corporation, Q3 FY2024 results | 2.10 | -1.29 | 7.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +73.7% | +32.8pp | +62.1% | ✗ |
+| 2024-06-14 | $503.30 | Parker-Hannifin Corporation, Q3 FY2024 results | 2.10 | -1.22 | 5.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.3% | +43.0pp | +67.2% | ✗ |
+| 2024-06-21 | $504.16 | Parker-Hannifin Corporation, Q3 FY2024 results | 2.10 | -1.23 | 5.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +91.9% | +52.0pp | +67.8% | ✗ |
+| 2024-06-28 | $505.81 | Parker-Hannifin Corporation, Q3 FY2024 results | 2.10 | -1.24 | 5.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +94.3% | +57.7pp | +68.4% | ✗ |
+| 2024-07-05 | $505.50 | Parker-Hannifin Corporation, Q3 FY2024 results | 2.10 | -1.23 | 5.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +93.3% | +56.3pp | +69.3% | ✗ |
+| 2024-07-12 | $537.90 | Parker-Hannifin Corporation, Q3 FY2024 results | 2.10 | -1.38 | 13.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +81.3% | +43.9pp | +60.0% | ✗ |
+| 2024-07-19 | $544.65 | Parker-Hannifin Corporation, Q3 FY2024 results | 2.10 | -1.41 | 15.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +77.6% | +39.5pp | +58.9% | ✗ |
+| 2024-07-26 | $554.61 | Parker-Hannifin Corporation, Q3 FY2024 results | 2.10 | -1.45 | 26.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +80.6% | +42.2pp | +56.9% | ✗ |
+| 2024-08-02 | $518.51 | Parker-Hannifin Corporation, Q3 FY2024 results | 2.10 | -1.29 | 6.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +91.1% | +48.1pp | +68.8% | ✗ |
+| 2024-08-09 | $569.81 | Parker-Hannifin Corporation, Q4 and full-year FY2024 results | 1.80 | -1.42 | 15.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +90.9% | +43.1pp | +54.7% | ✗ |
+| 2024-08-16 | $583.40 | Parker-Hannifin Corporation, Q4 and full-year FY2024 results | 1.80 | -1.45 | 37.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +83.4% | +40.7pp | +52.2% | ✗ |
+| 2024-08-23 | $593.82 | Parker-Hannifin Corporation, Q4 and full-year FY2024 results | 1.80 | -1.48 | 127.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +71.1% | +32.2pp | +50.4% | ✗ |
+| 2024-08-30 | $600.20 | Parker-Hannifin Corporation, Q4 and full-year FY2024 results | 1.80 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.9% | +28.8pp | +49.7% | ✗ |
+| 2024-09-06 | $571.31 | Parker-Hannifin Corporation, Q4 and full-year FY2024 results | 1.80 | -1.41 | 13.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +71.0% | +25.8pp | +57.9% | ✗ |
+| 2024-09-13 | $591.33 | Parker-Hannifin Corporation, Q4 and full-year FY2024 results | 1.80 | -1.46 | 46.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.1% | +24.5pp | +53.1% | ✗ |
+| 2024-09-20 | $623.77 | Parker-Hannifin Corporation, Q4 and full-year FY2024 results | 1.80 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.6% | +16.9pp | +45.7% | ✗ |
+| 2024-09-27 | $632.77 | Parker-Hannifin Corporation, Q4 and full-year FY2024 results | 1.80 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.9% | +19.3pp | +44.4% | ✗ |
+| 2024-10-04 | $630.68 | Parker-Hannifin Corporation, Q4 and full-year FY2024 results | 1.80 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.5% | +19.6pp | +45.5% | ✗ |
+| 2024-10-11 | $637.15 | Parker-Hannifin Corporation, Q4 and full-year FY2024 results | 1.80 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.3% | +16.4pp | +44.7% | ✗ |
+| 2024-10-18 | $640.44 | Parker-Hannifin Corporation, Q4 and full-year FY2024 results | 1.80 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.7% | +19.6pp | +44.7% | ✗ |
+| 2024-10-25 | $621.74 | Parker-Hannifin Corporation, Q4 and full-year FY2024 results | 1.80 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.0% | +10.1pp | +49.6% | ✗ |
+| 2024-11-01 | $635.03 | Parker-Hannifin Corporation, Q1 FY2025 results | 1.75 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.0% | +9.0pp | +46.9% | ✗ |
+| 2024-11-08 | $695.58 | Parker-Hannifin Corporation, Q1 FY2025 results | 1.75 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.8% | +8.4pp | +34.4% | ✗ |
+| 2024-11-15 | $698.91 | Parker-Hannifin Corporation, Q1 FY2025 results | 1.75 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.9% | +7.5pp | +34.1% | ✗ |
+| 2024-11-22 | $706.87 | Parker-Hannifin Corporation, Q1 FY2025 results | 1.75 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.4% | +7.1pp | +32.9% | ✗ |
+| 2024-11-29 | $702.90 | Parker-Hannifin Corporation, Q1 FY2025 results | 1.75 | -1.81 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.9% | +8.6pp | +33.7% | ✗ |
+| 2024-12-06 | $696.16 | Parker-Hannifin Corporation, Q1 FY2025 results | 1.75 | -1.79 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.8% | +16.5pp | +35.3% | ✗ |
+| 2024-12-13 | $671.82 | Parker-Hannifin Corporation, Q1 FY2025 results | 1.75 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.5% | +22.3pp | +40.4% | ✗ |
+| 2024-12-20 | $647.20 | Parker-Hannifin Corporation, Q1 FY2025 results | 1.75 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.5% | +21.9pp | +45.9% | ✗ |
+| 2024-12-27 | $643.81 | Parker-Hannifin Corporation, Q1 FY2025 results | 1.75 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +46.8% | - |
+| 2025-01-03 | $637.68 | Parker-Hannifin Corporation, Q1 FY2025 results | 1.75 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +48.3% | - |
+| 2025-01-10 | $630.04 | Parker-Hannifin Corporation, Q1 FY2025 results | 1.75 | -1.54 | 225.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +50.2% | - |
+| 2025-01-17 | $669.46 | Parker-Hannifin Corporation, Q1 FY2025 results | 1.75 | -1.72 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +41.4% | - |
+| 2025-01-24 | $679.34 | Parker-Hannifin Corporation, Q1 FY2025 results | 1.75 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +39.4% | - |
+| 2025-01-31 | $707.05 | Parker-Hannifin Corporation, Q2 FY2025 results | 1.75 | -1.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +34.0% | - |
+| 2025-02-07 | $683.94 | Parker-Hannifin Corporation, Q2 FY2025 results | 1.75 | -1.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +38.4% | - |
+| 2025-02-14 | $700.25 | Parker-Hannifin Corporation, Q2 FY2025 results | 1.75 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +35.1% | - |
+| 2025-02-21 | $666.97 | Parker-Hannifin Corporation, Q2 FY2025 results | 1.75 | -1.56 | 23.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +41.6% | - |
+| 2025-02-28 | $668.51 | Parker-Hannifin Corporation, Q2 FY2025 results | 1.75 | -1.56 | 21.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +41.0% | - |
+| 2025-03-07 | $634.75 | Parker-Hannifin Corporation, Q2 FY2025 results | 1.75 | -1.48 | 7.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +48.4% | - |
+| 2025-03-14 | $607.88 | Parker-Hannifin Corporation, Q2 FY2025 results | 1.75 | -1.41 | 4.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +55.1% | - |
+| 2025-03-21 | $622.10 | Parker-Hannifin Corporation, Q2 FY2025 results | 1.75 | -1.44 | 5.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +51.7% | - |
+| 2025-03-28 | $601.43 | Parker-Hannifin Corporation, Q2 FY2025 results | 1.75 | -1.38 | 4.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +57.1% | - |
+| 2025-04-04 | $517.23 | Parker-Hannifin Corporation, Q2 FY2025 results | 1.75 | -1.00 | 1.71x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +82.8% | - |
+| 2025-04-11 | $565.37 | Parker-Hannifin Corporation, Q2 FY2025 results | 1.75 | -1.24 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +67.2% | - |
+| 2025-04-17 | $561.00 | Parker-Hannifin Corporation, Q2 FY2025 results | 1.75 | -1.22 | 2.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +68.4% | - |
+| 2025-04-25 | $598.02 | Parker-Hannifin Corporation, Q2 FY2025 results | 1.75 | -1.36 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +57.8% | - |
+| 2025-05-02 | $619.02 | Parker-Hannifin Corporation, Q3 FY2025 results | 1.75 | -1.36 | 3.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +52.5% | - |
+| 2025-05-09 | $647.59 | Parker-Hannifin Corporation, Q3 FY2025 results | 1.75 | -1.44 | 4.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +46.1% | - |
+| 2025-05-16 | $680.40 | Parker-Hannifin Corporation, Q3 FY2025 results | 1.75 | -1.52 | 8.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +39.4% | - |
+| 2025-05-23 | $654.96 | Parker-Hannifin Corporation, Q3 FY2025 results | 1.75 | -1.46 | 5.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +45.2% | - |
+| 2025-05-30 | $664.70 | Parker-Hannifin Corporation, Q3 FY2025 results | 1.75 | -1.48 | 5.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +43.5% | - |
+| 2025-06-06 | $671.26 | Parker-Hannifin Corporation, Q3 FY2025 results | 1.75 | -1.49 | 6.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +42.7% | - |
+| 2025-06-13 | $654.09 | Parker-Hannifin Corporation, Q3 FY2025 results | 1.75 | -1.45 | 4.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +46.8% | - |
+| 2025-06-20 | $652.73 | Parker-Hannifin Corporation, Q3 FY2025 results | 1.75 | -1.44 | 4.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +47.2% | - |
+| 2025-06-27 | $700.54 | Parker-Hannifin Corporation, Q3 FY2025 results | 1.75 | -1.55 | 9.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +37.1% | - |
+| 2025-07-03 | $719.15 | Parker-Hannifin Corporation, Q3 FY2025 results | 1.75 | -1.59 | 14.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +33.5% | - |
+| 2025-07-11 | $714.91 | Parker-Hannifin Corporation, Q3 FY2025 results | 1.75 | -1.57 | 12.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +34.3% | - |
+| 2025-07-18 | $722.58 | Parker-Hannifin Corporation, Q3 FY2025 results | 1.75 | -1.59 | 14.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +32.9% | - |
+| 2025-07-25 | $738.82 | Parker-Hannifin Corporation, Q3 FY2025 results | 1.75 | -1.72 | 23.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +30.0% | - |
+| 2025-08-01 | $712.13 | Parker-Hannifin Corporation, Q3 FY2025 results | 1.75 | -1.56 | 10.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +34.7% | - |
+| 2025-08-08 | $727.74 | Parker-Hannifin Corporation, Q4 and full-year FY2025 results | 1.80 | -1.59 | 9.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +31.4% | - |
+| 2025-08-15 | $729.96 | Parker-Hannifin Corporation, Q4 and full-year FY2025 results | 1.80 | -1.59 | 8.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +30.2% | - |
+| 2025-08-22 | $752.33 | Parker-Hannifin Corporation, Q4 and full-year FY2025 results | 1.80 | -1.63 | 14.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +25.7% | - |
+| 2025-08-29 | $759.35 | Parker-Hannifin Corporation, Q4 and full-year FY2025 results | 1.80 | -1.64 | 16.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +24.0% | - |
+| 2025-09-05 | $758.56 | Parker-Hannifin Corporation, Q4 and full-year FY2025 results | 1.80 | -1.64 | 16.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +23.9% | - |
+| 2025-09-12 | $758.78 | Parker-Hannifin Corporation, Q4 and full-year FY2025 results | 1.80 | -1.63 | 14.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +23.8% | - |
+| 2025-09-19 | $755.68 | Parker-Hannifin Corporation, Q4 and full-year FY2025 results | 1.80 | -1.62 | 13.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +24.5% | - |
+| 2025-09-26 | $750.72 | Parker-Hannifin Corporation, Q4 and full-year FY2025 results | 1.80 | -1.60 | 12.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +25.0% | - |
+| 2025-10-03 | $763.23 | Parker-Hannifin Corporation, Q4 and full-year FY2025 results | 1.80 | -1.61 | 15.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +22.6% | - |
+| 2025-10-10 | $716.66 | Parker-Hannifin Corporation, Q4 and full-year FY2025 results | 1.80 | -1.51 | 6.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +30.2% | - |
+| 2025-10-17 | $733.59 | Parker-Hannifin Corporation, Q4 and full-year FY2025 results | 1.80 | -1.54 | 7.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +26.8% | - |
+| 2025-10-24 | $772.00 | Parker-Hannifin Corporation, Q4 and full-year FY2025 results | 1.80 | -1.62 | 18.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +20.5% | - |
+| 2025-10-31 | $772.83 | Parker-Hannifin Corporation, Q4 and full-year FY2025 results | 1.80 | -1.62 | 18.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +20.7% | - |
+| 2025-11-07 | $844.01 | Parker-Hannifin Corporation, Q1 FY2026 results | 2.30 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.8% | - |
+| 2025-11-14 | $831.95 | Parker-Hannifin Corporation, Q1 FY2026 results | 2.30 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +11.8% | - |
+| 2025-11-21 | $839.57 | Parker-Hannifin Corporation, Q1 FY2026 results | 2.30 | -1.16 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +11.4% | - |
+| 2025-11-28 | $861.70 | Parker-Hannifin Corporation, Q1 FY2026 results | 2.30 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +9.2% | - |
+| 2025-12-05 | $880.00 | Parker-Hannifin Corporation, Q1 FY2026 results | 2.30 | -1.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +6.5% | - |
+| 2025-12-12 | $884.87 | Parker-Hannifin Corporation, Q1 FY2026 results | 2.30 | -1.24 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +5.3% | - |
+| 2025-12-19 | $874.81 | Parker-Hannifin Corporation, Q1 FY2026 results | 2.30 | -1.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.6% | - |
+| 2025-12-26 | $888.08 | Parker-Hannifin Corporation, Q1 FY2026 results | 2.30 | -1.24 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $893.98 | Parker-Hannifin Corporation, Q1 FY2026 results | 2.30 | -1.25 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $920.99 | Parker-Hannifin Corporation, Q1 FY2026 results | 2.30 | -1.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $944.27 | Parker-Hannifin Corporation, Q1 FY2026 results | 2.30 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $927.99 | Parker-Hannifin Corporation, Q1 FY2026 results | 2.30 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $935.84 | Parker-Hannifin Corporation, Q2 FY2026 results | 2.30 | -1.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $976.49 | Parker-Hannifin Corporation, Q2 FY2026 results | 2.30 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $1001.75 | Parker-Hannifin Corporation, Q2 FY2026 results | 2.30 | -1.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $1022.23 | Parker-Hannifin Corporation, Q2 FY2026 results | 2.30 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $1009.18 | Parker-Hannifin Corporation, Q2 FY2026 results | 2.30 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $923.72 | Parker-Hannifin Corporation, Q2 FY2026 results | 2.30 | -1.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $889.86 | Parker-Hannifin Corporation, Q2 FY2026 results | 2.30 | -1.16 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $894.41 | Parker-Hannifin Corporation, Q2 FY2026 results | 2.30 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $888.44 | Parker-Hannifin Corporation, Q2 FY2026 results | 2.30 | -1.16 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $908.06 | Parker-Hannifin Corporation, Q2 FY2026 results | 2.30 | -1.19 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $984.23 | Parker-Hannifin Corporation, Q2 FY2026 results | 2.30 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $988.80 | Parker-Hannifin Corporation, Q2 FY2026 results | 2.30 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $974.47 | Parker-Hannifin Corporation, Q2 FY2026 results | 2.30 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-01 | $882.23 | Parker-Hannifin Corporation, Q3 FY2026 results | 2.15 | -1.23 | 41.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $878.83 | Parker-Hannifin Corporation, Q3 FY2026 results | 2.15 | -1.22 | 34.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $862.72 | Parker-Hannifin Corporation, Q3 FY2026 results | 2.15 | -1.19 | 18.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $866.96 | Parker-Hannifin Corporation, Q3 FY2026 results | 2.15 | -1.19 | 18.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $844.63 | Parker-Hannifin Corporation, Q3 FY2026 results | 2.15 | -1.15 | 10.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $882.34 | Parker-Hannifin Corporation, Q3 FY2026 results | 2.15 | -1.21 | 27.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $903.48 | Parker-Hannifin Corporation, Q3 FY2026 results | 2.15 | -1.24 | 269.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $953.27 | Parker-Hannifin Corporation, Q3 FY2026 results | 2.15 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $968.92 | Parker-Hannifin Corporation, Q3 FY2026 results | 2.15 | -1.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $962.89 | Parker-Hannifin Corporation, Q3 FY2026 results | 2.15 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $961.27 | Parker-Hannifin Corporation, Q3 FY2026 results | 2.15 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $953.21 | Parker-Hannifin Corporation, Q3 FY2026 results | 2.15 | -1.31 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $987.54 | Parker-Hannifin Corporation, Q3 FY2026 results | 2.15 | -1.36 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $976.53 | Parker-Hannifin Corporation, Q3 FY2026 results | 2.15 | -1.34 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $1073.87 | Parker-Hannifin Corporation, Q4 and full-year FY2026 results | 2.15 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $1055.85 | Parker-Hannifin Corporation, Q4 and full-year FY2026 results | 2.15 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $1001.74 | Parker-Hannifin Corporation, Q4 and full-year FY2026 results | 2.15 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $995.02 | Parker-Hannifin Corporation, Q4 and full-year FY2026 results | 2.15 | -1.21 | 148.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $962.59 | Parker-Hannifin Corporation, Q4 and full-year FY2026 results | 2.15 | -1.16 | 18.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $950.23 | Parker-Hannifin Corporation, Q4 and full-year FY2026 results | 2.15 | -1.13 | 12.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $943.54 | Parker-Hannifin Corporation, Q4 and full-year FY2026 results | 2.15 | -1.12 | 10.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $978.33 | Parker-Hannifin Corporation, Q4 and full-year FY2026 results | 2.15 | -1.17 | 24.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $972.55 | Parker-Hannifin Corporation, Q4 and full-year FY2026 results | 2.15 | -1.17 | 20.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $962.56 | Parker-Hannifin Corporation, Q4 and full-year FY2026 results | 2.15 | -1.15 | 15.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $963.34 | Parker-Hannifin Corporation, Q4 and full-year FY2026 results | 2.15 | -1.14 | 14.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $880.57 | Parker-Hannifin Corporation, Q4 and full-year FY2026 results | 2.15 | -1.00 | 4.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $899.82 | Parker-Hannifin Corporation, Q4 and full-year FY2026 results | 2.15 | -1.03 | 5.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $917.79 | Parker-Hannifin Corporation, Q1 FY2027 results | 2.90 | -0.26 | 7.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $955.68 | Parker-Hannifin Corporation, Q1 FY2027 results | 2.90 | -0.22 | 14.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $871.86 | Parker-Hannifin Corporation, Q1 FY2027 results | 2.90 | -0.06 | 4.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-27 | $912.36 | Parker-Hannifin Corporation, Q1 FY2027 results | 2.90 | -0.14 | 6.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $951.10 | Parker-Hannifin Corporation, Q1 FY2027 results | 2.90 | -0.20 | 11.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $935.62 | Parker-Hannifin Corporation, Q1 FY2027 results | 2.90 | -0.18 | 9.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $939.69 | Parker-Hannifin Corporation, Q1 FY2027 results | 2.90 | -0.18 | 9.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

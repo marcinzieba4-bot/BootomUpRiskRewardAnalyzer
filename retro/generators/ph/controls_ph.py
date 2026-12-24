@@ -75,7 +75,7 @@ KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, net sales +10%", 
          "dividend": ("dividends", lambda x: f"dividend of {x['published']}, $0.99 a quarter", lambda x: x.update(quarterly=0.99))}
 CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0[key]) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x)
       and (k != "restated" or "eps_restated" in x.get("fy_actual", {})) and (k != "total" or "total_sales_guide" in x)
-      and (k not in ("guide", "segment") or "eps_guide" in x) and (k != "withdrawal" or x.get("withdrawn"))]
+      and (k != "guide" or "eps_guide" in x) and (k != "segment" or "seg_sales_guide" in x) and (k != "withdrawal" or x.get("withdrawn"))]
 _k, _n = map(int, a.part.split("/"))
 CS = CS[_k - 1::_n]
 BASE = {}
