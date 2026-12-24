@@ -110264,7 +110264,7 @@ on purpose, the builder stops on the planted source. The cutoffs ran in four iso
 - "at least 10%" as no field (1), and the hour rule for the Friday releases (1);
 - CLOUD on the watch list rather than a disruption label (the label only).
 
-**For 2014-2017.** Append with a `gen_sap_2014.py`; the next range starts in the week of 2013-12-30, whose trading days in 2014 are 01-02 and 01-03. Check in the filings:
+**For 2014-2017.** Append with a `gen_sap_2014.py`; the week of 2013-12-30 is built (its date is 2013-12-30), so the next range starts with `--weekly 2014-01-06`. Check in the filings:
 - the release of 2014-01-10 (a Friday, preliminary 2013) and that of 2014-01-21 with the first outlook for 2014: which revenue line does it guide, and is there a margin?
 - the change of name to SAP SE (`company_names` is refused until encoded) and the provision's last step in the TomorrowNow case;
 - FY2002 left the history with the Q4 2012 release; FY2003 to FY2005 (U.S. GAAP) leave next. Any restated year in the FY2013 20-F counts from that report's day;
