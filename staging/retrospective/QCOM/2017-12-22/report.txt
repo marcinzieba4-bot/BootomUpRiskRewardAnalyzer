@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  QCOM  ·  QUALCOMM Incorporated  ·  $64.73  ·  RETROSPECTIVE as of 2017-12-22
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.90  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2017-12-22; latest print Q4 FY17 (November 1)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenue, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2018E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  QCT (chips)                   $ 15.68  $15.68  $18.30    +0.00    +2.62
+    +6.9% revenue in FY17
+  QTL (licensing)               $  6.13  $ 6.13  $ 7.16    +0.00    +1.03
+    -15.9% revenue in FY17
+  QSI (strategic initiatives)   $  0.11  $ 0.11  $ 0.13    +0.00    +0.02
+    +140.4% revenue in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 21.92  $21.92  $25.59    +0.00    +3.67
+  FY2018E = FY17 $22.291B × (1 − 1.6%: the Q1 FY18 revenue guide (Q4 FY17 release), YoY, applied to the year (no FY18 revenue guide)); split pro rata to FY17 segment revenues (FY2017 10-K), reconciling items of $(746)M left out
+  Q4 FY17 (November 1): revenue $5.905B -4.5% YoY (+9.9% QoQ); inventories +30.8%; R&D + SG&A +19.0%;
+  gross margin 55.07% (-387.0bp); operating margin 5.64% (-2353.3bp); EPS $0.11 vs $1.07
+  Revenue: revenues $5,905M vs $6,184M a year earlier, $5,371M the quarter before; segments: chips (QCT) revenue $4,650M, earnings before taxes $973M; licensing (QTL) $1,213M, $829M; inventories $2,035M (2017-09-24) vs $1,556M a year earlier; GAAP diluted EPS $0.11 vs $1.07; operating income is after $780M of other operating expenses, as published; diluted shares 1,488M; '$778 million charge, or ($0.52) per share, for the fine imposed by the Taiwan Fair Trade Commission (TFTC), which was accrued in the fourth quarter of fiscal 2017.' 'The third and fourth quarters and fiscal 2017 GAAP and Non-GAAP results were negatively impacted as a result of actions taken by Apple and its contract manufacturers as well as the previously disclosed dispute with another licensee, who underpaid royalties due in the second quarter of fiscal 2017 and did not report or pay royalties due in the third and fourth quarter of fiscal 2017.' (Q4 FY17 release)
+  Q1 FY18 outlook: Q1 FY18 revenue $5,500-6,300M ('Q1 FY17Results | Current Guidance Q1 FY18 Estimates (2), GAAP: Revenues | $6.0B | $5.5B - $6.3B') against Q1 FY17's $5,999M (QC73): -8.3% to +5% YoY (the release's own rounding: 'Year-over-year change | decrease 8% - increase 5%'); display only: 'Q1 FY17Results | Current Guidance Q1 FY18 Estimates (2), GAAP: GAAP diluted earnings per share (EPS) | $0.46 | $0.63 - $0.73; MSM chip shipments | 217M | 220M - 240M'; FY18 guide (Q4 FY17 release): the company gives no FY18 EPS guidance ('Beginning with today’s release, we are no longer providing annual revenue and EPS guidance.', Q4 FY15 release), so FY17's $1.65 stands; no FY18 revenue range either: the segment bridge takes FY17's $22.291B at the Q1 FY18 range's midpoint growth; 'Our financial guidance for the first quarter of fiscal 2018 excludes QTL revenues related to the sale of Apple products by Apple’s contract manufacturers, as well as the sale of products by the other licensee in dispute as we expect the recent actions taken by these licensees will continue until the respective disputes are resolved.'; no FY18 operating margin is guided, so no guided step (none is derived from two dollar ranges)
+
+  FY2018E EPS check:  $21.920B × 13.6% pre-tax × (1−18.4%) ÷ 1.488B  =  $1.63  (no FY18 EPS guidance (Q4 FY15 release): FY17's $1.65 stands)
+  FY2020E BEAR check: $21.920B × 13.6% ÷ 1.452B  =  $1.67  (scenario $0.31)
+  FY2020E BULL check: $25.590B × 14.0% ÷ 1.452B  =  $2.01  (scenario $1.64)
+  Every 1pp of pre-tax margin ≈ $0.120 EPS ≈ $2.37/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -55.0%   ≥-19.0%    ≥18.0%    ≥60.0%     -4.5%  ◦ BASE  ██░░
+  Gross margin change                 -440.0bp  ≥-120.0bp  ≥200.0bp  ≥1600.0bp  -387.0bp  ⚠ BEAR  █░░░
+  Opex growth less revenue             +56.0pp   ≤31.0pp    ≤5.0pp  ≤-15.0pp   +23.5pp  ◦ BASE  ██░░
+  Inventory growth less revenue       +136.0pp   ≤70.0pp    ≤4.0pp  ≤-51.0pp   +35.3pp  ◦ BASE  ██░░
+  Operating margin change             -4500.0bp  ≥-2120.0bp  ≥270.0bp  ≥2740.0bp  -2353.3bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   3.25 / 4.00  (back-solved from $64.73 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.35  →  Gap -1.90  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 revenue -5.4%, gross margin 56.1%; Q4 gross margin 55.07% (-387bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 39.2x FY18E vs a 19.7x 10-yr median (92nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q1 FY18 revenue guide (Q4 FY17 release) -8.3% to +5% vs a 5.7% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and marketable securities $38.578B (Q4 FY17), short-term debt of $2,495M and long-term debt of $19,398M (FY2017 10-K), FY17 free cash flow $4.003B (operating cash flow $4,693M less capital expenditures $690M), dividend $2.28 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -4.5%    -55.0%  -50.5%  Handset makers cut chip orders; royal…
+  Gross margin change                 -387.0bp  -440.0bp  -53.0bp  Chip prices fall; licence fees weigh …
+  Opex growth less revenue             +23.5pp   +56.0pp  +32.5pp  R&D, legal and selling costs outgrow …
+  Inventory growth less revenue        +35.3pp  +136.0pp  +100.7pp  Chip inventory builds ahead of demand
+  Operating margin change             -2353.3bp  -4500.0bp  -2146.7bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$14.20  (model)  /  $4.84 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: revenue went from -11.1% (Q3 FY17) to -4.5% YoY (Q4 FY17), +9.9% on the quarter before;
+  the bear case needs a downturn in gross margin (-387.0bp now)
+  and inventories (+35.3pp against revenue) giving way. A slowdown shows up in the next quarter's revenue guide first, then in
+  the gross margin and inventories.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.65  (no FY18 EPS guidance (Q4 FY15 release): FY17's $1.65 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2007 19.6x, 2008 17.9x, 2009 19.2x, 2010 15.1x, 2011 15.6x, 2012 14.7x, 2013 14.9x, 2014 16.2x, 2015 12.3x, 2016 11.3x, 2017 30.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $24.75/share
+  Current $64.73 vs Updated EPP $24.75:  +162%  ⚠ far above floor — large drawdown room
+  Bear $4.84 vs Updated EPP $24.75:  -80%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -19.0      -14.5   BASE floor (vs -4 now)
+  Gross margin change                         -120.0     +267.0   BASE floor (vs -387 now)
+  Opex growth less revenue                      31.0       +7.5   BASE floor (vs +24 now)
+  Inventory growth less revenue                 70.0      +34.7   BASE floor (vs +35 now)
+  Operating margin change                    -2120.0     +233.3   BASE floor (vs -2353 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.65 × (1+0.0%)² = $1.65
+  At 19x P/E (conservative):  $31.35/share
+  + Cumul. dividends (2yr):  +$4.70/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $31.35  (▼33.38 from $64.73)
+  Conservative total return:  -44% over 2yr  = -22%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (39.2x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2020E EPS of $3.16,
+  i.e. 38.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $48.92  –  $69.28  (at 78th pct of range)
+  Annual dividend:      $2.28/share  (yield 3.5%)
+  Realized vol:         28% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.45
+  1-sigma range (1yr):  $46.93  –  $82.53  ($64.73 ± 28%)
+  2-sigma range (1yr):  $29.13  –  $100.33
+  ────────────────────────────────────────────────────────────
+  Bear $4.84 requires:  ~3.4σ price move  (unusual — requires fundamental break)
+  A designer of phone chips that also licenses its patents: the stock is +30% off its September
+  low (52 weeks) while revenue went from -11.1% (Q3 FY17) to -4.5% YoY (Q4 FY17), +9.9% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.31   15.6x  $   4.84    40.7%      3.5%   +37.2pp  EPS -56.7%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct
+  BASE        1.64   19.7x  $  32.31    44.2%     12.1%   +32.1pp  EPS -0.4%/yr (Q1 FY18 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL        1.64   23.6x  $  38.70    12.7%     42.2%   -29.5pp  EPS -0.4%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.16   37.0x  $ 153.92     2.4%     42.2%   -39.8pp  EPS +58.9%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $24.85  /  Market EV: $85.40  /  Current: $64.73
+  Conservative EV (2yr, ④): $31.35 + $4.70 divs = $36.05 total value
+  Downside (→ Bear $4.84): 92.5%   Upside (→ Bull $38.70): -40.2%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $64.73 the market needs $85.61 in two years —
+  above the BULL case. That is a market composite of 3.25 against a model
+  read of 1.35: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +162%    -1.90  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +162%    -1.65  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +162%    -2.58  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +162%    -1.88  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +162%    -1.93  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +162%    -1.60  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +118%    -1.90  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +162%    -1.82  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY18 print (January) — revenue against the Q1 FY18 revenue guide (Q4 FY17 release): -8.3% to +5% YoY
+  (2) Gross margin — -387.0bp in Q4 FY17: chip prices and the share of licence fees, what must hold if revenue does not
+  (3) A numeric FY18 EPS range — the company gives none (Q4 FY15 release)
+  (4) Inventories — +30.8% against revenue -4.5% in Q4 FY17 (+35.3pp)
+  (5) Capital structure at 39x — repurchases $1.34B in FY17; dividend $0.57 a quarter as of the FY17 10-K; 'On March 9, 2015, we announced that we had been authorized to repurchase up to $15 billion of our common stock.'
+  ✕ AVOID  |  EPP floor $24.75  |  ADD below ~$27.46  |  TRIM above $38.70
+════════════════════════════════════════════════════════════════════════
+

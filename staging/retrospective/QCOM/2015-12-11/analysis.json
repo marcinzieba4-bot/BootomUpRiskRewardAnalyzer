@@ -1,0 +1,256 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "QCOM",
+ "company": "QUALCOMM Incorporated",
+ "as_of": "2015-12-11",
+ "price_date": "2015-12-11",
+ "price": 47.46,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Qualcomm's rule-T thresholds; fiscal years ending on the last Sunday in September",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'we design, manufacture, have manufactured on our behalf and market products and services based on CDMA, OFDMA and other digital communications technologies.' Chips: 'The industry in which QCT operates is intensely competitive.' 'Our QCT segment derives a significant portion of revenues from a small number of customers, and we expect this trend to continue in the foreseeable future.' Licensing: 'our QTL segment derives a significant portion of licensing revenues from a limited number of licensees'; 'The enforcement and protection of our intellectual property rights may be expensive, could fail to prevent misappropriation or unauthorized use of our proprietary intellectual property rights' 'In fiscal 2015, QCT shipped approximately 932 million MSM integrated circuits for wireless devices worldwide, compared to approximately 861 million and 716 million in fiscal 2014 and 2013, respectively.' (FY2015 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); of the themes in taxonomy_eras.json live on this date, OFFSHORE is scoped to IT services and the others are read as out of scope for a designer and licensor of wireless chips on the FY2015 10-K's own words: CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): its one sentence with the word lists it among the trends that shape competition in communications ('networking and connectivity trends (including cloud services)'); ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): the word stands for an industry the company holds small investments in ('Many of these strategic investments are in early-stage companies in a variety of industries, including, but not limited to, digital media, e-commerce, healthcare and wearable devices.'); STREAMING (live from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): its chips go into the devices that play it ('integrated circuits for use in wired devices, particularly broadband gateway equipment, desktop computers and streaming media players'); so the watch list is empty (the MU and INTC reading)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'we design, manufacture, have manufactured on our behalf and market products and services based on CDMA, OFDMA and other digital communications technologies.' Chips: 'The industry in which QCT operates is intensely competitive.' 'Our QCT segment derives a significant portion of revenues from a small number of customers, and we expect this trend to continue in the foreseeable future.' Licensing: 'our QTL segment derives a significant portion of licensing revenues from a limited number of licensees'; 'The enforcement and protection of our intellectual property rights may be expensive, could fail to prevent misappropriation or unauthorized use of our proprietary intellectual property rights' 'In fiscal 2015, QCT shipped approximately 932 million MSM integrated circuits for wireless devices worldwide, compared to approximately 861 million and 716 million in fiscal 2014 and 2013, respectively.' (FY2015 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); of the themes in taxonomy_eras.json live on this date, OFFSHORE is scoped to IT services and the others are read as out of scope for a designer and licensor of wireless chips on the FY2015 10-K's own words: CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): its one sentence with the word lists it among the trends that shape competition in communications ('networking and connectivity trends (including cloud services)'); ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): the word stands for an industry the company holds small investments in ('Many of these strategic investments are in early-stage companies in a variety of industries, including, but not limited to, digital media, e-commerce, healthcare and wearable devices.'); STREAMING (live from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): its chips go into the devices that play it ('integrated circuits for use in wired devices, particularly broadband gateway equipment, desktop computers and streaming media players'); so the watch list is empty (the MU and INTC reading). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.85x; -8% to EPP floor; model-vs-market gap +0.14; conservative 2yr +37%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.85,
+  "ratio_b_fmt": "0.85x",
+  "epp": 51.52,
+  "epp_gap_pct": -7.9,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.0,
+  "sca": 0.15,
+  "adj_composite": 2.35,
+  "market_composite": 2.21,
+  "adj_gap": 0.14,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 37.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.91,
+    "pe": 16.5,
+    "price": 15.02,
+    "desc": "EPS -46.8%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.03,
+    "pe": 19.9,
+    "price": 40.4,
+    "desc": "EPS -20.7%/yr (Q1 FY16 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.85,
+    "pe": 22.2,
+    "price": 85.47,
+    "desc": "EPS +9.4%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.13,
+    "pe": 33.0,
+    "price": 268.29,
+    "desc": "EPS +58.9%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.85,
+   "epp_gap_pct": -7.9,
+   "adj_gap": 0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 37.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.39,
+   "epp_gap_pct": -7.9,
+   "adj_gap": 0.43,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.13,
+   "epp_gap_pct": -7.9,
+   "adj_gap": -0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 37.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.79,
+   "epp_gap_pct": -7.9,
+   "adj_gap": 0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 37.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.93,
+   "epp_gap_pct": -7.9,
+   "adj_gap": 0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 37.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.85,
+   "epp_gap_pct": -7.9,
+   "adj_gap": 0.44,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 37.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.85,
+   "epp_gap_pct": -22.4,
+   "adj_gap": 0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 37.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.85,
+   "epp_gap_pct": -7.9,
+   "adj_gap": 0.23,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 37.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "QCOM (retrospective, 2015-12-11) ◎ ACCUMULATE — Ratio B 0.85x (68.4% downside to Bear $15.02 / +80.1% upside to Bull $85.47) | Adj composite 2.35 vs market 2.21: gap +0.14 [FAIRLY VALUED] | -8% above the EPP floor $51.52 (16x FY16E $3.22) | Conservative 2-yr case: +37.2% total (+18.6%/yr) | At 14.7x FY16E the 15% hurdle price $62.77 sits between the BASE and BULL cases; revenue -18.5% YoY in Q4 FY15, forward revenues -26.8% to -15.5% (Q1 FY16 revenue guide (Q4 FY15 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "QC64",
+   "published": "2015-11-05",
+   "filed": "accepted 2015-11-04 16:26 ET (after the close); public before the open of 2015-11-05",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445215000271/0001234452-15-000271.txt",
+   "supports": "the fiscal 2015 history vintage (five-year data 2011-2015, statements 2013-2015), segments"
+  },
+  {
+   "id": "QC11",
+   "published": "2008-11-07",
+   "filed": "accepted 2008-11-06 16:23 ET (after the close); public before the open of 2008-11-07",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000093639208000707/0000936392-08-000707.txt",
+   "supports": "the fiscal 2008 history vintage (five-year data 2004-2008, statements 2006-2008), segments"
+  },
+  {
+   "id": "QC12",
+   "published": "2009-11-05",
+   "filed": "accepted 2009-11-04 20:21 ET (after the close); public before the open of 2009-11-05",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000095012309057827/0000950123-09-057827.txt",
+   "supports": "the fiscal 2009 history vintage (five-year data 2005-2009, statements 2007-2009), segments"
+  },
+  {
+   "id": "QC33",
+   "published": "2010-11-04",
+   "filed": "accepted 2010-11-03 17:18 ET (after the close); public before the open of 2010-11-04",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000095012310100207/0000950123-10-100207.txt",
+   "supports": "the fiscal 2010 history vintage (five-year data 2006-2010, statements 2008-2010), segments"
+  },
+  {
+   "id": "QC40",
+   "published": "2011-11-03",
+   "filed": "accepted 2011-11-02 16:08 ET (after the close); public before the open of 2011-11-03",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445211000360/0001234452-11-000360.txt",
+   "supports": "the fiscal 2011 history vintage (five-year data 2007-2011, statements 2009-2011), segments"
+  },
+  {
+   "id": "QC45",
+   "published": "2012-11-08",
+   "filed": "accepted 2012-11-07 16:15 ET (after the close); public before the open of 2012-11-08",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445212000371/0001234452-12-000371.txt",
+   "supports": "the fiscal 2012 history vintage (five-year data 2008-2012, statements 2010-2012), segments"
+  },
+  {
+   "id": "QC51",
+   "published": "2013-11-07",
+   "filed": "accepted 2013-11-06 16:22 ET (after the close); public before the open of 2013-11-07",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445213000483/0001234452-13-000483.txt",
+   "supports": "the fiscal 2013 history vintage (five-year data 2009-2013, statements 2011-2013), segments"
+  },
+  {
+   "id": "QC57",
+   "published": "2014-11-06",
+   "filed": "accepted 2014-11-05 16:18 ET (after the close); public before the open of 2014-11-06",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445214000320/0001234452-14-000320.txt",
+   "supports": "the fiscal 2014 history vintage (five-year data 2010-2014, statements 2012-2014), segments"
+  },
+  {
+   "id": "QC63",
+   "published": "2015-11-05",
+   "filed": "accepted 2015-11-04 16:07 ET (after the close); public before the open of 2015-11-05",
+   "title": "Qualcomm Q4 FY15 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445215000269/0001234452-15-000269.txt",
+   "supports": "the Q4 FY15 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC61",
+   "published": "2015-07-23",
+   "filed": "accepted 2015-07-22 16:08 ET (after the close); public before the open of 2015-07-23",
+   "title": "Qualcomm Q3 FY15 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445215000206/0001234452-15-000206.txt",
+   "supports": "the Q3 FY15 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC58",
+   "published": "2015-01-29",
+   "filed": "accepted 2015-01-28 16:08 ET (after the close); public before the open of 2015-01-29",
+   "title": "Qualcomm Q1 FY15 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445215000022/0001234452-15-000022.txt",
+   "supports": "the Q1 FY15 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-12-11",
+   "title": "Yahoo Finance daily prices, QCOM and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/QCOM/history",
+   "supports": "close $47.46 as traded on AS_OF (Yahoo's split-adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2016 after 2015 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}

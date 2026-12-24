@@ -7,8 +7,8 @@ changes nothing is 'inert').
 
 Each print's inventories rise by $50M (its raw figure, the derived fields re-derived) and its quarter EPS by $0.01, each Q4 print's full-year EPS
 by $0.10, each vintage's last-year EPS and revenue, each next-quarter revenue range by $50M (re-derived), each fiscal-year GAAP EPS range by $0.10,
-each suspension of EPS guidance is removed, each fiscal-year revenue range rises by $100M and operating income range by $10M, each words entry is
-changed and each dividend raised by $0.05. Four processes.
+each suspension of EPS guidance is removed, each fiscal-year revenue range rises by $100M and operating income range by $10M, each words entry
+and theme reading is changed and each dividend raised by $0.05. Four processes.
 """
 import argparse
 import contextlib
@@ -77,6 +77,8 @@ for i, p in enumerate(facts0["prints"]):
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
         cs.append((f"{v['fy_label']} vintage, its last EPS +0.01 and revenue +0.5", v["published"], lambda f, i=i: bump_vintage(f["history_vintages"][i])))
+        if v.get("theme_readings"):      # QCOM 2014-2017
+            cs.append((f"{v['fy_label']} vintage, its reading of CLOUD", v["published"], lambda f, i=i: f["history_vintages"][i]["theme_readings"].update(CLOUD="CONTROL")))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of ${d['quarterly']:.2f} stated {d['published']}, +$0.05", d["published"],
@@ -93,6 +95,8 @@ for i, g in enumerate(facts0["guides"]):
                        lambda f, i=i, k=k, dx=dx: f["guides"][i].update({k: [round(x + dx, 2) for x in f["guides"][i][k]]})))
     if g.get("eps_suspended"):
         cs.append((f"FY{g['fy']} EPS guidance suspended ({g['doc']}): the words removed", g["published"], lambda f, i=i: f["guides"][i].pop("eps_suspended")))
+    if g.get("no_year_guide"):      # QCOM 2014-2017: the statement that ends the yearly ranges
+        cs.append((f"the yearly ranges ended ({g['doc']}): the words changed", g["published"], lambda f, i=i: f["guides"][i].update(no_year_guide="CONTROL")))
     if g.get("fy_words"):
         cs.append((f"FY{g['fy']} words ({g['doc']})", g["published"], lambda f, i=i: f["guides"][i].update(fy_words="CONTROL")))
 base = build_all(facts0)

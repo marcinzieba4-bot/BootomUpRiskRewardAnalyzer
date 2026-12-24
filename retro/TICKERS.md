@@ -6111,6 +6111,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY2011 is $2.70, FY2012 $3.06 (53 weeks, as published), FY2013 $3.91. GAAP ranges stand as published with discontinued operations in (the PFE rule): the FY2012 ones hold $0.44 of spectrum gain (0 classes without it).
   Ten full years from the FY2012 10-K; FY2002 leaves then. CLOUD is read on each 10-K's words (`cloud_quote`): out of scope. Atheros, the holding structure and the 8-K/A of 2013-07-24 change no figure.
   CHEAP on 206 dates, FAIR 1, RICH 2 (January 2010). Largest calls: FY2002 left out (28 classes), BULL at BASE's rate (26), a three-year window (34); this range's own calls move 0-3.
+  **2014-2017** (208 dates to 2017-12-29, none refused; `gen_qcom_2014.py`): FY2014 $4.40, FY2015 $3.22, FY2016 $3.81, FY2017 $1.65 (kept: 52.5% of the EPS without the two fines and the BlackBerry award; 1 class).
+  GAAP ranges as published to 2015-10-30: the 8-K of 2015-02-09 puts the $0.58 NDRC charge in fiscal 2015's (35 classes without it). The Q4 FY15 release ends the yearly ranges (`no_year_guide`), so the last full
+  year's EPS stands from 2015-11-06 (47 classes on the last four quarters). The April 2017 update is in no filing: not used. Themes read per 10-K (`theme_readings`), all out of scope; QWI is gone from fiscal 2014.
+  CHEAP on 105 dates, FAIR 70, RICH 33 (the last 9 from 2017-11-03, at 37-42x FY2017's EPS). Largest calls: a three-year window (142 classes), BULL at BASE's rate (93), non-GAAP EPS (92), FY2009 out (50).
 <!-- QCOM notes end -->
 <!-- TXN notes start -->
   TXN (Texas Instruments Incorporated, NYSE, Nasdaq from January 2012: TXN, CIK 97476, hundred-and-seventy-sixth ticker): 2008-2013, 314 weekly dates (2008-01-04 to 2013-12-31), none refused. `gen_txn.py`, `build_txn.py`, own rule-T thresholds.
