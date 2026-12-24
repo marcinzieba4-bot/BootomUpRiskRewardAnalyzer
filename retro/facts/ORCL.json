@@ -212,6 +212,195 @@
    "title": "Oracle Corporation, Q2 FY2010 results (8-K) (accession 0001193125-09-254883)",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312509254883/d8k.htm",
    "supports": "the Q2 FY10 print"
+  },
+  "OC31": {
+   "published": "2010-01-21",
+   "filed": "accepted 2010-01-21 12:42 ET, before the close",
+   "title": "Oracle Corporation, 8-K on the European Commission's approval (accession 0001193125-10-009519)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312510009519/d8k.htm",
+   "supports": "the state of the agreed purchase of Sun Microsystems"
+  },
+  "OC32": {
+   "published": "2010-01-28",
+   "filed": "accepted 2010-01-28 12:45 ET, before the close",
+   "title": "Oracle Corporation, 8-K on the completed purchase of Sun Microsystems (accession 0001193125-10-015241)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312510015241/d8k.htm",
+   "supports": "the purchase of Sun Microsystems completed"
+  },
+  "OC33": {
+   "published": "2010-03-26",
+   "filed": "accepted 2010-03-25 16:15 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2010 results (8-K) (accession 0001193125-10-067110)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312510067110/d8k.htm",
+   "supports": "the Q3 FY10 print, the first with hardware systems lines"
+  },
+  "OC34": {
+   "published": "2010-06-07",
+   "filed": "accepted 2010-06-04 16:54 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, 8-K on the amended Sun Restructuring Plan (accession 0001193125-10-133068)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312510133068/d8k.htm",
+   "supports": "the estimated further costs of the Sun Restructuring Plan"
+  },
+  "OC35": {
+   "published": "2010-06-25",
+   "filed": "accepted 2010-06-24 16:35 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2010 results (8-K) (accession 0001193125-10-146039)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312510146039/d8k.htm",
+   "supports": "the Q4 FY10 print and the fiscal 2010 figures"
+  },
+  "OC36": {
+   "published": "2010-07-01",
+   "filed": "accepted 2010-06-30 21:59 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2010 Form 10-K (accession 0001193125-10-151896)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312510151896/d10k.htm",
+   "supports": "the FY2010 history vintage: fiscal 2006-2010; the business and competition sentences"
+  },
+  "OC37": {
+   "published": "2010-09-17",
+   "filed": "accepted 2010-09-16 16:14 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2011 results (8-K) (accession 0001193125-10-211428)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312510211428/d8k.htm",
+   "supports": "the Q1 FY11 print"
+  },
+  "OC38": {
+   "published": "2010-12-17",
+   "filed": "accepted 2010-12-16 16:07 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q2 FY2011 results (8-K) (accession 0001193125-10-282428)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312510282428/d8k.htm",
+   "supports": "the Q2 FY11 print"
+  },
+  "OC39": {
+   "published": "2011-03-25",
+   "filed": "accepted 2011-03-24 16:08 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2011 results (8-K) (accession 0001193125-11-076474)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312511076474/d8k.htm",
+   "supports": "the Q3 FY11 print; the $0.06 quarterly dividend"
+  },
+  "OC40": {
+   "published": "2011-06-24",
+   "filed": "accepted 2011-06-23 16:09 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2011 results (8-K) (accession 0001193125-11-171863)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312511171863/d8k.htm",
+   "supports": "the Q4 FY11 print and the fiscal 2011 figures"
+  },
+  "OC41": {
+   "published": "2011-06-28",
+   "filed": "accepted 2011-06-27 21:44 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2011 Form 10-K (accession 0001193125-11-174819)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312511174819/d10k.htm",
+   "supports": "the FY2011 history vintage: fiscal 2007-2011; the business and competition sentences"
+  },
+  "OC42": {
+   "published": "2011-06-29",
+   "filed": "accepted 2011-06-29 08:06 ET, before the open",
+   "title": "Oracle Corporation, 8-K on the Pillar Data Systems merger agreement (accession 0001193125-11-176479)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312511176479/d8k.htm",
+   "supports": "the agreed purchase of Pillar Data Systems"
+  },
+  "OC43": {
+   "published": "2011-09-21",
+   "filed": "accepted 2011-09-20 16:06 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2012 results (8-K) (accession 0001193125-11-252306)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312511252306/d233213d8k.htm",
+   "supports": "the Q1 FY12 print"
+  },
+  "OC44": {
+   "published": "2011-09-26",
+   "filed": "accepted 2011-09-23 17:29 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2012 Form 10-Q (accession 0001193125-11-255436)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312511255436/d234670d10q.htm",
+   "supports": "the purchase of Pillar Data Systems completed"
+  },
+  "OC45": {
+   "published": "2011-12-21",
+   "filed": "accepted 2011-12-20 16:10 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q2 FY2012 results (8-K) (accession 0001193125-11-347232)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312511347232/d270247d8k.htm",
+   "supports": "the Q2 FY12 print"
+  },
+  "OC46": {
+   "published": "2012-03-21",
+   "filed": "accepted 2012-03-20 16:09 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2012 results (8-K) (accession 0001193125-12-123530)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312512123530/d317693d8k.htm",
+   "supports": "the Q3 FY12 print"
+  },
+  "OC47": {
+   "published": "2012-06-19",
+   "filed": "accepted 2012-06-18 17:27 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2012 results (8-K) (accession 0001193125-12-274031)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312512274031/d369118d8k.htm",
+   "supports": "the Q4 FY12 print and the fiscal 2012 figures"
+  },
+  "OC48": {
+   "published": "2012-06-27",
+   "filed": "accepted 2012-06-26 17:25 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2012 Form 10-K (accession 0001193125-12-284007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312512284007/d369484d10k.htm",
+   "supports": "the FY2012 history vintage: fiscal 2008-2012; the business, competition and cloud sentences"
+  },
+  "OC49": {
+   "published": "2012-09-21",
+   "filed": "accepted 2012-09-20 16:12 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2013 results (8-K) (accession 0001193125-12-398408)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312512398408/d412785d8k.htm",
+   "supports": "the Q1 FY13 print"
+  },
+  "OC50": {
+   "published": "2012-12-04",
+   "filed": "accepted 2012-12-03 16:12 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, 8-K on the accelerated dividend (accession 0001193125-12-489156)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312512489156/d448353d8k.htm",
+   "supports": "three quarterly dividends of fiscal 2013, $0.18 in all, paid at once"
+  },
+  "OC51": {
+   "published": "2012-12-19",
+   "filed": "accepted 2012-12-18 16:09 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q2 FY2013 results (8-K) (accession 0001193125-12-506536)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312512506536/d456035d8k.htm",
+   "supports": "the Q2 FY13 print"
+  },
+  "OC52": {
+   "published": "2013-03-21",
+   "filed": "accepted 2013-03-20 16:08 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2013 results (8-K) (accession 0001193125-13-117200)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312513117200/d504949d8k.htm",
+   "supports": "the Q3 FY13 print"
+  },
+  "OC53": {
+   "published": "2013-06-21",
+   "filed": "accepted 2013-06-20 16:08 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2013 results (8-K) (accession 0001193125-13-265781)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312513265781/d547425d8k.htm",
+   "supports": "the Q4 FY13 print and the fiscal 2013 figures; the $0.12 quarterly dividend"
+  },
+  "OC54": {
+   "published": "2013-06-27",
+   "filed": "accepted 2013-06-26 17:24 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2013 Form 10-K (accession 0001193125-13-272832)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312513272832/d531515d10k.htm",
+   "supports": "the FY2013 history vintage: fiscal 2009-2013; the business, competition and cloud sentences"
+  },
+  "OC55": {
+   "published": "2013-07-03",
+   "filed": "accepted 2013-07-03 13:28 ET, before the close",
+   "title": "Oracle Corporation, Form 8-A (accession 0001193125-13-282389)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312513282389/d563977d8a12b.htm",
+   "supports": "the transfer of the listing to the New York Stock Exchange, first trading day there"
+  },
+  "OC56": {
+   "published": "2013-09-19",
+   "filed": "accepted 2013-09-18 16:11 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2014 results (8-K) (accession 0001193125-13-370408)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312513370408/d598627d8k.htm",
+   "supports": "the Q1 FY14 print"
+  },
+  "OC57": {
+   "published": "2013-12-19",
+   "filed": "accepted 2013-12-18 16:17 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q2 FY2014 results (8-K) (accession 0001193125-13-477656)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312513477656/d643146d8k.htm",
+   "supports": "the Q2 FY14 print"
   }
  },
  "rule_t": {
@@ -1127,6 +1316,631 @@
    "consulting_m": 3247.0,
    "consulting_share_pct": 14.0,
    "why": "CYCLICAL, on the FY2009 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'The markets in which we sell our products and services have, at times, experienced weak economic conditions that have negatively affected our revenues'. The business: 'We are the world’s largest enterprise software company'; on competing ways to deliver software: 'Software-as-a-Service (SaaS) offerings, which also continue to alter the competitive landscape'"
+  },
+  {
+   "published": "2010-07-01",
+   "doc": "FY2010 Form 10-K",
+   "sources": [
+    "OC36",
+    "OC26",
+    "OC20",
+    "OC13",
+    "OC9",
+    "OC8"
+   ],
+   "fy_label": "FY10",
+   "company": "Oracle Corporation",
+   "exchange": "NASDAQ",
+   "symbol": "ORCL",
+   "listing_quote": "Our common stock is traded on the NASDAQ Global Select Market under the symbol “ORCL”",
+   "business_line": "enterprise software (database, middleware, applications), hardware systems and related services",
+   "eps_normalized": {
+    "2001": 0.44,
+    "2002": 0.39,
+    "2003": 0.43,
+    "2004": 0.5,
+    "2005": 0.55,
+    "2006": 0.64,
+    "2007": 0.81,
+    "2008": 1.06,
+    "2009": 1.09,
+    "2010": 1.21
+   },
+   "revenue_usd_b": {
+    "2001": 10.961,
+    "2002": 9.673,
+    "2003": 9.475,
+    "2004": 10.156,
+    "2005": 11.799,
+    "2006": 14.38,
+    "2007": 17.996,
+    "2008": 22.43,
+    "2009": 23.252,
+    "2010": 26.82
+   },
+   "diluted_shares_m": {
+    "2001": 5865.0,
+    "2002": 5689.0,
+    "2003": 5418.0,
+    "2004": 5326.0,
+    "2005": 5231.0,
+    "2006": 5287.0,
+    "2007": 5269.0,
+    "2008": 5229.0,
+    "2009": 5130.0,
+    "2010": 5073.0
+   },
+   "year_sources": {
+    "2001": "OC8",
+    "2002": "OC9",
+    "2003": "OC13",
+    "2004": "OC20",
+    "2005": "OC26",
+    "2006": "OC36",
+    "2007": "OC36",
+    "2008": "OC36",
+    "2009": "OC36",
+    "2010": "OC36"
+   },
+   "normalization": "GAAP diluted EPS, fiscal years to May 31",
+   "pe_window_start": null,
+   "excluded": {},
+   "one_off_test": {
+    "2001": {
+     "source": "OC6",
+     "listed_items_m": -17.0,
+     "pretax_income_m": 3971.0
+    },
+    "2002": {
+     "source": "OC6",
+     "listed_items_m": -244.0,
+     "pretax_income_m": 3408.0
+    },
+    "2003": {
+     "source": "OC7",
+     "listed_items_m": -111.0,
+     "pretax_income_m": 3425.0
+    },
+    "2004": {
+     "source": "OC8",
+     "listed_items_m": -25.0,
+     "pretax_income_m": 3945.0
+    },
+    "2005": {
+     "source": "OC13",
+     "listed_items_m": -353.0,
+     "pretax_income_m": 4051.0
+    },
+    "2006": {
+     "source": "OC13",
+     "listed_items_m": -197.0,
+     "pretax_income_m": 4810.0
+    },
+    "2007": {
+     "source": "OC20",
+     "listed_items_m": -159.0,
+     "pretax_income_m": 5986.0
+    },
+    "2008": {
+     "source": "OC26",
+     "listed_items_m": -165.0,
+     "pretax_income_m": 7834.0
+    },
+    "2009": {
+     "source": "OC26",
+     "listed_items_m": -234.0,
+     "pretax_income_m": 7834.0
+    },
+    "2010": {
+     "source": "OC36",
+     "listed_items_m": -776.0,
+     "pretax_income_m": 8243.0
+    }
+   },
+   "prev_fy_sales_growth": 15.3,
+   "prev_fy_pretax_margin": 30.73,
+   "prev_fy_pretax_margin_note": "income before provision for income taxes, $8,243M on $26,820M of revenue",
+   "tax_rate": 0.2557,
+   "tax_note": "$2,108M on the same income (OC36)",
+   "groups": [
+    [
+     "New licenses",
+     7533.0,
+     5.8
+    ],
+    [
+     "Updates and support",
+     13092.0,
+     11.4
+    ],
+    [
+     "Hardware systems",
+     2290.0,
+     null
+    ],
+    [
+     "Services",
+     3905.0,
+     -10.7
+    ]
+   ],
+   "groups_basis": "FY10 revenue by line, $M (OC36)",
+   "consulting_m": 2720.0,
+   "consulting_share_pct": 10.1,
+   "why": "CYCLICAL, on the FY2010 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'The markets in which we sell our products and services have, at times, experienced weak economic conditions that have negatively affected our revenues'. The business: 'We are the world’s largest enterprise software company. As a result of our acquisition of Sun Microsystems, Inc. (Sun) in January 2010, we are also a leading provider of hardware products and services'; on competing ways to deliver software: 'several companies offer business process outsourcing (BPO) and Software-as-a-Service (SaaS) as competitive alternatives to buying software and hardware, and customer interest in BPO and SaaS solutions is increasing'"
+  },
+  {
+   "published": "2011-06-28",
+   "doc": "FY2011 Form 10-K",
+   "sources": [
+    "OC41",
+    "OC36",
+    "OC26",
+    "OC20",
+    "OC13",
+    "OC9"
+   ],
+   "fy_label": "FY11",
+   "company": "Oracle Corporation",
+   "exchange": "NASDAQ",
+   "symbol": "ORCL",
+   "listing_quote": "Our common stock is traded on the NASDAQ Global Select Market under the symbol “ORCL”",
+   "business_line": "enterprise software (database, middleware, applications), hardware systems and related services",
+   "eps_normalized": {
+    "2002": 0.39,
+    "2003": 0.43,
+    "2004": 0.5,
+    "2005": 0.55,
+    "2006": 0.64,
+    "2007": 0.81,
+    "2008": 1.06,
+    "2009": 1.09,
+    "2010": 1.21,
+    "2011": 1.67
+   },
+   "revenue_usd_b": {
+    "2002": 9.673,
+    "2003": 9.475,
+    "2004": 10.156,
+    "2005": 11.799,
+    "2006": 14.38,
+    "2007": 17.996,
+    "2008": 22.43,
+    "2009": 23.252,
+    "2010": 26.82,
+    "2011": 35.622
+   },
+   "diluted_shares_m": {
+    "2002": 5689.0,
+    "2003": 5418.0,
+    "2004": 5326.0,
+    "2005": 5231.0,
+    "2006": 5287.0,
+    "2007": 5269.0,
+    "2008": 5229.0,
+    "2009": 5130.0,
+    "2010": 5073.0,
+    "2011": 5128.0
+   },
+   "year_sources": {
+    "2002": "OC9",
+    "2003": "OC13",
+    "2004": "OC20",
+    "2005": "OC26",
+    "2006": "OC36",
+    "2007": "OC41",
+    "2008": "OC41",
+    "2009": "OC41",
+    "2010": "OC41",
+    "2011": "OC41"
+   },
+   "normalization": "GAAP diluted EPS, fiscal years to May 31",
+   "pe_window_start": null,
+   "excluded": {},
+   "one_off_test": {
+    "2002": {
+     "source": "OC6",
+     "listed_items_m": -244.0,
+     "pretax_income_m": 3408.0
+    },
+    "2003": {
+     "source": "OC7",
+     "listed_items_m": -111.0,
+     "pretax_income_m": 3425.0
+    },
+    "2004": {
+     "source": "OC8",
+     "listed_items_m": -25.0,
+     "pretax_income_m": 3945.0
+    },
+    "2005": {
+     "source": "OC13",
+     "listed_items_m": -353.0,
+     "pretax_income_m": 4051.0
+    },
+    "2006": {
+     "source": "OC13",
+     "listed_items_m": -197.0,
+     "pretax_income_m": 4810.0
+    },
+    "2007": {
+     "source": "OC20",
+     "listed_items_m": -159.0,
+     "pretax_income_m": 5986.0
+    },
+    "2008": {
+     "source": "OC26",
+     "listed_items_m": -165.0,
+     "pretax_income_m": 7834.0
+    },
+    "2009": {
+     "source": "OC26",
+     "listed_items_m": -234.0,
+     "pretax_income_m": 7834.0
+    },
+    "2010": {
+     "source": "OC36",
+     "listed_items_m": -776.0,
+     "pretax_income_m": 8243.0
+    },
+    "2011": {
+     "source": "OC41",
+     "listed_items_m": -695.0,
+     "pretax_income_m": 11411.0
+    }
+   },
+   "prev_fy_sales_growth": 32.8,
+   "prev_fy_pretax_margin": 32.03,
+   "prev_fy_pretax_margin_note": "income before provision for income taxes, $11,411M on $35,622M of revenue",
+   "tax_rate": 0.251,
+   "tax_note": "$2,864M on the same income (OC41)",
+   "groups": [
+    [
+     "New licenses",
+     9235.0,
+     22.6
+    ],
+    [
+     "Updates and support",
+     14796.0,
+     13.0
+    ],
+    [
+     "Hardware systems",
+     6944.0,
+     203.2
+    ],
+    [
+     "Services",
+     4647.0,
+     19.0
+    ]
+   ],
+   "groups_basis": "FY11 revenue by line, $M (OC41)",
+   "consulting_m": 2914.0,
+   "consulting_share_pct": 8.2,
+   "why": "CYCLICAL, on the FY2011 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'The markets in which we sell our products and services have, at times, experienced weak economic conditions that have negatively affected our revenues'. The business: 'We are the world’s largest enterprise software company and a leading provider of computer hardware products and services'; on competing ways to deliver software: 'customer interest in SaaS or cloud and BPO solutions is increasing'"
+  },
+  {
+   "published": "2012-06-27",
+   "doc": "FY2012 Form 10-K",
+   "sources": [
+    "OC48",
+    "OC41",
+    "OC36",
+    "OC26",
+    "OC20",
+    "OC13"
+   ],
+   "fy_label": "FY12",
+   "company": "Oracle Corporation",
+   "exchange": "NASDAQ",
+   "symbol": "ORCL",
+   "listing_quote": "Our common stock is traded on the NASDAQ Global Select Market under the symbol “ORCL”",
+   "business_line": "enterprise software (database, middleware, applications), hardware systems and related services",
+   "eps_normalized": {
+    "2003": 0.43,
+    "2004": 0.5,
+    "2005": 0.55,
+    "2006": 0.64,
+    "2007": 0.81,
+    "2008": 1.06,
+    "2009": 1.09,
+    "2010": 1.21,
+    "2011": 1.67,
+    "2012": 1.96
+   },
+   "revenue_usd_b": {
+    "2003": 9.475,
+    "2004": 10.156,
+    "2005": 11.799,
+    "2006": 14.38,
+    "2007": 17.996,
+    "2008": 22.43,
+    "2009": 23.252,
+    "2010": 26.82,
+    "2011": 35.622,
+    "2012": 37.121
+   },
+   "diluted_shares_m": {
+    "2003": 5418.0,
+    "2004": 5326.0,
+    "2005": 5231.0,
+    "2006": 5287.0,
+    "2007": 5269.0,
+    "2008": 5229.0,
+    "2009": 5130.0,
+    "2010": 5073.0,
+    "2011": 5128.0,
+    "2012": 5095.0
+   },
+   "year_sources": {
+    "2003": "OC13",
+    "2004": "OC20",
+    "2005": "OC26",
+    "2006": "OC36",
+    "2007": "OC41",
+    "2008": "OC48",
+    "2009": "OC48",
+    "2010": "OC48",
+    "2011": "OC48",
+    "2012": "OC48"
+   },
+   "normalization": "GAAP diluted EPS, fiscal years to May 31",
+   "pe_window_start": null,
+   "excluded": {},
+   "one_off_test": {
+    "2003": {
+     "source": "OC7",
+     "listed_items_m": -111.0,
+     "pretax_income_m": 3425.0
+    },
+    "2004": {
+     "source": "OC8",
+     "listed_items_m": -25.0,
+     "pretax_income_m": 3945.0
+    },
+    "2005": {
+     "source": "OC13",
+     "listed_items_m": -353.0,
+     "pretax_income_m": 4051.0
+    },
+    "2006": {
+     "source": "OC13",
+     "listed_items_m": -197.0,
+     "pretax_income_m": 4810.0
+    },
+    "2007": {
+     "source": "OC20",
+     "listed_items_m": -159.0,
+     "pretax_income_m": 5986.0
+    },
+    "2008": {
+     "source": "OC26",
+     "listed_items_m": -165.0,
+     "pretax_income_m": 7834.0
+    },
+    "2009": {
+     "source": "OC26",
+     "listed_items_m": -234.0,
+     "pretax_income_m": 7834.0
+    },
+    "2010": {
+     "source": "OC36",
+     "listed_items_m": -776.0,
+     "pretax_income_m": 8243.0
+    },
+    "2011": {
+     "source": "OC41",
+     "listed_items_m": -695.0,
+     "pretax_income_m": 11411.0
+    },
+    "2012": {
+     "source": "OC48",
+     "listed_items_m": -351.0,
+     "pretax_income_m": 12962.0
+    }
+   },
+   "prev_fy_sales_growth": 4.2,
+   "prev_fy_pretax_margin": 34.92,
+   "prev_fy_pretax_margin_note": "income before provision for income taxes, $12,962M on $37,121M of revenue",
+   "tax_rate": 0.23,
+   "tax_note": "$2,981M on the same income (OC48)",
+   "groups": [
+    [
+     "New licenses",
+     9906.0,
+     7.3
+    ],
+    [
+     "Updates and support",
+     16210.0,
+     9.6
+    ],
+    [
+     "Hardware systems",
+     6302.0,
+     -9.2
+    ],
+    [
+     "Services",
+     4703.0,
+     1.2
+    ]
+   ],
+   "groups_basis": "FY12 revenue by line, $M (OC48)",
+   "consulting_m": 4703.0,
+   "consulting_share_pct": 12.7,
+   "consulting_label": "services, consulting among them, were",
+   "why": "CYCLICAL, on the FY2012 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'We are the world’s largest provider of enterprise software and a leading provider of computer hardware products and services'; on competing ways to deliver software: 'In addition, several companies offer software-as-a-service (SaaS) or cloud computing and business process outsourcing (BPO) as competitive alternatives to buying software and hardware, and customer interest in cloud or SaaS solutions is increasing'",
+   "trigger_tail": "Economic conditions\n  'can adversely affect' its 'revenue growth and profitability', by the company's own account.",
+   "cloud": {
+    "doc": "FY2012 10-K",
+    "risk_quote": "several companies offer software-as-a-service (SaaS) or cloud computing and business process outsourcing (BPO) as competitive alternatives to buying software and hardware, and customer interest in cloud or SaaS solutions is increasing.",
+    "price_quote": "increased distribution of applications through cloud and SaaS providers, may reduce the average price for our products or adversely affect other sales of our products",
+    "own_quote": "Oracle Cloud is a family of our cloud-based software subscription offerings that provides access to select Oracle software applications and software platforms on a subscription basis in a secure, standards-based cloud computing environment."
+   }
+  },
+  {
+   "published": "2013-06-27",
+   "doc": "FY2013 Form 10-K",
+   "sources": [
+    "OC54",
+    "OC48",
+    "OC41",
+    "OC36",
+    "OC26",
+    "OC20"
+   ],
+   "fy_label": "FY13",
+   "company": "Oracle Corporation",
+   "exchange": "NASDAQ",
+   "symbol": "ORCL",
+   "listing_quote": "Our common stock is traded on the NASDAQ Global Select Market under the symbol “ORCL”",
+   "business_line": "enterprise software (database, middleware, applications), hardware systems and related services",
+   "eps_normalized": {
+    "2004": 0.5,
+    "2005": 0.55,
+    "2006": 0.64,
+    "2007": 0.81,
+    "2008": 1.06,
+    "2009": 1.09,
+    "2010": 1.21,
+    "2011": 1.67,
+    "2012": 1.96,
+    "2013": 2.26
+   },
+   "revenue_usd_b": {
+    "2004": 10.156,
+    "2005": 11.799,
+    "2006": 14.38,
+    "2007": 17.996,
+    "2008": 22.43,
+    "2009": 23.252,
+    "2010": 26.82,
+    "2011": 35.622,
+    "2012": 37.121,
+    "2013": 37.18
+   },
+   "diluted_shares_m": {
+    "2004": 5326.0,
+    "2005": 5231.0,
+    "2006": 5287.0,
+    "2007": 5269.0,
+    "2008": 5229.0,
+    "2009": 5130.0,
+    "2010": 5073.0,
+    "2011": 5128.0,
+    "2012": 5095.0,
+    "2013": 4844.0
+   },
+   "year_sources": {
+    "2004": "OC20",
+    "2005": "OC26",
+    "2006": "OC36",
+    "2007": "OC41",
+    "2008": "OC48",
+    "2009": "OC54",
+    "2010": "OC54",
+    "2011": "OC54",
+    "2012": "OC54",
+    "2013": "OC54"
+   },
+   "normalization": "GAAP diluted EPS, fiscal years to May 31",
+   "pe_window_start": null,
+   "excluded": {},
+   "one_off_test": {
+    "2004": {
+     "source": "OC8",
+     "listed_items_m": -25.0,
+     "pretax_income_m": 3945.0
+    },
+    "2005": {
+     "source": "OC13",
+     "listed_items_m": -353.0,
+     "pretax_income_m": 4051.0
+    },
+    "2006": {
+     "source": "OC13",
+     "listed_items_m": -197.0,
+     "pretax_income_m": 4810.0
+    },
+    "2007": {
+     "source": "OC20",
+     "listed_items_m": -159.0,
+     "pretax_income_m": 5986.0
+    },
+    "2008": {
+     "source": "OC26",
+     "listed_items_m": -165.0,
+     "pretax_income_m": 7834.0
+    },
+    "2009": {
+     "source": "OC26",
+     "listed_items_m": -234.0,
+     "pretax_income_m": 7834.0
+    },
+    "2010": {
+     "source": "OC36",
+     "listed_items_m": -776.0,
+     "pretax_income_m": 8243.0
+    },
+    "2011": {
+     "source": "OC41",
+     "listed_items_m": -695.0,
+     "pretax_income_m": 11411.0
+    },
+    "2012": {
+     "source": "OC48",
+     "listed_items_m": -351.0,
+     "pretax_income_m": 12962.0
+    },
+    "2013": {
+     "source": "OC54",
+     "listed_items_m": 252.0,
+     "pretax_income_m": 13898.0
+    }
+   },
+   "prev_fy_sales_growth": 0.2,
+   "prev_fy_pretax_margin": 37.38,
+   "prev_fy_pretax_margin_note": "income before provision for income taxes, $13,898M on $37,180M of revenue",
+   "tax_rate": 0.2139,
+   "tax_note": "$2,973M on the same income (OC54)",
+   "groups": [
+    [
+     "New licenses and cloud",
+     10321.0,
+     4.2
+    ],
+    [
+     "Updates and support",
+     17142.0,
+     5.7
+    ],
+    [
+     "Hardware systems",
+     5346.0,
+     -15.2
+    ],
+    [
+     "Services",
+     4371.0,
+     -7.1
+    ]
+   ],
+   "groups_basis": "FY13 revenue by line, $M (OC54)",
+   "consulting_m": 4371.0,
+   "consulting_share_pct": 11.8,
+   "consulting_label": "services, consulting among them, were",
+   "why": "CYCLICAL, on the FY2013 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'We are the world’s largest provider of enterprise software and a leading provider of computer hardware products and services that are engineered to work together in the cloud and in the data center'; on competing ways to deliver software: 'In addition, several companies offer software-as-a-service (SaaS) or cloud computing and business process outsourcing (BPO) as competitive alternatives to buying software and hardware, and customer interest in cloud or SaaS solutions is increasing'",
+   "trigger_tail": "Economic conditions\n  'can adversely affect' its 'revenue growth and profitability', by the company's own account.",
+   "cloud": {
+    "doc": "FY2013 10-K",
+    "risk_quote": "several companies offer software-as-a-service (SaaS) or cloud computing and business process outsourcing (BPO) as competitive alternatives to buying software and hardware, and customer interest in cloud or SaaS solutions is increasing.",
+    "price_quote": "increased distribution of applications through cloud and SaaS providers, may reduce the average price for our products or adversely affect other sales of our products",
+    "own_quote": "Oracle Cloud is a comprehensive set of cloud service offerings that is designed to provide customers and partners with access to application services, social services, platform services and common infrastructure services on a subscription basis that we host, manage and support.",
+    "more_quote": "Vendors that offer SaaS, cloud or BPO solutions may persuade our customers not to purchase our on-premise products."
+   }
   }
  ],
  "prints": [
@@ -1622,6 +2436,872 @@
    "buyback_note": "$496M of common stock repurchased in the first six months of FY10",
    "outlook": "We delivered results which were substantially better than we expected on both the top and bottom line, growing non-GAAP operating margins by 280 basis points to 49%, the highest Q2 non-GAAP operating margin in our history",
    "next_print": "Q3 FY10 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY10",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-03-26",
+   "source": "OC33",
+   "release": "2010-03-25",
+   "release_time": "8-K accepted 2010-03-25 16:15 ET, after the close: counted from the next trading day, so public before the open of 2010-03-26",
+   "raw": {
+    "lic_m": 1718.0,
+    "lic_prior_m": 1516.0,
+    "sup_m": 3297.0,
+    "sup_prior_m": 2917.0,
+    "rev_m": 6404.0,
+    "rev_prior_m": 5453.0,
+    "op_m": 1843.0,
+    "op_prior_m": 1940.0,
+    "def_m": 5389.0,
+    "def_prior_m": 3952.0
+   },
+   "sales_b": 6.404,
+   "sales_pct": 17.4,
+   "sales_cc_pct": 12.0,
+   "lic_pct": 13.3,
+   "lic_cc_pct": 8.0,
+   "sup_pct": 13.0,
+   "sup_cc_pct": 8.0,
+   "svc_pct": -8.7,
+   "def_pct": 36.4,
+   "op_margin": 28.78,
+   "op_margin_bp": -679.8,
+   "eps_q": 0.23,
+   "eps_q_prior": 0.26,
+   "eps_non_gaap": 0.38,
+   "eps_non_gaap_prior": 0.35,
+   "hw_m": 458.0,
+   "hw_prior_m": 0.0,
+   "items_note": "operating expenses include $502M of amortization of intangible assets, $34M acquisition related and $306M of restructuring",
+   "diluted_shares_m": 5076.0,
+   "net_debt_m": -1771.0,
+   "net_debt_date": "February 28, 2010",
+   "buyback_note": "$738M of common stock repurchased in the first nine months of FY10",
+   "outlook": "Our solid top line growth, coupled with disciplined expense management, was key in generating $8.0 billion of free cash flow over the last twelve months",
+   "next_print": "Q4 FY10 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY10",
+   "fy": 2010,
+   "q": 4,
+   "published": "2010-06-25",
+   "source": "OC35",
+   "release": "2010-06-24",
+   "release_time": "8-K accepted 2010-06-24 16:35 ET, after the close: counted from the next trading day, so public before the open of 2010-06-25",
+   "raw": {
+    "lic_m": 3135.0,
+    "lic_prior_m": 2744.0,
+    "sup_m": 3431.0,
+    "sup_prior_m": 3052.0,
+    "rev_m": 9505.0,
+    "rev_prior_m": 6861.0,
+    "op_m": 3300.0,
+    "op_prior_m": 2884.0,
+    "def_m": 5900.0,
+    "def_prior_m": 4592.0
+   },
+   "sales_b": 9.505,
+   "sales_pct": 38.5,
+   "sales_cc_pct": 38.0,
+   "lic_pct": 14.2,
+   "lic_cc_pct": 15.0,
+   "sup_pct": 12.4,
+   "sup_cc_pct": 11.0,
+   "svc_pct": 4.0,
+   "def_pct": 28.5,
+   "op_margin": 34.72,
+   "op_margin_bp": -731.6,
+   "eps_q": 0.46,
+   "eps_q_prior": 0.38,
+   "eps_non_gaap": 0.6,
+   "eps_non_gaap_prior": 0.46,
+   "hw_m": 1831.0,
+   "hw_prior_m": 0.0,
+   "items_note": "operating expenses include $605M of amortization of intangible assets, $103M acquisition related and $154M of restructuring",
+   "diluted_shares_m": 5090.0,
+   "net_debt_m": -3814.0,
+   "net_debt_date": "May 31, 2010",
+   "buyback_note": "$992M of common stock repurchased in FY10",
+   "outlook": "We executed better than expected on both the top and bottom line for the quarter",
+   "next_print": "Q1 FY11 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2010,
+    "fy_label": "FY10",
+    "eps_normalized": 1.21,
+    "revenue_usd_b": 26.82,
+    "diluted_shares_m": 5073.0,
+    "sales_growth": 15.3,
+    "pretax_margin": 30.73,
+    "pretax_margin_note": "income before provision for income taxes, $8,243M on $26,820M of revenue",
+    "tax_rate": 0.2557,
+    "tax_note": "$2,108M on the same income",
+    "groups": [
+     [
+      "New licenses",
+      7533.0,
+      5.8
+     ],
+     [
+      "Updates and support",
+      13092.0,
+      11.4
+     ],
+     [
+      "Hardware systems",
+      2290.0,
+      null
+     ],
+     [
+      "Services",
+      3905.0,
+      -10.7
+     ]
+    ],
+    "groups_basis": "FY10 revenue by line, $M (OC35)"
+   }
+  },
+  {
+   "quarter": "Q1 FY11",
+   "fy": 2011,
+   "q": 1,
+   "published": "2010-09-17",
+   "source": "OC37",
+   "release": "2010-09-16",
+   "release_time": "8-K accepted 2010-09-16 16:14 ET, after the close: counted from the next trading day, so public before the open of 2010-09-17",
+   "raw": {
+    "lic_m": 1286.0,
+    "lic_prior_m": 1028.0,
+    "sup_m": 3450.0,
+    "sup_prior_m": 3117.0,
+    "rev_m": 7502.0,
+    "rev_prior_m": 5054.0,
+    "op_m": 1917.0,
+    "op_prior_m": 1740.0,
+    "def_m": 6903.0,
+    "def_prior_m": 5283.0
+   },
+   "sales_b": 7.502,
+   "sales_pct": 48.4,
+   "sales_cc_pct": 49.0,
+   "lic_pct": 25.1,
+   "lic_cc_pct": 25.0,
+   "sup_pct": 10.7,
+   "sup_cc_pct": 12.0,
+   "svc_pct": 17.5,
+   "def_pct": 30.7,
+   "op_margin": 25.55,
+   "op_margin_bp": -887.5,
+   "eps_q": 0.27,
+   "eps_q_prior": 0.22,
+   "eps_non_gaap": 0.42,
+   "eps_non_gaap_prior": 0.3,
+   "hw_m": 1698.0,
+   "hw_prior_m": 0.0,
+   "items_note": "operating expenses include $603M of amortization of intangible assets, $83M acquisition related and $129M of restructuring",
+   "diluted_shares_m": 5083.0,
+   "net_debt_m": -6599.0,
+   "net_debt_date": "August 31, 2010",
+   "buyback_note": "$249M of common stock repurchased in the first quarter of FY11",
+   "outlook": "We executed better than expected on both the top and bottom line for the quarter",
+   "next_print": "Q2 FY11 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY11",
+   "fy": 2011,
+   "q": 2,
+   "published": "2010-12-17",
+   "source": "OC38",
+   "release": "2010-12-16",
+   "release_time": "8-K accepted 2010-12-16 16:07 ET, after the close: counted from the next trading day, so public before the open of 2010-12-17",
+   "raw": {
+    "lic_m": 1999.0,
+    "lic_prior_m": 1653.0,
+    "sup_m": 3645.0,
+    "sup_prior_m": 3247.0,
+    "rev_m": 8582.0,
+    "rev_prior_m": 5858.0,
+    "op_m": 2770.0,
+    "op_prior_m": 2178.0,
+    "def_m": 5742.0,
+    "def_prior_m": 4395.0
+   },
+   "sales_b": 8.582,
+   "sales_pct": 46.5,
+   "sales_cc_pct": 48.0,
+   "lic_pct": 20.9,
+   "lic_cc_pct": 23.0,
+   "sup_pct": 12.3,
+   "sup_cc_pct": 13.0,
+   "svc_pct": 23.7,
+   "def_pct": 30.6,
+   "op_margin": 32.28,
+   "op_margin_bp": -490.3,
+   "eps_q": 0.37,
+   "eps_q_prior": 0.29,
+   "eps_non_gaap": 0.51,
+   "eps_non_gaap_prior": 0.39,
+   "hw_m": 1753.0,
+   "hw_prior_m": 0.0,
+   "items_note": "operating expenses include $614M of amortization of intangible assets, $47M acquisition related and $189M of restructuring",
+   "diluted_shares_m": 5117.0,
+   "net_debt_m": -7810.0,
+   "net_debt_date": "November 30, 2010",
+   "buyback_note": "$504M of common stock repurchased in the first six months of FY11",
+   "outlook": "Strong revenue performance plus disciplined business management enabled a 33% increase in non-GAAP earnings per share to $0.51",
+   "next_print": "Q3 FY11 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY11",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-03-25",
+   "source": "OC39",
+   "release": "2011-03-24",
+   "release_time": "8-K accepted 2011-03-24 16:08 ET, after the close: counted from the next trading day, so public before the open of 2011-03-25",
+   "raw": {
+    "lic_m": 2214.0,
+    "lic_prior_m": 1718.0,
+    "sup_m": 3740.0,
+    "sup_prior_m": 3297.0,
+    "rev_m": 8764.0,
+    "rev_prior_m": 6404.0,
+    "op_m": 2987.0,
+    "op_prior_m": 1843.0,
+    "def_m": 5849.0,
+    "def_prior_m": 5389.0
+   },
+   "sales_b": 8.764,
+   "sales_pct": 36.9,
+   "sales_cc_pct": 35.0,
+   "lic_pct": 28.9,
+   "lic_cc_pct": 27.0,
+   "sup_pct": 13.4,
+   "sup_cc_pct": 12.0,
+   "svc_pct": 23.1,
+   "def_pct": 8.5,
+   "op_margin": 34.08,
+   "op_margin_bp": 530.4,
+   "eps_q": 0.41,
+   "eps_q_prior": 0.23,
+   "eps_non_gaap": 0.54,
+   "eps_non_gaap_prior": 0.38,
+   "hw_m": 1664.0,
+   "hw_prior_m": 458.0,
+   "items_note": "operating expenses include $612M of amortization of intangible assets, $30M acquisition related and $92M of restructuring",
+   "diluted_shares_m": 5149.0,
+   "net_debt_m": -9603.0,
+   "net_debt_date": "February 28, 2011",
+   "buyback_note": "$749M of common stock repurchased in the first nine months of FY11",
+   "outlook": "Strong revenue growth coupled with disciplined business management enabled an increase in non-GAAP operating margin to 44% and earnings per share to $0.54",
+   "next_print": "Q4 FY11 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY11",
+   "fy": 2011,
+   "q": 4,
+   "published": "2011-06-24",
+   "source": "OC40",
+   "release": "2011-06-23",
+   "release_time": "8-K accepted 2011-06-23 16:09 ET, after the close: counted from the next trading day, so public before the open of 2011-06-24",
+   "raw": {
+    "lic_m": 3736.0,
+    "lic_prior_m": 3135.0,
+    "sup_m": 3961.0,
+    "sup_prior_m": 3431.0,
+    "rev_m": 10775.0,
+    "rev_prior_m": 9505.0,
+    "op_m": 4359.0,
+    "op_prior_m": 3300.0,
+    "def_m": 6802.0,
+    "def_prior_m": 5900.0
+   },
+   "sales_b": 10.775,
+   "sales_pct": 13.4,
+   "sales_cc_pct": 7.0,
+   "lic_pct": 19.2,
+   "lic_cc_pct": 12.0,
+   "sup_pct": 15.4,
+   "sup_cc_pct": 10.0,
+   "svc_pct": 12.6,
+   "def_pct": 15.3,
+   "op_margin": 40.45,
+   "op_margin_bp": 573.6,
+   "eps_q": 0.62,
+   "eps_q_prior": 0.46,
+   "eps_non_gaap": 0.75,
+   "eps_non_gaap_prior": 0.6,
+   "hw_m": 1830.0,
+   "hw_prior_m": 1831.0,
+   "items_note": "operating expenses include $598M of amortization of intangible assets, $48M acquisition related and $77M of restructuring",
+   "diluted_shares_m": 5164.0,
+   "net_debt_m": -12926.0,
+   "net_debt_date": "May 31, 2011",
+   "buyback_note": "$1,160M of common stock repurchased in FY11",
+   "outlook": "In Q4, we achieved a 19% new software license growth rate with almost no help from acquisitions",
+   "next_print": "Q1 FY12 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2011,
+    "fy_label": "FY11",
+    "eps_normalized": 1.67,
+    "revenue_usd_b": 35.622,
+    "diluted_shares_m": 5128.0,
+    "sales_growth": 32.8,
+    "pretax_margin": 32.03,
+    "pretax_margin_note": "income before provision for income taxes, $11,411M on $35,622M of revenue",
+    "tax_rate": 0.251,
+    "tax_note": "$2,864M on the same income",
+    "groups": [
+     [
+      "New licenses",
+      9235.0,
+      22.6
+     ],
+     [
+      "Updates and support",
+      14796.0,
+      13.0
+     ],
+     [
+      "Hardware systems",
+      6944.0,
+      203.2
+     ],
+     [
+      "Services",
+      4647.0,
+      19.0
+     ]
+    ],
+    "groups_basis": "FY11 revenue by line, $M (OC40)"
+   }
+  },
+  {
+   "quarter": "Q1 FY12",
+   "fy": 2012,
+   "q": 1,
+   "published": "2011-09-21",
+   "source": "OC43",
+   "release": "2011-09-20",
+   "release_time": "8-K accepted 2011-09-20 16:06 ET, after the close: counted from the next trading day, so public before the open of 2011-09-21",
+   "raw": {
+    "lic_m": 1498.0,
+    "lic_prior_m": 1286.0,
+    "sup_m": 4022.0,
+    "sup_prior_m": 3450.0,
+    "rev_m": 8374.0,
+    "rev_prior_m": 7502.0,
+    "op_m": 2683.0,
+    "op_prior_m": 1917.0,
+    "def_m": 7925.0,
+    "def_prior_m": 6903.0
+   },
+   "sales_b": 8.374,
+   "sales_pct": 11.6,
+   "sales_cc_pct": 5.0,
+   "lic_pct": 16.5,
+   "lic_cc_pct": 11.0,
+   "sup_pct": 16.6,
+   "sup_cc_pct": 10.0,
+   "svc_pct": 10.5,
+   "def_pct": 14.8,
+   "op_margin": 32.04,
+   "op_margin_bp": 648.6,
+   "eps_q": 0.36,
+   "eps_q_prior": 0.27,
+   "eps_non_gaap": 0.48,
+   "eps_non_gaap_prior": 0.42,
+   "hw_m": 1674.0,
+   "hw_prior_m": 1698.0,
+   "items_note": "operating expenses include $592M of amortization of intangible assets, $19M acquisition related and $101M of restructuring",
+   "diluted_shares_m": 5150.0,
+   "net_debt_m": -16871.0,
+   "net_debt_date": "August 31, 2011",
+   "buyback_note": "$800M of common stock repurchased in the first quarter of FY12",
+   "outlook": "New software license sales grew 17%",
+   "next_print": "Q2 FY12 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY12",
+   "fy": 2012,
+   "q": 2,
+   "published": "2011-12-21",
+   "source": "OC45",
+   "release": "2011-12-20",
+   "release_time": "8-K accepted 2011-12-20 16:10 ET, after the close: counted from the next trading day, so public before the open of 2011-12-21",
+   "raw": {
+    "lic_m": 2048.0,
+    "lic_prior_m": 1999.0,
+    "sup_m": 3986.0,
+    "sup_prior_m": 3645.0,
+    "rev_m": 8792.0,
+    "rev_prior_m": 8582.0,
+    "op_m": 3111.0,
+    "op_prior_m": 2770.0,
+    "def_m": 6091.0,
+    "def_prior_m": 5742.0
+   },
+   "sales_b": 8.792,
+   "sales_pct": 2.4,
+   "sales_cc_pct": 2.0,
+   "lic_pct": 2.5,
+   "lic_cc_pct": 3.0,
+   "sup_pct": 9.4,
+   "sup_cc_pct": 9.0,
+   "svc_pct": -0.4,
+   "def_pct": 6.1,
+   "op_margin": 35.38,
+   "op_margin_bp": 310.8,
+   "eps_q": 0.43,
+   "eps_q_prior": 0.37,
+   "eps_non_gaap": 0.54,
+   "eps_non_gaap_prior": 0.51,
+   "hw_m": 1578.0,
+   "hw_prior_m": 1753.0,
+   "items_note": "operating expenses include $592M of amortization of intangible assets, $5M acquisition related and $52M of restructuring",
+   "diluted_shares_m": 5123.0,
+   "net_debt_m": -16234.0,
+   "net_debt_date": "November 30, 2011",
+   "buyback_note": "$1,798M of common stock repurchased in the first six months of FY12",
+   "outlook": "Non-GAAP operating margins increased to 45% in Q2",
+   "next_print": "Q3 FY12 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY12",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-03-21",
+   "source": "OC46",
+   "release": "2012-03-20",
+   "release_time": "8-K accepted 2012-03-20 16:09 ET, after the close: counted from the next trading day, so public before the open of 2012-03-21",
+   "raw": {
+    "lic_m": 2374.0,
+    "lic_prior_m": 2214.0,
+    "sup_m": 4051.0,
+    "sup_prior_m": 3740.0,
+    "rev_m": 9039.0,
+    "rev_prior_m": 8764.0,
+    "op_m": 3317.0,
+    "op_prior_m": 2987.0,
+    "def_m": 6285.0,
+    "def_prior_m": 5849.0
+   },
+   "sales_b": 9.039,
+   "sales_pct": 3.1,
+   "sales_cc_pct": 4.0,
+   "lic_pct": 7.2,
+   "lic_cc_pct": 8.0,
+   "sup_pct": 8.3,
+   "sup_cc_pct": 9.0,
+   "svc_pct": -0.4,
+   "def_pct": 7.5,
+   "op_margin": 36.7,
+   "op_margin_bp": 261.4,
+   "eps_q": 0.49,
+   "eps_q_prior": 0.41,
+   "eps_non_gaap": 0.62,
+   "eps_non_gaap_prior": 0.54,
+   "hw_m": 1473.0,
+   "hw_prior_m": 1664.0,
+   "items_note": "operating expenses include $606M of amortization of intangible assets, $38M acquisition related and $64M of restructuring",
+   "diluted_shares_m": 5080.0,
+   "net_debt_m": -14965.0,
+   "net_debt_date": "February 29, 2012",
+   "buyback_note": "$3,457M of common stock repurchased in the first nine months of FY12",
+   "outlook": "Oracle is on track to deliver the highest operating margins in our history this year",
+   "next_print": "Q4 FY12 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY12",
+   "fy": 2012,
+   "q": 4,
+   "published": "2012-06-19",
+   "source": "OC47",
+   "release": "2012-06-18",
+   "release_time": "8-K accepted 2012-06-18 17:27 ET, after the close: counted from the next trading day, so public before the open of 2012-06-19",
+   "raw": {
+    "lic_m": 3985.0,
+    "lic_prior_m": 3736.0,
+    "sup_m": 4152.0,
+    "sup_prior_m": 3961.0,
+    "rev_m": 10916.0,
+    "rev_prior_m": 10775.0,
+    "op_m": 4596.0,
+    "op_prior_m": 4359.0,
+    "def_m": 7035.0,
+    "def_prior_m": 6802.0
+   },
+   "sales_b": 10.916,
+   "sales_pct": 1.3,
+   "sales_cc_pct": 5.0,
+   "lic_pct": 6.7,
+   "lic_cc_pct": 11.0,
+   "sup_pct": 4.8,
+   "sup_cc_pct": 8.0,
+   "svc_pct": -3.7,
+   "def_pct": 3.4,
+   "op_margin": 42.1,
+   "op_margin_bp": 164.9,
+   "eps_q": 0.69,
+   "eps_q_prior": 0.62,
+   "eps_non_gaap": 0.82,
+   "eps_non_gaap_prior": 0.75,
+   "hw_m": 1577.0,
+   "hw_prior_m": 1830.0,
+   "items_note": "operating expenses include $640M of amortization of intangible assets, a net benefit of $7M on the acquisition related line and $77M of restructuring",
+   "diluted_shares_m": 5027.0,
+   "net_debt_m": -14202.0,
+   "net_debt_date": "May 31, 2012",
+   "buyback_note": "$5,856M of common stock repurchased in FY12",
+   "outlook": "Our record-breaking fourth quarter featured several all-time highs for Oracle: new software license sales of $4 billion, total software revenue of $8 billion, total revenue of $11 billion, and EPS of 82 cents",
+   "next_print": "Q1 FY13 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2012,
+    "fy_label": "FY12",
+    "eps_normalized": 1.96,
+    "revenue_usd_b": 37.121,
+    "diluted_shares_m": 5095.0,
+    "sales_growth": 4.2,
+    "pretax_margin": 34.92,
+    "pretax_margin_note": "income before provision for income taxes, $12,962M on $37,121M of revenue",
+    "tax_rate": 0.23,
+    "tax_note": "$2,981M on the same income",
+    "groups": [
+     [
+      "New licenses",
+      9906.0,
+      7.3
+     ],
+     [
+      "Updates and support",
+      16210.0,
+      9.6
+     ],
+     [
+      "Hardware systems",
+      6302.0,
+      -9.2
+     ],
+     [
+      "Services",
+      4703.0,
+      1.2
+     ]
+    ],
+    "groups_basis": "FY12 revenue by line, $M (OC47)"
+   }
+  },
+  {
+   "quarter": "Q1 FY13",
+   "fy": 2013,
+   "q": 1,
+   "published": "2012-09-21",
+   "source": "OC49",
+   "release": "2012-09-20",
+   "release_time": "8-K accepted 2012-09-20 16:12 ET, after the close: counted from the next trading day, so public before the open of 2012-09-21",
+   "raw": {
+    "lic_m": 1574.0,
+    "lic_prior_m": 1498.0,
+    "sup_m": 4140.0,
+    "sup_prior_m": 4022.0,
+    "rev_m": 8181.0,
+    "rev_prior_m": 8374.0,
+    "op_m": 2879.0,
+    "op_prior_m": 2683.0,
+    "def_m": 8316.0,
+    "def_prior_m": 7925.0
+   },
+   "sales_b": 8.181,
+   "sales_pct": -2.3,
+   "sales_cc_pct": 3.0,
+   "lic_pct": 5.1,
+   "lic_cc_pct": 10.0,
+   "sup_pct": 2.9,
+   "sup_cc_pct": 8.0,
+   "svc_pct": -5.6,
+   "def_pct": 4.9,
+   "op_margin": 35.19,
+   "op_margin_bp": 315.2,
+   "eps_q": 0.41,
+   "eps_q_prior": 0.36,
+   "eps_non_gaap": 0.53,
+   "eps_non_gaap_prior": 0.48,
+   "hw_m": 1353.0,
+   "hw_prior_m": 1674.0,
+   "items_note": "operating expenses include $619M of amortization of intangible assets, a net benefit of $258M on the acquisition related line (the release: it 'included a benefit of $306 million related to certain litigation') and $145M of restructuring",
+   "diluted_shares_m": 4939.0,
+   "net_debt_m": -16836.0,
+   "net_debt_date": "August 31, 2012",
+   "buyback_note": "$3,076M of common stock repurchased in the first quarter of FY13",
+   "outlook": "On a non-GAAP basis, new software licenses and cloud software subscriptions sales grew 11% in constant currency and operating margin increased to 44% in Q1",
+   "next_print": "Q2 FY13 results (the next quarterly release)",
+   "lic_line": "New software licenses and cloud software subscriptions"
+  },
+  {
+   "quarter": "Q2 FY13",
+   "fy": 2013,
+   "q": 2,
+   "published": "2012-12-19",
+   "source": "OC51",
+   "release": "2012-12-18",
+   "release_time": "8-K accepted 2012-12-18 16:09 ET, after the close: counted from the next trading day, so public before the open of 2012-12-19",
+   "raw": {
+    "lic_m": 2389.0,
+    "lic_prior_m": 2048.0,
+    "sup_m": 4260.0,
+    "sup_prior_m": 3986.0,
+    "rev_m": 9094.0,
+    "rev_prior_m": 8792.0,
+    "op_m": 3471.0,
+    "op_prior_m": 3111.0,
+    "def_m": 6504.0,
+    "def_prior_m": 6091.0
+   },
+   "sales_b": 9.094,
+   "sales_pct": 3.4,
+   "sales_cc_pct": 5.0,
+   "lic_pct": 16.7,
+   "lic_cc_pct": 18.0,
+   "sup_pct": 6.9,
+   "sup_cc_pct": 8.0,
+   "svc_pct": -4.7,
+   "def_pct": 6.8,
+   "op_margin": 38.17,
+   "op_margin_bp": 278.4,
+   "eps_q": 0.53,
+   "eps_q_prior": 0.43,
+   "eps_non_gaap": 0.64,
+   "eps_non_gaap_prior": 0.54,
+   "hw_m": 1321.0,
+   "hw_prior_m": 1578.0,
+   "items_note": "operating expenses include $584M of amortization of intangible assets, a net benefit of $121M on the acquisition related line (the release: it 'included a net benefit of $145 million due to an acquisition related item') and $131M of restructuring",
+   "diluted_shares_m": 4868.0,
+   "net_debt_m": -13938.0,
+   "net_debt_date": "November 30, 2012",
+   "buyback_note": "$6,072M of common stock repurchased in the first six months of FY13",
+   "outlook": "New software license sales and cloud subscriptions grew 18% in constant currency",
+   "next_print": "Q3 FY13 results (the next quarterly release)",
+   "lic_line": "New software licenses and cloud software subscriptions"
+  },
+  {
+   "quarter": "Q3 FY13",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-03-21",
+   "source": "OC52",
+   "release": "2013-03-20",
+   "release_time": "8-K accepted 2013-03-20 16:08 ET, after the close: counted from the next trading day, so public before the open of 2013-03-21",
+   "raw": {
+    "lic_m": 2332.0,
+    "lic_prior_m": 2374.0,
+    "sup_m": 4340.0,
+    "sup_prior_m": 4051.0,
+    "rev_m": 8958.0,
+    "rev_prior_m": 9039.0,
+    "op_m": 3334.0,
+    "op_prior_m": 3317.0,
+    "def_m": 6278.0,
+    "def_prior_m": 6285.0
+   },
+   "sales_b": 8.958,
+   "sales_pct": -0.9,
+   "sales_cc_pct": 0.0,
+   "lic_pct": -1.8,
+   "lic_cc_pct": 0.0,
+   "sup_pct": 7.1,
+   "sup_cc_pct": 8.0,
+   "svc_pct": -8.4,
+   "def_pct": -0.1,
+   "op_margin": 37.22,
+   "op_margin_bp": 52.2,
+   "eps_q": 0.52,
+   "eps_q_prior": 0.49,
+   "eps_non_gaap": 0.65,
+   "eps_non_gaap_prior": 0.62,
+   "hw_m": 1241.0,
+   "hw_prior_m": 1473.0,
+   "items_note": "operating expenses include $586M of amortization of intangible assets, $32M acquisition related and $42M of restructuring",
+   "diluted_shares_m": 4812.0,
+   "net_debt_m": -13655.0,
+   "net_debt_date": "February 28, 2013",
+   "buyback_note": "$8,204M of common stock repurchased in the first nine months of FY13",
+   "outlook": "Our non-GAAP operating margin increased to a Q3 record of 47%, and we expect it to reach an all-time high for the fiscal year",
+   "next_print": "Q4 FY13 results (the next quarterly release)",
+   "lic_line": "New software licenses and cloud software subscriptions"
+  },
+  {
+   "quarter": "Q4 FY13",
+   "fy": 2013,
+   "q": 4,
+   "published": "2013-06-21",
+   "source": "OC53",
+   "release": "2013-06-20",
+   "release_time": "8-K accepted 2013-06-20 16:08 ET, after the close: counted from the next trading day, so public before the open of 2013-06-21",
+   "raw": {
+    "lic_m": 4026.0,
+    "lic_prior_m": 3985.0,
+    "sup_m": 4402.0,
+    "sup_prior_m": 4152.0,
+    "rev_m": 10947.0,
+    "rev_prior_m": 10916.0,
+    "op_m": 5000.0,
+    "op_prior_m": 4596.0,
+    "def_m": 7118.0,
+    "def_prior_m": 7035.0
+   },
+   "sales_b": 10.947,
+   "sales_pct": 0.3,
+   "sales_cc_pct": 2.0,
+   "lic_pct": 1.0,
+   "lic_cc_pct": 2.0,
+   "sup_pct": 6.0,
+   "sup_cc_pct": 8.0,
+   "svc_pct": -9.5,
+   "def_pct": 1.2,
+   "op_margin": 45.67,
+   "op_margin_bp": 357.1,
+   "eps_q": 0.8,
+   "eps_q_prior": 0.69,
+   "eps_non_gaap": 0.87,
+   "eps_non_gaap_prior": 0.82,
+   "hw_m": 1431.0,
+   "hw_prior_m": 1577.0,
+   "items_note": "operating expenses include $596M of amortization of intangible assets, a net benefit of $257M on the acquisition related line (the release: it 'included a net benefit of $269 million due to an acquisition related item') and $34M of restructuring",
+   "diluted_shares_m": 4756.0,
+   "net_debt_m": -13722.0,
+   "net_debt_date": "May 31, 2013",
+   "buyback_note": "$11,021M of common stock repurchased in FY13",
+   "outlook": "A record level non-GAAP operating margin of 47% in FY13 enabled us to generate over $14 billion in operating cash flow during the year",
+   "next_print": "Q1 FY14 results (the next quarterly release)",
+   "lic_line": "New software licenses and cloud software subscriptions",
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": 2.26,
+    "revenue_usd_b": 37.18,
+    "diluted_shares_m": 4844.0,
+    "sales_growth": 0.2,
+    "pretax_margin": 37.38,
+    "pretax_margin_note": "income before provision for income taxes, $13,898M on $37,180M of revenue",
+    "tax_rate": 0.2139,
+    "tax_note": "$2,973M on the same income",
+    "groups": [
+     [
+      "New licenses and cloud",
+      10321.0,
+      4.2
+     ],
+     [
+      "Updates and support",
+      17142.0,
+      5.7
+     ],
+     [
+      "Hardware systems",
+      5346.0,
+      -15.2
+     ],
+     [
+      "Services",
+      4371.0,
+      -7.1
+     ]
+    ],
+    "groups_basis": "FY13 revenue by line, $M (OC53)"
+   }
+  },
+  {
+   "quarter": "Q1 FY14",
+   "fy": 2014,
+   "q": 1,
+   "published": "2013-09-19",
+   "source": "OC56",
+   "release": "2013-09-18",
+   "release_time": "8-K accepted 2013-09-18 16:11 ET, after the close: counted from the next trading day, so public before the open of 2013-09-19",
+   "raw": {
+    "lic_m": 1653.0,
+    "lic_prior_m": 1574.0,
+    "sup_m": 4431.0,
+    "sup_prior_m": 4140.0,
+    "rev_m": 8372.0,
+    "rev_prior_m": 8181.0,
+    "op_m": 2873.0,
+    "op_prior_m": 2879.0,
+    "def_m": 8524.0,
+    "def_prior_m": 8316.0
+   },
+   "sales_b": 8.372,
+   "sales_pct": 2.3,
+   "sales_cc_pct": 4.0,
+   "lic_pct": 5.0,
+   "lic_cc_pct": 7.0,
+   "sup_pct": 7.0,
+   "sup_cc_pct": 8.0,
+   "svc_pct": -7.8,
+   "def_pct": 2.5,
+   "op_margin": 34.32,
+   "op_margin_bp": -87.5,
+   "eps_q": 0.47,
+   "eps_q_prior": 0.41,
+   "eps_non_gaap": 0.59,
+   "eps_non_gaap_prior": 0.53,
+   "hw_m": 1261.0,
+   "hw_prior_m": 1353.0,
+   "items_note": "operating expenses include $595M of amortization of intangible assets, $10M acquisition related and $56M of restructuring",
+   "diluted_shares_m": 4674.0,
+   "net_debt_m": -14996.0,
+   "net_debt_date": "August 31, 2013",
+   "buyback_note": "$2,968M of common stock repurchased in the first quarter of FY14",
+   "outlook": "Non-GAAP earnings per share increased 12% to $0.59, the best ever result for the first quarter of our fiscal year",
+   "next_print": "Q2 FY14 results (the next quarterly release)",
+   "lic_line": "New software licenses and cloud software subscriptions"
+  },
+  {
+   "quarter": "Q2 FY14",
+   "fy": 2014,
+   "q": 2,
+   "published": "2013-12-19",
+   "source": "OC57",
+   "release": "2013-12-18",
+   "release_time": "8-K accepted 2013-12-18 16:17 ET, after the close: counted from the next trading day, so public before the open of 2013-12-19",
+   "raw": {
+    "lic_m": 2380.0,
+    "lic_prior_m": 2389.0,
+    "sup_m": 4516.0,
+    "sup_prior_m": 4260.0,
+    "rev_m": 9275.0,
+    "rev_prior_m": 9094.0,
+    "op_m": 3410.0,
+    "op_prior_m": 3471.0,
+    "def_m": 6667.0,
+    "def_prior_m": 6504.0
+   },
+   "sales_b": 9.275,
+   "sales_pct": 2.0,
+   "sales_cc_pct": 3.0,
+   "lic_pct": -0.4,
+   "lic_cc_pct": 1.0,
+   "sup_pct": 6.0,
+   "sup_cc_pct": 7.0,
+   "svc_pct": -6.0,
+   "def_pct": 2.5,
+   "op_margin": 36.77,
+   "op_margin_bp": -140.3,
+   "eps_q": 0.56,
+   "eps_q_prior": 0.53,
+   "eps_non_gaap": 0.69,
+   "eps_non_gaap_prior": 0.64,
+   "hw_m": 1323.0,
+   "hw_prior_m": 1321.0,
+   "items_note": "operating expenses include $577M of amortization of intangible assets, $17M acquisition related and $52M of restructuring",
+   "diluted_shares_m": 4600.0,
+   "net_debt_m": -12808.0,
+   "net_debt_date": "November 30, 2013",
+   "buyback_note": "$5,801M of common stock repurchased in the first six months of FY14",
+   "outlook": "We’re very pleased with our results as new software license and cloud software subscription revenue grew 1% in constant currency over the 18% growth reported last year",
+   "next_print": "Q3 FY14 results (the next quarterly release)",
+   "lic_line": "New software licenses and cloud software subscriptions"
   }
  ],
  "guides": [],
@@ -1646,6 +3326,27 @@
    "quarterly": 0.05,
    "quote": "Oracle also announced today that its Board of Directors intends to pay a quarterly cash dividend of $0.05 per share, or $0.20 per share annually, on its common stock.",
    "note": "$0.05 a quarter, the first cash dividend, announced with the Q3 FY09 results"
+  },
+  {
+   "published": "2011-03-25",
+   "source": "OC39",
+   "quarterly": 0.06,
+   "quote": "declared a quarterly cash dividend of $0.06 per share of outstanding common stock, reflecting a 20% increase over the previous quarter’s dividend of $0.05",
+   "note": "$0.06 a quarter, raised from $0.05 with the Q3 FY11 results"
+  },
+  {
+   "published": "2012-12-04",
+   "source": "OC50",
+   "quarterly": 0.06,
+   "quote": "has declared an accelerated second, third and fourth quarter cash dividend totaling $0.18 per share of outstanding common stock",
+   "note": "$0.06 a quarter; the three dividends left of fiscal 2013 are paid in one sum of $0.18, 'in lieu of quarterly dividends', so the rate stands"
+  },
+  {
+   "published": "2013-06-21",
+   "source": "OC53",
+   "quarterly": 0.12,
+   "quote": "declared a quarterly cash dividend of $0.12 per share of outstanding common stock, reflecting a 100% increase over the current quarterly dividend of $0.06",
+   "note": "$0.12 a quarter, raised from $0.06 with the Q4 FY13 results"
   }
  ],
  "notes": [
@@ -1684,10 +3385,57 @@
    "topic": "deal",
    "text": "the agreed purchase of Sun Microsystems",
    "quote": "Oracle Corporation received a Statement of Objections from the European Commission relating to its proposed acquisition of Sun Microsystems"
+  },
+  {
+   "published": "2010-01-21",
+   "source": "OC31",
+   "topic": "deal",
+   "text": "the agreed purchase of Sun Microsystems",
+   "quote": "it had received regulatory approval from the European Commission for its acquisition of Sun Microsystems, Inc."
+  },
+  {
+   "published": "2010-01-28",
+   "source": "OC32",
+   "topic": "deal",
+   "text": "the purchase of Sun Microsystems is complete",
+   "quote": "it had completed its acquisition of Sun Microsystems, Inc.",
+   "ends": true
+  },
+  {
+   "published": "2010-06-07",
+   "source": "OC34",
+   "topic": "deal",
+   "text": "the Sun Restructuring Plan is extended to Europe and Asia",
+   "quote": "Oracle estimates the additional costs related to this Amendment to the Sun Plan will be between $675 million and $825 million, the substantial majority of which will require the outlay of cash.",
+   "ends": true
+  },
+  {
+   "published": "2011-06-29",
+   "source": "OC42",
+   "topic": "deal",
+   "text": "the agreed purchase of Pillar Data Systems, majority-owned by Oracle's chief executive, for an earn-out",
+   "quote": "We do not expect the amount of the Earn-Out or its potential impact will be material to our results of operations or financial position."
+  },
+  {
+   "published": "2011-09-26",
+   "source": "OC44",
+   "topic": "deal",
+   "text": "the purchase of Pillar Data Systems is complete",
+   "quote": "On July 18, 2011, we acquired Pillar Data Systems, Inc. (Pillar Data), a provider of enterprise storage systems solutions.",
+   "ends": true
   }
  ],
  "events": [],
  "company_names": [],
  "splits": [],
- "price_basis": "Yahoo's ORCL series is adjusted for the splits of 1999-03-01 (3-for-2), 2000-01-19 and 2000-10-13 (2-for-1 each), all before every date built and before every per-share figure used, so a close is the price as traded; it books no later factor"
+ "price_basis": "Yahoo's ORCL series is adjusted for the splits of 1999-03-01 (3-for-2), 2000-01-19 and 2000-10-13 (2-for-1 each), all before every date built and before every per-share figure used, so a close is the price as traded; it books no later factor",
+ "listings": [
+  {
+   "published": "2013-07-03",
+   "effective": "2013-07-15",
+   "source": "OC55",
+   "exchange": "NYSE",
+   "quote": "will continue to trade on the NASDAQ Global Select Market until the close of trading on July 12, 2013. As of the opening of trading on July 15, 2013, our common stock will trade on the New York Stock Exchange under the same symbol"
+  }
+ ]
 }
