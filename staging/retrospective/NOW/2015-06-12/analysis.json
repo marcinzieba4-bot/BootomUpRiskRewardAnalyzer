@@ -1,0 +1,198 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NOW",
+ "company": "ServiceNow, Inc.",
+ "as_of": "2015-06-12",
+ "price_date": "2015-06-12",
+ "price": 77.94,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); subscription revenue, deferred revenue, margin and expense signals with ServiceNow's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'ServiceNow is a leading provider of cloud-based solutions that define, structure, manage and automate services across the global enterprise.' 'We offer our services on an annual subscription fee basis' 'Our primary competitors include BMC Software, Inc., CA, Inc., Hewlett-Packard Company and International Business Machines Corporation' The FY2014 10-K names a season, not a cycle, in when customers sign: 'We have historically experienced seasonality in terms of when we enter into customer agreements for our services.'; no disruption theme in the registry covers this business on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): the FY2014 10-K names the cloud as ServiceNow's own delivery, the side that displaces on-premise software, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'ServiceNow is a leading provider of cloud-based solutions that define, structure, manage and automate services across the global enterprise.' 'We offer our services on an annual subscription fee basis' 'Our primary competitors include BMC Software, Inc., CA, Inc., Hewlett-Packard Company and International Business Machines Corporation' The FY2014 10-K names a season, not a cycle, in when customers sign: 'We have historically experienced seasonality in terms of when we enter into customer agreements for our services.'; no disruption theme in the registry covers this business on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): the FY2014 10-K names the cloud as ServiceNow's own delivery, the side that displaces on-premise software, so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.15x; +22% to EPP floor; model-vs-market gap +0.03; conservative 2yr +76%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.15,
+  "ratio_b_fmt": "0.15x",
+  "epp": 63.6,
+  "epp_gap_pct": 22.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.6,
+  "sca": -0.075,
+  "adj_composite": 1.525,
+  "market_composite": 1.5,
+  "adj_gap": 0.03,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 76.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.08,
+    "pe": 842.2,
+    "price": 67.38,
+    "desc": "Flat EPS (no EPS change in FY11 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.15,
+    "pe": 946.4,
+    "price": 141.96,
+    "desc": "EPS +36.8%/yr (Q2 guide YoY + margin + buyback); P/E at its 112-trading-day ex-FY12 ex-FY13 ex-FY14 median"
+   },
+   "BULL": {
+    "eps": 0.15,
+    "pe": 977.0,
+    "price": 146.55,
+    "desc": "EPS +36.8%/yr (no FY11 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.15,
+    "pe": 992.2,
+    "price": 148.83,
+    "desc": "EPS +36.8%/yr (no 2-yr run in FY11: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.15,
+   "epp_gap_pct": 22.5,
+   "adj_gap": 0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.06,
+   "epp_gap_pct": 22.5,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": 22.5,
+   "adj_gap": -0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.12,
+   "epp_gap_pct": 22.5,
+   "adj_gap": 0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.2,
+   "epp_gap_pct": 22.5,
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.15,
+   "epp_gap_pct": 22.5,
+   "adj_gap": 0.33,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.15,
+   "epp_gap_pct": 22.1,
+   "adj_gap": 0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.15,
+   "epp_gap_pct": 22.5,
+   "adj_gap": 0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "NOW (retrospective, 2015-06-12) ◉ BUY — Ratio B 0.15x (13.5% downside to Bear $67.38 / +88.0% upside to Bull $146.55) | Adj composite 1.53 vs market 1.50: gap +0.03 [FAIRLY VALUED] | +23% above the EPP floor $63.60 (795x FY15E $0.08) | Conservative 2-yr case: +76.4% total (+38.2%/yr) | At 974.2x FY15E the 15% hurdle price $103.08 sits at or below the BASE case; revenue +52.4% YoY in Q1 2015, forward revenues +42.12-45.12% (Q2 2015 total revenue guide $237-242M vs $166.757M a year earlier); no theme in the registry is live for a cloud software company on this date (OFFSHORE is scoped to IT services, CLOUD is scoped to on-premise IT, ECOMMERCE is scoped to physical retail).",
+ "sources": [
+  {
+   "id": "NW26",
+   "published": "2015-02-27",
+   "filed": "accepted 2015-02-27 08:27 ET, before the open",
+   "title": "ServiceNow FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371515000067/now-20141231x10k.htm",
+   "supports": "the statements of operations and selected data, the business description, competition, seasonality, the listing and the dividend policy"
+  },
+  {
+   "id": "NW25",
+   "published": "2014-02-28",
+   "filed": "accepted 2014-02-28 08:26 ET, before the open",
+   "title": "ServiceNow FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371514000044/now-20131231x10k.htm",
+   "supports": "the statements of operations and selected data, the business description, competition, seasonality, the listing and the dividend policy"
+  },
+  {
+   "id": "NW12",
+   "published": "2015-01-29",
+   "filed": "accepted 2015-01-28 16:06 ET (after the 16:00 ET close)",
+   "title": "ServiceNow Q4 2014 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000115752315000240/a51027905ex99_1.htm",
+   "supports": "the Q4 2014 statements of operations and balance sheet, the financial outlook and its reconciliation to GAAP"
+  },
+  {
+   "id": "NW13",
+   "published": "2015-04-17",
+   "filed": "accepted 2015-04-16 16:05 ET (after the 16:00 ET close)",
+   "title": "ServiceNow Q1 2015 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000115752315001170/a51080886ex99_1.htm",
+   "supports": "the Q1 2015 statements of operations and balance sheet, the financial outlook and its reconciliation to GAAP"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-06-12",
+   "title": "Yahoo Finance daily prices, ServiceNow, Inc. common stock (NYSE: NOW) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NOW/history",
+   "supports": "close $77.94 as traded on AS_OF, 52-week range, realized vol, beta, the 112-trading-day ex-FY12 ex-FY13 ex-FY14 P/E distribution from 2015-01-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}
