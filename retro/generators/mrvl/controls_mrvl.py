@@ -6,7 +6,9 @@ range, and require that no model dated before the fact's publication changes; re
 
 A print's control raises its revenue by a tenth (the rates re-derived, as the builder checks them), its text control changes the sentence on sales;
 full-year actuals raise EPS $0.10 (an excluded year comes back at $0.50); each vintage's last EPS and revenue are raised; the revision of a print
-changes a sentence; a guide's range or words are changed, and a split's ratio is halved in words. Four processes, under a minute.
+changes a sentence; a guide's range or words are changed, a split's ratio in words, a dividend's rate, and a vintage's reading of a theme and words
+on a lawsuit. Four processes: under a minute for two years, about a minute and a half for four.
+    2010-2013: --start 2009-10-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31
 """
 import argparse
 import contextlib
@@ -82,6 +84,10 @@ def bump_guide(g):
         g["words"] = "CTRL"
     elif g.get("yoy_stated"):
         g["yoy_pct"] = [x + 5 for x in g["yoy_pct"]]
+    elif g.get("seq_stated"):
+        g["seq_pct"] = [x + 5 for x in g["seq_pct"]]
+        g["level_k"] = [round(g["prev_sales_k"] * (1 + x / 100)) for x in g["seq_pct"]]
+        g["yoy_pct"] = [round((x / g["prior_sales_k"] - 1) * 100 + 0.0, 1) for x in g["level_k"]]
     else:
         g["level_k"] = [x + 50000 for x in g["level_k"]]
         g["yoy_pct"] = [round((x / g["prior_sales_k"] - 1) * 100 + 0.0, 1) for x in g["level_k"]]
@@ -94,8 +100,12 @@ KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, revenue +10%", bu
          "guide": ("guides", lambda x: f"guide for {x['quarter']} ({x['doc']})", bump_guide),
          "fy": ("prints", lambda x: f"{x['quarter']} full-year EPS +0.10", bump_fy),
          "note": ("notes", lambda x: f"note of {x['published']} ({x['topic']})", lambda x: x.update(text="CTRL")),
+         "dividend": ("dividends", lambda x: f"dividend of {x['published']}, rate +$0.01", lambda x: x.update(quarterly=round(x["quarterly"] + 0.01, 4))),
+         "reads": ("history_vintages", lambda x: f"{x['fy_label']} vintage, its reading of CLOUD", lambda x: x["theme_reads"].update(CLOUD="CTRL")),
+         "lawsuit": ("history_vintages", lambda x: f"{x['fy_label']} vintage, its words on the lawsuit", lambda x: x.update(action_text="CTRL")),
          "split": ("splits", lambda x: f"split of {x['effective']}, ratio in words", lambda x: x.update(ratio=5))}
-CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x)]
+CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x)
+      and (k != "reads" or "theme_reads" in x) and (k != "lawsuit" or "action_text" in x)]
 
 
 def control(c):
