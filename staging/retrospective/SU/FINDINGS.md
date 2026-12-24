@@ -189,3 +189,101 @@ faster than the guidance.
 3y (53 dates with one): 0 of 53 cleared, 0 beat SPY; range -6.3% to +20.8%.
 
 Scenario landing after two years: 98 dates nearest BASE, 111 nearest BULL, none nearest BEAR or XBULL.
+
+# SU 2014-2017: findings (HINDSIGHT)
+
+**Everything below is hindsight,** written after the 208 models were built, validated, firewalled, committed and pushed (retro/README.md, "SU 2014-2017"). The same limits hold: hypotheses only, never an input, no rule changed because of them.
+Tables: `python3 retro/generators/su/findings_tables.py 2014,2015,2016,2017`. Returns are in euros and SPY's in dollars. The dates overlap heavily: they are about one plateau, one fall, one recovery and one more plateau, not 208 observations.
+
+## What happened, in one paragraph
+
+The share stood at €62.89 on 2014-01-10, moved between about €55 and €75 to the summer of 2015, fell to €46.03 (2016-02-12), was back above €74 in the autumn of 2017 and ended at €70.86. The models said RICH and AVOID on every date.
+
+| RICH, AVOID | Dates | Median 2-yr return | Range | Beat SPY | Cleared 15%/yr | Call held |
+|---|---:|---:|---|---:|---:|---:|
+| to 2015-07-24 | 81 | +1.2% | -23.2% to +20.5% | 6 | 0 | 75 |
+| 2015-07-30 to 2016-07-22 | 52 | +40.7% | +13.5% to +69.5% | 38 | 43 | 8 |
+| 2016-07-29 to 2017-02-10 | 29 | +8.2% | -6.9% to +25.6% | 0 | 0 | 29 |
+| 2017-02-17 to 2017-10-13 | 35 | +14.2% | +6.9% to +25.3% | 0 | 0 | 35 |
+| from 2017-10-20 | 11 | +29.8% | +17.9% to +37.0% | 8 | 4 | 3 |
+| every date | 208 | +13.6% | -23.2% to +69.5% | 52 | 47 | 150 |
+
+## Observations (hypotheses)
+
+1. **One class on 208 dates carries no timing.** RICH held on 150 of them, 72%, because the share trailed SPY for most of the period. It was wrong on the one stretch that mattered: 44 of the 52 dates from August 2015 to July 2016.
+2. **The P/E percentile, which the class did not use there, ranked the returns.** The 19 dates below the median P/E returned a median of +45.8%, all cleared the hurdle and 17 beat SPY; the 69 between the 50th and 79th percentile +23.0%; the 120 at the 80th or above +5.4%, 11 of
+   them ahead of SPY. The information was on the page. Four years and one trough supply it, so it is a hypothesis to test elsewhere.
+3. **2009 as the bear rate blocked every other call.** A fall of 53% a year for two years puts BEAR at 12% to 20% of the price, so Ratio B never fell below 1.95 and the gap never closed. Without that year (offline run) 7 dates leave RICH, all between September 2015 and
+   July 2016, the stretch where RICH was mostly wrong. That is 7 of its 52 dates, so the worst year is only part of the reason. Hypothesis: a frozen worst-year rule wears out as the year ages. Changing it here would be tuning.
+4. **The other part is growth.** The growth factor compares the quarter's organic growth (-2% to +3%) with a median of 6.6% to 14.1% that includes acquisitions and currency, and stood near its floor throughout. For a company that has stopped buying, that comparison is unfair by construction.
+5. **The adjusted EPS changed no class, though it changed the picture.** In February 2016 the price was 14.1x €3.73, or 21x €2.46. RICH either way; the adjusted figure said "ordinary multiple", which was the better description.
+6. **The lowered objectives of July and October 2015 were again no signal to sell,** as in October 2011: the 23 dates that carry them to year-end returned +13.5% to +57.6%, 16 of them ahead of SPY.
+7. **The raised objectives of 2017 were no signal to buy at a high multiple.** From July to mid-October 2017 the share returned +9.7% to +25.1% over two years, never ahead of SPY.
+8. **No date landed nearest BEAR or XBULL:** 40 nearest BASE, 168 nearest BULL.
+
+**What to take from it for a live SU model:** when one class stands for years, read what moves inside it. Here the P/E percentile and the direction of the objectives said more than RICH did: a price below its own median multiple after a lowered objective was the time to look, and
+RICH at the 80th percentile or above meant "expect less than the index".
+
+## Tables
+
+### 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-12-24) | 51 | -8.0% | -23.2% to +20.5% | 0 | 4 | -11.1% | 47 |
+| FY13E €3.73 (2014-01-10 to 2014-02-14) | 6 | -12.8% | -23.2% to -10.1% | 0 | 0 | +0.1% | 6 |
+| FY14E €3.4 (2014-02-21 to 2014-12-24) | 45 | -2.8% | -22.4% to +20.5% | 0 | 4 | -12.8% | 41 |
+| latest print Q3 2013 (2014-01-10 to 2014-02-14) | 6 | -12.8% | -23.2% to -10.1% | 0 | 0 | +0.1% | 6 |
+| latest print Q4 2013 (2014-02-21 to 2014-04-17) | 9 | -10.7% | -14.8% to -2.8% | 0 | 0 | -8.9% | 9 |
+| latest print Q1 2014 (2014-04-25 to 2014-07-25) | 14 | -11.9% | -22.4% to -7.1% | 0 | 0 | -18.6% | 14 |
+| latest print Q2 2014 (2014-07-31 to 2014-10-24) | 13 | +3.5% | -1.3% to +20.5% | 0 | 2 | -12.8% | 11 |
+| latest print Q3 2014 (2014-10-30 to 2014-12-24) | 9 | +7.2% | -0.4% to +16.3% | 0 | 2 | -9.0% | 7 |
+
+3y (51 dates with one): 0 of 51 cleared, 1 beat SPY; range +4.3% to +44.9%.
+
+### 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-30) | 53 | +13.6% | -6.1% to +57.6% | 16 | 18 | +1.8% | 34 |
+| FY14E €3.4 (2015-01-02 to 2015-02-13) | 7 | +6.3% | +4.1% to +19.7% | 0 | 2 | -12.3% | 5 |
+| FY15E €3.37 (2015-02-20 to 2015-12-30) | 46 | +16.1% | -6.1% to +57.6% | 16 | 16 | +4.2% | 29 |
+| latest print Q3 2014 (2015-01-02 to 2015-02-13) | 7 | +6.3% | +4.1% to +19.7% | 0 | 2 | -12.3% | 5 |
+| latest print Q4 2014 (2015-02-20 to 2015-04-17) | 9 | -3.2% | -6.1% to +3.8% | 0 | 0 | -16.6% | 9 |
+| latest print Q1 2015 (2015-04-22 to 2015-07-24) | 14 | +11.5% | +3.3% to +16.7% | 0 | 0 | -2.2% | 14 |
+| latest print Q2 2015 (2015-07-30 to 2015-10-23) | 13 | +36.2% | +13.5% to +57.6% | 8 | 7 | +21.0% | 5 |
+| latest print Q3 2015 (2015-10-30 to 2015-12-30) | 10 | +39.5% | +27.8% to +46.5% | 8 | 9 | +24.2% | 1 |
+
+3y (53 dates with one): 0 of 53 cleared, 0 beat SPY; range +4.2% to +49.8%.
+
+### 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-12-30) | 52 | +33.6% | -4.4% to +69.5% | 27 | 22 | +25.3% | 25 |
+| FY15E €3.37 (2016-01-08 to 2016-02-12) | 6 | +62.3% | +49.0% to +69.5% | 6 | 6 | +42.4% | 0 |
+| FY16E €3.73 (2016-02-18 to 2016-12-30) | 46 | +29.4% | -4.4% to +47.0% | 21 | 16 | +22.3% | 25 |
+| latest print Q3 2015 (2016-01-08 to 2016-02-12) | 6 | +62.3% | +49.0% to +69.5% | 6 | 6 | +42.4% | 0 |
+| latest print Q4 2015 (2016-02-18 to 2016-04-15) | 9 | +36.3% | +29.4% to +44.5% | 8 | 4 | +30.9% | 1 |
+| latest print Q1 2016 (2016-04-22 to 2016-07-22) | 14 | +40.9% | +31.6% to +47.0% | 13 | 12 | +29.7% | 1 |
+| latest print Q2 2016 (2016-07-29 to 2016-10-21) | 13 | +18.5% | +2.5% to +25.6% | 0 | 0 | +16.5% | 13 |
+| latest print Q3 2016 (2016-10-28 to 2016-12-30) | 10 | +7.4% | -4.4% to +16.6% | 0 | 0 | +12.3% | 10 |
+
+3y (52 dates with one): 6 of 52 cleared, 16 beat SPY; range +29.7% to +62.8%.
+
+### 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +15.1% | -6.9% to +37.0% | 4 | 8 | +0.5% | 44 |
+| FY16E €3.73 (2017-01-06 to 2017-02-10) | 6 | -3.7% | -6.9% to -1.1% | 0 | 0 | +1.6% | 6 |
+| FY17E €3.77 (2017-02-17 to 2017-12-29) | 46 | +16.6% | +6.9% to +37.0% | 4 | 8 | -0.1% | 38 |
+| latest print Q3 2016 (2017-01-06 to 2017-02-10) | 6 | -3.7% | -6.9% to -1.1% | 0 | 0 | +1.6% | 6 |
+| latest print Q4 2016 (2017-02-17 to 2017-04-13) | 9 | +11.3% | +6.9% to +15.0% | 0 | 0 | +0.7% | 9 |
+| latest print Q1 2017 (2017-04-21 to 2017-07-21) | 14 | +15.1% | +8.2% to +25.3% | 0 | 0 | -2.0% | 14 |
+| latest print Q2 2017 (2017-07-28 to 2017-10-20) | 13 | +16.6% | +9.7% to +25.1% | 0 | 0 | -0.8% | 13 |
+| latest print Q3 2017 (2017-10-27 to 2017-12-29) | 10 | +30.9% | +18.3% to +37.0% | 4 | 8 | +3.2% | 2 |
+
+3y (52 dates with one): 28 of 52 cleared, 44 beat SPY; range +19.0% to +80.3%.
+
+Scenario landing after two years: 40 dates nearest BASE, 168 nearest BULL, none nearest BEAR or XBULL.
