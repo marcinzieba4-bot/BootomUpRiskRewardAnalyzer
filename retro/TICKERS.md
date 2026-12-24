@@ -5913,4 +5913,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   diesel and other items take it to 0.29 of what it is without them), so €6.78 stands through 2020. The Daimler Truck spin-off (2021-12-10, about a fifth of EPS) follows the seam: earlier closes as traded, €3.39 stands (0 classes on
   three other readings). Return on sales is that of Cars & Vans from 2020; EV on the watch list from 2021-02-19, CRYPTO out of scope. BASE swings from -29% to +49%. CHEAP 91, RICH 90 (all of 2021), FAIR 28. Keeping 2019 at €2.22
   would move 27 classes. Next: the 2021 results of February 2022, 2020 restated without trucks, the spin-off gain in the 2021 EPS (mirror test), truck unit sales end, the new name. Details: README, "MBG 2018-2021".
+  2022-2026: 259 more dates (2022-01-07 to 2026-12-18), `gen_mbg_2022.py` and `fetch_mbg_2022.py`, none refused; the last range. Mercedes-Benz Group AG and MBG from 2022-02-02. EPS from continuing operations: €10.00 (2021, the €9.2B
+  spin-off gain outside it), 13.55, 13.46, 10.19, 5.34; nine usable years on every date. The 2022 EPS comes from the results-day presentation until the fact sheet of 2023-03-13. Truck unit sales end with the Q4 2021 print: n/r, scored
+  BASE. BASE takes reported growth (no currency figure in the reports). EV on the watch list; GENAI and GLP1 out of scope. CHEAP 176, RICH 60 (to 2022-02-18, August to October 2025, from 2026-02-13), FAIR 23; last date RICH, AVOID.
+  2019 kept would move 31 classes, 2025 without its items 21, a five-year window 38, like-with-like at the spin-off 5. Details: README, "MBG 2022-2026". FINDINGS.md closes with all years; it and outcome.json are hindsight.
 <!-- MBG notes end -->

@@ -118,7 +118,7 @@ V["a five-year P/E window"] = (facts0, engine0, variant_module('if d > minus_yea
 V["BASE on reported revenue growth"] = (facts0, engine0, variant_module('        g_now = latest["lc_pct"]\n', '        g_now = latest["revenue_pct"]\n'))
 V["BASE revenue growth of 0% on every date"] = (facts0, engine0, variant_module('        g_now = latest["lc_pct"]\n', '        g_now = 0.0\n'))
 V["BASE revenue growth 5 points lower"] = (facts0, engine0, variant_module('        g_now = latest["lc_pct"]\n', '        g_now = latest["lc_pct"] - 5\n'))
-V["the EV factor pair left out"] = (facts0, engine0, variant_module('factors = [("Electrified vehicles', 'factors = [] and [("Electrified vehicles'))
+V["the EV factor pair left out"] = (facts0, engine0, variant_module('factors = [(f"Electrified vehicles', 'factors = [] and [(f"Electrified vehicles'))
 e = engine0.replace('"BASE":  FWD_MID + MARGIN_CONTRIB + BUYBACK,', '"BASE":  FWD_MID + MARGIN_CONTRIB,')
 assert e != engine0
 V["no net buyback in BASE"] = (facts0, e, B)

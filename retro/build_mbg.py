@@ -33,7 +33,12 @@ The method r2 inputs map as follows (retro/README.md, "MBG"):
   - a spin-off ('distributions') leaves the price on its first day: closes before it stay as traded, the last full year's EPS stands (the PFE and Upjohn
     seam, for a business of about a fifth of EPS), and volatility, beta and the 52-week range start on that day,
   - EV (2020-01-01) is in scope for a carmaker and read on each annual report's own words; it joins the watch list (text, a factor pair that nets to
-    zero) when a report names a loss of demand for conventional vehicles (the F and BMW reading). CRYPTO (2020-10-21) is read like CLOUD.
+    zero) when a report names a loss of demand for conventional vehicles (the F and BMW reading). CRYPTO (2020-10-21) is read like CLOUD,
+  - a new company name and symbol ('company_names') show from the day their release is public,
+  - from the Q4 2021 print the reports hold the operations that stay: truck unit sales are no longer reported, so that signal has no value, prints n/r
+    and scores BASE (the rule for a figure that a company stops publishing); the return on sales is that of Mercedes-Benz Cars again from Q1 2022,
+  - no report from 2022 on gives a figure for the currency effect, so BASE takes revenue growth as reported,
+  - GENAI (2022-11-30) and GLP1 (2023-08-08) are read like CLOUD.
 
 Output goes to staging/retrospective/MBG until the series is added to the archive (--out archive/retrospective/MBG).
 
@@ -42,12 +47,14 @@ Usage
   python3 retro/build_mbg.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_mbg.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_mbg.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_mbg.py --weekly 2022-01-01 2026-12-18
   python3 retro/build_mbg.py --gate-md                          # staging/retrospective/MBG/GATE.md
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MBG/20*/ --no-index
 """
 import argparse
 import copy
 import datetime as dt
+import functools
 import json
 import math
 import os
@@ -73,7 +80,14 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "divisions_note", "next_print", "ros_name"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "revenue_b", "revenue_growth", "revenue_quote", "preliminary", "notice"}
 THEME_SCOPES = {"CLOUD": "IT hardware, software and data centers", "ECOMMERCE": "physical retail", "STREAMING": "linear television",
-                "ENERGY_TRANSITION": "oil, gas and coal", "CRYPTO": "payment networks, banks and exchanges"}             # what each live theme beside OFFSHORE displaces
+                "ENERGY_TRANSITION": "oil, gas and coal", "CRYPTO": "payment networks, banks and exchanges",
+                "GENAI": "software seats, IT services, information and content", "GLP1": "food, drink and medical devices"}             # what each live theme beside OFFSHORE displaces
+
+
+@functools.lru_cache(maxsize=None)
+def price_file(symbol):
+    """The decoded price file, read once per run (nothing here changes it)."""
+    return retro_tool.chart(symbol)
 
 
 def money_eur(x):
@@ -119,11 +133,13 @@ def check_print(p):
     g = lambda x: round((x[0] / x[1] - 1) * 100 + 0.0, 1)
     m = lambda e, s: [r[e][i] / r[s][i] * 100 for i in (0, 1)]
     (c, c0), (e, e0) = r.get("cars_ros_printed") or m("cars_ebit_m", "cars_revenue_m"), m("ebit_m", "revenue_m")   # the release's own return on sales first
-    want = {"revenue_b": round(r["revenue_m"][0] / 1000, 3), "revenue_pct": g(r["revenue_m"]), "cars_pct": g(r["cars_units"]), "trucks_pct": g(r["trucks_units"]),
+    if r["trucks_units"][0] is None:                                   # the truck business has left the reports: no figure, no signal value
+        assert p["trucks_pct"] is None, (p["quarter"], "a truck figure without its units")
+    want = {"revenue_b": round(r["revenue_m"][0] / 1000, 3), "revenue_pct": g(r["revenue_m"]), "cars_pct": g(r["cars_units"]), "trucks_pct": g(r["trucks_units"]) if r["trucks_units"][0] is not None else None,
             "cars_ros": round(c, 2), "cars_ros_bp": round((c - c0) * 100, 1), "ebit_margin": round(e, 2), "ebit_margin_bp": round((e - e0) * 100, 1),
             "lc_pct": float(r["adjusted_growth"]) if r["adjusted_growth"] is not None else g(r["revenue_m"])}
     for k, v in want.items():
-        assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+        assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
 
 
 def check_price_basis(facts, px, as_of):
@@ -132,6 +148,9 @@ def check_price_basis(facts, px, as_of):
         if facts["sources"][x["source"]]["published"] <= as_of:
             c = [v[2] for d, v in px.items() if d[:4] == y]
             assert abs(max(c) - x["high"]) < 0.006 and abs(min(c) - x["low"]) < 0.006, (y, "the MBG.DE prices are not the traded ones", max(c), min(c))
+    for d, x in facts["price_basis"].get("period_end_close", {}).items():                       # from 2021 the fact sheets print the quarters' last closes
+        if facts["sources"][x["source"]]["published"] <= as_of:
+            assert abs(px[d][2] - x["close"]) < 0.006, (d, "the MBG.DE prices are not the traded ones", px[d][2])
 
 
 def refused(as_of, facts):
@@ -153,7 +172,7 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: refused, {refused(as_of, facts)}")
     if as_of not in raw:
         sys.exit(f"{as_of} is not a Xetra trading day")
-    chart = retro_tool.chart(SYMBOL)
+    chart = price_file(SYMBOL)
     off = chart["meta"]["gmtoffset"]
     listed = sorted(dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat()
                     for v in chart.get("events", {}).get("splits", {}).values())
@@ -170,13 +189,17 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
-    for k in ("events", "dividends", "company_names"):
+    for k in ("events", "dividends"):
         if [x for x in facts[k] if x["published"] <= as_of]:
             sys.exit(f"{as_of}: the MBG builder has no encoding for {k} yet; decide one first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]                                   # latest annual history public on AS_OF
+    names = [x for x in facts["company_names"] if x["published"] <= as_of]                      # a new name and symbol, from their release
+    if names:
+        h.update(company=names[-1]["name"], listed_symbol=names[-1]["listed_symbol"])
+    me = "Mercedes-Benz" if names else "Daimler"                       # the company in the model's own sentences
     dividend = h["dividend_annual"]
     excluded = {int(y) for y in h["excluded_years"]}
     # an excluded year is a reported one: as the latest year it leaves the EPS history, not the calendar
@@ -238,8 +261,9 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text += f". Preliminary {early[-1]['preliminary']} figures ({early[-1]['doc']}): '{early[-1]['words']}'; the full report is due"
     for g in notices:
         guide_text += f". Also: the {g['doc']}: '{g['words']}'"
+    spun_notes = {x["name"]: x for x in facts.get("distribution_notes", []) if x["published"] <= as_of}     # what a later report says of a spin-off
     for x in spun:
-        guide_text += f". {x['name']} has left the share: {x['note']}"
+        guide_text += f". {x['name']} has left the share: {spun_notes.get(x['name'], x)['note']}"
     margin_guided = False                          # no margin guide in numbers: no guided step
     fy_margin_base = h["prev_fy_ebit_margin"]
 
@@ -283,7 +307,11 @@ def build(as_of, facts, raw, spx, engine, out):
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
     key_tail = ("Daimler's own reports describe its truck markets as cyclical;\n"
                 "  the bear needs cars and trucks to turn down together.")
-    if spun:
+    trucks = latest["trucks_pct"] is not None                          # the reports still hold the truck business
+    if spun and not trucks:
+        key_tail = ("The truck business has left the Group: the bear needs\n"
+                    "  car demand and margins to turn down together.")
+    elif spun:
         key_tail = ("The truck business has left the share; the last reported quarter still\n"
                     "  holds it. The bear needs car demand and margins to turn down together.")
     theme_summary = "no disruption theme has dated evidence"
@@ -304,13 +332,13 @@ def build(as_of, facts, raw, spx, engine, out):
             why += f", but not on the watch list: {e['text']}"
             theme_summary = "EV is live and in scope, but the latest annual report names no loss of demand for combustion-engine vehicles"
         else:
-            why += f", and the {e['doc']} puts it on the watch list: {e['text']}. No dated evidence shows that the market prices it for Daimler"
+            why += f", and the {e['doc']} puts it on the watch list: {e['text']}. No dated evidence shows that the market prices it for {me}"
             watch = [{"theme": "EV", "status": "live, company-acknowledged; no market read",
-                      "reason": (f"Live: Daimler's own {e['doc']} says that traffic restrictions in cities '{e['risk_quote']}'. The stock trades at {close / eps_now:.1f}x {fy_e_s}, "
+                      "reason": (f"Live: {me}'s own {e['doc']} says that {e.get('risk_lead', 'traffic restrictions in cities')} '{e['risk_quote']}'. The stock trades at {close / eps_now:.1f}x {fy_e_s}, "
                                  f"{val}. Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing electric-vehicle substitution of "
-                                 "Daimler's combustion-engine profits specifically.")}]
-            factors = [("Electrified vehicles of its own: Daimler sells them as well", 0.2, 0.10), (f"EV shift ({e['doc']}): {e['risk_short']}", -0.2, 0.10)]
-            sig_name, trigger = "EV shift: net effect on Daimler's profit", "Demand moves to electric vehicles faster than margins adapt"
+                                 f"{me}'s combustion-engine profits specifically.")}]
+            factors = [(f"Electrified vehicles of its own: {me} sells them as well", 0.2, 0.10), (f"EV shift ({e['doc']}): {e['risk_short']}", -0.2, 0.10)]
+            sig_name, trigger = f"EV shift: net effect on {me}'s profit", "Demand moves to electric vehicles faster than margins adapt"
             theme_summary = "EV is live and company-acknowledged; no dated evidence ties the multiple to it"
         why += f"; no other disruption theme in the registry is live for a vehicle maker on this date ({scoped})"
     cat3 = f"(3) The {fy_now} outlook in words: '{ga['words']}' ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
@@ -330,7 +358,8 @@ def build(as_of, facts, raw, spx, engine, out):
     rt_ids = sorted({r["source"] for v in facts["rule_t"].values() for r in v["raw"].values()}, key=lambda s: int(s[2:]))
     ids = (rt_ids + h["history_sources"] + list(h["sources"]) + [x["source"] for x in h["excluded_years"].values()] + [p["source"] for p in prints]
            + [public[i - 1]["source"]] + [g["source"] for g in every])
-    ids += [r["source"] for r in cloud] + [i for x in spun for i in x["sources"]]
+    ids += [r["source"] for r in cloud] + [i for x in spun for i in x["sources"] + spun_notes.get(x["name"], {"sources": []})["sources"]]
+    ids += [x["source"] for x in names]
     # a source's present address (hosted_at) stays in the fact sheet: its host can carry a name of a later day
     sources = [dict(id=i, **{k: v for k, v in facts["sources"][i].items() if k != "hosted_at"}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, MBG.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
@@ -357,6 +386,17 @@ def build(as_of, facts, raw, spx, engine, out):
     business = spun[-1]["business_line"] if spun else h["business_line"]
     cars_name = latest.get("ros_name", "Cars")                          # the division whose return on sales the reports print
     engine = engine.replace("Cars return on sales", f"{cars_name} return on sales")
+    if names:
+        engine = engine.replace("with Daimler's own signals", "with the company's own signals")
+    if not trucks:                                                      # wording only: the signal keeps its place and scores BASE
+        for old, new in (('("Daimler Trucks unit sales", ', '("Truck unit sales (left the Group)", '), ('"Freight falls and fleets stop ordering"', '"No longer reported by the Group"'),
+                         ("f\"Trucks {_now(L['trucks_pct'], '%')}; ", 'f"'), ("unit sales: Cars {_now(L['cars_pct'], '%')}, \"", "unit sales: Cars {_now(L['cars_pct'], '%')}; \""),
+                         ("the bear case needs truck unit sales ({_now(L['trucks_pct'], '%')} now) and the other divisions to fall\n  with it.",
+                          "the bear case needs vans and financial services to fall\n  with it."),
+                         ("A maker of cars and trucks with", "A maker of cars and vans with")):
+            assert engine.count(old) == 1, old
+            engine = engine.replace(old, new)
+    truck_text = f" and Trucks {h['prev_fy_trucks_pct']:+.1f}%" if h["prev_fy_trucks_pct"] is not None else ""
     head = f'''#!/usr/bin/env python3
 """
 {listed} Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
@@ -432,7 +472,7 @@ SHARES_DIL_B    = {latest["shares_m"] / 1000:.4f}   # {latest["shares_basis"]}
 GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {growth_text}unit sales Mercedes-Benz Cars {h['prev_fy_cars_pct']:+.1f}% and Trucks {h['prev_fy_trucks_pct']:+.1f}% in {h['fy_label']}, {lead_name} {lead:.0f}% of {h['groups_basis'].split()[0]} revenue; {q2} {cars_name} return on sales {latest['cars_ros']:.2f}% ({latest['cars_ros_bp']:+.1f}bp)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {growth_text}unit sales Mercedes-Benz Cars {h['prev_fy_cars_pct']:+.1f}%{truck_text} in {h['fy_label']}, {lead_name} {lead:.0f}% of {h['groups_basis'].split()[0]} revenue; {q2} {cars_name} return on sales {latest['cars_ros']:.2f}% ({latest['cars_ros_bp']:+.1f}bp)")}
 BALANCE_TEXT    = {R(f"{cash_text}{fcf_text}{paid_text}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(paid_line)}

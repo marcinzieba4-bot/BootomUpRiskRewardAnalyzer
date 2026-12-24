@@ -9304,6 +9304,9 @@ try:
                                         "risk_quote": "PLANTED", "risk_short": "PLANTED"})
             f["distributions"].insert(0, {"published": later, "effective": "2018-01-02", "source": last["source"], "sources": [last["source"]], "name": "PLANTED",
                                           "note": "PLANTED", "business_line": "PLANTED"})
+        if "distribution_notes" in f:    # (MBG 2022-2026) a later report's words on the spin-off, and a later name with its symbol
+            f["distribution_notes"].append({"published": later, "source": last["source"], "sources": [last["source"]], "name": "Daimler Truck", "note": "PLANTED"})
+            f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED", "listed_symbol": "PLANTED"})
     # </MBG firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:

@@ -7,12 +7,13 @@ does (a fact that changes nothing is 'inert').
 
 Each print's Group EBIT is raised EUR 100M and its car unit sales by 10,000 (margins and growth re-derived); each vintage's last-year EPS is
 raised 0.01 and its dividend set to 9.99; each outlook's words are replaced; the 2007 revenue figure is raised EUR 5 billion.
-From 2018 also a spin-off's business line and each theme reading.
+From 2018 also a spin-off's business line and each theme reading; from 2022 a new company name and a later note on the spin-off.
 PART=k/n runs every nth control.
 """
 import argparse
 import contextlib
 import copy
+import functools
 import io
 import json
 import os
@@ -35,6 +36,8 @@ engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
 dates = [d for d in B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"]) if not B.refused(d, facts0)]
 tmp = tempfile.mkdtemp()
+for _f in ("chart", "load_taxonomy"):                                  # the same files on every build: decode them once (no builder changes them)
+    setattr(B.retro_tool, _f, functools.lru_cache(maxsize=None)(getattr(B.retro_tool, _f)))
 
 
 def build_all(f):
@@ -88,8 +91,14 @@ for i, x in enumerate(facts0["distributions"]):                        # (MBG 20
         cs.append((f"spin-off ({x['name']}), its business line replaced", x["effective"], lambda f, i=i: f["distributions"][i].update(business_line="CONTROL")))
 for i, x in enumerate(facts0["theme_readings"]):
     if inside(x) and x["published"] >= "2018-01-01":
-        t = max(x["published"], {"EV": "2020-01-01", "CRYPTO": "2020-10-21"}.get(x["theme"], ""))
+        t = max(x["published"], {"EV": "2020-01-01", "CRYPTO": "2020-10-21", "GENAI": "2022-11-30", "GLP1": "2023-08-08"}.get(x["theme"], ""))
         cs.append((f"{x['theme']} reading ({x['source']}), words replaced", t, lambda f, i=i: f["theme_readings"][i].update(text="CONTROL")))
+for i, x in enumerate(facts0["company_names"]):                        # (MBG 2022-2026) the new name, and what a later report says of the spin-off
+    if inside(x):
+        cs.append((f"new name ({x['source']}), replaced", x["published"], lambda f, i=i: f["company_names"][i].update(name="CONTROL", listed_symbol="CONTROL")))
+for i, x in enumerate(facts0.get("distribution_notes", [])):
+    if inside(x):
+        cs.append((f"spin-off note ({x['source']}), replaced", x["published"], lambda f, i=i: f["distribution_notes"][i].update(note="CONTROL")))
 PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]
 cs = cs[PART[0]::PART[1]]
 try:
