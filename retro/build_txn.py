@@ -29,6 +29,7 @@ release came after the close and is dated the next trading day.
 Usage
   python3 retro/build_txn.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_txn.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
+  python3 retro/build_txn.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_txn.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TXN/20*/ --no-index
 """

@@ -6117,7 +6117,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   CHEAP on 105 dates, FAIR 70, RICH 33 (the last 9 from 2017-11-03, at 37-42x FY2017's EPS). Largest calls: a three-year window (142 classes), BULL at BASE's rate (93), non-GAAP EPS (92), FY2009 out (50).
 <!-- QCOM notes end -->
 <!-- TXN notes start -->
-  TXN (Texas Instruments Incorporated, NYSE, Nasdaq from January 2012: TXN, CIK 97476, hundred-and-seventy-sixth ticker): 2008-2013, 314 weekly dates (2008-01-04 to 2013-12-31), none refused. `gen_txn.py`, `build_txn.py`, own rule-T thresholds.
+  TXN (Texas Instruments Incorporated, NYSE, Nasdaq from January 2012: TXN, CIK 97476, hundred-and-seventy-sixth ticker): 2008-2017, 522 weekly dates (2008-01-04 to 2017-12-29), none refused. `gen_txn.py`, `build_txn.py`, own rule-T thresholds.
   Closes as traded; the annual reports' 176 quarterly highs and lows of 1996-2008 agree within 0.05%. All splits precede the P/E window (from 2003).
   EPS is GAAP diluted from continuing operations (Sensors & Controls, sold in 2006, is out). 2001 and 2002, losses, take the years before them, so the history starts with 2003 ($0.60, $0.96, $1.30, $1.69, $1.83, $1.45).
   Quarters use the company's figures without restructuring charges where a release prints them; no full year's EPS without them is published, so 2008 stays at $1.45, the anchor through 2009.
@@ -6130,6 +6130,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   National Semiconductor (closed 2011-09-23) is text and charges. The 8-K of 2013-05-03 recasts segments without Wireless: a vintage for the segment lines, and `notes_since` keeps the notes made after the 10-K.
   Dividends $0.13, $0.17, $0.21, $0.28 as declared; the $0.30 planned in September 2013 is still a note. CLOUD does not apply. The class turns on each Q4 release, when the anchor EPS moves; every 2013 date from 01-24 is RICH.
   The next range starts with the Q4 2013 results (8-K of 2014-01-21); the FY2013 figures drop 2003 from the ten years.
+  2014-2017 (`gen_txn_2014.py`, 208 dates): RICH and AVOID on all. GAAP EPS $1.91, $2.57, $2.82, $3.48; no full year's EPS without one-off items is published. The ten years start with 2004 from 2014-01-22.
+  One revenue outlook a quarter, in the release: no 8-K narrows it any more. No orders are printed. The 2017 releases restate the year-ago quarters for ASU 2016-09 and 2017-07: compare a release's own two columns.
+  Dividends $0.30, $0.34, $0.38 (rows of the Q4 releases) and $0.50 (declared in the Q3 2016 release); the $0.62 planned in September 2017 is still a note. No theme applies (ECOMMERCE, STREAMING and ENERGY_TRANSITION read on the 10-Ks).
+  Largest call: the last four quarters' EPS with a two-year window, 13 classes; each alone 3 or 4. The class rests on BASE and BULL growth against the 15% hurdle, also at 17.7 times earnings.
+  The next range starts with the Q4 2017 results (8-K of 2018-01-23), which hold the first figures for the tax law of December 2017.
 <!-- TXN notes end -->
 <!-- PLTR notes start -->
   PLTR (Palantir Technologies Inc., CIK 0001321655, New York Stock Exchange, Nasdaq from 2024-11-26; in staging, 2024-02-07 to 2026-12-18, 150 dates): the stock lists on

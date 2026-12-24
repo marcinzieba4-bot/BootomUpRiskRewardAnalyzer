@@ -1,9 +1,9 @@
 # TXN retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the 314 TXN weekly dates from 2008-01-04 to 2013-12-31 (Texas Instruments Incorporated, NYSE, Nasdaq from January 2012: TXN). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
+Patterns seen in `outcome.json` for the 522 TXN weekly dates from 2008-01-04 to 2017-12-29 (Texas Instruments Incorporated, NYSE, Nasdaq from January 2012: TXN). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
 The dates of 2008-2009 were scored only after the point-in-time build (366a223721), its controls, sensitivities and firewall entries (ea3741c9e8) and the README section with the firewall result (1ca561a970) were committed and pushed; the outcomes were
-computed on 2026-12-24. Those of 2010-2013 were scored on the same day, after their build (a0d1ec8451), sensitivities and firewall entries (6ce93a096e) and README section with the firewall result (05e91dba0e) were pushed. Every date has its 6-month, 1-, 2- and 3-year horizons. Total returns include dividends. The 15%/yr hurdle is +32.2% over two years and +52.1% over three. "Call held" is `call_check_2y`: CHEAP should clear the hurdle
-or beat the benchmark (SPY). Medians of an even count take the upper middle value. The tables come from `python3 retro/generators/txn/findings_tables.py 2008,2009,2010,2011,2012,2013`.
+computed on 2026-12-24. Those of 2010-2013 were scored on the same day, after their build (a0d1ec8451), sensitivities and firewall entries (6ce93a096e) and README section with the firewall result (05e91dba0e) were pushed. Those of 2014-2017 followed, after their build (549b7f3497), sensitivities (b32eb2f3b4) and README section with the firewall result (b3a8a450c5) were pushed. Every date has its 6-month, 1-, 2- and 3-year horizons. Total returns include dividends. The 15%/yr hurdle is +32.2% over two years and +52.1% over three. "Call held" is `call_check_2y`: CHEAP should clear the hurdle
+or beat the benchmark (SPY). Medians of an even count take the upper middle value. The tables come from `python3 retro/generators/txn/findings_tables.py 2008,2009,2010,2011,2012,2013,2014,2015,2016,2017`.
 
 ## 2008 (52 dates)
 
@@ -145,3 +145,84 @@ or beat the benchmark (SPY). Medians of an even count take the upper middle valu
 - Entries overlap: 209 dates hold a handful of independent observations, in a rising market.
 - Hypotheses to test on other tickers and periods, not to adopt: (1) for a cyclical company the last full year's EPS misleads most right after a peak year (CHEAP) and after a year of charges (RICH); (2) the EPP gap is of use inside one anchor year, not across anchors;
   (3) a RICH call says little when the company is leaving a business that weighs on its reported EPS.
+
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-12-26) | 51 | +35.2% | +16.6% to +70.4% | 36 | 51 | +18.3% | 0 |
+| FY13E $1.51 (2014-01-10 to 2014-01-17) | 2 | +22.9% | +16.6% to +22.9% | 0 | 2 | +25.2% | 0 |
+| FY14E $1.91 (2014-01-23 to 2014-12-26) | 49 | +35.2% | +20.1% to +70.4% | 36 | 49 | +18.3% | 0 |
+| latest print Q3 FY13 (2014-01-10 to 2014-01-17) | 2 | +22.9% | +16.6% to +22.9% | 0 | 2 | +25.2% | 0 |
+| latest print Q4 FY13 (2014-01-23 to 2014-04-17) | 13 | +27.0% | +20.1% to +34.6% | 2 | 13 | +18.7% | 0 |
+| latest print Q1 FY14 (2014-04-25 to 2014-07-18) | 13 | +33.2% | +29.5% to +39.3% | 11 | 13 | +13.5% | 0 |
+| latest print Q2 FY14 (2014-07-23 to 2014-10-17) | 13 | +51.8% | +41.7% to +70.4% | 13 | 13 | +20.3% | 0 |
+| latest print Q3 FY14 (2014-10-22 to 2014-12-26) | 10 | +41.6% | +32.3% to +56.3% | 10 | 10 | +17.1% | 0 |
+
+- **RICH failed on all 51 dates.** Every entry beat SPY and 36 cleared the hurdle; over three years all 51 did both. The 15 that missed it were bought from January to June at 22 to 29 times $1.51 or $1.91, and still returned +17% to +32%.
+- The year is the one where a lower price did not help: price, P/E and EPP gap rank the return at +0.20 to +0.40. The later the entry, the more of 2016's rise fell inside its two years.
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-31) | 53 | +59.2% | +35.8% to +97.4% | 53 | 53 | +39.4% | 0 |
+| FY14E $1.91 (2015-01-02 to 2015-01-23) | 4 | +44.4% | +42.1% to +46.4% | 4 | 4 | +18.5% | 0 |
+| FY15E $2.57 (2015-01-28 to 2015-12-31) | 49 | +68.5% | +35.8% to +97.4% | 49 | 49 | +39.9% | 0 |
+| latest print Q3 FY14 (2015-01-02 to 2015-01-23) | 4 | +44.4% | +42.1% to +46.4% | 4 | 4 | +18.5% | 0 |
+| latest print Q4 FY14 (2015-01-28 to 2015-04-17) | 12 | +44.4% | +35.8% to +50.6% | 12 | 12 | +20.2% | 0 |
+| latest print Q1 FY15 (2015-04-24 to 2015-07-17) | 13 | +54.4% | +49.4% to +72.2% | 13 | 13 | +35.1% | 0 |
+| latest print Q2 FY15 (2015-07-24 to 2015-10-16) | 13 | +81.5% | +68.5% to +93.0% | 13 | 13 | +59.1% | 0 |
+| latest print Q3 FY15 (2015-10-23 to 2015-12-31) | 11 | +77.9% | +69.1% to +97.4% | 11 | 11 | +42.1% | 0 |
+
+- **RICH failed on all 53 dates,** each clearing the hurdle by itself. The best eight (+86% to +97%) are from 2015-09-18 to 12-31, at $47-57 and 18-22 times earnings.
+- **BASE growth pointed the wrong way** (-0.88 within the year): the outlooks of July and October 2015, with revenue down 6% and 2% at their middle, came before the best returns.
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-12-30) | 52 | +82.1% | +27.9% to +144.9% | 51 | 52 | +57.3% | 0 |
+| FY15E $2.57 (2016-01-08 to 2016-01-22) | 3 | +142.5% | +125.2% to +144.9% | 3 | 3 | +71.8% | 0 |
+| FY16E $2.82 (2016-01-29 to 2016-12-30) | 49 | +78.7% | +27.9% to +119.2% | 48 | 49 | +57.0% | 0 |
+| latest print Q3 FY15 (2016-01-08 to 2016-01-22) | 3 | +142.5% | +125.2% to +144.9% | 3 | 3 | +71.8% | 0 |
+| latest print Q4 FY15 (2016-01-29 to 2016-04-22) | 13 | +104.4% | +77.2% to +119.2% | 13 | 13 | +61.3% | 0 |
+| latest print Q1 FY16 (2016-04-29 to 2016-07-22) | 13 | +90.4% | +82.1% to +98.7% | 13 | 13 | +59.1% | 0 |
+| latest print Q2 FY16 (2016-07-27 to 2016-10-21) | 13 | +63.9% | +46.8% to +69.4% | 13 | 13 | +50.4% | 0 |
+| latest print Q3 FY16 (2016-10-28 to 2016-12-30) | 10 | +35.8% | +27.9% to +47.9% | 9 | 10 | +48.2% | 0 |
+
+- **RICH failed on all 52 dates;** 51 cleared the hurdle. From January 2016 at $50 the stock returned +145% in two years, the best entry of the range, on a date with BASE at about -2% before the buyback.
+- Within the year the entry price ranks the return at -0.94 and the EPP gap at -0.93, the clearest ordering of the range.
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +44.9% | +23.7% to +64.2% | 41 | 52 | +30.9% | 0 |
+| FY16E $2.82 (2017-01-06 to 2017-01-20) | 3 | +37.8% | +31.7% to +39.4% | 2 | 3 | +40.9% | 0 |
+| FY17E $3.48 (2017-01-26 to 2017-12-29) | 49 | +45.4% | +23.7% to +64.2% | 39 | 49 | +30.6% | 0 |
+| latest print Q3 FY16 (2017-01-06 to 2017-01-20) | 3 | +37.8% | +31.7% to +39.4% | 2 | 3 | +40.9% | 0 |
+| latest print Q4 FY16 (2017-01-26 to 2017-04-21) | 13 | +43.6% | +36.8% to +56.4% | 13 | 13 | +32.5% | 0 |
+| latest print Q1 FY17 (2017-04-27 to 2017-07-21) | 13 | +47.8% | +34.3% to +56.1% | 13 | 13 | +31.8% | 0 |
+| latest print Q2 FY17 (2017-07-27 to 2017-10-20) | 13 | +56.0% | +41.9% to +64.2% | 13 | 13 | +30.1% | 0 |
+| latest print Q3 FY17 (2017-10-26 to 2017-12-29) | 10 | +29.7% | +23.7% to +31.1% | 0 | 10 | +15.0% | 0 |
+
+- **RICH failed on all 52 dates by the check, but less plainly at the end:** the 10 entries from 2017-10-26 on, at 28 to 30 times $3.48, returned +24% to +31% and none cleared the hurdle. They beat SPY by 0 to 9 points.
+- The last four quarters' EPS already stood at $4.28 then, so the multiple on current earnings was 22-24, not 28-30.
+
+## Across 2014-2017
+
+| Class | Dates | Median 2-yr total return | Cleared the hurdle | Beat SPY | Call held | Median 3-yr |
+|---|---|---|---|---|---|---|
+| RICH (every date) | 208 | +49.8% | 181 | 208 | 0 | +85.9% |
+
+- **One class on every date carries no information, and it was wrong on every date.** All 208 entries beat SPY over two years, and over three.
+- **Why:** the rules allow no growth beyond the next quarter's revenue, the buyback and the ten-year record of EPS. TI's gross margin rose from 54% to 65% and its operating margin from 23% to 43% while revenue grew by a tenth from 2013 to 2016. The margin signals saw part of it, but they weigh on the composite and not
+  on a scenario's EPS. The price two years on landed nearest XBULL on 132 dates and BULL on 76, never BASE or BEAR.
+- **The multiple rose too:** the ten-year median stayed at 18-19 times earnings while the stock went from 22 to 30. Neither half alone explains the returns.
+- **The order inside RICH was better than the label:** over the four years the P/E ranks the return at -0.68 and the EPP gap at -0.59. Below 21 times earnings (40 dates) the median was +86%, from 21 to 25 (112 dates) +51%, at 25 or more (56 dates) +41%. The 26 dates nearest to FAIR (2015-08-21 to 2016-02-12) had a median of +87% and none under +69%.
+- **BASE growth ranks it at -0.67:** the weakest outlooks came with the lowest prices.
+- **No tested alternative would have caught it.** The largest change, the last four quarters' EPS with a two-year window, turns 13 dates to FAIR and none to CHEAP.
+- Entries overlap, in a rising market: 208 dates hold a handful of independent observations.
+- Hypotheses to test on other tickers and periods, not to adopt: (1) when gross and operating margins rise for several quarters while revenue stands still, scenarios built on revenue growth understate EPS; (2) a class that never changes over years should be read by the order of its P/E or EPP gap;
+  (3) for a cyclical company a weak outlook at a middling multiple is a better entry than a strong one at a high multiple.
