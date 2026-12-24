@@ -17,6 +17,8 @@ TICKER
 - Precedents for method encodings: NKE first for the signals (futures orders, currency-neutral growth, gross margin, inventories), BMW and BAS (Xetra, euros, report dates, a gate for missing documents), OR (constant-currency growth of a consumer company), RHO (reprints). Never NKE's facts. The root's ads_signal_model.py is a 2026 analysis and never an input. For set-ups: HAL, ENI and TGT (recent new tickers: fact sheet, generator, builder, engine template, firewall entries, controls). Their facts are not ADS's.
 - These notes come from a session that knows later years: treat them as pointers to check in the filings, never as a source for a model or a fact.
 - Look for guided figures in the filings themselves; a conference call that is not filed or published is not a source.
+- A guide of consolidated net income in currency sets current-FY EPS over the release's diluted shares (the KMI, OKE, TRGP, VMC and IBE rule; minorities not stated in the guide are not deducted, the VST rule). Guides in another form (EBIT, sales growth, cash flow) are text.
+- Prove early that Yahoo's series is the priced share for the whole window: compare closes with prices printed in the annual reports for each stretch, not only for the range. If that fails, or if the rules or missing documents would refuse more than about 30 of the 105 dates, message me with the evidence before you settle for it, and go on by the rules meanwhile.
 - Never use another ticker's facts, outcomes or findings (CLAUDE.md, "Tickers are separate").
 - Use figures as published and the existing rules for distorted or loss years, one-offs and discontinued operations. If the rules leave too few usable years for a date, refuse it and say so.
 - Range: weekly dates from 2008-01-04 to 2009-12-31 on Xetra trading days. Later ranges (2010-2013, 2014-2017, 2018-2021, 2022-2026) come in later sessions, so leave the fact sheet and generator ready to extend.
@@ -43,6 +45,7 @@ ALSO
 - In the loop where a Q4 release extends the annual history, a year older than the vintage's ten years must stay out: test `a["fy"] > max(reported(h))`, not only "not in the history".
 - Only days to the last complete week are built, and validation outputs that change only in the "generated" day stamp are not committed.
 - Outcomes use completed closes only: a price cache written while the market is open holds an unfinished bar of that day. Drop it from the cache before scoring dates whose windows are still open.
+- Before the last commit, list the date folders that do not hold exactly the four files of the others, and explain or remove your own stray ones. Never run two firewall cutoffs in one checkout at the same time: they pollute the price cache.
 
 FINISHING
 - No one is watching live. Where a judgement call is needed, follow CLAUDE.md and the README, decide, and disclose it in the README section with the number of classes it moves. Stop only if the owner truly has to decide, and say why.

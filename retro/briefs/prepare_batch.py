@@ -85,7 +85,21 @@ T = {
    "- Unit sales, revenue, EBIT and return on sales by division are published every quarter; the outlook gives EBIT in words or figures. Dividends are paid once a year.", ROBOTS, EUR,
    "- Precedents for method encodings: BMW first (Xetra, a carmaker, report dates), then F (vehicles, a finance arm, loss years), BAS and SNW (euros, 20-F and 6-K dating). The root's mbg_signal_model.py is a 2026 analysis and never an input."]),
 }
+# For the prompts of the later sessions only: things to look for in the filings of those years. Never a source.
+LATER_POINTERS = {
+ "BA": {"2010-2013": "787 and 747-8 charges; a core EPS beside GAAP EPS from about 2013", "2014-2017": "the US tax law of December 2017 (FY2017)", "2018-2021": "new revenue accounting (recast years); loss years from FY2019; the dividend's end in March 2020", "2022-2026": "loss years; the share sale of October 2024; Spirit AeroSystems; a gain on the sale of digital businesses"},
+ "ETN": {"2010-2013": "the 2:1 split of 2011-03-01; Cooper Industries (announced May 2012, closed 2012-11-30) and the new registrant CIK 0001551182", "2014-2017": "the 2017 gain on a joint venture; the US tax law of December 2017", "2018-2021": "the sales of the lighting and hydraulics businesses with their gains; adjusted EPS that leaves out intangible amortization (test the basis)", "2022-2026": "any planned separation of the vehicle businesses; data-centre purchases"},
+ "RTX": {"2010-2013": "Goodrich (2012) and the businesses sold to pay for it", "2014-2017": "the sale of Sikorsky (November 2015, discontinued operations); the US tax law of December 2017", "2018-2021": "Rockwell Collins (November 2018); the Carrier and Otis distributions, the merger with Raytheon Company, the new name and symbol (3 April 2020); recast years; the FY2020 loss", "2022-2026": "the name RTX Corporation (2023); the engine powder-metal charge (2023)"},
+ "SIE": {"2010-2013": "the Osram spin-off (July 2013, not in Yahoo's factors); recast years for discontinued operations", "2014-2017": "the end of SEC reporting (find the permitted sources first); gains on businesses sold in FY2015", "2018-2021": "the Healthineers listing (March 2018); the Siemens Energy spin-off (28 September 2020, not in Yahoo's factors)", "2022-2026": "impairments on the Siemens Energy stake; Innomotics; Altair"},
+ "SU": {"2010-2013": "the 2:1 split of 2011-09-02; Areva's distribution business; Invensys (announced July 2013)", "2014-2017": "Invensys (closed January 2014); businesses sold", "2018-2021": "AVEVA; the purchases of 2020", "2022-2026": "the exit from Russia (2022); the AVEVA minorities"},
+ "AIR": {"2010-2013": "the change of governance and the buyback of 2013", "2014-2017": "the names Airbus Group (January 2014) and Airbus SE (2017) and the symbol; gains on the Dassault stake; A400M charges", "2018-2021": "new revenue accounting (recast FY2017); the FY2019 and FY2020 losses", "2022-2026": "space charges (2023-2024)"},
+ "RHM": {"2010-2013": "disposals of 2013; restructuring", "2014-2017": "none known", "2018-2021": "the FY2020 loss; the piston business as discontinued operations", "2022-2026": "Expal (2023); convertible bonds; the civil business as discontinued operations (recast years)"},
+ "ORLY": {"2010-2013": "the holding-company change of December 2010; the settlement of CSK's old investigation", "2014-2017": "the US tax law of December 2017", "2018-2021": "none known", "2022-2026": "the 15:1 split of 2025-06-10"},
+ "ADS": {"2010-2013": "goodwill impairments (FY2012); irregularities at an Indian unit (recast years)", "2014-2017": "Rockport, TaylorMade and CCM as discontinued operations", "2018-2021": "Reebok as discontinued operations (2021, recast years)", "2022-2026": "the end of the Yeezy partnership; the FY2023 loss"},
+ "MBG": {"2010-2013": "the end of SEC reporting in 2010; gains on the EADS stake (2012-2013)", "2014-2017": "gains on stakes sold in 2014", "2018-2021": "diesel charges; the Daimler Truck spin-off (10 December 2021, not in Yahoo's factors)", "2022-2026": "the name Mercedes-Benz Group AG (February 2022) and the symbol"},
+}
 KEYS = list(T)
+assert set(LATER_POINTERS) == set(T)
 
 def briefs():
     others = len(T) - 1
@@ -106,6 +120,8 @@ TICKER
 """ + "\n".join(d["notes"]).rstrip(".") + f""". For set-ups: HAL, ENI and TGT (recent new tickers: fact sheet, generator, builder, engine template, firewall entries, controls). Their facts are not {k}'s.
 - These notes come from a session that knows later years: treat them as pointers to check in the filings, never as a source for a model or a fact.
 - Look for guided figures in the filings themselves; a conference call that is not filed or published is not a source.
+- A guide of consolidated net income in currency sets current-FY EPS over the release's diluted shares (the KMI, OKE, TRGP, VMC and IBE rule; minorities not stated in the guide are not deducted, the VST rule). Guides in another form (EBIT, sales growth, cash flow) are text.
+- Prove early that Yahoo's series is the priced share for the whole window: compare closes with prices printed in the annual reports for each stretch, not only for the range. If that fails, or if the rules or missing documents would refuse more than about 30 of the 105 dates, message me with the evidence before you settle for it, and go on by the rules meanwhile.
 - Never use another ticker's facts, outcomes or findings (CLAUDE.md, "Tickers are separate").
 - Use figures as published and the existing rules for distorted or loss years, one-offs and discontinued operations. If the rules leave too few usable years for a date, refuse it and say so.
 - Range: weekly dates from 2008-01-04 to 2009-12-31{d['days']}. Later ranges ({LATER}) come in later sessions, so leave the fact sheet and generator ready to extend.
@@ -132,6 +148,7 @@ ALSO
 - In the loop where a Q4 release extends the annual history, a year older than the vintage's ten years must stay out: test `a["fy"] > max(reported(h))`, not only "not in the history".
 - Only days to the last complete week are built, and validation outputs that change only in the "generated" day stamp are not committed.
 - Outcomes use completed closes only: a price cache written while the market is open holds an unfinished bar of that day. Drop it from the cache before scoring dates whose windows are still open.
+- Before the last commit, list the date folders that do not hold exactly the four files of the others, and explain or remove your own stray ones. Never run two firewall cutoffs in one checkout at the same time: they pollute the price cache.
 
 FINISHING
 - No one is watching live. Where a judgement call is needed, follow CLAUDE.md and the README, decide, and disclose it in the README section with the number of classes it moves. Stop only if the owner truly has to decide, and say why.

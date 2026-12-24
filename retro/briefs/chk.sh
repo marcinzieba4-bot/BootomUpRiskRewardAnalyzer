@@ -1,7 +1,7 @@
 #!/bin/bash
 # chk.sh T RANGE BASE_REF [BRANCH]: check one range branch in its own sparse worktree. Nothing is merged or pushed.
 T=$1; RG=$2; BASE=$3; lo=${T,,}; BR=${4:-claude/$lo-retro-$RG}; S=${SCRATCH:?set SCRATCH to a scratch directory}; export SCRATCH
-R=/home/user/BootomUpRiskRewardAnalyzer; W=$S/wt/$T; A=staging/retrospective; L=$S/chk_$T-$RG.log; exec > >(tee $L) 2>&1
+R=/home/user/BootomUpRiskRewardAnalyzer; W=$S/wt/$T; A=staging/retrospective; L=$S/chk_$T-$RG.log; exec > $L 2>&1
 cd $R; for i in 1 2 3; do git fetch -q origin "+refs/heads/$BR:refs/remotes/origin/$BR" && break; sleep 4; done
 echo "== $T $RG $(git log -1 --format='%h %s' origin/$BR)"
 git log -1 --format=%B origin/$BR | grep -q "DONE" || echo "!! last commit has no DONE"
@@ -40,11 +40,15 @@ rm -rf $W; git worktree prune; mkdir -p $S/wt; git worktree add -q --no-checkout
 git ls-files $A/index.json >/dev/null; mkdir -p retro/.cache; cp $S/cache/* retro/.cache/ 2>/dev/null
 ND=$(git diff --name-only --diff-filter=A $MB origin/$BR -- "$A/$T/20*/model.py" | xargs -r -n1 dirname | sort); AD=$(ls -d $A/$T/20*/ | xargs -n1 basename)
 echo "-- dates: new $(echo "$ND" | grep -c .), all $(echo "$AD" | wc -l), $(echo "$ND" | head -1 | xargs -r basename) to $(echo "$ND" | tail -1 | xargs -r basename)"
-echo "earlier models changed: $(git diff --name-only --diff-filter=MD $MB origin/$BR -- "$A/$T/20*/" | grep -vc x^)"
+git ls-tree -r --name-only origin/$BR -- $A/$T | awk -F/ '$4~/^20/{n[$4]++; if($5=="model.py")m[$4]=1} END{for(k in n){t++; if(n[k]!=4||!m[k]) {b++; print "!! folder " k " holds " n[k] " files"}} print "date folders: " t ", not with four files: " b+0}'
+echo "earlier files changed: $(git diff --name-only --diff-filter=MD $MB origin/$BR -- "$A/$T" | grep -cE '/20[0-9-]+/')"
 [ -n "$(git diff --name-only --diff-filter=MD $MB origin/$BR -- "$A/$T/20*/")" ] && git diff --name-only --diff-filter=MD $MB origin/$BR -- "$A/$T/20*/" | sed 's/.*\///' | sort | uniq -c
+if [ -z "$ND" ]; then echo "== no new dates (gate only): run --weekly, --gate-md (git status must stay empty), controls, firewall and forward_refs by hand"
+  ls $A/$T | tr '\n' ' '; echo; echo "== end $T $RG"; exit 0; fi
 F=$(echo "$ND" | head -1); python3 retro/retro_tool.py --archive $A run $F --no-index > $S/r0 2>&1 || tail -5 $S/r0
 echo "-- rebuild (all dates) and point-in-time run (new dates)"
 rm -rf $W/.rb; mkdir $W/.rb; echo "$AD" | split -n l/3 - $W/.rb/d_; echo "$ND" | sed 1d | split -n l/3 - $W/.rb/n_
+python3 retro/build_$lo.py $(echo "$AD" | head -1) --out $W/.rb/warm > $W/.rb/warm.log 2>&1 || echo "!! first build failed"   # fills the price cache once, before the parallel parts
 for p in $W/.rb/d_*; do ( python3 retro/build_$lo.py $(cat $p) --out $W/.rb/out > $p.log 2>&1 || { echo "!! build failed $p"; tail -3 $p.log; } ) & done; wait
 bad=0; for d in $AD; do cmp -s $A/$T/$d/model.py $W/.rb/out/$d/model.py || { bad=$((bad+1)); [ $bad -le 5 ] && echo "!! differs $d"; }; done; echo "rebuild: $(echo "$AD" | wc -l) dates, $bad differ"
 for p in $W/.rb/n_*; do ( [ -s $p ] && { python3 retro/retro_tool.py --archive $A run $(cat $p) --no-index > $p.log 2>&1 || { echo "!! run failed $p"; tail -4 $p.log; }; } ) & done; wait
@@ -54,7 +58,7 @@ S0=$(echo "$ND" | head -1 | xargs -r basename)
 echo "-- leak_scan"; ( python3 retro/tools/leak_scan.py $T --from $S0 --show 60 2>&1 | cut -c1-260 | tail -40 ) 
 echo "-- forward_refs"; ( python3 retro/tools/forward_refs.py $T --from $S0 2>&1 | cut -c1-260 | tail -15 )
 echo "-- outcomes with a bar of today or later, classes, tiers"
-grep -lE "\"date\": \"(2026-12-2[3-9]|2026-12-3|2027)" $A/$T/20*/outcome.json 2>/dev/null | wc -l
+grep -lE "\"date\": \"(2026-12-2[4-9]|2026-12-3|2027)" $A/$T/20*/outcome.json 2>/dev/null | wc -l
 python3 -I - $A/$T $S0 <<'PY'
 import glob, json, os, sys, collections
 c, t, n = collections.Counter(), collections.Counter(), 0; miss = 0

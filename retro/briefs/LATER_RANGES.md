@@ -65,3 +65,13 @@ before scoring dates whose windows are still open. A spin-off or special distrib
 matter in shared code (retro_tool.py): send the coordinator the date, the amount and the filing instead of changing it.
 
 LOOK-AHEAD. The briefs and hand-over notes come from sessions that know later years: they point to filings to check and are never a source.
+
+SEAM. A rebuild across the seam between two ranges can leave a stray model.py in a date folder: before the last commit, list T's date folders that
+do not hold exactly the four files of the others, and explain or remove your own stray ones. Never run two firewall cutoffs in one checkout at once.
+
+ERRORS IN AN EARLIER RANGE. If a filing shows that an earlier range of T holds a wrong fact, correct it in your own branch as one separate commit
+(facts, the models it touches, their outcomes), state how many dates, classes and tiers moved, and tell the coordinator. Nothing else earlier changes.
+
+SOURCES OUTSIDE THE SEC. Read a host's robots.txt before you use it, take nothing from a site that closes itself to robots or reserves its content
+against AI training, nothing behind a human check, and query no register interface whose terms bar it. If no permitted source holds a document, refuse
+the dates that need it (gate, GATE.md) and say which document would reopen them.
