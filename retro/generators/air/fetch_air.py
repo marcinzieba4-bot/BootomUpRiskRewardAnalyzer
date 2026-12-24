@@ -148,6 +148,64 @@ CNMV_2014 = {
     "259558": ("2017-12-15 08:58", "https://www.cnmv.es/webservices/verdocumento/ver?e=DAWcnB0qfvOlfMJrrk6hCLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
 }
 CNMV.update(CNMV_2014)
+# from February 2020 the register keeps two lists, each with its own numbers: IP (inside information) and OIR (other relevant information)
+CNMV_2018 = {      # 2018-2021, for gen_air_2018.py
+    "261175": ("2018-02-01 09:02", "https://www.cnmv.es/webservices/verdocumento/ver?e=CBU6Bb2y6bIMl2iK%2bKdxQLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "261404": ("2018-02-07 18:24", "https://www.cnmv.es/webservices/verdocumento/ver?e=2kXpO%2fLJAL1YQAzfz2RBH7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "261502": ("2018-02-12 08:55", "https://www.cnmv.es/webservices/verdocumento/ver?e=eWntgAVQsYwGnXULJUtQhrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "261593": ("2018-02-15 08:40", "https://www.cnmv.es/webservices/verdocumento/ver?e=3PGJXF94JyJOOmJxoiXyorojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "262239": ("2018-02-28 08:45", "https://www.cnmv.es/webservices/verdocumento/ver?e=i7%2bRL7hDRQMffH%2f%2favrMwrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "262552": ("2018-03-05 16:35", "https://www.cnmv.es/webservices/verdocumento/ver?e=Y2VPBbigz3FkWZ6zMGeRGrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "263127": ("2018-03-20 20:30", "https://www.cnmv.es/webservices/verdocumento/ver?e=YzdUsytWNbTyHKLDDII7sbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "263845": ("2018-04-09 09:37", "https://www.cnmv.es/webservices/verdocumento/ver?e=ffkBci8EzOAZj0Zn72d3Ybojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "263988": ("2018-04-12 08:50", "https://www.cnmv.es/webservices/verdocumento/ver?e=0hPCEbTutrppgksdARcz5rojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "264797": ("2018-04-27 08:37", "https://www.cnmv.es/webservices/verdocumento/ver?e=Ctg17zy7rPxXKVjsPIqzq7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "268373": ("2018-07-26 08:43", "https://www.cnmv.es/webservices/verdocumento/ver?e=MaD20Yuw6AVvrIYhW08MVrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "270325": ("2018-10-08 19:44", "https://www.cnmv.es/webservices/verdocumento/ver?e=d5kEAq9IRo7OCFOvJn3VTLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "271078": ("2018-10-31 08:40", "https://www.cnmv.es/webservices/verdocumento/ver?e=AMQ7GuiW4Mla6kEBEOvIDLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "271741": ("2018-11-21 09:15", "https://www.cnmv.es/webservices/verdocumento/ver?e=P2ePF9RLst4vF%2bOwghU2s7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "271742": ("2018-11-21 09:18", "https://www.cnmv.es/webservices/verdocumento/ver?e=nijsVG%2f5RNP3CMmV%2fkJ5Drojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "274445": ("2019-02-04 11:16", "https://www.cnmv.es/webservices/verdocumento/ver?e=dJawq2C8HqypLfqTgwJAV7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "274712": ("2019-02-14 08:42", "https://www.cnmv.es/webservices/verdocumento/ver?e=ipni5HEqlBMYQDjDHwvFVrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "274714": ("2019-02-14 08:46", "https://www.cnmv.es/webservices/verdocumento/ver?e=qXBvien6BcfHdA59g5HDw7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "275218": ("2019-02-27 08:58", "https://www.cnmv.es/webservices/verdocumento/ver?e=GWmgzCY%2boBmyqr0OWypGv7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "275718": ("2019-03-05 17:18", "https://www.cnmv.es/webservices/verdocumento/ver?e=fcjsVxdKVXlHDhZO3fqd9Lojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "276998": ("2019-04-11 08:45", "https://www.cnmv.es/webservices/verdocumento/ver?e=wsnVKO7iN95UuGQdZmqJP7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "277032": ("2019-04-11 14:35", "https://www.cnmv.es/webservices/verdocumento/ver?e=LPg7%2fxwcW95wqPMVAF6MPbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "277606": ("2019-04-30 08:37", "https://www.cnmv.es/webservices/verdocumento/ver?e=1f6MVxbDHE2qKkAA7V8%2f2bojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "280962": ("2019-07-31 08:38", "https://www.cnmv.es/webservices/verdocumento/ver?e=8dnb8LeT2lDS%2bfbWhUrOPbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "283029": ("2019-10-30 08:42", "https://www.cnmv.es/webservices/verdocumento/ver?e=Z6Gk8kSsQ%2fsNDefPRqMCJ7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "284028": ("2019-11-29 08:44", "https://www.cnmv.es/webservices/verdocumento/ver?e=T%2bmHz%2fWfGqUE1efjj1L9p7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "286238": ("2020-01-28 09:12", "https://www.cnmv.es/webservices/verdocumento/ver?e=yvby%2bQfv%2fNp0Vpah03YGGrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "286287": ("2020-01-29 09:04", "https://www.cnmv.es/webservices/verdocumento/ver?e=GnANcD8lGfgP%2fPXwIwuwQ7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "286407": ("2020-02-03 08:48", "https://www.cnmv.es/webservices/verdocumento/ver?e=dO3hwzLJ4cVp9nm5l%2bxItLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "286556": ("2020-02-06 09:21", "https://www.cnmv.es/webservices/verdocumento/ver?e=yO8icGbbDUOZd9Bd2hLb%2b7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "IP8": ("2020-02-13 08:50", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b4daa23b4-387a-4e32-a5eb-dcd29d9f62a4%7d"),
+    "IP9": ("2020-02-13 09:05", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b83d3fb20-a6d8-49c7-8045-d5b7c5a88303%7d"),
+    "OIR764": ("2020-03-05 08:52", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7be891fe17-b70b-4675-b4a2-e878fe2ecb1d%7d"),
+    "OIR778": ("2020-03-05 15:51", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b737fa9d4-1f84-461e-b1ef-beae2803a728%7d"),
+    "IP107": ("2020-03-23 08:44", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b05b92071-b568-4944-a4e5-364d0e87e69d%7d"),
+    "OIR1115": ("2020-03-23 12:19", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b17dac2d5-bd75-45af-8433-76e5e522843f%7d"),
+    "IP161": ("2020-04-09 08:40", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bdcf4dcde-f9a6-45ef-8325-303261bda3bf%7d"),
+    "OIR1589": ("2020-04-16 18:57", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bc01ce971-b958-4233-8f6c-15834b748b7d%7d"),
+    "OIR1823": ("2020-04-29 08:19", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b1269517e-52aa-49c4-90ae-0fa237134a4b%7d"),
+    "IP313": ("2020-07-01 08:38", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bf028877d-f2e5-4a59-bc5f-fd9eb4959ee4%7d"),
+    "OIR3585": ("2020-07-24 09:05", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b01615123-2c41-401c-90e4-426b1118cb90%7d"),
+    "OIR3773": ("2020-07-30 08:42", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b79b970c3-d402-4f1f-bd4a-300150d9c52a%7d"),
+    "OIR3777": ("2020-07-30 10:40", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bb8d5d124-95f3-4939-896b-462c54b82fdd%7d"),
+    "OIR5347": ("2020-10-29 08:41", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b908a8bfd-6bc1-4483-bdc9-8f9dfa2e2e37%7d"),
+    "IP683": ("2021-01-21 20:38", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7ba508c503-841f-4964-ac60-452ca45265c7%7d"),
+    "OIR6934": ("2021-02-03 09:04", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b72048c7e-336c-4033-8737-4649c28f3b99%7d"),
+    "IP727": ("2021-02-18 08:32", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7be9efbefd-005b-4596-9eb9-1a7fc01e72b8%7d"),
+    "OIR7881": ("2021-03-10 13:29", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b6d5e6d89-7a3c-4d7c-ba9e-861527d7dbd1%7d"),
+    "OIR8553": ("2021-04-13 10:03", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b60791931-b4ab-4062-8e59-b8aeecfdf535%7d"),
+    "OIR8652": ("2021-04-14 19:32", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b24bca48e-4323-453f-87ec-7900b6a4183e%7d"),
+    "OIR8993": ("2021-04-29 10:55", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b19338617-c741-4785-bfc3-3f4c80df68a0%7d"),
+    "OIR9670": ("2021-05-27 14:32", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7bfa422039-5724-4340-a749-593d629dfbc5%7d"),
+    "OIR10979": ("2021-07-29 09:18", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b420dfd5e-dd9a-41e1-94e8-54f5ba14305e%7d"),
+    "OIR12417": ("2021-10-28 10:41", "https://www.cnmv.es/webservices/verdocumento/ver?t=%7b72ca4247-319b-4f8d-99c7-1df9fb32608a%7d"),
+}
+CNMV.update(CNMV_2018)
 URLS = {**{f"R{n}": u for n, (_, u) in CNMV.items()}, **{f"A{n}": u for n, (_, u) in AUDITA.items()}}
 
 
@@ -166,6 +224,11 @@ def main(d):
                 fh.write(b)
         subprocess.run(["pdftotext", "-layout", pdf, os.path.join(d, name + ".txt")], check=True, stderr=subprocess.DEVNULL)
         subprocess.run(["pdftotext", pdf, os.path.join(d, name + ".raw.txt")], check=True, stderr=subprocess.DEVNULL)
+        with open(os.path.join(d, name + ".txt"), encoding="utf-8") as fh:
+            t = fh.read()
+        if "\u200b" in t:                                  # zero-width spaces of the releases of 2020 and 2021
+            with open(os.path.join(d, name + ".txt"), "w", encoding="utf-8") as fh:
+                fh.write(t.replace("\u200b", ""))
     print(len(URLS) - len(refused), "documents;", "no PDF answered: " + ", ".join(refused) if refused else "none refused")
 
 

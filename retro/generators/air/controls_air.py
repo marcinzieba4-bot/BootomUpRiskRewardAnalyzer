@@ -6,6 +6,7 @@ does (a fact that changes nothing is 'inert').
     python3 retro/generators/air/controls_air.py [--from 2006-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/air/controls_air.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
     python3 retro/generators/air/controls_air.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31
+    python3 retro/generators/air/controls_air.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
 
 Each print's EBIT* is raised EUR 100M and its revenues EUR 500M (the rates re-derived); each Q4 print's full-year
 EPS and each vintage's last-year EPS is raised 0.01; each outlook's words and each dated note are replaced; each dividend is set to 9.99.
@@ -118,6 +119,12 @@ for k, field in (("kind_reads", "why"), ("business_lines", "text")):
     for i, x in enumerate(facts0.get(k, [])):
         if inside(x):
             cs.append((f"{k} of {x['published']}, text replaced", x["published"], lambda f, i=i, k=k, field=field: f[k][i].update({field: "CONTROL"})))
+for i, p in enumerate(facts0["prints"]):                    # (2018-2021) the note where a release gives no comparable order book in euros; the withdrawal
+    if inside(p) and p.get("book_note"):
+        cs.append((f"{p['quarter']} print, order book note replaced", p["published"], lambda f, i=i: f["prints"][i].update(book_note="CONTROL")))
+for i, g in enumerate(facts0["guides"]):
+    if inside(g) and g.get("withdrawn"):
+        cs.append((f"FY{g['fy']} withdrawal ({g['doc']}) removed", g["published"], lambda f, i=i: f["guides"].pop(i)))
 PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]
 cs = cs[PART[0]::PART[1]]
 try:

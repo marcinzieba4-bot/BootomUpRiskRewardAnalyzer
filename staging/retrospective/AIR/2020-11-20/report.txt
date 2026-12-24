@@ -1,0 +1,163 @@
+
+════════════════════════════════════════════════════════════════════════
+  AIR  ·  Airbus SE  ·  €88.64  ·  RETROSPECTIVE as of 2020-11-20
+  Signal: ◐ WATCHLIST   Ratio B: 1.14x   Adj gap: -1.46  [OVERVALUED]
+  Point-in-time: 58 sources, latest published 2020-11-20; latest print Q3 2020 (2020-10-29, before the Paris close)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, EUR bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Division                     FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Airbus (aircraft)         €    39.5  €  39.5  €  43.4      +0.0      +3.9
+    +14.2% revenues in FY19
+  Airbus Helicopters        €     4.3  €   4.3  €   4.8      +0.0      +0.5
+    +1.2% revenues in FY19
+  Airbus Defence and Space  €     7.9  €   7.9  €   8.7      +0.0      +0.8
+    -1.4% revenues in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    51.7  €  51.7  €  56.9      +0.0      +5.2
+  FY2020E = FY19 €70.48B × (1 − 26.7%: Q3 2020 reported growth, applied to the year); split pro rata to FY19 revenues by division before consolidation
+  Q3 2020 (2020-10-29, before the Paris close): revenues €11.21B -26.7%, EBIT* margin -5.58% (-1432.7bp), EPS €-0.98 vs €1.27 as reported;
+  order book: 7,441 aircraft on order at 30 September 2020 against 7,133 a year before; the release gives no value in euros; free cash flow before customer financing -39.12% of revenues in the nine months (-2842.3bp)
+  Airbus delivered 145 aircraft in Q3 2020 (182 a year before)
+  FY20 outlook (nine-month 2020 release): 'no se publican nuevas previsiones sobre entregas de aviones comerciales o EBIT. (...) al menos, el punto de equilibrio en el flujo de caja libre antes de fusiones y adquisiciones y financiación a clientes en el cuarto trimestre de 2020.' (translation: no new outlook for deliveries or EBIT; free cash flow should at least break even in the fourth quarter of 2020); no figure for EPS or revenue growth
+  A400M: €1.2 billion charged in Q4 2019 as fewer export deliveries are expected during the launch contract (full-year 2019 release).
+  A380: €332 million charged in the first half of 2020 (first-half 2020 release).
+  A350 XWB: output goes from six to five aircraft a month for now (first-half 2020 release).
+  Restructuring: €1.2 billion provided in Q3 2020 for the group-wide plan (nine-month 2020 release).
+  A320 family: output is cut to 40 aircraft a month in the pandemic; across all types the cut is about a third (release of 2020-04-08, registered 2020-04-09).
+  A330: output is cut to two aircraft a month in the pandemic (release of 2020-04-08, registered 2020-04-09).
+  Compliance: final agreements with the French, British and U.S. authorities end the investigations; the penalties are €3,598 million plus interest and costs (release registered 2020-02-03).
+  A220: Bombardier leaves the programme for US$591 million; Airbus now holds 75% and Québec 25% (release of 2020-02-13).
+  Management: Guillaume Faury is chief executive since the annual meeting of 10 April 2019, with a new executive committee (release of 2019-04-11).
+  Accounting: order books are valued under IFRS 15 from the end of 2018 (€460 billion), which can't be compared with the list-price value of €997 billion a year before (full-year 2018 release).
+  COVID-19: about 135 finished aircraft could not be delivered at the end of September 2020 (nine-month 2020 release).
+  Trade dispute: the French and Spanish launch-investment contracts of the A350 are amended to end the WTO case behind the U.S. tariffs (release of 2020-07-24).
+
+  FY2020E EPS check:  €51.7B × 4.8% net margin ÷ 0.810B average shares  =  €3.06  (FY2020E: no EPS guide, FY18's €3.94 stands (FY2019 is excluded))
+  FY2022E BEAR check: €51.7B × 4.8% ÷ 0.810B  =  €3.06  (scenario €2.72)
+  FY2022E BULL check: €56.9B × 5.2% ÷ 0.810B  =  €3.65  (scenario €5.76)
+  Every 1pp of EBIT* margin ≈ €0.45 EPS ≈ €8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth (quarter)           -12.0%   ≥-3.0%    ≥7.0%   ≥27.0%    -26.7%  ⚠ BEAR  █░░░
+  EBIT* margin change (quarter)     -1470.0bp  ≥-730.0bp   ≥0.0bp  ≥260.0bp  -1432.7bp  ⚠ BEAR  █░░░
+  Order book growth                  -21.0%   ≥-8.0%    ≥5.0%   ≥39.0%       n/r  ◦ BASE  ██░░
+  Airbus deliveries (quarter)        -18.0%   ≥-7.0%    ≥5.0%   ≥18.0%    -20.3%  ⚠ BEAR  █░░░
+  Free cash flow margin (YTD)       -840.0bp  ≥-430.0bp  ≥-30.0bp  ≥520.0bp  -2842.3bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.30 / 4.00
+  Market composite:   2.61 / 4.00  (back-solved from €89 + 15% hurdle)
+  SCA adjustment:    -0.05  ·  EPP-distance adj -0.10  →  Adj composite 1.15  →  Gap -1.46  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenues +10.6%, EBIT* €1,339M against €5,048M; Airbus (aircraft) 76% of revenues; order book: 7,441 aircraft on order at 30 September 2020 against 7,133 a year before; the release gives no value in euros  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.5x FY20E vs a 17.8x 10-yr ex-FY16 ex-FY19 median (69th percentile of its own range)  (-0.32 × 25%  =  -0.080)
+    -  Growth vs own history: no FY20 revenue guide in numbers, Q3 2020 reported growth -26.7% vs a 6.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY19 year-end net cash €12.53B, FY19 free cash flow before customer financing €3.51B, no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth (quarter)            -26.7%    -12.0%  +14.7%  Deliveries are deferred, the dollar f…
+  EBIT* margin change (quarter)     -1432.7bp  -1470.0bp  -37.3bp  Programme charges and a weaker hedge …
+  Order book growth                      n/r    -21.0%     n/r  Airlines cancel and stop ordering
+  Airbus deliveries (quarter)         -20.3%    -18.0%   +2.3%  Airlines cannot finance new aircraft
+  Free cash flow margin (YTD)       -2842.3bp  -840.0bp  +2002.3bp  Advance payments dry up, stocks build
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€45  (model)  /  €36 (defined)
+  Bear probability (proxy model):  68.8%
+
+  KEY TRIGGER: revenue growth went from -54.6% (Q2 2020) to -26.7% (Q3 2020);
+  the bear case needs deliveries or prices to fall while programme costs rise (EBIT* margin
+  -5.58% in Q3 2020, -1432.7bp). Aircraft are priced in dollars
+  and built largely in euros; the bear needs weak traffic or a weak dollar to reach the order book.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €3.94  (FY2020E: no EPS guide, FY18's €3.94 stands (FY2019 is excluded))
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2010 19.4x, 2011 12.8x, 2012 10.9x, 2013 16.2x, 2014 13.6x, 2015 12.1x, 2017 20.6x, 2018 20.7x, 2020 12.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €51/share
+  Current €89 vs Updated EPP €51:  +73%  ⚠ far above floor — large drawdown room
+  Bear €36 vs Updated EPP €51:  -30%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth (quarter)                    -3.0      +23.7   BASE floor (vs -27 now)
+  EBIT* margin change (quarter)             -730.0     +702.7   BASE floor (vs -1433 now)
+  Order book growth                           -8.0        n/r   BASE floor (not reported now)
+  Airbus deliveries (quarter)                 -7.0      +13.3   BASE floor (vs -20 now)
+  Free cash flow margin (YTD)               -430.0    +2412.3   BASE floor (vs -2842 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €3.94 × (1+0.0%)² = €3.94
+  At 17x P/E (conservative):  €67/share
+  + Cumul. dividends (2yr):  +€0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €67  (▼22 from €89)
+  Conservative total return:  -24% over 2yr  = -12%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (22.5x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2022E EPS of €5.21,
+  i.e. 15.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €48.12  –  €139.40  (at 44th pct of range)
+  Annual dividend:      €0.00/share  (yield 0.0%)
+  Realized vol (1yr):   74% annualized
+  Beta vs broad market: 1.02
+  1-sigma range (1yr):  €23  –  €155  (€89 ± 74%)
+  2-sigma range (1yr):  €-43  –  €221
+  ────────────────────────────────────────────────────────────
+  Bear €36 requires:  ~0.8σ price move  (within normal vol range)
+  An aerospace group with a 1.0 beta: the stock is +81% off its March
+  low while revenue growth went from -54.6% (Q2 2020) to -26.7% (Q3 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.72  13.3x  €     36    68.8%      7.4%   +61.4pp  EPS -17.0%/yr (worst year FY10-FY18 ex-FY16, capped at 0%); P/E to its 10th pct
+  BASE        2.12  17.8x  €     38    23.3%     25.7%    -2.4pp  EPS -26.7%/yr (Q3 reported revenue growth + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY19 median
+  BULL        5.76  23.5x  €    135     6.7%     56.3%   -49.6pp  EPS +21.0%/yr (FY10-FY18 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.26  26.5x  €    272     1.3%     10.6%    -9.4pp  EPS +61.4%/yr (best 2-yr run FY10-FY18 ex-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €46  /  Market EV: €117  /  Current: €89
+  Conservative EV (2yr, ④): €67 + €0.00 divs = €67 total value
+  Downside (→ Bear €36): 59.4%   Upside (→ Bull €135): 52.3%   Ratio B 1.14x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from €89 the market needs €117 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.61 against a model
+  read of 1.15: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.14x     +73%    -1.46  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.72x     +73%    -1.25  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     3.87x     +73%    -1.81  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.03x     +73%    -1.42  OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.27x     +73%    -1.50  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.14x     +73%    -1.17  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.14x     +41%    -1.46  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.14x     +73%    -1.35  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2020 print — the next read on revenues (-26.7% now) and the outlook
+  (2) EBIT* margin — -1432.7bp in Q3 2020: aircraft prices and the dollar against programme costs
+  (3) The FY20 outlook: no new outlook for deliveries or EBIT; free cash flow should at least break even in the fourth quarter of 2020 (nine-month 2020 release)
+  (4) Airbus deliveries — 145 in Q3 2020 against 182 a year before (-20.3%): cash comes mostly on delivery
+  (5) Capital return at 22x — no dividend: management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor €51  |  ADD below ~€32  |  TRIM above €135
+════════════════════════════════════════════════════════════════════════
+
