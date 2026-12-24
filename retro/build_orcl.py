@@ -44,6 +44,16 @@ Any other live theme ('theme_reads'), any event, guide, change of name or split 
   - CLOUD stays on the watch list after its market-pricing date (2015-04-23): no filing shows the market pricing it (the MSFT rule),
   - MICROS Systems and NetSuite are 'notes': the agreement, the shares accepted, the merger.
 
+2018-2021 (retro/README.md, "ORCL 2018-2021"; no earlier model changes):
+  - from the Q4 FY18 release cloud services share a line with updates and support, and no filing of the range splits it. Signal 1 follows the license
+    line (the old new software licenses to the dollar) and signal 2 the line that holds updates and support ('lic_scope' "licenses"), on the same thresholds,
+  - fiscal 2018 is excluded: the tax law's charge is more than the year's net income and no filing prints an EPS without it alone (the r2 rule for a
+    distorted latest year, the NKE FY2018 encoding, 'eps_excluded'). Its own days leave the P/E window, and FY2017 is the last full year until FY2019's,
+  - the year-ago columns of the FY19 releases are recast for the new revenue standard and are used as printed ('recast_note'); the FY2019 10-K restates
+    fiscal 2017 and 2018, and each vintage takes a year from the latest 10-K that reports it,
+  - the FY2018 and later 10-Ks no longer call cloud services alternatives to buying software: each vintage's 'adoption_quote' takes that place,
+  - a loss per share is printed in parentheses; Cerner is a 'note'.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a print in a print's week. Every release
 came after the close, so a print counts from the next trading day; one that counts from a Friday meets that Friday's close.
 
@@ -51,6 +61,7 @@ Usage
   python3 retro/build_orcl.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_orcl.py --weekly 2010-01-01 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_orcl.py --weekly 2014-01-01 2017-12-31      # 209 dates, 2014-01-03 .. 2017-12-29
+  python3 retro/build_orcl.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
   python3 retro/build_orcl.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ORCL/20*/ --no-index
 """
@@ -83,7 +94,7 @@ RAW_KEYS = {k + s for k in ("lic", "sup", "rev", "op", "def") for s in ("_m", "_
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "sales_cc_pct", "lic_pct", "lic_cc_pct",
               "sup_pct", "sup_cc_pct", "svc_pct", "def_pct", "op_margin", "op_margin_bp", "eps_q", "eps_q_prior", "eps_non_gaap", "eps_non_gaap_prior",
               "items_note", "diluted_shares_m", "net_debt_m", "net_debt_date", "buyback_note", "outlook", "plan_quote", "next_print", "fy_actual",
-              "hw_m", "hw_prior_m", "lic_line", "lic_parts", "lic_scope", "cloud_lines", "ia_m", "hw_name", "part_guide"}
+              "hw_m", "hw_prior_m", "lic_line", "lic_parts", "lic_scope", "cloud_lines", "ia_m", "hw_name", "part_guide", "recast_note"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "revenue_usd_b", "diluted_shares_m", "sales_growth", "pretax_margin",
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
 NOTE_KEYS = {"published", "source", "topic", "text", "quote", "ends"}
@@ -96,7 +107,18 @@ LIC_TEXT = {k: [('("New software license revenue", ', f'("New licenses and {k}",
                 ("the bear case needs new license sales to fall", f"the bear case needs new license and {k} sales to fall"),
                 ("the next read on new software licenses (", f"the next read on new licenses and {k} ("), ('f"new license revenue {L', f'f"new license and {k} revenue {{L')]
             for k in ("cloud software", "cloud services")}
+# from the Q4 FY18 release: licenses on one line, cloud services with updates and support on another
+LIC_TEXT["licenses"] = [('("New software license revenue", ', '("Cloud and on-premise licenses", '), ('("License updates and support", ', '("Cloud services and support", '),
+    ('revenue from new software licenses, from license updates and product support, total revenue,', 'revenue from cloud licenses and on-premise licenses (new software licenses in the older\n'
+     '# reports), from cloud services and license support (updates and product support in the older reports, without cloud services), total revenue,'),
+    ("# new software license revenue in the text (every release states it)", "# license revenue in the text (every release states it)"),
+    ('f"new license revenue went from', 'f"license revenue went from'), ('in constant currency); new licenses "', 'in constant currency); licenses "'),
+    ("""f"{L['lic_pct']:+.1f}%, updates and support {L""", """f"{L['lic_pct']:+.1f}%, cloud services and license support {L"""),
+    ("needs new license sales to fall far enough that support revenue (", "needs license sales to fall far enough that cloud and support revenue ("),
+    ("the next read on new software licenses (", "the next read on licenses ("),
+    ("""f"new license revenue {L['lic_pct']:+.1f}% and updates and support {L""", """f"license revenue {L['lic_pct']:+.1f}% and cloud services and license support {L""")]
 pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
+usd = lambda v: f"${v:.2f}" if v >= 0 else f"$({-v:.2f})"          # a loss per share in parentheses
 fiscal_year = lambda d: int(d[:4]) + (d[5:7] >= "06")          # Oracle's fiscal year n ends on May 31 of calendar year n
 
 
@@ -134,11 +156,12 @@ def check_print(p):
             **{k: pct(r[f"{x}_prior_m"], r[f"{x}_m"]) for k, x in (("sales_pct", "rev"), ("lic_pct", "lic"), ("sup_pct", "sup"), ("def_pct", "def"))}}
     for k, v in want.items():
         assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+    assert ("lic_parts" in p) == (p.get("lic_scope") in ("cloud software", "cloud services")), (p["quarter"], "lic_scope")
     if "lic_parts" in p:                          # signal 1 is the sum of its lines, in both columns
         assert [sum(x[i] for x in p["lic_parts"]) for i in (1, 2)] == [r["lic_m"], r["lic_prior_m"]] and p["lic_scope"] in LIC_TEXT, (p["quarter"], "lic_parts")
     if "fy_actual" in p:
         a = p["fy_actual"]
-        assert p["q"] == 4 and set(a) == FYA_KEYS and a["fy"] == p["fy"] and a["eps_normalized"] > 0, (p["quarter"], "fy_actual")
+        assert p["q"] == 4 and set(a) - {"eps_item"} == FYA_KEYS | ({"eps_excluded"} if a["eps_normalized"] is None else set()) and a["fy"] == p["fy"] and (a["eps_normalized"] is None or a["eps_normalized"] > 0), (p["quarter"], "fy_actual")
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -159,7 +182,7 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]
     assert all(facts["sources"][s]["published"] >= LAST_SPLIT for s in h["year_sources"].values()), "a per-share figure printed before the last split"
-    reported = lambda h: {int(k) for k in h["eps_normalized"]}
+    reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}      # an excluded year is still reported
     first_fy = max(reported(h)) + 1
     prints = [p for p in public if p["fy"] + (p["q"] == 4) >= first_fy]
     if not prints:
@@ -173,27 +196,37 @@ def build(as_of, facts, raw, spx, engine, out):
             y = str(a["fy"])
             for k in ("eps_normalized", "revenue_usd_b", "diluted_shares_m"):
                 d = {**h[k], y: a[k]}
-                h[k] = {yy: d[yy] for yy in sorted(d, key=int) if int(yy) > a["fy"] - HISTORY_YEARS}
+                h[k] = {yy: d[yy] for yy in sorted(d, key=int) if int(yy) > a["fy"] - HISTORY_YEARS and d[yy] is not None}
+            if a["eps_normalized"] is None:       # a distorted year: reported, but out of the EPS history
+                h["eps_excluded"] = {**h.get("eps_excluded", {}), y: a["eps_excluded"]}
+            if "eps_item" in a:                   # a one-off that passes the test and stays in: named in the label
+                h["eps_item"] = {**h.get("eps_item", {}), y: a["eps_item"]}
             h.update(fy_label=a["fy_label"], prev_fy_sales_growth=a["sales_growth"], prev_fy_pretax_margin=a["pretax_margin"],
                      prev_fy_pretax_margin_note=a["pretax_margin_note"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
-                     groups=a["groups"], groups_basis=a["groups_basis"], normalization=f'{h["normalization"]}; {y} ${money(a["eps_normalized"])}',
+                     groups=a["groups"], groups_basis=a["groups_basis"], normalization=f'{h["normalization"]}; {y} ' + (f'${money(a["eps_normalized"])}' if a["eps_normalized"] is not None else f'left out: {a["eps_excluded"]["note"]}'),
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
     latest = prints[-1]
     i = public.index(latest)
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
-    prev = (public[i - 1]["lic_pct"], public[i - 1]["quarter"] + (", infrastructure services not counted" if (latest.get("lic_scope"), public[i - 1].get("lic_scope")) == ("cloud services", "cloud software") else ""))
+    prev = (public[i - 1]["lic_pct"], public[i - 1]["quarter"] + (", infrastructure services not counted" if (latest.get("lic_scope"), public[i - 1].get("lic_scope")) == ("cloud services", "cloud software") else ", cloud services counted in" if (latest.get("lic_scope"), public[i - 1].get("lic_scope")) == ("licenses", "cloud services") else ""))
     for a, b in LIC_TEXT.get(latest.get("lic_scope"), []):
         assert engine.count(a) == 1, (a, "not once in the engine")
         engine = engine.replace(a, b)
+    if min(latest["eps_q"], latest["eps_q_prior"]) < 0:
+        a, b = "GAAP EPS ${L['eps_q']:.2f} vs ${L['eps_q_prior']:.2f}", f"GAAP EPS {usd(latest['eps_q'])} vs {usd(latest['eps_q_prior'])}"
+        assert engine.count(a) == 1, (a, "not once in the engine")
+        engine = engine.replace(a, b)
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
-    last_fy = max(eps_hist)
-    cur_fy = last_fy + 1
+    excluded = {int(k): v["note"] for k, v in h.get("eps_excluded", {}).items()}
+    last_fy = max(eps_hist)                        # the last full year in the history: the year before the current one unless that one is excluded
+    cur_fy = max(reported(h)) + 1
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     next_q = f"Q{latest['q'] % 4 + 1} FY{(latest['fy'] + (latest['q'] == 4)) % 100:02d}"
 
     # ── no guide in numbers: the last full year's EPS stands, and BASE takes the latest quarter's revenue growth in constant currency ──
     eps_now = eps_hist[last_fy]
-    eps_label = f"{fy_e}: no EPS guide in numbers in its releases, FY{last_fy % 100:02d}'s ${money(eps_now)} (GAAP) stands"
+    eps_label = f"{fy_e}: no EPS guide in numbers in its releases, FY{last_fy % 100:02d}'s ${money(eps_now)} (GAAP{h.get('eps_item', {}).get(str(last_fy), '')}) stands" + "".join(
+        f" (FY{y % 100:02d} is excluded: {excluded[y]})" for y in range(last_fy + 1, cur_fy))
     fwd = [latest["sales_cc_pct"]] * 2
     part = "part_guide" in latest                   # a growth rate for cloud software alone, a part of revenue: display only, and the sentences say what is not guided
     total = "total " if part else ""
@@ -229,9 +262,11 @@ def build(as_of, facts, raw, spx, engine, out):
     eps = {**eps_hist, cur_fy: eps_now}
     fy = lambda d: min(fiscal_year(d), cur_fy)     # a day after the year's end keeps that year's EPS until the Q4 release
     window = [d for d in days if d > minus_years(as_of, 10) and (not h["pe_window_start"] or d >= h["pe_window_start"])]
+    gone = sorted({fy(d) for d in window} & set(excluded))      # an excluded year's own days leave the window
+    window = [d for d in window if fy(d) not in excluded]
     assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
-    window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr"
+    window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr") + "".join(f" ex-FY{y % 100:02d}" for y in gone)
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -264,11 +299,12 @@ def build(as_of, facts, raw, spx, engine, out):
         val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
         watch = [{"theme": "CLOUD", "status": "live, company-acknowledged; no market read",
                   "reason": (f"Live: Oracle's own {cloud['doc']} says '{cloud['risk_quote']}'" + (f" and '{cloud['more_quote']}'" if "more_quote" in cloud else "") +
-                             f" It adds that '{cloud['price_quote']}'. It sells such services itself: '{cloud['own_quote']}' The stock trades at {close / eps_now:.1f}x "
+                             (f", and names '{cloud['adoption_quote']}' among the factors that affect its sales." if "adoption_quote" in cloud else "") +
+                             f" It adds that '{cloud['price_quote']}'. It sells such services itself: '{cloud['own_quote']}'{'' if cloud['own_quote'].endswith('.') else '.'} The stock trades at {close / eps_now:.1f}x "
                              f"{fy_e_s}: {val_word}. Re-file as DISRUPTION_EXPOSED (CLOUD) only if dated evidence shows the market pricing cloud "
                              "substitution of Oracle's licensed software specifically.")}]
         factors = [("Cloud services: Oracle sells its applications and database by subscription as well", 0.2, 0.10),
-                   (f"Cloud competition ({cloud['doc']}): 'competitive alternatives to buying software and hardware'", -0.2, 0.10)]
+                   (f"Cloud competition ({cloud['doc']}): '{cloud.get('adoption_quote', 'competitive alternatives to buying software and hardware')}'", -0.2, 0.10)]
         evidence = [h["sources"][0]]
         sig_name, trigger = "Cloud: net effect on licenses", "Customers move to rivals' cloud software"
         theme_summary = "cloud is live and company-acknowledged; no dated evidence ties the multiple to it"
@@ -281,7 +317,13 @@ def build(as_of, facts, raw, spx, engine, out):
         licenses += f", {cl} {cc(cl_cc)}, " + ", ".join(f"{n} {cc(g)}" for n, _, _, g in latest["cloud_lines"])
         hardware += (f"signal 1 adds new licenses (${new_m:,.0f}M) and {cl} (${cl_m:,.0f}M), " +
                      ("one line in the older reports; " if latest["lic_scope"] == "cloud software" else "because the release reports platform services in one line with infrastructure services; "))
-    activity = (f"In constant currency: {licenses}, updates and support {cc(latest['sup_cc_pct'])}, total revenue {cc(latest['sales_cc_pct'])}; services "
+    support = "updates and support"
+    if latest.get("lic_scope") == "licenses":
+        licenses, support = f"licenses {cc(latest['lic_cc_pct'])}", "cloud services and license support"
+        hardware += "the release reports cloud services in one line with license support: signal 1 follows licenses alone, signal 2 that line; "
+    if "recast_note" in latest:
+        hardware += latest["recast_note"] + "; "
+    activity = (f"In constant currency: {licenses}, {support} {cc(latest['sup_cc_pct'])}, total revenue {cc(latest['sales_cc_pct'])}; services "
                 f"{latest['svc_pct']:+.1f}% in dollars; {hardware}{latest['items_note']}; the release's non-GAAP EPS, ${latest['eps_non_gaap']:.2f} vs ${latest['eps_non_gaap_prior']:.2f}, also "
                 f"removes stock-based compensation and that amortization: not used")
 
@@ -296,7 +338,7 @@ def build(as_of, facts, raw, spx, engine, out):
     listing = [x for x in facts.get("listings", []) if x["published"] <= as_of and x["effective"] <= as_of and x["effective"] > h["published"]][-1:]
     if listing:
         exchange = listing[0]["exchange"]
-    ids = list(h["sources"]) + [x["note_source"] for x in h["excluded"].values()] + [p["source"] for p in prints] + [public[i - 1]["source"], d_["source"]] + [x["source"] for x in shown + listing]
+    ids = list(h["sources"]) + [x["note_source"] for x in h["excluded"].values()] + [x["source"] for x in h.get("eps_excluded", {}).values()] + [p["source"] for p in prints] + [public[i - 1]["source"], d_["source"]] + [x["source"] for x in shown + listing]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {h['symbol']}) and S&P 500, truncated at AS_OF",
@@ -395,8 +437,8 @@ THEME_SIGNAL_NAME    = {J(sig_name)}
 THEME_SIGNAL_TRIGGER = {J(trigger)}
 THEME_SUMMARY        = {J(theme_summary)}
 KEY_TRIGGER_TAIL     = {J(h.get("trigger_tail", "Weak\n  economic conditions 'have negatively affected' revenues before, by the company's own account."))}
-CATALYST_3      = {R(f"(3) A {fy_now} guide — none {'of total revenue, EPS or operating margin ' if part else ''}in numbers in its releases; the {latest['quarter']} print carried GAAP EPS of ${latest['eps_q']:.2f}")}
-CATALYST_4      = {R(f"(4) Deferred revenues — ${latest['raw']['def_m'] / 1000:.2f}B, {latest['def_pct']:+.1f}% on the year: support billed ahead")}
+CATALYST_3      = {R(f"(3) A {fy_now} guide — none {'of total revenue, EPS or operating margin ' if part else ''}in numbers in its releases; the {latest['quarter']} print carried GAAP EPS of {usd(latest['eps_q'])}")}
+CATALYST_4      = {R(f"(4) Deferred revenues — ${latest['raw']['def_m'] / 1000:.2f}B, {latest['def_pct']:+.1f}% on the year: {'cloud services and support' if latest.get('lic_scope') == 'licenses' else 'support'} billed ahead")}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
