@@ -5708,7 +5708,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   AIR (in progress)
 <!-- AIR notes end -->
 <!-- RHM notes start -->
-  RHM (in progress)
+  RHM (Rheinmetall AG, Xetra: RHM, Yahoo RHM.DE, euros), the hundred-and-sixty-fourth ticker, sits in `staging/retrospective/RHM/`. 2008-2009: 105 dates, none refused (README "RHM", `gen_rhm.py`,
+  `build_rhm.py`, the BAS builder and engine). No SEC reports: the company's own PDFs on irpages2.eqs.com (its robots.txt answers 503 like every missing address there: read as none) and ad hoc releases on
+  rheinmetall.com. Never eqs-news.com (closed to ClaudeBot) or annualreports.com's PDFs. Yahoo's series is the ordinary share throughout (the preference share ended in June 2005); rows without volume are dropped.
+  EPS is reported EPS: 1.72, 2.64, 3.19, 3.41, 4.15, 3.89 for 2003-2008. 2002 (the Heimann Systems gain) is excluded and takes the years before it, so history and P/E window start with 2003. An annual report is Q4 print
+  and vintage at once; quarters are differences of the cumulative reports. EBIT and sector forecasts are text; only 2007 has a group sales figure. DURABLE; signals: Defence and Automotive EBIT, sales, EBIT margin, Defence backlog.
+  CHEAP on 102, FAIR on 3, BUY on all. The weak point: from 2009-05-12 the 2008 EPS stands while the company forecasts an EBIT near zero; scaled with that forecast, all 34 dates turn RICH.
+  The Annual Report 2009 restates 2008 to 4.09 and brings a loss for 2009 (-1.60): the next range decides both by the loss-year rules.
 <!-- RHM notes end -->
 <!-- ORLY notes start -->
   ORLY (in progress)
