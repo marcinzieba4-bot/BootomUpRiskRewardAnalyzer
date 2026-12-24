@@ -1,6 +1,6 @@
 # ETN retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the 314 ETN weekly dates from 2008-01-04 to 2013-12-31 (NYSE: ETN; Eaton Corporation, from 2012-11-30 Eaton Corporation plc). The first two sections cover the 105 dates of 2008-2009, the last the 209 of 2010-2013, which was scored the same way. They are **labels and hypotheses**: never feed them back into the method or the fact sheet,
+Patterns seen in `outcome.json` for the 522 ETN weekly dates from 2008-01-04 to 2017-12-29 (NYSE: ETN; Eaton Corporation, from 2012-11-30 Eaton Corporation plc). The first two sections cover the 105 dates of 2008-2009, the next the 209 of 2010-2013 and the last the 208 of 2014-2017, scored the same way. They are **labels and hypotheses**: never feed them back into the method or the fact sheet,
 and never into another ticker's. The batch was scored only after its point-in-time build, validation outputs, README section and firewall result were committed and pushed, on 2026-12-24. The one-line 2026 profile that
 `retro_tool outcome` copies into each `outcome.json` (`profile_drift`: today CYCLICAL, risk 1, against DURABLE, risk 2, then) was first seen there and changed nothing. Every date has its 6-month, 1-, 2- and 3-year
 horizons, with the dividends paid in each. The 15%/yr hurdle is about +32% over two years. "Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat the benchmark (SPY), FAIR should land within 15 points of
@@ -391,3 +391,308 @@ no 2-year horizon yet: 0 [] []
 **What could be used from this, once tested elsewhere:** for this industrial the calls worked when the EPS guide moved slowly and the price did the moving (2011-07 to 2013-12), and failed when the guide was
 rebounding from a trough (April 2009 to May 2010) or priced in a strong year already (January to April 2011). A reader could ask of any CHEAP or RICH which of the two moved. These are overlapping two-year windows on one
 stock, effectively three or four independent observations, and they are not evidence for a rule.
+
+# 2014-2017
+
+### 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-12-26) | 51 | -8.5% | -32.3% to +16.3% | 0 | 0 | -16.9% | 51 |
+| FY13E $3.89 (2014-01-10 to 2014-01-31) | 4 | -28.0% | -32.3% to -25.2% | 0 | 0 | -15.7% | 4 |
+| FY14E $4.46 (2014-02-05 to 2014-04-25) | 12 | -10.1% | -19.7% to -6.5% | 0 | 0 | -17.5% | 12 |
+| FY14E $4.47 (2014-04-30 to 2014-07-25) | 13 | -12.7% | -22.5% to -7.1% | 0 | 0 | -22.9% | 13 |
+| FY14E $4.38 (2014-07-30 to 2014-10-24) | 13 | +3.7% | -3.1% to +16.3% | 0 | 0 | -13.0% | 13 |
+| FY14E $4.39 (2014-10-30 to 2014-12-26) | 9 | +4.4% | -2.6% to +14.9% | 0 | 0 | -11.3% | 9 |
+| latest print Q3 FY13 (2014-01-10 to 2014-01-31) | 4 | -28.0% | -32.3% to -25.2% | 0 | 0 | -15.7% | 4 |
+| latest print Q4 FY13 (2014-02-05 to 2014-04-25) | 12 | -10.1% | -19.7% to -6.5% | 0 | 0 | -17.5% | 12 |
+| latest print Q1 FY14 (2014-04-30 to 2014-07-25) | 13 | -12.7% | -22.5% to -7.1% | 0 | 0 | -22.9% | 13 |
+| latest print Q2 FY14 (2014-07-30 to 2014-10-24) | 13 | +3.7% | -3.1% to +16.3% | 0 | 0 | -13.0% | 13 |
+| latest print Q3 FY14 (2014-10-30 to 2014-12-26) | 9 | +4.4% | -2.6% to +14.9% | 0 | 0 | -11.3% | 9 |
+3y (51 dates with one): 0 of 51 cleared, 1 beat SPY; range -3.7% to +43.8%
+1y range -24.9 4.4 excess 2y -39.0 -1.6
+drawdown -40.5 -35.7
+
+### 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-31) | 43 | +16.7% | +5.0% to +60.8% | 11 | 20 | -2.4% | 23 |
+| class FAIR, legacy tier AVOID (2015-09-04 to 2015-10-23) | 4 | +50.1% | +38.5% to +53.0% | 4 | 4 | +32.0% | 2 |
+| class FAIR, legacy tier WATCHLIST (2015-09-18 to 2015-12-18) | 6 | +62.1% | +55.9% to +64.3% | 6 | 6 | +42.0% | 0 |
+| FY14E $4.39 (2015-01-02 to 2015-01-30) | 5 | +8.0% | +5.4% to +18.7% | 0 | 1 | -5.9% | 4 |
+| FY15E $4.84 (2015-02-04 to 2015-04-24) | 12 | +14.0% | +5.0% to +16.7% | 0 | 2 | -4.2% | 10 |
+| FY15E $4.74 (2015-04-30 to 2015-07-24) | 13 | +15.8% | +11.2% to +36.1% | 1 | 4 | -3.1% | 9 |
+| FY15E $4.44 (2015-07-30 to 2015-10-23) | 13 | +39.9% | +28.6% to +63.9% | 10 | 13 | +29.4% | 2 |
+| FY15E $4.18 (2015-10-30 to 2015-12-31) | 10 | +52.7% | +38.1% to +64.3% | 10 | 10 | +36.5% | 0 |
+| latest print Q3 FY14 (2015-01-02 to 2015-01-30) | 5 | +8.0% | +5.4% to +18.7% | 0 | 1 | -5.9% | 4 |
+| latest print Q4 FY14 (2015-02-04 to 2015-04-24) | 12 | +14.0% | +5.0% to +16.7% | 0 | 2 | -4.2% | 10 |
+| latest print Q1 FY15 (2015-04-30 to 2015-07-24) | 13 | +15.8% | +11.2% to +36.1% | 1 | 4 | -3.1% | 9 |
+| latest print Q2 FY15 (2015-07-30 to 2015-10-23) | 13 | +39.9% | +28.6% to +63.9% | 10 | 13 | +29.4% | 2 |
+| latest print Q3 FY15 (2015-10-30 to 2015-12-31) | 10 | +52.7% | +38.1% to +64.3% | 10 | 10 | +36.5% | 0 |
+3y (53 dates with one): 9 of 53 cleared, 23 beat SPY; range +13.6% to +83.7%
+1y range -24.3 41.4 excess 2y -10.5 33.8
+drawdown -35.7 -12.9
+
+### 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2016-01-08 to 2016-01-29) | 4 | +83.5% | +76.3% to +85.8% | 4 | 4 | +56.5% | 0 |
+| class RICH, legacy tier AVOID (2016-02-04 to 2016-12-30) | 48 | +33.0% | +2.7% to +65.1% | 26 | 18 | +24.6% | 22 |
+| FY15E $4.18 (2016-01-08 to 2016-01-29) | 4 | +83.5% | +76.3% to +85.8% | 4 | 4 | +56.5% | 0 |
+| FY16E $4.3 (2016-02-04 to 2016-10-28) | 39 | +33.7% | +22.3% to +65.1% | 26 | 18 | +26.1% | 13 |
+| FY16E $4.2 (2016-11-02 to 2016-12-30) | 9 | +14.6% | +2.7% to +27.3% | 0 | 0 | +17.8% | 9 |
+| latest print Q3 FY15 (2016-01-08 to 2016-01-29) | 4 | +83.5% | +76.3% to +85.8% | 4 | 4 | +56.5% | 0 |
+| latest print Q4 FY15 (2016-02-04 to 2016-04-22) | 12 | +44.6% | +30.6% to +65.1% | 11 | 10 | +30.0% | 1 |
+| latest print Q1 FY16 (2016-04-29 to 2016-07-29) | 14 | +33.6% | +27.9% to +40.4% | 8 | 5 | +26.8% | 6 |
+| latest print Q2 FY16 (2016-08-03 to 2016-10-28) | 13 | +32.8% | +22.3% to +46.7% | 7 | 3 | +23.9% | 6 |
+| latest print Q3 FY16 (2016-11-02 to 2016-12-30) | 9 | +14.6% | +2.7% to +27.3% | 0 | 0 | +17.8% | 9 |
+3y (52 dates with one): 7 of 52 cleared, 15 beat SPY; range +23.7% to +58.5%
+1y range 8.5 48.2 excess 2y -18.3 32.8
+drawdown -26.7 -12.9
+
+### 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +13.8% | +0.7% to +27.2% | 0 | 7 | +4.1% | 45 |
+| FY16E $4.2 (2017-01-06 to 2017-01-27) | 4 | +7.7% | +5.4% to +11.3% | 0 | 0 | +15.3% | 4 |
+| FY17E $4.45 (2017-02-03 to 2017-04-28) | 13 | +15.2% | +12.0% to +20.6% | 0 | 0 | +6.5% | 13 |
+| FY17E $4.6 (2017-05-03 to 2017-12-29) | 35 | +13.4% | +0.7% to +27.2% | 0 | 7 | +1.9% | 28 |
+| latest print Q3 FY16 (2017-01-06 to 2017-01-27) | 4 | +7.7% | +5.4% to +11.3% | 0 | 0 | +15.3% | 4 |
+| latest print Q4 FY16 (2017-02-03 to 2017-04-28) | 13 | +15.2% | +12.0% to +20.6% | 0 | 0 | +6.5% | 13 |
+| latest print Q1 FY17 (2017-05-03 to 2017-07-28) | 13 | +8.1% | +0.7% to +13.6% | 0 | 0 | +0.8% | 13 |
+| latest print Q2 FY17 (2017-08-02 to 2017-10-27) | 13 | +13.4% | +7.2% to +21.0% | 0 | 0 | +1.9% | 13 |
+| latest print Q3 FY17 (2017-11-01 to 2017-12-29) | 9 | +25.5% | +14.6% to +27.2% | 0 | 7 | +3.8% | 2 |
+3y (52 dates with one): 12 of 52 cleared, 26 beat SPY; range +6.6% to +71.7%
+1y range -12.7 27.1 excess 2y -21.0 4.0
+drawdown -26.7 -26.7
+landing {'BASE': 65, 'BULL': 143}
+drift {'{"then": {"kind": "DURABLE", "risk": 2}, "today": {"kind": "CYCLICAL", "reviewed": "2026-09-22", "risk": 1, "why": "Eaton: electrical equipment; AI data-center '}
+2014-01-10 76.32 RICH FY13E $3.89 Q3 FY13 -30.1 -38.7 32.2 -3.5 -18.1 -38.1 True BASE
+2014-01-17 76.85 RICH FY13E $3.89 Q3 FY13 -32.3 -39.0 32.2 -3.7 -19.0 -39.8 True BASE
+2014-01-24 73.13 RICH FY13E $3.89 Q3 FY13 -28.0 -39.0 32.2 3.4 -15.3 -40.2 True BASE
+2014-01-31 73.09 RICH FY13E $3.89 Q3 FY13 -25.2 -38.4 32.2 5.1 -15.7 -40.5 True BASE
+2014-02-05 69.1 RICH FY14E $4.46 Q4 FY13 -14.9 -26.8 32.2 10.9 -11.2 -40.5 True BASE
+2014-02-14 72.72 RICH FY14E $4.46 Q4 FY13 -19.7 -25.5 32.2 7.9 -16.2 -40.5 True BASE
+2014-02-21 73.5 RICH FY14E $4.46 Q4 FY13 -18.1 -26.9 32.2 6.6 -17.4 -40.5 True BASE
+2014-02-28 74.71 RICH FY14E $4.46 Q4 FY13 -17.8 -26.8 32.2 5.0 -19.1 -40.5 True BASE
+2014-03-07 76.15 RICH FY14E $4.46 Q4 FY13 -16.9 -27.7 32.2 2.5 -21.0 -40.5 True BASE
+2014-03-14 71.27 RICH FY14E $4.46 Q4 FY13 -9.2 -23.2 32.2 10.0 -15.8 -40.5 True BASE
+2014-03-21 72.65 RICH FY14E $4.46 Q4 FY13 -6.5 -20.9 32.2 8.1 -17.5 -40.5 True BASE
+2014-03-28 74.23 RICH FY14E $4.46 Q4 FY13 -10.1 -24.2 32.2 7.6 -19.4 -40.5 True BASE
+2014-04-04 75.57 RICH FY14E $4.46 Q4 FY13 -11.5 -26.6 32.2 7.8 -21.0 -40.5 True BASE
+2014-04-11 70.92 RICH FY14E $4.46 Q4 FY13 -8.5 -25.5 32.2 15.5 -16.0 -40.5 True BASE
+2014-04-17 73.82 RICH FY14E $4.46 Q4 FY13 -9.1 -25.1 32.2 9.5 -19.5 -40.5 True BASE
+2014-04-25 73.95 RICH FY14E $4.46 Q4 FY13 -10.1 -26.5 32.2 12.3 -19.8 -40.5 True BASE
+2014-04-30 72.64 RICH FY14E $4.47 Q1 FY14 -7.1 -21.0 32.2 13.1 -18.5 -40.5 True BASE
+2014-05-09 71.62 RICH FY14E $4.47 Q1 FY14 -9.3 -23.2 32.2 16.5 -17.6 -40.5 True BASE
+2014-05-16 72.21 RICH FY14E $4.47 Q1 FY14 -8.2 -22.6 32.2 16.2 -18.6 -40.5 True BASE
+2014-05-23 73.72 RICH FY14E $4.47 Q1 FY14 -12.7 -24.8 32.2 14.4 -20.6 -40.5 True BASE
+2014-05-30 73.69 RICH FY14E $4.47 Q1 FY14 -10.5 -23.9 32.2 14.5 -20.8 -40.5 True BASE
+2014-06-06 74.89 RICH FY14E $4.47 Q1 FY14 -10.5 -23.0 32.2 10.8 -22.4 -40.5 True BASE
+2014-06-13 75.16 RICH FY14E $4.47 Q1 FY14 -13.6 -25.2 32.2 10.1 -22.9 -40.5 True BASE
+2014-06-20 77.56 RICH FY14E $4.47 Q1 FY14 -14.1 -24.5 32.2 7.9 -25.5 -40.5 True BASE
+2014-06-27 77.26 RICH FY14E $4.47 Q1 FY14 -22.5 -28.7 32.2 7.5 -25.5 -40.5 True BASE
+2014-07-03 78.29 RICH FY14E $4.47 Q1 FY14 -17.5 -27.7 32.2 8.6 -26.7 -40.5 True BASE
+2014-07-11 77.82 RICH FY14E $4.47 Q1 FY14 -14.3 -27.1 32.2 11.9 -26.4 -40.5 True BASE
+2014-07-18 78.57 RICH FY14E $4.47 Q1 FY14 -13.7 -27.4 32.2 10.6 -27.1 -39.8 True BASE
+2014-07-25 77.47 RICH FY14E $4.47 Q1 FY14 -12.5 -26.3 32.2 11.0 -26.1 -39.0 True BASE
+2014-07-30 69.9 RICH FY14E $4.38 Q2 FY14 -3.1 -17.6 32.2 21.7 -18.0 -35.7 True BASE
+2014-08-08 67.71 RICH FY14E $4.38 Q2 FY14 3.7 -13.5 32.2 17.8 -15.2 -35.7 True BASE
+2014-08-15 68.11 RICH FY14E $4.38 Q2 FY14 5.8 -10.5 32.2 16.1 -15.5 -35.7 True BASE
+2014-08-22 69.81 RICH FY14E $4.38 Q2 FY14 3.3 -10.7 32.2 12.7 -17.3 -35.7 True BASE
+2014-08-29 69.81 RICH FY14E $4.38 Q2 FY14 3.3 -9.7 32.2 10.7 -16.9 -35.7 True BASE
+2014-09-05 69.17 RICH FY14E $4.38 Q2 FY14 4.0 -8.8 32.2 12.6 -15.9 -35.7 True BASE
+2014-09-12 67.09 RICH FY14E $4.38 Q2 FY14 3.4 -9.4 32.2 21.3 -13.0 -35.7 True BASE
+2014-09-19 66.37 RICH FY14E $4.38 Q2 FY14 1.9 -8.7 32.2 26.3 -11.8 -35.7 True BASE
+2014-09-26 65.31 RICH FY14E $4.38 Q2 FY14 3.0 -9.5 32.2 28.4 -10.1 -35.7 True BASE
+2014-10-03 63.15 RICH FY14E $4.38 Q2 FY14 11.3 -2.9 32.2 33.4 -6.6 -35.7 True BASE
+2014-10-10 58.92 RICH FY14E $4.38 Q2 FY14 16.3 -1.6 32.2 43.8 0.5 -35.7 True BASE
+2014-10-17 61.44 RICH FY14E $4.38 Q2 FY14 9.9 -7.3 32.2 38.1 -3.3 -35.7 True BASE
+2014-10-24 63.06 RICH FY14E $4.38 Q2 FY14 7.5 -6.3 32.2 36.9 -5.4 -35.7 True BASE
+2014-10-30 66.77 RICH FY14E $4.39 Q3 FY14 0.0 -10.9 32.2 28.8 -10.4 -35.7 True BASE
+2014-11-07 69.17 RICH FY14E $4.39 Q3 FY14 -2.6 -11.6 32.2 24.4 -13.4 -35.7 True BASE
+2014-11-14 66.94 RICH FY14E $4.39 Q3 FY14 6.9 -3.4 32.2 25.1 -10.2 -35.7 True BASE
+2014-11-21 68.39 RICH FY14E $4.39 Q3 FY14 2.4 -8.3 32.2 21.6 -11.8 -35.7 True BASE
+2014-11-28 67.83 RICH FY14E $4.39 Q3 FY14 3.9 -6.7 32.2 23.4 -10.9 -35.7 True BASE
+2014-12-05 69.41 RICH FY14E $4.39 Q3 FY14 4.4 -5.9 32.2 17.9 -12.7 -35.7 True BASE
+2014-12-12 64.72 RICH FY14E $4.39 Q3 FY14 14.9 -2.0 32.2 30.8 -5.8 -35.7 True BULL
+2014-12-19 69.16 RICH FY14E $4.39 Q3 FY14 4.5 -8.9 32.2 21.1 -11.4 -35.7 True BASE
+2014-12-26 69.43 RICH FY14E $4.39 Q3 FY14 4.8 -7.7 32.2 21.3 -11.3 -35.7 True BASE
+2015-01-02 67.93 RICH FY14E $4.39 Q3 FY14 5.4 -7.7 32.2 26.2 -9.0 -35.7 True BASE
+2015-01-09 66.06 RICH FY14E $4.39 Q3 FY14 8.0 -7.1 32.2 34.5 -5.9 -35.7 True BASE
+2015-01-16 64.59 RICH FY14E $4.39 Q3 FY14 13.2 -3.7 32.2 39.7 -3.2 -35.7 True BULL
+2015-01-23 67.01 RICH FY14E $4.39 Q3 FY14 7.8 -6.8 32.2 37.3 -6.2 -35.7 True BASE
+2015-01-30 63.09 RICH FY14E $4.39 Q3 FY14 18.7 0.2 32.2 45.2 0.3 -35.7 False BULL
+2015-02-04 68.48 RICH FY15E $4.84 Q4 FY14 9.1 -7.6 32.2 34.3 -7.2 -35.7 True BASE
+2015-02-13 72.55 RICH FY15E $4.84 Q4 FY14 5.7 -9.4 32.2 22.3 -11.9 -35.7 True BASE
+2015-02-20 72.51 RICH FY15E $4.84 Q4 FY14 5.0 -10.5 32.2 22.2 -11.5 -35.7 True BASE
+2015-02-27 71.01 RICH FY15E $4.84 Q4 FY14 8.2 -8.5 32.2 25.1 -9.2 -35.7 True BASE
+2015-03-06 68.17 RICH FY15E $4.84 Q4 FY14 12.0 -6.7 32.2 28.0 -5.0 -35.7 True BASE
+2015-03-13 66.64 RICH FY15E $4.84 Q4 FY14 16.0 -3.8 32.2 32.5 -2.4 -35.7 True BASE
+2015-03-20 68.48 RICH FY15E $4.84 Q4 FY14 13.8 -3.0 32.2 28.7 -4.7 -35.7 True BASE
+2015-03-27 66.7 RICH FY15E $4.84 Q4 FY14 15.8 -2.1 32.2 30.0 -1.9 -35.7 True BASE
+2015-04-02 67.68 RICH FY15E $4.84 Q4 FY14 16.3 -2.2 32.2 25.1 -3.0 -35.7 True BASE
+2015-04-10 68.69 RICH FY15E $4.84 Q4 FY14 16.7 0.4 32.2 23.1 -4.0 -35.7 False BASE
+2015-04-17 69.11 RICH FY15E $4.84 Q4 FY14 14.0 -3.0 32.2 22.9 -4.2 -35.7 True BASE
+2015-04-24 68.58 RICH FY15E $4.84 Q4 FY14 16.7 0.4 32.2 20.9 -3.2 -35.7 False BASE
+2015-04-30 68.73 RICH FY15E $4.74 Q1 FY15 15.8 -2.6 32.2 18.5 -3.1 -35.7 True BULL
+2015-05-08 72.1 RICH FY15E $4.74 Q1 FY15 12.8 -4.6 32.2 13.6 -7.1 -35.7 True BULL
+2015-05-15 73.32 RICH FY15E $4.74 Q1 FY15 11.2 -6.1 32.2 14.3 -8.3 -35.7 True BULL
+2015-05-22 73.09 RICH FY15E $4.74 Q1 FY15 12.6 -4.0 32.2 18.0 -7.5 -35.3 True BULL
+2015-05-29 71.59 RICH FY15E $4.74 Q1 FY15 14.7 -3.9 32.2 17.4 -5.2 -35.1 True BULL
+2015-06-05 71.75 RICH FY15E $4.74 Q1 FY15 13.4 -7.2 32.2 20.6 -5.0 -34.9 True BULL
+2015-06-12 71.88 RICH FY15E $4.74 Q1 FY15 11.8 -8.3 32.2 21.7 -4.8 -34.2 True BULL
+2015-06-19 70.2 RICH FY15E $4.74 Q1 FY15 17.7 -2.6 32.2 21.5 -2.1 -32.8 True BULL
+2015-06-26 68.28 RICH FY15E $4.74 Q1 FY15 19.1 -1.1 32.2 21.0 1.1 -30.8 True BULL
+2015-07-02 67.41 RICH FY15E $4.74 Q1 FY15 22.3 1.3 32.2 21.7 2.9 -29.9 False BULL
+2015-07-10 65.77 RICH FY15E $4.74 Q1 FY15 29.2 8.1 32.2 29.9 6.0 -28.8 False BULL
+2015-07-17 65.11 RICH FY15E $4.74 Q1 FY15 30.2 10.4 32.2 30.4 7.6 -27.6 False BULL
+2015-07-24 61.15 RICH FY15E $4.74 Q1 FY15 36.1 13.1 32.2 38.3 15.1 -23.5 False BULL
+2015-07-30 61.08 RICH FY15E $4.44 Q2 FY15 35.0 13.6 32.2 41.5 15.7 -23.0 False BULL
+2015-08-07 59.85 RICH FY15E $4.44 Q2 FY15 31.4 7.8 32.2 48.9 18.4 -23.0 False BULL
+2015-08-14 59.96 RICH FY15E $4.44 Q2 FY15 28.6 6.6 32.2 44.6 18.4 -21.6 False BULL
+2015-08-21 56.69 RICH FY15E $4.44 Q2 FY15 33.7 6.3 32.2 56.3 25.4 -19.1 False BULL
+2015-08-28 57.05 RICH FY15E $4.44 Q2 FY15 31.6 4.3 32.2 58.0 24.7 -19.1 False BULL
+2015-09-04 55.05 FAIR FY15E $4.44 Q2 FY15 38.5 5.2 32.2 62.3 29.4 -19.1 True BULL
+2015-09-11 55.72 FAIR FY15E $4.44 Q2 FY15 39.9 8.7 32.2 64.4 28.0 -19.1 True BULL
+2015-09-18 52.93 FAIR FY15E $4.44 Q2 FY15 55.9 23.4 32.2 76.6 35.2 -19.1 False BULL
+2015-09-25 51.92 FAIR FY15E $4.44 Q2 FY15 58.3 24.4 32.2 80.5 38.4 -19.1 False BULL
+2015-10-02 51.4 FAIR FY15E $4.44 Q2 FY15 59.9 25.7 32.2 83.7 40.3 -19.1 False BULL
+2015-10-09 54.82 FAIR FY15E $4.44 Q2 FY15 50.1 19.4 32.2 66.9 32.0 -19.1 False BULL
+2015-10-16 51.15 FAIR FY15E $4.44 Q2 FY15 63.9 33.8 32.2 69.7 42.0 -19.1 False BULL
+2015-10-23 54.31 FAIR FY15E $4.44 Q2 FY15 53.0 25.2 32.2 47.4 34.3 -19.1 False BULL
+2015-10-30 55.91 RICH FY15E $4.18 Q3 FY15 50.0 22.1 32.2 37.5 31.0 -19.1 False BULL
+2015-11-06 57.22 RICH FY15E $4.18 Q3 FY15 45.0 17.4 32.2 42.0 28.7 -19.1 False BULL
+2015-11-13 54.11 RICH FY15E $4.18 Q3 FY15 52.7 20.6 32.2 44.7 36.5 -19.1 False BULL
+2015-11-20 57.59 RICH FY15E $4.18 Q3 FY15 39.6 11.8 32.2 37.1 28.7 -19.1 False BULL
+2015-11-27 58.1 RICH FY15E $4.18 Q3 FY15 38.1 9.5 32.2 40.0 27.8 -19.1 False BULL
+2015-12-04 56.05 RICH FY15E $4.18 Q3 FY15 44.7 14.3 32.2 44.5 32.8 -15.7 False BULL
+2015-12-11 50.87 FAIR FY15E $4.18 Q3 FY15 62.1 25.6 32.2 51.2 46.7 -12.9 False BULL
+2015-12-18 49.74 FAIR FY15E $4.18 Q3 FY15 64.3 25.6 32.2 50.5 50.4 -12.9 False BULL
+2015-12-24 53.25 RICH FY15E $4.18 Q3 FY15 54.3 19.7 32.2 33.1 40.8 -12.9 False BULL
+2015-12-31 52.04 RICH FY15E $4.18 Q3 FY15 60.8 25.3 32.2 42.7 44.4 -12.9 False BULL
+2016-01-08 49.17 FAIR FY15E $4.18 Q3 FY15 76.3 28.8 32.2 50.9 53.3 -12.9 False BULL
+2016-01-15 47.86 FAIR FY15E $4.18 Q3 FY15 85.8 32.8 32.2 58.5 58.0 -12.9 False BULL
+2016-01-22 48.51 FAIR FY15E $4.18 Q3 FY15 83.5 30.3 32.2 57.6 56.5 -12.9 False BULL
+2016-01-29 50.51 FAIR FY15E $4.18 Q3 FY15 78.7 26.9 32.2 52.7 50.9 -12.9 False BULL
+2016-02-04 54.36 RICH FY16E $4.3 Q4 FY15 65.1 16.5 32.2 52.9 40.7 -12.9 False BULL
+2016-02-12 54.2 RICH FY16E $4.3 Q4 FY15 60.0 12.8 32.2 52.5 41.5 -12.9 False BULL
+2016-02-19 56.01 RICH FY16E $4.3 Q4 FY15 56.2 9.1 32.2 51.4 37.3 -12.9 False BULL
+2016-02-26 57.27 RICH FY16E $4.3 Q4 FY15 51.8 4.6 32.2 51.0 34.6 -12.9 False BULL
+2016-03-04 57.95 RICH FY16E $4.3 Q4 FY15 44.6 5.7 32.2 49.7 33.3 -12.9 False BULL
+2016-03-11 60.13 RICH FY16E $4.3 Q4 FY15 46.2 4.1 32.2 43.8 28.7 -12.9 False BULL
+2016-03-18 63.47 RICH FY16E $4.3 Q4 FY15 35.1 -3.7 32.2 39.0 22.2 -12.9 False BULL
+2016-03-24 62.37 RICH FY16E $4.3 Q4 FY15 33.0 1.3 32.2 36.5 24.6 -12.9 False BULL
+2016-04-01 63.66 RICH FY16E $4.3 Q4 FY15 33.0 1.3 32.2 38.8 22.3 -12.9 False BULL
+2016-04-08 59.91 RICH FY16E $4.3 Q4 FY15 34.8 3.2 32.2 49.9 30.0 -13.5 False BULL
+2016-04-15 62.83 RICH FY16E $4.3 Q4 FY15 30.6 -1.6 32.2 42.8 24.0 -13.6 True BULL
+2016-04-22 62.99 RICH FY16E $4.3 Q4 FY15 33.1 1.0 32.2 44.6 23.9 -13.6 False BULL
+2016-04-29 63.27 RICH FY16E $4.3 Q1 FY16 27.9 -5.8 32.2 42.5 23.3 -13.6 True BULL
+2016-05-06 61.3 RICH FY16E $4.3 Q1 FY16 30.1 -3.8 32.2 44.1 27.2 -17.1 True BULL
+2016-05-13 60.87 RICH FY16E $4.3 Q1 FY16 33.6 -4.2 32.2 39.3 28.1 -17.1 False BULL
+2016-05-20 59.8 RICH FY16E $4.3 Q1 FY16 39.5 2.9 32.2 41.6 30.4 -17.1 False BULL
+2016-05-27 61.63 RICH FY16E $4.3 Q1 FY16 34.9 1.0 32.2 35.8 26.6 -17.1 False BULL
+2016-06-03 61.45 RICH FY16E $4.3 Q1 FY16 33.1 -1.5 32.2 32.9 26.9 -17.1 False BULL
+2016-06-10 61.62 RICH FY16E $4.3 Q1 FY16 38.3 1.4 32.2 38.9 26.7 -17.1 False BULL
+2016-06-17 61.62 RICH FY16E $4.3 Q1 FY16 36.5 -2.3 32.2 36.2 26.8 -17.1 False BULL
+2016-06-24 58.03 RICH FY16E $4.3 Q1 FY16 40.4 0.5 32.2 52.6 34.7 -17.1 False BULL
+2016-07-01 60.27 RICH FY16E $4.3 Q1 FY16 32.1 -1.7 32.2 48.4 29.6 -17.1 True BULL
+2016-07-08 61.92 RICH FY16E $4.3 Q1 FY16 30.6 -3.4 32.2 41.4 26.1 -17.1 True BULL
+2016-07-15 63.83 RICH FY16E $4.3 Q1 FY16 29.4 -4.5 32.2 36.3 22.2 -17.1 True BULL
+2016-07-22 63.38 RICH FY16E $4.3 Q1 FY16 30.2 -3.0 32.2 35.4 23.0 -17.1 True BULL
+2016-07-29 63.41 RICH FY16E $4.3 Q1 FY16 34.7 0.7 32.2 37.8 23.0 -17.1 False BULL
+2016-08-03 64.24 RICH FY16E $4.3 Q2 FY16 33.7 -2.0 32.2 33.4 21.6 -17.1 False BULL
+2016-08-12 67.21 RICH FY16E $4.3 Q2 FY16 26.2 -7.8 32.2 25.5 16.5 -17.1 True BULL
+2016-08-19 67.66 RICH FY16E $4.3 Q2 FY16 26.1 -8.8 32.2 26.5 15.9 -17.1 True BULL
+2016-08-26 67.32 RICH FY16E $4.3 Q2 FY16 27.7 -9.0 32.2 23.7 16.8 -17.1 True BULL
+2016-09-02 67.54 RICH FY16E $4.3 Q2 FY16 29.4 -7.9 32.2 29.0 16.8 -17.1 True BULL
+2016-09-09 63.57 RICH FY16E $4.3 Q2 FY16 38.6 -0.7 32.2 43.6 24.4 -17.1 False BULL
+2016-09-16 62.35 RICH FY16E $4.3 Q2 FY16 46.7 6.4 32.2 49.0 27.2 -17.1 False BULL
+2016-09-23 63.31 RICH FY16E $4.3 Q2 FY16 46.6 6.8 32.2 42.7 25.6 -17.1 False BULL
+2016-09-30 65.71 RICH FY16E $4.3 Q2 FY16 38.5 -0.4 32.2 36.3 21.3 -17.1 False BULL
+2016-10-07 64.48 RICH FY16E $4.3 Q2 FY16 41.1 2.7 32.2 31.4 23.9 -17.1 False BULL
+2016-10-14 63.3 RICH FY16E $4.3 Q2 FY16 32.8 -1.3 32.2 37.9 26.4 -17.1 False BULL
+2016-10-21 63.71 RICH FY16E $4.3 Q2 FY16 28.0 -5.6 32.2 41.1 25.6 -17.1 True BULL
+2016-10-28 62.38 RICH FY16E $4.3 Q2 FY16 22.3 -7.1 32.2 50.1 28.0 -20.5 True BULL
+2016-11-02 60.88 RICH FY16E $4.2 Q3 FY16 27.3 -7.0 32.2 57.3 30.9 -20.5 True BULL
+2016-11-11 67.31 RICH FY16E $4.2 Q3 FY16 14.6 -18.3 32.2 46.2 18.3 -20.5 True BULL
+2016-11-18 64.15 RICH FY16E $4.2 Q3 FY16 21.5 -8.2 32.2 51.7 24.0 -20.5 True BULL
+2016-11-25 66.81 RICH FY16E $4.2 Q3 FY16 16.5 -6.8 32.2 47.7 19.0 -20.5 True BULL
+2016-12-02 67.76 RICH FY16E $4.2 Q3 FY16 19.0 -10.9 32.2 45.4 17.3 -20.5 True BULL
+2016-12-09 69.53 RICH FY16E $4.2 Q3 FY16 7.8 -12.9 32.2 42.8 14.3 -20.5 True BULL
+2016-12-16 68.06 RICH FY16E $4.2 Q3 FY16 9.2 -10.3 32.2 47.9 16.6 -20.5 True BULL
+2016-12-23 68.26 RICH FY16E $4.2 Q3 FY16 2.7 -8.3 32.2 49.0 16.0 -25.0 True BULL
+2016-12-30 67.09 RICH FY16E $4.2 Q3 FY16 7.3 -8.0 32.2 51.3 17.8 -26.7 True BULL
+2017-01-06 68.01 RICH FY16E $4.2 Q3 FY16 6.2 -9.2 32.2 49.8 15.9 -26.7 True BULL
+2017-01-13 68.66 RICH FY16E $4.2 Q3 FY16 7.7 -10.7 32.2 47.7 14.4 -26.7 True BULL
+2017-01-20 67.93 RICH FY16E $4.2 Q3 FY16 11.3 -10.6 32.2 50.5 15.3 -26.7 True BULL
+2017-01-27 70.95 RICH FY16E $4.2 Q3 FY16 5.4 -15.0 32.2 42.6 10.0 -26.7 True BULL
+2017-02-03 70.22 RICH FY17E $4.45 Q4 FY16 14.2 -7.9 32.2 45.3 10.8 -26.7 True BULL
+2017-02-10 71.0 RICH FY17E $4.45 Q4 FY16 12.0 -9.1 32.2 54.2 9.4 -26.7 True BULL
+2017-02-17 71.63 RICH FY17E $4.45 Q4 FY16 15.1 -7.1 32.2 53.7 8.3 -26.7 True BULL
+2017-02-24 72.39 RICH FY17E $4.45 Q4 FY16 16.7 -5.4 32.2 49.5 7.1 -26.7 True BULL
+2017-03-03 71.93 RICH FY17E $4.45 Q4 FY16 15.9 -5.9 32.2 37.4 7.8 -26.7 True BULL
+2017-03-10 72.49 RICH FY17E $4.45 Q4 FY16 14.8 -4.8 32.2 31.1 7.0 -26.7 True BULL
+2017-03-17 73.25 RICH FY17E $4.45 Q4 FY16 15.2 -7.7 32.2 9.8 5.8 -26.7 True BULL
+2017-03-24 72.84 RICH FY17E $4.45 Q4 FY16 13.7 -10.0 32.2 6.9 6.5 -26.7 True BULL
+2017-03-31 74.15 RICH FY17E $4.45 Q4 FY16 13.8 -10.3 32.2 14.6 4.6 -26.7 True BULL
+2017-04-07 74.57 RICH FY17E $4.45 Q4 FY16 16.8 -10.2 32.2 11.1 4.1 -26.7 True BULL
+2017-04-13 73.51 RICH FY17E $4.45 Q4 FY16 19.3 -9.8 32.2 15.7 5.8 -26.7 True BULL
+2017-04-21 73.85 RICH FY17E $4.45 Q4 FY16 20.6 -7.4 32.2 13.2 5.4 -26.7 True BULL
+2017-04-28 75.64 RICH FY17E $4.45 Q4 FY16 15.8 -11.7 32.2 18.7 3.2 -26.7 True BULL
+2017-05-03 76.33 RICH FY17E $4.6 Q1 FY17 13.6 -13.9 32.2 15.5 2.4 -26.7 True BULL
+2017-05-12 76.68 RICH FY17E $4.6 Q1 FY17 11.4 -13.4 32.2 9.0 2.1 -26.7 True BULL
+2017-05-19 78.01 RICH FY17E $4.6 Q1 FY17 6.0 -18.2 32.2 6.6 0.4 -26.7 True BULL
+2017-05-26 77.56 RICH FY17E $4.6 Q1 FY17 4.9 -16.3 32.2 14.4 1.0 -26.7 True BULL
+2017-06-02 77.88 RICH FY17E $4.6 Q1 FY17 0.7 -16.2 32.2 18.7 0.5 -26.7 True BULL
+2017-06-09 75.74 RICH FY17E $4.6 Q1 FY17 9.6 -12.7 32.2 35.0 3.3 -26.7 True BULL
+2017-06-16 76.8 RICH FY17E $4.6 Q1 FY17 7.2 -15.7 32.2 24.7 1.9 -26.7 True BULL
+2017-06-23 76.88 RICH FY17E $4.6 Q1 FY17 13.4 -11.8 32.2 22.2 1.9 -26.7 True BULL
+2017-06-30 77.83 RICH FY17E $4.6 Q1 FY17 12.1 -13.4 32.2 21.2 0.8 -26.7 True BULL
+2017-07-07 79.36 RICH FY17E $4.6 Q1 FY17 8.1 -19.5 32.2 18.7 -1.0 -26.7 True BULL
+2017-07-14 80.61 RICH FY17E $4.6 Q1 FY17 5.6 -21.0 32.2 20.9 -2.5 -26.7 True BULL
+2017-07-21 78.97 RICH FY17E $4.6 Q1 FY17 6.1 -18.4 32.2 27.1 -0.4 -26.7 True BULL
+2017-07-28 78.43 RICH FY17E $4.6 Q1 FY17 9.0 -17.5 32.2 27.7 0.4 -26.7 True BULL
+2017-08-02 74.1 RICH FY17E $4.6 Q2 FY17 12.5 -10.0 32.2 34.1 6.2 -26.7 True BULL
+2017-08-11 71.48 RICH FY17E $4.6 Q2 FY17 16.2 -7.5 32.2 51.7 10.0 -26.7 True BULL
+2017-08-18 71.2 RICH FY17E $4.6 Q2 FY17 14.3 -9.0 32.2 51.2 10.4 -26.7 True BULL
+2017-08-25 70.7 RICH FY17E $4.6 Q2 FY17 14.1 -6.6 32.2 55.3 11.1 -26.7 True BULL
+2017-09-01 71.63 RICH FY17E $4.6 Q2 FY17 18.3 -3.8 32.2 54.1 9.5 -26.7 True BULL
+2017-09-08 72.14 RICH FY17E $4.6 Q2 FY17 21.0 -4.1 32.2 48.9 8.6 -26.7 True BULL
+2017-09-15 76.91 RICH FY17E $4.6 Q2 FY17 19.0 -5.5 32.2 42.8 1.9 -26.7 True BULL
+2017-09-22 78.1 RICH FY17E $4.6 Q2 FY17 12.2 -11.6 32.2 36.1 0.3 -26.7 True BULL
+2017-09-29 76.79 RICH FY17E $4.6 Q2 FY17 13.4 -8.4 32.2 40.8 1.9 -26.7 True BULL
+2017-10-06 77.75 RICH FY17E $4.6 Q2 FY17 7.2 -12.6 32.2 43.3 0.5 -26.7 True BULL
+2017-10-13 78.53 RICH FY17E $4.6 Q2 FY17 8.8 -11.6 32.2 45.9 -0.6 -26.7 True BULL
+2017-10-20 78.93 RICH FY17E $4.6 Q2 FY17 9.7 -10.2 32.2 46.6 -1.1 -26.7 True BULL
+2017-10-27 79.77 RICH FY17E $4.6 Q2 FY17 12.4 -8.7 32.2 40.9 -1.8 -26.7 True BULL
+2017-11-01 81.51 RICH FY17E $4.6 Q3 FY17 14.6 -8.4 32.2 35.9 -3.6 -26.7 True BULL
+2017-11-10 77.92 RICH FY17E $4.6 Q3 FY17 23.7 -0.1 32.2 56.5 1.3 -26.7 True BULL
+2017-11-17 75.64 RICH FY17E $4.6 Q3 FY17 26.9 1.9 32.2 62.8 4.9 -26.7 False BULL
+2017-11-24 75.92 RICH FY17E $4.6 Q3 FY17 25.0 1.5 32.2 71.7 4.9 -26.7 False BULL
+2017-12-01 77.7 RICH FY17E $4.6 Q3 FY17 24.4 1.6 32.2 64.5 2.9 -26.7 False BULL
+2017-12-08 77.29 RICH FY17E $4.6 Q3 FY17 25.8 3.3 32.2 61.7 3.8 -26.7 False BULL
+2017-12-15 77.29 RICH FY17E $4.6 Q3 FY17 26.5 4.0 32.2 59.9 4.4 -26.7 False BULL
+2017-12-22 77.51 RICH FY17E $4.6 Q3 FY17 27.2 3.3 32.2 59.6 4.8 -26.7 False BULL
+2017-12-29 79.01 RICH FY17E $4.6 Q3 FY17 25.5 0.5 32.2 57.2 3.4 -26.7 False BULL
+no 2-year horizon yet: 0 [] []
+
+### What the labels suggest for 2014-2017 (hypotheses only)
+
+- **RICH held on 141 of 194 dates, all but one of the first 56 among them.** From 2014-01-10 to 2015-01-23 every RICH lagged SPY, by 2 to 39 points; from 2016-10-21 to 2017-11-10 all 56 did, by up to 21.
+- **It failed around the low.** Between 2015-07-02 and 2016-04-08, at $48-67, every date but two FAIR ones missed its call, on the upside each time. The 14 FAIR dates returned 39% to 86% over two years, and all cleared the hurdle.
+- **The label hardly varied, so it says little.** With 194 of 208 dates RICH, the calls ran like "always RICH". BEAR at -65% a year (2008 to 2009) kept every date from being CHEAP, also at $47.86 in January 2016, at the 12th
+  percentile of its own P/E range.
+- **The P/E percentile ranked the dates far better than the class** (rank correlation with the two-year return -0.87, with the return over SPY -0.88; the distance to the panic floor -0.72 and -0.81). Below the 40th percentile 24
+  of 25 dates cleared the hurdle and all 25 beat SPY; from the 60th up 2 of 126 cleared and 7 beat it. In 2010-2013 the floor distance ranked the dates in the same direction.
+- **The signals did not help:** the proxy composite has -0.24 with the return, organic sales growth -0.70. The best quarters came before the weakest returns, and the reverse.
+- **The scenarios were too wide again:** two years later 143 of 208 prices lay nearest BULL, 65 BASE, none BEAR or XBULL.
+- **The sensitivity without 2009 in the growth rules** would have called 21 of these dates CHEAP, all between 2015-02-04 and 2016-02-19. That was computed before any outcome. It is not a reason to change the rule: any change means a new method version and a full
+  re-run across tickers.
+
+**What could be used from this, once tested elsewhere:** for a cyclical-looking industrial whose guide moves by a few per cent a year, the price's place in its own ten-year P/E range said more than the class, while one recession year in the
+window fixed the bear case. A reader could look at the percentile and the robustness line first when the label has not changed for a year. These are overlapping two-year windows on one stock, effectively two or three independent
+observations, and they are not evidence for a rule.
