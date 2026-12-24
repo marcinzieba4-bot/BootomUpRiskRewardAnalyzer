@@ -1488,7 +1488,7 @@
     "Total revenues | 1,992 | 2,131 | 513 | (49) | 4,587"
    ],
    "fcf_b": 0.652,
-   "revenue_note": "total revenues, each year from the latest filing that reports them ('Revenues' to FY2001, without customer reimbursements; 'Total revenues' from the FY2002 statement of income, which adds the reimbursements back to 2000 under EITF 01-14: a seam between 1999 and 2000, as published; 'Total revenue' from the FY2010 10-K)",
+   "revenue_note": "total revenues, each year from the latest filing that reports them ('Revenues' to FY2001, without customer reimbursements; 'Total revenues' from the FY2002 statement of income, which adds the reimbursements back to 2000 under EITF 01-14: a seam between 1999 and 2000, as published)",
    "fcf_label": "FY09",
    "fcf_note": "net cash provided by operating activities from continuing operations $850.0M less capital expenditures $198.0M (the statement of cash flows)",
    "cash_return_text": "purchases of treasury stock $175.0M in 2009 (the statement of cash flows); no dividend",

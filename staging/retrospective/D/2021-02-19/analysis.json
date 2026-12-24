@@ -14,7 +14,7 @@
    {
     "theme": "ENERGY_TRANSITION",
     "status": "live, company-acknowledged; no market read",
-    "reason": "Live: Dominion's own FY2020 10-K says 'Wexpro’s gas development and production operations serve over half of Questar Gas’ gas supply requirements in accordance with the Wexpro Agreement and the Wexpro II Agreement, comprehensive agreements with the states of Utah and Wyoming.' and, of the greenhouse gas rules its fossil-fuelled fleet faces, 'However, such expenditures, if material, could make the Companies’ facilities uneconomical to operate, result in the impairment of assets, or otherwise adversely affect the Companies’ results of operations, financial performance or liquidity.' The stock trades at 18.5x FY21E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Dominion's gas reserves and fossil units specifically."
+    "reason": "Live: Dominion's own FY2019 10-K says 'Wexpro’s gas development and production operations serve over half of Questar Gas’ gas supply requirements in accordance with the Wexpro Agreement and the Wexpro II Agreement, comprehensive agreements with the states of Utah and Wyoming.' and, of the greenhouse gas rules its fossil-fuelled fleet faces, 'However, such expenditures, if material, could make the Companies’ facilities uneconomical to operate, result in the impairment of assets, or otherwise adversely affect the Companies’ results of operations, financial performance or liquidity.' The stock trades at 18.5x FY21E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Dominion's gas reserves and fossil units specifically."
    }
   ],
   "evidence": []
@@ -320,5 +320,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-16"
+ "generated": "2026-12-24"
 }

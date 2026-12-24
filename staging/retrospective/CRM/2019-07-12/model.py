@@ -123,7 +123,7 @@ SOURCES = [
         "filed": "the price series' split event, first traded on the new basis 2013-04-18",
         "title": "Yahoo Finance CRM price series: the four-for-one split of 2013-04-18 (split event 4:1)",
         "url": "https://finance.yahoo.com/quote/CRM/history",
-        "supports": "the four-for-one split, effective 2013-04-18, public on its day in the price data (the FY2014 10-K's XBRL later tags the ratio: StockholdersEquityNoteStockSplitConversionRatio1 = 4)"
+        "supports": "the four-for-one split, effective 2013-04-18, public on its day in the price data"
     },
     {
         "id": "Y0",

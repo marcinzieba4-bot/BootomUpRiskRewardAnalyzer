@@ -14,7 +14,7 @@
    {
     "theme": "OFFSHORE",
     "status": "live, company-acknowledged; no market read",
-    "reason": "Live: IBM's own FY2013 10-K names Indian service providers among its services competitors: 'The company competes with broad based competitors including: Accenture, Amazon.com, Inc., Computer Sciences Corporation, Fujitsu and Hewlett-Packard Company (HP); India-based service providers; the consulting practices of public accounting firms; and many companies that primarily focus on local markets or niche service areas.' IBM runs its own global delivery ('The company's competitive advantages in the services business include its global reach and scale, global delivery model, best-of-breed process and industry skills, extensive technology expertise, services assets, an ability to deliver integrated solutions that can address clients' needs in any environment and a strong set of relationships with clients and strategic business partners worldwide.'). Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for IBM specifically."
+    "reason": "Live: IBM's own FY2012 10-K names Indian service providers among its services competitors: 'The company competes with broad based competitors including: Accenture, Amazon.com, Inc., Computer Sciences Corporation, Fujitsu and Hewlett-Packard Company (HP); India-based service providers; the consulting practices of public accounting firms; and many companies that primarily focus on local markets or niche service areas.' IBM runs its own global delivery ('The company's competitive advantages in the services business include its global reach and scale, global delivery model, best-of-breed process and industry skills, extensive technology expertise, services assets, an ability to deliver integrated solutions that can address clients' needs in any environment and a strong set of relationships with clients and strategic business partners worldwide.'). Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for IBM specifically."
    },
    {
     "theme": "CLOUD",
@@ -214,5 +214,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-02"
+ "generated": "2026-12-24"
 }

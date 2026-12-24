@@ -268,6 +268,7 @@ def build(as_of, facts, raw, spx, engine, out):
     for p in public:                                   # a print public on AS_OF must match its raw (as published) figures
         check_print(p)
     h = copy.deepcopy(vintages[-1])                    # latest annual history public on AS_OF
+    tenk = h["fy_label"].replace("FY", "FY20")         # the 10-K the vintage's words come from: a Q4 release moves fy_label on before the year's 10-K is public
     h.setdefault("eps_excluded", {})
     # (IBM 2022-2026) a year excluded from the EPS history (FY2022, distorted) is still reported
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h["eps_excluded"]}
@@ -510,7 +511,7 @@ def build(as_of, facts, raw, spx, engine, out):
     why = h["why"]
     if "competitors" in off:     # the FY2008 10-K names Indian service providers among GTS's and GBS's competitors (the ACN encoding)
         watch = [{"theme": "OFFSHORE", "status": "live, company-acknowledged; no market read",
-                  "reason": (f"Live: IBM's own {h['fy_label'].replace('FY', 'FY20')} 10-K names Indian service providers among its "
+                  "reason": (f"Live: IBM's own {tenk} 10-K names Indian service providers among its "
                              f"services competitors: '{off['competitors']}' IBM runs its own global delivery ('{off['own_delivery']}'). "
                              "Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore "
                              "substitution for IBM specifically.")}]

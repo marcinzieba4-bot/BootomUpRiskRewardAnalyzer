@@ -238,6 +238,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]                                   # latest annual history public on AS_OF
+    tenk = h["fy_label"].replace("FY", "FY20")         # the 10-K the vintage's words come from: a Q4 release moves fy_label on before the year's 10-K is public
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
@@ -344,7 +345,7 @@ def build(as_of, facts, raw, spx, engine, out):
         val_word = ("a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median")
         stage = "transition"
         watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
-                  "reason": (f"Live: NextEra Energy's own FY20{h['fy_label'][2:]} 10-K says '{h['reserves_quote']}' and, of greenhouse "
+                  "reason": (f"Live: NextEra Energy's own {tenk} 10-K says '{h['reserves_quote']}' and, of greenhouse "
                              f"gas limits on its fossil-fuelled units, '{h['transition_quote']}' The stock trades at {close / eps_now:.1f}x "
                              f"{fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the "
                              "market pricing decarbonisation of NextEra Energy's gas reserves and fossil units specifically.")}]

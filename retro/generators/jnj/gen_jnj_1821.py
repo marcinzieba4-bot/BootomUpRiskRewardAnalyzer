@@ -749,8 +749,7 @@ for q, acc, sid, tx, tb, nxt in REL:
     if q == "Q4 2017":
         notes.append("the quarter's loss carries the provisional tax charge of the 2017 tax legislation, as published")
     if q == "Q4 2020":
-        notes.append("fiscal 2020's fourth quarter had 14 weeks (fiscal 2020 ended January 3, 2021, the FY2020 10-K's cover), as "
-                     "published")
+        notes.append("fiscal 2020's fourth quarter had 14 weeks (fiscal 2020 ended January 3, 2021), as published")
     if q == "Q4 2021":
         pass
     if notes:

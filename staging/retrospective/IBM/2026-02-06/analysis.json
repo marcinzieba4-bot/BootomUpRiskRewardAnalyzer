@@ -14,7 +14,7 @@
    {
     "theme": "OFFSHORE",
     "status": "live, company-acknowledged; no market read",
-    "reason": "Live: IBM's own FY2025 10-K names Indian service providers among its services competitors: 'Our broad-based competitors include: Accenture, Capgemini, India-based service providers, management consulting firms, the consulting practices of public accounting firms, engineering service providers, and many companies that primarily focus on local markets or niche service areas.' IBM runs its own global delivery ('We differentiate from other providers by bringing together incumbency with enterprises, deep expertise in technology, industries and business processes, a broad go-to-market reach including an ecosystem of partners and alliances, and a strong focus on innovation.'). Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for IBM specifically."
+    "reason": "Live: IBM's own FY2024 10-K names Indian service providers among its services competitors: 'Our broad-based competitors include: Accenture, Capgemini, India-based service providers, management consulting firms, the consulting practices of public accounting firms, engineering service providers, and many companies that primarily focus on local markets or niche service areas.' IBM runs its own global delivery ('We differentiate from other providers by bringing together incumbency with enterprises, deep expertise in technology, industries and business processes, a broad go-to-market reach including an ecosystem of partners and alliances, and a strong focus on innovation.'). Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for IBM specifically."
    },
    {
     "theme": "CLOUD",
@@ -226,5 +226,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-02"
+ "generated": "2026-12-24"
 }

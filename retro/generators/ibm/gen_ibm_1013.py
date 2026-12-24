@@ -324,8 +324,9 @@ for fy in TENK:
                          + "; ".join(f"{a}-{b} {t}" if a != b else f"{a} {t}" for a, b, t in spans)
                          + "; the FY2009 10-K restates 2005-2008 for the participating securities guidance (FSP EITF 03-6-1), the "
                            "years before as published, 2001 on as the FY2005 10-K restates them for SFAS 123(R): seams as published; "
-                           "no discontinued operations in 2008-2012, so from the FY2011 10-K the five-year comparison's diluted EPS is "
-                           "from continuing operations); " + one_off_note(fy),
+                           f"no discontinued operations in 2008-{fy}"
+                         + (", so from the FY2011 10-K the five-year comparison's diluted EPS is from continuing operations" if fy >= 2011 else "")
+                         + "); " + one_off_note(fy),
         "shares_note": "diluted weighted-average shares, millions (each year from the latest statement of earnings that reports it; "
                        "2005-2006 before the FSP EITF 03-6-1 revision, as no later statement reports them)",
         "margin_signal_name": "Pre-tax margin change", "kind": "DURABLE",
