@@ -104874,6 +104874,11 @@ the company's name, or its days were, so changes of objective between results we
 
 **Four Friday releases** (2010-07-30, 2011-07-29, 2012-04-20, 2013-10-25) were public in the morning: news items of 10:34, 09:55, 08:28 and 08:00 report them. Those days' models use them (the rule of 2008-08-01).
 
+**Terms of use, read on 2026-12-24.** DILA: Licence Ouverte 2.0, reuse allowed with attribution. se.com and bnains.org: no clause against data mining, automated extraction or use for AI (read by the coordinating
+session). tradingsat.com: its terms (bfmtv.com/info/cgu/) reserve the usual copyright and private use and have no such clause, but its robots.txt shuts out GPTBot, ChatGPT-User and CCBot by name, which can be read as a reservation against
+AI training. Only a day and an hour come from it, no figure and no text in a model. For three of the four Fridays the deposit times of DILA's index (07:29, 08:00 and 08:30) say the same. Only 2011-07-29 rests on it alone (its
+files carry a later stamp): without it that day's model would miss the results and the next one would fall on 2011-08-02 instead of 08-05.
+
 **Prices.** The annual reports' highs, lows and last prices of 2009 to 2012 match to the cent on the share basis of their day. Yahoo lacks the short sessions of 24 and 31 December 2010 and 2012, so
 those two years' last prices (€112.00, €54.83) are not compared and two weeks are built on 23 and 30 December 2010, one on 28 December 2012.
 
