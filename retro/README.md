@@ -104612,6 +104612,20 @@ November 2013). The interim report of 2014-05-09 gives the day of the next relea
 **Checks.** Verbatim 708/708; point-in-time validation passes on all 29 dates; controls 8: all change dates on or after their publication, 0 change an earlier date; leak scan 0 hits (positive control 343 of 343); forward
 references 5 and self-text misses 8, the same as before this range. **Firewall:** 0 files changed and no planted text at 2014-01-10, 01-28, 05-07 and 07-28 (314 to 343 models). Models of each vintage and print were read by eye.
 
+**Taking up the work if a permitted source appears.** Needed, each from a source whose robots.txt and terms permit this use:
+
+| Results release | Day |
+|---|---|
+| Q3 FY2014 | 2014-07-31 (provisional, financial calendar in the SEC-filed interim report of 2014-05-09) |
+| Q4 FY2014 | 2014-11-06 (provisional, the same calendar) |
+| Q1, Q2, Q3 and Q4 FY2015 | 2015-01-27, 05-07, 07-30 and 11-12 |
+| Q1, Q2, Q3 and Q4 FY2016 | 2016-01-25, 05-04, 08-04 and 11-10 |
+| Q1, Q2, Q3 and Q4 FY2017 | 2017-01-31 (evening), 05-04, early August (day not confirmed) and 11-09 |
+
+Also the annual reports for FY2014 to FY2017, each published some weeks after its Q4 release, and any announcement between releases that changes an outlook. The days from 2015 on are pointers from web search listings and from the
+deleted copies, not facts of the sheet: read each from the document itself. The releases are titled "Earnings Release" with the quarter and fiscal year. All of them are needed for the full range; a run of releases without gaps from Q3 FY2014 on opens the dates up to the first one missing. Then write
+a generator that runs `gen_sie_2014.py` in memory, move `NO_SOURCE_FROM` in `build_sie.py` to the first release still missing, and read the new segment structure and the themes live from 2015 before building.
+
 **Judgement calls that could carry hindsight:**
 - the FY2014 outlook read as a bound (29 classes): the rule was fixed for the "at least" outlooks of 2011 and applied to this very sentence in the 2013 models, before this range was built;
 - which hosts count as permitted, which decides 179 dates; it was decided on the hosts' terms, not on what their documents say.
