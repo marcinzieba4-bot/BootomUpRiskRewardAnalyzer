@@ -1,4 +1,4 @@
-# FER 2015-2021: findings
+# FER 2015-2026: findings
 
 **Hindsight only.** These are labels computed after the models were built, validated, committed and firewalled. They are hypotheses to test on
 other tickers and periods, never inputs (retro/README.md, "FER 2014-2017"). Returns are in euros with the flexible dividend's cash price; the
@@ -95,3 +95,92 @@ Hindsight only, computed after the 209 models, the README part and the firewall 
 - The windows overlap: 209 weekly dates hold about four independent two-year periods, one of them the pandemic.
 - The BUY result holds two years of EPS on two bases as its anchor. Leaving FY2017 out, a test that EUR 14M decides, moves 73 tiers.
 - The value that the market paid for (the 407 ETR, the Texas managed lanes, the sale of Services) is hardly in an EPS that was a loss in two of the four years. RICH measures the anchor as much as the share.
+
+# 2022-2026
+
+Hindsight only, computed after the 259 models, the README part and the firewall result were committed (retro/README.md, "FER 2022-2026"). Prices to 2026-12-22, completed closes only.
+A two-year result exists for the 155 dates to 2024-12-20, a one-year result for the 207 to 2025-12-19 and a six-month result for the 233 to 2026-06-19. The rest are open: their
+blanks are not results. Yahoo's dividend of 2023-07-05 is EUR 0.043 short of the company's, about 0.15 points on the windows that hold it.
+
+## Results by class and period
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 17 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -9.0 | 0/0 |
+| FAIR | 22 | +27.6 | +17.8 | +79.0 | +35.7 | n/a | n/a | +52.3 | -25.2 | 0/5 |
+| RICH | 220 | +26.5 | +7.6 | +57.2 | +18.0 | +96.4 | +32.5 | +37.0 | -15.0 | 5/150 |
+| 2022 H1 | 25 | +15.9 | +18.7 | +51.3 | +27.2 | +81.3 | +40.0 | +26.7 | -15.0 | 0/25 |
+| 2022 H2 | 27 | +22.5 | +7.8 | +56.9 | +8.0 | +118.0 | +32.1 | +39.0 | -11.0 | 0/27 |
+| 2023 H1 | 26 | +30.6 | +3.3 | +58.4 | +13.8 | +120.7 | +45.5 | +38.5 | -11.0 | 0/26 |
+| 2023 H2 | 26 | +28.9 | -1.1 | +72.7 | +22.1 | +85.0 | +18.5 | +42.0 | -14.6 | 0/26 |
+| 2024 H1 | 26 | +23.0 | +8.1 | +72.4 | +30.8 | n/a | n/a | +41.8 | -15.4 | 0/26 |
+| 2024 H2 | 26 | +34.9 | +17.9 | +46.3 | +13.0 | n/a | n/a | +48.6 | -26.0 | 5/25 |
+| 2025 H1 | 26 | +40.4 | +18.0 | n/a | n/a | n/a | n/a | +29.9 | -31.6 | 0/0 |
+| 2025 H2 | 26 | +3.0 | -7.9 | n/a | n/a | n/a | n/a | +4.3 | -31.6 | 0/0 |
+| 2026 H1 | 26 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -30.1 | 0/0 |
+| 2026 H2 | 25 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -11.2 | 0/0 |
+| all | 259 | +26.7 | +7.6 | +57.6 | +18.4 | +96.4 | +32.5 | +37.3 | -15.0 | 5/155 |
+
+2-year scenario landing by class: CHEAP None 17, FAIR BULL 5, FAIR None 17, RICH BULL 38, RICH None 70, RICH XBULL 112 (None: the two-year window is still open)
+
+(`python3 retro/generators/fer/findings_tables.py --from 2022-01-01 --to 2026-12-31`; medians. The open windows' drawdowns run to the last close only.)
+
+## What the labels say
+
+- **RICH was wrong nearly every week.** 145 of the 150 scored RICH dates missed the call: the median date returned +57.2% in two years, 18 points ahead of SPY. The worst scored date, 2024-10-18, returned +18.4%.
+- **The five FAIR dates of spring 2024 missed the other way.** They returned a median +79.0%, far above the band that FAIR expects.
+- **No CHEAP date can be judged yet.** All 17 are in 2026. The first, 2026-03-20, was down 9.6% after six months, 28 points behind SPY, as the share fell to 43.22 on 2026-10-15. At the last close, 57.30, the median CHEAP
+  date is up about 13% before dividends.
+- **The tier said nothing here.** 153 of the 155 scored dates are AVOID, and 147 of them cleared the 32% hurdle. The pattern of 2015-2021, in which ACCUMULATE and BUY beat AVOID, has no dates to repeat itself on.
+- **The price level stopped ranking the dates.** Rank correlation with the two-year return: price +0.01 (it was -0.58 and -0.71), adjusted gap +0.13, P/E percentile +0.09.
+- **The signals stayed weak:** like-for-like sales +0.38, 407 ETR traffic +0.22, order book -0.06, EBITDA margin -0.10, EBIT margin -0.15.
+- **The EPP floor was never near.** No date saw the floor within two years; the low of the window was a median 78% above it.
+
+## What to doubt
+
+- The windows overlap: 155 weekly dates hold about one and a half independent two-year periods, both in one long rise from 23 to 63 euros.
+- The anchor lagged the company. EUR 0.61, 0.32 and 0.60 stood for a group whose value lies in the 407 ETR and the US managed lanes, and whose two largest years (2021 and 2024) are out as one-off gains. RICH measured that gap.
+- The classes of 2026 rest on FY2025's EUR 1.21 and on 2022's P/E of about 150. Without FY2025 there would be no CHEAP date in the sample.
+
+# Across 2015-2026
+
+Hindsight only: 617 dates, 513 of them scored over two years (`python3 retro/tools/all_years_summary.py FER`; `--check` proves the tables below).
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| FAIR | 5 | 0 (0%) | 33% | +79.0% | +35.7 | 100% |
+| RICH | 508 | 216 (43%) | 42% | +24.6% | +5.2 | 55% |
+| All | 513 | 216 (42%) |  | +24.7% | +5.5 | 56% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2015 | 18.96-23.14 | 0/0/45 | -2.9% | -28.6 | 0 | 45 of 45 |
+| 2016 | 16.15-20.14 | 0/0/52 | +6.4% | -30.1 | 0 | 52 of 52 |
+| 2017 | 16.95-20.75 | 0/0/52 | +27.1% | +3.4 | 24 | 20 of 52 |
+| 2018 | 16.30-19.77 | 0/0/52 | +37.9% | +21.6 | 37 | 4 of 52 |
+| 2019 | 18.02-27.18 | 0/0/52 | +8.8% | -38.2 | 0 | 52 of 52 |
+| 2020 | 18.57-29.87 | 0/0/53 | +14.5% | -21.2 | 2 | 38 of 53 |
+| 2021 | 19.80-27.56 | 0/0/52 | +24.5% | +22.1 | 8 | 0 of 52 |
+| 2022 | 22.82-26.83 | 0/0/52 | +54.0% | +13.9 | 51 | 0 of 52 |
+| 2023 | 25.22-33.02 | 0/0/52 | +62.6% | +17.5 | 52 | 0 of 52 |
+| 2024 | 33.22-41.00 | 0/5/46 | +59.7% | +23.2 | 46 | 5 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 47 | +35.9% | +15.7 | 72% |
+| tier ACCUMULATE | 30 | +43.2% | +27.5 | 73% |
+| tier WATCHLIST | 43 | +26.7% | +6.3 | 63% |
+| tier AVOID | 393 | +21.6% | +1.9 | 52% |
+| price above the EPP floor | 513 | +24.7% | +5.5 | 56% |
+| label holds in every robustness variant | 440 | +22.1% | +2.1 | 52% |
+| label changes in some variant | 73 | +46.3% | +22.7 | 81% |
+
+- **The label carried no information in twelve years.** 508 of the 513 scored dates are RICH, and RICH held on 216 of them (43%), as often as RICH said every week would. CHEAP said every week would have held on 296 (58%).
+- **The calls were right while earnings and price stood still, and wrong through the rise.** RICH held on every scored date of 2015, 2016 and 2019 and on 38 of 53 in 2020; it held on none of 2021 to 2023.
+- **Within a year the price ranked the dates, across the years it did not.** A lower price was the better entry in nine of ten years, but over all dates the sign is wrong (+0.34), because the share went from 16 to 41 euros over the scored dates.
+- **The adjusted gap (+0.59) and the composite (+0.58) have the right sign over all dates.** Year by year they fail in three and four of ten, so much of it is the drift of both with time.
+- **ACCUMULATE and BUY beat AVOID** (medians +43.2% and +35.9% against +21.6%), on 77 dates, 64 of them in 2016 to 2018.
+- **The anchor is the finding.** Seven of the twelve full years from 2014 to 2025 are out or were losses for at least a time, so one to five years of EPS carry every class. Where the EPS in use was the highest of its history, RICH held on 182
+  of 262 dates; where it was lower, on 34 of 246.
+- **Hypotheses only,** to test on other tickers and periods and never to fold into FER's method or fact sheet: (1) for a holder of equity-accounted concessions, the dividends that the projects pay may be a better anchor than net profit; (2) a class
+  that rests on fewer than three usable years of EPS may deserve a flag of its own; (3) a year whose EPS is a small fraction of its neighbours' lifts the 90th percentile of the P/E range for a decade, and XBULL with it.
