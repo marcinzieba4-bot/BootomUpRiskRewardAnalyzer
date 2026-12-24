@@ -3,8 +3,9 @@
 Temporary file of the coordinating session session_01XUZFMhcTYeLeDyuxfFpUks; it leaves the repository before the merge. T is your ticker,
 RANGE your years; your session's first message names both, the base branch and the notes of the session before you.
 
-BASE. The checkout is the branch of T's previous range. Do not merge other branches and do not open a pull request; the coordinating session
-merges. The checkout is sparse (retro/, data/, scripts/, reports/, routines/, staging/retrospective/T/): read any other path with
+BASE. The checkout is the coordinating session's branch claude/loving-bell-8m4dqh with T's previous ranges merged in, and with the corrections of
+Yahoo's series in retro/retro_tool.py (SIE.DE, MBG.DE, SU.PA, ETN; read their docstrings if T is one of them). It also holds finished ranges of other
+tickers of the batch: not yours to read. Do not merge other branches and do not open a pull request; the coordinating session merges. The checkout is sparse (retro/, data/, scripts/, reports/, routines/, staging/retrospective/T/): read any other path with
 `git show HEAD:<path>`. Read CLAUDE.md first, then only these parts of retro/README.md, by line range: "The one rule" (24-60), "Retro method r2"
 (61-303), "Adding dates" (`grep -n "^### Adding dates" retro/README.md`), T's own section (`grep -n "^## T (" retro/README.md`, to
 `<!-- end of T -->`), and T's paragraph in retro/TICKERS.md (between the T notes markers). Never load README.md or TICKERS.md whole.
@@ -75,3 +76,6 @@ ERRORS IN AN EARLIER RANGE. If a filing shows that an earlier range of T holds a
 SOURCES OUTSIDE THE SEC. Read a host's robots.txt before you use it, take nothing from a site that closes itself to robots or reserves its content
 against AI training, nothing behind a human check, and query no register interface whose terms bar it. If no permitted source holds a document, refuse
 the dates that need it (gate, GATE.md) and say which document would reopen them.
+Known by 2026-12-24: www.eqs-news.com is closed to AI bots; the French register's /api/ and fr.ftp.opendatasoft.com are closed, while the publisher's own
+server https://echanges.dila.gouv.fr/OPENDATA/AMF/ is open (Licence Ouverte 2.0: name the source, the full URL, the file and its date); an `origin.`,
+`cms.` or staging address of a site that refuses us is a way around its block, so leave it alone.

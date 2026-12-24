@@ -1,0 +1,54 @@
+# Batch BA, ETN, RTX, SIE, SU, AIR, RHM, ORLY, ADS, MBG: state of the coordinating session
+
+Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh. Temporary folder: retro/briefs/ leaves the repository before the merge.
+
+- **The owner's condition** (start once the other coordinators have finished): met on 2026-12-24 01:35 UTC, pull request 22, collection 1850d3ac7f, 155 stocks
+  with models. DSV's place (151st) is empty until the owner answers a source question in the other chat.
+- **Each finished range:** SCRATCH=<dir> chk.sh T RANGE BASE_REF, read its log, terms.sh T, then fin.sh (merge and push). Next range from the finished branch,
+  with LATER_RANGES.md, T's LATER_POINTERS and the closing notes of the session before.
+- **Index:** 100,911,642 bytes for 140,289 entries; GitHub refuses more than 104,857,600. This batch needs one entry per line instead of indented JSON
+  (same content): one change to rebuild_index in retro/retro_tool.py at the final merge. Told to the owner on 2026-12-23.
+- **Final step:** all_years_summary --check for the ten, index, remove retro/briefs, merge the collection branch if it moved, pull request into
+  claude/peaceful-feynman-bldrsl, merge.
+
+| Ticker | Range | Session | Started (UTC) | State |
+|---|---|---|---|---|
+| BA | 2008-2009 | session_01XUZFMnFeJFx619FtUstU8R | 12-24 01:36 | running |
+| ETN | 2008-2009 | session_01XUZFMnJ5QHVaHYDBEug34S | 12-24 01:36 | merged 12-24 (203f0cf2be0): 105 dates, CHEAP 54, RICH 39, FAIR 12 |
+| RTX | 2008-2009 | session_01XUZFMkpK2KmGWYZNvQw6FU | 12-24 01:36 | running |
+| SIE | 2008-2009 | session_01XUZFMmXvJnnBSCDGtbwY5R | 12-24 01:36 | running |
+| SU | 2008-2009 | session_01XUZFMjTU7aoHanQ6Bgwyvt | 12-24 01:37 | running |
+| AIR | 2008-2009 | session_01XUZFMjxnyjhCeY4ALoUT6X | 12-24 01:37 | running |
+| RHM | 2008-2009 | session_01XUZFMisnZw2mph1rMqgzv8 | 12-24 01:37 | running |
+| ORLY | 2008-2009 | session_01XUZFMkVkokJbs1Z4zqKVss | 12-24 01:37 | merged 12-24 (8caeb45cae7): 105 dates, CHEAP 105; CSK in the growth holds 29 of them (the UNP and SHW rule) |
+| ADS | 2008-2009 | session_01XUZFMmxPEVXvMpkB7NBqC6 | 12-24 01:37 | merged 12-24 (fa998557a64): 35 dates, 70 refused; CHEAP 26, FAIR 6, RICH 3 |
+| MBG | 2008-2009 | session_01XUZFMhwfTcLkFQcTMokD68 | 12-24 01:37 | running |
+| ETN | 2010-2013 | session_01XUZFMjQS4Evmpr41cZbW6M | 12-24 02:00 | running |
+
+## Decisions given to sessions
+
+- 2026-12-24, SU (and AIR): the French register's site and file host are not used. Read first-hand on 2026-12-24: fr.ftp.opendatasoft.com/robots.txt closes the whole
+  host to every robot, and www.info-financiere.gouv.fr/robots.txt closes `/api/`. My briefs had named the register, and I had queried its `/api/`
+  twice on 2026-12-23 before reading that line; both briefs are corrected. SU made one listing query and downloaded no file. No
+  exception is needed: the publisher's own open-data server, echanges.dila.gouv.fr/OPENDATA/AMF/, holds the same files (found by SU; checked here: no
+  robots.txt, open index, Licence Ouverte 2.0 in the publisher's access sheet, attribution asked). SU and AIR use that. The merged SGO and OR series
+  link to the closed host: reported to the owner, not changed here; their links could be pointed at this server.
+
+- 2026-12-24, SIE, MBG (asked by both), SU and ETN: Yahoo's series corrected in `retro/retro_tool.py`, in the decoded chart only, in one commit on the
+  coordinating branch (the four sessions merge it; use it as BASE_REF in chk.sh). Factors without an event: SIE.DE 1.03196 before 2013-07-08 and
+  1.109312 before 2020-09-28, MBG.DE 1.202288 before 2021-12-10, SU.PA 1.012041 before 2007-03-08. Every close from 2002 (SIE), 1999 (MBG) and 2000
+  (SU) is on its tick with them. SIE.DE: EUR 0.534 of 2010-02-08 was never paid (6-K 0000950123-10-042522). ETN: $0.073 of 2020-05-13 is $0.73 (10-Q
+  0001551182-20-000167). Old and new tool give the same closes and dividends for 19 other symbols; EA not compared (its price host answered 403;
+  its code path returns before these functions).
+- 2026-12-24, SIE: the 3-for-2 split of 2001-04-30 (Yahoo lists no event) stays out of the correction, as the session asked: its P/E windows start in
+  1998, and the 20-Fs restate the earlier highs, lows and EPS for the split, so prices and EPS agree.
+- Open for SU: Yahoo lists EUR 2.292 on 2014-05-14 and EUR 0.19 on 2018-05-02. Neither fits its neighbours. Scoring only; the SU session names the
+  declared amounts with their sources, then they are corrected in the shared tool before any outcome that crosses those days is computed.
+- 2026-12-24, RHM: irpages2.eqs.com (the company's investor-relations file host) may be used, disclosed in the README. Checked here: every path that
+  does not exist answers 503 with one static page, robots.txt and `/` included, while a real report answers 303 to ir-api.eqs.com (robots.txt 404)
+  and then 200. So no rule is stated; it is not the 404 case of pdf.dfcfw.com, and the README must say 503. www.eqs-news.com is closed to AI bots.
+- 2026-12-24, ADS: 35 of 105 dates can be built, 70 are refused for want of six interim reports (9M 2007, Q1 and H1 2008, Q1, H1 and 9M 2009).
+  Searched here as well: only an August 2007 call transcript (H1 2007) turned up on the company's open host. Copies on `origin.` and `cms.` addresses
+  of adidas-group.com are not used: the main site refuses us, and they would go around that. The owner was asked whether they can supply the six files.
+  Quarterly documents on the open host start again by 2013 at the latest, so check 2010-2012 before opening the 2010-2013 session. Searched on 12-24 on
+  the open host by report title, English and German: the six are not there; q2_2013_en is, though no page links to it.

@@ -5693,7 +5693,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   BA (in progress)
 <!-- BA notes end -->
 <!-- ETN notes start -->
-  ETN (in progress)
+  ETN (Eaton Corporation, NYSE: ETN, CIK 31277) is in staging for 2008-2009: 105 weekly dates, 2008-01-04 to 2009-12-31, none refused. Calendar year; the EMR
+  builder with Eaton's encodings. EPS is GAAP from continuing operations (each 10-K's ten-year summary); the company's operating EPS leaves out integration charges that recur every year,
+  so it is display only. Current-year EPS is the midpoint of the net income per share guide. BASE is the company's end-market outlook plus the dollars by which it expects to outgrow
+  them; a next-quarter outlook comes first. The Axcelis shares paid on 2000-12-29 are a distribution: Yahoo's 10000:8677 is undone for the days before 2001-01-02. The builder refuses
+  dates from 2011-03-01 (Yahoo's next factor). Before extending, read "Extending to 2010 and later" in the README section. FINDINGS.md and every outcome.json are hindsight.
 <!-- ETN notes end -->
 <!-- RTX notes start -->
   RTX (in progress)
@@ -5718,10 +5722,22 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   RHM (in progress)
 <!-- RHM notes end -->
 <!-- ORLY notes start -->
-  ORLY (in progress)
+  ORLY (O'Reilly Automotive, Inc., Nasdaq: ORLY, CIK 898173), the hundred-and-sixty-fifth ticker, sits in `staging/retrospective/ORLY` (2008-01-04 to 2009-12-31, 105 dates,
+  none refused). Its builder is `retro/build_orly.py` (the TGT builder on a calendar year), its sheet comes from `retro/generators/orly/gen_orly.py`. EPS takes the company's figures without one-off
+  items: 2004 $1.09, 2005 $1.41, 2008 $1.64 (reported $1.48), and the guides of 2008-2009 on the same basis. The releases guide EPS and comparable store sales, never total sales, so BASE is the
+  latest quarter's sales growth. CSK Auto (closed 2008-07-11) stays in it as published: BASE runs +65% to +82%/yr from Q3 FY08 to Q2 FY09. That call holds 29 classes that comparable store sales
+  would make RICH or FAIR. Releases count from EDGAR's acceptance, up to three trading days after the evening they were announced for. No dividend; the share count grows.
+  CHEAP and BUY on all 105 dates. Next: the Q4 FY09 release and the FY2009 10-K. Outcomes and FINDINGS.md are hindsight only.
 <!-- ORLY notes end -->
 <!-- ADS notes start -->
-  ADS (in progress)
+  ADS (adidas AG, Xetra: ADS, Yahoo ADS.DE, euros), the hundred-and-sixty-sixth ticker, sits in `staging/retrospective/ADS` (2008-2009; README "ADS",
+  `gen_ads.py`, sources AD1-AD10). 35 of 105 weekly dates built, 70 refused: the nine-month 2007, Q1 and half-year 2008 and Q1, half-year and
+  nine-month 2009 releases are on no source the rules allow (`GATE.md`; www.adidas-group.com refuses this environment). Sources: the annual reports
+  linked on company.adidas.com and ad hoc releases on presseportal.ch. Not used: GlobeNewswire, fashionnetwork.com, ots.at, eqs-news.com. EPS is
+  diluted as published, continuing operations for 2004 and 2005: €2.57 (FY07), €3.07 (FY08), per share after the 4-for-1 split of 2006-06-06.
+  Outlooks are words and one-sided bounds, no field; the "approaching 10.0%" operating margin of November 2008 is a guided step. BASE is
+  currency-neutral sales growth for the year so far. Signals as NKE's: the adidas brand's order backlogs, gross margin, currency-neutral sales,
+  inventories less sales, operating margin. CHEAP 26 (every date from 2008-11-07), FAIR 6, RICH 3 (spring 2008).
 <!-- ADS notes end -->
 <!-- MBG notes start -->
   MBG (in progress)
