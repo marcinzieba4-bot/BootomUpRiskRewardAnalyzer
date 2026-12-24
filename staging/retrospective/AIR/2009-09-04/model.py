@@ -109,14 +109,6 @@ SOURCES = [
         "supports": "Q2 2009 and first-half figures, 2009 outlook"
     },
     {
-        "id": "ES5",
-        "published": "2008-05-13",
-        "filed": "registered with the CNMV (Spain) as no. 26254 on 2008-05-13 at 11:07, before the Paris close; read in no. 26256, registered 2008-05-13 at 12:40",
-        "title": "EADS release on the A380 production programme",
-        "url": "https://www.cnmv.es/",
-        "supports": "A380 deliveries planned for 2008 and 2009"
-    },
-    {
         "id": "W0",
         "published": "2009-09-04",
         "title": "Yahoo Finance daily prices of the Euronext Paris share (euros) and the S&P 500, truncated at AS_OF",
@@ -180,7 +172,7 @@ NEXT_PRINT      = 'Q3 2009 print'
 SHARE_GAIN_TEXT = 'Franchise: FY08 revenues +10.6%, EBIT* €2,830M against €52M; Airbus 59% of revenues; order book €391B (+10.4%)'
 BALANCE_TEXT    = 'FY08 year-end net cash €9.19B, FY08 free cash flow before customer financing €2.89B, dividend €0.20 a year'
 VOLUMES_TEXT    = "Airbus delivered 138 aircraft in Q2 2009 (122 a year before); EBIT*: the release's quarter table prints €679M; its division table and the first half less the first quarter give €656M"
-DATED_NOTES     = ['A400M: €191 million charged to EBIT* in the first half of 2009; the launch nations keep to the programme while negotiations run to the end of the year (first-half 2009 release).', "A380: 12 deliveries planned in 2008 (13 before) and 21 in 2009 (25 before); the cost isn't yet known (release of 2008-05-13)."]
+DATED_NOTES     = ['A400M: €191 million charged to EBIT* in the first half of 2009; the launch nations keep to the programme while negotiations run to the end of the year (first-half 2009 release).', 'A380: 14 deliveries expected in 2009; the costs are still higher than planned (first-half 2009 release).']
 CAPITAL_RETURN  = 'dividend €0.20 a year'
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = "Disruption theme: none live"

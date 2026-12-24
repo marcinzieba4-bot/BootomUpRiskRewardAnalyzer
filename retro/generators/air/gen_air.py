@@ -442,6 +442,8 @@ NOTES = [
     note("a400m", C408, "A400M: €704 million charged to EBIT* in 2008; the launch customer may claim termination of the whole contract from 1 April 2009 (full-year 2008 release)."),
     note("a400m", C109, "A400M: €120 million charged to EBIT* in Q1 2009; the seven launch nations agreed on a three-month moratorium to the end of June 2009 (first-quarter 2009 release)."),
     note("a400m", C209, "A400M: €191 million charged to EBIT* in the first half of 2009; the launch nations keep to the programme while negotiations run to the end of the year (first-half 2009 release)."),
+    note("a380", C408, "A380: 12 delivered in 2008, as planned; higher costs are charged to the programme (full-year 2008 release)."),
+    note("a380", C209, "A380: 14 deliveries expected in 2009; the costs are still higher than planned (first-half 2009 release)."),
     note("a400m", C309, "A400M: €224 million charged to EBIT* in the first nine months of 2009, €2.4 billion provided so far; South Africa withdraws its order for eight (nine-month 2009 release)."),
 ]
 quote(C308, "actualizará el cargo del A400M, para el que se registraron 341 millones de euros en el tercer trimestre de 2008")
@@ -449,6 +451,9 @@ quote(C109, "las siete naciones de lanzamiento han acordado un período de morat
 quote(C109, "La repercusión de -120 millones de euros en el EBIT* del primer trimestre")
 quote(C209, "-191 millones de euros en los seis primeros meses")
 quote(C209, "para permitir que continúen las negociaciones hasta final de año")
+quote(C408, "For the A380 programme, Airbus achieved its goal of delivering 12 aircraft in 2008")
+quote(C408, "The underlying business strength is partially offset by A380 charges, reflecting an unexpected increase of cost")
+quote(C209, "Airbus espera entregar 14 A380 en 2009. Los costes del A380 son aún más altos de lo previsto")
 quote(C309, "EADS lamenta la decisión del Gobierno de Sudáfrica de retirarse del programa A400M y cancelar su pedido de ocho aviones.")
 
 # ══════════════════════════════════════════════════════════════════
