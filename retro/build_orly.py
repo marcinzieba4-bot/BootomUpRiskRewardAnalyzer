@@ -11,10 +11,13 @@ auto-parts retail signals in the LOW layout (retro/templates/orly_engine.py.tmpl
 The fiscal year is the calendar year. The method r2 inputs map as follows (retro/README.md, "ORLY"):
   - current-FY EPS: the midpoint of the latest EPS range a filing gives for the year, on the company's basis without the charges of the
     CSK purchase where it gives one; no range: the last full year's EPS stands,
-  - forward revenue growth: no filing guides total sales, so the latest quarter's sales growth as published, an acquisition included;
-    the comparable-store ranges are shown and drive nothing,
-  - no margin guide: no guided step, and the margin signal takes the latest quarter's change,
-  - no dividend; the share count grows, so the buyback term is negative.
+  - forward revenue growth: the year's total revenue guide in dollars (releases from February 2011), read as growth on the last full
+    year's sales; before it no filing guides total sales, so the latest quarter's sales growth as published, an acquisition included;
+    no filing guides the next quarter's sales, and the comparable-store ranges are shown and drive nothing,
+  - the year's operating margin guide (from February 2011) is a guided step from the last full year's margin and sets the margin signal;
+    before it no step, and the signal takes the latest quarter's change,
+  - no dividend; the share count grows over the decade, so the buyback term is negative,
+  - a share repurchase authorization between two reports replaces the text on the return of cash.
 A Q4 release adds its year to the history, which keeps the ten years to the latest one ("Adding dates", step 4).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
@@ -25,6 +28,7 @@ Output goes to staging/retrospective/ORLY until the series is added to the archi
 
 Usage
   python3 retro/build_orly.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_orly.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_orly.py 2008-02-26
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ORLY/<AS_OF>
 """
@@ -50,6 +54,23 @@ ENGINE_THRESHOLDS = {"comps": (0, 3, 7, 10), "gross_margin": (-170, -70, 30, 130
                      "inventory_gap": (51, 25, -1, -8), "op_margin": (-520, -250, 20, 130)}
 RULE_T_KEYS = {"comps": (1, False), "gross_margin": (10, False), "sales": (1, False), "inventory_gap": (1, True),
                "op_margin": (10, False)}           # (rounding unit, lower is better)
+
+
+# words of the frozen engine that speak of a year without a sales or margin guide, or of a company that buys back nothing
+GUIDED_WORDS = [
+    ("# forward revenue growth (the latest quarter: no filing guides sales)", "# forward revenue growth (the year's sales guide)"),
+    ("# the latest quarter's growth carried forward", "# the guided growth, the guided margin step and the share count"),
+    ("{FWD_BASIS_SHORT} growth and the share count)", "{FWD_BASIS_SHORT}, guided margin step and the share count)"),
+    ("# the EPS check runs on the last full year's operating margin less", "# the EPS check runs on the guided operating margin less last year's"),
+]
+BUYBACK_WORDS = [("{CAPITAL_RETURN}: where the cash goes instead\")", "{CAPITAL_RETURN}\")")]
+
+
+def swap(engine, words):
+    for old, new in words:
+        assert engine.count(old) == 1, old
+        engine = engine.replace(old, new)
+    return engine
 
 
 def fiscal_year(day):
@@ -121,7 +142,7 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(int(k) for k in h["eps_normalized"]) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is live for an auto parts chain in 2008-2009: an event needs its encoding decided first
+    # no disruption theme in taxonomy_eras.json is live for an auto parts chain in 2008-2013 (CLOUD is scoped to enterprise IT): an event needs its encoding decided first
     if any(e["published"] <= as_of for e in facts["events"]):
         sys.exit(f"{as_of}: the ORLY builder has no encoding for events; decide one first")
     if not prints:
@@ -171,20 +192,37 @@ def build(as_of, facts, raw, spx, engine, out):
     else:                                    # no EPS range for the year in a filing: the last full year's EPS stands (rollover rule)
         eps_now = eps_hist[cur_fy - 1]
         eps_label = f"{fy_e} EPS, {last_fy}'s figure standing (no guide in a filing)"
-    # no filing guides total sales: the latest quarter's growth as published, an acquisition included (the AVGO, FCX and NVDA rule)
-    fwd = [latest["sales_pct"]] * 2
-    fwd_label = f"no {fy_now} sales guide, {latest['quarter']} sales"
-    fwd_short, fwd_period = f"{latest['quarter'][:2]} sales", latest["quarter"]
-    fwd_kind = f"no sales guide in numbers: {latest['quarter']} sales growth as reported" + (f" ({latest['growth_note']})" if latest.get("growth_note") else "")
-    fy_rev_label = f"{latest['quarter']} sales growth applied to the year (no {fy_now} sales guide)"
+    # the year's revenue and margin guides, each a level: growth on the last full year's sales, a step from its operating margin (the LOW rule)
+    gr = next((g for g in reversed(guides) if "rev_guide_usd_b" in g), None)
+    gm = next((g for g in reversed(guides) if "op_margin_guide_pct" in g), None)
+    prev_rev = h["revenue_usd_b"][str(cur_fy - 1)]
+    if gr:
+        fwd = [round((v / prev_rev - 1) * 100, 1) for v in gr["rev_guide_usd_b"]]
+        fwd_label, fwd_short, fwd_period = f"{fy_now} sales guide", f"{fy_now} sales guide", fy_now
+        lo, hi = gr["rev_guide_usd_b"]
+        fwd_kind = f"fiscal-year total revenue guide, ${lo:g}-{hi:g}B on {last_fy}'s ${prev_rev:.2f}B ({gr['doc']}); no next-quarter sales guide"
+        fy_rev_label = f"{fy_now} sales guide, midpoint"
+        fy_rev = sum(gr["rev_guide_usd_b"]) / 2
+    else:   # no filing guides total sales: the latest quarter's growth as published, an acquisition included (the AVGO, FCX and NVDA rule)
+        fwd = [latest["sales_pct"]] * 2
+        fwd_label = f"no {fy_now} sales guide, {latest['quarter']} sales"
+        fwd_short, fwd_period = f"{latest['quarter'][:2]} sales", latest["quarter"]
+        fwd_kind = f"no sales guide in numbers: {latest['quarter']} sales growth as reported" + (f" ({latest['growth_note']})" if latest.get("growth_note") else "")
+        fy_rev_label = f"{latest['quarter']} sales growth applied to the year (no {fy_now} sales guide)"
+        fy_rev = prev_rev * (1 + fwd[0] / 100)
     if guides:
         bits = [f"EPS ${eps_rng(*ge['eps_guide'])} ({ge['eps_guide_note']}; {ge['doc']})" if ge else f"no {fy_now} EPS range in a filing"]
+        if gr:
+            bits.append(f"sales ${gr['rev_guide_usd_b'][0]:g}-{gr['rev_guide_usd_b'][1]:g}B, {fwd[0]:+g}% to {fwd[1]:+g}% on {last_fy}'s ${prev_rev:.2f}B ({gr['doc']})")
+        if gm:
+            bits.append(f"operating margin {gm['op_margin_guide_pct'][0]:g}-{gm['op_margin_guide_pct'][1]:g}% and gross margin {gm['gross_margin_guide_pct'][0]:g}-{gm['gross_margin_guide_pct'][1]:g}% ({gm['doc']})")
         if gw:
             bits.append(f"{gw['fy_words']} ({gw['doc']})")
         guide_text = f"{fy_now} guide: " + "; ".join(bits)
     else:
         guide_text = f"{fy_now}: no guide in a filing yet"
     prev_margin = h["prev_fy_op_margin"]
+    margin_base = round(sum(gm["op_margin_guide_pct"]) / 2, 3) if gm else prev_margin
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -217,6 +255,14 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── text from facts only: the step of the CSK Auto purchase public on AS_OF, until the vintage that reports it ──
     steps = [x for x in facts["deal"] if h["published"] < x["published"] <= as_of]
     cat3 = (f"(3) {fy_now} EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" if ge else f"(3) A {fy_now} EPS guide in a filing — none yet")
+    # the return of cash: a repurchase authorization announced after the vintage, or after the latest print, replaces its text
+    caps = [c for c in facts.get("capital", []) if c["published"] <= as_of]
+    cap_h = next((c for c in reversed(caps) if c["published"] > h["published"]), None)
+    cap_p = next((c for c in reversed(caps) if c["published"] > latest["published"]), None)
+    cap_h_text = cap_h["text"] if cap_h else h["cash_return_text"]
+    if cap_h and cap_h["published"] < latest["published"]:
+        cap_h_text, cap_h = latest["cash_return_text"], None      # a print after it gives the newer figures
+    cap_p_text = cap_p["text"] if cap_p else latest["cash_return_text"]
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp): "
             "where expense deleverage shows first")
 
@@ -231,7 +277,7 @@ def build(as_of, facts, raw, spx, engine, out):
     renames = [n for n in facts.get("company_names", []) if h["published"] < n["published"] <= as_of]
     company = renames[-1]["name"] if renames else h["company"]
     exchange = h["exchange"]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [x["source"] for x in steps]
+    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [x["source"] for x in steps] + [c["source"] for c in (cap_h, cap_p) if c]
            + [n["source"] for n in renames] + [public[i - 1]["source"]])
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "OR0", "published": as_of, "title": "Yahoo Finance daily prices, ORLY and S&P 500, truncated at AS_OF",
@@ -318,18 +364,18 @@ EPS_LABEL       = {R(eps_label)}
 FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_kind}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-MARGIN_GUIDED   = False   # no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
-FY_MARGIN_BASE  = {prev_margin}
-FY_REVENUE_B    = {rev[max(rev)] * (1 + fwd[0] / 100):.3f}
+MARGIN_GUIDED   = {bool(gm)}   # {"the year's operating margin guide: BASE adds the guided step and the signal uses it" if gm else "no margin guide in numbers, so no guided step; the signal uses the latest quarter's change"}
+FY_MARGIN_BASE  = {margin_base}{"   # " + fy_now + " operating margin guide, midpoint (" + gm["doc"] + ")" if gm else ""}
+FY_REVENUE_B    = {fy_rev:.3f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
 SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}% on {comps_fy}, {stores_txt}; {latest['quarter'].split()[0]} gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")}
-BALANCE_TEXT    = {R(f"Cash ${latest['cash_b'] * 1000:,.0f}M and debt ${latest['debt_b'] * 1000:,.0f}M at {latest['period_end']}, {h['fcf_label']} free cash flow {'-' if h['fcf_b'] < 0 else ''}${abs(h['fcf_b']) * 1000:,.0f}M, {h['cash_return_text']}")}
+BALANCE_TEXT    = {R(f"Cash ${latest['cash_b'] * 1000:,.0f}M and debt ${latest['debt_b'] * 1000:,.0f}M at {latest['period_end']}, {h['fcf_label']} free cash flow {'-' if h['fcf_b'] < 0 else ''}${abs(h['fcf_b']) * 1000:,.0f}M, {cap_h_text}")}
 VOLUMES_TEXT    = {R(volumes)}
-CAPITAL_RETURN  = {R(latest["cash_return_text"])}
+CAPITAL_RETURN  = {R(cap_p_text)}
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = 'Disruption theme: none live'
 THEME_SIGNAL_TRIGGER = 'No live disruption theme'
@@ -338,6 +384,11 @@ KEY_TRIGGER_TAIL     = 'The bear needs repair\\n  work deferred and price compet
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
+    # the engine's words for a year guided in sales and margin, and for a company that buys back stock (words only: no number changes)
+    if gr:
+        engine = swap(engine, GUIDED_WORDS)
+    if caps:
+        engine = swap(engine, BUYBACK_WORDS)
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)

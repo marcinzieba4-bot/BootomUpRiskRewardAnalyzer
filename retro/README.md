@@ -104623,7 +104623,7 @@ How far each call moves the classes (offline, before any outcome):
 
 <!-- end of RHM -->
 
-## ORLY (O'Reilly Automotive, Inc.): the hundred-and-sixty-fifth ticker, in staging, 2008-2009
+## ORLY (O'Reilly Automotive, Inc.): the hundred-and-sixty-fifth ticker, in staging, 2008-2013
 
 The ORLY series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/ORLY.json`), generator
 (`retro/generators/orly/gen_orly.py`), builder (`retro/build_orly.py`, the TGT builder on a calendar year) and engine (`retro/templates/orly_engine.py.tmpl`, the LOW signal
@@ -104714,6 +104714,86 @@ Judgement calls that could carry hindsight:
 **For the next range (2010-2013).** Start at the Q4 FY09 release and the FY2009 10-K (both early 2010). Append prints, guides and a vintage in a second generator that loads this sheet. Check that the 10-K still prints ten
 years on one basis, and decide again whether the adjusted EPS leaves out only charges of the purchase. The growth note on CSK ends with Q3 FY09. The builder has no encoding for sales or margin guides, buybacks as text
 of their own, withdrawals or theme events.
+
+### ORLY 2010-2013: the CSK investigation, dollar sales and margin guides, the first share repurchases
+
+```bash
+python3 -I retro/generators/orly/gen_orly_2010.py --filings <dir> --check   # loads the 2008-2009 sheet (hash-checked) and appends; the docstring lists the downloads
+python3 retro/build_orly.py --weekly 2010-01-01 2013-12-31                  # 209 dates, 2010-01-08 .. 2013-12-31, none refused
+python3 retro/generators/orly/controls_orly.py 2010-01-01 2013-12-31
+python3 retro/generators/orly/sens_orly_2010.py <scratch>
+```
+
+Read, by script and in excerpts: the 10-Ks of FY2009 to FY2012, every 8-K and the 10-Qs of 2010 to 2013. 476 strings pass `verbatim.py`. The 105 earlier models rebuild byte for byte. Method r2, the signals and the thresholds are unchanged.
+Decided on 2026-12-24, before any outcome of this range was computed:
+
+- **Prices.** Yahoo's series matches the 10-Ks' quarterly highs and lows of 2009-2012 to the cent, 32 of 32: from the FY2009 10-K on these are closing prices. For 2013 the 10-Qs' monthly average repurchase
+  prices (9 of 9) lie inside each month's range.
+- **Release dates: EDGAR's acceptance, as before.** Each release counts from the second trading day after its announced evening, three from the fourth (Q2 FY10, Q4 FY10, Q1 FY12). Dating by the evening moves one class (2012-04-27).
+- **History.** Each 10-K still prints ten years on one basis and restates none.
+- **EPS: the company's figure without one-offs, as before.** 2009 $2.26 (reported $2.23, CSK trade-name amortization); 2010 $3.05 (reported $2.95: a charge for the Justice Department's investigation of CSK's old accounts, less a gain
+  on a CSK note); 2011 $3.81 (reported $3.71: the January 2011 refinancing, less a repayment by a former CSK officer); 2012 $4.75, as reported. The adjustments are therefore no longer only charges of the CSK purchase. The guides of 2010 (from August)
+  and 2011 are read on the same basis. From February 2011 the filings compare 2010 with a 2009 of $2.23, no longer stripping the amortization; the published $2.26 stays, and $2.23 moves no class.
+- **Operating margin: adjusted where the company publishes it,** which it does from the Q2 FY10 release (the ACN rule): 2010 13.59% (reported 13.21%), 2011 14.92% (14.97%), and the quarters concerned with their year-ago figures.
+  The 2008-2009 models had no such figure to use.
+- **Sales and margin guides from the Q4 FY10 release (2011-02-23).** The year's total revenue in dollars is growth on last year's sales, and the year's operating margin is a guided step from last year's (the LOW rule). No filing guides the next quarter's
+  sales. Before that date BASE takes the latest quarter's sales growth. Ranges, midpoint growth and step:
+
+  | Year | Sales guide, first and last | Operating margin guide, first and last | EPS guide, first and last |
+  |---|---|---|---|
+  | FY10 | none | none | $2.50-2.56, $2.94-2.98 |
+  | FY11 | $5.7-5.8B, $5.75-5.85B | 13.9-14.4%, 14.4-14.6% | $3.37-3.47, $3.68-3.72 |
+  | FY12 | $6.15-6.25B, $6.15-6.20B | 15.0-15.5%, 15.5-15.8% | $4.27-4.37, $4.64-4.68 |
+  | FY13 | $6.6-6.7B, unchanged | 15.8-16.2%, 16.2-16.5% | $5.57-5.67, $5.91-5.95 |
+
+- **The guide update of 2012-06-27** (second-quarter comparable store sales +2.0% to +2.5% instead of 3% to 5%, EPS at the low end) gives no new figure for the year: dated words (the 2008-01-14 reading).
+- **Comparable store sales with the leap day,** as the release states them: +7.4% in Q1 FY12 and +0.6% in Q1 FY13; without it +6.1% and +1.9%, in the note.
+- **Share repurchases** start in 2011. Each authorization ($500 million on 2011-01-11, to $3.5 billion by 2013-05-30) is dated text that replaces "no share repurchase" until the next print. BASE keeps the ten-year share count, which still grew, so
+  the term stays negative: -3.1%/yr after the Q4 FY09 print, -1.4% at the end.
+- **Text only:** the holding company (2010-12-30, same registrant number and share), the end of the CSK investigation (2011-09-12), the agreement to buy the VIP stores (2012-12-19).
+- **DURABLE, risk 2,** on each 10-K's words. CLOUD goes live on 2012-10-30 but is scoped to enterprise IT, and no 10-K of the range names it. ECOMMERCE is not live before 2015: the FY2012 10-K speaks only of the company's own web shop. The watch
+  list stays empty.
+- **The FY2009 split by customer** (53% do-it-yourself) is the 10-K's figure for the core O'Reilly stores, applied to all sales in the bridge (display only).
+- **Adds nothing:** the trading-plan, credit, note-offering, rights-plan and annual-meeting 8-Ks, the 10-Q/A of May 2011 (it removes a remark on credit ratings) and the notices of release dates.
+
+**Checks.** `run` passes on 209 of 209 dates, no warning. `leak_scan --show 9999`: 1 hit, read: the close of 2010-06-18, $49.93, equals a later gross margin of 49.93%. `forward_refs`: 0. `selftext`: 0 misses.
+Controls: 75 altered facts, none changes an earlier date, all change the first weekly date on or after publication. Firewall: 0 files changed at 34 cutoffs (each print, vintage, authorization and step, 2010-01-01, 2012-10-30 and 2014-01-01); the
+planted facts now include a repurchase authorization and sales and margin guides.
+
+Seen in the build (method behaviour, not tuned):
+- **Classes: 140 CHEAP, 52 RICH, 17 FAIR.** By year (CHEAP/FAIR/RICH): 2010 50/2/0, 2011 47/0/5, 2012 30/14/8, 2013 13/1/39. **Tiers: 156 BUY, 45 ACCUMULATE, 7 WATCHLIST, 1 AVOID.**
+- The multiple runs from 15.4x (2010-02-19) to 24.5x (2012-04-27), the 16th to 100th percentile of a window whose median is 18.2-18.8x. The EPP floor is 14-15x, and the price is 6% to 64% above it.
+- BASE is +2.2%/yr after the Q4 FY09 print, +6.9% to +10.2% later in 2010 and +6.6% to +10.5% on the guides of 2011-2013.
+- 111 dates have a robustness variant in another class: from late 2011 the class often turns on one input.
+
+How far each call moves the classes (209 dates re-run with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| no EPS guide, the last full year's figure standing | 124 (116 to RICH, 8 to FAIR) | 172 |
+| EPS as reported throughout, history and guides | 43 (30 CHEAP to FAIR) | 79 |
+| no sales and margin guide, the latest quarter's figures to the end | 29 | 0 |
+| the sales guide kept, no guided margin step | 26 (all to a dearer class) | 0 |
+| comparable store sales in place of sales growth in every print | 7 (none where it sets BASE) | 0 |
+| operating margins as reported | 2 | 0 |
+| comparable store sales without the leap day | 2 | 0 |
+| releases dated by the evening announced | 1 | 1 |
+| 2009 EPS at $2.23 | 0 | 0 |
+| a five-year P/E window | 65 (to a dearer class) | 92 |
+| EPP floor at the 10th-percentile P/E | 8 | 0 |
+| no share-count term | 7 | 0 |
+| every data signal at its BEAR value | 157 | 0 |
+| every data signal at its XBULL value | 59 | 0 |
+
+Judgement calls that could carry hindsight:
+- the company's EPS without the investigation, the note gain, the refinancing and the officer's repayment (43 classes against reported EPS). The rule predates this ticker, and each figure is the company's own on the day;
+- the guided margin step, applied every year as the frozen rule does (26 classes);
+- the ten-year share count, which does not yet show the repurchases (7 classes without the term);
+- DURABLE, an empty watch list, and dating by acceptance (one class).
+
+**For the next range (2014-2017).** Start at the Q4 FY13 release and the FY2013 10-K (both early 2014), in a third generator that loads this sheet. The first weekly date is in the week after 2013-12-31. Releases from February 2011 on carry a guidance table; `table()` in `gen_orly_2010.py` reads it.
+The "Net income per common share" rows are "Earnings per share" since 2011, and the guide rows changed from "margin" to "as a percentage of sales" in 2013. ECOMMERCE goes live in 2015: it needs a reading from the 10-K's words, and the builder still refuses events. The ten-year table's
+pro forma block for 2003 leaves with the FY2013 10-K. Check whether an adjusted figure is still published and whether tax rules on share-based pay enter the guides.
 
 <!-- end of ORLY -->
 
