@@ -6353,6 +6353,11 @@
     "note": "a chip business Marvell bought in 2019 (MRVL 2018-2021); earliest hit of EDGAR full-text search over all filers (33 hits to 2021): the 8-K 0001193125-19-151755 accepted 2019-05-20 16:11 ET; no fact sheet, generator, builder or template of another ticker holds it"
    },
    {
+    "term": "XConn Technologies",
+    "first_seen": "2026-02-10",
+    "note": "a chip business Marvell bought in 2026 (MRVL 2022-2026); earliest hit of EDGAR full-text search over all filers (0 hits to 2024, 7 hits from 2025 to February 2026): the S-8 0001193125-26-044970 of 2026-02-10; no fact sheet, generator, builder or template of another ticker holds it"
+   },
+   {
     "term": "HEETS Creations",
     "first_seen": "2020-04-21",
     "approx": true,

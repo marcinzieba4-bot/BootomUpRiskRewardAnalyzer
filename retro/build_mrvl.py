@@ -16,7 +16,9 @@ The method r2 inputs (decided before any MRVL model was built; retro/README.md, 
     10-K, is excluded and takes the years before it, so the history starts with FY2005 and the P/E window on 2004-02-01 (the PFE 2003 and MU FY2003
     rule). FY2007, FY2008 and FY2016, losses, each leave only themselves (the XOM FY2020 rule), and so does FY2017, whose listed one-off charges
     exceed its income (the AAPL FY2002 test; the NKE FY2018 rule for a distorted latest year). FY2005 leaves the ten years with FY2015. FY2019 and
-    FY2021 are losses and FY2020 is distorted by one-off benefits (the AVGO FY2018 mirror of that test): each leaves only itself,
+    FY2021 are losses and FY2020 is distorted by one-off benefits (the AVGO FY2018 mirror of that test): each leaves only itself. So do FY2022
+    to FY2025, losses, and FY2026, whose gain on a business sold exceeds the rest of its income: from the FY2025 vintage FY2018 stands alone,
+    and the bounds rule stands in for what one year cannot measure,
   - current-FY EPS: no filing guides a full year, so the last full year in the history stands,
   - forward revenue growth: the next quarter's revenue where a filing guides it, as a dollar range against the year-ago quarter (the NVDA level rule)
     or as the growth on it that the filing states ('yoy_stated'), or as a change on the latest quarter ('seq_stated', FY2012 10-K: read on that
@@ -37,6 +39,7 @@ Usage
   python3 retro/build_mrvl.py --weekly 2010-01-04 2013-12-31      # the 2010-2013 dates
   python3 retro/build_mrvl.py --weekly 2014-01-06 2017-12-31      # the 2014-2017 dates
   python3 retro/build_mrvl.py --weekly 2018-01-01 2021-12-31      # the 2018-2021 dates
+  python3 retro/build_mrvl.py --weekly 2022-01-03 2026-12-18      # the 2022-2026 dates
   python3 retro/build_mrvl.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MRVL/20*/ --no-index
 """
@@ -80,6 +83,11 @@ HISTORY_COMMENT = """a later loss year is a gap in it, so there is no two-year r
 # BULL's rate; every other line is r2's."""
 HISTORY_COMMENT_RUN = """a later loss year is a gap in it, and growth is measured only
 # between years in it. It is long enough to measure every rule, so each line is r2's."""
+# no two consecutive years, or a single one: what else the bounds rule then stands in for (2024 on)
+HISTORY_COMMENT_APART = """a loss or distorted year is a gap in it, so there is neither a two-year run nor a
+# change between consecutive years to measure: XBULL is BULL's rate and BEAR the 0% cap; every other line is r2's."""
+HISTORY_COMMENT_ONE = """a loss or distorted year is a gap in it, and one usable year is left: no EPS change, CAGR
+# or two-year run to measure, so BEAR is the 0% cap and BULL and XBULL take BASE's rate; every other line is r2's."""
 # once FY2005 has left the ten fiscal years, nothing before the history takes part in it
 HISTORY_START = """Marvell's history starts
 # with FY2005 (FY2004, a loss, takes the years before it); """
@@ -480,6 +488,9 @@ CATALYST_4      = {R(cat4)}
     if any(y - 2 in eps_hist for y in eps_hist):      # the engine's comment on the history, once a two-year run can be measured
         assert engine.count(HISTORY_COMMENT) == 1, "the engine's comment on the history moved"
         engine = engine.replace(HISTORY_COMMENT, HISTORY_COMMENT_RUN)
+    elif not any(y - 1 in eps_hist for y in eps_hist):
+        assert engine.count(HISTORY_COMMENT) == 1, "the engine's comment on the history moved"
+        engine = engine.replace(HISTORY_COMMENT, HISTORY_COMMENT_ONE if len(eps_hist) == 1 else HISTORY_COMMENT_APART)
     if min(reported(h)) > 2005:
         assert engine.count(HISTORY_START) == 1, "the engine's comment on the history's start moved"
         engine = engine.replace(HISTORY_START, HISTORY_START_TEN)

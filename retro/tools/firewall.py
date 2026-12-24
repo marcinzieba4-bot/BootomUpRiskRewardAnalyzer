@@ -9961,7 +9961,7 @@ try:
                            # guide in dollars, one in stated growth and one in words for every quarter and year guided and for the quarter after the
                            # latest print, and from 2010 one as a change on the quarter before; a later revision of every print public before
                            # CUTOFF; a later note on each topic; a later event, split and dividend; a later reading of every theme and later
-                           # words on a lawsuit in the planted vintage; a later company name (MRVL 2008-2009, extended for MRVL 2010-2013 and MRVL 2018-2021)
+                           # words on a lawsuit in the planted vintage; a later company name (MRVL 2008-2009, extended for MRVL 2010-2013, 2018-2021 and 2022-2026)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max([int(y) for y in [*v0["eps_normalized"], *v0["eps_excluded"]]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff]) + 1
         fa = {"fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED",
@@ -9989,7 +9989,7 @@ try:
             f[k_].append({"published": later, "effective": later, "source": last["source"], "ratio": 7.0, "label": "PLANTED", "quote": "PLANTED"})
         f["company_names"].append({"name": "PLANTED", "published": later, "source": last["source"]})
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
-        v.update(theme_reads={k_: "PLANTED" for k_ in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}, action_text="PLANTED")
+        v.update(theme_reads={k_: "PLANTED" for k_ in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}, action_text="PLANTED")
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "pe_window_start")})
         v.update(kind="CYCLICAL", prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_gross_margin=1.0, prev_fy_sales_growth=-99.0, tax_rate=0.99, fcf_b=-99.0, dividend_annual=9.99,
                  groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"},
