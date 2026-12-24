@@ -105975,7 +105975,7 @@ Read and not used as a source: the ad hoc release of 2018-11-07 (its figures are
 | 2021 | 18 | 30 | 4 | 27.0x to 46.1x |
 
 Three things set the class. 2009's fall in EPS (-60.3%) is the bear case until it leaves the ten years on 2019-03-14; then 2014's -22.4%, and from 2021-03-11 2020's -77.8%. The four CHEAP dates of 2020 are the weeks of March and early April with the old outlook in force (15.9x on 2020-03-13).
-From May 2021 the share stood at 34 to 46 times a recovering EPS, the 80th to 90th percentile, and still reads FAIR or CHEAP because BASE doubles EPS each year: read those 34 dates as the margin step's, not as a view on the multiple.
+From May 2021 the share stood at 34 to 46 times a recovering EPS, the 80th to 90th percentile, and still reads FAIR or CHEAP because BASE adds 84 to 100% to EPS each year: read those 34 dates as the margin step's, not as a view on the multiple.
 
 | Change | Classes | Tiers |
 |---|---:|---:|
@@ -106001,7 +106001,8 @@ From May 2021 the share stood at 34 to 46 times a recovering EPS, the 80th to 90
 **Checks.** Verbatim 1019/1019; point-in-time validation passes on all 209 dates (the warnings are outlook years as the company stated them, and share counts); 154 controls, 151 live and 3 inert (the later releases that repeat the withdrawal), 0 change an earlier date; leak scan 43 hits in
 407,151 pairs of all 505 models, all read: each is the model's own close or 52-week low; positive control 505 of 505; forward references 6, all read: years of targets, a buyback and a closing as the company stated them; self-text scan 1 miss, "Coronavirus" at the start of a sentence.
 Models of each vintage and of each outlook change were read by eye.
-**Firewall:** run after this section was committed; its result follows here.
+**Firewall** (after the models and this section were committed, before any outcome): 0 files changed and no planted text at all 15 cutoffs: 2018-01-01, 03-15 and 11-08, 2019-03-14, 2020-01-01, 03-12, 04-15, 04-28 and 10-21, 2021-02-17, 03-11, 05-10, 08-06 and 08-13, and 2022-01-01
+(296 to 505 models), each run in a full copy of the repository that ran one cutoff at a time; the price files are unchanged. An outlook planted on 2021-12-13 reaches the model of 2021-12-17 and not that of 2021-12-10, and a source dated after AS_OF is refused.
 
 **Judgement calls that could carry hindsight.** The builder knows of the fall and rebound of 2020, the peak of 2021 and the fall that followed. Each call follows an existing rule and was made before any outcome:
 - the margin step of 2021 as the frozen rule gives it (34 classes): it reads a recovery as growth, and the builder knows how the recovery went;
