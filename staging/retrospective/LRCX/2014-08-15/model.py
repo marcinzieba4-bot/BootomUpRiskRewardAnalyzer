@@ -148,7 +148,7 @@ SOURCES = [
         "supports": "the Q3 FY13 print"
     },
     {
-        "id": "LR65",
+        "id": "LR66",
         "published": "2014-07-31",
         "filed": "accepted 2014-07-30 16:02 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q4 and full-year FY14 results (8-K) (accession 0001193125-14-286883)",
@@ -162,6 +162,14 @@ SOURCES = [
         "title": "Lam Research Corporation, Form 8-K of April 29, 2014 (accession 0001193125-14-167202)",
         "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312514167202/d720660d8k.htm",
         "supports": "the first quarterly dividend, $0.18, and the $850 million repurchase authorization"
+    },
+    {
+        "id": "LR65",
+        "published": "2014-06-24",
+        "filed": "accepted 2014-06-23 16:34 ET, after the close: counted from the next trading day",
+        "title": "Lam Research Corporation, Form 8-K of June 23, 2014 (accession 0001193125-14-245474)",
+        "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312514245474/d746089d8k.htm",
+        "supports": "the completed sale of real estate"
     },
     {
         "id": "Y0",
@@ -197,7 +205,7 @@ VOL_52W_HIGH    = 72.92
 REF_LOW         = 46.39   # lowest close of the last 52 weeks, 2013-08-27
 REF_LOW_LABEL   = 'August'
 
-# ── FACTS: company history (LR60, LR10, LR18, LR24, LR31, LR37, LR46, LR54, vintage 2013-08-28, FY14 from LR65 (2014-07-31)) ──
+# ── FACTS: company history (LR60, LR10, LR18, LR24, LR31, LR37, LR46, LR54, vintage 2013-08-28, FY14 from LR66 (2014-07-31)) ──
 EPS_NORM      = {2005: 2.09, 2006: 2.33, 2007: 4.85, 2008: 3.47, 2010: 2.71, 2011: 5.79, 2012: 1.35, 2013: 0.66, 2014: 3.62}   # GAAP diluted EPS, each year from the latest 10-K that reports it: FY04 $0.54 (FY2008 10-K), FY05 $2.09 (FY2009 10-K), FY06 $2.33 (FY2010 10-K), FY07 $4.85 (FY2011 10-K), FY08 $3.47 (FY2012 10-K), FY10 $2.71 (FY2013 10-K), FY11 $5.79 (FY2013 10-K), FY12 $1.35 (FY2013 10-K), FY13 $0.66 (FY2013 10-K); no full-year figure without one-off items is published; the items listed from FY10 on, before tax: FY10 a net benefit of $18.7M, credits on settling the tax liabilities of past option grants against restructuring; FY11 $11.6M, restructuring; FY12 $83.1M, the costs of acquiring and integrating Novellus Systems above all; FY13 $159.0M before tax, the fair-value step-up of acquired inventories and integration above all, $108.4M after tax and tax benefits: its $0.66 is 51% of the $1.28 without them, over the half below which a year is left out; FY14 GAAP $3.62 (Q4 FY14 release)
 EPS_FIRST_EXCLUDED = ''
 EPS_EXCLUDED  = {2009: "a loss: $(2.41) a diluted share (FY2013 10-K); Lam published no full-year figure without one-off items (its 'ongoing' figures are for single quarters), so no P/E (the XOM FY2020 rule); excluded in its own year, it is a gap in the history"}
@@ -206,12 +214,12 @@ SHARES_HIST   = {2005: 142.46, 2006: 143.759, 2007: 141.524, 2008: 126.504, 2009
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2015E', 'FY15E', 'FY2017E', 'FY14'
 PREV_FY_MARGIN = 14.71   # operating margin, FY14 operating income $677.7M / revenue $4,607.3M (Q4 FY14 release)
 CHECK_PRETAX_MARGIN = 15.7   # pre-tax margin for the EPS check (display), FY14 income before income taxes $723.4M / revenue $4,607.3M (Q4 FY14 release)
-TAX_RATE      = 0.1259   # FY14 income tax expense $91.1M / pre-tax $723.4M (LR65)
+TAX_RATE      = 0.1259   # FY14 income tax expense $91.1M / pre-tax $723.4M (LR66)
 CONS_DIVIDEND = 0.72   # $0.18 a quarter, the first: 'The company plans to declare a quarterly dividend of $0.18 per share of common stock' (8-K of 2014-04-29) (LR64)
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Operating margin change'
 
-# ── FACTS: latest print (LR65, published 2014-07-31) and the Q1 FY15 outlook ──
+# ── FACTS: latest print (LR66, published 2014-07-31) and the Q1 FY15 outlook ──
 LATEST          = {'quarter': 'Q4 FY14', 'release': 'Jul 30', 'sales_b': 1.2488, 'sales_pct': 26.6, 'seq_pct': 1.7, 'gross_margin': 44.61, 'gross_margin_bp': 263.4, 'op_margin': 17.28, 'op_margin_bp': 851.4, 'opex_pct': 4.2, 'opex_gap_pp': -22.4, 'inventory_b': 0.7405, 'inventory_pct': 32.4, 'inventory_gap_pp': 5.8, 'eps_q': 1.35, 'eps_q_prior': 0.5}
 PREV_SALES      = (45.3, 'Q3 FY14')
 EPP_TODAY_EPS   = 3.62   # FY2015E: no EPS guide in numbers, FY14's $3.62 stands
@@ -230,7 +238,7 @@ GROUPS_BASIS    = 'FY13 revenue by region (FY2013 10-K; one operating segment)'
 NEXT_PRINT      = 'Q1 FY15 print (the quarter ends in late September)'
 SHARE_GAIN_TEXT = 'Franchise: FY14 revenue +28.0%, gross margin 43.6%; Q4 gross margin 44.61% (+263bp YoY)'
 BALANCE_TEXT    = 'Cash, short-term investments and restricted cash and investments of $3.2 billion, long-term debt and capital leases $817.2M (Q4 FY14), FY13 free cash flow $0.559B (net cash provided by operating activities $719.9M less capital expenditures and intangible assets $160.8M), dividend $0.72 a year'
-REVENUE_TEXT    = "Revenue: $1,248.8M against $986.2M a year earlier and $1,227.4M the quarter before; margins under U.S. GAAP for both quarters: the company's 'non-GAAP' ones (gross 46.4%, operating 20.6%) leave out the amortization of acquired intangible assets as well as the items it lists; inventories $740.5M against $559.3M a year earlier; diluted EPS $1.35 under U.S. GAAP against $0.50 a year earlier; the company's non-GAAP $1.25 also leaves out the amortization of the notes' discounts and of acquired intangible assets; the release gives no total of shipments; revenue by region: Korea 28%, Taiwan 20%, United States 18%, Japan 14%, China 11%, Europe 6%, Southeast Asia 3%; 'Deferred revenue and deferred profit balances at the end of the June 2014 quarter decreased to $361.6 million and $235.9 million, respectively'; the release: 'Our June 2014 results benefited from an $83 million gain on sale of non-essential real estate'; the release: 'Fiscal year results included record revenues in each successive quarter and operating income more than doubled year-over-year'"
+REVENUE_TEXT    = "Revenue: $1,248.8M against $986.2M a year earlier and $1,227.4M the quarter before; margins under U.S. GAAP for both quarters: the company's 'non-GAAP' ones (gross 46.4%, operating 20.6%) leave out the amortization of acquired intangible assets as well as the items it lists; inventories $740.5M against $559.3M a year earlier; diluted EPS $1.35 under U.S. GAAP against $0.50 a year earlier; the company's non-GAAP $1.25 also leaves out the amortization of the notes' discounts and of acquired intangible assets; the release gives no total of shipments; revenue by region: Korea 28%, Taiwan 20%, United States 18%, Japan 14%, China 11%, Europe 6%, Southeast Asia 3%; 'Deferred revenue and deferred profit balances at the end of the June 2014 quarter decreased to $361.6 million and $235.9 million, respectively'; company action: 'On June 4, 2014, the sale of certain interests in real estate in the San Francisco Bay Area was completed, resulting in $135 million in net proceeds and a gain of $83 million from the transaction' (8-K of June 23, 2014); the release: 'Our June 2014 results benefited from an $83 million gain on sale of non-essential real estate'; the release: 'Fiscal year results included record revenues in each successive quarter and operating income more than doubled year-over-year'"
 CAPITAL_RETURN  = "a dividend of $0.18 a quarter, the first: 'The company plans to declare a quarterly dividend of $0.18 per share of common stock' (8-K of 2014-04-29); on share repurchases: 'On April 22, 2013, the Board of Directors authorized the repurchase of up to $250 million of Company common stock' (FY2013 10-K); on April 29, 2014 Lam announced 'an $850 million share repurchase authorization with execution currently planned over the next two year timeframe'"
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = "Disruption theme: none live"

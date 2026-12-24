@@ -156,6 +156,14 @@ SOURCES = [
         "supports": "the first quarterly dividend, $0.18, and the $850 million repurchase authorization"
     },
     {
+        "id": "LR65",
+        "published": "2014-06-24",
+        "filed": "accepted 2014-06-23 16:34 ET, after the close: counted from the next trading day",
+        "title": "Lam Research Corporation, Form 8-K of June 23, 2014 (accession 0001193125-14-245474)",
+        "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312514245474/d746089d8k.htm",
+        "supports": "the completed sale of real estate"
+    },
+    {
         "id": "Y0",
         "published": "2014-07-11",
         "title": "Yahoo Finance daily prices, LRCX and S&P 500, truncated at AS_OF",
@@ -222,7 +230,7 @@ GROUPS_BASIS    = 'FY13 revenue by region (FY2013 10-K; one operating segment)'
 NEXT_PRINT      = 'Q4 FY14 print (the quarter ends in late June)'
 SHARE_GAIN_TEXT = 'Franchise: FY13 revenue +35.0%, gross margin 39.0%; Q3 gross margin 43.25% (+303bp YoY)'
 BALANCE_TEXT    = 'Cash, short-term investments and restricted cash and investments of $2.9 billion, long-term debt, convertible notes, and capital leases $810.7M (Q3 FY14), FY13 free cash flow $0.559B (net cash provided by operating activities $719.9M less capital expenditures and intangible assets $160.8M), dividend $0.72 a year'
-REVENUE_TEXT    = "Revenue: $1,227.4M against $844.9M a year earlier and $1,116.1M the quarter before; margins under U.S. GAAP for both quarters: the company's 'non-GAAP' ones (gross 45.5%, operating 20.2%) leave out the amortization of acquired intangible assets as well as the items it lists; inventories $717.4M against $545.0M a year earlier; diluted EPS $0.96 under U.S. GAAP against $0.11 a year earlier; the company's non-GAAP $1.26 also leaves out the amortization of the notes' discounts and of acquired intangible assets; shipments $1,264M against $1,139M the quarter before; revenue by region: Korea 28%, China 22%, Taiwan 19%, Japan 11%, United States 10%, Europe 6%, Southeast Asia 4%; 'Deferred revenue and deferred profit balances at the end of the March 2014 quarter increased to $431.5 million and $257.3 million, respectively'; the release: 'We began 2014 by delivering another solid quarter with record shipments, record revenue, sequential operating margin expansion and very strong free cash flow'"
+REVENUE_TEXT    = "Revenue: $1,227.4M against $844.9M a year earlier and $1,116.1M the quarter before; margins under U.S. GAAP for both quarters: the company's 'non-GAAP' ones (gross 45.5%, operating 20.2%) leave out the amortization of acquired intangible assets as well as the items it lists; inventories $717.4M against $545.0M a year earlier; diluted EPS $0.96 under U.S. GAAP against $0.11 a year earlier; the company's non-GAAP $1.26 also leaves out the amortization of the notes' discounts and of acquired intangible assets; shipments $1,264M against $1,139M the quarter before; revenue by region: Korea 28%, China 22%, Taiwan 19%, Japan 11%, United States 10%, Europe 6%, Southeast Asia 4%; 'Deferred revenue and deferred profit balances at the end of the March 2014 quarter increased to $431.5 million and $257.3 million, respectively'; company action: 'On June 4, 2014, the sale of certain interests in real estate in the San Francisco Bay Area was completed, resulting in $135 million in net proceeds and a gain of $83 million from the transaction' (8-K of June 23, 2014); the release: 'We began 2014 by delivering another solid quarter with record shipments, record revenue, sequential operating margin expansion and very strong free cash flow'"
 CAPITAL_RETURN  = "a dividend of $0.18 a quarter, the first: 'The company plans to declare a quarterly dividend of $0.18 per share of common stock' (8-K of 2014-04-29); on share repurchases: 'On April 22, 2013, the Board of Directors authorized the repurchase of up to $250 million of Company common stock' (FY2013 10-K); on April 29, 2014 Lam announced 'an $850 million share repurchase authorization with execution currently planned over the next two year timeframe'"
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = "Disruption theme: none live"

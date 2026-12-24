@@ -20,7 +20,7 @@ METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro meth
                "Lam's rule-T thresholds")
 SOURCES = [
     {
-        "id": "LR85",
+        "id": "LR86",
         "published": "2016-08-17",
         "filed": "accepted 2016-08-16 19:26 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, FY2016 Form 10-K (accession 0000707549-16-000050)",
@@ -68,7 +68,7 @@ SOURCES = [
         "supports": "the FY2013 history vintage; the business, industry and dividend sentences"
     },
     {
-        "id": "LR66",
+        "id": "LR67",
         "published": "2014-08-27",
         "filed": "accepted 2014-08-26 17:02 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, FY2014 Form 10-K (accession 0001193125-14-321759)",
@@ -76,7 +76,7 @@ SOURCES = [
         "supports": "the FY2014 history vintage; the business, industry and dividend sentences"
     },
     {
-        "id": "LR74",
+        "id": "LR75",
         "published": "2015-08-14",
         "filed": "accepted 2015-08-13 16:16 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, FY2015 Form 10-K (accession 0001193125-15-290023)",
@@ -84,7 +84,7 @@ SOURCES = [
         "supports": "the FY2015 history vintage; the business, industry and dividend sentences"
     },
     {
-        "id": "LR83",
+        "id": "LR84",
         "published": "2016-07-28",
         "filed": "accepted 2016-07-27 16:05 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q4 and full-year FY16 results (8-K) (accession 0000707549-16-000042)",
@@ -92,7 +92,7 @@ SOURCES = [
         "supports": "the Q4 FY16 print, the FY2016 figures and the revenue guide for the September 2016 quarter"
     },
     {
-        "id": "LR73",
+        "id": "LR74",
         "published": "2015-07-30",
         "filed": "accepted 2015-07-29 16:03 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q4 and full-year FY15 results (8-K) (accession 0001193125-15-268230)",
@@ -100,7 +100,7 @@ SOURCES = [
         "supports": "the Q4 FY15 print, the FY2015 figures and the revenue guide for the September 2015 quarter"
     },
     {
-        "id": "LR87",
+        "id": "LR88",
         "published": "2016-10-20",
         "filed": "accepted 2016-10-19 16:05 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q1 FY17 results (8-K) (accession 0000707549-16-000081)",
@@ -108,7 +108,7 @@ SOURCES = [
         "supports": "the Q1 FY17 print and the revenue guide for the December 2016 quarter"
     },
     {
-        "id": "LR76",
+        "id": "LR77",
         "published": "2015-10-21",
         "filed": "accepted 2015-10-21 06:10 ET, before the open",
         "title": "Lam Research Corporation, Q1 FY16 results (8-K) (accession 0001193125-15-348711)",
@@ -116,7 +116,7 @@ SOURCES = [
         "supports": "the Q1 FY16 print and the revenue guide for the December 2015 quarter"
     },
     {
-        "id": "LR89",
+        "id": "LR90",
         "published": "2017-01-26",
         "filed": "accepted 2017-01-25 16:04 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q2 FY17 results (8-K) (accession 0000707549-17-000007)",
@@ -124,7 +124,7 @@ SOURCES = [
         "supports": "the Q2 FY17 print and the revenue guide for the March 2017 quarter"
     },
     {
-        "id": "LR78",
+        "id": "LR79",
         "published": "2016-01-28",
         "filed": "accepted 2016-01-27 16:10 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q2 FY16 results (8-K) (accession 0001628280-16-010412)",
@@ -132,7 +132,7 @@ SOURCES = [
         "supports": "the Q2 FY16 print and the revenue guide for the March 2016 quarter"
     },
     {
-        "id": "LR90",
+        "id": "LR91",
         "published": "2017-04-19",
         "filed": "accepted 2017-04-18 16:01 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q3 FY17 results (8-K) (accession 0000707549-17-000052)",
@@ -140,7 +140,7 @@ SOURCES = [
         "supports": "the Q3 FY17 print and the revenue guide for the June 2017 quarter"
     },
     {
-        "id": "LR80",
+        "id": "LR81",
         "published": "2016-04-21",
         "filed": "accepted 2016-04-20 16:03 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q3 FY16 results (8-K) (accession 0000707549-16-000011)",
@@ -148,7 +148,7 @@ SOURCES = [
         "supports": "the Q3 FY16 print and the revenue guide for the June 2016 quarter"
     },
     {
-        "id": "LR86",
+        "id": "LR87",
         "published": "2016-10-06",
         "filed": "accepted 2016-10-05 19:01 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Form 8-K of October 5, 2016 (accession 0001193125-16-731756)",
@@ -156,7 +156,7 @@ SOURCES = [
         "supports": "the end of the merger agreement with KLA-Tencor"
     },
     {
-        "id": "LR88",
+        "id": "LR89",
         "published": "2016-11-18",
         "filed": "accepted 2016-11-18 13:00 ET, before the close",
         "title": "Lam Research Corporation, Form 8-K of November 18, 2016 (accession 0000707549-16-000107)",
@@ -197,7 +197,7 @@ VOL_52W_HIGH    = 167.05
 REF_LOW         = 88.89   # lowest close of the last 52 weeks, 2016-08-11
 REF_LOW_LABEL   = 'August'
 
-# ── FACTS: company history (LR85, LR31, LR37, LR46, LR54, LR60, LR66, LR74, vintage 2016-08-17) ──
+# ── FACTS: company history (LR86, LR31, LR37, LR46, LR54, LR60, LR67, LR75, vintage 2016-08-17) ──
 EPS_NORM      = {2007: 4.85, 2008: 3.47, 2010: 2.71, 2011: 5.79, 2012: 1.35, 2013: 0.66, 2014: 3.62, 2015: 3.7, 2016: 5.22}   # GAAP diluted EPS, each year from the latest 10-K that reports it: FY07 $4.85 (FY2011 10-K), FY08 $3.47 (FY2012 10-K), FY10 $2.71 (FY2014 10-K), FY11 $5.79 (FY2015 10-K), FY12 $1.35 (FY2016 10-K), FY13 $0.66 (FY2016 10-K), FY14 $3.62 (FY2016 10-K), FY15 $3.70 (FY2016 10-K), FY16 $5.22 (FY2016 10-K); no filing to this 10-K gives a full-year figure without one-off items; the items listed from FY10 on, before tax: FY10 a net benefit of $18.7M, credits on settling the tax liabilities of past option grants against restructuring; FY11 $11.6M, restructuring; FY12 $83.1M, the costs of acquiring and integrating Novellus Systems above all; FY13 $159.0M before tax, the fair-value step-up of acquired inventories and integration above all, $108.4M after tax and tax benefits: its $0.66 is 51% of the $1.28 without them, over the half below which a year is left out; FY14 a net benefit of $39.8M, a gain of $83.1M on real estate against impairments, product rationalization and integration; FY15 $91.7M, the $79.4M goodwill impairment above all; FY16 $91.7M, the costs and the bridge loan of the KLA-Tencor agreement above all
 EPS_FIRST_EXCLUDED = ''
 EPS_EXCLUDED  = {2009: "a loss: $(2.41) a diluted share (FY2013 10-K); Lam published no full-year figure without one-off items (its 'ongoing' figures are for single quarters), so no P/E (the XOM FY2020 rule); excluded in its own year, it is a gap in the history"}
@@ -207,11 +207,11 @@ FY_E, FY_E_S, FY_H, FY_PREV = 'FY2017E', 'FY17E', 'FY2019E', 'FY16'
 PREV_FY_MARGIN = 18.25   # operating margin, FY16 operating income $1,074.3M / revenue $5,885.9M (FY2016 10-K)
 CHECK_PRETAX_MARGIN = 16.31   # pre-tax margin for the EPS check (display), FY16 income before income taxes $960.1M / revenue $5,885.9M (FY2016 10-K)
 TAX_RATE      = 0.048   # FY16 income tax expense $46.1M / pre-tax $960.1M (FY2016 10-K)
-CONS_DIVIDEND = 1.80   # $0.45 a quarter: '50% Increase of quarterly dividend to $0.45 from $0.30 per share' (8-K of 2016-11-18) (LR88)
+CONS_DIVIDEND = 1.80   # $0.45 a quarter: '50% Increase of quarterly dividend to $0.45 from $0.30 per share' (8-K of 2016-11-18) (LR89)
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Operating margin change'
 
-# ── FACTS: latest print (LR90, published 2017-04-19) and the Q4 FY17 outlook ──
+# ── FACTS: latest print (LR91, published 2017-04-19) and the Q4 FY17 outlook ──
 LATEST          = {'quarter': 'Q3 FY17', 'release': 'Apr 18', 'sales_b': 2.154, 'sales_pct': 63.9, 'seq_pct': 14.4, 'gross_margin': 45.1, 'gross_margin_bp': 162.4, 'op_margin': 25.0, 'op_margin_bp': 1048.0, 'opex_pct': 13.8, 'opex_gap_pp': -50.1, 'inventory_b': 1.1332, 'inventory_pct': 21.2, 'inventory_gap_pp': -42.7, 'eps_q': 3.1, 'eps_q_prior': 0.82}
 PREV_SALES      = (32.0, 'Q2 FY17')
 EPP_TODAY_EPS   = 5.22   # FY2017E: no EPS guide in numbers, FY16's $5.22 stands

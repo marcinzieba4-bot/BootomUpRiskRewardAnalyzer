@@ -20,7 +20,7 @@ METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro meth
                "Lam's rule-T thresholds")
 SOURCES = [
     {
-        "id": "LR66",
+        "id": "LR67",
         "published": "2014-08-27",
         "filed": "accepted 2014-08-26 17:02 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, FY2014 Form 10-K (accession 0001193125-14-321759)",
@@ -84,7 +84,7 @@ SOURCES = [
         "supports": "the FY2013 history vintage; the business, industry and dividend sentences"
     },
     {
-        "id": "LR65",
+        "id": "LR66",
         "published": "2014-07-31",
         "filed": "accepted 2014-07-30 16:02 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q4 and full-year FY14 results (8-K) (accession 0001193125-14-286883)",
@@ -149,7 +149,7 @@ VOL_52W_HIGH    = 73.00
 REF_LOW         = 48.58   # lowest close of the last 52 weeks, 2014-02-03
 REF_LOW_LABEL   = 'February'
 
-# ── FACTS: company history (LR66, LR18, LR24, LR31, LR37, LR46, LR54, LR60, vintage 2014-08-27) ──
+# ── FACTS: company history (LR67, LR18, LR24, LR31, LR37, LR46, LR54, LR60, vintage 2014-08-27) ──
 EPS_NORM      = {2005: 2.09, 2006: 2.33, 2007: 4.85, 2008: 3.47, 2010: 2.71, 2011: 5.79, 2012: 1.35, 2013: 0.66, 2014: 3.62}   # GAAP diluted EPS, each year from the latest 10-K that reports it: FY05 $2.09 (FY2009 10-K), FY06 $2.33 (FY2010 10-K), FY07 $4.85 (FY2011 10-K), FY08 $3.47 (FY2012 10-K), FY10 $2.71 (FY2014 10-K), FY11 $5.79 (FY2014 10-K), FY12 $1.35 (FY2014 10-K), FY13 $0.66 (FY2014 10-K), FY14 $3.62 (FY2014 10-K); no filing to this 10-K gives a full-year figure without one-off items; the items listed from FY10 on, before tax: FY10 a net benefit of $18.7M, credits on settling the tax liabilities of past option grants against restructuring; FY11 $11.6M, restructuring; FY12 $83.1M, the costs of acquiring and integrating Novellus Systems above all; FY13 $159.0M before tax, the fair-value step-up of acquired inventories and integration above all, $108.4M after tax and tax benefits: its $0.66 is 51% of the $1.28 without them, over the half below which a year is left out; FY14 a net benefit of $39.8M, a gain of $83.1M on real estate against impairments, product rationalization and integration
 EPS_FIRST_EXCLUDED = ''
 EPS_EXCLUDED  = {2009: "a loss: $(2.41) a diluted share (FY2013 10-K); Lam published no full-year figure without one-off items (its 'ongoing' figures are for single quarters), so no P/E (the XOM FY2020 rule); excluded in its own year, it is a gap in the history"}
@@ -163,7 +163,7 @@ CONS_DIVIDEND = 0.72   # $0.18 a quarter: 'we announced the initiation of a quar
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Operating margin change'
 
-# ── FACTS: latest print (LR65, published 2014-07-31) and the Q1 FY15 outlook ──
+# ── FACTS: latest print (LR66, published 2014-07-31) and the Q1 FY15 outlook ──
 LATEST          = {'quarter': 'Q4 FY14', 'release': 'Jul 30', 'sales_b': 1.2488, 'sales_pct': 26.6, 'seq_pct': 1.7, 'gross_margin': 44.61, 'gross_margin_bp': 263.4, 'op_margin': 17.28, 'op_margin_bp': 851.4, 'opex_pct': 4.2, 'opex_gap_pp': -22.4, 'inventory_b': 0.7405, 'inventory_pct': 32.4, 'inventory_gap_pp': 5.8, 'eps_q': 1.35, 'eps_q_prior': 0.5}
 PREV_SALES      = (45.3, 'Q3 FY14')
 EPP_TODAY_EPS   = 3.62   # FY2015E: no EPS guide in numbers, FY14's $3.62 stands

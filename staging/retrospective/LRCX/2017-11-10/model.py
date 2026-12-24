@@ -20,7 +20,7 @@ METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro meth
                "Lam's rule-T thresholds")
 SOURCES = [
     {
-        "id": "LR92",
+        "id": "LR93",
         "published": "2017-08-16",
         "filed": "accepted 2017-08-15 16:08 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, FY2017 Form 10-K (accession 0000707549-17-000100)",
@@ -60,7 +60,7 @@ SOURCES = [
         "supports": "the FY2013 history vintage; the business, industry and dividend sentences"
     },
     {
-        "id": "LR66",
+        "id": "LR67",
         "published": "2014-08-27",
         "filed": "accepted 2014-08-26 17:02 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, FY2014 Form 10-K (accession 0001193125-14-321759)",
@@ -68,7 +68,7 @@ SOURCES = [
         "supports": "the FY2014 history vintage; the business, industry and dividend sentences"
     },
     {
-        "id": "LR74",
+        "id": "LR75",
         "published": "2015-08-14",
         "filed": "accepted 2015-08-13 16:16 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, FY2015 Form 10-K (accession 0001193125-15-290023)",
@@ -76,7 +76,7 @@ SOURCES = [
         "supports": "the FY2015 history vintage; the business, industry and dividend sentences"
     },
     {
-        "id": "LR85",
+        "id": "LR86",
         "published": "2016-08-17",
         "filed": "accepted 2016-08-16 19:26 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, FY2016 Form 10-K (accession 0000707549-16-000050)",
@@ -84,7 +84,7 @@ SOURCES = [
         "supports": "the FY2016 history vintage; the business, industry and dividend sentences"
     },
     {
-        "id": "LR91",
+        "id": "LR92",
         "published": "2017-07-27",
         "filed": "accepted 2017-07-26 16:10 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q4 and full-year FY17 results (8-K) (accession 0000707549-17-000095)",
@@ -92,7 +92,7 @@ SOURCES = [
         "supports": "the Q4 FY17 print, the FY2017 figures and the revenue guide for the September 2017 quarter"
     },
     {
-        "id": "LR83",
+        "id": "LR84",
         "published": "2016-07-28",
         "filed": "accepted 2016-07-27 16:05 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q4 and full-year FY16 results (8-K) (accession 0000707549-16-000042)",
@@ -100,7 +100,7 @@ SOURCES = [
         "supports": "the Q4 FY16 print, the FY2016 figures and the revenue guide for the September 2016 quarter"
     },
     {
-        "id": "LR93",
+        "id": "LR94",
         "published": "2017-10-18",
         "filed": "accepted 2017-10-17 16:17 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q1 FY18 results (8-K) (accession 0000707549-17-000129)",
@@ -108,7 +108,7 @@ SOURCES = [
         "supports": "the Q1 FY18 print and the revenue guide for the December 2017 quarter"
     },
     {
-        "id": "LR87",
+        "id": "LR88",
         "published": "2016-10-20",
         "filed": "accepted 2016-10-19 16:05 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q1 FY17 results (8-K) (accession 0000707549-16-000081)",
@@ -116,12 +116,20 @@ SOURCES = [
         "supports": "the Q1 FY17 print and the revenue guide for the December 2016 quarter"
     },
     {
-        "id": "LR89",
+        "id": "LR90",
         "published": "2017-01-26",
         "filed": "accepted 2017-01-25 16:04 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q2 FY17 results (8-K) (accession 0000707549-17-000007)",
         "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754917000007/lrcx_8-kx2qx2017.htm",
         "supports": "the Q2 FY17 print and the revenue guide for the March 2017 quarter"
+    },
+    {
+        "id": "LR95",
+        "published": "2017-10-24",
+        "filed": "accepted 2017-10-23 16:27 ET, after the close: counted from the next trading day",
+        "title": "Lam Research Corporation, Q1 FY18 Form 10-Q (accession 0000707549-17-000139)",
+        "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754917000139/lrcx_10qx1qx2018xdocument.htm",
+        "supports": "the acquisition of Coventor"
     },
     {
         "id": "Y0",
@@ -157,7 +165,7 @@ VOL_52W_HIGH    = 211.41
 REF_LOW         = 97.49   # lowest close of the last 52 weeks, 2016-11-11
 REF_LOW_LABEL   = 'November'
 
-# ── FACTS: company history (LR92, LR37, LR46, LR54, LR60, LR66, LR74, LR85, vintage 2017-08-16) ──
+# ── FACTS: company history (LR93, LR37, LR46, LR54, LR60, LR67, LR75, LR86, vintage 2017-08-16) ──
 EPS_NORM      = {2008: 3.47, 2010: 2.71, 2011: 5.79, 2012: 1.35, 2013: 0.66, 2014: 3.62, 2015: 3.7, 2016: 5.22, 2017: 9.24}   # GAAP diluted EPS, each year from the latest 10-K that reports it: FY08 $3.47 (FY2012 10-K), FY10 $2.71 (FY2014 10-K), FY11 $5.79 (FY2015 10-K), FY12 $1.35 (FY2016 10-K), FY13 $0.66 (FY2017 10-K), FY14 $3.62 (FY2017 10-K), FY15 $3.70 (FY2017 10-K), FY16 $5.22 (FY2017 10-K), FY17 $9.24 (FY2017 10-K); in the Q4 FY17 release the company's own $9.98 for the year ($6.37 for FY16), the first full-year figures it gives, also leaves out the amortization of acquired intangible assets and note discounts, so it is not used; the items listed from FY10 on, before tax: FY10 a net benefit of $18.7M, credits on settling the tax liabilities of past option grants against restructuring; FY11 $11.6M, restructuring; FY12 $83.1M, the costs of acquiring and integrating Novellus Systems above all; FY13 $159.0M before tax, the fair-value step-up of acquired inventories and integration above all, $108.4M after tax and tax benefits: its $0.66 is 51% of the $1.28 without them, over the half below which a year is left out; FY14 a net benefit of $39.8M, a gain of $83.1M on real estate against impairments, product rationalization and integration; FY15 $91.7M, the $79.4M goodwill impairment above all; FY16 $91.7M, the costs and the bridge loan of the KLA-Tencor agreement above all; FY17 $87.7M, the costs of ending the KLA-Tencor financing above all, and $109.2M of tax benefits on matters concluded
 EPS_FIRST_EXCLUDED = ''
 EPS_EXCLUDED  = {2009: "a loss: $(2.41) a diluted share (FY2013 10-K); Lam published no full-year figure without one-off items (its 'ongoing' figures are for single quarters), so no P/E (the XOM FY2020 rule); excluded in its own year, it is a gap in the history"}
@@ -171,7 +179,7 @@ CONS_DIVIDEND = 1.80   # $0.45 a quarter: 'In the second fiscal quarter of 2017 
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Operating margin change'
 
-# ── FACTS: latest print (LR93, published 2017-10-18) and the Q2 FY18 outlook ──
+# ── FACTS: latest print (LR94, published 2017-10-18) and the Q2 FY18 outlook ──
 LATEST          = {'quarter': 'Q1 FY18', 'release': 'Oct 17', 'sales_b': 2.4781, 'sales_pct': 51.8, 'seq_pct': 5.7, 'gross_margin': 46.38, 'gross_margin_bp': 250.6, 'op_margin': 27.97, 'op_margin_bp': 861.9, 'opex_pct': 14.0, 'opex_gap_pp': -37.8, 'inventory_b': 1.3283, 'inventory_pct': 42.6, 'inventory_gap_pp': -9.2, 'eps_q': 3.21, 'eps_q_prior': 1.47}
 PREV_SALES      = (51.7, 'Q4 FY17')
 EPP_TODAY_EPS   = 9.24   # FY2018E: no EPS guide in numbers, FY17's $9.24 stands
@@ -190,7 +198,7 @@ GROUPS_BASIS    = 'FY17 revenue by region (FY2017 10-K; one operating segment)'
 NEXT_PRINT      = 'Q2 FY18 print (the quarter ends in late December)'
 SHARE_GAIN_TEXT = 'Franchise: FY17 revenue +36.1%, gross margin 45.0%; Q1 gross margin 46.38% (+251bp YoY)'
 BALANCE_TEXT    = 'Cash, short-term investments and restricted cash and investments of $6.4 billion, current portion of convertible notes and capital leases $639.9M, long-term debt and capital leases $1,793.5M (Q1 FY18), FY17 free cash flow $1.872B (net cash provided by operating activities $2,029.3M less capital expenditures and intangible assets $157.4M), dividend $1.80 a year'
-REVENUE_TEXT    = "Revenue: $2,478.1M against $1,632.4M a year earlier and $2,344.9M the quarter before; margins under U.S. GAAP for both quarters: the company's 'non-GAAP' ones (gross 47.2%, operating 29.6%) leave out the amortization of acquired intangible assets as well as the items it lists; inventories $1,328.3M against $931.6M a year earlier; diluted EPS $3.21 under U.S. GAAP against $1.47 a year earlier; the company's non-GAAP $3.46 also leaves out the amortization of the notes' discounts and of acquired intangible assets; shipments $2,382M against $2,543M the quarter before; revenue by region: Korea 38%, Japan 20%, Taiwan 14%, China 14%, United States 6%, Southeast Asia 5%, Europe 3%; 'Deferred revenue at the end of the September 2017 quarter decreased to $938 million'; the release: 'our positive momentum continues, with calendar year shipments on track to grow nearly double the rate of 2017 industry growth'"
+REVENUE_TEXT    = "Revenue: $2,478.1M against $1,632.4M a year earlier and $2,344.9M the quarter before; margins under U.S. GAAP for both quarters: the company's 'non-GAAP' ones (gross 47.2%, operating 29.6%) leave out the amortization of acquired intangible assets as well as the items it lists; inventories $1,328.3M against $931.6M a year earlier; diluted EPS $3.21 under U.S. GAAP against $1.47 a year earlier; the company's non-GAAP $3.46 also leaves out the amortization of the notes' discounts and of acquired intangible assets; shipments $2,382M against $2,543M the quarter before; revenue by region: Korea 38%, Japan 20%, Taiwan 14%, China 14%, United States 6%, Southeast Asia 5%, Europe 3%; 'Deferred revenue at the end of the September 2017 quarter decreased to $938 million'; company action: the Q1 FY18 10-Q: 'On August 28, 2017, the Company completed the acquisition of the outstanding shares of Coventor, Inc.', 'for a total purchase consideration of $137.6 million'; the release: 'our positive momentum continues, with calendar year shipments on track to grow nearly double the rate of 2017 industry growth'"
 CAPITAL_RETURN  = "a dividend of $0.45 a quarter ('In the second fiscal quarter of 2017 we increased our stockholders quarterly dividend to $0.45 per share', FY2017 10-K); on share repurchases: 'In November 2016, the Board of Directors authorized us to repurchase up to $1.0 billion of our Common Stock, which included the remaining value available under our prior authorization' (FY2017 10-K)"
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = "Disruption theme: none live"

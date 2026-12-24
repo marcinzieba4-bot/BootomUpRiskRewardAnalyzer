@@ -37,41 +37,43 @@ SRC = {
     "LR62": ("0001193125-14-026394", REL, f"Q2 FY14 {R8}", "the Q2 FY14 print and the revenue guide for the March 2014 quarter"),
     "LR63": ("0001193125-14-154836", REL, f"Q3 FY14 {R8}", "the Q3 FY14 print and the revenue guide for the June 2014 quarter"),
     "LR64": ("0001193125-14-167202", REL, "Form 8-K of April 29, 2014", "the first quarterly dividend, $0.18, and the $850 million repurchase authorization"),
-    "LR65": ("0001193125-14-286883", REL, f"Q4 and full-year FY14 {R8}", "the Q4 FY14 print, the FY2014 figures and the revenue guide for the September 2014 quarter"),
-    "LR66": ("0001193125-14-321759", TK, "FY2014 Form 10-K", f"the FY2014 {VINT}"),
-    "LR67": ("0001193125-14-378739", REL, f"Q1 FY15 {R8}", "the Q1 FY15 print and the revenue guide for the December 2014 quarter"),
-    "LR68": ("0001193125-14-394018", TQ, "Q1 FY15 Form 10-Q", "shipments of the June and September 2014 quarters, which the releases leave out"),
-    "LR69": ("0001193125-15-023557", REL, f"Q2 FY15 {R8}", "the Q2 FY15 print and the revenue guide for the March 2015 quarter"),
-    "LR70": ("0001193125-15-087594", K8, "Form 8-K of March 11, 2015", "the $1 billion of senior notes due 2020 and 2025"),
-    "LR71": ("0001193125-15-138138", REL, f"Q3 FY15 {R8}", "the Q3 FY15 print and the revenue guide for the June 2015 quarter"),
-    "LR72": ("0001193125-15-224648", REL, "Form 8-K of June 16, 2015", "the quarterly dividend of $0.30"),
-    "LR73": ("0001193125-15-268230", REL, f"Q4 and full-year FY15 {R8}", "the Q4 FY15 print, the FY2015 figures and the revenue guide for the September 2015 quarter"),
-    "LR74": ("0001193125-15-290023", TK, "FY2015 Form 10-K", f"the FY2015 {VINT}"),
-    "LR75": ("0001193125-15-348705", REL, "Form 8-K of October 21, 2015", "the agreement to acquire KLA-Tencor"),
-    "LR76": ("0001193125-15-348711", REL, f"Q1 FY16 {R8}", "the Q1 FY16 print and the revenue guide for the December 2015 quarter"),
-    "LR77": ("0001193125-15-375749", K8, "Form 8-K of November 12, 2015", "the $900 million term loan agreement for the acquisition"),
-    "LR78": ("0001628280-16-010412", REL, f"Q2 FY16 {R8}", "the Q2 FY16 print and the revenue guide for the March 2016 quarter"),
-    "LR79": ("0001628280-16-011427", REL, "Form 8-K of February 19, 2016", "the stockholder votes on the KLA-Tencor merger"),
-    "LR80": ("0000707549-16-000011", REL, f"Q3 FY16 {R8}", "the Q3 FY16 print and the revenue guide for the June 2016 quarter"),
-    "LR81": ("0000707549-16-000023", REL, "Form 8-K of May 13, 2016", "the second request of the Department of Justice on the merger"),
-    "LR82": ("0001193125-16-615331", K8, "Form 8-K of June 7, 2016", "the $2.4 billion of senior notes due 2021, 2023 and 2026"),
-    "LR83": ("0000707549-16-000042", REL, f"Q4 and full-year FY16 {R8}", "the Q4 FY16 print, the FY2016 figures and the revenue guide for the September 2016 quarter"),
-    "LR84": ("0000707549-16-000045", REL, "Form 8-K of August 10, 2016", "the regulatory clearances of the merger that may come after October 20, 2016"),
-    "LR85": ("0000707549-16-000050", TK, "FY2016 Form 10-K", f"the FY2016 {VINT}"),
-    "LR86": ("0001193125-16-731756", REL, "Form 8-K of October 5, 2016", "the end of the merger agreement with KLA-Tencor"),
-    "LR87": ("0000707549-16-000081", REL, f"Q1 FY17 {R8}", "the Q1 FY17 print and the revenue guide for the December 2016 quarter"),
-    "LR88": ("0000707549-16-000107", REL, "Form 8-K of November 18, 2016", "the quarterly dividend of $0.45 and the $1 billion repurchase authorization"),
-    "LR89": ("0000707549-17-000007", REL, f"Q2 FY17 {R8}", "the Q2 FY17 print and the revenue guide for the March 2017 quarter"),
-    "LR90": ("0000707549-17-000052", REL, f"Q3 FY17 {R8}", "the Q3 FY17 print and the revenue guide for the June 2017 quarter"),
-    "LR91": ("0000707549-17-000095", REL, f"Q4 and full-year FY17 {R8}", "the Q4 FY17 print, the FY2017 figures and the revenue guide for the September 2017 quarter"),
-    "LR92": ("0000707549-17-000100", TK, "FY2017 Form 10-K", f"the FY2017 {VINT}"),
-    "LR93": ("0000707549-17-000129", REL, f"Q1 FY18 {R8}", "the Q1 FY18 print and the revenue guide for the December 2017 quarter"),
-    "LR94": ("0000707549-17-000162", REL, "Form 8-K of November 14, 2017", "the quarterly dividend of $0.50 and the further $2 billion repurchase authorization"),
+    "LR65": ("0001193125-14-245474", K8, "Form 8-K of June 23, 2014", "the completed sale of real estate"),
+    "LR66": ("0001193125-14-286883", REL, f"Q4 and full-year FY14 {R8}", "the Q4 FY14 print, the FY2014 figures and the revenue guide for the September 2014 quarter"),
+    "LR67": ("0001193125-14-321759", TK, "FY2014 Form 10-K", f"the FY2014 {VINT}"),
+    "LR68": ("0001193125-14-378739", REL, f"Q1 FY15 {R8}", "the Q1 FY15 print and the revenue guide for the December 2014 quarter"),
+    "LR69": ("0001193125-14-394018", TQ, "Q1 FY15 Form 10-Q", "shipments of the June and September 2014 quarters, which the releases leave out"),
+    "LR70": ("0001193125-15-023557", REL, f"Q2 FY15 {R8}", "the Q2 FY15 print and the revenue guide for the March 2015 quarter"),
+    "LR71": ("0001193125-15-087594", K8, "Form 8-K of March 11, 2015", "the $1 billion of senior notes due 2020 and 2025"),
+    "LR72": ("0001193125-15-138138", REL, f"Q3 FY15 {R8}", "the Q3 FY15 print and the revenue guide for the June 2015 quarter"),
+    "LR73": ("0001193125-15-224648", REL, "Form 8-K of June 16, 2015", "the quarterly dividend of $0.30"),
+    "LR74": ("0001193125-15-268230", REL, f"Q4 and full-year FY15 {R8}", "the Q4 FY15 print, the FY2015 figures and the revenue guide for the September 2015 quarter"),
+    "LR75": ("0001193125-15-290023", TK, "FY2015 Form 10-K", f"the FY2015 {VINT}"),
+    "LR76": ("0001193125-15-348705", REL, "Form 8-K of October 21, 2015", "the agreement to acquire KLA-Tencor"),
+    "LR77": ("0001193125-15-348711", REL, f"Q1 FY16 {R8}", "the Q1 FY16 print and the revenue guide for the December 2015 quarter"),
+    "LR78": ("0001193125-15-375749", K8, "Form 8-K of November 12, 2015", "the $900 million term loan agreement for the acquisition"),
+    "LR79": ("0001628280-16-010412", REL, f"Q2 FY16 {R8}", "the Q2 FY16 print and the revenue guide for the March 2016 quarter"),
+    "LR80": ("0001628280-16-011427", REL, "Form 8-K of February 19, 2016", "the stockholder votes on the KLA-Tencor merger"),
+    "LR81": ("0000707549-16-000011", REL, f"Q3 FY16 {R8}", "the Q3 FY16 print and the revenue guide for the June 2016 quarter"),
+    "LR82": ("0000707549-16-000023", REL, "Form 8-K of May 13, 2016", "the second request of the Department of Justice on the merger"),
+    "LR83": ("0001193125-16-615331", K8, "Form 8-K of June 7, 2016", "the $2.4 billion of senior notes due 2021, 2023 and 2026"),
+    "LR84": ("0000707549-16-000042", REL, f"Q4 and full-year FY16 {R8}", "the Q4 FY16 print, the FY2016 figures and the revenue guide for the September 2016 quarter"),
+    "LR85": ("0000707549-16-000045", REL, "Form 8-K of August 10, 2016", "the regulatory clearances of the merger that may come after October 20, 2016"),
+    "LR86": ("0000707549-16-000050", TK, "FY2016 Form 10-K", f"the FY2016 {VINT}"),
+    "LR87": ("0001193125-16-731756", REL, "Form 8-K of October 5, 2016", "the end of the merger agreement with KLA-Tencor"),
+    "LR88": ("0000707549-16-000081", REL, f"Q1 FY17 {R8}", "the Q1 FY17 print and the revenue guide for the December 2016 quarter"),
+    "LR89": ("0000707549-16-000107", REL, "Form 8-K of November 18, 2016", "the quarterly dividend of $0.45 and the $1 billion repurchase authorization"),
+    "LR90": ("0000707549-17-000007", REL, f"Q2 FY17 {R8}", "the Q2 FY17 print and the revenue guide for the March 2017 quarter"),
+    "LR91": ("0000707549-17-000052", REL, f"Q3 FY17 {R8}", "the Q3 FY17 print and the revenue guide for the June 2017 quarter"),
+    "LR92": ("0000707549-17-000095", REL, f"Q4 and full-year FY17 {R8}", "the Q4 FY17 print, the FY2017 figures and the revenue guide for the September 2017 quarter"),
+    "LR93": ("0000707549-17-000100", TK, "FY2017 Form 10-K", f"the FY2017 {VINT}"),
+    "LR94": ("0000707549-17-000129", REL, f"Q1 FY18 {R8}", "the Q1 FY18 print and the revenue guide for the December 2017 quarter"),
+    "LR95": ("0000707549-17-000139", TQ, "Q1 FY18 Form 10-Q", "the acquisition of Coventor"),
+    "LR96": ("0000707549-17-000162", REL, "Form 8-K of November 14, 2017", "the quarterly dividend of $0.50 and the further $2 billion repurchase authorization"),
 }
 # read for the checks only: the 10-Qs repeat their releases
-TENQ = {"LR62": "0001193125-14-038822", "LR63": "0001193125-14-190001", "LR67": "0001193125-14-394018", "LR69": "0001193125-15-031451", "LR71": "0001193125-15-161955",
-        "LR76": "0001193125-15-364406", "LR78": "0001628280-16-010687", "LR80": "0000707549-16-000014", "LR87": "0000707549-16-000085", "LR89": "0000707549-17-000010",
-        "LR90": "0000707549-17-000056", "LR93": "0000707549-17-000139"}
+TENQ = {"LR62": "0001193125-14-038822", "LR63": "0001193125-14-190001", "LR68": "0001193125-14-394018", "LR70": "0001193125-15-031451", "LR72": "0001193125-15-161955",
+        "LR77": "0001193125-15-364406", "LR79": "0001628280-16-010687", "LR81": "0000707549-16-000014", "LR88": "0000707549-16-000085", "LR90": "0000707549-17-000010",
+        "LR91": "0000707549-17-000056", "LR94": "0000707549-17-000139"}
 exec(compile(_part("FILE, TXT, CHECK = {}, {}, {}", "SOURCES = {}\n"), "gen_lrcx.py (readers)", "exec"))
 exec(compile(_part("pct = lambda a, b", "# ── rule T"), "gen_lrcx.py (helpers)", "exec"))
 
@@ -225,13 +227,13 @@ def add_print(q, s, end, quote, note=None):
          "outlook": need(s, quote), "margin_basis": "gaap"}
     PR.append(p)
     if q == "Q1 FY15":                             # the 10-Q's shipments of the two quarters whose releases leave them out, from the 10-Q's own day
-        sh_ = ints(row("LR68", r"Shipments \(in millions\)"))
+        sh_ = ints(row("LR69", r"Shipments \(in millions\)"))
         assert sh_[2] == Q["Q1 FY14"]["ship"]
         Q["Q1 FY15"]["ship"], Q["Q4 FY14"]["ship"] = sh_[:2]
-        sheet["print_revisions"].append({"published": PUB["LR68"], "quarter": q, "source": "LR68",
+        sheet["print_revisions"].append({"published": PUB["LR69"], "quarter": q, "source": "LR69",
                                          "activity_note": p["activity_note"].replace(ship_text, f"shipments ${sh_[0]:,}M against ${sh_[1]:,}M the quarter before (Q1 FY15 10-Q)")})
     if q == "Q2 FY15":
-        p["extra_sources"].append("LR68")
+        p["extra_sources"].append("LR69")
     return p
 
 
@@ -239,33 +241,33 @@ MOVED = {("Q2 FY13", "sga"): (144400, 145421), ("Q4 FY13", "sga"): (146417, 1472
 for a in (
     ("Q2 FY14", "LR62", "2013-12-29", "Our December quarter results closed the year with record shipments, record revenues and earnings that exceeded our expectations"),
     ("Q3 FY14", "LR63", "2014-03-30", "We began 2014 by delivering another solid quarter with record shipments, record revenue, sequential operating margin expansion and very strong free cash flow"),
-    ("Q4 FY14", "LR65", "2014-06-29", "Fiscal year results included record revenues in each successive quarter and operating income more than doubled year-over-year",
+    ("Q4 FY14", "LR66", "2014-06-29", "Fiscal year results included record revenues in each successive quarter and operating income more than doubled year-over-year",
      "Our June 2014 results benefited from an $83 million gain on sale of non-essential real estate"),
-    ("Q1 FY15", "LR67", "2014-09-28", "We are executing on the tremendous opportunity in front of us as key technology inflections in areas like multi-patterning, FinFET, 3DNAND and advanced packaging drive a multi-year, "
+    ("Q1 FY15", "LR68", "2014-09-28", "We are executing on the tremendous opportunity in front of us as key technology inflections in areas like multi-patterning, FinFET, 3DNAND and advanced packaging drive a multi-year, "
      "significant expansion in our served market"),
-    ("Q2 FY15", "LR69", "2014-12-28", "For the year we grew revenue at twice the rate of the industry and made good progress on our market share objectives"),
-    ("Q3 FY15", "LR71", "2015-03-29", "Lam’s March quarter results reached record levels further extending our outperformance trajectory"),
-    ("Q4 FY15", "LR73", "2015-06-28", "Lam posted record June quarter results and concluded the strongest fiscal year in our history by delivering over $5 billion in both shipments and revenue and $1 billion in "
+    ("Q2 FY15", "LR70", "2014-12-28", "For the year we grew revenue at twice the rate of the industry and made good progress on our market share objectives"),
+    ("Q3 FY15", "LR72", "2015-03-29", "Lam’s March quarter results reached record levels further extending our outperformance trajectory"),
+    ("Q4 FY15", "LR74", "2015-06-28", "Lam posted record June quarter results and concluded the strongest fiscal year in our history by delivering over $5 billion in both shipments and revenue and $1 billion in "
      "operating income for the first time", "income per diluted share were negatively impacted by a goodwill impairment charge of $79.4 million"),
-    ("Q1 FY16", "LR76", "2015-09-27", "Lam posted record revenue and earnings in the September quarter and is on track to deliver over 20% revenue growth for the third consecutive year in calendar 2015"),
-    ("Q2 FY16", "LR78", "2015-12-27", "We are excited about our proposed business combination with KLA-Tencor, which upon completion will deliver a new and unmatched capability to the benefit of the global semiconductor industry"),
-    ("Q3 FY16", "LR80", "2016-03-27", "We expect to combine with KLA-Tencor mid-year and are focused on accelerating momentum to innovate beyond what is possible currently"),
-    ("Q4 FY16", "LR83", "2016-06-26", "Our guidance for record shipments in September and outlook for second half 2016 growth confirms our increased strategic relevance, strong customer trust and the differentiation of our core values"),
-    ("Q1 FY17", "LR87", "2016-09-25", "We continue to see strong momentum for differentiated products and services addressing key applications including multi-patterning, 3D device architecture and advanced packaging"),
-    ("Q2 FY17", "LR89", "2016-12-25", "Lam delivered another record for shipments, revenue, and net income in December, concluding a fifth consecutive year of revenue growth and outperformance when compared against the "
+    ("Q1 FY16", "LR77", "2015-09-27", "Lam posted record revenue and earnings in the September quarter and is on track to deliver over 20% revenue growth for the third consecutive year in calendar 2015"),
+    ("Q2 FY16", "LR79", "2015-12-27", "We are excited about our proposed business combination with KLA-Tencor, which upon completion will deliver a new and unmatched capability to the benefit of the global semiconductor industry"),
+    ("Q3 FY16", "LR81", "2016-03-27", "We expect to combine with KLA-Tencor mid-year and are focused on accelerating momentum to innovate beyond what is possible currently"),
+    ("Q4 FY16", "LR84", "2016-06-26", "Our guidance for record shipments in September and outlook for second half 2016 growth confirms our increased strategic relevance, strong customer trust and the differentiation of our core values"),
+    ("Q1 FY17", "LR88", "2016-09-25", "We continue to see strong momentum for differentiated products and services addressing key applications including multi-patterning, 3D device architecture and advanced packaging"),
+    ("Q2 FY17", "LR90", "2016-12-25", "Lam delivered another record for shipments, revenue, and net income in December, concluding a fifth consecutive year of revenue growth and outperformance when compared against the "
      "overall wafer fab equipment industry"),
-    ("Q3 FY17", "LR90", "2017-03-26", "The company continues to perform extremely well, again setting new records of financial performance with underlying business levels almost 70% higher than the year ago equivalent quarter",
+    ("Q3 FY17", "LR91", "2017-03-26", "The company continues to perform extremely well, again setting new records of financial performance with underlying business levels almost 70% higher than the year ago equivalent quarter",
      "earnings per diluted share also benefited from an income tax benefit on the conclusion of tax matters primarily related to a prior business combination"),
-    ("Q4 FY17", "LR91", "2017-06-25", "Demand trends in our key end markets have improved, and we are on track once again to outperform overall industry growth in calendar 2017"),
-    ("Q1 FY18", "LR93", "2017-09-24", "our positive momentum continues, with calendar year shipments on track to grow nearly double the rate of 2017 industry growth"),
+    ("Q4 FY17", "LR92", "2017-06-25", "Demand trends in our key end markets have improved, and we are on track once again to outperform overall industry growth in calendar 2017"),
+    ("Q1 FY18", "LR94", "2017-09-24", "our positive momentum continues, with calendar year shipments on track to grow nearly double the rate of 2017 industry growth"),
 ):
     add_print(*a)
 assert not MOVED, MOVED
 sheet["prints"] += PR
 
 # ── full years ──
-FYS = {"LR66": 2014, "LR74": 2015, "LR85": 2016, "LR92": 2017}
-QREL = {2014: "LR65", 2015: "LR73", 2016: "LR83", 2017: "LR91"}
+FYS = {"LR67": 2014, "LR75": 2015, "LR86": 2016, "LR93": 2017}
+QREL = {2014: "LR66", 2015: "LR74", 2016: "LR84", 2017: "LR92"}
 SEL5, SH3, IS = {}, {}, {}
 SEL = r"^Item 6\. \| Selected Financial Data(?: \(derived.*)?$"
 V0 = sheet["history_vintages"][-1]
@@ -338,7 +340,7 @@ for y, t_ in TEST.items():
     ITEMS[y] = f"FY{y % 100} {net(t_['pre'])}, {W_[y]}"
     if y == 2017:
         ITEMS[y] += f", and {mil(-sum(v for k_, v in LISTED[y].items() if re.search('(?i)conclusion of certain tax matters', k_)))} of tax benefits on matters concluded"
-co17 = row("LR91", OWN_ + r" net income per diluted share", r"^Twelve Months Ended$", 2)
+co17 = row("LR92", OWN_ + r" net income per diluted share", r"^Twelve Months Ended$", 2)
 assert co17 == [9.98, 6.37]
 CO17 = "the company's own $9.98 for the year ($6.37 for FY16), the first full-year figures it gives, also leaves out the amortization of acquired intangible assets and note discounts, so it is not used"
 margin = lambda a_, b_: round(a_ / b_ * 100 + 0.0, 2)
@@ -478,25 +480,27 @@ for p in PR:
 div = lambda s, r_, text, more="": sheet["dividends"].append({"published": PUB[s], "source": s, "quarterly": r_, "note": f"${r_:.2f} a quarter{more}: '{need(s, text)}' (8-K of {SOURCES_DAY[s]})"})
 SOURCES_DAY = {s: v["filed"].split()[1] for s, v in sheet["sources"].items() if v["filed"].startswith("accepted")}
 div("LR64", 0.18, "The company plans to declare a quarterly dividend of $0.18 per share of common stock", ", the first")
-div("LR72", 0.30, "the Company’s board of directors has declared a quarterly cash dividend payment of $0.30 per share on the Company’s common stock")
-div("LR88", 0.45, "50% Increase of quarterly dividend to $0.45 from $0.30 per share")
-div("LR94", 0.50, "11% Increase of quarterly dividend to $0.50 from $0.45 per share")
+div("LR73", 0.30, "the Company’s board of directors has declared a quarterly cash dividend payment of $0.30 per share on the Company’s common stock")
+div("LR89", 0.45, "50% Increase of quarterly dividend to $0.45 from $0.30 per share")
+div("LR96", 0.50, "11% Increase of quarterly dividend to $0.50 from $0.45 per share")
 
 # ── notes: share repurchases and company actions, each until the next 10-K ──
 note = lambda s, topic, text: sheet["notes"].append({"published": PUB[s], "source": s, "topic": topic, "text": text})
 note("LR64", "buyback", f"on April 29, 2014 Lam announced '{need('LR64', 'an $850 million share repurchase authorization with execution currently planned over the next two year timeframe')}'")
-note("LR70", "action", f"on March 5, 2015 Lam agreed to sell '{need('LR70', '$500 million aggregate principal amount of the Company’s 2.750% Senior Notes due 2020')}' and '{need('LR70', '$500 million aggregate principal amount of the Company’s 3.800% Senior Notes due 2025')}'")
-note("LR75", "action", f"on October 21, 2015 Lam announced a definitive agreement '{need('LR75', 'for Lam Research to acquire all outstanding KLA-Tencor shares in a cash and stock transaction')}': "
-     f"'{need('LR75', 'Lam will acquire KLA-Tencor for approximately $5.0 billion in aggregate cash consideration and approximately 80 million shares of Lam common stock')}'")
-note("LR77", "action", f"on November 10, 2015 Lam signed a term loan agreement that '{need('LR77', 'provides for a $900 million senior unsecured term loan facility')}', to finance part of the acquisition")
-note("LR79", "action", f"on February 19, 2016 '{need('LR79', 'Lam Research stockholders approved the issuance of shares required to complete the acquisition of KLA-Tencor, and KLA-Tencor stockholders approved the adoption of the merger agreement')}'")
-note("LR81", "action", f"on May 13, 2016 '{need('LR81', 'Lam Research and KLA-Tencor each received a request for additional information and documentary material (commonly referred to as a “Second Request”) from the United States Department of Justice')}'")
-note("LR82", "action", f"on June 7, 2016 Lam '{need('LR82', 'completed a public offering')}' of $2.4 billion of senior notes: '{need('LR82', '$800,000,000 aggregate principal amount of the Company’s 2.800% Senior Notes due June 15, 2021')}', "
-     f"'{need('LR82', '$600,000,000 aggregate principal amount of the Company’s 3.450% Senior Notes due June 15, 2023')}' and '{need('LR82', '$1,000,000,000 aggregate principal amount of the Company’s 3.900% Senior Notes due June 15, 2026')}'")
-note("LR84", "action", f"on August 10, 2016 Lam and KLA-Tencor said '{need('LR84', 'it has become more likely that obtaining regulatory clearances in one or more of the remaining jurisdictions may extend beyond October 20, 2016')}'")
-note("LR86", "action", f"on October 5, 2016 Lam and KLA-Tencor '{need('LR86', 'announced that they have mutually agreed to terminate their proposed merger agreement')}'; '{need('LR86', 'no termination fees will be payable by either company')}'")
-note("LR88", "buyback", f"on November 18, 2016 the board '{need('LR88', 'approved a $1 billion share repurchase authorization, with execution planned over the next 12 to 18 months')}', which '{need('LR88', 'supersedes the remaining balances from any prior authorizations')}'")
-note("LR94", "buyback", f"on November 14, 2017 the board '{need('LR94', 'approved a $2 billion share repurchase authorization, with execution planned over the next 12 to 18 months')}', which '{need('LR94', 'supplements the remaining balances from any prior authorizations')}'")
+note("LR65", "action", f"'{need('LR65', 'On June 4, 2014, the sale of certain interests in real estate in the San Francisco Bay Area was completed, resulting in $135 million in net proceeds and a gain of $83 million from the transaction')}' (8-K of June 23, 2014)")
+note("LR71", "action", f"on March 5, 2015 Lam agreed to sell '{need('LR71', '$500 million aggregate principal amount of the Company’s 2.750% Senior Notes due 2020')}' and '{need('LR71', '$500 million aggregate principal amount of the Company’s 3.800% Senior Notes due 2025')}'")
+note("LR76", "action", f"on October 21, 2015 Lam announced a definitive agreement '{need('LR76', 'for Lam Research to acquire all outstanding KLA-Tencor shares in a cash and stock transaction')}': "
+     f"'{need('LR76', 'Lam will acquire KLA-Tencor for approximately $5.0 billion in aggregate cash consideration and approximately 80 million shares of Lam common stock')}'")
+note("LR78", "action", f"on November 10, 2015 Lam signed a term loan agreement that '{need('LR78', 'provides for a $900 million senior unsecured term loan facility')}', to finance part of the acquisition")
+note("LR80", "action", f"on February 19, 2016 '{need('LR80', 'Lam Research stockholders approved the issuance of shares required to complete the acquisition of KLA-Tencor, and KLA-Tencor stockholders approved the adoption of the merger agreement')}'")
+note("LR82", "action", f"on May 13, 2016 '{need('LR82', 'Lam Research and KLA-Tencor each received a request for additional information and documentary material (commonly referred to as a “Second Request”) from the United States Department of Justice')}'")
+note("LR83", "action", f"on June 7, 2016 Lam '{need('LR83', 'completed a public offering')}' of $2.4 billion of senior notes: '{need('LR83', '$800,000,000 aggregate principal amount of the Company’s 2.800% Senior Notes due June 15, 2021')}', "
+     f"'{need('LR83', '$600,000,000 aggregate principal amount of the Company’s 3.450% Senior Notes due June 15, 2023')}' and '{need('LR83', '$1,000,000,000 aggregate principal amount of the Company’s 3.900% Senior Notes due June 15, 2026')}'")
+note("LR85", "action", f"on August 10, 2016 Lam and KLA-Tencor said '{need('LR85', 'it has become more likely that obtaining regulatory clearances in one or more of the remaining jurisdictions may extend beyond October 20, 2016')}'")
+note("LR87", "action", f"on October 5, 2016 Lam and KLA-Tencor '{need('LR87', 'announced that they have mutually agreed to terminate their proposed merger agreement')}'; '{need('LR87', 'no termination fees will be payable by either company')}'")
+note("LR89", "buyback", f"on November 18, 2016 the board '{need('LR89', 'approved a $1 billion share repurchase authorization, with execution planned over the next 12 to 18 months')}', which '{need('LR89', 'supersedes the remaining balances from any prior authorizations')}'")
+note("LR95", "action", f"the Q1 FY18 10-Q: '{need('LR95', 'On August 28, 2017, the Company completed the acquisition of the outstanding shares of Coventor, Inc.')}', '{need('LR95', 'for a total purchase consideration of $137.6 million')}'")
+note("LR96", "buyback", f"on November 14, 2017 the board '{need('LR96', 'approved a $2 billion share repurchase authorization, with execution planned over the next 12 to 18 months')}', which '{need('LR96', 'supplements the remaining balances from any prior authorizations')}'")
 
 # ── prices: the 10-Ks' quarterly highs and lows against Yahoo's, as traded ──
 QE = ["2012-06-24", "2012-09-23", "2012-12-23", "2013-03-31", "2013-06-30", "2013-09-29"] + [p["period_end"] for p in PR]

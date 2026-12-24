@@ -20,7 +20,7 @@ METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro meth
                "Lam's rule-T thresholds")
 SOURCES = [
     {
-        "id": "LR74",
+        "id": "LR75",
         "published": "2015-08-14",
         "filed": "accepted 2015-08-13 16:16 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, FY2015 Form 10-K (accession 0001193125-15-290023)",
@@ -76,7 +76,7 @@ SOURCES = [
         "supports": "the FY2013 history vintage; the business, industry and dividend sentences"
     },
     {
-        "id": "LR66",
+        "id": "LR67",
         "published": "2014-08-27",
         "filed": "accepted 2014-08-26 17:02 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, FY2014 Form 10-K (accession 0001193125-14-321759)",
@@ -84,7 +84,7 @@ SOURCES = [
         "supports": "the FY2014 history vintage; the business, industry and dividend sentences"
     },
     {
-        "id": "LR73",
+        "id": "LR74",
         "published": "2015-07-30",
         "filed": "accepted 2015-07-29 16:03 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q4 and full-year FY15 results (8-K) (accession 0001193125-15-268230)",
@@ -92,7 +92,7 @@ SOURCES = [
         "supports": "the Q4 FY15 print, the FY2015 figures and the revenue guide for the September 2015 quarter"
     },
     {
-        "id": "LR65",
+        "id": "LR66",
         "published": "2014-07-31",
         "filed": "accepted 2014-07-30 16:02 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q4 and full-year FY14 results (8-K) (accession 0001193125-14-286883)",
@@ -100,7 +100,7 @@ SOURCES = [
         "supports": "the Q4 FY14 print, the FY2014 figures and the revenue guide for the September 2014 quarter"
     },
     {
-        "id": "LR71",
+        "id": "LR72",
         "published": "2015-04-21",
         "filed": "accepted 2015-04-20 16:02 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q3 FY15 results (8-K) (accession 0001193125-15-138138)",
@@ -108,7 +108,7 @@ SOURCES = [
         "supports": "the Q3 FY15 print and the revenue guide for the June 2015 quarter"
     },
     {
-        "id": "LR67",
+        "id": "LR68",
         "published": "2014-10-23",
         "filed": "accepted 2014-10-22 16:04 ET, after the close: counted from the next trading day",
         "title": "Lam Research Corporation, Q1 FY15 results (8-K) (accession 0001193125-14-378739)",
@@ -149,7 +149,7 @@ VOL_52W_HIGH    = 85.70
 REF_LOW         = 61.77   # lowest close of the last 52 weeks, 2015-09-28
 REF_LOW_LABEL   = 'September'
 
-# ── FACTS: company history (LR74, LR24, LR31, LR37, LR46, LR54, LR60, LR66, vintage 2015-08-14) ──
+# ── FACTS: company history (LR75, LR24, LR31, LR37, LR46, LR54, LR60, LR67, vintage 2015-08-14) ──
 EPS_NORM      = {2006: 2.33, 2007: 4.85, 2008: 3.47, 2010: 2.71, 2011: 5.79, 2012: 1.35, 2013: 0.66, 2014: 3.62, 2015: 3.7}   # GAAP diluted EPS, each year from the latest 10-K that reports it: FY06 $2.33 (FY2010 10-K), FY07 $4.85 (FY2011 10-K), FY08 $3.47 (FY2012 10-K), FY10 $2.71 (FY2014 10-K), FY11 $5.79 (FY2015 10-K), FY12 $1.35 (FY2015 10-K), FY13 $0.66 (FY2015 10-K), FY14 $3.62 (FY2015 10-K), FY15 $3.70 (FY2015 10-K); no filing to this 10-K gives a full-year figure without one-off items; the items listed from FY10 on, before tax: FY10 a net benefit of $18.7M, credits on settling the tax liabilities of past option grants against restructuring; FY11 $11.6M, restructuring; FY12 $83.1M, the costs of acquiring and integrating Novellus Systems above all; FY13 $159.0M before tax, the fair-value step-up of acquired inventories and integration above all, $108.4M after tax and tax benefits: its $0.66 is 51% of the $1.28 without them, over the half below which a year is left out; FY14 a net benefit of $39.8M, a gain of $83.1M on real estate against impairments, product rationalization and integration; FY15 $91.7M, the $79.4M goodwill impairment above all
 EPS_FIRST_EXCLUDED = ''
 EPS_EXCLUDED  = {2009: "a loss: $(2.41) a diluted share (FY2013 10-K); Lam published no full-year figure without one-off items (its 'ongoing' figures are for single quarters), so no P/E (the XOM FY2020 rule); excluded in its own year, it is a gap in the history"}
@@ -163,7 +163,7 @@ CONS_DIVIDEND = 1.20   # $0.30 a quarter: 'In May 2015, we announced an increase
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Operating margin change'
 
-# ── FACTS: latest print (LR73, published 2015-07-30) and the Q1 FY16 outlook ──
+# ── FACTS: latest print (LR74, published 2015-07-30) and the Q1 FY16 outlook ──
 LATEST          = {'quarter': 'Q4 FY15', 'release': 'Jul 29', 'sales_b': 1.4814, 'sales_pct': 18.6, 'seq_pct': 6.3, 'gross_margin': 43.31, 'gross_margin_bp': -129.9, 'op_margin': 12.9, 'op_margin_bp': -438.9, 'opex_pct': 8.8, 'opex_gap_pp': -9.9, 'inventory_b': 0.9433, 'inventory_pct': 27.4, 'inventory_gap_pp': 8.8, 'eps_q': 0.74, 'eps_q_prior': 1.35}
 PREV_SALES      = (13.5, 'Q3 FY15')
 EPP_TODAY_EPS   = 3.7   # FY2016E: no EPS guide in numbers, FY15's $3.70 stands
