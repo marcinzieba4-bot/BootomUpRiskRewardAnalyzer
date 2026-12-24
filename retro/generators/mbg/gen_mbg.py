@@ -441,6 +441,8 @@ def put(sid, q, fy, n, nxt, rev, ebit, rc, ec, rt, et, uc, ut, eps, sh, basis, g
         "divisions_note": (f"EBIT Mercedes-Benz Cars €{ec[0]:,.0f}M (€{ec[1]:,.0f}M a year earlier), Daimler Trucks €{et[0]:,.0f}M (€{et[1]:,.0f}M), "
                            f"Group €{ebit[0]:,.0f}M (€{ebit[1]:,.0f}M)").replace("€-", "-€"),
         "next_print": nxt})
+    if sid == "MB16":                                  # the divisions as that report names them
+        PRINTS[-1]["divisions_note"] = PRINTS[-1]["divisions_note"].replace("Mercedes-Benz Cars", "Mercedes Car Group").replace("Daimler Trucks", "Truck Group")
 
 
 def fourth(sid, A, fy, nxt):
