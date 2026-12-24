@@ -4227,6 +4227,12 @@
     "note": "the re-engined A330, launched on 2014-07-14 (title in the CNMV index of that day) (AIR); other issuers' filings not searched"
    },
    {
+    "term": "A220",
+    "first_seen": "2018-07-10",
+    "approx": true,
+    "note": "Airbus's name for the former Bombardier C Series; first in a document of its CNMV index in the first-half 2018 release of 2018-07-26 (AIR); other issuers' filings not searched"
+   },
+   {
     "term": "Moderna COVID-19 Vaccine",
     "first_seen": "2020-12-21",
     "approx": true,
