@@ -17,7 +17,9 @@ The fiscal year is the calendar year. The method r2 inputs map as follows (retro
   - the year's operating margin guide (from February 2011) is a guided step from the last full year's margin and sets the margin signal;
     before it no step, and the signal takes the latest quarter's change,
   - no dividend; the share count grows over the decade, so the buyback term is negative,
-  - a share repurchase authorization between two reports replaces the text on the return of cash.
+  - a share repurchase authorization between two reports replaces the text on the return of cash,
+  - the themes of taxonomy_eras.json that go live from 2015 on are read on the 10-K in force (a vintage's 'theme_reads'); each is out of scope or
+    not named as a risk, so the watch list stays empty and the reading joins the durability text. A live theme without a reading: no model.
 A Q4 release adds its year to the history, which keeps the ten years to the latest one ("Adding dates", step 4).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
@@ -29,6 +31,7 @@ Output goes to staging/retrospective/ORLY until the series is added to the archi
 Usage
   python3 retro/build_orly.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_orly.py --weekly 2010-01-01 2013-12-31
+  python3 retro/build_orly.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_orly.py 2008-02-26
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ORLY/<AS_OF>
 """
@@ -64,6 +67,27 @@ GUIDED_WORDS = [
     ("# the EPS check runs on the last full year's operating margin less", "# the EPS check runs on the guided operating margin less last year's"),
 ]
 BUYBACK_WORDS = [("{CAPITAL_RETURN}: where the cash goes instead\")", "{CAPITAL_RETURN}\")")]
+
+
+# the themes read so far: those live by 2013 (none for this business), then those of 2015, each on the 10-K in force
+THEMES_BEFORE = {"OFFSHORE", "CLOUD"}
+THEMES_READ = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")
+
+
+def read_themes(as_of, h):
+    """the reading of the themes live on AS_OF from 2015 on, as words that replace 'no disruption theme is live for it'; '' before the first"""
+    themes = retro_tool.load_taxonomy()["themes"]
+    live = {k for k, t in themes.items() if t["live_from"] <= as_of}
+    unread = live - THEMES_BEFORE - set(THEMES_READ)
+    if unread:
+        sys.exit(f"{as_of}: {sorted(unread)} live: the ORLY builder has read {THEMES_READ} alone; decide the others first")
+    now = [k for k in THEMES_READ if k in live]
+    if not now:
+        return ""
+    reads = h["theme_reads"]                     # a vintage without them has no model once a theme is live
+    first, rest = now[0], now[1:]
+    out = f"{first} (e-commerce displacing physical retail) is live but not on the watch list: {reads[first]}"
+    return out + "".join(f"; {k} is {reads[k]}, out of scope" for k in rest)
 
 
 def swap(engine, words):
@@ -142,7 +166,8 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(int(k) for k in h["eps_normalized"]) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is live for an auto parts chain in 2008-2013 (CLOUD is scoped to enterprise IT): an event needs its encoding decided first
+    # no disruption theme in taxonomy_eras.json is live for an auto parts chain in 2008-2013 (CLOUD is scoped to enterprise IT), and those of 2015 are read on
+    # each 10-K (read_themes) and stay off the watch list: an event needs its encoding decided first
     if any(e["published"] <= as_of for e in facts["events"]):
         sys.exit(f"{as_of}: the ORLY builder has no encoding for events; decide one first")
     if not prints:
@@ -274,6 +299,15 @@ def build(as_of, facts, raw, spx, engine, out):
         assert rt.endswith(f"counts from {as_of}") or "before the open" in rt or "during the session" in rt, (as_of, same_day[-1]["quarter"], rt)
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the close)"
 
+    themes_txt = read_themes(as_of, h)
+    why, theme_name, theme_trigger, theme_sum = h["why"], "Disruption theme: none live", "No live disruption theme", "no disruption theme has dated evidence"
+    if themes_txt:
+        end = "no disruption theme is live for it"
+        assert why.endswith(end), as_of
+        why = why[:-len(end)] + themes_txt
+        theme_name, theme_trigger = "Disruption theme: none on the watch list", "A live theme reaches the watch list"
+        theme_sum = "no live disruption theme is on the watch list"
+
     renames = [n for n in facts.get("company_names", []) if h["published"] < n["published"] <= as_of]
     company = renames[-1]["name"] if renames else h["company"]
     exchange = h["exchange"]
@@ -324,7 +358,7 @@ SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
 PIT_PROFILE = {{
     "kind": "DURABLE",
     "risk": 2,
-    "why": {R(h["why"])},
+    "why": {R(why)},
     "theme_watch": [],
     "evidence": [],
 }}
@@ -377,9 +411,9 @@ BALANCE_TEXT    = {R(f"Cash ${latest['cash_b'] * 1000:,.0f}M and debt ${latest['
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(cap_p_text)}
 THEME_FACTORS   = []
-THEME_SIGNAL_NAME    = 'Disruption theme: none live'
-THEME_SIGNAL_TRIGGER = 'No live disruption theme'
-THEME_SUMMARY        = 'no disruption theme has dated evidence'
+THEME_SIGNAL_NAME    = {R(theme_name)}
+THEME_SIGNAL_TRIGGER = {R(theme_trigger)}
+THEME_SUMMARY        = {R(theme_sum)}
 KEY_TRIGGER_TAIL     = 'The bear needs repair\\n  work deferred and price competition to rise while comparable store sales fall.'
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
