@@ -1,0 +1,111 @@
+# MRVL retrospective series
+
+Point-in-time columns use only information public on the as-of date. The last four columns are hindsight: 2-year total return incl. dividends, its excess vs SPY, the return to the average price over months 12-24 (endpoint-robust), and whether the price-state call held.
+
+| as of | price | latest results known | proxy | adj gap | Ratio B | model tier | class | robustness | 2y TR | vs SPY | m12-24 avg | call |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2008-01-04 | $12.31 | Marvell Technology Group Ltd., Q3 FY08 results | 2.00 | +1.55 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +70.8% | +87.2pp | +1.4% | ✓ |
+| 2008-01-11 | $10.85 | Marvell Technology Group Ltd., Q3 FY08 results | 2.00 | +1.55 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +95.4% | +110.0pp | +17.6% | ✓ |
+| 2008-01-18 | $10.74 | Marvell Technology Group Ltd., Q3 FY08 results | 2.00 | +1.55 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +82.3% | +92.5pp | +21.1% | ✓ |
+| 2008-01-25 | $11.53 | Marvell Technology Group Ltd., Q3 FY08 results | 2.00 | +1.55 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +64.3% | +78.1pp | +14.9% | ✓ |
+| 2008-02-01 | $12.76 | Marvell Technology Group Ltd., Q3 FY08 results | 2.00 | +1.33 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.4% | +63.7pp | +5.6% | ✓ |
+| 2008-02-08 | $11.03 | Marvell Technology Group Ltd., Q3 FY08 results | 2.00 | +1.33 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +63.8% | +80.6pp | +24.0% | ✓ |
+| 2008-02-15 | $10.77 | Marvell Technology Group Ltd., Q3 FY08 results | 2.00 | +1.45 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.0% | +96.5pp | +28.8% | ✓ |
+| 2008-02-22 | $11.12 | Marvell Technology Group Ltd., Q3 FY08 results | 2.00 | +1.55 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +79.5% | +93.9pp | +26.8% | ✓ |
+| 2008-02-29 | $11.31 | Marvell Technology Group Ltd., Q3 FY08 results | 2.00 | +1.33 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +70.8% | +84.4pp | +26.6% | ✓ |
+| 2008-03-07 | $10.94 | Marvell Technology Group Ltd., Q4 and full-year FY08 results | 2.50 | +1.77 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.5% | +94.6pp | +33.2% | ✓ |
+| 2008-03-14 | $11.27 | Marvell Technology Group Ltd., Q4 and full-year FY08 results | 2.50 | +1.99 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +79.9% | +87.1pp | +31.4% | ✓ |
+| 2008-03-20 | $10.64 | Marvell Technology Group Ltd., Q4 and full-year FY08 results | 2.50 | +1.99 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +88.5% | +97.1pp | +41.3% | ✓ |
+| 2008-03-28 | $11.13 | Marvell Technology Group Ltd., Q4 and full-year FY08 results | 2.50 | +1.99 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.0% | +87.7pp | +37.1% | ✓ |
+| 2008-04-04 | $11.56 | Marvell Technology Group Ltd., Q4 and full-year FY08 results | 2.50 | +1.99 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +76.3% | +86.8pp | +33.7% | ✓ |
+| 2008-04-11 | $10.64 | Marvell Technology Group Ltd., Q4 and full-year FY08 results | 2.50 | +1.99 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +97.1% | +103.9pp | +47.1% | ✓ |
+| 2008-04-18 | $11.31 | Marvell Technology Group Ltd., Q4 and full-year FY08 results | 2.50 | +1.99 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +95.4% | +105.8pp | +40.4% | ✓ |
+| 2008-04-25 | $13.14 | Marvell Technology Group Ltd., Q4 and full-year FY08 results | 2.50 | +1.77 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +68.8% | +78.1pp | +22.7% | ✓ |
+| 2008-05-02 | $13.33 | Marvell Technology Group Ltd., Q4 and full-year FY08 results | 2.50 | +1.99 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.0% | +67.7pp | +22.5% | ✓ |
+| 2008-05-09 | $13.39 | Marvell Technology Group Ltd., Q4 and full-year FY08 results | 2.50 | +1.89 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.9% | +57.3pp | +23.2% | ✓ |
+| 2008-05-16 | $15.15 | Marvell Technology Group Ltd., Q4 and full-year FY08 results | 2.50 | +1.99 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.0% | +38.9pp | +10.1% | ✓ |
+| 2008-05-23 | $14.44 | Marvell Technology Group Ltd., Q4 and full-year FY08 results | 2.50 | +1.99 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.8% | +51.1pp | +16.5% | ✓ |
+| 2008-05-30 | $17.36 | Marvell Technology Group Ltd., Q1 FY09 results | 2.30 | +1.65 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.3% | +28.0pp | -2.4% | ✓ |
+| 2008-06-06 | $17.05 | Marvell Technology Group Ltd., Q1 FY09 results | 2.30 | +1.43 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.3% | +28.5pp | +0.2% | ✓ |
+| 2008-06-13 | $16.88 | Marvell Technology Group Ltd., Q1 FY09 results | 2.30 | +1.65 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.9% | +21.9pp | +1.8% | ✓ |
+| 2008-06-20 | $17.47 | Marvell Technology Group Ltd., Q1 FY09 results | 2.30 | +1.65 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.0% | +20.6pp | -0.8% | ✓ |
+| 2008-06-27 | $17.68 | Marvell Technology Group Ltd., Q1 FY09 results | 2.30 | +1.64 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.8% | +10.1pp | -1.3% | ✓ |
+| 2008-07-03 | $16.92 | Marvell Technology Group Ltd., Q1 FY09 results | 2.30 | +1.65 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -5.1% | +10.4pp | +3.6% | ✓ |
+| 2008-07-11 | $15.36 | Marvell Technology Group Ltd., Q1 FY09 results | 2.30 | +1.65 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.2% | +17.3pp | +14.7% | ✓ |
+| 2008-07-18 | $15.55 | Marvell Technology Group Ltd., Q1 FY09 results | 2.30 | +1.43 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.9% | +18.6pp | +13.9% | ✓ |
+| 2008-07-25 | $14.79 | Marvell Technology Group Ltd., Q1 FY09 results | 2.30 | +1.65 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.4% | +19.7pp | +20.2% | ✓ |
+| 2008-08-01 | $14.69 | Marvell Technology Group Ltd., Q1 FY09 results | 2.30 | +1.65 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.6% | +10.5pp | +21.2% | ✓ |
+| 2008-08-08 | $15.55 | Marvell Technology Group Ltd., Q1 FY09 results | 2.30 | +1.65 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -2.3% | +7.3pp | +14.7% | ✓ |
+| 2008-08-15 | $15.88 | Marvell Technology Group Ltd., Q1 FY09 results | 2.30 | +1.65 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -8.6% | +4.6pp | +12.5% | ✓ |
+| 2008-08-22 | $15.99 | Marvell Technology Group Ltd., Q1 FY09 results | 2.30 | +1.65 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.1% | +14.6pp | +11.8% | ✓ |
+| 2008-08-29 | $14.11 | Marvell Technology Group Ltd., Q2 FY09 results | 2.45 | +1.58 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.4% | +30.9pp | +27.0% | ✓ |
+| 2008-09-05 | $12.39 | Marvell Technology Group Ltd., Q2 FY09 results | 2.45 | +1.58 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.2% | +44.4pp | +44.8% | ✓ |
+| 2008-09-12 | $11.60 | Marvell Technology Group Ltd., Q2 FY09 results | 2.45 | +1.80 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.7% | +54.7pp | +54.8% | ✓ |
+| 2008-09-19 | $11.06 | Marvell Technology Group Ltd., Q2 FY09 results | 2.45 | +1.80 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +61.9% | +67.7pp | +62.6% | ✓ |
+| 2008-09-26 | $9.70 | Marvell Technology Group Ltd., Q2 FY09 results | 2.45 | +1.80 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +82.7% | +83.9pp | +85.8% | ✓ |
+| 2008-10-03 | $8.51 | Marvell Technology Group Ltd., Q2 FY09 results | 2.45 | +1.80 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +105.6% | +97.7pp | +112.2% | ✓ |
+| 2008-10-10 | $7.00 | Marvell Technology Group Ltd., Q2 FY09 results | 2.45 | +1.58 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +139.6% | +102.8pp | +158.4% | ✓ |
+| 2008-10-17 | $7.37 | Marvell Technology Group Ltd., Q2 FY09 results | 2.45 | +1.80 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +132.2% | +101.0pp | +145.7% | ✓ |
+| 2008-10-24 | $6.09 | Marvell Technology Group Ltd., Q2 FY09 results | 2.45 | +1.80 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +190.6% | +149.5pp | +198.0% | ✓ |
+| 2008-10-31 | $6.96 | Marvell Technology Group Ltd., Q2 FY09 results | 2.45 | +1.80 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +177.0% | +150.0pp | +162.0% | ✓ |
+| 2008-11-07 | $6.49 | Marvell Technology Group Ltd., Q2 FY09 results | 2.45 | +1.80 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +220.5% | +184.9pp | +182.7% | ✓ |
+| 2008-11-14 | $5.81 | Marvell Technology Group Ltd., Q2 FY09 results | 2.45 | +1.58 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +241.3% | +197.3pp | +217.4% | ✓ |
+| 2008-11-21 | $5.11 | Marvell Technology Group Ltd., Q2 FY09 results | 2.45 | +1.58 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +293.2% | +236.2pp | +262.2% | ✓ |
+| 2008-11-28 | $5.80 | Marvell Technology Group Ltd., Q2 FY09 results | 2.45 | +1.80 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +237.6% | +200.7pp | +220.3% | ✓ |
+| 2008-12-04 | $5.70 | Marvell Technology Group Ltd., Q3 FY09 results | 2.15 | +1.50 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +258.6% | +209.2pp | +227.1% | ✓ |
+| 2008-12-12 | $6.57 | Marvell Technology Group Ltd., Q3 FY09 results | 2.15 | +1.50 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +197.7% | +152.8pp | +184.3% | ✓ |
+| 2008-12-19 | $7.13 | Marvell Technology Group Ltd., Q3 FY09 results | 2.15 | +1.28 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +164.5% | +118.5pp | +161.8% | ✓ |
+| 2008-12-26 | $6.45 | Marvell Technology Group Ltd., Q3 FY09 results | 2.15 | +1.50 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +193.5% | +144.3pp | +189.2% | ✓ |
+| 2009-01-02 | $7.11 | Marvell Technology Group Ltd., Q3 FY09 results | 2.15 | +1.28 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +160.9% | +120.8pp | +161.8% | ✓ |
+| 2009-01-09 | $6.86 | Marvell Technology Group Ltd., Q3 FY09 results | 2.15 | +1.28 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +192.1% | +144.4pp | +170.7% | ✓ |
+| 2009-01-16 | $6.31 | Marvell Technology Group Ltd., Q3 FY09 results | 2.15 | +1.28 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +246.6% | +189.4pp | +194.5% | ✓ |
+| 2009-01-23 | $6.75 | Marvell Technology Group Ltd., Q3 FY09 results | 2.15 | +1.28 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +197.5% | +137.7pp | +175.6% | ✓ |
+| 2009-01-30 | $7.29 | Marvell Technology Group Ltd., Q3 FY09 results | 2.15 | +1.28 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +162.8% | +103.3pp | +155.5% | ✓ |
+| 2009-02-06 | $8.28 | Marvell Technology Group Ltd., Q3 FY09 results | 2.15 | +1.33 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +138.5% | +82.6pp | +125.2% | ✓ |
+| 2009-02-13 | $8.19 | Marvell Technology Group Ltd., Q3 FY09 results | 2.15 | +1.33 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +141.1% | +74.9pp | +128.0% | ✓ |
+| 2009-02-20 | $7.02 | Marvell Technology Group Ltd., Q3 FY09 results | 2.15 | +1.50 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +169.1% | +89.6pp | +165.8% | ✓ |
+| 2009-02-27 | $7.51 | Marvell Technology Group Ltd., Q3 FY09 results | 2.15 | +1.50 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +151.9% | +66.9pp | +148.2% | ✓ |
+| 2009-03-06 | $8.06 | Marvell Technology Group Ltd., Q4 and full-year FY09 results | 2.00 | +0.69 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +100.1% | +1.5pp | +130.6% | ✓ |
+| 2009-03-13 | $8.98 | Marvell Technology Group Ltd., Q4 and full-year FY09 results | 2.00 | +0.35 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +74.5% | -3.3pp | +106.0% | ✓ |
+| 2009-03-20 | $8.75 | Marvell Technology Group Ltd., Q4 and full-year FY09 results | 2.00 | +0.45 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +78.5% | +6.2pp | +110.4% | ✓ |
+| 2009-03-27 | $9.27 | Marvell Technology Group Ltd., Q4 and full-year FY09 results | 2.00 | +0.33 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.4% | +7.0pp | +97.5% | ✓ |
+| 2009-04-03 | $10.06 | Marvell Technology Group Ltd., Q4 and full-year FY09 results | 2.00 | +0.26 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.3% | -4.9pp | +81.2% | ✓ |
+| 2009-04-09 | $10.47 | Marvell Technology Group Ltd., Q4 and full-year FY09 results | 2.00 | +0.23 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.5% | -3.5pp | +73.2% | ✓ |
+| 2009-04-17 | $10.42 | Marvell Technology Group Ltd., Q4 and full-year FY09 results | 2.00 | +0.23 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.3% | -3.5pp | +72.9% | ✓ |
+| 2009-04-24 | $10.41 | Marvell Technology Group Ltd., Q4 and full-year FY09 results | 2.00 | +0.23 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +50.8% | -8.7pp | +72.0% | ✓ |
+| 2009-05-01 | $11.25 | Marvell Technology Group Ltd., Q4 and full-year FY09 results | 2.00 | +0.17 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.2% | -23.1pp | +58.1% | ✓ |
+| 2009-05-08 | $10.57 | Marvell Technology Group Ltd., Q4 and full-year FY09 results | 2.00 | +0.22 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.9% | -10.2pp | +67.4% | ✓ |
+| 2009-05-15 | $10.69 | Marvell Technology Group Ltd., Q4 and full-year FY09 results | 2.00 | +0.21 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.6% | -19.5pp | +64.7% | ✓ |
+| 2009-05-22 | $10.96 | Marvell Technology Group Ltd., Q4 and full-year FY09 results | 2.00 | +0.18 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.8% | -24.2pp | +59.9% | ✗ |
+| 2009-05-29 | $11.43 | Marvell Technology Group Ltd., Q1 FY10 results | 1.95 | +0.11 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.5% | -7.6pp | +52.6% | ✓ |
+| 2009-06-05 | $11.37 | Marvell Technology Group Ltd., Q1 FY10 results | 1.95 | +0.11 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.2% | -9.4pp | +52.9% | ✓ |
+| 2009-06-12 | $12.33 | Marvell Technology Group Ltd., Q1 FY10 results | 1.80 | -0.32 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +16.8% | -22.1pp | +40.6% | ✗ |
+| 2009-06-19 | $12.01 | Marvell Technology Group Ltd., Q1 FY10 results | 1.80 | -0.30 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +10.0% | -33.0pp | +43.5% | ✗ |
+| 2009-06-26 | $11.80 | Marvell Technology Group Ltd., Q1 FY10 results | 1.80 | -0.24 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.2% | -23.9pp | +45.4% | ✗ |
+| 2009-07-02 | $11.67 | Marvell Technology Group Ltd., Q1 FY10 results | 1.80 | -0.22 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +29.5% | -24.7pp | +46.7% | ✗ |
+| 2009-07-10 | $11.68 | Marvell Technology Group Ltd., Q1 FY10 results | 1.80 | -0.22 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.9% | -26.0pp | +46.4% | ✗ |
+| 2009-07-17 | $13.17 | Marvell Technology Group Ltd., Q1 FY10 results | 1.80 | -0.38 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +12.9% | -31.8pp | +29.5% | ✗ |
+| 2009-07-24 | $13.58 | Marvell Technology Group Ltd., Q1 FY10 results | 1.80 | -0.42 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +12.9% | -29.0pp | +25.4% | ✗ |
+| 2009-07-31 | $13.34 | Marvell Technology Group Ltd., Q1 FY10 results | 1.80 | -0.39 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +11.1% | -24.4pp | +27.6% | ✗ |
+| 2009-08-07 | $13.54 | Marvell Technology Group Ltd., Q1 FY10 results | 1.80 | -0.41 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -3.8% | -27.0pp | +25.5% | ✗ |
+| 2009-08-14 | $13.69 | Marvell Technology Group Ltd., Q1 FY10 results | 1.80 | -0.43 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -8.1% | -29.8pp | +23.8% | ✗ |
+| 2009-08-21 | $14.23 | Marvell Technology Group Ltd., Q1 FY10 results | 1.80 | -0.49 | 0.38x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -10.9% | -24.7pp | +18.7% | ✗ |
+| 2009-08-28 | $15.36 | Marvell Technology Group Ltd., Q2 FY10 results | 2.15 | -0.23 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -16.1% | -34.6pp | +9.6% | ✗ |
+| 2009-09-04 | $15.70 | Marvell Technology Group Ltd., Q2 FY10 results | 2.15 | -0.26 | 0.51x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -17.9% | -37.8pp | +6.8% | ✗ |
+| 2009-09-11 | $16.32 | Marvell Technology Group Ltd., Q2 FY10 results | 2.15 | -0.43 | 0.58x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -16.1% | -31.1pp | +2.3% | ✗ |
+| 2009-09-18 | $16.07 | Marvell Technology Group Ltd., Q2 FY10 results | 2.15 | -0.30 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -5.6% | -23.8pp | +3.6% | ✗ |
+| 2009-09-25 | $15.72 | Marvell Technology Group Ltd., Q2 FY10 results | 2.15 | -0.27 | 0.52x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -2.7% | -15.8pp | +5.6% | ✗ |
+| 2009-10-02 | $15.09 | Marvell Technology Group Ltd., Q2 FY10 results | 2.15 | -0.21 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -3.8% | -18.7pp | +9.6% | ✗ |
+| 2009-10-09 | $15.62 | Marvell Technology Group Ltd., Q2 FY10 results | 2.15 | -0.26 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -1.7% | -14.0pp | +5.7% | ✗ |
+| 2009-10-16 | $15.50 | Marvell Technology Group Ltd., Q2 FY10 results | 2.15 | -0.25 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -3.4% | -20.2pp | +6.3% | ✗ |
+| 2009-10-23 | $14.58 | Marvell Technology Group Ltd., Q2 FY10 results | 2.15 | -0.16 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -9.9% | -28.9pp | +12.5% | ✗ |
+| 2009-10-30 | $13.73 | Marvell Technology Group Ltd., Q2 FY10 results | 2.15 | +0.09 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +2.6% | -26.1pp | +18.8% | ✗ |
+| 2009-11-06 | $14.73 | Marvell Technology Group Ltd., Q2 FY10 results | 2.15 | -0.04 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -3.3% | -24.8pp | +9.9% | ✗ |
+| 2009-11-13 | $15.84 | Marvell Technology Group Ltd., Q2 FY10 results | 2.15 | -0.17 | 0.54x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -5.8% | -25.6pp | +1.5% | ✗ |
+| 2009-11-20 | $15.28 | Marvell Technology Group Ltd., Q2 FY10 results | 2.15 | -0.10 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -4.1% | -19.9pp | +4.6% | ✗ |
+| 2009-11-27 | $15.63 | Marvell Technology Group Ltd., Q2 FY10 results | 2.15 | -0.15 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -15.9% | -26.4pp | +1.7% | ✗ |
+| 2009-12-04 | $18.06 | Marvell Technology Group Ltd., Q3 FY10 results | 2.15 | -0.48 | 0.80x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.6% | -40.3pp | -12.7% | ✓ |
+| 2009-12-11 | $18.43 | Marvell Technology Group Ltd., Q3 FY10 results | 2.15 | -0.51 | 0.85x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.5% | -40.1pp | -15.1% | ✓ |
+| 2009-12-18 | $19.99 | Marvell Technology Group Ltd., Q3 FY10 results | 2.15 | -0.66 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -32.4% | -47.1pp | -22.2% | ✓ |
+| 2009-12-24 | $20.68 | Marvell Technology Group Ltd., Q3 FY10 results | 2.15 | -0.74 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -31.6% | -48.3pp | -25.2% | ✓ |
+| 2009-12-31 | $20.75 | Marvell Technology Group Ltd., Q3 FY10 results | 2.15 | -0.75 | 1.29x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -33.3% | -50.2pp | -25.9% | ✓ |
