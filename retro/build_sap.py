@@ -2,7 +2,7 @@
 """
 Build SAP retrospective models from the dated fact sheet (retro/facts/SAP.json).
 
-SAP AG (Xetra: SAP, euros; Yahoo SAP.DE): retro method r2 with the encodings of the European precedents (Xetra days, 20-F and 6-K dates) and of the
+SAP AG, from July 2014 SAP SE (Xetra: SAP, euros; Yahoo SAP.DE): retro method r2 with the encodings of the European precedents (Xetra days, 20-F and 6-K dates) and of the
 software ones (a full-year revenue range at constant currencies, an operating margin range). For each date the builder
   1. selects only the history vintage, prints and outlooks whose 'published' date is <= AS_OF,
   2. computes every market statistic from daily prices truncated at AS_OF,
@@ -20,12 +20,15 @@ The method r2 inputs map as follows (retro/README.md, "SAP"):
     states are left out (a guide given with and without an item); an operating profit outlook in euros gives no margin,
   - a release made on a weekly date is used only with evidence that it was out before that day's close,
   - CLOUD, once live, goes on the watch list with the words of the 20-F in force (company-acknowledged, no market read): text only,
+  - ECOMMERCE, STREAMING and ENERGY_TRANSITION, once live, are read on the 20-F in force as scoped to businesses SAP does not run: text only,
+  - an outlook or a print whose line is no longer software and software-related service revenue names its own ("line": cloud and software revenue, 2015 on),
+  - a change of company name applies from the filing that announces it ("company_names"),
   - prices: the series' closes before 2000-01-03 carry the split of June 2000 twice and not the bonus shares; the fact sheet's factor puts them right.
 
 Output goes to staging/retrospective/SAP until the series is added to the archive (--out archive/retrospective/SAP).
 
 Usage
-  python3 retro/build_sap.py --weekly 2008-01-01 2013-12-31
+  python3 retro/build_sap.py --weekly 2008-01-01 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SAP/20*/ --no-index
 """
 import argparse
@@ -53,9 +56,11 @@ ENGINE_THRESHOLDS = {"software": (-30, -11, 7, 27), "support": (-1, 6, 13, 44), 
 RULE_T_KEYS = {"software": 1, "support": 1, "sales": 1, "services": 1, "op_margin": 10}      # rounding unit; higher is better
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "software_pct", "support_pct", "services_pct",
               "ssrs_pct", "op_margin", "op_margin_bp", "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior", "eps_basis", "shares_m", "shares_basis",
-              "ssrs_cc_pct", "ssrs_note", "factors_note", "next_print", "fy_actual"}
+              "ssrs_cc_pct", "ssrs_note", "factors_note", "next_print", "fy_actual", "line"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "growth", "growth_quote", "margin", "margin_quote", "margin_base", "margin_base_note", "margin_item_pp",
-              "reading", "growth_ends", "hour"}
+              "reading", "growth_ends", "hour", "line"}
+NAME_KEYS = {"published", "source", "name", "note"}
+SHORT_LINE = {"software and software-related service revenue": "software and support", "cloud and software revenue": "cloud and software"}      # as the scenario text names them
 PUBLIC = "public by that day's Xetra close"      # the evidence a release needs to meet the close of its own day
 DIVIDEND_KEYS = {"published", "source", "fy", "annual", "note"}
 # engine comments that name the accounts of the annual report in force: (U.S. GAAP reports, IFRS reports)
@@ -142,8 +147,8 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
-    if [x for k in ("events", "company_names") for x in facts[k] if x["published"] <= as_of]:
-        sys.exit(f"{as_of}: the SAP builder has no encoding for events or a change of name yet; decide one first")
+    if [x for x in facts["events"] if x["published"] <= as_of]:
+        sys.exit(f"{as_of}: the SAP builder has no encoding for events yet; decide one first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -201,17 +206,17 @@ def build(as_of, facts, raw, spx, engine, out):
     q2 = latest["quarter"][:2]
     gg = next((g for g in reversed(guides) if g.get("growth") or g.get("growth_ends")), None)
     gg = gg if gg and gg.get("growth") else None       # a one-sided bound that replaces the range gives none, and the range no longer stands
-    line = "software and software-related service revenue"
+    line = (gg or latest).get("line", "software and software-related service revenue")      # the line's name in the source of the figure
     if gg:
         fwd = [float(x) for x in gg["growth"]]
         fwd_label = f"{fy_now} {line} outlook at constant currencies"
-        fwd_short, fwd_period = f"{fy_now} software and support outlook", fy_now
+        fwd_short, fwd_period = f"{fy_now} {SHORT_LINE[line]} outlook", fy_now
         fwd_kind = f"{line} at constant currencies, {gg['doc']}: '{gg['growth_quote']}'"
         fy_rev_label = f"midpoint of the {fy_now} {line} outlook, applied to total revenue"
     else:
         fwd = [latest["ssrs_cc_pct"]] * 2
         fwd_label = f"no {fy_now} revenue figure, {latest['quarter']} {line} growth at constant currencies"
-        fwd_short, fwd_period = f"{q2} software and support growth", latest["quarter"]
+        fwd_short, fwd_period = f"{q2} {SHORT_LINE[line]} growth", latest["quarter"]
         fwd_kind = f"no revenue figure in the outlook: {latest['quarter']} {latest['ssrs_note']}"
         fy_rev_label = f"{latest['quarter']} {line} growth at constant currencies, applied to total revenue"
     fy_rev_b = last_rev * (1 + sum(fwd) / 200)
@@ -270,6 +275,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if set(live) - {"OFFSHORE"} - set(reads):
         sys.exit(f"{as_of}: read the live themes {live} on SAP's own reports first")
     offshore = (f"OFFSHORE is scoped to IT services: services are {h['services_share']:.0f}% of revenue and the report names no offshore competition for them")
+    # themes scoped to a business SAP does not run, on the words of the 20-F in force (text only)
+    scoped = "".join(f"; {k} is scoped to {reads[k]['scope']}: {reads[k]['words']}" for k in live if "scope" in reads.get(k, {}))
     why = h["why"] + f"; no disruption theme in the registry is live for a software company on this date ({offshore}), so the watch list is empty"
     evidence = []
     if "CLOUD" in live:
@@ -286,7 +293,8 @@ def build(as_of, facts, raw, spx, engine, out):
         sig_name = "Cloud: net effect on licences and support"
         trigger = "Customers rent rival cloud software"
         theme_summary = "cloud is live and company-acknowledged; no dated evidence ties the multiple to it"
-        why = h["why"] + f"; CLOUD is on the watch list, acknowledged in the report's own words; {offshore}"
+        why = h["why"] + f"; CLOUD is on the watch list, acknowledged in the report's own words; {offshore}{scoped}"
+    assert "CLOUD" in live or not scoped
     cat3 = f"(3) The {fy_now} outlook: '{ga['words']}' ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     cat4 = f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp); {margin_text}"
 
@@ -298,10 +306,14 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, {PUBLIC})"
 
     company, exchange, listed = h["company"], h["exchange"], h["listed_symbol"]
+    names = [x for x in facts["company_names"] if h["published"] < x["published"] <= as_of]      # a change of name since the report in force
+    for x in names:
+        assert set(x) == NAME_KEYS, (x["published"], "a name field with no encoding yet")
+        company = x["name"]
     groups = [tuple(g) for g in h["groups"]]
     rt_ids = sorted({r["source"] for v in facts["rule_t"].values() for r in v["raw"].values()}, key=lambda s: int(s[2:]))
     ids = (rt_ids + list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + [g["source"] for g in guides]
-           + dividend_ids + [x["source"] for x in splits])
+           + dividend_ids + [x["source"] for x in names] + [x["source"] for x in splits])
     sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, SAP.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/SAP.DE/history",
