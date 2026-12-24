@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  ORLY  ·  O'Reilly Automotive, Inc.  ·  $248.93  ·  RETROSPECTIVE as of 2015-12-11
+  Signal: ✕ AVOID   Ratio B: 5.60x   Adj gap: -0.99  [OVERVALUED]
+  Point-in-time: 11 sources, latest published 2015-12-11; latest print Q3 FY15 (October 29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E sales, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Sales line                         FY2015E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Do-it-yourself customers        $     4.6  $   4.6  $   6.1      +0.0      +1.5
+    approximately 58% of the year's sales
+  Professional service providers  $     3.3  $   3.3  $   4.4      +0.0      +1.1
+    approximately 42% of the year's sales
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                           $     7.9  $   7.9  $  10.5      +0.0      +2.6
+  FY2015E = FY14 $7.22B × (1 + 9.5%: FY15 sales guide, midpoint); split pro rata to FY14 sales by type of customer (FY2014 10-K)
+  Q3 FY15 (October 29): sales $2.08B +10.8%; comparable store sales +7.9%; gross margin 52.36% (+77.7bp);
+  operating margin 19.96% (+164.6bp); EPS $2.64 vs $2.06; inventory +3.5% (-7.3pp vs sales)
+  Comparable store sales +7.9%; inventory $2.61B +3.5% year on year; EPS includes about $0.11 from the resolution of certain historical tax positions
+  FY15 guide: EPS $8.97-9.01 (Q4 $1.97-2.01; comparable store sales +3% to +5% for the quarter and +6.5% to +7% for the year; Q3 FY15 release); sales $7.85-7.95B, +8.8% to +10.2% on FY14's $7.22B (Q3 FY15 release); operating margin 18.6-18.9% and gross margin 52-52.2% (Q3 FY15 release)
+
+  FY2015E EPS check:  ($7.9B × 18.75% − (+48.2M interest and other, net)) × (1−36.3%) ÷ 0.101B  =  $9.05  (FY2015E EPS, guide midpoint $8.99)
+  FY2017E BEAR check: ($7.9B × 18.75% − interest and other) ÷ 0.099B  =  $9.19  (scenario $8.67)
+  FY2017E BULL check: ($10.5B × 19.15% − interest and other) ÷ 0.099B  =  $12.58  (scenario $12.97)
+  Every 1pp of operating margin ≈ $0.50 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable store sales              +0.0%    ≥3.0%    ≥7.0%   ≥10.0%     +7.9%  ▲ BULL  ███░
+  Gross margin change               -170.0bp  ≥-70.0bp  ≥30.0bp  ≥130.0bp   +77.7bp  ▲ BULL  ███░
+  Sales growth                        +4.0%   ≥12.0%   ≥20.0%   ≥95.0%    +10.8%  ⚠ BEAR  █░░░
+  Inventory growth less sales growth  +51.0pp  ≤25.0pp  ≤-1.0pp  ≤-8.0pp    -7.3pp  ▲ BULL  ███░
+  Operating margin change           -520.0bp  ≥-250.0bp  ≥20.0bp  ≥130.0bp  +115.0bp  ▲ BULL  ███░
+  Disruption theme: none on the watch list   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.55 / 4.00
+  Market composite:   3.42 / 4.00  (back-solved from $249 + 15% hurdle)
+  SCA adjustment:    -0.02  ·  EPP-distance adj -0.10  →  Adj composite 2.43  →  Gap -0.99  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 sales +8.5% on comparable store sales +6.0%, 4,366 stores; Q3 gross margin 52.36% (+77.7bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 27.7x FY15E vs a 18.9x 10-yr median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY15 sales guide +8.8-10.2% vs a 10.5% 9-yr median  (-0.10 × 20%  =  -0.020)
+    +  Cash $277M and debt $1,397M at 2015-09-30, FY14 free cash flow $760M, no dividend; 1.1 million shares repurchased in the quarter for $274 million ($238.97 on average), $400 million left under the authorizations on October 28, 2015  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Comparable store sales               +7.9%     +0.0%   -7.9%  Drivers defer maintenance and repairs
+  Gross margin change                +77.7bp  -170.0bp  -247.7bp  Price competition and parts costs
+  Sales growth                        +10.8%     +4.0%   -6.8%  Comps stall and new stores add less
+  Inventory growth less sales growth    -7.3pp   +51.0pp  +58.3pp  Inventory outruns sales
+  Operating margin change           +115.0bp  -520.0bp  -635.0bp  Store costs outgrow sales
+  Disruption theme: none on the watch list    +2.0/4    +1.0/4  -1.0/4  A live theme reaches the watch list
+
+  Bear composite:  1.00  →  Bear scenario price: ~$163  (model)  /  $131 (defined)
+  Bear probability (proxy model):  8.4%
+
+  KEY TRIGGER: comparable store sales went from +7.2% (Q2 FY15) to +7.9% (Q3 FY15);
+  the bear case needs a demand recession that gross margin (+77.7bp now)
+  and expense control no longer cover. The bear needs repair
+  work deferred and price competition to rise while comparable store sales fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.99  (FY2015E EPS, guide midpoint)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2005 22.4x, 2006 18.0x, 2007 18.3x, 2008 12.7x, 2009 11.9x, 2010 12.4x, 2011 14.3x, 2012 16.5x, 2013 14.6x, 2014 17.5x, 2015 20.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $144/share
+  Current $249 vs Updated EPP $144:  +73%  ⚠ far above floor — large drawdown room
+  Bear $131 vs Updated EPP $144:  -9%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Comparable store sales                       3.0       -4.9   BASE floor (vs +8 now)
+  Gross margin change                        -70.0     -147.7   BASE floor (vs +78 now)
+  Sales growth                                12.0       +1.2   BASE floor (vs +11 now)
+  Inventory growth less sales growth            25.0      +32.3   BASE floor (vs -7 now)
+  Operating margin change                   -250.0     -365.0   BASE floor (vs +115 now)
+  Disruption theme: none on the watch list             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.99 × (1+14.4%)² = $11.76
+  At 18x P/E (conservative):  $212/share
+  + Cumul. dividends (2yr):  none (no dividend)
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $212  (▼37 from $249)
+  Conservative total return:  -15% over 2yr  = -7%/yr
+
+  14.4% EPS growth is what is left once the premium multiple (27.7x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2017E EPS of $13.83,
+  i.e. 24.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $179.00  –  $277.96  (at 71st pct of range)
+  Annual dividend:      none
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.98
+  1-sigma range (1yr):  $194  –  $304  ($249 ± 22%)
+  2-sigma range (1yr):  $139  –  $359
+  ────────────────────────────────────────────────────────────
+  Bear $131 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  An auto parts retailer with a 1.0 beta: the stock is +38% off its January
+  low while comparable store sales went from +7.2% (Q2 FY15) to +7.9% (Q3 FY15).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        8.67  15.1x  $    131     8.4%      2.6%    +5.8pp  EPS -1.8%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
+  BASE       12.18  18.9x  $    230    29.3%      9.2%   +20.1pp  EPS +16.4%/yr (FY15 sales guide, guided margin step and the share count); P/E at its 10-yr median
+  BULL       12.97  20.8x  $    270    52.4%     31.9%   +20.5pp  EPS +20.1%/yr (FY05-FY14 CAGR); P/E holds its 75th pct
+  XBULL      16.72  23.2x  $    388     9.9%     56.3%   -46.4pp  EPS +36.4%/yr (best 2-yr run FY05-FY14); P/E at its 90th pct
+
+  Proxy EV (2yr): $258  /  Market EV: $329  /  Current: $249
+  Conservative EV (2yr, ④): $212, no dividends
+  Downside (→ Bear $131): 47.4%   Upside (→ Bull $270): 8.5%   Ratio B 5.60x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $249 the market needs $329 in two years —
+  above the BULL case. That is a market composite of 3.42 against a model
+  read of 2.43: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       5.60x     +73%    -0.99  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.00x     +73%    -0.51  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +73%    -1.32  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.92x     +73%    -0.90  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          9.33x     +73%    -1.09  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             5.60x     +73%    -0.69  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 5.60x     +46%    -0.99  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    5.60x     +73%    -0.74  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY15 print (February) — the next read on comparable store sales (+7.9% now) and the guide
+  (2) Gross margin — +77.7bp in Q3 FY15: product cost and price competition, what must hold if comparable store sales do not
+  (3) FY15 EPS guide $8.97-9.01 (Q3 FY15 release)
+  (4) Operating margin — 19.96% in Q3 FY15 (+164.6bp): where expense deleverage shows first
+  (5) Capital return at 28x — no dividend; 1.1 million shares repurchased in the quarter for $274 million ($238.97 on average), $400 million left under the authorizations on October 28, 2015
+  ✕ AVOID  |  EPP floor $144  |  ADD below ~$196  |  TRIM above $270
+════════════════════════════════════════════════════════════════════════
+
