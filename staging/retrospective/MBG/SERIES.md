@@ -318,3 +318,209 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $61.73 | Q3 2013 results | 2.85 | +1.01 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +32.0% | +17.4pp | +29.8% | ✓ |
 | 2013-12-27 | $63.15 | Q3 2013 results | 2.85 | +0.95 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +30.7% | +14.5pp | +27.0% | ✓ |
 | 2013-12-30 | $62.90 | Q3 2013 results | 2.85 | +0.96 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +30.8% | +14.4pp | +27.6% | ✓ |
+| 2014-01-03 | $61.73 | Q3 2013 results | 2.85 | +0.99 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +33.3% | +17.4pp | +30.1% | ✓ |
+| 2014-01-10 | $62.11 | Q3 2013 results | 2.85 | +0.97 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +17.4% | +8.8pp | +29.4% | ✓ |
+| 2014-01-17 | $66.09 | Q3 2013 results | 2.85 | +0.81 | 0.95x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +4.8% | -1.9pp | +21.4% | ✗ |
+| 2014-01-24 | $62.83 | Q3 2013 results | 2.85 | +0.94 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +12.9% | +1.9pp | +27.4% | ✓ |
+| 2014-01-31 | $62.13 | Q3 2013 results | 2.85 | +0.95 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +10.8% | -2.4pp | +28.3% | ✗ |
+| 2014-02-25 | $67.17 | Q4 2013 results | 2.70 | +0.74 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -2.5% | -12.7pp | +16.3% | ✗ |
+| 2014-03-07 | $67.44 | Q4 2013 results | 2.70 | +0.72 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +6.3% | -4.5pp | +15.0% | ✗ |
+| 2014-03-14 | $64.41 | Q4 2013 results | 2.70 | +0.83 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +10.2% | -3.8pp | +19.6% | ✗ |
+| 2014-03-21 | $65.91 | Q4 2013 results | 2.70 | +0.77 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +8.3% | -6.1pp | +16.1% | ✗ |
+| 2014-03-28 | $68.83 | Q4 2013 results | 2.70 | +0.67 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +2.5% | -11.5pp | +10.7% | ✗ |
+| 2014-04-04 | $71.14 | Q4 2013 results | 2.70 | +0.61 | 0.87x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -1.5% | -16.5pp | +6.5% | ✗ |
+| 2014-04-11 | $66.15 | Q4 2013 results | 2.70 | +0.76 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +0.1% | -16.9pp | +13.8% | ✗ |
+| 2014-04-17 | $67.29 | Q4 2013 results | 2.70 | +0.71 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +1.4% | -14.5pp | +11.3% | ✗ |
+| 2014-04-25 | $66.29 | Q4 2013 results | 2.70 | +0.75 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +3.3% | -13.1pp | +12.2% | ✗ |
+| 2014-05-02 | $66.24 | Q1 2014 results | 2.85 | +1.21 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +0.8% | -14.2pp | +11.6% | ✗ |
+| 2014-05-09 | $64.52 | Q1 2014 results | 2.85 | +1.26 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.4% | -12.5pp | +13.8% | ✗ |
+| 2014-05-16 | $65.21 | Q1 2014 results | 2.85 | +1.23 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -1.0% | -15.4pp | +11.9% | ✗ |
+| 2014-05-23 | $68.14 | Q1 2014 results | 2.85 | +1.12 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -8.1% | -20.3pp | +6.2% | ✗ |
+| 2014-05-30 | $69.70 | Q1 2014 results | 2.85 | +1.06 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -3.4% | -16.8pp | +3.1% | ✗ |
+| 2014-06-06 | $70.24 | Q1 2014 results | 2.85 | +1.04 | 0.66x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -7.4% | -19.8pp | +1.7% | ✗ |
+| 2014-06-13 | $69.12 | Q1 2014 results | 2.85 | +1.08 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -10.2% | -21.8pp | +2.6% | ✗ |
+| 2014-06-20 | $70.08 | Q1 2014 results | 2.85 | +1.04 | 0.66x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -8.6% | -19.0pp | +0.5% | ✗ |
+| 2014-06-27 | $68.33 | Q1 2014 results | 2.85 | +1.11 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -13.6% | -19.8pp | +2.2% | ✗ |
+| 2014-07-04 | $70.44 | Q1 2014 results | 2.85 | +1.02 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -14.9% | -25.1pp | -1.6% | ✗ |
+| 2014-07-11 | $66.68 | Q1 2014 results | 2.85 | +1.18 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -8.6% | -21.5pp | +3.1% | ✗ |
+| 2014-07-18 | $65.40 | Q1 2014 results | 2.85 | +1.22 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -2.1% | -15.8pp | +4.3% | ✗ |
+| 2014-07-25 | $65.15 | Q2 2014 results | 2.35 | +0.50 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +0.8% | -13.1pp | +4.0% | ✗ |
+| 2014-08-01 | $60.85 | Q2 2014 results | 2.35 | +0.69 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +9.1% | -7.9pp | +10.7% | ✗ |
+| 2014-08-08 | $59.27 | Q2 2014 results | 2.35 | +0.76 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +12.8% | -4.4pp | +12.9% | ✗ |
+| 2014-08-15 | $59.71 | Q2 2014 results | 2.35 | +0.73 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +15.6% | -0.7pp | +11.5% | ✗ |
+| 2014-08-22 | $61.65 | Q2 2014 results | 2.35 | +0.63 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +8.9% | -5.1pp | +7.6% | ✗ |
+| 2014-08-29 | $62.24 | Q2 2014 results | 2.35 | +0.60 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +7.5% | -5.4pp | +6.3% | ✗ |
+| 2014-09-05 | $65.17 | Q2 2014 results | 2.35 | +0.47 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +5.1% | -7.7pp | +1.3% | ✗ |
+| 2014-09-12 | $62.95 | Q2 2014 results | 2.35 | +0.57 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +8.2% | -4.7pp | +4.5% | ✗ |
+| 2014-09-19 | $63.75 | Q2 2014 results | 2.35 | +0.52 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +5.1% | -5.4pp | +2.8% | ✗ |
+| 2014-09-26 | $61.03 | Q2 2014 results | 2.35 | +0.66 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +10.7% | -1.8pp | +7.3% | ✗ |
+| 2014-10-02 | $59.21 | Q2 2014 results | 2.35 | +0.74 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +15.5% | -0.1pp | +10.5% | ✗ |
+| 2014-10-10 | $56.01 | Q2 2014 results | 2.35 | +0.88 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +25.5% | +7.6pp | +16.7% | ✓ |
+| 2014-10-17 | $59.35 | Q2 2014 results | 2.35 | +0.74 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +17.2% | -0.0pp | +9.8% | ✗ |
+| 2014-10-24 | $60.18 | Q3 2014 results | 2.65 | +1.00 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +17.3% | +3.5pp | +8.0% | ✓ |
+| 2014-10-31 | $62.03 | Q3 2014 results | 2.65 | +0.90 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +14.5% | +4.9pp | +4.3% | ✓ |
+| 2014-11-07 | $62.36 | Q3 2014 results | 2.65 | +0.87 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +10.7% | +1.7pp | +3.3% | ✓ |
+| 2014-11-14 | $61.12 | Q3 2014 results | 2.65 | +0.93 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +15.5% | +5.2pp | +4.9% | ✓ |
+| 2014-11-21 | $64.56 | Q3 2014 results | 2.65 | +0.77 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +10.3% | -0.3pp | -1.0% | ✗ |
+| 2014-11-28 | $67.80 | Q3 2014 results | 2.65 | +0.63 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +2.8% | -7.7pp | -6.2% | ✗ |
+| 2014-12-05 | $70.00 | Q3 2014 results | 2.65 | +0.56 | 0.88x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -0.3% | -10.7pp | -9.7% | ✗ |
+| 2014-12-12 | $66.58 | Q3 2014 results | 2.65 | +0.69 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +11.0% | -5.9pp | -5.4% | ✗ |
+| 2014-12-19 | $69.04 | Q3 2014 results | 2.65 | +0.60 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +11.1% | -2.4pp | -8.9% | ✗ |
+| 2014-12-23 | $70.06 | Q3 2014 results | 2.65 | +0.55 | 0.91x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +9.5% | -3.3pp | -10.3% | ✗ |
+| 2015-01-02 | $68.75 | Q3 2014 results | 2.65 | +0.60 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +11.8% | -1.2pp | -8.7% | ✗ |
+| 2015-01-09 | $69.42 | Q3 2014 results | 2.65 | +0.56 | 0.90x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +11.9% | -3.3pp | -9.5% | ✗ |
+| 2015-01-16 | $74.38 | Q3 2014 results | 2.65 | +0.31 | 1.16x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.1% | -14.8pp | -15.4% | ✓ |
+| 2015-01-23 | $79.66 | Q3 2014 results | 2.65 | +0.15 | 1.54x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -4.8% | -19.4pp | -20.9% | ✗ |
+| 2015-01-30 | $80.48 | Q3 2014 results | 2.65 | +0.12 | 1.61x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -5.4% | -23.9pp | -21.6% | ✗ |
+| 2015-02-06 | $82.35 | Q4 2014 results | 2.50 | -0.01 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -11.5% | -27.1pp | -23.2% | ✗ |
+| 2015-02-13 | $83.19 | Q4 2014 results | 2.50 | -0.04 | 1.34x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -11.5% | -26.7pp | -23.8% | ✗ |
+| 2015-02-20 | $84.78 | Q4 2014 results | 2.50 | -0.11 | 1.52x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -13.3% | -28.7pp | -25.1% | ✗ |
+| 2015-02-27 | $86.51 | Q4 2014 results | 2.50 | -0.19 | 1.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -14.0% | -30.7pp | -26.5% | ✓ |
+| 2015-03-06 | $89.92 | Q4 2014 results | 2.50 | -0.31 | 2.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -16.3% | -35.1pp | -29.2% | ✓ |
+| 2015-03-13 | $93.10 | Q4 2014 results | 2.50 | -0.40 | 2.70x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -17.8% | -37.6pp | -31.5% | ✓ |
+| 2015-03-20 | $91.51 | Q4 2014 results | 2.50 | -0.36 | 2.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -16.2% | -32.9pp | -30.2% | ✓ |
+| 2015-03-27 | $88.47 | Q4 2014 results | 2.50 | -0.27 | 1.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -13.9% | -31.7pp | -27.7% | ✓ |
+| 2015-04-02 | $87.70 | Q4 2014 results | 2.50 | -0.25 | 1.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -13.7% | -32.2pp | -27.0% | ✓ |
+| 2015-04-10 | $88.65 | Q4 2014 results | 2.50 | -0.27 | 2.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -17.2% | -33.4pp | -27.7% | ✓ |
+| 2015-04-17 | $84.81 | Q4 2014 results | 2.50 | -0.13 | 1.57x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -14.0% | -31.1pp | -24.3% | ✗ |
+| 2015-04-24 | $87.16 | Q4 2014 results | 2.50 | -0.23 | 1.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -14.8% | -31.0pp | -26.3% | ✓ |
+| 2015-04-30 | $86.33 | Q1 2015 results | 3.00 | +0.27 | 1.80x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -13.2% | -31.7pp | -25.5% | ✗ |
+| 2015-05-08 | $88.07 | Q1 2015 results | 3.00 | +0.20 | 2.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -14.6% | -32.0pp | -26.8% | ✓ |
+| 2015-05-15 | $85.03 | Q1 2015 results | 3.00 | +0.32 | 1.66x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -11.0% | -28.3pp | -23.9% | ✗ |
+| 2015-05-22 | $89.70 | Q1 2015 results | 3.00 | +0.15 | 2.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -17.2% | -33.8pp | -27.7% | ✓ |
+| 2015-05-29 | $85.28 | Q1 2015 results | 3.00 | +0.31 | 1.68x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -15.6% | -34.3pp | -23.8% | ✗ |
+| 2015-06-05 | $81.85 | Q1 2015 results | 3.00 | +0.44 | 1.37x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -11.6% | -32.1pp | -20.5% | ✗ |
+| 2015-06-12 | $84.15 | Q1 2015 results | 3.00 | +0.35 | 1.57x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -14.3% | -34.4pp | -22.5% | ✗ |
+| 2015-06-19 | $81.60 | Q1 2015 results | 3.00 | +0.45 | 1.35x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -11.5% | -31.8pp | -19.9% | ✗ |
+| 2015-06-26 | $86.61 | Q1 2015 results | 3.00 | +0.25 | 1.83x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -17.0% | -37.3pp | -24.3% | ✗ |
+| 2015-07-03 | $82.75 | Q1 2015 results | 3.00 | +0.40 | 1.44x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -14.7% | -35.9pp | -20.6% | ✗ |
+| 2015-07-10 | $82.92 | Q1 2015 results | 3.00 | +0.39 | 1.46x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -15.8% | -36.9pp | -20.5% | ✗ |
+| 2015-07-17 | $84.44 | Q1 2015 results | 3.00 | +0.33 | 1.60x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -15.7% | -35.5pp | -21.7% | ✗ |
+| 2015-07-24 | $81.89 | Q2 2015 results | 2.80 | +0.23 | 1.42x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -17.7% | -40.7pp | -19.2% | ✗ |
+| 2015-07-31 | $81.39 | Q2 2015 results | 2.80 | +0.25 | 1.38x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -18.5% | -40.1pp | -18.7% | ✗ |
+| 2015-08-07 | $83.80 | Q2 2015 results | 2.80 | +0.14 | 1.60x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -20.2% | -43.7pp | -21.0% | ✗ |
+| 2015-08-14 | $76.96 | Q2 2015 results | 2.80 | +0.39 | 1.09x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -13.4% | -35.4pp | -14.1% | ✗ |
+| 2015-08-21 | $70.37 | Q2 2015 results | 2.80 | +0.69 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -5.3% | -32.7pp | -6.1% | ✗ |
+| 2015-08-28 | $72.45 | Q2 2015 results | 2.80 | +0.62 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -5.6% | -32.8pp | -8.8% | ✗ |
+| 2015-09-04 | $70.57 | Q2 2015 results | 2.80 | +0.67 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -3.2% | -36.5pp | -6.4% | ✗ |
+| 2015-09-11 | $73.56 | Q2 2015 results | 2.80 | +0.49 | 0.89x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -3.3% | -34.5pp | -10.2% | ✗ |
+| 2015-09-18 | $72.28 | Q2 2015 results | 2.80 | +0.61 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +1.0% | -31.5pp | -8.5% | ✗ |
+| 2015-09-25 | $65.72 | Q2 2015 results | 2.80 | +0.87 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +11.4% | -22.5pp | +0.8% | ✗ |
+| 2015-10-02 | $64.58 | Q2 2015 results | 2.80 | +0.92 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +14.8% | -19.3pp | +2.7% | ✗ |
+| 2015-10-09 | $72.21 | Q2 2015 results | 2.80 | +0.61 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +4.0% | -26.7pp | -8.0% | ✗ |
+| 2015-10-16 | $72.38 | Q2 2015 results | 2.80 | +0.60 | 0.88x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +3.5% | -26.7pp | -8.1% | ✗ |
+| 2015-10-23 | $78.71 | Q3 2015 results | 2.50 | -0.09 | 1.30x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -4.4% | -32.2pp | -15.4% | ✗ |
+| 2015-10-30 | $78.97 | Q3 2015 results | 2.50 | -0.10 | 1.32x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -1.5% | -29.4pp | -15.6% | ✗ |
+| 2015-11-06 | $79.79 | Q3 2015 results | 2.50 | -0.14 | 1.39x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -0.6% | -28.2pp | -16.2% | ✗ |
+| 2015-11-13 | $76.41 | Q3 2015 results | 2.50 | -0.03 | 1.12x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +0.5% | -31.6pp | -12.3% | ✗ |
+| 2015-11-20 | $79.25 | Q3 2015 results | 2.50 | -0.13 | 1.34x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -4.2% | -32.0pp | -15.4% | ✗ |
+| 2015-11-27 | $82.45 | Q3 2015 results | 2.50 | -0.27 | 1.72x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -7.3% | -35.9pp | -18.5% | ✗ |
+| 2015-12-04 | $78.61 | Q3 2015 results | 2.50 | -0.11 | 1.34x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -3.2% | -33.6pp | -14.4% | ✗ |
+| 2015-12-11 | $74.63 | Q3 2015 results | 2.50 | +0.02 | 1.04x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +2.8% | -33.7pp | -9.7% | ✗ |
+| 2015-12-18 | $76.79 | Q3 2015 results | 2.50 | -0.06 | 1.19x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +1.6% | -37.2pp | -12.2% | ✗ |
+| 2015-12-25 | $77.84 | Q3 2015 results | 2.50 | -0.09 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -0.0% | -34.6pp | -13.4% | ✗ |
+| 2015-12-30 | $77.58 | Q3 2015 results | 2.50 | -0.09 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -0.4% | -34.5pp | -13.1% | ✗ |
+| 2016-01-08 | $68.19 | Q3 2015 results | 2.50 | +0.34 | 0.69x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +17.7% | -29.9pp | -1.2% | ✗ |
+| 2016-01-15 | $64.53 | Q3 2015 results | 2.50 | +0.49 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +24.8% | -28.2pp | +4.5% | ✗ |
+| 2016-01-22 | $66.23 | Q3 2015 results | 2.50 | +0.42 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +23.9% | -29.4pp | +1.9% | ✗ |
+| 2016-01-29 | $64.16 | Q3 2015 results | 2.50 | +0.50 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +26.9% | -24.9pp | +5.4% | ✗ |
+| 2016-02-05 | $61.29 | Q4 2015 results | 2.65 | +1.40 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.0% | -19.4pp | +10.4% | ✗ |
+| 2016-02-12 | $60.91 | Q4 2015 results | 2.65 | +1.40 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.2% | -20.0pp | +11.2% | ✗ |
+| 2016-02-19 | $63.37 | Q4 2015 results | 2.50 | +1.12 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +22.3% | -24.8pp | +7.0% | ✗ |
+| 2016-02-26 | $62.65 | Q4 2015 results | 2.50 | +1.15 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +22.5% | -24.8pp | +8.3% | ✗ |
+| 2016-03-04 | $67.30 | Q4 2015 results | 2.50 | +0.95 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.7% | -29.2pp | +0.8% | ✗ |
+| 2016-03-11 | $65.09 | Q4 2015 results | 2.50 | +1.03 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.3% | -27.8pp | +4.1% | ✗ |
+| 2016-03-18 | $67.27 | Q4 2015 results | 2.50 | +0.93 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.5% | -26.3pp | +0.7% | ✗ |
+| 2016-03-24 | $65.86 | Q4 2015 results | 2.50 | +0.99 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.7% | -21.9pp | +2.7% | ✗ |
+| 2016-04-01 | $65.88 | Q4 2015 results | 2.50 | +0.99 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.6% | -17.2pp | +2.6% | ✗ |
+| 2016-04-08 | $59.62 | Q4 2015 results | 2.50 | +1.24 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.2% | -10.4pp | +13.4% | ✗ |
+| 2016-04-15 | $62.51 | Q4 2015 results | 2.50 | +1.13 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.1% | -16.1pp | +8.1% | ✗ |
+| 2016-04-22 | $63.25 | Q4 2015 results | 2.50 | +1.09 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.9% | -18.2pp | +6.8% | ✗ |
+| 2016-04-26 | $62.93 | Q1 2016 results | 2.20 | +0.31 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.3% | -17.7pp | +7.3% | ✗ |
+| 2016-05-06 | $59.40 | Q1 2016 results | 2.20 | +0.54 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.5% | -10.3pp | +13.6% | ✗ |
+| 2016-05-13 | $58.83 | Q1 2016 results | 2.20 | +0.58 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.7% | -12.1pp | +14.6% | ✗ |
+| 2016-05-20 | $57.83 | Q1 2016 results | 2.20 | +0.61 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +28.5% | -8.1pp | +16.5% | ✗ |
+| 2016-05-27 | $60.68 | Q1 2016 results | 2.20 | +0.43 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.6% | -15.3pp | +11.1% | ✗ |
+| 2016-06-03 | $59.28 | Q1 2016 results | 2.20 | +0.52 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.3% | -18.3pp | +13.6% | ✗ |
+| 2016-06-10 | $57.51 | Q1 2016 results | 2.20 | +0.62 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.7% | -17.2pp | +17.0% | ✗ |
+| 2016-06-17 | $55.87 | Q1 2016 results | 2.20 | +0.70 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.9% | -14.9pp | +20.3% | ✗ |
+| 2016-06-24 | $55.06 | Q1 2016 results | 2.20 | +0.93 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.3% | -22.6pp | +21.9% | ✗ |
+| 2016-07-01 | $54.74 | Q1 2016 results | 2.20 | +0.95 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.3% | -20.5pp | +22.3% | ✗ |
+| 2016-07-08 | $54.15 | Q1 2016 results | 2.20 | +0.97 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.9% | -14.1pp | +23.4% | ✗ |
+| 2016-07-15 | $58.39 | Q1 2016 results | 2.20 | +0.54 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.9% | -24.1pp | +14.2% | ✗ |
+| 2016-07-22 | $59.51 | Q2 2016 results | 2.00 | +0.34 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +7.8% | -25.3pp | +11.8% | ✗ |
+| 2016-07-29 | $60.82 | Q2 2016 results | 2.00 | +0.25 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +8.8% | -25.2pp | +9.3% | ✗ |
+| 2016-08-05 | $61.03 | Q2 2016 results | 2.00 | +0.23 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +6.6% | -27.8pp | +8.9% | ✗ |
+| 2016-08-12 | $62.89 | Q2 2016 results | 2.00 | +0.10 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.9% | -32.1pp | +5.7% | ✗ |
+| 2016-08-19 | $61.41 | Q2 2016 results | 2.00 | +0.20 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.7% | -34.1pp | +8.1% | ✗ |
+| 2016-08-26 | $61.70 | Q2 2016 results | 2.00 | +0.18 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.1% | -36.8pp | +7.4% | ✗ |
+| 2016-09-02 | $62.86 | Q2 2016 results | 2.00 | +0.10 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.4% | -37.7pp | +5.2% | ✗ |
+| 2016-09-09 | $63.46 | Q2 2016 results | 2.00 | +0.03 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -3.3% | -42.6pp | +3.9% | ✗ |
+| 2016-09-16 | $60.41 | Q2 2016 results | 2.00 | +0.24 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +3.4% | -36.9pp | +8.8% | ✗ |
+| 2016-09-23 | $63.52 | Q2 2016 results | 2.00 | +0.03 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +1.6% | -38.2pp | +3.2% | ✗ |
+| 2016-09-30 | $62.71 | Q2 2016 results | 2.00 | +0.07 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.3% | -41.3pp | +4.1% | ✗ |
+| 2016-10-07 | $63.87 | Q2 2016 results | 2.00 | -0.00 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -2.1% | -40.5pp | +1.9% | ✗ |
+| 2016-10-14 | $64.16 | Q2 2016 results | 2.00 | -0.02 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -6.8% | -40.9pp | +1.0% | ✗ |
+| 2016-10-21 | $64.62 | Q2 2016 results | 2.00 | -0.05 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -9.8% | -43.5pp | -0.2% | ✗ |
+| 2016-10-25 | $64.88 | Q3 2016 results | 2.30 | +0.14 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -10.2% | -40.9pp | -1.0% | ✗ |
+| 2016-11-04 | $61.85 | Q3 2016 results | 2.30 | +0.30 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.9% | -38.0pp | +3.0% | ✗ |
+| 2016-11-11 | $64.77 | Q3 2016 results | 2.30 | +0.14 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.0% | -43.8pp | -2.2% | ✗ |
+| 2016-11-18 | $65.26 | Q3 2016 results | 2.30 | +0.08 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.1% | -41.8pp | -3.5% | ✗ |
+| 2016-11-25 | $64.72 | Q3 2016 results | 2.30 | +0.11 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.0% | -34.3pp | -3.3% | ✗ |
+| 2016-12-02 | $62.47 | Q3 2016 results | 2.30 | +0.24 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -9.4% | -39.3pp | -0.4% | ✗ |
+| 2016-12-09 | $68.30 | Q3 2016 results | 2.30 | -0.08 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -21.5% | -42.2pp | -9.5% | ✗ |
+| 2016-12-16 | $70.62 | Q3 2016 results | 2.30 | -0.19 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -23.2% | -42.7pp | -13.1% | ✗ |
+| 2016-12-23 | $71.03 | Q3 2016 results | 2.30 | -0.22 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -24.4% | -35.4pp | -14.3% | ✗ |
+| 2016-12-30 | $70.72 | Q3 2016 results | 2.30 | -0.30 | 0.65x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -25.3% | -40.6pp | -14.3% | ✗ |
+| 2017-01-06 | $72.04 | Q3 2016 results | 2.30 | -0.28 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -25.1% | -40.5pp | -16.3% | ✗ |
+| 2017-01-13 | $71.33 | Q3 2016 results | 2.30 | -0.24 | 0.69x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -21.8% | -40.2pp | -16.2% | ✗ |
+| 2017-01-20 | $70.64 | Q3 2016 results | 2.30 | -0.20 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -18.2% | -40.1pp | -16.1% | ✗ |
+| 2017-01-27 | $70.72 | Q3 2016 results | 2.30 | -0.21 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -15.9% | -36.3pp | -16.9% | ✗ |
+| 2017-02-03 | $67.65 | Q4 2016 results | 2.30 | -0.22 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -11.4% | -33.5pp | -13.7% | ✗ |
+| 2017-02-10 | $67.12 | Q4 2016 results | 2.30 | -0.20 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -18.2% | -39.3pp | -13.6% | ✗ |
+| 2017-02-17 | $67.61 | Q4 2016 results | 2.30 | -0.24 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -14.9% | -37.1pp | -14.9% | ✗ |
+| 2017-02-24 | $68.76 | Q4 2016 results | 2.30 | -0.31 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -14.0% | -36.1pp | -16.9% | ✗ |
+| 2017-03-03 | $69.97 | Q4 2016 results | 2.30 | -0.41 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -14.0% | -35.8pp | -18.8% | ✗ |
+| 2017-03-10 | $70.00 | Q4 2016 results | 2.30 | -0.41 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -18.6% | -38.2pp | -19.3% | ✗ |
+| 2017-03-17 | $71.16 | Q4 2016 results | 2.30 | -0.49 | 0.92x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -17.7% | -40.6pp | -21.1% | ✗ |
+| 2017-03-24 | $70.56 | Q4 2016 results | 2.30 | -0.46 | 0.87x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -18.7% | -42.4pp | -20.9% | ✗ |
+| 2017-03-31 | $69.20 | Q4 2016 results | 2.30 | -0.37 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -19.2% | -43.3pp | -19.7% | ✗ |
+| 2017-04-07 | $67.00 | Q4 2016 results | 2.30 | -0.23 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -11.0% | -37.9pp | -17.3% | ✗ |
+| 2017-04-13 | $66.42 | Q4 2016 results | 2.30 | -0.21 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -9.2% | -38.3pp | -16.9% | ✗ |
+| 2017-04-21 | $66.17 | Q4 2016 results | 2.30 | -0.20 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -4.9% | -32.8pp | -16.8% | ✗ |
+| 2017-04-28 | $68.40 | Q1 2017 results | 2.45 | +0.03 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -9.4% | -36.9pp | -19.8% | ✗ |
+| 2017-05-05 | $68.52 | Q1 2017 results | 2.45 | +0.01 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -9.2% | -36.1pp | -20.1% | ✗ |
+| 2017-05-12 | $69.07 | Q1 2017 results | 2.45 | -0.04 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -16.7% | -41.5pp | -21.0% | ✗ |
+| 2017-05-19 | $67.89 | Q1 2017 results | 2.45 | +0.04 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -16.0% | -40.2pp | -20.1% | ✗ |
+| 2017-05-26 | $65.38 | Q1 2017 results | 2.45 | +0.23 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -16.9% | -38.1pp | -17.5% | ✗ |
+| 2017-06-02 | $65.84 | Q1 2017 results | 2.45 | +0.17 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -19.0% | -35.9pp | -18.6% | ✗ |
+| 2017-06-09 | $65.46 | Q1 2017 results | 2.45 | +0.19 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -16.7% | -39.1pp | -18.5% | ✗ |
+| 2017-06-16 | $65.20 | Q1 2017 results | 2.45 | +0.21 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -16.7% | -39.6pp | -18.6% | ✗ |
+| 2017-06-23 | $65.34 | Q1 2017 results | 2.45 | +0.20 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -13.5% | -38.7pp | -19.1% | ✗ |
+| 2017-06-30 | $63.37 | Q1 2017 results | 2.45 | +0.36 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.9% | -37.4pp | -16.8% | ✗ |
+| 2017-07-07 | $63.48 | Q1 2017 results | 2.45 | +0.34 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.8% | -39.3pp | -17.2% | ✗ |
+| 2017-07-14 | $64.87 | Q1 2017 results | 2.45 | +0.23 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -17.9% | -44.6pp | -19.3% | ✗ |
+| 2017-07-21 | $62.58 | Q1 2017 results | 2.45 | +0.40 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -16.4% | -40.9pp | -16.7% | ✗ |
+| 2017-07-28 | $59.85 | Q2 2017 results | 2.85 | +0.88 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -7.6% | -34.2pp | -13.3% | ✗ |
+| 2017-08-04 | $60.53 | Q2 2017 results | 2.85 | +0.83 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -13.9% | -36.3pp | -14.7% | ✗ |
+| 2017-08-11 | $59.80 | Q2 2017 results | 2.85 | +0.86 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.3% | -41.0pp | -14.1% | ✗ |
+| 2017-08-18 | $60.31 | Q2 2017 results | 2.85 | +0.81 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -20.2% | -43.4pp | -15.3% | ✗ |
+| 2017-08-25 | $62.17 | Q2 2017 results | 2.85 | +0.66 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -23.4% | -44.1pp | -18.3% | ✗ |
+| 2017-09-01 | $61.80 | Q2 2017 results | 2.85 | +0.69 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -19.7% | -41.9pp | -18.3% | ✗ |
+| 2017-09-08 | $64.83 | Q2 2017 results | 2.85 | +0.45 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -19.3% | -44.4pp | -22.4% | ✗ |
+| 2017-09-15 | $66.25 | Q2 2017 results | 2.85 | +0.31 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -16.3% | -40.8pp | -24.3% | ✗ |
+| 2017-09-22 | $66.60 | Q2 2017 results | 2.85 | +0.23 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -18.6% | -42.3pp | -25.0% | ✗ |
+| 2017-09-29 | $67.47 | Q2 2017 results | 2.85 | +0.15 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -22.5% | -44.3pp | -26.2% | ✗ |
+| 2017-10-06 | $68.70 | Q2 2017 results | 2.85 | +0.03 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -26.2% | -46.0pp | -27.8% | ✗ |
+| 2017-10-13 | $67.91 | Q2 2017 results | 2.85 | +0.10 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -20.5% | -40.9pp | -27.2% | ✗ |
+| 2017-10-20 | $68.36 | Q2 2017 results | 2.85 | +0.06 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -19.1% | -39.0pp | -27.8% | ✗ |
+| 2017-10-24 | $69.40 | Q3 2017 results | 2.55 | -0.17 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -15.0% | -36.2pp | -28.9% | ✗ |
+| 2017-11-03 | $73.25 | Q3 2017 results | 2.55 | -0.47 | 1.20x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -18.6% | -41.2pp | -32.6% | ✗ |
+| 2017-11-10 | $70.57 | Q3 2017 results | 2.55 | -0.26 | 0.91x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -14.5% | -38.3pp | -30.0% | ✗ |
+| 2017-11-17 | $68.97 | Q3 2017 results | 2.55 | -0.12 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -16.5% | -41.5pp | -28.4% | ✗ |
+| 2017-11-24 | $70.00 | Q3 2017 results | 2.55 | -0.22 | 0.86x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -15.8% | -39.3pp | -29.4% | ✗ |
+| 2017-12-01 | $68.29 | Q3 2017 results | 2.55 | -0.05 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -14.9% | -37.7pp | -27.6% | ✗ |
+| 2017-12-08 | $70.30 | Q3 2017 results | 2.55 | -0.25 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -19.8% | -42.4pp | -29.7% | ✗ |
+| 2017-12-15 | $71.01 | Q3 2017 results | 2.55 | -0.32 | 0.95x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -19.0% | -41.5pp | -30.3% | ✗ |
+| 2017-12-22 | $71.31 | Q3 2017 results | 2.55 | -0.34 | 0.98x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -20.2% | -44.2pp | -30.5% | ✗ |
+| 2017-12-29 | $70.80 | Q3 2017 results | 2.55 | -0.40 | 0.93x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -19.9% | -44.9pp | -29.9% | ✗ |

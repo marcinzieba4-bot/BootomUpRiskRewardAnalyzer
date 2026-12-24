@@ -9251,6 +9251,11 @@ try:
         if f.get("theme_readings"):    # (MBG 2010-2013) a later reading of each theme read before
             for t in sorted({r["theme"] for r in f["theme_readings"]}):
                 f["theme_readings"].append({"theme": t, "published": later, "source": last["source"], "text": "PLANTED"})
+        if "refused" in f:    # (MBG 2014-2017) a later refusal, a later ad hoc notice, and a later report of the latest quarter before CUTOFF
+            f["refused"].append({"from": later, "before": "2099-12-31", "why": "PLANTED", "reopens": "PLANTED"})
+            f["guides"].append({"fy": int(cutoff[:4]), "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "notice": "PLANTED"})
+            q = max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"])
+            f["prints"].append({**last, "quarter": q["quarter"], "fy": q["fy"], "q": q["q"], "published": later})
     # </MBG firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:

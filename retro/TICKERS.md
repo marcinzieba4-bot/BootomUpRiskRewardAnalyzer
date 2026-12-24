@@ -5861,4 +5861,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   next Xetra day because they print no hour. 2009 (a loss, also without its special items) is excluded, so 2007's €4.67 stands until 2011-02-17; then €4.28, €5.32, €5.71. Fourth quarters
   of 2010-2012 are the year less its three quarters. CLOUD read as not relevant. Keeping 2008 at €1.71 would move 61 classes, a five-year P/E window 42.
   Next: 2003 leaves the window, the FY2013 EPS holds the gain on EADS shares, and 2012 is restated in the Annual Report 2013. Details: README, "MBG 2010-2013".
+  2014-2017: 206 more dates (2014-01-03 to 2017-12-29), `gen_mbg_2014.py` and `fetch_mbg_2014.py`; 2014-02-07, 02-14 and 02-21 refused (GATE.md: no permitted source prints the 2013 EPS before 2014-02-21).
+  EPS €6.40 (2013, EADS gain kept: 1.73x, under the test's double), 6.51, 7.87, 7.97; 2012 restated to €6.02. 2015 first at €8.08 (release), €7.87 from 2016-02-19 (fact sheet). Outlooks are words; BASE is the latest
+  quarter's growth. CHEAP 153, FAIR 43, RICH 10. 2013 without its special items would move 128 classes, 2008 kept 119, a five-year window 125. Hosted fact sheets can be later than the results day: check the printed
+  day and the file's. Next: Q4 2017 on 2018-02-01, two 2017 fact sheets (before and after new IFRS rules), the U.S. tax effect in the 2017 EPS. Details: README, "MBG 2014-2017".
 <!-- MBG notes end -->
