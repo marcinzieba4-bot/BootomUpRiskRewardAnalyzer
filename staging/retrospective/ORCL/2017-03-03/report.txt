@@ -1,0 +1,159 @@
+
+════════════════════════════════════════════════════════════════════════
+  ORCL  ·  Oracle Corporation  ·  $42.69  ·  RETROSPECTIVE as of 2017-03-03
+  Signal: ✕ AVOID   Ratio B: 2.80x   Adj gap: -1.67  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2017-03-03; latest print Q2 FY17 (2016-12-15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Line of business             FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  New licenses              $     7.3  $   7.3  $   8.6      +0.0      +1.3
+    -14.8% revenues in FY16
+  Cloud SaaS and PaaS       $     2.2  $   2.2  $   2.6      +0.0      +0.4
+    +48.6% revenues in FY16
+  Cloud IaaS                $     0.7  $   0.7  $   0.8      +0.0      +0.1
+    +6.2% revenues in FY16
+  Updates and support       $    19.1  $  19.1  $  22.4      +0.0      +3.3
+    +0.1% revenues in FY16
+  Hardware                  $     4.7  $   4.7  $   5.5      +0.0      +0.8
+    -10.3% revenues in FY16
+  Services                  $     3.4  $   3.4  $   4.0      +0.0      +0.6
+    -4.4% revenues in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    37.4  $  37.4  $  43.9      +0.0      +6.5
+  FY2017E = FY16 $37.05B × (1 + 1.0%: no Q3 FY17 revenue guide, Q2 FY17 revenue in constant currency, applied to the year); split pro rata to FY16 revenue by line, $M (OC73)
+  Q2 FY17 (2016-12-15): total revenue $9.04B +0.5% (+1% in constant currency); new licenses and cloud software +3.0%, updates and support +2.0%;
+  deferred revenues +5.9%; operating margin 33.61% (+75.5bp); GAAP EPS $0.48 vs $0.51
+  In constant currency: new licenses -19%, cloud software and platform services (SaaS and PaaS) +83%, cloud infrastructure services +9%, updates and support +3%, total revenue +1%; services -2.0% in dollars; hardware $1,014M (-9.7% in dollars); signal 1 adds new licenses ($1,347M) and cloud software and platform services (SaaS and PaaS) ($878M), one line in the older reports; operating expenses include $302M of amortization of intangible assets, $40M acquisition related and $86M of restructuring; the release's non-GAAP EPS, $0.61 vs $0.63, also removes stock-based compensation and that amortization: not used
+  FY17: no EPS, revenue or margin guide in numbers in its releases (BASE takes Q2 FY17 revenue growth in constant currency); the Q2 FY17 release's first quoted sentence, display only: 'For four consecutive quarters our Cloud SaaS & PaaS revenue growth rate has increased'; the purchase of NetSuite is complete (2016-12-20, display only): 'On November 7, 2016, pursuant to the terms of the tender offer and applicable Delaware law, we accepted and paid for the substantial majority of outstanding NetSuite Shares and effectuated the merger of NetSuite with and into a wholly-owned subsidiary of Oracle and NetSuite became an indirect, wholly-owned subsidiary of Oracle'
+
+  FY2017E EPS check:  $37.4B × 30.9% pre-tax × (1−22.2%) ÷ 4.195B  =  $2.14  (FY2017E: no EPS guide in numbers in its releases, FY16's $2.07 (GAAP) stands)
+  FY2019E BEAR check: $37.4B × 30.9% ÷ 4.007B  =  $2.24  (scenario $1.78)
+  FY2019E BULL check: $43.9B × 31.3% ÷ 4.007B  =  $2.67  (scenario $2.55)
+  Every 1pp of pre-tax margin ≈ $0.07 EPS ≈ $1/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  New licenses and cloud software    -64.0%  ≥-25.0%   ≥13.0%   ≥21.0%     +3.0%  ◦ BASE  ██░░
+  License updates and support         -8.0%    ≥7.0%   ≥22.0%   ≥36.0%     +2.0%  ⚠ BEAR  █░░░
+  Revenue growth                     -39.0%  ≥-12.0%   ≥15.0%   ≥26.0%     +0.5%  ◦ BASE  ██░░
+  Deferred revenue growth             -4.0%    ≥5.0%   ≥14.0%   ≥53.0%     +5.9%  ◦ BASE  ██░░
+  Operating margin change           -1060.0bp  ≥-480.0bp  ≥100.0bp  ≥920.0bp   +75.5bp  ◦ BASE  ██░░
+  Cloud: net effect on licenses      +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   3.32 / 4.00  (back-solved from $43 + 15% hurdle)
+  SCA adjustment:    -0.05  ·  EPP-distance adj -0.10  →  Adj composite 1.65  →  Gap -1.67  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 revenue -3.1%, New licenses -14.8%, Cloud SaaS and PaaS +48.6%, Cloud IaaS +6.2%, Updates and support +0.1%, Hardware -10.3%, Services -4.4%; Q2 FY17 operating margin 33.61% (+76bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.6x FY17E vs a 18.0x 10-yr median (92nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no Q3 FY17 revenue guide, Q2 FY17 revenue in constant currency +1% vs a 3.7% 9-yr median  (-0.27 × 20%  =  -0.054)
+    +  Net cash $3.88B at November 30, 2016 (borrowings against cash and marketable securities in its release), dividend $0.60 a year  (+0.30 × 15%  =  +0.045)
+    +  Cloud services: Oracle sells its applications and database by subscription as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition (FY2016 10-K): 'competitive alternatives to buying software and hardware'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  New licenses and cloud software      +3.0%    -64.0%  -67.0%  Customers put off new purchases
+  License updates and support          +2.0%     -8.0%  -10.0%  Customers let support contracts lapse
+  Revenue growth                       +0.5%    -39.0%  -39.5%  IT budgets are cut
+  Deferred revenue growth              +5.9%     -4.0%   -9.9%  Less support is billed ahead
+  Operating margin change            +75.5bp  -1060.0bp  -1135.5bp  Costs stay while revenue falls
+  Cloud: net effect on licenses       +2.0/4    +1.0/4  -1.0/4  Customers move to rivals' cloud software
+
+  Bear composite:  1.00  →  Bear scenario price: ~$30  (model)  /  $25 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: new license and cloud software revenue went from +14.1% (Q1 FY17) to +3.0% (Q2 FY17);
+  the bear case needs new license and cloud software sales to fall far enough that support revenue (+2.0%
+  now) and the operating margin (+75.5bp now) give way. Economic conditions
+  'can adversely affect' its 'revenue growth and profitability', by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.07  (FY2017E: no EPS guide in numbers in its releases, FY16's $2.07 (GAAP) stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2007 17.7x, 2008 14.1x, 2009 12.7x, 2010 12.9x, 2011 12.6x, 2012 11.5x, 2013 12.6x, 2014 15.1x, 2015 17.1x, 2016 16.4x, 2017 18.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $29/share
+  Current $43 vs Updated EPP $29:  +47%  ⚠ far above floor — large drawdown room
+  Bear $25 vs Updated EPP $29:  -14%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  New licenses and cloud software            -25.0      -28.0   BASE floor (vs +3 now)
+  License updates and support                  7.0       +5.0   BASE floor (vs +2 now)
+  Revenue growth                             -12.0      -12.5   BASE floor (vs +0 now)
+  Deferred revenue growth                      5.0       -0.9   BASE floor (vs +6 now)
+  Operating margin change                   -480.0     -555.5   BASE floor (vs +76 now)
+  Cloud: net effect on licenses                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.07 × (1+1.3%)² = $2.12
+  At 18x P/E (conservative):  $38/share
+  + Cumul. dividends (2yr):  +$1.24/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $38  (▼4 from $43)
+  Conservative total return:  -8% over 2yr  = -4%/yr
+
+  1.3% EPS growth is what is left once the premium multiple (20.6x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2019E EPS of $2.30,
+  i.e. 5.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $37.51  –  $43.26  (at 90th pct of range)
+  Annual dividend:      $0.60/share  (yield 1.4%)
+  Realized vol (1yr):   17% annualized
+  Beta vs broad market: 1.05
+  1-sigma range (1yr):  $36  –  $50  ($43 ± 17%)
+  2-sigma range (1yr):  $28  –  $57
+  ────────────────────────────────────────────────────────────
+  Bear $25 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  An enterprise software company with a 1.1 beta: the stock is +13% off its March
+  low while new license and cloud software revenue went from +14.1% (Q1 FY17) to +3.0% (Q2 FY17).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.78  13.9x  $     25    29.4%      3.1%   +26.3pp  EPS -7.1%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct
+  BASE        2.21  18.0x  $     40    52.7%     10.9%   +41.8pp  EPS +3.3%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        2.55  19.4x  $     49    15.1%     38.0%   -22.9pp  EPS +11.0%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.35  20.4x  $     68     2.9%     48.0%   -45.1pp  EPS +27.3%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $38  /  Market EV: $56  /  Current: $43
+  Conservative EV (2yr, ④): $38 + $1.24 divs = $39 total value
+  Downside (→ Bear $25): 41.4%   Upside (→ Bull $49): 14.8%   Ratio B 2.80x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $43 the market needs $56 in two years —
+  above the BULL case. That is a market composite of 3.32 against a model
+  read of 1.65: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.80x     +47%    -1.67  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.69x     +47%    -1.36  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     5.65x     +47%    -1.85  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.13x     +47%    -1.58  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.52x     +47%    -1.76  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.80x     +47%    -1.37  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.80x     +21%    -1.57  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.80x     +47%    -1.39  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY17 results (the next quarterly release) — the next read on new licenses and cloud software (+3.0% now); no revenue or EPS guide in its releases to read it against
+  (2) Operating margin — +75.5bp in Q2 FY17: revenue against costs, the amortization of its purchases included
+  (3) A FY17 guide — none in numbers in its releases; the Q2 FY17 print carried GAAP EPS of $0.48
+  (4) Deferred revenues — $7.41B, +5.9% on the year: support billed ahead
+  (5) Capital return at 21x — a dividend of $0.60 a year; $2,569M of common stock repurchased in the first six months of FY17: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $29  |  ADD below ~$34  |  TRIM above $49
+════════════════════════════════════════════════════════════════════════
+
