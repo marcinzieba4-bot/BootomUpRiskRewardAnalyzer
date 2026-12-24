@@ -162,7 +162,9 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: a split or another factor of the price series needs its encoding first")
     fx = {d: retro_tool.split_factor(chart, d) for d in (as_of, *[max(d for d in raw if d < x["effective"]) for x in spun])}
     factor = lambda d: next((fx[b] for b in sorted(fx) if d <= b), fx[as_of])
-    px = {d: tuple(v * factor(d) for v in hlc) for d, hlc in raw.items()}   # the price as traded on the day
+    one = fx[as_of]
+    px = {d: tuple(v * one for v in hlc) for d, hlc in raw.items()} if not spun else {
+        d: tuple(v * factor(d) for v in hlc) for d, hlc in raw.items()}   # the price as traded on the day
     check_price_basis(facts, px, as_of)
     facts = copy.deepcopy(facts)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
