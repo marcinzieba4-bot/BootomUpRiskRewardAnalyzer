@@ -5945,7 +5945,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   LRCX (in progress)
 <!-- LRCX notes end -->
 <!-- ORCL notes start -->
-  ORCL (in progress)
+  ORCL (Oracle Corporation, CIK 1341439; to January 2006 CIK 777676) 2008-2009: 105 dates (2008-01-04 to 2009-12-31), none refused. Fact sheet `retro/facts/ORCL.json` from `retro/generators/orcl/gen_orcl.py`
+  (rerun it, never edit the sheet), builder `build_orcl.py`, engine `orcl_engine.py.tmpl`. Fiscal year to May 31, the company's label. NASDAQ on every date; Yahoo's close is the price as traded.
+  EPS is GAAP diluted: $0.81 (FY2007), $1.06, $1.09. Non-GAAP EPS also removes stock compensation and amortization: display only. Fiscal 2000 is excluded (gains on Oracle Japan shares, the mirror test), so history and
+  window start with fiscal 2001 (June 2000). No filing gives a guide in numbers: the last full year's EPS stands, BASE is the latest quarter's revenue growth in constant currency plus the buyback, no margin step.
+  Signals: new licenses, updates and support, total revenue, current deferred revenues, GAAP operating margin. CYCLICAL on the 10-Ks' own words (label only); watch list empty. First dividend 2009-03-19 ($0.05 a quarter).
+  BEA and Sun are display-only notes from the first filing. CHEAP 104, FAIR 1; BUY 95, ACCUMULATE 7, WATCHLIST 3. Fiscal 2000 kept would move 37 classes, a five-year window 41, every signal at BEAR 50.
+  Next: append to `SRC`, `PRINTS`, `TEN_K`, `WHY`; the Sun purchase closes in January 2010 and the releases' revenue lines change. Details: README, "ORCL". FINDINGS.md and outcome.json are hindsight.
+  *Status 2026-12-24:* 105 weekly dates, 2008-01-04 to 2009-12-31, 0 refused.
 <!-- ORCL notes end -->
 <!-- PANW notes start -->
   PANW (in progress)
