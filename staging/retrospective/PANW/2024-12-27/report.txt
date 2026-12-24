@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PANW  ·  Palo Alto Networks, Inc.  ·  $186.18  ·  RETROSPECTIVE as of 2024-12-27
+  Signal: ✕ AVOID   Ratio B: 6.84x   Adj gap: -2.29  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2024-12-27; latest print Q1 FY2025 (2024-11-21)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenue, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue type                 FY2025E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Product                   $   1.826  $ 1.826  $ 2.477    +0.000    +0.651
+    +1.6% revenue in FY2024
+  Subscription and support  $   7.319  $ 7.319  $ 9.927    +0.000    +2.608
+    +20.9% revenue in FY2024
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   9.145  $ 9.145  $12.404    +0.000    +3.259
+  FY2025E = FY24 $8.027B × (1 + 13.9%: the midpoint of the FY2025 guide, $9.12-9.17 billion, Q1 FY2025 release); split pro rata to FY2024 revenue by type (FY2024 10-K)
+  Q1 FY2025 (2024-11-21): revenue $2.139B +13.9%; subscription and support +16.1%; deferred revenue $11.094B +17.5%; operating expenses +9.1%;
+  gross margin 74.09% (-73.3bp); operating margin 13.40% (+193.7bp); EPS $0.49 vs $0.28 (GAAP)
+  The quarter is GAAP as the release prints it; deferred revenue is current and long-term, at the quarter's end, acquired balances included
+  Q2 FY2025 outlook (Q1 FY2025 release): revenue $2.22-2.25 billion, 12-14% growth; FY2025: $9.12-9.17 billion, 14%; EPS guided only without share-based compensation, so not used
+
+  FY2025E EPS check:  $9.145B × 8.2% pre-tax × (1−22.4%) ÷ 0.709B  =  $0.82  (FY2025E: no GAAP EPS guide in a filing (Q1 FY2025 release), so FY23's GAAP $0.64 stands (the rollover rule); FY24 is excluded: GAAP net income of $2.6 billion holds a net tax benefit of $1.7 billion from the release of a valuation allowance, more than the $0.9 billion without it (the mirror test))
+  FY2027E BEAR check: $9.145B × 8.2% ÷ 0.757B  =  $0.77  (scenario $0.64)
+  FY2027E BULL check: $12.404B × 8.6% ÷ 0.757B  =  $1.10  (scenario $0.77)
+  Every 1pp of pre-tax margin ≈ $0.10 EPS ≈ $15/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Subscription and support growth    +23.0%   ≥28.0%   ≥34.0%   ≥69.0%    +16.1%  ⚠ BEAR  █░░░
+  Deferred revenue growth            +16.0%   ≥27.0%   ≥37.0%   ≥74.0%    +17.5%  ⚠ BEAR  █░░░
+  Gross margin change               -260.0bp  ≥-140.0bp  ≥-30.0bp  ≥350.0bp   -73.3bp  ◦ BASE  ██░░
+  Opex growth less revenue          +129.0pp  ≤63.0pp  ≤-3.0pp  ≤-33.0pp    -4.8pp  ▲ BULL  ███░
+  Operating margin change           -6260.0bp  ≥-3030.0bp  ≥200.0bp  ≥2200.0bp  +193.7bp  ◦ BASE  ██░░
+  Disruption theme: none on watch    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.75 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $186 + 15% hurdle)
+  SCA adjustment:    -0.07  ·  EPP-distance adj -0.20  →  Adj composite 1.48  →  Gap -2.29  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 revenue +16.5%; Q1 subscription and support +16.1%, deferred revenue +17.5%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 290.9x FY25E vs a 149.9x 2.4-yr ex-FY24 median (88th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q2 FY2025 revenue guide +12-14% vs a 16.5% 1-yr median  (-0.35 × 20%  =  -0.070)
+    +  Cash and short-term investments $3.39B at the end of Q1 FY2025; convertible notes $0.65B; no dividend; net share change in BASE  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Subscription and support growth     +16.1%    +23.0%   +6.9%  Renewals and new subscriptions slow
+  Deferred revenue growth             +17.5%    +16.0%   -1.5%  Contracts shorten or new business slows
+  Gross margin change                -73.3bp  -260.0bp  -186.7bp  Hosting, support and hardware costs rise
+  Opex growth less revenue            -4.8pp  +129.0pp  +133.8pp  Sales, R&D and G&A outgrow revenue
+  Operating margin change           +193.7bp  -6260.0bp  -6453.7bp  Operating leverage works in reverse
+  Disruption theme: none on watch     +2.0/4    +1.0/4  -1.0/4  No live theme is read as a substitute
+
+  Bear composite:  1.00  →  Bear scenario price: ~$95  (model)  /  $78 (defined)
+  Bear probability (proxy model):  33.0%
+
+  KEY TRIGGER: subscription and support growth went from +18.2% (Q4 FY2024) to +16.1% (Q1 FY2025);
+  the bear case needs deferred revenue (+17.5% now) and the operating
+  margin (+193.7bp now) to give way as well. Large deals close late in a
+  quarter; one quarter does not decide it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.64  (FY2025E: no GAAP EPS guide in a filing (Q1 FY2025 release), so FY23's GAAP $0.64 stands (the rollover rule); FY24 is excluded: GAAP net income of $2.6 billion holds a net tax benefit of $1.7 billion from the release of a valuation allowance, more than the $0.9 billion without it (the mirror test))
+  Min viable P/E at panic:          107x  [median of calendar-year P/E lows: 2022 107.3x, 2023 104.8x, 2024 229.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $68/share
+  Current $186 vs Updated EPP $68:  +172%  ⚠ far above floor — large drawdown room
+  Bear $78 vs Updated EPP $68:  +14%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Subscription and support growth             28.0      +11.9   BASE floor (vs +16 now)
+  Deferred revenue growth                     27.0       +9.5   BASE floor (vs +18 now)
+  Gross margin change                       -140.0      -66.7   BASE floor (vs -73 now)
+  Opex growth less revenue                    63.0      +67.8   BASE floor (vs -5 now)
+  Operating margin change                  -3030.0    -3223.7   BASE floor (vs +194 now)
+  Disruption theme: none on watch              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.64 × (1+7.7%)² = $0.74
+  At 149x P/E (conservative):  $111/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $111  (▼76 from $186)
+  Conservative total return:  -41% over 2yr  = -20%/yr
+
+  7.7% EPS growth is what is left once the premium multiple (290.9x)
+  mean-reverts to 149x. Breakeven at 149x needs FY2027E EPS of $1.25,
+  i.e. 39.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $130.04  –  $207.24  (at 73th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         47% annualized (52-week, 251 daily returns)
+  Beta vs broad market: 1.33
+  1-sigma range (1yr):  $99  –  $273  ($186 ± 47%)
+  2-sigma range (1yr):  $12  –  $361
+  ────────────────────────────────────────────────────────────
+  Bear $78 requires:  ~1.2σ price move  (within normal vol range)
+  A security company with a 1.3 beta: the stock is +42% off its February
+  low while subscription and support growth went from +18.2% (Q4 FY2024) to +16.1% (Q1 FY2025).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.64  122.3x  $     78    33.0%      1.2%   +31.7pp  Flat EPS (no EPS change in FY23 to measure: the 0% cap); P/E to its 10th pct
+  BASE        0.77  149.9x  $    115    50.0%      4.3%   +45.7pp  EPS +9.7%/yr (Q2 revenue guide + margin + buyback); P/E at its 2.4-yr ex-FY24 median
+  BULL        0.77  262.3x  $    202    14.3%     15.0%    -0.7pp  EPS +9.7%/yr (no FY23 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL       0.77  293.8x  $    226     2.7%     79.5%   -76.8pp  EPS +9.7%/yr (no 2-yr run in FY23: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $118  /  Market EV: $216  /  Current: $186
+  Conservative EV (2yr, ④): $111 + $0.00 divs = $111 total value
+  Downside (→ Bear $78): 58.1%   Upside (→ Bull $202): 8.5%   Ratio B 6.84x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $186 the market needs $246 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.48: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       6.84x    +172%    -2.29  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.54x    +172%    -2.29  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +172%    -2.29  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.82x    +172%    -2.29  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         11.22x    +172%    -2.32  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             6.84x    +172%    -1.99  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 6.84x    +164%    -2.29  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    6.84x    +172%    -2.29  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY2025 results (the release date was not yet public) — revenue against the Q2 FY2025 revenue guide: +12-14%
+  (2) Deferred revenue — +17.5% in Q1 FY2025: it slows before revenue does
+  (3) The FY2025 outlook — revenue $9.12-9.17 billion (14%); non-GAAP EPS, shown only: 'Diluted non-GAAP net income per share in the range of $6.26 to $6.39, using 350 million to 354 million shares outstanding'
+  (4) Remaining performance obligation — $12.6B +20% at the end of Q1 FY2025: contracted revenue not yet recognized, as the release rounds it
+  (5) Capital return at 291x — no dividend, repurchase authority of $1 billion to the end of 2025 (PA32, 2024-08-20): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $68  |  ADD below ~$98  |  TRIM above $202
+════════════════════════════════════════════════════════════════════════
+

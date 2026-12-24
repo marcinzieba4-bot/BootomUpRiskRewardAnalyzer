@@ -109841,9 +109841,163 @@ The hindsight results are in `staging/retrospective/ORCL/FINDINGS.md`: hypothese
 
 <!-- end of ORCL -->
 
-## PANW (Palo Alto Networks, Inc.): the hundred-and-seventieth ticker, in staging
+## PANW (Palo Alto Networks, Inc.): the hundred-and-seventieth ticker, in staging, from its 2012 listing, 2023-08-22 to 2026-12-18 (2008 to 2023-08-18: every date refused)
 
-<!-- PANW section: in progress -->
+The PANW series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet (`retro/facts/PANW.json`, generated from the
+filings by `retro/generators/panw/gen_panw.py`), builder (`retro/build_panw.py`, the ABNB new-listing builder with its gate, a July fiscal year and the share basis of a
+split) and engine (`retro/templates/panw_engine.py.tmpl`, with the subscription-software signals). The method is still r2. Other tickers' sections were read for method
+encodings only; none of their facts, outcomes or findings enters a PANW model, and the 2026 analyses in the repository were not read. One session built the whole history.
+
+```bash
+python3 retro/tools/edgar.py index 1327567 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1327567 <dir> --from 2012-07-01 --to 2026-12-20 --forms 8-K 8-K/A 10-Q 10-K 424B4
+python3 -I retro/generators/panw/gen_panw.py --filings <dir>                # retro/facts/PANW.json and <dir>/checklist_panw.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_panw.json                # 572/572
+python3 retro/build_panw.py --weekly 2008-01-01 2026-12-18                  # 990 dates: 816 refused, 174 built
+python3 retro/build_panw.py --gate-md                                       # staging/retrospective/PANW/GATE.md
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PANW/20*/ --no-index
+python3 retro/generators/panw/controls_panw.py --after 6 --part 1/4         # ... 4/4: 245 controls
+python3 retro/generators/panw/sens_panw.py <scratch>                        # the sensitivity below
+python3 retro/tools/firewall.py 2026-12-19 PANW                             # and the other cutoffs named below
+```
+
+### PANW 2008-2026: 174 dates, 2023-08-22 to 2026-12-18; every date before refused; FY2024 and FY2026 out of the EPS history
+
+**What was asked and what could be built.** The owner asked for every year from 2008. The first buildable date is **2023-08-22**. The 816 earlier weekly dates are refused,
+each with its reason in `GATE.md`:
+
+- **2008-01-04 to 2012-07-13 (237 dates): no PANW share traded.** "Our common stock, $0.0001 par value per share, began trading on the New York Stock Exchange on July 20,
+  2012" (FY2012 10-K). No private price stands in.
+- **2012-07-20 to 2023-08-18 (579 dates): a close, but no full year of positive EPS.** As each filing prints them: FY2009 $(2.01), FY2010 $(1.78), FY2011 $(0.88), **FY2012
+  $0.00**, FY2013 $(0.43), FY2014 $(3.05), FY2015 $(2.02), FY2016 $(2.59), FY2017 $(2.39), FY2018 $(1.61), FY2019 $(0.87), FY2020 $(2.76), FY2021 $(5.18), FY2022 $(2.71).
+  FY2012 earned $737 thousand, and none of it was left for common stockholders: a P/E on $0.00 does not exist (the UBER 2018 reading). The profitable quarters before FY2023
+  are interim periods, not years.
+- **2023-08-22 is the first date that passes.** The Q4 FY2023 release (Friday 2023-08-18, 16:22 ET, so public Monday 2023-08-21) prints FY2023's GAAP diluted EPS, **$1.28**.
+
+**Each full year tested** by the AAPL FY2002 test and its mirror, on the items the company's own reconciliation or 10-K lists (USD millions, before tax, as ABNB and AVGO count them):
+
+| Year | GAAP EPS | Net income | Listed one-offs | In the history |
+|---|---|---|---|---|
+| FY2023 | $1.28 | 439.7 | 26.6 of acquisition and litigation charges; released tax reserves, no amount given | yes |
+| FY2024 | $7.28 | 2,577.6 | a net tax benefit of 1,500 (Q2 FY2024 release; 1,700 in the 10-K) from a released valuation allowance; 225.1 of charges | **no, mirror test** (877.6 without it) |
+| FY2025 | $1.60 | 1,133.9 | credits of 141.4 (acquisition and litigation); a 218.5 deferred tax charge (10-K) | yes |
+| FY2026 | $0.40 | 307 | 562 of fair value changes on CyberArk's convertible notes and capped calls, 295 of acquisition costs, 16 of litigation: 873 | **no, one-off test** |
+
+- **FY2024 is out on the 10-K's figure under both readings:** net of the year's charges, $1,475M of benefit stands against $1,103M without it. On the release's rounded $1.5 billion
+  alone, the net reading would keep it by $28M for the three dates before the 10-K; r2's own benefit-only text excludes it there too.
+- **FY2026 is the closer call.** The notes came with CyberArk in February 2026, the company lists their changes apart, and no earlier year has the line. Another section could call them
+  a recurring mark: they are measured every quarter until the notes are settled ($141M again in Q1 FY2027). On that reading $311M of other charges, before tax, still edges past $307M, but the
+  litigation line includes licence amortization that recurs, so the year could stay. **Keeping it moves 3 classes and 14 tiers** (`--keep-2026`).
+- As the latest year each leaves alone (the NKE FY2018 rule): its days leave the P/E window ("ex-FY24", "ex-FY26"), its revenue and share count stay.
+- **The company's non-GAAP EPS is not used** ($4.44, $5.67, $3.34, $3.84): it also removes share-based compensation and the amortization of acquired intangibles (the AVGO, PFE, V, NFLX and
+  MRNA rule). Every EPS guide is on that basis, so all are text. This makes the multiples very high: 92x to 318x.
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name on 2026-12-24. Read by the session's model, by script on labelled rows and in
+short excerpts: the prospectus's selected data, the fifteen 10-Ks, the Q4 releases of FY2012 to FY2022, the fifteen releases from Q3 FY2023 and every 8-K's items from 2023. **Not read:** the calls, their slides,
+the proxy statements and the 10-Qs' notes. The eleven quarters with a 10-Q equal it (revenue, subscription and support, operating income, EPS, shares, deferred revenue). Source ids `PA1`-`PA50`. Decided on
+2026-12-24, before any outcome:
+
+- **Prices.** Yahoo's PANW is the priced share throughout: the 48 quarterly highs and lows in the FY2013 to FY2018 10-Ks match within two cents, the first close is the $53.13 of the FY2012 10-K, and eight monthly
+  average repurchase prices of 2020-2022 fall inside their month's range (June 2020 is left out: an accelerated purchase). From FY2023 the filings print no market price to test; the split arithmetic is unchanged.
+- **Splits.** Three-for-one (2022-09-14) before every built date; two-for-one (2024-12-16) inside the range: from that day the per-share figures of earlier filings are halved, and the FY2025 10-K's own $0.64 for FY2023
+  is asserted equal. No model before that day mentions it.
+- **The exchange** is Nasdaq on every built date (the listing moved from New York on 2021-10-22).
+- **The history starts with FY2023,** revenue and share counts included; the P/E window on 2022-08-01. A day from August on belongs to the next fiscal year.
+- **The anchor.** No filing guides GAAP EPS, so the last kept year stands (the rollover rule): FY2023's $1.28 ($0.64 after the split) for two years, to 2025-08-15, then FY2025's $1.60 to the end.
+- **The bounds rule.** To 2025-08-15, one EPS year: BEAR flat, BULL and XBULL at BASE's rate. From 2025-08-20 FY2023 to FY2025 gives **+58.1% a year** as BULL's floor and XBULL; no two consecutive years, so BEAR stays flat.
+- **BASE is the release's next-quarter revenue growth range, as stated** (no release gives a currency effect), plus the net share change:
+
+  | Guided quarter | Range | Guided quarter | Range |
+  |---|---|---|---|
+  | Q1 FY2024 | 16-18% | Q4 FY2025 | 14-15% |
+  | Q2 FY2024 | 18-20% | Q1 FY2026 | 15% |
+  | Q3 FY2024 | 13-15% | Q2 FY2026 | 14-15% |
+  | Q4 FY2024 | 10-11% | Q3 FY2026 | 28-29% |
+  | Q1 FY2025 | 12-13% | Q4 FY2026 | 32% |
+  | Q2 FY2025 | 12-14% | Q1 FY2027 | 33-34% |
+  | Q3 FY2025 | 14-15% | Q2 FY2027 | 36-37% |
+
+  From Q3 FY2026 the ranges include CyberArk and Chronosphere, so BASE carries bought growth forward for two years. No release guides growth without them. The fiscal-year revenue guide sets the segment
+  bridge only. The operating margin guides are non-GAAP: no margin step.
+- **Signals: the subscription-software set** (CRM, ADBE) with its weights: subscription and support revenue (0.20), deferred revenue (0.20), the GAAP gross margin change (0.15), operating expense growth less
+  revenue growth (0.15), the GAAP operating margin change (0.15), the theme slot at 2/4. **Billings, performance obligations and next-generation security ARR are not signals:** billings are a non-GAAP
+  measure that left the releases after Q3 FY2024, ARR is the company's own definition, and ten years of neither exist; the performance obligation is shown in words.
+- **Thresholds by rule T** over the ten years FY2014 to FY2023, each change from the latest filing public on 2023-08-22 that has both years on one basis:
+
+  | Signal | FY2014 to FY2023 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | subscription and support | 69.3, 68.7, 62.5, 48.7, 33.2, 29.4, 30.0, 33.8, 32.0, 28.4 % | 23 / 28 / 34 / 69 % |
+  | deferred revenue | 69.6, 68.9, 73.9, 42.9, 34.7, 26.7, 31.9, 31.9, 39.2, 32.9 % | 16 / 27 / 37 / 74 % |
+  | gross margin change | 101.5, -41.8, 25.8, -21.4, -123.0, 49.4, -144.5, -63.0, -128.6, 353.4 bp | -260 / -140 / -30 / 350 bp |
+  | expenses less revenue | 63.2, -32.8, 1.6, -2.1, -9.6, -3.7, 3.1, 2.1, -8.4, -9.6 pp | 129 / 63 / -3 / -33 pp |
+  | operating margin change | -3029.9, 2204.5, -65.8, 120.4, 486.4, 271.7, -338.6, -189.3, 371.3, 905.1 bp | -6260 / -3030 / 200 / 2200 bp |
+
+  FY2014 holds a litigation settlement, as published. Acquired balances stay in deferred revenue.
+- **Durability: DURABLE, risk 2.** The 10-Ks speak of "seasonal and cyclical factors" from quarter to quarter (quoted), not of a cyclical business.
+- **Themes, read on each 10-K.** **GENAI** joins the watch list from the FY2026 10-K (2026-09-11), the first to say that "advanced AI companies increasingly offer native security and observability capabilities that compete
+  directly with our offerings" (the PEP and ADBE rule: text and labels only); before it, AI is the company's own feature. **CLOUD** is off the list: cloud vendors are one group of rivals, and the company
+  secures the cloud. The others are out of scope.
+- **Release timing.** Every release came after the close; the one of Thursday 2025-02-13 is met by the Friday's close (the PYPL rule).
+- **Vintages:** the FY2022 to FY2026 10-Ks (2022-09-07, 2023-09-05, 2024-09-09, 2025-09-02, 2026-09-11). None restates a year but for the split and the FY2026 10-K's rounding to whole millions.
+- **No dividend** (each 10-K). Repurchase authority, the QRadar, CyberArk and Chronosphere deals are text.
+- **Names:** "Cortex Cloud", "Prisma AIRS" and "Idira" join the anachronism list, each from the first filing that has it. A search of the archive's models was started and stopped (this partial clone fetches each
+  file); no other fact sheet, builder, template or generator contains them. **The coordinator should run it in a full checkout.**
+
+Controls and checks (before any outcome):
+- **Controls:** 245, none changing an earlier date; 1 is inert (the FY2022 10-K's revenue lines, replaced by the Q4 FY2023 release before the first date).
+- **Scans:** `leak_scan.py --show 9999` 45 hits, all read and cleared (three years' revenue from the Q4 releases before the 10-Ks; $342.3M shares doubled for the split, which the FY2026 10-K later prints as 684.6; two P/E
+  percentiles of 171.4); `forward_refs.py` 3 (the expiry dates of repurchase programs and the exchange move, which has its own later date); `selftext.py` 10 misses, all theme names.
+- **`retro_tool run`:** passes on all 174 dates; the only warnings are the calendar year in which a repurchase program expires.
+- **Firewall:** passes at 54 cutoffs, every source date after the prospectus and 2022-11-30, 2023-08-08, 2023-08-22, 2024-12-16 and 2026-12-19: 0 refusals changed, 0 files changed, no planted text. The tool cannot run on
+  2012-07-20, the date of the first source, because it needs an earlier filing.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 128, CHEAP 39, FAIR 7; tiers AVOID 92, BUY 53, WATCHLIST 17, ACCUMULATE 12.**
+
+  | Year | CHEAP | FAIR | RICH |
+  |---|---|---|---|
+  | 2023 (19) | 0 | 0 | 19 |
+  | 2024 (52) | 0 | 0 | 52 |
+  | 2025 (52) | 19 | 0 | 33 |
+  | 2026 (51) | 20 | 7 | 24 |
+
+- **The switch from RICH to CHEAP on 2025-08-20 is the anchor, not the price.** EPS goes from $0.64 to $1.60 in one print, and BULL's floor from BASE's rate to +58.1% a year, a slope from the first profitable year. BULL's $4.00 of
+  FY2028 EPS is no forecast. Without that slope 18 classes and 31 tiers move.
+- **RICH from 2023-08-22 to 2025-08-15** rests on FY2023's EPS held for two years while the company earned more.
+- **From 2026-06-18 tier and class disagree:** BUY or ACCUMULATE beside RICH, because Ratio B uses the +58.1% and the class does not. Read the class.
+- **The last date, 2026-12-18: RICH, tier AVOID,** at $487.45: 305x $1.60, the top of its own range, 193% above the EPP floor of $166, adjusted gap -1.33.
+- **Robustness:** the class holds in all eight variants on 148 dates.
+
+Sensitivity (each call changed alone, the 174 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| **FY2024 kept at GAAP** | **79** (52 RICH to CHEAP, 21 CHEAP to FAIR, 6 FAIR to RICH) | 82 |
+| FY2024 and FY2026 kept at GAAP | 79 | 82 |
+| the non-GAAP EPS in every year | 33 (22 CHEAP to RICH) | 95 |
+| BULL and XBULL at BASE's rate | 18 (toward RICH) | 31 |
+| BASE on the latest quarter's growth, no guide | 14 | 22 |
+| rule T without FY2014 | 5 (FAIR to RICH) | 0 |
+| FY2026 kept at GAAP | 3 (FAIR to RICH) | 14 |
+| BASE on the fiscal-year guide's growth | 3 (FAIR to RICH) | 10 |
+| no net share change in BASE | 2 | 3 |
+| BASE on the dollar range over the year-ago quarter | 0 | 2 |
+| every signal at its BEAR / XBULL value | 17 / 34 | 0 / 0 |
+
+On 2026-12-18 the class is RICH under every line.
+
+Judgement calls that could carry hindsight, made by a builder who knows how the stock did:
+- **FY2024 out of the history (79 classes);** the rule existed and the margin is wide on the 10-K's figure;
+- FY2026 out on fair value changes that recur until the notes are settled (3 classes);
+- the non-GAAP EPS not used (33 classes);
+- the signals: deferred revenue rather than billings, performance obligations or ARR;
+- the guided growth used with its acquisitions in it;
+- GENAI on the watch list only from the FY2026 10-K, CLOUD off it, and DURABLE (labels only).
+
+**The last range is built.** The builder refuses dates after 2026-12-18 until `LAST_BUILT` moves, and any dividend, split, GAAP guide or new gap year until it is encoded. A next batch starts with the Q2 FY2027
+release, appended by its own generator that asserts this sheet unchanged. It must test FY2027, whose first quarter holds a one-time tax benefit (a $457M benefit on $25M of pre-tax income).
+
+The hindsight results are in `staging/retrospective/PANW/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
 <!-- end of PANW -->
 

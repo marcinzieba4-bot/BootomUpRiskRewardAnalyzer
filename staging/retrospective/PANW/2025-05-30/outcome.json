@@ -1,0 +1,51 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "PANW",
+ "as_of": "2025-05-30",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (PANW, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2025-11-28",
+   "price": 190.13,
+   "dividends": 0,
+   "total_return_pct": -1.2,
+   "benchmark_total_return_pct": 16.6,
+   "excess_pct": -17.7,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2026-05-29",
+   "price": 281.69,
+   "dividends": 0,
+   "total_return_pct": 46.4,
+   "benchmark_total_return_pct": 29.6,
+   "excess_pct": 16.8,
+   "hurdle_pct": 15.0
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-12-23",
+   "price": 496.6
+  },
+  "low": {
+   "date": "2026-02-24",
+   "price": 141.67
+  },
+  "max_drawdown_pct": -36.0,
+  "return_to_avg_price_m12_m24_pct": 87.1
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 2,
+   "why": "Palo Alto: security platform consolidator; growth decelerating to 20s",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

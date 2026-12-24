@@ -5955,7 +5955,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-24:* 105 weekly dates, 2008-01-04 to 2009-12-31, 0 refused.
 <!-- ORCL notes end -->
 <!-- PANW notes start -->
-  PANW (in progress)
+  PANW (Palo Alto Networks, Inc., CIK 0001327567, New York Stock Exchange, Nasdaq from 2021-10-22; in staging, 2023-08-22 to 2026-12-18, 174 dates): the stock lists on
+  2012-07-20. 237 dates before it have no close and 579 after it no full year of positive EPS (losses, and $0.00 for FY2012), so all are refused (`GATE.md`). The fiscal year
+  ends on July 31. GAAP diluted EPS: FY2023 $1.28 ($0.64 after the two-for-one split of 2024-12-16) and FY2025 $1.60. **FY2024 is out** by the mirror test (a released
+  valuation allowance; 79 classes if kept) and **FY2026** ($0.40) by the one-off test (fair value changes of CyberArk's notes and deal costs; 3 classes, `--keep-2026`).
+  The non-GAAP EPS removes share-based compensation, so neither it nor its guides are used. BASE is the release's next-quarter revenue growth range, bought growth included.
+  Signals: subscription and support revenue, deferred revenue, gross margin, expense gap, operating margin; rule T over FY2014-FY2023. DURABLE; GENAI on the watch list from
+  the FY2026 10-K. RICH 128, CHEAP 39, FAIR 7: RICH turns CHEAP on 2025-08-20 because the anchor goes from $0.64 to $1.60 and BULL's floor to +58.1% a year.
+  Details: retro/README.md, "PANW". `FINDINGS.md` and the outcomes are hindsight only.
 <!-- PANW notes end -->
 <!-- SAP notes start -->
   SAP (SAP AG, Xetra: SAP, Yahoo SAP.DE, euros; CIK 1000184), the hundred-and-seventy-first ticker, sits in `staging/retrospective/SAP` (2008-01-04 to 2009-12-30, 105 weekly dates).
