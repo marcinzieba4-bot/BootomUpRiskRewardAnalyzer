@@ -111101,6 +111101,9 @@ How far each call moves the 209 classes (offline, before any outcome):
 2017); 114 change dates on or after their publication, 2 are inert (the outlook for 2021 in the release of 2021-01-14, replaced before it counts) and 0 change an earlier date.
 Leak scan of the 209 models: 0 hits (positive control 209 of 209); over all 731 models 57, all read: the 31 known ones, and FY2009 revenue of €11.51B at the outlook's midpoint on 26 dates of 2009, which equals a rounded
 figure of 2020. Forward references 0; self-text scan 0 misses. Models of each vintage read by eye.
+**Firewall:** 0 files changed and no planted text at all 37 cutoffs: every publication day of SA78 to SA107, 2018-01-01 and the first day, the EV and CRYPTO dates and the first weekly date after each, and 2022-01-01
+(522 to 731 models). With the outlook filter removed on purpose, the builder stops on the planted source. The cutoffs ran in four isolated copies of the tree, one at a time in each.
+**Not done here:** the search of every other ticker's models for the six new terms (the checkout does not hold them); no other fact sheet, builder or template holds them.
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
 - IFRS rather than non-IFRS EPS (0 classes, 56 tiers), with FY2019's restructuring and FY2020's equity gains left in (0 each);
