@@ -103654,7 +103654,7 @@ for c in 2010-01-01 2010-01-27 2010-02-09 2010-03-31 2010-04-21 2010-07-28 2010-
 
 **Filings read,** in scripted excerpts: the sixteen releases of Q4 2009 to Q3 2013 (headline, outlook table, statements, segment, delivery and backlog tables, non-GAAP pages); the
 five-year summaries, statements, share counts, price tables and quoted sentences of the FY2009-FY2012 10-Ks; every other 8-K of the four years by its items, and the text of
-those with a press release on charges, the 787, dividends or buybacks. **Not read:** the rest of the 10-Ks, the 10-Qs (searched for reclassifications only) and conference calls (none filed). The
+those with a press release on charges, the 787, dividends or buybacks. **Not read:** the rest of the 10-Ks, the 10-Qs (one, of Q1 2013, searched for a reclassification) and conference calls (none filed). The
 FY2013 10-K, filed after the range, was opened for its 2013 price table only.
 
 **Dates.** All sixteen releases were filed before the open on a Wednesday, so each of those weeks is dated the Thursday. The FY2009 10-K counts from 2010-02-09 (accepted 16:28 ET the
