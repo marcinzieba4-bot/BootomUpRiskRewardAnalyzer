@@ -5734,6 +5734,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   gives no field) plus the guided EBITA margin step, for 2009 on the basis before restructuring costs, which drives BASE to about -50% a year from April 2009 (8 classes). The Q1 2008 release was not reached;
   the gazette of 2008-05-12 stands in (3 dates show older sales, no class moves). CYCLICAL throughout. CHEAP 82, RICH 23 (from 2009-07-31), BUY on all. Next: a `splits` record from the 2011 split's day,
   CLOUD from 2012-10-30, the 2009 report's restatements (README, "SU").
+  2010-2013 (209 dates, none refused): RICH 124, FAIR 72, CHEAP 13. The split of 2011-09-02 is a `splits` record (on_basis halves earlier per-share figures). 2009 is €3.43, then €3.31 from the half-year
+  report of 2010-07-30, a vintage of its own; its one-offs stay in (no adjusted EPS published). 2012 is the company's €3.73 without its goodwill write-down. Guided EBITA margins step from the basis each objective
+  names; sales objectives in words give no field. CLOUD read on the annual reports: does not apply. **2009's -53% sets BEAR throughout** (72 classes hang on it). Yahoo's SU.PA lacks 24 and 31 December 2010 and
+  2012. Next: 2014 starts on 2014-01-06; Yahoo's dividends of May 2014 and May 2018 are wrong (€1.87 and €2.20 declared; README, "SU 2010-2013").
 <!-- SU notes end -->
 <!-- AIR notes start -->
   AIR (European Aeronautic Defence and Space Company EADS N.V. in these years, later Airbus; Euronext Paris: EAD, Yahoo AIR.PA, euros), the hundred-and-sixty-third ticker, sits in

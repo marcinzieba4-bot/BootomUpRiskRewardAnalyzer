@@ -251,7 +251,7 @@ def actuals(fy, z=None):
             "prev_fy_net_margin": round(v["ni"] / v["sales"] * 100, 2), "prev_fy_sales_growth": pct(*y["sales"]), "prev_fy_op_growth": pct(*y["ebita"]), "prev_fy_eps_growth": grow,
             "tax_rate": round(-v["tax"] / (v["op"] + v["fin"]), 4),
             "tax_note": f"{l} income tax €{-v['tax']:,.0f}M / (operating result €{v['op']:,.0f}M less net financial expense €{-v['fin']:,.0f}M)",
-            "fcf_label": l, "cf_b": round(v["cf"] / 1000, 4), "fcf_b": round(y["fcf"][0] / 1000, 4), "debt_text": f"net debt €{DEBT[fy] / 1000:.2f}B",
+            "fcf_label": l, "cf_b": round(v["cf"] / 1000, 4), "fcf_b": round(y["fcf"][0] / 1000, 4), "debt_text": f"net debt €{math.floor(DEBT[fy] / 10 + 0.5) / 100:.2f}B",
             "groups": G[fy], "groups_basis": f"{l} sales by region, organic growth (comparable structure and exchange rates)"}
 
 
