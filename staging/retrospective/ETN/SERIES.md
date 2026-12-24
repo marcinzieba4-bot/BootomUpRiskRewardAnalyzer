@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $165.07 | Eaton Corporation plc, Q3 2021 results | 2.70 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.9% | +43.0pp | +16.3% | ✗ |
 | 2021-12-23 | $168.04 | Eaton Corporation plc, Q3 2021 results | 2.70 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.0% | +42.6pp | +15.2% | ✗ |
 | 2021-12-31 | $172.82 | Eaton Corporation plc, Q3 2021 results | 2.70 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.2% | +40.4pp | +12.8% | ✗ |
+| 2022-01-07 | $167.85 | Eaton Corporation plc, Q3 2021 results | 2.70 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.9% | +40.7pp | +16.8% | ✗ |
+| 2022-01-14 | $170.92 | Eaton Corporation plc, Q3 2021 results | 2.70 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.6% | +40.2pp | +15.6% | ✗ |
+| 2022-01-21 | $160.54 | Eaton Corporation plc, Q3 2021 results | 2.70 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.5% | +43.4pp | +23.9% | ✗ |
+| 2022-01-28 | $156.69 | Eaton Corporation plc, Q3 2021 results | 2.70 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +61.2% | +48.0pp | +28.1% | ✗ |
+| 2022-02-04 | $151.00 | Eaton Corporation plc, Q4 and full-year 2021 results | 2.50 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +83.3% | +70.2pp | +34.1% | ✗ |
+| 2022-02-11 | $150.66 | Eaton Corporation plc, Q4 and full-year 2021 results | 2.50 | -1.19 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +88.9% | +72.2pp | +35.8% | ✗ |
+| 2022-02-18 | $153.36 | Eaton Corporation plc, Q4 and full-year 2021 results | 2.50 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +85.3% | +67.3pp | +34.8% | ✗ |
+| 2022-02-25 | $154.12 | Eaton Corporation plc, Q4 and full-year 2021 results | 2.50 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +89.2% | +70.2pp | +35.2% | ✗ |
+| 2022-03-04 | $149.78 | Eaton Corporation plc, Q4 and full-year 2021 results | 2.50 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +102.5% | +80.9pp | +40.9% | ✗ |
+| 2022-03-11 | $146.92 | Eaton Corporation plc, Q4 and full-year 2021 results | 2.50 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +103.9% | +79.1pp | +45.3% | ✗ |
+| 2022-03-18 | $155.58 | Eaton Corporation plc, Q4 and full-year 2021 results | 2.50 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +96.4% | +78.1pp | +38.9% | ✗ |
+| 2022-03-25 | $154.18 | Eaton Corporation plc, Q4 and full-year 2021 results | 2.50 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +106.7% | +89.0pp | +42.0% | ✗ |
+| 2022-04-01 | $151.81 | Eaton Corporation plc, Q4 and full-year 2021 results | 2.50 | -1.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +110.0% | +91.8pp | +45.9% | ✗ |
+| 2022-04-08 | $145.18 | Eaton Corporation plc, Q4 and full-year 2021 results | 2.50 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +129.1% | +110.3pp | +54.6% | ✗ |
+| 2022-04-14 | $139.91 | Eaton Corporation plc, Q4 and full-year 2021 results | 2.50 | -0.95 | 49.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +132.5% | +112.8pp | +62.4% | ✗ |
+| 2022-04-22 | $146.04 | Eaton Corporation plc, Q4 and full-year 2021 results | 2.50 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +115.6% | +95.2pp | +57.8% | ✗ |
+| 2022-04-29 | $145.02 | Eaton Corporation plc, Q4 and full-year 2021 results | 2.50 | -1.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +129.8% | +102.8pp | +61.1% | ✗ |
+| 2022-05-04 | $149.93 | Eaton Corporation plc, Q1 2022 results | 2.50 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +118.9% | +96.7pp | +57.3% | ✗ |
+| 2022-05-13 | $141.33 | Eaton Corporation plc, Q1 2022 results | 2.50 | -0.98 | 15.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +137.4% | +104.4pp | +69.6% | ✗ |
+| 2022-05-20 | $134.14 | Eaton Corporation plc, Q1 2022 results | 2.50 | -0.82 | 6.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +153.6% | +114.2pp | +81.1% | ✗ |
+| 2022-05-27 | $139.82 | Eaton Corporation plc, Q1 2022 results | 2.50 | -0.93 | 11.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +148.8% | +118.1pp | +75.8% | ✗ |
+| 2022-06-03 | $140.35 | Eaton Corporation plc, Q1 2022 results | 2.50 | -0.94 | 11.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +136.1% | +104.4pp | +77.1% | ✗ |
+| 2022-06-10 | $137.03 | Eaton Corporation plc, Q1 2022 results | 2.50 | -0.87 | 7.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +140.8% | +100.0pp | +83.3% | ✗ |
+| 2022-06-17 | $125.52 | Eaton Corporation plc, Q1 2022 results | 2.50 | -0.64 | 3.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +164.7% | +112.0pp | +102.2% | ✗ |
+| 2022-06-24 | $131.83 | Eaton Corporation plc, Q1 2022 results | 2.50 | -0.76 | 4.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +149.6% | +107.0pp | +94.1% | ✗ |
+| 2022-07-01 | $127.37 | Eaton Corporation plc, Q1 2022 results | 2.50 | -0.67 | 3.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +150.7% | +104.1pp | +102.7% | ✗ |
+| 2022-07-08 | $127.82 | Eaton Corporation plc, Q1 2022 results | 2.50 | -0.68 | 3.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +155.0% | +108.7pp | +103.5% | ✗ |
+| 2022-07-15 | $128.99 | Eaton Corporation plc, Q1 2022 results | 2.50 | -0.70 | 4.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +158.9% | +109.6pp | +103.6% | ✗ |
+| 2022-07-22 | $136.65 | Eaton Corporation plc, Q1 2022 results | 2.50 | -0.86 | 6.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +139.5% | +95.7pp | +93.7% | ✗ |
+| 2022-07-29 | $148.39 | Eaton Corporation plc, Q1 2022 results | 2.50 | -1.11 | 30.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +104.6% | +69.1pp | +79.7% | ✗ |
+| 2022-08-03 | $148.70 | Eaton Corporation plc, Q2 2022 results | 2.50 | -1.05 | 6.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +93.1% | +61.3pp | +80.2% | ✗ |
+| 2022-08-12 | $152.44 | Eaton Corporation plc, Q2 2022 results | 2.50 | -1.15 | 9.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +93.8% | +65.9pp | +76.7% | ✗ |
+| 2022-08-19 | $150.84 | Eaton Corporation plc, Q2 2022 results | 2.50 | -1.10 | 6.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +101.6% | +65.9pp | +79.7% | ✗ |
+| 2022-08-26 | $141.08 | Eaton Corporation plc, Q2 2022 results | 2.50 | -0.84 | 3.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +115.5% | +73.8pp | +93.2% | ✗ |
+| 2022-09-02 | $137.30 | Eaton Corporation plc, Q2 2022 results | 2.50 | -0.73 | 3.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +128.7% | +81.6pp | +99.5% | ✗ |
+| 2022-09-09 | $145.71 | Eaton Corporation plc, Q2 2022 results | 2.50 | -0.95 | 4.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +103.5% | +65.8pp | +88.6% | ✗ |
+| 2022-09-16 | $138.27 | Eaton Corporation plc, Q2 2022 results | 2.50 | -0.74 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +126.8% | +77.8pp | +99.8% | ✗ |
+| 2022-09-23 | $134.14 | Eaton Corporation plc, Q2 2022 results | 2.50 | -0.62 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +151.1% | +92.6pp | +107.6% | ✗ |
+| 2022-09-30 | $133.36 | Eaton Corporation plc, Q2 2022 results | 2.50 | -0.60 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +153.8% | +89.4pp | +110.5% | ✗ |
+| 2022-10-07 | $136.83 | Eaton Corporation plc, Q2 2022 results | 2.50 | -0.68 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +149.7% | +89.5pp | +107.0% | ✗ |
+| 2022-10-14 | $134.31 | Eaton Corporation plc, Q2 2022 results | 2.50 | -0.60 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +162.6% | +95.4pp | +112.7% | ✗ |
+| 2022-10-21 | $139.33 | Eaton Corporation plc, Q2 2022 results | 2.50 | -0.74 | 2.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +154.2% | +94.6pp | +107.1% | ✗ |
+| 2022-10-28 | $150.28 | Eaton Corporation plc, Q2 2022 results | 2.50 | -1.04 | 4.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +134.6% | +81.8pp | +94.0% | ✗ |
+| 2022-11-02 | $150.61 | Eaton Corporation plc, Q3 2022 results | 2.55 | -1.06 | 5.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +127.1% | +71.2pp | +94.9% | ✗ |
+| 2022-11-11 | $161.60 | Eaton Corporation plc, Q3 2022 results | 2.55 | -1.25 | 10.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +134.6% | +81.0pp | +83.7% | ✗ |
+| 2022-11-18 | $165.01 | Eaton Corporation plc, Q3 2022 results | 2.55 | -1.38 | 14.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +121.2% | +69.3pp | +81.5% | ✗ |
+| 2022-11-25 | $166.11 | Eaton Corporation plc, Q3 2022 results | 2.55 | -1.38 | 14.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +131.1% | +79.2pp | +81.9% | ✗ |
+| 2022-12-02 | $163.31 | Eaton Corporation plc, Q3 2022 results | 2.55 | -1.38 | 10.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +132.3% | +80.7pp | +86.6% | ✗ |
+| 2022-12-09 | $158.28 | Eaton Corporation plc, Q3 2022 results | 2.55 | -1.38 | 7.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +134.6% | +77.4pp | +94.3% | ✗ |
+| 2022-12-16 | $154.50 | Eaton Corporation plc, Q3 2022 results | 2.55 | -1.18 | 5.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +134.5% | +73.2pp | +100.6% | ✗ |
+| 2022-12-23 | $156.80 | Eaton Corporation plc, Q3 2022 results | 2.55 | -1.38 | 6.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +120.0% | +61.1pp | +99.0% | ✗ |
+| 2022-12-30 | $156.95 | Eaton Corporation plc, Q3 2022 results | 2.55 | -1.38 | 5.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +116.4% | +59.0pp | +99.8% | ✗ |
+| 2023-01-06 | $161.10 | Eaton Corporation plc, Q3 2022 results | 2.55 | -1.22 | 7.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +120.8% | +63.9pp | +95.7% | ✗ |
+| 2023-01-13 | $164.45 | Eaton Corporation plc, Q3 2022 results | 2.55 | -1.22 | 9.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +111.7% | +62.3pp | +92.8% | ✗ |
+| 2023-01-20 | $155.51 | Eaton Corporation plc, Q3 2022 results | 2.55 | -1.22 | 5.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +127.3% | +72.9pp | +105.0% | ✗ |
+| 2023-01-27 | $162.24 | Eaton Corporation plc, Q3 2022 results | 2.55 | -1.22 | 7.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +96.5% | +45.3pp | +97.9% | ✗ |
+| 2023-02-03 | $163.24 | Eaton Corporation plc, Q3 2022 results | 2.55 | -1.22 | 7.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +97.6% | +49.3pp | +97.4% | ✗ |
+| 2023-02-09 | $167.27 | Eaton Corporation plc, Q4 and full-year 2022 results | 3.20 | +0.21 | 3.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +91.5% | +40.5pp | +93.2% | ✗ |
+| 2023-02-17 | $175.24 | Eaton Corporation plc, Q4 and full-year 2022 results | 3.20 | +0.10 | 5.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +80.5% | +27.5pp | +84.8% | ✗ |
+| 2023-02-24 | $173.25 | Eaton Corporation plc, Q4 and full-year 2022 results | 3.20 | +0.14 | 4.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +71.5% | +17.3pp | +87.1% | ✗ |
+| 2023-03-03 | $177.55 | Eaton Corporation plc, Q4 and full-year 2022 results | 3.20 | +0.08 | 5.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +60.4% | +12.6pp | +82.6% | ✗ |
+| 2023-03-10 | $170.30 | Eaton Corporation plc, Q4 and full-year 2022 results | 3.20 | +0.18 | 3.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +67.3% | +18.5pp | +90.2% | ✗ |
+| 2023-03-17 | $160.15 | Eaton Corporation plc, Q4 and full-year 2022 results | 3.20 | +0.34 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +90.2% | +41.6pp | +102.2% | ✗ |
+| 2023-03-24 | $163.64 | Eaton Corporation plc, Q4 and full-year 2022 results | 3.20 | +0.29 | 3.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +89.6% | +41.0pp | +97.7% | ✗ |
+| 2023-03-31 | $171.34 | Eaton Corporation plc, Q4 and full-year 2022 results | 3.20 | +0.17 | 3.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +64.3% | +25.2pp | +88.6% | ✗ |
+| 2023-04-06 | $156.25 | Eaton Corporation plc, Q4 and full-year 2022 results | 3.20 | +0.43 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +62.5% | +35.6pp | +106.1% | ✗ |
+| 2023-04-14 | $161.82 | Eaton Corporation plc, Q4 and full-year 2022 results | 3.20 | +0.32 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +76.3% | +42.2pp | +98.3% | ✗ |
+| 2023-04-21 | $162.88 | Eaton Corporation plc, Q4 and full-year 2022 results | 3.20 | +0.31 | 2.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +63.8% | +35.8pp | +96.6% | ✗ |
+| 2023-04-28 | $167.12 | Eaton Corporation plc, Q4 and full-year 2022 results | 3.20 | +0.24 | 3.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +76.6% | +40.8pp | +91.2% | ✗ |
+| 2023-05-03 | $172.38 | Eaton Corporation plc, Q1 2023 results | 2.85 | -0.08 | 2.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +78.1% | +35.8pp | +85.2% | ✗ |
+| 2023-05-12 | $168.58 | Eaton Corporation plc, Q1 2023 results | 2.85 | -0.02 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +95.5% | +50.5pp | +89.0% | ✗ |
+| 2023-05-19 | $174.15 | Eaton Corporation plc, Q1 2023 results | 2.85 | -0.11 | 3.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +93.4% | +48.0pp | +82.9% | ✗ |
+| 2023-05-26 | $182.46 | Eaton Corporation plc, Q1 2023 results | 2.85 | -0.22 | 3.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +80.1% | +38.9pp | +74.4% | ✗ |
+| 2023-06-02 | $186.48 | Eaton Corporation plc, Q1 2023 results | 2.85 | -0.27 | 4.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +75.0% | +33.3pp | +70.6% | ✗ |
+| 2023-06-09 | $187.30 | Eaton Corporation plc, Q1 2023 results | 2.85 | -0.27 | 4.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +78.0% | +35.3pp | +69.9% | ✗ |
+| 2023-06-16 | $191.26 | Eaton Corporation plc, Q1 2023 results | 2.85 | -0.32 | 5.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +80.7% | +40.8pp | +66.5% | ✗ |
+| 2023-06-23 | $194.46 | Eaton Corporation plc, Q1 2023 results | 2.85 | -0.35 | 6.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +75.1% | +33.3pp | +63.8% | ✗ |
+| 2023-06-30 | $201.10 | Eaton Corporation plc, Q1 2023 results | 2.85 | -0.42 | 8.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +81.3% | +38.7pp | +58.7% | ✗ |
+| 2023-07-07 | $198.46 | Eaton Corporation plc, Q1 2023 results | 2.85 | -0.39 | 7.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +84.4% | +39.7pp | +61.2% | ✗ |
+| 2023-07-14 | $203.46 | Eaton Corporation plc, Q1 2023 results | 2.85 | -0.43 | 9.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +80.8% | +38.6pp | +57.5% | ✗ |
+| 2023-07-21 | $207.69 | Eaton Corporation plc, Q1 2023 results | 2.85 | -0.48 | 13.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +83.6% | +41.4pp | +54.9% | ✗ |
+| 2023-07-28 | $203.30 | Eaton Corporation plc, Q1 2023 results | 2.85 | -0.43 | 8.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +96.9% | +54.4pp | +59.0% | ✗ |
+| 2023-08-02 | $218.87 | Eaton Corporation plc, Q2 2023 results | 3.00 | -0.37 | 41.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +77.7% | +36.4pp | +48.4% | ✗ |
+| 2023-08-11 | $218.36 | Eaton Corporation plc, Q2 2023 results | 3.00 | -0.36 | 30.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +68.5% | +22.6pp | +49.6% | ✗ |
+| 2023-08-18 | $214.65 | Eaton Corporation plc, Q2 2023 results | 3.00 | -0.32 | 17.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +68.3% | +17.7pp | +52.7% | ✗ |
+| 2023-08-25 | $224.25 | Eaton Corporation plc, Q2 2023 results | 3.00 | -0.40 | 236.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.6% | +8.4pp | +46.6% | ✗ |
+| 2023-09-01 | $233.67 | Eaton Corporation plc, Q2 2023 results | 3.00 | -0.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.7% | +6.7pp | +41.1% | ✗ |
+| 2023-09-08 | $236.13 | Eaton Corporation plc, Q2 2023 results | 3.00 | -0.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.3% | +2.5pp | +40.1% | ✗ |
+| 2023-09-15 | $217.64 | Eaton Corporation plc, Q2 2023 results | 3.00 | -0.32 | 20.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +76.1% | +24.2pp | +52.6% | ✗ |
+| 2023-09-22 | $212.66 | Eaton Corporation plc, Q2 2023 results | 3.00 | -0.27 | 11.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +81.5% | +23.3pp | +56.6% | ✗ |
+| 2023-09-29 | $213.28 | Eaton Corporation plc, Q2 2023 results | 3.00 | -0.28 | 12.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +75.8% | +17.2pp | +56.5% | ✗ |
+| 2023-10-06 | $210.19 | Eaton Corporation plc, Q2 2023 results | 3.00 | -0.25 | 9.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +84.5% | +24.8pp | +59.3% | ✗ |
+| 2023-10-13 | $208.60 | Eaton Corporation plc, Q2 2023 results | 3.00 | -0.23 | 7.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +83.7% | +26.7pp | +60.9% | ✗ |
+| 2023-10-20 | $193.99 | Eaton Corporation plc, Q2 2023 results | 3.00 | -0.08 | 4.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +98.7% | +35.9pp | +73.3% | ✗ |
+| 2023-10-27 | $195.31 | Eaton Corporation plc, Q2 2023 results | 3.00 | -0.09 | 4.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +98.4% | +28.1pp | +72.4% | ✗ |
+| 2023-11-01 | $214.83 | Eaton Corporation plc, Q3 2023 results | 3.15 | -0.09 | 8.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +81.2% | +16.5pp | +57.1% | ✗ |
+| 2023-11-10 | $221.82 | Eaton Corporation plc, Q3 2023 results | 3.15 | -0.15 | 13.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +74.7% | +16.8pp | +52.4% | ✗ |
+| 2023-11-17 | $227.80 | Eaton Corporation plc, Q3 2023 results | 3.15 | -0.20 | 24.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.9% | +3.1pp | +48.4% | ✗ |
+| 2023-11-24 | $228.72 | Eaton Corporation plc, Q3 2023 results | 3.15 | -0.20 | 24.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.9% | -2.1pp | +47.5% | ✗ |
+| 2023-12-01 | $230.46 | Eaton Corporation plc, Q3 2023 results | 3.15 | -0.21 | 32.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.8% | -0.4pp | +46.1% | ✗ |
+| 2023-12-08 | $232.31 | Eaton Corporation plc, Q3 2023 results | 3.15 | -0.23 | 49.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.2% | -0.4pp | +44.7% | ✗ |
+| 2023-12-15 | $237.41 | Eaton Corporation plc, Q3 2023 results | 3.15 | -0.36 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.7% | -4.0pp | +41.4% | ✗ |
+| 2023-12-22 | $238.64 | Eaton Corporation plc, Q3 2023 results | 3.15 | -0.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.6% | -10.0pp | +40.5% | ✗ |
+| 2023-12-29 | $240.82 | Eaton Corporation plc, Q3 2023 results | 3.15 | -0.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.8% | -11.0pp | +39.1% | ✗ |
+| 2024-01-05 | $234.86 | Eaton Corporation plc, Q3 2023 results | 3.15 | -0.23 | 44.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.6% | -9.5pp | +42.6% | ✗ |
+| 2024-01-12 | $242.11 | Eaton Corporation plc, Q3 2023 results | 3.15 | -0.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.2% | -9.6pp | +38.2% | ✗ |
+| 2024-01-19 | $244.60 | Eaton Corporation plc, Q3 2023 results | 3.15 | -0.41 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.8% | -2.6pp | +36.7% | ✗ |
+| 2024-01-26 | $245.89 | Eaton Corporation plc, Q3 2023 results | 3.15 | -0.41 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.4% | -6.7pp | +35.8% | ✗ |
+| 2024-02-02 | $270.10 | Eaton Corporation plc, Q4 and full-year 2023 results | 2.85 | -0.72 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.0% | -7.6pp | +23.8% | ✗ |
+| 2024-02-09 | $277.96 | Eaton Corporation plc, Q4 and full-year 2023 results | 2.85 | -0.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.5% | -2.8pp | +20.7% | ✗ |
+| 2024-02-16 | $277.52 | Eaton Corporation plc, Q4 and full-year 2023 results | 2.85 | -0.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.1% | +3.8pp | +21.4% | ✗ |
+| 2024-02-23 | $284.93 | Eaton Corporation plc, Q4 and full-year 2023 results | 2.85 | -0.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.8% | -7.3pp | +18.6% | ✓ |
+| 2024-03-01 | $293.70 | Eaton Corporation plc, Q4 and full-year 2023 results | 2.85 | -0.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.7% | -5.9pp | +15.6% | ✓ |
+| 2024-03-08 | $297.49 | Eaton Corporation plc, Q4 and full-year 2023 results | 2.85 | -0.92 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.2% | -15.0pp | +14.7% | ✓ |
+| 2024-03-15 | $297.90 | Eaton Corporation plc, Q4 and full-year 2023 results | 2.85 | -0.93 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.0% | -10.4pp | +15.0% | ✓ |
+| 2024-03-22 | $316.58 | Eaton Corporation plc, Q4 and full-year 2023 results | 2.85 | -1.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.3% | -12.0pp | +8.6% | ✓ |
+| 2024-03-28 | $312.68 | Eaton Corporation plc, Q4 and full-year 2023 results | 2.85 | -1.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.9% | -7.1pp | +10.4% | ✓ |
+| 2024-04-05 | $330.51 | Eaton Corporation plc, Q4 and full-year 2023 results | 2.85 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.7% | -17.6pp | +5.0% | ✓ |
+| 2024-04-12 | $318.50 | Eaton Corporation plc, Q4 and full-year 2023 results | 2.85 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.1% | -6.8pp | +9.7% | ✓ |
+| 2024-04-19 | $303.02 | Eaton Corporation plc, Q4 and full-year 2023 results | 2.85 | -0.94 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.7% | -9.6pp | +16.0% | ✗ |
+| 2024-04-26 | $324.30 | Eaton Corporation plc, Q4 and full-year 2023 results | 2.85 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.2% | -10.1pp | +9.3% | ✗ |
+| 2024-05-01 | $312.03 | Eaton Corporation plc, Q1 2024 results | 2.50 | -1.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.0% | -8.0pp | +14.3% | ✗ |
+| 2024-05-10 | $330.57 | Eaton Corporation plc, Q1 2024 results | 2.50 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.0% | -20.5pp | +8.6% | ✓ |
+| 2024-05-17 | $330.24 | Eaton Corporation plc, Q1 2024 results | 2.50 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.4% | -18.9pp | +9.2% | ✓ |
+| 2024-05-24 | $340.89 | Eaton Corporation plc, Q1 2024 results | 2.50 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.2% | -26.4pp | +6.1% | ✓ |
+| 2024-05-31 | $332.85 | Eaton Corporation plc, Q1 2024 results | 2.50 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.8% | -23.4pp | +9.1% | ✓ |
+| 2024-06-07 | $314.83 | Eaton Corporation plc, Q1 2024 results | 2.50 | -1.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.4% | -12.5pp | +15.9% | ✓ |
+| 2024-06-14 | $319.02 | Eaton Corporation plc, Q1 2024 results | 2.50 | -1.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.3% | -14.1pp | +14.8% | ✓ |
+| 2024-06-21 | $320.06 | Eaton Corporation plc, Q1 2024 results | 2.50 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.4% | -5.5pp | +14.8% | ✗ |
+| 2024-06-28 | $313.55 | Eaton Corporation plc, Q1 2024 results | 2.50 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.1% | -5.6pp | +17.6% | ✓ |
+| 2024-07-05 | $317.37 | Eaton Corporation plc, Q1 2024 results | 2.50 | -1.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.2% | -8.8pp | +16.5% | ✓ |
+| 2024-07-12 | $330.48 | Eaton Corporation plc, Q1 2024 results | 2.50 | -1.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.7% | -11.7pp | +12.1% | ✓ |
+| 2024-07-19 | $311.89 | Eaton Corporation plc, Q1 2024 results | 2.50 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.9% | -7.2pp | +19.0% | ✓ |
+| 2024-07-26 | $297.79 | Eaton Corporation plc, Q1 2024 results | 2.50 | -1.05 | 19.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.5% | +0.0pp | +24.8% | ✗ |
+| 2024-08-02 | $280.26 | Eaton Corporation plc, Q2 2024 results | 2.70 | -0.48 | 3.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.1% | +8.1pp | +32.7% | ✗ |
+| 2024-08-09 | $291.64 | Eaton Corporation plc, Q2 2024 results | 2.70 | -0.67 | 5.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.7% | +8.9pp | +28.0% | ✗ |
+| 2024-08-16 | $296.68 | Eaton Corporation plc, Q2 2024 results | 2.70 | -0.71 | 5.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.0% | +12.3pp | +26.5% | ✗ |
+| 2024-08-23 | $300.00 | Eaton Corporation plc, Q2 2024 results | 2.70 | -0.73 | 6.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.5% | +3.7pp | +25.7% | ✗ |
+| 2024-08-30 | $306.93 | Eaton Corporation plc, Q2 2024 results | 2.70 | -0.78 | 7.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.0% | -5.1pp | +23.2% | ✗ |
+| 2024-09-06 | $284.97 | Eaton Corporation plc, Q2 2024 results | 2.70 | -0.60 | 4.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.1% | +1.9pp | +33.0% | ✗ |
+| 2024-09-13 | $305.80 | Eaton Corporation plc, Q2 2024 results | 2.70 | -0.76 | 7.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.8% | +3.2pp | +24.3% | ✗ |
+| 2024-09-20 | $330.60 | Eaton Corporation plc, Q2 2024 results | 2.70 | -0.94 | 28.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.0% | -5.6pp | +15.2% | ✓ |
+| 2024-09-27 | $328.45 | Eaton Corporation plc, Q2 2024 results | 2.70 | -0.92 | 21.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.5% | -1.1pp | +16.4% | ✗ |
+| 2024-10-04 | $333.05 | Eaton Corporation plc, Q2 2024 results | 2.70 | -0.95 | 34.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.5% | -3.4pp | +15.1% | ✗ |
+| 2024-10-11 | $341.39 | Eaton Corporation plc, Q2 2024 results | 2.70 | -1.02 | 462.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.3% | -8.6pp | +12.6% | ✓ |
+| 2024-10-18 | $348.18 | Eaton Corporation plc, Q2 2024 results | 2.70 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.8% | -18.3pp | +10.7% | ✓ |
+| 2024-10-25 | $344.49 | Eaton Corporation plc, Q2 2024 results | 2.70 | -1.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.7% | -25.1pp | +11.9% | ✓ |
+| 2024-11-01 | $335.00 | Eaton Corporation plc, Q3 2024 results | 2.35 | -1.32 | 68.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.9% | -22.0pp | +15.1% | ✓ |
+| 2024-11-08 | $366.67 | Eaton Corporation plc, Q3 2024 results | 2.35 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.8% | -30.2pp | +5.0% | ✓ |
+| 2024-11-15 | $358.99 | Eaton Corporation plc, Q3 2024 results | 2.35 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.7% | -30.6pp | +7.2% | ✓ |
+| 2024-11-22 | $377.41 | Eaton Corporation plc, Q3 2024 results | 2.35 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.2% | -33.6pp | +1.9% | ✓ |
+| 2024-11-29 | $375.42 | Eaton Corporation plc, Q3 2024 results | 2.35 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.9% | -34.2pp | +2.4% | ✓ |
+| 2024-12-06 | $371.22 | Eaton Corporation plc, Q3 2024 results | 2.35 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.4% | -27.6pp | +3.6% | ✓ |
+| 2024-12-13 | $356.01 | Eaton Corporation plc, Q3 2024 results | 2.35 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.6% | -26.8pp | +8.0% | ✓ |
+| 2024-12-20 | $338.12 | Eaton Corporation plc, Q3 2024 results | 2.35 | -1.32 | 56.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.7% | -23.9pp | +13.7% | ✓ |
+| 2024-12-27 | $334.63 | Eaton Corporation plc, Q3 2024 results | 2.35 | -1.29 | 32.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +15.0% | - |
+| 2025-01-03 | $342.58 | Eaton Corporation plc, Q3 2024 results | 2.35 | -1.35 | 672.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +12.6% | - |
+| 2025-01-10 | $341.45 | Eaton Corporation plc, Q3 2024 results | 2.35 | -1.32 | 110.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +13.3% | - |
+| 2025-01-17 | $346.28 | Eaton Corporation plc, Q3 2024 results | 2.35 | -1.36 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +12.1% | - |
+| 2025-01-24 | $368.98 | Eaton Corporation plc, Q3 2024 results | 2.35 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +5.4% | - |
+| 2025-01-31 | $326.44 | Eaton Corporation plc, Q4 and full-year 2024 results | 2.35 | -0.94 | 7.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.5% | - |
+| 2025-02-07 | $313.05 | Eaton Corporation plc, Q4 and full-year 2024 results | 2.35 | -0.86 | 5.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +24.8% | - |
+| 2025-02-14 | $309.17 | Eaton Corporation plc, Q4 and full-year 2024 results | 2.35 | -0.83 | 4.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +26.4% | - |
+| 2025-02-21 | $297.37 | Eaton Corporation plc, Q4 and full-year 2024 results | 2.35 | -0.73 | 3.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +31.4% | - |
+| 2025-02-28 | $293.32 | Eaton Corporation plc, Q4 and full-year 2024 results | 2.35 | -0.69 | 3.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +33.4% | - |
+| 2025-03-07 | $284.98 | Eaton Corporation plc, Q4 and full-year 2024 results | 2.35 | -0.61 | 2.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +37.6% | - |
+| 2025-03-14 | $293.61 | Eaton Corporation plc, Q4 and full-year 2024 results | 2.35 | -0.69 | 3.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +33.9% | - |
+| 2025-03-21 | $295.44 | Eaton Corporation plc, Q4 and full-year 2024 results | 2.35 | -0.72 | 3.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +33.3% | - |
+| 2025-03-28 | $274.17 | Eaton Corporation plc, Q4 and full-year 2024 results | 2.35 | -0.47 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +44.0% | - |
+| 2025-04-04 | $246.52 | Eaton Corporation plc, Q4 and full-year 2024 results | 2.35 | -0.11 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +60.5% | - |
+| 2025-04-11 | $277.53 | Eaton Corporation plc, Q4 and full-year 2024 results | 2.35 | -0.51 | 2.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +42.6% | - |
+| 2025-04-17 | $268.32 | Eaton Corporation plc, Q4 and full-year 2024 results | 2.35 | -0.37 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +47.5% | - |
+| 2025-04-25 | $288.82 | Eaton Corporation plc, Q4 and full-year 2024 results | 2.35 | -0.64 | 3.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +36.8% | - |
+| 2025-05-02 | $299.71 | Eaton Corporation plc, Q1 2025 results | 2.50 | -0.67 | 5.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +31.6% | - |
+| 2025-05-09 | $309.87 | Eaton Corporation plc, Q1 2025 results | 2.50 | -0.74 | 6.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +27.1% | - |
+| 2025-05-16 | $329.07 | Eaton Corporation plc, Q1 2025 results | 2.50 | -0.85 | 15.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.6% | - |
+| 2025-05-23 | $321.06 | Eaton Corporation plc, Q1 2025 results | 2.50 | -0.81 | 10.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +22.7% | - |
+| 2025-05-30 | $320.20 | Eaton Corporation plc, Q1 2025 results | 2.50 | -0.80 | 9.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +22.9% | - |
+| 2025-06-06 | $331.45 | Eaton Corporation plc, Q1 2025 results | 2.50 | -0.86 | 16.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +18.6% | - |
+| 2025-06-13 | $323.66 | Eaton Corporation plc, Q1 2025 results | 2.50 | -0.81 | 10.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +21.4% | - |
+| 2025-06-20 | $331.23 | Eaton Corporation plc, Q1 2025 results | 2.50 | -0.86 | 14.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +18.5% | - |
+| 2025-06-27 | $353.23 | Eaton Corporation plc, Q1 2025 results | 2.50 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.9% | - |
+| 2025-07-03 | $362.22 | Eaton Corporation plc, Q1 2025 results | 2.50 | -1.14 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +7.9% | - |
+| 2025-07-11 | $360.62 | Eaton Corporation plc, Q1 2025 results | 2.50 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.2% | - |
+| 2025-07-18 | $378.62 | Eaton Corporation plc, Q1 2025 results | 2.50 | -1.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +2.9% | - |
+| 2025-07-25 | $392.17 | Eaton Corporation plc, Q1 2025 results | 2.50 | -1.31 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -0.8% | - |
+| 2025-08-01 | $381.29 | Eaton Corporation plc, Q1 2025 results | 2.50 | -1.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +2.0% | - |
+| 2025-08-06 | $358.16 | Eaton Corporation plc, Q2 2025 results | 2.50 | -1.03 | 37.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +7.9% | - |
+| 2025-08-15 | $351.03 | Eaton Corporation plc, Q2 2025 results | 2.50 | -0.98 | 17.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.9% | - |
+| 2025-08-22 | $347.61 | Eaton Corporation plc, Q2 2025 results | 2.50 | -0.95 | 13.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +9.2% | - |
+| 2025-08-29 | $349.14 | Eaton Corporation plc, Q2 2025 results | 2.50 | -0.96 | 15.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.1% | - |
+| 2025-09-05 | $349.03 | Eaton Corporation plc, Q2 2025 results | 2.50 | -0.95 | 13.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +7.8% | - |
+| 2025-09-12 | $365.90 | Eaton Corporation plc, Q2 2025 results | 2.50 | -1.04 | 58.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +2.2% | - |
+| 2025-09-19 | $374.50 | Eaton Corporation plc, Q2 2025 results | 2.50 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -0.8% | - |
+| 2025-09-26 | $365.58 | Eaton Corporation plc, Q2 2025 results | 2.50 | -1.04 | 46.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +0.1% | - |
+| 2025-10-03 | $373.46 | Eaton Corporation plc, Q2 2025 results | 2.50 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -3.6% | - |
+| 2025-10-10 | $369.08 | Eaton Corporation plc, Q2 2025 results | 2.50 | -1.05 | 61.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -4.3% | - |
+| 2025-10-17 | $373.30 | Eaton Corporation plc, Q2 2025 results | 2.50 | -1.07 | 437.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -7.0% | - |
+| 2025-10-24 | $376.29 | Eaton Corporation plc, Q2 2025 results | 2.50 | -1.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -8.8% | - |
+| 2025-10-31 | $381.56 | Eaton Corporation plc, Q2 2025 results | 2.50 | -1.11 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -11.5% | - |
+| 2025-11-05 | $385.44 | Eaton Corporation plc, Q3 2025 results | 2.50 | -1.09 | 89.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -13.1% | - |
+| 2025-11-14 | $352.39 | Eaton Corporation plc, Q3 2025 results | 2.50 | -0.87 | 7.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -6.2% | - |
+| 2025-11-21 | $331.71 | Eaton Corporation plc, Q3 2025 results | 2.50 | -0.64 | 4.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -0.3% | - |
+| 2025-11-28 | $345.89 | Eaton Corporation plc, Q3 2025 results | 2.50 | -0.83 | 6.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -4.0% | - |
+| 2025-12-05 | $337.66 | Eaton Corporation plc, Q3 2025 results | 2.50 | -0.77 | 4.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -3.4% | - |
+| 2025-12-12 | $331.98 | Eaton Corporation plc, Q3 2025 results | 2.50 | -0.62 | 4.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -1.8% | - |
+| 2025-12-19 | $317.80 | Eaton Corporation plc, Q3 2025 results | 2.50 | -0.51 | 3.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +5.1% | - |
+| 2025-12-26 | $322.17 | Eaton Corporation plc, Q3 2025 results | 2.50 | -0.55 | 3.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $327.31 | Eaton Corporation plc, Q3 2025 results | 2.50 | -0.59 | 3.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $324.51 | Eaton Corporation plc, Q3 2025 results | 2.50 | -0.56 | 3.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $343.75 | Eaton Corporation plc, Q3 2025 results | 2.50 | -0.69 | 5.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $331.22 | Eaton Corporation plc, Q3 2025 results | 2.50 | -0.60 | 4.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $351.42 | Eaton Corporation plc, Q3 2025 results | 2.50 | -0.74 | 6.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-04 | $365.00 | Eaton Corporation plc, Q4 and full-year 2025 results | 2.50 | -0.72 | 4.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $389.25 | Eaton Corporation plc, Q4 and full-year 2025 results | 2.50 | -0.85 | 8.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $373.38 | Eaton Corporation plc, Q4 and full-year 2025 results | 2.50 | -0.77 | 5.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $375.92 | Eaton Corporation plc, Q4 and full-year 2025 results | 2.50 | -0.78 | 6.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $347.75 | Eaton Corporation plc, Q4 and full-year 2025 results | 2.50 | -0.59 | 3.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $355.40 | Eaton Corporation plc, Q4 and full-year 2025 results | 2.50 | -0.64 | 4.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $356.80 | Eaton Corporation plc, Q4 and full-year 2025 results | 2.50 | -0.65 | 4.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $357.36 | Eaton Corporation plc, Q4 and full-year 2025 results | 2.50 | -0.65 | 4.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $361.10 | Eaton Corporation plc, Q4 and full-year 2025 results | 2.50 | -0.67 | 4.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $403.00 | Eaton Corporation plc, Q4 and full-year 2025 results | 2.50 | -0.91 | 13.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $406.21 | Eaton Corporation plc, Q4 and full-year 2025 results | 2.50 | -0.93 | 15.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $423.92 | Eaton Corporation plc, Q4 and full-year 2025 results | 2.50 | -1.02 | 85.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-01 | $425.55 | Eaton Corporation plc, Q4 and full-year 2025 results | 2.50 | -1.12 | 78.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-06 | $421.39 | Eaton Corporation plc, Q1 2026 results | 2.50 | -1.14 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $399.44 | Eaton Corporation plc, Q1 2026 results | 2.50 | -0.91 | 28.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $391.35 | Eaton Corporation plc, Q1 2026 results | 2.50 | -0.87 | 16.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $400.60 | Eaton Corporation plc, Q1 2026 results | 2.50 | -1.02 | 31.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $395.94 | Eaton Corporation plc, Q1 2026 results | 2.50 | -0.88 | 20.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $391.39 | Eaton Corporation plc, Q1 2026 results | 2.50 | -0.86 | 15.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $421.77 | Eaton Corporation plc, Q1 2026 results | 2.50 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $402.68 | Eaton Corporation plc, Q1 2026 results | 2.50 | -1.01 | 29.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $398.52 | Eaton Corporation plc, Q1 2026 results | 2.50 | -0.88 | 20.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $407.28 | Eaton Corporation plc, Q1 2026 results | 2.50 | -1.03 | 43.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $399.99 | Eaton Corporation plc, Q1 2026 results | 2.50 | -0.98 | 20.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $404.07 | Eaton Corporation plc, Q1 2026 results | 2.50 | -1.00 | 27.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $415.20 | Eaton Corporation plc, Q2 2026 results | 2.70 | -0.92 | 25.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $448.68 | Eaton Corporation plc, Q2 2026 results | 2.70 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $451.51 | Eaton Corporation plc, Q2 2026 results | 2.70 | -1.20 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $419.20 | Eaton Corporation plc, Q2 2026 results | 2.70 | -0.94 | 32.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $402.78 | Eaton Corporation plc, Q2 2026 results | 2.70 | -0.82 | 11.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $410.85 | Eaton Corporation plc, Q2 2026 results | 2.70 | -0.87 | 16.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $425.37 | Eaton Corporation plc, Q2 2026 results | 2.70 | -0.96 | 46.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $424.77 | Eaton Corporation plc, Q2 2026 results | 2.70 | -0.95 | 43.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $439.98 | Eaton Corporation plc, Q2 2026 results | 2.70 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $436.11 | Eaton Corporation plc, Q2 2026 results | 2.70 | -1.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $429.65 | Eaton Corporation plc, Q2 2026 results | 2.70 | -0.97 | 56.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $391.25 | Eaton Corporation plc, Q2 2026 results | 2.70 | -0.71 | 7.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $366.11 | Eaton Corporation plc, Q2 2026 results | 2.70 | -0.45 | 4.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $369.97 | Eaton Corporation plc, Q2 2026 results | 2.70 | -0.47 | 4.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-04 | $353.08 | Eaton Corporation plc, Q3 2026 results | 2.85 | -0.22 | 3.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $352.97 | Eaton Corporation plc, Q3 2026 results | 2.85 | -0.21 | 3.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $311.33 | Eaton Corporation plc, Q3 2026 results | 2.85 | +0.27 | 1.98x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-27 | $325.92 | Eaton Corporation plc, Q3 2026 results | 2.85 | +0.08 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-04 | $342.78 | Eaton Corporation plc, Q3 2026 results | 2.85 | -0.13 | 3.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-11 | $320.37 | Eaton Corporation plc, Q3 2026 results | 2.85 | +0.16 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-18 | $335.34 | Eaton Corporation plc, Q3 2026 results | 2.85 | -0.04 | 2.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
