@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "'Sempra Energy is a Fortune 500 energy services holding company whose business units develop energy infrastructure, operate utilities and provide related products and services to their customers.' 'Sempra Energy's cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2010 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2012 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
+  "why": "'Sempra Energy is a Fortune 500 energy services holding company whose business units develop energy infrastructure, operate utilities and provide related products and services to their customers.' 'Sempra Energy's cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2010 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2010 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "'Sempra Energy is a Fortune 500 energy services holding company whose business units develop energy infrastructure, operate utilities and provide related products and services to their customers.' 'Sempra Energy's cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2010 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2012 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 14.05x; +60% to EPP floor; model-vs-market gap -0.98; conservative 2yr -7%.",
+  "quality_note": "'Sempra Energy is a Fortune 500 energy services holding company whose business units develop energy infrastructure, operate utilities and provide related products and services to their customers.' 'Sempra Energy's cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2010 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2010 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 14.05x; +60% to EPP floor; model-vs-market gap -0.98; conservative 2yr -7%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -242,5 +242,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-16"
+ "generated": "2026-12-23"
 }

@@ -413,7 +413,7 @@ def vintage(fy, sid, eps_op, op_sources, published=None):
          "groups_basis": (f"FY{fy % 100:02d} operating revenues: the Electric Utility segment (MD&A) and the rest of the consolidated "
                           "total"),
          "margin_signal_name": "Operating margin change",
-         "why": (f"'{why_div}' '{WHY_WX}' (the FY{fy} 10-K's own words; no DTE 10-K of FY2006-FY2008 uses the word cyclical, so "
+         "why": (f"'{why_div}' '{WHY_WX}' (the FY{fy} 10-K's own words; no DTE 10-K of FY2006{'' if fy == 2006 else f'-FY{fy}'} uses the word cyclical, so "
                  "DURABLE, the MU rule)"),
          "rows": [rocf, rcu, rcn, rrp, rdvp, rcash] + s["rows"] + m["rows"] + SEL[fy][3]}
     return v

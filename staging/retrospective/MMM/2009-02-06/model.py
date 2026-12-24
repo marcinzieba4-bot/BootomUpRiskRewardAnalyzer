@@ -169,7 +169,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'3M is a diversified global manufacturer, technology innovator and marketer of a wide variety of products.' The first risk factor: 'Results are impacted by the effects of, and changes in, worldwide economic conditions.' No 3M 10-K of FY2006-FY2008 calls the business cyclical",
+    "why": "'3M is a diversified global manufacturer, technology innovator and marketer of a wide variety of products.' The first risk factor: 'Results are impacted by the effects of, and changes in, worldwide economic conditions.' No 3M 10-K of FY2006-FY2007 calls the business cyclical",
     "theme_watch": [],
     "evidence": [],
 }

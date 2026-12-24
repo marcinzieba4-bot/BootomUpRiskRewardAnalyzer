@@ -811,7 +811,7 @@ def vintage(fy):
         "cash_return_text": "no dividend and no share repurchase program in the range",
         "groups": [[n, round(v_ / 1000, 3), pct(v_, v0)] for n, v_, v0 in sorted(grp, key=lambda x: -x[1])],
         "groups_basis": f"FY{fy % 100:02d} net sales by division (FY{fy} 10-K, MD&A)",
-        "why": f"'{quote(p, why_m.group(0))}' (FY{fy} 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2008 calls the business cyclical",
+        "why": f"'{quote(p, why_m.group(0))}' (FY{fy} 10-K, Item 1); no Boston Scientific 10-K of FY2006{'' if fy == 2006 else f'-FY{fy}'} calls the business cyclical",
     }
     return v
 

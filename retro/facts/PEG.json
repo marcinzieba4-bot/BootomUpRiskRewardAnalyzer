@@ -1413,7 +1413,7 @@
    "margin_signal_name": "EPS growth (operating)",
    "kind": "DURABLE",
    "kind_text": "An energy holding company (a rate-regulated New Jersey utility beside merchant nuclear and fossil generation)",
-   "why": "'PSEG is an energy company with a diversified business mix.' 'As the competitive portion of PSEG’s business has grown, the resulting financial risks and rewards have become greater, causing financial requirements to change and increasing the volatility of earnings and cash flows.' (the FY2006 10-K's own words; no PSEG 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+   "why": "'PSEG is an energy company with a diversified business mix.' 'As the competitive portion of PSEG’s business has grown, the resulting financial risks and rewards have become greater, causing financial requirements to change and increasing the volatility of earnings and cash flows.' (the FY2006 10-K's own words; no PSEG 10-K of FY2006 uses the word cyclical, so DURABLE, the MU rule)",
    "rows": [
     "Operating Revenues(A) | 12,164 | 12,164 | 10,610 | 10,839 | 8,037",
     "Operating Revenues(A) | 7,569 | 7,514 | 6,810 | 6,598 | 5,829",
@@ -1615,7 +1615,7 @@
    "margin_signal_name": "EPS growth (operating)",
    "kind": "DURABLE",
    "kind_text": "An energy holding company (a rate-regulated New Jersey utility beside merchant nuclear and fossil generation)",
-   "why": "'PSEG is an energy company with a diversified business mix.' 'As the competitive portion of PSEG’s business has grown, the resulting financial risks and rewards have become greater, causing financial requirements to change and increasing the volatility of earnings and cash flows.' (the FY2007 10-K's own words; no PSEG 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+   "why": "'PSEG is an energy company with a diversified business mix.' 'As the competitive portion of PSEG’s business has grown, the resulting financial risks and rewards have become greater, causing financial requirements to change and increasing the volatility of earnings and cash flows.' (the FY2007 10-K's own words; no PSEG 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule)",
    "rows": [
     "Operating Revenues | 12,853 | 11,762 | 11,849 | 10,362 | 10,626",
     "Operating Revenues | 8,493 | 7,569 | 7,514 | 6,810 | 6,598",

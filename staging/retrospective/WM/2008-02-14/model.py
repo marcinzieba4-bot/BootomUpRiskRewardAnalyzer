@@ -89,7 +89,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'We are the leading provider of integrated waste services in North America.' 'our services are of an essential nature, a weak economy generally results in decreases in volumes of waste generated, which decreases our revenues.' (the FY2006 10-K's own words; no WM 10-K of FY2006-FY2008 calls the business cyclical, so DURABLE, the MU rule)",
+    "why": "'We are the leading provider of integrated waste services in North America.' 'our services are of an essential nature, a weak economy generally results in decreases in volumes of waste generated, which decreases our revenues.' (the FY2006 10-K's own words; no WM 10-K of FY2006 calls the business cyclical, so DURABLE, the MU rule)",
     "theme_watch": [],
     "evidence": [],
 }

@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The sale of electric power is generally a seasonal business.' (the FY2011 10-K's own words; no AEP 10-K of FY2006-FY2011 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry covers an electric utility on this date: OFFSHORE (live from 2004-11-05) is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (live from 2012-10-30) is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; no AEP 10-K of FY2009-FY2012 contains the word cloud or offshore, so the watch list is empty",
+  "why": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The sale of electric power is generally a seasonal business.' (the FY2011 10-K's own words; no AEP 10-K of FY2006-FY2011 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry covers an electric utility on this date: OFFSHORE (live from 2004-11-05) is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (live from 2012-10-30) is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; no AEP 10-K of FY2009-FY2011 contains the word cloud or offshore, so the watch list is empty",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The sale of electric power is generally a seasonal business.' (the FY2011 10-K's own words; no AEP 10-K of FY2006-FY2011 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry covers an electric utility on this date: OFFSHORE (live from 2004-11-05) is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (live from 2012-10-30) is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; no AEP 10-K of FY2009-FY2012 contains the word cloud or offshore, so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 7.06x; +33% to EPP floor; model-vs-market gap -2.00; conservative 2yr -0%.",
+  "quality_note": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The sale of electric power is generally a seasonal business.' (the FY2011 10-K's own words; no AEP 10-K of FY2006-FY2011 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry covers an electric utility on this date: OFFSHORE (live from 2004-11-05) is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (live from 2012-10-30) is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; no AEP 10-K of FY2009-FY2011 contains the word cloud or offshore, so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 7.06x; +33% to EPP floor; model-vs-market gap -2.00; conservative 2yr -0%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -314,5 +314,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-16"
+ "generated": "2026-12-23"
 }

@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "'We are an energy company with a diversified business mix.' 'As a holding company, our profitability depends on our subsidiaries’ operating results.' (the FY2011 10-K's own words; no PSEG 10-K of FY2006-FY2011 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2012 10-K's own words: OFFSHORE (live from 2004-11-05, scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope; the FY2011 10-K never uses the word offshore; CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope; the FY2011 10-K never uses the word cloud; no live theme's scope names an energy holding company, so the watch list is empty",
+  "why": "'We are an energy company with a diversified business mix.' 'As a holding company, our profitability depends on our subsidiaries’ operating results.' (the FY2011 10-K's own words; no PSEG 10-K of FY2006-FY2011 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2011 10-K's own words: OFFSHORE (live from 2004-11-05, scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope; the FY2011 10-K never uses the word offshore; CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope; the FY2011 10-K never uses the word cloud; no live theme's scope names an energy holding company, so the watch list is empty",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "'We are an energy company with a diversified business mix.' 'As a holding company, our profitability depends on our subsidiaries’ operating results.' (the FY2011 10-K's own words; no PSEG 10-K of FY2006-FY2011 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2012 10-K's own words: OFFSHORE (live from 2004-11-05, scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope; the FY2011 10-K never uses the word offshore; CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope; the FY2011 10-K never uses the word cloud; no live theme's scope names an energy holding company, so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.49x; +16% to EPP floor; model-vs-market gap -1.38; conservative 2yr +3%.",
+  "quality_note": "'We are an energy company with a diversified business mix.' 'As a holding company, our profitability depends on our subsidiaries’ operating results.' (the FY2011 10-K's own words; no PSEG 10-K of FY2006-FY2011 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2011 10-K's own words: OFFSHORE (live from 2004-11-05, scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'): out of scope; the FY2011 10-K never uses the word offshore; CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): out of scope; the FY2011 10-K never uses the word cloud; no live theme's scope names an energy holding company, so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.49x; +16% to EPP floor; model-vs-market gap -1.38; conservative 2yr +3%.",
   "theme": null
  },
  "legacy_signal_short": "WATCHLIST",
@@ -322,5 +322,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-16"
+ "generated": "2026-12-23"
 }

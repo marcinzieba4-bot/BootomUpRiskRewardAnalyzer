@@ -1336,7 +1336,7 @@
    "margin_signal_name": "EPS growth (ongoing)",
    "kind": "DURABLE",
    "kind_text": "An electric utility holding company (rate-regulated utilities with wholesale sales)",
-   "why": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The sale of electric power is generally a seasonal business.' (the FY2006 10-K's own words; no AEP 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+   "why": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The sale of electric power is generally a seasonal business.' (the FY2006 10-K's own words; no AEP 10-K of FY2006 uses the word cyclical, so DURABLE, the MU rule)",
    "rows": [
     "Total Revenues | 12,622 | 12,111 | 14,245 | 14,833 | 13,641",
     "Operating Income | 1,966 | 1,927 | 1,983 | 1,743 | 1,930",
@@ -1476,7 +1476,7 @@
    "margin_signal_name": "EPS growth (ongoing)",
    "kind": "DURABLE",
    "kind_text": "An electric utility holding company (rate-regulated utilities with wholesale sales)",
-   "why": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The sale of electric power is generally a seasonal business.' (the FY2007 10-K's own words; no AEP 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+   "why": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The sale of electric power is generally a seasonal business.' (the FY2007 10-K's own words; no AEP 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule)",
    "rows": [
     "Total Revenues | 13,380 | 12,622 | 12,111 | 14,245 | 14,833",
     "Operating Income | 2,319 | 1,966 | 1,927 | 1,983 | 1,743",

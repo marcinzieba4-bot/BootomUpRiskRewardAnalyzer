@@ -14,7 +14,7 @@
    {
     "theme": "ENERGY_TRANSITION",
     "status": "live, company-acknowledged; no market read",
-    "reason": "Live: Southern Company's own FY2015 10-K says 'Alabama Power owns coal reserves near its Plant Gorgas and uses the output of coal from the reserves in its generating plants. Mississippi Power owns a lignite mine and equipment and has acquired and will continue to acquire mineral reserves located around the Kemper IGCC site in Kemper County.' and, of the EPA's CO2 rules for fossil fuel-fired units, 'The proposed guidelines and standards could result in operational restrictions and material compliance costs, including capital expenditures, which could affect future unit retirement and replacement decisions.' The stock trades at 16.6x FY16E — a premium. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Southern Company's coal reserves and the units they supply specifically."
+    "reason": "Live: Southern Company's own FY2014 10-K says 'Alabama Power owns coal reserves near its Plant Gorgas and uses the output of coal from the reserves in its generating plants. Mississippi Power owns a lignite mine and equipment and has acquired and will continue to acquire mineral reserves located around the Kemper IGCC site in Kemper County.' and, of the EPA's CO2 rules for fossil fuel-fired units, 'The proposed guidelines and standards could result in operational restrictions and material compliance costs, including capital expenditures, which could affect future unit retirement and replacement decisions.' The stock trades at 16.6x FY16E — a premium. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Southern Company's coal reserves and the units they supply specifically."
    }
   ],
   "evidence": []
@@ -304,5 +304,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-11-15"
+ "generated": "2026-12-23"
 }

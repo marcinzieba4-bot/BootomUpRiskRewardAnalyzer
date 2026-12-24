@@ -129,7 +129,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'Sempra Energy is a Fortune 500 energy services holding company.' 'The Sempra Utilities are subject to extensive regulation by state, federal and local legislation and regulatory authorities, which may adversely affect the operations, performance and growth of their businesses.' (the FY2007 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
+    "why": "'Sempra Energy is a Fortune 500 energy services holding company.' 'The Sempra Utilities are subject to extensive regulation by state, federal and local legislation and regulatory authorities, which may adversely affect the operations, performance and growth of their businesses.' (the FY2007 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
     "theme_watch": [],
     "evidence": [],
 }

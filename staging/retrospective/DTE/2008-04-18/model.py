@@ -120,7 +120,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'DTE Energy is a diversified energy company with 2007 operating revenues in excess of $8 billion and approximately $24 billion in assets.' 'Earnings from our utility operations are seasonal and very sensitive to weather.' (the FY2007 10-K's own words; no DTE 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for an electric and gas utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+    "why": "'DTE Energy is a diversified energy company with 2007 operating revenues in excess of $8 billion and approximately $24 billion in assets.' 'Earnings from our utility operations are seasonal and very sensitive to weather.' (the FY2007 10-K's own words; no DTE 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for an electric and gas utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
     "theme_watch": [],
     "evidence": [],
 }

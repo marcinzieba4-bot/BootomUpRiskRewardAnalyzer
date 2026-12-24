@@ -129,7 +129,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'Sempra Energy is a Fortune 500 energy services holding company whose business units develop energy infrastructure, operate utilities and provide related products and services to their customers.' 'Sempra Energy's cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2010 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2012 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
+    "why": "'Sempra Energy is a Fortune 500 energy services holding company whose business units develop energy infrastructure, operate utilities and provide related products and services to their customers.' 'Sempra Energy's cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2010 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2010 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
     "theme_watch": [],
     "evidence": [],
 }
