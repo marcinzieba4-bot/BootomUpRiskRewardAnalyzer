@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  UTX  ·  United Technologies Corporation  ·  $108.52  ·  RETROSPECTIVE as of 2016-12-16
+  Signal: ✕ AVOID   Ratio B: 2.22x   Adj gap: -1.10  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2016-12-16; latest print Q3 2016 (Oct 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenues, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2016E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Otis                      $    12.1  $  12.1  $  12.5      +0.0      +0.4
+    -7.7% revenues in FY15
+  UTC Climate, Controls &   $    16.9  $  16.9  $  17.5      +0.0      +0.6
+    -0.7% revenues in FY15
+  Pratt & Whitney           $    14.2  $  14.2  $  14.7      +0.0      +0.5
+    -2.9% revenues in FY15
+  UTC Aerospace Systems     $    14.3  $  14.3  $  14.8      +0.0      +0.5
+    -0.9% revenues in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    57.5  $  57.5  $  59.5      +0.0      +2.0
+  FY2016E = FY15 $56.10B × (1 + 2.5%: FY16 revenue guide midpoint (Q3 2016 release)); split pro rata to FY15 segment sales (FY2015 10-K)
+  Q3 2016 (Oct 25): revenues $14.35B +4.1%; UTC Climate, Controls & Security +3.2%, Pratt & Whitney +8.3%;
+  segment margin 15.95% (-121.0bp); pre-tax margin 14.11% (-125.0bp); EPS $1.74 vs $1.61
+  Activity: net sales $14,354M vs $13,788M a year earlier ('Sales of $14.4 billion were up 4 percent, driven by 5 points of organic growth partially offset by 1 point of adverse foreign exchange'); continuing operations, the year-ago quarter as the release shows it; Otis -0.8%, UTC Aerospace Systems +5.5%; segment operating profit $2,325M vs $2,404M, income from continuing operations before income taxes $2,026M vs $2,118M; 'Otis new equipment orders in the quarter increased 2 percent over the prior year at constant currency and grew 8 percent excluding China'; cash and cash equivalents $7,107M at September 30, 2016; EPS diluted, continuing operations, $1.74 vs $1.61 as reported ('Adjusted EPS of $1.76 was up 5 percent versus the prior year')
+  FY16 guide (Q4 2015 release, FY2015 10-K, Q1 2016 release, 8-K of May 17, 2016, Q2 2016 release, 8-K of August 29, 2016, Q3 2016 release): EPS $6.55-6.60 (Q3 2016 release: diluted EPS range, the company's adjusted figure from continuing operations); revenue $57-58B (+1.6-3.4% on FY15's $56.10B; Q3 2016 release); no margin guide in numbers
+
+  FY2016E EPS check:  $57.5B × 11.5% pre-tax × (1−32.6%) ÷ 0.831B  =  $5.37  (FY2016E EPS, guide midpoint ($6.55-6.60, Q3 2016 release))
+  FY2018E BEAR check: $57.5B × 11.5% ÷ 0.807B  =  $5.53  (scenario $4.68)
+  FY2018E BULL check: $59.5B × 11.9% ÷ 0.807B  =  $5.93  (scenario $7.40)
+  Every 1pp of pre-tax margin ≈ $0.47 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  UTC Climate, Controls & Security   -10.0%   ≥-1.0%    ≥7.0%   ≥18.0%     +3.2%  ◦ BASE  ██░░
+  Pratt & Whitney revenue growth     -13.0%   ≥-4.0%    ≥5.0%   ≥20.0%     +8.3%  ▲ BULL  ███░
+  Revenue growth                      -6.0%    ≥1.0%    ≥9.0%   ≥21.0%     +4.1%  ◦ BASE  ██░░
+  Segment margin change             -550.0bp  ≥-260.0bp  ≥40.0bp  ≥520.0bp  -121.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -590.0bp  ≥-270.0bp  ≥50.0bp  ≥520.0bp  -125.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   3.36 / 4.00  (back-solved from $109 + 15% hurdle)
+  SCA adjustment:    +0.06  ·  EPP-distance adj +0.00  →  Adj composite 2.26  →  Gap -1.10  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 revenue -3.1%, segment margin 14.11%; Q3 segment margin 15.95% (-121bp YoY), Pratt & Whitney revenues +8.3%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 16.5x FY16E vs a 16.1x 10-yr median (60th percentile of its own range)  (-0.17 × 25%  =  -0.043)
+    -  Growth vs own history: FY16 revenue guide +1.6-3.4% vs a 3.5% 9-yr median  (-0.10 × 20%  =  -0.020)
+    +  FY15 free cash flow $5.05B, dividend $2.64 a year, share repurchase $10,000M in 2015  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  UTC Climate, Controls & Security     +3.2%    -10.0%  -13.2%  Housing and construction demand falls
+  Pratt & Whitney revenue growth       +8.3%    -13.0%  -21.3%  Airlines park aircraft and defer spares
+  Revenue growth                       +4.1%     -6.0%  -10.1%  Construction and aerospace turn together
+  Segment margin change             -121.0bp  -550.0bp  -429.0bp  Volume falls faster than costs
+  Pre-tax margin change             -125.0bp  -590.0bp  -465.0bp  Restructuring, pension and interest c…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers building systems…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$79  (model)  /  $63 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: Revenue growth went from +1.3% (Q2 2016) to +4.1% (Q3 2016);
+  the bear case needs UTC Climate, Controls & Security (+3.2% now) and Pratt & Whitney
+  (+8.3% now) to weaken together. Elevator service, aircraft engine
+  spares and military programs carry the base; heating and cooling equipment and new
+  building systems swing with housing and construction.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.58  (FY2016E EPS, guide midpoint ($6.55-6.60, Q3 2016 release))
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2006 16.8x, 2007 14.6x, 2008 9.1x, 2009 9.4x, 2010 13.9x, 2011 14.3x, 2012 14.8x, 2013 14.5x, 2014 15.4x, 2015 13.8x, 2016 12.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $92/share
+  Current $109 vs Updated EPP $92:  +18%  moderate distance to floor
+  Bear $63 vs Updated EPP $92:  -32%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  UTC Climate, Controls & Security            -1.0       -4.2   BASE floor (vs +3 now)
+  Pratt & Whitney revenue growth              -4.0      -12.3   BASE floor (vs +8 now)
+  Revenue growth                               1.0       -3.1   BASE floor (vs +4 now)
+  Segment margin change                     -260.0     -139.0   BASE floor (vs -121 now)
+  Pre-tax margin change                     -270.0     -145.0   BASE floor (vs -125 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.58 × (1+2.0%)² = $6.84
+  At 16x P/E (conservative):  $109/share
+  + Cumul. dividends (2yr):  +$5.44/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $109  (▲1 from $109)
+  Conservative total return:  +6% over 2yr  = +3%/yr
+
+  At 16.5x the multiple carries no premium to its 16x median, so the conservative
+  case is a growth question: breakeven at 16x needs FY2018E EPS of $6.44,
+  i.e. -1.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $83.39  –  $111.69  (at 89th pct of range)
+  Annual dividend:      $2.64/share  (yield 2.4%)
+  Realized vol (1yr):   17% annualized
+  Beta vs broad market: 0.89
+  1-sigma range (1yr):  $90  –  $127  ($109 ± 17%)
+  2-sigma range (1yr):  $71  –  $146
+  ────────────────────────────────────────────────────────────
+  Bear $63 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  A building systems and aerospace company with a 0.9 beta: the stock is +28% off its February
+  low while revenue growth went from +1.3% (Q2 2016) to +4.1% (Q3 2016).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.68  13.5x  $     63    14.7%      2.9%   +11.8pp  EPS -15.6%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE        7.11  16.1x  $    114    51.3%     10.2%   +41.1pp  EPS +4.0%/yr (FY16 guide + margin + buyback); P/E at its 10-yr median
+  BULL        7.40  17.4x  $    129    28.6%     35.6%    -7.0pp  EPS +6.1%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       8.89  18.4x  $    164     5.4%     51.3%   -45.9pp  EPS +16.3%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $114  /  Market EV: $144  /  Current: $109
+  Conservative EV (2yr, ④): $109 + $5.44 divs = $115 total value
+  Downside (→ Bear $63): 41.9%   Upside (→ Bull $129): 18.9%   Ratio B 2.22x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $109 the market needs $144 in two years —
+  above the BULL case. That is a market composite of 3.36 against a model
+  read of 2.26: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.22x     +18%    -1.10  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.37x     +18%    -0.83  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     4.92x     +18%    -1.38  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.78x     +18%    -0.98  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.88x     +18%    -1.23  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.22x     +18%    -0.80  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.22x      -3%    -0.90  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.22x     +18%    -0.71  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 print (late January) — the next read on UTC Climate, Controls & Security (+3.2% now) and Pratt & Whitney (+8.3% now)
+  (2) Margins — segment -121.0bp and pre-tax -125.0bp in Q3 2016: volume, pricing and restructuring charges
+  (3) The FY16 EPS guide — $6.55-6.60 (Q3 2016 release)
+  (4) Orders and markets, in the Q3 2016 release's words — 'Otis new equipment orders in the quarter increased 2 percent over the prior year at constant currency and grew 8 percent excluding China'
+  (5) Capital return at 17x — share repurchase $10,000M in 2015: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $92  |  ADD below ~$97  |  TRIM above $129
+════════════════════════════════════════════════════════════════════════
+

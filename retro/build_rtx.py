@@ -2,7 +2,7 @@
 """
 Build RTX retrospective models from the dated fact sheet (retro/facts/RTX.json).
 
-RTX is only the series key (Yahoo's symbol for the listing). In 2008-2013 the company is United Technologies Corporation, NYSE: UTX, CIK
+RTX is only the series key (Yahoo's symbol for the listing). In 2008-2017 the company is United Technologies Corporation, NYSE: UTX, CIK
 101829, and every model prints the name and symbol its vintage and listing records give. The frozen rules (retro method r2), the weekly
 dates and the market statistics are those of every series; the signals are the company's own (retro/templates/rtx_engine.py.tmpl). For
 each as-of date the builder
@@ -19,8 +19,8 @@ The method r2 inputs (decided before any RTX model was built or scored; retro/RE
     guides a quarter); a one-sided bound or words give no figure, and with none for the year the latest quarter's growth stands;
   - no margin guide in numbers, so no guided step; the margin signal uses the latest quarter's pre-tax margin change;
   - dividend: the latest quarterly rate from the first filing that states it in numbers, else the vintage's.
-The kind is CYCLICAL on each 10-K's own word for the aerospace markets (the class label only). OFFSHORE, and CLOUD from 2012-10-30, are
-the themes live on these dates; both are scoped to other businesses. The builder refuses events, a change of name, a distribution and
+The kind is CYCLICAL on each 10-K's own word for the aerospace markets (the class label only). The live themes (OFFSHORE, then CLOUD
+from 2012-10-30, ECOMMERCE from 2015-01-01, STREAMING from 2015-08-04 and ENERGY_TRANSITION from 2015-12-12) are scoped to other businesses. The builder refuses events, a change of name, a distribution and
 any other live theme until an encoding is decided, and every date from STOP on until the filings after it are encoded.
 
 Added for 2010-2013 (retro/README.md, "RTX 2010-2013"), each a field an earlier fact does not carry, so 2008-2009 rebuild unchanged:
@@ -32,12 +32,18 @@ Added for 2010-2013 (retro/README.md, "RTX 2010-2013"), each a field an earlier 
     10-K (the HON encoding);
   - a vintage from an 8-K that revises the last year for discontinued operations; 'revenue_note' and 'cloud_reading' are its texts.
 
+Added for 2014-2017 (retro/README.md, "RTX 2014-2017"):
+  - EPS is the company's adjusted figure from continuing operations for each year that a filing gives it for (from the Q4 2015 release), and so
+    are the guides from then on; 'eps_detail' keeps the year's reported figure ('reported');
+  - a revenue guide without a business the last published year still holds is read on that year until a filing restates it (the LOW 2011 rule);
+  - 'theme_readings': the 10-K's own words on each theme that went live in 2015.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. A Q4 print's twelve months extend the history from its release until the 10-K; a year that would make
 eleven drops the first.
 
 Usage
-  python3 retro/build_rtx.py --weekly 2008-01-01 2013-12-31
+  python3 retro/build_rtx.py --weekly 2008-01-01 2017-12-31
   python3 retro/build_rtx.py 2008-01-24
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RTX/<AS_OF> --no-index
 """
@@ -69,7 +75,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "carrier_name", "shares_from"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "more_quotes", "eps_guide", "eps_guide_note", "rev_guide_usd_b", "note"}
 YAHOO_FACTORS = {"1999-05-18": 2.0, "2005-06-13": 2.0, "2020-04-03": 1.589}   # every factor Yahoo books from 1998 on; a new one is refused
-STOP = "2014-01-22"     # the Q4 2013 release, the first filing after the range that is not encoded: no date from it on is built
+STOP = "2018-01-24"     # the Q4 2017 release, the first filing after the range that is not encoded: no date from it on is built
 
 
 def fiscal_year(day):
@@ -329,9 +335,10 @@ def build(as_of, facts, raw, spx, engine, out):
         yearly.append((y, round(pe[dd], 1), dd))
     ref = min(yr, key=lambda d: px[d][2])
 
-    # ── era-dependent text, from facts only: OFFSHORE and, from 2012-10-30, CLOUD are scoped to other businesses ──
+    # ── era-dependent text, from facts only: every live theme is scoped to other businesses ──
     live = sorted((t["live_from"], k) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    assert [k for _, k in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for this company first", live)
+    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+    assert [k for _, k in live] == known[:len(live)], (as_of, "a live theme needs its scope reading for this company first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live theme covers building systems or aerospace"
     theme_summary = "no theme in the registry is live for building systems or aerospace on this date; none has dated evidence"
@@ -339,6 +346,9 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  building systems swing with housing and construction.")
     scopes = "OFFSHORE is scoped to IT services" + (f" and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; "
                                                     f"{h['cloud_reading']}" if len(live) > 1 else "")
+    scopes += "".join(f"; {k} to {t}; {h['theme_readings'][k]}" for k, t in (
+        ("ECOMMERCE", "physical retail, malls, grocery and the distribution of consumer goods"), ("STREAMING", "television networks and pay-TV"),
+        ("ENERGY_TRANSITION", "oil, gas and coal reserves and refining")) if k in [x for _, x in live])
     why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for building systems or aerospace on this date ({scopes}), so the "
            "watch list is empty")
     kind = h["kind"]

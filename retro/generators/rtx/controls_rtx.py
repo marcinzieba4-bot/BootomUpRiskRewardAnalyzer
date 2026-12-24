@@ -4,11 +4,12 @@ range, and require that no model dated before the fact's publication changes; re
 
     python3 retro/generators/rtx/controls_rtx.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-06-01] [--to 2009-12-31]
     python3 retro/generators/rtx/controls_rtx.py --start 2009-11-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31     # 2010-2013
+    python3 retro/generators/rtx/controls_rtx.py --start 2013-11-01 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31 [--part 0/2]
 
 A print's control raises its revenues by a tenth (the rates re-derived, as the builder checks them), and another replaces its sentence on
 orders; full-year actuals and each vintage's last year raise EPS $0.01; each guide's EPS moves $0.10 and its revenue $1B; the dividend
 becomes $0.99. A year that a Q4 release restates has its EPS raised $0.01, and the segment that holds Carrier its name changed. Four
-processes, one to three minutes.
+processes, one to three minutes; --part k/n runs every nth control. A vintage's words on the themes of 2015 are changed too.
 """
 import argparse
 import contextlib
@@ -31,6 +32,7 @@ ap.add_argument("--from", dest="frm", default="2007-06-01")
 ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
+ap.add_argument("--part", default="0/1")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -78,6 +80,9 @@ for i, v in enumerate(facts0["history_vintages"]):
                    lambda f, i=i, y=y: (f["history_vintages"][i]["eps_normalized"].update({y: f["history_vintages"][i]["eps_normalized"][y] + 0.01}),
                                         f["history_vintages"][i]["eps_detail"][y].update(printed=f["history_vintages"][i]["eps_detail"][y]["printed"] + 0.01),
                                         f["history_vintages"][i]["revenue_usd_b"].update({y: f["history_vintages"][i]["revenue_usd_b"][y] + 0.5}))))
+        if v.get("theme_readings"):
+            cs.append((f"{v['fy_label']} vintage, its words on the themes", v["published"],
+                       lambda f, i=i: f["history_vintages"][i].update(theme_readings={k: "CONTROL" for k in f["history_vintages"][i]["theme_readings"]})))
 for i, g in enumerate(facts0["guides"]):
     if inside(g) and g["eps_guide"]:
         cs.append((f"FY{g['fy']} EPS guide of {g['published']} ({g['doc']}), +$0.10", g["published"],
@@ -88,6 +93,8 @@ for i, g in enumerate(facts0["guides"]):
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))
+
+cs = cs[int(a.part.split("/")[0])::int(a.part.split("/")[1])]
 
 
 def one(k):
