@@ -109837,6 +109837,8 @@ models. Positive control: a print and a vintage planted on 2008-06-03 reach 2008
 the Sun purchase (8-K of 2010-01-28), after which the releases add hardware lines and the three revenue lines no longer add to the total; the releases' wording of the balance-sheet rows, which changes often; the first 10-K after
 the ten years drop fiscal 2001; guided figures, still to be looked for in each release; the move to the NYSE; and the themes that go live from 2012 (CLOUD's scope names legacy databases), each of which needs a `theme_reads` entry per vintage.
 
+The hindsight results are in `staging/retrospective/ORCL/FINDINGS.md`: hypotheses, never inputs.
+
 <!-- end of ORCL -->
 
 ## PANW (Palo Alto Networks, Inc.): the hundred-and-seventieth ticker, in staging
