@@ -526,3 +526,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $240.20 | O'Reilly Automotive, Inc. Q3 FY17 results | 1.65 | -0.86 | 0.46x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +83.7% | +61.2pp | +60.7% | ✗ |
 | 2017-12-22 | $242.50 | O'Reilly Automotive, Inc. Q3 FY17 results | 1.65 | -0.89 | 0.48x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +81.9% | +58.0pp | +60.0% | ✗ |
 | 2017-12-29 | $240.54 | O'Reilly Automotive, Inc. Q3 FY17 results | 1.65 | -0.86 | 0.46x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +81.8% | +56.8pp | +62.0% | ✗ |
+| 2018-01-05 | $260.28 | O'Reilly Automotive, Inc. Q3 FY17 results | 1.65 | -1.09 | 0.69x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +68.6% | +46.7pp | +50.3% | ✗ |
+| 2018-01-12 | $258.60 | O'Reilly Automotive, Inc. Q3 FY17 results | 1.65 | -1.08 | 0.67x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +68.9% | +47.9pp | +52.0% | ✗ |
+| 2018-01-19 | $273.02 | O'Reilly Automotive, Inc. Q3 FY17 results | 1.65 | -1.22 | 0.87x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +61.4% | +39.2pp | +44.6% | ✗ |
+| 2018-01-26 | $275.47 | O'Reilly Automotive, Inc. Q3 FY17 results | 1.65 | -1.25 | 0.91x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.4% | +37.9pp | +43.9% | ✗ |
+| 2018-02-02 | $252.64 | O'Reilly Automotive, Inc. Q3 FY17 results | 1.65 | -1.00 | 0.58x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +60.7% | +40.0pp | +57.5% | ✗ |
+| 2018-02-09 | $249.83 | O'Reilly Automotive, Inc. Q4 FY17 results | 1.65 | +0.06 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.2% | +24.0pp | +59.6% | ✓ |
+| 2018-02-16 | $251.10 | O'Reilly Automotive, Inc. Q4 FY17 results | 1.65 | +0.03 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.7% | +28.1pp | +58.9% | ✓ |
+| 2018-02-23 | $254.13 | O'Reilly Automotive, Inc. Q4 FY17 results | 1.65 | -0.02 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +54.1% | +28.8pp | +57.1% | ✓ |
+| 2018-03-02 | $241.01 | O'Reilly Automotive, Inc. Q4 FY17 results | 1.65 | +0.18 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.0% | +38.1pp | +65.7% | ✓ |
+| 2018-03-09 | $250.51 | O'Reilly Automotive, Inc. Q4 FY17 results | 1.65 | +0.04 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.1% | +47.0pp | +59.4% | ✓ |
+| 2018-03-16 | $251.16 | O'Reilly Automotive, Inc. Q4 FY17 results | 1.65 | +0.03 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.3% | +28.3pp | +58.8% | ✓ |
+| 2018-03-23 | $239.44 | O'Reilly Automotive, Inc. Q4 FY17 results | 1.65 | +0.20 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.0% | +18.3pp | +65.8% | ✓ |
+| 2018-03-29 | $247.38 | O'Reilly Automotive, Inc. Q4 FY17 results | 1.65 | +0.09 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.7% | +26.2pp | +60.0% | ✓ |
+| 2018-04-06 | $237.19 | O'Reilly Automotive, Inc. Q4 FY17 results | 1.65 | +0.22 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.6% | +34.3pp | +66.0% | ✓ |
+| 2018-04-13 | $224.87 | O'Reilly Automotive, Inc. Q4 FY17 results | 1.65 | +0.36 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +54.7% | +46.6pp | +74.6% | ✓ |
+| 2018-04-20 | $221.48 | O'Reilly Automotive, Inc. Q4 FY17 results | 1.65 | +0.39 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +68.7% | +59.0pp | +76.9% | ✓ |
+| 2018-04-27 | $263.29 | O'Reilly Automotive, Inc. Q1 FY18 results | 1.85 | +0.06 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.9% | +36.1pp | +48.7% | ✓ |
+| 2018-05-04 | $259.51 | O'Reilly Automotive, Inc. Q1 FY18 results | 1.85 | +0.13 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.6% | +38.9pp | +51.0% | ✓ |
+| 2018-05-11 | $269.62 | O'Reilly Automotive, Inc. Q1 FY18 results | 1.85 | -0.05 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.9% | +36.7pp | +45.5% | ✓ |
+| 2018-05-18 | $272.09 | O'Reilly Automotive, Inc. Q1 FY18 results | 1.85 | -0.08 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +50.6% | +37.9pp | +44.5% | ✓ |
+| 2018-05-25 | $268.29 | O'Reilly Automotive, Inc. Q1 FY18 results | 1.85 | -0.03 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +51.0% | +38.3pp | +46.9% | ✓ |
+| 2018-06-01 | $272.48 | O'Reilly Automotive, Inc. Q1 FY18 results | 1.85 | -0.09 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.3% | +37.6pp | +44.9% | ✓ |
+| 2018-06-08 | $283.13 | O'Reilly Automotive, Inc. Q1 FY18 results | 1.85 | -0.20 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +48.2% | +28.1pp | +39.7% | ✓ |
+| 2018-06-15 | $282.93 | O'Reilly Automotive, Inc. Q1 FY18 results | 1.85 | -0.20 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +46.9% | +32.6pp | +40.0% | ✓ |
+| 2018-06-22 | $286.16 | O'Reilly Automotive, Inc. Q1 FY18 results | 1.85 | -0.23 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +50.6% | +33.5pp | +38.8% | ✓ |
+| 2018-06-29 | $273.57 | O'Reilly Automotive, Inc. Q1 FY18 results | 1.85 | -0.09 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +54.4% | +38.1pp | +45.5% | ✓ |
+| 2018-07-06 | $282.95 | O'Reilly Automotive, Inc. Q1 FY18 results | 1.85 | -0.20 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +50.5% | +31.3pp | +40.9% | ✓ |
+| 2018-07-13 | $286.00 | O'Reilly Automotive, Inc. Q1 FY18 results | 1.85 | -0.23 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +46.8% | +30.2pp | +39.6% | ✓ |
+| 2018-07-20 | $297.33 | O'Reilly Automotive, Inc. Q1 FY18 results | 1.85 | -0.32 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +47.4% | +27.4pp | +34.5% | ✓ |
+| 2018-07-27 | $300.44 | O'Reilly Automotive, Inc. Q2 FY18 results | 2.00 | -0.14 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.9% | +31.1pp | +33.5% | ✓ |
+| 2018-08-03 | $311.88 | O'Reilly Automotive, Inc. Q2 FY18 results | 2.00 | -0.33 | 0.35x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +51.9% | +32.0pp | +29.2% | ✗ |
+| 2018-08-10 | $318.94 | O'Reilly Automotive, Inc. Q2 FY18 results | 2.00 | -0.40 | 0.39x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +44.6% | +22.1pp | +26.9% | ✗ |
+| 2018-08-17 | $329.96 | O'Reilly Automotive, Inc. Q2 FY18 results | 2.00 | -0.51 | 0.47x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +42.3% | +19.8pp | +23.2% | ✗ |
+| 2018-08-24 | $330.67 | O'Reilly Automotive, Inc. Q2 FY18 results | 2.00 | -0.51 | 0.47x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +40.3% | +17.1pp | +23.4% | ✗ |
+| 2018-08-31 | $335.42 | O'Reilly Automotive, Inc. Q2 FY18 results | 2.00 | -0.55 | 0.51x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +38.0% | +13.4pp | +22.1% | ✗ |
+| 2018-09-07 | $346.12 | O'Reilly Automotive, Inc. Q2 FY18 results | 2.00 | -0.63 | 0.60x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +36.1% | +13.1pp | +18.7% | ✗ |
+| 2018-09-14 | $338.73 | O'Reilly Automotive, Inc. Q2 FY18 results | 2.00 | -0.57 | 0.53x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +41.2% | +21.0pp | +21.8% | ✗ |
+| 2018-09-21 | $344.51 | O'Reilly Automotive, Inc. Q2 FY18 results | 2.00 | -0.61 | 0.58x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +31.8% | +16.0pp | +20.2% | ✗ |
+| 2018-09-28 | $347.32 | O'Reilly Automotive, Inc. Q2 FY18 results | 2.00 | -0.63 | 0.61x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +31.7% | +12.9pp | +19.5% | ✗ |
+| 2018-10-05 | $340.82 | O'Reilly Automotive, Inc. Q2 FY18 results | 2.00 | -0.58 | 0.55x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +34.8% | +12.9pp | +22.2% | ✗ |
+| 2018-10-12 | $339.54 | O'Reilly Automotive, Inc. Q2 FY18 results | 2.00 | -0.58 | 0.54x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +35.0% | +3.3pp | +22.9% | ✗ |
+| 2018-10-19 | $339.87 | O'Reilly Automotive, Inc. Q2 FY18 results | 2.00 | -0.57 | 0.53x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +36.4% | +8.6pp | +23.2% | ✗ |
+| 2018-10-26 | $326.08 | O'Reilly Automotive, Inc. Q3 FY18 results | 2.20 | -0.19 | 0.40x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +39.8% | +7.7pp | +28.7% | ✓ |
+| 2018-11-02 | $325.23 | O'Reilly Automotive, Inc. Q3 FY18 results | 2.20 | -0.19 | 0.39x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +35.7% | +10.2pp | +29.0% | ✓ |
+| 2018-11-09 | $354.74 | O'Reilly Automotive, Inc. Q3 FY18 results | 2.20 | -0.44 | 0.62x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +28.3% | -3.4pp | +18.4% | ✓ |
+| 2018-11-16 | $352.60 | O'Reilly Automotive, Inc. Q3 FY18 results | 2.20 | -0.42 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +30.8% | -5.7pp | +19.2% | ✓ |
+| 2018-11-23 | $350.63 | O'Reilly Automotive, Inc. Q3 FY18 results | 2.20 | -0.40 | 0.57x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +26.1% | -13.9pp | +19.9% | ✓ |
+| 2018-11-30 | $346.78 | O'Reilly Automotive, Inc. Q3 FY18 results | 2.20 | -0.37 | 0.54x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +27.6% | -7.8pp | +21.3% | ✓ |
+| 2018-12-07 | $331.45 | O'Reilly Automotive, Inc. Q3 FY18 results | 2.20 | -0.23 | 0.43x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +35.4% | -8.9pp | +26.9% | ✓ |
+| 2018-12-14 | $348.17 | O'Reilly Automotive, Inc. Q3 FY18 results | 2.20 | -0.38 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +28.5% | -15.7pp | +20.8% | ✗ |
+| 2018-12-21 | $330.57 | O'Reilly Automotive, Inc. Q3 FY18 results | 2.20 | -0.22 | 0.42x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +36.9% | -20.6pp | +27.3% | ✗ |
+| 2018-12-28 | $342.10 | O'Reilly Automotive, Inc. Q3 FY18 results | 2.20 | -0.33 | 0.50x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.6% | -21.2pp | +23.1% | ✗ |
+| 2019-01-04 | $341.82 | O'Reilly Automotive, Inc. Q3 FY18 results | 2.20 | -0.33 | 0.50x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.8% | -17.8pp | +23.3% | ✗ |
+| 2019-01-11 | $338.73 | O'Reilly Automotive, Inc. Q3 FY18 results | 2.20 | -0.30 | 0.48x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +42.8% | -7.8pp | +24.6% | ✓ |
+| 2019-01-18 | $351.50 | O'Reilly Automotive, Inc. Q3 FY18 results | 2.20 | -0.40 | 0.58x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.8% | -12.5pp | +20.3% | ✓ |
+| 2019-01-25 | $337.44 | O'Reilly Automotive, Inc. Q3 FY18 results | 2.20 | -0.28 | 0.47x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +33.3% | -15.5pp | +25.4% | ✗ |
+| 2019-02-01 | $346.75 | O'Reilly Automotive, Inc. Q3 FY18 results | 2.20 | -0.36 | 0.54x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +25.9% | -17.6pp | +22.1% | ✗ |
+| 2019-02-08 | $360.23 | O'Reilly Automotive, Inc. Q4 FY18 results | 2.05 | -0.32 | 0.44x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.6% | -22.9pp | +17.8% | ✗ |
+| 2019-02-15 | $388.00 | O'Reilly Automotive, Inc. Q4 FY18 results | 2.05 | -0.57 | 0.64x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +11.6% | -34.0pp | +9.6% | ✓ |
+| 2019-02-22 | $383.99 | O'Reilly Automotive, Inc. Q4 FY18 results | 2.05 | -0.53 | 0.61x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +18.9% | -23.8pp | +11.1% | ✓ |
+| 2019-03-01 | $371.09 | O'Reilly Automotive, Inc. Q4 FY18 results | 2.05 | -0.42 | 0.51x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +21.6% | -21.4pp | +15.3% | ✗ |
+| 2019-03-08 | $364.10 | O'Reilly Automotive, Inc. Q4 FY18 results | 2.05 | -0.35 | 0.46x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.9% | -13.3pp | +18.0% | ✓ |
+| 2019-03-15 | $370.02 | O'Reilly Automotive, Inc. Q4 FY18 results | 2.05 | -0.40 | 0.49x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.9% | -13.6pp | +16.7% | ✓ |
+| 2019-03-22 | $376.30 | O'Reilly Automotive, Inc. Q4 FY18 results | 2.05 | -0.46 | 0.54x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +30.4% | -14.2pp | +15.8% | ✓ |
+| 2019-03-29 | $388.30 | O'Reilly Automotive, Inc. Q4 FY18 results | 2.05 | -0.56 | 0.64x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +30.8% | -13.3pp | +13.2% | ✓ |
+| 2019-04-05 | $401.13 | O'Reilly Automotive, Inc. Q4 FY18 results | 2.05 | -0.65 | 0.75x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +26.9% | -17.8pp | +10.6% | ✓ |
+| 2019-04-12 | $406.32 | O'Reilly Automotive, Inc. Q4 FY18 results | 2.05 | -0.70 | 0.80x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +27.9% | -17.9pp | +9.9% | ✓ |
+| 2019-04-18 | $399.46 | O'Reilly Automotive, Inc. Q4 FY18 results | 2.05 | -0.64 | 0.73x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +32.8% | -15.0pp | +12.5% | ✗ |
+| 2019-04-26 | $379.96 | O'Reilly Automotive, Inc. Q1 FY19 results | 2.05 | -0.47 | 0.56x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +38.5% | -7.7pp | +19.2% | ✓ |
+| 2019-05-03 | $375.79 | O'Reilly Automotive, Inc. Q1 FY19 results | 2.05 | -0.44 | 0.53x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +47.7% | +1.6pp | +21.4% | ✓ |
+| 2019-05-10 | $364.79 | O'Reilly Automotive, Inc. Q1 FY19 results | 2.05 | -0.33 | 0.45x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +54.2% | +5.2pp | +26.0% | ✓ |
+| 2019-05-17 | $353.02 | O'Reilly Automotive, Inc. Q1 FY19 results | 2.05 | -0.19 | 0.38x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +56.7% | +7.4pp | +31.0% | ✓ |
+| 2019-05-24 | $366.85 | O'Reilly Automotive, Inc. Q1 FY19 results | 2.05 | -0.35 | 0.47x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +46.3% | -5.9pp | +26.8% | ✓ |
+| 2019-05-31 | $371.37 | O'Reilly Automotive, Inc. Q1 FY19 results | 2.05 | -0.39 | 0.50x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +44.1% | -12.6pp | +25.8% | ✓ |
+| 2019-06-07 | $382.26 | O'Reilly Automotive, Inc. Q1 FY19 results | 2.05 | -0.49 | 0.58x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +37.5% | -13.3pp | +22.8% | ✓ |
+| 2019-06-14 | $387.96 | O'Reilly Automotive, Inc. Q1 FY19 results | 2.05 | -0.53 | 0.62x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +37.2% | -13.7pp | +21.6% | ✗ |
+| 2019-06-21 | $376.27 | O'Reilly Automotive, Inc. Q1 FY19 results | 2.05 | -0.43 | 0.53x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +45.4% | -1.6pp | +26.0% | ✓ |
+| 2019-06-28 | $369.32 | O'Reilly Automotive, Inc. Q1 FY19 results | 2.05 | -0.35 | 0.48x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +52.1% | +2.3pp | +29.1% | ✓ |
+| 2019-07-05 | $386.04 | O'Reilly Automotive, Inc. Q1 FY19 results | 2.05 | -0.51 | 0.60x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +50.7% | +1.6pp | +24.1% | ✗ |
+| 2019-07-12 | $401.83 | O'Reilly Automotive, Inc. Q1 FY19 results | 2.05 | -0.64 | 0.74x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +47.2% | -1.9pp | +20.0% | ✗ |
+| 2019-07-19 | $396.82 | O'Reilly Automotive, Inc. Q1 FY19 results | 2.05 | -0.59 | 0.68x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +49.8% | +3.0pp | +22.4% | ✗ |
+| 2019-07-26 | $383.79 | O'Reilly Automotive, Inc. Q2 FY19 results | 2.05 | -0.47 | 0.58x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +61.4% | +11.7pp | +27.4% | ✓ |
+| 2019-08-02 | $369.93 | O'Reilly Automotive, Inc. Q2 FY19 results | 2.05 | -0.35 | 0.47x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +62.5% | +9.1pp | +32.9% | ✓ |
+| 2019-08-09 | $378.31 | O'Reilly Automotive, Inc. Q2 FY19 results | 2.05 | -0.43 | 0.53x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +58.2% | +2.7pp | +30.7% | ✓ |
+| 2019-08-16 | $381.64 | O'Reilly Automotive, Inc. Q2 FY19 results | 2.05 | -0.45 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +58.2% | -0.4pp | +30.3% | ✓ |
+| 2019-08-23 | $377.34 | O'Reilly Automotive, Inc. Q2 FY19 results | 2.05 | -0.41 | 0.52x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +59.7% | -1.3pp | +32.5% | ✓ |
+| 2019-08-30 | $383.76 | O'Reilly Automotive, Inc. Q2 FY19 results | 2.05 | -0.46 | 0.57x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +55.5% | -3.0pp | +30.9% | ✓ |
+| 2019-09-06 | $399.73 | O'Reilly Automotive, Inc. Q2 FY19 results | 2.05 | -0.59 | 0.69x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +46.3% | -9.5pp | +26.2% | ✗ |
+| 2019-09-13 | $390.85 | O'Reilly Automotive, Inc. Q2 FY19 results | 2.05 | -0.51 | 0.62x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +50.3% | -1.8pp | +29.6% | ✗ |
+| 2019-09-20 | $398.86 | O'Reilly Automotive, Inc. Q2 FY19 results | 2.05 | -0.58 | 0.68x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +50.2% | +0.9pp | +27.7% | ✗ |
+| 2019-09-27 | $394.48 | O'Reilly Automotive, Inc. Q2 FY19 results | 2.05 | -0.54 | 0.64x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +58.1% | +4.4pp | +29.9% | ✗ |
+| 2019-10-04 | $390.62 | O'Reilly Automotive, Inc. Q2 FY19 results | 2.05 | -0.50 | 0.61x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +53.2% | +3.7pp | +32.0% | ✗ |
+| 2019-10-11 | $401.35 | O'Reilly Automotive, Inc. Q2 FY19 results | 2.05 | -0.59 | 0.70x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +50.8% | +0.3pp | +29.3% | ✗ |
+| 2019-10-18 | $403.20 | O'Reilly Automotive, Inc. Q2 FY19 results | 2.05 | -0.61 | 0.71x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +58.3% | +4.4pp | +29.4% | ✗ |
+| 2019-10-25 | $438.54 | O'Reilly Automotive, Inc. Q3 FY19 results | 2.05 | -0.89 | 1.02x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +50.8% | -4.0pp | +19.9% | ✗ |
+| 2019-11-01 | $437.01 | O'Reilly Automotive, Inc. Q3 FY19 results | 2.05 | -0.84 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.8% | -12.2pp | +21.1% | ✗ |
+| 2019-11-08 | $439.23 | O'Reilly Automotive, Inc. Q3 FY19 results | 2.05 | -0.87 | 1.01x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.6% | -10.9pp | +21.4% | ✗ |
+| 2019-11-15 | $445.23 | O'Reilly Automotive, Inc. Q3 FY19 results | 2.05 | -0.95 | 1.09x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +45.9% | -7.6pp | +20.6% | ✗ |
+| 2019-11-22 | $438.26 | O'Reilly Automotive, Inc. Q3 FY19 results | 2.05 | -0.83 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.1% | -7.9pp | +23.3% | ✗ |
+| 2019-11-29 | $442.28 | O'Reilly Automotive, Inc. Q3 FY19 results | 2.05 | -0.89 | 1.03x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +45.6% | -5.8pp | +22.9% | ✗ |
+| 2019-12-06 | $445.57 | O'Reilly Automotive, Inc. Q3 FY19 results | 2.05 | -0.94 | 1.07x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +48.4% | -0.9pp | +22.9% | ✗ |
+| 2019-12-13 | $441.35 | O'Reilly Automotive, Inc. Q3 FY19 results | 2.05 | -0.88 | 1.02x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.2% | +1.6pp | +25.1% | ✗ |
+| 2019-12-20 | $441.16 | O'Reilly Automotive, Inc. Q3 FY19 results | 2.05 | -0.85 | 1.00x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.5% | +7.0pp | +26.2% | ✗ |
+| 2019-12-27 | $437.21 | O'Reilly Automotive, Inc. Q3 FY19 results | 2.05 | -0.80 | 0.95x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +58.4% | +7.0pp | +28.2% | ✗ |
+| 2020-01-03 | $438.75 | O'Reilly Automotive, Inc. Q3 FY19 results | 2.05 | -0.81 | 0.96x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +58.6% | +6.9pp | +28.7% | ✗ |
+| 2020-01-10 | $436.85 | O'Reilly Automotive, Inc. Q3 FY19 results | 2.05 | -0.79 | 0.94x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +54.5% | +8.1pp | +30.3% | ✗ |
+| 2020-01-17 | $440.68 | O'Reilly Automotive, Inc. Q3 FY19 results | 2.05 | -0.83 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +54.1% | +10.6pp | +30.0% | ✗ |
+| 2020-01-24 | $430.77 | O'Reilly Automotive, Inc. Q3 FY19 results | 2.05 | -0.73 | 0.86x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +52.7% | +15.4pp | +33.8% | ✗ |
+| 2020-01-31 | $406.10 | O'Reilly Automotive, Inc. Q3 FY19 results | 2.05 | -0.52 | 0.63x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +58.5% | +17.6pp | +42.8% | ✗ |
+| 2020-02-07 | $387.69 | O'Reilly Automotive, Inc. Q4 FY19 results | 1.85 | -0.23 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +63.5% | +25.5pp | +50.7% | ✓ |
+| 2020-02-14 | $390.89 | O'Reilly Automotive, Inc. Q4 FY19 results | 1.85 | -0.27 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +69.1% | +35.7pp | +50.5% | ✓ |
+| 2020-02-21 | $391.50 | O'Reilly Automotive, Inc. Q4 FY19 results | 1.85 | -0.26 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +72.9% | +39.3pp | +51.2% | ✓ |
+| 2020-02-28 | $368.72 | O'Reilly Automotive, Inc. Q4 FY19 results | 1.85 | +0.02 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +76.1% | +24.8pp | +61.6% | ✓ |
+| 2020-03-06 | $368.08 | O'Reilly Automotive, Inc. Q4 FY19 results | 1.85 | +0.03 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +83.1% | +34.0pp | +63.0% | ✓ |
+| 2020-03-13 | $354.30 | O'Reilly Automotive, Inc. Q4 FY19 results | 1.85 | +0.19 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +90.5% | +30.3pp | +70.4% | ✓ |
+| 2020-03-20 | $263.77 | O'Reilly Automotive, Inc. Q4 FY19 results | 1.85 | +1.29 | -0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +161.6% | +62.3pp | +130.4% | ✓ |
+| 2020-03-27 | $313.43 | O'Reilly Automotive, Inc. Q4 FY19 results | 1.85 | +0.55 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +124.4% | +41.3pp | +95.2% | ✓ |
+| 2020-04-03 | $295.38 | O'Reilly Automotive, Inc. Q4 FY19 results | 1.85 | +0.68 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +126.0% | +38.9pp | +108.2% | ✓ |
+| 2020-04-09 | $342.44 | O'Reilly Automotive, Inc. Q4 FY19 results | 1.85 | +0.30 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +115.1% | +50.1pp | +80.7% | ✓ |
+| 2020-04-17 | $373.51 | O'Reilly Automotive, Inc. Q4 FY19 results | 1.85 | -0.04 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +91.1% | +34.4pp | +66.6% | ✓ |
+| 2020-04-24 | $384.82 | O'Reilly Automotive, Inc. Q1 FY20 results | 1.45 | -1.11 | 0.50x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +83.9% | +29.3pp | +62.7% | ✗ |
+| 2020-05-01 | $376.37 | O'Reilly Automotive, Inc. Q1 FY20 results | 1.45 | -1.02 | 0.44x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +61.2% | +11.4pp | +67.1% | ✗ |
+| 2020-05-08 | $402.51 | O'Reilly Automotive, Inc. Q1 FY20 results | 1.45 | -1.27 | 0.64x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.2% | +6.6pp | +56.5% | ✗ |
+| 2020-05-15 | $407.12 | O'Reilly Automotive, Inc. Q1 FY20 results | 1.45 | -1.32 | 0.69x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.1% | +11.8pp | +55.0% | ✗ |
+| 2020-05-22 | $404.99 | O'Reilly Automotive, Inc. Q1 FY20 results | 1.45 | -1.30 | 0.67x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.4% | +5.7pp | +56.2% | ✗ |
+| 2020-05-29 | $417.24 | O'Reilly Automotive, Inc. Q1 FY20 results | 1.45 | -1.40 | 0.78x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.1% | +15.0pp | +52.0% | ✗ |
+| 2020-06-05 | $422.70 | O'Reilly Automotive, Inc. Q1 FY20 results | 1.45 | -1.46 | 0.84x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.4% | +17.3pp | +50.4% | ✗ |
+| 2020-06-12 | $410.35 | O'Reilly Automotive, Inc. Q1 FY20 results | 1.45 | -1.33 | 0.71x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.0% | +16.2pp | +55.4% | ✗ |
+| 2020-06-19 | $422.18 | O'Reilly Automotive, Inc. Q1 FY20 results | 1.45 | -1.45 | 0.83x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.0% | +16.7pp | +51.3% | ✗ |
+| 2020-06-26 | $415.47 | O'Reilly Automotive, Inc. Q1 FY20 results | 1.45 | -1.38 | 0.76x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.8% | +20.0pp | +54.1% | ✗ |
+| 2020-07-02 | $427.85 | O'Reilly Automotive, Inc. Q1 FY20 results | 1.45 | -1.49 | 0.87x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.7% | +22.9pp | +49.9% | ✗ |
+| 2020-07-10 | $420.76 | O'Reilly Automotive, Inc. Q1 FY20 results | 1.45 | -1.41 | 0.80x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.4% | +30.3pp | +52.7% | ✗ |
+| 2020-07-17 | $431.74 | O'Reilly Automotive, Inc. Q1 FY20 results | 1.45 | -1.57 | 0.92x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.2% | +34.9pp | +49.2% | ✗ |
+| 2020-07-24 | $442.34 | O'Reilly Automotive, Inc. Q1 FY20 results | 1.45 | -1.70 | 1.02x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.6% | +28.8pp | +45.9% | ✗ |
+| 2020-07-31 | $477.38 | O'Reilly Automotive, Inc. Q2 FY20 results | 3.00 | +0.15 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +47.4% | +17.7pp | +35.6% | ✗ |
+| 2020-08-07 | $465.18 | O'Reilly Automotive, Inc. Q2 FY20 results | 3.00 | +0.37 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +52.4% | +25.4pp | +39.6% | ✗ |
+| 2020-08-14 | $463.55 | O'Reilly Automotive, Inc. Q2 FY20 results | 3.00 | +0.40 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +57.8% | +27.6pp | +40.6% | ✗ |
+| 2020-08-21 | $460.33 | O'Reilly Automotive, Inc. Q2 FY20 results | 3.00 | +0.44 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +60.0% | +32.2pp | +42.2% | ✗ |
+| 2020-08-28 | $462.95 | O'Reilly Automotive, Inc. Q2 FY20 results | 3.00 | +0.41 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +50.9% | +32.0pp | +41.8% | ✗ |
+| 2020-09-04 | $471.01 | O'Reilly Automotive, Inc. Q2 FY20 results | 3.00 | +0.33 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +49.2% | +31.3pp | +39.9% | ✗ |
+| 2020-09-11 | $474.65 | O'Reilly Automotive, Inc. Q2 FY20 results | 3.00 | +0.28 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +51.9% | +26.7pp | +39.3% | ✗ |
+| 2020-09-18 | $463.90 | O'Reilly Automotive, Inc. Q2 FY20 results | 3.00 | +0.43 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +49.5% | +29.3pp | +42.9% | ✗ |
+| 2020-09-25 | $444.68 | O'Reilly Automotive, Inc. Q2 FY20 results | 3.00 | +0.65 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +54.8% | +39.2pp | +49.5% | ✓ |
+| 2020-10-02 | $458.24 | O'Reilly Automotive, Inc. Q2 FY20 results | 3.00 | +0.54 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +53.5% | +43.0pp | +45.4% | ✓ |
+| 2020-10-09 | $449.38 | O'Reilly Automotive, Inc. Q2 FY20 results | 3.00 | +0.63 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +58.2% | +50.2pp | +48.8% | ✓ |
+| 2020-10-16 | $467.01 | O'Reilly Automotive, Inc. Q2 FY20 results | 3.00 | +0.46 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +56.7% | +50.3pp | +43.7% | ✗ |
+| 2020-10-23 | $466.43 | O'Reilly Automotive, Inc. Q2 FY20 results | 3.00 | +0.47 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +59.5% | +47.9pp | +44.2% | ✗ |
+| 2020-10-30 | $436.60 | O'Reilly Automotive, Inc. Q3 FY20 results | 2.95 | +0.79 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +91.5% | +68.8pp | +54.8% | ✓ |
+| 2020-11-06 | $448.51 | O'Reilly Automotive, Inc. Q3 FY20 results | 2.95 | +0.67 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +81.9% | +71.0pp | +51.5% | ✓ |
+| 2020-11-13 | $461.65 | O'Reilly Automotive, Inc. Q3 FY20 results | 2.95 | +0.54 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +76.7% | +62.1pp | +48.0% | ✓ |
+| 2020-11-20 | $446.78 | O'Reilly Automotive, Inc. Q3 FY20 results | 2.95 | +0.69 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +87.6% | +72.8pp | +53.8% | ✓ |
+| 2020-11-27 | $443.15 | O'Reilly Automotive, Inc. Q3 FY20 results | 2.95 | +0.73 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +93.2% | +79.3pp | +55.8% | ✓ |
+| 2020-12-04 | $450.00 | O'Reilly Automotive, Inc. Q3 FY20 results | 2.95 | +0.66 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +90.8% | +77.5pp | +54.3% | ✓ |
+| 2020-12-11 | $447.94 | O'Reilly Automotive, Inc. Q3 FY20 results | 2.95 | +0.70 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +84.8% | +74.2pp | +55.8% | ✓ |
+| 2020-12-18 | $451.15 | O'Reilly Automotive, Inc. Q3 FY20 results | 2.95 | +0.67 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +79.9% | +72.9pp | +55.3% | ✓ |
+| 2020-12-24 | $461.76 | O'Reilly Automotive, Inc. Q3 FY20 results | 2.95 | +0.57 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +80.5% | +73.5pp | +52.3% | ✓ |
+| 2020-12-31 | $452.57 | O'Reilly Automotive, Inc. Q3 FY20 results | 2.95 | +0.66 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +86.5% | +81.0pp | +55.9% | ✓ |
+| 2021-01-08 | $477.92 | O'Reilly Automotive, Inc. Q3 FY20 results | 2.95 | +0.43 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +76.3% | +71.3pp | +48.1% | ✗ |
+| 2021-01-15 | $466.69 | O'Reilly Automotive, Inc. Q3 FY20 results | 2.95 | +0.54 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +74.7% | +65.5pp | +52.3% | ✓ |
+| 2021-01-22 | $457.31 | O'Reilly Automotive, Inc. Q3 FY20 results | 2.95 | +0.62 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +73.5% | +66.9pp | +56.0% | ✓ |
+| 2021-01-29 | $425.47 | O'Reilly Automotive, Inc. Q3 FY20 results | 2.95 | +1.00 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +81.3% | +68.4pp | +68.3% | ✓ |
+| 2021-02-05 | $448.29 | O'Reilly Automotive, Inc. Q3 FY20 results | 2.95 | +0.72 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +77.3% | +67.8pp | +60.4% | ✓ |
+| 2021-02-12 | $433.05 | O'Reilly Automotive, Inc. Q4 FY20 results | 2.50 | +0.30 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +90.6% | +83.6pp | +66.8% | ✓ |
+| 2021-02-19 | $460.41 | O'Reilly Automotive, Inc. Q4 FY20 results | 2.50 | +0.11 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +89.6% | +82.1pp | +57.7% | ✓ |
+| 2021-02-26 | $447.33 | O'Reilly Automotive, Inc. Q4 FY20 results | 2.50 | +0.21 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.0% | +78.6pp | +63.0% | ✓ |
+| 2021-03-05 | $465.85 | O'Reilly Automotive, Inc. Q4 FY20 results | 2.50 | +0.08 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +79.9% | +71.4pp | +57.2% | ✓ |
+| 2021-03-12 | $482.64 | O'Reilly Automotive, Inc. Q4 FY20 results | 2.50 | -0.05 | 0.43x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +69.9% | +68.9pp | +52.4% | ✗ |
+| 2021-03-19 | $488.10 | O'Reilly Automotive, Inc. Q4 FY20 results | 2.50 | -0.09 | 0.46x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +63.5% | +60.2pp | +51.2% | ✗ |
+| 2021-03-26 | $506.74 | O'Reilly Automotive, Inc. Q4 FY20 results | 2.50 | -0.21 | 0.56x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +60.0% | +57.0pp | +46.1% | ✗ |
+| 2021-04-01 | $507.82 | O'Reilly Automotive, Inc. Q4 FY20 results | 2.50 | -0.20 | 0.56x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +67.2% | +61.9pp | +46.4% | ✗ |
+| 2021-04-09 | $516.71 | O'Reilly Automotive, Inc. Q4 FY20 results | 2.50 | -0.36 | 0.62x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +66.7% | +64.2pp | +44.4% | ✗ |
+| 2021-04-16 | $530.52 | O'Reilly Automotive, Inc. Q4 FY20 results | 2.50 | -0.45 | 0.71x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +68.2% | +66.4pp | +41.2% | ✗ |
+| 2021-04-23 | $532.61 | O'Reilly Automotive, Inc. Q4 FY20 results | 2.50 | -0.48 | 0.72x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +69.7% | +67.8pp | +41.3% | ✗ |
+| 2021-04-30 | $552.88 | O'Reilly Automotive, Inc. Q1 FY21 results | 3.05 | +0.43 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +65.9% | +63.3pp | +37.0% | ✓ |
+| 2021-05-07 | $562.32 | O'Reilly Automotive, Inc. Q1 FY21 results | 3.05 | +0.28 | 0.59x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +67.3% | +66.6pp | +35.8% | ✗ |
+| 2021-05-14 | $553.33 | O'Reilly Automotive, Inc. Q1 FY21 results | 3.05 | +0.44 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.9% | +72.1pp | +39.3% | ✓ |
+| 2021-05-21 | $544.20 | O'Reilly Automotive, Inc. Q1 FY21 results | 3.05 | +0.50 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +75.4% | +71.5pp | +42.8% | ✓ |
+| 2021-05-28 | $535.12 | O'Reilly Automotive, Inc. Q1 FY21 results | 3.05 | +0.55 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +72.5% | +69.6pp | +46.4% | ✓ |
+| 2021-06-04 | $526.59 | O'Reilly Automotive, Inc. Q1 FY21 results | 3.05 | +0.62 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +70.0% | +65.9pp | +49.6% | ✓ |
+| 2021-06-11 | $534.76 | O'Reilly Automotive, Inc. Q1 FY21 results | 3.05 | +0.56 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +69.6% | +65.4pp | +48.3% | ✓ |
+| 2021-06-18 | $537.09 | O'Reilly Automotive, Inc. Q1 FY21 results | 3.05 | +0.54 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +71.1% | +62.2pp | +48.9% | ✓ |
+| 2021-06-25 | $557.16 | O'Reilly Automotive, Inc. Q1 FY21 results | 3.05 | +0.31 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +66.0% | +61.5pp | +44.4% | ✓ |
+| 2021-07-02 | $581.88 | O'Reilly Automotive, Inc. Q1 FY21 results | 3.05 | +0.16 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +64.2% | +59.1pp | +39.3% | ✗ |
+| 2021-07-09 | $591.65 | O'Reilly Automotive, Inc. Q1 FY21 results | 3.05 | +0.08 | 0.77x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +57.9% | +54.4pp | +37.8% | ✗ |
+| 2021-07-16 | $601.30 | O'Reilly Automotive, Inc. Q1 FY21 results | 3.05 | -0.02 | 0.84x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +59.9% | +52.8pp | +36.6% | ✗ |
+| 2021-07-23 | $620.92 | O'Reilly Automotive, Inc. Q1 FY21 results | 3.05 | -0.20 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +54.0% | +48.4pp | +33.2% | ✗ |
+| 2021-07-30 | $603.84 | O'Reilly Automotive, Inc. Q2 FY21 results | 2.50 | -0.04 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +53.8% | +46.8pp | +37.8% | ✗ |
+| 2021-08-06 | $603.45 | O'Reilly Automotive, Inc. Q2 FY21 results | 2.50 | -0.04 | 0.54x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +53.4% | +49.6pp | +38.6% | ✗ |
+| 2021-08-13 | $594.03 | O'Reilly Automotive, Inc. Q2 FY21 results | 2.50 | +0.02 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +58.8% | +56.1pp | +41.5% | ✓ |
+| 2021-08-20 | $606.41 | O'Reilly Automotive, Inc. Q2 FY21 results | 2.50 | -0.06 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +54.7% | +53.4pp | +39.3% | ✗ |
+| 2021-08-27 | $591.91 | O'Reilly Automotive, Inc. Q2 FY21 results | 2.50 | +0.14 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.3% | +56.8pp | +43.5% | ✓ |
+| 2021-09-03 | $584.80 | O'Reilly Automotive, Inc. Q2 FY21 results | 2.50 | +0.19 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.0% | +59.7pp | +46.0% | ✓ |
+| 2021-09-10 | $592.36 | O'Reilly Automotive, Inc. Q2 FY21 results | 2.50 | +0.14 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +61.8% | +59.0pp | +44.8% | ✓ |
+| 2021-09-17 | $599.34 | O'Reilly Automotive, Inc. Q2 FY21 results | 2.50 | +0.10 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.2% | +51.9pp | +43.9% | ✓ |
+| 2021-09-24 | $625.54 | O'Reilly Automotive, Inc. Q2 FY21 results | 2.50 | -0.17 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +49.6% | +49.8pp | +38.6% | ✗ |
+| 2021-10-01 | $604.44 | O'Reilly Automotive, Inc. Q2 FY21 results | 2.50 | -0.03 | 0.53x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +50.4% | +49.0pp | +44.2% | ✗ |
+| 2021-10-08 | $610.25 | O'Reilly Automotive, Inc. Q2 FY21 results | 2.50 | -0.08 | 0.57x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +47.8% | +46.8pp | +43.4% | ✗ |
+| 2021-10-15 | $628.99 | O'Reilly Automotive, Inc. Q2 FY21 results | 2.50 | -0.19 | 0.67x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +47.3% | +47.7pp | +39.7% | ✗ |
+| 2021-10-22 | $663.57 | O'Reilly Automotive, Inc. Q2 FY21 results | 2.50 | -0.48 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.7% | +40.9pp | +33.0% | ✗ |
+| 2021-10-29 | $622.32 | O'Reilly Automotive, Inc. Q3 FY21 results | 2.15 | +0.36 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.6% | +56.4pp | +42.1% | ✓ |
+| 2021-11-05 | $638.08 | O'Reilly Automotive, Inc. Q3 FY21 results | 2.15 | +0.20 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.3% | +53.8pp | +39.0% | ✓ |
+| 2021-11-12 | $648.98 | O'Reilly Automotive, Inc. Q3 FY21 results | 2.15 | +0.10 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.0% | +55.0pp | +37.1% | ✓ |
+| 2021-11-19 | $636.17 | O'Reilly Automotive, Inc. Q3 FY21 results | 2.15 | +0.22 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.2% | +53.4pp | +40.3% | ✓ |
+| 2021-11-26 | $635.73 | O'Reilly Automotive, Inc. Q3 FY21 results | 2.15 | +0.24 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.3% | +53.3pp | +40.7% | ✓ |
+| 2021-12-03 | $659.18 | O'Reilly Automotive, Inc. Q3 FY21 results | 2.15 | -0.08 | 0.56x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +48.7% | +44.7pp | +36.1% | ✗ |
+| 2021-12-10 | $682.37 | O'Reilly Automotive, Inc. Q3 FY21 results | 2.15 | -0.26 | 0.68x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +38.6% | +38.2pp | +31.9% | ✗ |
+| 2021-12-17 | $676.07 | O'Reilly Automotive, Inc. Q3 FY21 results | 2.15 | -0.22 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +40.8% | +35.9pp | +33.5% | ✗ |
+| 2021-12-23 | $679.42 | O'Reilly Automotive, Inc. Q3 FY21 results | 2.15 | -0.24 | 0.67x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +40.1% | +36.7pp | +33.3% | ✗ |
+| 2021-12-31 | $706.23 | O'Reilly Automotive, Inc. Q3 FY21 results | 2.15 | -0.43 | 0.82x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +34.5% | +31.7pp | +28.4% | ✗ |
