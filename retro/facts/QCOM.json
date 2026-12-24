@@ -549,6 +549,209 @@
    "title": "Qualcomm 8-K of November 13, 2017: Broadcom's proposal rejected (exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/804328/000119312517340001/0001193125-17-340001.txt",
    "supports": "the rejection, no guided number"
+  },
+  "QC79": {
+   "published": "2018-02-01",
+   "filed": "accepted 2018-01-31 16:06 ET (after the close); public before the open of 2018-02-01",
+   "title": "Qualcomm Q1 FY18 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894918000010/0001728949-18-000010.txt",
+   "supports": "the Q1 FY18 statement of operations and balance sheet, the business outlook"
+  },
+  "QC80": {
+   "published": "2018-02-20",
+   "filed": "accepted 2018-02-20 08:00 ET (before the open); public that day",
+   "title": "Qualcomm 8-K of February 20, 2018: the raised offer for NXP (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465918010546/0001104659-18-010546.txt",
+   "supports": "the amended agreement and an estimate for fiscal 2019 that assumes the acquisition closes"
+  },
+  "QC81": {
+   "published": "2018-03-13",
+   "filed": "accepted 2018-03-12 21:47 ET (after the close); public before the open of 2018-03-13",
+   "title": "Qualcomm 8-K of March 12, 2018: the President's order on Broadcom's proposed takeover (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465918016916/0001104659-18-016916.txt",
+   "supports": "the order, no guided number"
+  },
+  "QC82": {
+   "published": "2018-04-26",
+   "filed": "accepted 2018-04-25 16:04 ET (after the close); public before the open of 2018-04-26",
+   "title": "Qualcomm Q2 FY18 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894918000038/0001728949-18-000038.txt",
+   "supports": "the Q2 FY18 statement of operations and balance sheet, the business outlook"
+  },
+  "QC83": {
+   "published": "2018-07-26",
+   "filed": "accepted 2018-07-25 16:05 ET (after the close); public before the open of 2018-07-26",
+   "title": "Qualcomm Q3 FY18 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894918000074/0001728949-18-000074.txt",
+   "supports": "the Q3 FY18 statement of operations and balance sheet, the business outlook"
+  },
+  "QC84": {
+   "published": "2018-07-26",
+   "filed": "accepted 2018-07-26 06:06 ET (before the open); public that day",
+   "title": "Qualcomm 8-K of July 26, 2018: the NXP acquisition terminated and a $30 billion repurchase program (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465918047166/0001104659-18-047166.txt",
+   "supports": "the termination, no guided number"
+  },
+  "QC85": {
+   "published": "2018-11-08",
+   "filed": "accepted 2018-11-07 16:06 ET (after the close); public before the open of 2018-11-08",
+   "title": "Qualcomm Q4 FY18 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894918000093/0001728949-18-000093.txt",
+   "supports": "the Q4 FY18 statement of operations and balance sheet, the business outlook"
+  },
+  "QC86": {
+   "published": "2018-11-08",
+   "filed": "accepted 2018-11-07 16:15 ET (after the close); public before the open of 2018-11-08",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894918000095/0001728949-18-000095.txt",
+   "supports": "the fiscal 2018 history vintage (five-year data 2014-2018, statements 2016-2018), segments"
+  },
+  "QC87": {
+   "published": "2019-01-31",
+   "filed": "accepted 2019-01-30 16:03 ET (after the close); public before the open of 2019-01-31",
+   "title": "Qualcomm Q1 FY19 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894919000011/0001728949-19-000011.txt",
+   "supports": "the Q1 FY19 statement of operations and balance sheet, the business outlook"
+  },
+  "QC88": {
+   "published": "2019-01-31",
+   "filed": "accepted 2019-01-30 16:08 ET (after the close); public before the open of 2019-01-31",
+   "title": "Qualcomm Incorporated 10-Q for the quarter ended December 30, 2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894919000012/0001728949-19-000012.txt",
+   "supports": "Note 11: fiscal 2017 and 2018, and their quarters, revised for an immaterial error"
+  },
+  "QC89": {
+   "published": "2019-04-16",
+   "filed": "accepted 2019-04-16 15:14 ET (during market hours); public before that day's close",
+   "title": "Qualcomm 8-K of April 16, 2019: the agreements with Apple (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894919000026/0001728949-19-000026.txt",
+   "supports": "the agreements, no guided range"
+  },
+  "QC90": {
+   "published": "2019-05-02",
+   "filed": "accepted 2019-05-01 16:04 ET (after the close); public before the open of 2019-05-02",
+   "title": "Qualcomm Q2 FY19 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894919000034/0001728949-19-000034.txt",
+   "supports": "the Q2 FY19 statement of operations and balance sheet, the business outlook"
+  },
+  "QC91": {
+   "published": "2019-08-01",
+   "filed": "accepted 2019-07-31 16:06 ET (after the close); public before the open of 2019-08-01",
+   "title": "Qualcomm Q3 FY19 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894919000053/0001728949-19-000053.txt",
+   "supports": "the Q3 FY19 statement of operations and balance sheet, the business outlook"
+  },
+  "QC92": {
+   "published": "2019-11-07",
+   "filed": "accepted 2019-11-06 16:03 ET (after the close); public before the open of 2019-11-07",
+   "title": "Qualcomm Q4 FY19 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894919000071/0001728949-19-000071.txt",
+   "supports": "the Q4 FY19 statement of operations and balance sheet, the business outlook"
+  },
+  "QC93": {
+   "published": "2019-11-07",
+   "filed": "accepted 2019-11-06 16:08 ET (after the close); public before the open of 2019-11-07",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894919000072/0001728949-19-000072.txt",
+   "supports": "the fiscal 2019 history vintage (five-year data 2015-2019, statements 2017-2019), segments"
+  },
+  "QC94": {
+   "published": "2020-02-06",
+   "filed": "accepted 2020-02-05 16:04 ET (after the close); public before the open of 2020-02-06",
+   "title": "Qualcomm Q1 FY20 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894920000010/0001728949-20-000010.txt",
+   "supports": "the Q1 FY20 statement of operations and balance sheet, the business outlook"
+  },
+  "QC95": {
+   "published": "2020-04-30",
+   "filed": "accepted 2020-04-29 16:12 ET (after the close); public before the open of 2020-04-30",
+   "title": "Qualcomm Q2 FY20 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894920000030/0001728949-20-000030.txt",
+   "supports": "the Q2 FY20 statement of operations and balance sheet, the business outlook"
+  },
+  "QC96": {
+   "published": "2020-04-30",
+   "filed": "accepted 2020-04-29 16:15 ET (after the close); public before the open of 2020-04-30",
+   "title": "Qualcomm Incorporated 10-Q for the quarter ended March 29, 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894920000031/0001728949-20-000031.txt",
+   "supports": "the dividend raised to $0.65 a quarter"
+  },
+  "QC97": {
+   "published": "2020-07-30",
+   "filed": "accepted 2020-07-29 16:05 ET (after the close); public before the open of 2020-07-30",
+   "title": "Qualcomm Q3 FY20 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894920000056/0001728949-20-000056.txt",
+   "supports": "the Q3 FY20 statement of operations and balance sheet, the business outlook"
+  },
+  "QC98": {
+   "published": "2020-11-05",
+   "filed": "accepted 2020-11-04 16:06 ET (after the close); public before the open of 2020-11-05",
+   "title": "Qualcomm Q4 FY20 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894920000066/0001728949-20-000066.txt",
+   "supports": "the Q4 FY20 statement of operations and balance sheet, the business outlook"
+  },
+  "QC99": {
+   "published": "2020-11-05",
+   "filed": "accepted 2020-11-04 17:19 ET (after the close); public before the open of 2020-11-05",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894920000067/0001728949-20-000067.txt",
+   "supports": "the fiscal 2020 history vintage (five-year data 2016-2020, statements 2018-2020), segments"
+  },
+  "QC100": {
+   "published": "2021-01-13",
+   "filed": "accepted 2021-01-13 09:09 ET (before the open); public that day",
+   "title": "Qualcomm 8-K of January 13, 2021: the agreement to acquire NuVia",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894921000009/0001728949-21-000009.txt",
+   "supports": "the agreement, no guided number"
+  },
+  "QC101": {
+   "published": "2021-02-04",
+   "filed": "accepted 2021-02-03 16:02 ET (after the close); public before the open of 2021-02-04",
+   "title": "Qualcomm Q1 FY21 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894921000021/0001728949-21-000021.txt",
+   "supports": "the Q1 FY21 statement of operations and balance sheet, the business outlook"
+  },
+  "QC102": {
+   "published": "2021-04-29",
+   "filed": "accepted 2021-04-28 16:01 ET (after the close); public before the open of 2021-04-29",
+   "title": "Qualcomm Q2 FY21 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894921000042/0001728949-21-000042.txt",
+   "supports": "the Q2 FY21 statement of operations and balance sheet, the business outlook"
+  },
+  "QC103": {
+   "published": "2021-04-29",
+   "filed": "accepted 2021-04-28 16:03 ET (after the close); public before the open of 2021-04-29",
+   "title": "Qualcomm Incorporated 10-Q for the quarter ended March 28, 2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894921000043/0001728949-21-000043.txt",
+   "supports": "the dividend raised to $0.68 a quarter"
+  },
+  "QC104": {
+   "published": "2021-07-29",
+   "filed": "accepted 2021-07-28 16:01 ET (after the close); public before the open of 2021-07-29",
+   "title": "Qualcomm Q3 FY21 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894921000065/0001728949-21-000065.txt",
+   "supports": "the Q3 FY21 statement of operations and balance sheet, the business outlook"
+  },
+  "QC105": {
+   "published": "2021-10-05",
+   "filed": "accepted 2021-10-04 17:21 ET (after the close); public before the open of 2021-10-05",
+   "title": "Qualcomm 8-K of October 4, 2021: the agreement on Veoneer (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000110465921122578/0001104659-21-122578.txt",
+   "supports": "the agreement, no guided number"
+  },
+  "QC106": {
+   "published": "2021-11-04",
+   "filed": "accepted 2021-11-03 16:05 ET (after the close); public before the open of 2021-11-04",
+   "title": "Qualcomm Q4 FY21 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894921000075/0001728949-21-000075.txt",
+   "supports": "the Q4 FY21 statement of operations and balance sheet, the business outlook"
+  },
+  "QC107": {
+   "published": "2021-11-04",
+   "filed": "accepted 2021-11-03 16:06 ET (after the close); public before the open of 2021-11-04",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894921000076/0001728949-21-000076.txt",
+   "supports": "the fiscal 2021 history vintage (statements 2019-2021; no five-year data), segments"
   }
  },
  "fiscal_calendar": {
@@ -2409,6 +2612,930 @@
     "ECOMMERCE": "the word does not appear in it",
     "STREAMING": "it is named as a use of faster mobile networks ('5G is also expected to enhance mobile broadband services, including ultra-high definition (4K) video streaming and augmented and virtual reality') and as a kind of protocol",
     "ENERGY_TRANSITION": "it does not speak of climate, fossil fuels or decarbonisation"
+   }
+  },
+  {
+   "published": "2018-11-08",
+   "published_note": "FY2018 10-K",
+   "sources": [
+    "QC86",
+    "QC40",
+    "QC45",
+    "QC51",
+    "QC57",
+    "QC64",
+    "QC72",
+    "QC77"
+   ],
+   "fy_label": "FY18",
+   "company": "QUALCOMM Incorporated",
+   "exchange": "Nasdaq",
+   "fiscal_year": "ends on the last Sunday in September",
+   "weeks": 53,
+   "kind": "DURABLE",
+   "why": "'QCT develops and supplies integrated circuits (also known as chips or chipsets) and system software based on CDMA, OFDMA and other technologies for use in mobile devices, wireless networks, devices used in IoT, broadband gateway equipment, consumer electronic devices and automotive telematics and infotainment systems.' Chips: 'The industry in which QCT operates is intensely competitive.' 'Our QCT segment derives a significant portion of its revenues from a small number of customers, and we expect this trend to continue in the foreseeable future.' Licensing: 'our QTL segment derives a significant portion of its revenues from a limited number of licensees, which increasingly includes a small number of Chinese OEMs'; 'The enforcement and protection of our intellectual property rights may be expensive, could fail to prevent misappropriation or unauthorized use of our intellectual property rights' 'In fiscal 2018, QCT shipped approximately 855 million MSM™ integrated circuits for wireless devices worldwide, compared to approximately 804 million and 842 million in fiscal 2017 and 2016, respectively.' 'Revenues in fiscal 2018 were negatively impacted by our continued dispute with Apple and its contract manufacturers, partially offset by $600 million paid under an interim agreement with the other licensee in dispute' (FY2018 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it)",
+   "business_line": "CDMA and OFDMA chipsets for wireless devices (QCT), patent licences and royalties (QTL), strategic investments (QSI)",
+   "eps_normalized": {
+    "2009": 1.07,
+    "2010": 2.12,
+    "2011": 2.7,
+    "2012": 3.06,
+    "2013": 3.91,
+    "2014": 4.4,
+    "2015": 3.22,
+    "2016": 3.81,
+    "2017": 1.65
+   },
+   "eps_sources": {
+    "2009": "QC51",
+    "2010": "QC57",
+    "2011": "QC64",
+    "2012": "QC72",
+    "2013": "QC77",
+    "2014": "QC86",
+    "2015": "QC86",
+    "2016": "QC86",
+    "2017": "QC86"
+   },
+   "eps_published": {
+    "2009": "2013-11-07",
+    "2010": "2014-11-06",
+    "2011": "2015-11-05",
+    "2012": "2016-11-03",
+    "2013": "2017-11-02",
+    "2014": "2018-11-08",
+    "2015": "2018-11-08",
+    "2016": "2018-11-08",
+    "2017": "2018-11-08"
+   },
+   "eps_excluded": {
+    "2018": "GAAP diluted EPS $(3.32), a loss after the charge on the US tax law ($4.03 a share), the NXP termination fee ($1.41), a European fine ($0.76) and restructuring ($0.37), net of a gain on the Taiwanese settlement ($0.48); the company's one figure without them, non-GAAP $3.69, also leaves out share-based compensation, amortization of acquired intangibles and its strategic investments (Q4 FY18 release)"
+   },
+   "revenue_usd_b": {
+    "2009": 10.387,
+    "2010": 10.982,
+    "2011": 14.957,
+    "2012": 19.121,
+    "2013": 24.866,
+    "2014": 26.487,
+    "2015": 25.281,
+    "2016": 23.554,
+    "2017": 22.291,
+    "2018": 22.732
+   },
+   "revenue_sources": {
+    "2009": "QC51",
+    "2010": "QC57",
+    "2011": "QC64",
+    "2012": "QC72",
+    "2013": "QC77",
+    "2014": "QC86",
+    "2015": "QC86",
+    "2016": "QC86",
+    "2017": "QC86",
+    "2018": "QC86"
+   },
+   "diluted_shares_m": {
+    "2009": 1673.0,
+    "2010": 1658.0,
+    "2011": 1691.0,
+    "2012": 1741.0,
+    "2013": 1754.0,
+    "2014": 1714.0,
+    "2015": 1639.0,
+    "2016": 1498.0,
+    "2017": 1490.0,
+    "2018": 1463.0
+   },
+   "shares_sources": {
+    "2009": "QC40",
+    "2010": "QC45",
+    "2011": "QC51",
+    "2012": "QC57",
+    "2013": "QC64",
+    "2014": "QC72",
+    "2015": "QC77",
+    "2016": "QC86",
+    "2017": "QC86",
+    "2018": "QC86"
+   },
+   "pe_window_start": "2008-10-01",
+   "eps_first_excluded": {},
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it (the five-year data of the FY2018 10-K for 2014-2018, earlier years from the 10-Ks before it); the ten fiscal years to the latest one, FY2018 left out as a year distorted by one-off charges (a loss); the FLO TV business is in discontinued operations: the FY2011 10-K takes it out of FY2007-FY2011; the gain of FY2014 on the sale of Omnitracs operations ($0.25 a share) is in discontinued operations too; FY2017 holds the KFTC and TFTC fines and the BlackBerry award ($1.49 a share together, the Q4 FY17 release), less than the year's EPS, so it stays (the one-off test); the company's non-GAAP figures also leave out share-based compensation, which recurs, and its strategic investments segment, so GAAP stands (the AVGO, NVDA and MU rule)",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 3.26,
+   "prev_fy_op_margin_note": "FY18 operating income $742M / revenues $22,732M (FY2018 10-K)",
+   "prev_fy_pretax_margin": 2.26,
+   "prev_fy_pretax_margin_note": "FY18 income before income taxes $513M / revenues $22,732M (FY2018 10-K)",
+   "prev_fy_gross_margin": 54.94,
+   "prev_fy_sales_growth": 2.0,
+   "tax_rate": 10.481,
+   "tax_note": "FY18 income tax expense $5,377M / pre-tax $513M (FY2018 10-K); the charge on the US tax law is in it",
+   "fcf_b": 3.111,
+   "fcf_label": "FY18",
+   "fcf_note": "operating cash flow $3,895M less capital expenditures $784M",
+   "debt_note": "short-term debt of $1,005M and long-term debt of $15,365M (FY2018 10-K)",
+   "dividend_annual": 2.48,
+   "dividend_note": "$0.62 a quarter: 'On October 23, 2018, we announced a cash dividend of $0.62 per share on our common stock, payable on December 20, 2018 to stockholders of record as of the close of business on December 6, 2018.' (FY2018 10-K)",
+   "groups": [
+    [
+     "QCT (chips)",
+     17.282,
+     4.9
+    ],
+    [
+     "QTL (licensing)",
+     5.163,
+     -19.9
+    ],
+    [
+     "QSI (strategic initiatives)",
+     0.1,
+     -11.5
+    ]
+   ],
+   "groups_basis": "FY18 segment revenues (FY2018 10-K), reconciling items of $187M left out",
+   "cash_return_text": "repurchases $22.58B in FY18; dividend $0.62 a quarter as of the FY18 10-K; 'On July 26, 2018, we announced a stock repurchase program authorizing us to repurchase up to $30 billion of our common stock.'",
+   "rows": {
+    "five_year": [
+     "Revenues | 22,732 | 22,291 | 23,554 | 25,281 | 26,487",
+     "Operating income | 742 | 2,614 | 6,495 | 5,776 | 7,550",
+     "Continuing operations | (3.32) | 1.65 | 3.81 | 3.22 | 4.40"
+    ],
+    "statement": [
+     "Total revenues | 22,732 | 22,291 | 23,554",
+     "Cost of revenues | 10,244 | 9,792 | 9,749",
+     "Research and development | 5,625 | 5,485 | 5,151",
+     "Selling, general and administrative | 2,986 | 2,658 | 2,385",
+     "Total costs and expenses | 21,990 | 19,677 | 17,059",
+     "Operating income | 742 | 2,614 | 6,495"
+    ],
+    "shares": "Diluted | 1,463 | 1,490 | 1,498",
+    "pretax": "Income before income taxes | 513 | 3,020 | 6,833",
+    "tax": "Income tax expense (Note 3) | (5,377) | (555) | (1,131)",
+    "segments": [
+     "QCT | 17,282 | 16,479 | 15,409",
+     "QTL | 5,163 | 6,445 | 7,664",
+     "QSI | 100 | 113 | 47",
+     "Reconciling items | 187 | (746) | 434",
+     "Total | 22,732 | 22,291 | 23,554"
+    ],
+    "cfo": "Net cash provided by operating activities | 3,895 | 5,001 | 7,632",
+    "capex": "Capital expenditures | (784) | (690) | (539)",
+    "repurchases": "Repurchases and retirements of common stock | (22,580) | (1,342) | (3,923)",
+    "debt": [
+     "Short-term debt | 1,005 | 2,495",
+     "Long-term debt | 15,365 | 19,398"
+    ]
+   },
+   "listing_quote": "Our common stock is traded on the NASDAQ Global Select Market (NASDAQ) under the symbol “QCOM.”",
+   "theme_readings": {
+    "CLOUD": "its two sentences with the word list it among the trends that shape competition in communications ('networking and connectivity trends (including cloud services)') and name cloud providers among those it wants to serve ('cloud providers and other industry participants')",
+    "ECOMMERCE": "the word does not appear in it",
+    "STREAMING": "it is named as a use of faster mobile networks ('enhance mobile broadband services, including ultra-high definition (4K) video streaming') and as a kind of protocol",
+    "ENERGY_TRANSITION": "it does not speak of climate, fossil fuels or decarbonisation"
+   }
+  },
+  {
+   "published": "2019-01-31",
+   "published_note": "FY2018 10-K, fiscal 2017 and 2018 as revised in the 10-Q for Q1 FY19",
+   "sources": [
+    "QC88",
+    "QC86",
+    "QC40",
+    "QC45",
+    "QC51",
+    "QC57",
+    "QC64",
+    "QC72",
+    "QC77"
+   ],
+   "fy_label": "FY18",
+   "company": "QUALCOMM Incorporated",
+   "exchange": "Nasdaq",
+   "fiscal_year": "ends on the last Sunday in September",
+   "weeks": 53,
+   "kind": "DURABLE",
+   "why": "'QCT develops and supplies integrated circuits (also known as chips or chipsets) and system software based on CDMA, OFDMA and other technologies for use in mobile devices, wireless networks, devices used in IoT, broadband gateway equipment, consumer electronic devices and automotive telematics and infotainment systems.' Chips: 'The industry in which QCT operates is intensely competitive.' 'Our QCT segment derives a significant portion of its revenues from a small number of customers, and we expect this trend to continue in the foreseeable future.' Licensing: 'our QTL segment derives a significant portion of its revenues from a limited number of licensees, which increasingly includes a small number of Chinese OEMs'; 'The enforcement and protection of our intellectual property rights may be expensive, could fail to prevent misappropriation or unauthorized use of our intellectual property rights' 'In fiscal 2018, QCT shipped approximately 855 million MSM™ integrated circuits for wireless devices worldwide, compared to approximately 804 million and 842 million in fiscal 2017 and 2016, respectively.' 'Revenues in fiscal 2018 were negatively impacted by our continued dispute with Apple and its contract manufacturers, partially offset by $600 million paid under an interim agreement with the other licensee in dispute' (FY2018 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it)",
+   "business_line": "CDMA and OFDMA chipsets for wireless devices (QCT), patent licences and royalties (QTL), strategic investments (QSI)",
+   "eps_normalized": {
+    "2009": 1.07,
+    "2010": 2.12,
+    "2011": 2.7,
+    "2012": 3.06,
+    "2013": 3.91,
+    "2014": 4.4,
+    "2015": 3.22,
+    "2016": 3.81,
+    "2017": 1.64
+   },
+   "eps_sources": {
+    "2009": "QC51",
+    "2010": "QC57",
+    "2011": "QC64",
+    "2012": "QC72",
+    "2013": "QC77",
+    "2014": "QC86",
+    "2015": "QC86",
+    "2016": "QC86",
+    "2017": "QC88"
+   },
+   "eps_published": {
+    "2009": "2013-11-07",
+    "2010": "2014-11-06",
+    "2011": "2015-11-05",
+    "2012": "2016-11-03",
+    "2013": "2017-11-02",
+    "2014": "2018-11-08",
+    "2015": "2018-11-08",
+    "2016": "2018-11-08",
+    "2017": "2019-01-31"
+   },
+   "eps_excluded": {
+    "2018": "GAAP diluted EPS $(3.39), a loss after the charge on the US tax law ($4.03 a share), the NXP termination fee ($1.41), a European fine ($0.76) and restructuring ($0.37), net of a gain on the Taiwanese settlement ($0.48); the company's one figure without them, non-GAAP $3.69, also leaves out share-based compensation, amortization of acquired intangibles and its strategic investments (Q4 FY18 release); as revised ($(3.32) before)"
+   },
+   "revenue_usd_b": {
+    "2009": 10.387,
+    "2010": 10.982,
+    "2011": 14.957,
+    "2012": 19.121,
+    "2013": 24.866,
+    "2014": 26.487,
+    "2015": 25.281,
+    "2016": 23.554,
+    "2017": 22.258,
+    "2018": 22.611
+   },
+   "revenue_sources": {
+    "2009": "QC51",
+    "2010": "QC57",
+    "2011": "QC64",
+    "2012": "QC72",
+    "2013": "QC77",
+    "2014": "QC86",
+    "2015": "QC86",
+    "2016": "QC86",
+    "2017": "QC88",
+    "2018": "QC88"
+   },
+   "diluted_shares_m": {
+    "2009": 1673.0,
+    "2010": 1658.0,
+    "2011": 1691.0,
+    "2012": 1741.0,
+    "2013": 1754.0,
+    "2014": 1714.0,
+    "2015": 1639.0,
+    "2016": 1498.0,
+    "2017": 1490.0,
+    "2018": 1463.0
+   },
+   "shares_sources": {
+    "2009": "QC40",
+    "2010": "QC45",
+    "2011": "QC51",
+    "2012": "QC57",
+    "2013": "QC64",
+    "2014": "QC72",
+    "2015": "QC77",
+    "2016": "QC86",
+    "2017": "QC86",
+    "2018": "QC86"
+   },
+   "pe_window_start": "2008-10-01",
+   "eps_first_excluded": {},
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it (the five-year data of the FY2018 10-K for 2014-2018, earlier years from the 10-Ks before it); the ten fiscal years to the latest one, FY2018 left out as a year distorted by one-off charges (a loss); the FLO TV business is in discontinued operations: the FY2011 10-K takes it out of FY2007-FY2011; the gain of FY2014 on the sale of Omnitracs operations ($0.25 a share) is in discontinued operations too; FY2017 holds the KFTC and TFTC fines and the BlackBerry award ($1.49 a share together, the Q4 FY17 release), less than the year's EPS, so it stays (the one-off test); the company's non-GAAP figures also leave out share-based compensation, which recurs, and its strategic investments segment, so GAAP stands (the AVGO, NVDA and MU rule); FY2017 and FY2018 are as revised in the 10-Q for Q1 FY19: FY2017's EPS $1.64 instead of $1.65 (10-Q for Q1 FY19, 'we identified an immaterial error related to the recognition of certain royalty revenues of our QTL (Qualcomm Technology Licensing) segment in the quarterly and annual periods in fiscal 2018 and third and fourth quarters and annual period in fiscal 2017.')",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 2.75,
+   "prev_fy_op_margin_note": "FY18 operating income $621M / revenues $22,611M, as revised (10-Q for Q1 FY19, 'we identified an immaterial error related to the recognition of certain royalty revenues of our QTL (Qualcomm Technology Licensing) segment in the quarterly and annual periods in fiscal 2018 and third and fourth quarters and annual period in fiscal 2017.')",
+   "prev_fy_pretax_margin": 1.73,
+   "prev_fy_pretax_margin_note": "FY18 income before income taxes $392M / revenues $22,611M, as revised (10-Q for Q1 FY19)",
+   "prev_fy_gross_margin": 54.69,
+   "prev_fy_sales_growth": 1.6,
+   "tax_rate": 13.663,
+   "tax_note": "FY18 income tax expense $5,356M / pre-tax $392M, as revised (10-Q for Q1 FY19); the charge on the US tax law is in it",
+   "fcf_b": 3.111,
+   "fcf_label": "FY18",
+   "fcf_note": "operating cash flow $3,895M less capital expenditures $784M",
+   "debt_note": "short-term debt of $1,005M and long-term debt of $15,365M (FY2018 10-K)",
+   "dividend_annual": 2.48,
+   "dividend_note": "$0.62 a quarter: 'On October 23, 2018, we announced a cash dividend of $0.62 per share on our common stock, payable on December 20, 2018 to stockholders of record as of the close of business on December 6, 2018.' (FY2018 10-K)",
+   "groups": [
+    [
+     "QCT (chips)",
+     17.282,
+     4.9
+    ],
+    [
+     "QTL (licensing)",
+     5.163,
+     -19.9
+    ],
+    [
+     "QSI (strategic initiatives)",
+     0.1,
+     -11.5
+    ]
+   ],
+   "groups_basis": "FY18 segment revenues (FY2018 10-K, before the revision), reconciling items of $187M left out",
+   "cash_return_text": "repurchases $22.58B in FY18; dividend $0.62 a quarter as of the FY18 10-K; 'On July 26, 2018, we announced a stock repurchase program authorizing us to repurchase up to $30 billion of our common stock.'",
+   "rows": {
+    "five_year": [
+     "Revenues | 22,732 | 22,291 | 23,554 | 25,281 | 26,487",
+     "Operating income | 742 | 2,614 | 6,495 | 5,776 | 7,550",
+     "Continuing operations | (3.32) | 1.65 | 3.81 | 3.22 | 4.40"
+    ],
+    "statement": [
+     "Total revenues | 22,732 | 22,291 | 23,554",
+     "Cost of revenues | 10,244 | 9,792 | 9,749",
+     "Research and development | 5,625 | 5,485 | 5,151",
+     "Selling, general and administrative | 2,986 | 2,658 | 2,385",
+     "Total costs and expenses | 21,990 | 19,677 | 17,059",
+     "Operating income | 742 | 2,614 | 6,495"
+    ],
+    "shares": "Diluted | 1,463 | 1,490 | 1,498",
+    "pretax": "Income before income taxes | 513 | 3,020 | 6,833",
+    "tax": "Income tax expense (Note 3) | (5,377) | (555) | (1,131)",
+    "segments": [
+     "QCT | 17,282 | 16,479 | 15,409",
+     "QTL | 5,163 | 6,445 | 7,664",
+     "QSI | 100 | 113 | 47",
+     "Reconciling items | 187 | (746) | 434",
+     "Total | 22,732 | 22,291 | 23,554"
+    ],
+    "cfo": "Net cash provided by operating activities | 3,895 | 5,001 | 7,632",
+    "capex": "Capital expenditures | (784) | (690) | (539)",
+    "repurchases": "Repurchases and retirements of common stock | (22,580) | (1,342) | (3,923)",
+    "debt": [
+     "Short-term debt | 1,005 | 2,495",
+     "Long-term debt | 15,365 | 19,398"
+    ],
+    "revision": [
+     "Total revenues | 22,732 | (121) | 22,611 | 22,291 | (33) | 22,258",
+     "Operating income | 742 | (121) | 621 | 2,614 | (33) | 2,581",
+     "Income before income taxes | 513 | (121) | 392 | 3,020 | (33) | 2,987",
+     "Income tax expense | (5,377) | 21 | (5,356) | (555) | 12 | (543)",
+     "Diluted (loss) earnings per share | (3.32) | (0.07) | (3.39) | 1.65 | (0.01) | 1.64"
+    ]
+   },
+   "listing_quote": "Our common stock is traded on the NASDAQ Global Select Market (NASDAQ) under the symbol “QCOM.”",
+   "theme_readings": {
+    "CLOUD": "its two sentences with the word list it among the trends that shape competition in communications ('networking and connectivity trends (including cloud services)') and name cloud providers among those it wants to serve ('cloud providers and other industry participants')",
+    "ECOMMERCE": "the word does not appear in it",
+    "STREAMING": "it is named as a use of faster mobile networks ('enhance mobile broadband services, including ultra-high definition (4K) video streaming') and as a kind of protocol",
+    "ENERGY_TRANSITION": "it does not speak of climate, fossil fuels or decarbonisation"
+   }
+  },
+  {
+   "published": "2019-11-07",
+   "published_note": "FY2019 10-K",
+   "sources": [
+    "QC93",
+    "QC45",
+    "QC51",
+    "QC57",
+    "QC64",
+    "QC72",
+    "QC77",
+    "QC86"
+   ],
+   "fy_label": "FY19",
+   "company": "QUALCOMM Incorporated",
+   "exchange": "Nasdaq",
+   "fiscal_year": "ends on the last Sunday in September",
+   "weeks": 52,
+   "kind": "DURABLE",
+   "why": "'QCT develops and supplies integrated circuits and system software based on CDMA, OFDMA and other technologies for use in mobile devices, wireless networks, broadband gateway equipment, consumer electronic devices, devices used in IoT and automotive telematics and infotainment systems.' Chips: 'The industry in which QCT operates is intensely competitive.' 'Our QCT segment derives a significant portion of its revenues from a small number of customers, and we expect this trend to continue in the foreseeable future.' Licensing: 'our QTL segment derives a significant portion of its revenues from a limited number of licensees, which increasingly includes a small number of Chinese OEMs'; 'The enforcement and protection of our intellectual property rights may be expensive, could fail to prevent misappropriation or unauthorized use of our intellectual property rights' 'In April 2019, we entered into settlement agreements with Apple and its contract manufacturers to dismiss all outstanding litigation between the parties. We also entered into a six-year global patent license agreement with Apple, effective as of April 1, 2019, which includes an option for Apple to extend for two additional years, and a multi-year chipset supply agreement with Apple.' (FY2019 10-K); DURABLE: the 10-K calls the semiconductor industry cyclical, not the company's own business (the AVGO and AMD reading: 'We operate in the highly cyclical semiconductor industry, which is subject to significant downturns that may adversely impact our business.' 'We expect our business to continue to be subject to cyclical downturns, even when overall economic conditions are relatively stable.')",
+   "business_line": "CDMA and OFDMA chipsets for wireless devices (QCT), patent licences and royalties (QTL), strategic investments (QSI)",
+   "eps_normalized": {
+    "2010": 2.12,
+    "2011": 2.7,
+    "2012": 3.06,
+    "2013": 3.91,
+    "2014": 4.4,
+    "2015": 3.22,
+    "2016": 3.81,
+    "2017": 1.64,
+    "2019": 3.59
+   },
+   "eps_sources": {
+    "2010": "QC57",
+    "2011": "QC64",
+    "2012": "QC72",
+    "2013": "QC77",
+    "2014": "QC86",
+    "2015": "QC93",
+    "2016": "QC93",
+    "2017": "QC93",
+    "2019": "QC93"
+   },
+   "eps_published": {
+    "2010": "2014-11-06",
+    "2011": "2015-11-05",
+    "2012": "2016-11-03",
+    "2013": "2017-11-02",
+    "2014": "2018-11-08",
+    "2015": "2019-11-07",
+    "2016": "2019-11-07",
+    "2017": "2019-11-07",
+    "2019": "2019-11-07"
+   },
+   "eps_excluded": {
+    "2018": "GAAP diluted EPS $(3.39), a loss after the charge on the US tax law ($4.03 a share), the NXP termination fee ($1.41), a European fine ($0.76) and restructuring ($0.37), net of a gain on the Taiwanese settlement ($0.48); the company's one figure without them, non-GAAP $3.69, also leaves out share-based compensation, amortization of acquired intangibles and its strategic investments (Q4 FY18 release)"
+   },
+   "revenue_usd_b": {
+    "2010": 10.982,
+    "2011": 14.957,
+    "2012": 19.121,
+    "2013": 24.866,
+    "2014": 26.487,
+    "2015": 25.281,
+    "2016": 23.554,
+    "2017": 22.258,
+    "2018": 22.611,
+    "2019": 24.273
+   },
+   "revenue_sources": {
+    "2010": "QC57",
+    "2011": "QC64",
+    "2012": "QC72",
+    "2013": "QC77",
+    "2014": "QC86",
+    "2015": "QC93",
+    "2016": "QC93",
+    "2017": "QC93",
+    "2018": "QC93",
+    "2019": "QC93"
+   },
+   "diluted_shares_m": {
+    "2010": 1658.0,
+    "2011": 1691.0,
+    "2012": 1741.0,
+    "2013": 1754.0,
+    "2014": 1714.0,
+    "2015": 1639.0,
+    "2016": 1498.0,
+    "2017": 1490.0,
+    "2018": 1463.0,
+    "2019": 1220.0
+   },
+   "shares_sources": {
+    "2010": "QC45",
+    "2011": "QC51",
+    "2012": "QC57",
+    "2013": "QC64",
+    "2014": "QC72",
+    "2015": "QC77",
+    "2016": "QC86",
+    "2017": "QC93",
+    "2018": "QC93",
+    "2019": "QC93"
+   },
+   "pe_window_start": "2009-10-01",
+   "eps_first_excluded": {},
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it (the five-year data of the FY2019 10-K for 2015-2019, earlier years from the 10-Ks before it); the ten fiscal years to the latest one, FY2018 left out as a year distorted by one-off charges (a loss); the FLO TV business is in discontinued operations: the FY2011 10-K takes it out of FY2007-FY2011; the gain of FY2014 on the sale of Omnitracs operations ($0.25 a share) is in discontinued operations too; FY2017 holds the KFTC and TFTC fines and the BlackBerry award ($1.49 a share together, the Q4 FY17 release), less than the year's EPS, so it stays (the one-off test); FY2017 is as revised for an immaterial error ($1.65 before); FY2019 holds the Apple settlement ($3.23 a share), a tax charge ($2.01) and four smaller items, $1.63 net, less than its EPS without them, so it stays; the company's non-GAAP figures also leave out share-based compensation, which recurs, and its strategic investments segment, so GAAP stands (the AVGO, NVDA and MU rule)",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 31.59,
+   "prev_fy_op_margin_note": "FY19 operating income $7,667M / revenues $24,273M (FY2019 10-K)",
+   "prev_fy_pretax_margin": 30.82,
+   "prev_fy_pretax_margin_note": "FY19 income before income taxes $7,481M / revenues $24,273M (FY2019 10-K)",
+   "prev_fy_gross_margin": 64.57,
+   "prev_fy_sales_growth": 7.4,
+   "tax_rate": 0.414,
+   "tax_note": "FY19 income tax expense $3,095M / pre-tax $7,481M (FY2019 10-K)",
+   "fcf_b": 6.399,
+   "fcf_label": "FY19",
+   "fcf_note": "operating cash flow $7,286M less capital expenditures $887M",
+   "debt_note": "short-term debt of $2,496M and long-term debt of $13,437M (FY2019 10-K)",
+   "dividend_annual": 2.48,
+   "dividend_note": "$0.62 a quarter: 'On October 15, 2019, we announced a cash dividend of $0.62 per share on our common stock, payable on December 19, 2019 to stockholders of record as of the close of business on December 5, 2019.' (FY2019 10-K)",
+   "groups": [
+    [
+     "QCT (chips)",
+     14.639,
+     -15.3
+    ],
+    [
+     "QTL (licensing)",
+     4.591,
+     -8.9
+    ],
+    [
+     "QSI (strategic initiatives)",
+     0.152,
+     52.0
+    ]
+   ],
+   "groups_basis": "FY19 segment revenues (FY2019 10-K), reconciling items of $4,891M left out, most of them the Apple settlement",
+   "cash_return_text": "repurchases $1.79B in FY19; dividend $0.62 a quarter as of the FY19 10-K; 'On July 26, 2018, we announced a stock repurchase program authorizing us to repurchase up to $30 billion of our common stock.'",
+   "rows": {
+    "five_year": [
+     "Revenues (2) | 24,273 | 22,611 | 22,258 | 23,554 | 25,281",
+     "Operating income | 7,667 | 621 | 2,581 | 6,495 | 5,776",
+     "Diluted earnings (loss) per share attributable to Qualcomm: | 3.59 | (3.39) | 1.64 | 3.81 | 3.22"
+    ],
+    "statement": [
+     "Total revenues | 24,273 | 22,611 | 22,258",
+     "Cost of revenues | 8,599 | 10,244 | 9,792",
+     "Research and development | 5,398 | 5,625 | 5,485",
+     "Selling, general and administrative | 2,195 | 2,986 | 2,658",
+     "Total costs and expenses | 16,606 | 21,990 | 19,677",
+     "Operating income | 7,667 | 621 | 2,581"
+    ],
+    "shares": "Diluted | 1,220 | 1,463 | 1,490",
+    "pretax": "Income before income taxes | 7,481 | 392 | 2,987",
+    "tax": "Income tax expense | (3,095) | (5,356) | (543)",
+    "segments": [
+     "QCT | 14,639 | 17,282 | 16,479",
+     "QTL | 4,591 | 5,042 | 6,412",
+     "QSI | 152 | 100 | 113",
+     "Reconciling items | 4,891 | 187 | (746)",
+     "Total | 24,273 | 22,611 | 22,258"
+    ],
+    "cfo": "Net cash provided by operating activities | 7,286 | 3,908 | 5,001",
+    "capex": "Capital expenditures | (887) | (784) | (690)",
+    "repurchases": "Repurchases and retirements of common stock | (1,793) | (22,580) | (1,342)",
+    "debt": [
+     "Short-term debt | 2,496 | 1,005",
+     "Long-term debt | 13,437 | 15,365"
+    ]
+   },
+   "listing_quote": "Our common stock is traded on the NASDAQ Global Select Market (NASDAQ) under the symbol “QCOM.”",
+   "theme_readings": {
+    "CLOUD": "its three sentences with the word name it as a use of faster mobile networks ('near-instant access to cloud services'), as a trend that shapes competition ('networking and connectivity trends (including cloud services)') and cloud providers among those it wants to serve ('cloud providers and other industry participants')",
+    "ECOMMERCE": "the word does not appear in it",
+    "STREAMING": "it is named as a use of mobile networks and phones ('enhance mobile broadband services, including ultra-high definition (4K) video streaming') and as a kind of protocol",
+    "EV": "its one sentence with the words is about a gain on 'the sale of certain assets related to wireless electric vehicle charging applications'",
+    "ENERGY_TRANSITION": "it does not speak of climate, fossil fuels or decarbonisation",
+    "CRYPTO": "it does not speak of crypto currencies or blockchains"
+   }
+  },
+  {
+   "published": "2020-11-05",
+   "published_note": "FY2020 10-K",
+   "sources": [
+    "QC99",
+    "QC51",
+    "QC57",
+    "QC64",
+    "QC72",
+    "QC77",
+    "QC86",
+    "QC93"
+   ],
+   "fy_label": "FY20",
+   "company": "QUALCOMM Incorporated",
+   "exchange": "Nasdaq",
+   "fiscal_year": "ends on the last Sunday in September",
+   "weeks": 52,
+   "kind": "DURABLE",
+   "why": "'QCT develops and supplies integrated circuits and system software based on 3G/4G/5G and other technologies for use in mobile devices, wireless networks, broadband gateway equipment, consumer electronic devices, other devices used in IoT and automotive systems for telematics and infotainment.' Chips: 'The industry in which QCT operates is intensely competitive.' 'We derive a significant portion of our revenues from a small number of customers, and particularly from their sale of premium tier devices, and we expect this trend to continue in the foreseeable future.' Licensing: 'The enforcement and protection of our intellectual property may be expensive, could fail to prevent misappropriation or unauthorized use of our intellectual property' 'In July 2020, we entered into a settlement agreement with Huawei to resolve our prior dispute related to our license agreement that expired on December 31, 2019.' (FY2020 10-K); DURABLE: the 10-K calls the semiconductor industry cyclical, not the company's own business (the AVGO and AMD reading: 'We operate in the highly cyclical semiconductor industry, which is subject to significant downturns.' 'We expect our business to continue to be subject to such cyclical downturns.')",
+   "business_line": "3G, 4G and 5G chipsets for mobile and other connected devices (QCT), patent licences and royalties (QTL), strategic investments (QSI)",
+   "eps_normalized": {
+    "2011": 2.7,
+    "2012": 3.06,
+    "2013": 3.91,
+    "2014": 4.4,
+    "2015": 3.22,
+    "2016": 3.81,
+    "2017": 1.64,
+    "2019": 3.59,
+    "2020": 4.52
+   },
+   "eps_sources": {
+    "2011": "QC64",
+    "2012": "QC72",
+    "2013": "QC77",
+    "2014": "QC86",
+    "2015": "QC93",
+    "2016": "QC99",
+    "2017": "QC99",
+    "2019": "QC99",
+    "2020": "QC99"
+   },
+   "eps_published": {
+    "2011": "2015-11-05",
+    "2012": "2016-11-03",
+    "2013": "2017-11-02",
+    "2014": "2018-11-08",
+    "2015": "2019-11-07",
+    "2016": "2020-11-05",
+    "2017": "2020-11-05",
+    "2019": "2020-11-05",
+    "2020": "2020-11-05"
+   },
+   "eps_excluded": {
+    "2018": "GAAP diluted EPS $(3.39), a loss after the charge on the US tax law ($4.03 a share), the NXP termination fee ($1.41), a European fine ($0.76) and restructuring ($0.37), net of a gain on the Taiwanese settlement ($0.48); the company's one figure without them, non-GAAP $3.69, also leaves out share-based compensation, amortization of acquired intangibles and its strategic investments (Q4 FY18 release)"
+   },
+   "revenue_usd_b": {
+    "2011": 14.957,
+    "2012": 19.121,
+    "2013": 24.866,
+    "2014": 26.487,
+    "2015": 25.281,
+    "2016": 23.554,
+    "2017": 22.258,
+    "2018": 22.611,
+    "2019": 24.273,
+    "2020": 23.531
+   },
+   "revenue_sources": {
+    "2011": "QC64",
+    "2012": "QC72",
+    "2013": "QC77",
+    "2014": "QC86",
+    "2015": "QC93",
+    "2016": "QC99",
+    "2017": "QC99",
+    "2018": "QC99",
+    "2019": "QC99",
+    "2020": "QC99"
+   },
+   "diluted_shares_m": {
+    "2011": 1691.0,
+    "2012": 1741.0,
+    "2013": 1754.0,
+    "2014": 1714.0,
+    "2015": 1639.0,
+    "2016": 1498.0,
+    "2017": 1490.0,
+    "2018": 1463.0,
+    "2019": 1220.0,
+    "2020": 1149.0
+   },
+   "shares_sources": {
+    "2011": "QC51",
+    "2012": "QC57",
+    "2013": "QC64",
+    "2014": "QC72",
+    "2015": "QC77",
+    "2016": "QC86",
+    "2017": "QC93",
+    "2018": "QC99",
+    "2019": "QC99",
+    "2020": "QC99"
+   },
+   "pe_window_start": "2010-10-01",
+   "eps_first_excluded": {},
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it (the five-year data of the FY2020 10-K for 2016-2020, earlier years from the 10-Ks before it); the ten fiscal years to the latest one, FY2018 left out as a year distorted by one-off charges (a loss); the FLO TV business is in discontinued operations: the FY2011 10-K takes it out of FY2007-FY2011; the gain of FY2014 on the sale of Omnitracs operations ($0.25 a share) is in discontinued operations too; FY2017 holds the KFTC and TFTC fines and the BlackBerry award ($1.49 a share together, the Q4 FY17 release), less than the year's EPS, so it stays (the one-off test); FY2017 is as revised for an immaterial error ($1.65 before); FY2019 holds the Apple settlement ($3.23 a share), a tax charge ($2.01) and four smaller items, $1.63 net, less than its EPS without them, so it stays; FY2020 holds $1.37 a share on the agreements with Huawei, less than half its EPS, so it stays; the company's non-GAAP figures also leave out share-based compensation, which recurs, and its strategic investments segment, so GAAP stands (the AVGO, NVDA and MU rule)",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 26.58,
+   "prev_fy_op_margin_note": "FY20 operating income $6,255M / revenues $23,531M (FY2020 10-K)",
+   "prev_fy_pretax_margin": 24.3,
+   "prev_fy_pretax_margin_note": "FY20 income before income taxes $5,719M / revenues $23,531M (FY2020 10-K)",
+   "prev_fy_gross_margin": 60.67,
+   "prev_fy_sales_growth": -3.1,
+   "tax_rate": 0.091,
+   "tax_note": "FY20 income tax expense $521M / pre-tax $5,719M (FY2020 10-K)",
+   "fcf_b": 4.407,
+   "fcf_label": "FY20",
+   "fcf_note": "operating cash flow $5,814M less capital expenditures $1,407M",
+   "debt_note": "short-term debt of $500M and long-term debt of $15,226M (FY2020 10-K)",
+   "dividend_annual": 2.6,
+   "dividend_note": "$0.65 a quarter: 'On October 14, 2020, we announced a cash dividend of $0.65 per share on our common stock, payable on December 17, 2020 to stockholders of record as of the close of business on December 3, 2020.' (FY2020 10-K)",
+   "groups": [
+    [
+     "QCT (chips)",
+     16.493,
+     12.7
+    ],
+    [
+     "QTL (licensing)",
+     5.028,
+     9.5
+    ],
+    [
+     "QSI (strategic initiatives)",
+     0.036,
+     -76.3
+    ]
+   ],
+   "groups_basis": "FY20 segment revenues (FY2020 10-K), reconciling items of $1,974M left out, most of them the Huawei settlement and royalties of two earlier quarters",
+   "cash_return_text": "repurchases $2.45B in FY20; dividend $0.65 a quarter as of the FY20 10-K; 'On July 26, 2018, we announced a stock repurchase program authorizing us to repurchase up to $30 billion of our common stock.'",
+   "rows": {
+    "five_year": [
+     "Revenues (2) | 23,531 | 24,273 | 22,611 | 22,258 | 23,554",
+     "Operating income (2) | 6,255 | 7,667 | 621 | 2,581 | 6,495",
+     "Diluted earnings (loss) per share attributable to Qualcomm | 4.52 | 3.59 | (3.39) | 1.64 | 3.81"
+    ],
+    "statement": [
+     "Total revenues | 23,531 | 24,273 | 22,611",
+     "Cost of revenues | 9,255 | 8,599 | 10,244",
+     "Research and development | 5,975 | 5,398 | 5,625",
+     "Selling, general and administrative | 2,074 | 2,195 | 2,986",
+     "Total costs and expenses | 17,276 | 16,606 | 21,990",
+     "Operating income | 6,255 | 7,667 | 621"
+    ],
+    "shares": "Diluted | 1,149 | 1,220 | 1,463",
+    "pretax": "Income before income taxes | 5,719 | 7,481 | 392",
+    "tax": "Income tax expense | (521) | (3,095) | (5,356)",
+    "segments": [
+     "QCT | 16,493 | 14,639 | 17,282",
+     "QTL | 5,028 | 4,591 | 5,042",
+     "QSI | 36 | 152 | 100",
+     "Reconciling items | 1,974 | 4,891 | 187",
+     "Total | 23,531 | 24,273 | 22,611"
+    ],
+    "cfo": "Net cash provided by operating activities | 5,814 | 7,286 | 3,908",
+    "capex": "Capital expenditures | (1,407) | (887) | (784)",
+    "repurchases": "Repurchases and retirements of common stock | (2,450) | (1,793) | (22,580)",
+    "debt": [
+     "Short-term debt | 500 | 2,496",
+     "Long-term debt | 15,226 | 13,437"
+    ]
+   },
+   "listing_quote": "Our common stock is traded on the NASDAQ Global Select Market (NASDAQ) under the symbol “QCOM.”",
+   "theme_readings": {
+    "CLOUD": "it names the cloud as a use of faster mobile networks ('near-instantaneous access to cloud services'), cloud providers among its partners, and a small business of its own in a nonreportable segment ('our cloud AI inference processing initiative')",
+    "ECOMMERCE": "its one sentence with the word names it among the uses of mobile networks ('applications and services used today, including e-commerce, video streaming')",
+    "STREAMING": "it is named as a use of mobile networks and phones ('ultra-high definition (4K) video streaming and sharing') and as a kind of protocol",
+    "EV": "its one sentence with the words is about a gain on 'the sale of certain assets related to wireless electric vehicle charging applications'",
+    "ENERGY_TRANSITION": "it speaks of climate change as a source of rules and physical risk to its plants ('Climate change concerns and the potential resulting environmental impact may result in new environmental, health and safety laws and regulations'), not of fossil fuels",
+    "CRYPTO": "it does not speak of crypto currencies or blockchains"
+   }
+  },
+  {
+   "published": "2021-11-04",
+   "published_note": "FY2021 10-K",
+   "sources": [
+    "QC107",
+    "QC57",
+    "QC64",
+    "QC72",
+    "QC77",
+    "QC86",
+    "QC93",
+    "QC99"
+   ],
+   "fy_label": "FY21",
+   "company": "QUALCOMM Incorporated",
+   "exchange": "Nasdaq",
+   "fiscal_year": "ends on the last Sunday in September",
+   "weeks": 52,
+   "kind": "DURABLE",
+   "why": "'QCT develops and supplies integrated circuits and system software based on 3G/4G/5G and other technologies, including RFFE, for use in mobile devices, automotive systems for telematics, connectivity and digital cockpit (also known as infotainment) and IoT including wireless networks, broadband gateway equipment, consumer electronic devices and industrial devices.' Chips: 'The industry in which QCT operates is intensely competitive.' 'We derive a significant portion of our revenues from a small number of customers and licensees, and particularly from their sale of premium tier devices, and we expect this trend to continue in the foreseeable future.' Licensing: 'The enforcement and protection of our intellectual property may be expensive, could fail to prevent misappropriation or unauthorized use of our intellectual property' (FY2021 10-K); DURABLE: the 10-K calls the semiconductor industry cyclical, not the company's own business (the AVGO and AMD reading: 'We operate in the highly cyclical semiconductor industry, which is subject to significant downturns.' 'We expect our business to continue to be subject to such cyclical downturns.')",
+   "business_line": "3G, 4G and 5G chipsets for mobile and other connected devices (QCT), patent licences and royalties (QTL), strategic investments (QSI)",
+   "eps_normalized": {
+    "2012": 3.06,
+    "2013": 3.91,
+    "2014": 4.4,
+    "2015": 3.22,
+    "2016": 3.81,
+    "2017": 1.64,
+    "2019": 3.59,
+    "2020": 4.52,
+    "2021": 7.87
+   },
+   "eps_sources": {
+    "2012": "QC72",
+    "2013": "QC77",
+    "2014": "QC86",
+    "2015": "QC93",
+    "2016": "QC99",
+    "2017": "QC99",
+    "2019": "QC107",
+    "2020": "QC107",
+    "2021": "QC107"
+   },
+   "eps_published": {
+    "2012": "2016-11-03",
+    "2013": "2017-11-02",
+    "2014": "2018-11-08",
+    "2015": "2019-11-07",
+    "2016": "2020-11-05",
+    "2017": "2020-11-05",
+    "2019": "2021-11-04",
+    "2020": "2021-11-04",
+    "2021": "2021-11-04"
+   },
+   "eps_excluded": {
+    "2018": "GAAP diluted EPS $(3.39), a loss after the charge on the US tax law ($4.03 a share), the NXP termination fee ($1.41), a European fine ($0.76) and restructuring ($0.37), net of a gain on the Taiwanese settlement ($0.48); the company's one figure without them, non-GAAP $3.69, also leaves out share-based compensation, amortization of acquired intangibles and its strategic investments (Q4 FY18 release)"
+   },
+   "revenue_usd_b": {
+    "2012": 19.121,
+    "2013": 24.866,
+    "2014": 26.487,
+    "2015": 25.281,
+    "2016": 23.554,
+    "2017": 22.258,
+    "2018": 22.611,
+    "2019": 24.273,
+    "2020": 23.531,
+    "2021": 33.566
+   },
+   "revenue_sources": {
+    "2012": "QC72",
+    "2013": "QC77",
+    "2014": "QC86",
+    "2015": "QC93",
+    "2016": "QC99",
+    "2017": "QC99",
+    "2018": "QC99",
+    "2019": "QC107",
+    "2020": "QC107",
+    "2021": "QC107"
+   },
+   "diluted_shares_m": {
+    "2012": 1741.0,
+    "2013": 1754.0,
+    "2014": 1714.0,
+    "2015": 1639.0,
+    "2016": 1498.0,
+    "2017": 1490.0,
+    "2018": 1463.0,
+    "2019": 1220.0,
+    "2020": 1149.0,
+    "2021": 1149.0
+   },
+   "shares_sources": {
+    "2012": "QC57",
+    "2013": "QC64",
+    "2014": "QC72",
+    "2015": "QC77",
+    "2016": "QC86",
+    "2017": "QC93",
+    "2018": "QC99",
+    "2019": "QC107",
+    "2020": "QC107",
+    "2021": "QC107"
+   },
+   "pe_window_start": "2011-10-01",
+   "eps_first_excluded": {},
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it (the statements of the FY2021 10-K for 2019-2021, which has no five-year data, the FY2020 10-K's for 2016-2018, earlier years from the 10-Ks before it); the ten fiscal years to the latest one, FY2018 left out as a year distorted by one-off charges (a loss); the gain of FY2014 on the sale of Omnitracs operations ($0.25 a share) is in discontinued operations too; FY2017 holds the KFTC and TFTC fines and the BlackBerry award ($1.49 a share together, the Q4 FY17 release), less than the year's EPS, so it stays (the one-off test); FY2017 is as revised for an immaterial error ($1.65 before); FY2019 holds the Apple settlement ($3.23 a share), a tax charge ($2.01) and four smaller items, $1.63 net, less than its EPS without them, so it stays; FY2020 holds $1.37 a share on the agreements with Huawei, less than half its EPS, so it stays; the company's non-GAAP figures also leave out share-based compensation, which recurs, and its strategic investments segment, so GAAP stands (the AVGO, NVDA and MU rule)",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 29.16,
+   "prev_fy_op_margin_note": "FY21 operating income $9,789M / revenues $33,566M (FY2021 10-K)",
+   "prev_fy_pretax_margin": 30.61,
+   "prev_fy_pretax_margin_note": "FY21 income before income taxes $10,274M / revenues $33,566M (FY2021 10-K)",
+   "prev_fy_gross_margin": 57.51,
+   "prev_fy_sales_growth": 42.6,
+   "tax_rate": 0.12,
+   "tax_note": "FY21 income tax expense $1,231M / pre-tax $10,274M (FY2021 10-K)",
+   "fcf_b": 8.648,
+   "fcf_label": "FY21",
+   "fcf_note": "operating cash flow $10,536M less capital expenditures $1,888M",
+   "debt_note": "short-term debt of $2,044M and long-term debt of $13,701M (FY2021 10-K)",
+   "dividend_annual": 2.72,
+   "dividend_note": "$0.68 a quarter: 'On October 13, 2021, we announced a cash dividend of $0.68 per share on our common stock, payable on December 16, 2021 to stockholders of record as of the close of business on December 2, 2021.' (FY2021 10-K)",
+   "groups": [
+    [
+     "QCT (chips)",
+     27.019,
+     63.8
+    ],
+    [
+     "QTL (licensing)",
+     6.32,
+     25.7
+    ],
+    [
+     "QSI (strategic initiatives)",
+     0.045,
+     25.0
+    ]
+   ],
+   "groups_basis": "FY21 segment revenues (FY2021 10-K), reconciling items of $182M left out",
+   "cash_return_text": "repurchases $3.37B in FY21; dividend $0.68 a quarter as of the FY21 10-K; 'On October 12, 2021, we announced a new $10.0 billion stock repurchase authorization, which is in addition to the remaining repurchase authority of $0.9 billion under the aforementioned program.'",
+   "rows": {
+    "five_year": [
+     "Total revenues | 33,566 | 23,531 | 24,273",
+     "Operating income | 9,789 | 6,255 | 7,667",
+     "Diluted earnings per share | 7.87 | 4.52 | 3.59"
+    ],
+    "statement": [
+     "Total revenues | 33,566 | 23,531 | 24,273",
+     "Cost of revenues | 14,262 | 9,255 | 8,599",
+     "Research and development | 7,176 | 5,975 | 5,398",
+     "Selling, general and administrative | 2,339 | 2,074 | 2,195",
+     "Total costs and expenses | 23,777 | 17,276 | 16,606",
+     "Operating income | 9,789 | 6,255 | 7,667"
+    ],
+    "shares": "Diluted | 1,149 | 1,149 | 1,220",
+    "pretax": "Income before income taxes | 10,274 | 5,719 | 7,481",
+    "tax": "Income tax expense | (1,231) | (521) | (3,095)",
+    "segments": [
+     "QCT | 27,019 | 16,493 | 14,639",
+     "QTL | 6,320 | 5,028 | 4,591",
+     "QSI | 45 | 36 | 152",
+     "Reconciling items | 182 | 1,974 | 4,891",
+     "Total | 33,566 | 23,531 | 24,273"
+    ],
+    "cfo": "Net cash provided by operating activities | 10,536 | 5,814 | 7,286",
+    "capex": "Capital expenditures | (1,888) | (1,407) | (887)",
+    "repurchases": "Repurchases and retirements of common stock | (3,366) | (2,450) | (1,793)",
+    "debt": [
+     "Short-term debt | 2,044 | 500",
+     "Long-term debt | 13,701 | 15,226"
+    ]
+   },
+   "listing_quote": "Our common stock is traded on the NASDAQ Global Select Market (NASDAQ) under the symbol “QCOM.”",
+   "theme_readings": {
+    "CLOUD": "it names the cloud as a use of faster mobile networks ('near-instantaneous access to cloud services'), cloud providers among its partners, and a small business of its own in a nonreportable segment ('our cloud AI inference processing initiative')",
+    "ECOMMERCE": "its two sentences with the word name it among the uses of mobile networks and phones ('applications and services used today, including e-commerce, video streaming')",
+    "STREAMING": "it is named as a use of mobile networks and phones ('ultra-high definition (4K) video streaming and sharing') and as a kind of protocol",
+    "EV": "its one sentence with the words is about a gain on 'the sale of certain assets related to wireless electric vehicle charging applications'",
+    "ENERGY_TRANSITION": "it speaks of climate change in its disclosures and as a use of its networks ('We believe that 5G can also help manage and improve the sustainability trajectory of our planet'), not of fossil fuels",
+    "CRYPTO": "it does not speak of crypto currencies or blockchains"
    }
   }
  ],
@@ -6048,6 +7175,1391 @@
      "Income tax expense | (266) | (361) | (555) | (1,131)"
     ]
    }
+  },
+  {
+   "quarter": "Q1 FY18",
+   "fy": 2018,
+   "q": 1,
+   "published": "2018-02-01",
+   "source": "QC79",
+   "release": "January 31",
+   "release_time": "after the close on January 31: 8-K accepted 2018-01-31 16:06 ET; public before the open of the next trading day 2018-02-01",
+   "period_end": "2017-12-24",
+   "raw": {
+    "sales_m": 6068.0,
+    "sales_prior_m": 5999.0,
+    "sales_prev_q_m": 5905.0,
+    "gross_profit_m": 3405.0,
+    "gross_profit_prior_m": 3556.0,
+    "opex_m": 2193.0,
+    "opex_prior_m": 1902.0,
+    "op_income_m": 29.0,
+    "op_income_prior_m": 778.0,
+    "inventory_m": 1872.0,
+    "inventory_prior_m": 1910.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 6,068 | 5,999",
+     "Cost of revenues | 2,663 | 2,443",
+     "Research and development | 1,420 | 1,311",
+     "Selling, general and administrative | 773 | 591",
+     "Total costs and expenses | 6,039 | 5,221",
+     "Operating income | 29 | 778"
+    ],
+    "eps": "Diluted (loss) earnings per share attributable to Qualcomm | (4.03) | 0.46",
+    "shares": "Diluted | 1,477 | 1,495",
+    "inventories": "Inventories | 1,872 | 2,035",
+    "cash": "Cash and cash equivalents | 33,362 | 35,029",
+    "marketable": [
+     "Marketable securities | 2,041 | 2,279",
+     "Marketable securities | 4,447 | 1,270"
+    ],
+    "segments": [
+     "Revenues | $4,651 | $4,101 | +13% | $4,650 | —%",
+     "EBT 1 | $955 | $724 | +32% | $973 | (2%)",
+     "Revenues | $1,299 | $1,811 | (28%) | $1,213 | +7%",
+     "EBT | $887 | $1,532 | (42%) | $829 | +7%"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC73",
+    "row": "Inventories | 1,910 | 1,556"
+   },
+   "sales_prev_q_row": {
+    "source": "QC76",
+    "row": "Total revenues | 5,905 | 6,184 | 22,291 | 23,554"
+   },
+   "extra_sources": [
+    "QC73",
+    "QC76"
+   ],
+   "sales_b": 6.068,
+   "sales_pct": 1.2,
+   "seq_pct": 2.8,
+   "gross_margin": 56.11,
+   "gross_margin_bp": -316.3,
+   "op_margin": 0.48,
+   "op_margin_bp": -1249.1,
+   "opex_pct": 15.3,
+   "opex_gap_pp": 14.1,
+   "inventory_b": 1.872,
+   "inventory_pct": -2.0,
+   "inventory_gap_pp": -3.1,
+   "eps_q": -4.03,
+   "eps_q_prior": 0.46,
+   "diluted_shares_m": 1477.0,
+   "cash_b": 39.85,
+   "sales_note": "revenues $6,068M vs $5,999M a year earlier, $5,905M the quarter before; segments: chips (QCT) revenue $4,651M, earnings before taxes $955M; licensing (QTL) $1,299M, $887M",
+   "inventory_note": "inventories $1,872M (2017-12-24) vs $1,910M a year earlier",
+   "eps_note": "GAAP diluted EPS $(4.03) vs $0.46; operating income is after $1,183M of other operating expenses, as published",
+   "shares_note": "diluted shares 1,477M",
+   "note": "'$6.0 billion charge, or ($4.03) per share, relating to the enactment of the Tax Cuts and Jobs Act (the Tax Legislation) in the United States (U.S.)' '$1.2 billion charge, or ($0.76) per share, for the fine imposed by the European Commission (EC), for which we intend to provide a financial guarantee to satisfy the obligation.' (Q1 FY18 release)",
+   "next_print": "Q2 FY18 print (April)"
+  },
+  {
+   "quarter": "Q2 FY18",
+   "fy": 2018,
+   "q": 2,
+   "published": "2018-04-26",
+   "source": "QC82",
+   "release": "April 25",
+   "release_time": "after the close on April 25: 8-K accepted 2018-04-25 16:04 ET; public before the open of the next trading day 2018-04-26",
+   "period_end": "2018-03-25",
+   "raw": {
+    "sales_m": 5261.0,
+    "sales_prior_m": 5016.0,
+    "sales_prev_q_m": 6068.0,
+    "gross_profit_m": 3022.0,
+    "gross_profit_prior_m": 2808.0,
+    "opex_m": 2271.0,
+    "opex_prior_m": 2001.0,
+    "op_income_m": 441.0,
+    "op_income_prior_m": 729.0,
+    "inventory_m": 1797.0,
+    "inventory_prior_m": 2066.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 5,261 | 5,016 | 11,329 | 11,015",
+     "Cost of revenues | 2,239 | 2,208 | 4,902 | 4,651",
+     "Research and development | 1,402 | 1,386 | 2,822 | 2,697",
+     "Selling, general and administrative | 869 | 615 | 1,641 | 1,206",
+     "Total costs and expenses | 4,820 | 4,287 | 10,858 | 9,508",
+     "Operating income | 441 | 729 | 471 | 1,507"
+    ],
+    "eps": "Diluted earnings (loss) per share | 0.24 | 0.50 | (3.78) | 0.96",
+    "shares": "Diluted | 1,494 | 1,489 | 1,479 | 1,492",
+    "inventories": "Inventories | 1,797 | 2,035",
+    "cash": "Cash and cash equivalents | 37,946 | 35,029",
+    "marketable": [
+     "Marketable securities | 1,625 | 2,279",
+     "Marketable securities | 35 | 1,270"
+    ],
+    "segments": [
+     "Revenues | $3,897 | $3,676 | +6% | $4,651 | (16%)",
+     "EBT 1 | $608 | $475 | +28% | $955 | (36%)",
+     "Revenues | $1,260 | $2,249 | (44%) | $1,299 | (3%)",
+     "EBT | $850 | $1,959 | (57%) | $887 | (4%)"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC74",
+    "row": "Inventories | 2,066 | 1,556"
+   },
+   "sales_prev_q_row": {
+    "source": "QC79",
+    "row": "Total revenues | 6,068 | 5,999"
+   },
+   "extra_sources": [
+    "QC74",
+    "QC79"
+   ],
+   "sales_b": 5.261,
+   "sales_pct": 4.9,
+   "seq_pct": -13.3,
+   "gross_margin": 57.44,
+   "gross_margin_bp": 146.1,
+   "op_margin": 8.38,
+   "op_margin_bp": -615.1,
+   "opex_pct": 13.5,
+   "opex_gap_pp": 8.6,
+   "inventory_b": 1.797,
+   "inventory_pct": -13.0,
+   "inventory_gap_pp": -17.9,
+   "eps_q": 0.24,
+   "eps_q_prior": 0.5,
+   "diluted_shares_m": 1494.0,
+   "cash_b": 39.606,
+   "sales_note": "revenues $5,261M vs $5,016M a year earlier, $6,068M the quarter before; segments: chips (QCT) revenue $3,897M, earnings before taxes $608M; licensing (QTL) $1,260M, $850M",
+   "inventory_note": "inventories $1,797M (2018-03-25) vs $2,066M a year earlier",
+   "eps_note": "GAAP diluted EPS $0.24 vs $0.50; operating income is after $310M of other operating expenses, as published",
+   "shares_note": "diluted shares 1,494M",
+   "note": "'$310 million of charges, or ($0.18) per share, that resulted from restructuring and restructuring-related costs related to our Cost Plan that was announced in January 2018.' 'We have entered into a definitive agreement, as amended, to acquire NXP Semiconductors N.V. (NXP) for estimated total cash consideration to be paid to NXP’s shareholders of $44 billion.' (Q2 FY18 release)",
+   "next_print": "Q3 FY18 print (July)"
+  },
+  {
+   "quarter": "Q3 FY18",
+   "fy": 2018,
+   "q": 3,
+   "published": "2018-07-26",
+   "source": "QC83",
+   "release": "July 25",
+   "release_time": "after the close on July 25: 8-K accepted 2018-07-25 16:05 ET; public before the open of the next trading day 2018-07-26",
+   "period_end": "2018-06-24",
+   "raw": {
+    "sales_m": 5599.0,
+    "sales_prior_m": 5371.0,
+    "sales_prev_q_m": 5261.0,
+    "gross_profit_m": 3108.0,
+    "gross_profit_prior_m": 2883.0,
+    "opex_m": 2071.0,
+    "opex_prior_m": 2101.0,
+    "op_income_m": 925.0,
+    "op_income_prior_m": 773.0,
+    "inventory_m": 1785.0,
+    "inventory_prior_m": 2002.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 5,599 | 5,371 | 16,928 | 16,387",
+     "Cost of revenues | 2,491 | 2,488 | 7,394 | 7,140",
+     "Research and development | 1,416 | 1,391 | 4,237 | 4,087",
+     "Selling, general and administrative | 655 | 710 | 2,297 | 1,917",
+     "Total costs and expenses | 4,674 | 4,598 | 15,533 | 14,106",
+     "Operating income | 925 | 773 | 1,395 | 2,281"
+    ],
+    "eps": "Diluted earnings (loss) per share attributable to Qualcomm | 0.82 | 0.58 | (2.96) | 1.54",
+    "shares": "Diluted | 1,487 | 1,491 | 1,479 | 1,491",
+    "inventories": "Inventories | 1,785 | 2,035",
+    "cash": "Cash and cash equivalents | 35,619 | 35,029",
+    "marketable": [
+     "Marketable securities | 291 | 2,279",
+     "Marketable securities | 35 | 1,270"
+    ],
+    "segments": [
+     "Revenues | $4,087 | $4,052 | +1% | $3,897 | +5%",
+     "EBT 1 | $607 | $575 | +6% | $608 | —%",
+     "Revenues | $1,465 | $1,172 | +25% | $1,260 | +16%",
+     "EBT | $1,049 | $854 | +23% | $850 | +23%"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC75",
+    "row": "Inventories | 2,002 | 1,556"
+   },
+   "sales_prev_q_row": {
+    "source": "QC82",
+    "row": "Total revenues | 5,261 | 5,016 | 11,329 | 11,015"
+   },
+   "extra_sources": [
+    "QC75",
+    "QC82"
+   ],
+   "sales_b": 5.599,
+   "sales_pct": 4.2,
+   "seq_pct": 6.4,
+   "gross_margin": 55.51,
+   "gross_margin_bp": 183.3,
+   "op_margin": 16.52,
+   "op_margin_bp": 212.9,
+   "opex_pct": -1.4,
+   "opex_gap_pp": -5.7,
+   "inventory_b": 1.785,
+   "inventory_pct": -10.8,
+   "inventory_gap_pp": -15.1,
+   "eps_q": 0.82,
+   "eps_q_prior": 0.58,
+   "diluted_shares_m": 1487.0,
+   "cash_b": 35.945,
+   "sales_note": "revenues $5,599M vs $5,371M a year earlier, $5,261M the quarter before; segments: chips (QCT) revenue $4,087M, earnings before taxes $607M; licensing (QTL) $1,465M, $1,049M",
+   "inventory_note": "inventories $1,785M (2018-06-24) vs $2,002M a year earlier",
+   "eps_note": "GAAP diluted EPS $0.82 vs $0.58; operating income is after $112M of other operating expenses, as published",
+   "shares_note": "diluted shares 1,487M",
+   "note": "'$500 million of revenues, or $0.30 per share for GAAP and $0.26 per share for Non-GAAP, resulting from an interim agreement with the other licensee in dispute for royalties due after the second quarter of fiscal 2017, while negotiations continue.' 'In the event of the termination of our proposed acquisition of NXP, we intend to implement a stock repurchase program to repurchase up to $30 billion of our outstanding common stock.' (Q3 FY18 release)",
+   "next_print": "Q4 FY18 print (November)"
+  },
+  {
+   "quarter": "Q4 FY18",
+   "fy": 2018,
+   "q": 4,
+   "published": "2018-11-08",
+   "source": "QC85",
+   "release": "November 7",
+   "release_time": "after the close on November 7: 8-K accepted 2018-11-07 16:06 ET; public before the open of the next trading day 2018-11-08",
+   "period_end": "2018-09-30",
+   "raw": {
+    "sales_m": 5803.0,
+    "sales_prior_m": 5905.0,
+    "sales_prev_q_m": 5599.0,
+    "gross_profit_m": 2953.0,
+    "gross_profit_prior_m": 3252.0,
+    "opex_m": 2077.0,
+    "opex_prior_m": 2139.0,
+    "op_income_m": -654.0,
+    "op_income_prior_m": 333.0,
+    "inventory_m": 1693.0,
+    "inventory_prior_m": 2035.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 5,803 | 5,905 | 22,732 | 22,291",
+     "Cost of revenues | 2,850 | 2,653 | 10,244 | 9,792",
+     "Research and development | 1,388 | 1,397 | 5,625 | 5,485",
+     "Selling, general and administrative | 689 | 742 | 2,986 | 2,658",
+     "Total costs and expenses | 6,457 | 5,572 | 21,990 | 19,677",
+     "Operating (loss) income | (654) | 333 | 742 | 2,614"
+    ],
+    "eps": "Diluted (loss) earnings per share attributable to Qualcomm | (0.35) | 0.11 | (3.32) | 1.65",
+    "shares": "Diluted | 1,417 | 1,488 | 1,463 | 1,490",
+    "inventories": "Inventories | 1,693 | 2,035",
+    "cash": "Cash and cash equivalents | 11,777 | 35,029",
+    "marketable": [
+     "Marketable securities | 311 | 2,279",
+     "Marketable securities | 35 | 1,270"
+    ],
+    "segments": [
+     "Revenues | $4,647 | $4,650 | —% | $4,087 | +14%",
+     "EBT 1 | $796 | $973 | (18%) | $607 | +31%",
+     "Revenues | $1,138 | $1,213 | (6%) | $1,465 | (22%)",
+     "EBT | $739 | $829 | (11%) | $1,049 | (30%)"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC85",
+    "row": "Inventories | 1,693 | 2,035"
+   },
+   "sales_prev_q_row": {
+    "source": "QC83",
+    "row": "Total revenues | 5,599 | 5,371 | 16,928 | 16,387"
+   },
+   "extra_sources": [
+    "QC83"
+   ],
+   "sales_b": 5.803,
+   "sales_pct": -1.7,
+   "seq_pct": 3.6,
+   "gross_margin": 50.89,
+   "gross_margin_bp": -418.5,
+   "op_margin": -11.27,
+   "op_margin_bp": -1690.9,
+   "opex_pct": -2.9,
+   "opex_gap_pp": -1.2,
+   "inventory_b": 1.693,
+   "inventory_pct": -16.8,
+   "inventory_gap_pp": -15.1,
+   "eps_q": -0.35,
+   "eps_q_prior": 0.11,
+   "diluted_shares_m": 1417.0,
+   "cash_b": 12.123,
+   "sales_note": "revenues $5,803M vs $5,905M a year earlier, $5,599M the quarter before; the quarter has 14 weeks (the fiscal year 53); segments: chips (QCT) revenue $4,647M, earnings before taxes $796M; licensing (QTL) $1,138M, $739M",
+   "inventory_note": "inventories $1,693M (2018-09-30) vs $2,035M a year earlier",
+   "eps_note": "GAAP diluted EPS $(0.35) vs $0.11; operating income is after $1,530M of other operating expenses, as published",
+   "shares_note": "diluted shares 1,417M",
+   "note": "'$2.0 billion charge, or ($1.41) per share, related to a termination fee paid to NXP Semiconductors N.V. (NXP) in the fourth quarter of fiscal 2018 resulting from the termination of the purchase agreement.' '$676 million gain, or $0.48 per share, related to the settlement of the Taiwan Fair Trade Commission (TFTC) investigation in the fourth quarter of fiscal 2018.' (Q4 FY18 release)",
+   "next_print": "Q1 FY19 print (January)",
+   "fy_actual": {
+    "fy": 2018,
+    "fy_label": "FY18",
+    "eps_normalized": null,
+    "revenue_usd_b": 22.732,
+    "diluted_shares_m": 1463.0,
+    "normalization_note": "FY18 GAAP diluted EPS $(3.32) from the Q4 FY18 release, left out as a year distorted by one-off charges",
+    "op_margin": 3.26,
+    "op_margin_note": "FY18 operating income $742M / revenues $22,732M (Q4 FY18 release)",
+    "pretax_margin": 2.26,
+    "pretax_margin_note": "FY18 income before income taxes $513M / revenues $22,732M (Q4 FY18 release)",
+    "gross_margin": 54.94,
+    "sales_growth": 2.0,
+    "tax_rate": 10.481,
+    "tax_note": "FY18 income tax expense $5,377M / pre-tax $513M",
+    "rows": [
+     "Income (loss) before income taxes | (775) | 434 | 513 | 3,020",
+     "Income tax benefit (expense) | 282 | (266) | (5,377) | (555)"
+    ],
+    "excluded_note": "GAAP diluted EPS $(3.32), a loss after the charge on the US tax law ($4.03 a share), the NXP termination fee ($1.41), a European fine ($0.76) and restructuring ($0.37), net of a gain on the Taiwanese settlement ($0.48); the company's one figure without them, non-GAAP $3.69, also leaves out share-based compensation, amortization of acquired intangibles and its strategic investments (Q4 FY18 release)"
+   }
+  },
+  {
+   "quarter": "Q1 FY19",
+   "fy": 2019,
+   "q": 1,
+   "published": "2019-01-31",
+   "source": "QC87",
+   "release": "January 30",
+   "release_time": "after the close on January 30: 8-K accepted 2019-01-30 16:03 ET; public before the open of the next trading day 2019-01-31",
+   "period_end": "2018-12-30",
+   "raw": {
+    "sales_m": 4842.0,
+    "sales_prior_m": 6035.0,
+    "sales_prev_q_m": 5778.0,
+    "gross_profit_m": 2654.0,
+    "gross_profit_prior_m": 3372.0,
+    "opex_m": 1795.0,
+    "opex_prior_m": 2193.0,
+    "op_income_m": 710.0,
+    "op_income_prior_m": -4.0,
+    "inventory_m": 1698.0,
+    "inventory_prior_m": 1872.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 4,842 | 6,035",
+     "Cost of revenues | 2,188 | 2,663",
+     "Research and development | 1,269 | 1,420",
+     "Selling, general and administrative | 526 | 773",
+     "Total costs and expenses | 4,132 | 6,039",
+     "Operating income (loss) | 710 | (4)"
+    ],
+    "eps": "Diluted earnings (loss) per share | 0.87 | (4.05)",
+    "shares": "Diluted | 1,223 | 1,477",
+    "inventories": "Inventories | 1,698 | 1,693",
+    "cash": "Cash and cash equivalents | 10,066 | 11,777",
+    "marketable": [
+     "Marketable securities | 249 | 311"
+    ],
+    "segments": [
+     "Revenues | $3,739 | $4,651 | (20%) | $4,647 | (20%)",
+     "EBT 1 | $598 | $955 | (37%) | $796 | (25%)",
+     "Revenues | $1,018 | $1,266 | (20%) | $1,113 | (9%)",
+     "EBT 1 | $590 | $854 | (31%) | $714 | (17%)"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC79",
+    "row": "Inventories | 1,872 | 2,035"
+   },
+   "sales_prev_q_row": {
+    "source": "QC88",
+    "row": "Total revenues | 5,803 | (25) | 5,778 | 5,599 | (22) | 5,577"
+   },
+   "extra_sources": [
+    "QC79",
+    "QC88"
+   ],
+   "sales_b": 4.842,
+   "sales_pct": -19.8,
+   "seq_pct": -16.2,
+   "gross_margin": 54.81,
+   "gross_margin_bp": -106.2,
+   "op_margin": 14.66,
+   "op_margin_bp": 1473.0,
+   "opex_pct": -18.1,
+   "opex_gap_pp": 1.6,
+   "inventory_b": 1.698,
+   "inventory_pct": -9.3,
+   "inventory_gap_pp": 10.5,
+   "eps_q": 0.87,
+   "eps_q_prior": -4.05,
+   "diluted_shares_m": 1223.0,
+   "cash_b": 10.315,
+   "sales_note": "revenues $4,842M vs $6,035M a year earlier, $5,778M the quarter before; the year-ago quarter as revised for an immaterial error; segments: chips (QCT) revenue $3,739M, earnings before taxes $598M; licensing (QTL) $1,018M, $590M",
+   "inventory_note": "inventories $1,698M (2018-12-30) vs $1,872M a year earlier",
+   "eps_note": "GAAP diluted EPS $0.87 vs $(4.05); operating income is after $149M of other operating expenses, as published",
+   "shares_note": "diluted shares 1,223M",
+   "note": "'$570 million tax benefit, or $0.47 per share, for GAAP and $552 million tax benefit, or $0.45 per share, for Non-GAAP relating to certain tax elections made in the first quarter of fiscal 2019.' 'We adopted accounting guidance (ASC 606) in the first quarter of fiscal 2019, which requires us to estimate and recognize QTL royalty revenues in the period in which the licensees’ sales occur, resulting in an acceleration of royalty revenues by one quarter.' (Q1 FY19 release)",
+   "next_print": "Q2 FY19 print (April)",
+   "prior_recast": {
+    "sales_m": [
+     6068.0,
+     6035.0
+    ],
+    "op_income_m": [
+     29.0,
+     -4.0
+    ]
+   }
+  },
+  {
+   "quarter": "Q2 FY19",
+   "fy": 2019,
+   "q": 2,
+   "published": "2019-05-02",
+   "source": "QC90",
+   "release": "May 1",
+   "release_time": "after the close on May 1: 8-K accepted 2019-05-01 16:04 ET; public before the open of the next trading day 2019-05-02",
+   "period_end": "2019-03-31",
+   "raw": {
+    "sales_m": 4982.0,
+    "sales_prior_m": 5220.0,
+    "sales_prev_q_m": 4842.0,
+    "gross_profit_m": 2803.0,
+    "gross_profit_prior_m": 2981.0,
+    "opex_m": 1881.0,
+    "opex_prior_m": 2271.0,
+    "op_income_m": 940.0,
+    "op_income_prior_m": 400.0,
+    "inventory_m": 1725.0,
+    "inventory_prior_m": 1797.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 4,982 | 5,220 | 9,824 | 11,255",
+     "Cost of revenues | 2,179 | 2,239 | 4,367 | 4,902",
+     "Research and development | 1,308 | 1,402 | 2,577 | 2,822",
+     "Selling, general and administrative | 573 | 869 | 1,100 | 1,641",
+     "Total costs and expenses | 4,042 | 4,820 | 8,174 | 10,858",
+     "Operating income | 940 | 400 | 1,650 | 397"
+    ],
+    "eps": "Diluted earnings (loss) per share | 0.55 | 0.22 | 1.42 | (3.82)",
+    "shares": "Diluted | 1,217 | 1,494 | 1,220 | 1,479",
+    "inventories": "Inventories | 1,725 | 1,693",
+    "cash": "Cash and cash equivalents | 10,135 | 11,777",
+    "marketable": [
+     "Marketable securities | 195 | 311"
+    ],
+    "segments": [
+     "Revenues | $3,722 | $3,897 | (4%) | $3,739 | —%",
+     "EBT 1 | $542 | $608 | (11%) | $598 | (9%)",
+     "Revenues | $1,122 | $1,219 | (8%) | $1,018 | +10%",
+     "EBT 1 | $674 | $809 | (17%) | $590 | +14%"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC82",
+    "row": "Inventories | 1,797 | 2,035"
+   },
+   "sales_prev_q_row": {
+    "source": "QC87",
+    "row": "Total revenues | 4,842 | 6,035"
+   },
+   "extra_sources": [
+    "QC82",
+    "QC87"
+   ],
+   "sales_b": 4.982,
+   "sales_pct": -4.6,
+   "seq_pct": 2.9,
+   "gross_margin": 56.26,
+   "gross_margin_bp": -84.5,
+   "op_margin": 18.87,
+   "op_margin_bp": 1120.5,
+   "opex_pct": -17.2,
+   "opex_gap_pp": -12.6,
+   "inventory_b": 1.725,
+   "inventory_pct": -4.0,
+   "inventory_gap_pp": 0.6,
+   "eps_q": 0.55,
+   "eps_q_prior": 0.22,
+   "diluted_shares_m": 1217.0,
+   "cash_b": 10.33,
+   "sales_note": "revenues $4,982M vs $5,220M a year earlier, $4,842M the quarter before; the year-ago quarter as revised for an immaterial error; segments: chips (QCT) revenue $3,722M, earnings before taxes $542M; licensing (QTL) $1,122M, $674M",
+   "inventory_note": "inventories $1,725M (2019-03-31) vs $1,797M a year earlier",
+   "eps_note": "GAAP diluted EPS $0.55 vs $0.22; operating income includes $18M of other operating income, as published",
+   "shares_note": "diluted shares 1,217M",
+   "note": "'On April 16, 2019, we entered into settlement agreements with Apple and its contract manufacturers to dismiss all outstanding litigation between the parties. We also entered into a six-year global patent license agreement with Apple, effective as of April 1, 2019' (Q2 FY19 release)",
+   "next_print": "Q3 FY19 print (July)",
+   "prior_recast": {
+    "sales_m": [
+     5261.0,
+     5220.0
+    ],
+    "op_income_m": [
+     441.0,
+     400.0
+    ]
+   }
+  },
+  {
+   "quarter": "Q3 FY19",
+   "fy": 2019,
+   "q": 3,
+   "published": "2019-08-01",
+   "source": "QC91",
+   "release": "July 31",
+   "release_time": "after the close on July 31: 8-K accepted 2019-07-31 16:06 ET; public before the open of the next trading day 2019-08-01",
+   "period_end": "2019-06-30",
+   "raw": {
+    "sales_m": 9635.0,
+    "sales_prior_m": 5577.0,
+    "sales_prev_q_m": 4982.0,
+    "gross_profit_m": 7521.0,
+    "gross_profit_prior_m": 3086.0,
+    "opex_m": 1927.0,
+    "opex_prior_m": 2071.0,
+    "op_income_m": 5317.0,
+    "op_income_prior_m": 903.0,
+    "inventory_m": 1774.0,
+    "inventory_prior_m": 1785.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 9,635 | 5,577 | 19,459 | 16,833",
+     "Cost of revenues | 2,114 | 2,491 | 6,481 | 7,394",
+     "Research and development | 1,380 | 1,416 | 3,957 | 4,237",
+     "Selling, general and administrative | 547 | 655 | 1,646 | 2,297",
+     "Total costs and expenses | 4,318 | 4,674 | 12,492 | 15,533",
+     "Operating income | 5,317 | 903 | 6,967 | 1,300"
+    ],
+    "eps": "Diluted earnings (loss) per share | 1.75 | 0.81 | 3.17 | (3.01)",
+    "shares": "Diluted | 1,231 | 1,487 | 1,224 | 1,479",
+    "inventories": "Inventories | 1,774 | 1,693",
+    "cash": "Cash and cash equivalents | 13,923 | 11,777",
+    "marketable": [
+     "Marketable securities | 435 | 311"
+    ],
+    "segments": [
+     "Revenues | $3,567 | $4,087 | (13%) | $3,722 | (4%)",
+     "EBT 1 | $504 | $607 | (17%) | $542 | (7%)",
+     "Revenues | $1,292 | $1,443 | (10%) | $1,122 | +15%",
+     "EBT 1 | $898 | $1,027 | (13%) | $674 | +33%"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC83",
+    "row": "Inventories | 1,785 | 2,035"
+   },
+   "sales_prev_q_row": {
+    "source": "QC90",
+    "row": "Total revenues | 4,982 | 5,220 | 9,824 | 11,255"
+   },
+   "extra_sources": [
+    "QC83",
+    "QC90"
+   ],
+   "sales_b": 9.635,
+   "sales_pct": 72.8,
+   "seq_pct": 93.4,
+   "gross_margin": 78.06,
+   "gross_margin_bp": 2272.5,
+   "op_margin": 55.18,
+   "op_margin_bp": 3899.3,
+   "opex_pct": -7.0,
+   "opex_gap_pp": -79.7,
+   "inventory_b": 1.774,
+   "inventory_pct": -0.6,
+   "inventory_gap_pp": -73.4,
+   "eps_q": 1.75,
+   "eps_q_prior": 0.81,
+   "diluted_shares_m": 1231.0,
+   "cash_b": 14.358,
+   "sales_note": "revenues $9,635M vs $5,577M a year earlier, $4,982M the quarter before; the year-ago quarter as revised for an immaterial error; segments: chips (QCT) revenue $3,567M, earnings before taxes $504M; licensing (QTL) $1,292M, $898M",
+   "inventory_note": "inventories $1,774M (2019-06-30) vs $1,785M a year earlier",
+   "eps_note": "GAAP diluted EPS $1.75 vs $0.81; operating income is after $277M of other operating expenses, as published",
+   "shares_note": "diluted shares 1,231M",
+   "note": "'$4.7 billion of revenues, or $3.23 per share, resulting from settlement agreements with Apple and its contract manufacturers, and which were not allocated to our segment results.' '$2.5 billion tax expense, or ($2.01) per share, due to the write-off of a deferred tax asset as a result of an agreement with the Internal Revenue Service (IRS) under which we will forgo the federal tax basis step-up in certain distributed intellectual property.' (Q3 FY19 release)",
+   "next_print": "Q4 FY19 print (November)",
+   "prior_recast": {
+    "sales_m": [
+     5599.0,
+     5577.0
+    ],
+    "op_income_m": [
+     925.0,
+     903.0
+    ]
+   }
+  },
+  {
+   "quarter": "Q4 FY19",
+   "fy": 2019,
+   "q": 4,
+   "published": "2019-11-07",
+   "source": "QC92",
+   "release": "November 6",
+   "release_time": "after the close on November 6: 8-K accepted 2019-11-06 16:03 ET; public before the open of the next trading day 2019-11-07",
+   "period_end": "2019-09-29",
+   "raw": {
+    "sales_m": 4814.0,
+    "sales_prior_m": 5778.0,
+    "sales_prev_q_m": 9635.0,
+    "gross_profit_m": 2696.0,
+    "gross_profit_prior_m": 2928.0,
+    "opex_m": 1989.0,
+    "opex_prior_m": 2077.0,
+    "op_income_m": 701.0,
+    "op_income_prior_m": -679.0,
+    "inventory_m": 1400.0,
+    "inventory_prior_m": 1693.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 4,814 | 5,778 | 24,273 | 22,611",
+     "Cost of revenues | 2,118 | 2,850 | 8,599 | 10,244",
+     "Research and development | 1,441 | 1,388 | 5,398 | 5,625",
+     "Selling, general and administrative | 548 | 689 | 2,195 | 2,986",
+     "Total costs and expenses | 4,113 | 6,457 | 16,606 | 21,990",
+     "Operating income | 701 | (679) | 7,667 | 621"
+    ],
+    "eps": "Diluted earnings (loss) per share attributable to Qualcomm | 0.42 | (0.36) | 3.59 | (3.39)",
+    "shares": "Diluted | 1,211 | 1,417 | 1,220 | 1,463",
+    "inventories": "Inventories | 1,400 | 1,693",
+    "cash": "Cash and cash equivalents | 11,839 | 11,777",
+    "marketable": [
+     "Marketable securities | 421 | 311"
+    ],
+    "segments": [
+     "Revenues | $3,611 | $4,647 | (22%) | $3,567 | +1%",
+     "EBT 1 | $499 | $796 | (37%) | $504 | (1%)",
+     "Revenues | $1,158 | $1,113 | +4% | $1,292 | (10%)",
+     "EBT | $792 | $714 | +11% | $898 | (12%)"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC92",
+    "row": "Inventories | 1,400 | 1,693"
+   },
+   "sales_prev_q_row": {
+    "source": "QC91",
+    "row": "Total revenues | 9,635 | 5,577 | 19,459 | 16,833"
+   },
+   "extra_sources": [
+    "QC91"
+   ],
+   "sales_b": 4.814,
+   "sales_pct": -16.7,
+   "seq_pct": -50.0,
+   "gross_margin": 56.0,
+   "gross_margin_bp": 532.8,
+   "op_margin": 14.56,
+   "op_margin_bp": 2631.3,
+   "opex_pct": -4.2,
+   "opex_gap_pp": 12.4,
+   "inventory_b": 1.4,
+   "inventory_pct": -17.3,
+   "inventory_gap_pp": -0.6,
+   "eps_q": 0.42,
+   "eps_q_prior": -0.36,
+   "diluted_shares_m": 1211.0,
+   "cash_b": 12.26,
+   "sales_note": "revenues $4,814M vs $5,778M a year earlier, $9,635M the quarter before; the year-ago quarter as revised for an immaterial error; the year-ago quarter had 14 weeks; segments: chips (QCT) revenue $3,611M, earnings before taxes $499M; licensing (QTL) $1,158M, $792M",
+   "inventory_note": "inventories $1,400M (2019-09-29) vs $1,693M a year earlier",
+   "eps_note": "GAAP diluted EPS $0.42 vs $(0.36); operating income is after $6M of other operating expenses, as published",
+   "shares_note": "diluted shares 1,211M",
+   "note": "'Prior period results have not been restated and continue to be reported in accordance with the accounting guidance in effect for those periods (ASC 605).' 'We did not record any revenues in the fourth quarter of fiscal 2019 for royalties due on the sales of Huawei’s products.' (Q4 FY19 release)",
+   "next_print": "Q1 FY20 print (January)",
+   "prior_recast": {
+    "sales_m": [
+     5803.0,
+     5778.0
+    ],
+    "op_income_m": [
+     -654.0,
+     -679.0
+    ]
+   },
+   "fy_actual": {
+    "fy": 2019,
+    "fy_label": "FY19",
+    "eps_normalized": 3.59,
+    "revenue_usd_b": 24.273,
+    "diluted_shares_m": 1220.0,
+    "normalization_note": "FY19 GAAP diluted EPS $3.59 from the Q4 FY19 release",
+    "op_margin": 31.59,
+    "op_margin_note": "FY19 operating income $7,667M / revenues $24,273M (Q4 FY19 release)",
+    "pretax_margin": 30.82,
+    "pretax_margin_note": "FY19 income before income taxes $7,481M / revenues $24,273M (Q4 FY19 release)",
+    "gross_margin": 64.57,
+    "sales_growth": 7.4,
+    "tax_rate": 0.414,
+    "tax_note": "FY19 income tax expense $3,095M / pre-tax $7,481M",
+    "rows": [
+     "Income before income taxes | 615 | (800) | 7,481 | 392",
+     "Income tax (expense) benefit | (109) | 287 | (3,095) | (5,356)"
+    ]
+   }
+  },
+  {
+   "quarter": "Q1 FY20",
+   "fy": 2020,
+   "q": 1,
+   "published": "2020-02-06",
+   "source": "QC94",
+   "release": "February 5",
+   "release_time": "after the close on February 5: 8-K accepted 2020-02-05 16:04 ET; public before the open of the next trading day 2020-02-06",
+   "period_end": "2019-12-29",
+   "raw": {
+    "sales_m": 5077.0,
+    "sales_prior_m": 4842.0,
+    "sales_prev_q_m": 4814.0,
+    "gross_profit_m": 2964.0,
+    "gross_profit_prior_m": 2654.0,
+    "opex_m": 1934.0,
+    "opex_prior_m": 1795.0,
+    "op_income_m": 1030.0,
+    "op_income_prior_m": 710.0,
+    "inventory_m": 1420.0,
+    "inventory_prior_m": 1698.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 5,077 | 4,842",
+     "Cost of revenues | 2,113 | 2,188",
+     "Research and development | 1,406 | 1,269",
+     "Selling, general and administrative | 528 | 526",
+     "Total costs and expenses | 4,047 | 4,132",
+     "Operating income | 1,030 | 710"
+    ],
+    "eps": "Diluted earnings per share | 0.80 | 0.87",
+    "shares": "Diluted | 1,159 | 1,223",
+    "inventories": "Inventories | 1,420 | 1,400",
+    "cash": "Cash and cash equivalents | 11,109 | 11,839",
+    "marketable": [
+     "Marketable securities | 314 | 421"
+    ],
+    "segments": [
+     "Revenues | $3,618 | $3,739 | (3%) | $1,404 | $1,018 | +38%",
+     "EBT | $479 | $598 | (20%) | $1,017 | $590 | +72%"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC87",
+    "row": "Inventories | 1,698 | 1,693"
+   },
+   "sales_prev_q_row": {
+    "source": "QC92",
+    "row": "Total revenues | 4,814 | 5,778 | 24,273 | 22,611"
+   },
+   "extra_sources": [
+    "QC87",
+    "QC92"
+   ],
+   "sales_b": 5.077,
+   "sales_pct": 4.9,
+   "seq_pct": 5.5,
+   "gross_margin": 58.38,
+   "gross_margin_bp": 356.9,
+   "op_margin": 20.29,
+   "op_margin_bp": 562.4,
+   "opex_pct": 7.7,
+   "opex_gap_pp": 2.9,
+   "inventory_b": 1.42,
+   "inventory_pct": -16.4,
+   "inventory_gap_pp": -21.2,
+   "eps_q": 0.8,
+   "eps_q_prior": 0.87,
+   "diluted_shares_m": 1159.0,
+   "cash_b": 11.423,
+   "sales_note": "revenues $5,077M vs $4,842M a year earlier, $4,814M the quarter before; segments: chips (QCT) revenue $3,618M, earnings before taxes $479M; licensing (QTL) $1,404M, $1,017M",
+   "inventory_note": "inventories $1,420M (2019-12-29) vs $1,698M a year earlier",
+   "eps_note": "GAAP diluted EPS $0.80 vs $0.87",
+   "shares_note": "diluted shares 1,159M",
+   "note": "",
+   "next_print": "Q2 FY20 print (April)"
+  },
+  {
+   "quarter": "Q2 FY20",
+   "fy": 2020,
+   "q": 2,
+   "published": "2020-04-30",
+   "source": "QC95",
+   "release": "April 29",
+   "release_time": "after the close on April 29: 8-K accepted 2020-04-29 16:12 ET; public before the open of the next trading day 2020-04-30",
+   "period_end": "2020-03-29",
+   "raw": {
+    "sales_m": 5216.0,
+    "sales_prior_m": 4982.0,
+    "sales_prev_q_m": 5077.0,
+    "gross_profit_m": 2919.0,
+    "gross_profit_prior_m": 2803.0,
+    "opex_m": 1951.0,
+    "opex_prior_m": 1881.0,
+    "op_income_m": 991.0,
+    "op_income_prior_m": 940.0,
+    "inventory_m": 1700.0,
+    "inventory_prior_m": 1725.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 5,216 | 4,982 | 10,292 | 9,824",
+     "Cost of revenues | 2,297 | 2,179 | 4,410 | 4,367",
+     "Research and development | 1,468 | 1,308 | 2,873 | 2,577",
+     "Selling, general and administrative | 483 | 573 | 1,011 | 1,100",
+     "Total costs and expenses | 4,225 | 4,042 | 8,271 | 8,174",
+     "Operating income | 991 | 940 | 2,021 | 1,650"
+    ],
+    "eps": "Diluted earnings per share | 0.41 | 0.55 | 1.21 | 1.42",
+    "shares": "Diluted | 1,151 | 1,217 | 1,155 | 1,220",
+    "inventories": "Inventories | 1,700 | 1,400",
+    "cash": "Cash and cash equivalents | 8,403 | 11,839",
+    "marketable": [
+     "Marketable securities | 1,543 | 421"
+    ],
+    "segments": [
+     "Revenues | $4,100 | $3,722 | +10% | $1,072 | $1,122 | (4%)",
+     "EBT | $667 | $542 | +23% | $671 | $674 | —%"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC90",
+    "row": "Inventories | 1,725 | 1,693"
+   },
+   "sales_prev_q_row": {
+    "source": "QC94",
+    "row": "Total revenues | 5,077 | 4,842"
+   },
+   "extra_sources": [
+    "QC90",
+    "QC94"
+   ],
+   "sales_b": 5.216,
+   "sales_pct": 4.7,
+   "seq_pct": 2.7,
+   "gross_margin": 55.96,
+   "gross_margin_bp": -30.0,
+   "op_margin": 19.0,
+   "op_margin_bp": 13.1,
+   "opex_pct": 3.7,
+   "opex_gap_pp": -1.0,
+   "inventory_b": 1.7,
+   "inventory_pct": -1.4,
+   "inventory_gap_pp": -6.1,
+   "eps_q": 0.41,
+   "eps_q_prior": 0.55,
+   "diluted_shares_m": 1151.0,
+   "cash_b": 9.946,
+   "sales_note": "revenues $5,216M vs $4,982M a year earlier, $5,077M the quarter before; segments: chips (QCT) revenue $4,100M, earnings before taxes $667M; licensing (QTL) $1,072M, $671M",
+   "inventory_note": "inventories $1,700M (2020-03-29) vs $1,725M a year earlier",
+   "eps_note": "GAAP diluted EPS $0.41 vs $0.55; operating income includes $23M of other operating income, as published",
+   "shares_note": "diluted shares 1,151M",
+   "note": "'Our second quarter fiscal 2020 GAAP and Non-GAAP results were negatively impacted by the global coronavirus (COVID-19) pandemic, which caused a reduction in demand of 3G/4G/5G handsets of approximately 21% compared to our prior expectation and on a year-over-year basis.' (Q2 FY20 release)",
+   "next_print": "Q3 FY20 print (July)"
+  },
+  {
+   "quarter": "Q3 FY20",
+   "fy": 2020,
+   "q": 3,
+   "published": "2020-07-30",
+   "source": "QC97",
+   "release": "July 29",
+   "release_time": "after the close on July 29: 8-K accepted 2020-07-29 16:05 ET; public before the open of the next trading day 2020-07-30",
+   "period_end": "2020-06-28",
+   "raw": {
+    "sales_m": 4893.0,
+    "sales_prior_m": 9635.0,
+    "sales_prev_q_m": 5216.0,
+    "gross_profit_m": 2813.0,
+    "gross_profit_prior_m": 7521.0,
+    "opex_m": 2031.0,
+    "opex_prior_m": 1927.0,
+    "op_income_m": 782.0,
+    "op_income_prior_m": 5317.0,
+    "inventory_m": 2343.0,
+    "inventory_prior_m": 1774.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 4,893 | 9,635 | 15,185 | 19,459",
+     "Cost of revenues | 2,080 | 2,114 | 6,489 | 6,481",
+     "Research and development | 1,520 | 1,380 | 4,393 | 3,957",
+     "Selling, general and administrative | 511 | 547 | 1,523 | 1,646",
+     "Total costs and expenses | 4,111 | 4,318 | 12,382 | 12,492",
+     "Operating income | 782 | 5,317 | 2,803 | 6,967"
+    ],
+    "eps": "Diluted earnings per share | 0.74 | 1.75 | 1.95 | 3.17",
+    "shares": "Diluted | 1,139 | 1,231 | 1,150 | 1,224",
+    "inventories": "Inventories | 2,343 | 1,400",
+    "cash": "Cash and cash equivalents | 6,120 | 11,839",
+    "marketable": [
+     "Marketable securities | 4,480 | 421"
+    ],
+    "segments": [
+     "Revenues | $3,807 | $3,567 | +7% | $1,044 | $1,292 | (19%)",
+     "EBT | $603 | $504 | +20% | $646 | $898 | (28%)"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC91",
+    "row": "Inventories | 1,774 | 1,693"
+   },
+   "sales_prev_q_row": {
+    "source": "QC95",
+    "row": "Total revenues | 5,216 | 4,982 | 10,292 | 9,824"
+   },
+   "extra_sources": [
+    "QC91",
+    "QC95"
+   ],
+   "sales_b": 4.893,
+   "sales_pct": -49.2,
+   "seq_pct": -6.2,
+   "gross_margin": 57.49,
+   "gross_margin_bp": -2056.9,
+   "op_margin": 15.98,
+   "op_margin_bp": -3920.2,
+   "opex_pct": 5.4,
+   "opex_gap_pp": 54.6,
+   "inventory_b": 2.343,
+   "inventory_pct": 32.1,
+   "inventory_gap_pp": 81.3,
+   "eps_q": 0.74,
+   "eps_q_prior": 1.75,
+   "diluted_shares_m": 1139.0,
+   "cash_b": 10.6,
+   "sales_note": "revenues $4,893M vs $9,635M a year earlier, $5,216M the quarter before; segments: chips (QCT) revenue $3,807M, earnings before taxes $603M; licensing (QTL) $1,044M, $646M",
+   "inventory_note": "inventories $2,343M (2020-06-28) vs $1,774M a year earlier",
+   "eps_note": "GAAP diluted EPS $0.74 vs $1.75",
+   "shares_note": "diluted shares 1,139M",
+   "note": "'The third quarter of fiscal 2019 GAAP results included $4.7 billion of revenues, or $3.23 per share, resulting from settlement agreements with Apple and its contract manufacturers, which were not allocated to our segment results.' 'Our third quarter fiscal 2020 GAAP and Non-GAAP results do not include revenues from the Huawei settlement or global patent license agreements.' (Q3 FY20 release)",
+   "next_print": "Q4 FY20 print (November)"
+  },
+  {
+   "quarter": "Q4 FY20",
+   "fy": 2020,
+   "q": 4,
+   "published": "2020-11-05",
+   "source": "QC98",
+   "release": "November 4",
+   "release_time": "after the close on November 4: 8-K accepted 2020-11-04 16:06 ET; public before the open of the next trading day 2020-11-05",
+   "period_end": "2020-09-27",
+   "raw": {
+    "sales_m": 8346.0,
+    "sales_prior_m": 4814.0,
+    "sales_prev_q_m": 4893.0,
+    "gross_profit_m": 5580.0,
+    "gross_profit_prior_m": 2696.0,
+    "opex_m": 2134.0,
+    "opex_prior_m": 1989.0,
+    "op_income_m": 3452.0,
+    "op_income_prior_m": 701.0,
+    "inventory_m": 2598.0,
+    "inventory_prior_m": 1400.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 8,346 | 4,814 | 23,531 | 24,273",
+     "Cost of revenues | 2,766 | 2,118 | 9,255 | 8,599",
+     "Research and development | 1,583 | 1,441 | 5,975 | 5,398",
+     "Selling, general and administrative | 551 | 548 | 2,074 | 2,195",
+     "Total costs and expenses | 4,894 | 4,113 | 17,276 | 16,606",
+     "Operating income | 3,452 | 701 | 6,255 | 7,667"
+    ],
+    "eps": "Diluted earnings per share | 2.58 | 0.42 | 4.52 | 3.59",
+    "shares": "Diluted | 1,148 | 1,211 | 1,149 | 1,220",
+    "inventories": "Inventories | 2,598 | 1,400",
+    "cash": "Cash and cash equivalents | 6,707 | 11,839",
+    "marketable": [
+     "Marketable securities | 4,507 | 421"
+    ],
+    "segments": [
+     "Revenues | $4,967 | $3,611 | +38% | $1,507 | $1,158 | +30%",
+     "EBT | $1,015 | $499 | +103% | $1,107 | $792 | +40%"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC98",
+    "row": "Inventories | 2,598 | 1,400"
+   },
+   "sales_prev_q_row": {
+    "source": "QC97",
+    "row": "Total revenues | 4,893 | 9,635 | 15,185 | 19,459"
+   },
+   "extra_sources": [
+    "QC97"
+   ],
+   "sales_b": 8.346,
+   "sales_pct": 73.4,
+   "seq_pct": 70.6,
+   "gross_margin": 66.86,
+   "gross_margin_bp": 1085.5,
+   "op_margin": 41.36,
+   "op_margin_bp": 2679.9,
+   "opex_pct": 7.3,
+   "opex_gap_pp": -66.1,
+   "inventory_b": 2.598,
+   "inventory_pct": 85.6,
+   "inventory_gap_pp": 12.2,
+   "eps_q": 2.58,
+   "eps_q_prior": 0.42,
+   "diluted_shares_m": 1148.0,
+   "cash_b": 11.214,
+   "sales_note": "revenues $8,346M vs $4,814M a year earlier, $4,893M the quarter before; segments: chips (QCT) revenue $4,967M, earnings before taxes $1,015M; licensing (QTL) $1,507M, $1,107M",
+   "inventory_note": "inventories $2,598M (2020-09-27) vs $1,400M a year earlier",
+   "eps_note": "GAAP diluted EPS $2.58 vs $0.42; operating income includes $6M of other operating income, as published",
+   "shares_note": "diluted shares 1,148M",
+   "note": "'Fourth quarter and fiscal 2020 GAAP results included $1.8 billion, or $1.37 per share, resulting from the settlement agreement with Huawei and royalties for sales made in the March 2020 and June 2020 quarters under the new global patent license agreement with Huawei.' 'Beginning in fiscal 2021, we will no longer provide MSM chip shipment guidance or actual results.' (Q4 FY20 release)",
+   "next_print": "Q1 FY21 print (January)",
+   "fy_actual": {
+    "fy": 2020,
+    "fy_label": "FY20",
+    "eps_normalized": 4.52,
+    "revenue_usd_b": 23.531,
+    "diluted_shares_m": 1149.0,
+    "normalization_note": "FY20 GAAP diluted EPS $4.52 from the Q4 FY20 release",
+    "op_margin": 26.58,
+    "op_margin_note": "FY20 operating income $6,255M / revenues $23,531M (Q4 FY20 release)",
+    "pretax_margin": 24.3,
+    "pretax_margin_note": "FY20 income before income taxes $5,719M / revenues $23,531M (Q4 FY20 release)",
+    "gross_margin": 60.67,
+    "sales_growth": -3.1,
+    "tax_rate": 0.091,
+    "tax_note": "FY20 income tax expense $521M / pre-tax $5,719M",
+    "rows": [
+     "Income before income taxes | 3,306 | 615 | 5,719 | 7,481",
+     "Income tax expense | (346) | (109) | (521) | (3,095)"
+    ]
+   }
+  },
+  {
+   "quarter": "Q1 FY21",
+   "fy": 2021,
+   "q": 1,
+   "published": "2021-02-04",
+   "source": "QC101",
+   "release": "February 3",
+   "release_time": "after the close on February 3: 8-K accepted 2021-02-03 16:02 ET; public before the open of the next trading day 2021-02-04",
+   "period_end": "2020-12-27",
+   "raw": {
+    "sales_m": 8235.0,
+    "sales_prior_m": 5077.0,
+    "sales_prev_q_m": 8346.0,
+    "gross_profit_m": 4746.0,
+    "gross_profit_prior_m": 2964.0,
+    "opex_m": 2220.0,
+    "opex_prior_m": 1934.0,
+    "op_income_m": 2526.0,
+    "op_income_prior_m": 1030.0,
+    "inventory_m": 2552.0,
+    "inventory_prior_m": 1420.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 8,235 | 5,077",
+     "Cost of revenues | 3,489 | 2,113",
+     "Research and development | 1,653 | 1,406",
+     "Selling, general and administrative | 567 | 528",
+     "Total costs and expenses | 5,709 | 4,047",
+     "Operating income | 2,526 | 1,030"
+    ],
+    "eps": "Diluted earnings per share | 2.12 | 0.80",
+    "shares": "Diluted | 1,156 | 1,159",
+    "inventories": "Inventories | 2,552 | 2,598",
+    "cash": "Cash and cash equivalents | 7,076 | 6,707",
+    "marketable": [
+     "Marketable securities | 5,222 | 4,507"
+    ],
+    "segments": [
+     "Revenues | $6,533 | $3,618 | +81% | $1,660 | $1,404 | +18%",
+     "EBT | $1,919 | $479 | N/M | $1,270 | $1,017 | +25%"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC94",
+    "row": "Inventories | 1,420 | 1,400"
+   },
+   "sales_prev_q_row": {
+    "source": "QC98",
+    "row": "Total revenues | 8,346 | 4,814 | 23,531 | 24,273"
+   },
+   "extra_sources": [
+    "QC94",
+    "QC98"
+   ],
+   "sales_b": 8.235,
+   "sales_pct": 62.2,
+   "seq_pct": -1.3,
+   "gross_margin": 57.63,
+   "gross_margin_bp": -74.9,
+   "op_margin": 30.67,
+   "op_margin_bp": 1038.6,
+   "opex_pct": 14.8,
+   "opex_gap_pp": -47.4,
+   "inventory_b": 2.552,
+   "inventory_pct": 79.7,
+   "inventory_gap_pp": 17.5,
+   "eps_q": 2.12,
+   "eps_q_prior": 0.8,
+   "diluted_shares_m": 1156.0,
+   "cash_b": 12.298,
+   "sales_note": "revenues $8,235M vs $5,077M a year earlier, $8,346M the quarter before; segments: chips (QCT) revenue $6,533M, earnings before taxes $1,919M; licensing (QTL) $1,660M, $1,270M",
+   "inventory_note": "inventories $2,552M (2020-12-27) vs $1,420M a year earlier",
+   "eps_note": "GAAP diluted EPS $2.12 vs $0.80",
+   "shares_note": "diluted shares 1,156M",
+   "note": "",
+   "next_print": "Q2 FY21 print (April)"
+  },
+  {
+   "quarter": "Q2 FY21",
+   "fy": 2021,
+   "q": 2,
+   "published": "2021-04-29",
+   "source": "QC102",
+   "release": "April 28",
+   "release_time": "after the close on April 28: 8-K accepted 2021-04-28 16:01 ET; public before the open of the next trading day 2021-04-29",
+   "period_end": "2021-03-28",
+   "raw": {
+    "sales_m": 7935.0,
+    "sales_prior_m": 5216.0,
+    "sales_prev_q_m": 8235.0,
+    "gross_profit_m": 4503.0,
+    "gross_profit_prior_m": 2919.0,
+    "opex_m": 2337.0,
+    "opex_prior_m": 1951.0,
+    "op_income_m": 2166.0,
+    "op_income_prior_m": 991.0,
+    "inventory_m": 2668.0,
+    "inventory_prior_m": 1700.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 7,935 | 5,216 | 16,170 | 10,292",
+     "Cost of revenues | 3,432 | 2,297 | 6,921 | 4,410",
+     "Research and development | 1,780 | 1,468 | 3,433 | 2,873",
+     "Selling, general and administrative | 557 | 483 | 1,124 | 1,011",
+     "Total costs and expenses | 5,769 | 4,225 | 11,478 | 8,271",
+     "Operating income | 2,166 | 991 | 4,692 | 2,021"
+    ],
+    "eps": "Diluted earnings per share | 1.53 | 0.41 | 3.66 | 1.21",
+    "shares": "Diluted | 1,151 | 1,151 | 1,154 | 1,155",
+    "inventories": "Inventories | 2,668 | 2,598",
+    "cash": "Cash and cash equivalents | 6,000 | 6,707",
+    "marketable": [
+     "Marketable securities | 5,526 | 4,507"
+    ],
+    "segments": [
+     "Revenues | $6,281 | $4,100 | +53% | $1,614 | $1,072 | +51%",
+     "EBT | $1,584 | $667 | +137% | $1,191 | $671 | +77%"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC95",
+    "row": "Inventories | 1,700 | 1,400"
+   },
+   "sales_prev_q_row": {
+    "source": "QC101",
+    "row": "Total revenues | 8,235 | 5,077"
+   },
+   "extra_sources": [
+    "QC95",
+    "QC101"
+   ],
+   "sales_b": 7.935,
+   "sales_pct": 52.1,
+   "seq_pct": -3.6,
+   "gross_margin": 56.75,
+   "gross_margin_bp": 78.6,
+   "op_margin": 27.3,
+   "op_margin_bp": 829.8,
+   "opex_pct": 19.8,
+   "opex_gap_pp": -32.3,
+   "inventory_b": 2.668,
+   "inventory_pct": 56.9,
+   "inventory_gap_pp": 4.8,
+   "eps_q": 1.53,
+   "eps_q_prior": 0.41,
+   "diluted_shares_m": 1151.0,
+   "cash_b": 11.526,
+   "sales_note": "revenues $7,935M vs $5,216M a year earlier, $8,235M the quarter before; segments: chips (QCT) revenue $6,281M, earnings before taxes $1,584M; licensing (QTL) $1,614M, $1,191M",
+   "inventory_note": "inventories $2,668M (2021-03-28) vs $1,700M a year earlier",
+   "eps_note": "GAAP diluted EPS $1.53 vs $0.41",
+   "shares_note": "diluted shares 1,151M",
+   "note": "",
+   "next_print": "Q3 FY21 print (July)"
+  },
+  {
+   "quarter": "Q3 FY21",
+   "fy": 2021,
+   "q": 3,
+   "published": "2021-07-29",
+   "source": "QC104",
+   "release": "July 28",
+   "release_time": "after the close on July 28: 8-K accepted 2021-07-28 16:01 ET; public before the open of the next trading day 2021-07-29",
+   "period_end": "2021-06-27",
+   "raw": {
+    "sales_m": 8060.0,
+    "sales_prior_m": 4893.0,
+    "sales_prev_q_m": 7935.0,
+    "gross_profit_m": 4656.0,
+    "gross_profit_prior_m": 2813.0,
+    "opex_m": 2461.0,
+    "opex_prior_m": 2031.0,
+    "op_income_m": 2195.0,
+    "op_income_prior_m": 782.0,
+    "inventory_m": 3133.0,
+    "inventory_prior_m": 2343.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 8,060 | 4,893 | 24,230 | 15,185",
+     "Cost of revenues | 3,404 | 2,080 | 10,325 | 6,489",
+     "Research and development | 1,864 | 1,520 | 5,297 | 4,393",
+     "Selling, general and administrative | 597 | 511 | 1,721 | 1,523",
+     "Total costs and expenses | 5,865 | 4,111 | 17,343 | 12,382",
+     "Operating income | 2,195 | 782 | 6,887 | 2,803"
+    ],
+    "eps": "Diluted earnings per share | 1.77 | 0.74 | 5.43 | 1.95",
+    "shares": "Diluted | 1,145 | 1,139 | 1,151 | 1,150",
+    "inventories": "Inventories | 3,133 | 2,598",
+    "cash": "Cash and cash equivalents | 7,399 | 6,707",
+    "marketable": [
+     "Marketable securities | 5,508 | 4,507"
+    ],
+    "segments": [
+     "Revenues | $6,472 | $3,807 | +70% | $1,489 | $1,044 | +43%",
+     "EBT | $1,795 | $603 | +198% | $1,053 | $646 | +63%"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC97",
+    "row": "Inventories | 2,343 | 1,400"
+   },
+   "sales_prev_q_row": {
+    "source": "QC102",
+    "row": "Total revenues | 7,935 | 5,216 | 16,170 | 10,292"
+   },
+   "extra_sources": [
+    "QC97",
+    "QC102"
+   ],
+   "sales_b": 8.06,
+   "sales_pct": 64.7,
+   "seq_pct": 1.6,
+   "gross_margin": 57.77,
+   "gross_margin_bp": 27.6,
+   "op_margin": 27.23,
+   "op_margin_bp": 1125.1,
+   "opex_pct": 21.2,
+   "opex_gap_pp": -43.6,
+   "inventory_b": 3.133,
+   "inventory_pct": 33.7,
+   "inventory_gap_pp": -31.0,
+   "eps_q": 1.77,
+   "eps_q_prior": 0.74,
+   "diluted_shares_m": 1145.0,
+   "cash_b": 12.907,
+   "sales_note": "revenues $8,060M vs $4,893M a year earlier, $7,935M the quarter before; segments: chips (QCT) revenue $6,472M, earnings before taxes $1,795M; licensing (QTL) $1,489M, $1,053M",
+   "inventory_note": "inventories $3,133M (2021-06-27) vs $2,343M a year earlier",
+   "eps_note": "GAAP diluted EPS $1.77 vs $0.74",
+   "shares_note": "diluted shares 1,145M",
+   "note": "",
+   "next_print": "Q4 FY21 print (November)"
+  },
+  {
+   "quarter": "Q4 FY21",
+   "fy": 2021,
+   "q": 4,
+   "published": "2021-11-04",
+   "source": "QC106",
+   "release": "November 3",
+   "release_time": "after the close on November 3: 8-K accepted 2021-11-03 16:05 ET; public before the open of the next trading day 2021-11-04",
+   "period_end": "2021-09-26",
+   "raw": {
+    "sales_m": 9336.0,
+    "sales_prior_m": 8346.0,
+    "sales_prev_q_m": 8060.0,
+    "gross_profit_m": 5399.0,
+    "gross_profit_prior_m": 5580.0,
+    "opex_m": 2497.0,
+    "opex_prior_m": 2134.0,
+    "op_income_m": 2902.0,
+    "op_income_prior_m": 3452.0,
+    "inventory_m": 3228.0,
+    "inventory_prior_m": 2598.0
+   },
+   "rows": {
+    "statement": [
+     "Total revenues | 9,336 | 8,346 | 33,566 | 23,531",
+     "Cost of revenues | 3,937 | 2,766 | 14,262 | 9,255",
+     "Research and development | 1,878 | 1,583 | 7,176 | 5,975",
+     "Selling, general and administrative | 619 | 551 | 2,339 | 2,074",
+     "Total costs and expenses | 6,434 | 4,894 | 23,777 | 17,276",
+     "Operating income | 2,902 | 3,452 | 9,789 | 6,255"
+    ],
+    "eps": "Diluted earnings per share | 2.45 | 2.58 | 7.87 | 4.52",
+    "shares": "Diluted | 1,144 | 1,148 | 1,149 | 1,149",
+    "inventories": "Inventories | 3,228 | 2,598",
+    "cash": "Cash and cash equivalents | 7,116 | 6,707",
+    "marketable": [
+     "Marketable securities | 5,298 | 4,507"
+    ],
+    "segments": [
+     "Revenues | $7,733 | $4,967 | +56% | $1,558 | $1,507 | +3%",
+     "EBT | $2,464 | $1,015 | +143% | $1,114 | $1,107 | +1%"
+    ]
+   },
+   "inventory_prior_row": {
+    "source": "QC106",
+    "row": "Inventories | 3,228 | 2,598"
+   },
+   "sales_prev_q_row": {
+    "source": "QC104",
+    "row": "Total revenues | 8,060 | 4,893 | 24,230 | 15,185"
+   },
+   "extra_sources": [
+    "QC104"
+   ],
+   "sales_b": 9.336,
+   "sales_pct": 11.9,
+   "seq_pct": 15.8,
+   "gross_margin": 57.83,
+   "gross_margin_bp": -902.8,
+   "op_margin": 31.08,
+   "op_margin_bp": -1027.7,
+   "opex_pct": 17.0,
+   "opex_gap_pp": 5.1,
+   "inventory_b": 3.228,
+   "inventory_pct": 24.2,
+   "inventory_gap_pp": 12.4,
+   "eps_q": 2.45,
+   "eps_q_prior": 2.58,
+   "diluted_shares_m": 1144.0,
+   "cash_b": 12.414,
+   "sales_note": "revenues $9,336M vs $8,346M a year earlier, $8,060M the quarter before; segments: chips (QCT) revenue $7,733M, earnings before taxes $2,464M; licensing (QTL) $1,558M, $1,114M",
+   "inventory_note": "inventories $3,228M (2021-09-26) vs $2,598M a year earlier",
+   "eps_note": "GAAP diluted EPS $2.45 vs $2.58",
+   "shares_note": "diluted shares 1,144M",
+   "note": "'Fourth quarter and fiscal 2020 GAAP results included $1.8 billion, or $1.37 per share, resulting from the previously disclosed settlement agreement with Huawei and royalties for sales made in the March 2020 and June 2020 quarters under the new global patent license agreement with Huawei, both of which were signed in July 2020.' (Q4 FY21 release)",
+   "next_print": "Q1 FY22 print (January)",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 7.87,
+    "revenue_usd_b": 33.566,
+    "diluted_shares_m": 1149.0,
+    "normalization_note": "FY21 GAAP diluted EPS $7.87 from the Q4 FY21 release",
+    "op_margin": 29.16,
+    "op_margin_note": "FY21 operating income $9,789M / revenues $33,566M (Q4 FY21 release)",
+    "pretax_margin": 30.61,
+    "pretax_margin_note": "FY21 income before income taxes $10,274M / revenues $33,566M (Q4 FY21 release)",
+    "gross_margin": 57.51,
+    "sales_growth": 42.6,
+    "tax_rate": 0.12,
+    "tax_note": "FY21 income tax expense $1,231M / pre-tax $10,274M",
+    "rows": [
+     "Income before income taxes | 3,285 | 3,306 | 10,274 | 5,719",
+     "Income tax expense | (487) | (346) | (1,231) | (521)"
+    ]
+   }
   }
  ],
  "guides": [
@@ -7445,6 +9957,375 @@
    "display": "Q1 FY17Results | Current Guidance Q1 FY18 Estimates (2), GAAP: GAAP diluted earnings per share (EPS) | $0.46 | $0.63 - $0.73; MSM chip shipments | 217M | 220M - 240M",
    "growth_quote": "Year-over-year change | decrease 8% - increase 5%",
    "note": "'Our financial guidance for the first quarter of fiscal 2018 excludes QTL revenues related to the sale of Apple products by Apple’s contract manufacturers, as well as the sale of products by the other licensee in dispute as we expect the recent actions taken by these licensees will continue until the respective disputes are resolved.'"
+  },
+  {
+   "fy": 2018,
+   "published": "2018-02-01",
+   "source": "QC79",
+   "doc": "Q1 FY18 release",
+   "quarter": "Q2 FY18",
+   "level_stated": true,
+   "level_m": [
+    4800.0,
+    5600.0
+   ],
+   "prior_label": "Q2 FY17",
+   "prior_sales_m": 5016.0,
+   "prior_source": "QC74",
+   "prior_row": "Total revenues | 5,016 | 5,551 | 11,015 | 11,326",
+   "yoy_pct": [
+    -4.3,
+    11.6
+   ],
+   "quote": "Q2 FY17Results (1) | Current Guidance Q2 FY18 Estimates (2), GAAP: Revenues | $5.0B | $4.8B - $5.6B",
+   "display": "Q2 FY17Results (1) | Current Guidance Q2 FY18 Estimates (2), GAAP: GAAP diluted earnings per share (EPS) | $0.50 | $0.41 - $0.51; MSM chip shipments | 179 | M | 170M - 190M",
+   "growth_quote": "Year-over-year change | decrease 4% - increase 12%",
+   "note": "'Our financial guidance for the second quarter of fiscal 2018 excludes QTL revenues for royalties due on the sale of Apple’s products by Apple’s contract manufacturers, as well as the sale of products by the other licensee in dispute as we expect the actions taken by these licensees will continue until the respective disputes are resolved.'"
+  },
+  {
+   "fy": 2018,
+   "published": "2018-04-26",
+   "source": "QC82",
+   "doc": "Q2 FY18 release",
+   "quarter": "Q3 FY18",
+   "level_stated": true,
+   "level_m": [
+    4800.0,
+    5600.0
+   ],
+   "prior_label": "Q3 FY17",
+   "prior_sales_m": 5371.0,
+   "prior_source": "QC75",
+   "prior_row": "Total revenues | 5,371 | 6,044 | 16,387 | 17,370",
+   "yoy_pct": [
+    -10.6,
+    4.3
+   ],
+   "quote": "Q3 FY17Results (1) | Current Guidance Q3 FY18 Estimates (2) (3), GAAP: Revenues | $5.4B | $4.8B - $5.6B",
+   "display": "Q3 FY17Results (1) | Current Guidance Q3 FY18 Estimates (2) (3), GAAP: GAAP diluted earnings per share (EPS) | $0.58 | $0.35 - $0.50; MSM chip shipments | 187 | M | 185M - 205M",
+   "growth_quote": "Year-over-year change | decrease 11% - increase 4%",
+   "note": "'Our financial guidance for the third quarter of fiscal 2018 excludes QTL revenues for royalties due on sales of Apple products by Apple’s contract manufacturers, as well as sales of products by the other licensee in dispute, as we expect the actions taken by these licensees will continue until the respective disputes are resolved.'"
+  },
+  {
+   "fy": 2018,
+   "published": "2018-07-26",
+   "source": "QC83",
+   "doc": "Q3 FY18 release",
+   "quarter": "Q4 FY18",
+   "level_stated": true,
+   "level_m": [
+    5100.0,
+    5900.0
+   ],
+   "prior_label": "Q4 FY17",
+   "prior_sales_m": 5905.0,
+   "prior_source": "QC76",
+   "prior_row": "Total revenues | 5,905 | 6,184 | 22,291 | 23,554",
+   "yoy_pct": [
+    -13.6,
+    -0.1
+   ],
+   "quote": "Q4 FY17Results (1) | Current Guidance Q4 FY18 Estimates (2)(3), GAAP: Revenues | $5.9B | $5.1B - $5.9B",
+   "display": "Q4 FY17Results (1) | Current Guidance Q4 FY18 Estimates (2)(3), GAAP: GAAP diluted earnings per share (EPS) | $0.11 | $0.58 - $0.68; MSM chip shipments | 220 | M | 205M - 225M",
+   "growth_quote": "Year-over-year change | decrease 14% - flat",
+   "note": "'Our financial guidance for the fourth quarter of fiscal 2018 excludes QTL revenues for royalties due on sales of Apple products by Apple’s contract manufacturers, as we expect the actions taken by these companies will continue until the respective disputes are resolved. Our financial guidance for the fourth quarter of fiscal 2018 includes $100 million of QTL revenues from the other licensee expected to be collected under the interim agreement.'"
+  },
+  {
+   "fy": 2019,
+   "published": "2018-11-08",
+   "source": "QC85",
+   "doc": "Q4 FY18 release",
+   "quarter": "Q1 FY19",
+   "level_stated": true,
+   "level_m": [
+    4500.0,
+    5300.0
+   ],
+   "prior_label": "Q1 FY18",
+   "prior_sales_m": 6068.0,
+   "prior_source": "QC79",
+   "prior_row": "Total revenues | 6,068 | 5,999",
+   "yoy_pct": [
+    -25.8,
+    -12.7
+   ],
+   "quote": "Q1 FY18Results (1) | Current Guidance Q1 FY19 Estimates (2)(3)(4), GAAP: Revenues | $6.1B | $4.5B - $5.3B",
+   "display": "Q1 FY18Results (1) | Current Guidance Q1 FY19 Estimates (2)(3)(4), GAAP: GAAP diluted earnings (loss) per share (EPS) | ($4.03) | $0.78 - $0.88; MSM chip shipments | 237 | M | 175M - 195M",
+   "growth_quote": "Year-over-year change | decrease 13% - 26%",
+   "note": "'As a result of the Tax Legislation, we made certain tax elections in the first quarter of fiscal 2019, which will result in an estimated income tax benefit of $525 million to $575 million, which is included in our first quarter of fiscal 2019 guidance for GAAP and Non-GAAP diluted EPS.'"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-01-31",
+   "source": "QC87",
+   "doc": "Q1 FY19 release",
+   "quarter": "Q2 FY19",
+   "level_stated": true,
+   "level_m": [
+    4400.0,
+    5200.0
+   ],
+   "prior_label": "Q2 FY18",
+   "prior_sales_m": 5220.0,
+   "prior_source": "QC88",
+   "prior_row": "Total revenues | 5,261 | (41) | 5,220 | 6,068 | (33) | 6,035",
+   "yoy_pct": [
+    -15.7,
+    -0.4
+   ],
+   "quote": "Q2 FY18Results (1) | Current Guidance Q2 FY19 Estimates (2)(3), GAAP: Revenues | $5.2B | $4.4B - $5.2B",
+   "display": "Q2 FY18Results (1) | Current Guidance Q2 FY19 Estimates (2)(3), GAAP: GAAP diluted earnings (loss) per share (EPS) | $0.22 | $0.40 - $0.50; MSM chip shipments | 187 | M | 150M - 170M",
+   "growth_quote": "Year-over-year change | decrease 0% - 16%",
+   "note": "'Our financial guidance for the second quarter of fiscal 2019 excludes QTL revenues for royalties due on sales of Apple and other products by Apple’s contract manufacturers, as we expect the actions taken by these companies will continue until the respective disputes are resolved.'"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-05-02",
+   "source": "QC90",
+   "doc": "Q2 FY19 release",
+   "quarter": "Q3 FY19",
+   "level_stated": true,
+   "level_m": [
+    9200.0,
+    10200.0
+   ],
+   "prior_label": "Q3 FY18",
+   "prior_sales_m": 5577.0,
+   "prior_source": "QC88",
+   "prior_row": "Total revenues | 5,803 | (25) | 5,778 | 5,599 | (22) | 5,577",
+   "yoy_pct": [
+    65.0,
+    82.9
+   ],
+   "quote": "Q3 FY18Results (1) | Current Guidance Q3 FY19 Estimates (2)(3), GAAP: GAAP Revenues | $5.6B | $9.2B - $10.2B",
+   "display": "Q3 FY18Results (1) | Current Guidance Q3 FY19 Estimates (2)(3), GAAP: GAAP diluted earnings (loss) per share (EPS) | $0.81 | $3.57 - $3.77; Less revenues attributable to other items | ($50M) | $4.5B - $4.7B; Non-GAAP Revenues | $5.6B | $4.7B - $5.5B; MSM chip shipments | 199 | M | 150M - 170M",
+   "growth_quote": "Year-over-year change | increase 65% - 83%",
+   "note": "'our financial guidance for the third quarter of fiscal 2019 includes estimated revenues of $4.5 billion to $4.7 billion resulting from the settlement (which will be excluded from our Non-GAAP results), consisting of a payment from Apple and the release of our obligations to pay or refund Apple and the contract manufacturers certain customer-related liabilities.'"
+  },
+  {
+   "fy": 2019,
+   "published": "2019-08-01",
+   "source": "QC91",
+   "doc": "Q3 FY19 release",
+   "quarter": "Q4 FY19",
+   "level_stated": true,
+   "level_m": [
+    4300.0,
+    5100.0
+   ],
+   "prior_label": "Q4 FY18",
+   "prior_sales_m": 5778.0,
+   "prior_source": "QC88",
+   "prior_row": "Total revenues | 5,803 | (25) | 5,778 | 5,599 | (22) | 5,577",
+   "yoy_pct": [
+    -25.6,
+    -11.7
+   ],
+   "quote": "Q4 FY18Results (1) | Current Guidance Q4 FY19 Estimates (2)(3), GAAP: Revenues | $5.8B | $4.3B - $5.1B",
+   "display": "Q4 FY18Results (1) | Current Guidance Q4 FY19 Estimates (2)(3), GAAP: GAAP diluted earnings (loss) per share (EPS) | ($0.36) | $0.38 - $0.48; MSM chip shipments | 232 | M | 140M - 160M",
+   "growth_quote": "Year-over-year change | decrease 12% - 26%"
+  },
+  {
+   "fy": 2020,
+   "published": "2019-11-07",
+   "source": "QC92",
+   "doc": "Q4 FY19 release",
+   "quarter": "Q1 FY20",
+   "level_stated": true,
+   "level_m": [
+    4400.0,
+    5200.0
+   ],
+   "prior_label": "Q1 FY19",
+   "prior_sales_m": 4842.0,
+   "prior_source": "QC87",
+   "prior_row": "Total revenues | 4,842 | 6,035",
+   "yoy_pct": [
+    -9.1,
+    7.4
+   ],
+   "quote": "Q1 FY19Results (1) | Current Guidance Q1 FY20 Estimates (2)(3), GAAP: Revenues | $4.8B | $4.4B - $5.2B",
+   "display": "Q1 FY19Results (1) | Current Guidance Q1 FY20 Estimates (2)(3), GAAP: GAAP diluted EPS | $0.87 | $0.51 - $0.61; MSM chip shipments | 186M | 145M - 165M",
+   "growth_quote": "Year-over-year change | decrease 9% - increase 7%"
+  },
+  {
+   "fy": 2020,
+   "published": "2020-02-06",
+   "source": "QC94",
+   "doc": "Q1 FY20 release",
+   "quarter": "Q2 FY20",
+   "level_stated": true,
+   "level_m": [
+    4900.0,
+    5700.0
+   ],
+   "prior_label": "Q2 FY19",
+   "prior_sales_m": 4982.0,
+   "prior_source": "QC90",
+   "prior_row": "Total revenues | 4,982 | 5,220 | 9,824 | 11,255",
+   "yoy_pct": [
+    -1.6,
+    14.4
+   ],
+   "quote": "Current Guidance Q2 FY20 Estimates (1)(2)(3), GAAP: Revenues | $4.9B - $5.7B",
+   "display": "Current Guidance Q2 FY20 Estimates (1)(2)(3), GAAP: GAAP diluted EPS | $0.50 - $0.65; MSM chip shipments | 125M - 145M",
+   "note": "'Our guidance for the second quarter of fiscal 2020 includes an estimate of the potential impact of the recent outbreak of a coronavirus; however, the actual impact may differ materially.'"
+  },
+  {
+   "fy": 2020,
+   "published": "2020-04-30",
+   "source": "QC95",
+   "doc": "Q2 FY20 release",
+   "quarter": "Q3 FY20",
+   "level_stated": true,
+   "level_m": [
+    4400.0,
+    5200.0
+   ],
+   "prior_label": "Q3 FY19",
+   "prior_sales_m": 9635.0,
+   "prior_source": "QC91",
+   "prior_row": "Total revenues | 9,635 | 5,577 | 19,459 | 16,833",
+   "yoy_pct": [
+    -54.3,
+    -46.0
+   ],
+   "quote": "Current Guidance Q3 FY20 Estimates (1)(2), GAAP: Revenues | $4.4B - $5.2B",
+   "display": "Current Guidance Q3 FY20 Estimates (1)(2), GAAP: GAAP diluted EPS | $0.29 - $0.49; MSM chip shipments | 125M - 145M",
+   "note": "'our guidance for the third quarter of fiscal 2020 is based on a planning assumption that there will be an approximate 30% reduction in handset shipments relative to our prior expectations'"
+  },
+  {
+   "fy": 2020,
+   "published": "2020-07-30",
+   "source": "QC97",
+   "doc": "Q3 FY20 release",
+   "quarter": "Q4 FY20",
+   "level_stated": true,
+   "level_m": [
+    7300.0,
+    8100.0
+   ],
+   "prior_label": "Q4 FY19",
+   "prior_sales_m": 4814.0,
+   "prior_source": "QC92",
+   "prior_row": "Total revenues | 4,814 | 5,778 | 24,273 | 22,611",
+   "yoy_pct": [
+    51.6,
+    68.3
+   ],
+   "quote": "Current Guidance Q4 FY20 Estimates1, 2, GAAP: GAAP Revenues | $7.3B - $8.1B",
+   "display": "Current Guidance Q4 FY20 Estimates1, 2, GAAP: GAAP diluted EPS | $2.12 - $2.32; Less revenues attributable to other items3 | ~$1.8B; Non-GAAP Revenues | $5.5B - $6.3B; MSM chip shipments | 145M - 165M",
+   "note": "'Estimated revenues of approximately $1.8 billion related to amounts due from Huawei under the settlement agreement (which are incremental to amounts previously paid under two interim agreements) and estimated amounts due for the March 2020 and June 2020 quarters under the new global patent license agreement. This amount will be excluded from our Non-GAAP results.'"
+  },
+  {
+   "fy": 2021,
+   "published": "2020-11-05",
+   "source": "QC98",
+   "doc": "Q4 FY20 release",
+   "quarter": "Q1 FY21",
+   "level_stated": true,
+   "level_m": [
+    7800.0,
+    8600.0
+   ],
+   "prior_label": "Q1 FY20",
+   "prior_sales_m": 5077.0,
+   "prior_source": "QC94",
+   "prior_row": "Total revenues | 5,077 | 4,842",
+   "yoy_pct": [
+    53.6,
+    69.4
+   ],
+   "quote": "Current Guidance Q1 FY21 Estimates1, GAAP: Revenues | $7.8B - $8.6B",
+   "display": "Current Guidance Q1 FY21 Estimates1, GAAP: GAAP diluted EPS | $1.67 - $1.87"
+  },
+  {
+   "fy": 2021,
+   "published": "2021-02-04",
+   "source": "QC101",
+   "doc": "Q1 FY21 release",
+   "quarter": "Q2 FY21",
+   "level_stated": true,
+   "level_m": [
+    7200.0,
+    8000.0
+   ],
+   "prior_label": "Q2 FY20",
+   "prior_sales_m": 5216.0,
+   "prior_source": "QC95",
+   "prior_row": "Total revenues | 5,216 | 4,982 | 10,292 | 9,824",
+   "yoy_pct": [
+    38.0,
+    53.4
+   ],
+   "quote": "Current Guidance Q2 FY21 Estimates1, GAAP: Revenues | $7.2B - $8.0B",
+   "display": "Current Guidance Q2 FY21 Estimates1, GAAP: GAAP diluted EPS | $1.17 - $1.37"
+  },
+  {
+   "fy": 2021,
+   "published": "2021-04-29",
+   "source": "QC102",
+   "doc": "Q2 FY21 release",
+   "quarter": "Q3 FY21",
+   "level_stated": true,
+   "level_m": [
+    7100.0,
+    7900.0
+   ],
+   "prior_label": "Q3 FY20",
+   "prior_sales_m": 4893.0,
+   "prior_source": "QC97",
+   "prior_row": "Total revenues | 4,893 | 9,635 | 15,185 | 19,459",
+   "yoy_pct": [
+    45.1,
+    61.5
+   ],
+   "quote": "Current Guidance Q3 FY21 Estimates1, GAAP: Revenues | $7.1B - $7.9B",
+   "display": "Current Guidance Q3 FY21 Estimates1, GAAP: GAAP diluted EPS | $1.24 - $1.44"
+  },
+  {
+   "fy": 2021,
+   "published": "2021-07-29",
+   "source": "QC104",
+   "doc": "Q3 FY21 release",
+   "quarter": "Q4 FY21",
+   "level_stated": true,
+   "level_m": [
+    8400.0,
+    9200.0
+   ],
+   "prior_label": "Q4 FY20",
+   "prior_sales_m": 8346.0,
+   "prior_source": "QC98",
+   "prior_row": "Total revenues | 8,346 | 4,814 | 23,531 | 24,273",
+   "yoy_pct": [
+    0.6,
+    10.2
+   ],
+   "quote": "Current Guidance Q4 FY21 Estimates1, GAAP: Revenues | $8.4B - $9.2B",
+   "display": "Current Guidance Q4 FY21 Estimates1, GAAP: GAAP diluted EPS | $1.78 - $1.98"
+  },
+  {
+   "fy": 2022,
+   "published": "2021-11-04",
+   "source": "QC106",
+   "doc": "Q4 FY21 release",
+   "quarter": "Q1 FY22",
+   "level_stated": true,
+   "level_m": [
+    10000.0,
+    10800.0
+   ],
+   "prior_label": "Q1 FY21",
+   "prior_sales_m": 8235.0,
+   "prior_source": "QC101",
+   "prior_row": "Total revenues | 8,235 | 5,077",
+   "yoy_pct": [
+    21.4,
+    31.1
+   ],
+   "quote": "Current Guidance Q1 FY22 Estimates1, GAAP: Revenues | $10.0B - $10.8B",
+   "display": "Current Guidance Q1 FY22 Estimates1, GAAP: GAAP diluted EPS | $2.53 - $2.73"
   }
  ],
  "dividends": [
@@ -7507,6 +10388,24 @@
    "source": "QC74",
    "quarterly": 0.57,
    "note": "$0.57 a quarter: 'On April 12, 2017, we announced a cash dividend of $0.57 per share payable on June 21, 2017 to stockholders of record as of the close of business on May 31, 2017, which represents a 7.5 percent increase over our prior quarterly dividend.' (Q2 FY17 release)"
+  },
+  {
+   "published": "2018-04-26",
+   "source": "QC82",
+   "quarterly": 0.62,
+   "note": "$0.62 a quarter: 'On April 17, 2018, we announced a cash dividend of $0.62 per share payable on June 20, 2018 to stockholders of record as of the close of business on May 30, 2018, which represents a 9 percent increase over our prior quarterly dividend.' (Q2 FY18 release)"
+  },
+  {
+   "published": "2020-04-30",
+   "source": "QC96",
+   "quarterly": 0.65,
+   "note": "$0.65 a quarter: 'On March 10, 2020, we announced a 5% increase in our quarterly dividend per share of common stock from $0.62 to $0.65, which is effective for dividends payable after March 26, 2020.' (10-Q for Q2 FY20)"
+  },
+  {
+   "published": "2021-04-29",
+   "source": "QC103",
+   "quarterly": 0.68,
+   "note": "$0.68 a quarter: 'On March 10, 2021, we announced a 5% increase in our quarterly dividend per share of common stock from $0.65 to $0.68, which is effective for dividends payable after March 25, 2021.' (10-Q for Q2 FY21)"
   }
  ],
  "events": [],
@@ -7874,6 +10773,180 @@
      "share_pct": 49.3,
      "quote": "$74 million of asset impairment charges and $38 million of restructuring and restructuring-related charges primarily related to our Strategic Realignment Plan."
     }
+   ]
+  },
+  "2018": {
+   "source": "QC85",
+   "kept": false,
+   "items": [
+    {
+     "item": "Tax Act",
+     "amount_m": 6000.0,
+     "eps": -4.03
+    },
+    {
+     "item": "NXP termination fee",
+     "amount_m": 2000.0,
+     "eps": -1.41
+    },
+    {
+     "item": "European Commission fine",
+     "amount_m": 1200.0,
+     "eps": -0.76
+    },
+    {
+     "item": "restructuring (Cost Plan)",
+     "amount_m": 687.0,
+     "eps": -0.37
+    },
+    {
+     "item": "Taiwanese settlement (TFTC)",
+     "amount_m": 676.0,
+     "eps": 0.48
+    },
+    {
+     "item": "interim licence payments",
+     "amount_m": 600.0,
+     "eps": 0.31
+    }
+   ],
+   "eps": -3.32,
+   "eps_without": 2.46,
+   "eps_non_gaap": 3.69,
+   "income_m": -4864.0,
+   "quotes": [
+    "$6.0 billion charge, or ($4.03) per share, related to the enactment of the Tax Cuts and Jobs Act (the Tax Legislation) in the United States in the first quarter of fiscal 2018.",
+    "$2.0 billion charge, or ($1.41) per share, related to a termination fee paid to NXP Semiconductors N.V. (NXP) in the fourth quarter of fiscal 2018 resulting from the termination of the purchase agreement.",
+    "$1.2 billion charge, or ($0.76) per share, for the fine imposed by the European Commission (EC) in the first quarter of fiscal 2018.",
+    "$687 million of restructuring and restructuring-related charges, or ($0.37) per share, related to our Cost Plan that was announced in the second quarter of fiscal 2018.",
+    "$676 million gain, or $0.48 per share, related to the settlement of the Taiwan Fair Trade Commission (TFTC) investigation in the fourth quarter of fiscal 2018.",
+    "$600 million of revenues, or $0.31 per share for GAAP and $0.30 per share for Non-GAAP (based on diluted shares of 1,463 million and 1,475 million, respectively), resulting from an interim agreement with the other licensee in dispute for royalties due after the second quarter of fiscal 2017, while negotiations continue."
+   ],
+   "rows": [
+    "Continuing operations | (3.32) | 1.65 | 3.81 | 3.22 | 4.40",
+    "Diluted earnings per share | $3.69 | $4.28 | (14%)"
+   ],
+   "verdict": "excluded: a loss that the listed items more than explain ($5.78 a share net of the two gains), and the company's only figure without them, non-GAAP $3.69, also leaves out share-based compensation, amortization of acquired intangibles and the strategic investments (the NKE FY2018 rule: the latest year leaves alone)"
+  },
+  "2019": {
+   "source": "QC92",
+   "kept": true,
+   "items": [
+    {
+     "item": "Apple settlement",
+     "amount_m": 4700.0,
+     "eps": 3.23
+    },
+    {
+     "item": "deferred tax asset derecognized",
+     "amount_m": 2500.0,
+     "eps": -2.01
+    },
+    {
+     "item": "European Commission fine",
+     "amount_m": 275.0,
+     "eps": -0.22
+    },
+    {
+     "item": "restructuring (Cost Plan)",
+     "amount_m": 213.0,
+     "eps": -0.16
+    },
+    {
+     "item": "tax elections",
+     "amount_m": 570.0,
+     "eps": 0.47
+    },
+    {
+     "item": "interim licence payments (Huawei)",
+     "amount_m": 450.0,
+     "eps": 0.32
+    }
+   ],
+   "eps": 3.59,
+   "eps_without": 1.96,
+   "eps_non_gaap": 3.54,
+   "income_m": 4386.0,
+   "quotes": [
+    "$4.7 billion of revenues, or $3.23 per share, resulting from settlement agreements with Apple and its contract manufacturers in the third quarter of fiscal 2019, which were not allocated to our segment results.",
+    "$2.5 billion tax expense, or ($2.01) per share, due to the derecognition of a deferred tax asset in the third quarter of fiscal 2019 as a result of an agreement with the Internal Revenue Service (IRS) under which we relinquished the federal tax basis step-up in certain distributed intellectual property.",
+    "$275 million charge, or ($0.22) per share, for the fine imposed by the European Commission (EC) recognized in the third quarter of fiscal 2019 (2019 EC fine)",
+    "$213 million of restructuring and restructuring-related charges, or ($0.16) per share, related to our Cost Plan that was announced in the second quarter of fiscal 2018.",
+    "$570 million tax benefit, or $0.47 per share, for GAAP and $552 million tax benefit, or",
+    "$450 million of revenues, or $0.32 per share, resulting from our second interim agreement with Huawei."
+   ],
+   "rows": [
+    "Diluted earnings (loss) per share attributable to Qualcomm: | 3.59 | (3.39) | 1.64 | 3.81 | 3.22",
+    "Diluted earnings per share | $3.54 | $3.62 | (2%)"
+   ],
+   "share_pct": 183.2,
+   "verdict": "kept: reported EPS is less than double the year's EPS without the listed items, taken net as for fiscal 2009 and 2016",
+   "other_readings": [
+    {
+     "note": "without the interim payments of Huawei, which are royalties for the year's own sales",
+     "eps_without": 2.28,
+     "share_pct": 157.5
+    },
+    {
+     "note": "the three benefits alone taken out and the charges left in: a loss, which would exclude the year (the net measure governs)",
+     "eps_without": -0.43
+    },
+    {
+     "note": "the three charges alone taken out",
+     "eps_without": 5.98,
+     "share_pct": 60.0
+    }
+   ]
+  },
+  "2020": {
+   "source": "QC98",
+   "kept": true,
+   "items": [
+    {
+     "item": "Huawei settlement and royalties of two earlier quarters",
+     "amount_m": 1800.0,
+     "eps": 1.37
+    }
+   ],
+   "eps": 4.52,
+   "eps_without": 3.15,
+   "eps_non_gaap": 4.19,
+   "income_m": 5198.0,
+   "quotes": [
+    "Fourth quarter and fiscal 2020 GAAP results included $1.8 billion, or $1.37 per share, resulting from the settlement agreement with Huawei and royalties for sales made in the March 2020 and June 2020 quarters under the new global patent license agreement with Huawei."
+   ],
+   "rows": [
+    "Diluted earnings (loss) per share attributable to Qualcomm | 4.52 | 3.59 | (3.39) | 1.64 | 3.81",
+    "EPS | $4.52 | $3.59 | +26% | $4.19 | $3.54 | +18%"
+   ],
+   "share_pct": 143.5,
+   "verdict": "kept: reported EPS is less than double the year's EPS without the listed item"
+  },
+  "2021": {
+   "source": "QC106",
+   "kept": true,
+   "items": [],
+   "eps": 7.87,
+   "eps_without": 7.87,
+   "eps_non_gaap": 8.54,
+   "income_m": 9043.0,
+   "quotes": [],
+   "rows": [
+    "Diluted earnings per share | 7.87 | 4.52 | 3.59",
+    "EPS | $7.87 | $4.52 | +74% | $8.54 | $4.19 | +104%"
+   ],
+   "share_pct": 100.0,
+   "verdict": "kept: the Q4 release lists no item of the year with a per-share figure"
+  },
+  "2017 revised": {
+   "source": "QC88",
+   "kept": true,
+   "eps": 1.64,
+   "eps_without": 3.13,
+   "share_pct": 52.4,
+   "verdict": "kept: the revision takes $0.01 off the year; the three items of the Q4 FY17 release are unchanged ($1.49 a share)",
+   "rows": [
+    "Diluted (loss) earnings per share | (3.32) | (0.07) | (3.39) | 1.65 | (0.01) | 1.64"
    ]
   }
  },
@@ -9304,6 +12377,66 @@
    "source": "QC78",
    "published": "2017-11-13",
    "note": "the rejection of Broadcom's proposal gives no guided number and changes no name, symbol or share count"
+  },
+  {
+   "source": "QC80",
+   "published": "2018-02-20",
+   "note": "the raised offer for NXP; its estimate of fiscal 2019 GAAP EPS ($4.47-5.22, non-GAAP $6.75-7.50) assumes that the acquisition closes, and the acquisition is terminated on 2018-07-26, before fiscal 2019 becomes the current year on any date: no guide in force, and no later filing repeats it"
+  },
+  {
+   "source": "QC81",
+   "published": "2018-03-13",
+   "note": "the President's order that prohibits Broadcom's takeover gives no guided number and changes no name, symbol or share count; nor do the 8-Ks of March 5 and 6 and the morning of March 12, 2018 on the review"
+  },
+  {
+   "source": "QC84",
+   "published": "2018-07-26",
+   "note": "the termination of the NXP acquisition ($2 billion fee) and the $30 billion repurchase program give no guided number; the models quote both from the Q4 FY18 release and 10-K on"
+  },
+  {
+   "source": "QC89",
+   "published": "2019-04-16",
+   "note": "the agreements with Apple give no range: a slide in the filing expects incremental EPS of about $2.00 'as product shipments ramp', with no year; the Q2 FY19 release's outlook takes them in"
+  },
+  {
+   "source": "QC100",
+   "published": "2021-01-13",
+   "note": "the agreement to acquire NuVia ($1.4 billion) gives no guided number"
+  },
+  {
+   "source": "QC105",
+   "published": "2021-10-05",
+   "note": "the agreement on Veoneer gives no guided number"
+  }
+ ],
+ "repurchase_prices": [
+  {
+   "source": "QC93",
+   "start": "2019-07-01",
+   "end": "2019-07-28",
+   "average_price": 76.01,
+   "quote": "July 1, 2019 to July 28, 2019 | 2,368 | 76.01 | 2,368 | 7,589"
+  },
+  {
+   "source": "QC93",
+   "start": "2019-07-29",
+   "end": "2019-08-25",
+   "average_price": 71.94,
+   "quote": "July 29, 2019 to August 25, 2019 | 2,502 | 71.94 | 2,502 | 7,409"
+  },
+  {
+   "source": "QC107",
+   "start": "2021-07-26",
+   "end": "2021-08-22",
+   "average_price": 146.31,
+   "quote": "July 26, 2021 to August 22, 2021 | 1,247 | 146.31 | 1,247 | 1,836"
+  },
+  {
+   "source": "QC107",
+   "start": "2021-08-23",
+   "end": "2021-09-26",
+   "average_price": 141.32,
+   "quote": "August 23, 2021 to September 26, 2021 | 4,164 | 141.32 | 4,164 | 1,248"
   }
  ]
 }

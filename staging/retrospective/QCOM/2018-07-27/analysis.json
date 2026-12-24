@@ -1,0 +1,294 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "QCOM",
+ "company": "QUALCOMM Incorporated",
+ "as_of": "2018-07-27",
+ "price_date": "2018-07-27",
+ "price": 62.69,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Qualcomm's rule-T thresholds; fiscal years ending on the last Sunday in September",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'QCT develops and supplies integrated circuits and system software based on CDMA, OFDMA and other technologies for use in mobile devices, wireless networks, devices used in IoT, broadband gateway equipment, consumer electronic devices and automotive telematics and infotainment systems.' Chips: 'The industry in which QCT operates is intensely competitive.' 'Our QCT segment derives a significant portion of its revenues from a small number of customers, and we expect this trend to continue in the foreseeable future.' Licensing: 'our QTL segment derives a significant portion of its licensing revenues from a limited number of licensees'; 'The enforcement and protection of our intellectual property rights may be expensive, could fail to prevent misappropriation or unauthorized use of our intellectual property rights' 'In fiscal 2017, QCT shipped approximately 804 million MSM™ integrated circuits for wireless devices worldwide, compared to approximately 842 million and 932 million in fiscal 2016 and 2015, respectively.' 'Revenues in fiscal 2017 were negatively impacted by actions taken by Apple and its contract manufacturers as well as the previously disclosed dispute with another licensee, who did not fully report or fully pay royalties due in the last three quarters of fiscal 2017' (FY2017 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); of the themes in taxonomy_eras.json live on this date, OFFSHORE is scoped to IT services and the others are read as out of scope for a designer and licensor of wireless chips on the FY2017 10-K's own words: CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): its two sentences with the word list it among the trends that shape competition in communications ('networking and connectivity trends (including cloud services)') and name cloud providers among those it wants to serve ('cloud providers and other industry participants'); ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): the word does not appear in it; STREAMING (live from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): it is named as a use of faster mobile networks ('5G is also expected to enhance mobile broadband services, including ultra-high definition (4K) video streaming and augmented and virtual reality') and as a kind of protocol; ENERGY_TRANSITION (live from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): it does not speak of climate, fossil fuels or decarbonisation; so the watch list is empty (the MU and INTC reading)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'QCT develops and supplies integrated circuits and system software based on CDMA, OFDMA and other technologies for use in mobile devices, wireless networks, devices used in IoT, broadband gateway equipment, consumer electronic devices and automotive telematics and infotainment systems.' Chips: 'The industry in which QCT operates is intensely competitive.' 'Our QCT segment derives a significant portion of its revenues from a small number of customers, and we expect this trend to continue in the foreseeable future.' Licensing: 'our QTL segment derives a significant portion of its licensing revenues from a limited number of licensees'; 'The enforcement and protection of our intellectual property rights may be expensive, could fail to prevent misappropriation or unauthorized use of our intellectual property rights' 'In fiscal 2017, QCT shipped approximately 804 million MSM™ integrated circuits for wireless devices worldwide, compared to approximately 842 million and 932 million in fiscal 2016 and 2015, respectively.' 'Revenues in fiscal 2017 were negatively impacted by actions taken by Apple and its contract manufacturers as well as the previously disclosed dispute with another licensee, who did not fully report or fully pay royalties due in the last three quarters of fiscal 2017' (FY2017 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); of the themes in taxonomy_eras.json live on this date, OFFSHORE is scoped to IT services and the others are read as out of scope for a designer and licensor of wireless chips on the FY2017 10-K's own words: CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): its two sentences with the word list it among the trends that shape competition in communications ('networking and connectivity trends (including cloud services)') and name cloud providers among those it wants to serve ('cloud providers and other industry participants'); ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): the word does not appear in it; STREAMING (live from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): it is named as a use of faster mobile networks ('5G is also expected to enhance mobile broadband services, including ultra-high definition (4K) video streaming and augmented and virtual reality') and as a kind of protocol; ENERGY_TRANSITION (live from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): it does not speak of climate, fossil fuels or decarbonisation; so the watch list is empty (the MU and INTC reading). durable franchise (obsolescence risk 2/5); price rich; +153% to EPP floor; model-vs-market gap -1.14; conservative 2yr -42%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 24.75,
+  "epp_gap_pct": 153.3,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.3,
+  "sca": -0.1,
+  "adj_composite": 2.0,
+  "market_composite": 3.14,
+  "adj_gap": -1.14,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -41.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.31,
+    "pe": 15.6,
+    "price": 4.84,
+    "desc": "EPS -56.7%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.47,
+    "pe": 19.8,
+    "price": 29.11,
+    "desc": "EPS -5.6%/yr (Q4 FY18 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.58,
+    "pe": 31.7,
+    "price": 50.09,
+    "desc": "EPS -2.2%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.16,
+    "pe": 38.9,
+    "price": 161.82,
+    "desc": "EPS +58.9%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 153.3,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -41.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 153.3,
+   "adj_gap": -0.95,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -41.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 153.3,
+   "adj_gap": -1.38,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -41.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 153.3,
+   "adj_gap": -1.11,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -41.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 153.3,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -41.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 153.3,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -41.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 111.1,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -41.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 153.3,
+   "adj_gap": -1.06,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -41.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "QCOM (retrospective, 2018-07-27) ✕ AVOID — Ratio B infx (92.3% downside to Bear $4.84 / -20.1% upside to Bull $50.09) | Adj composite 2.00 vs market 3.14: gap -1.14 [OVERVALUED] | +153% above the EPP floor $24.75 (15x FY18E $1.65) | Conservative 2-yr case: -41.8% total (-20.9%/yr) | At 38.0x FY18E the 15% hurdle price $82.91 sits above the BULL case; revenue +4.2% YoY in Q3 FY18, forward revenues -13.6% to -0.1% (Q4 FY18 revenue guide (Q3 FY18 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "QC77",
+   "published": "2017-11-02",
+   "filed": "accepted 2017-11-01 16:10 ET (after the close); public before the open of 2017-11-02",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445217000190/0001234452-17-000190.txt",
+   "supports": "the fiscal 2017 history vintage (five-year data 2013-2017, statements 2015-2017), segments"
+  },
+  {
+   "id": "QC33",
+   "published": "2010-11-04",
+   "filed": "accepted 2010-11-03 17:18 ET (after the close); public before the open of 2010-11-04",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000095012310100207/0000950123-10-100207.txt",
+   "supports": "the fiscal 2010 history vintage (five-year data 2006-2010, statements 2008-2010), segments"
+  },
+  {
+   "id": "QC40",
+   "published": "2011-11-03",
+   "filed": "accepted 2011-11-02 16:08 ET (after the close); public before the open of 2011-11-03",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445211000360/0001234452-11-000360.txt",
+   "supports": "the fiscal 2011 history vintage (five-year data 2007-2011, statements 2009-2011), segments"
+  },
+  {
+   "id": "QC45",
+   "published": "2012-11-08",
+   "filed": "accepted 2012-11-07 16:15 ET (after the close); public before the open of 2012-11-08",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445212000371/0001234452-12-000371.txt",
+   "supports": "the fiscal 2012 history vintage (five-year data 2008-2012, statements 2010-2012), segments"
+  },
+  {
+   "id": "QC51",
+   "published": "2013-11-07",
+   "filed": "accepted 2013-11-06 16:22 ET (after the close); public before the open of 2013-11-07",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445213000483/0001234452-13-000483.txt",
+   "supports": "the fiscal 2013 history vintage (five-year data 2009-2013, statements 2011-2013), segments"
+  },
+  {
+   "id": "QC57",
+   "published": "2014-11-06",
+   "filed": "accepted 2014-11-05 16:18 ET (after the close); public before the open of 2014-11-06",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445214000320/0001234452-14-000320.txt",
+   "supports": "the fiscal 2014 history vintage (five-year data 2010-2014, statements 2012-2014), segments"
+  },
+  {
+   "id": "QC64",
+   "published": "2015-11-05",
+   "filed": "accepted 2015-11-04 16:26 ET (after the close); public before the open of 2015-11-05",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445215000271/0001234452-15-000271.txt",
+   "supports": "the fiscal 2015 history vintage (five-year data 2011-2015, statements 2013-2015), segments"
+  },
+  {
+   "id": "QC72",
+   "published": "2016-11-03",
+   "filed": "accepted 2016-11-02 16:11 ET (after the close); public before the open of 2016-11-03",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445216000552/0001234452-16-000552.txt",
+   "supports": "the fiscal 2016 history vintage (five-year data 2012-2016, statements 2014-2016), segments"
+  },
+  {
+   "id": "QC76",
+   "published": "2017-11-02",
+   "filed": "accepted 2017-11-01 16:05 ET (after the close); public before the open of 2017-11-02",
+   "title": "Qualcomm Q4 FY17 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445217000189/0001234452-17-000189.txt",
+   "supports": "the Q4 FY17 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC75",
+   "published": "2017-07-20",
+   "filed": "accepted 2017-07-19 16:05 ET (after the close); public before the open of 2017-07-20",
+   "title": "Qualcomm Q3 FY17 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445217000153/0001234452-17-000153.txt",
+   "supports": "the Q3 FY17 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC79",
+   "published": "2018-02-01",
+   "filed": "accepted 2018-01-31 16:06 ET (after the close); public before the open of 2018-02-01",
+   "title": "Qualcomm Q1 FY18 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894918000010/0001728949-18-000010.txt",
+   "supports": "the Q1 FY18 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC73",
+   "published": "2017-01-26",
+   "filed": "accepted 2017-01-25 16:04 ET (after the close); public before the open of 2017-01-26",
+   "title": "Qualcomm Q1 FY17 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445217000026/0001234452-17-000026.txt",
+   "supports": "the Q1 FY17 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC82",
+   "published": "2018-04-26",
+   "filed": "accepted 2018-04-25 16:04 ET (after the close); public before the open of 2018-04-26",
+   "title": "Qualcomm Q2 FY18 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894918000038/0001728949-18-000038.txt",
+   "supports": "the Q2 FY18 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC74",
+   "published": "2017-04-20",
+   "filed": "accepted 2017-04-19 16:18 ET (after the close); public before the open of 2017-04-20",
+   "title": "Qualcomm Q2 FY17 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445217000075/0001234452-17-000075.txt",
+   "supports": "the Q2 FY17 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC83",
+   "published": "2018-07-26",
+   "filed": "accepted 2018-07-25 16:05 ET (after the close); public before the open of 2018-07-26",
+   "title": "Qualcomm Q3 FY18 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894918000074/0001728949-18-000074.txt",
+   "supports": "the Q3 FY18 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC63",
+   "published": "2015-11-05",
+   "filed": "accepted 2015-11-04 16:07 ET (after the close); public before the open of 2015-11-05",
+   "title": "Qualcomm Q4 FY15 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445215000269/0001234452-15-000269.txt",
+   "supports": "the Q4 FY15 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-07-27",
+   "title": "Yahoo Finance daily prices, QCOM and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/QCOM/history",
+   "supports": "close $62.69 as traded on AS_OF (Yahoo's split-adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

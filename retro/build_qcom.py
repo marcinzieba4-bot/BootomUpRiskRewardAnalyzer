@@ -28,11 +28,13 @@ before any QCOM model was built or scored):
   - the fiscal-year revenue range sets the segment bridge's total only (display);
   - the release of 2015-11-04 ends the yearly revenue and EPS ranges ('no_year_guide'): from then on the last full year's EPS stands on every date
     and the bridge takes the last full year's revenue at the forward growth rate (the NVDA, INTC and TXN rule, display);
+  - a latest year distorted by one-off charges with no published figure without only them ('eps_excluded': FY2018, a loss) leaves the EPS history and
+    its own days leave the P/E window; its revenue and shares stay, and the last full year before it stands (the NKE FY2018 rule, MU's encoding);
   - dividend: the latest quarterly rate a filing states, annualized (the MSFT rule).
 The kind is DURABLE: no 10-K of the range uses the word cyclical (the MU and INTC reading). OFFSHORE, the one theme live, is scoped to IT services.
 CLOUD, live from 2012-10-30, is read on each 10-K's
 own words ('cloud_quote'; None where the word does not appear) and stays out of scope; from the FY2014 10-K each vintage carries its reading of CLOUD,
-ECOMMERCE, STREAMING and ENERGY_TRANSITION ('theme_readings'), all out of scope. The builder refuses any other live theme, an event, a change of company name, a distribution and a split the fact sheet does not encode.
+ECOMMERCE, STREAMING and ENERGY_TRANSITION ('theme_readings'), and from the FY2019 10-K of EV and CRYPTO, all out of scope. The builder refuses any other live theme, an event, a change of company name, a distribution and a split the fact sheet does not encode.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the
 first trading day after it. A release after the close is dated the next trading day; one of those is a Friday (2008-11-07), the week's last
@@ -45,6 +47,7 @@ Usage
   python3 retro/build_qcom.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_qcom.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_qcom.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_qcom.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/QCOM/20*/ --no-index
 """
 import argparse
@@ -184,12 +187,14 @@ def build(as_of, facts, raw, spx, engine, out):
         check_print(p)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for v in facts["history_vintages"]:
-        assert v["fiscal_year"] == "ends on the last Sunday in September" and "eps_excluded" not in v, "an excluded year inside the history needs its encoding first"
+        assert v["fiscal_year"] == "ends on the last Sunday in September"
         if v["published"] > as_of:      # a vintage not yet public is not looked at
             continue
         first = min(int(y) for y in v["eps_normalized"])      # the year after the excluded ones, or the first of ten full years
         if not v["eps_first_excluded"]:      # (QCOM 2010-2013) no excluded year left in the ten: ten full years without a gap
-            assert len(v["eps_normalized"]) == HISTORY_YEARS == max(int(y) for y in v["eps_normalized"]) - first + 1, "ten full years needed"
+            yrs = {int(y) for y in v["eps_normalized"]} | {int(y) for y in v.get("eps_excluded", {})}      # (QCOM 2018-2021) an excluded year still counts among the ten
+            assert len(yrs) == HISTORY_YEARS == max(yrs) - min(yrs) + 1 == len(v["revenue_usd_b"]), "ten full years needed"
+            assert not set(v["eps_normalized"]) & set(v.get("eps_excluded", {})), "a year is either in the history or out of it"
             continue
         assert first == max(int(y) for y in v["eps_first_excluded"]) + 1 or len(v["eps_normalized"]) == HISTORY_YEARS, "a gap in the history"
         assert len(v["eps_normalized"]) == max(int(y) for y in v["eps_normalized"]) - first + 1, "a gap in the history"
@@ -197,7 +202,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]                                   # latest annual history public on AS_OF
-    reported = lambda h: {int(k) for k in h["eps_normalized"]}
+    reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}      # an excluded year is still reported
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
@@ -209,7 +214,9 @@ def build(as_of, facts, raw, spx, engine, out):
         a = p.get("fy_actual")
         if a and a["fy"] > max(reported(h)):          # the 10-K vintage, once out, wins
             y = str(a["fy"])
-            h.update(fy_label=a["fy_label"], eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]},
+            if a["eps_normalized"] is None:           # (QCOM 2018-2021) an excluded year: reported, but out of the EPS history
+                h.update(eps_excluded={**h.get("eps_excluded", {}), y: a["excluded_note"]})
+            h.update(fy_label=a["fy_label"], eps_normalized={**h["eps_normalized"], **({y: a["eps_normalized"]} if a["eps_normalized"] is not None else {})},
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}',
@@ -221,7 +228,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # the ten fiscal years to the latest one (a Q4 print's year keeps the history at ten)
     keep = sorted(reported(h))[-HISTORY_YEARS:]
     trim = lambda d: {y: v for y, v in d.items() if int(y) in keep}
-    h.update(eps_normalized=trim(h["eps_normalized"]), revenue_usd_b=trim(h["revenue_usd_b"]), diluted_shares_m=trim(h["diluted_shares_m"]))
+    h.update(eps_normalized=trim(h["eps_normalized"]), revenue_usd_b=trim(h["revenue_usd_b"]), diluted_shares_m=trim(h["diluted_shares_m"]),
+             eps_excluded=trim(h.get("eps_excluded", {})))
     latest = prints[-1]
     # the previous quarter is the print published just before the latest one (in or out of the history's scope)
     public = [p for p in facts["prints"] if p["published"] <= as_of]
@@ -229,8 +237,9 @@ def build(as_of, facts, raw, spx, engine, out):
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
     prev = (public[i - 1]["sales_pct"], public[i - 1]["quarter"])
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
-    cur_fy = max(eps_hist) + 1
-    last_fy = max(eps_hist)
+    excluded = {int(k): v for k, v in h["eps_excluded"].items()}
+    cur_fy = max(reported(h)) + 1
+    last_fy = max(eps_hist)      # the last full year in the history: cur_fy - 1 unless that year is excluded
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     nq = latest["q"]
     next_q = f"Q{nq % 4 + 1} FY{(latest['fy'] + (1 if nq == 4 else 0)) % 100:02d}"
@@ -256,8 +265,9 @@ def build(as_of, facts, raw, spx, engine, out):
         assert sus, (as_of, "no EPS range for the year: decide the encoding first")
         eps_now = eps_hist[last_fy]
         no_eps = f"the company gives no {fy_now} EPS guidance ('{sus[0]}', {sus[1]})"
-        eps_label = f"{fy_e}: {no_eps}, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
-        eps_label_short = f"no {fy_now} EPS guidance ({sus[1]}): FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+        gap = range(last_fy + 1, cur_fy)
+        eps_label = f"{fy_e}: {no_eps}, FY{last_fy % 100:02d}'s ${money(eps_now)} stands" + "".join(f" (FY{y % 100:02d} is excluded: {excluded[y]})" for y in gap)
+        eps_label_short = f"no {fy_now} EPS guidance ({sus[1]}): FY{last_fy % 100:02d}'s ${money(eps_now)} stands" + "".join(f" (FY{y % 100:02d} excluded)" for y in gap)
     # ── forward revenue growth: the latest range for the quarter after the latest print, as growth on the same quarter a year before ──
     qg = [g for g in facts["guides"] if g["published"] <= as_of and g.get("quarter") == next_q and g.get("level_stated")]
     if qg:
@@ -266,7 +276,7 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_label = f"{next_q} revenue guide ({g['doc']})"
         fwd_short, fwd_period = f"{next_q} guide YoY", next_q
         q_text = (f"{next_q} revenue ${g['level_m'][0]:,.0f}-{g['level_m'][1]:,.0f}M ('{g['quote']}') against {g['prior_label']}'s ${g['prior_sales_m']:,.0f}M ({g['prior_source']}): "
-                  f"{_range(fwd)} YoY (the release's own rounding: '{g['growth_quote']}'); display only: '{g['display']}'")
+                  f"{_range(fwd)} YoY" + (f" (the release's own rounding: '{g['growth_quote']}')" if g.get("growth_quote") else "") + f"; display only: '{g['display']}'")
         guide_ids = [g["source"], g["prior_source"]]
     else:       # no range for the next quarter in a filing: the latest quarter's revenue growth stands in (the UNP rule)
         assert latest.get("no_outlook"), (as_of, "no next-quarter range: decide the encoding first")
@@ -291,7 +301,7 @@ def build(as_of, facts, raw, spx, engine, out):
         fy_rev_label = f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide)"
         rev_bit = f"no {fy_now} revenue range either: the segment bridge takes {fy_prev}'s ${last_rev:.3f}B at the {fwd_period} range's midpoint growth"
     bits = [(f"GAAP diluted EPS ${_eps_rng(ge['eps_guide'])} ('{ge['eps_quote']}', {ge['doc']}); {ge['eps_non_gaap']}, display only ('{ge['eps_adjustments']}')" if ge else
-             f"{no_eps}, so FY{last_fy % 100:02d}'s ${money(eps_now)} stands"),
+             f"{no_eps}, so FY{last_fy % 100:02d}'s ${money(eps_now)} stands" + "".join(f" (FY{y % 100:02d} is left out as a year distorted by one-off charges)" for y in gap)),
             rev_bit]
     go = stated("op_income_guide_m")
     if go:
@@ -327,9 +337,11 @@ def build(as_of, facts, raw, spx, engine, out):
     eps = {**eps_hist, cur_fy: eps_now}                                # + current-FY EPS, for the P/E series
     fy = lambda d: min(fiscal_year(d), cur_fy)    # a day past the last guided year keeps that year's EPS
     window = [d for d in days if d > minus_years(as_of, 10) and d >= h["pe_window_start"]]
+    gone = sorted({fy(d) for d in window} & set(excluded))      # (QCOM 2018-2021) an excluded year's own days leave the window
+    window = [d for d in window if fy(d) not in excluded]
     assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
-    window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr"
+    window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr") + "".join(f" ex-FY{y % 100:02d}" for y in gone)
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -349,7 +361,7 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
     names = [k for _, k in live]
-    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
     assert names == known[:len(names)], (as_of, live, "a theme with no encoding is live: decide its encoding first")
     if "theme_readings" in h:      # (QCOM 2014-2017) each live theme read on the vintage's own words: all out of scope
         rd, sc = h["theme_readings"], lambda k: f"{k} (live from {TAXO['themes'][k]['live_from']}, scoped to '{TAXO['themes'][k]['scope']}')"
@@ -397,7 +409,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if not h["eps_first_excluded"]:      # (QCOM 2010-2013) the engine's comment on the first year of the history, once the history is ten full years
         old = "Qualcomm's history starts with\n# FY2002 (FY2001, a loss, takes the years before it), long enough to measure every rule, so each line is r2's."
         assert engine.count(old) == 1
-        engine = engine.replace(old, "Qualcomm's history holds\n# ten full fiscal years, long enough to measure every rule, so each line is r2's.")
+        engine = engine.replace(old, "Qualcomm's history holds\n# ten " + ("full fiscal years" if not excluded else "fiscal years less " + ", ".join(f"FY{y}" for y in sorted(excluded)) + " (left out)")
+                                + ", long enough to measure every rule, so each line is r2's.")
     R = repr
     head = f'''#!/usr/bin/env python3
 """
