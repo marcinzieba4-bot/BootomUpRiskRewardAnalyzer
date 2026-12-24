@@ -1,0 +1,42 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "MBG",
+ "as_of": "2026-06-12",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (MBG, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-12-11",
+   "price": 36.72,
+   "dividends": 0,
+   "total_return_pct": -23.5,
+   "benchmark_total_return_pct": -4.4,
+   "excess_pct": -19.1,
+   "hurdle_pct": 7.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-06-15",
+   "price": 49.38
+  },
+  "low": {
+   "date": "2026-12-10",
+   "price": 36.12
+  },
+  "max_drawdown_pct": -26.9,
+  "return_to_avg_price_m12_m24_pct": null
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 3,
+   "why": "Mercedes: premium autos; China share loss, tariffs",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
