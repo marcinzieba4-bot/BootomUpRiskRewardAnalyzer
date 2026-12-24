@@ -40,6 +40,7 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 | ORCL | 2022-2026 | session_01XUZFMiVRQebD64ADZLxMXf | 12-24 11:53 | running |
 | INTU | 2022-2026 | session_01XUZFMjSnwd7KQYSUcXL9LD | 12-24 11:55 | running |
 | CSCO | 2022-2026 | session_01XUZFMmS4bR7AdizreJq8gY | 12-24 11:56 | running |
+| LRCX | 2022-2026 | session_01XUZFMjo5LBRFj5juDpp2ct | 12-24 12:05 | running |
 
 ## Decisions given to sessions
 
