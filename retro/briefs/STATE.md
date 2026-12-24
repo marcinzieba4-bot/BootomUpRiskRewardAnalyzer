@@ -15,10 +15,10 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 |---|---|---|---|---|
 | LRCX | 2008-2009 | session_01XUZFMiQTmVrunop1kFD1kV | 12-24 10:06 | DONE 5f28496faa, to check |
 | ORCL | 2008-2009 | session_01XUZFMizHjvruhP5g16MSpb | 12-24 10:06 | merged |
-| PANW | 2008-2026 | session_01XUZFMmUqWytSpDvCH2CZXr | 12-24 10:06 | DONE deaf6ef43c, checking |
+| PANW | 2008-2026 | session_01XUZFMmUqWytSpDvCH2CZXr | 12-24 10:06 | merged: 174 dates from 2023-08-22, 816 refused; FY2024 out (79 classes), FY2026 out (3) |
 | SAP | 2008-2009 | session_01XUZFMiycoezpBaq5d9PJjC | 12-24 10:06 | merged |
 | CSCO | 2008-2009 | session_01XUZFMi8ruJZHDKFUdKiEkK | 12-24 10:06 | merged 12-24: 105 dates, CHEAP 105 (every signal at BEAR would move 22, a five-year window 18) |
-| NOW | 2008-2021 | session_01XUZFMkyiZUnab7ScbkTahm | 12-24 10:06 | running; builds 2012-06-29 to 2017-12-29 |
+| NOW | 2008-2021 | session_01XUZFMkyiZUnab7ScbkTahm | 12-24 10:06 | 2008-2017 DONE b1f4cb0839, to check |
 | INTU | 2008-2009 | session_01XUZFMmbsw2t18Qo54Dgthm | 12-24 10:06 | merged 12-24: 105 dates, CHEAP 105 (every signal at BEAR would move 25; FY2002 kept 0) |
 | CSCO | 2010-2013 | session_01XUZFMk9bMnWtpVAGWQmniB | 12-24 10:29 | running |
 | INTU | 2010-2013 | session_01XUZFMmpQVqWRohAy2KCgps | 12-24 10:31 | running |
