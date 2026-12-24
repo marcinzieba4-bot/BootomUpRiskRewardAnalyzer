@@ -318,3 +318,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $110.66 | United Technologies Corporation, Q3 2013 results | 2.10 | -1.62 | 3.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -12.1% | -26.7pp | -2.6% | ✓ |
 | 2013-12-27 | $112.80 | United Technologies Corporation, Q3 2013 results | 2.10 | -1.72 | 4.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -10.3% | -26.5pp | -4.8% | ✓ |
 | 2013-12-31 | $113.80 | United Technologies Corporation, Q3 2013 results | 2.10 | -1.72 | 4.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -10.5% | -26.4pp | -5.8% | ✓ |
+| 2014-01-03 | $112.90 | United Technologies Corporation, Q3 2013 results | 2.10 | -1.72 | 4.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -10.5% | -26.4pp | -5.1% | ✓ |
+| 2014-01-10 | $113.83 | United Technologies Corporation, Q3 2013 results | 2.10 | -1.72 | 4.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.3% | -24.9pp | -6.3% | ✓ |
+| 2014-01-17 | $114.21 | United Technologies Corporation, Q3 2013 results | 2.10 | -1.72 | 4.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -20.7% | -27.4pp | -7.0% | ✓ |
+| 2014-01-23 | $114.84 | United Technologies Corporation, Q4 and full-year 2013 results | 2.50 | -1.10 | 2.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -20.5% | -29.2pp | -8.0% | ✓ |
+| 2014-01-31 | $114.02 | United Technologies Corporation, Q4 and full-year 2013 results | 2.50 | -1.05 | 2.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -18.8% | -32.0pp | -7.9% | ✓ |
+| 2014-02-07 | $110.73 | United Technologies Corporation, Q4 and full-year 2013 results | 2.50 | -0.87 | 1.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.2% | -25.3pp | -5.7% | ✓ |
+| 2014-02-14 | $113.87 | United Technologies Corporation, Q4 and full-year 2013 results | 2.50 | -1.06 | 2.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -20.7% | -26.5pp | -8.9% | ✓ |
+| 2014-02-21 | $115.38 | United Technologies Corporation, Q4 and full-year 2013 results | 2.50 | -1.14 | 2.38x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -19.2% | -28.0pp | -10.6% | ✓ |
+| 2014-02-28 | $117.02 | United Technologies Corporation, Q4 and full-year 2013 results | 2.50 | -1.23 | 2.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -12.3% | -21.3pp | -12.3% | ✓ |
+| 2014-03-07 | $118.31 | United Technologies Corporation, Q4 and full-year 2013 results | 2.50 | -1.30 | 2.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -13.9% | -24.7pp | -13.7% | ✓ |
+| 2014-03-14 | $112.60 | United Technologies Corporation, Q4 and full-year 2013 results | 2.50 | -1.00 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.6% | -23.6pp | -9.7% | ✓ |
+| 2014-03-21 | $114.57 | United Technologies Corporation, Q4 and full-year 2013 results | 2.50 | -1.11 | 2.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.1% | -23.5pp | -11.6% | ✓ |
+| 2014-03-28 | $114.81 | United Technologies Corporation, Q4 and full-year 2013 results | 2.50 | -1.12 | 2.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.5% | -23.5pp | -12.1% | ✓ |
+| 2014-04-04 | $118.18 | United Technologies Corporation, Q4 and full-year 2013 results | 2.50 | -1.29 | 2.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -10.9% | -26.0pp | -14.9% | ✓ |
+| 2014-04-11 | $113.93 | United Technologies Corporation, Q4 and full-year 2013 results | 2.50 | -1.07 | 2.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.0% | -22.9pp | -12.0% | ✓ |
+| 2014-04-17 | $118.57 | United Technologies Corporation, Q4 and full-year 2013 results | 2.50 | -1.28 | 2.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.6% | -23.5pp | -15.7% | ✓ |
+| 2014-04-23 | $119.65 | United Technologies Corporation, Q1 2014 results | 2.00 | -1.84 | 2.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.5% | -23.4pp | -16.6% | ✓ |
+| 2014-05-02 | $116.52 | United Technologies Corporation, Q1 2014 results | 2.00 | -1.66 | 2.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.2% | -21.1pp | -14.6% | ✓ |
+| 2014-05-09 | $116.99 | United Technologies Corporation, Q1 2014 results | 2.00 | -1.69 | 2.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -10.2% | -24.1pp | -15.2% | ✓ |
+| 2014-05-16 | $114.58 | United Technologies Corporation, Q1 2014 results | 2.00 | -1.56 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.3% | -21.7pp | -13.7% | ✓ |
+| 2014-05-23 | $115.54 | United Technologies Corporation, Q1 2014 results | 2.00 | -1.62 | 2.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -10.0% | -22.2pp | -14.7% | ✓ |
+| 2014-05-30 | $116.22 | United Technologies Corporation, Q1 2014 results | 2.00 | -1.65 | 2.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.0% | -22.4pp | -15.4% | ✓ |
+| 2014-06-06 | $118.90 | United Technologies Corporation, Q1 2014 results | 2.00 | -1.79 | 2.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -10.5% | -22.9pp | -17.6% | ✓ |
+| 2014-06-13 | $116.79 | United Technologies Corporation, Q1 2014 results | 2.00 | -1.65 | 2.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.0% | -20.7pp | -16.4% | ✓ |
+| 2014-06-20 | $117.99 | United Technologies Corporation, Q1 2014 results | 2.00 | -1.71 | 2.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.5% | -19.9pp | -17.5% | ✓ |
+| 2014-06-27 | $116.58 | United Technologies Corporation, Q1 2014 results | 2.00 | -1.64 | 2.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -12.3% | -18.5pp | -16.7% | ✓ |
+| 2014-07-03 | $115.53 | United Technologies Corporation, Q1 2014 results | 2.00 | -1.58 | 2.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.7% | -16.9pp | -16.1% | ✓ |
+| 2014-07-11 | $114.13 | United Technologies Corporation, Q1 2014 results | 2.00 | -1.50 | 2.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.5% | -17.3pp | -15.2% | ✓ |
+| 2014-07-18 | $113.57 | United Technologies Corporation, Q1 2014 results | 2.00 | -1.48 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.7% | -16.4pp | -14.9% | ✓ |
+| 2014-07-23 | $109.73 | United Technologies Corporation, Q2 2014 results | 1.65 | -1.59 | 1.53x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.4% | -13.2pp | -11.9% | ✓ |
+| 2014-08-01 | $104.75 | United Technologies Corporation, Q2 2014 results | 1.65 | -1.28 | 1.16x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.9% | -10.2pp | -7.5% | ✓ |
+| 2014-08-08 | $105.96 | United Technologies Corporation, Q2 2014 results | 1.65 | -1.36 | 1.24x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.5% | -10.7pp | -8.4% | ✓ |
+| 2014-08-15 | $105.63 | United Technologies Corporation, Q2 2014 results | 1.65 | -1.34 | 1.22x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.1% | -8.2pp | -8.0% | ✓ |
+| 2014-08-22 | $109.39 | United Technologies Corporation, Q2 2014 results | 1.65 | -1.58 | 1.50x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.9% | -10.1pp | -10.9% | ✓ |
+| 2014-08-29 | $107.98 | United Technologies Corporation, Q2 2014 results | 1.65 | -1.49 | 1.39x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.7% | -8.3pp | -9.4% | ✓ |
+| 2014-09-05 | $108.70 | United Technologies Corporation, Q2 2014 results | 1.65 | -1.54 | 1.49x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.1% | -9.7pp | -9.8% | ✓ |
+| 2014-09-12 | $108.35 | United Technologies Corporation, Q2 2014 results | 1.65 | -1.53 | 1.46x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.7% | -12.1pp | -9.3% | ✓ |
+| 2014-09-19 | $108.45 | United Technologies Corporation, Q2 2014 results | 1.65 | -1.53 | 1.47x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.7% | -13.3pp | -9.2% | ✓ |
+| 2014-09-26 | $105.24 | United Technologies Corporation, Q2 2014 results | 1.65 | -1.33 | 1.23x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.0% | -10.6pp | -6.2% | ✓ |
+| 2014-10-03 | $104.42 | United Technologies Corporation, Q2 2014 results | 1.65 | -1.29 | 1.17x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.0% | -11.2pp | -5.2% | ✓ |
+| 2014-10-10 | $99.94 | United Technologies Corporation, Q2 2014 results | 1.65 | -0.92 | 0.92x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.2% | -12.8pp | -0.8% | ✓ |
+| 2014-10-17 | $101.53 | United Technologies Corporation, Q2 2014 results | 1.65 | -1.05 | 1.00x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.2% | -14.0pp | -2.2% | ✓ |
+| 2014-10-22 | $101.18 | United Technologies Corporation, Q3 2014 results | 2.50 | -0.10 | 0.98x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +2.6% | -12.9pp | -1.8% | ✓ |
+| 2014-10-31 | $107.00 | United Technologies Corporation, Q3 2014 results | 2.50 | -0.57 | 1.35x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | -0.0% | -9.7pp | -7.1% | ✓ |
+| 2014-11-07 | $109.08 | United Technologies Corporation, Q3 2014 results | 2.50 | -0.70 | 1.52x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -0.8% | -9.9pp | -8.9% | ✓ |
+| 2014-11-14 | $107.45 | United Technologies Corporation, Q3 2014 results | 2.50 | -0.60 | 1.39x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +4.6% | -5.6pp | -7.3% | ✓ |
+| 2014-11-21 | $110.30 | United Technologies Corporation, Q3 2014 results | 2.50 | -0.78 | 1.64x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +1.6% | -9.1pp | -9.6% | ✓ |
+| 2014-11-28 | $110.08 | United Technologies Corporation, Q3 2014 results | 2.50 | -0.77 | 1.67x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +3.2% | -7.3pp | -9.2% | ✓ |
+| 2014-12-05 | $111.29 | United Technologies Corporation, Q3 2014 results | 2.50 | -0.84 | 1.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +1.2% | -9.2pp | -10.0% | ✓ |
+| 2014-12-12 | $112.15 | United Technologies Corporation, Q3 2014 results | 2.50 | -0.90 | 1.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.0% | -13.8pp | -10.4% | ✓ |
+| 2014-12-19 | $115.59 | United Technologies Corporation, Q3 2014 results | 2.50 | -1.09 | 2.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.4% | -13.1pp | -12.8% | ✓ |
+| 2014-12-26 | $117.24 | United Technologies Corporation, Q3 2014 results | 2.50 | -1.17 | 2.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.2% | -13.7pp | -13.8% | ✓ |
+| 2015-01-02 | $115.04 | United Technologies Corporation, Q3 2014 results | 2.50 | -1.06 | 2.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.2% | -13.3pp | -12.0% | ✓ |
+| 2015-01-09 | $114.02 | United Technologies Corporation, Q3 2014 results | 2.50 | -1.00 | 2.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.3% | -12.8pp | -10.9% | ✓ |
+| 2015-01-16 | $116.15 | United Technologies Corporation, Q3 2014 results | 2.50 | -1.12 | 2.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.6% | -17.6pp | -12.2% | ✓ |
+| 2015-01-23 | $119.98 | United Technologies Corporation, Q3 2014 results | 2.50 | -1.36 | 3.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.7% | -18.3pp | -14.6% | ✓ |
+| 2015-01-28 | $116.92 | United Technologies Corporation, Q4 and full-year 2014 results | 2.30 | -1.38 | 2.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.7% | -20.5pp | -12.1% | ✓ |
+| 2015-02-06 | $119.81 | United Technologies Corporation, Q4 and full-year 2014 results | 2.30 | -1.54 | 2.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.3% | -18.9pp | -13.7% | ✓ |
+| 2015-02-13 | $121.25 | United Technologies Corporation, Q4 and full-year 2014 results | 2.30 | -1.54 | 3.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.9% | -19.0pp | -14.4% | ✓ |
+| 2015-02-20 | $124.11 | United Technologies Corporation, Q4 and full-year 2014 results | 2.30 | -1.54 | 4.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.4% | -20.9pp | -16.0% | ✓ |
+| 2015-02-27 | $121.91 | United Technologies Corporation, Q4 and full-year 2014 results | 2.30 | -1.54 | 3.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.2% | -19.9pp | -14.2% | ✓ |
+| 2015-03-06 | $119.43 | United Technologies Corporation, Q4 and full-year 2014 results | 2.30 | -1.54 | 2.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.2% | -20.9pp | -12.2% | ✓ |
+| 2015-03-13 | $118.74 | United Technologies Corporation, Q4 and full-year 2014 results | 2.30 | -1.49 | 2.55x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.0% | -20.8pp | -11.4% | ✓ |
+| 2015-03-20 | $119.46 | United Technologies Corporation, Q4 and full-year 2014 results | 2.30 | -1.54 | 2.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.6% | -17.4pp | -11.7% | ✓ |
+| 2015-03-27 | $116.90 | United Technologies Corporation, Q4 and full-year 2014 results | 2.30 | -1.36 | 2.26x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.1% | -17.7pp | -9.6% | ✓ |
+| 2015-04-02 | $117.13 | United Technologies Corporation, Q4 and full-year 2014 results | 2.30 | -1.38 | 2.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.2% | -18.2pp | -9.5% | ✓ |
+| 2015-04-10 | $118.46 | United Technologies Corporation, Q4 and full-year 2014 results | 2.30 | -1.47 | 2.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.3% | -16.6pp | -10.3% | ✓ |
+| 2015-04-17 | $115.11 | United Technologies Corporation, Q4 and full-year 2014 results | 2.30 | -1.24 | 2.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.9% | -14.1pp | -7.6% | ✓ |
+| 2015-04-22 | $116.96 | United Technologies Corporation, Q1 2015 results | 2.15 | -1.51 | 2.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.8% | -12.8pp | -8.9% | ✓ |
+| 2015-05-01 | $115.44 | United Technologies Corporation, Q1 2015 results | 2.15 | -1.42 | 2.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.5% | -9.9pp | -7.5% | ✓ |
+| 2015-05-08 | $118.43 | United Technologies Corporation, Q1 2015 results | 2.15 | -1.62 | 2.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.6% | -10.8pp | -9.5% | ✓ |
+| 2015-05-15 | $118.49 | United Technologies Corporation, Q1 2015 results | 2.15 | -1.62 | 2.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.9% | -11.4pp | -9.2% | ✓ |
+| 2015-05-22 | $118.62 | United Technologies Corporation, Q1 2015 results | 2.15 | -1.63 | 2.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.0% | -9.6pp | -9.0% | ✓ |
+| 2015-05-29 | $117.17 | United Technologies Corporation, Q1 2015 results | 2.15 | -1.53 | 2.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.4% | -10.2pp | -7.5% | ✓ |
+| 2015-06-05 | $117.00 | United Technologies Corporation, Q1 2015 results | 2.15 | -1.52 | 2.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.9% | -12.7pp | -7.0% | ✓ |
+| 2015-06-12 | $117.60 | United Technologies Corporation, Q1 2015 results | 2.15 | -1.56 | 2.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.4% | -13.7pp | -7.2% | ✓ |
+| 2015-06-19 | $114.89 | United Technologies Corporation, Q1 2015 results | 2.15 | -1.62 | 2.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.6% | -9.7pp | -4.7% | ✓ |
+| 2015-06-26 | $113.52 | United Technologies Corporation, Q1 2015 results | 2.15 | -1.52 | 2.31x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.0% | -8.3pp | -3.2% | ✓ |
+| 2015-07-02 | $109.56 | United Technologies Corporation, Q1 2015 results | 2.15 | -1.27 | 1.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.2% | -4.8pp | +0.7% | ✓ |
+| 2015-07-10 | $110.18 | United Technologies Corporation, Q1 2015 results | 2.15 | -1.31 | 1.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.4% | -4.7pp | +0.5% | ✓ |
+| 2015-07-17 | $110.74 | United Technologies Corporation, Q1 2015 results | 2.15 | -1.34 | 1.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.9% | -3.9pp | +0.3% | ✓ |
+| 2015-07-22 | $101.55 | United Technologies Corporation, Q2 2015 results | 2.15 | -1.32 | 1.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.7% | +5.7pp | +9.6% | ✗ |
+| 2015-07-31 | $100.31 | United Technologies Corporation, Q2 2015 results | 2.15 | -1.26 | 1.63x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.7% | +2.1pp | +11.3% | ✗ |
+| 2015-08-07 | $98.29 | United Technologies Corporation, Q2 2015 results | 2.15 | -1.14 | 1.43x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.9% | +2.4pp | +13.8% | ✗ |
+| 2015-08-14 | $98.70 | United Technologies Corporation, Q2 2015 results | 2.15 | -1.17 | 1.47x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.3% | +1.3pp | +13.6% | ✗ |
+| 2015-08-21 | $93.01 | United Technologies Corporation, Q2 2015 results | 2.15 | -0.83 | 1.03x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +29.6% | +2.3pp | +20.6% | ✗ |
+| 2015-08-28 | $93.24 | United Technologies Corporation, Q2 2015 results | 2.15 | -0.84 | 1.05x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +29.4% | +2.1pp | +20.5% | ✗ |
+| 2015-09-04 | $90.68 | United Technologies Corporation, Q2 2015 results | 2.15 | -0.67 | 0.89x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +35.9% | +2.5pp | +24.1% | ✗ |
+| 2015-09-11 | $92.33 | United Technologies Corporation, Q2 2015 results | 2.15 | -0.78 | 0.99x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +24.5% | -6.8pp | +22.0% | ✓ |
+| 2015-09-18 | $91.07 | United Technologies Corporation, Q2 2015 results | 2.15 | -0.70 | 0.92x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +29.6% | -2.8pp | +23.9% | ✓ |
+| 2015-09-25 | $87.30 | United Technologies Corporation, Q2 2015 results | 2.15 | -0.43 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +37.0% | +3.1pp | +29.5% | ✓ |
+| 2015-10-02 | $89.77 | United Technologies Corporation, Q2 2015 results | 2.15 | -0.60 | 0.85x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +36.9% | +2.7pp | +26.3% | ✗ |
+| 2015-10-09 | $95.37 | United Technologies Corporation, Q2 2015 results | 2.15 | -0.98 | 1.19x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.9% | -0.8pp | +19.2% | ✓ |
+| 2015-10-16 | $93.00 | United Technologies Corporation, Q2 2015 results | 2.15 | -0.83 | 1.03x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +33.6% | +3.5pp | +22.7% | ✗ |
+| 2015-10-21 | $97.97 | United Technologies Corporation, Q3 2015 results | 1.45 | -1.84 | 1.40x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.8% | -3.1pp | +16.8% | ✓ |
+| 2015-10-30 | $98.41 | United Technologies Corporation, Q3 2015 results | 1.45 | -1.85 | 1.44x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.1% | -0.8pp | +16.7% | ✓ |
+| 2015-11-06 | $100.80 | United Technologies Corporation, Q3 2015 results | 1.45 | -1.99 | 1.69x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.7% | -2.9pp | +14.3% | ✓ |
+| 2015-11-13 | $96.48 | United Technologies Corporation, Q3 2015 results | 1.45 | -1.75 | 1.28x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.2% | -5.9pp | +19.7% | ✓ |
+| 2015-11-20 | $98.22 | United Technologies Corporation, Q3 2015 results | 1.45 | -1.85 | 1.43x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.9% | -3.9pp | +17.8% | ✓ |
+| 2015-11-27 | $96.80 | United Technologies Corporation, Q3 2015 results | 1.45 | -1.77 | 1.30x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.5% | -2.1pp | +19.7% | ✓ |
+| 2015-12-04 | $95.73 | United Technologies Corporation, Q3 2015 results | 1.45 | -1.70 | 1.22x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.0% | +0.6pp | +21.2% | ✗ |
+| 2015-12-11 | $93.30 | United Technologies Corporation, Q3 2015 results | 1.45 | -1.56 | 1.05x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.9% | +1.4pp | +24.7% | ✗ |
+| 2015-12-18 | $92.34 | United Technologies Corporation, Q3 2015 results | 1.45 | -1.50 | 0.99x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.0% | +4.2pp | +26.3% | ✗ |
+| 2015-12-24 | $96.30 | United Technologies Corporation, Q3 2015 results | 1.45 | -1.75 | 1.26x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.7% | +3.1pp | +21.4% | ✗ |
+| 2015-12-31 | $96.07 | United Technologies Corporation, Q3 2015 results | 1.45 | -1.76 | 1.29x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.3% | +2.9pp | +22.0% | ✗ |
+| 2016-01-08 | $90.40 | United Technologies Corporation, Q3 2015 results | 1.45 | -1.39 | 0.90x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +52.8% | +5.2pp | +30.0% | ✗ |
+| 2016-01-15 | $85.63 | United Technologies Corporation, Q3 2015 results | 1.45 | -1.09 | 0.67x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +65.7% | +12.8pp | +37.8% | ✗ |
+| 2016-01-22 | $86.35 | United Technologies Corporation, Q3 2015 results | 1.45 | -1.12 | 0.70x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +62.8% | +9.5pp | +37.1% | ✗ |
+| 2016-01-28 | $86.45 | United Technologies Corporation, Q4 and full-year 2015 results | 1.15 | -1.11 | 0.67x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +65.8% | +9.3pp | +37.5% | ✗ |
+| 2016-02-05 | $87.84 | United Technologies Corporation, Q4 and full-year 2015 results | 1.15 | -1.19 | 0.73x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +50.9% | +5.5pp | +36.0% | ✗ |
+| 2016-02-12 | $85.95 | United Technologies Corporation, Q4 and full-year 2015 results | 1.15 | -0.73 | 0.58x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +54.4% | +7.2pp | +39.4% | ✗ |
+| 2016-02-19 | $88.23 | United Technologies Corporation, Q4 and full-year 2015 results | 1.15 | -0.84 | 0.68x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +52.6% | +5.5pp | +36.1% | ✗ |
+| 2016-02-26 | $97.69 | United Technologies Corporation, Q4 and full-year 2015 results | 1.15 | -1.64 | 1.22x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.2% | -3.0pp | +23.3% | ✗ |
+| 2016-03-04 | $97.00 | United Technologies Corporation, Q4 and full-year 2015 results | 1.15 | -1.59 | 1.17x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.5% | +0.6pp | +24.5% | ✗ |
+| 2016-03-11 | $96.75 | United Technologies Corporation, Q4 and full-year 2015 results | 1.15 | -1.58 | 1.15x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.2% | +2.0pp | +25.3% | ✗ |
+| 2016-03-18 | $99.05 | United Technologies Corporation, Q4 and full-year 2015 results | 1.15 | -1.73 | 1.33x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.0% | -3.7pp | +22.7% | ✗ |
+| 2016-03-24 | $99.06 | United Technologies Corporation, Q4 and full-year 2015 results | 1.15 | -1.73 | 1.33x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.9% | -2.7pp | +22.9% | ✓ |
+| 2016-04-01 | $99.97 | United Technologies Corporation, Q4 and full-year 2015 results | 1.15 | -1.79 | 1.40x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.3% | -0.5pp | +22.1% | ✓ |
+| 2016-04-08 | $101.32 | United Technologies Corporation, Q4 and full-year 2015 results | 1.15 | -1.87 | 1.53x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.5% | -5.1pp | +20.7% | ✓ |
+| 2016-04-15 | $104.57 | United Technologies Corporation, Q4 and full-year 2015 results | 1.15 | -2.05 | 1.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.5% | -9.6pp | +17.1% | ✓ |
+| 2016-04-22 | $105.70 | United Technologies Corporation, Q4 and full-year 2015 results | 1.15 | -2.11 | 2.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.6% | -10.5pp | +16.0% | ✓ |
+| 2016-04-28 | $104.23 | United Technologies Corporation, Q1 2016 results | 1.85 | -1.33 | 1.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.7% | -10.3pp | +17.8% | ✓ |
+| 2016-05-06 | $101.12 | United Technologies Corporation, Q1 2016 results | 1.85 | -1.16 | 1.51x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.5% | -10.3pp | +21.4% | ✓ |
+| 2016-05-13 | $100.27 | United Technologies Corporation, Q1 2016 results | 1.85 | -1.10 | 1.43x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.5% | -8.3pp | +22.4% | ✓ |
+| 2016-05-20 | $99.10 | United Technologies Corporation, Q1 2016 results | 1.85 | -1.04 | 1.33x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.8% | -4.8pp | +24.0% | ✓ |
+| 2016-05-27 | $100.76 | United Technologies Corporation, Q1 2016 results | 1.85 | -1.13 | 1.48x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.5% | -2.4pp | +22.0% | ✓ |
+| 2016-06-03 | $100.43 | United Technologies Corporation, Q1 2016 results | 1.85 | -1.12 | 1.45x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.7% | -3.9pp | +22.5% | ✓ |
+| 2016-06-10 | $102.00 | United Technologies Corporation, Q1 2016 results | 1.85 | -1.21 | 1.60x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.4% | -6.5pp | +20.7% | ✓ |
+| 2016-06-17 | $101.20 | United Technologies Corporation, Q1 2016 results | 1.85 | -1.17 | 1.52x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.8% | -8.0pp | +21.8% | ✓ |
+| 2016-06-24 | $98.89 | United Technologies Corporation, Q1 2016 results | 1.85 | -1.02 | 1.31x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.8% | -8.1pp | +24.7% | ✓ |
+| 2016-07-01 | $102.73 | United Technologies Corporation, Q1 2016 results | 1.85 | -1.26 | 1.68x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.0% | -6.8pp | +20.1% | ✓ |
+| 2016-07-08 | $103.66 | United Technologies Corporation, Q1 2016 results | 1.85 | -1.31 | 1.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.2% | -7.8pp | +19.1% | ✓ |
+| 2016-07-15 | $105.50 | United Technologies Corporation, Q1 2016 results | 1.85 | -1.41 | 2.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.9% | -6.1pp | +17.1% | ✓ |
+| 2016-07-22 | $105.13 | United Technologies Corporation, Q1 2016 results | 1.85 | -1.39 | 1.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.1% | -4.1pp | +17.6% | ✓ |
+| 2016-07-27 | $107.69 | United Technologies Corporation, Q2 2016 results | 2.00 | -1.29 | 2.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.0% | -4.4pp | +15.1% | ✓ |
+| 2016-08-05 | $107.74 | United Technologies Corporation, Q2 2016 results | 2.00 | -1.29 | 2.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.3% | -5.0pp | +15.3% | ✓ |
+| 2016-08-12 | $108.87 | United Technologies Corporation, Q2 2016 results | 2.00 | -1.34 | 2.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.3% | -6.7pp | +14.4% | ✓ |
+| 2016-08-19 | $109.14 | United Technologies Corporation, Q2 2016 results | 2.00 | -1.37 | 2.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.2% | -6.6pp | +14.4% | ✓ |
+| 2016-08-26 | $107.31 | United Technologies Corporation, Q2 2016 results | 2.00 | -1.27 | 2.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.4% | -7.3pp | +16.7% | ✓ |
+| 2016-09-02 | $106.93 | United Technologies Corporation, Q2 2016 results | 2.00 | -1.25 | 2.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.3% | -9.0pp | +17.4% | ✓ |
+| 2016-09-09 | $102.68 | United Technologies Corporation, Q2 2016 results | 2.00 | -1.02 | 1.57x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +33.9% | -5.4pp | +22.6% | ✗ |
+| 2016-09-16 | $100.10 | United Technologies Corporation, Q2 2016 results | 2.00 | -0.86 | 1.33x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +43.1% | +2.8pp | +26.3% | ✗ |
+| 2016-09-23 | $102.56 | United Technologies Corporation, Q2 2016 results | 2.00 | -1.01 | 1.56x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.9% | +4.2pp | +23.7% | ✗ |
+| 2016-09-30 | $101.60 | United Technologies Corporation, Q2 2016 results | 2.00 | -0.95 | 1.46x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.0% | +4.1pp | +25.4% | ✗ |
+| 2016-10-07 | $100.58 | United Technologies Corporation, Q2 2016 results | 2.00 | -0.90 | 1.37x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.7% | +5.3pp | +27.1% | ✗ |
+| 2016-10-14 | $100.16 | United Technologies Corporation, Q2 2016 results | 2.00 | -0.87 | 1.33x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +34.9% | +0.8pp | +27.9% | ✗ |
+| 2016-10-21 | $98.67 | United Technologies Corporation, Q2 2016 results | 2.00 | -0.77 | 1.22x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +36.0% | +2.3pp | +30.1% | ✗ |
+| 2016-10-26 | $101.01 | United Technologies Corporation, Q3 2016 results | 2.20 | -0.65 | 1.31x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +27.4% | -1.3pp | +27.1% | ✓ |
+| 2016-11-04 | $101.33 | United Technologies Corporation, Q3 2016 results | 2.20 | -0.67 | 1.34x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +31.2% | -3.9pp | +26.9% | ✓ |
+| 2016-11-11 | $108.86 | United Technologies Corporation, Q3 2016 results | 2.20 | -1.10 | 2.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.1% | -7.8pp | +18.3% | ✓ |
+| 2016-11-18 | $106.50 | United Technologies Corporation, Q3 2016 results | 2.20 | -0.97 | 1.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.4% | -2.4pp | +21.1% | ✓ |
+| 2016-11-25 | $108.78 | United Technologies Corporation, Q3 2016 results | 2.20 | -1.11 | 2.26x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.7% | +0.5pp | +18.7% | ✗ |
+| 2016-12-02 | $108.22 | United Technologies Corporation, Q3 2016 results | 2.20 | -1.08 | 2.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.7% | -12.2pp | +19.4% | ✓ |
+| 2016-12-09 | $109.79 | United Technologies Corporation, Q3 2016 results | 2.20 | -1.16 | 2.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.9% | -6.8pp | +17.7% | ✓ |
+| 2016-12-16 | $108.52 | United Technologies Corporation, Q3 2016 results | 2.20 | -1.10 | 2.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.6% | -4.9pp | +19.0% | ✓ |
+| 2016-12-23 | $110.65 | United Technologies Corporation, Q3 2016 results | 2.20 | -1.20 | 2.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.0% | -10.0pp | +16.5% | ✓ |
+| 2016-12-30 | $109.62 | United Technologies Corporation, Q3 2016 results | 2.20 | -1.14 | 2.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.2% | -14.1pp | +17.2% | ✓ |
+| 2017-01-06 | $112.55 | United Technologies Corporation, Q3 2016 results | 2.20 | -1.30 | 3.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.0% | -15.4pp | +13.8% | ✓ |
+| 2017-01-13 | $110.22 | United Technologies Corporation, Q3 2016 results | 2.20 | -1.17 | 2.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.8% | -13.6pp | +15.8% | ✓ |
+| 2017-01-20 | $110.79 | United Technologies Corporation, Q3 2016 results | 2.20 | -1.21 | 2.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.8% | -14.1pp | +14.8% | ✓ |
+| 2017-01-26 | $110.36 | United Technologies Corporation, Q4 and full-year 2016 results | 2.60 | -0.92 | 3.55x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.0% | -10.2pp | +14.9% | ✓ |
+| 2017-02-03 | $109.65 | United Technologies Corporation, Q4 and full-year 2016 results | 2.60 | -0.88 | 3.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.6% | -8.5pp | +15.3% | ✓ |
+| 2017-02-10 | $111.05 | United Technologies Corporation, Q4 and full-year 2016 results | 2.60 | -0.96 | 3.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.3% | -5.8pp | +13.7% | ✓ |
+| 2017-02-17 | $112.15 | United Technologies Corporation, Q4 and full-year 2016 results | 2.60 | -1.01 | 4.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.9% | -3.3pp | +12.5% | ✓ |
+| 2017-02-24 | $112.46 | United Technologies Corporation, Q4 and full-year 2016 results | 2.60 | -1.04 | 4.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.6% | -3.5pp | +12.2% | ✓ |
+| 2017-03-03 | $112.34 | United Technologies Corporation, Q4 and full-year 2016 results | 2.60 | -1.03 | 4.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.0% | -4.8pp | +12.2% | ✓ |
+| 2017-03-10 | $112.14 | United Technologies Corporation, Q4 and full-year 2016 results | 2.60 | -1.01 | 4.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.6% | -4.0pp | +12.3% | ✓ |
+| 2017-03-17 | $113.45 | United Technologies Corporation, Q4 and full-year 2016 results | 2.60 | -1.09 | 4.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.0% | -7.0pp | +10.9% | ✓ |
+| 2017-03-24 | $111.80 | United Technologies Corporation, Q4 and full-year 2016 results | 2.60 | -0.99 | 4.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.0% | -6.8pp | +12.6% | ✓ |
+| 2017-03-31 | $112.21 | United Technologies Corporation, Q4 and full-year 2016 results | 2.60 | -1.01 | 4.26x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.9% | -4.2pp | +12.2% | ✓ |
+| 2017-04-07 | $112.99 | United Technologies Corporation, Q4 and full-year 2016 results | 2.60 | -1.07 | 4.63x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.3% | -3.7pp | +11.5% | ✓ |
+| 2017-04-13 | $112.09 | United Technologies Corporation, Q4 and full-year 2016 results | 2.60 | -1.01 | 4.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.7% | -3.4pp | +12.6% | ✓ |
+| 2017-04-21 | $114.99 | United Technologies Corporation, Q4 and full-year 2016 results | 2.60 | -1.16 | 5.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.0% | -3.9pp | +9.9% | ✓ |
+| 2017-04-27 | $118.78 | United Technologies Corporation, Q1 2017 results | 2.30 | -1.46 | 10.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.3% | -3.9pp | +6.7% | ✓ |
+| 2017-05-05 | $121.35 | United Technologies Corporation, Q1 2017 results | 2.30 | -1.46 | 22.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.4% | -5.5pp | +4.8% | ✓ |
+| 2017-05-12 | $120.83 | United Technologies Corporation, Q1 2017 results | 2.30 | -1.46 | 18.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.2% | -6.6pp | +5.5% | ✓ |
+| 2017-05-19 | $121.16 | United Technologies Corporation, Q1 2017 results | 2.30 | -1.46 | 20.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.1% | -9.1pp | +5.4% | ✓ |
+| 2017-05-26 | $121.85 | United Technologies Corporation, Q1 2017 results | 2.30 | -1.46 | 27.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.5% | -8.7pp | +4.9% | ✓ |
+| 2017-06-02 | $122.12 | United Technologies Corporation, Q1 2017 results | 2.30 | -1.46 | 31.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.1% | -8.8pp | +4.7% | ✓ |
+| 2017-06-09 | $120.64 | United Technologies Corporation, Q1 2017 results | 2.30 | -1.46 | 17.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.3% | -8.1pp | +6.0% | ✓ |
+| 2017-06-16 | $120.43 | United Technologies Corporation, Q1 2017 results | 2.30 | -1.48 | 16.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.8% | -14.1pp | +6.2% | ✓ |
+| 2017-06-23 | $122.22 | United Technologies Corporation, Q1 2017 results | 2.30 | -1.48 | 33.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.0% | -15.2pp | +4.7% | ✓ |
+| 2017-06-30 | $122.11 | United Technologies Corporation, Q1 2017 results | 2.30 | -1.48 | 31.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.3% | -14.2pp | +4.8% | ✓ |
+| 2017-07-07 | $122.61 | United Technologies Corporation, Q1 2017 results | 2.30 | -1.48 | 43.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.8% | -14.8pp | +4.5% | ✓ |
+| 2017-07-14 | $123.41 | United Technologies Corporation, Q1 2017 results | 2.30 | -1.48 | 38.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.0% | -13.7pp | +3.9% | ✓ |
+| 2017-07-21 | $123.49 | United Technologies Corporation, Q1 2017 results | 2.30 | -1.48 | 40.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.8% | -12.7pp | +3.8% | ✓ |
+| 2017-07-26 | $119.54 | United Technologies Corporation, Q2 2017 results | 2.20 | -1.63 | 8.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.2% | -8.0pp | +7.3% | ✓ |
+| 2017-08-04 | $121.49 | United Technologies Corporation, Q2 2017 results | 2.20 | -1.53 | 10.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.4% | -10.1pp | +5.5% | ✓ |
+| 2017-08-11 | $116.89 | United Technologies Corporation, Q2 2017 results | 2.20 | -1.53 | 5.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.2% | -6.5pp | +9.6% | ✓ |
+| 2017-08-18 | $115.48 | United Technologies Corporation, Q2 2017 results | 2.20 | -1.45 | 4.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.3% | -10.0pp | +10.8% | ✓ |
+| 2017-08-25 | $115.07 | United Technologies Corporation, Q2 2017 results | 2.20 | -1.43 | 4.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.2% | -8.5pp | +11.1% | ✓ |
+| 2017-09-01 | $117.92 | United Technologies Corporation, Q2 2017 results | 2.20 | -1.53 | 6.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.3% | -6.9pp | +8.3% | ✓ |
+| 2017-09-08 | $109.55 | United Technologies Corporation, Q2 2017 results | 2.20 | -1.13 | 2.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.3% | +2.2pp | +16.6% | ✗ |
+| 2017-09-15 | $113.08 | United Technologies Corporation, Q2 2017 results | 2.20 | -1.31 | 3.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.2% | +2.7pp | +12.9% | ✗ |
+| 2017-09-22 | $115.01 | United Technologies Corporation, Q2 2017 results | 2.20 | -1.43 | 4.34x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.9% | -0.9pp | +11.0% | ✓ |
+| 2017-09-29 | $116.08 | United Technologies Corporation, Q2 2017 results | 2.20 | -1.49 | 4.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.4% | +0.7pp | +9.9% | ✗ |
+| 2017-10-06 | $118.23 | United Technologies Corporation, Q2 2017 results | 2.20 | -1.53 | 6.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.5% | -2.3pp | +7.8% | ✓ |
+| 2017-10-13 | $118.72 | United Technologies Corporation, Q2 2017 results | 2.20 | -1.53 | 6.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.5% | -0.8pp | +7.3% | ✓ |
+| 2017-10-20 | $120.93 | United Technologies Corporation, Q2 2017 results | 2.20 | -1.53 | 9.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.9% | -2.1pp | +5.5% | ✓ |
+| 2017-10-25 | $118.99 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.55 | 5.59x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.0% | +2.7pp | +7.5% | ✗ |
+| 2017-11-03 | $121.07 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.55 | 7.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.9% | +3.4pp | +6.0% | ✗ |
+| 2017-11-10 | $118.11 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.55 | 5.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.9% | +7.1pp | +8.9% | ✗ |
+| 2017-11-17 | $116.53 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.45 | 4.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +33.1% | +8.1pp | +10.7% | ✗ |
+| 2017-11-24 | $116.91 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.47 | 4.46x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.3% | +7.8pp | +10.7% | ✗ |
+| 2017-12-01 | $120.12 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.55 | 6.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.3% | +5.5pp | +8.1% | ✗ |
+| 2017-12-08 | $122.81 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.55 | 9.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.4% | +1.8pp | +6.1% | ✗ |
+| 2017-12-15 | $126.17 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.55 | 22.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.7% | +0.2pp | +3.7% | ✗ |
+| 2017-12-22 | $127.23 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.55 | 36.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.0% | -1.9pp | +3.4% | ✓ |
+| 2017-12-29 | $127.57 | United Technologies Corporation, Q3 2017 results | 2.20 | -1.55 | 45.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.3% | -2.7pp | +3.7% | ✓ |
