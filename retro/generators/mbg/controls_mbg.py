@@ -13,6 +13,7 @@ PART=k/n runs every nth control.
 import argparse
 import contextlib
 import copy
+import functools
 import io
 import json
 import os
@@ -35,6 +36,8 @@ engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
 dates = [d for d in B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"]) if not B.refused(d, facts0)]
 tmp = tempfile.mkdtemp()
+for _f in ("chart", "load_taxonomy"):                                  # the same files on every build: decode them once (no builder changes them)
+    setattr(B.retro_tool, _f, functools.lru_cache(maxsize=None)(getattr(B.retro_tool, _f)))
 
 
 def build_all(f):

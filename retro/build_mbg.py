@@ -54,6 +54,7 @@ Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/re
 import argparse
 import copy
 import datetime as dt
+import functools
 import json
 import math
 import os
@@ -81,6 +82,12 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "revenue_b", "revenue
 THEME_SCOPES = {"CLOUD": "IT hardware, software and data centers", "ECOMMERCE": "physical retail", "STREAMING": "linear television",
                 "ENERGY_TRANSITION": "oil, gas and coal", "CRYPTO": "payment networks, banks and exchanges",
                 "GENAI": "software seats, IT services, information and content", "GLP1": "food, drink and medical devices"}             # what each live theme beside OFFSHORE displaces
+
+
+@functools.lru_cache(maxsize=None)
+def price_file(symbol):
+    """The decoded price file, read once per run (nothing here changes it)."""
+    return retro_tool.chart(symbol)
 
 
 def money_eur(x):
@@ -165,7 +172,7 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: refused, {refused(as_of, facts)}")
     if as_of not in raw:
         sys.exit(f"{as_of} is not a Xetra trading day")
-    chart = retro_tool.chart(SYMBOL)
+    chart = price_file(SYMBOL)
     off = chart["meta"]["gmtoffset"]
     listed = sorted(dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat()
                     for v in chart.get("events", {}).get("splits", {}).values())
