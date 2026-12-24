@@ -8486,7 +8486,7 @@ try:
     # <EMR firewall block>
     if TICKER == "EMR":    # absurd full-year actuals on the planted print, a later vintage whose every text and figure the models quote is planted,
                            # later recasts of every year, later guides for every guided year and the cutoff's year and the next (a next-quarter
-                           # range for each quarter too), later orders and deal notes, a later dividend, event and change of name (EMR 2008-2021)
+                           # range for each quarter too), later orders and deal notes, a later dividend, event and change of name (EMR 2008-2026)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
         vt = dict(prev_fy_sales_growth=-60.0, prev_fy_op_margin=-50.0, prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED", tax_rate=0.99,

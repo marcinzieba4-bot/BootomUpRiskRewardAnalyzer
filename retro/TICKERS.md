@@ -5558,6 +5558,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018-2021 (`gen_emr_2018.py`): 209 more dates, 2018-01-05 to 2021-12-31, none refused; RICH 153, FAIR 37, CHEAP 19. FY2018's and FY2019's EPS guides are GAAP. 2018 is $3.38; 2019 to 2021 ($3.69, $3.46, $4.10) and the
   guides of FY2020 and FY2021 are the company's figures without restructuring. From 2021-11-03 its adjusted EPS also leaves out amortization, so FY2022 is guided at the reported $4.21-4.36, without the $0.58 gain added on
   2021-11-16. April 2020 lowers the ranges and withdraws none. 2012 and 2013 stay on the old basis, which now moves 21 classes. EV and CRYPTO are read too: no theme applies.
+  2022-2026 (`gen_emr_2022.py`): 259 more dates, 2022-01-07 to 2026-12-18, none refused; RICH 219, CHEAP 33, FAIR 7. The last range. EPS is reported EPS from continuing operations, because the company's adjusted figure also leaves out
+  amortization (its basis moves 77 classes). The FY2022 ranges of February to August 2022 hold gains of $0.60, then $1.32, and are used as published: all 33 CHEAP dates rest on them. The climate business leaves on 2022-10-31: 2022 is $3.16; 2021 stays at
+  $4.10 (sales recast on 2022-11-29); 2023 is $3.96 from 2024-11-05; 2024 and 2025 are recast on 2026-10-13 (pension accounting). Next-quarter underlying ranges feed BASE. The segments change five times (display only). GENAI and GLP1 are read too: no theme applies.
 <!-- EMR notes end -->
 <!-- TDG notes start -->
   TDG (in progress)
