@@ -100,7 +100,9 @@ for i, g in enumerate(facts0["guides"]):
         cs.append((f"FY{g['fy']} adjusted-only range of {g['published']} ({g['doc']}), +$0.10", g["published"],
                    lambda f, i=i: f["guides"][i].update(adj_only=[x + 0.10 for x in f["guides"][i]["adj_only"]])))
 for i, x in enumerate(facts0["company_names"]):
-    cs += [(f"the name from {x['effective']}", x["effective"], lambda f, i=i: f["company_names"][i].update(company="CONTROL"))] if inside(x) else []
+    # with the vintages that carry the name, which the builder checks against the record
+    cs += [(f"the name from {x['effective']}", x["effective"], lambda f, i=i, c=x["company"]: (f["company_names"][i].update(company="CONTROL"),
+                                                                                               [v.update(company="CONTROL") for v in f["history_vintages"] if v["company"] == c]))] if inside(x) else []
 for i, x in enumerate(facts0["listings"]):
     cs += [(f"the symbol from {x['effective']}", x["effective"], lambda f, i=i: f["listings"][i].update(symbol="CONTROL"))] if inside(x) else []
 if any(inside(x) for x in facts0["distributions"]):
@@ -109,6 +111,7 @@ for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))
 
+print(len(cs), "controls in all, the name's at", [i for i, c in enumerate(cs) if c[0].startswith("the name")], flush=True)
 cs = cs[int(a.part.split("/")[0])::int(a.part.split("/")[1])]
 
 

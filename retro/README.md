@@ -105339,6 +105339,9 @@ officers, the share repurchase of October 2023, the settlements of August and Oc
 
 **Dates.** Every release was accepted before the open. Eleven sources came after the close and count from the next trading day: the five 10-Ks, the five 10-Qs and the 8-K of 2022-09-13.
 
+**Prices.** The 10-Ks print no quarterly highs and lows, so the company's five-year total-return tables stand in, as before. The FY2025 10-K gives 123.27, 147.94, 126.58, 178.17 and 287.64 for 2021-2025 (2020 = 100); Yahoo's closes and dividends give 123.32, 147.98, 126.61, 178.22 and 287.76. The four tables
+before it, which cross the distributions of 2020, agree within 0.1. **SEC's XBRL company facts** (not used by the generator) give the same diluted EPS, sales and diluted shares for 2021-2025, and the same EPS and sales for each of the 15 quarters that a 10-Q reports.
+
 **Encodings (decided before any class of the range was seen).**
 
 - **EPS** is diluted, continuing operations, as reported, on the basis without Carrier and Otis: 2016 $2.43, 2017 $1.64, 2019 $4.06, 2021 $2.58, 2022 $3.51, 2023 $2.23, 2024 $3.55, 2025 $4.96. 2015, 2018 and 2020 stay out for the reasons of the last range: no later filing prints them without only their items.
@@ -105430,8 +105433,11 @@ How far each call moves the classes (`sens_rtx_2022.py`; no outcome consulted):
 
 So RICH does not rest on the reported basis: on the company's own basis throughout, 254 of the 259 classes are the same. It rests on the ten-year window: against its own years since April 2020 the stock is FAIR or CHEAP on 30 dates of 2023 instead of 4.
 
-**Validation.** `retro_tool run` passes on all 259 dates with no warning. Verbatim 2446/2446. The generator asserts what it did before; each year-ago quarter that differs from its own release is a known restatement (two segments redrawn in 2021, three segments and the state income taxes from Q3 2023). The controls and the firewall follow this section's first commit.
+**Validation.** `retro_tool run` passes on all 259 dates with no warning. Verbatim 2446/2446. The generator asserts what it did before; each year-ago quarter that differs from its own release is a known restatement (two segments redrawn in 2021, three segments and the state income taxes from Q3 2023). Controls: 109, none changes an earlier date, none inert.
 `leak_scan --show 9999`: 0 hits in 146,517 pairs; positive control 259 of 259. `forward_refs`: 0 in 91 facts. `selftext`: 0 misses. Models of each vintage were read by eye.
+
+**Firewall** (after the build and this section were committed, before any outcome). At all 38 cutoffs above 0 files changed and 0 models hold planted text, with 702 models before the first and 961 before the last. They ran in three separate copies of the checkout, each with its own price cache, one cutoff at a time in each.
+The plants now cover the readings of GENAI and GLP1. Positive controls: a print planted on 2025-06-10 reaches 2025-06-13 and not 2025-06-06, and the same print citing a source dated after AS_OF is refused.
 
 **Regression.** All 702 earlier models rebuild byte for byte. The shared files gain only RTX's entries.
 
