@@ -5996,7 +5996,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Details: retro/README.md, "PANW". `FINDINGS.md` and the outcomes are hindsight only.
 <!-- PANW notes end -->
 <!-- SAP notes start -->
-  SAP (SAP AG, Xetra: SAP, Yahoo SAP.DE, euros; CIK 1000184), the hundred-and-seventy-first ticker, sits in `staging/retrospective/SAP` (2008-01-04 to 2021-12-30, 731 weekly dates).
+  SAP (SAP AG, Xetra: SAP, Yahoo SAP.DE, euros; CIK 1000184), the hundred-and-seventy-first ticker, sits in `staging/retrospective/SAP` (2008-01-04 to 2026-12-18, 990 weekly dates).
   Facts only from its 20-Fs and results 6-Ks. Calendar years; U.S. GAAP diluted EPS to the FY2009 20-F, then IFRS from FY2006, years printed before the bonus shares of December
   2006 divided by four. Yahoo's closes before 2000-01-03 are a third too high (divided by nine, not twelve): `price_series_fix` corrects them in `build_sap.py` only, retro_tool.py is unchanged.
   No outlook gives EPS, so the last full year's stands. BASE is the outlook for software and software-related service revenue at constant currencies plus the operating margin step; from 2008-10-28 the
@@ -6012,7 +6012,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018-2021 (209 dates): RICH on every date, so the class says nothing about timing. IFRS EPS as published (EUR 3.35, 3.42, 2.78, 4.35), no year out (FY2019 restructuring of EUR 1.13B, FY2020 equity gains of
   EUR 1.36B) and none restated by IFRS 15 or 16. BASE stays on the cloud and software revenue outlook, cut in April 2020; that of 2020-10-25 prints levels alone, set against the 2019 figure of the same release.
   The Q1 2020 statement prints its tables as page images: `IMAGE` in gen_sap_2018.py holds the rows read by eye. EV and CRYPTO are read as out of scope. A five-year window moves 1 class.
-  Regenerate the sheet with gen_sap_2018.py, never the three earlier generators without --check. Rebuild earlier ranges one by one: one run over the 2013-2014 seam leaves a stray 2014-01-03.
+  2022-2026 (259 dates): IFRS EPS from continuing operations (EUR 4.46, 1.94, 3.08, 2.65, 6.10). The release of 2023-04-21 recasts 2022 without Qualtrics (EUR 2.80) and is a vintage of its own; the FY2023 20-F
+  restates 2021 (EUR 5.45). No year out, two near the line: FY2021's equity gains are read net of the losses, and FY2024's restructuring gives 50.05%. The Q4 2021 statement prints its tables as page images (`IMAGE` in
+  gen_sap_2022.py). GENAI is on the watch list from 2026-02-27, the first 20-F to name AI as a rival. RICH 180, CHEAP 51, FAIR 28; last date FAIR, WATCHLIST. The class follows the EPS anchor: all 31 CHEAP dates of 2022
+  rest on the equity gains, and a five-year window moves 35 classes.
+  Regenerate the sheet with gen_sap_2022.py, never the four earlier generators without --check. Rebuild earlier ranges one by one: one run over the 2013-2014 seam leaves a stray 2014-01-03.
 <!-- SAP notes end -->
 <!-- CSCO notes start -->
   CSCO (Cisco Systems, Inc., Nasdaq: CSCO, CIK 858877), the hundred-and-seventy-second ticker, sits in `staging/retrospective/CSCO` (2008-01-04 to 2009-12-31, 105 dates,
