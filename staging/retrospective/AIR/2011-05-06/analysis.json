@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
-  "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2009 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2009 says: 'Tradicionalmente, el mercado de aviones comerciales se ha caracterizado por las tendencias cíclicas' (translation: traditionally, the market for commercial aircraft has been marked by cyclical trends); no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2009 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; +242% to EPP floor; model-vs-market gap -0.84; conservative 2yr -50%.",
+  "quality_note": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2009 says: 'Tradicionalmente, el mercado de aviones comerciales se ha caracterizado por las tendencias cíclicas' (translation: traditionally, the market for commercial aircraft has been marked by cyclical trends); no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; +242% to EPP floor; model-vs-market gap -0.84; conservative 2yr -50%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -154,19 +154,11 @@
  "summary": "EAD (retrospective, 2011-05-06) ✕ AVOID — Ratio B infx (80.9% downside to Bear €4 / +-28.4% upside to Bull €15) | Adj composite 2.51 vs market 3.35: gap -0.84 [OVERVALUED] | +242% above the EPP floor €6 (9x FY11E €0.68) | Conservative 2-yr case: -50.1% total (-25.1%/yr) | At 30.8x FY11E the 15% hurdle price €28 sits above the BULL case; revenues +8.4% in Q4 2010, forward revenues +8.4% (no FY11 revenue guide in numbers, Q4 2010 reported growth); no disruption theme has dated evidence.",
  "sources": [
   {
-   "id": "EA13",
-   "published": "2011-04-20",
-   "filed": "approved by the Dutch AFM on 2011-04-19, no hour given, so used from the next trading day",
-   "title": "EADS Financial Statements 2010 (Registration Document, part 2)",
-   "url": "https://www.eads.com/",
-   "supports": "FY2010 income statement and share count"
-  },
-  {
-   "id": "EA12",
-   "published": "2010-04-22",
-   "filed": "approved by the Dutch AFM on 2010-04-21, no hour given, so used from the next trading day",
-   "title": "EADS Registration Document 2009",
-   "url": "https://www.eads.com/",
+   "id": "ES50",
+   "published": "2010-09-22",
+   "filed": "registered with the CNMV (Spain) as no. 130626 on 2010-09-22 at 16:46, before the Paris close",
+   "title": "EADS Registration Document 2009 (Spanish edition)",
+   "url": "https://www.cnmv.es/",
    "supports": "market cycle, average share count 2009"
   },
   {
@@ -250,12 +242,20 @@
    "supports": "Q4 and FY2010 figures by division, dividend, 2011 outlook"
   },
   {
-   "id": "ES25",
-   "published": "2011-04-07",
-   "filed": "registered with the CNMV (Spain) as no. 141896 on 2011-04-07 at 15:33, before the Paris close",
-   "title": "EADS release on the signed A400M contract amendment",
+   "id": "ES19",
+   "published": "2010-05-14",
+   "filed": "registered with the CNMV (Spain) as no. 125309 on 2010-05-14 at 08:36, before the Paris close",
+   "title": "EADS first-quarter 2010 results release",
    "url": "https://www.cnmv.es/",
-   "supports": "A400M: contract amendment signed"
+   "supports": "Q1 2010 figures, 2010 outlook"
+  },
+  {
+   "id": "ES20",
+   "published": "2010-07-30",
+   "filed": "registered with the CNMV (Spain) as no. 128778 on 2010-07-30 at 09:54, before the Paris close; read in no. 128818, registered 2010-07-30 at 11:46",
+   "title": "EADS first-half 2010 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q2 2010 and first-half figures, 2010 outlook"
   },
   {
    "id": "ES22",
@@ -264,6 +264,14 @@
    "title": "EADS nine-month 2010 results release",
    "url": "https://www.cnmv.es/",
    "supports": "Q3 2010 and nine-month figures, 2010 outlook"
+  },
+  {
+   "id": "ES25",
+   "published": "2011-04-07",
+   "filed": "registered with the CNMV (Spain) as no. 141896 on 2011-04-07 at 15:33, before the Paris close",
+   "title": "EADS release on the signed A400M contract amendment",
+   "url": "https://www.cnmv.es/",
+   "supports": "A400M: contract amendment signed"
   },
   {
    "id": "ES24",

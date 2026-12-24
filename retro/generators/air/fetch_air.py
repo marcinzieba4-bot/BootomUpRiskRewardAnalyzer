@@ -87,6 +87,7 @@ CNMV_2010 = {
     "125309": ("2010-05-14 08:36", "https://www.cnmv.es/webservices/verdocumento/ver?e=YDSaQFtYI1Gv9lgCOiDE%2fLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
     "128778": ("2010-07-30 09:54", "https://www.cnmv.es/webservices/verdocumento/ver?e=S0n5RSW9pFFQZpW1LdNL7Lojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
     "128818": ("2010-07-30 11:46", "https://www.cnmv.es/webservices/verdocumento/ver?e=zAFZTJ117k6vAkJ7kLGYPbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "130626": ("2010-09-22 16:46", "https://www.cnmv.es/webservices/verdocumento/ver?e=WDfcSfKNmsEHeu8SImbRC7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
     "132784": ("2010-11-08 09:25", "https://www.cnmv.es/webservices/verdocumento/ver?e=SaOy9%2bZNauympCysWNU%2bG7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
     "132948": ("2010-11-12 07:42", "https://www.cnmv.es/webservices/verdocumento/ver?e=V%2fCQveX2s0r%2fIq7lipBcx7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
     "139870": ("2011-03-09 12:13", "https://www.cnmv.es/webservices/verdocumento/ver?e=2%2b0NUmYr1dV0H9g2ZeHDFrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
@@ -119,18 +120,8 @@ CNMV_2010 = {
     "196634": ("2013-12-10 09:47", "https://www.cnmv.es/webservices/verdocumento/ver?e=u2VrqFhCPW5nPjg83PUgyrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
     "196708": ("2013-12-11 18:30", "https://www.cnmv.es/webservices/verdocumento/ver?e=eF%2fzjU360bUJbgK%2bRw%2b6O7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
 }
-COMPANY_2010 = [      # paths under /sites/default/files/ (2021-06 and 2021-07)
-    "2021-07/eads-registration-document-2009",
-    "2021-06/financial-statements-2010",
-    "2021-07/eads-registration-document-2011_0",
-    "2021-07/eads-registration-document-2012",
-    "2021-06/2012-report-of-the-board-of-directors",
-    "2021-07/eads-at-a-glance-2011",
-    "2021-07/eads-annual-review-2012-at-a-glance_0",
-]
 CNMV.update(CNMV_2010)
 URLS = {**{f"R{n}": u for n, (_, u) in CNMV.items()}, **{n: f"{SITE}{n}.pdf" for n in COMPANY}}
-URLS.update({p.split("/")[-1]: f"https://www.airbus.com/sites/default/files/{p}.pdf" for p in COMPANY_2010})
 
 
 def main(d):

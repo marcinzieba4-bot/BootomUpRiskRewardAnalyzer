@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
-  "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2009 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own documentation for the general meeting of 2011 says: 'Tradicionalmente, el mercado de aviones comerciales ha mostrado tendencias cíclicas' (translation: traditionally, the market for commercial aircraft has shown cyclical trends); no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "RICH",
-  "quality_note": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2009 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; +267% to EPP floor; model-vs-market gap -1.15; conservative 2yr -55%.",
+  "quality_note": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own documentation for the general meeting of 2011 says: 'Tradicionalmente, el mercado de aviones comerciales ha mostrado tendencias cíclicas' (translation: traditionally, the market for commercial aircraft has shown cyclical trends); no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; +267% to EPP floor; model-vs-market gap -1.15; conservative 2yr -55%.",
   "theme": null
  },
  "legacy_signal_short": "AVOID",
@@ -154,20 +154,12 @@
  "summary": "EAD (retrospective, 2011-09-16) ✕ AVOID — Ratio B infx (82.2% downside to Bear €4 / +-33.3% upside to Bull €15) | Adj composite 2.22 vs market 3.37: gap -1.15 [OVERVALUED] | +267% above the EPP floor €6 (9x FY11E €0.68) | Conservative 2-yr case: -55.2% total (-27.6%/yr) | At 33.1x FY11E the 15% hurdle price €30 sits above the BULL case; revenues +6.4% in Q2 2011, forward revenues +6.4% (no FY11 revenue guide in numbers, Q2 2011 reported growth); no disruption theme has dated evidence.",
  "sources": [
   {
-   "id": "EA13",
-   "published": "2011-04-20",
-   "filed": "approved by the Dutch AFM on 2011-04-19, no hour given, so used from the next trading day",
-   "title": "EADS Financial Statements 2010 (Registration Document, part 2)",
-   "url": "https://www.eads.com/",
-   "supports": "FY2010 income statement and share count"
-  },
-  {
-   "id": "EA12",
-   "published": "2010-04-22",
-   "filed": "approved by the Dutch AFM on 2010-04-21, no hour given, so used from the next trading day",
-   "title": "EADS Registration Document 2009",
-   "url": "https://www.eads.com/",
-   "supports": "market cycle, average share count 2009"
+   "id": "ES27",
+   "published": "2011-05-20",
+   "filed": "registered with the CNMV (Spain) as no. 144218 on 2011-05-20 at 12:12, before the Paris close",
+   "title": "EADS documentation for the annual general meeting of 2011",
+   "url": "https://www.cnmv.es/",
+   "supports": "FY2010 income statement, share prices of 2010, market cycle"
   },
   {
    "id": "EA1",

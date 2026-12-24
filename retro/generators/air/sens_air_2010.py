@@ -129,7 +129,7 @@ def early_10(f):
 
 
 def shares_now(f):
-    s = {2009: 809.699, 2010: 810.693, 2011: 812.507, 2012: 819.378}
+    s = {2009: 809.699}
     for p in f["prints"]:
         a = p.get("fy_actual")
         if a and a["fy"] in s:
@@ -149,7 +149,7 @@ V["EPS as reported throughout, no outlook figure"] = (alter(reported), engine0, 
 V["2006 kept at EPS* €0.25"] = (alter(keep("2006", 0.25)), engine0, B)
 V["2010 stays at the reported €0.68 to the FY2011 vintage"] = (alter(no_restated), engine0, B)
 V["2010 at €0.86 from its own results day"] = (alter(early_10), engine0, B)
-V["average share counts from the results day"] = (alter(shares_now), engine0, B)
+V["2009's average share count from the results day"] = (alter(shares_now), engine0, B)
 V["no revenue outlook field in 2012 (Q growth)"] = (alter(lambda f: [g.pop("rev_growth", None) for g in f["guides"]]), engine0, B)
 V["a three-year P/E window"] = (facts0, engine0, variant_module("if d > minus_years(as_of, 10)", "if d > minus_years(as_of, 3)"))
 # 2009 out leaves 2008's €1.95 standing through 2010: scaled with the outlook's EBIT* (€1.0 billion, then €1.2 billion before one-offs) over 2008's €2.83 billion

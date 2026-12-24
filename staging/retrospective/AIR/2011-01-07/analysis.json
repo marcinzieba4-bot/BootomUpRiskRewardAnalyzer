@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
-  "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2009 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2009 says: 'Tradicionalmente, el mercado de aviones comerciales se ha caracterizado por las tendencias cíclicas' (translation: traditionally, the market for commercial aircraft has been marked by cyclical trends); no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2009 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.46x; +9% to EPP floor; model-vs-market gap +1.72; conservative 2yr +51%.",
+  "quality_note": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2009 says: 'Tradicionalmente, el mercado de aviones comerciales se ha caracterizado por las tendencias cíclicas' (translation: traditionally, the market for commercial aircraft has been marked by cyclical trends); no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.46x; +9% to EPP floor; model-vs-market gap +1.72; conservative 2yr +51%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -154,11 +154,11 @@
  "summary": "EAD (retrospective, 2011-01-07) ◉ BUY — Ratio B 0.46x (42.6% downside to Bear €11 / +93.2% upside to Bull €37) | Adj composite 3.43 vs market 1.71: gap +1.72 [UNDERVALUED] | +9% above the EPP floor €18 (9x FY10E €1.95) | Conservative 2-yr case: +50.6% total (+25.3%/yr) | At 9.8x FY10E the 15% hurdle price €25 sits at or below the BASE case; revenues +18.0% in Q3 2010, forward revenues +18% (no FY10 revenue guide in numbers, Q3 2010 reported growth); no disruption theme has dated evidence.",
  "sources": [
   {
-   "id": "EA12",
-   "published": "2010-04-22",
-   "filed": "approved by the Dutch AFM on 2010-04-21, no hour given, so used from the next trading day",
-   "title": "EADS Registration Document 2009",
-   "url": "https://www.eads.com/",
+   "id": "ES50",
+   "published": "2010-09-22",
+   "filed": "registered with the CNMV (Spain) as no. 130626 on 2010-09-22 at 16:46, before the Paris close",
+   "title": "EADS Registration Document 2009 (Spanish edition)",
+   "url": "https://www.cnmv.es/",
    "supports": "market cycle, average share count 2009"
   },
   {

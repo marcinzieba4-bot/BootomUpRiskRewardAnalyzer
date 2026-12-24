@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   EAD  ·  European Aeronautic Defence and Space Company EADS N.V.  ·  €35.89  ·  RETROSPECTIVE as of 2013-02-22
   Signal: ✕ AVOID   Ratio B: 18.82x   Adj gap: -0.50  [MODESTLY OVERVALUED]
-  Point-in-time: 20 sources, latest published 2013-02-22; latest print Q3 2012 (2012-11-08, before the Paris close)
+  Point-in-time: 23 sources, latest published 2013-02-22; latest print Q3 2012 (2012-11-08, before the Paris close)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2012E revenues, EUR bn  →  FY2014E BEAR / BULL)
@@ -36,10 +36,10 @@
   Governance: the shareholder pact of 2000 is to be replaced; France and Germany plan to hold about 12% each and Spain about 4%, while Daimler and Lagardère sell down; an extraordinary meeting is to vote in the first half of 2013 (release of 2012-12-05, after the close).
   Share buyback: EADS intends to propose buying back up to 15% of its shares, subject to the market and to shareholders' approval (release of 2012-12-05, after the close).
 
-  FY2012E EPS check:  €53.9B × 2.3% net margin ÷ 0.812B average shares  =  €1.53  (FY2012E: the outlook's figure of about €1.95 before one-offs, nine-month 2012 release)
-  FY2014E BEAR check: €53.9B × 2.3% ÷ 0.814B  =  €1.52  (scenario €1.95)
-  FY2014E BULL check: €60.5B × 2.7% ÷ 0.814B  =  €2.01  (scenario €2.35)
-  Every 1pp of EBIT* margin ≈ €0.49 EPS ≈ €7/share at the median P/E
+  FY2012E EPS check:  €53.9B × 2.3% net margin ÷ 0.810B average shares  =  €1.53  (FY2012E: the outlook's figure of about €1.95 before one-offs, nine-month 2012 release)
+  FY2014E BEAR check: €53.9B × 2.3% ÷ 0.811B  =  €1.53  (scenario €1.95)
+  FY2014E BULL check: €60.5B × 2.7% ÷ 0.811B  =  €2.01  (scenario €2.36)
+  Every 1pp of EBIT* margin ≈ €0.47 EPS ≈ €6/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
@@ -128,8 +128,8 @@
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
   BEAR        1.95   7.8x  €     15     8.4%      4.5%    +3.9pp  EPS +0.0%/yr (worst year FY02-FY11 ex-FY06 ex-FY07 ex-FY09, capped at 0%); P/E to its 10th pct
-  BASE        2.35  13.6x  €     32    29.3%     15.8%   +13.5pp  EPS +9.9%/yr (FY12 revenue outlook + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 median
-  BULL        2.35  15.8x  €     37    52.4%     55.0%    -2.6pp  EPS +9.9%/yr (FY02-FY11 ex-FY06 ex-FY07 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  BASE        2.36  13.6x  €     32    29.3%     15.8%   +13.5pp  EPS +9.9%/yr (FY12 revenue outlook + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 median
+  BULL        2.36  15.8x  €     37    52.4%     55.0%    -2.6pp  EPS +9.9%/yr (FY02-FY11 ex-FY06 ex-FY07 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
   XBULL       4.53  18.9x  €     86     9.9%     24.7%   -14.8pp  EPS +52.4%/yr (best 2-yr run FY02-FY11 ex-FY06 ex-FY07 ex-FY09, at least BULL); P/E at its 90th pct
 
   Proxy EV (2yr): €39  /  Market EV: €47  /  Current: €36
@@ -144,7 +144,7 @@
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
   Main case                                      18.82x     +67%    -0.50  MODESTLY OVERVALUED / AVOID
-  Multiples one band richer (p25/p75/p90/max)     1.84x     +67%    -0.15  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.63x     +67%    -0.11  FAIRLY VALUED / WATCHLIST
   Multiples one band cheaper (p5/p25/med/p75)      infx     +67%    -0.74  OVERVALUED / AVOID
   Scenario EPS +1.5pp/yr                          9.43x     +67%    -0.46  MODESTLY OVERVALUED / AVOID
   Scenario EPS -1.5pp/yr                        189.91x     +67%    -0.55  OVERVALUED / AVOID

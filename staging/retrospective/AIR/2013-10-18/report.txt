@@ -2,7 +2,7 @@
 ════════════════════════════════════════════════════════════════════════
   EAD  ·  European Aeronautic Defence and Space Company EADS N.V.  ·  €48.96  ·  RETROSPECTIVE as of 2013-10-18
   Signal: ✕ AVOID   Ratio B: 27.85x   Adj gap: -1.00  [OVERVALUED]
-  Point-in-time: 19 sources, latest published 2013-10-18; latest print Q2 2013 (2013-07-31, before the Paris close)
+  Point-in-time: 26 sources, latest published 2013-10-18; latest print Q2 2013 (2013-07-31, before the Paris close)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2013E revenues, EUR bn  →  FY2015E BEAR / BULL)
@@ -37,10 +37,10 @@
   Share buyback: of up to €3.75 billion; a second 5,548,541 repurchased shares were cancelled on 2013-09-27, after 47,648,691 in June (notice registered 2013-10-04).
   New name: the group plans to take the Airbus name, with three divisions (Airbus, Airbus Defence & Space, Airbus Helicopters) phased in from 1 January 2014 (first-half 2013 release).
 
-  FY2013E EPS check:  €58.1B × 3.2% net margin ÷ 0.819B average shares  =  €2.30  (FY2013E: the outlook's figure of about €2.50 before one-offs, first-half 2013 release)
-  FY2015E BEAR check: €58.1B × 3.2% ÷ 0.824B  =  €2.29  (scenario €2.50)
-  FY2015E BULL check: €66.9B × 3.7% ÷ 0.824B  =  €2.97  (scenario €3.02)
-  Every 1pp of EBIT* margin ≈ €0.52 EPS ≈ €7/share at the median P/E
+  FY2013E EPS check:  €58.1B × 3.2% net margin ÷ 0.810B average shares  =  €2.33  (FY2013E: the outlook's figure of about €2.50 before one-offs, first-half 2013 release)
+  FY2015E BEAR check: €58.1B × 3.2% ÷ 0.813B  =  €2.32  (scenario €2.50)
+  FY2015E BULL check: €66.9B × 3.7% ÷ 0.813B  =  €3.00  (scenario €3.02)
+  Every 1pp of EBIT* margin ≈ €0.50 EPS ≈ €7/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
@@ -100,14 +100,14 @@
   Free cash flow margin (YTD)               -430.0     +458.0   BASE floor (vs -888 now)
   Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   €2.50 × (1+0.8%)² = €2.54
+  Conservative 2yr EPS:   €2.50 × (1+0.9%)² = €2.55
   At 13x P/E (conservative):  €33/share
   + Cumul. dividends (2yr):  +€1.24/share
   ────────────────────────────────────────────────────────────
   Conservative 2yr price:     €33  (▼16 from €49)
   Conservative total return:  -30% over 2yr  = -15%/yr
 
-  0.8% EPS growth is what is left once the premium multiple (19.6x)
+  0.9% EPS growth is what is left once the premium multiple (19.6x)
   mean-reverts to 13x. Breakeven at 13x needs FY2015E EPS of €3.67,
   i.e. 21.2%/yr — the multiple, not the business, is the risk.
 
@@ -129,7 +129,7 @@
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
   BEAR        2.50   8.1x  €     20    14.7%      4.5%   +10.2pp  EPS +0.0%/yr (worst year FY03-FY12 ex-FY06 ex-FY07 ex-FY09, capped at 0%); P/E to its 10th pct
-  BASE        2.64  13.4x  €     35    51.3%     15.8%   +35.5pp  EPS +2.8%/yr (Q2 reported revenue growth + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 median
+  BASE        2.65  13.4x  €     36    51.3%     15.8%   +35.5pp  EPS +2.9%/yr (Q2 reported revenue growth + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 median
   BULL        3.02  16.4x  €     50    28.6%     55.0%   -26.4pp  EPS +9.9%/yr (FY03-FY12 ex-FY06 ex-FY07 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
   XBULL       6.51  19.1x  €    124     5.4%     24.7%   -19.3pp  EPS +61.4%/yr (best 2-yr run FY03-FY12 ex-FY06 ex-FY07 ex-FY09, at least BULL); P/E at its 90th pct
 
@@ -147,11 +147,11 @@
   Main case                                      27.85x     +78%    -1.00  OVERVALUED / AVOID
   Multiples one band richer (p25/p75/p90/max)     2.32x     +78%    -0.75  OVERVALUED / AVOID
   Multiples one band cheaper (p5/p25/med/p75)      infx     +78%    -1.21  OVERVALUED / AVOID
-  Scenario EPS +1.5pp/yr                         13.71x     +78%    -0.97  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         13.71x     +78%    -0.96  OVERVALUED / AVOID
   Scenario EPS -1.5pp/yr                           infx     +78%    -1.04  OVERVALUED / AVOID
   Structural read +0.30 (bullish SCA)            27.85x     +78%    -0.70  OVERVALUED / AVOID
   EPP P/E +3 turns (softer floor)                27.85x     +40%    -0.90  OVERVALUED / AVOID
-  Hurdle 10%/yr instead of 15%                   27.85x     +78%    -0.88  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   27.85x     +78%    -0.87  OVERVALUED / AVOID
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -160,6 +160,6 @@
   (3) The FY13 outlook: 2013 revenues should grow moderately; EPS* before one-offs is targeted at about €2.50 (2012: €2.24), before the share buyback; EBIT* before one-offs is targeted at €3.5 billion (first-half 2013 release)
   (4) Airbus deliveries — 151 in Q2 2013 against 148 a year before (+2.0%): cash comes mostly on delivery
   (5) Capital return at 20x — dividend €0.60 a year; a buyback of up to €3.75 billion over 18 months: management's own read of the multiple
-  ✕ AVOID  |  EPP floor €28  |  ADD below ~€30  |  TRIM above €50
+  ✕ AVOID  |  EPP floor €28  |  ADD below ~€31  |  TRIM above €50
 ════════════════════════════════════════════════════════════════════════
 

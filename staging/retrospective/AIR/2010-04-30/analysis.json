@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "CYCLICAL",
   "risk": 2,
-  "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2009 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2008 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2009 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.16x; -20% to EPP floor; model-vs-market gap +0.26; conservative 2yr +53%.",
+  "quality_note": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2008 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.16x; -20% to EPP floor; model-vs-market gap +0.26; conservative 2yr +53%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -154,12 +154,12 @@
  "summary": "EAD (retrospective, 2010-04-30) ◉ BUY — Ratio B 0.16x (21.6% downside to Bear €11 / +135.2% upside to Bull €33) | Adj composite 1.80 vs market 1.54: gap +0.26 [MODESTLY UNDERVALUED] | -20% above the EPP floor €18 (9x FY10E €1.95) | Conservative 2-yr case: +52.9% total (+26.4%/yr) | At 7.2x FY10E the 15% hurdle price €19 sits at or below the BASE case; revenues -5.3% in Q4 2009, forward revenues -5.3% (no FY10 revenue guide in numbers, Q4 2009 reported growth); no disruption theme has dated evidence.",
  "sources": [
   {
-   "id": "EA12",
-   "published": "2010-04-22",
-   "filed": "approved by the Dutch AFM on 2010-04-21, no hour given, so used from the next trading day",
-   "title": "EADS Registration Document 2009",
+   "id": "EA11",
+   "published": "2009-04-23",
+   "filed": "approved by the Dutch AFM on 2009-04-22, no hour given, so used from the next trading day",
+   "title": "EADS Registration Document 2008",
    "url": "https://www.eads.com/",
-   "supports": "market cycle, average share count 2009"
+   "supports": "market cycle; FY2008 figures as released"
   },
   {
    "id": "EA1",
@@ -232,6 +232,30 @@
    "title": "EADS full-year 2009 results release",
    "url": "https://www.cnmv.es/",
    "supports": "Q4 and FY2009 figures by division, no dividend, 2010 outlook"
+  },
+  {
+   "id": "ES11",
+   "published": "2009-05-12",
+   "filed": "registered with the CNMV (Spain) as no. 28688 on 2009-05-12 at 08:54, before the Paris close; read in no. 108236, registered 2009-05-12 at 09:35",
+   "title": "EADS first-quarter 2009 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q1 2009 figures, 2009 outlook"
+  },
+  {
+   "id": "ES12",
+   "published": "2009-07-28",
+   "filed": "registered with the CNMV (Spain) as no. 29340 on 2009-07-28 at 08:53, before the Paris close; read in no. 29346, registered 2009-07-28 at 13:00",
+   "title": "EADS first-half 2009 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q2 2009 and first-half figures, 2009 outlook"
+  },
+  {
+   "id": "ES13",
+   "published": "2009-11-16",
+   "filed": "registered with the CNMV (Spain) as no. 30043 on 2009-11-16 at 09:58, before the Paris close; read in no. 116360, registered 2009-11-16 at 15:04",
+   "title": "EADS nine-month 2009 results release",
+   "url": "https://www.cnmv.es/",
+   "supports": "Q3 2009 and nine-month figures, 2009 outlook"
   },
   {
    "id": "W0",

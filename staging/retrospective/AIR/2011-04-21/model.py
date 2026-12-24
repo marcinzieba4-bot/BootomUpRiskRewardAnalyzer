@@ -21,19 +21,11 @@ METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro meth
                "derived from dated facts by frozen rules (retro/README.md); aerospace signals")
 SOURCES = [
     {
-        "id": "EA13",
-        "published": "2011-04-20",
-        "filed": "approved by the Dutch AFM on 2011-04-19, no hour given, so used from the next trading day",
-        "title": "EADS Financial Statements 2010 (Registration Document, part 2)",
-        "url": "https://www.eads.com/",
-        "supports": "FY2010 income statement and share count"
-    },
-    {
-        "id": "EA12",
-        "published": "2010-04-22",
-        "filed": "approved by the Dutch AFM on 2010-04-21, no hour given, so used from the next trading day",
-        "title": "EADS Registration Document 2009",
-        "url": "https://www.eads.com/",
+        "id": "ES50",
+        "published": "2010-09-22",
+        "filed": "registered with the CNMV (Spain) as no. 130626 on 2010-09-22 at 16:46, before the Paris close",
+        "title": "EADS Registration Document 2009 (Spanish edition)",
+        "url": "https://www.cnmv.es/",
         "supports": "market cycle, average share count 2009"
     },
     {
@@ -117,12 +109,20 @@ SOURCES = [
         "supports": "Q4 and FY2010 figures by division, dividend, 2011 outlook"
     },
     {
-        "id": "ES25",
-        "published": "2011-04-07",
-        "filed": "registered with the CNMV (Spain) as no. 141896 on 2011-04-07 at 15:33, before the Paris close",
-        "title": "EADS release on the signed A400M contract amendment",
+        "id": "ES19",
+        "published": "2010-05-14",
+        "filed": "registered with the CNMV (Spain) as no. 125309 on 2010-05-14 at 08:36, before the Paris close",
+        "title": "EADS first-quarter 2010 results release",
         "url": "https://www.cnmv.es/",
-        "supports": "A400M: contract amendment signed"
+        "supports": "Q1 2010 figures, 2010 outlook"
+    },
+    {
+        "id": "ES20",
+        "published": "2010-07-30",
+        "filed": "registered with the CNMV (Spain) as no. 128778 on 2010-07-30 at 09:54, before the Paris close; read in no. 128818, registered 2010-07-30 at 11:46",
+        "title": "EADS first-half 2010 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "Q2 2010 and first-half figures, 2010 outlook"
     },
     {
         "id": "ES22",
@@ -131,6 +131,14 @@ SOURCES = [
         "title": "EADS nine-month 2010 results release",
         "url": "https://www.cnmv.es/",
         "supports": "Q3 2010 and nine-month figures, 2010 outlook"
+    },
+    {
+        "id": "ES25",
+        "published": "2011-04-07",
+        "filed": "registered with the CNMV (Spain) as no. 141896 on 2011-04-07 at 15:33, before the Paris close",
+        "title": "EADS release on the signed A400M contract amendment",
+        "url": "https://www.cnmv.es/",
+        "supports": "A400M: contract amendment signed"
     },
     {
         "id": "ES24",
@@ -153,7 +161,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": 'CYCLICAL',
     "risk": 2,
-    "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2009 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+    "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2009 says: 'Tradicionalmente, el mercado de aviones comerciales se ha caracterizado por las tendencias cíclicas' (translation: traditionally, the market for commercial aircraft has been marked by cyclical trends); no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
     "theme_watch": [],
     "evidence": [],
 }
@@ -173,14 +181,14 @@ VOL_52W_HIGH    = 22.27
 REF_LOW         = 13.65   # lowest close of the last 52 weeks, 2010-05-04
 REF_LOW_LABEL   = 'May'
 
-# ── FACTS: company history (EA13, EA12, EA1, EA2, EA4, EA5, EA6, EA8, EA10, ES10, ES18, ES23, vintage 2011-04-20) ──
+# ── FACTS: company history (ES50, EA1, EA2, EA4, EA5, EA6, EA8, EA10, ES10, ES18, vintage 2010-09-22, FY10 from ES23 (2011-03-09) (FY00 leaves: the ten fiscal years to the latest one)) ──
 EPS_NORM      = {2001: 1.0, 2002: 0.87, 2003: 0.96, 2004: 1.68, 2005: 2.23, 2008: 1.95, 2010: 0.68}   # the company's EPS* before goodwill and exceptionals (amortisation and impairment of goodwill, fair-value adjustments from the EADS, Airbus and MBDA combinations, the dilution gain of 2001), each year from the latest presentation that prints it, on the average share count; FY06 is excluded: the company lists one-time effects on the A380, A400M and A350 of around €3.4 billion in EBIT* against €199 million of net income before goodwill and exceptionals (€0.25 a share), and publishes no figure without them; FY07 is excluded: a loss even on the company's own figure before goodwill and exceptionals, €-0.54 a share (€-0.56 as reported); FY09 is excluded: a loss as the company reports it, €-0.94 a share; its figure before one-offs is an EBIT* (€2.2 billion), not a figure per share; FY08 as reported, no figure before exceptionals reached; FY10 as reported, no figure before one-offs published yet
 REVENUE_HIST  = {2001: 30.798, 2002: 29.901, 2003: 30.133, 2004: 31.761, 2005: 34.206, 2006: 39.434, 2007: 39.123, 2008: 43.265, 2009: 42.822, 2010: 45.752}   # revenues, EUR bn
-SHARES_HIST   = {2001: 807.296, 2002: 804.117, 2003: 800.957, 2004: 801.035, 2005: 794.734, 2006: 800.185, 2007: 803.128, 2008: 806.979, 2009: 809.699, 2010: 810.693}   # average shares outstanding, millions
+SHARES_HIST   = {2001: 807.296, 2002: 804.117, 2003: 800.957, 2004: 801.035, 2005: 794.734, 2006: 800.185, 2007: 803.128, 2008: 806.979, 2009: 809.699}   # average shares outstanding, millions
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2011E', 'FY11E', 'FY2013E', 'FY10'
 PREV_FY_MARGIN = 2.69   # EBIT* margin, FY10 EBIT* €1,231M / revenues €45,752M
 CHECK_NET_MARGIN = 1.21   # FY10 net income €553M / revenues, %, for the EPS check
-TAX_RATE      = 0.299   # FY10 income tax €244M / profit before tax €816M
+TAX_RATE      = 0.3057   # FY08 income tax €703M / profit before tax €2,300M, the last year without a loss or a tax credit
 CONS_DIVIDEND = 0.22   # the dividend for 2010, proposed 2011-03-09
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = "EBIT* margin change (quarter)"
@@ -197,7 +205,7 @@ MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step
 FY_MARGIN_BASE  = 2.69
 FY_REVENUE_B    = 49.60
 FY_REVENUE_LABEL = 'Q4 2010 reported growth, applied to the year'
-SHARES_DIL_B    = 0.8107
+SHARES_DIL_B    = 0.8097
 GROUPS          = [('Airbus Commercial', 27.673, 4.9), ('Airbus Military', 2.684, 20.1), ('Eurocopter', 4.83, 5.7), ('Astrium', 5.003, 4.3), ('Cassidian', 5.933, 10.6), ('Other Businesses', 1.182, 7.8)]
 GROUPS_BASIS    = 'FY10 revenues by division before consolidation'
 NEXT_PRINT      = 'Q1 2011 print'

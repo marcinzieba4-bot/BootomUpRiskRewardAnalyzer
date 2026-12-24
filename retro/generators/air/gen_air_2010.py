@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Extend retro/facts/AIR.json (EADS N.V., Euronext Paris: EAD) with 2010-2013: the facts public from 2010-01-01 to 2013-12-31, from the
-releases on the CNMV's register and the company's own documents.
+releases and annual documents on the CNMV's register alone (the company's site is closed by its terms of use, read 2026-12-24).
 
     python3 retro/generators/air/fetch_air.py DIR
     python3 -I retro/generators/air/gen_air_2010.py DIR [--check]
@@ -10,7 +10,7 @@ releases on the CNMV's register and the company's own documents.
 Every earlier source, vintage, print, outlook, dividend, note and record is asserted unchanged (BASE_SHA is the committed 2008-2009
 sheet): this script only appends. Every figure is read from its own document by a pattern around its label, every rate is computed, every
 quotation is asserted in its document. A release counts from its own day when the register shows it before the 17:30 close, else from the
-next trading day; a registration document from the trading day after its approval. A year-ago figure is the one the same release prints,
+next trading day; an annual document counts from its registration too, and the register holds none for 2011 and 2012. A year-ago figure is the one the same release prints,
 so the restated quarters of 2012 (IAS 19) enter only with the releases of 2013. --check compares the output with the committed sheet
 (cut back to its base first). Later ranges append to this sheet: keep it byte-stable.
 """
@@ -106,12 +106,6 @@ def cnmv(sid, n, title, supports, spoken="Spanish", original=None):
     return f"R{n}"
 
 
-def approved(sid, f, title, supports, day):
-    F["sources"][sid] = {"published": nxt(day), "filed": f"approved by the Dutch AFM on {day}, no hour given, so used from the next trading day", "title": title,
-                         "url": "https://www.eads.com/", "supports": supports, "file": f + ".txt", "document_url": URLS[f], "language": "English"}
-    return f
-
-
 A3 = cnmv("ES17", "122088", "EADS release on the agreement in principle on the A400M", "A400M: contract price, provision for 2009")
 C409 = cnmv("ES18", "122089", "EADS full-year 2009 results release", "Q4 and FY2009 figures by division, no dividend, 2010 outlook")
 C110 = cnmv("ES19", "125309", "EADS first-quarter 2010 results release", "Q1 2010 figures, 2010 outlook")
@@ -122,7 +116,7 @@ C410 = cnmv("ES23", "139870", "EADS full-year 2010 results release", "Q4 and FY2
 VEC = cnmv("ES24", "141113", "Eurocopter release on the offer for Vector Aerospace", "price of Vector Aerospace")
 A47 = cnmv("ES25", "141896", "EADS release on the signed A400M contract amendment", "A400M: contract amendment signed")
 C111 = cnmv("ES26", "143897", "EADS first-quarter 2011 results release", "Q1 2011 figures, 2011 outlook")
-AGM = cnmv("ES27", "144218", "EADS documentation for the annual general meeting of 2011", "share prices of 2010, market cycle")
+AGM = cnmv("ES27", "144218", "EADS documentation for the annual general meeting of 2011", "FY2010 income statement, share prices of 2010, market cycle")
 SAT = cnmv("ES28", "148344", "Airbus release on the planned offer for Satair", "price of Satair")
 C211 = cnmv("ES29", "148617", "EADS first-half 2011 results release", "Q2 2011 and first-half figures, 2011 outlook")
 VIZ = cnmv("ES30", "148725", "EADS release on the acquisition of Vizada", "price of Vizada")
@@ -145,14 +139,8 @@ CA2 = cnmv("ES46", "193476", "EADS notice on the second cancellation of repurcha
 C313 = cnmv("ES47", "195180", "EADS nine-month 2013 results release", "Q3 2013 and nine-month figures, 2013 outlook")
 RES = cnmv("ES48", "196634", "EADS release on the restructuring of defence and space", "5,800 jobs to go by the end of 2016")
 GIF = cnmv("ES49", "196708", "EADS release on its Global Investor Forum 2013", "dividend policy, new name and symbol from January 2014")
-V09 = approved("EA12", "eads-registration-document-2009", "EADS Registration Document 2009", "market cycle, average share count 2009", "2010-04-21")
-V10 = approved("EA13", "financial-statements-2010", "EADS Financial Statements 2010 (Registration Document, part 2)", "FY2010 income statement and share count", "2011-04-19")
-V11 = approved("EA14", "eads-registration-document-2011_0", "EADS Registration Document 2011", "market cycle, average share count and tax 2011", "2012-04-12")
-V12 = approved("EA15", "eads-registration-document-2012", "EADS Registration Document 2012", "market cycle, average share count and tax 2012", "2013-04-03")
-quote(V09, "Autoriteit Financiële Markten (the “AFM”) on 21 April 2010")
-quote(V12, "Autoriteit Financiële Markten (the “AFM”) on 3 April 2013")
-for d in ("19 April 2011", "12 April 2012"):               # the approval days of the 2010 and 2011 documents, stated in the 2012 one
-    quote(V12, d)
+V09 = cnmv("ES50", "130626", "EADS Registration Document 2009 (Spanish edition)", "market cycle, average share count 2009")
+V10 = AGM
 SID = {s["file"][:-4]: k for k, s in F["sources"].items()}
 PUB = {f: F["sources"][k]["published"] for f, k in SID.items()}
 
@@ -167,9 +155,7 @@ for y, f, p in (("2009", C409, r"Ingresos, en millones (42\.822) (43\.265)"), ("
     assert round(before) == round(REV[str(int(y) - 1)]), y
     REV[y] = now
 SHARES = dict(B["shares_m"])
-for y, f, p in (("2009", V09, r"(809,698,631) shares, reflecting the weighted average number of shares"), ("2010", V10, r"Weighted average number of ordinary shares (810,693,339) 809,698,631"),
-                ("2011", V11, r"used to calculate earnings per share was (812,507,288) shares"), ("2012", V12, r"calculate earnings per share was (819,378,264) shares")):
-    SHARES[y] = round(int(rex(f, p)[0].replace(",", "")) / 1e6, 3)
+SHARES["2009"] = round(int(rex(V09, r"(809\.698\.631) acciones, lo cual refleja el número medio ponderado")[0].replace(".", "")) / 1e6, 3)      # none on the register for 2010 to 2012
 rep = {"2009": nums(C409, r"Beneficio por Acción \(BPA\)\(3\) (-0,94) (1,95)")[0], "2010": nums(C410, r"Beneficio por Acción \(BPA\) \(3\) (0,68) (-0,94)")[0],
        "2011": nums(C411, r"Beneficio por Acción \(BPA\) (1,27) (0,68)")[0], "2012": nums(C412, r"Beneficio por Acción \(BPA\) (1,50) (1,27)")[0]}
 REPORTED = {**B["eps_reported"], **rep}
@@ -179,11 +165,10 @@ eps11 = nums(C411, r"debería ser superior a 1,65 euros \(ejercicio 2011: (1,39)
 eps12 = nums(C412, r"aproximadamente 2,50 euros \(ejercicio 2012: (2,24) €\)")[0]
 ni11, ni12 = 1132, 1838
 assert nums(C412, r"elevó a (1\.838) millones de euros \(ejercicio 2011: (1\.132) millones €\)") == [ni12, ni11]
-assert round(ni11 / SHARES["2011"], 2) == eps11 and round(ni12 / SHARES["2012"], 2) == eps12
 assert (rep["2009"], rep["2010"], eps10, eps11, eps12) == (-0.94, 0.68, 0.86, 1.39, 2.24)
 # 2009: the loss as reported; its exceptionals are the difference between EBIT* and EBIT (the profit before finance costs and tax)
 ebit09, _ = nums(C409, r"EBIT\(2\), en millones (-322) (2\.830)")
-pbit09 = nums(V10, r"Profit \(loss\) before finance costs and income taxes 6 1,187 (\(380\)) 2,772")[0]
+pbit10, pbit09 = nums(V10, r"Beneficio \(pérdida\) antes de costes financieros e impuestos sobre sociedades (1\.187) (\(380\))")
 assert (ebit09 - pbit09) / SHARES["2009"] < 0.08                                          # so the loss stays a loss before exceptionals
 quote(C409, "El EBIT* antes de partidas no recurrentes asciende a 2.200 millones de euros")
 quote(C409, "cargo de 1.800 millones de euros en el ejercicio")
@@ -217,17 +202,10 @@ CASH = {2009: nums(C409, r"Posición de Tesorería neta, en millones (9\.797) 9\
         2012: nums(C412, r"(12\.292) 11\.681")[0]}
 FCFY = {2009: nums(C409, r"antes de financiación a clientes, en (991) (2\.886)"), 2010: nums(C410, r"antes de Financiación a Clientes, en (2\.644) (991)"),
         2011: nums(C411, r"Cash Flow Libre antes de (823) (2\.644) -69% Financiación a Clientes"), 2012: nums(C412, r"antes de Financiación a Clientes, en (1\.394) (823)")}
-tax10, pbt10 = nums(V10, r"Income taxes 13 (\(244\)) 220")[0], nums(V10, r"income taxes 6 (1,187) \(380\)")[0] + nums(V10, r"Total finance costs 12 (\(371\)) \(592\)")[0]
-tax11, tax12 = nums(V12, r"Income taxes (\(449\)) (\(356\))")[::-1]
-pb12, pb11 = nums(V12, r"Profit before finance costs and income taxes (2,131) (1,613) 1,187")
-in12, in11 = nums(V12, r"Interest result (\(285\)) (13) \(99\)")
-quote(V11, "(€ 1,393 million)")
-quote(V11, "€ -356 million")
-ot12 = nums(C412, r"asciende a (-168) millones de euros")[0]
-pbt11, pbt12 = 1393.0, pb12 + in12 + ot12
-assert pbt10 == 816 and pbt12 == 1678 and tax11 == -356
-TAX = {2009: (B["tax_rate"], B["tax_note"] + ", the last year without a loss or a tax credit"), 2010: (round(-tax10 / pbt10, 4), "FY10 income tax €244M / profit before tax €816M"),
-       2011: (round(-tax11 / pbt11, 4), "FY11 income tax €356M / profit before tax €1,393M"), 2012: (round(-tax12 / pbt12, 4), "FY12 income tax €449M / profit before tax €1,678M")}
+tax10 = nums(V10, r"Impuesto sobre sociedades (\(244\)) (220)")[0]
+pbt10 = pbit10 + nums(V10, r"Total costes financieros (\(371\)) (\(592\))")[0]
+assert pbt10 == 816
+TAX = {2009: (B["tax_rate"], B["tax_note"] + ", the last year without a loss or a tax credit"), 2010: (round(-tax10 / pbt10, 4), "FY10 income tax €244M / profit before tax €816M")}
 NIM = {2009: (B["check_net_margin"], B["check_net_margin_note"]), 2010: (round(553 / REV["2010"] * 100, 2), "FY10 net income €553M / revenues"),
        2011: (round(ni11 / REV["2011"] * 100, 2), "FY11 net income* before one-offs €1,132M / revenues"), 2012: (round(ni12 / REV["2012"] * 100, 2), "FY12 net income* before one-offs €1,838M / revenues")}
 quote(C410, "Beneficio neto: 553 millones de euros (BPA 0,68 € por acción)")
@@ -251,30 +229,27 @@ EPS["2010"] = {**EPS["2009"], "2010": rep["2010"]}
 EPS["2011"] = {**EPS["2009"], "2010": eps10, "2011": eps11}
 EPS["2012"] = {**EPS["2011"], "2012": eps12}
 EPS_SOURCES = [("2001", "EA2"), ("2002", "EA2"), ("2003", "EA4"), ("2004", "EA5"), ("2005", "EA6"), ("2007", "EA8"), ("2008", "EA10"), ("2008", "ES10"), ("2009", "ES18"), ("2010", "ES23")]
-WHY = {2009: (V09, "Historically, the market for commercial aircraft has shown cyclical trends", "Registration Document 2009"), 2010: (V09, "Historically, the market for commercial aircraft has shown cyclical trends", "Registration Document 2009"),
-       2011: (V11, "Historically, the market for commercial aircraft has shown cyclical trends", "Registration Document 2011"), 2012: (V12, "Historically, the market for commercial aircraft has shown cyclical trends", "Registration Document 2012")}
+WHY = {2009: ("Tradicionalmente, el mercado de aviones comerciales se ha caracterizado por las tendencias cíclicas", "Registration Document 2009", "traditionally, the market for commercial aircraft has been marked by cyclical trends"),
+       2010: ("Tradicionalmente, el mercado de aviones comerciales ha mostrado tendencias cíclicas", "documentation for the general meeting of 2011", "traditionally, the market for commercial aircraft has shown cyclical trends")}
 DIV = {2009: (0.0, "no dividend for 2009, a year of loss (2010-03-09)"), 2010: (0.22, "the dividend for 2010, proposed 2011-03-09"), 2011: (0.45, "the dividend for 2011, proposed 2012-03-08"),
        2012: (0.60, "the dividend for 2012, proposed 2013-02-27")}
 quote(C409, "recomienda que no se pague dividendo este año")
 quote(C410, "dividendo de 0,22 euros por acción")
 quote(C411, "pago de un dividendo de 0,45 euros por acción")
 quote(C412, "dividendo de 0,60 euros por acción")
-quote(AGM, "Tradicionalmente, el mercado de aviones comerciales ha mostrado tendencias cíclicas")
-for fy, f in ((2009, V09), (2010, V10), (2011, V11), (2012, V12)):
+for fy, f in ((2009, V09), (2010, V10)):              # 2011 and 2012 stay extensions by their results releases
     ys = [str(y) for y in range(fy - 9, fy + 1)]           # the ten fiscal years to the latest one
     ex = {y: EXCLUDED[y] for y in ys if y in EXCLUDED}
-    basis = BASIS + "".join(f"; FY{y[2:]} is excluded: {t}" for y, t in ex.items()) + f"; {NOTE08}" + (f"; {NOTE10}" if fy == 2010 else f"; {NOTE10B}" if fy > 2010 else "")
-    basis += "".join(f"; {NOTE1[y]}" for y in NOTE1 if y <= fy)
-    srcs = [SID[f]] + ([SID[V09]] if fy == 2010 else []) + ([ "EA1"] if fy <= 2010 else []) + list(dict.fromkeys(s for y, s in EPS_SOURCES if y in ys and int(y) <= fy))
-    srcs += [SID[x] for x, y in ((C311, 2011), (C411, 2011), (C412, 2012)) if y <= fy]
+    basis = BASIS + "".join(f"; FY{y[2:]} is excluded: {t}" for y, t in ex.items()) + f"; {NOTE08}" + (f"; {NOTE10}" if fy == 2010 else "")
+    srcs = [SID[f], "EA1"] + list(dict.fromkeys(s for y, s in EPS_SOURCES if y in ys and int(y) <= fy))
     # the document's own words, read in reading order (two columns)
     w = WHY[fy]
-    quote(w[0] + ".raw", w[1])
+    quote(f + ".raw", w[0])
     F["history_vintages"].append({
         "published": PUB[f], "sources": srcs, "company": B["company"], "exchange": B["exchange"], "listed_symbol": B["listed_symbol"], "fy_label": f"FY{fy % 100:02d}", "business_line": B["business_line"],
         "eps_normalized": {y: v for y, v in EPS[str(fy)].items() if y in ys}, "eps_excluded": ex, "eps_reported": {y: v for y, v in REPORTED.items() if y in ys},
         "revenue_eur_b": {y: REV[y] / 1000 for y in ys}, "revenue_label": "revenues (2000 pro forma)" if "2000" in ys else "revenues", "shares_m": {y: SHARES[y] for y in ys if y in SHARES},
-        "pe_window_start": B["pe_window_start"], "normalization": basis, "kind": "CYCLICAL", "why": f"its own {w[2]} says: '{w[1]}'", "dividend_annual": DIV[fy][0], "dividend_note": DIV[fy][1], **year_facts(fy, fy)})
+        "pe_window_start": B["pe_window_start"], "normalization": basis, "kind": "CYCLICAL", "why": f"its own {w[1]} says: '{w[0]}' (translation: {w[2]})", "dividend_annual": DIV[fy][0], "dividend_note": DIV[fy][1], **year_facts(fy, fy)})
 
 # ══════════════════════════════════════════════════════════════════
 # 3. The prints
@@ -366,9 +341,9 @@ for (y, q), (f, anchor, *pat) in QTR.items():
 ACT = {2009: dict(eps_normalized=None, excluded_note=EX09, normalization_note=f"FY09 is excluded: {EX09}"), 2010: dict(eps_normalized=rep["2010"], normalization_note=NOTE10),
        2011: dict(eps_normalized=eps11, normalization_note=NOTE1[2011]), 2012: dict(eps_normalized=eps12, normalization_note=NOTE1[2012])}
 for p in F["prints"]:
-    if p["q"] == 4 and p["fy"] >= 2009:                     # no average share count or tax in the release: both enter with the registration document
+    if p["q"] == 4 and p["fy"] >= 2009:                     # no average share count or tax in the release: both enter with an annual document, if the register has one
         fy = p["fy"]
-        p["fy_actual"] = {"fy": fy, "fy_label": f"FY{fy % 100:02d}", **ACT[fy], "eps_source": p["source"], "revenue_eur_b": REV[str(fy)] / 1000, **year_facts(fy, max(fy - 1, 2009))}
+        p["fy_actual"] = {"fy": fy, "fy_label": f"FY{fy % 100:02d}", **ACT[fy], "eps_source": p["source"], "revenue_eur_b": REV[str(fy)] / 1000, **year_facts(fy, 2009 if fy <= 2010 else 2010)}
     if p["quarter"] == "Q3 2011":                           # the company's first figure for 2010 without its one-offs: the year takes it from this day
         p["eps_restated"] = {"fy": 2010, "eps": eps10, "replaces": NOTE10, "note": NOTE10B}
 
@@ -490,26 +465,17 @@ note("policy", GIF, "Dividend policy: a payout of 30% to 40%; the company confir
      "un ratio de distribución de entre 30% y 40%", "una rentabilidad sobre ventas del 10% en 2015")
 F["notes"] = BASE["notes"] + sorted((n for n in F["notes"] if n["published"] >= FIRST), key=lambda n: n["published"])      # the builder takes the last of each kind
 
-READS = []
-for f, doc, q_ in ((V11, "Registration Document 2011", "a joint European-Japanese cloud and aerosol mission"), (V12, "Registration Document 2012", "a joint European-Japanese cloud and aerosol mission")):
-    quote(f + ".raw", q_)
-    hits = [m.start() for m in re.finditer(r"cloud", text(f), re.I)]
-    assert len(hits) == len(re.findall(r"cloud and aerosol mission", text(f))), (f, "another use of the word", len(hits))
-    READS.append({"theme": "CLOUD", "published": PUB[f], "source": SID[f], "applies": False,
-                  "text": f"CLOUD to on-premise hardware, storage and databases, and the only cloud in its {doc} is in the sky ('{q_}')"})
+assert not re.search(r"\bcloud\b|\bnubes?\b", text(AGM), re.I)
+for f in (C411, C112, C212, C312, C412, C113, C213, C313):
+    assert not re.search(r"\bcloud\b|\bnubes?\b", text(f), re.I), f
+READS = [{"theme": "CLOUD", "published": PUB[AGM], "source": SID[AGM], "applies": False,
+          "text": "CLOUD to on-premise hardware, storage and databases, and neither its documentation for the general meeting of 2011 nor a results release since then uses the word"}]
 
 # ══════════════════════════════════════════════════════════════════
 # 6. The price basis: closes the company's own reports print
 # ══════════════════════════════════════════════════════════════════
 quote(AGM + ".raw", "a 15,96 euros, el 5 de marzo de 2010")
-GL11, GL12 = "eads-at-a-glance-2011", "eads-annual-review-2012-at-a-glance_0"
-quote(GL11 + ".raw", "On 30 December 2011, the EADS share price closed at € 24.15.")
-quote(GL11 + ".raw", "ow in 2011 on Paris Stock Market: on 3 January € 17.79")
-quote(GL11 + ".raw", "€ 25.04")
-quote(GL12 + ".raw", "High in 2012 on the Paris Stock Market: on 3 August € 31.20")
-POINTS = [{"day": "2010-03-05", "field": "close", "value": 15.96, "published": PUB[AGM]}] + [
-    {"day": d, "field": "close", "value": v, "published": "2012-05-04"} for d, v in (("2011-01-03", 17.79), ("2011-07-25", 25.04), ("2011-12-30", 24.15))] + [
-    {"day": "2012-08-03", "field": "close", "value": 31.20, "published": "2013-05-03"}]
+POINTS = [{"day": "2010-03-05", "field": "close", "value": 15.96, "published": PUB[AGM]}]
 
 for k in LISTS:
     assert [x for x in F[k] if x["published"] < FIRST] == BASE[k], (k, "an earlier fact changed")

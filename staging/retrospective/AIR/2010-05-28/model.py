@@ -21,12 +21,12 @@ METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro meth
                "derived from dated facts by frozen rules (retro/README.md); aerospace signals")
 SOURCES = [
     {
-        "id": "EA12",
-        "published": "2010-04-22",
-        "filed": "approved by the Dutch AFM on 2010-04-21, no hour given, so used from the next trading day",
-        "title": "EADS Registration Document 2009",
+        "id": "EA11",
+        "published": "2009-04-23",
+        "filed": "approved by the Dutch AFM on 2009-04-22, no hour given, so used from the next trading day",
+        "title": "EADS Registration Document 2008",
         "url": "https://www.eads.com/",
-        "supports": "market cycle, average share count 2009"
+        "supports": "market cycle; FY2008 figures as released"
     },
     {
         "id": "EA1",
@@ -101,6 +101,30 @@ SOURCES = [
         "supports": "Q4 and FY2009 figures by division, no dividend, 2010 outlook"
     },
     {
+        "id": "ES11",
+        "published": "2009-05-12",
+        "filed": "registered with the CNMV (Spain) as no. 28688 on 2009-05-12 at 08:54, before the Paris close; read in no. 108236, registered 2009-05-12 at 09:35",
+        "title": "EADS first-quarter 2009 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "Q1 2009 figures, 2009 outlook"
+    },
+    {
+        "id": "ES12",
+        "published": "2009-07-28",
+        "filed": "registered with the CNMV (Spain) as no. 29340 on 2009-07-28 at 08:53, before the Paris close; read in no. 29346, registered 2009-07-28 at 13:00",
+        "title": "EADS first-half 2009 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "Q2 2009 and first-half figures, 2009 outlook"
+    },
+    {
+        "id": "ES13",
+        "published": "2009-11-16",
+        "filed": "registered with the CNMV (Spain) as no. 30043 on 2009-11-16 at 09:58, before the Paris close; read in no. 116360, registered 2009-11-16 at 15:04",
+        "title": "EADS nine-month 2009 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "Q3 2009 and nine-month figures, 2009 outlook"
+    },
+    {
         "id": "ES19",
         "published": "2010-05-14",
         "filed": "registered with the CNMV (Spain) as no. 125309 on 2010-05-14 at 08:36, before the Paris close",
@@ -121,7 +145,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": 'CYCLICAL',
     "risk": 2,
-    "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2009 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+    "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2008 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
     "theme_watch": [],
     "evidence": [],
 }
@@ -141,10 +165,10 @@ VOL_52W_HIGH    = 17.01
 REF_LOW         = 10.97   # lowest close of the last 52 weeks, 2009-06-23
 REF_LOW_LABEL   = 'June'
 
-# ── FACTS: company history (EA12, EA1, EA2, EA4, EA5, EA6, EA8, EA10, ES10, ES18, vintage 2010-04-22) ──
-EPS_NORM      = {2001: 1.0, 2002: 0.87, 2003: 0.96, 2004: 1.68, 2005: 2.23, 2008: 1.95}   # the company's EPS* before goodwill and exceptionals (amortisation and impairment of goodwill, fair-value adjustments from the EADS, Airbus and MBDA combinations, the dilution gain of 2001), each year from the latest presentation that prints it, on the average share count; FY00 is excluded: a loss on the company's own figure before goodwill and exceptionals, €-0.06 a share pro forma; FY06 is excluded: the company lists one-time effects on the A380, A400M and A350 of around €3.4 billion in EBIT* against €199 million of net income before goodwill and exceptionals (€0.25 a share), and publishes no figure without them; FY07 is excluded: a loss even on the company's own figure before goodwill and exceptionals, €-0.54 a share (€-0.56 as reported); FY09 is excluded: a loss as the company reports it, €-0.94 a share; its figure before one-offs is an EBIT* (€2.2 billion), not a figure per share; FY08 as reported, no figure before exceptionals reached
+# ── FACTS: company history (EA11, EA1, EA2, EA4, EA5, EA6, EA8, EA10, ES10, vintage 2009-04-23, FY09 from ES18 (2010-03-09)) ──
+EPS_NORM      = {2001: 1.0, 2002: 0.87, 2003: 0.96, 2004: 1.68, 2005: 2.23, 2008: 1.95}   # the company's EPS* before goodwill and exceptionals (amortisation and impairment of goodwill, fair-value adjustments from the EADS, Airbus and MBDA combinations, the dilution gain of 2001), each year from the latest presentation that prints it, on the average share count; FY00 is excluded: a loss on the company's own figure before goodwill and exceptionals, €-0.06 a share pro forma; FY06 is excluded: the company lists one-time effects on the A380, A400M and A350 of around €3.4 billion in EBIT* against €199 million of net income before goodwill and exceptionals (€0.25 a share), and publishes no figure without them; FY07 is excluded: a loss even on the company's own figure before goodwill and exceptionals, €-0.54 a share (€-0.56 as reported); FY08 as reported, no figure before exceptionals reached; FY09 is excluded: a loss as the company reports it, €-0.94 a share; its figure before one-offs is an EBIT* (€2.2 billion), not a figure per share
 REVENUE_HIST  = {2000: 24.208, 2001: 30.798, 2002: 29.901, 2003: 30.133, 2004: 31.761, 2005: 34.206, 2006: 39.434, 2007: 39.123, 2008: 43.265, 2009: 42.822}   # revenues (2000 pro forma), EUR bn
-SHARES_HIST   = {2001: 807.296, 2002: 804.117, 2003: 800.957, 2004: 801.035, 2005: 794.734, 2006: 800.185, 2007: 803.128, 2008: 806.979, 2009: 809.699}   # average shares outstanding, millions
+SHARES_HIST   = {2001: 807.296, 2002: 804.117, 2003: 800.957, 2004: 801.035, 2005: 794.734, 2006: 800.185, 2007: 803.128, 2008: 806.979}   # average shares outstanding, millions
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2010E', 'FY10E', 'FY2012E', 'FY09'
 PREV_FY_MARGIN = -0.75   # EBIT* margin, FY09 EBIT* €-322M / revenues €42,822M
 CHECK_NET_MARGIN = 3.63   # FY08 net income €1,572M / revenues, %, for the EPS check
@@ -165,7 +189,7 @@ MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step
 FY_MARGIN_BASE  = -0.75
 FY_REVENUE_B    = 45.26
 FY_REVENUE_LABEL = 'Q1 2010 reported growth, applied to the year'
-SHARES_DIL_B    = 0.8097
+SHARES_DIL_B    = 0.8070
 GROUPS          = [('Airbus Commercial', 26.37, -0.6), ('Airbus Military', 2.235, -19.0), ('Eurocopter', 4.57, 1.9), ('Astrium', 4.799, 11.9), ('Defence & Security', 5.363, -5.4), ('Other Businesses', 1.096, -18.1)]
 GROUPS_BASIS    = 'FY09 revenues by division before consolidation'
 NEXT_PRINT      = 'Q2 2010 print'

@@ -1,8 +1,8 @@
 
 ════════════════════════════════════════════════════════════════════════
   EAD  ·  European Aeronautic Defence and Space Company EADS N.V.  ·  €24.90  ·  RETROSPECTIVE as of 2012-11-23
-  Signal: ◎ ACCUMULATE   Ratio B: 0.82x   Adj gap: +0.60  [UNDERVALUED]
-  Point-in-time: 19 sources, latest published 2012-11-23; latest print Q3 2012 (2012-11-08, before the Paris close)
+  Signal: ◎ ACCUMULATE   Ratio B: 0.82x   Adj gap: +0.65  [UNDERVALUED]
+  Point-in-time: 22 sources, latest published 2012-11-23; latest print Q3 2012 (2012-11-08, before the Paris close)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2012E revenues, EUR bn  →  FY2014E BEAR / BULL)
@@ -34,10 +34,10 @@
   Acquisitions: Astrium buys Vizada for €673 million (960 million dollars), after the offers for Vector Aerospace and Satair (release of 2011-08-01, registered 2011-08-02).
   BAE Systems: the talks on a merger ended on 2012-10-10 without an agreement (announcement of that day).
 
-  FY2012E EPS check:  €53.9B × 2.3% net margin ÷ 0.812B average shares  =  €1.53  (FY2012E: the outlook's figure of about €1.95 before one-offs, nine-month 2012 release)
-  FY2014E BEAR check: €53.9B × 2.3% ÷ 0.814B  =  €1.52  (scenario €1.95)
-  FY2014E BULL check: €60.5B × 2.7% ÷ 0.814B  =  €2.01  (scenario €2.35)
-  Every 1pp of EBIT* margin ≈ €0.49 EPS ≈ €7/share at the median P/E
+  FY2012E EPS check:  €53.9B × 2.3% net margin ÷ 0.810B average shares  =  €1.53  (FY2012E: the outlook's figure of about €1.95 before one-offs, nine-month 2012 release)
+  FY2014E BEAR check: €53.9B × 2.3% ÷ 0.811B  =  €1.53  (scenario €1.95)
+  FY2014E BULL check: €60.5B × 2.7% ÷ 0.811B  =  €2.01  (scenario €2.36)
+  Every 1pp of EBIT* margin ≈ €0.47 EPS ≈ €6/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
@@ -50,8 +50,8 @@
   Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    2.55 / 4.00
-  Market composite:   2.17 / 4.00  (back-solved from €25 + 15% hurdle)
-  SCA adjustment:    +0.22  ·  EPP-distance adj +0.00  →  Adj composite 2.77  →  Gap +0.60  [UNDERVALUED]
+  Market composite:   2.12 / 4.00  (back-solved from €25 + 15% hurdle)
+  SCA adjustment:    +0.22  ·  EPP-distance adj +0.00  →  Adj composite 2.77  →  Gap +0.65  [UNDERVALUED]
 
   Structural factors:
     +  Franchise: FY11 revenues +7.4%, EBIT* €1,696M against €1,231M; Airbus Commercial 61% of revenues; order book €547B (+8.8%)  (+0.40 × 20%  =  +0.080)
@@ -69,7 +69,7 @@
   Free cash flow margin (YTD)       -871.8bp  -780.0bp  +91.8bp  Advance payments dry up, stocks build
   Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
 
-  Bear composite:  1.00  →  Bear scenario price: ~€20  (model)  /  €15 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~€21  (model)  /  €15 (defined)
   Bear probability (proxy model):  8.4%
 
   KEY TRIGGER: revenue growth went from +12.0% (Q2 2012) to +14.6% (Q3 2012);
@@ -125,30 +125,30 @@
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
-  BEAR        1.95   7.9x  €     15     8.4%     15.2%    -6.8pp  EPS +0.0%/yr (worst year FY02-FY11 ex-FY06 ex-FY07 ex-FY09, capped at 0%); P/E to its 10th pct
-  BASE        2.35  13.4x  €     31    29.3%     53.0%   -23.7pp  EPS +9.9%/yr (FY12 revenue outlook + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 median
-  BULL        2.35  15.6x  €     37    52.4%     26.8%   +25.7pp  EPS +9.9%/yr (FY02-FY11 ex-FY06 ex-FY07 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
-  XBULL       4.53  18.9x  €     86     9.9%      5.1%    +4.9pp  EPS +52.4%/yr (best 2-yr run FY02-FY11 ex-FY06 ex-FY07 ex-FY09, at least BULL); P/E at its 90th pct
+  BEAR        1.95   7.9x  €     15     8.4%     16.0%    -7.6pp  EPS +0.0%/yr (worst year FY02-FY11 ex-FY06 ex-FY07 ex-FY09, capped at 0%); P/E to its 10th pct
+  BASE        2.36  13.4x  €     32    29.3%     55.7%   -26.5pp  EPS +9.9%/yr (FY12 revenue outlook + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 median
+  BULL        2.36  15.6x  €     37    52.4%     23.8%   +28.6pp  EPS +9.9%/yr (FY02-FY11 ex-FY06 ex-FY07 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.53  18.9x  €     86     9.9%      4.5%    +5.4pp  EPS +52.4%/yr (best 2-yr run FY02-FY11 ex-FY06 ex-FY07 ex-FY09, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): €38  /  Market EV: €33  /  Current: €25
+  Proxy EV (2yr): €39  /  Market EV: €33  /  Current: €25
   Conservative EV (2yr, ④): €30 + €0.93 divs = €30 total value
   Downside (→ Bear €15): 39.8%   Upside (→ Bull €37): 48.6%   Ratio B 0.82x  →  ◎ ACCUMULATE
 
   To earn the 15%/yr hurdle from €25 the market needs €33 in two years —
-  between the BASE and BULL cases. That is a market composite of 2.17 against a model
+  between the BASE and BULL cases. That is a market composite of 2.12 against a model
   read of 2.77: the numbers support more than the price asks.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.82x     +28%    +0.60  UNDERVALUED / ACCUMULATE
-  Multiples one band richer (p25/p75/p90/max)     0.26x     +28%    +1.10  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     1.95x     +28%    +0.11  FAIRLY VALUED / AVOID
-  Scenario EPS +1.5pp/yr                          0.68x     +28%    +0.69  UNDERVALUED / BUY
+  Main case                                       0.82x     +28%    +0.65  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.24x     +28%    +1.11  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.68x     +28%    +0.16  FAIRLY VALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.68x     +28%    +0.75  UNDERVALUED / BUY
   Scenario EPS -1.5pp/yr                          0.89x     +28%    +0.57  UNDERVALUED / ACCUMULATE
-  Structural read +0.30 (bullish SCA)             0.82x     +28%    +0.90  UNDERVALUED / ACCUMULATE
-  EPP P/E +3 turns (softer floor)                 0.82x      -2%    +0.80  UNDERVALUED / ACCUMULATE
-  Hurdle 10%/yr instead of 15%                    0.82x     +28%    +0.86  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.82x     +28%    +0.95  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.82x      -2%    +0.85  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.82x     +28%    +0.91  UNDERVALUED / ACCUMULATE
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -157,6 +157,6 @@
   (3) The FY12 outlook: 2012 revenues should grow by more than 10%; EPS* before one-offs should be about €1.95 (2011: €1.39); EBIT* before one-offs should be around €2.7 billion (nine-month 2012 release)
   (4) Airbus deliveries — 126 in Q3 2012 against 116 a year before (+8.6%): cash comes mostly on delivery
   (5) Capital return at 13x — dividend €0.45 a year: management's own read of the multiple
-  ◎ ACCUMULATE  |  EPP floor €20  |  ADD below ~€26  |  TRIM above €37
+  ◎ ACCUMULATE  |  EPP floor €20  |  ADD below ~€27  |  TRIM above €37
 ════════════════════════════════════════════════════════════════════════
 

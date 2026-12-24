@@ -403,7 +403,7 @@
    "filed": "registered with the CNMV (Spain) as no. 144218 on 2011-05-20 at 12:12, before the Paris close",
    "title": "EADS documentation for the annual general meeting of 2011",
    "url": "https://www.cnmv.es/",
-   "supports": "share prices of 2010, market cycle",
+   "supports": "FY2010 income statement, share prices of 2010, market cycle",
    "file": "R144218.txt",
    "document_url": "https://www.cnmv.es/webservices/verdocumento/ver?e=1NPaJ3waQLRcd3rhr5%2bhubojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
    "original_url": "https://www.cnmv.es/webservices/verdocumento/ver?e=1NPaJ3waQLRcd3rhr5%2bhubojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
@@ -651,45 +651,16 @@
    "original_url": "https://www.cnmv.es/webservices/verdocumento/ver?e=eF%2fzjU360bUJbgK%2bRw%2b6O7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
    "language": "Spanish"
   },
-  "EA12": {
-   "published": "2010-04-22",
-   "filed": "approved by the Dutch AFM on 2010-04-21, no hour given, so used from the next trading day",
-   "title": "EADS Registration Document 2009",
-   "url": "https://www.eads.com/",
+  "ES50": {
+   "published": "2010-09-22",
+   "filed": "registered with the CNMV (Spain) as no. 130626 on 2010-09-22 at 16:46, before the Paris close",
+   "title": "EADS Registration Document 2009 (Spanish edition)",
+   "url": "https://www.cnmv.es/",
    "supports": "market cycle, average share count 2009",
-   "file": "eads-registration-document-2009.txt",
-   "document_url": "https://www.airbus.com/sites/default/files/2021-07/eads-registration-document-2009.pdf",
-   "language": "English"
-  },
-  "EA13": {
-   "published": "2011-04-20",
-   "filed": "approved by the Dutch AFM on 2011-04-19, no hour given, so used from the next trading day",
-   "title": "EADS Financial Statements 2010 (Registration Document, part 2)",
-   "url": "https://www.eads.com/",
-   "supports": "FY2010 income statement and share count",
-   "file": "financial-statements-2010.txt",
-   "document_url": "https://www.airbus.com/sites/default/files/2021-06/financial-statements-2010.pdf",
-   "language": "English"
-  },
-  "EA14": {
-   "published": "2012-04-13",
-   "filed": "approved by the Dutch AFM on 2012-04-12, no hour given, so used from the next trading day",
-   "title": "EADS Registration Document 2011",
-   "url": "https://www.eads.com/",
-   "supports": "market cycle, average share count and tax 2011",
-   "file": "eads-registration-document-2011_0.txt",
-   "document_url": "https://www.airbus.com/sites/default/files/2021-07/eads-registration-document-2011_0.pdf",
-   "language": "English"
-  },
-  "EA15": {
-   "published": "2013-04-04",
-   "filed": "approved by the Dutch AFM on 2013-04-03, no hour given, so used from the next trading day",
-   "title": "EADS Registration Document 2012",
-   "url": "https://www.eads.com/",
-   "supports": "market cycle, average share count and tax 2012",
-   "file": "eads-registration-document-2012.txt",
-   "document_url": "https://www.airbus.com/sites/default/files/2021-07/eads-registration-document-2012.pdf",
-   "language": "English"
+   "file": "R130626.txt",
+   "document_url": "https://www.cnmv.es/webservices/verdocumento/ver?e=WDfcSfKNmsEHeu8SImbRC7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "original_url": "https://www.cnmv.es/webservices/verdocumento/ver?e=WDfcSfKNmsEHeu8SImbRC7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV",
+   "language": "Spanish"
   }
  },
  "history_vintages": [
@@ -1022,9 +993,9 @@
    "groups_basis": "FY08 revenues by division before consolidation"
   },
   {
-   "published": "2010-04-22",
+   "published": "2010-09-22",
    "sources": [
-    "EA12",
+    "ES50",
     "EA1",
     "EA2",
     "EA4",
@@ -1092,7 +1063,7 @@
    "pe_window_start": "2001-09-03",
    "normalization": "the company's EPS* before goodwill and exceptionals (amortisation and impairment of goodwill, fair-value adjustments from the EADS, Airbus and MBDA combinations, the dilution gain of 2001), each year from the latest presentation that prints it, on the average share count; FY00 is excluded: a loss on the company's own figure before goodwill and exceptionals, €-0.06 a share pro forma; FY06 is excluded: the company lists one-time effects on the A380, A400M and A350 of around €3.4 billion in EBIT* against €199 million of net income before goodwill and exceptionals (€0.25 a share), and publishes no figure without them; FY07 is excluded: a loss even on the company's own figure before goodwill and exceptionals, €-0.54 a share (€-0.56 as reported); FY09 is excluded: a loss as the company reports it, €-0.94 a share; its figure before one-offs is an EBIT* (€2.2 billion), not a figure per share; FY08 as reported, no figure before exceptionals reached",
    "kind": "CYCLICAL",
-   "why": "its own Registration Document 2009 says: 'Historically, the market for commercial aircraft has shown cyclical trends'",
+   "why": "its own Registration Document 2009 says: 'Tradicionalmente, el mercado de aviones comerciales se ha caracterizado por las tendencias cíclicas' (translation: traditionally, the market for commercial aircraft has been marked by cyclical trends)",
    "dividend_annual": 0.0,
    "dividend_note": "no dividend for 2009, a year of loss (2010-03-09)",
    "prev_fy_ebit_margin": -0.75,
@@ -1142,10 +1113,9 @@
    "groups_basis": "FY09 revenues by division before consolidation"
   },
   {
-   "published": "2011-04-20",
+   "published": "2011-05-20",
    "sources": [
-    "EA13",
-    "EA12",
+    "ES27",
     "EA1",
     "EA2",
     "EA4",
@@ -1210,13 +1180,12 @@
     "2006": 800.185,
     "2007": 803.128,
     "2008": 806.979,
-    "2009": 809.699,
-    "2010": 810.693
+    "2009": 809.699
    },
    "pe_window_start": "2001-09-03",
    "normalization": "the company's EPS* before goodwill and exceptionals (amortisation and impairment of goodwill, fair-value adjustments from the EADS, Airbus and MBDA combinations, the dilution gain of 2001), each year from the latest presentation that prints it, on the average share count; FY06 is excluded: the company lists one-time effects on the A380, A400M and A350 of around €3.4 billion in EBIT* against €199 million of net income before goodwill and exceptionals (€0.25 a share), and publishes no figure without them; FY07 is excluded: a loss even on the company's own figure before goodwill and exceptionals, €-0.54 a share (€-0.56 as reported); FY09 is excluded: a loss as the company reports it, €-0.94 a share; its figure before one-offs is an EBIT* (€2.2 billion), not a figure per share; FY08 as reported, no figure before exceptionals reached; FY10 as reported, no figure before one-offs published yet",
    "kind": "CYCLICAL",
-   "why": "its own Registration Document 2009 says: 'Historically, the market for commercial aircraft has shown cyclical trends'",
+   "why": "its own documentation for the general meeting of 2011 says: 'Tradicionalmente, el mercado de aviones comerciales ha mostrado tendencias cíclicas' (translation: traditionally, the market for commercial aircraft has shown cyclical trends)",
    "dividend_annual": 0.22,
    "dividend_note": "the dividend for 2010, proposed 2011-03-09",
    "prev_fy_ebit_margin": 2.69,
@@ -1264,254 +1233,6 @@
     ]
    ],
    "groups_basis": "FY10 revenues by division before consolidation"
-  },
-  {
-   "published": "2012-04-13",
-   "sources": [
-    "EA14",
-    "EA2",
-    "EA4",
-    "EA5",
-    "EA6",
-    "EA8",
-    "EA10",
-    "ES10",
-    "ES18",
-    "ES23",
-    "ES31",
-    "ES32"
-   ],
-   "company": "European Aeronautic Defence and Space Company EADS N.V.",
-   "exchange": "Euronext Paris",
-   "listed_symbol": "EAD",
-   "fy_label": "FY11",
-   "business_line": "Airbus aircraft, military transport, helicopters, space, defence electronics and missiles",
-   "eps_normalized": {
-    "2002": 0.87,
-    "2003": 0.96,
-    "2004": 1.68,
-    "2005": 2.23,
-    "2008": 1.95,
-    "2010": 0.86,
-    "2011": 1.39
-   },
-   "eps_excluded": {
-    "2006": "the company lists one-time effects on the A380, A400M and A350 of around €3.4 billion in EBIT* against €199 million of net income before goodwill and exceptionals (€0.25 a share), and publishes no figure without them",
-    "2007": "a loss even on the company's own figure before goodwill and exceptionals, €-0.54 a share (€-0.56 as reported)",
-    "2009": "a loss as the company reports it, €-0.94 a share; its figure before one-offs is an EBIT* (€2.2 billion), not a figure per share"
-   },
-   "eps_reported": {
-    "2002": -0.37,
-    "2003": 0.19,
-    "2004": 1.5,
-    "2005": 2.11,
-    "2006": 0.12,
-    "2007": -0.56,
-    "2008": 1.95,
-    "2009": -0.94,
-    "2010": 0.68,
-    "2011": 1.27
-   },
-   "revenue_eur_b": {
-    "2002": 29.901,
-    "2003": 30.133,
-    "2004": 31.761,
-    "2005": 34.206,
-    "2006": 39.434,
-    "2007": 39.123,
-    "2008": 43.265,
-    "2009": 42.822,
-    "2010": 45.752,
-    "2011": 49.128
-   },
-   "revenue_label": "revenues",
-   "shares_m": {
-    "2002": 804.117,
-    "2003": 800.957,
-    "2004": 801.035,
-    "2005": 794.734,
-    "2006": 800.185,
-    "2007": 803.128,
-    "2008": 806.979,
-    "2009": 809.699,
-    "2010": 810.693,
-    "2011": 812.507
-   },
-   "pe_window_start": "2001-09-03",
-   "normalization": "the company's EPS* before goodwill and exceptionals (amortisation and impairment of goodwill, fair-value adjustments from the EADS, Airbus and MBDA combinations, the dilution gain of 2001), each year from the latest presentation that prints it, on the average share count; FY06 is excluded: the company lists one-time effects on the A380, A400M and A350 of around €3.4 billion in EBIT* against €199 million of net income before goodwill and exceptionals (€0.25 a share), and publishes no figure without them; FY07 is excluded: a loss even on the company's own figure before goodwill and exceptionals, €-0.54 a share (€-0.56 as reported); FY09 is excluded: a loss as the company reports it, €-0.94 a share; its figure before one-offs is an EBIT* (€2.2 billion), not a figure per share; FY08 as reported, no figure before exceptionals reached; FY10 before one-offs, first printed in the nine-month 2011 release; FY11 the company's EPS* before one-offs (€1.27 as reported)",
-   "kind": "CYCLICAL",
-   "why": "its own Registration Document 2011 says: 'Historically, the market for commercial aircraft has shown cyclical trends'",
-   "dividend_annual": 0.45,
-   "dividend_note": "the dividend for 2011, proposed 2012-03-08",
-   "prev_fy_ebit_margin": 3.45,
-   "prev_fy_ebit_margin_note": "FY11 EBIT* €1,696M / revenues €49,128M",
-   "prev_fy_sales_growth": 7.4,
-   "prev_fy_ebit_m": 1696.0,
-   "prev_fy_ebit_prior_m": 1231.0,
-   "check_net_margin": 2.3,
-   "check_net_margin_note": "FY11 net income* before one-offs €1,132M / revenues",
-   "tax_rate": 0.2556,
-   "tax_note": "FY11 income tax €356M / profit before tax €1,393M",
-   "cash_label": "FY11",
-   "net_cash_b": 11.681,
-   "fcf_b": 0.823,
-   "groups": [
-    [
-     "Airbus Commercial",
-     31.159,
-     12.6
-    ],
-    [
-     "Airbus Military",
-     2.504,
-     -6.7
-    ],
-    [
-     "Eurocopter",
-     5.415,
-     12.1
-    ],
-    [
-     "Astrium",
-     4.964,
-     -0.8
-    ],
-    [
-     "Cassidian",
-     5.803,
-     -2.2
-    ],
-    [
-     "Other Businesses",
-     1.252,
-     5.9
-    ]
-   ],
-   "groups_basis": "FY11 revenues by division before consolidation"
-  },
-  {
-   "published": "2013-04-04",
-   "sources": [
-    "EA15",
-    "EA4",
-    "EA5",
-    "EA6",
-    "EA8",
-    "EA10",
-    "ES10",
-    "ES18",
-    "ES23",
-    "ES31",
-    "ES32",
-    "ES39"
-   ],
-   "company": "European Aeronautic Defence and Space Company EADS N.V.",
-   "exchange": "Euronext Paris",
-   "listed_symbol": "EAD",
-   "fy_label": "FY12",
-   "business_line": "Airbus aircraft, military transport, helicopters, space, defence electronics and missiles",
-   "eps_normalized": {
-    "2003": 0.96,
-    "2004": 1.68,
-    "2005": 2.23,
-    "2008": 1.95,
-    "2010": 0.86,
-    "2011": 1.39,
-    "2012": 2.24
-   },
-   "eps_excluded": {
-    "2006": "the company lists one-time effects on the A380, A400M and A350 of around €3.4 billion in EBIT* against €199 million of net income before goodwill and exceptionals (€0.25 a share), and publishes no figure without them",
-    "2007": "a loss even on the company's own figure before goodwill and exceptionals, €-0.54 a share (€-0.56 as reported)",
-    "2009": "a loss as the company reports it, €-0.94 a share; its figure before one-offs is an EBIT* (€2.2 billion), not a figure per share"
-   },
-   "eps_reported": {
-    "2003": 0.19,
-    "2004": 1.5,
-    "2005": 2.11,
-    "2006": 0.12,
-    "2007": -0.56,
-    "2008": 1.95,
-    "2009": -0.94,
-    "2010": 0.68,
-    "2011": 1.27,
-    "2012": 1.5
-   },
-   "revenue_eur_b": {
-    "2003": 30.133,
-    "2004": 31.761,
-    "2005": 34.206,
-    "2006": 39.434,
-    "2007": 39.123,
-    "2008": 43.265,
-    "2009": 42.822,
-    "2010": 45.752,
-    "2011": 49.128,
-    "2012": 56.48
-   },
-   "revenue_label": "revenues",
-   "shares_m": {
-    "2003": 800.957,
-    "2004": 801.035,
-    "2005": 794.734,
-    "2006": 800.185,
-    "2007": 803.128,
-    "2008": 806.979,
-    "2009": 809.699,
-    "2010": 810.693,
-    "2011": 812.507,
-    "2012": 819.378
-   },
-   "pe_window_start": "2001-09-03",
-   "normalization": "the company's EPS* before goodwill and exceptionals (amortisation and impairment of goodwill, fair-value adjustments from the EADS, Airbus and MBDA combinations, the dilution gain of 2001), each year from the latest presentation that prints it, on the average share count; FY06 is excluded: the company lists one-time effects on the A380, A400M and A350 of around €3.4 billion in EBIT* against €199 million of net income before goodwill and exceptionals (€0.25 a share), and publishes no figure without them; FY07 is excluded: a loss even on the company's own figure before goodwill and exceptionals, €-0.54 a share (€-0.56 as reported); FY09 is excluded: a loss as the company reports it, €-0.94 a share; its figure before one-offs is an EBIT* (€2.2 billion), not a figure per share; FY08 as reported, no figure before exceptionals reached; FY10 before one-offs, first printed in the nine-month 2011 release; FY11 the company's EPS* before one-offs (€1.27 as reported); FY12 the company's EPS* before one-offs (€1.50 as reported)",
-   "kind": "CYCLICAL",
-   "why": "its own Registration Document 2012 says: 'Historically, the market for commercial aircraft has shown cyclical trends'",
-   "dividend_annual": 0.6,
-   "dividend_note": "the dividend for 2012, proposed 2013-02-27",
-   "prev_fy_ebit_margin": 3.87,
-   "prev_fy_ebit_margin_note": "FY12 EBIT* €2,186M / revenues €56,480M",
-   "prev_fy_sales_growth": 15.0,
-   "prev_fy_ebit_m": 2186.0,
-   "prev_fy_ebit_prior_m": 1696.0,
-   "check_net_margin": 3.25,
-   "check_net_margin_note": "FY12 net income* before one-offs €1,838M / revenues",
-   "tax_rate": 0.2676,
-   "tax_note": "FY12 income tax €449M / profit before tax €1,678M",
-   "cash_label": "FY12",
-   "net_cash_b": 12.292,
-   "fcf_b": 1.394,
-   "groups": [
-    [
-     "Airbus Commercial",
-     36.943,
-     18.6
-    ],
-    [
-     "Airbus Military",
-     2.131,
-     -14.9
-    ],
-    [
-     "Eurocopter",
-     6.264,
-     15.7
-    ],
-    [
-     "Astrium",
-     5.817,
-     17.2
-    ],
-    [
-     "Cassidian",
-     5.74,
-     -1.1
-    ],
-    [
-     "Other Businesses",
-     1.524,
-     21.7
-    ]
-   ],
-   "groups_basis": "FY12 revenues by division before consolidation"
   }
  ],
  "prints": [
@@ -2700,8 +2421,8 @@
     "prev_fy_ebit_prior_m": 1696.0,
     "check_net_margin": 3.25,
     "check_net_margin_note": "FY12 net income* before one-offs €1,838M / revenues",
-    "tax_rate": 0.2556,
-    "tax_note": "FY11 income tax €356M / profit before tax €1,393M",
+    "tax_rate": 0.299,
+    "tax_note": "FY10 income tax €244M / profit before tax €816M",
     "cash_label": "FY12",
     "net_cash_b": 12.292,
     "fcf_b": 1.394,
@@ -3887,17 +3608,10 @@
  "theme_reads": [
   {
    "theme": "CLOUD",
-   "published": "2012-04-13",
-   "source": "EA14",
+   "published": "2011-05-20",
+   "source": "ES27",
    "applies": false,
-   "text": "CLOUD to on-premise hardware, storage and databases, and the only cloud in its Registration Document 2011 is in the sky ('a joint European-Japanese cloud and aerosol mission')"
-  },
-  {
-   "theme": "CLOUD",
-   "published": "2013-04-04",
-   "source": "EA15",
-   "applies": false,
-   "text": "CLOUD to on-premise hardware, storage and databases, and the only cloud in its Registration Document 2012 is in the sky ('a joint European-Japanese cloud and aerosol mission')"
+   "text": "CLOUD to on-premise hardware, storage and databases, and neither its documentation for the general meeting of 2011 nor a results release since then uses the word"
   }
  ],
  "price_points_2010_2013": [
@@ -3906,30 +3620,6 @@
    "field": "close",
    "value": 15.96,
    "published": "2011-05-20"
-  },
-  {
-   "day": "2011-01-03",
-   "field": "close",
-   "value": 17.79,
-   "published": "2012-05-04"
-  },
-  {
-   "day": "2011-07-25",
-   "field": "close",
-   "value": 25.04,
-   "published": "2012-05-04"
-  },
-  {
-   "day": "2011-12-30",
-   "field": "close",
-   "value": 24.15,
-   "published": "2012-05-04"
-  },
-  {
-   "day": "2012-08-03",
-   "field": "close",
-   "value": 31.2,
-   "published": "2013-05-03"
   }
  ],
  "record_2010_2013": {

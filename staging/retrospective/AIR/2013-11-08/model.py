@@ -21,12 +21,28 @@ METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro meth
                "derived from dated facts by frozen rules (retro/README.md); aerospace signals")
 SOURCES = [
     {
-        "id": "EA15",
-        "published": "2013-04-04",
-        "filed": "approved by the Dutch AFM on 2013-04-03, no hour given, so used from the next trading day",
-        "title": "EADS Registration Document 2012",
+        "id": "ES27",
+        "published": "2011-05-20",
+        "filed": "registered with the CNMV (Spain) as no. 144218 on 2011-05-20 at 12:12, before the Paris close",
+        "title": "EADS documentation for the annual general meeting of 2011",
+        "url": "https://www.cnmv.es/",
+        "supports": "FY2010 income statement, share prices of 2010, market cycle"
+    },
+    {
+        "id": "EA1",
+        "published": "2002-04-22",
+        "filed": "file of 2002-04-19, no hour given, so used from the next trading day",
+        "title": "EADS Reference Document 2001",
         "url": "https://www.eads.com/",
-        "supports": "market cycle, average share count and tax 2012"
+        "supports": "FY2001 and FY2000 figures, share prices by month"
+    },
+    {
+        "id": "EA2",
+        "published": "2003-03-10",
+        "filed": "presentation of 2003-03-10, the day of the results release, which the company put out before the open",
+        "title": "EADS full-year 2002 results presentation",
+        "url": "https://www.eads.com/",
+        "supports": "EPS before goodwill and exceptionals 2002 and 2001"
     },
     {
         "id": "EA4",
@@ -93,14 +109,6 @@ SOURCES = [
         "supports": "Q4 and FY2010 figures by division, dividend, 2011 outlook"
     },
     {
-        "id": "ES31",
-        "published": "2011-11-10",
-        "filed": "registered with the CNMV (Spain) as no. 153071 on 2011-11-10 at 08:11, before the Paris close",
-        "title": "EADS nine-month 2011 results release",
-        "url": "https://www.cnmv.es/",
-        "supports": "Q3 2011 and nine-month figures, EPS before one-offs of 2010, 2011 outlook"
-    },
-    {
         "id": "ES32",
         "published": "2012-03-08",
         "filed": "registered with the CNMV (Spain) as no. 159897 on 2012-03-08 at 08:00, before the Paris close",
@@ -115,6 +123,54 @@ SOURCES = [
         "title": "EADS full-year 2012 results release",
         "url": "https://www.cnmv.es/",
         "supports": "Q4 and FY2012 figures by division, EPS* before one-offs, dividend, 2013 outlook"
+    },
+    {
+        "id": "ES26",
+        "published": "2011-05-13",
+        "filed": "registered with the CNMV (Spain) as no. 143897 on 2011-05-13 at 10:52, before the Paris close",
+        "title": "EADS first-quarter 2011 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "Q1 2011 figures, 2011 outlook"
+    },
+    {
+        "id": "ES29",
+        "published": "2011-07-29",
+        "filed": "registered with the CNMV (Spain) as no. 148617 on 2011-07-29 at 10:47, before the Paris close",
+        "title": "EADS first-half 2011 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "Q2 2011 and first-half figures, 2011 outlook"
+    },
+    {
+        "id": "ES31",
+        "published": "2011-11-10",
+        "filed": "registered with the CNMV (Spain) as no. 153071 on 2011-11-10 at 08:11, before the Paris close",
+        "title": "EADS nine-month 2011 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "Q3 2011 and nine-month figures, EPS before one-offs of 2010, 2011 outlook"
+    },
+    {
+        "id": "ES33",
+        "published": "2012-05-16",
+        "filed": "registered with the CNMV (Spain) as no. 164139 on 2012-05-16 at 09:33, before the Paris close",
+        "title": "EADS first-quarter 2012 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "Q1 2012 figures, 2012 outlook"
+    },
+    {
+        "id": "ES34",
+        "published": "2012-07-27",
+        "filed": "registered with the CNMV (Spain) as no. 171141 on 2012-07-27 at 08:17, before the Paris close",
+        "title": "EADS first-half 2012 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "Q2 2012 and first-half figures, 2012 outlook"
+    },
+    {
+        "id": "ES37",
+        "published": "2012-11-08",
+        "filed": "registered with the CNMV (Spain) as no. 176449 on 2012-11-08 at 10:37, before the Paris close",
+        "title": "EADS nine-month 2012 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "Q3 2012 and nine-month figures, 2012 outlook"
     },
     {
         "id": "ES43",
@@ -177,7 +233,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": 'CYCLICAL',
     "risk": 2,
-    "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2012 says: 'Historically, the market for commercial aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases, and the only cloud in its Registration Document 2012 is in the sky ('a joint European-Japanese cloud and aerosol mission')), so the watch list is empty",
+    "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own documentation for the general meeting of 2011 says: 'Tradicionalmente, el mercado de aviones comerciales ha mostrado tendencias cíclicas' (translation: traditionally, the market for commercial aircraft has shown cyclical trends); no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases, and neither its documentation for the general meeting of 2011 nor a results release since then uses the word), so the watch list is empty",
     "theme_watch": [],
     "evidence": [],
 }
@@ -197,14 +253,14 @@ VOL_52W_HIGH    = 54.50
 REF_LOW         = 24.39   # lowest close of the last 52 weeks, 2012-11-27
 REF_LOW_LABEL   = 'November'
 
-# ── FACTS: company history (EA15, EA4, EA5, EA6, EA8, EA10, ES10, ES18, ES23, ES31, ES32, ES39, vintage 2013-04-04) ──
+# ── FACTS: company history (ES27, EA1, EA2, EA4, EA5, EA6, EA8, EA10, ES10, ES18, ES23, vintage 2011-05-20, FY10 EPS from ES31 (2011-11-10), FY11 from ES32 (2012-03-08), FY12 from ES39 (2013-02-27) (FY01 leaves: the ten fiscal years to the latest one) (FY02 leaves: the ten fiscal years to the latest one)) ──
 EPS_NORM      = {2003: 0.96, 2004: 1.68, 2005: 2.23, 2008: 1.95, 2010: 0.86, 2011: 1.39, 2012: 2.24}   # the company's EPS* before goodwill and exceptionals (amortisation and impairment of goodwill, fair-value adjustments from the EADS, Airbus and MBDA combinations, the dilution gain of 2001), each year from the latest presentation that prints it, on the average share count; FY06 is excluded: the company lists one-time effects on the A380, A400M and A350 of around €3.4 billion in EBIT* against €199 million of net income before goodwill and exceptionals (€0.25 a share), and publishes no figure without them; FY07 is excluded: a loss even on the company's own figure before goodwill and exceptionals, €-0.54 a share (€-0.56 as reported); FY09 is excluded: a loss as the company reports it, €-0.94 a share; its figure before one-offs is an EBIT* (€2.2 billion), not a figure per share; FY08 as reported, no figure before exceptionals reached; FY10 before one-offs, first printed in the nine-month 2011 release; FY11 the company's EPS* before one-offs (€1.27 as reported); FY12 the company's EPS* before one-offs (€1.50 as reported)
 REVENUE_HIST  = {2003: 30.133, 2004: 31.761, 2005: 34.206, 2006: 39.434, 2007: 39.123, 2008: 43.265, 2009: 42.822, 2010: 45.752, 2011: 49.128, 2012: 56.48}   # revenues, EUR bn
-SHARES_HIST   = {2003: 800.957, 2004: 801.035, 2005: 794.734, 2006: 800.185, 2007: 803.128, 2008: 806.979, 2009: 809.699, 2010: 810.693, 2011: 812.507, 2012: 819.378}   # average shares outstanding, millions
+SHARES_HIST   = {2003: 800.957, 2004: 801.035, 2005: 794.734, 2006: 800.185, 2007: 803.128, 2008: 806.979, 2009: 809.699}   # average shares outstanding, millions
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2013E', 'FY13E', 'FY2015E', 'FY12'
 PREV_FY_MARGIN = 3.87   # EBIT* margin, FY12 EBIT* €2,186M / revenues €56,480M
 CHECK_NET_MARGIN = 3.25   # FY12 net income* before one-offs €1,838M / revenues, %, for the EPS check
-TAX_RATE      = 0.2676   # FY12 income tax €449M / profit before tax €1,678M
+TAX_RATE      = 0.299   # FY10 income tax €244M / profit before tax €816M
 CONS_DIVIDEND = 0.60   # the dividend for 2012, proposed 2013-02-27
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = "EBIT* margin change (quarter)"
@@ -221,7 +277,7 @@ MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step
 FY_MARGIN_BASE  = 3.87
 FY_REVENUE_B    = 58.23
 FY_REVENUE_LABEL = 'Q2 2013 reported growth, applied to the year'
-SHARES_DIL_B    = 0.8194
+SHARES_DIL_B    = 0.8097
 GROUPS          = [('Airbus Commercial', 36.943, 18.6), ('Airbus Military', 2.131, -14.9), ('Eurocopter', 6.264, 15.7), ('Astrium', 5.817, 17.2), ('Cassidian', 5.74, -1.1), ('Other Businesses', 1.524, 21.7)]
 GROUPS_BASIS    = 'FY12 revenues by division before consolidation'
 NEXT_PRINT      = 'Q3 2013 print'
