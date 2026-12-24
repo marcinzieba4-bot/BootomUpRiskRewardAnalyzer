@@ -17,7 +17,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | ETN | 2008-2009 | session_01XUZFMnJ5QHVaHYDBEug34S | 12-24 01:36 | merged 12-24 (203f0cf2be0): 105 dates, CHEAP 54, RICH 39, FAIR 12 |
 | RTX | 2008-2009 | session_01XUZFMkpK2KmGWYZNvQw6FU | 12-24 01:36 | merged 12-24 (3d23c3b0557): 105 dates, CHEAP 80, RICH 22, FAIR 3 |
 | SIE | 2008-2009 | session_01XUZFMmXvJnnBSCDGtbwY5R | 12-24 01:36 | merged 12-24 (eb182c760ea): 105 dates, CHEAP 100, RICH 5; FY2001 at EUR 0.10 strips BEAR, XBULL and the gap of meaning until late 2010 |
-| SU | 2008-2009 | session_01XUZFMjTU7aoHanQ6Bgwyvt | 12-24 01:37 | running |
+| SU | 2008-2009 | session_01XUZFMjTU7aoHanQ6Bgwyvt | 12-24 01:37 | merged 12-24 (d3634f53070): 105 dates, CHEAP 82, RICH 23 |
 | AIR | 2008-2009 | session_01XUZFMjxnyjhCeY4ALoUT6X | 12-24 01:37 | merged 12-24 (6b07b6279cc): 105 dates, CHEAP 105; FY2006 excluded holds 62 of them |
 | RHM | 2008-2009 | session_01XUZFMisnZw2mph1rMqgzv8 | 12-24 01:37 | merged 12-24 (c17ef3b3b01): 105 dates, CHEAP 102, FAIR 3; FY2008 EPS stands through 2009 (34 dates RICH if scaled by the EBIT forecast) |
 | ORLY | 2008-2009 | session_01XUZFMkVkokJbs1Z4zqKVss | 12-24 01:37 | merged 12-24 (8caeb45cae7): 105 dates, CHEAP 105; CSK in the growth holds 29 of them (the UNP and SHW rule) |
@@ -41,7 +41,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 
 - 2026-12-24, SIE, MBG (asked by both), SU and ETN: Yahoo's series corrected in `retro/retro_tool.py`, in the decoded chart only, in one commit on the
   coordinating branch (the four sessions merge it; use it as BASE_REF in chk.sh). Factors without an event: SIE.DE 1.03196 before 2013-07-08 and
-  1.109312 before 2020-09-28, MBG.DE 1.202288 before 2021-12-10, SU.PA 1.012041 before 2007-03-08. Every close from 2002 (SIE), 1999 (MBG) and 2000
+  1.109312 before 2020-09-28, MBG.DE 1.202288 before 2021-12-10, SU.PA 1.012041 before 2007-03-12 (first set to 03-08; the SU session found the error, a strict test confirms it). Every close from 2002 (SIE), 1999 (MBG) and 2000
   (SU) is on its tick with them. SIE.DE: EUR 0.534 of 2010-02-08 was never paid (6-K 0000950123-10-042522). ETN: $0.073 of 2020-05-13 is $0.73 (10-Q
   0001551182-20-000167). Old and new tool give the same closes and dividends for 19 other symbols; EA not compared (its price host answered 403;
   its code path returns before these functions).
@@ -60,3 +60,4 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 - 2026-12-24, ADS 2010-2013: 46 of 209 dates can be built, 163 refused (11 interim releases and the ad hoc of 2013-09-19 not reached). Goes on by the rules.
 - 2026-12-24: `retro_tool.py series` names the latest results by source for ADS, MBG and RHM (their source titles don't carry the word it looks for). At the
   final step rerun `series` for these three, because sessions opened before that change write the old column.
+- 2026-12-24: 2008-2009 is complete: 980 models of the ten (945 with all 105 dates each for nine, 35 for ADS). SU's 2014 and 2018 dividends are still open.

@@ -191,7 +191,7 @@ UNLISTED_FACTORS = {
     "SAN.PA": (("2022-05-06", 1.005463, True),),
     "SIE.DE": (("2013-07-08", 1.03196, True), ("2020-09-28", 1.109312, True)),
     "MBG.DE": (("2021-12-10", 1.202288, True),),
-    "SU.PA": (("2007-03-08", 1.012041, False),),
+    "SU.PA": (("2007-03-12", 1.012041, False),),
 }
 
 
@@ -207,7 +207,7 @@ def add_unlisted_factor(symbol, data):
     and so are the 1,590 after it as they stand. Closes before 2001-04-30 are also divided by 1.5 for that day's 3-for-2 split, which Yahoo does not
     list either. It is not added: the 20-Fs from FY2001 on restate earlier prices and EPS for it, so both are on one basis for any date from 2002.
     MBG.DE: Daimler Truck (2021-12-10). Times the factor, all 5,872 closes from 1999 are whole cents or half cents (the tick of those years).
-    SU.PA: a factor before 2007-03-08. Times it (and the 2-for-1 of 2011, which Yahoo lists), all closes from 2000 are whole cents. Yahoo's
+    SU.PA: a factor before 2007-03-12. Times it (and the 2-for-1 of 2011, which Yahoo lists), all closes from 2000 are whole cents. Yahoo's
     dividends before that day are already on the basis of the closes.
     """
     if symbol not in UNLISTED_FACTORS:
