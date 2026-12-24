@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TGT",
+ "company": "Target Corporation",
+ "as_of": "2014-11-28",
+ "price_date": "2014-11-28",
+ "price": 74.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); discount-retail signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Target: 'We offer our customers, referred to as \"guests,\" both everyday essentials and fashionable, differentiated merchandise at discounted prices.'; 'The retail business is highly competitive.'; 'Our earnings are highly susceptible to the state of macroeconomic conditions and consumer confidence in the United States.' (the FY2013 10-K's own words): a discount-store chain in the United States and, since 2013, Canada, whose demand follows consumer spending by its own account; no disruption theme is live for it",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Target: 'We offer our customers, referred to as \"guests,\" both everyday essentials and fashionable, differentiated merchandise at discounted prices.'; 'The retail business is highly competitive.'; 'Our earnings are highly susceptible to the state of macroeconomic conditions and consumer confidence in the United States.' (the FY2013 10-K's own words): a discount-store chain in the United States and, since 2013, Canada, whose demand follows consumer spending by its own account; no disruption theme is live for it. durable franchise (obsolescence risk 2/5); price rich; +78% to EPP floor; model-vs-market gap -2.39; conservative 2yr -18%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 41.6,
+  "epp_gap_pct": 77.9,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.5,
+  "sca": -0.02,
+  "adj_composite": 1.38,
+  "market_composite": 3.77,
+  "adj_gap": -2.39,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -18.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.48,
+    "pe": 11.9,
+    "price": 18,
+    "desc": "EPS -32.1%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.64,
+    "pe": 16.5,
+    "price": 60,
+    "desc": "EPS +6.7%/yr (Q3 revenues + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.64,
+    "pe": 19.0,
+    "price": 69,
+    "desc": "EPS +6.7%/yr (FY04-FY13 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.96,
+    "pe": 20.8,
+    "price": 103,
+    "desc": "EPS +24.5%/yr (best 2-yr run FY04-FY13); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 77.9,
+   "adj_gap": -2.39,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 27.5,
+   "epp_gap_pct": 77.9,
+   "adj_gap": -1.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 77.9,
+   "adj_gap": -2.39,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 77.9,
+   "adj_gap": -2.39,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 77.9,
+   "adj_gap": -2.39,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 77.9,
+   "adj_gap": -2.09,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 44.5,
+   "adj_gap": -2.39,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 77.9,
+   "adj_gap": -2.16,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "TGT (retrospective, 2014-11-28) ✕ AVOID — Ratio B infx (75.7% downside to Bear $18 / +-6.8% upside to Bull $69) | Adj composite 1.38 vs market 3.77: gap -2.39 [OVERVALUED] | +78% above the EPP floor $42 (13x FY14E $3.20) | Conservative 2-yr case: -18.4% total (-9.2%/yr) | At 23.1x FY14E the 15% hurdle price $98 sits above the BULL case; comparable-store sales +1.2% in Q3 FY14, forward revenue +2.7% (no FY14 sales guide in numbers, Q3 FY14 total revenues); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "TG76",
+   "published": "2014-03-14",
+   "filed": "accepted 2014-03-14 12:54 ET, during the session",
+   "title": "Target Corporation FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741914000014/0000027419-14-000014.txt",
+   "supports": "history vintage FY2013 (2008-2013); the dividend; the 'why'; its words on online retailing"
+  },
+  {
+   "id": "TG43",
+   "published": "2013-03-20",
+   "filed": "accepted 2013-03-20 10:25 ET, during the session",
+   "title": "Target Corporation FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000104746913003100/0001047469-13-003100.txt",
+   "supports": "history vintage FY2012 (2007-2012); the dividend; the 'why'"
+  },
+  {
+   "id": "TG42",
+   "published": "2012-03-15",
+   "filed": "accepted 2012-03-15 12:49 ET, during the session",
+   "title": "Target Corporation FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000104746912002714/0001047469-12-002714.txt",
+   "supports": "history vintage FY2011 (2006-2011); the dividend; the 'why'"
+  },
+  {
+   "id": "TG41",
+   "published": "2011-03-11",
+   "filed": "accepted 2011-03-11 13:51 ET, during the session",
+   "title": "Target Corporation FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000104746911002032/0001047469-11-002032.txt",
+   "supports": "history vintage FY2010 (2005-2010); the fiscal 2011 outlook in words; the dividend; the 'why'"
+  },
+  {
+   "id": "TG40",
+   "published": "2010-03-12",
+   "filed": "accepted 2010-03-12 12:10 ET, during the session",
+   "title": "Target Corporation FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000104746910002121/0001047469-10-002121.txt",
+   "supports": "history vintage FY2009 (2004-2009); the fiscal 2010 outlook in words; the dividend; the 'why'"
+  },
+  {
+   "id": "TG10",
+   "published": "2007-03-15",
+   "filed": "accepted 2007-03-15 15:08 ET, during the session",
+   "title": "Target Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000104746907001800/0001047469-07-001800.txt",
+   "supports": "history vintage FY2006 (2001-2006); rule T: 2002-2006; the 'why'"
+  },
+  {
+   "id": "TG80",
+   "published": "2014-02-26",
+   "filed": "accepted 2014-02-26 07:35 ET, before the open",
+   "title": "Target Corporation Q4 FY13 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741914000006/0000027419-14-000006.txt",
+   "supports": "Q4 FY13: sales, cost of sales, earnings before interest and taxes, comparable sales, inventory, diluted EPS, the full year, the EPS guide"
+  },
+  {
+   "id": "TG81",
+   "published": "2014-05-21",
+   "filed": "accepted 2014-05-21 08:09 ET, before the open",
+   "title": "Target Corporation Q1 FY14 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741914000018/0000027419-14-000018.txt",
+   "supports": "Q1 FY14: sales, cost of sales, earnings before interest and taxes, comparable sales, inventory, diluted EPS, the EPS guide"
+  },
+  {
+   "id": "TG82",
+   "published": "2014-08-20",
+   "filed": "accepted 2014-08-20 08:11 ET, before the open",
+   "title": "Target Corporation Q2 FY14 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741914000025/0000027419-14-000025.txt",
+   "supports": "Q2 FY14: sales, cost of sales, earnings before interest and taxes, comparable sales, inventory, diluted EPS, the EPS guide"
+  },
+  {
+   "id": "TG83",
+   "published": "2014-11-19",
+   "filed": "accepted 2014-11-19 08:03 ET, before the open",
+   "title": "Target Corporation Q3 FY14 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741914000033/0000027419-14-000033.txt",
+   "supports": "Q3 FY14: sales, cost of sales, earnings before interest and taxes, comparable sales, inventory, diluted EPS, the EPS guide"
+  },
+  {
+   "id": "TG96",
+   "published": "2014-08-05",
+   "filed": "accepted 2014-08-05 11:55 ET, during the session",
+   "title": "Target Corporation release on second-quarter data breach expenses (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000110465914056760/0001104659-14-056760.txt",
+   "supports": "the accrual for the data breach claims; second-quarter adjusted EPS around $0.78"
+  },
+  {
+   "id": "TG0",
+   "published": "2014-11-28",
+   "title": "Yahoo Finance daily prices, TGT and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TGT/history",
+   "supports": "close $74.00 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

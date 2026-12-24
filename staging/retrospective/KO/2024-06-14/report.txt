@@ -1,0 +1,161 @@
+
+════════════════════════════════════════════════════════════════════════
+  KO  ·  The Coca-Cola Company  ·  $62.55  ·  RETROSPECTIVE as of 2024-06-14
+  Signal: ◎ ACCUMULATE   Ratio B: 0.87x   Adj gap: -0.85  [OVERVALUED]
+  Point-in-time: 14 sources, latest published 2024-06-14; latest print Q1 2024 (Apr 30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenue, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2024E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Europe, Middle East and Afri  $  8.06  $ 8.06  $ 8.05    +0.00    -0.01
+    +7.2% revenue in FY23
+  Latin America                 $  6.35  $ 6.35  $ 6.35    +0.00    +0.00
+    +18.7% revenue in FY23
+  North America                 $ 18.27  $18.27  $18.25    +0.00    -0.02
+    +7.0% revenue in FY23
+  Asia Pacific                  $  5.15  $ 5.15  $ 5.14    +0.00    -0.01
+    +0.3% revenue in FY23
+  Global Ventures               $  3.34  $ 3.34  $ 3.34    +0.00    +0.00
+    +7.8% revenue in FY23
+  Bottling Investments          $  8.56  $ 8.56  $ 8.55    +0.00    -0.01
+    -0.4% revenue in FY23
+  Corporate                     $  0.14  $ 0.14  $ 0.14    +0.00    +0.00
+    +34.0% revenue in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 49.87  $49.87  $49.82    +0.00    -0.05
+  FY2024E = FY23 $45.754B × (1 + 9.0%: the Q1 2024 net revenue growth excluding currency (the outlook is for organic revenue), YoY, applied to the year (no FY24 revenue guide)); split pro rata to FY23 revenues from third parties by operating segment (FY2023 10-K)
+  Q1 2024 (Apr 30): net revenue $11.300B +2.9% YoY (+9% excluding currency); unit case volume +1%;
+  gross margin 62.52% (+183.9bp); operating margin 18.95% (-1171.8bp); EPS $0.74 vs $0.72 (+2.8%)
+  Revenue: net operating revenues $11,300M vs $10,980M a year earlier; +9% excluding currency ('% Change — Comparable Currency Neutral (Non-GAAP): net operating revenues 9'); unit case volume +1% ('Global Unit Case Volume Grew 1%'); operating income as reported $2,141M vs $3,367M (after items impacting comparability, a hedge mark-to-market among them, $3,643M vs $3,488M); diluted EPS as reported $0.74 vs $0.72 (after those items $0.72 vs $0.68); diluted shares 4,322M
+  FY24: no guide on the model's measures; the latest outlook (Q1 2024 release, 2024-04-30, display only): 'The company expects to deliver organic revenue (non-GAAP) growth of 8% to 9%' — organic revenue leaves out acquisitions, divestitures and structural changes; the EPS outlook is 'The company expects comparable EPS (non-GAAP) growth of 4% to 5%, versus $2.69 in 2023.', and comparable EPS also leaves out a hedge mark-to-market; the guided tax rate 'does not include the impact of ongoing tax litigation with the U.S. Internal Revenue Service, if the company were not to prevail'; BASE takes Q1 2024 net revenue growth excluding currency; deals (2024-05-02, text only): bottlers sold: 'In January and February 2024, the Company refranchised our bottling operations in certain territories in India, and in February 2024, the Company refranchised our bottling operations in Bangladesh and the Philippines.' (Q1 2024 10-Q)
+
+  FY2024E EPS check:  $49.870B × 28.3% pre-tax × (1−17.4%) ÷ 4.322B  =  $2.70  (FY2024E: no GAAP EPS guide, FY23's GAAP $2.47 stands (the company's $2.69 after items impacting comparability also leaves out a hedge mark-to-market, a timing item))
+  FY2026E BEAR check: $49.870B × 28.3% ÷ 4.298B  =  $2.71  (scenario $1.85)
+  FY2026E BULL check: $49.820B × 28.7% ÷ 4.298B  =  $2.75  (scenario $2.95)
+  Every 1pp of pre-tax margin ≈ $0.095 EPS ≈ $2.47/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Unit case volume growth                +0.0%     ≥2.0%     ≥4.0%     ≥9.0%     +1.0%  ⚠ BEAR  █░░░
+  Gross margin change                 -440.0bp  ≥-190.0bp   ≥70.0bp  ≥430.0bp  +183.9bp  ▲ BULL  ███░
+  Net revenue growth                     -8.0%    ≥-2.0%     ≥4.0%    ≥12.0%     +2.9%  ◦ BASE  ██░░
+  SG&A growth less revenue growth       +7.0pp    ≤5.0pp    ≤2.0pp   ≤-3.0pp    +2.3pp  ◦ BASE  ██░░
+  Operating margin change             -1330.0bp  ≥-670.0bp  ≥-10.0bp  ≥920.0bp  -1171.8bp  ⚠ BEAR  █░░░
+  Weight-loss drugs: net effect on beverage demand    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   2.96 / 4.00  (back-solved from $62.55 + 15% hurdle)
+  SCA adjustment:    +0.26  ·  EPP-distance adj +0.00  →  Adj composite 2.11  →  Gap -0.85  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 unit case volume +2%, net operating revenues $45.754B (+6.4%) (FY2023 10-K); Q1 unit case volume +1% YoY  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 25.3x FY24E vs a 25.9x 10-yr ex-FY17 median (41st percentile of its own range)  (+0.15 × 25%  =  +0.037)
+    +  Growth vs own history: Q1 2024 net revenue growth excluding currency (the outlook is for organic revenue) +9% vs a -3.7% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, short-term investments and marketable securities $16.919B, loans, notes and long-term debt $42.550B (Q1 2024), FY23 free cash flow $9.747B (operating cash flow $11,599M less purchases of property, plant and equipment $1,852M (FY2023 10-K)), dividend $1.94 a year  (+0.30 × 15%  =  +0.045)
+    +  Weight-loss drugs: Coca-Cola's own 'low- and no-calorie products' (FY2023 10-K)  (+0.20 × 10%  =  +0.020)
+    -  Weight-loss drugs (FY2023 10-K): 'the usage of weight-loss drugs' named among the concerns that can reduce demand for its sweetened beverages  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Unit case volume growth                +1.0%     +0.0%   -1.0%  Consumers cut back or switch
+  Gross margin change                 +183.9bp  -440.0bp  -623.9bp  Input costs, bottler consolidation
+  Net revenue growth                     +2.9%     -8.0%  -10.9%  A stronger dollar, weaker pricing
+  SG&A growth less revenue growth       +2.3pp    +7.0pp  +4.7pp  Marketing outruns revenue
+  Operating margin change             -1171.8bp  -1330.0bp  -158.2bp  Costs outrun concentrate pricing
+  Weight-loss drugs: net effect on beverage demand    +2.0/4    +1.0/4  -1.0/4  Users of weight-loss drugs drink fewe…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$53.26  (model)  /  $43.48 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: unit case volume went from +2% (Q4 2023) to +1% YoY (Q1 2024), net revenue +2.9%;
+  the bear case needs volume stalling while SG&A (+2.3pp against revenue now) outruns
+  sales, with the operating margin (-1171.8bp now) giving way. A beverage company's trouble shows up in unit cases
+  before earnings; the bear needs consumers to turn away or bottlers to cut.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.47  (FY2024E: no GAAP EPS guide, FY23's GAAP $2.47 stands (the company's $2.69 after items impacting comparability also leaves out a hedge mark-to-market, a timing item))
+  Min viable P/E at panic:          23x  [median of calendar-year P/E lows: 2014 24.5x, 2015 22.7x, 2016 27.0x, 2018 27.7x, 2019 21.6x, 2020 21.0x, 2021 21.4x, 2022 24.8x, 2023 21.2x, 2024 23.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $56.81/share
+  Current $62.55 vs Updated EPP $56.81:  +10%  moderate distance to floor
+  Bear $43.48 vs Updated EPP $56.81:  -23%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Unit case volume growth                        2.0       +1.0   BASE floor (vs +1 now)
+  Gross margin change                         -190.0     -373.9   BASE floor (vs +184 now)
+  Net revenue growth                            -2.0       -4.9   BASE floor (vs +3 now)
+  SG&A growth less revenue growth                5.0       +2.7   BASE floor (vs +2 now)
+  Operating margin change                     -670.0     +501.8   BASE floor (vs -1172 now)
+  Weight-loss drugs: net effect on beverage demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.47 × (1+7.3%)² = $2.84
+  At 25x P/E (conservative):  $71.07/share
+  + Cumul. dividends (2yr):  +$4.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $71.07  (▲8.52 from $62.55)
+  Conservative total return:  +20% over 2yr  = +10%/yr
+
+  At 25.3x the multiple is already near its 25x median, so the conservative
+  case is a growth question: breakeven at 25x needs FY2026E EPS of $2.34,
+  i.e. -2.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $51.55  –  $64.36  (at 86th pct of range)
+  Annual dividend:      $1.94/share  (yield 3.1%)
+  Realized vol:         13% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.34
+  1-sigma range (1yr):  $54.42  –  $70.68  ($62.55 ± 13%)
+  2-sigma range (1yr):  $46.29  –  $78.81
+  ────────────────────────────────────────────────────────────
+  Bear $43.48 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A concentrate and bottling business sold in more than 200 countries: the stock is +19% off its October
+  low (52 weeks) while unit case volume went from +2% (Q4 2023) to +1% YoY (Q1 2024), net revenue +2.9%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.85   23.5x  $  43.48    26.1%      4.7%   +21.4pp  EPS -13.5%/yr (worst year FY14-FY23 ex-FY17, capped at 0%); P/E to its 10th pct
+  BASE        2.95   25.9x  $  76.41    55.2%     16.4%   +38.8pp  EPS +9.3%/yr (Q1 net revenue YoY ex currency + margin + buyback); P/E at its 10-yr ex-FY17 median
+  BULL        2.95   28.6x  $  84.37    15.8%     57.2%   -41.4pp  EPS +9.3%/yr (FY14-FY23 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.02   30.3x  $  91.51     3.0%     21.7%   -18.8pp  EPS +10.6%/yr (best 2-yr run FY14-FY23 ex-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $69.54  /  Market EV: $82.70  /  Current: $62.55
+  Conservative EV (2yr, ④): $71.07 + $4.00 divs = $75.07 total value
+  Downside (→ Bear $43.48): 30.5%   Upside (→ Bull $84.37): 34.9%   Ratio B 0.87x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $62.55 the market needs $82.72 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.96 against a model
+  read of 2.11: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.87x     +10%    -0.85  OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.64x     +10%    -0.23  MODESTLY OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.48x     +10%    -1.51  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.73x     +10%    -0.52  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          1.05x     +10%    -1.17  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.87x     +10%    -0.55  OVERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.87x      -3%    -0.65  OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.87x     +10%    -0.17  FAIRLY VALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (July) — net revenue against the Q1 2024 net revenue growth excluding currency (the outlook is for organic revenue): +9% YoY
+  (2) Gross margin — +183.9bp in Q1 2024: input costs and consolidated bottlers against pricing
+  (3) The FY24 outlook (Q1 2024 release) — organic revenue growth and comparable EPS, measures the model does not use (display only)
+  (4) Price, mix, currency and bottlers bought or sold — unit case volume +1% in Q1 2024 against net revenue +2.9%: acquisitions, divestitures and structural items -2 points
+  (5) Capital structure at 25x — dividend $0.485 a quarter; repurchases: 'During 2023, the total cash outflow for treasury stock purchases was $2,289 million.' (FY2023 10-K)
+  ◎ ACCUMULATE  |  EPP floor $56.81  |  ADD below ~$64.95  |  TRIM above $84.37
+════════════════════════════════════════════════════════════════════════
+

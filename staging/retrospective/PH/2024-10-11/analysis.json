@@ -1,0 +1,304 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PH",
+ "company": "Parker-Hannifin Corporation",
+ "as_of": "2024-10-11",
+ "price_date": "2024-10-11",
+ "price": 637.15,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals with Parker's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: a diversified manufacturer that no 10-K to date calls cyclical. The FY2024 10-K: 'we design, manufacture, and provide aftermarket support for highly engineered solutions that create value for customers primarily in aerospace & defense, in-plant & industrial equipment, transportation, off-highway, energy, and HVAC & refrigeration markets around the world'; its risk factors: 'Risks arising from uncertainty in worldwide and regional economic conditions may harm our business and make it difficult to project long-term performance'; no disruption theme in taxonomy_eras.json covers a diversified industrial on this date (OFFSHORE: lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing; CLOUD: public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing; ECOMMERCE: e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution; STREAMING: cord-cutting / streaming displaces linear TV networks and pay-TV bundles; ENERGY_TRANSITION: decarbonisation strands oil, gas and coal reserves and refining; EV: battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail; CRYPTO: crypto / DeFi disintermediates payments networks, banks, exchanges, remittance; GENAI: generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility; GLP1: GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices), so the watch list is empty; the FY2024 10-K does not use the word cloud, and Parker sells none of the products in that scope; ECOMMERCE's 'distribution' is read as the retail and consumer distribution it displaces, which Parker does not run: the FY2024 10-K says 'We market our Diversified Industrial Segment products primarily through field sales employees and independent distributors located throughout the world', and never uses the words e-commerce or online; Parker owns no networks and sells no pay-TV; Parker holds no oil, gas or coal reserves and refines nothing (energy is one of the markets it sells to), and the FY2024 10-K's climate words name costs, not lost markets: 'Increased regulation of greenhouse gas emissions and other climate change concerns could subject us to additional costs and restrictions'; EV's 'auto parts suppliers' is read as companies that live on cars: transportation is one of six market verticals the FY2024 10-K names ('aerospace & defense, in-plant & industrial equipment, transportation, off-highway, energy, and HVAC and refrigeration'), and electric vehicles nowhere; Parker is no payments network, bank or exchange, and the FY2024 10-K names no cryptocurrency or blockchain; GENAI's core products are software, services and information: Parker makes physical motion and control products, and the FY2024 10-K names artificial intelligence as a cyber risk only, not as a substitute for them: 'the increased adoption of generative artificial intelligence may increase our vulnerability to cyber and data protection risks'; GLP1's scope is food, drinks and medical devices: the FY2024 10-K describes motion and control products and names neither obesity nor its drugs",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "DURABLE: a diversified manufacturer that no 10-K to date calls cyclical. The FY2024 10-K: 'we design, manufacture, and provide aftermarket support for highly engineered solutions that create value for customers primarily in aerospace & defense, in-plant & industrial equipment, transportation, off-highway, energy, and HVAC & refrigeration markets around the world'; its risk factors: 'Risks arising from uncertainty in worldwide and regional economic conditions may harm our business and make it difficult to project long-term performance'; no disruption theme in taxonomy_eras.json covers a diversified industrial on this date (OFFSHORE: lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing; CLOUD: public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing; ECOMMERCE: e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution; STREAMING: cord-cutting / streaming displaces linear TV networks and pay-TV bundles; ENERGY_TRANSITION: decarbonisation strands oil, gas and coal reserves and refining; EV: battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail; CRYPTO: crypto / DeFi disintermediates payments networks, banks, exchanges, remittance; GENAI: generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility; GLP1: GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices), so the watch list is empty; the FY2024 10-K does not use the word cloud, and Parker sells none of the products in that scope; ECOMMERCE's 'distribution' is read as the retail and consumer distribution it displaces, which Parker does not run: the FY2024 10-K says 'We market our Diversified Industrial Segment products primarily through field sales employees and independent distributors located throughout the world', and never uses the words e-commerce or online; Parker owns no networks and sells no pay-TV; Parker holds no oil, gas or coal reserves and refines nothing (energy is one of the markets it sells to), and the FY2024 10-K's climate words name costs, not lost markets: 'Increased regulation of greenhouse gas emissions and other climate change concerns could subject us to additional costs and restrictions'; EV's 'auto parts suppliers' is read as companies that live on cars: transportation is one of six market verticals the FY2024 10-K names ('aerospace & defense, in-plant & industrial equipment, transportation, off-highway, energy, and HVAC and refrigeration'), and electric vehicles nowhere; Parker is no payments network, bank or exchange, and the FY2024 10-K names no cryptocurrency or blockchain; GENAI's core products are software, services and information: Parker makes physical motion and control products, and the FY2024 10-K names artificial intelligence as a cyber risk only, not as a substitute for them: 'the increased adoption of generative artificial intelligence may increase our vulnerability to cyber and data protection risks'; GLP1's scope is food, drinks and medical devices: the FY2024 10-K describes motion and control products and names neither obesity nor its drugs. durable franchise (obsolescence risk 2/5); price rich; +98% to EPP floor; model-vs-market gap -1.55; conservative 2yr -29%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 322.0,
+  "epp_gap_pct": 97.9,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.8,
+  "sca": -0.036,
+  "adj_composite": 1.664,
+  "market_composite": 3.21,
+  "adj_gap": -1.55,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -29.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 13.14,
+    "pe": 14.3,
+    "price": 188,
+    "desc": "EPS -24.4%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 26.7,
+    "pe": 17.6,
+    "price": 470,
+    "desc": "EPS +7.8%/yr (FY25 sales guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 29.39,
+    "pe": 20.6,
+    "price": 605,
+    "desc": "EPS +13.0%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 49.78,
+    "pe": 26.1,
+    "price": 1299,
+    "desc": "EPS +47.1%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 97.9,
+   "adj_gap": -1.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.3,
+   "epp_gap_pct": 97.9,
+   "adj_gap": -1.19,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 97.9,
+   "adj_gap": -1.89,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 97.9,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 97.9,
+   "adj_gap": -1.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 97.9,
+   "adj_gap": -1.25,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 63.0,
+   "adj_gap": -1.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 97.9,
+   "adj_gap": -1.42,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PH (retrospective, 2024-10-11) ✕ AVOID — Ratio B infx (70.5% downside to Bear $188 / +-5.0% upside to Bull $605) | Adj composite 1.66 vs market 3.21: gap -1.55 [OVERVALUED] | +98% above the EPP floor $322 (14x FY25E $23.00) | Conservative 2-yr case: -29.3% total (-14.6%/yr) | At 27.7x FY25E the 15% hurdle price $843 sits above the BULL case; Diversified Industrial North America sales -3.2% and Diversified Industrial International sales -5.4% in Q4 FY24, forward revenues +1.5-4.5% (FY25 sales guide); no theme in the registry is live for a diversified industrial on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PN97",
+   "published": "2024-08-22",
+   "filed": "accepted 2024-08-22 07:27 ET, before the open",
+   "title": "Parker-Hannifin Corporation, FY2024 Form 10-K (accession 0000076334-24-000044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633424000044/ph-20240630.htm",
+   "supports": "the FY2024 history vintage: fiscal 2022-2024; the dividend rate of $6.52 a year"
+  },
+  {
+   "id": "PN96",
+   "published": "2024-08-08",
+   "filed": "accepted 2024-08-08 07:45 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2024 results (8-K, exhibits 99.1 and 99.2) (accession 0000076334-24-000039)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633424000039/ph-20240808.htm",
+   "supports": "the Q4 FY24 print, the FY2024 figures and the first FY2025 ranges"
+  },
+  {
+   "id": "PN92",
+   "published": "2023-08-24",
+   "filed": "accepted 2023-08-24 08:34 ET, before the open",
+   "title": "Parker-Hannifin Corporation, FY2023 Form 10-K (accession 0000076334-23-000042)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633423000042/ph-20230630.htm",
+   "supports": "the FY2023 history vintage: fiscal 2021-2023; the dividend rate of $5.92 a year"
+  },
+  {
+   "id": "PN75",
+   "published": "2020-08-06",
+   "filed": "accepted 2020-08-06 08:26 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2020 results (8-K, exhibits 99.1 and 99.2) (accession 0000076334-20-000072)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633420000072/ph-20200806.htm",
+   "supports": "the Q4 FY20 print, the FY2020 figures and the first FY2021 ranges"
+  },
+  {
+   "id": "PN87",
+   "published": "2022-08-24",
+   "filed": "accepted 2022-08-24 08:16 ET, before the open",
+   "title": "Parker-Hannifin Corporation, FY2022 Form 10-K (accession 0000076334-22-000034)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633422000034/ph-20220630.htm",
+   "supports": "the FY2022 history vintage: fiscal 2020-2022; the dividend rate of $5.32 a year"
+  },
+  {
+   "id": "PN70",
+   "published": "2019-08-01",
+   "filed": "accepted 2019-08-01 08:26 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2019 results (8-K, exhibits 99.1 and 99.2) (accession 0000076334-19-000064)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633419000064/coverform8-k4qfy19.htm",
+   "supports": "the Q4 FY19 print, the FY2019 figures, the first FY2020 ranges and the dividend of $0.88 a quarter"
+  },
+  {
+   "id": "PN81",
+   "published": "2021-08-25",
+   "filed": "accepted 2021-08-25 08:39 ET, before the open",
+   "title": "Parker-Hannifin Corporation, FY2021 Form 10-K (accession 0000076334-21-000187)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633421000187/ph-20210630.htm",
+   "supports": "the FY2021 history vintage: fiscal 2019-2021; the dividend rate of $4.12 a year"
+  },
+  {
+   "id": "PN65",
+   "published": "2018-08-02",
+   "filed": "accepted 2018-08-02 09:20 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2018 results (8-K, exhibits 99.1 and 99.2) (accession 0000076334-18-000069)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633418000069/coverform8-k4qfy18.htm",
+   "supports": "the Q4 FY18 print, the FY2018 figures, the first FY2019 ranges and the dividend of $0.76 a quarter"
+  },
+  {
+   "id": "PN76",
+   "published": "2020-08-26",
+   "filed": "accepted 2020-08-26 08:36 ET, before the open",
+   "title": "Parker-Hannifin Corporation, FY2020 Form 10-K (accession 0000076334-20-000099)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633420000099/ph630202010-k.htm",
+   "supports": "the FY2020 history vintage: fiscal 2016-2020; the dividend rate of $3.52 a year"
+  },
+  {
+   "id": "PN60",
+   "published": "2017-08-03",
+   "filed": "accepted 2017-08-03 09:13 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2017 results (8-K, exhibits 99.1 and 99.2) (accession 0000076334-17-000073)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633417000073/coverform8-k4qfy17.htm",
+   "supports": "the Q4 FY17 print, the FY2017 figures and the first FY2018 ranges"
+  },
+  {
+   "id": "PN71",
+   "published": "2019-08-23",
+   "filed": "accepted 2019-08-23 08:54 ET, before the open",
+   "title": "Parker-Hannifin Corporation, FY2019 Form 10-K (accession 0000076334-19-000096)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633419000096/ph630201910-k.htm",
+   "supports": "the FY2019 history vintage: fiscal 2015-2019; the dividend rate of $3.52 a year"
+  },
+  {
+   "id": "PN55",
+   "published": "2016-08-04",
+   "filed": "accepted 2016-08-04 08:58 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2016 results (8-K, exhibits 99.1 and 99.2) (accession 0000076334-16-000168)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633416000168/coverform8-k4qfy16.htm",
+   "supports": "the Q4 FY16 print, the FY2016 figures and the first FY2017 ranges"
+  },
+  {
+   "id": "PN66",
+   "published": "2018-08-24",
+   "filed": "accepted 2018-08-24 14:00 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2018 Form 10-K (accession 0000076334-18-000087)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633418000087/ph630201810-k.htm",
+   "supports": "the FY2018 history vintage: fiscal 2014-2018; the dividend rate of $3.04 a year"
+  },
+  {
+   "id": "PN50",
+   "published": "2015-08-04",
+   "filed": "accepted 2015-08-04 09:20 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2015 results (8-K, exhibits 99.1 and 99.2) (accession 0000076334-15-000055)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633415000055/form8-k4qfy15.htm",
+   "supports": "the Q4 FY15 print, the FY2015 figures and the first FY2016 ranges"
+  },
+  {
+   "id": "PN61",
+   "published": "2017-08-25",
+   "filed": "accepted 2017-08-25 11:07 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2017 Form 10-K (accession 0000076334-17-000095)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633417000095/ph630201710-k.htm",
+   "supports": "the FY2017 history vintage: fiscal 2013-2017; the dividend rate of $2.64 a year"
+  },
+  {
+   "id": "PN95",
+   "published": "2024-05-02",
+   "filed": "accepted 2024-05-02 07:53 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q3 FY2024 results (8-K, exhibits 99.1 and 99.2) (accession 0000076334-24-000017)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633424000017/ph-20240502.htm",
+   "supports": "the Q3 FY24 print, the revised FY2024 ranges and the dividend of $1.63 a quarter"
+  },
+  {
+   "id": "PN10",
+   "published": "2007-08-29",
+   "filed": "accepted 2007-08-29 14:19 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2007 Form 10-K, exhibit 13 (accession 0001193125-07-191627)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312507191627/d10k.htm",
+   "supports": "the FY2007 history vintage: fiscal 2003-2007; EPS after the 3-for-2 split for fiscal 2005-2007; rule T's fiscal 2006 and 2007 changes"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-10-11",
+   "title": "Yahoo Finance daily prices, Parker-Hannifin Corporation common stock (NYSE: PH) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PH/history",
+   "supports": "close $637.15 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2014-10-13 (days before 2007-10-02 adjusted for the 3-for-2 split)"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2086 after 2024 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

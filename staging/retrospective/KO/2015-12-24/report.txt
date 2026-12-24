@@ -1,0 +1,159 @@
+
+════════════════════════════════════════════════════════════════════════
+  KO  ·  The Coca-Cola Company  ·  $43.54  ·  RETROSPECTIVE as of 2015-12-24
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.78  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2015-12-24; latest print Q3 2015 (Oct 21)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenue, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2015E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Eurasia and Africa            $  2.81  $ 2.81  $ 3.28    +0.00    +0.47
+    -1.2% revenue in FY14
+  Europe                        $  4.99  $ 4.99  $ 5.81    +0.00    +0.82
+    +4.3% revenue in FY14
+  Latin America                 $  4.73  $ 4.73  $ 5.52    +0.00    +0.79
+    -3.2% revenue in FY14
+  North America                 $ 22.11  $22.11  $25.76    +0.00    +3.65
+    -0.5% revenue in FY14
+  Asia Pacific                  $  5.41  $ 5.41  $ 6.31    +0.00    +0.90
+    -2.1% revenue in FY14
+  Bottling Investments          $  7.18  $ 7.18  $ 8.37    +0.00    +1.19
+    -8.2% revenue in FY14
+  Corporate                     $  0.14  $ 0.14  $ 0.16    +0.00    +0.02
+    -11.7% revenue in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 47.37  $47.37  $55.21    +0.00    +7.84
+  FY2015E = FY14 $45.998B × (1 + 3.0%: the Q3 2015 net revenue growth excluding currency (no revenue guide), YoY, applied to the year (no FY15 revenue guide)); split pro rata to FY14 revenues from third parties by operating segment (FY2014 10-K)
+  Q3 2015 (Oct 21): net revenue $11.427B -4.6% YoY (+3% excluding currency); unit case volume +3%;
+  gross margin 59.95% (-139.4bp); operating margin 20.82% (-181.8bp); EPS $0.33 vs $0.48 (-31.2%)
+  Revenue: net operating revenues $11,427M vs $11,976M a year earlier; +3% excluding currency ('% Change — Currency Neutral After Considering Items (Non-GAAP): net operating revenues 3'); unit case volume +3% ('Global volume grew 3%'); operating income as reported $2,379M vs $2,711M (after items impacting comparability, a hedge mark-to-market among them, $2,705M vs $2,840M); diluted EPS as reported $0.33 vs $0.48 (after those items $0.51 vs $0.53); diluted shares 4,399M
+  FY15: no guide on the model's measures; the latest outlook (Q3 2015 release, 2015-10-21, display only): 'We expect full-year 2015 comparable currency neutral EPS growth of 5%, in line with the range we laid out at the beginning of the year.' — comparable EPS also leaves out a hedge mark-to-market and the currency; BASE takes Q3 2015 net revenue growth excluding currency; deals (2015-08-06, text only): the German bottler into a Western European one, agreed: 'providing for the combination of the bottling operations of CCE, CCIP and Coca-Cola Erfrischungsgetränke Aktiengesellschaft, a wholly-owned subsidiary of the Company, into a new Western European bottler, CCEP' (8-K of 2015-08-06)
+
+  FY2015E EPS check:  $47.370B × 20.3% pre-tax × (1−23.6%) ÷ 4.399B  =  $1.67  (FY2015E: no GAAP EPS guide, FY14's GAAP $1.60 stands (the company's $2.04 after items impacting comparability also leaves out a hedge mark-to-market, a timing item))
+  FY2017E BEAR check: $47.370B × 20.3% ÷ 4.328B  =  $1.70  (scenario $0.86)
+  FY2017E BULL check: $55.210B × 20.7% ÷ 4.328B  =  $2.01  (scenario $1.74)
+  Every 1pp of pre-tax margin ≈ $0.082 EPS ≈ $1.55/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Unit case volume growth                +0.0%     ≥2.0%     ≥4.0%     ≥9.0%     +3.0%  ◦ BASE  ██░░
+  Gross margin change                 -440.0bp  ≥-190.0bp   ≥70.0bp  ≥430.0bp  -139.4bp  ◦ BASE  ██░░
+  Net revenue growth                     -8.0%    ≥-2.0%     ≥4.0%    ≥12.0%     -4.6%  ⚠ BEAR  █░░░
+  SG&A growth less revenue growth       +7.0pp    ≤5.0pp    ≤2.0pp   ≤-3.0pp    -2.1pp  ▲ BULL  ███░
+  Operating margin change             -1330.0bp  ≥-670.0bp  ≥-10.0bp  ≥920.0bp  -181.8bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.65 / 4.00  (back-solved from $43.54 + 15% hurdle)
+  SCA adjustment:    -0.03  ·  EPP-distance adj -0.10  →  Adj composite 1.87  →  Gap -1.78  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 unit case volume +2%, net operating revenues $45.998B (-1.8%) (FY2014 10-K); Q3 unit case volume +3% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 27.2x FY15E vs a 18.8x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q3 2015 net revenue growth excluding currency (no revenue guide) +3% vs a 4.3% 9-yr median  (-0.13 × 20%  =  -0.026)
+    +  Cash, short-term investments and marketable securities $22.774B, loans, notes and long-term debt $46.186B (Q3 2015), FY14 free cash flow $8.209B (operating cash flow $10,615M less purchases of property, plant and equipment $2,406M (FY2014 10-K)), dividend $1.32 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Unit case volume growth                +3.0%     +0.0%   -3.0%  Consumers cut back or switch
+  Gross margin change                 -139.4bp  -440.0bp  -300.6bp  Input costs, bottler consolidation
+  Net revenue growth                     -4.6%     -8.0%   -3.4%  A stronger dollar, weaker pricing
+  SG&A growth less revenue growth       -2.1pp    +7.0pp  +9.1pp  Marketing outruns revenue
+  Operating margin change             -181.8bp  -1330.0bp  -1148.2bp  Costs outrun concentrate pricing
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$17.64  (model)  /  $11.09 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: unit case volume went from +2% (Q2 2015) to +3% YoY (Q3 2015), net revenue -4.6%;
+  the bear case needs volume stalling while SG&A (-2.1pp against revenue now) outruns
+  sales, with the operating margin (-181.8bp now) giving way. A beverage company's trouble shows up in unit cases
+  before earnings; the bear needs consumers to turn away or bottlers to cut.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.60  (FY2015E: no GAAP EPS guide, FY14's GAAP $1.60 stands (the company's $2.04 after items impacting comparability also leaves out a hedge mark-to-market, a timing item))
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2005 18.6x, 2006 16.9x, 2007 17.0x, 2008 13.0x, 2009 12.4x, 2010 9.9x, 2011 16.6x, 2012 17.0x, 2013 19.4x, 2014 23.2x, 2015 23.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $27.20/share
+  Current $43.54 vs Updated EPP $27.20:  +60%  ⚠ far above floor — large drawdown room
+  Bear $11.09 vs Updated EPP $27.20:  -59%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Unit case volume growth                        2.0       -1.0   BASE floor (vs +3 now)
+  Gross margin change                         -190.0      -50.6   BASE floor (vs -139 now)
+  Net revenue growth                            -2.0       +2.6   BASE floor (vs -5 now)
+  SG&A growth less revenue growth                5.0       +7.1   BASE floor (vs -2 now)
+  Operating margin change                     -670.0     -488.2   BASE floor (vs -182 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.60 × (1+1.8%)² = $1.66
+  At 18x P/E (conservative):  $29.85/share
+  + Cumul. dividends (2yr):  +$2.72/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $29.85  (▼13.69 from $43.54)
+  Conservative total return:  -25% over 2yr  = -13%/yr
+
+  1.8% EPS growth is what is left once the premium multiple (27.2x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2017E EPS of $2.27,
+  i.e. 19.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $36.56  –  $43.91  (at 95th pct of range)
+  Annual dividend:      $1.32/share  (yield 3.0%)
+  Realized vol:         14% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.64
+  1-sigma range (1yr):  $37.31  –  $49.77  ($43.54 ± 14%)
+  2-sigma range (1yr):  $31.09  –  $55.99
+  ────────────────────────────────────────────────────────────
+  Bear $11.09 requires:  ~5.2σ price move  (unusual — requires fundamental break)
+  A concentrate and bottling business sold in more than 200 countries: the stock is +15% off its August
+  low (52 weeks) while unit case volume went from +2% (Q2 2015) to +3% YoY (Q3 2015), net revenue -4.6%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.86   12.9x  $  11.09    17.6%      1.6%   +16.0pp  EPS -26.9%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
+  BASE        1.72   18.8x  $  32.34    61.5%      5.5%   +55.9pp  EPS +3.8%/yr (Q3 net revenue YoY ex currency + margin + buyback); P/E at its 10-yr median
+  BULL        1.74   21.3x  $  37.06    17.6%     19.4%    -1.8pp  EPS +4.4%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.57   25.6x  $  65.79     3.3%     73.5%   -70.2pp  EPS +26.7%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $30.54  /  Market EV: $57.50  /  Current: $43.54
+  Conservative EV (2yr, ④): $29.85 + $2.72 divs = $32.57 total value
+  Downside (→ Bear $11.09): 74.5%   Upside (→ Bull $37.06): -14.9%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $43.54 the market needs $57.58 in two years —
+  above the BULL case. That is a market composite of 3.65 against a model
+  read of 1.87: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +60%    -1.78  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    28.66x     +60%    -1.51  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +60%    -1.90  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +60%    -1.71  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +60%    -2.12  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +60%    -1.48  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +36%    -1.68  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +60%    -1.57  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 and full-year print (February) — net revenue against the Q3 2015 net revenue growth excluding currency (no revenue guide): +3% YoY
+  (2) Gross margin — -139.4bp in Q3 2015: input costs and consolidated bottlers against pricing
+  (3) The FY15 outlook (Q3 2015 release) — comparable currency neutral EPS growth, a measure the model does not use (display only)
+  (4) Price, mix, currency and bottlers bought or sold — unit case volume +3% in Q3 2015 against net revenue -4.6%: acquisitions, divestitures and structural changes +0 points
+  (5) Capital structure at 27x — dividend $0.33 a quarter; repurchases: 'We expect full-year 2015 net share repurchases of $2.0 to $2.5 billion.' (Q3 2015 release)
+  ✕ AVOID  |  EPP floor $27.20  |  ADD below ~$27.49  |  TRIM above $37.06
+════════════════════════════════════════════════════════════════════════
+

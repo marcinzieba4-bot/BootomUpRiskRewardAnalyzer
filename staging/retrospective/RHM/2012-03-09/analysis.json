@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "RHM",
+ "company": "Rheinmetall Aktiengesellschaft",
+ "as_of": "2012-03-09",
+ "price_date": "2012-03-09",
+ "price": 45.5,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); defence and automotive signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Defence’s business areas are not directly dependent on the state of the economy.' For Automotive, 'Kolbenschmidt Pierburg Group can therefore benefit from the recovery in the automotive industry through increasing sales and profits.' (Annual Report 2010); DURABLE: the report does not call Rheinmetall's own business cyclical (CYCLICAL needs the company's own word for it), so the kind is the label only; no disruption theme in the registry is live for a defence and automotive company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Defence’s business areas are not directly dependent on the state of the economy.' For Automotive, 'Kolbenschmidt Pierburg Group can therefore benefit from the recovery in the automotive industry through increasing sales and profits.' (Annual Report 2010); DURABLE: the report does not call Rheinmetall's own business cyclical (CYCLICAL needs the company's own word for it), so the kind is the label only; no disruption theme in the registry is live for a defence and automotive company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.23x; +34% to EPP floor; model-vs-market gap +1.09; conservative 2yr +36%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.23,
+  "ratio_b_fmt": "0.23x",
+  "epp": 33.84,
+  "epp_gap_pct": 34.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.5,
+  "sca": 0.345,
+  "adj_composite": 2.845,
+  "market_composite": 1.76,
+  "adj_gap": 1.09,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 35.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.11,
+    "pe": 9.1,
+    "price": 37,
+    "desc": "EPS -1.4%/yr (worst year FY03-FY10 ex-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.07,
+    "pe": 12.9,
+    "price": 65,
+    "desc": "EPS +9.4%/yr (FY11 sales outlook + margin + buyback); P/E at its 9.2-yr ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 5.47,
+    "pe": 14.9,
+    "price": 82,
+    "desc": "EPS +13.7%/yr (FY03-FY10 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.85,
+    "pe": 16.5,
+    "price": 130,
+    "desc": "EPS +36.2%/yr (best 2-yr run FY03-FY10 ex-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 34.5,
+   "adj_gap": 1.09,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": 34.5,
+   "adj_gap": 1.42,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.53,
+   "epp_gap_pct": 34.5,
+   "adj_gap": 0.64,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.17,
+   "epp_gap_pct": 34.5,
+   "adj_gap": 1.17,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.28,
+   "epp_gap_pct": 34.5,
+   "adj_gap": 1.01,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 34.5,
+   "adj_gap": 1.39,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.23,
+   "epp_gap_pct": -2.2,
+   "adj_gap": 1.29,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 34.5,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 35.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "RHM (retrospective, 2012-03-09) ◉ BUY — Ratio B 0.23x (18.7% downside to Bear €37 / +80.2% upside to Bull €82) | Adj composite 2.85 vs market 1.76: gap +1.09 [UNDERVALUED] | +34% above the EPP floor €34 (8x FY11E €4.23) | Conservative 2-yr case: +35.6% total (+17.8%/yr) | At 10.8x FY11E the 15% hurdle price €60 sits at or below the BASE case; Automotive EBIT +95.0%, Defence EBIT -19.2% in Q3 2011, forward revenues +10.3% (FY11 sales outlook); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "RM1",
+   "published": "2003-05-28",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2002",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/en_gf_rhag_2002.pdf",
+   "supports": "1998-2002 group sales and EBIT, 2001 and 2002 by sector (rule T); 2002's EPS and the gain on Heimann Systems"
+  },
+  {
+   "id": "RM2",
+   "published": "2004-05-12",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2003",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/rhag_gb2003_engl.pdf",
+   "supports": "2002 and 2003 by sector (rule T); 2003's one-off items; the ordinary share's highest and lowest price of 2003"
+  },
+  {
+   "id": "RM3",
+   "published": "2005-05-11",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2004",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/rhag_gb_2004_en.pdf",
+   "supports": "2003 and 2004 by sector (rule T); the number of shares of 2003 and 2004"
+  },
+  {
+   "id": "RM4",
+   "published": "2006-05-10",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2005",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2005-EQ-E-01.pdf",
+   "supports": "2004 and 2005 by sector (rule T); the one class of shares since June 2005"
+  },
+  {
+   "id": "RM5",
+   "published": "2007-03-22",
+   "release_time": "released 2007-03-21 (as the 3Q/2006 report says); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2006",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2006-EQ-E-00.pdf",
+   "supports": "the five-year table 2002-2006, the 2006 sectors, cash flow, taxes and proposed dividend"
+  },
+  {
+   "id": "RM9",
+   "published": "2008-03-20",
+   "release_time": "released 2008-03-19 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2007",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2007-EQ-E-01.pdf",
+   "supports": "the year 2007, group and sectors; the five-year table 2003-2007; the proposed dividend; the 2008 forecast"
+  },
+  {
+   "id": "RM14",
+   "published": "2009-03-26",
+   "release_time": "released 2009-03-25 (as the 3Q/2008 report says); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2008",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2008-EQ-E-01.pdf",
+   "supports": "the year 2008, group and sectors; the five-year table 2004-2008; the proposed dividend; the 2009 forecast"
+  },
+  {
+   "id": "RM20",
+   "published": "2010-03-24",
+   "release_time": "released 2010-03-23 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2009",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2009-EQ-E-01.pdf",
+   "supports": "the year 2009, group and sectors; the five-year table 2005-2009 with 2008 restated; the proposed dividend; the 2010 forecast"
+  },
+  {
+   "id": "RM24",
+   "published": "2011-03-24",
+   "release_time": "released 2011-03-23 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2010",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2010-EQ-E-00.pdf",
+   "supports": "the year 2010, group and sectors; the five-year table 2006-2010; the proposed dividend; the 2011 forecast"
+  },
+  {
+   "id": "RM23",
+   "published": "2010-11-16",
+   "release_time": "released 2010-11-15 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on 3Q/2010",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q3-2010-EQ-E-00.pdf",
+   "supports": "nine months of 2010 and 2009, group and sectors; the 2010 forecast"
+  },
+  {
+   "id": "RM25",
+   "published": "2011-05-09",
+   "release_time": "released 2011-05-06 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on Q1/2011",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q1-2011-EQ-E-00.pdf",
+   "supports": "three months of 2011 and 2010, group and sectors; the 2011 forecast"
+  },
+  {
+   "id": "RM27",
+   "published": "2011-08-01",
+   "release_time": "released 2011-07-29 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on H1/2011",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q2-2011-EQ-E-00.pdf",
+   "supports": "six months of 2011 and 2010, group and sectors; the raised 2011 forecast"
+  },
+  {
+   "id": "RM28",
+   "published": "2011-11-04",
+   "release_time": "released 2011-11-03 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on 3Q/2011",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q3-2011-EQ-E-00.pdf",
+   "supports": "nine months of 2011 and 2010, group and sectors; the 2011 forecast"
+  },
+  {
+   "id": "RM26",
+   "published": "2011-07-29",
+   "release_time": "released 2011-07-28 (its own date); sent at 20:33, after the close; it counts from the next Xetra trading day",
+   "title": "Rheinmetall ad hoc release of 2011-07-28: the two-pillar strategy analysed",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__rheinmetall_is_analysing_the_continuation_of_its_two_pillar_strategy/1047854",
+   "supports": "the possible initial public offering of Kolbenschmidt Pierburg AG"
+  },
+  {
+   "id": "W0",
+   "published": "2012-03-09",
+   "title": "Yahoo Finance daily prices, RHM.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/RHM.DE/history",
+   "supports": "close €45.50 as traded on AS_OF, 52-week range, realized vol, beta, the 9.2-yr ex-FY09 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

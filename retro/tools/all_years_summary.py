@@ -64,7 +64,7 @@ def load(folder):
         a = json.loads((d / "analysis.json").read_text())
         o = json.loads((d / "outcome.json").read_text()) if (d / "outcome.json").exists() else {"horizons": {}}
         src, m = (d / "model.py").read_text(), a["metrics"]
-        eps = re.search(r"floor \S+? \([\d.]+x [^)]*?([\d.]+)p?\)", a["summary"])
+        eps = re.search(r"floor (?:[A-Z]{3} )?\S+? \([\d.]+x [^)]*?([\d.]+)p?\)", a["summary"])
         hist = re.search(r"^EPS_NORM\s*=\s*(\{.*?\})", src, re.M | re.S)
         pctl = re.search(r"^PE_NOW_PCTL\s*=\s*([\d.]+)", src, re.M)
         hist = ast.literal_eval(hist[1]) if hist else {}

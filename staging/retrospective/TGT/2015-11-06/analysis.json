@@ -1,0 +1,268 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TGT",
+ "company": "Target Corporation",
+ "as_of": "2015-11-06",
+ "price_date": "2015-11-06",
+ "price": 77.22,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); discount-retail signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Target: 'We offer our customers, referred to as \"guests,\" everyday essentials and fashionable, differentiated merchandise at discounted prices.'; 'The retail business is highly competitive.'; 'Our earnings are highly susceptible to the state of macroeconomic conditions and consumer confidence in the United States.' (the FY2014 10-K's own words): a discount-store chain in the United States that announced its exit from Canada in January 2015, whose demand follows consumer spending by its own account; ECOMMERCE is live (from 2015-01-01) and its risk factor on online retailing puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Target",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Target's own FY2014 10-K says 'The continuing migration and evolution of retailing to online and mobile channels has increased our challenges in differentiating ourselves from other retailers.' At the same time it sells online itself: 'Digital channel sales growth of more than 30 percent contributed 0.7 percentage points to 2014 comparable sales growth'. The stock trades at 16.5x FY15E — near its own median. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing online substitution of Target's store sales specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Target: 'We offer our customers, referred to as \"guests,\" everyday essentials and fashionable, differentiated merchandise at discounted prices.'; 'The retail business is highly competitive.'; 'Our earnings are highly susceptible to the state of macroeconomic conditions and consumer confidence in the United States.' (the FY2014 10-K's own words): a discount-store chain in the United States that announced its exit from Canada in January 2015, whose demand follows consumer spending by its own account; ECOMMERCE is live (from 2015-01-01) and its risk factor on online retailing puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for Target. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.91x; +38% to EPP floor; model-vs-market gap -1.01; conservative 2yr -1%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.91,
+  "ratio_b_fmt": "2.91x",
+  "epp": 56.1,
+  "epp_gap_pct": 37.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.35,
+  "sca": 0.039,
+  "adj_composite": 2.389,
+  "market_composite": 3.4,
+  "adj_gap": -1.01,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -1.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.45,
+    "pe": 11.6,
+    "price": 40,
+    "desc": "EPS -14.1%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.3,
+    "pe": 14.6,
+    "price": 77,
+    "desc": "EPS +6.5%/yr (Q2 revenues + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.3,
+    "pe": 17.0,
+    "price": 90,
+    "desc": "EPS +6.5%/yr (FY05-FY14 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.32,
+    "pe": 18.5,
+    "price": 117,
+    "desc": "EPS +16.3%/yr (best 2-yr run FY05-FY14); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.91,
+   "epp_gap_pct": 37.6,
+   "adj_gap": -1.01,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.55,
+   "epp_gap_pct": 37.6,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -1.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 37.6,
+   "adj_gap": -1.38,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.3,
+   "epp_gap_pct": 37.6,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.91,
+   "epp_gap_pct": 37.6,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.91,
+   "epp_gap_pct": 37.6,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.91,
+   "epp_gap_pct": 10.1,
+   "adj_gap": -1.01,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.91,
+   "epp_gap_pct": 37.6,
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "TGT (retrospective, 2015-11-06) ✕ AVOID — Ratio B 2.91x (48.2% downside to Bear $40 / +16.6% upside to Bull $90) | Adj composite 2.39 vs market 3.40: gap -1.01 [OVERVALUED] | +38% above the EPP floor $56 (12x FY15E $4.67) | Conservative 2-yr case: -1.4% total (-0.7%/yr) | At 16.5x FY15E the 15% hurdle price $102 sits above the BULL case; comparable-store sales +2.4% in Q2 FY15, forward revenue +2.8% (no FY15 sales guide in numbers, Q2 FY15 total revenues); e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "TG77",
+   "published": "2015-03-13",
+   "filed": "accepted 2015-03-13 15:24 ET, during the session",
+   "title": "Target Corporation FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741915000012/0000027419-15-000012.txt",
+   "supports": "history vintage FY2014 (2009-2014, continuing operations); the dividend; the 'why'; its words on online retailing"
+  },
+  {
+   "id": "TG76",
+   "published": "2014-03-14",
+   "filed": "accepted 2014-03-14 12:54 ET, during the session",
+   "title": "Target Corporation FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741914000014/0000027419-14-000014.txt",
+   "supports": "history vintage FY2013 (2008-2013); the dividend; the 'why'; its words on online retailing"
+  },
+  {
+   "id": "TG43",
+   "published": "2013-03-20",
+   "filed": "accepted 2013-03-20 10:25 ET, during the session",
+   "title": "Target Corporation FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000104746913003100/0001047469-13-003100.txt",
+   "supports": "history vintage FY2012 (2007-2012); the dividend; the 'why'"
+  },
+  {
+   "id": "TG42",
+   "published": "2012-03-15",
+   "filed": "accepted 2012-03-15 12:49 ET, during the session",
+   "title": "Target Corporation FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000104746912002714/0001047469-12-002714.txt",
+   "supports": "history vintage FY2011 (2006-2011); the dividend; the 'why'"
+  },
+  {
+   "id": "TG41",
+   "published": "2011-03-11",
+   "filed": "accepted 2011-03-11 13:51 ET, during the session",
+   "title": "Target Corporation FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000104746911002032/0001047469-11-002032.txt",
+   "supports": "history vintage FY2010 (2005-2010); the fiscal 2011 outlook in words; the dividend; the 'why'"
+  },
+  {
+   "id": "TG11",
+   "published": "2008-03-14",
+   "filed": "accepted 2008-03-13 16:24 ET, after the close: counts from 2008-03-14",
+   "title": "Target Corporation FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000104746908002681/0001047469-08-002681.txt",
+   "supports": "history vintage FY2007 (2002-2007); the fiscal 2008 sales growth outlook; the dividend; the 'why'"
+  },
+  {
+   "id": "TG84",
+   "published": "2015-02-25",
+   "filed": "accepted 2015-02-25 08:03 ET, before the open",
+   "title": "Target Corporation Q4 FY14 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741915000008/0000027419-15-000008.txt",
+   "supports": "Q4 FY14: sales, cost of sales, earnings before interest and taxes, comparable sales, inventory, diluted EPS, the full year"
+  },
+  {
+   "id": "TG85",
+   "published": "2015-05-20",
+   "filed": "accepted 2015-05-20 08:02 ET, before the open",
+   "title": "Target Corporation Q1 FY15 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741915000015/0000027419-15-000015.txt",
+   "supports": "Q1 FY15: sales, cost of sales, earnings before interest and taxes, comparable sales, inventory, diluted EPS, the EPS guide"
+  },
+  {
+   "id": "TG86",
+   "published": "2015-08-19",
+   "filed": "accepted 2015-08-19 08:02 ET, before the open",
+   "title": "Target Corporation Q2 FY15 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741915000025/0000027419-15-000025.txt",
+   "supports": "Q2 FY15: sales, cost of sales, earnings before interest and taxes, comparable sales, inventory, diluted EPS, the EPS guide"
+  },
+  {
+   "id": "TG103",
+   "published": "2015-03-10",
+   "filed": "accepted 2015-03-10 11:06 ET, during the session",
+   "title": "Target Corporation 8-K of March 10, 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000110465915018413/0001104659-15-018413.txt",
+   "supports": "severance costs of about $100 million in the first quarter of fiscal 2015"
+  },
+  {
+   "id": "TG98",
+   "published": "2015-06-15",
+   "filed": "accepted 2015-06-15 08:00 ET, before the open",
+   "title": "Target Corporation 8-K of June 15, 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000110465915045263/0001104659-15-045263.txt",
+   "supports": "the agreement to sell the pharmacy and clinic businesses to CVS"
+  },
+  {
+   "id": "TG100",
+   "published": "2015-08-25",
+   "filed": "accepted 2015-08-25 15:41 ET, during the session",
+   "title": "Target Corporation Q2 FY15 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741915000029/0000027419-15-000029.txt",
+   "supports": "the dividend of $0.56 a quarter"
+  },
+  {
+   "id": "TG0",
+   "published": "2015-11-06",
+   "title": "Yahoo Finance daily prices, TGT and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TGT/history",
+   "supports": "close $77.22 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

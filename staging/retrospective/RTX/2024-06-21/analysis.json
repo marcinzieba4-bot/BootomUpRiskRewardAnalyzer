@@ -1,0 +1,342 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "RTX",
+ "company": "RTX Corporation",
+ "as_of": "2024-06-21",
+ "price_date": "2024-06-21",
+ "price": 105.61,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); aerospace and defense signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'RTX Corporation is an aerospace and defense company that provides advanced systems and services for commercial, military, and government customers worldwide.' 'the performance of those businesses is directly tied to economic conditions in the commercial aerospace industry, which is cyclical in nature' (the FY2023 10-K's own word, so CYCLICAL; the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for aerospace or defense on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; the FY2023 10-K names the cloud only as a place of cyber attacks, 'attacks on the IT infrastructure of our customers, suppliers, subcontractors and other third parties with whom we do business routinely, both on premises and in the cloud'; ECOMMERCE to physical retail, malls, grocery and the distribution of consumer goods; the FY2023 10-K does not mention e-commerce; STREAMING to television networks and pay-TV; the FY2023 10-K does not mention streaming; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the company holds no oil, gas or coal reserves, and of climate rules the FY2023 10-K says 'Changes in environmental and climate-related laws or regulations, including regulations on greenhouse gas emissions, carbon pricing, energy taxes, product efficiency standards, and mandatory disclosure obligations could lead to new or additional investment in product designs and facility upgrades and could increase our operational and environmental compliance expenditures, including increased energy and raw materials costs and costs associated with manufacturing changes'; EV to combustion powertrains, auto parts and fuel retail; the company makes no road vehicles or parts for them, and the FY2023 10-K names electric power for aircraft only, 'The Hybrid Electric Flight Demonstrator program, targeting a 30% fuel efficiency improvement and CO2 emissions reduction compared to existing advanced regional turboprops'; CRYPTO to payments networks, banks, exchanges and remittance; the FY2023 10-K does not mention cryptocurrencies or blockchain; GENAI to software seats, IT services, professional information, search and education content; the FY2023 10-K names the technology as a tool of the company, 'we are investing in the integration of artificial intelligence technologies into our processes and business operations', and no product or service of the company as one that it replaces; GLP1 to snacks, beverages and sleep-apnea, diabetes and heart devices; the FY2023 10-K does not mention obesity drugs), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'RTX Corporation is an aerospace and defense company that provides advanced systems and services for commercial, military, and government customers worldwide.' 'the performance of those businesses is directly tied to economic conditions in the commercial aerospace industry, which is cyclical in nature' (the FY2023 10-K's own word, so CYCLICAL; the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for aerospace or defense on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; the FY2023 10-K names the cloud only as a place of cyber attacks, 'attacks on the IT infrastructure of our customers, suppliers, subcontractors and other third parties with whom we do business routinely, both on premises and in the cloud'; ECOMMERCE to physical retail, malls, grocery and the distribution of consumer goods; the FY2023 10-K does not mention e-commerce; STREAMING to television networks and pay-TV; the FY2023 10-K does not mention streaming; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the company holds no oil, gas or coal reserves, and of climate rules the FY2023 10-K says 'Changes in environmental and climate-related laws or regulations, including regulations on greenhouse gas emissions, carbon pricing, energy taxes, product efficiency standards, and mandatory disclosure obligations could lead to new or additional investment in product designs and facility upgrades and could increase our operational and environmental compliance expenditures, including increased energy and raw materials costs and costs associated with manufacturing changes'; EV to combustion powertrains, auto parts and fuel retail; the company makes no road vehicles or parts for them, and the FY2023 10-K names electric power for aircraft only, 'The Hybrid Electric Flight Demonstrator program, targeting a 30% fuel efficiency improvement and CO2 emissions reduction compared to existing advanced regional turboprops'; CRYPTO to payments networks, banks, exchanges and remittance; the FY2023 10-K does not mention cryptocurrencies or blockchain; GENAI to software seats, IT services, professional information, search and education content; the FY2023 10-K names the technology as a tool of the company, 'we are investing in the integration of artificial intelligence technologies into our processes and business operations', and no product or service of the company as one that it replaces; GLP1 to snacks, beverages and sleep-apnea, diabetes and heart devices; the FY2023 10-K does not mention obesity drugs), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; +216% to EPP floor; model-vs-market gap -0.80; conservative 2yr -52%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 33.45,
+  "epp_gap_pct": 215.7,
+  "epp_adj": -0.3,
+  "proxy_composite": 2.7,
+  "sca": 0.1,
+  "adj_composite": 2.5,
+  "market_composite": 3.3,
+  "adj_gap": -0.8,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -51.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.9,
+    "pe": 15.2,
+    "price": 14,
+    "desc": "EPS -36.5%/yr (worst year FY14-FY23 ex-FY18 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.65,
+    "pe": 18.0,
+    "price": 48,
+    "desc": "EPS +9.0%/yr (FY24 guide + margin + buyback); P/E at its 10-yr ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 2.65,
+    "pe": 29.3,
+    "price": 78,
+    "desc": "EPS +9.0%/yr (FY14-FY23 ex-FY18 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.52,
+    "pe": 40.4,
+    "price": 223,
+    "desc": "EPS +57.3%/yr (best 2-yr run FY14-FY23 ex-FY18 ex-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 215.7,
+   "adj_gap": -0.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -51.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 65.19,
+   "epp_gap_pct": 215.7,
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -51.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 215.7,
+   "adj_gap": -1.43,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -51.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 215.7,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -51.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 215.7,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -51.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 215.7,
+   "adj_gap": -0.5,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -51.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 163.1,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -51.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 215.7,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -51.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "RTX (retrospective, 2024-06-21) ✕ AVOID — Ratio B infx (86.7% downside to Bear $14 / +-26.1% upside to Bull $78) | Adj composite 2.50 vs market 3.30: gap -0.80 [OVERVALUED] | +216% against the EPP floor $33 (15x FY24E $2.23) | Conservative 2-yr case: -51.9% total (-25.9%/yr) | At 47.4x FY24E the 15% hurdle price $140 sits above the BULL case; Pratt & Whitney revenues +23.4% in Q1 2024, forward revenues +13.2-14.6% (FY24 revenue guide); no theme in the registry is live for aerospace or defense on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "UT130",
+   "published": "2024-02-06",
+   "filed": "accepted 2024-02-05 16:17 ET, after the close: counted from the next trading day",
+   "title": "RTX Corporation, FY2023 Form 10-K (accession 0000101829-24-000008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182924000008/rtx-20231231.htm",
+   "supports": "the FY2023 history vintage; the business and risk-factor sentences"
+  },
+  {
+   "id": "UT106",
+   "published": "2021-02-09",
+   "filed": "accepted 2021-02-08 17:07 ET, after the close: counted from the next trading day",
+   "title": "Raytheon Technologies Corporation, FY2020 Form 10-K (accession 0000101829-21-000008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182921000008/rtx-20201231.htm",
+   "supports": "the FY2020 history vintage; the business and risk-factor sentences"
+  },
+  {
+   "id": "UT113",
+   "published": "2022-02-14",
+   "filed": "accepted 2022-02-11 16:18 ET, after the close: counted from the next trading day",
+   "title": "Raytheon Technologies Corporation, FY2021 Form 10-K (accession 0000101829-22-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182922000005/rtx-20211231.htm",
+   "supports": "the FY2021 history vintage; the business and risk-factor sentences"
+  },
+  {
+   "id": "UT104",
+   "published": "2020-10-28",
+   "filed": "accepted 2020-10-27 16:49 ET, after the close: counted from the next trading day",
+   "title": "Raytheon Technologies Corporation, 2019 annual report recast without Carrier and Otis (8-K exhibit 99.2) (accession 0000101829-20-000072)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182920000072/utx-20201027.htm",
+   "supports": "2019 from continuing operations; the one-off effects of 2017-2019 on that basis"
+  },
+  {
+   "id": "UT120",
+   "published": "2023-02-07",
+   "filed": "accepted 2023-02-06 17:32 ET, after the close: counted from the next trading day",
+   "title": "Raytheon Technologies Corporation, FY2022 Form 10-K (accession 0000101829-23-000009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182923000009/rtx-20221231.htm",
+   "supports": "the FY2022 history vintage; the business and risk-factor sentences"
+  },
+  {
+   "id": "UT129",
+   "published": "2024-01-23",
+   "filed": "accepted 2024-01-23 06:58 ET, before the open",
+   "title": "RTX Corporation, Q4 and full-year 2023 results (8-K exhibit 99) (accession 0000101829-24-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182924000005/rtx-20240123.htm",
+   "supports": "the Q4 2023 print, the 2023 figures and the 2024 guide"
+  },
+  {
+   "id": "UT131",
+   "published": "2024-04-23",
+   "filed": "accepted 2024-04-23 06:59 ET, before the open",
+   "title": "RTX Corporation, Q1 2024 results (8-K exhibit 99) (accession 0000101829-24-000011)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182924000011/rtx-20240423.htm",
+   "supports": "the Q1 2024 print and the 2024 guide"
+  },
+  {
+   "id": "UT98",
+   "published": "2020-04-03",
+   "filed": "accepted 2020-04-03 09:10 ET, before the open",
+   "title": "Raytheon Technologies Corporation, completion of the Raytheon merger (8-K, item 7.01) (accession 0001140361-20-007906)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000114036120007906/nc10010681x1_8k.htm",
+   "supports": "the new name and symbol; the outlooks of two segments withdrawn"
+  },
+  {
+   "id": "UT97",
+   "published": "2020-03-13",
+   "filed": "accepted 2020-03-13 08:01 ET, before the open",
+   "title": "United Technologies Corporation, board approval of the separations (8-K exhibit 99.1) (accession 0001140361-20-005675)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000114036120005675/nc10009877x1_8k.htm",
+   "supports": "the distributions of Carrier and Otis: ratios, record date and effective time"
+  },
+  {
+   "id": "UT124",
+   "published": "2023-07-17",
+   "filed": "accepted 2023-07-17 08:35 ET, before the open",
+   "title": "RTX Corporation, change of name (8-K, item 5.03) (accession 0001193125-23-187728)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000119312523187728/d708798d8k.htm",
+   "supports": "the name RTX Corporation from July 17, 2023"
+  },
+  {
+   "id": "UT96",
+   "published": "2020-02-06",
+   "filed": "accepted 2020-02-06 06:55 ET, before the open",
+   "title": "United Technologies Corporation, FY2019 Form 10-K (annual report, exhibit 13) (accession 0000101829-20-000013)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182920000013/utx-20191231_d2.htm",
+   "supports": "the FY2019 history vintage: 2015-2019"
+  },
+  {
+   "id": "UT90",
+   "published": "2019-02-07",
+   "filed": "accepted 2019-02-07 06:40 ET, before the open",
+   "title": "United Technologies Corporation, FY2018 Form 10-K (annual report, exhibit 13) (accession 0000101829-19-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182919000007/a2018-12x31form10xk.htm",
+   "supports": "the FY2018 history vintage: 2014-2018"
+  },
+  {
+   "id": "UT82",
+   "published": "2018-02-09",
+   "filed": "accepted 2018-02-08 19:27 ET, after the close: counted from the next trading day",
+   "title": "United Technologies Corporation, FY2017 Form 10-K (annual report, exhibit 13) (accession 0000101829-18-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182918000005/a2017-12x31form10xk.htm",
+   "supports": "the FY2017 history vintage: 2013-2017"
+  },
+  {
+   "id": "UT75",
+   "published": "2017-02-09",
+   "filed": "accepted 2017-02-09 06:31 ET, before the open",
+   "title": "United Technologies Corporation, FY2016 Form 10-K (annual report, exhibit 13) (accession 0000101829-17-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182917000007/a2016-12x31form10xk.htm",
+   "supports": "the FY2016 history vintage: 2012-2016"
+  },
+  {
+   "id": "UT67",
+   "published": "2016-02-11",
+   "filed": "accepted 2016-02-11 06:43 ET, before the open",
+   "title": "United Technologies Corporation, FY2015 Form 10-K (annual report, exhibit 13) (accession 0000101829-16-000050)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182916000050/a2015-12x31form10xk.htm",
+   "supports": "the FY2015 history vintage: 2011-2015 without Sikorsky"
+  },
+  {
+   "id": "UT58",
+   "published": "2015-02-05",
+   "filed": "accepted 2015-02-05 06:57 ET, before the open",
+   "title": "United Technologies Corporation, FY2014 Form 10-K (annual report, exhibit 13) (accession 0000101829-15-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182915000005/a2014-12x31form10xk.htm",
+   "supports": "the FY2014 history vintage: 2010-2014"
+  },
+  {
+   "id": "UT95",
+   "published": "2020-01-28",
+   "filed": "accepted 2020-01-28 06:46 ET, before the open",
+   "title": "United Technologies Corporation, Q4 and full-year 2019 results (8-K exhibit 99) (accession 0000101829-20-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182920000005/utx-20200128.htm",
+   "supports": "the Q4 2019 print and the 2019 figures; no 2020 guide for the company"
+  },
+  {
+   "id": "UT89",
+   "published": "2019-01-23",
+   "filed": "accepted 2019-01-23 07:10 ET, before the open",
+   "title": "United Technologies Corporation, Q4 and full-year 2018 results (8-K exhibit 99) (accession 0000101829-19-000002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182919000002/a2018-12x318xker.htm",
+   "supports": "the Q4 2018 print, the 2018 figures and the 2019 guide"
+  },
+  {
+   "id": "UT81",
+   "published": "2018-01-24",
+   "filed": "accepted 2018-01-24 06:18 ET, before the open",
+   "title": "United Technologies Corporation, Q4 and full-year 2017 results (8-K exhibit 99) (accession 0000101829-18-000002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182918000002/a2017-12x318xker.htm",
+   "supports": "the Q4 2017 print, the 2017 figures and the 2018 guide"
+  },
+  {
+   "id": "UT74",
+   "published": "2017-01-25",
+   "filed": "accepted 2017-01-25 07:10 ET, before the open",
+   "title": "United Technologies Corporation, Q4 and full-year 2016 results (8-K exhibit 99) (accession 0000101829-17-000002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182917000002/a2016-12x318xken.htm",
+   "supports": "the Q4 2016 print, the 2016 figures and the 2017 guide"
+  },
+  {
+   "id": "UT66",
+   "published": "2016-01-27",
+   "filed": "accepted 2016-01-27 07:28 ET, before the open",
+   "title": "United Technologies Corporation, Q4 and full-year 2015 results (8-K exhibit 99) (accession 0000101829-16-000044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182916000044/a2015-12x318xker.htm",
+   "supports": "the Q4 2015 print, adjusted EPS for 2015 and 2014, and the 2016 guide"
+  },
+  {
+   "id": "UT96K",
+   "published": "2020-02-06",
+   "filed": "accepted 2020-02-06 06:55 ET, before the open",
+   "title": "United Technologies Corporation, FY2019 Form 10-K (accession 0000101829-20-000013)",
+   "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182920000013/utx-20191231_d2.htm",
+   "supports": "the business and risk-factor sentences"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-06-21",
+   "title": "Yahoo Finance daily prices, RTX Corporation common stock (NYSE: RTX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com",
+   "supports": "close $105.61 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY20 P/E distribution from 2014-06-23, on the share basis after the 2-for-1 splits of 1999 and 2005; the days before 2020-04-03 as traded, with Carrier and Otis"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

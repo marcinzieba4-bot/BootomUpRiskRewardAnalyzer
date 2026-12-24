@@ -1,0 +1,148 @@
+
+════════════════════════════════════════════════════════════════════════
+  RHM  ·  Rheinmetall Aktiengesellschaft  ·  €38.35  ·  RETROSPECTIVE as of 2012-07-13
+  Signal: ◉ BUY   Ratio B: -0.02x   Adj gap: +1.55  [UNDERVALUED]
+  Point-in-time: 14 sources, latest published 2012-07-13; latest print Q1 2012 (released 2012-04-27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenues, EUR bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Corporate sector             FY2012E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Automotive                €     2.5  €   2.5  €   2.6      +0.0      +0.1
+    +16.7% revenues in FY11
+  Defence                   €     2.4  €   2.4  €   2.4      +0.0      +0.0
+    +6.7% revenues in FY11
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €     4.9  €   4.9  €   5.0      +0.0      +0.1
+  FY2012E = FY11 €4.45B × (1 + 10.0%: FY12 sales outlook of around €4.9B); split pro rata to FY11 sales by sector (Annual Report 2011)
+  Q1 2012 (released 2012-04-27): sales €1.11B +8.0%; EBIT: Defence -89.5%, Automotive +15.0%; EBIT margin 4.06% (-344.0bp);
+  Defence order backlog -3.6% on the year;  pre-tax margin 2.98% (-315.9bp); EPS €0.70 vs €1.26
+  Sales by sector: Defence sales +6.8%, Automotive +8.9%
+  FY12 outlook (report on Q1/2012): 'Rheinmetall is expecting consolidated sales of around €4.9 billion for the current fiscal year, which represents growth of 8%.', used for BASE; 'Rheinmetall expects consolidated earnings before interest and taxes (EBIT) to remain unchanged year-on-year in fiscal 2012.' — text, no field. Rheinmetall said on May 7, 2012 that it plans to list KSPG AG, the parent of its Automotive division, in the first half of 2012, stays majority shareholder at first and intends to give up control in steps
+
+  FY2012E EPS check:  €4.9B × 6.6% pre-tax × (1−23.7%) ÷ 0.038B  =  €6.49  (FY2012E: no EPS outlook, FY11's €5.55 stands)
+  FY2014E BEAR check: €4.9B × 6.6% ÷ 0.039B  =  €6.39  (scenario €5.39)
+  FY2014E BULL check: €5.0B × 7.0% ÷ 0.039B  =  €6.92  (scenario €7.44)
+  Every 1pp of pre-tax margin ≈ €0.98 EPS ≈ €12/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Defence EBIT growth                -23.0%   ≥-4.0%   ≥14.0%   ≥26.0%    -89.5%  ⚠ BEAR  █░░░
+  Automotive EBIT growth             -51.0%  ≥-23.0%    ≥6.0%   ≥35.0%    +15.0%  ▲ BULL  ███░
+  Sales growth                       -40.0%  ≥-20.0%    ≥1.0%    ≥9.0%     +8.0%  ▲ BULL  ███░
+  EBIT margin change                -580.0bp  ≥-280.0bp  ≥20.0bp  ≥200.0bp  -344.0bp  ⚠ BEAR  █░░░
+  Defence order backlog growth       -55.0%  ≥-25.0%    ≥5.0%   ≥10.0%     -3.6%  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   1.00 / 4.00  (back-solved from €38 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 2.55  →  Gap +1.55  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 sales +11.7% (EBIT: Defence -4.7%, Automotive +86.4%), Automotive 52% of FY11 sales; Q1 EBIT margin 4.06% (-344.0bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 6.9x FY12E vs a 12.3x 9.5-yr ex-FY09 median (7th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: FY12 sales outlook +10% vs a 3.1% 8-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY11 year-end cash €535M, FY11 free cash flow €93M, dividend €1.80 a year, Rheinmetall bought 333,025 of its own shares in 2011 and held 1,350,842 at the end of the year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Defence EBIT growth                 -89.5%    -23.0%  +66.5%  Defence budgets cut, awards delayed
+  Automotive EBIT growth              +15.0%    -51.0%  -66.0%  Carmakers cut call orders and prices
+  Sales growth                         +8.0%    -40.0%  -48.0%  Vehicle output falls, deliveries slip
+  EBIT margin change                -344.0bp  -580.0bp  -236.0bp  Fixed costs on idle plants
+  Defence order backlog growth         -3.6%    -55.0%  -51.4%  Deliveries outrun new orders
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€54  (model)  /  €40 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: Automotive EBIT growth went from +100.0% (Q4 2011) to +15.0% (Q1 2012);
+  the bear case needs Defence EBIT (-89.5% now) to fall as well. Defence hedges the car cycle only
+  while its orders are billed on time and its budgets hold.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €5.55  (FY2012E: no EPS outlook, FY11's €5.55 stands)
+  Min viable P/E at panic:          8x  [median of calendar-year P/E lows: 2003 7.2x, 2004 8.9x, 2005 12.0x, 2006 14.0x, 2007 11.6x, 2008 4.1x, 2010 10.0x, 2011 5.5x, 2012 5.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €44/share
+  Current €38 vs Updated EPP €44:  -14%  ✓ BELOW panic floor — deep-value zone
+  Bear €40 vs Updated EPP €44:  -10%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Defence EBIT growth                         -4.0      +85.5   BASE floor (vs -90 now)
+  Automotive EBIT growth                     -23.0      -38.0   BASE floor (vs +15 now)
+  Sales growth                               -20.0      -28.0   BASE floor (vs +8 now)
+  EBIT margin change                        -280.0      +64.0   BASE floor (vs -344 now)
+  Defence order backlog growth               -25.0      -21.4   BASE floor (vs -4 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €5.55 × (1+7.2%)² = €6.38
+  At 12x P/E (conservative):  €77/share
+  + Cumul. dividends (2yr):  +€3.71/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €77  (▲38 from €38)
+  Conservative total return:  +109% over 2yr  = +55%/yr
+
+  At 6.9x the multiple is already near its 12x median, so the conservative
+  case is a growth question: breakeven at 12x needs FY2014E EPS of €2.89,
+  i.e. -27.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €30.00  –  €64.12  (at 24th pct of range)
+  Annual dividend:      €1.80/share  (yield 4.7%)
+  Realized vol (1yr):   53% annualized
+  Beta vs broad market: 1.48
+  1-sigma range (1yr):  €18  –  €59  (€38 ± 53%)
+  2-sigma range (1yr):  €-2  –  €79
+  ────────────────────────────────────────────────────────────
+  Bear €40 requires:  ~-0.1σ price move  (within normal vol range)
+  A defence and automotive group with a 1.5 beta: the stock is +26% off its November
+  low while Automotive EBIT growth went from +100.0% (Q4 2011) to +15.0% (Q1 2012).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.39   7.5x  €     40    17.6%     72.2%   -54.6pp  EPS -1.4%/yr (worst year FY03-FY11 ex-FY09, capped at 0%); P/E to its 10th pct
+  BASE        6.62  12.3x  €     81    61.5%     20.7%   +40.8pp  EPS +9.2%/yr (FY12 sales outlook + margin + buyback); P/E at its 9.5-yr ex-FY09 median
+  BULL        7.44  14.7x  €    109    17.6%      5.9%   +11.7pp  EPS +15.8%/yr (FY03-FY11 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.29  16.4x  €    169     3.3%      1.1%    +2.2pp  EPS +36.2%/yr (best 2-yr run FY03-FY11 ex-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €82  /  Market EV: €54  /  Current: €38
+  Conservative EV (2yr, ④): €77 + €3.71 divs = €80 total value
+  Downside (→ Bear €40): -4.3%   Upside (→ Bull €109): 184.2%   Ratio B -0.02x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from €38 the market needs €51 in two years —
+  at or below the BASE case. That is a market composite of 1.00 against a model
+  read of 2.55: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.02x     -14%    +1.55  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.22x     -14%    +1.55  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.06x     -14%    +1.18  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.05x     -14%    +1.42  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                         -0.01x     -14%    +1.33  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.02x     -14%    +1.85  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.02x     -37%    +1.55  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.02x     -14%    +1.55  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2012 print (August 10, 2012) — the next read on Automotive EBIT (+15.0% now) and the forecast
+  (2) EBIT margin — -344.0bp in Q1 2012: plant utilization in Automotive against the mix of Defence orders billed
+  (3) The FY12 outlook: 'Rheinmetall expects consolidated earnings before interest and taxes (EBIT) to remain unchanged year-on-year in fiscal 2012.' (report on Q1/2012)
+  (4) Pre-tax margin — 2.98% in Q1 2012 (-315.9bp): EBIT after interest
+  (5) Capital return at 7x — dividend €1.80 a year; Rheinmetall bought 333,025 of its own shares in 2011 and held 1,350,842 at the end of the year: management's own read of the multiple
+  ◉ BUY  |  EPP floor €44  |  ADD below ~€69  |  TRIM above €109
+════════════════════════════════════════════════════════════════════════
+

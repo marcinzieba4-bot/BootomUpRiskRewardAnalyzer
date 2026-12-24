@@ -1,0 +1,214 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "KHC",
+ "company": "The Kraft Heinz Company",
+ "as_of": "2019-12-20",
+ "price_date": "2019-12-20",
+ "price": 32.22,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged food signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY2018 10-K (KHC22): 'We manufacture and market food and beverage products, including condiments and sauces, cheese and dairy, meals, meats, refreshment beverages, coffee, and other grocery products' 'We operate in a highly competitive industry.' 'success depends on our ability to correctly predict, identify, and interpret changes in consumer preferences and demand' 'Retail consolidation and increasing retailer power could materially and adversely affect our product sales, financial condition, and operating results.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining'; CLOUD read on the filings (KHC22, 2019-06-10): out of scope: a food and beverage manufacturer, and the FY2018 10-K names cloud computing only in its notes on accounting standards; ECOMMERCE read on the filings (KHC22, 2019-06-10): on the watch list in the 10-K's own words; ENERGY_TRANSITION read on the filings (KHC22, 2019-06-10): out of scope: the company holds no reserves and no refinery, and the FY2018 10-K names climate change only among the forces that move raw material supply and prices; STREAMING read on the filings (KHC22, 2019-06-10): out of scope: a food and beverage manufacturer, and the FY2018 10-K contains no word 'streaming'",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the FY2018 10-K says 'technology-based systems, which give consumers the ability to shop through e-commerce websites and mobile commerce applications, are also significantly altering the retail landscape in many of our markets.' and 'If we are unable to adjust to developments in these changing landscapes, we may be disadvantaged in key channels and with certain consumers, which could materially and adversely affect our product sales, financial condition, and operating results.' The stock trades at 11.6x FY19E — near its own median. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing the shift away from physical grocery into Kraft Heinz specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY2018 10-K (KHC22): 'We manufacture and market food and beverage products, including condiments and sauces, cheese and dairy, meals, meats, refreshment beverages, coffee, and other grocery products' 'We operate in a highly competitive industry.' 'success depends on our ability to correctly predict, identify, and interpret changes in consumer preferences and demand' 'Retail consolidation and increasing retailer power could materially and adversely affect our product sales, financial condition, and operating results.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining'; CLOUD read on the filings (KHC22, 2019-06-10): out of scope: a food and beverage manufacturer, and the FY2018 10-K names cloud computing only in its notes on accounting standards; ECOMMERCE read on the filings (KHC22, 2019-06-10): on the watch list in the 10-K's own words; ENERGY_TRANSITION read on the filings (KHC22, 2019-06-10): out of scope: the company holds no reserves and no refinery, and the FY2018 10-K names climate change only among the forces that move raw material supply and prices; STREAMING read on the filings (KHC22, 2019-06-10): out of scope: a food and beverage manufacturer, and the FY2018 10-K contains no word 'streaming'. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.09x; -28% to EPP floor; model-vs-market gap +1.26; conservative 2yr +126%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.09,
+  "ratio_b_fmt": "0.09x",
+  "epp": 44.48,
+  "epp_gap_pct": -27.6,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.25,
+  "sca": 0.145,
+  "adj_composite": 2.595,
+  "market_composite": 1.34,
+  "adj_gap": 1.26,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 125.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.78,
+    "pe": 10.2,
+    "price": 28,
+    "desc": "Flat EPS (no EPS change in FY16 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.63,
+    "pe": 25.4,
+    "price": 67,
+    "desc": "EPS -2.8%/yr (Q3 net sales growth ex-currency + margin + buyback); P/E at its 4.0-yr ex-FY15 ex-FY17 ex-FY18 median"
+   },
+   "BULL": {
+    "eps": 2.63,
+    "pe": 30.5,
+    "price": 80,
+    "desc": "EPS -2.8%/yr (no FY16 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.63,
+    "pe": 31.8,
+    "price": 84,
+    "desc": "EPS -2.8%/yr (no 2-yr run in FY16: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -27.6,
+   "adj_gap": 1.26,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 125.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.0,
+   "epp_gap_pct": -27.6,
+   "adj_gap": 1.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 125.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.15,
+   "epp_gap_pct": -27.6,
+   "adj_gap": 0.41,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 125.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.06,
+   "epp_gap_pct": -27.6,
+   "adj_gap": 1.3,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 125.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -27.6,
+   "adj_gap": 1.23,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 125.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -27.6,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 125.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -39.0,
+   "adj_gap": 1.26,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 125.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -27.6,
+   "adj_gap": 1.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 125.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "KHC (retrospective, 2019-12-20) ◉ BUY — Ratio B 0.09x (13.1% downside to Bear $28 / +148.3% upside to Bull $80) | Adj composite 2.60 vs market 1.34: gap +1.26 [UNDERVALUED] | -28% above the EPP floor $44 (16x FY19E $2.78) | Conservative 2-yr case: +125.9% total (+63.0%/yr) | At 11.6x FY19E the 15% hurdle price $43 sits at or below the BASE case; volume/mix -2.1% and organic net sales -1.1% in Q3 2019, forward net sales -3.1% (Q3 2019 net sales growth less the stated currency effect); e-commerce is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "KHC22",
+   "published": "2019-06-10",
+   "filed": "2019-06-07 17:07 ET (after the close)",
+   "title": "The Kraft Heinz Company FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745919000049/form10-k2018.htm"
+  },
+  {
+   "id": "KHC19",
+   "published": "2019-02-22",
+   "filed": "2019-02-21 17:02 ET (after the close)",
+   "title": "Kraft Heinz Q4 and full-year 2018 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745919000010/ex991-erq42018.htm"
+  },
+  {
+   "id": "KHC23",
+   "published": "2019-08-08",
+   "filed": "2019-08-08 07:54 ET (before the open)",
+   "title": "Kraft Heinz first-half 2019 release, with the Q1 and the Q2 2019 quarters (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745919000065/ex991-erh12019.htm"
+  },
+  {
+   "id": "KHC24",
+   "published": "2019-10-31",
+   "filed": "2019-10-31 07:37 ET (before the open)",
+   "title": "Kraft Heinz Q3 2019 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745919000111/ex991-erq32019.htm"
+  },
+  {
+   "id": "KHC2",
+   "published": "2016-03-03",
+   "filed": "2016-03-03 12:53 ET (during the session)",
+   "title": "The Kraft Heinz Company FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745916000100/khc10k1316.htm"
+  },
+  {
+   "id": "KHC5",
+   "published": "2017-02-16",
+   "filed": "2017-02-15 16:12 ET (after the close)",
+   "title": "Kraft Heinz Q4 and full-year 2016 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1637459/000163745917000005/ex991-erq42016.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-12-20",
+   "title": "Yahoo Finance daily prices, Kraft Heinz common stock (Nasdaq: KHC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/KHC/history",
+   "supports": "close $32.22 as traded on AS_OF, the 52-week range, realized vol, beta, the 4.0-yr ex-FY15 ex-FY17 ex-FY18 P/E distribution (daily closes from 2016-01-04)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

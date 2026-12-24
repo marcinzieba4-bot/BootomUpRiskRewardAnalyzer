@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  COST  ·  Costco Wholesale Corporation  ·  $1,041.02  ·  RETROSPECTIVE as of 2026-12-18
+  Signal: ✕ AVOID   Ratio B: 2.97x   Adj gap: -0.99  [OVERVALUED]
+  Point-in-time: 30 sources, latest published 2026-12-18; latest print Q1 FY27 (public 2026-12-11)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2027E net sales, USD bn  →  FY2029E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                      FY2027E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  United States             $   242.9  $ 242.9  $ 293.9      +0.0     +51.0
+    +9.9% total revenue in FY26
+  Canada                    $    44.8  $  44.8  $  54.2      +0.0      +9.4
+    +9.9% total revenue in FY26
+  Other International       $    47.3  $  47.3  $  57.2      +0.0      +9.9
+    +11.8% total revenue in FY26
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   335.0  $ 335.0  $ 405.3      +0.0     +70.3
+  FY2027E = FY26 $297.25B × (1 + 12.7%: Q1 FY27 net sales growth applied to the year (no FY27 net sales guide in numbers)); split pro rata to FY26 total revenue by segment (net sales and membership fees)
+  Q1 FY27 (12 weeks; public 2026-12-11): net sales $74.36B +12.7%; comparable sales +11.0% total company;
+  membership fees $1412M +6.2%; gross margin 11.23% (-8.5bp); operating margin 3.93% (+19.4bp); EPS $5.66 vs $4.50
+  Comparable sales: U.S. +12.2%, Canada +5.9%, other international +9.9%, total company +11% (excluding the impacts from changes in gasoline prices and foreign exchange, total company +7.7%); 951 warehouses at the release, Mexico included; EPS as reported; digitally-enabled sales +19.6%; 'This year’s results include tax benefits of $56 million, $0.13 per diluted share, relating to stock-based compensation, and $153 million, $0.34 per diluted share, due to the deductibility of the $30 per share special dividend, to the extent received by our 401(k) plan participants.' 'Additionally, we had a benefit of $0.26 per diluted share from IEEPA tariff refunds received in the quarter, less partial investment of those refunds in increased member values.' 'Last year’s results included a tax benefit of $72 million, $0.16 per diluted share, also related to stock-based compensation.' (all left in)
+  FY27 guide: no FY27 EPS guide in numbers; no FY27 net sales or margin guide in numbers
+
+  FY2027E EPS check:  $335.0B × 4.12% pre-tax × (1−24.7%) ÷ 0.444B  =  $23.40  (FY2027E: no EPS guide in numbers, FY26's $20.76 stands)
+  FY2029E BEAR check: $335.0B × 4.12% ÷ 0.445B  =  $23.36  (scenario $20.76)
+  FY2029E BULL check: $405.3B × 4.52% ÷ 0.445B  =  $31.00  (scenario $27.27)
+  Every 1pp of pre-tax margin ≈ $5.68 EPS ≈ $198/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable sales, total company     +1.0%    ≥4.0%    ≥8.0%   ≥11.0%    +11.0%  ★ XBULL  ████
+  Gross margin change               -30.0bp  ≥-10.0bp   ≥0.0bp  ≥20.0bp    -8.5bp  ◦ BASE  ██░░
+  Net sales growth                    +4.0%    ≥8.0%   ≥11.0%   ≥17.0%    +12.7%  ▲ BULL  ███░
+  Membership fee growth               +6.0%    ≥9.0%   ≥13.0%   ≥21.0%     +6.2%  ⚠ BEAR  █░░░
+  Operating margin change           -70.0bp  ≥-40.0bp   ≥0.0bp  ≥60.0bp   +19.4bp  ▲ BULL  ███░
+  E-commerce: net effect on warehouse sales   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.55 / 4.00
+  Market composite:   3.51 / 4.00  (back-solved from $1,041 + 15% hurdle)
+  SCA adjustment:    +0.07  ·  EPP-distance adj -0.10  →  Adj composite 2.52  →  Gap -0.99  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY26 net sales +10.1% on comparable sales +8%, 939 warehouses at the year's end (the Mexico warehouses included); Q1 membership fees +6.2%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 50.1x FY27E vs a 34.8x 10-yr median (89th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY27 net sales guide in numbers, Q1 FY27 net sales +12.7% vs a 9.3% 9-yr median  (+0.34 × 20%  =  +0.068)
+    +  Balance sheet (FY2026 10-K): cash and short-term investments $21.30B, long-term debt $3.91B, free cash flow $9.38B (operating cash flow less additions to property and equipment), dividend $5.88 a year  (+0.30 × 15%  =  +0.045)
+    +  Omni-channel: digitally-enabled sales about 11% of fiscal 2026 net sales — Costco sells online itself  (+0.20 × 10%  =  +0.020)
+    -  Online competition (FY2026 10-K): online and mobile retailing 'has enhanced competition'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Comparable sales, total company     +11.0%     +1.0%  -10.0%  Members visit less often and spend less
+  Gross margin change                 -8.5bp   -30.0bp  -21.5bp  Held prices and markdowns take the ma…
+  Net sales growth                    +12.7%     +4.0%   -8.7%  Comps stall and new warehouses add less
+  Membership fee growth                +6.2%     +6.0%   -0.2%  Renewals and sign-ups slow
+  Operating margin change            +19.4bp   -70.0bp  -89.4bp  Warehouse wages outgrow sales
+  E-commerce: net effect on warehouse sales    +2.0/4    +1.0/4  -1.0/4  Online rivals take members' spending …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$679  (model)  /  $554 (defined)
+  Bear probability (proxy model):  8.4%
+
+  KEY TRIGGER: total comparable sales went from +9.4% (Q4 FY26) to +11.0% (Q1 FY27);
+  the bear case needs members to spend less while gross margin (-8.5bp now)
+  and expense control no longer cover it. Membership fees are most of the operating
+  income: a renewal problem would show there first.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $20.76  (FY2027E: no EPS guide in numbers, FY26's $20.76 stands)
+  Min viable P/E at panic:          29x  [median of calendar-year P/E lows: 2016 26.3x, 2017 21.8x, 2018 23.0x, 2019 24.3x, 2020 29.8x, 2021 27.6x, 2022 31.7x, 2023 31.8x, 2024 38.9x, 2025 40.9x, 2026 41.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $602/share
+  Current $1,041 vs Updated EPP $602:  +73%  ⚠ far above floor — large drawdown room
+  Bear $554 vs Updated EPP $602:  -8%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Comparable sales, total company              4.0       -7.0   BASE floor (vs +11 now)
+  Gross margin change                        -10.0       -1.5   BASE floor (vs -8 now)
+  Net sales growth                             8.0       -4.7   BASE floor (vs +13 now)
+  Membership fee growth                        9.0       +2.8   BASE floor (vs +6 now)
+  Operating margin change                    -40.0      -59.4   BASE floor (vs +19 now)
+  E-commerce: net effect on warehouse sales             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $20.76 × (1+10.6%)² = $25.40
+  At 34x P/E (conservative):  $864/share
+  + Cumul. dividends (2yr):  +$12.11/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $864  (▼177 from $1,041)
+  Conservative total return:  -16% over 2yr  = -8%/yr
+
+  10.6% EPS growth is what is left once the premium multiple (50.1x)
+  mean-reverts to 34x. Breakeven at 34x needs FY2029E EPS of $30.26,
+  i.e. 20.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $846.80  –  $1,123.67  (at 70th pct of range)
+  Annual dividend:      $5.88/share  (yield 0.6%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: -0.09
+  1-sigma range (1yr):  $831  –  $1,251  ($1,041 ± 20%)
+  2-sigma range (1yr):  $620  –  $1,462
+  ────────────────────────────────────────────────────────────
+  Bear $554 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A membership warehouse operator with a -0.1 beta: the stock is +22% off its December
+  low while total comparable sales went from +9.4% (Q4 FY26) to +11.0% (Q1 FY27).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       20.76  26.7x  $    554     8.4%      2.2%    +6.2pp  Flat EPS (worst year FY17-FY26, capped at 0%); P/E to its 10th pct
+  BASE       26.33  34.8x  $    916    29.3%      7.6%   +21.6pp  EPS +12.6%/yr (Q1 sales + margin + buyback); P/E at its 10-yr median
+  BULL       27.27  44.2x  $  1,205    52.4%     26.7%   +25.8pp  EPS +14.6%/yr (FY17-FY26 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      30.24  50.7x  $  1,533     9.9%     63.5%   -53.6pp  EPS +20.7%/yr (best 2-yr run FY17-FY26, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,098  /  Market EV: $1,377  /  Current: $1,041
+  Conservative EV (2yr, ④): $864 + $12.11 divs = $876 total value
+  Downside (→ Bear $554): 46.8%   Upside (→ Bull $1205): 15.8%   Ratio B 2.97x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $1,041 the market needs $1,377 in two years —
+  above the BULL case. That is a market composite of 3.51 against a model
+  read of 2.52: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.97x     +73%    -0.99  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.18x     +73%    -0.35  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +73%    -1.25  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.34x     +73%    -0.87  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.93x     +73%    -1.13  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.97x     +73%    -0.69  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.97x     +57%    -0.99  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.97x     +73%    -0.65  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY27 results — the next read on comparable sales (+11.0% now) and membership fees (+6.2% now)
+  (2) Gross margin — -8.5bp in Q1 FY27: prices held low by policy, mix and gasoline against merchandise costs
+  (3) FY27 EPS against FY26's $20.76 — the company gives no fiscal-year EPS guide in numbers
+  (4) Operating margin — 3.93% in Q1 FY27 (+19.4bp): where wages and gasoline profits show first
+  (5) Capital return at 50x — in fiscal 2026 and 2025 'we repurchased 891,000 and 943,000 shares of common stock, at an average price per share of $950.90 and $957.66, totaling $847 and $903' ($ millions, FY2026 10-K): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $602  |  ADD below ~$779  |  TRIM above $1,205
+════════════════════════════════════════════════════════════════════════
+

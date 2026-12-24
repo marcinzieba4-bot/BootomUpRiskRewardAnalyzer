@@ -1,0 +1,212 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ORLY",
+ "company": "O'Reilly Automotive, Inc.",
+ "as_of": "2020-03-20",
+ "price_date": "2020-03-20",
+ "price": 263.77,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); auto-parts retail signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "O'Reilly: 'Both the DIY and professional service provider portions of our business are highly competitive, particularly in the more densely populated areas that we serve.'; 'Although demand for many of our products is primarily non-discretionary in nature and tend to be purchased by consumers out of necessity, rather than on an impulse basis, our sales are impacted by constraints on the economic health of our customers.' (the FY2019 10-K's own words): an auto parts chain that sells to vehicle owners and to repair shops; ECOMMERCE (e-commerce displacing physical retail) is live and on the watch list: the FY2019 10-K's risk factor names online competitors, and its list of competitors names Amazon.com; EV (battery-electric vehicles displacing combustion powertrains and their parts suppliers) is live but not on the watch list: the FY2019 10-K names neither electric vehicles nor a change of vehicle technology, as a risk or otherwise; STREAMING is scoped to television, out of scope; ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining, out of scope",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: O'Reilly's own FY2019 10-K says 'Online and mobile platforms may allow customers to quickly compare prices and product assortments between us and a range of competitors' and 'Some online competitors may have a lower cost structure than we do'. At the same time it sells online itself and says that it will 'continue to grow the functionality and user-friendliness of our websites, including www.OReillyAuto.com and www.FirstCallOnline.com'. The stock trades at 13.8x FY20E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing online substitution of O'Reilly's store sales specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "O'Reilly: 'Both the DIY and professional service provider portions of our business are highly competitive, particularly in the more densely populated areas that we serve.'; 'Although demand for many of our products is primarily non-discretionary in nature and tend to be purchased by consumers out of necessity, rather than on an impulse basis, our sales are impacted by constraints on the economic health of our customers.' (the FY2019 10-K's own words): an auto parts chain that sells to vehicle owners and to repair shops; ECOMMERCE (e-commerce displacing physical retail) is live and on the watch list: the FY2019 10-K's risk factor names online competitors, and its list of competitors names Amazon.com; EV (battery-electric vehicles displacing combustion powertrains and their parts suppliers) is live but not on the watch list: the FY2019 10-K names neither electric vehicles nor a change of vehicle technology, as a risk or otherwise; STREAMING is scoped to television, out of scope; ENERGY_TRANSITION is scoped to oil, gas and coal reserves and refining, out of scope. durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.09x; -1% to EPP floor; model-vs-market gap +1.29; conservative 2yr +76%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.09,
+  "ratio_b_fmt": "-0.09x",
+  "epp": 267.12,
+  "epp_gap_pct": -1.3,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.85,
+  "sca": 0.244,
+  "adj_composite": 2.294,
+  "market_composite": 1.0,
+  "adj_gap": 1.29,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 76.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 19.08,
+    "pe": 15.6,
+    "price": 298,
+    "desc": "Flat EPS (worst year FY10-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 24.09,
+    "pe": 20.3,
+    "price": 489,
+    "desc": "EPS +12.4%/yr (FY20 sales guide, guided margin step and the share count); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 28.27,
+    "pe": 22.2,
+    "price": 628,
+    "desc": "EPS +21.7%/yr (FY10-FY19 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 30.2,
+    "pe": 25.5,
+    "price": 770,
+    "desc": "EPS +25.8%/yr (best 2-yr run FY10-FY19); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.09,
+   "epp_gap_pct": -1.3,
+   "adj_gap": 1.29,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.14,
+   "epp_gap_pct": -1.3,
+   "adj_gap": 1.18,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": -0.07,
+   "epp_gap_pct": -1.3,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.11,
+   "epp_gap_pct": -1.3,
+   "adj_gap": 1.16,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.07,
+   "epp_gap_pct": -1.3,
+   "adj_gap": 1.16,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.09,
+   "epp_gap_pct": -1.3,
+   "adj_gap": 1.59,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.09,
+   "epp_gap_pct": -18.7,
+   "adj_gap": 1.29,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.09,
+   "epp_gap_pct": -1.3,
+   "adj_gap": 1.29,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "ORLY (retrospective, 2020-03-20) ◉ BUY — Ratio B -0.09x (-13.0% downside to Bear $298 / +138.1% upside to Bull $628) | Adj composite 2.29 vs market 1.00: gap +1.29 [UNDERVALUED] | -1% above the EPP floor $267 (14x FY20E $19.08) | Conservative 2-yr case: +76.2% total (+38.1%/yr) | At 13.8x FY20E the 15% hurdle price $349 sits at or below the BASE case; comparable store sales +4.4% in Q4 FY19, forward revenue +5.4-8.4% (FY20 sales guide); e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "OR93",
+   "published": "2020-03-02",
+   "filed": "accepted 2020-02-28 16:30 ET, after the close: counts from 2020-03-02",
+   "title": "O'Reilly Automotive, Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/898173/000089817320000007/0000898173-20-000007.txt",
+   "supports": "history vintage FY2019 (2010-2019); the 'why'"
+  },
+  {
+   "id": "OR34",
+   "published": "2011-03-01",
+   "filed": "accepted 2011-02-28 16:31 ET, after the close: counts from 2011-03-01",
+   "title": "O'Reilly Automotive, Inc. FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/898173/000119312511049998/0001193125-11-049998.txt",
+   "supports": "history vintage FY2010 (2001-2010); the 'why'"
+  },
+  {
+   "id": "OR35",
+   "published": "2012-02-29",
+   "filed": "accepted 2012-02-28 16:33 ET, after the close: counts from 2012-02-29",
+   "title": "O'Reilly Automotive, Inc. FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/898173/000119312512085384/0001193125-12-085384.txt",
+   "supports": "history vintage FY2011 (2002-2011); the 'why'"
+  },
+  {
+   "id": "OR103",
+   "published": "2020-02-06",
+   "filed": "accepted 2020-02-05 16:31 ET, after the close: counts from 2020-02-06",
+   "title": "O'Reilly Automotive, Inc. Q4 FY19 results (8-K item 2.02)",
+   "url": "https://www.sec.gov/Archives/edgar/data/898173/000089817320000004/0000898173-20-000004.txt",
+   "supports": "Q4 FY19: sales, gross profit, operating income, comparable store sales, inventory, diluted EPS, the full year, the guide for sales, margins and earnings"
+  },
+  {
+   "id": "OR102",
+   "published": "2019-10-24",
+   "filed": "accepted 2019-10-23 16:33 ET, after the close: counts from 2019-10-24",
+   "title": "O'Reilly Automotive, Inc. Q3 FY19 results (8-K item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/898173/000089817319000146/0000898173-19-000146.txt",
+   "supports": "Q3 FY19: sales, gross profit, operating income, comparable store sales, inventory, diluted EPS, the guide for sales, margins and earnings"
+  },
+  {
+   "id": "OR0",
+   "published": "2020-03-20",
+   "title": "Yahoo Finance daily prices, ORLY and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ORLY/history",
+   "supports": "close $263.77 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

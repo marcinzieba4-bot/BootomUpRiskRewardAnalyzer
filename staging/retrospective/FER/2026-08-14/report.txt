@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  FER  ·  Ferrovial N.V.  ·  €55.50  ·  RETROSPECTIVE as of 2026-08-14
+  Signal: ◐ WATCHLIST   Ratio B: 1.16x   Adj gap: +1.46  [UNDERVALUED]
+  Point-in-time: 29 sources, latest published 2026-08-14; latest print Q2 2026 (2026-07-29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E sales, EUR bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Construction              €   8.653  € 8.653  € 8.442    +0.000    -0.211
+    +5.8% sales in FY25
+  Highways                  €   1.553  € 1.553  € 1.516    +0.000    -0.037
+    +9.4% sales in FY25
+  Airports                  €   0.125  € 0.125  € 0.122    +0.000    -0.003
+    +22.0% sales in FY25
+  Energy                    €   0.383  € 0.383  € 0.374    +0.000    -0.009
+    +25.6% sales in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €  10.714  €10.714  €10.454    +0.000    -0.260
+  FY2026E = FY25 €9.627B × (1 + 11.3%: no FY26 sales guide in numbers: H1 2026 like-for-like sales growth on FY25 (display)); split pro rata to FY25 segment sales (Integrated Annual Report 2025), before other and eliminations
+  Q2 2026 (2026-07-29): sales €2.603B +8.0% as reported; like-for-like +11.3% (H1 2026);
+  407 ETR traffic +1.8% (year to date); construction order book €18.046B +4.5%;
+  EBITDA margin 16.33% (+197.0bp), EBIT margin 11.26% (+163.0bp); net profit €258M vs €540M in H1 2026, as a report before it prints none
+  The 407 ETR (48.29%) is equity accounted: its profit is in net profit, not in sales or margins. Services, sold by the end of 2022, is a discontinued operation: what is left of its result is in net profit too
+  FY26 outlook (Q2 2026 release): no group sales, EPS or margin guide in numbers
+
+  FY2026E EPS check:  €10.714B × 11.1% pre-tax × (1−-5.6%) ÷ 0.719B  =  €1.75  (FY2026E: no EPS guide in the company's reports (Q2 2026 release), so FY25's €1.21 stands (the rollover rule))
+  FY2028E BEAR check: €10.714B × 11.1% ÷ 0.716B  =  €1.76  (scenario €1.17)
+  FY2028E BULL check: €10.454B × 11.5% ÷ 0.716B  =  €1.77  (scenario €1.50)
+  Every 1pp of pre-tax margin ≈ €0.16 EPS ≈ €6.75/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Like-for-like sales growth          -4.0%   ≥-1.0%    ≥3.0%    ≥9.0%    +11.3%  ★ XBULL  ████
+  407 ETR traffic growth              -2.0%    ≥0.0%    ≥1.0%    ≥6.0%     +1.8%  ▲ BULL  ███░
+  Construction order book growth     -24.0%  ≥-13.0%   ≥-2.0%   ≥16.0%     +4.5%  ▲ BULL  ███░
+  EBITDA margin change              -400.0bp  ≥-230.0bp  ≥-50.0bp  ≥110.0bp  +197.0bp  ★ XBULL  ████
+  EBIT margin change                -310.0bp  ≥-180.0bp  ≥-50.0bp  ≥80.0bp  +163.0bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.35 / 4.00
+  Market composite:   2.06 / 4.00  (back-solved from €55.50 + 15% hurdle)
+  SCA adjustment:    +0.17  ·  EPP-distance adj +0.00  →  Adj composite 3.52  →  Gap +1.46  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 sales +5.2% as reported; H1 2026 407 ETR traffic +1.8%, construction order book +4.5%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 45.9x FY26E vs a 42.9x 9.6-yr ex-FY19 ex-FY20 ex-FY21 ex-FY24 median (58th percentile of its own range)  (-0.13 × 25%  =  -0.033)
+    +  Growth vs own history: H1 2026 like-for-like sales growth +11.3% vs a 7.4% 9-yr median  (+0.39 × 20%  =  +0.078)
+    +  FY25 cash flow from operating activities outside infrastructure projects, before tax payments €1.385B, net cash outside them €1.341B at its end, dividend €1.112 a year; net share change in BASE; text only: the company changed its legal form from an SE to a Dutch N.V., with the same shares and listings (FR173, 2026-04-30)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Like-for-like sales growth          +11.3%     -4.0%  -15.3%  Contracts end and are not replaced
+  407 ETR traffic growth               +1.8%     -2.0%   -3.8%  Drivers leave the toll road
+  Construction order book growth       +4.5%    -24.0%  -28.5%  Public works tenders dry up
+  EBITDA margin change              +197.0bp  -400.0bp  -597.0bp  Contracts run at a loss
+  EBIT margin change                +163.0bp  -310.0bp  -473.0bp  Depreciation outruns the margin
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme is in scope
+
+  Bear composite:  1.00  →  Bear scenario price: ~€46.41  (model)  /  €33.93 (defined)
+  Bear probability (proxy model):  3.0%
+
+  KEY TRIGGER: like-for-like sales growth went from +10.2% (Q1 2026) to +11.3% (H1 2026);
+  the bear case needs the EBITDA margin (+197.0bp now) and the order book
+  (+4.5% now) to give way as well. Net profit also carries asset sales and
+  derivative marks that sales and margins do not show.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €1.21  (FY2026E: no EPS guide in the company's reports (Q2 2026 release), so FY25's €1.21 stands (the rollover rule))
+  Min viable P/E at panic:          35x  [median of calendar-year P/E lows: 2017 27.0x, 2018 26.6x, 2022 142.6x, 2023 40.9x, 2025 30.7x, 2026 44.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €42.35/share
+  Current €55.50 vs Updated EPP €42.35:  +31%  moderate distance to floor
+  Bear €33.93 vs Updated EPP €42.35:  -20%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Like-for-like sales growth                  -1.0      -12.3   BASE floor (vs +11 now)
+  407 ETR traffic growth                       0.0       -1.8   BASE floor (vs +2 now)
+  Construction order book growth             -13.0      -17.5   BASE floor (vs +4 now)
+  EBITDA margin change                      -230.0     -427.0   BASE floor (vs +197 now)
+  EBIT margin change                        -180.0     -343.0   BASE floor (vs +163 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €1.21 × (1+9.5%)² = €1.45
+  At 42x P/E (conservative):  €60.92/share
+  + Cumul. dividends (2yr):  +€2.29/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €60.92  (▲5.42 from €55.50)
+  Conservative total return:  +14% over 2yr  = +7%/yr
+
+  At 45.9x the multiple is already near its 42x median, so the conservative
+  case is a growth question: breakeven at 42x needs FY2028E EPS of €1.27,
+  i.e. 2.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €45.59  –  €63.54  (at 55th pct of range)
+  Annual dividend:      €1.11/share  (yield 2.0%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.51
+  1-sigma range (1yr):  €43.51  –  €67.49  (€55.50 ± 22%)
+  2-sigma range (1yr):  €31.52  –  €79.48
+  ────────────────────────────────────────────────────────────
+  Bear €33.93 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  An infrastructure group with a 0.5 beta: the stock is +21% off its September
+  low while like-for-like sales growth went from +10.2% (Q1 2026) to +11.3% (H1 2026).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.17  29.0x  €  33.93     3.0%     16.8%   -13.9pp  EPS -1.6%/yr (worst year FY17-FY25 ex-FY19 ex-FY20 ex-FY21 ex-FY24, capped at 0%); P/E to its 10th pct
+  BASE        1.50  42.9x  €  64.35    10.4%     58.7%   -48.4pp  EPS +11.5%/yr (H1 2026 like-for-like sales growth + margin + buyback); P/E at its 9.6-yr ex-FY19 ex-FY20 ex-FY21 ex-FY24 median
+  BULL        1.50  49.4x  €  74.10    36.2%     20.6%   +15.6pp  EPS +11.5%/yr (FY17-FY25 ex-FY19 ex-FY20 ex-FY21 ex-FY24 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.44  153.0x  € 373.32    50.5%      3.9%   +46.6pp  EPS +42.0%/yr (best 2-yr run FY17-FY25 ex-FY19 ex-FY20 ex-FY21 ex-FY24, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €222.97  /  Market EV: €73.23  /  Current: €55.50
+  Conservative EV (2yr, ④): €60.92 + €2.29 divs = €63.21 total value
+  Downside (→ Bear €33.93): 38.9%   Upside (→ Bull €74.1): 33.5%   Ratio B 1.16x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from €55.50 the market needs €73.40 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.06 against a model
+  read of 3.52: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.16x     +31%    +1.46  UNDERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.12x     +31%    +2.05  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.52x     +31%    +0.52  UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.99x     +31%    +1.51  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.38x     +31%    +1.40  UNDERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.16x     +31%    +1.76  UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.16x     +21%    +1.46  UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.16x     +31%    +1.67  UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2026 results — the next read on like-for-like sales (+11.3% now) and 407 ETR traffic (+1.8% now)
+  (2) Margins — EBITDA +197.0bp, EBIT +163.0bp in Q2 2026: contract margins in construction and services
+  (3) The FY26 outlook — no group sales, EPS or margin guide in numbers
+  (4) Cash — net cash outside infrastructure projects, €1.341B at the end of FY25, and the projects' dividends
+  (5) Capital return at 46x — dividends of €1.112 a year, most of it in cash or shares, a buyback programme of up to 15.0 million shares or €800M (FR148, 2025-12-15): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor €42.35  |  ADD below ~€54.70  |  TRIM above €74.10
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,248 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MDLZ",
+ "company": "Mondelēz International, Inc.",
+ "as_of": "2014-11-28",
+ "price_date": "2014-11-28",
+ "price": 39.2,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged food signals with the company's rule-T thresholds; calendar fiscal years",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We manufacture and market delicious food and beverage products for consumers in approximately 165 countries around the world.' 'We operate in a highly competitive industry.' (the FY2013 10-K, which does not call the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': not this company's business (packaged food), so the watch list is empty; the FY2013 10-K does not contain the word cloud",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We manufacture and market delicious food and beverage products for consumers in approximately 165 countries around the world.' 'We operate in a highly competitive industry.' (the FY2013 10-K, which does not call the business cyclical, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': not this company's business (packaged food), so the watch list is empty; the FY2013 10-K does not contain the word cloud. durable franchise (obsolescence risk 2/5); price rich; Ratio B 35.25x; +60% to EPP floor; model-vs-market gap -1.66; conservative 2yr -28%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 35.25,
+  "ratio_b_fmt": "35.25x",
+  "epp": 24.51,
+  "epp_gap_pct": 59.9,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.95,
+  "sca": -0.08,
+  "adj_composite": 1.77,
+  "market_composite": 3.43,
+  "adj_gap": -1.66,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -27.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.73,
+    "pe": 15.3,
+    "price": 11,
+    "desc": "EPS -24.7%/yr (worst year FY04-FY13 ex-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.34,
+    "pe": 21.1,
+    "price": 28,
+    "desc": "EPS +1.8%/yr (FY14 organic guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.65,
+    "pe": 24.4,
+    "price": 40,
+    "desc": "EPS +13.0%/yr (FY04-FY13 ex-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.28,
+    "pe": 28.2,
+    "price": 64,
+    "desc": "EPS +33.0%/yr (best 2-yr run FY04-FY13 ex-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 35.25,
+   "epp_gap_pct": 59.9,
+   "adj_gap": -1.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.23,
+   "epp_gap_pct": 59.9,
+   "adj_gap": -1.34,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 59.9,
+   "adj_gap": -2.0,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 15.11,
+   "epp_gap_pct": 59.9,
+   "adj_gap": -1.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 59.9,
+   "adj_gap": -1.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 35.25,
+   "epp_gap_pct": 59.9,
+   "adj_gap": -1.36,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 35.25,
+   "epp_gap_pct": 38.1,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 35.25,
+   "epp_gap_pct": 59.9,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MDLZ (retrospective, 2014-11-28) ✕ AVOID — Ratio B 35.25x (71.9% downside to Bear $11 / +2.0% upside to Bull $40) | Adj composite 1.77 vs market 3.43: gap -1.66 [OVERVALUED] | +60% above the EPP floor $25 (19x FY14E $1.29) | Conservative 2-yr case: -27.7% total (-13.9%/yr) | At 30.4x FY14E the 15% hurdle price $52 sits above the BULL case; organic net revenues +2.7% and volume/mix -3.1pp in Q3 FY14, forward revenues +2-2.5% (FY14 organic net revenue guide); no disruption theme in the registry is live for a packaged food company on this date.",
+ "sources": [
+  {
+   "id": "KFT80",
+   "published": "2014-03-03",
+   "filed": "accepted 2014-03-03 09:54 ET, during the session",
+   "title": "Mondelēz International, Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312514079175/0001193125-14-079175.txt",
+   "supports": "the five-year selected financial data; history vintage"
+  },
+  {
+   "id": "KFT57",
+   "published": "2012-10-02",
+   "filed": "accepted 2012-10-01 17:12 ET, after the close: counts from 2012-10-02",
+   "title": "Mondelēz International, Inc. 8-K: the spin-off of Kraft Foods Group completed; the change of name (Items 1.01, 2.01, 5.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312512411522/0001193125-12-411522.txt",
+   "supports": "the spin-off, effective after the close of 2012-10-01, and the company's name"
+  },
+  {
+   "id": "KFT46",
+   "published": "2012-02-27",
+   "filed": "accepted 2012-02-27 10:45 ET, during the session",
+   "title": "Kraft Foods Inc. FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312512080318/0001193125-12-080318.txt",
+   "supports": "the five-year selected financial data; history vintage"
+  },
+  {
+   "id": "KFT64",
+   "published": "2014-02-13",
+   "filed": "accepted 2014-02-12 16:14 ET, after the close: counts from 2014-02-13",
+   "title": "Mondelēz International, Inc. Q4 FY13 results (October - December 2013; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312514048128/0001193125-14-048128.txt",
+   "supports": "Q4 FY13: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares, the fiscal year; the outlook"
+  },
+  {
+   "id": "KFT65",
+   "published": "2014-05-07",
+   "filed": "accepted 2014-05-07 07:13 ET, before the open",
+   "title": "Mondelēz International, Inc. Q1 FY14 results (January - March 2014; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312514186128/0001193125-14-186128.txt",
+   "supports": "Q1 FY14: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares; the outlook"
+  },
+  {
+   "id": "KFT66",
+   "published": "2014-08-06",
+   "filed": "accepted 2014-08-06 08:09 ET, before the open",
+   "title": "Mondelēz International, Inc. Q2 FY14 results (April - June 2014; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312514296981/0001193125-14-296981.txt",
+   "supports": "Q2 FY14: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares; the outlook"
+  },
+  {
+   "id": "KFT67",
+   "published": "2014-11-05",
+   "filed": "accepted 2014-11-05 08:06 ET, before the open",
+   "title": "Mondelēz International, Inc. Q3 FY14 results (July - September 2014; 8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312514397399/0001193125-14-397399.txt",
+   "supports": "Q3 FY14: net revenues, organic net revenue growth and its drivers, gross profit, operating income, diluted EPS and shares; the outlook"
+  },
+  {
+   "id": "KFT56",
+   "published": "2012-09-14",
+   "filed": "accepted 2012-09-14 08:37 ET, before the open",
+   "title": "Kraft Foods Inc. 8-K: trading of the two companies' shares through the spin-off (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312512391742/0001193125-12-391742.txt",
+   "supports": "the symbol MDLZ from 2012-10-02"
+  },
+  {
+   "id": "KFT87",
+   "published": "2014-05-07",
+   "filed": "accepted 2014-05-07 07:08 ET, before the open",
+   "title": "Mondelēz International, Inc. 8-K: agreement to combine the coffee business with D.E Master Blenders 1753 (Items 1.01, 2.05)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312514186113/0001193125-14-186113.txt",
+   "supports": "the coffee business is to be combined with D.E Master Blenders 1753 into a new company for about €4 billion in cash and a 49% interest, pending"
+  },
+  {
+   "id": "KFT88",
+   "published": "2014-11-12",
+   "filed": "accepted 2014-11-12 09:00 ET, before the open",
+   "title": "Mondelēz International, Inc. 8-K: agreement to acquire 80% of Kinh Do's snacks business (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1103982/000119312514408063/0001193125-14-408063.txt",
+   "supports": "80% of Kinh Do's snacks business in Vietnam is agreed to be acquired"
+  },
+  {
+   "id": "Y0",
+   "published": "2014-11-28",
+   "title": "Yahoo Finance daily prices, Mondelēz International, Inc. common stock (NASDAQ: MDLZ) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MDLZ/history",
+   "supports": "close $39.20 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2004-11-29"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2018 after 2014 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

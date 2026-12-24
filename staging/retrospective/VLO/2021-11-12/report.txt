@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  VLO  ·  Valero Energy Corporation  ·  $76.58  ·  RETROSPECTIVE as of 2021-11-12
+  Signal: ◉ BUY   Ratio B: 0.32x   Adj gap: +1.47  [UNDERVALUED]
+  Point-in-time: 22 sources, latest published 2021-11-12; latest print Q3 2021 (Oct 21)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Refining                  $   113.6  $ 113.6  $  99.0      +0.0     -14.6
+    -41.4% revenues in FY20
+  Ethanol                   $     5.6  $   5.6  $   4.9      +0.0      -0.7
+    -16.3% revenues in FY20
+  Renewable Diesel          $     2.0  $   2.0  $   1.7      +0.0      -0.3
+    +8.8% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   121.2  $ 121.2  $ 105.6      +0.0     -15.6
+  FY2021E = FY20 $64.91B × (1 + 86.7%: no Q4 2021 revenue guide, Q3 2021 revenue as reported, applied to the year (no FY21 revenue guide)); split pro rata to FY20 operating revenues from external customers (FY2020 10-K)
+  Q3 2021 (Oct 21): revenues $29.52B +86.7%; throughput +13.4%; throughput margin per barrel +140.2%;
+  refining cost per barrel +6.3%; pre-tax margin 1.94% (+647.0bp); EPS $1.13 vs -$1.14
+  Refining: throughput +13.4% (2,864 thousand barrels a day vs 2,526); throughput margin per barrel +140.2% ($9.85 vs $4.10, the release's refining margin per barrel); operating expense per barrel +6.3% ($4.53 vs $4.26); by region, thousand barrels a day and margin per barrel: U.S. Gulf Coast 1,649 at $8.99 ($3.35 a year earlier); U.S. Mid-Continent 465 at $10.94 ($4.05 a year earlier); North Atlantic 480 at $11.10 ($4.96 a year earlier); U.S. West Coast 270 at $11.05 ($7.08 a year earlier); operating revenues $29,520M vs $15,809M; the release says of its own items: 'third quarter 2021 adjusted net income attributable to Valero stockholders was $500 million, or $1.22 per share'
+  FY21: no guide of the year's earnings, revenue or margin in numbers in any filing yet (BASE takes Q3 2021 revenue growth)
+
+  FY2021E EPS check:  $121.2B × -3.1% pre-tax × (1−44.9%) ÷ 0.408B  =  -$5.07  (FY2021E: no EPS guide in numbers, FY19's $5.70 stands (FY20 is excluded: a loss, $3.12 a share, even on the company's own figure without special items; $3.50 at GAAP, Q4 2020 release))
+  FY2023E BEAR check: $121.2B × -3.1% ÷ 0.378B  =  -$5.48  (scenario $0.92)
+  FY2023E BULL check: $105.6B × -2.7% ÷ 0.378B  =  -$4.16  (scenario $20.68)
+  Every 1pp of pre-tax margin before tax ≈ $2.97 a share
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Refinery throughput volumes        +11.0%   ≥15.0%   ≥19.0%   ≥59.0%    +13.4%  ⚠ BEAR  █░░░
+  Throughput margin per barrel       -89.0%  ≥-34.0%   ≥21.0%   ≥75.0%   +140.2%  ★ XBULL  ████
+  Revenue growth                     -51.0%   ≥-4.0%   ≥44.0%   ≥94.0%    +86.7%  ▲ BULL  ███░
+  Refining cost per barrel           +31.0%   ≤19.0%    ≤8.0%  ≤-10.0%     +6.3%  ▲ BULL  ███░
+  Pre-tax margin change             -1300.0bp  ≥-550.0bp  ≥210.0bp  ≥330.0bp  +647.0bp  ★ XBULL  ████
+  Energy transition: refined product demand   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.80 / 4.00
+  Market composite:   1.40 / 4.00  (back-solved from $77 + 15% hurdle)
+  SCA adjustment:    +0.17  ·  EPP-distance adj -0.10  →  Adj composite 2.87  →  Gap +1.47  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenue -40.1%, throughput volumes -13.4% (2,555 thousand barrels a day vs 2,952, FY2020 10-K); Q3 pre-tax margin 1.94% (+647bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 13.4x FY21E vs a 11.5x 10-yr ex-FY20 median (63rd percentile of its own range)  (-0.22 × 25%  =  -0.055)
+    +  Growth vs own history: no Q4 2021 revenue guide, Q3 2021 revenue as reported +86.7% vs a -5.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash $3.50B, total debt $14.23B, FY20 free cash flow -$1.49B, dividend $3.92 a year, $156M of common stock purchases and $1,600M of dividends paid in FY20  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Refinery throughput volumes         +13.4%    +11.0%   -2.4%  Run cuts and outages, no new refineries
+  Throughput margin per barrel       +140.2%    -89.0%  -229.2%  Product prices lag crude oil
+  Revenue growth                      +86.7%    -51.0%  -137.7%  Product prices and volumes fall together
+  Refining cost per barrel             +6.3%    +31.0%  +24.7%  Energy and maintenance on fewer barrels
+  Pre-tax margin change             +647.0bp  -1300.0bp  -1947.0bp  Costs stay up while refining margins …
+  Energy transition: refined product demand    +2.0/4    +1.0/4  -1.0/4  Climate rules raise refining costs an…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$74  (model)  /  $5 (defined)
+  Bear probability (proxy model):  5.2%
+
+  KEY TRIGGER: the change in throughput margin per barrel went from +49.8% (Q2 2021) to +140.2% (Q3 2021);
+  the bear case needs weak refining margins that the pre-tax margin (+647.0bp now)
+  and throughput (+13.4% now) no longer absorb. Refining margins drive earnings, by the company's own account; the bear needs product
+  prices to lag crude oil, not only lower volumes.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.70  (FY2021E: no EPS guide in numbers, FY19's $5.70 stands (FY20 is excluded: a loss, $3.12 a share, even on the company's own figure without special items; $3.50 at GAAP, Q4 2020 release))
+  Min viable P/E at panic:          8x  [median of calendar-year P/E lows: 2011 4.8x, 2012 3.5x, 2013 7.6x, 2014 6.6x, 2015 4.8x, 2016 12.7x, 2017 12.4x, 2018 9.1x, 2019 12.4x, 2021 9.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $46/share
+  Current $77 vs Updated EPP $46:  +68%  ⚠ far above floor — large drawdown room
+  Bear $5 vs Updated EPP $46:  -89%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Refinery throughput volumes                 15.0       +1.6   BASE floor (vs +13 now)
+  Throughput margin per barrel               -34.0     -174.2   BASE floor (vs +140 now)
+  Revenue growth                              -4.0      -90.7   BASE floor (vs +87 now)
+  Refining cost per barrel                    19.0      +12.7   BASE floor (vs +6 now)
+  Pre-tax margin change                     -550.0    -1197.0   BASE floor (vs +647 now)
+  Energy transition: refined product demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.70 × (1+88.5%)² = $20.25
+  At 11x P/E (conservative):  $223/share
+  + Cumul. dividends (2yr):  +$8.08/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $223  (▲146 from $77)
+  Conservative total return:  +201% over 2yr  = +101%/yr
+
+  88.5% EPS growth is what is left once the premium multiple (13.4x)
+  mean-reverts to 11x. Breakeven at 11x needs FY2023E EPS of $6.23,
+  i.e. 4.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $47.80  –  $84.95  (at 77th pct of range)
+  Annual dividend:      $3.92/share  (yield 5.1%)
+  Realized vol (1yr):   40% annualized
+  Beta vs broad market: 1.22
+  1-sigma range (1yr):  $46  –  $108  ($77 ± 40%)
+  2-sigma range (1yr):  $15  –  $138
+  ────────────────────────────────────────────────────────────
+  Bear $5 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A refiner with a 1.2 beta: the stock is +51% off its November
+  low while the change in throughput margin per barrel went from +49.8% (Q2 2021) to +140.2% (Q3 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.92   5.4x  $      5     5.2%     61.2%   -56.1pp  EPS -59.7%/yr (worst year FY11-FY19, capped at 0%); P/E to its 10th pct
+  BASE       20.68  11.5x  $    238    18.0%     28.9%   -10.9pp  EPS +90.5%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr ex-FY20 median
+  BULL       20.68  14.4x  $    298    62.8%      8.3%   +54.5pp  EPS +90.5%/yr (FY11-FY19 CAGR); P/E holds its 75th pct
+  XBULL      20.68  15.8x  $    327    14.0%      1.6%   +12.5pp  EPS +90.5%/yr (best 2-yr run FY11-FY19); P/E at its 90th pct
+
+  Proxy EV (2yr): $276  /  Market EV: $102  /  Current: $77
+  Conservative EV (2yr, ④): $223 + $8.08 divs = $231 total value
+  Downside (→ Bear $5): 93.5%   Upside (→ Bull $298): 289.1%   Ratio B 0.32x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $77 the market needs $101 in two years —
+  at or below the BASE case. That is a market composite of 1.40 against a model
+  read of 2.87: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.32x     +68%    +1.47  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.28x     +68%    +1.57  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.45x     +68%    +1.26  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.31x     +68%    +1.49  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.34x     +68%    +1.46  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.32x     +68%    +1.77  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.32x     +22%    +1.57  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.32x     +68%    +1.52  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2021 print (late January) — the next read on the throughput margin per barrel (+140.2% now); no guide of the year to read it against
+  (2) Pre-tax margin — +647.0bp in Q3 2021: refining margins against costs
+  (3) A FY21 guide — none in numbers yet: no filing guides the year's earnings or revenue
+  (4) Capital spending — 'Capital investments totaled $585 million in the third quarter of 2021, of which $191 million was for sustaining the business, including costs for turnarounds, catalysts and regulatory compliance.' (Q3 2021 release): the projects against the cash
+  (5) Capital return at 13x — 'Valero returned $400 million to stockholders through dividends' (Q3 2021 release): management's own read of the multiple
+  ◉ BUY  |  EPP floor $46  |  ADD below ~$202  |  TRIM above $298
+════════════════════════════════════════════════════════════════════════
+

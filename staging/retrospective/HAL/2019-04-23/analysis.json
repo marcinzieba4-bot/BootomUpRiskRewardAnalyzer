@@ -1,0 +1,280 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "HAL",
+ "company": "Halliburton Company",
+ "as_of": "2019-04-23",
+ "price_date": "2019-04-23",
+ "price": 31.15,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); oilfield services signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "CYCLICAL, on the 10-K's own words: 'Demand for our services and products is particularly sensitive to the level of exploration, development and production activity of, and the corresponding capital spending by, oil and natural gas companies'. The business: 'We are one of the world’s largest diversified energy services companies'; 'Our services and products are sold in highly competitive markets throughout the world'. No disruption theme in the registry covers oilfield services on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2018 10-K names cloud services among the digital technologies Halliburton itself uses ('Examples of these digital technologies include analytics, automation, and cloud services'), not as a rival to its products; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2018 10-K does not contain the word 'e-commerce', and Halliburton has no retail or distribution business; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2018 10-K does not contain the word 'streaming', and Halliburton has no television business; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: Halliburton provides 'a comprehensive range of services and products to the energy industry', and the reserves and the refineries belong to its customers; the FY2018 10-K names the climate rules as a risk to their activity, not to assets of its own ('Changes in environmental requirements related to greenhouse gases, climate change and alternative energy sources may negatively impact demand for our services'))",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "CYCLICAL, on the 10-K's own words: 'Demand for our services and products is particularly sensitive to the level of exploration, development and production activity of, and the corresponding capital spending by, oil and natural gas companies'. The business: 'We are one of the world’s largest diversified energy services companies'; 'Our services and products are sold in highly competitive markets throughout the world'. No disruption theme in the registry covers oilfield services on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2018 10-K names cloud services among the digital technologies Halliburton itself uses ('Examples of these digital technologies include analytics, automation, and cloud services'), not as a rival to its products; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2018 10-K does not contain the word 'e-commerce', and Halliburton has no retail or distribution business; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2018 10-K does not contain the word 'streaming', and Halliburton has no television business; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: Halliburton provides 'a comprehensive range of services and products to the energy industry', and the reserves and the refineries belong to its customers; the FY2018 10-K names the climate rules as a risk to their activity, not to assets of its own ('Changes in environmental requirements related to greenhouse gases, climate change and alternative energy sources may negatively impact demand for our services')). cyclical (obsolescence risk 2/5); price fair; Ratio B 1.49x; +37% to EPP floor; model-vs-market gap -0.03; conservative 2yr +2%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.49,
+  "ratio_b_fmt": "1.49x",
+  "epp": 22.8,
+  "epp_gap_pct": 36.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.2,
+  "sca": 0.02,
+  "adj_composite": 2.22,
+  "market_composite": 2.25,
+  "adj_gap": -0.03,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 2.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.29,
+    "pe": 11.3,
+    "price": 3,
+    "desc": "EPS -61.2%/yr (worst year FY09-FY18 ex-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.91,
+    "pe": 16.3,
+    "price": 31,
+    "desc": "EPS +0.2%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median"
+   },
+   "BULL": {
+    "eps": 2.07,
+    "pe": 24.3,
+    "price": 50,
+    "desc": "EPS +4.5%/yr (FY09-FY18 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.84,
+    "pe": 33.7,
+    "price": 163,
+    "desc": "EPS +59.6%/yr (best 2-yr run FY09-FY18 ex-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 36.6,
+   "adj_gap": -0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.7,
+   "epp_gap_pct": 36.6,
+   "adj_gap": 0.46,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 2.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 9.88,
+   "epp_gap_pct": 36.6,
+   "adj_gap": -0.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.35,
+   "epp_gap_pct": 36.6,
+   "adj_gap": 0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.58,
+   "epp_gap_pct": 36.6,
+   "adj_gap": -0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 36.6,
+   "adj_gap": 0.27,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 9.3,
+   "adj_gap": -0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.49,
+   "epp_gap_pct": 36.6,
+   "adj_gap": 0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 2.4,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "HAL (retrospective, 2019-04-23) ◐ WATCHLIST — Ratio B 1.49x (90.4% downside to Bear $3 / +60.5% upside to Bull $50) | Adj composite 2.22 vs market 2.25: gap -0.03 [FAIRLY VALUED] | +37% above the EPP floor $23 (12x FY19E $1.90) | Conservative 2-yr case: +2.4% total (+1.2%/yr) | At 16.4x FY19E the 15% hurdle price $41 sits between the BASE and BULL cases; North America revenue -6.9% and revenue outside North America +10.8% in Q1 2019, forward revenues -0.1% (no Q2 2019 revenue guide, Q1 2019 revenue as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "HL73",
+   "published": "2019-02-13",
+   "filed": "accepted 2019-02-13 15:07 ET, before the close",
+   "title": "Halliburton Company, FY2018 Form 10-K (accession 0000045012-19-000044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501219000044/hal12312018-10k.htm",
+   "supports": "the FY2018 history vintage: 2014-2018; the business and demand sentences"
+  },
+  {
+   "id": "HL72",
+   "published": "2019-01-23",
+   "filed": "accepted 2019-01-22 17:00 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q4 and full-year 2018 results (8-K) (accession 0000045012-19-000037)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501219000037/hal_12312018-er8k.htm",
+   "supports": "the Q4 2018 print and the 2018 figures"
+  },
+  {
+   "id": "HL68",
+   "published": "2018-02-09",
+   "filed": "accepted 2018-02-09 09:50 ET, before the close",
+   "title": "Halliburton Company, FY2017 Form 10-K (accession 0000045012-18-000059)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501218000059/hal_12312017-10k.htm",
+   "supports": "the FY2017 history vintage: 2013-2017; the business and demand sentences"
+  },
+  {
+   "id": "HL67",
+   "published": "2018-01-23",
+   "filed": "accepted 2018-01-22 17:01 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q4 and full-year 2017 results (8-K) (accession 0000045012-18-000045)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501218000045/hal_12312017-er8k.htm",
+   "supports": "the Q4 2017 print and the 2017 figures"
+  },
+  {
+   "id": "HL63",
+   "published": "2017-02-07",
+   "filed": "accepted 2017-02-07 12:18 ET, before the close",
+   "title": "Halliburton Company, FY2016 Form 10-K (accession 0000045012-17-000047)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501217000047/hal_12312016-10k.htm",
+   "supports": "the FY2016 history vintage: 2012-2016; the business and demand sentences"
+  },
+  {
+   "id": "HL62",
+   "published": "2017-01-23",
+   "filed": "accepted 2017-01-23 15:25 ET, before the close",
+   "title": "Halliburton Company, Q4 and full-year 2016 results (8-K) (accession 0000045012-17-000039)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501217000039/hal_12312016-er8k.htm",
+   "supports": "the Q4 2016 print and the 2016 figures"
+  },
+  {
+   "id": "HL56",
+   "published": "2016-02-05",
+   "filed": "accepted 2016-02-05 11:02 ET, before the close",
+   "title": "Halliburton Company, FY2015 Form 10-K (accession 0000045012-16-000272)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501216000272/hal_12312015-10k.htm",
+   "supports": "the FY2015 history vintage: 2011-2015; the business and demand sentences"
+  },
+  {
+   "id": "HL55",
+   "published": "2016-01-26",
+   "filed": "accepted 2016-01-25 16:13 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q4 and full-year 2015 results (8-K) (accession 0000045012-16-000268)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501216000268/hal_12312015-er8k.htm",
+   "supports": "the Q4 2015 print and the 2015 figures"
+  },
+  {
+   "id": "HL51",
+   "published": "2015-02-24",
+   "filed": "accepted 2015-02-24 10:16 ET, before the close",
+   "title": "Halliburton Company, FY2014 Form 10-K (accession 0000045012-15-000040)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501215000040/hal_12312014-10k.htm",
+   "supports": "the FY2014 history vintage: 2010-2014; the business and demand sentences"
+  },
+  {
+   "id": "HL50",
+   "published": "2015-01-20",
+   "filed": "accepted 2015-01-20 15:22 ET, before the close",
+   "title": "Halliburton Company, Q4 and full-year 2014 results (8-K) (accession 0000045012-15-000035)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501215000035/hal_12312014-er8k.htm",
+   "supports": "the Q4 2014 print and the 2014 figures"
+  },
+  {
+   "id": "HL45",
+   "published": "2014-02-07",
+   "filed": "accepted 2014-02-07 11:18 ET, before the close",
+   "title": "Halliburton Company, FY2013 Form 10-K (accession 0000045012-14-000069)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501214000069/hal-12312013x10k.htm",
+   "supports": "the FY2013 history vintage: 2009-2013; the business and demand sentences"
+  },
+  {
+   "id": "HL44",
+   "published": "2014-01-21",
+   "filed": "accepted 2014-01-21 14:57 ET, before the close",
+   "title": "Halliburton Company, Q4 and full-year 2013 results (8-K) (accession 0000045012-14-000066)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501214000066/hal_12312013-er8k.htm",
+   "supports": "the Q4 2013 print, the 2013 figures, 2012 and 2013 without items and the $0.15 quarterly dividend"
+  },
+  {
+   "id": "HL74",
+   "published": "2019-04-22",
+   "filed": "accepted 2019-04-22 15:28 ET, before the close",
+   "title": "Halliburton Company, Q1 2019 results (8-K) (accession 0000045012-19-000081)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501219000081/hal_03312019-er8k.htm",
+   "supports": "the Q1 2019 print"
+  },
+  {
+   "id": "HL48",
+   "published": "2014-10-21",
+   "filed": "accepted 2014-10-20 16:38 ET, after the close: counted from the next trading day",
+   "title": "Halliburton Company, Q3 2014 results (8-K) (accession 0000045012-14-000338)",
+   "url": "https://www.sec.gov/Archives/edgar/data/45012/000004501214000338/hal_09302014-er8k.htm",
+   "supports": "the Q3 2014 print and the 20% dividend increase"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-04-23",
+   "title": "Yahoo Finance daily prices, Halliburton Company common stock (NYSE: HAL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/HAL/history",
+   "supports": "close $31.15 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY16 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

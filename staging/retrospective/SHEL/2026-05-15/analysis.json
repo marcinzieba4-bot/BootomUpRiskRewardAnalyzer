@@ -1,0 +1,260 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SHEL",
+ "company": "Shell plc",
+ "as_of": "2026-05-15",
+ "price_date": "2026-05-15",
+ "price": 85.36,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Shell is an international energy company engaged in the principal aspects of the energy and petrochemical industries and reports its business through the following segments: Integrated Gas, Upstream, Marketing, Chemicals and Products, Renewables and Energy Solutions, and Corporate.'; 'We are exposed to fluctuating prices of crude oil, natural gas, oil products, chemicals and power.' 'We seek to differentiate our services and products, though many of our products are competing in commodity-type markets.'; and among its risk factors 'Climate change and the energy transition pose multiple risks to Shell, including declines in the demand for and prices of our products, commercial risks from growing our low-carbon business, and adverse litigation and regulatory developments.' (its own FY2025 20-F); the report calls neither the business cyclical nor itself a commodity business (its one 'cyclical' is of its balance sheet: 'counter-cyclical opportunities'), though prices move its earnings; of the live themes, CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names an oil and gas producer, and the FY2025 20-F does not contain the words streaming or obesity and uses the word cloud only of fire safety ('cloud vapour ignition') and uses the word e-commerce only of the company's own ordering platforms and a director's career ('continuous improvement of e-commerce platforms') and uses the word blockchain only of an aviation-fuel booking platform ('blockchain-powered sustainable aviation fuel (SAF) book-and-claim solutions') and uses the word generative AI of how companies work, not as a substitute for fuels ('the mainstream arrival of generative AI has the ability to modify how companies improve efficiency and where they compete'); GENAI's 'mobility' is the ride itself, not the fuel stations this company calls Mobility; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the climate risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Shell (the registry's market evidence, of 2020-08-31, is 'ExxonMobil removed from the Dow Jones Industrial Average': it does not name Shell; the FY2025 20-F says of its own shares what could happen, not that it has: 'Certain investors have decided to divest their interest in fossil fuel companies and, if this were to increase significantly, this could have a material adverse effect on the price of our securities and our ability to access capital markets.'); EV is live from 2020-01-01 and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the same report's words on electric vehicles put it on the watch list, with no dated evidence that the market prices it for Shell; shown only, no field: capital investment plan: 'We plan cash capital expenditure within the range of $20--22 billion per year between 2025 and 2028, with $21 billion in 2025.' (FY2025 20-F); share buybacks: 'We returned $8.5 billion to our shareholders through dividends and $13.9 billion through share buybacks in 2025.' (FY2025 20-F); UK North Sea: 'In December 2025, we and Equinor ASA completed a deal to combine our UK offshore oil and gas operations to form a new company Adura, which is a 50:50 joint venture.' (FY2025 20-F); ARC Resources: 'has entered into a definitive agreement to acquire ARC Resources Ltd. (TSX: ARX), an energy company focused on the Montney shale basin in British Columbia and Alberta, Canada.' (6-K of 2026-04-27); results update: 'Income attributable to Shell plc shareholders was driven by the same factors as Adjusted Earnings and includes the impact of identified items and a current cost of supplies adjustment of $1.2 billion.' (Q1 2026 release); Middle East: 'Total oil and gas production, compared with the fourth quarter 2025, decreased by 4% mainly due to the impact of the Middle East conflict on Qatari volumes.' (Q1 2026 release)",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Shell's own FY2025 20-F names as a risk factor 'Climate change and the energy transition pose multiple risks to Shell, including declines in the demand for and prices of our products, commercial risks from growing our low-carbon business, and adverse litigation and regulatory developments.' and says 'Changing customer sentiment in some markets favouring the use of renewable and sustainable energy products may reduce demand for our oil and gas products.' Of its lower-carbon businesses: 'The Renewables and Energy Solutions segment includes renewable power generation; the marketing, trading and optimisation of power and pipeline gas; and carbon credits.' The stock trades at 14.2x FY26E — near its own median. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Shell's reserves and refining specifically."
+   },
+   {
+    "theme": "EV",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the theme's scope names fuel retail, and Shell's own FY2025 20-F says 'Shell Mobility is one of the world's largest mobility retailers by number of sites, with more than 40,000 Shell-branded mobility sites, including service stations, in more than 80 markets at the end of 2025.' and, of its customers' move to other fuels, 'We are helping customers across different sectors to decarbonise their use of energy, for example by substituting the use of coal with LNG, replacing internal combustion engine vehicles with electric vehicles, transitioning heavy-duty transport to drop-in fuels and, in the future, converting to hydrogen and its derivatives if viable.' Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing electric vehicles into Shell's fuel sales specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'Shell is an international energy company engaged in the principal aspects of the energy and petrochemical industries and reports its business through the following segments: Integrated Gas, Upstream, Marketing, Chemicals and Products, Renewables and Energy Solutions, and Corporate.'; 'We are exposed to fluctuating prices of crude oil, natural gas, oil products, chemicals and power.' 'We seek to differentiate our services and products, though many of our products are competing in commodity-type markets.'; and among its risk factors 'Climate change and the energy transition pose multiple risks to Shell, including declines in the demand for and prices of our products, commercial risks from growing our low-carbon business, and adverse litigation and regulatory developments.' (its own FY2025 20-F); the report calls neither the business cyclical nor itself a commodity business (its one 'cyclical' is of its balance sheet: 'counter-cyclical opportunities'), though prices move its earnings; of the live themes, CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names an oil and gas producer, and the FY2025 20-F does not contain the words streaming or obesity and uses the word cloud only of fire safety ('cloud vapour ignition') and uses the word e-commerce only of the company's own ordering platforms and a director's career ('continuous improvement of e-commerce platforms') and uses the word blockchain only of an aviation-fuel booking platform ('blockchain-powered sustainable aviation fuel (SAF) book-and-claim solutions') and uses the word generative AI of how companies work, not as a substitute for fuels ('the mainstream arrival of generative AI has the ability to modify how companies improve efficiency and where they compete'); GENAI's 'mobility' is the ride itself, not the fuel stations this company calls Mobility; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the climate risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Shell (the registry's market evidence, of 2020-08-31, is 'ExxonMobil removed from the Dow Jones Industrial Average': it does not name Shell; the FY2025 20-F says of its own shares what could happen, not that it has: 'Certain investors have decided to divest their interest in fossil fuel companies and, if this were to increase significantly, this could have a material adverse effect on the price of our securities and our ability to access capital markets.'); EV is live from 2020-01-01 and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the same report's words on electric vehicles put it on the watch list, with no dated evidence that the market prices it for Shell; shown only, no field: capital investment plan: 'We plan cash capital expenditure within the range of $20--22 billion per year between 2025 and 2028, with $21 billion in 2025.' (FY2025 20-F); share buybacks: 'We returned $8.5 billion to our shareholders through dividends and $13.9 billion through share buybacks in 2025.' (FY2025 20-F); UK North Sea: 'In December 2025, we and Equinor ASA completed a deal to combine our UK offshore oil and gas operations to form a new company Adura, which is a 50:50 joint venture.' (FY2025 20-F); ARC Resources: 'has entered into a definitive agreement to acquire ARC Resources Ltd. (TSX: ARX), an energy company focused on the Montney shale basin in British Columbia and Alberta, Canada.' (6-K of 2026-04-27); results update: 'Income attributable to Shell plc shareholders was driven by the same factors as Adjusted Earnings and includes the impact of identified items and a current cost of supplies adjustment of $1.2 billion.' (Q1 2026 release); Middle East: 'Total oil and gas production, compared with the fourth quarter 2025, decreased by 4% mainly due to the impact of the Middle East conflict on Qatari volumes.' (Q1 2026 release). durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.62x; +42% to EPP floor; model-vs-market gap -0.17; conservative 2yr -5%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.62,
+  "ratio_b_fmt": "1.62x",
+  "epp": 60.0,
+  "epp_gap_pct": 42.3,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.0,
+  "sca": 0.155,
+  "adj_composite": 2.055,
+  "market_composite": 2.23,
+  "adj_gap": -0.17,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": -4.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.49,
+    "pe": 5.1,
+    "price": 8,
+    "desc": "EPS -50.1%/yr (worst year FY16-FY25 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.48,
+    "pe": 12.2,
+    "price": 79,
+    "desc": "EPS +3.9%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 8.64,
+    "pe": 15.4,
+    "price": 133,
+    "desc": "EPS +20.0%/yr (FY16-FY25 ex-FY20 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 28.97,
+    "pe": 19.2,
+    "price": 556,
+    "desc": "EPS +119.7%/yr (best 2-yr run FY16-FY25 ex-FY20); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.62,
+   "epp_gap_pct": 42.3,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -4.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.87,
+   "epp_gap_pct": 42.3,
+   "adj_gap": 0.34,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -4.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.99,
+   "epp_gap_pct": 42.3,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.5,
+   "epp_gap_pct": 42.3,
+   "adj_gap": -0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -4.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.8,
+   "epp_gap_pct": 42.3,
+   "adj_gap": -0.2,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -4.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.62,
+   "epp_gap_pct": 42.3,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -4.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.62,
+   "epp_gap_pct": 9.4,
+   "adj_gap": -0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -4.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.62,
+   "epp_gap_pct": 42.3,
+   "adj_gap": -0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -4.9,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "SHEL (retrospective, 2026-05-15) ◐ WATCHLIST — Ratio B 1.62x (90.6% downside to Bear $8 / +55.8% upside to Bull $133) | Adj composite 2.06 vs market 2.23: gap -0.17 [FAIRLY VALUED] | +42% above the EPP floor $60 (10x FY26E $6.00) | Conservative 2-yr case: -4.9% total (-2.4%/yr) | At 14.2x FY26E the 15% hurdle price $113 sits between the BASE and BULL cases; oil-equivalent production -3.0% in Q1 2026, forward revenues +0.7% (no Q2 2026 revenue guide, Q1 2026 revenue as reported); the energy transition and electric vehicles are live and company-acknowledged; no dated evidence ties the multiple to either.",
+ "sources": [
+  {
+   "id": "RS246",
+   "published": "2026-03-12",
+   "title": "Shell FY2025 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm",
+   "filed": "2026-03-12 08:06 ET, before the open",
+   "supports": "FY2025 history vintage: statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS230",
+   "published": "2025-03-25",
+   "title": "Shell FY2024 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696525000007/shel-20241231.htm",
+   "filed": "2025-03-25 07:05 ET, before the open",
+   "supports": "FY2024 history vintage: statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS216",
+   "published": "2024-03-14",
+   "title": "Shell FY2023 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696524000026/shel-20231231.htm",
+   "filed": "2024-03-14 07:09 ET, before the open",
+   "supports": "FY2023 history vintage: statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS202",
+   "published": "2023-03-09",
+   "title": "Shell FY2022 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696523000007/shel-20221231.htm",
+   "filed": "2023-03-09 06:06 ET, before the open",
+   "supports": "FY2022 history vintage: statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS189",
+   "published": "2022-03-10",
+   "title": "Shell FY2021 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696522000012/shel-20211231.htm",
+   "filed": "2022-03-10 06:44 ET, before the open",
+   "supports": "FY2021 history vintage: statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS166",
+   "published": "2021-03-11",
+   "title": "Royal Dutch Shell FY2020 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696521000025/rdsa-20201231.htm",
+   "filed": "2021-03-11 06:35 ET, before the open",
+   "supports": "FY2020 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS244",
+   "published": "2026-02-05",
+   "title": "Shell Q4 2025 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026005600/q42025exhibit992.htm",
+   "filed": "2026-02-05 06:17 ET, before the open",
+   "supports": "Q4 2025 results, volumes, capital expenditure"
+  },
+  {
+   "id": "RS250",
+   "published": "2026-05-07",
+   "title": "Shell Q1 2026 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026031628/quarterlyexhibit992-q12026.htm",
+   "filed": "2026-05-07 06:15 ET, before the open",
+   "supports": "Q1 2026 results, volumes, capital expenditure"
+  },
+  {
+   "id": "RS251",
+   "published": "2026-05-07",
+   "title": "Shell Q1 2026 interim dividend (6-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326003121/exh_991.htm",
+   "filed": "2026-05-07 08:46 ET, before the open",
+   "supports": "the Q1 2026 interim dividend per share"
+  },
+  {
+   "id": "RS249",
+   "published": "2026-04-27",
+   "title": "Shell, agreement to acquire ARC Resources (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184326002729/f6k_042726.htm",
+   "filed": "2026-04-27 12:03 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  {
+   "id": "C0",
+   "published": "2026-05-15",
+   "title": "Yahoo Finance daily prices, the NYSE: SHEL history and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SHEL/history",
+   "supports": "close $85.36 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY20 P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2028 after 2026 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

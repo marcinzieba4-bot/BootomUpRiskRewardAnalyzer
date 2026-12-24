@@ -185,31 +185,164 @@ def correct_adr_quotes(symbol, data):
     return data
 
 
-def add_unlisted_factor(symbol, data):
-    """Give SAN.PA the split event Yahoo's series needs and does not list, in the decoded chart only (the cache stays intact).
+# Factors Yahoo has divided a European series by without listing an event: symbol -> (first day on the new basis, factor, whether Yahoo's
+# dividends before that day are still the declared amounts).
+UNLISTED_FACTORS = {
+    "SAN.PA": (("2022-05-06", 1.005463, True),),
+    "SIE.DE": (("2013-07-08", 1.03196, True), ("2020-09-28", 1.109312, True)),
+    "MBG.DE": (("2021-12-10", 1.202288, True),),
+    "SU.PA": (("2007-03-12", 1.012041, False),),
+}
 
-    Sanofi distributed EUROAPI shares to its holders with an ex-date of 2022-05-06. Yahoo divides every close before that day by
-    1.005463 and books no event for it, so split_factor() could not give the close as traded. Times the factor, the closes are
-    whole cents and the yearly highs and lows are those of the 20-Fs (retro/README.md, "SNW"). Yahoo's dividends before that day
-    are the declared amounts, so they are put on the basis of the closes here.
+
+def add_unlisted_factor(symbol, data):
+    """Give a series the split events its closes need and Yahoo does not list, in the decoded chart only (the cache stays intact).
+
+    Without them split_factor() cannot give the close as traded. Dividends that Yahoo keeps at the declared amounts are put on the basis of the
+    closes here. A factor only recovers the price printed on the day; what it stands for is no fact for an earlier model.
+
+    SAN.PA: Sanofi distributed EUROAPI shares to its holders with an ex-date of 2022-05-06. Times the factor, the closes are whole cents and the
+    yearly highs and lows are those of the 20-Fs (retro/README.md, "SNW").
+    SIE.DE: OSRAM Licht (2013-07-08) and Siemens Energy (2020-09-28). Times the factors, all 4,783 closes from 2002 to 2020-09-25 are whole cents,
+    and so are the 1,590 after it as they stand. Closes before 2001-04-30 are also divided by 1.5 for that day's 3-for-2 split, which Yahoo does not
+    list either. It is not added: the 20-Fs from FY2001 on restate earlier prices and EPS for it, so both are on one basis for any date from 2002.
+    MBG.DE: Daimler Truck (2021-12-10). Times the factor, all 5,872 closes from 1999 are whole cents or half cents (the tick of those years).
+    SU.PA: a factor before 2007-03-12. Times it (and the 2-for-1 of 2011, which Yahoo lists), all closes from 2000 are whole cents. Yahoo's
+    dividends before that day are already on the basis of the closes.
     """
-    if symbol != "SAN.PA":
+    if symbol not in UNLISTED_FACTORS:
         return data
-    ex, factor = "2022-05-06", 1.005463
     offset = data["meta"]["gmtoffset"]
     day = lambda t: dt.datetime.fromtimestamp(t + offset, dt.timezone.utc).date().isoformat()
     events = data.setdefault("events", {})
     listed = [day(v["date"]) for v in events.get("splits", {}).values()]
-    if any("2022-04-01" <= d <= "2022-06-30" for d in listed):
-        raise ValueError(f"Yahoo now lists a SAN.PA factor itself ({listed}): remove this correction")
+    for ex, factor, declared in UNLISTED_FACTORS[symbol]:
+        if any(abs((dt.date.fromisoformat(d) - dt.date.fromisoformat(ex)).days) <= 55 for d in listed):
+            raise ValueError(f"Yahoo now lists a {symbol} factor itself ({listed}): remove this correction")
+        stamp = [t for t in data["timestamp"] if day(t) == ex]
+        if len(stamp) != 1:
+            raise ValueError(f"No {symbol} trading day on {ex}")
+        if declared:
+            for v in events.get("dividends", {}).values():
+                if day(v["date"]) < ex:
+                    v["amount"] /= factor
+        events.setdefault("splits", {})[str(stamp[0])] = {"date": stamp[0], "numerator": factor, "denominator": 1,
+                                                          "splitRatio": f"{factor}:1"}
+    return data
+
+
+# A distribution Yahoo books as a split at a factor that is not what the holders received: symbol -> (ex-date, factor listed, factor by the closes)
+MISSTATED_FACTORS = {"RTX": ("2020-04-03", 1.589, 1.6954)}
+
+
+def restate_factor(symbol, data):
+    """Set a factor Yahoo misstates to the value distributed, in the decoded chart only (the cache stays intact).
+
+    Quotes and dividends before the day are rescaled with it, so every close as traded stays what it was; only returns that cross the day change.
+    RTX: United Technologies distributed one Carrier share and half an Otis share on 2020-04-03. Yahoo books 1.589. The closes of 2020-04-02 are
+    $86.01, and $13.28 and $44.00 when issued: 86.01 / (86.01 - 13.28 - 22.00) = 1.6954. The company's total-return index confirms it. The 10-K for
+    2020 (0000101829-21-000008) prints -16.73% for the year; this factor gives -16.7%, Yahoo's -21.9%. Scoring only.
+    """
+    if symbol not in MISSTATED_FACTORS:
+        return data
+    ex, listed, factor = MISSTATED_FACTORS[symbol]
+    offset = data["meta"]["gmtoffset"]
+    day = lambda t: dt.datetime.fromtimestamp(t + offset, dt.timezone.utc).date().isoformat()
+    hits = [v for v in data.get("events", {}).get("splits", {}).values() if day(v["date"]) == ex]
+    if len(hits) != 1 or abs(hits[0]["numerator"] / hits[0]["denominator"] - listed) > 1e-6:
+        raise ValueError(f"Yahoo's {symbol} list no longer holds exactly one factor of {listed} on {ex} ({hits}): review this correction")
+    scale = listed / factor
+    before = [day(t) < ex for t in data["timestamp"]]
+    for key in ("open", "high", "low", "close"):
+        series = data["indicators"]["quote"][0][key]
+        data["indicators"]["quote"][0][key] = [x * scale if b and x is not None else x for x, b in zip(series, before)]
+    for v in data["events"].get("dividends", {}).values():
+        if day(v["date"]) < ex:
+            v["amount"] *= scale
+    hits[0].update(numerator=factor, denominator=1, splitRatio=f"{factor}:1")
+    return data
+
+
+# Dividends in Yahoo's lists that the company never paid: symbol -> (ex-date, amount as Yahoo lists it)
+UNPAID_DIVIDENDS = {"ENI.MI": ("2010-10-18", 0.3625), "SIE.DE": ("2010-02-08", 0.5341)}
+
+
+def drop_unpaid_dividend(symbol, data):
+    """Take one dividend the company never paid out of Yahoo's list, in the decoded chart only (the cache stays intact).
+
+    ENI.MI: Yahoo lists EUR 0.50 (2010-05-24), EUR 0.50 (2010-09-20) and EUR 0.3625 (2010-10-18) for 2010. Eni's 20-F for FY2010 (EN33 in
+    retro/facts/ENI.json) prints EUR 3,622M of dividends paid to its shareholders in 2010, EUR 1.00 on each of 3,622M shares, and a dividend of EUR 1.00
+    for the year; the releases of 2010-02-12 and 2010-07-28 (EN22, EN28) give the two payments of EUR 0.50. EUR 0.3625 is EUR 0.50 less
+    27.5%. Scoring only: no model reads dividends from Yahoo (retro/README.md, "ENI 2010-2013").
+    SIE.DE: Yahoo lists EUR 1.60 (2010-01-27) and EUR 0.534 (2010-02-08). The interim report for the six months to 2010-03-31 (6-K
+    0000950123-10-042522 of 2010-05-03) gives one dividend, EUR 1.60 a share for fiscal 2009, and EUR 1.388 billion paid to shareholders in the six
+    months, which is EUR 1.60 on some 867M shares. Scoring only.
+    """
+    if symbol not in UNPAID_DIVIDENDS:
+        return data
+    ex, amount = UNPAID_DIVIDENDS[symbol]
+    offset = data["meta"]["gmtoffset"]
+    divs = data.get("events", {}).get("dividends", {})
+    hits = [k for k, v in divs.items() if dt.datetime.fromtimestamp(v["date"] + offset, dt.timezone.utc).date().isoformat() == ex]
+    if len(hits) != 1 or abs(divs[hits[0]]["amount"] - amount) > 1e-3:
+        raise ValueError(f"Yahoo's {symbol} list no longer holds exactly one dividend of {amount} on {ex} "
+                         f"({[divs[k]['amount'] for k in hits]}): review this correction")
+    del divs[hits[0]]
+    return data
+
+
+def add_unlisted_dividend(symbol, data):
+    """Add the one dividend Shell paid that Yahoo's SHEL list lacks, in the decoded chart only (the cache stays intact).
+
+    Shell's interim dividend for the fourth quarter of 2021 was US$ 0.24 per ordinary share, $0.48 an ADS, with an ex-date of 2022-02-17 for the ADSs
+    (6-K 0001171843-22-000724 of 2022-02-03). Yahoo goes from 2021-11-10 to 2022-05-19 without it. Its other 27 dividends with ex-dates in 2018-2024 have the
+    amounts and dates that Shell's announcements give. Scoring only: no model reads dividends from Yahoo, and the source is dated after the models of
+    2018-2021, so it is in no fact sheet (retro/README.md, "SHEL 2018-2021").
+    """
+    if symbol != "SHEL":
+        return data
+    ex, amount = "2022-02-17", 0.48
+    offset = data["meta"]["gmtoffset"]
+    day = lambda t: dt.datetime.fromtimestamp(t + offset, dt.timezone.utc).date().isoformat()
+    divs = data.setdefault("events", {}).setdefault("dividends", {})
+    listed = [(day(v["date"]), v["amount"]) for v in divs.values() if "2022-02-01" <= day(v["date"]) <= "2022-03-31"]
+    if listed:
+        raise ValueError(f"Yahoo now lists a SHEL dividend for the fourth quarter of 2021 itself ({listed}): review this correction")
     stamp = [t for t in data["timestamp"] if day(t) == ex]
     if len(stamp) != 1:
-        raise ValueError(f"No SAN.PA trading day on {ex}")
-    for v in events.get("dividends", {}).values():
-        if day(v["date"]) < ex:
-            v["amount"] /= factor
-    events.setdefault("splits", {})[str(stamp[0])] = {"date": stamp[0], "numerator": factor, "denominator": 1,
-                                                      "splitRatio": "1.005463:1"}
+        raise ValueError(f"No SHEL trading day on {ex}: review this correction")
+    divs[str(stamp[0])] = {"amount": amount, "date": stamp[0]}
+    return data
+
+
+# One dividend in Yahoo's list that is not the amount the company declared: symbol -> (ex-date, amount listed, amount declared)
+MISSTATED_DIVIDENDS = {
+    "FER.MC": (("2023-07-05", 0.244, 0.2871),),
+    "ETN": (("2020-05-13", 0.073, 0.73),),
+    "SU.PA": (("2014-05-14", 2.292, 1.87), ("2018-05-02", 0.19, 2.20)),
+}
+
+
+def gross_dividend(symbol, data):
+    """Set each dividend that Yahoo's list misstates to the declared gross amount, in the decoded chart only (the cache stays intact).
+
+    FER.MC: Ferrovial SE announced a flexible dividend of EUR 0.2871 a share with an ex-date of 2023-07-05 (CNMV, other relevant information no. 23203 of
+    2023-06-22, FR131 in retro/facts/FER.json). Yahoo lists EUR 0.244 on that day: 85% of it, net of the 15% Dutch withholding tax. Yahoo's other amounts
+    equal the company's gross ones. Scoring only: no model reads dividends from Yahoo (retro/README.md, "FER 2022-2026").
+    ETN: Eaton's 10-Q for the second quarter of 2020 (0001551182-20-000167 of 2020-07-29) prints cash dividends declared of $0.73 per ordinary share for
+    the quarter and $1.46 for the half. Yahoo lists $0.073. Scoring only.
+    SU.PA: Schneider Electric's release of 2014-05-07 on its shareholders' meeting (FCECO033504_20140507.pdf on echanges.dila.gouv.fr) states a dividend
+    of EUR 1.87 a share, payable on 2014-05-19; Yahoo lists EUR 2.292. The Annual Report 2018 (se.com) states EUR 2.20 a share paid in 2018 for 2017;
+    Yahoo lists EUR 0.19. Scoring only.
+    """
+    offset = data["meta"]["gmtoffset"]
+    divs = data.get("events", {}).get("dividends", {})
+    for ex, listed, gross in MISSTATED_DIVIDENDS.get(symbol, ()):
+        hits = [k for k, v in divs.items() if dt.datetime.fromtimestamp(v["date"] + offset, dt.timezone.utc).date().isoformat() == ex]
+        if len(hits) != 1 or abs(divs[hits[0]]["amount"] - listed) > 1e-3:
+            raise ValueError(f"Yahoo's {symbol} list no longer holds exactly one dividend of {listed} on {ex} "
+                             f"({[divs[k]['amount'] for k in hits]}): review this correction")
+        divs[hits[0]]["amount"] = gross
     return data
 
 
@@ -235,7 +368,10 @@ def chart(symbol):
         with urllib.request.urlopen(req, timeout=30) as r, open(fp, "wb") as fh:
             fh.write(r.read())
     with open(fp, encoding="utf-8") as fh:
-        return add_unlisted_factor(symbol, correct_adr_quotes(symbol, json.load(fh)["chart"]["result"][0]))
+        data = json.load(fh)["chart"]["result"][0]
+    for repair in (correct_adr_quotes, drop_unpaid_dividend, restate_factor, add_unlisted_factor, add_unlisted_dividend, gross_dividend):
+        data = repair(symbol, data)
+    return data
 
 
 def split_factor(d, date):
@@ -249,6 +385,24 @@ def split_factor(d, date):
     return f
 
 
+def add_sandoz_distribution(symbol, data, divs):
+    """Add the Sandoz spin-off to the dividend list of NVS, for scoring only (the cache and chart() stay as they are).
+
+    Novartis distributed Sandoz Group AG on 2023-10-04, "with each holder receiving one Sandoz share for every five Novartis shares or one Sandoz
+    ADR for every five Novartis ADRs, held at the close of business on October 3, 2023" (Form 6-K of 2023-10-04, 0001171843-23-006034; NT90 in
+    retro/facts/NOT.json). Yahoo books no factor, split or dividend for it, so a return across that day would lack its value. The amount is the
+    first close of the Sandoz ADR (Yahoo's SDZNY, $26.52 on 2023-10-04) divided by five. No model reads this list (retro/README.md, "NOT 2022-2026").
+    """
+    if symbol != "NVS":
+        return divs
+    ex, amount = "2023-10-04", 26.52 / 5
+    day = lambda t: dt.datetime.fromtimestamp(t + data["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat()
+    listed = [day(v["date"]) for kind in data.get("events", {}).values() for v in kind.values()]
+    if any("2023-09-25" <= d <= "2023-10-15" for d in listed):
+        raise ValueError(f"Yahoo now lists an NVS event near {ex} itself: review this correction")
+    return sorted(divs + [(ex, amount)])
+
+
 def fetch_prices(symbol, as_traded=False):
     """{date: close} and [(ex_date, amount)] for the full history. as_traded undoes later splits, so a close is the
     price printed that day (point in time); returns are computed on the split-adjusted series."""
@@ -259,7 +413,7 @@ def fetch_prices(symbol, as_traded=False):
     if as_traded:
         closes = {k: c * split_factor(d, k) for k, c in closes.items()}
     divs = sorted((day(v["date"]), v["amount"]) for v in d.get("events", {}).get("dividends", {}).values())
-    return closes, divs
+    return closes, add_sandoz_distribution(symbol, d, divs)
 
 
 def close_on_or_before(closes, date):
@@ -495,12 +649,19 @@ def cmd_index():
                               "call_hit_2y": (o.get("call_check_2y") or {}).get("hit")}
         rows.append(row)
     os.makedirs(ARCHIVE, exist_ok=True)
-    with open(INDEX, "w", encoding="utf-8") as fh:
-        json.dump({"_doc": "Index of point-in-time retrospective analyses (retro/retro_tool.py). "
-                           "'outcome' is hindsight and is filled in separately.",
-                   "updated": dt.date.today().isoformat(), "count": len(rows), "entries": rows},
-                  fh, ensure_ascii=False, indent=1)
+    write_index(rows)
     return rows
+
+
+def write_index(rows):
+    """One entry per line: indented, the file nears GitHub's limit of 100 MiB at 140,000 entries."""
+    head = {"_doc": "Index of point-in-time retrospective analyses (retro/retro_tool.py). "
+                    "'outcome' is hindsight and is filled in separately.",
+            "updated": dt.date.today().isoformat(), "count": len(rows)}
+    with open(INDEX, "w", encoding="utf-8") as fh:
+        fh.write("{\n" + "".join(f" {json.dumps(k)}: {json.dumps(v, ensure_ascii=False)},\n" for k, v in head.items()) + ' "entries": [')
+        fh.write(",".join("\n  " + json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in rows))
+        fh.write("\n ]\n}\n")
 
 
 def set_archive(path):
@@ -524,7 +685,7 @@ def cmd_series(ticker):
     # Match the most recent full report by source ID. An exhibit title
     # can omit the quarter or say "preliminary results" for the next one.
     print_ids = {}
-    if ticker.upper() in ("TTWO", "TMUS", "VZ", "T", "DTEGY", "EA"):
+    if ticker.upper() in ("TTWO", "TMUS", "VZ", "T", "DTEGY", "EA", "ADS", "MBG", "RHM"):
         path = os.path.join(ROOT, "retro", "facts", ticker.upper() + ".json")
         with open(path, encoding="utf-8") as fh:
             print_ids = {p["source"]: p["quarter"] for p in json.load(fh)["prints"]}

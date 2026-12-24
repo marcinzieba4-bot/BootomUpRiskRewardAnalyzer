@@ -1,0 +1,296 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SU",
+ "company": "Schneider Electric SE",
+ "as_of": "2021-11-26",
+ "price_date": "2021-11-26",
+ "price": 151.58,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electrical-equipment signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "electrical distribution, automation and control, critical power and cooling, sold worldwide to builders, industry, utilities and data centres; the company sees its end-markets in cycles: 'Les marchés industriels en milieu et fin de cycle devraient rester en difficulté à court terme' (translation: mid- and late-cycle industrial markets should stay in difficulty in the short term; document d'enregistrement universel 2020, outlook for 2021); no disruption theme live on this date applies to an electrical-equipment company: OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document d'enregistrement universel 2020 names cloud and service providers as customers whose data centres the company equips, and the cloud in its risk factors as a driver of digitalization, not as a substitute for its electrical equipment; ECOMMERCE to physical shops and consumer distribution; the document d'enregistrement universel 2020 says that electronic commerce is 25% of the company's sales through distribution and up more than 20% in 2020; its risk factors name it because it makes prices and markets more regional and global; STREAMING to television networks and pay-TV, which the company does not run; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the document d'enregistrement universel 2020 names the energy transition among the changes the company answers, with oil and gas as one customer group; EV to combustion powertrains, auto parts and fuel retail, none of which the company sells; the document d'enregistrement universel 2020 counts charging stations for electric vehicles among its products; CRYPTO to payment networks, banks and exchanges, none of which the company runs; the document d'enregistrement universel 2020 does not name it, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "electrical distribution, automation and control, critical power and cooling, sold worldwide to builders, industry, utilities and data centres; the company sees its end-markets in cycles: 'Les marchés industriels en milieu et fin de cycle devraient rester en difficulté à court terme' (translation: mid- and late-cycle industrial markets should stay in difficulty in the short term; document d'enregistrement universel 2020, outlook for 2021); no disruption theme live on this date applies to an electrical-equipment company: OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document d'enregistrement universel 2020 names cloud and service providers as customers whose data centres the company equips, and the cloud in its risk factors as a driver of digitalization, not as a substitute for its electrical equipment; ECOMMERCE to physical shops and consumer distribution; the document d'enregistrement universel 2020 says that electronic commerce is 25% of the company's sales through distribution and up more than 20% in 2020; its risk factors name it because it makes prices and markets more regional and global; STREAMING to television networks and pay-TV, which the company does not run; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the document d'enregistrement universel 2020 names the energy transition among the changes the company answers, with oil and gas as one customer group; EV to combustion powertrains, auto parts and fuel retail, none of which the company sells; the document d'enregistrement universel 2020 counts charging stations for electric vehicles among its products; CRYPTO to payment networks, banks and exchanges, none of which the company runs; the document d'enregistrement universel 2020 does not name it, so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; +147% to EPP floor; model-vs-market gap -0.70; conservative 2yr -28%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 61.36,
+  "epp_gap_pct": 147.0,
+  "epp_adj": -0.2,
+  "proxy_composite": 3.15,
+  "sca": 0.1,
+  "adj_composite": 3.05,
+  "market_composite": 3.75,
+  "adj_gap": -0.7,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -27.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.72,
+    "pe": 13.0,
+    "price": 48,
+    "desc": "EPS -11.3%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.76,
+    "pe": 16.4,
+    "price": 111,
+    "desc": "EPS +19.7%/yr (FY21 organic objective + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.76,
+    "pe": 18.4,
+    "price": 124,
+    "desc": "EPS +19.7%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.76,
+    "pe": 24.7,
+    "price": 167,
+    "desc": "EPS +19.7%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 147.0,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 6.33,
+   "epp_gap_pct": 147.0,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 147.0,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 147.0,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 147.0,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 147.0,
+   "adj_gap": -0.4,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 100.7,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 147.0,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -27.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "SU (retrospective, 2021-11-26) ✕ AVOID — Ratio B infx (68.3% downside to Bear €48 / +-18.2% upside to Bull €124) | Adj composite 3.05 vs market 3.75: gap -0.70 [OVERVALUED] | +147% above the EPP floor €61 (13x FY21E €4.72) | Conservative 2-yr case: -27.5% total (-13.7%/yr) | At 32.1x FY21E the 15% hurdle price €200 sits above the BULL case; sales +11.8% in Q3 2021, forward revenues +11-13% (FY21 organic sales objective (third-quarter 2021 revenue release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SU147",
+   "published": "2021-03-24",
+   "filed": "filed with the AMF and announced 2021-03-23, no hour given, so used from the next trading day",
+   "title": "Schneider Electric document d'enregistrement universel 2020",
+   "url": "https://www.bnains.org/",
+   "supports": "accounts of 2019-2020, dividend, share prices"
+  },
+  {
+   "id": "SU143",
+   "published": "2021-02-11",
+   "filed": "release of 2021-02-11, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2020 annual results release",
+   "url": "https://www.se.com/",
+   "supports": "2020 results, adjusted EPS, Q4 2020 revenue, dividend, 2021 objectives"
+  },
+  {
+   "id": "SU129",
+   "published": "2020-02-20",
+   "filed": "release of 2020-02-20, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2019 annual results release",
+   "url": "https://www.se.com/",
+   "supports": "2019 results, adjusted EPS, Q4 2019 revenue, dividend, 2020 objectives"
+  },
+  {
+   "id": "SU108",
+   "published": "2018-02-15",
+   "filed": "release of 2018-02-15, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2017 annual results release",
+   "url": "https://www.se.com/",
+   "supports": "2017 results, adjusted EPS, Q4 2017 revenue, dividend, 2018 objectives"
+  },
+  {
+   "id": "SU87",
+   "published": "2016-02-17",
+   "filed": "release of 2016-02-17, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2015 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2015 results, adjusted EPS, Q4 2015 revenue, dividend, 2016 objectives"
+  },
+  {
+   "id": "SU76",
+   "published": "2015-02-19",
+   "filed": "accounts published with the release of 2015-02-19, no hour given, so used from the next trading day",
+   "title": "Schneider Electric consolidated accounts 2014",
+   "url": "https://www.se.com/",
+   "supports": "2014 income statement, cash flow, shares"
+  },
+  {
+   "id": "SU57",
+   "published": "2013-02-21",
+   "filed": "accounts published with the release of 2013-02-21, no hour given, so used from the next trading day",
+   "title": "Schneider Electric consolidated accounts 2012",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2012 income statement, cash flow, shares"
+  },
+  {
+   "id": "SU144",
+   "published": "2021-02-11",
+   "filed": "accounts published with the release of 2021-02-11, no hour given, so used from the next trading day",
+   "title": "Schneider Electric consolidated accounts 2020",
+   "url": "https://www.se.com/",
+   "supports": "2020 income statement, shares"
+  },
+  {
+   "id": "SU148",
+   "published": "2021-04-27",
+   "filed": "release of 2021-04-27, no hour given, so used from the next trading day",
+   "title": "Schneider Electric first-quarter 2021 revenue release",
+   "url": "https://www.se.com/",
+   "supports": "Q1 2021 revenue, 2021 objectives"
+  },
+  {
+   "id": "SU150",
+   "published": "2021-07-30",
+   "filed": "deposited with the register 2021-07-30, file stamped 09:00 on its publisher's server, public by that day's Paris close",
+   "title": "Schneider Electric first-half 2021 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2021 results, Q2 2021 revenue, 2021 objectives"
+  },
+  {
+   "id": "SU151",
+   "published": "2021-07-30",
+   "filed": "published with the release of 2021-07-30, public by that day's Paris close",
+   "title": "Schneider Electric half-year financial report to 30 June 2021",
+   "url": "https://www.se.com/",
+   "supports": "H1 2021 accounts"
+  },
+  {
+   "id": "SU152",
+   "published": "2021-10-27",
+   "filed": "release of 2021-10-27, no hour given, so used from the next trading day",
+   "title": "Schneider Electric third-quarter 2021 revenue release",
+   "url": "https://www.se.com/",
+   "supports": "Q3 2021 revenue, 2021 objectives"
+  },
+  {
+   "id": "SU124",
+   "published": "2019-07-25",
+   "filed": "release of 2019-07-25, no hour given, so used from the next trading day",
+   "title": "Schneider Electric first-half 2019 results release",
+   "url": "https://www.se.com/",
+   "supports": "H1 2019 results, Q2 2019 revenue, 2019 objectives"
+  },
+  {
+   "id": "SU140",
+   "published": "2020-10-22",
+   "filed": "release of 2020-10-22, no hour given, so used from the next trading day",
+   "title": "Schneider Electric third-quarter 2020 revenue release",
+   "url": "https://www.se.com/",
+   "supports": "Q3 2020 revenue, 2020 objectives"
+  },
+  {
+   "id": "SU47",
+   "published": "2011-08-01",
+   "filed": "published with the release of 2011-07-29, no hour given, so dated the next trading day",
+   "title": "Schneider Electric half-year financial report to 30 June 2011",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2011 accounts, share split"
+  },
+  {
+   "id": "SU72",
+   "published": "2014-07-30",
+   "filed": "accounts published with the release of 2014-07-30, no hour given, so used from the next trading day",
+   "title": "Schneider Electric half-year financial report to 30 June 2014",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2014 accounts, the company's new legal form"
+  },
+  {
+   "id": "W0",
+   "published": "2021-11-26",
+   "title": "Yahoo Finance daily prices, SU.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SU.PA/history",
+   "supports": "close €151.58 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2026 after 2021 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}

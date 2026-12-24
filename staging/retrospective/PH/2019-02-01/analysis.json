@@ -1,0 +1,279 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PH",
+ "company": "Parker-Hannifin Corporation",
+ "as_of": "2019-02-01",
+ "price_date": "2019-02-01",
+ "price": 164.39,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals with Parker's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: a diversified manufacturer that no 10-K to date calls cyclical. The FY2018 10-K: 'Parker-Hannifin Corporation is a leading worldwide diversified manufacturer of motion and control technologies and systems, providing precision engineered solutions for a wide variety of mobile, industrial and aerospace markets'; its risk factors: 'The Company may be subject to risks arising from uncertainty in worldwide and regional economic conditions'; no disruption theme in taxonomy_eras.json covers a diversified industrial on this date (OFFSHORE: lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing; CLOUD: public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing; ECOMMERCE: e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution; STREAMING: cord-cutting / streaming displaces linear TV networks and pay-TV bundles; ENERGY_TRANSITION: decarbonisation strands oil, gas and coal reserves and refining), so the watch list is empty; the FY2018 10-K does not use the word cloud, and Parker sells none of the products in that scope; ECOMMERCE's 'distribution' is read as the retail and consumer distribution it displaces, which Parker does not run: the FY2018 10-K says 'Diversified Industrial Segment products are marketed primarily through field sales employees and approximately 16,900 independent distributor locations throughout the world', and never uses the words e-commerce or online; Parker owns no networks and sells no pay-TV; Parker holds no oil, gas or coal reserves and refines nothing (oil and gas is one of the markets it sells to), and the FY2018 10-K's climate words name costs, not lost markets: 'Increased regulation of greenhouse gas emissions and other climate change concerns could subject the Company to additional costs and restrictions'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "DURABLE: a diversified manufacturer that no 10-K to date calls cyclical. The FY2018 10-K: 'Parker-Hannifin Corporation is a leading worldwide diversified manufacturer of motion and control technologies and systems, providing precision engineered solutions for a wide variety of mobile, industrial and aerospace markets'; its risk factors: 'The Company may be subject to risks arising from uncertainty in worldwide and regional economic conditions'; no disruption theme in taxonomy_eras.json covers a diversified industrial on this date (OFFSHORE: lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing; CLOUD: public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing; ECOMMERCE: e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution; STREAMING: cord-cutting / streaming displaces linear TV networks and pay-TV bundles; ENERGY_TRANSITION: decarbonisation strands oil, gas and coal reserves and refining), so the watch list is empty; the FY2018 10-K does not use the word cloud, and Parker sells none of the products in that scope; ECOMMERCE's 'distribution' is read as the retail and consumer distribution it displaces, which Parker does not run: the FY2018 10-K says 'Diversified Industrial Segment products are marketed primarily through field sales employees and approximately 16,900 independent distributor locations throughout the world', and never uses the words e-commerce or online; Parker owns no networks and sells no pay-TV; Parker holds no oil, gas or coal reserves and refines nothing (oil and gas is one of the markets it sells to), and the FY2018 10-K's climate words name costs, not lost markets: 'Increased regulation of greenhouse gas emissions and other climate change concerns could subject the Company to additional costs and restrictions'. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.75x; +18% to EPP floor; model-vs-market gap +0.12; conservative 2yr +24%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.75,
+  "ratio_b_fmt": "0.75x",
+  "epp": 139.2,
+  "epp_gap_pct": 18.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.1,
+  "sca": 0.181,
+  "adj_composite": 2.281,
+  "market_composite": 2.16,
+  "adj_gap": 0.12,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 23.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 8.37,
+    "pe": 11.2,
+    "price": 94,
+    "desc": "EPS -15.0%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 13.64,
+    "pe": 15.4,
+    "price": 210,
+    "desc": "EPS +8.4%/yr (FY19 sales guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 15.15,
+    "pe": 17.0,
+    "price": 258,
+    "desc": "EPS +14.3%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 25.42,
+    "pe": 18.1,
+    "price": 460,
+    "desc": "EPS +48.0%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.75,
+   "epp_gap_pct": 18.1,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 23.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.47,
+   "epp_gap_pct": 18.1,
+   "adj_gap": 0.42,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 23.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.16,
+   "epp_gap_pct": 18.1,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 23.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.67,
+   "epp_gap_pct": 18.1,
+   "adj_gap": 0.2,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 23.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.86,
+   "epp_gap_pct": 18.1,
+   "adj_gap": 0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 23.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.75,
+   "epp_gap_pct": 18.1,
+   "adj_gap": 0.42,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 23.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.75,
+   "epp_gap_pct": -5.5,
+   "adj_gap": 0.32,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 23.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.75,
+   "epp_gap_pct": 18.1,
+   "adj_gap": 0.38,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 23.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "PH (retrospective, 2019-02-01) ◎ ACCUMULATE — Ratio B 0.75x (42.8% downside to Bear $94 / +56.9% upside to Bull $258) | Adj composite 2.28 vs market 2.16: gap +0.12 [FAIRLY VALUED] | +18% above the EPP floor $139 (12x FY19E $11.60) | Conservative 2-yr case: +23.7% total (+11.9%/yr) | At 14.2x FY19E the 15% hurdle price $217 sits between the BASE and BULL cases; Diversified Industrial North America sales +4.3% and Diversified Industrial International sales -2.5% in Q2 FY19, forward revenues -0.4% to +2% (FY19 sales guide); no theme in the registry is live for a diversified industrial on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PN66",
+   "published": "2018-08-24",
+   "filed": "accepted 2018-08-24 14:00 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2018 Form 10-K (accession 0000076334-18-000087)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633418000087/ph630201810-k.htm",
+   "supports": "the FY2018 history vintage: fiscal 2014-2018; the dividend rate of $3.04 a year"
+  },
+  {
+   "id": "PN65",
+   "published": "2018-08-02",
+   "filed": "accepted 2018-08-02 09:20 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2018 results (8-K, exhibits 99.1 and 99.2) (accession 0000076334-18-000069)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633418000069/coverform8-k4qfy18.htm",
+   "supports": "the Q4 FY18 print, the FY2018 figures, the first FY2019 ranges and the dividend of $0.76 a quarter"
+  },
+  {
+   "id": "PN60",
+   "published": "2017-08-03",
+   "filed": "accepted 2017-08-03 09:13 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2017 results (8-K, exhibits 99.1 and 99.2) (accession 0000076334-17-000073)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633417000073/coverform8-k4qfy17.htm",
+   "supports": "the Q4 FY17 print, the FY2017 figures and the first FY2018 ranges"
+  },
+  {
+   "id": "PN55",
+   "published": "2016-08-04",
+   "filed": "accepted 2016-08-04 08:58 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2016 results (8-K, exhibits 99.1 and 99.2) (accession 0000076334-16-000168)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633416000168/coverform8-k4qfy16.htm",
+   "supports": "the Q4 FY16 print, the FY2016 figures and the first FY2017 ranges"
+  },
+  {
+   "id": "PN50",
+   "published": "2015-08-04",
+   "filed": "accepted 2015-08-04 09:20 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2015 results (8-K, exhibits 99.1 and 99.2) (accession 0000076334-15-000055)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633415000055/form8-k4qfy15.htm",
+   "supports": "the Q4 FY15 print, the FY2015 figures and the first FY2016 ranges"
+  },
+  {
+   "id": "PN61",
+   "published": "2017-08-25",
+   "filed": "accepted 2017-08-25 11:07 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2017 Form 10-K (accession 0000076334-17-000095)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633417000095/ph630201710-k.htm",
+   "supports": "the FY2017 history vintage: fiscal 2013-2017; the dividend rate of $2.64 a year"
+  },
+  {
+   "id": "PN45",
+   "published": "2014-08-06",
+   "filed": "accepted 2014-08-06 09:28 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2014 results (8-K, exhibits 99.1 and 99.2) (accession 0000076334-14-000075)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633414000075/form8-k4qfy14.htm",
+   "supports": "the Q4 FY14 print, the FY2014 figures, adjusted EPS for fiscal 2014 and 2013, and the first FY2015 ranges"
+  },
+  {
+   "id": "PN56",
+   "published": "2016-08-26",
+   "filed": "accepted 2016-08-26 09:46 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2016 Form 10-K (accession 0000076334-16-000196)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633416000196/ph630201610-k.htm",
+   "supports": "the FY2016 history vintage: fiscal 2012-2016; the dividend rate of $2.52 a year"
+  },
+  {
+   "id": "PN51",
+   "published": "2015-08-26",
+   "filed": "accepted 2015-08-26 10:59 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2015 Form 10-K, exhibit 13 (accession 0000076334-15-000079)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633415000079/ph630201510k.htm",
+   "supports": "the FY2015 history vintage: fiscal 2011-2015; the dividend rate of $2.52 a year"
+  },
+  {
+   "id": "PN46",
+   "published": "2014-08-22",
+   "filed": "accepted 2014-08-22 11:33 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2014 Form 10-K, exhibit 13 (accession 0000076334-14-000114)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633414000114/ph630201410k.htm",
+   "supports": "the FY2014 history vintage: fiscal 2010-2014; the dividend rate of $1.92 a year"
+  },
+  {
+   "id": "PN41",
+   "published": "2013-08-29",
+   "filed": "accepted 2013-08-29 11:03 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2013 Form 10-K, exhibit 13 (accession 0000076334-13-000157)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633413000157/ph630201310k.htm",
+   "supports": "the FY2013 history vintage: fiscal 2009-2013; the dividend rate of $1.80 a year"
+  },
+  {
+   "id": "PN67",
+   "published": "2018-11-01",
+   "filed": "accepted 2018-11-01 08:45 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q1 FY2019 results (8-K, exhibits 99.1 and 99.2) (accession 0000076334-18-000115)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633418000115/coverform8-k1qfy19.htm",
+   "supports": "the Q1 FY19 print and the raised FY2019 ranges"
+  },
+  {
+   "id": "PN68",
+   "published": "2019-01-31",
+   "filed": "accepted 2019-01-31 08:36 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q2 FY2019 results (8-K, exhibits 99.1 and 99.2) (accession 0000076334-19-000012)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000007633419000012/coverform8-k2qfy19.htm",
+   "supports": "the Q2 FY19 print, the raised FY2019 EPS range and the lowered sales range"
+  },
+  {
+   "id": "PN10",
+   "published": "2007-08-29",
+   "filed": "accepted 2007-08-29 14:19 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2007 Form 10-K, exhibit 13 (accession 0001193125-07-191627)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312507191627/d10k.htm",
+   "supports": "the FY2007 history vintage: fiscal 2003-2007; EPS after the 3-for-2 split for fiscal 2005-2007; rule T's fiscal 2006 and 2007 changes"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-02-01",
+   "title": "Yahoo Finance daily prices, Parker-Hannifin Corporation common stock (NYSE: PH) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PH/history",
+   "supports": "close $164.39 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2009-02-02 (days before 2007-10-02 adjusted for the 3-for-2 split)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

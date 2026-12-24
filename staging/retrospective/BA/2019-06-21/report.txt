@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  BA  ·  The Boeing Company  ·  $371.84  ·  RETROSPECTIVE as of 2019-06-21
+  Signal: ◐ WATCHLIST   Ratio B: 1.19x   Adj gap: -1.05  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2019-06-21; latest print Q1 2019 (Apr 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Business segment             FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial Airplanes      $    59.5  $  59.5  $  64.9      +0.0      +5.4
+    +4.7% revenues in FY18
+  Defense, Space & Securit  $    22.7  $  22.7  $  24.8      +0.0      +2.1
+    +12.8% revenues in FY18
+  Global Services           $    16.7  $  16.7  $  18.2      +0.0      +1.5
+    +16.7% revenues in FY18
+  Boeing Capital            $     0.3  $   0.3  $   0.3      +0.0      +0.0
+    -10.7% revenues in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    99.2  $  99.2  $ 108.2      +0.0      +9.0
+  FY2019E = FY18 $101.13B × (1 − 2.0%: no FY19 revenue guide in numbers, Q1 2019 growth, applied to the year); split pro rata to FY18 revenues by segment (FY2018 10-K; unallocated items and eliminations left out)
+  Q1 2019 (Apr 24): revenues $22.92B -2.0%; contractual backlog -0.6%; commercial deliveries -19.0%;
+  operating margin 10.25% (-204.1bp); diluted EPS $3.75 vs $4.15 (-9.6%), diluted EPS (GAAP)
+  Contractual backlog $459.0B at the quarter's end against $461.7B at March 31, 2018 (Q1 2018 release) (-0.6%); 149 commercial airplanes delivered against 184 a year earlier (-19.0%); earnings from operations $2,350M against $2,875M; the release on the quarter: 'reflecting lower 737 deliveries partially offset by higher defense and services volume'
+  FY19: no guide in numbers stands; the Q1 2019 release: 'The previously issued 2019 financial guidance does not reflect 737 MAX impacts'; 'Due to the uncertainty of the timing and conditions surrounding return to service of the 737 MAX fleet, new guidance will be issued at a future date'
+
+  FY2019E EPS check:  $99.2B × 11.5% pre-tax × (1−9.9%) ÷ 0.572B  =  $17.92  (FY2019E: no EPS guide in numbers, FY18's $17.85 stands)
+  FY2021E BEAR check: $99.2B × 11.5% ÷ 0.547B  =  $18.74  (scenario $17.85)
+  FY2021E BULL check: $108.2B × 11.9% ÷ 0.547B  =  $21.15  (scenario $25.25)
+  Every 1pp of pre-tax margin ≈ $1.56 EPS ≈ $26/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Contractual backlog growth         -24.0%  ≥-12.0%    ≥0.0%   ≥53.0%     -0.6%  ◦ BASE  ██░░
+  Revenue growth                     -27.0%  ≥-11.0%    ≥4.0%   ≥29.0%     -2.0%  ◦ BASE  ██░░
+  Commercial deliveries growth       -60.0%  ≥-28.0%    ≥5.0%   ≥49.0%    -19.0%  ◦ BASE  ██░░
+  Diluted EPS growth                 -78.0%  ≥-33.0%   ≥12.0%  ≥117.0%     -9.6%  ◦ BASE  ██░░
+  Operating margin change           -1570.0bp  ≥-760.0bp  ≥60.0bp  ≥330.0bp  -204.1bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   2.85 / 4.00  (back-solved from $372 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.80  →  Gap -1.05  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 revenues +7.6%, contractual backlog +1.1%, commercial deliveries +5.6%; Q1 operating margin 10.25% (-204.1bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.8x FY19E vs a 16.8x 9.5-yr ex-FY09 median (94th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY19 revenue guide in numbers, Q1 2019 growth -2% vs a 5.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY18 year-end cash, cash equivalents and short-term and other investments $8.564B, FY18 operating cash flow $15.322B, dividend $8.22 a year, common shares repurchased $9,000M in 2018 (FY2018 10-K)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Contractual backlog growth           -0.6%    -24.0%  -23.4%  Orders stop replacing deliveries
+  Revenue growth                       -2.0%    -27.0%  -25.0%  Deliveries and program volume fall
+  Commercial deliveries growth        -19.0%    -60.0%  -41.0%  Airlines defer or lines stop
+  Diluted EPS growth                   -9.6%    -78.0%  -68.4%  Program charges and R&D take profit
+  Operating margin change           -204.1bp  -1570.0bp  -1365.9bp  Program margins slip
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers aircraft or defense
+
+  Bear composite:  1.00  →  Bear scenario price: ~$276  (model)  /  $243 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: contractual backlog growth went from -1.7% (Q4 2018) to -0.6% (Q1 2019);
+  the bear case needs orders to stop replacing deliveries (-19.0% now) while
+  program margins slip. The 10-K says airline customers
+  may seek to postpone or cancel orders, and ties demand to traffic growth.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $17.85  (FY2019E: no EPS guide in numbers, FY18's $17.85 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2010 12.6x, 2011 11.9x, 2012 13.2x, 2013 12.4x, 2014 16.0x, 2015 16.9x, 2016 13.8x, 2017 11.3x, 2018 16.5x, 2019 17.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $232/share
+  Current $372 vs Updated EPP $232:  +60%  ⚠ far above floor — large drawdown room
+  Bear $243 vs Updated EPP $232:  +5%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Contractual backlog growth                 -12.0      -11.4   BASE floor (vs -1 now)
+  Revenue growth                             -11.0       -9.0   BASE floor (vs -2 now)
+  Commercial deliveries growth               -28.0       -9.0   BASE floor (vs -19 now)
+  Diluted EPS growth                         -33.0      -23.4   BASE floor (vs -10 now)
+  Operating margin change                   -760.0     -555.9   BASE floor (vs -204 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $17.85 × (1+0.0%)² = $17.85
+  At 16x P/E (conservative):  $286/share
+  + Cumul. dividends (2yr):  +$16.93/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $286  (▼86 from $372)
+  Conservative total return:  -19% over 2yr  = -9%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (20.8x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2021E EPS of $22.18,
+  i.e. 11.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $292.47  –  $446.01  (at 52th pct of range)
+  Annual dividend:      $8.22/share  (yield 2.2%)
+  Realized vol (1yr):   30% annualized
+  Beta vs broad market: 1.31
+  1-sigma range (1yr):  $258  –  $485  ($372 ± 30%)
+  2-sigma range (1yr):  $145  –  $599
+  ────────────────────────────────────────────────────────────
+  Bear $243 requires:  ~1.1σ price move  (within normal vol range)
+  An aerospace and defense maker with a 1.3 beta: the stock is +26% off its December
+  low while contractual backlog growth went from -1.7% (Q4 2018) to -0.6% (Q1 2019).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       17.85  13.6x  $    243    17.6%      5.0%   +12.6pp  Flat EPS (worst year FY10-FY18, capped at 0%); P/E to its 10th pct
+  BASE       17.92  16.8x  $    301    61.5%     17.6%   +43.9pp  EPS +0.2%/yr (Q1 revenues + margin + buyback); P/E at its 9.5-yr ex-FY09 median
+  BULL       25.25  19.0x  $    480    17.6%     61.3%   -43.7pp  EPS +18.9%/yr (FY10-FY18 CAGR); P/E holds its 75th pct
+  XBULL      40.69  20.1x  $    818     3.3%     16.1%   -12.8pp  EPS +51.0%/yr (best 2-yr run FY10-FY18); P/E at its 90th pct
+
+  Proxy EV (2yr): $339  /  Market EV: $491  /  Current: $372
+  Conservative EV (2yr, ④): $286 + $16.93 divs = $303 total value
+  Downside (→ Bear $243): 34.6%   Upside (→ Bull $480): 29.1%   Ratio B 1.19x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $372 the market needs $492 in two years —
+  above the BULL case. That is a market composite of 2.85 against a model
+  read of 1.80: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.19x     +60%    -1.05  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.81x     +60%    -0.77  OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     2.72x     +60%    -1.27  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.00x     +60%    -0.96  OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.46x     +60%    -1.13  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.19x     +60%    -0.75  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.19x     +30%    -0.95  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.19x     +60%    -0.80  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2019 print (late July) — the next read on contractual backlog (-0.6% now) and the outlook
+  (2) Operating margin — -204.1bp in Q1 2019: program execution and development spending, what must hold if volume does not
+  (3) A new FY19 EPS guide, which the Q1 2019 release puts off to 'a future date'
+  (4) A FY19 revenue guide in numbers — none yet
+  (5) Capital return at 21x — 'The company repurchased 6.1 million shares for $2.3 billion in the quarter, all of which occurred prior to mid-March': management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $232  |  ADD below ~$256  |  TRIM above $480
+════════════════════════════════════════════════════════════════════════
+

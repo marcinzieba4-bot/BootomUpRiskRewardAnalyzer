@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  TSLA  ·  Tesla, Inc.  ·  $699.10  ·  RETROSPECTIVE as of 2021-08-06
+  Signal: ◉ BUY   Ratio B: 0.31x   Adj gap: +1.18  [UNDERVALUED]
+  Point-in-time: 6 sources, latest published 2021-08-06; latest print Q2 2021 (2021-07-27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Automotive                $  53.955  $53.955  $53.955    +0.000    +0.000
+    +30.8% revenues in FY2020
+  Energy generation and st  $   3.950  $ 3.950  $ 3.950    +0.000    +0.000
+    +30.2% revenues in FY2020
+  Services and other        $   4.568  $ 4.568  $ 4.568    +0.000    +0.000
+    +3.6% revenues in FY2020
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  62.473  $62.473  $62.473    +0.000    +0.000
+  FY2021E = FY2020 $31.536B × (1 + 98.1%: no FY21 revenue guide in numbers, Q2 2021 revenue as reported, applied to the year); split pro rata to FY2020 revenues (the 10-K's statement of operations)
+  Q2 2021 (2021-07-27): revenue $11.958B +98.1%; vehicle deliveries +121.5%;
+  automotive gross margin 28.4% (+297.5bp); operating margin 10.97% (+555.4bp); EPS $1.02 vs $0.10
+  Activity: 201,304 vehicles delivered vs 90,891, 206,421 produced; the vehicle average selling price 'declined by 2% YoY as Model S and Model X deliveries were reduced'; automotive revenue $10,206M vs $5,179M (regulatory credits $354M vs $428M), energy $801M vs $370M, services and other $951M vs $487M; operating income $1,312M vs $327M; EPS GAAP, diluted (the company's non-GAAP $1.45 adds back stock-based compensation, display only)
+  FY21: no revenue, EPS or margin guide in numbers (BASE takes Q2 2021 revenue growth as reported). Outlook: 'Over a multi-year horizon, we expect to achieve 50% average annual growth in vehicle deliveries. In some years we may grow faster, which we expect to be the case in 2021.' (TS74, 2021-07-27: an average over years not named, and 'faster' in 2021 is a one-sided bound, in vehicles and not in revenue: no field); 'We expect our operating margin will continue to grow over time, continuing to reach industry-leading levels with capacity expansion and localization plans underway.' (TS74: words only: no field); 'we currently expect our capital expenditures to be $4.50 to $6.00 billion in 2021 and in each of the next two fiscal years' (TS69: capital spending is a component: display only)
+
+  FY2021E EPS check:  $62.473B × 3.7% pre-tax × (1−25.3%) ÷ 1.119B  =  $1.53  (FY2021E: no EPS guide, FY20's GAAP $0.64 stands)
+  FY2023E BEAR check: $62.473B × 3.7% ÷ 1.119B  =  $1.53  (scenario $0.64)
+  FY2023E BULL check: $62.473B × 4.1% ÷ 1.119B  =  $1.69  (scenario $2.51)
+  Every 1pp of pre-tax margin ≈ $0.42 EPS ≈ $280/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Vehicle deliveries growth          +20.0%   ≥35.0%   ≥50.0%  ≥753.0%   +121.5%  ▲ BULL  ███░
+  Automotive gross margin change    -3790.0bp  ≥-1860.0bp  ≥60.0bp  ≥1910.0bp  +297.5bp  ▲ BULL  ███░
+  Revenue growth                     -41.0%   ≥15.0%   ≥71.0%  ≥387.0%    +98.1%  ▲ BULL  ███░
+  Opex growth less revenue          +114.0pp  ≤48.0pp  ≤-19.0pp  ≤-365.0pp   -30.9pp  ▲ BULL  ███░
+  Operating margin change           -2840.0bp  ≥-1190.0bp  ≥460.0bp  ≥9240.0bp  +555.4bp  ▲ BULL  ███░
+  EV shift: adoption less new rivals   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   1.47 / 4.00  (back-solved from $699 + 15% hurdle)
+  SCA adjustment:    +0.00  ·  EPP-distance adj -0.20  →  Adj composite 2.65  →  Gap +1.18  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY2020 revenue +28.3%; Q2 deliveries +121.5%, automotive gross margin 28.4%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 1092.3x FY21E vs a 670.3x 1.6-yr median (86th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    ·  Growth vs own history: no FY21 revenue guide in numbers, Q2 2021 revenue as reported +98.1%; no revenue change in the history to compare (one year: the bounds rule, 0)  (+0.00 × 20%  =  +0.000)
+    +  Cash and cash equivalents $16.2B (Q2 2021 update); digital assets (FY2020 10-K): 'we invested an aggregate $1.50 billion in bitcoin under this policy and may acquire and hold digital assets from time to time or long-term', no dividend; share issues and awards reach BASE only through the diluted share count (one count in the history: no term)  (+0.30 × 15%  =  +0.045)
+    +  EV adoption: battery-electric vehicles are Tesla's own product  (+0.20 × 10%  =  +0.020)
+    -  EV rivals (FY2020 10-K): established and new manufacturers enter the same market  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Vehicle deliveries growth          +121.5%    +20.0%  -101.5%  Demand or capacity stops the growth
+  Automotive gross margin change    +297.5bp  -3790.0bp  -4087.5bp  Price cuts and new plants outrun costs
+  Revenue growth                      +98.1%    -41.0%  -139.1%  Lower prices offset the added vehicles
+  Opex growth less revenue           -30.9pp  +114.0pp  +144.9pp  R&D and SG&A grow ahead of revenue
+  Operating margin change           +555.4bp  -2840.0bp  -3395.4bp  Losses return as plants ramp
+  EV shift: adoption less new rivals    +2.0/4    +1.0/4  -1.0/4  Rivals' electric vehicles take the gr…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$621  (model)  /  $122 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: revenue growth went from +73.6% (Q1 2021) to +98.1% (Q2 2021);
+  the bear case needs vehicle deliveries (+121.5% now) and the automotive
+  gross margin (+298bp now) to give way as well. Deliveries move with plant ramps
+  and model changeovers: one quarter's count is not a trend.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.64  (FY2021E: no EPS guide, FY20's GAAP $0.64 stands)
+  Min viable P/E at panic:          496x  [median of calendar-year P/E lows: 2020 112.9x, 2021 879.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $317/share
+  Current $699 vs Updated EPP $317:  +120%  ⚠ far above floor — large drawdown room
+  Bear $122 vs Updated EPP $317:  -62%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Vehicle deliveries growth                   35.0      -86.5   BASE floor (vs +122 now)
+  Automotive gross margin change           -1860.0    -2157.5   BASE floor (vs +298 now)
+  Revenue growth                              15.0      -83.1   BASE floor (vs +98 now)
+  Opex growth less revenue                    48.0      +78.9   BASE floor (vs -31 now)
+  Operating margin change                  -1190.0    -1745.4   BASE floor (vs +555 now)
+  EV shift: adoption less new rivals             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.64 × (1+96.1%)² = $2.46
+  At 670x P/E (conservative):  $1,649/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $1,649  (▲950 from $699)
+  Conservative total return:  +136% over 2yr  = +68%/yr
+
+  96.1% EPS growth is what is left once the premium multiple (1092.3x)
+  mean-reverts to 670x. Breakeven at 670x needs FY2023E EPS of $1.04,
+  i.e. 27.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $273.00  –  $900.40  (at 68th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   67% annualized
+  Beta vs broad market: 2.09
+  1-sigma range (1yr):  $229  –  $1,170  ($699 ± 67%)
+  2-sigma range (1yr):  $-242  –  $1,640
+  ────────────────────────────────────────────────────────────
+  Bear $122 requires:  ~1.2σ price move  (within normal vol range)
+  An electric vehicle maker with a 2.1 beta: the stock is +154% off its August
+  low while revenue growth went from +73.6% (Q1 2021) to +98.1% (Q2 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.64  190.0x  $    122     5.0%     55.6%   -50.5pp  Flat EPS (no EPS change in FY20-FY20 to measure: the 0% cap); P/E to its 10th pct
+  BASE        2.51  670.3x  $  1,682    17.6%     33.1%   -15.6pp  EPS +98.1%/yr (Q2 revenue + margin + buyback); P/E at its 1.6-yr median
+  BULL        2.51  1026.5x  $  2,577    61.3%      9.5%   +51.8pp  EPS +98.1%/yr (no FY20-FY20 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL       2.51  1124.5x  $  2,822    16.1%      1.8%   +14.4pp  EPS +98.1%/yr (no 2-yr run in FY20-FY20: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $2,336  /  Market EV: $921  /  Current: $699
+  Conservative EV (2yr, ④): $1,649 + $0.00 divs = $1,649 total value
+  Downside (→ Bear $122): 82.5%   Upside (→ Bull $2577): 268.6%   Ratio B 0.31x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $699 the market needs $925 in two years —
+  at or below the BASE case. That is a market composite of 1.47 against a model
+  read of 2.65: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.31x    +120%    +1.18  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.25x    +120%    +1.37  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.61x    +120%    +0.52  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.29x    +120%    +1.20  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.32x    +120%    +1.16  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.31x    +120%    +1.48  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.31x    +119%    +1.18  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.31x    +120%    +1.23  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q3 2021 update — the next read on deliveries (+121.5% now) and revenue (+98.1% now)
+  (2) Automotive gross margin — +297.5bp in Q2 2021: vehicle prices and regulatory credits against unit costs
+  (3) The FY21 outlook — 'Over a multi-year horizon, we expect to achieve 50% average annual growth in vehicle deliveries. In some years we may grow faster, which we expect to be the case in 2021.' (TS74)
+  (4) Regulatory credits — $354M of Q2 2021 automotive revenue ($428M a year earlier), inside the automotive gross margin as published
+  (5) Capital return at 1092x — no dividend and no buyback: management's own read of the multiple
+  ◉ BUY  |  EPP floor $317  |  ADD below ~$1,430  |  TRIM above $2,577
+════════════════════════════════════════════════════════════════════════
+

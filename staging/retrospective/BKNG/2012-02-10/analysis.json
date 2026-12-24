@@ -1,0 +1,230 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BKNG",
+ "company": "priceline.com Incorporated",
+ "as_of": "2012-02-10",
+ "price_date": "2012-02-10",
+ "price": 545.04,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); online travel signals with priceline.com's own rule-T thresholds; the P/E window after FY2005",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a leading online travel company that offers our customers hotel room reservations at over 150,000 hotels worldwide through the Booking.com, priceline.com and Agoda brands.' 'The market for the services we offer is intensely competitive, and current and new competitors can launch new sites at a relatively low cost.' 'As a result, sales of travel services tend to decline during general economic downturns and recessions.' 'Accordingly, the recent worldwide recession led to a weakening in the fundamental demand for our services and an increase in the number of customers who cancelled existing travel reservations with us.' (FY2010 10-K); no disruption theme in taxonomy_eras.json is live for an online travel company on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty; the leisure-travel and competition words are a cycle and a competitive field, not a theme",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a leading online travel company that offers our customers hotel room reservations at over 150,000 hotels worldwide through the Booking.com, priceline.com and Agoda brands.' 'The market for the services we offer is intensely competitive, and current and new competitors can launch new sites at a relatively low cost.' 'As a result, sales of travel services tend to decline during general economic downturns and recessions.' 'Accordingly, the recent worldwide recession led to a weakening in the fundamental demand for our services and an increase in the number of customers who cancelled existing travel reservations with us.' (FY2010 10-K); no disruption theme in taxonomy_eras.json is live for an online travel company on this date (OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty; the leisure-travel and competition words are a cycle and a competitive field, not a theme. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.14x; +305% to EPP floor; model-vs-market gap +0.08; conservative 2yr -32%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.14,
+  "ratio_b_fmt": "1.14x",
+  "epp": 134.55,
+  "epp_gap_pct": 305.1,
+  "epp_adj": -0.3,
+  "proxy_composite": 2.85,
+  "sca": 0.016,
+  "adj_composite": 2.566,
+  "market_composite": 2.49,
+  "adj_gap": 0.08,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": -32.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 10.35,
+    "pe": 13.3,
+    "price": 137.66,
+    "desc": "EPS +0.0%/yr (worst year FY06-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 16.5,
+    "pe": 23.1,
+    "price": 381.15,
+    "desc": "EPS +26.3%/yr (Q4 2011 guide YoY + margin + buyback); P/E at its 6.1-yr median"
+   },
+   "BULL": {
+    "eps": 26.24,
+    "pe": 34.4,
+    "price": 902.66,
+    "desc": "EPS +59.2%/yr (FY06-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 33.53,
+    "pe": 47.3,
+    "price": 1585.97,
+    "desc": "EPS +80.0%/yr (best 2-yr run FY06-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 305.1,
+   "adj_gap": 0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.53,
+   "epp_gap_pct": 305.1,
+   "adj_gap": 0.45,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 7.29,
+   "epp_gap_pct": 305.1,
+   "adj_gap": -0.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.05,
+   "epp_gap_pct": 305.1,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.24,
+   "epp_gap_pct": 305.1,
+   "adj_gap": 0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 305.1,
+   "adj_gap": 0.38,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 229.1,
+   "adj_gap": 0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 305.1,
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -32.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PCLN (retrospective, 2012-02-10) ◐ WATCHLIST — Ratio B 1.14x (74.7% downside to Bear $137.66 / +65.6% upside to Bull $902.66) | Adj composite 2.57 vs market 2.49: gap +0.08 [FAIRLY VALUED] | +305% above the EPP floor $134.55 (13x FY11E $10.35) | Conservative 2-yr case: -32.5% total (-16.3%/yr) | At 52.7x FY11E the 15% hurdle price $720.82 sits between the BASE and BULL cases; revenue +45.0% YoY in Q3 2011, forward revenues +27-32% (Q4 2011 revenue guide (Q3 2011 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PC25",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-25 16:08 ET, after the close: counts from 2011-02-28",
+   "title": "priceline.com FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465911010302/0001104659-11-010302.txt",
+   "supports": "history vintage FY2010; the 'why'"
+  },
+  {
+   "id": "PC20",
+   "published": "2010-02-19",
+   "filed": "accepted 2010-02-18 19:16 ET, after the close: counts from 2010-02-19",
+   "title": "priceline.com FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465910008002/0001104659-10-008002.txt",
+   "supports": "history vintage FY2009; the 'why'"
+  },
+  {
+   "id": "PC15",
+   "published": "2009-02-23",
+   "filed": "accepted 2009-02-20 16:05 ET, after the close: counts from 2009-02-23",
+   "title": "priceline.com FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465909011154/0001104659-09-011154.txt",
+   "supports": "history vintage FY2008; the 'why'"
+  },
+  {
+   "id": "PC3",
+   "published": "2004-03-15",
+   "filed": "accepted 2004-03-15 15:13 ET, during the session",
+   "title": "priceline.com FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465904007430/0001104659-04-007430.txt",
+   "supports": "rule T: 2000 against 1999 (Item 6), 2002 against 2001 (advertising); the listing; the one-for-six reverse split"
+  },
+  {
+   "id": "PC26",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-25 16:08 ET, after the close: counts from 2011-02-28",
+   "title": "priceline.com Q4 2010 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465911010304/0001104659-11-010304.txt",
+   "supports": "Q4 2010 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "PC27",
+   "published": "2011-05-06",
+   "filed": "accepted 2011-05-06 10:40 ET, during the session",
+   "title": "priceline.com Q1 2011 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465911026648/0001104659-11-026648.txt",
+   "supports": "Q1 2011 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "PC28",
+   "published": "2011-08-05",
+   "filed": "accepted 2011-08-05 12:27 ET, during the session",
+   "title": "priceline.com Q2 2011 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465911044135/0001104659-11-044135.txt",
+   "supports": "Q2 2011 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "PC29",
+   "published": "2011-11-09",
+   "filed": "accepted 2011-11-08 16:15 ET, after the close: counts from 2011-11-09",
+   "title": "priceline.com Q3 2011 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465911062138/0001104659-11-062138.txt",
+   "supports": "Q3 2011 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "Y0",
+   "published": "2012-02-10",
+   "title": "Yahoo Finance daily prices, PCLN (series key BKNG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BKNG/history",
+   "supports": "close $545.04 as traded on AS_OF (the series on the AS_OF share basis), 52-week range, realized vol, beta, the 6.1-yr P/E distribution from 2006-01-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

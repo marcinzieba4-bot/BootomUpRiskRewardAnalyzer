@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  TDG  ·  TransDigm Group Incorporated  ·  $617.49  ·  RETROSPECTIVE as of 2021-04-16
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.87  [OVERVALUED]
+  Point-in-time: 10 sources, latest published 2021-04-16; latest print Q1 FY21 (2021-02-09)
+════════════════════════════════════════════════════════════════════════
+
+  MARKET BRIDGE  (FY2021E net sales, USD m  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  End market                   FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial aerospace      $    2006  $  2006  $  2764        +0      +758
+    about 52% of net sales in FY20
+  Defense aerospace         $    1659  $  1659  $  2286        +0      +627
+    about 43% of net sales in FY20
+  Other industries          $     193  $   193  $   266        +0       +73
+    about 5% of net sales in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    3858  $  3858  $  5316        +0     +1458
+  FY2021E = FY20 $5103.0M × (1 − 24.4%: the Q1 FY21 sales growth (no FY21 guide), applied to the year); split by FY20 approximate shares of net sales (the FY2020 10-K)
+  Q1 FY21 (2021-02-09): net sales $1108.0M -24.4%, organic -24.4%;
+  EBITDA As Defined margin 42.78% (-370.0bp); gross margin 48.83% (-585.0bp);
+  net interest 24.10% of net sales (+717.0bp); EPS $(0.42) vs $0.83
+  Activity: net sales $1,108M against $1,465M, organic: 'In the current quarter, all sales represent organic sales.' (-24.4% organic on the release's figures); EBITDA As Defined $474M and gross profit $541M; cash $4,907M, long-term debt $19,394M; EPS $(0.42) GAAP diluted from continuing operations after $1.32 a share of dividend equivalents to option holders; the company's adjusted $1.97 also leaves out stock-based compensation (display only); the release: 'the recovery is expected to continue to be slow and uneven'
+  FY21: no guide yet; the latest quarter's sales growth stands in (the UNP rule)
+
+  FY2021E EPS check:  $3858M × 14.5% pre-tax × (1−11.8%) ÷ 54.7M  =  $9.02  (FY2021E: no numeric EPS guide yet, FY20's $8.14 stands)
+  FY2023E BEAR check: $3858M × 14.5% ÷ 55.6M  =  $8.88  (scenario $3.22)
+  FY2023E BULL check: $5316M × 14.9% ÷ 55.6M  =  $12.58  (scenario $10.32)
+  Every 1pp of pre-tax margin ≈ $0.62 EPS ≈ $17.49/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic sales growth               -15.0%   ≥-2.0%   ≥11.0%   ≥14.0%    -24.4%  ⚠ BEAR  █░░░
+  EBITDA As Defined margin          -720.0bp  ≥-240.0bp  ≥240.0bp  ≥380.0bp  -370.0bp  ⚠ BEAR  █░░░
+  Net sales growth                   -16.0%    ≥3.0%   ≥21.0%   ≥36.0%    -24.4%  ⚠ BEAR  █░░░
+  Gross margin change               -760.0bp  ≥-280.0bp  ≥200.0bp  ≥490.0bp  -585.0bp  ⚠ BEAR  █░░░
+  Interest burden change            +2240.0bp  ≤1040.0bp  ≤-170.0bp  ≤-380.0bp  +717.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.30 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $617.49 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.30  →  Adj composite 0.90  →  Gap -2.87  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 net sales -2.3%, EBITDA As Defined margin 44.64%; Q1 EBITDA As Defined margin 42.78% (-370bp YoY), organic sales -24.4%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 75.9x FY21E vs a 28.1x 10-yr ex-FY13 ex-FY14 median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q1 FY21 sales growth (no FY21 guide) -24.4% vs a 14.1% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY20 free cash flow $1108M, no regular dividend, debt high by design: 'As of September 30, 2020, our total indebtedness, excluding approximately $39.4 million of letters of credit outstanding, was approximately $20.0 billion', '124.8% of our total book capitalization' (the FY2020 10-K); since then an agreement to buy Cobham Aero Connectivity (antennas and radios) for about $965 million in cash (2020-11-24); substantially all of the Cobham Aero Connectivity purchase completed (2021-01-05); $1.2 billion of subordinated notes issued to replace older ones (2021-01-21); an agreement to sell ScioTeq and TREALITY (visual displays, bought with Esterline) for about $200 million (2021-03-01)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic sales growth                -24.4%    -15.0%   +9.4%  Flight hours and OEM build rates fall
+  EBITDA As Defined margin          -370.0bp  -720.0bp  -350.0bp  Aftermarket mix and pricing give way
+  Net sales growth                    -24.4%    -16.0%   +8.4%  Acquisitions stop as volumes fall
+  Gross margin change               -585.0bp  -760.0bp  -175.0bp  Less aftermarket, unabsorbed costs
+  Interest burden change            +717.0bp  +2240.0bp  +1523.0bp  New debt or falling sales lift interest
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers aircraft components
+
+  Bear composite:  1.00  →  Bear scenario price: ~$103.98  (model)  /  $65.04 (defined)
+  Bear probability (proxy model):  68.8%
+
+  KEY TRIGGER: Net sales growth went from -23.9% (Q4 FY20) to -24.4% (Q1 FY21);
+  the bear case needs organic sales (-24.4% now) to shrink and the EBITDA As
+  Defined margin (-370bp now) to give way as well. The aftermarket, about 49% of net
+  sales, follows flight hours; new aircraft follow OEM build rates.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.14  (FY2021E: no numeric EPS guide yet, FY20's $8.14 stands)
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2011 13.0x, 2012 15.6x, 2014 21.9x, 2015 20.4x, 2016 18.0x, 2017 18.9x, 2018 19.8x, 2019 25.2x, 2020 30.2x, 2021 63.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $162.80/share
+  Current $617.49 vs Updated EPP $162.80:  +279%  ⚠ far above floor — large drawdown room
+  Bear $65.04 vs Updated EPP $162.80:  -60%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic sales growth                        -2.0      +22.4   BASE floor (vs -24 now)
+  EBITDA As Defined margin                  -240.0     +130.0   BASE floor (vs -370 now)
+  Net sales growth                             3.0      +27.4   BASE floor (vs -24 now)
+  Gross margin change                       -280.0     +305.0   BASE floor (vs -585 now)
+  Interest burden change                    1040.0     +323.0   BASE floor (vs +717 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.14 × (1+0.0%)² = $8.14
+  At 28x P/E (conservative):  $227.92/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $227.92  (▼389.57 from $617.49)
+  Conservative total return:  -63% over 2yr  = -32%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (75.9x)
+  mean-reverts to 28x. Breakeven at 28x needs FY2023E EPS of $22.05,
+  i.e. 64.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $299.62  –  $633.04  (at 95th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   43% annualized
+  Beta vs broad market: 1.36
+  1-sigma range (1yr):  $351.35  –  $883.63  ($617.49 ± 43%)
+  2-sigma range (1yr):  $85.21  –  $1,149.77
+  ────────────────────────────────────────────────────────────
+  Bear $65.04 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  An indebted aircraft components maker with a 1.4 beta: the stock is +103% off its April
+  low while net sales growth went from -23.9% (Q4 FY20) to -24.4% (Q1 FY21).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.22  20.2x  $  65.04    68.8%      1.2%   +67.6pp  EPS -37.1%/yr (worst year FY11-FY20 ex-FY13 ex-FY14, capped at 0%); P/E to its 10th pct
+  BASE        4.56  28.1x  $ 128.14    23.3%      4.3%   +19.0pp  EPS -25.2%/yr (Q1 sales YoY + margin + buyback); P/E at its 10-yr ex-FY13 ex-FY14 median
+  BULL       10.32  35.1x  $ 362.23     6.7%     15.0%    -8.3pp  EPS +12.6%/yr (FY11-FY20 ex-FY13 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      12.47  64.3x  $ 801.82     1.3%     79.5%   -78.2pp  EPS +23.7%/yr (best 2-yr run FY11-FY20 ex-FY13 ex-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $108.84  /  Market EV: $697.80  /  Current: $617.49
+  Conservative EV (2yr, ④): $227.92 + $0.00 divs = $227.92 total value
+  Downside (→ Bear $65.04): 89.5%   Upside (→ Bull $362.23): -41.3%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $617.49 the market needs $816.63 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 0.90: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +279%    -2.87  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    11.81x    +279%    -2.57  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +279%    -3.03  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +279%    -2.87  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +279%    -2.87  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +279%    -2.57  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +230%    -2.87  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +279%    -2.87  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY21 print (May 2021) — the next read on organic sales (-24.4% now), OEM build rates and the aftermarket
+  (2) Margins — EBITDA As Defined -370.0bp and gross -585.0bp in Q1 FY21: mix, pricing and acquired businesses
+  (3) A numeric FY21 EPS guide — none yet
+  (4) Debt and purchases — net interest at 24.10% of net sales in Q1 FY21; every purchase and refinancing moves it
+  (5) Capital structure at 76x — debt high by design: 'As of September 30, 2020, our total indebtedness, excluding approximately $39.4 million of letters of credit outstanding, was approximately $20.0 billion', '124.8% of our total book capitalization' (the FY2020 10-K); since then an agreement to buy Cobham Aero Connectivity (antennas and radios) for about $965 million in cash (2020-11-24); substantially all of the Cobham Aero Connectivity purchase completed (2021-01-05); $1.2 billion of subordinated notes issued to replace older ones (2021-01-21); an agreement to sell ScioTeq and TREALITY (visual displays, bought with Esterline) for about $200 million (2021-03-01)
+  ✕ AVOID  |  EPP floor $162.80  |  ADD below ~$108.92  |  TRIM above $362.23
+════════════════════════════════════════════════════════════════════════
+

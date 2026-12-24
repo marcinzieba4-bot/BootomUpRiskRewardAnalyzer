@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "COST",
+ "as_of": "2021-04-01",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (COST, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2021-10-01",
+   "price": 448.33,
+   "dividends": 1.58,
+   "total_return_pct": 26.8,
+   "benchmark_total_return_pct": 9.1,
+   "excess_pct": 17.7,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2022-04-01",
+   "price": 575.57,
+   "dividends": 3.16,
+   "total_return_pct": 63.1,
+   "benchmark_total_return_pct": 14.5,
+   "excess_pct": 48.5,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2023-03-31",
+   "price": 496.87,
+   "dividends": 6.76,
+   "total_return_pct": 41.9,
+   "benchmark_total_return_pct": 5.3,
+   "excess_pct": 36.6,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2024-04-01",
+   "price": 721.24,
+   "dividends": 25.84,
+   "total_return_pct": 110.5,
+   "benchmark_total_return_pct": 35.1,
+   "excess_pct": 75.4,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2022-04-07",
+   "price": 608.05
+  },
+  "low": {
+   "date": "2021-04-07",
+   "price": 358.81
+  },
+  "max_drawdown_pct": -31.5,
+  "return_to_avg_price_m12_m24_pct": 41.3
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Costco: membership model, best retail franchise, priced as such",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

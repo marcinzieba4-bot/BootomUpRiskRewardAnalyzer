@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  ETN  ·  Eaton Corporation plc  ·  $160.15  ·  RETROSPECTIVE as of 2023-03-17
+  Signal: ✕ AVOID   Ratio B: 2.69x   Adj gap: +0.34  [MODESTLY UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2023-03-17; latest print Q4 FY22 (2023-02-08)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E net sales, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electrical Americas       $     9.2  $   9.2  $   9.1      +0.0      -0.1
+    +17.3% sales in FY22
+  Electrical Global         $     6.3  $   6.3  $   6.2      +0.0      -0.1
+    +6.0% sales in FY22
+  Aerospace                 $     3.3  $   3.3  $   3.2      +0.0      -0.1
+    +14.8% sales in FY22
+  Vehicle                   $     3.1  $   3.1  $   3.0      +0.0      -0.1
+    +9.7% sales in FY22
+  eMobility                 $     0.6  $   0.6  $   0.6      +0.0      +0.0
+    +56.9% sales in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    22.5  $  22.5  $  22.1      +0.0      -0.4
+  FY2023E = FY22 $20.75B × (1 + 8.0%: FY23 organic outlook 7% to 9% (Q4 FY22 release)); split pro rata to FY22 segment net sales, $M (ET103)
+  Q4 FY22 (2023-02-08): net sales $5.38B +12.2%, organic +15.0%;
+  operating margin 16.23% (+249.8bp); pre-tax margin 15.81% (+278.0bp); EPS $1.80 vs $1.37 (+31.4%), continuing operations
+  Segment sales: Electrical Americas +19.8%, Electrical Global +0.4%, Aerospace +7.0%, Vehicle +15.9%, eMobility +58.0%; segment margin 20.8%; acquisition and divestiture charges $14M after tax vs $37M; restructuring program: net income of $10M after tax vs $12M of charges
+  FY23 guide: net income per share $6.91-7.31 (Q4 FY22 release); adjusted earnings per share $8.04-8.44 before intangible amortization and acquisition, divestiture and restructuring charges (Q4 FY22 release), shown only; organic sales 7% to 9% (Q4 FY22 release), the segment bridge only; Q1 FY23 organic sales 8% to 10% (Q4 FY22 release), used for BASE
+
+  FY2023E EPS check:  $22.5B × 14.0% pre-tax × (1−15.3%) ÷ 0.400B  =  $6.68  (FY2023E: the Q4 FY22 release's $6.91-7.31 (net income per share, in the release's reconciliation of its adjusted earnings per share), midpoint $7.11)
+  FY2025E BEAR check: $22.5B × 14.0% ÷ 0.385B  =  $6.95  (scenario $3.14)
+  FY2025E BULL check: $22.1B × 14.4% ÷ 0.385B  =  $7.02  (scenario $8.75)
+  Every 1pp of pre-tax margin ≈ $0.48 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic sales growth               -24.0%  ≥-10.0%    ≥5.0%   ≥12.0%    +15.0%  ★ XBULL  ████
+  EPS growth                        -137.0%  ≥-54.0%   ≥30.0%   ≥73.0%    +31.4%  ▲ BULL  ███░
+  Net sales growth                   -35.0%  ≥-12.0%   ≥10.0%   ≥26.0%    +12.2%  ▲ BULL  ███░
+  Operating margin change           -580.0bp  ≥-300.0bp  ≥-30.0bp  ≥240.0bp  +249.8bp  ★ XBULL  ████
+  Pre-tax margin change             -1130.0bp  ≥-520.0bp  ≥90.0bp  ≥370.0bp  +278.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.20 / 4.00
+  Market composite:   2.89 / 4.00  (back-solved from $160 + 15% hurdle)
+  SCA adjustment:    +0.13  ·  EPP-distance adj -0.10  →  Adj composite 3.23  →  Gap +0.34  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 net sales +5.7%, Electrical Americas +17.3%, Electrical Global +6.0%, Aerospace +14.8%, Vehicle +9.7%, eMobility +56.9%; Q4 FY22 organic sales +15%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.5x FY23E vs a 17.0x 10-yr median (72nd percentile of its own range)  (-0.37 × 25%  =  -0.092)
+    +  Growth vs own history: Q1 FY23 organic growth outlook +8-10% vs a 2.3% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Net debt $8.10B at December 31, 2022 (borrowings less cash and short-term investments), dividend $3.44 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic sales growth                +15.0%    -24.0%  -39.0%  End markets fall together worldwide
+  EPS growth                          +31.4%   -137.0%  -168.4%  Lost volume outruns the cost actions
+  Net sales growth                    +12.2%    -35.0%  -47.2%  Volume and a stronger dollar both cut
+  Operating margin change           +249.8bp  -580.0bp  -829.8bp  Volume and materials squeeze the margin
+  Pre-tax margin change             +278.0bp  -1130.0bp  -1408.0bp  Integration and severance costs weigh
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers an industrial
+
+  Bear composite:  1.00  →  Bear scenario price: ~$79  (model)  /  $45 (defined)
+  Bear probability (proxy model):  3.7%
+
+  KEY TRIGGER: Organic sales growth went from +15.0% (Q3 FY22) to +15.0% (Q4 FY22);
+  the bear case needs EPS growth (+31.4% now) and the pre-tax margin
+  (+278.0bp now) to give way as well. Five segments sell
+  to different end markets: the bear needs most of them to fall together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.11  (FY2023E: the Q4 FY22 release's $6.91-7.31 (net income per share, in the release's reconciliation of its adjusted earnings per share), midpoint $7.11)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2013 14.4x, 2014 15.5x, 2015 11.8x, 2016 11.3x, 2017 14.4x, 2018 12.0x, 2019 12.7x, 2020 16.6x, 2021 21.5x, 2022 20.4x, 2023 21.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $100/share
+  Current $160 vs Updated EPP $100:  +61%  ⚠ far above floor — large drawdown room
+  Bear $45 vs Updated EPP $100:  -55%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic sales growth                       -10.0      -25.0   BASE floor (vs +15 now)
+  EPS growth                                 -54.0      -85.4   BASE floor (vs +31 now)
+  Net sales growth                           -12.0      -24.2   BASE floor (vs +12 now)
+  Operating margin change                   -300.0     -549.8   BASE floor (vs +250 now)
+  Pre-tax margin change                     -520.0     -798.0   BASE floor (vs +278 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.11 × (1+8.9%)² = $8.44
+  At 17x P/E (conservative):  $143/share
+  + Cumul. dividends (2yr):  +$7.09/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $143  (▼17 from $160)
+  Conservative total return:  -6% over 2yr  = -3%/yr
+
+  8.9% EPS growth is what is left once the premium multiple (22.5x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2025E EPS of $9.00,
+  i.e. 12.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $122.50  –  $178.75  (at 67th pct of range)
+  Annual dividend:      $3.44/share  (yield 2.1%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 0.91
+  1-sigma range (1yr):  $115  –  $205  ($160 ± 28%)
+  2-sigma range (1yr):  $71  –  $250
+  ────────────────────────────────────────────────────────────
+  Bear $45 requires:  ~2.6σ price move  (unusual — requires fundamental break)
+  A diversified industrial with a 0.9 beta: the stock is +28% off its July
+  low while organic sales growth went from +15.0% (Q3 FY22) to +15.0% (Q4 FY22).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.14  14.2x  $     45     3.7%      4.9%    -1.2pp  EPS -33.5%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct
+  BASE        8.75  17.0x  $    149    12.9%     17.2%    -4.2pp  EPS +10.9%/yr (Q1 organic outlook + margin + buyback); P/E at its 10-yr median
+  BULL        8.75  23.2x  $    203    45.1%     59.9%   -14.7pp  EPS +10.9%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      12.51  27.8x  $    348    38.2%     18.0%   +20.2pp  EPS +32.6%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $246  /  Market EV: $212  /  Current: $160
+  Conservative EV (2yr, ④): $143 + $7.09 divs = $151 total value
+  Downside (→ Bear $45): 71.9%   Upside (→ Bull $203): 26.8%   Ratio B 2.69x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $160 the market needs $212 in two years —
+  above the BULL case. That is a market composite of 2.89 against a model
+  read of 3.23: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.69x     +61%    +0.34  MODESTLY UNDERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.35x     +61%    +0.94  UNDERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +61%    -0.09  FAIRLY VALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.34x     +61%    +0.42  MODESTLY UNDERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.18x     +61%    +0.27  MODESTLY UNDERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.69x     +61%    +0.64  UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.69x     +32%    +0.44  MODESTLY UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.69x     +61%    +0.61  UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY23 results (the next quarterly release) — the next read on organic sales (+15.0% now) against Q1 FY23 organic growth outlook +8-10%
+  (2) Operating margin — +249.8bp in Q4 FY22: volume and price against materials and integration costs
+  (3) The FY23 outlook — net income per share $6.91-7.31 (Q4 FY22 release); the Q4 FY22 release: 'For the first quarter of 2023, the company anticipates organic growth of 8-10%'
+  (4) Acquisitions and divestitures — charges of $14M after tax in Q4 FY22, $37M a year earlier
+  (5) Capital return at 23x — a dividend of $3.44 a year; $286M of ordinary shares repurchased in 2022: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $100  |  ADD below ~$127  |  TRIM above $203
+════════════════════════════════════════════════════════════════════════
+

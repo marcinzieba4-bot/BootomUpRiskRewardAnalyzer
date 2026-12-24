@@ -1,0 +1,224 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "OR",
+ "company": "L'Oréal S.A.",
+ "as_of": "2012-08-24",
+ "price_date": "2012-08-24",
+ "price": 100.15,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); cosmetics signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; the cosmetics market grows steadily, 'tout en étant très résistant dans les moments économiques les plus difficiles' (translation: while being very resilient in the hardest economic times; document de référence 2011); no disruption theme in the registry is live for a cosmetics company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; the cosmetics market grows steadily, 'tout en étant très résistant dans les moments économiques les plus difficiles' (translation: while being very resilient in the hardest economic times; document de référence 2011); no disruption theme in the registry is live for a cosmetics company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.15x; +16% to EPP floor; model-vs-market gap -0.73; conservative 2yr +14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.15,
+  "ratio_b_fmt": "1.15x",
+  "epp": 86.4,
+  "epp_gap_pct": 15.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.25,
+  "sca": 0.146,
+  "adj_composite": 2.396,
+  "market_composite": 3.13,
+  "adj_gap": -0.73,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 13.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.77,
+    "pe": 18.0,
+    "price": 68,
+    "desc": "EPS -6.5%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.95,
+    "pe": 23.0,
+    "price": 114,
+    "desc": "EPS +7.1%/yr (Q2 like-for-like sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.04,
+    "pe": 25.4,
+    "price": 128,
+    "desc": "EPS +8.1%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.62,
+    "pe": 27.6,
+    "price": 155,
+    "desc": "EPS +14.1%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.65,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.41,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.95,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.43,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.89,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 0.8,
+   "adj_gap": -0.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 15.9,
+   "adj_gap": -0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 13.7,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "OR (retrospective, 2012-08-24) ◐ WATCHLIST — Ratio B 1.15x (32.1% downside to Bear €68 / +27.8% upside to Bull €128) | Adj composite 2.40 vs market 3.13: gap -0.73 [OVERVALUED] | +16% above the EPP floor €86 (20x FY12E €4.32) | Conservative 2-yr case: +13.7% total (+6.8%/yr) | At 23.2x FY12E the 15% hurdle price €132 sits above the BULL case; sales +11.6% in Q2 2012, forward revenues +5.7% (no FY12 sales objective in numbers, Q2 2012 like-for-like sales growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "OR37",
+   "published": "2012-03-15",
+   "filed": "filed with the AMF 2012-03-14, no hour given, so used from the next trading day",
+   "title": "L'Oréal document de référence 2011 (AMF D.12-0155)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "multi-year table, consolidated accounts, share prices"
+  },
+  {
+   "id": "OR36",
+   "published": "2012-02-13",
+   "filed": "released 2012-02-13 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2011 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2011 sales, 2011 results, dividend"
+  },
+  {
+   "id": "OR38",
+   "published": "2012-04-12",
+   "filed": "released 2012-04-12 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2012 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2012 sales, outlook"
+  },
+  {
+   "id": "OR41",
+   "published": "2012-07-26",
+   "filed": "released 2012-07-26 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2012 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 and H1 2012 sales, outlook"
+  },
+  {
+   "id": "OR26",
+   "published": "2010-12-14",
+   "filed": "deposited 2010-12-13 18:55 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: L'Oréal USA acquires Peel's Salon Services",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR40",
+   "published": "2012-07-16",
+   "filed": "deposited 2012-07-13 17:45 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal release: Cadum's home-care business is sold",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "the transaction as announced"
+  },
+  {
+   "id": "OR31",
+   "published": "2011-07-12",
+   "filed": "released 2011-07-12 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2011 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q2 and H1 2011 sales, outlook"
+  },
+  {
+   "id": "W0",
+   "published": "2012-08-24",
+   "title": "Yahoo Finance daily prices, OR.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/OR.PA/history",
+   "supports": "close €100.15 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

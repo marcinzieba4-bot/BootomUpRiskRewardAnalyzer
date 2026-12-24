@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  MPC  ·  Marathon Petroleum Corporation  ·  $41.85  ·  RETROSPECTIVE as of 2016-08-26
+  Signal: ✕ AVOID   Ratio B: 2.56x   Adj gap: +0.32  [MODESTLY UNDERVALUED]
+  Point-in-time: 17 sources, latest published 2016-08-26; latest print Q2 2016 (2016-07-28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenues, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2016E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Refining & Marketing      $  42.731  $42.731  $45.242    +0.000    +2.511
+    -35.5% revenues in 2015
+  Speedway                  $  16.126  $16.126  $17.074    +0.000    +0.948
+    +16.3% revenues in 2015
+  Midstream                 $   0.153  $ 0.153  $ 0.162    +0.000    +0.009
+    +167.1% revenues in 2015
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  59.010  $59.010  $62.478    +0.000    +3.468
+  FY2016E = FY15 $72.051B × (1 − 18.1%: no FY16 revenue guide in numbers: the Q2 2016 growth as reported (-18.1%) on FY15 (display)); split pro rata to 2015 revenues from customers by segment (the FY2015 10-K's segment note)
+  Q2 2016 (2016-07-28): revenues $16.811B -18.1%; refinery throughputs
+  -3.2%, Speedway gallons +2.2%, pipeline volumes -2.0%;
+  pre-tax margin 7.01% (+81.8bp); EPS $1.51 vs $1.51 (GAAP)
+  Activity: refinery throughputs 1,889 thousand barrels a day, Speedway gasoline and distillate sales 1,547 million gallons, pipeline volumes 2,279 thousand barrels a day; the release publishes no adjusted EPS; it says: 'Second-quarter 2016 earnings include a benefit of $0.47 per diluted share related to the reversal of the company's lower of cost or market (LCM) inventory valuation reserve due to increased refined product prices during the quarter.'; revenues hold the MarkWest gathering and processing business from its merger into MPLX on 2015-12-04, the year-ago quarter does not (growth as reported)
+  FY16 outlook (Q2 2016 release): no revenue, EPS or margin guide in numbers
+
+  FY2016E EPS check:  $59.010B × 6.1% pre-tax × (1−34.4%) ÷ 0.531B  =  $4.42  (FY2016E: no EPS guide in a filing (Q2 2016 release), so FY15's GAAP $5.26 stands (the rollover rule))
+  FY2018E BEAR check: $59.010B × 6.1% ÷ 0.458B  =  $5.13  (scenario $0.72)
+  FY2018E BULL check: $62.478B × 6.5% ÷ 0.458B  =  $5.79  (scenario $5.57)
+  Every 1pp of pre-tax margin ≈ $0.73 EPS ≈ $7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Refinery throughputs                -8.0%    ≥0.0%    ≥8.0%   ≥16.0%     -3.2%  ⚠ BEAR  █░░░
+  Speedway fuel volumes               +0.0%    ≥1.0%    ≥1.0%    ≥2.0%     +2.2%  ★ XBULL  ████
+  Revenue growth                     -68.0%  ≥-30.0%    ≥8.0%   ≥37.0%    -18.1%  ◦ BASE  ██░░
+  Pipeline volumes                   -10.0%   ≥-5.0%    ≥0.0%    ≥5.0%     -2.0%  ◦ BASE  ██░░
+  Pre-tax margin change             -220.0bp  ≥-140.0bp  ≥-60.0bp  ≥10.0bp   +81.8bp  ★ XBULL  ████
+  Energy transition: refined product demand   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   2.24 / 4.00  (back-solved from $42 + 15% hurdle)
+  SCA adjustment:    +0.06  ·  EPP-distance adj +0.00  →  Adj composite 2.56  →  Gap +0.32  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 revenues -26.3%; Q2 refinery throughputs -3.2%, revenues -18.1%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 8.0x FY16E vs a 9.2x 5.2-yr median (41st percentile of its own range)  (+0.15 × 25%  =  +0.037)
+    -  Growth vs own history: Q2 2016 revenue growth, as reported -18.1% vs a 4.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY15 free cash flow $2.06B, dividend $1.44 a year; net share change in BASE  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Refinery throughputs                 -3.2%     -8.0%   -4.8%  Turnarounds and weak margins idle ref…
+  Speedway fuel volumes                +2.2%     +0.0%   -2.2%  Fuel demand falls and stores are sold
+  Revenue growth                      -18.1%    -68.0%  -49.9%  Crude and product prices fall together
+  Pipeline volumes                     -2.0%    -10.0%   -8.0%  Crude and product flows leave the system
+  Pre-tax margin change              +81.8bp  -220.0bp  -301.8bp  Crude discounts and crack spreads narrow
+  Energy transition: refined product demand    +2.0/4    +1.0/4  -1.0/4  Greenhouse gas rules raise costs and …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$17  (model)  /  $3 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: refinery throughput growth went from -4.2% (Q1 2016) to -3.2% (Q2 2016);
+  the bear case needs sales (revenues -18.1% now) and the pre-tax
+  margin (+81.8bp now) to give way as well. Refining margins and crude oil differentials set the
+  cycle; one quarter's special items do not.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.26  (FY2016E: no EPS guide in a filing (Q2 2016 release), so FY15's GAAP $5.26 stands (the rollover rule))
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2011 4.0x, 2012 3.2x, 2013 8.8x, 2014 8.6x, 2015 7.3x, 2016 5.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $32/share
+  Current $42 vs Updated EPP $32:  +33%  moderate distance to floor
+  Bear $3 vs Updated EPP $32:  -90%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Refinery throughputs                         0.0       +3.2   BASE floor (vs -3 now)
+  Speedway fuel volumes                        1.0       -1.2   BASE floor (vs +2 now)
+  Revenue growth                             -30.0      -11.9   BASE floor (vs -18 now)
+  Pipeline volumes                            -5.0       -3.0   BASE floor (vs -2 now)
+  Pre-tax margin change                     -140.0     -221.8   BASE floor (vs +82 now)
+  Energy transition: refined product demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.26 × (1+0.0%)² = $5.26
+  At 9x P/E (conservative):  $47/share
+  + Cumul. dividends (2yr):  +$2.97/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $47  (▲5 from $42)
+  Conservative total return:  +20% over 2yr  = +10%/yr
+
+  At 8.0x the multiple is already near its 9x median, so the conservative
+  case is a growth question: breakeven at 9x needs FY2018E EPS of $4.32,
+  i.e. -9.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:           $29.24  –  $59.99  (at 41th pct of range)
+  Annual dividend:      $1.44/share  (yield 3.4%)
+  Realized vol:         44% annualized (52-week, 252 daily returns)
+  Beta vs broad market: 1.70
+  1-sigma range (1yr):  $24  –  $60  ($42 ± 44%)
+  2-sigma range (1yr):  $5  –  $78
+  ────────────────────────────────────────────────────────────
+  Bear $3 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  A refining, fuel retail and midstream company with a 1.7 beta: the stock is +36% off its February
+  low while refinery throughput growth went from -4.2% (Q1 2016) to -3.2% (Q2 2016).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.72   4.5x  $      3     9.3%     14.0%    -4.7pp  EPS -63.1%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE        4.17   9.2x  $     38    32.4%     48.9%   -16.5pp  EPS -11.0%/yr (Q2 revenue growth + margin + buyback); P/E at its 5.2-yr median
+  BULL        5.57  10.2x  $     57    49.1%     31.2%   +17.9pp  EPS +2.9%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      28.28  11.1x  $    314     9.3%      5.9%    +3.4pp  EPS +131.9%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $70  /  Market EV: $55  /  Current: $42
+  Conservative EV (2yr, ④): $47 + $2.97 divs = $50 total value
+  Downside (→ Bear $3): 92.8%   Upside (→ Bull $57): 36.2%   Ratio B 2.56x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $42 the market needs $55 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.24 against a model
+  read of 2.56: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.56x     +33%    +0.32  MODESTLY UNDERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.88x     +33%    +0.46  MODESTLY UNDERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)     4.25x     +33%    +0.14  FAIRLY VALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.27x     +33%    +0.36  MODESTLY UNDERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.95x     +33%    +0.29  MODESTLY UNDERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.56x     +33%    +0.62  UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.56x     -12%    +0.52  UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.56x     +33%    +0.41  MODESTLY UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2016 results (the release date was not yet public) — the next read on refinery throughputs (-3.2% now) and refining margins; no guide to read it against
+  (2) Pre-tax margin — +81.8bp in Q2 2016: crude discounts, crack spreads and special items move it
+  (3) The FY16 outlook — no revenue, EPS or margin guide in numbers in a filing
+  (4) Free cash flow — FY15 $2.06B: operating cash flow less additions to property, plant and equipment
+  (5) Capital return at 8x — a dividend of $1.44 a year ($0.36 a quarter) and another $2 billion of repurchases authorized over two years ($10 billion in all, $6.9 billion of it used) (MPC30, 2015-07-30): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $32  |  ADD below ~$32  |  TRIM above $57
+════════════════════════════════════════════════════════════════════════
+

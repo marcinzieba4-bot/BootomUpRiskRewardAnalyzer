@@ -1,0 +1,263 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SHEL",
+ "company": "Royal Dutch Shell plc",
+ "as_of": "2019-10-25",
+ "price_date": "2019-10-25",
+ "price": 59.68,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are one of the world’s largest independent energy companies in terms of market capitalisation, cash flow from operating activities, and production levels.'; 'We are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. We seek to differentiate our products; however, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels, potential litigation and additional compliance obligations.' (its own FY2018 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings; of the live themes, CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names an oil and gas producer, and the FY2018 20-F does not contain the words cloud, e-commerce or streaming; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the climate risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Shell; shown only, no field: asset sales: 'We delivered on our promises for the year, including completing our $30-billion divestment programme and starting up key growth projects, while maintaining discipline on capital investment.' (FY2018 20-F); capital investment plan: 'Our capital investment outlook remains between $25 billion and $30 billion a year until 2020.' (FY2018 20-F); share buybacks: 'our healthy free cash flow outlook and stronger balance sheet gave us the confidence to start our share buyback programme in mid-2018.' (FY2018 20-F); LNG Canada: 'This is one of the driving forces behind our taking the final investment decision in 2018 on LNG Canada, a major project in which Shell has a 40% interest.' (FY2018 20-F); lease accounting: 'As a result of the implementation of IFRS 16, net debt increased by $16,170 million.' (Q1 2019 release); outlook to 2025: 'The company is on track to deliver on its 2020 commitments; now increases organic free cash flow outlook to around $35 billion for 2025 at $60 per barrel (real terms, 2016)' (6-K of 2019-06-04)",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Shell's own FY2018 20-F names as a risk factor 'Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels, potential litigation and additional compliance obligations.' and says 'We also expect that GHG regulation, as well as emission reduction actions by customers, will continue to focus more on suppressing demand for fossil fuels, either through taxes, fees, incentives to promote the sale of electric vehicles or even through the future prohibition of sales of new diesel or gasoline vehicles. This could result in lower revenue and, in the long term, potential impairment of certain assets.' Of its lower-carbon businesses: 'Our New Energies business explores emerging opportunities linked to the energy transition and invests in those where we believe sufficient value is available.' The stock trades at 10.7x FY19E — near its own median. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Shell's reserves and refining specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are one of the world’s largest independent energy companies in terms of market capitalisation, cash flow from operating activities, and production levels.'; 'We are exposed to fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We face competition in each of our businesses. We seek to differentiate our products; however, many of them are competing in commodity-type markets.'; and among its risk factors 'Rising climate change concerns have led and could lead to additional legal and/or regulatory measures which could result in project delays or cancellations, a decrease in demand for fossil fuels, potential litigation and additional compliance obligations.' (its own FY2018 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings; of the live themes, CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names an oil and gas producer, and the FY2018 20-F does not contain the words cloud, e-commerce or streaming; ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the climate risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Shell; shown only, no field: asset sales: 'We delivered on our promises for the year, including completing our $30-billion divestment programme and starting up key growth projects, while maintaining discipline on capital investment.' (FY2018 20-F); capital investment plan: 'Our capital investment outlook remains between $25 billion and $30 billion a year until 2020.' (FY2018 20-F); share buybacks: 'our healthy free cash flow outlook and stronger balance sheet gave us the confidence to start our share buyback programme in mid-2018.' (FY2018 20-F); LNG Canada: 'This is one of the driving forces behind our taking the final investment decision in 2018 on LNG Canada, a major project in which Shell has a 40% interest.' (FY2018 20-F); lease accounting: 'As a result of the implementation of IFRS 16, net debt increased by $16,170 million.' (Q1 2019 release); outlook to 2025: 'The company is on track to deliver on its 2020 commitments; now increases organic free cash flow outlook to around $35 billion for 2025 at $60 per barrel (real terms, 2016)' (6-K of 2019-06-04). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 1.11x; -3% to EPP floor; model-vs-market gap +0.52; conservative 2yr +26%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.11,
+  "ratio_b_fmt": "1.11x",
+  "epp": 61.6,
+  "epp_gap_pct": -3.1,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.05,
+  "sca": 0.08,
+  "adj_composite": 2.33,
+  "market_composite": 1.81,
+  "adj_gap": 0.52,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 25.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.09,
+    "pe": 7.4,
+    "price": 15,
+    "desc": "EPS -39.0%/yr (worst year FY09-FY18 ex-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.56,
+    "pe": 12.2,
+    "price": 56,
+    "desc": "EPS -9.8%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr ex-FY15 median"
+   },
+   "BULL": {
+    "eps": 6.01,
+    "pe": 16.7,
+    "price": 100,
+    "desc": "EPS +3.6%/yr (FY09-FY18 ex-FY15 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 27.03,
+    "pe": 38.1,
+    "price": 1030,
+    "desc": "EPS +119.7%/yr (best 2-yr run FY09-FY18 ex-FY15); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.11,
+   "epp_gap_pct": -3.1,
+   "adj_gap": 0.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 25.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.25,
+   "epp_gap_pct": -3.1,
+   "adj_gap": 0.87,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 25.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.35,
+   "epp_gap_pct": -3.1,
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 25.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.01,
+   "epp_gap_pct": -3.1,
+   "adj_gap": 0.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 25.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.2,
+   "epp_gap_pct": -3.1,
+   "adj_gap": 0.48,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 25.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.11,
+   "epp_gap_pct": -3.1,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 25.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.11,
+   "epp_gap_pct": -23.9,
+   "adj_gap": 0.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 25.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.11,
+   "epp_gap_pct": -3.1,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 25.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "RDS.A (retrospective, 2019-10-25) ◐ WATCHLIST — Ratio B 1.11x (74.9% downside to Bear $15 / +67.6% upside to Bull $100) | Adj composite 2.33 vs market 1.81: gap +0.52 [UNDERVALUED] | -3% above the EPP floor $62 (11x FY19E $5.60) | Conservative 2-yr case: +25.6% total (+12.8%/yr) | At 10.7x FY19E the 15% hurdle price $79 sits between the BASE and BULL cases; oil-equivalent production +4.1% in Q2 2019, forward revenues -6.4% (no Q3 2019 revenue guide, Q2 2019 revenue as reported); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "RS143",
+   "published": "2019-03-14",
+   "title": "Royal Dutch Shell FY2018 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459019007740/rdsa-20f_20181231.htm",
+   "filed": "2019-03-14 14:01 ET, during the session",
+   "supports": "FY2018 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS132",
+   "published": "2018-03-15",
+   "title": "Royal Dutch Shell FY2017 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459018005735/rdsa-20f_20171231.htm",
+   "filed": "2018-03-15 09:42 ET, during the session",
+   "supports": "FY2017 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS120",
+   "published": "2017-03-09",
+   "title": "Royal Dutch Shell FY2016 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459017003822/rdsa-20f_20161231.htm",
+   "filed": "2017-03-09 14:28 ET, during the session",
+   "supports": "FY2016 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS109",
+   "published": "2016-03-10",
+   "title": "Royal Dutch Shell FY2015 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312516499117/d943478d20f.htm",
+   "filed": "2016-03-10 06:38 ET, before the open",
+   "supports": "FY2015 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS92",
+   "published": "2015-03-12",
+   "title": "Royal Dutch Shell FY2014 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312515088212/d798573d20f.htm",
+   "filed": "2015-03-12 06:45 ET, before the open",
+   "supports": "FY2014 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS76",
+   "published": "2014-03-13",
+   "title": "Royal Dutch Shell FY2013 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312514096790/d605787d20f.htm",
+   "filed": "2014-03-13 08:35 ET, before the open",
+   "supports": "FY2013 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS142",
+   "published": "2019-01-31",
+   "title": "Royal Dutch Shell Q4 2018 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312519023413/d674800dex992.htm",
+   "filed": "2019-01-31 10:53 ET, during the session",
+   "supports": "Q4 2018 results, volumes, capital investment"
+  },
+  {
+   "id": "RS145",
+   "published": "2019-05-02",
+   "title": "Royal Dutch Shell Q1 2019 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312519134271/d683898dex992.htm",
+   "filed": "2019-05-02 10:40 ET, during the session",
+   "supports": "Q1 2019 results, volumes, capital investment"
+  },
+  {
+   "id": "RS148",
+   "published": "2019-08-05",
+   "title": "Royal Dutch Shell Q2 2019 results (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459019028411/rdsa-6k_20190630.htm",
+   "filed": "2019-08-02 16:35 ET, after the close",
+   "supports": "Q2 2019 results, volumes, capital investment"
+  },
+  {
+   "id": "RS147",
+   "published": "2019-08-01",
+   "title": "Royal Dutch Shell Q2 2019 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312519209714/d783482d6k.htm",
+   "filed": "2019-08-01 07:16 ET, before the open",
+   "supports": "the Q2 2019 interim dividend per share"
+  },
+  {
+   "id": "RS146",
+   "published": "2019-06-04",
+   "title": "Royal Dutch Shell, management day of June 2019 (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000119312519164775/d759312d6k.htm",
+   "filed": "2019-06-04 10:48 ET, during the session",
+   "supports": "company matters, text only"
+  },
+  {
+   "id": "C0",
+   "published": "2019-10-25",
+   "title": "Yahoo Finance daily prices, the NYSE: RDS.A history and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SHEL/history",
+   "supports": "close $59.68 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY15 P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2020, 2025 after 2019 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

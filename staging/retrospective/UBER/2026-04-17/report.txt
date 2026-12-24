@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  UBER  ·  Uber Technologies, Inc.  ·  $77.12  ·  RETROSPECTIVE as of 2026-04-17
+  Signal: ◉ BUY   Ratio B: 0.13x   Adj gap: +0.49  [MODESTLY UNDERVALUED]
+  Point-in-time: 11 sources, latest published 2026-04-17; latest print Q4 2025 (2026-02-04)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                      FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Mobility                  $  35.307  $35.307  $35.307    +0.000    +0.000
+    +18.3% revenue in 2025
+  Delivery                  $  20.525  $20.525  $20.525    +0.000    +0.000
+    +25.4% revenue in 2025
+  Freight                   $   6.068  $ 6.068  $ 6.068    +0.000    +0.000
+    -0.8% revenue in 2025
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  61.900  $61.900  $61.900    +0.000    +0.000
+  FY2026E = FY25 $52.017B × (1 + 19.0%: Q4 2025's constant-currency revenue growth (+19%) on FY25 (display)); split pro rata to 2025 revenue by segment (FY2025 10-K)
+  Q4 2025 (2026-02-04): revenue $14.366B +20.1%; trips 3,751M +22.3%; gross bookings $54.14B +22.5%;
+  gross margin 39.57% (+6.3bp); operating margin 12.35% (+591.0bp); EPS $0.14 vs $3.21 (GAAP)
+  The quarter is GAAP as the release prints it; net income includes a $1.6 billion net headwind (pre-tax) from revaluations of equity investments; monthly active platform consumers 202M (+18%)
+  Q1 2026 outlook (Q4 2025 release), shown only: gross bookings $52-53.5 billion, 17-21% growth in constant currency; non-GAAP EPS $0.65-0.72; no guide of revenue, a GAAP margin or GAAP EPS
+
+  FY2026E EPS check:  $61.900B × 11.2% pre-tax × (1 − (-74.9%)) ÷ 2.106B  =  $5.73  (FY2026E: no GAAP EPS guide in a filing (Q4 2025 release), so FY25's GAAP $4.73, with a $5.0 billion release of a tax valuation allowance in it, stands (the rollover rule))
+  FY2028E BEAR check: $61.900B × 11.2% ÷ 2.106B  =  $5.73  (scenario $4.73)
+  FY2028E BULL check: $61.900B × 11.6% ÷ 2.106B  =  $5.94  (scenario $6.70)
+  Every 1pp of pre-tax margin ≈ $0.51 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Trips                              -78.0%  ≥-27.0%   ≥24.0%  ≥106.0%    +22.3%  ◦ BASE  ██░░
+  Gross bookings                     -49.0%  ≥-11.0%   ≥28.0%   ≥79.0%    +22.5%  ◦ BASE  ██░░
+  Revenue growth                     -71.0%  ≥-14.0%   ≥42.0%  ≥303.0%    +20.1%  ◦ BASE  ██░░
+  Gross margin change               -1660.0bp  ≥-810.0bp  ≥40.0bp  ≥2440.0bp    +6.3bp  ◦ BASE  ██░░
+  Operating margin change           -9030.0bp  ≥-3710.0bp  ≥1620.0bp  ≥6300.0bp  +591.0bp  ◦ BASE  ██░░
+  Autonomy: rides without drivers    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   1.69 / 4.00  (back-solved from $77 + 15% hurdle)
+  SCA adjustment:    +0.18  ·  EPP-distance adj +0.00  →  Adj composite 2.18  →  Gap +0.49  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenue +18.3%; Q4 trips +22.3%, gross bookings +22.5%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 16.3x FY26E vs a 17.6x 1.3-yr median (36th percentile of its own range)  (+0.23 × 25%  =  +0.058)
+    ·  Growth vs own history: Q4 2025 revenue growth in constant currency +19%; no revenue change in the history to compare (one year: the bounds rule, 0)  (+0.00 × 20%  =  +0.000)
+    +  Free cash flow $9.76B over the four quarters to Q4 2025; cash and short-term investments $7.6B; no dividend; one share count in the history: no net buyback in BASE; text only: an agreement to acquire Getir's delivery portfolio in Türkiye, $435 million in cash at the outset (UB19, 2026-02-17)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Trips                               +22.3%    -78.0%  -100.3%  Riders and eaters order elsewhere
+  Gross bookings                      +22.5%    -49.0%  -71.5%  Smaller baskets, lower fares
+  Revenue growth                      +20.1%    -71.0%  -91.1%  A lower take rate on fewer trips
+  Gross margin change                 +6.3bp  -1660.0bp  -1666.3bp  Insurance and driver costs rise
+  Operating margin change           +591.0bp  -9030.0bp  -9621.0bp  Incentives and legal costs outrun sales
+  Autonomy: rides without drivers     +2.0/4    +1.0/4  -1.0/4  Driverless fleets sell rides elsewhere
+
+  Bear composite:  1.00  →  Bear scenario price: ~$84  (model)  /  $70 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: trip growth went from +22.5% (Q3 2025) to +22.3% (Q4 2025);
+  the bear case needs gross bookings (+22.5% now) and the operating
+  margin (+591.0bp now) to give way as well. Reserves, legal costs and model
+  changes move a quarter; one quarter does not decide it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.73  (FY2026E: no GAAP EPS guide in a filing (Q4 2025 release), so FY25's GAAP $4.73, with a $5.0 billion release of a tax valuation allowance in it, stands (the rollover rule))
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2025 13.4x, 2026 14.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $66/share
+  Current $77 vs Updated EPP $66:  +16%  moderate distance to floor
+  Bear $70 vs Updated EPP $66:  +6%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Trips                                      -27.0      -49.3   BASE floor (vs +22 now)
+  Gross bookings                             -11.0      -33.5   BASE floor (vs +22 now)
+  Revenue growth                             -14.0      -34.1   BASE floor (vs +20 now)
+  Gross margin change                       -810.0     -816.3   BASE floor (vs +6 now)
+  Operating margin change                  -3710.0    -4301.0   BASE floor (vs +591 now)
+  Autonomy: rides without drivers              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.73 × (1+17.0%)² = $6.47
+  At 17x P/E (conservative):  $110/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $110  (▲33 from $77)
+  Conservative total return:  +43% over 2yr  = +21%/yr
+
+  At 16.3x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2028E EPS of $4.54,
+  i.e. -2.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $68.46  –  $101.99  (at 26th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         33% annualized (52-week, 249 daily returns)
+  Beta vs broad market: 1.12
+  1-sigma range (1yr):  $52  –  $102  ($77 ± 33%)
+  2-sigma range (1yr):  $26  –  $128
+  ────────────────────────────────────────────────────────────
+  Bear $70 requires:  ~0.3σ price move  (within normal vol range)
+  A ride and delivery platform with a 1.1 beta: the stock is +11% off its March
+  low while trip growth went from +22.5% (Q3 2025) to +22.3% (Q4 2025).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.73  14.9x  $     70    17.6%     37.5%   -19.9pp  Flat EPS (no EPS change in FY25 to measure: the 0% cap); P/E to its 10th pct
+  BASE        6.70  17.6x  $    118    61.5%     46.6%   +14.9pp  EPS +19.0%/yr (Q4 revenue growth, constant currency + margin + buyback); P/E at its 1.3-yr median
+  BULL        6.70  19.4x  $    130    17.6%     13.4%    +4.3pp  EPS +19.0%/yr (no FY25 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL       6.70  20.2x  $    135     3.3%      2.5%    +0.8pp  EPS +19.0%/yr (no 2-yr run in FY25: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $112  /  Market EV: $102  /  Current: $77
+  Conservative EV (2yr, ④): $110 + $0.00 divs = $110 total value
+  Downside (→ Bear $70): 9.2%   Upside (→ Bull $130): 68.6%   Ratio B 0.13x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $77 the market needs $102 in two years —
+  at or below the BASE case. That is a market composite of 1.69 against a model
+  read of 2.18: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.13x     +16%    +0.49  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.05x     +16%    +0.66  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.25x     +16%    +0.14  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.07x     +16%    +0.57  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.19x     +16%    +0.40  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.13x     +16%    +0.79  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.13x      -4%    +0.69  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.13x     +16%    +0.70  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2026 results (the release date was not yet public) — the next read on trips (+22.3% now) and gross bookings (+22.5% now), against the outlook in (3)
+  (2) Margins — gross +6.3bp and operating +591.0bp in Q4 2025: insurance, incentives and legal reserves move them
+  (3) The Q1 2026 outlook — gross bookings $52-53.5 billion, 17-21% in constant currency; non-GAAP EPS $0.65-0.72, shown only
+  (4) Free cash flow — $9.76B over the four quarters to Q4 2025: operating cash flow less capital expenditures
+  (5) Capital return at 16x — no dividend, repurchase authorizations of $27.0 billion in total ($7.0 billion of February 2024 and $20.0 billion of July 2025) (UB19, 2026-02-17): management's own read of the multiple
+  ◉ BUY  |  EPP floor $66  |  ADD below ~$100  |  TRIM above $130
+════════════════════════════════════════════════════════════════════════
+

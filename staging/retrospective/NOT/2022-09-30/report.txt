@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  NVS  ·  Novartis AG  ·  $76.01  ·  RETROSPECTIVE as of 2022-09-30
+  Signal: ◐ WATCHLIST   Ratio B: 1.71x   Adj gap: -0.62  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2022-09-30; latest print Q2 2022 (Jul 19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Innovative Medicines      $    44.1  $  44.1  $  44.2      +0.0      +0.1
+    +7.6% revenues in FY21
+  Sandoz                    $    10.1  $  10.1  $  10.1      +0.0      +0.0
+    -0.2% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    54.2  $  54.2  $  54.3      +0.0      +0.1
+  FY2022E = FY21 $51.63B × (1 + 5.0%: Q2 2022 growth in constant currencies, applied to the year); split pro rata to FY21 net sales by division (FY2021 20-F)
+  Q2 2022 (Jul 19): sales $12.78B -1.4%; US sales +5.1%; rest of the world -4.4%; gross margin 70.65% (+86.2bp);
+  pre-tax margin 15.98% (-1108.4bp); EPS $0.77 vs $1.28
+  US and rest-of-world sales: US $4,378M against $4,166M, the rest of the world (the total less the US) $8,403M against $8,790M (as reported in dollars; the release's net sales by region); net sales +5% in constant currencies, -1% in dollars, as the Q2 2022 release prints them; diluted EPS $0.77 against $1.28; the company's core basic EPS $1.56 against $1.66 (shown only)
+  FY22 outlook (Q2 2022 release), in words only: 'Group: Sales expected to grow mid single digit'; no EPS figure and no sales growth in numbers
+
+  FY2022E EPS check:  $54.2B × 50.6% pre-tax × (1−8.1%) ÷ 2.211B  =  $11.40  (FY2022E: no EPS guide in numbers, FY20's $3.52 stands (FY21 is excluded: reported $10.63 (FY2021 20-F) holds the $14,556M gain on the sale of the shares in Roche, more than the year's income without it, and no filing prints an EPS figure without that gain alone))
+  FY2024E BEAR check: $54.2B × 50.6% ÷ 2.172B  =  $11.61  (scenario $1.12)
+  FY2024E BULL check: $54.3B × 51.0% ÷ 2.172B  =  $11.72  (scenario $3.95)
+  Every 1pp of pre-tax margin ≈ $0.23 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  US sales growth                     +7.0%   ≥10.0%   ≥12.0%   ≥19.0%     +5.1%  ⚠ BEAR  █░░░
+  Rest-of-world sales growth          +7.0%   ≥11.0%   ≥16.0%   ≥22.0%     -4.4%  ⚠ BEAR  █░░░
+  Total sales growth                  +8.0%   ≥11.0%   ≥14.0%   ≥19.0%     -1.4%  ⚠ BEAR  █░░░
+  Gross margin change               -410.0bp  ≥-190.0bp  ≥20.0bp  ≥140.0bp   +86.2bp  ▲ BULL  ███░
+  Pre-tax margin change             -550.0bp  ≥-290.0bp  ≥-20.0bp  ≥230.0bp  -1108.4bp  ⚠ BEAR  █░░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   2.33 / 4.00  (back-solved from $76 + 15% hurdle)
+  SCA adjustment:    +0.26  ·  EPP-distance adj +0.00  →  Adj composite 1.71  →  Gap -0.62  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 sales +6.1% (US sales +2.0%, rest of the world +8.2%), Innovative Medicines 81% of sales; Q2 gross margin 70.65% (+86.2bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 21.6x FY22E vs a 24.6x 10-yr ex-FY21 median (34th percentile of its own range)  (+0.27 × 25%  =  +0.068)
+    +  Growth vs own history: no FY22 sales guide in numbers, Q2 2022 growth in constant currencies +5% vs a 1.5% 9-yr median  (+0.35 × 20%  =  +0.070)
+    +  FY21 year-end cash and cash equivalents $12.41B, FY21 free cash flow $13.69B, dividend $3.39 a year, 'In 2021, Novartis repurchased a total of 30.7 million shares for USD 2.8 billion on the SIX Swiss Exchange second trading line' (FY2021 20-F)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  US sales growth                      +5.1%     +7.0%   +1.9%  Generic entry and price pressure cut …
+  Rest-of-world sales growth           -4.4%     +7.0%  +11.4%  Price cuts, competition and currency …
+  Total sales growth                   -1.4%     +8.0%   +9.4%  Franchise declines outrun new products
+  Gross margin change                +86.2bp  -410.0bp  -496.2bp  Mix, write-downs and costs raise cost…
+  Pre-tax margin change             -1108.4bp  -550.0bp  +558.4bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$42  (model)  /  $18 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: US sales growth went from +2.3% (Q1 2022) to +5.1% (Q2 2022);
+  the bear case needs US demand losses that growth elsewhere (-4.4% now)
+  and the cost base no longer absorb. Generic entry after the patent expiries the annual reports name and price pressure drive the
+  decline, by the company's own account; the bear needs new products and generics to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.52  (FY2022E: no EPS guide in numbers, FY20's $3.52 stands (FY21 is excluded: reported $10.63 (FY2021 20-F) holds the $14,556M gain on the sale of the shares in Roche, more than the year's income without it, and no filing prints an EPS figure without that gain alone))
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2012 15.3x, 2013 17.2x, 2014 18.1x, 2015 30.9x, 2016 23.8x, 2017 22.1x, 2018 13.3x, 2019 24.5x, 2020 20.1x, 2022 21.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $70/share
+  Current $76 vs Updated EPP $70:  +8%  moderate distance to floor
+  Bear $18 vs Updated EPP $70:  -74%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  US sales growth                             10.0       +4.9   BASE floor (vs +5 now)
+  Rest-of-world sales growth                  11.0      +15.4   BASE floor (vs -4 now)
+  Total sales growth                          11.0      +12.4   BASE floor (vs -1 now)
+  Gross margin change                       -190.0     -276.2   BASE floor (vs +86 now)
+  Pre-tax margin change                     -290.0     +818.4   BASE floor (vs -1108 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.52 × (1+3.9%)² = $3.80
+  At 24x P/E (conservative):  $91/share
+  + Cumul. dividends (2yr):  +$6.98/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $91  (▲15 from $76)
+  Conservative total return:  +29% over 2yr  = +15%/yr
+
+  At 21.6x the multiple is already near its 24x median, so the conservative
+  case is a growth question: breakeven at 24x needs FY2024E EPS of $2.88,
+  i.e. -9.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $74.09  –  $94.26  (at 10th pct of range)
+  Annual dividend:      $3.39/share  (yield 4.5%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 0.39
+  1-sigma range (1yr):  $62  –  $90  ($76 ± 19%)
+  2-sigma range (1yr):  $47  –  $105
+  ────────────────────────────────────────────────────────────
+  Bear $18 requires:  ~4.0σ price move  (unusual — requires fundamental break)
+  A health care company with a 0.4 beta: the stock is +2% off its September
+  low while US sales growth went from +2.3% (Q1 2022) to +5.1% (Q2 2022).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.12  15.9x  $     18    57.2%     12.4%   +44.8pp  EPS -43.6%/yr (worst year FY12-FY20, capped at 0%); P/E to its 10th pct
+  BASE        3.95  24.6x  $     97    31.9%     43.3%   -11.4pp  EPS +5.9%/yr (Q2 constant-currency growth + margin + buyback); P/E at its 10-yr ex-FY21 median
+  BULL        3.95  27.8x  $    110     9.1%     37.3%   -28.1pp  EPS +5.9%/yr (FY12-FY20 CAGR); P/E holds its 75th pct
+  XBULL       6.77  31.9x  $    216     1.7%      7.0%    -5.3pp  EPS +38.7%/yr (best 2-yr run FY12-FY20); P/E at its 90th pct
+
+  Proxy EV (2yr): $55  /  Market EV: $100  /  Current: $76
+  Conservative EV (2yr, ④): $91 + $6.98 divs = $98 total value
+  Downside (→ Bear $18): 76.3%   Upside (→ Bull $110): 44.7%   Ratio B 1.71x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $76 the market needs $101 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.33 against a model
+  read of 1.71: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.71x      +8%    -0.62  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     1.06x      +8%    -0.25  MODESTLY OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     2.81x      +8%    -1.03  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.57x      +8%    -0.55  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.90x      +8%    -0.70  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.71x      +8%    -0.32  MODESTLY OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.71x      -6%    -0.42  MODESTLY OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.71x      +8%    -0.38  MODESTLY OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2022 print (late October) — the next read on US sales (+5.1% now) and the guide
+  (2) Gross margin — +86.2bp in Q2 2022: cost of sales against mix and write-downs, what must hold if US sales do not
+  (3) FY22 outlook in words (Q2 2022 release): the first figure for sales or EPS would replace the latest quarter's growth
+  (4) Pre-tax margin — 15.98% in Q2 2022 (-1108.4bp): where restructuring, amortization and impairment charges land
+  (5) Capital return at 22x — 'During the first half of 2022, Novartis repurchased a total of 61.7 million shares for USD 5.4 billion on the SIX Swiss Exchange second trading line' (Q2 2022 release): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $70  |  ADD below ~$82  |  TRIM above $110
+════════════════════════════════════════════════════════════════════════
+

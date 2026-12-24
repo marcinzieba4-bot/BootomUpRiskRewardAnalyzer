@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  EMR  ·  Emerson Electric Co.  ·  $95.84  ·  RETROSPECTIVE as of 2021-05-14
+  Signal: ✕ AVOID   Ratio B: 5.66x   Adj gap: -1.47  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2021-05-14; latest print Q2 FY21 (2021-05-05)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E net sales, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Automation Solutions      $    12.0  $  12.0  $  11.0      +0.0      -1.0
+    -8.6% sales in FY20
+  Climate Technologies      $     4.3  $   4.3  $   3.9      +0.0      -0.4
+    -7.7% sales in FY20
+  Tools & Home Products     $     1.8  $   1.8  $   1.6      +0.0      -0.2
+    -10.4% sales in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    18.1  $  18.1  $  16.5      +0.0      -1.6
+  FY2021E = FY20 $16.79B × (1 + 7.5%: FY21 reported sales guide 6% to 9% (Q2 FY21 release), midpoint); split pro rata to FY20 segment sales before eliminations, $M (EM99)
+  Q2 FY21 (2021-05-05): net sales $4.43B +6.5%, underlying +2.0%;
+  operating margin 18.24% (-19.3bp); pre-tax margin 17.02% (-28.3bp); EPS $0.97 vs $0.89 (+9.0%), continuing operations
+  Segment sales: Automation Solutions +3.1%, Climate Technologies +13.1%, Tools & Home Products +12.3%; restructuring costs $17M vs $31M; EPS as the company states it without restructuring and first-year acquisition accounting charges ($0.93 reported; the year-ago $0.89 is on the same basis), and the pre-tax margins before the restructuring costs in other deductions
+  FY21 guide: EPS $3.85-3.95 (Q2 FY21 release); underlying sales 3% to 6% (Q2 FY21 release); reported sales 6% to 9% (Q2 FY21 release), the segment bridge only; Adjusted EBIT margin without restructuring and first-year acquisition accounting charges 17.5% (Q2 FY21 release), against 16.65%
+  Emerson's orders in the three months to January 2021, currency included, against a year earlier (percent): -5 to 0, after -5 to 0 the month before (EMO117, 2021-02-16, display only)
+
+  FY2021E EPS check:  $18.1B × 15.7% pre-tax × (1−14.8%) ÷ 0.603B  =  $4.01  (FY2021E: the Q2 FY21 release's $3.85-3.95 (the company's figure without restructuring costs, first-year acquisition accounting charges and an equity investment gain), midpoint $3.90)
+  FY2023E BEAR check: $18.1B × 15.7% ÷ 0.574B  =  $4.22  (scenario $2.96)
+  FY2023E BULL check: $16.5B × 16.1% ÷ 0.574B  =  $3.94  (scenario $4.87)
+  Every 1pp of pre-tax margin ≈ $0.26 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Underlying sales growth            -29.0%  ≥-11.0%    ≥7.0%   ≥12.0%     +2.0%  ◦ BASE  ██░░
+  EPS growth                         -40.0%  ≥-15.0%   ≥10.0%   ≥26.0%     +9.0%  ◦ BASE  ██░░
+  Net sales growth                   -29.0%  ≥-10.0%    ≥8.0%   ≥16.0%     +6.5%  ◦ BASE  ██░░
+  Adjusted EBIT margin, guided step  -340.0bp  ≥-160.0bp  ≥20.0bp  ≥60.0bp   +85.0bp  ★ XBULL  ████
+  Pre-tax margin change             -760.0bp  ≥-370.0bp  ≥10.0bp  ≥170.0bp   -28.3bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $96 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.30  →  Gap -1.47  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 net sales -8.6%, Automation Solutions -8.6%, Climate Technologies -7.7%, Tools & Home Products -10.4%; Q2 FY21 underlying sales +2%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 24.6x FY21E vs a 19.9x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY21 underlying sales guide +3-6% vs a -1.1% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Net debt $4.94B at March 31, 2021 (borrowings less cash and equivalents), dividend $2.02 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Underlying sales growth              +2.0%    -29.0%  -31.0%  Capital goods demand falls worldwide
+  EPS growth                           +9.0%    -40.0%  -49.0%  Lost volume outruns the cost actions
+  Net sales growth                     +6.5%    -29.0%  -35.5%  Volume and a stronger dollar both cut
+  Adjusted EBIT margin, guided step   +85.0bp  -340.0bp  -425.0bp  Volume and materials squeeze the margin
+  Pre-tax margin change              -28.3bp  -760.0bp  -731.7bp  Rationalization costs weigh as well
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers an industrial
+
+  Bear composite:  1.00  →  Bear scenario price: ~$59  (model)  /  $44 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: Underlying sales growth went from -2.0% (Q1 FY21) to +2.0% (Q2 FY21);
+  the bear case needs EPS growth (+9.0% now) and the pre-tax margin
+  (-28.3bp now) to give way as well. Three segments sell
+  to different end markets: the bear needs most of them to fall together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.90  (FY2021E: the Q2 FY21 release's $3.85-3.95 (the company's figure without restructuring costs, first-year acquisition accounting charges and an equity investment gain), midpoint $3.90)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2011 12.0x, 2012 13.0x, 2013 15.1x, 2014 19.9x, 2015 15.3x, 2016 17.3x, 2017 17.5x, 2018 15.0x, 2019 15.3x, 2020 11.0x, 2021 20.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $58/share
+  Current $96 vs Updated EPP $58:  +64%  ⚠ far above floor — large drawdown room
+  Bear $44 vs Updated EPP $58:  -25%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Underlying sales growth                    -11.0      -13.0   BASE floor (vs +2 now)
+  EPS growth                                 -15.0      -24.0   BASE floor (vs +9 now)
+  Net sales growth                           -10.0      -16.5   BASE floor (vs +6 now)
+  Adjusted EBIT margin, guided step          -160.0     -245.0   BASE floor (vs +85 now)
+  Pre-tax margin change                     -370.0     -341.7   BASE floor (vs -28 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.90 × (1+9.8%)² = $4.70
+  At 19x P/E (conservative):  $89/share
+  + Cumul. dividends (2yr):  +$4.16/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $89  (▼7 from $96)
+  Conservative total return:  -2% over 2yr  = -1%/yr
+
+  9.8% EPS growth is what is left once the premium multiple (24.6x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2023E EPS of $4.83,
+  i.e. 11.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $52.82  –  $96.90  (at 98th pct of range)
+  Annual dividend:      $2.02/share  (yield 2.1%)
+  Realized vol (1yr):   31% annualized
+  Beta vs broad market: 1.11
+  1-sigma range (1yr):  $66  –  $125  ($96 ± 31%)
+  2-sigma range (1yr):  $37  –  $155
+  ────────────────────────────────────────────────────────────
+  Bear $44 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  A diversified industrial with a 1.1 beta: the stock is +81% off its May
+  low while underlying sales growth went from -2.0% (Q1 FY21) to +2.0% (Q2 FY21).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.96  14.7x  $     44    12.9%      1.2%   +11.7pp  EPS -12.8%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        4.87  19.9x  $     97    45.2%      4.3%   +40.9pp  EPS +11.8%/yr (FY21 underlying guide + margin + buyback); P/E at its 10-yr median
+  BULL        4.87  21.5x  $    105    35.2%     15.0%   +20.2pp  EPS +11.8%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.45  22.5x  $    123     6.6%     79.5%   -72.8pp  EPS +18.2%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $95  /  Market EV: $118  /  Current: $96
+  Conservative EV (2yr, ④): $89 + $4.16 divs = $93 total value
+  Downside (→ Bear $44): 54.1%   Upside (→ Bull $105): 9.6%   Ratio B 5.66x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $96 the market needs $127 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.30: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       5.66x     +64%    -1.47  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.31x     +64%    -1.37  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)    47.28x     +64%    -1.50  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.18x     +64%    -1.47  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          8.74x     +64%    -1.47  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             5.66x     +64%    -1.17  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 5.66x     +37%    -1.37  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    5.66x     +64%    -1.30  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY21 results (the next quarterly release) — the next read on underlying sales (+2.0% now) against FY21 underlying sales guide +3-6%
+  (2) Operating margin — -19.3bp in Q2 FY21: volume and price against materials and rationalization costs
+  (3) The FY21 outlook — EPS $3.85-3.95 (Q2 FY21 release); the Q2 FY21 release: 'We also expect that residential demand will remain robust, but begin to taper in the second half'
+  (4) Capital expenditures — $222M in the six months to March 31, 2021
+  (5) Capital return at 25x — a dividend of $2.02 a year; $78M of shares bought in the six months to March 31, 2021: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $58  |  ADD below ~$82  |  TRIM above $105
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  PH  ·  Parker-Hannifin Corporation  ·  $974.47  ·  RETROSPECTIVE as of 2026-04-24
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.30  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2026-04-24; latest print Q2 FY26 (Jan 29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Diversified Industrial N  $     8.7  $   8.7  $   9.8      +0.0      +1.1
+    -7.6% revenues in FY25
+  Diversified Industrial I  $     5.9  $   5.9  $   6.7      +0.0      +0.8
+    -2.2% revenues in FY25
+  Aerospace Systems         $     6.6  $   6.6  $   7.5      +0.0      +0.9
+    +13.0% revenues in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    21.2  $  21.2  $  24.0      +0.0      +2.8
+  FY2026E = FY25 $19.85B × (1 + 6.5%: FY26 sales guide midpoint); split pro rata to FY25 segment net sales, $M (FY2025 10-K management's discussion and segment table)
+  Q2 FY26 (Jan 29): net sales $5.17B +9.1%; Diversified Industrial North America +3.0%, Diversified Industrial International +11.8%; total orders +9% (not scored);
+  segment margin 23.87% (+177.0bp); pre-tax margin 20.56% (-402.0bp); EPS $6.60 vs $7.25
+  Activity: net sales $5,174M vs $4,743M a year earlier; Aerospace Systems +14.5%; total orders +9% (Diversified Industrial North America +7%, Diversified Industrial International +6%, Aerospace Systems +14% on a rolling 12 months), at constant currency and without divestitures, as the release states them; total segment operating income $1,235M vs $1,048M, income before taxes $1,064M vs $1,166M; cash $427M, notes payable and long-term debt $9,870M on December 31; EPS diluted $6.60 vs $7.25 as reported; the company's adjusted figures ($7.65 vs $6.53) also leave out the amortization of acquired intangibles ($1.15 vs $1.06 a share before tax), which recurs, and are not used; the release's other items this quarter: business realignment charges $0.10, integration costs to achieve $0.01, acquisition-related expenses $0.11, tax effect of adjustments -$0.32
+  FY26 guide (Q4 FY25 release, Q1 FY26 release, Q2 FY26 release): EPS $26.26-26.86 (Q2 FY26 release: as reported; it holds, a share before tax: business realignment charges $0.55, amortization of acquired intangibles $4.57, acquisition-related expenses $0.25, costs to achieve $0.12, gain on insurance recoveries -$0.16; the company's adjusted $30.40-31.00 also leaves out that amortization, which recurs, and is not used); total sales against FY25 +5.5-7.5% and total segment margin 23.7-24.1%, a step of +92bp on FY25's 22.98% (margins as reported, as the release states); no range by segment in the Q2 FY26 release
+
+  FY2026E EPS check:  $21.2B × 20.7% pre-tax × (1−14.0%) ÷ 0.128B  =  $29.45  (FY2026E EPS, guide midpoint ($26.26-26.86, Q2 FY26 release))
+  FY2028E BEAR check: $21.2B × 20.7% ÷ 0.127B  =  $29.78  (scenario $15.17)
+  FY2028E BULL check: $24.0B × 21.1% ÷ 0.127B  =  $34.36  (scenario $36.53)
+  Every 1pp of pre-tax margin ≈ $1.42 EPS ≈ $27/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Div. Industrial N. America sales   -21.0%   ≥-5.0%   ≥11.0%   ≥18.0%     +3.0%  ◦ BASE  ██░░
+  Div. Industrial Int'l sales        -14.0%    ≥0.0%   ≥15.0%   ≥34.0%    +11.8%  ◦ BASE  ██░░
+  Net sales growth                    -5.0%    ≥3.0%   ≥11.0%   ≥17.0%     +9.1%  ◦ BASE  ██░░
+  Segment margin change             -860.0bp  ≥-400.0bp  ≥50.0bp  ≥260.0bp  +177.0bp  ▲ BULL  ███░
+  Guided segment margin step        -1120.0bp  ≥-530.0bp  ≥70.0bp  ≥230.0bp   +92.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   3.43 / 4.00  (back-solved from $974 + 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj -0.20  →  Adj composite 2.13  →  Gap -1.30  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 net sales -0.4%, segment margin 22.98%; Q2 segment margin 23.87% (+177bp YoY), orders +9%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 36.7x FY26E vs a 19.2x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY26 sales guide +5.5-7.5% vs a 4.8% 9-yr median  (+0.17 × 20%  =  +0.034)
+    +  FY25 free cash flow $3.34B, dividend $7.20 a year, $1,766M paid for common shares in FY25  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Div. Industrial N. America sales     +3.0%    -21.0%  -24.0%  Factory and mobile equipment demand f…
+  Div. Industrial Int'l sales         +11.8%    -14.0%  -25.8%  Europe, Asia and the currencies turn
+  Net sales growth                     +9.1%     -5.0%  -14.1%  Industrial and aerospace turn together
+  Segment margin change             +177.0bp  -860.0bp  -1037.0bp  Volume falls faster than costs
+  Guided segment margin step         +92.0bp  -1120.0bp  -1212.0bp  Realignment, interest and corporate c…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$359  (model)  /  $220 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: Net sales growth went from +3.7% (Q1 FY26) to +9.1% (Q2 FY26);
+  the bear case needs Diversified Industrial North America (+3.0% now) and Diversified Industrial
+  International (+11.8% now) to give way as well. The 10-K ties results to
+  economic conditions in its industrial and aerospace markets.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $26.56  (FY2026E EPS, guide midpoint ($26.26-26.86, Q2 FY26 release))
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2016 13.2x, 2017 14.9x, 2018 11.9x, 2019 12.2x, 2020 9.0x, 2021 18.7x, 2022 14.9x, 2023 16.8x, 2024 18.5x, 2025 19.1x, 2026 32.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $372/share
+  Current $974 vs Updated EPP $372:  +162%  ⚠ far above floor — large drawdown room
+  Bear $220 vs Updated EPP $372:  -41%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Div. Industrial N. America sales            -5.0       -8.0   BASE floor (vs +3 now)
+  Div. Industrial Int'l sales                  0.0      -11.8   BASE floor (vs +12 now)
+  Net sales growth                             3.0       -6.1   BASE floor (vs +9 now)
+  Segment margin change                     -400.0     -577.0   BASE floor (vs +177 now)
+  Guided segment margin step                -530.0     -622.0   BASE floor (vs +92 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $26.56 × (1+8.9%)² = $31.50
+  At 19x P/E (conservative):  $599/share
+  + Cumul. dividends (2yr):  +$14.83/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $599  (▼376 from $974)
+  Conservative total return:  -37% over 2yr  = -19%/yr
+
+  8.9% EPS growth is what is left once the premium multiple (36.7x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2028E EPS of $50.51,
+  i.e. 37.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $583.89  –  $1,034.96  (at 87th pct of range)
+  Annual dividend:      $7.20/share  (yield 0.7%)
+  Realized vol (1yr):   24% annualized
+  Beta vs broad market: 1.02
+  1-sigma range (1yr):  $744  –  $1,205  ($974 ± 24%)
+  2-sigma range (1yr):  $513  –  $1,436
+  ────────────────────────────────────────────────────────────
+  Bear $220 requires:  ~3.3σ price move  (unusual — requires fundamental break)
+  A diversified industrial manufacturer with a 1.0 beta: the stock is +63% off its April
+  low while Net sales growth went from +3.7% (Q1 FY26) to +9.1% (Q2 FY26).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       15.17  14.5x  $    220    12.9%      2.6%   +10.4pp  EPS -24.4%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE       32.67  19.2x  $    627    45.2%      9.0%   +36.2pp  EPS +10.9%/yr (FY26 sales guide + margin + buyback); P/E at its 10-yr median
+  BULL       36.53  24.0x  $    877    35.2%     31.3%    +3.9pp  EPS +17.3%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      57.49  29.1x  $  1,673     6.6%     57.1%   -50.5pp  EPS +47.1%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $732  /  Market EV: $1,292  /  Current: $974
+  Conservative EV (2yr, ④): $599 + $14.83 divs = $613 total value
+  Downside (→ Bear $220): 77.4%   Upside (→ Bull $877): -10.0%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $974 the market needs $1,289 in two years —
+  above the BULL case. That is a market composite of 3.43 against a model
+  read of 2.13: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +162%    -1.30  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     8.23x    +162%    -0.91  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +162%    -1.64  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +162%    -1.24  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +162%    -1.35  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +162%    -1.00  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +116%    -1.30  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +162%    -1.15  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY26 print (April or May) — the next read on Diversified Industrial North America (+3.0% now), Diversified Industrial International (+11.8% now) and orders (+9% now)
+  (2) Margins — segment +177.0bp and pre-tax -402.0bp in Q2 FY26: volume, costs and realignment charges
+  (3) The FY26 EPS guide — $26.26-26.86 (Q2 FY26 release)
+  (4) Corporate, interest and other costs — the gap between segment margin 23.87% and pre-tax margin 20.56% in Q2 FY26
+  (5) Capital return at 37x — $1,766M paid for common shares in FY25: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $372  |  ADD below ~$533  |  TRIM above $877
+════════════════════════════════════════════════════════════════════════
+

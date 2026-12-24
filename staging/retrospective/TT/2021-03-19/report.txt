@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  TT  ·  Trane Technologies plc  ·  $164.10  ·  RETROSPECTIVE as of 2021-03-19
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.94  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2021-03-19; latest print Q4 2020 (2021-02-05)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Americas                  $     9.7  $   9.7  $   9.6      +0.0      -0.1
+    -3.7% revenues in FY20
+  Europe, Middle East & Af  $     1.6  $   1.6  $   1.6      +0.0      +0.0
+    -6.5% revenues in FY20
+  Asia Pacific              $     1.1  $   1.1  $   1.1      +0.0      +0.0
+    -10.6% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    12.4  $  12.4  $  12.3      +0.0      -0.1
+  FY2021E = FY20 $12.45B × (1 − 0.1%: Q4 2020 revenue growth (no guide), applied to the year); split pro rata to FY20 net revenues by region, $M (IR112)
+  Q4 2020 (2021-02-05): net revenues $3.18B -0.1%; Climate Control, Industrial and Security not reported;
+  operating margin 12.4% (+150bp); EPS from continuing operations $1.03 vs $0.92
+  Activity: Americas $2,386M vs $2,374M, Europe, Middle East & Africa $465M vs $473M, Asia Pacific $328M vs $336M; items: restructuring and transformation costs of $5.9M and a gain of $2.4M left out ($0.02 a share, net); restructuring left out of the year-ago quarter, restated without Industrial; EPS from continuing operations as reported $1.01
+  FY21 guide: EPS $5.30-5.50 (Q4 2020 release: continuing operations, adjusted: without restructuring and transformation costs); no growth stated for the whole company for Q1 2021; no margin guide in numbers
+
+  FY2021E EPS check:  $12.4B × 11.0% pre-tax × (1−20.2%) ÷ 0.244B  =  $4.47  (FY2021E EPS, guide midpoint ($5.30-5.50, Q4 2020 release))
+  FY2023E BEAR check: $12.4B × 11.0% ÷ 0.226B  =  $4.83  (scenario $4.28)
+  FY2023E BULL check: $12.3B × 11.4% ÷ 0.226B  =  $4.96  (scenario $6.40)
+  Every 1pp of pre-tax margin ≈ $0.41 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Climate Control revenue growth      -4.0%    ≥1.0%    ≥6.0%   ≥67.0%       n/r  ◦ BASE  ██░░
+  Industrial Tech revenue growth     -21.0%   ≥-7.0%    ≥7.0%   ≥14.0%       n/r  ◦ BASE  ██░░
+  Security Tech revenue growth       -10.0%    ≥0.0%    ≥9.0%   ≥18.0%       n/r  ◦ BASE  ██░░
+  Net revenue growth                  -4.0%    ≥2.0%    ≥9.0%   ≥28.0%     -0.1%  ⚠ BEAR  █░░░
+  Operating margin change           -1330.0bp  ≥-600.0bp  ≥130.0bp  ≥240.0bp  +150.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $164 + 15% hurdle)
+  SCA adjustment:    -0.07  ·  EPP-distance adj -0.10  →  Adj composite 1.83  →  Gap -1.94  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 net revenues -4.8%, operating margin 13.17%; Q4 operating margin 12.4% (+150bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 30.4x FY21E vs a 19.5x 10-yr median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q4 2020 revenue growth (no guide) -0.1% vs a 3.2% 9-yr median  (-0.33 × 20%  =  -0.066)
+    +  Total debt about $5.3B at December 31, 2020, dividend $2.36 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Climate Control revenue growth         n/r     -4.0%     n/r  Supermarkets and trailer fleets stop …
+  Industrial Tech revenue growth         n/r    -21.0%     n/r  Factories cut compressor and tool orders
+  Security Tech revenue growth           n/r    -10.0%     n/r  Non-residential construction turns down
+  Net revenue growth                   -0.1%     -4.0%   -3.9%  Every segment shrinks at once
+  Operating margin change           +150.0bp  -1330.0bp  -1480.0bp  Volume falls faster than costs
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers this company
+
+  Bear composite:  1.00  →  Bear scenario price: ~$79  (model)  /  $62 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: Net revenue growth went from +0.7% (Q3 2020) to -0.1% (Q4 2020);
+  the bear case needs net revenues (-0.1% now) and the operating margin
+  (+150.0bp now) to give way as well. Recurring revenue
+  (parts, service, rentals) is the cushion the company points to.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.40  (FY2021E EPS, guide midpoint ($5.30-5.50, Q4 2020 release))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2011 12.7x, 2012 12.4x, 2013 18.3x, 2014 16.1x, 2015 13.6x, 2016 10.4x, 2017 18.0x, 2018 19.4x, 2019 18.5x, 2020 16.0x, 2021 25.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $86/share
+  Current $164 vs Updated EPP $86:  +90%  ⚠ far above floor — large drawdown room
+  Bear $62 vs Updated EPP $86:  -28%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Climate Control revenue growth               1.0        n/r   BASE floor (not reported now)
+  Industrial Tech revenue growth              -7.0        n/r   BASE floor (not reported now)
+  Security Tech revenue growth                 0.0        n/r   BASE floor (not reported now)
+  Net revenue growth                           2.0       +2.1   BASE floor (vs -0 now)
+  Operating margin change                   -600.0     -750.0   BASE floor (vs +150 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.40 × (1+1.7%)² = $5.58
+  At 19x P/E (conservative):  $106/share
+  + Cumul. dividends (2yr):  +$4.86/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $106  (▼58 from $164)
+  Conservative total return:  -32% over 2yr  = -16%/yr
+
+  1.7% EPS growth is what is left once the premium multiple (30.4x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2023E EPS of $8.38,
+  i.e. 24.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $70.00  –  $169.13  (at 95th pct of range)
+  Annual dividend:      $2.36/share  (yield 1.4%)
+  Realized vol (1yr):   37% annualized
+  Beta vs broad market: 0.99
+  1-sigma range (1yr):  $103  –  $225  ($164 ± 37%)
+  2-sigma range (1yr):  $41  –  $287
+  ────────────────────────────────────────────────────────────
+  Bear $62 requires:  ~1.7σ price move  (unusual — requires fundamental break)
+  A heating, cooling and transport refrigeration company with a 1.0 beta: the stock is +130% off its March
+  low while Net revenue growth went from +0.7% (Q3 2020) to -0.1% (Q4 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.28  14.4x  $     62    17.6%      1.2%   +16.4pp  EPS -10.9%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        5.80  19.5x  $    113    61.5%      4.3%   +57.2pp  EPS +3.7%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        6.40  22.9x  $    147    17.6%     15.0%    +2.6pp  EPS +8.8%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.57  25.8x  $    195     3.3%     79.5%   -76.1pp  EPS +18.4%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $113  /  Market EV: $183  /  Current: $164
+  Conservative EV (2yr, ④): $106 + $4.86 divs = $111 total value
+  Downside (→ Bear $62): 62.2%   Upside (→ Bull $147): -10.4%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $164 the market needs $217 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.83: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +90%    -1.94  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)   103.44x     +90%    -1.64  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +90%    -1.94  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +90%    -2.02  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +90%    -2.10  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +90%    -1.64  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +60%    -1.94  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +90%    -1.94  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2021 results (the next quarterly release) — the next read on net revenues (-0.1% now) and the operating margin (+150.0bp now)
+  (2) Operating margin — +150bp in Q4 2020: volume and mix against price and productivity
+  (3) The FY21 EPS guide — $5.30-5.50 (Q4 2020 release)
+  (4) End markets — the Q4 2020 release: 'Enterprise reported bookings up 4 percent; enterprise organic bookings up 3 percent driven by growth in all segments'
+  (5) Capital return at 30x — a dividend of $2.36 a year; 'For the full-year 2020, the company deployed capital of $183 million for acquisitions, $507 million in dividends, $300 million in debt retirement and $250 million in share repurchases': management's own read of the multiple
+  ✕ AVOID  |  EPP floor $86  |  ADD below ~$96  |  TRIM above $147
+════════════════════════════════════════════════════════════════════════
+

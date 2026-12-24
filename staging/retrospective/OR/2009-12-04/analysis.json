@@ -1,0 +1,224 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "OR",
+ "company": "L'Oréal S.A.",
+ "as_of": "2009-12-04",
+ "price_date": "2009-12-04",
+ "price": 77.22,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); cosmetics signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; 'le marché cosmétique a toujours démontré une capacité de résistance en temps de crise' (translation: the cosmetics market has always shown a capacity to resist in times of crisis; document de référence 2008); no disruption theme in the registry is live for a cosmetics company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "hair care, colour, skin care, make-up and perfumes, bought by consumers in every kind of shop; 'le marché cosmétique a toujours démontré une capacité de résistance en temps de crise' (translation: the cosmetics market has always shown a capacity to resist in times of crisis; document de référence 2008); no disruption theme in the registry is live for a cosmetics company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.23x; +5% to EPP floor; model-vs-market gap -0.47; conservative 2yr +18%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.23,
+  "ratio_b_fmt": "0.23x",
+  "epp": 73.29,
+  "epp_gap_pct": 5.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.35,
+  "sca": 0.15,
+  "adj_composite": 1.5,
+  "market_composite": 1.97,
+  "adj_gap": -0.47,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 17.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.05,
+    "pe": 19.3,
+    "price": 59,
+    "desc": "EPS -6.5%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.65,
+    "pe": 25.6,
+    "price": 93,
+    "desc": "EPS +2.3%/yr (Q3 like-for-like sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.41,
+    "pe": 35.7,
+    "price": 157,
+    "desc": "EPS +12.4%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.21,
+    "pe": 44.8,
+    "price": 233,
+    "desc": "EPS +22.1%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 5.4,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 17.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.06,
+   "epp_gap_pct": 5.4,
+   "adj_gap": 0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 17.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 5.4,
+   "adj_gap": -0.94,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 17.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.19,
+   "epp_gap_pct": 5.4,
+   "adj_gap": -0.36,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 17.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.27,
+   "epp_gap_pct": 5.4,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 17.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 5.4,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 17.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.23,
+   "epp_gap_pct": -7.8,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 17.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 5.4,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 17.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "OR (retrospective, 2009-12-04) ◉ BUY — Ratio B 0.23x (23.6% downside to Bear €59 / +103.3% upside to Bull €157) | Adj composite 1.50 vs market 1.97: gap -0.47 [MODESTLY OVERVALUED] | +5% above the EPP floor €73 (21x FY09E €3.49) | Conservative 2-yr case: +17.5% total (+8.8%/yr) | At 22.1x FY09E the 15% hurdle price €102 sits between the BASE and BULL cases; sales -0.7% in Q3 2009, forward revenues +0.8% (no FY09 sales objective in numbers, Q3 2009 like-for-like sales growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "OR11",
+   "published": "2009-03-23",
+   "filed": "filed with the AMF 2009-03-20, no hour given, so used from the next trading day",
+   "title": "L'Oréal document de référence 2008 (AMF D.09-0141)",
+   "url": "https://bdif.amf-france.org/",
+   "supports": "ten-year table, consolidated accounts, sales by division, share prices"
+  },
+  {
+   "id": "OR10",
+   "published": "2009-02-16",
+   "filed": "released 2009-02-16 18:15 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal 2008 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q4 2008 sales, 2008 results, dividend"
+  },
+  {
+   "id": "OR12",
+   "published": "2009-05-06",
+   "filed": "released 2009-05-06 17:50 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-quarter 2009 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2009 sales, outlook"
+  },
+  {
+   "id": "OR13",
+   "published": "2009-07-30",
+   "filed": "released 2009-07-30 17:45 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2009 sales release (reprinted by France Bourse)",
+   "url": "https://www.francebourse.com/fiche_news_49168.fb",
+   "supports": "Q2 and H1 2009 sales, outlook"
+  },
+  {
+   "id": "OR14",
+   "published": "2009-08-27",
+   "filed": "released 2009-08-27 18:00 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2009 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2009 and H1 2008 results, outlook"
+  },
+  {
+   "id": "OR15",
+   "published": "2009-11-05",
+   "filed": "released 2009-11-05 17:55 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal nine-month 2009 sales release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2009 sales, outlook"
+  },
+  {
+   "id": "OR8",
+   "published": "2008-07-17",
+   "filed": "released 2008-07-17 17:45 Paris time, after the close, so used from the next trading day",
+   "title": "L'Oréal first-half 2008 sales release (reprinted by France Bourse)",
+   "url": "https://www.francebourse.com/fiche_news_28990.fb",
+   "supports": "Q2 and H1 2008 sales, 2008 sales objective"
+  },
+  {
+   "id": "W0",
+   "published": "2009-12-04",
+   "title": "Yahoo Finance daily prices, OR.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/OR.PA/history",
+   "supports": "close €77.22 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

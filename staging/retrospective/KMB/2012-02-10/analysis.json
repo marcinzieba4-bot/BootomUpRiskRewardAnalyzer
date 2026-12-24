@@ -1,0 +1,287 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "KMB",
+ "company": "Kimberly-Clark Corporation",
+ "as_of": "2012-02-10",
+ "price_date": "2012-02-10",
+ "price": 71.56,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); branded health and hygiene products signals with Kimberly-Clark's rule-T thresholds; calendar fiscal year",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'a global company focused on leading the world in essentials for a better life' 'We compete in intensely competitive markets against well-known, branded products and low-cost or private label products both domestically and internationally.' 'Significant increases in prices for raw materials, energy, transportation and other necessary supplies and services, without corresponding increases in our selling prices, could adversely affect our financial results.' (the FY2010 10-K, which uses 'cyclical' only of its fiber markets, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': not Kimberly-Clark's business (health and hygiene products), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'a global company focused on leading the world in essentials for a better life' 'We compete in intensely competitive markets against well-known, branded products and low-cost or private label products both domestically and internationally.' 'Significant increases in prices for raw materials, energy, transportation and other necessary supplies and services, without corresponding increases in our selling prices, could adversely affect our financial results.' (the FY2010 10-K, which uses 'cyclical' only of its fiber markets, so DURABLE, label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': not Kimberly-Clark's business (health and hygiene products), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.39x; +1% to EPP floor; model-vs-market gap -0.58; conservative 2yr +24%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.39,
+  "ratio_b_fmt": "0.39x",
+  "epp": 71.05,
+  "epp_gap_pct": 0.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.178,
+  "adj_composite": 2.178,
+  "market_composite": 2.76,
+  "adj_gap": -0.58,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 24.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.79,
+    "pe": 13.0,
+    "price": 62,
+    "desc": "EPS -2.8%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.76,
+    "pe": 15.6,
+    "price": 90,
+    "desc": "EPS +6.5%/yr (FY12 organic guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.76,
+    "pe": 16.7,
+    "price": 96,
+    "desc": "EPS +6.5%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.94,
+    "pe": 18.2,
+    "price": 108,
+    "desc": "EPS +8.2%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.39,
+   "epp_gap_pct": 0.7,
+   "adj_gap": -0.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.14,
+   "epp_gap_pct": 0.7,
+   "adj_gap": 0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.79,
+   "epp_gap_pct": 0.7,
+   "adj_gap": -1.37,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 24.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.28,
+   "epp_gap_pct": 0.7,
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 0.7,
+   "adj_gap": -0.94,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.39,
+   "epp_gap_pct": 0.7,
+   "adj_gap": -0.28,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.39,
+   "epp_gap_pct": -17.1,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.39,
+   "epp_gap_pct": 0.7,
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 24.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "KMB (retrospective, 2012-02-10) ◉ BUY — Ratio B 0.39x (13.4% downside to Bear $62 / +34.2% upside to Bull $96) | Adj composite 2.18 vs market 2.76: gap -0.58 [OVERVALUED] | +1% above the EPP floor $71 (14x FY12E $5.08) | Conservative 2-yr case: +24.2% total (+12.1%/yr) | At 14.1x FY12E the 15% hurdle price $95 sits between the BASE and BULL cases; organic sales +3.0% and volume +1.0% in Q4 2011, forward revenues +3-4% (FY12 organic sales guide); no disruption theme in the registry is live for a health and hygiene products company on this date.",
+ "sources": [
+  {
+   "id": "KC31",
+   "published": "2011-02-23",
+   "filed": "accepted 2011-02-23 13:08 ET, during the session",
+   "title": "Kimberly-Clark FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000119312511043300/0001193125-11-043300.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC30",
+   "published": "2011-01-25",
+   "filed": "accepted 2011-01-25 09:01 ET, before the open",
+   "title": "Kimberly-Clark Q4 2010 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578511000005/0000055785-11-000005.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC8",
+   "published": "2006-02-23",
+   "filed": "accepted 2006-02-23 15:19 ET, during the session",
+   "title": "Kimberly-Clark FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000119312506037643/0001193125-06-037643.txt",
+   "supports": "selected financial data 2001-2005"
+  },
+  {
+   "id": "KC9",
+   "published": "2007-02-22",
+   "filed": "accepted 2007-02-22 15:08 ET, during the session",
+   "title": "Kimberly-Clark FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000119312507037015/0001193125-07-037015.txt",
+   "supports": "selected financial data 2002-2006, the statements, the changes in sales by cause, the risk factors, the quarterly dividends"
+  },
+  {
+   "id": "KC10",
+   "published": "2008-02-25",
+   "filed": "accepted 2008-02-22 16:17 ET, after the close: counts from 2008-02-25",
+   "title": "Kimberly-Clark FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000119312508036335/0001193125-08-036335.txt",
+   "supports": "selected financial data 2003-2007, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC11",
+   "published": "2009-02-27",
+   "filed": "accepted 2009-02-27 14:27 ET, during the session",
+   "title": "Kimberly-Clark FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000119312509040737/0001193125-09-040737.txt",
+   "supports": "selected financial data 2004-2008, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC26",
+   "published": "2010-02-24",
+   "filed": "accepted 2010-02-24 13:38 ET, during the session",
+   "title": "Kimberly-Clark FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000119312510038621/0001193125-10-038621.txt",
+   "supports": "five years of selected financial data, the statements, the segments, the risk factors"
+  },
+  {
+   "id": "KC6",
+   "published": "2004-02-26",
+   "filed": "accepted 2004-02-26 11:37 ET, during the session",
+   "title": "Kimberly-Clark FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000119312504029924/0001193125-04-029924.txt",
+   "supports": "selected financial data 1999-2003; the 2002 change in sales by cause"
+  },
+  {
+   "id": "KC7",
+   "published": "2005-02-25",
+   "filed": "accepted 2005-02-24 17:07 ET, after the close: counts from 2005-02-25",
+   "title": "Kimberly-Clark FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000119312505036237/0001193125-05-036237.txt",
+   "supports": "selected financial data 2000-2004 with the Neenah Paper businesses discontinued; the 2003 and 2004 changes in sales by cause"
+  },
+  {
+   "id": "KC13",
+   "published": "2007-01-25",
+   "filed": "accepted 2007-01-25 09:02 ET, before the open",
+   "title": "Kimberly-Clark Q4 2006 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578507000054/0000055785-07-000054.txt",
+   "supports": "the income statement, the changes in sales by cause, adjusted earnings and operating profit, the outlook"
+  },
+  {
+   "id": "KC16",
+   "published": "2008-01-24",
+   "filed": "accepted 2008-01-24 09:13 ET, before the open",
+   "title": "Kimberly-Clark Q4 2007 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578508000003/0000055785-08-000003.txt",
+   "supports": "the income statement, the changes in sales by cause, adjusted earnings and operating profit, the outlook"
+  },
+  {
+   "id": "KC25",
+   "published": "2010-01-22",
+   "filed": "accepted 2010-01-22 09:05 ET, before the open",
+   "title": "Kimberly-Clark Q4 2009 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578510000005/0000055785-10-000005.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC35",
+   "published": "2012-01-24",
+   "filed": "accepted 2012-01-24 09:34 ET, during the session",
+   "title": "Kimberly-Clark Q4 2011 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578512000011/0000055785-12-000011.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC34",
+   "published": "2011-10-24",
+   "filed": "accepted 2011-10-24 09:48 ET, during the session",
+   "title": "Kimberly-Clark Q3 2011 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578511000032/0000055785-11-000032.txt",
+   "supports": "the income statement, the changes in sales by cause, the adjusted figures, the outlook"
+  },
+  {
+   "id": "KC14",
+   "published": "2007-07-24",
+   "filed": "accepted 2007-07-24 09:01 ET, before the open",
+   "title": "Kimberly-Clark Q2 2007 earnings release (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/55785/000005578507000139/0000055785-07-000139.txt",
+   "supports": "the income statement, the changes in sales by cause, adjusted earnings and operating profit, the outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2012-02-10",
+   "title": "Yahoo Finance daily prices, Kimberly-Clark Corporation common stock (NYSE: KMB) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/KMB/history",
+   "supports": "close $71.56 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2002-02-11 (prices as traded on each day)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

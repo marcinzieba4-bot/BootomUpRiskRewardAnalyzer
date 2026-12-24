@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "VLO",
+ "as_of": "2017-06-30",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (VLO, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2017-12-29",
+   "price": 91.91,
+   "dividends": 1.4,
+   "total_return_pct": 38.3,
+   "benchmark_total_return_pct": 11.4,
+   "excess_pct": 26.9,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2018-06-29",
+   "price": 110.83,
+   "dividends": 3.0,
+   "total_return_pct": 68.7,
+   "benchmark_total_return_pct": 14.2,
+   "excess_pct": 54.5,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2019-06-28",
+   "price": 85.61,
+   "dividends": 6.4,
+   "total_return_pct": 36.4,
+   "benchmark_total_return_pct": 25.5,
+   "excess_pct": 10.9,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2020-06-30",
+   "price": 58.82,
+   "dividends": 10.16,
+   "total_return_pct": 2.3,
+   "benchmark_total_return_pct": 34.2,
+   "excess_pct": -31.9,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2018-06-04",
+   "price": 124.44
+  },
+  "low": {
+   "date": "2017-08-17",
+   "price": 64.55
+  },
+  "max_drawdown_pct": -44.6,
+  "return_to_avg_price_m12_m24_pct": 36.0
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 2,
+   "why": "Valero: refining crack spreads at a peak",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

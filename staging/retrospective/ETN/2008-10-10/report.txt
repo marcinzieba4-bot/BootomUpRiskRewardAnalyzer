@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  ETN  ·  Eaton Corporation  ·  $48.00  ·  RETROSPECTIVE as of 2008-10-10
+  Signal: ◉ BUY   Ratio B: 0.29x   Adj gap: +1.59  [UNDERVALUED]
+  Point-in-time: 5 sources, latest published 2008-10-10; latest print Q2 FY08 (2008-07-15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E net sales, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2008E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electrical                $     5.9  $   5.9  $   7.0      +0.0      +1.1
+    +13.7% sales in FY07
+  Fluid Power               $     5.6  $   5.6  $   6.6      +0.0      +1.0
+    +12.5% sales in FY07
+  Truck                     $     2.7  $   2.7  $   3.2      +0.0      +0.5
+    -14.8% sales in FY07
+  Automotive                $     2.1  $   2.1  $   2.4      +0.0      +0.3
+    +6.6% sales in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    16.3  $  16.3  $  19.2      +0.0      +2.9
+  FY2008E = FY07 $13.03B × (1 + 25.0%: FY08 net sales outlook 25% (FY2007 10-K)); split pro rata to FY07 segment net sales, $M (ET17)
+  Q2 FY08 (2008-07-15): net sales $4.28B +31.7%, organic +8.0%;
+  operating margin 9.23% (+33.3bp); pre-tax margin 8.27% (+39.1bp); EPS $2.03 vs $1.60 (+26.9%), continuing operations
+  Segment sales: Electrical +67.4%, Hydraulics +12.3%, Aerospace +14.5%, Truck +25.5%, Automotive -2.1%; end markets +6%; acquisition integration charges $11M after tax vs $9M
+  FY08 guide: net income per share $7.20-7.50 (Q2 FY08 release); operating earnings per share $7.70-8.00 before integration charges (Q2 FY08 release), shown only; end markets 3% (Q2 FY08 release); outgrowing them by $275M (FY2007 10-K); net sales 25% with deals and currency (FY2007 10-K), the segment bridge only
+
+  FY2008E EPS check:  $16.3B × 8.0% pre-tax × (1−7.9%) ÷ 0.164B  =  $7.33  (FY2008E: the Q2 FY08 release's $7.20-7.50 (net income per share), midpoint $7.35)
+  FY2010E BEAR check: $16.3B × 8.0% ÷ 0.165B  =  $7.28  (scenario $1.51)
+  FY2010E BULL check: $19.2B × 8.4% ÷ 0.165B  =  $9.00  (scenario $8.83)
+  Every 1pp of pre-tax margin ≈ $0.92 EPS ≈ $13/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic sales growth               -24.0%  ≥-10.0%    ≥5.0%   ≥12.0%     +8.0%  ▲ BULL  ███░
+  EPS growth                        -137.0%  ≥-54.0%   ≥30.0%   ≥73.0%    +26.9%  ◦ BASE  ██░░
+  Net sales growth                   -35.0%  ≥-12.0%   ≥10.0%   ≥26.0%    +31.7%  ★ XBULL  ████
+  Operating margin change           -580.0bp  ≥-300.0bp  ≥-30.0bp  ≥240.0bp   +33.3bp  ▲ BULL  ███░
+  Pre-tax margin change             -1130.0bp  ≥-520.0bp  ≥90.0bp  ≥370.0bp   +39.1bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   1.41 / 4.00  (back-solved from $48 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 3.00  →  Gap +1.59  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 net sales +6.5%, Electrical +13.7%, Fluid Power +12.5%, Truck -14.8%, Automotive +6.6%; Q2 FY08 organic sales +8%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 6.5x FY08E vs a 14.4x 10-yr median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: FY08 organic growth outlook +5.1% vs a 11.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Net debt $3.93B at June 30, 2008 (borrowings less cash and short-term investments), dividend $2.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic sales growth                 +8.0%    -24.0%  -32.0%  End markets fall together worldwide
+  EPS growth                          +26.9%   -137.0%  -163.9%  Lost volume outruns the cost actions
+  Net sales growth                    +31.7%    -35.0%  -66.7%  Volume and a stronger dollar both cut
+  Operating margin change            +33.3bp  -580.0bp  -613.3bp  Volume and materials squeeze the margin
+  Pre-tax margin change              +39.1bp  -1130.0bp  -1169.1bp  Integration and severance costs weigh
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers an industrial
+
+  Bear composite:  1.00  →  Bear scenario price: ~$50  (model)  /  $17 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: Organic sales growth went from +2.0% (Q1 FY08) to +8.0% (Q2 FY08);
+  the bear case needs EPS growth (+26.9% now) and the pre-tax margin
+  (+39.1bp now) to give way as well. Four segments sell
+  to different end markets: the bear needs most of them to fall together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.35  (FY2008E: the Q2 FY08 release's $7.20-7.50 (net income per share), midpoint $7.35)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 1998 11.7x, 1999 8.1x, 2000 12.5x, 2001 26.9x, 2002 16.5x, 2003 14.2x, 2004 13.3x, 2005 11.2x, 2006 10.7x, 2007 11.6x, 2008 6.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $81/share
+  Current $48 vs Updated EPP $81:  -41%  ✓ BELOW panic floor — deep-value zone
+  Bear $17 vs Updated EPP $81:  -79%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic sales growth                       -10.0      -18.0   BASE floor (vs +8 now)
+  EPS growth                                 -54.0      -80.9   BASE floor (vs +27 now)
+  Net sales growth                           -12.0      -43.7   BASE floor (vs +32 now)
+  Operating margin change                   -300.0     -333.3   BASE floor (vs +33 now)
+  Pre-tax margin change                     -520.0     -559.1   BASE floor (vs +39 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.35 × (1+2.7%)² = $7.76
+  At 14x P/E (conservative):  $109/share
+  + Cumul. dividends (2yr):  +$4.12/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $109  (▲61 from $48)
+  Conservative total return:  +135% over 2yr  = +67%/yr
+
+  At 6.5x the multiple is already near its 14x median, so the conservative
+  case is a growth question: breakeven at 14x needs FY2010E EPS of $3.13,
+  i.e. -34.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $43.70  –  $100.19  (at 8th pct of range)
+  Annual dividend:      $2.00/share  (yield 4.2%)
+  Realized vol (1yr):   37% annualized
+  Beta vs broad market: 0.97
+  1-sigma range (1yr):  $30  –  $66  ($48 ± 37%)
+  2-sigma range (1yr):  $12  –  $84
+  ────────────────────────────────────────────────────────────
+  Bear $17 requires:  ~1.7σ price move  (unusual — requires fundamental break)
+  A diversified industrial with a 1.0 beta: the stock is +2% off its October
+  low while organic sales growth went from +2.0% (Q1 FY08) to +8.0% (Q2 FY08).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.51  11.0x  $     17     6.7%     60.4%   -53.7pp  EPS -54.7%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE        8.06  14.4x  $    116    23.5%     29.5%    -6.0pp  EPS +4.7%/yr (FY08 organic outlook + margin + buyback); P/E at its 10-yr median
+  BULL        8.83  17.5x  $    155    58.7%      8.5%   +50.3pp  EPS +9.6%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      16.29  24.0x  $    391    11.1%      1.6%    +9.5pp  EPS +48.9%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $163  /  Market EV: $64  /  Current: $48
+  Conservative EV (2yr, ④): $109 + $4.12 divs = $113 total value
+  Downside (→ Bear $17): 64.6%   Upside (→ Bull $155): 222.9%   Ratio B 0.29x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $48 the market needs $63 in two years —
+  at or below the BASE case. That is a market composite of 1.41 against a model
+  read of 3.00: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.29x     -41%    +1.59  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.18x     -41%    +1.73  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.43x     -41%    +1.46  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.28x     -41%    +1.61  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.31x     -41%    +1.57  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.29x     -41%    +1.89  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.29x     -53%    +1.59  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.29x     -41%    +1.65  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY08 results (the next quarterly release) — the next read on organic sales (+8.0% now) against FY08 organic growth outlook +5.1%
+  (2) Operating margin — +33.3bp in Q2 FY08: volume and price against materials and integration costs
+  (3) The FY08 outlook — net income per share $7.20-7.50 (Q2 FY08 release); the Q2 FY08 release: 'As we survey our end markets, the year is shaping up to be slightly weaker than our initial forecast due principally to the impact of higher oil prices in several of our end markets'
+  (4) Integrating acquired businesses — charges of $11M after tax in Q2 FY08, $9M a year earlier
+  (5) Capital return at 7x — a dividend of $2.00 a year; $340M of Common Shares bought in 2007: management's own read of the multiple
+  ◉ BUY  |  EPP floor $81  |  ADD below ~$99  |  TRIM above $155
+════════════════════════════════════════════════════════════════════════
+

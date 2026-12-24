@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  MDLZ  ·  Mondelēz International, Inc.  ·  $45.00  ·  RETROSPECTIVE as of 2015-10-09
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.43  [OVERVALUED]
+  Point-in-time: 10 sources, latest published 2015-10-09; latest print Q2 FY15 (2015-07-30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenues, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2015E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Latin America             $     5.4  $   5.4  $   6.2      +0.0      +0.8
+    -4.3% revenues in FY14
+  Asia Pacific              $     4.8  $   4.8  $   5.5      +0.0      +0.7
+    -7.0% revenues in FY14
+  Eastern Europe, Middle E  $     3.8  $   3.8  $   4.4      +0.0      +0.6
+    -7.1% revenues in FY14
+  Europe                    $    14.5  $  14.5  $  16.6      +0.0      +2.1
+    -1.0% revenues in FY14
+  North America             $     7.2  $   7.2  $   8.3      +0.0      +1.1
+    -0.8% revenues in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    35.7  $  35.7  $  41.0      +0.0      +5.3
+  FY2015E = FY14 $34.24B × (1 + 4.3%: no numeric organic guide, Q2 FY15 organic growth, applied to the year (no FY15 net revenue guide)); split pro rata to FY14 segment net revenues (FY2014 10-K)
+  Q2 FY15 (2015-07-30): net revenues $7.66B -9.2%; organic +4.3%, volume/mix -2.3pp;
+  gross margin 40.02% (+321.0bp); operating margin 10.98% (-36.0bp); EPS $0.25 vs $0.36
+  Activity: net revenues $7,661M vs $8,436M a year earlier; organic net revenues +4.3%: volume/mix -2.3pp, price +6.6pp (the release's reconciliation); gross margin 40.02% (+321bp), operating income $841M, a 10.98% operating margin (-36bp); EPS diluted $0.25 vs $0.36; Adjusted EPS $0.47, shown only (it leaves out the restructuring and other costs the company lists); the coffee business left on 2015-07-02 for €3.8 billion in cash and 43.5% of Jacobs Douwe Egberts (KFT89); 80% of Kinh Do's snacks business in Vietnam has been acquired (KFT90); the share repurchase authorization is $13.7 billion through 2018 (KFT70)
+  FY15: no numeric organic net revenue guide (BASE takes Q2 FY15's organic growth, +4.3%); shown only: 'the company increased its Organic Net Revenue growth outlook to at least 3 percent' (Q2 FY15 release: a one-sided bound, no figure (the last numeric figure for the year, if any, stands)); no reported operating margin guide (shown only: 'the company expects Adjusted Operating Income margin to be approximately 14 percent, excluding a negative 20 to 30 basis point impact from stranded overhead costs.', Q2 FY15 release: the company's margin without the costs it lists, not the reported one); no numeric EPS guide for the year (FY14's $1.28 stands); shown only: 'the company reaffirmed its target of double-digit Adjusted EPS growth on a constant-currency basis' (Q2 FY15 release: the company's EPS without the costs it lists, not a GAAP figure)
+
+  FY2015E EPS check:  $35.7B × 7.5% pre-tax × (1−13.8%) ÷ 1.643B  =  $1.40  (FY2015E: no numeric EPS guide for the year in scope, FY14's $1.28 stands (the rollover rule))
+  FY2017E BEAR check: $35.7B × 7.5% ÷ 1.645B  =  $1.40  (scenario $0.73)
+  FY2017E BULL check: $41.0B × 7.9% ÷ 1.645B  =  $1.69  (scenario $1.60)
+  Every 1pp of pre-tax margin ≈ $0.19 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic net revenue growth          +0.0%    ≥1.0%    ≥3.0%    ≥5.0%     +4.3%  ▲ BULL  ███░
+  Volume/mix contribution            -1.0pp   ≥0.0pp   ≥2.0pp   ≥3.0pp    -2.3pp  ⚠ BEAR  █░░░
+  Net revenue growth                  -8.0%   ≥-3.0%    ≥2.0%   ≥26.0%     -9.2%  ⚠ BEAR  █░░░
+  Gross margin change               -510.0bp  ≥-230.0bp  ≥50.0bp  ≥220.0bp  +321.0bp  ★ XBULL  ████
+  Operating margin change           -930.0bp  ≥-490.0bp  ≥-40.0bp  ≥400.0bp   -36.0bp  ▲ BULL  ███░
+  Disruption: none live in scope     +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   3.70 / 4.00  (back-solved from $45 + 15% hurdle)
+  SCA adjustment:    +0.07  ·  EPP-distance adj -0.10  →  Adj composite 2.27  →  Gap -1.43  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 net revenues -3.0%; Q2 organic net revenues +4.3%, volume/mix -2.3pp, gross margin 40.02% (+321bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 35.2x FY15E vs a 21.8x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no numeric organic guide, Q2 FY15 organic growth +4.3% vs a 0.8% 9-yr median  (+0.35 × 20%  =  +0.070)
+    +  FY14 free cash flow $1.92B, dividend $0.68 a year, the share repurchase authorization is $13.7 billion through 2018 (KFT70)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic net revenue growth           +4.3%     +0.0%   -4.3%  Pricing stops covering lost volume
+  Volume/mix contribution             -2.3pp    -1.0pp  +1.3pp  Consumers trade down to private label
+  Net revenue growth                   -9.2%     -8.0%   +1.2%  The dollar and volume both turn again…
+  Gross margin change               +321.0bp  -510.0bp  -831.0bp  Commodity costs outrun pricing and sa…
+  Operating margin change            -36.0bp  -930.0bp  -894.0bp  Marketing and overhead do not come down
+  Disruption: none live in scope      +2.0/4    +1.0/4  -1.0/4  A registry theme comes to cover packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$17  (model)  /  $11 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: organic net revenue growth went from +3.8% (Q1 FY15) to +4.3% (Q2 FY15);
+  the bear case needs volume/mix (-2.3pp now) and net revenues
+  (-9.2% now) to give way as well. Brands, pricing and cost savings carry the margin; the bear needs
+  volume losses that pricing and savings cannot cover.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.28  (FY2015E: no numeric EPS guide for the year in scope, FY14's $1.28 stands (the rollover rule))
+  Min viable P/E at panic:          19x  [median of calendar-year P/E lows: 2005 17.8x, 2006 17.0x, 2007 20.7x, 2008 22.6x, 2009 11.1x, 2010 19.0x, 2011 15.3x, 2012 18.5x, 2013 20.5x, 2014 25.0x, 2015 26.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $24/share
+  Current $45 vs Updated EPP $24:  +85%  ⚠ far above floor — large drawdown room
+  Bear $11 vs Updated EPP $24:  -55%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic net revenue growth                   1.0       -3.3   BASE floor (vs +4 now)
+  Volume/mix contribution                      0.0       +2.3   BASE floor (vs -2 now)
+  Net revenue growth                          -3.0       +6.2   BASE floor (vs -9 now)
+  Gross margin change                       -230.0     -551.0   BASE floor (vs +321 now)
+  Operating margin change                   -490.0     -454.0   BASE floor (vs -36 now)
+  Disruption: none live in scope               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.28 × (1+2.2%)² = $1.34
+  At 21x P/E (conservative):  $28/share
+  + Cumul. dividends (2yr):  +$1.40/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $28  (▼17 from $45)
+  Conservative total return:  -34% over 2yr  = -17%/yr
+
+  2.2% EPS growth is what is left once the premium multiple (35.2x)
+  mean-reverts to 21x. Breakeven at 21x needs FY2017E EPS of $2.08,
+  i.e. 27.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $31.83  –  $48.58  (at 79th pct of range)
+  Annual dividend:      $0.68/share  (yield 1.5%)
+  Realized vol (1yr):   21% annualized
+  Beta vs broad market: 0.84
+  1-sigma range (1yr):  $36  –  $54  ($45 ± 21%)
+  2-sigma range (1yr):  $26  –  $64
+  ────────────────────────────────────────────────────────────
+  Bear $11 requires:  ~3.7σ price move  (unusual — requires fundamental break)
+  A branded snack food and beverage company with a 0.8 beta: the stock is +40% off its October
+  low while organic net revenue growth went from +3.8% (Q1 FY15) to +4.3% (Q2 FY15).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.73  15.3x  $     11    12.9%      1.4%   +11.5pp  EPS -24.7%/yr (worst year FY05-FY14 ex-FY10, capped at 0%); P/E to its 10th pct
+  BASE        1.39  21.8x  $     30    45.2%      4.9%   +40.3pp  EPS +4.2%/yr (Q2 organic + margin + buyback); P/E at its 10-yr median
+  BULL        1.60  26.8x  $     43    35.2%     17.1%   +18.1pp  EPS +11.9%/yr (FY05-FY14 ex-FY10 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.26  29.4x  $     66     6.6%     76.6%   -70.0pp  EPS +33.0%/yr (best 2-yr run FY05-FY14 ex-FY10, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $35  /  Market EV: $60  /  Current: $45
+  Conservative EV (2yr, ④): $28 + $1.40 divs = $29 total value
+  Downside (→ Bear $11): 75.6%   Upside (→ Bull $43): -4.4%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $45 the market needs $60 in two years —
+  above the BULL case. That is a market composite of 3.70 against a model
+  read of 2.27: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +85%    -1.43  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    15.50x     +85%    -0.97  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +85%    -1.50  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +85%    -1.33  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +85%    -1.50  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +85%    -1.13  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +60%    -1.43  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +85%    -1.17  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY15 print (late October) — the next read on organic net revenues (+4.3% now) and volume/mix (-2.3pp now)
+  (2) Margins — gross +321.0bp and operating -36.0bp in Q2 FY15: commodities, pricing and cost savings
+  (3) The FY15 outlook — EPS $1.28 (last full year); organic net revenues 4.3% (Q2 organic); no reported operating margin guide
+  (4) Free cash flow — FY14 net cash provided by operating activities $3,562M less capital expenditures $1,642M (the selected financial data)
+  (5) Capital return at 35x — the share repurchase authorization is $13.7 billion through 2018 (KFT70): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $24  |  ADD below ~$26  |  TRIM above $43
+════════════════════════════════════════════════════════════════════════
+

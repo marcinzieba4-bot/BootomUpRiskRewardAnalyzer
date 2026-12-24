@@ -1,0 +1,256 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AMZN",
+ "company": "Amazon.com, Inc.",
+ "as_of": "2024-04-26",
+ "price_date": "2024-04-26",
+ "price": 179.62,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); online retail signals with Amazon.com's rule-T thresholds; the P/E window over ten years",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We seek to be Earth’s most customer-centric company.' 'In each of our segments, we serve our primary customer sets, consisting of consumers, sellers, developers, enterprises, content creators, advertisers, and employees.' 'Our businesses are rapidly evolving and intensely competitive, and we have many competitors across geographies, including cross-border competition, and in different industries, including physical, e-commerce, and omnichannel retail, e-commerce services, web and infrastructure computing services, electronic devices, digital content, advertising, grocery, and transportation and logistics services.' 'The internet facilitates competitive entry and comparison shopping, which enhances the ability of new, smaller, or lesser known businesses to compete against us.' (FY2023 10-K); no disruption theme in taxonomy_eras.json is live against an online retailer on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'). In the FY2023 10-K, 'We serve developers and enterprises of all sizes, including start-ups, government agencies, and academic institutions, through AWS, which offers a broad set of on-demand technology services, including compute, storage, database, analytics, and machine learning, and other services.' puts the company on the side that sells the cloud service; 'We serve consumers through our online and physical stores and focus on selection, price, and convenience.' puts it on the side of online retail, which displaces physical retail (its own physical stores brought $20,030M of FY23's $574,785M net sales); 'Includes annual and monthly fees associated with Amazon Prime memberships, as well as digital video, audiobook, digital music, e-book, and other non-AWS subscription services.' names its own streaming service, the displacing side; the filing names energy only as an outside cost that moves its customers' demand ('changes in fuel, utility, and food costs, interest rates, and economic outlook may impact customer demand'), and names no reserves or refining it owns; it names electric vehicles only as a good the company buys and a maker it holds a stake in ('our commercial arrangement for the purchase of electric vehicles', in its note on its investment in Rivian), and no auto parts business and no fuel retail; it names no cryptocurrency, and the company pays the card networks' fees ('For certain payment methods, including credit and debit cards, we pay interchange and other fees, which may increase over time and raise our operating costs and lower profitability.') rather than living on them; it names no online shop, cloud service or other product of its own that artificial intelligence replaces: it names the technology as one it invests in and sells ('the practical applications of artificial intelligence and machine learning, will continue to improve users’ experience on the internet'), and among the technologies that 'continue to increase our competition' ('practical applications of artificial intelligence and machine learning'); it names no obesity drug, and no snack, beverage or medical device the company makes. So the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We seek to be Earth’s most customer-centric company.' 'In each of our segments, we serve our primary customer sets, consisting of consumers, sellers, developers, enterprises, content creators, advertisers, and employees.' 'Our businesses are rapidly evolving and intensely competitive, and we have many competitors across geographies, including cross-border competition, and in different industries, including physical, e-commerce, and omnichannel retail, e-commerce services, web and infrastructure computing services, electronic devices, digital content, advertising, grocery, and transportation and logistics services.' 'The internet facilitates competitive entry and comparison shopping, which enhances the ability of new, smaller, or lesser known businesses to compete against us.' (FY2023 10-K); no disruption theme in taxonomy_eras.json is live against an online retailer on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'). In the FY2023 10-K, 'We serve developers and enterprises of all sizes, including start-ups, government agencies, and academic institutions, through AWS, which offers a broad set of on-demand technology services, including compute, storage, database, analytics, and machine learning, and other services.' puts the company on the side that sells the cloud service; 'We serve consumers through our online and physical stores and focus on selection, price, and convenience.' puts it on the side of online retail, which displaces physical retail (its own physical stores brought $20,030M of FY23's $574,785M net sales); 'Includes annual and monthly fees associated with Amazon Prime memberships, as well as digital video, audiobook, digital music, e-book, and other non-AWS subscription services.' names its own streaming service, the displacing side; the filing names energy only as an outside cost that moves its customers' demand ('changes in fuel, utility, and food costs, interest rates, and economic outlook may impact customer demand'), and names no reserves or refining it owns; it names electric vehicles only as a good the company buys and a maker it holds a stake in ('our commercial arrangement for the purchase of electric vehicles', in its note on its investment in Rivian), and no auto parts business and no fuel retail; it names no cryptocurrency, and the company pays the card networks' fees ('For certain payment methods, including credit and debit cards, we pay interchange and other fees, which may increase over time and raise our operating costs and lower profitability.') rather than living on them; it names no online shop, cloud service or other product of its own that artificial intelligence replaces: it names the technology as one it invests in and sells ('the practical applications of artificial intelligence and machine learning, will continue to improve users’ experience on the internet'), and among the technologies that 'continue to increase our competition' ('practical applications of artificial intelligence and machine learning'); it names no obesity drug, and no snack, beverage or medical device the company makes. So the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.05x; +5% to EPP floor; model-vs-market gap +1.60; conservative 2yr +44%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.05,
+  "ratio_b_fmt": "0.05x",
+  "epp": 171.1,
+  "epp_gap_pct": 5.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.5,
+  "sca": 0.095,
+  "adj_composite": 2.595,
+  "market_composite": 1.0,
+  "adj_gap": 1.6,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 43.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.9,
+    "pe": 45.8,
+    "price": 132.82,
+    "desc": "EPS +0.0%/yr (worst year FY15-FY23 ex-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.43,
+    "pe": 78.2,
+    "price": 268.23,
+    "desc": "EPS +8.7%/yr (Q1 2024 guide YoY ex-FX + margin + buyback); P/E at its 9.3-yr ex-FY14 ex-FY22 median"
+   },
+   "BULL": {
+    "eps": 7.57,
+    "pe": 152.4,
+    "price": 1153.67,
+    "desc": "EPS +61.6%/yr (FY15-FY23 ex-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 14.27,
+    "pe": 299.4,
+    "price": 4272.44,
+    "desc": "EPS +121.8%/yr (best 2-yr run FY15-FY23 ex-FY22, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.05,
+   "epp_gap_pct": 5.0,
+   "adj_gap": 1.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": 5.0,
+   "adj_gap": 1.38,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.14,
+   "epp_gap_pct": 5.0,
+   "adj_gap": 1.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 5.0,
+   "adj_gap": 1.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.05,
+   "epp_gap_pct": 5.0,
+   "adj_gap": 1.38,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": 5.0,
+   "adj_gap": 1.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -0.1,
+   "adj_gap": 1.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.05,
+   "epp_gap_pct": 5.0,
+   "adj_gap": 1.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 43.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "AMZN (retrospective, 2024-04-26) ◉ BUY — Ratio B 0.05x (26.1% downside to Bear $132.82 / +542.3% upside to Bull $1153.67) | Adj composite 2.60 vs market 1.00: gap +1.60 [UNDERVALUED] | +5% above the EPP floor $171.10 (59x FY24E $2.90) | Conservative 2-yr case: +43.5% total (+21.8%/yr) | At 61.9x FY24E the 15% hurdle price $237.55 sits at or below the BASE case; revenue +13.9% YoY in Q4 2023, forward revenues +8-12.3% (Q1 2024 net sales guide excluding the currency effect it states (Q4 2023 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AMZ96",
+   "published": "2024-02-02",
+   "filed": "accepted 2024-02-01 18:48 ET, after the close: counts from 2024-02-02",
+   "title": "Amazon.com FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/0001018724-24-000008.txt",
+   "supports": "history vintage FY2023; the 'why'"
+  },
+  {
+   "id": "AMZ95",
+   "published": "2023-02-03",
+   "filed": "accepted 2023-02-02 18:27 ET, after the close: counts from 2023-02-03",
+   "title": "Amazon.com FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/0001018724-23-000004.txt",
+   "supports": "history vintage FY2022; the 'why'"
+  },
+  {
+   "id": "AMZ94",
+   "published": "2022-02-04",
+   "filed": "accepted 2022-02-03 18:46 ET, after the close: counts from 2022-02-04",
+   "title": "Amazon.com FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/0001018724-22-000005.txt",
+   "supports": "history vintage FY2021; the 'why'"
+  },
+  {
+   "id": "AMZ77",
+   "published": "2021-02-03",
+   "filed": "accepted 2021-02-02 19:44 ET, after the close: counts from 2021-02-03",
+   "title": "Amazon.com FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000004/0001018724-21-000004.txt",
+   "supports": "history vintage FY2020; the 'why'"
+  },
+  {
+   "id": "AMZ76",
+   "published": "2020-01-31",
+   "filed": "accepted 2020-01-30 20:46 ET, after the close: counts from 2020-01-31",
+   "title": "Amazon.com FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872420000004/0001018724-20-000004.txt",
+   "supports": "history vintage FY2019; the 'why'"
+  },
+  {
+   "id": "AMZ75",
+   "published": "2019-02-01",
+   "filed": "accepted 2019-01-31 20:22 ET, after the close: counts from 2019-02-01",
+   "title": "Amazon.com FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872419000004/0001018724-19-000004.txt",
+   "supports": "history vintage FY2018; the 'why'"
+  },
+  {
+   "id": "AMZ107",
+   "published": "2024-02-02",
+   "filed": "accepted 2024-02-01 16:06 ET, after the close: counts from 2024-02-02",
+   "title": "Amazon.com Q4 2023 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000006/0001018724-24-000006.txt",
+   "supports": "Q4 2023 print: statements of operations, balance sheet, supplemental business metrics, financial guidance"
+  },
+  {
+   "id": "AMZ106",
+   "published": "2023-10-27",
+   "filed": "accepted 2023-10-26 16:14 ET, after the close: counts from 2023-10-27",
+   "title": "Amazon.com Q3 2023 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000016/0001018724-23-000016.txt",
+   "supports": "Q3 2023 print: statements of operations, balance sheet, supplemental business metrics, financial guidance"
+  },
+  {
+   "id": "AMZ104",
+   "published": "2023-04-28",
+   "filed": "accepted 2023-04-27 16:10 ET, after the close: counts from 2023-04-28",
+   "title": "Amazon.com Q1 2023 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000006/0001018724-23-000006.txt",
+   "supports": "Q1 2023 print: statements of operations, balance sheet, supplemental business metrics, financial guidance"
+  },
+  {
+   "id": "AMZ119",
+   "published": "2022-05-31",
+   "filed": "accepted 2022-05-27 16:04 ET, after the close: counts from 2022-05-31",
+   "title": "Amazon.com 8-K on the 20-for-1 stock split",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465922065872/0001104659-22-065872.txt",
+   "supports": "the split's effective date and ratio"
+  },
+  {
+   "id": "AMZ103",
+   "published": "2023-02-03",
+   "filed": "accepted 2023-02-02 16:08 ET, after the close: counts from 2023-02-03",
+   "title": "Amazon.com Q4 2022 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000002/0001018724-23-000002.txt",
+   "supports": "Q4 2022 print: statements of operations, balance sheet, supplemental business metrics, financial guidance"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-04-26",
+   "title": "Yahoo Finance daily prices, AMZN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AMZN/history",
+   "supports": "close $179.62 as traded on AS_OF, 52-week range, realized vol, beta, the 9.3-yr ex-FY14 ex-FY22 P/E distribution from 2015-01-02"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2094 after 2024 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

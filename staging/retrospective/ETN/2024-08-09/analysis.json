@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ETN",
+ "company": "Eaton Corporation plc",
+ "as_of": "2024-08-09",
+ "price_date": "2024-08-09",
+ "price": 291.64,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: the FY2023 10-K does not call its business cyclical. The business: Eaton 'is an intelligent power management company dedicated to protecting the environment and improving the quality of life for people everywhere'; 'Principal methods of competition in these segments are performance of products and systems, technology, customer service and support, and price' (the Electrical segments); the risk: 'Future downturns in any of the markets could adversely affect revenues, operating results, and profitability'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is not applied: the FY2023 10-K does not mention the cloud, and data centers are one of the places that use its power equipment: 'These products are used wherever there is a demand for electrical power in commercial buildings, data centers, residences, apartment and office buildings, hospitals, factories, utilities, and industrial and energy facilities'; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', is not applied: the FY2023 10-K mentions no online trade and no retail trade, and the Electrical segments sell to other businesses: 'In 2023, 25% of these segments' sales were made to seven large customers of electrical products and electrical systems and services'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', is not applied: the FY2023 10-K reports no television network and no pay-television service; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is not applied: the FY2023 10-K reports no oil, gas or coal reserves and no refining; oil and gas is named only as a market of the hydraulics business it sold: 'Historically, the principal markets for the Hydraulics business included renewable energy, marine, agriculture, oil and gas'; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', is not applied: no risk factor of the FY2023 10-K names a shift from combustion engines to electric vehicles; the Vehicle segment, 13% of FY2023 net sales, sells 'drivetrain, powertrain systems and critical components', and eMobility sells parts for electric vehicles too: 'The eMobility segment designs, manufactures, markets, and supplies mechanical, electrical, and electronic components and systems that improve the power management and performance of both on-road and off-road vehicles'. It does not mention combustion engines; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', is not applied: the FY2023 10-K reports no payments network, bank or exchange and does not mention digital currencies; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', is not applied: the FY2023 10-K does not mention artificial intelligence; the company sells electrical and mechanical equipment, not software, services or content, and data centers are among the places that use it; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', is not applied: the FY2023 10-K mentions no obesity drug, and the company sells no food, drink or medical device)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "DURABLE: the FY2023 10-K does not call its business cyclical. The business: Eaton 'is an intelligent power management company dedicated to protecting the environment and improving the quality of life for people everywhere'; 'Principal methods of competition in these segments are performance of products and systems, technology, customer service and support, and price' (the Electrical segments); the risk: 'Future downturns in any of the markets could adversely affect revenues, operating results, and profitability'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is not applied: the FY2023 10-K does not mention the cloud, and data centers are one of the places that use its power equipment: 'These products are used wherever there is a demand for electrical power in commercial buildings, data centers, residences, apartment and office buildings, hospitals, factories, utilities, and industrial and energy facilities'; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', is not applied: the FY2023 10-K mentions no online trade and no retail trade, and the Electrical segments sell to other businesses: 'In 2023, 25% of these segments' sales were made to seven large customers of electrical products and electrical systems and services'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', is not applied: the FY2023 10-K reports no television network and no pay-television service; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is not applied: the FY2023 10-K reports no oil, gas or coal reserves and no refining; oil and gas is named only as a market of the hydraulics business it sold: 'Historically, the principal markets for the Hydraulics business included renewable energy, marine, agriculture, oil and gas'; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', is not applied: no risk factor of the FY2023 10-K names a shift from combustion engines to electric vehicles; the Vehicle segment, 13% of FY2023 net sales, sells 'drivetrain, powertrain systems and critical components', and eMobility sells parts for electric vehicles too: 'The eMobility segment designs, manufactures, markets, and supplies mechanical, electrical, and electronic components and systems that improve the power management and performance of both on-road and off-road vehicles'. It does not mention combustion engines; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', is not applied: the FY2023 10-K reports no payments network, bank or exchange and does not mention digital currencies; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', is not applied: the FY2023 10-K does not mention artificial intelligence; the company sells electrical and mechanical equipment, not software, services or content, and data centers are among the places that use it; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', is not applied: the FY2023 10-K mentions no obesity drug, and the company sells no food, drink or medical device). durable franchise (obsolescence risk 2/5); price rich; Ratio B 5.13x; +106% to EPP floor; model-vs-market gap -0.67; conservative 2yr -25%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 5.13,
+  "ratio_b_fmt": "5.13x",
+  "epp": 141.45,
+  "epp_gap_pct": 106.2,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.7,
+  "sca": 0.1,
+  "adj_composite": 2.6,
+  "market_composite": 3.27,
+  "adj_gap": -0.67,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -24.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.17,
+    "pe": 14.2,
+    "price": 59,
+    "desc": "EPS -33.5%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 12.91,
+    "pe": 17.4,
+    "price": 225,
+    "desc": "EPS +17.0%/yr (Q3 organic outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 12.91,
+    "pe": 26.1,
+    "price": 337,
+    "desc": "EPS +17.0%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 16.59,
+    "pe": 30.1,
+    "price": 499,
+    "desc": "EPS +32.6%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 5.13,
+   "epp_gap_pct": 106.2,
+   "adj_gap": -0.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.34,
+   "epp_gap_pct": 106.2,
+   "adj_gap": -0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 106.2,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 4.17,
+   "epp_gap_pct": 106.2,
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 6.64,
+   "epp_gap_pct": 106.2,
+   "adj_gap": -0.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 5.13,
+   "epp_gap_pct": 106.2,
+   "adj_gap": -0.37,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 5.13,
+   "epp_gap_pct": 71.8,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 5.13,
+   "epp_gap_pct": 106.2,
+   "adj_gap": -0.46,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -24.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ETN (retrospective, 2024-08-09) ✕ AVOID — Ratio B 5.13x (79.8% downside to Bear $59 / +15.6% upside to Bull $337) | Adj composite 2.60 vs market 3.27: gap -0.67 [OVERVALUED] | +106% above the EPP floor $141 (15x FY24E $9.43) | Conservative 2-yr case: -24.7% total (-12.3%/yr) | At 30.9x FY24E the 15% hurdle price $386 sits above the BULL case; organic sales +9.0% and EPS +33.3% in Q2 FY24, forward sales +8-9% (Q3 FY24 organic growth outlook); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "ET79",
+   "published": "2019-02-27",
+   "filed": "accepted 2019-02-27 15:05 ET, before the close",
+   "title": "Eaton Corporation plc, FY2018 Form 10-K (accession 0001551182-19-000045)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118219000045/etn12312018form10-k.htm",
+   "supports": "the FY2018 history vintage: 2014-2018; the business and risk sentences; the $0.71 dividend"
+  },
+  {
+   "id": "ET86",
+   "published": "2020-02-26",
+   "filed": "accepted 2020-02-26 13:07 ET, before the close",
+   "title": "Eaton Corporation plc, FY2019 Form 10-K (accession 0001551182-20-000050)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118220000050/etn12312019form10-k.htm",
+   "supports": "the FY2019 history vintage: 2015-2019; the business and risk sentences; the $0.73 dividend"
+  },
+  {
+   "id": "ET93",
+   "published": "2021-02-25",
+   "filed": "accepted 2021-02-24 16:00 ET, after the close: counted from the next trading day",
+   "title": "Eaton Corporation plc, FY2020 Form 10-K (accession 0001551182-21-000022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118221000022/etn-20201231.htm",
+   "supports": "the FY2020 history vintage: 2016-2020; the business and risk sentences; the $0.76 dividend"
+  },
+  {
+   "id": "ET98",
+   "published": "2022-02-24",
+   "filed": "accepted 2022-02-23 16:31 ET, after the close: counted from the next trading day",
+   "title": "Eaton Corporation plc, FY2021 Form 10-K (accession 0001551182-22-000004)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118222000004/etn-20211231.htm",
+   "supports": "the FY2021 history vintage: 2019-2021; the business and risk sentences; the $0.81 dividend"
+  },
+  {
+   "id": "ET103",
+   "published": "2023-02-24",
+   "filed": "accepted 2023-02-23 16:22 ET, after the close: counted from the next trading day",
+   "title": "Eaton Corporation plc, FY2022 Form 10-K (accession 0001551182-23-000004)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118223000004/etn-20221231.htm",
+   "supports": "the FY2022 history vintage: 2020-2022; the business and risk sentences; the $0.86 dividend"
+  },
+  {
+   "id": "ET108",
+   "published": "2024-02-29",
+   "filed": "accepted 2024-02-29 14:35 ET, before the close",
+   "title": "Eaton Corporation plc, FY2023 Form 10-K (accession 0001551182-24-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118224000006/etn-20231231.htm",
+   "supports": "the FY2023 history vintage: 2021-2023; the business and risk sentences; the $0.94 dividend"
+  },
+  {
+   "id": "ET73",
+   "published": "2018-02-01",
+   "filed": "accepted 2018-02-01 07:00 ET, before the open",
+   "title": "Eaton Corporation plc, Q4 and full-year 2017 results (8-K) (accession 0001157523-18-000183)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752318000183/a51751988.htm",
+   "supports": "the Q4 FY2017 print, the FY2017 figures with and without the gain and the tax-law income, 2016 on the new inventory basis, and the FY2018 guide"
+  },
+  {
+   "id": "ET78",
+   "published": "2019-01-31",
+   "filed": "accepted 2019-01-31 07:00 ET, before the open",
+   "title": "Eaton Corporation plc, Q4 and full-year 2018 results (8-K) (accession 0001157523-19-000192)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752319000192/a51933211.htm",
+   "supports": "the Q4 FY2018 print, the FY2018 figures with and without the arbitration decision, and the FY2019 guide"
+  },
+  {
+   "id": "ET107",
+   "published": "2024-02-01",
+   "filed": "accepted 2024-02-01 07:01 ET, before the open",
+   "title": "Eaton Corporation plc, Q4 and full-year 2023 results (8-K) (accession 0001157523-24-000149)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752324000149/a53890459.htm",
+   "supports": "the Q4 FY2023 print, the FY2023 figures and the FY2024 guide"
+  },
+  {
+   "id": "ET109",
+   "published": "2024-04-30",
+   "filed": "accepted 2024-04-30 07:00 ET, before the open",
+   "title": "Eaton Corporation plc, Q1 2024 results (8-K) (accession 0001551182-24-000010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118224000010/etn-20240430.htm",
+   "supports": "the Q1 FY2024 print and the FY2024 guide, with a segment margin range"
+  },
+  {
+   "id": "ET110",
+   "published": "2024-08-01",
+   "filed": "accepted 2024-08-01 07:01 ET, before the open",
+   "title": "Eaton Corporation plc, Q2 2024 results (8-K) (accession 0001551182-24-000033)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118224000033/etn-20240801.htm",
+   "supports": "the Q2 FY2024 print and the FY2024 guide"
+  },
+  {
+   "id": "ET44",
+   "published": "2012-11-30",
+   "filed": "accepted 2012-11-30 15:28 ET, before the close",
+   "title": "Eaton Corporation plc, registration of plan shares (S-8) (accession 0001193125-12-487405)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000119312512487405/d432654ds8.htm",
+   "supports": "the Cooper purchase completed; Eaton Corporation plc in place of Eaton Corporation"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-08-09",
+   "title": "Yahoo Finance daily prices, Eaton Corporation plc ordinary shares (NYSE: ETN) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ETN/history",
+   "supports": "close $291.64 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "ABNB",
+ "as_of": "2023-09-22",
+ "computed": "2026-12-23",
+ "data_source": "Yahoo Finance daily closes + dividends (ABNB, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2024-03-22",
+   "price": 167.86,
+   "dividends": 0,
+   "total_return_pct": 27.0,
+   "benchmark_total_return_pct": 21.9,
+   "excess_pct": 5.1,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2024-09-20",
+   "price": 131.18,
+   "dividends": 0,
+   "total_return_pct": -0.8,
+   "benchmark_total_return_pct": 33.6,
+   "excess_pct": -34.4,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2025-09-22",
+   "price": 125.44,
+   "dividends": 0,
+   "total_return_pct": -5.1,
+   "benchmark_total_return_pct": 58.2,
+   "excess_pct": -63.4,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2026-09-22",
+   "price": 161.81,
+   "dividends": 0,
+   "total_return_pct": 22.4,
+   "benchmark_total_return_pct": 84.8,
+   "excess_pct": -62.4,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2024-03-21",
+   "price": 168.18
+  },
+  "low": {
+   "date": "2025-04-08",
+   "price": 105.69
+  },
+  "max_drawdown_pct": -37.2,
+  "return_to_avg_price_m12_m24_pct": -0.7
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "FAIR: should land within +/-15pp of the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 2,
+   "why": "Airbnb: two-sided travel marketplace; growth slowing, priced richly",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

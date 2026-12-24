@@ -1,0 +1,65 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "TDG",
+ "as_of": "2024-01-26",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (TDG, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2024-07-26",
+   "price": 1234.86,
+   "dividends": 0,
+   "total_return_pct": 14.1,
+   "benchmark_total_return_pct": 12.4,
+   "excess_pct": 1.7,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2025-01-24",
+   "price": 1341.82,
+   "dividends": 75.0,
+   "total_return_pct": 30.9,
+   "benchmark_total_return_pct": 26.2,
+   "excess_pct": 4.7,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2026-01-26",
+   "price": 1435.96,
+   "dividends": 165.0,
+   "total_return_pct": 47.9,
+   "benchmark_total_return_pct": 45.1,
+   "excess_pct": 2.8,
+   "hurdle_pct": 32.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2025-07-30",
+   "price": 1620.83
+  },
+  "low": {
+   "date": "2024-01-29",
+   "price": 1081.73
+  },
+  "max_drawdown_pct": -23.6,
+  "return_to_avg_price_m12_m24_pct": 27.1
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "FAIR: should land within +/-15pp of the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "TransDigm: proprietary aerospace parts, pricing power, levered compounder",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

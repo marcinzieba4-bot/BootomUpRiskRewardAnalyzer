@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  TT  ·  Trane Technologies plc  ·  $389.19  ·  RETROSPECTIVE as of 2025-01-17
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.57  [OVERVALUED]
+  Point-in-time: 21 sources, latest published 2025-01-17; latest print Q3 2024 (2024-10-30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Americas                  $    15.4  $  15.4  $  16.5      +0.0      +1.1
+    +9.4% revenues in FY23
+  Europe, Middle East & Af  $     2.7  $   2.7  $   2.9      +0.0      +0.2
+    +18.0% revenues in FY23
+  Asia Pacific              $     1.6  $   1.6  $   1.7      +0.0      +0.1
+    +9.7% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    19.7  $  19.7  $  21.1      +0.0      +1.4
+  FY2024E = FY23 $17.68B × (1 + 11.0%: FY24 revenue guide (Q3 2024 release)); split pro rata to FY23 net revenues by region, $M (IR127)
+  Q3 2024 (2024-10-30): net revenues $5.44B +11.4%; Climate Control, Industrial and Security not reported;
+  operating margin 18.9% (+90bp); EPS from continuing operations $3.37 vs $2.79
+  Activity: Americas $4,475M vs $3,888M, Europe, Middle East & Africa $668M vs $619M, Asia Pacific $298M vs $376M; items: a net reversal of restructuring costs of $1.9M, a legacy legal liability charge of $1.8M, purchase costs of $1.3M and a discrete tax benefit of $12.9M left out ($0.06 a share, net); in the year-ago quarter inventory step-up and backlog amortization of purchases of $8.4M, restructuring costs of $2.3M, transformation costs of $1.1M and purchase costs of $3.2M; EPS from continuing operations as reported $3.43
+  FY24 guide: EPS $11.10 (Q3 2024 release: continuing operations, the same figure as reported and adjusted); no growth stated for the whole company for Q4 2024; net revenues +11% for the year (Q3 2024 release, organic, the same figure as reported); no margin guide in numbers
+
+  FY2024E EPS check:  $19.7B × 14.8% pre-tax × (1−19.6%) ÷ 0.228B  =  $10.28  (FY2024E EPS, guide ($11.10, Q3 2024 release))
+  FY2026E BEAR check: $19.7B × 14.8% ÷ 0.219B  =  $10.69  (scenario $8.81)
+  FY2026E BULL check: $21.1B × 15.2% ÷ 0.219B  =  $11.76  (scenario $14.16)
+  Every 1pp of pre-tax margin ≈ $0.69 EPS ≈ $15/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Climate Control revenue growth      -4.0%    ≥1.0%    ≥6.0%   ≥67.0%       n/r  ◦ BASE  ██░░
+  Industrial Tech revenue growth     -21.0%   ≥-7.0%    ≥7.0%   ≥14.0%       n/r  ◦ BASE  ██░░
+  Security Tech revenue growth       -10.0%    ≥0.0%    ≥9.0%   ≥18.0%       n/r  ◦ BASE  ██░░
+  Net revenue growth                  -4.0%    ≥2.0%    ≥9.0%   ≥28.0%    +11.4%  ▲ BULL  ███░
+  Operating margin change           -1330.0bp  ≥-600.0bp  ≥130.0bp  ≥240.0bp   +90.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   3.72 / 4.00  (back-solved from $389 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.15  →  Gap -1.57  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 net revenues +10.5%, operating margin 16.34%; Q3 operating margin 18.9% (+90bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 35.1x FY24E vs a 21.8x 10-yr median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY24 revenue guide, organic, the same figure as reported +11% vs a 5.9% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Total debt about $5.3B at September 30, 2024, dividend $3.36 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Climate Control revenue growth         n/r     -4.0%     n/r  Supermarkets and trailer fleets stop …
+  Industrial Tech revenue growth         n/r    -21.0%     n/r  Factories cut compressor and tool orders
+  Security Tech revenue growth           n/r    -10.0%     n/r  Non-residential construction turns down
+  Net revenue growth                  +11.4%     -4.0%  -15.4%  Every segment shrinks at once
+  Operating margin change            +90.0bp  -1330.0bp  -1420.0bp  Volume falls faster than costs
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers this company
+
+  Bear composite:  1.00  →  Bear scenario price: ~$186  (model)  /  $130 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: Net revenue growth went from +12.8% (Q2 2024) to +11.4% (Q3 2024);
+  the bear case needs net revenues (+11.4% now) and the operating margin
+  (+90.0bp now) to give way as well. Recurring revenue
+  (parts, service, rentals) is the cushion the company points to.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $11.10  (FY2024E EPS, guide ($11.10, Q3 2024 release))
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2015 13.6x, 2016 10.4x, 2017 18.0x, 2018 19.4x, 2019 18.5x, 2020 16.0x, 2021 22.8x, 2022 16.4x, 2023 18.1x, 2024 21.3x, 2025 33.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $200/share
+  Current $389 vs Updated EPP $200:  +95%  ⚠ far above floor — large drawdown room
+  Bear $130 vs Updated EPP $200:  -35%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Climate Control revenue growth               1.0        n/r   BASE floor (not reported now)
+  Industrial Tech revenue growth              -7.0        n/r   BASE floor (not reported now)
+  Security Tech revenue growth                 0.0        n/r   BASE floor (not reported now)
+  Net revenue growth                           2.0       -9.4   BASE floor (vs +11 now)
+  Operating margin change                   -600.0     -690.0   BASE floor (vs +90 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $11.10 × (1+10.9%)² = $13.66
+  At 21x P/E (conservative):  $287/share
+  + Cumul. dividends (2yr):  +$6.92/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $287  (▼102 from $389)
+  Conservative total return:  -25% over 2yr  = -12%/yr
+
+  10.9% EPS growth is what is left once the premium multiple (35.1x)
+  mean-reverts to 21x. Breakeven at 21x needs FY2026E EPS of $18.20,
+  i.e. 28.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $244.11  –  $422.00  (at 82th pct of range)
+  Annual dividend:      $3.36/share  (yield 0.9%)
+  Realized vol (1yr):   23% annualized
+  Beta vs broad market: 1.03
+  1-sigma range (1yr):  $299  –  $480  ($389 ± 23%)
+  2-sigma range (1yr):  $208  –  $571
+  ────────────────────────────────────────────────────────────
+  Bear $130 requires:  ~2.9σ price move  (unusual — requires fundamental break)
+  A heating, cooling and transport refrigeration company with a 1.0 beta: the stock is +57% off its January
+  low while Net revenue growth went from +12.8% (Q2 2024) to +11.4% (Q3 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        8.81  14.7x  $    130    15.5%      1.3%   +14.2pp  EPS -10.9%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE       14.16  21.8x  $    309    54.1%      4.7%   +49.5pp  EPS +12.9%/yr (FY24 guide + margin + buyback); P/E at its 10-yr median
+  BULL       14.16  26.1x  $    370    25.6%     16.2%    +9.3pp  EPS +12.9%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      18.32  30.8x  $    564     4.8%     77.8%   -73.0pp  EPS +28.5%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $309  /  Market EV: $515  /  Current: $389
+  Conservative EV (2yr, ④): $287 + $6.92 divs = $294 total value
+  Downside (→ Bear $130): 66.6%   Upside (→ Bull $370): -4.9%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $389 the market needs $515 in two years —
+  above the BULL case. That is a market composite of 3.72 against a model
+  read of 2.15: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +95%    -1.57  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     4.73x     +95%    -1.05  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +95%    -1.60  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +95%    -1.46  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +95%    -1.65  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +95%    -1.27  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +67%    -1.57  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +95%    -1.29  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2024 results (the next quarterly release) — the next read on net revenues (+11.4% now) and the operating margin (+90.0bp now)
+  (2) Operating margin — +90bp in Q3 2024: volume and mix against price and productivity
+  (3) The FY24 EPS guide — $11.10 (Q3 2024 release)
+  (4) End markets — the Q3 2024 release: 'Continued strong bookings of $5.2 billion, up 5 percent'
+  (5) Capital return at 35x — a dividend of $3.36 a year; 'Year-to-date through October, the Company deployed or committed approximately $2.0 billion of capital including approximately $800 million for dividends, approximately $230 million for M&A and approximately $1 billion for share repurchases': management's own read of the multiple
+  ✕ AVOID  |  EPP floor $200  |  ADD below ~$263  |  TRIM above $370
+════════════════════════════════════════════════════════════════════════
+

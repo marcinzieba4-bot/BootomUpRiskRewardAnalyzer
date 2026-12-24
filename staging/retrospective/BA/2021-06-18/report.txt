@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  BA  ·  The Boeing Company  ·  $237.35  ·  RETROSPECTIVE as of 2021-06-18
+  Signal: ◉ BUY   Ratio B: 0.02x   Adj gap: +0.74  [UNDERVALUED]
+  Point-in-time: 15 sources, latest published 2021-06-18; latest print Q1 2021 (Apr 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Business segment             FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial Airplanes      $    14.5  $  14.5  $  14.0      +0.0      -0.5
+    -49.9% revenues in FY20
+  Defense, Space & Securit  $    23.6  $  23.6  $  22.7      +0.0      -0.9
+    +0.6% revenues in FY20
+  Global Services           $    14.0  $  14.0  $  13.5      +0.0      -0.5
+    -15.8% revenues in FY20
+  Boeing Capital            $     0.2  $   0.2  $   0.2      +0.0      +0.0
+    +7.0% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    52.3  $  52.3  $  50.4      +0.0      -1.9
+  FY2021E = FY20 $58.16B × (1 − 10.0%: no FY21 revenue guide in numbers, Q1 2021 growth, applied to the year); split pro rata to FY20 revenues by segment (FY2020 10-K; unallocated items and eliminations left out)
+  Q1 2021 (Apr 28): revenues $15.22B -10.0%; contractual backlog -17.5%; commercial deliveries +54.0%;
+  operating margin -0.55% (+745.7bp); diluted EPS $(0.92) vs $(1.11) (+17.1%), diluted EPS (GAAP)
+  Contractual backlog $341.7B at the quarter's end against $414.2B at March 31, 2020 (Q1 2020 release) (-17.5%); 77 commercial airplanes delivered against 50 a year earlier (+54.0%); earnings from operations $(83M) against $(1,353M); the release on the quarter: 'primarily driven by lower 787 deliveries and commercial services volume, partially offset by higher 737 deliveries and higher KC-46A Tanker revenue'
+  FY21: no guide in numbers yet
+
+  FY2021E EPS check:  $52.3B × -24.9% pre-tax × (1−17.5%) ÷ 0.585B  =  $-18.34  (FY2021E: no EPS guide in numbers, FY18's $17.85 stands; FY19 is excluded from the EPS history; FY20 is excluded from the EPS history; the check's margin and tax rate are FY20's as reported, charges included)
+  FY2023E BEAR check: $52.3B × -24.9% ÷ 0.549B  =  $-19.56  (scenario $17.85)
+  FY2023E BULL check: $50.4B × -24.5% ÷ 0.549B  =  $-18.55  (scenario $25.96)
+  Every 1pp of pre-tax margin ≈ $0.74 EPS ≈ $13/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Contractual backlog growth         -24.0%  ≥-12.0%    ≥0.0%   ≥53.0%    -17.5%  ⚠ BEAR  █░░░
+  Revenue growth                     -27.0%  ≥-11.0%    ≥4.0%   ≥29.0%    -10.0%  ◦ BASE  ██░░
+  Commercial deliveries growth       -60.0%  ≥-28.0%    ≥5.0%   ≥49.0%    +54.0%  ★ XBULL  ████
+  Diluted EPS growth                 -78.0%  ≥-33.0%   ≥12.0%  ≥117.0%    +17.1%  ▲ BULL  ███░
+  Operating margin change           -1570.0bp  ≥-760.0bp  ≥60.0bp  ≥330.0bp  +745.7bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.55 / 4.00
+  Market composite:   1.96 / 4.00  (back-solved from $237 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 2.70  →  Gap +0.74  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenues -24.0%, contractual backlog -22.3%, commercial deliveries -58.7%; Q1 operating margin -0.55% (+745.7bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 13.3x FY21E vs a 17.0x 10-yr ex-FY19 ex-FY20 median (13th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no FY21 revenue guide in numbers, Q1 2021 growth -10% vs a 4.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY20 year-end cash, cash equivalents and short-term and other investments $25.590B, FY20 operating cash flow -$18.410B, dividend $0.00 a year, no common shares repurchased in 2020 (FY2020 10-K)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Contractual backlog growth          -17.5%    -24.0%   -6.5%  Orders stop replacing deliveries
+  Revenue growth                      -10.0%    -27.0%  -17.0%  Deliveries and program volume fall
+  Commercial deliveries growth        +54.0%    -60.0%  -114.0%  Airlines defer or lines stop
+  Diluted EPS growth                  +17.1%    -78.0%  -95.1%  Program charges and R&D take profit
+  Operating margin change           +745.7bp  -1570.0bp  -2315.7bp  Program margins slip
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers aircraft or defense
+
+  Bear composite:  1.00  →  Bear scenario price: ~$260  (model)  /  $232 (defined)
+  Bear probability (proxy model):  8.4%
+
+  KEY TRIGGER: contractual backlog growth went from -22.3% (Q4 2020) to -17.5% (Q1 2021);
+  the bear case needs orders to stop replacing deliveries (+54.0% now) while
+  program margins slip. The 10-K says airline customers
+  may seek to postpone or cancel orders, and ties demand to traffic growth.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $17.85  (FY2021E: no EPS guide in numbers, FY18's $17.85 stands; FY19 is excluded from the EPS history; FY20 is excluded from the EPS history; the check's margin and tax rate are FY20's as reported, charges included)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2011 11.9x, 2012 13.2x, 2013 12.4x, 2014 16.0x, 2015 16.9x, 2016 13.8x, 2017 11.3x, 2018 16.5x, 2021 10.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $232/share
+  Current $237 vs Updated EPP $232:  +2%  moderate distance to floor
+  Bear $232 vs Updated EPP $232:  -0%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Contractual backlog growth                 -12.0       +5.5   BASE floor (vs -18 now)
+  Revenue growth                             -11.0       -1.0   BASE floor (vs -10 now)
+  Commercial deliveries growth               -28.0      -82.0   BASE floor (vs +54 now)
+  Diluted EPS growth                         -33.0      -50.1   BASE floor (vs +17 now)
+  Operating margin change                   -760.0    -1505.7   BASE floor (vs +746 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $17.85 × (1+0.0%)² = $17.85
+  At 17x P/E (conservative):  $303/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $303  (▲66 from $237)
+  Conservative total return:  +28% over 2yr  = +14%/yr
+
+  At 13.3x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2023E EPS of $13.96,
+  i.e. -11.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $141.58  –  $278.57  (at 70th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   46% annualized
+  Beta vs broad market: 1.52
+  1-sigma range (1yr):  $129  –  $346  ($237 ± 46%)
+  2-sigma range (1yr):  $20  –  $455
+  ────────────────────────────────────────────────────────────
+  Bear $232 requires:  ~0.0σ price move  (within normal vol range)
+  An aerospace and defense maker with a 1.5 beta: the stock is +64% off its October
+  low while contractual backlog growth went from -22.3% (Q4 2020) to -17.5% (Q1 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       17.85  13.0x  $    232     8.4%     19.6%   -11.2pp  Flat EPS (worst year FY11-FY18, capped at 0%); P/E to its 10th pct
+  BASE       15.49  17.0x  $    263    29.3%     60.0%   -30.7pp  EPS +-6.8%/yr (Q1 revenues + margin + buyback); P/E at its 10-yr ex-FY19 ex-FY20 median
+  BULL       25.96  18.9x  $    491    52.4%     17.2%   +35.3pp  EPS +20.6%/yr (FY11-FY18 CAGR); P/E holds its 75th pct
+  XBULL      40.69  19.9x  $    810     9.9%      3.2%    +6.7pp  EPS +51.0%/yr (best 2-yr run FY11-FY18); P/E at its 90th pct
+
+  Proxy EV (2yr): $434  /  Market EV: $314  /  Current: $237
+  Conservative EV (2yr, ④): $303 + $0.00 divs = $303 total value
+  Downside (→ Bear $232): 2.3%   Upside (→ Bull $491): 106.9%   Ratio B 0.02x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $237 the market needs $314 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.96 against a model
+  read of 2.70: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.02x      +2%    +0.74  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.07x      +2%    +1.14  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.06x      +2%    +0.51  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.01x      +2%    +0.89  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.05x      +2%    +0.65  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.02x      +2%    +1.04  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.02x     -17%    +0.94  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.02x      +2%    +1.11  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2021 print (late July) — the next read on contractual backlog (-17.5% now) and the outlook
+  (2) Operating margin — +745.7bp in Q1 2021: program execution and development spending, what must hold if volume does not
+  (3) A FY21 EPS guide in numbers — none yet
+  (4) A FY21 revenue guide in numbers — none yet
+  (5) Capital return at 13x — no dividend and no repurchase program since March 2020; the release on its funds: 'The company refinanced $9.8 billion of debt in the quarter': management's own read of the multiple
+  ◉ BUY  |  EPP floor $232  |  ADD below ~$224  |  TRIM above $491
+════════════════════════════════════════════════════════════════════════
+

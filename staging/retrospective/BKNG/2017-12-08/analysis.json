@@ -1,0 +1,280 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BKNG",
+ "company": "The Priceline Group Inc.",
+ "as_of": "2017-12-08",
+ "price_date": "2017-12-08",
+ "price": 1719.84,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); online travel signals with priceline.com's own rule-T thresholds; the P/E window after FY2005",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'The Company is the leader in the worldwide online accommodation reservation market based on room nights booked.' 'The markets for the services we offer are intensely competitive, a trend we expect to continue, and current and new competitors can launch new services at a relatively low cost.' 'As a result, sales of travel services tend to decline during general economic downturns and recessions when consumers engage in less discretionary spending, are concerned about unemployment or inflation, have reduced access to credit or experience other concerns or effects that reduce their ability or willingness to travel.' 'For example, the worldwide recession that began in 2007 led to a weakening in the fundamental demand for our travel reservation services and an increase in the number of consumers who canceled existing travel reservations with us.' (FY2016 10-K); the disruption themes live in taxonomy_eras.json on this date are out of scope for a seller of online travel reservations: OFFSHORE is scoped to IT services, CLOUD (live from 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': its FY2016 10-K does not name cloud computing; ECOMMERCE (live from 2015-01-01) to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': the company is itself an e-commerce seller of reservations: its FY2016 10-K says its brands 'have established widely used and recognized e-commerce brands through marketing and promotional campaigns'; STREAMING (live from 2015-08-04) to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': its FY2016 10-K does not name streaming; ENERGY_TRANSITION (live from 2015-12-12) to 'decarbonisation strands oil, gas and coal reserves and refining': its FY2016 10-K does not name carbon or decarbonisation; so the watch list is empty; the travel-demand and competition words are a cycle and a competitive field, not a theme",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'The Company is the leader in the worldwide online accommodation reservation market based on room nights booked.' 'The markets for the services we offer are intensely competitive, a trend we expect to continue, and current and new competitors can launch new services at a relatively low cost.' 'As a result, sales of travel services tend to decline during general economic downturns and recessions when consumers engage in less discretionary spending, are concerned about unemployment or inflation, have reduced access to credit or experience other concerns or effects that reduce their ability or willingness to travel.' 'For example, the worldwide recession that began in 2007 led to a weakening in the fundamental demand for our travel reservation services and an increase in the number of consumers who canceled existing travel reservations with us.' (FY2016 10-K); the disruption themes live in taxonomy_eras.json on this date are out of scope for a seller of online travel reservations: OFFSHORE is scoped to IT services, CLOUD (live from 2012-10-30) to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': its FY2016 10-K does not name cloud computing; ECOMMERCE (live from 2015-01-01) to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': the company is itself an e-commerce seller of reservations: its FY2016 10-K says its brands 'have established widely used and recognized e-commerce brands through marketing and promotional campaigns'; STREAMING (live from 2015-08-04) to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': its FY2016 10-K does not name streaming; ENERGY_TRANSITION (live from 2015-12-12) to 'decarbonisation strands oil, gas and coal reserves and refining': its FY2016 10-K does not name carbon or decarbonisation; so the watch list is empty; the travel-demand and competition words are a cycle and a competitive field, not a theme. durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.90x; +112% to EPP floor; model-vs-market gap -0.76; conservative 2yr -15%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 1.9,
+  "ratio_b_fmt": "1.90x",
+  "epp": 810.35,
+  "epp_gap_pct": 112.2,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.1,
+  "sca": -0.084,
+  "adj_composite": 1.816,
+  "market_composite": 2.58,
+  "adj_gap": -0.76,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -15.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 31.73,
+    "pe": 17.2,
+    "price": 545.76,
+    "desc": "EPS -13.8%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 60.44,
+    "pe": 25.2,
+    "price": 1523.09,
+    "desc": "EPS +19.0%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 76.65,
+    "pe": 30.5,
+    "price": 2337.83,
+    "desc": "EPS +34.1%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 138.16,
+    "pe": 38.1,
+    "price": 5263.9,
+    "desc": "EPS +80.0%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.9,
+   "epp_gap_pct": 112.2,
+   "adj_gap": -0.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.85,
+   "epp_gap_pct": 112.2,
+   "adj_gap": -0.4,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -15.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 6.37,
+   "epp_gap_pct": 112.2,
+   "adj_gap": -1.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.68,
+   "epp_gap_pct": 112.2,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -15.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.17,
+   "epp_gap_pct": 112.2,
+   "adj_gap": -0.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.9,
+   "epp_gap_pct": 112.2,
+   "adj_gap": -0.46,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.9,
+   "epp_gap_pct": 83.3,
+   "adj_gap": -0.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.9,
+   "epp_gap_pct": 112.2,
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PCLN (retrospective, 2017-12-08) ✕ AVOID — Ratio B 1.90x (68.3% downside to Bear $545.76 / +35.9% upside to Bull $2337.83) | Adj composite 1.82 vs market 2.58: gap -0.76 [OVERVALUED] | +112% above the EPP floor $810.35 (19x FY17E $42.65) | Conservative 2-yr case: -15.1% total (-7.5%/yr) | At 40.3x FY17E the 15% hurdle price $2,274.49 sits between the BASE and BULL cases; revenue +20.1% YoY in Q3 2017, forward revenues +20.1% (Q3 2017 revenue growth (no Q4 2017 revenue guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PC61",
+   "published": "2017-02-28",
+   "filed": "accepted 2017-02-27 17:18 ET, after the close: counts from 2017-02-28",
+   "title": "The Priceline Group FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553117000009/0001075531-17-000009.txt",
+   "supports": "history vintage FY2016; the 'why'"
+  },
+  {
+   "id": "PC56",
+   "published": "2016-02-17",
+   "filed": "accepted 2016-02-17 08:32 ET, before the open",
+   "title": "The Priceline Group FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553116000084/0001075531-16-000084.txt",
+   "supports": "history vintage FY2015; the 'why'"
+  },
+  {
+   "id": "PC51",
+   "published": "2015-02-19",
+   "filed": "accepted 2015-02-19 08:38 ET, before the open",
+   "title": "The Priceline Group FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553115000007/0001075531-15-000007.txt",
+   "supports": "history vintage FY2014; the 'why'"
+  },
+  {
+   "id": "PC44",
+   "published": "2014-02-21",
+   "filed": "accepted 2014-02-20 16:38 ET, after the close: counts from 2014-02-21",
+   "title": "priceline.com FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553114000007/0001075531-14-000007.txt",
+   "supports": "history vintage FY2013; the 'why'"
+  },
+  {
+   "id": "PC36",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-26 17:40 ET, after the close: counts from 2013-02-27",
+   "title": "priceline.com FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553113000011/0001075531-13-000011.txt",
+   "supports": "history vintage FY2012; the 'why'"
+  },
+  {
+   "id": "PC30",
+   "published": "2012-02-28",
+   "filed": "accepted 2012-02-27 16:59 ET, after the close: counts from 2012-02-28",
+   "title": "priceline.com FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553112000005/0001075531-12-000005.txt",
+   "supports": "history vintage FY2011; the 'why'"
+  },
+  {
+   "id": "PC25",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-25 16:08 ET, after the close: counts from 2011-02-28",
+   "title": "priceline.com FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465911010302/0001104659-11-010302.txt",
+   "supports": "history vintage FY2010; the 'why'"
+  },
+  {
+   "id": "PC20",
+   "published": "2010-02-19",
+   "filed": "accepted 2010-02-18 19:16 ET, after the close: counts from 2010-02-19",
+   "title": "priceline.com FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465910008002/0001104659-10-008002.txt",
+   "supports": "history vintage FY2009; the 'why'"
+  },
+  {
+   "id": "PC3",
+   "published": "2004-03-15",
+   "filed": "accepted 2004-03-15 15:13 ET, during the session",
+   "title": "priceline.com FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000110465904007430/0001104659-04-007430.txt",
+   "supports": "rule T: 2000 against 1999 (Item 6), 2002 against 2001 (advertising); the listing; the one-for-six reverse split"
+  },
+  {
+   "id": "PC60",
+   "published": "2017-02-28",
+   "filed": "accepted 2017-02-27 16:04 ET, after the close: counts from 2017-02-28",
+   "title": "The Priceline Group Q4 2016 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553117000007/0001075531-17-000007.txt",
+   "supports": "Q4 2016 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "PC62",
+   "published": "2017-05-10",
+   "filed": "accepted 2017-05-09 16:04 ET, after the close: counts from 2017-05-10",
+   "title": "The Priceline Group Q1 2017 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553117000016/0001075531-17-000016.txt",
+   "supports": "Q1 2017 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "PC64",
+   "published": "2017-08-09",
+   "filed": "accepted 2017-08-08 16:03 ET, after the close: counts from 2017-08-09",
+   "title": "The Priceline Group Q2 2017 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553117000027/0001075531-17-000027.txt",
+   "supports": "Q2 2017 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "PC65",
+   "published": "2017-11-07",
+   "filed": "accepted 2017-11-07 12:15 ET, during the session",
+   "title": "The Priceline Group Q3 2017 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553117000038/0001075531-17-000038.txt",
+   "supports": "Q3 2017 print: statements of operations, balance sheet, statistical data (gross bookings, room nights), guidance"
+  },
+  {
+   "id": "PC63",
+   "published": "2017-07-24",
+   "filed": "accepted 2017-07-24 09:20 ET, before the open",
+   "title": "The Priceline Group 8-K on the completion of the Momondo Group acquisition",
+   "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553117000023/0001075531-17-000023.txt",
+   "supports": "the closing of the Momondo Group acquisition"
+  },
+  {
+   "id": "Y0",
+   "published": "2017-12-08",
+   "title": "Yahoo Finance daily prices, PCLN (series key BKNG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BKNG/history",
+   "supports": "close $1719.84 as traded on AS_OF (the series on the AS_OF share basis), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2007-12-10"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2067 after 2017 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

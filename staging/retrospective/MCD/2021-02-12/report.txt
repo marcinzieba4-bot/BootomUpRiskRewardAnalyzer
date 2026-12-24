@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  MCD  ·  McDonald's Corporation  ·  $213.90  ·  RETROSPECTIVE as of 2021-02-12
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.38  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2021-02-12; latest print Q4 FY20 (quarter ended December 31, 2020)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E total revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                      FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  United States             $     6.9  $   6.9  $   6.6      +0.0      -0.3
+    +2% ex-currency in FY19
+  Int'l Operated            $    10.1  $  10.1  $   9.6      +0.0      -0.5
+    +4% ex-currency in FY19
+  Int'l Licensed/Corp.      $     1.6  $   1.6  $   1.6      +0.0      +0.0
+    +4% ex-currency in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    18.6  $  18.6  $  17.8      +0.0      -0.8
+  FY2021E = FY20 $19.21B × (1 − 3.0%: Q4 FY20 revenue growth excluding currency applied to the year (no FY21 revenue guide in numbers)); split pro rata to FY19 total revenues by segment, growth excluding currency translation
+  Q4 FY20 (quarter ended December 31, 2020): total revenues $5.31B -2.1% (-3% ex-currency); comparable sales -1.3%;
+  Systemwide sales +1% (+0% ex-currency); Company-operated margin 14.76% (-317.0bp), franchised margin 81.21%;
+  operating margin 40.33% (-190.8bp); EPS $1.70 vs $1.97
+  Segments (growth ex-currency): U.S. $2.06B +3%, International Operated Markets $2.68B -9%, International Developmental Licensed Markets & Corporate $0.49B +3%, Other revenues $0.10B +19%; comparable sales a year earlier +5.9%; operating margin: impairment and strategic items are inside it as reported (net gains of $142.1M in this quarter, net gains of $5.9M a year earlier); EPS: 'diluted earnings per share was $1.70 for the quarter'; $1.84 reported, with '$0.14 per share of current year strategic gains'; the year-ago quarter on the same basis
+  FY21 outlook (Q4 FY20 release): 'The Company expects 2021 Systemwide sales growth, in constant currencies, in the low double digits'; 'The Company expects operating margin percent to be in the low-to-mid 40% range'; 'The Company expects full year 2021 selling, general and administrative expenses of approximately 2.3% of Systemwide sales'
+
+  FY2021E EPS check:  ($18.6B × 36.70% − $1.22B interest) × (1−23.0%) ÷ 0.751B  =  $5.75  (FY2021E EPS, FY20's figure standing (no numeric guide) $6.05)
+  FY2023E BEAR check: ($18.6B × 36.70% − interest) ÷ 0.696B  =  $6.21  (scenario $3.60)
+  FY2023E BULL check: ($17.8B × 37.10% − interest) ÷ 0.696B  =  $5.96  (scenario $6.40)
+  Every 1pp of operating margin ≈ $0.19 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Global comparable sales             -7.0%   ≥-2.0%    ≥3.0%    ≥7.0%     -1.3%  ◦ BASE  ██░░
+  Company-operated margin change    -370.0bp  ≥-200.0bp  ≥-40.0bp  ≥120.0bp  -317.0bp  ⚠ BEAR  █░░░
+  Revenue growth ex-currency          +1.0%    ≥4.0%    ≥8.0%   ≥12.0%     -3.0%  ⚠ BEAR  █░░░
+  Systemwide sales ex-currency        -3.0%    ≥2.0%    ≥7.0%   ≥10.0%     +0.0%  ⚠ BEAR  █░░░
+  Operating margin change           -520.0bp  ≥-270.0bp  ≥-20.0bp  ≥200.0bp  -190.8bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.50 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $214 + 15% hurdle)
+  SCA adjustment:    -0.01  ·  EPP-distance adj -0.10  →  Adj composite 1.39  →  Gap -2.38  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 total revenues -10.1% on comparable sales -7.7%, 39,198 restaurants; Q4 Company-operated margin 14.76% (-317.0bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 35.4x FY21E vs a 20.5x 10-yr median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY21 revenue guide, Q4 FY20 revenue ex-currency -3% vs a -2.7% 10-yr median  (-0.03 × 20%  =  -0.006)
+    +  Total debt $34.18B against a shareholders' deficit of $8.21B at the end of FY19, FY19 free cash flow $5.73B (cash provided by operations less capital expenditures), dividend $5.16 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Global comparable sales              -1.3%     -7.0%   -5.7%  Guest counts and average check fall
+  Company-operated margin change    -317.0bp  -370.0bp  -53.0bp  Food and labor costs outrun prices
+  Revenue growth ex-currency           -3.0%     +1.0%   +4.0%  Comps stall while restaurants are sold
+  Systemwide sales ex-currency         +0.0%     -3.0%   -3.0%  Openings and comps both slow
+  Operating margin change           -190.8bp  -520.0bp  -329.2bp  Restaurant margins fall, overhead doe…
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$81  (model)  /  $60 (defined)
+  Bear probability (proxy model):  53.1%
+
+  KEY TRIGGER: comparable sales went from -2.2% (Q3 FY20) to -1.3% (Q4 FY20);
+  the bear case needs comparable sales to fall while restaurant margins (-317.0bp now)
+  shrink. Fewer guest visits with food and labor costs
+  still rising would do it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.05  (FY2021E EPS, FY20's figure standing (no numeric guide))
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2011 13.9x, 2012 15.7x, 2013 16.2x, 2014 18.4x, 2015 18.5x, 2016 20.3x, 2017 17.9x, 2018 18.8x, 2019 22.2x, 2020 22.7x, 2021 34.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $109/share
+  Current $214 vs Updated EPP $109:  +96%  ⚠ far above floor — large drawdown room
+  Bear $60 vs Updated EPP $109:  -45%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Global comparable sales                     -2.0       -0.7   BASE floor (vs -1 now)
+  Company-operated margin change            -200.0     +117.0   BASE floor (vs -317 now)
+  Revenue growth ex-currency                   4.0       +7.0   BASE floor (vs -3 now)
+  Systemwide sales ex-currency                 2.0       +2.0   BASE floor (vs +0 now)
+  Operating margin change                   -270.0      -79.2   BASE floor (vs -191 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.05 × (1+0.0%)² = $6.05
+  At 20x P/E (conservative):  $121/share
+  + Cumul. dividends (2yr):  +$10.63/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $121  (▼93 from $214)
+  Conservative total return:  -38% over 2yr  = -19%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (35.4x)
+  mean-reverts to 20x. Breakeven at 20x needs FY2023E EPS of $10.16,
+  i.e. 29.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $124.23  –  $231.91  (at 83rd pct of range)
+  Annual dividend:      $5.16/share  (yield 2.4%)
+  Realized vol (1yr):   40% annualized
+  Beta vs broad market: 0.94
+  1-sigma range (1yr):  $127  –  $300  ($214 ± 40%)
+  2-sigma range (1yr):  $41  –  $387
+  ────────────────────────────────────────────────────────────
+  Bear $60 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  A restaurant franchisor with a 0.9 beta: the stock is +56% off its March
+  low while comparable sales went from -2.2% (Q3 FY20) to -1.3% (Q4 FY20).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.60  16.7x  $     60    53.1%      1.2%   +51.9pp  EPS -22.8%/yr (worst year FY10-FY20, capped at 0%); P/E to its 10th pct
+  BASE        6.14  20.5x  $    126    35.0%      4.3%   +30.7pp  EPS +0.7%/yr (Q4 revenue ex-currency + margin + buyback); P/E at its 10-yr median
+  BULL        6.40  23.6x  $    151    10.0%     15.0%    -5.0pp  EPS +2.8%/yr (FY10-FY20 CAGR); P/E holds its 75th pct
+  XBULL       8.79  29.7x  $    261     1.9%     79.5%   -77.6pp  EPS +20.5%/yr (best 2-yr run FY10-FY20); P/E at its 90th pct
+
+  Proxy EV (2yr): $96  /  Market EV: $236  /  Current: $214
+  Conservative EV (2yr, ④): $121 + $10.63 divs = $132 total value
+  Downside (→ Bear $60): 71.9%   Upside (→ Bull $151): -29.4%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $214 the market needs $283 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.39: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +96%    -2.38  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +96%    -2.18  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +96%    -2.38  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +96%    -2.41  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +96%    -2.38  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +96%    -2.08  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +68%    -2.38  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +96%    -2.38  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2021 results (due in April 2021) — the next read on comparable sales (-1.3% now) and the outlook
+  (2) Company-operated margin — -317.0bp in Q4 FY20: menu prices against food and labor costs, what must hold if comparable sales do not
+  (3) Revenue excluding currency — -3% in Q4 FY20 against Systemwide sales +0%: restaurants sold to franchisees leave revenue and keep paying rent and royalties
+  (4) Operating margin — 40.33% in Q4 FY20 (-190.8bp): where overhead shows first
+  (5) Capital return at 35x — In early March, the Company suspended its share repurchase program. For the year, the Company repurchased 4.3 million shares of stock for $874.1 million: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $109  |  ADD below ~$107  |  TRIM above $151
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,286 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CL",
+ "company": "Colgate-Palmolive Company",
+ "as_of": "2008-02-01",
+ "price_date": "2008-02-01",
+ "price": 75.42,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); consumer products signals with Colgate's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the FY2006 10-K: Colgate 'is a leading consumer products company whose products are marketed in over 200 countries and territories throughout the world'; 'The Company’s products are sold in a highly competitive global marketplace which is experiencing increased trade concentration'; its risk factors: 'We face vigorous competition around the world, including from other large, multinational consumer product companies, some of which have greater resources than we do' and 'Raw and packaging material commodities such as resins, tallow, corn and soybeans are subject to wide price variations'; the 10-K does not contain the word cyclical",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "the FY2006 10-K: Colgate 'is a leading consumer products company whose products are marketed in over 200 countries and territories throughout the world'; 'The Company’s products are sold in a highly competitive global marketplace which is experiencing increased trade concentration'; its risk factors: 'We face vigorous competition around the world, including from other large, multinational consumer product companies, some of which have greater resources than we do' and 'Raw and packaging material commodities such as resins, tallow, corn and soybeans are subject to wide price variations'; the 10-K does not contain the word cyclical. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.21x; +12% to EPP floor; model-vs-market gap +0.69; conservative 2yr +23%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.21,
+  "ratio_b_fmt": "0.21x",
+  "epp": 67.6,
+  "epp_gap_pct": 11.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.5,
+  "sca": 0.237,
+  "adj_composite": 2.737,
+  "market_composite": 2.05,
+  "adj_gap": 0.69,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 22.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.27,
+    "pe": 19.6,
+    "price": 64,
+    "desc": "EPS -1.6%/yr (worst year FY97-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.04,
+    "pe": 23.8,
+    "price": 96,
+    "desc": "EPS +9.3%/yr (Q4 organic sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.21,
+    "pe": 31.0,
+    "price": 131,
+    "desc": "EPS +11.6%/yr (FY97-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.42,
+    "pe": 34.2,
+    "price": 151,
+    "desc": "EPS +14.4%/yr (best 2-yr run FY97-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 11.6,
+   "adj_gap": 0.69,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 22.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": 11.6,
+   "adj_gap": 1.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 22.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 11.6,
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 22.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.16,
+   "epp_gap_pct": 11.6,
+   "adj_gap": 0.81,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 22.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.26,
+   "epp_gap_pct": 11.6,
+   "adj_gap": 0.58,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 22.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 11.6,
+   "adj_gap": 0.99,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 22.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": -3.0,
+   "adj_gap": 0.89,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 22.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 11.6,
+   "adj_gap": 1.01,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 22.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "CL (retrospective, 2008-02-01) ◉ BUY — Ratio B 0.21x (15.1% downside to Bear $64 / +73.7% upside to Bull $131) | Adj composite 2.74 vs market 2.05: gap +0.69 [UNDERVALUED] | +12% above the EPP floor $68 (20x FY08E $3.38) | Conservative 2-yr case: +22.6% total (+11.3%/yr) | At 22.3x FY08E the 15% hurdle price $100 sits between the BASE and BULL cases; organic sales +7.5% and EPS +16.7% (excluding restructuring and other items) in Q4 2007, forward revenues +7.5% (no FY08 sales guide in numbers, Q4 2007 organic sales); no theme in the registry is live for a consumer products company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "CL10",
+   "published": "2007-02-23",
+   "filed": "accepted 2007-02-23 14:08 ET, during the session",
+   "title": "Colgate-Palmolive Company FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312507038190/0001193125-07-038190.txt",
+   "supports": "history vintage FY2006 (1997-2006); rule T"
+  },
+  {
+   "id": "CL3",
+   "published": "2000-03-27",
+   "filed": "filed 2000-03-27 (EDGAR gives the filing date only; counted as before the open)",
+   "title": "Colgate-Palmolive Company FY1999 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000095013000001590/0000950130-00-001590.txt",
+   "supports": "rule T: 1998's margins, 1999's growth; 1997's diluted shares; the 1999 split"
+  },
+  {
+   "id": "CL4",
+   "published": "2001-03-28",
+   "filed": "filed 2001-03-28 (EDGAR gives the filing date only; counted as before the open)",
+   "title": "Colgate-Palmolive Company FY2000 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000095013001500364/0000950130-01-500364.txt",
+   "supports": "rule T: 1999's margins, 2000's growth; 1998's diluted shares"
+  },
+  {
+   "id": "CL5",
+   "published": "2002-03-20",
+   "filed": "filed 2002-03-20 (EDGAR gives the filing date only; counted as before the open)",
+   "title": "Colgate-Palmolive Company FY2001 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000095013002001698/0000950130-02-001698.txt",
+   "supports": "rule T: 2000's margins, 2001's growth; 1999's diluted shares"
+  },
+  {
+   "id": "CL6",
+   "published": "2003-03-24",
+   "filed": "accepted 2003-03-24 15:48 ET, during the session",
+   "title": "Colgate-Palmolive Company FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000095013003002310/0000950130-03-002310.txt",
+   "supports": "rule T: 2001's margins, 2002's growth; 2000's diluted shares"
+  },
+  {
+   "id": "CL7",
+   "published": "2004-03-12",
+   "filed": "accepted 2004-03-12 15:27 ET, during the session",
+   "title": "Colgate-Palmolive Company FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312504040431/0001193125-04-040431.txt",
+   "supports": "rule T: 2002's margins, 2003's volume and price; 2001's diluted shares"
+  },
+  {
+   "id": "CL8",
+   "published": "2005-02-25",
+   "filed": "accepted 2005-02-25 14:33 ET, during the session",
+   "title": "Colgate-Palmolive Company FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312505037145/0001193125-05-037145.txt",
+   "supports": "rule T: 2003's margins, 2004's volume and price; 2002's diluted shares"
+  },
+  {
+   "id": "CL9",
+   "published": "2006-02-27",
+   "filed": "accepted 2006-02-24 16:27 ET, after the close: counts from 2006-02-27",
+   "title": "Colgate-Palmolive Company FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312506038891/0001193125-06-038891.txt",
+   "supports": "rule T: 2005's volume and price, 1996's net sales; 2003's diluted shares"
+  },
+  {
+   "id": "CL13",
+   "published": "2006-01-25",
+   "filed": "accepted 2006-01-25 07:26 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2005 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312506011241/0001193125-06-011241.txt",
+   "supports": "2004's and 2005's results excluding restructuring and other items"
+  },
+  {
+   "id": "CL14",
+   "published": "2007-01-30",
+   "filed": "accepted 2007-01-30 08:00 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2006 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312507015853/0001193125-07-015853.txt",
+   "supports": "2006's results excluding restructuring, a gain and the adoption of SFAS 123R"
+  },
+  {
+   "id": "CL15",
+   "published": "2007-04-25",
+   "filed": "accepted 2007-04-25 08:21 ET, before the open",
+   "title": "Colgate-Palmolive Q1 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312507089519/0001193125-07-089519.txt",
+   "supports": "the Q1 2007 print: the income statement as reported and excluding restructuring and other items, the components of the sales change, the outlook in words"
+  },
+  {
+   "id": "CL16",
+   "published": "2007-07-25",
+   "filed": "accepted 2007-07-25 07:39 ET, before the open",
+   "title": "Colgate-Palmolive Q2 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312507161177/0001193125-07-161177.txt",
+   "supports": "the Q2 2007 print: the income statement as reported and excluding restructuring and other items, the components of the sales change, the outlook in words"
+  },
+  {
+   "id": "CL17",
+   "published": "2007-10-30",
+   "filed": "accepted 2007-10-30 07:17 ET, before the open",
+   "title": "Colgate-Palmolive Q3 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312507228938/0001193125-07-228938.txt",
+   "supports": "the Q3 2007 print: the income statement as reported and excluding restructuring and other items, the components of the sales change, the outlook in words"
+  },
+  {
+   "id": "CL18",
+   "published": "2008-01-31",
+   "filed": "accepted 2008-01-31 07:21 ET, before the open",
+   "title": "Colgate-Palmolive Q4 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312508016125/0001193125-08-016125.txt",
+   "supports": "the Q4 2007 print: the income statement as reported and excluding restructuring and other items, the components of the sales change, the outlook in words"
+  },
+  {
+   "id": "CL26",
+   "published": "2007-04-26",
+   "filed": "accepted 2007-04-26 15:22 ET, during the session",
+   "title": "Colgate-Palmolive Q1 2007 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/21665/000119312507091705/0001193125-07-091705.txt",
+   "supports": "the annualized common stock dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-02-01",
+   "title": "Yahoo Finance daily prices, Colgate-Palmolive Company common stock (NYSE: CL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CL/history",
+   "supports": "close $75.42 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 1998-02-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

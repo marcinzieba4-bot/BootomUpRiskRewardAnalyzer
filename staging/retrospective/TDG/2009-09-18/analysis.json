@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TDG",
+ "company": "TransDigm Group Incorporated",
+ "as_of": "2009-09-18",
+ "price_date": "2009-09-18",
+ "price": 48.25,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); aircraft components signals with TransDigm's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "the FY2008 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 60% of our net sales in fiscal year 2008 were generated from aftermarket sales'; 'Our sales to manufacturers of large aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "the FY2008 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 60% of our net sales in fiscal year 2008 were generated from aftermarket sales'; 'Our sales to manufacturers of large aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price fair; Ratio B 0.23x; +37% to EPP floor; model-vs-market gap -0.10; conservative 2yr -6%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.23,
+  "ratio_b_fmt": "0.23x",
+  "epp": 35.31,
+  "epp_gap_pct": 36.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": -0.02,
+  "adj_composite": 1.98,
+  "market_composite": 2.08,
+  "adj_gap": -0.1,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": -6.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.21,
+    "pe": 10.2,
+    "price": 32.74,
+    "desc": "EPS +0.0%/yr (worst year FY07-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.36,
+    "pe": 14.1,
+    "price": 47.38,
+    "desc": "EPS +2.3%/yr (FY09 guide + margin + buyback); P/E at its 3.0-yr median"
+   },
+   "BULL": {
+    "eps": 6.73,
+    "pe": 17.3,
+    "price": 116.43,
+    "desc": "EPS +44.8%/yr (FY07-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.73,
+    "pe": 21.0,
+    "price": 141.33,
+    "desc": "EPS +44.8%/yr (no 2-yr run in FY07-FY08: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 36.6,
+   "adj_gap": -0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -6.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": 36.6,
+   "adj_gap": 0.32,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -6.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.38,
+   "epp_gap_pct": 36.6,
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -6.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.2,
+   "epp_gap_pct": 36.6,
+   "adj_gap": -0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -6.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.25,
+   "epp_gap_pct": 36.6,
+   "adj_gap": -0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -6.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 36.6,
+   "adj_gap": 0.2,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -6.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 7.4,
+   "adj_gap": -0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -6.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 36.6,
+   "adj_gap": 0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -6.2,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR"
+ ],
+ "summary": "TDG (retrospective, 2009-09-18) ◉ BUY — Ratio B 0.23x (32.1% downside to Bear $32.74 / +141.3% upside to Bull $116.43) | Adj composite 1.98 vs market 2.08: gap -0.10 [FAIRLY VALUED] | +37% above the EPP floor $35.31 (11x FY09E $3.21) | Conservative 2-yr case: -6.2% total (-3.1%/yr) | At 15.0x FY09E the 15% hurdle price $63.81 sits between the BASE and BULL cases; organic sales -5.5% and EBITDA As Defined margin +326bp in Q3 FY09, forward net sales +5.1-6.2% (FY09 sales guide); no theme in the registry is live for an aircraft components maker on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "TD12",
+   "published": "2008-11-25",
+   "filed": "accepted by EDGAR 2008-11-25 14:55 ET, during market hours",
+   "title": "TransDigm Group Incorporated, FY2008 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312508243231/0001193125-08-243231.txt",
+   "supports": "the FY2008 history vintage; the business and risk sentences"
+  },
+  {
+   "id": "TD11",
+   "published": "2008-11-20",
+   "filed": "accepted by EDGAR 2008-11-20 07:10 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY08 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312508239697/0001193125-08-239697.txt",
+   "supports": "the Q4 FY08 print, the FY2008 figures and the FY2009 guide"
+  },
+  {
+   "id": "TD14",
+   "published": "2009-02-03",
+   "filed": "accepted by EDGAR 2009-02-03 07:05 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q1 FY09 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312509016937/0001193125-09-016937.txt",
+   "supports": "the Q1 FY09 print and the FY2009 guide"
+  },
+  {
+   "id": "TD15",
+   "published": "2009-05-05",
+   "filed": "accepted by EDGAR 2009-05-05 07:10 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q2 FY09 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312509098763/0001193125-09-098763.txt",
+   "supports": "the Q2 FY09 print and the FY2009 guide"
+  },
+  {
+   "id": "TD17",
+   "published": "2009-08-04",
+   "filed": "accepted by EDGAR 2009-08-04 07:11 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q3 FY09 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312509162937/0001193125-09-162937.txt",
+   "supports": "the Q3 FY09 print and the FY2009 guide"
+  },
+  {
+   "id": "TD13",
+   "published": "2008-12-19",
+   "filed": "accepted by EDGAR 2008-12-18 16:04 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Aircraft Parts Corporation purchase (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312508255871/0001193125-08-255871.txt",
+   "supports": "the purchase of Aircraft Parts Corporation"
+  },
+  {
+   "id": "TD16",
+   "published": "2009-07-29",
+   "filed": "accepted by EDGAR 2009-07-29 11:59 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Acme purchase (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312509157855/0001193125-09-157855.txt",
+   "supports": "the purchase of Acme"
+  },
+  {
+   "id": "TD18",
+   "published": "2009-08-11",
+   "filed": "accepted by EDGAR 2009-08-10 17:22 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Woodward valve product line purchase (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312509170874/0001193125-09-170874.txt",
+   "supports": "the purchase of a valve product line of Woodward Governor"
+  },
+  {
+   "id": "TD1",
+   "published": "2006-03-15",
+   "filed": "accepted by EDGAR 2006-03-15 12:45 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Prospectus of the initial public offering (424B4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000104746906003436/0001047469-06-003436.txt",
+   "supports": "the listing; rule T's FY2002-FY2004 changes (FY2003 the prospectus's combined twelve months)"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-09-18",
+   "title": "Yahoo Finance daily prices, TransDigm Group Incorporated common stock (NYSE: TDG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TDG/history",
+   "supports": "close $48.25 as traded on AS_OF, 52-week range, realized vol, beta, the 3.0-yr P/E distribution from 2006-10-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

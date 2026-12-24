@@ -1,0 +1,302 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TT",
+ "company": "Ingersoll-Rand Company Limited",
+ "as_of": "2009-02-20",
+ "price_date": "2009-02-20",
+ "price": 15.83,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: the FY2007 Form 10-K says 'we transformed our enterprise portfolio by divesting cyclical, low-growth and asset-intensive businesses', of the businesses the company has sold, and calls none of those it keeps cyclical; the business 'is a leading innovation and solutions provider with strong brands and leading positions within our markets'; and 'our operations are affected by worldwide, regional and industry-specific economic factors, as well as political factors, wherever we operate or do business'. No disruption theme in the registry covers a diversified industrial company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "DURABLE: the FY2007 Form 10-K says 'we transformed our enterprise portfolio by divesting cyclical, low-growth and asset-intensive businesses', of the businesses the company has sold, and calls none of those it keeps cyclical; the business 'is a leading innovation and solutions provider with strong brands and leading positions within our markets'; and 'our operations are affected by worldwide, regional and industry-specific economic factors, as well as political factors, wherever we operate or do business'. No disruption theme in the registry covers a diversified industrial company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.29x; -48% to EPP floor; model-vs-market gap +0.58; conservative 2yr +155%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.29,
+  "ratio_b_fmt": "0.29x",
+  "epp": 30.75,
+  "epp_gap_pct": -48.5,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.75,
+  "sca": 0.15,
+  "adj_composite": 2.1,
+  "market_composite": 1.52,
+  "adj_gap": 0.58,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 155.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.28,
+    "pe": 13.1,
+    "price": 4,
+    "desc": "EPS -63.3%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.45,
+    "pe": 19.4,
+    "price": 28,
+    "desc": "EPS -16.0%/yr (Q1 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.49,
+    "pe": 22.6,
+    "price": 56,
+    "desc": "EPS +10.3%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.78,
+    "pe": 31.9,
+    "price": 152,
+    "desc": "EPS +52.8%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.29,
+   "epp_gap_pct": -48.5,
+   "adj_gap": 0.58,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.17,
+   "epp_gap_pct": -48.5,
+   "adj_gap": 0.77,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.4,
+   "epp_gap_pct": -48.5,
+   "adj_gap": 0.45,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.28,
+   "epp_gap_pct": -48.5,
+   "adj_gap": 0.6,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.3,
+   "epp_gap_pct": -48.5,
+   "adj_gap": 0.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.29,
+   "epp_gap_pct": -48.5,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.29,
+   "epp_gap_pct": -57.1,
+   "adj_gap": 0.58,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.29,
+   "epp_gap_pct": -48.5,
+   "adj_gap": 0.64,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "IR (retrospective, 2009-02-20) ◉ BUY — Ratio B 0.29x (74.7% downside to Bear $4 / +253.8% upside to Bull $56) | Adj composite 2.10 vs market 1.52: gap +0.58 [UNDERVALUED] | -49% above the EPP floor $31 (15x FY09E $2.05) | Conservative 2-yr case: +155.4% total (+77.7%/yr) | At 7.7x FY09E the 15% hurdle price $21 sits at or below the BASE case; Climate Control revenues -17.9% and Industrial Technologies revenues -11.5% in Q4 2008, forward revenues -17% (Q1 2009 revenue guide, pro forma for Trane); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "IR22",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-29 14:27 ET, during the session, before the close",
+   "title": "Ingersoll-Rand Company Limited, FY2007 Form 10-K (accession 0001144204-08-012559)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000114420408012559/v105013_10k.htm",
+   "supports": "the FY2007 history vintage: 2003-2007; the business sentences"
+  },
+  {
+   "id": "IR16",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-03-01 15:13 ET, during the session, before the close",
+   "title": "Ingersoll-Rand Company Limited, FY2006 Form 10-K (accession 0001144204-07-010750)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000114420407010750/v066721_10k.htm",
+   "supports": "2002 and 2003; rule T's 2003-2006 changes; the business sentences"
+  },
+  {
+   "id": "IR15",
+   "published": "2006-03-02",
+   "filed": "accepted 2006-03-01 17:21 ET, after the close: counted from the next trading day",
+   "title": "Ingersoll-Rand Company Limited, FY2005 Form 10-K (accession 0001144204-06-008315)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000114420406008315/v036517_10k.htm",
+   "supports": "2001 net revenues and diluted EPS, 2003 diluted shares, the split; rule T's 2002 net revenue change and 2004 changes"
+  },
+  {
+   "id": "IR14",
+   "published": "2005-03-16",
+   "filed": "accepted 2005-03-16 10:55 ET, during the session, before the close",
+   "title": "Ingersoll-Rand Company Limited, FY2004 Form 10-K (exhibit 13) (accession 0001160497-05-000081)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000116049705000081/tenk_2004.htm",
+   "supports": "2002 diluted shares; rule T's 2003 segment and operating margin changes"
+  },
+  {
+   "id": "IR13",
+   "published": "2005-03-16",
+   "filed": "accepted 2005-03-16 10:55 ET, during the session, before the close",
+   "title": "Ingersoll-Rand Company Limited, FY2004 Form 10-K (accession 0001160497-05-000081)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000116049705000081/tenk_2004.htm",
+   "supports": "2000 net revenues and diluted EPS; rule T's 2001 net revenue change"
+  },
+  {
+   "id": "IR12",
+   "published": "2004-03-01",
+   "filed": "accepted 2004-02-27 16:52 ET, after the close: counted from the next trading day",
+   "title": "Ingersoll-Rand Company Limited, FY2003 Form 10-K (exhibit 13) (accession 0001160497-04-000054)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000116049704000054/final10k_2003.htm",
+   "supports": "2001 diluted shares; rule T's 2002 segment and operating margin changes"
+  },
+  {
+   "id": "IR11",
+   "published": "2004-03-01",
+   "filed": "accepted 2004-02-27 16:52 ET, after the close: counted from the next trading day",
+   "title": "Ingersoll-Rand Company Limited, FY2003 Form 10-K (accession 0001160497-04-000054)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000116049704000054/final10k_2003.htm",
+   "supports": "1999 net revenues and diluted EPS; rule T's 2000 net revenue change"
+  },
+  {
+   "id": "IR10",
+   "published": "2003-03-06",
+   "filed": "accepted 2003-03-05 16:04 ET, after the close: counted from the next trading day",
+   "title": "Ingersoll-Rand Company Limited, FY2002 Form 10-K (exhibit 13) (accession 0001160497-03-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000116049703000014/tenk-2002.htm",
+   "supports": "2000 diluted shares; rule T's 2001 segment and operating margin changes"
+  },
+  {
+   "id": "IR9",
+   "published": "2003-03-06",
+   "filed": "accepted 2003-03-05 16:04 ET, after the close: counted from the next trading day",
+   "title": "Ingersoll-Rand Company Limited, FY2002 Form 10-K (accession 0001160497-03-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000116049703000014/tenk-2002.htm",
+   "supports": "1998 net revenues and diluted EPS; rule T's 1999 net revenue change"
+  },
+  {
+   "id": "IR7",
+   "published": "2002-03-13",
+   "filed": "EDGAR filing date (no acceptance time before May 2002)",
+   "title": "Ingersoll-Rand Company Limited, FY2001 Form 10-K (exhibit 13) (accession 0001160497-02-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000116049702000005/tenk01.txt",
+   "supports": "1999 diluted shares; rule T's 2000 segment and operating margin changes"
+  },
+  {
+   "id": "IR5",
+   "published": "2001-03-20",
+   "filed": "EDGAR filing date (no acceptance time before May 2002)",
+   "title": "Ingersoll-Rand Company, FY2000 Form 10-K (exhibit 11) (accession 0000050485-01-500006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50485/000005048501500006/tenk-00.txt",
+   "supports": "1997 and 1998 diluted shares"
+  },
+  {
+   "id": "IR21",
+   "published": "2008-02-14",
+   "filed": "accepted 2008-02-14 08:58 ET, before the open",
+   "title": "Ingersoll-Rand Company Limited, Q4 and full-year 2007 results (8-K) (accession 0001144204-08-008861)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000114420408008861/v103647_8k.htm",
+   "supports": "the Q4 2007 print, the 2007 figures, 2006 restated, the FY2008 and Q1 2008 guides"
+  },
+  {
+   "id": "IR23",
+   "published": "2008-04-30",
+   "filed": "accepted 2008-04-30 08:57 ET, before the open",
+   "title": "Ingersoll-Rand Company Limited, Q1 2008 results (8-K) (accession 0001144204-08-024987)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000114420408024987/v112213_8-k.htm",
+   "supports": "the Q1 2008 print and its guides"
+  },
+  {
+   "id": "IR26",
+   "published": "2008-08-01",
+   "filed": "accepted 2008-08-01 09:33 ET, during the session, before the close",
+   "title": "Ingersoll-Rand Company Limited, Q2 2008 results (8-K) (accession 0001144204-08-043277)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000114420408043277/v121593_8k.htm",
+   "supports": "the Q2 2008 print and its guides"
+  },
+  {
+   "id": "IR28",
+   "published": "2008-10-24",
+   "filed": "accepted 2008-10-24 08:57 ET, before the open",
+   "title": "Ingersoll-Rand Company Limited, Q3 2008 results (8-K) (accession 0001144204-08-059129)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000114420408059129/v129611_8k.htm",
+   "supports": "the Q3 2008 print and its guides"
+  },
+  {
+   "id": "IR30",
+   "published": "2009-02-11",
+   "filed": "accepted 2009-02-11 08:57 ET, before the open",
+   "title": "Ingersoll-Rand Company Limited, Q4 and full-year 2008 results (8-K) (accession 0001144204-09-006734)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000114420409006734/v139527_8k.htm",
+   "supports": "the Q4 2008 print, the 2008 figures as reported and as adjusted, the FY2009 and Q1 2009 guides"
+  },
+  {
+   "id": "IR19",
+   "published": "2007-11-02",
+   "filed": "accepted 2007-11-02 10:36 ET, during the session, before the close",
+   "title": "Ingersoll-Rand Company Limited, Q3 2007 Form 10-Q (accession 0001144204-07-057774)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000114420407057774/v092086_10q.htm",
+   "supports": "the $0.18 quarterly dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-02-20",
+   "title": "Yahoo Finance daily prices, Ingersoll-Rand Company Limited common stock (NYSE: IR) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TT/history",
+   "supports": "close $15.83 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

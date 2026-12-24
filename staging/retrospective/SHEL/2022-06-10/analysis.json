@@ -1,0 +1,251 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SHEL",
+ "company": "Shell plc",
+ "as_of": "2022-06-10",
+ "price_date": "2022-06-10",
+ "price": 57.98,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); integrated oil and gas signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Shell is an international energy company engaged in the principal aspects of the oil and gas industry and reports its business through segments: Integrated Gas, Upstream, Oil Products, Chemicals and Corporate, reflecting the way Shell reviews and assesses its performance.'; 'We are exposed to macroeconomic risks including fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We seek to differentiate our services and products, though many of our products are competing in commodity-type markets.'; and among its risk factors 'Rising concerns about climate change and effects of the energy transition could continue to lead to a fall in demand and potentially lower prices for fossil fuels.' (its own FY2021 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings; of the live themes, CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names an oil and gas producer, and the FY2021 20-F does not contain the words streaming or cryptocurrency and uses the word cloud only of the company's own computer systems ('migration to the cloud') and uses the word e-commerce only of a director's career ('the forefront of retailing and customer service, which extended in more recent years to e-commerce and the digital arena'); ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the climate risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Shell (the registry's market evidence, of 2020-08-31, is 'ExxonMobil removed from the Dow Jones Industrial Average': it does not name Shell; the FY2021 20-F says of its own shares what could happen, not that it has: 'Certain investors have decided to divest their investments in fossil fuel companies. If this were to continue, it could have a material adverse effect on the price of our securities and our ability to access capital markets.'); EV is live from 2020-01-01 and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the same report's words on electric vehicles put it on the watch list, with no dated evidence that the market prices it for Shell; shown only, no field: capital investment plan: 'For cash capital expenditure, the base capex to sustain our strategy is expected to be $19-22 billion per annum.' (FY2021 20-F); share buybacks: 'In February 2022, share buybacks of $8.5 billion for the first half of 2022 were announced.' (FY2021 20-F); results update: 'Income attributable to Shell plc shareholders, Adjusted Earnings, and Adjusted EBITDA, compared with the fourth quarter 2021, mainly reflected higher realised prices, higher trading contributions across businesses, and lower operating expenses and tax, partly offset by lower volumes.' (Q1 2022 release); Russia: 'Income attributable to Shell plc shareholders also reflected post-tax charges of $3.9 billion related to the phased withdrawal from Russian oil and gas activities' (Q1 2022 release); reporting segments: 'With effect from 2022, our reporting segments consist of Integrated Gas, Upstream, Marketing, Chemicals and Products, Renewables and Energy Solutions, and Corporate, reflecting the way Shell reviews and assesses its performance.' (Q1 2022 release)",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Shell's own FY2021 20-F names as a risk factor 'Rising concerns about climate change and effects of the energy transition could continue to lead to a fall in demand and potentially lower prices for fossil fuels.' and says 'We also expect that actions by customers to reduce their emissions will continue to lower demand and potentially affect prices for fossil fuels, as will GHG emissions regulation through taxes, fees and/or other incentives.' Of its lower-carbon businesses: 'Renewables and Energy Solutions includes Shell's production and marketing of hydrogen, nature and environmental solutions as well as our integrated power activities.' The stock trades at 11.3x FY22E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Shell's reserves and refining specifically."
+   },
+   {
+    "theme": "EV",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the theme's scope names fuel retail, and Shell's own FY2021 20-F says 'Shell is the world’s largest mobility retailer, by number of sites, with more than 46,000 service stations operating in more than 70 countries at the end of 2021.' and, of its risks, 'Government actions may also affect the prices of crude oil, natural gas, oil products and chemicals. This could happen, for example, if governments promote the sale of lower-carbon electric vehicles or even prohibit future sales of new diesel or gasoline vehicles, such as the phasing out in the UK that will come into force in 2030.' Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing electric vehicles into Shell's fuel sales specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Shell is an international energy company engaged in the principal aspects of the oil and gas industry and reports its business through segments: Integrated Gas, Upstream, Oil Products, Chemicals and Corporate, reflecting the way Shell reviews and assesses its performance.'; 'We are exposed to macroeconomic risks including fluctuating prices of crude oil, natural gas, oil products and chemicals.' 'We seek to differentiate our services and products, though many of our products are competing in commodity-type markets.'; and among its risk factors 'Rising concerns about climate change and effects of the energy transition could continue to lead to a fall in demand and potentially lower prices for fossil fuels.' (its own FY2021 20-F); the report calls neither the business cyclical nor itself a commodity business, though prices move its earnings; of the live themes, CLOUD is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names an oil and gas producer, and the FY2021 20-F does not contain the words streaming or cryptocurrency and uses the word cloud only of the company's own computer systems ('migration to the cloud') and uses the word e-commerce only of a director's career ('the forefront of retailing and customer service, which extended in more recent years to e-commerce and the digital arena'); ENERGY_TRANSITION is live from 2015-12-12 and scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the climate risk factor puts it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Shell (the registry's market evidence, of 2020-08-31, is 'ExxonMobil removed from the Dow Jones Industrial Average': it does not name Shell; the FY2021 20-F says of its own shares what could happen, not that it has: 'Certain investors have decided to divest their investments in fossil fuel companies. If this were to continue, it could have a material adverse effect on the price of our securities and our ability to access capital markets.'); EV is live from 2020-01-01 and scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': the same report's words on electric vehicles put it on the watch list, with no dated evidence that the market prices it for Shell; shown only, no field: capital investment plan: 'For cash capital expenditure, the base capex to sustain our strategy is expected to be $19-22 billion per annum.' (FY2021 20-F); share buybacks: 'In February 2022, share buybacks of $8.5 billion for the first half of 2022 were announced.' (FY2021 20-F); results update: 'Income attributable to Shell plc shareholders, Adjusted Earnings, and Adjusted EBITDA, compared with the fourth quarter 2021, mainly reflected higher realised prices, higher trading contributions across businesses, and lower operating expenses and tax, partly offset by lower volumes.' (Q1 2022 release); Russia: 'Income attributable to Shell plc shareholders also reflected post-tax charges of $3.9 billion related to the phased withdrawal from Russian oil and gas activities' (Q1 2022 release); reporting segments: 'With effect from 2022, our reporting segments consist of Integrated Gas, Upstream, Marketing, Chemicals and Products, Renewables and Energy Solutions, and Corporate, reflecting the way Shell reviews and assesses its performance.' (Q1 2022 release). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.32x; -6% to EPP floor; model-vs-market gap +1.14; conservative 2yr +156%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.32,
+  "ratio_b_fmt": "0.32x",
+  "epp": 61.68,
+  "epp_gap_pct": -6.0,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.95,
+  "sca": 0.32,
+  "adj_composite": 2.47,
+  "market_composite": 1.33,
+  "adj_gap": 1.14,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 155.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.91,
+    "pe": 8.0,
+    "price": 15,
+    "desc": "EPS -39.0%/yr (worst year FY12-FY21 ex-FY15 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 11.39,
+    "pe": 13.7,
+    "price": 156,
+    "desc": "EPS +48.9%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 11.39,
+    "pe": 17.0,
+    "price": 194,
+    "desc": "EPS +48.9%/yr (FY12-FY21 ex-FY15 ex-FY20 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 24.81,
+    "pe": 40.9,
+    "price": 1015,
+    "desc": "EPS +119.7%/yr (best 2-yr run FY12-FY21 ex-FY15 ex-FY20); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.32,
+   "epp_gap_pct": -6.0,
+   "adj_gap": 1.14,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -6.0,
+   "adj_gap": 1.47,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.44,
+   "epp_gap_pct": -6.0,
+   "adj_gap": 0.96,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.3,
+   "epp_gap_pct": -6.0,
+   "adj_gap": 1.16,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -6.0,
+   "adj_gap": 1.12,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.32,
+   "epp_gap_pct": -6.0,
+   "adj_gap": 1.44,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.32,
+   "epp_gap_pct": -24.8,
+   "adj_gap": 1.14,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.32,
+   "epp_gap_pct": -6.0,
+   "adj_gap": 1.19,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 155.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "SHEL (retrospective, 2022-06-10) ◉ BUY — Ratio B 0.32x (74.1% downside to Bear $15 / +234.6% upside to Bull $194) | Adj composite 2.47 vs market 1.33: gap +1.14 [UNDERVALUED] | -6% above the EPP floor $62 (12x FY22E $5.14) | Conservative 2-yr case: +155.8% total (+77.9%/yr) | At 11.3x FY22E the 15% hurdle price $77 sits at or below the BASE case; oil-equivalent production -15.1% in Q1 2022, forward revenues +51.3% (no Q2 2022 revenue guide, Q1 2022 revenue as reported); the energy transition and electric vehicles are live and company-acknowledged; no dated evidence ties the multiple to either.",
+ "sources": [
+  {
+   "id": "RS189",
+   "published": "2022-03-10",
+   "title": "Shell FY2021 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696522000012/shel-20211231.htm",
+   "filed": "2022-03-10 06:44 ET, before the open",
+   "supports": "FY2021 history vintage: statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS166",
+   "published": "2021-03-11",
+   "title": "Royal Dutch Shell FY2020 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696521000025/rdsa-20201231.htm",
+   "filed": "2021-03-11 06:35 ET, before the open",
+   "supports": "FY2020 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS153",
+   "published": "2020-03-12",
+   "title": "Royal Dutch Shell FY2019 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696520000014/royaldutchshell20-f2019.htm",
+   "filed": "2020-03-12 08:10 ET, before the open",
+   "supports": "FY2019 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS143",
+   "published": "2019-03-14",
+   "title": "Royal Dutch Shell FY2018 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459019007740/rdsa-20f_20181231.htm",
+   "filed": "2019-03-14 14:01 ET, during the session",
+   "supports": "FY2018 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS132",
+   "published": "2018-03-15",
+   "title": "Royal Dutch Shell FY2017 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459018005735/rdsa-20f_20171231.htm",
+   "filed": "2018-03-15 09:42 ET, during the session",
+   "supports": "FY2017 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS120",
+   "published": "2017-03-09",
+   "title": "Royal Dutch Shell FY2016 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000156459017003822/rdsa-20f_20161231.htm",
+   "filed": "2017-03-09 14:28 ET, during the session",
+   "supports": "FY2016 history vintage: five-year data, statements, revenue by segment, production, risk factors"
+  },
+  {
+   "id": "RS185",
+   "published": "2022-02-03",
+   "title": "Shell Q4 2021 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696522000007/q42021exhibit992.htm",
+   "filed": "2022-02-03 06:07 ET, before the open",
+   "supports": "Q4 2021 results, volumes, capital expenditure"
+  },
+  {
+   "id": "RS191",
+   "published": "2022-05-05",
+   "title": "Shell Q1 2022 results (6-K, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000130696522000020/q12022exhibit992.htm",
+   "filed": "2022-05-05 06:09 ET, before the open",
+   "supports": "Q1 2022 results, volumes, capital expenditure"
+  },
+  {
+   "id": "RS192",
+   "published": "2022-05-05",
+   "title": "Shell Q1 2022 interim dividend (6-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1306965/000117184322003276/f6k_050522.htm",
+   "filed": "2022-05-05 09:50 ET, during the session",
+   "supports": "the Q1 2022 interim dividend per share"
+  },
+  {
+   "id": "C0",
+   "published": "2022-06-10",
+   "title": "Yahoo Finance daily prices, the NYSE: SHEL history and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SHEL/history",
+   "supports": "close $57.98 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY15 ex-FY20 P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2030 after 2022 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

@@ -1,0 +1,215 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ETN",
+ "company": "Eaton Corporation",
+ "as_of": "2008-01-04",
+ "price_date": "2008-01-04",
+ "price": 92.12,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: the FY2006 10-K does not call its business cyclical. The business: 'Eaton Corporation (Eaton or Company) is a diversified industrial manufacturer having 2006 sales of $12.4 billion'; 'Principal methods of competition in this segment are performance of products and systems, technology, customer service and support, and price' (Electrical); the risk: 'Future downturns in any of the markets that Eaton serves could adversely affect the Company's revenues, operating results, and profitability'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "DURABLE: the FY2006 10-K does not call its business cyclical. The business: 'Eaton Corporation (Eaton or Company) is a diversified industrial manufacturer having 2006 sales of $12.4 billion'; 'Principal methods of competition in this segment are performance of products and systems, technology, customer service and support, and price' (Electrical); the risk: 'Future downturns in any of the markets that Eaton serves could adversely affect the Company's revenues, operating results, and profitability'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.28x; +17% to EPP floor; model-vs-market gap -0.29; conservative 2yr +3%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.28,
+  "ratio_b_fmt": "2.28x",
+  "epp": 78.6,
+  "epp_gap_pct": 17.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.15,
+  "sca": 0.038,
+  "adj_composite": 2.188,
+  "market_composite": 2.48,
+  "adj_gap": -0.29,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 3.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.39,
+    "pe": 11.1,
+    "price": 15,
+    "desc": "EPS -53.9%/yr (worst year FY97-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.34,
+    "pe": 14.3,
+    "price": 91,
+    "desc": "EPS -1.6%/yr (FY07 organic outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 7.48,
+    "pe": 16.8,
+    "price": 126,
+    "desc": "EPS +6.8%/yr (FY97-FY06 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 14.56,
+    "pe": 22.8,
+    "price": 332,
+    "desc": "EPS +49.1%/yr (best 2-yr run FY97-FY06, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.28,
+   "epp_gap_pct": 17.2,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.95,
+   "epp_gap_pct": 17.2,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 3.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 5.25,
+   "epp_gap_pct": 17.2,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.06,
+   "epp_gap_pct": 17.2,
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.58,
+   "epp_gap_pct": 17.2,
+   "adj_gap": -0.34,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.28,
+   "epp_gap_pct": 17.2,
+   "adj_gap": 0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.28,
+   "epp_gap_pct": -6.2,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.28,
+   "epp_gap_pct": 17.2,
+   "adj_gap": -0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "ETN (retrospective, 2008-01-04) ✕ AVOID — Ratio B 2.28x (83.7% downside to Bear $15 / +36.8% upside to Bull $126) | Adj composite 2.19 vs market 2.48: gap -0.29 [MODESTLY OVERVALUED] | +17% above the EPP floor $79 (12x FY07E $6.55) | Conservative 2-yr case: +3.4% total (+1.7%/yr) | At 14.1x FY07E the 15% hurdle price $122 sits between the BASE and BULL cases; organic sales +1.0% and EPS +15.2% in Q3 FY07, forward sales -2.4% to -1.4% (FY07 organic growth outlook); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "ET11",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 16:57 ET, after the close: counted from the next trading day",
+   "title": "Eaton Corporation, FY2006 Form 10-K (accession 0000950152-07-001629)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31277/000095015207001629/l24244ae10vk.txt",
+   "supports": "the FY2006 history vintage: 1997-2006; the business and risk sentences; the FY2007 outlook"
+  },
+  {
+   "id": "ET13",
+   "published": "2007-07-16",
+   "filed": "accepted 2007-07-16 07:54 ET, before the open",
+   "title": "Eaton Corporation, Q2 2007 results (8-K) (accession 0001157523-07-006854)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31277/000115752307006854/a5447075.txt",
+   "supports": "the Q2 FY2007 print"
+  },
+  {
+   "id": "ET14",
+   "published": "2007-10-15",
+   "filed": "accepted 2007-10-15 08:02 ET, before the open",
+   "title": "Eaton Corporation, Q3 2007 results (8-K) (accession 0001157523-07-009814)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31277/000115752307009814/a5516597.txt",
+   "supports": "the Q3 FY2007 print and the FY2007 guide"
+  },
+  {
+   "id": "ET12",
+   "published": "2007-04-16",
+   "filed": "accepted 2007-04-16 07:35 ET, before the open",
+   "title": "Eaton Corporation, Q1 2007 results (8-K) (accession 0001157523-07-003572)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31277/000115752307003572/a5376883.txt",
+   "supports": "the FY2007 end-market outlook"
+  },
+  {
+   "id": "ET10",
+   "published": "2007-01-22",
+   "filed": "accepted 2007-01-22 07:59 ET, before the open",
+   "title": "Eaton Corporation, Q4 and full-year 2006 results (8-K) (accession 0001157523-07-000450)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31277/000115752307000450/a5314794.txt",
+   "supports": "the FY2007 guide and the $.43 dividend"
+  },
+  {
+   "id": "ET15",
+   "published": "2007-12-26",
+   "filed": "accepted 2007-12-26 11:02 ET, before the close",
+   "title": "Eaton Corporation, Moeller purchase agreement (8-K) (accession 0000950152-07-009821)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31277/000095015207009821/l29328ae8vk.htm",
+   "supports": "the agreed purchase of The Moeller Group (display only)"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-01-04",
+   "title": "Yahoo Finance daily prices, Eaton Corporation common shares (NYSE: ETN) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ETN/history",
+   "supports": "close $92.12 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution (days before 2001-01-02 as traded, with the Axcelis Technologies shares distributed then)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

@@ -1,0 +1,222 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MPC",
+ "company": "Marathon Petroleum Corporation",
+ "as_of": "2012-09-28",
+ "price_date": "2012-09-28",
+ "price": 54.59,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); refining, fuel retail and pipeline signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "FY2011 10-K (MPC9): 'Market conditions in the oil and gas industry are cyclical and subject to global economic and political events and new and changing governmental regulations.' 'The downstream petroleum business is highly competitive, particularly with regard to accessing crude oil and other feedstock supply and the marketing of refined products.' 'Price differentials between sweet and sour crude oil also affect our operating results.' The kind is CYCLICAL: the company's own word, and earnings that follow crude differentials and refining margins. Risk factors also say: 'Increases in fuel mileage standards and renewable fuels mandates may reduce demand for refined products.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': none names a refining, fuel retail or pipeline business, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY2011 10-K (MPC9): 'Market conditions in the oil and gas industry are cyclical and subject to global economic and political events and new and changing governmental regulations.' 'The downstream petroleum business is highly competitive, particularly with regard to accessing crude oil and other feedstock supply and the marketing of refined products.' 'Price differentials between sweet and sour crude oil also affect our operating results.' The kind is CYCLICAL: the company's own word, and earnings that follow crude differentials and refining margins. Risk factors also say: 'Increases in fuel mileage standards and renewable fuels mandates may reduce demand for refined products.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing': none names a refining, fuel retail or pipeline business, so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; +103% to EPP floor; model-vs-market gap -0.77; conservative 2yr -33%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 26.88,
+  "epp_gap_pct": 103.1,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.35,
+  "sca": -0.1,
+  "adj_composite": 2.05,
+  "market_composite": 2.82,
+  "adj_gap": -0.77,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -33.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.91,
+    "pe": 4.9,
+    "price": 4,
+    "desc": "EPS -63.1%/yr (worst year FY06-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.39,
+    "pe": 5.9,
+    "price": 38,
+    "desc": "EPS -2.5%/yr (Q2 revenue growth + margin + buyback); P/E at its 1.2-yr median"
+   },
+   "BULL": {
+    "eps": 6.39,
+    "pe": 6.5,
+    "price": 42,
+    "desc": "EPS -2.5%/yr (FY06-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 36.13,
+    "pe": 7.3,
+    "price": 264,
+    "desc": "EPS +131.9%/yr (best 2-yr run FY06-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 103.1,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 103.1,
+   "adj_gap": -0.63,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 103.1,
+   "adj_gap": -0.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 103.1,
+   "adj_gap": -0.75,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 103.1,
+   "adj_gap": -0.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 103.1,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 16.1,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 103.1,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -33.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MPC (retrospective, 2012-09-28) ✕ AVOID — Ratio B infx (92.7% downside to Bear $4 / +-23.1% upside to Bull $42) | Adj composite 2.05 vs market 2.82: gap -0.77 [OVERVALUED] | +103% above the EPP floor $27 (4x FY12E $6.72) | Conservative 2-yr case: -33.2% total (-16.6%/yr) | At 8.1x FY12E the 15% hurdle price $72 sits above the BULL case; refinery throughputs -2.4% and revenues -2.5% in Q2 2012, forward revenues -2.5% (Q2 2012 revenue growth, as reported); no theme in the registry is live for a refining, fuel retail and pipeline company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "MPC9",
+   "published": "2012-02-29",
+   "filed": "2012-02-29 15:01 ET (during the session)",
+   "title": "Marathon Petroleum FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312512088690/d260652d10k.htm"
+  },
+  {
+   "id": "MPC7",
+   "published": "2012-02-01",
+   "filed": "2012-02-01 07:26 ET (before the open)",
+   "title": "Marathon Petroleum Q4 2011 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312512033274/d292898dex991.htm"
+  },
+  {
+   "id": "MPC5",
+   "published": "2011-09-22",
+   "filed": "2011-09-21 16:21 ET (after the close)",
+   "title": "Marathon Petroleum S-4 of 2011-09-21 (exchange of the notes)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312511253290/d234219ds4.htm"
+  },
+  {
+   "id": "MPC10",
+   "published": "2012-05-01",
+   "filed": "2012-05-01 07:54 ET (before the open)",
+   "title": "Marathon Petroleum Q1 2012 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312512198426/d343248dex991.htm"
+  },
+  {
+   "id": "MPC11",
+   "published": "2012-07-31",
+   "filed": "2012-07-31 07:18 ET (before the open)",
+   "title": "Marathon Petroleum Q2 2012 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312512324088/d387650dex991.htm"
+  },
+  {
+   "id": "MPC1",
+   "published": "2011-05-27",
+   "filed": "2011-05-26 16:43 ET (after the close)",
+   "title": "Marathon Petroleum Form 10, Amendment No. 5, exhibit 99.1 (information statement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312511151775/dex991.htm"
+  },
+  {
+   "id": "MPC8",
+   "published": "2012-02-08",
+   "filed": "2012-02-07 16:37 ET (after the close)",
+   "title": "Marathon Petroleum 8-K of 2012-02-07: accelerated share repurchase agreement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312512043826/d296305d8k.htm"
+  },
+  {
+   "id": "MPC2",
+   "published": "2011-07-01",
+   "filed": "2011-07-01 09:22 ET (before the open)",
+   "title": "Marathon Petroleum 8-K of 2011-07-01: the completed spin-off",
+   "url": "https://www.sec.gov/Archives/edgar/data/1510295/000119312511179960/d8k.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2012-09-28",
+   "title": "Yahoo Finance daily prices, Marathon Petroleum common stock (NYSE: MPC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MPC/history",
+   "supports": "close $54.59 as traded on AS_OF, the range of 52 weeks, realized vol, beta, the 1.2-yr P/E distribution from the listing (2011-07-01)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}
