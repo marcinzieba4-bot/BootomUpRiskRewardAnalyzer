@@ -103527,9 +103527,97 @@ holds "$4.5B pre-tax M&A net gains, primarily from Prolec GE" (the Q1 2026 relea
 
 <!-- end of RHM -->
 
-## ORLY (O'Reilly Automotive, Inc.): the hundred-and-sixty-fifth ticker, in staging
+## ORLY (O'Reilly Automotive, Inc.): the hundred-and-sixty-fifth ticker, in staging, 2008-2009
 
-<!-- ORLY section: in progress -->
+The ORLY series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/ORLY.json`), generator
+(`retro/generators/orly/gen_orly.py`), builder (`retro/build_orly.py`, the TGT builder on a calendar year) and engine (`retro/templates/orly_engine.py.tmpl`, the LOW signal
+layout). The method is still r2. No fact, parameter, outcome or finding of another ticker enters an ORLY model, and neither does any 2026 analysis in the repository.
+
+```bash
+python3 -I retro/generators/orly/gen_orly.py --filings <dir> --check       # the docstring lists the downloads
+python3 retro/build_orly.py --weekly 2008-01-01 2009-12-31                  # 105 dates, 2008-01-04 .. 2009-12-31, none refused
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ORLY/20*/ --no-index
+python3 retro/generators/orly/controls_orly.py                              # one altered value per dated fact
+python3 retro/generators/orly/sens_orly.py <scratch>                        # how far each call moves the classes
+for c in 2008-02-25 2008-03-03 2008-04-23 2008-07-11 2008-07-25 2008-10-31 2009-02-20 2009-03-02 2009-05-01 2009-07-31 2009-10-30 2010-01-01; do python3 retro/tools/firewall.py $c ORLY; done
+```
+
+Read, by script and in excerpts: the 10-Ks of FY1997 to FY2008, the 8-Ks and 10-Qs of July 2006 to December 2009, the 8-Ks of February 2005 to June 2006, and the merger filings of 2008 (425, S-4, 424B3: no
+O'Reilly forecast in numbers). `www.sec.gov` served every document to the generic client name. 293 strings pass `verbatim.py`. Decided on 2026-12-24, before any ORLY outcome was computed:
+
+- **Prices.** Yahoo's later split factor is undone by rule. The result matches the 10-Ks' tables of quarterly high and low sale prices of 1997-2008 to the cent in 94 of 96 cases. The two others:
+  the low of Q1 1999 ($12-5/8 printed, $18.63 in the series before the 2005 split, so probably a misprint) and the high of Q1 2007 ($35.20 against $35.72). For 2009, two S-8s print the price of
+  2009-03-10 and 2009-05-18, both matched. Every per-share figure used comes from a filing printed after the two-for-one split of June 2005, so no split record is needed.
+- **Release dates: EDGAR's acceptance governs** (the SCHW and AVGO rule). Each release was announced for "after 5:30 p.m. Central" on a named evening, but its 8-K came up to three trading days later. Four 8-Ks were accepted
+  during a Friday session (Q3 and Q4 FY08, Q1 and Q2 FY09) and two after a Thursday's close (Q2 FY08, Q3 FY09); each of those six meets that Friday's close. Q4 FY07 was released on 2008-02-19 and counts
+  from 2008-02-25. This can only lag, and dating by the evening moves no class.
+- **History.** Each 10-K prints ten years, and no year is restated from one to the next, so a vintage is one filing. A Q4 release adds its year and the oldest year leaves ("Adding dates", step 4).
+- **EPS** is diluted, before the 2004 accounting change, at the company's own figure where it publishes one without one-off items: 2004 $1.09 and 2005 $1.41 (reported $1.05 and $1.45; Q4 2005 release),
+  2008 $1.64 (reported $1.48; Q4 FY08 release). The $0.16 of 2008 is the CSK purchase: debt prepayment, an unused bank facility, tax adjustments, a vacation-policy charge, and $0.03 of trade-name amortization.
+  The amortization recurs, but only until the CSK stores are converted, and the company publishes no figure that keeps it in. The guides of 2008 and 2009 are read on the same basis. EPS as reported throughout moves no class.
+- **Guides.** The releases guide EPS and comparable store sales, never total sales or a margin. EPS: FY08 $1.81-1.85 (2008-04-23), $1.57-1.61 (2008-07-25), $1.56-1.60 (2008-10-31); FY09 $1.83-1.87 (2009-02-20),
+  $1.92-1.96, $2.09-2.13 and $2.21-2.25 (2009-10-30). The first FY08 range, $1.84-1.88, was given on a call and first filed in the release that lowered it, so FY07's $1.67 stands to 2008-04-18.
+  No filing gives a figure for FY07, so FY06's $1.55 stands to 2008-02-22. Next-quarter EPS and comparable-store ranges are shown and drive nothing.
+- **CSK Auto stays in the growth as published** (the AVGO, FCX and NVDA rule). With no sales guide, BASE takes the latest quarter's sales growth: +67.9%, +84.5%, +80.1% and +77.6% from Q3 FY08 to Q2 FY09, against
+  consolidated comparable store sales of -0.8% to +5.7%. BASE is then +65% to +82%/yr, a figure the method produces and no filing supports: the Q3 2008 10-Q puts that quarter's pro forma growth at +0.6%.
+  **This is the call the batch leans on most: 29 classes** (table below).
+- **The purchase is text,** each step from the first 8-K that states it: proposal (2008-02-01), standstill (2008-02-11), agreement (2008-04-02), antitrust clearance, exchange offer, closing (2008-07-11, accepted
+  15:38 ET that Friday), credit facility (2008-07-17). It reaches no parameter before the prints that contain it.
+- **The share count grows,** so the buyback term is negative: -3.3%/yr over 1997-2006, -3.2% over 1998-2007 and -2.5% over 1999-2008. No dividend.
+- **Thresholds by rule T** over 1997-2006, from the ten-year tables and the balance sheets:
+
+  | Signal | 1997-2006 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | comparable store sales | 6.8, 6.8, 9.6, 5.0, 8.8, 3.7, 7.8, 6.8, 7.5, 3.3 % | 0 / 3 / 7 / 10 % |
+  | gross margin change | 70, -70, 129, -16, -14, -67, 6, 90, 46, 46 bp | -170 / -70 / 30 / 130 bp |
+  | sales growth | 22.1, 94.8, 22.4, 18.1, 22.7, 20.2, 15.2, 13.9, 18.8, 11.6 % | 4 / 12 / 20 / 95 % |
+  | inventory less sales | 11.3, 25.2, -2.9, 8.5, -2.3, -7.6, -5.2, 5.5, -2.7, 0.5 pp | 51 / 25 / -1 / -8 pp |
+  | operating margin change | 59, -249, 97, -9, 31, 11, 39, 8, 128, 2 bp | -520 / -250 / 20 / 130 bp |
+
+  1998, the year of the Hi/LO purchase, sets the widest marks. 2004's margin changes are measured against the table's pro forma 2003, on the inventory method adopted in 2004.
+- **Operating margin as reported.** No adjusted margin is published. Q4 FY08 includes a one-time $9.6 million vacation charge (about 86 bp). Without it the change would be about -245 bp, BASE instead of BEAR on 2009-02-20 to 2009-04-24; no class moves, as
+  the test with every signal at XBULL shows.
+- **The pre-announcement of 2008-01-14** (Q4 FY07 comparable store sales +2.1% against a guide of 4-6%) is dated words, not a print (the TGT and WMT reading).
+- **Durability: DURABLE, risk 2** (the LOW, TGT and HD precedent), on the 10-Ks' own words. No theme in `taxonomy_eras.json` is live for an auto parts chain in 2008-2009, so the watch list is empty.
+- **Adds nothing:** the 10-K/A of June 2008, the trading-plan, swap, supplemental-indenture and director 8-Ks, and the notices of release dates.
+- **Anachronism list:** six names (O'Rewards, VIP Parts, Tires, Bond Auto Parts, Bennett Auto Supply, Mayasa, Vast-Auto), dated by EDGAR full-text search under O'Reilly's CIK. **The other tickers' models were not
+  searched for them:** `git grep` over them did not finish in this partial clone, and GitHub's code search does not index them. The merge should run that search in a full clone.
+
+**Checks.** `run` passes on 105 of 105 dates; two carry a warning (2009 and 2010 in the merger agreement's own forecast). `leak_scan --show 9999`: 0 hits. `forward_refs`: 2, that same forecast. `selftext`: 0 misses.
+Controls: 31 altered facts, none changes an earlier date, 30 change the first weekly date on or after publication, one was superseded before 2008. Firewall: 0 files changed at all twelve cutoffs above.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and BUY on all 105 dates.** The multiple runs from 12.2x (2008-07-03) to 21.2x (2009-07-24), the 1st to 77th percentile of a window whose median is 18.7-20.5x. The EPP floor is 14-16x, and 21 dates close at or below it.
+- **BASE** is +7.5%/yr, +5.0%, +2.2% and +6.3% before the CSK quarters, +65% to +82% in them, and +10.7% from the Q3 FY09 print. BULL and XBULL are lifted to it where it is higher.
+- **The high multiples of 2009 are carried by that growth.** At 17-21x (February to July 2009) the class would mostly be RICH without it.
+- Two dates have a robustness variant that is not CHEAP (2008-02-26 and 2008-03-20).
+
+How far each call moves the classes (105 dates re-run with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| comparable store sales as the growth of the five quarters CSK swells | 29 (22 to RICH, 7 to FAIR; 2008-10-31 to 2009-07-31) | 6 |
+| pro forma +0.6% for Q3 FY08, comparable store sales after it | 28 (22 to RICH, 6 to FAIR) | 6 |
+| comparable store sales as the growth of every quarter | 29 | 6 |
+| no EPS guide, the last full year's figure standing | 10 (to RICH, from 2009-10-30) | 10 |
+| every data signal at its BEAR value | 31 (30 to RICH, 1 to FAIR) | 0 |
+| comparable store sales as the growth of every quarter and every data signal at BEAR | 86 (to RICH) | 6 |
+| EPS as reported throughout; the 2009 guides alone as reported | 0 | 0 |
+| releases dated by the evening announced | 0 | 0 |
+| a five-year P/E window | 0 | 0 |
+| EPP floor at the 10th-percentile P/E | 0 | 0 |
+| no share-count term | 0 | 0 |
+| every data signal at its XBULL value | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- CSK left in the growth, which holds 29 classes at CHEAP. The rule predates this ticker, but the builder knows how the purchase and the share price went;
+- the signal set, taken from LOW, and DURABLE rather than CYCLICAL (the class label only);
+- the company's EPS without the CSK charges, trade-name amortization included (no class);
+- dating by acceptance rather than by the announced evening (no class).
+
+**For the next range (2010-2013).** Start at the Q4 FY09 release and the FY2009 10-K (both early 2010). Append prints, guides and a vintage in a second generator that loads this sheet. Check that the 10-K still prints ten
+years on one basis, and decide again whether the adjusted EPS leaves out only charges of the purchase. The growth note on CSK ends with Q3 FY09. The builder has no encoding for sales or margin guides, buybacks as text
+of their own, withdrawals or theme events.
 
 <!-- end of ORLY -->
 
