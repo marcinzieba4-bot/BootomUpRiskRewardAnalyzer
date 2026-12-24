@@ -110769,7 +110769,7 @@ builder refuses a split, a listing change, a restated print, an excluded latest 
 
 <!-- end of CSCO -->
 
-## NOW (ServiceNow, Inc.): the hundred-and-seventy-third ticker, in staging, 2008-2021, from its 2012 listing, built 2012-06-29 to 2021-12-31 (2008 to 2012-06-22: every date refused)
+## NOW (ServiceNow, Inc.): the hundred-and-seventy-third ticker, in staging, 2008-2026, from its 2012 listing, built 2012-06-29 to 2026-12-18 (2008 to 2012-06-22: every date refused)
 
 The NOW series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet (`retro/facts/NOW.json`, generated from the
 filings by `retro/generators/now/gen_now.py`), builder (`retro/build_now.py`: a gate, then the models) and engine (`retro/templates/now_engine.py.tmpl`, method r2's
@@ -111053,6 +111053,118 @@ The hindsight results are in `staging/retrospective/NOW/FINDINGS.md` (computed a
 - `ENGINE_TWO_YEARS` in the builder rewrites two engine comments that name the EPS years: extend it;
 - whether each release gives an outlook in figures, and whether it states adjusted growth or only the currency effect;
 - GENAI (2022-11-30) and GLP1 (2023-08-08) need scope readings from the company's own words; the release tables are in millions.
+
+### NOW 2022-2026: 259 dates, on $1.13 to $6.84 (then $1.67 after a split); the P/E window still holds 2020-2021
+
+259 weekly dates, 2022-01-07 to 2026-12-18, none refused. Same method (r2), signals, weights and rule-T thresholds. The 497 earlier models rebuild byte for byte.
+
+```bash
+python3 retro/tools/edgar.py fetch 1373715 <dir> --from 2022-01-01 --to 2026-12-19 --forms 10-K 10-Q 8-K 8-K/A
+python3 -I retro/generators/now/gen_now_2022.py --filings <dir>             # after gen_now.py and gen_now_2018.py: asserts every earlier fact unchanged, then appends
+python3 -I retro/tools/verbatim.py <dir>/checklist_now_2022.json            # 767/767
+python3 retro/build_now.py --weekly 2022-01-03 2026-12-18                   # 259 built (split a parallel build at a week's end only)
+python3 retro/generators/now/controls_now.py <scratch> --from 2022-01-01 --part 1/24      # ... 24/24: 174 controls
+python3 retro/generators/now/sens_now.py <scratch> --part 1/21              # ... 21/21: the table below (--range for the earlier ranges)
+python3 retro/tools/firewall.py <cutoff> NOW                                # the 30 cutoffs below
+```
+
+**What the outputs can and cannot tell.** The class is CHEAP on 238 of 259 dates and the tier BUY on 258. **Read that as "far below its own 2020-2022 multiple", not as "cheap on earnings".**
+
+- **Why.** GAAP EPS grew from $0.59 (2020) to $8.35 before the split (2025), from almost nothing. The window keeps the days of 2020-2022, at 214x to 958x. The scenarios put those multiples on today's larger EPS.
+- **On the last date** (2026-12-18, $79.49, 47.6x) the bear case is $115.73, 69x earnings and above the price. The floor is $255.51, at 153x. The price is below the bear case on 76 dates and at or below the floor on 141.
+- **BULL** is the EPS growth rate since 2020: +65% to +92% a year. **BASE** falls to -6% to -20% a year from 2026-04-24, because the margin guide falls below 2025's margin. Neither moves the class.
+- The class still says where the price sits in its own range. FAIR marks the high of September 2024 to January 2025 (18 dates).
+- **How firm CHEAP is:** a five-year window moves no class, a three-year window 12, the last year's days alone 56. The labels rest on the long window, as r2 prescribes.
+
+**Calls made before any class was computed**
+
+- **Every year tested** on its own Q4 release and again on its 10-K:
+
+  | Year | GAAP diluted | Listed one-offs | Used |
+  |---|---|---|---|
+  | 2021 | $1.13 | $21M of charges (deal costs, a note loss) against $230M of net income | yes |
+  | 2022 | $1.60 | $24M of deal costs against $325M | yes |
+  | 2023 | $8.42 | **$1,050M tax benefit from a released valuation allowance** | **no: mirror test.** $1,731M of net income is $681M without it |
+  | 2024 | $6.84 | $50M (deal costs, legal settlements) against $1,425M | yes |
+  | 2025 | $1.67 | $250M (deal costs, severance, contract termination, an impairment) against $1,748M | yes |
+
+  - 2023 is out as 2019 was: no filing prints its EPS without the tax benefit alone, and the non-GAAP $10.78 also removes stock-based compensation. 2022's $1.60 stands through 2024, and 2023's own days leave the window.
+  - The test counts every line of the reconciliation that does not recur each year. Charges are taken before tax.
+- **Ten years of history, also between a Q4 release and its 10-K** (the ORLY, PANW and UBER reading). Fiscal 2011 leaves with the Q4 2021 release, so no growth rate starts at its $0.08. Other builders let the history hold eleven years for those days: 0 classes.
+- **BASE: the next quarter's subscription revenue guide in constant currency.** All 20 releases give the range and state that growth. From October 2025 the stated rate also leaves out currency hedges.
+- **The guided margin step** applies on every date from 2022-01-28, as the guide and the last year's margin are both above zero: 5% on 2021's 4.36%; 7-8% on 4.90%; 12-12.5% on 8.49%; 14% on 12.42%; 15%, then 11% and 10% on 13.74%.
+  The step of 2026 is negative from the Q1 release, after the Armis purchase. It stands as the frozen engine gives it.
+- **Purchases stay in the guides** (the CRM rule for Informatica). Moveworks closed on 2025-12-15, Veza on 2026-03-02 and Armis on 2026-04-20. The releases put about 1 point of 2026 growth on Moveworks and 1.25 on Armis: without them 0 classes move. The announcements change no guided number, so they add nothing on their own days.
+- **The 5-for-1 split** (`splits`, the ORLY encoding). The board's approval is in the Q3 2025 release (counts from 2025-10-30), the shareholders' in the 8-K of 2025-12-05 (counts from 2025-12-08). From 2025-12-18, the first day of trading on the new basis and Yahoo's split date, every per-share figure published earlier
+  is divided by five and every share count multiplied, each by the date of its own filing. Texts quoted from before say so. The FY2025 10-K prints 2023-2025 on the new basis, rounded to a cent (2024 $1.37 against $6.84 / 5 = $1.368). Class and tier are the same on both sides ($865.06 on 2025-12-12, $155.31 on 2025-12-19).
+- **GENAI (2022-11-30): on the watch list from the FY2024 10-K** (2025-01-31 on), the first to name AI rivals: "AI powered automation solutions that compete with our products and services". ServiceNow sells the theme's "software seats". A theme joins only from a company filing that names it as a competitive risk (the MSFT, CRM and ADBE rule).
+  - The FY2021 10-K names AI only in its own products. The FY2022 and FY2023 10-Ks name it as a development that "may disrupt the enterprise software marketplace" and that ServiceNow must keep pace with. No rival is named, so it stays off the list. This is the closest reading of the range; it moves text only, no class.
+  - Company-acknowledged, no market read; the factor pair nets to zero.
+- **GLP1 (2023-08-08): out of scope.** No 10-K uses its words. The other themes stay out: the FY2021 10-K's "greenhouse" is its own emissions goal, the FY2025 10-K's "streaming" a kind of data. DURABLE, risk 2: each 10-K names a season in signings, no cycle.
+- **Repurchases** (display): the first programme, $1.5 billion, from the 8-K of 2023-05-16; $3 billion more in January 2025 and $5 billion in January 2026. Each release's sentence is quoted from its own day. They reach BASE through the diluted shares. No dividend.
+- **Adds nothing:** the 8-K/A of 2026-10-28 (data tags only), the credit agreement, commercial paper and term loan of April 2026, the notes of May 2026, the resale prospectuses, and the officer, vote and bylaw 8-Ks.
+- **Names:** "Moveworks" (2025-03-10) and "ServiceNow Otto" (2026-07-23) join the anachronism list. No fact sheet, builder or template of another ticker holds them; the stored models of other tickers were not searched.
+
+**Read:** 20 releases and 5 10-Ks, by script on labelled rows and in short excerpts; the item text of the 8-Ks; the 10-Qs' repurchase tables and their sentences on AI and competition. **Not read:** the rest of the 10-Qs and 10-Ks, proxy statements, the S-4, conference calls and the investor presentations. Source ids `NW49`-`NW75`.
+
+**Results (no outcome consulted).** CHEAP 238, FAIR 18, RICH 3; BUY 258, ACCUMULATE 1.
+
+| | CHEAP | FAIR | RICH | EPS | P/E | BASE a year |
+|---|---|---|---|---|---|---|
+| 2022 to 01-21 (3) | 0 | 0 | 3 | $0.59 | 861-960x | +13% |
+| 2022 from 01-28 (49) | 49 | 0 | 0 | $1.13 | 302-517x | +34% to +37% |
+| 2023 (52) | 52 | 0 | 0 | $1.13, then $1.60 | 259-442x | +34%, then +49% to +58% |
+| 2024 (52) | 38 | 14 | 0 | $1.60 | 411-703x | +46% to +58% |
+| 2025 to 01-24 (4) | 0 | 4 | 0 | $1.60 | 640-703x | +49% |
+| 2025 from 01-31 (48) | 48 | 0 | 0 | $6.84 ($1.368 after the split) | 106-153x | +26% to +28% |
+| 2026 to 04-17 (16) | 16 | 0 | 0 | $1.368, then $1.67 | 50-108x | +25% to +26% |
+| 2026 from 04-24 (35) | 35 | 0 | 0 | $1.67 | 45-95x | -6% to -20% |
+
+- The last date, 2026-12-18, is **CHEAP / BUY**: $79.49, ratio B -0.02 (the price is below the bear case), gap +0.73.
+- One class holds under all eight robustness variants on 238 of 259 dates.
+
+Checks:
+- **Verbatim** 767/767. Every year-ago column equals that quarter's own release within the rounding of $1 million; every Q4 release's year equals its 10-K.
+- **Prices:** 25 year-end values of the performance graphs and 25 monthly average repurchase prices (July 2023 to March 2026, each on its filing's share basis) match.
+- **Validation** 259 of 259. The warnings are share counts such as 0.2030 read as years.
+- **Leak scan** 20 hits in 1,958,741 pairs over all 756 models, none a leak: closing prices, P/E percentiles and trading-day counts that equal a later figure, and one sentence of the builder's own about 2012's share count; positive control 756 of 756. **Forward references:** 2, both "the Q1 (Q2) 2026 guide" in the release that gives it. **Self-text:** 63 misses in 1,047 tokens: the source prefix "NW", method words, and sums of two deferred revenue lines.
+- **Controls** 174, none changes an earlier date. 168 move the first weekly date on or after publication. The other six are full-year figures of the Q4 2023, Q4 2024 and Q4 2025 releases, which the 10-K replaces by the next weekly date.
+- **Firewall:** 0 refusals changed, 0 files changed, no planted text at 30 cutoffs: 2022-01-01, the 25 source dates, the live dates of GENAI and GLP1, the first day after the split, and 2026-12-19.
+- Every date folder holds the same files. Models of each vintage, and of both sides of the split, were read by eye.
+
+Sensitivity (each call changed alone, the 259 dates reclassified offline; no outcome consulted):
+
+| Call changed | Classes | Tiers |
+|---|---|---|
+| 2023 kept, at $8.42 or at $3.31 (GAAP less the tax benefit, derived) | 18 (all FAIR to CHEAP) | 0 |
+| the company's non-GAAP EPS from 2015 | 8 | 1 |
+| **no guided margin step, or as the signal only** | **19 (16 FAIR to RICH)** | 0 |
+| BULL and XBULL at BASE's rate | 0 | 3 |
+| a five-year P/E window | 0 | 0 |
+| a three-year P/E window | 12 (9 FAIR to RICH) | 0 |
+| **the last year's days only** | **56 (44 CHEAP to FAIR, 5 to RICH)** | 1 |
+| 2023's own days kept in the window, on $1.60 | 0 | 0 |
+| BASE on the latest total growth in constant currency | 1 | 0 |
+| BASE on the latest subscription growth as reported | 1 | 0 |
+| BASE on the fiscal-year subscription guide | 0 | 0 |
+| every growth as reported, no constant currency | 0 | 0 |
+| the 2026 guides without Moveworks and Armis | 0 | 0 |
+| no share term at all | 1 | 0 |
+| an eleven-year history before each 10-K | 0 | 0 |
+| rule T without fiscal 2008 | 3 | 0 |
+| scenario EPS to four decimals | 0 | 0 |
+| every data signal at BEAR / at XBULL | 21 / 21 | 0 / 0 |
+
+Judgement calls that could carry hindsight (the builder knows how the stock did, and chose before any class was seen):
+- 2023 excluded and 2022's $1.60 kept through 2024: an existing test with a wide margin;
+- the ten-year window kept although its multiples come from years of tiny EPS (no rule cuts it);
+- the frozen margin step, both ways; purchases left in the guides;
+- GENAI off the watch list until the FY2024 10-K (text only), and never re-filed as an exposed business, as no dated evidence in the registry prices it for ServiceNow;
+- the calls kept from the earlier ranges, above all the non-GAAP EPS unused.
+
+The hindsight results are in `staging/retrospective/NOW/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+**To extend (2027 on):** the Q4 2026 release (January 2027): test 2026 for one-offs, among them $367M of gains on strategic investments and a $51M tax benefit in its first nine months ($1,044M of net income). 2020's days leave the ten-year window only in 2030.
 
 <!-- end of NOW -->
 
