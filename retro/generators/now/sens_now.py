@@ -2,20 +2,23 @@
 """How far each NOW judgement call moves the classes: rebuild a range's dates with one encoding changed (in memory, into a scratch folder) and
 classify offline with retro_tool's own classifier. No outcome is read.
 
-    python3 retro/generators/now/sens_now.py <scratch-out> [--part K/N] [--only 1,2] [--range 2018-01-01 2021-12-31]     # the default range
+    python3 retro/generators/now/sens_now.py <scratch-out> [--part K/N] [--only 1,2] [--range 2022-01-01 2026-12-18]     # the default range
+    python3 retro/generators/now/sens_now.py <scratch-out> [--part K/N] --range 2018-01-01 2021-12-31       # the second range's table
     python3 retro/generators/now/sens_now.py <scratch-out> [--part K/N] --range 2012-06-29 2017-12-31       # the first range's table
 """
-import collections, contextlib, copy, io, json, os, re, runpy, shutil, sys, types
+import collections, contextlib, copy, functools, io, json, os, re, runpy, shutil, sys, types
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 sys.path.insert(0, os.path.join(REPO, "retro"))
 import build_now as B  # noqa: E402
 import retro_tool as T  # noqa: E402
+T.chart = functools.lru_cache(None)(T.chart)                  # read once: the builder and the classifier only read them
+T.load_taxonomy = functools.lru_cache(None)(T.load_taxonomy)
 OUT = sys.argv[1]
 K, N = (int(x) for x in (sys.argv[sys.argv.index("--part") + 1] if "--part" in sys.argv else "1/1").split("/"))
 F0 = json.load(open(B.FACTS, encoding="utf-8"))
 ENG = open(B.ENGINE, encoding="utf-8").read()
 RAW, SPX = B.load_series("NOW"), B.load_series("^GSPC")
-START, END = sys.argv[sys.argv.index("--range") + 1:][:2] if "--range" in sys.argv else ("2018-01-01", "2021-12-31")
+START, END = sys.argv[sys.argv.index("--range") + 1:][:2] if "--range" in sys.argv else ("2022-01-01", "2026-12-18")
 DATES = [d for d in B.dates_of(START, END, F0, RAW, SPX) if not B.gate(d, F0, RAW)]
 ONLY = [int(x) for x in sys.argv[sys.argv.index("--only") + 1].split(",")] if "--only" in sys.argv else []     # variant numbers
 TAX = T.load_taxonomy()
@@ -156,7 +159,7 @@ def eps(v_):
     return fn
 
 
-NONGAAP = {2015: 0.40, 2016: 0.70, 2017: 1.19, 2018: 2.49, 2019: 3.32, 2020: 4.63}     # as each year's own Q4 release prints it
+NONGAAP = {2015: 0.40, 2016: 0.70, 2017: 1.19, 2018: 2.49, 2019: 3.32, 2020: 4.63, 2021: 5.92, 2022: 7.59, 2023: 10.78, 2024: 13.92, 2025: 3.51}     # as each year's own Q4 release prints it
 
 
 def nongaap(f):
@@ -171,7 +174,7 @@ def nongaap(f):
             a["eps_kept"] = NONGAAP[a["fy"]]
 
 
-ANY = [("    assert sorted(eps_hist) in ([2011], [2011, 2020]) or ASU_ONE_OFF, (as_of, sorted(eps_hist))\n", "")]
+ANY = [("    assert sorted(eps_hist) in EPS_YEARS or ASU_ONE_OFF, (as_of, sorted(eps_hist))\n", "")]
 ENG2 = [("            assert engine.count(a_) == 1, a_\n", "")]
 NG_MOD = [('usable = a["eps_gaap"] > 0 and one_off_check(a)', 'usable = "eps_kept" in a'),
           ('y: a["eps_gaap"]}} if usable', 'y: a["eps_kept"]}} if usable')] + ANY
@@ -236,8 +239,79 @@ V18 = [
     ("BASE on the fiscal-year subscription guide's growth", lambda: run(facts_with(guides18(fy_guide)))),
     ("every growth as reported, no constant currency", lambda: run(facts_with(cc_as_reported))),
     ("the 2017 balances of Q1-Q3 at an estimated Topic 606 level", lambda: run(facts_with(ago_606))),
-] if START >= "2018" else []
-V = V18 + [
+] if "2018" <= START < "2022" else []
+
+
+def keep_2023(eps_):
+    """2023 kept in the history at a given EPS (on its own share basis), instead of excluded by the mirror test."""
+    def fn(f):
+        for v in f["history_vintages"]:
+            if v["eps_excluded"].pop("2023", None):
+                v["eps_sources"]["2023"] = v["excluded_sources"].pop("2023")
+                v["eps_normalized"] = dict(sorted({**v["eps_normalized"], "2023": round(eps_ / 5, 2) if v["fy_label"] == "FY25" else eps_}.items()))
+        for p in f["prints"]:
+            if p["quarter"] == "Q4 2023":
+                a = p["fy_actual"]
+                a.pop("excluded_note")
+                a.update(eps_gaap=eps_, normalization="variant", one_off_test={"items_k": {}, "benefits_k": 0, "charges_k": 0, "net_income_k": 1, "mirror_fails": False, "charges_fail": False})
+    return fn
+
+
+def nongaap22(f):
+    """Every year from 2015 at the company's non-GAAP EPS, as its own Q4 release prints it (2025's after the split)."""
+    for v in f["history_vintages"]:
+        for y in sorted(set(v["eps_excluded"]) | set(v["eps_normalized"])):
+            if int(y) in NONGAAP:
+                src = v.get("excluded_sources", {}).pop(y, None) or v["eps_sources"].get(y) or v["sources"][0]
+                v["eps_excluded"].pop(y, None)
+                v["eps_sources"][y] = src
+                new = v["fy_label"] == "FY25" and y in ("2023", "2024")
+                v["eps_normalized"][y] = NONGAAP[int(y)] / 5 if new else NONGAAP[int(y)]
+        v["eps_normalized"] = dict(sorted(v["eps_normalized"].items()))
+    for p in f["prints"]:
+        a = p.get("fy_actual")
+        if a and a["fy"] in NONGAAP:
+            a["eps_kept"] = NONGAAP[a["fy"]]
+
+
+def no_deals(f):
+    """The 2026 guides without the growth the releases ascribe to Moveworks (about 1 point) and Armis (about 1.25)."""
+    for g in f["guides"]:
+        less = {"Q1 2026": 1.0, "Q2 2026": 1.25, "Q3 2026": 1.25, "Q4 2026": 1.25}.get(g["quarter"])
+        if less:
+            g["cc_growth_pct"] = [x - less for x in g["cc_growth_pct"]]
+
+
+def window(years):
+    return module([("d > minus_years(as_of, 10) and d >= h", f"d > minus_years(as_of, {years}) and d >= h")])
+
+
+CAGR22 = [("_CAGR_ALL         = _cagr(EPS_NORM[_FY[0]], EPS_NORM[_FY[-1]], _FY[-1] - _FY[0]) if len(_FY) > 1 else None", "_CAGR_ALL         = None"),
+          ("_RUNS             = [_cagr(EPS_NORM[y - 2], EPS_NORM[y], 2) for y in _FY[1:] if y - 2 in EPS_NORM]", "_RUNS             = []")]
+V22 = [
+    ("2023 kept at its GAAP $8.42, no mirror test", lambda: run(facts_with(keep_2023(8.42)), mod=module(ANY))),
+    ("2023 kept at $3.31, GAAP less the tax benefit (derived; no filing prints it)", lambda: run(facts_with(keep_2023(3.31)), mod=module(ANY))),
+    ("the company's non-GAAP EPS from 2015", lambda: run(facts_with(nongaap22), mod=module(NG_MOD))),
+    ("no guided margin step at all", lambda: run(mod=module(NOSTEP))),
+    ("the guided margin as the signal only, no step in BASE", lambda: run(eng=engine(SIGONLY))),
+    ("BULL and XBULL at BASE's rate, no EPS CAGR or run", lambda: run(eng=engine(CAGR22))),
+    ("a five-year P/E window", lambda: run(mod=window(5))),
+    ("a three-year P/E window", lambda: run(mod=window(3))),
+    ("the last year's days only (one-year window)", lambda: run(mod=window(1))),
+    ("2023's own days kept in the window, on 2022's $1.60", lambda: run(mod=module([("    window = [d for d in window if fy(d) not in excluded]\n", "    window, eps = [d for d in window if fy(d) not in excluded or fy(d) == 2023], {**eps, **({2023: eps_hist[2022]} if 2022 in eps_hist else {})}\n")]))),
+    ("BASE on the latest quarter's total growth in constant currency", lambda: run(mod=latest_growth("cc_sales_pct"))),
+    ("BASE on the latest quarter's subscription growth as reported", lambda: run(mod=latest_growth("sub_pct"))),
+    ("BASE on the fiscal-year subscription guide's growth", lambda: run(facts_with(guides18(fy_guide)))),
+    ("every growth as reported, no constant currency", lambda: run(facts_with(cc_as_reported))),
+    ("the 2026 guides without the growth from Moveworks and Armis", lambda: run(facts_with(no_deals))),
+    ("no net share change at all", lambda: run(eng=engine([("BUYBACK           = _cagr(SHARES_HIST[_SY[-1]], SHARES_HIST[_SY[0]], _SY[-1] - _SY[0]) if len(_SY) > 1 else 0.0", "BUYBACK           = 0.0")]))),
+    ("an eleven-year history between a Q4 release and its 10-K", lambda: run(mod=module([("    if len(reported(h)) > 10:\n", "    if False:\n")] + ANY))),
+    ("rule T without fiscal 2008, the first change", lambda: run(eng=rule_t_without_2008()[0], mod=module([]))),
+    ("scenario EPS to four decimals instead of cents", lambda: run(eng=engine([("* (1 + g) ** 2, 2) for k, g in SCENARIO_CAGR.items()}", "* (1 + g) ** 2, 4) for k, g in SCENARIO_CAGR.items()}"), ("round(SCENARIO_EPS[k] * eps_mult, 2)", "round(SCENARIO_EPS[k] * eps_mult, 4)")]))),
+    ("every data signal at its BEAR value", lambda: run(eng=sigs("bear"))),
+    ("every data signal at its XBULL value", lambda: run(eng=sigs("xbull"))),
+] if START >= "2022" else []
+V = V22 or V18 + [
     ("diluted shares as published from fiscal 2011, one year a label", lambda: run(facts_with(shares(2011)))),
     ("the same, on the 18 months from June 2011 to December 2012", lambda: run(facts_with(shares(2011)), engine(HALF))),
     ("diluted shares from 2012", lambda: run(facts_with(shares(2012)))),
