@@ -6106,7 +6106,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   TXN (in progress)
 <!-- TXN notes end -->
 <!-- PLTR notes start -->
-  PLTR (in progress)
+  PLTR (Palantir Technologies Inc., CIK 0001321655, New York Stock Exchange, Nasdaq from 2024-11-26; in staging, 2024-02-07 to 2026-12-18, 150 dates): the stock lists on
+  2020-09-30. 665 dates before it have no close and 175 after it no full year of positive EPS (FY2018 to FY2022 are losses), so all are refused (`GATE.md`). Calendar years.
+  GAAP diluted EPS: FY2023 $0.09, FY2024 $0.19, FY2025 $0.63, all kept. FY2024 holds $131.3M of one-time stock appreciation rights costs; no full-year EPS without them is
+  published, so they stay in (13 classes on the derived $0.22). The adjusted EPS removes stock-based compensation, so neither it nor the adjusted guides are used.
+  BASE is the release's next-quarter revenue range on the year-ago quarter. Signals: revenue, deferred revenue (without customer deposits), gross margin, expense gap, operating
+  margin; rule T over FY2019-FY2023. DURABLE; GENAI is the company's own product and off the watch list. Multiples of 179x to 1,055x rest on last year's small EPS.
+  RICH 92, FAIR 57, CHEAP 1: RICH to 2025-11-05, then FAIR as growth guides and the $0.63 anchor lift the model. Tiers use a +111% to +165% slope: read the class.
+  Details: retro/README.md, "PLTR". `FINDINGS.md` and the outcomes are hindsight only.
+  *Status 2026-12-24:* 150 weekly dates, 2024-02-07 to 2026-12-18, 840 refused (every date before 2024-02-07). CHEAP 1, FAIR 57, RICH 92.
 <!-- PLTR notes end -->
 <!-- MRVL notes start -->
   MRVL (in progress)
