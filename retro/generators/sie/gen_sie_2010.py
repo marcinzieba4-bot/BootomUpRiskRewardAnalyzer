@@ -384,9 +384,9 @@ sentence("SI35", r"has adopted today with the approval of the Supervisory Board 
 SOURCES["SI35"].update(published="2012-08-02", filed=f"released 2012-08-02; 6-K accepted {accepted(DOCS['SI35'][0]):%Y-%m-%d %H:%M} German time")
 sentence("SI42", r"Siemens AG plans to carry out a share buyback of up to €4 billion in volume within the next up to 24 months")
 FACTS["events"] += [
-    {"published": "2012-08-02", "source": "SI35", "kind": "share buyback", "text": "a share buyback of up to €3 billion by the end of December 2012, announced on 2 August 2012"},
+    {"published": "2012-08-02", "source": "SI35", "theme": None, "kind": "share buyback", "text": "a share buyback of up to €3 billion by the end of December 2012, announced on 2 August 2012"},
     {"published": SOURCES["SI42"]["published"], "source": "SI42", "kind": "share buyback",
-     "text": "a share buyback of up to €4 billion within up to 24 months, announced on 7 November 2013"}]
+     "theme": None, "text": "a share buyback of up to €4 billion within up to 24 months, announced on 7 November 2013"}]
 ratio = sentence("SI41", r"for every ten \(10\) no-par value registered shares of Siemens AG .{0,120}? one \(1\) no-par value registered Share of OSRAM Licht AG")
 sentence("SI41", r"on \(the evening of\) July 5, 2013")
 FACTS["distributions"].append({

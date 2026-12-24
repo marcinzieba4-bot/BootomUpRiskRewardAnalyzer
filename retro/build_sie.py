@@ -151,7 +151,7 @@ def build(as_of, facts, raw, spx, engine, out):
     assert not splits, "a split needs its encoding first"
     events = [x for x in facts["events"] if h["published"] < x["published"] <= as_of]      # since the annual report in force, whose words replace them
     for x in events:
-        assert x["kind"] == "share buyback" and set(x) == {"published", "source", "kind", "text"}, (as_of, "an event with no encoding yet")
+        assert x["kind"] == "share buyback" and set(x) == {"published", "source", "theme", "kind", "text"}, (as_of, "an event with no encoding yet")
     excluded = {int(y) for y in h["excluded_years"]}
     # an excluded year is a reported one: as the latest year it leaves the EPS history, not the calendar
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h["excluded_years"]}

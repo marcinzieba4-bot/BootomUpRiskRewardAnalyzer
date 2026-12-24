@@ -9046,7 +9046,7 @@ try:
         f["dividends"].append({"published": later, "source": last["source"], "annual": 9.99, "note": "PLANTED"})
         for k in ("events", "splits", "distributions"):
             f[k].append({"published": later, "effective": later, "ratio": 10, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
-        f["events"].append({"published": later, "source": last["source"], "kind": "share buyback", "text": "PLANTED"})      # (SIE 2010-2013)
+        f["events"].append({"published": later, "source": last["source"], "theme": None, "kind": "share buyback", "text": "PLANTED"})      # (SIE 2010-2013)
     # </SIE firewall block>
     # <SU firewall block>
     # </SU firewall block>

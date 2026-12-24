@@ -3418,6 +3418,7 @@
   {
    "published": "2012-08-02",
    "source": "SI35",
+   "theme": null,
    "kind": "share buyback",
    "text": "a share buyback of up to €3 billion by the end of December 2012, announced on 2 August 2012"
   },
@@ -3425,6 +3426,7 @@
    "published": "2013-11-07",
    "source": "SI42",
    "kind": "share buyback",
+   "theme": null,
    "text": "a share buyback of up to €4 billion within up to 24 months, announced on 7 November 2013"
   }
  ],
