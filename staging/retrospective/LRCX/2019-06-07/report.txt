@@ -1,0 +1,160 @@
+
+════════════════════════════════════════════════════════════════════════
+  LRCX  ·  Lam Research Corporation  ·  $186.68  ·  RETROSPECTIVE as of 2019-06-07
+  Signal: ◎ ACCUMULATE   Ratio B: 0.80x   Adj gap: -0.18  [FAIRLY VALUED]
+  Point-in-time: 20 sources, latest published 2019-06-07; latest print Q3 FY19 (Apr 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenue, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Region                         FY2019E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Korea                         $  2.88  $ 2.88  $ 4.80    +0.00    +1.92
+    +54.5% revenue in FY18
+  Japan                         $  1.42  $ 1.42  $ 2.36    +0.00    +0.94
+    +80.7% revenue in FY18
+  China                         $  1.34  $ 1.34  $ 2.23    +0.00    +0.89
+    +74.4% revenue in FY18
+  Taiwan                        $  1.05  $ 1.05  $ 1.75    +0.00    +0.70
+    -33.3% revenue in FY18
+  United States                 $  0.62  $ 0.62  $ 1.03    +0.00    +0.41
+    +30.2% revenue in FY18
+  Southeast Asia                $  0.59  $ 0.59  $ 0.98    +0.00    +0.39
+    +94.4% revenue in FY18
+  Europe                        $  0.43  $ 0.43  $ 0.72    +0.00    +0.29
+    +69.4% revenue in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  8.33  $ 8.33  $13.87    +0.00    +5.54
+  FY2019E = FY18 $11.077B × (1 − 24.8%: the Q4 FY19 revenue guide (Q3 FY19 release), YoY, applied to the year (no FY19 revenue guide)); split pro rata to FY18 revenue by region (FY2018 10-K; one operating segment)
+  Q3 FY19 (Apr 24): revenue $2.439B -15.7% YoY (-3.3% QoQ); inventories -4.2%; R&D + SG&A +1.1%;
+  gross margin 44.05% (-196.4bp); operating margin 23.19% (-542.7bp); EPS $3.47 vs $4.33
+  Revenue: $2,439.0M against $2,892.1M a year earlier and $2,522.7M the quarter before; this year's revenue is under ASC 606, the year-ago quarter's under ASC 605 ('prior period amounts are not adjusted and continue to be reported in accordance with the historic accounting under ASC 605', Q1 FY19 10-Q); margins under U.S. GAAP for both quarters: the company's 'non-GAAP' ones (gross 45.1%, operating 25.1%) leave out the amortization of acquired intangible assets as well as the items it lists; inventories $1,622.2M against $1,693.1M a year earlier; diluted EPS $3.47 under U.S. GAAP against $4.33 a year earlier; the company's non-GAAP $3.70 also leaves out the amortization of the notes' discounts and of acquired intangible assets; the release gives no shipments; revenue by region: Korea 25%, Taiwan 23%, Japan 17%, China 17%, United States 9%, Southeast Asia 5%, Europe 4%; 'Deferred revenue and deferred profit at the end of the March 2019 quarter decreased to $441 million and $378 million'; company action: on March 4, 2019 Lam 'completed a public offering' of $2.5 billion of senior notes: '$750,000,000 aggregate principal amount of the Company’s 3.750% Senior Notes due March 15, 2026', '$1,000,000,000 aggregate principal amount of the Company’s 4.000% Senior Notes due March 15, 2029' and '$750,000,000 aggregate principal amount of the Company’s 4.875% Senior Notes due March 15, 2049'; the release: 'Lam’s March quarter results demonstrate strong execution in a challenging near-term industry environment'
+  Q4 FY19 outlook (Q3 FY19 release): 'Revenue $2.35 Billion +/- $150 Million' against Q4 FY18's $3,125.9M: -29.6% to -20% YoY; display only: under U.S. GAAP gross margin 45.4% +/- 1%, operating margin 25.3% +/- 1%, EPS $3.31 +/- $0.20; non-GAAP, before the amortization of acquired intangible assets, 45.5% +/- 1%, 26.0% +/- 1% and $3.40 +/- $0.20; no fiscal-year revenue, EPS or margin guide
+  On the history: Lam 'adopted ASC 606 on the first day of the current fiscal year, June 25, 2018, under the modified retrospective approach' and 'prior period amounts are not adjusted and continue to be reported in accordance with the historic accounting under ASC 605' (Q1 FY19 10-Q); without it the September 2018 quarter's revenue would be $2,082.4M, not $2,330.7M
+
+  FY2019E EPS check:  $8.330B × 28.4% pre-tax × (1−24.5%) ÷ 0.158B  =  $11.34  (FY2019E: no EPS guide in numbers, FY18's $13.17 stands)
+  FY2021E BEAR check: $8.330B × 28.4% ÷ 0.171B  =  $10.49  (scenario $0.72)
+  FY2021E BULL check: $13.870B × 28.8% ÷ 0.171B  =  $17.72  (scenario $19.55)
+  Every 1pp of pre-tax margin ≈ $0.399 EPS ≈ $5.78/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -81.0%   ≥-38.0%     ≥4.0%    ≥90.0%    -15.7%  ◦ BASE  ██░░
+  Gross margin change                 -3300.0bp  ≥-1570.0bp  ≥170.0bp  ≥1200.0bp  -196.4bp  ◦ BASE  ██░░
+  Opex growth less revenue             +22.0pp   ≤14.0pp    ≤7.0pp  ≤-73.0pp   +16.8pp  ⚠ BEAR  █░░░
+  Inventory growth less revenue        +95.0pp   ≤44.0pp   ≤-7.0pp  ≤-66.0pp   +11.5pp  ◦ BASE  ██░░
+  Operating margin change             -4920.0bp  ≥-2500.0bp  ≥-80.0bp  ≥3610.0bp  -542.7bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   1.97 / 4.00  (back-solved from $186.68 + 15% hurdle)
+  SCA adjustment:    +0.04  ·  EPP-distance adj -0.10  →  Adj composite 1.79  →  Gap -0.18  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY18 revenue +38.2%, gross margin 46.6%; Q3 gross margin 44.05% (-196bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.2x FY19E vs a 14.5x 10-yr ex-FY09 median (46th percentile of its own range)  (+0.07 × 25%  =  +0.018)
+    -  Growth vs own history: Q4 FY19 revenue guide (Q3 FY19 release) -29.6% to -20% vs a 35.0% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, short-term investments and restricted cash and investments of $6.4 billion, current portion of convertible notes, capital leases and commercial paper $964.1M, long-term debt and capital leases $3,801.5M (Q3 FY19), FY18 free cash flow $2.382B (net cash provided by operating activities $2,655.7M less capital expenditures and intangible assets $273.5M), dividend $4.40 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        -15.7%    -81.0%  -65.3%  Chipmakers cut or delay equipment orders
+  Gross margin change                 -196.4bp  -3300.0bp  -3103.6bp  Factory and field work run below capa…
+  Opex growth less revenue             +16.8pp   +22.0pp  +5.2pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue        +11.5pp   +95.0pp  +83.5pp  Inventory builds ahead of demand: wri…
+  Operating margin change             -542.7bp  -4920.0bp  -4377.3bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$89.12  (model)  /  $6.84 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: revenue went from -2.3% (Q2 FY19) to -15.7% YoY (Q3 FY19), -3.3% on the quarter before;
+  the bear case needs a downturn in gross margin (-196.4bp now)
+  and inventories (+11.5pp against revenue) giving way. A downturn shows up in the quarterly revenue outlook
+  first, then in revenue; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $13.17  (FY2019E: no EPS guide in numbers, FY18's $13.17 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2009 9.4x, 2010 6.2x, 2011 7.3x, 2012 26.7x, 2013 12.2x, 2014 13.4x, 2015 11.8x, 2016 8.7x, 2017 10.6x, 2018 9.4x, 2019 10.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $131.70/share
+  Current $186.68 vs Updated EPP $131.70:  +42%  ⚠ far above floor — large drawdown room
+  Bear $6.84 vs Updated EPP $131.70:  -95%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -38.0      -22.3   BASE floor (vs -16 now)
+  Gross margin change                        -1570.0    -1373.6   BASE floor (vs -196 now)
+  Opex growth less revenue                      14.0       -2.8   BASE floor (vs +17 now)
+  Inventory growth less revenue                 44.0      +32.5   BASE floor (vs +12 now)
+  Operating margin change                    -2500.0    -1957.3   BASE floor (vs -543 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $13.17 × (1+0.0%)² = $13.17
+  At 14x P/E (conservative):  $184.38/share
+  + Cumul. dividends (2yr):  +$9.06/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $184.38  (▼2.30 from $186.68)
+  Conservative total return:  +4% over 2yr  = +2%/yr
+
+  At 14.2x the multiple is already near its 14x median, so the conservative
+  case is a growth question: breakeven at 14x needs FY2021E EPS of $12.69,
+  i.e. -1.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $122.64  –  $209.50  (at 74th pct of range)
+  Annual dividend:      $4.40/share  (yield 2.4%)
+  Realized vol:         37% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.50
+  1-sigma range (1yr):  $117.05  –  $256.31  ($186.68 ± 37%)
+  2-sigma range (1yr):  $47.42  –  $325.94
+  ────────────────────────────────────────────────────────────
+  Bear $6.84 requires:  ~2.6σ price move  (unusual — requires fundamental break)
+  A supplier of equipment to chipmakers, in a cyclical industry: the stock is +51% off its December
+  low (52 weeks) while revenue went from -2.3% (Q2 FY19) to -15.7% YoY (Q3 FY19), -3.3% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.72    9.5x  $   6.84    26.1%     19.1%    +6.9pp  EPS -76.7%/yr (worst year FY10-FY18, capped at 0%); P/E to its 10th pct
+  BASE        6.68   14.5x  $  96.86    55.2%     60.3%    -5.2pp  EPS -28.8%/yr (Q4 FY19 guide YoY + margin + buyback); P/E at its 10-yr ex-FY09 median
+  BULL       19.55   21.0x  $ 410.55    15.8%     17.3%    -1.5pp  EPS +21.9%/yr (FY10-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      73.83   48.1x  $3,551.22     3.0%      3.3%    -0.3pp  EPS +136.8%/yr (best 2-yr run FY10-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $226.08  /  Market EV: $246.69  /  Current: $186.68
+  Conservative EV (2yr, ④): $184.38 + $9.06 divs = $193.44 total value
+  Downside (→ Bear $6.84): 96.3%   Upside (→ Bull $410.55): 119.9%   Ratio B 0.80x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $186.68 the market needs $246.88 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.97 against a model
+  read of 1.79: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.80x     +42%    -0.18  FAIRLY VALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.24x     +42%    +0.30  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.87x     +42%    -0.53  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.76x     +42%    -0.14  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          0.85x     +42%    -0.22  MODESTLY OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.80x     +42%    +0.12  FAIRLY VALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.80x      +9%    -0.08  FAIRLY VALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.80x     +42%    -0.06  FAIRLY VALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY19 print (the quarter ends in late June) — revenue against the Q4 FY19 revenue guide (Q3 FY19 release): -29.6% to -20% YoY
+  (2) Gross margin — -196.4bp in Q3 FY19: volume, mix and factory use, what must hold if revenue does not
+  (3) The Q4 FY19 guide — revenue $2,200.0M-$2,500.0M (-29.6% to -20% YoY), one quarter only
+  (4) Inventories — -4.2% against revenue -15.7% in Q3 FY19 (+11.5pp): write-downs follow if orders slow
+  (5) Capital structure at 14x — a dividend of $1.10 a quarter ('We increased our quarterly dividend throughout the 2018 fiscal year from $0.45 per share to $1.10 per share', FY2018 10-K); on share repurchases: 'In March 2018, the Board of Directors authorized the Company to repurchase up to an additional $2.0 billion of Common Stock' (FY2018 10-K); on January 23, 2019 Lam announced that 'its Board of Directors approved a $5 billion share repurchase authorization'
+  ◎ ACCUMULATE  |  EPP floor $131.70  |  ADD below ~$82.33  |  TRIM above $410.55
+════════════════════════════════════════════════════════════════════════
+

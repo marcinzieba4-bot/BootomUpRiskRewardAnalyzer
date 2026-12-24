@@ -1,0 +1,318 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SAP",
+ "company": "SAP SE",
+ "as_of": "2019-01-18",
+ "price_date": "2019-01-18",
+ "price": 93.1,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); software, support, services and margin signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We derive our revenue from fees charged to our customers for (a) the use of our hosted cloud offerings, (b) licenses to our on-premise software products, and (c) standardized and premium support services, consulting, customer-specific on-premise software development agreements, training, and other services.' (FY2017 20-F); the report does not call its business cyclical; CLOUD is on the watch list, acknowledged in the report's own words; OFFSHORE is scoped to IT services: services are 17% of revenue and the report names no offshore competition for them; ECOMMERCE is scoped to physical retail: SAP runs no stores, and the report names e-commerce only as something it sells software for ('developing and marketing integrated product and service solutions for e-commerce'); STREAMING is scoped to linear TV and pay-TV: SAP owns no TV network or pay-TV bundle, and the report has no word on streaming or pay-TV; ENERGY_TRANSITION is scoped to oil, gas and coal: SAP holds no reserves, and the report's words are about its own emissions ('our science-based climate targets reflect the level of decarbonization required to keep the global temperature increase below two degrees Celsius ...')",
+  "theme_watch": [
+   {
+    "theme": "CLOUD",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: SAP's own FY2017 20-F says 'Potential loss of existing on-premise customers due to competing cloud market trends' and 'Adverse revenue effects due to increasing cloud business and conversions from on-premise licenses to cloud subscriptions from existing SAP customers'. SAP sells cloud software as well: 'the use of our hosted cloud offerings'. The stock trades at 27.8x FY18E — a premium. Re-file as DISRUPTION_EXPOSED (CLOUD) only if dated evidence shows the market pricing cloud substitution of SAP's licensed software specifically."
+   }
+  ],
+  "evidence": [
+   "SA80"
+  ]
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We derive our revenue from fees charged to our customers for (a) the use of our hosted cloud offerings, (b) licenses to our on-premise software products, and (c) standardized and premium support services, consulting, customer-specific on-premise software development agreements, training, and other services.' (FY2017 20-F); the report does not call its business cyclical; CLOUD is on the watch list, acknowledged in the report's own words; OFFSHORE is scoped to IT services: services are 17% of revenue and the report names no offshore competition for them; ECOMMERCE is scoped to physical retail: SAP runs no stores, and the report names e-commerce only as something it sells software for ('developing and marketing integrated product and service solutions for e-commerce'); STREAMING is scoped to linear TV and pay-TV: SAP owns no TV network or pay-TV bundle, and the report has no word on streaming or pay-TV; ENERGY_TRANSITION is scoped to oil, gas and coal: SAP holds no reserves, and the report's words are about its own emissions ('our science-based climate targets reflect the level of decarbonization required to keep the global temperature increase below two degrees Celsius ...'). durable franchise (obsolescence risk 2/5); price rich; Ratio B 5.87x; +39% to EPP floor; model-vs-market gap -1.10; conservative 2yr -7%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 5.87,
+  "ratio_b_fmt": "5.87x",
+  "epp": 67.0,
+  "epp_gap_pct": 39.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.95,
+  "sca": 0.044,
+  "adj_composite": 1.994,
+  "market_composite": 3.09,
+  "adj_gap": -1.1,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -7.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.22,
+    "pe": 15.9,
+    "price": 35,
+    "desc": "EPS -18.7%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.94,
+    "pe": 22.8,
+    "price": 90,
+    "desc": "EPS +8.4%/yr (FY18 cloud and software outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.98,
+    "pe": 25.9,
+    "price": 103,
+    "desc": "EPS +8.9%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.59,
+    "pe": 28.1,
+    "price": 185,
+    "desc": "EPS +40.2%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 5.87,
+   "epp_gap_pct": 39.0,
+   "adj_gap": -1.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.49,
+   "epp_gap_pct": 39.0,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 39.0,
+   "adj_gap": -1.28,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 4.43,
+   "epp_gap_pct": 39.0,
+   "adj_gap": -1.04,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 8.57,
+   "epp_gap_pct": 39.0,
+   "adj_gap": -1.16,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 5.87,
+   "epp_gap_pct": 39.0,
+   "adj_gap": -0.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 5.87,
+   "epp_gap_pct": 20.8,
+   "adj_gap": -1.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 5.87,
+   "epp_gap_pct": 39.0,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -7.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "SAP (retrospective, 2019-01-18) ✕ AVOID — Ratio B 5.87x (62.4% downside to Bear €35 / +10.6% upside to Bull €103) | Adj composite 1.99 vs market 3.09: gap -1.10 [OVERVALUED] | +39% above the EPP floor €67 (20x FY18E €3.35) | Conservative 2-yr case: -7.2% total (-3.6%/yr) | At 27.8x FY18E the 15% hurdle price €123 sits above the BULL case; software revenue -9.3% in Q3 FY18, forward revenue growth +8-9% (FY18 cloud and software revenue outlook at constant currencies); cloud is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "SA1",
+   "published": "2001-03-28",
+   "filed": "filed 2001-03-28 (EDGAR gives no hour)",
+   "title": "SAP FY2000 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000095012301002748/y99519e20-f.txt",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA2",
+   "published": "2002-03-28",
+   "filed": "filed 2002-03-28 (EDGAR gives no hour)",
+   "title": "SAP FY2001 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000089322002000372/w58561e20-f.txt",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA3",
+   "published": "2003-03-24",
+   "filed": "accepted 2003-03-21 23:18 German time, after the close",
+   "title": "SAP FY2002 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000115697303000399/f00507e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA4",
+   "published": "2004-03-24",
+   "filed": "accepted 2004-03-23 23:22 German time, after the close",
+   "title": "SAP FY2003 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000115697304000314/f00725e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA5",
+   "published": "2005-03-23",
+   "filed": "accepted 2005-03-22 22:56 German time, after the close",
+   "title": "SAP FY2004 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000115697305000351/f00929e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA6",
+   "published": "2006-03-23",
+   "filed": "accepted 2006-03-22 23:31 German time, after the close",
+   "title": "SAP FY2005 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000132693206000103/f01197e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA7",
+   "published": "2007-04-04",
+   "filed": "accepted 2007-04-03 18:15 German time, after the close",
+   "title": "SAP FY2006 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000132693207000138/f01557e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA47",
+   "published": "2013-03-22",
+   "filed": "accepted 2013-03-22 13:11 German time, during the session",
+   "title": "SAP FY2012 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000119312513120941/d481961d20f.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA53",
+   "published": "2014-03-21",
+   "filed": "accepted 2014-03-21 13:07 German time, during the session",
+   "title": "SAP FY2013 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000119312514109290/d679397d20f.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA60",
+   "published": "2015-03-20",
+   "filed": "accepted 2015-03-20 12:18 German time, during the session",
+   "title": "SAP FY2014 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000119312515099258/d875102d20f.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA67",
+   "published": "2016-03-29",
+   "filed": "accepted 2016-03-29 12:54 German time, during the session",
+   "title": "SAP FY2015 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000119312516520379/d138619d20f.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA74",
+   "published": "2017-02-28",
+   "filed": "accepted 2017-02-28 12:12 German time, during the session",
+   "title": "SAP FY2016 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000119312517060157/d344005d20f.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA80",
+   "published": "2018-02-28",
+   "filed": "accepted 2018-02-28 13:02 German time, during the session",
+   "title": "SAP FY2017 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465918013050/a17-27645_420f.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA78",
+   "published": "2018-01-30",
+   "filed": "released 2018-01-30, before the 6-K",
+   "title": "SAP Q4 2017 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465918005283/a18-5006_1ex99d1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  {
+   "id": "SA81",
+   "published": "2018-04-24",
+   "filed": "released 2018-04-24, before the 6-K",
+   "title": "SAP Q1 2018 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465918026372/a18-11080_1ex99d1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  {
+   "id": "SA82",
+   "published": "2018-07-19",
+   "filed": "released 2018-07-19, before the 6-K",
+   "title": "SAP Q2 2018 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465918046635/a18-17310_1ex99d1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  {
+   "id": "SA83",
+   "published": "2018-10-18",
+   "filed": "released 2018-10-18, before the 6-K",
+   "title": "SAP Q3 2018 quarterly statement",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000110465918062851/a18-36941_1ex99d1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  {
+   "id": "SA22",
+   "published": "2006-12-21",
+   "filed": "accepted 2006-12-21 12:05 German time, during the session",
+   "title": "SAP announcement of its bonus shares",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000132693206000397/f01501e6vk.htm",
+   "supports": "bonus shares"
+  },
+  {
+   "id": "W0",
+   "published": "2019-01-18",
+   "title": "Yahoo Finance daily prices, SAP.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SAP.DE/history",
+   "supports": "close €93.10 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SAP",
+ "company": "SAP AG",
+ "as_of": "2009-04-09",
+ "price_date": "2009-04-09",
+ "price": 29.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); software, support, services and margin signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Our core business is selling licenses for software solutions and related support services.' (FY2008 20-F); the report does not call its business cyclical; no disruption theme in the registry is live for a software company on this date (OFFSHORE is scoped to IT services: services are 26% of revenue and the report names no offshore competition for them), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Our core business is selling licenses for software solutions and related support services.' (FY2008 20-F); the report does not call its business cyclical; no disruption theme in the registry is live for a software company on this date (OFFSHORE is scoped to IT services: services are 26% of revenue and the report names no offshore competition for them), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.02x; -22% to EPP floor; model-vs-market gap +1.48; conservative 2yr +71%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.02,
+  "ratio_b_fmt": "0.02x",
+  "epp": 37.26,
+  "epp_gap_pct": -22.2,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.35,
+  "sca": 0.15,
+  "adj_composite": 2.7,
+  "market_composite": 1.22,
+  "adj_gap": 1.48,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 71.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.27,
+    "pe": 20.9,
+    "price": 27,
+    "desc": "EPS -11.4%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.54,
+    "pe": 30.3,
+    "price": 47,
+    "desc": "EPS -2.4%/yr (FY09 software and support outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.13,
+    "pe": 63.0,
+    "price": 134,
+    "desc": "EPS +14.6%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.15,
+    "pe": 90.2,
+    "price": 374,
+    "desc": "EPS +60.0%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.02,
+   "epp_gap_pct": -22.2,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 71.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.01,
+   "epp_gap_pct": -22.2,
+   "adj_gap": 1.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 71.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.17,
+   "epp_gap_pct": -22.2,
+   "adj_gap": 1.14,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 71.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.02,
+   "epp_gap_pct": -22.2,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 71.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -22.2,
+   "adj_gap": 1.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 71.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": -22.2,
+   "adj_gap": 1.78,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 71.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": -31.1,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 71.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.02,
+   "epp_gap_pct": -22.2,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 71.1,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "SAP (retrospective, 2009-04-09) ◉ BUY — Ratio B 0.02x (6.9% downside to Bear €27 / +362.1% upside to Bull €134) | Adj composite 2.70 vs market 1.22: gap +1.48 [UNDERVALUED] | -22% above the EPP floor €37 (23x FY09E €1.62) | Conservative 2-yr case: +71.1% total (+35.6%/yr) | At 17.9x FY09E the 15% hurdle price €38 sits at or below the BASE case; software revenue -6.5% in Q4 FY08, forward revenue growth -1% to +0% (FY09 software and software-related service revenue outlook at constant currencies); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SA1",
+   "published": "2001-03-28",
+   "filed": "filed 2001-03-28 (EDGAR gives no hour)",
+   "title": "SAP FY2000 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000095012301002748/y99519e20-f.txt",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA2",
+   "published": "2002-03-28",
+   "filed": "filed 2002-03-28 (EDGAR gives no hour)",
+   "title": "SAP FY2001 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000089322002000372/w58561e20-f.txt",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA3",
+   "published": "2003-03-24",
+   "filed": "accepted 2003-03-21 23:18 German time, after the close",
+   "title": "SAP FY2002 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000115697303000399/f00507e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA4",
+   "published": "2004-03-24",
+   "filed": "accepted 2004-03-23 23:22 German time, after the close",
+   "title": "SAP FY2003 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000115697304000314/f00725e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA5",
+   "published": "2005-03-23",
+   "filed": "accepted 2005-03-22 22:56 German time, after the close",
+   "title": "SAP FY2004 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000115697305000351/f00929e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA6",
+   "published": "2006-03-23",
+   "filed": "accepted 2006-03-22 23:31 German time, after the close",
+   "title": "SAP FY2005 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000132693206000103/f01197e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA7",
+   "published": "2007-04-04",
+   "filed": "accepted 2007-04-03 18:15 German time, after the close",
+   "title": "SAP FY2006 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000132693207000138/f01557e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA8",
+   "published": "2008-04-03",
+   "filed": "accepted 2008-04-02 23:02 German time, after the close",
+   "title": "SAP FY2007 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000132693208000133/f01936e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA9",
+   "published": "2009-03-27",
+   "filed": "accepted 2009-03-26 22:00 German time, after the close",
+   "title": "SAP FY2008 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000132693209000072/f03049e20vf.htm",
+   "supports": "selected financial data, income statement, cash flow statement, share prices"
+  },
+  {
+   "id": "SA18",
+   "published": "2009-01-28",
+   "filed": "released 2009-01-28, before the 6-K",
+   "title": "SAP Q4 2008 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000132693209000023/f03028exv99w1.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  {
+   "id": "SA17",
+   "published": "2008-10-28",
+   "filed": "released 2008-10-28, before the 6-K",
+   "title": "SAP Q3 2008 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000132693208000297/f02083exv99w2.htm",
+   "supports": "income statement of the quarter, outlook"
+  },
+  {
+   "id": "SA22",
+   "published": "2006-12-21",
+   "filed": "accepted 2006-12-21 12:05 German time, during the session",
+   "title": "SAP announcement of its bonus shares",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000184/000132693206000397/f01501e6vk.htm",
+   "supports": "bonus shares"
+  },
+  {
+   "id": "W0",
+   "published": "2009-04-09",
+   "title": "Yahoo Finance daily prices, SAP.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SAP.DE/history",
+   "supports": "close €29.00 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

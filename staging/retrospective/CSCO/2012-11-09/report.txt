@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  CSCO  ·  Cisco Systems, Inc.  ·  $16.82  ·  RETROSPECTIVE as of 2012-11-09
+  Signal: ◉ BUY   Ratio B: 0.16x   Adj gap: +1.46  [UNDERVALUED]
+  Point-in-time: 10 sources, latest published 2012-11-09; latest print Q4 FY12 (Aug 15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenue, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2013E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Americas                      $ 27.67  $27.67  $33.73    +0.00    +6.06
+    +5.9% revenue in FY12
+  EMEA                          $ 12.61  $12.61  $15.37    +0.00    +2.76
+    +4.1% revenue in FY12
+  APJC                          $  7.81  $ 7.81  $ 9.53    +0.00    +1.72
+    +13.4% revenue in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 48.09  $48.09  $58.63    +0.00   +10.54
+  FY2013E = FY12 $46.061B × (1 + 4.4%: the Q4 FY12 net sales growth (no Q1 FY13 guide), YoY, applied to the year (no FY13 revenue guide)); split pro rata to FY12 net sales by geography, the company's three segments (FY2012 10-K)
+  Q4 FY12 (Aug 15): revenue $11.690B +4.4% YoY (+0.9% QoQ); inventories +11.9%; R&D + SG&A +0.2%;
+  gross margin 60.61% (-67.9bp); operating margin 20.28% (+727.6bp); EPS $0.36 vs $0.22
+  Revenue: net sales $11,690M vs $11,195M a year earlier, $11,588M the quarter before; inventories $1,663M (2012-07-28) vs $1,486M a year earlier (the release's prior year-end column); GAAP diluted EPS $0.36 vs $0.22; diluted shares 5,354M; the charges stay in: 'In the fourth quarter of fiscal 2012, significant asset impairments and restructurings consists of net charges of $202 million related primarily to real estate held for sale (which is reported in general and administrative expenses), and $79 million for restructuring charges' (no EPS excluding only them is published)
+  Q1 FY13: no revenue guide in numbers in any filing (the Q4 FY12 release leaves the outlook to the conference call, which is not filed); the latest quarter's net sales growth stands in (the UNP rule); no fiscal-year revenue, EPS or margin guide
+
+  FY2013E EPS check:  $48.090B × 22.1% pre-tax × (1−20.8%) ÷ 5.354B  =  $1.57  (FY2013E: no EPS guide in any filing, FY12's $1.49 stands)
+  FY2015E BEAR check: $48.090B × 22.1% ÷ 5.009B  =  $1.68  (scenario $0.96)
+  FY2015E BULL check: $58.630B × 22.5% ÷ 5.009B  =  $2.08  (scenario $1.90)
+  Every 1pp of pre-tax margin ≈ $0.071 EPS ≈ $1.42/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -48.0%   ≥-15.0%    ≥17.0%    ≥55.0%     +4.4%  ◦ BASE  ██░░
+  Gross margin change                 -2840.0bp  ≥-1470.0bp  ≥-100.0bp  ≥1380.0bp   -67.9bp  ▲ BULL  ███░
+  Opex growth less revenue             +37.0pp   ≤19.0pp    ≤2.0pp   ≤-9.0pp    -4.2pp  ▲ BULL  ███░
+  Inventory growth less revenue        +69.0pp   ≤37.0pp    ≤5.0pp  ≤-33.0pp    +7.5pp  ◦ BASE  ██░░
+  Operating margin change             -5200.0bp  ≥-2610.0bp  ≥-10.0bp  ≥2440.0bp  +727.6bp  ▲ BULL  ███░
+  Cloud: in scope, not acknowledged     +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   1.39 / 4.00  (back-solved from $16.82 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.85  →  Gap +1.46  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 net sales +6.6%, gross margin 61.2%; Q4 gross margin 60.61% (-68bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 11.3x FY13E vs a 20.0x 10-yr median (4th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q4 FY12 net sales growth (no Q1 FY13 guide) +4.4% vs a 12.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and investments $48.716B, debt $16.328B (Q4 FY12), FY12 free cash flow $10.365B (net cash provided by operating activities $11,491M less acquisition of property and equipment $1,126M), dividend $0.56 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +4.4%    -48.0%  -52.4%  Customers cut capital spending and de…
+  Gross margin change                  -67.9bp  -2840.0bp  -2772.1bp  Discounting, product mix and lower vo…
+  Opex growth less revenue              -4.2pp   +37.0pp  +41.2pp  R&D, sales and G&A do not come down w…
+  Inventory growth less revenue         +7.5pp   +69.0pp  +61.5pp  Inventory builds ahead of demand: wri…
+  Operating margin change             +727.6bp  -5200.0bp  -5927.6bp  Operating leverage works in reverse
+  Cloud: in scope, not acknowledged     +2.0/4    +1.0/4  -1.0/4  The 10-K names cloud as a substitute
+
+  Bear composite:  1.00  →  Bear scenario price: ~$19.58  (model)  /  $12.38 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: revenue went from +6.6% (Q3 FY12) to +4.4% YoY (Q4 FY12), +0.9% on the quarter before;
+  the bear case needs a downturn in gross margin (-67.9bp now)
+  and inventories (+7.5pp against revenue) giving way. A spending slowdown shows up in orders and net sales first; the bear
+  needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.49  (FY2013E: no EPS guide in any filing, FY12's $1.49 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2002 24.3x, 2003 25.0x, 2004 20.4x, 2005 19.0x, 2006 14.7x, 2007 20.6x, 2008 13.8x, 2009 13.0x, 2010 15.9x, 2011 9.2x, 2012 10.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $22.35/share
+  Current $16.82 vs Updated EPP $22.35:  -25%  ✓ BELOW panic floor — deep-value zone
+  Bear $12.38 vs Updated EPP $22.35:  -45%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -15.0      -19.4   BASE floor (vs +4 now)
+  Gross margin change                        -1470.0    -1402.1   BASE floor (vs -68 now)
+  Opex growth less revenue                      19.0      +23.2   BASE floor (vs -4 now)
+  Inventory growth less revenue                 37.0      +29.5   BASE floor (vs +8 now)
+  Operating margin change                    -2610.0    -3337.6   BASE floor (vs +728 now)
+  Cloud: in scope, not acknowledged              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.49 × (1+5.7%)² = $1.66
+  At 20x P/E (conservative):  $33.28/share
+  + Cumul. dividends (2yr):  +$1.15/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $33.28  (▲16.46 from $16.82)
+  Conservative total return:  +105% over 2yr  = +52%/yr
+
+  At 11.3x the multiple is already near its 20x median, so the conservative
+  case is a growth question: breakeven at 20x needs FY2015E EPS of $0.78,
+  i.e. -27.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $14.96  –  $21.30  (at 29th pct of range)
+  Annual dividend:      $0.56/share  (yield 3.3%)
+  Realized vol:         27% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.17
+  1-sigma range (1yr):  $12.23  –  $21.41  ($16.82 ± 27%)
+  2-sigma range (1yr):  $7.64  –  $26.00
+  ────────────────────────────────────────────────────────────
+  Bear $12.38 requires:  ~1.0σ price move  (within normal vol range)
+  A networking maker whose sales follow customers' capital spending: the stock is +11% off its July
+  low (52 weeks) while revenue went from +6.6% (Q3 FY12) to +4.4% YoY (Q4 FY12), +0.9% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.96   12.9x  $  12.38     9.3%     62.0%   -52.7pp  EPS -19.8%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct
+  BASE        1.73   20.0x  $  34.60    32.4%     28.3%    +4.0pp  EPS +7.7%/yr (Q4 net sales YoY + margin + buyback); P/E at its 10-yr median
+  BULL        1.90   23.1x  $  43.89    49.1%      8.1%   +41.0pp  EPS +12.9%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.59   30.0x  $  77.70     9.3%      1.5%    +7.7pp  EPS +31.9%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $41.10  /  Market EV: $22.24  /  Current: $16.82
+  Conservative EV (2yr, ④): $33.28 + $1.15 divs = $34.43 total value
+  Downside (→ Bear $12.38): 26.4%   Upside (→ Bull $43.89): 160.9%   Ratio B 0.16x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $16.82 the market needs $22.24 in two years —
+  at or below the BASE case. That is a market composite of 1.39 against a model
+  read of 2.85: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.16x     -25%    +1.46  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.02x     -25%    +1.63  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.27x     -25%    +1.28  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.14x     -25%    +1.49  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.19x     -25%    +1.43  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.16x     -25%    +1.76  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.16x     -37%    +1.46  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.16x     -25%    +1.56  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY13 print (November) — revenue against the Q4 FY12 net sales growth (no Q1 FY13 guide): +4.4% YoY
+  (2) Gross margin — -67.9bp in Q4 FY12: discounts, product mix and volume, what must hold if revenue does not
+  (3) A Q1 FY13 revenue guide — none in any filing
+  (4) Inventories — +11.9% against revenue +4.4% in Q4 FY12 (+7.5pp): write-downs follow if orders slow
+  (5) Capital structure at 11x — dividend $0.56 a year, $0.14 a quarter (FY2012 10-K); 'During the fourth quarter of fiscal 2012, Cisco repurchased 108 million shares of common stock under the stock repurchase program at an average price of $16.62 per share for an aggregate purchase price of $1.8 billion.' (Q4 FY12 release)
+  ◉ BUY  |  EPP floor $22.35  |  ADD below ~$29.41  |  TRIM above $43.89
+════════════════════════════════════════════════════════════════════════
+

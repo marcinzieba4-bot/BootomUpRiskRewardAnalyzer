@@ -681,6 +681,18 @@
     "first_seen": "2018-06-04"
    },
    {
+    "term": "Cortex Cloud",
+    "first_seen": "2025-02-14"
+   },
+   {
+    "term": "Prisma AIRS",
+    "first_seen": "2025-05-21"
+   },
+   {
+    "term": "Idira",
+    "first_seen": "2026-06-03"
+   },
+   {
     "term": "Memoji",
     "first_seen": "2018-06-04"
    },
@@ -1319,6 +1331,66 @@
     "term": "Windows Azure",
     "first_seen": "2009-01-22",
     "note": "Microsoft's cloud services platform; first in a Microsoft filing in its Q2 FY09 10-Q (accepted 2009-01-22 09:02 ET, before the open)"
+   },
+   {
+    "term": "Exadata",
+    "first_seen": "2009-04-22",
+    "note": "Oracle's database machine; first in an Oracle filing in the exhibits of its 8-K accepted 2009-04-21 16:52 ET, dated the next trading day"
+   },
+   {
+    "term": "Exalogic",
+    "first_seen": "2010-11-02",
+    "note": "Oracle's middleware machine; first in an Oracle filing in a Schedule 13D accepted 2010-11-01 16:53 ET, dated the next trading day"
+   },
+   {
+    "term": "SPARC SuperCluster",
+    "first_seen": "2010-12-17",
+    "note": "first in an Oracle filing in its Q2 FY11 release (8-K accepted 2010-12-16 16:07 ET, dated the next trading day)"
+   },
+   {
+    "term": "Oracle Public Cloud",
+    "first_seen": "2011-10-25",
+    "note": "first in an Oracle filing in soliciting material of 2011-10-25 (accepted before the open)"
+   },
+   {
+    "term": "Exalytics",
+    "first_seen": "2011-12-21",
+    "note": "first in an Oracle filing in its Q2 FY12 release (8-K accepted 2011-12-20 16:10 ET, dated the next trading day)"
+   },
+   {
+    "term": "Oracle Cloud Infrastructure",
+    "first_seen": "2013-12-23",
+    "note": "first in an Oracle filing in an exhibit of its SC TO-C accepted 2013-12-20 17:22 ET, dated the next trading day"
+   },
+   {
+    "term": "Oracle Autonomous Database",
+    "first_seen": "2017-12-15",
+    "note": "first in an Oracle filing in its Q2 FY18 release (8-K accepted 2017-12-14 16:15 ET, dated the next trading day)"
+   },
+   {
+    "term": "Gen2 Cloud",
+    "first_seen": "2019-03-15",
+    "note": "first in an Oracle filing in its Q3 FY19 release (8-K accepted 2019-03-14 16:08 ET, dated the next trading day)"
+   },
+   {
+    "term": "Oracle Fusion Cloud",
+    "first_seen": "2020-12-11",
+    "note": "first in an Oracle filing in its Q2 FY21 release (8-K accepted 2020-12-10 16:11 ET, dated the next trading day)"
+   },
+   {
+    "term": "MySQL HeatWave",
+    "first_seen": "2021-09-14",
+    "note": "first in an Oracle filing in its Q1 FY22 release (8-K accepted 2021-09-13 16:15 ET, dated the next trading day)"
+   },
+   {
+    "term": "Oracle Alloy",
+    "first_seen": "2023-06-21",
+    "note": "first in an Oracle filing in its FY2023 10-K (accepted 2023-06-20 16:06 ET, dated the next trading day)"
+   },
+   {
+    "term": "Oracle AI Database",
+    "first_seen": "2025-09-10",
+    "note": "first in an Oracle filing in its Q1 FY26 release (8-K accepted 2025-09-09 16:13 ET, dated the next trading day)"
    },
    {
     "term": "Bing",
@@ -2128,6 +2200,31 @@
     "term": "Marriott Vacations Worldwide",
     "first_seen": "2011-06-29",
     "note": "the timeshare spin-off of 2011; first in a Marriott filing in its 8-K of 2011-06-28 (accepted 2011-06-28 16:58 ET, after the close, so it counts from the next trading day), EDGAR full-text search"
+   },
+   {
+    "term": "ServiceNow Store",
+    "first_seen": "2015-07-30",
+    "note": "ServiceNow's application marketplace; first in a ServiceNow filing in its 8-K of 2015-07-29 (accepted 2015-07-29 16:05 ET, after the close, so it counts from the next trading day), EDGAR full-text search"
+   },
+   {
+    "term": "Now Assist",
+    "first_seen": "2023-07-27",
+    "note": "ServiceNow's generative AI product; first in a ServiceNow filing in its 8-K of 2023-07-26 (after the close, so it counts from the next trading day), EDGAR full-text search"
+   },
+   {
+    "term": "ServiceNow AI Platform",
+    "first_seen": "2025-07-24",
+    "note": "ServiceNow's later name for its platform; first in a ServiceNow filing in its 8-K of 2025-07-23 (after the close, so it counts from the next trading day), EDGAR full-text search"
+   },
+   {
+    "term": "Moveworks",
+    "first_seen": "2025-03-10",
+    "note": "the AI assistant company ServiceNow agreed to buy; first in a ServiceNow filing in its 8-K of 2025-03-10 (before the open), EDGAR full-text search"
+   },
+   {
+    "term": "ServiceNow Otto",
+    "first_seen": "2026-07-23",
+    "note": "ServiceNow's AI assistant product; first in a ServiceNow filing in its 8-K of 2026-07-22 (after the close, so it counts from the next trading day), EDGAR full-text search"
    },
    {
     "term": "Marriott Bonvoy",
@@ -4545,6 +4642,156 @@
     "note": "a later Transco expansion project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0000107263-23-000025; not read beyond the search result; no model of any ticker contains it (WMB 2014-2017)"
    },
    {
+    "term": "SAP SE",
+    "first_seen": "2014-07-07",
+    "approx": true,
+    "note": "SAP AG's later legal form (SAP): the 6-K filed that day, 0001193125-14-262093, is under the new name; the FISV fact sheet uses the name from 2018 (SAP 2008-2009)"
+   },
+   {
+    "term": "SAP HANA",
+    "first_seen": "2010-10-28",
+    "approx": true,
+    "note": "a later SAP product: the earliest file date found by EDGAR full-text search under CIK 1000184 (from 2001): the 6-K 0000950123-10-097024; not read beyond the search result; no other ticker's fact sheet, builder or template holds it (SAP 2008-2009)"
+   },
+   {
+    "term": "S/4HANA",
+    "first_seen": "2015-03-20",
+    "approx": true,
+    "note": "a later SAP product: the earliest file date found by EDGAR full-text search under CIK 1000184 (from 2001): the 6-K 0001193125-15-099401; not read beyond the search result; no other ticker's fact sheet, builder or template holds it (SAP 2008-2009)"
+   },
+   {
+    "term": "RISE with SAP",
+    "first_seen": "2021-01-15",
+    "approx": true,
+    "note": "a later SAP offering: the earliest file date found by EDGAR full-text search under CIK 1000184 (from 2001): the 6-K 0001104659-21-004450; not read beyond the search result; no other ticker's fact sheet, builder or template holds it (SAP 2008-2009)"
+   },
+   {
+    "term": "SAP Business AI",
+    "first_seen": "2023-07-25",
+    "approx": true,
+    "note": "a later SAP product: the earliest file date found by EDGAR full-text search under CIK 1000184 (from 2001): the 6-K 0001104659-23-083597; not read beyond the search result; no other ticker's fact sheet, builder or template holds it (SAP 2008-2009)"
+   },
+   {
+    "term": "HANA Enterprise Cloud",
+    "first_seen": "2013-05-28",
+    "approx": true,
+    "note": "a later SAP service: the earliest of SAP's 6-Ks of 2010-2013 that names it, 0001193125-13-236354 (a release of 2013-05-24); no other ticker's fact sheet, builder or template holds it (SAP 2010-2013)"
+   },
+   {
+    "term": "SAP Fiori",
+    "first_seen": "2013-07-22",
+    "approx": true,
+    "note": "a later SAP product: the earliest of SAP's 6-Ks of 2010-2013 that names it, 0001193125-13-296674 (its interim report on the first half of 2013); no other ticker's fact sheet, builder or template holds it (SAP 2010-2013)"
+   },
+   {
+    "term": "hybris",
+    "first_seen": "2013-07-22",
+    "approx": true,
+    "note": "a company SAP bought in 2013: the earliest of SAP's 6-Ks of 2010-2013 that names it, 0001193125-13-296674 (its interim report on the first half of 2013); no filing of the purchase was found; no other ticker's fact sheet, builder or template holds it (SAP 2010-2013)"
+   },
+   {
+    "term": "Concur Technologies",
+    "first_seen": "2014-09-18",
+    "approx": true,
+    "note": "a company SAP agreed to buy: SAP's release of that day, 6-K 0001193125-14-345861; no other ticker's fact sheet, builder or template holds it (SAP 2014-2017)"
+   },
+   {
+    "term": "Fieldglass",
+    "first_seen": "2014-04-23",
+    "approx": true,
+    "note": "a company SAP bought in 2014: the earliest of SAP's 6-Ks read here that names it, 0001193125-14-153736 (its interim report on the first quarter of 2014); no other ticker's fact sheet, builder or template holds it (SAP 2014-2017)"
+   },
+   {
+    "term": "SAP Cloud Platform",
+    "first_seen": "2017-01-25",
+    "approx": true,
+    "note": "a later SAP product name: the earliest of SAP's 6-Ks read here that has it, 0001193125-17-017387 (a release of 2017-01-24); no other ticker's fact sheet, builder or template holds it (SAP 2014-2017)"
+   },
+   {
+    "term": "SAP Leonardo",
+    "first_seen": "2017-02-28",
+    "approx": true,
+    "note": "a later SAP product: the earliest of SAP's filings read here that names it, the FY2016 20-F 0001193125-17-060157; no other ticker's fact sheet, builder or template holds it (SAP 2014-2017)"
+   },
+   {
+    "term": "Callidus",
+    "first_seen": "2018-01-30",
+    "approx": true,
+    "note": "a company SAP agreed to buy in January 2018: the 6-K 0001104659-18-005109 (its release of 2018-01-30); no other ticker's fact sheet, builder or template holds it (SAP 2018-2021)"
+   },
+   {
+    "term": "Qualtrics",
+    "first_seen": "2018-11-12",
+    "approx": true,
+    "note": "a company SAP agreed to buy in November 2018: the 6-K 0001104659-18-067900 (its release of 2018-11-11, a Sunday); no other ticker's fact sheet, builder or template holds it (SAP 2018-2021)"
+   },
+   {
+    "term": "C/4HANA",
+    "first_seen": "2018-07-19",
+    "approx": true,
+    "note": "a later SAP product: the earliest of SAP's filings read here that names it, 0001104659-18-046635 (a release of 2018-07-19); no other ticker's fact sheet, builder or template holds it (SAP 2018-2021)"
+   },
+   {
+    "term": "SAP Business Technology Platform",
+    "first_seen": "2020-10-25",
+    "approx": true,
+    "note": "a later SAP product name: the earliest of SAP's filings read here that has it, 0001104659-20-118387 (a release of 2020-10-25); no other ticker's fact sheet, builder or template holds it (SAP 2018-2021)"
+   },
+   {
+    "term": "Emarsys",
+    "first_seen": "2021-01-29",
+    "approx": true,
+    "note": "a company SAP bought in 2020: the earliest of SAP's filings read here that names it, 0001104659-21-009705 (a release of 2021-01-29), so an upper bound; no other ticker's fact sheet, builder or template holds it (SAP 2018-2021)"
+   },
+   {
+    "term": "Signavio",
+    "first_seen": "2021-01-29",
+    "approx": true,
+    "note": "a company SAP agreed to buy in January 2021: the earliest of SAP's filings read here that names it, 0001104659-21-009705 (a release of 2021-01-29); no other ticker's fact sheet, builder or template holds it (SAP 2018-2021)"
+   },
+   {
+    "term": "Taulia",
+    "first_seen": "2022-01-27",
+    "approx": true,
+    "note": "a company SAP agreed to buy that day, by its release of 2022-01-27, 0001104659-22-008576; no other ticker's fact sheet, builder or template holds it (SAP 2022-2026)"
+   },
+   {
+    "term": "GROW with SAP",
+    "first_seen": "2023-04-21",
+    "approx": true,
+    "note": "a later SAP offering: the earliest of SAP's filings read here that names it, 0001104659-23-048563 (a release of 2023-04-21), so an upper bound; no other ticker's fact sheet, builder or template holds it (SAP 2022-2026)"
+   },
+   {
+    "term": "LeanIX",
+    "first_seen": "2023-09-07",
+    "approx": true,
+    "note": "a company SAP agreed to buy that day, by its release of 2023-10-18, 0001104659-23-110264; no other ticker's fact sheet, builder or template holds it (SAP 2022-2026)"
+   },
+   {
+    "term": "WalkMe",
+    "first_seen": "2024-06-05",
+    "approx": true,
+    "note": "a company SAP agreed to buy that day, by its release of 2024-07-22, 0001104659-24-082105; no other ticker's fact sheet, builder or template holds it (SAP 2022-2026)"
+   },
+   {
+    "term": "SAP Knowledge Graph",
+    "first_seen": "2024-10-21",
+    "approx": true,
+    "note": "a later SAP product: the earliest of SAP's filings read here that names it, 0001104659-24-110719 (a release of 2024-10-21), so an upper bound; no other ticker's fact sheet, builder or template holds it (SAP 2022-2026)"
+   },
+   {
+    "term": "SAP Business Data Cloud",
+    "first_seen": "2025-03-07",
+    "approx": true,
+    "note": "a later SAP product: the earliest of SAP's filings found that names it, 0001104659-25-021471 (its annual report as a 6-K, searched for the name only), so an upper bound; no other ticker's fact sheet, builder or template holds it (SAP 2022-2026)"
+   },
+   {
+    "term": "SmartRecruiters",
+    "first_seen": "2025-08-01",
+    "approx": true,
+    "note": "a company SAP agreed to buy that day, by its release of 2025-10-22, 0001104659-25-102307; no other ticker's fact sheet, builder or template holds it (SAP 2022-2026)"
+   },
+   {
     "term": "Trace Midstream",
     "first_seen": "2022-05-02",
     "approx": true,
@@ -5390,6 +5637,66 @@
     "term": "Digital Publishing Suite",
     "first_seen": "2011-01-27",
     "note": "an Adobe product or brand name (ADBE 2010-2013); earliest hit of EDGAR full-text search (filings under CIK 796343, 70 hits): the FY2010 10-K, 0000796343-11-000003 accepted 2011-01-27 13:14 ET (during the session)"
+   },
+   {
+    "term": "Coronus",
+    "first_seen": "2008-04-01",
+    "note": "a Lam Research product name (LRCX 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 707549, 36 hits): the FY2007 10-K, 0000891618-08-000189 accepted 2008-03-31 17:14 ET (after the close)"
+   },
+   {
+    "term": "Syndion",
+    "first_seen": "2008-04-01",
+    "note": "a Lam Research product name (LRCX 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 707549, 35 hits): the FY2007 10-K, 0000891618-08-000189 accepted 2008-03-31 17:14 ET (after the close)"
+   },
+   {
+    "term": "DV-Prime",
+    "first_seen": "2008-08-29",
+    "note": "a Lam Research product name (LRCX 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 707549, 34 hits): the FY2008 10-K, 0000950134-08-015947 accepted 2008-08-28 17:13 ET (after the close)"
+   },
+   {
+    "term": "Vantex",
+    "first_seen": "2023-08-16",
+    "note": "a Lam Research product name (LRCX 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 707549, 7 hits): the FY2023 10-K, 0000707549-23-000102 accepted 2023-08-15 16:04 ET (after the close)"
+   },
+   {
+    "term": "Silfex",
+    "first_seen": "2009-08-27",
+    "note": "a Lam Research subsidiary name (LRCX 2010-2013); earliest hit of EDGAR full-text search (filings under CIK 707549, 38 hits): the FY2009 10-K, 0001193125-09-182356 accepted after the close of 2009-08-26"
+   },
+   {
+    "term": "Sense.i",
+    "first_seen": "2021-06-01",
+    "note": "a Lam Research product name (LRCX 2010-2013); earliest hit of EDGAR full-text search (filings under CIK 707549, 7 hits): the conflict minerals report of 2021-06-01, 0000707549-21-000098"
+   },
+   {
+    "term": "Coventor",
+    "first_seen": "2017-10-24",
+    "note": "a company bought by Lam Research (LRCX 2014-2017); earliest hit of EDGAR full-text search (filings under CIK 707549, 26 hits): the Q1 FY18 10-Q, 0000707549-17-000139 accepted 2017-10-23 16:27 ET (after the close)"
+   },
+   {
+    "term": "ALTUS Halo",
+    "first_seen": "2025-08-12",
+    "note": "a Lam Research product name (LRCX 2014-2017); earliest hit of EDGAR full-text search (filings under CIK 707549, 3 hits): the FY2025 10-K, 0000707549-25-000075 accepted 2025-08-11 16:35 ET (after the close)"
+   },
+   {
+    "term": "Selis",
+    "first_seen": "2022-05-31",
+    "note": "a Lam Research product name (LRCX 2018-2021); earliest hit of EDGAR full-text search (filings under CIK 707549, 2 hits): the conflict minerals report of 2022-05-31, 0000707549-22-000082"
+   },
+   {
+    "term": "SEMSYSCO",
+    "first_seen": "2023-08-15",
+    "note": "a company bought by Lam Research (LRCX 2018-2021); earliest hit of EDGAR full-text search (filings under CIK 707549, 6 hits): the FY2023 10-K's list of subsidiaries, 0000707549-23-000102"
+   },
+   {
+    "term": "ALTUS Halo",
+    "first_seen": "2025-08-12",
+    "note": "a Lam Research product name (LRCX 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 707549, 3 hits): the FY2025 10-K, 0000707549-25-000075 accepted 2025-08-11 16:35 ET (after the close)"
+   },
+   {
+    "term": "Akara",
+    "first_seen": "2025-09-24",
+    "note": "a Lam Research product name (LRCX 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 707549, 2 hits): the annual report to stockholders filed 2025-09-24, 0001140361-25-036023"
    },
    {
     "term": "Creative Suite 5.5",
@@ -6649,6 +6956,132 @@
     "first_seen": "2016-07-21",
     "approx": true,
     "note": "a later MasterCard name (MA 2008-2009): the earliest of the 40 hits of EDGAR full-text search under CIK 1141391 (from 2001); no model of any ticker contains it"
+   },
+   {
+    "term": "Unified Computing System",
+    "first_seen": "2009-05-07",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the Q3 FY09 release (8-K of 2009-05-06, after the close); EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Internet of Everything",
+    "first_seen": "2012-11-14",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the Q1 FY13 release (8-K of 2012-11-13, after the close); EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Application Centric Infrastructure",
+    "first_seen": "2013-08-15",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the Q4 FY13 release (8-K of 2013-08-14, after the close); EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "HyperFlex",
+    "first_seen": "2016-09-09",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the FY2016 10-K (2016-09-08, after the close); EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Tetration",
+    "first_seen": "2016-09-09",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the FY2016 10-K (2016-09-08, after the close); EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Cisco DNA",
+    "first_seen": "2017-09-08",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the FY2017 10-K (2017-09-07, after the close); EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Silicon One",
+    "first_seen": "2020-09-04",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the FY2020 10-K (2020-09-03, after the close); EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Hypershield",
+    "first_seen": "2024-10-18",
+    "approx": true,
+    "note": "a later Cisco product name or slogan (CSCO 2008-2009): first in the annual report of 2024-10-18; EDGAR full-text search under CIK 858877 (from 2001) finds none before it; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Nexus 9000",
+    "first_seen": "2014-08-14",
+    "approx": true,
+    "note": "a later Cisco product name (CSCO 2010-2013): first in the Q4 FY14 release (8-K of 2014-08-13, after the close), the earliest of 33 hits of EDGAR full-text search under CIK 858877 (from 2001); no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Cisco Spark",
+    "first_seen": "2015-05-14",
+    "approx": true,
+    "note": "a later Cisco product name (CSCO 2010-2013): first in the Q3 FY15 release (8-K of 2015-05-13, after the close), the earliest of 4 hits of EDGAR full-text search under CIK 858877 (from 2001); no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Catalyst 9000",
+    "first_seen": "2017-09-08",
+    "approx": true,
+    "note": "a later Cisco product name (CSCO 2010-2013): first in the FY2017 10-K (2017-09-07, after the close), the earliest of 38 hits of EDGAR full-text search under CIK 858877 (from 2001); no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "SecureX",
+    "first_seen": "2020-09-04",
+    "approx": true,
+    "note": "a later Cisco product name (CSCO 2010-2013): first in the FY2020 10-K (2020-09-03, after the close), the earliest of 3 hits of EDGAR full-text search under CIK 858877 (from 2001); no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "SP Video CPE",
+    "first_seen": "2015-11-13",
+    "approx": true,
+    "note": "a later Cisco business name (CSCO 2014-2017): first in the Q1 FY16 release (8-K of 2015-11-12, after the close), the earliest of the filings read under CIK 858877; no fact sheet, builder or engine of another ticker contains it"
+   },
+   {
+    "term": "intent-based networking",
+    "first_seen": "2017-09-08",
+    "approx": true,
+    "note": "a later Cisco slogan (CSCO 2014-2017): first in the FY2017 10-K (2017-09-07, after the close), the earliest of 7 hits to 2018 of EDGAR full-text search under CIK 858877 (from 2001); no fact sheet, builder or engine of another ticker contains it"
+   },
+   {
+    "term": "Cisco Umbrella",
+    "first_seen": "2017-09-08",
+    "approx": true,
+    "note": "a later Cisco product name (CSCO 2014-2017): first in the FY2017 10-K (2017-09-07, after the close), the one hit to 2018 of EDGAR full-text search under CIK 858877 (from 2001); no fact sheet, builder or engine of another ticker contains it"
+   },
+   {
+    "term": "SPVSS",
+    "first_seen": "2018-05-17",
+    "approx": true,
+    "note": "a later Cisco business name (CSCO 2018-2021): first in the Q3 FY18 release (8-K of 2018-05-16, after the close), the earliest of 29 hits of EDGAR full-text search under CIK 858877 (from 2001); no fact sheet, builder or engine of another ticker contains it"
+   },
+   {
+    "term": "Internet for the Future",
+    "first_seen": "2020-09-04",
+    "approx": true,
+    "note": "a later Cisco strategy name (CSCO 2018-2021): first in the FY2020 10-K (2020-09-03, after the close), the earliest of 24 hits of EDGAR full-text search under CIK 858877 (from 2001); no fact sheet, builder or engine of another ticker contains it"
+   },
+   {
+    "term": "Cisco 8000",
+    "first_seen": "2020-09-04",
+    "approx": true,
+    "note": "a later Cisco product name (CSCO 2018-2021): first in the FY2020 10-K (2020-09-03, after the close), the earliest of 18 hits of EDGAR full-text search under CIK 858877 (from 2001); no fact sheet, builder or engine of another ticker contains it"
+   },
+   {
+    "term": "Optimized Application Experiences",
+    "first_seen": "2021-09-10",
+    "approx": true,
+    "note": "a later Cisco product category (CSCO 2022-2026): first in the FY2021 10-K (2021-09-09, after the close), the earliest of 20 hits of EDGAR full-text search under CIK 858877 (from 2001); no fact sheet, builder or engine of another ticker contains it"
+   },
+   {
+    "term": "Cisco Security Cloud",
+    "first_seen": "2022-09-09",
+    "approx": true,
+    "note": "a later Cisco product name (CSCO 2022-2026): first in the FY2022 10-K (2022-09-08, after the close), the earliest of 4 hits of EDGAR full-text search under CIK 858877 (from 2001); no fact sheet, builder or engine of another ticker contains it"
+   },
+   {
+    "term": "Cisco AI Defense",
+    "first_seen": "2025-10-28",
+    "approx": true,
+    "note": "a later Cisco product name (CSCO 2022-2026): first in the annual report of 2025-10-28, the earliest of 2 hits of EDGAR full-text search under CIK 858877 (from 2001); no fact sheet, builder or engine of another ticker contains it"
    },
    {
     "term": "Morgan Stanley Smith Barney",
@@ -7931,6 +8364,153 @@
     "first_seen": "2013-02-22",
     "approx": true,
     "note": "Boston Scientific's drug-eluting coronary stent (BSX 2010-2013); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 35 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "QuickBooks 2009",
+    "first_seen": "2008-12-04",
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 6 hits, all returned; searched 2026-12-24): the 10-Q of October 2008, 0000950134-08-021624 accepted 2008-12-04 14:26 ET; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Employee Management Solutions",
+    "first_seen": "2009-08-21",
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 45 hits, all returned; searched 2026-12-24): the Q4 FY09 release, 0000950123-09-036939 accepted 2009-08-20 16:28 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "GoPayment",
+    "first_seen": "2009-09-16",
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 31 hits, all returned; searched 2026-12-24): the FY2009 10-K, 0000950123-09-043307 accepted 2009-09-15 16:14 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "FinanceWorks",
+    "first_seen": "2009-09-16",
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 11 hits, all returned; searched 2026-12-24): the FY2009 10-K, 0000950123-09-043307 accepted 2009-09-15 16:14 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Intuit Partner Platform",
+    "first_seen": "2009-09-16",
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 7 hits, all returned; searched 2026-12-24): the FY2009 10-K, 0000950123-09-043307 accepted 2009-09-15 16:14 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks 2010",
+    "first_seen": "2009-11-20",
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 1 hits, all returned; searched 2026-12-24): the Q1 FY10 release, 0000950123-09-064345 accepted 2009-11-19 16:27 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Intuit Payment Network",
+    "first_seen": "2011-09-14",
+    "approx": true,
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 8 hits, all returned; searched 2026-12-24), its file date; an upper bound, so approx; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks Self-Employed",
+    "first_seen": "2015-02-19",
+    "approx": true,
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 68 hits, all returned; searched 2026-12-24), its file date; an upper bound, so approx; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "ProConnect",
+    "first_seen": "2016-05-09",
+    "approx": true,
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 85 hits, all returned; searched 2026-12-24), its file date; an upper bound, so approx; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks Capital",
+    "first_seen": "2018-08-23",
+    "approx": true,
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 30 hits, all returned; searched 2026-12-24), its file date; an upper bound, so approx; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks Live",
+    "first_seen": "2019-08-30",
+    "approx": true,
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 41 hits, all returned; searched 2026-12-24), its file date; an upper bound, so approx; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Intuit Assist",
+    "first_seen": "2023-11-22",
+    "approx": true,
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 6 hits, all returned; searched 2026-12-24), its file date; an upper bound, so approx; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Intuit Enterprise Suite",
+    "first_seen": "2025-09-03",
+    "approx": true,
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 22 hits, all returned; searched 2026-12-24), its file date; an upper bound, so approx; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Intuit Websites",
+    "first_seen": "2010-02-19",
+    "note": "an Intuit product, brand or segment name (INTU 2010-2013); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 36 hits, all returned; searched 2026-12-24): the Q2 FY10 release, 0000950123-10-014121 accepted 2010-02-18 16:14 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Intuit Health",
+    "first_seen": "2010-09-16",
+    "note": "an Intuit product, brand or segment name (INTU 2010-2013); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 41 hits, all returned; searched 2026-12-24): the FY2010 10-K, 0000950123-10-086635 accepted 2010-09-16 14:33 ET; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks 2011",
+    "first_seen": "2010-11-19",
+    "note": "an Intuit product, brand or segment name (INTU 2010-2013); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 1 hits, all returned; searched 2026-12-24): the Q1 FY11 release, 0000950123-10-107033 accepted 2010-11-18 16:09 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Intuit Full Service Payroll",
+    "first_seen": "2011-09-14",
+    "note": "an Intuit product, brand or segment name (INTU 2010-2013); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 46 hits, all returned; searched 2026-12-24): the FY2011 10-K, 0000896878-11-000093 accepted 2011-09-14 14:52 ET; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks Connect",
+    "first_seen": "2014-11-21",
+    "note": "an Intuit product, brand or segment name (INTU 2014-2017); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to June 2019; 3 hits, all returned; searched 2026-12-24): the Q1 FY15 release, 0000896878-14-000184 accepted 2014-11-20 16:02 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Mint Bills",
+    "first_seen": "2015-02-20",
+    "note": "an Intuit product, brand or segment name (INTU 2014-2017); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to June 2019; 12 hits, all returned; searched 2026-12-24): the 10-Q of January 2015, 0000896878-15-000034 accepted 2015-02-19 16:13 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Strategic Partner Group",
+    "first_seen": "2017-08-23",
+    "note": "an Intuit product, brand or segment name (INTU 2014-2017); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to June 2019; 11 hits, all returned; searched 2026-12-24): the Q4 FY17 release, 0000896878-17-000117 accepted 2017-08-22 16:03 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks Advanced",
+    "first_seen": "2018-09-04",
+    "note": "an Intuit product, brand or segment name (INTU 2018-2021); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2021; 3 hits, all returned; searched 2026-12-24): the FY2018 10-K, 0000896878-18-000171 accepted 2018-08-31 17:05 ET (after the close, Labor Day next); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks Online Advanced",
+    "first_seen": "2019-02-22",
+    "note": "an Intuit product, brand or segment name (INTU 2018-2021); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2021; 16 hits, all returned; searched 2026-12-24): the Q2 FY19 release, 0000896878-19-000040 accepted 2019-02-21 16:06 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks Commerce",
+    "first_seen": "2020-11-23",
+    "note": "an Intuit product, brand or segment name (INTU 2018-2021); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2021; 3 hits, all returned; searched 2026-12-24): a Form 425 of 2020-11-20, 0001193125-20-299525 accepted 17:02 ET that Friday (after the close; no fact sheet or model quotes it); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Credit Karma Money",
+    "first_seen": "2021-02-24",
+    "note": "an Intuit product, brand or segment name (INTU 2018-2021); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2021; 1 hits, all returned; searched 2026-12-24): the Q2 FY21 release, 0000896878-21-000057 accepted 2021-02-23 16:03 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "GenOS",
+    "first_seen": "2023-08-14",
+    "note": "an Intuit product, brand or segment name (INTU 2022-2026); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2026; 14 hits, all returned; searched 2026-12-24): an exhibit of the 8-K 0000896878-23-000028, accepted 2023-08-14 09:27 ET (before the open); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Global Business Solutions",
+    "first_seen": "2024-08-23",
+    "note": "an Intuit product, brand or segment name (INTU 2022-2026); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2026; 31 hits, all returned; searched 2026-12-24): the Q4 FY24 release, 0000896878-24-000035 accepted 2024-08-22 16:01 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks Solopreneur",
+    "first_seen": "2024-09-05",
+    "note": "an Intuit product, brand or segment name (INTU 2022-2026); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2026; 9 hits, all returned; searched 2026-12-24): the FY2024 10-K, 0000896878-24-000039 accepted 2024-09-04 18:26 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Intuit Accountant Suite",
+    "first_seen": "2026-09-10",
+    "note": "an Intuit product, brand or segment name (INTU 2022-2026); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2026; 8 hits, all returned; searched 2026-12-24): the FY2026 10-K, 0000896878-26-000037 accepted 2026-09-09 16:12 ET (after the close); no other ticker's fact sheet, builder or template contains it"
    },
    {
     "term": "KEYTRUDA",

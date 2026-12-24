@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  ORCL  ·  Oracle Corporation  ·  $76.21  ·  RETROSPECTIVE as of 2022-04-22
+  Signal: ◎ ACCUMULATE   Ratio B: 0.75x   Adj gap: -0.47  [MODESTLY OVERVALUED]
+  Point-in-time: 13 sources, latest published 2022-04-22; latest print Q3 FY22 (2022-03-10)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Line of business             FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Cloud services, support   $    30.7  $  30.7  $  31.3      +0.0      +0.6
+    +4.8% revenues in FY21
+  Licenses                  $     5.8  $   5.8  $   5.9      +0.0      +0.1
+    +5.3% revenues in FY21
+  Hardware                  $     3.6  $   3.6  $   3.7      +0.0      +0.1
+    -2.4% revenues in FY21
+  Services                  $     3.2  $   3.2  $   3.3      +0.0      +0.1
+    -2.7% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    43.3  $  43.3  $  44.2      +0.0      +0.9
+  FY2022E = FY21 $40.48B × (1 + 7.0%: no Q4 FY22 revenue guide, Q3 FY22 revenue in constant currency, applied to the year); split pro rata to FY21 revenue by line, $M (OC101)
+  Q3 FY22 (2022-03-10): total revenue $10.51B +4.2% (+7% in constant currency); licenses +1.0%, cloud services and license support +5.3%;
+  deferred revenues -2.7%; operating margin 36.35% (-209.8bp); GAAP EPS $0.84 vs $1.68
+  In constant currency: licenses +4%, cloud services and license support +8%, total revenue +7%; services +7.1% in dollars; hardware $798M (-2.7% in dollars); the release reports cloud services in one line with license support: signal 1 follows licenses alone, signal 2 that line; operating expenses include $279M of amortization of intangible assets, $20M acquisition related and $19M of restructuring; the release's non-GAAP EPS, $1.13 vs $1.16, also removes stock-based compensation and that amortization: not used
+  FY22: no EPS, revenue or margin guide in numbers in its releases (BASE takes Q3 FY22 revenue growth in constant currency); the Q3 FY22 release's first quoted sentence, display only: 'In Q3, Oracle delivered over 7% constant currency revenue growth—our highest quarterly organic revenue growth rate since we began our transition to the cloud'; the agreed purchase of Cerner (2021-12-21, display only): 'Merger Subsidiary has agreed to commence a cash tender offer to acquire all of the shares of Cerner’s common stock (the “Offer”) for a purchase price of $95.00 per share, net to the holders thereof, in cash'
+
+  FY2022E EPS check:  $43.3B × 32.1% pre-tax × (1−-5.8%) ÷ 2.754B  =  $5.34  (FY2022E: no EPS guide in numbers in its releases, FY21's $4.55 (GAAP, a one-time net tax benefit of $2.3 billion included) stands)
+  FY2024E BEAR check: $43.3B × 32.1% ÷ 2.435B  =  $6.04  (scenario $3.92)
+  FY2024E BULL check: $44.2B × 32.5% ÷ 2.435B  =  $6.24  (scenario $5.81)
+  Every 1pp of pre-tax margin ≈ $0.17 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Cloud and on-premise licenses      -64.0%  ≥-25.0%   ≥13.0%   ≥21.0%     +1.0%  ◦ BASE  ██░░
+  Cloud services and support          -8.0%    ≥7.0%   ≥22.0%   ≥36.0%     +5.3%  ⚠ BEAR  █░░░
+  Revenue growth                     -39.0%  ≥-12.0%   ≥15.0%   ≥26.0%     +4.2%  ◦ BASE  ██░░
+  Deferred revenue growth             -4.0%    ≥5.0%   ≥14.0%   ≥53.0%     -2.7%  ⚠ BEAR  █░░░
+  Operating margin change           -1060.0bp  ≥-480.0bp  ≥100.0bp  ≥920.0bp  -209.8bp  ◦ BASE  ██░░
+  Cloud: net effect on licenses      +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   2.38 / 4.00  (back-solved from $76 + 15% hurdle)
+  SCA adjustment:    +0.26  ·  EPP-distance adj +0.00  →  Adj composite 1.91  →  Gap -0.47  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenue +3.6%, Cloud services, support +4.8%, Licenses +5.3%, Hardware -2.4%, Services -2.7%; Q3 FY22 operating margin 36.35% (-210bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 16.7x FY22E vs a 17.3x 10-yr ex-FY18 median (41st percentile of its own range)  (+0.15 × 25%  =  +0.037)
+    +  Growth vs own history: no Q4 FY22 revenue guide, Q3 FY22 revenue in constant currency +7% vs a 0.3% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Net debt $55.02B at February 28, 2022 (borrowings against cash and marketable securities in its release), dividend $1.28 a year  (+0.30 × 15%  =  +0.045)
+    +  Cloud services: Oracle sells its applications and database by subscription as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition (FY2021 10-K): 'market adoption of cloud-based IT offerings including SaaS and IaaS offerings'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Cloud and on-premise licenses        +1.0%    -64.0%  -65.0%  Customers put off new purchases
+  Cloud services and support           +5.3%     -8.0%  -13.3%  Customers let support contracts lapse
+  Revenue growth                       +4.2%    -39.0%  -43.2%  IT budgets are cut
+  Deferred revenue growth              -2.7%     -4.0%   -1.3%  Less support is billed ahead
+  Operating margin change           -209.8bp  -1060.0bp  -850.2bp  Costs stay while revenue falls
+  Cloud: net effect on licenses       +2.0/4    +1.0/4  -1.0/4  Customers move to rivals' cloud software
+
+  Bear composite:  1.00  →  Bear scenario price: ~$67  (model)  /  $53 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: license revenue went from +13.3% (Q2 FY22) to +1.0% (Q3 FY22);
+  the bear case needs license sales to fall far enough that cloud and support revenue (+5.3%
+  now) and the operating margin (-209.8bp now) give way. Economic conditions
+  'can adversely affect' its 'revenue growth and profitability', by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.55  (FY2022E: no EPS guide in numbers in its releases, FY21's $4.55 (GAAP, a one-time net tax benefit of $2.3 billion included) stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2012 11.5x, 2013 12.6x, 2014 15.1x, 2015 17.1x, 2016 16.4x, 2017 17.2x, 2018 14.4x, 2019 15.1x, 2020 11.3x, 2021 13.3x, 2022 15.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $68/share
+  Current $76 vs Updated EPP $68:  +12%  moderate distance to floor
+  Bear $53 vs Updated EPP $68:  -22%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Cloud and on-premise licenses              -25.0      -26.0   BASE floor (vs +1 now)
+  Cloud services and support                   7.0       +1.7   BASE floor (vs +5 now)
+  Revenue growth                             -12.0      -16.2   BASE floor (vs +4 now)
+  Deferred revenue growth                      5.0       +7.7   BASE floor (vs -3 now)
+  Operating margin change                   -480.0     -270.2   BASE floor (vs -210 now)
+  Cloud: net effect on licenses                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.55 × (1+11.0%)² = $5.60
+  At 17x P/E (conservative):  $95/share
+  + Cumul. dividends (2yr):  +$2.64/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $95  (▲19 from $76)
+  Conservative total return:  +28% over 2yr  = +14%/yr
+
+  At 16.7x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2024E EPS of $4.33,
+  i.e. -2.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $70.23  –  $106.34  (at 17th pct of range)
+  Annual dividend:      $1.28/share  (yield 1.7%)
+  Realized vol (1yr):   29% annualized
+  Beta vs broad market: 1.00
+  1-sigma range (1yr):  $54  –  $98  ($76 ± 29%)
+  2-sigma range (1yr):  $33  –  $120
+  ────────────────────────────────────────────────────────────
+  Bear $53 requires:  ~1.1σ price move  (within normal vol range)
+  An enterprise software company with a 1.0 beta: the stock is +5% off its February
+  low while license revenue went from +13.3% (Q2 FY22) to +1.0% (Q3 FY22).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.92  13.5x  $     53    40.7%     11.5%   +29.2pp  EPS -7.1%/yr (worst year FY12-FY21 ex-FY18, capped at 0%); P/E to its 10th pct
+  BASE        5.81  17.3x  $    101    44.2%     40.1%    +4.2pp  EPS +13.0%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr ex-FY18 median
+  BULL        5.81  18.4x  $    107    12.7%     40.7%   -28.1pp  EPS +13.0%/yr (FY12-FY21 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.97  19.7x  $    137     2.4%      7.7%    -5.3pp  EPS +23.8%/yr (best 2-yr run FY12-FY21 ex-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $83  /  Market EV: $101  /  Current: $76
+  Conservative EV (2yr, ④): $95 + $2.64 divs = $98 total value
+  Downside (→ Bear $53): 30.5%   Upside (→ Bull $107): 40.4%   Ratio B 0.75x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $76 the market needs $101 in two years —
+  at or below the BASE case. That is a market composite of 2.38 against a model
+  read of 1.91: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.75x     +12%    -0.47  MODESTLY OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.46x     +12%    -0.06  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.10x     +12%    -0.97  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.63x     +12%    -0.31  MODESTLY OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.91x     +12%    -0.65  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.75x     +12%    -0.17  FAIRLY VALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.75x      -7%    -0.27  MODESTLY OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.75x     +12%    +0.01  FAIRLY VALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY22 results (the next quarterly release) — the next read on licenses (+1.0% now); no revenue or EPS guide in its releases to read it against
+  (2) Operating margin — -209.8bp in Q3 FY22: revenue against costs, the amortization of its purchases included
+  (3) A FY22 guide — none in numbers in its releases; the Q3 FY22 print carried GAAP EPS of $0.84
+  (4) Deferred revenues — $7.87B, -2.7% on the year: cloud services and support billed ahead
+  (5) Capital return at 17x — a dividend of $1.28 a year; $15,654M of common stock repurchased in the first nine months of FY22: management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $68  |  ADD below ~$86  |  TRIM above $107
+════════════════════════════════════════════════════════════════════════
+

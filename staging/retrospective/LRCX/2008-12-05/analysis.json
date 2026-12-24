@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "LRCX",
+ "company": "Lam Research Corporation",
+ "as_of": "2008-12-05",
+ "price_date": "2008-12-05",
+ "price": 20.31,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Lam's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Lam 'is a leading supplier of wafer fabrication equipment and services to the worldwide semiconductor industry'. CYCLICAL on its own words: its outsourcing gives flexibility, 'enabling us to respond to the cyclical nature of our business'; 'The semiconductor industry is cyclical in nature and historically experiences periodic downturns' and 'Our business depends on the capital equipment expenditures of semiconductor manufacturers'. 'The semiconductor capital equipment industry is characterized by rapid change and is highly competitive throughout the world' (FY2008 10-K). No disruption theme in the registry covers wafer fabrication equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Lam 'is a leading supplier of wafer fabrication equipment and services to the worldwide semiconductor industry'. CYCLICAL on its own words: its outsourcing gives flexibility, 'enabling us to respond to the cyclical nature of our business'; 'The semiconductor industry is cyclical in nature and historically experiences periodic downturns' and 'Our business depends on the capital equipment expenditures of semiconductor manufacturers'. 'The semiconductor capital equipment industry is characterized by rapid change and is highly competitive throughout the world' (FY2008 10-K). No disruption theme in the registry covers wafer fabrication equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'). cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.03x; -35% to EPP floor; model-vs-market gap +0.88; conservative 2yr +105%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.03,
+  "ratio_b_fmt": "0.03x",
+  "epp": 31.23,
+  "epp_gap_pct": -35.0,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.7,
+  "sca": 0.15,
+  "adj_composite": 2.05,
+  "market_composite": 1.17,
+  "adj_gap": 0.88,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 105.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.78,
+    "pe": 9.3,
+    "price": 16.55,
+    "desc": "EPS -28.5%/yr (worst year FY04-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.59,
+    "pe": 12.9,
+    "price": 20.51,
+    "desc": "EPS -32.2%/yr (Q1 revenue YoY + margin + buyback); P/E at its 5.4-yr median"
+   },
+   "BULL": {
+    "eps": 8.8,
+    "pe": 18.4,
+    "price": 161.92,
+    "desc": "EPS +59.2%/yr (FY04-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 14.97,
+    "pe": 46.2,
+    "price": 691.61,
+    "desc": "EPS +107.7%/yr (best 2-yr run FY04-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -35.0,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.0,
+   "epp_gap_pct": -35.0,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.06,
+   "epp_gap_pct": -35.0,
+   "adj_gap": 0.69,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.02,
+   "epp_gap_pct": -35.0,
+   "adj_gap": 1.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -35.0,
+   "adj_gap": 0.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -35.0,
+   "adj_gap": 1.18,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -51.2,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -35.0,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "LRCX (retrospective, 2008-12-05) ◉ BUY — Ratio B 0.03x (18.5% downside to Bear $16.55 / +697.2% upside to Bull $161.92) | Adj composite 2.05 vs market 1.17: gap +0.88 [UNDERVALUED] | -35% above the EPP floor $31.23 (9x FY09E $3.47) | Conservative 2-yr case: +105.0% total (+52.5%/yr) | At 5.9x FY09E the 15% hurdle price $26.86 sits between the BASE and BULL cases; revenue -35.7% YoY in Q1 FY09, forward revenues -35.7% (Q1 FY09 revenue growth (no Q2 FY09 revenue guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "LR24",
+   "published": "2008-08-29",
+   "filed": "accepted 2008-08-28 17:13 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2008 Form 10-K (accession 0000950134-08-015947)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000095013408015947/f43373e10vk.htm",
+   "supports": "the FY2008 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR10",
+   "published": "2006-08-17",
+   "filed": "accepted 2006-08-16 19:12 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2006 Form 10-K (accession 0000950134-06-016366)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000095013406016366/f23105e10vk.htm",
+   "supports": "the FY2006 history vintage; rule T: FY2003-FY2006; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR18",
+   "published": "2008-04-01",
+   "filed": "accepted 2008-03-31 17:14 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2007 Form 10-K (accession 0000891618-08-000189)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000089161808000189/f39305e10vk.htm",
+   "supports": "the FY2007 history vintage, with FY2003-FY2006 as restated; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR23",
+   "published": "2008-07-30",
+   "filed": "accepted 2008-07-29 16:26 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q4 and full-year FY08 results (8-K) (accession 0000950134-08-013542)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000095013408013542/f42501e8vk.htm",
+   "supports": "the Q4 FY08 print and the FY2008 figures"
+  },
+  {
+   "id": "LR14",
+   "published": "2007-07-25",
+   "filed": "accepted 2007-07-24 16:15 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q4 FY07 selected results (8-K) (accession 0000950134-07-015737)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000095013407015737/f32108e8vk.htm",
+   "supports": "Q4 FY07 revenue; no net income or margin given; the repurchase authorizations completed"
+  },
+  {
+   "id": "LR26",
+   "published": "2008-10-23",
+   "filed": "accepted 2008-10-22 16:23 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q1 FY09 results (8-K) (accession 0000950134-08-018282)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000095013408018282/f50179e8vk.htm",
+   "supports": "the Q1 FY09 print"
+  },
+  {
+   "id": "LR15",
+   "published": "2007-10-11",
+   "filed": "accepted 2007-10-10 16:18 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q1 FY08 selected results (8-K) (accession 0000950134-07-021127)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000095013407021127/f34445e8vk.htm",
+   "supports": "the Q1 FY08 print, without net income, EPS or a balance sheet"
+  },
+  {
+   "id": "LR19",
+   "published": "2008-04-01",
+   "filed": "accepted 2008-03-31 17:15 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q1 FY08 Form 10-Q (accession 0000891618-08-000190)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000089161808000190/f39311e10vq.htm",
+   "supports": "inventories at September 23, 2007"
+  },
+  {
+   "id": "LR25",
+   "published": "2008-09-09",
+   "filed": "accepted 2008-09-08 17:29 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Form 8-K of September 8, 2008 (accession 0000891618-08-000434)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000089161808000434/f43558e8vk.htm",
+   "supports": "the $250 million share repurchase program"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-12-05",
+   "title": "Yahoo Finance daily prices, LRCX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/LRCX/history",
+   "supports": "close $20.31 as traded on AS_OF, 52-week range, realized vol, beta, the 5.4-yr P/E distribution from 2003-06-30"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

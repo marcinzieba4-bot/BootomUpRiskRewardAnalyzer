@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ORCL  ·  Oracle Corporation  ·  $16.90  ·  RETROSPECTIVE as of 2008-11-14
+  Signal: ◉ BUY   Ratio B: 0.04x   Adj gap: +1.96  [UNDERVALUED]
+  Point-in-time: 8 sources, latest published 2008-11-14; latest print Q1 FY09 (2008-09-18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenues, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Line of business             FY2009E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  New licenses              $     8.6  $   8.6  $  10.5      +0.0      +1.9
+    +27.8% revenues in FY08
+  Updates and support       $    11.8  $  11.8  $  14.4      +0.0      +2.6
+    +24.0% revenues in FY08
+  Services                  $     5.2  $   5.2  $   6.4      +0.0      +1.2
+    +21.2% revenues in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    25.6  $  25.6  $  31.3      +0.0      +5.7
+  FY2009E = FY08 $22.43B × (1 + 14.0%: no Q2 FY09 revenue guide, Q1 FY09 revenue in constant currency, applied to the year); split pro rata to FY08 revenue by line, $M (OC20)
+  Q1 FY09 (2008-09-18): total revenue $5.33B +17.7% (+14% in constant currency); new licenses +13.8%, updates and support +23.2%;
+  deferred revenues +21.7%; operating margin 28.53% (+166.0bp); GAAP EPS $0.21 vs $0.16
+  In constant currency: new licenses +10%, updates and support +18%, total revenue +14%; services +9.4% in dollars; operating expenses include $413M of amortization of intangible assets, $49M acquisition related and $14M of restructuring; the release's non-GAAP EPS, $0.29 vs $0.22, also removes stock-based compensation and that amortization: not used
+  FY09: no EPS, revenue or margin guide in numbers in its releases (BASE takes Q1 FY09 revenue growth in constant currency); the Q1 FY09 release's first quoted sentence, display only: 'Our non-GAAP EPS grew 32% in Q1, and this comes after the 27% growth in Q1 of last year'
+
+  FY2009E EPS check:  $25.6B × 34.9% pre-tax × (1−29.5%) ÷ 5.235B  =  $1.20  (FY2009E: no EPS guide in numbers in its releases, FY08's $1.06 (GAAP) stands)
+  FY2011E BEAR check: $25.6B × 34.9% ÷ 5.063B  =  $1.24  (scenario $0.83)
+  FY2011E BULL check: $31.3B × 35.3% ÷ 5.063B  =  $1.54  (scenario $1.42)
+  Every 1pp of pre-tax margin ≈ $0.03 EPS ≈ $1/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  New software license revenue       -64.0%  ≥-25.0%   ≥13.0%   ≥21.0%    +13.8%  ▲ BULL  ███░
+  License updates and support         -8.0%    ≥7.0%   ≥22.0%   ≥36.0%    +23.2%  ▲ BULL  ███░
+  Revenue growth                     -39.0%  ≥-12.0%   ≥15.0%   ≥26.0%    +17.7%  ▲ BULL  ███░
+  Deferred revenue growth             -4.0%    ≥5.0%   ≥14.0%   ≥53.0%    +21.7%  ▲ BULL  ███░
+  Operating margin change           -1060.0bp  ≥-480.0bp  ≥100.0bp  ≥920.0bp  +166.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   1.30 / 4.00  (back-solved from $17 + 15% hurdle)
+  SCA adjustment:    +0.21  ·  EPP-distance adj +0.20  →  Adj composite 3.26  →  Gap +1.96  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 revenue +24.6%, New licenses +27.8%, Updates and support +24.0%, Services +21.2%; Q1 FY09 operating margin 28.53% (+166bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 15.9x FY09E vs a 22.9x 8.5-yr median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no Q2 FY09 revenue guide, Q1 FY09 revenue in constant currency +14% vs a 16.2% 7-yr median  (-0.22 × 20%  =  -0.044)
+    +  Net cash $1.78B at August 31, 2008 (borrowings against cash and marketable securities in its release), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  New software license revenue        +13.8%    -64.0%  -77.8%  Customers put off new purchases
+  License updates and support         +23.2%     -8.0%  -31.2%  Customers let support contracts lapse
+  Revenue growth                      +17.7%    -39.0%  -56.7%  IT budgets are cut
+  Deferred revenue growth             +21.7%     -4.0%  -25.7%  Less support is billed ahead
+  Operating margin change           +166.0bp  -1060.0bp  -1226.0bp  Costs stay while revenue falls
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers software makers
+
+  Bear composite:  1.00  →  Bear scenario price: ~$22  (model)  /  $16 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: new license revenue went from +26.7% (Q4 FY08) to +13.8% (Q1 FY09);
+  the bear case needs new license sales to fall far enough that support revenue (+23.2%
+  now) and the operating margin (+166.0bp now) give way. Weak
+  economic conditions 'have negatively affected' revenues before, by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.06  (FY2009E: no EPS guide in numbers in its releases, FY08's $1.06 (GAAP) stands)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2000 50.7x, 2001 27.6x, 2002 17.0x, 2003 22.5x, 2004 17.9x, 2005 18.7x, 2006 16.2x, 2007 17.7x, 2008 14.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $18/share
+  Current $17 vs Updated EPP $18:  -6%  ✓ BELOW panic floor — deep-value zone
+  Bear $16 vs Updated EPP $18:  -11%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  New software license revenue               -25.0      -38.8   BASE floor (vs +14 now)
+  License updates and support                  7.0      -16.2   BASE floor (vs +23 now)
+  Revenue growth                             -12.0      -29.7   BASE floor (vs +18 now)
+  Deferred revenue growth                      5.0      -16.7   BASE floor (vs +22 now)
+  Operating margin change                   -480.0     -646.0   BASE floor (vs +166 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.06 × (1+13.7%)² = $1.37
+  At 22x P/E (conservative):  $30/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $30  (▲13 from $17)
+  Conservative total return:  +78% over 2yr  = +39%/yr
+
+  At 15.9x the multiple is already near its 22x median, so the conservative
+  case is a growth question: breakeven at 22x needs FY2011E EPS of $0.77,
+  i.e. -14.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $15.00  –  $23.62  (at 22th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   46% annualized
+  Beta vs broad market: 1.03
+  1-sigma range (1yr):  $9  –  $25  ($17 ± 46%)
+  2-sigma range (1yr):  $1  –  $32
+  ────────────────────────────────────────────────────────────
+  Bear $16 requires:  ~0.1σ price move  (within normal vol range)
+  An enterprise software company with a 1.0 beta: the stock is +7% off its October
+  low while new license revenue went from +26.7% (Q4 FY08) to +13.8% (Q1 FY09).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.83  18.8x  $     16     5.0%     68.8%   -63.8pp  EPS -11.4%/yr (worst year FY01-FY08, capped at 0%); P/E to its 10th pct
+  BASE        1.42  22.9x  $     33    17.6%     23.3%    -5.7pp  EPS +15.7%/yr (Q1 revenue + margin + buyback); P/E at its 8.5-yr median
+  BULL        1.42  27.9x  $     40    61.3%      6.7%   +54.6pp  EPS +15.7%/yr (FY01-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.76  46.2x  $     81    16.1%      1.3%   +14.9pp  EPS +28.7%/yr (best 2-yr run FY01-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $44  /  Market EV: $22  /  Current: $17
+  Conservative EV (2yr, ④): $30 + $0.00 divs = $30 total value
+  Downside (→ Bear $16): 5.3%   Upside (→ Bull $40): 136.7%   Ratio B 0.04x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $17 the market needs $22 in two years —
+  at or below the BASE case. That is a market composite of 1.30 against a model
+  read of 3.26: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.04x      -6%    +1.96  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.00x      -6%    +2.16  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.12x      -6%    +1.76  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.04x      -6%    +1.98  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.09x      -6%    +1.89  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.04x      -6%    +2.26  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.04x     -20%    +1.96  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.04x      -6%    +2.13  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY09 results (the next quarterly release) — the next read on new software licenses (+13.8% now); no revenue or EPS guide in its releases to read it against
+  (2) Operating margin — +166.0bp in Q1 FY09: revenue against costs, the amortization of its purchases included
+  (3) A FY09 guide — none in numbers in its releases; the Q1 FY09 print carried GAAP EPS of $0.21
+  (4) Deferred revenues — $5.02B, +21.7% on the year: support billed ahead
+  (5) Capital return at 16x — no dividend; $500M of common stock repurchased in the first quarter of FY09: management's own read of the multiple
+  ◉ BUY  |  EPP floor $18  |  ADD below ~$28  |  TRIM above $40
+════════════════════════════════════════════════════════════════════════
+

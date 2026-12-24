@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  SAP  ·  SAP SE  ·  €134.86  ·  RETROSPECTIVE as of 2023-11-10
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.20  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2023-11-10; latest print Q3 FY23 (released 2023-10-18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenues, EUR bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Software licences         €     2.1  €   2.1  €   2.4      +0.0      +0.3
+    -36.7% revenues in FY22
+  Cloud                     €    12.8  €  12.8  €  14.6      +0.0      +1.8
+    +33.3% revenues in FY22
+  Software support          €    12.2  €  12.2  €  13.8      +0.0      +1.6
+    +4.4% revenues in FY22
+  Services                  €     4.5  €   4.5  €   5.0      +0.0      +0.5
+    +15.6% revenues in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    31.6  €  31.6  €  35.8      +0.0      +4.2
+  FY2023E = FY22 €29.52B × (1 + 7.0%: midpoint of the FY23 cloud and software revenue outlook, applied to total revenue); split pro rata to FY22 revenue by line (SAP FY2022 20-F, Qualtrics included: the release prints no services line for the year)
+  Q3 FY23 (released 2023-10-18): revenue €7.74B +3.6%; software -17.5%, support -4.8%, services -0.4%;
+  cloud and software revenue +4.2% (+9% at constant currencies); operating margin 22.26% (+143.6bp); EPS €1.08 vs €0.75, diluted, IFRS, continuing operations
+  By line: software licences €335M against €406M, cloud €3,472M against €2,986M, software support €2,872M against €3,016M, services €1,065M against €1,069M
+  FY23 outlook (Q3 FY23 release): '€27.0 – 27.4 billion cloud and software revenue at constant currencies (2022: €25.39 billion), up 6% to 8% at constant currencies.' — cloud and software revenue +6% to +8% at constant currencies; continuing operations, Qualtrics left out; the operating profit outlook is a level in euros, and no margin is given or derived; no figure for EPS
+
+  FY2023E EPS check:  €31.6B × 15.3% pre-tax × (1−32.0%) ÷ 1.180B  =  €2.78  (FY2023E: no EPS outlook, FY22's €2.80 stands)
+  FY2025E BEAR check: €31.6B × 15.3% ÷ 1.176B  =  €2.79  (scenario €1.10)
+  FY2025E BULL check: €35.8B × 15.7% ÷ 1.176B  =  €3.25  (scenario €3.22)
+  Every 1pp of pre-tax margin ≈ €0.18 EPS ≈ €5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Software revenue growth            -30.0%  ≥-11.0%    ≥7.0%   ≥27.0%    -17.5%  ⚠ BEAR  █░░░
+  Support revenue growth              -1.0%    ≥6.0%   ≥13.0%   ≥44.0%     -4.8%  ⚠ BEAR  █░░░
+  Total revenue growth               -22.0%   ≥-5.0%   ≥12.0%   ≥23.0%     +3.6%  ◦ BASE  ██░░
+  Services revenue growth            -35.0%  ≥-14.0%    ≥7.0%   ≥27.0%     -0.4%  ◦ BASE  ██░░
+  Operating margin change           -1200.0bp  ≥-530.0bp  ≥140.0bp  ≥510.0bp  +143.6bp  ▲ BULL  ███░
+  Cloud: net effect on licences and support   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.75 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from €135 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj -0.20  →  Adj composite 1.57  →  Gap -2.20  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 software revenue -36.7%, support +4.4%, total +10.0%, operating margin 20.63%; Software licences 7% of FY22 revenue; Q3 operating margin 22.26% (+143.6bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 48.2x FY23E vs a 27.3x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY23 cloud and software revenue outlook at constant currencies +6-8% vs a 6.0% 9-yr median  (+0.10 × 20%  =  +0.020)
+    +  FY22 year-end cash and cash equivalents €9.01B, FY22 free cash flow €4.77B, dividend €2.05 a year, SAP bought back €1.50B of its shares in 2022  (+0.30 × 15%  =  +0.045)
+    +  Cloud software: 'cloud offerings' — SAP sells it as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition (FY2022 20-F): 'price pressure, cost increases, and loss of market share' through competitors 'and hyperscalers'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Software revenue growth             -17.5%    -30.0%  -12.5%  New licences are the first thing cut
+  Support revenue growth               -4.8%     -1.0%   +3.8%  The installed base stops paying more
+  Total revenue growth                 +3.6%    -22.0%  -25.6%  Licences and projects fall together
+  Services revenue growth              -0.4%    -35.0%  -34.6%  Fewer installations, fewer projects
+  Operating margin change           +143.6bp  -1200.0bp  -1343.6bp  Costs run ahead of licence revenue
+  Cloud: net effect on licences and support    +2.0/4    +1.0/4  -1.0/4  Customers rent rival cloud software
+
+  Bear composite:  1.00  →  Bear scenario price: ~€44  (model)  /  €24 (defined)
+  Bear probability (proxy model):  33.0%
+
+  KEY TRIGGER: software revenue growth went from -25.8% (Q2 FY23) to -17.5% (Q3 FY23);
+  the bear case needs the operating margin (+143.6bp on the year now) to
+  follow licence revenue down. The bear needs customers to stop
+  paying for support as well as for new licences.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €2.80  (FY2023E: no EPS outlook, FY22's €2.80 stands)
+  Min viable P/E at panic:          22x  [median of calendar-year P/E lows: 2013 21.1x, 2014 18.6x, 2015 21.3x, 2016 21.3x, 2017 24.6x, 2018 24.1x, 2019 30.3x, 2020 20.1x, 2021 22.8x, 2022 28.9x, 2023 34.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €62/share
+  Current €135 vs Updated EPP €62:  +119%  ⚠ far above floor — large drawdown room
+  Bear €24 vs Updated EPP €62:  -61%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Software revenue growth                    -11.0       +6.5   BASE floor (vs -18 now)
+  Support revenue growth                       6.0      +10.8   BASE floor (vs -5 now)
+  Total revenue growth                        -5.0       -8.6   BASE floor (vs +4 now)
+  Services revenue growth                    -14.0      -13.6   BASE floor (vs -0 now)
+  Operating margin change                   -530.0     -673.6   BASE floor (vs +144 now)
+  Cloud: net effect on licences and support             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €2.80 × (1+5.2%)² = €3.10
+  At 27x P/E (conservative):  €84/share
+  + Cumul. dividends (2yr):  +€4.22/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €84  (▼51 from €135)
+  Conservative total return:  -35% over 2yr  = -17%/yr
+
+  5.2% EPS growth is what is left once the premium multiple (48.2x)
+  mean-reverts to 27x. Breakeven at 27x needs FY2025E EPS of €4.84,
+  i.e. 31.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €96.12  –  €135.12  (at 99th pct of range)
+  Annual dividend:      €2.05/share  (yield 1.5%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 0.56
+  1-sigma range (1yr):  €107  –  €162  (€135 ± 20%)
+  2-sigma range (1yr):  €80  –  €190
+  ────────────────────────────────────────────────────────────
+  Bear €24 requires:  ~4.0σ price move  (unusual — requires fundamental break)
+  A business software company with a 0.6 beta: the stock is +40% off its December
+  low while software revenue growth went from -25.8% (Q2 FY23) to -17.5% (Q3 FY23).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.10  21.7x  €     24    33.0%      1.2%   +31.7pp  EPS -37.2%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct
+  BASE        3.22  27.3x  €     88    50.0%      4.3%   +45.7pp  EPS +7.2%/yr (FY23 cloud and software outlook + margin + buyback); P/E at its 10-yr median
+  BULL        3.22  32.6x  €    105    14.3%     15.0%    -0.7pp  EPS +7.2%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.49  41.3x  €    185     2.7%     79.5%   -76.8pp  EPS +26.7%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €72  /  Market EV: €167  /  Current: €135
+  Conservative EV (2yr, ④): €84 + €4.22 divs = €88 total value
+  Downside (→ Bear €24): 82.2%   Upside (→ Bull €105): -22.1%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €135 the market needs €178 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.57: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +119%    -2.20  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +119%    -1.90  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +119%    -2.20  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +119%    -2.20  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +119%    -2.20  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +119%    -1.90  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +93%    -2.10  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +119%    -2.11  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY23 print (the release gives no date) — the next read on software revenue (-17.5% now) and the outlook
+  (2) Support revenue — -4.8% in Q3 FY23: the recurring base under the licence cycle
+  (3) The FY23 outlook: '€27.0 – 27.4 billion cloud and software revenue at constant currencies (2022: €25.39 billion), up 6% to 8% at constant currencies.' (Q3 FY23 release)
+  (4) Operating margin — 22.26% in Q3 FY23 (+143.6bp); no margin outlook in numbers
+  (5) Capital return at 48x — dividend €2.05 a year; SAP bought back €1.50B of its shares in 2022: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €62  |  ADD below ~€75  |  TRIM above €105
+════════════════════════════════════════════════════════════════════════
+

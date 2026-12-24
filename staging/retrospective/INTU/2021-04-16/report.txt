@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  INTU  ·  Intuit Inc.  ·  $415.82  ·  RETROSPECTIVE as of 2021-04-16
+  Signal: ✕ AVOID   Ratio B: 3.06x   Adj gap: -1.43  [OVERVALUED]
+  Point-in-time: 17 sources, latest published 2021-04-16; latest print Q2 FY21 (February 23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2021E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Small Business & Self-Employ  $  4.70  $ 4.70  $ 5.66    +0.00    +0.96
+    +14.6% revenue in FY20
+  Consumer                      $  3.64  $ 3.64  $ 4.39    +0.00    +0.75
+    +13.0% revenue in FY20
+  Strategic Partner             $  0.57  $ 0.57  $ 0.69    +0.00    +0.12
+    +3.6% revenue in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  8.91  $ 8.91  $10.74    +0.00    +1.83
+  FY2021E = FY20 $7.679B × (1 + 15.9%: FY21 revenue guide ($8,810-8,995M, Q2 FY21 release)); split pro rata to FY20 segment revenue (FY2020 10-K)
+  Q2 FY21 (February 23): revenue $1.576B -7.1% YoY (+19.1% QoQ); deferred revenue $0.752B +12.1%; support + S&M + R&D + G&A +10.4%;
+  gross margin 76.71% (-324.0bp); operating margin -1.59% (-1750.6bp); EPS $0.07 vs $0.91
+  Revenue: revenue $1,576.0M vs $1,696.0M a year earlier, $1,323.0M the quarter before (a seasonal business); deferred revenue $752.0M (2021-01-31) vs $671.0M a year earlier (the balance sheets); GAAP diluted EPS $0.07 vs $0.91; diluted shares 273.0M; 'Credit Karma revenue of $144 million since the acquisition closed on Dec. 3.' 'Consumer Group revenue declined 71 percent to $147 million, driven by the later IRS opening this year. The IRS began accepting and processing returns starting Feb. 12, compared to Jan. 27 last year.' (Q2 FY21 release)
+  Q3 FY21 outlook: Q3 FY21 revenue $4,605-4,655M ('Three Months Ending April 30, 2021: Revenue | 4,605 | 4,655') against Q3 FY20's $3,002.0M (IN86): +53.4% to +55.1% YoY (the release: 'Revenue growth of approximately 53 to 55 percent.'); display only: 'Three Months Ending April 30, 2021: Diluted earnings per share | 5.85 | 5.95'; FY21 guide (Q1 FY21 release, 8-K of 2020-12-07, 8-K of 2021-02-09, Q2 FY21 release): GAAP diluted EPS $5.30-5.50 ('Twelve Months Ending July 31, 2021: Diluted earnings per share | 5.30 | 5.50', Q2 FY21 release); non-GAAP 8.20 to 8.40, display only ('Reflects estimated adjustments in item [c], income taxes related to these adjustments, a $30 million gain from the sale of a note receivable that was previously written off, and other income tax effects related to the use of the non-GAAP tax rate.'); revenue $8,810-8,995M ('Twelve Months Ending July 31, 2021: Revenue | 8,810 | 8,995', Q2 FY21 release; the segment bridge only); GAAP operating income $1,920-1,990M (dollars, display only, Q2 FY21 release); no FY21 operating margin row, so no guided step (none is derived from two dollar ranges)
+
+  FY2021E EPS check:  $8.910B × 28.6% pre-tax × (1−16.9%) ÷ 0.273B  =  $7.76  (FY2021E EPS, guide midpoint ($5.30-5.50, Q2 FY21 release))
+  FY2023E BEAR check: $8.910B × 28.6% ÷ 0.262B  =  $8.09  (scenario $1.31)
+  FY2023E BULL check: $10.740B × 29.0% ÷ 0.262B  =  $9.89  (scenario $13.19)
+  Every 1pp of pre-tax margin ≈ $0.271 EPS ≈ $8.81/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -18.0%    ≥-1.0%    ≥16.0%    ≥36.0%     -7.1%  ⚠ BEAR  █░░░
+  Deferred revenue growth                -9.0%     ≥5.0%    ≥19.0%   ≥158.0%    +12.1%  ◦ BASE  ██░░
+  Gross margin change                 -840.0bp  ≥-380.0bp   ≥70.0bp  ≥300.0bp  -324.0bp  ◦ BASE  ██░░
+  Opex growth less revenue             +11.0pp    ≤5.0pp   ≤-1.0pp  ≤-16.0pp   +17.5pp  ⚠ BEAR  █░░░
+  Operating margin change             -1540.0bp  ≥-740.0bp   ≥60.0bp  ≥1690.0bp  -1750.6bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.50 / 4.00
+  Market composite:   2.83 / 4.00  (back-solved from $415.82 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.40  →  Gap -1.43  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenue +13.2%, gross margin 82.0%; Q2 deferred revenue +12.1% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 77.0x FY21E vs a 32.5x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q3 FY21 revenue guide (Q2 FY21 release) +53.4-55.1% vs a 10.9% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, cash equivalents and investments $2.738B (Q2 FY21), long-term debt $2,033.0M and short-term debt $325.0M, long-term investments $41.0M apart, FY20 free cash flow $2.277B (operating cash flow $2,414.0M less purchases of property and equipment $59.0M and internal use software $78.0M), dividend $2.36 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -7.1%    -18.0%  -10.9%  Tax units or small-business software …
+  Deferred revenue growth               +12.1%     -9.0%  -21.1%  Subscriptions and support plans stop …
+  Gross margin change                 -324.0bp  -840.0bp  -516.0bp  Services and amortization outgrow sof…
+  Opex growth less revenue             +17.5pp   +11.0pp  -6.5pp  Support, marketing, R&D and G&A outgr…
+  Operating margin change             -1750.6bp  -1540.0bp  +210.6bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$152.22  (model)  /  $29.48 (defined)
+  Bear probability (proxy model):  53.1%
+
+  KEY TRIGGER: revenue went from +13.6% (Q1 FY21) to -7.1% YoY (Q2 FY21), +19.1% on the quarter before (seasonal);
+  the bear case needs deferred revenue (+12.1% YoY now) and the operating
+  margin (-1750.6bp now) giving way. A slowdown shows up in the next quarter's revenue guide first, then in
+  deferred revenue and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.40  (FY2021E EPS, guide midpoint ($5.30-5.50, Q2 FY21 release))
+  Min viable P/E at panic:          26x  [median of calendar-year P/E lows: 2011 16.6x, 2012 21.7x, 2013 21.4x, 2014 23.7x, 2015 26.3x, 2016 27.9x, 2017 26.3x, 2018 30.0x, 2019 32.0x, 2020 28.1x, 2021 66.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $140.40/share
+  Current $415.82 vs Updated EPP $140.40:  +196%  ⚠ far above floor — large drawdown room
+  Bear $29.48 vs Updated EPP $140.40:  -79%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -1.0       +6.1   BASE floor (vs -7 now)
+  Deferred revenue growth                        5.0       -7.1   BASE floor (vs +12 now)
+  Gross margin change                         -380.0      -56.0   BASE floor (vs -324 now)
+  Opex growth less revenue                       5.0      -12.5   BASE floor (vs +18 now)
+  Operating margin change                     -740.0    +1010.6   BASE floor (vs -1751 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.40 × (1+54.3%)² = $12.86
+  At 32x P/E (conservative):  $411.43/share
+  + Cumul. dividends (2yr):  +$4.86/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $411.43  (▼4.39 from $415.82)
+  Conservative total return:  +0% over 2yr  = +0%/yr
+
+  54.3% EPS growth is what is left once the premium multiple (77.0x)
+  mean-reverts to 32x. Breakeven at 32x needs FY2023E EPS of $12.84,
+  i.e. 54.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $246.42  –  $423.74  (at 96th pct of range)
+  Annual dividend:      $2.36/share  (yield 0.6%)
+  Realized vol:         32% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.26
+  1-sigma range (1yr):  $281.93  –  $549.71  ($415.82 ± 32%)
+  2-sigma range (1yr):  $148.03  –  $683.61
+  ────────────────────────────────────────────────────────────
+  Bear $29.48 requires:  ~2.9σ price move  (unusual — requires fundamental break)
+  A seasonal software company, read year on year: the stock is +67% off its April
+  low (52 weeks) while revenue went from +13.6% (Q1 FY21) to -7.1% YoY (Q2 FY21), +19.1% on the quarter before (seasonal).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.31   22.5x  $  29.48    53.1%      5.1%   +48.0pp  EPS -50.7%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE       13.19   32.5x  $ 428.68    35.0%     17.7%   +17.3pp  EPS +56.3%/yr (Q3 FY21 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL       13.19   41.1x  $ 542.11    10.0%     61.9%   -51.9pp  EPS +56.3%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      14.08   63.6x  $ 895.49     1.9%     15.3%   -13.4pp  EPS +61.5%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $236.98  /  Market EV: $549.89  /  Current: $415.82
+  Conservative EV (2yr, ④): $411.43 + $4.86 divs = $416.29 total value
+  Downside (→ Bear $29.48): 92.9%   Upside (→ Bull $542.11): 30.4%   Ratio B 3.06x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $415.82 the market needs $549.92 in two years —
+  above the BULL case. That is a market composite of 2.83 against a model
+  read of 1.40: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.06x    +196%    -1.43  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.90x    +196%    -0.70  OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)    30.10x    +196%    -2.37  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.70x    +196%    -1.33  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.52x    +196%    -1.52  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.06x    +196%    -1.13  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.06x    +166%    -1.43  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.06x    +196%    -1.16  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY21 print (May) — revenue against the Q3 FY21 revenue guide (Q2 FY21 release): +53.4-55.1% YoY
+  (2) Deferred revenue — +12.1% YoY in Q2 FY21: subscriptions, support plans and tax services billed ahead of revenue
+  (3) The FY21 EPS guide — $5.30-5.50 GAAP (Q2 FY21 release)
+  (4) Operating expenses — support, selling and marketing, R&D and G&A +10.4% against revenue -7.1% in Q2 FY21 (+17.5pp)
+  (5) Capital structure at 77x — repurchases $0.32B in FY20 (purchases of treasury stock); cash dividends $0.561B
+  ✕ AVOID  |  EPP floor $140.40  |  ADD below ~$364.38  |  TRIM above $542.11
+════════════════════════════════════════════════════════════════════════
+

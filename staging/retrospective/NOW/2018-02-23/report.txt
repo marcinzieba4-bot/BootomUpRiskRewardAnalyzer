@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  NOW  ·  ServiceNow, Inc.  ·  $160.40  ·  RETROSPECTIVE as of 2018-02-23
+  Signal: ◉ BUY   Ratio B: 0.31x   Adj gap: -0.36  [MODESTLY OVERVALUED]
+  Point-in-time: 9 sources, latest published 2018-02-23; latest print Q4 2017 (Jan 31)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenue, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2018E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Subscription                  $ 2.365  $2.365  $5.845   +0.000   +3.480
+    +42.4% revenue in FY17
+  Professional services and ot  $ 0.263  $0.263  $0.649   +0.000   +0.386
+    +14.4% revenue in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 2.628  $2.628  $6.494   +0.000   +3.866
+  FY2018E = FY17 $1.933B × (1 + 35.9%: the FY18 subscription revenue guide $2,355-2,375M at its midpoint against FY17's $1,739.795M, applied to total revenue); split pro rata to FY17 revenue lines (the Q4 2017 release)
+  Q4 2017 (Jan 31): revenue $0.546B +41.7% YoY (+9.7% QoQ); subscription +44.3%; deferred revenue +47.5%; R&D + S&M + G&A +39.7%;
+  gross margin 75.41% (+261.8bp); operating margin -2.40% (+371.7bp); EPS $(0.16) vs $(0.20)
+  Revenue: revenue $546.4M vs $385.7M a year earlier, $498.2M the quarter before; subscription $497.2M vs $344.6M; deferred revenue $1,320.4M vs $895.1M a year earlier (the Q4 2016 balance); GAAP diluted EPS $(0.16) vs $(0.20); weighted diluted shares 173.6M (a loss quarter's count is the basic one)
+  Q1 2018: subscription revenue guided at $525-530M, +35% to +37% as reported and +31% to +32% in constant currency (NW29); FY18: subscription revenue $2,355-2,375M; no total revenue guide and no fiscal-year EPS guide; the FY18 GAAP operating margin guided at 0% is zero, where a guided step has no meaning, so none is taken
+
+  FY2018E EPS check:  $2.628B × -7.7% pre-tax × (1−-0.1%) ÷ 0.174B  =  $(1.17)  (FY2018E: no fiscal-year EPS guide, so the $0.08 of fiscal 2011 (the year to June 30, 2011) stands; FY12, FY13, FY14, FY15, FY16, FY17 are losses)
+  FY2020E BEAR check: $2.628B × -7.7% ÷ 0.194B  =  $(1.05)  (scenario $0.08)
+  FY2020E BULL check: $6.494B × -7.3% ÷ 0.194B  =  $(2.45)  (scenario $0.13)
+  Every 1pp of pre-tax margin ≈ $0.152 EPS ≈ $275.62/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Subscription revenue growth           +80.0%    ≥98.0%   ≥116.0%   ≥371.0%    +44.3%  ⚠ BEAR  █░░░
+  Deferred revenue growth               +31.0%    ≥70.0%   ≥109.0%   ≥143.0%    +47.5%  ⚠ BEAR  █░░░
+  Gross margin change                 -3720.0bp  ≥-1700.0bp  ≥330.0bp  ≥1120.0bp  +261.8bp  ◦ BASE  ██░░
+  Opex growth less revenue            +277.0pp   ≤96.0pp  ≤-86.0pp  ≤-283.0pp    -2.0pp  ◦ BASE  ██░░
+  Operating margin change             -12630.0bp  ≥-3490.0bp  ≥5660.0bp  ≥15530.0bp  +371.7bp  ◦ BASE  ██░░
+  Disruption theme: none in scope       +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   1.86 / 4.00  (back-solved from $160.40 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj +0.00  →  Adj composite 1.50  →  Gap -0.36  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 revenue +39.0%, gross margin 74.2%; Q4 subscription revenue +44.3%, gross margin 75.41% (+262bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 2005.0x FY18E vs a 1819.2x 37-trading-day ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q1 2018 subscription revenue guide $525-530M vs $388M a year earlier, in constant currency as stated +31-32% vs a 54.0% 6-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and investments $2.171B, convertible senior notes $630.0M and $543.4M current net (Q4 2017), FY16 cash from operations $0.160B, no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Subscription revenue growth           +44.3%    +80.0%  +35.7%  New subscriptions and renewals slow: …
+  Deferred revenue growth               +47.5%    +31.0%  -16.5%  Billings slow ahead of revenue: the n…
+  Gross margin change                 +261.8bp  -3720.0bp  -3981.8bp  Data-center and service costs outgrow…
+  Opex growth less revenue              -2.0pp  +277.0pp  +279.0pp  Sales and marketing, R&D and G&A do n…
+  Operating margin change             +371.7bp  -12630.0bp  -13001.7bp  Operating leverage works in reverse
+  Disruption theme: none in scope       +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers this …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$163.73  (model)  /  $135.01 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: revenue went from +39.3% (Q3 2017) to +41.7% YoY (Q4 2017), +9.7% on the quarter before;
+  the bear case needs a downturn in gross margin (+261.8bp now)
+  and deferred revenue growth (+47.5% YoY) giving way. New contracts slow first; the bear needs customers
+  to stop renewing and adding users at the same time.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.08  (FY2018E: no fiscal-year EPS guide, so the $0.08 of fiscal 2011 (the year to June 30, 2011) stands; FY12, FY13, FY14, FY15, FY16, FY17 are losses)
+  Min viable P/E at panic:          1646x  [median of calendar-year P/E lows: 2018 1646.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $131.68/share
+  Current $160.40 vs Updated EPP $131.68:  +22%  moderate distance to floor
+  Bear $135.01 vs Updated EPP $131.68:  +3%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Subscription revenue growth                   98.0      +53.7   BASE floor (vs +44 now)
+  Deferred revenue growth                       70.0      +22.5   BASE floor (vs +48 now)
+  Gross margin change                        -1700.0    -1961.8   BASE floor (vs +262 now)
+  Opex growth less revenue                      96.0      +98.0   BASE floor (vs -2 now)
+  Operating margin change                    -3490.0    -3861.7   BASE floor (vs +372 now)
+  Disruption theme: none in scope                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.08 × (1+23.8%)² = $0.12
+  At 1819x P/E (conservative):  $223.07/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $223.07  (▲62.67 from $160.40)
+  Conservative total return:  +39% over 2yr  = +20%/yr
+
+  23.8% EPS growth is what is left once the premium multiple (2005.0x)
+  mean-reverts to 1819x. Breakeven at 1819x needs FY2020E EPS of $0.09,
+  i.e. 5.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr, or since the listing on 2012-06-29)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $83.42  –  $160.73  (at 100th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         26% annualized (251 daily log returns, 1-yr or since the listing)
+  Beta vs broad market: 1.33
+  1-sigma range (1yr):  $119.34  –  $201.46  ($160.40 ± 26%)
+  2-sigma range (1yr):  $78.28  –  $242.52
+  ────────────────────────────────────────────────────────────
+  Bear $135.01 requires:  ~0.6σ price move  (within normal vol range)
+  A subscription business whose revenue follows contracts already signed: the stock is +91% off its March
+  low (52 weeks, or since the listing) while revenue went from +39.3% (Q3 2017) to +41.7% YoY (Q4 2017), +9.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.08  1687.6x  $ 135.01    44.8%     25.4%   +19.4pp  Flat EPS (no EPS change in FY11 to measure: the 0% cap); P/E to its 10th pct
+  BASE        0.13  1819.2x  $ 236.50    41.2%     55.6%   -14.4pp  EPS +25.8%/yr (Q1 guide YoY + margin + buyback); P/E at its 37-trading-day ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 median
+  BULL        0.13  1871.8x  $ 243.33    11.8%     15.9%    -4.1pp  EPS +25.8%/yr (no FY11 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL       0.13  1925.4x  $ 250.30     2.2%      3.0%    -0.8pp  EPS +25.8%/yr (no 2-yr run in FY11: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $192.17  /  Market EV: $212.21  /  Current: $160.40
+  Conservative EV (2yr, ④): $223.07 + $0.00 divs = $223.07 total value
+  Downside (→ Bear $135.01): 15.8%   Upside (→ Bull $243.33): 51.7%   Ratio B 0.31x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $160.40 the market needs $212.13 in two years —
+  at or below the BASE case. That is a market composite of 1.86 against a model
+  read of 1.50: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.31x     +22%    -0.36  MODESTLY OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.23x     +22%    -0.27  MODESTLY OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.36x     +22%    -0.49  MODESTLY OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.24x     +22%    -0.27  MODESTLY OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.39x     +22%    -0.47  MODESTLY OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.31x     +22%    -0.06  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.31x     +22%    -0.36  MODESTLY OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.31x     +22%    -0.12  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2018 print (the quarter ends in March) — revenue against the Q1 2018 subscription revenue guide $525-530M vs $388M a year earlier, in constant currency as stated: +31-32% YoY
+  (2) Gross margin — +261.8bp in Q4 2017: data-center and professional services costs against revenue
+  (3) The Q1 2018 subscription revenue guide, +31% to +32% YoY in constant currency: the release guides that line, not total revenue
+  (4) Deferred revenue, +47.5% YoY in Q4 2017: billings run ahead of revenue, so slower signings would show here first
+  (5) Capital structure at 2005x — no dividend; $55.0M of common stock repurchased in Q2 2017 with the convertible notes; no repurchase program
+  ◉ BUY  |  EPP floor $131.68  |  ADD below ~$201.03  |  TRIM above $243.33
+════════════════════════════════════════════════════════════════════════
+

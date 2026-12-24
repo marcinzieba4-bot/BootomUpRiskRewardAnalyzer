@@ -1,0 +1,263 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ORCL",
+ "company": "Oracle Corporation",
+ "as_of": "2010-06-04",
+ "price_date": "2010-06-04",
+ "price": 22.13,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); enterprise software signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "CYCLICAL, on the FY2009 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'The markets in which we sell our products and services have, at times, experienced weak economic conditions that have negatively affected our revenues'. The business: 'We are the world’s largest enterprise software company'; on competing ways to deliver software: 'Software-as-a-Service (SaaS) offerings, which also continue to alter the competitive landscape'. No disruption theme in the registry covers enterprise software on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; consulting was 14.0% of revenue in that 10-K)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "CYCLICAL, on the FY2009 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'The markets in which we sell our products and services have, at times, experienced weak economic conditions that have negatively affected our revenues'. The business: 'We are the world’s largest enterprise software company'; on competing ways to deliver software: 'Software-as-a-Service (SaaS) offerings, which also continue to alter the competitive landscape'. No disruption theme in the registry covers enterprise software on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; consulting was 14.0% of revenue in that 10-K). cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.41x; +19% to EPP floor; model-vs-market gap +0.71; conservative 2yr +37%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.41,
+  "ratio_b_fmt": "0.41x",
+  "epp": 18.53,
+  "epp_gap_pct": 19.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.35,
+  "sca": 0.201,
+  "adj_composite": 2.551,
+  "market_composite": 1.84,
+  "adj_gap": 0.71,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 37.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.86,
+    "pe": 18.2,
+    "price": 16,
+    "desc": "EPS -11.4%/yr (worst year FY01-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.41,
+    "pe": 22.2,
+    "price": 31,
+    "desc": "EPS +13.7%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.41,
+    "pe": 26.3,
+    "price": 37,
+    "desc": "EPS +13.7%/yr (FY01-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.81,
+    "pe": 41.5,
+    "price": 75,
+    "desc": "EPS +28.7%/yr (best 2-yr run FY01-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.41,
+   "epp_gap_pct": 19.4,
+   "adj_gap": 0.71,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.14,
+   "epp_gap_pct": 19.4,
+   "adj_gap": 1.14,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.92,
+   "epp_gap_pct": 19.4,
+   "adj_gap": 0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 37.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.39,
+   "epp_gap_pct": 19.4,
+   "adj_gap": 0.77,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.51,
+   "epp_gap_pct": 19.4,
+   "adj_gap": 0.61,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.41,
+   "epp_gap_pct": 19.4,
+   "adj_gap": 1.01,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.41,
+   "epp_gap_pct": 1.5,
+   "adj_gap": 0.71,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.41,
+   "epp_gap_pct": 19.4,
+   "adj_gap": 0.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "ORCL (retrospective, 2010-06-04) ◉ BUY — Ratio B 0.41x (27.7% downside to Bear $16 / +67.2% upside to Bull $37) | Adj composite 2.55 vs market 1.84: gap +0.71 [UNDERVALUED] | +19% above the EPP floor $19 (17x FY10E $1.09) | Conservative 2-yr case: +37.0% total (+18.5%/yr) | At 20.3x FY10E the 15% hurdle price $29 sits at or below the BASE case; new license revenue +13.3% and updates and support +13.0% in Q3 FY10, forward revenues +12% (no Q4 FY10 revenue guide, Q3 FY10 revenue in constant currency); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "OC26",
+   "published": "2009-06-30",
+   "filed": "accepted 2009-06-29 17:05 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2009 Form 10-K (accession 0000950123-09-018689)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095012309018689/f52658e10vk.htm",
+   "supports": "the FY2009 history vintage: fiscal 2005-2009; the business and competition sentences"
+  },
+  {
+   "id": "OC20",
+   "published": "2008-07-02",
+   "filed": "accepted 2008-07-02 06:01 ET, before the open",
+   "title": "Oracle Corporation, FY2008 Form 10-K (accession 0000950134-08-012257)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095013408012257/f41477e10vk.htm",
+   "supports": "the FY2008 history vintage: fiscal 2004-2008; the business and competition sentences"
+  },
+  {
+   "id": "OC13",
+   "published": "2007-07-02",
+   "filed": "accepted 2007-06-29 17:04 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2007 Form 10-K (accession 0000950134-07-014478)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095013407014478/f31530e10vk.htm",
+   "supports": "the FY2007 history vintage: fiscal 2003-2007; rule T's fiscal 2006 and 2007 changes; the business and competition sentences; no cash dividends"
+  },
+  {
+   "id": "OC9",
+   "published": "2006-07-24",
+   "filed": "accepted 2006-07-21 17:24 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2006 Form 10-K (accession 0001193125-06-151154)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312506151154/d10k.htm",
+   "supports": "fiscal 2002 revenue, diluted EPS and shares; rule T's fiscal 2005 changes, and 2006's in deferred revenues"
+  },
+  {
+   "id": "OC8",
+   "published": "2005-07-01",
+   "filed": "accepted 2005-07-01 06:14 ET, before the open",
+   "title": "Oracle Corporation, FY2005 Form 10-K (accession 0001193125-05-136288)",
+   "url": "https://www.sec.gov/Archives/edgar/data/777676/000119312505136288/d10k.htm",
+   "supports": "fiscal 2001 revenue, diluted EPS and shares; rule T's fiscal 2004 changes, and 2005's in deferred revenues"
+  },
+  {
+   "id": "OC7",
+   "published": "2004-06-25",
+   "filed": "accepted 2004-06-25 15:41 ET, before the close",
+   "title": "Oracle Corporation, FY2004 Form 10-K (accession 0000950134-04-009282)",
+   "url": "https://www.sec.gov/Archives/edgar/data/777676/000095013404009282/f99870e10vk.htm",
+   "supports": "rule T's fiscal 2003 changes, and 2004's in deferred revenues; the after-tax gain in fiscal 2000's net income"
+  },
+  {
+   "id": "OC25",
+   "published": "2009-06-24",
+   "filed": "accepted 2009-06-23 16:27 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2009 results (8-K) (accession 0000950123-09-016332)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095012309016332/f52678e8vk.htm",
+   "supports": "the Q4 FY09 print and the fiscal 2009 figures"
+  },
+  {
+   "id": "OC28",
+   "published": "2009-09-17",
+   "filed": "accepted 2009-09-16 16:22 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2010 results (8-K) (accession 0001193125-09-192836)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312509192836/d8k.htm",
+   "supports": "the Q1 FY10 print"
+  },
+  {
+   "id": "OC30",
+   "published": "2009-12-18",
+   "filed": "accepted 2009-12-17 16:07 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q2 FY2010 results (8-K) (accession 0001193125-09-254883)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312509254883/d8k.htm",
+   "supports": "the Q2 FY10 print"
+  },
+  {
+   "id": "OC33",
+   "published": "2010-03-26",
+   "filed": "accepted 2010-03-25 16:15 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2010 results (8-K) (accession 0001193125-10-067110)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312510067110/d8k.htm",
+   "supports": "the Q3 FY10 print, the first with hardware systems lines"
+  },
+  {
+   "id": "OC23",
+   "published": "2009-03-19",
+   "filed": "accepted 2009-03-18 16:17 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2009 results (8-K) (accession 0000950134-09-005620)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095013409005620/f51801e8vk.htm",
+   "supports": "the Q3 FY09 print; the first quarterly cash dividend, $0.05"
+  },
+  {
+   "id": "OC32",
+   "published": "2010-01-28",
+   "filed": "accepted 2010-01-28 12:45 ET, before the close",
+   "title": "Oracle Corporation, 8-K on the completed purchase of Sun Microsystems (accession 0001193125-10-015241)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312510015241/d8k.htm",
+   "supports": "the purchase of Sun Microsystems completed"
+  },
+  {
+   "id": "Y0",
+   "published": "2010-06-04",
+   "title": "Yahoo Finance daily prices, Oracle Corporation common stock (NASDAQ: ORCL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ORCL/history",
+   "supports": "close $22.13 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

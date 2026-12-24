@@ -1,0 +1,246 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ORCL",
+ "company": "Oracle Corporation",
+ "as_of": "2019-10-11",
+ "price_date": "2019-10-11",
+ "price": 56.89,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); enterprise software signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "CYCLICAL, on the FY2019 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'Oracle provides products and services that address enterprise information technology (IT) environments'; on its competition: 'Our enterprise cloud license and on-premise license, and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Amazon.com, Inc., Microsoft Corporation'. CLOUD, live and scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is on the watch list, company-acknowledged, with no market read; OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' (services, consulting among them, were 8.2% of revenue in that 10-K); ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', is out of scope: the FY2019 10-K names retail only as an industry its products serve and never uses the word e-commerce; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', is out of scope: the FY2019 10-K uses the word only of data ('unstructured, streaming and structured data'); ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is out of scope: the FY2019 10-K names 'the effects of climate change (such as sea level rise, drought, flooding, wildfires and increased storm sensitivity)' as a risk to its operations and speaks of 'the energy intensity and energy mix for our data center operations'; Oracle holds no oil, gas or coal reserves",
+  "theme_watch": [
+   {
+    "theme": "CLOUD",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Oracle's own FY2019 10-K says 'Our enterprise cloud license and on-premise license, and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Amazon.com, Inc., Microsoft Corporation', and names 'the adoption of cloud-based IT offerings including SaaS and IaaS offerings' among the factors that affect its sales. It adds that 'the increasing prevalence of cloud delivery models offered by us and our competitors may unfavorably impact the pricing of our other cloud and license, hardware and services offerings, and we may also incur increased cloud delivery expenses as we expand our cloud operations and update our infrastructure, all of which could reduce our revenues and/or profitability'. It sells such services itself: 'cloud services revenues, which provide customers access to Oracle Cloud applications and infrastructure technologies via cloud-based deployment models'. The stock trades at 19.2x FY20E: a premium. Re-file as DISRUPTION_EXPOSED (CLOUD) only if dated evidence shows the market pricing cloud substitution of Oracle's licensed software specifically."
+   }
+  ],
+  "evidence": [
+   "OC91"
+  ]
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "CYCLICAL, on the FY2019 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'Oracle provides products and services that address enterprise information technology (IT) environments'; on its competition: 'Our enterprise cloud license and on-premise license, and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Amazon.com, Inc., Microsoft Corporation'. CLOUD, live and scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is on the watch list, company-acknowledged, with no market read; OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' (services, consulting among them, were 8.2% of revenue in that 10-K); ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', is out of scope: the FY2019 10-K names retail only as an industry its products serve and never uses the word e-commerce; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', is out of scope: the FY2019 10-K uses the word only of data ('unstructured, streaming and structured data'); ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is out of scope: the FY2019 10-K names 'the effects of climate change (such as sea level rise, drought, flooding, wildfires and increased storm sensitivity)' as a risk to its operations and speaks of 'the energy intensity and energy mix for our data center operations'; Oracle holds no oil, gas or coal reserves. cyclical (obsolescence risk 2/5); price rich; Ratio B 1.97x; +28% to EPP floor; model-vs-market gap -1.51; conservative 2yr -2%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 1.97,
+  "ratio_b_fmt": "1.97x",
+  "epp": 44.55,
+  "epp_gap_pct": 27.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.65,
+  "sca": 0.005,
+  "adj_composite": 1.655,
+  "market_composite": 3.17,
+  "adj_gap": -1.51,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -1.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.56,
+    "pe": 13.8,
+    "price": 35,
+    "desc": "EPS -7.1%/yr (worst year FY10-FY19 ex-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.3,
+    "pe": 17.4,
+    "price": 57,
+    "desc": "EPS +5.5%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr ex-FY18 median"
+   },
+   "BULL": {
+    "eps": 3.63,
+    "pe": 18.8,
+    "price": 68,
+    "desc": "EPS +10.5%/yr (FY10-FY19 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.81,
+    "pe": 19.9,
+    "price": 96,
+    "desc": "EPS +27.3%/yr (best 2-yr run FY10-FY19 ex-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.97,
+   "epp_gap_pct": 27.7,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.18,
+   "epp_gap_pct": 27.7,
+   "adj_gap": -1.26,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -1.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.75,
+   "epp_gap_pct": 27.7,
+   "adj_gap": -1.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.59,
+   "epp_gap_pct": 27.7,
+   "adj_gap": -1.41,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -1.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.51,
+   "epp_gap_pct": 27.7,
+   "adj_gap": -1.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.97,
+   "epp_gap_pct": 27.7,
+   "adj_gap": -1.22,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.97,
+   "epp_gap_pct": 6.4,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.97,
+   "epp_gap_pct": 27.7,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -1.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ORCL (retrospective, 2019-10-11) ✕ AVOID — Ratio B 1.97x (38.5% downside to Bear $35 / +19.5% upside to Bull $68) | Adj composite 1.66 vs market 3.17: gap -1.51 [OVERVALUED] | +28% above the EPP floor $45 (15x FY20E $2.97) | Conservative 2-yr case: -1.5% total (-0.8%/yr) | At 19.2x FY20E the 15% hurdle price $75 sits above the BULL case; license revenue -6.3% and cloud services and license support +3.0% in Q1 FY20, forward revenues +2% (no Q2 FY20 revenue guide, Q1 FY20 revenue in constant currency); cloud is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "OC91",
+   "published": "2019-06-24",
+   "filed": "accepted 2019-06-21 16:29 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2019 Form 10-K (accession 0001564590-19-023119)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459019023119/orcl-10k_20190531.htm",
+   "supports": "the FY2019 history vintage: fiscal 2015-2019, 2017 and 2018 restated; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC86",
+   "published": "2018-06-25",
+   "filed": "accepted 2018-06-22 16:09 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2018 Form 10-K (accession 0001193125-18-201034)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312518201034/d568983d10k.htm",
+   "supports": "the FY2018 history vintage: fiscal 2014-2018; the tax charge; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC81",
+   "published": "2017-06-28",
+   "filed": "accepted 2017-06-27 16:05 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2017 Form 10-K (accession 0001193125-17-214833)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312517214833/d385998d10k.htm",
+   "supports": "the FY2017 history vintage: fiscal 2013-2017; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC73",
+   "published": "2016-06-23",
+   "filed": "accepted 2016-06-22 16:24 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2016 Form 10-K (accession 0001193125-16-628942)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312516628942/d203801d10k.htm",
+   "supports": "the FY2016 history vintage: fiscal 2012-2016; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC68",
+   "published": "2015-06-26",
+   "filed": "accepted 2015-06-25 17:03 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2015 Form 10-K (accession 0001193125-15-235239)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312515235239/d920711d10k.htm",
+   "supports": "the FY2015 history vintage: fiscal 2011-2015; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC61",
+   "published": "2014-06-27",
+   "filed": "accepted 2014-06-26 17:07 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2014 Form 10-K (accession 0001193125-14-251351)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312514251351/d725622d10k.htm",
+   "supports": "the FY2014 history vintage: fiscal 2010-2014; the listing; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC90",
+   "published": "2019-06-20",
+   "filed": "accepted 2019-06-19 16:23 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2019 results (8-K) (accession 0001564590-19-022864)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459019022864/orcl-8k_20190619.htm",
+   "supports": "the Q4 FY19 print and the fiscal 2019 figures"
+  },
+  {
+   "id": "OC92",
+   "published": "2019-09-12",
+   "filed": "accepted 2019-09-11 16:51 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2020 results (8-K) (accession 0001564590-19-034522)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459019034522/orcl-8k_20190911.htm",
+   "supports": "the Q1 FY20 print"
+  },
+  {
+   "id": "OC89",
+   "published": "2019-03-15",
+   "filed": "accepted 2019-03-14 16:08 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2019 results (8-K) (accession 0001564590-19-007818)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459019007818/orcl-8k_20190314.htm",
+   "supports": "the Q3 FY19 print; the $0.24 quarterly dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-10-11",
+   "title": "Yahoo Finance daily prices, Oracle Corporation common stock (NYSE: ORCL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ORCL/history",
+   "supports": "close $56.89 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY18 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

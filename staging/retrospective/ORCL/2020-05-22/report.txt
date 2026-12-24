@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  ORCL  ·  Oracle Corporation  ·  $52.62  ·  RETROSPECTIVE as of 2020-05-22
+  Signal: ◐ WATCHLIST   Ratio B: 1.23x   Adj gap: -1.17  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2020-05-22; latest print Q3 FY20 (2020-03-12)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Line of business             FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Cloud services, support   $    27.5  $  27.5  $  30.0      +0.0      +2.5
+    +1.8% revenues in FY19
+  Licenses                  $     6.0  $   6.0  $   6.6      +0.0      +0.6
+    +1.4% revenues in FY19
+  Hardware                  $     3.8  $   3.8  $   4.2      +0.0      +0.4
+    -7.3% revenues in FY19
+  Services                  $     3.3  $   3.3  $   3.6      +0.0      +0.3
+    -4.6% revenues in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    40.6  $  40.6  $  44.4      +0.0      +3.8
+  FY2020E = FY19 $39.51B × (1 + 3.0%: no Q4 FY20 revenue guide, Q3 FY20 revenue in constant currency, applied to the year); split pro rata to FY19 revenue by line, $M (OC91)
+  Q3 FY20 (2020-03-12): total revenue $9.80B +1.9% (+3% in constant currency); licenses -1.6%, cloud services and license support +4.0%;
+  deferred revenues -2.4%; operating margin 36.01% (+66.0bp); GAAP EPS $0.79 vs $0.76
+  In constant currency: licenses +0%, cloud services and license support +5%, total revenue +3%; services -1.0% in dollars; hardware $857M (-6.3% in dollars); the release reports cloud services in one line with license support: signal 1 follows licenses alone, signal 2 that line; operating expenses include $400M of amortization of intangible assets, $7M acquisition related and $60M of restructuring; the release's non-GAAP EPS, $0.97 vs $0.87, also removes stock-based compensation and that amortization: not used
+  FY20: no EPS, revenue or margin guide in numbers in its releases (BASE takes Q3 FY20 revenue growth in constant currency); the Q3 FY20 release's first quoted sentence, display only: 'We had an extremely strong quarter with Total Revenues growing 3% in constant currency'
+
+  FY2020E EPS check:  $40.6B × 31.1% pre-tax × (1−9.7%) ÷ 3.271B  =  $3.48  (FY2020E: no EPS guide in numbers in its releases, FY19's $2.97 (GAAP) stands)
+  FY2022E BEAR check: $40.6B × 31.1% ÷ 3.048B  =  $3.74  (scenario $2.56)
+  FY2022E BULL check: $44.4B × 31.4% ÷ 3.048B  =  $4.14  (scenario $3.63)
+  Every 1pp of pre-tax margin ≈ $0.11 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Cloud and on-premise licenses      -64.0%  ≥-25.0%   ≥13.0%   ≥21.0%     -1.6%  ◦ BASE  ██░░
+  Cloud services and support          -8.0%    ≥7.0%   ≥22.0%   ≥36.0%     +4.0%  ⚠ BEAR  █░░░
+  Revenue growth                     -39.0%  ≥-12.0%   ≥15.0%   ≥26.0%     +1.9%  ◦ BASE  ██░░
+  Deferred revenue growth             -4.0%    ≥5.0%   ≥14.0%   ≥53.0%     -2.4%  ⚠ BEAR  █░░░
+  Operating margin change           -1060.0bp  ≥-480.0bp  ≥100.0bp  ≥920.0bp   +66.0bp  ◦ BASE  ██░░
+  Cloud: net effect on licenses      +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   2.93 / 4.00  (back-solved from $53 + 15% hurdle)
+  SCA adjustment:    +0.11  ·  EPP-distance adj +0.00  →  Adj composite 1.76  →  Gap -1.17  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenue +0.3%, Cloud services, support +1.8%, Licenses +1.4%, Hardware -7.3%, Services -4.6%; Q3 FY20 operating margin 36.01% (+66bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.7x FY20E vs a 17.3x 10-yr ex-FY18 median (58th percentile of its own range)  (-0.13 × 25%  =  -0.033)
+    +  Growth vs own history: no Q4 FY20 revenue guide, Q3 FY20 revenue in constant currency +3% vs a 2.0% 9-yr median  (+0.10 × 20%  =  +0.020)
+    +  Net debt $25.82B at February 29, 2020 (borrowings against cash and marketable securities in its release), dividend $0.96 a year  (+0.30 × 15%  =  +0.045)
+    +  Cloud services: Oracle sells its applications and database by subscription as well  (+0.20 × 10%  =  +0.020)
+    -  Cloud competition (FY2019 10-K): 'the adoption of cloud-based IT offerings including SaaS and IaaS offerings'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Cloud and on-premise licenses        -1.6%    -64.0%  -62.4%  Customers put off new purchases
+  Cloud services and support           +4.0%     -8.0%  -12.0%  Customers let support contracts lapse
+  Revenue growth                       +1.9%    -39.0%  -40.9%  IT budgets are cut
+  Deferred revenue growth              -2.4%     -4.0%   -1.6%  Less support is billed ahead
+  Operating margin change            +66.0bp  -1060.0bp  -1126.0bp  Costs stay while revenue falls
+  Cloud: net effect on licenses       +2.0/4    +1.0/4  -1.0/4  Customers move to rivals' cloud software
+
+  Bear composite:  1.00  →  Bear scenario price: ~$42  (model)  /  $35 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: license revenue went from -7.5% (Q2 FY20) to -1.6% (Q3 FY20);
+  the bear case needs license sales to fall far enough that cloud and support revenue (+4.0%
+  now) and the operating margin (+66.0bp now) give way. Economic conditions
+  'can adversely affect' its 'revenue growth and profitability', by the company's own account.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.97  (FY2020E: no EPS guide in numbers in its releases, FY19's $2.97 (GAAP) stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2010 12.9x, 2011 12.6x, 2012 11.5x, 2013 12.6x, 2014 15.1x, 2015 17.1x, 2016 16.4x, 2017 17.2x, 2018 14.4x, 2019 15.1x, 2020 13.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $42/share
+  Current $53 vs Updated EPP $42:  +27%  moderate distance to floor
+  Bear $35 vs Updated EPP $42:  -16%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Cloud and on-premise licenses              -25.0      -23.4   BASE floor (vs -2 now)
+  Cloud services and support                   7.0       +3.0   BASE floor (vs +4 now)
+  Revenue growth                             -12.0      -13.9   BASE floor (vs +2 now)
+  Deferred revenue growth                      5.0       +7.4   BASE floor (vs -2 now)
+  Operating margin change                   -480.0     -546.0   BASE floor (vs +66 now)
+  Cloud: net effect on licenses                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.97 × (1+4.5%)² = $3.24
+  At 17x P/E (conservative):  $55/share
+  + Cumul. dividends (2yr):  +$1.98/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $55  (▲2 from $53)
+  Conservative total return:  +8% over 2yr  = +4%/yr
+
+  At 17.7x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2022E EPS of $2.98,
+  i.e. 0.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $39.71  –  $60.50  (at 62th pct of range)
+  Annual dividend:      $0.96/share  (yield 1.8%)
+  Realized vol (1yr):   40% annualized
+  Beta vs broad market: 0.97
+  1-sigma range (1yr):  $32  –  $74  ($53 ± 40%)
+  2-sigma range (1yr):  $11  –  $94
+  ────────────────────────────────────────────────────────────
+  Bear $35 requires:  ~0.8σ price move  (within normal vol range)
+  An enterprise software company with a 1.0 beta: the stock is +32% off its March
+  low while license revenue went from -7.5% (Q2 FY20) to -1.6% (Q3 FY20).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.56  13.8x  $     35    40.7%      4.8%   +35.9pp  EPS -7.1%/yr (worst year FY10-FY19 ex-FY18, capped at 0%); P/E to its 10th pct
+  BASE        3.37  17.3x  $     58    44.2%     16.7%   +27.5pp  EPS +6.5%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr ex-FY18 median
+  BULL        3.63  18.5x  $     67    12.7%     58.4%   -45.7pp  EPS +10.5%/yr (FY10-FY19 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.81  19.7x  $     95     2.4%     20.1%   -17.7pp  EPS +27.3%/yr (best 2-yr run FY10-FY19 ex-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $51  /  Market EV: $70  /  Current: $53
+  Conservative EV (2yr, ④): $55 + $1.98 divs = $57 total value
+  Downside (→ Bear $35): 33.5%   Upside (→ Bull $67): 27.3%   Ratio B 1.23x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $53 the market needs $70 in two years —
+  above the BULL case. That is a market composite of 2.93 against a model
+  read of 1.76: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.23x     +27%    -1.17  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.70x     +27%    -0.79  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.79x     +27%    -1.41  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.01x     +27%    -1.03  OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.50x     +27%    -1.28  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.23x     +27%    -0.87  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.23x      +4%    -1.17  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.23x     +27%    -0.74  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY20 results (the next quarterly release) — the next read on licenses (-1.6% now); no revenue or EPS guide in its releases to read it against
+  (2) Operating margin — +66.0bp in Q3 FY20: revenue against costs, the amortization of its purchases included
+  (3) A FY20 guide — none in numbers in its releases; the Q3 FY20 print carried GAAP EPS of $0.79
+  (4) Deferred revenues — $7.81B, -2.4% on the year: cloud services and support billed ahead
+  (5) Capital return at 18x — a dividend of $0.96 a year; $13,935M of common stock repurchased in the first nine months of FY20: management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $42  |  ADD below ~$49  |  TRIM above $67
+════════════════════════════════════════════════════════════════════════
+

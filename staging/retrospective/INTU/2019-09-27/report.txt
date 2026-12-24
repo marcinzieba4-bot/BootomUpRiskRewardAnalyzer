@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  INTU  ·  Intuit Inc.  ·  $263.19  ·  RETROSPECTIVE as of 2019-09-27
+  Signal: ✕ AVOID   Ratio B: 7.13x   Adj gap: -0.65  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2019-09-27; latest print Q4 FY19 (August 22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2020E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Small Business & Self-Employ  $  3.90  $ 3.90  $ 4.65    +0.00    +0.75
+    +15.4% revenue in FY19
+  Consumer                      $  3.06  $ 3.06  $ 3.65    +0.00    +0.59
+    +10.6% revenue in FY19
+  Strategic Partner             $  0.53  $ 0.53  $ 0.63    +0.00    +0.10
+    +4.4% revenue in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  7.49  $ 7.49  $ 8.93    +0.00    +1.44
+  FY2020E = FY19 $6.784B × (1 + 10.4%: FY20 revenue guide ($7,440-7,540M, Q4 FY19 release)); split pro rata to FY19 segment revenue (FY2019 10-K)
+  Q4 FY19 (August 22): revenue $0.994B +15.0% YoY (-69.6% QoQ); deferred revenue $0.619B +6.5%; support + S&M + R&D + G&A +3.7%;
+  gross margin 71.73% (-176.5bp); operating margin -15.39% (+775.6bp); EPS $(0.17) vs $(0.15)
+  Revenue: revenue $994.0M vs $864.0M a year earlier, $3,272.0M the quarter before (a seasonal business); the year-ago quarter as this release restates it for the new revenue standard ($988.0M first reported); deferred revenue $619.0M (2019-07-31) vs $581.0M a year earlier (the balance sheets); GAAP diluted EPS $(0.17) vs $(0.15); diluted shares 260.0M (a loss quarter: the basic count); 'Grew Online Ecosystem revenue by 35 percent.' (Q4 FY19 release)
+  Q1 FY20 outlook: Q1 FY20 revenue $1,105-1,125M ('Three Months Ending October 31, 2019: Revenue | 1,105 | 1,125') against Q1 FY19's $1,016.0M (IN80): +8.8% to +10.7% YoY (the release: 'Revenue of $1.105 billion to $1.125 billion, growth of 9 to 11 percent.'); display only: 'Three Months Ending October 31, 2019: Diluted earnings (loss) per share | (0.04) | (0.02)'; FY20 guide (Q4 FY19 release): GAAP diluted EPS $6.35-6.45 ('Twelve Months Ending July 31, 2020: Diluted earnings per share | 6.35 | 6.45', Q4 FY19 release); non-GAAP 7.50 to 7.60, display only ('Reflects the estimated adjustments in item [c], income taxes related to these adjustments, and other income tax effects related to the use of the long-term non-GAAP tax rate.'); revenue $7,440-7,540M ('Twelve Months Ending July 31, 2020: Revenue | 7,440 | 7,540', Q4 FY19 release; the segment bridge only); GAAP operating income $2,065-2,115M (dollars, display only, Q4 FY19 release); no FY20 operating margin row, so no guided step (none is derived from two dollar ranges)
+
+  FY2020E EPS check:  $7.490B × 27.7% pre-tax × (1−17.2%) ÷ 0.260B  =  $6.61  (FY2020E EPS, guide midpoint ($6.35-6.45, Q4 FY19 release))
+  FY2022E BEAR check: $7.490B × 27.7% ÷ 0.248B  =  $6.93  (scenario $1.56)
+  FY2022E BULL check: $8.930B × 28.1% ÷ 0.248B  =  $8.39  (scenario $8.35)
+  Every 1pp of pre-tax margin ≈ $0.239 EPS ≈ $6.68/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -18.0%    ≥-1.0%    ≥16.0%    ≥36.0%    +15.0%  ◦ BASE  ██░░
+  Deferred revenue growth                -9.0%     ≥5.0%    ≥19.0%   ≥158.0%     +6.5%  ◦ BASE  ██░░
+  Gross margin change                 -840.0bp  ≥-380.0bp   ≥70.0bp  ≥300.0bp  -176.5bp  ◦ BASE  ██░░
+  Opex growth less revenue             +11.0pp    ≤5.0pp   ≤-1.0pp  ≤-16.0pp   -11.3pp  ▲ BULL  ███░
+  Operating margin change             -1540.0bp  ≥-740.0bp   ≥60.0bp  ≥1690.0bp  +775.6bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   2.83 / 4.00  (back-solved from $263.19 + 15% hurdle)
+  SCA adjustment:    -0.02  ·  EPP-distance adj -0.10  →  Adj composite 2.18  →  Gap -0.65  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenue +12.6%, gross margin 82.8%; Q4 deferred revenue +6.5% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 41.1x FY20E vs a 28.0x 10-yr median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q1 FY20 revenue guide (Q4 FY19 release) +8.8-10.7% vs a 10.7% 9-yr median  (-0.09 × 20%  =  -0.018)
+    +  Cash, cash equivalents and investments $2.740B (Q4 FY19), long-term debt $386.0M and short-term debt $50.0M, long-term investments $13.0M apart, FY19 free cash flow $2.169B (operating cash flow $2,324.0M less purchases of property and equipment $76.0M and internal use software $79.0M), dividend $2.12 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +15.0%    -18.0%  -33.0%  Tax units or small-business software …
+  Deferred revenue growth                +6.5%     -9.0%  -15.5%  Subscriptions and support plans stop …
+  Gross margin change                 -176.5bp  -840.0bp  -663.5bp  Services and amortization outgrow sof…
+  Opex growth less revenue             -11.3pp   +11.0pp  +22.3pp  Support, marketing, R&D and G&A outgr…
+  Operating margin change             +775.6bp  -1540.0bp  -2315.6bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$96.36  (model)  /  $32.14 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: revenue went from +12.4% (Q3 FY19) to +15.0% YoY (Q4 FY19), -69.6% on the quarter before (seasonal);
+  the bear case needs deferred revenue (+6.5% YoY now) and the operating
+  margin (+775.6bp now) giving way. A slowdown shows up in the next quarter's revenue guide first, then in
+  deferred revenue and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.40  (FY2020E EPS, guide midpoint ($6.35-6.45, Q4 FY19 release))
+  Min viable P/E at panic:          23x  [median of calendar-year P/E lows: 2009 15.6x, 2010 16.4x, 2011 16.6x, 2012 21.7x, 2013 21.4x, 2014 23.7x, 2015 26.3x, 2016 27.9x, 2017 26.3x, 2018 30.0x, 2019 32.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $147.20/share
+  Current $263.19 vs Updated EPP $147.20:  +79%  ⚠ far above floor — large drawdown room
+  Bear $32.14 vs Updated EPP $147.20:  -78%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -1.0      -16.0   BASE floor (vs +15 now)
+  Deferred revenue growth                        5.0       -1.5   BASE floor (vs +6 now)
+  Gross margin change                         -380.0     -203.5   BASE floor (vs -176 now)
+  Opex growth less revenue                       5.0      +16.3   BASE floor (vs -11 now)
+  Operating margin change                     -740.0    -1515.6   BASE floor (vs +776 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.40 × (1+10.1%)² = $7.76
+  At 28x P/E (conservative):  $217.17/share
+  + Cumul. dividends (2yr):  +$4.37/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $217.17  (▼46.02 from $263.19)
+  Conservative total return:  -16% over 2yr  = -8%/yr
+
+  10.1% EPS growth is what is left once the premium multiple (41.1x)
+  mean-reverts to 28x. Breakeven at 28x needs FY2022E EPS of $9.24,
+  i.e. 20.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $182.61  –  $295.77  (at 71th pct of range)
+  Annual dividend:      $2.12/share  (yield 0.8%)
+  Realized vol:         30% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.37
+  1-sigma range (1yr):  $184.23  –  $342.15  ($263.19 ± 30%)
+  2-sigma range (1yr):  $105.28  –  $421.10
+  ────────────────────────────────────────────────────────────
+  Bear $32.14 requires:  ~2.9σ price move  (unusual — requires fundamental break)
+  A seasonal software company, read year on year: the stock is +44% off its December
+  low (52 weeks) while revenue went from +12.4% (Q3 FY19) to +15.0% YoY (Q4 FY19), -69.6% on the quarter before (seasonal).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.56   20.6x  $  32.14    12.9%      5.1%    +7.9pp  EPS -50.7%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        8.04   28.0x  $ 225.12    45.2%     17.7%   +27.5pp  EPS +12.1%/yr (Q1 FY20 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL        8.35   35.4x  $ 295.59    35.2%     61.9%   -26.7pp  EPS +14.2%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      16.68   48.2x  $ 803.98     6.6%     15.3%    -8.6pp  EPS +61.5%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $263.42  /  Market EV: $347.32  /  Current: $263.19
+  Conservative EV (2yr, ④): $217.17 + $4.37 divs = $221.54 total value
+  Downside (→ Bear $32.14): 87.8%   Upside (→ Bull $295.59): 12.3%   Ratio B 7.13x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $263.19 the market needs $348.07 in two years —
+  above the BULL case. That is a market composite of 2.83 against a model
+  read of 2.18: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       7.13x     +79%    -0.65  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.63x     +79%    -0.08  FAIRLY VALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +79%    -0.99  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          5.57x     +79%    -0.61  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          9.83x     +79%    -0.70  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             7.13x     +79%    -0.35  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 7.13x     +58%    -0.65  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    7.13x     +79%    -0.48  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY20 print (November) — revenue against the Q1 FY20 revenue guide (Q4 FY19 release): +8.8-10.7% YoY
+  (2) Deferred revenue — +6.5% YoY in Q4 FY19: subscriptions, support plans and tax services billed ahead of revenue
+  (3) The FY20 EPS guide — $6.35-6.45 GAAP (Q4 FY19 release)
+  (4) Operating expenses — support, selling and marketing, R&D and G&A +3.7% against revenue +15.0% in Q4 FY19 (-11.3pp)
+  (5) Capital structure at 41x — repurchases $0.56B in FY19 (purchases of treasury stock); cash dividends $0.501B
+  ✕ AVOID  |  EPP floor $147.20  |  ADD below ~$191.35  |  TRIM above $295.59
+════════════════════════════════════════════════════════════════════════
+

@@ -5941,3 +5941,161 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2019 kept would move 31 classes, 2025 without its items 21, a five-year window 38, like-with-like at the spin-off 5. Details: README, "MBG 2022-2026". FINDINGS.md closes with all years; it and outcome.json are hindsight.
   *Status 2026-12-24:* 988 weekly dates, 2008-01-04 to 2026-12-18, 3 refused (February 2014). CHEAP 716, FAIR 96, RICH 176.
 <!-- MBG notes end -->
+<!-- LRCX notes start -->
+  LRCX (Lam Research Corporation, CIK 707549, hundred-and-sixty-eighth ticker): 2008-2026, 990 weekly dates (2008-01-04 to 2026-12-18), none refused. `gen_lrcx.py`, `gen_lrcx_2010.py`, `gen_lrcx_2014.py`, `gen_lrcx_2018.py`, `gen_lrcx_2022.py`, `build_lrcx.py`, own rule-T thresholds.
+  The fiscal year ends on the last Sunday of June. Closes as traded; the 10-Ks' 80 quarterly highs and lows of FY2000-FY2009 agree within 0.2%.
+  The FY2007 10-K came late (2008-04-01) with FY2004-FY2006 restated: before it the FY2006 10-K's history and $2.34 stand, and the releases give no EPS or inventories (`n/r`, scored BASE). A 10-Q's figures replace a print's
+  from its own day (`print_revisions`); the 8-K withdrawing the FY1997-FY2005 statements is text (`notes`).
+  EPS is GAAP: Lam's "ongoing" figures exist for single quarters only (used for the quarter's margins). FY2003, a loss, takes the years before it, so the history starts with FY2004; FY2009, a loss, leaves only itself, so $3.47 stands through 2009.
+  One revenue guide in a filing (2008-12-19, $270-285M); shipments guides are text. Signals: the MU and NVDA set; shipments, deferred revenue and regions display only. CYCLICAL on its own words. No dividend.
+  CHEAP and BUY on all 105: BULL is the CAGR from FY2004's trough (59-108% a year). At BASE's rate instead 76 classes move, a history from FY2005 moves 40, a three-year window 27.
+  2010-2013 (209 dates): GAAP $2.71, $5.79, $1.35, $0.66. FY2013 passes the one-off test narrowly (51% after tax; 0 classes). From the June 2012 quarter margins are GAAP for both quarters (`margin_basis`): the company's own then leave out
+  amortization of acquired intangibles. Novellus (agreed 2011-12-16, closed 2012-06-05) is text, then in the reports; growth to June 2013 includes it. Revenue outlooks from the July 2013 release are guides (year-ago level); CLOUD does not apply.
+  CHEAP 123, FAIR 10, RICH 76 (every date from 2012-07-27, when $1.35 replaced $5.79); last date RICH, AVOID. BASE is uncapped in 2010 (+266% a year). A cap of +20% moves 17 classes, the last four quarters' EPS 48, a three-year window 35.
+  2014-2017 (208 dates from 2014-01-10): GAAP $3.62, $3.70, $5.22, $9.24, every year kept by the one-off test; the company's full-year $9.98 (Q4 FY17) leaves out amortization, so it is not used. FY2004 leaves the ten years with FY2014.
+  A revenue guide in every release sets BASE (-9% to +59% a year). First dividend 2014-04-30 ($0.18 a quarter; $0.30, $0.45, $0.50), each rate from the first filing that states it. The KLA-Tencor agreement (2015-10-21 to 2016-10-06) is text.
+  CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION do not apply. CHEAP 28, FAIR 24, RICH 156; last date CHEAP, ACCUMULATE. A five-year window moves 130 classes, a history from FY2010 79, a cap of +20% on BASE 43.
+  2018-2021 (209 dates from 2018-01-05): GAAP $13.17, $13.70, $15.10, $26.90, every year kept by the one-off test (FY2018 at 78%, with $641M of tax on the US tax reform). FY2009 leaves the ten years on 2019-08-01.
+  ASC 606 from FY2019 without restated years; shipments leave the releases with it. The 8-K of 2020-03-17 withdraws the guide (`withdrawn`): the latest quarter's growth sets BASE to July 2020. Dividend $1.10, $1.15, $1.30, $1.50.
+  No theme applies (EV and CRYPTO read in 2020). CHEAP 63, FAIR 41, RICH 105; last date RICH, WATCHLIST. A three-year window moves 91 classes, BULL at BASE's rate 77, FY2013 left out 68, a cap of +20% on BASE 31.
+  2022-2026 (259 dates from 2022-01-07 to 2026-12-18; 990 in all, complete): GAAP $32.75, $33.21, $29.00, $4.15, $5.76, every year kept by the one-off test. The 10-for-1 split of 2024-10-03 is a `splits` record (`on_basis`, the ORLY form).
+  FY2012 and FY2013 leave the ten years in July 2022 and July 2023. The export rules (Q1 FY23 10-Q) and the workforce cut of January 2023 are text. GENAI and GLP1 do not apply; the FY2026 10-K's sentence on AI and obsolescence is quoted.
+  Dividend $1.725, $2.00, $0.23 (after the split), $0.26, $0.33. CHEAP 39, FAIR 24, RICH 196; last date RICH, ACCUMULATE. A three-year window moves 93 classes, a five-year one 50, the last four quarters' EPS 38, BULL at BASE's rate 34.
+  Next: Q2 FY22 (January 2022), FY2012 and FY2013 leaving with FY2022 and FY2023, GENAI and GLP1 readings. Details: README, "LRCX" and its parts by range. FINDINGS.md and outcome.json are hindsight.
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 358, FAIR 99, RICH 533.
+<!-- LRCX notes end -->
+<!-- ORCL notes start -->
+  ORCL (Oracle Corporation, CIK 1341439; to January 2006 CIK 777676) 2008-2009: 105 dates (2008-01-04 to 2009-12-31), none refused. Fact sheet `retro/facts/ORCL.json` from `retro/generators/orcl/gen_orcl.py`
+  (rerun it, never edit the sheet), builder `build_orcl.py`, engine `orcl_engine.py.tmpl`. Fiscal year to May 31, the company's label. NASDAQ on every date; Yahoo's close is the price as traded.
+  EPS is GAAP diluted: $0.81 (FY2007), $1.06, $1.09. Non-GAAP EPS also removes stock compensation and amortization: display only. Fiscal 2000 is excluded (gains on Oracle Japan shares, the mirror test), so history and
+  window start with fiscal 2001 (June 2000). No filing gives a guide in numbers: the last full year's EPS stands, BASE is the latest quarter's revenue growth in constant currency plus the buyback, no margin step.
+  Signals: new licenses, updates and support, total revenue, current deferred revenues, GAAP operating margin. CYCLICAL on the 10-Ks' own words (label only); watch list empty. First dividend 2009-03-19 ($0.05 a quarter).
+  BEA and Sun are display-only notes from the first filing. CHEAP 104, FAIR 1; BUY 95, ACCUMULATE 7, WATCHLIST 3. Fiscal 2000 kept would move 37 classes, a five-year window 41, every signal at BEAR 50.
+  Next: append to `SRC`, `PRINTS`, `TEN_K`, `WHY`; the Sun purchase closes in January 2010 and the releases' revenue lines change. Details: README, "ORCL". FINDINGS.md and outcome.json are hindsight.
+  2010-2013 (209 dates, to 2013-12-31; `gen_orcl_2010.py`): EPS $1.21, $1.67, $1.96, $2.26. Sun's hardware lines are in revenue from the Q3 FY10 print and BASE keeps the bought growth, so BASE is +37% to +51% a year on
+  2010-06-25 to 2011-06-17 (without the hardware 36 classes move from CHEAP). CLOUD is on the watch list from 2012-11-02 (text only). The SAP benefit ($306M, Q1 FY13) stays in. The accelerated dividend of December 2012 leaves the rate.
+  NYSE from 2013-07-15 (`listings`). CHEAP 204, FAIR 5; BUY 190, ACCUMULATE 19. Next: `gen_orcl_2014.py`; watch the license and cloud line, the 2015 themes (`theme_reads`) and each 10-K's `cloud` words.
+  2014-2017 (209 dates, to 2017-12-29; `gen_orcl_2014.py`): EPS $2.38, $2.21, $2.07, $2.21. The license and cloud line is split from the Q4 FY14 print and regrouped at Q4 FY17: signal 1 stays the sum of its successors (`lic_parts`; 0 classes).
+  RICH 170, CHEAP 29, FAIR 10; BUY 111, AVOID 56, WATCHLIST 24, ACCUMULATE 18. Non-GAAP EPS as current-year EPS would move 139 classes. MICROS and NetSuite are display-only notes; CLOUD stays on the watch list, the 2015 themes are out of scope.
+  Next: `gen_orcl_2018.py`; watch the revenue lines' names, the new revenue standard (restated figures are refused), the tax law of December 2017, and `cloud` and `theme_reads` for each 10-K.
+  2018-2021 (209 dates, to 2021-12-31; `gen_orcl_2018.py`): EPS $2.97, $3.08, $4.55 (FY2019-FY2021; the last with a $2.3 billion tax benefit, kept). FY2018 ($0.90) is excluded for the tax law's $7.0 billion charge (`eps_excluded`): FY2017's $2.21 stands to June 2019.
+  Cloud services share a line with support from the Q4 FY18 print: signal 1 is licenses alone, signal 2 that line (`lic_scope` "licenses"; 0 classes). FY19 year-ago columns are recast (`recast_note`); the FY2019 10-K restates FY2017 and FY2018. RICH 208, CHEAP 1;
+  AVOID 159, WATCHLIST 39, ACCUMULATE 8, BUY 3. Non-GAAP EPS would move 76 classes. Next: `gen_orcl_2022.py`; the one-off test on FY2022 ($4.7 billion litigation charge), Cerner, new revenue lines, GENAI and GLP1 in `theme_reads`.
+  2022-2026 (259 dates, to 2026-12-16; `gen_orcl_2022.py`): EPS $2.41, $3.07, $3.71, $4.34, $5.83 (FY2022-FY2026). FY2022's $4.7 billion litigation charge passes the one-off test (0.59) and stays in; it makes BEAR -47%/yr to the end; leaving the year out moves 44 classes.
+  From the Q1 FY26 print the statement reports cloud and software: signal 1 stays licenses, signal 2 is cloud plus software support (`sup_parts`; the old line to the dollar). Revenue guides in numbers set BASE: FY26's +15% from 2025-06-13, the next quarter's from 2026-03-12
+  (+18-20% to +38-42%). EPS guides are non-GAAP: display only. GENAI is on the watch list from the FY2024 10-K beside CLOUD. RICH 219, CHEAP 34, FAIR 6; AVOID 207, BUY 33, ACCUMULATE 10, WATCHLIST 9. Last date CHEAP, BUY. Non-GAAP EPS would move 76 classes.
+  *Status 2026-12-24:* 991 weekly dates, 2008-01-04 to 2026-12-16, none refused. CHEAP 372, FAIR 22, RICH 597.
+<!-- ORCL notes end -->
+<!-- PANW notes start -->
+  PANW (Palo Alto Networks, Inc., CIK 0001327567, New York Stock Exchange, Nasdaq from 2021-10-22; in staging, 2023-08-22 to 2026-12-18, 174 dates): the stock lists on
+  2012-07-20. 237 dates before it have no close and 579 after it no full year of positive EPS (losses, and $0.00 for FY2012), so all are refused (`GATE.md`). The fiscal year
+  ends on July 31. GAAP diluted EPS: FY2023 $1.28 ($0.64 after the two-for-one split of 2024-12-16) and FY2025 $1.60. **FY2024 is out** by the mirror test (a released
+  valuation allowance; 79 classes if kept) and **FY2026** ($0.40) by the one-off test (fair value changes of CyberArk's notes and deal costs; 3 classes, `--keep-2026`).
+  The non-GAAP EPS removes share-based compensation, so neither it nor its guides are used. BASE is the release's next-quarter revenue growth range, bought growth included.
+  Signals: subscription and support revenue, deferred revenue, gross margin, expense gap, operating margin; rule T over FY2014-FY2023. DURABLE; GENAI on the watch list from
+  the FY2026 10-K. RICH 128, CHEAP 39, FAIR 7: RICH turns CHEAP on 2025-08-20 because the anchor goes from $0.64 to $1.60 and BULL's floor to +58.1% a year.
+  Details: retro/README.md, "PANW". `FINDINGS.md` and the outcomes are hindsight only.
+  *Status 2026-12-24:* 174 weekly dates, 2023-08-22 to 2026-12-18, 816 refused (every date before 2023-08-22). CHEAP 39, FAIR 7, RICH 128.
+<!-- PANW notes end -->
+<!-- SAP notes start -->
+  SAP (SAP AG, Xetra: SAP, Yahoo SAP.DE, euros; CIK 1000184), the hundred-and-seventy-first ticker, sits in `staging/retrospective/SAP` (2008-01-04 to 2026-12-18, 990 weekly dates).
+  Facts only from its 20-Fs and results 6-Ks. Calendar years; U.S. GAAP diluted EPS to the FY2009 20-F, then IFRS from FY2006, years printed before the bonus shares of December
+  2006 divided by four. Yahoo's closes before 2000-01-03 are a third too high (divided by nine, not twelve): `price_series_fix` corrects them in `build_sap.py` only, retro_tool.py is unchanged.
+  No outlook gives EPS, so the last full year's stands. BASE is the outlook for software and software-related service revenue at constant currencies plus the operating margin step; from 2008-10-28 the
+  range under the margin outlook serves, and the 2009 restructuring points SAP states are added back. FY2002 is a near case of the one-off test and is kept.
+  Signals: software, support, total and services revenue, operating margin. 2008-2009: CHEAP and BUY on all 105 dates, because the ten-year window holds the multiples of 1998-2002: the class says nothing about timing
+  (a three-year window moves 23 dates to RICH). Before the firewall: ln -sfn SAP.DE.json retro/.cache/SAP.json. Method, sources and checks: retro/README.md, "SAP". Outcomes and FINDINGS.md are hindsight only.
+  2010-2013 (209 dates): the FY2009 20-F (2010-03-26) is the seam, IFRS for FY2006 on and U.S. GAAP before. The TomorrowNow provision stays in EPS both ways (FY2010 EUR 1.52, FY2011 EUR 2.89),
+  because SAP prints only its effect a share; the step to FY2011's figure makes 2012 CHEAP (also without TomorrowNow). Operating profit outlooks in euros (2012, 2013) give no margin step; "at least 10%" ends the range (`growth_ends`). A release on a
+  weekly date needs evidence of its hour. Announced dividends are `dividends` records; the special EUR 0.35 is no rate. CLOUD is on the watch list from 2012-11-02 (`theme_reads`). CHEAP 149, FAIR 44, RICH 16.
+  2014-2017 (208 dates): SAP SE from 2014-07-08 (`company_names`). IFRS EPS as published, no year out (FY2014 litigation, FY2015 restructuring of EUR 621M). From 2015-01-20 the outlook's line is cloud and
+  software revenue, without premium support (field `line` on outlooks and prints). Operating profit outlooks in euros: no margin step. ECOMMERCE, STREAMING and ENERGY_TRANSITION are read as out of scope. RICH 150,
+  FAIR 42, CHEAP 16; RICH on every date from 2015-10-16, so the class says nothing about timing there. Non-IFRS EPS would move 99 classes, a five-year window 43.
+  2018-2021 (209 dates): RICH on every date, so the class says nothing about timing. IFRS EPS as published (EUR 3.35, 3.42, 2.78, 4.35), no year out (FY2019 restructuring of EUR 1.13B, FY2020 equity gains of
+  EUR 1.36B) and none restated by IFRS 15 or 16. BASE stays on the cloud and software revenue outlook, cut in April 2020; that of 2020-10-25 prints levels alone, set against the 2019 figure of the same release.
+  The Q1 2020 statement prints its tables as page images: `IMAGE` in gen_sap_2018.py holds the rows read by eye. EV and CRYPTO are read as out of scope. A five-year window moves 1 class.
+  2022-2026 (259 dates): IFRS EPS from continuing operations (EUR 4.46, 1.94, 3.08, 2.65, 6.10). The release of 2023-04-21 recasts 2022 without Qualtrics (EUR 2.80) and is a vintage of its own; the FY2023 20-F
+  restates 2021 (EUR 5.45). No year out, two near the line: FY2021's equity gains are read net of the losses, and FY2024's restructuring gives 50.05%. The Q4 2021 statement prints its tables as page images (`IMAGE` in
+  gen_sap_2022.py). GENAI is on the watch list from 2026-02-27, the first 20-F to name AI as a rival. RICH 180, CHEAP 51, FAIR 28; last date FAIR, WATCHLIST. The class follows the EPS anchor: all 31 CHEAP dates of 2022
+  rest on the equity gains, and a five-year window moves 35 classes.
+  Regenerate the sheet with gen_sap_2022.py, never the four earlier generators without --check. Rebuild earlier ranges one by one: one run over the 2013-2014 seam leaves a stray 2014-01-03.
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 321, FAIR 114, RICH 555.
+<!-- SAP notes end -->
+<!-- CSCO notes start -->
+  CSCO (Cisco Systems, Inc., Nasdaq: CSCO, CIK 858877), the hundred-and-seventy-second ticker, sits in `staging/retrospective/CSCO` (2008-01-04 to 2009-12-31, 105 dates,
+  none refused), a full-data batch on the INTC machinery (`build_csco.py`, `csco_engine.py.tmpl`, `retro/generators/csco/`). The fiscal year ends on the last Saturday of July; releases
+  come after the close. Prices as traded: the last split (2000-03-23) is before the P/E window. EPS is GAAP diluted before the cumulative effect of an accounting change (FY04 $0.70);
+  the non-GAAP figures remove share-based compensation and amortization. FY2001 is a loss and takes the years before it, so the history starts with FY2002 and the window on 2001-07-29.
+  FY06 on carries share-based compensation, FY02-FY05 do not (a seam as published). The outlook is given on the calls, which are not filed: the last full year's EPS stands ($1.17, $1.31,
+  $1.05), BASE is the latest quarter's net sales growth plus the buyback, and three 10-Qs' words on falling revenue are display only. No dividend. Signals: the INTC set, rule T
+  over FY1998-FY2007. DURABLE, no live theme. CHEAP and BUY on all 105 dates; a five-year P/E window moves 18 classes and the signals at BEAR 22, all from August 2009; the EPS
+  choices move none. Any CSCO profile
+  or report in the repository is a 2026 analysis, never an input (retro/README.md, "CSCO"). Outcomes and FINDINGS.md are hindsight only.
+  2010-2013 (209 dates to 2013-12-31, none refused; README "CSCO 2010-2013"): GAAP EPS $1.33, $1.17, $1.49, $1.86, every year kept. FY2010 has 53 weeks, as published.
+  The segment recast of 2011-03-09 is a vintage of its own (text only). Dividends from 2011-03-21 ($0.06, $0.08, $0.14, $0.17 a quarter, each from the first filing that states
+  it). The 10-Q of 2011-05-25's 'relatively flat' is a 0% guide (`yoy_pct`); other 10-Q words stay display only. FY2002 leaves the history with the FY2012 10-K. CLOUD from
+  2012-10-30: in scope, on the watch list, not company-acknowledged (text only). CHEAP 207, FAIR 2; BUY 200, ACCUMULATE 9; a five-year window moves 30 classes, the signals at
+  BEAR 31. The builder refuses the 2015 themes, splits, restated prints and fiscal-year guides until encoded. Next: the Q2 FY14 release (February 2014), source ids from CSC55.
+  2014-2017 (208 dates, 2014-01-10 to 2017-12-29, none refused; README "CSCO 2014-2017"): GAAP EPS $1.49, $1.75, $2.11, $1.90, every year kept (FY14's charges are 15% of pre-tax income).
+  From the Q4 FY15 release (2015-08-13) each release states the next quarter's revenue growth as a range: that is BASE; its quarter margins and EPS are display only. Ranges for
+  Q2 FY16-Q2 FY17 leave out the video equipment business sold on 2015-11-20, as published. FY2016 has 53 weeks. Dividends $0.19, $0.21, $0.26, $0.29 from each Q2 release. ECOMMERCE,
+  STREAMING and ENERGY_TRANSITION out of scope, CLOUD still on the watch list (text only). CHEAP 41, FAIR 85, RICH 82; BUY 35, ACCUMULATE 17, WATCHLIST 74, AVOID 82. Close calls:
+  the years without their one-offs move 85 classes, a five-year window 101, the signals at BEAR 108. Next: the Q2 FY18 release (February 2018), source ids from CSC76.
+  2018-2021 (209 dates, 2018-01-05 to 2021-12-31, none refused; README "CSCO 2018-2021"): FY2018 ($0.02 after the Tax Act's $10.4 billion charge) is excluded and stays a gap ("ex-FY18"), so
+  FY17's $1.90 stands until August 2019; then GAAP $2.61, $2.64, $2.50. Every release gives the next quarter's revenue range (BASE), through 2020 too; from the Q4 FY21 release the GAAP EPS
+  guide's midpoint for FY2022 is the current EPS ($2.78, $2.83; `fy_guides`). ASC 606 without restated years; the video software business (sold 2018-10-28) as published; FY2021 has 53 weeks.
+  Dividends $0.33, $0.35, $0.36, $0.37 from each Q2 release. EV and CRYPTO out of scope. RICH 193, FAIR 16; AVOID 193, WATCHLIST 14, ACCUMULATE 2; the signals at BEAR move 16 classes, a
+  five-year window 11, the quarters' margin guides read as a step 18. Next: the Q2 FY22 release (February 2022), source ids from CSC96.
+  2022-2026 (259 dates, 2022-01-07 to 2026-12-18, none refused; README "CSCO 2022-2026"): GAAP EPS $2.82, $3.07, $2.54, $2.55, $3.33, every year kept. Every release guides the next quarter's revenue (BASE; dollars from
+  August 2023, read on the reported year-ago quarter) and the year's GAAP EPS (its midpoint is the current EPS; $4.41 for FY27). The FY2025 10-K revises the Q4 FY25 release ($2.61 to $2.55): the print is `restated` from
+  2025-09-04. Splunk (closed 2024-03-18) as published. Dividends $0.38 to $0.42 from each Q2 release. GENAI and GLP1 out of scope (text only). RICH 208, FAIR 50, CHEAP 1; AVOID 188, WATCHLIST 45, ACCUMULATE 26; on the last
+  date RICH and AVOID. A five-year window moves 88 classes, non-GAAP EPS 73, the quarters' margin guides as a step 68, the signals at BEAR 51. Source ids to CSC120; next print Q2 FY27 (February 2027).
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 354, FAIR 153, RICH 483.
+<!-- CSCO notes end -->
+<!-- NOW notes start -->
+  NOW (ServiceNow, Inc., NYSE: NOW, CIK 1373715), the hundred-and-seventy-third ticker: 2008-2017, 288 dates built (2012-06-29 to 2017-12-29), 234
+  refused (no close before the listing; `GATE.md`). The year to June 30, 2011 (GAAP $0.08 diluted) is the only usable year and anchors every date:
+  2012-2016 are losses, and the six-month transition period of 2011 is not a year. It is kept although an accounting change added $6.4M to its revenue
+  (a change in accounting is not a one-off); on the other reading every date is refused (`--asu-one-off`). The share counts from before the preferred
+  stock converted (fiscal 2011, 2012) are left out as not comparable (TRGP's rule, against META's): 227 classes the other way. The P/E window drops
+  each loss year, so it restarts every January. BASE is each release's next-quarter total revenue guide, in constant currency where stated; GAAP margin
+  guides are below zero and give no step. Signals: CRM's set. DURABLE, no theme in scope. CHEAP 197, FAIR 66, RICH 25; BUY 283: at 302x to 1,630x
+  earnings the class only says where the price sits in its own recent range. README, "NOW".
+  2018-2021: 209 dates, none refused (`gen_now_2018.py`). $0.08 stands to 2021-01-22, as 2017 and 2018 are losses and 2019's $3.18 fails the mirror
+  test (a $574M tax benefit); 2020's $0.59 passes both tests and anchors from 2021-01-29. BASE reads the subscription revenue guide in constant
+  currency (total revenue is not guided). The margin step runs only where the guide and the last year's margin are above zero: it lifts BASE to
+  +65-97% in 2020 (39 classes). CHEAP 89, FAIR 64, RICH 56; BUY 168.
+  2022-2026: 259 dates to 2026-12-18, none refused (`gen_now_2022.py`). 2021, 2022, 2024 and 2025 pass the one-off tests; 2023's $8.42 fails the mirror test
+  ($1,050M tax benefit), so 2022's $1.60 stands through 2024. Fiscal 2011 leaves with 2021. The 5-for-1 split of 2025-12-18 is encoded (`splits`,
+  `on_basis`). BASE is the subscription guide in constant currency; the margin step runs on every date and is negative from April 2026 (10-11% guided on
+  13.74%). GENAI is on the watch list from the FY2024 10-K (text only). CHEAP 238, FAIR 18, RICH 3; BUY 258: the window keeps 2020-2022's 214-958x, so
+  CHEAP means far below its own old multiple, not cheap on earnings. Last date CHEAP / BUY ($79.49, 47.6x, below the bear case and the floor).
+  *Status 2026-12-24:* 756 weekly dates, 2012-06-29 to 2026-12-18, 234 refused (every date before 2012-06-29). CHEAP 524, FAIR 148, RICH 84.
+<!-- NOW notes end -->
+<!-- INTU notes start -->
+  INTU (Intuit Inc., Nasdaq: INTU, CIK 896878), the hundred-and-seventy-fourth ticker, sits in `staging/retrospective/INTU` (2008-01-04 to 2009-12-31, 105 dates,
+  none refused), a full-data batch on the ADBE machinery (`build_intu.py`, `intu_engine.py.tmpl`, `retro/generators/intu/`). The fiscal year ends on July 31. Prices as
+  traded: Yahoo matches the 64 quarterly highs and lows and four closes the 10-Ks print; splits 1999-10-01 (3:1) and 2006-07-07 (2:1). EPS is GAAP diluted from
+  continuing operations; 1998 and 2001 are losses, 1999, 2000 and 2002 distorted (2002 narrowly), so history and P/E window start with FY2003 (2002-08-01).
+  Current-FY EPS is the fiscal-year GAAP range's midpoint (FY2008's includes about $0.08 of discontinued operations, as published); BASE the next quarter's
+  revenue range against the same quarter a year before (FY2007's quarters without IDMS); the guidance table's GAAP operating margin row is the guided step
+  (none for FY2010). Signals are the ADBE set by rule T over fiscal 1998-2007; units and segment lines are text. No dividend, DURABLE, empty watch list. CHEAP and
+  BUY on all 105 dates, robustness 8 of 8. Details and the notes for 2010-2013: README, "INTU".
+  **2010-2013** (209 dates, none refused; `gen_intu_2010.py`): the same rules. Three sales recast the history (real estate 2010, Websites 2012, Financial Services and Health
+  2013); a guide's year-ago quarter leaves out the business sold (10-K quarterly data, a difference of two printed totals, or the release's own rates until a 10-K prints it).
+  Three 8-Ks between releases are guides (February, April and August 2013). Dividend from 2011-08-19; ten-year history from FY2012; CLOUD read as out of scope. CHEAP 177,
+  RICH 25, FAIR 7. FY2002's exclusion moves 21 classes here (none in 2008-2009). Details and notes for 2014-2017: README, "INTU 2010-2013".
+  **2014-2017** (208 dates, none refused; `gen_intu_2014.py`): the same rules. The FY2015 10-K recasts FY2011-FY2014 without Demandforce, QuickBase and Quicken; FY2015 ($1.45, lowered by ratable
+  desktop revenue) is kept, so BEAR is about -51% a year from 2015-08-21. Ranges with a goodwill charge (May 2015, $0.88-0.90), gains on sales or ASU 2016-09 in them are used as published. Two 8-Ks between
+  releases are guides (2014-02-12, 2017-02-08). ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope. RICH on all 208 dates, AVOID on 182. A three-year P/E window would move 113.
+  Details and notes for 2018-2021: README, "INTU 2014-2017".
+  **2018-2021** (209 dates, none refused; `gen_intu_2018.py`): the same rules. FY2017 and FY2018 take the new revenue standard's figures from the Q4 FY18 release (2018-08-24); Q1-Q3 FY19 deferred revenue is
+  not comparable. Six 8-Ks between releases are guides; the one of 2020-05-07 withdraws FY2020's, and with no range until 2020-11-20 the last full year's EPS and the latest quarter's growth stand in. RICH 196, FAIR 1,
+  CHEAP 12: those (2020-08-27 to 2020-11-13) come from the July 2020 quarter's +82.7% (the moved tax deadline) and are RICH on the full year's growth. EV and CRYPTO read as out of scope. Details and notes for 2022-2026:
+  README, "INTU 2018-2021".
+  **2022-2026** (259 dates, none refused, the last range; `gen_intu_2022.py`): the same rules. No filing restates a figure; two 8-Ks recast segments (2025-11-20, 2026-11-19: vintages of their own day, display only) and two give
+  ranges between releases (2022-02-14, 2022-11-01). GENAI is on the watch list from the FY2023 10-K (text only), never re-filed. RICH 135, CHEAP 81, FAIR 43; the last date (2026-12-18, $277.76) is CHEAP / BUY at 13.7x
+  against a 43.6x median: far below its own old multiple. FY2015's fall leaves BEAR on 2024-08-23 (-50.7% to -3.7% a year), a window effect that moves 50 classes to August 2025. Non-GAAP ranges would move 167.
+  Details: README, "INTU 2022-2026".
+  *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 375, FAIR 51, RICH 564.
+<!-- INTU notes end -->
