@@ -21,6 +21,7 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 | TXN | 2010-2013 | session_01XUZFMk7kyTzZHRaPZ5gXra | 12-24 13:47 | running |
 | MRVL | 2010-2013 | session_01XUZFMiDViNg1Gz5MNCx17z | 12-24 13:50 | running |
 | QCOM | 2010-2013 | session_01XUZFMiY5ALgu37HdaJdxfo | 12-24 13:50 | running |
+| ASML | 2010-2013 | session_01XUZFMmW1U78mgGvXdYBK7E | 12-24 13:52 | running |
 
 ## Decisions given to sessions
 
