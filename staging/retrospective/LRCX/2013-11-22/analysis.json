@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "LRCX",
+ "company": "Lam Research Corporation",
+ "as_of": "2013-11-22",
+ "price_date": "2013-11-22",
+ "price": 51.58,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Lam's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Lam 'is a global supplier of innovative wafer fabrication equipment and services to the semiconductor industry'. CYCLICAL on its own words: its outsourcing gives flexibility, 'enabling us to respond to the cyclical nature of our business'; 'The semiconductor industry is cyclical in nature and experiences periodic downturns' and 'Our business depends on the capital equipment expenditures of semiconductor manufacturers'. 'The semiconductor capital equipment industry is characterized by rapid change and is highly competitive throughout the world' (FY2013 10-K). No disruption theme in the registry covers wafer fabrication equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2013 10-K does not contain the word 'cloud', and Lam sells none of the products in that scope)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Lam 'is a global supplier of innovative wafer fabrication equipment and services to the semiconductor industry'. CYCLICAL on its own words: its outsourcing gives flexibility, 'enabling us to respond to the cyclical nature of our business'; 'The semiconductor industry is cyclical in nature and experiences periodic downturns' and 'Our business depends on the capital equipment expenditures of semiconductor manufacturers'. 'The semiconductor capital equipment industry is characterized by rapid change and is highly competitive throughout the world' (FY2013 10-K). No disruption theme in the registry covers wafer fabrication equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2013 10-K does not contain the word 'cloud', and Lam sells none of the products in that scope). cyclical (obsolescence risk 2/5); price rich; +768% to EPP floor; model-vs-market gap -0.76; conservative 2yr -72%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 5.94,
+  "epp_gap_pct": 768.4,
+  "epp_adj": -0.3,
+  "proxy_composite": 2.7,
+  "sca": -0.1,
+  "adj_composite": 2.3,
+  "market_composite": 3.06,
+  "adj_gap": -0.76,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -72.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.04,
+    "pe": 8.8,
+    "price": 0.35,
+    "desc": "EPS -76.7%/yr (worst year FY04-FY13 ex-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.04,
+    "pe": 14.0,
+    "price": 14.56,
+    "desc": "EPS +25.8%/yr (Q2 FY14 guide YoY + margin + buyback); P/E at its 10-yr ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 1.04,
+    "pe": 31.6,
+    "price": 32.86,
+    "desc": "EPS +25.8%/yr (FY04-FY13 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.85,
+    "pe": 60.8,
+    "price": 173.28,
+    "desc": "EPS +107.7%/yr (best 2-yr run FY04-FY13 ex-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 768.4,
+   "adj_gap": -0.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -72.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 4.39,
+   "epp_gap_pct": 768.4,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -72.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 768.4,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -72.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 768.4,
+   "adj_gap": -0.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -72.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 768.4,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -72.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 768.4,
+   "adj_gap": -0.46,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -72.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 551.3,
+   "adj_gap": -0.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -72.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 768.4,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -72.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "LRCX (retrospective, 2013-11-22) ✕ AVOID — Ratio B infx (99.3% downside to Bear $0.35 / -36.3% upside to Bull $32.86) | Adj composite 2.30 vs market 3.06: gap -0.76 [OVERVALUED] | +768% above the EPP floor $5.94 (9x FY14E $0.66) | Conservative 2-yr case: -72.5% total (-36.3%/yr) | At 78.2x FY14E the 15% hurdle price $68.21 sits above the BULL case; revenue +11.9% YoY in Q1 FY14, forward revenues +24.3-31.3% (Q2 FY14 revenue guide (Q1 FY14 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "LR60",
+   "published": "2013-08-28",
+   "filed": "accepted 2013-08-27 16:11 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2013 Form 10-K (accession 0001193125-13-348269)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312513348269/d556924d10k.htm",
+   "supports": "the FY2013 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR10",
+   "published": "2006-08-17",
+   "filed": "accepted 2006-08-16 19:12 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2006 Form 10-K (accession 0000950134-06-016366)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000095013406016366/f23105e10vk.htm",
+   "supports": "the FY2006 history vintage; rule T: FY2003-FY2006; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR18",
+   "published": "2008-04-01",
+   "filed": "accepted 2008-03-31 17:14 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2007 Form 10-K (accession 0000891618-08-000189)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000089161808000189/f39305e10vk.htm",
+   "supports": "the FY2007 history vintage, with FY2003-FY2006 as restated; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR24",
+   "published": "2008-08-29",
+   "filed": "accepted 2008-08-28 17:13 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2008 Form 10-K (accession 0000950134-08-015947)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000095013408015947/f43373e10vk.htm",
+   "supports": "the FY2008 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR31",
+   "published": "2009-08-27",
+   "filed": "accepted 2009-08-26 20:12 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2009 Form 10-K (accession 0001193125-09-182356)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312509182356/d10k.htm",
+   "supports": "the FY2009 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR37",
+   "published": "2010-08-23",
+   "filed": "accepted 2010-08-20 18:37 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2010 Form 10-K (accession 0001193125-10-194304)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312510194304/d10k.htm",
+   "supports": "the FY2010 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR46",
+   "published": "2011-08-22",
+   "filed": "accepted 2011-08-19 17:10 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2011 Form 10-K (accession 0001193125-11-227691)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312511227691/d10k.htm",
+   "supports": "the FY2011 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR54",
+   "published": "2012-08-23",
+   "filed": "accepted 2012-08-22 17:01 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2012 Form 10-K (accession 0001193125-12-365446)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312512365446/d365655d10k.htm",
+   "supports": "the FY2012 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR59",
+   "published": "2013-08-01",
+   "filed": "accepted 2013-07-31 16:14 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q4 and full-year FY13 results (8-K) (accession 0001193125-13-312578)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312513312578/d577132d8k.htm",
+   "supports": "the Q4 FY13 print, the FY2013 figures and the revenue guide for the September 2013 quarter"
+  },
+  {
+   "id": "LR53",
+   "published": "2012-07-26",
+   "filed": "accepted 2012-07-25 16:38 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q4 and full-year FY12 results (8-K) (accession 0001193125-12-314549)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312512314549/d385359d8k.htm",
+   "supports": "the Q4 FY12 print and the FY2012 figures"
+  },
+  {
+   "id": "LR61",
+   "published": "2013-10-24",
+   "filed": "accepted 2013-10-23 16:14 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q1 FY14 results (8-K) (accession 0001193125-13-408127)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312513408127/d616330d8k.htm",
+   "supports": "the Q1 FY14 print and the revenue guide for the December 2013 quarter"
+  },
+  {
+   "id": "LR55",
+   "published": "2012-10-18",
+   "filed": "accepted 2012-10-17 16:26 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q1 FY13 results (8-K) (accession 0001193125-12-426008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312512426008/d425512d8k.htm",
+   "supports": "the Q1 FY13 print"
+  },
+  {
+   "id": "LR56",
+   "published": "2013-01-24",
+   "filed": "accepted 2013-01-23 16:12 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q2 FY13 results (8-K) (accession 0001193125-13-020728)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000119312513020728/d474301d8k.htm",
+   "supports": "the Q2 FY13 print"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-11-22",
+   "title": "Yahoo Finance daily prices, LRCX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/LRCX/history",
+   "supports": "close $51.58 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY09 P/E distribution from 2003-11-24"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}
