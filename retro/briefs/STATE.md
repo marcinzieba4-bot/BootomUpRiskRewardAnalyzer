@@ -18,7 +18,7 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 | PANW | 2008-2026 | session_01XUZFMmUqWytSpDvCH2CZXr | 12-24 10:06 | merged: 174 dates from 2023-08-22, 816 refused; FY2024 out (79 classes), FY2026 out (3) |
 | SAP | 2008-2009 | session_01XUZFMiycoezpBaq5d9PJjC | 12-24 10:06 | merged |
 | CSCO | 2008-2009 | session_01XUZFMi8ruJZHDKFUdKiEkK | 12-24 10:06 | merged 12-24: 105 dates, CHEAP 105 (every signal at BEAR would move 22, a five-year window 18) |
-| NOW | 2008-2021 | session_01XUZFMkyiZUnab7ScbkTahm | 12-24 10:06 | 2008-2017 DONE b1f4cb0839, to check |
+| NOW | 2008-2021 | session_01XUZFMkyiZUnab7ScbkTahm | 12-24 10:06 | 2008-2017 merged: 288 dates from 2012-06-29, 234 refused; CHEAP 197, FAIR 66, RICH 25, all on fiscal 2011's one year of $0.08 (its other reading refuses all 288; share counts 227) |
 | INTU | 2008-2009 | session_01XUZFMmbsw2t18Qo54Dgthm | 12-24 10:06 | merged 12-24: 105 dates, CHEAP 105 (every signal at BEAR would move 25; FY2002 kept 0) |
 | CSCO | 2010-2013 | session_01XUZFMk9bMnWtpVAGWQmniB | 12-24 10:29 | running |
 | INTU | 2010-2013 | session_01XUZFMmpQVqWRohAy2KCgps | 12-24 10:31 | running |
