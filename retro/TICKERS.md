@@ -5705,6 +5705,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   are under half of each year, and the adjusted figures of the January 2016 slides leave out pension cost too. The anchor stays the GAAP guide, with $3.47 of charges in it from July 2016 (48 classes with 2015's charges added back). Four 8-Ks on
   charges are words. The services segment of the Q3 2017 release is a recast vintage of 2017-10-25 (segment lines only). ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope; the builder refuses dates from 2020 (EV).
   RICH 133, FAIR 70, CHEAP 5 (January and February 2016); 2017 is RICH on all 52 dates, and no tested call moves one after 2017-02-10 (README, "BA 2014-2017"). The tax law of December 2017 enters with the Q4 2017 release, in the next range.
+  2018-2021: 209 more weekly dates to 2021-12-31, none refused (`gen_ba_2018.py`). 2017 ($13.43, restated to $13.85 from 2019-01-30) and 2018 ($17.85) are GAAP; the 2018 guide is read on 2017 as restated for the new revenue standard.
+  The 2019 range is void from the Q1 2019 release ("does not reflect 737 MAX impacts"), and 2019 and 2020 are excluded as losses, on core EPS too. So 2018's $17.85 is the anchor from 2019-04-25 to the end, and BASE the latest quarter's
+  revenue growth. No dividend from 2020-03-23. EV and CRYPTO are out of scope; the builder refuses dates from 2022-11-30 (GENAI). RICH 110, CHEAP 85, FAIR 14; CHEAP in 2020-2021 means cheap against 2018's earnings (78 classes move with
+  a derived 2019 EPS, 33 if the 2019 range stood). RICH often comes with tier BUY: the class reads a negative BASE, the tier does not (README, "BA 2018-2021").
 <!-- BA notes end -->
 <!-- ETN notes start -->
   ETN (Eaton Corporation, NYSE: ETN, CIK 31277) is in staging for 2008-2009: 105 weekly dates, 2008-01-04 to 2009-12-31, none refused. Calendar year; the EMR
@@ -5719,6 +5723,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017: 208 weekly dates, 2014-01-10 to 2017-12-29, none refused (522 in all). BASE is the company's organic sales outlook from 2015 (its currency effect sizes the segment bridge only). 2014 stays as reported
   ($3.76, with $.70 of litigation settlements and a gain); Q3 2017 leaves out the gain on the joint venture with Cummins, because the release prints EPS without it alone. The FY2016 10-K has five years, so 2007-2011
   come from the FY2015 one. RICH 194, FAIR 14: BEAR of -65% a year and the shares issued for Cooper weigh on every date. Before extending, read "Extending to 2018 and later" in the README section.
+  2018-2021: 209 weekly dates, 2018-01-05 to 2021-12-31, none refused (731 in all). 2017 ($4.65) and 2018 ($5.39) enter without their one-offs, as their Q4 releases publish them; 2019 and 2020 as reported. The company's adjusted EPS
+  leaves out deal charges from 2019 and intangible amortization from 2021: display only. 2021's anchor is the net income per share range in each release's reconciliation. The guide of 2020 is withdrawn on 2020-04-30 (`withdrawn`), so
+  2019's $5.25 stands to January 2021. EV and CRYPTO are read and not applied. RICH 151, CHEAP 42 (39 of them in 2019, the year 2008 has left the window and 2009 has not), FAIR 16. Build in one run: split at a year end it leaves a stray
+  2019-12-31. Before extending, read "Extending to 2022 and later" in the README section.
 <!-- ETN notes end -->
 <!-- RTX notes start -->
   RTX (United Technologies Corporation, NYSE: UTX in this range, CIK 101829; RTX is only the series key), the hundred-and-sixtieth ticker, sits in `staging/retrospective/RTX`
@@ -5793,7 +5801,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Next: the Annual Report 2013 (2014-03-19; take 2012 as it restates it), the ten-year cut (built in), readings for ECOMMERCE, STREAMING and ENERGY_TRANSITION.
 <!-- RHM notes end -->
 <!-- ORLY notes start -->
-  ORLY (O'Reilly Automotive, Inc., Nasdaq: ORLY, CIK 898173), the hundred-and-sixty-fifth ticker, sits in `staging/retrospective/ORLY` (2008-01-04 to 2017-12-29, 522 dates,
+  ORLY (O'Reilly Automotive, Inc., Nasdaq: ORLY, CIK 898173), the hundred-and-sixty-fifth ticker, sits in `staging/retrospective/ORLY` (2008-01-04 to 2021-12-31, 731 dates,
   none refused). Its builder is `retro/build_orly.py` (the TGT builder on a calendar year), its sheet comes from `retro/generators/orly/gen_orly.py`. EPS takes the company's figures without one-off
   items: 2004 $1.09, 2005 $1.41, 2008 $1.64 (reported $1.48), and the guides of 2008-2009 on the same basis. The releases guide EPS and comparable store sales, never total sales, so BASE is the
   latest quarter's sales growth. CSK Auto (closed 2008-07-11) stays in it as published: BASE runs +65% to +82%/yr from Q3 FY08 to Q2 FY09. That call holds 29 classes that comparable store sales
@@ -5805,7 +5813,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017 (README "ORLY 2014-2017", `gen_orly_2014.py`, 208 dates): EPS as reported ($6.03, $7.34, $9.17, $10.73); no adjusted figure is published. The 2017 guides include the
   tax benefit of share-based pay (without it six classes move). Every release guides sales, margins and EPS. ECOMMERCE is read on each 10-K (`theme_reads`) and stays off the
   watch list: only the FY2016 10-K names online retailers, in its list of competitors and in no risk factor (the LOW rule). 167 RICH, 32 CHEAP (all in 2017), 9 FAIR.
-  Next: the Q4 FY17 release and the FY2017 10-K (the tax law of December 2017); EV and CRYPTO need a reading from 2020.
+  2018-2021 (README "ORLY 2018-2021", `gen_orly_2018.py`, 209 dates): EPS as reported ($12.67, $16.10, $17.88, $23.53); 2017 includes $0.59 from the tax law, for which no filing prints a
+  figure without it (4 classes). The 2020 guide is withdrawn on 2020-04-23 (`withdrawn`, the LOW rule): 2019's EPS and the latest quarter's sales growth stand to February 2021 (17 classes).
+  ECOMMERCE is on the watch list from the FY2017 10-K and EV from the FY2020 10-K, on their risk factors (`events`, text only); CRYPTO is out of scope. 75 CHEAP, 73 FAIR, 61 RICH.
+  Next: the Q4 FY21 release and the FY2021 10-K (does the ten-year table survive?); GENAI and GLP1 need a reading.
 <!-- ORLY notes end -->
 <!-- ADS notes start -->
   ADS (adidas AG, Xetra: ADS, Yahoo ADS.DE, euros), the hundred-and-sixty-sixth ticker, sits in `staging/retrospective/ADS` (2008-2009; README "ADS",
@@ -5823,6 +5834,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017 (`gen_ads_2014.py`, AD19-AD59): all 208 dates built, every release on company.adidas.com. EPS without goodwill impairment, from continuing operations: €4.01 (2013; €3.93 restated), 3.05,
   3.54, 4.99. Net income outlooks over the latest diluted count printed are the current-year EPS; sales outlooks in figures (2016, 2017) are BASE's; 'up to' and 'at least' are words. From 2017-07-28
   the outlook is on the business without golf hardware and hockey (sales base €18.483B, margin from 8.40%). RICH 208, AVOID 208: 2009 is still every date's BEAR case. Outcomes are hindsight only.
+  2018-2021 (`gen_ads_2018.py`, AD61-AD101): all 209 dates built. EPS €5.29 (2016 restated), 7.00 (without the one-time tax effect), 8.45, 9.70, 2.15; 2020 stays in (a near case of the distorted-year test). The 2020
+  outlook is void from 2020-04-15 (`withdrawn`), so €9.70 stands to March 2021; dividend suspended to 2021-02-22. The 2021 outlook is without Reebok (base €18.435B, margin 4.0%). ECOMMERCE on the watch list from the
+  Annual Report 2017 (text only). RICH 153, FAIR 47, CHEAP 9; the 34 FAIR and CHEAP dates from May 2021 rest on the margin step of the recovery. Outcomes and FINDINGS.md are hindsight only.
 <!-- ADS notes end -->
 <!-- MBG notes start -->
   MBG (Daimler AG in these years, DaimlerChrysler AG to October 2007; Xetra: DAI, Yahoo MBG.DE, euros; CIK 1067318), the hundred-and-sixty-seventh ticker, sits in

@@ -23,7 +23,7 @@ os.environ["ADS_OUT_2010"] = _tmp
 sys.argv = [os.path.join(HERE, "gen_ads_2010.py"), D]
 G = runpy.run_path(sys.argv[0])
 G = {**G["G"], **G}      # with the names of gen_ads.py
-OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))), "retro", "facts", "ADS.json")
+OUT = os.environ.get("ADS_OUT_2014") or os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))), "retro", "facts", "ADS.json")      # gen_ads_2018.py builds on this sheet
 quote, grab, source, nxt, pct, text, SID, PUB = (G[k] for k in ("quote", "grab", "source", "nxt", "pct", "text", "SID", "PUB"))
 F, BASE, NEXT = G["F"], json.load(open(_tmp, encoding="utf-8")), G["NEXT"]
 MON = G["MON"]

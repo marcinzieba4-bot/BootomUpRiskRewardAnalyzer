@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  ADS  ·  adidas AG  ·  €279.40  ·  RETROSPECTIVE as of 2019-08-02
+  Signal: ✕ AVOID   Ratio B: 2.33x   Adj gap: -0.64  [OVERVALUED]
+  Point-in-time: 10 sources, latest published 2019-08-02; latest print Q1 2019 (May 3, first-quarter release)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E net sales, EUR bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Brand                        FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  adidas                          21.5      21.5      25.4      +0.0      +3.9
+    +4.5% sales in FY18
+  Reebok                           1.8       1.8       2.2      +0.0      +0.4
+    -8.5% sales in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                           23.3      23.3      27.6      +0.0      +4.3
+  FY2019E = FY18 €21.91B × (1 + 6.5%: the FY19 sales outlook, currency-neutral); split pro rata to FY18 sales by brand, growth in euros
+  Q1 2019 (May 3, first-quarter release): first quarter of 2019 sales €5.88B, +6.0% in euros, +4.0% currency-neutral;
+  gross margin 53.6% (+246bp), operating margin 14.9% (+143bp); diluted EPS €3.17 vs €2.65 (+19.6%)
+  Order backlogs: no figure in the release; inventories +1.9%
+  FY19 outlook (first-quarter 2019 release): currency-neutral sales up 5% to 8%, gross margin around 52.0%, operating margin 11.3% to 11.5%, net income from continuing operations up 10% to 14% to €1,880M to €1,950M, without the effect of the new lease standard (around -€35M) (the 11.4% operating margin is the guided step; the net income outlook over the diluted shares is the current-year EPS; the sales growth in figures is BASE's)
+  Reebok brand: sales €1,687M, -8.5% in euros, down 3% currency-neutral in 2018
+  The impairment of the Reebok trademark for 2016 is in the opening balance sheet of 2017; the ten-year overview keeps 2016's EPS from continuing operations at €5.29
+  Supply shortages in mid-priced apparel are expected to cost 1 to 2 points of growth in 2019; first half up 3% to 4%
+
+  FY2019E EPS check:  €23.3B × 7.8% net margin ÷ 0.202B diluted shares  =  €8.97  (FY2019E: midpoint of €9.30 to €9.65, the net income outlook of €1,880M to €1,950M over 202.0M diluted shares, the latest count printed (first-quarter 2019 release))
+  FY2021E BEAR check: €23.3B × 7.8% ÷ 0.200B  =  €9.04  (scenario €5.71)
+  FY2021E BULL check: €27.6B × 8.2% ÷ 0.200B  =  €11.26  (scenario €14.57)
+  Every 1pp of operating margin ≈ €0.83 EPS ≈ €17/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  adidas brand order backlogs         -3.0%    ≥1.0%    ≥5.0%    ≥9.0%       n/r  ◦ BASE  ██░░
+  Gross margin change               -740.0bp  ≥-360.0bp  ≥20.0bp  ≥230.0bp  +246.2bp  ★ XBULL  ████
+  Sales growth, currency-neutral      +1.0%    ≥5.0%   ≥10.0%   ≥14.0%     +4.0%  ⚠ BEAR  █░░░
+  Inventories less sales growth     +35.0pp  ≤15.0pp  ≤-5.0pp  ≤-29.0pp    -4.1pp  ◦ BASE  ██░░
+  Operating margin change           -410.0bp  ≥-190.0bp  ≥30.0bp  ≥110.0bp   +59.0bp  ▲ BULL  ███░
+  E-commerce: net effect on wholesale and store sales   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.40 / 4.00
+  Market composite:   2.85 / 4.00  (back-solved from €279 + 15% hurdle)
+  SCA adjustment:    -0.09  ·  EPP-distance adj -0.10  →  Adj composite 2.21  →  Gap -0.64  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 sales +3.3% in euros, operating profit +14.4%, diluted EPS +20.7%; adidas 92% of brand sales; first quarter of 2019 gross margin 53.6% (+246bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 29.5x FY19E vs a 20.8x 10-yr median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: FY19 sales outlook, currency-neutral (first-quarter 2019 release) +5-8% vs a 11.1% 9-yr median  (-0.46 × 20%  =  -0.092)
+    +  FY18 year-end net cash €0.96B, FY18 operating cash flow €2.65B, €1.94B after investment, dividend €3.35 a year  (+0.30 × 15%  =  +0.045)
+    +  Digital commerce: the company sells online itself: its own e-commerce grew 36% in 2018  (+0.20 × 10%  =  +0.020)
+    -  Shift to digital commerce (Annual Report 2018): the retail industry 'is experiencing increasing substitution of physical retail stores by digital commerce platforms'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  adidas brand order backlogs            n/r     -3.0%     n/r  Retailers cancel and order later
+  Gross margin change               +246.2bp  -740.0bp  -986.2bp  Discounts to clear stock
+  Sales growth, currency-neutral       +4.0%     +1.0%   -3.0%  Demand weakens in large markets
+  Inventories less sales growth       -4.1pp   +35.0pp  +39.1pp  Stock builds as orders fall
+  Operating margin change            +59.0bp  -410.0bp  -469.0bp  Marketing costs on slower sales
+  E-commerce: net effect on wholesale and store sales    +2.0/4    +1.0/4  -1.0/4  Shoppers leave physical retail faster…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€144  (model)  /  €89 (defined)
+  Bear probability (proxy model):  11.1%
+
+  KEY TRIGGER: currency-neutral sales growth went from +8.0% (full year 2018) to +4.0% (first quarter of 2019);
+  the bear case needs sales to weaken faster than stock and costs can follow (gross
+  margin 53.6%, +246bp in the first quarter of 2019). Cancelled orders and discounts to clear stock would drive a decline; the
+  bear needs growth in the emerging markets and own shops to stop covering it.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €9.47  (FY2019E: midpoint of €9.30 to €9.65, the net income outlook of €1,880M to €1,950M over 202.0M diluted shares, the latest count printed (first-quarter 2019 release))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2009 24.9x, 2010 12.9x, 2011 14.7x, 2012 13.6x, 2013 16.9x, 2014 17.7x, 2015 15.4x, 2016 15.8x, 2017 20.5x, 2018 19.7x, 2019 19.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €152/share
+  Current €279 vs Updated EPP €152:  +84%  ⚠ far above floor — large drawdown room
+  Bear €89 vs Updated EPP €152:  -41%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  adidas brand order backlogs                  1.0        n/r   BASE floor (not reported now)
+  Gross margin change                       -360.0     -606.2   BASE floor (vs +246 now)
+  Sales growth, currency-neutral               5.0       +1.0   BASE floor (vs +4 now)
+  Inventories less sales growth               15.0      +19.1   BASE floor (vs -4 now)
+  Operating margin change                   -190.0     -249.0   BASE floor (vs +59 now)
+  E-commerce: net effect on wholesale and store sales             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €9.47 × (1+10.1%)² = €11.48
+  At 20x P/E (conservative):  €230/share
+  + Cumul. dividends (2yr):  +€6.90/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €230  (▼50 from €279)
+  Conservative total return:  -15% over 2yr  = -8%/yr
+
+  10.1% EPS growth is what is left once the premium multiple (29.5x)
+  mean-reverts to 20x. Breakeven at 20x needs FY2021E EPS of €13.62,
+  i.e. 19.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €178.15  –  €296.75  (at 85th pct of range)
+  Annual dividend:      €3.35/share  (yield 1.2%)
+  Realized vol (1yr):   27% annualized
+  Beta vs broad market: 0.44
+  1-sigma range (1yr):  €204  –  €355  (€279 ± 27%)
+  2-sigma range (1yr):  €129  –  €430
+  ────────────────────────────────────────────────────────────
+  Bear €89 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  A sporting goods group with a 0.4 beta: the stock is +55% off its December
+  low while currency-neutral sales growth went from +8.0% (full year 2018) to +4.0% (first quarter of 2019).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E       EUR   Proxy%   Market%     Gap  Description
+  BEAR        5.71  15.5x        89    11.1%      5.0%    +6.1pp  EPS -22.4%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE       11.90  20.8x       248    38.8%     17.6%   +21.2pp  EPS +12.1%/yr (FY19 sales outlook, currency-neutral + margin + buyback); P/E at its 10-yr median
+  BULL       14.57  24.8x       361    42.1%     61.3%   -19.1pp  EPS +24.0%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      22.76  27.4x       624     8.0%     16.1%    -8.2pp  EPS +55.0%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €308  /  Market EV: €370  /  Current: €279
+  Conservative EV (2yr, ④): €230 + €6.90 divs = €236 total value
+  Downside (→ Bear €89): 68.1%   Upside (→ Bull €361): 29.2%   Ratio B 2.33x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €279 the market needs €370 in two years —
+  above the BULL case. That is a market composite of 2.85 against a model
+  read of 2.21: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.33x     +84%    -0.64  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.52x     +84%    -0.30  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     8.19x     +84%    -0.93  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.03x     +84%    -0.55  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.70x     +84%    -0.71  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.33x     +84%    -0.34  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.33x     +55%    -0.64  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.33x     +84%    -0.39  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2019 print (half-year results, August) — the next read on sales (+4.0% currency-neutral now) and the outlook
+  (2) Gross margin — +246bp in the first quarter of 2019: own shops and product mix against input costs and clearance
+  (3) The FY19 outlook: currency-neutral sales up 5% to 8%, gross margin around 52.0%, operating margin 11.3% to 11.5%, net income from continuing operations up 10% to 14% to €1,880M to €1,950M, without the effect of the new lease standard (around -€35M) (first-quarter 2019 release)
+  (4) Inventories — +1.9% at the end of the first quarter of 2019, against sales +6.0% in euros; the release gives no order backlog figure
+  (5) Capital return at 29x — dividend €3.35 a year: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €152  |  ADD below ~€211  |  TRIM above €361
+════════════════════════════════════════════════════════════════════════
+

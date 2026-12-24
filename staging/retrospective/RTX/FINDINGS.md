@@ -206,8 +206,8 @@ where it was not. Distrust a RICH call that rests on weak signals while the mult
 # 2014-2017 (hindsight)
 
 Patterns in `outcome.json` for the 209 weekly dates from 2014-01-03 to 2017-12-29, still United Technologies Corporation (NYSE: UTX). They were scored on 2026-12-24, only after the build, validation outputs, README section and firewall result were
-committed and pushed (be90b772a, 6e311c122, 98570dbd1). Every date has all its horizons. Three-year windows of dates from April 2017 on cross a change of the listing in April 2020, which Yahoo's series books as one factor; the scoring
-takes it as Yahoo gives it. The tables come from `retro/generators/rtx/findings_tables.py 2014,2015,2016,2017`.
+committed and pushed (be90b772a, 6e311c122, 98570dbd1). Every date has all its horizons. Three-year windows of dates from April 2017 on cross the distributions of April 2020, which Yahoo's series books as one factor of 1.589; the
+scoring uses 1.6954, what holders received by the closes of the day before (`restate_factor` in `retro/retro_tool.py`). That raised 39 three-year returns by 5 to 7 points on 2026-12-24; no other horizon, call or class moved. The tables come from `retro/generators/rtx/findings_tables.py 2014,2015,2016,2017`.
 
 ## 2014 (52 dates)
 
@@ -290,7 +290,7 @@ Deepest fall inside the two-year window: -28.2% to -11.4%.
 | latest print Q2 2017 (2017-07-26 to 2017-10-20) | 13 | +17.9% | +12.2% to +27.3% | 0 | 3 | +9.6% | 10 |
 | latest print Q3 2017 (2017-10-25 to 2017-12-29) | 10 | +25.9% | +22.0% to +33.1% | 1 | 8 | +7.5% | 2 |
 
-Three years: 0 of 52 cleared, 0 beat SPY; range -18.3% to +48.6%.
+Three years: 0 of 52 cleared, 0 beat SPY; range -14.7% to +48.6%.
 One year: -15.2% to +27.5%. Two years against SPY: -15.4 to +8.1 points.
 Deepest fall inside the two-year window: -28.2% to -28.2%.
 

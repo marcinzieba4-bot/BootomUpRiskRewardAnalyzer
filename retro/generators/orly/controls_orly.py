@@ -5,6 +5,7 @@ model dated before its publication changes, and whether the first weekly date on
     python3 retro/generators/orly/controls_orly.py                              # facts of 2007-2009
     python3 retro/generators/orly/controls_orly.py 2010-01-01 2013-12-31
     python3 retro/generators/orly/controls_orly.py 2014-01-01 2017-12-31        # also each vintage's ECOMMERCE reading, from the later of its date and the theme's
+    python3 retro/generators/orly/controls_orly.py 2018-01-01 2021-12-31        # also its EV and CRYPTO readings and its risk factors on a live theme (events)
 
 A print's control alters its comparable store sales and its quarter EPS (build_orly.py's check_print re-derives every rate from the raw
 figures), a Q4 print's also its full-year revenue; a vintage's its last year's EPS; a guide's its range, or its words, and its
@@ -51,6 +52,14 @@ for i, v in enumerate(facts0["history_vintages"]):
         if "theme_reads" in v and any(d >= max(v["published"], "2015-01-01") for d in dates):
             C.append((f"{v['fy_label']} vintage, its ECOMMERCE reading", max(v["published"], "2015-01-01"),
                       lambda f, i=i: f["history_vintages"][i]["theme_reads"].update(ECOMMERCE=f["history_vintages"][i]["theme_reads"]["ECOMMERCE"] + " CTRL")))
+        for k, live in (("EV", "2020-01-01"), ("CRYPTO", "2020-10-21")):
+            later = next((x["published"] for x in facts0["history_vintages"] if x["published"] > v["published"]), "2099-01-01")
+            if k in v.get("theme_reads", {}) and any(max(v["published"], live) <= d < later for d in dates):
+                C.append((f"{v['fy_label']} vintage, its {k} reading", max(v["published"], live),
+                          lambda f, i=i, k=k: f["history_vintages"][i]["theme_reads"].update({k: f["history_vintages"][i]["theme_reads"][k] + " CTRL"})))
+for i, e in enumerate(facts0["events"]):
+    if inside(e):
+        C.append((f"{e['doc']}, its risk factor on {e['theme']}", e["published"], lambda f, i=i: f["events"][i].update(risk_quote=f["events"][i]["risk_quote"] + " CTRL")))
 for i, g in enumerate(facts0["guides"]):
     if inside(g):
         k = next(k for k in ("eps_guide", "fy_words") if k in g)

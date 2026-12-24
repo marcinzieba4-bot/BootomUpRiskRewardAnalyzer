@@ -34,11 +34,11 @@
   },
   "3y": {
    "date": "2020-06-16",
-   "price": 107.77,
-   "dividends": 8.66,
-   "total_return_pct": -3.3,
+   "price": 114.98,
+   "dividends": 8.72,
+   "total_return_pct": 2.7,
    "benchmark_total_return_pct": 35.0,
-   "excess_pct": -38.4,
+   "excess_pct": -32.3,
    "hurdle_pct": 52.1
   }
  },

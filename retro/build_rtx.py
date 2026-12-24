@@ -87,7 +87,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "carrier_name", "shares_from", "carrier_gone"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "more_quotes", "eps_guide", "eps_guide_note", "rev_guide_usd_b", "note"}
 GUIDE_OPTIONAL = {"adj_only"}      # (RTX 2018-2021) an adjusted range on a definition that leaves out recurring amortization: text only
-YAHOO_FACTORS = {"1999-05-18": 2.0, "2005-06-13": 2.0, "2020-04-03": 1.589}   # every factor Yahoo books from 1998 on; a new one is refused
+YAHOO_FACTORS = {"1999-05-18": 2.0, "2005-06-13": 2.0, "2020-04-03": 1.6954}   # every factor from 1998 on, the last as retro_tool.py restates it; a new one is refused
 STOP = "2022-01-25"     # the Q4 2021 release, the first filing after the range that is not encoded: no date from it on is built
 
 

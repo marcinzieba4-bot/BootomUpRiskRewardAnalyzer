@@ -39,13 +39,18 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | BA | 2014-2017 | session_01XUZFMmcfKWSH2rcbk7wptD | 12-24 02:37 | merged 12-24: 208 dates, RICH 133, FAIR 70, CHEAP 5 |
 | RTX | 2014-2017 | session_01XUZFMko8LeNVXVxZuCtgLa | 12-24 02:41 | merged 12-24: 209 dates, RICH 207, FAIR 1, CHEAP 1 (every data signal at XBULL would move 87) |
 | SIE | 2014-2017 | session_01XUZFMheRNay5bezWVWtc1q | 12-24 02:50 | merged 12-24: 29 dates (to 2014-07-25), RICH 29; 179 refused, no permitted source after SEC reporting ended. 2018-2021 and 2022-2026 are not opened: a source is the owner's question |
-| ORLY | 2018-2021 | session_01XUZFMkWFKeppXVCKfHwYmH | 12-24 03:02 | running |
-| ETN | 2018-2021 | session_01XUZFMmwjXVTuzePKAMfuxH | 12-24 03:07 | running |
-| BA | 2018-2021 | session_01XUZFMj1NETJaDwCJyem6Qd | 12-24 03:07 | running |
-| ADS | 2018-2021 | session_01XUZFMiBSvXEcRmjDPzXhGj | 12-24 03:07 | running |
+| ORLY | 2018-2021 | session_01XUZFMkWFKeppXVCKfHwYmH | 12-24 03:02 | merged 12-24: 209 dates, CHEAP 75, FAIR 73, RICH 61 (the ten-year P/E window holds 113) |
+| ETN | 2018-2021 | session_01XUZFMmwjXVTuzePKAMfuxH | 12-24 03:07 | merged 12-24: 209 dates, RICH 151, CHEAP 42, FAIR 16 (2017 and 2018 at the company's EPS without one-offs holds 25) |
+| BA | 2018-2021 | session_01XUZFMj1NETJaDwCJyem6Qd | 12-24 03:07 | merged 12-24: 209 dates, RICH 110, CHEAP 85, FAIR 14 (FY2019 and FY2020 out as losses, 2018 EPS as the anchor holds 78) |
+| ADS | 2018-2021 | session_01XUZFMiBSvXEcRmjDPzXhGj | 12-24 03:07 | merged 12-24: 209 dates, RICH 153, FAIR 47, CHEAP 9 (the frozen margin step of 2021 holds 34) |
 | RHM | 2014-2017 | session_01XUZFMmYZzr5P4fdDbAQhw7 | 12-24 03:17 | running |
 | MBG | 2014-2017 | session_01XUZFMksK6KLuweaF1n3ga2 | 12-24 03:17 | running |
 | SU | 2014-2017 | session_01XUZFMmvzden11o4rew3DRF | 12-24 03:24 | running |
+| RTX | 2018-2021 | session_01XUZFMj119m1NiYm688Ecdx | 12-24 03:27 | running |
+| ORLY | 2022-2026 | session_01XUZFMjXELbuj6aWQ6kTzCZ | 12-24 03:29 | running |
+| BA | 2022-2026 | session_01XUZFMmWMJof57fJcdGKQiB | 12-24 03:31 | running |
+| ETN | 2022-2026 | session_01XUZFMmqeQqSPbWc21CJbRL | 12-24 03:41 | running |
+| ADS | 2022-2026 | session_01XUZFMmjanemaizCLrkUumv | 12-24 03:41 | running |
 
 ## Decisions given to sessions
 

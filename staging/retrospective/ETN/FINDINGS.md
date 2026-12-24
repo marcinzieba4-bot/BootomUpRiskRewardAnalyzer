@@ -1,6 +1,6 @@
 # ETN retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the 522 ETN weekly dates from 2008-01-04 to 2017-12-29 (NYSE: ETN; Eaton Corporation, from 2012-11-30 Eaton Corporation plc). The first two sections cover the 105 dates of 2008-2009, the next the 209 of 2010-2013 and the last the 208 of 2014-2017, scored the same way. They are **labels and hypotheses**: never feed them back into the method or the fact sheet,
+Patterns seen in `outcome.json` for the 731 ETN weekly dates from 2008-01-04 to 2021-12-31 (NYSE: ETN; Eaton Corporation, from 2012-11-30 Eaton Corporation plc). The first two sections cover the 105 dates of 2008-2009, then come the 209 of 2010-2013, the 208 of 2014-2017 and the 209 of 2018-2021, scored the same way. They are **labels and hypotheses**: never feed them back into the method or the fact sheet,
 and never into another ticker's. The batch was scored only after its point-in-time build, validation outputs, README section and firewall result were committed and pushed, on 2026-12-24. The one-line 2026 profile that
 `retro_tool outcome` copies into each `outcome.json` (`profile_drift`: today CYCLICAL, risk 1, against DURABLE, risk 2, then) was first seen there and changed nothing. Every date has its 6-month, 1-, 2- and 3-year
 horizons, with the dividends paid in each. The 15%/yr hurdle is about +32% over two years. "Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat the benchmark (SPY), FAIR should land within 15 points of
@@ -696,3 +696,317 @@ no 2-year horizon yet: 0 [] []
 **What could be used from this, once tested elsewhere:** for a cyclical-looking industrial whose guide moves by a few per cent a year, the price's place in its own ten-year P/E range said more than the class, while one recession year in the
 window fixed the bear case. A reader could look at the percentile and the robustness line first when the label has not changed for a year. These are overlapping two-year windows on one stock, effectively two or three independent
 observations, and they are not evidence for a rule.
+
+# 2018-2021
+
+### 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-12-14) | 50 | +23.5% | -20.7% to +72.9% | 11 | 36 | +8.3% | 13 |
+| class FAIR, legacy tier AVOID (2018-12-21 to 2018-12-28) | 2 | +84.9% | +80.9% to +84.9% | 2 | 2 | +44.1% | 0 |
+| FY17E $4.6 (2018-01-05 to 2018-01-26) | 4 | +18.9% | +16.8% to +22.0% | 0 | 1 | -1.0% | 3 |
+| FY18E $5.1 (2018-02-02 to 2018-04-27) | 13 | +7.5% | -20.7% to +32.7% | 1 | 8 | +7.2% | 5 |
+| FY18E $5.2 (2018-05-02 to 2018-07-27) | 13 | +18.5% | +5.1% to +25.0% | 0 | 9 | +10.8% | 3 |
+| FY18E $5.3 (2018-08-01 to 2018-10-26) | 13 | +29.2% | +15.7% to +56.2% | 3 | 11 | +6.6% | 2 |
+| FY18E $5.35 (2018-10-31 to 2018-12-28) | 9 | +69.5% | +51.8% to +84.9% | 9 | 9 | +28.8% | 0 |
+| latest print Q3 FY17 (2018-01-05 to 2018-01-26) | 4 | +18.9% | +16.8% to +22.0% | 0 | 1 | -1.0% | 3 |
+| latest print Q4 FY17 (2018-02-02 to 2018-04-27) | 13 | +7.5% | -20.7% to +32.7% | 1 | 8 | +7.2% | 5 |
+| latest print Q1 FY18 (2018-05-02 to 2018-07-27) | 13 | +18.5% | +5.1% to +25.0% | 0 | 9 | +10.8% | 3 |
+| latest print Q2 FY18 (2018-08-01 to 2018-10-26) | 13 | +29.2% | +15.7% to +56.2% | 3 | 11 | +6.6% | 2 |
+| latest print Q3 FY18 (2018-10-31 to 2018-12-28) | 9 | +69.5% | +51.8% to +84.9% | 9 | 9 | +28.8% | 0 |
+3y (52 dates with one): 50 of 52 cleared, 52 beat SPY; range +47.8% to +165.2%
+1y range -16.3 46.5 excess 2y -11.4 30.7
+drawdown -45.0 -26.7
+
+### 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier AVOID (2019-01-04 to 2019-01-04) | 1 | +81.7% | +81.7% to +81.7% | 1 | 1 | +40.6% | 0 |
+| class RICH, legacy tier AVOID (2019-01-11 to 2019-01-25) | 3 | +79.5% | +79.4% to +89.0% | 3 | 3 | +37.9% | 0 |
+| class CHEAP, legacy tier BUY (2019-02-01 to 2019-10-25) | 39 | +93.1% | +64.8% to +128.2% | 39 | 39 | +48.2% | 39 |
+| class FAIR, legacy tier ACCUMULATE (2019-10-30 to 2019-12-13) | 7 | +93.4% | +87.4% to +96.5% | 7 | 7 | +57.1% | 0 |
+| class FAIR, legacy tier WATCHLIST (2019-12-20 to 2019-12-27) | 2 | +85.9% | +80.1% to +85.9% | 2 | 2 | +57.1% | 0 |
+| FY18E $5.35 (2019-01-04 to 2019-01-25) | 4 | +81.7% | +79.4% to +89.0% | 4 | 4 | +38.1% | 0 |
+| FY19E $5.85 (2019-02-01 to 2019-04-26) | 13 | +75.4% | +64.8% to +82.0% | 13 | 13 | +27.4% | 13 |
+| FY19E $5.84 (2019-05-01 to 2019-07-26) | 13 | +93.2% | +78.9% to +102.9% | 13 | 13 | +48.2% | 13 |
+| FY19E $5.81 (2019-07-31 to 2019-10-25) | 13 | +99.4% | +87.7% to +128.2% | 13 | 13 | +63.3% | 13 |
+| FY19E $5.58 (2019-10-30 to 2019-12-27) | 9 | +88.9% | +80.1% to +96.5% | 9 | 9 | +57.1% | 0 |
+| latest print Q3 FY18 (2019-01-04 to 2019-01-25) | 4 | +81.7% | +79.4% to +89.0% | 4 | 4 | +38.1% | 0 |
+| latest print Q4 FY18 (2019-02-01 to 2019-04-26) | 13 | +75.4% | +64.8% to +82.0% | 13 | 13 | +27.4% | 13 |
+| latest print Q1 FY19 (2019-05-01 to 2019-07-26) | 13 | +93.2% | +78.9% to +102.9% | 13 | 13 | +48.2% | 13 |
+| latest print Q2 FY19 (2019-07-31 to 2019-10-25) | 13 | +99.4% | +87.7% to +128.2% | 13 | 13 | +63.3% | 13 |
+| latest print Q3 FY19 (2019-10-30 to 2019-12-27) | 9 | +88.9% | +80.1% to +96.5% | 9 | 9 | +57.1% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +62.4% to +163.0%
+1y range -14.2 43.0 excess 2y 17.6 67.2
+drawdown -45.0 -45.0
+
+### 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2020-01-03 to 2020-01-31) | 4 | +83.5% | +72.2% to +84.9% | 4 | 4 | +58.8% | 0 |
+| class RICH, legacy tier WATCHLIST (2020-01-24 to 2020-05-22) | 5 | +78.8% | +72.1% to +86.4% | 5 | 5 | +90.9% | 0 |
+| class RICH, legacy tier AVOID (2020-02-05 to 2020-12-31) | 37 | +48.2% | +28.6% to +76.6% | 36 | 37 | +48.1% | 0 |
+| class CHEAP, legacy tier BUY (2020-03-20 to 2020-04-03) | 3 | +121.5% | +114.9% to +148.9% | 3 | 3 | +119.9% | 3 |
+| class RICH, legacy tier ACCUMULATE (2020-04-09 to 2020-05-15) | 3 | +85.7% | +84.1% to +100.0% | 3 | 3 | +97.9% | 0 |
+| class RICH, legacy tier BUY (2020-04-24 to 2020-04-24) | 1 | +92.8% | +92.8% to +92.8% | 1 | 1 | +99.0% | 0 |
+| FY19E $5.58 (2020-01-03 to 2020-01-31) | 5 | +81.5% | +72.1% to +84.9% | 5 | 5 | +58.5% | 0 |
+| FY20E $5.75 (2020-02-05 to 2020-04-24) | 12 | +84.1% | +51.8% to +148.9% | 12 | 12 | +92.5% | 3 |
+| FY20E $5.25 (2020-05-01 to 2020-12-31) | 36 | +48.2% | +28.6% to +100.0% | 35 | 36 | +51.0% | 0 |
+| latest print Q3 FY19 (2020-01-03 to 2020-01-31) | 5 | +81.5% | +72.1% to +84.9% | 5 | 5 | +58.5% | 0 |
+| latest print Q4 FY19 (2020-02-05 to 2020-04-24) | 12 | +84.1% | +51.8% to +148.9% | 12 | 12 | +92.5% | 3 |
+| latest print Q1 FY20 (2020-05-01 to 2020-07-24) | 13 | +61.3% | +42.9% to +100.0% | 13 | 13 | +81.9% | 0 |
+| latest print Q2 FY20 (2020-07-30 to 2020-10-30) | 14 | +42.3% | +28.6% to +63.6% | 13 | 14 | +47.9% | 0 |
+| latest print Q3 FY20 (2020-11-04 to 2020-12-31) | 9 | +42.4% | +35.9% to +55.7% | 9 | 9 | +26.4% | 0 |
+3y (53 dates with one): 53 of 53 cleared, 53 beat SPY; range +68.5% to +166.3%
+1y range 22.0 109.8 excess 2y 15.1 55.7
+drawdown -45.0 -16.5
+
+### 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2021-01-08 to 2021-12-31) | 52 | +35.8% | +15.8% to +51.3% | 33 | 52 | +8.1% | 0 |
+| FY20E $5.25 (2021-01-08 to 2021-01-29) | 4 | +38.6% | +30.0% to +43.2% | 2 | 4 | +19.3% | 0 |
+| FY21E $4.46 (2021-02-03 to 2021-04-30) | 13 | +26.0% | +15.8% to +42.9% | 5 | 13 | +7.8% | 0 |
+| FY21E $4.76 (2021-05-05 to 2021-07-30) | 13 | +32.7% | +18.2% to +42.0% | 8 | 13 | +4.9% | 0 |
+| FY21E $5.09 (2021-08-04 to 2021-12-31) | 22 | +40.5% | +22.5% to +51.3% | 18 | 22 | +11.7% | 0 |
+| latest print Q3 FY20 (2021-01-08 to 2021-01-29) | 4 | +38.6% | +30.0% to +43.2% | 2 | 4 | +19.3% | 0 |
+| latest print Q4 FY20 (2021-02-03 to 2021-04-30) | 13 | +26.0% | +15.8% to +42.9% | 5 | 13 | +7.8% | 0 |
+| latest print Q1 FY21 (2021-05-05 to 2021-07-30) | 13 | +32.7% | +18.2% to +42.0% | 8 | 13 | +4.9% | 0 |
+| latest print Q2 FY21 (2021-08-04 to 2021-10-29) | 13 | +37.9% | +22.5% to +51.3% | 10 | 13 | +10.9% | 0 |
+| latest print Q3 FY21 (2021-11-03 to 2021-12-31) | 9 | +40.5% | +31.1% to +47.9% | 8 | 9 | +12.0% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +79.4% to +142.5%
+1y range -15.6 41.2 excess 2y 13.4 48.5
+drawdown -28.4 -27.6
+landing {'BULL': 92, 'BASE': 17, 'XBULL': 100}
+drift {'{"then": {"kind": "DURABLE", "risk": 2}, "today": {"kind": "CYCLICAL", "reviewed": "2026-09-22", "risk": 1, "why": "Eaton: electrical equipment; AI data-center '}
+2018-01-05 81.39 RICH FY17E $4.6 Q3 FY17 22.0 0.2 32.2 56.1 0.9 -26.7 False BULL
+2018-01-12 84.24 RICH FY17E $4.6 Q3 FY17 17.7 -3.4 32.2 60.8 -1.9 -26.7 True BULL
+2018-01-19 83.95 RICH FY17E $4.6 Q3 FY17 18.9 -3.3 32.2 57.9 -1.0 -26.7 True BULL
+2018-01-26 86.49 RICH FY17E $4.6 Q3 FY17 16.8 -1.7 32.2 47.8 -3.5 -26.7 True BULL
+2018-02-02 85.09 RICH FY18E $5.1 Q4 FY17 15.9 -4.8 32.2 49.9 -1.3 -26.7 True BULL
+2018-02-09 80.77 RICH FY18E $5.1 Q4 FY17 31.4 0.2 32.2 57.1 4.5 -26.7 False BULL
+2018-02-16 82.79 RICH FY18E $5.1 Q4 FY17 30.1 2.6 32.2 59.5 2.6 -26.7 False BULL
+2018-02-23 82.22 RICH FY18E $5.1 Q4 FY17 32.7 7.4 32.2 67.8 3.8 -26.7 False BULL
+2018-03-02 79.7 RICH FY18E $5.1 Q4 FY17 25.3 6.4 32.2 77.0 7.5 -26.7 False BULL
+2018-03-09 83.14 RICH FY18E $5.1 Q4 FY17 4.2 2.0 32.2 71.6 3.4 -26.7 False BASE
+2018-03-16 80.98 RICH FY18E $5.1 Q4 FY17 -1.8 7.3 32.2 77.8 6.2 -28.3 False BASE
+2018-03-23 78.18 RICH FY18E $5.1 Q4 FY17 -20.7 -11.4 32.2 79.2 9.6 -45.0 True BASE
+2018-03-29 79.91 RICH FY18E $5.1 Q4 FY17 -1.4 -1.9 32.2 82.4 7.2 -45.0 True BASE
+2018-04-06 75.97 RICH FY18E $5.1 Q4 FY17 7.5 1.2 32.2 95.2 12.5 -45.0 False BASE
+2018-04-13 77.26 RICH FY18E $5.1 Q4 FY17 6.9 -1.2 32.2 90.2 10.5 -45.0 True BASE
+2018-04-20 79.06 RICH FY18E $5.1 Q4 FY17 3.9 -5.9 32.2 84.2 7.8 -45.0 True BASE
+2018-04-27 76.15 RICH FY18E $5.1 Q4 FY17 13.9 2.1 32.2 99.3 11.8 -45.0 False BASE
+2018-05-02 72.82 RICH FY18E $5.2 Q1 FY18 18.5 6.9 32.2 106.1 16.9 -45.0 False BASE
+2018-05-11 76.47 RICH FY18E $5.2 Q1 FY18 10.7 -0.5 32.2 99.1 11.3 -45.0 True BASE
+2018-05-18 78.59 RICH FY18E $5.2 Q1 FY18 5.1 -7.7 32.2 92.9 8.2 -45.0 True BASE
+2018-05-25 78.27 RICH FY18E $5.2 Q1 FY18 6.0 -6.6 32.2 91.8 8.7 -45.0 True BASE
+2018-06-01 76.9 RICH FY18E $5.2 Q1 FY18 15.7 -0.0 32.2 99.7 10.8 -45.0 False BASE
+2018-06-08 80.35 RICH FY18E $5.2 Q1 FY18 24.4 4.3 32.2 92.2 6.4 -45.0 False BULL
+2018-06-15 79.25 RICH FY18E $5.2 Q1 FY18 14.8 0.5 32.2 95.7 8.1 -45.0 False BASE
+2018-06-22 76.59 RICH FY18E $5.2 Q1 FY18 19.3 2.2 32.2 96.0 12.1 -45.0 False BASE
+2018-06-29 74.74 RICH FY18E $5.2 Q1 FY18 22.0 5.7 32.2 105.7 14.9 -45.0 False BASE
+2018-07-06 76.02 RICH FY18E $5.2 Q1 FY18 22.6 3.4 32.2 106.5 13.1 -45.0 False BULL
+2018-07-13 77.76 RICH FY18E $5.2 Q1 FY18 18.0 1.4 32.2 107.5 10.8 -45.0 False BASE
+2018-07-20 77.64 RICH FY18E $5.2 Q1 FY18 25.0 5.1 32.2 107.8 11.3 -45.0 False BULL
+2018-07-27 80.57 RICH FY18E $5.2 Q1 FY18 23.5 4.7 32.2 102.8 7.5 -45.0 False BULL
+2018-08-01 82.37 RICH FY18E $5.3 Q2 FY18 18.3 -1.9 32.2 100.7 5.4 -45.0 True BULL
+2018-08-10 80.55 RICH FY18E $5.3 Q2 FY18 29.2 6.7 32.2 116.8 8.3 -45.0 False BULL
+2018-08-17 81.0 RICH FY18E $5.3 Q2 FY18 30.8 8.3 32.2 116.0 8.3 -45.0 False BULL
+2018-08-24 81.68 RICH FY18E $5.3 Q2 FY18 32.1 9.0 32.2 117.2 8.0 -45.0 False BULL
+2018-08-31 83.14 RICH FY18E $5.3 Q2 FY18 30.6 5.9 32.2 114.4 6.6 -45.0 False BULL
+2018-09-07 83.81 RICH FY18E $5.3 Q2 FY18 28.4 5.4 32.2 104.9 6.2 -45.0 False BULL
+2018-09-14 87.15 RICH FY18E $5.3 Q2 FY18 24.2 4.0 32.2 88.6 2.5 -45.0 False BULL
+2018-09-21 88.5 RICH FY18E $5.3 Q2 FY18 15.7 -0.1 32.2 83.8 1.3 -45.0 True BULL
+2018-09-28 86.73 RICH FY18E $5.3 Q2 FY18 23.8 5.0 32.2 86.8 3.8 -45.0 False BULL
+2018-10-05 86.67 RICH FY18E $5.3 Q2 FY18 27.1 5.1 32.2 83.8 4.4 -45.0 False BULL
+2018-10-12 79.77 RICH FY18E $5.3 Q2 FY18 42.0 10.2 32.2 100.2 14.1 -45.0 False BULL
+2018-10-19 77.29 RICH FY18E $5.3 Q2 FY18 46.1 18.3 32.2 119.3 18.5 -45.0 False BULL
+2018-10-26 72.01 RICH FY18E $5.3 Q2 FY18 56.2 24.0 32.2 135.2 27.8 -45.0 False BULL
+2018-10-31 71.67 RICH FY18E $5.35 Q3 FY18 51.8 27.1 32.2 141.1 28.8 -45.0 False BULL
+2018-11-09 73.43 RICH FY18E $5.35 Q3 FY18 62.4 30.7 32.2 148.8 26.3 -45.0 False BULL
+2018-11-16 74.24 RICH FY18E $5.35 Q3 FY18 66.0 29.5 32.2 146.0 25.6 -45.0 False BULL
+2018-11-23 74.09 RICH FY18E $5.35 Q3 FY18 70.1 30.1 32.2 144.8 26.6 -45.0 False BULL
+2018-11-30 76.94 RICH FY18E $5.35 Q3 FY18 64.9 29.5 32.2 122.1 22.5 -45.0 False BULL
+2018-12-07 71.25 RICH FY18E $5.35 Q3 FY18 72.9 28.6 32.2 151.8 33.0 -45.0 False BULL
+2018-12-14 70.58 RICH FY18E $5.35 Q3 FY18 69.5 25.2 32.2 146.0 34.9 -45.0 False BULL
+2018-12-21 66.37 FAIR FY18E $5.35 Q3 FY18 84.9 27.4 32.2 165.2 44.1 -45.0 False BULL
+2018-12-28 68.24 FAIR FY18E $5.35 Q3 FY18 80.9 26.2 32.2 163.8 40.7 -45.0 False BULL
+2019-01-04 68.53 FAIR FY18E $5.35 Q3 FY18 81.7 31.1 32.2 163.0 40.6 -45.0 False BULL
+2019-01-11 70.22 RICH FY18E $5.35 Q3 FY18 89.0 38.4 32.2 151.4 38.1 -45.0 False BULL
+2019-01-18 71.87 RICH FY18E $5.35 Q3 FY18 79.4 34.2 32.2 144.1 35.6 -45.0 False BULL
+2019-01-25 71.07 RICH FY18E $5.35 Q3 FY18 79.5 30.6 32.2 133.9 37.9 -45.0 False BULL
+2019-02-01 76.48 CHEAP FY19E $5.85 Q4 FY18 66.4 22.9 32.2 119.9 28.8 -45.0 True BULL
+2019-02-08 75.83 CHEAP FY19E $5.85 Q4 FY18 66.1 17.6 32.2 111.4 30.4 -45.0 True BULL
+2019-02-15 78.73 CHEAP FY19E $5.85 Q4 FY18 64.8 19.2 32.2 108.7 26.0 -45.0 True BULL
+2019-02-22 80.79 CHEAP FY19E $5.85 Q4 FY18 69.1 26.4 32.2 98.7 23.3 -45.0 True BULL
+2019-03-01 80.23 CHEAP FY19E $5.85 Q4 FY18 74.5 31.5 32.2 93.5 25.1 -45.0 True BULL
+2019-03-08 79.38 CHEAP FY19E $5.85 Q4 FY18 82.0 38.8 32.2 94.4 27.4 -45.0 True BULL
+2019-03-15 80.58 CHEAP FY19E $5.85 Q4 FY18 80.4 35.9 32.2 97.5 26.9 -45.0 True BULL
+2019-03-22 79.02 CHEAP FY19E $5.85 Q4 FY18 78.0 33.4 32.2 107.7 31.0 -45.0 True BULL
+2019-03-29 80.56 CHEAP FY19E $5.85 Q4 FY18 79.2 35.1 32.2 106.6 30.1 -45.0 True BULL
+2019-04-05 83.25 CHEAP FY19E $5.85 Q4 FY18 78.0 33.2 32.2 86.8 27.3 -45.0 True BULL
+2019-04-12 83.88 CHEAP FY19E $5.85 Q4 FY18 75.4 29.6 32.2 78.5 27.7 -45.0 True BULL
+2019-04-18 85.21 CHEAP FY19E $5.85 Q4 FY18 72.5 24.7 32.2 75.5 27.0 -45.0 True BULL
+2019-04-26 83.77 CHEAP FY19E $5.85 Q4 FY18 78.1 31.9 32.2 82.3 30.8 -45.0 True BULL
+2019-05-01 81.91 CHEAP FY19E $5.84 Q1 FY19 81.6 34.7 32.2 87.9 35.1 -45.0 True BULL
+2019-05-10 81.49 CHEAP FY19E $5.84 Q1 FY19 87.2 38.2 32.2 83.1 37.6 -45.0 True BULL
+2019-05-17 78.75 CHEAP FY19E $5.84 Q1 FY19 94.7 45.3 32.2 93.5 44.1 -45.0 True BULL
+2019-05-24 77.39 CHEAP FY19E $5.84 Q1 FY19 93.2 40.9 32.2 84.6 48.4 -45.0 True BULL
+2019-05-31 74.49 CHEAP FY19E $5.84 Q1 FY19 102.9 46.1 32.2 99.8 55.4 -45.0 True BULL
+2019-06-07 79.08 CHEAP FY19E $5.84 Q1 FY19 93.1 42.4 32.2 95.3 47.8 -45.0 True BULL
+2019-06-14 78.37 CHEAP FY19E $5.84 Q1 FY19 93.8 42.8 32.2 78.0 50.6 -45.0 True BULL
+2019-06-21 83.22 CHEAP FY19E $5.84 Q1 FY19 78.9 31.9 32.2 62.4 43.1 -45.0 True BULL
+2019-06-28 83.28 CHEAP FY19E $5.84 Q1 FY19 82.9 33.2 32.2 66.1 44.4 -45.0 True BULL
+2019-07-05 81.81 CHEAP FY19E $5.84 Q1 FY19 92.2 43.1 32.2 65.8 48.2 -45.0 True BULL
+2019-07-12 81.21 CHEAP FY19E $5.84 Q1 FY19 98.2 49.0 32.2 67.3 50.9 -45.0 True BULL
+2019-07-19 79.86 CHEAP FY19E $5.84 Q1 FY19 94.2 47.3 32.2 76.9 55.0 -45.0 True BULL
+2019-07-26 81.57 CHEAP FY19E $5.84 Q1 FY19 98.5 48.7 32.2 81.6 53.2 -45.0 True BULL
+2019-07-31 82.19 CHEAP FY19E $5.81 Q2 FY19 99.4 48.2 32.2 91.5 53.3 -45.0 True BULL
+2019-08-09 79.03 CHEAP FY19E $5.81 Q2 FY19 113.1 57.6 32.2 95.7 61.4 -45.0 True BULL
+2019-08-16 77.32 CHEAP FY19E $5.81 Q2 FY19 125.6 66.9 32.2 109.8 66.7 -45.0 True BULL
+2019-08-23 76.59 CHEAP FY19E $5.81 Q2 FY19 128.2 67.2 32.2 102.9 70.0 -45.0 True BULL
+2019-08-30 80.72 CHEAP FY19E $5.81 Q2 FY19 118.2 59.7 32.2 83.8 62.9 -45.0 True BULL
+2019-09-06 83.25 CHEAP FY19E $5.81 Q2 FY19 107.0 51.1 32.2 77.2 59.3 -45.0 True BULL
+2019-09-13 87.47 CHEAP FY19E $5.81 Q2 FY19 87.7 35.6 32.2 73.3 52.9 -45.0 True BULL
+2019-09-20 83.57 CHEAP FY19E $5.81 Q2 FY19 94.3 45.0 32.2 77.4 61.3 -45.0 True BULL
+2019-09-27 83.01 CHEAP FY19E $5.81 Q2 FY19 94.0 40.3 32.2 69.1 63.7 -45.0 True BULL
+2019-10-04 79.32 CHEAP FY19E $5.81 Q2 FY19 94.5 45.0 32.2 92.4 72.6 -45.0 True BULL
+2019-10-11 81.36 CHEAP FY19E $5.81 Q2 FY19 94.8 44.2 32.2 78.9 69.4 -45.0 True BULL
+2019-10-18 82.56 CHEAP FY19E $5.81 Q2 FY19 102.5 48.6 32.2 81.4 68.1 -45.0 True BULL
+2019-10-25 85.62 CHEAP FY19E $5.81 Q2 FY19 96.7 41.9 32.2 81.2 63.3 -45.0 True BULL
+2019-10-30 88.25 FAIR FY19E $5.58 Q3 FY19 93.4 38.7 32.2 80.6 59.7 -45.0 False BULL
+2019-11-08 92.22 FAIR FY19E $5.58 Q3 FY19 94.0 38.6 32.2 80.6 54.3 -45.0 False BULL
+2019-11-15 91.79 FAIR FY19E $5.58 Q3 FY19 94.7 41.1 32.2 86.9 56.2 -45.0 False BULL
+2019-11-22 90.74 FAIR FY19E $5.58 Q3 FY19 96.5 42.5 32.2 93.6 59.3 -45.0 False BULL
+2019-11-29 92.5 FAIR FY19E $5.58 Q3 FY19 87.4 36.0 32.2 85.2 57.1 -45.0 False BULL
+2019-12-06 93.08 FAIR FY19E $5.58 Q3 FY19 88.9 39.5 32.2 79.4 57.1 -45.0 False BULL
+2019-12-13 93.6 FAIR FY19E $5.58 Q3 FY19 87.7 37.1 32.2 84.7 57.3 -45.0 False BULL
+2019-12-20 94.4 FAIR FY19E $5.58 Q3 FY19 80.1 34.7 32.2 74.9 57.1 -45.0 False BULL
+2019-12-27 94.99 FAIR FY19E $5.58 Q3 FY19 85.9 34.6 32.2 75.3 56.9 -45.0 False BULL
+2020-01-03 95.16 FAIR FY19E $5.58 Q3 FY19 83.5 31.8 32.2 75.4 57.6 -45.0 False BULL
+2020-01-10 94.98 FAIR FY19E $5.58 Q3 FY19 81.5 35.1 32.2 78.6 58.8 -45.0 False BULL
+2020-01-17 95.68 FAIR FY19E $5.58 Q3 FY19 84.9 41.4 32.2 79.4 58.5 -45.0 False BULL
+2020-01-24 96.84 RICH FY19E $5.58 Q3 FY19 72.1 34.9 32.2 76.5 57.3 -45.0 False BULL
+2020-01-31 94.47 FAIR FY19E $5.58 Q3 FY19 72.2 31.3 32.2 80.0 62.0 -45.0 False BULL
+2020-02-05 102.34 RICH FY20E $5.75 Q4 FY19 53.4 15.1 32.2 68.5 50.3 -45.0 False XBULL
+2020-02-14 103.55 RICH FY20E $5.75 Q4 FY19 52.7 19.3 32.2 75.9 49.1 -45.0 False XBULL
+2020-02-21 104.93 RICH FY20E $5.75 Q4 FY19 51.8 18.2 32.2 71.5 47.6 -44.9 False XBULL
+2020-02-28 90.72 RICH FY20E $5.75 Q4 FY19 76.6 25.4 32.2 103.0 71.1 -41.1 False XBULL
+2020-03-06 92.77 RICH FY20E $5.75 Q4 FY19 67.9 18.8 32.2 101.8 67.7 -37.7 False XBULL
+2020-03-13 85.56 RICH FY20E $5.75 Q4 FY19 78.8 18.6 32.2 108.6 82.0 -32.5 False XBULL
+2020-03-20 64.93 CHEAP FY20E $5.75 Q4 FY19 148.9 49.7 32.2 166.3 140.3 -16.5 True XBULL
+2020-03-27 74.54 CHEAP FY20E $5.75 Q4 FY19 114.9 31.8 32.2 132.4 109.8 -16.5 True XBULL
+2020-04-03 71.25 CHEAP FY20E $5.75 Q4 FY19 121.5 34.5 32.2 152.4 119.9 -16.5 True XBULL
+2020-04-09 81.44 RICH FY20E $5.75 Q4 FY19 85.7 20.7 32.2 103.3 92.5 -17.1 False XBULL
+2020-04-17 79.26 RICH FY20E $5.75 Q4 FY19 84.1 27.4 32.2 117.5 97.9 -19.9 False XBULL
+2020-04-24 78.86 RICH FY20E $5.75 Q4 FY19 92.8 38.3 32.2 119.5 99.0 -19.9 False XBULL
+2020-05-01 82.07 RICH FY20E $5.25 Q1 FY20 84.1 34.4 32.2 117.0 91.3 -19.9 False XBULL
+2020-05-08 82.25 RICH FY20E $5.25 Q1 FY20 86.4 41.9 32.2 118.9 90.9 -19.9 False XBULL
+2020-05-15 73.71 RICH FY20E $5.25 Q1 FY20 100.0 55.7 32.2 143.4 112.9 -19.9 False XBULL
+2020-05-22 78.67 RICH FY20E $5.25 Q1 FY20 78.3 42.6 32.2 133.4 99.3 -23.2 False XBULL
+2020-05-29 84.9 RICH FY20E $5.25 Q1 FY20 71.9 31.7 32.2 126.1 84.5 -23.4 False XBULL
+2020-06-05 95.43 RICH FY20E $5.25 Q1 FY20 53.5 21.4 32.2 102.3 64.0 -23.4 False XBULL
+2020-06-12 86.01 RICH FY20E $5.25 Q1 FY20 66.4 34.6 32.2 131.4 81.9 -23.4 False XBULL
+2020-06-19 89.34 RICH FY20E $5.25 Q1 FY20 47.3 25.1 32.2 124.7 74.8 -28.1 False XBULL
+2020-06-26 85.5 RICH FY20E $5.25 Q1 FY20 61.3 27.5 32.2 140.4 82.4 -28.1 False XBULL
+2020-07-02 88.24 RICH FY20E $5.25 Q1 FY20 51.3 25.5 32.2 138.6 76.3 -28.1 False XBULL
+2020-07-10 86.44 RICH FY20E $5.25 Q1 FY20 55.0 28.9 32.2 145.9 79.5 -28.1 False XBULL
+2020-07-17 94.57 RICH FY20E $5.25 Q1 FY20 42.9 19.6 32.2 127.8 63.5 -28.4 False XBULL
+2020-07-24 93.61 RICH FY20E $5.25 Q1 FY20 52.5 25.8 32.2 131.6 64.7 -28.4 False XBULL
+2020-07-30 94.46 RICH FY20E $5.25 Q2 FY20 63.6 32.8 32.2 125.2 63.0 -28.4 False XBULL
+2020-08-07 97.76 RICH FY20E $5.25 Q2 FY20 58.3 31.3 32.2 136.7 57.2 -28.4 False XBULL
+2020-08-14 100.89 RICH FY20E $5.25 Q2 FY20 57.2 27.0 32.2 126.6 52.0 -28.4 False XBULL
+2020-08-21 100.59 RICH FY20E $5.25 Q2 FY20 56.1 28.4 32.2 124.0 52.1 -28.4 False XBULL
+2020-08-28 103.51 RICH FY20E $5.25 Q2 FY20 42.3 23.4 32.2 127.8 47.4 -28.4 False XBULL
+2020-09-04 102.58 RICH FY20E $5.25 Q2 FY20 39.9 22.0 32.2 137.1 48.1 -28.4 False XBULL
+2020-09-11 102.52 RICH FY20E $5.25 Q2 FY20 48.2 23.0 32.2 141.5 47.9 -28.4 False XBULL
+2020-09-18 103.4 RICH FY20E $5.25 Q2 FY20 39.7 19.5 32.2 121.2 46.3 -28.4 False XBULL
+2020-09-25 99.96 RICH FY20E $5.25 Q2 FY20 40.4 24.9 32.2 125.6 51.0 -28.4 False XBULL
+2020-10-02 102.65 RICH FY20E $5.25 Q2 FY20 36.0 25.4 32.2 114.2 46.7 -28.4 False XBULL
+2020-10-09 107.53 RICH FY20E $5.25 Q2 FY20 33.0 25.0 32.2 107.3 39.8 -28.4 False XBULL
+2020-10-16 109.26 RICH FY20E $5.25 Q2 FY20 28.6 22.2 32.2 102.5 37.2 -28.4 False XBULL
+2020-10-23 109.81 RICH FY20E $5.25 Q2 FY20 32.5 20.9 32.2 86.7 36.1 -28.4 False XBULL
+2020-10-30 103.79 RICH FY20E $5.25 Q2 FY20 50.8 28.0 32.2 99.8 43.7 -28.4 False XBULL
+2020-11-04 105.9 RICH FY20E $5.25 Q3 FY20 55.7 42.7 32.2 112.7 40.6 -28.4 False XBULL
+2020-11-13 114.45 RICH FY20E $5.25 Q3 FY20 46.7 32.1 32.2 103.0 29.8 -28.4 False XBULL
+2020-11-20 117.4 RICH FY20E $5.25 Q3 FY20 45.9 31.1 32.2 101.6 26.4 -28.4 False XBULL
+2020-11-27 121.9 RICH FY20E $5.25 Q3 FY20 41.4 27.5 32.2 95.7 21.6 -28.4 False XBULL
+2020-12-04 118.82 RICH FY20E $5.25 Q3 FY20 42.7 29.5 32.2 100.2 24.8 -28.4 False XBULL
+2020-12-11 115.6 RICH FY20E $5.25 Q3 FY20 42.4 31.8 32.2 111.4 28.0 -28.4 False XBULL
+2020-12-18 116.08 RICH FY20E $5.25 Q3 FY20 38.5 31.4 32.2 112.7 27.4 -28.4 False XBULL
+2020-12-24 118.07 RICH FY20E $5.25 Q3 FY20 38.1 31.1 32.2 110.3 25.1 -28.4 False XBULL
+2020-12-31 120.14 RICH FY20E $5.25 Q3 FY20 35.9 30.4 32.2 108.5 22.8 -28.4 False XBULL
+2021-01-08 126.88 RICH FY20E $5.25 Q3 FY20 31.9 27.0 32.2 96.0 16.0 -28.4 False XBULL
+2021-01-15 123.17 RICH FY20E $5.25 Q3 FY20 38.6 29.3 32.2 104.5 19.3 -28.4 False XBULL
+2021-01-22 124.43 RICH FY20E $5.25 Q3 FY20 30.0 23.5 32.2 103.8 18.1 -28.4 False XBULL
+2021-01-29 117.7 RICH FY20E $5.25 Q3 FY20 43.2 30.3 32.2 119.6 24.9 -28.4 False XBULL
+2021-02-03 119.54 RICH FY21E $4.46 Q4 FY20 41.8 30.7 32.2 134.1 23.0 -28.4 False XBULL
+2021-02-12 123.98 RICH FY21E $4.46 Q4 FY20 42.9 35.9 32.2 128.9 18.8 -28.4 False XBULL
+2021-02-19 127.8 RICH FY21E $4.46 Q4 FY20 42.0 34.5 32.2 124.8 15.6 -28.4 False XBULL
+2021-02-26 130.19 RICH FY21E $4.46 Q4 FY20 37.9 30.5 32.2 125.8 13.7 -28.4 False XBULL
+2021-03-05 137.39 RICH FY21E $4.46 Q4 FY20 34.4 25.9 32.2 119.6 8.1 -28.4 False XBULL
+2021-03-12 140.77 RICH FY21E $4.46 Q4 FY20 26.0 25.1 32.2 119.1 5.9 -28.4 False XBULL
+2021-03-19 133.26 RICH FY21E $4.46 Q4 FY20 25.0 21.7 32.2 134.8 12.1 -28.4 False XBULL
+2021-03-26 138.69 RICH FY21E $4.46 Q4 FY20 22.6 19.6 32.2 132.2 7.8 -28.4 False XBULL
+2021-04-01 139.49 RICH FY21E $4.46 Q4 FY20 27.4 22.2 32.2 130.8 7.4 -28.4 False XBULL
+2021-04-09 140.45 RICH FY21E $4.46 Q4 FY20 15.8 13.4 32.2 130.5 6.9 -28.4 False XBULL
+2021-04-16 141.15 RICH FY21E $4.46 Q4 FY20 19.2 17.4 32.2 130.4 6.6 -28.4 False XBULL
+2021-04-23 142.97 RICH FY21E $4.46 Q4 FY20 18.4 16.5 32.2 125.7 5.4 -28.4 False XBULL
+2021-04-30 142.93 RICH FY21E $4.46 Q4 FY20 21.4 18.8 32.2 129.6 5.7 -28.4 False XBULL
+2021-05-05 145.48 RICH FY21E $4.76 Q1 FY21 22.6 20.4 32.2 127.8 4.2 -28.4 False XBULL
+2021-05-14 148.16 RICH FY21E $4.76 Q1 FY21 18.2 16.4 32.2 129.8 2.7 -28.4 False XBULL
+2021-05-21 143.43 RICH FY21E $4.76 Q1 FY21 25.9 22.1 32.2 141.8 6.5 -28.4 False XBULL
+2021-05-28 145.25 RICH FY21E $4.76 Q1 FY21 30.1 27.2 32.2 139.2 5.7 -28.4 False XBULL
+2021-06-04 148.51 RICH FY21E $4.76 Q1 FY21 29.9 25.8 32.2 119.7 3.9 -28.4 False XBULL
+2021-06-11 146.63 RICH FY21E $4.76 Q1 FY21 32.2 27.9 32.2 124.5 5.8 -28.4 False XBULL
+2021-06-18 139.26 RICH FY21E $4.76 Q1 FY21 42.0 33.1 32.2 142.5 12.3 -28.4 False XBULL
+2021-06-25 146.69 RICH FY21E $4.76 Q1 FY21 37.0 32.5 32.2 126.9 7.3 -28.4 False XBULL
+2021-07-02 151.4 RICH FY21E $4.76 Q1 FY21 37.1 32.0 32.2 113.6 4.9 -28.4 False XBULL
+2021-07-09 153.56 RICH FY21E $4.76 Q1 FY21 33.5 29.9 32.2 114.1 4.2 -28.4 False XBULL
+2021-07-16 152.74 RICH FY21E $4.76 Q1 FY21 37.4 30.4 32.2 124.3 5.7 -28.4 False XBULL
+2021-07-23 156.73 RICH FY21E $4.76 Q1 FY21 36.6 31.0 32.2 111.8 4.0 -28.4 False XBULL
+2021-07-30 158.05 RICH FY21E $4.76 Q1 FY21 32.7 25.7 32.2 88.1 3.9 -28.4 False XBULL
+2021-08-04 161.83 RICH FY21E $5.09 Q2 FY21 37.9 33.3 32.2 79.4 2.3 -28.4 False XBULL
+2021-08-13 167.62 RICH FY21E $5.09 Q2 FY21 34.2 31.4 32.2 82.3 -0.4 -28.4 False XBULL
+2021-08-20 167.46 RICH FY21E $5.09 Q2 FY21 32.1 30.8 32.2 83.0 0.5 -28.4 False XBULL
+2021-08-27 170.03 RICH FY21E $5.09 Q2 FY21 35.8 35.3 32.2 80.1 -0.2 -28.4 False XBULL
+2021-09-03 166.38 RICH FY21E $5.09 Q2 FY21 44.4 42.1 32.2 80.3 3.1 -28.4 False XBULL
+2021-09-10 160.39 RICH FY21E $5.09 Q2 FY21 51.3 48.5 32.2 86.1 7.9 -28.4 False XBULL
+2021-09-17 157.53 RICH FY21E $5.09 Q2 FY21 42.3 39.0 32.2 104.4 10.9 -28.4 False XBULL
+2021-09-24 156.01 RICH FY21E $5.09 Q2 FY21 40.5 40.7 32.2 116.4 13.0 -28.4 False XBULL
+2021-10-01 150.65 RICH FY21E $5.09 Q2 FY21 45.9 44.6 32.2 124.3 18.1 -28.4 False XBULL
+2021-10-08 153.56 RICH FY21E $5.09 Q2 FY21 41.2 40.2 32.2 125.2 16.7 -28.4 False XBULL
+2021-10-15 161.45 RICH FY21E $5.09 Q2 FY21 33.3 33.7 32.2 115.7 12.0 -28.4 False XBULL
+2021-10-22 162.38 RICH FY21E $5.09 Q2 FY21 23.5 27.8 32.2 117.9 12.1 -28.4 False XBULL
+2021-10-29 164.76 RICH FY21E $5.09 Q2 FY21 22.5 30.4 32.2 116.0 11.1 -28.4 False XBULL
+2021-11-03 169.49 RICH FY21E $5.09 Q3 FY21 31.1 34.9 32.2 103.7 8.6 -28.4 False XBULL
+2021-11-12 171.8 RICH FY21E $5.09 Q3 FY21 33.0 36.0 32.2 120.9 7.9 -28.1 False XBULL
+2021-11-19 172.3 RICH FY21E $5.09 Q3 FY21 36.1 37.2 32.2 117.1 8.3 -27.6 False XBULL
+2021-11-26 167.51 RICH FY21E $5.09 Q3 FY21 40.5 38.6 32.2 131.5 12.0 -27.6 False XBULL
+2021-12-03 166.44 RICH FY21E $5.09 Q3 FY21 42.5 38.4 32.2 130.8 13.5 -27.6 False XBULL
+2021-12-10 170.46 RICH FY21E $5.09 Q3 FY21 40.2 39.7 32.2 116.4 11.7 -27.6 False XBULL
+2021-12-17 165.07 RICH FY21E $5.09 Q3 FY21 47.9 43.0 32.2 116.6 16.3 -27.6 False XBULL
+2021-12-23 168.04 RICH FY21E $5.09 Q3 FY21 46.0 42.6 32.2 107.2 15.2 -27.6 False XBULL
+2021-12-31 172.82 RICH FY21E $5.09 Q3 FY21 43.2 40.4 32.2 98.4 12.8 -27.6 False XBULL
+no 2-year horizon yet: 0 [] []
+
+### What the labels suggest for 2018-2021 (hypotheses only)
+
+- **RICH held on 13 of 151 dates, all between 2018-01-12 and 2018-09-21.** From October 2018 on no RICH date missed the hurdle and lagged SPY together: every one beat SPY. On the 98 RICH dates of 2020 and 2021 the two-year return was 16% to 100%, and 78 of
+  them cleared the hurdle, at 14 to 34 times earnings against a median of 15 to 16.
+- **CHEAP held on all 42.** The 39 of 2019 returned 65% to 128% over two years and the three around the March 2020 low 115% to 149%. But everything bought in 2019 did well: the FAIR and RICH dates of that year returned 79% to 97%.
+- **FAIR held on none of 16:** the shares beat SPY by more than 15 points each time.
+- **The share's own past range stopped being a guide.** The multiple left it and stayed out: from the 90th percentile up, 55 of 75 dates cleared the hurdle and all 75 beat SPY. The percentile's rank correlation is -0.49 with the two-year return and -0.09 with the
+  return over SPY; in 2014-2017 it was -0.87 and -0.88. The distance to the panic floor behaves the same way (-0.53, -0.07).
+- **The bottom of the range still worked:** below the 40th percentile 56 of 59 dates cleared the hurdle and all 59 beat SPY, as 24 and 25 of 25 did in 2014-2017.
+- **The signals did not help:** the proxy composite has -0.29 with the return and organic growth -0.14. The weakest quarter (Q2 2020, organic sales -22%) was followed by 29% to 64%.
+- **Reported or adjusted EPS made no difference to 2021:** on either basis the class is RICH on all 52 dates. On reported figures the P/E looks higher (29 to 34 times in the autumn) than on the company's own (about 25).
+- **The scenarios were too low this time:** two years later 100 of 209 prices lay nearest XBULL, 92 BULL, 17 BASE and none BEAR.
+
+**What could be used from this, once tested elsewhere:** a low place in the stock's own ten-year range was a good sign in both ranges, while a high one was a warning only as long as the business stayed the same. Eaton sold lighting and hydraulics and bought electrical
+and aerospace businesses in these years, and the model, which measures the price against the old company's multiples, had no way to see it. A reader could treat RICH as weaker evidence when a company is replacing a large part of its business. These are
+overlapping two-year windows on one stock in a rising market, effectively two or three independent observations, and they are not evidence for a rule.
