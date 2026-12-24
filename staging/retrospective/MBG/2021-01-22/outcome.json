@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "MBG",
+ "as_of": "2021-01-22",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (MBG, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2021-07-22",
+   "price": 71.38,
+   "dividends": 1.35,
+   "total_return_pct": 23.1,
+   "benchmark_total_return_pct": 14.4,
+   "excess_pct": 8.7,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2022-01-21",
+   "price": 86.48,
+   "dividends": 1.35,
+   "total_return_pct": 48.7,
+   "benchmark_total_return_pct": 15.9,
+   "excess_pct": 32.8,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2023-01-20",
+   "price": 79.1,
+   "dividends": 7.36,
+   "total_return_pct": 46.4,
+   "benchmark_total_return_pct": 6.5,
+   "excess_pct": 39.8,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2024-01-22",
+   "price": 71.28,
+   "dividends": 13.61,
+   "total_return_pct": 43.7,
+   "benchmark_total_return_pct": 31.1,
+   "excess_pct": 12.6,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2022-02-17",
+   "price": 91.45
+  },
+  "low": {
+   "date": "2021-01-27",
+   "price": 57.25
+  },
+  "max_drawdown_pct": -33.4,
+  "return_to_avg_price_m12_m24_pct": 25.5
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 3,
+   "why": "Mercedes: premium autos; China share loss, tariffs",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
