@@ -142,6 +142,167 @@
    "title": "Siemens release on its project reviews",
    "url": "https://www.sec.gov/Archives/edgar/data/1135644/000132693208000119/f01935e6vk.htm",
    "supports": "the outlook for fiscal 2008"
+  },
+  "SI21": {
+   "published": "2010-01-26",
+   "filed": "released 2010-01-26; 6-K accepted 2010-01-26 22:28 German time",
+   "title": "Siemens Q1 FY2010 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000095012310005301/f03232e6vk.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
+  },
+  "SI22": {
+   "published": "2010-04-29",
+   "filed": "released 2010-04-29; 6-K accepted 2010-04-29 14:53 German time",
+   "title": "Siemens Q2 FY2010 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000095012310040114/f03319e6vk.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
+  },
+  "SI23": {
+   "published": "2010-07-29",
+   "filed": "released 2010-07-29; 6-K accepted 2010-07-29 14:26 German time",
+   "title": "Siemens Q3 FY2010 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000095012310069445/f03395e6vk.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
+  },
+  "SI24": {
+   "published": "2010-11-11",
+   "filed": "released 2010-11-11; 6-K accepted 2010-11-12 12:04 German time",
+   "title": "Siemens Q4 FY2010 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000095012310104215/f03501e6vk.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
+  },
+  "SI25": {
+   "published": "2010-12-02",
+   "filed": "accepted 2010-12-02 14:47 German time, during the session",
+   "title": "Siemens FY2010 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000095012310110234/f03502e20vf.htm",
+   "supports": "selected financial data, income statement, segment totals, shares outstanding, share prices"
+  },
+  "SI26": {
+   "published": "2011-01-25",
+   "filed": "released 2011-01-25; 6-K accepted 2011-01-25 19:53 German time",
+   "title": "Siemens Q1 FY2011 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000095012311005098/f03542e6vk.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
+  },
+  "SI27": {
+   "published": "2011-05-04",
+   "filed": "released 2011-05-04; 6-K accepted 2011-05-04 12:02 German time",
+   "title": "Siemens Q2 FY2011 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000095012311044151/f03707e6vk.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
+  },
+  "SI28": {
+   "published": "2011-07-28",
+   "filed": "released 2011-07-28; 6-K accepted 2011-07-28 12:02 German time",
+   "title": "Siemens Q3 FY2011 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000095012311069111/f03786e6vk.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
+  },
+  "SI29": {
+   "published": "2011-11-10",
+   "filed": "released 2011-11-10; 6-K accepted 2011-11-10 14:32 German time",
+   "title": "Siemens Q4 FY2011 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312511305744/d253513d6k.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
+  },
+  "SI30": {
+   "published": "2011-12-01",
+   "filed": "accepted 2011-11-30 20:20 German time, after the close",
+   "title": "Siemens FY2011 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312511325840/d259938d20f.htm",
+   "supports": "selected financial data, income statement, segment totals, shares outstanding, share prices"
+  },
+  "SI31": {
+   "published": "2011-12-02",
+   "filed": "accepted 2011-12-02 13:01 German time, during the session",
+   "title": "Siemens key figures for the new structure with four Sectors",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312511328088/d264423d6k.htm",
+   "supports": "orders, revenue and profit of FY2011 and FY2010 by the four new Sectors"
+  },
+  "SI32": {
+   "published": "2012-01-24",
+   "filed": "released 2012-01-24; 6-K accepted 2012-01-24 13:23 German time",
+   "title": "Siemens Q1 FY2012 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312512021044/d282871d6k.htm",
+   "supports": "key figures, segment information, income statement of the quarter"
+  },
+  "SI33": {
+   "published": "2012-04-25",
+   "filed": "released 2012-04-25; 6-K accepted 2012-04-25 17:13 German time",
+   "title": "Siemens Q2 FY2012 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312512180971/d338519d6k.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
+  },
+  "SI34": {
+   "published": "2012-07-26",
+   "filed": "released 2012-07-26; 6-K accepted 2012-07-26 12:40 German time",
+   "title": "Siemens Q3 FY2012 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312512315523/d382151d6k.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
+  },
+  "SI35": {
+   "published": "2012-08-02",
+   "filed": "released 2012-08-02; 6-K accepted 2012-08-03 12:02 German time",
+   "title": "Siemens ad-hoc announcement on its share buyback",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312512332935/d391522d6k.htm",
+   "supports": "the share buyback of up to €3 billion"
+  },
+  "SI36": {
+   "published": "2012-11-08",
+   "filed": "released 2012-11-08; 6-K accepted 2012-11-08 15:25 German time",
+   "title": "Siemens Q4 FY2012 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312512459214/d426413d6k.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
+  },
+  "SI37": {
+   "published": "2012-11-29",
+   "filed": "accepted 2012-11-28 20:33 German time, after the close",
+   "title": "Siemens FY2012 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312512483549/d426430d20f.htm",
+   "supports": "selected financial data, income statement, segment totals, shares outstanding, share prices"
+  },
+  "SI38": {
+   "published": "2013-01-23",
+   "filed": "released 2013-01-23; 6-K accepted 2013-01-23 12:20 German time",
+   "title": "Siemens Q1 FY2013 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312513019931/d465772d6k.htm",
+   "supports": "key figures, segment information, income statement of the quarter"
+  },
+  "SI39": {
+   "published": "2013-05-02",
+   "filed": "released 2013-05-02; 6-K accepted 2013-05-02 13:09 German time",
+   "title": "Siemens Q2 FY2013 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312513194040/d522322d6k.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
+  },
+  "SI40": {
+   "published": "2013-07-31",
+   "filed": "released 2013-07-31; 6-K accepted 2013-07-31 16:00 German time",
+   "title": "Siemens Q3 FY2013 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312513311730/d565378d6k.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
+  },
+  "SI41": {
+   "published": "2013-07-09",
+   "filed": "accepted 2013-07-08 17:56 German time, after the close",
+   "title": "Siemens notice on the allotment of OSRAM Licht shares",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312513284400/d557221d6k.htm",
+   "supports": "the allotment ratio of the OSRAM Licht shares and its record date"
+  },
+  "SI42": {
+   "published": "2013-11-07",
+   "filed": "released 2013-11-07; 6-K accepted 2013-11-07 14:26 German time",
+   "title": "Siemens Q4 FY2013 results release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312513431627/d614467d6k.htm",
+   "supports": "key figures, segment information, income statement of the quarter, outlook"
+  },
+  "SI43": {
+   "published": "2013-11-27",
+   "filed": "accepted 2013-11-27 17:14 German time, during the session",
+   "title": "Siemens FY2013 20-F",
+   "url": "https://www.sec.gov/Archives/edgar/data/1135644/000119312513456190/d614475d20f.htm",
+   "supports": "selected financial data, income statement, segment totals, shares outstanding, share prices"
   }
  },
  "history_vintages": [
@@ -640,6 +801,802 @@
    "theme_reads": {},
    "pe_window_start": null,
    "normalization": "diluted earnings per share from continuing operations, each year from the latest 20-F that prints it: IFRS from FY05; U.S. GAAP for FY00-FY04, continuing operations from FY03 and net income before that year, for which no 20-F prints a separate figure; FY08 is left out (one-off charges); FY00 and FY01 are Siemens' own figures excluding special items (€9.96 and €2.36 as reported)"
+  },
+  {
+   "published": "2010-12-02",
+   "sources": [
+    "SI1",
+    "SI5",
+    "SI6",
+    "SI7",
+    "SI8",
+    "SI9",
+    "SI25"
+   ],
+   "company": "Siemens Aktiengesellschaft",
+   "exchange": "Xetra",
+   "listed_symbol": "SIE",
+   "fy_label": "FY10",
+   "business_line": "electronics and electrical engineering: industry, energy and healthcare",
+   "eps_normalized": {
+    "2001": 0.1,
+    "2002": 2.92,
+    "2003": 2.28,
+    "2004": 3.23,
+    "2005": 2.85,
+    "2006": 2.77,
+    "2007": 3.99,
+    "2009": 2.58,
+    "2010": 4.49
+   },
+   "eps_sources": {
+    "2001": "SI1",
+    "2002": "SI6",
+    "2003": "SI7",
+    "2004": "SI8",
+    "2005": "SI9",
+    "2006": "SI25",
+    "2007": "SI25",
+    "2008": "SI25",
+    "2009": "SI25",
+    "2010": "SI25"
+   },
+   "eps_basis": {
+    "2001": "U.S. GAAP",
+    "2002": "U.S. GAAP",
+    "2003": "U.S. GAAP",
+    "2004": "U.S. GAAP",
+    "2005": "IFRS",
+    "2006": "IFRS",
+    "2007": "IFRS",
+    "2008": "IFRS",
+    "2009": "IFRS",
+    "2010": "IFRS"
+   },
+   "eps_as_published": {
+    "2001": 0.1,
+    "2002": 2.92,
+    "2003": 2.28,
+    "2004": 3.23,
+    "2005": 2.85,
+    "2006": 2.77,
+    "2007": 3.99,
+    "2008": 1.9,
+    "2009": 2.58,
+    "2010": 4.49
+   },
+   "excluded_years": {
+    "2008": {
+     "source": "SI15",
+     "note": "FY08 leaves the EPS history: transformation costs of €1,539M in the fourth quarter alone, a legal provision of approximately €1,000M and an endowment of €390M, €2,929M before tax, exceed the year's €1,859M of income from continuing operations even after tax relief at the year's own 35% rate on all of it, and Siemens has published no EPS without them"
+    }
+   },
+   "revenue_eur_b": {
+    "2001": 87.0,
+    "2002": 84.016,
+    "2003": 61.624,
+    "2004": 61.48,
+    "2005": 55.781,
+    "2006": 66.487,
+    "2007": 72.448,
+    "2008": 77.327,
+    "2009": 76.651,
+    "2010": 75.978
+   },
+   "revenue_sources": {
+    "2001": "SI5",
+    "2002": "SI6",
+    "2003": "SI7",
+    "2004": "SI8",
+    "2005": "SI9",
+    "2006": "SI25",
+    "2007": "SI25",
+    "2008": "SI25",
+    "2009": "SI25",
+    "2010": "SI25"
+   },
+   "revenue_label": "net sales (U.S. GAAP) to FY04, revenue (IFRS) from FY05, continuing operations as the latest 20-F prints them",
+   "shares_m": {
+    "2001": 888.229,
+    "2002": 890.324,
+    "2003": 890.865,
+    "2004": 891.075,
+    "2005": 891.076,
+    "2006": 891.087,
+    "2007": 914.203,
+    "2008": 861.558,
+    "2009": 866.426,
+    "2010": 869.837
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 7.65,
+   "prev_fy_pretax_margin_note": "FY10 income from continuing operations before income taxes €5,811M / revenue €75,978M (Siemens FY2010 20-F)",
+   "prev_fy_op_margin": 10.71,
+   "prev_fy_sales_growth": -0.9,
+   "prev_fy_orders_pct": 2.7,
+   "tax_rate": 0.2924,
+   "tax_note": "FY10 income taxes €1,699M / €5,811M (Siemens FY2010 20-F)",
+   "fcf_label": "FY10",
+   "fcf_b": 7.11,
+   "fcf_note": "net cash from operating activities, continuing operations, €9,447M less additions to intangible assets and property, plant and equipment €2,336M",
+   "cash_b": 14.23,
+   "dividend_annual": 2.7,
+   "dividend_note": "the FY10 dividend proposed to the annual meeting (Siemens FY2010 20-F)",
+   "cash_return_text": "no share buyback in fiscal 2010",
+   "groups": [
+    [
+     "Industry",
+     33.728,
+     -0.6
+    ],
+    [
+     "Energy",
+     25.204,
+     -0.8
+    ],
+    [
+     "Healthcare",
+     12.28,
+     3.5
+    ],
+    [
+     "IT Solutions and Services",
+     3.15,
+     -12.0
+    ],
+    [
+     "Financial Services",
+     0.661,
+     -0.3
+    ],
+    [
+     "Other",
+     0.955,
+     -20.7
+    ]
+   ],
+   "groups_basis": "FY10 external revenue by Sector and business (Siemens FY2010 20-F)",
+   "kind": "CYCLICAL",
+   "why": "the FY2010 20-F says that 'A key factor for Siemens, as a plant and infrastructure provider, is the trend in gross fixed investments, one of the ways in which gross domestic product is used', and that 'This trend is heavily influenced by fluctuations in the economic cycle.'",
+   "theme_reads": {},
+   "pe_window_start": null,
+   "normalization": "diluted earnings per share from continuing operations, each year from the latest 20-F that prints it: IFRS from FY05; U.S. GAAP for FY01-FY04, continuing operations from FY03 and net income before that year, for which no 20-F prints a separate figure; FY08 is left out (one-off charges); FY01 is Siemens' own figure excluding special items (€2.36 as reported)"
+  },
+  {
+   "published": "2011-12-01",
+   "sources": [
+    "SI6",
+    "SI7",
+    "SI8",
+    "SI9",
+    "SI25",
+    "SI30"
+   ],
+   "company": "Siemens Aktiengesellschaft",
+   "exchange": "Xetra",
+   "listed_symbol": "SIE",
+   "fy_label": "FY11",
+   "business_line": "electronics and electrical engineering: industry, energy and healthcare",
+   "eps_normalized": {
+    "2002": 2.92,
+    "2003": 2.28,
+    "2004": 3.23,
+    "2005": 2.85,
+    "2006": 2.77,
+    "2007": 3.49,
+    "2009": 2.67,
+    "2010": 4.67,
+    "2011": 7.73
+   },
+   "eps_sources": {
+    "2002": "SI6",
+    "2003": "SI7",
+    "2004": "SI8",
+    "2005": "SI9",
+    "2006": "SI25",
+    "2007": "SI30",
+    "2008": "SI30",
+    "2009": "SI30",
+    "2010": "SI30",
+    "2011": "SI30"
+   },
+   "eps_basis": {
+    "2002": "U.S. GAAP",
+    "2003": "U.S. GAAP",
+    "2004": "U.S. GAAP",
+    "2005": "IFRS",
+    "2006": "IFRS",
+    "2007": "IFRS",
+    "2008": "IFRS",
+    "2009": "IFRS",
+    "2010": "IFRS",
+    "2011": "IFRS"
+   },
+   "eps_as_published": {
+    "2002": 2.92,
+    "2003": 2.28,
+    "2004": 3.23,
+    "2005": 2.85,
+    "2006": 2.77,
+    "2007": 3.49,
+    "2008": 1.6,
+    "2009": 2.67,
+    "2010": 4.67,
+    "2011": 7.73
+   },
+   "excluded_years": {
+    "2008": {
+     "source": "SI15",
+     "note": "FY08 leaves the EPS history: transformation costs of €1,539M in the fourth quarter alone, a legal provision of approximately €1,000M and an endowment of €390M, €2,929M before tax, exceed the year's €1,859M of income from continuing operations even after tax relief at the year's own 35% rate on all of it, and Siemens has published no EPS without them"
+    }
+   },
+   "revenue_eur_b": {
+    "2002": 84.016,
+    "2003": 61.624,
+    "2004": 61.48,
+    "2005": 55.781,
+    "2006": 66.487,
+    "2007": 64.238,
+    "2008": 69.577,
+    "2009": 70.053,
+    "2010": 68.978,
+    "2011": 73.515
+   },
+   "revenue_sources": {
+    "2002": "SI6",
+    "2003": "SI7",
+    "2004": "SI8",
+    "2005": "SI9",
+    "2006": "SI25",
+    "2007": "SI30",
+    "2008": "SI30",
+    "2009": "SI30",
+    "2010": "SI30",
+    "2011": "SI30"
+   },
+   "revenue_label": "net sales (U.S. GAAP) to FY04, revenue (IFRS) from FY05, continuing operations as the latest 20-F prints them",
+   "shares_m": {
+    "2002": 890.324,
+    "2003": 890.865,
+    "2004": 891.075,
+    "2005": 891.076,
+    "2006": 891.087,
+    "2007": 914.203,
+    "2008": 861.558,
+    "2009": 866.426,
+    "2010": 869.837,
+    "2011": 874.251
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 12.57,
+   "prev_fy_pretax_margin_note": "FY11 income from continuing operations before income taxes €9,242M / revenue €73,515M (Siemens FY2011 20-F)",
+   "prev_fy_op_margin": 12.45,
+   "prev_fy_sales_growth": 6.6,
+   "prev_fy_orders_pct": 15.6,
+   "tax_rate": 0.2414,
+   "tax_note": "FY11 income taxes €2,231M / €9,242M (Siemens FY2011 20-F)",
+   "fcf_label": "FY11",
+   "fcf_b": 5.88,
+   "fcf_note": "net cash from operating activities, continuing operations, €8,056M less additions to intangible assets and property, plant and equipment €2,171M",
+   "cash_b": 12.51,
+   "dividend_annual": 3.0,
+   "dividend_note": "the FY11 dividend proposed to the annual meeting (Siemens FY2011 20-F)",
+   "cash_return_text": "no share buyback in fiscal 2011",
+   "groups": [
+    [
+     "Industry",
+     31.635,
+     8.7
+    ],
+    [
+     "Energy",
+     27.285,
+     8.3
+    ],
+    [
+     "Healthcare",
+     12.463,
+     1.5
+    ],
+    [
+     "Financial Services",
+     0.908,
+     25.4
+    ],
+    [
+     "Other",
+     1.224,
+     -27.1
+    ]
+   ],
+   "groups_basis": "FY11 external revenue by Sector and business (Siemens FY2011 20-F)",
+   "kind": "CYCLICAL",
+   "why": "the FY2011 20-F says that 'A key factor for Siemens, as a plant and infrastructure provider, is the trend in gross fixed investments, one of the ways in which gross domestic product is used', and that 'This trend is heavily influenced by fluctuations in the economic cycle.'",
+   "theme_reads": {
+    "CLOUD": "is read as out of scope: the FY2011 20-F nowhere contains the word cloud"
+   },
+   "pe_window_start": null,
+   "normalization": "diluted earnings per share from continuing operations, each year from the latest 20-F that prints it: IFRS from FY05; U.S. GAAP for FY02-FY04, continuing operations from FY03 and net income before that year, for which no 20-F prints a separate figure; FY08 is left out (one-off charges)",
+   "it_services": "the FY2011 20-F reports Siemens' former IT services business as a discontinued operation, sold in July 2011, so its continuing operations hold none"
+  },
+  {
+   "published": "2011-12-02",
+   "sources": [
+    "SI6",
+    "SI7",
+    "SI8",
+    "SI9",
+    "SI25",
+    "SI30",
+    "SI31"
+   ],
+   "company": "Siemens Aktiengesellschaft",
+   "exchange": "Xetra",
+   "listed_symbol": "SIE",
+   "fy_label": "FY11",
+   "business_line": "electronics and electrical engineering: industry, energy, healthcare and infrastructure",
+   "eps_normalized": {
+    "2002": 2.92,
+    "2003": 2.28,
+    "2004": 3.23,
+    "2005": 2.85,
+    "2006": 2.77,
+    "2007": 3.49,
+    "2009": 2.67,
+    "2010": 4.67,
+    "2011": 7.73
+   },
+   "eps_sources": {
+    "2002": "SI6",
+    "2003": "SI7",
+    "2004": "SI8",
+    "2005": "SI9",
+    "2006": "SI25",
+    "2007": "SI30",
+    "2008": "SI30",
+    "2009": "SI30",
+    "2010": "SI30",
+    "2011": "SI30"
+   },
+   "eps_basis": {
+    "2002": "U.S. GAAP",
+    "2003": "U.S. GAAP",
+    "2004": "U.S. GAAP",
+    "2005": "IFRS",
+    "2006": "IFRS",
+    "2007": "IFRS",
+    "2008": "IFRS",
+    "2009": "IFRS",
+    "2010": "IFRS",
+    "2011": "IFRS"
+   },
+   "eps_as_published": {
+    "2002": 2.92,
+    "2003": 2.28,
+    "2004": 3.23,
+    "2005": 2.85,
+    "2006": 2.77,
+    "2007": 3.49,
+    "2008": 1.6,
+    "2009": 2.67,
+    "2010": 4.67,
+    "2011": 7.73
+   },
+   "excluded_years": {
+    "2008": {
+     "source": "SI15",
+     "note": "FY08 leaves the EPS history: transformation costs of €1,539M in the fourth quarter alone, a legal provision of approximately €1,000M and an endowment of €390M, €2,929M before tax, exceed the year's €1,859M of income from continuing operations even after tax relief at the year's own 35% rate on all of it, and Siemens has published no EPS without them"
+    }
+   },
+   "revenue_eur_b": {
+    "2002": 84.016,
+    "2003": 61.624,
+    "2004": 61.48,
+    "2005": 55.781,
+    "2006": 66.487,
+    "2007": 64.238,
+    "2008": 69.577,
+    "2009": 70.053,
+    "2010": 68.978,
+    "2011": 73.515
+   },
+   "revenue_sources": {
+    "2002": "SI6",
+    "2003": "SI7",
+    "2004": "SI8",
+    "2005": "SI9",
+    "2006": "SI25",
+    "2007": "SI30",
+    "2008": "SI30",
+    "2009": "SI30",
+    "2010": "SI30",
+    "2011": "SI30"
+   },
+   "revenue_label": "net sales (U.S. GAAP) to FY04, revenue (IFRS) from FY05, continuing operations as the latest 20-F prints them",
+   "shares_m": {
+    "2002": 890.324,
+    "2003": 890.865,
+    "2004": 891.075,
+    "2005": 891.076,
+    "2006": 891.087,
+    "2007": 914.203,
+    "2008": 861.558,
+    "2009": 866.426,
+    "2010": 869.837,
+    "2011": 874.251
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 12.57,
+   "prev_fy_pretax_margin_note": "FY11 income from continuing operations before income taxes €9,242M / revenue €73,515M (Siemens FY2011 20-F)",
+   "prev_fy_op_margin": 12.27,
+   "prev_fy_sales_growth": 6.6,
+   "prev_fy_orders_pct": 15.6,
+   "tax_rate": 0.2414,
+   "tax_note": "FY11 income taxes €2,231M / €9,242M (Siemens FY2011 20-F)",
+   "fcf_label": "FY11",
+   "fcf_b": 5.88,
+   "fcf_note": "net cash from operating activities, continuing operations, €8,056M less additions to intangible assets and property, plant and equipment €2,171M",
+   "cash_b": 12.51,
+   "dividend_annual": 3.0,
+   "dividend_note": "the FY11 dividend proposed to the annual meeting (Siemens FY2011 20-F)",
+   "cash_return_text": "no share buyback in fiscal 2011",
+   "groups": [
+    [
+     "Energy",
+     24.884,
+     8.8
+    ],
+    [
+     "Industry",
+     19.59,
+     12.3
+    ],
+    [
+     "Infrastructure & Cities",
+     16.976,
+     2.2
+    ],
+    [
+     "Healthcare",
+     12.517,
+     1.2
+    ]
+   ],
+   "groups_basis": "FY11 total revenue of the four new Sectors, intersegment revenue included (6-K of 2011-12-02)",
+   "kind": "CYCLICAL",
+   "why": "the FY2011 20-F says that 'A key factor for Siemens, as a plant and infrastructure provider, is the trend in gross fixed investments, one of the ways in which gross domestic product is used', and that 'This trend is heavily influenced by fluctuations in the economic cycle.'",
+   "theme_reads": {
+    "CLOUD": "is read as out of scope: the FY2011 20-F nowhere contains the word cloud"
+   },
+   "pe_window_start": null,
+   "normalization": "diluted earnings per share from continuing operations, each year from the latest 20-F that prints it: IFRS from FY05; U.S. GAAP for FY02-FY04, continuing operations from FY03 and net income before that year, for which no 20-F prints a separate figure; FY08 is left out (one-off charges)",
+   "it_services": "the FY2011 20-F reports Siemens' former IT services business as a discontinued operation, sold in July 2011, so its continuing operations hold none"
+  },
+  {
+   "published": "2012-11-29",
+   "sources": [
+    "SI7",
+    "SI8",
+    "SI9",
+    "SI25",
+    "SI30",
+    "SI37"
+   ],
+   "company": "Siemens Aktiengesellschaft",
+   "exchange": "Xetra",
+   "listed_symbol": "SIE",
+   "fy_label": "FY12",
+   "business_line": "electronics and electrical engineering: industry, energy, healthcare and infrastructure",
+   "eps_normalized": {
+    "2003": 2.28,
+    "2004": 3.23,
+    "2005": 2.85,
+    "2006": 2.77,
+    "2007": 3.49,
+    "2009": 2.67,
+    "2010": 4.75,
+    "2011": 8.14,
+    "2012": 5.71
+   },
+   "eps_sources": {
+    "2003": "SI7",
+    "2004": "SI8",
+    "2005": "SI9",
+    "2006": "SI25",
+    "2007": "SI30",
+    "2008": "SI37",
+    "2009": "SI37",
+    "2010": "SI37",
+    "2011": "SI37",
+    "2012": "SI37"
+   },
+   "eps_basis": {
+    "2003": "U.S. GAAP",
+    "2004": "U.S. GAAP",
+    "2005": "IFRS",
+    "2006": "IFRS",
+    "2007": "IFRS",
+    "2008": "IFRS",
+    "2009": "IFRS",
+    "2010": "IFRS",
+    "2011": "IFRS",
+    "2012": "IFRS"
+   },
+   "eps_as_published": {
+    "2003": 2.28,
+    "2004": 3.23,
+    "2005": 2.85,
+    "2006": 2.77,
+    "2007": 3.49,
+    "2008": 1.6,
+    "2009": 2.67,
+    "2010": 4.75,
+    "2011": 8.14,
+    "2012": 5.71
+   },
+   "excluded_years": {
+    "2008": {
+     "source": "SI15",
+     "note": "FY08 leaves the EPS history: transformation costs of €1,539M in the fourth quarter alone, a legal provision of approximately €1,000M and an endowment of €390M, €2,929M before tax, exceed the year's €1,859M of income from continuing operations even after tax relief at the year's own 35% rate on all of it, and Siemens has published no EPS without them"
+    }
+   },
+   "revenue_eur_b": {
+    "2003": 61.624,
+    "2004": 61.48,
+    "2005": 55.781,
+    "2006": 66.487,
+    "2007": 64.238,
+    "2008": 69.577,
+    "2009": 70.053,
+    "2010": 68.828,
+    "2011": 73.275,
+    "2012": 78.296
+   },
+   "revenue_sources": {
+    "2003": "SI7",
+    "2004": "SI8",
+    "2005": "SI9",
+    "2006": "SI25",
+    "2007": "SI30",
+    "2008": "SI37",
+    "2009": "SI37",
+    "2010": "SI37",
+    "2011": "SI37",
+    "2012": "SI37"
+   },
+   "revenue_label": "net sales (U.S. GAAP) to FY04, revenue (IFRS) from FY05, continuing operations as the latest 20-F prints them",
+   "shares_m": {
+    "2003": 890.865,
+    "2004": 891.075,
+    "2005": 891.076,
+    "2006": 891.087,
+    "2007": 914.203,
+    "2008": 861.558,
+    "2009": 866.426,
+    "2010": 869.837,
+    "2011": 874.251,
+    "2012": 856.274
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 9.3,
+   "prev_fy_pretax_margin_note": "FY12 income from continuing operations before income taxes €7,279M / revenue €78,296M (Siemens FY2012 20-F)",
+   "prev_fy_op_margin": 9.52,
+   "prev_fy_sales_growth": 6.9,
+   "prev_fy_orders_pct": -9.7,
+   "tax_rate": 0.2877,
+   "tax_note": "FY12 income taxes €2,094M / €7,279M (Siemens FY2012 20-F)",
+   "fcf_label": "FY12",
+   "fcf_b": 4.79,
+   "fcf_note": "net cash from operating activities, continuing operations, €6,996M less additions to intangible assets and property, plant and equipment €2,206M",
+   "cash_b": 10.95,
+   "dividend_annual": 3.0,
+   "dividend_note": "the FY12 dividend proposed to the annual meeting (Siemens FY2012 20-F)",
+   "cash_return_text": "€1.72 billion of shares bought back in fiscal 2012, under a programme of up to €3 billion completed in November 2012",
+   "groups": [
+    [
+     "Energy",
+     27.302,
+     11.9
+    ],
+    [
+     "Industry",
+     18.872,
+     4.1
+    ],
+    [
+     "Infrastructure & Cities",
+     16.731,
+     3.5
+    ],
+    [
+     "Healthcare",
+     13.6,
+     9.1
+    ],
+    [
+     "Financial Services",
+     0.859,
+     -5.4
+    ],
+    [
+     "Other",
+     0.932,
+     -22.9
+    ]
+   ],
+   "groups_basis": "FY12 external revenue by Sector and business (Siemens FY2012 20-F)",
+   "kind": "CYCLICAL",
+   "why": "the FY2012 20-F says that 'The timing and extent to which a Division of the Industry Sector is affected by economic cycles depends largely on the kind of business activities it conducts.'",
+   "theme_reads": {
+    "CLOUD": "is read as out of scope: Siemens sells none of the businesses it names, and the FY2012 20-F only watches the trend ('As one of the latest technology trends we carefully estimate the potential and relevance of cloud computing. ... However, we also believe that this trend needs to be monitored closely, because it might bear the potential to change the competitive landscape.')"
+   },
+   "pe_window_start": null,
+   "normalization": "diluted earnings per share from continuing operations, each year from the latest 20-F that prints it: IFRS from FY05; U.S. GAAP for FY03-FY04; FY08 is left out (one-off charges)",
+   "it_services": "the FY2012 20-F reports Siemens' former IT services business as a discontinued operation, sold in July 2011, so its continuing operations hold none",
+   "cycle_words": "ties its business to economic cycles"
+  },
+  {
+   "published": "2013-11-27",
+   "sources": [
+    "SI8",
+    "SI9",
+    "SI25",
+    "SI30",
+    "SI37",
+    "SI43"
+   ],
+   "company": "Siemens Aktiengesellschaft",
+   "exchange": "Xetra",
+   "listed_symbol": "SIE",
+   "fy_label": "FY13",
+   "business_line": "electronics and electrical engineering: industry, energy, healthcare and infrastructure",
+   "eps_normalized": {
+    "2004": 3.23,
+    "2005": 2.85,
+    "2006": 2.77,
+    "2007": 3.49,
+    "2009": 2.57,
+    "2010": 4.45,
+    "2011": 7.29,
+    "2012": 5.1,
+    "2013": 4.8
+   },
+   "eps_sources": {
+    "2004": "SI8",
+    "2005": "SI9",
+    "2006": "SI25",
+    "2007": "SI30",
+    "2008": "SI37",
+    "2009": "SI43",
+    "2010": "SI43",
+    "2011": "SI43",
+    "2012": "SI43",
+    "2013": "SI43"
+   },
+   "eps_basis": {
+    "2004": "U.S. GAAP",
+    "2005": "IFRS",
+    "2006": "IFRS",
+    "2007": "IFRS",
+    "2008": "IFRS",
+    "2009": "IFRS",
+    "2010": "IFRS",
+    "2011": "IFRS",
+    "2012": "IFRS",
+    "2013": "IFRS"
+   },
+   "eps_as_published": {
+    "2004": 3.23,
+    "2005": 2.85,
+    "2006": 2.77,
+    "2007": 3.49,
+    "2008": 1.6,
+    "2009": 2.57,
+    "2010": 4.45,
+    "2011": 7.29,
+    "2012": 5.1,
+    "2013": 4.8
+   },
+   "excluded_years": {
+    "2008": {
+     "source": "SI15",
+     "note": "FY08 leaves the EPS history: transformation costs of €1,539M in the fourth quarter alone, a legal provision of approximately €1,000M and an endowment of €390M, €2,929M before tax, exceed the year's €1,859M of income from continuing operations even after tax relief at the year's own 35% rate on all of it, and Siemens has published no EPS without them"
+    }
+   },
+   "revenue_eur_b": {
+    "2004": 61.48,
+    "2005": 55.781,
+    "2006": 66.487,
+    "2007": 64.238,
+    "2008": 69.577,
+    "2009": 68.726,
+    "2010": 67.862,
+    "2011": 72.526,
+    "2012": 77.395,
+    "2013": 75.882
+   },
+   "revenue_sources": {
+    "2004": "SI8",
+    "2005": "SI9",
+    "2006": "SI25",
+    "2007": "SI30",
+    "2008": "SI37",
+    "2009": "SI43",
+    "2010": "SI43",
+    "2011": "SI43",
+    "2012": "SI43",
+    "2013": "SI43"
+   },
+   "revenue_label": "net sales (U.S. GAAP) to FY04, revenue (IFRS) from FY05, continuing operations as the latest 20-F prints them",
+   "shares_m": {
+    "2004": 891.075,
+    "2005": 891.076,
+    "2006": 891.087,
+    "2007": 914.203,
+    "2008": 861.558,
+    "2009": 866.426,
+    "2010": 869.837,
+    "2011": 874.251,
+    "2012": 856.274,
+    "2013": 843.002
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 7.7,
+   "prev_fy_pretax_margin_note": "FY13 income from continuing operations before income taxes €5,843M / revenue €75,882M (Siemens FY2013 20-F)",
+   "prev_fy_op_margin": 7.54,
+   "prev_fy_sales_growth": -2.0,
+   "prev_fy_orders_pct": 8.4,
+   "tax_rate": 0.279,
+   "tax_note": "FY13 income taxes €1,630M / €5,843M (Siemens FY2013 20-F)",
+   "fcf_label": "FY13",
+   "fcf_b": 5.26,
+   "fcf_note": "net cash from operating activities, continuing operations, €7,126M less additions to intangible assets and property, plant and equipment €1,869M",
+   "cash_b": 9.23,
+   "dividend_annual": 3.0,
+   "dividend_note": "the FY13 dividend proposed to the annual meeting (Siemens FY2013 20-F)",
+   "cash_return_text": "€1.15 billion of shares bought back in fiscal 2013, and a new programme of up to €4 billion within up to 24 months, announced in November 2013",
+   "groups": [
+    [
+     "Energy",
+     26.386,
+     -4.1
+    ],
+    [
+     "Infrastructure & Cities",
+     17.128,
+     2.4
+    ],
+    [
+     "Industry",
+     16.943,
+     -4.7
+    ],
+    [
+     "Healthcare",
+     13.598,
+     0.0
+    ],
+    [
+     "Financial Services",
+     0.96,
+     11.8
+    ],
+    [
+     "Other",
+     0.867,
+     -5.7
+    ]
+   ],
+   "groups_basis": "FY13 external revenue by Sector and business (Siemens FY2013 20-F)",
+   "kind": "CYCLICAL",
+   "why": "the FY2013 20-F says that 'The Industry Sector can be strongly affected by economic cycles, because markets for some of its business activities tend to react very quickly to changes in the overall economic environment.'",
+   "theme_reads": {
+    "CLOUD": "is read as out of scope: Siemens sells none of the businesses it names, and the FY2013 20-F only watches the trend ('Among recent technology trends, we carefully estimate the potential and relevance of cloud computing. ... However, we also believe that this trend needs to be monitored closely, because it might bear the potential to change the competitive landscape.')"
+   },
+   "pe_window_start": null,
+   "normalization": "diluted earnings per share from continuing operations, each year from the latest 20-F that prints it: IFRS from FY05; U.S. GAAP for FY04; FY08 is left out (one-off charges)",
+   "it_services": "the FY2013 20-F reports Siemens' former IT services business as a discontinued operation, sold in July 2011, so its continuing operations hold none",
+   "cycle_words": "ties its business to economic cycles"
   }
  ],
  "prints": [
@@ -1249,6 +2206,994 @@
     "tax_rate": 0.3685,
     "tax_note": "FY09 income taxes €1,434M / €3,891M"
    }
+  },
+  {
+   "quarter": "Q1 FY10",
+   "fy": 2010,
+   "q": 1,
+   "published": "2010-01-26",
+   "source": "SI21",
+   "release": "released 2010-01-26",
+   "release_time": "press conference 'today' at 07:45 a.m. CET, before the open",
+   "raw": {
+    "orders_m": [
+     18976.0,
+     22220.0
+    ],
+    "sales_m": [
+     17352.0,
+     19634.0
+    ],
+    "op_sales_m": [
+     16517.0,
+     18456.0
+    ],
+    "op_profit_m": [
+     2255.0,
+     2032.0
+    ],
+    "gross_m": [
+     5294.0,
+     5640.0
+    ],
+    "pretax_m": [
+     2194.0,
+     1735.0
+    ],
+    "income_m": [
+     1526.0,
+     1260.0
+    ]
+   },
+   "sales_b": 17.352,
+   "sales_pct": -11.6,
+   "orders_pct": -14.6,
+   "op_name": "Total Sectors profit",
+   "op_margin": 13.65,
+   "op_margin_bp": 264.3,
+   "gross_margin": 30.51,
+   "gross_margin_bp": 178.4,
+   "pretax_margin": 12.64,
+   "pretax_margin_bp": 380.7,
+   "eps_q": 1.68,
+   "eps_q_prior": 1.42,
+   "shares_m": 867.25,
+   "shares_basis": "outstanding at the quarter's end (Siemens Q1 FY2010 results release)",
+   "organic_pct": -8.0,
+   "organic_note": "revenue -8% adjusted for portfolio and currency translation effects, as the release prints it (-11.6% as reported)",
+   "factors_note": "orders €18.98B against €22.22B, book-to-bill 1.09; Total Sectors profit €2,255M against €2,032M",
+   "next_print": "Q2 FY10 print (the release gives no date)"
+  },
+  {
+   "quarter": "Q2 FY10",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-04-29",
+   "source": "SI22",
+   "release": "released 2010-04-29",
+   "release_time": "telephone conference 'today' at 09:00 a.m. CEST, before the open",
+   "raw": {
+    "orders_m": [
+     17844.0,
+     20864.0
+    ],
+    "sales_m": [
+     18227.0,
+     18955.0
+    ],
+    "op_sales_m": [
+     17448.0,
+     17993.0
+    ],
+    "op_profit_m": [
+     2138.0,
+     1844.0
+    ],
+    "gross_m": [
+     5267.0,
+     4961.0
+    ],
+    "pretax_m": [
+     2032.0,
+     1335.0
+    ],
+    "income_m": [
+     1484.0,
+     955.0
+    ]
+   },
+   "sales_b": 18.227,
+   "sales_pct": -3.8,
+   "orders_pct": -14.5,
+   "op_name": "Total Sectors profit",
+   "op_margin": 12.25,
+   "op_margin_bp": 200.5,
+   "gross_margin": 28.9,
+   "gross_margin_bp": 272.4,
+   "pretax_margin": 11.15,
+   "pretax_margin_bp": 410.5,
+   "eps_q": 1.67,
+   "eps_q_prior": 1.04,
+   "shares_m": 867.968,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q2 FY2010 results release)",
+   "organic_pct": -4.0,
+   "organic_note": "revenue -4% adjusted for portfolio and currency translation effects, as the release prints it (-3.8% as reported)",
+   "factors_note": "orders €17.84B against €20.86B, book-to-bill 0.98; Total Sectors profit €2,138M against €1,844M",
+   "next_print": "Q3 FY10 print (the release gives no date)"
+  },
+  {
+   "quarter": "Q3 FY10",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-07-29",
+   "source": "SI23",
+   "release": "released 2010-07-29",
+   "release_time": "telephone conference 'today' at 09:00 a.m. CEST, before the open",
+   "raw": {
+    "orders_m": [
+     20871.0,
+     17160.0
+    ],
+    "sales_m": [
+     19170.0,
+     18348.0
+    ],
+    "op_sales_m": [
+     18334.0,
+     17430.0
+    ],
+    "op_profit_m": [
+     2331.0,
+     1667.0
+    ],
+    "gross_m": [
+     5787.0,
+     4981.0
+    ],
+    "pretax_m": [
+     2064.0,
+     1662.0
+    ],
+    "income_m": [
+     1441.0,
+     1224.0
+    ]
+   },
+   "sales_b": 19.17,
+   "sales_pct": 4.5,
+   "orders_pct": 21.6,
+   "op_name": "Total Sectors profit",
+   "op_margin": 12.71,
+   "op_margin_bp": 315.0,
+   "gross_margin": 30.19,
+   "gross_margin_bp": 304.0,
+   "pretax_margin": 10.77,
+   "pretax_margin_bp": 170.9,
+   "eps_q": 1.61,
+   "eps_q_prior": 1.34,
+   "shares_m": 868.863,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q3 FY2010 results release)",
+   "organic_pct": 0.0,
+   "organic_note": "revenue +0% adjusted for portfolio and currency translation effects, as the release prints it (+4.5% as reported)",
+   "factors_note": "orders €20.87B against €17.16B, book-to-bill 1.09; Total Sectors profit €2,331M against €1,667M",
+   "next_print": "Q4 FY10 print (the release gives no date)"
+  },
+  {
+   "quarter": "Q4 FY10",
+   "fy": 2010,
+   "q": 4,
+   "published": "2010-11-11",
+   "source": "SI24",
+   "release": "released 2010-11-11",
+   "release_time": "annual press conference 'today at 9.00 a.m. CET', at the open",
+   "raw": {
+    "orders_m": [
+     23473.0,
+     18747.0
+    ],
+    "sales_m": [
+     21229.0,
+     19714.0
+    ],
+    "op_sales_m": [
+     20454.0,
+     18884.0
+    ],
+    "op_profit_m": [
+     1064.0,
+     1923.0
+    ],
+    "gross_m": [
+     5299.0,
+     5128.0
+    ],
+    "pretax_m": [
+     -479.0,
+     -841.0
+    ],
+    "income_m": [
+     -339.0,
+     -982.0
+    ]
+   },
+   "sales_b": 21.229,
+   "sales_pct": 7.7,
+   "orders_pct": 25.2,
+   "op_name": "Total Sectors profit",
+   "op_margin": 5.2,
+   "op_margin_bp": -498.1,
+   "gross_margin": 24.96,
+   "gross_margin_bp": -105.1,
+   "pretax_margin": -2.26,
+   "pretax_margin_bp": 201.0,
+   "eps_q": -0.47,
+   "eps_q_prior": -1.21,
+   "shares_m": 869.306,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q4 FY2010 results release)",
+   "organic_pct": 2.0,
+   "organic_note": "revenue +2% adjusted for portfolio and currency translation effects, as the release prints it (+7.7% as reported)",
+   "factors_note": "orders €23.47B against €18.75B, book-to-bill 1.11; Total Sectors profit €1,064M against €1,923M",
+   "next_print": "Q1 FY11 print (the release gives no date)",
+   "fy_actual": {
+    "fy": 2010,
+    "fy_label": "FY10",
+    "eps_normalized": 4.49,
+    "excluded": null,
+    "normalization_note": "FY10 diluted €4.49 from continuing operations as the release prints it",
+    "revenue_eur_b": 75.978,
+    "shares_m": 869.837,
+    "pretax_margin": 7.65,
+    "pretax_margin_note": "FY10 income from continuing operations before income taxes €5,811M / revenue €75,978M (Siemens Q4 FY2010 results release)",
+    "op_margin": 10.71,
+    "sales_growth": -0.9,
+    "orders_pct": 2.7,
+    "income_m": 4112.0,
+    "tax_rate": 0.2924,
+    "tax_note": "FY10 income taxes €1,699M / €5,811M",
+    "dividend_annual": 2.7,
+    "dividend_note": "the FY10 dividend Siemens proposes (Siemens Q4 FY2010 results release)"
+   }
+  },
+  {
+   "quarter": "Q1 FY11",
+   "fy": 2011,
+   "q": 1,
+   "published": "2011-01-25",
+   "source": "SI26",
+   "release": "released 2011-01-25",
+   "release_time": "press conference 'today' at 07:45 a.m. CET, before the open",
+   "raw": {
+    "orders_m": [
+     22588.0,
+     18976.0
+    ],
+    "sales_m": [
+     19489.0,
+     17352.0
+    ],
+    "op_sales_m": [
+     18627.0,
+     16517.0
+    ],
+    "op_profit_m": [
+     2229.0,
+     2109.0
+    ],
+    "gross_m": [
+     6195.0,
+     5294.0
+    ],
+    "pretax_m": [
+     2582.0,
+     2194.0
+    ],
+    "income_m": [
+     1787.0,
+     1526.0
+    ]
+   },
+   "sales_b": 19.489,
+   "sales_pct": 12.3,
+   "orders_pct": 19.0,
+   "op_name": "Total Sectors profit",
+   "op_margin": 11.97,
+   "op_margin_bp": -80.2,
+   "gross_margin": 31.79,
+   "gross_margin_bp": 127.8,
+   "pretax_margin": 13.25,
+   "pretax_margin_bp": 60.4,
+   "eps_q": 1.98,
+   "eps_q_prior": 1.68,
+   "shares_m": 871.194,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q1 FY2011 results release)",
+   "organic_pct": 6.0,
+   "organic_note": "revenue +6% adjusted for portfolio and currency translation effects, as the release prints it (+12.3% as reported)",
+   "factors_note": "orders €22.59B against €18.98B, book-to-bill 1.16; Total Sectors profit €2,229M against €2,109M",
+   "next_print": "Q2 FY11 print (the release gives no date)"
+  },
+  {
+   "quarter": "Q2 FY11",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-05-04",
+   "source": "SI27",
+   "release": "released 2011-05-04",
+   "release_time": "telephone conference 'today' at 09:00 a.m. CEST, before the open",
+   "raw": {
+    "orders_m": [
+     20651.0,
+     16166.0
+    ],
+    "sales_m": [
+     17717.0,
+     16523.0
+    ],
+    "op_sales_m": [
+     17637.0,
+     16306.0
+    ],
+    "op_profit_m": [
+     3695.0,
+     1849.0
+    ],
+    "gross_m": [
+     5522.0,
+     4763.0
+    ],
+    "pretax_m": [
+     3737.0,
+     1937.0
+    ],
+    "income_m": [
+     3174.0,
+     1427.0
+    ]
+   },
+   "sales_b": 17.717,
+   "sales_pct": 7.2,
+   "orders_pct": 27.7,
+   "op_name": "Total Sectors profit",
+   "op_margin": 20.95,
+   "op_margin_bp": 961.1,
+   "gross_margin": 31.17,
+   "gross_margin_bp": 234.1,
+   "pretax_margin": 21.09,
+   "pretax_margin_bp": 937.0,
+   "eps_q": 3.55,
+   "eps_q_prior": 1.61,
+   "shares_m": 873.161,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q2 FY2011 results release)",
+   "organic_pct": 6.0,
+   "organic_note": "revenue +6% adjusted for portfolio and currency translation effects, as the release prints it (+7.2% as reported)",
+   "factors_note": "orders €20.65B against €16.17B, book-to-bill 1.17; Total Sectors profit €3,695M against €1,849M",
+   "next_print": "Q3 FY11 print (the release gives no date)"
+  },
+  {
+   "quarter": "Q3 FY11",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-07-28",
+   "source": "SI28",
+   "release": "released 2011-07-28",
+   "release_time": "telephone conference 'today' at 09:00 a.m. CEST, before the open",
+   "raw": {
+    "orders_m": [
+     22937.0,
+     19179.0
+    ],
+    "sales_m": [
+     17844.0,
+     17425.0
+    ],
+    "op_sales_m": [
+     17716.0,
+     17184.0
+    ],
+    "op_profit_m": [
+     1144.0,
+     2067.0
+    ],
+    "gross_m": [
+     5179.0,
+     5300.0
+    ],
+    "pretax_m": [
+     1077.0,
+     2035.0
+    ],
+    "income_m": [
+     763.0,
+     1428.0
+    ]
+   },
+   "sales_b": 17.844,
+   "sales_pct": 2.4,
+   "orders_pct": 19.6,
+   "op_name": "Total Sectors profit",
+   "op_margin": 6.46,
+   "op_margin_bp": -557.1,
+   "gross_margin": 29.02,
+   "gross_margin_bp": -139.2,
+   "pretax_margin": 6.04,
+   "pretax_margin_bp": -564.3,
+   "eps_q": 0.82,
+   "eps_q_prior": 1.6,
+   "shares_m": 873.911,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q3 FY2011 results release)",
+   "organic_pct": 8.0,
+   "organic_note": "revenue +8% adjusted for portfolio and currency translation effects, as the release prints it (+2.4% as reported)",
+   "factors_note": "orders €22.94B against €19.18B, book-to-bill 1.29; Total Sectors profit €1,144M against €2,067M",
+   "next_print": "Q4 FY11 print (the release gives no date)"
+  },
+  {
+   "quarter": "Q4 FY11",
+   "fy": 2011,
+   "q": 4,
+   "published": "2011-11-10",
+   "source": "SI29",
+   "release": "released 2011-11-10",
+   "release_time": "annual press conference 'today at 9.00 a.m. CET', at the open",
+   "raw": {
+    "orders_m": [
+     21157.0,
+     21589.0
+    ],
+    "sales_m": [
+     20351.0,
+     19403.0
+    ],
+    "op_sales_m": [
+     20365.0,
+     19207.0
+    ],
+    "op_profit_m": [
+     2166.0,
+     791.0
+    ],
+    "gross_m": [
+     5778.0,
+     5157.0
+    ],
+    "pretax_m": [
+     1829.0,
+     -70.0
+    ],
+    "income_m": [
+     1228.0,
+     -42.0
+    ]
+   },
+   "sales_b": 20.351,
+   "sales_pct": 4.9,
+   "orders_pct": -2.0,
+   "op_name": "Total Sectors profit",
+   "op_margin": 10.64,
+   "op_margin_bp": 651.8,
+   "gross_margin": 28.39,
+   "gross_margin_bp": 181.3,
+   "pretax_margin": 8.99,
+   "pretax_margin_bp": 934.8,
+   "eps_q": 1.32,
+   "eps_q_prior": -0.13,
+   "shares_m": 874.126,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q4 FY2011 results release)",
+   "organic_pct": 9.0,
+   "organic_note": "revenue +9% adjusted for portfolio and currency translation effects, as the release prints it (+4.9% as reported)",
+   "factors_note": "orders €21.16B against €21.59B, book-to-bill 1.04; Total Sectors profit €2,166M against €791M",
+   "next_print": "Q1 FY12 print (the release gives no date)",
+   "fy_actual": {
+    "fy": 2011,
+    "fy_label": "FY11",
+    "eps_normalized": 7.73,
+    "excluded": null,
+    "normalization_note": "FY11 diluted €7.73 from continuing operations as the release prints it",
+    "revenue_eur_b": 73.515,
+    "shares_m": 874.251,
+    "pretax_margin": 12.57,
+    "pretax_margin_note": "FY11 income from continuing operations before income taxes €9,242M / revenue €73,515M (Siemens Q4 FY2011 results release)",
+    "op_margin": 12.45,
+    "sales_growth": 6.6,
+    "orders_pct": 15.6,
+    "income_m": 7011.0,
+    "tax_rate": 0.2414,
+    "tax_note": "FY11 income taxes €2,231M / €9,242M",
+    "dividend_annual": 3.0,
+    "dividend_note": "the FY11 dividend Siemens proposes (Siemens Q4 FY2011 results release)"
+   }
+  },
+  {
+   "quarter": "Q1 FY12",
+   "fy": 2012,
+   "q": 1,
+   "published": "2012-01-24",
+   "source": "SI32",
+   "release": "released 2012-01-24",
+   "release_time": "press conference 'today' at 07:30 a.m. CET, before the open",
+   "raw": {
+    "orders_m": [
+     19809.0,
+     20837.0
+    ],
+    "sales_m": [
+     17902.0,
+     17603.0
+    ],
+    "op_sales_m": [
+     18085.0,
+     17528.0
+    ],
+    "op_profit_m": [
+     1601.0,
+     2088.0
+    ],
+    "gross_m": [
+     5082.0,
+     5648.0
+    ],
+    "pretax_m": [
+     1846.0,
+     2599.0
+    ],
+    "income_m": [
+     1356.0,
+     1846.0
+    ]
+   },
+   "sales_b": 17.902,
+   "sales_pct": 1.7,
+   "orders_pct": -4.9,
+   "op_name": "Total Sectors profit",
+   "op_margin": 8.85,
+   "op_margin_bp": -306.0,
+   "gross_margin": 28.39,
+   "gross_margin_bp": -369.8,
+   "pretax_margin": 10.31,
+   "pretax_margin_bp": -445.3,
+   "eps_q": 1.52,
+   "eps_q_prior": 2.05,
+   "shares_m": 875.421,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q1 FY2012 results release)",
+   "organic_pct": 3.0,
+   "organic_note": "revenue +3% adjusted for portfolio and currency translation effects, as the release prints it (+1.7% as reported)",
+   "factors_note": "orders €19.81B against €20.84B, book-to-bill 1.11; Total Sectors profit €1,601M against €2,088M",
+   "next_print": "Q2 FY12 print (the release gives no date)"
+  },
+  {
+   "quarter": "Q2 FY12",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-04-25",
+   "source": "SI33",
+   "release": "released 2012-04-25",
+   "release_time": "telephone conference 'today' at 9:00 a.m. CEST, before the open",
+   "raw": {
+    "orders_m": [
+     17880.0,
+     20651.0
+    ],
+    "sales_m": [
+     19297.0,
+     17717.0
+    ],
+    "op_sales_m": [
+     19577.0,
+     17844.0
+    ],
+    "op_profit_m": [
+     1929.0,
+     3695.0
+    ],
+    "gross_m": [
+     5572.0,
+     5522.0
+    ],
+    "pretax_m": [
+     1497.0,
+     3737.0
+    ],
+    "income_m": [
+     1053.0,
+     3174.0
+    ]
+   },
+   "sales_b": 19.297,
+   "sales_pct": 8.9,
+   "orders_pct": -13.4,
+   "op_name": "Total Sectors profit",
+   "op_margin": 9.85,
+   "op_margin_bp": -1085.4,
+   "gross_margin": 28.87,
+   "gross_margin_bp": -229.3,
+   "pretax_margin": 7.76,
+   "pretax_margin_bp": -1333.5,
+   "eps_q": 1.15,
+   "eps_q_prior": 3.55,
+   "shares_m": 877.749,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q2 FY2012 results release)",
+   "organic_pct": 7.0,
+   "organic_note": "revenue +7% adjusted for portfolio and currency translation effects, as the release prints it (+8.9% as reported)",
+   "factors_note": "orders €17.88B against €20.65B, book-to-bill 0.93; Total Sectors profit €1,929M against €3,695M",
+   "next_print": "Q3 FY12 print (the release gives no date)"
+  },
+  {
+   "quarter": "Q3 FY12",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-07-26",
+   "source": "SI34",
+   "release": "released 2012-07-26",
+   "release_time": "telephone conference 'today' at 9:00 a.m. CEST, before the open",
+   "raw": {
+    "orders_m": [
+     17770.0,
+     22937.0
+    ],
+    "sales_m": [
+     19542.0,
+     17844.0
+    ],
+    "op_sales_m": [
+     19741.0,
+     17995.0
+    ],
+    "op_profit_m": [
+     1817.0,
+     1144.0
+    ],
+    "gross_m": [
+     5547.0,
+     5179.0
+    ],
+    "pretax_m": [
+     1846.0,
+     1077.0
+    ],
+    "income_m": [
+     1229.0,
+     763.0
+    ]
+   },
+   "sales_b": 19.542,
+   "sales_pct": 9.5,
+   "orders_pct": -22.5,
+   "op_name": "Total Sectors profit",
+   "op_margin": 9.2,
+   "op_margin_bp": 284.7,
+   "gross_margin": 28.39,
+   "gross_margin_bp": -63.9,
+   "pretax_margin": 9.45,
+   "pretax_margin_bp": 341.1,
+   "eps_q": 1.35,
+   "eps_q_prior": 0.82,
+   "shares_m": 879.228,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q3 FY2012 results release)",
+   "organic_pct": 3.0,
+   "organic_note": "revenue +3% adjusted for portfolio and currency translation effects, as the release prints it (+9.5% as reported)",
+   "factors_note": "orders €17.77B against €22.94B, book-to-bill 0.91; Total Sectors profit €1,817M against €1,144M",
+   "next_print": "Q4 FY12 print (the release gives no date)"
+  },
+  {
+   "quarter": "Q4 FY12",
+   "fy": 2012,
+   "q": 4,
+   "published": "2012-11-08",
+   "source": "SI36",
+   "release": "released 2012-11-08",
+   "release_time": "annual press conference 'today at 9.00 a.m. CET', at the open",
+   "raw": {
+    "orders_m": [
+     21495.0,
+     21059.0
+    ],
+    "sales_m": [
+     21703.0,
+     20285.0
+    ],
+    "op_sales_m": [
+     22018.0,
+     20534.0
+    ],
+    "op_profit_m": [
+     2119.0,
+     2428.0
+    ],
+    "gross_m": [
+     5985.0,
+     5851.0
+    ],
+    "pretax_m": [
+     2014.0,
+     2107.0
+    ],
+    "income_m": [
+     1479.0,
+     1513.0
+    ]
+   },
+   "sales_b": 21.703,
+   "sales_pct": 7.0,
+   "orders_pct": 2.1,
+   "op_name": "Total Sectors profit",
+   "op_margin": 9.62,
+   "op_margin_bp": -220.0,
+   "gross_margin": 27.58,
+   "gross_margin_bp": -126.7,
+   "pretax_margin": 9.28,
+   "pretax_margin_bp": -110.7,
+   "eps_q": 1.62,
+   "eps_q_prior": 1.64,
+   "shares_m": 871.814,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q4 FY2012 results release)",
+   "organic_pct": 1.0,
+   "organic_note": "revenue +1% adjusted for portfolio and currency translation effects, as the release prints it (+7.0% as reported)",
+   "factors_note": "orders €21.50B against €21.06B, book-to-bill 0.99; Total Sectors profit €2,119M against €2,428M",
+   "next_print": "Q1 FY13 print (the release gives no date)",
+   "fy_actual": {
+    "fy": 2012,
+    "fy_label": "FY12",
+    "eps_normalized": 5.71,
+    "excluded": null,
+    "normalization_note": "FY12 diluted €5.71 from continuing operations as the release prints it",
+    "revenue_eur_b": 78.296,
+    "shares_m": 856.274,
+    "pretax_margin": 9.3,
+    "pretax_margin_note": "FY12 income from continuing operations before income taxes €7,279M / revenue €78,296M (Siemens Q4 FY2012 results release)",
+    "op_margin": 9.52,
+    "sales_growth": 6.9,
+    "orders_pct": -9.7,
+    "income_m": 5184.0,
+    "tax_rate": 0.2877,
+    "tax_note": "FY12 income taxes €2,094M / €7,279M",
+    "dividend_annual": 3.0,
+    "dividend_note": "the FY12 dividend Siemens proposes (Siemens Q4 FY2012 results release)"
+   }
+  },
+  {
+   "quarter": "Q1 FY13",
+   "fy": 2013,
+   "q": 1,
+   "published": "2013-01-23",
+   "source": "SI38",
+   "release": "released 2013-01-23",
+   "release_time": "press conference 'today' at 07:30 a.m. CET, before the open",
+   "raw": {
+    "orders_m": [
+     19141.0,
+     19792.0
+    ],
+    "sales_m": [
+     18128.0,
+     17856.0
+    ],
+    "op_sales_m": [
+     18310.0,
+     18039.0
+    ],
+    "op_profit_m": [
+     1698.0,
+     1627.0
+    ],
+    "gross_m": [
+     5267.0,
+     5083.0
+    ],
+    "pretax_m": [
+     1850.0,
+     1780.0
+    ],
+    "income_m": [
+     1295.0,
+     1314.0
+    ]
+   },
+   "sales_b": 18.128,
+   "sales_pct": 1.5,
+   "orders_pct": -3.3,
+   "op_name": "Total Sectors profit",
+   "op_margin": 9.27,
+   "op_margin_bp": 25.4,
+   "gross_margin": 29.05,
+   "gross_margin_bp": 58.8,
+   "pretax_margin": 10.21,
+   "pretax_margin_bp": 23.7,
+   "eps_q": 1.5,
+   "eps_q_prior": 1.47,
+   "shares_m": 845.527,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q1 FY2013 results release)",
+   "organic_pct": -1.0,
+   "organic_note": "revenue -1% adjusted for portfolio and currency translation effects, as the release prints it (+1.5% as reported)",
+   "factors_note": "orders €19.14B against €19.79B, book-to-bill 1.06; Total Sectors profit €1,698M against €1,627M",
+   "next_print": "Q2 FY13 print (the release gives no date)"
+  },
+  {
+   "quarter": "Q2 FY13",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-05-02",
+   "source": "SI39",
+   "release": "released 2013-05-02",
+   "release_time": "press conference 'today' at 09:00 a.m. CEST, before the open",
+   "raw": {
+    "orders_m": [
+     21451.0,
+     17880.0
+    ],
+    "sales_m": [
+     18011.0,
+     19297.0
+    ],
+    "op_sales_m": [
+     18219.0,
+     19577.0
+    ],
+    "op_profit_m": [
+     1374.0,
+     1929.0
+    ],
+    "gross_m": [
+     5061.0,
+     5563.0
+    ],
+    "pretax_m": [
+     1336.0,
+     1405.0
+    ],
+    "income_m": [
+     982.0,
+     979.0
+    ]
+   },
+   "sales_b": 18.011,
+   "sales_pct": -6.7,
+   "orders_pct": 20.0,
+   "op_name": "Total Sectors profit",
+   "op_margin": 7.54,
+   "op_margin_bp": -231.2,
+   "gross_margin": 28.1,
+   "gross_margin_bp": -72.9,
+   "pretax_margin": 7.42,
+   "pretax_margin_bp": 13.7,
+   "eps_q": 1.13,
+   "eps_q_prior": 1.07,
+   "shares_m": 843.504,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q2 FY2013 results release)",
+   "organic_pct": -6.0,
+   "organic_note": "revenue -6% adjusted for portfolio and currency translation effects, as the release prints it (-6.7% as reported)",
+   "factors_note": "orders €21.45B against €17.88B, book-to-bill 1.19; Total Sectors profit €1,374M against €1,929M",
+   "next_print": "Q3 FY13 print (the release gives no date)"
+  },
+  {
+   "quarter": "Q3 FY13",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-07-31",
+   "source": "SI40",
+   "release": "released 2013-07-31",
+   "release_time": "an announcement of the day: 'today at around 12:00', during the session",
+   "raw": {
+    "orders_m": [
+     21141.0,
+     17770.0
+    ],
+    "sales_m": [
+     19248.0,
+     19542.0
+    ],
+    "op_sales_m": [
+     19453.0,
+     19741.0
+    ],
+    "op_profit_m": [
+     1261.0,
+     1817.0
+    ],
+    "gross_m": [
+     5145.0,
+     5539.0
+    ],
+    "pretax_m": [
+     1350.0,
+     1753.0
+    ],
+    "income_m": [
+     1004.0,
+     1152.0
+    ]
+   },
+   "sales_b": 19.248,
+   "sales_pct": -1.5,
+   "orders_pct": 19.0,
+   "op_name": "Total Sectors profit",
+   "op_margin": 6.48,
+   "op_margin_bp": -272.2,
+   "gross_margin": 26.73,
+   "gross_margin_bp": -161.4,
+   "pretax_margin": 7.01,
+   "pretax_margin_bp": -195.7,
+   "eps_q": 1.15,
+   "eps_q_prior": 1.27,
+   "shares_m": 843.107,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q3 FY2013 results release)",
+   "organic_pct": -1.0,
+   "organic_note": "revenue -1% adjusted for portfolio and currency translation effects, as the release prints it (-1.5% as reported)",
+   "factors_note": "orders €21.14B against €17.77B, book-to-bill 1.10; Total Sectors profit €1,261M against €1,817M",
+   "next_print": "Q4 FY13 print (the release gives no date)"
+  },
+  {
+   "quarter": "Q4 FY13",
+   "fy": 2013,
+   "q": 4,
+   "published": "2013-11-07",
+   "source": "SI42",
+   "release": "released 2013-11-07",
+   "release_time": "annual press conference 'today at 9.00 a.m. CET', at the open",
+   "raw": {
+    "orders_m": [
+     21011.0,
+     21251.0
+    ],
+    "sales_m": [
+     21168.0,
+     21444.0
+    ],
+    "op_sales_m": [
+     21423.0,
+     21759.0
+    ],
+    "op_profit_m": [
+     1609.0,
+     1932.0
+    ],
+    "gross_m": [
+     5523.0,
+     5896.0
+    ],
+    "pretax_m": [
+     1456.0,
+     1737.0
+    ],
+    "income_m": [
+     1075.0,
+     1230.0
+    ]
+   },
+   "sales_b": 21.168,
+   "sales_pct": -1.3,
+   "orders_pct": -1.1,
+   "op_name": "Total Sectors profit",
+   "op_margin": 7.51,
+   "op_margin_bp": -136.8,
+   "gross_margin": 26.09,
+   "gross_margin_bp": -140.4,
+   "pretax_margin": 6.88,
+   "pretax_margin_bp": -122.2,
+   "eps_q": 1.19,
+   "eps_q_prior": 1.33,
+   "shares_m": 843.138,
+   "shares_basis": "basic weighted average of the quarter (Siemens Q4 FY2013 results release)",
+   "organic_pct": 3.0,
+   "organic_note": "revenue +3% adjusted for portfolio and currency translation effects, as the release prints it (-1.3% as reported)",
+   "factors_note": "orders €21.01B against €21.25B, book-to-bill 0.99; Total Sectors profit €1,609M against €1,932M",
+   "next_print": "Q1 FY14 print (the release gives no date)",
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": 4.8,
+    "excluded": null,
+    "normalization_note": "FY13 diluted €4.80 from continuing operations as the release prints it",
+    "revenue_eur_b": 75.882,
+    "shares_m": 843.002,
+    "pretax_margin": 7.7,
+    "pretax_margin_note": "FY13 income from continuing operations before income taxes €5,843M / revenue €75,882M (Siemens Q4 FY2013 results release)",
+    "op_margin": 7.54,
+    "sales_growth": -2.0,
+    "orders_pct": 8.4,
+    "income_m": 4212.0,
+    "tax_rate": 0.279,
+    "tax_note": "FY13 income taxes €1,630M / €5,843M",
+    "dividend_annual": 3.0,
+    "dividend_note": "the FY13 dividend Siemens proposes (Siemens Q4 FY2013 results release)"
+   }
   }
  ],
  "guides": [
@@ -1331,13 +3276,170 @@
    "income_growth": 20.0,
    "income_base_m": 2457.0,
    "income_quote": "an increase of approximately 20% in income from continuing operations compared to €2.457 billion in the prior year"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-01-26",
+   "source": "SI21",
+   "doc": "Q1 FY10 release",
+   "words": "we expect only a mid-single-digit percentage decline in organic revenue in fiscal 2010",
+   "income_growth": 20.0,
+   "income_base_m": 2457.0,
+   "income_quote": "an increase of approximately 20% in income from continuing operations compared to €2.457 billion in the prior year"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-04-29",
+   "source": "SI22",
+   "doc": "Q2 FY10 release",
+   "words": "We expect Total Sectors profit for fiscal 2010 above the prior-year level of €7.466 billion. This increase from our earlier guidance of €6.0 to €6.5 billion correspondingly raises our expectation for after-tax growth in income from continuing operations.",
+   "reading": "words: no new figure for the income, and no figure for revenue"
+  },
+  {
+   "fy": 2010,
+   "published": "2010-07-29",
+   "source": "SI23",
+   "doc": "Q3 FY10 release",
+   "words": "We expect Total Sectors profit for fiscal 2010 above the prior-year level of €7.466 billion. This increase from our earlier guidance of €6.0 to €6.5 billion correspondingly raises our expectation for after-tax growth in income from continuing operations.",
+   "reading": "words: no new figure for the income, and no figure for revenue"
+  },
+  {
+   "fy": 2011,
+   "published": "2010-11-11",
+   "source": "SI24",
+   "doc": "Q4 FY10 release",
+   "words": "we expect revenue to return to moderate organic growth",
+   "income_growth": 30.0,
+   "income_growth_range": [
+    25.0,
+    35.0
+   ],
+   "income_base_m": 4112.0,
+   "income_quote": "We further anticipate income from continuing operations to exceed reported fiscal 2010 results by at least 25% to 35%"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-01-25",
+   "source": "SI26",
+   "doc": "Q1 FY11 release",
+   "words": "we expect revenue to return to moderate organic growth",
+   "income_growth": 30.0,
+   "income_growth_range": [
+    25.0,
+    35.0
+   ],
+   "income_base_m": 4112.0,
+   "income_quote": "We further anticipate income from continuing operations to exceed reported fiscal 2010 results by at least 25% to 35%"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-05-04",
+   "source": "SI27",
+   "doc": "Q2 FY11 release",
+   "words": "We further anticipate income from continuing operations to be at least €7.5 billion.",
+   "reading": "a one-sided bound, which sets no figure for EPS, and no figure for revenue"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-07-28",
+   "source": "SI28",
+   "doc": "Q3 FY11 release",
+   "words": "We further anticipate income from continuing operations to be at least €7.5 billion.",
+   "reading": "a one-sided bound, which sets no figure for EPS, and no figure for revenue"
+  },
+  {
+   "fy": 2012,
+   "published": "2011-11-10",
+   "source": "SI29",
+   "doc": "Q4 FY11 release",
+   "words": "We set our goal for fiscal 2012 income from continuing operations based on the high level we achieved in the prior year, excluding the net positive effect of €1.0 billion related to Areva that lifted income to €7.0 billion in fiscal 2011."
+  },
+  {
+   "fy": 2012,
+   "published": "2012-04-25",
+   "source": "SI33",
+   "doc": "Q2 FY12 release",
+   "words": "For fiscal 2012 we confirm our expectations of moderate organic revenue growth compared to fiscal 2011, and orders again exceeding revenues for a book-to-bill above 1.",
+   "income_lo_m": 5200.0,
+   "income_hi_m": 5400.0,
+   "income_quote": "Challenges, mostly in our power transmission business, impact the level of income from continuing operations we originally expected to achieve in fiscal 2012, €6.0 billion, by an estimated €0.6 to €0.8 billion"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-07-26",
+   "source": "SI34",
+   "doc": "Q3 FY12 release",
+   "words": "For fiscal 2012 we expect moderate organic revenue growth compared to fiscal 2011, and a book-to-bill around one.",
+   "income_lo_m": 5200.0,
+   "income_hi_m": 5400.0,
+   "income_quote": "it has become clearly more ambitious to reach the range of our mid-year outlook of €5.2 to €5.4 billion in income from continuing operations"
+  },
+  {
+   "fy": 2013,
+   "published": "2012-11-08",
+   "source": "SI36",
+   "doc": "Q4 FY12 release",
+   "words": "we expect moderate order growth and revenue approaching the level of fiscal 2012, both on an organic basis",
+   "income_lo_m": 4500.0,
+   "income_hi_m": 5000.0,
+   "income_quote": "We expect income from continuing operations in the range from €4.5 to €5.0 billion"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-05-02",
+   "source": "SI39",
+   "doc": "Q2 FY13 release",
+   "words": "we now anticipate a moderate decline in revenue on an organic basis compared to the prior year",
+   "income_lo_m": 4500.0,
+   "income_hi_m": 4500.0,
+   "income_quote": "we expect income from continuing operations in fiscal 2013 to approach the low end of our original expectation, €4.5 billion, before impacts related to legal and regulatory matters and significant portfolio effects which we expect to burden income by up to €0.5 billion due primarily to the solar business"
+  },
+  {
+   "fy": 2013,
+   "published": "2013-07-31",
+   "source": "SI40",
+   "doc": "Q3 FY13 release",
+   "words": "we expect clear order growth and a moderate decline in revenue compared to the prior year, both on an organic basis",
+   "income_lo_m": 4000.0,
+   "income_hi_m": 4000.0,
+   "income_quote": "we expect income from continuing operations of €4.0 billion in fiscal 2013 including the solar business and NSN"
+  },
+  {
+   "fy": 2014,
+   "published": "2013-11-07",
+   "source": "SI42",
+   "doc": "Q4 FY13 release",
+   "words": "Assuming that revenue on an organic basis remains level year-over-year, we expect basic earnings per share (Net Income) for fiscal 2014 to grow by at least 15% from €5.08 in fiscal 2013.",
+   "reading": "a one-sided bound, which sets no figure for EPS, and no figure for revenue"
   }
  ],
  "dividends": [],
- "events": [],
+ "events": [
+  {
+   "published": "2012-08-02",
+   "source": "SI35",
+   "kind": "share buyback",
+   "text": "a share buyback of up to €3 billion by the end of December 2012, announced on 2 August 2012"
+  },
+  {
+   "published": "2013-11-07",
+   "source": "SI42",
+   "kind": "share buyback",
+   "text": "a share buyback of up to €4 billion within up to 24 months, announced on 7 November 2013"
+  }
+ ],
  "company_names": [],
  "splits": [],
- "distributions": [],
+ "distributions": [
+  {
+   "published": "2013-07-09",
+   "effective": "2013-07-08",
+   "yahoo_factor": 1.03196,
+   "source": "SI41",
+   "kind": "spin-off",
+   "note": "the spin-off of 80.5% of OSRAM Licht: one OSRAM Licht share 'for every ten (10)' Siemens shares held on the evening of 5 July 2013, first trading day 8 July 2013; it is not a split, so the closes before that day stay as traded, OSRAM included, and no per-share fact is restated"
+  }
+ ],
  "one_off_tests": {
   "2000": "special items of €6,221M after tax against €2,639M without them (FY2001 20-F): Siemens' own €2.97 excluding special items is used",
   "2001": "special items of €2,003M after tax against €85M without them (FY2001 20-F): Siemens' own €0.10 excluding special items is used",
@@ -1346,7 +3448,11 @@
   "2005": "goodwill impairment of €262M against €2,813M: kept",
   "2007": "European antitrust fine of €440M and €133M of smaller items against €3,909M: kept",
   "2008": "transformation costs €1,741M, legal provision about €1,000M and endowment €390M, less gains of €261M on two sales and an accrual release of €38M, before tax; the provision is mostly not deductible; at 35% tax relief on the rest about €2,190M after tax against €1,859M: excluded, no published figure without them",
-  "2009": "impairment of the Nokia Siemens Networks stake €1,634M and net personnel charges of about €470M less the €327M gain on Fujitsu Siemens Computers, of €2,457M: kept"
+  "2009": "impairment of the Nokia Siemens Networks stake €1,634M and net personnel charges of about €470M less the €327M gain on Fujitsu Siemens Computers, of €2,457M: kept",
+  "2010": "impairment charges of €1,204M at Diagnostics, €460M of charges at Siemens IT Solutions and Services and €310M of special remuneration, before tax, against €4,112M: kept",
+  "2011": "a net positive effect of €1.0 billion related to Areva, of €7,011M: kept",
+  "2012": "an equity investment loss of €741M at Nokia Siemens Networks, against €5,184M: kept",
+  "2013": "€1,276M of charges, before tax, of the 'Siemens 2014' programme, against €4,212M: kept"
  },
  "rule_t": {
   "orders": {
@@ -1877,6 +3983,26 @@
     "high": 107.29,
     "low": 35.52,
     "source": "SI9"
+   },
+   "2009": {
+    "high": 69.0,
+    "low": 38.36,
+    "source": "SI25"
+   },
+   "2010": {
+    "high": 94.78,
+    "low": 61.67,
+    "source": "SI30"
+   },
+   "2011": {
+    "high": 99.38,
+    "low": 64.45,
+    "source": "SI37"
+   },
+   "2012": {
+    "high": 82.99,
+    "low": 63.06,
+    "source": "SI43"
    }
   },
   "single_closes": {
@@ -1911,7 +4037,24 @@
    "2008-11-24": {
     "close": 46.29,
     "source": "SI8"
+   },
+   "2010-11-24": {
+    "close": 85.32,
+    "source": "SI25"
+   },
+   "2011-11-23": {
+    "close": 68.0,
+    "source": "SI30"
+   },
+   "2012-11-21": {
+    "close": 77.6,
+    "source": "SI37"
+   },
+   "2013-11-20": {
+    "close": 96.85,
+    "source": "SI43"
    }
   }
- }
+ },
+ "_doc_2010_2013": "2010-2013 appended by retro/generators/sie/gen_sie_2010.py; the facts above it are gen_sie.py's, unchanged."
 }
