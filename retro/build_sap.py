@@ -66,6 +66,7 @@ DIVIDEND_KEYS = {"published", "source", "fy", "annual", "note"}
 # engine comments that name the accounts of the annual report in force: (U.S. GAAP reports, IFRS reports)
 ENGINE_ACCOUNTS = [("(U.S. GAAP income before income taxes, so the check runs above EPS by the small minority share)",
                     "(profit before tax, so the check runs above EPS by the small minority share)")]
+ENGINE_LINE = 'print(f"  software and software-related service revenue {L'
 
 
 def fiscal_year(day):
@@ -332,6 +333,9 @@ def build(as_of, facts, raw, spx, engine, out):
         for us, ifrs in ENGINE_ACCOUNTS:
             assert engine.count(us) == 1, us
             engine = engine.replace(us, ifrs)
+    if "line" in latest:                               # the quarter's line is no longer the one the engine's report names
+        assert engine.count(ENGINE_LINE) == 1
+        engine = engine.replace(ENGINE_LINE, ENGINE_LINE.replace("software and software-related service revenue", latest["line"]))
     R = repr
     head = f'''#!/usr/bin/env python3
 """

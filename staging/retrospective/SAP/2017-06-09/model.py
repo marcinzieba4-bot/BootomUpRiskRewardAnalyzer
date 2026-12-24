@@ -501,7 +501,7 @@ print(f"  {FY_E} = {FY_PREV} €{REVENUE_HIST[max(REVENUE_HIST)]:.2f}B × (1 {'+
       f"split pro rata to {GROUPS_BASIS}")
 print(f"  {L['quarter']} ({L['release']}): revenue €{L['sales_b']:.2f}B {L['sales_pct']:+.1f}%; software {L['software_pct']:+.1f}%, support {L['support_pct']:+.1f}%, "
       f"services {L['services_pct']:+.1f}%;")
-print(f"  software and software-related service revenue {L['ssrs_pct']:+.1f}% ({L['ssrs_cc_pct']:+g}% at constant currencies); operating margin {L['op_margin']:.2f}% "
+print(f"  cloud and software revenue {L['ssrs_pct']:+.1f}% ({L['ssrs_cc_pct']:+g}% at constant currencies); operating margin {L['op_margin']:.2f}% "
       f"({L['op_margin_bp']:+.1f}bp); EPS €{L['eps_q']:.2f} vs €{L['eps_q_prior']:.2f}, {L['eps_basis']}")
 print(f"  {VOLUMES_TEXT}")
 print(f"  {GUIDE_TEXT}")
