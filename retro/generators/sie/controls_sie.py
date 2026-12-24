@@ -87,6 +87,15 @@ for i, g in enumerate(facts0["guides"]):
         if "income_growth" in g:
             cs.append((f"FY{g['fy']} income growth ({g['doc']}), +10 points", g["published"], lambda f, i=i: f["guides"][i].update(
                 income_growth=f["guides"][i]["income_growth"] + 10)))
+        if "income_lo_m" in g:                                         # (SIE 2010-2013)
+            cs.append((f"FY{g['fy']} income ({g['doc']}), +500", g["published"], lambda f, i=i: f["guides"][i].update(
+                income_lo_m=f["guides"][i]["income_lo_m"] + 500, income_hi_m=f["guides"][i]["income_hi_m"] + 500)))
+for i, x in enumerate(facts0["events"]):
+    if inside(x):
+        cs.append((f"event of {x['published']}, text replaced", x["published"], lambda f, i=i: f["events"][i].update(text="CONTROL")))
+for i, p in enumerate(facts0["prints"]):
+    if inside(p) and "dividend_annual" in p.get("fy_actual", {}):
+        cs.append((f"{p['quarter']} print, dividend 9.99", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(dividend_annual=9.99)))
 PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]
 cs = cs[PART[0]::PART[1]]
 try:
