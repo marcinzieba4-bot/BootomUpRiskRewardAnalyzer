@@ -48,6 +48,9 @@ years, is scoped to IT services; any other live theme, any event, and any price 
   - a guide marked 'withdrawn' voids every earlier guide for its year (the LOW 2020 rule), and the no-guide rules apply;
   - a vintage's 'company_kind' says what the company is once it is no longer a diversified industrial one (wording only).
 
+2022-2026 (no output of 2008-2021 changes; retro/README.md, "TT 2022-2026"): facts only, no new encoding. The kind is DURABLE again from the
+FY2021 10-K, whose risk factors no longer use the word cyclical (the same rule, read on the latest 10-K; label only).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a print in a print's week. A
 print on a Friday dates its own week: its 8-K was accepted before the open or during the session, so it is public before that close.
 
@@ -56,6 +59,7 @@ Usage
   python3 retro/build_tt.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_tt.py --weekly 2014-01-01 2017-12-31      # 209 dates, 2014-01-03 .. 2017-12-29
   python3 retro/build_tt.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
+  python3 retro/build_tt.py --weekly 2022-01-01 2026-12-18      # 259 dates, 2022-01-07 .. 2026-12-18 (one call: a split by year adds part weeks)
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TT/20*/ --no-index
 """
 import argparse

@@ -6502,6 +6502,16 @@
     "note": "a later name or business of the company listed as NYSE: IR in 2008-2009 (NOT before 2020-06-18): a subsidiary that filed for Chapter 11 that day; first in its filings of 2018-2021 in the 8-K of 2020-06-18 (accepted 06:30 ET, before the open); no other ticker's fact sheet, builder or template contains it"
    },
    {
+    "term": "Nuvolo",
+    "first_seen": "2023-10-02",
+    "note": "a later purchase of the company listed as NYSE: IR in 2008-2009 (NOT before 2023-10-02): workplace software; first in its filings of 2022-2026 in the 8-K of 2023-10-02 (accepted 06:43 ET, before the open); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Stellar Energy",
+    "first_seen": "2025-12-03",
+    "note": "a later purchase of the company listed as NYSE: IR in 2008-2009 (NOT before 2025-12-03): data center cooling; first in its filings of 2022-2026 in the 8-K of 2025-12-02 (accepted 16:32 ET, after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
     "term": "Beovu",
     "first_seen": "2019-10-08",
     "approx": true,

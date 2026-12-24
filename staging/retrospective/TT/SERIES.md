@@ -736,3 +736,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $194.34 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.4% | +21.5pp | -1.2% | ✗ |
 | 2021-12-23 | $197.30 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.7% | +22.3pp | -2.0% | ✗ |
 | 2021-12-31 | $202.03 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.5% | +20.7pp | -3.7% | ✗ |
+| 2022-01-07 | $189.27 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.80 | 25.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.1% | +26.9pp | +3.4% | ✗ |
+| 2022-01-14 | $180.00 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.80 | 7.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.9% | +34.5pp | +9.4% | ✗ |
+| 2022-01-21 | $174.98 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.68 | 5.52x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.5% | +32.4pp | +13.3% | ✗ |
+| 2022-01-28 | $172.17 | Trane Technologies plc, Q3 2021 results | 2.00 | -1.60 | 4.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +49.4% | +36.2pp | +16.0% | ✗ |
+| 2022-02-01 | $167.18 | Trane Technologies plc, Q4 and full-year 2021 results | 2.15 | -0.50 | 1.40x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +65.3% | +54.5pp | +20.2% | ✗ |
+| 2022-02-11 | $152.18 | Trane Technologies plc, Q4 and full-year 2021 results | 2.15 | -0.05 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +84.7% | +68.0pp | +33.5% | ✗ |
+| 2022-02-18 | $152.33 | Trane Technologies plc, Q4 and full-year 2021 results | 2.15 | -0.05 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +82.4% | +64.4pp | +34.5% | ✗ |
+| 2022-02-25 | $154.73 | Trane Technologies plc, Q4 and full-year 2021 results | 2.15 | -0.12 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +85.8% | +66.8pp | +33.4% | ✗ |
+| 2022-03-04 | $151.31 | Trane Technologies plc, Q4 and full-year 2021 results | 2.15 | -0.02 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +94.3% | +72.8pp | +37.9% | ✗ |
+| 2022-03-11 | $148.83 | Trane Technologies plc, Q4 and full-year 2021 results | 2.15 | +0.06 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +94.0% | +69.2pp | +41.5% | ✓ |
+| 2022-03-18 | $158.72 | Trane Technologies plc, Q4 and full-year 2021 results | 2.15 | -0.23 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +87.5% | +69.2pp | +34.0% | ✗ |
+| 2022-03-25 | $155.58 | Trane Technologies plc, Q4 and full-year 2021 results | 2.15 | -0.13 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +96.3% | +78.6pp | +38.2% | ✗ |
+| 2022-04-01 | $154.85 | Trane Technologies plc, Q4 and full-year 2021 results | 2.15 | -0.12 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +95.4% | +77.2pp | +40.2% | ✗ |
+| 2022-04-08 | $149.80 | Trane Technologies plc, Q4 and full-year 2021 results | 2.15 | +0.04 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +106.7% | +87.9pp | +46.5% | ✗ |
+| 2022-04-14 | $148.05 | Trane Technologies plc, Q4 and full-year 2021 results | 2.15 | +0.09 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +104.5% | +84.8pp | +49.7% | ✓ |
+| 2022-04-22 | $148.89 | Trane Technologies plc, Q4 and full-year 2021 results | 2.15 | +0.06 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +99.5% | +79.1pp | +50.6% | ✓ |
+| 2022-04-29 | $139.89 | Trane Technologies plc, Q4 and full-year 2021 results | 2.15 | +0.34 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +119.3% | +92.3pp | +61.9% | ✓ |
+| 2022-05-05 | $136.69 | Trane Technologies plc, Q1 2022 results | 2.15 | +0.31 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +137.9% | +111.1pp | +67.4% | ✓ |
+| 2022-05-13 | $137.98 | Trane Technologies plc, Q1 2022 results | 2.15 | +0.27 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +141.0% | +108.0pp | +68.3% | ✓ |
+| 2022-05-20 | $130.72 | Trane Technologies plc, Q1 2022 results | 2.15 | +0.51 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +157.6% | +118.2pp | +80.0% | ✓ |
+| 2022-05-27 | $140.50 | Trane Technologies plc, Q1 2022 results | 2.15 | +0.19 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +144.7% | +114.0pp | +69.6% | ✓ |
+| 2022-06-03 | $138.44 | Trane Technologies plc, Q1 2022 results | 2.15 | +0.25 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +136.0% | +104.2pp | +74.2% | ✓ |
+| 2022-06-10 | $130.21 | Trane Technologies plc, Q1 2022 results | 2.15 | +0.54 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +154.3% | +113.5pp | +87.4% | ✓ |
+| 2022-06-17 | $120.97 | Trane Technologies plc, Q1 2022 results | 2.15 | +0.74 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +182.2% | +129.5pp | +104.2% | ✓ |
+| 2022-06-24 | $131.49 | Trane Technologies plc, Q1 2022 results | 2.15 | +0.49 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +161.7% | +119.2pp | +89.7% | ✓ |
+| 2022-07-01 | $131.37 | Trane Technologies plc, Q1 2022 results | 2.15 | +0.49 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +149.2% | +102.7pp | +92.0% | ✓ |
+| 2022-07-08 | $131.08 | Trane Technologies plc, Q1 2022 results | 2.15 | +0.50 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +159.0% | +112.7pp | +94.2% | ✓ |
+| 2022-07-15 | $129.56 | Trane Technologies plc, Q1 2022 results | 2.15 | +0.55 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +167.8% | +118.6pp | +98.7% | ✓ |
+| 2022-07-22 | $139.22 | Trane Technologies plc, Q1 2022 results | 2.15 | +0.23 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +146.5% | +102.7pp | +86.9% | ✓ |
+| 2022-07-29 | $146.99 | Trane Technologies plc, Q1 2022 results | 2.15 | +0.00 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +129.9% | +94.4pp | +78.9% | ✗ |
+| 2022-08-04 | $154.87 | Trane Technologies plc, Q2 2022 results | 2.15 | -0.10 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +109.5% | +77.6pp | +71.2% | ✗ |
+| 2022-08-12 | $163.56 | Trane Technologies plc, Q2 2022 results | 2.15 | -0.33 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +107.2% | +79.2pp | +63.7% | ✗ |
+| 2022-08-19 | $163.71 | Trane Technologies plc, Q2 2022 results | 2.15 | -0.35 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +115.6% | +79.9pp | +65.3% | ✗ |
+| 2022-08-26 | $155.57 | Trane Technologies plc, Q2 2022 results | 2.15 | -0.11 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +129.3% | +87.6pp | +75.9% | ✗ |
+| 2022-09-02 | $155.43 | Trane Technologies plc, Q2 2022 results | 2.15 | -0.11 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +136.1% | +89.0pp | +77.8% | ✗ |
+| 2022-09-09 | $163.83 | Trane Technologies plc, Q2 2022 results | 2.15 | -0.35 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +114.5% | +76.9pp | +70.2% | ✗ |
+| 2022-09-16 | $155.69 | Trane Technologies plc, Q2 2022 results | 2.15 | -0.11 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +140.9% | +91.9pp | +81.1% | ✗ |
+| 2022-09-23 | $147.58 | Trane Technologies plc, Q2 2022 results | 2.15 | +0.15 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +166.7% | +108.2pp | +93.4% | ✓ |
+| 2022-09-30 | $144.81 | Trane Technologies plc, Q2 2022 results | 2.15 | +0.23 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +172.7% | +108.3pp | +99.7% | ✓ |
+| 2022-10-07 | $146.36 | Trane Technologies plc, Q2 2022 results | 2.15 | +0.19 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +170.9% | +110.7pp | +100.1% | ✓ |
+| 2022-10-14 | $142.00 | Trane Technologies plc, Q2 2022 results | 2.15 | +0.33 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +189.5% | +122.4pp | +109.0% | ✓ |
+| 2022-10-21 | $144.86 | Trane Technologies plc, Q2 2022 results | 2.15 | +0.23 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +181.0% | +121.4pp | +107.6% | ✓ |
+| 2022-10-28 | $160.94 | Trane Technologies plc, Q2 2022 results | 2.15 | -0.25 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +147.9% | +95.1pp | +89.4% | ✗ |
+| 2022-11-03 | $164.78 | Trane Technologies plc, Q3 2022 results | 2.15 | -0.22 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +132.0% | +74.5pp | +86.9% | ✗ |
+| 2022-11-11 | $176.08 | Trane Technologies plc, Q3 2022 results | 2.15 | -0.70 | 1.51x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +139.2% | +85.5pp | +77.1% | ✗ |
+| 2022-11-18 | $176.24 | Trane Technologies plc, Q3 2022 results | 2.15 | -0.61 | 1.52x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +135.7% | +83.8pp | +79.0% | ✗ |
+| 2022-11-25 | $178.95 | Trane Technologies plc, Q3 2022 results | 2.15 | -0.70 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +134.4% | +82.6pp | +78.2% | ✗ |
+| 2022-12-02 | $179.01 | Trane Technologies plc, Q3 2022 results | 2.15 | -0.71 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +134.8% | +83.1pp | +80.1% | ✗ |
+| 2022-12-09 | $175.26 | Trane Technologies plc, Q3 2022 results | 2.15 | -0.54 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +132.8% | +75.6pp | +86.0% | ✗ |
+| 2022-12-16 | $170.36 | Trane Technologies plc, Q3 2022 results | 2.15 | -0.35 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +137.6% | +76.2pp | +93.2% | ✗ |
+| 2022-12-23 | $169.95 | Trane Technologies plc, Q3 2022 results | 2.15 | -0.34 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +125.9% | +67.0pp | +95.3% | ✗ |
+| 2022-12-30 | $168.09 | Trane Technologies plc, Q3 2022 results | 2.15 | -0.29 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +124.4% | +67.0pp | +98.7% | ✗ |
+| 2023-01-06 | $178.50 | Trane Technologies plc, Q3 2022 results | 2.15 | -0.68 | 1.59x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +118.4% | +61.5pp | +88.3% | ✗ |
+| 2023-01-13 | $183.31 | Trane Technologies plc, Q3 2022 results | 2.15 | -0.94 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +109.1% | +59.8pp | +84.8% | ✗ |
+| 2023-01-20 | $169.88 | Trane Technologies plc, Q3 2022 results | 2.15 | -0.32 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +132.8% | +78.4pp | +100.7% | ✗ |
+| 2023-01-27 | $177.03 | Trane Technologies plc, Q3 2022 results | 2.15 | -0.60 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +111.3% | +60.1pp | +94.2% | ✗ |
+| 2023-02-03 | $186.30 | Trane Technologies plc, Q4 and full-year 2022 results | 2.15 | -0.36 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +96.9% | +48.6pp | +85.6% | ✗ |
+| 2023-02-10 | $183.14 | Trane Technologies plc, Q4 and full-year 2022 results | 2.15 | -0.29 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +100.3% | +48.7pp | +89.7% | ✗ |
+| 2023-02-17 | $184.18 | Trane Technologies plc, Q4 and full-year 2022 results | 2.15 | -0.31 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +100.7% | +47.6pp | +89.6% | ✗ |
+| 2023-02-24 | $181.70 | Trane Technologies plc, Q4 and full-year 2022 results | 2.15 | -0.25 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +94.4% | +40.3pp | +93.0% | ✗ |
+| 2023-03-03 | $194.11 | Trane Technologies plc, Q4 and full-year 2022 results | 2.15 | -0.54 | 1.59x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +81.3% | +33.4pp | +81.3% | ✗ |
+| 2023-03-10 | $186.18 | Trane Technologies plc, Q4 and full-year 2022 results | 2.15 | -0.35 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +85.3% | +36.4pp | +89.6% | ✗ |
+| 2023-03-17 | $177.53 | Trane Technologies plc, Q4 and full-year 2022 results | 2.15 | -0.15 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +101.4% | +52.8pp | +99.5% | ✗ |
+| 2023-03-24 | $182.07 | Trane Technologies plc, Q4 and full-year 2022 results | 2.15 | -0.25 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +100.0% | +51.4pp | +95.1% | ✗ |
+| 2023-03-31 | $183.98 | Trane Technologies plc, Q4 and full-year 2022 results | 2.15 | -0.30 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +84.0% | +44.9pp | +93.5% | ✗ |
+| 2023-04-06 | $170.68 | Trane Technologies plc, Q4 and full-year 2022 results | 2.15 | +0.02 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +90.2% | +63.3pp | +109.0% | ✗ |
+| 2023-04-14 | $174.98 | Trane Technologies plc, Q4 and full-year 2022 results | 2.15 | -0.09 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +102.3% | +68.3pp | +104.2% | ✗ |
+| 2023-04-21 | $176.93 | Trane Technologies plc, Q4 and full-year 2022 results | 2.15 | -0.12 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +85.9% | +57.9pp | +102.4% | ✗ |
+| 2023-04-28 | $185.81 | Trane Technologies plc, Q4 and full-year 2022 results | 2.15 | -0.34 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +92.6% | +56.8pp | +93.2% | ✗ |
+| 2023-05-04 | $176.00 | Trane Technologies plc, Q1 2023 results | 2.30 | +0.10 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +130.8% | +87.4pp | +104.7% | ✗ |
+| 2023-05-12 | $177.73 | Trane Technologies plc, Q1 2023 results | 2.30 | +0.06 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +137.8% | +92.8pp | +103.7% | ✗ |
+| 2023-05-19 | $173.28 | Trane Technologies plc, Q1 2023 results | 2.30 | +0.15 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +152.4% | +107.0pp | +110.1% | ✗ |
+| 2023-05-26 | $166.80 | Trane Technologies plc, Q1 2023 results | 2.30 | +0.30 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +157.7% | +116.5pp | +119.2% | ✓ |
+| 2023-06-02 | $173.01 | Trane Technologies plc, Q1 2023 results | 2.30 | +0.16 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +152.1% | +110.3pp | +112.5% | ✗ |
+| 2023-06-09 | $176.23 | Trane Technologies plc, Q1 2023 results | 2.30 | +0.08 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +146.6% | +103.8pp | +109.8% | ✗ |
+| 2023-06-16 | $187.06 | Trane Technologies plc, Q1 2023 results | 2.30 | -0.17 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +131.7% | +91.7pp | +98.7% | ✗ |
+| 2023-06-23 | $186.16 | Trane Technologies plc, Q1 2023 results | 2.30 | -0.16 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +133.0% | +91.2pp | +100.4% | ✗ |
+| 2023-06-30 | $191.26 | Trane Technologies plc, Q1 2023 results | 2.30 | -0.27 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +132.2% | +89.7pp | +96.1% | ✗ |
+| 2023-07-07 | $189.19 | Trane Technologies plc, Q1 2023 results | 2.30 | -0.23 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +133.3% | +88.6pp | +99.1% | ✗ |
+| 2023-07-14 | $196.31 | Trane Technologies plc, Q1 2023 results | 2.30 | -0.39 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +127.2% | +85.0pp | +92.9% | ✗ |
+| 2023-07-21 | $193.89 | Trane Technologies plc, Q1 2023 results | 2.30 | -0.33 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +131.7% | +89.5pp | +96.4% | ✗ |
+| 2023-07-28 | $198.56 | Trane Technologies plc, Q1 2023 results | 2.30 | -0.45 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +141.4% | +98.9pp | +93.0% | ✗ |
+| 2023-08-03 | $205.25 | Trane Technologies plc, Q2 2023 results | 2.15 | -0.50 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +117.3% | +75.7pp | +87.8% | ✗ |
+| 2023-08-11 | $203.16 | Trane Technologies plc, Q2 2023 results | 2.15 | -0.44 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +114.0% | +68.2pp | +90.8% | ✗ |
+| 2023-08-18 | $196.95 | Trane Technologies plc, Q2 2023 results | 2.15 | -0.31 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +121.2% | +70.6pp | +97.7% | ✗ |
+| 2023-08-25 | $202.58 | Trane Technologies plc, Q2 2023 results | 2.15 | -0.43 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +110.5% | +61.3pp | +93.0% | ✗ |
+| 2023-09-01 | $205.23 | Trane Technologies plc, Q2 2023 results | 2.15 | -0.49 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +105.4% | +59.4pp | +91.1% | ✗ |
+| 2023-09-08 | $205.94 | Trane Technologies plc, Q2 2023 results | 2.15 | -0.51 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +104.8% | +56.1pp | +91.0% | ✗ |
+| 2023-09-15 | $202.49 | Trane Technologies plc, Q2 2023 results | 2.15 | -0.43 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +102.2% | +50.3pp | +94.8% | ✗ |
+| 2023-09-22 | $200.45 | Trane Technologies plc, Q2 2023 results | 2.15 | -0.38 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +106.8% | +48.6pp | +97.0% | ✗ |
+| 2023-09-29 | $202.91 | Trane Technologies plc, Q2 2023 results | 2.15 | -0.43 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +107.6% | +49.0pp | +94.9% | ✗ |
+| 2023-10-06 | $204.30 | Trane Technologies plc, Q2 2023 results | 2.15 | -0.50 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +111.3% | +51.6pp | +93.9% | ✗ |
+| 2023-10-13 | $204.69 | Trane Technologies plc, Q2 2023 results | 2.15 | -0.50 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +108.0% | +51.0pp | +93.8% | ✗ |
+| 2023-10-20 | $187.27 | Trane Technologies plc, Q2 2023 results | 2.15 | -0.10 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +127.1% | +64.3pp | +112.0% | ✗ |
+| 2023-10-27 | $184.69 | Trane Technologies plc, Q2 2023 results | 2.15 | -0.05 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +135.6% | +65.3pp | +115.3% | ✗ |
+| 2023-11-02 | $213.11 | Trane Technologies plc, Q3 2023 results | 2.30 | -0.45 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +113.8% | +52.1pp | +87.0% | ✗ |
+| 2023-11-10 | $225.48 | Trane Technologies plc, Q3 2023 results | 2.30 | -0.67 | 2.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +95.3% | +37.4pp | +77.2% | ✗ |
+| 2023-11-17 | $228.62 | Trane Technologies plc, Q3 2023 results | 2.30 | -0.80 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +84.0% | +33.2pp | +74.8% | ✗ |
+| 2023-11-24 | $228.56 | Trane Technologies plc, Q3 2023 results | 2.30 | -0.80 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +82.4% | +32.4pp | +74.8% | ✗ |
+| 2023-12-01 | $227.53 | Trane Technologies plc, Q3 2023 results | 2.30 | -0.79 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +83.0% | +31.7pp | +75.6% | ✗ |
+| 2023-12-08 | $234.00 | Trane Technologies plc, Q3 2023 results | 2.30 | -0.86 | 3.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +72.4% | +20.8pp | +70.7% | ✗ |
+| 2023-12-15 | $239.92 | Trane Technologies plc, Q3 2023 results | 2.30 | -0.92 | 3.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +67.2% | +19.5pp | +66.4% | ✗ |
+| 2023-12-22 | $242.40 | Trane Technologies plc, Q3 2023 results | 2.30 | -0.94 | 4.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +63.4% | +15.8pp | +64.8% | ✗ |
+| 2023-12-29 | $243.90 | Trane Technologies plc, Q3 2023 results | 2.30 | -0.96 | 4.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +64.2% | +16.4pp | +63.9% | ✗ |
+| 2024-01-05 | $240.56 | Trane Technologies plc, Q3 2023 results | 2.30 | -0.92 | 3.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +65.1% | +15.1pp | +66.3% | ✗ |
+| 2024-01-12 | $246.15 | Trane Technologies plc, Q3 2023 results | 2.30 | -0.98 | 4.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +59.1% | +10.3pp | +62.5% | ✗ |
+| 2024-01-19 | $248.92 | Trane Technologies plc, Q3 2023 results | 2.30 | -1.00 | 5.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.0% | +12.6pp | +60.7% | ✗ |
+| 2024-01-26 | $251.51 | Trane Technologies plc, Q3 2023 results | 2.30 | -1.03 | 5.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.2% | +14.1pp | +59.0% | ✗ |
+| 2024-02-02 | $276.78 | Trane Technologies plc, Q4 and full-year 2023 results | 2.15 | -1.18 | 4.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.8% | +12.2pp | +44.8% | ✗ |
+| 2024-02-09 | $275.44 | Trane Technologies plc, Q4 and full-year 2023 results | 2.15 | -1.16 | 4.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +69.2% | +27.9pp | +46.1% | ✗ |
+| 2024-02-16 | $272.17 | Trane Technologies plc, Q4 and full-year 2023 results | 2.15 | -1.13 | 4.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +73.2% | +33.9pp | +48.5% | ✗ |
+| 2024-02-23 | $281.82 | Trane Technologies plc, Q4 and full-year 2023 results | 2.15 | -1.21 | 5.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +65.4% | +28.2pp | +44.1% | ✗ |
+| 2024-03-01 | $285.98 | Trane Technologies plc, Q4 and full-year 2023 results | 2.15 | -1.24 | 6.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.5% | +27.0pp | +42.7% | ✗ |
+| 2024-03-08 | $284.85 | Trane Technologies plc, Q4 and full-year 2023 results | 2.15 | -1.23 | 6.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.8% | +16.6pp | +44.0% | ✗ |
+| 2024-03-15 | $291.41 | Trane Technologies plc, Q4 and full-year 2023 results | 2.15 | -1.28 | 8.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.1% | +14.7pp | +41.3% | ✗ |
+| 2024-03-22 | $300.29 | Trane Technologies plc, Q4 and full-year 2023 results | 2.15 | -1.35 | 14.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.8% | +11.6pp | +37.6% | ✗ |
+| 2024-03-28 | $300.20 | Trane Technologies plc, Q4 and full-year 2023 results | 2.15 | -1.34 | 13.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.8% | +14.8pp | +38.2% | ✗ |
+| 2024-04-05 | $304.67 | Trane Technologies plc, Q4 and full-year 2023 results | 2.15 | -1.37 | 20.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.3% | +13.0pp | +36.7% | ✗ |
+| 2024-04-12 | $296.96 | Trane Technologies plc, Q4 and full-year 2023 results | 2.15 | -1.31 | 10.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.0% | +23.1pp | +41.0% | ✗ |
+| 2024-04-19 | $288.27 | Trane Technologies plc, Q4 and full-year 2023 results | 2.15 | -1.24 | 6.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.4% | +21.0pp | +46.1% | ✗ |
+| 2024-04-26 | $304.53 | Trane Technologies plc, Q4 and full-year 2023 results | 2.15 | -1.36 | 19.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +61.8% | +18.5pp | +39.2% | ✗ |
+| 2024-05-01 | $314.98 | Trane Technologies plc, Q1 2024 results | 2.30 | -1.19 | 21.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.5% | +9.5pp | +35.2% | ✗ |
+| 2024-05-10 | $331.98 | Trane Technologies plc, Q1 2024 results | 2.30 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.3% | -2.1pp | +28.8% | ✗ |
+| 2024-05-17 | $328.64 | Trane Technologies plc, Q1 2024 results | 2.30 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.9% | +1.6pp | +30.4% | ✗ |
+| 2024-05-24 | $337.92 | Trane Technologies plc, Q1 2024 results | 2.30 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.4% | -8.2pp | +27.0% | ✗ |
+| 2024-05-31 | $327.46 | Trane Technologies plc, Q1 2024 results | 2.30 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.8% | -6.4pp | +31.1% | ✗ |
+| 2024-06-07 | $319.03 | Trane Technologies plc, Q1 2024 results | 2.30 | -1.20 | 33.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.3% | +4.4pp | +34.8% | ✗ |
+| 2024-06-14 | $329.64 | Trane Technologies plc, Q1 2024 results | 2.30 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.0% | +1.7pp | +30.7% | ✗ |
+| 2024-06-21 | $334.12 | Trane Technologies plc, Q1 2024 results | 2.30 | -1.31 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.7% | +6.8pp | +29.2% | ✗ |
+| 2024-06-28 | $328.93 | Trane Technologies plc, Q1 2024 results | 2.30 | -1.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.3% | +10.6pp | +31.5% | ✗ |
+| 2024-07-05 | $331.68 | Trane Technologies plc, Q1 2024 results | 2.30 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.1% | +9.2pp | +30.7% | ✗ |
+| 2024-07-12 | $343.81 | Trane Technologies plc, Q1 2024 results | 2.30 | -1.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.4% | +4.0pp | +26.3% | ✗ |
+| 2024-07-19 | $330.14 | Trane Technologies plc, Q1 2024 results | 2.30 | -1.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.4% | +6.3pp | +31.8% | ✗ |
+| 2024-07-26 | $329.71 | Trane Technologies plc, Q1 2024 results | 2.30 | -1.25 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.9% | +9.5pp | +32.1% | ✗ |
+| 2024-08-01 | $333.33 | Trane Technologies plc, Q2 2024 results | 2.30 | -1.16 | 27.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.5% | -1.8pp | +30.7% | ✗ |
+| 2024-08-09 | $332.68 | Trane Technologies plc, Q2 2024 results | 2.30 | -1.15 | 24.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.0% | -0.9pp | +31.2% | ✗ |
+| 2024-08-16 | $341.30 | Trane Technologies plc, Q2 2024 results | 2.30 | -1.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.6% | -0.1pp | +28.2% | ✗ |
+| 2024-08-23 | $352.91 | Trane Technologies plc, Q2 2024 results | 2.30 | -1.31 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.4% | -8.5pp | +24.2% | ✓ |
+| 2024-08-30 | $361.66 | Trane Technologies plc, Q2 2024 results | 2.30 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.0% | -13.1pp | +21.3% | ✓ |
+| 2024-09-06 | $342.07 | Trane Technologies plc, Q2 2024 results | 2.30 | -1.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.9% | -12.3pp | +28.4% | ✗ |
+| 2024-09-13 | $364.23 | Trane Technologies plc, Q2 2024 results | 2.30 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.4% | -15.2pp | +20.8% | ✓ |
+| 2024-09-20 | $384.93 | Trane Technologies plc, Q2 2024 results | 2.30 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.2% | -23.4pp | +14.4% | ✓ |
+| 2024-09-27 | $383.95 | Trane Technologies plc, Q2 2024 results | 2.30 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.1% | -17.4pp | +14.9% | ✓ |
+| 2024-10-04 | $388.36 | Trane Technologies plc, Q2 2024 results | 2.30 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.2% | -15.7pp | +13.8% | ✓ |
+| 2024-10-11 | $399.86 | Trane Technologies plc, Q2 2024 results | 2.30 | -1.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.0% | -15.9pp | +10.7% | ✓ |
+| 2024-10-18 | $402.54 | Trane Technologies plc, Q2 2024 results | 2.30 | -1.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.7% | -17.4pp | +10.2% | ✓ |
+| 2024-10-25 | $392.57 | Trane Technologies plc, Q2 2024 results | 2.30 | -1.59 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.1% | -18.7pp | +13.2% | ✓ |
+| 2024-10-31 | $370.16 | Trane Technologies plc, Q3 2024 results | 2.15 | -1.47 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.6% | -22.9pp | +20.1% | ✓ |
+| 2024-11-08 | $410.58 | Trane Technologies plc, Q3 2024 results | 2.15 | -1.72 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.5% | -25.9pp | +8.2% | ✓ |
+| 2024-11-15 | $407.49 | Trane Technologies plc, Q3 2024 results | 2.15 | -1.72 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.2% | -27.1pp | +9.0% | ✓ |
+| 2024-11-22 | $417.49 | Trane Technologies plc, Q3 2024 results | 2.15 | -1.72 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.8% | -24.2pp | +6.3% | ✓ |
+| 2024-11-29 | $416.22 | Trane Technologies plc, Q3 2024 results | 2.15 | -1.72 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.8% | -24.1pp | +6.6% | ✓ |
+| 2024-12-06 | $412.18 | Trane Technologies plc, Q3 2024 results | 2.15 | -1.72 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.2% | -18.1pp | +7.7% | ✓ |
+| 2024-12-13 | $399.36 | Trane Technologies plc, Q3 2024 results | 2.15 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.0% | -17.2pp | +11.2% | ✓ |
+| 2024-12-20 | $377.11 | Trane Technologies plc, Q3 2024 results | 2.15 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.0% | -18.7pp | +17.8% | ✓ |
+| 2024-12-27 | $373.53 | Trane Technologies plc, Q3 2024 results | 2.15 | -1.44 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +19.1% | - |
+| 2025-01-03 | $381.11 | Trane Technologies plc, Q3 2024 results | 2.15 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +16.9% | - |
+| 2025-01-10 | $377.12 | Trane Technologies plc, Q3 2024 results | 2.15 | -1.47 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +18.5% | - |
+| 2025-01-17 | $389.19 | Trane Technologies plc, Q3 2024 results | 2.15 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +15.2% | - |
+| 2025-01-24 | $400.86 | Trane Technologies plc, Q3 2024 results | 2.15 | -1.71 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +12.1% | - |
+| 2025-01-31 | $362.75 | Trane Technologies plc, Q4 and full-year 2024 results | 2.15 | -1.16 | 3.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +24.1% | - |
+| 2025-02-07 | $356.14 | Trane Technologies plc, Q4 and full-year 2024 results | 2.15 | -1.11 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +26.5% | - |
+| 2025-02-14 | $363.26 | Trane Technologies plc, Q4 and full-year 2024 results | 2.15 | -1.16 | 3.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +23.9% | - |
+| 2025-02-21 | $354.83 | Trane Technologies plc, Q4 and full-year 2024 results | 2.15 | -1.10 | 2.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +26.8% | - |
+| 2025-02-28 | $353.70 | Trane Technologies plc, Q4 and full-year 2024 results | 2.15 | -1.09 | 2.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +27.1% | - |
+| 2025-03-07 | $344.76 | Trane Technologies plc, Q4 and full-year 2024 results | 2.15 | -1.00 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +30.4% | - |
+| 2025-03-14 | $347.80 | Trane Technologies plc, Q4 and full-year 2024 results | 2.15 | -1.04 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +29.5% | - |
+| 2025-03-21 | $347.14 | Trane Technologies plc, Q4 and full-year 2024 results | 2.15 | -1.03 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +29.9% | - |
+| 2025-03-28 | $332.00 | Trane Technologies plc, Q4 and full-year 2024 results | 2.15 | -0.86 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +36.1% | - |
+| 2025-04-04 | $318.11 | Trane Technologies plc, Q4 and full-year 2024 results | 2.15 | -0.56 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +42.3% | - |
+| 2025-04-11 | $345.81 | Trane Technologies plc, Q4 and full-year 2024 results | 2.15 | -1.01 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +30.9% | - |
+| 2025-04-17 | $333.16 | Trane Technologies plc, Q4 and full-year 2024 results | 2.15 | -0.87 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +35.7% | - |
+| 2025-04-25 | $347.97 | Trane Technologies plc, Q4 and full-year 2024 results | 2.15 | -1.04 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +29.7% | - |
+| 2025-05-01 | $392.62 | Trane Technologies plc, Q1 2025 results | 2.15 | -1.35 | 6.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +14.7% | - |
+| 2025-05-09 | $404.73 | Trane Technologies plc, Q1 2025 results | 2.15 | -1.42 | 8.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +11.0% | - |
+| 2025-05-16 | $429.09 | Trane Technologies plc, Q1 2025 results | 2.15 | -1.57 | 35.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +4.6% | - |
+| 2025-05-23 | $423.29 | Trane Technologies plc, Q1 2025 results | 2.15 | -1.53 | 20.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +6.0% | - |
+| 2025-05-30 | $430.27 | Trane Technologies plc, Q1 2025 results | 2.15 | -1.57 | 41.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +4.2% | - |
+| 2025-06-06 | $428.93 | Trane Technologies plc, Q1 2025 results | 2.15 | -1.55 | 34.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +4.4% | - |
+| 2025-06-13 | $421.39 | Trane Technologies plc, Q1 2025 results | 2.15 | -1.49 | 16.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +6.2% | - |
+| 2025-06-20 | $419.70 | Trane Technologies plc, Q1 2025 results | 2.15 | -1.48 | 14.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +6.4% | - |
+| 2025-06-27 | $432.29 | Trane Technologies plc, Q1 2025 results | 2.15 | -1.56 | 49.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +3.0% | - |
+| 2025-07-03 | $437.39 | Trane Technologies plc, Q1 2025 results | 2.15 | -1.58 | 110.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.5% | - |
+| 2025-07-11 | $437.50 | Trane Technologies plc, Q1 2025 results | 2.15 | -1.58 | 115.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.1% | - |
+| 2025-07-18 | $447.33 | Trane Technologies plc, Q1 2025 results | 2.15 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -1.5% | - |
+| 2025-07-25 | $472.07 | Trane Technologies plc, Q1 2025 results | 2.15 | -1.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -7.0% | - |
+| 2025-07-31 | $438.08 | Trane Technologies plc, Q2 2025 results | 2.00 | -1.65 | 28.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +0.1% | - |
+| 2025-08-08 | $430.09 | Trane Technologies plc, Q2 2025 results | 2.00 | -1.60 | 15.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.4% | - |
+| 2025-08-15 | $423.43 | Trane Technologies plc, Q2 2025 results | 2.00 | -1.56 | 11.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +2.4% | - |
+| 2025-08-22 | $424.11 | Trane Technologies plc, Q2 2025 results | 2.00 | -1.55 | 10.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.9% | - |
+| 2025-08-29 | $415.60 | Trane Technologies plc, Q2 2025 results | 2.00 | -1.50 | 7.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +3.7% | - |
+| 2025-09-05 | $413.83 | Trane Technologies plc, Q2 2025 results | 2.00 | -1.49 | 7.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +3.9% | - |
+| 2025-09-12 | $400.77 | Trane Technologies plc, Q2 2025 results | 2.00 | -1.41 | 4.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +7.1% | - |
+| 2025-09-19 | $406.58 | Trane Technologies plc, Q2 2025 results | 2.00 | -1.44 | 5.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +5.7% | - |
+| 2025-09-26 | $415.23 | Trane Technologies plc, Q2 2025 results | 2.00 | -1.49 | 6.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +3.3% | - |
+| 2025-10-03 | $424.09 | Trane Technologies plc, Q2 2025 results | 2.00 | -1.54 | 8.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +0.5% | - |
+| 2025-10-10 | $414.14 | Trane Technologies plc, Q2 2025 results | 2.00 | -1.48 | 5.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.8% | - |
+| 2025-10-17 | $415.82 | Trane Technologies plc, Q2 2025 results | 2.00 | -1.48 | 6.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +0.2% | - |
+| 2025-10-24 | $425.87 | Trane Technologies plc, Q2 2025 results | 2.00 | -1.54 | 8.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -3.4% | - |
+| 2025-10-31 | $448.65 | Trane Technologies plc, Q3 2025 results | 2.15 | -1.58 | 34.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -9.2% | - |
+| 2025-11-07 | $434.50 | Trane Technologies plc, Q3 2025 results | 2.15 | -1.48 | 11.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -6.2% | - |
+| 2025-11-14 | $418.16 | Trane Technologies plc, Q3 2025 results | 2.15 | -1.38 | 6.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -3.2% | - |
+| 2025-11-21 | $410.10 | Trane Technologies plc, Q3 2025 results | 2.15 | -1.33 | 4.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -1.1% | - |
+| 2025-11-28 | $421.48 | Trane Technologies plc, Q3 2025 results | 2.15 | -1.40 | 6.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -3.8% | - |
+| 2025-12-05 | $401.43 | Trane Technologies plc, Q3 2025 results | 2.15 | -1.28 | 3.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -0.8% | - |
+| 2025-12-12 | $391.19 | Trane Technologies plc, Q3 2025 results | 2.15 | -1.20 | 3.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +0.6% | - |
+| 2025-12-19 | $389.84 | Trane Technologies plc, Q3 2025 results | 2.15 | -1.19 | 2.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.7% | - |
+| 2025-12-26 | $392.59 | Trane Technologies plc, Q3 2025 results | 2.15 | -1.21 | 2.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $398.00 | Trane Technologies plc, Q3 2025 results | 2.15 | -1.24 | 3.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $381.70 | Trane Technologies plc, Q3 2025 results | 2.15 | -1.11 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $389.53 | Trane Technologies plc, Q3 2025 results | 2.15 | -1.18 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $386.22 | Trane Technologies plc, Q3 2025 results | 2.15 | -1.15 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $420.58 | Trane Technologies plc, Q4 and full-year 2025 results | 2.00 | -1.18 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $454.76 | Trane Technologies plc, Q4 and full-year 2025 results | 2.00 | -1.40 | 3.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $465.27 | Trane Technologies plc, Q4 and full-year 2025 results | 2.00 | -1.46 | 4.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $467.12 | Trane Technologies plc, Q4 and full-year 2025 results | 2.00 | -1.47 | 4.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $462.32 | Trane Technologies plc, Q4 and full-year 2025 results | 2.00 | -1.44 | 3.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $423.13 | Trane Technologies plc, Q4 and full-year 2025 results | 2.00 | -1.17 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $422.40 | Trane Technologies plc, Q4 and full-year 2025 results | 2.00 | -1.17 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $410.36 | Trane Technologies plc, Q4 and full-year 2025 results | 2.00 | -1.06 | 1.62x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $410.23 | Trane Technologies plc, Q4 and full-year 2025 results | 2.00 | -1.06 | 1.62x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $427.07 | Trane Technologies plc, Q4 and full-year 2025 results | 2.00 | -1.19 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $465.71 | Trane Technologies plc, Q4 and full-year 2025 results | 2.00 | -1.45 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $476.11 | Trane Technologies plc, Q4 and full-year 2025 results | 2.00 | -1.50 | 4.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $486.42 | Trane Technologies plc, Q4 and full-year 2025 results | 2.00 | -1.56 | 5.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-01 | $486.48 | Trane Technologies plc, Q1 2026 results | 2.00 | -1.52 | 5.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $466.17 | Trane Technologies plc, Q1 2026 results | 2.00 | -1.41 | 3.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $466.60 | Trane Technologies plc, Q1 2026 results | 2.00 | -1.41 | 3.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $451.02 | Trane Technologies plc, Q1 2026 results | 2.00 | -1.32 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $451.30 | Trane Technologies plc, Q1 2026 results | 2.00 | -1.31 | 2.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $456.84 | Trane Technologies plc, Q1 2026 results | 2.00 | -1.34 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $458.25 | Trane Technologies plc, Q1 2026 results | 2.00 | -1.35 | 2.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $483.40 | Trane Technologies plc, Q1 2026 results | 2.00 | -1.49 | 4.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $477.89 | Trane Technologies plc, Q1 2026 results | 2.00 | -1.46 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $478.13 | Trane Technologies plc, Q1 2026 results | 2.00 | -1.46 | 3.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $479.70 | Trane Technologies plc, Q1 2026 results | 2.00 | -1.46 | 3.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $469.98 | Trane Technologies plc, Q1 2026 results | 2.00 | -1.40 | 3.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $480.99 | Trane Technologies plc, Q1 2026 results | 2.00 | -1.46 | 3.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $454.95 | Trane Technologies plc, Q2 2026 results | 2.15 | -1.03 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $482.31 | Trane Technologies plc, Q2 2026 results | 2.15 | -1.21 | 3.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $480.20 | Trane Technologies plc, Q2 2026 results | 2.15 | -1.19 | 2.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $453.43 | Trane Technologies plc, Q2 2026 results | 2.15 | -1.01 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $448.96 | Trane Technologies plc, Q2 2026 results | 2.15 | -0.97 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-09-04 | $447.90 | Trane Technologies plc, Q2 2026 results | 2.15 | -0.96 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-09-11 | $442.52 | Trane Technologies plc, Q2 2026 results | 2.15 | -0.91 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-09-18 | $429.11 | Trane Technologies plc, Q2 2026 results | 2.15 | -0.77 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-09-25 | $454.44 | Trane Technologies plc, Q2 2026 results | 2.15 | -1.02 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $463.91 | Trane Technologies plc, Q2 2026 results | 2.15 | -1.09 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $476.98 | Trane Technologies plc, Q2 2026 results | 2.15 | -1.17 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $458.89 | Trane Technologies plc, Q2 2026 results | 2.15 | -1.04 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $444.90 | Trane Technologies plc, Q2 2026 results | 2.15 | -0.92 | 1.71x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-30 | $410.00 | Trane Technologies plc, Q3 2026 results | 2.15 | -0.43 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-06 | $401.76 | Trane Technologies plc, Q3 2026 results | 2.15 | -0.35 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-11-13 | $417.99 | Trane Technologies plc, Q3 2026 results | 2.15 | -0.52 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2026-11-20 | $386.29 | Trane Technologies plc, Q3 2026 results | 2.15 | -0.18 | 0.80x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-11-27 | $406.13 | Trane Technologies plc, Q3 2026 results | 2.15 | -0.38 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-04 | $422.35 | Trane Technologies plc, Q3 2026 results | 2.15 | -0.57 | 1.23x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2026-12-11 | $400.31 | Trane Technologies plc, Q3 2026 results | 2.15 | -0.32 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-12-18 | $396.30 | Trane Technologies plc, Q3 2026 results | 2.15 | -0.28 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
