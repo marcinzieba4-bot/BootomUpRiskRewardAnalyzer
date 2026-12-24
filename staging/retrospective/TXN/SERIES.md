@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $186.30 | Texas Instruments Incorporated, Q3 2021 results | 3.15 | -0.58 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.3% | -9.1pp | -9.7% | ✓ |
 | 2021-12-23 | $187.40 | Texas Instruments Incorporated, Q3 2021 results | 3.15 | -0.56 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.0% | -8.4pp | -10.2% | ✓ |
 | 2021-12-31 | $188.47 | Texas Instruments Incorporated, Q3 2021 results | 3.15 | -0.46 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.4% | -7.2pp | -10.7% | ✓ |
+| 2022-01-07 | $179.44 | Texas Instruments Incorporated, Q3 2021 results | 3.15 | -0.31 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.6% | -5.8pp | -6.2% | ✓ |
+| 2022-01-14 | $187.01 | Texas Instruments Incorporated, Q3 2021 results | 3.15 | -0.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.6% | -12.0pp | -10.1% | ✓ |
+| 2022-01-21 | $175.64 | Texas Instruments Incorporated, Q3 2021 results | 3.15 | -0.24 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.4% | -8.7pp | -4.4% | ✓ |
+| 2022-01-27 | $174.81 | Texas Instruments Incorporated, Q4 and full-year 2021 results | 3.15 | +0.96 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.6% | -16.6pp | -4.0% | ✗ |
+| 2022-02-04 | $171.42 | Texas Instruments Incorporated, Q4 and full-year 2021 results | 3.15 | +1.05 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.4% | -14.4pp | -2.3% | ✗ |
+| 2022-02-11 | $164.40 | Texas Instruments Incorporated, Q4 and full-year 2021 results | 3.15 | +1.25 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.8% | -11.9pp | +1.7% | ✗ |
+| 2022-02-18 | $166.74 | Texas Instruments Incorporated, Q4 and full-year 2021 results | 3.15 | +1.18 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.1% | -15.9pp | +0.0% | ✗ |
+| 2022-02-25 | $170.82 | Texas Instruments Incorporated, Q4 and full-year 2021 results | 3.15 | +1.06 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.6% | -17.4pp | -2.4% | ✗ |
+| 2022-03-04 | $169.98 | Texas Instruments Incorporated, Q4 and full-year 2021 results | 3.15 | +1.08 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +7.2% | -14.3pp | -2.0% | ✗ |
+| 2022-03-11 | $170.36 | Texas Instruments Incorporated, Q4 and full-year 2021 results | 3.15 | +1.08 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +8.0% | -16.8pp | -2.2% | ✗ |
+| 2022-03-18 | $180.10 | Texas Instruments Incorporated, Q4 and full-year 2021 results | 3.15 | +0.84 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -0.6% | -18.9pp | -7.6% | ✗ |
+| 2022-03-25 | $184.90 | Texas Instruments Incorporated, Q4 and full-year 2021 results | 3.15 | +0.71 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -2.3% | -20.0pp | -10.0% | ✗ |
+| 2022-04-01 | $182.08 | Texas Instruments Incorporated, Q4 and full-year 2021 results | 3.15 | +0.79 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +0.5% | -17.7pp | -8.8% | ✗ |
+| 2022-04-08 | $174.11 | Texas Instruments Incorporated, Q4 and full-year 2021 results | 3.15 | +0.98 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +3.0% | -15.8pp | -4.7% | ✗ |
+| 2022-04-14 | $173.66 | Texas Instruments Incorporated, Q4 and full-year 2021 results | 3.15 | +0.98 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +1.5% | -18.2pp | -4.5% | ✗ |
+| 2022-04-22 | $173.31 | Texas Instruments Incorporated, Q4 and full-year 2021 results | 3.15 | +0.99 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -0.0% | -20.4pp | -4.5% | ✗ |
+| 2022-04-28 | $175.85 | Texas Instruments Incorporated, Q1 2022 results | 3.00 | +0.43 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +6.5% | -15.4pp | -5.9% | ✗ |
+| 2022-05-06 | $167.45 | Texas Instruments Incorporated, Q1 2022 results | 3.00 | +0.60 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.7% | -15.1pp | -0.9% | ✗ |
+| 2022-05-13 | $169.74 | Texas Instruments Incorporated, Q1 2022 results | 3.00 | +0.55 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.5% | -16.4pp | -2.0% | ✗ |
+| 2022-05-20 | $169.81 | Texas Instruments Incorporated, Q1 2022 results | 3.00 | +0.55 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.2% | -16.2pp | -1.7% | ✗ |
+| 2022-05-27 | $177.97 | Texas Instruments Incorporated, Q1 2022 results | 3.00 | +0.38 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.5% | -13.1pp | -6.0% | ✗ |
+| 2022-06-03 | $172.33 | Texas Instruments Incorporated, Q1 2022 results | 3.00 | +0.50 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.2% | -13.6pp | -2.6% | ✗ |
+| 2022-06-10 | $157.78 | Texas Instruments Incorporated, Q1 2022 results | 3.00 | +0.80 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +31.6% | -9.2pp | +6.6% | ✗ |
+| 2022-06-17 | $150.20 | Texas Instruments Incorporated, Q1 2022 results | 3.00 | +0.97 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.4% | -16.3pp | +12.3% | ✓ |
+| 2022-06-24 | $155.95 | Texas Instruments Incorporated, Q1 2022 results | 3.00 | +0.85 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.8% | -11.8pp | +8.4% | ✗ |
+| 2022-07-01 | $148.54 | Texas Instruments Incorporated, Q1 2022 results | 3.00 | +1.00 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.7% | -8.8pp | +14.0% | ✓ |
+| 2022-07-08 | $155.53 | Texas Instruments Incorporated, Q1 2022 results | 3.00 | +0.86 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.0% | -10.3pp | +9.1% | ✓ |
+| 2022-07-15 | $160.54 | Texas Instruments Incorporated, Q1 2022 results | 3.00 | +0.76 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +31.9% | -17.4pp | +6.0% | ✗ |
+| 2022-07-22 | $163.90 | Texas Instruments Incorporated, Q1 2022 results | 3.00 | +0.69 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +31.7% | -12.0pp | +4.1% | ✗ |
+| 2022-07-28 | $175.75 | Texas Instruments Incorporated, Q2 2022 results | 2.35 | +0.14 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.6% | -16.7pp | -2.8% | ✗ |
+| 2022-08-05 | $184.30 | Texas Instruments Incorporated, Q2 2022 results | 2.35 | -0.07 | 0.70x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +3.8% | -24.5pp | -7.0% | ✗ |
+| 2022-08-12 | $185.38 | Texas Instruments Incorporated, Q2 2022 results | 2.35 | -0.19 | 0.72x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +9.1% | -18.9pp | -7.3% | ✗ |
+| 2022-08-19 | $176.45 | Texas Instruments Incorporated, Q2 2022 results | 2.35 | +0.13 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.5% | -16.3pp | -2.3% | ✗ |
+| 2022-08-26 | $169.49 | Texas Instruments Incorporated, Q2 2022 results | 2.35 | +0.31 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +28.9% | -12.8pp | +2.2% | ✗ |
+| 2022-09-02 | $163.00 | Texas Instruments Incorporated, Q2 2022 results | 2.35 | +0.51 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.7% | -9.4pp | +6.7% | ✓ |
+| 2022-09-09 | $170.74 | Texas Instruments Incorporated, Q2 2022 results | 2.35 | +0.28 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.8% | -13.9pp | +2.2% | ✗ |
+| 2022-09-16 | $165.26 | Texas Instruments Incorporated, Q2 2022 results | 2.35 | +0.45 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.2% | -22.8pp | +6.0% | ✗ |
+| 2022-09-23 | $161.29 | Texas Instruments Incorporated, Q2 2022 results | 2.35 | +0.57 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +32.7% | -25.8pp | +9.2% | ✓ |
+| 2022-09-30 | $154.78 | Texas Instruments Incorporated, Q2 2022 results | 2.35 | +0.77 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.0% | -24.4pp | +14.4% | ✓ |
+| 2022-10-07 | $159.28 | Texas Instruments Incorporated, Q2 2022 results | 2.35 | +0.65 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +32.7% | -27.5pp | +11.7% | ✓ |
+| 2022-10-14 | $148.34 | Texas Instruments Incorporated, Q2 2022 results | 2.35 | +0.93 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +47.5% | -19.7pp | +20.6% | ✓ |
+| 2022-10-21 | $159.72 | Texas Instruments Incorporated, Q2 2022 results | 2.35 | +0.62 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +28.9% | -30.6pp | +12.6% | ✗ |
+| 2022-10-27 | $156.76 | Texas Instruments Incorporated, Q3 2022 results | 2.35 | +0.14 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.5% | -17.5pp | +15.4% | ✓ |
+| 2022-11-04 | $162.65 | Texas Instruments Incorporated, Q3 2022 results | 2.35 | +0.03 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +31.5% | -23.5pp | +12.0% | ✗ |
+| 2022-11-11 | $179.49 | Texas Instruments Incorporated, Q3 2022 results | 2.35 | -0.33 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +26.0% | -27.6pp | +2.3% | ✗ |
+| 2022-11-18 | $175.18 | Texas Instruments Incorporated, Q3 2022 results | 2.35 | -0.24 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +24.1% | -27.8pp | +5.4% | ✗ |
+| 2022-11-25 | $177.07 | Texas Instruments Incorporated, Q3 2022 results | 2.35 | -0.28 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +20.4% | -31.5pp | +4.7% | ✗ |
+| 2022-12-02 | $177.66 | Texas Instruments Incorporated, Q3 2022 results | 2.35 | -0.29 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +19.4% | -32.3pp | +4.9% | ✗ |
+| 2022-12-09 | $174.26 | Texas Instruments Incorporated, Q3 2022 results | 2.35 | -0.22 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +16.9% | -40.3pp | +7.4% | ✗ |
+| 2022-12-16 | $169.55 | Texas Instruments Incorporated, Q3 2022 results | 2.35 | -0.12 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.8% | -43.6pp | +10.7% | ✗ |
+| 2022-12-23 | $164.38 | Texas Instruments Incorporated, Q3 2022 results | 2.35 | -0.01 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.9% | -37.0pp | +14.4% | ✗ |
+| 2022-12-30 | $165.22 | Texas Instruments Incorporated, Q3 2022 results | 2.35 | -0.02 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.0% | -37.4pp | +14.0% | ✗ |
+| 2023-01-06 | $175.16 | Texas Instruments Incorporated, Q3 2022 results | 2.35 | -0.24 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +15.6% | -41.4pp | +7.7% | ✗ |
+| 2023-01-13 | $179.01 | Texas Instruments Incorporated, Q3 2022 results | 2.35 | -0.33 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +12.5% | -36.8pp | +5.7% | ✗ |
+| 2023-01-20 | $173.00 | Texas Instruments Incorporated, Q3 2022 results | 2.35 | -0.19 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.2% | -37.2pp | +9.6% | ✗ |
+| 2023-01-26 | $174.10 | Texas Instruments Incorporated, Q4 and full-year 2022 results | 1.85 | -0.44 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +12.5% | -41.1pp | +9.2% | ✗ |
+| 2023-02-03 | $182.29 | Texas Instruments Incorporated, Q4 and full-year 2022 results | 1.85 | -0.58 | 0.35x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +5.0% | -43.3pp | +4.5% | ✓ |
+| 2023-02-10 | $175.79 | Texas Instruments Incorporated, Q4 and full-year 2022 results | 1.85 | -0.46 | 0.28x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +8.5% | -43.1pp | +8.6% | ✗ |
+| 2023-02-17 | $175.32 | Texas Instruments Incorporated, Q4 and full-year 2022 results | 1.85 | -0.46 | 0.28x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +10.3% | -42.7pp | +9.2% | ✗ |
+| 2023-02-24 | $169.14 | Texas Instruments Incorporated, Q4 and full-year 2022 results | 1.85 | -0.36 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +24.8% | -29.3pp | +13.5% | ✗ |
+| 2023-03-03 | $175.68 | Texas Instruments Incorporated, Q4 and full-year 2022 results | 1.85 | -0.46 | 0.28x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +16.6% | -31.2pp | +9.6% | ✗ |
+| 2023-03-10 | $171.64 | Texas Instruments Incorporated, Q4 and full-year 2022 results | 1.85 | -0.39 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +14.7% | -34.1pp | +12.4% | ✗ |
+| 2023-03-17 | $175.71 | Texas Instruments Incorporated, Q4 and full-year 2022 results | 1.85 | -0.46 | 0.28x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +8.4% | -40.2pp | +9.8% | ✗ |
+| 2023-03-24 | $179.51 | Texas Instruments Incorporated, Q4 and full-year 2022 results | 1.85 | -0.53 | 0.32x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +9.1% | -39.4pp | +7.6% | ✓ |
+| 2023-03-31 | $186.01 | Texas Instruments Incorporated, Q4 and full-year 2022 results | 1.85 | -0.64 | 0.40x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +0.4% | -38.7pp | +4.0% | ✓ |
+| 2023-04-06 | $178.12 | Texas Instruments Incorporated, Q4 and full-year 2022 results | 1.85 | -0.51 | 0.31x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -9.2% | -36.0pp | +8.6% | ✓ |
+| 2023-04-14 | $178.98 | Texas Instruments Incorporated, Q4 and full-year 2022 results | 1.85 | -0.53 | 0.32x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -9.8% | -43.9pp | +7.8% | ✓ |
+| 2023-04-21 | $177.02 | Texas Instruments Incorporated, Q4 and full-year 2022 results | 1.85 | -0.49 | 0.29x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -11.9% | -39.9pp | +8.9% | ✗ |
+| 2023-04-27 | $165.27 | Texas Instruments Incorporated, Q1 2023 results | 1.70 | -0.52 | 0.18x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +4.8% | -32.1pp | +16.5% | ✓ |
+| 2023-05-05 | $165.82 | Texas Instruments Incorporated, Q1 2023 results | 1.70 | -0.53 | 0.19x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +4.3% | -35.6pp | +15.9% | ✓ |
+| 2023-05-12 | $161.88 | Texas Instruments Incorporated, Q1 2023 results | 1.70 | -0.49 | 0.15x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +22.2% | -22.8pp | +18.5% | ✗ |
+| 2023-05-19 | $170.11 | Texas Instruments Incorporated, Q1 2023 results | 1.70 | -0.57 | 0.22x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +16.9% | -28.5pp | +12.7% | ✓ |
+| 2023-05-26 | $176.29 | Texas Instruments Incorporated, Q1 2023 results | 1.70 | -0.67 | 0.29x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +6.0% | -35.2pp | +8.6% | ✓ |
+| 2023-06-02 | $175.23 | Texas Instruments Incorporated, Q1 2023 results | 1.70 | -0.65 | 0.28x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +11.1% | -30.6pp | +9.1% | ✓ |
+| 2023-06-09 | $170.59 | Texas Instruments Incorporated, Q1 2023 results | 1.70 | -0.58 | 0.23x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +22.9% | -19.8pp | +12.1% | ✓ |
+| 2023-06-16 | $176.76 | Texas Instruments Incorporated, Q1 2023 results | 1.70 | -0.69 | 0.29x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +18.7% | -21.3pp | +8.2% | ✓ |
+| 2023-06-23 | $167.68 | Texas Instruments Incorporated, Q1 2023 results | 1.70 | -0.54 | 0.20x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +26.4% | -15.4pp | +14.1% | ✓ |
+| 2023-06-30 | $180.02 | Texas Instruments Incorporated, Q1 2023 results | 1.70 | -0.74 | 0.33x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +21.2% | -21.4pp | +6.4% | ✓ |
+| 2023-07-07 | $173.70 | Texas Instruments Incorporated, Q1 2023 results | 1.70 | -0.63 | 0.26x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +28.9% | -15.8pp | +10.4% | ✓ |
+| 2023-07-14 | $180.85 | Texas Instruments Incorporated, Q1 2023 results | 1.70 | -0.75 | 0.34x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +27.5% | -14.7pp | +6.3% | ✓ |
+| 2023-07-21 | $184.32 | Texas Instruments Incorporated, Q1 2023 results | 1.70 | -0.80 | 0.38x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.1% | -20.0pp | +4.4% | ✓ |
+| 2023-07-27 | $177.72 | Texas Instruments Incorporated, Q2 2023 results | 1.70 | -0.67 | 0.30x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +10.0% | -33.9pp | +8.2% | ✓ |
+| 2023-08-04 | $168.44 | Texas Instruments Incorporated, Q2 2023 results | 1.70 | -0.52 | 0.21x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +14.8% | -29.6pp | +14.0% | ✓ |
+| 2023-08-11 | $166.20 | Texas Instruments Incorporated, Q2 2023 results | 1.70 | -0.50 | 0.19x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +16.9% | -28.9pp | +15.5% | ✓ |
+| 2023-08-18 | $166.49 | Texas Instruments Incorporated, Q2 2023 results | 1.70 | -0.50 | 0.19x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +23.1% | -27.5pp | +15.3% | ✓ |
+| 2023-08-25 | $167.81 | Texas Instruments Incorporated, Q2 2023 results | 1.70 | -0.51 | 0.20x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +29.1% | -20.1pp | +14.3% | ✓ |
+| 2023-09-01 | $169.83 | Texas Instruments Incorporated, Q2 2023 results | 1.70 | -0.54 | 0.22x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +25.5% | -20.6pp | +12.9% | ✓ |
+| 2023-09-08 | $164.66 | Texas Instruments Incorporated, Q2 2023 results | 1.70 | -0.48 | 0.17x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +19.3% | -29.5pp | +16.3% | ✗ |
+| 2023-09-15 | $162.62 | Texas Instruments Incorporated, Q2 2023 results | 1.70 | -0.46 | 0.16x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +16.1% | -35.7pp | +17.6% | ✗ |
+| 2023-09-22 | $160.31 | Texas Instruments Incorporated, Q2 2023 results | 1.70 | -0.44 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +18.7% | -39.6pp | +19.0% | ✗ |
+| 2023-09-29 | $159.01 | Texas Instruments Incorporated, Q2 2023 results | 1.70 | -0.43 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +21.9% | -36.7pp | +19.7% | ✗ |
+| 2023-10-06 | $157.00 | Texas Instruments Incorporated, Q2 2023 results | 1.70 | -0.40 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +22.6% | -37.1pp | +20.9% | ✗ |
+| 2023-10-13 | $152.75 | Texas Instruments Incorporated, Q2 2023 results | 1.70 | -0.36 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +21.6% | -35.4pp | +23.9% | ✗ |
+| 2023-10-20 | $147.81 | Texas Instruments Incorporated, Q2 2023 results | 1.70 | -0.30 | 0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +28.7% | -34.1pp | +27.7% | ✗ |
+| 2023-10-26 | $144.01 | Texas Instruments Incorporated, Q3 2023 results | 1.70 | -0.24 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.8% | -42.8pp | +30.8% | ✗ |
+| 2023-11-03 | $150.23 | Texas Instruments Incorporated, Q3 2023 results | 1.70 | -0.32 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +14.6% | -45.8pp | +24.7% | ✗ |
+| 2023-11-10 | $147.19 | Texas Instruments Incorporated, Q3 2023 results | 1.70 | -0.28 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.4% | -41.5pp | +26.6% | ✗ |
+| 2023-11-17 | $154.62 | Texas Instruments Incorporated, Q3 2023 results | 1.70 | -0.37 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +7.2% | -43.6pp | +19.9% | ✗ |
+| 2023-11-24 | $153.59 | Texas Instruments Incorporated, Q3 2023 results | 1.70 | -0.36 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +12.0% | -38.0pp | +20.1% | ✗ |
+| 2023-12-01 | $155.21 | Texas Instruments Incorporated, Q3 2023 results | 1.70 | -0.38 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +15.3% | -36.0pp | +18.5% | ✗ |
+| 2023-12-08 | $157.03 | Texas Instruments Incorporated, Q3 2023 results | 1.70 | -0.40 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +22.1% | -29.6pp | +16.9% | ✗ |
+| 2023-12-15 | $168.64 | Texas Instruments Incorporated, Q3 2023 results | 1.70 | -0.53 | 0.23x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +11.9% | -35.8pp | +8.7% | ✓ |
+| 2023-12-22 | $168.24 | Texas Instruments Incorporated, Q3 2023 results | 1.70 | -0.53 | 0.22x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +12.7% | -34.9pp | +8.9% | ✓ |
+| 2023-12-29 | $170.46 | Texas Instruments Incorporated, Q3 2023 results | 1.70 | -0.57 | 0.25x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +9.4% | -38.4pp | +7.3% | ✓ |
+| 2024-01-05 | $165.10 | Texas Instruments Incorporated, Q3 2023 results | 1.70 | -0.49 | 0.20x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +13.8% | -36.2pp | +10.7% | ✗ |
+| 2024-01-12 | $164.87 | Texas Instruments Incorporated, Q3 2023 results | 1.70 | -0.49 | 0.19x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +21.2% | -27.6pp | +10.8% | ✗ |
+| 2024-01-19 | $173.65 | Texas Instruments Incorporated, Q3 2023 results | 1.70 | -0.63 | 0.28x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +16.5% | -29.8pp | +5.2% | ✓ |
+| 2024-01-25 | $167.42 | Texas Instruments Incorporated, Q4 and full-year 2023 results | 1.85 | -1.65 | 2.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.9% | -22.3pp | +9.1% | ✓ |
+| 2024-02-02 | $159.20 | Texas Instruments Incorporated, Q4 and full-year 2023 results | 1.85 | -1.48 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +48.2% | +4.6pp | +15.2% | ✗ |
+| 2024-02-09 | $162.40 | Texas Instruments Incorporated, Q4 and full-year 2023 results | 1.85 | -1.56 | 2.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.4% | +0.1pp | +13.4% | ✗ |
+| 2024-02-16 | $160.38 | Texas Instruments Incorporated, Q4 and full-year 2023 results | 1.85 | -1.51 | 2.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.8% | +8.4pp | +15.3% | ✗ |
+| 2024-02-23 | $163.69 | Texas Instruments Incorporated, Q4 and full-year 2023 results | 1.85 | -1.59 | 2.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.0% | +3.8pp | +13.3% | ✗ |
+| 2024-03-01 | $171.05 | Texas Instruments Incorporated, Q4 and full-year 2023 results | 1.85 | -1.70 | 3.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.4% | -6.2pp | +8.5% | ✓ |
+| 2024-03-08 | $172.30 | Texas Instruments Incorporated, Q4 and full-year 2023 results | 1.85 | -1.72 | 3.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.5% | -15.7pp | +7.8% | ✓ |
+| 2024-03-15 | $172.52 | Texas Instruments Incorporated, Q4 and full-year 2023 results | 1.85 | -1.72 | 3.52x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.9% | -15.5pp | +7.9% | ✓ |
+| 2024-03-22 | $172.48 | Texas Instruments Incorporated, Q4 and full-year 2023 results | 1.85 | -1.72 | 3.52x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.8% | -12.4pp | +8.0% | ✓ |
+| 2024-03-28 | $174.21 | Texas Instruments Incorporated, Q4 and full-year 2023 results | 1.85 | -1.75 | 3.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.5% | -8.5pp | +7.1% | ✓ |
+| 2024-04-05 | $167.50 | Texas Instruments Incorporated, Q4 and full-year 2023 results | 1.85 | -1.64 | 2.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.8% | -6.5pp | +11.6% | ✓ |
+| 2024-04-12 | $166.33 | Texas Instruments Incorporated, Q4 and full-year 2023 results | 1.85 | -1.62 | 2.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.6% | -0.2pp | +13.0% | ✗ |
+| 2024-04-19 | $159.68 | Texas Instruments Incorporated, Q4 and full-year 2023 results | 1.85 | -1.48 | 2.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +50.7% | +4.4pp | +18.5% | ✗ |
+| 2024-04-25 | $175.25 | Texas Instruments Incorporated, Q1 2024 results | 1.85 | -1.76 | 3.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +64.3% | +19.7pp | +9.1% | ✗ |
+| 2024-05-03 | $178.91 | Texas Instruments Incorporated, Q1 2024 results | 1.85 | -1.81 | 4.61x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +63.2% | +19.4pp | +8.2% | ✗ |
+| 2024-05-10 | $187.05 | Texas Instruments Incorporated, Q1 2024 results | 1.85 | -1.94 | 7.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +59.7% | +15.3pp | +4.7% | ✗ |
+| 2024-05-17 | $195.02 | Texas Instruments Incorporated, Q1 2024 results | 1.85 | -2.10 | 16.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +60.9% | +18.5pp | +1.6% | ✗ |
+| 2024-05-24 | $199.18 | Texas Instruments Incorporated, Q1 2024 results | 1.85 | -2.10 | 29.69x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +60.8% | +17.2pp | +0.7% | ✗ |
+| 2024-05-31 | $195.01 | Texas Instruments Incorporated, Q1 2024 results | 1.85 | -2.10 | 14.70x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +62.4% | +16.2pp | +3.9% | ✗ |
+| 2024-06-07 | $195.61 | Texas Instruments Incorporated, Q1 2024 results | 1.85 | -2.09 | 15.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +51.4% | +10.5pp | +4.7% | ✗ |
+| 2024-06-14 | $193.90 | Texas Instruments Incorporated, Q1 2024 results | 1.85 | -2.06 | 12.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +61.0% | +21.6pp | +6.6% | ✗ |
+| 2024-06-21 | $195.53 | Texas Instruments Incorporated, Q1 2024 results | 1.85 | -2.09 | 15.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +70.7% | +30.9pp | +6.7% | ✗ |
+| 2024-06-28 | $194.53 | Texas Instruments Incorporated, Q1 2024 results | 1.85 | -2.06 | 13.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +52.4% | +15.7pp | +8.3% | ✗ |
+| 2024-07-05 | $198.79 | Texas Instruments Incorporated, Q1 2024 results | 1.85 | -2.15 | 27.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +53.0% | +16.0pp | +6.6% | ✗ |
+| 2024-07-12 | $201.87 | Texas Instruments Incorporated, Q1 2024 results | 1.85 | -2.15 | 78.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +59.7% | +22.3pp | +5.8% | ✗ |
+| 2024-07-19 | $199.10 | Texas Instruments Incorporated, Q1 2024 results | 1.85 | -2.10 | 24.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +48.2% | +10.1pp | +8.1% | ✗ |
+| 2024-07-25 | $197.15 | Texas Instruments Incorporated, Q2 2024 results | 1.85 | -2.10 | 17.52x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.4% | +7.4pp | +10.1% | ✗ |
+| 2024-08-02 | $187.46 | Texas Instruments Incorporated, Q2 2024 results | 1.85 | -1.89 | 6.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +53.0% | +10.1pp | +16.7% | ✗ |
+| 2024-08-09 | $192.21 | Texas Instruments Incorporated, Q2 2024 results | 1.85 | -1.98 | 10.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.6% | +6.8pp | +14.8% | ✗ |
+| 2024-08-16 | $200.53 | Texas Instruments Incorporated, Q2 2024 results | 1.85 | -2.28 | 33.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.0% | +2.3pp | +10.9% | ✗ |
+| 2024-08-23 | $209.88 | Texas Instruments Incorporated, Q2 2024 results | 1.85 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.3% | -7.6pp | +6.6% | ✓ |
+| 2024-08-30 | $214.34 | Texas Instruments Incorporated, Q2 2024 results | 1.85 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.9% | -13.2pp | +4.9% | ✓ |
+| 2024-09-06 | $197.45 | Texas Instruments Incorporated, Q2 2024 results | 1.85 | -2.06 | 16.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.5% | -8.7pp | +14.5% | ✗ |
+| 2024-09-13 | $199.93 | Texas Instruments Incorporated, Q2 2024 results | 1.85 | -2.10 | 24.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.0% | +1.4pp | +13.8% | ✗ |
+| 2024-09-20 | $203.30 | Texas Instruments Incorporated, Q2 2024 results | 1.85 | -2.10 | 66.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.6% | -0.0pp | +12.7% | ✗ |
+| 2024-09-27 | $209.14 | Texas Instruments Incorporated, Q2 2024 results | 1.85 | -2.10 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.3% | +0.7pp | +10.4% | ✗ |
+| 2024-10-04 | $202.71 | Texas Instruments Incorporated, Q2 2024 results | 1.85 | -2.15 | 38.19x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +50.4% | +13.5pp | +14.9% | ✗ |
+| 2024-10-11 | $205.11 | Texas Instruments Incorporated, Q2 2024 results | 1.85 | -2.12 | 124.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.8% | +6.9pp | +14.7% | ✗ |
+| 2024-10-18 | $198.47 | Texas Instruments Incorporated, Q2 2024 results | 1.85 | -2.05 | 16.69x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.9% | +11.8pp | +19.6% | ✗ |
+| 2024-10-24 | $206.61 | Texas Instruments Incorporated, Q3 2024 results | 2.00 | -2.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.2% | +9.4pp | +15.9% | ✗ |
+| 2024-11-01 | $204.92 | Texas Instruments Incorporated, Q3 2024 results | 2.00 | -1.95 | 62.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +52.3% | +17.4pp | +18.2% | ✗ |
+| 2024-11-08 | $220.29 | Texas Instruments Incorporated, Q3 2024 results | 2.00 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.0% | +5.6pp | +11.2% | ✗ |
+| 2024-11-15 | $201.12 | Texas Instruments Incorporated, Q3 2024 results | 2.00 | -1.90 | 22.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +56.6% | +25.2pp | +23.2% | ✗ |
+| 2024-11-22 | $198.00 | Texas Instruments Incorporated, Q3 2024 results | 2.00 | -1.84 | 14.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.9% | +20.6pp | +26.5% | ✗ |
+| 2024-11-29 | $201.03 | Texas Instruments Incorporated, Q3 2024 results | 2.00 | -1.89 | 21.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.8% | +22.5pp | +25.5% | ✗ |
+| 2024-12-06 | $193.10 | Texas Instruments Incorporated, Q3 2024 results | 2.00 | -1.73 | 8.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +52.0% | +29.7pp | +31.8% | ✗ |
+| 2024-12-13 | $191.59 | Texas Instruments Incorporated, Q3 2024 results | 2.00 | -1.70 | 7.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +49.9% | +30.7pp | +33.8% | ✗ |
+| 2024-12-20 | $186.87 | Texas Instruments Incorporated, Q3 2024 results | 2.00 | -1.62 | 5.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +66.5% | +40.9pp | +38.3% | ✗ |
+| 2024-12-27 | $191.18 | Texas Instruments Incorporated, Q3 2024 results | 2.00 | -1.68 | 7.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +36.1% | - |
+| 2025-01-03 | $190.51 | Texas Instruments Incorporated, Q3 2024 results | 2.00 | -1.66 | 6.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +37.3% | - |
+| 2025-01-10 | $190.15 | Texas Instruments Incorporated, Q3 2024 results | 2.00 | -1.66 | 6.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +38.3% | - |
+| 2025-01-17 | $192.42 | Texas Instruments Incorporated, Q3 2024 results | 2.00 | -1.69 | 7.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +37.5% | - |
+| 2025-01-24 | $185.52 | Texas Instruments Incorporated, Q4 and full-year 2024 results | 2.00 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +43.3% | - |
+| 2025-01-31 | $184.61 | Texas Instruments Incorporated, Q4 and full-year 2024 results | 2.00 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +44.7% | - |
+| 2025-02-07 | $180.00 | Texas Instruments Incorporated, Q4 and full-year 2024 results | 2.00 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +48.9% | - |
+| 2025-02-14 | $183.03 | Texas Instruments Incorporated, Q4 and full-year 2024 results | 2.00 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +47.0% | - |
+| 2025-02-21 | $202.00 | Texas Instruments Incorporated, Q4 and full-year 2024 results | 2.00 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +33.7% | - |
+| 2025-02-28 | $195.99 | Texas Instruments Incorporated, Q4 and full-year 2024 results | 2.00 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +38.5% | - |
+| 2025-03-07 | $190.52 | Texas Instruments Incorporated, Q4 and full-year 2024 results | 2.00 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +43.3% | - |
+| 2025-03-14 | $176.42 | Texas Instruments Incorporated, Q4 and full-year 2024 results | 2.00 | -1.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +55.9% | - |
+| 2025-03-21 | $179.00 | Texas Instruments Incorporated, Q4 and full-year 2024 results | 2.00 | -1.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +54.9% | - |
+| 2025-03-28 | $176.33 | Texas Instruments Incorporated, Q4 and full-year 2024 results | 2.00 | -1.63 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +58.5% | - |
+| 2025-04-04 | $151.39 | Texas Instruments Incorporated, Q4 and full-year 2024 results | 2.00 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +85.9% | - |
+| 2025-04-11 | $147.60 | Texas Instruments Incorporated, Q4 and full-year 2024 results | 2.00 | -1.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +92.1% | - |
+| 2025-04-17 | $148.44 | Texas Instruments Incorporated, Q4 and full-year 2024 results | 2.00 | -1.28 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +92.2% | - |
+| 2025-04-25 | $162.86 | Texas Instruments Incorporated, Q1 2025 results | 2.50 | -0.84 | 33.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +75.8% | - |
+| 2025-05-02 | $164.51 | Texas Instruments Incorporated, Q1 2025 results | 2.50 | -0.86 | 46.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +74.3% | - |
+| 2025-05-09 | $172.27 | Texas Instruments Incorporated, Q1 2025 results | 2.50 | -0.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +66.5% | - |
+| 2025-05-16 | $188.50 | Texas Instruments Incorporated, Q1 2025 results | 2.50 | -1.31 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +51.9% | - |
+| 2025-05-23 | $176.30 | Texas Instruments Incorporated, Q1 2025 results | 2.50 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +62.0% | - |
+| 2025-05-30 | $182.85 | Texas Instruments Incorporated, Q1 2025 results | 2.50 | -1.19 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +55.8% | - |
+| 2025-06-06 | $192.42 | Texas Instruments Incorporated, Q1 2025 results | 2.50 | -1.33 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +47.7% | - |
+| 2025-06-13 | $195.00 | Texas Instruments Incorporated, Q1 2025 results | 2.50 | -1.53 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +45.6% | - |
+| 2025-06-20 | $198.20 | Texas Instruments Incorporated, Q1 2025 results | 2.50 | -1.53 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +42.9% | - |
+| 2025-06-27 | $207.08 | Texas Instruments Incorporated, Q1 2025 results | 2.50 | -1.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +36.3% | - |
+| 2025-07-03 | $216.02 | Texas Instruments Incorporated, Q1 2025 results | 2.50 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +30.5% | - |
+| 2025-07-11 | $221.25 | Texas Instruments Incorporated, Q1 2025 results | 2.50 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +27.0% | - |
+| 2025-07-18 | $216.62 | Texas Instruments Incorporated, Q1 2025 results | 2.50 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +29.4% | - |
+| 2025-07-24 | $185.69 | Texas Instruments Incorporated, Q2 2025 results | 2.50 | -1.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +50.7% | - |
+| 2025-08-01 | $180.86 | Texas Instruments Incorporated, Q2 2025 results | 2.50 | -1.08 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +54.8% | - |
+| 2025-08-08 | $187.22 | Texas Instruments Incorporated, Q2 2025 results | 2.50 | -1.15 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +49.6% | - |
+| 2025-08-15 | $194.57 | Texas Instruments Incorporated, Q2 2025 results | 2.50 | -1.24 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +44.0% | - |
+| 2025-08-22 | $206.06 | Texas Instruments Incorporated, Q2 2025 results | 2.50 | -1.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +36.3% | - |
+| 2025-08-29 | $202.48 | Texas Instruments Incorporated, Q2 2025 results | 2.50 | -1.34 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +39.3% | - |
+| 2025-09-05 | $187.93 | Texas Instruments Incorporated, Q2 2025 results | 2.50 | -1.13 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +51.0% | - |
+| 2025-09-12 | $182.60 | Texas Instruments Incorporated, Q2 2025 results | 2.50 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +56.0% | - |
+| 2025-09-19 | $179.37 | Texas Instruments Incorporated, Q2 2025 results | 2.50 | -1.04 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +59.8% | - |
+| 2025-09-26 | $184.55 | Texas Instruments Incorporated, Q2 2025 results | 2.50 | -1.09 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +55.9% | - |
+| 2025-10-03 | $180.32 | Texas Instruments Incorporated, Q2 2025 results | 2.50 | -1.04 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +59.8% | - |
+| 2025-10-10 | $171.70 | Texas Instruments Incorporated, Q2 2025 results | 2.50 | -0.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +67.6% | - |
+| 2025-10-17 | $176.58 | Texas Instruments Incorporated, Q2 2025 results | 2.50 | -0.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +63.4% | - |
+| 2025-10-23 | $172.19 | Texas Instruments Incorporated, Q3 2025 results | 2.50 | -0.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +68.1% | - |
+| 2025-10-31 | $161.46 | Texas Instruments Incorporated, Q3 2025 results | 2.50 | -0.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +77.9% | - |
+| 2025-11-07 | $160.55 | Texas Instruments Incorporated, Q3 2025 results | 2.50 | -0.74 | 132.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +78.0% | - |
+| 2025-11-14 | $159.33 | Texas Instruments Incorporated, Q3 2025 results | 2.50 | -0.73 | 53.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +77.2% | - |
+| 2025-11-21 | $159.40 | Texas Instruments Incorporated, Q3 2025 results | 2.50 | -0.73 | 55.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +76.6% | - |
+| 2025-11-28 | $168.27 | Texas Instruments Incorporated, Q3 2025 results | 2.50 | -0.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +68.1% | - |
+| 2025-12-05 | $182.54 | Texas Instruments Incorporated, Q3 2025 results | 2.50 | -0.98 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +53.8% | - |
+| 2025-12-12 | $179.42 | Texas Instruments Incorporated, Q3 2025 results | 2.50 | -0.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +58.1% | - |
+| 2025-12-19 | $176.29 | Texas Instruments Incorporated, Q3 2025 results | 2.50 | -0.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +67.3% | - |
+| 2025-12-26 | $176.88 | Texas Instruments Incorporated, Q3 2025 results | 2.50 | -0.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $177.52 | Texas Instruments Incorporated, Q3 2025 results | 2.50 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $190.31 | Texas Instruments Incorporated, Q3 2025 results | 2.50 | -1.06 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $191.58 | Texas Instruments Incorporated, Q3 2025 results | 2.50 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $193.31 | Texas Instruments Incorporated, Q3 2025 results | 2.50 | -1.09 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-29 | $218.97 | Texas Instruments Incorporated, Q4 and full-year 2025 results | 2.50 | -1.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $221.44 | Texas Instruments Incorporated, Q4 and full-year 2025 results | 2.50 | -1.37 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $226.16 | Texas Instruments Incorporated, Q4 and full-year 2025 results | 2.50 | -1.37 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $219.73 | Texas Instruments Incorporated, Q4 and full-year 2025 results | 2.50 | -1.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $212.11 | Texas Instruments Incorporated, Q4 and full-year 2025 results | 2.50 | -1.37 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $193.23 | Texas Instruments Incorporated, Q4 and full-year 2025 results | 2.50 | -0.99 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $190.78 | Texas Instruments Incorporated, Q4 and full-year 2025 results | 2.50 | -0.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $187.19 | Texas Instruments Incorporated, Q4 and full-year 2025 results | 2.50 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $190.33 | Texas Instruments Incorporated, Q4 and full-year 2025 results | 2.50 | -0.95 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $194.87 | Texas Instruments Incorporated, Q4 and full-year 2025 results | 2.50 | -0.99 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $214.73 | Texas Instruments Incorporated, Q4 and full-year 2025 results | 2.50 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $229.82 | Texas Instruments Incorporated, Q4 and full-year 2025 results | 2.50 | -1.37 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $277.14 | Texas Instruments Incorporated, Q1 2026 results | 2.80 | -1.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-01 | $281.02 | Texas Instruments Incorporated, Q1 2026 results | 2.80 | -1.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $287.80 | Texas Instruments Incorporated, Q1 2026 results | 2.80 | -1.05 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $302.73 | Texas Instruments Incorporated, Q1 2026 results | 2.80 | -1.10 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $309.21 | Texas Instruments Incorporated, Q1 2026 results | 2.80 | -1.10 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $305.68 | Texas Instruments Incorporated, Q1 2026 results | 2.80 | -1.10 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $285.06 | Texas Instruments Incorporated, Q1 2026 results | 2.80 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $301.12 | Texas Instruments Incorporated, Q1 2026 results | 2.80 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $322.86 | Texas Instruments Incorporated, Q1 2026 results | 2.80 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $285.43 | Texas Instruments Incorporated, Q1 2026 results | 2.80 | -1.05 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $293.08 | Texas Instruments Incorporated, Q1 2026 results | 2.80 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $311.46 | Texas Instruments Incorporated, Q1 2026 results | 2.80 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $284.02 | Texas Instruments Incorporated, Q1 2026 results | 2.80 | -1.10 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $279.58 | Texas Instruments Incorporated, Q2 2026 results | 2.95 | -0.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $275.74 | Texas Instruments Incorporated, Q2 2026 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $286.08 | Texas Instruments Incorporated, Q2 2026 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $279.58 | Texas Instruments Incorporated, Q2 2026 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $264.36 | Texas Instruments Incorporated, Q2 2026 results | 2.95 | -0.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $258.64 | Texas Instruments Incorporated, Q2 2026 results | 2.95 | -0.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $258.44 | Texas Instruments Incorporated, Q2 2026 results | 2.95 | -0.92 | 159.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $268.70 | Texas Instruments Incorporated, Q2 2026 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $266.64 | Texas Instruments Incorporated, Q2 2026 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $278.07 | Texas Instruments Incorporated, Q2 2026 results | 2.95 | -0.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $293.80 | Texas Instruments Incorporated, Q2 2026 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $283.74 | Texas Instruments Incorporated, Q2 2026 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $276.48 | Texas Instruments Incorporated, Q2 2026 results | 2.95 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $284.69 | Texas Instruments Incorporated, Q3 2026 results | 3.15 | -0.68 | 5.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $300.84 | Texas Instruments Incorporated, Q3 2026 results | 3.15 | -0.72 | 8.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $277.36 | Texas Instruments Incorporated, Q3 2026 results | 3.15 | -0.51 | 4.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $303.60 | Texas Instruments Incorporated, Q3 2026 results | 3.15 | -0.75 | 9.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $263.75 | Texas Instruments Incorporated, Q3 2026 results | 3.15 | -0.28 | 3.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $281.85 | Texas Instruments Incorporated, Q3 2026 results | 3.15 | -0.57 | 4.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $282.19 | Texas Instruments Incorporated, Q3 2026 results | 3.15 | -0.57 | 4.38x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $275.85 | Texas Instruments Incorporated, Q3 2026 results | 3.15 | -0.46 | 3.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $299.90 | Texas Instruments Incorporated, Q3 2026 results | 3.15 | -0.72 | 6.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
