@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  INTU  ·  Intuit Inc.  ·  $606.99  ·  RETROSPECTIVE as of 2024-05-24
+  Signal: ✕ AVOID   Ratio B: 2.99x   Adj gap: -0.88  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2024-05-24; latest print Q3 FY24 (May 23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenue, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2024E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Small Business & Self-Employ  $  9.05  $ 9.05  $11.87    +0.00    +2.82
+    +24.4% revenue in FY23
+  Consumer                      $  4.66  $ 4.66  $ 6.11    +0.00    +1.45
+    +5.6% revenue in FY23
+  Credit Karma                  $  1.84  $ 1.84  $ 2.41    +0.00    +0.57
+    -9.5% revenue in FY23
+  ProTax                        $  0.63  $ 0.63  $ 0.83    +0.00    +0.20
+    +2.7% revenue in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 16.18  $16.18  $21.22    +0.00    +5.04
+  FY2024E = FY23 $14.368B × (1 + 12.6%: FY24 revenue guide ($16,164-16,200M, Q3 FY24 release)); split pro rata to FY23 segment revenue (FY2023 10-K)
+  Q3 FY24 (May 23): revenue $6.737B +11.9% YoY (+99.0% QoQ); deferred revenue $0.843B +1.7%; support + S&M + R&D + G&A +14.3%;
+  gross margin 84.16% (+46.3bp); operating margin 46.09% (-7.3bp); EPS $8.42 vs $7.38
+  Revenue: revenue $6,737.0M vs $6,018.0M a year earlier, $3,386.0M the quarter before (a seasonal business); deferred revenue $843.0M (2024-04-30) vs $829.0M a year earlier (the balance sheets); GAAP diluted EPS $8.42 vs $7.38; diluted shares 284.0M; 'Grew total revenue to $6.7 billion, up 12 percent.' (Q3 FY24 release)
+  Q4 FY24 outlook: Q4 FY24 revenue $3,063-3,099M ('Three Months Ending July 31, 2024: Revenue | 3,063 | 3,099') against Q4 FY23's $2,712.0M (IN112): +12.9% to +14.3% YoY (the release: 'Revenue of $3.063 billion to $3.099 billion, growth of approximately 13 to 14 percent'); display only: 'Three Months Ending July 31, 2024: Diluted net income per share | 0.25 | 0.30'; FY24 guide (Q4 FY23 release, Q1 FY24 release, Q2 FY24 release, Q3 FY24 release): GAAP diluted EPS $10.78-10.83 ('Twelve Months Ending July 31, 2024: Diluted net income per share | 10.78 | 10.83', Q3 FY24 release); non-GAAP 16.79 to 16.84, display only ('Reflects estimated adjustments in item [c], income taxes related to these adjustments, and other income tax effects related to the use of the non-GAAP tax rate.'); revenue $16,164-16,200M ('Twelve Months Ending July 31, 2024: Revenue | 16,164 | 16,200', Q3 FY24 release; the segment bridge only); GAAP operating income $3,815-3,835M (dollars, display only, Q3 FY24 release); no FY24 operating margin row, so no guided step (none is derived from two dollar ranges)
+
+  FY2024E EPS check:  $16.180B × 20.8% pre-tax × (1−20.2%) ÷ 0.284B  =  $9.46  (FY2024E EPS, guide midpoint ($10.78-10.83, Q3 FY24 release))
+  FY2026E BEAR check: $16.180B × 20.8% ÷ 0.282B  =  $9.52  (scenario $2.63)
+  FY2026E BULL check: $21.220B × 21.2% ÷ 0.282B  =  $12.72  (scenario $14.02)
+  Every 1pp of pre-tax margin ≈ $0.455 EPS ≈ $19.59/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -18.0%    ≥-1.0%    ≥16.0%    ≥36.0%    +11.9%  ◦ BASE  ██░░
+  Deferred revenue growth                -9.0%     ≥5.0%    ≥19.0%   ≥158.0%     +1.7%  ⚠ BEAR  █░░░
+  Gross margin change                 -840.0bp  ≥-380.0bp   ≥70.0bp  ≥300.0bp   +46.3bp  ◦ BASE  ██░░
+  Opex growth less revenue             +11.0pp    ≤5.0pp   ≤-1.0pp  ≤-16.0pp    +2.4pp  ◦ BASE  ██░░
+  Operating margin change             -1540.0bp  ≥-740.0bp   ≥60.0bp  ≥1690.0bp    -7.3bp  ◦ BASE  ██░░
+  Generative AI: net effect on software seats    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   2.61 / 4.00  (back-solved from $606.99 + 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj -0.10  →  Adj composite 1.73  →  Gap -0.88  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenue +12.9%, gross margin 78.1%; Q3 deferred revenue +1.7% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 56.2x FY24E vs a 43.1x 10-yr median (75th percentile of its own range)  (-0.42 × 25%  =  -0.105)
+    +  Growth vs own history: Q4 FY24 revenue guide (Q3 FY24 release) +12.9-14.3% vs a 12.9% 9-yr median  (+0.07 × 20%  =  +0.014)
+    +  Cash, cash equivalents and investments $4.678B (Q3 FY24), long-term debt $5,952.0M, long-term investments $129.0M apart, FY23 free cash flow $4.786B (operating cash flow $5,046.0M less purchases of property and equipment $210.0M and internal use software $50.0M), dividend $3.60 a year  (+0.30 × 15%  =  +0.045)
+    +  Generative AI: Intuit builds AI into its own platform  (+0.20 × 10%  =  +0.020)
+    -  AI competition (FY2023 10-K): rivals may deploy AI that reduces demand for its products  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +11.9%    -18.0%  -29.9%  Tax units or small-business software …
+  Deferred revenue growth                +1.7%     -9.0%  -10.7%  Subscriptions and support plans stop …
+  Gross margin change                  +46.3bp  -840.0bp  -886.3bp  Services and amortization outgrow sof…
+  Opex growth less revenue              +2.4pp   +11.0pp  +8.6pp  Support, marketing, R&D and G&A outgr…
+  Operating margin change               -7.3bp  -1540.0bp  -1532.7bp  Operating leverage works in reverse
+  Generative AI: net effect on software seats    +2.0/4    +1.0/4  -1.0/4  Customers move bookkeeping and tax wo…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$250.15  (model)  /  $79.43 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: revenue went from +11.3% (Q2 FY24) to +11.9% YoY (Q3 FY24), +99.0% on the quarter before (seasonal);
+  the bear case needs deferred revenue (+1.7% YoY now) and the operating
+  margin (-7.3bp now) giving way. A slowdown shows up in the next quarter's revenue guide first, then in
+  deferred revenue and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $10.80  (FY2024E EPS, guide midpoint ($10.78-10.83, Q3 FY24 release))
+  Min viable P/E at panic:          30x  [median of calendar-year P/E lows: 2014 26.8x, 2015 26.3x, 2016 27.9x, 2017 26.3x, 2018 30.0x, 2019 32.0x, 2020 28.1x, 2021 47.8x, 2022 42.9x, 2023 44.4x, 2024 54.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $324.15/share
+  Current $606.99 vs Updated EPP $324.15:  +87%  ⚠ far above floor — large drawdown room
+  Bear $79.43 vs Updated EPP $324.15:  -75%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -1.0      -12.9   BASE floor (vs +12 now)
+  Deferred revenue growth                        5.0       +3.3   BASE floor (vs +2 now)
+  Gross margin change                         -380.0     -426.3   BASE floor (vs +46 now)
+  Opex growth less revenue                       5.0       +2.6   BASE floor (vs +2 now)
+  Operating margin change                     -740.0     -732.7   BASE floor (vs -7 now)
+  Generative AI: net effect on software seats             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $10.80 × (1+11.9%)² = $13.53
+  At 43x P/E (conservative):  $581.88/share
+  + Cumul. dividends (2yr):  +$7.42/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $581.88  (▼25.11 from $606.99)
+  Conservative total return:  -3% over 2yr  = -1%/yr
+
+  11.9% EPS growth is what is left once the premium multiple (56.2x)
+  mean-reverts to 43x. Breakeven at 43x needs FY2026E EPS of $13.94,
+  i.e. 13.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $400.22  –  $676.62  (at 75th pct of range)
+  Annual dividend:      $3.60/share  (yield 0.6%)
+  Realized vol:         26% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.43
+  1-sigma range (1yr):  $450.99  –  $762.99  ($606.99 ± 26%)
+  2-sigma range (1yr):  $295.00  –  $918.98
+  ────────────────────────────────────────────────────────────
+  Bear $79.43 requires:  ~3.4σ price move  (unusual — requires fundamental break)
+  A seasonal software company, read year on year: the stock is +49% off its May
+  low (52 weeks) while revenue went from +11.3% (Q2 FY24) to +11.9% YoY (Q3 FY24), +99.0% on the quarter before (seasonal).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.63   30.2x  $  79.43    29.4%      7.4%   +22.0pp  EPS -50.7%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE       14.02   43.1x  $ 604.26    52.7%     25.7%   +27.0pp  EPS +13.9%/yr (Q4 FY24 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL       14.02   55.9x  $ 783.72    15.1%     56.3%   -41.2pp  EPS +13.9%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      28.17   67.2x  $1,893.02     2.9%     10.6%    -7.8pp  EPS +61.5%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $513.82  /  Market EV: $803.61  /  Current: $606.99
+  Conservative EV (2yr, ④): $581.88 + $7.42 divs = $589.30 total value
+  Downside (→ Bear $79.43): 86.9%   Upside (→ Bull $783.72): 29.1%   Ratio B 2.99x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $606.99 the market needs $802.74 in two years —
+  above the BULL case. That is a market composite of 2.61 against a model
+  read of 1.73: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.99x     +87%    -0.88  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.54x     +87%    -0.41  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +87%    -1.28  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.62x     +87%    -0.81  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.45x     +87%    -0.95  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.99x     +87%    -0.58  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.99x     +70%    -0.88  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.99x     +87%    -0.70  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY24 print (August) — revenue against the Q4 FY24 revenue guide (Q3 FY24 release): +12.9-14.3% YoY
+  (2) Deferred revenue — +1.7% YoY in Q3 FY24: subscriptions, support plans and tax services billed ahead of revenue
+  (3) The FY24 EPS guide — $10.78-10.83 GAAP (Q3 FY24 release)
+  (4) Operating expenses — support, selling and marketing, R&D and G&A +14.3% against revenue +11.9% in Q3 FY24 (+2.4pp)
+  (5) Capital structure at 56x — repurchases $1.97B in FY23 (purchases of treasury stock); cash dividends $0.889B
+  ✕ AVOID  |  EPP floor $324.15  |  ADD below ~$513.62  |  TRIM above $783.72
+════════════════════════════════════════════════════════════════════════
+

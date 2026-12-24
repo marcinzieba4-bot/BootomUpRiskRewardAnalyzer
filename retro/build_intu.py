@@ -8,7 +8,7 @@ and market statistics, the same five measures as signals with Intuit's own rule-
 each as-of date the builder
   1. selects only the history vintage, prints and guides whose 'published' date is <= AS_OF,
   2. computes every market statistic from daily prices truncated at AS_OF (Yahoo's series books no split after 2006-07-07, so every
-     close to 2021 is the price as traded; per-share facts published before a split are put on the AS_OF basis: on_basis),
+     close to 2026 is the price as traded; per-share facts published before a split are put on the AS_OF basis: on_basis),
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 The fiscal year ends on July 31 and carries the year it ends in. The method r2 inputs map as follows (retro/README.md, "INTU"; decided
@@ -52,7 +52,19 @@ before any INTU model was built or scored):
     quarter's revenue growth. The Q3 and Q4 FY20 releases give no range ('no_outlook'); the Q1 FY21 release gives them again;
   - words about a fiscal-year range ('fy_words', May 2021) leave the last numeric range (the ACN rule);
   - EV (2020-01-01) and CRYPTO (2020-10-21) are out of scope; the "why" says so with the 10-K's own words on payments ('theme_words').
-The kind is DURABLE. OFFSHORE is scoped to IT services. The builder refuses any other live theme and every event until an encoding is
+2022-2026 (decided before any date of the range was built; retro/README.md, "INTU 2022-2026"):
+  - no 10-K of the range has a five-year summary or quarterly data: each supplies the three years of its statements; earlier years stay as the
+    10-Ks before it have them. FY2015's $1.45 leaves the ten years with FY2025;
+  - an 8-K that recasts a 10-K's segments (2025-11-20, 2026-11-19) is a vintage of its own day with that 10-K's figures and the new lines
+    ('tenk_published' names the 10-K's own day, to which the 10-K's words belong);
+  - the ranges to October 2022 hold Mailchimp, their year-ago quarters do not; the ranges with the settlement (May 2022) and the restructuring
+    charges (May 2026) in them are used as published ('note');
+  - an 8-K that gives a revenue range in sentences and no EPS range (February 2022) leaves the last EPS range; its words about the year's
+    guidance are 'fy_words';
+  - GENAI (2022-11-30) is scoped to software seats among other things, which Intuit sells. A theme joins the watch list only from a company filing
+    that names it as a competitive risk (the MSFT, CRM and ADBE rule): the FY2023 10-K on ('events', genai_company_acknowledged), with no market
+    read. Before it the "why" says why it is off the list. GLP1 (2023-08-08) is out of scope.
+The kind is DURABLE. OFFSHORE is scoped to IT services. The builder refuses any other live theme and every other event until an encoding is
 decided; it also refuses a change of company name and a distribution, none of which occurs.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
@@ -67,6 +79,7 @@ Usage
   python3 retro/build_intu.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_intu.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_intu.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_intu.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/INTU/<AS_OF>
 """
 import argparse
@@ -236,7 +249,8 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: the price data has a split the fact sheet does not encode; encode it first")
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
     for kind in ("events", "distributions", "company_names"):
-        if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
+        if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of
+                and not (kind == "events" and x["theme"] == "GENAI" and x["kind"] == "genai_company_acknowledged")]:
             sys.exit(f"{as_of}: the INTU builder has no encoding for {kind}; decide one first")
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:      # a guide public on AS_OF may carry only encoded fields
         assert set(g) <= GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first", set(g) - GUIDE_KEYS)
@@ -419,7 +433,9 @@ def build(as_of, facts, raw, spx, engine, out):
                                     ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
                                     ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
                                     ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
-                                    ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), (as_of, live, "a theme with no encoding is live: decide its encoding first")
+                                    ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"],
+                                    ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI"],
+                                    ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]), (as_of, live, "a theme with no encoding is live: decide its encoding first")
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a software company on this date (OFFSHORE, the one theme live, is "
            f"scoped to IT services; Intuit sells software and buys such services: '{h['offshore_quote']}'), so the watch list is empty and these "
            "words stay here (the PEP obesity rule)")
@@ -432,14 +448,19 @@ def build(as_of, facts, raw, spx, engine, out):
             others += ("; STREAMING covers linear TV networks and pay-TV bundles" + (" and ENERGY_TRANSITION oil, gas and coal reserves and refining" if len(live) > 4 else "")
                        + f": Intuit owns none, and the {h['published_note']} has no words on them"
                        + (f", except climate change in a list of hazards to its own operations ('{h['theme_words']['ENERGY_TRANSITION']}')"
-                          if h["theme_words"].get("ENERGY_TRANSITION") else ""))
+                          if h["theme_words"].get("ENERGY_TRANSITION") else
+                          f", except climate change among the risks to its own operations ('{h['theme_words']['CLIMATE_RISK']}')"
+                          if h["theme_words"].get("CLIMATE_RISK") else ""))
         if len(live) > 5:
             others += "; EV covers combustion powertrains, auto parts and fuel retail, which Intuit does not sell"
         if len(live) > 6:
             assert h["theme_words"].get("CRYPTO"), (as_of, "CRYPTO is live: the vintage needs the 10-K's own words")
             others += (f"; CRYPTO covers payments networks, banks, exchanges and remittance bypassed by crypto and DeFi, while Intuit processes small businesses' "
                        f"payments beside its software and names banks and processors as its rivals there ('{h['theme_words']['CRYPTO']}', the {h['published_note']}, "
-                       "which has no words on crypto)")
+                       + (f"whose words on such technology are about its own use of it: '{h['theme_words']['CRYPTO_OWN']}')" if h["theme_words"].get("CRYPTO_OWN") else
+                          "which has no words on crypto)"))
+        if len(live) > 8:       # (2022-2026) GLP1
+            others += f"; GLP1 covers food, beverages and medical devices, and the {h['published_note']} has no words on it"
     if len(live) >= 2:      # CLOUD live (2012-10-30): out of scope, the company's own cloud words quoted (text only)
         assert h.get("cloud_quote"), (as_of, "CLOUD is live: the vintage needs the company's own cloud words")
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is scoped to Intuit's business on this date: OFFSHORE covers IT services (Intuit "
@@ -447,6 +468,34 @@ def build(as_of, facts, raw, spx, engine, out):
                f"data-center outsourcing, while the company's own cloud words are about how it delivers and grows ('{h['cloud_quote']}', {h['cloud_doc']})"
                + (f" and about rivals in its markets ('{h['cloud_rival_quote']}', the same 10-K)" if h["cloud_rival_quote"] else "") + others
                + "; so the watch list is empty and these words stay here (the CRM and ADBE reading)")
+    genai = next((t for t in live if t[1] == "GENAI"), None)
+    if genai:               # (2022-2026) scoped to software seats, which Intuit sells: on the watch list only from a 10-K that names it as a competitive risk
+        scope = TAXO["themes"]["GENAI"]["scope"]
+        tail = "; so the watch list is empty and these words stay here (the CRM and ADBE reading)"
+        lead = "; no disruption theme in taxonomy_eras.json is scoped to Intuit's business on this date: OFFSHORE"
+        assert why.count(tail) == 1 and why.count(lead) == 1
+        rival = [e for e in facts["events"] if e["theme"] == "GENAI" and e["published"] == h.get("tenk_published", h["published"])]      # a 10-K's words lapse with the next 10-K
+        if not rival:       # live, but the 10-K in force names no rival's AI (text only)
+            why = why.replace(lead, "; no disruption theme in taxonomy_eras.json is on the watch list on this date: OFFSHORE").replace(
+                tail, f"; GENAI is scoped to '{scope}': the scope names software seats, which Intuit sells, but a theme joins the watch list only from a company filing "
+                      f"that names it as a competitive risk (the MSFT, CRM and ADBE rule), and the {h['published_note']} speaks of AI only in its industry and in "
+                      f"Intuit's own offerings ('{h['ai_words']}'), with no word on generative AI" + tail)
+            sig_name, trigger = "Disruption theme: none on the watch list", "No live disruption theme is on the watch list"
+            theme_summary = f"no disruption theme is on the watch list (GENAI is live, but the {h['published_note']} names no rival's AI as a risk)"
+        else:               # company-acknowledged, no market read, a factor pair that nets to zero (the MSFT, CRM and ADBE rule)
+            e, stage = rival[-1], "genai"
+            why = why.replace(lead, "; of the disruption themes in taxonomy_eras.json only GENAI is scoped to Intuit's business on this date: OFFSHORE").replace(
+                tail, f"; GENAI is scoped to '{scope}': Intuit sells software seats, and the {e['doc']} names rivals' AI as a competitive risk, so GENAI is on the watch "
+                      "list, company-acknowledged with no market read (the MSFT, CRM and ADBE rule); the other themes' words stay here (text only)")
+            val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+            watch = [{"theme": "GENAI", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: Intuit's own {e['doc']}, under '{e['heading']}', says '{e['risk_quote'].rstrip('.')}'. It builds AI of its own: '{e['offering']}' The stock "
+                                 f"trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (GENAI) only if dated evidence shows the "
+                                 "market pricing AI substitution of Intuit's software seats specifically.")}]
+            factors = [("Generative AI: Intuit builds AI into its own platform", 0.2, 0.10), (f"AI competition ({e['doc']}): {e['risk_short']}", -0.2, 0.10)]
+            sig_name = "Generative AI: net effect on software seats"
+            trigger = "Customers move bookkeeping and tax work to general AI tools faster than Intuit's own AI keeps them"
+            theme_summary = "generative AI is live and company-acknowledged; no dated evidence ties the multiple to it"
     cat4 = (f"(4) Operating expenses — support, selling and marketing, R&D and G&A {latest['opex_pct']:+.1f}% against revenue "
             f"{latest['sales_pct']:+.1f}% in {latest['quarter']} ({latest['opex_gap_pp']:+.1f}pp)")
 

@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "INTU",
+ "company": "Intuit Inc.",
+ "as_of": "2025-09-12",
+ "price_date": "2025-09-12",
+ "price": 646.03,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged-software signals with Intuit's rule-T thresholds; fiscal years ending on July 31",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Intuit is a global financial technology platform with a mission to power prosperity around the world.' 'We face intense competition in all aspects of our businesses across all of our offerings.' Rivals: 'business software providers, including industry-specific vertical software providers and embedded software providers' Consumer tax: 'private and publicly-funded tax preparation and filing service providers, including embedded software providers' (FY2025 10-K). 'Our tax offerings have significant seasonal patterns.' (the same 10-K): seasonal within the year, so every growth rate here is against the same quarter a year before; DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); of the disruption themes in taxonomy_eras.json only GENAI is scoped to Intuit's business on this date: OFFSHORE covers IT services (Intuit sells software and buys such services: 'We augment the services we provide with outsourced partnerships domestically and internationally.'), and CLOUD covers on-premise hardware, storage, legacy databases and data-center outsourcing, while the company's own cloud words are about how it delivers and grows ('We use public cloud providers, such as Amazon Web Services and Google Cloud Platform, for most of our systems, networks, and databases used to operate these online offerings.', the FY2025 10-K); ECOMMERCE covers physical retail, malls, grocery and distribution, while Intuit sells software, its packaged part also through stores ('Because many customers shop across multiple channels, we continue to coordinate our online, offline, and retail presence and promotions', the FY2025 10-K); STREAMING covers linear TV networks and pay-TV bundles and ENERGY_TRANSITION oil, gas and coal reserves and refining: Intuit owns none, and the FY2025 10-K has no words on them, except climate change among the risks to its own operations ('Climate change may have an impact on our business.'); EV covers combustion powertrains, auto parts and fuel retail, which Intuit does not sell; CRYPTO covers payments networks, banks, exchanges and remittance bypassed by crypto and DeFi, while Intuit processes small businesses' payments beside its software and names banks and processors as its rivals there ('companies and banks that provide money services, including merchant payment processing, bill pay, checking and savings accounts, financing and point of sale devices', the FY2025 10-K, which has no words on crypto); GLP1 covers food, beverages and medical devices, and the FY2025 10-K has no words on it; GENAI is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': Intuit sells software seats, and the FY2025 10-K names rivals' AI as a competitive risk, so GENAI is on the watch list, company-acknowledged with no market read (the MSFT, CRM and ADBE rule); the other themes' words stay here (text only)",
+  "theme_watch": [
+   {
+    "theme": "GENAI",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Intuit's own FY2025 10-K, under 'COMPETITION', says 'Our competitors may introduce superior products and services, successfully use and deploy new technologies such as AI that may reduce customer demand for our products or services'. It builds AI of its own: 'Our innovation has been possible with the investments in our proprietary Generative AI Operating System (GenOS), which have enabled us to fuel innovation with unparalleled speed for our customers.' The stock trades at 41.4x FY26E — near its own median. Re-file as DISRUPTION_EXPOSED (GENAI) only if dated evidence shows the market pricing AI substitution of Intuit's software seats specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Intuit is a global financial technology platform with a mission to power prosperity around the world.' 'We face intense competition in all aspects of our businesses across all of our offerings.' Rivals: 'business software providers, including industry-specific vertical software providers and embedded software providers' Consumer tax: 'private and publicly-funded tax preparation and filing service providers, including embedded software providers' (FY2025 10-K). 'Our tax offerings have significant seasonal patterns.' (the same 10-K): seasonal within the year, so every growth rate here is against the same quarter a year before; DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); of the disruption themes in taxonomy_eras.json only GENAI is scoped to Intuit's business on this date: OFFSHORE covers IT services (Intuit sells software and buys such services: 'We augment the services we provide with outsourced partnerships domestically and internationally.'), and CLOUD covers on-premise hardware, storage, legacy databases and data-center outsourcing, while the company's own cloud words are about how it delivers and grows ('We use public cloud providers, such as Amazon Web Services and Google Cloud Platform, for most of our systems, networks, and databases used to operate these online offerings.', the FY2025 10-K); ECOMMERCE covers physical retail, malls, grocery and distribution, while Intuit sells software, its packaged part also through stores ('Because many customers shop across multiple channels, we continue to coordinate our online, offline, and retail presence and promotions', the FY2025 10-K); STREAMING covers linear TV networks and pay-TV bundles and ENERGY_TRANSITION oil, gas and coal reserves and refining: Intuit owns none, and the FY2025 10-K has no words on them, except climate change among the risks to its own operations ('Climate change may have an impact on our business.'); EV covers combustion powertrains, auto parts and fuel retail, which Intuit does not sell; CRYPTO covers payments networks, banks, exchanges and remittance bypassed by crypto and DeFi, while Intuit processes small businesses' payments beside its software and names banks and processors as its rivals there ('companies and banks that provide money services, including merchant payment processing, bill pay, checking and savings accounts, financing and point of sale devices', the FY2025 10-K, which has no words on crypto); GLP1 covers food, beverages and medical devices, and the FY2025 10-K has no words on it; GENAI is scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': Intuit sells software seats, and the FY2025 10-K names rivals' AI as a competitive risk, so GENAI is on the watch list, company-acknowledged with no market read (the MSFT, CRM and ADBE rule); the other themes' words stay here (text only). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.40x; +30% to EPP floor; model-vs-market gap +0.91; conservative 2yr +31%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.4,
+  "ratio_b_fmt": "0.40x",
+  "epp": 498.88,
+  "epp_gap_pct": 29.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.65,
+  "sca": 0.179,
+  "adj_composite": 2.829,
+  "market_composite": 1.92,
+  "adj_gap": 0.91,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 31.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 14.46,
+    "pe": 30.9,
+    "price": 446.81,
+    "desc": "EPS -3.7%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 20.18,
+    "pe": 43.7,
+    "price": 881.87,
+    "desc": "EPS +13.8%/yr (Q1 FY26 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 21.77,
+    "pe": 52.4,
+    "price": 1140.75,
+    "desc": "EPS +18.2%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 26.1,
+    "pe": 62.3,
+    "price": 1626.03,
+    "desc": "EPS +29.4%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.4,
+   "epp_gap_pct": 29.5,
+   "adj_gap": 0.91,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 31.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.2,
+   "epp_gap_pct": 29.5,
+   "adj_gap": 1.27,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 31.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 29.5,
+   "adj_gap": 0.35,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 31.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.35,
+   "epp_gap_pct": 29.5,
+   "adj_gap": 0.99,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 31.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.46,
+   "epp_gap_pct": 29.5,
+   "adj_gap": 0.81,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 31.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.4,
+   "epp_gap_pct": 29.5,
+   "adj_gap": 1.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 31.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.4,
+   "epp_gap_pct": 18.4,
+   "adj_gap": 0.91,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 31.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.4,
+   "epp_gap_pct": 29.5,
+   "adj_gap": 1.12,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 31.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "INTU (retrospective, 2025-09-12) ◉ BUY — Ratio B 0.40x (30.8% downside to Bear $446.81 / +76.6% upside to Bull $1140.75) | Adj composite 2.83 vs market 1.92: gap +0.91 [UNDERVALUED] | +29% above the EPP floor $498.88 (32x FY26E $15.59) | Conservative 2-yr case: +31.2% total (+15.6%/yr) | At 41.4x FY26E the 15% hurdle price $854.37 sits at or below the BASE case; revenue +20.3% YoY in Q4 FY25, forward revenues +14-15% (Q1 FY26 revenue guide (Q4 FY25 release)); generative AI is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "IN102",
+   "published": "2025-09-04",
+   "filed": "accepted 2025-09-03 16:16 ET (after the close); public before the open of 2025-09-04",
+   "title": "Intuit Inc. 10-K for fiscal 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687825000035/0000896878-25-000035.txt",
+   "supports": "the fiscal 2025 history vintage (statements 2023-2025; no five-year summary), segments"
+  },
+  {
+   "id": "IN73",
+   "published": "2018-09-04",
+   "filed": "accepted 2018-08-31 17:05 ET (after the close); public before the open of 2018-09-04, the next trading day (Labor Day between)",
+   "title": "Intuit Inc. 10-K for fiscal 2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687818000171/0000896878-18-000171.txt",
+   "supports": "the fiscal 2018 history vintage (five-year summary 2014-2018, statements 2016-2018, fiscal 2017-2018 as adjusted for Topic 606)"
+  },
+  {
+   "id": "IN74",
+   "published": "2019-09-03",
+   "filed": "accepted 2019-08-30 16:30 ET (after the close); public before the open of 2019-09-03, the next trading day (Labor Day between)",
+   "title": "Intuit Inc. 10-K for fiscal 2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687819000132/0000896878-19-000132.txt",
+   "supports": "the fiscal 2019 history vintage (five-year summary 2015-2019, statements 2017-2019), segments"
+  },
+  {
+   "id": "IN75",
+   "published": "2020-09-01",
+   "filed": "accepted 2020-08-31 16:31 ET (after the close); public before the open of 2020-09-01",
+   "title": "Intuit Inc. 10-K for fiscal 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687820000148/0000896878-20-000148.txt",
+   "supports": "the fiscal 2020 history vintage (five-year summary 2016-2020, statements 2018-2020), segments"
+  },
+  {
+   "id": "IN76",
+   "published": "2021-09-09",
+   "filed": "accepted 2021-09-08 16:09 ET (after the close); public before the open of 2021-09-09",
+   "title": "Intuit Inc. 10-K for fiscal 2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687821000233/0000896878-21-000233.txt",
+   "supports": "the fiscal 2021 history vintage (statements 2019-2021; no five-year summary), segments"
+  },
+  {
+   "id": "IN99",
+   "published": "2022-09-06",
+   "filed": "accepted 2022-09-02 17:09 ET (after the close); public before the open of 2022-09-06, the next trading day (Labor Day between)",
+   "title": "Intuit Inc. 10-K for fiscal 2022",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687822000028/0000896878-22-000028.txt",
+   "supports": "the fiscal 2022 history vintage (statements 2020-2022; no five-year summary), segments"
+  },
+  {
+   "id": "IN100",
+   "published": "2023-09-05",
+   "filed": "accepted 2023-09-01 16:08 ET (after the close); public before the open of 2023-09-05, the next trading day (Labor Day between)",
+   "title": "Intuit Inc. 10-K for fiscal 2023",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687823000034/0000896878-23-000034.txt",
+   "supports": "the fiscal 2023 history vintage (statements 2021-2023; no five-year summary), segments"
+  },
+  {
+   "id": "IN101",
+   "published": "2024-09-05",
+   "filed": "accepted 2024-09-04 18:26 ET (after the close); public before the open of 2024-09-05",
+   "title": "Intuit Inc. 10-K for fiscal 2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687824000039/0000896878-24-000039.txt",
+   "supports": "the fiscal 2024 history vintage (statements 2022-2024; no five-year summary), segments"
+  },
+  {
+   "id": "IN120",
+   "published": "2025-08-22",
+   "filed": "accepted 2025-08-21 16:02 ET (after the close); public before the open of 2025-08-22",
+   "title": "Intuit Q4 FY25 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687825000031/0000896878-25-000031.txt",
+   "supports": "the Q4 FY25 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN119",
+   "published": "2025-05-23",
+   "filed": "accepted 2025-05-22 16:02 ET (after the close); public before the open of 2025-05-23",
+   "title": "Intuit Q3 FY25 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687825000020/0000896878-25-000020.txt",
+   "supports": "the Q3 FY25 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN117",
+   "published": "2024-11-22",
+   "filed": "accepted 2024-11-21 16:07 ET (after the close); public before the open of 2024-11-22",
+   "title": "Intuit Q1 FY25 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687824000051/0000896878-24-000051.txt",
+   "supports": "the Q1 FY25 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "Y0",
+   "published": "2025-09-12",
+   "title": "Yahoo Finance daily prices, INTU and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/INTU/history",
+   "supports": "close $646.03 as traded on AS_OF (Yahoo's split-adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2026 after 2025 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}
