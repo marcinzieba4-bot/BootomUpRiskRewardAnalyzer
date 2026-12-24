@@ -104,9 +104,10 @@ def rule_t(rt, keys=RULE_T_KEYS):
     return out
 
 
-def check_basis(facts, h):
-    """Every per-share figure and share count of a vintage, re-derived: as printed, over (times) the splits after its source was published."""
-    f = lambda sid: math.prod(s["ratio"] for s in facts["splits"] if facts["sources"][sid]["published"] < s["effective"])
+def check_basis(facts, h, as_of):
+    """Every per-share figure and share count of a vintage, re-derived: as printed, over (times) the splits public on AS_OF that took effect
+    after its source was published."""
+    f = lambda sid: math.prod(s["ratio"] for s in facts["splits"] if facts["sources"][sid]["published"] < s["effective"] <= as_of)
     for y, e in h["eps_normalized"].items():
         d, n = h["eps_detail"][y], h["shares_detail"][y]
         assert d["divided_by"] == f(d["source"]) and abs(d["printed"] / d["divided_by"] - e) < 1e-4, (h["doc"], y, "EPS basis")
@@ -153,7 +154,7 @@ def build(as_of, facts, raw, spx, engine, out):
     for v in vintages:                                 # the fiscal calendar the vintages state must match the rule
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert f"{y}-12-31" == end, (y, end)
-        check_basis(facts, v)
+        check_basis(facts, v, as_of)
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
         assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first", set(g) ^ GUIDE_KEYS)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
