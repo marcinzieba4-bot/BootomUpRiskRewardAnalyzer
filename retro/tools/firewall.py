@@ -8636,7 +8636,8 @@ try:
                            # close of the merged share from the plant on that the real facts refuse must pass. Then the models (FER
                            # from 2015): on disk, every kind of fact the builder reads planted after the cutoff with absurd values (a Q4
                            # print with its year and its accounts' later figures, accounts that rewrite every year, flexible dividends,
-                           # buyback programmes, notes that replace each earlier one, readings of every theme, and the lists the builder
+                           # buyback programmes, notes that replace each earlier one, readings of every theme, a new name of the
+                           # parent, a new stake, and the lists the builder
                            # refuses until encoded), and every price of FER.MC and the S&P 500 from the cutoff on times 10; every model
                            # dated before the cutoff must rebuild byte for byte with no planted text
         sys.path.insert(0, os.path.join(ROOT, "retro"))
@@ -8681,16 +8682,18 @@ try:
         v = copy.deepcopy(f0["history_vintages"][-1])
         v.update(published=later, source=k, also_sources=[k], kind="FY2099 PLANTED", eps_normalized={y: 0.01 for y in ys}, eps_excluded={"2008": "PLANTED"},
                  one_off_tests={y: test for y in ys}, revenue_b={y: 0.01 for y in ys}, shares_m={y: 1.0 for y in ys}, groups=[["PLANTED", 1, -99]],
-                 why_quotes=["PLANTED"], fy_label="FY99", **{x: "PLANTED" for x in ("normalization", "revenue_note", "shares_note", "groups_basis", "words_from", "ocf_label")},
+                 why_quotes=["PLANTED"], fy_label="FY99", **{x: "PLANTED" for x in ("normalization", "revenue_note", "shares_note", "groups_basis", "words_from", "ocf_label", "business")},
                  **{x: 99.0 for x in ("prev_fy_sales_growth", "prev_fy_pretax_margin", "tax_rate", "ocf_b", "net_cash_b")})
         f["history_vintages"].append(v)
-        f["dividends"].append({"published": later, "source": k, "amount": 9.99, "ex_date": later, "annual": 99.9, "quote": "PLANTED", "note": "PLANTED"})
+        f["dividends"].append({"published": later, "source": k, "amount": 9.99, "ex_date": later, "annual": 99.9, "quote": "PLANTED", "note": "PLANTED", "kind": "cash", "parts": [k]})
         f["buyback_programs"].append({"published": later, "source": k, "text": "PLANTED", "quote": "PLANTED"})
         for x in f0["notes"] or [{"source": k}]:
             f["notes"].append({"published": later, "source": k, "kind": "offer", "text": "PLANTED", "quote": "PLANTED", "replaces": x["source"]})
         for th in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"):
             f["theme_reads"].append({"theme": th, "published": later, "source": k, "doc": "PLANTED", "reading": "PLANTED"})
-        for x in ("events", "company_names", "restatements", "guides", "splits"):
+        f["company_names"].append({"published": later, "source": k, "ratio_source": k, "name": "PLANTED", "isin": "PLANTED", "text": "PLANTED", "quote": "PLANTED"})
+        f["stakes"].append({"published": later, "source": k, "text": "PLANTED", "quote": "PLANTED"})
+        for x in ("events", "restatements", "guides", "splits"):
             f[x].append({"published": later, "source": k, "quote": "PLANTED"})
         with open(FACTS, "w", encoding="utf-8") as fh:
             json.dump(f, fh, indent=1)

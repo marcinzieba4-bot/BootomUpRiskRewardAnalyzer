@@ -100423,7 +100423,7 @@ The hindsight results are in `staging/retrospective/UBER/FINDINGS.md` (computed 
 
 <!-- end of DSV -->
 
-## FER (Grupo Ferrovial, S.A., later Ferrovial, S.A., Ferrovial SE and Ferrovial N.V.): the hundred-and-fifty-second ticker, in staging, 2015-02-26 to 2021-12-30 (2008 to 2015-02-20: every date refused)
+## FER (Grupo Ferrovial, S.A., later Ferrovial, S.A., Ferrovial SE and Ferrovial N.V.): the hundred-and-fifty-second ticker, in staging, 2015-02-26 to 2026-12-18 (2008 to 2015-02-20: every date refused)
 
 ### FER: whose share price Yahoo's FER.MC holds (settled 2026-12-23, before any set-up)
 
@@ -100672,6 +100672,7 @@ The texts of the notices (deals, provisions) are in `retro/generators/fer/notes_
   of 2018 and 2019 state none either, until the accounts (one weekly date each).
 - **EBITDA of 2019** is before IFRS 16, the pair that each report sets against 2018. Birmingham's provision (Q1 2018) and that of three US contracts (Q1 2019, EUR 345M) stay in the margins.
 - **Flexible dividend:** 0.314, 0.407, 0.311, 0.408, 0.312, 0.200, 0.197, 0.305. Yahoo's eight amounts and dates equal the company's guaranteed prices and ex-dates.
+  Scoring only: the outcomes from 2020-07-10 on also hold the dividend of 2023-07-05, corrected on 2026-12-24 from Yahoo's net EUR 0.244 to the gross EUR 0.2871 (see "FER 2022-2026"); 78 changed here, no label.
 - **Guides:** none for group sales, EPS or margin in numbers. The 2020-2024 plan (2020-01-29) gives multi-year ambitions and is not used.
 - **Themes:** EV (from 2020-01-01) and CRYPTO (from 2020-10-21) read on the accounts, out of scope like the rest: electric vehicles are named as a source of business, crypto-assets not at all.
 - **Text only:** the provisions, the sales of Services' parts and of toll roads, the purchase in IRB, and the four buyback programmes.
@@ -100714,6 +100715,104 @@ that this range added.
 **Ready to extend (2022-2026).** Start with the FY2021 results of 2022-02-24 (form in other relevant information no. 14319, report 14323) and accounts (19225, an ESEF package). FY2021 carries the gain on the environment business, so test it on
 both lines and use continuing operations where printed. Then move `GATE_RANGES`, `LAST_READ`, `WINDOW_GAPS`. From June 2023 the CNMV lists a new parent (Ferrovial SE): name, ISIN and symbol need their encoding first.
 EPS from continuing operations of 2017 and earlier would close the seam only if a filing prints it.
+
+### FER 2022-2026: 259 dates from 2022-01-07 to 2026-12-18, none refused; a new parent in June 2023; FY2022, FY2023 and FY2025 join the EPS history, FY2021 and FY2024 stay out
+
+```bash
+# DIR: the 78 new documents as <file>.pdf (names and links: the fact sheet's sources), 19225.xhtml, 19692.xhtml, iai2025.htm and urls_2022.json
+python3 retro/generators/fer/gen_fer_2022.py DIR --prepare                  # pdftotext and html2rows.py; two scanned notices are transcribed in the script
+python3 -I retro/generators/fer/gen_fer_2022.py DIR                         # after the other three; asserts the 2008-2021 facts unchanged
+python3 -I retro/tools/verbatim.py DIR/checklist_fer_2022.json              # 297/297
+python3 retro/build_fer.py --weekly 2022-01-01 2026-12-18                   # 259 dates, every one built
+python3 retro/build_fer.py --gate-md
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/FER/202[2-6]-*/ --no-index
+python3 retro/generators/fer/controls_fer_2022.py --gate; python3 retro/generators/fer/controls_fer_2022.py --part 1/3      # ... 3/3
+python3 retro/generators/fer/sens_fer_2226.py SCRATCH --part 1/4            # ... 4/4: the sensitivity below
+python3 retro/tools/firewall.py 2026-12-19 FER                              # and the other cutoffs named below, one at a time in one checkout
+```
+
+The texts of the notices are in `retro/generators/fer/notes_2022.json`, each with its quotation.
+
+**The parent.** Ferrovial, S.A. (ISIN ES0118900010) merged into its Dutch subsidiary, which became Ferrovial SE (ISIN NL0015001FS8) and first traded on 2023-06-16. Each holder got one share for one
+(CNMV notice 22996: 'le será adjudicada una (1) Acción nueva por cada Acción de Ferrovial'), so FER.MC goes on: 28.92 on 2023-06-15, 29.55 on 2023-06-16. On 2026-04-30 it became Ferrovial N.V., the
+same company and shares. Each model prints the name of its own date. The home member state is the Netherlands from the merger on. The CNMV lists the new parent under nif N0119863I, so one register serves the whole range; the SEC's
+files under CIK 0001468522 were read as a check, and for one document (below). The dollar line on Nasdaq is never read.
+
+**The five full years** (EUR million after tax; the test of 2010-2020, on the gains alone, on EPS from continuing operations):
+
+| Year | EPS used | Result on that line | One-off gains listed | Without them | Verdict |
+|---|---|---|---|---|---|
+| 2021 | (1.32) | 974 | 1,131: the I-66 toll road 1,117, other sales 14 | a loss | **out** |
+| 2022 | 0.32, then 0.16 | 238, then 121 | 17: other items | 221, then 104 | **in** |
+| 2023 | 0.60 | 444 | 203: a Supreme Court tax ruling 119, derivatives 43, the Azores toll road 41 | 241 | **in** |
+| 2024 | (4.45) | 3,225 | 2,718: Heathrow 2,570, IRB 116, Serveo 32 | 507 | **out** |
+| 2025 | 1.21 | 868 | 272: AGS airports | 596 | **in** |
+
+- **2021:** the accounts' own result without one-off items is a loss of EUR 226M, so nothing stands in for it. 2024 has no published figure without its gains, and none is derived.
+- **2022 has two EPS.** Its own accounts print EUR 0.32 from continuing operations, before minority interests (as 2018's 0.61 is). The FY2023 accounts print 0.16 for the same year and line, after them. The latest accounts that report
+  a year give its figure (method r2), so 0.16 counts from 2024-02-28.
+- **2022 is a close call on one line.** The accounts' table nets the derivatives to a charge of 20, and the test takes that line, as in 2015 to 2019. Inside it stands a gain of 68 on a bond's pre-hedge. Counted on its own, the year stays in on
+  the 0.32 line (85 against 153) and falls out on the 0.16 line (85 against 36).
+- **2023 has two results.** The accounts filed with the CNMV book the tax ruling in 2023 (EUR 0.60, in the reports of 2023, 2024 and 2025 alike). The SEC filings, from the registration statement of 2024-04-16 on, book it
+  earlier and print EUR 0.44. The series follows the accounts it has followed from the start.
+- **2023 and 2025 rest on the accounts' own lists.** From 2023 on the accounts have no table of one-off items; they name them at the head of the notes on the result. With the net prior-year tax line in place of the ruling's tax, 2023 stays in by
+  EUR 10M (217 against 227); with every tax gain counted gross it is out. 2025 stays in with prior-year tax added (366 against 502) and falls out if derivatives (90 before tax) are added too.
+
+**Encodings (decided before any class was seen, and before any outcome).**
+
+- **Dating of the FY2022 accounts.** The register shows 2023-03-22 because the file was sent again in another format. The company's certificate (CNMV 19692) says that the content is that of 2023-02-28, 'sin que haya variación alguna en su contenido'
+  apart from the format of the non-financial statement, so they count from 2023-03-01. The register likewise names the two parts of the interim form changed on 2023-03-21; neither holds a figure used here.
+- **FY2025 report:** the CNMV's copy (no. 39156) arrives cut short, so the text is that of the same report's exhibit in the SEC Form 6-K 0001628280-26-011797. Its date is the CNMV registration.
+- **Reports in English** (the FY2023 to FY2025, H1 2024, H1 2026 and nine-month 2026 reports): 'LfL growth' is the like-for-like figure, 'Adjusted EBITDA' and 'Adjusted EBIT' the EBITDA and the EBIT before impairments and disposals.
+- **Net profit** is display only. From 2022 on the first-quarter and nine-month reports print none; the model says so, and gives the half-year's or the year's figure where one exists.
+- **Order book:** against the level that the report of a year before printed, as before. The FY2024 report restates 2023's level without Energy (15,179 instead of 15,632); no class or tier moves.
+- **Dividends.** From June 2023 the flexible dividend is a gross amount per share, in cash or shares. The rate of a date is the last two of them, plus a cash dividend declared since the older one (EUR 0.0346 in December 2024, EUR 0.077 in December
+  2025). It runs from 0.583 to 1.393. **Yahoo is wrong once:** it lists EUR 0.244 on 2023-07-05, 85% of the EUR 0.2871 announced (net of the Dutch withholding tax). The other eleven amounts and all
+  twelve dates are the company's. The model uses the announced amount, and so does the scoring since 2026-12-24 (`gross_dividend` in
+  retro/retro_tool.py): 156 outcomes, 2020-07-10 to 2023-06-30, moved by at most 0.3 points, and one label changed (one year against SPY, 2023-03-10). No model reads it.
+- **Stakes in the text:** Heathrow 25% to 2024-12-12, then 5.25%, none from 2025-07-04; the 407 ETR 43.23%, then 48.29% from 2025-06-06.
+- **Themes:** GENAI (from 2022-11-30) and GLP1 (from 2023-08-08) read on the accounts, out of scope like the rest. The accounts name artificial intelligence as a tool of the group's own, and self-driving cars as users of its roads.
+- **CYCLICAL** stays. The FY2021, FY2022 and FY2025 accounts do not say the word, so those models quote the year before that does, and name it.
+- **Guides:** none for group sales, EPS or margin in numbers. The Construction margin goals and the 2024 capital markets day's ambitions are not used.
+- **Trading days are Yahoo's.** The range ends on 2026-12-18, the last complete week; the documents were read to that day.
+- **Anachronisms:** "Ferrovial SE" (2023-03-02) and "Ferrovial N.V." (2026-02-26) added.
+
+**Results, point in time.** RICH 220, FAIR 22, CHEAP 17. Tiers: AVOID 225, WATCHLIST 21, BUY 9, ACCUMULATE 4. 144 dates hold on all eight robustness variants. **The last date, 2026-12-18 (EUR 56.02), is FAIR and WATCHLIST.**
+- **RICH throughout 2022, 2023 and 2025.** The other classes come in April and May 2024 and from 2026-03-06, once EUR 1.21 is the anchor. CHEAP is 2026-03-20 and 2026-08-14 to 2026-11-27.
+- **The CHEAP dates lean on one year.** Without FY2025, 12 of the 17 turn RICH and 5 FAIR.
+- **XBULL means little from 2024-02-28 on.** The days of 2022 are priced at about 150 times EUR 0.16, so the 90th percentile is a multiple that no other year has seen. BULL's 75th percentile feels it less.
+
+**Sensitivity** (each call changed alone, the 259 dates rebuilt and classified offline; no outcome consulted):
+
+| Encoding changed | Classes | Tiers |
+|---|---|---|
+| FY2017 out (it passed its own test by EUR 14M) | **89 (64 RICH to FAIR, 18 FAIR to CHEAP, 7 RICH to CHEAP)** | 114 |
+| FY2022 and FY2025 both out | 39 (to RICH) | 34 |
+| FY2025 out | **34 (29 to RICH, 5 to FAIR)** | 32 |
+| every signal at BEAR | 32 (30 to RICH, 2 to FAIR) | 0 |
+| FY2023 at EUR 0.44 from 2024-04-16, as the SEC filings print it | **28 (20 to CHEAP, 4 to FAIR, 4 to RICH)** | 36 |
+| FY2022 out | 22 (15 to RICH, 7 to FAIR) | 18 |
+| FY2025 at EUR 1.24, the group's | 15 (9 to CHEAP, 6 to FAIR) | 7 |
+| FY2023 out | 10 (5 to RICH, 5 to FAIR) | 5 |
+| FY2016 kept at EUR 0.51 | 7 (5 to RICH, 2 to FAIR) | 8 |
+| BASE and the sales signal on the year to date's growth as reported | 6 | 9 |
+| BASE and the sales signal on the quarter's growth as reported | 4 | 11 |
+| FY2022 at EUR 0.32 throughout | 4 (to RICH) | 0 |
+| FY2022 at the group's EUR 0.25 and 0.24; the order book restated; no net share change; every signal at XBULL | 0 each | 0 each |
+
+**Checks.** Verbatim 297/297. The 358 earlier models rebuild byte for byte. `retro_tool run` passes on all 259 dates; its 13 warnings are digits inside figures read as years. Controls: 14/14 on the gate, dating and dividends, and 274 on the models, none changing an
+earlier date (14 more are inert: facts that a later one replaces before a weekly date, and copies the builder does not read). `leak_scan`: 2 hits, both trading-day counts. `forward_refs`: 12, the ex-dates that the notices themselves announce.
+`selftext`: 16 misses, translations ("Dutch", "North Carolina") and theme names.
+**Firewall:** 146 cutoffs (every source date of the whole series, the theme dates, 2018-01-01, 2022-01-01 and 2026-12-19), run in four separate copies of the checkout: 0 refusals changed, 0 files changed, no
+planted text. The plant now also carries a new name of the parent, a new stake and the later kinds of dividend.
+
+**Judgement calls that could carry hindsight,** made by a builder who knows the later years:
+- FY2025 kept (34 classes) and FY2017 kept from the range before (89 classes here): together they decide most of what is not RICH;
+- the statutory EUR 0.60 instead of the SEC's EUR 0.44 for 2023 (28 classes), and 2022 at EUR 0.16 from 2024 (4 classes);
+- one line for the derivatives in 2022, and the accounts' own list in 2023 and 2025, in the one-off test (22, 10 and 34 classes if those years fall out);
+- like-for-like instead of reported growth (6 classes), and CYCLICAL (label only).
+
+This is the ticker's last range. The hindsight results are in `staging/retrospective/FER/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
 <!-- end of FER -->
 

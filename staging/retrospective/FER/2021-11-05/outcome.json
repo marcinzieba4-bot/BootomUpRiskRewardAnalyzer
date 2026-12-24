@@ -2,7 +2,7 @@
  "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
  "ticker": "FER",
  "as_of": "2021-11-05",
- "computed": "2026-12-23",
+ "computed": "2026-12-24",
  "data_source": "Yahoo Finance daily closes + dividends (FER, benchmark SPY)",
  "horizons": {
   "6m": {
@@ -26,19 +26,19 @@
   "2y": {
    "date": "2023-11-03",
    "price": 28.88,
-   "dividends": 1.36,
-   "total_return_pct": 10.4,
+   "dividends": 1.41,
+   "total_return_pct": 10.5,
    "benchmark_total_return_pct": -4.5,
-   "excess_pct": 14.9,
+   "excess_pct": 15.1,
    "hurdle_pct": 32.2
   },
   "3y": {
    "date": "2024-11-05",
    "price": 36.36,
-   "dividends": 1.67,
-   "total_return_pct": 38.8,
+   "dividends": 1.71,
+   "total_return_pct": 38.9,
    "benchmark_total_return_pct": 27.3,
-   "excess_pct": 11.5,
+   "excess_pct": 11.7,
    "hurdle_pct": 52.1
   }
  },
