@@ -99765,7 +99765,7 @@ from a tax valuation release and a $97 million net headwind (pre-tax) from reval
 - **The $620M is not counted,** because the release gives it no amount (the rule of NVDA's FY2011 write-down) and the 10-K leaves it out of the items that it says net income "includes", showing it only in the rate table, where $590M
   of charges for unrecognized tax benefits stand beside it.
 - **The other reading is one switch** in the builder (`STOCK_LOSS_ONE_OFF`, `--stock-loss-one-off`). It can start only with the 10-K that gives the amount, so it would refuse **44 of the 46 dates** (2026-02-20 to 2026-12-18) and leave
-  2026-02-05 and 2026-02-13. The coordinator agreed on 2026-12-23 to keep FY2025 and is reporting the call to the owner. The choice was made and committed before any outcome; the switch, this table and the count of 44 were added
+  2026-02-05 and 2026-02-13. The coordinator agreed on 2026-12-23 to keep FY2025, and **the owner confirmed it on 2026-12-24, after the outcomes were known**. The choice was made and committed before any outcome; the switch, this table and the count of 44 were added
   after the outcomes were computed, and changed no model.
 
 **The company's own figure is not used.** From the 8-K of 2026-01-12 Uber publishes non-GAAP EPS (2024 $1.82, 2025 $2.45). Unlike most, it keeps stock-based compensation in. But it also
