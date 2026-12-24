@@ -9028,6 +9028,14 @@ try:
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "organic": [-50, -40],
                                 "fx": -40, "fx_note": "PLANTED"})
         f["notes"].append({"published": later, "source": last["source"], "topic": "deal", "text": "PLANTED", "quote": "PLANTED", "ends": True})
+        # (ETN 2018-2021) a later withdrawal of every field it can name, a later effect of deals on sales, a later EPS name and ends of every named deal
+        for y in (int(cutoff[:4]), int(cutoff[:4]) + 1):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "withdrawn": ["eps_guide", "organic", "fx", "deals"]})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "organic": [-50, -40], "deals": -40,
+                                "deals_note": "PLANTED", "eps_guide": [0.01, 0.02], "eps_note": "PLANTED", "eps_name": "PLANTED", "op_eps_guide": [0.03, 0.04],
+                                "op_words": ["PLANTED", "PLANTED"]})
+        for k in sorted({x["deal"] for x in f["notes"] if "deal" in x} | {"PLANTED"}):
+            f["notes"].append({"published": later, "source": last["source"], "topic": "deal", "deal": k, "text": "PLANTED", "quote": "PLANTED", "ends": k != "PLANTED"})
     # </ETN firewall block>
     # <RTX firewall block>
     if TICKER == "RTX":    # absurd full-year actuals on the planted print for the year after the latest vintage or Q4 print, a later vintage whose
