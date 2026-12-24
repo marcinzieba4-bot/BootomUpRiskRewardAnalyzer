@@ -5833,6 +5833,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2020-03-02 is a Q4 print before the report (`fy_actual`). The Q1/2020 report voids the outlook; 2021's is measured from the pro forma 2020 it states, without the pistons business. From 2021 Defence is the sum of its three successor divisions.
   EV on the watch list, text only. RICH on 117 (all of 2018 and 2019), FAIR 49, CHEAP 43; AVOID 116, WATCHLIST 48, BUY 25, ACCUMULATE 20. Weak points: 2020 left out would turn 34 dates of 2021 CHEAP, at our own 4.84 39 RICH.
   Build a range in one --weekly run (a split by year adds 2019-12-30). Next: `gen_rhm_2022.py`, the Annual Report 2021 (2022-03-17), GENAI.
+  2022-2026: 259 dates to 2026-12-18, none refused (`gen_rhm_2022.py`, README "RHM 2022-2026"). EPS from continuing operations, diluted from 2023: 2020 5.93 (the company's 5.88 goes), then 9.04, 10.64 (later 10.80), 13.02,
+  17.83 (16.60 without the civil business), 22.29; 8 to 10 usable years. The company's "pre PPA" and "adjusted" EPS are not used. The pistons and the civil business leave as seams. From the Annual Report 2025 (2026-03-11) no report gives an
+  Automotive figure: that signal is n/r. Outlooks changed during a year in 2022, 2023-01, 2025-12 (pro forma, without the civil business) and 2026. RICH on 257, FAIR on 2; AVOID 254, WATCHLIST 5; last date RICH, WATCHLIST.
+  Few calls matter: a five-year P/E window moves 31 classes, EPS scaled with the outlooks 15. No report of 2021-2026 reserves its content against data mining or AI (searched 2026-12-24).
+  The site prints a release's day in one of two forms by chance (`fetch_rhm.py` asks again). This is the last range.
 <!-- RHM notes end -->
 <!-- ORLY notes start -->
   ORLY (O'Reilly Automotive, Inc., Nasdaq: ORLY, CIK 898173), the hundred-and-sixty-fifth ticker, sits in `staging/retrospective/ORLY` (2008-01-04 to 2026-12-18, 990 dates,
