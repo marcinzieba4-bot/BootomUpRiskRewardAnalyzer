@@ -9837,7 +9837,8 @@ try:
                  prev_fy_pretax_margin=-99.0, prev_fy_pretax_margin_note="PLANTED", prev_fy_gross_margin=1.0, prev_fy_sales_growth=-99.0, tax_rate=0.99,
                  tax_note="PLANTED", fcf_b=-99.0, fcf_note="PLANTED", fcf_label="PLANTED", debt_note="PLANTED", dividend_annual=9.99, dividend_note="PLANTED",
                  cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED", company="PLANTED", kind="CYCLICAL",
-                 margin_signal_name="PLANTED", fy_label="PLANTED", published_note="PLANTED", pe_window_start="2099-01-01")
+                 margin_signal_name="PLANTED", fy_label="PLANTED", published_note="PLANTED", pe_window_start="2099-01-01",
+                 cloud_quote="PLANTED")      # QCOM 2010-2013: the reading of CLOUD too
         v["eps_normalized"] = {y: 0.01 for y in v["eps_normalized"]}
         v["revenue_usd_b"] = {**{y: 0.01 for y in v["revenue_usd_b"]}, "2099": 0.01}
         v["diluted_shares_m"] = {**{y: 1.0 for y in v["diluted_shares_m"]}, "2099": 1.0}
