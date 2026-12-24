@@ -9,6 +9,7 @@ full-year actuals raise EPS $0.10; each vintage's last-year EPS and revenue are 
 dividend rate is raised by $0.10; the exchange of a move of the listing is changed. Four processes, about a minute for each hundred dates.
 For 2010-2013: --start 2010-01-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31.
 For 2014-2017: --start 2014-01-06 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31.
+For 2018-2021: --start 2018-01-01 --end 2021-12-31 --from 2018-01-01 --to 2021-12-31.
 """
 import argparse
 import contextlib

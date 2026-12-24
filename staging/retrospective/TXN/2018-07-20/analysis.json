@@ -151,7 +151,7 @@
  "robustness_price_states": [
   "RICH"
  ],
- "summary": "TXN (retrospective, 2018-07-20) ✕ AVOID — Ratio B infx (80.9% downside to Bear $21.95 / -17.9% upside to Bull $94.47) | Adj composite 2.40 vs market 3.76: gap -1.36 [OVERVALUED] | +112% above the EPP floor $54.15 (15x FY18E $3.61) | Conservative 2-yr case: -27.3% total (-13.7%/yr) | At 31.9x FY18E the 15% hurdle price $152.09 sits above the BULL case; revenue +11.4% YoY in Q1 FY18, forward revenues +8.9% (Q2 FY18 revenue guide (8-K of July 17, 2018, the quarter's result a week before its statements)); no disruption theme has dated evidence.",
+ "summary": "TXN (retrospective, 2018-07-20) ✕ AVOID — Ratio B infx (80.9% downside to Bear $21.95 / -17.9% upside to Bull $94.47) | Adj composite 2.40 vs market 3.76: gap -1.36 [OVERVALUED] | +112% above the EPP floor $54.15 (15x FY18E $3.61) | Conservative 2-yr case: -27.3% total (-13.7%/yr) | At 31.9x FY18E the 15% hurdle price $152.09 sits above the BULL case; revenue +11.4% YoY in Q1 FY18, forward revenues +8.9% (Q2 FY18 revenue guide (8-K of July 17, 2018, the quarter's revenue and EPS without statements)); no disruption theme has dated evidence.",
  "sources": [
   {
    "id": "TI121",
@@ -223,7 +223,7 @@
    "filed": "accepted 2018-07-18 06:02 ET, before the open",
    "title": "Texas Instruments Incorporated, Form 8-K of July 17, 2018 (accession 0001193125-18-219973)",
    "url": "https://www.sec.gov/Archives/edgar/data/97476/000119312518219973/d551235d8k.htm",
-   "supports": "revenue and EPS of the second quarter of 2018, a week before its statements"
+   "supports": "revenue and EPS of the second quarter of 2018, without statements"
   },
   {
    "id": "TI117",

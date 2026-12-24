@@ -51,7 +51,7 @@ NEW = {
     "TI120": ("0001564590-18-000785", REX, f"Q4 and full-year 2017 {R8}", "the Q4 2017 print, the 2017 figures and the Q1 2018 outlook; the quarterly dividend of $0.62 declared"),
     "TI121": ("0001564590-18-002832", K10, "2017 Form 10-K", "the 2017 history vintage; the business and industry sentences; the repurchase authorization; the exchange"),
     "TI122": ("0001564590-18-008880", REX, f"Q1 2018 {R8}", "the Q1 2018 print and the Q2 2018 outlook"),
-    "TI123": ("0001193125-18-219973", ("eightk", "8-K__*"), "Form 8-K of July 17, 2018", "revenue and EPS of the second quarter of 2018, a week before its statements"),
+    "TI123": ("0001193125-18-219973", ("eightk", "8-K__*"), "Form 8-K of July 17, 2018", "revenue and EPS of the second quarter of 2018, without statements"),
     "TI124": ("0001564590-18-017305", REX, f"Q2 2018 {R8}", "the Q2 2018 print and the Q3 2018 outlook"),
     "TI125": ("0001564590-18-023374", REX, "Form 8-K of September 20, 2018", "a further $12 billion of repurchases authorized; a dividend of $0.77 planned"),
     "TI126": ("0001564590-18-024767", REX, f"Q3 2018 {R8}", "the Q3 2018 print and the Q4 2018 outlook"),
@@ -410,7 +410,7 @@ E = "TI123"
 q_, b_ = need(E, "second-quarter revenue of $4.02 billion"), Q["Q2 FY17"]
 assert need(E, "On July 17, 2018, Texas Instruments Incorporated reported " + q_ + ", up 9 percent from the same quarter a year ago") and round(pct(b_["sales"], 4020)) == 9
 assert (round(Q["Q2 FY18"]["sales"], -1), Q["Q2 FY18"]["eps"]) == (4020, 1.40)
-GUIDES.append({"fy": 2018, "published": PUB[E], "source": E, "doc": "8-K of July 17, 2018, the quarter's result a week before its statements", "quarter": "Q2 FY18", "level_stated": True,
+GUIDES.append({"fy": 2018, "published": PUB[E], "source": E, "doc": "8-K of July 17, 2018, the quarter's revenue and EPS without statements", "quarter": "Q2 FY18", "level_stated": True,
                "level_m": [4020, 4020], "prior_label": "Q2 FY17", "prior_sales_m": b_["sales"], "prior_source": b_["source"], "yoy_pct": [r1(pct(b_["sales"], 4020))] * 2, "quote": q_,
                "display": f"'{need(E, 'earnings per share (EPS) of $1.40')}'; '{need(E, 'EPS includes 3 cents in tax-related benefits not in the Company’s original guidance')}'"})
 GUIDES.sort(key=lambda g: g["published"])

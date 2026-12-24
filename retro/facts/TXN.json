@@ -862,7 +862,7 @@
    "filed": "accepted 2018-07-18 06:02 ET, before the open",
    "title": "Texas Instruments Incorporated, Form 8-K of July 17, 2018 (accession 0001193125-18-219973)",
    "url": "https://www.sec.gov/Archives/edgar/data/97476/000119312518219973/d551235d8k.htm",
-   "supports": "revenue and EPS of the second quarter of 2018, a week before its statements"
+   "supports": "revenue and EPS of the second quarter of 2018, without statements"
   },
   "TI124": {
    "published": "2018-07-25",
@@ -8878,7 +8878,7 @@
    "fy": 2018,
    "published": "2018-07-18",
    "source": "TI123",
-   "doc": "8-K of July 17, 2018, the quarter's result a week before its statements",
+   "doc": "8-K of July 17, 2018, the quarter's revenue and EPS without statements",
    "quarter": "Q2 FY18",
    "level_stated": true,
    "level_m": [

@@ -89,7 +89,7 @@ SOURCES = [
         "filed": "accepted 2018-07-18 06:02 ET, before the open",
         "title": "Texas Instruments Incorporated, Form 8-K of July 17, 2018 (accession 0001193125-18-219973)",
         "url": "https://www.sec.gov/Archives/edgar/data/97476/000119312518219973/d551235d8k.htm",
-        "supports": "revenue and EPS of the second quarter of 2018, a week before its statements"
+        "supports": "revenue and EPS of the second quarter of 2018, without statements"
     },
     {
         "id": "TI117",
@@ -153,13 +153,13 @@ PREV_SALES      = (9.8, 'Q4 FY17')
 EPP_TODAY_EPS   = 3.61   # FY2018E: no EPS guide in numbers, FY17's $3.61 stands
 EPS_LABEL       = "FY2018E: no EPS guide in numbers, FY17's $3.61 stands"
 FWD_GUIDE       = (8.9, 8.9)   # the next-quarter revenue guide as growth on the year-ago quarter (the NVDA level rule)
-FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = "Q2 FY18 revenue guide (8-K of July 17, 2018, the quarter's result a week before its statements)", 'Q2 FY18', 'Q2 FY18 guide YoY'
-GUIDE_TEXT      = "Q2 FY18 outlook (8-K of July 17, 2018, the quarter's result a week before its statements): 'second-quarter revenue of $4.02 billion' (the Q1 FY18 release had 'revenue in the range of $3.78 billion to $4.10 billion') against Q2 FY17's $3.693B: +8.9% YoY; display only: 'earnings per share (EPS) of $1.40'; 'EPS includes 3 cents in tax-related benefits not in the Company’s original guidance'; no fiscal-year revenue, EPS or margin guide"
+FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = "Q2 FY18 revenue guide (8-K of July 17, 2018, the quarter's revenue and EPS without statements)", 'Q2 FY18', 'Q2 FY18 guide YoY'
+GUIDE_TEXT      = "Q2 FY18 outlook (8-K of July 17, 2018, the quarter's revenue and EPS without statements): 'second-quarter revenue of $4.02 billion' (the Q1 FY18 release had 'revenue in the range of $3.78 billion to $4.10 billion') against Q2 FY17's $3.693B: +8.9% YoY; display only: 'earnings per share (EPS) of $1.40'; 'EPS includes 3 cents in tax-related benefits not in the Company’s original guidance'; no fiscal-year revenue, EPS or margin guide"
 HISTORY_NOTE    = ''   # what a later filing says of the figures above, until the next 10-K
 MARGIN_GUIDED   = False   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = PREV_FY_MARGIN
 FY_REVENUE_B    = 16.2925
-FY_REVENUE_LABEL = "the Q2 FY18 revenue guide (8-K of July 17, 2018, the quarter's result a week before its statements), YoY, applied to the year (no FY18 revenue guide)"
+FY_REVENUE_LABEL = "the Q2 FY18 revenue guide (8-K of July 17, 2018, the quarter's revenue and EPS without statements), YoY, applied to the year (no FY18 revenue guide)"
 SHARES_DIL_B    = 1.0050
 GROUPS          = [('Analog', 9.9, 16.0), ('Embedded Processing', 3.498, 15.7), ('Other', 1.563, -13.7)]
 GROUPS_BASIS    = 'FY17 revenue by segment (FY2017 10-K)'
