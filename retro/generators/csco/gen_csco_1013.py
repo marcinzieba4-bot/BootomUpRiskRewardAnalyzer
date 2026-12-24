@@ -166,14 +166,14 @@ for kind, key, acc, title, sup in [
         ("R", "Q312", "0001193125-12-222045", "Cisco Q3 fiscal 2012 results (8-K exhibit 99.1)", "the Q3 FY12 print"),
         ("R", "Q412", "0001193125-12-357479", "Cisco Q4 fiscal 2012 results (8-K exhibit 99.1)", "the Q4 FY12 print and FY2012"),
         ("K", "F2012", "0001193125-12-388590", "Cisco FY2012 10-K",
-         "history vintage FY2012 (selected data: FY2008-FY2012); the 'why'; the quarterly dividend of $0.14; the cloud words"),
+         "history vintage FY2012 (selected data: FY2008-FY2012); the 'why'; the quarterly dividend of $0.14"),
         ("R", "Q113", "0001193125-12-467422", "Cisco Q1 fiscal 2013 results (8-K exhibit 99.1)", "the Q1 FY13 print"),
         ("R", "Q213", "0001193125-13-055377", "Cisco Q2 fiscal 2013 results (8-K exhibit 99.1)", "the Q2 FY13 print"),
         ("R", "Q313", "0001193125-13-222377", "Cisco Q3 fiscal 2013 results (8-K exhibit 99.1)",
          "the Q3 FY13 print; the quarterly dividend of $0.17"),
         ("R", "Q413", "0001193125-13-334648", "Cisco Q4 fiscal 2013 results (8-K exhibit 99.1)", "the Q4 FY13 print and FY2013"),
         ("K", "F2013", "0000858877-13-000049", "Cisco FY2013 10-K",
-         "history vintage FY2013 (selected data: FY2009-FY2013); the 'why'; the quarterly dividend of $0.17; the cloud words"),
+         "history vintage FY2013 (selected data: FY2009-FY2013); the 'why'; the quarterly dividend of $0.17"),
         ("R", "Q114", "0001193125-13-440194", "Cisco Q1 fiscal 2014 results (8-K exhibit 99.1)", "the Q1 FY14 print"),
         ("W", "W1113", "0000858877-13-000057", "Cisco 10-Q for the quarter ended October 26, 2013", None)]:
     sid = src(nxt(), acc, title, sup or "the MD&A's words on the revenue of the quarter to come")

@@ -73,7 +73,7 @@ SOURCES = [
         "filed": "accepted 2012-09-12 06:06 ET, before the open",
         "title": "Cisco FY2012 10-K",
         "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312512388590/0001193125-12-388590.txt",
-        "supports": "history vintage FY2012 (selected data: FY2008-FY2012); the 'why'; the quarterly dividend of $0.14; the cloud words"
+        "supports": "history vintage FY2012 (selected data: FY2008-FY2012); the 'why'; the quarterly dividend of $0.14"
     },
     {
         "id": "CSC46",
