@@ -9204,7 +9204,9 @@ try:
                  other_expense_note="PLANTED", cash_b=99.0, fcf_b=99.0, fcf_note="PLANTED", cash_return_text="PLANTED", capital_quotes=["PLANTED"],
                  groups=[["PLANTED", 1, "PLANTED"]], groups_basis="PLANTED", exchange="PLANTED", revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01},
                  diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
-                 theme_reads={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")})      # a later 10-K's theme readings (2014-2021)
+                 theme_reads={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")},      # a later 10-K's theme readings (2014-2026)
+                 shares_sources={}, eps_sources={})
+        f.setdefault("splits", []).append({"published": later, "effective": later, "ratio": 9.0, "label": "PLANTED", "source": last["source"], "quote": "PLANTED"})      # a later split (2022-2026)
         for k in ("ECOMMERCE", "EV"):              # a later 10-K's risk factors on a live theme, and a later withdrawal of the guide (2018-2021)
             f["events"].append({"published": later, "source": last["source"], "theme": k, "kind": f"{k.lower()}_company_acknowledged", "doc": "PLANTED", "risk_quote": "PLANTED", "risk_short": "PLANTED",
                                 "offering": "PLANTED", "offering_short": "PLANTED"})

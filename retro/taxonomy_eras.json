@@ -5569,6 +5569,12 @@
     "note": "a Canadian parts distributor O'Reilly bought (ORLY 2008-2009); the earliest file date among the EDGAR full-text search results for filings under CIK 898173 (from 2001): the filing 0000898173-23-000067; not read beyond the search result; other tickers' models were not searched for it"
    },
    {
+    "term": "Groupe Del Vasto",
+    "first_seen": "2023-12-18",
+    "approx": true,
+    "note": "the Canadian parts distributor O'Reilly bought in January 2024 (ORLY 2022-2026); first named in O'Reilly's 8-K of that day, 0000898173-23-000067; other tickers' models were not searched for it"
+   },
+   {
     "term": "Sierra Forest",
     "first_seen": "2022-02-18",
     "approx": true,

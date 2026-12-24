@@ -6,6 +6,7 @@ model dated before its publication changes, and whether the first weekly date on
     python3 retro/generators/orly/controls_orly.py 2010-01-01 2013-12-31
     python3 retro/generators/orly/controls_orly.py 2014-01-01 2017-12-31        # also each vintage's ECOMMERCE reading, from the later of its date and the theme's
     python3 retro/generators/orly/controls_orly.py 2018-01-01 2021-12-31        # also its EV and CRYPTO readings and its risk factors on a live theme (events)
+    python3 retro/generators/orly/controls_orly.py 2022-01-01 2026-12-18        # also its GENAI and GLP1 readings and the stock split (its ratio, from the effective day)
 
 A print's control alters its comparable store sales and its quarter EPS (build_orly.py's check_print re-derives every rate from the raw
 figures), a Q4 print's also its full-year revenue; a vintage's its last year's EPS; a guide's its range, or its words, and its
@@ -52,7 +53,7 @@ for i, v in enumerate(facts0["history_vintages"]):
         if "theme_reads" in v and any(d >= max(v["published"], "2015-01-01") for d in dates):
             C.append((f"{v['fy_label']} vintage, its ECOMMERCE reading", max(v["published"], "2015-01-01"),
                       lambda f, i=i: f["history_vintages"][i]["theme_reads"].update(ECOMMERCE=f["history_vintages"][i]["theme_reads"]["ECOMMERCE"] + " CTRL")))
-        for k, live in (("EV", "2020-01-01"), ("CRYPTO", "2020-10-21")):
+        for k, live in (("EV", "2020-01-01"), ("CRYPTO", "2020-10-21"), ("GENAI", "2022-11-30"), ("GLP1", "2023-08-08")):
             later = next((x["published"] for x in facts0["history_vintages"] if x["published"] > v["published"]), "2099-01-01")
             if k in v.get("theme_reads", {}) and any(max(v["published"], live) <= d < later for d in dates):
                 C.append((f"{v['fy_label']} vintage, its {k} reading", max(v["published"], live),
@@ -75,6 +76,9 @@ for i, d in enumerate(facts0.get("capital", [])):
 for i, d in enumerate(facts0["deal"]):
     if inside(d):
         C.append((f"step of {d['published']}, its text", d["published"], lambda f, i=i: f["deal"][i].update(text=f["deal"][i]["text"] + " CTRL")))
+for i, d in enumerate(facts0.get("splits", [])):
+    if inside(d):
+        C.append((f"split effective {d['effective']}, its ratio", d["effective"], lambda f, i=i: f["splits"][i].update(ratio=f["splits"][i]["ratio"] + 1)))
 base = build_all(facts0)
 
 
