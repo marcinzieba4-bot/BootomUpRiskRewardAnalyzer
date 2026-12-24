@@ -8,7 +8,8 @@ does (a fact that changes nothing is 'inert').
 Each print's EBT and each sector's EBIT are raised EUR 100M and its Defence backlog EUR 500M (margins and growth re-derived); each vintage's last-year
 EPS is raised 0.01 and its dividend set to 9.99; each outlook's words are replaced; the 2007 sales figure is raised EUR 5 billion; each event's text is
 replaced. For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-04 --end 2013-12-31; for 2014-2017: --from 2014-01-01 --to 2017-12-31
---start 2014-01-06 --end 2017-12-31; for 2018-2021: --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31. PART=k/n runs every nth control.
+--start 2014-01-06 --end 2017-12-31; for 2018-2021: --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31; for 2022-2026:
+--from 2022-01-01 --to 2026-12-18 --start 2022-01-03 --end 2026-12-18. PART=k/n runs every nth control.
 """
 import argparse
 import contextlib
@@ -55,7 +56,7 @@ def rederive(p):
         p.update(bl_pct=g(r["backlog_m"]))
         return
     e, t = m("ebit_m"), m("ebt_m")
-    p.update(df_pct=g(r["df_ebit_m"]), au_pct=g(r["au_ebit_m"]), bl_pct=g(r["backlog_m"]), ebit_margin=round(e[0], 2),
+    p.update(df_pct=g(r["df_ebit_m"]), au_pct=g(r["au_ebit_m"]) if r["au_ebit_m"] else None, bl_pct=g(r["backlog_m"]), ebit_margin=round(e[0], 2),
              ebit_margin_bp=round((e[0] - e[1]) * 100, 1), pretax_margin=round(t[0], 2), pretax_margin_bp=round((t[0] - t[1]) * 100, 1))
 
 
@@ -92,8 +93,8 @@ for i, p in enumerate(facts0["prints"]):
         cs.append((f"{p['quarter']} release, its full-year EPS +0.01", p["published"], lambda f, i=i: f["prints"][i]["fy_actual"].update(eps_normalized=p_eps(f["prints"][i]))))
         cs.append((f"{p['quarter']} release, Defence backlog +500", p["published"], lambda f, i=i: backlog(f["prints"][i])))
     elif inside(p):
-        for name, fn in (("EBT +100", lambda p: bump(p, "ebt_m")), ("Defence and group EBIT +100", lambda p: bump(p, "df_ebit_m", "ebit_m")),
-                         ("Automotive and group EBIT +100", lambda p: bump(p, "au_ebit_m", "ebit_m")), ("Defence backlog +500", backlog)):
+        for name, fn in (x for x in (("EBT +100", lambda p: bump(p, "ebt_m")), ("Defence and group EBIT +100", lambda p: bump(p, "df_ebit_m", "ebit_m")),
+                         ("Automotive and group EBIT +100", lambda p: bump(p, "au_ebit_m", "ebit_m")), ("Defence backlog +500", backlog)) if p["raw"]["au_ebit_m"] or not x[0].startswith("Automotive")):      # (2022-2026) no Automotive figure
             cs.append((f"{p['quarter']} print, {name}", p["published"], lambda f, i=i, fn=fn: fn(f["prints"][i])))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
@@ -112,7 +113,7 @@ for i, g in enumerate(facts0["guides"]):
         if "withdrawn" in g:                           # (2018-2021)
             cs.append((f"FY{g['fy']} outlook ({g['doc']}), its withdrawal removed", g["published"], lambda f, i=i: f["guides"][i].pop("withdrawn")))
         if "op_margin_base" in g:
-            cs.append((f"FY{g['fy']} pro forma margin ({g['doc']}), +1 point", g["published"], lambda f, i=i: f["guides"][i].update(op_margin_base=9.4)))
+            cs.append((f"FY{g['fy']} pro forma margin ({g['doc']}), +1 point", g["published"], lambda f, i=i, b=g["op_margin_base"]: f["guides"][i].update(op_margin_base=round(b + 1.0, 1))))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v) and "ev_watch" in v:                  # (2018-2021)
         cs.append((f"{v['fy_label']} vintage, its EV words", v["published"], lambda f, i=i: f["history_vintages"][i]["ev_watch"].update(quote="CONTROL")))

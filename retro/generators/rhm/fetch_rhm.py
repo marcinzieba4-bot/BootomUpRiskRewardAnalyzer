@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """
-Download the Rheinmetall documents of the RHM series (2008-2021) into DIR and convert them to text (never committed).
+Download the Rheinmetall documents of the RHM series (2008-2026) into DIR and convert them to text (never committed).
 
     python3 retro/generators/rhm/fetch_rhm.py DIR            # skips a file already there
     python3 retro/generators/rhm/fetch_rhm.py --urls         # the document URLs, one per line
 
 The annual and quarterly reports are Rheinmetall's own PDFs on its investor-relations file host (irpages2.eqs.com, which redirects to
 ir-api.eqs.com); the ad hoc and press releases are pages of www.rheinmetall.com. Neither file host has a robots.txt (retro/README.md, "RHM"). A plain
-client name, no contact address. Each PDF becomes a .txt by `pdftotext -layout`, each page a one-line .txt.
+client name, no contact address. Each PDF becomes a .txt by `pdftotext -layout` (from
+the Annual Report 2021 on with the text in reading order after it), each page a one-line .txt.
 """
 import concurrent.futures as cf
 import html
@@ -64,21 +65,66 @@ URLS.update({"ar2017.pdf": A + "DE0007030009-JA-2017-EQ-E-01.pdf", "ar2018.pdf":
              "pr_2021-02-05.html": N + "2021/2021-02-05_strategy-update",
              "pr_2021-03-18.html": N + "2021/2021-03-18_rheinmetall-achieves-success-in-crisis-year-2020"})
 
+BEFORE = set(URLS)
+# 2022-2026 (gen_rhm_2022.py): the reports (the one on H1/2022 from the company's own site, as the file host has none), all eighteen ad hoc releases, press releases
+J, V = "https://www.rheinmetall.com/en/ir-data/", {(1, 2023): "01", (3, 2023): "01", (2, 2026): "01"}
+URLS.update({**{f"ar{y}.pdf": A + f"DE0007030009-JA-{y}-EQ-E-{'01' if y == 2025 else '00'}.pdf" for y in (2021, 2022, 2023, 2024, 2025)},
+             **{f"q{n}-{y}.pdf": Q + f"Q{n}-{y}-EQ-E-{V.get((n, y), '00')}.pdf" for y in (2022, 2023, 2024, 2025, 2026) for n in (1, 2, 3)},
+             "q2-2022.pdf": "https://www.rheinmetall.com/Rheinmetall%20Group/Investor%20Relations/Ver%C3%B6ffentlichungen/2022/Q2/Rheinmetall-Half-Yearly-Financial-Report-2022.pdf",
+             "adhoc_1047809.html": H + "record_result_for_rheinmetall__operating_margin_of_10_5__and_cash_flow_well_above_target_corridor/1047809",
+             "adhoc_1047806.html": H + "rheinmetall_increases_dividend_for_fiscal_2021_to_eur_3_30_per_share/1047806",
+             "adhoc_1047803.html": H + "rheinmetall_updates_annual_sales_guidance__earnings_guidance_confirmed/1047803",
+             "adhoc_1047800.html": H + "rheinmetall_takes_over_spain_s_expal_systems_s_a____move_brings_the_group_new_ammunition_production_capacity/1047800",
+             "adhoc_1047797.html": H + "a_record_year_for_rheinmetall_ag__based_on_preliminary_figures__double_digit_percentage_sales_growth_with_significant_increase_in_operating_margin/1047797",
+             "adhoc_1047794.html": H + "rheinmetall_ag_launches_an_offering_of_eur_1_billion_convertible_bonds/1047794",
+             "adhoc_1047791.html": H + "rheinmetall_ag_successfully_places_eur_1_billion_convertible_bonds/1047791",
+             "adhoc_1047788.html": J + "rheinmetall_ag_significantly_increases_operating_profit_in_the_third_quarter_of_2023_and_exceeds_market_expectations_full_year_sales_and_earnings_guidance_for_2023_confirmed/1047788",
+             "adhoc_1047785.html": H + "rheinmetall_ag_significantly_increases_sales_and_operating_result_in_the_second_quarter_of_2024_and_clearly_exceeds_market_expectations_guidance_for_the_full_year_2024_confirmed/1047785",
+             "adhoc_1047782.html": H + "strategic_acquisition_in_the_usa_rheinmetall_agrees_takeover_of_vehicle_specialist_loc_performance/1047782",
+             "adhoc_1047779.html": J + "rheinmetall_ag_significantly_increases_sales_and_operating_profit_in_the_first_quarter_of_2025__clearly_exceeding_market_expectations_forecast_for_the_full_year_at_least_confirmed/1047779",
+             "adhoc_1047776.html": H + "rheinmetall_reaches_agreement_with_luerssen_group_on_acquisition_of_naval_vessels_luerssen__nvl___becoming_a_naval_systems_provider/1047776",
+             "adhoc_1047773.html": H + "executive_board_decides_to_sell_activities_of_the_civil_division_power_systems_target_is_sale_in_the_first_quarter_of_2026__update_of_outlook_for_continuing_operation/1047773",
+             "adhoc_1047770.html": H + "preliminary_operating_margin_in_line_with_market_expectation__revenue_below_market_expectation_despite_growth_due_to_delays_into_q2_2026_full_year_forecast_reaffirmed/1047770",
+             "adhoc_1062413.html": H + "rheinmetall_signs_agreement_to_sell_its_automotive_business_and_will_focus_entirely_on_its_defence_business_in_future/1062413",
+             "adhoc_1088612.html": H + "rheinmetall_is_assessing_the_potential_impact_of_the_cancellation_of_the_f126_programme/1088612",
+             "adhoc_1113596.html": J + "rheinmetall_aktiengesellschaft__q2_significantly_exceeds_market_expectations_with_record_revenue_growth_and_earnings/1113596",
+             "adhoc_1209979.html": J + "rheinmetall_aktiengesellschaft__full_year_guidance_revised_following_likely_delays_in_the_award_of_the_boxer_contract_and_in_the_acceptance_of_artillery_ammunition_batches/1209979",
+             "pr_2022-03-17.html": N + "2022/2022-03-17_rheinmetall-achieves-record-figures-in-fiscal-2021",
+             "pr_2023-08-01.html": N + "2023/8/2023-08-01-rheinmetall-completes-acquisition-of-spanish-defence-contractor-expal-systems",
+             "pr_2023-12-20.html": N + "2023/12/2023-12-20-rheinmetall-sells-small-bore-piston-unit-to-comitans-capital",
+             "pr_2024-12-02.html": N + "2024/12/2024-12-02-rheinmetall-completes-acquisition-of-loc-performance-in-the-usa",
+             "pr_2026-03-02.html": N + "2026/03/2026-03-02-rheinmetall-takes-over-nvl"})
+
+
+def page(p):
+    x = re.sub(r"(?s)<(script|style).*?</\1>", "", open(p, encoding="utf-8").read())
+    x = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x)))
+    return x[x.index("siteLogo") + 9:] + "\n"
+
 
 def get(item):
     name, url = item
     p = os.path.join(sys.argv[1], name)
-    if not os.path.exists(p):
-        subprocess.run(["curl", "-sS", "-L", "--fail", "-m", "90", "-o", p, url], check=True)
     t = os.path.splitext(p)[0] + ".txt"
+    curl = lambda: subprocess.run(["curl", "-sS", "-L", "--fail", "-m", "90", "-o", p, url], check=True)
+    if not os.path.exists(p):
+        curl()
     if name.endswith(".pdf"):
         assert open(p, "rb").read(4) == b"%PDF", (name, "not a PDF")
+        if os.path.exists(t) and os.path.getmtime(t) >= os.path.getmtime(p):
+            return name
         subprocess.run(["pdftotext", "-layout", p, t], check=True)
+        if name not in BEFORE:                         # 2022-2026: pages in two columns, so the text in reading order follows the text in layout
+            r = subprocess.run(["pdftotext", p, "-"], check=True, capture_output=True, encoding="utf-8").stdout
+            with open(t, "a", encoding="utf-8") as fh:
+                fh.write("\n== the same report in reading order ==\n" + r)
     else:
-        x = re.sub(r"(?s)<(script|style).*?</\1>", "", open(p, encoding="utf-8").read())
-        x = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x)))
+        for _ in range(12):                            # the site's server prints the day above a release as 29/07/2013 or as 29.07.2013, by chance: ask until it is the first
+            if not re.search(r"\b\d\d\.\d\d\.\d{4} \| (?:Ad-hoc news|Press release)", page(p)):
+                break
+            curl()
         with open(t, "w", encoding="utf-8") as fh:
-            fh.write(x[x.index("siteLogo") + 9:] + "\n")
+            fh.write(page(p))
     return name
 
 

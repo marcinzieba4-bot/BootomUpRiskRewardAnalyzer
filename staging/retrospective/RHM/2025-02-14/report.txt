@@ -1,0 +1,148 @@
+
+════════════════════════════════════════════════════════════════════════
+  RHM  ·  Rheinmetall Aktiengesellschaft  ·  €817.00  ·  RETROSPECTIVE as of 2025-02-14
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.87  [OVERVALUED]
+  Point-in-time: 23 sources, latest published 2025-02-14; latest print Q3 2024 (released 2024-11-07)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, EUR bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Corporate sector             FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Defence                   €     7.1  €   7.1  €   7.8      +0.0      +0.7
+    +17.2% revenues in FY23
+  Automotive                €     2.9  €   2.9  €   3.2      +0.0      +0.3
+    +1.4% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    10.0  €  10.0  €  11.0      +0.0      +1.0
+  FY2024E = FY23 €7.18B × (1 + 39.4%: FY24 sales outlook of around €10B); split pro rata to FY23 sales by sector (Annual Report 2023)
+  Q3 2024 (released 2024-11-07): sales €2.45B +39.6%; EBIT: Defence +75.6%, Automotive -58.5%; EBIT margin 11.05% (+125.8bp);
+  Defence order backlog +41.3% on the year;  pre-tax margin 10.11% (+180.0bp); EPS €3.05 vs €2.35
+  Sales by sector: Defence sales +58.9%, Automotive -7.5%; the quarter is the nine months less the six months before; Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Power Systems
+  FY24 outlook (statement on 3Q/2024): 'consolidated sales of around €10 billion', used for BASE; 'earnings are now expected to reach the upper end of the existing guidance (in each case including acquisitions).' — text, no field. Rheinmetall said on December 2, 2024 that it has completed the purchase of Loc Performance. Operating margin (statement on 3Q/2024): 'an operating margin of around 15%', the guided step from FY23's 12.8%
+
+  FY2024E EPS check:  €10.0B × 11.4% pre-tax × (1−22.7%) ÷ 0.047B  =  €18.80  (FY2024E: no EPS outlook, FY23's €13.02 stands)
+  FY2026E BEAR check: €10.0B × 11.4% ÷ 0.049B  =  €18.03  (scenario €7.58)
+  FY2026E BULL check: €11.0B × 11.8% ÷ 0.049B  =  €20.53  (scenario €30.06)
+  Every 1pp of pre-tax margin ≈ €1.66 EPS ≈ €24/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Defence EBIT growth                -23.0%   ≥-4.0%   ≥14.0%   ≥26.0%    +75.6%  ★ XBULL  ████
+  Automotive EBIT growth             -51.0%  ≥-23.0%    ≥6.0%   ≥35.0%    -58.5%  ⚠ BEAR  █░░░
+  Sales growth                       -40.0%  ≥-20.0%    ≥1.0%    ≥9.0%    +39.6%  ★ XBULL  ████
+  Operating margin, guided step     -580.0bp  ≥-280.0bp  ≥20.0bp  ≥200.0bp  +220.0bp  ★ XBULL  ████
+  Defence order backlog growth       -55.0%  ≥-25.0%    ≥5.0%   ≥10.0%    +41.3%  ★ XBULL  ████
+  EV shift: combustion-engine parts   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.10 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from €817 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 2.90  →  Gap -0.87  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 sales +12.0% (EBIT: Defence +23.4%, Automotive -17.1%), Defence 71% of FY23 sales; Q3 EBIT margin 11.05% (+125.8bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 62.7x FY24E vs a 14.2x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY24 sales outlook +39.4% vs a 5.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY23 year-end cash €850M, FY23 free cash flow €344M, dividend €5.70 a year, Rheinmetall bought none of its own shares in 2023 and held 141,356 at the end of the year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Defence EBIT growth                 +75.6%    -23.0%  -98.6%  Defence budgets cut, awards delayed
+  Automotive EBIT growth              -58.5%    -51.0%   +7.5%  Carmakers cut call orders and prices
+  Sales growth                        +39.6%    -40.0%  -79.6%  Vehicle output falls, deliveries slip
+  Operating margin, guided step     +220.0bp  -580.0bp  -800.0bp  Fixed costs on idle plants
+  Defence order backlog growth        +41.3%    -55.0%  -96.3%  Deliveries outrun new orders
+  EV shift: combustion-engine parts    +2.0/4    +1.0/4  -1.0/4  Electric drives displace engine parts…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€183  (model)  /  €73 (defined)
+  Bear probability (proxy model):  4.2%
+
+  KEY TRIGGER: Automotive EBIT growth went from +108.3% (Q2 2024) to -58.5% (Q3 2024);
+  the bear case needs Defence EBIT (+75.6% now) to fall as well. Defence hedges the car cycle only
+  while its orders are billed on time and its budgets hold.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €13.02  (FY2024E: no EPS outlook, FY23's €13.02 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2015 10.1x, 2016 11.0x, 2017 12.2x, 2018 10.0x, 2019 9.9x, 2020 7.5x, 2021 8.5x, 2022 7.9x, 2023 15.1x, 2024 22.8x, 2025 46.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €130/share
+  Current €817 vs Updated EPP €130:  +527%  ⚠ far above floor — large drawdown room
+  Bear €73 vs Updated EPP €130:  -44%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Defence EBIT growth                         -4.0      -79.6   BASE floor (vs +76 now)
+  Automotive EBIT growth                     -23.0      +35.5   BASE floor (vs -58 now)
+  Sales growth                               -20.0      -59.6   BASE floor (vs +40 now)
+  Operating margin, guided step             -280.0     -500.0   BASE floor (vs +220 now)
+  Defence order backlog growth               -25.0      -66.3   BASE floor (vs +41 now)
+  EV shift: combustion-engine parts             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €13.02 × (1+49.9%)² = €29.27
+  At 14x P/E (conservative):  €410/share
+  + Cumul. dividends (2yr):  +€11.74/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €410  (▼407 from €817)
+  Conservative total return:  -48% over 2yr  = -24%/yr
+
+  49.9% EPS growth is what is left once the premium multiple (62.7x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2026E EPS of €57.52,
+  i.e. 110.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €370.00  –  €832.20  (at 97th pct of range)
+  Annual dividend:      €5.70/share  (yield 0.7%)
+  Realized vol (1yr):   35% annualized
+  Beta vs broad market: 0.60
+  1-sigma range (1yr):  €530  –  €1,104  (€817 ± 35%)
+  2-sigma range (1yr):  €243  –  €1,391
+  ────────────────────────────────────────────────────────────
+  Bear €73 requires:  ~2.6σ price move  (unusual — requires fundamental break)
+  A defence and automotive group with a 0.6 beta: the stock is +117% off its February
+  low while Automotive EBIT growth went from +108.3% (Q2 2024) to -58.5% (Q3 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        7.58   9.6x  €     73     4.2%      1.2%    +2.9pp  EPS -23.7%/yr (worst year FY15-FY23, capped at 0%); P/E to its 10th pct
+  BASE       30.06  14.2x  €    427    14.5%      4.3%   +10.2pp  EPS +51.9%/yr (FY24 sales outlook + margin + buyback); P/E at its 10-yr median
+  BULL       30.06  18.0x  €    541    50.6%     15.0%   +35.6pp  EPS +51.9%/yr (FY15-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      30.06  28.0x  €    842    30.7%     79.5%   -48.8pp  EPS +51.9%/yr (best 2-yr run FY15-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €597  /  Market EV: €770  /  Current: €817
+  Conservative EV (2yr, ④): €410 + €11.74 divs = €422 total value
+  Downside (→ Bear €73): 91.1%   Upside (→ Bull €541): -33.8%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €817 the market needs €1,080 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.90: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +527%    -0.87  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    28.92x    +527%    -0.19  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +527%    -0.87  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +527%    -0.87  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +527%    -0.90  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +527%    -0.57  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +383%    -0.87  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +527%    -0.87  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2024 print (March 12, 2025) — the next read on Automotive EBIT (-58.5% now) and the forecast
+  (2) EBIT margin — +125.8bp in Q3 2024: plant utilization in Automotive against the mix of Defence orders billed
+  (3) The FY24 outlook: 'earnings are now expected to reach the upper end of the existing guidance (in each case including acquisitions).' (statement on 3Q/2024)
+  (4) Pre-tax margin — 10.11% in Q3 2024 (+180.0bp): EBIT after interest
+  (5) Capital return at 63x — dividend €5.70 a year; Rheinmetall bought none of its own shares in 2023 and held 141,356 at the end of the year: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €130  |  ADD below ~€363  |  TRIM above €541
+════════════════════════════════════════════════════════════════════════
+

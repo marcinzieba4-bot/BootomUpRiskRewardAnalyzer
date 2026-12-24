@@ -3,6 +3,7 @@
  "_doc_2010_2013": "Rheinmetall (Xetra: RHM) 2010-2013, appended by retro/generators/rhm/gen_rhm_2010.py from Rheinmetall's own reports (retro/README.md, 'RHM 2010-2013'). Method r2. The 2008-2009 facts are unchanged. Do not edit by hand.",
  "_doc_2014_2017": "Rheinmetall (Xetra: RHM) 2014-2017, appended by retro/generators/rhm/gen_rhm_2014.py from Rheinmetall's own reports (retro/README.md, 'RHM 2014-2017'). Method r2. The 2008-2013 facts are unchanged. Do not edit by hand.",
  "_doc_2018_2021": "Rheinmetall (Xetra: RHM) 2018-2021, appended by retro/generators/rhm/gen_rhm_2018.py from Rheinmetall's own reports and releases (retro/README.md, 'RHM 2018-2021'). Method r2. The 2008-2017 facts are unchanged. Do not edit by hand.",
+ "_doc_2022_2026": "Rheinmetall (Xetra: RHM) 2022-2026, appended by retro/generators/rhm/gen_rhm_2022.py from Rheinmetall's own reports and releases (retro/README.md, 'RHM 2022-2026'). Method r2. The 2008-2021 facts are unchanged. Do not edit by hand.",
  "ticker": "RHM",
  "listed_on": "https://www.rheinmetall.com/en/investor-relations/publications/ad-hoc-announcements",
  "sources": {
@@ -701,6 +702,350 @@
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q3-2021-EQ-E-00.pdf",
    "supports": "nine months of 2021 and 2020, continuing operations, group and divisions; the 2021 forecast",
    "file": "q3-2021.txt"
+  },
+  "RM88": {
+   "published": "2022-02-11",
+   "release_time": "released 2022-02-11 (its own date); sent at 12:30, before the close; public by that day's Xetra close, so it counts from that day",
+   "title": "Rheinmetall ad hoc release of 2022-02-11: preliminary figures for 2021",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__record_result_for_rheinmetall__operating_margin_of_10_5__and_cash_flow_well_above_target_corridor/1047809",
+   "supports": "preliminary sales and operating result of 2021; no earnings per share",
+   "file": "adhoc_1047809.txt"
+  },
+  "RM89": {
+   "published": "2022-02-25",
+   "release_time": "released 2022-02-25 (its own date); sent at 11:51, before the close; public by that day's Xetra close, so it counts from that day",
+   "title": "Rheinmetall ad hoc release of 2022-02-25: the dividend planned for 2021",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__rheinmetall_increases_dividend_for_fiscal_2021_to_eur_3_30_per_share/1047806",
+   "supports": "a dividend of EUR 3.30 planned, before the supervisory board's approval",
+   "file": "adhoc_1047806.txt"
+  },
+  "RM90": {
+   "published": "2022-03-18",
+   "release_time": "released 2022-03-17 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2021",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2021-EQ-E-00.pdf",
+   "supports": "the year 2021, continuing operations, group and divisions; 2020 restated without the pistons business; the proposed dividend; the 2022 forecast",
+   "file": "ar2021.txt"
+  },
+  "RM91": {
+   "published": "2022-03-18",
+   "release_time": "released 2022-03-17 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall press release of 2022-03-17: the year 2021",
+   "url": "https://www.rheinmetall.com/en/media/news-watch/news/2022/2022-03-17_rheinmetall-achieves-record-figures-in-fiscal-2021",
+   "supports": "the 2022 forecast raised against the annual report of the same day",
+   "file": "pr_2022-03-17.txt"
+  },
+  "RM92": {
+   "published": "2022-05-09",
+   "release_time": "released 2022-05-06 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall statement on Q1/2022",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q1-2022-EQ-E-00.pdf",
+   "supports": "three months of 2022 and 2021, group and divisions; the 2022 forecast",
+   "file": "q1-2022.txt"
+  },
+  "RM93": {
+   "published": "2022-07-27",
+   "release_time": "released 2022-07-27 (its own date); sent at 12:07, before the close; public by that day's Xetra close, so it counts from that day",
+   "title": "Rheinmetall ad hoc release of 2022-07-27: the 2022 sales forecast updated",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__rheinmetall_updates_annual_sales_guidance__earnings_guidance_confirmed/1047803",
+   "supports": "organic growth of around 15%, the lower end of the range",
+   "file": "adhoc_1047803.txt"
+  },
+  "RM94": {
+   "published": "2022-08-08",
+   "release_time": "released 2022-08-05 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on H1/2022",
+   "url": "https://www.rheinmetall.com/Rheinmetall%20Group/Investor%20Relations/Ver%C3%B6ffentlichungen/2022/Q2/Rheinmetall-Half-Yearly-Financial-Report-2022.pdf",
+   "supports": "six months of 2022 and 2021, group and divisions; the 2022 forecast",
+   "file": "q2-2022.txt"
+  },
+  "RM95": {
+   "published": "2022-11-11",
+   "release_time": "released 2022-11-10 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall statement on 3Q/2022",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q3-2022-EQ-E-00.pdf",
+   "supports": "nine months of 2022 and 2021, group and divisions; the 2022 forecast",
+   "file": "q3-2022.txt"
+  },
+  "RM96": {
+   "published": "2022-11-14",
+   "release_time": "released 2022-11-13 (its own date); sent at 20:25 on a Sunday; it counts from the next Xetra trading day",
+   "title": "Rheinmetall ad hoc release of 2022-11-13: the purchase of Expal Systems agreed",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__rheinmetall_takes_over_spain_s_expal_systems_s_a____move_brings_the_group_new_ammunition_production_capacity/1047800",
+   "supports": "an enterprise value of EUR 1.2 billion",
+   "file": "adhoc_1047800.txt"
+  },
+  "RM97": {
+   "published": "2023-01-06",
+   "release_time": "released 2023-01-06 (its own date); sent at 14:06, before the close; public by that day's Xetra close, so it counts from that day",
+   "title": "Rheinmetall ad hoc release of 2023-01-06: sales and margin of 2022 on preliminary figures",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__a_record_year_for_rheinmetall_ag__based_on_preliminary_figures__double_digit_percentage_sales_growth_with_significant_increase_in_operating_margin/1047797",
+   "supports": "the 2022 sales forecast replaced by a preliminary figure, the margin guidance raised; no earnings per share",
+   "file": "adhoc_1047797.txt"
+  },
+  "RM98": {
+   "published": "2023-01-31",
+   "release_time": "released 2023-01-31 (its own date); sent at 07:45, before the close; public by that day's Xetra close, so it counts from that day",
+   "title": "Rheinmetall ad hoc release of 2023-01-31: convertible bonds offered",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__rheinmetall_ag_launches_an_offering_of_eur_1_billion_convertible_bonds/1047794",
+   "supports": "two series, EUR 1 billion, convertible into up to about 3.14 million shares",
+   "file": "adhoc_1047794.txt"
+  },
+  "RM99": {
+   "published": "2023-02-01",
+   "release_time": "released 2023-01-31 (its own date); sent at 18:11, after the close; it counts from the next Xetra trading day",
+   "title": "Rheinmetall ad hoc release of 2023-01-31: convertible bonds placed",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__rheinmetall_ag_successfully_places_eur_1_billion_convertible_bonds/1047791",
+   "supports": "the conversion price, EUR 309.90",
+   "file": "adhoc_1047791.txt"
+  },
+  "RM100": {
+   "published": "2023-03-17",
+   "release_time": "released 2023-03-16 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2022",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2022-EQ-E-00.pdf",
+   "supports": "the year 2022, continuing operations, group and divisions; the proposed dividend; the 2023 forecast",
+   "file": "ar2022.txt"
+  },
+  "RM101": {
+   "published": "2023-05-05",
+   "release_time": "released 2023-05-04 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall statement on Q1/2023",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q1-2023-EQ-E-01.pdf",
+   "supports": "three months of 2023 and 2022, group and divisions; the 2023 forecast",
+   "file": "q1-2023.txt"
+  },
+  "RM102": {
+   "published": "2023-08-02",
+   "release_time": "released 2023-08-01 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall press release of 2023-08-01: the purchase of Expal Systems completed",
+   "url": "https://www.rheinmetall.com/en/media/news-watch/news/2023/8/2023-08-01-rheinmetall-completes-acquisition-of-spanish-defence-contractor-expal-systems",
+   "supports": "a purchase price of about EUR 1.2 billion",
+   "file": "pr_2023-08-01.txt"
+  },
+  "RM103": {
+   "published": "2023-08-11",
+   "release_time": "released 2023-08-10 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on H1/2023",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q2-2023-EQ-E-00.pdf",
+   "supports": "six months of 2023 and 2022, group and divisions; the 2023 forecast",
+   "file": "q2-2023.txt"
+  },
+  "RM104": {
+   "published": "2023-10-26",
+   "release_time": "released 2023-10-25 (its own date); sent at 19:54, after the close; it counts from the next Xetra trading day",
+   "title": "Rheinmetall ad hoc release of 2023-10-25: preliminary figures for Q3/2023",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag_significantly_increases_operating_profit_in_the_third_quarter_of_2023_and_exceeds_market_expectations_full_year_sales_and_earnings_guidance_for_2023_confirmed/1047788",
+   "supports": "preliminary sales and operating profit of the quarter; the 2023 forecast",
+   "file": "adhoc_1047788.txt"
+  },
+  "RM105": {
+   "published": "2023-11-10",
+   "release_time": "released 2023-11-09 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall statement on 3Q/2023",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q3-2023-EQ-E-01.pdf",
+   "supports": "nine months of 2023 and 2022, group and divisions; the 2023 forecast on a new definition of the operating result",
+   "file": "q3-2023.txt"
+  },
+  "RM106": {
+   "published": "2023-12-21",
+   "release_time": "released 2023-12-20 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall press release of 2023-12-20: the small-bore pistons business sold",
+   "url": "https://www.rheinmetall.com/en/media/news-watch/news/2023/12/2023-12-20-rheinmetall-sells-small-bore-piston-unit-to-comitans-capital",
+   "supports": "the last pistons business sold to Comitans Capital",
+   "file": "pr_2023-12-20.txt"
+  },
+  "RM107": {
+   "published": "2024-03-15",
+   "release_time": "released 2024-03-14 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2023",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2023-EQ-E-00.pdf",
+   "supports": "the year 2023, continuing operations, group and divisions; 2022 restated; the proposed dividend; the 2024 forecast",
+   "file": "ar2023.txt"
+  },
+  "RM108": {
+   "published": "2024-05-15",
+   "release_time": "released 2024-05-14 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall statement on Q1/2024",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q1-2024-EQ-E-00.pdf",
+   "supports": "three months of 2024 and 2023, group and segments; the 2024 forecast",
+   "file": "q1-2024.txt"
+  },
+  "RM109": {
+   "published": "2024-07-24",
+   "release_time": "released 2024-07-24 (its own date); sent at 09:01, before the close; public by that day's Xetra close, so it counts from that day",
+   "title": "Rheinmetall ad hoc release of 2024-07-24: preliminary figures for Q2/2024",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__rheinmetall_ag_significantly_increases_sales_and_operating_result_in_the_second_quarter_of_2024_and_clearly_exceeds_market_expectations_guidance_for_the_full_year_2024_confirmed/1047785",
+   "supports": "preliminary sales and operating result of the quarter; the 2024 forecast",
+   "file": "adhoc_1047785.txt"
+  },
+  "RM110": {
+   "published": "2024-08-09",
+   "release_time": "released 2024-08-08 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on H1/2024",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q2-2024-EQ-E-00.pdf",
+   "supports": "six months of 2024 and 2023, group and segments; the 2024 forecast",
+   "file": "q2-2024.txt"
+  },
+  "RM111": {
+   "published": "2024-08-14",
+   "release_time": "released 2024-08-13 (its own date); sent at 21:06, after the close; it counts from the next Xetra trading day",
+   "title": "Rheinmetall ad hoc release of 2024-08-13: the purchase of Loc Performance agreed",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__strategic_acquisition_in_the_usa_rheinmetall_agrees_takeover_of_vehicle_specialist_loc_performance/1047782",
+   "supports": "an enterprise value of USD 950 million",
+   "file": "adhoc_1047782.txt"
+  },
+  "RM112": {
+   "published": "2024-11-08",
+   "release_time": "released 2024-11-07 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall statement on 3Q/2024",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q3-2024-EQ-E-00.pdf",
+   "supports": "nine months of 2024 and 2023, group and segments; the 2024 forecast",
+   "file": "q3-2024.txt"
+  },
+  "RM113": {
+   "published": "2024-12-03",
+   "release_time": "released 2024-12-02 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall press release of 2024-12-02: the purchase of Loc Performance completed",
+   "url": "https://www.rheinmetall.com/en/media/news-watch/news/2024/12/2024-12-02-rheinmetall-completes-acquisition-of-loc-performance-in-the-usa",
+   "supports": "the purchase completed",
+   "file": "pr_2024-12-02.txt"
+  },
+  "RM114": {
+   "published": "2025-03-13",
+   "release_time": "released 2025-03-12 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2024",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2024-EQ-E-00.pdf",
+   "supports": "the year 2024, group and segments; the proposed dividend; the 2025 forecast",
+   "file": "ar2024.txt"
+  },
+  "RM115": {
+   "published": "2025-04-29",
+   "release_time": "released 2025-04-28 (its own date); sent at 17:45, after the close; it counts from the next Xetra trading day",
+   "title": "Rheinmetall ad hoc release of 2025-04-28: preliminary figures for Q1/2025",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag_significantly_increases_sales_and_operating_profit_in_the_first_quarter_of_2025__clearly_exceeding_market_expectations_forecast_for_the_full_year_at_least_confirmed/1047779",
+   "supports": "preliminary sales and operating result of the quarter; the 2025 forecast",
+   "file": "adhoc_1047779.txt"
+  },
+  "RM116": {
+   "published": "2025-05-09",
+   "release_time": "released 2025-05-08 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall statement on Q1/2025",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q1-2025-EQ-E-00.pdf",
+   "supports": "three months of 2025 and 2024, group and segments; the 2025 forecast",
+   "file": "q1-2025.txt"
+  },
+  "RM117": {
+   "published": "2025-08-08",
+   "release_time": "released 2025-08-07 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on H1/2025",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q2-2025-EQ-E-00.pdf",
+   "supports": "six months of 2025 and 2024, group and segments; the 2025 forecast",
+   "file": "q2-2025.txt"
+  },
+  "RM118": {
+   "published": "2025-09-15",
+   "release_time": "released 2025-09-14 (its own date); sent at 22:45 on a Sunday; it counts from the next Xetra trading day",
+   "title": "Rheinmetall ad hoc release of 2025-09-14: the purchase of Naval Vessels Lürssen agreed",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__rheinmetall_reaches_agreement_with_luerssen_group_on_acquisition_of_naval_vessels_luerssen__nvl___becoming_a_naval_systems_provider/1047776",
+   "supports": "the key terms agreed; the price not disclosed",
+   "file": "adhoc_1047776.txt"
+  },
+  "RM119": {
+   "published": "2025-11-07",
+   "release_time": "released 2025-11-06 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall statement on 3Q/2025",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q3-2025-EQ-E-00.pdf",
+   "supports": "nine months of 2025 and 2024, group and segments; the 2025 forecast",
+   "file": "q3-2025.txt"
+  },
+  "RM120": {
+   "published": "2025-12-18",
+   "release_time": "released 2025-12-17 (its own date); sent at 20:12, after the close; it counts from the next Xetra trading day",
+   "title": "Rheinmetall ad hoc release of 2025-12-17: the civil division to be sold",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__executive_board_decides_to_sell_activities_of_the_civil_division_power_systems_target_is_sale_in_the_first_quarter_of_2026__update_of_outlook_for_continuing_operation/1047773",
+   "supports": "the Power Systems division a discontinued operation; the 2025 forecast for continuing operations on a pro forma 2024",
+   "file": "adhoc_1047773.txt"
+  },
+  "RM121": {
+   "published": "2026-03-03",
+   "release_time": "released 2026-03-02 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall press release of 2026-03-02: Naval Vessels Lürssen taken over",
+   "url": "https://www.rheinmetall.com/en/media/news-watch/news/2026/03/2026-03-02-rheinmetall-takes-over-nvl",
+   "supports": "the purchase completed",
+   "file": "pr_2026-03-02.txt"
+  },
+  "RM122": {
+   "published": "2026-03-12",
+   "release_time": "released 2026-03-11 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2025",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2025-EQ-E-01.pdf",
+   "supports": "the year 2025, continuing operations without the civil business, group and segments; 2024 restated; the proposed dividend; the 2026 forecast",
+   "file": "ar2025.txt"
+  },
+  "RM123": {
+   "published": "2026-05-05",
+   "release_time": "released 2026-05-04 (its own date); sent at 20:02, after the close; it counts from the next Xetra trading day",
+   "title": "Rheinmetall ad hoc release of 2026-05-04: preliminary figures for Q1/2026",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__preliminary_operating_margin_in_line_with_market_expectation__revenue_below_market_expectation_despite_growth_due_to_delays_into_q2_2026_full_year_forecast_reaffirmed/1047770",
+   "supports": "preliminary sales and operating result of the quarter; the 2026 forecast",
+   "file": "adhoc_1047770.txt"
+  },
+  "RM124": {
+   "published": "2026-05-08",
+   "release_time": "released 2026-05-07 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall statement on Q1/2026",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q1-2026-EQ-E-00.pdf",
+   "supports": "three months of 2026 and 2025, group and segments; the 2026 forecast",
+   "file": "q1-2026.txt"
+  },
+  "RM125": {
+   "published": "2026-06-03",
+   "release_time": "released 2026-06-03 (its own date); sent at 15:03, before the close; public by that day's Xetra close, so it counts from that day",
+   "title": "Rheinmetall ad hoc release of 2026-06-03: the civil business sold",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__rheinmetall_signs_agreement_to_sell_its_automotive_business_and_will_focus_entirely_on_its_defence_business_in_future/1062413",
+   "supports": "the sale to AEQUITA agreed; a further impairment",
+   "file": "adhoc_1062413.txt"
+  },
+  "RM126": {
+   "published": "2026-07-03",
+   "release_time": "released 2026-07-02 (its own date); sent at 17:40, after the close; it counts from the next Xetra trading day",
+   "title": "Rheinmetall ad hoc release of 2026-07-02: the F126 programme cancelled",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__rheinmetall_is_assessing_the_potential_impact_of_the_cancellation_of_the_f126_programme/1088612",
+   "supports": "up to EUR 300 million of 2026 sales at risk",
+   "file": "adhoc_1088612.txt"
+  },
+  "RM127": {
+   "published": "2026-07-29",
+   "release_time": "released 2026-07-29 (its own date); sent at 12:39, before the close; public by that day's Xetra close, so it counts from that day",
+   "title": "Rheinmetall ad hoc release of 2026-07-29: preliminary figures for Q2/2026",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_aktiengesellschaft__q2_significantly_exceeds_market_expectations_with_record_revenue_growth_and_earnings/1113596",
+   "supports": "preliminary sales and operating profit of the quarter",
+   "file": "adhoc_1113596.txt"
+  },
+  "RM128": {
+   "published": "2026-08-07",
+   "release_time": "released 2026-08-06 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on H1/2026",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q2-2026-EQ-E-01.pdf",
+   "supports": "six months of 2026 and 2025, group and segments; the lowered 2026 forecast",
+   "file": "q2-2026.txt"
+  },
+  "RM129": {
+   "published": "2026-11-05",
+   "release_time": "released 2026-11-04 (its own date); sent at 17:38, as Xetra trading ends; it counts from the next Xetra trading day",
+   "title": "Rheinmetall ad hoc release of 2026-11-04: the 2026 forecast lowered",
+   "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_aktiengesellschaft__full_year_guidance_revised_following_likely_delays_in_the_award_of_the_boxer_contract_and_in_the_acceptance_of_artillery_ammunition_batches/1209979",
+   "supports": "sales of around EUR 13.2 billion, a margin of about 18.5%; figures of Q3",
+   "file": "adhoc_1209979.txt"
+  },
+  "RM130": {
+   "published": "2026-11-06",
+   "release_time": "released 2026-11-05 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall statement on 3Q/2026",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q3-2026-EQ-E-00.pdf",
+   "supports": "nine months of 2026 and 2025, group and segments; the lowered 2026 forecast",
+   "file": "q3-2026.txt"
   }
  },
  "history_vintages": [
@@ -2287,6 +2632,635 @@
     },
     "note": "operating result margin, before special items (Annual Report 2020)"
    }
+  },
+  {
+   "published": "2022-03-18",
+   "sources": [
+    "RM34",
+    "RM39",
+    "RM46",
+    "RM52",
+    "RM56",
+    "RM62",
+    "RM68",
+    "RM74",
+    "RM81",
+    "RM90"
+   ],
+   "company": "Rheinmetall Aktiengesellschaft",
+   "exchange": "Xetra",
+   "listed_symbol": "RHM",
+   "fy_label": "FY21",
+   "business_line": "defence technology and automotive components",
+   "eps_normalized": {
+    "2012": 4.55,
+    "2015": 3.88,
+    "2016": 4.69,
+    "2017": 5.24,
+    "2018": 7.1,
+    "2019": 7.77,
+    "2020": 5.93,
+    "2021": 9.04
+   },
+   "excluded_years": {
+    "2013": {
+     "source": "RM39",
+     "kind": "distorted",
+     "note": "€0.75 as reported, on net income of €22 million after €101 million of special items (restructuring and impairment); the company's figure without them is an operating result of €213 million before interest and tax, and none is given per share or after tax, so the year has no usable EPS"
+    },
+    "2014": {
+     "source": "RM46",
+     "kind": "distorted",
+     "note": "€0.47 as reported, on net income of €21 million after €58 million of special items (a subsidiary's fine and restructuring among them); the company's figure without them is an operating result of €160 million before interest and tax, and none is given per share or after tax, so the year has no usable EPS"
+    }
+   },
+   "history_start": "2012",
+   "excluded_before_start": {},
+   "revenue_eur_b": {
+    "2012": 4.704,
+    "2013": 4.417,
+    "2014": 4.688,
+    "2015": 5.183,
+    "2016": 5.602,
+    "2017": 5.896,
+    "2018": 6.148,
+    "2019": 6.255,
+    "2020": 5.405,
+    "2021": 5.658
+   },
+   "revenue_label": "sales",
+   "shares_m": {
+    "2012": 38.1,
+    "2013": 37.93,
+    "2014": 38.21,
+    "2015": 38.98,
+    "2016": 42.61,
+    "2017": 42.8,
+    "2018": 42.95,
+    "2019": 43.06,
+    "2020": 43.17,
+    "2021": 43.28
+   },
+   "prev_fy_pretax_margin": 10.29,
+   "prev_fy_pretax_margin_note": "FY21 EBT €582M / sales €5,658M (Annual Report 2021)",
+   "prev_fy_ebit_margin": 10.75,
+   "prev_fy_sales_growth": 4.7,
+   "prev_fy_df_pct": 14.5,
+   "prev_fy_au_pct": 1007.1,
+   "prev_fy_bl_pct": 9.2,
+   "tax_rate": 0.2577,
+   "tax_note": "FY21 income taxes €150M / EBT €582M (Annual Report 2021)",
+   "fcf_label": "FY21",
+   "fcf_m": 419.0,
+   "fcf_note": "operating free cash flow as the report states it (cash flow from operating activities €690M less investments)",
+   "cash_m": 1039.0,
+   "dividend_annual": 3.3,
+   "dividend_note": "the FY2021 dividend proposed to the annual general meeting (Annual Report 2021)",
+   "cash_return_text": "Rheinmetall bought none of its own shares in 2021 and held 255,201 at the end of the year",
+   "groups": [
+    [
+     "Defence",
+     3.759,
+     1.0
+    ],
+    [
+     "Automotive",
+     1.876,
+     11.7
+    ]
+   ],
+   "groups_basis": "FY21 sales by sector (Annual Report 2021)",
+   "why": "Of defence: 'national defence budgets fluctuate to varying degrees, depending on the security situation and political circumstances.' Of the civil business: 'largely determined by the production trends of international customers in the automotive industry' (Annual Report 2021); DURABLE: the report does not call Rheinmetall's own business cyclical (CYCLICAL needs the company's own word for it), so the kind is the label only",
+   "pe_window_start": "2003-01-01",
+   "normalization": "reported IFRS earnings per share of the ordinary share, undiluted equals diluted, each year from the latest annual report that prints it: from continuing operations from 2020 on (without the pistons business), continuing and discontinued operations before; the ten fiscal years to the latest one; 2013 is excluded with its own days: €0.75 as reported, on net income of €22 million after €101 million of special items (restructuring and impairment); the company's figure without them is an operating result of €213 million before interest and tax, and none is given per share or after tax, so the year has no usable EPS; 2014 is excluded with its own days: €0.47 as reported, on net income of €21 million after €58 million of special items (a subsidiary's fine and restructuring among them); the company's figure without them is an operating result of €160 million before interest and tax, and none is given per share or after tax, so the year has no usable EPS; 2012 is €4.55 as the Annual Report 2013 restates it for the revised pension standard, €5.00 before; 2020 is €5.93 as the Annual Report 2021 restates it, €-0.62 with the discontinued pistons business",
+   "shares_note": "weighted average, millions",
+   "ev_watch": {
+    "doc": "Annual Report 2021",
+    "quote": "The consequence of the corollary decline in vehicles with a combustion engine drive system is the declining market for classical products in the drive area for combustion engines, such as pistons, engine blocks, coolant pumps and also for components such as exhaust gas cleaning and aftertreatment.",
+    "view": "Sales performance in the civilian divisions is strongly influenced by production trends in the automotive markets in Europe, North America and Asia, in particular in the world’s biggest automotive market of China."
+   },
+   "theme_reads": {
+    "CLOUD": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2021 names cloud technology only for its own IT and projects ('cloud technology, software-defined networks) entails additional risks.')",
+    "ECOMMERCE": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2021 nowhere contains the word e-commerce",
+    "STREAMING": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2021 nowhere contains the word streaming",
+    "CRYPTO": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2021 nowhere contains the word crypto, bitcoin or blockchain",
+    "GLP1": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2021 nowhere contains the word GLP-1 or obesity",
+    "GENAI": "read as out of scope: its registered scope is software, IT services, information and education, and the Annual Report 2021 names artificial intelligence only as a chance for its own products, 'technology leaps in the areas of automation, robotics, artificial intelligence, miniaturization, cyber security and digitalization at our customers in the security services area.'",
+    "ENERGY_TRANSITION": "read as out of scope: its registered scope is oil, gas and coal reserves and refining, and the Annual Report 2021 names no such business of Rheinmetall's; it speaks of developments that will bring a 'structural decline in the number of conventional combustion engines'",
+    "EV": "names auto parts suppliers, so it is in scope: the Annual Report 2021 says 'The consequence of the corollary decline in vehicles with a combustion engine drive system is the declining market for classical products in the drive area for combustion engines, such as pistons, engine blocks, coolant pumps and also for components such as exhaust gas cleaning and aftertreatment.'"
+   },
+   "operating_margin": {
+    "by_year": {
+     "2015": 5.5,
+     "2016": 6.3,
+     "2017": 6.8,
+     "2018": 8.0,
+     "2019": 8.1,
+     "2020": 8.3,
+     "2021": 10.5
+    },
+    "note": "operating margin, before special items (Annual Report 2021)"
+   }
+  },
+  {
+   "published": "2023-03-17",
+   "sources": [
+    "RM39",
+    "RM46",
+    "RM52",
+    "RM56",
+    "RM62",
+    "RM68",
+    "RM74",
+    "RM81",
+    "RM90",
+    "RM100"
+   ],
+   "company": "Rheinmetall Aktiengesellschaft",
+   "exchange": "Xetra",
+   "listed_symbol": "RHM",
+   "fy_label": "FY22",
+   "business_line": "defence technology and automotive components",
+   "eps_normalized": {
+    "2015": 3.88,
+    "2016": 4.69,
+    "2017": 5.24,
+    "2018": 7.1,
+    "2019": 7.77,
+    "2020": 5.93,
+    "2021": 9.04,
+    "2022": 10.64
+   },
+   "excluded_years": {
+    "2013": {
+     "source": "RM39",
+     "kind": "distorted",
+     "note": "€0.75 as reported, on net income of €22 million after €101 million of special items (restructuring and impairment); the company's figure without them is an operating result of €213 million before interest and tax, and none is given per share or after tax, so the year has no usable EPS"
+    },
+    "2014": {
+     "source": "RM46",
+     "kind": "distorted",
+     "note": "€0.47 as reported, on net income of €21 million after €58 million of special items (a subsidiary's fine and restructuring among them); the company's figure without them is an operating result of €160 million before interest and tax, and none is given per share or after tax, so the year has no usable EPS"
+    }
+   },
+   "history_start": "2013",
+   "excluded_before_start": {},
+   "revenue_eur_b": {
+    "2013": 4.417,
+    "2014": 4.688,
+    "2015": 5.183,
+    "2016": 5.602,
+    "2017": 5.896,
+    "2018": 6.148,
+    "2019": 6.255,
+    "2020": 5.405,
+    "2021": 5.658,
+    "2022": 6.41
+   },
+   "revenue_label": "sales",
+   "shares_m": {
+    "2013": 37.93,
+    "2014": 38.21,
+    "2015": 38.98,
+    "2016": 42.61,
+    "2017": 42.8,
+    "2018": 42.95,
+    "2019": 43.06,
+    "2020": 43.17,
+    "2021": 43.28,
+    "2022": 43.36
+   },
+   "prev_fy_pretax_margin": 11.09,
+   "prev_fy_pretax_margin_note": "FY22 EBT €711M / sales €6,410M (Annual Report 2022)",
+   "prev_fy_ebit_margin": 11.4,
+   "prev_fy_sales_growth": 13.3,
+   "prev_fy_df_pct": 38.9,
+   "prev_fy_au_pct": 3.9,
+   "prev_fy_bl_pct": 7.7,
+   "tax_rate": 0.2574,
+   "tax_note": "FY22 income taxes €183M / EBT €711M (Annual Report 2022)",
+   "fcf_label": "FY22",
+   "fcf_m": -175.0,
+   "fcf_note": "operating free cash flow as the report states it (cash flow from operating activities €174M less investments)",
+   "cash_m": 545.0,
+   "dividend_annual": 4.3,
+   "dividend_note": "the FY2022 dividend proposed to the annual general meeting (Annual Report 2022)",
+   "cash_return_text": "Rheinmetall bought none of its own shares in 2022 and held 177,184 at the end of the year",
+   "groups": [
+    [
+     "Defence",
+     4.33,
+     15.2
+    ],
+    [
+     "Automotive",
+     2.054,
+     9.5
+    ]
+   ],
+   "groups_basis": "FY22 sales by sector (Annual Report 2022)",
+   "why": "Of defence: 'national defence budgets fluctuate to varying degrees, depending on the security situation and political circumstances.' Of the civil business: 'largely determined by the production trends of international customers in the automotive industry' (Annual Report 2022); DURABLE: the report does not call Rheinmetall's own business cyclical (CYCLICAL needs the company's own word for it), so the kind is the label only",
+   "pe_window_start": "2003-01-01",
+   "normalization": "reported IFRS earnings per share of the ordinary share, undiluted equals diluted, each year from the latest annual report that prints it: from continuing operations from 2020 on (without the pistons business), continuing and discontinued operations before; the ten fiscal years to the latest one; 2013 is excluded with its own days: €0.75 as reported, on net income of €22 million after €101 million of special items (restructuring and impairment); the company's figure without them is an operating result of €213 million before interest and tax, and none is given per share or after tax, so the year has no usable EPS; 2014 is excluded with its own days: €0.47 as reported, on net income of €21 million after €58 million of special items (a subsidiary's fine and restructuring among them); the company's figure without them is an operating result of €160 million before interest and tax, and none is given per share or after tax, so the year has no usable EPS; 2020 is €5.93 as the Annual Report 2021 restates it, €-0.62 with the discontinued pistons business",
+   "shares_note": "weighted average, millions",
+   "ev_watch": {
+    "doc": "Annual Report 2022",
+    "quote": "The transformation of the automotive industry also poses a risk. As part of the energy transition, the shift in the vehicle drive mix toward electromobility has also advanced.",
+    "view": "Rheinmetall has strategically prepared for these developments – developments that will lead to a significant structural decline in the number of conventional combustion engines."
+   },
+   "theme_reads": {
+    "CLOUD": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2022 names cloud technology only for its own IT and projects ('cloud technology, software-defined networks) entails additional risks.')",
+    "ECOMMERCE": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2022 names e-commerce only as a help to truck demand ('increasing e-commerce trade may lead to an increase in commercial vehicle production in the coming years.')",
+    "STREAMING": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2022 nowhere contains the word streaming",
+    "CRYPTO": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2022 nowhere contains the word crypto, bitcoin or blockchain",
+    "GLP1": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2022 nowhere contains the word GLP-1 or obesity",
+    "GENAI": "read as out of scope: its registered scope is software, IT services, information and education, and the Annual Report 2022 names artificial intelligence only as a chance for its own products, 'technology leaps in the areas of automation, robotics, artificial intelligence, networking, miniaturization, cybersecurity and digitalization at our customers in the security services area.'",
+    "ENERGY_TRANSITION": "read as out of scope: its registered scope is oil, gas and coal reserves and refining, and the Annual Report 2022 names no such business of Rheinmetall's; it speaks of developments that will bring a 'lead to a significant structural decline in the number of conventional combustion engines'",
+    "EV": "names auto parts suppliers, so it is in scope: the Annual Report 2022 says 'The transformation of the automotive industry also poses a risk. As part of the energy transition, the shift in the vehicle drive mix toward electromobility has also advanced.'"
+   },
+   "operating_margin": {
+    "by_year": {
+     "2016": 6.3,
+     "2017": 6.8,
+     "2018": 8.0,
+     "2019": 8.1,
+     "2020": 8.3,
+     "2021": 10.5,
+     "2022": 11.8
+    },
+    "note": "operating margin, before special items (Annual Report 2022)"
+   }
+  },
+  {
+   "published": "2024-03-15",
+   "sources": [
+    "RM46",
+    "RM52",
+    "RM56",
+    "RM62",
+    "RM68",
+    "RM74",
+    "RM81",
+    "RM90",
+    "RM100",
+    "RM107"
+   ],
+   "company": "Rheinmetall Aktiengesellschaft",
+   "exchange": "Xetra",
+   "listed_symbol": "RHM",
+   "fy_label": "FY23",
+   "business_line": "defence technology and automotive components",
+   "eps_normalized": {
+    "2015": 3.88,
+    "2016": 4.69,
+    "2017": 5.24,
+    "2018": 7.1,
+    "2019": 7.77,
+    "2020": 5.93,
+    "2021": 9.04,
+    "2022": 10.8,
+    "2023": 13.02
+   },
+   "excluded_years": {
+    "2014": {
+     "source": "RM46",
+     "kind": "distorted",
+     "note": "€0.47 as reported, on net income of €21 million after €58 million of special items (a subsidiary's fine and restructuring among them); the company's figure without them is an operating result of €160 million before interest and tax, and none is given per share or after tax, so the year has no usable EPS"
+    }
+   },
+   "history_start": "2014",
+   "excluded_before_start": {},
+   "revenue_eur_b": {
+    "2014": 4.688,
+    "2015": 5.183,
+    "2016": 5.602,
+    "2017": 5.896,
+    "2018": 6.148,
+    "2019": 6.255,
+    "2020": 5.405,
+    "2021": 5.658,
+    "2022": 6.41,
+    "2023": 7.176
+   },
+   "revenue_label": "sales",
+   "shares_m": {
+    "2014": 38.21,
+    "2015": 38.98,
+    "2016": 42.61,
+    "2017": 42.8,
+    "2018": 42.95,
+    "2019": 43.06,
+    "2020": 43.17,
+    "2021": 43.28,
+    "2022": 43.36,
+    "2023": 46.34
+   },
+   "prev_fy_pretax_margin": 11.36,
+   "prev_fy_pretax_margin_note": "FY23 EBT €815M / sales €7,176M (Annual Report 2023)",
+   "prev_fy_ebit_margin": 12.5,
+   "prev_fy_sales_growth": 12.0,
+   "prev_fy_df_pct": 23.4,
+   "prev_fy_au_pct": -17.1,
+   "prev_fy_bl_pct": 43.4,
+   "tax_rate": 0.227,
+   "tax_note": "FY23 income taxes €185M / EBT €815M (Annual Report 2023)",
+   "fcf_label": "FY23",
+   "fcf_m": 344.0,
+   "fcf_note": "operating free cash flow as the report states it (cash flow from operating activities €743M less investments)",
+   "cash_m": 850.0,
+   "dividend_annual": 5.7,
+   "dividend_note": "the FY2023 dividend proposed to the annual general meeting (Annual Report 2023)",
+   "cash_return_text": "Rheinmetall bought none of its own shares in 2023 and held 141,356 at the end of the year",
+   "groups": [
+    [
+     "Defence",
+     5.076,
+     17.2
+    ],
+    [
+     "Automotive",
+     2.081,
+     1.4
+    ]
+   ],
+   "groups_basis": "FY23 sales by sector (Annual Report 2023)",
+   "why": "Of defence: 'national defence budgets fluctuate to varying degrees, depending on the security situation and political circumstances.' Of the civil business: 'largely determined by the production trends of international customers in the automotive industry' (Annual Report 2023); DURABLE: the report does not call Rheinmetall's own business cyclical (CYCLICAL needs the company's own word for it), so the kind is the label only",
+   "pe_window_start": "2003-01-01",
+   "normalization": "reported IFRS earnings per share of the ordinary share, diluted, each year from the latest annual report that prints it: from continuing operations from 2020 on (without the pistons business), continuing and discontinued operations before; the ten fiscal years to the latest one; 2014 is excluded with its own days: €0.47 as reported, on net income of €21 million after €58 million of special items (a subsidiary's fine and restructuring among them); the company's figure without them is an operating result of €160 million before interest and tax, and none is given per share or after tax, so the year has no usable EPS; 2020 is €5.93 as the Annual Report 2021 restates it, €-0.62 with the discontinued pistons business; 2022 is €10.80 as the Annual Report 2023 restates it, €10.64 before",
+   "shares_note": "weighted average, millions; diluted from 2023, when convertible bonds were issued",
+   "ev_watch": {
+    "doc": "Annual Report 2023",
+    "quote": "The transformation of the automotive industry also poses a risk. As part of the energy transition, the shift in the vehicle drive mix toward electromobility has also advanced.",
+    "view": "Rheinmetall has strategically prepared for these developments – developments that will lead to a significant structural decline in the number of conventional combustion engines."
+   },
+   "theme_reads": {
+    "CLOUD": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2023 names cloud technology only for its own IT and projects ('cloud technology, software-defined networks) presents opportunities that entail further risks.')",
+    "ECOMMERCE": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2023 names e-commerce only as a help to truck demand ('increasing e-commerce trade may lead to an increase in commercial vehicle production in the coming years.')",
+    "STREAMING": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2023 nowhere contains the word streaming",
+    "CRYPTO": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2023 nowhere contains the word crypto, bitcoin or blockchain",
+    "GLP1": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2023 nowhere contains the word GLP-1 or obesity",
+    "GENAI": "read as out of scope: its registered scope is software, IT services, information and education, and the Annual Report 2023 names artificial intelligence only as a chance for its own products, 'technology leaps in the areas of automation, robotics, artificial intelligence, networking, miniaturization, cybersecurity and digitalization at our customers in the security services area.'",
+    "ENERGY_TRANSITION": "read as out of scope: its registered scope is oil, gas and coal reserves and refining, and the Annual Report 2023 names no such business of Rheinmetall's; it speaks of developments that will bring a 'lead to a significant structural decline in the number of conventional combustion engines'",
+    "EV": "names auto parts suppliers, so it is in scope: the Annual Report 2023 says 'The transformation of the automotive industry also poses a risk. As part of the energy transition, the shift in the vehicle drive mix toward electromobility has also advanced.'"
+   },
+   "operating_margin": {
+    "by_year": {
+     "2017": 6.8,
+     "2018": 8.0,
+     "2019": 8.1,
+     "2020": 8.3,
+     "2021": 10.5,
+     "2022": 12.0,
+     "2023": 12.8
+    },
+    "note": "operating margin, before special items (Annual Report 2023)"
+   }
+  },
+  {
+   "published": "2025-03-13",
+   "sources": [
+    "RM52",
+    "RM56",
+    "RM62",
+    "RM68",
+    "RM74",
+    "RM81",
+    "RM90",
+    "RM100",
+    "RM107",
+    "RM114"
+   ],
+   "company": "Rheinmetall Aktiengesellschaft",
+   "exchange": "Xetra",
+   "listed_symbol": "RHM",
+   "fy_label": "FY24",
+   "business_line": "defence technology and automotive components",
+   "eps_normalized": {
+    "2015": 3.88,
+    "2016": 4.69,
+    "2017": 5.24,
+    "2018": 7.1,
+    "2019": 7.77,
+    "2020": 5.93,
+    "2021": 9.04,
+    "2022": 10.8,
+    "2023": 13.02,
+    "2024": 17.83
+   },
+   "excluded_years": {},
+   "history_start": "2015",
+   "excluded_before_start": {},
+   "revenue_eur_b": {
+    "2015": 5.183,
+    "2016": 5.602,
+    "2017": 5.896,
+    "2018": 6.148,
+    "2019": 6.255,
+    "2020": 5.405,
+    "2021": 5.658,
+    "2022": 6.41,
+    "2023": 7.176,
+    "2024": 9.751
+   },
+   "revenue_label": "sales",
+   "shares_m": {
+    "2015": 38.98,
+    "2016": 42.61,
+    "2017": 42.8,
+    "2018": 42.95,
+    "2019": 43.06,
+    "2020": 43.17,
+    "2021": 43.28,
+    "2022": 43.36,
+    "2023": 46.34,
+    "2024": 46.66
+   },
+   "prev_fy_pretax_margin": 12.6,
+   "prev_fy_pretax_margin_note": "FY24 EBT €1,229M / sales €9,751M (Annual Report 2024)",
+   "prev_fy_ebit_margin": 13.79,
+   "prev_fy_sales_growth": 35.9,
+   "prev_fy_df_pct": 59.7,
+   "prev_fy_au_pct": -41.9,
+   "prev_fy_bl_pct": 38.7,
+   "tax_rate": 0.271,
+   "tax_note": "FY24 income taxes €333M / EBT €1,229M (Annual Report 2024)",
+   "fcf_label": "FY24",
+   "fcf_m": 1023.0,
+   "fcf_note": "operating free cash flow as the report states it (cash flow from operating activities €1,720M less investments)",
+   "cash_m": 1184.0,
+   "dividend_annual": 8.1,
+   "dividend_note": "the FY2024 dividend proposed to the annual general meeting (Annual Report 2024)",
+   "cash_return_text": "Rheinmetall bought none of its own shares in 2024 and held 121,504 at the end of the year",
+   "groups": [
+    [
+     "Defence",
+     7.62,
+     50.1
+    ],
+    [
+     "Automotive",
+     2.032,
+     -2.4
+    ]
+   ],
+   "groups_basis": "FY24 sales by sector (Annual Report 2024)",
+   "why": "Of defence: 'These segments benefited from rising demand as a result of the turning point in security policy ushered in by the Ukraine war.' Of the civil business: 'largely determined by the production trends of international customers in the automotive industry' (Annual Report 2024); DURABLE: the report does not call Rheinmetall's own business cyclical (CYCLICAL needs the company's own word for it), so the kind is the label only",
+   "pe_window_start": "2003-01-01",
+   "normalization": "reported IFRS earnings per share of the ordinary share, diluted, each year from the latest annual report that prints it: from continuing operations from 2020 on (without the pistons business), continuing and discontinued operations before; the ten fiscal years to the latest one; 2020 is €5.93 as the Annual Report 2021 restates it, €-0.62 with the discontinued pistons business; 2022 is €10.80 as the Annual Report 2023 restates it, €10.64 before",
+   "shares_note": "weighted average, millions; diluted from 2023, when convertible bonds were issued",
+   "ev_watch": {
+    "doc": "Annual Report 2024",
+    "quote": "The transformation of the automotive industry poses a further risk. As part of the energy transition, the shift in the vehicle drive mix toward electromobility has also advanced.",
+    "view": "This separation is part of Rheinmetall's strategic realignment launched in 2021, which aims to reduce Rheinmetall's dependence on combustion engine-related products."
+   },
+   "theme_reads": {
+    "CLOUD": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2024 names cloud technology only for its own IT and projects ('cloud technology, software-defined networks) presents opportunities that entail further risks.')",
+    "ECOMMERCE": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2024 nowhere contains the word e-commerce",
+    "STREAMING": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2024 nowhere contains the word streaming",
+    "CRYPTO": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2024 nowhere contains the word crypto, bitcoin or blockchain",
+    "GLP1": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2024 nowhere contains the word GLP-1 or obesity",
+    "GENAI": "read as out of scope: its registered scope is software, IT services, information and education, and the Annual Report 2024 names artificial intelligence only as a chance for its own products, 'technology leaps in the areas of automation, robotics, AI, networking, miniaturization, cybersecurity and digitalization at our customers in the security services area.'",
+    "ENERGY_TRANSITION": "read as out of scope: its registered scope is oil, gas and coal reserves and refining, and the Annual Report 2024 names no such business of Rheinmetall's; it speaks of developments that will bring a 'lead to a significant structural decline in the number of conventional combustion engines'",
+    "EV": "names auto parts suppliers, so it is in scope: the Annual Report 2024 says 'The transformation of the automotive industry poses a further risk. As part of the energy transition, the shift in the vehicle drive mix toward electromobility has also advanced.'"
+   },
+   "operating_margin": {
+    "by_year": {
+     "2018": 8.0,
+     "2019": 8.1,
+     "2020": 8.3,
+     "2021": 10.5,
+     "2022": 12.0,
+     "2023": 12.8,
+     "2024": 15.2
+    },
+    "note": "operating margin, before special items (Annual Report 2024)"
+   }
+  },
+  {
+   "published": "2026-03-12",
+   "sources": [
+    "RM56",
+    "RM62",
+    "RM68",
+    "RM74",
+    "RM81",
+    "RM90",
+    "RM100",
+    "RM107",
+    "RM114",
+    "RM122"
+   ],
+   "company": "Rheinmetall Aktiengesellschaft",
+   "exchange": "Xetra",
+   "listed_symbol": "RHM",
+   "fy_label": "FY25",
+   "business_line": "defence technology; the automotive business is for sale",
+   "eps_normalized": {
+    "2016": 4.69,
+    "2017": 5.24,
+    "2018": 7.1,
+    "2019": 7.77,
+    "2020": 5.93,
+    "2021": 9.04,
+    "2022": 10.8,
+    "2023": 13.02,
+    "2024": 16.6,
+    "2025": 22.29
+   },
+   "excluded_years": {},
+   "history_start": "2016",
+   "excluded_before_start": {},
+   "revenue_eur_b": {
+    "2016": 5.602,
+    "2017": 5.896,
+    "2018": 6.148,
+    "2019": 6.255,
+    "2020": 5.405,
+    "2021": 5.658,
+    "2022": 6.41,
+    "2023": 7.176,
+    "2024": 7.715,
+    "2025": 9.935
+   },
+   "revenue_label": "sales",
+   "shares_m": {
+    "2016": 42.61,
+    "2017": 42.8,
+    "2018": 42.95,
+    "2019": 43.06,
+    "2020": 43.17,
+    "2021": 43.28,
+    "2022": 43.36,
+    "2023": 46.34,
+    "2024": 46.66,
+    "2025": 46.66
+   },
+   "prev_fy_pretax_margin": 15.82,
+   "prev_fy_pretax_margin_note": "FY25 EBT €1,572M / sales €9,935M (Annual Report 2025)",
+   "prev_fy_ebit_margin": 16.95,
+   "prev_fy_sales_growth": 28.8,
+   "prev_fy_df_pct": 39.5,
+   "prev_fy_au_pct": null,
+   "prev_fy_bl_pct": 33.7,
+   "tax_rate": 0.2519,
+   "tax_note": "FY25 income taxes €396M / EBT €1,572M (Annual Report 2025)",
+   "fcf_label": "FY25",
+   "fcf_m": 1415.0,
+   "fcf_note": "operating free cash flow as the report states it (cash flow from operating activities €2,287M less investments)",
+   "cash_m": 1650.0,
+   "dividend_annual": 11.5,
+   "dividend_note": "the FY2025 dividend proposed to the annual general meeting (Annual Report 2025)",
+   "cash_return_text": "Rheinmetall bought none of its own shares in 2025 and held 121,504 at the end of the year",
+   "groups": [
+    [
+     "Vehicle Systems",
+     4.901,
+     30.0
+    ],
+    [
+     "Weapon and Ammunition",
+     3.207,
+     26.5
+    ],
+    [
+     "Electronic Solutions",
+     1.898,
+     44.2
+    ]
+   ],
+   "groups_basis": "FY25 sales by segment (Annual Report 2025)",
+   "why": "Of defence: 'Germany's efforts to strengthen national security are likely to lead to a further increase in defence spending, from which Rheinmetall should benefit substantially.' Of the civil business: 'largely determined by the production trends of international customers in the automotive industry' (Annual Report 2025); DURABLE: the report says cyclical of the market weakness in the automotive industry, whose business is for sale, not of the defence business (CYCLICAL needs the company's own word for it), so the kind is the label only",
+   "pe_window_start": "2003-01-01",
+   "normalization": "reported IFRS earnings per share of the ordinary share, diluted, each year from the latest annual report that prints it: from continuing operations from 2020 on (without the pistons business), continuing and discontinued operations before; the ten fiscal years to the latest one; 2020 is €5.93 as the Annual Report 2021 restates it, €-0.62 with the discontinued pistons business; 2022 is €10.80 as the Annual Report 2023 restates it, €10.64 before; 2024 is €16.60 as the Annual Report 2025 restates it without the civil business, €17.83 with it, and 2023 and before hold that business",
+   "shares_note": "weighted average, millions; diluted from 2023, when convertible bonds were issued",
+   "ev_watch": {
+    "doc": "Annual Report 2025",
+    "quote": "The transformation of the automotive industry poses a further risk. As part of the energy transition, the shift in the vehicle drive mix toward electromobility has also advanced.",
+    "view": "Despite the planned sale, a decline in demand or loss of these customers could have an adverse effect on the business activities and results of the Rheinmetall Group."
+   },
+   "theme_reads": {
+    "CLOUD": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2025 names cloud technology only for its own IT and projects ('cloud technologies, software-defined networks) opens up both opportunities and risks.')",
+    "ECOMMERCE": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2025 nowhere contains the word e-commerce",
+    "STREAMING": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2025 nowhere contains the word streaming",
+    "CRYPTO": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2025 nowhere contains the word crypto, bitcoin or blockchain",
+    "GLP1": "read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2025 nowhere contains the word GLP-1 or obesity",
+    "GENAI": "read as out of scope: its registered scope is software, IT services, information and education, and the Annual Report 2025 names artificial intelligence only as a chance for its own products, 'technology leaps in the divisions of automation, robotics, AI, networking, miniaturisation, cybersecurity and digitalisation at the customers in the security services area.'",
+    "ENERGY_TRANSITION": "read as out of scope: its registered scope is oil, gas and coal reserves and refining, and the Annual Report 2025 names no such business of Rheinmetall's; it speaks of developments that will bring a 'lead to a significant structural decline in the number of conventional combustion engines'",
+    "EV": "names auto parts suppliers, so it is in scope: the Annual Report 2025 says 'The transformation of the automotive industry poses a further risk. As part of the energy transition, the shift in the vehicle drive mix toward electromobility has also advanced.'"
+   },
+   "operating_margin": {
+    "by_year": {
+     "2019": 8.1,
+     "2020": 8.3,
+     "2021": 10.5,
+     "2022": 12.0,
+     "2023": 12.8,
+     "2024": 18.0,
+     "2025": 18.5
+    },
+    "note": "operating margin, before special items (Annual Report 2025)"
+   },
+   "civil_out": true
   }
  ],
  "prints": [
@@ -9729,6 +10703,2459 @@
    "lc_note": "sales -0.2% as reported",
    "factors_note": "Defence sales -1.6%, Automotive -0.4%; the quarter is the nine months less the six months before; the report has divisions in place of the two sectors: Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Sensors and Actuators, Materials and Trade, continuing operations only",
    "next_print": "Q4 2021 print (March 17, 2022)"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-03-18",
+   "source": "RM90",
+   "less_source": "RM87",
+   "release": "released 2022-03-17",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     1817.0,
+     1772.0
+    ],
+    "ebit_m": [
+     305.0,
+     241.0
+    ],
+    "ebt_m": [
+     300.0,
+     234.0
+    ],
+    "net_m": [
+     226.0,
+     188.0
+    ],
+    "df_sales_m": [
+     1352.0,
+     1270.0
+    ],
+    "df_ebit_m": [
+     266.0,
+     221.0
+    ],
+    "au_sales_m": [
+     452.0,
+     498.0
+    ],
+    "au_ebit_m": [
+     43.0,
+     41.0
+    ],
+    "backlog_m": [
+     15727.0,
+     14397.0
+    ],
+    "period": {
+     "sales_m": [
+      5658.0,
+      5405.0
+     ],
+     "ebit_m": [
+      608.0,
+      398.0
+     ],
+     "ebt_m": [
+      582.0,
+      367.0
+     ],
+     "net_m": [
+      432.0,
+      284.0
+     ],
+     "df_sales_m": [
+      3759.0,
+      3722.0
+     ],
+     "df_ebit_m": [
+      491.0,
+      429.0
+     ],
+     "au_sales_m": [
+      1876.0,
+      1680.0
+     ],
+     "au_ebit_m": [
+      155.0,
+      14.0
+     ]
+    },
+    "less": {
+     "sales_m": [
+      3841.0,
+      3633.0
+     ],
+     "ebit_m": [
+      303.0,
+      157.0
+     ],
+     "ebt_m": [
+      282.0,
+      133.0
+     ],
+     "net_m": [
+      206.0,
+      96.0
+     ],
+     "df_sales_m": [
+      2407.0,
+      2452.0
+     ],
+     "df_ebit_m": [
+      225.0,
+      208.0
+     ],
+     "au_sales_m": [
+      1424.0,
+      1182.0
+     ],
+     "au_ebit_m": [
+      112.0,
+      -27.0
+     ]
+    }
+   },
+   "sales_b": 1.817,
+   "sales_pct": 2.5,
+   "df_pct": 20.4,
+   "au_pct": 4.9,
+   "bl_pct": 9.2,
+   "ebit_margin": 16.79,
+   "ebit_margin_bp": 318.5,
+   "pretax_margin": 16.51,
+   "pretax_margin_bp": 330.5,
+   "eps_q": 4.88,
+   "eps_q_prior": 3.85,
+   "eps_how": "the year less nine months",
+   "shares_m": 43.28,
+   "shares_basis": "weighted average of the year",
+   "lc_pct": 2.5,
+   "lc_note": "sales +2.5% as reported",
+   "factors_note": "Defence sales +6.5%, Automotive -9.2%; the quarter is the year less the nine months before; the report has divisions in place of the two sectors: Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Sensors and Actuators and Materials and Trade",
+   "next_print": "Q1 2022 print (May 5, 2022)"
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-05-09",
+   "source": "RM92",
+   "less_source": null,
+   "release": "released 2022-05-06",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     1266.0,
+     1268.0
+    ],
+    "ebit_m": [
+     81.0,
+     84.0
+    ],
+    "ebt_m": [
+     74.0,
+     75.0
+    ],
+    "net_m": [
+     59.0,
+     54.0
+    ],
+    "df_sales_m": [
+     743.0,
+     757.0
+    ],
+    "df_ebit_m": [
+     65.0,
+     54.0
+    ],
+    "au_sales_m": [
+     516.0,
+     509.0
+    ],
+    "au_ebit_m": [
+     42.0,
+     42.0
+    ],
+    "backlog_m": [
+     16880.0,
+     14314.0
+    ],
+    "period": {
+     "sales_m": [
+      1266.0,
+      1268.0
+     ],
+     "ebit_m": [
+      81.0,
+      84.0
+     ],
+     "ebt_m": [
+      74.0,
+      75.0
+     ],
+     "net_m": [
+      59.0,
+      54.0
+     ],
+     "df_sales_m": [
+      743.0,
+      757.0
+     ],
+     "df_ebit_m": [
+      65.0,
+      54.0
+     ],
+     "au_sales_m": [
+      516.0,
+      509.0
+     ],
+     "au_ebit_m": [
+      42.0,
+      42.0
+     ]
+    },
+    "less": null
+   },
+   "sales_b": 1.266,
+   "sales_pct": -0.2,
+   "df_pct": 20.4,
+   "au_pct": 0.0,
+   "bl_pct": 17.9,
+   "ebit_margin": 6.4,
+   "ebit_margin_bp": -22.7,
+   "pretax_margin": 5.85,
+   "pretax_margin_bp": -7.0,
+   "eps_q": 1.08,
+   "eps_q_prior": 1.05,
+   "eps_how": "as printed",
+   "shares_m": 43.304,
+   "shares_basis": "shares outstanding at the end of 2021 (43,558,850 less 255,201 treasury shares)",
+   "lc_pct": -0.2,
+   "lc_note": "sales -0.2% as reported",
+   "factors_note": "Defence sales -1.8%, Automotive +1.4%; the report has divisions in place of the two sectors: Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Sensors and Actuators and Materials and Trade",
+   "next_print": "Q2 2022 print (August 5, 2022)"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-08-08",
+   "source": "RM94",
+   "less_source": "RM92",
+   "release": "released 2022-08-05",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     1408.0,
+     1314.0
+    ],
+    "ebit_m": [
+     104.0,
+     106.0
+    ],
+    "ebt_m": [
+     98.0,
+     101.0
+    ],
+    "net_m": [
+     69.0,
+     77.0
+    ],
+    "df_sales_m": [
+     893.0,
+     854.0
+    ],
+    "df_ebit_m": [
+     106.0,
+     87.0
+    ],
+    "au_sales_m": [
+     508.0,
+     466.0
+    ],
+    "au_ebit_m": [
+     35.0,
+     36.0
+    ],
+    "backlog_m": [
+     16912.0,
+     15600.0
+    ],
+    "period": {
+     "sales_m": [
+      2674.0,
+      2582.0
+     ],
+     "ebit_m": [
+      185.0,
+      190.0
+     ],
+     "ebt_m": [
+      172.0,
+      176.0
+     ],
+     "net_m": [
+      128.0,
+      131.0
+     ],
+     "df_sales_m": [
+      1636.0,
+      1611.0
+     ],
+     "df_ebit_m": [
+      171.0,
+      141.0
+     ],
+     "au_sales_m": [
+      1024.0,
+      975.0
+     ],
+     "au_ebit_m": [
+      77.0,
+      78.0
+     ]
+    },
+    "less": {
+     "sales_m": [
+      1266.0,
+      1268.0
+     ],
+     "ebit_m": [
+      81.0,
+      84.0
+     ],
+     "ebt_m": [
+      74.0,
+      75.0
+     ],
+     "net_m": [
+      59.0,
+      54.0
+     ],
+     "df_sales_m": [
+      743.0,
+      757.0
+     ],
+     "df_ebit_m": [
+      65.0,
+      54.0
+     ],
+     "au_sales_m": [
+      516.0,
+      509.0
+     ],
+     "au_ebit_m": [
+      42.0,
+      42.0
+     ]
+    }
+   },
+   "sales_b": 1.408,
+   "sales_pct": 7.2,
+   "df_pct": 21.8,
+   "au_pct": -2.8,
+   "bl_pct": 8.4,
+   "ebit_margin": 7.39,
+   "ebit_margin_bp": -68.1,
+   "pretax_margin": 6.96,
+   "pretax_margin_bp": -72.6,
+   "eps_q": 1.21,
+   "eps_q_prior": 1.45,
+   "eps_how": "as printed",
+   "shares_m": 43.304,
+   "shares_basis": "shares outstanding at the end of 2021 (43,558,850 less 255,201 treasury shares)",
+   "lc_pct": 7.2,
+   "lc_note": "sales +7.2% as reported",
+   "factors_note": "Defence sales +4.6%, Automotive +9.0%; the quarter is the six months less the three months before; the report has divisions in place of the two sectors: Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Sensors and Actuators and Materials and Trade",
+   "next_print": "Q3 2022 print (November 10, 2022)"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-11-11",
+   "source": "RM95",
+   "less_source": "RM94",
+   "release": "released 2022-11-10",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     1415.0,
+     1259.0
+    ],
+    "ebit_m": [
+     117.0,
+     113.0
+    ],
+    "ebt_m": [
+     112.0,
+     106.0
+    ],
+    "net_m": [
+     81.0,
+     75.0
+    ],
+    "df_sales_m": [
+     879.0,
+     796.0
+    ],
+    "df_ebit_m": [
+     106.0,
+     84.0
+    ],
+    "au_sales_m": [
+     526.0,
+     449.0
+    ],
+    "au_ebit_m": [
+     34.0,
+     34.0
+    ],
+    "backlog_m": [
+     16691.0,
+     15660.0
+    ],
+    "period": {
+     "sales_m": [
+      4089.0,
+      3841.0
+     ],
+     "ebit_m": [
+      302.0,
+      303.0
+     ],
+     "ebt_m": [
+      284.0,
+      282.0
+     ],
+     "net_m": [
+      209.0,
+      206.0
+     ],
+     "df_sales_m": [
+      2515.0,
+      2407.0
+     ],
+     "df_ebit_m": [
+      277.0,
+      225.0
+     ],
+     "au_sales_m": [
+      1550.0,
+      1424.0
+     ],
+     "au_ebit_m": [
+      111.0,
+      112.0
+     ]
+    },
+    "less": {
+     "sales_m": [
+      2674.0,
+      2582.0
+     ],
+     "ebit_m": [
+      185.0,
+      190.0
+     ],
+     "ebt_m": [
+      172.0,
+      176.0
+     ],
+     "net_m": [
+      128.0,
+      131.0
+     ],
+     "df_sales_m": [
+      1636.0,
+      1611.0
+     ],
+     "df_ebit_m": [
+      171.0,
+      141.0
+     ],
+     "au_sales_m": [
+      1024.0,
+      975.0
+     ],
+     "au_ebit_m": [
+      77.0,
+      78.0
+     ]
+    }
+   },
+   "sales_b": 1.415,
+   "sales_pct": 12.4,
+   "df_pct": 26.2,
+   "au_pct": 0.0,
+   "bl_pct": 6.6,
+   "ebit_margin": 8.27,
+   "ebit_margin_bp": -70.7,
+   "pretax_margin": 7.92,
+   "pretax_margin_bp": -50.4,
+   "eps_q": 1.65,
+   "eps_q_prior": 1.66,
+   "eps_how": "as printed",
+   "shares_m": 43.304,
+   "shares_basis": "shares outstanding at the end of 2021 (43,558,850 less 255,201 treasury shares)",
+   "lc_pct": 12.4,
+   "lc_note": "sales +12.4% as reported",
+   "factors_note": "Defence sales +10.4%, Automotive +17.1%; the quarter is the nine months less the six months before; the report has divisions in place of the two sectors: Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Sensors and Actuators and Materials and Trade",
+   "next_print": "Q4 2022 print (March 16, 2023)"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-03-17",
+   "source": "RM100",
+   "less_source": "RM95",
+   "release": "released 2023-03-16",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     2321.0,
+     1817.0
+    ],
+    "ebit_m": [
+     429.0,
+     305.0
+    ],
+    "ebt_m": [
+     427.0,
+     300.0
+    ],
+    "net_m": [
+     319.0,
+     226.0
+    ],
+    "df_sales_m": [
+     1815.0,
+     1352.0
+    ],
+    "df_ebit_m": [
+     405.0,
+     266.0
+    ],
+    "au_sales_m": [
+     504.0,
+     452.0
+    ],
+    "au_ebit_m": [
+     50.0,
+     43.0
+    ],
+    "backlog_m": [
+     16937.0,
+     15727.0
+    ],
+    "period": {
+     "sales_m": [
+      6410.0,
+      5658.0
+     ],
+     "ebit_m": [
+      731.0,
+      608.0
+     ],
+     "ebt_m": [
+      711.0,
+      582.0
+     ],
+     "net_m": [
+      528.0,
+      432.0
+     ],
+     "df_sales_m": [
+      4330.0,
+      3759.0
+     ],
+     "df_ebit_m": [
+      682.0,
+      491.0
+     ],
+     "au_sales_m": [
+      2054.0,
+      1876.0
+     ],
+     "au_ebit_m": [
+      161.0,
+      155.0
+     ]
+    },
+    "less": {
+     "sales_m": [
+      4089.0,
+      3841.0
+     ],
+     "ebit_m": [
+      302.0,
+      303.0
+     ],
+     "ebt_m": [
+      284.0,
+      282.0
+     ],
+     "net_m": [
+      209.0,
+      206.0
+     ],
+     "df_sales_m": [
+      2515.0,
+      2407.0
+     ],
+     "df_ebit_m": [
+      277.0,
+      225.0
+     ],
+     "au_sales_m": [
+      1550.0,
+      1424.0
+     ],
+     "au_ebit_m": [
+      111.0,
+      112.0
+     ]
+    }
+   },
+   "sales_b": 2.321,
+   "sales_pct": 27.7,
+   "df_pct": 52.3,
+   "au_pct": 16.3,
+   "bl_pct": 7.7,
+   "ebit_margin": 18.48,
+   "ebit_margin_bp": 169.8,
+   "pretax_margin": 18.4,
+   "pretax_margin_bp": 188.7,
+   "eps_q": 6.71,
+   "eps_q_prior": 4.88,
+   "eps_how": "the year less nine months",
+   "shares_m": 43.36,
+   "shares_basis": "weighted average of the year",
+   "lc_pct": 27.7,
+   "lc_note": "sales +27.7% as reported",
+   "factors_note": "Defence sales +34.2%, Automotive +11.5%; the quarter is the year less the nine months before; the report has divisions in place of the two sectors: Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Sensors and Actuators and Materials and Trade",
+   "next_print": "Q1 2023 print (May 4, 2023)"
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-05-05",
+   "source": "RM101",
+   "less_source": null,
+   "release": "released 2023-05-04",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     1363.0,
+     1266.0
+    ],
+    "ebit_m": [
+     76.0,
+     81.0
+    ],
+    "ebt_m": [
+     68.0,
+     74.0
+    ],
+    "net_m": [
+     47.0,
+     59.0
+    ],
+    "df_sales_m": [
+     818.0,
+     743.0
+    ],
+    "df_ebit_m": [
+     76.0,
+     65.0
+    ],
+    "au_sales_m": [
+     543.0,
+     516.0
+    ],
+    "au_ebit_m": [
+     25.0,
+     42.0
+    ],
+    "backlog_m": [
+     17738.0,
+     16880.0
+    ],
+    "period": {
+     "sales_m": [
+      1363.0,
+      1266.0
+     ],
+     "ebit_m": [
+      76.0,
+      81.0
+     ],
+     "ebt_m": [
+      68.0,
+      74.0
+     ],
+     "net_m": [
+      47.0,
+      59.0
+     ],
+     "df_sales_m": [
+      818.0,
+      743.0
+     ],
+     "df_ebit_m": [
+      76.0,
+      65.0
+     ],
+     "au_sales_m": [
+      543.0,
+      516.0
+     ],
+     "au_ebit_m": [
+      25.0,
+      42.0
+     ]
+    },
+    "less": null
+   },
+   "sales_b": 1.363,
+   "sales_pct": 7.7,
+   "df_pct": 16.9,
+   "au_pct": -40.5,
+   "bl_pct": 5.1,
+   "ebit_margin": 5.58,
+   "ebit_margin_bp": -82.2,
+   "pretax_margin": 4.99,
+   "pretax_margin_bp": -85.6,
+   "eps_q": 1.15,
+   "eps_q_prior": 1.08,
+   "eps_how": "as printed",
+   "shares_m": 45.32,
+   "shares_basis": "weighted average, diluted",
+   "lc_pct": 7.7,
+   "lc_note": "sales +7.7% as reported",
+   "factors_note": "Defence sales +10.1%, Automotive +5.2%; the report has divisions in place of the two sectors: Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Sensors and Actuators and Materials and Trade",
+   "next_print": "Q2 2023 print (August 10, 2023)"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-08-11",
+   "source": "RM103",
+   "less_source": "RM101",
+   "release": "released 2023-08-10",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     1498.0,
+     1408.0
+    ],
+    "ebit_m": [
+     117.0,
+     104.0
+    ],
+    "ebt_m": [
+     103.0,
+     98.0
+    ],
+    "net_m": [
+     73.0,
+     69.0
+    ],
+    "df_sales_m": [
+     1004.0,
+     893.0
+    ],
+    "df_ebit_m": [
+     139.0,
+     106.0
+    ],
+    "au_sales_m": [
+     483.0,
+     508.0
+    ],
+    "au_ebit_m": [
+     14.0,
+     35.0
+    ],
+    "backlog_m": [
+     20087.0,
+     16912.0
+    ],
+    "period": {
+     "sales_m": [
+      2861.0,
+      2674.0
+     ],
+     "ebit_m": [
+      193.0,
+      185.0
+     ],
+     "ebt_m": [
+      171.0,
+      172.0
+     ],
+     "net_m": [
+      120.0,
+      128.0
+     ],
+     "df_sales_m": [
+      1822.0,
+      1636.0
+     ],
+     "df_ebit_m": [
+      215.0,
+      171.0
+     ],
+     "au_sales_m": [
+      1026.0,
+      1024.0
+     ],
+     "au_ebit_m": [
+      39.0,
+      77.0
+     ]
+    },
+    "less": {
+     "sales_m": [
+      1363.0,
+      1266.0
+     ],
+     "ebit_m": [
+      76.0,
+      81.0
+     ],
+     "ebt_m": [
+      68.0,
+      74.0
+     ],
+     "net_m": [
+      47.0,
+      59.0
+     ],
+     "df_sales_m": [
+      818.0,
+      743.0
+     ],
+     "df_ebit_m": [
+      76.0,
+      65.0
+     ],
+     "au_sales_m": [
+      543.0,
+      516.0
+     ],
+     "au_ebit_m": [
+      25.0,
+      42.0
+     ]
+    }
+   },
+   "sales_b": 1.498,
+   "sales_pct": 6.4,
+   "df_pct": 31.1,
+   "au_pct": -60.0,
+   "bl_pct": 18.8,
+   "ebit_margin": 7.81,
+   "ebit_margin_bp": 42.4,
+   "pretax_margin": 6.88,
+   "pretax_margin_bp": -8.4,
+   "eps_q": 1.27,
+   "eps_q_prior": 1.21,
+   "eps_how": "as printed",
+   "shares_m": 46.0,
+   "shares_basis": "weighted average, diluted",
+   "lc_pct": 6.4,
+   "lc_note": "sales +6.4% as reported",
+   "factors_note": "Defence sales +12.4%, Automotive -4.9%; the quarter is the six months less the three months before; the report has divisions in place of the two sectors: Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Sensors and Actuators and Materials and Trade",
+   "next_print": "Q3 2023 print (November 9, 2023)"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-11-10",
+   "source": "RM105",
+   "less_source": "RM103",
+   "release": "released 2023-11-09",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     1757.0,
+     1415.0
+    ],
+    "ebit_m": [
+     171.0,
+     117.0
+    ],
+    "ebt_m": [
+     145.0,
+     112.0
+    ],
+    "net_m": [
+     109.0,
+     81.0
+    ],
+    "df_sales_m": [
+     1236.0,
+     879.0
+    ],
+    "df_ebit_m": [
+     179.0,
+     106.0
+    ],
+    "au_sales_m": [
+     523.0,
+     526.0
+    ],
+    "au_ebit_m": [
+     40.0,
+     34.0
+    ],
+    "backlog_m": [
+     21624.0,
+     16691.0
+    ],
+    "period": {
+     "sales_m": [
+      4618.0,
+      4089.0
+     ],
+     "ebit_m": [
+      364.0,
+      302.0
+     ],
+     "ebt_m": [
+      316.0,
+      284.0
+     ],
+     "net_m": [
+      229.0,
+      209.0
+     ],
+     "df_sales_m": [
+      3058.0,
+      2515.0
+     ],
+     "df_ebit_m": [
+      394.0,
+      277.0
+     ],
+     "au_sales_m": [
+      1549.0,
+      1550.0
+     ],
+     "au_ebit_m": [
+      79.0,
+      111.0
+     ]
+    },
+    "less": {
+     "sales_m": [
+      2861.0,
+      2674.0
+     ],
+     "ebit_m": [
+      193.0,
+      185.0
+     ],
+     "ebt_m": [
+      171.0,
+      172.0
+     ],
+     "net_m": [
+      120.0,
+      128.0
+     ],
+     "df_sales_m": [
+      1822.0,
+      1636.0
+     ],
+     "df_ebit_m": [
+      215.0,
+      171.0
+     ],
+     "au_sales_m": [
+      1026.0,
+      1024.0
+     ],
+     "au_ebit_m": [
+      39.0,
+      77.0
+     ]
+    }
+   },
+   "sales_b": 1.757,
+   "sales_pct": 24.2,
+   "df_pct": 68.9,
+   "au_pct": 17.6,
+   "bl_pct": 29.6,
+   "ebit_margin": 9.73,
+   "ebit_margin_bp": 146.4,
+   "pretax_margin": 8.25,
+   "pretax_margin_bp": 33.8,
+   "eps_q": 2.31,
+   "eps_q_prior": 1.65,
+   "eps_how": "as printed",
+   "shares_m": 46.23,
+   "shares_basis": "weighted average, diluted",
+   "lc_pct": 24.2,
+   "lc_note": "sales +24.2% as reported",
+   "factors_note": "Defence sales +40.6%, Automotive -0.6%; the quarter is the nine months less the six months before; the report has divisions in place of the two sectors: Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Sensors and Actuators and Materials and Trade",
+   "next_print": "Q4 2023 print (March 14, 2024)"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-03-15",
+   "source": "RM107",
+   "less_source": "RM105",
+   "release": "released 2024-03-14",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     2558.0,
+     2321.0
+    ],
+    "ebit_m": [
+     533.0,
+     436.0
+    ],
+    "ebt_m": [
+     499.0,
+     434.0
+    ],
+    "net_m": [
+     401.0,
+     325.0
+    ],
+    "df_sales_m": [
+     2018.0,
+     1815.0
+    ],
+    "df_ebit_m": [
+     434.0,
+     394.0
+    ],
+    "au_sales_m": [
+     532.0,
+     502.0
+    ],
+    "au_ebit_m": [
+     52.0,
+     47.0
+    ],
+    "backlog_m": [
+     24305.0,
+     16948.0
+    ],
+    "period": {
+     "sales_m": [
+      7176.0,
+      6410.0
+     ],
+     "ebit_m": [
+      897.0,
+      738.0
+     ],
+     "ebt_m": [
+      815.0,
+      718.0
+     ],
+     "net_m": [
+      630.0,
+      534.0
+     ],
+     "df_sales_m": [
+      5076.0,
+      4330.0
+     ],
+     "df_ebit_m": [
+      828.0,
+      671.0
+     ],
+     "au_sales_m": [
+      2081.0,
+      2052.0
+     ],
+     "au_ebit_m": [
+      131.0,
+      158.0
+     ]
+    },
+    "less": {
+     "sales_m": [
+      4618.0,
+      4089.0
+     ],
+     "ebit_m": [
+      364.0,
+      302.0
+     ],
+     "ebt_m": [
+      316.0,
+      284.0
+     ],
+     "net_m": [
+      229.0,
+      209.0
+     ],
+     "df_sales_m": [
+      3058.0,
+      2515.0
+     ],
+     "df_ebit_m": [
+      394.0,
+      277.0
+     ],
+     "au_sales_m": [
+      1549.0,
+      1550.0
+     ],
+     "au_ebit_m": [
+      79.0,
+      111.0
+     ]
+    }
+   },
+   "sales_b": 2.558,
+   "sales_pct": 10.2,
+   "df_pct": 10.2,
+   "au_pct": 10.6,
+   "bl_pct": 43.4,
+   "ebit_margin": 20.84,
+   "ebit_margin_bp": 205.2,
+   "pretax_margin": 19.51,
+   "pretax_margin_bp": 80.9,
+   "eps_q": 8.29,
+   "eps_q_prior": 6.87,
+   "eps_how": "the year less nine months",
+   "shares_m": 46.34,
+   "shares_basis": "weighted average of the year, diluted",
+   "lc_pct": 10.2,
+   "lc_note": "sales +10.2% as reported",
+   "factors_note": "Defence sales +11.2%, Automotive +6.0%; the quarter is the year less the nine months before; the report has divisions in place of the two sectors: Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Sensors and Actuators and Materials and Trade",
+   "next_print": "Q1 2024 print (May 14, 2024)"
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-05-15",
+   "source": "RM108",
+   "less_source": null,
+   "release": "released 2024-05-14",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     1581.0,
+     1363.0
+    ],
+    "ebit_m": [
+     108.0,
+     78.0
+    ],
+    "ebt_m": [
+     86.0,
+     70.0
+    ],
+    "net_m": [
+     55.0,
+     50.0
+    ],
+    "df_sales_m": [
+     1037.0,
+     816.0
+    ],
+    "df_ebit_m": [
+     81.0,
+     76.0
+    ],
+    "au_sales_m": [
+     540.0,
+     541.0
+    ],
+    "au_ebit_m": [
+     31.0,
+     24.0
+    ],
+    "backlog_m": [
+     26628.0,
+     17745.0
+    ],
+    "period": {
+     "sales_m": [
+      1581.0,
+      1363.0
+     ],
+     "ebit_m": [
+      108.0,
+      78.0
+     ],
+     "ebt_m": [
+      86.0,
+      70.0
+     ],
+     "net_m": [
+      55.0,
+      50.0
+     ],
+     "df_sales_m": [
+      1037.0,
+      816.0
+     ],
+     "df_ebit_m": [
+      81.0,
+      76.0
+     ],
+     "au_sales_m": [
+      540.0,
+      541.0
+     ],
+     "au_ebit_m": [
+      31.0,
+      24.0
+     ]
+    },
+    "less": null
+   },
+   "sales_b": 1.581,
+   "sales_pct": 16.0,
+   "df_pct": 6.6,
+   "au_pct": 29.2,
+   "bl_pct": 50.1,
+   "ebit_margin": 6.83,
+   "ebit_margin_bp": 110.8,
+   "pretax_margin": 5.44,
+   "pretax_margin_bp": 30.4,
+   "eps_q": 1.13,
+   "eps_q_prior": 1.21,
+   "eps_how": "as printed",
+   "shares_m": 46.64,
+   "shares_basis": "weighted average, diluted",
+   "lc_pct": 16.0,
+   "lc_note": "sales +16.0% as reported",
+   "factors_note": "Defence sales +27.1%, Automotive -0.2%; Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Power Systems",
+   "next_print": "Q2 2024 print (August 8, 2024)"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-08-09",
+   "source": "RM110",
+   "less_source": "RM108",
+   "release": "released 2024-08-08",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     2234.0,
+     1498.0
+    ],
+    "ebit_m": [
+     234.0,
+     120.0
+    ],
+    "ebt_m": [
+     207.0,
+     106.0
+    ],
+    "net_m": [
+     151.0,
+     75.0
+    ],
+    "df_sales_m": [
+     1710.0,
+     1006.0
+    ],
+    "df_ebit_m": [
+     241.0,
+     140.0
+    ],
+    "au_sales_m": [
+     513.0,
+     484.0
+    ],
+    "au_ebit_m": [
+     25.0,
+     12.0
+    ],
+    "backlog_m": [
+     30680.0,
+     20093.0
+    ],
+    "period": {
+     "sales_m": [
+      3815.0,
+      2861.0
+     ],
+     "ebit_m": [
+      342.0,
+      198.0
+     ],
+     "ebt_m": [
+      293.0,
+      176.0
+     ],
+     "net_m": [
+      206.0,
+      125.0
+     ],
+     "df_sales_m": [
+      2747.0,
+      1822.0
+     ],
+     "df_ebit_m": [
+      322.0,
+      216.0
+     ],
+     "au_sales_m": [
+      1053.0,
+      1025.0
+     ],
+     "au_ebit_m": [
+      56.0,
+      36.0
+     ]
+    },
+    "less": {
+     "sales_m": [
+      1581.0,
+      1363.0
+     ],
+     "ebit_m": [
+      108.0,
+      78.0
+     ],
+     "ebt_m": [
+      86.0,
+      70.0
+     ],
+     "net_m": [
+      55.0,
+      50.0
+     ],
+     "df_sales_m": [
+      1037.0,
+      816.0
+     ],
+     "df_ebit_m": [
+      81.0,
+      76.0
+     ],
+     "au_sales_m": [
+      540.0,
+      541.0
+     ],
+     "au_ebit_m": [
+      31.0,
+      24.0
+     ]
+    }
+   },
+   "sales_b": 2.234,
+   "sales_pct": 49.1,
+   "df_pct": 72.1,
+   "au_pct": 108.3,
+   "bl_pct": 52.7,
+   "ebit_margin": 10.47,
+   "ebit_margin_bp": 246.4,
+   "pretax_margin": 9.27,
+   "pretax_margin_bp": 219.0,
+   "eps_q": 3.01,
+   "eps_q_prior": 1.32,
+   "eps_how": "as printed",
+   "shares_m": 46.65,
+   "shares_basis": "weighted average, diluted",
+   "lc_pct": 49.1,
+   "lc_note": "sales +49.1% as reported",
+   "factors_note": "Defence sales +70.0%, Automotive +6.0%; the quarter is the six months less the three months before; Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Power Systems",
+   "next_print": "Q3 2024 print (November 7, 2024)"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-11-08",
+   "source": "RM112",
+   "less_source": "RM110",
+   "release": "released 2024-11-07",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     2453.0,
+     1757.0
+    ],
+    "ebit_m": [
+     271.0,
+     172.0
+    ],
+    "ebt_m": [
+     248.0,
+     146.0
+    ],
+    "net_m": [
+     173.0,
+     111.0
+    ],
+    "df_sales_m": [
+     1965.0,
+     1237.0
+    ],
+    "df_ebit_m": [
+     309.0,
+     176.0
+    ],
+    "au_sales_m": [
+     484.0,
+     523.0
+    ],
+    "au_ebit_m": [
+     17.0,
+     41.0
+    ],
+    "backlog_m": [
+     30965.0,
+     21920.0
+    ],
+    "period": {
+     "sales_m": [
+      6268.0,
+      4618.0
+     ],
+     "ebit_m": [
+      613.0,
+      370.0
+     ],
+     "ebt_m": [
+      541.0,
+      322.0
+     ],
+     "net_m": [
+      379.0,
+      236.0
+     ],
+     "df_sales_m": [
+      4712.0,
+      3059.0
+     ],
+     "df_ebit_m": [
+      631.0,
+      392.0
+     ],
+     "au_sales_m": [
+      1537.0,
+      1548.0
+     ],
+     "au_ebit_m": [
+      73.0,
+      77.0
+     ]
+    },
+    "less": {
+     "sales_m": [
+      3815.0,
+      2861.0
+     ],
+     "ebit_m": [
+      342.0,
+      198.0
+     ],
+     "ebt_m": [
+      293.0,
+      176.0
+     ],
+     "net_m": [
+      206.0,
+      125.0
+     ],
+     "df_sales_m": [
+      2747.0,
+      1822.0
+     ],
+     "df_ebit_m": [
+      322.0,
+      216.0
+     ],
+     "au_sales_m": [
+      1053.0,
+      1025.0
+     ],
+     "au_ebit_m": [
+      56.0,
+      36.0
+     ]
+    }
+   },
+   "sales_b": 2.453,
+   "sales_pct": 39.6,
+   "df_pct": 75.6,
+   "au_pct": -58.5,
+   "bl_pct": 41.3,
+   "ebit_margin": 11.05,
+   "ebit_margin_bp": 125.8,
+   "pretax_margin": 10.11,
+   "pretax_margin_bp": 180.0,
+   "eps_q": 3.05,
+   "eps_q_prior": 2.35,
+   "eps_how": "as printed",
+   "shares_m": 46.66,
+   "shares_basis": "weighted average, diluted",
+   "lc_pct": 39.6,
+   "lc_note": "sales +39.6% as reported",
+   "factors_note": "Defence sales +58.9%, Automotive -7.5%; the quarter is the nine months less the six months before; Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Power Systems",
+   "next_print": "Q4 2024 print (March 12, 2025)"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-03-13",
+   "source": "RM114",
+   "less_source": "RM112",
+   "release": "released 2025-03-12",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     3483.0,
+     2558.0
+    ],
+    "ebit_m": [
+     732.0,
+     527.0
+    ],
+    "ebt_m": [
+     688.0,
+     493.0
+    ],
+    "net_m": [
+     517.0,
+     394.0
+    ],
+    "df_sales_m": [
+     2908.0,
+     2017.0
+    ],
+    "df_ebit_m": [
+     691.0,
+     436.0
+    ],
+    "au_sales_m": [
+     495.0,
+     533.0
+    ],
+    "au_ebit_m": [
+     2.0,
+     52.0
+    ],
+    "backlog_m": [
+     33713.0,
+     24305.0
+    ],
+    "period": {
+     "sales_m": [
+      9751.0,
+      7176.0
+     ],
+     "ebit_m": [
+      1345.0,
+      897.0
+     ],
+     "ebt_m": [
+      1229.0,
+      815.0
+     ],
+     "net_m": [
+      896.0,
+      630.0
+     ],
+     "df_sales_m": [
+      7620.0,
+      5076.0
+     ],
+     "df_ebit_m": [
+      1322.0,
+      828.0
+     ],
+     "au_sales_m": [
+      2032.0,
+      2081.0
+     ],
+     "au_ebit_m": [
+      75.0,
+      129.0
+     ]
+    },
+    "less": {
+     "sales_m": [
+      6268.0,
+      4618.0
+     ],
+     "ebit_m": [
+      613.0,
+      370.0
+     ],
+     "ebt_m": [
+      541.0,
+      322.0
+     ],
+     "net_m": [
+      379.0,
+      236.0
+     ],
+     "df_sales_m": [
+      4712.0,
+      3059.0
+     ],
+     "df_ebit_m": [
+      631.0,
+      392.0
+     ],
+     "au_sales_m": [
+      1537.0,
+      1548.0
+     ],
+     "au_ebit_m": [
+      73.0,
+      77.0
+     ]
+    }
+   },
+   "sales_b": 3.483,
+   "sales_pct": 36.2,
+   "df_pct": 58.5,
+   "au_pct": -96.2,
+   "bl_pct": 38.7,
+   "ebit_margin": 21.02,
+   "ebit_margin_bp": 41.4,
+   "pretax_margin": 19.75,
+   "pretax_margin_bp": 48.0,
+   "eps_q": 10.57,
+   "eps_q_prior": 8.05,
+   "eps_how": "the year less nine months",
+   "shares_m": 46.66,
+   "shares_basis": "weighted average of the year, diluted",
+   "lc_pct": 36.2,
+   "lc_note": "sales +36.2% as reported",
+   "factors_note": "Defence sales +44.2%, Automotive -7.1%; the quarter is the year less the nine months before; Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Power Systems",
+   "next_print": "Q1 2025 print (May 8, 2025)"
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-05-09",
+   "source": "RM116",
+   "less_source": null,
+   "release": "released 2025-05-08",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     2305.0,
+     1581.0
+    ],
+    "ebit_m": [
+     174.0,
+     108.0
+    ],
+    "ebt_m": [
+     147.0,
+     86.0
+    ],
+    "net_m": [
+     108.0,
+     55.0
+    ],
+    "df_sales_m": [
+     1810.0,
+     1037.0
+    ],
+    "df_ebit_m": [
+     202.0,
+     81.0
+    ],
+    "au_sales_m": [
+     504.0,
+     540.0
+    ],
+    "au_ebit_m": [
+     9.0,
+     31.0
+    ],
+    "backlog_m": [
+     35612.0,
+     26628.0
+    ],
+    "period": {
+     "sales_m": [
+      2305.0,
+      1581.0
+     ],
+     "ebit_m": [
+      174.0,
+      108.0
+     ],
+     "ebt_m": [
+      147.0,
+      86.0
+     ],
+     "net_m": [
+      108.0,
+      55.0
+     ],
+     "df_sales_m": [
+      1810.0,
+      1037.0
+     ],
+     "df_ebit_m": [
+      202.0,
+      81.0
+     ],
+     "au_sales_m": [
+      504.0,
+      540.0
+     ],
+     "au_ebit_m": [
+      9.0,
+      31.0
+     ]
+    },
+    "less": null
+   },
+   "sales_b": 2.305,
+   "sales_pct": 45.8,
+   "df_pct": 149.4,
+   "au_pct": -71.0,
+   "bl_pct": 33.7,
+   "ebit_margin": 7.55,
+   "ebit_margin_bp": 71.8,
+   "pretax_margin": 6.38,
+   "pretax_margin_bp": 93.8,
+   "eps_q": 1.91,
+   "eps_q_prior": 1.13,
+   "eps_how": "as printed",
+   "shares_m": 46.67,
+   "shares_basis": "weighted average, diluted",
+   "lc_pct": 45.8,
+   "lc_note": "sales +45.8% as reported",
+   "factors_note": "Defence sales +74.5%, Automotive -6.7%; Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Power Systems",
+   "next_print": "Q2 2025 print (August 7, 2025)"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-08-08",
+   "source": "RM117",
+   "less_source": "RM116",
+   "release": "released 2025-08-07",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     2430.0,
+     2234.0
+    ],
+    "ebit_m": [
+     236.0,
+     234.0
+    ],
+    "ebt_m": [
+     220.0,
+     207.0
+    ],
+    "net_m": [
+     167.0,
+     151.0
+    ],
+    "df_sales_m": [
+     1994.0,
+     1710.0
+    ],
+    "df_ebit_m": [
+     269.0,
+     241.0
+    ],
+    "au_sales_m": [
+     479.0,
+     513.0
+    ],
+    "au_ebit_m": [
+     14.0,
+     25.0
+    ],
+    "backlog_m": [
+     35274.0,
+     30680.0
+    ],
+    "period": {
+     "sales_m": [
+      4735.0,
+      3815.0
+     ],
+     "ebit_m": [
+      410.0,
+      342.0
+     ],
+     "ebt_m": [
+      367.0,
+      293.0
+     ],
+     "net_m": [
+      275.0,
+      206.0
+     ],
+     "df_sales_m": [
+      3804.0,
+      2747.0
+     ],
+     "df_ebit_m": [
+      471.0,
+      322.0
+     ],
+     "au_sales_m": [
+      983.0,
+      1053.0
+     ],
+     "au_ebit_m": [
+      23.0,
+      56.0
+     ]
+    },
+    "less": {
+     "sales_m": [
+      2305.0,
+      1581.0
+     ],
+     "ebit_m": [
+      174.0,
+      108.0
+     ],
+     "ebt_m": [
+      147.0,
+      86.0
+     ],
+     "net_m": [
+      108.0,
+      55.0
+     ],
+     "df_sales_m": [
+      1810.0,
+      1037.0
+     ],
+     "df_ebit_m": [
+      202.0,
+      81.0
+     ],
+     "au_sales_m": [
+      504.0,
+      540.0
+     ],
+     "au_ebit_m": [
+      9.0,
+      31.0
+     ]
+    }
+   },
+   "sales_b": 2.43,
+   "sales_pct": 8.8,
+   "df_pct": 11.6,
+   "au_pct": -44.0,
+   "bl_pct": 15.0,
+   "ebit_margin": 9.71,
+   "ebit_margin_bp": -76.3,
+   "pretax_margin": 9.05,
+   "pretax_margin_bp": -21.2,
+   "eps_q": 3.02,
+   "eps_q_prior": 3.01,
+   "eps_how": "as printed",
+   "shares_m": 46.67,
+   "shares_basis": "weighted average, diluted",
+   "lc_pct": 8.8,
+   "lc_note": "sales +8.8% as reported",
+   "factors_note": "Defence sales +16.6%, Automotive -6.6%; the quarter is the six months less the three months before; Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Power Systems",
+   "next_print": "Q3 2025 print (November 6, 2025)"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-11-07",
+   "source": "RM119",
+   "less_source": "RM117",
+   "release": "released 2025-11-06",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     2780.0,
+     2453.0
+    ],
+    "ebit_m": [
+     314.0,
+     271.0
+    ],
+    "ebt_m": [
+     290.0,
+     248.0
+    ],
+    "net_m": [
+     204.0,
+     173.0
+    ],
+    "df_sales_m": [
+     2322.0,
+     1965.0
+    ],
+    "df_ebit_m": [
+     348.0,
+     309.0
+    ],
+    "au_sales_m": [
+     471.0,
+     484.0
+    ],
+    "au_ebit_m": [
+     19.0,
+     17.0
+    ],
+    "backlog_m": [
+     35619.0,
+     30965.0
+    ],
+    "period": {
+     "sales_m": [
+      7515.0,
+      6268.0
+     ],
+     "ebit_m": [
+      724.0,
+      613.0
+     ],
+     "ebt_m": [
+      657.0,
+      541.0
+     ],
+     "net_m": [
+      479.0,
+      379.0
+     ],
+     "df_sales_m": [
+      6126.0,
+      4712.0
+     ],
+     "df_ebit_m": [
+      819.0,
+      631.0
+     ],
+     "au_sales_m": [
+      1454.0,
+      1537.0
+     ],
+     "au_ebit_m": [
+      42.0,
+      73.0
+     ]
+    },
+    "less": {
+     "sales_m": [
+      4735.0,
+      3815.0
+     ],
+     "ebit_m": [
+      410.0,
+      342.0
+     ],
+     "ebt_m": [
+      367.0,
+      293.0
+     ],
+     "net_m": [
+      275.0,
+      206.0
+     ],
+     "df_sales_m": [
+      3804.0,
+      2747.0
+     ],
+     "df_ebit_m": [
+      471.0,
+      322.0
+     ],
+     "au_sales_m": [
+      983.0,
+      1053.0
+     ],
+     "au_ebit_m": [
+      23.0,
+      56.0
+     ]
+    }
+   },
+   "sales_b": 2.78,
+   "sales_pct": 13.3,
+   "df_pct": 12.6,
+   "au_pct": 11.8,
+   "bl_pct": 15.0,
+   "ebit_margin": 11.29,
+   "ebit_margin_bp": 24.7,
+   "pretax_margin": 10.43,
+   "pretax_margin_bp": 32.2,
+   "eps_q": 3.3,
+   "eps_q_prior": 3.05,
+   "eps_how": "as printed",
+   "shares_m": 46.67,
+   "shares_basis": "weighted average, diluted",
+   "lc_pct": 13.3,
+   "lc_note": "sales +13.3% as reported",
+   "factors_note": "Defence sales +18.2%, Automotive -2.7%; the quarter is the nine months less the six months before; Defence is Vehicle Systems, Weapon and Ammunition and Electronic Solutions, Automotive is Power Systems",
+   "next_print": "Q4 2025 print (March 11, 2026)"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-03-12",
+   "source": "RM122",
+   "less_source": "RM119",
+   "release": "released 2026-03-11",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     3874.0,
+     2984.0
+    ],
+    "ebit_m": [
+     1002.0,
+     730.0
+    ],
+    "ebt_m": [
+     957.0,
+     701.0
+    ],
+    "net_m": [
+     697.0,
+     461.0
+    ],
+    "df_sales_m": [
+     3880.0,
+     2908.0
+    ],
+    "df_ebit_m": [
+     1025.0,
+     691.0
+    ],
+    "au_sales_m": null,
+    "au_ebit_m": null,
+    "backlog_m": [
+     45075.0,
+     33713.0
+    ],
+    "period": {
+     "sales_m": [
+      9935.0,
+      7715.0
+     ],
+     "ebit_m": [
+      1684.0,
+      1270.0
+     ],
+     "ebt_m": [
+      1572.0,
+      1168.0
+     ],
+     "net_m": [
+      1176.0,
+      840.0
+     ],
+     "df_sales_m": [
+      10006.0,
+      7620.0
+     ],
+     "df_ebit_m": [
+      1844.0,
+      1322.0
+     ],
+     "au_sales_m": null,
+     "au_ebit_m": null
+    },
+    "less": {
+     "sales_m": [
+      6061.0,
+      4731.0
+     ],
+     "ebit_m": [
+      682.0,
+      540.0
+     ],
+     "ebt_m": [
+      615.0,
+      467.0
+     ],
+     "net_m": [
+      479.0,
+      379.0
+     ],
+     "df_sales_m": [
+      6126.0,
+      4712.0
+     ],
+     "df_ebit_m": [
+      819.0,
+      631.0
+     ],
+     "au_sales_m": null,
+     "au_ebit_m": null
+    }
+   },
+   "sales_b": 3.874,
+   "sales_pct": 29.8,
+   "df_pct": 48.3,
+   "au_pct": null,
+   "bl_pct": 33.7,
+   "ebit_margin": 25.86,
+   "ebit_margin_bp": 140.1,
+   "pretax_margin": 24.7,
+   "pretax_margin_bp": 121.1,
+   "eps_q": 14.02,
+   "eps_q_prior": 9.34,
+   "eps_how": "the year less nine months that still hold the civil business",
+   "shares_m": 46.66,
+   "shares_basis": "weighted average of the year, diluted",
+   "lc_pct": 29.8,
+   "lc_note": "sales +29.8% as reported",
+   "factors_note": "Defence sales +33.4%; the quarter is the year less the nine months before; the nine months are taken without the Power Systems segment, as the statement on 3Q/2025 prints it, since the annual report leaves the civil business out; Defence is all the segments; the civil business is held for sale and the report gives no Automotive figure",
+   "next_print": "Q1 2026 print (May 7, 2026)",
+   "no_automotive": "held for sale since December 17, 2025: the reports give continuing operations only"
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-05-08",
+   "source": "RM124",
+   "less_source": null,
+   "release": "released 2026-05-07",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     1938.0,
+     1800.0
+    ],
+    "ebit_m": [
+     181.0,
+     165.0
+    ],
+    "ebt_m": [
+     160.0,
+     141.0
+    ],
+    "net_m": [
+     120.0,
+     102.0
+    ],
+    "df_sales_m": [
+     1943.0,
+     1811.0
+    ],
+    "df_ebit_m": [
+     230.0,
+     200.0
+    ],
+    "au_sales_m": null,
+    "au_ebit_m": null,
+    "backlog_m": [
+     53899.0,
+     35849.0
+    ],
+    "period": {
+     "sales_m": [
+      1938.0,
+      1800.0
+     ],
+     "ebit_m": [
+      181.0,
+      165.0
+     ],
+     "ebt_m": [
+      160.0,
+      141.0
+     ],
+     "net_m": [
+      120.0,
+      102.0
+     ],
+     "df_sales_m": [
+      1943.0,
+      1811.0
+     ],
+     "df_ebit_m": [
+      230.0,
+      200.0
+     ],
+     "au_sales_m": null,
+     "au_ebit_m": null
+    },
+    "less": null
+   },
+   "sales_b": 1.938,
+   "sales_pct": 7.7,
+   "df_pct": 15.0,
+   "au_pct": null,
+   "bl_pct": 50.4,
+   "ebit_margin": 9.34,
+   "ebit_margin_bp": 17.3,
+   "pretax_margin": 8.26,
+   "pretax_margin_bp": 42.3,
+   "eps_q": 2.18,
+   "eps_q_prior": 1.78,
+   "eps_how": "as printed",
+   "shares_m": 46.67,
+   "shares_basis": "weighted average, diluted",
+   "lc_pct": 7.7,
+   "lc_note": "sales +7.7% as reported",
+   "factors_note": "Defence sales +7.3%; Defence is all the segments; the civil business is held for sale and the report gives no Automotive figure",
+   "next_print": "Q2 2026 print (August 6, 2026)",
+   "no_automotive": "held for sale since December 17, 2025: the reports give continuing operations only"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-08-07",
+   "source": "RM128",
+   "less_source": "RM124",
+   "release": "released 2026-08-06",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     3289.0,
+     1949.0
+    ],
+    "ebit_m": [
+     483.0,
+     220.0
+    ],
+    "ebt_m": [
+     459.0,
+     205.0
+    ],
+    "net_m": [
+     337.0,
+     158.0
+    ],
+    "df_sales_m": [
+     3307.0,
+     1994.0
+    ],
+    "df_ebit_m": [
+     524.0,
+     269.0
+    ],
+    "au_sales_m": null,
+    "au_ebit_m": null,
+    "backlog_m": [
+     61095.0,
+     35521.0
+    ],
+    "period": {
+     "sales_m": [
+      5227.0,
+      3749.0
+     ],
+     "ebit_m": [
+      664.0,
+      385.0
+     ],
+     "ebt_m": [
+      618.0,
+      346.0
+     ],
+     "net_m": [
+      455.0,
+      260.0
+     ],
+     "df_sales_m": [
+      5250.0,
+      3805.0
+     ],
+     "df_ebit_m": [
+      754.0,
+      469.0
+     ],
+     "au_sales_m": null,
+     "au_ebit_m": null
+    },
+    "less": {
+     "sales_m": [
+      1938.0,
+      1800.0
+     ],
+     "ebit_m": [
+      181.0,
+      165.0
+     ],
+     "ebt_m": [
+      159.0,
+      141.0
+     ],
+     "net_m": [
+      118.0,
+      102.0
+     ],
+     "df_sales_m": [
+      1943.0,
+      1811.0
+     ],
+     "df_ebit_m": [
+      230.0,
+      200.0
+     ],
+     "au_sales_m": null,
+     "au_ebit_m": null
+    }
+   },
+   "sales_b": 3.289,
+   "sales_pct": 68.8,
+   "df_pct": 94.8,
+   "au_pct": null,
+   "bl_pct": 72.0,
+   "ebit_margin": 14.69,
+   "ebit_margin_bp": 339.7,
+   "pretax_margin": 13.96,
+   "pretax_margin_bp": 343.7,
+   "eps_q": 6.3,
+   "eps_q_prior": 2.84,
+   "eps_how": "as printed",
+   "shares_m": 46.67,
+   "shares_basis": "weighted average, diluted",
+   "lc_pct": 68.8,
+   "lc_note": "sales +68.8% as reported",
+   "factors_note": "Defence sales +65.8%; the quarter is the six months less the three months before; the months before are those the report's own quarter column implies; Defence is all the segments; the civil business is held for sale and the report gives no Automotive figure",
+   "next_print": "Q3 2026 print (November 5, 2026)",
+   "no_automotive": "held for sale since December 17, 2025: the reports give continuing operations only"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-11-06",
+   "source": "RM130",
+   "less_source": "RM128",
+   "release": "released 2026-11-05",
+   "release_time": "released the trading day before: public by that day's Xetra close",
+   "raw": {
+    "sales_m": [
+     3149.0,
+     2308.0
+    ],
+    "ebit_m": [
+     515.0,
+     294.0
+    ],
+    "ebt_m": [
+     462.0,
+     274.0
+    ],
+    "net_m": [
+     331.0,
+     193.0
+    ],
+    "df_sales_m": [
+     3171.0,
+     2323.0
+    ],
+    "df_ebit_m": [
+     533.0,
+     345.0
+    ],
+    "au_sales_m": null,
+    "au_ebit_m": null,
+    "backlog_m": [
+     58918.0,
+     35865.0
+    ],
+    "period": {
+     "sales_m": [
+      8376.0,
+      6057.0
+     ],
+     "ebit_m": [
+      1179.0,
+      679.0
+     ],
+     "ebt_m": [
+      1080.0,
+      620.0
+     ],
+     "net_m": [
+      786.0,
+      453.0
+     ],
+     "df_sales_m": [
+      8421.0,
+      6128.0
+     ],
+     "df_ebit_m": [
+      1287.0,
+      814.0
+     ],
+     "au_sales_m": null,
+     "au_ebit_m": null
+    },
+    "less": {
+     "sales_m": [
+      5227.0,
+      3749.0
+     ],
+     "ebit_m": [
+      664.0,
+      385.0
+     ],
+     "ebt_m": [
+      618.0,
+      346.0
+     ],
+     "net_m": [
+      455.0,
+      260.0
+     ],
+     "df_sales_m": [
+      5250.0,
+      3805.0
+     ],
+     "df_ebit_m": [
+      754.0,
+      469.0
+     ],
+     "au_sales_m": null,
+     "au_ebit_m": null
+    }
+   },
+   "sales_b": 3.149,
+   "sales_pct": 36.4,
+   "df_pct": 54.5,
+   "au_pct": null,
+   "bl_pct": 64.3,
+   "ebit_margin": 16.35,
+   "ebit_margin_bp": 361.6,
+   "pretax_margin": 14.67,
+   "pretax_margin_bp": 280.0,
+   "eps_q": 5.98,
+   "eps_q_prior": 3.11,
+   "eps_how": "as printed",
+   "shares_m": 46.67,
+   "shares_basis": "weighted average, diluted",
+   "lc_pct": 36.4,
+   "lc_note": "sales +36.4% as reported",
+   "factors_note": "Defence sales +36.5%; the quarter is the nine months less the six months before; Defence is all the segments; the civil business is held for sale and the report gives no Automotive figure",
+   "next_print": "Q4 2026 print (March 11, 2027)",
+   "no_automotive": "held for sale since December 17, 2025: the reports give continuing operations only"
   }
  ],
  "guides": [
@@ -10731,6 +14158,604 @@
    "op_margin": 10.0,
    "op_margin_quote": "Rheinmetall now anticipates an operating margin of around 10%.",
    "op_margin_base": 8.4
+  },
+  {
+   "fy": 2022,
+   "published": "2022-03-18",
+   "source": "RM90",
+   "doc": "Annual Report 2021",
+   "words": "This growth forecast does not include the currently unquantifiable short-term effects from the intended increase in German defence spending or other business-relevant consequences from the Ukraine conflict.",
+   "sales_b": 6.1675,
+   "sales_quote": "The Rheinmetall Group’s annual sales are expected to increase organically by between 8% and 10% against the previous year’s level in fiscal 2022 (previous year’s sales: €5,658 million).",
+   "sales_word": "between",
+   "sales_growth_stated": [
+    8.0,
+    10.0
+   ],
+   "sales_growth": 9.0,
+   "sales_range_b": [
+    6.111,
+    6.224
+   ],
+   "sales_growth_range": [
+    8.0,
+    10.0
+   ],
+   "op_margin": 10.5,
+   "op_margin_quote": "a Group operating margin of between 10% and 11% (previous year’s margin: 10.5%)",
+   "op_margin_range": [
+    10.0,
+    11.0
+   ]
+  },
+  {
+   "fy": 2022,
+   "published": "2022-03-18",
+   "source": "RM91",
+   "doc": "press release of 2022-03-17",
+   "words": "the growth forecast (8% to 10%) stated in the 2021 annual report could be adjusted to the current situation for the first time.",
+   "withdrawn": [
+    "op_margin"
+   ],
+   "withdrawn_quote": "Group’s operating margin currently expected to be over 11%",
+   "sales_b": 6.6485,
+   "sales_quote": "The Rheinmetall Group’s annual sales are expected to increase organically by between 15% and 20% against the previous year’s level in fiscal 2022 (previous year’s sales: €5,658 million).",
+   "sales_word": "between",
+   "sales_growth_stated": [
+    15.0,
+    20.0
+   ],
+   "sales_growth": 17.5,
+   "sales_range_b": [
+    6.507,
+    6.79
+   ],
+   "sales_growth_range": [
+    15.0,
+    20.0
+   ]
+  },
+  {
+   "fy": 2022,
+   "published": "2022-05-09",
+   "source": "RM92",
+   "doc": "statement on Q1/2022",
+   "words": "Rheinmetall is expecting to see an improvement in the Group operating result and a Group operating margin of more than 11% in fiscal 2022",
+   "sales_b": 6.6485,
+   "sales_quote": "The Rheinmetall Group’s annual sales are expected to increase organically by between 15% and 20% against the previous year’s level in fiscal 2022 (previous year’s sales: €5,658 million).",
+   "sales_word": "between",
+   "sales_growth_stated": [
+    15.0,
+    20.0
+   ],
+   "sales_growth": 17.5,
+   "sales_range_b": [
+    6.507,
+    6.79
+   ],
+   "sales_growth_range": [
+    15.0,
+    20.0
+   ]
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-27",
+   "source": "RM93",
+   "doc": "ad hoc release of 2022-07-27",
+   "words": "Rheinmetall expects an improvement in operating result and an operating margin of over 11% in 2022.",
+   "sales_b": 6.507,
+   "sales_quote": "The company now expects organic sales growth in the current fiscal year of around 15% to be at the lower end of the previous guidance range",
+   "sales_word": "around",
+   "sales_growth_stated": [
+    15.0,
+    15.0
+   ],
+   "sales_growth": 15.0
+  },
+  {
+   "fy": 2022,
+   "published": "2022-08-08",
+   "source": "RM94",
+   "doc": "report on H1/2022",
+   "words": "Rheinmetall expects an improvement in operating result and an operating margin of over 11% in 2022.",
+   "sales_b": 6.507,
+   "sales_quote": "The company now expects organic sales growth in the current fiscal year of around 15% to be at the lower end of the previous guidance range",
+   "sales_word": "around",
+   "sales_growth_stated": [
+    15.0,
+    15.0
+   ],
+   "sales_growth": 15.0
+  },
+  {
+   "fy": 2022,
+   "published": "2022-11-11",
+   "source": "RM95",
+   "doc": "statement on 3Q/2022",
+   "words": "anticipates an improvement in the operating result and an operating margin of over 11%.",
+   "sales_b": 6.507,
+   "sales_quote": "expect organic sales growth of around 15% in the current fiscal year",
+   "sales_word": "around",
+   "sales_growth_stated": [
+    15.0,
+    15.0
+   ],
+   "sales_growth": 15.0
+  },
+  {
+   "fy": 2022,
+   "published": "2023-01-06",
+   "source": "RM97",
+   "doc": "ad hoc release of 2023-01-06",
+   "words": "Rheinmetall therefore increases the previous operating margin guidance of >11 percent to at least 11.5 percent.",
+   "sales_b": 6.394,
+   "sales_quote": "Measured against the previous year’s sales of €5.658 billion (adjusted for discontinued activities in accordance with IFRS 5) this represents an increase of around 13 percent.",
+   "sales_word": "around",
+   "sales_growth_stated": [
+    13.0,
+    13.0
+   ],
+   "sales_growth": 13.0
+  },
+  {
+   "fy": 2023,
+   "published": "2023-03-17",
+   "source": "RM100",
+   "doc": "Annual Report 2022",
+   "words": "the acquisition of the munitions manufacturer Expal Systems, as the transaction has not yet closed.",
+   "sales_b": 7.5,
+   "sales_quote": "The Rheinmetall Group’s annual sales are expected to rise to between €7.4 billion and €7.6 billion in fiscal 2023 (sales in fiscal 2022: €6.4 billion).",
+   "sales_word": "between",
+   "sales_growth": 17.0,
+   "sales_range_b": [
+    7.4,
+    7.6
+   ],
+   "sales_growth_range": [
+    15.4,
+    18.6
+   ],
+   "op_margin": 12.0,
+   "op_margin_quote": "the Group operating margin of around 12% for fiscal 2023 (margin fiscal year 2022: 11.8%)"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-05-05",
+   "source": "RM101",
+   "doc": "statement on Q1/2023",
+   "words": "The forecast made in the 2022 Annual Report remains unchanged at Group and segment level.",
+   "sales_b": 7.5,
+   "sales_quote": "Sales growth to €7.4 bn to €7.6 bn",
+   "sales_word": "between",
+   "sales_growth": 17.0,
+   "sales_range_b": [
+    7.4,
+    7.6
+   ],
+   "sales_growth_range": [
+    15.4,
+    18.6
+   ],
+   "op_margin": 12.0,
+   "op_margin_quote": "Operating result margin around 12%"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-08-11",
+   "source": "RM103",
+   "doc": "report on H1/2023",
+   "words": "a sales contribution of €150 million to €190 million and an operating result margin of around 25% are expected in the period from August to December 2023.",
+   "sales_b": 7.5,
+   "sales_quote": "achieving sales growth to between €7.4 billion and €7.6 billion in fiscal 2023.",
+   "sales_word": "between",
+   "sales_growth": 17.0,
+   "sales_range_b": [
+    7.4,
+    7.6
+   ],
+   "sales_growth_range": [
+    15.4,
+    18.6
+   ],
+   "op_margin": 12.0,
+   "op_margin_quote": "an operating result margin of around 12%."
+  },
+  {
+   "fy": 2023,
+   "published": "2023-10-26",
+   "source": "RM104",
+   "doc": "ad hoc release of 2023-10-25",
+   "words": "The separately communicated sales forecast for Rheinmetall Expal Munitions S.A.U. will be slightly above 150 to 190 Mio EUR.",
+   "sales_b": 7.5,
+   "sales_quote": "consolidated sales in a range of EUR 7.4 to 7.6 bn (excluding acquisitions)",
+   "sales_word": "between",
+   "sales_growth": 17.0,
+   "sales_range_b": [
+    7.4,
+    7.6
+   ],
+   "sales_growth_range": [
+    15.4,
+    18.6
+   ],
+   "op_margin": 12.0,
+   "op_margin_quote": "an operating profit margin of around 12%"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-11-10",
+   "source": "RM105",
+   "doc": "statement on 3Q/2023",
+   "words": "the separately communicated sales forecast for Rheinmetall Expal Munitions S.A.U. will be slightly above the previous expectations of €150 million to €190 million.",
+   "base_note": "the 2022 sales of €6,410 million and margin of 11.9% that the statement on 3Q/2023 gives as pro forma on the group's new structure and definition of the operating result (11.8% before)",
+   "sales_b": 7.5,
+   "sales_quote": "consolidated sales of between €7.4 billion and €7.6 billion",
+   "sales_word": "between",
+   "sales_growth": 17.0,
+   "sales_range_b": [
+    7.4,
+    7.6
+   ],
+   "sales_growth_range": [
+    15.4,
+    18.6
+   ],
+   "op_margin": 12.0,
+   "op_margin_quote": "an operating margin of around 12%",
+   "op_margin_base": 11.9
+  },
+  {
+   "fy": 2024,
+   "published": "2024-03-15",
+   "source": "RM107",
+   "doc": "Annual Report 2023",
+   "words": "we anticipate considerable sales growth of between 55% and 65% in the Weapon and Ammunition segment in fiscal 2024",
+   "sales_b": 10.0,
+   "sales_quote": "The Rheinmetall Group’s annual sales are expected to rise to a level of around €10 billion in fiscal 2024 (sales in fiscal 2023: €7.2 billion).",
+   "sales_word": "around",
+   "sales_growth": 39.4,
+   "op_margin": 14.5,
+   "op_margin_quote": "operating result margin 14% to 15%",
+   "op_margin_range": [
+    14.0,
+    15.0
+   ]
+  },
+  {
+   "fy": 2024,
+   "published": "2024-05-15",
+   "source": "RM108",
+   "doc": "statement on Q1/2024",
+   "words": "Rheinmetall is confirming its current annual forecast for the year after the first three months of fiscal 2024.",
+   "sales_b": 10.0,
+   "sales_quote": "sales growth to around €10 bn",
+   "sales_word": "around",
+   "sales_growth": 39.4,
+   "op_margin": 14.5,
+   "op_margin_quote": "operating result margin 14% to 15%",
+   "op_margin_range": [
+    14.0,
+    15.0
+   ]
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-24",
+   "source": "RM109",
+   "doc": "ad hoc release of 2024-07-24",
+   "words": "a significant year-over-year increase in sales of around 49% to €2,234 million and in operating earnings of around 111% to €271 million is expected for the second quarter.",
+   "sales_b": 10.0,
+   "sales_quote": "at least consolidated sales of around €10 billion",
+   "sales_word": "around",
+   "sales_growth": 39.4,
+   "op_margin": 14.5,
+   "op_margin_quote": "an operating earnings margin of between 14-15% (including acquisitions)",
+   "op_margin_range": [
+    14.0,
+    15.0
+   ]
+  },
+  {
+   "fy": 2024,
+   "published": "2024-08-09",
+   "source": "RM110",
+   "doc": "report on H1/2024",
+   "words": "Rheinmetall is confirming at least the sales and earnings forecast for 2024",
+   "sales_b": 10.0,
+   "sales_quote": "consolidated sales of around €10 billion",
+   "sales_word": "around",
+   "sales_growth": 39.4,
+   "op_margin": 14.5,
+   "op_margin_quote": "an operating result margin of between 14-15% (including acquisitions in each case)",
+   "op_margin_range": [
+    14.0,
+    15.0
+   ]
+  },
+  {
+   "fy": 2024,
+   "published": "2024-11-08",
+   "source": "RM112",
+   "doc": "statement on 3Q/2024",
+   "words": "earnings are now expected to reach the upper end of the existing guidance (in each case including acquisitions).",
+   "sales_b": 10.0,
+   "sales_quote": "consolidated sales of around €10 billion",
+   "sales_word": "around",
+   "sales_growth": 39.4,
+   "op_margin": 15.0,
+   "op_margin_quote": "an operating margin of around 15%"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-03-13",
+   "source": "RM114",
+   "doc": "Annual Report 2024",
+   "words": "Rheinmetall anticipates an improvement in the Group’s operating result",
+   "sales_b": 12.4325,
+   "sales_quote": "we expect sales to increase by 25% to 30% in fiscal 2025 (fiscal 2024: €9.8 billion).",
+   "sales_word": "between",
+   "sales_growth_stated": [
+    25.0,
+    30.0
+   ],
+   "sales_growth": 27.5,
+   "sales_range_b": [
+    12.189,
+    12.676
+   ],
+   "sales_growth_range": [
+    25.0,
+    30.0
+   ],
+   "op_margin": 15.5,
+   "op_margin_quote": "operating result margin around 15.5%"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-04-29",
+   "source": "RM115",
+   "doc": "ad hoc release of 2025-04-28",
+   "words": "Rheinmetall will therefore adjust its forecasts as necessary in line with the increasing clarity of its military customers' requirements in the further course of the year.",
+   "sales_b": 12.4325,
+   "sales_quote": "an increase in Group revenue of 25% to 30%",
+   "sales_word": "between",
+   "sales_growth_stated": [
+    25.0,
+    30.0
+   ],
+   "sales_growth": 27.5,
+   "sales_range_b": [
+    12.189,
+    12.676
+   ],
+   "sales_growth_range": [
+    25.0,
+    30.0
+   ],
+   "op_margin": 15.5,
+   "op_margin_quote": "an operating margin of around 15.5%"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-05-09",
+   "source": "RM116",
+   "doc": "statement on Q1/2025",
+   "words": "Rheinmetall confirms at least the current annual forecast for fiscal 2025.",
+   "sales_b": 12.4325,
+   "sales_quote": "sales growth 25% - 30%",
+   "sales_word": "between",
+   "sales_growth_stated": [
+    25.0,
+    30.0
+   ],
+   "sales_growth": 27.5,
+   "sales_range_b": [
+    12.189,
+    12.676
+   ],
+   "sales_growth_range": [
+    25.0,
+    30.0
+   ],
+   "op_margin": 15.5,
+   "op_margin_quote": "operating result margin around 15.5%"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-08-08",
+   "source": "RM117",
+   "doc": "report on H1/2025",
+   "words": "Rheinmetall confirms at least the current annual forecast for fiscal year 2025.",
+   "sales_b": 12.4325,
+   "sales_quote": "sales growth 25% - 30%",
+   "sales_word": "between",
+   "sales_growth_stated": [
+    25.0,
+    30.0
+   ],
+   "sales_growth": 27.5,
+   "sales_range_b": [
+    12.189,
+    12.676
+   ],
+   "sales_growth_range": [
+    25.0,
+    30.0
+   ],
+   "op_margin": 15.5,
+   "op_margin_quote": "operating result margin around 15.5%"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-11-07",
+   "source": "RM119",
+   "doc": "statement on 3Q/2025",
+   "words": "Rheinmetall confirms at least the current annual forecast for the 2025 fiscal year.",
+   "sales_b": 12.4325,
+   "sales_quote": "sales growth 25% - 30%",
+   "sales_word": "between",
+   "sales_growth_stated": [
+    25.0,
+    30.0
+   ],
+   "sales_growth": 27.5,
+   "sales_range_b": [
+    12.189,
+    12.676
+   ],
+   "sales_growth_range": [
+    25.0,
+    30.0
+   ],
+   "op_margin": 15.5,
+   "op_margin_quote": "operating result margin around 15.5%"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-12-18",
+   "source": "RM120",
+   "doc": "ad hoc release of 2025-12-17",
+   "words": "the key performance indicators for the Rheinmetall Group will be reported exclusively for continuing operations from the fourth quarter of 2025 onwards.",
+   "sales_base_b": 7.712,
+   "base_note": "the pro forma sales of €7,712 million and pro forma operating margin of 18.0% for 2024 that the ad hoc release of December 17, 2025 states, without the civil business",
+   "sales_b": 10.2185,
+   "sales_quote": "Rheinmetall expects sales growth of between 30% and 35% for the 2025 financial year (pro forma sales in 2024: €7,712 million)",
+   "sales_word": "between",
+   "sales_growth_stated": [
+    30.0,
+    35.0
+   ],
+   "sales_growth": 32.5,
+   "sales_range_b": [
+    10.026,
+    10.411
+   ],
+   "sales_growth_range": [
+    30.0,
+    35.0
+   ],
+   "op_margin": 18.75,
+   "op_margin_quote": "an operating margin of between 18.5% and 19.0% (pro forma operating margin 2024: 18.0%)",
+   "op_margin_range": [
+    18.5,
+    19.0
+   ],
+   "op_margin_base": 18.0
+  },
+  {
+   "fy": 2026,
+   "published": "2026-03-12",
+   "source": "RM122",
+   "doc": "Annual Report 2025",
+   "words": "Rheinmetall expects sales in a range of €1.3 billion to €1.5 billion in fiscal year 2026 (segment Naval Systems previous year: n.a.).",
+   "sales_b": 14.25,
+   "sales_quote": "an increase in Group sales to a range between €14.0 billion to €14.5 billion (previous year €9,935 million) is expected for the 2026 fiscal year.",
+   "sales_word": "between",
+   "sales_growth": 43.4,
+   "sales_range_b": [
+    14.0,
+    14.5
+   ],
+   "sales_growth_range": [
+    40.9,
+    45.9
+   ],
+   "op_margin": 19.0,
+   "op_margin_quote": "The operating result margin is expected at around 19% (previous year: 18.5%)."
+  },
+  {
+   "fy": 2026,
+   "published": "2026-05-05",
+   "source": "RM123",
+   "doc": "ad hoc release of 2026-05-04",
+   "words": "The market expectation of EUR 2.3 billion was not met.",
+   "sales_b": 14.1575,
+   "sales_quote": "its full-year 2026 guidance for revenue growth of 40–45%",
+   "sales_word": "between",
+   "sales_growth_stated": [
+    40.0,
+    45.0
+   ],
+   "sales_growth": 42.5,
+   "sales_range_b": [
+    13.909,
+    14.406
+   ],
+   "sales_growth_range": [
+    40.0,
+    45.0
+   ],
+   "op_margin": 19.0,
+   "op_margin_quote": "an operating margin of around 19%"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-05-08",
+   "source": "RM124",
+   "doc": "statement on Q1/2026",
+   "words": "organic sales growth 28% to 31%",
+   "sales_b": 14.25,
+   "sales_quote": "€14.0 billion to €14.5 billion",
+   "sales_word": "between",
+   "sales_growth": 43.4,
+   "sales_range_b": [
+    14.0,
+    14.5
+   ],
+   "sales_growth_range": [
+    40.9,
+    45.9
+   ],
+   "op_margin": 19.0,
+   "op_margin_quote": "around 19%"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-08-07",
+   "source": "RM128",
+   "doc": "report on H1/2026",
+   "words": "Sales forecasts for Naval Systems, and consequently for the Group as a whole, are being reduced by €300 million for the current fiscal year 2026.",
+   "sales_b": 13.95,
+   "sales_quote": "€13.7 billion to €14.2 billion",
+   "sales_word": "between",
+   "sales_growth": 40.4,
+   "sales_range_b": [
+    13.7,
+    14.2
+   ],
+   "sales_growth_range": [
+    37.9,
+    42.9
+   ],
+   "op_margin": 19.0,
+   "op_margin_quote": "around 19%"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-11-05",
+   "source": "RM129",
+   "doc": "ad hoc release of 2026-11-04",
+   "words": "Given the likely delay in the award of the Arminius contract, Rheinmetall no longer expects to book the order this year.",
+   "sales_b": 13.2,
+   "sales_quote": "Rheinmetall now expects full-year sales of around €13.2 billion, compared with its previous guidance of €13.7 billion to €14.2 billion.",
+   "sales_word": "around",
+   "sales_growth": 32.9,
+   "op_margin": 18.5,
+   "op_margin_quote": "The Group now expects an operating margin of approx. 18.5%, slightly below its previous guidance of around 19%"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-11-06",
+   "source": "RM130",
+   "doc": "statement on 3Q/2026",
+   "words": "As advance payments in connection with the Arminius project are no longer expected in the current financial year, a lower cash conversion rate of just over 0% is anticipated.",
+   "sales_b": 13.2,
+   "sales_quote": "The Rheinmetall Group now expects sales of around €13.2 billion",
+   "sales_word": "around",
+   "sales_growth": 32.9,
+   "op_margin": 18.5,
+   "op_margin_quote": "The operating result margin is falling slightly from around 19% to around 18.5%"
   }
  ],
  "dividends": [],
@@ -10755,6 +14780,16 @@
    "published": "2015-11-11",
    "source": "RM51",
    "text": "placed 3,959,850 new shares in November 2015, for about €230 million"
+  },
+  {
+   "published": "2023-01-31",
+   "source": "RM98",
+   "text": "launched convertible bonds of €1 billion on January 31, 2023, convertible into up to about 3.14 million shares"
+  },
+  {
+   "published": "2023-02-01",
+   "source": "RM99",
+   "text": "placed convertible bonds of €1 billion on January 31, 2023, due 2028 and 2030, with a conversion price of €309.90"
   }
  ],
  "company_names": [],
@@ -11247,6 +15282,73 @@
    "published": "2021-08-04",
    "source": "RM84",
    "text": "said on August 3, 2021 that it takes another value adjustment of €110 million on its discontinued pistons business, which leaves the annual forecast as it is"
+  },
+  {
+   "published": "2022-02-11",
+   "source": "RM88",
+   "text": "gave preliminary figures for 2021 on February 11, 2022: sales of €5,658 million and an operating result of €595 million, without earnings per share"
+  },
+  {
+   "published": "2022-02-25",
+   "source": "RM89",
+   "text": "said on February 25, 2022 that it plans a dividend of €3.30 for 2021, subject to the supervisory board's approval"
+  },
+  {
+   "published": "2022-11-14",
+   "source": "RM96",
+   "text": "said on November 13, 2022 that it buys the Spanish ammunition maker Expal Systems at an enterprise value of €1.2 billion, to close in summer 2023"
+  },
+  {
+   "published": "2023-08-02",
+   "source": "RM102",
+   "text": "said on August 1, 2023 that it has completed the purchase of Expal Systems for about €1.2 billion"
+  },
+  {
+   "published": "2023-12-21",
+   "source": "RM106",
+   "text": "said on December 20, 2023 that it sells the small-bore pistons business, the last of its pistons, to Comitans Capital"
+  },
+  {
+   "published": "2024-08-14",
+   "source": "RM111",
+   "text": "said on August 13, 2024 that it buys the U.S. vehicle specialist Loc Performance at an enterprise value of $950 million"
+  },
+  {
+   "published": "2024-12-03",
+   "source": "RM113",
+   "text": "said on December 2, 2024 that it has completed the purchase of Loc Performance"
+  },
+  {
+   "published": "2025-09-15",
+   "source": "RM118",
+   "text": "said on September 14, 2025 that it has agreed the key terms of buying the shipyard group Naval Vessels Lürssen, with sales of about €1 billion in 2024; the price is not disclosed"
+  },
+  {
+   "published": "2025-12-18",
+   "source": "RM120",
+   "text": "said on December 17, 2025 that it seeks to sell the civil division Power Systems, now a discontinued operation, and books an impairment of €350 million on it"
+  },
+  {
+   "published": "2026-03-03",
+   "source": "RM121",
+   "text": "said on March 2, 2026 that it has completed the purchase of Naval Vessels Lürssen"
+  },
+  {
+   "published": "2026-06-03",
+   "source": "RM125",
+   "text": "said on June 3, 2026 that it sells the civil business to AEQUITA for a provisional €350 million, to close in the fourth quarter, with a further impairment of about €200 million on the discontinued operation"
+  },
+  {
+   "published": "2026-07-03",
+   "source": "RM126",
+   "text": "said on July 2, 2026 that the cancelled F126 frigate programme could cost up to €300 million of sales in 2026, and that it will say more with the half-year report",
+   "until": "2026-08-07"
+  },
+  {
+   "published": "2026-07-29",
+   "source": "RM127",
+   "text": "gave preliminary figures for the second quarter on July 29, 2026: sales of about €3.289 billion and an operating profit of €562 million",
+   "until": "2026-08-07"
   }
  ],
  "price_basis_2010_2013": {
@@ -11581,5 +15683,172 @@
    ]
   },
   "note": "each year's highest, lowest and last Xetra close as the annual reports 2017 to 2019 print them, and 2020's low and last close as the Annual Report 2020 does (it prints no high: Yahoo's); Yahoo's closes on the days with volume give them to the cent (rounded half up)"
+ },
+ "one_off_tests_2020_2025": {
+  "2020": {
+   "special_items_m": -48.0,
+   "net_income_continuing_m": 284.0,
+   "eps": 5.93,
+   "eps_basic": 5.93,
+   "eps_without_items_30pct_tax": 6.71,
+   "source": "RM90",
+   "kept": "as reported, continuing operations"
+  },
+  "2021": {
+   "special_items_m": 14.0,
+   "net_income_continuing_m": 432.0,
+   "eps": 9.04,
+   "eps_basic": 9.04,
+   "eps_without_items_30pct_tax": 8.81,
+   "source": "RM90",
+   "kept": "as reported, continuing operations"
+  },
+  "2022": {
+   "special_items_m": -23.0,
+   "net_income_continuing_m": 528.0,
+   "eps": 10.64,
+   "eps_basic": 10.64,
+   "eps_without_items_30pct_tax": 11.01,
+   "source": "RM100",
+   "kept": "as reported, continuing operations",
+   "company_eps_pre_ppa_basic": 10.96
+  },
+  "2023": {
+   "special_items_m": 49.0,
+   "net_income_continuing_m": 630.0,
+   "eps": 13.02,
+   "eps_basic": 13.34,
+   "eps_without_items_30pct_tax": 12.28,
+   "source": "RM107",
+   "kept": "as reported, continuing operations",
+   "company_eps_pre_ppa_basic": 14.65
+  },
+  "2024": {
+   "special_items_m": -9.0,
+   "net_income_continuing_m": 896.0,
+   "eps": 17.83,
+   "eps_basic": 18.52,
+   "eps_without_items_30pct_tax": 17.97,
+   "source": "RM114",
+   "kept": "as reported, continuing operations",
+   "company_eps_pre_ppa_basic": 20.75
+  },
+  "2025": {
+   "special_items_m": 9.0,
+   "net_income_continuing_m": 1176.0,
+   "eps": 22.29,
+   "eps_basic": 22.73,
+   "eps_without_items_30pct_tax": 22.15,
+   "source": "RM122",
+   "kept": "as reported, continuing operations",
+   "company_adjusted_eps_basic": 25.28
+  }
+ },
+ "price_basis_2022_2026": {
+  "sources": {
+   "RM90": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021"
+   ],
+   "RM100": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "RM107": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "RM114": [
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "RM122": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ]
+  },
+  "yearly_close_high_low_last": {
+   "2015": [
+    63.19,
+    34.6,
+    61.48
+   ],
+   "2016": [
+    70.61,
+    51.47,
+    63.9
+   ],
+   "2017": [
+    108.65,
+    64.13,
+    105.85
+   ],
+   "2018": [
+    118.15,
+    70.94,
+    77.16
+   ],
+   "2019": [
+    117.55,
+    76.68,
+    102.4
+   ],
+   "2020": [
+    107.95,
+    44.46,
+    86.58
+   ],
+   "2021": [
+    92.66,
+    77.0,
+    83.06
+   ],
+   "2022": [
+    224.0,
+    84.88,
+    186.05
+   ],
+   "2023": [
+    289.8,
+    196.95,
+    287.0
+   ],
+   "2024": [
+    658.2,
+    297.0,
+    614.6
+   ],
+   "2025": [
+    1988.5,
+    604.0,
+    1561.0
+   ]
+  },
+  "note": "each year's last Xetra close as the annual reports 2021 to 2025 print it for seven years, 2022's and 2023's high and 2023's low as the reports name them; the other highs and lows are Yahoo's own (the reports print none); Yahoo's closes on the days with volume give the printed ones to the cent"
  }
 }
