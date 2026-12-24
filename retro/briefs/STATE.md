@@ -26,7 +26,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | ETN | 2010-2013 | session_01XUZFMjQS4Evmpr41cZbW6M | 12-24 02:00 | merged 12-24: 209 dates, RICH 93, CHEAP 87, FAIR 29 |
 | ORLY | 2010-2013 | session_01XUZFMk8fJA1hWvmpdLbSkW | 12-24 02:03 | merged 12-24: 209 dates, CHEAP 140, RICH 52, FAIR 17 |
 | ADS | 2010-2013 | session_01XUZFMm837w48myYw2nibHZ | 12-24 02:03 | merged 12-24: 46 dates, 163 refused; RICH 43, FAIR 3 (FY2009 in the history holds 18 of them) |
-| BA | 2010-2013 | session_01XUZFMmEvsEvp99m36bRVYy | 12-24 02:11 | running |
+| BA | 2010-2013 | session_01XUZFMmEvsEvp99m36bRVYy | 12-24 02:11 | merged 12-24: 209 dates, RICH 85, CHEAP 80, FAIR 44 (FY2009 excluded holds 39) |
 | RTX | 2010-2013 | session_01XUZFMkzZRUSdAx6fKc7rBX | 12-24 02:11 | running |
 | SIE | 2010-2013 | session_01XUZFMnJt1dQqSDoqDAPieq | 12-24 02:11 | running |
 | SU | 2010-2013 | session_01XUZFMmxnnooTScmzSNjwJs | 12-24 02:25 | running |
@@ -34,6 +34,8 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | RHM | 2010-2013 | session_01XUZFMiMbsd7A1UhLCLYi4o | 12-24 02:25 | running |
 | MBG | 2010-2013 | session_01XUZFMnN5zffFNRDHCRvptg | 12-24 02:25 | running |
 | ADS | 2014-2017 | session_01XUZFMmBYTk8a1iG8XUFCtT | 12-24 02:27 | running |
+| ETN | 2014-2017 | session_01XUZFMm2K69FY1v2cW4xCL8 | 12-24 02:33 | running |
+| ORLY | 2014-2017 | session_01XUZFMmFT7V9UnAc4yaBEaf | 12-24 02:33 | running |
 
 ## Decisions given to sessions
 
