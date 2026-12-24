@@ -10,6 +10,7 @@ a dividend becomes $9.99 a quarter; a note's quotation, a 10-K's words on cloud 
 A split license line's first part moves with the total; from 2014 the vintages' readings of the later themes change too.
     2010-2013: --start 2010-01-01 --end 2013-12-31 --from 2009-06-01 --to 2013-12-31
     2014-2017: --start 2014-01-01 --end 2017-12-31 --from 2013-06-01 --to 2017-12-31
+    2018-2021: --start 2018-01-01 --end 2021-12-31 --from 2017-06-01 --to 2021-12-31 (the control of an excluded year moves its revenue)
 """
 import argparse
 import contextlib
@@ -68,6 +69,9 @@ def bump_vintage(v):
 
 
 def bump_fy(p):
+    if p["fy_actual"]["eps_normalized"] is None:      # an excluded year has no EPS in the history: its revenue moves
+        p["fy_actual"]["revenue_usd_b"] += 0.5
+        return
     p["fy_actual"]["eps_normalized"] = round(p["fy_actual"]["eps_normalized"] + 0.1, 4)
 
 
@@ -79,8 +83,9 @@ KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, revenue +10%", bu
          "note": ("notes", lambda x: f"note of {x['published']} ({x['topic']})", lambda x: x.update(quote="CTRL")),
          "cloud": ("history_vintages", lambda x: f"{x['fy_label']} vintage, its words on cloud software", lambda v: v["cloud"].update(risk_quote="CTRL")),
          "theme": ("history_vintages", lambda x: f"{x['fy_label']} vintage, its readings of the later themes", lambda v: v.update(theme_reads={k: "CTRL" for k in v["theme_reads"]})),
+         "excluded": ("history_vintages", lambda x: f"{x['fy_label']} vintage, the source of its excluded year", lambda v: [x.update(source="OC1") for x in v["eps_excluded"].values()]),
          "listing": ("listings", lambda x: f"listing on the {x['exchange']} from {x['effective']}", lambda x: x.update(exchange="CTRL"))}
-CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "cloud" or "cloud" in x) and (k != "theme" or "theme_reads" in x)]
+CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "cloud" or "cloud" in x) and (k != "theme" or "theme_reads" in x) and (k != "excluded" or "eps_excluded" in x)]
 
 
 def control(c):
