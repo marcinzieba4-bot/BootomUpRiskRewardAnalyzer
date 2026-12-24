@@ -6312,6 +6312,18 @@
     "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001104659-09-056655; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
    },
    {
+    "term": "Mercedes-Benz Group",
+    "first_seen": "2021-09-09",
+    "approx": true,
+    "note": "a later name of Daimler AG (MBG 2008-2009); the earliest file date in EDGAR full-text search results (from 2001; searched 2026-12-24), 0001140361-21-030728 of a Daimler finance company; the announcement can be earlier, so an upper bound and approx; no model of any ticker contains it before that day"
+   },
+   {
+    "term": "car2go",
+    "first_seen": "2009-02-17",
+    "approx": true,
+    "note": "Daimler's car-sharing service (MBG 2008-2009); the earliest file date in EDGAR full-text search results (from 2001; searched 2026-12-24), 0001104659-09-009830; the announcement can be earlier, so an upper bound and approx; no model of any ticker contains it"
+   },
+   {
     "term": "Zortress",
     "first_seen": "2010-01-26",
     "approx": true,
