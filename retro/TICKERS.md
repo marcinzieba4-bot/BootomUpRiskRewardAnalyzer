@@ -5689,3 +5689,33 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   is `retro/generators/gev/firewall_gev.py`, because the shared one needs a sheet with model fields. FY2026 has to pass both tests before a date can be
   built; its first quarter holds a large gain on the Prolec GE purchase. See retro/README.md, "GEV".
 <!-- GEV notes end -->
+<!-- BA notes start -->
+  BA (in progress)
+<!-- BA notes end -->
+<!-- ETN notes start -->
+  ETN (in progress)
+<!-- ETN notes end -->
+<!-- RTX notes start -->
+  RTX (in progress)
+<!-- RTX notes end -->
+<!-- SIE notes start -->
+  SIE (in progress)
+<!-- SIE notes end -->
+<!-- SU notes start -->
+  SU (in progress)
+<!-- SU notes end -->
+<!-- AIR notes start -->
+  AIR (in progress)
+<!-- AIR notes end -->
+<!-- RHM notes start -->
+  RHM (in progress)
+<!-- RHM notes end -->
+<!-- ORLY notes start -->
+  ORLY (in progress)
+<!-- ORLY notes end -->
+<!-- ADS notes start -->
+  ADS (in progress)
+<!-- ADS notes end -->
+<!-- MBG notes start -->
+  MBG (in progress)
+<!-- MBG notes end -->

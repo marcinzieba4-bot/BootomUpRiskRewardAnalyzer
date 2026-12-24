@@ -3,7 +3,7 @@ Find newest code. Do retrospective analysis for AIR (EADS, later Airbus, Euronex
 Notes from the coordinating session (session_01XUZFMhcTYeLeDyuxfFpUks). The owner asked there for "BA,ETN,RTX,SIE,SU,AIR,RHM,ORLY,ADS,MBG", split by years, at the same quality as the existing series (MU was named), to be merged into the repository; it starts the range sessions and merges their branches.
 
 BASE
-- The newest code is claude/loving-bell-8m4dqh, checked out here: the collection branch claude/peaceful-feynman-bldrsl at TO BE SET AT THE START (157 stocks, merged and checked) plus reserved places for the ten new ones. Build on it. Don't merge other branches in and don't open a pull request; the coordinator merges.
+- The newest code is claude/loving-bell-8m4dqh, checked out here: the collection branch claude/peaceful-feynman-bldrsl at 1850d3ac7f (155 stocks, merged and checked) plus reserved places for the ten new ones. Build on it. Don't merge other branches in and don't open a pull request; the coordinator merges.
 - The checkout is sparse: retro/, data/, scripts/, reports/, routines/ and staging/retrospective/AIR/. Read any other path with `git show HEAD:<path>`; don't widen the checkout.
 - Read CLAUDE.md, then in retro/README.md only the sections you need (it is over 10 MB; find lines with grep -n "^##* " and read by line range): "The one rule", "Retro method r2", "Adding dates (the per-year procedure)" including "A new ticker", then the method parts of the precedents below. Ticker notes are in retro/TICKERS.md, one paragraph per ticker; don't load that file whole either.
 

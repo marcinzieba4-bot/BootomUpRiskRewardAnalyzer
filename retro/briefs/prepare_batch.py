@@ -11,7 +11,7 @@ import os, re, sys
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) + "/"
 ME = "session_01XUZFMhcTYeLeDyuxfFpUks"
 BASE = "claude/loving-bell-8m4dqh"
-COUNT, COMMIT, N0 = 157, "TO BE SET AT THE START", 158          # stocks before this batch, collection commit, first ordinal
+COUNT, COMMIT, N0 = 155, "1850d3ac7f", 158          # stocks before this batch, collection commit, first ordinal
 LATER = "2010-2013, 2014-2017, 2018-2021, 2022-2026"
 ONES = "first second third fourth fifth sixth seventh eighth ninth".split()
 def ordinal(n):
@@ -170,7 +170,7 @@ def slots(prev):
     s = open(R + "retro/TICKERS.md", encoding="utf-8").read(); assert s.endswith(f"<!-- {prev} notes end -->\n")
     open(R + "retro/TICKERS.md", "w", encoding="utf-8").write(s + "".join(f"<!-- {k} notes start -->\n  {k} (in progress)\n<!-- {k} notes end -->\n" for k in T))
     fw = "retro/tools/firewall.py"
-    u = [l for l in open(R + fw, encoding="utf-8").read().split("\n") if re.match(rf"    python3 retro/tools/firewall.py \S+ {re.escape(prev)} ", l)]; assert len(u) == 1, u
+    u = [l for l in open(R + fw, encoding="utf-8").read().split("\n") if re.match(rf"    python3 (retro/tools/firewall.py \S+ {re.escape(prev)} |retro/generators/{prev.lower()}/firewall_{prev.lower()}.py )", l)]; assert len(u) == 1, u
     sub(fw, u[0] + "\n", u[0] + "\n" + "".join(f"    python3 retro/tools/firewall.py 2009-01-01 {k:<12} # the {k} series ({d['co'].split(', later')[0]}) in staging/retrospective\n" for k, d in T.items()))
     line = f'          "{prev}": "staging/retrospective/{prev}",\n'
     sub(fw, line, line + "".join(f'          "{k}": "staging/retrospective/{k}",\n' for k in T))

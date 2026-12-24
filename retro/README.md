@@ -103485,6 +103485,66 @@ holds "$4.5B pre-tax M&A net gains, primarily from Prolec GE" (the Q1 2026 relea
 
 <!-- end of GEV -->
 
+## BA (The Boeing Company): the hundred-and-fifty-eighth ticker, in staging
+
+<!-- BA section: in progress -->
+
+<!-- end of BA -->
+
+## ETN (Eaton Corporation, later Eaton Corporation plc): the hundred-and-fifty-ninth ticker, in staging
+
+<!-- ETN section: in progress -->
+
+<!-- end of ETN -->
+
+## RTX (United Technologies Corporation, later Raytheon Technologies Corporation and RTX Corporation): the hundred-and-sixtieth ticker, in staging
+
+<!-- RTX section: in progress -->
+
+<!-- end of RTX -->
+
+## SIE (Siemens Aktiengesellschaft): the hundred-and-sixty-first ticker, in staging
+
+<!-- SIE section: in progress -->
+
+<!-- end of SIE -->
+
+## SU (Schneider Electric SA, later Schneider Electric SE): the hundred-and-sixty-second ticker, in staging
+
+<!-- SU section: in progress -->
+
+<!-- end of SU -->
+
+## AIR (European Aeronautic Defence and Space Company EADS N.V., later Airbus Group and Airbus SE): the hundred-and-sixty-third ticker, in staging
+
+<!-- AIR section: in progress -->
+
+<!-- end of AIR -->
+
+## RHM (Rheinmetall AG): the hundred-and-sixty-fourth ticker, in staging
+
+<!-- RHM section: in progress -->
+
+<!-- end of RHM -->
+
+## ORLY (O'Reilly Automotive, Inc.): the hundred-and-sixty-fifth ticker, in staging
+
+<!-- ORLY section: in progress -->
+
+<!-- end of ORLY -->
+
+## ADS (adidas-Salomon AG, later adidas AG): the hundred-and-sixty-sixth ticker, in staging
+
+<!-- ADS section: in progress -->
+
+<!-- end of ADS -->
+
+## MBG (DaimlerChrysler AG, later Daimler AG and Mercedes-Benz Group AG): the hundred-and-sixty-seventh ticker, in staging
+
+<!-- MBG section: in progress -->
+
+<!-- end of MBG -->
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
