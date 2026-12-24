@@ -17,7 +17,7 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 | TXN | 2008-2009 | session_01XUZFMjTbJWT81EtjzutSRq | 12-24 13:24 | merged: 105 dates, CHEAP 105 (BULL at BASE 38, last four quarters 34, signals at BEAR 27, two-year window 26) |
 | PLTR | 2008-2026 | session_01XUZFMk4Yk2tvEtxbcifCUb | 12-24 13:24 | merged, PLTR complete (150 dates from 2024-02-07, 840 refused): RICH 92, FAIR 57, CHEAP 1; three usable years ($0.09, $0.19, $0.63); FY2024 without its one-time costs 13 classes, adjusted EPS 12, BULL at BASE 12 |
 | MRVL | 2008-2009 | session_01XUZFMmGz8fAdgukG2jkmnN | 12-24 13:24 | merged: 105 dates, CHEAP 94, FAIR 6, RICH 5; two usable years ($0.11, $0.32) until FY2009's $0.23 joins on 2009-03-06 (window from FY2006 44 classes, three-year window 39, BULL at BASE 39) |
-| ASML | 2008-2009 | session_01XUZFMm2Q3fnZrMTdfCSfe9 | 12-24 13:24 | models checked (54 CHEAP, 51 RICH); outcomes being recomputed after three dividends listed net of tax were corrected in retro_tool.py (685e313939) |
+| ASML | 2008-2009 | session_01XUZFMm2Q3fnZrMTdfCSfe9 | 12-24 13:24 | merged: 105 dates, CHEAP 54, RICH 51 (FY2008 left out 40, BULL/XBULL growth at BASE 18, history from FY2006 14, FY2008 without charges 7); outcomes rescored with the gross dividends |
 | TXN | 2010-2013 | session_01XUZFMk7kyTzZHRaPZ5gXra | 12-24 13:47 | running |
 | MRVL | 2010-2013 | session_01XUZFMiDViNg1Gz5MNCx17z | 12-24 13:50 | running |
 | QCOM | 2010-2013 | session_01XUZFMiY5ALgu37HdaJdxfo | 12-24 13:50 | running |
