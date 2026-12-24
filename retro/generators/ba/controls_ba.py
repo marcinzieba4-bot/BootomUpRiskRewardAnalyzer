@@ -3,10 +3,11 @@
 range, and require that no model dated before the fact's publication changes; report how many dates on or after it change ('inert': none).
 
     python3 retro/generators/ba/controls_ba.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-01-01] [--to 2009-12-31]
+    python3 retro/generators/ba/controls_ba.py --start 2010-01-04 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31
 
 A print's control raises revenues by a tenth and contractual backlog by a tenth (the rates re-derived, as the builder checks them), its text control
 changes the capital-return sentence; full-year actuals raise EPS $0.10; the restatement raises its year's EPS; each vintage's last-year EPS and revenue
-are raised; each guide's ranges or words change; each dividend becomes $9.99. Four processes, under a minute.
+are raised; each guide's ranges or words change; each dividend becomes $9.99. Four processes: a minute or two.
 """
 import argparse
 import contextlib
@@ -74,13 +75,21 @@ def bump_guide(x):
         x["note"] = "CTRL"
 
 
+def bump_actual(p):
+    a = p["fy_actual"]
+    if a["eps_normalized"] is None:            # an excluded year: its text, and the revenue that stays
+        a["normalization_note"], a["revenue_usd_b"] = "CTRL", a["revenue_usd_b"] + 0.5
+    else:
+        a["eps_normalized"] = round(a["eps_normalized"] + 0.1, 2)
+
+
 KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, revenues and backlog +10%", bump_print),
          "text": ("prints", lambda x: f"{x['quarter']} print, capital-return sentence", lambda x: x.update(cash_return_text="CTRL")),
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} vintage, last year's EPS and revenue up", bump_vintage),
          "restated": ("prints", lambda x: f"{x['quarter']} print, a restated year's EPS up", bump_restated),
          "guide": ("guides", lambda x: f"FY{x['fy']} guide or words, {x['doc']}", bump_guide),
          "dividend": ("dividends", lambda x: f"dividend of {x['published']}", lambda x: x.update(quarterly=9.99)),
-         "fy": ("prints", lambda x: f"{x['quarter']} full-year EPS +0.10", lambda x: x["fy_actual"].update(eps_normalized=round(x["fy_actual"]["eps_normalized"] + 0.1, 2)))}
+         "fy": ("prints", lambda x: f"{x['quarter']} full-year EPS +0.10", bump_actual)}
 CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "restated" or "restates" in x)]
 
 
