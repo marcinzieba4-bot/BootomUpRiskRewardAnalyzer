@@ -105760,7 +105760,7 @@ November 2013). The interim report of 2014-05-09 gives the day of the next relea
 - **`assets.ctfassets.net`** holds the company's documents for the same website, so the same terms apply; it answers 404 to robots.txt. No document was opened there. `www.siemens.com` and `press.siemens.com` answer with a human check, and `w5.siemens.com` redirects to the first.
 - **Registers and exchanges** (robots.txt and terms read on 2026-12-24, no document opened): the FCA's National Storage Mechanism (`data.fca.org.uk`) says "ai-train=no" and disallows ClaudeBot; the London Stock Exchange's terms bar any bot, script or
   automated tool; the Luxembourg Stock Exchange's terms reserve all reproduction, downloadable documents included; the Unternehmensregister's robots.txt closes its search and publication paths. The Bundesanzeiger's robots.txt is open, but it takes annual accounts, not quarterly
-  releases, and would reopen no date without the releases between them.
+  releases, and would reopen no date without the releases between them. The Dutch regulator's register (www.afm.nl, open, reuse allowed with the AFM named) lists two reports of Siemens Financieringsmaatschappij N.V., for 2006 and 2007, and none of Siemens AG.
 - **What would reopen the dates:** every results release from Q3 FY2014 on and the annual reports for FY2014 and later, from a source that permits this use. Written permission from Siemens would do. Without one, 2018 and later are refused for the same reason.
 
 **Encodings.** None is new.
