@@ -106990,8 +106990,10 @@ separate copies of the tree, one cutoff at a time in each.
 - the dated notes' choice of events (no class).
 
 **Extending.** Add `gen_air_2027.py`; the AFM's register has every release now, with its hour. Watch for: the full-year 2026 results of February 2027; the ten-year cut, which then drops 2017; IFRS 18, which the
-releases of 2026 say has not been adopted early. If one of the nine missing releases turns up in a permitted source, take its stretch out of `refused` and build it. The AFM's list also shows annual reports for 2010 to 2020, which would
-give the average share counts and tax rates that the ranges 2010-2021 lack; nothing there was changed.
+releases of 2026 say has not been adopted early. If one of the nine missing releases turns up in a permitted source, take its stretch out of `refused` and build it. 
+
+**A note for a later method version:** the AFM's register lists the company's annual reports back to the one for 2010. They could give the average share counts and tax rates that the ranges 2010-2021 lack. Only the reports from
+2020 on were opened here, and nothing in 2008-2021 was changed.
 
 <!-- end of AIR -->
 

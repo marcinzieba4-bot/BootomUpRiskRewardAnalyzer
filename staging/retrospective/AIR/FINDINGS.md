@@ -494,7 +494,10 @@ No two-year result yet.
 Computed on 2026-12-24 by `python3 retro/tools/all_years_summary.py AIR` from the archived models and outcomes; nothing was rebuilt. Labels and
 hypotheses, **never inputs**. "The same call on every date" is the share of all scored dates on which that label would have been right: a label adds
 information only above it. "EPS of the history" compares the EPS a model uses with the yearly figures it holds. The 772 scored dates (2008-01-04 to 2022-10-21) overlap heavily:
-they span about seven separate two-year periods, so small differences mean nothing. 868 dates have a model; 122 from February 2022 to February 2025 have none.
+they span about seven separate two-year periods, so small differences mean nothing. 868 dates have a model.
+
+**These results are not complete: 122 weekly dates have no model**, for want of nine results releases (GATE.md): 2022-02-18 (€115.00), and every week from 2022-10-28 to 2025-02-14. Over that stretch the share went from
+€110.00 to €168.52, between a lowest close of €107.36 (2022-11-28) and a highest of €171.60 (2024-03-27). No line below says how the method would have read those 27 months.
 
 | Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
 |---|---|---|---|---|---|---|
