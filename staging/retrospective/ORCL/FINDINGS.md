@@ -1,6 +1,6 @@
 # ORCL retrospective findings (hindsight)
 
-The ranges 2010-2013 and 2014-2017 have their own parts below. Patterns seen in `outcome.json` for the 105 ORCL weekly dates from 2008-01-04 to 2009-12-31 (Oracle Corporation, NASDAQ: ORCL). They are **labels and hypotheses**: never feed them back into the method or
+The ranges 2010-2013, 2014-2017 and 2018-2021 have their own parts below. Patterns seen in `outcome.json` for the 105 ORCL weekly dates from 2008-01-04 to 2009-12-31 (Oracle Corporation, NASDAQ: ORCL). They are **labels and hypotheses**: never feed them back into the method or
 the fact sheet, and never into another ticker's. The batch was scored only after its point-in-time build, validation outputs, README section and firewall result were committed and pushed
 (403dec9b97, 2362462ed6, 14b433828a, 3cf4b9123b), on 2026-12-24. The one-line 2026 profile that `retro_tool outcome` copies into each `outcome.json` (`profile_drift`: today DURABLE, risk 3) was first seen there. Every date has its 6-month,
 1-, 2- and 3-year horizons, with the dividends paid in each. The 15%/yr hurdle is +32.2% over two years. "Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat the benchmark (SPY). The
@@ -238,3 +238,94 @@ Deepest fall inside the two years: -19.4% to -19.4%.
 
 **What could be used from this, once tested elsewhere:** the floor distance is worth reading against the last year of the same stock rather than against a fixed line, and a tier of AVOID here meant "below the hurdle", not "will fall". Both are
 observations on one stock with overlapping two-year windows (about four or five independent ones). They are not evidence for a rule, and neither was used in these models.
+
+# 2018-2021 (hindsight)
+
+The 209 weekly dates from 2018-01-05 to 2021-12-31 (NYSE): labels and hypotheses, never inputs. The batch was scored only after its point-in-time build, validation outputs, firewall result and README section were committed and pushed (7cb905a6e3, bea19da0b0), on 2026-12-24. Every date has its
+6-month, 1-, 2- and 3-year horizons. The tables come from `retro/generators/orcl/findings_tables.py 2018,2019,2020,2021`.
+
+## 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-12-28) | 52 | +18.7% | -15.0% to +48.9% | 5 | 22 | +11.9% | 26 |
+| FY18E $2.21 (2018-01-05 to 2018-06-15) | 24 | +15.7% | -15.0% to +21.1% | 0 | 12 | +14.0% | 12 |
+| FY19E $2.21 (2018-06-21 to 2018-12-28) | 28 | +22.9% | +15.3% to +48.9% | 5 | 10 | +11.7% | 14 |
+| latest print Q2 FY18 (2018-01-05 to 2018-03-16) | 11 | +11.7% | -15.0% to +18.2% | 0 | 0 | +8.0% | 11 |
+| latest print Q3 FY18 (2018-03-21 to 2018-06-15) | 13 | +18.1% | +0.7% to +21.1% | 0 | 12 | +16.2% | 1 |
+| latest print Q4 FY18 (2018-06-21 to 2018-09-14) | 13 | +20.4% | +15.4% to +30.3% | 0 | 5 | +10.5% | 8 |
+| latest print Q1 FY19 (2018-09-19 to 2018-12-14) | 13 | +24.4% | +15.3% to +34.4% | 3 | 5 | +11.9% | 6 |
+| latest print Q2 FY19 (2018-12-19 to 2018-12-28) | 2 | +48.9% | +44.1% to +48.9% | 2 | 0 | +23.0% | 0 |
+3y (52 dates with one): 40 of 52 cleared, 40 beat SPY; range +22.2% to +120.9%
+1-year total returns: -4.2% to 32.1%. 2-year return less SPY: -21.2 to 13.7 points.
+Deepest fall inside the two years: -33.8% to -19.4%.
+
+## 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2019-01-04 to 2019-11-08) | 32 | +41.4% | +24.8% to +72.2% | 23 | 10 | +11.7% | 9 |
+| class RICH, legacy tier WATCHLIST (2019-08-02 to 2019-12-27) | 18 | +71.6% | +60.6% to +89.0% | 18 | 18 | +37.2% | 0 |
+| class RICH, legacy tier ACCUMULATE (2019-08-23 to 2019-08-30) | 2 | +76.8% | +75.8% to +76.8% | 2 | 2 | +34.8% | 0 |
+| FY19E $2.21 (2019-01-04 to 2019-06-14) | 24 | +40.4% | +24.8% to +61.4% | 15 | 6 | +10.0% | 9 |
+| FY20E $2.97 (2019-06-21 to 2019-12-27) | 28 | +71.3% | +41.3% to +89.0% | 28 | 24 | +34.4% | 0 |
+| latest print Q2 FY19 (2019-01-04 to 2019-03-08) | 10 | +29.3% | +24.8% to +40.5% | 3 | 0 | +10.0% | 7 |
+| latest print Q3 FY19 (2019-03-15 to 2019-06-14) | 14 | +48.5% | +29.3% to +61.4% | 12 | 6 | +10.5% | 2 |
+| latest print Q4 FY19 (2019-06-21 to 2019-09-06) | 12 | +60.6% | +41.3% to +76.8% | 12 | 8 | +20.8% | 0 |
+| latest print Q1 FY20 (2019-09-13 to 2019-12-06) | 13 | +71.3% | +65.0% to +84.7% | 13 | 13 | +36.3% | 0 |
+| latest print Q2 FY20 (2019-12-13 to 2019-12-27) | 3 | +75.0% | +71.5% to +89.0% | 3 | 3 | +50.6% | 0 |
+3y (52 dates with one): 16 of 52 cleared, 20 beat SPY; range +15.7% to +96.8%
+1-year total returns: -11.7% to 23.3%. 2-year return less SPY: -22.7 to 38.4 points.
+Deepest fall inside the two years: -33.8% to -28.6%.
+
+## 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2020-01-03 to 2020-08-14) | 19 | +48.1% | +30.5% to +68.1% | 18 | 12 | +56.9% | 0 |
+| class RICH, legacy tier ACCUMULATE (2020-02-28 to 2020-06-12) | 5 | +58.1% | +33.9% to +70.5% | 5 | 2 | +70.7% | 0 |
+| class RICH, legacy tier BUY (2020-03-06 to 2020-03-13) | 2 | +67.0% | +66.2% to +67.0% | 2 | 2 | +78.7% | 0 |
+| class CHEAP, legacy tier BUY (2020-03-20 to 2020-03-20) | 1 | +83.8% | +83.8% to +83.8% | 1 | 0 | +86.2% | 1 |
+| class RICH, legacy tier AVOID (2020-07-02 to 2020-12-31) | 26 | +35.9% | +7.0% to +47.6% | 15 | 22 | +36.9% | 4 |
+| FY20E $2.97 (2020-01-03 to 2020-06-12) | 24 | +56.6% | +33.9% to +83.8% | 24 | 13 | +61.0% | 1 |
+| FY21E $3.08 (2020-06-18 to 2020-12-31) | 29 | +34.8% | +7.0% to +50.5% | 17 | 25 | +38.5% | 4 |
+| latest print Q2 FY20 (2020-01-03 to 2020-03-06) | 10 | +58.1% | +40.5% to +68.1% | 10 | 10 | +53.3% | 0 |
+| latest print Q3 FY20 (2020-03-13 to 2020-06-12) | 14 | +48.1% | +33.9% to +83.8% | 14 | 3 | +62.1% | 1 |
+| latest print Q4 FY20 (2020-06-18 to 2020-09-04) | 12 | +38.3% | +29.3% to +50.5% | 9 | 12 | +50.0% | 0 |
+| latest print Q1 FY21 (2020-09-11 to 2020-12-04) | 13 | +37.4% | +7.0% to +47.6% | 7 | 9 | +36.1% | 4 |
+| latest print Q2 FY21 (2020-12-11 to 2020-12-31) | 4 | +30.2% | +26.1% to +35.9% | 1 | 4 | +17.3% | 0 |
+3y (53 dates with one): 53 of 53 cleared, 53 beat SPY; range +62.1% to +140.5%
+1-year total returns: 13.4% to 73.1%. 2-year return less SPY: -16.5 to 33.6 points.
+Deepest fall inside the two years: -41.1% to -28.1%.
+
+## 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2021-01-08 to 2021-12-31) | 49 | +30.9% | +6.5% to +51.5% | 23 | 49 | +4.4% | 0 |
+| class RICH, legacy tier ACCUMULATE (2021-06-17 to 2021-06-17) | 1 | +65.2% | +65.2% to +65.2% | 1 | 1 | +7.3% | 0 |
+| class RICH, legacy tier WATCHLIST (2021-06-25 to 2021-07-02) | 2 | +54.6% | +48.8% to +54.6% | 2 | 2 | +7.1% | 0 |
+| FY21E $3.08 (2021-01-08 to 2021-06-11) | 23 | +33.0% | +23.9% to +51.5% | 13 | 23 | +9.9% | 0 |
+| FY22E $4.55 (2021-06-17 to 2021-12-31) | 29 | +28.9% | +6.5% to +65.2% | 13 | 29 | +3.8% | 0 |
+| latest print Q2 FY21 (2021-01-08 to 2021-03-05) | 9 | +44.9% | +31.2% to +51.5% | 8 | 9 | +20.8% | 0 |
+| latest print Q3 FY21 (2021-03-12 to 2021-06-11) | 14 | +30.4% | +23.9% to +35.7% | 5 | 14 | +2.7% | 0 |
+| latest print Q4 FY21 (2021-06-17 to 2021-09-10) | 13 | +37.3% | +28.1% to +65.2% | 11 | 13 | +1.9% | 0 |
+| latest print Q1 FY22 (2021-09-15 to 2021-12-03) | 12 | +23.9% | +6.5% to +35.9% | 2 | 12 | +6.7% | 0 |
+| latest print Q2 FY22 (2021-12-10 to 2021-12-31) | 4 | +21.5% | +9.8% to +24.1% | 0 | 4 | +15.5% | 0 |
+3y (52 dates with one): 49 of 52 cleared, 52 beat SPY; range +48.0% to +112.3%
+1-year total returns: -31.9% to 44.0%. 2-year return less SPY: 5.0 to 57.7 points.
+Deepest fall inside the two years: -41.1% to -31.6%.
+
+## What the labels of 2018-2021 suggest (hypotheses only)
+
+- **RICH did not hold.** It held on 39 of 208 dates. The median two-year return was +34.1%, 10.8 points ahead of SPY; 115 of the 209 dates cleared the hurdle and 142 beat SPY. No date landed at BEAR: 103 at XBULL, 102 at BULL, 4 at BASE. A model that says RICH on every date
+  but one cannot be right or wrong about timing; it says that GAAP earnings and a ten-year median multiple of 17-18x did not explain the price of these years.
+- **The tier ordered the dates although the class did not.** AVOID (159 dates) returned a median +29.2% and cleared the hurdle on 66. The 50 dates at WATCHLIST, ACCUMULATE or BUY returned +63% to +67% and cleared it on 49, all but one of them RICH.
+- **The distance to the panic floor ordered the returns, this time across the range as well.** Its rank correlation with the two-year return is -0.72 (-0.57, -0.81, -0.72 and -0.64 in 2018 to 2021), against SPY -0.31. Up to 25% above the floor 40 of 41 dates cleared the hurdle, 25-40% above it
+  49 of 59, 40-60% above it 23 of 87, beyond that 3 of 22. In 2014-2017 the same line ordered the dates inside each year only.
+- **The best stretch began when the anchor moved.** All 52 dates from 2019-06-21 to 2020-06-12, the first year on EPS of $2.97, cleared the hurdle (median +65.9%). Of the 52 dates before them, on fiscal 2017's $2.21 because fiscal 2018 was left out, 20 did (median +28.8%).
+- **The signals said nothing useful.** The proxy composite has a rank correlation of -0.46 with the two-year return and +0.12 with the return over SPY: the quarters of the best entries looked the weakest.
+- **Fiscal 2021's $4.55 held a tax benefit of about $0.76 a share.** The 29 dates on it all beat SPY (median 27 points ahead), but 13 cleared the hurdle.
+
+**What could be used from this, once tested elsewhere:** a floor distance under 25% beside a class of RICH was a good entry in this range, so the two should be read together and not the class alone. It is one stock, in a market that rose, with overlapping two-year windows (about four or five
+independent ones), and the floor distance did not order the dates across 2014-2017. It is no evidence for a rule, and it was not used in these models.

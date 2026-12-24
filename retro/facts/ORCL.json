@@ -583,6 +583,153 @@
    "title": "Oracle Corporation, Q2 FY2018 results (8-K) (accession 0001193125-17-369491)",
    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312517369491/d506986d8k.htm",
    "supports": "the Q2 FY18 print"
+  },
+  "OC84": {
+   "published": "2018-03-20",
+   "filed": "accepted 2018-03-19 16:43 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2018 results (8-K) (accession 0001564590-18-006208)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459018006208/orcl-8k_20180319.htm",
+   "supports": "the Q3 FY18 print, with the charge of the US tax law"
+  },
+  "OC85": {
+   "published": "2018-06-20",
+   "filed": "accepted 2018-06-19 16:22 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2018 results (8-K) (accession 0001564590-18-015818)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459018015818/orcl-8k_20180619.htm",
+   "supports": "the Q4 FY18 print and the fiscal 2018 figures; the first with cloud services and license support on one line"
+  },
+  "OC86": {
+   "published": "2018-06-25",
+   "filed": "accepted 2018-06-22 16:09 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2018 Form 10-K (accession 0001193125-18-201034)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312518201034/d568983d10k.htm",
+   "supports": "the FY2018 history vintage: fiscal 2014-2018; the tax charge; the business, competition and cloud sentences"
+  },
+  "OC87": {
+   "published": "2018-09-18",
+   "filed": "accepted 2018-09-17 16:32 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2019 results (8-K) (accession 0001564590-18-023209)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459018023209/orcl-8k_20180917.htm",
+   "supports": "the Q1 FY19 print"
+  },
+  "OC88": {
+   "published": "2018-12-18",
+   "filed": "accepted 2018-12-17 16:15 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q2 FY2019 results (8-K) (accession 0001564590-18-030992)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459018030992/orcl-8k_20181130.htm",
+   "supports": "the Q2 FY19 print"
+  },
+  "OC89": {
+   "published": "2019-03-15",
+   "filed": "accepted 2019-03-14 16:08 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2019 results (8-K) (accession 0001564590-19-007818)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459019007818/orcl-8k_20190314.htm",
+   "supports": "the Q3 FY19 print; the $0.24 quarterly dividend"
+  },
+  "OC90": {
+   "published": "2019-06-20",
+   "filed": "accepted 2019-06-19 16:23 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2019 results (8-K) (accession 0001564590-19-022864)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459019022864/orcl-8k_20190619.htm",
+   "supports": "the Q4 FY19 print and the fiscal 2019 figures"
+  },
+  "OC91": {
+   "published": "2019-06-24",
+   "filed": "accepted 2019-06-21 16:29 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2019 Form 10-K (accession 0001564590-19-023119)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459019023119/orcl-10k_20190531.htm",
+   "supports": "the FY2019 history vintage: fiscal 2015-2019, 2017 and 2018 restated; the business, competition and cloud sentences"
+  },
+  "OC92": {
+   "published": "2019-09-12",
+   "filed": "accepted 2019-09-11 16:51 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2020 results (8-K) (accession 0001564590-19-034522)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459019034522/orcl-8k_20190911.htm",
+   "supports": "the Q1 FY20 print"
+  },
+  "OC93": {
+   "published": "2019-12-13",
+   "filed": "accepted 2019-12-12 16:10 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q2 FY2020 results (8-K) (accession 0001564590-19-045836)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459019045836/orcl-8k_20191212.htm",
+   "supports": "the Q2 FY20 print"
+  },
+  "OC94": {
+   "published": "2020-03-13",
+   "filed": "accepted 2020-03-12 16:10 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2020 results (8-K) (accession 0001564590-20-010464)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459020010464/orcl-8k_20200312.htm",
+   "supports": "the Q3 FY20 print"
+  },
+  "OC95": {
+   "published": "2020-06-17",
+   "filed": "accepted 2020-06-16 16:17 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2020 results (8-K) (accession 0001564590-20-029533)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459020029533/orcl-8k_20200616.htm",
+   "supports": "the Q4 FY20 print and the fiscal 2020 figures"
+  },
+  "OC96": {
+   "published": "2020-06-23",
+   "filed": "accepted 2020-06-22 16:25 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2020 Form 10-K (accession 0001564590-20-030125)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459020030125/orcl-10k_20200531.htm",
+   "supports": "the FY2020 history vintage: fiscal 2016-2020; the business, competition and cloud sentences"
+  },
+  "OC97": {
+   "published": "2020-09-11",
+   "filed": "accepted 2020-09-10 16:16 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2021 results (8-K) (accession 0001564590-20-043143)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459020043143/orcl-8k_20200910.htm",
+   "supports": "the Q1 FY21 print"
+  },
+  "OC98": {
+   "published": "2020-12-11",
+   "filed": "accepted 2020-12-10 16:11 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q2 FY2021 results (8-K) (accession 0001564590-20-056722)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459020056722/orcl-8k_20201210.htm",
+   "supports": "the Q2 FY21 print"
+  },
+  "OC99": {
+   "published": "2021-03-11",
+   "filed": "accepted 2021-03-10 16:11 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2021 results (8-K) (accession 0001564590-21-012058)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459021012058/orcl-8k_20210310.htm",
+   "supports": "the Q3 FY21 print, with a one-time tax benefit; the $0.32 quarterly dividend"
+  },
+  "OC100": {
+   "published": "2021-06-16",
+   "filed": "accepted 2021-06-15 16:16 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2021 results (8-K) (accession 0001564590-21-032994)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459021032994/orcl-8k_20210615.htm",
+   "supports": "the Q4 FY21 print and the fiscal 2021 figures"
+  },
+  "OC101": {
+   "published": "2021-06-22",
+   "filed": "accepted 2021-06-21 16:10 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2021 Form 10-K (accession 0001564590-21-033616)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459021033616/orcl-10k_20210531.htm",
+   "supports": "the FY2021 history vintage: fiscal 2019-2021; the business, competition and cloud sentences"
+  },
+  "OC102": {
+   "published": "2021-09-14",
+   "filed": "accepted 2021-09-13 16:15 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q1 FY2022 results (8-K) (accession 0001564590-21-047736)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459021047736/orcl-8k_20210913.htm",
+   "supports": "the Q1 FY22 print"
+  },
+  "OC103": {
+   "published": "2021-12-10",
+   "filed": "accepted 2021-12-09 16:22 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q2 FY2022 results (8-K) (accession 0001564590-21-059893)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459021059893/orcl-8k_20211209.htm",
+   "supports": "the Q2 FY22 print, with a litigation charge"
+  },
+  "OC104": {
+   "published": "2021-12-21",
+   "filed": "accepted 2021-12-20 17:09 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, 8-K on the Cerner merger agreement (accession 0001193125-21-362532)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312521362532/d276733d8k.htm",
+   "supports": "the agreed purchase of Cerner"
   }
  },
  "rule_t": {
@@ -2820,6 +2967,738 @@
     "ECOMMERCE": "is out of scope: the FY2017 10-K names retail only as an industry its products serve, and ecommerce only for one of its own applications ('to help sales teams, channels and ecommerce sites sell faster, more easily and more accurately')",
     "STREAMING": "is out of scope: the FY2017 10-K uses the word only of data ('unstructured, streaming and structured data')",
     "ENERGY_TRANSITION": "is out of scope: the FY2017 10-K names 'the effects of climate change (such as sea level rise, drought, flooding, wildfires and increased storm sensitivity)' only as a risk to its operations, and Oracle holds no oil, gas or coal reserves"
+   }
+  },
+  {
+   "published": "2018-06-25",
+   "doc": "FY2018 Form 10-K",
+   "sources": [
+    "OC86",
+    "OC81",
+    "OC73",
+    "OC68",
+    "OC61",
+    "OC54"
+   ],
+   "fy_label": "FY18",
+   "company": "Oracle Corporation",
+   "exchange": "NYSE",
+   "symbol": "ORCL",
+   "listing_quote": "Our common stock is traded on the New York Stock Exchange under the symbol “ORCL",
+   "business_line": "cloud services and software (database, middleware, applications), hardware and related services",
+   "eps_normalized": {
+    "2009": 1.09,
+    "2010": 1.21,
+    "2011": 1.67,
+    "2012": 1.96,
+    "2013": 2.26,
+    "2014": 2.38,
+    "2015": 2.21,
+    "2016": 2.07,
+    "2017": 2.21
+   },
+   "revenue_usd_b": {
+    "2009": 23.252,
+    "2010": 26.82,
+    "2011": 35.622,
+    "2012": 37.121,
+    "2013": 37.18,
+    "2014": 38.275,
+    "2015": 38.226,
+    "2016": 37.047,
+    "2017": 37.728,
+    "2018": 39.831
+   },
+   "diluted_shares_m": {
+    "2009": 5130.0,
+    "2010": 5073.0,
+    "2011": 5128.0,
+    "2012": 5095.0,
+    "2013": 4844.0,
+    "2014": 4604.0,
+    "2015": 4503.0,
+    "2016": 4305.0,
+    "2017": 4217.0,
+    "2018": 4238.0
+   },
+   "year_sources": {
+    "2009": "OC54",
+    "2010": "OC61",
+    "2011": "OC68",
+    "2012": "OC73",
+    "2013": "OC81",
+    "2014": "OC86",
+    "2015": "OC86",
+    "2016": "OC86",
+    "2017": "OC86",
+    "2018": "OC86"
+   },
+   "normalization": "GAAP diluted EPS, fiscal years to May 31; fiscal 2018 left out: its $0.90 GAAP holds a net charge of $7.0 billion from the US tax law of December 2017, more than the year's net income, and no filing prints an EPS without that charge alone",
+   "pe_window_start": null,
+   "excluded": {},
+   "eps_excluded": {
+    "2018": {
+     "source": "OC86",
+     "eps_printed": 0.9,
+     "note": "its $0.90 GAAP holds a net charge of $7.0 billion from the US tax law of December 2017, more than the year's net income, and no filing prints an EPS without that charge alone"
+    }
+   },
+   "one_off_test": {
+    "2009": {
+     "source": "OC26",
+     "listed_items_m": -234.0,
+     "pretax_income_m": 7834.0
+    },
+    "2010": {
+     "source": "OC36",
+     "listed_items_m": -776.0,
+     "pretax_income_m": 8243.0
+    },
+    "2011": {
+     "source": "OC41",
+     "listed_items_m": -695.0,
+     "pretax_income_m": 11411.0
+    },
+    "2012": {
+     "source": "OC48",
+     "listed_items_m": -351.0,
+     "pretax_income_m": 12962.0
+    },
+    "2013": {
+     "source": "OC54",
+     "listed_items_m": 252.0,
+     "pretax_income_m": 13898.0
+    },
+    "2014": {
+     "source": "OC61",
+     "listed_items_m": -224.0,
+     "pretax_income_m": 13704.0
+    },
+    "2015": {
+     "source": "OC68",
+     "listed_items_m": -418.0,
+     "pretax_income_m": 12834.0
+    },
+    "2016": {
+     "source": "OC73",
+     "listed_items_m": -500.0,
+     "pretax_income_m": 11442.0
+    },
+    "2017": {
+     "source": "OC81",
+     "listed_items_m": -566.0,
+     "pretax_income_m": 11517.0
+    },
+    "2018": {
+     "source": "OC86",
+     "listed_items_m": -640.0,
+     "pretax_income_m": 12891.0,
+     "net_income_m": 3825.0,
+     "tax_item_m": -7000,
+     "reported_over_without": 0.353
+    }
+   },
+   "prev_fy_sales_growth": 5.6,
+   "prev_fy_pretax_margin": 32.36,
+   "prev_fy_pretax_margin_note": "income before provision for income taxes, $12,891M on $39,831M of revenue",
+   "tax_rate": 0.7033,
+   "tax_note": "$9,066M on the same income, that charge included (OC86)",
+   "groups": [
+    [
+     "Cloud services, support",
+     26254.0,
+     10.3
+    ],
+    [
+     "Licenses",
+     6190.0,
+     -3.6
+    ],
+    [
+     "Hardware",
+     3993.0,
+     -3.8
+    ],
+    [
+     "Services",
+     3394.0,
+     1.1
+    ]
+   ],
+   "groups_basis": "FY18 revenue by line, $M (OC86)",
+   "consulting_m": 3394.0,
+   "consulting_share_pct": 8.5,
+   "consulting_label": "services, consulting among them, were",
+   "why": "CYCLICAL, on the FY2018 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'Oracle Corporation provides products and services that address all aspects of corporate information technology (IT) environments—applications, platform and infrastructure'; on its competition: 'Our enterprise cloud license and on-premise license, and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Amazon.com, Inc., Microsoft Corporation'",
+   "trigger_tail": "Economic conditions\n  'can adversely affect' its 'revenue growth and profitability', by the company's own account.",
+   "cloud": {
+    "doc": "FY2018 10-K",
+    "risk_quote": "Our enterprise cloud license and on-premise license, and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Amazon.com, Inc., Microsoft Corporation",
+    "adoption_quote": "the adoption of cloud-based IT offerings including SaaS, PaaS and IaaS offerings",
+    "price_quote": "the increasing prevalence of cloud delivery models offered by us and our competitors may unfavorably impact the pricing of our other cloud and license, hardware and services offerings, in particular our IaaS offerings, which could reduce our revenues and profitability",
+    "own_quote": "Our Oracle Cloud offerings provide a comprehensive and fully integrated stack of applications, platform, compute, storage and networking services in all three primary layers of the cloud: Software as a Service (SaaS), Platform as a Service (PaaS) and Infrastructure as a Service (IaaS)."
+   },
+   "theme_reads": {
+    "ECOMMERCE": "is out of scope: the FY2018 10-K names retail only as an industry its products serve and never uses the word e-commerce",
+    "STREAMING": "is out of scope: the FY2018 10-K uses the word only of data ('unstructured, streaming and structured data')",
+    "ENERGY_TRANSITION": "is out of scope: the FY2018 10-K names 'the effects of climate change (such as sea level rise, drought, flooding, wildfires and increased storm sensitivity)' as a risk to its operations and speaks of 'the energy intensity and energy mix for our data center operations'; Oracle holds no oil, gas or coal reserves"
+   }
+  },
+  {
+   "published": "2019-06-24",
+   "doc": "FY2019 Form 10-K",
+   "sources": [
+    "OC91",
+    "OC86",
+    "OC81",
+    "OC73",
+    "OC68",
+    "OC61"
+   ],
+   "fy_label": "FY19",
+   "company": "Oracle Corporation",
+   "exchange": "NYSE",
+   "symbol": "ORCL",
+   "listing_quote": "Our common stock is traded on the New York Stock Exchange under the symbol “ORCL",
+   "business_line": "cloud services and software (database, middleware, applications), hardware and related services",
+   "eps_normalized": {
+    "2010": 1.21,
+    "2011": 1.67,
+    "2012": 1.96,
+    "2013": 2.26,
+    "2014": 2.38,
+    "2015": 2.21,
+    "2016": 2.07,
+    "2017": 2.24,
+    "2019": 2.97
+   },
+   "revenue_usd_b": {
+    "2010": 26.82,
+    "2011": 35.622,
+    "2012": 37.121,
+    "2013": 37.18,
+    "2014": 38.275,
+    "2015": 38.226,
+    "2016": 37.047,
+    "2017": 37.792,
+    "2018": 39.383,
+    "2019": 39.506
+   },
+   "diluted_shares_m": {
+    "2010": 5073.0,
+    "2011": 5128.0,
+    "2012": 5095.0,
+    "2013": 4844.0,
+    "2014": 4604.0,
+    "2015": 4503.0,
+    "2016": 4305.0,
+    "2017": 4217.0,
+    "2018": 4238.0,
+    "2019": 3732.0
+   },
+   "year_sources": {
+    "2010": "OC61",
+    "2011": "OC68",
+    "2012": "OC73",
+    "2013": "OC81",
+    "2014": "OC86",
+    "2015": "OC91",
+    "2016": "OC91",
+    "2017": "OC91",
+    "2018": "OC91",
+    "2019": "OC91"
+   },
+   "normalization": "GAAP diluted EPS, fiscal years to May 31; fiscal 2018 left out: its $0.85 GAAP holds a net charge of $7.0 billion from the US tax law of December 2017, more than the year's net income, and no filing prints an EPS without that charge alone",
+   "pe_window_start": null,
+   "excluded": {},
+   "eps_excluded": {
+    "2018": {
+     "source": "OC86",
+     "eps_printed": 0.85,
+     "note": "its $0.85 GAAP holds a net charge of $7.0 billion from the US tax law of December 2017, more than the year's net income, and no filing prints an EPS without that charge alone"
+    }
+   },
+   "one_off_test": {
+    "2010": {
+     "source": "OC36",
+     "listed_items_m": -776.0,
+     "pretax_income_m": 8243.0
+    },
+    "2011": {
+     "source": "OC41",
+     "listed_items_m": -695.0,
+     "pretax_income_m": 11411.0
+    },
+    "2012": {
+     "source": "OC48",
+     "listed_items_m": -351.0,
+     "pretax_income_m": 12962.0
+    },
+    "2013": {
+     "source": "OC54",
+     "listed_items_m": 252.0,
+     "pretax_income_m": 13898.0
+    },
+    "2014": {
+     "source": "OC61",
+     "listed_items_m": -224.0,
+     "pretax_income_m": 13704.0
+    },
+    "2015": {
+     "source": "OC68",
+     "listed_items_m": -418.0,
+     "pretax_income_m": 12834.0
+    },
+    "2016": {
+     "source": "OC73",
+     "listed_items_m": -500.0,
+     "pretax_income_m": 11442.0
+    },
+    "2017": {
+     "source": "OC81",
+     "listed_items_m": -566.0,
+     "pretax_income_m": 11517.0
+    },
+    "2018": {
+     "source": "OC86",
+     "listed_items_m": -640.0,
+     "pretax_income_m": 12891.0,
+     "net_income_m": 3825.0,
+     "tax_item_m": -7000,
+     "reported_over_without": 0.353
+    },
+    "2019": {
+     "source": "OC91",
+     "listed_items_m": -487.0,
+     "pretax_income_m": 12268.0,
+     "net_income_m": 11083.0,
+     "tax_item_m": 389,
+     "reported_over_without": 1.036
+    }
+   },
+   "prev_fy_sales_growth": 0.3,
+   "prev_fy_pretax_margin": 31.05,
+   "prev_fy_pretax_margin_note": "income before provision for income taxes, $12,268M on $39,506M of revenue",
+   "tax_rate": 0.0966,
+   "tax_note": "$1,185M on the same income (OC91)",
+   "groups": [
+    [
+     "Cloud services, support",
+     26707.0,
+     1.8
+    ],
+    [
+     "Licenses",
+     5855.0,
+     1.4
+    ],
+    [
+     "Hardware",
+     3704.0,
+     -7.3
+    ],
+    [
+     "Services",
+     3240.0,
+     -4.6
+    ]
+   ],
+   "groups_basis": "FY19 revenue by line, $M (OC91)",
+   "consulting_m": 3240.0,
+   "consulting_share_pct": 8.2,
+   "consulting_label": "services, consulting among them, were",
+   "why": "CYCLICAL, on the FY2019 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'Oracle provides products and services that address enterprise information technology (IT) environments'; on its competition: 'Our enterprise cloud license and on-premise license, and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Amazon.com, Inc., Microsoft Corporation'",
+   "trigger_tail": "Economic conditions\n  'can adversely affect' its 'revenue growth and profitability', by the company's own account.",
+   "cloud": {
+    "doc": "FY2019 10-K",
+    "risk_quote": "Our enterprise cloud license and on-premise license, and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Amazon.com, Inc., Microsoft Corporation",
+    "adoption_quote": "the adoption of cloud-based IT offerings including SaaS and IaaS offerings",
+    "price_quote": "the increasing prevalence of cloud delivery models offered by us and our competitors may unfavorably impact the pricing of our other cloud and license, hardware and services offerings, and we may also incur increased cloud delivery expenses as we expand our cloud operations and update our infrastructure, all of which could reduce our revenues and/or profitability",
+    "own_quote": "cloud services revenues, which provide customers access to Oracle Cloud applications and infrastructure technologies via cloud-based deployment models"
+   },
+   "theme_reads": {
+    "ECOMMERCE": "is out of scope: the FY2019 10-K names retail only as an industry its products serve and never uses the word e-commerce",
+    "STREAMING": "is out of scope: the FY2019 10-K uses the word only of data ('unstructured, streaming and structured data')",
+    "ENERGY_TRANSITION": "is out of scope: the FY2019 10-K names 'the effects of climate change (such as sea level rise, drought, flooding, wildfires and increased storm sensitivity)' as a risk to its operations and speaks of 'the energy intensity and energy mix for our data center operations'; Oracle holds no oil, gas or coal reserves",
+    "EV": "is out of scope: the FY2019 10-K names vehicles only among the things Oracle leases ('facilities, land, data centers and vehicles')"
+   },
+   "restated": {
+    "2017": {
+     "eps_printed": 2.24,
+     "revenue_usd_b": 37.792
+    },
+    "2018": {
+     "eps_printed": 0.85,
+     "revenue_usd_b": 39.383
+    }
+   }
+  },
+  {
+   "published": "2020-06-23",
+   "doc": "FY2020 Form 10-K",
+   "sources": [
+    "OC96",
+    "OC91",
+    "OC86",
+    "OC81",
+    "OC73",
+    "OC68"
+   ],
+   "fy_label": "FY20",
+   "company": "Oracle Corporation",
+   "exchange": "NYSE",
+   "symbol": "ORCL",
+   "listing_quote": "Our common stock is traded on the New York Stock Exchange under the symbol “ORCL",
+   "business_line": "cloud services and software (database, middleware, applications), hardware and related services",
+   "eps_normalized": {
+    "2011": 1.67,
+    "2012": 1.96,
+    "2013": 2.26,
+    "2014": 2.38,
+    "2015": 2.21,
+    "2016": 2.07,
+    "2017": 2.24,
+    "2019": 2.97,
+    "2020": 3.08
+   },
+   "revenue_usd_b": {
+    "2011": 35.622,
+    "2012": 37.121,
+    "2013": 37.18,
+    "2014": 38.275,
+    "2015": 38.226,
+    "2016": 37.047,
+    "2017": 37.792,
+    "2018": 39.383,
+    "2019": 39.506,
+    "2020": 39.068
+   },
+   "diluted_shares_m": {
+    "2011": 5128.0,
+    "2012": 5095.0,
+    "2013": 4844.0,
+    "2014": 4604.0,
+    "2015": 4503.0,
+    "2016": 4305.0,
+    "2017": 4217.0,
+    "2018": 4238.0,
+    "2019": 3732.0,
+    "2020": 3294.0
+   },
+   "year_sources": {
+    "2011": "OC68",
+    "2012": "OC73",
+    "2013": "OC81",
+    "2014": "OC86",
+    "2015": "OC91",
+    "2016": "OC96",
+    "2017": "OC96",
+    "2018": "OC96",
+    "2019": "OC96",
+    "2020": "OC96"
+   },
+   "normalization": "GAAP diluted EPS, fiscal years to May 31; fiscal 2018 left out: its $0.85 GAAP holds a net charge of $7.0 billion from the US tax law of December 2017, more than the year's net income, and no filing prints an EPS without that charge alone",
+   "pe_window_start": null,
+   "excluded": {},
+   "eps_excluded": {
+    "2018": {
+     "source": "OC86",
+     "eps_printed": 0.85,
+     "note": "its $0.85 GAAP holds a net charge of $7.0 billion from the US tax law of December 2017, more than the year's net income, and no filing prints an EPS without that charge alone"
+    }
+   },
+   "one_off_test": {
+    "2011": {
+     "source": "OC41",
+     "listed_items_m": -695.0,
+     "pretax_income_m": 11411.0
+    },
+    "2012": {
+     "source": "OC48",
+     "listed_items_m": -351.0,
+     "pretax_income_m": 12962.0
+    },
+    "2013": {
+     "source": "OC54",
+     "listed_items_m": 252.0,
+     "pretax_income_m": 13898.0
+    },
+    "2014": {
+     "source": "OC61",
+     "listed_items_m": -224.0,
+     "pretax_income_m": 13704.0
+    },
+    "2015": {
+     "source": "OC68",
+     "listed_items_m": -418.0,
+     "pretax_income_m": 12834.0
+    },
+    "2016": {
+     "source": "OC73",
+     "listed_items_m": -500.0,
+     "pretax_income_m": 11442.0
+    },
+    "2017": {
+     "source": "OC81",
+     "listed_items_m": -566.0,
+     "pretax_income_m": 11517.0
+    },
+    "2018": {
+     "source": "OC86",
+     "listed_items_m": -640.0,
+     "pretax_income_m": 12891.0,
+     "net_income_m": 3825.0,
+     "tax_item_m": -7000,
+     "reported_over_without": 0.353
+    },
+    "2019": {
+     "source": "OC91",
+     "listed_items_m": -487.0,
+     "pretax_income_m": 12268.0,
+     "net_income_m": 11083.0,
+     "tax_item_m": 389,
+     "reported_over_without": 1.036
+    },
+    "2020": {
+     "source": "OC96",
+     "listed_items_m": -306.0,
+     "pretax_income_m": 12063.0,
+     "net_income_m": 10135.0
+    }
+   },
+   "prev_fy_sales_growth": -1.1,
+   "prev_fy_pretax_margin": 30.88,
+   "prev_fy_pretax_margin_note": "income before provision for income taxes, $12,063M on $39,068M of revenue",
+   "tax_rate": 0.1598,
+   "tax_note": "$1,928M on the same income (OC96)",
+   "groups": [
+    [
+     "Cloud services, support",
+     27392.0,
+     2.6
+    ],
+    [
+     "Licenses",
+     5127.0,
+     -12.4
+    ],
+    [
+     "Hardware",
+     3443.0,
+     -7.0
+    ],
+    [
+     "Services",
+     3106.0,
+     -4.1
+    ]
+   ],
+   "groups_basis": "FY20 revenue by line, $M (OC96)",
+   "consulting_m": 3106.0,
+   "consulting_share_pct": 8.0,
+   "consulting_label": "services, consulting among them, were",
+   "why": "CYCLICAL, on the FY2020 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'Oracle provides products and services that address enterprise information technology (IT) environments'; on its competition: 'Our enterprise cloud, license and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Amazon.com, Inc., Microsoft Corporation'",
+   "trigger_tail": "Economic conditions\n  'can adversely affect' its 'revenue growth and profitability', by the company's own account.",
+   "cloud": {
+    "doc": "FY2020 10-K",
+    "risk_quote": "Our enterprise cloud, license and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Amazon.com, Inc., Microsoft Corporation",
+    "adoption_quote": "market adoption of cloud-based IT offerings including SaaS and IaaS offerings",
+    "price_quote": "the increasing prevalence of cloud delivery models offered by us and our competitors may unfavorably impact the pricing of our other cloud and license, hardware and services offerings, and we may also incur increased cloud delivery expenses as we expand our cloud operations and update our infrastructure, all of which could reduce our revenues and/or profitability",
+    "own_quote": "cloud services revenues, which provide customers access to Oracle Cloud applications and infrastructure technologies via cloud-based deployment models"
+   },
+   "theme_reads": {
+    "ECOMMERCE": "is out of scope: the FY2020 10-K names retail only as an industry its products serve and never uses the word e-commerce",
+    "STREAMING": "is out of scope: the FY2020 10-K uses the word only of data ('unstructured, streaming and structured data')",
+    "ENERGY_TRANSITION": "is out of scope: the FY2020 10-K names 'the effects of climate change (such as sea level rise, drought, flooding, wildfires and increased storm sensitivity)' as a risk to its operations and speaks of 'the greenhouse gas emissions and energy mix for our data center operations'; Oracle holds no oil, gas or coal reserves",
+    "EV": "is out of scope: the FY2020 10-K names vehicles only among the things Oracle leases ('facilities, data centers and vehicles')",
+    "CRYPTO": "is out of scope: the FY2020 10-K names no cryptocurrency, and blockchain only as a technology in its own products; Oracle is no bank, exchange or payments network"
+   }
+  },
+  {
+   "published": "2021-06-22",
+   "doc": "FY2021 Form 10-K",
+   "sources": [
+    "OC101",
+    "OC96",
+    "OC91",
+    "OC86",
+    "OC81",
+    "OC73"
+   ],
+   "fy_label": "FY21",
+   "company": "Oracle Corporation",
+   "exchange": "NYSE",
+   "symbol": "ORCL",
+   "listing_quote": "Our common stock is traded on the New York Stock Exchange under the symbol “ORCL",
+   "business_line": "cloud services and software (database, middleware, applications), hardware and related services",
+   "eps_normalized": {
+    "2012": 1.96,
+    "2013": 2.26,
+    "2014": 2.38,
+    "2015": 2.21,
+    "2016": 2.07,
+    "2017": 2.24,
+    "2019": 2.97,
+    "2020": 3.08,
+    "2021": 4.55
+   },
+   "revenue_usd_b": {
+    "2012": 37.121,
+    "2013": 37.18,
+    "2014": 38.275,
+    "2015": 38.226,
+    "2016": 37.047,
+    "2017": 37.792,
+    "2018": 39.383,
+    "2019": 39.506,
+    "2020": 39.068,
+    "2021": 40.479
+   },
+   "diluted_shares_m": {
+    "2012": 5095.0,
+    "2013": 4844.0,
+    "2014": 4604.0,
+    "2015": 4503.0,
+    "2016": 4305.0,
+    "2017": 4217.0,
+    "2018": 4238.0,
+    "2019": 3732.0,
+    "2020": 3294.0,
+    "2021": 3022.0
+   },
+   "year_sources": {
+    "2012": "OC73",
+    "2013": "OC81",
+    "2014": "OC86",
+    "2015": "OC91",
+    "2016": "OC96",
+    "2017": "OC96",
+    "2018": "OC96",
+    "2019": "OC101",
+    "2020": "OC101",
+    "2021": "OC101"
+   },
+   "normalization": "GAAP diluted EPS, fiscal years to May 31; fiscal 2018 left out: its $0.85 GAAP holds a net charge of $7.0 billion from the US tax law of December 2017, more than the year's net income, and no filing prints an EPS without that charge alone",
+   "pe_window_start": null,
+   "excluded": {},
+   "eps_excluded": {
+    "2018": {
+     "source": "OC86",
+     "eps_printed": 0.85,
+     "note": "its $0.85 GAAP holds a net charge of $7.0 billion from the US tax law of December 2017, more than the year's net income, and no filing prints an EPS without that charge alone"
+    }
+   },
+   "one_off_test": {
+    "2012": {
+     "source": "OC48",
+     "listed_items_m": -351.0,
+     "pretax_income_m": 12962.0
+    },
+    "2013": {
+     "source": "OC54",
+     "listed_items_m": 252.0,
+     "pretax_income_m": 13898.0
+    },
+    "2014": {
+     "source": "OC61",
+     "listed_items_m": -224.0,
+     "pretax_income_m": 13704.0
+    },
+    "2015": {
+     "source": "OC68",
+     "listed_items_m": -418.0,
+     "pretax_income_m": 12834.0
+    },
+    "2016": {
+     "source": "OC73",
+     "listed_items_m": -500.0,
+     "pretax_income_m": 11442.0
+    },
+    "2017": {
+     "source": "OC81",
+     "listed_items_m": -566.0,
+     "pretax_income_m": 11517.0
+    },
+    "2018": {
+     "source": "OC86",
+     "listed_items_m": -640.0,
+     "pretax_income_m": 12891.0,
+     "net_income_m": 3825.0,
+     "tax_item_m": -7000,
+     "reported_over_without": 0.353
+    },
+    "2019": {
+     "source": "OC91",
+     "listed_items_m": -487.0,
+     "pretax_income_m": 12268.0,
+     "net_income_m": 11083.0,
+     "tax_item_m": 389,
+     "reported_over_without": 1.036
+    },
+    "2020": {
+     "source": "OC96",
+     "listed_items_m": -306.0,
+     "pretax_income_m": 12063.0,
+     "net_income_m": 10135.0
+    },
+    "2021": {
+     "source": "OC101",
+     "listed_items_m": -569.0,
+     "pretax_income_m": 12999.0,
+     "net_income_m": 13746.0,
+     "tax_item_m": 2300,
+     "reported_over_without": 1.201
+    }
+   },
+   "prev_fy_sales_growth": 3.6,
+   "prev_fy_pretax_margin": 32.11,
+   "prev_fy_pretax_margin_note": "income before provision for income taxes, $12,999M on $40,479M of revenue",
+   "tax_rate": -0.0575,
+   "tax_note": "a net benefit of $747M on the same income (OC101)",
+   "groups": [
+    [
+     "Cloud services, support",
+     28700.0,
+     4.8
+    ],
+    [
+     "Licenses",
+     5399.0,
+     5.3
+    ],
+    [
+     "Hardware",
+     3359.0,
+     -2.4
+    ],
+    [
+     "Services",
+     3021.0,
+     -2.7
+    ]
+   ],
+   "groups_basis": "FY21 revenue by line, $M (OC101)",
+   "consulting_m": 3021.0,
+   "consulting_share_pct": 7.5,
+   "consulting_label": "services, consulting among them, were",
+   "why": "CYCLICAL, on the FY2021 10-K's own words: it speaks of 'the seasonality and cyclicality of our revenues, expenses and margins' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'Oracle provides products and services that address enterprise information technology (IT) environments'; on its competition: 'Our enterprise cloud, license and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Amazon.com, Inc., Microsoft Corporation'",
+   "trigger_tail": "Economic conditions\n  'can adversely affect' its 'revenue growth and profitability', by the company's own account.",
+   "cloud": {
+    "doc": "FY2021 10-K",
+    "risk_quote": "Our enterprise cloud, license and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Amazon.com, Inc., Microsoft Corporation",
+    "adoption_quote": "market adoption of cloud-based IT offerings including SaaS and IaaS offerings",
+    "price_quote": "the increasing prevalence of cloud delivery models offered by us and our competitors may unfavorably impact the pricing of our other cloud and license, hardware and services offerings, and we may also incur increased cloud delivery expenses as we expand our cloud operations and update our infrastructure, all of which could reduce our revenues and/or profitability",
+    "own_quote": "cloud services revenues, which provide customers access to Oracle Cloud applications and infrastructure technologies via cloud-based deployment models"
+   },
+   "theme_reads": {
+    "ECOMMERCE": "is out of scope: the FY2021 10-K names retail only as an industry its products serve and never uses the word e-commerce",
+    "STREAMING": "is out of scope: the FY2021 10-K never uses the word, and Oracle holds no television network",
+    "ENERGY_TRANSITION": "is out of scope: the FY2021 10-K names 'the effects of climate change (such as sea level rise, drought, flooding, wildfires and increased storm sensitivity)' as a risk to its operations and speaks of 'the greenhouse gas emissions and energy mix for our data center operations'; Oracle holds no oil, gas or coal reserves",
+    "EV": "is out of scope: the FY2021 10-K names vehicles only among the things Oracle leases ('facilities, data centers and vehicles'), and automotive as an industry its applications serve",
+    "CRYPTO": "is out of scope: the FY2021 10-K names no cryptocurrency, and blockchain only as a technology in its own products; Oracle is no bank, exchange or payments network"
+   },
+   "eps_item": {
+    "2021": ", a one-time net tax benefit of $2.3 billion included"
    }
   }
  ],
@@ -5471,6 +6350,939 @@
    ],
    "lic_scope": "cloud services",
    "hw_name": "hardware"
+  },
+  {
+   "quarter": "Q3 FY18",
+   "fy": 2018,
+   "q": 3,
+   "published": "2018-03-20",
+   "source": "OC84",
+   "release": "2018-03-19",
+   "release_time": "8-K accepted 2018-03-19 16:43 ET, after the close: counted from the next trading day, so public before the open of 2018-03-20",
+   "raw": {
+    "lic_m": 2954.0,
+    "lic_prior_m": 2603.0,
+    "sup_m": 5027.0,
+    "sup_prior_m": 4762.0,
+    "rev_m": 9771.0,
+    "rev_prior_m": 9205.0,
+    "op_m": 3410.0,
+    "op_prior_m": 2959.0,
+    "def_m": 8003.0,
+    "def_prior_m": 7388.0
+   },
+   "sales_b": 9.771,
+   "sales_pct": 6.1,
+   "sales_cc_pct": 2.0,
+   "lic_pct": 13.5,
+   "lic_cc_pct": -6.0,
+   "sup_pct": 5.6,
+   "sup_cc_pct": 1.0,
+   "svc_pct": -2.0,
+   "def_pct": 8.3,
+   "op_margin": 34.9,
+   "op_margin_bp": 275.4,
+   "eps_q": -0.98,
+   "eps_q_prior": 0.53,
+   "eps_non_gaap": 0.83,
+   "eps_non_gaap_prior": 0.69,
+   "hw_m": 994.0,
+   "hw_prior_m": 1028.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $394M of amortization of intangible assets, $3M acquisition related and $91M of restructuring; the provision for income taxes, the release says, 'includes the impact of the U.S. 2017 Tax Cuts and Jobs Act, which was signed into law during our third quarter of fiscal 2018'",
+   "diluted_shares_m": 4122.0,
+   "net_debt_m": -9740.0,
+   "net_debt_date": "February 28, 2018",
+   "buyback_note": "$6,421M of common stock repurchased in the first nine months of FY18",
+   "outlook": "During FY17, I forecast double-digit non-GAAP earnings per share growth for FY18",
+   "next_print": "Q4 FY18 results (the next quarterly release)",
+   "lic_parts": [
+    [
+     "new licenses",
+     1388.0,
+     1414.0,
+     -6.0
+    ],
+    [
+     "all cloud services",
+     1566.0,
+     1189.0,
+     29.0
+    ]
+   ],
+   "cloud_lines": [
+    [
+     "cloud software services (SaaS)",
+     1151.0,
+     865.0,
+     31.0
+    ],
+    [
+     "cloud platform and infrastructure services",
+     415.0,
+     324.0,
+     24.0
+    ]
+   ],
+   "lic_scope": "cloud services"
+  },
+  {
+   "quarter": "Q4 FY18",
+   "fy": 2018,
+   "q": 4,
+   "published": "2018-06-20",
+   "source": "OC85",
+   "release": "2018-06-19",
+   "release_time": "8-K accepted 2018-06-19 16:22 ET, after the close: counted from the next trading day, so public before the open of 2018-06-20",
+   "raw": {
+    "lic_m": 2483.0,
+    "lic_prior_m": 2626.0,
+    "sup_m": 6770.0,
+    "sup_prior_m": 6258.0,
+    "rev_m": 11251.0,
+    "rev_prior_m": 10892.0,
+    "op_m": 4380.0,
+    "op_prior_m": 4073.0,
+    "def_m": 8429.0,
+    "def_prior_m": 8233.0
+   },
+   "sales_b": 11.251,
+   "sales_pct": 3.3,
+   "sales_cc_pct": 2.0,
+   "lic_pct": -5.4,
+   "lic_cc_pct": -6.0,
+   "sup_pct": 8.2,
+   "sup_cc_pct": 6.0,
+   "svc_pct": -1.2,
+   "def_pct": 2.4,
+   "op_margin": 38.93,
+   "op_margin_bp": 153.5,
+   "eps_q": 0.82,
+   "eps_q_prior": 0.76,
+   "eps_non_gaap": 0.99,
+   "eps_non_gaap_prior": 0.89,
+   "hw_m": 1115.0,
+   "hw_prior_m": 1114.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $415M of amortization of intangible assets, $20M acquisition related and $81M of restructuring",
+   "diluted_shares_m": 4149.0,
+   "net_debt_m": -6642.0,
+   "net_debt_date": "May 31, 2018",
+   "buyback_note": "$11,347M of common stock repurchased in FY18",
+   "outlook": "Last year, I forecast double-digit non-GAAP earnings per share growth for FY18 and we delivered 14% growth this year, largely driven by strong growth in our cloud businesses",
+   "next_print": "Q1 FY19 results (the next quarterly release)",
+   "lic_scope": "licenses",
+   "fy_actual": {
+    "fy": 2018,
+    "fy_label": "FY18",
+    "eps_normalized": null,
+    "revenue_usd_b": 39.831,
+    "diluted_shares_m": 4238.0,
+    "sales_growth": 5.6,
+    "pretax_margin": 32.36,
+    "pretax_margin_note": "income before provision for income taxes, $12,891M on $39,831M of revenue",
+    "tax_rate": 0.7033,
+    "tax_note": "$9,066M on the same income, that charge included",
+    "groups": [
+     [
+      "Cloud services, support",
+      26254.0,
+      10.3
+     ],
+     [
+      "Licenses",
+      6190.0,
+      -3.6
+     ],
+     [
+      "Hardware",
+      3993.0,
+      -3.8
+     ],
+     [
+      "Services",
+      3394.0,
+      1.1
+     ]
+    ],
+    "groups_basis": "FY18 revenue by line, $M (OC85)",
+    "eps_excluded": {
+     "source": "OC85",
+     "eps_printed": 0.9,
+     "net_income_m": 3825.0,
+     "charge_m": 7000,
+     "quote": "For the three months and year ended May 31, 2018, we recorded a charge of $88 million and $7 billion, respectively, related to our preliminary assessment of the one-time effects of the Act",
+     "note": "its $0.90 GAAP holds a charge of $7 billion from the US tax law of December 2017, more than the year's net income of $3,825M, and no filing prints an EPS without that charge alone"
+    }
+   }
+  },
+  {
+   "quarter": "Q1 FY19",
+   "fy": 2019,
+   "q": 1,
+   "published": "2018-09-18",
+   "source": "OC87",
+   "release": "2018-09-17",
+   "release_time": "8-K accepted 2018-09-17 16:32 ET, after the close: counted from the next trading day, so public before the open of 2018-09-18",
+   "raw": {
+    "lic_m": 867.0,
+    "lic_prior_m": 894.0,
+    "sup_m": 6609.0,
+    "sup_prior_m": 6407.0,
+    "rev_m": 9193.0,
+    "rev_prior_m": 9104.0,
+    "op_m": 2778.0,
+    "op_prior_m": 2749.0,
+    "def_m": 10349.0,
+    "def_prior_m": 10269.0
+   },
+   "sales_b": 9.193,
+   "sales_pct": 1.0,
+   "sales_cc_pct": 2.0,
+   "lic_pct": -3.0,
+   "lic_cc_pct": 0.0,
+   "sup_pct": 3.2,
+   "sup_cc_pct": 4.0,
+   "svc_pct": -5.5,
+   "def_pct": 0.8,
+   "op_margin": 30.22,
+   "op_margin_bp": 2.3,
+   "eps_q": 0.57,
+   "eps_q_prior": 0.5,
+   "eps_non_gaap": 0.71,
+   "eps_non_gaap_prior": 0.61,
+   "hw_m": 904.0,
+   "hw_prior_m": 943.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $434M of amortization of intangible assets, $14M acquisition related and $90M of restructuring",
+   "diluted_shares_m": 3999.0,
+   "net_debt_m": -1965.0,
+   "net_debt_date": "August 31, 2018",
+   "buyback_note": "$9,967M of common stock repurchased in the first quarter of FY19",
+   "outlook": "We are off to an excellent start with Q1 non-GAAP earnings per share growing 19% in constant currency",
+   "next_print": "Q2 FY19 results (the next quarterly release)",
+   "lic_scope": "licenses",
+   "recast_note": "the release prints the year-ago quarter's total revenue as $9,104M, that quarter's own release as $9,187M"
+  },
+  {
+   "quarter": "Q2 FY19",
+   "fy": 2019,
+   "q": 2,
+   "published": "2018-12-18",
+   "source": "OC88",
+   "release": "2018-12-17",
+   "release_time": "8-K accepted 2018-12-17 16:15 ET, after the close: counted from the next trading day, so public before the open of 2018-12-18",
+   "raw": {
+    "lic_m": 1217.0,
+    "lic_prior_m": 1331.0,
+    "sup_m": 6637.0,
+    "sup_prior_m": 6461.0,
+    "rev_m": 9562.0,
+    "rev_prior_m": 9589.0,
+    "op_m": 3101.0,
+    "op_prior_m": 3039.0,
+    "def_m": 8246.0,
+    "def_prior_m": 8076.0
+   },
+   "sales_b": 9.562,
+   "sales_pct": -0.3,
+   "sales_cc_pct": 2.0,
+   "lic_pct": -8.6,
+   "lic_cc_pct": -6.0,
+   "sup_pct": 2.7,
+   "sup_cc_pct": 5.0,
+   "svc_pct": -4.6,
+   "def_pct": 2.1,
+   "op_margin": 32.43,
+   "op_margin_bp": 73.8,
+   "eps_q": 0.61,
+   "eps_q_prior": 0.52,
+   "eps_non_gaap": 0.8,
+   "eps_non_gaap_prior": 0.69,
+   "hw_m": 891.0,
+   "hw_prior_m": 941.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $424M of amortization of intangible assets, $18M acquisition related and $143M of restructuring",
+   "diluted_shares_m": 3817.0,
+   "net_debt_m": 8647.0,
+   "net_debt_date": "November 30, 2018",
+   "buyback_note": "$19,924M of common stock repurchased in the first six months of FY19",
+   "outlook": "In Q2, non-GAAP earnings per share grew 19% in constant currency",
+   "next_print": "Q3 FY19 results (the next quarterly release)",
+   "lic_scope": "licenses",
+   "recast_note": "the release prints the year-ago quarter's total revenue as $9,589M, that quarter's own release as $9,621M"
+  },
+  {
+   "quarter": "Q3 FY19",
+   "fy": 2019,
+   "q": 3,
+   "published": "2019-03-15",
+   "source": "OC89",
+   "release": "2019-03-14",
+   "release_time": "8-K accepted 2019-03-14 16:08 ET, after the close: counted from the next trading day, so public before the open of 2019-03-15",
+   "raw": {
+    "lic_m": 1251.0,
+    "lic_prior_m": 1299.0,
+    "sup_m": 6662.0,
+    "sup_prior_m": 6587.0,
+    "rev_m": 9614.0,
+    "rev_prior_m": 9676.0,
+    "op_m": 3399.0,
+    "op_prior_m": 3315.0,
+    "def_m": 8007.0,
+    "def_prior_m": 8003.0
+   },
+   "sales_b": 9.614,
+   "sales_pct": -0.6,
+   "sales_cc_pct": 3.0,
+   "lic_pct": -3.7,
+   "lic_cc_pct": 0.0,
+   "sup_pct": 1.1,
+   "sup_cc_pct": 4.0,
+   "svc_pct": -1.3,
+   "def_pct": 0.0,
+   "op_margin": 35.35,
+   "op_margin_bp": 109.5,
+   "eps_q": 0.76,
+   "eps_q_prior": -0.98,
+   "eps_non_gaap": 0.87,
+   "eps_non_gaap_prior": 0.81,
+   "hw_m": 915.0,
+   "hw_prior_m": 994.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $407M of amortization of intangible assets, $-4M acquisition related and $43M of restructuring",
+   "diluted_shares_m": 3617.0,
+   "net_debt_m": 16129.0,
+   "net_debt_date": "February 28, 2019",
+   "buyback_note": "$29,887M of common stock repurchased in the first nine months of FY19",
+   "outlook": "I’m pleased with Q3 non-GAAP results as revenues grew 3%, operating income increased 5% and EPS grew 12% in constant currency",
+   "next_print": "Q4 FY19 results (the next quarterly release)",
+   "lic_scope": "licenses",
+   "recast_note": "the release prints the year-ago quarter's total revenue as $9,676M, that quarter's own release as $9,771M"
+  },
+  {
+   "quarter": "Q4 FY19",
+   "fy": 2019,
+   "q": 4,
+   "published": "2019-06-20",
+   "source": "OC90",
+   "release": "2019-06-19",
+   "release_time": "8-K accepted 2019-06-19 16:23 ET, after the close: counted from the next trading day, so public before the open of 2019-06-20",
+   "raw": {
+    "lic_m": 2520.0,
+    "lic_prior_m": 2247.0,
+    "sup_m": 6799.0,
+    "sup_prior_m": 6768.0,
+    "rev_m": 11136.0,
+    "rev_prior_m": 11014.0,
+    "op_m": 4257.0,
+    "op_prior_m": 4161.0,
+    "def_m": 8374.0,
+    "def_prior_m": 8429.0
+   },
+   "sales_b": 11.136,
+   "sales_pct": 1.1,
+   "sales_cc_pct": 4.0,
+   "lic_pct": 12.1,
+   "lic_cc_pct": 15.0,
+   "sup_pct": 0.5,
+   "sup_cc_pct": 3.0,
+   "svc_pct": -6.8,
+   "def_pct": -0.7,
+   "op_margin": 38.23,
+   "op_margin_bp": 44.8,
+   "eps_q": 1.07,
+   "eps_q_prior": 0.79,
+   "eps_non_gaap": 1.16,
+   "eps_non_gaap_prior": 0.95,
+   "hw_m": 994.0,
+   "hw_prior_m": 1116.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $424M of amortization of intangible assets, $15M acquisition related and $168M of restructuring",
+   "diluted_shares_m": 3495.0,
+   "net_debt_m": 18340.0,
+   "net_debt_date": "May 31, 2019",
+   "buyback_note": "$36,140M of common stock repurchased in FY19",
+   "outlook": "In Q4, our non-GAAP operating income grew 7% in constant currency—which drove EPS well above the high end of my guidance",
+   "next_print": "Q1 FY20 results (the next quarterly release)",
+   "lic_scope": "licenses",
+   "recast_note": "the release prints the year-ago quarter's total revenue as $11,014M, that quarter's own release as $11,251M",
+   "fy_actual": {
+    "fy": 2019,
+    "fy_label": "FY19",
+    "eps_normalized": 2.97,
+    "revenue_usd_b": 39.506,
+    "diluted_shares_m": 3732.0,
+    "sales_growth": 0.3,
+    "pretax_margin": 31.05,
+    "pretax_margin_note": "income before provision for income taxes, $12,268M on $39,506M of revenue",
+    "tax_rate": 0.0966,
+    "tax_note": "$1,185M on the same income",
+    "groups": [
+     [
+      "Cloud services, support",
+      26707.0,
+      1.8
+     ],
+     [
+      "Licenses",
+      5855.0,
+      1.4
+     ],
+     [
+      "Hardware",
+      3704.0,
+      -7.3
+     ],
+     [
+      "Services",
+      3240.0,
+      -4.6
+     ]
+    ],
+    "groups_basis": "FY19 revenue by line, $M (OC90)"
+   }
+  },
+  {
+   "quarter": "Q1 FY20",
+   "fy": 2020,
+   "q": 1,
+   "published": "2019-09-12",
+   "source": "OC92",
+   "release": "2019-09-11",
+   "release_time": "8-K accepted 2019-09-11 16:51 ET, after the close: counted from the next trading day, so public before the open of 2019-09-12",
+   "raw": {
+    "lic_m": 812.0,
+    "lic_prior_m": 867.0,
+    "sup_m": 6805.0,
+    "sup_prior_m": 6609.0,
+    "rev_m": 9218.0,
+    "rev_prior_m": 9193.0,
+    "op_m": 2877.0,
+    "op_prior_m": 2778.0,
+    "def_m": 10089.0,
+    "def_prior_m": 10349.0
+   },
+   "sales_b": 9.218,
+   "sales_pct": 0.3,
+   "sales_cc_pct": 2.0,
+   "lic_pct": -6.3,
+   "lic_cc_pct": -6.0,
+   "sup_pct": 3.0,
+   "sup_cc_pct": 4.0,
+   "svc_pct": -3.3,
+   "def_pct": -2.5,
+   "op_margin": 31.21,
+   "op_margin_bp": 99.2,
+   "eps_q": 0.63,
+   "eps_q_prior": 0.57,
+   "eps_non_gaap": 0.81,
+   "eps_non_gaap_prior": 0.71,
+   "hw_m": 815.0,
+   "hw_prior_m": 904.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $414M of amortization of intangible assets, $25M acquisition related and $78M of restructuring",
+   "diluted_shares_m": 3410.0,
+   "net_debt_m": 18736.0,
+   "net_debt_date": "August 31, 2019",
+   "buyback_note": "$5,005M of common stock repurchased in the first quarter of FY20",
+   "outlook": "Non-GAAP earnings per share grew 14% in USD and 16% in constant currency",
+   "next_print": "Q2 FY20 results (the next quarterly release)",
+   "lic_scope": "licenses"
+  },
+  {
+   "quarter": "Q2 FY20",
+   "fy": 2020,
+   "q": 2,
+   "published": "2019-12-13",
+   "source": "OC93",
+   "release": "2019-12-12",
+   "release_time": "8-K accepted 2019-12-12 16:10 ET, after the close: counted from the next trading day, so public before the open of 2019-12-13",
+   "raw": {
+    "lic_m": 1126.0,
+    "lic_prior_m": 1217.0,
+    "sup_m": 6811.0,
+    "sup_prior_m": 6637.0,
+    "rev_m": 9614.0,
+    "rev_prior_m": 9562.0,
+    "op_m": 3183.0,
+    "op_prior_m": 3101.0,
+    "def_m": 8087.0,
+    "def_prior_m": 8246.0
+   },
+   "sales_b": 9.614,
+   "sales_pct": 0.5,
+   "sales_cc_pct": 1.0,
+   "lic_pct": -7.5,
+   "lic_cc_pct": -7.0,
+   "sup_pct": 2.6,
+   "sup_cc_pct": 4.0,
+   "svc_pct": -1.3,
+   "def_pct": -1.9,
+   "op_margin": 33.11,
+   "op_margin_bp": 67.8,
+   "eps_q": 0.69,
+   "eps_q_prior": 0.61,
+   "eps_non_gaap": 0.9,
+   "eps_non_gaap_prior": 0.8,
+   "hw_m": 871.0,
+   "hw_prior_m": 891.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $407M of amortization of intangible assets, $12M acquisition related and $42M of restructuring",
+   "diluted_shares_m": 3331.0,
+   "net_debt_m": 24225.0,
+   "net_debt_date": "November 30, 2019",
+   "buyback_note": "$9,996M of common stock repurchased in the first six months of FY20",
+   "outlook": "We had another strong quarter in our Fusion and NetSuite cloud applications businesses with Fusion ERP revenues growing 37% and NetSuite ERP revenues growing 29%",
+   "next_print": "Q3 FY20 results (the next quarterly release)",
+   "lic_scope": "licenses"
+  },
+  {
+   "quarter": "Q3 FY20",
+   "fy": 2020,
+   "q": 3,
+   "published": "2020-03-13",
+   "source": "OC94",
+   "release": "2020-03-12",
+   "release_time": "8-K accepted 2020-03-12 16:10 ET, after the close: counted from the next trading day, so public before the open of 2020-03-13",
+   "raw": {
+    "lic_m": 1231.0,
+    "lic_prior_m": 1251.0,
+    "sup_m": 6930.0,
+    "sup_prior_m": 6662.0,
+    "rev_m": 9796.0,
+    "rev_prior_m": 9614.0,
+    "op_m": 3528.0,
+    "op_prior_m": 3399.0,
+    "def_m": 7814.0,
+    "def_prior_m": 8007.0
+   },
+   "sales_b": 9.796,
+   "sales_pct": 1.9,
+   "sales_cc_pct": 3.0,
+   "lic_pct": -1.6,
+   "lic_cc_pct": 0.0,
+   "sup_pct": 4.0,
+   "sup_cc_pct": 5.0,
+   "svc_pct": -1.0,
+   "def_pct": -2.4,
+   "op_margin": 36.01,
+   "op_margin_bp": 66.0,
+   "eps_q": 0.79,
+   "eps_q_prior": 0.76,
+   "eps_non_gaap": 0.97,
+   "eps_non_gaap_prior": 0.87,
+   "hw_m": 857.0,
+   "hw_prior_m": 915.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $400M of amortization of intangible assets, $7M acquisition related and $60M of restructuring",
+   "diluted_shares_m": 3271.0,
+   "net_debt_m": 25817.0,
+   "net_debt_date": "February 29, 2020",
+   "buyback_note": "$13,935M of common stock repurchased in the first nine months of FY20",
+   "outlook": "We had an extremely strong quarter with Total Revenues growing 3% in constant currency",
+   "next_print": "Q4 FY20 results (the next quarterly release)",
+   "lic_scope": "licenses"
+  },
+  {
+   "quarter": "Q4 FY20",
+   "fy": 2020,
+   "q": 4,
+   "published": "2020-06-17",
+   "source": "OC95",
+   "release": "2020-06-16",
+   "release_time": "8-K accepted 2020-06-16 16:17 ET, after the close: counted from the next trading day, so public before the open of 2020-06-17",
+   "raw": {
+    "lic_m": 1959.0,
+    "lic_prior_m": 2520.0,
+    "sup_m": 6845.0,
+    "sup_prior_m": 6799.0,
+    "rev_m": 10440.0,
+    "rev_prior_m": 11136.0,
+    "op_m": 4309.0,
+    "op_prior_m": 4257.0,
+    "def_m": 8002.0,
+    "def_prior_m": 8374.0
+   },
+   "sales_b": 10.44,
+   "sales_pct": -6.2,
+   "sales_cc_pct": -4.0,
+   "lic_pct": -22.3,
+   "lic_cc_pct": -21.0,
+   "sup_pct": 0.7,
+   "sup_cc_pct": 3.0,
+   "svc_pct": -10.7,
+   "def_pct": -4.4,
+   "op_margin": 41.27,
+   "op_margin_bp": 304.7,
+   "eps_q": 0.99,
+   "eps_q_prior": 1.07,
+   "eps_non_gaap": 1.2,
+   "eps_non_gaap_prior": 1.16,
+   "hw_m": 901.0,
+   "hw_prior_m": 994.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $366M of amortization of intangible assets, $11M acquisition related and $69M of restructuring",
+   "diluted_shares_m": 3162.0,
+   "net_debt_m": 28540.0,
+   "net_debt_date": "May 31, 2020",
+   "buyback_note": "$19,240M of common stock repurchased in FY20",
+   "outlook": "In Q4, non-GAAP earnings per share grew 5% in constant currency driven by strong performances in both our cloud infrastructure and cloud applications businesses",
+   "next_print": "Q1 FY21 results (the next quarterly release)",
+   "lic_scope": "licenses",
+   "fy_actual": {
+    "fy": 2020,
+    "fy_label": "FY20",
+    "eps_normalized": 3.08,
+    "revenue_usd_b": 39.068,
+    "diluted_shares_m": 3294.0,
+    "sales_growth": -1.1,
+    "pretax_margin": 30.88,
+    "pretax_margin_note": "income before provision for income taxes, $12,063M on $39,068M of revenue",
+    "tax_rate": 0.1598,
+    "tax_note": "$1,928M on the same income",
+    "groups": [
+     [
+      "Cloud services, support",
+      27392.0,
+      2.6
+     ],
+     [
+      "Licenses",
+      5127.0,
+      -12.4
+     ],
+     [
+      "Hardware",
+      3443.0,
+      -7.0
+     ],
+     [
+      "Services",
+      3106.0,
+      -4.1
+     ]
+    ],
+    "groups_basis": "FY20 revenue by line, $M (OC95)"
+   }
+  },
+  {
+   "quarter": "Q1 FY21",
+   "fy": 2021,
+   "q": 1,
+   "published": "2020-09-11",
+   "source": "OC97",
+   "release": "2020-09-10",
+   "release_time": "8-K accepted 2020-09-10 16:16 ET, after the close: counted from the next trading day, so public before the open of 2020-09-11",
+   "raw": {
+    "lic_m": 886.0,
+    "lic_prior_m": 812.0,
+    "sup_m": 6947.0,
+    "sup_prior_m": 6805.0,
+    "rev_m": 9367.0,
+    "rev_prior_m": 9218.0,
+    "op_m": 3211.0,
+    "op_prior_m": 2877.0,
+    "def_m": 9875.0,
+    "def_prior_m": 10089.0
+   },
+   "sales_b": 9.367,
+   "sales_pct": 1.6,
+   "sales_cc_pct": 2.0,
+   "lic_pct": 9.1,
+   "lic_cc_pct": 8.0,
+   "sup_pct": 2.1,
+   "sup_cc_pct": 2.0,
+   "svc_pct": -8.4,
+   "def_pct": -2.1,
+   "op_margin": 34.28,
+   "op_margin_bp": 306.9,
+   "eps_q": 0.72,
+   "eps_q_prior": 0.63,
+   "eps_non_gaap": 0.93,
+   "eps_non_gaap_prior": 0.81,
+   "hw_m": 814.0,
+   "hw_prior_m": 815.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $345M of amortization of intangible assets, $19M acquisition related and $174M of restructuring",
+   "diluted_shares_m": 3107.0,
+   "net_debt_m": 28487.0,
+   "net_debt_date": "August 31, 2020",
+   "buyback_note": "$4,945M of common stock repurchased in the first quarter of FY21",
+   "outlook": "Q1 was fantastic with total revenue beating guidance by more than $150 million, and non-GAAP earnings per share beating guidance by $0.07",
+   "next_print": "Q2 FY21 results (the next quarterly release)",
+   "lic_scope": "licenses"
+  },
+  {
+   "quarter": "Q2 FY21",
+   "fy": 2021,
+   "q": 2,
+   "published": "2020-12-11",
+   "source": "OC98",
+   "release": "2020-12-10",
+   "release_time": "8-K accepted 2020-12-10 16:11 ET, after the close: counted from the next trading day, so public before the open of 2020-12-11",
+   "raw": {
+    "lic_m": 1092.0,
+    "lic_prior_m": 1126.0,
+    "sup_m": 7112.0,
+    "sup_prior_m": 6811.0,
+    "rev_m": 9800.0,
+    "rev_prior_m": 9614.0,
+    "op_m": 3583.0,
+    "op_prior_m": 3183.0,
+    "def_m": 8062.0,
+    "def_prior_m": 8087.0
+   },
+   "sales_b": 9.8,
+   "sales_pct": 1.9,
+   "sales_cc_pct": 1.0,
+   "lic_pct": -3.0,
+   "lic_cc_pct": -5.0,
+   "sup_pct": 4.4,
+   "sup_cc_pct": 4.0,
+   "svc_pct": -6.7,
+   "def_pct": -0.3,
+   "op_margin": 36.56,
+   "op_margin_bp": 345.3,
+   "eps_q": 0.8,
+   "eps_q_prior": 0.69,
+   "eps_non_gaap": 1.06,
+   "eps_non_gaap_prior": 0.9,
+   "hw_m": 844.0,
+   "hw_prior_m": 871.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $345M of amortization of intangible assets, $76M acquisition related and $96M of restructuring",
+   "diluted_shares_m": 3046.0,
+   "net_debt_m": 32189.0,
+   "net_debt_date": "November 30, 2020",
+   "buyback_note": "$8,962M of common stock repurchased in the first six months of FY21",
+   "outlook": "Our highly profitable multi-billion dollar Fusion and NetSuite Cloud ERP applications businesses grew revenue 33% and 21% respectively in Q2",
+   "next_print": "Q3 FY21 results (the next quarterly release)",
+   "lic_scope": "licenses"
+  },
+  {
+   "quarter": "Q3 FY21",
+   "fy": 2021,
+   "q": 3,
+   "published": "2021-03-11",
+   "source": "OC99",
+   "release": "2021-03-10",
+   "release_time": "8-K accepted 2021-03-10 16:11 ET, after the close: counted from the next trading day, so public before the open of 2021-03-11",
+   "raw": {
+    "lic_m": 1276.0,
+    "lic_prior_m": 1231.0,
+    "sup_m": 7252.0,
+    "sup_prior_m": 6930.0,
+    "rev_m": 10085.0,
+    "rev_prior_m": 9796.0,
+    "op_m": 3878.0,
+    "op_prior_m": 3528.0,
+    "def_m": 8088.0,
+    "def_prior_m": 7814.0
+   },
+   "sales_b": 10.085,
+   "sales_pct": 3.0,
+   "sales_cc_pct": 0.0,
+   "lic_pct": 3.7,
+   "lic_cc_pct": 0.0,
+   "sup_pct": 4.6,
+   "sup_cc_pct": 2.0,
+   "svc_pct": -5.3,
+   "def_pct": 3.5,
+   "op_margin": 38.45,
+   "op_margin_bp": 243.8,
+   "eps_q": 1.68,
+   "eps_q_prior": 0.79,
+   "eps_non_gaap": 1.16,
+   "eps_non_gaap_prior": 0.97,
+   "hw_m": 820.0,
+   "hw_prior_m": 857.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $347M of amortization of intangible assets, $13M acquisition related and $66M of restructuring; the release says net income 'was impacted by a one-time net tax benefit totaling $2.3 billion related to the transfer of certain assets between subsidiaries'",
+   "diluted_shares_m": 2994.0,
+   "net_debt_m": 33435.0,
+   "net_debt_date": "February 28, 2021",
+   "buyback_note": "$12,958M of common stock repurchased in the first nine months of FY21",
+   "outlook": "We continued to extend our huge lead in the cloud ERP market as Fusion ERP grew 30% and NetSuite ERP grew 24% in Q3",
+   "next_print": "Q4 FY21 results (the next quarterly release)",
+   "lic_scope": "licenses"
+  },
+  {
+   "quarter": "Q4 FY21",
+   "fy": 2021,
+   "q": 4,
+   "published": "2021-06-16",
+   "source": "OC100",
+   "release": "2021-06-15",
+   "release_time": "8-K accepted 2021-06-15 16:16 ET, after the close: counted from the next trading day, so public before the open of 2021-06-16",
+   "raw": {
+    "lic_m": 2144.0,
+    "lic_prior_m": 1959.0,
+    "sup_m": 7389.0,
+    "sup_prior_m": 6845.0,
+    "rev_m": 11227.0,
+    "rev_prior_m": 10440.0,
+    "op_m": 4541.0,
+    "op_prior_m": 4309.0,
+    "def_m": 8775.0,
+    "def_prior_m": 8002.0
+   },
+   "sales_b": 11.227,
+   "sales_pct": 7.5,
+   "sales_cc_pct": 4.0,
+   "lic_pct": 9.4,
+   "lic_cc_pct": 5.0,
+   "sup_pct": 7.9,
+   "sup_cc_pct": 4.0,
+   "svc_pct": 10.5,
+   "def_pct": 9.7,
+   "op_margin": 40.45,
+   "op_margin_bp": -82.7,
+   "eps_q": 1.37,
+   "eps_q_prior": 0.99,
+   "eps_non_gaap": 1.54,
+   "eps_non_gaap_prior": 1.2,
+   "hw_m": 882.0,
+   "hw_prior_m": 901.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $342M of amortization of intangible assets, $30M acquisition related and $94M of restructuring",
+   "diluted_shares_m": 2943.0,
+   "net_debt_m": 37691.0,
+   "net_debt_date": "May 31, 2021",
+   "buyback_note": "$20,934M of common stock repurchased in FY21",
+   "outlook": "Our Q4 performance was absolutely outstanding with total revenue beating guidance by nearly $200 million, and non-GAAP earnings per share beating guidance by $0.24",
+   "next_print": "Q1 FY22 results (the next quarterly release)",
+   "lic_scope": "licenses",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 4.55,
+    "revenue_usd_b": 40.479,
+    "diluted_shares_m": 3022.0,
+    "sales_growth": 3.6,
+    "pretax_margin": 32.11,
+    "pretax_margin_note": "income before provision for income taxes, $12,999M on $40,479M of revenue",
+    "tax_rate": -0.0575,
+    "tax_note": "a net benefit of $747M on the same income",
+    "groups": [
+     [
+      "Cloud services, support",
+      28700.0,
+      4.8
+     ],
+     [
+      "Licenses",
+      5399.0,
+      5.3
+     ],
+     [
+      "Hardware",
+      3359.0,
+      -2.4
+     ],
+     [
+      "Services",
+      3021.0,
+      -2.7
+     ]
+    ],
+    "groups_basis": "FY21 revenue by line, $M (OC100)",
+    "eps_item": ", a one-time net tax benefit of $2.3 billion included"
+   }
+  },
+  {
+   "quarter": "Q1 FY22",
+   "fy": 2022,
+   "q": 1,
+   "published": "2021-09-14",
+   "source": "OC102",
+   "release": "2021-09-13",
+   "release_time": "8-K accepted 2021-09-13 16:15 ET, after the close: counted from the next trading day, so public before the open of 2021-09-14",
+   "raw": {
+    "lic_m": 813.0,
+    "lic_prior_m": 886.0,
+    "sup_m": 7371.0,
+    "sup_prior_m": 6947.0,
+    "rev_m": 9728.0,
+    "rev_prior_m": 9367.0,
+    "op_m": 3427.0,
+    "op_prior_m": 3211.0,
+    "def_m": 10011.0,
+    "def_prior_m": 9875.0
+   },
+   "sales_b": 9.728,
+   "sales_pct": 3.9,
+   "sales_cc_pct": 2.0,
+   "lic_pct": -8.2,
+   "lic_cc_pct": -9.0,
+   "sup_pct": 6.1,
+   "sup_cc_pct": 5.0,
+   "svc_pct": 8.5,
+   "def_pct": 1.4,
+   "op_margin": 35.23,
+   "op_margin_bp": 94.8,
+   "eps_q": 0.86,
+   "eps_q_prior": 0.72,
+   "eps_non_gaap": 1.03,
+   "eps_non_gaap_prior": 0.93,
+   "hw_m": 763.0,
+   "hw_prior_m": 814.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $303M of amortization of intangible assets, $21M acquisition related and $38M of restructuring",
+   "diluted_shares_m": 2861.0,
+   "net_debt_m": 43408.0,
+   "net_debt_date": "August 31, 2021",
+   "buyback_note": "$7,995M of common stock repurchased in the first quarter of FY22",
+   "outlook": "Q1 results were excellent as constant currency revenue beat guidance by $100 million with all revenue segments exceeding forecast, and Non-GAAP earnings per share beating guidance by $0.08",
+   "next_print": "Q2 FY22 results (the next quarterly release)",
+   "lic_scope": "licenses"
+  },
+  {
+   "quarter": "Q2 FY22",
+   "fy": 2022,
+   "q": 2,
+   "published": "2021-12-10",
+   "source": "OC103",
+   "release": "2021-12-09",
+   "release_time": "8-K accepted 2021-12-09 16:22 ET, after the close: counted from the next trading day, so public before the open of 2021-12-10",
+   "raw": {
+    "lic_m": 1237.0,
+    "lic_prior_m": 1092.0,
+    "sup_m": 7554.0,
+    "sup_prior_m": 7112.0,
+    "rev_m": 10360.0,
+    "rev_prior_m": 9800.0,
+    "op_m": -824.0,
+    "op_prior_m": 3583.0,
+    "def_m": 7937.0,
+    "def_prior_m": 8062.0
+   },
+   "sales_b": 10.36,
+   "sales_pct": 5.7,
+   "sales_cc_pct": 6.0,
+   "lic_pct": 13.3,
+   "lic_cc_pct": 16.0,
+   "sup_pct": 6.2,
+   "sup_cc_pct": 6.0,
+   "svc_pct": 6.6,
+   "def_pct": -1.6,
+   "op_margin": -7.95,
+   "op_margin_bp": -4451.5,
+   "eps_q": -0.46,
+   "eps_q_prior": 0.8,
+   "eps_non_gaap": 1.21,
+   "eps_non_gaap_prior": 1.06,
+   "hw_m": 767.0,
+   "hw_prior_m": 844.0,
+   "hw_name": "hardware",
+   "items_note": "operating expenses include $299M of amortization of intangible assets, $4,667M acquisition related and $32M of restructuring; the acquisition related line, the release says, 'included the impact of litigation related charges totaling $4.7 billion'",
+   "diluted_shares_m": 2694.0,
+   "net_debt_m": 55593.0,
+   "net_debt_date": "November 30, 2021",
+   "buyback_note": "$15,001M of common stock repurchased in the first six months of FY22",
+   "outlook": "Oracle’s Q2 Non-GAAP earnings per share was up 14% to $1.21—beating guidance by $0.10",
+   "next_print": "Q3 FY22 results (the next quarterly release)",
+   "lic_scope": "licenses"
   }
  ],
  "guides": [],
@@ -5530,6 +7342,20 @@
    "quarterly": 0.19,
    "quote": "declared a quarterly cash dividend of $0.19 per share of outstanding common stock, reflecting a 27% increase over the current quarterly dividend of $0.15",
    "note": "$0.19 a quarter, raised from $0.15 with the Q3 FY17 results"
+  },
+  {
+   "published": "2019-03-15",
+   "source": "OC89",
+   "quarterly": 0.24,
+   "quote": "declared a quarterly cash dividend of $0.24 per share of outstanding common stock, reflecting a 26% increase over the current quarterly dividend of $0.19",
+   "note": "$0.24 a quarter, raised from $0.19 with the Q3 FY19 results"
+  },
+  {
+   "published": "2021-03-11",
+   "source": "OC99",
+   "quarterly": 0.32,
+   "quote": "declared a quarterly cash dividend of $0.32 per share of outstanding common stock, reflecting a 33% increase over the current quarterly dividend of $0.24",
+   "note": "$0.32 a quarter, raised from $0.24 with the Q3 FY21 results"
   }
  ],
  "notes": [
@@ -5650,6 +7476,13 @@
    "text": "the purchase of NetSuite is complete",
    "quote": "On November 7, 2016, pursuant to the terms of the tender offer and applicable Delaware law, we accepted and paid for the substantial majority of outstanding NetSuite Shares and effectuated the merger of NetSuite with and into a wholly-owned subsidiary of Oracle and NetSuite became an indirect, wholly-owned subsidiary of Oracle.",
    "ends": true
+  },
+  {
+   "published": "2021-12-21",
+   "source": "OC104",
+   "topic": "deal",
+   "text": "the agreed purchase of Cerner",
+   "quote": "Merger Subsidiary has agreed to commence a cash tender offer to acquire all of the shares of Cerner’s common stock (the “Offer”) for a purchase price of $95.00 per share, net to the holders thereof, in cash"
   }
  ],
  "events": [],

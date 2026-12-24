@@ -1499,7 +1499,8 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                       raw={**{k + "_m": 1.0 for k in ("lic", "sup", "rev", "def")}, **{k + "_prior_m": 10.0 for k in ("lic", "sup", "rev", "def")},
                            "op_m": -1.0, "op_prior_m": 1.0}, hw_m=9999.0, hw_prior_m=1.0, lic_line="PLANTED",      # (ORCL 2010-2013) the hardware and license line fields
                       lic_parts=[["PLANTED", 0.5, 5.0, -90.0], ["PLANTED", 0.5, 5.0, -90.0]], cloud_lines=[["PLANTED", 1.0, 10.0, -90.0]], lic_scope="cloud software", ia_m=1.0,
-                      hw_name="PLANTED", part_guide="PLANTED"),      # (ORCL 2014-2017) the split license and cloud lines, a growth rate for cloud software alone
+                      hw_name="PLANTED", part_guide="PLANTED",      # (ORCL 2014-2017) the split license and cloud lines, a growth rate for cloud software alone
+                      recast_note="PLANTED"),      # (ORCL 2018-2021) the year-ago quarter of the older release
          # </ORCL plant>
          # <PANW plant>
          # </PANW plant>
@@ -9469,6 +9470,10 @@ try:
         # ORCL 2010-2013: the vintage's words on cloud software, its trigger and share labels; a later change of listing
         v.update(cloud={k: "PLANTED" for k in ("doc", "risk_quote", "more_quote", "price_quote", "own_quote")}, trigger_tail="PLANTED", consulting_label="PLANTED")
         f.setdefault("listings", []).append({"published": later, "effective": later, "source": last["source"], "exchange": "PLANTED", "quote": "PLANTED"})
+        # ORCL 2018-2021: the words on cloud adoption, a one-off named in the EPS label, an excluded year
+        v["cloud"]["adoption_quote"] = "PLANTED"
+        v.update(eps_item={str(y): "PLANTED" for y in range(y0 - 9, y0 + 2)}, eps_excluded={"2098": {"source": last["source"], "eps_printed": 9.99, "note": "PLANTED"}})
+        q4["fy_actual"]["eps_item"] = "PLANTED"
     # </ORCL firewall block>
     # <PANW firewall block>
     if TICKER == "PANW":   # (retro/README.md, "PANW") first the gate's test (the KHC encoding): in memory, a later history vintage with a
