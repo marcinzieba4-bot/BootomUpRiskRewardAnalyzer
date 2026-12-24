@@ -83,6 +83,8 @@ def bump_vintage(v):
 def bump_guide(g):
     if "words" in g:
         g["words"] = "CTRL"
+    elif "withdrawn" in g:         # a withdrawal undone from its own day: the quarter's guide stands again
+        g["quarter"] = "Q0 FY00"
     else:
         g["level_k"] = [x + 50000 for x in g["level_k"]]
         g["yoy_pct"] = [round((x / g["prior_sales_k"] - 1) * 100 + 0.0, 1) for x in g["level_k"]]

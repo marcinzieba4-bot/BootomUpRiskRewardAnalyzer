@@ -1,0 +1,159 @@
+
+════════════════════════════════════════════════════════════════════════
+  LRCX  ·  Lam Research Corporation  ·  $550.16  ·  RETROSPECTIVE as of 2021-10-08
+  Signal: ◎ ACCUMULATE   Ratio B: 0.81x   Adj gap: +0.83  [UNDERVALUED]
+  Point-in-time: 13 sources, latest published 2021-10-08; latest print Q4 FY21 (Jul 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Region                         FY2022E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  China                         $  6.95  $ 6.95  $10.15    +0.00    +3.20
+    +66.6% revenue in FY21
+  Korea                         $  5.31  $ 5.31  $ 7.75    +0.00    +2.44
+    +64.1% revenue in FY21
+  Taiwan                        $  2.87  $ 2.87  $ 4.19    +0.00    +1.32
+    +11.1% revenue in FY21
+  Japan                         $  1.85  $ 1.85  $ 2.69    +0.00    +0.84
+    +42.9% revenue in FY21
+  Southeast Asia                $  1.28  $ 1.28  $ 1.87    +0.00    +0.59
+    +60.9% revenue in FY21
+  United States                 $  0.91  $ 0.91  $ 1.33    +0.00    +0.42
+    -17.2% revenue in FY21
+  Europe                        $  0.63  $ 0.63  $ 0.92    +0.00    +0.29
+    +50.2% revenue in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 19.80  $19.80  $28.90    +0.00    +9.10
+  FY2022E = FY21 $14.626B × (1 + 35.4%: the Q1 FY22 revenue guide (Q4 FY21 release), YoY, applied to the year (no FY22 revenue guide)); split pro rata to FY21 revenue by region (FY2021 10-K; one operating segment)
+  Q4 FY21 (Jul 28): revenue $4.145B +48.5% YoY (+7.7% QoQ); inventories +41.5%; R&D + SG&A +14.2%;
+  gross margin 46.20% (+34.4bp); operating margin 31.75% (+467.7bp); EPS $7.98 vs $4.73
+  Revenue: $4,145.2M against $2,791.9M a year earlier and $3,847.7M the quarter before; margins under U.S. GAAP for both quarters: the company's 'non-GAAP' ones (gross 46.5%, operating 32.6%) leave out the amortization of acquired intangible assets as well as the items it lists; inventories $2,689.3M against $1,900.0M a year earlier; diluted EPS $7.98 under U.S. GAAP against $4.73 a year earlier; the company's non-GAAP $8.09 also leaves out the amortization of the notes' discounts and of acquired intangible assets; the release gives no shipments; revenue by region: China 37%, Korea 30%, Taiwan 13%, Japan 9%, United States 5%, Southeast Asia 3%, Europe 3%; the release gives no deferred revenue; the release: 'Lam continued its record performance in the June quarter, capping a fiscal 2021 with more than 45% revenue growth and an increase of over 70% in earnings per share'
+  Q1 FY22 outlook (Q4 FY21 release): 'Revenue $4.3 Billion +/- $250 Million' against Q1 FY21's $3,177.1M: +27.5% to +43.2% YoY; display only: under U.S. GAAP gross margin 46.0% +/- 1%, operating margin 31.7% +/- 1%, EPS $8.02 +/- $0.50; non-GAAP, before the amortization of acquired intangible assets, 46.0% +/- 1%, 32.0% +/- 1% and $8.10 +/- $0.50; no fiscal-year revenue, EPS or margin guide
+
+  FY2022E EPS check:  $19.800B × 29.9% pre-tax × (1−10.6%) ÷ 0.143B  =  $36.87  (FY2022E: no EPS guide in numbers, FY21's $26.90 stands)
+  FY2024E BEAR check: $19.800B × 29.9% ÷ 0.148B  =  $35.69  (scenario $6.43)
+  FY2024E BULL check: $28.900B × 30.3% ÷ 0.148B  =  $52.79  (scenario $52.30)
+  Every 1pp of pre-tax margin ≈ $1.234 EPS ≈ $19.25/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -81.0%   ≥-38.0%     ≥4.0%    ≥90.0%    +48.5%  ▲ BULL  ███░
+  Gross margin change                 -3300.0bp  ≥-1570.0bp  ≥170.0bp  ≥1200.0bp   +34.4bp  ◦ BASE  ██░░
+  Opex growth less revenue             +22.0pp   ≤14.0pp    ≤7.0pp  ≤-73.0pp   -34.2pp  ▲ BULL  ███░
+  Inventory growth less revenue        +95.0pp   ≤44.0pp   ≤-7.0pp  ≤-66.0pp    -6.9pp  ◦ BASE  ██░░
+  Operating margin change             -4920.0bp  ≥-2500.0bp  ≥-80.0bp  ≥3610.0bp  +467.7bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   1.71 / 4.00  (back-solved from $550.16 + 15% hurdle)
+  SCA adjustment:    +0.14  ·  EPP-distance adj -0.10  →  Adj composite 2.54  →  Gap +0.83  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenue +45.6%, gross margin 46.5%; Q4 gross margin 46.20% (+34bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.5x FY22E vs a 15.6x 10-yr median (70th percentile of its own range)  (-0.33 × 25%  =  -0.083)
+    +  Growth vs own history: Q1 FY22 revenue guide (Q4 FY21 release) +27.5-43.2% vs a 28.0% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, short-term investments and restricted cash and investments of $6.0 billion, current portion of long-term debt and finance lease obligations $11.3M, long-term debt and finance lease obligations $4,990.3M (Q4 FY21), FY21 free cash flow $3.239B (net cash provided by operating activities $3,588.2M less capital expenditures and intangible assets $349.1M), dividend $5.20 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +48.5%    -81.0%  -129.5%  Chipmakers cut or delay equipment orders
+  Gross margin change                  +34.4bp  -3300.0bp  -3334.4bp  Factory and field work run below capa…
+  Opex growth less revenue             -34.2pp   +22.0pp  +56.2pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue         -6.9pp   +95.0pp  +101.9pp  Inventory builds ahead of demand: wri…
+  Operating margin change             +467.7bp  -4920.0bp  -5387.7bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$357.69  (model)  /  $75.23 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: revenue went from +53.7% (Q3 FY21) to +48.5% YoY (Q4 FY21), +7.7% on the quarter before;
+  the bear case needs a downturn in gross margin (+34.4bp now)
+  and inventories (-6.9pp against revenue) giving way. A downturn shows up in the quarterly revenue outlook
+  first, then in revenue; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $26.90  (FY2022E: no EPS guide in numbers, FY21's $26.90 stands)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2011 25.8x, 2012 26.7x, 2013 12.2x, 2014 13.4x, 2015 11.8x, 2016 8.7x, 2017 10.6x, 2018 9.0x, 2019 9.6x, 2020 10.9x, 2021 17.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $295.90/share
+  Current $550.16 vs Updated EPP $295.90:  +86%  ⚠ far above floor — large drawdown room
+  Bear $75.23 vs Updated EPP $295.90:  -75%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -38.0      -86.5   BASE floor (vs +48 now)
+  Gross margin change                        -1570.0    -1604.4   BASE floor (vs +34 now)
+  Opex growth less revenue                      14.0      +48.2   BASE floor (vs -34 now)
+  Inventory growth less revenue                 44.0      +50.9   BASE floor (vs -7 now)
+  Operating margin change                    -2500.0    -2967.7   BASE floor (vs +468 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $26.90 × (1+31.7%)² = $46.67
+  At 15x P/E (conservative):  $699.98/share
+  + Cumul. dividends (2yr):  +$10.71/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $699.98  (▲149.82 from $550.16)
+  Conservative total return:  +29% over 2yr  = +15%/yr
+
+  31.7% EPS growth is what is left once the premium multiple (20.5x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2024E EPS of $35.96,
+  i.e. 15.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $333.31  –  $673.80  (at 64th pct of range)
+  Annual dividend:      $5.20/share  (yield 0.9%)
+  Realized vol:         42% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.89
+  1-sigma range (1yr):  $318.54  –  $781.78  ($550.16 ± 42%)
+  2-sigma range (1yr):  $86.93  –  $1,013.39
+  ────────────────────────────────────────────────────────────
+  Bear $75.23 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  A supplier of equipment to chipmakers, in a cyclical industry: the stock is +62% off its October
+  low (52 weeks) while revenue went from +53.7% (Q3 FY21) to +48.5% YoY (Q4 FY21), +7.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        6.43   11.7x  $  75.23     9.3%     36.0%   -26.7pp  EPS -51.1%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE       48.09   15.6x  $ 750.20    32.4%     47.8%   -15.4pp  EPS +33.7%/yr (Q1 FY22 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL       52.30   21.7x  $1,134.91    49.1%     13.7%   +35.4pp  EPS +39.4%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL     150.80   47.8x  $7,208.24     9.3%      2.6%    +6.7pp  EPS +136.8%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,475.28  /  Market EV: $726.92  /  Current: $550.16
+  Conservative EV (2yr, ④): $699.98 + $10.71 divs = $710.69 total value
+  Downside (→ Bear $75.23): 86.3%   Upside (→ Bull $1134.91): 106.3%   Ratio B 0.81x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $550.16 the market needs $727.59 in two years —
+  at or below the BASE case. That is a market composite of 1.71 against a model
+  read of 2.54: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.81x     +86%    +0.83  UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.24x     +86%    +1.15  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.82x     +86%    +0.39  MODESTLY UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.76x     +86%    +0.86  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          0.87x     +86%    +0.80  UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.81x     +86%    +1.13  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.81x     +46%    +0.83  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.81x     +86%    +0.91  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY22 print (the quarter ends in late September) — revenue against the Q1 FY22 revenue guide (Q4 FY21 release): +27.5-43.2% YoY
+  (2) Gross margin — +34.4bp in Q4 FY21: volume, mix and factory use, what must hold if revenue does not
+  (3) The Q1 FY22 guide — revenue $4,050.0M-$4,550.0M (+27.5% to +43.2% YoY), one quarter only
+  (4) Inventories — +41.5% against revenue +48.5% in Q4 FY21 (-6.9pp): write-downs follow if orders slow
+  (5) Capital structure at 20x — a dividend of $1.30 a quarter ('During fiscal year 2021, our quarterly dividend declared was $1.30 per share', FY2021 10-K); on share repurchases: 'In November 2020, the Board of Directors authorized management to repurchase up to an additional $5.0 billion of Common Stock' (FY2021 10-K)
+  ◎ ACCUMULATE  |  EPP floor $295.90  |  ADD below ~$637.67  |  TRIM above $1,134.91
+════════════════════════════════════════════════════════════════════════
+

@@ -12,22 +12,23 @@ semiconductor signals and Lam's own rule-T thresholds (retro/templates/lrcx_engi
 The method r2 inputs (decided before any LRCX model was built; retro/README.md, "LRCX"):
   - EPS: GAAP diluted EPS, each year from the latest 10-K public on the date. Lam publishes figures without one-off items ('ongoing') for single
     quarters only, never for a full year. FY2003, a loss, is excluded and takes the years before it, so the history starts with FY2004 and the P/E
-    window on 2003-06-30 (the PFE 2003 and MU FY2003 rule). FY2009, a loss, leaves only itself (the XOM FY2020 rule). FY2010-FY2017 are GAAP too: each passes the one-off test (FY2013 nearly fails it: 51%),
+    window on 2003-06-30 (the PFE 2003 and MU FY2003 rule). FY2009, a loss, leaves only itself (the XOM FY2020 rule). FY2010-FY2021 are GAAP too: each passes the one-off test (FY2013 nearly fails it: 51%),
   - the FY2007 10-K came out nine months late, on 2008-04-01 by the acceptance rule, with FY2003-FY2006 restated for past stock option grants. The
     releases before it give no net income, so no Q4 release extends the history: until that day the FY2006 10-K's figures stand, FY2007 stays the
     current year and FY2006's EPS its EPS (the rollover rule: no EPS exists for the new year). The 8-K that withdraws the FY1997-FY2005
     statements is text (the PPG 2018 rule: it gives no figure, so the figures as filed stand),
   - current-FY EPS: no filing guides a full year, so the last full year in the history stands,
   - forward revenue growth: the next quarter's revenue where a filing guides it as a dollar range (the 8-K of 2008-12-19), against the year-ago
-    quarter (the NVDA level rule), and the releases' outlooks from July 2013; else the latest quarter's revenue growth (the UNP rule). A guide of shipments and gross margin is words, display only,
+    quarter (the NVDA level rule), and the releases' outlooks from July 2013; a filing may withdraw a quarter's guide ('withdrawn': the 8-K of
+    2020-03-17), which voids every earlier one for it (the PYPL, UPS and RCL encoding); else the latest quarter's revenue growth (the UNP rule). A guide of shipments and gross margin is words, display only,
   - guided margin step: none; the margin signals take the latest quarter's change, on the company's 'ongoing' basis where its releases give one,
     for both quarters compared (the ACN and HAL rule). From the June 2012 quarter the company's figures also leave out the amortization of acquired
     intangible assets, so both quarters are under U.S. GAAP ('margin_basis', the AVGO rule on figures without amortization). Research and selling costs and inventories are as reported,
   - dividend: none until the 8-K of 2014-04-29 states the first rate; then the latest rate a filing states, a 10-K's or a later 8-K's (the MU and
-    NVDA rule). The first excluded year (FY2003) is named only while the history starts right after it,
+    NVDA rule). The first excluded year (FY2003) is named only while the history starts right after it, and FY2009 leaves the excluded years when it is older than the ten,
   - a figure the release leaves out (inventories in the two selected-results releases) is None and scores BASE (the engine's 'n/r').
 The kind is CYCLICAL on the 10-Ks' own 'the cyclical nature of our business'. OFFSHORE is scoped to IT services; a later theme needs its reading on
-the 10-K then current ('theme_reads'; CLOUD from 2012-10-30, ECOMMERCE, STREAMING and ENERGY_TRANSITION from 2015). Any event, change of name or split in the window is refused until its encoding is decided.
+the 10-K then current ('theme_reads'; CLOUD from 2012-10-30, ECOMMERCE, STREAMING and ENERGY_TRANSITION from 2015, EV and CRYPTO from 2020). Any event, change of name or split in the window is refused until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a release in a release's week. Every
 release but that of 2015-10-21 (before the open) came after the close and is dated the next trading day; on a Friday (2008-01-25) it meets that day's close.
@@ -36,6 +37,7 @@ Usage
   python3 retro/build_lrcx.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_lrcx.py --weekly 2010-01-01 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_lrcx.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
+  python3 retro/build_lrcx.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
   python3 retro/build_lrcx.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/LRCX/20*/ --no-index
 """
@@ -63,12 +65,12 @@ ENGINE_THRESHOLDS = {"revenue": (-81, -38, 4, 90), "gross_margin": (-3300, -1570
 RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (1, True), "inventory_gap": (1, True),
                "op_margin": (10, False)}           # (rounding unit, lower is better)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_stated", "level_k", "prior_label", "prior_sales_k", "prior_source",
-              "yoy_pct", "quote", "quote_unit", "display", "words", "words_on", "words_short"}
+              "yoy_pct", "quote", "quote_unit", "display", "words", "words_on", "words_short", "withdrawn"}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "period_end", "raw", "extra_sources", "sales_b", "sales_pct",
               "seq_pct", "gross_margin", "gross_margin_bp", "op_margin", "op_margin_bp", "opex_pct", "opex_gap_pp", "inventory_b", "inventory_pct",
               "inventory_gap_pp", "inventory_note", "eps_q", "eps_gaap", "eps_q_prior", "eps_gaap_prior", "eps_note", "margin_note", "sales_note",
               "diluted_shares_m", "shares_note", "cash_text", "debt_note", "activity_note", "next_print", "cash_return_text", "note", "outlook",
-              "selected_only", "fy_actual", "margin_basis"}
+              "selected_only", "fy_actual", "margin_basis", "shipments"}
 NOTE_KEYS = {"published", "source", "topic", "text"}
 
 
@@ -157,11 +159,20 @@ HISTORY_COMMENT = """Lam's history starts with
 HISTORY_COMMENT_TEN = """Lam's history holds
 # the ten fiscal years to the latest (FY2009, a loss, is a gap in it), long enough to measure every rule, so each line is r2's.
 """
+HISTORY_COMMENT_FIRST = """Lam's history holds
+# the ten fiscal years to the latest (the first of them, FY2009, was a loss and has no EPS here), long enough to measure every rule, so each line is r2's.
+"""
+HISTORY_COMMENT_FULL = """Lam's history holds
+# the ten fiscal years to the latest, long enough to measure every rule, so each line is r2's.
+"""
 
 
 def check_guide(g):
     """A next-quarter revenue guide as a dollar range, read against the year-ago quarter (the NVDA level rule); or words, display only."""
     assert set(g) <= GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first")
+    if "withdrawn" in g:           # a statement that a quarter's earlier guide is withdrawn: it carries no number
+        assert set(g) == {"fy", "published", "source", "doc", "quarter", "withdrawn"}, g["doc"]
+        return
     if "words" in g:
         assert not set(g) & {"level_k", "yoy_pct"}, (g["doc"], "a words-only guide carries no number")
         return
@@ -225,7 +236,8 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_pretax_margin=a["pretax_margin"], prev_fy_pretax_margin_note=a["pretax_margin_note"],
                      prev_fy_gross_margin=a["gross_margin"], prev_fy_sales_growth=a["sales_growth"],
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
-                     extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+                     extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})',
+                     eps_excluded={k: t for k, t in h["eps_excluded"].items() if int(k) > a["fy"] - 10})      # an excluded year older than the ten leaves too
     latest = prints[-1]
     i = [p["quarter"] for p in public].index(latest["quarter"])
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
@@ -249,6 +261,9 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── forward revenue growth: a filed dollar range for the quarter after the latest print, as growth on the year-ago quarter (the NVDA
     # level rule); with none in scope, the latest quarter's revenue growth (the UNP rule) ──
     live_g = [g for g in guides if g["quarter"] == next_q]
+    wd = next((g for g in reversed(live_g) if "withdrawn" in g), None)      # it voids every earlier guide for the quarter
+    if wd:
+        live_g = [g for g in live_g if g["published"] > wd["published"]]
     qg = [g for g in live_g if g.get("level_stated")]
     words = [g for g in live_g if "words" in g]
     w = words[-1] if words else None
@@ -263,13 +278,14 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_ids = [g["source"], g["prior_source"]]
     else:
         fwd = [latest["sales_pct"]] * 2
-        fwd_label = f"{latest['quarter']} revenue growth (no {next_q} revenue guide)"
+        fwd_label = f"{latest['quarter']} revenue growth (" + (f"{next_q} revenue guide withdrawn)" if wd else f"no {next_q} revenue guide)")
         fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
-        guide_text = (f"{next_q}: no revenue guide in numbers in any filing (an outlook given on a call alone is not a filing)"
+        guide_text = ((f"{next_q}: the {wd['doc']} withdrew the revenue guide ('{wd['withdrawn']}')" if wd else
+                       f"{next_q}: no revenue guide in numbers in any filing (an outlook given on a call alone is not a filing)")
                       + (f"; on {w.get('words_on', 'shipments and gross margin')}, display only ({w['doc']}): '{w['words']}'" if w else "")
                       + "; the latest quarter's revenue growth stands in (the UNP rule); no fiscal-year revenue, EPS or margin guide")
-        cat3 = f"(3) A {next_q} revenue guide — none in any filing" + (f"; the {w['doc']} on {w.get('words_short', 'shipments')}: '{w['words'].split(';')[0]}'" if w else "")
-        guide_ids = [w["source"]] if w else []
+        cat3 = f"(3) A {next_q} revenue guide — " + (f"withdrawn by the {wd['doc']}" if wd else "none in any filing") + (f"; the {w['doc']} on {w.get('words_short', 'shipments')}: '{w['words'].split(';')[0]}'" if w else "")
+        guide_ids = [w["source"]] if w else [wd["source"]] if wd else []
 
     # the dividend: the latest rate a filing states, the 10-K's or a later 8-K's
     divs = [d for d in facts["dividends"] if h["published"] < d["published"] <= as_of]
@@ -324,6 +340,9 @@ def build(as_of, facts, raw, spx, engine, out):
            + "".join(f"; {k}, scoped to '{sc}', {reads[k]}" for _, k, sc in live[1:]) + ")")
     key_tail = ("A downturn shows up in shipments\n"
                 "  first, then in revenue as tools are accepted; the bear needs it in gross margin as well.")
+    if latest.get("shipments") is False:           # the releases give no shipments from the September 2018 quarter on
+        key_tail = ("A downturn shows up in the quarterly revenue outlook\n"
+                    "  first, then in revenue; the bear needs it in gross margin as well.")
     if latest["inventory_pct"] is None:
         cat4 = f"(4) Inventories — not in the {latest['quarter']} release, which has no balance sheet"
     else:
@@ -424,7 +443,7 @@ LATEST          = {R({k: latest.get(k) for k in latest_keys})}
 PREV_SALES      = {R(prev)}
 EPP_TODAY_EPS   = {round(eps_now, 6)}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # {"the next-quarter revenue guide as growth on the year-ago quarter (the NVDA level rule)" if qg else "no revenue guide in any filing for the next quarter: the latest quarter's revenue growth (the UNP rule)"}
+FWD_GUIDE       = {R(tuple(fwd))}   # {"the next-quarter revenue guide as growth on the year-ago quarter (the NVDA level rule)" if qg else "the next quarter's revenue guide is withdrawn: the latest quarter's revenue growth (the UNP rule)" if wd else "no revenue guide in any filing for the next quarter: the latest quarter's revenue growth (the UNP rule)"}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 HISTORY_NOTE    = {R(history_note)}   # what a later filing says of the figures above, until the next 10-K
@@ -453,7 +472,7 @@ CATALYST_4      = {R(cat4)}
         engine = engine.replace(MARGIN_COMMENT, MARGIN_COMMENT_GAAP)
     if min(reported(h)) > 2004:                    # the engine's comment on the history, once FY2004 has left the ten years
         assert engine.count(HISTORY_COMMENT) == 1, "the engine's comment on the history moved"
-        engine = engine.replace(HISTORY_COMMENT, HISTORY_COMMENT_TEN)
+        engine = engine.replace(HISTORY_COMMENT, HISTORY_COMMENT_TEN if min(eps_hist) < 2009 else HISTORY_COMMENT_FIRST if excluded else HISTORY_COMMENT_FULL)
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)

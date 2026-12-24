@@ -5601,6 +5601,16 @@
     "note": "a Lam Research product name (LRCX 2014-2017); earliest hit of EDGAR full-text search (filings under CIK 707549, 3 hits): the FY2025 10-K, 0000707549-25-000075 accepted 2025-08-11 16:35 ET (after the close)"
    },
    {
+    "term": "Selis",
+    "first_seen": "2022-05-31",
+    "note": "a Lam Research product name (LRCX 2018-2021); earliest hit of EDGAR full-text search (filings under CIK 707549, 2 hits): the conflict minerals report of 2022-05-31, 0000707549-22-000082"
+   },
+   {
+    "term": "SEMSYSCO",
+    "first_seen": "2023-08-15",
+    "note": "a company bought by Lam Research (LRCX 2018-2021); earliest hit of EDGAR full-text search (filings under CIK 707549, 6 hits): the FY2023 10-K's list of subsidiaries, 0000707549-23-000102"
+   },
+   {
     "term": "Creative Suite 5.5",
     "first_seen": "2011-06-22",
     "note": "an Adobe product or brand name (ADBE 2010-2013); earliest hit of EDGAR full-text search (filings under CIK 796343, 17 hits): the Q2 FY11 release, 8-K 0001104659-11-035822 accepted 2011-06-21 16:15 ET (after the close)"
