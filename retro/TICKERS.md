@@ -6107,6 +6107,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   operating income ranges. Signals: the MU, NVDA and LRCX set; MSM shipments, device sales and segments are text. DURABLE, no theme live. Dividend from the first filing that states each rate.
   CHEAP on 96 dates, FAIR on the last 9 (from 2009-11-06, when FY2009's halved EPS becomes the worst year). Largest calls: FY2009 (9 classes), FY2002 kept (15), no derived margin (9).
   Every Q4 print has its 10-K the same evening. The 10-K/A of 2009-12-22 changes no figure. Details: README, "QCOM".
+  **2010-2013** (209 dates to 2013-12-31, none refused; `gen_qcom_2010.py`): the FY2011 10-K moves FLO TV to discontinued operations and recasts FY2007-FY2010 ($2.04, $2.01, $1.07, $2.12) from 2011-11-03 only.
+  FY2011 is $2.70, FY2012 $3.06 (53 weeks, as published), FY2013 $3.91. GAAP ranges stand as published with discontinued operations in (the PFE rule): the FY2012 ones hold $0.44 of spectrum gain (0 classes without it).
+  Ten full years from the FY2012 10-K; FY2002 leaves then. CLOUD is read on each 10-K's words (`cloud_quote`): out of scope. Atheros, the holding structure and the 8-K/A of 2013-07-24 change no figure.
+  CHEAP on 206 dates, FAIR 1, RICH 2 (January 2010). Largest calls: FY2002 left out (28 classes), BULL at BASE's rate (26), a three-year window (34); this range's own calls move 0-3.
 <!-- QCOM notes end -->
 <!-- TXN notes start -->
   TXN (Texas Instruments Incorporated, NYSE: TXN, CIK 97476, hundred-and-seventy-sixth ticker): 2008-2009, 105 weekly dates (2008-01-04 to 2009-12-31), none refused. `gen_txn.py`, `build_txn.py`, own rule-T thresholds.
