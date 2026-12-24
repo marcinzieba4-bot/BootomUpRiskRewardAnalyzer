@@ -100611,7 +100611,13 @@ announcements and annual reports, in Danish. All are on `http://regnskaber.virk.
 | DV16 | DSV half-year report 2009 | 2009-07-31 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDA5MDEwMTsyMDA5MDYzMDtIO0g.tif` |
 | DV17 | DSV nine-month report 2009 | 2009-10-30 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDA5MDcwMTsyMDA5MDkzMDtEO0Q.tif` |
 
-- **How they were found, and the owner's decision.** The list of documents came from one query to the authority's search interface (`distribution.virk.dk/offentliggoerelser/_search`). That host's robots.txt
+- **Correction of 2026-12-24: the document server is closed to robots, so this range is on hold.** The coordinating session read `http://regnskaber.virk.dk/robots.txt` on 2026-12-24: `User-agent: *`, `Disallow: /`, last changed 2026-09-22, so
+  before the reports were downloaded. `http://distribution.virk.dk/robots.txt` answers 404. The paragraph below said the opposite of both; the two answers were most likely swapped when they were read in one parallel call. The owner accepted the register on the wrong statement, so the acceptance
+  does not cover this. Until the owner decides again: no more downloads from either host (do not run `fetch_dsv.py`), no later range from the list below, and no merge into the collection.
+- **An open source for 2016 and later.** The register of company announcements of the Danish financial regulator (www.finanstilsynet.dk, robots.txt `Allow: /`; no terms against automated reading found on 2026-12-24) has DSV's own reports as text PDFs, with the second of
+  their release: every annual and half-year report from 2016-02-10, the first- and third-quarter reports of 2016 and the first-quarter report of 2022. The annual report 2015 (no. 630) shows five years of EPS. The other first- and third-quarter reports are not in it, so the weeks
+  between such a report and the next one in the register would be refused: about 306 of 567 weeks can be built.
+- **How they were found, and the owner's decision (as written before the correction above).** The list of documents came from one query to the authority's search interface (`distribution.virk.dk/offentliggoerelser/_search`). That host's robots.txt
   says `Disallow: /` for every robot, which was read only after the query; it was not queried again. The authority's own article (datacvr.virk.dk/artikel/system-til-system-adgang-til-regnskabsdata, seen as a search excerpt, not opened) describes that interface as its system-to-system channel for annual-report data,
   and its dataset page did not resolve, so its terms are **not verified**: one query made before the robots file was read, none since, and none in later ranges. The document server has no robots.txt and needs no login; the reports were downloaded from it one or two at a time. The coordinating session
   agreed on 2026-12-23, within limits: named DSV reports only, spaced out, stopping at the first refusal, login or challenge page. **The owner accepted the register as the source for the DSV series on 2026-12-24,** knowing how the list was found and that the terms are not verified. The search interface is still not to be queried again.
@@ -100716,7 +100722,7 @@ dates refuse; leak scan 8 hits, read and false (revenue of Q1 2007, public since
 - the two divisions and the gross margin as signals, on the year to date (1); CYCLICAL (label only);
 - the four refused dates, which fall in the crash of October 2008.
 
-**Extending to 2010 and later.** Write a `gen_dsv_2010.py` that appends. The later reports are listed below, so the search interface need not be asked again; the owner accepted this source (see "Sources"). The financial regulator's register (www.finanstilsynet.dk) starts only in January 2016 for DSV. www.cadenadesuministro.es (robots.txt allows it) has the annual report 2011.
+**Extending to 2010 and later.** Write a `gen_dsv_2010.py` that appends. The later reports are listed below, so the search interface need not be asked again; but both hosts are on hold (see the correction under "Sources"). The financial regulator's register (www.finanstilsynet.dk) starts only in January 2016 for DSV. www.cadenadesuministro.es (robots.txt allows it) has the annual report 2011.
 Watch for: the one-off test for 2009 (large special items and a 70% tax rate), the share issue of 2009 in the buyback, the end of the published budgets, dividends resumed, CLOUD from 2012-10-30, and the scans giving way to PDFs.
 
 **DSV's later filings in the register,** from the one query of 2026-12-23 (none opened; on `http://regnskaber.virk.dk/82533285/`). The register's day is only the latest possible one: date each report from its own pages, its calendar or a dated notice.

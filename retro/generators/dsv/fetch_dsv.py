@@ -6,8 +6,7 @@ Download the DSV reports the fact sheet reads and turn them into text, one file 
 
 The reports are DSV's own filings with the Danish Business Authority (Erhvervs- og Selskabsstyrelsen, today Erhvervsstyrelsen), company
 number 58233528: scanned pages, gzip-packed TIFF. AR_<year end> is an annual report, IR_<period end> an interim report. The document server
-regnskaber.virk.dk has no robots.txt and needs no login; the list of documents came from one query to the authority's search interface, whose
-host asks robots to stay away, so nothing here queries it (retro/README.md, "DSV", Sources). Needs tesseract with Danish ('dan') and Pillow.
+ON HOLD, do not run: regnskaber.virk.dk's robots.txt closes it to robots (read 2026-12-24; retro/README.md, "DSV", Sources). Needs tesseract with Danish ('dan') and Pillow.
 """
 import concurrent.futures as cf
 import gzip
