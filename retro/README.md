@@ -105659,7 +105659,7 @@ quarters are very large.
 
 <!-- end of RHM -->
 
-## ORLY (O'Reilly Automotive, Inc.): the hundred-and-sixty-fifth ticker, in staging, 2008-2021
+## ORLY (O'Reilly Automotive, Inc.): the hundred-and-sixty-fifth ticker, in staging, 2008-2026
 
 The ORLY series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/ORLY.json`), generator
 (`retro/generators/orly/gen_orly.py`), builder (`retro/build_orly.py`, the TGT builder on a calendar year) and engine (`retro/templates/orly_engine.py.tmpl`, the LOW signal
@@ -105992,6 +105992,84 @@ Judgement calls that could carry hindsight:
 **For the next range (2022-2026).** Start with the week of 2022-01-03, the Q4 FY21 release and the FY2021 10-K (both early 2022), in a fifth generator that loads this sheet. Check in the filings: whether the FY2021 10-K still prints the ten-year table (Item 6 became optional in 2021; if not, a vintage
 takes its years from the latest 10-K that reports them), whether each 10-K keeps its risk factors on online competitors and electric vehicles (an event per 10-K: `ECOMMERCE` must be there whenever another event is), and any new guided or adjusted figure. GENAI (2022-11-30) and GLP1 (2023-08-08) need
 readings: `read_themes` refuses dates until both are read. The builder has no encoding for a split whose per-share figures change inside the range. The next source id is OR116.
+
+### ORLY 2022-2026: the 15-for-1 split, GENAI and GLP1 read as out of scope, the last date 2026-12-18
+
+```bash
+python3 -I retro/generators/orly/gen_orly_2022.py --filings <dir> --check   # loads the 2008-2021 sheet (hash-checked) and appends; the docstring lists the downloads
+python3 retro/build_orly.py --weekly 2022-01-03 2026-12-18                  # 259 dates, 2022-01-07 .. 2026-12-18, none refused
+python3 retro/generators/orly/controls_orly.py 2022-01-01 2026-12-18
+python3 retro/generators/orly/sens_orly_2022.py <scratch>
+```
+
+Read, by script and in excerpts: the 10-Ks of FY2021 to FY2025, every 8-K and the 10-Qs of 2022 to 2026. 525 strings pass `verbatim.py`. The 731 earlier models rebuild byte for byte. Method r2, the signals and the thresholds are unchanged.
+Decided on 2026-12-24, before any outcome of this range was computed:
+
+- **The 15-for-1 split** (`splits`, the UNP and AVGO rule; `on_basis` in `build_orly.py`). The board's approval (8-K counted from 2025-03-14) and the shareholders' (2025-05-20) are words. From 2025-06-10, the first day of trading after the split and Yahoo's split date, every per-share figure published before
+  that day is divided by 15 and every share count multiplied, each by its own filing's date; prices are as traded ($1,377.72 on 2025-06-06, $89.91 on 2025-06-13). Amounts quoted in words keep their basis and say so. The FY2025 10-K prints all ten years of EPS after the split, so from 2026-03-02 the history
+  takes its figures, rounded to a cent (2016 $0.72 against $10.73 / 15 = $0.715); unrounded they move no class. The class and the tier are the same on both sides of the split.
+- **Prices.** The 10-Qs' and 10-Ks' average repurchase prices lie inside each month's range, 60 of 60 (October 2021 to September 2026), each on the share basis of its filing: March 2025 $1,341.33 against Yahoo's series times 15, April 2025 $91.68 against the series itself. So do the purchases of 1-23 April 2025
+  ($1,378.80) and 1-23 July 2025 ($91.45) in the two releases around the split.
+- **Release dates: EDGAR's acceptance, as before.** All twenty releases came up on their own evening and count from the next trading day.
+- **History.** Item 6 is "[Reserved]" from the FY2021 10-K on, but each 10-K still prints a ten-year table in its discussion of results, and no year used is restated but for the split. The table no longer holds the diluted share count, so each year's count comes from the latest 10-K whose
+  statement of income reports it (`shares_sources`).
+- **EPS as reported: 2021 $31.10, 2022 $33.44, 2023 $38.47, 2024 $40.66, 2025 $2.97** (after the split). No filing prints an adjusted EPS. The fourth-quarter charges of 2022 ($28 million, a new paid time-off program) and 2024 ($35 million, self-insurance reserves) and the $39 million of
+  tariff refunds in Q3 FY26 stay in and are noted. Taking them out at derived figures moves no class.
+- **Guides for the year alone,** one EPS range, as reported. BASE is the sales guide's midpoint on last year's sales, plus the guided margin step and the share count:
+
+  | Year | Sales guide, first and last | Operating margin guide, first and last | EPS guide, first and last |
+  |---|---|---|---|
+  | FY22 | $14.2-14.5B, $14.1-14.3B | 20.6-21.1%, 20.3-20.6% | $32.35-32.85, cut to $31.25-31.75 in July, $32.35-32.85 |
+  | FY23 | $15.2-15.5B, $15.7-15.8B | 19.8-20.3%, unchanged | $35.75-36.25, $37.80-38.30 |
+  | FY24 | $16.8-17.1B, $16.6-16.8B | 19.7-20.2%, 19.4-19.9% | $41.05-41.55, $40.60-41.10 |
+  | FY25 | $17.4-17.7B, $17.6-17.8B | 19.2-19.7%, unchanged | $42.60-43.10, $2.90-3.00 (after the split) |
+  | FY26 | $18.7-19.0B, $19.0-19.3B | 19.2-19.7%, 19.5-20.0% | $3.10-3.20, $3.25-3.35 |
+
+- **ECOMMERCE and EV stay on the watch list:** all five 10-Ks keep both risk factors (one event each per 10-K). Text only, never re-filed, as before.
+- **GENAI (2022-11-30) and GLP1 (2023-08-08): read, out of scope.** The first is scoped to software, IT services, information and education, the second to food, drink and medical devices. The FY2021 to FY2024 10-Ks do not name artificial intelligence; the FY2025 10-K names it only in the risks
+  of the company's own information systems. That is LOW's reading. No 10-K names a weight-loss drug.
+- **Comparable store sales without the leap day,** the only figure the releases of 2024 give; total sales include it.
+- **Text only:** Groupe Del Vasto (Vast-Auto) in Canada (agreed 2023-12-18, bought in January 2024; the FY24 guide includes it) and each repurchase authorization between reports ($20.25 billion on 2022-05-16 to $31.75 billion on 2026-06-01). The share term adds +6.0% to +7.0%/yr.
+- **Adds nothing:** the trading-plan, note-offering, credit-agreement, director, succession and annual-meeting 8-Ks (but for the split and the authorizations), and the notices of release dates.
+- **Anachronism list:** one term, Groupe Del Vasto (2023-12-18). Not searched for in the other tickers' models.
+- **Builder:** `on_basis`, a check that every split of the price series has its record, and the two theme readings. All inert before 2022.
+
+**Checks.** `run` passes on 259 of 259 dates, no warning. `leak_scan --show 9999`: 14 hits, read: the midpoint of the July 2022 margin guide, 20.15%, equals a later full-year margin (13 dates), and the close of 2023-01-06, $842.52, a later share count. `forward_refs`: 0. `selftext`: 4 misses, read: $17,782.0M and
+$2,762.0M are 2025's $17,781,992 and $2,761,993 thousand, rounded. Controls: 137 altered facts, none changes an earlier date, all change the first weekly date on or after publication (the split's ratio: from 2025-06-13). Firewall: 0 files changed at 40 cutoffs (each source date of the range, 2022-01-01, the two theme
+dates, the day of the split and 2026-12-19); the planted facts now include a later split and readings of GENAI and GLP1.
+
+Seen in the build (method behaviour, not tuned):
+- **Classes: 220 RICH, 27 CHEAP, 12 FAIR.** By year (CHEAP/FAIR/RICH): 2022 25/2/25, 2023 0/5/47, 2024 2/3/47, 2025 0/0/52, 2026 0/2/49. **Tiers: 85 AVOID, 62 BUY, 60 WATCHLIST, 52 ACCUMULATE.** The last date, 2026-12-18, is FAIR and ACCUMULATE.
+- The multiple runs from 17.6x (2022-05-20) to 37.1x (2025-09-12), the 20th to 100th percentile of a window whose median is 20.3-21.5x. The EPP floor is 16-18x, and the price is 10% to 106% above it.
+- BASE is +21.1%/yr on the last FY21 guide, +4.1% to +9.2% on the FY22 guides, +9.4% to +13.2% in 2023-2025 and +12.0% to +15.2% in 2026; the falling share count gives about half of it. BULL is the ten-year EPS growth, +17% to +23%/yr.
+- RICH stands beside BUY and ACCUMULATE on many dates of 2022-2024: BULL compounds the decade's EPS growth, so ratio B stays low while the 15% hurdle already asks for more than the signals give.
+- 98 dates have a robustness variant in another class. The two FAIR dates of 2026 (2026-10-30 and 2026-12-18) are among them.
+
+How far each call moves the classes (259 dates re-run with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| no EPS guide, the last full year's figure standing | 22 (to a dearer class) | 125 |
+| no sales and margin guide, the latest quarter's figures to the end | 13 (11 to a cheaper class) | 0 |
+| the sales guide kept, no guided margin step | 4 (to a cheaper class) | 0 |
+| comparable store sales in place of sales growth in every print | 3 (to RICH) | 0 |
+| 2017 at a derived $12.08, without the tax law | 0 | 3 |
+| the FY2025 10-K's EPS of 2016-2024 unrounded | 0 | 2 |
+| 2022 and 2024 without their fourth-quarter charges | 0 | 1 |
+| the last FY26 guide without the tariff refunds; scenario prices unrounded; ECOMMERCE without its factor pair | 0 | 0 |
+| a five-year P/E window | 55 (27 to a cheaper class, 28 to a dearer one) | 110 |
+| no share-count term | 15 (to a dearer class) | 0 |
+| EPP floor at the 10th-percentile P/E | 3 (to a dearer class) | 0 |
+| every data signal at its BEAR value | 37 (to RICH) | 0 |
+| every data signal at its XBULL value | 151 (to a cheaper class) | 0 |
+
+Judgement calls that could carry hindsight:
+- the ten-year P/E window, a frozen rule: the largest lever of the range (55 classes against five years);
+- the share-count term, which the frozen rule carries forward at +6% to +7%/yr (15 classes without it);
+- GENAI and GLP1 out of scope, ECOMMERCE and EV on the watch list and never re-filed, and DURABLE (text and label only);
+- the charges of 2022 and 2024 and the tariff refunds left in (no class).
+
+This is the last range: the week after 2026-12-18 is unfinished. A later session starts with the week of 2026-12-21, the Q4 FY26 release and the FY2026 10-K, in a sixth generator. The next source id is OR151.
 
 <!-- end of ORLY -->
 
