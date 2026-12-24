@@ -2217,6 +2217,16 @@
     "note": "ServiceNow's later name for its platform; first in a ServiceNow filing in its 8-K of 2025-07-23 (after the close, so it counts from the next trading day), EDGAR full-text search"
    },
    {
+    "term": "Moveworks",
+    "first_seen": "2025-03-10",
+    "note": "the AI assistant company ServiceNow agreed to buy; first in a ServiceNow filing in its 8-K of 2025-03-10 (before the open), EDGAR full-text search"
+   },
+   {
+    "term": "ServiceNow Otto",
+    "first_seen": "2026-07-23",
+    "note": "ServiceNow's AI assistant product; first in a ServiceNow filing in its 8-K of 2026-07-22 (after the close, so it counts from the next trading day), EDGAR full-text search"
+   },
+   {
     "term": "Marriott Bonvoy",
     "first_seen": "2019-03-01",
     "note": "Marriott's loyalty programme after the Starwood merger; first in a Marriott filing in its 8-K of 2019-02-28 (accepted 2019-02-28 16:55 ET, after the close, so it counts from the next trading day), EDGAR full-text search"

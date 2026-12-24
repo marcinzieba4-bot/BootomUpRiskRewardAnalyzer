@@ -4,10 +4,12 @@ the fact's publication may change, and the first weekly date on or after it must
 
     python3 retro/generators/now/controls_now.py <scratch-out> [--part K/N] [--from 2018-01-01]     # --from: facts published from that day only
 """
-import contextlib, copy, glob, io, json, os, shutil, sys
+import contextlib, copy, functools, glob, io, json, os, shutil, sys
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 sys.path.insert(0, os.path.join(REPO, "retro"))
 import build_now as B  # noqa: E402
+B.retro_tool.chart = functools.lru_cache(None)(B.retro_tool.chart)                  # read once: the builder only reads them
+B.retro_tool.load_taxonomy = functools.lru_cache(None)(B.retro_tool.load_taxonomy)
 OUT = sys.argv[1]
 K, N = (int(x) for x in (sys.argv[sys.argv.index("--part") + 1] if "--part" in sys.argv else "1/1").split("/"))
 FROM = sys.argv[sys.argv.index("--from") + 1] if "--from" in sys.argv else ""
@@ -40,6 +42,10 @@ for i, p in enumerate(F0["prints"]):
         q["raw"].update(sub_k=q["raw"]["sub_k"] * 1.1, sales_k=q["raw"]["sales_k"] * 1.1)
         rederive(q)
     C.append((f"print {p['quarter']} revenue", p["published"], alter))
+    if p.get("note"):
+        def alter(f, i=i):
+            f["prints"][i]["note"] += " ALTERED"
+        C.append((f"print {p['quarter']} note", p["published"], alter))
     if p["raw"]["deferred_prior_k"]:
         def alter(f, i=i):
             f["prints"][i]["raw"]["deferred_k"] *= 1.1
@@ -55,7 +61,7 @@ for i, p in enumerate(F0["prints"]):
             C.append((f"print {p['quarter']} full-year loss", p["published"], alter))
         else:
             def alter(f, i=i):
-                f["prints"][i]["fy_actual"]["eps_gaap"] = 0.70
+                f["prints"][i]["fy_actual"]["eps_gaap"] = round(f["prints"][i]["fy_actual"]["eps_gaap"] * 1.186, 2)      # 2020: $0.70
             C.append((f"print {p['quarter']} full-year EPS", p["published"], alter))
         if "restates" in p["fy_actual"]:
             def alter(f, i=i):
@@ -88,7 +94,8 @@ for i, g in enumerate(F0["guides"]):
 for i, v in enumerate(F0["history_vintages"]):
     def alter(f, i=i):
         f["history_vintages"][i]["eps_normalized"]["2011"] = 0.09
-    C.append((f"vintage {v['fy_label']} fiscal 2011 EPS", v["published"], alter))
+    if "2011" in v["eps_normalized"]:
+        C.append((f"vintage {v['fy_label']} fiscal 2011 EPS", v["published"], alter))
     def alter(f, i=i):
         y = max(f["history_vintages"][i]["revenue_usd_b"])
         f["history_vintages"][i]["revenue_usd_b"][y] *= 1.1
@@ -100,6 +107,31 @@ for i, v in enumerate(F0["history_vintages"]):
         def alter(f, i=i):
             f["history_vintages"][i]["eps_normalized"]["2020"] = 0.70
         C.append((f"vintage {v['fy_label']} 2020 EPS", v["published"], alter))
+    for y in [y for y in v["eps_normalized"] if y > "2020"]:
+        def alter(f, i=i, y=y):
+            f["history_vintages"][i]["eps_normalized"][y] *= 1.2
+        C.append((f"vintage {v['fy_label']} {y} EPS", v["published"], alter))
+    if "2023" in v["eps_excluded"]:
+        def alter(f, i=i):
+            f["history_vintages"][i]["eps_excluded"]["2023"] += " ALTERED"
+        C.append((f"vintage {v['fy_label']} 2023 excluded", v["published"], alter))
+    if "shares_sources" in v:
+        def alter(f, i=i):
+            y = max(f["history_vintages"][i]["diluted_shares_m"])
+            f["history_vintages"][i]["diluted_shares_m"][y] *= 1.1
+        C.append((f"vintage {v['fy_label']} last share count", v["published"], alter))
+for i, e in enumerate(F0["events"]):
+    def alter(f, i=i):
+        f["events"][i]["risk_quote"] = "ALTERED"
+    C.append((f"AI words of the {e['doc']}", e["published"], alter))
+for i, b in enumerate(F0.get("buybacks", [])):
+    def alter(f, i=i):
+        f["buybacks"][i]["text"] += " ALTERED"
+    C.append((f"repurchase statement of {b['published']}", b["published"], alter))
+for i, x in enumerate(F0["splits"]):          # the approval is not read before the first day of trading on the new basis
+    def alter(f, i=i):
+        f["splits"][i]["ratio"] = 4
+    C.append((f"the {x['label']} split", x["effective"], alter))
 C = [c for c in C if c[1] >= FROM]
 base = build_all(F0, f"base{K}")
 for d, m in base.items():

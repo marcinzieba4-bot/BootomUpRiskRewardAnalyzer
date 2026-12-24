@@ -6032,7 +6032,12 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018-2021: 209 dates, none refused (`gen_now_2018.py`). $0.08 stands to 2021-01-22, as 2017 and 2018 are losses and 2019's $3.18 fails the mirror
   test (a $574M tax benefit); 2020's $0.59 passes both tests and anchors from 2021-01-29. BASE reads the subscription revenue guide in constant
   currency (total revenue is not guided). The margin step runs only where the guide and the last year's margin are above zero: it lifts BASE to
-  +65-97% in 2020 (39 classes). CHEAP 89, FAIR 64, RICH 56; BUY 168. 2022-2026 next: one-off tests of 2021 first, then GENAI's reading.
+  +65-97% in 2020 (39 classes). CHEAP 89, FAIR 64, RICH 56; BUY 168.
+  2022-2026: 259 dates to 2026-12-18, none refused (`gen_now_2022.py`). 2021, 2022, 2024 and 2025 pass the one-off tests; 2023's $8.42 fails the mirror test
+  ($1,050M tax benefit), so 2022's $1.60 stands through 2024. Fiscal 2011 leaves with 2021. The 5-for-1 split of 2025-12-18 is encoded (`splits`,
+  `on_basis`). BASE is the subscription guide in constant currency; the margin step runs on every date and is negative from April 2026 (10-11% guided on
+  13.74%). GENAI is on the watch list from the FY2024 10-K (text only). CHEAP 238, FAIR 18, RICH 3; BUY 258: the window keeps 2020-2022's 214-958x, so
+  CHEAP means far below its own old multiple, not cheap on earnings. Last date CHEAP / BUY ($79.49, 47.6x, below the bear case and the floor).
 <!-- NOW notes end -->
 <!-- INTU notes start -->
   INTU (Intuit Inc., Nasdaq: INTU, CIK 896878), the hundred-and-seventy-fourth ticker, sits in `staging/retrospective/INTU` (2008-01-04 to 2009-12-31, 105 dates,

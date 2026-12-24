@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  NOW  ·  ServiceNow, Inc.  ·  $434.51  ·  RETROSPECTIVE as of 2022-09-02
+  Signal: ◉ BUY   Ratio B: -0.02x   Adj gap: +0.73  [UNDERVALUED]
+  Point-in-time: 10 sources, latest published 2022-09-02; latest print Q2 2022 (Jul 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2022E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Subscription                  $ 6.920  $6.920  $14.047   +0.000   +7.127
+    +30.0% revenue in FY21
+  Professional services and ot  $ 0.401  $0.401  $0.814   +0.000   +0.413
+    +38.6% revenue in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 7.321  $7.321  $14.861   +0.000   +7.540
+  FY2022E = FY21 $5.896B × (1 + 24.2%: the FY22 subscription revenue guide $6,915-6,925M at its midpoint against FY21's $5,573M, applied to total revenue); split pro rata to FY21 revenue lines
+  Q2 2022 (Jul 27): revenue $1.752B +24.3% YoY (+1.7% QoQ); subscription +24.7%; deferred revenue +21.9%; R&D + S&M + G&A +30.3%;
+  gross margin 77.80% (+114.7bp); operating margin 1.26% (-236.4bp); EPS $0.10 vs $0.29
+  Revenue: revenue $1,752.0M vs $1,409.0M a year earlier, $1,722.0M the quarter before; subscription $1,658.0M vs $1,330.0M; deferred revenue $3,744.0M vs $3,072.0M a year earlier (the Q2 2021 balance); GAAP diluted EPS $0.10 vs $0.29; weighted diluted shares 203.0M; a year earlier pre-tax income includes a $1.0M loss on the 2022 Notes
+  Q3 2022: subscription revenue guided at $1,750-1,755M, +23% as reported and +27.5% in constant currency (NW51); FY22: subscription revenue $6,915-6,925M; no total revenue guide and no fiscal-year EPS guide; the FY22 GAAP operating margin guided at 5% is a guided step from FY21's 4.36%
+
+  FY2022E EPS check:  $7.321B × 4.2% pre-tax × (1−7.6%) ÷ 0.203B  =  $1.41  (FY2022E: no fiscal-year EPS guide, so the $1.13 of FY2021, the last full year, stands)
+  FY2024E BEAR check: $7.321B × 4.2% ÷ 0.224B  =  $1.28  (scenario $1.13)
+  FY2024E BULL check: $14.861B × 4.6% ÷ 0.224B  =  $2.84  (scenario $4.15)
+  Every 1pp of pre-tax margin ≈ $0.333 EPS ≈ $171.79/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Subscription revenue growth           +80.0%    ≥98.0%   ≥116.0%   ≥371.0%    +24.7%  ⚠ BEAR  █░░░
+  Deferred revenue growth               +31.0%    ≥70.0%   ≥109.0%   ≥143.0%    +21.9%  ⚠ BEAR  █░░░
+  Gross margin change                 -3720.0bp  ≥-1700.0bp  ≥330.0bp  ≥1120.0bp  +114.7bp  ◦ BASE  ██░░
+  Opex growth less revenue            +277.0pp   ≤96.0pp  ≤-86.0pp  ≤-283.0pp    +6.0pp  ◦ BASE  ██░░
+  Operating margin change             -12630.0bp  ≥-3490.0bp  ≥5660.0bp  ≥15530.0bp   +64.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope       +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $434.51 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.95  →  Gap +0.73  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenue +30.5%, gross margin 77.0%; Q2 subscription revenue +24.7%, gross margin 77.80% (+115bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 384.5x FY22E vs a 515.7x 2.7-yr ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q3 2022 subscription revenue guide $1,750-1,755M vs $1,427M a year earlier, in constant currency as stated +27.5% vs a 37.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and investments $5.442B, long-term debt $1,485.0M (Q2 2022), FY21 cash from operations $2.191B, no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Subscription revenue growth           +24.7%    +80.0%  +55.3%  New subscriptions and renewals slow: …
+  Deferred revenue growth               +21.9%    +31.0%   +9.1%  Billings slow ahead of revenue: the n…
+  Gross margin change                 +114.7bp  -3720.0bp  -3834.7bp  Data-center and service costs outgrow…
+  Opex growth less revenue              +6.0pp  +277.0pp  +271.0pp  Sales and marketing, R&D and G&A do n…
+  Operating margin change              +64.0bp  -12630.0bp  -12694.0bp  Operating leverage works in reverse
+  Disruption theme: none in scope       +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers this …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$748.86  (model)  /  $469.29 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: revenue went from +26.6% (Q1 2022) to +24.3% YoY (Q2 2022), +1.7% on the quarter before;
+  the bear case needs a downturn in gross margin (+114.7bp now)
+  and deferred revenue growth (+21.9% YoY) giving way. New contracts slow first; the bear needs customers
+  to stop renewing and adding users at the same time.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.13  (FY2022E: no fiscal-year EPS guide, so the $1.13 of FY2021, the last full year, stands)
+  Min viable P/E at panic:          402x  [median of calendar-year P/E lows: 2020 423.0x, 2021 402.1x, 2022 364.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $454.26/share
+  Current $434.51 vs Updated EPP $454.26:  -4%  ✓ BELOW panic floor — deep-value zone
+  Bear $469.29 vs Updated EPP $454.26:  +3%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Subscription revenue growth                   98.0      +73.3   BASE floor (vs +25 now)
+  Deferred revenue growth                       70.0      +48.1   BASE floor (vs +22 now)
+  Gross margin change                        -1700.0    -1814.7   BASE floor (vs +115 now)
+  Opex growth less revenue                      96.0      +90.0   BASE floor (vs +6 now)
+  Operating margin change                    -3490.0    -3554.0   BASE floor (vs +64 now)
+  Disruption theme: none in scope                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.13 × (1+33.4%)² = $2.01
+  At 515x P/E (conservative):  $1,034.92/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $1,034.92  (▲600.41 from $434.51)
+  Conservative total return:  +138% over 2yr  = +69%/yr
+
+  At 384.5x the multiple is already near its 515x median, so the conservative
+  case is a growth question: breakeven at 515x needs FY2024E EPS of $0.84,
+  i.e. -13.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr, or since the listing on 2012-06-29)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $406.47  –  $707.60  (at 9th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         51% annualized (251 daily log returns, 1-yr or since the listing)
+  Beta vs broad market: 1.79
+  1-sigma range (1yr):  $211.17  –  $657.85  ($434.51 ± 51%)
+  2-sigma range (1yr):  $-12.17  –  $881.19
+  ────────────────────────────────────────────────────────────
+  Bear $469.29 requires:  ~-0.2σ price move  (within normal vol range)
+  A subscription business whose revenue follows contracts already signed: the stock is +5% off its May
+  low (52 weeks, or since the listing) while revenue went from +26.6% (Q1 2022) to +24.3% YoY (Q2 2022), +1.7% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.13  415.3x  $ 469.29    44.8%     72.2%   -27.5pp  EPS +0.0%/yr (worst year FY20-FY21, capped at 0%); P/E to its 10th pct
+  BASE        2.07  515.7x  $1,067.50    41.2%     20.7%   +20.5pp  EPS +35.4%/yr (Q3 guide YoY + margin + buyback); P/E at its 2.7-yr ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 median
+  BULL        4.15  612.9x  $2,543.54    11.8%      5.9%    +5.9pp  EPS +91.5%/yr (FY20-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.15  817.0x  $3,390.55     2.2%      1.1%    +1.1pp  EPS +91.5%/yr (no 2-yr run in FY20-FY21: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,025.65  /  Market EV: $748.86  /  Current: $434.51
+  Conservative EV (2yr, ④): $1,034.92 + $0.00 divs = $1,034.92 total value
+  Downside (→ Bear $469.29): -8.0%   Upside (→ Bull $2543.54): 485.4%   Ratio B -0.02x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $434.51 the market needs $574.64 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 1.95: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.02x      -4%    +0.73  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.03x      -4%    +0.73  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    -0.01x      -4%    +0.95  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.02x      -4%    +0.73  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                         -0.01x      -4%    +0.95  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.02x      -4%    +1.03  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.02x      -5%    +0.73  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.02x      -4%    +0.73  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2022 print (the quarter ends in September) — revenue against the Q3 2022 subscription revenue guide $1,750-1,755M vs $1,427M a year earlier, in constant currency as stated: +27.5% YoY
+  (2) Gross margin — +114.7bp in Q2 2022: data-center and professional services costs against revenue
+  (3) The Q3 2022 subscription revenue guide, +27.5% YoY in constant currency: the release guides that line, not total revenue
+  (4) Deferred revenue, +21.9% YoY in Q2 2022: billings run ahead of revenue, so slower signings would show here first
+  (5) Capital structure at 385x — no dividend ('Our board of directors currently intends to retain any future earnings to support operations and to finance the growth and development of our business, and therefore does not intend to pay cash dividends on our common stock for the foreseeable future.') and no share repurchase program
+  ◉ BUY  |  EPP floor $454.26  |  ADD below ~$907.38  |  TRIM above $2,543.54
+════════════════════════════════════════════════════════════════════════
+

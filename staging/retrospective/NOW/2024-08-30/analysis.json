@@ -1,0 +1,248 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NOW",
+ "company": "ServiceNow, Inc.",
+ "as_of": "2024-08-30",
+ "price_date": "2024-08-30",
+ "price": 855.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); subscription revenue, deferred revenue, margin and expense signals with ServiceNow's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are the end-to-end intelligent workflow automation platform for digital businesses.' 'Subscription revenues are primarily comprised of fees that give customers access to the ordered subscription service for both self-hosted offerings and cloud-based subscription offerings, and related standard and enhanced support and updates, if any, to the subscription service during the subscription term.' 'The markets for our enterprise cloud solutions are rapidly evolving and highly competitive, with relatively low barriers to entry.' The FY2023 10-K names a season, not a cycle, in when customers sign: 'We have historically experienced seasonality in terms of when we enter into customer agreements.'; the themes live on this date: (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'): the FY2023 10-K names the cloud as ServiceNow's own delivery, the side that displaces on-premise software. GENAI's scope names software seats, which ServiceNow sells, but a theme joins the watch list only from a company filing that names it as a competitive risk, and the FY2023 10-K names AI in its own products and as a development ServiceNow must keep pace with, and no AI rival ('keep pace with rapidly changing technological developments, such as AI, which may disrupt talent needs and the enterprise software marketplace'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are the end-to-end intelligent workflow automation platform for digital businesses.' 'Subscription revenues are primarily comprised of fees that give customers access to the ordered subscription service for both self-hosted offerings and cloud-based subscription offerings, and related standard and enhanced support and updates, if any, to the subscription service during the subscription term.' 'The markets for our enterprise cloud solutions are rapidly evolving and highly competitive, with relatively low barriers to entry.' The FY2023 10-K names a season, not a cycle, in when customers sign: 'We have historically experienced seasonality in terms of when we enter into customer agreements.'; the themes live on this date: (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'): the FY2023 10-K names the cloud as ServiceNow's own delivery, the side that displaces on-premise software. GENAI's scope names software seats, which ServiceNow sells, but a theme joins the watch list only from a company filing that names it as a competitive risk, and the FY2023 10-K names AI in its own products and as a development ServiceNow must keep pace with, and no AI rival ('keep pace with rapidly changing technological developments, such as AI, which may disrupt talent needs and the enterprise software marketplace'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.26x; +33% to EPP floor; model-vs-market gap +0.04; conservative 2yr +87%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.26,
+  "ratio_b_fmt": "0.26x",
+  "epp": 643.2,
+  "epp_gap_pct": 32.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.6,
+  "sca": -0.055,
+  "adj_composite": 1.545,
+  "market_composite": 1.51,
+  "adj_gap": 0.04,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 87.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.6,
+    "pe": 270.6,
+    "price": 432.96,
+    "desc": "EPS +0.0%/yr (worst year FY20-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.41,
+    "pe": 482.1,
+    "price": 1643.96,
+    "desc": "EPS +46.0%/yr (Q3 guide YoY + margin + buyback); P/E at its 4.7-yr ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY23 median"
+   },
+   "BULL": {
+    "eps": 4.34,
+    "pe": 577.1,
+    "price": 2504.61,
+    "desc": "EPS +64.7%/yr (FY20-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.34,
+    "pe": 755.4,
+    "price": 3278.44,
+    "desc": "EPS +64.7%/yr (best 2-yr run FY20-FY22, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.26,
+   "epp_gap_pct": 32.9,
+   "adj_gap": 0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": 32.9,
+   "adj_gap": 0.25,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.37,
+   "epp_gap_pct": 32.9,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 32.9,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.28,
+   "epp_gap_pct": 32.9,
+   "adj_gap": 0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.26,
+   "epp_gap_pct": 32.9,
+   "adj_gap": 0.34,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.26,
+   "epp_gap_pct": 31.9,
+   "adj_gap": 0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.26,
+   "epp_gap_pct": 32.9,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "NOW (retrospective, 2024-08-30) ◉ BUY — Ratio B 0.26x (49.4% downside to Bear $432.96 / +192.9% upside to Bull $2504.61) | Adj composite 1.55 vs market 1.51: gap +0.04 [FAIRLY VALUED] | +33% above the EPP floor $643.20 (402x FY24E $1.60) | Conservative 2-yr case: +87.0% total (+43.5%/yr) | At 534.4x FY24E the 15% hurdle price $1,130.74 sits at or below the BASE case; revenue +22.2% YoY in Q2 2024, forward revenues +20.5% (Q3 2024 subscription revenue guide $2,660-2,665M vs $2,216M a year earlier, in constant currency as stated); no theme is on the watch list for a cloud software company on this date (OFFSHORE is scoped to IT services, CLOUD is scoped to on-premise IT, ECOMMERCE is scoped to physical retail, STREAMING is scoped to linear TV and pay-TV, ENERGY_TRANSITION is scoped to fossil reserves and refining, EV is scoped to combustion vehicles and fuel retail, CRYPTO is scoped to payments, banks and exchanges, GLP1 is scoped to food, beverages and medical devices; GENAI names software seats, but the FY2023 10-K names no AI rival).",
+ "sources": [
+  {
+   "id": "NW71",
+   "published": "2024-01-26",
+   "filed": "accepted 2024-01-25 16:59 ET (after the 16:00 ET close)",
+   "title": "ServiceNow FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000030/now-20231231.htm",
+   "supports": "the statements of operations, the business description, competition, seasonality, the listing and the dividend policy, the repurchase program"
+  },
+  {
+   "id": "NW70",
+   "published": "2023-01-31",
+   "filed": "accepted 2023-01-30 17:43 ET (after the 16:00 ET close)",
+   "title": "ServiceNow FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371523000035/now-20221231.htm",
+   "supports": "the statements of operations, the business description, competition, seasonality, the listing and the dividend policy"
+  },
+  {
+   "id": "NW48",
+   "published": "2021-02-12",
+   "filed": "accepted 2021-02-11 19:17 ET (after the 16:00 ET close)",
+   "title": "ServiceNow FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371521000061/now-20201231.htm",
+   "supports": "the statements of operations and selected data, the business description, competition, seasonality, the listing and the dividend policy"
+  },
+  {
+   "id": "NW47",
+   "published": "2020-02-20",
+   "filed": "accepted 2020-02-20 07:38 ET, before the open",
+   "title": "ServiceNow FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371520000072/now-20191231x10kxinpro.htm",
+   "supports": "the statements of operations and selected data, the business description, competition, seasonality, the listing and the dividend policy"
+  },
+  {
+   "id": "NW46",
+   "published": "2019-02-27",
+   "filed": "accepted 2019-02-27 08:09 ET, before the open",
+   "title": "ServiceNow FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371519000070/now-20181231x10k.htm",
+   "supports": "the statements of operations and selected data, the business description, competition, seasonality, the listing and the dividend policy"
+  },
+  {
+   "id": "NW69",
+   "published": "2022-02-04",
+   "filed": "accepted 2022-02-03 17:07 ET (after the 16:00 ET close)",
+   "title": "ServiceNow FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371522000024/now-20211231.htm",
+   "supports": "the statements of operations, the business description, competition, seasonality, the listing and the dividend policy"
+  },
+  {
+   "id": "NW45",
+   "published": "2018-03-01",
+   "filed": "accepted 2018-02-28 17:25 ET (after the 16:00 ET close)",
+   "title": "ServiceNow FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371518000058/now-20171231x10k.htm",
+   "supports": "the statements of operations and selected data, the business description, competition, seasonality, the listing and the dividend policy"
+  },
+  {
+   "id": "NW57",
+   "published": "2024-01-25",
+   "filed": "accepted 2024-01-24 16:11 ET (after the 16:00 ET close)",
+   "title": "ServiceNow Q4 2023 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000009/erq4fy23.htm",
+   "supports": "the Q4 2023 statements of operations and balance sheet, the GAAP to non-GAAP reconciliation, the financial outlook and its reconciliation to GAAP"
+  },
+  {
+   "id": "NW58",
+   "published": "2024-04-25",
+   "filed": "accepted 2024-04-24 16:11 ET (after the 16:00 ET close)",
+   "title": "ServiceNow Q1 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000163/erq1fy24.htm",
+   "supports": "the Q1 2024 statements of operations and balance sheet, the GAAP to non-GAAP reconciliation, the financial outlook and its reconciliation to GAAP"
+  },
+  {
+   "id": "NW59",
+   "published": "2024-07-25",
+   "filed": "accepted 2024-07-24 16:15 ET (after the 16:00 ET close)",
+   "title": "ServiceNow Q2 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371524000269/erq2fy24.htm",
+   "supports": "the Q2 2024 statements of operations and balance sheet, the GAAP to non-GAAP reconciliation, the financial outlook and its reconciliation to GAAP"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-08-30",
+   "title": "Yahoo Finance daily prices, ServiceNow, Inc. common stock (NYSE: NOW) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NOW/history",
+   "supports": "close $855.00 as traded on AS_OF, 52-week range, realized vol, beta, the 4.7-yr ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY23 P/E distribution from 2020-01-02"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2080 after 2024 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}
