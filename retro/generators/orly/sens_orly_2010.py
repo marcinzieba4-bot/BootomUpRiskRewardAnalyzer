@@ -143,7 +143,7 @@ def eng(old, new):
 
 five = [("if d > minus_years(as_of, 10)]", "if d > minus_years(as_of, 5)]")]
 NOGUIDE = drop("rev_guide_usd_b", "op_margin_guide_pct")
-V = [("comparable store sales as the growth where no filing guides sales (2010 to 2011-02-18)", facts(comps_growth), engine0, [SP]),
+V = [("comparable store sales in place of sales growth in every print (BASE to 2011-02-18, the growth signal throughout)", facts(comps_growth), engine0, [SP]),
      ("no sales and margin guide used: the latest quarter's growth and margin change to the end", facts(NOGUIDE), engine0, None),
      ("the sales guide kept, no guided margin step", facts0, eng(MC, "MARGIN_CONTRIB    = 0.0"), None),
      ("2009 EPS at the reported $2.23 (as the later comparisons show it)", facts(eps_2009), engine0, None),
