@@ -9014,6 +9014,11 @@ try:
         f["notes"].append({"published": later, "source": last["source"], "topic": "deal", "text": "PLANTED", "quote": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED"})
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
+        # (ETN 2010-2013) a later split of 50 for 1 said to be effective since the start of the cutoff's year, and later sales outlooks without acquisitions
+        f["splits"].append({"published": later, "source": last["source"], "effective": cutoff[:4] + "-01-03", "ratio": 50, "quote": "PLANTED", "note": "PLANTED"})
+        for y in (int(cutoff[:4]), int(cutoff[:4]) + 1):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "core_m": 99999,
+                                "core_base_m": 1.0, "core_note": "PLANTED"})
     # </ETN firewall block>
     # <RTX firewall block>
     if TICKER == "RTX":    # absurd full-year actuals on the planted print for the year after the latest vintage or Q4 print, a later vintage whose

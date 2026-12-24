@@ -1,0 +1,200 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ETN",
+ "company": "Eaton Corporation",
+ "as_of": "2010-08-20",
+ "price_date": "2010-08-20",
+ "price": 73.04,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: the FY2009 10-K does not call its business cyclical. The business: 'Eaton Corporation is a diversified power management company with 2009 sales of $11.9 billion'; 'Principal methods of competition in these segments are performance of products and systems, technology, customer service and support, and price' (the Electrical segments); the risk: 'Future downturns in any of the markets that Eaton serves could adversely affect the Company’s revenues, operating results and profitability'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "DURABLE: the FY2009 10-K does not call its business cyclical. The business: 'Eaton Corporation is a diversified power management company with 2009 sales of $11.9 billion'; 'Principal methods of competition in these segments are performance of products and systems, technology, customer service and support, and price' (the Electrical segments); the risk: 'Future downturns in any of the markets that Eaton serves could adversely affect the Company’s revenues, operating results and profitability'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'). durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.61x; +26% to EPP floor; model-vs-market gap +1.41; conservative 2yr +20%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.61,
+  "ratio_b_fmt": "1.61x",
+  "epp": 58.2,
+  "epp_gap_pct": 25.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.55,
+  "sca": 0.098,
+  "adj_composite": 3.648,
+  "market_composite": 2.24,
+  "adj_gap": 1.41,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 20.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.59,
+    "pe": 11.8,
+    "price": 7,
+    "desc": "EPS -65.1%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.75,
+    "pe": 15.0,
+    "price": 86,
+    "desc": "EPS +8.9%/yr (FY10 organic outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.75,
+    "pe": 19.9,
+    "price": 114,
+    "desc": "EPS +8.9%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.75,
+    "pe": 28.5,
+    "price": 306,
+    "desc": "EPS +48.9%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.61,
+   "epp_gap_pct": 25.5,
+   "adj_gap": 1.41,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 20.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.72,
+   "epp_gap_pct": 25.5,
+   "adj_gap": 1.87,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 20.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 5.1,
+   "epp_gap_pct": 25.5,
+   "adj_gap": 0.87,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 20.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.47,
+   "epp_gap_pct": 25.5,
+   "adj_gap": 1.47,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 20.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.74,
+   "epp_gap_pct": 25.5,
+   "adj_gap": 1.37,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 20.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.61,
+   "epp_gap_pct": 25.5,
+   "adj_gap": 1.71,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 20.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.61,
+   "epp_gap_pct": 0.4,
+   "adj_gap": 1.41,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 20.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.61,
+   "epp_gap_pct": 25.5,
+   "adj_gap": 1.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 20.4,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "ETN (retrospective, 2010-08-20) ◐ WATCHLIST — Ratio B 1.61x (90.4% downside to Bear $7 / +56.1% upside to Bull $114) | Adj composite 3.65 vs market 2.24: gap +1.41 [UNDERVALUED] | +25% above the EPP floor $58 (12x FY10E $4.85) | Conservative 2-yr case: +20.4% total (+10.2%/yr) | At 15.1x FY10E the 15% hurdle price $97 sits between the BASE and BULL cases; organic sales +16.0% and EPS +682.4% in Q2 FY10, forward sales +10.5% (FY10 organic growth outlook); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "ET29",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-02-26 16:27 ET, after the close: counted from the next trading day",
+   "title": "Eaton Corporation, FY2009 Form 10-K (accession 0000950123-10-018180)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31277/000095012310018180/l38359e10vk.htm",
+   "supports": "the FY2009 history vintage: 2000-2009; the business and risk sentences; the FY2010 outlook"
+  },
+  {
+   "id": "ET28",
+   "published": "2010-01-25",
+   "filed": "accepted 2010-01-25 09:05 ET, before the open",
+   "title": "Eaton Corporation, Q4 and full-year 2009 results (8-K) (accession 0001157523-10-000271)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31277/000115752310000271/a6151942.htm",
+   "supports": "the Q4 FY2009 print, the FY2009 figures and the FY2010 guide"
+  },
+  {
+   "id": "ET30",
+   "published": "2010-04-20",
+   "filed": "accepted 2010-04-20 08:48 ET, before the open",
+   "title": "Eaton Corporation, Q1 2010 results (8-K) (accession 0001157523-10-002127)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31277/000115752310002127/a6254864.htm",
+   "supports": "the Q1 FY2010 print and the FY2010 guide"
+  },
+  {
+   "id": "ET31",
+   "published": "2010-07-21",
+   "filed": "accepted 2010-07-21 08:34 ET, before the open",
+   "title": "Eaton Corporation, Q2 2010 results (8-K) (accession 0001157523-10-004119)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31277/000115752310004119/a6366227.htm",
+   "supports": "the Q2 FY2010 print, the FY2010 guide and the $0.58 dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2010-08-20",
+   "title": "Yahoo Finance daily prices, Eaton Corporation common shares (NYSE: ETN) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ETN/history",
+   "supports": "close $73.04 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution (days before 2001-01-02 as traded, with the Axcelis Technologies shares distributed then)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}
