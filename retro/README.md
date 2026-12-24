@@ -105003,7 +105003,7 @@ statements, the merger registration statement (S-4), Rockwell Collins' and Rayth
 | 2019-07-24 to 10-18 (13) | Q2 2019 | $7.975 | $123-138 | 15.5-17.3x (18-67) | 16.6-16.7x | +10% to +30% | +16.2% | CHEAP 10, FAIR 2, RICH 1 |
 | 2019-10-23 to 2020-01-24 (14) | Q3 2019 | $8.10 | $140-154 | 17.3-19.1x (66-98) | 16.6-16.7x | +23% to +36% | +16.2% | RICH 13, CHEAP 1 |
 | 2020-01-29 to 03-27 (9) | Q4 2019 | $8.26 | $83-157 | 10.0-19.0x (0-97) | 16.6-16.7x | -23% to +36% | +9.1% | CHEAP 5, RICH 4 |
-| 2020-04-03 to 10-23 (30) | | | $50-73 | | | | | refused |
+| 2020-04-03 to 10-23 (30) | | | $50-72 | | | | | refused |
 | 2020-10-28 to 2021-01-22 (13) | Q3 2020 | $4.06 | $52-74 | 12.9-18.2x (1-85) | 16.7x | -8% to +30% | +30.4% | CHEAP 10, FAIR 3 |
 | 2021-01-27 to 04-23 (13) | Q4 2020 | $4.06 | $66-81 | 16.1-19.8x (33-100) | 16.7x | +15% to +42% | +9.4% | RICH 12, FAIR 1 |
 | 2021-04-28 to 07-23 (13) | Q1 2021 | $4.06 | $83-89 | 20.5-21.9x (98-100) | 16.7x | +46% to +57% | +9.9% | RICH |
@@ -105038,7 +105038,8 @@ The 30 refused dates, built on $8.26 against the price without the two businesse
 **Validation.** `retro_tool run` passes on all 179 dates with no warning. Verbatim 1868/1868. The generator asserts what it did before; each year-ago quarter that differs from its own release is one of the known restatements (pension costs in 2018, the distributions in 2020 and 2021, two segments redrawn in 2021). Controls: 88, none changes an earlier date, 2 inert (the Q1 2020 print's sales and the Q2 2020 print's sentence on orders: every date they could reach is refused).
 `leak_scan --show 9999`: 2 hits in 98,306 pairs, both read: the vintages' common sentence on the EPS basis, no fact; positive control 179 of 179. `forward_refs`: 0 in 82 facts. `selftext`: 1 miss, the words "The FY". No year after AS_OF appears outside the scenario labels. Models of each vintage were read by eye.
 
-<!-- RTX 2018-2021 firewall result -->
+**Firewall** (after the build and this section were committed, before any outcome). At all 34 cutoffs above 0 files changed and 0 models hold planted text, with 523 models before the first and 702 before the last. They ran in three separate checkouts, each with its own price cache, one cutoff at a time in each;
+24 were run again after two runs had overlapped in one checkout. The plants now cover the new name, two more themes, a distribution and an adjusted-only range. Positive controls: a print planted on 2021-06-08 reaches 2021-06-11 and not 2021-06-04, and the same print citing a source dated after AS_OF is refused.
 
 **Judgement calls that could carry hindsight.** The session knew that the shares halved in March 2020 and recovered through 2021, and that aerospace earnings came back.
 - Like with like across the distributions (52 classes against the seam), chosen after the classes of two other readings were seen, before any outcome.
