@@ -13,6 +13,13 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
+| LRCX | 2008-2009 | session_01XUZFMiQTmVrunop1kFD1kV | 12-24 10:06 | running |
+| ORCL | 2008-2009 | session_01XUZFMizHjvruhP5g16MSpb | 12-24 10:06 | running |
+| PANW | 2008-2026 | session_01XUZFMmUqWytSpDvCH2CZXr | 12-24 10:06 | running |
+| SAP | 2008-2009 | session_01XUZFMiycoezpBaq5d9PJjC | 12-24 10:06 | running |
+| CSCO | 2008-2009 | session_01XUZFMi8ruJZHDKFUdKiEkK | 12-24 10:06 | running |
+| NOW | 2008-2021 | session_01XUZFMkyiZUnab7ScbkTahm | 12-24 10:06 | running |
+| INTU | 2008-2009 | session_01XUZFMmbsw2t18Qo54Dgthm | 12-24 10:06 | running |
 
 ## Decisions given to sessions
 
