@@ -359,7 +359,9 @@ def vintage(fy):
         extra.add(K[f"F{y}"][0])
     rows = d["rows"]
     srcs = set(esrc.values()) | set(rsrc.values()) | set(ssrc.values()) | {sid} | extra
-    tw = {"doc": dn, "absent": absent, "climate_lead": CLIMATE[fy][0], "climate": quote(p, CLIMATE[fy][1]), "ai": quote(p, AI[fy])}
+    tw = {"doc": dn, "absent": absent, "climate": quote(p, CLIMATE[fy][1]), "ai": quote(p, AI[fy])}
+    if fy > 2022:                                          # the builder's own words before that: a cost of its own
+        tw["climate_lead"] = CLIMATE[fy][0]
     if fy in VEHICLE:
         tw["vehicle"] = quote(p, VEHICLE[fy])
     return {

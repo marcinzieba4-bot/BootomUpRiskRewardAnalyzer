@@ -4669,7 +4669,6 @@
      "obesity",
      "glp-1"
     ],
-    "climate_lead": "a cost of its own",
     "climate": "For example, new laws and regulations in response to climate change could result in increased energy efficiency requirements for our products and increased compliance and energy costs.",
     "ai": "Artificial intelligence (AI) and machine learning capabilities are embedded across the Webex portfolio, providing collaboration experiences that integrate people insights, relationship and audio intelligence to help improve productivity."
    }
@@ -4911,9 +4910,9 @@
      "obesity",
      "glp-1"
     ],
-    "climate_lead": "a hazard to its own operations",
     "climate": "global climate change may result in significant natural disasters occurring more frequently and/or with greater intensity, such as drought, wildfires, storms, sea-level rise, changing precipitation, and flooding.",
-    "ai": "We are continuing to incorporate Artificial Intelligence (AI) and Machine Learning (ML) across our portfolio to enable further innovation and to empower our customers to drive increased productivity and better user experiences."
+    "ai": "We are continuing to incorporate Artificial Intelligence (AI) and Machine Learning (ML) across our portfolio to enable further innovation and to empower our customers to drive increased productivity and better user experiences.",
+    "climate_lead": "a hazard to its own operations"
    }
   },
   {
@@ -5152,9 +5151,9 @@
      "obesity",
      "glp-1"
     ],
-    "climate_lead": "a hazard to its own operations",
     "climate": "global climate change may result in significant natural disasters occurring more frequently and/or with greater intensity, such as drought, wildfires, storms, sea-level rise, changing precipitation, and flooding.",
     "ai": "We provide network infrastructure to power AI training and inference workloads for both webscalers and enterprises.",
+    "climate_lead": "a hazard to its own operations",
     "vehicle": "First, we provide the underlying network connectivity for our customers, whether they are connecting traditional branch offices, data centers, smart grids, video devices, electric vehicles, or other devices."
    }
   },
@@ -5395,9 +5394,9 @@
      "obesity",
      "glp-1"
     ],
-    "climate_lead": "a hazard to its own operations",
     "climate": "global climate change may result in significant natural disasters occurring more frequently and/or with greater intensity, such as drought, wildfires, storms, sea-level rise, changing precipitation, and flooding.",
-    "ai": "We provide network infrastructure to power AI training and inference workloads for both webscale providers and enterprises."
+    "ai": "We provide network infrastructure to power AI training and inference workloads for both webscale providers and enterprises.",
+    "climate_lead": "a hazard to its own operations"
    }
   },
   {
@@ -5638,9 +5637,9 @@
      "obesity",
      "glp-1"
     ],
-    "climate_lead": "a hazard to its own operations",
     "climate": "Global climate change may increase the frequency or severity of certain natural disasters and related disruptions.",
-    "ai": "We are incorporating AI into our product portfolios across networking, security, collaboration and observability, as well as integrating our products more tightly together into a platform."
+    "ai": "We are incorporating AI into our product portfolios across networking, security, collaboration and observability, as well as integrating our products more tightly together into a platform.",
+    "climate_lead": "a hazard to its own operations"
    }
   }
  ],
