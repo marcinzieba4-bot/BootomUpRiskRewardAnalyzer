@@ -23,7 +23,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | ORLY | 2008-2009 | session_01XUZFMkVkokJbs1Z4zqKVss | 12-24 01:37 | merged 12-24 (8caeb45cae7): 105 dates, CHEAP 105; CSK in the growth holds 29 of them (the UNP and SHW rule) |
 | ADS | 2008-2009 | session_01XUZFMmxPEVXvMpkB7NBqC6 | 12-24 01:37 | merged 12-24 (fa998557a64): 35 dates, 70 refused; CHEAP 26, FAIR 6, RICH 3 |
 | MBG | 2008-2009 | session_01XUZFMhwfTcLkFQcTMokD68 | 12-24 01:37 | merged 12-24 (c1a8efcf858): 105 dates, CHEAP 87, RICH 16, FAIR 2; FY2008 excluded holds 46 of them |
-| ETN | 2010-2013 | session_01XUZFMjQS4Evmpr41cZbW6M | 12-24 02:00 | running |
+| ETN | 2010-2013 | session_01XUZFMjQS4Evmpr41cZbW6M | 12-24 02:00 | merged 12-24: 209 dates, RICH 93, CHEAP 87, FAIR 29 |
 | ORLY | 2010-2013 | session_01XUZFMk8fJA1hWvmpdLbSkW | 12-24 02:03 | running |
 | ADS | 2010-2013 | session_01XUZFMm837w48myYw2nibHZ | 12-24 02:03 | merged 12-24: 46 dates, 163 refused; RICH 43, FAIR 3 (FY2009 in the history holds 18 of them) |
 | BA | 2010-2013 | session_01XUZFMmEvsEvp99m36bRVYy | 12-24 02:11 | running |
