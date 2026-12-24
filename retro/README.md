@@ -111693,8 +111693,11 @@ Controls and checks (before any outcome):
 - **Controls** (281 dates from August 2021, in memory): 79, the 10-K's revision among them; each changes dates from its publication on, none changes an earlier one.
 - **Leak scan:** 1 hit in 203,456 pairs, no leak: a 52-week high of $63.25 on 2025-02-07 (the later gross margin of 63.25%). Positive control 259 of 259. **Forward references:** 10, the releases' own words on the guided fiscal year. **Self-text scan:** 0 misses in 1,394 tokens.
 - **Read by eye:** the facts of 2022-01-07, 2022-09-09, 2023-09-08, 2024-05-17, 2024-11-15, 2025-08-15, 2025-09-05 and 2026-12-18, the last with its report.
-- **Regression:** the 731 earlier models are byte-identical; shared code changed only in the CSCO entries of the firewall tool and the three terms. CHAINLINE
-- **Firewall:** FIREWALLLINE
+- **Regression:** the 731 earlier models are byte-identical; shared code changed only in the CSCO entries of the firewall tool and the three terms.
+  The fact sheet regenerated through all five generators from the filings is byte-identical.
+- **Firewall** (run after the models and this section were committed and pushed, before any outcome): it passes at all 29 cutoffs above (every print and vintage date of the range, its first day, GENAI's and
+  GLP1's live dates and 2026-12-19; 731 to 990 dates each), 0 files changed and no planted text. It ran in four separate copies of the commit, one cutoff at a time in each. The plants now also cover a range in
+  dollars, a later revision of every earlier print and a later vintage's words on AI. The controls are the positive check.
 
 Seen in the build (method behaviour, not tuned):
 - **RICH on 208 dates, FAIR on 50, CHEAP on 1 (2023-10-27); legacy tier AVOID on 188, WATCHLIST on 45, ACCUMULATE on 26.** The robustness block keeps one price state on 176 dates, two on 78 and three on 5. **On the
