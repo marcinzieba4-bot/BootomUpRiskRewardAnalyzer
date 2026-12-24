@@ -5968,7 +5968,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017 (209 dates, to 2017-12-29; `gen_orcl_2014.py`): EPS $2.38, $2.21, $2.07, $2.21. The license and cloud line is split from the Q4 FY14 print and regrouped at Q4 FY17: signal 1 stays the sum of its successors (`lic_parts`; 0 classes).
   RICH 170, CHEAP 29, FAIR 10; BUY 111, AVOID 56, WATCHLIST 24, ACCUMULATE 18. Non-GAAP EPS as current-year EPS would move 139 classes. MICROS and NetSuite are display-only notes; CLOUD stays on the watch list, the 2015 themes are out of scope.
   Next: `gen_orcl_2018.py`; watch the revenue lines' names, the new revenue standard (restated figures are refused), the tax law of December 2017, and `cloud` and `theme_reads` for each 10-K.
-  *Status 2026-12-24:* 523 weekly dates, 2008-01-04 to 2017-12-29, 0 refused.
+  2018-2021 (209 dates, to 2021-12-31; `gen_orcl_2018.py`): EPS $2.97, $3.08, $4.55 (FY2019-FY2021; the last with a $2.3 billion tax benefit, kept). FY2018 ($0.90) is excluded for the tax law's $7.0 billion charge (`eps_excluded`): FY2017's $2.21 stands to June 2019.
+  Cloud services share a line with support from the Q4 FY18 print: signal 1 is licenses alone, signal 2 that line (`lic_scope` "licenses"; 0 classes). FY19 year-ago columns are recast (`recast_note`); the FY2019 10-K restates FY2017 and FY2018. RICH 208, CHEAP 1;
+  AVOID 159, WATCHLIST 39, ACCUMULATE 8, BUY 3. Non-GAAP EPS would move 76 classes. Next: `gen_orcl_2022.py`; the one-off test on FY2022 ($4.7 billion litigation charge), Cerner, new revenue lines, GENAI and GLP1 in `theme_reads`.
+  *Status 2026-12-24:* 732 weekly dates, 2008-01-04 to 2021-12-31, 0 refused.
 <!-- ORCL notes end -->
 <!-- PANW notes start -->
   PANW (Palo Alto Networks, Inc., CIK 0001327567, New York Stock Exchange, Nasdaq from 2021-10-22; in staging, 2023-08-22 to 2026-12-18, 174 dates): the stock lists on
