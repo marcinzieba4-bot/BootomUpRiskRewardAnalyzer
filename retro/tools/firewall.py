@@ -8492,6 +8492,7 @@ try:
                  normalization="PLANTED", why="PLANTED", eps_normalized={y: 0.01 for y in v["eps_normalized"]},
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]},
                  theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")})
+        v.update(kind="DURABLE" if v0.get("kind") == "CYCLICAL" else "CYCLICAL", farm_words="PLANTED")      # a later vintage of the other kind (DE 2022-2026)
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]
         for y, q_ in sorted({(g["fy"], g["next_q"]) for g in f["guides"] if not g.get("withdrawn")}) + [(y0 + 1, "Q1 2099"), (y0 + 2, "Q1 2099")]:
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT, "next_q": q_})
