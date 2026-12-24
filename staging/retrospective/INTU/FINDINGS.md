@@ -1,4 +1,4 @@
-# INTU retrospective, 2008-2021: findings (HINDSIGHT)
+# INTU retrospective, 2008-2026: findings (HINDSIGHT)
 
 Everything below is computed from `outcome.json` (market data after each date). These are hypotheses for the live model, never inputs: no rule,
 parameter or encoding of the INTU series (or any other ticker's) changes because of them (retro/README.md, "The one rule", point 3). The outcomes
@@ -233,3 +233,141 @@ Rank correlation with the two-year return (against SPY in brackets): Ratio B -0.
 
 Four years of weekly dates hold about two or three independent two-year windows of one stock, and the turn in the results is one episode (every two-year window that opens after November 2020 runs through 2022), not a proof of any threshold.
 The 115% line was read off these outcomes and has to be tested on other tickers before it means anything. The twelve CHEAP dates should be left out of any test of the CHEAP class. None of the above is a rule.
+
+# 2022-2026
+
+Computed after every model of the range was built, checked, committed and firewall-tested. The same warning holds: labels, never inputs. Prices to the close of 2026-12-23.
+
+## The numbers
+
+259 weekly dates, 2022-01-07 to 2026-12-18 (`findings_tables.py --from 2022-01-01 --to 2026-12-31 --groups`); returns include dividends. **Two years are complete only for the 155 dates to 2024-12-20, one year for the 207
+to 2025-12-19:** no CHEAP date has a full two-year window yet.
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 81 | -47.7 | -64.3 | n/a | n/a | n/a | n/a | -53.5 | -44.5 | 0/0 |
+| FAIR | 43 | -3.1 | -19.0 | -49.2 | -79.0 | +82.4 | +28.2 | -42.3 | -68.4 | 0/20 |
+| RICH | 135 | +19.5 | +3.1 | +37.3 | -1.3 | +14.6 | -27.9 | +29.2 | -23.0 | 47/135 |
+| 2022 H1 | 25 | -6.8 | -1.5 | +39.0 | +15.3 | +30.8 | +0.6 | +15.3 | -30.1 | 0/25 |
+| 2022 H2 | 27 | +29.9 | +11.3 | +62.1 | +6.0 | +70.0 | -6.9 | +49.1 | -16.4 | 0/27 |
+| 2023 H1 | 26 | +48.9 | +20.4 | +49.2 | +1.6 | -3.8 | -79.4 | +46.1 | -21.3 | 0/26 |
+| 2023 H2 | 26 | +22.2 | -9.8 | +27.5 | -25.8 | -38.6 | -110.6 | +26.1 | -23.0 | 14/26 |
+| 2024 H1 | 26 | -2.5 | -13.2 | -35.6 | -77.6 | n/a | n/a | -0.3 | -55.6 | 26/26 |
+| 2024 H2 | 26 | +7.8 | -8.8 | -49.6 | -86.3 | n/a | n/a | -28.2 | -68.4 | 7/25 |
+| 2025 H1 | 26 | -31.5 | -52.4 | n/a | n/a | n/a | n/a | -45.5 | -68.4 | 0/0 |
+| 2025 H2 | 26 | -55.9 | -66.9 | n/a | n/a | n/a | n/a | -56.4 | -63.1 | 0/0 |
+| 2026 H1 | 26 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -40.3 | 0/0 |
+| 2026 H2 | 25 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -24.3 | 0/0 |
+| all | 259 | +6.6 | -9.1 | +33.5 | -4.8 | +15.1 | -27.1 | +3.5 | -30.1 | 47/155 |
+
+(Averages, drawdowns and three-year figures cover the days so far where a window is still open.)
+
+2-year scenario landing by class (155 dates): FAIR BEAR 18, FAIR BULL 2, RICH BASE 25, RICH BEAR 13, RICH BULL 97
+
+| grouping | range | 2y total % | 2y vs SPY | dates ahead of SPY at 2y |
+|---|---|---|---|---|
+| adj gap, highest third (51 dates) | -0.71 to 0.62 | +24.5 | -21.1 | 23/51 |
+| adj gap, middle third (53 dates) | -1.04 to -0.74 | +36.8 | -17.3 | 20/53 |
+| adj gap, lowest third (51 dates) | -1.60 to -1.04 | +40.9 | -2.4 | 25/51 |
+| premium over the EPP floor, %, highest third (51 dates) | 121.60 to 196.90 | +32.7 | +2.3 | 31/51 |
+| premium over the EPP floor, %, middle third (53 dates) | 101.40 to 121.60 | +48.9 | -1.3 | 26/53 |
+| premium over the EPP floor, %, lowest third (51 dates) | 53.10 to 101.10 | -42.1 | -75.9 | 11/51 |
+
+Rank correlation with the two-year return (against SPY in brackets): Ratio B +0.12 (+0.09), premium over the EPP floor +0.19 (+0.39), adj gap -0.16 (+0.07), price alone -0.90 (-0.79).
+
+| guide in force | dates | class | 1y total % | 1y vs SPY | ahead of SPY at 1y | 2y total % | 2y vs SPY | ahead of SPY at 2y |
+|---|---|---|---|---|---|---|---|---|
+| FY2022's with Mailchimp, 2022-01-07 to 2022-05-20 | 20 | RICH 18, FAIR 2 | -10.8 | -2.8 | 8/20 | +35.8 | +16.9 | 20/20 |
+| FY2022's with the settlement, 2022-05-26 to 2022-08-19 | 13 | RICH | +10.9 | +0.2 | 7/13 | +50.5 | +8.7 | 13/13 |
+| FY2023's, 2022-08-25 to 2023-08-18 | 52 | RICH | +43.5 | +18.6 | 52/52 | +55.3 | +5.2 | 35/52 |
+| FY2024's, 2023-08-25 to 2024-08-16 | 52 | RICH | +13.2 | -11.1 | 11/52 | -28.1 | -59.9 | 0/52 |
+| FY2025's, 2024-08-23 to 2025-08-15 | 52 | FAIR 41, CHEAP 11 | -23.2 | -39.4 | 0/52 | -49.5 (18 dates) | -79.9 | 0/18 |
+| FY2026's to the February print, 2025-08-22 to 2026-02-20 | 27 | CHEAP | -51.1 (18 dates) | -65.7 | 0/18 | n/a | n/a | n/a |
+| FY2026's after it, 2026-02-27 to 2026-08-21 | 26 | CHEAP | n/a | n/a | n/a | n/a | n/a | n/a |
+| FY2027's, 2026-08-27 to 2026-12-18 | 17 | CHEAP | n/a | n/a | n/a | n/a | n/a | n/a |
+
+## What the series suggests (hypotheses)
+
+- **The labels turned friendly just before the largest fall of the series.** RICH gave way to FAIR on 2024-08-23 and to CHEAP in 2025. None of the 52 dates from 2024-08-23 to 2025-08-15 beat SPY over one year, and none of the 29 CHEAP
+  dates with a full year did (median -47.7%, -64.3 points). The 30 CHEAP dates of 2025 stand a median 57% below their entry price on 2026-12-23, the 51 of 2026 a median 18% below.
+- **The robustness block did not warn.** All eight variants agree on 60 of the 81 CHEAP dates and seven on 19 more: they move one input at a time around the same ten-year multiple, the mirror of 2014-2017, when the same block
+  agreed on RICH.
+- **What failed is the old multiple, not the earnings.** GAAP EPS rose from $10.43 (FY2024) to $16.46 (FY2026), above every range given for FY2025 and FY2026, while the price fell from $716.74 (2025-08-15) to $277.76, from 54x
+  to 13.7x. (The first cut came on 2026-11-19: FY2027's revenue range, for Credit Karma; its EPS range stood.)
+  The scenarios read the P/E's own past (median 43.6x) as what it returns to. BEAR's multiple, 27.9x, is twice the market's.
+- **FAIR was partly made by the window** (README, "INTU 2022-2026"): with FY2015's fall kept one more year, 43 of the 52 dates to 2025-08-15 would have been RICH, which so far would have been the better label.
+- **The premium over the EPP floor failed here for the first time.** It had the right sign in all four earlier ranges; it now has the wrong one (+0.19, +0.39 against SPY), because the least dear dates by this measure came last,
+  before the fall. Price alone ranks -0.90, which again is mostly one turn in time.
+- **RICH was wrong to the summer of 2023, then right.** None of the 83 RICH dates to 2023-08-18 met its expectation; 47 of the 52 from 2023-08-25 did.
+- **The company's non-GAAP ranges would have been worse, not better.** They move 167 dates, every one to a cheaper class, 70 of them from RICH to CHEAP before the fall.
+- **GENAI was named by the company from September 2023** and stayed text only. In hindsight the watch-list line raised the question long before the fall; whether AI fear caused the fall is not shown here. The rule that keeps it from moving a class was made without outcomes,
+  and one stock is no ground to change it.
+
+## Not concluded
+
+The fall is one episode, and the CHEAP dates are close to one observation that is not finished: no two-year window of theirs has closed. They may still come right. None of the above is a rule.
+
+# Across 2008-2026
+
+The whole series: 990 weekly dates, 2008-01-04 to 2026-12-18, 886 of them with a full two years (to 2024-12-20). Tables from `python3 retro/tools/all_years_summary.py INTU --tables`; `--check` proves they match the archive.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 294 | 275 (94%) | 85% | +45.1% | +18.6 | 77% |
+| FAIR | 28 | 6 (21%) | 35% | -44.0% | -77.0 | 36% |
+| RICH | 564 | 99 (18%) | 15% | +46.8% | +19.9 | 78% |
+| All | 886 | 380 (43%) |  | +44.8% | +18.6 | 76% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 21.58-31.94 | 53/0/0 | +31.1% | +42.8 | 25 | 53 of 53 |
+| 2009 | 22.65-30.94 | 52/0/0 | +81.3% | +47.5 | 52 | 52 of 52 |
+| 2010 | 29.39-49.79 | 47/5/0 | +56.3% | +29.6 | 40 | 51 of 52 |
+| 2011 | 42.39-55.56 | 36/1/15 | +33.5% | -4.8 | 27 | 36 of 52 |
+| 2012 | 53.12-61.44 | 52/0/0 | +41.7% | -3.7 | 44 | 44 of 52 |
+| 2013 | 57.50-76.32 | 42/1/10 | +48.0% | +17.4 | 48 | 42 of 53 |
+| 2014 | 71.45-94.19 | 0/0/51 | +33.8% | +20.2 | 28 | 0 of 51 |
+| 2015 | 85.13-106.77 | 0/0/53 | +35.8% | +17.0 | 33 | 0 of 53 |
+| 2016 | 91.49-117.31 | 0/0/52 | +87.0% | +54.4 | 52 | 0 of 52 |
+| 2017 | 115.99-159.65 | 0/0/52 | +91.5% | +69.4 | 52 | 0 of 52 |
+| 2018 | 157.06-227.54 | 0/0/52 | +50.8% | +34.2 | 50 | 0 of 52 |
+| 2019 | 196.00-288.36 | 0/0/52 | +86.8% | +37.8 | 52 | 0 of 52 |
+| 2020 | 201.84-381.16 | 12/1/40 | +43.7% | +13.6 | 34 | 18 of 53 |
+| 2021 | 361.23-692.34 | 0/0/52 | -1.9% | -5.8 | 0 | 37 of 52 |
+| 2022 | 361.19-567.56 | 0/2/50 | +50.1% | +8.8 | 44 | 0 of 52 |
+| 2023 | 386.52-625.03 | 0/0/52 | +43.6% | -2.8 | 36 | 14 of 52 |
+| 2024 | 573.90-687.87 | 0/18/33 | -44.5% | -79.9 | 0 | 33 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 313 | +43.7% | +17.9 | 74% |
+| tier ACCUMULATE | 38 | +28.9% | +13.4 | 82% |
+| tier WATCHLIST | 32 | +23.6% | +10.2 | 75% |
+| tier AVOID | 503 | +52.4% | +21.3 | 77% |
+| price below the EPP floor | 39 | +100.4% | +55.9 | 100% |
+| price above the EPP floor | 847 | +43.5% | +17.5 | 75% |
+| CHEAP on the highest EPS of the history | 294 | +45.1% | +18.6 | 77% |
+| label holds in every robustness variant | 669 | +48.2% | +22.4 | 79% |
+| label changes in some variant | 217 | +38.5% | +11.9 | 68% |
+
+Rank correlation with the two-year return over all 886 dates, and the years (of 17) in which each measure had the right sign within the year: premium over the EPP floor -0.33 (16), entry price -0.27 (14), P/E percentile
+-0.23 (16), proxy composite +0.15 (7), adj gap +0.10 (11), Ratio B -0.02 (15).
+
+## What nineteen years suggest (hypotheses)
+
+- **The labels added little.** 380 of 886 calls were right (43%). CHEAP held on 94% of its dates, where calling every date CHEAP would have held on 85%; RICH on 18% against 15%. CHEAP and RICH dates returned about the same
+  over two years (+45.1% and +46.8%), and AVOID, 503 dates, did better (+52.4%) than BUY (+43.7%).
+- **The class followed the ten-year window, not the outlook.** Mostly CHEAP to October 2013 (with RICH dates in 2010 and 2011), RICH almost throughout from then to August 2024 while the multiple climbed from about 23x to as much as 98x, and
+  CHEAP from 2025, once those multiples filled the window. It called the stock dear while it rose about ninefold, and cheap through a fall of more than half.
+- **The premium over the EPP floor ordered entries within a year in 16 of 17 years,** better than the class, the adj gap or the composite. It failed in 2024, the year before the fall. Part of this is only "buy lower": the entry
+  price did it in 14.
+- **Below the floor is the open test.** The only scored dates below it, 39 in 2008 and 2009, all beat SPY (median +100.4%). 48 dates since 2026-01-16 are below it too, and none has a full year yet. In 2008-2009 the whole market
+  had fallen and the stock traded at 15-23x; this time it fell from 54x to 14x while the market rose. The two cases are not alike, and the old ones say little about the new.
+- **GAAP EPS is where the method and the market part.** Share-based pay and acquired amortization grew until non-GAAP EPS was nearly twice GAAP (fiscal 2023: $14.40 against $8.42). Using it would have made the series cheaper
+  throughout, which would have helped before 2024 and hurt after.
+- **For the live model:** treat a CHEAP label that rests on the stock's own old multiple as a question, not an answer, when that multiple is above 30x and the guide is below the decade's median growth, as here
+  (+6.0% to +6.5% against 13.9%). To be tested on other tickers first.
+
+## Not concluded
+
+Nineteen years of one stock hold about nine independent two-year windows, most of them in one long rise. None of the above is a rule, and nothing here enters the INTU models or any other ticker's.
