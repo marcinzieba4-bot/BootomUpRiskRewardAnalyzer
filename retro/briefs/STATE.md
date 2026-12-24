@@ -25,3 +25,9 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | MBG | 2008-2009 | session_01XUZFMhwfTcLkFQcTMokD68 | 12-24 01:37 | running |
 
 ## Decisions given to sessions
+
+- 2026-12-24, SU (and AIR): the French register is not used. Read first-hand on 2026-12-24: fr.ftp.opendatasoft.com/robots.txt closes the whole
+  host to every robot, and www.info-financiere.gouv.fr/robots.txt closes `/api/`. My briefs had named the register, and I had queried its `/api/`
+  twice on 2026-12-23 before reading that line; both briefs are corrected. SU made one listing query and downloaded no file. Only the owner can
+  make an exception; asked in the chat. SU reports the count of refused dates if it passes about 30 of 105. The merged SGO and OR series used the
+  same file host: reported to the owner, not changed here.
