@@ -10,10 +10,12 @@ semiconductor signals and Marvell's own rule-T thresholds (retro/templates/mrvl_
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
 
 The method r2 inputs (decided before any MRVL model was built; retro/README.md, "MRVL"):
-  - EPS: GAAP diluted EPS, each year from the latest 10-K public on the date. The company's non-GAAP figures also leave out stock-based compensation
+  - EPS: GAAP diluted EPS (from continuing operations where a filing reports that line, the LOW and UNP rule: from the Q4 FY17 release), each year
+    from the latest 10-K public on the date. The company's non-GAAP figures also leave out stock-based compensation
     and the amortization of acquired intangible assets, so they are not used (the AVGO, PFE and V rule). FY2004, a loss as restated in the FY2007
     10-K, is excluded and takes the years before it, so the history starts with FY2005 and the P/E window on 2004-02-01 (the PFE 2003 and MU FY2003
-    rule). FY2007 and FY2008, losses, each leave only themselves (the XOM FY2020 rule),
+    rule). FY2007, FY2008 and FY2016, losses, each leave only themselves (the XOM FY2020 rule), and so does FY2017, whose listed one-off charges
+    exceed its income (the AAPL FY2002 test; the NKE FY2018 rule for a distorted latest year). FY2005 leaves the ten years with FY2015,
   - current-FY EPS: no filing guides a full year, so the last full year in the history stands,
   - forward revenue growth: the next quarter's revenue where a filing guides it, as a dollar range against the year-ago quarter (the NVDA level rule)
     or as the growth on it that the filing states ('yoy_stated'), or as a change on the latest quarter ('seq_stated', FY2012 10-K: read on that
@@ -25,12 +27,13 @@ The kind is DURABLE: the 10-Ks call the semiconductor and disk-drive industries 
 scoped to IT services; a later theme needs its reading on the 10-K then current ('theme_reads'; CLOUD from 2012-10-30). Any event, change of name or
 split of the price data without a 'splits' record is refused until its encoding is decided.
 
-Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a release in a release's week. Every
-release came after the close and is dated the next trading day; on a Friday it meets that day's close.
+Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a release in a release's week. A
+release after the close is dated the next trading day; on a Friday it meets that day's close. So does the one of Friday 2015-09-11, before the open.
 
 Usage
   python3 retro/build_mrvl.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_mrvl.py --weekly 2010-01-04 2013-12-31      # the 2010-2013 dates
+  python3 retro/build_mrvl.py --weekly 2014-01-06 2017-12-31      # the 2014-2017 dates
   python3 retro/build_mrvl.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MRVL/20*/ --no-index
 """
@@ -74,6 +77,13 @@ HISTORY_COMMENT = """a later loss year is a gap in it, so there is no two-year r
 # BULL's rate; every other line is r2's."""
 HISTORY_COMMENT_RUN = """a later loss year is a gap in it, and growth is measured only
 # between years in it. It is long enough to measure every rule, so each line is r2's."""
+# once FY2005 has left the ten fiscal years, nothing before the history takes part in it
+HISTORY_START = """Marvell's history starts
+# with FY2005 (FY2004, a loss, takes the years before it); """
+HISTORY_START_TEN = """Marvell's history is the
+# ten fiscal years to the latest one; """
+# a release without a balance sheet: the engine's own reading of a figure not published (BASE)
+INVENTORY_NOW, INVENTORY_NONE = 'float(LATEST["inventory_gap_pp"])', 'LATEST["inventory_gap_pp"]'
 
 
 STATED_ENDS = {2007: dt.date(2007, 1, 27)}      # as the 10-K dates it, though February 3 was a day closer
@@ -141,9 +151,11 @@ def check_print(p):
     om, om0 = r["op_income_k"] / r["sales_k"] * 100, r["op_income_prior_k"] / r["sales_prior_k"] * 100
     ox, ox0 = r["rd_k"] + r["sga_k"], r["rd_prior_k"] + r["sga_prior_k"]
     g = pct(r["sales_prior_k"], r["sales_k"])
+    none = r["inventory_k"] is None           # a release that prints no balance sheet: the four inventory figures stay out
+    assert not none or all(p[k] is None for k in ("inventory_b", "inventory_pct", "inventory_gap_pp")), (p["quarter"], "inventories")
     want = dict(sales_pct=r1(g), seq_pct=r1(pct(r["sales_prev_q_k"], r["sales_k"])), gross_margin=round(gm + 0.0, 2), gross_margin_bp=r1((gm - gm0) * 100),
                 op_margin=round(om + 0.0, 2), op_margin_bp=r1((om - om0) * 100), opex_pct=r1(pct(ox0, ox)), opex_gap_pp=r1(pct(ox0, ox) - g),
-                inventory_pct=r1(pct(r["inventory_prior_k"], r["inventory_k"])), inventory_gap_pp=r1(pct(r["inventory_prior_k"], r["inventory_k"]) - g))
+                **({} if none else dict(inventory_pct=r1(pct(r["inventory_prior_k"], r["inventory_k"])), inventory_gap_pp=r1(pct(r["inventory_prior_k"], r["inventory_k"]) - g))))
     for k, v in want.items():
         assert p[k] == v, (p["quarter"], k, p[k], v)
     if "fy_actual" in p:
@@ -248,7 +260,10 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── current-FY EPS: no full-year EPS guide in any filing, so the last full year's EPS stands ──
     eps_now = eps_hist[last_fy]
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
-    if cur_fy > last_fy + 1:
+    out_y = [y for y in range(last_fy + 1, cur_fy) if not excluded[y].startswith("a loss")]
+    if out_y:                  # a year distorted by one-off charges among the excluded ones
+        eps_label += " (" + "; ".join(f"FY{y % 100:02d} excluded, " + ("distorted by one-off charges" if y in out_y else "a loss") for y in range(last_fy + 1, cur_fy)) + ")"
+    elif cur_fy > last_fy + 1:
         eps_label += " (" + ", ".join(f"FY{y % 100:02d}" for y in range(last_fy + 1, cur_fy)) + (" excluded, a loss)" if cur_fy == last_fy + 2 else " excluded, losses)")
     # ── forward revenue growth: a filed range for the quarter after the latest print, as growth on the year-ago quarter; with none in scope, the
     # latest quarter's revenue growth (the UNP rule) ──
@@ -267,7 +282,7 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text = (f"{next_q} outlook ({g['doc']}): '{g['quote']}'" + (", the growth it states taken as such" if stated else
                          f", that is ${g['level_k'][0] / 1000:,.1f}M to ${g['level_k'][1] / 1000:,.1f}M on {g['prev_label']}'s ${g['prev_sales_k'] / 1000:,.1f}M, against {g['prior_label']}'s ${g['prior_sales_k'] / 1000:,.1f}M" if sq else f" against {g['prior_label']}'s ${g['prior_sales_k'] / 1000:,.1f}M")
                       + f": {_range(fwd)} YoY; {g['display']}{tail}")
-        cat3 = f"(3) The {next_q} guide — revenue {f"{g['seq_pct'][0]:g}% to {g['seq_pct'][1]:g}% above {g['prev_label']} " if sq else lvl}({_range(fwd)} YoY), one quarter only"
+        cat3 = f"(3) The {next_q} guide — revenue {(f"{g['seq_pct'][0]:g}% to {g['seq_pct'][1]:g}% {'above' if g['seq_pct'][0] >= 0 else 'against'} {g['prev_label']} ") if sq else lvl}({_range(fwd)} YoY), one quarter only"
         guide_ids = [g["source"], g["prior_source"]]
         fwd_note = "the next-quarter revenue guide as growth on the year-ago quarter" + (", as the filing states it" if stated else ", from the change on the quarter before that the filing states (the AMD and MU rule)" if sq else " (the NVDA level rule)")
     else:
@@ -333,7 +348,8 @@ def build(as_of, facts, raw, spx, engine, out):
            + "".join(f"; {k}, scoped to '{sc}', {reads[k]}" for _, k, sc in live[1:]) + ")")
     key_tail = ("A downturn shows up in customers'\n"
                 "  orders first, then in revenue; the bear needs it in gross margin as well.")
-    cat4 = (f"(4) Inventories — {latest['inventory_pct']:+.1f}% against revenue {latest['sales_pct']:+.1f}% in {latest['quarter']} "
+    cat4 = (f"(4) Inventories — not in the {latest['quarter']} release, which prints no balance sheet" if latest["inventory_pct"] is None else
+            f"(4) Inventories — {latest['inventory_pct']:+.1f}% against revenue {latest['sales_pct']:+.1f}% in {latest['quarter']} "
             f"({latest['inventory_gap_pp']:+.1f}pp): write-downs follow if orders slow")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -458,6 +474,12 @@ CATALYST_4      = {R(cat4)}
     if any(y - 2 in eps_hist for y in eps_hist):      # the engine's comment on the history, once a two-year run can be measured
         assert engine.count(HISTORY_COMMENT) == 1, "the engine's comment on the history moved"
         engine = engine.replace(HISTORY_COMMENT, HISTORY_COMMENT_RUN)
+    if min(reported(h)) > 2005:
+        assert engine.count(HISTORY_START) == 1, "the engine's comment on the history's start moved"
+        engine = engine.replace(HISTORY_START, HISTORY_START_TEN)
+    if latest["inventory_gap_pp"] is None:
+        assert engine.count(INVENTORY_NOW) == 1, "the inventory signal moved"
+        engine = engine.replace(INVENTORY_NOW, INVENTORY_NONE)
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
