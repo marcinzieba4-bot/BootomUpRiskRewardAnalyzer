@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ADS",
+ "company": "adidas AG",
+ "as_of": "2021-08-27",
+ "price_date": "2021-08-27",
+ "price": 304.25,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); sporting goods signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Consumer demand changes can be sudden and unexpected' (Annual Report 2020), which nowhere calls the business cyclical; ECOMMERCE is on the watch list, acknowledged by the company; no other disruption theme in the registry is live for a sporting goods company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases: the Annual Report 2020 never names it; STREAMING to linear television: the Annual Report 2020 never names it; ENERGY_TRANSITION to oil, gas and coal: the Annual Report 2020 names no such risk; EV to combustion-engine vehicles and their suppliers: the Annual Report 2020 never names it; CRYPTO to payment networks and banks: the Annual Report 2020 never names it; ECOMMERCE to physical retail: the Annual Report 2020 names the substitution of physical retail by digital commerce as a risk: on the watch list)",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the Annual Report 2020 says that the retail industry 'is experiencing rapid substitution of physical retail stores by digital commerce platforms', and that failing to adjust to it could cost sales and profit. At the same time the company sells online itself: its own e-commerce grew 53% currency-neutral in 2020. The stock trades at 40.9x FY21E — a premium. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing the shift away from physical retail into adidas's own sales specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'Consumer demand changes can be sudden and unexpected' (Annual Report 2020), which nowhere calls the business cyclical; ECOMMERCE is on the watch list, acknowledged by the company; no other disruption theme in the registry is live for a sporting goods company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases: the Annual Report 2020 never names it; STREAMING to linear television: the Annual Report 2020 never names it; ENERGY_TRANSITION to oil, gas and coal: the Annual Report 2020 names no such risk; EV to combustion-engine vehicles and their suppliers: the Annual Report 2020 never names it; CRYPTO to payment networks and banks: the Annual Report 2020 never names it; ECOMMERCE to physical retail: the Annual Report 2020 names the substitution of physical retail by digital commerce as a risk: on the watch list). durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.57x; +141% to EPP floor; model-vs-market gap +1.45; conservative 2yr +122%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.57,
+  "ratio_b_fmt": "0.57x",
+  "epp": 126.39,
+  "epp_gap_pct": 140.7,
+  "epp_adj": -0.2,
+  "proxy_composite": 3.1,
+  "sca": 0.1,
+  "adj_composite": 3.0,
+  "market_composite": 1.55,
+  "adj_gap": 1.45,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 121.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.37,
+    "pe": 16.9,
+    "price": 6,
+    "desc": "EPS -77.8%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 29.67,
+    "pe": 23.1,
+    "price": 685,
+    "desc": "EPS +99.7%/yr (first half of 2021, currency-neutral + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 29.67,
+    "pe": 27.8,
+    "price": 825,
+    "desc": "EPS +99.7%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 29.67,
+    "pe": 77.6,
+    "price": 2302,
+    "desc": "EPS +99.7%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 140.7,
+   "adj_gap": 1.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 121.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.15,
+   "epp_gap_pct": 140.7,
+   "adj_gap": 1.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 121.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.78,
+   "epp_gap_pct": 140.7,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 121.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 140.7,
+   "adj_gap": 1.47,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 121.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.6,
+   "epp_gap_pct": 140.7,
+   "adj_gap": 1.43,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 121.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 140.7,
+   "adj_gap": 1.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 121.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 104.6,
+   "adj_gap": 1.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 121.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 140.7,
+   "adj_gap": 1.5,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 121.8,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR"
+ ],
+ "summary": "ADS (retrospective, 2021-08-27) ◉ BUY — Ratio B 0.57x (98.0% downside to Bear €6 / +171.2% upside to Bull €825) | Adj composite 3.00 vs market 1.55: gap +1.45 [UNDERVALUED] | +141% above the EPP floor €126 (17x FY21E €7.43) | Conservative 2-yr case: +121.8% total (+60.9%/yr) | At 40.9x FY21E the 15% hurdle price €402 sits at or below the BASE case; sales +40.0% currency-neutral in the first half of 2021, forward revenues +40% (no FY21 sales outlook in numbers, currency-neutral sales growth in the first half of 2021); e-commerce is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "AD92",
+   "published": "2021-03-11",
+   "filed": "published on 2021-03-10, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas Annual Report 2020",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706007167/adidas-group/investors/financial-publications/2020/adidas_ar20_en_vn3oph.pdf",
+   "supports": "2020 accounts, ten-year overview, 2020 figures without Reebok, strategy to 2025"
+  },
+  {
+   "id": "AD91",
+   "published": "2021-03-11",
+   "filed": "released by the company on 2021-03-10, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas release on its 2020 results (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706264109/adidas-group/press-releases/2021/20210310_press_release_adidas_ag_adidas_delivers_strong_finish_to_2020_en_o8oy5p.pdf",
+   "supports": "2020 results, dividend, 2021 outlook without Reebok"
+  },
+  {
+   "id": "AD16",
+   "published": "2013-03-08",
+   "filed": "published on 2013-03-07, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas Group Annual Report 2012",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002438/adidas-group/investors/financial-publications/2012/gb_2012_en_ddi8fb.pdf",
+   "supports": "2012 results, 2011 restated, ten-year overview, dividend, 2013 outlook"
+  },
+  {
+   "id": "AD28",
+   "published": "2015-03-06",
+   "filed": "released by the company on 2015-03-05, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas Group release on its 2014 results (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706278346/adidas-group/press-releases/2015/050315_adidasag_2014fyresults_en_ziidre.pdf",
+   "supports": "2014 results from continuing operations, dividend, 2015 outlook"
+  },
+  {
+   "id": "AD38",
+   "published": "2016-03-04",
+   "filed": "released by the company on 2016-03-03, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas Group release on its 2015 results (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706528047/adidas-group/press-releases/2016/adidasag_2015fyresults_en_nwnchi.pdf",
+   "supports": "2015 results, dividend, 2016 outlook"
+  },
+  {
+   "id": "AD61",
+   "published": "2018-03-15",
+   "filed": "released by the company on 2018-03-14, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas release on its 2017 results (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706262480/adidas-group/press-releases/2018/adidasag_2017fyresults_en_final_v7jpf8.pdf",
+   "supports": "2017 results, dividend, 2018 outlook, targets for 2020"
+  },
+  {
+   "id": "AD70",
+   "published": "2019-03-14",
+   "filed": "released by the company on 2019-03-13, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas release on its 2018 results (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706011149/adidas-group/investors/financial-publications/2018/adidasag_2018fyresults_final_en_didfkl.pdf",
+   "supports": "2018 results, dividend, 2019 outlook"
+  },
+  {
+   "id": "AD78",
+   "published": "2020-03-12",
+   "filed": "released by the company on 2020-03-11, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas release on its 2019 results (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706265740/adidas-group/press-releases/2020/adidasag_2019fyresults_en_final_cdqegu.pdf",
+   "supports": "2019 results, proposed dividend, 2020 outlook without the coronavirus"
+  },
+  {
+   "id": "AD93",
+   "published": "2021-05-10",
+   "filed": "released by the company on 2021-05-07, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas release on the first quarter of 2021 (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706263440/adidas-group/press-releases/2021/20210507_pressrelease_adidas_ag_2021q1results_en_ad7tw8.pdf",
+   "supports": "first-quarter 2021 results from continuing operations, 2021 outlook"
+  },
+  {
+   "id": "AD95",
+   "published": "2021-08-06",
+   "filed": "released by the company on 2021-08-05, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas release on the second quarter of 2021 (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706262812/adidas-group/press-releases/2021/adidasag_q22021results_final_en_zo2fru.pdf",
+   "supports": "half-year 2021 results from continuing operations, 2021 outlook"
+  },
+  {
+   "id": "AD96",
+   "published": "2021-08-06",
+   "filed": "published on 2021-08-05, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas First Half Year Report 2021",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706005114/adidas-group/investors/financial-publications/2021/adidas_h1_2021_report_en_ivvqg8.pdf",
+   "supports": "diluted share count of the first half of 2021"
+  },
+  {
+   "id": "AD94",
+   "published": "2021-06-30",
+   "filed": "released by the company on 2021-06-29, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas release on a new share buyback (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706263133/adidas-group/press-releases/2021/20210629_adidasag_pressrelease_sharebuyback_e_final_clean_rgmcg9.pdf",
+   "supports": "the buyback of the second half of 2021"
+  },
+  {
+   "id": "AD97",
+   "published": "2021-08-13",
+   "filed": "released by the company on 2021-08-12, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas release on the sale of Reebok (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706262643/adidas-group/press-releases/2021/20210812_adidasag_pressrelease_reebok_sale_en_sent_k8jfgv.pdf",
+   "supports": "the agreement to sell Reebok"
+  },
+  {
+   "id": "W0",
+   "published": "2021-08-27",
+   "title": "Yahoo Finance daily prices, ADS.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ADS.DE/history",
+   "supports": "close €304.25 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2022, 2025 after 2021 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}

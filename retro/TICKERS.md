@@ -5830,6 +5830,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017 (`gen_ads_2014.py`, AD19-AD59): all 208 dates built, every release on company.adidas.com. EPS without goodwill impairment, from continuing operations: €4.01 (2013; €3.93 restated), 3.05,
   3.54, 4.99. Net income outlooks over the latest diluted count printed are the current-year EPS; sales outlooks in figures (2016, 2017) are BASE's; 'up to' and 'at least' are words. From 2017-07-28
   the outlook is on the business without golf hardware and hockey (sales base €18.483B, margin from 8.40%). RICH 208, AVOID 208: 2009 is still every date's BEAR case. Outcomes are hindsight only.
+  2018-2021 (`gen_ads_2018.py`, AD61-AD101): all 209 dates built. EPS €5.29 (2016 restated), 7.00 (without the one-time tax effect), 8.45, 9.70, 2.15; 2020 stays in (a near case of the distorted-year test). The 2020
+  outlook is void from 2020-04-15 (`withdrawn`), so €9.70 stands to March 2021; dividend suspended to 2021-02-22. The 2021 outlook is without Reebok (base €18.435B, margin 4.0%). ECOMMERCE on the watch list from the
+  Annual Report 2017 (text only). RICH 153, FAIR 47, CHEAP 9; the 34 FAIR and CHEAP dates from May 2021 rest on the margin step of the recovery. Outcomes and FINDINGS.md are hindsight only.
 <!-- ADS notes end -->
 <!-- MBG notes start -->
   MBG (Daimler AG in these years, DaimlerChrysler AG to October 2007; Xetra: DAI, Yahoo MBG.DE, euros; CIK 1067318), the hundred-and-sixty-seventh ticker, sits in

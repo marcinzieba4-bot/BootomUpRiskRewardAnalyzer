@@ -1,0 +1,289 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ADS",
+ "company": "adidas AG",
+ "as_of": "2018-02-02",
+ "price_date": "2018-02-02",
+ "price": 180.25,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); sporting goods signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the company carries inventory risks from misjudging 'consumer demand at the time of production planning' (Annual Report 2016), which nowhere calls the business cyclical; no disruption theme in the registry is live for a sporting goods company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases: the Annual Report 2016 never names it; ECOMMERCE to physical retail: the Annual Report 2016 reports its own e-commerce sales up 59% and names no online rival among its risks; STREAMING to linear television: the Annual Report 2016 never names it; ENERGY_TRANSITION to oil, gas and coal: the Annual Report 2016 names no such risk), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "the company carries inventory risks from misjudging 'consumer demand at the time of production planning' (Annual Report 2016), which nowhere calls the business cyclical; no disruption theme in the registry is live for a sporting goods company on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage and databases: the Annual Report 2016 never names it; ECOMMERCE to physical retail: the Annual Report 2016 reports its own e-commerce sales up 59% and names no online rival among its risks; STREAMING to linear television: the Annual Report 2016 never names it; ENERGY_TRANSITION to oil, gas and coal: the Annual Report 2016 names no such risk), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.68x; +69% to EPP floor; model-vs-market gap +0.00; conservative 2yr +4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.68,
+  "ratio_b_fmt": "2.68x",
+  "epp": 106.72,
+  "epp_gap_pct": 68.9,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.65,
+  "sca": 0.1,
+  "adj_composite": 2.65,
+  "market_composite": 2.65,
+  "adj_gap": 0.0,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 3.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.05,
+    "pe": 14.2,
+    "price": 15,
+    "desc": "EPS -60.3%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.95,
+    "pe": 19.7,
+    "price": 196,
+    "desc": "EPS +22.1%/yr (FY17 sales outlook, currency-neutral + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 9.95,
+    "pe": 24.3,
+    "price": 242,
+    "desc": "EPS +22.1%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 16.02,
+    "pe": 27.9,
+    "price": 447,
+    "desc": "EPS +55.0%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.68,
+   "epp_gap_pct": 68.9,
+   "adj_gap": 0.0,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.67,
+   "epp_gap_pct": 68.9,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 3.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 10.56,
+   "epp_gap_pct": 68.9,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.4,
+   "epp_gap_pct": 68.9,
+   "adj_gap": 0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.04,
+   "epp_gap_pct": 68.9,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.68,
+   "epp_gap_pct": 68.9,
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.68,
+   "epp_gap_pct": 42.2,
+   "adj_gap": 0.0,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.68,
+   "epp_gap_pct": 68.9,
+   "adj_gap": 0.22,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 3.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "ADS (retrospective, 2018-02-02) ✕ AVOID — Ratio B 2.68x (91.7% downside to Bear €15 / +34.3% upside to Bull €242) | Adj composite 2.65 vs market 2.65: gap +0.00 [FAIRLY VALUED] | +69% above the EPP floor €107 (16x FY17E €6.67) | Conservative 2-yr case: +3.8% total (+1.9%/yr) | At 27.0x FY17E the 15% hurdle price €238 sits between the BASE and BULL cases; sales +16.0% currency-neutral in the first nine months of 2017, forward revenues +17-19% (FY17 sales outlook, currency-neutral (nine-month 2017 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AD50",
+   "published": "2017-03-09",
+   "filed": "published on 2017-03-08, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas Group Annual Report 2016",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706017410/adidas-group/investors/financial-publications/2016/2016_eng_gb_py3hyk.pdf",
+   "supports": "2016 accounts, ten-year overview, 2017 outlook with and without the planned divestitures"
+  },
+  {
+   "id": "AD49",
+   "published": "2017-03-09",
+   "filed": "released by the company on 2017-03-08, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas release on its 2016 results (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706608932/adidas-group/press-releases/2017/2017-03-08-2-adidasag_2016fyresults-en_vk9hrf.pdf",
+   "supports": "2016 results, dividend, 2017 outlook"
+  },
+  {
+   "id": "AD7",
+   "published": "2009-03-05",
+   "filed": "published on 2009-03-04, so used from the next trading day",
+   "title": "adidas Group Annual Report 2008",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002534/adidas-group/investors/financial-publications/2008/gb_2008_en_koklwm.pdf",
+   "supports": "2008 results, ten-year overview, order backlogs, dividend, 2009 outlook"
+  },
+  {
+   "id": "AD11",
+   "published": "2010-03-23",
+   "filed": "results released on 2010-03-03; the report's file was made on 2010-03-22, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas Group Annual Report 2009",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002505/adidas-group/investors/financial-publications/2009/gb_2009_en_1_i5utcg.pdf",
+   "supports": "2009 results, ten-year overview, dividend, 2010 outlook"
+  },
+  {
+   "id": "AD13",
+   "published": "2011-03-03",
+   "filed": "published on 2011-03-02, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas Group Annual Report 2010",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002487/adidas-group/investors/financial-publications/2010/gb_2010_en_aokbn0.pdf",
+   "supports": "2010 results, ten-year overview, dividend, 2011 outlook"
+  },
+  {
+   "id": "AD16",
+   "published": "2013-03-08",
+   "filed": "published on 2013-03-07, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas Group Annual Report 2012",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002438/adidas-group/investors/financial-publications/2012/gb_2012_en_ddi8fb.pdf",
+   "supports": "2012 results, 2011 restated, ten-year overview, dividend, 2013 outlook"
+  },
+  {
+   "id": "AD28",
+   "published": "2015-03-06",
+   "filed": "released by the company on 2015-03-05, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas Group release on its 2014 results (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706278346/adidas-group/press-releases/2015/050315_adidasag_2014fyresults_en_ziidre.pdf",
+   "supports": "2014 results from continuing operations, dividend, 2015 outlook"
+  },
+  {
+   "id": "AD38",
+   "published": "2016-03-04",
+   "filed": "released by the company on 2016-03-03, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas Group release on its 2015 results (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706528047/adidas-group/press-releases/2016/adidasag_2015fyresults_en_nwnchi.pdf",
+   "supports": "2015 results, dividend, 2016 outlook"
+  },
+  {
+   "id": "AD52",
+   "published": "2017-05-05",
+   "filed": "released by the company on 2017-05-04, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas release on the first quarter of 2017 (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706537843/adidas-group/press-releases/2017/2017-05-04-adidasag_2017q1results_en_phnybs.pdf",
+   "supports": "first-quarter 2017 results, 2017 outlook"
+  },
+  {
+   "id": "AD56",
+   "published": "2017-08-04",
+   "filed": "released by the company on 2017-08-03, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas release on the second quarter of 2017 (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706274854/adidas-group/press-releases/2017/2017-08-03-adidasag_2017q2results-en_p6rqmo.pdf",
+   "supports": "half-year 2017 results from continuing operations, 2017 outlook"
+  },
+  {
+   "id": "AD59",
+   "published": "2017-11-10",
+   "filed": "released by the company on 2017-11-09, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas release on the third quarter of 2017 (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706265261/adidas-group/press-releases/2017/2017-11-09-adidasag_2017q3results_en_a1iiy7.pdf",
+   "supports": "nine-month 2017 results from continuing operations, 2017 outlook"
+  },
+  {
+   "id": "AD54",
+   "published": "2017-07-28",
+   "filed": "released by the company on 2017-07-27, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas ad hoc release on its 2017 outlook (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706277141/adidas-group/press-releases/2017/2017-07-27-1-adidasag_prelimqr_q22017_e_final_tf0cdr.pdf",
+   "supports": "the higher 2017 outlook, preliminary second-quarter figures"
+  },
+  {
+   "id": "AD51",
+   "published": "2017-03-09",
+   "filed": "released by the company on 2017-03-08, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas release on its targets for 2020 (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706605110/adidas-group/press-releases/2017/2017-03-08-1-adidasag_strategyacceleration-en_s7mswb.pdf",
+   "supports": "higher targets for 2020"
+  },
+  {
+   "id": "AD58",
+   "published": "2017-10-05",
+   "filed": "released by the company on 2017-10-04, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas release on the completed sale of TaylorMade (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706272133/adidas-group/press-releases/2017/2017-10-04-2-oct4_tm_closing_en_recxjs.pdf",
+   "supports": "the completed sale of TaylorMade, Adams Golf and Ashworth"
+  },
+  {
+   "id": "AD57",
+   "published": "2017-09-05",
+   "filed": "released by the company on 2017-09-04, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas release on the completed sale of CCM Hockey (company.adidas.com)",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706274324/adidas-group/press-releases/2017/2017-09-04-sep4_ccm_closing_en_bqqwvf.pdf",
+   "supports": "the completed sale of CCM Hockey"
+  },
+  {
+   "id": "W0",
+   "published": "2018-02-02",
+   "title": "Yahoo Finance daily prices, ADS.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ADS.DE/history",
+   "supports": "close €180.25 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2020, 2061 after 2018 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}
