@@ -6115,6 +6115,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   GAAP ranges as published to 2015-10-30: the 8-K of 2015-02-09 puts the $0.58 NDRC charge in fiscal 2015's (35 classes without it). The Q4 FY15 release ends the yearly ranges (`no_year_guide`), so the last full
   year's EPS stands from 2015-11-06 (47 classes on the last four quarters). The April 2017 update is in no filing: not used. Themes read per 10-K (`theme_readings`), all out of scope; QWI is gone from fiscal 2014.
   CHEAP on 105 dates, FAIR 70, RICH 33 (the last 9 from 2017-11-03, at 37-42x FY2017's EPS). Largest calls: a three-year window (142 classes), BULL at BASE's rate (93), non-GAAP EPS (92), FY2009 out (50).
+  **2018-2021** (209 dates to 2021-12-31, none refused; `gen_qcom_2018.py`): FY2018 is left out from 2018-11-08 as a distorted latest year ($(3.32); no figure without only the one-offs), its days out of the P/E window ("ex-FY18").
+  A royalty error, not ASC 606, revises FY2017 to $1.64 and FY2018 to $(3.39): a vintage from the 10-Q, 2019-01-31. FY2019 $3.59 is kept on the net measure (183%), FY2020 $4.52, FY2021 $7.87. No yearly ranges; the
+  8-K of 2018-02-20 estimates fiscal 2019 with NXP in it: void, not used (48 classes). The Apple and Huawei settlements stay in ranges and prints as filed (3 classes). EV and CRYPTO read as out of scope; the 10-Ks from
+  FY2019 call the industry cyclical (DURABLE, the AVGO reading). The dividends of 2020 and 2021 are in the 10-Qs only.
+  RICH on 199 dates, FAIR 10 (2020-03-20 and from 2021-11-05). Largest calls: FY2017 out too (93 classes), $3.13 for it (53), the 2018 estimate (48), non-GAAP EPS (47), a three-year window (46).
 <!-- QCOM notes end -->
 <!-- TXN notes start -->
   TXN (Texas Instruments Incorporated, NYSE, Nasdaq from January 2012: TXN, CIK 97476, hundred-and-seventy-sixth ticker): 2008-2013, 314 weekly dates (2008-01-04 to 2013-12-31), none refused. `gen_txn.py`, `build_txn.py`, own rule-T thresholds.
