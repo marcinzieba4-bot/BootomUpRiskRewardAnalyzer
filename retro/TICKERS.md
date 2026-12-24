@@ -5693,7 +5693,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   BA (in progress)
 <!-- BA notes end -->
 <!-- ETN notes start -->
-  ETN (in progress)
+  ETN (Eaton Corporation, NYSE: ETN, CIK 31277) is in staging for 2008-2009: 105 weekly dates, 2008-01-04 to 2009-12-31, none refused. Calendar year; the EMR
+  builder with Eaton's encodings. EPS is GAAP from continuing operations (each 10-K's ten-year summary); the company's operating EPS leaves out integration charges that recur every year,
+  so it is display only. Current-year EPS is the midpoint of the net income per share guide. BASE is the company's end-market outlook plus the dollars by which it expects to outgrow
+  them; a next-quarter outlook comes first. The Axcelis shares paid on 2000-12-29 are a distribution: Yahoo's 10000:8677 is undone for the days before 2001-01-02. The builder refuses
+  dates from 2011-03-01 (Yahoo's next factor). Before extending, read "Extending to 2010 and later" in the README section. FINDINGS.md and every outcome.json are hindsight.
 <!-- ETN notes end -->
 <!-- RTX notes start -->
   RTX (in progress)
