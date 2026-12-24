@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Download the Rheinmetall documents of the RHM series (2008-2009) into DIR and convert them to text (never committed).
+Download the Rheinmetall documents of the RHM series (2008-2013) into DIR and convert them to text (never committed).
 
     python3 retro/generators/rhm/fetch_rhm.py DIR            # skips a file already there
     python3 retro/generators/rhm/fetch_rhm.py --urls         # the document URLs, one per line
@@ -27,6 +27,13 @@ URLS = {"ar2002.pdf": A + "en_gf_rhag_2002.pdf", "ar2003.pdf": A + "rhag_gb2003_
         "adhoc_1047875.html": H + "slump_in_call_orders_from_automotive_customers_downscales_rheinmetall_s_profit_forecast_by_some_10_/1047875",
         "adhoc_1047872.html": H + "rheinmetall_resolves_capital_increase/1047872",
         "adhoc_1047869.html": H + "rheinmetall_successfully_places_capital_increase/1047869"}
+# 2010-2013 (gen_rhm_2010.py)
+URLS.update({"ar2009.pdf": A + "DE0007030009-JA-2009-EQ-E-01.pdf",
+             **{f"ar{y}.pdf": A + f"DE0007030009-JA-{y}-EQ-E-00.pdf" for y in (2010, 2011, 2012)},
+             **{f"q{n}-{y}.pdf": Q + f"Q{n}-{y}-EQ-E-00.pdf" for y in (2010, 2011, 2012, 2013) for n in (1, 2, 3)},
+             "adhoc_1047854.html": H + "rheinmetall_is_analysing_the_continuation_of_its_two_pillar_strategy/1047854",
+             "adhoc_1047851.html": H + "rheinmetall_plans_ipo_of_automotive_division_in_the_first_half_of_2012/1047851",
+             "adhoc_1047848.html": H + "rheinmetall_reduces_annual_forecast_for_defence_and_confirms_outlook_for_automotive/1047848"})
 
 
 def get(item):

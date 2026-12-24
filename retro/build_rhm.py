@@ -15,6 +15,8 @@ The method r2 inputs map as follows (retro/README.md, "RHM"):
   - an annual report is the Q4 print and the vintage at once (the RHO reading),
   - forward revenue growth: the 2007 group sales figure of the 3Q/2007 report ('around €4 billion') until the year is reported; later outlooks give
     EBIT or one sector's sales, which are text, so the latest quarter's sales growth as reported stands (no report states a currency effect),
+    From the Annual Report 2009 every outlook gives group sales, a point or a range: BASE takes it against the last year's sales,
+  - 2009 is a loss with no figure per share without its one-offs: excluded as the latest year and a gap after (the MU loss rule),
   - guided margin step: none (EBIT outlooks are in euros),
   - price rows without volume (days Xetra was closed) are dropped (the RHO reading).
 
@@ -22,6 +24,7 @@ Output goes to staging/retrospective/RHM until the series is added to the archiv
 
 Usage
   python3 retro/build_rhm.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_rhm.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RHM/20*/ --no-index
 """
 import argparse
@@ -50,7 +53,7 @@ RULE_T_KEYS = {"defence_ebit": 1, "auto_ebit": 1, "sales": 1, "ebit_margin": 10,
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "less_source", "release", "release_time", "raw", "sales_b", "sales_pct", "df_pct", "au_pct",
               "bl_pct", "ebit_margin", "ebit_margin_bp", "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior", "eps_how", "shares_m",
               "shares_basis", "lc_pct", "lc_note", "factors_note", "next_print"}
-GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "sales_b", "sales_growth", "sales_quote", "sales_word"}
+GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "sales_b", "sales_growth", "sales_quote", "sales_word", "sales_range_b", "sales_growth_range"}
 FLOWS = ("sales_m", "ebit_m", "ebt_m", "net_m", "df_sales_m", "df_ebit_m", "au_sales_m", "au_ebit_m")
 
 
@@ -118,13 +121,14 @@ def check_price_basis(facts, px, as_of):
     """The closes must give the yearly high, low and last close that the reports public on AS_OF print for the ordinary share."""
     pb = facts["price_basis"]
     done = {"RM2": ["2003"], "RM9": ["2003", "2004", "2005", "2006", "2007"], "RM14": list(pb["yearly_close_high_low_last"])}
-    for sid in pb["sources"]:
+    later = facts.get("price_basis_2010_2013", {"sources": {}, "yearly_close_high_low_last": {}})
+    for sid, ys, table in [(s, done[s], pb) for s in pb["sources"]] + [(s, ys, later) for s, ys in later["sources"].items()]:
         if facts["sources"][sid]["published"] > as_of:
             continue
-        for y in done[sid]:
+        for y in ys:
             c = [v[2] for d, v in sorted(px.items()) if d[:4] == y]
             have = [max(c), min(c), c[-1]]
-            assert all(abs(a - b) < 0.0051 for a, b in zip(have, pb["yearly_close_high_low_last"][y])), (y, "the RHM.DE prices are not the traded ones", have)
+            assert all(abs(a - b) < 0.0051 for a, b in zip(have, table["yearly_close_high_low_last"][y])), (y, "the RHM.DE prices are not the traded ones", have)
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -183,27 +187,37 @@ def build(as_of, facts, raw, spx, engine, out):
     ga = guides[-1] if guides else None
     eps_now = eps_hist[last_fy]
     eps_label = f"{fy_e}: no EPS outlook, FY{last_fy % 100:02d}'s €{money(round(eps_now, 3))} stands"
+    if last_fy + 1 in excluded:                        # the latest year is a loss: the last full year in the history stands
+        eps_label = f"{fy_e}: no EPS outlook and FY{(last_fy + 1) % 100:02d} is a loss, FY{last_fy % 100:02d}'s €{money(round(eps_now, 3))} stands"
     q2 = latest["quarter"][:2]
     sg = [g for g in guides if g.get("sales_growth") is not None]
     if sg:
         sg = sg[-1]
         assert abs(sg["sales_growth"] - round((sg["sales_b"] / last_rev - 1) * 100, 1)) < 1e-9, (sg["doc"], "the sales figure's growth")
-        g_now = sg["sales_growth"]
+        g_now, g_range = sg["sales_growth"], sg.get("sales_growth_range")
+        if g_range:                                    # a range: its midpoint is BASE's input, its ends are printed
+            assert abs(sum(sg["sales_range_b"]) / 2 - sg["sales_b"]) < 1e-9 and g_range == [round((x / last_rev - 1) * 100, 1) for x in sg["sales_range_b"]], sg["doc"]
         fwd_label, fwd_short, fwd_period = f"{fy_now} sales outlook", f"{fy_now} sales outlook", fy_now
         fwd_kind = f"the {sg['doc']}: '{sg['sales_quote']}' against FY{max(rev) % 100:02d}'s €{last_rev:.2f}B"
         fy_rev_label = f"{fy_now} sales outlook of {sg['sales_word']} €{sg['sales_b']:g}B"
+        if g_range:
+            fy_rev_label = f"midpoint of the {fy_now} sales outlook of €{sg['sales_range_b'][0]:g}B to €{sg['sales_range_b'][1]:g}B"
     else:
+        g_range = None
         g_now = latest["lc_pct"]
         how = "as reported"
         fwd_label, fwd_short, fwd_period = f"no {fy_now} group sales figure, {latest['quarter']} sales growth {how}", f"{q2} sales growth", latest["quarter"]
         fwd_kind = f"no group sales figure in the outlook: {latest['quarter']} {latest['lc_note']}"
         fy_rev_label = f"{latest['quarter']} sales growth {how}, applied to the year"
-    fwd = [g_now] * 2
-    fy_rev_b = last_rev * (1 + g_now / 100)
+    fwd = g_range or [g_now] * 2
+    fy_rev_b = last_rev * (1 + g_now / 100) if not g_range else sg["sales_b"]
     if ga:
         guide_text = (f"{fy_now} outlook ({ga['doc']}): " + (f"'{sg['sales_quote']}', used for BASE; " if sg else "") + f"'{ga['words']}' — text, no field")
     else:
         guide_text = f"{fy_now}: no outlook yet"
+    plans = [e for e in facts.get("strategy_events", []) if h["published"] <= e["published"] <= as_of]      # since the annual report: text only
+    if plans:
+        guide_text += f". Rheinmetall {plans[-1]['text']}"
     margin_guided = False                          # no margin guide in numbers: no guided step
     fy_margin_base = h["prev_fy_pretax_margin"]
 
@@ -250,6 +264,10 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: read the live themes {unread} on Rheinmetall's own reports first")
     why = (h["why"] + "; no disruption theme in the registry is live for a defence and automotive company on this date (OFFSHORE is scoped to IT "
            "services), so the watch list is empty")
+    if [k for _, k, _ in live] != ["OFFSHORE"]:
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why = (h["why"] + "; no disruption theme in the registry is live for a defence and automotive company on this date (of the live themes, "
+               f"{scopes}: " + "; ".join(f"{k} {reads[k]}" for _, k, _ in live if k in reads) + "), so the watch list is empty")
     cat3 = f"(3) The {fy_now} outlook: '{ga['words']}' ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
             "EBIT after interest")
@@ -267,7 +285,7 @@ def build(as_of, facts, raw, spx, engine, out):
     prior = public[i - 1]
     events = [e for e in facts["capital_events"] if h["published"] <= e["published"] <= as_of]          # since the vintage: text only
     ids = (rt_ids + list(h["sources"]) + [x["source"] for x in h["excluded_before_start"].values()] + [x for p in prints + [prior] for x in (p["source"], p["less_source"]) if x]
-           + [g["source"] for g in guides] + [e["source"] for e in events])
+           + [g["source"] for g in guides] + [e["source"] for e in events + plans] + [x["source"] for x in h["excluded_years"].values()])
     sources = [dict(id=i, **{k: v for k, v in facts["sources"][i].items() if k != "file"}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, RHM.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/RHM.DE/history",
