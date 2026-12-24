@@ -160,7 +160,7 @@ EPP_TODAY_EPS   = 3.4029   # FY2010E outlook: income from continuing operations 
 EPS_LABEL       = 'FY2010E outlook: income from continuing operations +20% on €2,457M, over 866.4M shares, €3.40'
 FWD_GUIDE       = (-7.0, -7.0)   # no revenue figure in the outlook: Q4 FY09 revenue -7% adjusted for portfolio and currency translation effects, as the release prints it (-8.9% as reported)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY10 revenue figure, Q4 FY09 revenue growth adjusted for currency and portfolio effects', 'Q4 FY09', 'Q4 adjusted revenue growth'
-GUIDE_TEXT      = "FY10 outlook (Q4 FY09 release): 'we expect only a mid-single-digit percentage decline in organic revenue in fiscal 2010' — words, no figure; 'an increase of approximately 20% in income from continuing operations compared to €2.457 billion in the prior year', used for FY2010E EPS"
+GUIDE_TEXT      = "FY10 outlook (Q4 FY09 release): 'we expect only a mid-single-digit percentage decline in organic revenue in fiscal 2010' — no figure for revenue; 'an increase of approximately 20% in income from continuing operations compared to €2.457 billion in the prior year', used for FY2010E EPS"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 5.08
 FY_REVENUE_B    = 71.29
@@ -178,7 +178,7 @@ THEME_SIGNAL_NAME    = 'Disruption theme: none live'
 THEME_SIGNAL_TRIGGER = 'No live disruption theme'
 THEME_SUMMARY        = 'no disruption theme has dated evidence'
 KEY_TRIGGER_TAIL     = "Siemens' own report ties its markets to the investment cycle;\n  the bear needs a full backlog to stop covering for it."
-CATALYST_3      = "(3) The FY10 outlook in words: 'we expect only a mid-single-digit percentage decline in organic revenue in fiscal 2010' (Q4 FY09 release)"
+CATALYST_3      = "(3) The FY10 outlook: 'we expect only a mid-single-digit percentage decline in organic revenue in fiscal 2010' (Q4 FY09 release)"
 CATALYST_4      = '(4) Pre-tax margin — -4.27% in Q4 FY09 (+257.0bp): where restructuring, legal costs and equity stakes land'
 
 # ═════════════════════════════════════════════════════════════════════════════

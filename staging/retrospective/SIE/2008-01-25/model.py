@@ -144,7 +144,7 @@ EPP_TODAY_EPS   = 3.99   # FY2008E: no EPS outlook, FY07's €3.99 stands
 EPS_LABEL       = "FY2008E: no EPS outlook, FY07's €3.99 stands"
 FWD_GUIDE       = (8.0, 8.0)   # no revenue figure in the outlook: Q1 FY08 revenue +8% adjusted for portfolio and currency translation effects, as the release prints it (+10.0% as reported)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY08 revenue figure, Q1 FY08 revenue growth adjusted for currency and portfolio effects', 'Q1 FY08', 'Q1 adjusted revenue growth'
-GUIDE_TEXT      = "FY08 outlook (Q1 FY08 release): 'growing revenues at least twice as fast as global GDP and growing Group Profit from Operations at least twice as fast our revenues' — words, no figure"
+GUIDE_TEXT      = "FY08 outlook (Q1 FY08 release): 'growing revenues at least twice as fast as global GDP and growing Group Profit from Operations at least twice as fast our revenues' — no figure for EPS or revenue"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 7.04
 FY_REVENUE_B    = 78.24
@@ -162,7 +162,7 @@ THEME_SIGNAL_NAME    = 'Disruption theme: none live'
 THEME_SIGNAL_TRIGGER = 'No live disruption theme'
 THEME_SUMMARY        = 'no disruption theme has dated evidence'
 KEY_TRIGGER_TAIL     = 'The bear needs the order backlog to stop\n  covering for weaker demand.'
-CATALYST_3      = "(3) The FY08 outlook in words: 'growing revenues at least twice as fast as global GDP and growing Group Profit from Operations at least twice as fast our revenues' (Q1 FY08 release)"
+CATALYST_3      = "(3) The FY08 outlook: 'growing revenues at least twice as fast as global GDP and growing Group Profit from Operations at least twice as fast our revenues' (Q1 FY08 release)"
 CATALYST_4      = '(4) Pre-tax margin — 8.24% in Q1 FY08 (+264.4bp): where restructuring, legal costs and equity stakes land'
 
 # ═════════════════════════════════════════════════════════════════════════════

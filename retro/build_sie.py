@@ -205,7 +205,7 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd = [g_now] * 2
     fy_rev_b = last_rev * (1 + g_now / 100)
     if ga:
-        guide_text = f"{fy_now} outlook ({ga['doc']}): '{ga['words']}' — words, no figure" + (f"; '{ig['income_quote']}', used for {fy_e} EPS" if ig else "")
+        guide_text = f"{fy_now} outlook ({ga['doc']}): '{ga['words']}' — " + (f"no figure for revenue; '{ig['income_quote']}', used for {fy_e} EPS" if ig else "no figure for EPS or revenue")
     else:
         guide_text = f"{fy_now}: no outlook yet"
     margin_guided = False                          # no margin guide in numbers: no guided step
@@ -249,14 +249,14 @@ def build(as_of, facts, raw, spx, engine, out):
                 if cyc else "The bear needs the order backlog to stop\n  covering for weaker demand.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    reads = h.get("theme_reads", {})                                # (BAS 2010-2013) by theme, on the words of the annual report in force
+    reads = h.get("theme_reads", {})                                # by theme, on the words of the annual report in force
     unread = [k for _, k, _ in live if k != "OFFSHORE" and k not in reads]
     if unread:
         sys.exit(f"{as_of}: read the live themes {unread} on Siemens' own reports first")
     why = (h["why"] + "; no disruption theme in the registry is live for an electrical engineering group on this date (OFFSHORE is scoped to IT services: "
            "Siemens' own IT services business is a small part of revenue and its report names no offshore competition for it), so the watch list is empty")
     assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a second live theme needs its encoding first")
-    cat3 = f"(3) The {fy_now} outlook in words: '{ga['words']}' ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
+    cat3 = f"(3) The {fy_now} outlook: '{ga['words']}' ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
             "where restructuring, legal costs and equity stakes land")
 

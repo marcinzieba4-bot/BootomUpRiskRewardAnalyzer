@@ -168,7 +168,7 @@ EPP_TODAY_EPS   = 3.99   # FY2009E: no EPS outlook, FY07's €3.99 stands
 EPS_LABEL       = "FY2009E: no EPS outlook, FY07's €3.99 stands"
 FWD_GUIDE       = (9.0, 9.0)   # no revenue figure in the outlook: Q4 FY08 revenue +9% adjusted for portfolio and currency translation effects, as the release prints it (+7.2% as reported)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY09 revenue figure, Q4 FY08 revenue growth adjusted for currency and portfolio effects', 'Q4 FY08', 'Q4 adjusted revenue growth'
-GUIDE_TEXT      = "FY09 outlook (Q4 FY08 release): 'Total Sectors profit is expected to be in the range from €8.0 to €8.5 billion. Growth in income from continuing operations is expected to exceed growth in Total Sectors profit.' — words, no figure"
+GUIDE_TEXT      = "FY09 outlook (Q4 FY08 release): 'Total Sectors profit is expected to be in the range from €8.0 to €8.5 billion. Growth in income from continuing operations is expected to exceed growth in Total Sectors profit.' — no figure for EPS or revenue"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 3.72
 FY_REVENUE_B    = 84.29
@@ -186,7 +186,7 @@ THEME_SIGNAL_NAME    = 'Disruption theme: none live'
 THEME_SIGNAL_TRIGGER = 'No live disruption theme'
 THEME_SUMMARY        = 'no disruption theme has dated evidence'
 KEY_TRIGGER_TAIL     = 'The bear needs the order backlog to stop\n  covering for weaker demand.'
-CATALYST_3      = "(3) The FY09 outlook in words: 'Total Sectors profit is expected to be in the range from €8.0 to €8.5 billion. Growth in income from continuing operations is expected to exceed growth in Total Sectors profit.' (Q4 FY08 release)"
+CATALYST_3      = "(3) The FY09 outlook: 'Total Sectors profit is expected to be in the range from €8.0 to €8.5 billion. Growth in income from continuing operations is expected to exceed growth in Total Sectors profit.' (Q4 FY08 release)"
 CATALYST_4      = '(4) Pre-tax margin — -6.84% in Q4 FY08 (-1446.4bp): where restructuring, legal costs and equity stakes land'
 
 # ═════════════════════════════════════════════════════════════════════════════

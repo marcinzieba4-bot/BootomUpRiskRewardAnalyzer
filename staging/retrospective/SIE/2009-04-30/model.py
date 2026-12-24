@@ -168,7 +168,7 @@ EPP_TODAY_EPS   = 3.99   # FY2009E: no EPS outlook, FY07's €3.99 stands
 EPS_LABEL       = "FY2009E: no EPS outlook, FY07's €3.99 stands"
 FWD_GUIDE       = (5.0, 5.0)   # no revenue figure in the outlook: Q2 FY09 revenue +5% adjusted for portfolio and currency translation effects, as the release prints it (+4.8% as reported)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY09 revenue figure, Q2 FY09 revenue growth adjusted for currency and portfolio effects', 'Q2 FY09', 'Q2 adjusted revenue growth'
-GUIDE_TEXT      = "FY09 outlook (Q2 FY09 release): 'Total Sectors profit for fiscal 2009 is expected to exceed the prior-year level of €6.6 billion. We expect growth in income from continuing operations in fiscal 2009 to exceed growth in Total Sectors profit.' — words, no figure"
+GUIDE_TEXT      = "FY09 outlook (Q2 FY09 release): 'Total Sectors profit for fiscal 2009 is expected to exceed the prior-year level of €6.6 billion. We expect growth in income from continuing operations in fiscal 2009 to exceed growth in Total Sectors profit.' — no figure for EPS or revenue"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 3.72
 FY_REVENUE_B    = 81.19
@@ -186,7 +186,7 @@ THEME_SIGNAL_NAME    = 'Disruption theme: none live'
 THEME_SIGNAL_TRIGGER = 'No live disruption theme'
 THEME_SUMMARY        = 'no disruption theme has dated evidence'
 KEY_TRIGGER_TAIL     = 'The bear needs the order backlog to stop\n  covering for weaker demand.'
-CATALYST_3      = "(3) The FY09 outlook in words: 'Total Sectors profit for fiscal 2009 is expected to exceed the prior-year level of €6.6 billion. We expect growth in income from continuing operations in fiscal 2009 to exceed growth in Total Sectors profit.' (Q2 FY09 release)"
+CATALYST_3      = "(3) The FY09 outlook: 'Total Sectors profit for fiscal 2009 is expected to exceed the prior-year level of €6.6 billion. We expect growth in income from continuing operations in fiscal 2009 to exceed growth in Total Sectors profit.' (Q2 FY09 release)"
 CATALYST_4      = '(4) Pre-tax margin — 7.04% in Q2 FY09 (+268.2bp): where restructuring, legal costs and equity stakes land'
 
 # ═════════════════════════════════════════════════════════════════════════════

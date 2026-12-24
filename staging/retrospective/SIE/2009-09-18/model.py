@@ -176,7 +176,7 @@ EPP_TODAY_EPS   = 3.99   # FY2009E: no EPS outlook, FY07's €3.99 stands
 EPS_LABEL       = "FY2009E: no EPS outlook, FY07's €3.99 stands"
 FWD_GUIDE       = (-4.0, -4.0)   # no revenue figure in the outlook: Q3 FY09 revenue -4% adjusted for portfolio and currency translation effects, as the release prints it (-4.3% as reported)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY09 revenue figure, Q3 FY09 revenue growth adjusted for currency and portfolio effects', 'Q3 FY09', 'Q3 adjusted revenue growth'
-GUIDE_TEXT      = "FY09 outlook (Q3 FY09 release): 'Siemens continues to expect Total Sectors profit for fiscal 2009 to exceed the prior-year level of €6.6 billion.' — words, no figure"
+GUIDE_TEXT      = "FY09 outlook (Q3 FY09 release): 'Siemens continues to expect Total Sectors profit for fiscal 2009 to exceed the prior-year level of €6.6 billion.' — no figure for EPS or revenue"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 3.72
 FY_REVENUE_B    = 74.23
@@ -194,7 +194,7 @@ THEME_SIGNAL_NAME    = 'Disruption theme: none live'
 THEME_SIGNAL_TRIGGER = 'No live disruption theme'
 THEME_SUMMARY        = 'no disruption theme has dated evidence'
 KEY_TRIGGER_TAIL     = 'The bear needs the order backlog to stop\n  covering for weaker demand.'
-CATALYST_3      = "(3) The FY09 outlook in words: 'Siemens continues to expect Total Sectors profit for fiscal 2009 to exceed the prior-year level of €6.6 billion.' (Q3 FY09 release)"
+CATALYST_3      = "(3) The FY09 outlook: 'Siemens continues to expect Total Sectors profit for fiscal 2009 to exceed the prior-year level of €6.6 billion.' (Q3 FY09 release)"
 CATALYST_4      = '(4) Pre-tax margin — 9.06% in Q3 FY09 (-161.8bp): where restructuring, legal costs and equity stakes land'
 
 # ═════════════════════════════════════════════════════════════════════════════

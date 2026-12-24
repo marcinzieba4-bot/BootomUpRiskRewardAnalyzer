@@ -168,7 +168,7 @@ EPP_TODAY_EPS   = 3.99   # FY2008E: no EPS outlook, FY07's €3.99 stands
 EPS_LABEL       = "FY2008E: no EPS outlook, FY07's €3.99 stands"
 FWD_GUIDE       = (13.0, 13.0)   # no revenue figure in the outlook: Q3 FY08 revenue +13% adjusted for portfolio and currency translation effects, as the release prints it (+9.5% as reported)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY08 revenue figure, Q3 FY08 revenue growth adjusted for currency and portfolio effects', 'Q3 FY08', 'Q3 adjusted revenue growth'
-GUIDE_TEXT      = "FY08 outlook (Q3 FY08 release): 'Group Profit from Operations and income from continuing operations are expected to match the levels achieved in fiscal 2007' — words, no figure"
+GUIDE_TEXT      = "FY08 outlook (Q3 FY08 release): 'Group Profit from Operations and income from continuing operations are expected to match the levels achieved in fiscal 2007' — no figure for EPS or revenue"
 MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 7.04
 FY_REVENUE_B    = 81.87
@@ -186,7 +186,7 @@ THEME_SIGNAL_NAME    = 'Disruption theme: none live'
 THEME_SIGNAL_TRIGGER = 'No live disruption theme'
 THEME_SUMMARY        = 'no disruption theme has dated evidence'
 KEY_TRIGGER_TAIL     = 'The bear needs the order backlog to stop\n  covering for weaker demand.'
-CATALYST_3      = "(3) The FY08 outlook in words: 'Group Profit from Operations and income from continuing operations are expected to match the levels achieved in fiscal 2007' (Q3 FY08 release)"
+CATALYST_3      = "(3) The FY08 outlook: 'Group Profit from Operations and income from continuing operations are expected to match the levels achieved in fiscal 2007' (Q3 FY08 release)"
 CATALYST_4      = '(4) Pre-tax margin — 10.68% in Q3 FY08 (+529.9bp): where restructuring, legal costs and equity stakes land'
 
 # ═════════════════════════════════════════════════════════════════════════════
