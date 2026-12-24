@@ -1484,6 +1484,13 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <LRCX plant>
          # </LRCX plant>
          # <ORCL plant>
+         "ORCL": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.001, sales_pct=-90.0, sales_cc_pct=-90.0,
+                      lic_pct=-90.0, lic_cc_pct=-90.0, sup_pct=-90.0, sup_cc_pct=-90.0, svc_pct=-90.0, def_pct=-90.0, op_margin=-100.0,
+                      op_margin_bp=-11000.0, eps_q=0.01, eps_q_prior=9.99, eps_non_gaap=0.01, eps_non_gaap_prior=9.99, items_note="PLANTED",
+                      diluted_shares_m=1.0, net_debt_m=99999.0, net_debt_date="PLANTED", buyback_note="PLANTED", outlook="PLANTED",
+                      plan_quote="PLANTED", next_print="PLANTED",
+                      raw={**{k + "_m": 1.0 for k in ("lic", "sup", "rev", "def")}, **{k + "_prior_m": 10.0 for k in ("lic", "sup", "rev", "def")},
+                           "op_m": -1.0, "op_prior_m": 1.0}),
          # </ORCL plant>
          # <PANW plant>
          # </PANW plant>
@@ -9363,6 +9370,25 @@ try:
     # <LRCX firewall block>
     # </LRCX firewall block>
     # <ORCL firewall block>
+    if TICKER == "ORCL":    # a second later print, a Q4 with absurd full-year actuals for the year after the latest one public; a later vintage whose
+                            # every text and figure the models quote is planted; a later dividend, purchase note, event, guide, split and name (ORCL 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 FY98", fy=y0 + 1, q=4, published=later,
+                  fy_actual={"fy": y0 + 1, "fy_label": "FY98", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "sales_growth": -60.0,
+                             "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED",
+                             "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED"})
+        f["prints"].append(q4)
+        v.update(company="PLANTED", exchange="PLANTED", symbol="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED", fy_label="FY98",
+                 pe_window_start="2098-06-01", consulting_share_pct=99.0, prev_fy_sales_growth=-60.0, prev_fy_pretax_margin=-50.0,
+                 prev_fy_pretax_margin_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED",
+                 theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")},
+                 revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 99.99, "note": "PLANTED"})
+        f["notes"].append({"published": later, "source": last["source"], "topic": "deal", "text": "PLANTED", "quote": "PLANTED"})
+        for k in ("events", "guides", "splits"):
+            f[k].append({"published": later, "effective": later, "source": last["source"], "fy": y0 + 1, "doc": "PLANTED", "note": "PLANTED", "ratio": 2.0})
     # </ORCL firewall block>
     # <PANW firewall block>
     # </PANW firewall block>
