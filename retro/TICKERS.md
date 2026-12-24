@@ -5819,6 +5819,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   RICH 180, CHEAP 25, FAIR 4; AVOID 143, BUY 47, WATCHLIST 16, ACCUMULATE 3. Weak: the 13 CHEAP dates of July to October 2021 rest on +70% against the lockdown quarter; class and tier disagree on 22 dates of 2020 (RICH, BUY).
   A three-year window moves 69 classes, EPS scaled with the EBIT outlook 43, no seam at 2013 28. Six themes read as out of scope. From February 2020 the register has two lists, IP and OIR. No share count is left in the ten years.
   Next: 2022 starts on 2022-01-03; the 2021 results end €3.94's stand; GENAI and GLP1 need readings.
+  2022-2026: 259 dates, **137 built, 122 refused** (README, "AIR 2022-2026"; `gen_air_2022.py`, GATE.md). The Spanish register ends with the first half of 2022; the Dutch regulator's (www.afm.nl, open, name it as the source) has the
+  releases from the full year 2024 on and the annual reports. Refused: 2022-02-18 and 2022-10-28 to 2025-02-14, for nine missing releases. EPS as reported, seven usable years throughout: €5.36 (2021) ends €3.94's stand on 2022-02-23, then
+  €5.40, €4.80, €5.36, €6.61; 2016, 2019 and 2020 stay out. The seam at 2013 is gone from 2025. RICH 99, CHEAP 23, FAIR 15; AVOID 81, ACCUMULATE 26, WATCHLIST 20, BUY 10; last date RICH, AVOID. Weak: the 11 CHEAP dates of July to October
+  2026 rest on +27.7% in Q2 2026. 2020 kept moves 31 classes, EPS scaled with the EBIT outlook 27, 2016 kept 25, a three-year window 17. GENAI and GLP1 read as out of scope. Q4 2024 has no quarterly deliveries (n/r). Next: `gen_air_2027.py`.
 <!-- AIR notes end -->
 <!-- RHM notes start -->
   RHM (Rheinmetall AG, Xetra: RHM, Yahoo RHM.DE, euros), the hundred-and-sixty-fourth ticker, sits in `staging/retrospective/RHM/`. 2008-2009: 105 dates, none refused (README "RHM", `gen_rhm.py`,
