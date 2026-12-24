@@ -103497,9 +103497,135 @@ holds "$4.5B pre-tax M&A net gains, primarily from Prolec GE" (the Q1 2026 relea
 
 <!-- end of ETN -->
 
-## RTX (United Technologies Corporation, later Raytheon Technologies Corporation and RTX Corporation): the hundred-and-sixtieth ticker, in staging
+## RTX (United Technologies Corporation, later Raytheon Technologies Corporation and RTX Corporation): the hundred-and-sixtieth ticker, in staging, 2008-2009
 
-<!-- RTX section: in progress -->
+In this range the company is **United Technologies Corporation, NYSE: UTX** (CIK 101829). RTX is only the series key and Yahoo's symbol for the listing: it names the folder, the
+files and the `TICKER` constant (the MRSH precedent), and no report prints it. The series has its own fact sheet (`retro/facts/RTX.json`), generator
+(`retro/generators/rtx/gen_rtx.py`), builder (`retro/build_rtx.py`, the HON builder without its later ranges) and engine (`retro/templates/rtx_engine.py.tmpl`). The method is still r2.
+HON, LMT, HAL and TGT are precedents for encodings only: no fact, parameter, outcome or finding of another ticker enters a model, nor any 2026 analysis in the repository. The old
+Raytheon Company is another registrant and is not used. The owner asked for 2008-2009, "same rules as before". Output: `staging/retrospective/RTX/`.
+
+```bash
+python3 -I retro/generators/rtx/gen_rtx.py DIR            # -> retro/facts/RTX.json, DIR/checklist.json (the docstring lists the downloads)
+python3 -I retro/tools/verbatim.py DIR/checklist.json     # 427/427
+python3 retro/build_rtx.py --weekly 2008-01-01 2009-12-31 # 105 dates, 2008-01-04 .. 2009-12-31, none refused
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RTX/20*/ --no-index
+python3 retro/generators/rtx/controls_rtx.py              # 43 controls: 0 change an earlier date
+python3 retro/generators/rtx/sens_rtx.py SCRATCH          # the calls below, classified offline
+for c in 2008-01-04 2008-01-23 2008-02-07 2008-04-17 2008-07-17 2008-10-16 2009-01-21 2009-02-12 2009-03-16 2009-04-21 2009-07-21 2009-10-20 2010-01-01; do
+  python3 retro/tools/firewall.py $c RTX; done            # one at a time
+```
+
+**Filings read**, in scripted excerpts: the annual reports (exhibit 13) of the FY1998 to FY2008 10-Ks, with the business and risk-factor sentences of the last three 10-Ks; the ten
+earnings releases of Q2 2007 to Q3 2009; the Q3 2007 10-Q for the dividend. The ten other 8-Ks of December 2006 to November 2009 were read by item: one changes a guide (2009-03-13).
+**Not read:** the rest of the 10-Qs beyond a search for guides, the proxy statements, and the investor meetings of December 2007, December 2008 and March 2009 (none was filed).
+`www.sec.gov` served every document to the generic client name.
+
+**Prices.** Yahoo RTX carries UTX's history, adjusted for the 2-for-1 splits of 1999-05-18 and 2005-06-13 and for one factor booked years after this range. The builder multiplies that one back
+(x1.589), which gives the close as traded ($76.54 on 2007-12-31, $53.60 on 2008-12-31, $69.41 on 2009-12-31). Ten annual reports print each quarter's high and low for 1997-2008:
+- **every one of the 5,030 comparisons of a daily close with the printed range falls inside it**, so the series is the priced share throughout the window;
+- the highs and lows themselves agree within 1.2% on 125 of 160, and on all of them from 2005. The 35 others are Yahoo's intraday figures of 1998-2004, which no model uses.
+
+Both splits are inside the ten-year window. Each per-share figure is stored as printed, with its source, and divided by the splits that came after it (`eps_detail`, `shares_detail`, `splits`); the builder re-derives each.
+
+**Dates.** Every release was accepted before the open and none on a Friday, so the week's date is the trading day after it. The FY2006 10-K counts from 2007-02-09 and the FY2007 one from
+2008-02-07. EDGAR gives no acceptance time for the FY2008 10-K (filed 2009-02-11), so it counts from the next day. The 8-K of 2009-03-13 was accepted after the close and counts from 2009-03-16.
+
+**Encodings (decided before any RTX model was built).**
+
+- **EPS** is diluted EPS from continuing operations before cumulative effects, as reported, each year from the latest filing public on the date: $0.945, $1.165, $0.825, $1.775, $1.81, $2.09, $2.22,
+  $2.64, $3.12, $3.71, $4.27 and $4.90 for 1997-2008. No year is excluded.
+  - The seams stay as published: 1997-1999 leave out UT Automotive, sold in 1999; 2001-2004 carry the option expense that the FY2005 10-K applied backwards, 2000 and earlier do not.
+  - **1999 stays at $0.825.** Its $1,120M of pretax charges are large, but income is 0.54 times what it would be without them (taxed at the 30.9% rate the annual report gives), above the one-half
+    of the AAPL FY2002 test, and no filing publishes an EPS without them. **It sets BEAR (-29%/yr) on every date to 2009-01-16 and XBULL (1999 to 2001, 48%/yr) on every date, and BULL starts from it from 2009-01-22 (22%/yr).**
+  - The FY2004 10-K gives 2000 and 2001 without goodwill amortization ($3.92 and $4.25 as printed). Amortization was booked every year, so it is not a one-off and the figures are not used (the JNJ, MRK and HAL reading).
+- **Current-year EPS** is the midpoint of the latest range in a filing, or the point:
+
+  | Year | EPS guide | Revenue guide |
+  |---|---|---|
+  | 2007 | $4.22-4.25 (Q3 2007 release) | $54B |
+  | 2008 | $4.65-4.85 (2008-01-23), $4.80-4.95 (07-17), $4.90-4.95 (10-16) | $59B (04-17) |
+  | 2009 | $4.65-5.15 (2009-01-21), $4.00-4.50 (04-21), $4.00-4.20 (07-21), $4.10 (10-20) | $57B (10-K), $55B (8-K, from 03-16), $53B (07-21) |
+
+  The 2009 ranges leave out acquisition costs under SFAS 141(R), as published.
+- **BASE growth** is the year's revenue guide read as growth on the last full year (the UNH and HON dollar-level rule), plus the net buyback. No filing guides a quarter.
+  - From 2008-01-24 to 04-11 there is no figure for 2008, so Q4 2007's +15.1% stands. The FY2007 10-K's "mid-single digit organic revenue growth" is words.
+  - "More than $60 billion" (July 2008) is a one-sided bound and gives no figure (the UNP, LOW and PEP rule): $59B stands to January 2009.
+  - On 2009-01-22 to 02-06 Q4 2008's -1.5% stands, until the 10-K's $57B.
+  - The $55B and $53B hold $1B of gross-up from an accounting change (EITF 07-1). They are used as published, against 2008 as published, with the $1B in the note.
+- **The $4.65-5.15 range stands on the five dates from 2009-03-20 to 04-17.** The 8-K of March 13 cuts revenue and adds $600M of restructuring but gives no EPS. The Q1 release then names a March 12 investor
+  meeting; its figures were not filed, so they are not used.
+- **No margin guide in numbers,** so no margin step.
+- **Signals,** with the HON weights: revenues of Carrier and of Pratt & Whitney (0.20 each), the two largest segments of the FY2006 10-K, one from each side of the company; total revenues, the segment
+  operating margin change and the pre-tax margin change (0.15 each); the theme slot at 2/4. All as reported, restructuring included, against the year-ago quarter in the same release. The 2009 releases restate 2008
+  for the standards adopted that January, which lifts Pratt & Whitney's and total revenues by about 2% and leaves profits alone.
+- **Rule T** over 1997-2006, each change from the latest 10-K public on 2008-01-04 that tabulates both years (1997 with UT Automotive in the totals):
+
+  | Signal | Annual changes | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | Carrier revenues | 1.64, 14.3, 6.23, 14.65, 5.52, -1.37, 5.39, 15.03, 17.82, 7.74 % | -10 / -1 / 7 / 18 % |
+  | Pratt & Whitney revenues | 19.37, 6.4, -2.56, -4.01, 4.25, -0.44, -1.83, 10.65, 12.24, 19.55 % | -13 / -4 / 5 / 20 % |
+  | total revenues | 5.08, 7.14, 5.78, 10.18, 4.94, 1.13, 10.0, 20.66, 14.1, 11.95 % | -6 / 1 / 9 / 21 % |
+  | segment margin change | 34.6, 70.2, -257.1, 516.2, -53.8, 129.1, 8.7, -132.4, 125.8, 38.6 bp | -550 / -260 / 40 / 520 bp |
+  | pre-tax margin change | 65.5, 54.2, -272.6, 516.5, -31.3, 155.0, -43.1, -2.7, 44.6, 51.9 bp | -590 / -270 / 50 / 520 bp |
+
+- **Dividends:** $0.32 a quarter (Q3 2007 10-Q), $0.385 from the FY2008 10-K, the first filing found to state it, though it was paid from November 2008. This can only lag.
+- **Kind CYCLICAL, risk 2,** on each 10-K's own word: "The aviation industry is cyclical", "The aerospace industry is cyclical", "which are cyclical in nature". The kind changes the label only. OFFSHORE, the one live
+  theme, is scoped to IT services; the builder refuses any other, and every date from 2010-01-27 (the Q4 2009 release) until the later filings are encoded.
+- **Anachronisms:** eight later names (PurePower, UTC Aerospace Systems, UTC Climate, UTC Building & Industrial Systems, Collins Aerospace, Raytheon Technologies, Carrier Global Corporation, RTX Corporation), each from its
+  earliest EDGAR full-text hit under CIK 101829. No fact sheet, builder or template of any ticker holds one. The models of other tickers were not searched: this checkout fetches them one by one.
+
+**Results: CHEAP 80, RICH 22, FAIR 3.** BUY on 96 dates, ACCUMULATE on 8, WATCHLIST on 1.
+
+| Dates | Print | EPS | Price | P/E (percentile) | Median | Against the EPP floor | BASE | Class |
+|---|---|---|---|---|---|---|---|---|
+| 2008-01-04 to 01-18 (3) | Q3 2007 | $4.235 | $68-75 | 16.1-17.7x (23-59) | 17.2x | +15% to +26% | +13.0% | FAIR 2, CHEAP 1 |
+| 2008-01-24 to 04-11 (12) | Q4 2007 | $4.75 | $67-74 | 14.2-15.6x (5-16) | 17.1-17.2x | +2% to +12% | +15.1% | CHEAP |
+| 2008-04-18 to 07-11 (13) | Q1 2008 | $4.75 | $61-75 | 12.8-15.8x (1-22) | 17.0-17.1x | -9% to +13% | +7.7% | CHEAP |
+| 2008-07-18 to 10-10 (13) | Q2 2008 | $4.875 | $48-67 | 9.8-13.7x (0-4) | 16.9-17.0x | -30% to -2% | +7.7% | CHEAP |
+| 2008-10-17 to 2009-01-16 (14) | Q3 2008 | $4.925 | $47-55 | 9.5-11.2x (0-2) | 16.8-16.9x | -32% to -14% | +7.7% | CHEAP |
+| 2009-01-22 to 04-17 (13) | Q4 2008 | $4.90 | $39-49 | 7.9-10.0x (0-2) | 16.6-16.8x | -40% to -23% | -0.9%, -2.3%, -5.7% | CHEAP |
+| 2009-04-22 to 07-17 (13) | Q1 2009 | $4.25 | $47-56 | 11.0-13.3x (4-10) | 16.6x | -15% to +2% | -5.7% | CHEAP |
+| 2009-07-22 to 10-16 (13) | Q2 2009 | $4.10 | $53-65 | 13.0-15.8x (9-37) | 16.5x | 0% to +22% | -9.1% | CHEAP 1, FAIR 1, RICH 11 |
+| 2009-10-21 to 12-31 (11) | Q3 2009 | $4.10 | $61-70 | 15.0-17.2x (27-67) | 16.4-16.5x | +15% to +41% | -9.1% | RICH |
+
+- The class turns in one week, from CHEAP on 2009-07-22 to RICH on 2009-08-07, while the multiple is still under its median: BASE carries the 2009 revenue fall two years on, so the hurdle price passes the scenarios.
+- From 2009-01-22 BEAR is flat EPS at the 10th-percentile multiple. To 2009-07-22 that lies above the price, so ratio B is negative: no downside even in the bear case.
+- The legacy tier says BUY on all 22 RICH dates, because BULL starts from 1999's $0.825 and grows 22%/yr. The class and the tier disagree by construction; read both.
+- All eight robustness variants agree on 82 dates, and two classes show on 13. All three show on 10 (2008-01-04, 2009-06-05 and eight from 2009-07-31 to 10-09): those are not calls.
+
+How far each call moves the classes (`sens_rtx.py`; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| every data signal at BEAR / at XBULL | 17 / 25 | 0 / 0 |
+| no EPS guide: the last full year's EPS | 22 | 34 |
+| a three-year P/E window / a five-year one | 14 / 6 | 24 / 14 |
+| the history and the window from 2000 | 9 | 9 |
+| 1999 at $1.53, computed without its charges | 5 | 9 |
+| no revenue guide: the latest quarter's growth | 3 | 0 |
+| 2000 and 2001 without goodwill amortization | 2 | 11 |
+| 2009 revenue without the $1B of the accounting change | 1 | 0 |
+| 5% growth for early 2008; $60B for 2008 from July; $4.00-4.50 for 2009 from the March 8-K; $0.385 from October 2008; no buyback | 0 each | 0 each |
+
+**Validation.** `retro_tool run` passes on all 105 dates with no warning. Verbatim 427/427. The generator asserts that segments add to their totals, that quarters add to the year, that each year-ago quarter equals that quarter's own
+release (in 2009, the figures the new standards leave alone), that each growth rate the releases put in words fits the figures, and that each Q4 release's year equals the 10-K's. Controls: 43, none changes an earlier date, 3 inert (all of the
+superseded Q2 2007 release). `leak_scan --show 9999`: 0 hits in 26,061 pairs, positive control 105 of 105. `forward_refs`: 0 in 57 facts. `selftext`: 0 misses. No year after AS_OF appears in a model or report outside the scenario labels. Models of each vintage were read by eye.
+
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time): in progress.
+
+**Regression.** The shared files gain only RTX's entries; no shared code changes.
+
+**Judgement calls that could carry hindsight.** The session knew that the stock halved by March 2009, that construction fell further than aerospace, and that the shares recovered.
+- The signals, above all Carrier and Pratt & Whitney as the pair (17 classes at BEAR, 25 at XBULL). The rule used is size; Otis, the third, held up better.
+- 1999 as reported (5 classes at a computed figure, 9 if the history starts in 2000).
+- The $4.65-5.15 range kept for five weeks after the March 2009 8-K (0), and "more than $60 billion" read as no figure (0).
+- The $55B and $53B used with the accounting gross-up in them (1).
+- The sentence on orders quoted from each release, picked by hand, and CYCLICAL for a company that is 37-38% aerospace (display and label only).
+
+**For the next range (2010-2013).** Append to `SRC`, `PRINTS`, `GUIDES`, `TEN_K` and the vintages, in a second generator that loads this sheet or in this one. Start with the Q4 2009 release (2010-01-27, 07:39 ET) and the FY2009 10-K (2010-02-11), then move
+`STOP`. Watch for: 2008 and 2007 restated for the 2009 standards; 1999 leaving the ten years with the FY2009 figures (BULL and XBULL lose their trough); discontinued operations and the segments joined in 2011; "net income attributable to common shareowners"; the themes live from 2012.
+Yahoo's one later factor belongs to the 2018-2021 session: `YAHOO_FACTORS` holds it, and the builder must split it into its two distributions there.
 
 <!-- end of RTX -->
 
