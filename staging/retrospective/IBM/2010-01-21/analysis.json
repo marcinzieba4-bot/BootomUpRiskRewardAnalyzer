@@ -14,7 +14,7 @@
    {
     "theme": "OFFSHORE",
     "status": "live, company-acknowledged; no market read",
-    "reason": "Live: IBM's own FY2009 10-K names Indian service providers among its services competitors: 'GTS competes with a variety of competitors worldwide across its principal market segments: the global, broad based competitors are Hewlett-Packard Company (HP), Accenture and Computer Sciences Corporation. Indian service providers, including Satyam Computer Services Ltd. and Wipro Technologies (Wipro), are moving to offer managed infrastructure services, targeting similar customer segments to GTS. The principal competitors for GBS are Accenture, Infosys Consulting and Wipro.' IBM runs its own global delivery ('accelerating the deployment of the Global Delivery Framework, a set of delivery practices that will enable consistent global delivery excellence'). Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for IBM specifically."
+    "reason": "Live: IBM's own FY2008 10-K names Indian service providers among its services competitors: 'GTS competes with a variety of competitors worldwide across its principal market segments: the global, broad based competitors are Hewlett-Packard Company (HP), Accenture and Computer Sciences Corporation. Indian service providers, including Satyam Computer Services Ltd. and Wipro Technologies (Wipro), are moving to offer managed infrastructure services, targeting similar customer segments to GTS. The principal competitors for GBS are Accenture, Infosys Consulting and Wipro.' IBM runs its own global delivery ('accelerating the deployment of the Global Delivery Framework, a set of delivery practices that will enable consistent global delivery excellence'). Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for IBM specifically."
    }
   ],
   "evidence": []
@@ -216,5 +216,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-02"
+ "generated": "2026-12-24"
 }

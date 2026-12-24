@@ -129,7 +129,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'Xcel Energy is a public utility holding company. In 2007, Xcel Energy continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in 8 states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2007 10-K's own words; no FY2006-FY2008 10-K uses the word cyclical, so DURABLE); no disruption theme in the registry is live for a utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+    "why": "'Xcel Energy is a public utility holding company. In 2007, Xcel Energy continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in 8 states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2007 10-K's own words; no FY2006-FY2007 10-K uses the word cyclical, so DURABLE); no disruption theme in the registry is live for a utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
     "theme_watch": [],
     "evidence": [],
 }

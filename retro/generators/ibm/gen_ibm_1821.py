@@ -274,8 +274,9 @@ def one_off_note(vfy):
     return (f"no year of the history meets the AAPL FY2002 test or its mirror. The items each year's filings list as one-time: "
             + "; ".join(f"{y} {listed[y]}" for y in sorted(listed) if y <= vfy)
             + ". Every item each 10-K's segment reconciliation shows outside the segments (the amortization of acquired intangible "
-            "assets, acquisition-related charges, non-operating retirement-related costs, unallocated corporate amounts and, from the "
-            "FY2019 10-K, other divested businesses and spin-off charges), net, is also under the year's pre-tax income ("
+            "assets, acquisition-related charges, non-operating retirement-related costs"
+            + (", unallocated corporate amounts and, from the FY2019 10-K, other divested businesses and spin-off charges" if vfy >= 2019
+               else " and unallocated corporate amounts") + "), net, is also under the year's pre-tax income ("
             + "; ".join(f"{y} {usd(best[y][1])} of {usd(best[y][2])}" for y in sorted(best)) + "), the amortization and "
             "retirement costs recurring every year")
 

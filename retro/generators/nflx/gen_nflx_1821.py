@@ -229,6 +229,9 @@ SUBS_PAID = ("global streaming paid memberships at the quarter end: the 'Global 
              "table, against the year-ago quarter's column of the same table (from the Q4 2018 letter the table states paid memberships "
              "only, the count the FY2018 10-K's other data names 'Global streaming paid memberships at end of period'; free trials and "
              "DVD-only members are outside it, a seam with the total memberships read to Q3 2018)")
+SUBS_PAID_FIRST = SUBS_PAID.replace(", the count the FY2018 10-K's other data names 'Global streaming paid memberships at end of period'", "")
+# (the Q4 2018 letter is public on 2019-01-18, the FY2018 10-K after it)
+assert SUBS_PAID_FIRST != SUBS_PAID
 CHURN_NR = ("churn and subscriber acquisition cost: not reported from Q1 2012 (n/r: 'in 2012, we will cease providing gross subscriber "
             "additions, subscriber acquisition costs, and churn', the Q4 2010 letter)")
 
@@ -327,7 +330,7 @@ for qq, (fy, q, pe) in PR.items():
           "sales_note": (f"revenues ${raw['sales_k'] / 1000:,.1f}M vs ${raw['sales_prior_k'] / 1000:,.1f}M a year earlier, "
                          f"${raw['sales_prev_q_k'] / 1000:,.1f}M the quarter before (the statement of operations)"),
           "subs_note": ((f"global streaming paid memberships {raw['subs_k'] / 1000:.2f}M at the quarter end vs {raw['subs_prior_k'] / 1000:.2f}M "
-                         f"a year earlier ({SUBS_PAID})") if paid else
+                         f"a year earlier ({SUBS_PAID_FIRST if qq == 'Q4 2018' else SUBS_PAID})") if paid else
                         (f"global streaming members {raw['subs_k'] / 1000:.2f}M at the quarter end vs {raw['subs_prior_k'] / 1000:.2f}M a "
                          f"year earlier ({SUBS_TOTAL})")) + "; " + CHURN_NR,
           "eps_note": f"GAAP diluted EPS ${v('eps', c):.2f} vs ${v('eps', ya):.2f}; " + nongaap(qq),

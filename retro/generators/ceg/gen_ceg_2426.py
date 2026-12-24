@@ -387,7 +387,7 @@ for fy in (2023, 2024, 2025):
                          f"tabulate them; mark-to-market gains (losses) of ${mtm:,.0f}M left out of the split"),
         "dividend_annual": round(float(re.search(r"\$([0-9.]+)", div).group(1)) * 4, 4),
         "dividend_note": f"4 x the quarterly dividend the {sid} states: '{div}'",
-        "why": ("no FY2023-FY2025 10-K calls the business cyclical (the word does not occur), so the kind is DURABLE (label only; the LLY rule); "
+        "why": (("the FY2023 10-K does not call" if fy == 2023 else f"no FY2023-FY{fy} 10-K calls") + " the business cyclical (the word does not occur), so the kind is DURABLE (label only; the LLY rule); "
                 f"the {sid}'s own description: '{BUSINESS[fy]}'"),
         "theme_reads": reads,
         "margin_signal_name": "Operating margin change",

@@ -14,7 +14,7 @@
    {
     "theme": "OFFSHORE",
     "status": "live, company-acknowledged; no market read",
-    "reason": "Live: IBM's own FY2020 10-K names Indian service providers among its services competitors: 'We compete with broad based competitors including: Accenture, Capgemini, DXC Technology (DXC), Fujitsu; cloud services providers, such as Google and Microsoft; India-based service providers; the consulting practices of public accounting firms; and many companies that primarily focus on local markets or niche service areas.' IBM runs its own global delivery ('Our competitive advantages in these businesses comes from our ability to design, implement, manage and support integrated solutions that address complex client needs across hybrid cloud environments.'). Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for IBM specifically."
+    "reason": "Live: IBM's own FY2019 10-K names Indian service providers among its services competitors: 'We compete with broad based competitors including: Accenture, Capgemini, DXC Technology (DXC), Fujitsu; cloud services providers, such as Google and Microsoft; India-based service providers; the consulting practices of public accounting firms; and many companies that primarily focus on local markets or niche service areas.' IBM runs its own global delivery ('Our competitive advantages in these businesses comes from our ability to design, implement, manage and support integrated solutions that address complex client needs across hybrid cloud environments.'). Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for IBM specifically."
    },
    {
     "theme": "CLOUD",
@@ -213,5 +213,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-02"
+ "generated": "2026-12-24"
 }

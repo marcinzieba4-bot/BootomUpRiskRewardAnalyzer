@@ -14,7 +14,7 @@
    {
     "theme": "ENERGY_TRANSITION",
     "status": "live, company-acknowledged; no market read",
-    "reason": "Live: Kinder Morgan's own FY2015 10-K says 'We own approximately 97% working interest in the SACROC unit, an approximately 50% working interest in the Yates unit, an approximately 99% working interest in the Katz unit and a 99% working interest in the Goldsmith Landreth unit.' and, of greenhouse gas laws and regulations, 'Although we currently cannot predict the magnitude and direction of these impacts, greenhouse gas regulations could have material adverse effects on our business, financial position, results of operations or cash flows.' The stock trades at 18.5x FY16E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Kinder Morgan's oil reserves and the hydrocarbons its pipelines carry specifically."
+    "reason": "Live: Kinder Morgan's own FY2014 10-K says 'We own approximately 97% working interest in the SACROC unit, an approximately 50% working interest in the Yates unit, an approximately 99% working interest in the Katz unit and a 99% working interest in the Goldsmith Landreth unit.' and, of greenhouse gas laws and regulations, 'Although we currently cannot predict the magnitude and direction of these impacts, greenhouse gas regulations could have material adverse effects on our business, financial position, results of operations or cash flows.' The stock trades at 18.5x FY16E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Kinder Morgan's oil reserves and the hydrocarbons its pipelines carry specifically."
    }
   ],
   "evidence": []
@@ -248,5 +248,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-11-16"
+ "generated": "2026-12-24"
 }
