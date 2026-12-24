@@ -103612,7 +103612,9 @@ How far each call moves the classes (`sens_rtx.py`; no outcome consulted):
 release (in 2009, the figures the new standards leave alone), that each growth rate the releases put in words fits the figures, and that each Q4 release's year equals the 10-K's. Controls: 43, none changes an earlier date, 3 inert (all of the
 superseded Q2 2007 release). `leak_scan --show 9999`: 0 hits in 26,061 pairs, positive control 105 of 105. `forward_refs`: 0 in 57 facts. `selftext`: 0 misses. No year after AS_OF appears in a model or report outside the scenario labels. Models of each vintage were read by eye.
 
-**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time): in progress.
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time). At all 13 cutoffs above 0 files changed and 0 models hold planted text: 0, 3, 5, 15, 28, 41, 55, 58, 63, 68, 81, 94 and 105 models before
+each. The first run stopped the build: the builder's own check of the split records also read a planted later split. It now reads only splits effective by AS_OF; no model changed. Positive controls: a print planted on 2008-06-03 reaches 2008-06-06 and not
+2008-05-30, and the same print citing a source dated after AS_OF is refused.
 
 **Regression.** The shared files gain only RTX's entries; no shared code changes.
 
