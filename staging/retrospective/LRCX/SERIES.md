@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $669.17 | Lam Research Corporation, Q1 FY22 results | 2.50 | +0.26 | 1.30x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +17.7% | +12.8pp | -12.5% | ✗ |
 | 2021-12-23 | $698.72 | Lam Research Corporation, Q1 FY22 results | 2.50 | +0.22 | 1.46x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +13.6% | +10.2pp | -15.2% | ✗ |
 | 2021-12-31 | $719.15 | Lam Research Corporation, Q1 FY22 results | 2.50 | +0.19 | 1.59x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +10.8% | +8.0pp | -16.7% | ✗ |
+| 2022-01-07 | $669.29 | Lam Research Corporation, Q1 FY22 results | 2.50 | +0.26 | 1.31x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +11.5% | +8.3pp | -9.8% | ✗ |
+| 2022-01-14 | $729.82 | Lam Research Corporation, Q1 FY22 results | 2.50 | +0.18 | 1.66x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +6.0% | +0.6pp | -16.5% | ✗ |
+| 2022-01-21 | $605.79 | Lam Research Corporation, Q1 FY22 results | 2.50 | +0.40 | 1.02x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +38.7% | +25.6pp | +1.5% | ✗ |
+| 2022-01-28 | $561.14 | Lam Research Corporation, Q2 FY22 results | 2.50 | +0.36 | 0.86x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +52.0% | +38.8pp | +10.8% | ✗ |
+| 2022-02-04 | $579.07 | Lam Research Corporation, Q2 FY22 results | 2.50 | +0.31 | 0.92x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +47.2% | +34.2pp | +8.5% | ✗ |
+| 2022-02-11 | $559.99 | Lam Research Corporation, Q2 FY22 results | 2.50 | +0.37 | 0.86x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +65.3% | +48.5pp | +13.4% | ✗ |
+| 2022-02-18 | $569.99 | Lam Research Corporation, Q2 FY22 results | 2.50 | +0.33 | 0.89x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +64.9% | +46.9pp | +12.8% | ✗ |
+| 2022-02-25 | $573.20 | Lam Research Corporation, Q2 FY22 results | 2.50 | +0.32 | 0.90x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +64.4% | +45.4pp | +13.4% | ✗ |
+| 2022-03-04 | $525.78 | Lam Research Corporation, Q2 FY22 results | 2.50 | +0.48 | 0.76x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +88.6% | +67.0pp | +25.6% | ✗ |
+| 2022-03-11 | $483.39 | Lam Research Corporation, Q2 FY22 results | 2.50 | +0.61 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +95.5% | +70.7pp | +38.6% | ✓ |
+| 2022-03-18 | $544.64 | Lam Research Corporation, Q2 FY22 results | 2.50 | +0.42 | 0.82x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +72.5% | +54.2pp | +24.6% | ✗ |
+| 2022-03-25 | $554.82 | Lam Research Corporation, Q2 FY22 results | 2.50 | +0.39 | 0.86x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +77.7% | +60.0pp | +23.9% | ✗ |
+| 2022-04-01 | $525.45 | Lam Research Corporation, Q2 FY22 results | 2.50 | +0.48 | 0.77x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +89.6% | +71.4pp | +32.4% | ✗ |
+| 2022-04-08 | $491.64 | Lam Research Corporation, Q2 FY22 results | 2.50 | +0.59 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +99.7% | +80.8pp | +43.2% | ✓ |
+| 2022-04-14 | $456.16 | Lam Research Corporation, Q2 FY22 results | 2.50 | +0.69 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +113.0% | +93.3pp | +56.2% | ✓ |
+| 2022-04-22 | $463.13 | Lam Research Corporation, Q3 FY22 results | 2.35 | +0.44 | 0.60x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +90.5% | +70.2pp | +55.7% | ✗ |
+| 2022-04-29 | $465.76 | Lam Research Corporation, Q3 FY22 results | 2.35 | +0.44 | 0.61x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +102.5% | +75.5pp | +56.5% | ✗ |
+| 2022-05-06 | $478.23 | Lam Research Corporation, Q3 FY22 results | 2.35 | +0.39 | 0.64x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +96.3% | +67.5pp | +54.0% | ✗ |
+| 2022-05-13 | $491.92 | Lam Research Corporation, Q3 FY22 results | 2.35 | +0.35 | 0.69x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +86.7% | +53.7pp | +51.3% | ✗ |
+| 2022-05-20 | $474.12 | Lam Research Corporation, Q3 FY22 results | 2.35 | +0.41 | 0.64x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +101.7% | +62.3pp | +58.5% | ✗ |
+| 2022-05-27 | $531.02 | Lam Research Corporation, Q3 FY22 results | 2.35 | +0.19 | 0.80x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +85.5% | +54.8pp | +42.7% | ✗ |
+| 2022-06-03 | $513.98 | Lam Research Corporation, Q3 FY22 results | 2.35 | +0.27 | 0.75x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +84.8% | +53.1pp | +48.6% | ✗ |
+| 2022-06-10 | $474.41 | Lam Research Corporation, Q3 FY22 results | 2.35 | +0.41 | 0.65x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +114.5% | +73.7pp | +62.5% | ✗ |
+| 2022-06-17 | $419.46 | Lam Research Corporation, Q3 FY22 results | 2.35 | +0.57 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +158.6% | +105.9pp | +85.8% | ✓ |
+| 2022-06-24 | $450.19 | Lam Research Corporation, Q3 FY22 results | 2.35 | +0.48 | 0.58x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +130.9% | +88.3pp | +74.7% | ✗ |
+| 2022-07-01 | $394.83 | Lam Research Corporation, Q3 FY22 results | 2.35 | +0.61 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +172.4% | +125.9pp | +101.3% | ✓ |
+| 2022-07-08 | $415.12 | Lam Research Corporation, Q3 FY22 results | 2.35 | +0.41 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +169.0% | +122.7pp | +93.2% | ✓ |
+| 2022-07-15 | $427.13 | Lam Research Corporation, Q3 FY22 results | 2.35 | +0.34 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +153.8% | +104.5pp | +89.9% | ✓ |
+| 2022-07-22 | $463.99 | Lam Research Corporation, Q3 FY22 results | 2.35 | +0.20 | 0.63x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +113.8% | +70.0pp | +76.3% | ✗ |
+| 2022-07-29 | $500.51 | Lam Research Corporation, Q4 and full-year FY22 results | 2.50 | +1.08 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +81.3% | +45.8pp | +64.3% | ✓ |
+| 2022-08-05 | $519.97 | Lam Research Corporation, Q4 and full-year FY22 results | 2.50 | +0.89 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +51.0% | +22.7pp | +58.7% | ✓ |
+| 2022-08-12 | $518.59 | Lam Research Corporation, Q4 and full-year FY22 results | 2.50 | +0.90 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +59.2% | +31.3pp | +59.5% | ✓ |
+| 2022-08-19 | $476.79 | Lam Research Corporation, Q4 and full-year FY22 results | 2.50 | +1.16 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +88.0% | +52.2pp | +74.4% | ✓ |
+| 2022-08-26 | $453.31 | Lam Research Corporation, Q4 and full-year FY22 results | 2.50 | +1.28 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +83.9% | +42.3pp | +84.2% | ✓ |
+| 2022-09-02 | $430.21 | Lam Research Corporation, Q4 and full-year FY22 results | 2.50 | +1.37 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +94.3% | +47.2pp | +94.7% | ✓ |
+| 2022-09-09 | $450.78 | Lam Research Corporation, Q4 and full-year FY22 results | 2.50 | +1.28 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +66.2% | +28.5pp | +85.9% | ✓ |
+| 2022-09-16 | $409.22 | Lam Research Corporation, Q4 and full-year FY22 results | 2.50 | +1.57 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +88.6% | +39.5pp | +105.3% | ✓ |
+| 2022-09-23 | $380.56 | Lam Research Corporation, Q4 and full-year FY22 results | 2.50 | +1.57 | -0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +110.1% | +51.6pp | +121.6% | ✓ |
+| 2022-09-30 | $366.00 | Lam Research Corporation, Q4 and full-year FY22 results | 2.50 | +1.67 | -0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +127.2% | +62.8pp | +131.5% | ✓ |
+| 2022-10-07 | $374.84 | Lam Research Corporation, Q4 and full-year FY22 results | 2.50 | +1.67 | -0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +119.2% | +58.9pp | +127.0% | ✓ |
+| 2022-10-14 | $314.95 | Lam Research Corporation, Q4 and full-year FY22 results | 2.50 | +1.87 | -0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +177.0% | +109.9pp | +171.4% | ✓ |
+| 2022-10-21 | $369.29 | Lam Research Corporation, Q1 FY23 results | 2.50 | +1.64 | -0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +101.4% | +41.9pp | +132.0% | ✓ |
+| 2022-10-28 | $405.59 | Lam Research Corporation, Q1 FY23 results | 2.50 | +1.64 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +89.8% | +37.1pp | +112.0% | ✓ |
+| 2022-11-04 | $419.54 | Lam Research Corporation, Q1 FY23 results | 2.50 | +1.81 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +80.5% | +25.5pp | +105.7% | ✓ |
+| 2022-11-11 | $500.82 | Lam Research Corporation, Q1 FY23 results | 2.50 | +1.13 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +55.2% | +1.5pp | +72.8% | ✓ |
+| 2022-11-18 | $456.70 | Lam Research Corporation, Q1 FY23 results | 2.50 | +1.41 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.9% | +6.0pp | +89.6% | ✓ |
+| 2022-11-25 | $453.25 | Lam Research Corporation, Q1 FY23 results | 2.50 | +1.42 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +66.0% | +14.2pp | +91.0% | ✓ |
+| 2022-12-02 | $457.67 | Lam Research Corporation, Q1 FY23 results | 2.50 | +1.41 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +74.9% | +23.3pp | +89.3% | ✓ |
+| 2022-12-09 | $450.20 | Lam Research Corporation, Q1 FY23 results | 2.50 | +1.43 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +75.5% | +18.3pp | +92.8% | ✓ |
+| 2022-12-16 | $443.92 | Lam Research Corporation, Q1 FY23 results | 2.50 | +1.46 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +78.9% | +17.6pp | +95.6% | ✓ |
+| 2022-12-23 | $412.12 | Lam Research Corporation, Q1 FY23 results | 2.50 | +1.81 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +83.0% | +24.1pp | +110.5% | ✓ |
+| 2022-12-30 | $420.30 | Lam Research Corporation, Q1 FY23 results | 2.50 | +1.81 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +75.5% | +18.1pp | +106.2% | ✓ |
+| 2023-01-06 | $445.27 | Lam Research Corporation, Q1 FY23 results | 2.50 | +1.45 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +78.7% | +21.8pp | +94.7% | ✓ |
+| 2023-01-13 | $473.67 | Lam Research Corporation, Q1 FY23 results | 2.50 | +1.22 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +60.6% | +11.2pp | +83.1% | ✓ |
+| 2023-01-20 | $472.50 | Lam Research Corporation, Q1 FY23 results | 2.50 | +1.22 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +73.3% | +18.9pp | +83.5% | ✓ |
+| 2023-01-27 | $482.88 | Lam Research Corporation, Q2 FY23 results | 2.50 | +0.76 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +59.9% | +8.8pp | +79.4% | ✓ |
+| 2023-02-03 | $529.25 | Lam Research Corporation, Q2 FY23 results | 2.50 | +0.50 | 0.16x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +54.5% | +6.3pp | +63.5% | ✓ |
+| 2023-02-10 | $505.00 | Lam Research Corporation, Q2 FY23 results | 2.50 | +0.64 | 0.13x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +69.0% | +17.4pp | +71.2% | ✗ |
+| 2023-02-17 | $495.66 | Lam Research Corporation, Q2 FY23 results | 2.50 | +0.69 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.2% | +17.1pp | +74.1% | ✓ |
+| 2023-02-24 | $478.61 | Lam Research Corporation, Q2 FY23 results | 2.50 | +0.78 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +77.5% | +23.4pp | +80.1% | ✓ |
+| 2023-03-03 | $491.65 | Lam Research Corporation, Q2 FY23 results | 2.50 | +0.71 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.4% | +9.6pp | +74.7% | ✓ |
+| 2023-03-10 | $478.82 | Lam Research Corporation, Q2 FY23 results | 2.50 | +0.78 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +58.0% | +9.2pp | +78.5% | ✓ |
+| 2023-03-17 | $508.36 | Lam Research Corporation, Q2 FY23 results | 2.50 | +0.61 | 0.14x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +57.3% | +8.8pp | +67.5% | ✓ |
+| 2023-03-24 | $502.06 | Lam Research Corporation, Q2 FY23 results | 2.50 | +0.64 | 0.13x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +58.7% | +10.1pp | +68.9% | ✓ |
+| 2023-03-31 | $530.12 | Lam Research Corporation, Q2 FY23 results | 2.50 | +0.46 | 0.17x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +40.1% | +1.0pp | +59.3% | ✓ |
+| 2023-04-06 | $493.79 | Lam Research Corporation, Q2 FY23 results | 2.50 | +0.68 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.0% | -3.8pp | +69.9% | ✗ |
+| 2023-04-14 | $500.84 | Lam Research Corporation, Q2 FY23 results | 2.50 | +0.64 | 0.13x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +38.8% | +4.7pp | +66.1% | ✓ |
+| 2023-04-21 | $517.19 | Lam Research Corporation, Q3 FY23 results | 2.00 | -0.23 | 0.15x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +23.8% | -4.2pp | +60.0% | ✓ |
+| 2023-04-28 | $524.08 | Lam Research Corporation, Q3 FY23 results | 2.00 | -0.24 | 0.16x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +39.7% | +4.0pp | +57.1% | ✓ |
+| 2023-05-05 | $529.76 | Lam Research Corporation, Q3 FY23 results | 2.00 | -0.26 | 0.17x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +42.7% | +2.7pp | +54.8% | ✓ |
+| 2023-05-12 | $527.10 | Lam Research Corporation, Q3 FY23 results | 2.00 | -0.26 | 0.17x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +59.2% | +14.2pp | +55.0% | ✓ |
+| 2023-05-19 | $588.86 | Lam Research Corporation, Q3 FY23 results | 2.00 | -0.37 | 0.26x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.2% | -0.2pp | +38.4% | ✗ |
+| 2023-05-26 | $628.25 | Lam Research Corporation, Q3 FY23 results | 2.00 | -0.44 | 0.32x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.7% | -9.5pp | +29.3% | ✓ |
+| 2023-06-02 | $613.67 | Lam Research Corporation, Q3 FY23 results | 2.00 | -0.42 | 0.30x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.1% | -4.6pp | +32.1% | ✗ |
+| 2023-06-09 | $606.59 | Lam Research Corporation, Q3 FY23 results | 2.00 | -0.41 | 0.28x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +48.3% | +5.6pp | +33.3% | ✗ |
+| 2023-06-16 | $612.65 | Lam Research Corporation, Q3 FY23 results | 2.00 | -0.42 | 0.29x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.9% | +15.0pp | +31.6% | ✗ |
+| 2023-06-23 | $608.76 | Lam Research Corporation, Q3 FY23 results | 2.00 | -0.41 | 0.29x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +53.3% | +11.5pp | +32.1% | ✗ |
+| 2023-06-30 | $642.86 | Lam Research Corporation, Q3 FY23 results | 2.00 | -0.46 | 0.35x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.1% | +11.6pp | +24.8% | ✗ |
+| 2023-07-07 | $617.87 | Lam Research Corporation, Q3 FY23 results | 2.00 | -0.43 | 0.30x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +61.6% | +16.9pp | +29.6% | ✗ |
+| 2023-07-14 | $638.56 | Lam Research Corporation, Q3 FY23 results | 2.00 | -0.45 | 0.33x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +58.7% | +16.5pp | +25.1% | ✗ |
+| 2023-07-21 | $623.63 | Lam Research Corporation, Q3 FY23 results | 2.00 | -0.43 | 0.31x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +65.9% | +23.7pp | +28.2% | ✗ |
+| 2023-07-28 | $721.26 | Lam Research Corporation, Q4 and full-year FY23 results | 1.70 | -1.47 | 1.29x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.1% | -3.3pp | +11.0% | ✗ |
+| 2023-08-04 | $690.46 | Lam Research Corporation, Q4 and full-year FY23 results | 1.70 | -1.36 | 1.03x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.0% | +0.6pp | +16.3% | ✗ |
+| 2023-08-11 | $651.97 | Lam Research Corporation, Q4 and full-year FY23 results | 1.70 | -1.16 | 0.80x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +59.1% | +13.2pp | +23.8% | ✗ |
+| 2023-08-18 | $652.94 | Lam Research Corporation, Q4 and full-year FY23 results | 1.70 | -1.16 | 0.79x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.1% | +3.5pp | +24.2% | ✗ |
+| 2023-08-25 | $660.27 | Lam Research Corporation, Q4 and full-year FY23 results | 1.70 | -1.17 | 0.83x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +56.0% | +6.8pp | +23.2% | ✗ |
+| 2023-09-01 | $701.96 | Lam Research Corporation, Q4 and full-year FY23 results | 1.70 | -1.39 | 1.09x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.1% | -0.9pp | +16.4% | ✗ |
+| 2023-09-08 | $668.88 | Lam Research Corporation, Q4 and full-year FY23 results | 1.70 | -1.29 | 0.87x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +59.7% | +10.9pp | +22.9% | ✗ |
+| 2023-09-15 | $623.11 | Lam Research Corporation, Q4 and full-year FY23 results | 1.70 | -1.08 | 0.64x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +93.8% | +41.9pp | +33.1% | ✗ |
+| 2023-09-22 | $619.11 | Lam Research Corporation, Q4 and full-year FY23 results | 1.70 | -1.07 | 0.62x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +116.0% | +57.7pp | +35.5% | ✗ |
+| 2023-09-29 | $626.77 | Lam Research Corporation, Q4 and full-year FY23 results | 1.70 | -1.08 | 0.66x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +112.0% | +53.4pp | +35.4% | ✗ |
+| 2023-10-06 | $628.11 | Lam Research Corporation, Q4 and full-year FY23 results | 1.70 | -1.10 | 0.66x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +140.3% | +80.6pp | +37.1% | ✗ |
+| 2023-10-13 | $645.12 | Lam Research Corporation, Q4 and full-year FY23 results | 1.70 | -1.13 | 0.73x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +116.4% | +59.4pp | +35.3% | ✗ |
+| 2023-10-20 | $600.35 | Lam Research Corporation, Q1 FY24 results | 1.85 | -0.85 | 0.54x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +142.9% | +80.1pp | +47.6% | ✗ |
+| 2023-10-27 | $584.02 | Lam Research Corporation, Q1 FY24 results | 1.85 | -0.80 | 0.48x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +171.7% | +101.4pp | +54.2% | ✗ |
+| 2023-11-03 | $634.08 | Lam Research Corporation, Q1 FY24 results | 1.85 | -0.93 | 0.68x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +157.1% | +96.6pp | +44.7% | ✗ |
+| 2023-11-10 | $685.43 | Lam Research Corporation, Q1 FY24 results | 1.85 | -1.16 | 0.95x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +145.3% | +87.4pp | +36.3% | ✗ |
+| 2023-11-17 | $700.34 | Lam Research Corporation, Q1 FY24 results | 1.85 | -1.20 | 1.04x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +113.1% | +62.3pp | +35.7% | ✗ |
+| 2023-11-24 | $717.50 | Lam Research Corporation, Q1 FY24 results | 1.85 | -1.25 | 1.14x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +112.1% | +62.1pp | +34.5% | ✗ |
+| 2023-12-01 | $722.08 | Lam Research Corporation, Q1 FY24 results | 1.85 | -1.26 | 1.18x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +116.8% | +65.6pp | +35.4% | ✗ |
+| 2023-12-08 | $703.17 | Lam Research Corporation, Q1 FY24 results | 1.85 | -1.20 | 1.04x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +134.3% | +82.7pp | +41.4% | ✗ |
+| 2023-12-15 | $773.50 | Lam Research Corporation, Q1 FY24 results | 1.85 | -1.41 | 1.65x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +114.8% | +67.1pp | +30.9% | ✗ |
+| 2023-12-22 | $779.99 | Lam Research Corporation, Q1 FY24 results | 1.85 | -1.42 | 1.68x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +127.1% | +79.4pp | +32.1% | ✗ |
+| 2023-12-29 | $783.26 | Lam Research Corporation, Q1 FY24 results | 1.85 | -1.43 | 1.72x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +126.9% | +79.2pp | +33.7% | ✗ |
+| 2024-01-05 | $732.40 | Lam Research Corporation, Q1 FY24 results | 1.85 | -1.29 | 1.23x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +168.4% | +118.4pp | +45.3% | ✗ |
+| 2024-01-12 | $759.67 | Lam Research Corporation, Q1 FY24 results | 1.85 | -1.37 | 1.47x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +192.5% | +143.7pp | +43.4% | ✗ |
+| 2024-01-19 | $826.32 | Lam Research Corporation, Q1 FY24 results | 1.85 | -1.52 | 2.34x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +172.0% | +125.7pp | +34.7% | ✗ |
+| 2024-01-26 | $839.04 | Lam Research Corporation, Q2 FY24 results | 2.05 | -1.29 | 2.58x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +167.8% | +122.7pp | +35.9% | ✗ |
+| 2024-02-02 | $838.70 | Lam Research Corporation, Q2 FY24 results | 2.05 | -1.28 | 2.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +185.4% | +141.8pp | +39.8% | ✗ |
+| 2024-02-09 | $911.58 | Lam Research Corporation, Q2 FY24 results | 2.05 | -1.43 | 4.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +153.5% | +112.2pp | +31.7% | ✗ |
+| 2024-02-16 | $926.03 | Lam Research Corporation, Q2 FY24 results | 2.05 | -1.45 | 5.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +156.3% | +117.0pp | +32.4% | ✗ |
+| 2024-02-23 | $928.50 | Lam Research Corporation, Q2 FY24 results | 2.05 | -1.46 | 5.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +162.9% | +125.7pp | +35.1% | ✗ |
+| 2024-03-01 | $981.53 | Lam Research Corporation, Q2 FY24 results | 2.05 | -1.55 | 13.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +140.2% | +103.6pp | +30.7% | ✗ |
+| 2024-03-08 | $956.65 | Lam Research Corporation, Q2 FY24 results | 2.05 | -1.50 | 8.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +110.6% | +76.4pp | +37.0% | ✗ |
+| 2024-03-15 | $910.09 | Lam Research Corporation, Q2 FY24 results | 2.05 | -1.42 | 4.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +135.3% | +102.8pp | +47.0% | ✗ |
+| 2024-03-22 | $977.90 | Lam Research Corporation, Q2 FY24 results | 2.05 | -1.53 | 10.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +135.5% | +108.2pp | +39.9% | ✗ |
+| 2024-03-28 | $971.57 | Lam Research Corporation, Q2 FY24 results | 2.05 | -1.52 | 9.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +119.6% | +95.5pp | +43.9% | ✗ |
+| 2024-04-05 | $968.58 | Lam Research Corporation, Q2 FY24 results | 2.05 | -1.51 | 9.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +127.5% | +98.2pp | +47.0% | ✗ |
+| 2024-04-12 | $957.04 | Lam Research Corporation, Q2 FY24 results | 2.05 | -1.49 | 7.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +177.5% | +141.6pp | +52.5% | ✗ |
+| 2024-04-19 | $870.25 | Lam Research Corporation, Q2 FY24 results | 2.05 | -1.32 | 2.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +209.7% | +163.3pp | +72.0% | ✗ |
+| 2024-04-26 | $925.37 | Lam Research Corporation, Q3 FY24 results | 2.35 | -0.89 | 4.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +191.4% | +148.1pp | +65.9% | ✗ |
+| 2024-05-03 | $908.53 | Lam Research Corporation, Q3 FY24 results | 2.35 | -0.84 | 3.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +184.7% | +140.9pp | +73.0% | ✗ |
+| 2024-05-10 | $915.42 | Lam Research Corporation, Q3 FY24 results | 2.35 | -0.86 | 4.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +223.3% | +178.9pp | +76.3% | ✗ |
+| 2024-05-17 | $912.07 | Lam Research Corporation, Q3 FY24 results | 2.35 | -0.85 | 4.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +214.3% | +171.9pp | +81.5% | ✗ |
+| 2024-05-24 | $970.57 | Lam Research Corporation, Q3 FY24 results | 2.35 | -0.96 | 7.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +216.6% | +173.0pp | +74.8% | ✗ |
+| 2024-05-31 | $932.44 | Lam Research Corporation, Q3 FY24 results | 2.35 | -0.89 | 4.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +243.3% | +197.1pp | +86.0% | ✗ |
+| 2024-06-07 | $962.72 | Lam Research Corporation, Q3 FY24 results | 2.35 | -0.95 | 6.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +217.0% | +176.2pp | +85.2% | ✗ |
+| 2024-06-14 | $1035.98 | Lam Research Corporation, Q3 FY24 results | 2.35 | -1.18 | 50.39x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +255.9% | +216.6pp | +77.0% | ✗ |
+| 2024-06-21 | $1050.35 | Lam Research Corporation, Q3 FY24 results | 2.35 | -1.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +272.3% | +232.4pp | +78.9% | ✗ |
+| 2024-06-28 | $1064.85 | Lam Research Corporation, Q3 FY24 results | 2.35 | -1.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +257.8% | +221.2pp | +82.0% | ✗ |
+| 2024-07-05 | $1087.80 | Lam Research Corporation, Q3 FY24 results | 2.35 | -1.26 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +224.8% | +187.9pp | +82.5% | ✗ |
+| 2024-07-12 | $1069.82 | Lam Research Corporation, Q3 FY24 results | 2.35 | -1.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +229.3% | +191.9pp | +90.1% | ✗ |
+| 2024-07-19 | $917.11 | Lam Research Corporation, Q3 FY24 results | 2.35 | -0.84 | 3.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +243.8% | +205.7pp | +126.8% | ✗ |
+| 2024-07-26 | $894.64 | Lam Research Corporation, Q3 FY24 results | 2.35 | -0.78 | 3.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +243.3% | +204.9pp | +137.3% | ✗ |
+| 2024-08-02 | $763.00 | Lam Research Corporation, Q4 and full-year FY24 results | 2.85 | -0.24 | 3.52x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +286.6% | +243.7pp | +183.1% | ✗ |
+| 2024-08-09 | $807.90 | Lam Research Corporation, Q4 and full-year FY24 results | 2.85 | -0.34 | 5.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +287.8% | +240.0pp | +172.5% | ✗ |
+| 2024-08-16 | $871.14 | Lam Research Corporation, Q4 and full-year FY24 results | 2.85 | -0.56 | 15.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +283.8% | +241.1pp | +157.7% | ✗ |
+| 2024-08-23 | $847.37 | Lam Research Corporation, Q4 and full-year FY24 results | 2.85 | -0.41 | 9.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +272.9% | +234.0pp | +170.2% | ✗ |
+| 2024-08-30 | $821.01 | Lam Research Corporation, Q4 and full-year FY24 results | 2.85 | -0.34 | 5.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +270.1% | +231.0pp | +184.0% | ✗ |
+| 2024-09-06 | $733.83 | Lam Research Corporation, Q4 and full-year FY24 results | 2.85 | -0.12 | 2.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +321.9% | +276.7pp | +222.3% | ✗ |
+| 2024-09-13 | $769.72 | Lam Research Corporation, Q4 and full-year FY24 results | 2.85 | -0.21 | 3.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +290.0% | +251.4pp | +212.0% | ✗ |
+| 2024-09-20 | $773.19 | Lam Research Corporation, Q4 and full-year FY24 results | 2.85 | -0.22 | 3.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +274.9% | +238.2pp | +214.6% | ✗ |
+| 2024-09-27 | $827.12 | Lam Research Corporation, Q4 and full-year FY24 results | 2.85 | -0.34 | 5.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +283.6% | +246.0pp | +198.4% | ✗ |
+| 2024-10-04 | $81.54 | Lam Research Corporation, Q4 and full-year FY24 results | 2.85 | -0.31 | 5.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +328.7% | +291.8pp | +207.3% | ✗ |
+| 2024-10-11 | $82.89 | Lam Research Corporation, Q4 and full-year FY24 results | 2.85 | -0.34 | 5.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +287.1% | +250.2pp | +206.9% | ✗ |
+| 2024-10-18 | $72.84 | Lam Research Corporation, Q4 and full-year FY24 results | 2.85 | -0.07 | 2.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +265.2% | +232.1pp | +253.3% | ✗ |
+| 2024-10-25 | $77.68 | Lam Research Corporation, Q1 FY25 results | 2.65 | -0.46 | 3.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +198.9% | +165.1pp | +234.0% | ✗ |
+| 2024-11-01 | $74.80 | Lam Research Corporation, Q1 FY25 results | 2.65 | -0.38 | 2.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +222.4% | +187.5pp | +249.1% | ✗ |
+| 2024-11-08 | $78.20 | Lam Research Corporation, Q1 FY25 results | 2.65 | -0.47 | 3.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +159.0% | +133.6pp | +235.3% | ✗ |
+| 2024-11-15 | $70.05 | Lam Research Corporation, Q1 FY25 results | 2.65 | -0.21 | 1.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +225.5% | +194.1pp | +276.3% | ✗ |
+| 2024-11-22 | $72.64 | Lam Research Corporation, Q1 FY25 results | 2.65 | -0.30 | 2.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +155.1% | +136.8pp | +264.5% | ✗ |
+| 2024-11-29 | $73.88 | Lam Research Corporation, Q1 FY25 results | 2.65 | -0.34 | 2.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +163.6% | +140.3pp | +259.3% | ✗ |
+| 2024-12-06 | $76.59 | Lam Research Corporation, Q1 FY25 results | 2.65 | -0.41 | 3.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +159.7% | +137.5pp | +247.8% | ✗ |
+| 2024-12-13 | $76.26 | Lam Research Corporation, Q1 FY25 results | 2.65 | -0.40 | 3.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +141.7% | +122.5pp | +249.8% | ✗ |
+| 2024-12-20 | $71.79 | Lam Research Corporation, Q1 FY25 results | 2.65 | -0.26 | 2.19x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +177.7% | +152.1pp | +272.2% | ✗ |
+| 2024-12-27 | $73.40 | Lam Research Corporation, Q1 FY25 results | 2.65 | -0.31 | 2.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +264.7% | - |
+| 2025-01-03 | $75.11 | Lam Research Corporation, Q1 FY25 results | 2.65 | -0.36 | 2.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +258.4% | - |
+| 2025-01-10 | $74.65 | Lam Research Corporation, Q1 FY25 results | 2.65 | -0.35 | 2.69x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +262.4% | - |
+| 2025-01-17 | $80.30 | Lam Research Corporation, Q1 FY25 results | 2.65 | -0.48 | 4.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +238.3% | - |
+| 2025-01-24 | $79.68 | Lam Research Corporation, Q1 FY25 results | 2.65 | -0.47 | 4.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +242.0% | - |
+| 2025-01-31 | $81.05 | Lam Research Corporation, Q2 FY25 results | 2.65 | -0.42 | 4.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +237.2% | - |
+| 2025-02-07 | $82.33 | Lam Research Corporation, Q2 FY25 results | 2.65 | -0.44 | 5.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +233.3% | - |
+| 2025-02-14 | $82.75 | Lam Research Corporation, Q2 FY25 results | 2.65 | -0.45 | 5.39x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +232.8% | - |
+| 2025-02-21 | $86.02 | Lam Research Corporation, Q2 FY25 results | 2.65 | -0.51 | 8.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +221.0% | - |
+| 2025-02-28 | $76.74 | Lam Research Corporation, Q2 FY25 results | 2.65 | -0.30 | 3.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +260.8% | - |
+| 2025-03-07 | $79.01 | Lam Research Corporation, Q2 FY25 results | 2.65 | -0.35 | 3.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +252.4% | - |
+| 2025-03-14 | $78.69 | Lam Research Corporation, Q2 FY25 results | 2.65 | -0.35 | 3.63x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +255.9% | - |
+| 2025-03-21 | $75.84 | Lam Research Corporation, Q2 FY25 results | 2.65 | -0.27 | 2.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +271.1% | - |
+| 2025-03-28 | $72.61 | Lam Research Corporation, Q2 FY25 results | 2.65 | -0.14 | 2.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +289.7% | - |
+| 2025-04-04 | $59.09 | Lam Research Corporation, Q2 FY25 results | 2.65 | +0.35 | 0.97x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +381.4% | - |
+| 2025-04-11 | $67.48 | Lam Research Corporation, Q2 FY25 results | 2.65 | +0.05 | 1.60x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | +323.3% | - |
+| 2025-04-17 | $63.76 | Lam Research Corporation, Q2 FY25 results | 2.65 | +0.17 | 1.26x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | +348.8% | - |
+| 2025-04-25 | $71.42 | Lam Research Corporation, Q3 FY25 results | 2.65 | +0.10 | 1.40x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | +301.7% | - |
+| 2025-05-02 | $74.52 | Lam Research Corporation, Q3 FY25 results | 2.65 | +0.01 | 1.65x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | +286.3% | - |
+| 2025-05-09 | $75.36 | Lam Research Corporation, Q3 FY25 results | 2.65 | -0.02 | 1.69x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | +282.2% | - |
+| 2025-05-16 | $84.43 | Lam Research Corporation, Q3 FY25 results | 2.65 | -0.33 | 2.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +240.9% | - |
+| 2025-05-23 | $81.06 | Lam Research Corporation, Q3 FY25 results | 2.65 | -0.22 | 2.34x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +255.0% | - |
+| 2025-05-30 | $80.79 | Lam Research Corporation, Q3 FY25 results | 2.65 | -0.21 | 2.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +255.1% | - |
+| 2025-06-06 | $86.35 | Lam Research Corporation, Q3 FY25 results | 2.65 | -0.37 | 3.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +230.6% | - |
+| 2025-06-13 | $89.52 | Lam Research Corporation, Q3 FY25 results | 2.65 | -0.55 | 4.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +216.6% | - |
+| 2025-06-20 | $90.49 | Lam Research Corporation, Q3 FY25 results | 2.65 | -0.56 | 4.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +209.9% | - |
+| 2025-06-27 | $97.20 | Lam Research Corporation, Q3 FY25 results | 2.65 | -0.69 | 9.38x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +184.1% | - |
+| 2025-07-03 | $98.81 | Lam Research Corporation, Q3 FY25 results | 2.65 | -0.71 | 11.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +175.4% | - |
+| 2025-07-11 | $101.73 | Lam Research Corporation, Q3 FY25 results | 2.65 | -0.76 | 21.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +164.5% | - |
+| 2025-07-18 | $100.66 | Lam Research Corporation, Q3 FY25 results | 2.65 | -0.73 | 14.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +164.7% | - |
+| 2025-07-25 | $96.96 | Lam Research Corporation, Q3 FY25 results | 2.65 | -0.67 | 8.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +172.4% | - |
+| 2025-08-01 | $96.37 | Lam Research Corporation, Q4 and full-year FY25 results | 2.85 | +0.18 | 1.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | +173.2% | - |
+| 2025-08-08 | $101.75 | Lam Research Corporation, Q4 and full-year FY25 results | 2.85 | +0.02 | 2.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +156.5% | - |
+| 2025-08-15 | $99.51 | Lam Research Corporation, Q4 and full-year FY25 results | 2.85 | +0.11 | 1.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | +158.9% | - |
+| 2025-08-22 | $100.08 | Lam Research Corporation, Q4 and full-year FY25 results | 2.85 | +0.09 | 2.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +153.8% | - |
+| 2025-08-29 | $100.15 | Lam Research Corporation, Q4 and full-year FY25 results | 2.85 | +0.09 | 2.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +150.0% | - |
+| 2025-09-05 | $102.95 | Lam Research Corporation, Q4 and full-year FY25 results | 2.85 | +0.01 | 2.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +140.3% | - |
+| 2025-09-12 | $116.96 | Lam Research Corporation, Q4 and full-year FY25 results | 2.85 | -0.29 | 5.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +108.6% | - |
+| 2025-09-19 | $126.92 | Lam Research Corporation, Q4 and full-year FY25 results | 2.85 | -0.53 | 14.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +90.5% | - |
+| 2025-09-26 | $128.33 | Lam Research Corporation, Q4 and full-year FY25 results | 2.85 | -0.54 | 18.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +84.2% | - |
+| 2025-10-03 | $145.81 | Lam Research Corporation, Q4 and full-year FY25 results | 2.85 | -0.76 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +56.4% | - |
+| 2025-10-10 | $131.37 | Lam Research Corporation, Q4 and full-year FY25 results | 2.85 | -0.58 | 52.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +66.2% | - |
+| 2025-10-17 | $141.51 | Lam Research Corporation, Q4 and full-year FY25 results | 2.85 | -0.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +49.1% | - |
+| 2025-10-24 | $151.68 | Lam Research Corporation, Q1 FY26 results | 2.85 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +35.9% | - |
+| 2025-10-31 | $157.46 | Lam Research Corporation, Q1 FY26 results | 2.85 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +27.6% | - |
+| 2025-11-07 | $159.35 | Lam Research Corporation, Q1 FY26 results | 2.85 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +24.8% | - |
+| 2025-11-14 | $148.26 | Lam Research Corporation, Q1 FY26 results | 2.85 | -0.88 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +30.6% | - |
+| 2025-11-21 | $142.65 | Lam Research Corporation, Q1 FY26 results | 2.85 | -0.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +34.0% | - |
+| 2025-11-28 | $156.00 | Lam Research Corporation, Q1 FY26 results | 2.85 | -0.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +21.9% | - |
+| 2025-12-05 | $158.70 | Lam Research Corporation, Q1 FY26 results | 2.85 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +16.9% | - |
+| 2025-12-12 | $160.52 | Lam Research Corporation, Q1 FY26 results | 2.85 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +15.2% | - |
+| 2025-12-19 | $172.27 | Lam Research Corporation, Q1 FY26 results | 2.85 | -1.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +6.9% | - |
+| 2025-12-26 | $178.07 | Lam Research Corporation, Q1 FY26 results | 2.85 | -1.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $185.06 | Lam Research Corporation, Q1 FY26 results | 2.85 | -1.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $218.36 | Lam Research Corporation, Q1 FY26 results | 2.85 | -1.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $222.96 | Lam Research Corporation, Q1 FY26 results | 2.85 | -1.23 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $217.94 | Lam Research Corporation, Q1 FY26 results | 2.85 | -1.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $233.46 | Lam Research Corporation, Q2 FY26 results | 2.85 | -1.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $231.01 | Lam Research Corporation, Q2 FY26 results | 2.85 | -1.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $235.53 | Lam Research Corporation, Q2 FY26 results | 2.85 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $244.92 | Lam Research Corporation, Q2 FY26 results | 2.85 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $233.89 | Lam Research Corporation, Q2 FY26 results | 2.85 | -1.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $199.33 | Lam Research Corporation, Q2 FY26 results | 2.85 | -1.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $212.20 | Lam Research Corporation, Q2 FY26 results | 2.85 | -1.19 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $228.36 | Lam Research Corporation, Q2 FY26 results | 2.85 | -1.19 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $211.41 | Lam Research Corporation, Q2 FY26 results | 2.85 | -1.19 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $218.44 | Lam Research Corporation, Q2 FY26 results | 2.85 | -1.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $263.66 | Lam Research Corporation, Q2 FY26 results | 2.85 | -1.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $267.60 | Lam Research Corporation, Q2 FY26 results | 2.85 | -1.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $267.78 | Lam Research Corporation, Q3 FY26 results | 2.65 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-01 | $256.72 | Lam Research Corporation, Q3 FY26 results | 2.65 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $294.05 | Lam Research Corporation, Q3 FY26 results | 2.65 | -1.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $284.72 | Lam Research Corporation, Q3 FY26 results | 2.65 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $305.35 | Lam Research Corporation, Q3 FY26 results | 2.65 | -1.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $318.18 | Lam Research Corporation, Q3 FY26 results | 2.65 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $303.28 | Lam Research Corporation, Q3 FY26 results | 2.65 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $366.81 | Lam Research Corporation, Q3 FY26 results | 2.65 | -1.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $389.04 | Lam Research Corporation, Q3 FY26 results | 2.65 | -1.33 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $379.09 | Lam Research Corporation, Q3 FY26 results | 2.65 | -1.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $351.41 | Lam Research Corporation, Q3 FY26 results | 2.65 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $350.33 | Lam Research Corporation, Q3 FY26 results | 2.65 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $313.30 | Lam Research Corporation, Q3 FY26 results | 2.65 | -1.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $305.21 | Lam Research Corporation, Q3 FY26 results | 2.65 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $293.02 | Lam Research Corporation, Q4 and full-year FY26 results | 2.65 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $311.35 | Lam Research Corporation, Q4 and full-year FY26 results | 2.65 | -1.35 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $332.36 | Lam Research Corporation, Q4 and full-year FY26 results | 2.65 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $314.00 | Lam Research Corporation, Q4 and full-year FY26 results | 2.65 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $301.90 | Lam Research Corporation, Q4 and full-year FY26 results | 2.65 | -1.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $307.65 | Lam Research Corporation, Q4 and full-year FY26 results | 2.65 | -1.45 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $298.22 | Lam Research Corporation, Q4 and full-year FY26 results | 2.65 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $288.11 | Lam Research Corporation, Q4 and full-year FY26 results | 2.65 | -1.06 | 22.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $315.21 | Lam Research Corporation, Q4 and full-year FY26 results | 2.65 | -1.48 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $347.49 | Lam Research Corporation, Q4 and full-year FY26 results | 2.65 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $318.84 | Lam Research Corporation, Q4 and full-year FY26 results | 2.65 | -1.32 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $263.94 | Lam Research Corporation, Q4 and full-year FY26 results | 2.65 | -0.79 | 5.63x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $230.10 | Lam Research Corporation, Q1 FY27 results | 2.85 | +0.16 | 1.64x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-30 | $239.11 | Lam Research Corporation, Q1 FY27 results | 2.85 | +0.06 | 1.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-06 | $200.44 | Lam Research Corporation, Q1 FY27 results | 2.85 | +0.52 | 1.05x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-13 | $225.92 | Lam Research Corporation, Q1 FY27 results | 2.85 | +0.23 | 1.52x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-20 | $183.27 | Lam Research Corporation, Q1 FY27 results | 2.85 | +0.74 | 0.82x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-11-27 | $192.69 | Lam Research Corporation, Q1 FY27 results | 2.85 | +0.64 | 0.93x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-12-04 | $196.50 | Lam Research Corporation, Q1 FY27 results | 2.85 | +0.59 | 0.97x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-11 | $182.15 | Lam Research Corporation, Q1 FY27 results | 2.85 | +0.86 | 0.79x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-12-18 | $197.18 | Lam Research Corporation, Q1 FY27 results | 2.85 | +0.59 | 0.97x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
