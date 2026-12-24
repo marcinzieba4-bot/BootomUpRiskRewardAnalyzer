@@ -105690,7 +105690,7 @@ PART=0/4 python3 retro/generators/su/sens_su_2014.py SCRATCH          # the call
 releases through another service, whose files DILA keeps in the folder `BWR` beside `ECO`. Every file of 2014 to 2017 in both folders (about 33,000) was searched for the company's name on its first two pages, so that changes of objective
 between results would be found: there is none. 31 files are empty on the server, and about 450 hold no readable text. Three results documents are missing there (Q1 2015, the 2016 results, the 2017 half-year release),
 and so are the yearly accounts from 2014; they come from the company's own results page, `https://www.se.com/ww/en/about-us/investor-relations/financial-results/`.
-The annual reports are bnains.org's copies; the archive's index is closed, so their addresses follow its naming pattern with the day each was filed with the AMF.
+The annual reports are bnains.org's copies. The session formed their addresses from the archive's naming pattern; the site's public page for the share links every one of them (https://www.bnains.org/archives/action.php?codeISIN=FR0000121972, read 2026-12-24).
 
 **Terms.** se.com's robots.txt was read again on 2026-12-24: `/assets/` and the results page are open. bnains.org's closes nothing. The terms of se.com, bnains.org and DILA were read by the coordinating session that day (no clause against data mining,
 automated extraction or use for AI; reuse with attribution). tradingsat.com was not used.
