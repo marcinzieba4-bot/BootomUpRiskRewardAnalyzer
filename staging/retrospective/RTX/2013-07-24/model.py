@@ -144,7 +144,7 @@ REF_LOW_LABEL   = 'July'
 
 # ── FACTS: company history (UT47, UT38, UT31, UT25, UT19, UT14, UT47K, vintage 2013-02-07) ──
 EPS_NORM      = {2003: 2.22, 2004: 2.64, 2005: 3.12, 2006: 3.71, 2007: 4.27, 2008: 4.74, 2009: 4.0, 2010: 4.55, 2011: 5.33, 2012: 5.35}   # diluted EPS from continuing operations before the cumulative effect of accounting changes, as reported, each year from the latest filing that reports it
-REVENUE_HIST  = {2003: 31.034, 2004: 37.445, 2005: 43.414, 2006: 47.94, 2007: 54.876, 2008: 56.824, 2009: 50.469, 2010: 52.275, 2011: 55.754, 2012: 57.708}   # net sales, USD bn; from 2008 on for the operations continuing in 2012, 2006 and 2007 as reported before the disposals
+REVENUE_HIST  = {2003: 31.034, 2004: 37.445, 2005: 43.414, 2006: 47.94, 2007: 54.876, 2008: 56.824, 2009: 50.469, 2010: 52.275, 2011: 55.754, 2012: 57.708}   # net sales, USD bn; from 2008 on for the operations continuing in 2012, 2006 and 2007 as reported before the disposals, revenues with other income before 2006
 SHARES_HIST   = {2003: 1006.0, 2004: 1011.0, 2005: 1014.0, 2006: 1006.0, 2007: 989.0, 2008: 956.0, 2009: 929.0, 2010: 923.0, 2011: 907.0, 2012: 907.0}   # average diluted shares, millions
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2013E', 'FY13E', 'FY2015E', 'FY12'
 PREV_FY_MARGIN = 14.05   # FY12 segment operating profit $8,182M / segment sales $58,235M (FY2012 10-K)

@@ -364,7 +364,7 @@ def vintage(sid):
     cont = "from continuing operations " if sid == "UT47" else ""
     pre = any(x["divided_by"] > 1 for x in de.values())
     seam = {"UT25": "", "UT31": "; net sales from 2006, revenues with other income before", "UT38": "; net sales from 2006, revenues with other income before",
-            "UT47": "; from 2008 on for the operations continuing in 2012, 2006 and 2007 as reported before the disposals"}[sid]
+            "UT47": "; from 2008 on for the operations continuing in 2012, 2006 and 2007 as reported before the disposals, revenues with other income before 2006"}[sid]
     rep = f"share repurchase ${o['rep']:,.0f}M in {y}" if o["rep"] else f"no share repurchase in {y}"
     v = {"published": pub(sid), "doc": doc, "sources": srcs + [kid], "company": COMPANY, "exchange": "NYSE", "symbol": "UTX",
          "business_line": old["history_vintages"][-1]["business_line"], "fy_label": k, "fiscal_year_ends": {yy: f"{yy}-12-31" for yy in eps}, "eps_normalized": eps, "revenue_usd_b": rev,
