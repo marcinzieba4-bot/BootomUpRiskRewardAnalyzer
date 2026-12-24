@@ -9289,7 +9289,8 @@
    "yoy_pct": [
     -24.4,
     -19.8
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2022-04-20",
@@ -9309,7 +9310,8 @@
    "yoy_pct": [
     26.9,
     31.8
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2022-07-20",
@@ -9329,7 +9331,8 @@
    "yoy_pct": [
     -2.7,
     3.0
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2022-10-19",
@@ -9349,7 +9352,8 @@
    "yoy_pct": [
     22.4,
     32.4
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2023-01-25",
@@ -9369,7 +9373,8 @@
    "yoy_pct": [
     72.6,
     83.9
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2023-04-19",
@@ -9389,7 +9394,8 @@
    "yoy_pct": [
     19.7,
     28.9
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2023-07-19",
@@ -9409,7 +9415,8 @@
    "yoy_pct": [
     12.5,
     21.1
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2023-10-18",
@@ -9429,7 +9436,8 @@
    "yoy_pct": [
     4.2,
     10.4
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2024-01-24",
@@ -9449,7 +9457,8 @@
    "yoy_pct": [
     -25.9,
     -18.5
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2024-04-17",
@@ -9469,7 +9478,8 @@
    "yoy_pct": [
     -17.4,
     -10.2
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2024-07-17",
@@ -9489,7 +9499,8 @@
    "yoy_pct": [
     0.4,
     9.4
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2024-10-15",
@@ -9509,7 +9520,8 @@
    "yoy_pct": [
     21.6,
     27.1
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2025-01-29",
@@ -9529,7 +9541,8 @@
    "yoy_pct": [
     41.8,
     51.2
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2025-04-16",
@@ -9549,7 +9562,8 @@
    "yoy_pct": [
     15.3,
     23.3
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2025-07-16",
@@ -9569,7 +9583,8 @@
    "yoy_pct": [
     -0.9,
     5.8
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2025-10-15",
@@ -9589,7 +9604,8 @@
    "yoy_pct": [
     -0.7,
     5.8
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2026-01-28",
@@ -9609,7 +9625,8 @@
    "yoy_pct": [
     5.9,
     15.0
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2026-04-15",
@@ -9629,7 +9646,8 @@
    "yoy_pct": [
     9.2,
     17.0
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2026-07-15",
@@ -9649,7 +9667,8 @@
    "yoy_pct": [
     46.4,
     59.7
-   ]
+   ],
+   "year_words": true
   },
   {
    "published": "2026-10-14",
@@ -9669,7 +9688,8 @@
    "yoy_pct": [
     46.1,
     56.4
-   ]
+   ],
+   "year_words": true
   }
  ],
  "notes": [

@@ -453,6 +453,13 @@ guide("Q2 FY26", "We expect third-quarter 2026 total net sales between €11.0 b
 guide("Q3 FY26", "We expect fourth-quarter 2026 total net sales between €14.2 billion and €15.2 billion, with a gross margin around 57%.", [14200, 15200],
       "We expect total net sales for 2026 to be between €44 billion and €45 billion, with a gross margin around 56%")
 
+for g in sheet["guides"]:                                    # every release of the range also gives the current year's net sales, in figures or words: display only
+    if g["published"] >= RANGE_START:
+        g["year_words"] = True
+for sid, words in (("AM106", "Expected sales for the full year €21.1 billion at the midpoint of the Q4 guidance"), ("AM112", "ASML confirms its expectation to grow net sales towards 30% in 2023"),
+                   ("AM116", "ASML continues to expect 2024 total net sales to be similar to 2023"), ("AM117", "ASML expects 2024 total net sales of around €28 billion")):
+    need(sid, words)
+
 # the year's dividend; an interim dividend states no rate for the year, so the last year's stands beside it (the interims are in the prints' cash_return_text)
 for sid, x, words in (("AM102", 5.50, "ASML intends to declare a total dividend in respect of 2021 of €5.50 per ordinary share."), ("AM108", 5.80, "ASML intends to declare a total dividend for the year 2022 of €5.80 per ordinary share"),
                       ("AM113", 6.10, "ASML intends to declare a total dividend for the year 2023 of €6.10 per ordinary share"), ("AM119", 6.40, "ASML intends to declare a total dividend for the year 2024 of €6.40 per ordinary share"),
