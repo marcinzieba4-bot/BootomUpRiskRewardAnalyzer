@@ -15,20 +15,23 @@
 | EMR | 2008-2009 | session_01XUZFMksNpiHKH9aMFMV7PM | 2026-12-23 21:55 | checked and merged (105) |
 | EMR | 2010-2013 | session_01XUZFMkP4jRd8RxULtRMQri | 2026-12-23 22:24 | checked and merged (209) |
 | EMR | 2014-2017 | session_01XUZFMmNkuLx5too3cVqBCZ | 2026-12-23 22:51 | checked and merged (208) |
-| EMR | 2018-2021 | session_01XUZFMmH75ebbR6Xe7ZoHok | 2026-12-23 23:33 | running |
+| EMR | 2018-2021 | session_01XUZFMmH75ebbR6Xe7ZoHok | 2026-12-23 23:33 | checked and merged (209) |
+| EMR | 2022-2026 | session_01XUZFMjBPyZEvrn9tdpufev | 2026-12-24 00:02 | running |
 | TDG | 2008-2009 | session_01XUZFMmZJf7NC8qmxzvPKsP | 2026-12-23 21:55 | checked and merged (105) |
 | TDG | 2010-2013 | session_01XUZFMm1qodbsvNKAJxynqz | 2026-12-23 22:16 | checked and merged (209) |
 | TDG | 2014-2017 | session_01XUZFMjfq1weGEYC7cMF1hi | 2026-12-23 22:47 | checked and merged (209) |
-| TDG | 2018-2021 | session_01XUZFMje8KBzkGCeTJ7LP9i | 2026-12-23 23:17 | running |
+| TDG | 2018-2021 | session_01XUZFMje8KBzkGCeTJ7LP9i | 2026-12-23 23:17 | checked and merged (209) |
+| TDG | 2022-2026 | session_01XUZFMjF2WTRaJ1TgpGm2ib | 2026-12-23 23:57 | running |
 | PH | 2008-2009 | session_01XUZFMjeND9P69rzZqZ7k5x | 2026-12-23 21:55 | checked and merged (105) |
 | PH | 2010-2013 | session_01XUZFMjdiGbuJQAxCgZ7rNt | 2026-12-23 22:19 | checked and merged (209) |
 | PH | 2014-2017 | session_01XUZFMhdHARG5Xfck9fv7Xi | 2026-12-23 22:43 | checked and merged (209) |
 | PH | 2018-2021 | session_01XUZFMhiSiE1aGV2hruKTSb | 2026-12-23 23:10 | checked and merged (209) |
-| PH | 2022-2026 | session_01XUZFMkteiNqdNFrURDDsh7 | 2026-12-23 23:34 | running |
+| PH | 2022-2026 | session_01XUZFMkteiNqdNFrURDDsh7 | 2026-12-23 23:34 | checked and merged (259; PH complete, 991) |
 | TT | 2008-2009 | session_01XUZFMjLxhYzdDt13hprL4k | 2026-12-23 21:55 | checked and merged (105) |
 | TT | 2010-2013 | session_01XUZFMm8H1gsLUyYGpm7SFv | 2026-12-23 22:27 | checked and merged (209) |
 | TT | 2014-2017 | session_01XUZFMirzT5C564XWYABXkv | 2026-12-23 23:00 | checked and merged (209) |
-| TT | 2018-2021 | session_01XUZFMi45BE3XjEpgSazbNE | 2026-12-23 23:33 | running |
+| TT | 2018-2021 | session_01XUZFMi45BE3XjEpgSazbNE | 2026-12-23 23:33 | checked and merged (209) |
+| TT | 2022-2026 | session_01XUZFMm5CiSG4Vtz5AnbJ5U | 2026-12-24 00:02 | running |
 | GEV | 2008-2026 | session_01XUZFMjt3Ur6LLHpe9a54CY | 2026-12-23 21:55 | checked and merged (0 of 990 dates; gate only). Keep the session: the owner may allow FY2024 |
 
 ## Decisions given to sessions
@@ -61,3 +64,6 @@
 - 2026-12-23, chk.sh: the count of changed earlier files matched nothing and always printed 0. Fixed (control: DE 2010-2013 gives 315); every range merged before was counted again, 0 changed.
 - 2026-12-23, TT 2014-2017: 2008 stays at the company's $3.34 (with Allegion) beside 2009 without it, by the LMT (IS&GS), LOW and PEP seam rule. 170 of 209 labels rest on it
   (120 RICH would be CHEAP). To be repeated wherever the labels of 2014-2017 are used.
+- 2026-12-24, FER: Yahoo's FER.MC lists the dividend of 2023-07-05 net of Dutch tax (0.244; the company's gross 0.2871, CNMV no. 23203). The FER 2022-2026 session adds a scoring-only
+  correction to retro/retro_tool.py (the ENI and SHEL precedent) and re-runs FER's outcomes from mid-2020 on: expect changed older outcome.json files and that shared file at its merge.
+- 2026-12-24, EMR: 2019-2021 EPS without the listed cost reset (the CAT and UPS reading) confirmed.
