@@ -37,6 +37,7 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 | INTU | 2018-2021 | session_01XUZFMhd8VKecYFJRCWv159 | 12-24 11:29 | merged: 209 dates, RICH 196, CHEAP 12, FAIR 1 (non-GAAP ranges 29, signals at BEAR 13, last year's growth where no range stands 12: the CHEAP dates of August to November 2020 come from the no-guide rule) |
 | LRCX | 2018-2021 | session_01XUZFMmC5D6FaGcNdtk2cTk | 12-24 11:37 | running |
 | SAP | 2018-2021 | session_01XUZFMjqLWL2v2uXJ71coGK | 12-24 11:39 | running |
+| ORCL | 2022-2026 | session_01XUZFMiVRQebD64ADZLxMXf | 12-24 11:53 | running |
 
 ## Decisions given to sessions
 
