@@ -1,0 +1,265 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ASML",
+ "company": "ASML Holding N.V.",
+ "as_of": "2013-11-01",
+ "price_date": "2013-11-01",
+ "price": 69.11,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with ASML's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "The FY2012 20-F calls ASML 'one of the world’s leading providers (measured in revenue) of lithography systems for the semiconductor industry' and names as a risk: 'The Semiconductor Industry is Highly Cyclical and We May Be Adversely Affected by Any Downturn'; 'As a supplier to the global semiconductor industry, we are subject to the industry’s business cycles, of which the timing, duration and volatility are difficult to predict.' It adds: 'A High Percentage of Net Sales Is Derived from a Few Customers'. No disruption theme in the registry covers lithography systems on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is not named in the FY2012 20-F)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "The FY2012 20-F calls ASML 'one of the world’s leading providers (measured in revenue) of lithography systems for the semiconductor industry' and names as a risk: 'The Semiconductor Industry is Highly Cyclical and We May Be Adversely Affected by Any Downturn'; 'As a supplier to the global semiconductor industry, we are subject to the industry’s business cycles, of which the timing, duration and volatility are difficult to predict.' It adds: 'A High Percentage of Net Sales Is Derived from a Few Customers'. No disruption theme in the registry covers lithography systems on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is not named in the FY2012 20-F). cyclical (obsolescence risk 2/5); price fair; Ratio B 0.54x; +115% to EPP floor; model-vs-market gap -0.06; conservative 2yr +81%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.54,
+  "ratio_b_fmt": "0.54x",
+  "epp": 32.16,
+  "epp_gap_pct": 114.9,
+  "epp_adj": -0.2,
+  "proxy_composite": 1.7,
+  "sca": 0.1,
+  "adj_composite": 1.6,
+  "market_composite": 1.66,
+  "adj_gap": -0.06,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 80.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.74,
+    "pe": 9.0,
+    "price": 6.66,
+    "desc": "EPS -47.5%/yr (worst year FY04-FY12 ex-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.44,
+    "pe": 15.7,
+    "price": 132.51,
+    "desc": "EPS +77.5%/yr (Q4 FY13 outlook YoY + margin + buyback); P/E at its 9.8-yr ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 8.44,
+    "pe": 21.8,
+    "price": 183.99,
+    "desc": "EPS +77.5%/yr (FY04-FY12 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.44,
+    "pe": 25.6,
+    "price": 216.06,
+    "desc": "EPS +77.5%/yr (best 2-yr run FY04-FY12 ex-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 114.9,
+   "adj_gap": -0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 80.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.41,
+   "epp_gap_pct": 114.9,
+   "adj_gap": 0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 80.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.0,
+   "epp_gap_pct": 114.9,
+   "adj_gap": -0.34,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 80.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.52,
+   "epp_gap_pct": 114.9,
+   "adj_gap": -0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 80.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.57,
+   "epp_gap_pct": 114.9,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 80.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 114.9,
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 80.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 71.9,
+   "adj_gap": 0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 80.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 114.9,
+   "adj_gap": 0.0,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 80.7,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "ASML (retrospective, 2013-11-01) ◉ BUY — Ratio B 0.54x (90.4% downside to Bear €6.66 / +166.2% upside to Bull €183.99) | Adj composite 1.60 vs market 1.66: gap -0.06 [FAIRLY VALUED] | +115% above the EPP floor €32.16 (12x FY13E €2.68) | Conservative 2-yr case: +80.7% total (+40.4%/yr) | At 25.8x FY13E the 15% hurdle price €91.40 sits at or below the BASE case; revenue +7.3% YoY in Q3 FY13, forward revenues +75.9% (Q4 FY13 net sales outlook (release of 2013-10-16)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AM44",
+   "published": "2013-02-13",
+   "filed": "accepted 2013-02-13 12:14 Amsterdam time",
+   "title": "ASML Holding N.V., FY2012 Form 20-F (accession 0001193125-13-053249)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312513053249/d347771d20f.htm",
+   "supports": "the FY2012 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM33",
+   "published": "2012-02-14",
+   "filed": "accepted 2012-02-14 14:43 Amsterdam time",
+   "title": "ASML Holding N.V., FY2011 Form 20-F (accession 0001193125-12-058548)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312512058548/d247418d20f.htm",
+   "supports": "the FY2011 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM28",
+   "published": "2011-02-15",
+   "filed": "accepted 2011-02-15 12:01 Amsterdam time",
+   "title": "ASML Holding N.V., FY2010 Form 20-F (accession 0000950123-11-013996)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000095012311013996/u09689e20vf.htm",
+   "supports": "the FY2010 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM23",
+   "published": "2010-01-29",
+   "filed": "accepted 2010-01-29 13:31 Amsterdam time",
+   "title": "ASML Holding N.V., FY2009 Form 20-F (accession 0000950123-10-006383)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000095012310006383/u08158e20vf.htm",
+   "supports": "the FY2009 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM17",
+   "published": "2009-01-26",
+   "filed": "accepted 2009-01-24 02:20 Amsterdam time, not a trading day: counted from the next one",
+   "title": "ASML Holding N.V., FY2008 Form 20-F (accession 0001156973-09-000036)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000115697309000036/u06035e20vf.htm",
+   "supports": "the FY2008 history vintage, with FY2006 and FY2007 as restated; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM43",
+   "published": "2013-01-17",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Q4 and full-year 2012 results (Form 6-K, accession 0001193125-13-015441)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312513015441/d467050dex991.htm",
+   "supports": "the Q4 2012 print, the FY2012 figures, the dividend proposed for 2012 and the outlook for Q1 2013"
+  },
+  {
+   "id": "AM45",
+   "published": "2013-04-17",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Q1 2013 results (Form 6-K, accession 0001193125-13-158520)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312513158520/d522513dex991.htm",
+   "supports": "the Q1 2013 print, the share buyback program and the outlook for Q2 2013"
+  },
+  {
+   "id": "AM47",
+   "published": "2013-07-17",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Q2 2013 results (Form 6-K, accession 0001193125-13-292463)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312513292463/d570157dex991.htm",
+   "supports": "the Q2 2013 print and the outlook for Q3 2013"
+  },
+  {
+   "id": "AM48",
+   "published": "2013-10-16",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Q3 2013 results (Form 6-K, accession 0001193125-13-400734)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312513400734/d613349dex991.htm",
+   "supports": "the Q3 2013 print and the outlook for Q4 2013"
+  },
+  {
+   "id": "AM46",
+   "published": "2013-05-30",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Completes the merger with Cymer (Form 6-K, accession 0001193125-13-242409)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312513242409/d547452dex991.htm",
+   "supports": "the completed merger and the shares issued for it"
+  },
+  {
+   "id": "AM7",
+   "published": "2007-09-25",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Confirms Record Date for Capital Repayment and Reverse Stock Split (Form 6-K, accession 0001156973-07-001476)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000115697307001476/u53770exv99w5.htm",
+   "supports": "the repayment of EUR 2.04 a share and the exchange of shares"
+  },
+  {
+   "id": "AM42",
+   "published": "2012-11-14",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Confirms the capital repayment (Form 6-K, accession 0001193125-12-470856)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312512470856/d439738dex991.htm",
+   "supports": "the repayment of EUR 9.18 a share and the exchange of shares"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-11-01",
+   "title": "Yahoo Finance daily prices, ASML.AS and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ASML.AS/history",
+   "supports": "close €69.11 as traded on AS_OF (the exchanges of shares of 2007-10-01 and 2012-11-26 undone on the days before each), 52-week range, realized vol, beta, the 9.8-yr ex-FY09 P/E distribution from 2004-01-01"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2014 after 2013 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}
