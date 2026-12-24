@@ -92,9 +92,9 @@ for i, g in enumerate(facts0["guides"]):
                    lambda f, i=i: f["guides"][i].update(words="CONTROL", doc="CONTROL")))
         if "sales_growth" in g:
             cs.append((f"FY{g['fy']} sales figure ({g['doc']}), +5 billion", g["published"], lambda f, i=i: sales_figure(f["guides"][i])))
-for i, x in enumerate(facts0["events"]):
+for i, x in enumerate(facts0["capital_events"]):
     if inside(x):
-        cs.append((f"event of {x['published']}, text replaced", x["published"], lambda f, i=i: f["events"][i].update(text="CONTROL")))
+        cs.append((f"capital event of {x['published']}, text replaced", x["published"], lambda f, i=i: f["capital_events"][i].update(text="CONTROL")))
 PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]
 cs = cs[PART[0]::PART[1]]
 try:

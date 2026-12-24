@@ -8944,7 +8944,7 @@ try:
         f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], **GUIDE_PLANT})
-        for k in ("events", "splits", "distributions"):
+        for k in ("capital_events", "splits", "distributions"):
             f[k].append({"published": later, "effective": later, "source": last["source"], "ratio": 9.0, "text": "PLANTED", "note": "PLANTED"})
     # </RHM firewall block>
     # <ORLY firewall block>

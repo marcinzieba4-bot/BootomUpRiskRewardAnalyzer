@@ -144,7 +144,7 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
-    for k in ("company_names", "distributions", "dividends"):
+    for k in ("events", "company_names", "distributions", "dividends"):
         if [x for x in facts[k] if x["published"] <= as_of]:
             sys.exit(f"{as_of}: the RHM builder has no encoding for {k} yet; decide one first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
@@ -265,7 +265,7 @@ def build(as_of, facts, raw, spx, engine, out):
     groups = [tuple(g) for g in h["groups"]]
     rt_ids = sorted({r["source"] for v in facts["rule_t"].values() for r in v["raw"].values()}, key=lambda s: int(s[2:]))
     prior = public[i - 1]
-    events = [e for e in facts["events"] if h["published"] <= e["published"] <= as_of]          # since the vintage: text only
+    events = [e for e in facts["capital_events"] if h["published"] <= e["published"] <= as_of]          # since the vintage: text only
     ids = (rt_ids + list(h["sources"]) + [x["source"] for x in h["excluded_before_start"].values()] + [x for p in prints + [prior] for x in (p["source"], p["less_source"]) if x]
            + [g["source"] for g in guides] + [e["source"] for e in events])
     sources = [dict(id=i, **{k: v for k, v in facts["sources"][i].items() if k != "file"}) for i in dict.fromkeys(ids)]

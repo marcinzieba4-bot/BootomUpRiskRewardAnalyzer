@@ -1739,7 +1739,8 @@
   }
  ],
  "dividends": [],
- "events": [
+ "events": [],
+ "capital_events": [
   {
    "published": "2009-07-07",
    "source": "RM16",
