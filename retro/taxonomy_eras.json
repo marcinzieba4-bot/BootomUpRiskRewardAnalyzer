@@ -6888,6 +6888,24 @@
     "note": "a later Cisco product name (CSCO 2010-2013): first in the FY2020 10-K (2020-09-03, after the close), the earliest of 3 hits of EDGAR full-text search under CIK 858877 (from 2001); no fact sheet, builder or engine of any ticker contains it"
    },
    {
+    "term": "SP Video CPE",
+    "first_seen": "2015-11-13",
+    "approx": true,
+    "note": "a later Cisco business name (CSCO 2014-2017): first in the Q1 FY16 release (8-K of 2015-11-12, after the close), the earliest of the filings read under CIK 858877; no fact sheet, builder or engine of another ticker contains it"
+   },
+   {
+    "term": "intent-based networking",
+    "first_seen": "2017-09-08",
+    "approx": true,
+    "note": "a later Cisco slogan (CSCO 2014-2017): first in the FY2017 10-K (2017-09-07, after the close), the earliest of 7 hits to 2018 of EDGAR full-text search under CIK 858877 (from 2001); no fact sheet, builder or engine of another ticker contains it"
+   },
+   {
+    "term": "Cisco Umbrella",
+    "first_seen": "2017-09-08",
+    "approx": true,
+    "note": "a later Cisco product name (CSCO 2014-2017): first in the FY2017 10-K (2017-09-07, after the close), the one hit to 2018 of EDGAR full-text search under CIK 858877 (from 2001); no fact sheet, builder or engine of another ticker contains it"
+   },
+   {
     "term": "Morgan Stanley Smith Barney",
     "first_seen": "2009-01-15",
     "note": "the joint venture of Citigroup's Smith Barney and Morgan Stanley's wealth management (C 2008-2009): first in the filings read for C 2008-2009 in the 8-K 0000950103-09-000089 (Item 7.01), accepted 2009-01-14 16:52 ET (after the close: counts from 2009-01-15); no earlier filing read names it"

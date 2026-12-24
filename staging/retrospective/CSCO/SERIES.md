@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $21.13 | Cisco Q1 fiscal 2014 results | 2.35 | +1.15 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.7% | +17.1pp | +31.9% | ✓ |
 | 2013-12-27 | $22.02 | Cisco Q1 fiscal 2014 results | 2.35 | +1.10 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.4% | +15.2pp | +26.5% | ✓ |
 | 2013-12-31 | $22.43 | Cisco Q1 fiscal 2014 results | 2.35 | +1.08 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.7% | +13.8pp | +24.2% | ✓ |
+| 2014-01-10 | $22.22 | Cisco Q1 fiscal 2014 results | 2.35 | +1.09 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.7% | +10.1pp | +25.2% | ✓ |
+| 2014-01-17 | $22.74 | Cisco Q1 fiscal 2014 results | 2.35 | +1.06 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.9% | +4.3pp | +22.1% | ✓ |
+| 2014-01-24 | $22.20 | Cisco Q1 fiscal 2014 results | 2.35 | +1.09 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.5% | +1.5pp | +24.7% | ✓ |
+| 2014-01-31 | $21.91 | Cisco Q1 fiscal 2014 results | 2.35 | +1.10 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.9% | +2.6pp | +26.0% | ✓ |
+| 2014-02-07 | $22.67 | Cisco Q1 fiscal 2014 results | 2.35 | +1.06 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.0% | -1.1pp | +21.4% | ✗ |
+| 2014-02-14 | $22.56 | Cisco Q2 fiscal 2014 results | 2.15 | +0.70 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.4% | +12.6pp | +21.6% | ✓ |
+| 2014-02-21 | $22.13 | Cisco Q2 fiscal 2014 results | 2.15 | +0.73 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.2% | +18.4pp | +23.8% | ✓ |
+| 2014-02-28 | $21.80 | Cisco Q2 fiscal 2014 results | 2.15 | +0.76 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.5% | +19.4pp | +25.4% | ✓ |
+| 2014-03-07 | $21.73 | Cisco Q2 fiscal 2014 results | 2.15 | +0.76 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.3% | +21.4pp | +25.5% | ✓ |
+| 2014-03-14 | $21.35 | Cisco Q2 fiscal 2014 results | 2.15 | +0.79 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.2% | +23.2pp | +27.6% | ✓ |
+| 2014-03-21 | $21.64 | Cisco Q2 fiscal 2014 results | 2.15 | +0.76 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.7% | +23.3pp | +25.9% | ✓ |
+| 2014-03-28 | $22.33 | Cisco Q2 fiscal 2014 results | 2.15 | +0.71 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.1% | +18.1pp | +22.0% | ✓ |
+| 2014-04-04 | $22.71 | Cisco Q2 fiscal 2014 results | 2.15 | +0.67 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.3% | +16.2pp | +20.1% | ✓ |
+| 2014-04-11 | $22.46 | Cisco Q2 fiscal 2014 results | 2.15 | +0.69 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.4% | +13.5pp | +21.4% | ✓ |
+| 2014-04-17 | $23.21 | Cisco Q2 fiscal 2014 results | 2.15 | +0.62 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.4% | +11.5pp | +17.5% | ✓ |
+| 2014-04-25 | $23.00 | Cisco Q2 fiscal 2014 results | 2.15 | +0.64 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.0% | +13.6pp | +18.6% | ✓ |
+| 2014-05-02 | $22.94 | Cisco Q2 fiscal 2014 results | 2.15 | +0.64 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.6% | +11.6pp | +18.8% | ✓ |
+| 2014-05-09 | $23.02 | Cisco Q2 fiscal 2014 results | 2.15 | +0.63 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.4% | +8.5pp | +18.1% | ✓ |
+| 2014-05-16 | $24.37 | Cisco Q3 fiscal 2014 results | 2.20 | +0.39 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.5% | +3.2pp | +11.4% | ✓ |
+| 2014-05-23 | $24.52 | Cisco Q3 fiscal 2014 results | 2.20 | +0.37 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.8% | +8.6pp | +10.5% | ✓ |
+| 2014-05-30 | $24.62 | Cisco Q3 fiscal 2014 results | 2.20 | +0.36 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.2% | +10.8pp | +10.1% | ✓ |
+| 2014-06-06 | $24.83 | Cisco Q3 fiscal 2014 results | 2.20 | +0.32 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.9% | +11.5pp | +9.1% | ✓ |
+| 2014-06-13 | $24.70 | Cisco Q3 fiscal 2014 results | 2.20 | +0.35 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.5% | +11.9pp | +9.8% | ✓ |
+| 2014-06-20 | $24.83 | Cisco Q3 fiscal 2014 results | 2.20 | +0.31 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.7% | +12.3pp | +9.2% | ✓ |
+| 2014-06-27 | $24.70 | Cisco Q3 fiscal 2014 results | 2.20 | +0.33 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.3% | +11.1pp | +9.7% | ✓ |
+| 2014-07-03 | $25.19 | Cisco Q3 fiscal 2014 results | 2.20 | +0.26 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.2% | +10.1pp | +7.7% | ✓ |
+| 2014-07-11 | $25.52 | Cisco Q3 fiscal 2014 results | 2.20 | +0.23 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.1% | +9.3pp | +6.4% | ✓ |
+| 2014-07-18 | $25.91 | Cisco Q3 fiscal 2014 results | 2.20 | +0.20 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.2% | +8.4pp | +4.9% | ✓ |
+| 2014-07-25 | $25.97 | Cisco Q3 fiscal 2014 results | 2.20 | +0.19 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +25.3% | +11.4pp | +4.9% | ✓ |
+| 2014-08-01 | $25.00 | Cisco Q3 fiscal 2014 results | 2.20 | +0.28 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.9% | +12.8pp | +9.1% | ✓ |
+| 2014-08-08 | $25.03 | Cisco Q3 fiscal 2014 results | 2.20 | +0.28 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.8% | +13.7pp | +9.2% | ✓ |
+| 2014-08-15 | $24.43 | Cisco Q4 fiscal 2014 results | 2.20 | -0.18 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +34.8% | +18.6pp | +12.1% | ✗ |
+| 2014-08-22 | $24.65 | Cisco Q4 fiscal 2014 results | 2.20 | -0.22 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.3% | +17.4pp | +11.4% | ✗ |
+| 2014-08-29 | $24.99 | Cisco Q4 fiscal 2014 results | 2.20 | -0.26 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +33.3% | +20.4pp | +10.3% | ✗ |
+| 2014-09-05 | $25.00 | Cisco Q4 fiscal 2014 results | 2.20 | -0.26 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +34.3% | +21.5pp | +10.7% | ✗ |
+| 2014-09-12 | $25.16 | Cisco Q4 fiscal 2014 results | 2.20 | -0.35 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.9% | +19.0pp | +10.4% | ✗ |
+| 2014-09-19 | $25.20 | Cisco Q4 fiscal 2014 results | 2.20 | -0.35 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +30.0% | +19.4pp | +10.6% | ✗ |
+| 2014-09-26 | $25.00 | Cisco Q4 fiscal 2014 results | 2.20 | -0.33 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.2% | +18.7pp | +11.9% | ✗ |
+| 2014-10-03 | $25.31 | Cisco Q4 fiscal 2014 results | 2.20 | -0.38 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.6% | +17.5pp | +11.0% | ✗ |
+| 2014-10-10 | $23.34 | Cisco Q4 fiscal 2014 results | 2.20 | -0.11 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +42.6% | +24.7pp | +20.7% | ✗ |
+| 2014-10-17 | $23.25 | Cisco Q4 fiscal 2014 results | 2.20 | -0.10 | 1.08x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +37.8% | +20.5pp | +21.4% | ✗ |
+| 2014-10-24 | $23.78 | Cisco Q4 fiscal 2014 results | 2.20 | -0.17 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +35.7% | +22.0pp | +18.8% | ✗ |
+| 2014-10-31 | $24.47 | Cisco Q4 fiscal 2014 results | 2.20 | -0.26 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +32.4% | +22.8pp | +15.5% | ✗ |
+| 2014-11-07 | $25.33 | Cisco Q4 fiscal 2014 results | 2.20 | -0.40 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.3% | +20.3pp | +11.8% | ✗ |
+| 2014-11-14 | $26.32 | Cisco Q1 fiscal 2015 results | 2.15 | -0.61 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +26.1% | +15.8pp | +7.9% | ✗ |
+| 2014-11-21 | $26.88 | Cisco Q1 fiscal 2015 results | 2.15 | -0.71 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.5% | +7.9pp | +5.9% | ✗ |
+| 2014-11-28 | $27.64 | Cisco Q1 fiscal 2015 results | 2.15 | -0.82 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.8% | +4.3pp | +3.1% | ✗ |
+| 2014-12-05 | $27.50 | Cisco Q1 fiscal 2015 results | 2.15 | -0.79 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.0% | +3.6pp | +3.8% | ✗ |
+| 2014-12-12 | $26.86 | Cisco Q1 fiscal 2015 results | 2.15 | -0.72 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.1% | +2.2pp | +6.5% | ✗ |
+| 2014-12-19 | $27.77 | Cisco Q1 fiscal 2015 results | 2.15 | -0.84 | 2.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.2% | +3.8pp | +3.3% | ✗ |
+| 2014-12-26 | $28.35 | Cisco Q1 fiscal 2015 results | 2.15 | -0.91 | 2.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.1% | +1.6pp | +1.4% | ✗ |
+| 2015-01-02 | $27.61 | Cisco Q1 fiscal 2015 results | 2.15 | -0.83 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.3% | +2.3pp | +4.3% | ✗ |
+| 2015-01-09 | $27.79 | Cisco Q1 fiscal 2015 results | 2.15 | -0.85 | 2.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.4% | +0.2pp | +3.9% | ✗ |
+| 2015-01-16 | $27.68 | Cisco Q1 fiscal 2015 results | 2.15 | -0.84 | 2.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.4% | -1.5pp | +4.7% | ✓ |
+| 2015-01-23 | $28.21 | Cisco Q1 fiscal 2015 results | 2.15 | -0.90 | 2.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.0% | -0.6pp | +3.1% | ✓ |
+| 2015-01-30 | $26.37 | Cisco Q1 fiscal 2015 results | 2.15 | -0.65 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.0% | +5.6pp | +10.9% | ✗ |
+| 2015-02-06 | $27.24 | Cisco Q1 fiscal 2015 results | 2.15 | -0.79 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.8% | +6.2pp | +7.9% | ✗ |
+| 2015-02-13 | $29.43 | Cisco Q2 fiscal 2015 results | 2.50 | -0.60 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.0% | -0.1pp | +0.4% | ✓ |
+| 2015-02-20 | $29.61 | Cisco Q2 fiscal 2015 results | 2.50 | -0.62 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.3% | +4.9pp | +0.2% | ✗ |
+| 2015-02-27 | $29.51 | Cisco Q2 fiscal 2015 results | 2.50 | -0.61 | 2.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.5% | +5.8pp | +1.0% | ✗ |
+| 2015-03-06 | $28.93 | Cisco Q2 fiscal 2015 results | 2.50 | -0.43 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.7% | +5.9pp | +3.6% | ✗ |
+| 2015-03-13 | $27.94 | Cisco Q2 fiscal 2015 results | 2.50 | -0.29 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.8% | +9.0pp | +7.7% | ✗ |
+| 2015-03-20 | $28.44 | Cisco Q2 fiscal 2015 results | 2.50 | -0.38 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.1% | +10.4pp | +6.3% | ✗ |
+| 2015-03-27 | $27.13 | Cisco Q2 fiscal 2015 results | 2.50 | -0.15 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +32.2% | +14.4pp | +11.8% | ✗ |
+| 2015-04-02 | $27.13 | Cisco Q2 fiscal 2015 results | 2.50 | -0.15 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +30.7% | +12.3pp | +12.2% | ✗ |
+| 2015-04-10 | $28.04 | Cisco Q2 fiscal 2015 results | 2.50 | -0.32 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.7% | +8.5pp | +8.9% | ✗ |
+| 2015-04-17 | $27.92 | Cisco Q2 fiscal 2015 results | 2.50 | -0.31 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +23.8% | +6.8pp | +9.7% | ✗ |
+| 2015-04-24 | $28.82 | Cisco Q2 fiscal 2015 results | 2.50 | -0.43 | 2.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.3% | +6.0pp | +6.6% | ✗ |
+| 2015-05-01 | $29.13 | Cisco Q2 fiscal 2015 results | 2.50 | -0.47 | 2.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +23.3% | +5.9pp | +5.8% | ✗ |
+| 2015-05-08 | $29.23 | Cisco Q2 fiscal 2015 results | 2.50 | -0.58 | 2.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.0% | +6.6pp | +6.0% | ✗ |
+| 2015-05-15 | $29.55 | Cisco Q3 fiscal 2015 results | 2.50 | -0.72 | 3.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.5% | +5.2pp | +5.3% | ✗ |
+| 2015-05-22 | $29.26 | Cisco Q3 fiscal 2015 results | 2.50 | -0.69 | 3.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.7% | -1.9pp | +6.7% | ✓ |
+| 2015-05-29 | $29.31 | Cisco Q3 fiscal 2015 results | 2.50 | -0.70 | 3.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.2% | -4.5pp | +6.7% | ✓ |
+| 2015-06-05 | $28.58 | Cisco Q3 fiscal 2015 results | 2.50 | -0.52 | 2.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.0% | -2.5pp | +9.6% | ✓ |
+| 2015-06-12 | $28.54 | Cisco Q3 fiscal 2015 results | 2.50 | -0.51 | 2.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.4% | -3.7pp | +9.9% | ✓ |
+| 2015-06-19 | $29.03 | Cisco Q3 fiscal 2015 results | 2.50 | -0.57 | 3.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.9% | -3.4pp | +8.3% | ✓ |
+| 2015-06-26 | $28.28 | Cisco Q3 fiscal 2015 results | 2.50 | -0.48 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.9% | +0.7pp | +11.4% | ✗ |
+| 2015-07-02 | $27.33 | Cisco Q3 fiscal 2015 results | 2.50 | -0.35 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.9% | -0.0pp | +15.5% | ✗ |
+| 2015-07-10 | $27.28 | Cisco Q3 fiscal 2015 results | 2.50 | -0.36 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.0% | -0.1pp | +15.8% | ✓ |
+| 2015-07-17 | $28.18 | Cisco Q3 fiscal 2015 results | 2.50 | -0.48 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.0% | -0.8pp | +12.3% | ✓ |
+| 2015-07-24 | $28.40 | Cisco Q3 fiscal 2015 results | 2.50 | -0.51 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.4% | -3.6pp | +11.5% | ✓ |
+| 2015-07-31 | $28.42 | Cisco Q3 fiscal 2015 results | 2.50 | -0.51 | 2.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.1% | -3.5pp | +11.5% | ✓ |
+| 2015-08-07 | $28.15 | Cisco Q3 fiscal 2015 results | 2.50 | -0.47 | 2.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.4% | -3.2pp | +12.6% | ✓ |
+| 2015-08-14 | $29.03 | Cisco Q4 fiscal 2015 results | 2.65 | +0.09 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.7% | -5.3pp | +9.2% | ✓ |
+| 2015-08-21 | $26.47 | Cisco Q4 fiscal 2015 results | 2.65 | +0.43 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +23.6% | -3.7pp | +19.8% | ✓ |
+| 2015-08-28 | $26.00 | Cisco Q4 fiscal 2015 results | 2.65 | +0.49 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +29.2% | +1.9pp | +22.0% | ✓ |
+| 2015-09-04 | $25.52 | Cisco Q4 fiscal 2015 results | 2.65 | +0.55 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +34.6% | +1.2pp | +24.3% | ✓ |
+| 2015-09-11 | $26.02 | Cisco Q4 fiscal 2015 results | 2.65 | +0.50 | 0.96x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +31.6% | +0.3pp | +22.0% | ✓ |
+| 2015-09-18 | $25.54 | Cisco Q4 fiscal 2015 results | 2.65 | +0.56 | 0.89x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +35.3% | +2.8pp | +24.4% | ✓ |
+| 2015-09-25 | $26.03 | Cisco Q4 fiscal 2015 results | 2.65 | +0.48 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +37.4% | +3.5pp | +22.1% | ✓ |
+| 2015-10-02 | $25.76 | Cisco Q4 fiscal 2015 results | 2.65 | +0.52 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +38.1% | +4.0pp | +23.6% | ✓ |
+| 2015-10-09 | $27.91 | Cisco Q4 fiscal 2015 results | 2.65 | +0.25 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +28.6% | -2.2pp | +14.2% | ✓ |
+| 2015-10-16 | $28.25 | Cisco Q4 fiscal 2015 results | 2.65 | +0.21 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +26.2% | -3.9pp | +13.0% | ✓ |
+| 2015-10-23 | $29.35 | Cisco Q4 fiscal 2015 results | 2.65 | +0.05 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.3% | -3.6pp | +9.1% | ✓ |
+| 2015-10-30 | $28.85 | Cisco Q4 fiscal 2015 results | 2.65 | +0.13 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +25.3% | -2.6pp | +11.2% | ✓ |
+| 2015-11-06 | $28.45 | Cisco Q4 fiscal 2015 results | 2.65 | +0.17 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +28.4% | +0.8pp | +13.1% | ✓ |
+| 2015-11-13 | $26.21 | Cisco Q1 fiscal 2016 results | 2.65 | +0.39 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +37.6% | +5.5pp | +22.9% | ✓ |
+| 2015-11-20 | $27.57 | Cisco Q1 fiscal 2016 results | 2.65 | +0.22 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +40.1% | +12.3pp | +17.2% | ✓ |
+| 2015-11-27 | $27.32 | Cisco Q1 fiscal 2016 results | 2.65 | +0.25 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +42.7% | +14.1pp | +18.7% | ✓ |
+| 2015-12-04 | $27.48 | Cisco Q1 fiscal 2016 results | 2.65 | +0.23 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +45.0% | +14.6pp | +18.5% | ✓ |
+| 2015-12-11 | $26.16 | Cisco Q1 fiscal 2016 results | 2.65 | +0.39 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +53.2% | +16.7pp | +25.1% | ✗ |
+| 2015-12-18 | $26.27 | Cisco Q1 fiscal 2016 results | 2.65 | +0.37 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +54.5% | +15.8pp | +25.2% | ✗ |
+| 2015-12-24 | $27.38 | Cisco Q1 fiscal 2016 results | 2.65 | +0.23 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +48.5% | +13.9pp | +20.6% | ✓ |
+| 2015-12-31 | $27.16 | Cisco Q1 fiscal 2016 results | 2.65 | +0.27 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +48.8% | +13.3pp | +22.0% | ✓ |
+| 2016-01-08 | $24.78 | Cisco Q1 fiscal 2016 results | 2.65 | +0.55 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +70.1% | +22.5pp | +34.4% | ✓ |
+| 2016-01-15 | $23.62 | Cisco Q1 fiscal 2016 results | 2.65 | +0.68 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +82.3% | +29.4pp | +41.8% | ✓ |
+| 2016-01-22 | $23.37 | Cisco Q1 fiscal 2016 results | 2.65 | +0.71 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +87.7% | +34.4pp | +44.2% | ✓ |
+| 2016-01-29 | $23.79 | Cisco Q1 fiscal 2016 results | 2.65 | +0.65 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +89.4% | +37.6pp | +42.6% | ✓ |
+| 2016-02-05 | $22.89 | Cisco Q1 fiscal 2016 results | 2.65 | +0.77 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +79.0% | +33.6pp | +49.1% | ✓ |
+| 2016-02-12 | $25.11 | Cisco Q2 fiscal 2016 results | 2.65 | +0.54 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +70.5% | +23.3pp | +36.6% | ✓ |
+| 2016-02-19 | $26.55 | Cisco Q2 fiscal 2016 results | 2.65 | +0.36 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +75.3% | +28.1pp | +29.8% | ✗ |
+| 2016-02-26 | $26.41 | Cisco Q2 fiscal 2016 results | 2.65 | +0.37 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +80.1% | +32.8pp | +31.2% | ✗ |
+| 2016-03-04 | $26.80 | Cisco Q2 fiscal 2016 results | 2.65 | +0.31 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +72.6% | +33.7pp | +29.9% | ✗ |
+| 2016-03-11 | $27.86 | Cisco Q2 fiscal 2016 results | 2.65 | +0.15 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +70.7% | +28.6pp | +25.7% | ✗ |
+| 2016-03-18 | $28.33 | Cisco Q2 fiscal 2016 results | 2.65 | +0.08 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +66.6% | +27.9pp | +24.4% | ✗ |
+| 2016-03-24 | $27.96 | Cisco Q2 fiscal 2016 results | 2.65 | +0.13 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +59.6% | +27.9pp | +26.7% | ✗ |
+| 2016-04-01 | $28.69 | Cisco Q2 fiscal 2016 results | 2.65 | +0.02 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +57.2% | +25.5pp | +24.0% | ✗ |
+| 2016-04-08 | $27.69 | Cisco Q2 fiscal 2016 results | 2.65 | +0.16 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +55.3% | +23.7pp | +29.1% | ✗ |
+| 2016-04-15 | $27.90 | Cisco Q2 fiscal 2016 results | 2.65 | +0.12 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +62.3% | +30.1pp | +28.8% | ✗ |
+| 2016-04-22 | $28.15 | Cisco Q2 fiscal 2016 results | 2.65 | +0.07 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +64.7% | +32.6pp | +28.4% | ✗ |
+| 2016-04-29 | $27.49 | Cisco Q2 fiscal 2016 results | 2.65 | +0.17 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +70.9% | +37.2pp | +32.3% | ✗ |
+| 2016-05-06 | $26.53 | Cisco Q2 fiscal 2016 results | 2.65 | +0.31 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +79.3% | +45.4pp | +37.8% | ✗ |
+| 2016-05-13 | $26.53 | Cisco Q2 fiscal 2016 results | 2.65 | +0.31 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +81.7% | +43.8pp | +38.8% | ✗ |
+| 2016-05-20 | $27.97 | Cisco Q3 fiscal 2016 results | 2.50 | -0.10 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +62.6% | +26.0pp | +32.4% | ✗ |
+| 2016-05-27 | $28.92 | Cisco Q3 fiscal 2016 results | 2.50 | -0.27 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +57.4% | +23.5pp | +28.9% | ✗ |
+| 2016-06-03 | $29.13 | Cisco Q3 fiscal 2016 results | 2.50 | -0.29 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +57.7% | +23.1pp | +28.6% | ✗ |
+| 2016-06-10 | $29.03 | Cisco Q3 fiscal 2016 results | 2.50 | -0.30 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +57.6% | +20.7pp | +29.9% | ✗ |
+| 2016-06-17 | $28.95 | Cisco Q3 fiscal 2016 results | 2.50 | -0.29 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +60.7% | +21.9pp | +31.1% | ✗ |
+| 2016-06-24 | $27.75 | Cisco Q3 fiscal 2016 results | 2.50 | -0.08 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +63.9% | +24.0pp | +37.6% | ✗ |
+| 2016-07-01 | $28.80 | Cisco Q3 fiscal 2016 results | 2.50 | -0.26 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +57.3% | +23.5pp | +33.3% | ✗ |
+| 2016-07-08 | $29.26 | Cisco Q3 fiscal 2016 results | 2.50 | -0.33 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +54.0% | +20.0pp | +31.9% | ✗ |
+| 2016-07-15 | $29.82 | Cisco Q3 fiscal 2016 results | 2.50 | -0.42 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +48.0% | +14.0pp | +30.2% | ✗ |
+| 2016-07-22 | $30.71 | Cisco Q3 fiscal 2016 results | 2.50 | -0.52 | 2.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.4% | +11.3pp | +27.1% | ✗ |
+| 2016-07-29 | $30.53 | Cisco Q3 fiscal 2016 results | 2.50 | -0.50 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.1% | +13.1pp | +28.6% | ✗ |
+| 2016-08-05 | $31.04 | Cisco Q3 fiscal 2016 results | 2.50 | -0.56 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +45.5% | +11.2pp | +27.1% | ✗ |
+| 2016-08-12 | $30.87 | Cisco Q3 fiscal 2016 results | 2.50 | -0.54 | 2.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +49.4% | +15.4pp | +28.6% | ✗ |
+| 2016-08-19 | $30.52 | Cisco Q4 fiscal 2016 results | 2.65 | +0.35 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +58.0% | +23.2pp | +30.9% | ✗ |
+| 2016-08-26 | $31.35 | Cisco Q4 fiscal 2016 results | 2.65 | +0.26 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +55.2% | +18.5pp | +28.4% | ✗ |
+| 2016-09-02 | $31.83 | Cisco Q4 fiscal 2016 results | 2.65 | +0.21 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +57.4% | +20.1pp | +27.4% | ✗ |
+| 2016-09-09 | $30.85 | Cisco Q4 fiscal 2016 results | 2.65 | +0.25 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +60.1% | +20.8pp | +32.3% | ✗ |
+| 2016-09-16 | $30.84 | Cisco Q4 fiscal 2016 results | 2.65 | +0.25 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +61.3% | +21.0pp | +33.3% | ✗ |
+| 2016-09-23 | $31.34 | Cisco Q4 fiscal 2016 results | 2.65 | +0.20 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +62.4% | +22.7pp | +32.1% | ✗ |
+| 2016-09-30 | $31.72 | Cisco Q4 fiscal 2016 results | 2.65 | +0.16 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +60.8% | +21.8pp | +31.5% | ✗ |
+| 2016-10-07 | $31.47 | Cisco Q4 fiscal 2016 results | 2.65 | +0.17 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +60.6% | +22.2pp | +33.5% | ✗ |
+| 2016-10-14 | $30.18 | Cisco Q4 fiscal 2016 results | 2.65 | +0.32 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +59.4% | +25.4pp | +40.0% | ✗ |
+| 2016-10-21 | $30.15 | Cisco Q4 fiscal 2016 results | 2.65 | +0.32 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +58.4% | +24.7pp | +40.9% | ✗ |
+| 2016-10-28 | $30.59 | Cisco Q4 fiscal 2016 results | 2.65 | +0.25 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +52.5% | +23.1pp | +39.6% | ✗ |
+| 2016-11-04 | $30.19 | Cisco Q4 fiscal 2016 results | 2.65 | +0.30 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +58.6% | +23.6pp | +42.1% | ✗ |
+| 2016-11-11 | $31.36 | Cisco Q4 fiscal 2016 results | 2.65 | +0.17 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +57.9% | +25.0pp | +37.7% | ✗ |
+| 2016-11-18 | $30.18 | Cisco Q1 fiscal 2017 results | 2.35 | -0.05 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +61.6% | +31.8pp | +43.8% | ✗ |
+| 2016-11-25 | $30.09 | Cisco Q1 fiscal 2017 results | 2.35 | -0.04 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +56.0% | +32.8pp | +44.6% | ✗ |
+| 2016-12-02 | $29.25 | Cisco Q1 fiscal 2017 results | 2.35 | +0.04 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +71.9% | +42.0pp | +49.4% | ✗ |
+| 2016-12-09 | $30.06 | Cisco Q1 fiscal 2017 results | 2.35 | -0.04 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +62.5% | +41.8pp | +46.0% | ✗ |
+| 2016-12-16 | $30.59 | Cisco Q1 fiscal 2017 results | 2.35 | -0.11 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +57.7% | +38.2pp | +44.1% | ✗ |
+| 2016-12-23 | $30.53 | Cisco Q1 fiscal 2017 results | 2.35 | -0.10 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +45.0% | +33.9pp | +44.7% | ✗ |
+| 2016-12-30 | $30.22 | Cisco Q1 fiscal 2017 results | 2.35 | -0.07 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +49.5% | +34.2pp | +46.3% | ✗ |
+| 2017-01-06 | $30.23 | Cisco Q1 fiscal 2017 results | 2.35 | -0.08 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +50.2% | +34.7pp | +46.5% | ✗ |
+| 2017-01-13 | $30.07 | Cisco Q1 fiscal 2017 results | 2.35 | -0.06 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +52.9% | +34.5pp | +47.5% | ✗ |
+| 2017-01-20 | $30.10 | Cisco Q1 fiscal 2017 results | 2.35 | -0.07 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +57.8% | +36.0pp | +47.5% | ✗ |
+| 2017-01-27 | $30.98 | Cisco Q1 fiscal 2017 results | 2.35 | -0.18 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +56.9% | +36.5pp | +43.5% | ✗ |
+| 2017-02-03 | $31.32 | Cisco Q1 fiscal 2017 results | 2.35 | -0.22 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +59.1% | +37.0pp | +42.2% | ✗ |
+| 2017-02-10 | $31.51 | Cisco Q1 fiscal 2017 results | 2.35 | -0.27 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +57.6% | +36.5pp | +41.9% | ✗ |
+| 2017-02-17 | $33.74 | Cisco Q2 fiscal 2017 results | 2.35 | -0.52 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +53.9% | +31.7pp | +32.8% | ✗ |
+| 2017-02-24 | $34.32 | Cisco Q2 fiscal 2017 results | 2.35 | -0.58 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +53.2% | +31.1pp | +30.9% | ✗ |
+| 2017-03-03 | $34.29 | Cisco Q2 fiscal 2017 results | 2.35 | -0.58 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +57.2% | +35.4pp | +31.4% | ✗ |
+| 2017-03-10 | $34.26 | Cisco Q2 fiscal 2017 results | 2.35 | -0.59 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +56.3% | +36.7pp | +31.9% | ✗ |
+| 2017-03-17 | $34.23 | Cisco Q2 fiscal 2017 results | 2.35 | -0.58 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +62.7% | +39.7pp | +32.4% | ✗ |
+| 2017-03-24 | $34.08 | Cisco Q2 fiscal 2017 results | 2.35 | -0.58 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +62.0% | +38.3pp | +33.6% | ✗ |
+| 2017-03-31 | $33.80 | Cisco Q2 fiscal 2017 results | 2.35 | -0.56 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +67.1% | +43.0pp | +35.3% | ✗ |
+| 2017-04-07 | $32.96 | Cisco Q2 fiscal 2017 results | 2.35 | -0.46 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +75.2% | +48.2pp | +39.6% | ✗ |
+| 2017-04-13 | $32.42 | Cisco Q2 fiscal 2017 results | 2.35 | -0.40 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +81.5% | +52.3pp | +42.7% | ✗ |
+| 2017-04-21 | $32.82 | Cisco Q2 fiscal 2017 results | 2.35 | -0.45 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +79.6% | +51.7pp | +41.6% | ✗ |
+| 2017-04-28 | $34.07 | Cisco Q2 fiscal 2017 results | 2.35 | -0.61 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +71.5% | +44.0pp | +37.1% | ✗ |
+| 2017-05-05 | $34.39 | Cisco Q2 fiscal 2017 results | 2.35 | -0.65 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +67.1% | +40.3pp | +36.5% | ✗ |
+| 2017-05-12 | $33.45 | Cisco Q2 fiscal 2017 results | 2.35 | -0.54 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +67.1% | +42.3pp | +40.8% | ✗ |
+| 2017-05-19 | $31.21 | Cisco Q3 fiscal 2017 results | 2.45 | -0.20 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +88.7% | +64.5pp | +51.5% | ✗ |
+| 2017-05-26 | $31.50 | Cisco Q3 fiscal 2017 results | 2.45 | -0.24 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +80.7% | +59.5pp | +50.8% | ✗ |
+| 2017-06-02 | $31.98 | Cisco Q3 fiscal 2017 results | 2.45 | -0.31 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +70.6% | +53.8pp | +49.0% | ✗ |
+| 2017-06-09 | $31.37 | Cisco Q3 fiscal 2017 results | 2.45 | -0.24 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +86.4% | +64.1pp | +52.6% | ✗ |
+| 2017-06-16 | $31.63 | Cisco Q3 fiscal 2017 results | 2.45 | -0.28 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +81.1% | +58.2pp | +52.1% | ✗ |
+| 2017-06-23 | $32.09 | Cisco Q3 fiscal 2017 results | 2.45 | -0.35 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +85.6% | +60.5pp | +50.7% | ✗ |
+| 2017-06-30 | $31.30 | Cisco Q3 fiscal 2017 results | 2.45 | -0.23 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +83.0% | +57.5pp | +55.4% | ✗ |
+| 2017-07-07 | $30.90 | Cisco Q3 fiscal 2017 results | 2.45 | -0.18 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +91.6% | +64.0pp | +58.1% | ✗ |
+| 2017-07-14 | $31.42 | Cisco Q3 fiscal 2017 results | 2.45 | -0.26 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +92.7% | +66.1pp | +56.4% | ✗ |
+| 2017-07-21 | $31.84 | Cisco Q3 fiscal 2017 results | 2.45 | -0.34 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +88.3% | +63.8pp | +55.3% | ✗ |
+| 2017-07-28 | $31.52 | Cisco Q3 fiscal 2017 results | 2.45 | -0.30 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +87.6% | +61.1pp | +57.8% | ✗ |
+| 2017-08-04 | $31.80 | Cisco Q3 fiscal 2017 results | 2.45 | -0.34 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +75.6% | +53.2pp | +57.2% | ✗ |
+| 2017-08-11 | $31.47 | Cisco Q3 fiscal 2017 results | 2.45 | -0.31 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +74.9% | +51.2pp | +59.4% | ✗ |
+| 2017-08-18 | $30.37 | Cisco Q4 fiscal 2017 results | 2.35 | -0.64 | 2.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +63.2% | +39.9pp | +65.5% | ✗ |
+| 2017-08-25 | $31.44 | Cisco Q4 fiscal 2017 results | 2.35 | -0.77 | 3.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +56.5% | +35.8pp | +60.0% | ✗ |
+| 2017-09-01 | $32.30 | Cisco Q4 fiscal 2017 results | 2.35 | -0.87 | 4.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.0% | +30.8pp | +55.7% | ✗ |
+| 2017-09-08 | $31.48 | Cisco Q4 fiscal 2017 results | 2.35 | -0.80 | 3.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.4% | +38.3pp | +59.8% | ✗ |
+| 2017-09-15 | $32.44 | Cisco Q4 fiscal 2017 results | 2.35 | -0.90 | 5.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.2% | +37.8pp | +55.2% | ✗ |
+| 2017-09-22 | $33.37 | Cisco Q4 fiscal 2017 results | 2.35 | -0.99 | 7.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.4% | +32.6pp | +51.0% | ✗ |
+| 2017-09-29 | $33.63 | Cisco Q4 fiscal 2017 results | 2.35 | -1.02 | 8.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.0% | +31.2pp | +49.9% | ✗ |
+| 2017-10-06 | $33.75 | Cisco Q4 fiscal 2017 results | 2.35 | -1.04 | 8.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.7% | +28.8pp | +49.3% | ✗ |
+| 2017-10-13 | $33.47 | Cisco Q4 fiscal 2017 results | 2.35 | -1.02 | 7.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.1% | +26.7pp | +50.6% | ✗ |
+| 2017-10-20 | $34.25 | Cisco Q4 fiscal 2017 results | 2.35 | -1.09 | 11.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.1% | +24.2pp | +47.2% | ✗ |
+| 2017-10-27 | $34.43 | Cisco Q4 fiscal 2017 results | 2.35 | -1.10 | 12.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.9% | +22.8pp | +46.6% | ✗ |
+| 2017-11-03 | $34.47 | Cisco Q4 fiscal 2017 results | 2.35 | -1.11 | 13.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.2% | +21.6pp | +46.5% | ✗ |
+| 2017-11-10 | $33.99 | Cisco Q4 fiscal 2017 results | 2.35 | -1.08 | 9.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.5% | +27.7pp | +48.7% | ✗ |
+| 2017-11-17 | $35.90 | Cisco Q1 fiscal 2018 results | 2.00 | -1.61 | 148.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.0% | +8.0pp | +40.8% | ✗ |
+| 2017-11-24 | $36.49 | Cisco Q1 fiscal 2018 results | 2.00 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.2% | +6.7pp | +38.5% | ✗ |
+| 2017-12-01 | $37.60 | Cisco Q1 fiscal 2018 results | 2.00 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.6% | +4.8pp | +34.4% | ✗ |
+| 2017-12-08 | $37.61 | Cisco Q1 fiscal 2018 results | 2.00 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.6% | +1.1pp | +34.1% | ✗ |
+| 2017-12-15 | $38.19 | Cisco Q1 fiscal 2018 results | 2.00 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.6% | +3.1pp | +32.0% | ✗ |
+| 2017-12-22 | $38.55 | Cisco Q1 fiscal 2018 results | 2.00 | -1.82 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.0% | +6.1pp | +30.9% | ✗ |
+| 2017-12-29 | $38.30 | Cisco Q1 fiscal 2018 results | 2.00 | -1.79 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.7% | +6.7pp | +32.0% | ✗ |

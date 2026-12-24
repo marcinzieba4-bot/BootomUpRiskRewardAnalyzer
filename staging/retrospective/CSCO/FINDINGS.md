@@ -1,4 +1,4 @@
-# CSCO 2008-2013: findings (HINDSIGHT — hypotheses, never inputs)
+# CSCO 2008-2017: findings (HINDSIGHT — hypotheses, never inputs)
 
 ## 2008-2009
 
@@ -86,3 +86,57 @@ What the tables suggest (to test on other tickers and periods, never rules for t
 - **Landings are BASE on 133 dates and BEAR on 76,** never BULL or XBULL, as in 2008-2009.
 
 The sample is one company with overlapping two-year windows: 209 rows are a handful of independent observations.
+
+## 2014-2017
+
+Computed on 2026-12-24 from `outcome.json`, after all 208 models were built, validated (`retro_tool run`, controls, leak, forward-reference and
+self-text scans) and firewalled at 26 cutoffs, and after the README section was committed. Every two-year window has closed. Tables:
+`python3 retro/generators/csco/findings_tables_1417.py`.
+
+| dates | n | median 1y excess | median 2y excess | median 2y total return | 2y beat SPY | cleared 2y hurdle | median to avg price m12-m24 | call_check hit | landings |
+|---|---|---|---|---|---|---|---|---|---|
+| all | 208 | +8.2 | +18.9 | +41.4 | 187 | 121 | +25.8 | 68 | BASE 80, BEAR 5, BULL 101, XBULL 22 |
+| CHEAP | 41 | +10.6 | +11.6 | +27.4 | 40 | 12 | +21.6 | 40 | BASE 30, BEAR 5, BULL 6 |
+| FAIR | 85 | +7.8 | +24.7 | +57.7 | 79 | 71 | +31.2 | 15 | BASE 20, BULL 55, XBULL 10 |
+| RICH | 82 | +3.1 | +8.8 | +30.1 | 68 | 38 | +27.9 | 13 | BASE 30, BULL 40, XBULL 12 |
+| ACCUMULATE | 17 | +9.9 | +15.8 | +38.1 | 16 | 14 | +24.3 | 10 | BASE 9, BULL 8 |
+| AVOID | 82 | +3.1 | +8.8 | +30.1 | 68 | 38 | +27.9 | 13 | BASE 30, BULL 40, XBULL 12 |
+| BUY | 35 | +10.4 | +11.9 | +25.3 | 34 | 7 | +20.1 | 34 | BASE 26, BEAR 5, BULL 4 |
+| WATCHLIST | 74 | +7.7 | +26.9 | +58.5 | 69 | 62 | +32.3 | 11 | BASE 15, BULL 49, XBULL 10 |
+| 2014 | 51 | +9.4 | +12.6 | +26.6 | 50 | 10 | +11.4 | 30 | BASE 43, BEAR 5, BULL 3 |
+| 2015 | 53 | +3.2 | +2.3 | +24.0 | 33 | 13 | +11.4 | 32 | BASE 37, BULL 16 |
+| 2016 | 52 | +0.1 | +24.9 | +60.4 | 52 | 52 | +32.3 | 6 | BULL 52 |
+| 2017 | 52 | +23.8 | +36.9 | +58.5 | 52 | 46 | +46.9 | 0 | BULL 30, XBULL 22 |
+| FY13 anchor $1.86 | 31 | +10.4 | +11.5 | +23.9 | 30 | 3 | +18.6 | 30 | BASE 26, BEAR 5 |
+| FY14 anchor $1.49 | 52 | +2.4 | +5.8 | +22.4 | 38 | 8 | +9.2 | 13 | BASE 40, BULL 12 |
+| FY15 anchor $1.75 | 53 | +5.9 | +20.0 | +54.5 | 47 | 44 | +27.1 | 25 | BASE 14, BULL 39 |
+| FY16 anchor $2.11 | 52 | +14.9 | +36.9 | +61.5 | 52 | 52 | +42.2 | 0 | BULL 40, XBULL 12 |
+| FY17 anchor $1.90 | 20 | +29.4 | +25.4 | +45.7 | 20 | 14 | +48.0 | 0 | BULL 10, XBULL 10 |
+| BASE on the latest quarter's growth | 83 | +5.5 | +8.6 | +22.7 | 68 | 11 | +10.4 | 43 | BASE 66, BEAR 5, BULL 12 |
+| BASE on a release's range | 125 | +11.2 | +27.7 | +57.6 | 119 | 110 | +34.4 | 25 | BASE 14, BULL 89, XBULL 22 |
+| BASE on a range below zero | 52 | +22.1 | +38.2 | +62.1 | 52 | 52 | +47.4 | 0 | BULL 32, XBULL 20 |
+| price under the floor | 18 | +14.7 | +13.1 | +27.3 | 17 | 3 | +22.1 | 17 | BASE 13, BEAR 5 |
+| price above the floor | 190 | +6.4 | +20.4 | +46.3 | 170 | 118 | +28.5 | 51 | BASE 67, BULL 101, XBULL 22 |
+| robustness block: 1 price state | 47 | +17.7 | +12.3 | +29.9 | 46 | 15 | +25.2 | 28 | BASE 24, BEAR 5, BULL 8, XBULL 10 |
+| robustness block: 2 price states | 69 | +2.7 | +7.9 | +24.7 | 55 | 29 | +11.5 | 23 | BASE 34, BULL 33, XBULL 2 |
+| robustness block: 3 price states | 92 | +7.4 | +23.6 | +57.5 | 86 | 77 | +30.5 | 17 | BASE 22, BULL 60, XBULL 10 |
+| CHEAP on every robustness line | 29 | +10.4 | +11.6 | +23.9 | 28 | 3 | +18.8 | 28 | BASE 24, BEAR 5 |
+| RICH on every robustness line | 18 | +27.9 | +23.5 | +44.2 | 18 | 12 | +46.9 | 0 | BULL 8, XBULL 10 |
+| fragile: a five-year window would leave CHEAP | 16 | +7.2 | +12.1 | +35.0 | 16 | 9 | +24.0 | 16 | BASE 10, BULL 6 |
+| CHEAP on a five-year window too | 25 | +11.9 | +11.6 | +23.9 | 24 | 3 | +21.4 | 24 | BASE 20, BEAR 5 |
+
+What the tables suggest (to test on other tickers and periods, never rules for this archive):
+- **For the first time the class varies, and it ranked the dates poorly.** CHEAP 41, FAIR 85, RICH 82. The CHEAP calls held (40 of 41 beat SPY over
+  two years, median +11.6pp), but the FAIR dates did better (+24.7pp) and the RICH ones still beat SPY on 68 of 82 (+8.8pp).
+- **RICH and AVOID were the costly error.** Those 82 dates returned a median +30.1% over two years, and 38 cleared the 15%/yr hurdle. The call check holds on 13.
+  The 18 dates that read RICH on every robustness line did best of all RICH dates (+23.5pp), so agreement across the lines was no safeguard.
+- **The company did better than its anchor and its guides.** Landings are BULL on 101 dates and XBULL on 22; the ranges before had none. BASE growth was +5%/yr or less
+  on most dates, from guides of -5 to +3%. The 52 dates on a guide below zero all beat SPY (median +38.2pp): the trough of the guides was the best entry.
+- **The GAAP anchor made many of the RICH calls.** 39 of the 82 sit on FY14's $1.49, which holds FY14's charges. Those 52 dates did have the weakest excess
+  (+5.8pp), so the label was not useless there; it was wrong on FY16's and FY17's anchors, where all 72 dates beat SPY.
+- **The fragile-CHEAP pattern of the earlier ranges did not repeat.** All 16 dates that a five-year window would move out of CHEAP beat SPY (median +12.1pp),
+  as did 24 of the other 25 (+11.6pp). Together with none of 20 in 2008-2009 and none of 30 in 2010-2013, it reads as a feature of those years,
+  not as a warning flag.
+- **A price under the panic floor** worked again (17 of 18 beat SPY, median +13.1pp), but the 190 dates above it did better (+20.4pp).
+
+The sample is one company in one long rise, with overlapping two-year windows: 208 rows are a handful of independent observations.

@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  CSCO  ·  Cisco Systems, Inc.  ·  $26.02  ·  RETROSPECTIVE as of 2015-09-11
+  Signal: ◎ ACCUMULATE   Ratio B: 0.96x   Adj gap: +0.50  [MODESTLY UNDERVALUED]
+  Point-in-time: 10 sources, latest published 2015-09-11; latest print Q4 FY15 (Aug 12)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenue, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2016E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Americas                      $ 30.54  $30.54  $34.48    +0.00    +3.94
+    +6.7% revenue in FY15
+  EMEA                          $ 12.69  $12.69  $14.33    +0.00    +1.64
+    +2.6% revenue in FY15
+  APJC                          $  7.40  $ 7.40  $ 8.35    +0.00    +0.95
+    -2.3% revenue in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 50.63  $50.63  $57.16    +0.00    +6.53
+  FY2016E = FY15 $49.161B × (1 + 3.0%: the Q1 FY16 revenue guide (Q4 FY15 release), YoY, applied to the year (no FY16 revenue guide)); split pro rata to FY15 revenue by geography, the company's three segments (FY2015 10-K)
+  Q4 FY15 (Aug 12): revenue $12.843B +3.9% YoY (+5.8% QoQ); inventories +2.3%; R&D + SG&A +1.3%;
+  gross margin 60.21% (+28.6bp); operating margin 22.43% (+73.6bp); EPS $0.45 vs $0.43
+  Revenue: total revenue $12,843M vs $12,357M a year earlier, $12,137M the quarter before; inventories $1,627M (2015-07-25) vs $1,591M a year earlier (the release's prior year-end column); GAAP diluted EPS $0.45 vs $0.43; diluted shares 5,131M
+  Q1 FY16: the Q4 FY15 release guides 'Revenue: 2% - 4% growth Y/Y'; for the quarter also Non-GAAP gross margin rate 61% - 62%; Non-GAAP operating margin rate 28% - 29%; Non-GAAP EPS $0.55 - $0.57; 'Cisco estimates that GAAP EPS will be lower than non-GAAP EPS by $0.11 to $0.15' (display only); no fiscal-year revenue, EPS or margin guide
+
+  FY2016E EPS check:  $50.630B × 22.8% pre-tax × (1−19.8%) ÷ 5.131B  =  $1.80  (FY2016E: no fiscal-year EPS guide in any filing, FY15's $1.75 stands)
+  FY2018E BEAR check: $50.630B × 22.8% ÷ 4.905B  =  $1.89  (scenario $1.12)
+  FY2018E BULL check: $57.160B × 23.2% ÷ 4.905B  =  $2.17  (scenario $2.03)
+  Every 1pp of pre-tax margin ≈ $0.079 EPS ≈ $1.32/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -48.0%   ≥-15.0%    ≥17.0%    ≥55.0%     +3.9%  ◦ BASE  ██░░
+  Gross margin change                 -2840.0bp  ≥-1470.0bp  ≥-100.0bp  ≥1380.0bp   +28.6bp  ▲ BULL  ███░
+  Opex growth less revenue             +37.0pp   ≤19.0pp    ≤2.0pp   ≤-9.0pp    -2.6pp  ▲ BULL  ███░
+  Inventory growth less revenue        +69.0pp   ≤37.0pp    ≤5.0pp  ≤-33.0pp    -1.7pp  ▲ BULL  ███░
+  Operating margin change             -5200.0bp  ≥-2610.0bp  ≥-10.0bp  ≥2440.0bp   +73.6bp  ▲ BULL  ███░
+  Cloud: in scope, not acknowledged     +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   2.29 / 4.00  (back-solved from $26.02 + 15% hurdle)
+  SCA adjustment:    +0.14  ·  EPP-distance adj +0.00  →  Adj composite 2.79  →  Gap +0.50  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 net sales +4.3%, gross margin 60.4%; Q4 gross margin 60.21% (+29bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.9x FY16E vs a 16.7x 10-yr median (30th percentile of its own range)  (+0.33 × 25%  =  +0.083)
+    -  Growth vs own history: Q1 FY16 revenue guide (Q4 FY15 release) +2-4% vs a 6.6% 9-yr median  (-0.36 × 20%  =  -0.072)
+    +  Cash, cash equivalents and investments $60.416B, debt $25.354B (Q4 FY15), FY15 free cash flow $11.325B (net cash provided by operating activities $12,552M less acquisition of property and equipment $1,227M), dividend $0.84 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +3.9%    -48.0%  -51.9%  Customers cut capital spending and de…
+  Gross margin change                  +28.6bp  -2840.0bp  -2868.6bp  Discounting, product mix and lower vo…
+  Opex growth less revenue              -2.6pp   +37.0pp  +39.6pp  R&D, sales and G&A do not come down w…
+  Inventory growth less revenue         -1.7pp   +69.0pp  +70.7pp  Inventory builds ahead of demand: wri…
+  Operating margin change              +73.6bp  -5200.0bp  -5273.6bp  Operating leverage works in reverse
+  Cloud: in scope, not acknowledged     +2.0/4    +1.0/4  -1.0/4  The 10-K names cloud as a substitute
+
+  Bear composite:  1.00  →  Bear scenario price: ~$18.94  (model)  /  $12.66 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: revenue went from +5.1% (Q3 FY15) to +3.9% YoY (Q4 FY15), +5.8% on the quarter before;
+  the bear case needs a downturn in gross margin (+28.6bp now)
+  and inventories (-1.7pp against revenue) giving way. A spending slowdown shows up in orders and net sales first; the bear
+  needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.75  (FY2016E: no fiscal-year EPS guide in any filing, FY15's $1.75 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2005 19.0x, 2006 14.7x, 2007 20.6x, 2008 13.8x, 2009 13.0x, 2010 15.9x, 2011 9.2x, 2012 8.5x, 2013 10.9x, 2014 13.0x, 2015 14.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $22.75/share
+  Current $26.02 vs Updated EPP $22.75:  +14%  moderate distance to floor
+  Bear $12.66 vs Updated EPP $22.75:  -44%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -15.0      -18.9   BASE floor (vs +4 now)
+  Gross margin change                        -1470.0    -1498.6   BASE floor (vs +29 now)
+  Opex growth less revenue                      19.0      +21.6   BASE floor (vs -3 now)
+  Inventory growth less revenue                 37.0      +38.7   BASE floor (vs -2 now)
+  Operating margin change                    -2610.0    -2683.6   BASE floor (vs +74 now)
+  Cloud: in scope, not acknowledged              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.75 × (1+3.2%)² = $1.86
+  At 16x P/E (conservative):  $29.83/share
+  + Cumul. dividends (2yr):  +$1.73/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $29.83  (▲3.81 from $26.02)
+  Conservative total return:  +21% over 2yr  = +11%/yr
+
+  At 14.9x the multiple is already near its 16x median, so the conservative
+  case is a growth question: breakeven at 16x needs FY2018E EPS of $1.52,
+  i.e. -6.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $22.49  –  $30.31  (at 45th pct of range)
+  Annual dividend:      $0.84/share  (yield 3.2%)
+  Realized vol:         22% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.05
+  1-sigma range (1yr):  $20.30  –  $31.74  ($26.02 ± 22%)
+  2-sigma range (1yr):  $14.57  –  $37.47
+  ────────────────────────────────────────────────────────────
+  Bear $12.66 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A networking maker whose sales follow customers' capital spending: the stock is +14% off its October
+  low (52 weeks) while revenue went from +5.1% (Q3 FY15) to +3.9% YoY (Q4 FY15), +5.8% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.12   11.3x  $  12.66     6.7%     13.1%    -6.4pp  EPS -19.9%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE        1.94   16.7x  $  32.40    23.5%     45.8%   -22.4pp  EPS +5.2%/yr (Q1 revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL        2.03   19.7x  $  39.99    58.7%     34.5%   +24.2pp  EPS +7.8%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.78   22.8x  $  63.38    11.1%      6.5%    +4.6pp  EPS +26.1%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $38.96  /  Market EV: $34.45  /  Current: $26.02
+  Conservative EV (2yr, ④): $29.83 + $1.73 divs = $31.56 total value
+  Downside (→ Bear $12.66): 51.3%   Upside (→ Bull $39.99): 53.7%   Ratio B 0.96x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $26.02 the market needs $34.41 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.29 against a model
+  read of 2.79: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.96x     +14%    +0.50  MODESTLY UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.49x     +14%    +0.96  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.80x     +14%    +0.01  FAIRLY VALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.86x     +14%    +0.59  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.08x     +14%    +0.42  MODESTLY UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.96x     +14%    +0.80  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.96x      -7%    +0.70  UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.96x     +14%    +0.77  UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY16 print (November) — revenue against the Q1 FY16 revenue guide (Q4 FY15 release): +2-4% YoY
+  (2) Gross margin — +28.6bp in Q4 FY15: discounts, product mix and volume, what must hold if revenue does not
+  (3) The Q1 FY16 revenue guide — the Q4 FY15 release says 'Revenue: 2% - 4% growth Y/Y'
+  (4) Inventories — +2.3% against revenue +3.9% in Q4 FY15 (-1.7pp): write-downs follow if orders slow
+  (5) Capital structure at 15x — dividend $0.84 a year, $0.21 a quarter (Q2 FY15 release); 'For the fourth quarter of fiscal 2015, Cisco repurchased approximately 35 million shares of common stock under its stock repurchase program at an average price of $28.62 per share for an aggregate purchase price of $1.0 billion.' (Q4 FY15 release)
+  ◎ ACCUMULATE  |  EPP floor $22.75  |  ADD below ~$27.54  |  TRIM above $39.99
+════════════════════════════════════════════════════════════════════════
+

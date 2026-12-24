@@ -6005,6 +6005,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   it). The 10-Q of 2011-05-25's 'relatively flat' is a 0% guide (`yoy_pct`); other 10-Q words stay display only. FY2002 leaves the history with the FY2012 10-K. CLOUD from
   2012-10-30: in scope, on the watch list, not company-acknowledged (text only). CHEAP 207, FAIR 2; BUY 200, ACCUMULATE 9; a five-year window moves 30 classes, the signals at
   BEAR 31. The builder refuses the 2015 themes, splits, restated prints and fiscal-year guides until encoded. Next: the Q2 FY14 release (February 2014), source ids from CSC55.
+  2014-2017 (208 dates, 2014-01-10 to 2017-12-29, none refused; README "CSCO 2014-2017"): GAAP EPS $1.49, $1.75, $2.11, $1.90, every year kept (FY14's charges are 15% of pre-tax income).
+  From the Q4 FY15 release (2015-08-13) each release states the next quarter's revenue growth as a range: that is BASE; its quarter margins and EPS are display only. Ranges for
+  Q2 FY16-Q2 FY17 leave out the video equipment business sold on 2015-11-20, as published. FY2016 has 53 weeks. Dividends $0.19, $0.21, $0.26, $0.29 from each Q2 release. ECOMMERCE,
+  STREAMING and ENERGY_TRANSITION out of scope, CLOUD still on the watch list (text only). CHEAP 41, FAIR 85, RICH 82; BUY 35, ACCUMULATE 17, WATCHLIST 74, AVOID 82. Close calls:
+  the years without their one-offs move 85 classes, a five-year window 101, the signals at BEAR 108. Next: the Q2 FY18 release (February 2018), source ids from CSC76.
 <!-- CSCO notes end -->
 <!-- NOW notes start -->
   NOW (ServiceNow, Inc., NYSE: NOW, CIK 1373715), the hundred-and-seventy-third ticker: 2008-2017, 288 dates built (2012-06-29 to 2017-12-29), 234
