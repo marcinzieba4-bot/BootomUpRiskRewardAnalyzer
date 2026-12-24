@@ -1,0 +1,366 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MBG",
+ "company": "Mercedes-Benz Group AG",
+ "as_of": "2024-11-15",
+ "price_date": "2024-11-15",
+ "price": 52.95,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); vehicle-maker signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "the Annual Report 2023 calls the development of automotive markets 'strongly affected by the cyclical situation of the global economy'; EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', so it is in scope for a carmaker, and the Annual Report 2023 puts it on the watch list: the Annual Report 2023 says that breaches of the emission rules 'might even mean that vehicles with conventional drive systems could not or could no longer be registered in the relevant markets'; it also names the opposite risk, 'A lower-than-expected market acceptance of electric vehicles'. No dated evidence shows that the market prices it for Mercedes-Benz; no other disruption theme in the registry is live for a vehicle maker on this date (OFFSHORE is scoped to IT services, CLOUD to IT hardware, software and data centers, and the Annual Report 2023 names it only as a tool of the company's own vehicles ('smart connectivity between the vehicle, the cloud and the IoT world'); ECOMMERCE to physical retail, and the Annual Report 2023 speaks of it only as the company's own 'online sales channels'; STREAMING to linear television, and the Annual Report 2023 does not name it; ENERGY_TRANSITION to oil, gas and coal, and the Annual Report 2023 names the Paris Agreement for the company's own emission targets and no stranded reserves; CRYPTO to payment networks, banks and exchanges, and the Annual Report 2023 names no cryptocurrency; GENAI to software seats, IT services, information and content, and the Annual Report 2023 names artificial intelligence as a tool and for changing the job profiles of its own employees; GLP1 to food, drink and medical devices, and the Annual Report 2023 does not name it)",
+  "theme_watch": [
+   {
+    "theme": "EV",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Mercedes-Benz's own Annual Report 2023 says that breaches of the emission rules 'might even mean that vehicles with conventional drive systems could not or could no longer be registered in the relevant markets'. The stock trades at 3.9x FY24E, a discount to its own history. Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing electric-vehicle substitution of Mercedes-Benz's combustion-engine profits specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "the Annual Report 2023 calls the development of automotive markets 'strongly affected by the cyclical situation of the global economy'; EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', so it is in scope for a carmaker, and the Annual Report 2023 puts it on the watch list: the Annual Report 2023 says that breaches of the emission rules 'might even mean that vehicles with conventional drive systems could not or could no longer be registered in the relevant markets'; it also names the opposite risk, 'A lower-than-expected market acceptance of electric vehicles'. No dated evidence shows that the market prices it for Mercedes-Benz; no other disruption theme in the registry is live for a vehicle maker on this date (OFFSHORE is scoped to IT services, CLOUD to IT hardware, software and data centers, and the Annual Report 2023 names it only as a tool of the company's own vehicles ('smart connectivity between the vehicle, the cloud and the IoT world'); ECOMMERCE to physical retail, and the Annual Report 2023 speaks of it only as the company's own 'online sales channels'; STREAMING to linear television, and the Annual Report 2023 does not name it; ENERGY_TRANSITION to oil, gas and coal, and the Annual Report 2023 names the Paris Agreement for the company's own emission targets and no stranded reserves; CRYPTO to payment networks, banks and exchanges, and the Annual Report 2023 names no cryptocurrency; GENAI to software seats, IT services, information and content, and the Annual Report 2023 names artificial intelligence as a tool and for changing the job profiles of its own employees; GLP1 to food, drink and medical devices, and the Annual Report 2023 does not name it). cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.24x; -34% to EPP floor; model-vs-market gap +0.53; conservative 2yr +99%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.24,
+  "ratio_b_fmt": "0.24x",
+  "epp": 80.76,
+  "epp_gap_pct": -34.4,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.65,
+  "sca": 0.15,
+  "adj_composite": 2.0,
+  "market_composite": 1.47,
+  "adj_gap": 0.53,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 98.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 6.7,
+    "pe": 4.6,
+    "price": 31,
+    "desc": "EPS -29.4%/yr (worst year FY14-FY23 ex-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 11.74,
+    "pe": 7.4,
+    "price": 87,
+    "desc": "EPS -6.6%/yr (Q3 revenue growth + margin + buyback); P/E at its 10-yr ex-FY19 median"
+   },
+   "BULL": {
+    "eps": 15.82,
+    "pe": 9.1,
+    "price": 144,
+    "desc": "EPS +8.4%/yr (FY14-FY23 ex-FY19 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 53.33,
+    "pe": 11.0,
+    "price": 587,
+    "desc": "EPS +99.0%/yr (best 2-yr run FY14-FY23 ex-FY19, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.24,
+   "epp_gap_pct": -34.4,
+   "adj_gap": 0.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.15,
+   "epp_gap_pct": -34.4,
+   "adj_gap": 0.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.37,
+   "epp_gap_pct": -34.4,
+   "adj_gap": 0.25,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.22,
+   "epp_gap_pct": -34.4,
+   "adj_gap": 0.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.26,
+   "epp_gap_pct": -34.4,
+   "adj_gap": 0.5,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.24,
+   "epp_gap_pct": -34.4,
+   "adj_gap": 0.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.24,
+   "epp_gap_pct": -56.3,
+   "adj_gap": 0.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.24,
+   "epp_gap_pct": -34.4,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 98.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "MBG (retrospective, 2024-11-15) ◉ BUY — Ratio B 0.24x (41.5% downside to Bear €31 / +172.0% upside to Bull €144) | Adj composite 2.00 vs market 1.47: gap +0.53 [UNDERVALUED] | -34% above the EPP floor €81 (6x FY24E €13.46) | Conservative 2-yr case: +98.6% total (+49.3%/yr) | At 3.9x FY24E the 15% hurdle price €70 sits at or below the BASE case; Mercedes-Benz Cars unit sales -1.4% in Q3 2024, forward revenues -6.7% (no FY24 revenue figure, Q3 2024 revenue growth as reported); EV is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "MB1",
+   "published": "1999-04-01",
+   "release_time": "filed 1999-03-31, no hour used: it counts from the next Xetra trading day",
+   "title": "DaimlerChrysler AG, Form 20-F for 1998",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746999012557/0001047469-99-012557-index.htm",
+   "supports": "1997 and 1998 earnings per share excluding non-recurring items; 1998 and 1997 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB2",
+   "published": "2000-02-29",
+   "release_time": "filed 2000-02-28, no hour used: it counts from the next Xetra trading day",
+   "title": "DaimlerChrysler AG, Form 20-F for 1999",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000091205700008581/0000912057-00-008581-index.htm",
+   "supports": "1999 and 1998 unit sales, revenues and operating profit (rule T); the 1999 share prices"
+  },
+  {
+   "id": "MB4",
+   "published": "2001-02-27",
+   "release_time": "filed 2001-02-26, no hour used: it counts from the next Xetra trading day",
+   "title": "DaimlerChrysler AG, Form 20-F for 2000",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000091205701006601/0000912057-01-006601-index.htm",
+   "supports": "2000 and 1999 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB6",
+   "published": "2002-02-21",
+   "release_time": "filed 2002-02-20, no hour used: it counts from the next Xetra trading day",
+   "title": "DaimlerChrysler AG, Form 20-F for 2001",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000091205702006905/0000912057-02-006905-index.htm",
+   "supports": "1997 revenues and shares; 2001 and 2000 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB8",
+   "published": "2003-02-20",
+   "release_time": "accepted by EDGAR 2003-02-20 15:08 Stuttgart time: public by that day's Xetra close",
+   "title": "DaimlerChrysler AG, Form 20-F for 2002",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746903006136/0001047469-03-006136-index.htm",
+   "supports": "1998 revenues and shares; 2002 and 2001 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB9",
+   "published": "2004-02-19",
+   "release_time": "accepted by EDGAR 2004-02-19 14:52 Stuttgart time: public by that day's Xetra close",
+   "title": "DaimlerChrysler AG, Form 20-F for 2003",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746904004930/0001047469-04-004930-index.htm",
+   "supports": "1999 revenues and shares; 2003 and 2002 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB10",
+   "published": "2005-02-28",
+   "release_time": "accepted by EDGAR 2005-02-28 17:13 Stuttgart time: public by that day's Xetra close",
+   "title": "DaimlerChrysler AG, Form 20-F for 2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746905004930/0001047469-05-004930-index.htm",
+   "supports": "2000 revenues and shares; 2004 and 2003 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB11",
+   "published": "2006-03-06",
+   "release_time": "accepted by EDGAR 2006-03-06 12:30 Stuttgart time: public by that day's Xetra close",
+   "title": "DaimlerChrysler AG, Form 20-F for 2005",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000091205706000280/0000912057-06-000280-index.htm",
+   "supports": "2001 revenues and shares; 2005 and 2004 unit sales, revenues and operating profit (rule T)"
+  },
+  {
+   "id": "MB13",
+   "published": "2007-02-27",
+   "release_time": "accepted by EDGAR 2007-02-27 14:31 Stuttgart time: public by that day's Xetra close",
+   "title": "DaimlerChrysler AG, Form 20-F for 2006",
+   "url": "https://www.sec.gov/Archives/edgar/data/1067318/000104746907001419/0001047469-07-001419-index.htm",
+   "supports": "2002-2006 earnings per share, revenues and shares under U.S. GAAP; 2006 and 2005 unit sales, revenues and operating profit (rule T); share prices"
+  },
+  {
+   "id": "MB213",
+   "published": "2024-02-23",
+   "release_time": "released 2024-02-22, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q4 and full year 2023",
+   "url": "the company's own document; its address is under MB213 in retro/README.md, 'MBG'",
+   "supports": "Q4 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter 2023; the year 2023"
+  },
+  {
+   "id": "MB214",
+   "published": "2024-03-18",
+   "release_time": "authorised for publication on 2024-03-15, no hour printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Annual Report 2023",
+   "url": "the company's own document; its address is under MB214 in retro/README.md, 'MBG'",
+   "supports": "the company's words on its markets and on the live themes"
+  },
+  {
+   "id": "MB146",
+   "published": "2020-02-12",
+   "release_time": "released 2020-02-11, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Daimler Fact Sheet Q4 and full year 2019",
+   "url": "the company's own document; its address is under MB146 in retro/README.md, 'MBG'",
+   "supports": "Q4 2019 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter; the year 2019 and its disclosed items"
+  },
+  {
+   "id": "MB215",
+   "published": "2024-05-02",
+   "release_time": "released 2024-04-30, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q1 2024",
+   "url": "the company's own document; its address is under MB215 in retro/README.md, 'MBG'",
+   "supports": "Q1 2024 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter"
+  },
+  {
+   "id": "MB218",
+   "published": "2024-07-29",
+   "release_time": "released 2024-07-26, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q2 2024",
+   "url": "the company's own document; its address is under MB218 in retro/README.md, 'MBG'",
+   "supports": "Q2 2024 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter"
+  },
+  {
+   "id": "MB222",
+   "published": "2024-10-28",
+   "release_time": "released 2024-10-25, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q3 2024",
+   "url": "the company's own document; its address is under MB222 in retro/README.md, 'MBG'",
+   "supports": "Q3 2024 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter"
+  },
+  {
+   "id": "MB212",
+   "published": "2024-02-23",
+   "release_time": "released 2024-02-22, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the 2023 results",
+   "url": "the company's own document; its address is under MB212 in retro/README.md, 'MBG'",
+   "supports": "2023 results: the outlook in words"
+  },
+  {
+   "id": "MB217",
+   "published": "2024-07-29",
+   "release_time": "released 2024-07-26, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the Q2 2024 results",
+   "url": "the company's own document; its address is under MB217 in retro/README.md, 'MBG'",
+   "supports": "Q2 2024 results: the outlook in words"
+  },
+  {
+   "id": "MB220",
+   "published": "2024-09-20",
+   "release_time": "released 2024-09-19 21:09 Stuttgart time, after the Xetra close: it counts from the next trading day",
+   "title": "Mercedes-Benz Group ad hoc release of 2024-09-19",
+   "url": "the company's own document; its address is under MB220 in retro/README.md, 'MBG'",
+   "supports": "the 2024 outlook lowered, in words"
+  },
+  {
+   "id": "MB221",
+   "published": "2024-10-28",
+   "release_time": "released 2024-10-25, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the Q3 2024 results",
+   "url": "the company's own document; its address is under MB221 in retro/README.md, 'MBG'",
+   "supports": "Q3 2024 results: the outlook in words"
+  },
+  {
+   "id": "MB181",
+   "published": "2021-08-02",
+   "release_time": "released 2021-07-30, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Daimler release of 2021-07-30",
+   "url": "the company's own document; its address is under MB181 in retro/README.md, 'MBG'",
+   "supports": "the terms of the truck spin-off"
+  },
+  {
+   "id": "MB182",
+   "published": "2021-11-12",
+   "release_time": "released 2021-11-11, no hour printed: it counts from the next Xetra trading day",
+   "title": "Daimler page on the truck business's capital market day, 2021-11-11",
+   "url": "the company's own document; its address is under MB182 in retro/README.md, 'MBG'",
+   "supports": "the intended day of the truck business's listing"
+  },
+  {
+   "id": "MB185",
+   "published": "2022-02-25",
+   "release_time": "released 2022-02-24, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the 2021 results",
+   "url": "the company's own document; its address is under MB185 in retro/README.md, 'MBG'",
+   "supports": "2021 results: the outlook in words"
+  },
+  {
+   "id": "MB186",
+   "published": "2022-02-25",
+   "release_time": "released 2022-02-24, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q4 and full year 2021",
+   "url": "the company's own document; its address is under MB186 in retro/README.md, 'MBG'",
+   "supports": "Q4 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter 2021; the year 2021"
+  },
+  {
+   "id": "MB183",
+   "published": "2022-02-02",
+   "release_time": "released 2022-02-01, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Daimler release of 2022-02-01",
+   "url": "the company's own document; its address is under MB183 in retro/README.md, 'MBG'",
+   "supports": "the new name and the new stock exchange symbol"
+  },
+  {
+   "id": "W0",
+   "published": "2024-11-15",
+   "title": "Yahoo Finance daily prices, MBG.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MBG.DE/history",
+   "supports": "close €52.95 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY19 P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2025 after 2024 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}

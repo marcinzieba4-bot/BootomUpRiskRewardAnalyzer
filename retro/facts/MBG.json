@@ -3,6 +3,7 @@
  "_doc_2010_2013": "2010-2013, appended by retro/generators/mbg/gen_mbg_2010.py from the last Forms 20-F and 6-K and, from July 2010, the releases, fact sheets and reports on the company's own sites (retro/README.md, 'MBG 2010-2013'). Method r2. Do not edit by hand.",
  "_doc_2014_2017": "2014-2017, appended by retro/generators/mbg/gen_mbg_2014.py from the releases, fact sheets and reports on the company's own sites (retro/README.md, 'MBG 2014-2017'). Method r2. Do not edit by hand.",
  "_doc_2018_2021": "2018-2021, appended by retro/generators/mbg/gen_mbg_2018.py from the releases, fact sheets and reports on the company's own sites (retro/README.md, 'MBG 2018-2021'). Method r2. Do not edit by hand.",
+ "_doc_2022_2026": "2022-2026, appended by retro/generators/mbg/gen_mbg_2022.py from the releases, fact sheets and reports on the company's own sites (retro/README.md, 'MBG 2022-2026'). Method r2. Do not edit by hand.",
  "ticker": "MBG",
  "cik": 1067318,
  "sources": {
@@ -1347,6 +1348,534 @@
    "url": "the company's own document; its address is under MB182 in retro/README.md, 'MBG'",
    "supports": "the intended day of the truck business's listing",
    "hosted_at": "https://group.mercedes-benz.com/investors/events/2021-daimler-truck-capital-market-day.html"
+  },
+  "MB183": {
+   "published": "2022-02-02",
+   "release_time": "released 2022-02-01, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Daimler release of 2022-02-01",
+   "url": "the company's own document; its address is under MB183 in retro/README.md, 'MBG'",
+   "supports": "the new name and the new stock exchange symbol",
+   "hosted_at": "https://media.mercedes-benz.it/daimler-embarks-on-a-new-era-as-mercedes-benz-group/"
+  },
+  "MB184": {
+   "published": "2022-02-11",
+   "release_time": "released 2022-02-11 09:07 Stuttgart time: public by that day's Xetra close",
+   "title": "Mercedes-Benz Group ad hoc release of 2022-02-11",
+   "url": "the company's own document; its address is under MB184 in retro/README.md, 'MBG'",
+   "supports": "preliminary 2021 figures (text)",
+   "hosted_at": "https://group.mercedes-benz.com/investors/reports-news/ad-hoc/adhoc-release-403136.html"
+  },
+  "MB185": {
+   "published": "2022-02-25",
+   "release_time": "released 2022-02-24, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the 2021 results",
+   "url": "the company's own document; its address is under MB185 in retro/README.md, 'MBG'",
+   "supports": "2021 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/mercedes-benz-2021-results-transformation-accelerates-with-electric-and-luxury-focus/"
+  },
+  "MB186": {
+   "published": "2022-02-25",
+   "release_time": "released 2022-02-24, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q4 and full year 2021",
+   "url": "the company's own document; its address is under MB186 in retro/README.md, 'MBG'",
+   "supports": "Q4 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter 2021; the year 2021",
+   "hosted_at": "https://media.mercedes-benz.nl/download/1143301/mercedes-benz-ir-factsheet-q4-2021.pdf"
+  },
+  "MB187": {
+   "published": "2022-03-14",
+   "release_time": "authorised for publication on 2022-03-10; the company's fact sheet made again with it prints 2022-03-11, so it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Annual Report 2021",
+   "url": "the company's own document; its address is under MB187 in retro/README.md, 'MBG'",
+   "supports": "the company's words on its markets and on the live themes",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/annual-report/mercedes-benz/mercedes-benz-ir-annual-report-2021-incl-combined-management-report-mbg-ag.pdf"
+  },
+  "MB188": {
+   "published": "2022-04-28",
+   "release_time": "released 2022-04-27, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the Q1 2022 results",
+   "url": "the company's own document; its address is under MB188 in retro/README.md, 'MBG'",
+   "supports": "Q1 2022 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/mercedes-benz-q1-profit-rises-as-pricing-power-and-resilience-offset-headwinds/"
+  },
+  "MB189": {
+   "published": "2022-04-28",
+   "release_time": "released 2022-04-27, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q1 2022",
+   "url": "the company's own document; its address is under MB189 in retro/README.md, 'MBG'",
+   "supports": "Q1 2022 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q1/mercedes-benz-ir-factsheet-q1-2022.pdf"
+  },
+  "MB190": {
+   "published": "2022-04-28",
+   "release_time": "released 2022-04-27, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Interim Report Q1 2022",
+   "url": "the company's own document; its address is under MB190 in retro/README.md, 'MBG'",
+   "supports": "Q1 2022 figures; the outlook in words",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q1/mercedes-benz-ir-interim-report-q1-2022.pdf"
+  },
+  "MB191": {
+   "published": "2022-07-28",
+   "release_time": "released 2022-07-27, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the Q2 2022 results",
+   "url": "the company's own document; its address is under MB191 in retro/README.md, 'MBG'",
+   "supports": "Q2 2022 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/mercedes-benz-q2-profit-increase-driven-by-strong-demand-and-favourable-model-mix/"
+  },
+  "MB192": {
+   "published": "2022-07-28",
+   "release_time": "released 2022-07-27, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q2 2022",
+   "url": "the company's own document; its address is under MB192 in retro/README.md, 'MBG'",
+   "supports": "Q2 2022 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q2/mercedes-benz-ir-factsheet-q2-2022.pdf"
+  },
+  "MB193": {
+   "published": "2022-07-28",
+   "release_time": "released 2022-07-27, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Interim Report Q2 2022",
+   "url": "the company's own document; its address is under MB193 in retro/README.md, 'MBG'",
+   "supports": "Q2 2022 figures; the outlook in words",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q2/mercedes-benz-ir-interim-report-q2-2022.pdf"
+  },
+  "MB194": {
+   "published": "2022-10-27",
+   "release_time": "released 2022-10-26, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the Q3 2022 results",
+   "url": "the company's own document; its address is under MB194 in retro/README.md, 'MBG'",
+   "supports": "Q3 2022 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/mercedes-benz-posts-robust-q3-profit-in-a-demanding-environment/"
+  },
+  "MB195": {
+   "published": "2022-10-27",
+   "release_time": "released 2022-10-26, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q3 2022",
+   "url": "the company's own document; its address is under MB195 in retro/README.md, 'MBG'",
+   "supports": "Q3 2022 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q3/mercedes-benz-ir-factsheet-q3-2022.pdf"
+  },
+  "MB196": {
+   "published": "2022-10-27",
+   "release_time": "released 2022-10-26, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Interim Report Q3 2022",
+   "url": "the company's own document; its address is under MB196 in retro/README.md, 'MBG'",
+   "supports": "Q3 2022 figures; the outlook in words",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q3/mercedes-benz-ir-interim-report-q3-2022.pdf"
+  },
+  "MB197": {
+   "published": "2023-02-17",
+   "release_time": "released 2023-02-16 18:36 Stuttgart time, after the Xetra close: it counts from the next trading day",
+   "title": "Mercedes-Benz Group ad hoc release of 2023-02-16",
+   "url": "the company's own document; its address is under MB197 in retro/README.md, 'MBG'",
+   "supports": "a share buyback programme (text)",
+   "hosted_at": "https://group.mercedes-benz.com/investors/reports-news/ad-hoc/adhoc-release-415748.html"
+  },
+  "MB198": {
+   "published": "2023-02-20",
+   "release_time": "released 2023-02-17, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the 2022 results",
+   "url": "the company's own document; its address is under MB198 in retro/README.md, 'MBG'",
+   "supports": "2022 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/mercedes-benz-delivers-strong-full-year-results-in-2022/"
+  },
+  "MB199": {
+   "published": "2023-03-14",
+   "release_time": "released 2023-03-13, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q4 and full year 2022",
+   "url": "the company's own document; its address is under MB199 in retro/README.md, 'MBG'",
+   "supports": "Q4 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter 2022; the year 2022",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/geschaeftsberichte/mercedes-benz/mercedes-benz-factsheet-q4-2022-final.pdf"
+  },
+  "MB200": {
+   "published": "2023-03-14",
+   "release_time": "authorised for publication on 2023-03-13, no hour printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Annual Report 2022",
+   "url": "the company's own document; its address is under MB200 in retro/README.md, 'MBG'",
+   "supports": "the company's words on its markets and on the live themes",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/annual-report/mercedes-benz/mercedes-benz-annual-report-2022-incl-combined-management-report-mbg-ag.pdf"
+  },
+  "MB201": {
+   "published": "2023-04-21",
+   "release_time": "released 2023-04-20 21:10 Stuttgart time, after the Xetra close: it counts from the next trading day",
+   "title": "Mercedes-Benz Group ad hoc release of 2023-04-20",
+   "url": "the company's own document; its address is under MB201 in retro/README.md, 'MBG'",
+   "supports": "preliminary Q1 2023 figures (text)",
+   "hosted_at": "https://group.mercedes-benz.com/investors/reports-news/ad-hoc/adhoc-release-416594.html"
+  },
+  "MB202": {
+   "published": "2023-05-02",
+   "release_time": "released 2023-04-28, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q1 2023",
+   "url": "the company's own document; its address is under MB202 in retro/README.md, 'MBG'",
+   "supports": "Q1 2023 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q1/mercedes-benz-factsheet-q1-2023-final.pdf"
+  },
+  "MB203": {
+   "published": "2023-05-02",
+   "release_time": "released 2023-04-28, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Interim Report Q1 2023",
+   "url": "the company's own document; its address is under MB203 in retro/README.md, 'MBG'",
+   "supports": "Q1 2023 figures; the outlook in words",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q1/mercedes-benz-interim-report-q1-2023.pdf"
+  },
+  "MB204": {
+   "published": "2023-07-27",
+   "release_time": "released 2023-07-26 20:19 Stuttgart time, after the Xetra close: it counts from the next trading day",
+   "title": "Mercedes-Benz Group ad hoc release of 2023-07-26",
+   "url": "the company's own document; its address is under MB204 in retro/README.md, 'MBG'",
+   "supports": "preliminary Q2 2023 figures; the 2023 outlook raised, in words",
+   "hosted_at": "https://group.mercedes-benz.com/investors/reports-news/ad-hoc/adhoc-release-418250.html"
+  },
+  "MB205": {
+   "published": "2023-07-28",
+   "release_time": "released 2023-07-27, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the Q2 2023 results",
+   "url": "the company's own document; its address is under MB205 in retro/README.md, 'MBG'",
+   "supports": "Q2 2023 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/mercedes-benz-q2-performance-underpinned-by-strong-sales-of-top-end-cars-and-premium-vans/"
+  },
+  "MB206": {
+   "published": "2023-07-28",
+   "release_time": "released 2023-07-27, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q2 2023",
+   "url": "the company's own document; its address is under MB206 in retro/README.md, 'MBG'",
+   "supports": "Q2 2023 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q2/mercedes-benz-factsheet-q2-2023.pdf"
+  },
+  "MB207": {
+   "published": "2023-07-28",
+   "release_time": "released 2023-07-27, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Interim Report Q2 2023",
+   "url": "the company's own document; its address is under MB207 in retro/README.md, 'MBG'",
+   "supports": "Q2 2023 figures; the outlook in words",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q2/mercedes-benz-interim-report-q2-2023.pdf"
+  },
+  "MB208": {
+   "published": "2023-10-27",
+   "release_time": "released 2023-10-26, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q3 2023",
+   "url": "the company's own document; its address is under MB208 in retro/README.md, 'MBG'",
+   "supports": "Q3 2023 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q3/mercedes-benz-factsheet-q3-2023-final.pdf"
+  },
+  "MB209": {
+   "published": "2023-10-27",
+   "release_time": "released 2023-10-26, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Interim Report Q3 2023",
+   "url": "the company's own document; its address is under MB209 in retro/README.md, 'MBG'",
+   "supports": "Q3 2023 figures; the outlook in words",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q3/mercedes-benz-interim-report-q3-2023.pdf"
+  },
+  "MB210": {
+   "published": "2024-02-02",
+   "release_time": "released 2024-02-01 21:15 Stuttgart time, after the Xetra close: it counts from the next trading day",
+   "title": "Mercedes-Benz Group ad hoc release of 2024-02-01",
+   "url": "the company's own document; its address is under MB210 in retro/README.md, 'MBG'",
+   "supports": "the preliminary free cash flow of 2023 (text)",
+   "hosted_at": "https://group.mercedes-benz.com/investors/reports-news/ad-hoc/adhoc-release-421960.html"
+  },
+  "MB211": {
+   "published": "2024-02-22",
+   "release_time": "released 2024-02-21 18:08 Stuttgart time, after the Xetra close: it counts from the next trading day",
+   "title": "Mercedes-Benz Group ad hoc release of 2024-02-21",
+   "url": "the company's own document; its address is under MB211 in retro/README.md, 'MBG'",
+   "supports": "a share buyback policy and a further programme (text)",
+   "hosted_at": "https://group.mercedes-benz.com/investors/reports-news/ad-hoc/adhoc-release-422294.html"
+  },
+  "MB212": {
+   "published": "2024-02-23",
+   "release_time": "released 2024-02-22, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the 2023 results",
+   "url": "the company's own document; its address is under MB212 in retro/README.md, 'MBG'",
+   "supports": "2023 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/mercedes-benz-group-2023-results-cash-generation-at-work/"
+  },
+  "MB213": {
+   "published": "2024-02-23",
+   "release_time": "released 2024-02-22, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q4 and full year 2023",
+   "url": "the company's own document; its address is under MB213 in retro/README.md, 'MBG'",
+   "supports": "Q4 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter 2023; the year 2023",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/geschaeftsberichte/mercedes-benz/mercedes-benz-factsheet-q4-2023-final.pdf"
+  },
+  "MB214": {
+   "published": "2024-03-18",
+   "release_time": "authorised for publication on 2024-03-15, no hour printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Annual Report 2023",
+   "url": "the company's own document; its address is under MB214 in retro/README.md, 'MBG'",
+   "supports": "the company's words on its markets and on the live themes",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/annual-report/mercedes-benz/mercedes-benz-annual-report-2023-incl-combined-management-report-mbg-ag.pdf"
+  },
+  "MB215": {
+   "published": "2024-05-02",
+   "release_time": "released 2024-04-30, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q1 2024",
+   "url": "the company's own document; its address is under MB215 in retro/README.md, 'MBG'",
+   "supports": "Q1 2024 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q1/mercedes-benz-factsheet-q1-2024-final.pdf"
+  },
+  "MB216": {
+   "published": "2024-05-02",
+   "release_time": "released 2024-04-30, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Interim Report Q1 2024",
+   "url": "the company's own document; its address is under MB216 in retro/README.md, 'MBG'",
+   "supports": "Q1 2024 figures; the outlook in words",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q1/mercedes-benz-interim-report-q1-2024.pdf"
+  },
+  "MB217": {
+   "published": "2024-07-29",
+   "release_time": "released 2024-07-26, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the Q2 2024 results",
+   "url": "the company's own document; its address is under MB217 in retro/README.md, 'MBG'",
+   "supports": "Q2 2024 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/mercedes-benz-group-q2-results-underscore-solid-financial-performance/"
+  },
+  "MB218": {
+   "published": "2024-07-29",
+   "release_time": "released 2024-07-26, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q2 2024",
+   "url": "the company's own document; its address is under MB218 in retro/README.md, 'MBG'",
+   "supports": "Q2 2024 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q2/mercedes-benz-factsheet-q2-2024.pdf"
+  },
+  "MB219": {
+   "published": "2024-07-29",
+   "release_time": "released 2024-07-26, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Interim Report Q2 2024",
+   "url": "the company's own document; its address is under MB219 in retro/README.md, 'MBG'",
+   "supports": "Q2 2024 figures; the outlook in words",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q2/mercedes-benz-zwischenbericht-q2-2024-en.pdf"
+  },
+  "MB220": {
+   "published": "2024-09-20",
+   "release_time": "released 2024-09-19 21:09 Stuttgart time, after the Xetra close: it counts from the next trading day",
+   "title": "Mercedes-Benz Group ad hoc release of 2024-09-19",
+   "url": "the company's own document; its address is under MB220 in retro/README.md, 'MBG'",
+   "supports": "the 2024 outlook lowered, in words",
+   "hosted_at": "https://group.mercedes-benz.com/investors/reports-news/ad-hoc/adhoc-release-427712.html"
+  },
+  "MB221": {
+   "published": "2024-10-28",
+   "release_time": "released 2024-10-25, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the Q3 2024 results",
+   "url": "the company's own document; its address is under MB221 in retro/README.md, 'MBG'",
+   "supports": "Q3 2024 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/mercedes-benz-q3-profitability-impacted-by-market-dynamics-while-preserving-solid-cash-generation/"
+  },
+  "MB222": {
+   "published": "2024-10-28",
+   "release_time": "released 2024-10-25, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q3 2024",
+   "url": "the company's own document; its address is under MB222 in retro/README.md, 'MBG'",
+   "supports": "Q3 2024 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q3/mercedes-benz-factsheet-q3-2024.pdf"
+  },
+  "MB223": {
+   "published": "2024-10-28",
+   "release_time": "released 2024-10-25, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Interim Report Q3 2024",
+   "url": "the company's own document; its address is under MB223 in retro/README.md, 'MBG'",
+   "supports": "Q3 2024 figures; the outlook in words",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q3/mercedes-benz-interim-report-q3-2024.pdf"
+  },
+  "MB224": {
+   "published": "2025-02-21",
+   "release_time": "released 2025-02-20, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the 2024 results",
+   "url": "the company's own document; its address is under MB224 in retro/README.md, 'MBG'",
+   "supports": "2024 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/mastering-transformation-mercedes-benz-lays-out-its-roadmap-for-profitable-growth/"
+  },
+  "MB225": {
+   "published": "2025-02-21",
+   "release_time": "released 2025-02-20, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q4 and full year 2024",
+   "url": "the company's own document; its address is under MB225 in retro/README.md, 'MBG'",
+   "supports": "Q4 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter 2024; the year 2024",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/geschaeftsberichte/mercedes-benz/mercedes-benz-factsheet-q4-2024.pdf"
+  },
+  "MB226": {
+   "published": "2025-03-12",
+   "release_time": "authorised for publication on 2025-03-11, no hour printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Annual Report 2024",
+   "url": "the company's own document; its address is under MB226 in retro/README.md, 'MBG'",
+   "supports": "the company's words on its markets and on the live themes",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/annual-report/mercedes-benz/mercedes-benz-annual-report-2024-incl-combined-management-report-mbg-ag.pdf"
+  },
+  "MB227": {
+   "published": "2025-05-02",
+   "release_time": "released 2025-04-30, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the Q1 2025 results",
+   "url": "the company's own document; its address is under MB227 in retro/README.md, 'MBG'",
+   "supports": "Q1 2025 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/mercedes-benz-group-delivers-solid-q1-results-in-a-dynamic-market-environment/"
+  },
+  "MB228": {
+   "published": "2025-05-02",
+   "release_time": "released 2025-04-30, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q1 2025",
+   "url": "the company's own document; its address is under MB228 in retro/README.md, 'MBG'",
+   "supports": "Q1 2025 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q1/mercedes-benz-fact-sheet-q1-2025.pdf"
+  },
+  "MB229": {
+   "published": "2025-05-02",
+   "release_time": "released 2025-04-30, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Interim Report Q1 2025",
+   "url": "the company's own document; its address is under MB229 in retro/README.md, 'MBG'",
+   "supports": "Q1 2025 figures; the outlook in words",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q1/mercedes-benz-interim-report-q1-2025.pdf"
+  },
+  "MB230": {
+   "published": "2025-07-31",
+   "release_time": "released 2025-07-30, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the Q2 2025 results",
+   "url": "the company's own document; its address is under MB230 in retro/README.md, 'MBG'",
+   "supports": "Q2 2025 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/mercedes-benz-group-posts-robust-h1-results-as-efficiency-measures-gain-traction/"
+  },
+  "MB231": {
+   "published": "2025-07-31",
+   "release_time": "released 2025-07-30, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q2 2025",
+   "url": "the company's own document; its address is under MB231 in retro/README.md, 'MBG'",
+   "supports": "Q2 2025 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q2/mercedes-benz-fact-sheet-q2-2025.pdf"
+  },
+  "MB232": {
+   "published": "2025-07-31",
+   "release_time": "released 2025-07-30, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Interim Report Q2 2025",
+   "url": "the company's own document; its address is under MB232 in retro/README.md, 'MBG'",
+   "supports": "Q2 2025 figures; the outlook in words",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q2/mercedes-benz-interim-report-q2-2025.pdf"
+  },
+  "MB233": {
+   "published": "2025-10-30",
+   "release_time": "released 2025-10-29, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the Q3 2025 results",
+   "url": "the company's own document; its address is under MB233 in retro/README.md, 'MBG'",
+   "supports": "Q3 2025 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/mercedes-benz-group-third-quarter-results-in-line-with-full-year-guidance/"
+  },
+  "MB234": {
+   "published": "2025-10-30",
+   "release_time": "released 2025-10-29, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q3 2025",
+   "url": "the company's own document; its address is under MB234 in retro/README.md, 'MBG'",
+   "supports": "Q3 2025 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q3/mercedes-benz-fact-sheet-q3-2025.pdf"
+  },
+  "MB235": {
+   "published": "2025-10-30",
+   "release_time": "released 2025-10-29, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Interim Report Q3 2025",
+   "url": "the company's own document; its address is under MB235 in retro/README.md, 'MBG'",
+   "supports": "Q3 2025 figures; the outlook in words",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q3/mercedes-benz-interim-report-q3-2025.pdf"
+  },
+  "MB236": {
+   "published": "2026-02-13",
+   "release_time": "released 2026-02-12, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the 2025 results",
+   "url": "the company's own document; its address is under MB236 in retro/README.md, 'MBG'",
+   "supports": "2025 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/mercedes-benz-group-ag-solid-cash-generation-and-shareholder-returns-in-2025-as-product-launch-campaign-gains-traction/"
+  },
+  "MB237": {
+   "published": "2026-02-13",
+   "release_time": "released 2026-02-12, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q4 and full year 2025",
+   "url": "the company's own document; its address is under MB237 in retro/README.md, 'MBG'",
+   "supports": "Q4 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter 2025; the year 2025",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/geschaeftsberichte/mercedes-benz/mercedes-benz-factsheet-q4-2025.pdf"
+  },
+  "MB238": {
+   "published": "2026-03-04",
+   "release_time": "authorised for publication on 2026-03-03, no hour printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Annual Report 2025",
+   "url": "the company's own document; its address is under MB238 in retro/README.md, 'MBG'",
+   "supports": "the company's words on its markets and on the live themes",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/annual-report/mercedes-benz/mercedes-benz-annual-report-2025-incl-combined-management-report-mbg-ag.pdf"
+  },
+  "MB239": {
+   "published": "2026-04-30",
+   "release_time": "released 2026-04-29, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q1 2026",
+   "url": "the company's own document; its address is under MB239 in retro/README.md, 'MBG'",
+   "supports": "Q1 2026 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q1/mercedes-benz-fact-sheet-q1-2026.pdf"
+  },
+  "MB240": {
+   "published": "2026-04-30",
+   "release_time": "released 2026-04-29, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Interim Report Q1 2026",
+   "url": "the company's own document; its address is under MB240 in retro/README.md, 'MBG'",
+   "supports": "Q1 2026 figures; the outlook in words",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q1/mercedes-benz-interim-report-q1-2026.pdf"
+  },
+  "MB241": {
+   "published": "2026-07-29",
+   "release_time": "released 2026-07-28, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the Q2 2026 results",
+   "url": "the company's own document; its address is under MB241 in retro/README.md, 'MBG'",
+   "supports": "Q2 2026 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/advancing-its-product-launch-programme-mercedes-benz-cars-performs-in-line-with-guidance-strong-earnings-at-financial-services-and-vans-full-year-outlook-confirmed/"
+  },
+  "MB242": {
+   "published": "2026-07-29",
+   "release_time": "released 2026-07-28, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q2 2026",
+   "url": "the company's own document; its address is under MB242 in retro/README.md, 'MBG'",
+   "supports": "Q2 2026 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q2/mercedes-benz-fact-sheet-q2-2026.pdf"
+  },
+  "MB243": {
+   "published": "2026-07-29",
+   "release_time": "released 2026-07-28, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Interim Report Q2 2026",
+   "url": "the company's own document; its address is under MB243 in retro/README.md, 'MBG'",
+   "supports": "Q2 2026 figures; the outlook in words",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q2/mercedes-benz-interim-report-q2-2026.pdf"
+  },
+  "MB244": {
+   "published": "2026-10-27",
+   "release_time": "released 2026-10-27 09:58 Stuttgart time: public by that day's Xetra close",
+   "title": "Mercedes-Benz Group ad hoc release of 2026-10-27",
+   "url": "the company's own document; its address is under MB244 in retro/README.md, 'MBG'",
+   "supports": "preliminary Q3 2026 figures; the 2026 outlook lowered, in words",
+   "hosted_at": "https://group.mercedes-benz.com/investors/reports-news/ad-hoc/adhoc-release-453568.html"
+  },
+  "MB245": {
+   "published": "2026-10-29",
+   "release_time": "released 2026-10-28, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group release of the Q3 2026 results",
+   "url": "the company's own document; its address is under MB245 in retro/README.md, 'MBG'",
+   "supports": "Q3 2026 results: the outlook in words",
+   "hosted_at": "https://media.mercedes-benz.it/mercedes-benz-group-reports-q3-ebit-of-177-billion-supported-by-financial-services-and-vans-record-bev-sales-and-continued-product-momentum/"
+  },
+  "MB246": {
+   "published": "2026-10-29",
+   "release_time": "released 2026-10-28, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Fact Sheet Q3 2026",
+   "url": "the company's own document; its address is under MB246 in retro/README.md, 'MBG'",
+   "supports": "Q3 2026 unit sales, revenue, EBIT, earnings per share and shares, with the year-ago quarter",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/berichte/zwischenberichte/q3/mercedes-benz-fact-sheet-q3-2026.pdf"
+  },
+  "MB247": {
+   "published": "2026-10-29",
+   "release_time": "released 2026-10-28, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group Interim Report Q3 2026",
+   "url": "the company's own document; its address is under MB247 in retro/README.md, 'MBG'",
+   "supports": "Q3 2026 figures; the outlook in words",
+   "hosted_at": "https://group.mercedes-benz.com/documents/investors/reports/interim-reports/q3/mercedes-benz-interim-report-q3-2026.pdf"
+  },
+  "MB248": {
+   "published": "2023-02-20",
+   "release_time": "released 2023-02-17, no hour of the release printed: it counts from the next Xetra trading day",
+   "title": "Mercedes-Benz Group presentation of the 2022 results",
+   "url": "the company's own document; its address is under MB248 in retro/README.md, 'MBG'",
+   "supports": "2022 earnings per share, EBIT and the car division's figures",
+   "hosted_at": "https://group.mercedes-benz.com/dokumente/investoren/praesentationen/mercedes-benz-ir-capitalmarketpresentation-fy-2022.pdf"
   }
  },
  "history_vintages": [
@@ -4710,6 +5239,1026 @@
    ],
    "groups_basis": "FY20 revenue by division (fact sheet of the 2020 results)",
    "why": "the Annual Report 2020 calls the development of automotive markets 'strongly affected by the cyclical situation of the global economy'",
+   "history_sources": [],
+   "pe_window_start": null,
+   "normalization": "basic earnings per share from continuing operations: under IFRS; 2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published"
+  },
+  {
+   "published": "2022-02-25",
+   "sources": [
+    "MB185",
+    "MB186"
+   ],
+   "company": "Mercedes-Benz Group AG",
+   "exchange": "Xetra",
+   "listed_symbol": "MBG",
+   "fy_label": "FY21",
+   "business_line": "premium cars and vans and vehicle finance",
+   "eps_normalized": {
+    "2012": 6.02,
+    "2013": 6.4,
+    "2014": 6.51,
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2020": 3.42,
+    "2021": 10.0
+   },
+   "eps_as_reported": {
+    "2012": 6.02,
+    "2013": 6.4,
+    "2014": 6.51,
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2019": 2.22,
+    "2020": 3.42,
+    "2021": 10.0
+   },
+   "excluded_years": {
+    "2019": {
+     "note": "2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published",
+     "source": "MB146"
+    }
+   },
+   "revenue_eur_b": {
+    "2012": 114.297,
+    "2013": 117.982,
+    "2014": 129.872,
+    "2015": 149.467,
+    "2016": 153.261,
+    "2017": 164.154,
+    "2018": 167.362,
+    "2019": 172.745,
+    "2020": 121.778,
+    "2021": 133.893
+   },
+   "revenue_label": "revenue",
+   "shares_m": {
+    "2012": 1066.8,
+    "2013": 1068.8,
+    "2014": 1069.8,
+    "2015": 1069.8,
+    "2016": 1069.8,
+    "2017": 1069.8,
+    "2018": 1069.8,
+    "2019": 1069.8,
+    "2020": 1069.8,
+    "2021": 1069.8
+   },
+   "margin_signal_name": "Group EBIT margin change",
+   "prev_fy_ebit_margin": 11.97,
+   "prev_fy_ebit_margin_note": "FY21 EBIT €16,028M / revenue €133,893M",
+   "prev_fy_revenue_growth": 9.9,
+   "prev_fy_cars_pct": -5.1,
+   "prev_fy_trucks_pct": null,
+   "tax_rate": 0.3106,
+   "tax_note": "FY21: 1 less net profit €11,050M / EBIT €16,028M (tax, interest)",
+   "fcf_label": "FY21",
+   "fcf_b": 7.88,
+   "fcf_note": "free cash flow of the industrial business, 2021",
+   "cash_b": 23.182,
+   "dividend_annual": 5.0,
+   "dividend_note": "the FY2021 dividend proposed on 2022-02-24",
+   "cash_return_text": "a dividend raised from €1.35 for 2020, about €0.70 of it for the truck business's share",
+   "groups": [
+    [
+     "Mercedes-Benz Cars & Vans",
+     109.648,
+     11.2
+    ],
+    [
+     "Mercedes-Benz Mobility",
+     27.941,
+     0.9
+    ]
+   ],
+   "groups_basis": "FY21 revenue by division (fact sheet of the 2021 results)",
+   "why": "the Annual Report 2020 calls the development of automotive markets 'strongly affected by the cyclical situation of the global economy'",
+   "history_sources": [],
+   "pe_window_start": null,
+   "normalization": "basic earnings per share from continuing operations: under IFRS; 2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published"
+  },
+  {
+   "published": "2022-03-14",
+   "sources": [
+    "MB186",
+    "MB187"
+   ],
+   "company": "Mercedes-Benz Group AG",
+   "exchange": "Xetra",
+   "listed_symbol": "MBG",
+   "fy_label": "FY21",
+   "business_line": "premium cars and vans and vehicle finance",
+   "eps_normalized": {
+    "2012": 6.02,
+    "2013": 6.4,
+    "2014": 6.51,
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2020": 3.42,
+    "2021": 10.0
+   },
+   "eps_as_reported": {
+    "2012": 6.02,
+    "2013": 6.4,
+    "2014": 6.51,
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2019": 2.22,
+    "2020": 3.42,
+    "2021": 10.0
+   },
+   "excluded_years": {
+    "2019": {
+     "note": "2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published",
+     "source": "MB146"
+    }
+   },
+   "revenue_eur_b": {
+    "2012": 114.297,
+    "2013": 117.982,
+    "2014": 129.872,
+    "2015": 149.467,
+    "2016": 153.261,
+    "2017": 164.154,
+    "2018": 167.362,
+    "2019": 172.745,
+    "2020": 121.778,
+    "2021": 133.893
+   },
+   "revenue_label": "revenue",
+   "shares_m": {
+    "2012": 1066.8,
+    "2013": 1068.8,
+    "2014": 1069.8,
+    "2015": 1069.8,
+    "2016": 1069.8,
+    "2017": 1069.8,
+    "2018": 1069.8,
+    "2019": 1069.8,
+    "2020": 1069.8,
+    "2021": 1069.8
+   },
+   "margin_signal_name": "Group EBIT margin change",
+   "prev_fy_ebit_margin": 11.97,
+   "prev_fy_ebit_margin_note": "FY21 EBIT €16,028M / revenue €133,893M",
+   "prev_fy_revenue_growth": 9.9,
+   "prev_fy_cars_pct": -5.1,
+   "prev_fy_trucks_pct": null,
+   "tax_rate": 0.3106,
+   "tax_note": "FY21: 1 less net profit €11,050M / EBIT €16,028M (tax, interest)",
+   "fcf_label": "FY21",
+   "fcf_b": 7.88,
+   "fcf_note": "free cash flow of the industrial business, 2021",
+   "cash_b": 23.182,
+   "dividend_annual": 5.0,
+   "dividend_note": "the FY2021 dividend proposed on 2022-02-24",
+   "cash_return_text": "a dividend raised from €1.35 for 2020, about €0.70 of it for the truck business's share",
+   "groups": [
+    [
+     "Mercedes-Benz Cars & Vans",
+     109.648,
+     11.2
+    ],
+    [
+     "Mercedes-Benz Mobility",
+     27.941,
+     0.9
+    ]
+   ],
+   "groups_basis": "FY21 revenue by division (fact sheet of the 2021 results)",
+   "why": "the Annual Report 2021 calls the development of automotive markets 'strongly affected by the cyclical situation of the global economy'",
+   "history_sources": [],
+   "pe_window_start": null,
+   "normalization": "basic earnings per share from continuing operations: under IFRS; 2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published"
+  },
+  {
+   "published": "2023-02-20",
+   "sources": [
+    "MB198",
+    "MB248"
+   ],
+   "company": "Mercedes-Benz Group AG",
+   "exchange": "Xetra",
+   "listed_symbol": "MBG",
+   "fy_label": "FY22",
+   "business_line": "premium cars and vans and vehicle finance",
+   "eps_normalized": {
+    "2013": 6.4,
+    "2014": 6.51,
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55
+   },
+   "eps_as_reported": {
+    "2013": 6.4,
+    "2014": 6.51,
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2019": 2.22,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55
+   },
+   "excluded_years": {
+    "2019": {
+     "note": "2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published",
+     "source": "MB146"
+    }
+   },
+   "revenue_eur_b": {
+    "2013": 117.982,
+    "2014": 129.872,
+    "2015": 149.467,
+    "2016": 153.261,
+    "2017": 164.154,
+    "2018": 167.362,
+    "2019": 172.745,
+    "2020": 121.778,
+    "2021": 133.893,
+    "2022": 150.0
+   },
+   "revenue_label": "revenue",
+   "shares_m": {
+    "2013": 1068.8,
+    "2014": 1069.8,
+    "2015": 1069.8,
+    "2016": 1069.8,
+    "2017": 1069.8,
+    "2018": 1069.8,
+    "2019": 1069.8,
+    "2020": 1069.8,
+    "2021": 1069.8,
+    "2022": 1069.8
+   },
+   "margin_signal_name": "Group EBIT margin change",
+   "prev_fy_ebit_margin": 13.64,
+   "prev_fy_ebit_margin_note": "FY22 EBIT €20,458M / revenue €150,000M",
+   "prev_fy_revenue_growth": 12.0,
+   "prev_fy_cars_pct": 5.0,
+   "prev_fy_trucks_pct": null,
+   "tax_rate": 0.2766,
+   "tax_note": "FY22: 1 less net profit €14,800M / EBIT €20,458M (tax, interest)",
+   "fcf_label": "FY22",
+   "fcf_b": 8.1,
+   "fcf_note": "free cash flow of the industrial business, 2022",
+   "cash_b": null,
+   "dividend_annual": 5.2,
+   "dividend_note": "the FY2022 dividend proposed on 2023-02-17",
+   "cash_return_text": "a dividend raised from €5.00 for 2021 and a buyback of up to €4B over two years",
+   "groups": [
+    [
+     "Mercedes-Benz Cars",
+     111.6,
+     15.4
+    ],
+    [
+     "Mercedes-Benz Vans",
+     17.2,
+     16.7
+    ],
+    [
+     "Mobility, net of the rest",
+     21.2,
+     -5.6
+    ]
+   ],
+   "groups_basis": "FY22 revenue by division (presentation of the 2022 results)",
+   "why": "the Annual Report 2021 calls the development of automotive markets 'strongly affected by the cyclical situation of the global economy'",
+   "history_sources": [],
+   "pe_window_start": null,
+   "normalization": "basic earnings per share from continuing operations: under IFRS; 2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published"
+  },
+  {
+   "published": "2023-03-14",
+   "sources": [
+    "MB199",
+    "MB200"
+   ],
+   "company": "Mercedes-Benz Group AG",
+   "exchange": "Xetra",
+   "listed_symbol": "MBG",
+   "fy_label": "FY22",
+   "business_line": "premium cars and vans and vehicle finance",
+   "eps_normalized": {
+    "2013": 6.4,
+    "2014": 6.51,
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55
+   },
+   "eps_as_reported": {
+    "2013": 6.4,
+    "2014": 6.51,
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2019": 2.22,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55
+   },
+   "excluded_years": {
+    "2019": {
+     "note": "2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published",
+     "source": "MB146"
+    }
+   },
+   "revenue_eur_b": {
+    "2013": 117.982,
+    "2014": 129.872,
+    "2015": 149.467,
+    "2016": 153.261,
+    "2017": 164.154,
+    "2018": 167.362,
+    "2019": 172.745,
+    "2020": 121.778,
+    "2021": 133.893,
+    "2022": 150.017
+   },
+   "revenue_label": "revenue",
+   "shares_m": {
+    "2013": 1068.8,
+    "2014": 1069.8,
+    "2015": 1069.8,
+    "2016": 1069.8,
+    "2017": 1069.8,
+    "2018": 1069.8,
+    "2019": 1069.8,
+    "2020": 1069.8,
+    "2021": 1069.8,
+    "2022": 1069.8
+   },
+   "margin_signal_name": "Group EBIT margin change",
+   "prev_fy_ebit_margin": 13.64,
+   "prev_fy_ebit_margin_note": "FY22 EBIT €20,458M / revenue €150,017M",
+   "prev_fy_revenue_growth": 12.0,
+   "prev_fy_cars_pct": 5.0,
+   "prev_fy_trucks_pct": null,
+   "tax_rate": 0.2761,
+   "tax_note": "FY22: 1 less net profit €14,809M / EBIT €20,458M (tax, interest)",
+   "fcf_label": "FY22",
+   "fcf_b": 8.128,
+   "fcf_note": "free cash flow of the industrial business, 2022",
+   "cash_b": 17.679,
+   "dividend_annual": 5.2,
+   "dividend_note": "the FY2022 dividend proposed on 2023-02-17",
+   "cash_return_text": "a dividend raised from €5.00 for 2021 and a buyback of up to €4B over two years",
+   "groups": [
+    [
+     "Mercedes-Benz Cars",
+     111.601,
+     15.4
+    ],
+    [
+     "Mercedes-Benz Vans",
+     17.217,
+     16.8
+    ],
+    [
+     "Mercedes-Benz Mobility",
+     26.954,
+     -3.5
+    ]
+   ],
+   "groups_basis": "FY22 revenue by division (fact sheet of the 2022 results)",
+   "why": "the Annual Report 2022 calls the development of automotive markets 'strongly affected by the cyclical situation of the global economy'",
+   "history_sources": [],
+   "pe_window_start": null,
+   "normalization": "basic earnings per share from continuing operations: under IFRS; 2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published"
+  },
+  {
+   "published": "2024-02-23",
+   "sources": [
+    "MB212",
+    "MB213"
+   ],
+   "company": "Mercedes-Benz Group AG",
+   "exchange": "Xetra",
+   "listed_symbol": "MBG",
+   "fy_label": "FY23",
+   "business_line": "premium cars and vans and vehicle finance",
+   "eps_normalized": {
+    "2014": 6.51,
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55,
+    "2023": 13.46
+   },
+   "eps_as_reported": {
+    "2014": 6.51,
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2019": 2.22,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55,
+    "2023": 13.46
+   },
+   "excluded_years": {
+    "2019": {
+     "note": "2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published",
+     "source": "MB146"
+    }
+   },
+   "revenue_eur_b": {
+    "2014": 129.872,
+    "2015": 149.467,
+    "2016": 153.261,
+    "2017": 164.154,
+    "2018": 167.362,
+    "2019": 172.745,
+    "2020": 121.778,
+    "2021": 133.893,
+    "2022": 150.017,
+    "2023": 153.218
+   },
+   "revenue_label": "revenue",
+   "shares_m": {
+    "2014": 1069.8,
+    "2015": 1069.8,
+    "2016": 1069.8,
+    "2017": 1069.8,
+    "2018": 1069.8,
+    "2019": 1069.8,
+    "2020": 1069.8,
+    "2021": 1069.8,
+    "2022": 1069.8,
+    "2023": 1059.6
+   },
+   "margin_signal_name": "Group EBIT margin change",
+   "prev_fy_ebit_margin": 12.83,
+   "prev_fy_ebit_margin_note": "FY23 EBIT €19,660M / revenue €153,218M",
+   "prev_fy_revenue_growth": 2.1,
+   "prev_fy_cars_pct": 0.2,
+   "prev_fy_trucks_pct": null,
+   "tax_rate": 0.2609,
+   "tax_note": "FY23: 1 less net profit €14,531M / EBIT €19,660M (tax, interest)",
+   "fcf_label": "FY23",
+   "fcf_b": 11.316,
+   "fcf_note": "free cash flow of the industrial business, 2023",
+   "cash_b": 15.972,
+   "dividend_annual": 5.3,
+   "dividend_note": "the FY2023 dividend proposed on 2024-02-22",
+   "cash_return_text": "a dividend raised from €5.20 for 2022 and a further buyback of up to €3B",
+   "groups": [
+    [
+     "Mercedes-Benz Cars",
+     112.756,
+     1.0
+    ],
+    [
+     "Mercedes-Benz Vans",
+     20.288,
+     17.8
+    ],
+    [
+     "Mercedes-Benz Mobility",
+     26.718,
+     -0.9
+    ]
+   ],
+   "groups_basis": "FY23 revenue by division (fact sheet of the 2023 results)",
+   "why": "the Annual Report 2022 calls the development of automotive markets 'strongly affected by the cyclical situation of the global economy'",
+   "history_sources": [],
+   "pe_window_start": null,
+   "normalization": "basic earnings per share from continuing operations: under IFRS; 2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published"
+  },
+  {
+   "published": "2024-03-18",
+   "sources": [
+    "MB213",
+    "MB214"
+   ],
+   "company": "Mercedes-Benz Group AG",
+   "exchange": "Xetra",
+   "listed_symbol": "MBG",
+   "fy_label": "FY23",
+   "business_line": "premium cars and vans and vehicle finance",
+   "eps_normalized": {
+    "2014": 6.51,
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55,
+    "2023": 13.46
+   },
+   "eps_as_reported": {
+    "2014": 6.51,
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2019": 2.22,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55,
+    "2023": 13.46
+   },
+   "excluded_years": {
+    "2019": {
+     "note": "2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published",
+     "source": "MB146"
+    }
+   },
+   "revenue_eur_b": {
+    "2014": 129.872,
+    "2015": 149.467,
+    "2016": 153.261,
+    "2017": 164.154,
+    "2018": 167.362,
+    "2019": 172.745,
+    "2020": 121.778,
+    "2021": 133.893,
+    "2022": 150.017,
+    "2023": 153.218
+   },
+   "revenue_label": "revenue",
+   "shares_m": {
+    "2014": 1069.8,
+    "2015": 1069.8,
+    "2016": 1069.8,
+    "2017": 1069.8,
+    "2018": 1069.8,
+    "2019": 1069.8,
+    "2020": 1069.8,
+    "2021": 1069.8,
+    "2022": 1069.8,
+    "2023": 1059.6
+   },
+   "margin_signal_name": "Group EBIT margin change",
+   "prev_fy_ebit_margin": 12.83,
+   "prev_fy_ebit_margin_note": "FY23 EBIT €19,660M / revenue €153,218M",
+   "prev_fy_revenue_growth": 2.1,
+   "prev_fy_cars_pct": 0.2,
+   "prev_fy_trucks_pct": null,
+   "tax_rate": 0.2609,
+   "tax_note": "FY23: 1 less net profit €14,531M / EBIT €19,660M (tax, interest)",
+   "fcf_label": "FY23",
+   "fcf_b": 11.316,
+   "fcf_note": "free cash flow of the industrial business, 2023",
+   "cash_b": 15.972,
+   "dividend_annual": 5.3,
+   "dividend_note": "the FY2023 dividend proposed on 2024-02-22",
+   "cash_return_text": "a dividend raised from €5.20 for 2022 and a further buyback of up to €3B",
+   "groups": [
+    [
+     "Mercedes-Benz Cars",
+     112.756,
+     1.0
+    ],
+    [
+     "Mercedes-Benz Vans",
+     20.288,
+     17.8
+    ],
+    [
+     "Mercedes-Benz Mobility",
+     26.718,
+     -0.9
+    ]
+   ],
+   "groups_basis": "FY23 revenue by division (fact sheet of the 2023 results)",
+   "why": "the Annual Report 2023 calls the development of automotive markets 'strongly affected by the cyclical situation of the global economy'",
+   "history_sources": [],
+   "pe_window_start": null,
+   "normalization": "basic earnings per share from continuing operations: under IFRS; 2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published"
+  },
+  {
+   "published": "2025-02-21",
+   "sources": [
+    "MB224",
+    "MB225"
+   ],
+   "company": "Mercedes-Benz Group AG",
+   "exchange": "Xetra",
+   "listed_symbol": "MBG",
+   "fy_label": "FY24",
+   "business_line": "premium cars and vans and vehicle finance",
+   "eps_normalized": {
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55,
+    "2023": 13.46,
+    "2024": 10.19
+   },
+   "eps_as_reported": {
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2019": 2.22,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55,
+    "2023": 13.46,
+    "2024": 10.19
+   },
+   "excluded_years": {
+    "2019": {
+     "note": "2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published",
+     "source": "MB146"
+    }
+   },
+   "revenue_eur_b": {
+    "2015": 149.467,
+    "2016": 153.261,
+    "2017": 164.154,
+    "2018": 167.362,
+    "2019": 172.745,
+    "2020": 121.778,
+    "2021": 133.893,
+    "2022": 150.017,
+    "2023": 152.39,
+    "2024": 145.594
+   },
+   "revenue_label": "revenue",
+   "shares_m": {
+    "2015": 1069.8,
+    "2016": 1069.8,
+    "2017": 1069.8,
+    "2018": 1069.8,
+    "2019": 1069.8,
+    "2020": 1069.8,
+    "2021": 1069.8,
+    "2022": 1069.8,
+    "2023": 1059.6,
+    "2024": 1002.0
+   },
+   "margin_signal_name": "Group EBIT margin change",
+   "prev_fy_ebit_margin": 9.34,
+   "prev_fy_ebit_margin_note": "FY24 EBIT €13,599M / revenue €145,594M",
+   "prev_fy_revenue_growth": -4.5,
+   "prev_fy_cars_pct": -3.0,
+   "prev_fy_trucks_pct": null,
+   "tax_rate": 0.2346,
+   "tax_note": "FY24: 1 less net profit €10,409M / EBIT €13,599M (tax, interest)",
+   "fcf_label": "FY24",
+   "fcf_b": 9.152,
+   "fcf_note": "free cash flow of the industrial business, 2024",
+   "cash_b": 14.516,
+   "dividend_annual": 4.3,
+   "dividend_note": "the FY2024 dividend proposed on 2025-02-20",
+   "cash_return_text": "a dividend cut from €5.30 for 2023 and a new buyback programme of up to €5B in up to 24 months",
+   "groups": [
+    [
+     "Mercedes-Benz Cars",
+     107.761,
+     -4.4
+    ],
+    [
+     "Mercedes-Benz Vans",
+     19.32,
+     -4.8
+    ],
+    [
+     "Mercedes-Benz Mobility",
+     25.083,
+     -1.9
+    ]
+   ],
+   "groups_basis": "FY24 revenue by division (fact sheet of the 2024 results)",
+   "why": "the Annual Report 2023 calls the development of automotive markets 'strongly affected by the cyclical situation of the global economy'",
+   "history_sources": [],
+   "pe_window_start": null,
+   "normalization": "basic earnings per share from continuing operations: under IFRS; 2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published"
+  },
+  {
+   "published": "2025-03-12",
+   "sources": [
+    "MB225",
+    "MB226"
+   ],
+   "company": "Mercedes-Benz Group AG",
+   "exchange": "Xetra",
+   "listed_symbol": "MBG",
+   "fy_label": "FY24",
+   "business_line": "premium cars and vans and vehicle finance",
+   "eps_normalized": {
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55,
+    "2023": 13.46,
+    "2024": 10.19
+   },
+   "eps_as_reported": {
+    "2015": 7.87,
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2019": 2.22,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55,
+    "2023": 13.46,
+    "2024": 10.19
+   },
+   "excluded_years": {
+    "2019": {
+     "note": "2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published",
+     "source": "MB146"
+    }
+   },
+   "revenue_eur_b": {
+    "2015": 149.467,
+    "2016": 153.261,
+    "2017": 164.154,
+    "2018": 167.362,
+    "2019": 172.745,
+    "2020": 121.778,
+    "2021": 133.893,
+    "2022": 150.017,
+    "2023": 152.39,
+    "2024": 145.594
+   },
+   "revenue_label": "revenue",
+   "shares_m": {
+    "2015": 1069.8,
+    "2016": 1069.8,
+    "2017": 1069.8,
+    "2018": 1069.8,
+    "2019": 1069.8,
+    "2020": 1069.8,
+    "2021": 1069.8,
+    "2022": 1069.8,
+    "2023": 1059.6,
+    "2024": 1002.0
+   },
+   "margin_signal_name": "Group EBIT margin change",
+   "prev_fy_ebit_margin": 9.34,
+   "prev_fy_ebit_margin_note": "FY24 EBIT €13,599M / revenue €145,594M",
+   "prev_fy_revenue_growth": -4.5,
+   "prev_fy_cars_pct": -3.0,
+   "prev_fy_trucks_pct": null,
+   "tax_rate": 0.2346,
+   "tax_note": "FY24: 1 less net profit €10,409M / EBIT €13,599M (tax, interest)",
+   "fcf_label": "FY24",
+   "fcf_b": 9.152,
+   "fcf_note": "free cash flow of the industrial business, 2024",
+   "cash_b": 14.516,
+   "dividend_annual": 4.3,
+   "dividend_note": "the FY2024 dividend proposed on 2025-02-20",
+   "cash_return_text": "a dividend cut from €5.30 for 2023 and a new buyback programme of up to €5B in up to 24 months",
+   "groups": [
+    [
+     "Mercedes-Benz Cars",
+     107.761,
+     -4.4
+    ],
+    [
+     "Mercedes-Benz Vans",
+     19.32,
+     -4.8
+    ],
+    [
+     "Mercedes-Benz Mobility",
+     25.083,
+     -1.9
+    ]
+   ],
+   "groups_basis": "FY24 revenue by division (fact sheet of the 2024 results)",
+   "why": "the Annual Report 2024 calls the development of automotive markets 'strongly affected by the cyclical situation of the global economy'",
+   "history_sources": [],
+   "pe_window_start": null,
+   "normalization": "basic earnings per share from continuing operations: under IFRS; 2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published"
+  },
+  {
+   "published": "2026-02-13",
+   "sources": [
+    "MB236",
+    "MB237"
+   ],
+   "company": "Mercedes-Benz Group AG",
+   "exchange": "Xetra",
+   "listed_symbol": "MBG",
+   "fy_label": "FY25",
+   "business_line": "premium cars and vans and vehicle finance",
+   "eps_normalized": {
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55,
+    "2023": 13.46,
+    "2024": 10.19,
+    "2025": 5.34
+   },
+   "eps_as_reported": {
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2019": 2.22,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55,
+    "2023": 13.46,
+    "2024": 10.19,
+    "2025": 5.34
+   },
+   "excluded_years": {
+    "2019": {
+     "note": "2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published",
+     "source": "MB146"
+    }
+   },
+   "revenue_eur_b": {
+    "2016": 153.261,
+    "2017": 164.154,
+    "2018": 167.362,
+    "2019": 172.745,
+    "2020": 121.778,
+    "2021": 133.893,
+    "2022": 150.017,
+    "2023": 152.39,
+    "2024": 145.594,
+    "2025": 132.214
+   },
+   "revenue_label": "revenue",
+   "shares_m": {
+    "2016": 1069.8,
+    "2017": 1069.8,
+    "2018": 1069.8,
+    "2019": 1069.8,
+    "2020": 1069.8,
+    "2021": 1069.8,
+    "2022": 1069.8,
+    "2023": 1059.6,
+    "2024": 1002.0,
+    "2025": 962.4
+   },
+   "margin_signal_name": "Group EBIT margin change",
+   "prev_fy_ebit_margin": 4.4,
+   "prev_fy_ebit_margin_note": "FY25 EBIT €5,820M / revenue €132,214M",
+   "prev_fy_revenue_growth": -9.2,
+   "prev_fy_cars_pct": -9.2,
+   "prev_fy_trucks_pct": null,
+   "tax_rate": 0.084,
+   "tax_note": "FY25: 1 less net profit €5,331M / EBIT €5,820M (tax, interest)",
+   "fcf_label": "FY25",
+   "fcf_b": 5.414,
+   "fcf_note": "free cash flow of the industrial business, 2025",
+   "cash_b": 12.276,
+   "dividend_annual": 3.5,
+   "dividend_note": "the FY2025 dividend proposed on 2026-02-12",
+   "cash_return_text": "a dividend cut from €4.30 for 2024",
+   "groups": [
+    [
+     "Mercedes-Benz Cars",
+     96.407,
+     -10.5
+    ],
+    [
+     "Mercedes-Benz Vans",
+     17.148,
+     -11.2
+    ],
+    [
+     "Mercedes-Benz Financial Services",
+     24.625,
+     -1.8
+    ]
+   ],
+   "groups_basis": "FY25 revenue by division (fact sheet of the 2025 results)",
+   "why": "the Annual Report 2024 calls the development of automotive markets 'strongly affected by the cyclical situation of the global economy'",
+   "history_sources": [],
+   "pe_window_start": null,
+   "normalization": "basic earnings per share from continuing operations: under IFRS; 2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published"
+  },
+  {
+   "published": "2026-03-04",
+   "sources": [
+    "MB237",
+    "MB238"
+   ],
+   "company": "Mercedes-Benz Group AG",
+   "exchange": "Xetra",
+   "listed_symbol": "MBG",
+   "fy_label": "FY25",
+   "business_line": "premium cars and vans and vehicle finance",
+   "eps_normalized": {
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55,
+    "2023": 13.46,
+    "2024": 10.19,
+    "2025": 5.34
+   },
+   "eps_as_reported": {
+    "2016": 7.97,
+    "2017": 9.61,
+    "2018": 6.78,
+    "2019": 2.22,
+    "2020": 3.42,
+    "2021": 10.0,
+    "2022": 13.55,
+    "2023": 13.46,
+    "2024": 10.19,
+    "2025": 5.34
+   },
+   "excluded_years": {
+    "2019": {
+     "note": "2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published",
+     "source": "MB146"
+    }
+   },
+   "revenue_eur_b": {
+    "2016": 153.261,
+    "2017": 164.154,
+    "2018": 167.362,
+    "2019": 172.745,
+    "2020": 121.778,
+    "2021": 133.893,
+    "2022": 150.017,
+    "2023": 152.39,
+    "2024": 145.594,
+    "2025": 132.214
+   },
+   "revenue_label": "revenue",
+   "shares_m": {
+    "2016": 1069.8,
+    "2017": 1069.8,
+    "2018": 1069.8,
+    "2019": 1069.8,
+    "2020": 1069.8,
+    "2021": 1069.8,
+    "2022": 1069.8,
+    "2023": 1059.6,
+    "2024": 1002.0,
+    "2025": 962.4
+   },
+   "margin_signal_name": "Group EBIT margin change",
+   "prev_fy_ebit_margin": 4.4,
+   "prev_fy_ebit_margin_note": "FY25 EBIT €5,820M / revenue €132,214M",
+   "prev_fy_revenue_growth": -9.2,
+   "prev_fy_cars_pct": -9.2,
+   "prev_fy_trucks_pct": null,
+   "tax_rate": 0.084,
+   "tax_note": "FY25: 1 less net profit €5,331M / EBIT €5,820M (tax, interest)",
+   "fcf_label": "FY25",
+   "fcf_b": 5.414,
+   "fcf_note": "free cash flow of the industrial business, 2025",
+   "cash_b": 12.276,
+   "dividend_annual": 3.5,
+   "dividend_note": "the FY2025 dividend proposed on 2026-02-12",
+   "cash_return_text": "a dividend cut from €4.30 for 2024",
+   "groups": [
+    [
+     "Mercedes-Benz Cars",
+     96.407,
+     -10.5
+    ],
+    [
+     "Mercedes-Benz Vans",
+     17.148,
+     -11.2
+    ],
+    [
+     "Mercedes-Benz Financial Services",
+     24.625,
+     -1.8
+    ]
+   ],
+   "groups_basis": "FY25 revenue by division (fact sheet of the 2025 results)",
+   "why": "the Annual Report 2025 calls the development of automotive markets 'strongly affected by the cyclical situation of the global economy'",
    "history_sources": [],
    "pe_window_start": null,
    "normalization": "basic earnings per share from continuing operations: under IFRS; 2019 leaves the history: the items the company lists (net -€5,963M before tax: diesel proceedings, Takata airbags, restructuring) take the €2.22 to under half of what it is without them, and no earnings per share without them is published"
@@ -8354,6 +9903,1175 @@
    "divisions_note": "EBIT Mercedes-Benz Cars & Vans €2,004M (€2,118M a year earlier), Daimler Trucks & Buses €482M (€541M), Group €3,579M (€3,070M)",
    "next_print": "Q4 2021 print (early 2022)",
    "ros_name": "Cars & Vans"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-25",
+   "source": "MB186",
+   "release": "published 2022-02-25",
+   "release_time": "released 2022-02-24, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     35240.0,
+     36684.0
+    ],
+    "ebit_m": [
+     4046.0,
+     4166.0
+    ],
+    "cars_revenue_m": [
+     29007.0,
+     30613.0
+    ],
+    "cars_ebit_m": [
+     4106.0,
+     3669.0
+    ],
+    "cars_units": [
+     511114.0,
+     600127.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 35.24,
+   "revenue_pct": -3.9,
+   "cars_pct": -14.8,
+   "trucks_pct": null,
+   "cars_ros": 14.16,
+   "cars_ros_bp": 217.0,
+   "ebit_margin": 11.48,
+   "ebit_margin_bp": 12.5,
+   "eps_q": 2.17,
+   "eps_q_prior": 3.01,
+   "shares_m": 1069.8,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": -3.9,
+   "lc_note": "revenue -3.9% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars & Vans €4,106M (€3,669M a year earlier), Group €4,046M (€4,166M)",
+   "next_print": "Q1 2022 print (spring 2022)",
+   "ros_name": "Cars & Vans"
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-28",
+   "source": "MB189",
+   "release": "published 2022-04-28",
+   "release_time": "released 2022-04-27, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     34858.0,
+     32882.0
+    ],
+    "ebit_m": [
+     5229.0,
+     4701.0
+    ],
+    "cars_revenue_m": [
+     25836.0,
+     23924.0
+    ],
+    "cars_ebit_m": [
+     4271.0,
+     3790.0
+    ],
+    "cars_units": [
+     487008.0,
+     538869.0
+    ],
+    "vans_ebit_m": [
+     348.0,
+     290.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 34.858,
+   "revenue_pct": 6.0,
+   "cars_pct": -9.6,
+   "trucks_pct": null,
+   "cars_ros": 16.53,
+   "cars_ros_bp": 68.9,
+   "ebit_margin": 15.0,
+   "ebit_margin_bp": 70.4,
+   "eps_q": 3.26,
+   "eps_q_prior": 3.18,
+   "shares_m": 1069.8,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": 6.0,
+   "lc_note": "revenue +6.0% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €4,271M (€3,790M a year earlier), Mercedes-Benz Vans €348M (€290M), Group €5,229M (€4,701M)",
+   "next_print": "Q2 2022 print (summer 2022)"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-28",
+   "source": "MB192",
+   "release": "published 2022-07-28",
+   "release_time": "released 2022-07-27, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     36440.0,
+     34124.0
+    ],
+    "ebit_m": [
+     4622.0,
+     4374.0
+    ],
+    "cars_revenue_m": [
+     26999.0,
+     24974.0
+    ],
+    "cars_ebit_m": [
+     3792.0,
+     3021.0
+    ],
+    "cars_units": [
+     487116.0,
+     521190.0
+    ],
+    "vans_ebit_m": [
+     382.0,
+     432.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 36.44,
+   "revenue_pct": 6.8,
+   "cars_pct": -6.5,
+   "trucks_pct": null,
+   "cars_ros": 14.04,
+   "cars_ros_bp": 194.8,
+   "ebit_margin": 12.68,
+   "ebit_margin_bp": -13.4,
+   "eps_q": 2.91,
+   "eps_q_prior": 2.84,
+   "shares_m": 1069.8,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": 6.8,
+   "lc_note": "revenue +6.8% as reported: the report gives the currency effect in words only",
+   "divisions_note": "EBIT Mercedes-Benz Cars €3,792M (€3,021M a year earlier), Mercedes-Benz Vans €382M (€432M), Group €4,622M (€4,374M)",
+   "next_print": "Q3 2022 print (autumn 2022)"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-27",
+   "source": "MB195",
+   "release": "published 2022-10-27",
+   "release_time": "released 2022-10-26, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     37716.0,
+     31647.0
+    ],
+    "ebit_m": [
+     5196.0,
+     2838.0
+    ],
+    "cars_revenue_m": [
+     28209.0,
+     22434.0
+    ],
+    "cars_ebit_m": [
+     4034.0,
+     1838.0
+    ],
+    "cars_units": [
+     530414.0,
+     383450.0
+    ],
+    "vans_ebit_m": [
+     497.0,
+     165.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 37.716,
+   "revenue_pct": 19.2,
+   "cars_pct": 38.3,
+   "trucks_pct": null,
+   "cars_ros": 14.3,
+   "cars_ros_bp": 610.7,
+   "ebit_margin": 13.78,
+   "ebit_margin_bp": 480.9,
+   "eps_q": 3.66,
+   "eps_q_prior": 1.74,
+   "shares_m": 1069.8,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": 19.2,
+   "lc_note": "revenue +19.2% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €4,034M (€1,838M a year earlier), Mercedes-Benz Vans €497M (€165M), Group €5,196M (€2,838M)",
+   "next_print": "Q4 2022 print (early 2023)"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-02-20",
+   "source": "MB248",
+   "release": "published 2023-02-20",
+   "release_time": "released 2023-02-17, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     40986.0,
+     35240.0
+    ],
+    "ebit_m": [
+     5411.0,
+     4115.0
+    ],
+    "cars_revenue_m": [
+     30556.0,
+     25380.0
+    ],
+    "cars_ebit_m": [
+     4243.0,
+     3838.0
+    ],
+    "cars_units": [
+     536181.0,
+     500421.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 40.986,
+   "revenue_pct": 16.3,
+   "cars_pct": 7.1,
+   "trucks_pct": null,
+   "cars_ros": 13.89,
+   "cars_ros_bp": -123.6,
+   "ebit_margin": 13.2,
+   "ebit_margin_bp": 152.5,
+   "eps_q": 3.72,
+   "eps_q_prior": 2.24,
+   "shares_m": 1069.8,
+   "shares_basis": "weighted average of the first nine months (basic)",
+   "lc_pct": 16.3,
+   "lc_note": "revenue +16.3% as reported: the year less its nine months, from revenue printed to €0.1B; the presentation gives no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €4,243M (€3,838M a year earlier), Group €5,411M (€4,115M)",
+   "next_print": "Q1 2023 print (spring 2023)"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-03-14",
+   "source": "MB199",
+   "release": "published 2023-03-14",
+   "release_time": "released 2023-03-13, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     41003.0,
+     35240.0
+    ],
+    "ebit_m": [
+     5411.0,
+     4115.0
+    ],
+    "cars_revenue_m": [
+     30557.0,
+     25380.0
+    ],
+    "cars_ebit_m": [
+     4243.0,
+     3838.0
+    ],
+    "cars_units": [
+     536181.0,
+     500421.0
+    ],
+    "vans_ebit_m": [
+     670.0,
+     256.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 41.003,
+   "revenue_pct": 16.4,
+   "cars_pct": 7.1,
+   "trucks_pct": null,
+   "cars_ros": 13.89,
+   "cars_ros_bp": -123.7,
+   "ebit_margin": 13.2,
+   "ebit_margin_bp": 152.0,
+   "eps_q": 3.72,
+   "eps_q_prior": 2.24,
+   "shares_m": 1069.8,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": 16.4,
+   "lc_note": "revenue +16.4% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €4,243M (€3,838M a year earlier), Mercedes-Benz Vans €670M (€256M), Group €5,411M (€4,115M)",
+   "next_print": "Q1 2023 print (spring 2023)"
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-05-02",
+   "source": "MB202",
+   "release": "published 2023-05-02",
+   "release_time": "released 2023-04-28, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     37516.0,
+     34858.0
+    ],
+    "ebit_m": [
+     5504.0,
+     5229.0
+    ],
+    "cars_revenue_m": [
+     27812.0,
+     25836.0
+    ],
+    "cars_ebit_m": [
+     4148.0,
+     4271.0
+    ],
+    "cars_units": [
+     503483.0,
+     487008.0
+    ],
+    "vans_ebit_m": [
+     762.0,
+     348.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 37.516,
+   "revenue_pct": 7.6,
+   "cars_pct": 3.4,
+   "trucks_pct": null,
+   "cars_ros": 14.91,
+   "cars_ros_bp": -161.7,
+   "ebit_margin": 14.67,
+   "ebit_margin_bp": -33.0,
+   "eps_q": 3.69,
+   "eps_q_prior": 3.26,
+   "shares_m": 1069.8,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": 7.6,
+   "lc_note": "revenue +7.6% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €4,148M (€4,271M a year earlier), Mercedes-Benz Vans €762M (€348M), Group €5,504M (€5,229M)",
+   "next_print": "Q2 2023 print (summer 2023)"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-28",
+   "source": "MB206",
+   "release": "published 2023-07-28",
+   "release_time": "released 2023-07-27, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     38241.0,
+     36440.0
+    ],
+    "ebit_m": [
+     4988.0,
+     4622.0
+    ],
+    "cars_revenue_m": [
+     28244.0,
+     26999.0
+    ],
+    "cars_ebit_m": [
+     3852.0,
+     3792.0
+    ],
+    "cars_units": [
+     515746.0,
+     487116.0
+    ],
+    "vans_ebit_m": [
+     806.0,
+     382.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 38.241,
+   "revenue_pct": 4.9,
+   "cars_pct": 5.9,
+   "trucks_pct": null,
+   "cars_ros": 13.64,
+   "cars_ros_bp": -40.7,
+   "ebit_margin": 13.04,
+   "ebit_margin_bp": 36.0,
+   "eps_q": 3.34,
+   "eps_q_prior": 2.91,
+   "shares_m": 1065.4,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": 4.9,
+   "lc_note": "revenue +4.9% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €3,852M (€3,792M a year earlier), Mercedes-Benz Vans €806M (€382M), Group €4,988M (€4,622M)",
+   "next_print": "Q3 2023 print (autumn 2023)"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-10-27",
+   "source": "MB208",
+   "release": "published 2023-10-27",
+   "release_time": "released 2023-10-26, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     37200.0,
+     37716.0
+    ],
+    "ebit_m": [
+     4842.0,
+     5196.0
+    ],
+    "cars_revenue_m": [
+     27131.0,
+     28209.0
+    ],
+    "cars_ebit_m": [
+     3312.0,
+     4034.0
+    ],
+    "cars_units": [
+     510564.0,
+     530414.0
+    ],
+    "vans_ebit_m": [
+     715.0,
+     497.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 37.2,
+   "revenue_pct": -1.4,
+   "cars_pct": -3.7,
+   "trucks_pct": null,
+   "cars_ros": 12.21,
+   "cars_ros_bp": -209.3,
+   "ebit_margin": 13.02,
+   "ebit_margin_bp": -76.1,
+   "eps_q": 3.44,
+   "eps_q_prior": 3.66,
+   "shares_m": 1057.2,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": -1.4,
+   "lc_note": "revenue -1.4% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €3,312M (€4,034M a year earlier), Mercedes-Benz Vans €715M (€497M), Group €4,842M (€5,196M)",
+   "next_print": "Q4 2023 print (early 2024)"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-02-23",
+   "source": "MB213",
+   "release": "published 2024-02-23",
+   "release_time": "released 2024-02-22, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     40261.0,
+     41003.0
+    ],
+    "ebit_m": [
+     4326.0,
+     5411.0
+    ],
+    "cars_revenue_m": [
+     29569.0,
+     30557.0
+    ],
+    "cars_ebit_m": [
+     2912.0,
+     4243.0
+    ],
+    "cars_units": [
+     514258.0,
+     536181.0
+    ],
+    "vans_ebit_m": [
+     855.0,
+     670.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 40.261,
+   "revenue_pct": -1.8,
+   "cars_pct": -4.1,
+   "trucks_pct": null,
+   "cars_ros": 9.85,
+   "cars_ros_bp": -403.7,
+   "ebit_margin": 10.74,
+   "ebit_margin_bp": -245.2,
+   "eps_q": 2.99,
+   "eps_q_prior": 3.72,
+   "shares_m": 1046.0,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": -1.8,
+   "lc_note": "revenue -1.8% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €2,912M (€4,243M a year earlier), Mercedes-Benz Vans €855M (€670M), Group €4,326M (€5,411M)",
+   "next_print": "Q1 2024 print (spring 2024)"
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-05-02",
+   "source": "MB215",
+   "release": "published 2024-05-02",
+   "release_time": "released 2024-04-30, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     35873.0,
+     37516.0
+    ],
+    "ebit_m": [
+     3863.0,
+     5504.0
+    ],
+    "cars_revenue_m": [
+     25713.0,
+     27812.0
+    ],
+    "cars_ebit_m": [
+     2456.0,
+     4148.0
+    ],
+    "cars_units": [
+     462978.0,
+     503483.0
+    ],
+    "vans_ebit_m": [
+     933.0,
+     762.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 35.873,
+   "revenue_pct": -4.4,
+   "cars_pct": -8.0,
+   "trucks_pct": null,
+   "cars_ros": 9.55,
+   "cars_ros_bp": -536.3,
+   "ebit_margin": 10.77,
+   "ebit_margin_bp": -390.3,
+   "eps_q": 2.86,
+   "eps_q_prior": 3.69,
+   "shares_m": 1038.4,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": -4.4,
+   "lc_note": "revenue -4.4% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €2,456M (€4,148M a year earlier), Mercedes-Benz Vans €933M (€762M), Group €3,863M (€5,504M)",
+   "next_print": "Q2 2024 print (summer 2024)"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-29",
+   "source": "MB218",
+   "release": "published 2024-07-29",
+   "release_time": "released 2024-07-26, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     36743.0,
+     38241.0
+    ],
+    "ebit_m": [
+     4037.0,
+     4988.0
+    ],
+    "cars_revenue_m": [
+     27170.0,
+     28244.0
+    ],
+    "cars_ebit_m": [
+     2756.0,
+     3852.0
+    ],
+    "cars_units": [
+     496712.0,
+     515746.0
+    ],
+    "vans_ebit_m": [
+     830.0,
+     806.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 36.743,
+   "revenue_pct": -3.9,
+   "cars_pct": -3.7,
+   "trucks_pct": null,
+   "cars_ros": 10.14,
+   "cars_ros_bp": -349.5,
+   "ebit_margin": 10.99,
+   "ebit_margin_bp": -205.6,
+   "eps_q": 2.95,
+   "eps_q_prior": 3.34,
+   "shares_m": 1022.1,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": -3.9,
+   "lc_note": "revenue -3.9% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €2,756M (€3,852M a year earlier), Mercedes-Benz Vans €830M (€806M), Group €4,037M (€4,988M)",
+   "next_print": "Q3 2024 print (autumn 2024)"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-28",
+   "source": "MB222",
+   "release": "published 2024-10-28",
+   "release_time": "released 2024-10-25, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     34528.0,
+     37001.0
+    ],
+    "ebit_m": [
+     2517.0,
+     4842.0
+    ],
+    "cars_revenue_m": [
+     25602.0,
+     27131.0
+    ],
+    "cars_ebit_m": [
+     1198.0,
+     3312.0
+    ],
+    "cars_units": [
+     503573.0,
+     510564.0
+    ],
+    "vans_ebit_m": [
+     618.0,
+     715.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 34.528,
+   "revenue_pct": -6.7,
+   "cars_pct": -1.4,
+   "trucks_pct": null,
+   "cars_ros": 4.68,
+   "cars_ros_bp": -752.8,
+   "ebit_margin": 7.29,
+   "ebit_margin_bp": -579.6,
+   "eps_q": 1.81,
+   "eps_q_prior": 3.44,
+   "shares_m": 980.4,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": -6.7,
+   "lc_note": "revenue -6.7% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €1,198M (€3,312M a year earlier), Mercedes-Benz Vans €618M (€715M), Group €2,517M (€4,842M)",
+   "next_print": "Q4 2024 print (early 2025)"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-02-21",
+   "source": "MB225",
+   "release": "published 2025-02-21",
+   "release_time": "released 2025-02-20, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     38450.0,
+     39976.0
+    ],
+    "ebit_m": [
+     3182.0,
+     4326.0
+    ],
+    "cars_revenue_m": [
+     29276.0,
+     29569.0
+    ],
+    "cars_ebit_m": [
+     2050.0,
+     2912.0
+    ],
+    "cars_units": [
+     520140.0,
+     514258.0
+    ],
+    "vans_ebit_m": [
+     551.0,
+     855.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 38.45,
+   "revenue_pct": -3.8,
+   "cars_pct": 1.1,
+   "trucks_pct": null,
+   "cars_ros": 7.0,
+   "cars_ros_bp": -284.6,
+   "ebit_margin": 8.28,
+   "ebit_margin_bp": -254.6,
+   "eps_q": 2.57,
+   "eps_q_prior": 2.99,
+   "shares_m": 967.3,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": -3.8,
+   "lc_note": "revenue -3.8% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €2,050M (€2,912M a year earlier), Mercedes-Benz Vans €551M (€855M), Group €3,182M (€4,326M)",
+   "next_print": "Q1 2025 print (spring 2025)"
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-05-02",
+   "source": "MB228",
+   "release": "published 2025-05-02",
+   "release_time": "released 2025-04-30, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     33224.0,
+     35873.0
+    ],
+    "ebit_m": [
+     2289.0,
+     3863.0
+    ],
+    "cars_revenue_m": [
+     24238.0,
+     25713.0
+    ],
+    "cars_ebit_m": [
+     1758.0,
+     2456.0
+    ],
+    "cars_units": [
+     446300.0,
+     462978.0
+    ],
+    "vans_ebit_m": [
+     229.0,
+     933.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 33.224,
+   "revenue_pct": -7.4,
+   "cars_pct": -3.6,
+   "trucks_pct": null,
+   "cars_ros": 7.25,
+   "cars_ros_bp": -229.9,
+   "ebit_margin": 6.89,
+   "ebit_margin_bp": -387.9,
+   "eps_q": 1.74,
+   "eps_q_prior": 2.86,
+   "shares_m": 962.9,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": -7.4,
+   "lc_note": "revenue -7.4% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €1,758M (€2,456M a year earlier), Mercedes-Benz Vans €229M (€933M), Group €2,289M (€3,863M)",
+   "next_print": "Q2 2025 print (summer 2025)"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-31",
+   "source": "MB231",
+   "release": "published 2025-07-31",
+   "release_time": "released 2025-07-30, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     33153.0,
+     36743.0
+    ],
+    "ebit_m": [
+     1273.0,
+     4037.0
+    ],
+    "cars_revenue_m": [
+     24162.0,
+     27170.0
+    ],
+    "cars_ebit_m": [
+     783.0,
+     2756.0
+    ],
+    "cars_units": [
+     453674.0,
+     496712.0
+    ],
+    "vans_ebit_m": [
+     274.0,
+     830.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 33.153,
+   "revenue_pct": -9.8,
+   "cars_pct": -8.7,
+   "trucks_pct": null,
+   "cars_ros": 3.24,
+   "cars_ros_bp": -690.3,
+   "ebit_margin": 3.84,
+   "ebit_margin_bp": -714.7,
+   "eps_q": 0.95,
+   "eps_q_prior": 2.95,
+   "shares_m": 962.9,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": -9.8,
+   "lc_note": "revenue -9.8% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €783M (€2,756M a year earlier), Mercedes-Benz Vans €274M (€830M), Group €1,273M (€4,037M)",
+   "next_print": "Q3 2025 print (autumn 2025)"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-30",
+   "source": "MB234",
+   "release": "published 2025-10-30",
+   "release_time": "released 2025-10-29, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     32147.0,
+     34528.0
+    ],
+    "ebit_m": [
+     750.0,
+     2517.0
+    ],
+    "cars_revenue_m": [
+     23742.0,
+     25602.0
+    ],
+    "cars_ebit_m": [
+     430.0,
+     1198.0
+    ],
+    "cars_units": [
+     441453.0,
+     503573.0
+    ],
+    "vans_ebit_m": [
+     358.0,
+     618.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 32.147,
+   "revenue_pct": -6.9,
+   "cars_pct": -12.3,
+   "trucks_pct": null,
+   "cars_ros": 1.81,
+   "cars_ros_bp": -286.8,
+   "ebit_margin": 2.33,
+   "ebit_margin_bp": -495.7,
+   "eps_q": 1.22,
+   "eps_q_prior": 1.81,
+   "shares_m": 962.9,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": -6.9,
+   "lc_note": "revenue -6.9% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €430M (€1,198M a year earlier), Mercedes-Benz Vans €358M (€618M), Group €750M (€2,517M)",
+   "next_print": "Q4 2025 print (early 2026)"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-02-13",
+   "source": "MB237",
+   "release": "published 2026-02-13",
+   "release_time": "released 2026-02-12, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     33690.0,
+     38450.0
+    ],
+    "ebit_m": [
+     1508.0,
+     3182.0
+    ],
+    "cars_revenue_m": [
+     24265.0,
+     29276.0
+    ],
+    "cars_ebit_m": [
+     593.0,
+     2050.0
+    ],
+    "cars_units": [
+     459864.0,
+     520140.0
+    ],
+    "vans_ebit_m": [
+     448.0,
+     551.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 33.69,
+   "revenue_pct": -12.4,
+   "cars_pct": -11.6,
+   "trucks_pct": null,
+   "cars_ros": 2.44,
+   "cars_ros_bp": -455.8,
+   "ebit_margin": 4.48,
+   "ebit_margin_bp": -380.0,
+   "eps_q": 1.43,
+   "eps_q_prior": 2.57,
+   "shares_m": 961.0,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": -12.4,
+   "lc_note": "revenue -12.4% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €593M (€2,050M a year earlier), Mercedes-Benz Vans €448M (€551M), Group €1,508M (€3,182M)",
+   "next_print": "Q1 2026 print (spring 2026)"
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-30",
+   "source": "MB239",
+   "release": "published 2026-04-30",
+   "release_time": "released 2026-04-29, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     31602.0,
+     33224.0
+    ],
+    "ebit_m": [
+     1904.0,
+     2289.0
+    ],
+    "cars_revenue_m": [
+     22958.0,
+     24238.0
+    ],
+    "cars_ebit_m": [
+     809.0,
+     1758.0
+    ],
+    "cars_units": [
+     419430.0,
+     446300.0
+    ],
+    "vans_ebit_m": [
+     392.0,
+     229.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 31.602,
+   "revenue_pct": -4.9,
+   "cars_pct": -6.0,
+   "trucks_pct": null,
+   "cars_ros": 3.52,
+   "cars_ros_bp": -372.9,
+   "ebit_margin": 6.02,
+   "ebit_margin_bp": -86.5,
+   "eps_q": 1.49,
+   "eps_q_prior": 1.74,
+   "shares_m": 953.0,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": -4.9,
+   "lc_note": "revenue -4.9% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €809M (€1,758M a year earlier), Mercedes-Benz Vans €392M (€229M), Group €1,904M (€2,289M)",
+   "next_print": "Q2 2026 print (summer 2026)"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-29",
+   "source": "MB242",
+   "release": "published 2026-07-29",
+   "release_time": "released 2026-07-28, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     32061.0,
+     33153.0
+    ],
+    "ebit_m": [
+     1547.0,
+     1273.0
+    ],
+    "cars_revenue_m": [
+     22987.0,
+     24162.0
+    ],
+    "cars_ebit_m": [
+     49.0,
+     783.0
+    ],
+    "cars_units": [
+     417765.0,
+     453674.0
+    ],
+    "vans_ebit_m": [
+     502.0,
+     274.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 32.061,
+   "revenue_pct": -3.3,
+   "cars_pct": -7.9,
+   "trucks_pct": null,
+   "cars_ros": 0.21,
+   "cars_ros_bp": -302.7,
+   "ebit_margin": 4.83,
+   "ebit_margin_bp": 98.5,
+   "eps_q": 1.14,
+   "eps_q_prior": 0.95,
+   "shares_m": 934.8,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": -3.3,
+   "lc_note": "revenue -3.3% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €49M (€783M a year earlier), Mercedes-Benz Vans €502M (€274M), Group €1,547M (€1,273M)",
+   "next_print": "Q3 2026 print (autumn 2026)"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-29",
+   "source": "MB246",
+   "release": "published 2026-10-29",
+   "release_time": "released 2026-10-28, no hour of the release printed: it counts from the next Xetra trading day",
+   "raw": {
+    "revenue_m": [
+     30698.0,
+     32147.0
+    ],
+    "ebit_m": [
+     1773.0,
+     750.0
+    ],
+    "cars_revenue_m": [
+     22374.0,
+     23742.0
+    ],
+    "cars_ebit_m": [
+     455.0,
+     430.0
+    ],
+    "cars_units": [
+     407232.0,
+     441453.0
+    ],
+    "vans_ebit_m": [
+     414.0,
+     358.0
+    ],
+    "trucks_units": [
+     null,
+     null
+    ],
+    "adjusted_growth": null
+   },
+   "revenue_b": 30.698,
+   "revenue_pct": -4.5,
+   "cars_pct": -7.8,
+   "trucks_pct": null,
+   "cars_ros": 2.03,
+   "cars_ros_bp": 22.2,
+   "ebit_margin": 5.78,
+   "ebit_margin_bp": 344.3,
+   "eps_q": 1.64,
+   "eps_q_prior": 1.22,
+   "shares_m": 924.7,
+   "shares_basis": "weighted average of the quarter (basic)",
+   "lc_pct": -4.5,
+   "lc_note": "revenue -4.5% as reported: the reports give no figure for the currency effect",
+   "divisions_note": "EBIT Mercedes-Benz Cars €455M (€430M a year earlier), Mercedes-Benz Vans €414M (€358M), Group €1,773M (€750M)",
+   "next_print": "Q4 2026 print (early 2027)"
   }
  ],
  "guides": [
@@ -8993,11 +11711,235 @@
    "doc": "Daimler page on the truck business's capital market day, 2021-11-11",
    "words": "Stock market listing intended on December 10th, 2021",
    "notice": "structure"
+  },
+  {
+   "fy": 2021,
+   "published": "2022-02-11",
+   "source": "MB184",
+   "doc": "Mercedes-Benz Group ad hoc release of 2022-02-11",
+   "words": "The company now expects this effect on Group EBIT in the order of magnitude of 9 to 10bn Euros",
+   "preliminary": "full-year 2021"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-02-25",
+   "source": "MB185",
+   "doc": "Mercedes-Benz Group release of the 2021 results",
+   "words": "Mercedes-Benz Group anticipates revenue in 2022 slightly above the previous year’s figure from continued operations"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-04-28",
+   "source": "MB188",
+   "doc": "Mercedes-Benz Group release of the Q1 2022 results",
+   "words": "Guidance for Group KPI’s confirmed despite impact of geopolitical situation"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-28",
+   "source": "MB191",
+   "doc": "Mercedes-Benz Group release of the Q2 2022 results",
+   "words": "Mercedes-Benz Group revenue seen “significantly above” prior-year level and Group EBIT now seen “slightly above” prior-year level"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-27",
+   "source": "MB194",
+   "doc": "Mercedes-Benz Group release of the Q3 2022 results",
+   "words": "Outlook raised: Mercedes-Benz Cars adjusted RoS for the full-year now seen in the range of 13%-15%"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-27",
+   "source": "MB196",
+   "doc": "Mercedes-Benz Group Interim Report Q3 2022",
+   "words": "EBIT: now significantly higher than the prior-year level"
+  },
+  {
+   "fy": 2022,
+   "published": "2023-02-17",
+   "source": "MB197",
+   "doc": "Mercedes-Benz Group ad hoc release of 2023-02-16",
+   "words": "Beginning March 2023, own shares worth up to EUR 4 billion (not including incidental costs) are intended to be acquired on the stock exchange over a period of up to two years",
+   "notice": "buyback"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-02-20",
+   "source": "MB198",
+   "doc": "Mercedes-Benz Group release of the 2022 results",
+   "words": "Group revenue expected at prior-year level, EBIT seen slightly below 2022 level"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-21",
+   "source": "MB201",
+   "doc": "Mercedes-Benz Group ad hoc release of 2023-04-20",
+   "words": "Mercedes-Benz Group EBIT: € 5.5 billion (consensus: € 4.9 billion)",
+   "preliminary": "Q1 2023"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-05-02",
+   "source": "MB203",
+   "doc": "Mercedes-Benz Group Interim Report Q1 2023",
+   "words": "Revenue: at the prior-year level • EBIT: slightly below the prior-year level"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-27",
+   "source": "MB204",
+   "doc": "Mercedes-Benz Group ad hoc release of 2023-07-26",
+   "words": "Mercedes-Benz Group anticipates EBIT in 2023 at the same level as last year (previously: slightly below)"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-27",
+   "source": "MB204",
+   "doc": "Mercedes-Benz Group ad hoc release of 2023-07-26",
+   "words": "Mercedes-Benz Group EBIT increased to €5.0 billion (consensus: € 4.7 billion)",
+   "preliminary": "Q2 2023"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-28",
+   "source": "MB205",
+   "doc": "Mercedes-Benz Group release of the Q2 2023 results",
+   "words": "Group EBIT now seen “at” prior-year level"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-10-27",
+   "source": "MB209",
+   "doc": "Mercedes-Benz Group Interim Report Q3 2023",
+   "words": "Revenue: at the prior-year level • EBIT: now at the prior-year level"
+  },
+  {
+   "fy": 2023,
+   "published": "2024-02-02",
+   "source": "MB210",
+   "doc": "Mercedes-Benz Group ad hoc release of 2024-02-01",
+   "words": "The preliminary and unaudited free cash flow of the industrial business amounts to € 11.3 billion",
+   "preliminary": "full-year 2023"
+  },
+  {
+   "fy": 2023,
+   "published": "2024-02-22",
+   "source": "MB211",
+   "doc": "Mercedes-Benz Group ad hoc release of 2024-02-21",
+   "words": "it is intended to acquire own shares worth up to EUR 3 billion (not including incidental costs) on the stock exchange and to then cancel them",
+   "notice": "buyback"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-02-23",
+   "source": "MB212",
+   "doc": "Mercedes-Benz Group release of the 2023 results",
+   "words": "Group Revenue expected at prior-year level, Group EBIT seen slightly below 2023 level"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-29",
+   "source": "MB217",
+   "doc": "Mercedes-Benz Group release of the Q2 2024 results",
+   "words": "Guidance for Group revenue, Group EBIT and Group free cash flow from the industrial business remains unchanged"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-09-20",
+   "source": "MB220",
+   "doc": "Mercedes-Benz Group ad hoc release of 2024-09-19",
+   "words": "Mercedes-Benz Group’s EBIT is now expected to be significantly below the prior year level (previously: slightly below the prior-year level)"
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-28",
+   "source": "MB221",
+   "doc": "Mercedes-Benz Group release of the Q3 2024 results",
+   "words": "Group outlook on EBIT and Free Cash Flow remains in line with September 19th update"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-02-21",
+   "source": "MB224",
+   "doc": "Mercedes-Benz Group release of the 2024 results",
+   "words": "Group revenue expected slightly below prior-year level, Group EBIT and free cash flow from the industrial business expected significantly below prior-year level"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-05-02",
+   "source": "MB227",
+   "doc": "Mercedes-Benz Group release of the Q1 2025 results",
+   "words": "The Group and divisional guidance would remain unchanged before considering any additional tariff impact"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-31",
+   "source": "MB230",
+   "doc": "Mercedes-Benz Group release of the Q2 2025 results",
+   "words": "Mercedes-Benz Group now sees Group revenue significantly below the prior-year level"
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-30",
+   "source": "MB233",
+   "doc": "Mercedes-Benz Group release of the Q3 2025 results",
+   "words": "Full-year outlook 2025: Group guidance reconfirmed"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-02-13",
+   "source": "MB236",
+   "doc": "Mercedes-Benz Group release of the 2025 results",
+   "words": "Group revenue seen at the prior-year level, Group EBIT seen significantly above the previous year’s level"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-04-30",
+   "source": "MB240",
+   "doc": "Mercedes-Benz Group Interim Report Q1 2026",
+   "words": "The Group has confirmed the forecast statements for the year 2026 made in the 2025 Annual Report"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-29",
+   "source": "MB241",
+   "doc": "Mercedes-Benz Group release of the Q2 2026 results",
+   "words": "Mercedes-Benz Cars unit sales and Group revenue now anticipated slightly below prior-year levels"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-27",
+   "source": "MB244",
+   "doc": "Mercedes-Benz Group ad hoc release of 2026-10-27",
+   "words": "Mercedes-Benz Group EBIT is now expected to be at the prior-year level (previously: significantly above the prior-year level)"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-27",
+   "source": "MB244",
+   "doc": "Mercedes-Benz Group ad hoc release of 2026-10-27",
+   "words": "Mercedes-Benz Group EBIT: € 1.77 billion (consensus: € 1.6 billion)",
+   "preliminary": "Q3 2026"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-29",
+   "source": "MB245",
+   "doc": "Mercedes-Benz Group release of the Q3 2026 results",
+   "words": "Group EBIT now expected at prior-year level and free cash flow of the industrial business significantly below prior-year level"
   }
  ],
  "dividends": [],
  "events": [],
- "company_names": [],
+ "company_names": [
+  {
+   "published": "2022-02-02",
+   "source": "MB183",
+   "name": "Mercedes-Benz Group AG",
+   "listed_symbol": "MBG"
+  }
+ ],
  "splits": [],
  "distributions": [
   {
@@ -9224,6 +12166,62 @@
    "special_items_total_m": -2038.0,
    "share_before_tax": 0.64,
    "share_with_full_tax_relief": 0.717,
+   "distorted": false
+  },
+  "2021": {
+   "special_items_m": {
+    "EBIT less EBIT adjusted": -1130.0
+   },
+   "net_income_m": 10695.0,
+   "special_items_total_m": -1130.0,
+   "share_before_tax": 0.904,
+   "share_with_full_tax_relief": 0.931,
+   "distorted": false,
+   "mirror_whole_group": {
+    "eps": 21.5,
+    "eps_without_the_deconsolidation_result": 12.89,
+    "ratio": 1.668,
+    "source": "MB186"
+   }
+  },
+  "2022": {
+   "special_items_m": {
+    "EBIT less EBIT adjusted": -197.0
+   },
+   "net_income_m": 14501.0,
+   "special_items_total_m": -197.0,
+   "share_before_tax": 0.987,
+   "share_with_full_tax_relief": 0.991,
+   "distorted": false
+  },
+  "2023": {
+   "special_items_m": {
+    "EBIT less EBIT adjusted": -344.0
+   },
+   "net_income_m": 14261.0,
+   "special_items_total_m": -344.0,
+   "share_before_tax": 0.976,
+   "share_with_full_tax_relief": 0.983,
+   "distorted": false
+  },
+  "2024": {
+   "special_items_m": {
+    "EBIT less EBIT adjusted": -114.0
+   },
+   "net_income_m": 10207.0,
+   "special_items_total_m": -114.0,
+   "share_before_tax": 0.989,
+   "share_with_full_tax_relief": 0.992,
+   "distorted": false
+  },
+  "2025": {
+   "special_items_m": {
+    "EBIT less EBIT adjusted": -2415.0
+   },
+   "net_income_m": 5141.0,
+   "special_items_total_m": -2415.0,
+   "share_before_tax": 0.68,
+   "share_with_full_tax_relief": 0.752,
    "distorted": false
   }
  },
@@ -9844,7 +12842,89 @@
     "source": "MB166"
    }
   },
-  "note": "each year's highest and lowest Frankfurt price as the 20-Fs print them; the closes used give them to the cent"
+  "note": "each year's highest and lowest Frankfurt price as the 20-Fs print them; the closes used give them to the cent",
+  "period_end_close": {
+   "2021-12-30": {
+    "close": 67.59,
+    "source": "MB186"
+   },
+   "2022-03-31": {
+    "close": 63.81,
+    "source": "MB189"
+   },
+   "2022-06-30": {
+    "close": 55.22,
+    "source": "MB202"
+   },
+   "2022-09-30": {
+    "close": 52.35,
+    "source": "MB202"
+   },
+   "2022-12-30": {
+    "close": 61.4,
+    "source": "MB202"
+   },
+   "2023-03-31": {
+    "close": 70.78,
+    "source": "MB202"
+   },
+   "2023-06-30": {
+    "close": 73.67,
+    "source": "MB215"
+   },
+   "2023-09-29": {
+    "close": 65.89,
+    "source": "MB215"
+   },
+   "2023-12-29": {
+    "close": 62.55,
+    "source": "MB215"
+   },
+   "2024-03-28": {
+    "close": 73.81,
+    "source": "MB228"
+   },
+   "2024-06-28": {
+    "close": 64.57,
+    "source": "MB228"
+   },
+   "2024-09-30": {
+    "close": 58.04,
+    "source": "MB228"
+   },
+   "2024-12-30": {
+    "close": 53.8,
+    "source": "MB228"
+   },
+   "2025-03-31": {
+    "close": 54.19,
+    "source": "MB228"
+   },
+   "2025-06-30": {
+    "close": 49.69,
+    "source": "MB239"
+   },
+   "2025-09-30": {
+    "close": 53.47,
+    "source": "MB239"
+   },
+   "2025-12-30": {
+    "close": 60.07,
+    "source": "MB239"
+   },
+   "2026-03-31": {
+    "close": 52.39,
+    "source": "MB239"
+   },
+   "2026-06-30": {
+    "close": 43.92,
+    "source": "MB246"
+   },
+   "2026-09-30": {
+    "close": 40.6,
+    "source": "MB246"
+   }
+  }
  },
  "alternatives": {
   "eps_us_gaap_2005_2006": [
@@ -10078,6 +13158,271 @@
    "published": "2021-02-19",
    "source": "MB166",
    "text": "the Annual Report 2020 names no cryptocurrency"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2022-03-14",
+   "source": "MB187",
+   "text": "the Annual Report 2021 names it only as a tool of the company's own vehicles ('smart connectivity between the vehicle, the cloud and the IoT world')"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2022-03-14",
+   "source": "MB187",
+   "text": "the Annual Report 2021 does not name it"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2022-03-14",
+   "source": "MB187",
+   "text": "the Annual Report 2021 does not name it"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2022-03-14",
+   "source": "MB187",
+   "text": "the Annual Report 2021 names the Paris Agreement for the company's own emission targets and no stranded reserves"
+  },
+  {
+   "theme": "EV",
+   "published": "2022-03-14",
+   "source": "MB187",
+   "text": "the Annual Report 2021 says that breaches of the emission rules 'might even mean that vehicles with conventional drive systems could not or could no longer be registered in the relevant markets'; it also names the opposite risk, 'The lack of market acceptance for electric vehicles'",
+   "acknowledged": true,
+   "doc": "Annual Report 2021",
+   "risk_quote": "might even mean that vehicles with conventional drive systems could not or could no longer be registered in the relevant markets",
+   "risk_lead": "breaches of the emission rules",
+   "risk_short": "emission rules may keep vehicles with conventional drives off its markets"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2022-03-14",
+   "source": "MB187",
+   "text": "the Annual Report 2021 names no cryptocurrency"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2022-03-14",
+   "source": "MB187",
+   "text": "the Annual Report 2021 does not name it"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2022-03-14",
+   "source": "MB187",
+   "text": "the Annual Report 2021 does not name it"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2023-03-14",
+   "source": "MB200",
+   "text": "the Annual Report 2022 names it only as a tool of the company's own vehicles ('smart connectivity between the vehicle, the cloud and the IoT world')"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2023-03-14",
+   "source": "MB200",
+   "text": "the Annual Report 2022 speaks of it only as the company's own 'direct and online sales'"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2023-03-14",
+   "source": "MB200",
+   "text": "the Annual Report 2022 does not name it"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2023-03-14",
+   "source": "MB200",
+   "text": "the Annual Report 2022 names the Paris Agreement for the company's own emission targets and no stranded reserves"
+  },
+  {
+   "theme": "EV",
+   "published": "2023-03-14",
+   "source": "MB200",
+   "text": "the Annual Report 2022 says that breaches of the emission rules 'might even mean that vehicles with conventional drive systems could not or could no longer be registered in the relevant markets'; it also names the opposite risk, 'A lower-than-expected market acceptance of electric vehicles'",
+   "acknowledged": true,
+   "doc": "Annual Report 2022",
+   "risk_quote": "might even mean that vehicles with conventional drive systems could not or could no longer be registered in the relevant markets",
+   "risk_lead": "breaches of the emission rules",
+   "risk_short": "emission rules may keep vehicles with conventional drives off its markets"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2023-03-14",
+   "source": "MB200",
+   "text": "the Annual Report 2022 names no cryptocurrency"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2023-03-14",
+   "source": "MB200",
+   "text": "the Annual Report 2022 names artificial intelligence only in its staff training"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2023-03-14",
+   "source": "MB200",
+   "text": "the Annual Report 2022 does not name it"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2024-03-18",
+   "source": "MB214",
+   "text": "the Annual Report 2023 names it only as a tool of the company's own vehicles ('smart connectivity between the vehicle, the cloud and the IoT world')"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2024-03-18",
+   "source": "MB214",
+   "text": "the Annual Report 2023 speaks of it only as the company's own 'online sales channels'"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2024-03-18",
+   "source": "MB214",
+   "text": "the Annual Report 2023 does not name it"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2024-03-18",
+   "source": "MB214",
+   "text": "the Annual Report 2023 names the Paris Agreement for the company's own emission targets and no stranded reserves"
+  },
+  {
+   "theme": "EV",
+   "published": "2024-03-18",
+   "source": "MB214",
+   "text": "the Annual Report 2023 says that breaches of the emission rules 'might even mean that vehicles with conventional drive systems could not or could no longer be registered in the relevant markets'; it also names the opposite risk, 'A lower-than-expected market acceptance of electric vehicles'",
+   "acknowledged": true,
+   "doc": "Annual Report 2023",
+   "risk_quote": "might even mean that vehicles with conventional drive systems could not or could no longer be registered in the relevant markets",
+   "risk_lead": "breaches of the emission rules",
+   "risk_short": "emission rules may keep vehicles with conventional drives off its markets"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2024-03-18",
+   "source": "MB214",
+   "text": "the Annual Report 2023 names no cryptocurrency"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2024-03-18",
+   "source": "MB214",
+   "text": "the Annual Report 2023 names artificial intelligence as a tool and for changing the job profiles of its own employees"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2024-03-18",
+   "source": "MB214",
+   "text": "the Annual Report 2023 does not name it"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2025-03-12",
+   "source": "MB226",
+   "text": "the Annual Report 2024 names it only as a tool of the company's own vehicles ('smart connectivity between the vehicle, the cloud and the IoT world')"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2025-03-12",
+   "source": "MB226",
+   "text": "the Annual Report 2024 speaks of it only as the company's own 'online sales channels'"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2025-03-12",
+   "source": "MB226",
+   "text": "the Annual Report 2024 does not name it"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2025-03-12",
+   "source": "MB226",
+   "text": "the Annual Report 2024 names the Paris Agreement for the company's own emission targets and no stranded reserves"
+  },
+  {
+   "theme": "EV",
+   "published": "2025-03-12",
+   "source": "MB226",
+   "text": "the Annual Report 2024 says that breaches of the emission rules 'might even mean that vehicles with conventional drive systems in particular could not or could no longer be registered in the relevant markets'; it also names the opposite risk, 'A lower-than-expected market acceptance of electric vehicles'",
+   "acknowledged": true,
+   "doc": "Annual Report 2024",
+   "risk_quote": "might even mean that vehicles with conventional drive systems in particular could not or could no longer be registered in the relevant markets",
+   "risk_lead": "breaches of the emission rules",
+   "risk_short": "emission rules may keep vehicles with conventional drives off its markets"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2025-03-12",
+   "source": "MB226",
+   "text": "the Annual Report 2024 names no cryptocurrency"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2025-03-12",
+   "source": "MB226",
+   "text": "the Annual Report 2024 names it only as its own tool"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2025-03-12",
+   "source": "MB226",
+   "text": "the Annual Report 2024 does not name it"
+  },
+  {
+   "theme": "CLOUD",
+   "published": "2026-03-04",
+   "source": "MB238",
+   "text": "the Annual Report 2025 names it only as a tool of the company's own vehicles ('chip-to-cloud architecture')"
+  },
+  {
+   "theme": "ECOMMERCE",
+   "published": "2026-03-04",
+   "source": "MB238",
+   "text": "the Annual Report 2025 does not name it"
+  },
+  {
+   "theme": "STREAMING",
+   "published": "2026-03-04",
+   "source": "MB238",
+   "text": "the Annual Report 2025 does not name it"
+  },
+  {
+   "theme": "ENERGY_TRANSITION",
+   "published": "2026-03-04",
+   "source": "MB238",
+   "text": "the Annual Report 2025 names the Paris Agreement for the company's own emission targets and no stranded reserves"
+  },
+  {
+   "theme": "EV",
+   "published": "2026-03-04",
+   "source": "MB238",
+   "text": "the Annual Report 2025 says that breaches of the emission rules 'might even mean that vehicles with conventional drive systems could no longer be registered'; it also names the opposite risk, 'A lower-than-expected market acceptance of electric vehicles'",
+   "acknowledged": true,
+   "doc": "Annual Report 2025",
+   "risk_quote": "might even mean that vehicles with conventional drive systems could no longer be registered",
+   "risk_lead": "breaches of the emission rules",
+   "risk_short": "emission rules may keep vehicles with conventional drives off its markets"
+  },
+  {
+   "theme": "CRYPTO",
+   "published": "2026-03-04",
+   "source": "MB238",
+   "text": "the Annual Report 2025 names no cryptocurrency"
+  },
+  {
+   "theme": "GENAI",
+   "published": "2026-03-04",
+   "source": "MB238",
+   "text": "the Annual Report 2025 names it only as a feature of its own vehicles"
+  },
+  {
+   "theme": "GLP1",
+   "published": "2026-03-04",
+   "source": "MB238",
+   "text": "the Annual Report 2025 does not name it"
   }
  ],
  "refused": [
@@ -10086,6 +13431,18 @@
    "before": "2014-02-24",
    "why": "the 2013 results are public (release of 2014-02-06), but that release prints no earnings per share, and the first document from a permitted source that does is the fact sheet dated February 21, 2014",
    "reopens": "a document of the company dated 2014-02-06 or 2014-02-07 that prints the 2013 and 2012 earnings per share, on a source that may be used"
+  }
+ ],
+ "distribution_notes": [
+  {
+   "published": "2022-02-25",
+   "source": "MB186",
+   "sources": [
+    "MB185",
+    "MB186"
+   ],
+   "name": "Daimler Truck",
+   "note": "65% of Daimler Truck Holding AG, one share for every two Daimler shares; the price is without the truck business from 2021-12-10 and closes before it stay as traded. The trucks' result to the spin-off and its one-time gain of €9.2B are discontinued operations and outside this EPS; the years 2020 and 2021 are printed without the trucks, earlier years hold them"
   }
  ]
 }

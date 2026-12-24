@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  MBG  ·  Mercedes-Benz Group AG  ·  €54.69  ·  RETROSPECTIVE as of 2022-07-22
+  Signal: ◉ BUY   Ratio B: 0.40x   Adj gap: +1.08  [UNDERVALUED]
+  Point-in-time: 19 sources, latest published 2022-07-22; latest print Q1 2022 (published 2022-04-28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, EUR bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Mercedes-Benz Cars & Van  €   113.1  € 113.1  € 117.2      +0.0      +4.1
+    +11.2% revenues in FY21
+  Mercedes-Benz Mobility    €    28.8  €  28.8  €  29.9      +0.0      +1.1
+    +0.9% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €   141.9  € 141.9  € 147.1      +0.0      +5.2
+  FY2022E = FY21 €133.89B × (1 + 6.0%: Q1 2022 revenue growth as reported, applied to the year); split pro rata to FY21 revenue by division (fact sheet of the 2021 results)
+  Q1 2022 (published 2022-04-28): revenue €34.86B +6.0%; unit sales: Cars -9.6%; Cars return on sales 16.53% (+68.9bp);
+  Group EBIT margin 15.00% (+70.4bp); EPS from continuing operations €3.26 vs €3.18
+  EBIT Mercedes-Benz Cars €4,271M (€3,790M a year earlier), Mercedes-Benz Vans €348M (€290M), Group €5,229M (€4,701M)
+  FY22 outlook (Mercedes-Benz Group release of the Q1 2022 results): 'Guidance for Group KPI’s confirmed despite impact of geopolitical situation' — text, no EPS figure. Daimler Truck has left the share: 65% of Daimler Truck Holding AG, one share for every two Daimler shares; the price is without the truck business from 2021-12-10 and closes before it stay as traded. The trucks' result to the spin-off and its one-time gain of €9.2B are discontinued operations and outside this EPS; the years 2020 and 2021 are printed without the trucks, earlier years hold them
+
+  FY2022E EPS check:  €141.9B × 12.0% EBIT × (1−31.1% tax and interest) ÷ 1.070B  =  €10.95  (FY2022E: no EPS outlook, FY21's €10.00 stands)
+  FY2024E BEAR check: €141.9B × 12.0% ÷ 1.070B  =  €10.94  (scenario €4.98)
+  FY2024E BULL check: €147.1B × 12.4% ÷ 1.070B  =  €11.72  (scenario €11.23)
+  Every 1pp of EBIT margin ≈ €0.91 EPS ≈ €7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Mercedes-Benz Cars unit sales       -5.0%   ≥-1.0%    ≥3.0%   ≥29.0%     -9.6%  ⚠ BEAR  █░░░
+  Truck unit sales (left the Group)   -24.0%  ≥-10.0%    ≥3.0%   ≥42.0%       n/r  ◦ BASE  ██░░
+  Revenue growth                     -19.0%   ≥-7.0%    ≥4.0%   ≥14.0%     +6.0%  ▲ BULL  ███░
+  Cars return on sales change       -860.0bp  ≥-440.0bp  ≥-10.0bp  ≥540.0bp   +68.9bp  ▲ BULL  ███░
+  Group EBIT margin change          -1360.0bp  ≥-690.0bp  ≥-10.0bp  ≥540.0bp   +70.4bp  ▲ BULL  ███░
+  EV shift: net effect on Mercedes-Benz's profit   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.25 / 4.00
+  Market composite:   1.68 / 4.00  (back-solved from €55 + 15% hurdle)
+  SCA adjustment:    +0.31  ·  EPP-distance adj +0.20  →  Adj composite 2.76  →  Gap +1.08  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenue +9.9%, unit sales Mercedes-Benz Cars -5.1% in FY21, Mercedes-Benz Cars & Vans 80% of FY21 revenue; Q1 Cars return on sales 16.53% (+68.9bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 5.5x FY22E vs a 8.1x 10-yr ex-FY19 median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no FY22 revenue figure, Q1 2022 revenue growth as reported +6% vs a 3.2% 9-yr median  (+0.28 × 20%  =  +0.056)
+    +  FY21 year-end cash and cash equivalents €23.18B, FY21 industrial free cash flow €7.88B, dividend €5.00 a year, a dividend raised from €1.35 for 2020, about €0.70 of it for the truck business's share  (+0.30 × 15%  =  +0.045)
+    +  Electrified vehicles of its own: Mercedes-Benz sells them as well  (+0.20 × 10%  =  +0.020)
+    -  EV shift (Annual Report 2021): emission rules may keep vehicles with conventional drives off its markets  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Mercedes-Benz Cars unit sales        -9.6%     -5.0%   +4.6%  Premium car demand falls
+  Truck unit sales (left the Group)       n/r    -24.0%     n/r  No longer reported by the Group
+  Revenue growth                       +6.0%    -19.0%  -25.0%  Volume, mix and exchange rates together
+  Cars return on sales change        +68.9bp  -860.0bp  -928.9bp  Fixed costs on fewer cars, residual v…
+  Group EBIT margin change           +70.4bp  -1360.0bp  -1430.4bp  Division losses, special items
+  EV shift: net effect on Mercedes-Benz's profit    +2.0/4    +1.0/4  -1.0/4  Demand moves to electric vehicles fas…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€50  (model)  /  €32 (defined)
+  Bear probability (proxy model):  13.8%
+
+  KEY TRIGGER: Mercedes-Benz Cars unit growth went from -14.8% (Q4 2021) to -9.6% (Q1 2022);
+  the bear case needs vans and financial services to fall
+  with it. The truck business has left the Group: the bear needs
+  car demand and margins to turn down together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €10.00  (FY2022E: no EPS outlook, FY21's €10.00 stands)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2012 5.9x, 2013 6.0x, 2014 8.6x, 2015 8.0x, 2016 6.5x, 2017 6.2x, 2018 6.7x, 2020 6.4x, 2021 5.6x, 2022 5.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €60/share
+  Current €55 vs Updated EPP €60:  -9%  ✓ BELOW panic floor — deep-value zone
+  Bear €32 vs Updated EPP €60:  -47%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Mercedes-Benz Cars unit sales               -1.0       +8.6   BASE floor (vs -10 now)
+  Truck unit sales (left the Group)           -10.0        n/r   BASE floor (not reported now)
+  Revenue growth                              -7.0      -13.0   BASE floor (vs +6 now)
+  Cars return on sales change               -440.0     -508.9   BASE floor (vs +69 now)
+  Group EBIT margin change                  -690.0     -760.4   BASE floor (vs +70 now)
+  EV shift: net effect on Mercedes-Benz's profit             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €10.00 × (1+4.0%)² = €10.81
+  At 8x P/E (conservative):  €86/share
+  + Cumul. dividends (2yr):  +€10.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €86  (▲32 from €55)
+  Conservative total return:  +77% over 2yr  = +38%/yr
+
+  At 5.5x the multiple is already near its 8x median, so the conservative
+  case is a growth question: breakeven at 8x needs FY2024E EPS of €5.55,
+  i.e. -25.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €50.19  –  €77.90  (at 16th pct of range)
+  Annual dividend:      €5.00/share  (yield 9.1%)
+  Realized vol (1yr):   36% annualized
+  Beta vs broad market: 0.53
+  1-sigma range (1yr):  €35  –  €74  (€55 ± 36%)
+  2-sigma range (1yr):  €15  –  €94
+  ────────────────────────────────────────────────────────────
+  Bear €32 requires:  ~1.1σ price move  (within normal vol range)
+  A maker of cars and vans with a 0.5 beta: the stock is +8% off its July
+  low while Mercedes-Benz Cars unit growth went from -14.8% (Q4 2021) to -9.6% (Q1 2022).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.98   6.5x  €     32    13.8%     38.3%   -24.5pp  EPS -29.4%/yr (worst year FY12-FY21 ex-FY19, capped at 0%); P/E to its 10th pct
+  BASE       11.23   8.1x  €     91    48.3%     46.0%    +2.3pp  EPS +6.0%/yr (Q1 revenue growth + margin + buyback); P/E at its 10-yr ex-FY19 median
+  BULL       11.23   9.9x  €    111    31.8%     13.2%   +18.7pp  EPS +6.0%/yr (FY12-FY21 ex-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      12.30  11.0x  €    135     6.0%      2.5%    +3.5pp  EPS +10.9%/yr (best 2-yr run FY12-FY21 ex-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €92  /  Market EV: €72  /  Current: €55
+  Conservative EV (2yr, ④): €86 + €10.30 divs = €97 total value
+  Downside (→ Bear €32): 41.5%   Upside (→ Bull €111): 103.0%   Ratio B 0.40x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from €55 the market needs €72 in two years —
+  at or below the BASE case. That is a market composite of 1.68 against a model
+  read of 2.76: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.40x      -9%    +1.08  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.28x      -9%    +1.28  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.65x      -9%    +0.84  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.36x      -9%    +1.12  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.44x      -9%    +1.03  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.40x      -9%    +1.38  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.40x     -39%    +1.08  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.40x      -9%    +1.19  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2022 print (summer 2022) — the next read on car unit sales (-9.6% now) and the outlook
+  (2) Cars return on sales — +68.9bp in Q1 2022: volume and mix against plant utilization and residual values
+  (3) The FY22 outlook in words: 'Guidance for Group KPI’s confirmed despite impact of geopolitical situation' (Mercedes-Benz Group release of the Q1 2022 results)
+  (4) Group EBIT margin — 15.00% in Q1 2022 (+70.4bp): where special items and associated companies land
+  (5) Capital return at 5x — dividend €5.00 a year; a dividend raised from €1.35 for 2020, about €0.70 of it for the truck business's share: management's own read of the multiple
+  ◉ BUY  |  EPP floor €60  |  ADD below ~€77  |  TRIM above €111
+════════════════════════════════════════════════════════════════════════
+

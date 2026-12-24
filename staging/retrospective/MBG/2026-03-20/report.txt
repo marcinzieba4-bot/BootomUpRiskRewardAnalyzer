@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  MBG  ·  Mercedes-Benz Group AG  ·  €50.86  ·  RETROSPECTIVE as of 2026-03-20
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.48  [OVERVALUED]
+  Point-in-time: 20 sources, latest published 2026-03-20; latest print Q4 2025 (published 2026-02-13)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, EUR bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Mercedes-Benz Cars        €    80.8  €  80.8  €  78.2      +0.0      -2.6
+    -10.5% revenues in FY25
+  Mercedes-Benz Vans        €    14.4  €  14.4  €  13.9      +0.0      -0.5
+    -11.2% revenues in FY25
+  Mercedes-Benz Financial   €    20.6  €  20.6  €  20.0      +0.0      -0.6
+    -1.8% revenues in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €   115.8  € 115.8  € 112.1      +0.0      -3.7
+  FY2026E = FY25 €132.21B × (1 − 12.4%: Q4 2025 revenue growth as reported, applied to the year); split pro rata to FY25 revenue by division (fact sheet of the 2025 results)
+  Q4 2025 (published 2026-02-13): revenue €33.69B -12.4%; unit sales: Cars -11.6%; Cars return on sales 2.44% (-455.8bp);
+  Group EBIT margin 4.48% (-380.0bp); EPS from continuing operations €1.43 vs €2.57
+  EBIT Mercedes-Benz Cars €593M (€2,050M a year earlier), Mercedes-Benz Vans €448M (€551M), Group €1,508M (€3,182M)
+  FY26 outlook (Mercedes-Benz Group release of the 2025 results): 'Group revenue seen at the prior-year level, Group EBIT seen significantly above the previous year’s level' — text, no EPS figure. Daimler Truck has left the share: 65% of Daimler Truck Holding AG, one share for every two Daimler shares; the price is without the truck business from 2021-12-10 and closes before it stay as traded. The trucks' result to the spin-off and its one-time gain of €9.2B are discontinued operations and outside this EPS; the years 2020 and 2021 are printed without the trucks, earlier years hold them
+
+  FY2026E EPS check:  €115.8B × 4.4% EBIT × (1−8.4% tax and interest) ÷ 0.961B  =  €4.86  (FY2026E: no EPS outlook, FY25's €5.34 stands)
+  FY2028E BEAR check: €115.8B × 4.4% ÷ 0.938B  =  €4.97  (scenario €1.47)
+  FY2028E BULL check: €112.1B × 4.8% ÷ 0.938B  =  €5.25  (scenario €4.89)
+  Every 1pp of EBIT margin ≈ €1.10 EPS ≈ €8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Mercedes-Benz Cars unit sales       -5.0%   ≥-1.0%    ≥3.0%   ≥29.0%    -11.6%  ⚠ BEAR  █░░░
+  Truck unit sales (left the Group)   -24.0%  ≥-10.0%    ≥3.0%   ≥42.0%       n/r  ◦ BASE  ██░░
+  Revenue growth                     -19.0%   ≥-7.0%    ≥4.0%   ≥14.0%    -12.4%  ⚠ BEAR  █░░░
+  Cars return on sales change       -860.0bp  ≥-440.0bp  ≥-10.0bp  ≥540.0bp  -455.8bp  ⚠ BEAR  █░░░
+  Group EBIT margin change          -1360.0bp  ≥-690.0bp  ≥-10.0bp  ≥540.0bp  -380.0bp  ◦ BASE  ██░░
+  EV shift: net effect on Mercedes-Benz's profit   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.50 / 4.00
+  Market composite:   2.80 / 4.00  (back-solved from €51 + 15% hurdle)
+  SCA adjustment:    -0.08  ·  EPP-distance adj -0.10  →  Adj composite 1.32  →  Gap -1.48  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenue -9.2%, unit sales Mercedes-Benz Cars -9.2% in FY25, Mercedes-Benz Cars 70% of FY25 revenue; Q4 Cars return on sales 2.44% (-455.8bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 9.5x FY26E vs a 7.4x 10-yr ex-FY19 median (75th percentile of its own range)  (-0.42 × 25%  =  -0.105)
+    -  Growth vs own history: no FY26 revenue figure, Q4 2025 revenue growth as reported -12.4% vs a 2.0% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY25 year-end cash and cash equivalents €12.28B, FY25 industrial free cash flow €5.41B, dividend €3.50 a year, a dividend cut from €4.30 for 2024  (+0.30 × 15%  =  +0.045)
+    +  Electrified vehicles of its own: Mercedes-Benz sells them as well  (+0.20 × 10%  =  +0.020)
+    -  EV shift (Annual Report 2025): emission rules may keep vehicles with conventional drives off its markets  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Mercedes-Benz Cars unit sales       -11.6%     -5.0%   +6.6%  Premium car demand falls
+  Truck unit sales (left the Group)       n/r    -24.0%     n/r  No longer reported by the Group
+  Revenue growth                      -12.4%    -19.0%   -6.6%  Volume, mix and exchange rates together
+  Cars return on sales change       -455.8bp  -860.0bp  -404.2bp  Fixed costs on fewer cars, residual v…
+  Group EBIT margin change          -380.0bp  -1360.0bp  -980.0bp  Division losses, special items
+  EV shift: net effect on Mercedes-Benz's profit    +2.0/4    +1.0/4  -1.0/4  Demand moves to electric vehicles fas…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€17  (model)  /  €7 (defined)
+  Bear probability (proxy model):  53.1%
+
+  KEY TRIGGER: Mercedes-Benz Cars unit growth went from -12.3% (Q3 2025) to -11.6% (Q4 2025);
+  the bear case needs vans and financial services to fall
+  with it. The truck business has left the Group: the bear needs
+  car demand and margins to turn down together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €5.34  (FY2026E: no EPS outlook, FY25's €5.34 stands)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2016 6.5x, 2017 6.2x, 2018 6.7x, 2020 6.4x, 2021 5.6x, 2022 3.7x, 2023 4.1x, 2024 5.0x, 2025 8.7x, 2026 9.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €32/share
+  Current €51 vs Updated EPP €32:  +59%  ⚠ far above floor — large drawdown room
+  Bear €7 vs Updated EPP €32:  -78%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Mercedes-Benz Cars unit sales               -1.0      +10.6   BASE floor (vs -12 now)
+  Truck unit sales (left the Group)           -10.0        n/r   BASE floor (not reported now)
+  Revenue growth                              -7.0       +5.4   BASE floor (vs -12 now)
+  Cars return on sales change               -440.0      +15.8   BASE floor (vs -456 now)
+  Group EBIT margin change                  -690.0     -310.0   BASE floor (vs -380 now)
+  EV shift: net effect on Mercedes-Benz's profit             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €5.34 × (1+0.0%)² = €5.34
+  At 7x P/E (conservative):  €37/share
+  + Cumul. dividends (2yr):  +€7.21/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €37  (▼13 from €51)
+  Conservative total return:  -12% over 2yr  = -6%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (9.5x)
+  mean-reverts to 7x. Breakeven at 7x needs FY2028E EPS of €6.24,
+  i.e. 8.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €45.60  –  €62.34  (at 31th pct of range)
+  Annual dividend:      €3.50/share  (yield 6.9%)
+  Realized vol (1yr):   27% annualized
+  Beta vs broad market: 0.33
+  1-sigma range (1yr):  €37  –  €65  (€51 ± 27%)
+  2-sigma range (1yr):  €23  –  €78
+  ────────────────────────────────────────────────────────────
+  Bear €7 requires:  ~3.2σ price move  (unusual — requires fundamental break)
+  A maker of cars and vans with a 0.3 beta: the stock is +9% off its April
+  low while Mercedes-Benz Cars unit growth went from -12.3% (Q3 2025) to -11.6% (Q4 2025).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.47   4.7x  €      7    53.1%      5.2%   +47.9pp  EPS -47.6%/yr (worst year FY16-FY25 ex-FY19, capped at 0%); P/E to its 10th pct
+  BASE        4.21   7.4x  €     31    35.0%     18.0%   +17.0pp  EPS -11.2%/yr (Q4 revenue growth + margin + buyback); P/E at its 10-yr ex-FY19 median
+  BULL        4.89   9.5x  €     46    10.0%     62.8%   -52.8pp  EPS -4.4%/yr (FY16-FY25 ex-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      21.16  11.0x  €    233     1.9%     14.0%   -12.1pp  EPS +99.0%/yr (best 2-yr run FY16-FY25 ex-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €24  /  Market EV: €68  /  Current: €51
+  Conservative EV (2yr, ④): €37 + €7.21 divs = €45 total value
+  Downside (→ Bear €7): 86.2%   Upside (→ Bull €46): -9.6%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €51 the market needs €67 in two years —
+  above the BULL case. That is a market composite of 2.80 against a model
+  read of 1.32: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +59%    -1.48  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    13.65x     +59%    -1.07  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +59%    -1.63  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +59%    -1.45  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +59%    -1.50  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +59%    -1.18  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx      +6%    -1.38  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +59%    -1.36  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2026 print (spring 2026) — the next read on car unit sales (-11.6% now) and the outlook
+  (2) Cars return on sales — -455.8bp in Q4 2025: volume and mix against plant utilization and residual values
+  (3) The FY26 outlook in words: 'Group revenue seen at the prior-year level, Group EBIT seen significantly above the previous year’s level' (Mercedes-Benz Group release of the 2025 results)
+  (4) Group EBIT margin — 4.48% in Q4 2025 (-380.0bp): where special items and associated companies land
+  (5) Capital return at 10x — dividend €3.50 a year; a dividend cut from €4.30 for 2024: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €32  |  ADD below ~€26  |  TRIM above €46
+════════════════════════════════════════════════════════════════════════
+
