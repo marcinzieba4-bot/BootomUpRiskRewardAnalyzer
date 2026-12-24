@@ -9,6 +9,7 @@ full-year actuals raise EPS $0.10 (an excluded year comes back at $0.50); each v
 changes a sentence; a guide's range or words are changed, a split's ratio in words, a dividend's rate, and a vintage's reading of a theme and words
 on a lawsuit. Four processes: under a minute for two years, about a minute and a half for four.
     2010-2013: --start 2009-10-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31
+    2014-2017: --start 2013-10-01 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31
 """
 import argparse
 import contextlib
@@ -60,7 +61,8 @@ def bump_print(p):
     ox = pct(r["rd_prior_k"] + r["sga_prior_k"], r["rd_k"] + r["sga_k"])
     p.update(seq_pct=r1(pct(r["sales_prev_q_k"], r["sales_k"])), gross_margin=round(gm + 0.0, 2), op_margin=round(om + 0.0, 2), opex_gap_pp=r1(ox - g),
              gross_margin_bp=r1((gm - m(r["gross_profit_prior_k"], r["sales_prior_k"])) * 100), op_margin_bp=r1((om - m(r["op_income_prior_k"], r["sales_prior_k"])) * 100))
-    p["inventory_gap_pp"] = r1(pct(r["inventory_prior_k"], r["inventory_k"]) - g)
+    if r["inventory_k"] is not None:       # a release without a balance sheet has none
+        p["inventory_gap_pp"] = r1(pct(r["inventory_prior_k"], r["inventory_k"]) - g)
 
 
 def bump_fy(p):
