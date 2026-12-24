@@ -1,0 +1,367 @@
+#!/usr/bin/env python3
+"""
+Build ORLY retrospective models from the dated fact sheet (retro/facts/ORLY.json).
+
+The ORLY sibling of build_tgt.py: the same frozen rules (retro method r2), the same weekly dates and the same market statistics, with
+auto-parts retail signals in the LOW layout (retro/templates/orly_engine.py.tmpl). For each as-of date the builder
+  1. selects only the history vintage, prints, guides and steps of the CSK Auto purchase whose 'published' date is <= AS_OF,
+  2. computes every market statistic from daily prices truncated at AS_OF, as traded (Yahoo's series times the split factors it books after AS_OF),
+  3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
+
+The fiscal year is the calendar year. The method r2 inputs map as follows (retro/README.md, "ORLY"):
+  - current-FY EPS: the midpoint of the latest EPS range a filing gives for the year, on the company's basis without the charges of the
+    CSK purchase where it gives one; no range: the last full year's EPS stands,
+  - forward revenue growth: no filing guides total sales, so the latest quarter's sales growth as published, an acquisition included;
+    the comparable-store ranges are shown and drive nothing,
+  - no margin guide: no guided step, and the margin signal takes the latest quarter's change,
+  - no dividend; the share count grows, so the buyback term is negative.
+A Q4 release adds its year to the history, which keeps the ten years to the latest one ("Adding dates", step 4).
+
+Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
+the first trading day after it. A release counts from EDGAR's acceptance of its 8-K; one accepted before the close on the week's last
+trading day meets that day's close.
+
+Output goes to staging/retrospective/ORLY until the series is added to the archive (--out archive/retrospective/ORLY).
+
+Usage
+  python3 retro/build_orly.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_orly.py 2008-02-26
+Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ORLY/<AS_OF>
+"""
+import argparse
+import datetime as dt
+import json
+import math
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, ".."))
+sys.path.insert(0, HERE)
+import retro_tool  # noqa: E402
+from build_acn import MONTHS, load_series, minus_years, weekly_dates  # noqa: E402
+from build_unp import money  # noqa: E402
+
+FACTS = os.path.join(HERE, "facts", "ORLY.json")
+ENGINE = os.path.join(HERE, "templates", "orly_engine.py.tmpl")
+OUT = os.path.join(ROOT, "staging", "retrospective", "ORLY")
+# rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
+ENGINE_THRESHOLDS = {"comps": (0, 3, 7, 10), "gross_margin": (-170, -70, 30, 130), "sales": (4, 12, 20, 95),
+                     "inventory_gap": (51, 25, -1, -8), "op_margin": (-520, -250, 20, 130)}
+RULE_T_KEYS = {"comps": (1, False), "gross_margin": (10, False), "sales": (1, False), "inventory_gap": (1, True),
+               "op_margin": (10, False)}           # (rounding unit, lower is better)
+
+
+def fiscal_year(day):
+    """O'Reilly's fiscal year is the calendar year."""
+    return int(day[:4])
+
+
+def eps_rng(lo, hi):
+    """an EPS range: '3.13-3.17', or one figure for a point"""
+    return money(lo) if lo == hi else f"{money(lo)}-{money(hi)}"
+
+
+def rule_t(rt):
+    """Rule T thresholds from the annual values: XBULL best, BULL median, BASE worst, BEAR one median-to-worst step beyond the worst; rounded
+    half up to whole percent and points and to 10 bp. Every value but comparable store sales (a published figure) is first re-derived from
+    the raw figures the fact sheet keeps, each change within one filing."""
+    r2 = lambda x: round(x + 1e-12, 2) + 0.0
+    g = lambda v: (v[1] / v[0] - 1) * 100
+    raw = lambda k: rt[k]["raw"].items()
+    step = lambda r: r2((r["profit_k"][1] / r["sales_k"][1] - r["profit_k"][0] / r["sales_k"][0]) * 1e4)
+    want = {"sales": {y: r2(g(r["sales_k"])) for y, r in raw("sales")},
+            "gross_margin": {y: step(r) for y, r in raw("gross_margin")}, "op_margin": {y: step(r) for y, r in raw("op_margin")},
+            "inventory_gap": {y: r2(g(r["inventory_k"]) - g(r["sales_k"])) for y, r in raw("inventory_gap")}}
+    out = {}
+    for k, (unit, lower) in RULE_T_KEYS.items():
+        assert (rt[k]["unit"], rt[k]["lower_is_better"]) == (unit, lower), (k, "the fact sheet's unit or direction differs")
+        assert k == "comps" or all(abs(v - want[k][y]) < 0.011 for y, v in rt[k]["values"].items()), (k, "values differ from the raw figures")
+        v = sorted(rt[k]["values"].values())
+        assert len(v) >= 2, (k, "rule T needs at least two annual values")
+        n = len(v)
+        med = v[n // 2] if n % 2 else (v[n // 2 - 1] + v[n // 2]) / 2
+        worst, best = (v[-1], v[0]) if lower else (v[0], v[-1])
+        r = lambda x: math.floor(x / unit + 0.5) * unit
+        out[k] = (r(worst + (worst - med)), r(worst), r(med), r(best))
+        assert tuple(rt[k]["thresholds"][t] for t in ("BEAR", "BASE", "BULL", "XBULL")) == out[k], (k, "stored thresholds differ")
+    return out
+
+
+def check_print(p):
+    """Re-derive a print's growth, margins and inventory growth from its raw published figures (they must match)."""
+    r = p["raw"]
+    m, m0 = r["gross_k"] / r["sales_k"] * 100, r["gross_prior_k"] / r["sales_prior_k"] * 100
+    o, o0 = r["opinc_k"] / r["sales_k"] * 100, r["opinc_prior_k"] / r["sales_prior_k"] * 100
+    sp = round((r["sales_k"] / r["sales_prior_k"] - 1) * 100, 1)
+    ip = round((r["inv_k"] / r["inv_prior_k"] - 1) * 100, 1)
+    want = {"sales_b": round(r["sales_k"] / 1e6, 3), "sales_pct": sp, "gross_margin": round(m, 2), "gross_margin_bp": round((m - m0) * 100, 1),
+            "op_margin": round(o, 2), "op_margin_bp": round((o - o0) * 100, 1), "inventory_pct": ip, "inventory_gap_pp": round(ip - sp, 1),
+            "diluted_shares_m": round(r["diluted_shares_k"] / 1000, 3)}
+    for k, v in want.items():
+        assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+
+
+def build(as_of, facts, raw, spx, engine, out):
+    if as_of not in raw:
+        sys.exit(f"{as_of} is not a trading day")
+    # every price of the window on one share basis: Yahoo's series times the split factors it books after AS_OF. Every per-share figure of the
+    # sheet is printed on the basis after the June 2005 split (10-Ks of FY2005 on), the last split a filing of the range knows
+    fx = retro_tool.split_factor(retro_tool.chart("ORLY"), as_of)
+    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
+    assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
+    for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
+        check_print(p)
+    vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
+    if not vintages:
+        sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
+    h = vintages[-1]                                   # latest annual history public on AS_OF
+    # prints published by AS_OF that report a fiscal year after the history (a Q4 print reports the year just ended, so it
+    # stays in scope after the 10-K that follows it)
+    first_fy = max(int(k) for k in h["eps_normalized"]) + 1
+    guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
+    prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
+    # no disruption theme in taxonomy_eras.json is live for an auto parts chain in 2008-2009: an event needs its encoding decided first
+    if any(e["published"] <= as_of for e in facts["events"]):
+        sys.exit(f"{as_of}: the ORLY builder has no encoding for events; decide one first")
+    if not prints:
+        sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
+    # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
+    h = {**h, "extended": ""}
+    for p in prints:
+        a = p.get("fy_actual")
+        if a and a["fy"] > max(map(int, h["eps_normalized"])):      # the 10-K vintage, once out, wins; a year older than it stays out
+            y = str(a["fy"])
+            ten = lambda s, v: {k: x for k, x in {**s, y: v}.items() if int(k) > int(y) - 10}     # the ten fiscal years to the latest one
+            h.update(fy_label=a["fy_label"],
+                     eps_normalized=ten(h["eps_normalized"], a["eps_normalized"]),
+                     revenue_usd_b=ten(h["revenue_usd_b"], a["revenue_usd_b"]),
+                     diluted_shares_m=ten(h["diluted_shares_m"], a["diluted_shares_m"]),
+                     normalization=f'{h["normalization"]}; {a["normalization_note"]}',
+                     prev_fy_op_margin=a["op_margin"], prev_fy_op_margin_note=a["op_margin_note"],
+                     prev_fy_gross_margin=a["gross_margin"], prev_fy_sales_growth=a["sales_growth"],
+                     prev_fy_comps=a["comps_pct"], prev_fy_stores=a["stores"],
+                     tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
+                     other_expense_b=a["other_expense_b"], other_expense_note=f'{a["fy_label"]} operating income less income before income taxes ({p["source"]})',
+                     extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+            if "fcf_b" in a:
+                h.update(fcf_b=a["fcf_b"], fcf_label=a["fy_label"], fcf_note=a["fcf_note"])
+    latest = prints[-1]
+    # the previous quarter is the print published just before the latest one (in or out of the history's scope)
+    public = [p for p in facts["prints"] if p["published"] <= as_of]
+    i = public.index(latest)
+    assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
+    prev = (public[i - 1]["comps_pct"], public[i - 1]["quarter"])
+    eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
+    cur_fy = max(eps_hist) + 1
+    fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
+    nq = latest["q"]
+    next_q = f"Q{nq % 4 + 1} FY{(latest['fy'] + (1 if nq == 4 else 0)) % 100:02d}"
+
+    # ── guides for the current fiscal year, each field from the latest guide that states it ──
+    guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    ge = next((g for g in reversed(guides) if "eps_guide" in g), None)
+    gw = next((g for g in reversed(guides) if "fy_words" in g), None)
+    if gw and ge and gw["published"] < ge["published"]:
+        gw = None                            # a later figure replaces words about an earlier one
+    last_fy = f"FY{(cur_fy - 1) % 100:02d}"
+    if ge:                                   # a figure stands until a later figure replaces it
+        eps_now = round(sum(ge["eps_guide"]) / 2, 3)
+        eps_label = f"{fy_e} EPS, guide midpoint"
+    else:                                    # no EPS range for the year in a filing: the last full year's EPS stands (rollover rule)
+        eps_now = eps_hist[cur_fy - 1]
+        eps_label = f"{fy_e} EPS, {last_fy}'s figure standing (no guide in a filing)"
+    # no filing guides total sales: the latest quarter's growth as published, an acquisition included (the AVGO, FCX and NVDA rule)
+    fwd = [latest["sales_pct"]] * 2
+    fwd_label = f"no {fy_now} sales guide, {latest['quarter']} sales"
+    fwd_short, fwd_period = f"{latest['quarter'][:2]} sales", latest["quarter"]
+    fwd_kind = f"no sales guide in numbers: {latest['quarter']} sales growth as reported" + (f" ({latest['growth_note']})" if latest.get("growth_note") else "")
+    fy_rev_label = f"{latest['quarter']} sales growth applied to the year (no {fy_now} sales guide)"
+    if guides:
+        bits = [f"EPS ${eps_rng(*ge['eps_guide'])} ({ge['eps_guide_note']}; {ge['doc']})" if ge else f"no {fy_now} EPS range in a filing"]
+        if gw:
+            bits.append(f"{gw['fy_words']} ({gw['doc']})")
+        guide_text = f"{fy_now} guide: " + "; ".join(bits)
+    else:
+        guide_text = f"{fy_now}: no guide in a filing yet"
+    prev_margin = h["prev_fy_op_margin"]
+
+    # ── market statistics, prices truncated at AS_OF ──
+    days = sorted(d for d in px if d <= as_of)
+    close = px[as_of][2]
+    yr = [d for d in days if d > minus_years(as_of, 1)]
+    low52, high52 = min(px[d][1] for d in yr), max(px[d][0] for d in yr)
+    common = [d for d in yr if d in spx]
+    ra = [math.log(px[common[i]][2] / px[common[i - 1]][2]) for i in range(1, len(common))]
+    rm = [math.log(spx[common[i]][2] / spx[common[i - 1]][2]) for i in range(1, len(common))]
+    ma, mm = sum(ra) / len(ra), sum(rm) / len(rm)
+    vol = (sum((x - ma) ** 2 for x in ra) / len(ra)) ** 0.5 * 252 ** 0.5
+    beta = (sum((x - ma) * (y - mm) for x, y in zip(ra, rm)) / len(ra)) / (sum((y - mm) ** 2 for y in rm) / len(rm))
+    eps = {**eps_hist, cur_fy: eps_now}                                # + current-FY EPS, for the P/E series
+    fy = lambda d: min(fiscal_year(d), cur_fy)     # a day past the last guided year keeps that year's EPS
+    window = [d for d in days if d > minus_years(as_of, 10)]
+    assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
+    years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
+    window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr"
+    pe = {d: px[d][2] / eps[fy(d)] for d in window}
+    srt = sorted(pe.values())
+    qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
+    pctl = {"p5": qtl(.05), "p10": qtl(.10), "p25": qtl(.25), "median": qtl(.5), "p75": qtl(.75), "p90": qtl(.9), "max": round(srt[-1], 1)}
+    pe_now_pctl = round(sum(v <= close / eps_now for v in srt) / len(srt) * 100)
+    yearly = []
+    for y in sorted({d[:4] for d in window}):
+        dd = min((d for d in window if d.startswith(y)), key=lambda d: pe[d])
+        yearly.append((y, round(pe[dd], 1), dd))
+    ref = min(yr, key=lambda d: px[d][2])
+
+    # ── text from facts only: the step of the CSK Auto purchase public on AS_OF, until the vintage that reports it ──
+    steps = [x for x in facts["deal"] if h["published"] < x["published"] <= as_of]
+    cat3 = (f"(3) {fy_now} EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" if ge else f"(3) A {fy_now} EPS guide in a filing — none yet")
+    cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp): "
+            "where expense deleverage shows first")
+
+    after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
+    tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
+    same_day = [p for p in prints if p["published"] == as_of]     # only a release public before AS_OF's close can meet it
+    if same_day:
+        rt = same_day[-1]["release_time"]      # accepted after the close of the day before, before the open or during the session
+        assert rt.endswith(f"counts from {as_of}") or "before the open" in rt or "during the session" in rt, (as_of, same_day[-1]["quarter"], rt)
+        tag = f"(day of the {same_day[-1]['quarter']} print, public before the close)"
+
+    renames = [n for n in facts.get("company_names", []) if h["published"] < n["published"] <= as_of]
+    company = renames[-1]["name"] if renames else h["company"]
+    exchange = h["exchange"]
+    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [x["source"] for x in steps]
+           + [n["source"] for n in renames] + [public[i - 1]["source"]])
+    sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
+    sources.append({"id": "OR0", "published": as_of, "title": "Yahoo Finance daily prices, ORLY and S&P 500, truncated at AS_OF",
+                    "url": "https://finance.yahoo.com/quote/ORLY/history",
+                    "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E distribution"})
+    for s in sources:
+        assert s["published"] <= as_of, (as_of, s["id"])
+
+    latest_keys = ("quarter", "release", "sales_b", "sales_pct", "comps_pct", "gross_margin", "gross_margin_bp", "op_margin",
+                   "op_margin_bp", "inventory_pct", "inventory_gap_pp", "eps_q", "eps_q_prior")
+    rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
+    shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
+    eps_note = (f"; operating margin {latest['op_margin_note']}" if latest.get("op_margin_note") else "") + \
+               (f"; EPS {latest['eps_note']}" if latest.get("eps_note") else "")
+    comps_txt = f"comparable store sales {latest['comps_pct']:+.1f}%" + (f" ({latest['comps_note']})" if latest.get("comps_note") else "")
+    growth_txt = f"; sales growth: {latest['growth_note']}" if latest.get("growth_note") else ""
+    deal_txt = f"; {steps[-1]['text']}" if steps else ""
+    volumes = (f"{comps_txt[0].upper()}{comps_txt[1:]}; inventory ${latest['raw']['inv_k'] / 1e6:.2f}B {latest['inventory_pct']:+.1f}% year on year"
+               f"{growth_txt}{eps_note}{deal_txt}")
+    stores_txt, comps_fy = h["prev_fy_stores"], f"comparable store sales {h['prev_fy_comps']:+.1f}%"
+    R = repr
+    head = f'''#!/usr/bin/env python3
+"""
+ORLY Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
+──────────────────────────────────────────────────────────────────────
+{company} ({exchange}: ORLY)  ·  {h["business_line"]}
+Generated by retro/build_orly.py from retro/facts/ORLY.json: the constants below are the facts public on
+AS_OF; the engine underneath derives every scenario input from them by frozen rules. Do not edit by hand.
+
+Format: segment bridge → signal dashboard → bear anatomy → updated EPP →
+        conservative growth → volatility context → probability → robustness
+"""
+
+# ── RETROSPECTIVE FRAME ───────────────────────────────────────────────────────
+TICKER      = "ORLY"
+COMPANY     = {R(company)}
+AS_OF       = "{as_of}"
+PRICE_DATE  = "{as_of}"
+METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs "
+               "derived from dated facts by frozen rules (retro/README.md); auto-parts retail signals")
+SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
+
+# Durability as judged on AS_OF from the dated facts above.
+PIT_PROFILE = {{
+    "kind": "DURABLE",
+    "risk": 2,
+    "why": {R(h["why"])},
+    "theme_watch": [],
+    "evidence": [],
+}}
+
+# ── FACTS: market (prices truncated at AS_OF, as traded on each day) ──────────
+CURRENT_PRICE   = {close:.2f}   # USD, {exchange} close {as_of}, as traded
+REQUIRED_RETURN = 0.15
+HORIZON_YEARS   = 2
+PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below
+PE_NOW_PCTL     = {pe_now_pctl}    # share of those daily P/Es at or below the AS_OF one
+WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF
+YEARLY_MIN_PE   = {R(yearly)}   # (calendar year, lowest P/E, date)
+VOL_ANNUAL_PCT  = {vol:.3f}   # 1-yr realized, daily log returns
+VOL_BETA        = {beta:.2f}    # 1-yr beta vs S&P 500
+VOL_52W_LOW     = {low52:.2f}
+VOL_52W_HIGH    = {high52:.2f}
+REF_LOW         = {px[ref][2]:.2f}   # lowest close of the last 52 weeks, {ref}
+REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
+
+# ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
+EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
+REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # sales, USD bn
+SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # diluted, millions
+FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
+PREV_FY_MARGIN = {prev_margin}   # operating margin, {h["prev_fy_op_margin_note"]}
+TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
+OTHER_EXPENSE_B = {h["other_expense_b"]}   # {h["other_expense_note"]}
+CONS_DIVIDEND = 0.0   # no dividend
+VOL_DIVIDEND  = CONS_DIVIDEND
+MARGIN_SIGNAL_NAME = "Operating margin change"
+
+# ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} guide ──
+LATEST          = {R({k: latest.get(k) for k in latest_keys})}
+PREV_COMPS      = {R(prev)}
+EPP_TODAY_EPS   = {eps_now}   # {eps_label}
+EPS_LABEL       = {R(eps_label)}
+FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_kind}
+FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
+GUIDE_TEXT      = {R(guide_text)}
+MARGIN_GUIDED   = False   # no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
+FY_MARGIN_BASE  = {prev_margin}
+FY_REVENUE_B    = {rev[max(rev)] * (1 + fwd[0] / 100):.3f}
+FY_REVENUE_LABEL = {R(fy_rev_label)}
+SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
+GROUPS          = {R([tuple(g) for g in h["groups"]])}
+GROUPS_BASIS    = {R(h["groups_basis"])}
+NEXT_PRINT      = {R(latest["next_print"])}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} sales {h['prev_fy_sales_growth']:+.1f}% on {comps_fy}, {stores_txt}; {latest['quarter'].split()[0]} gross margin {latest['gross_margin']:.2f}% ({latest['gross_margin_bp']:+.1f}bp)")}
+BALANCE_TEXT    = {R(f"Cash ${latest['cash_b'] * 1000:,.0f}M and debt ${latest['debt_b'] * 1000:,.0f}M at {latest['period_end']}, {h['fcf_label']} free cash flow {'-' if h['fcf_b'] < 0 else ''}${abs(h['fcf_b']) * 1000:,.0f}M, {h['cash_return_text']}")}
+VOLUMES_TEXT    = {R(volumes)}
+CAPITAL_RETURN  = {R(latest["cash_return_text"])}
+THEME_FACTORS   = []
+THEME_SIGNAL_NAME    = 'Disruption theme: none live'
+THEME_SIGNAL_TRIGGER = 'No live disruption theme'
+THEME_SUMMARY        = 'no disruption theme has dated evidence'
+KEY_TRIGGER_TAIL     = 'The bear needs repair\\n  work deferred and price competition to rise while comparable store sales fall.'
+CATALYST_3      = {R(cat3)}
+CATALYST_4      = {R(cat4)}
+'''
+    os.makedirs(os.path.join(out, as_of), exist_ok=True)
+    with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
+        fh.write(head + engine)
+    return tag, latest["quarter"]
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("dates", nargs="*")
+    ap.add_argument("--weekly", nargs=2, metavar=("START", "END"))
+    ap.add_argument("--out", default=OUT, help="output folder (default staging/retrospective/ORLY)")
+    a = ap.parse_args()
+    with open(FACTS, encoding="utf-8") as fh:
+        facts = json.load(fh)
+    with open(ENGINE, encoding="utf-8") as fh:
+        engine = fh.read()
+    raw, spx = load_series("ORLY"), load_series("^GSPC")
+    dates = list(a.dates)
+    if a.weekly:
+        dates += weekly_dates(a.weekly[0], a.weekly[1], sorted(raw), facts["prints"])
+    for d in sorted(set(dates)):
+        tag, q = build(d, facts, raw, spx, engine, os.path.abspath(a.out))
+        print(f"{d}  {tag:<34}  latest print {q:<8}")
+
+
+if __name__ == "__main__":
+    main()
