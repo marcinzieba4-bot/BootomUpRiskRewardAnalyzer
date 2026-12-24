@@ -5821,5 +5821,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   through 2009. No EPS is guided; BASE is the 2007 revenue figure (0%), then the latest quarter's growth on the company's adjusted basis. Yahoo's closes need the factor 1.202288
   that `retro_tool.add_unlisted_factor` holds; the closes as traded match the 20-Fs' prices to the cent. Signals: car and truck unit sales, revenue, Cars return on sales,
   Group EBIT margin. CYCLICAL, no live theme. CHEAP 87, RICH 16, FAIR 2. Keeping 2008 at €1.71 would turn all 46 dates from 2009-02-18 to RICH; EPS from net profit
-  would move 29. The next range is a new `gen_mbg_2010.py`: 2009 is a loss, and SEC filings end in June 2010. Details: README, "MBG". FINDINGS.md and outcome.json are hindsight.
+  would move 29. Details: README, "MBG". FINDINGS.md and outcome.json are hindsight.
+  2010-2013: 209 more dates (2010-01-08 to 2013-12-30), none refused, all CHEAP (BUY 185, ACCUMULATE 24). `fetch_mbg_2010.py` and `gen_mbg_2010.py` append them. After the
+  Form 15F of June 2010 the sources are the company's own sites (annual reports, 2013 fact sheets, and its Italian and Dutch press sites for the releases), used from the
+  next Xetra day because they print no hour. 2009 (a loss, also without its special items) is excluded, so 2007's €4.67 stands until 2011-02-17; then €4.28, €5.32, €5.71. Fourth quarters
+  of 2010-2012 are the year less its three quarters. CLOUD read as not relevant. Keeping 2008 at €1.71 would move 61 classes, a five-year P/E window 42.
+  Next: 2003 leaves the window, the FY2013 EPS holds the gain on EADS shares, and 2012 is restated in the Annual Report 2013. Details: README, "MBG 2010-2013".
 <!-- MBG notes end -->

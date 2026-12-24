@@ -19,12 +19,17 @@ The method r2 inputs map as follows (retro/README.md, "MBG"):
     (exchange rates, in some reports also the consolidated group), or as reported where the release states the effect for the year only,
   - guided margin step: none (EBIT outlooks in euros are text),
   - a results release is an annual vintage of its own, replaced by the 20-F two weeks later,
-  - preliminary quarterly figures (2009-10-19) are text until the full report: they hold no unit sales.
+  - preliminary quarterly figures (2009-10-19, 2010-04-19, 2010-07-16) are text until the full report: they hold no unit sales,
+  - from the second quarter of 2010 (the company left the SEC) the releases print revenue to EUR 0.1 billion and unit sales to hundreds, with the car
+    division's return on sales, which the signal uses as printed; a fourth quarter after 2009 is the year less its three quarters as published,
+  - 2009 is a loss, also without its special items, and leaves the history like 2003 and 2008,
+  - CLOUD, live from 2012-10-30, is read on the company's annual reports: they do not name it, so the watch list stays empty.
 
 Output goes to staging/retrospective/MBG until the series is added to the archive (--out archive/retrospective/MBG).
 
 Usage
   python3 retro/build_mbg.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_mbg.py --weekly 2010-01-01 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MBG/20*/ --no-index
 """
 import argparse
@@ -98,7 +103,7 @@ def check_print(p):
     r = p["raw"]
     g = lambda x: round((x[0] / x[1] - 1) * 100 + 0.0, 1)
     m = lambda e, s: [r[e][i] / r[s][i] * 100 for i in (0, 1)]
-    (c, c0), (e, e0) = m("cars_ebit_m", "cars_revenue_m"), m("ebit_m", "revenue_m")
+    (c, c0), (e, e0) = r.get("cars_ros_printed") or m("cars_ebit_m", "cars_revenue_m"), m("ebit_m", "revenue_m")   # the release's own return on sales first
     want = {"revenue_b": round(r["revenue_m"][0] / 1000, 3), "revenue_pct": g(r["revenue_m"]), "cars_pct": g(r["cars_units"]), "trucks_pct": g(r["trucks_units"]),
             "cars_ros": round(c, 2), "cars_ros_bp": round((c - c0) * 100, 1), "ebit_margin": round(e, 2), "ebit_margin_bp": round((e - e0) * 100, 1),
             "lc_pct": float(r["adjusted_growth"]) if r["adjusted_growth"] is not None else g(r["revenue_m"])}
@@ -233,10 +238,13 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  the bear needs cars and trucks to turn down together.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    if [k for _, k, _ in live] != ["OFFSHORE"]:
+    readings = {r["theme"]: r for r in facts.get("theme_readings", []) if r["published"] <= as_of}     # the latest reading of each theme
+    if [k for _, k, _ in live if k != "OFFSHORE" and k not in readings]:
         sys.exit(f"{as_of}: read the live themes {[k for _, k, _ in live]} on the company's own reports first")
-    why = (h["why"] + "; no disruption theme in the registry is live for a vehicle maker on this date (OFFSHORE is scoped to IT "
-           "services), so the watch list is empty")
+    cloud = [readings[k] for _, k, _ in live if k == "CLOUD"]
+    assert len(live) == 1 + len(cloud), (as_of, "a live theme without wording", live)
+    scoped = "OFFSHORE is scoped to IT services" + "".join(f", CLOUD to IT hardware, software and data centers, and {r['text']}" for r in cloud)
+    why = (h["why"] + f"; no disruption theme in the registry is live for a vehicle maker on this date ({scoped}), so the watch list is empty")
     cat3 = f"(3) The {fy_now} outlook in words: '{ga['words']}' ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
     cat4 = (f"(4) Group EBIT margin — {latest['ebit_margin']:.2f}% in {latest['quarter']} ({latest['ebit_margin_bp']:+.1f}bp): "
             "where special items and associated companies land")
@@ -245,7 +253,8 @@ def build(as_of, facts, raw, spx, engine, out):
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print'].split(' print')[0]} print)"
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
-        assert "public by that day's Xetra close" in same_day[-1]["release_time"], (as_of, same_day[-1]["quarter"], "no evidence of the hour")
+        assert "public by that day's Xetra close" in same_day[-1]["release_time"] or "it counts from the next" in same_day[-1]["release_time"], (
+            as_of, same_day[-1]["quarter"], "no evidence of the hour")
         tag = f"(the {same_day[-1]['quarter']} print, released the trading day before)"
 
     company, exchange, listed = h["company"], h["exchange"], h["listed_symbol"]
@@ -253,7 +262,9 @@ def build(as_of, facts, raw, spx, engine, out):
     rt_ids = sorted({r["source"] for v in facts["rule_t"].values() for r in v["raw"].values()}, key=lambda s: int(s[2:]))
     ids = (rt_ids + h["history_sources"] + list(h["sources"]) + [x["source"] for x in h["excluded_years"].values()] + [p["source"] for p in prints]
            + [public[i - 1]["source"]] + [g["source"] for g in every])
-    sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
+    ids += [r["source"] for r in cloud]
+    # a source's present address (hosted_at) stays in the fact sheet: its host can carry a name of a later day
+    sources = [dict(id=i, **{k: v for k, v in facts["sources"][i].items() if k != "hosted_at"}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, MBG.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/MBG.DE/history",
                     "supports": f"close €{close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E distribution"})
@@ -271,6 +282,9 @@ def build(as_of, facts, raw, spx, engine, out):
     lead_name, lead_v = groups[0][0], groups[0][1]
     lead = lead_v / sum(v for _, v, _ in groups) * 100
     cash_return = h["cash_return_text"]
+    paid = f"dividend €{dividend:.2f} a year" if dividend else ""        # a year without a dividend: the text of the vintage says so
+    paid_text = f"{paid}, {cash_return}" if paid else cash_return
+    paid_line = f"{paid}; {cash_return}" if paid else cash_return
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -348,9 +362,9 @@ GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {growth_text}unit sales Mercedes-Benz Cars {h['prev_fy_cars_pct']:+.1f}% and Trucks {h['prev_fy_trucks_pct']:+.1f}% in {h['fy_label']}, {lead_name} {lead:.0f}% of {h['groups_basis'].split()[0]} revenue; {q2} Cars return on sales {latest['cars_ros']:.2f}% ({latest['cars_ros_bp']:+.1f}bp)")}
-BALANCE_TEXT    = {R(f"{cash_text}{fcf_text}dividend €{dividend:.2f} a year, {cash_return}")}
+BALANCE_TEXT    = {R(f"{cash_text}{fcf_text}{paid_text}")}
 VOLUMES_TEXT    = {R(volumes)}
-CAPITAL_RETURN  = {R(f"dividend €{dividend:.2f} a year; {cash_return}")}
+CAPITAL_RETURN  = {R(paid_line)}
 THEME_FACTORS   = {R(factors)}
 THEME_SIGNAL_NAME    = {R(sig_name)}
 THEME_SIGNAL_TRIGGER = {R(trigger)}
