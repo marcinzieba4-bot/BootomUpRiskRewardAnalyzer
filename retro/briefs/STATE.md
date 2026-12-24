@@ -41,12 +41,13 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | SIE | 2014-2017 | session_01XUZFMheRNay5bezWVWtc1q | 12-24 02:50 | merged 12-24: 29 dates (to 2014-07-25), RICH 29; 179 refused, no permitted source after SEC reporting ended. 2018-2021 and 2022-2026 are not opened: a source is the owner's question |
 | ORLY | 2018-2021 | session_01XUZFMkWFKeppXVCKfHwYmH | 12-24 03:02 | merged 12-24: 209 dates, CHEAP 75, FAIR 73, RICH 61 (the ten-year P/E window holds 113) |
 | ETN | 2018-2021 | session_01XUZFMmwjXVTuzePKAMfuxH | 12-24 03:07 | running |
-| BA | 2018-2021 | session_01XUZFMj1NETJaDwCJyem6Qd | 12-24 03:07 | running |
+| BA | 2018-2021 | session_01XUZFMj1NETJaDwCJyem6Qd | 12-24 03:07 | merged 12-24: 209 dates, RICH 110, CHEAP 85, FAIR 14 (FY2019 and FY2020 out as losses, 2018 EPS as the anchor holds 78) |
 | ADS | 2018-2021 | session_01XUZFMiBSvXEcRmjDPzXhGj | 12-24 03:07 | running |
 | RHM | 2014-2017 | session_01XUZFMmYZzr5P4fdDbAQhw7 | 12-24 03:17 | running |
 | MBG | 2014-2017 | session_01XUZFMksK6KLuweaF1n3ga2 | 12-24 03:17 | running |
 | SU | 2014-2017 | session_01XUZFMmvzden11o4rew3DRF | 12-24 03:24 | running |
 | RTX | 2018-2021 | session_01XUZFMj119m1NiYm688Ecdx | 12-24 03:27 | running |
+| ORLY | 2022-2026 | session_01XUZFMjXELbuj6aWQ6kTzCZ | 12-24 03:29 | running |
 
 ## Decisions given to sessions
 
