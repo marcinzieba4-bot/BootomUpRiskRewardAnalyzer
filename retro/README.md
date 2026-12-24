@@ -100363,8 +100363,12 @@ How far each call moves the classes (`sens_emr_2022.py`; no outcome consulted):
 | every data signal at BEAR / at XBULL | 20 / 2 | 0 / 0 |
 
 **Validation.** Verbatim 1004/1004; the generator regenerates the sheet and asserts the statement sums, segment sums, the printed pre-tax margins of all 20 quarters, year-ago quarters, nine months and the fourth quarter against the year, and releases against 10-Ks. `retro_tool run` passes on
-all 259. Its year warnings are Emerson's own words about the year ahead and a segment's $2,033M of sales. Controls: 210, none changes an earlier date, 16 inert (facts superseded before 2022-01-07 or within their own week, notes that close a deal, and a guide that repeats one). `leak_scan`: 0 hits in 135,796 pairs, positive control 259 of 259.
+all 259. Its year warnings are Emerson's own words about the year ahead and a segment's $2,033M of sales. Controls: 210, none changes an earlier date, 16 inert (facts superseded before 2022-01-07, or notes that close a deal). `leak_scan`: 0 hits in 135,796 pairs, positive control 259 of 259.
 `forward_refs`: 10, all read: six quotations about the year ahead, and the names of the new segments' first year, already under way. `selftext`: 1 miss in 1,510 tokens (`--allow EMO`), the words that open a sentence. Models of each vintage were read by eye.
+
+**Firewall** (after the build and this section were committed, before any outcome): 42 cutoffs, one at a time in each of four copies of the checkout; 0 files changed and 0 models hold planted text at every one. They are the range's first day and its first model's, every
+print, 10-K, recast, guide and deal date, GENAI's 2022-11-30, GLP1's 2023-08-08 and 2026-12-19, the day after the end. Positive controls: a print, a guide and a vintage planted on 2024-03-12 reach 2024-03-15 and not 2024-03-08, and a source dated after AS_OF is refused. Every date
+folder holds the same files and no stray date is left at the seam.
 
 **Regression.** Shared files gain only EMR's entries (one comment in the firewall block). No anachronism entry was added; AspenTech was already registered from 2021-10-12. `build_emr.py` learns six and seven segments and a segment without a year-ago figure.
 
