@@ -5775,6 +5775,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (€2.93 restated from the Annual Report 2012), 2012 €3.78 before goodwill impairment (€2.52 with it). From 2010 the midpoint of the company's EPS range is the current-year EPS and
   its operating margin the guided step. No order backlog figure since the Annual Report 2009: n/r. RICH 43, FAIR 3: 2009's -60% EPS is every date's BEAR case (without it 18 classes move
   to CHEAP). finanzen.net, onvista.de, investegate.co.uk and hugin.info are closed to us. Outcomes and FINDINGS.md are hindsight only.
+  2014-2017 (`gen_ads_2014.py`, AD19-AD59): all 208 dates built, every release on company.adidas.com. EPS without goodwill impairment, from continuing operations: €4.01 (2013; €3.93 restated), 3.05,
+  3.54, 4.99. Net income outlooks over the latest diluted count printed are the current-year EPS; sales outlooks in figures (2016, 2017) are BASE's; 'up to' and 'at least' are words. From 2017-07-28
+  the outlook is on the business without golf hardware and hockey (sales base €18.483B, margin from 8.40%). RICH 208, AVOID 208: 2009 is still every date's BEAR case. Outcomes are hindsight only.
 <!-- ADS notes end -->
 <!-- MBG notes start -->
   MBG (Daimler AG in these years, DaimlerChrysler AG to October 2007; Xetra: DAI, Yahoo MBG.DE, euros; CIK 1067318), the hundred-and-sixty-seventh ticker, sits in
