@@ -7,7 +7,7 @@ Extend retro/facts/ADS.json (adidas AG, Xetra: ADS, euros) to 2010-2013 from the
 
 It runs gen_ads.py (2008-2009) into a scratch file, appends the later sources, vintages, prints, outlooks and notes, and asserts that every
 earlier fact is unchanged. Every figure is read by a pattern in its own document; every quotation is asserted and listed for verbatim.py.
-Not reached (UNREACHED): nine interim releases, the results days of 2010 and 2012, whose hosted annual reports were made days later, and the ad hoc
+Not reached (UNREACHED): eleven interim releases (that of November 2009 in gen_ads.py), the results days of 2010 and 2012, whose hosted annual reports were made days later, and the ad hoc
 release of 19 September 2013 that changed the outlook. A session that has one adds it to fetch_ads.py and to P, and drops its line.
 """
 import copy
