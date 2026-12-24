@@ -113753,7 +113753,7 @@ python3 retro/tools/firewall.py CUTOFF TXN                      # one at a time 
 | 2017-07-27 to 2017-10-20 (13) | Q2 2017 | $3.48 | $80-95 | 23.0-27.4x (97-100) | 19x | +53% to +82% | +10.1% | +10.1% |
 | 2017-10-26 to 2017-12-29 (10) | Q3 2017 | $3.48 | $96-104 | 27.6-30.0x (99-100) | 19x | +84% to +100% | +12.9% | +12.9% |
 
-- **Every date is RICH** because the scenarios grow slowly against a 15% hurdle: BASE is the guide plus the buyback (-1% to +14% a year), and BULL, the ten-year EPS growth, is no higher on 127 of the 208 dates. BULL starts from 2004-2007 and no longer from 2003's low, so what made 2008-2012 CHEAP is gone.
+- **Every date is RICH** because the scenarios grow slowly against a 15% hurdle: BASE is the guide plus the buyback (-1% to +14% a year), and BULL, the ten-year EPS growth, is no higher on 127 of the 208 dates. From 2014-01-23 BULL is measured from 2004 or later and no longer from 2003's low, which gave BULL most of its growth in the earlier ranges.
 - **RICH does not always mean a high multiple.** On 2016-02-05 the P/E is 17.7x, the 37th percentile of its own range, and the class is still RICH: BASE growth is -1.1% a year. The nearest dates to FAIR are August 2015 to February 2016.
 - **The anchor lags.** $3.48 stands through 2017 while the last four quarters reach $4.28. On those the P/E at the end of 2017 is 24x and not 30x, still RICH.
 - **BEAR** is 2011's fall in EPS (-28.2% a year) throughout, and XBULL 2008-2010 (+34.9% a year), but for the first two dates (2003-2005, +47.2%).
