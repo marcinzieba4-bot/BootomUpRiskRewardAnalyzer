@@ -24,10 +24,13 @@ Added for 2014-2017 (retro/README.md, "SU 2014-2017"): a company name counts fro
 points against the year before, before currency effects, is a step from that year's adjusted margin; new words that contradict a margin range
 replace it with no field (`margin_replaced`); 2014 to 2016 are the company's adjusted EPS from the 2015 results on; ECOMMERCE, STREAMING and
 ENERGY_TRANSITION are read like CLOUD.
+Added for 2018-2021 (retro/README.md, "SU 2018-2021"): a suspension of the year's objectives (`withdrawn`, March 2020) voids every earlier objective
+for that year; dated notes for the purchases of these years; EV and CRYPTO are read like CLOUD.
 
   python3 retro/build_su.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_su.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_su.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_su.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SU/20*/ --no-index
 """
 import argparse
@@ -60,10 +63,12 @@ GUIDE_OPTIONAL = {"org_pct",          # the year's organic sales objective in nu
                   "margin_pct", "margin_base", "margin_base_note", "margin_base_source",      # the EBITA margin objective, and the last full year's margin on its basis
                   "org_bound", "margin_bound",      # a stated minimum: a one-sided bound, no field; it takes the place of an earlier range
                   "margin_replaced",  # an objective in words that contradicts the margin range before it: that range no longer stands
+                  "withdrawn",        # the year's objectives suspended: no earlier one for that year stands (the LOW, HON and BAS 2020 rule)
                   "english"}          # the company's own English text: its words need no translation
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "translation"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
-NOTE_KINDS = ("apc", "impairment", "scrip", "areva", "telvent", "invensys", "disposal", "aveva", "asco", "solar", "buyback")
+NOTE_KINDS = ("apc", "impairment", "scrip", "areva", "telvent", "invensys", "disposal", "aveva", "asco", "solar", "buyback",
+              "ige", "india", "rib", "osisoft", "software", "convertible")      # the purchases and the convertible bonds of 2018-2021
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the register's file names carry later deposit dates: never printed
 # what a results release's full year replaces in the vintage until the next document de référence
 ACTUAL_KEYS = ("prev_fy_op_margin", "prev_fy_op_margin_note", "profit_name", "prev_fy_net_margin", "prev_fy_sales_growth", "prev_fy_op_growth", "prev_fy_eps_growth", "tax_rate",
@@ -135,7 +140,7 @@ def on_basis(facts, as_of):
         for s in splits:
             ys = [y for y in sorted(v["eps_normalized"], key=int) if pub(v, "eps_sources", y) < s["effective"]]
             if ys:
-                notes.append(f"per share ÷{s['ratio']:g} for the {s['label']} split effective {s['effective']} ({s['source']}) on FY{ys[0][2:]}-FY{ys[-1][2:]}, as first published")
+                notes.append(f"per share ÷{s['ratio']:g} for the {s['label']} split effective {s['effective']} ({s['source']}) on FY{ys[0][2:]}{f"-FY{ys[-1][2:]}" if len(ys) > 1 else ""}, as first published")
         v["eps_normalized"] = {y: x / k(pub(v, "eps_sources", y)) for y, x in v["eps_normalized"].items()}
         v["shares_m"] = {y: x * k(pub(v, "shares_sources", y)) for y, x in v["shares_m"].items()}
         v["normalization"] = "; ".join([v["normalization"], *notes])
@@ -242,6 +247,8 @@ def build(as_of, facts, raw, spx, engine, out):
         for g in reversed(guides):
             if field in g:
                 return g
+            if g.get("withdrawn"):
+                return None
             if bound in g or (field == "margin_pct" and g.get("margin_replaced")):
                 return None
         return None
@@ -272,6 +279,8 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text += f"; {what} {'are one-sided bounds' if ' and ' in what else 'is a one-sided bound'}, no field"
     if ga and ga.get("margin_replaced"):
         guide_text += "; the words on the margin replace the earlier range, no field"
+    if ga and ga.get("withdrawn"):
+        guide_text += f"; no earlier objective for {fy_now} stands, no field"
     margin_guided = bool(gm)
     prev_margin, prev_margin_note = h["prev_fy_op_margin"], h["prev_fy_op_margin_note"]
     fy_margin_base = prev_margin
@@ -333,7 +342,7 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
     # CLOUD (live 2012-10-30) is read on the words of the document de référence in force: the reading of the vintage's date
     reads = {t["theme"]: t for t in facts.get("theme_reads", []) if t["published"] == h["published"]}
-    assert all(k == "OFFSHORE" or (k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION") and k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
+    assert all(k == "OFFSHORE" or (k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO") and k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
         as_of, "read the live themes on the company's own documents first", live)
     scoped = "no disruption theme in the registry is live for an electrical-equipment company on this date (OFFSHORE is scoped to IT services)"
     read_ids = []

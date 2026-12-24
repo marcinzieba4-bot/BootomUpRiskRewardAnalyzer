@@ -3537,6 +3537,18 @@
     "note": "Schneider Electric's agreement to buy ASCO Power Technologies, announced in its release of 2017-07-27 (SU 2014-2017); approximate"
    },
    {
+    "term": "RIB Software",
+    "first_seen": "2020-02-13",
+    "approx": true,
+    "note": "a maker of construction software; Schneider Electric's planned offer for it was announced in its release of 2020-02-13 (SU 2018-2021), the earliest of the documents read; approximate"
+   },
+   {
+    "term": "purchase of OSIsoft",
+    "first_seen": "2020-08-25",
+    "approx": true,
+    "note": "AVEVA's purchase of OSIsoft, proposed on 2020-08-25 according to Schneider Electric's release of that day (SU 2018-2021); approximate"
+   },
+   {
     "term": "UPS Access Point",
     "first_seen": "2013-04-26",
     "approx": true,

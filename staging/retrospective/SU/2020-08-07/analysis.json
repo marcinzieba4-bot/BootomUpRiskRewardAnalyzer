@@ -1,0 +1,318 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SU",
+ "company": "Schneider Electric SE",
+ "as_of": "2020-08-07",
+ "price_date": "2020-08-07",
+ "price": 103.1,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electrical-equipment signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "electrical distribution, automation and control, critical power and cooling, sold worldwide to builders, industry, utilities and data centres; the company says it 'est exposé aux fluctuations des cycles de croissance économique' (translation: is exposed to the swings of the cycles of economic growth; document d'enregistrement universel 2019, risk factors); no disruption theme live on this date applies to an electrical-equipment company: OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document d'enregistrement universel 2019 says that companies move computing to rented space and internet giants, both of which the company equips, and names the cloud in its risk factors as a driver of digitalization, not as a substitute for its electrical equipment; ECOMMERCE to physical shops and consumer distribution; the document d'enregistrement universel 2019 names the fast growth of electronic commerce in its risk factors, because it makes prices and markets more regional and global, not because it displaces the company's products or its distributors; STREAMING to television networks and pay-TV, which the company does not run; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the document d'enregistrement universel 2019 calls the energy transition a trend it is well placed for, with oil and gas as one customer group; EV to combustion powertrains, auto parts and fuel retail, none of which the company sells; the document d'enregistrement universel 2019 counts charging stations for electric vehicles among its products, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "electrical distribution, automation and control, critical power and cooling, sold worldwide to builders, industry, utilities and data centres; the company says it 'est exposé aux fluctuations des cycles de croissance économique' (translation: is exposed to the swings of the cycles of economic growth; document d'enregistrement universel 2019, risk factors); no disruption theme live on this date applies to an electrical-equipment company: OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document d'enregistrement universel 2019 says that companies move computing to rented space and internet giants, both of which the company equips, and names the cloud in its risk factors as a driver of digitalization, not as a substitute for its electrical equipment; ECOMMERCE to physical shops and consumer distribution; the document d'enregistrement universel 2019 names the fast growth of electronic commerce in its risk factors, because it makes prices and markets more regional and global, not because it displaces the company's products or its distributors; STREAMING to television networks and pay-TV, which the company does not run; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the document d'enregistrement universel 2019 calls the energy transition a trend it is well placed for, with oil and gas as one customer group; EV to combustion powertrains, auto parts and fuel retail, none of which the company sells; the document d'enregistrement universel 2019 counts charging stations for electric vehicles among its products, so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; +62% to EPP floor; model-vs-market gap -2.50; conservative 2yr -18%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 63.84,
+  "epp_gap_pct": 61.5,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.5,
+  "sca": -0.1,
+  "adj_composite": 1.3,
+  "market_composite": 3.8,
+  "adj_gap": -2.5,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -17.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.42,
+    "pe": 12.8,
+    "price": 57,
+    "desc": "EPS -8.8%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.95,
+    "pe": 15.9,
+    "price": 63,
+    "desc": "EPS -13.9%/yr (FY20 organic objective + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.92,
+    "pe": 17.3,
+    "price": 102,
+    "desc": "EPS +5.5%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.64,
+    "pe": 18.3,
+    "price": 122,
+    "desc": "EPS +11.8%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 61.5,
+   "adj_gap": -2.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 8.39,
+   "epp_gap_pct": 61.5,
+   "adj_gap": -2.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 61.5,
+   "adj_gap": -2.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 15.55,
+   "epp_gap_pct": 61.5,
+   "adj_gap": -2.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 61.5,
+   "adj_gap": -2.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 61.5,
+   "adj_gap": -2.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 29.2,
+   "adj_gap": -2.4,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 61.5,
+   "adj_gap": -2.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -17.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "SU (retrospective, 2020-08-07) ✕ AVOID — Ratio B infx (44.7% downside to Bear €57 / +-1.1% upside to Bull €102) | Adj composite 1.30 vs market 3.80: gap -2.50 [OVERVALUED] | +61% above the EPP floor €64 (12x FY20E €5.32) | Conservative 2-yr case: -17.5% total (-8.8%/yr) | At 19.4x FY20E the 15% hurdle price €136 sits above the BULL case; sales -16.7% in Q2 2020, forward revenues -10% to -7% (FY20 organic sales objective (first-half 2020 results release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SU130",
+   "published": "2020-03-18",
+   "filed": "filed with the AMF 2020-03-17, no hour given, so used from the next trading day",
+   "title": "Schneider Electric document d'enregistrement universel 2019",
+   "url": "https://www.bnains.org/",
+   "supports": "accounts of 2018-2019, dividend, share prices"
+  },
+  {
+   "id": "SU128",
+   "published": "2020-02-20",
+   "filed": "release of 2020-02-20, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2019 annual results release",
+   "url": "https://www.se.com/",
+   "supports": "2019 results, adjusted EPS, Q4 2019 revenue, dividend, 2020 objectives"
+  },
+  {
+   "id": "SU108",
+   "published": "2018-02-15",
+   "filed": "release of 2018-02-15, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2017 annual results release",
+   "url": "https://www.se.com/",
+   "supports": "2017 results, adjusted EPS, Q4 2017 revenue, dividend, 2018 objectives"
+  },
+  {
+   "id": "SU87",
+   "published": "2016-02-17",
+   "filed": "release of 2016-02-17, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2015 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2015 results, adjusted EPS, Q4 2015 revenue, dividend, 2016 objectives"
+  },
+  {
+   "id": "SU76",
+   "published": "2015-02-19",
+   "filed": "accounts published with the release of 2015-02-19, no hour given, so used from the next trading day",
+   "title": "Schneider Electric consolidated accounts 2014",
+   "url": "https://www.se.com/",
+   "supports": "2014 income statement, cash flow, shares"
+  },
+  {
+   "id": "SU57",
+   "published": "2013-02-21",
+   "filed": "accounts published with the release of 2013-02-21, no hour given, so used from the next trading day",
+   "title": "Schneider Electric consolidated accounts 2012",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2012 income statement, cash flow, shares"
+  },
+  {
+   "id": "SU51",
+   "published": "2012-02-22",
+   "filed": "accounts published with the release of 2012-02-22, no hour given, so used from the next trading day",
+   "title": "Schneider Electric consolidated accounts 2011",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2011 income statement, cash flow, shares"
+  },
+  {
+   "id": "SU129",
+   "published": "2020-02-20",
+   "filed": "accounts published with the release of 2020-02-20, no hour given, so used from the next trading day",
+   "title": "Schneider Electric consolidated accounts 2019",
+   "url": "https://www.se.com/",
+   "supports": "2019 income statement, shares"
+  },
+  {
+   "id": "SU132",
+   "published": "2020-04-23",
+   "filed": "release of 2020-04-23, no hour given, so used from the next trading day",
+   "title": "Schneider Electric first-quarter 2020 revenue release",
+   "url": "https://www.se.com/",
+   "supports": "Q1 2020 revenue, objectives still suspended"
+  },
+  {
+   "id": "SU134",
+   "published": "2020-07-29",
+   "filed": "release of 2020-07-29, no hour given, so used from the next trading day",
+   "title": "Schneider Electric first-half 2020 results release",
+   "url": "https://www.se.com/",
+   "supports": "H1 2020 results, Q2 2020 revenue, 2020 objectives"
+  },
+  {
+   "id": "SU135",
+   "published": "2020-07-29",
+   "filed": "accounts published with the release of 2020-07-29, no hour given, so used from the next trading day",
+   "title": "Schneider Electric half-year financial report to 30 June 2020",
+   "url": "https://www.se.com/",
+   "supports": "H1 2020 accounts"
+  },
+  {
+   "id": "SU131",
+   "published": "2020-03-23",
+   "filed": "release of 2020-03-23, no hour given, so used from the next trading day",
+   "title": "Schneider Electric release on Covid-19",
+   "url": "https://www.se.com/",
+   "supports": "2020 objectives suspended"
+  },
+  {
+   "id": "SU124",
+   "published": "2019-07-25",
+   "filed": "release of 2019-07-25, no hour given, so used from the next trading day",
+   "title": "Schneider Electric first-half 2019 results release",
+   "url": "https://www.se.com/",
+   "supports": "H1 2019 results, Q2 2019 revenue, 2019 objectives"
+  },
+  {
+   "id": "SU112",
+   "published": "2018-04-19",
+   "filed": "release of 2018-04-19, no hour given, so used from the next trading day",
+   "title": "Schneider Electric first-quarter 2018 revenue release",
+   "url": "https://www.se.com/",
+   "supports": "Q1 2018 revenue, 2018 objectives"
+  },
+  {
+   "id": "SU123",
+   "published": "2019-06-07",
+   "filed": "deposited with the register 2019-06-07, file stamped 12:00 on its publisher's server, public by that day's Paris close",
+   "title": "Schneider Electric release on the Indian competition authority's approval of the Larsen & Toubro purchase",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "approval"
+  },
+  {
+   "id": "SU133",
+   "published": "2020-07-10",
+   "filed": "deposited with the register 2020-07-10, file stamped 14:00 on its publisher's server, public by that day's Paris close",
+   "title": "Schneider Electric release on its completed offer for RIB Software",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "offer completed"
+  },
+  {
+   "id": "SU136",
+   "published": "2020-08-04",
+   "filed": "release of 2020-08-04, no hour given, so used from the next trading day",
+   "title": "Schneider Electric release on the completed purchase of ProLeiT",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "purchase closed"
+  },
+  {
+   "id": "SU47",
+   "published": "2011-08-01",
+   "filed": "published with the release of 2011-07-29, no hour given, so dated the next trading day",
+   "title": "Schneider Electric half-year financial report to 30 June 2011",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2011 accounts, share split"
+  },
+  {
+   "id": "SU72",
+   "published": "2014-07-30",
+   "filed": "accounts published with the release of 2014-07-30, no hour given, so used from the next trading day",
+   "title": "Schneider Electric half-year financial report to 30 June 2014",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2014 accounts, the company's new legal form"
+  },
+  {
+   "id": "W0",
+   "published": "2020-08-07",
+   "title": "Yahoo Finance daily prices, SU.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SU.PA/history",
+   "supports": "close €103.10 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

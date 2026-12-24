@@ -9123,7 +9123,8 @@ try:
             f["guides"].append({**g, "org_pct": [90.0, 95.0], "margin_pct": [90.0, 90.0], "margin_base": 1.0, "margin_base_note": "PLANTED",
                                 "margin_base_source": last["source"]})
             f["guides"].append({**g, "org_bound": 90.0, "margin_bound": 90.0})
-        for k in ("apc", "impairment", "scrip", "areva", "telvent", "invensys", "disposal", "aveva", "asco", "solar", "buyback"):
+        for k in ("apc", "impairment", "scrip", "areva", "telvent", "invensys", "disposal", "aveva", "asco", "solar", "buyback", "ige", "india", "rib", "osisoft",
+                  "software", "convertible"):
             f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
         for k in ("events", "distributions"):
@@ -9137,6 +9138,10 @@ try:
             f["theme_reads"].append({"theme": k, "published": later, "source": last["source"], "applies": True, "text": "PLANTED", "searched": "PLANTED"})
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "translation": "PLANTED", "margin_replaced": True})
+        # (SU 2018-2021) a later suspension of every guided year's objectives, later EV and CRYPTO readings
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "translation": "PLANTED", "withdrawn": True})
+        for k in ("EV", "CRYPTO"):
+            f["theme_reads"].append({"theme": k, "published": later, "source": last["source"], "applies": True, "text": "PLANTED", "searched": "PLANTED"})
     # </SU firewall block>
     # <AIR firewall block>
     if TICKER == "AIR":    # (retro/README.md, "AIR") a later Q4 print with absurd full-year actuals for the year after the latest one before CUTOFF; a later
