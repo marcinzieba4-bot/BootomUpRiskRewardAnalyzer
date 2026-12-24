@@ -553,9 +553,9 @@ DIVIDENDS = [{"published": PUB[s], "source": s, "quarterly": rate, "note": f"${r
     ("TI41", 0.12, "On October 15, 2009, we declared a $0.12 quarterly dividend on common stock"))]
 NOTES = [
     {"published": PUB["TI16"], "source": "TI16", "topic": "buyback", "text": f"on September 21, 2007 '{need('TI16', 'its Board of Directors has authorized the company to repurchase an additional $5 billion of its common stock')}'"},
-    {"published": PUB["TI16"], "source": "TI16", "topic": "dividend", "until": PUB["TI19"], "text": f"an increase is planned, not declared: '{need('TI16', 'TI’s new quarterly dividend rate will be $0.10 per share, resulting in annual dividend payments of $0.40 per share')}'"},
-    {"published": PUB["TI27"], "source": "TI27", "topic": "dividend", "until": PUB["TI29"], "text": f"an increase is planned, not declared: '{need('TI27', 'TI’s new quarterly dividend rate will be $0.11 per share, resulting in annual dividend payments of $0.44 per share')}'"},
-    {"published": PUB["TI39"], "source": "TI39", "topic": "dividend", "until": PUB["TI41"], "text": f"an increase is planned, not declared: '{need('TI39', 'TI’s new quarterly dividend will be $0.12 per share, resulting in annual dividend payments of $0.48 per common share')}'"}]
+    {"published": PUB["TI16"], "source": "TI16", "topic": "dividend", "text": f"an increase is planned, not declared: '{need('TI16', 'TI’s new quarterly dividend rate will be $0.10 per share, resulting in annual dividend payments of $0.40 per share')}'"},
+    {"published": PUB["TI27"], "source": "TI27", "topic": "dividend", "text": f"an increase is planned, not declared: '{need('TI27', 'TI’s new quarterly dividend rate will be $0.11 per share, resulting in annual dividend payments of $0.44 per share')}'"},
+    {"published": PUB["TI39"], "source": "TI39", "topic": "dividend", "text": f"an increase is planned, not declared: '{need('TI39', 'TI’s new quarterly dividend will be $0.12 per share, resulting in annual dividend payments of $0.48 per common share')}'"}]
 for s in ("TI16", "TI27", "TI39"):
     assert re.search("contingent upon formal declaration by the (?:B|b)oard of (?:D|d)irectors", load(s)), s
 

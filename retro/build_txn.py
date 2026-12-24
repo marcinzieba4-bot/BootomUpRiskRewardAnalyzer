@@ -58,7 +58,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "seq_pct", "gross_margin", "gross_margin_bp", "op_margin", "op_margin_bp", "opex_pct", "opex_gap_pp", "inventory_b", "inventory_pct",
               "inventory_gap_pp", "inventory_note", "eps_q", "eps_gaap", "eps_q_prior", "eps_note", "margin_note", "sales_note",
               "diluted_shares_m", "shares_note", "cash_text", "debt_note", "activity_note", "next_print", "cash_return_text", "note", "outlook", "fy_actual"}
-NOTE_KEYS = {"published", "source", "topic", "text", "until"}     # until: the day a later filing replaces the note
+NOTE_KEYS = {"published", "source", "topic", "text"}
 
 
 def fiscal_year_end(n):
@@ -238,7 +238,8 @@ def build(as_of, facts, raw, spx, engine, out):
         d = divs[-1]
         dividend, dividend_note = round(d["quarterly"] * 4, 4), f"{d['note']} ({d['source']})"
         cash_text = f"a dividend of {d['note']}; on share repurchases: " + cash_text.split("; on share repurchases: ", 1)[1]
-    notes = [n for n in facts["notes"] if h["published"] < n["published"] <= as_of and not n.get("until", "9999") <= as_of]      # a note stands until the next 10-K, or the filing that replaces it
+    notes = [n for n in facts["notes"] if h["published"] < n["published"] <= as_of
+             and not (n["topic"] == "dividend" and any(n["published"] < d["published"] <= as_of for d in facts["dividends"]))]      # a note stands until the next 10-K, a planned dividend until a filing states a rate
     assert all(set(n) <= NOTE_KEYS and n["topic"] in ("history", "buyback", "dividend", "action") for n in notes), (as_of, "a note with no encoding yet")
     history_note = "; ".join(n["text"] for n in notes if n["topic"] == "history")
     history_note = f"On the history: {history_note}" if history_note else ""
