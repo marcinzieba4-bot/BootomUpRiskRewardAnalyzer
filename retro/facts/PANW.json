@@ -1041,7 +1041,7 @@
    "groups_basis": "FY2023 revenue by type (FY2023 10-K)",
    "revenue_note": "revenue from FY2023: the history starts after the loss of FY2022",
    "shares_note": "average diluted shares from FY2023: one count, no net buyback",
-   "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, after the losses per share of every year before it",
+   "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, the first year of positive earnings per share",
    "words_from": "FY2023 10-K (PA26)",
    "why_quotes": [
     "Palo Alto Networks, Inc. is a global cybersecurity provider with a vision of a world where each day is safer and more secure than the one before.",
@@ -1153,7 +1153,7 @@
    "groups_basis": "FY2024 revenue by type (FY2024 10-K)",
    "revenue_note": "revenue from FY2023: the history starts after the loss of FY2022",
    "shares_note": "average diluted shares from FY2023",
-   "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, after the losses per share of every year before it",
+   "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, the first year of positive earnings per share",
    "words_from": "FY2024 10-K (PA34)",
    "why_quotes": [
     "Palo Alto Networks, Inc. is a global cybersecurity provider with a vision of a world where each day is safer and more secure than the one before.",
@@ -1288,7 +1288,7 @@
    "groups_basis": "FY2025 revenue by type (FY2025 10-K)",
    "revenue_note": "revenue from FY2023: the history starts after the loss of FY2022",
    "shares_note": "average diluted shares from FY2023",
-   "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, after the losses per share of every year before it",
+   "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, the first year of positive earnings per share",
    "words_from": "FY2025 10-K (PA41)",
    "why_quotes": [
     "Palo Alto Networks, Inc. is a global cybersecurity provider and our vision is a world where each day is safer and more secure than the one before.",
@@ -1445,7 +1445,7 @@
    "groups_basis": "FY2026 revenue by type (FY2026 10-K)",
    "revenue_note": "revenue from FY2023: the history starts after the loss of FY2022",
    "shares_note": "average diluted shares from FY2023",
-   "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, after the losses per share of every year before it",
+   "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, the first year of positive earnings per share",
    "words_from": "FY2026 10-K (PA49)",
    "why_quotes": [
     "Palo Alto Networks, Inc. is a global artificial intelligence (“AI”) cybersecurity provider and our vision is a world where each day is safer and more secure than the one before.",
@@ -1574,7 +1574,7 @@
     "groups_basis": "FY2023 revenue by type (Q4 FY2023 release)",
     "revenue_note": "revenue from FY2023: the history starts after the loss of FY2022",
     "shares_note": "average diluted shares from FY2023: one count, no net buyback",
-    "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, after the losses per share of every year before it",
+    "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, the first year of positive earnings per share",
     "note": "GAAP diluted EPS $1.28, the first full year of positive earnings per share"
    }
   },
@@ -1902,7 +1902,7 @@
     "groups_basis": "FY2024 revenue by type (Q4 FY2024 release)",
     "revenue_note": "revenue from FY2023: the history starts after the loss of FY2022",
     "shares_note": "average diluted shares from FY2023",
-    "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, after the losses per share of every year before it",
+    "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, the first year of positive earnings per share",
     "note": "GAAP diluted EPS $7.28, excluded",
     "excluded_note": "GAAP net income of $2.6 billion holds a net tax benefit of $1.5 billion from the release of a valuation allowance, more than the $1.1 billion without it (the mirror test)"
    }
@@ -2229,7 +2229,7 @@
     "groups_basis": "FY2025 revenue by type (Q4 FY2025 release)",
     "revenue_note": "revenue from FY2023: the history starts after the loss of FY2022",
     "shares_note": "average diluted shares from FY2023",
-    "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, after the losses per share of every year before it",
+    "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, the first year of positive earnings per share",
     "note": "GAAP diluted EPS $1.60"
    }
   },
@@ -2556,7 +2556,7 @@
     "groups_basis": "FY2026 revenue by type (Q4 FY2026 release)",
     "revenue_note": "revenue from FY2023: the history starts after the loss of FY2022",
     "shares_note": "average diluted shares from FY2023",
-    "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, after the losses per share of every year before it",
+    "normalization": "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used; the history starts with FY2023, the first year of positive earnings per share",
     "note": "GAAP diluted EPS $0.40, excluded",
     "excluded_note": "GAAP net income of $307 million is after $873 million of listed one-off charges ($562 million of fair value changes of the convertible notes and capped calls that came with CyberArk, $295 million of acquisition-related costs, $16 million of litigation charges), more than the income itself (the one-off test)"
    }

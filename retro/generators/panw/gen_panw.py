@@ -336,7 +336,7 @@ EXCL = {2024: lambda t: (f"GAAP net income of ${t['net_income_m'] / 1000:.1f} bi
                          f"changes of the convertible notes and capped calls that came with CyberArk, ${ITEMS[2026][0]['acquisition-related costs']:.0f} million of acquisition-related "
                          f"costs, ${ITEMS[2026][0]['litigation-related charges']:.0f} million of litigation charges), more than the income itself (the one-off test)")}
 NORM = "GAAP diluted EPS; the company's non-GAAP EPS also removes share-based compensation and the amortization of acquired intangibles, which recur, so it is not used"
-START = "the history starts with FY2023, after the losses per share of every year before it"
+START = "the history starts with FY2023, the first year of positive earnings per share"
 seg = lambda f, g: [["Product", round(f["product"] / 1000, 4), pct(g["product"], f["product"])],
                     ["Subscription and support", round(f["sub"] / 1000, 4), pct(g["sub"], f["sub"])]]
 for pr in prints:
