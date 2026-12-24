@@ -106,6 +106,48 @@ CNMV_2010 = {
     "196708": ("2013-12-11 18:30", "https://www.cnmv.es/webservices/verdocumento/ver?e=eF%2fzjU360bUJbgK%2bRw%2b6O7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
 }
 CNMV.update(CNMV_2010)
+# 2014-2017: the documents read for the third range (gen_air_2014.py)
+CNMV_2014 = {
+    "198329": ("2014-01-03 19:29", "https://www.cnmv.es/webservices/verdocumento/ver?e=QwjN01%2fZw6AghkSrUxJeObojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "200903": ("2014-02-26 09:06", "https://www.cnmv.es/webservices/verdocumento/ver?e=ViIhbB3zA4gjPCz81aHm0rojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "205379": ("2014-05-13 09:30", "https://www.cnmv.es/webservices/verdocumento/ver?e=VvwnKSajr0zKk0pZZmZFBLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "206444": ("2014-05-28 20:18", "https://www.cnmv.es/webservices/verdocumento/ver?e=fU9AbW6HODMoCygM%2bmbDSbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "207917": ("2014-07-01 11:29", "https://www.cnmv.es/webservices/verdocumento/ver?e=dd5yPpv2WswNzoD6%2bLwGirojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "208424": ("2014-07-14 09:31", "https://www.cnmv.es/webservices/verdocumento/ver?e=l2rCu1QudutxBhUtjfEbVbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "209292": ("2014-07-30 08:55", "https://www.cnmv.es/webservices/verdocumento/ver?e=xQ8W8sY53bL0%2bRZ96Jhj87ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "210822": ("2014-09-16 20:01", "https://www.cnmv.es/webservices/verdocumento/ver?e=abo2uNGeZ7jgzFmzjl%2fK%2b7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "214099": ("2014-11-14 09:05", "https://www.cnmv.es/webservices/verdocumento/ver?e=GPtrfyyahYkTTeF1xVMyaLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "214726": ("2014-11-28 19:58", "https://www.cnmv.es/webservices/verdocumento/ver?e=vYtQuEcJlz3DvU01FeoCEbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "215118": ("2014-12-09 13:41", "https://www.cnmv.es/webservices/verdocumento/ver?e=Uaj%2b94S5mER3HLITNnuAubojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "215281": ("2014-12-12 10:35", "https://www.cnmv.es/webservices/verdocumento/ver?e=CNzvRkc5kNpUT3McVCwtBLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "219241": ("2015-02-27 07:52", "https://www.cnmv.es/webservices/verdocumento/ver?e=9UDzRWxXL7ycK8doAPormLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "222161": ("2015-04-30 08:28", "https://www.cnmv.es/webservices/verdocumento/ver?e=1M5NF7tApPse1K%2f%2fPFLVubojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "223609": ("2015-05-28 10:14", "https://www.cnmv.es/webservices/verdocumento/ver?e=EWqzdkSOPyElI8Hd2RDDNbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "225121": ("2015-06-25 15:10", "https://www.cnmv.es/webservices/verdocumento/ver?e=6VAMq%2bnFgF2IqX3IBffTKbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "227172": ("2015-07-31 08:51", "https://www.cnmv.es/webservices/verdocumento/ver?e=qrP6nvzuSX8EdS61%2b0sUnLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "229864": ("2015-10-20 11:57", "https://www.cnmv.es/webservices/verdocumento/ver?e=CIO2PW4pISw9wmRYobfgVLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "230312": ("2015-10-30 08:31", "https://www.cnmv.es/webservices/verdocumento/ver?e=Il9Ld3cJ11qdUy%2fnm8VdJbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "235214": ("2016-02-24 08:35", "https://www.cnmv.es/webservices/verdocumento/ver?e=StVmLjHWCIX2qjqL%2f3cNA7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "236436": ("2016-03-17 16:15", "https://www.cnmv.es/webservices/verdocumento/ver?e=j4H9UgPx9%2f%2bzRc6cLuISdrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "236551": ("2016-03-19 10:33", "https://www.cnmv.es/webservices/verdocumento/ver?e=e6P0Sfb0QLuxapoM%2fI7lO7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "236963": ("2016-04-04 08:58", "https://www.cnmv.es/webservices/verdocumento/ver?e=sRLfBuIFXHZ057dbb5hgJ7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "237912": ("2016-04-28 08:41", "https://www.cnmv.es/webservices/verdocumento/ver?e=bN9aaJXtWrt4JZVJxlek4rojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "239594": ("2016-06-10 08:57", "https://www.cnmv.es/webservices/verdocumento/ver?e=TudIAGYl5%2buk3c044cqbnLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "241274": ("2016-07-27 08:30", "https://www.cnmv.es/webservices/verdocumento/ver?e=CiakaP%2fKtLUN9ePp5Db%2bg7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "243236": ("2016-09-30 08:44", "https://www.cnmv.es/webservices/verdocumento/ver?e=uB2TjTX%2fu7j2wOSnwKeWgbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "244036": ("2016-10-26 08:30", "https://www.cnmv.es/webservices/verdocumento/ver?e=nZ9po7egBQzNQiPX3%2fJ4jrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "246041": ("2016-12-15 13:04", "https://www.cnmv.es/webservices/verdocumento/ver?e=ozNKRfZlBSTSEjMkQiXfurojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "248352": ("2017-02-22 08:36", "https://www.cnmv.es/webservices/verdocumento/ver?e=aGQTeBPZO7oPaeqX5aWJD7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "249314": ("2017-03-08 15:27", "https://www.cnmv.es/webservices/verdocumento/ver?e=0PuNZeR13tqD3hKhaXIttLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "249657": ("2017-03-17 08:52", "https://www.cnmv.es/webservices/verdocumento/ver?e=kY%2f6vuH7%2fplwX0Z2d9RN4bojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "250711": ("2017-04-12 23:12", "https://www.cnmv.es/webservices/verdocumento/ver?e=NqNPEenciP%2bcvu9Cp1%2f%2fbrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "251213": ("2017-04-27 08:45", "https://www.cnmv.es/webservices/verdocumento/ver?e=JEBpqtftV0alSDwF9onO97ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "255096": ("2017-07-27 08:37", "https://www.cnmv.es/webservices/verdocumento/ver?e=Uj82TeqXDbLquOUOm60UY7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "257504": ("2017-10-18 08:41", "https://www.cnmv.es/webservices/verdocumento/ver?e=FKpRBe5PNtZsafmfDwnmZLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "258021": ("2017-10-31 08:40", "https://www.cnmv.es/webservices/verdocumento/ver?e=OBz0Z1xxY%2bYBWwYrPWXDErojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "259558": ("2017-12-15 08:58", "https://www.cnmv.es/webservices/verdocumento/ver?e=DAWcnB0qfvOlfMJrrk6hCLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+}
+CNMV.update(CNMV_2014)
 URLS = {**{f"R{n}": u for n, (_, u) in CNMV.items()}, **{f"A{n}": u for n, (_, u) in AUDITA.items()}}
 
 

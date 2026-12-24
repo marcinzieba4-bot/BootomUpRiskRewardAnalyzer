@@ -2,8 +2,8 @@
 """
 Build AIR retrospective models from the dated fact sheet (retro/facts/AIR.json).
 
-The series key is AIR; the company of these years is European Aeronautic Defence and Space Company EADS N.V. (Euronext Paris: EAD, euros;
-price key AIR.PA). Paris trading days, retro method r2. For each as-of date the builder
+The series key is AIR; the company is European Aeronautic Defence and Space Company EADS N.V. (Euronext Paris: EAD, euros; price key
+AIR.PA), from 2 January 2014 under later names and the symbol AIR ('company_names', each from the day it applies). Paris trading days, retro method r2. For each as-of date the builder
   1. selects only the history vintage, prints, outlooks, dividends and notes whose 'published' date is <= AS_OF,
   2. computes every market statistic from daily prices truncated at AS_OF,
   3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
@@ -23,6 +23,7 @@ Usage (from the repo root):
   python3 retro/build_air.py 2008-02-29 [...] [--out DIR]
   python3 retro/build_air.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_air.py --weekly 2010-01-01 2013-12-31
+  python3 retro/build_air.py --weekly 2014-01-01 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AIR/20*/ --no-index
 """
 import argparse
@@ -53,9 +54,11 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "book_pct", "deliv_pct", "fcf_margin", "fcf_margin_bp", "ytd", "eps_q", "eps_q_prior", "next_print", "ebit_note", "fy_actual",
               "eps_restated"}               # the first figure without one-offs for a year already in the history (2010-2013)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "translation"}
-GUIDE_FIGURES = {"eps", "eps_bound", "rev_growth"}      # a figure is a field; a floor (eps_bound) is shown only (2010-2013)
+GUIDE_FIGURES = {"eps", "eps_bound", "eps_words", "rev_growth"}      # a figure is a field; a floor (eps_bound) or words (eps_words, 2014-2017) are shown only
 NOTE_KEYS = {"kind", "published", "source", "text"}
-NOTE_KINDS = ("a400m", "a380", "a350", "deals", "bae", "governance", "buyback", "name", "restructuring", "policy")      # from a350 on: 2010-2013
+NOTE_KINDS = ("a400m", "a380", "a350", "deals", "bae", "governance", "buyback", "name", "restructuring", "policy",      # from a350 on: 2010-2013
+              "a320", "a330", "dassault", "launchers", "portfolio", "compliance", "bombardier", "management")      # 2014-2017
+NOTE_YEARS, NOTE_YEARS_FROM = 3, "2014-01-01"      # (2014-2017) a note older than three years is no longer shown
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the documents' addresses carry a later name: never printed
 # what a full-year release replaces in the vintage until the next registration document
 ACTUAL_KEYS = ("prev_fy_ebit_margin", "prev_fy_ebit_margin_note", "prev_fy_sales_growth", "prev_fy_ebit_m", "prev_fy_ebit_prior_m", "check_net_margin", "check_net_margin_note",
@@ -107,6 +110,11 @@ def check_print(p):
         assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
 
 
+BASIS_2003 = ("two bases: 2001 to 2003 are the company's EPS before goodwill and exceptionals (amortisation of goodwill, fair-value adjustments from the EADS, Airbus and MBDA "
+              "combinations, the dilution gain of 2001), 2004 on is EPS as reported unless a year's note below says otherwise")
+BASIS_2004 = "EPS as reported unless a year's note below says otherwise"      # (2014-2017) once 2003 has left the ten years
+
+
 def check_price_basis(facts, px, as_of):
     """The prices must be the listed share's as traded: single prices the company's documents print."""
     pb = facts["price_basis"]
@@ -115,6 +123,13 @@ def check_price_basis(facts, px, as_of):
         if x["published"] <= as_of:
             have = (max(v[0] for d, v in px.items() if d[:4] == x["day"]) if x["field"] == "highest price" else px[x["day"]][{"high": 0, "low": 1, "close": 2}[x["field"]]])
             assert near(have, x["value"]), (x, have, "the prices are not as traded")
+    # (2014-2017) the reports print the average opening price of the 20 trading days to each vesting date of the share plan
+    c = retro_tool.chart(SYMBOL)
+    opens = {dt.datetime.fromtimestamp(t + c["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat(): o for t, o in zip(c["timestamp"], c["indicators"]["quote"][0]["open"])}
+    for x in facts["price_averages_2014_2017"]:
+        if x["published"] <= as_of:
+            v = [opens[d] for d in sorted(px) if d <= x["last_day"]][-x["days"]:]
+            assert near(sum(v) / len(v), x["value"]), (x, sum(v) / len(v), "the prices are not as traded")
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -131,11 +146,11 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
-    for k in ("events", "splits", "distributions", "company_names"):
+    for k in ("events", "splits", "distributions"):
         if [x for x in facts[k] if x["published"] <= as_of]:
             sys.exit(f"{as_of}: the AIR builder has no encoding for {k} yet; decide one first")
     live = sorted(k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    if set(live) - {"OFFSHORE", "CLOUD"}:
+    if set(live) - {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}:
         sys.exit(f"{as_of}: live themes {live} need their reading for the company decided first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -167,7 +182,9 @@ def build(as_of, facts, raw, spx, engine, out):
             assert x["replaces"] in h["normalization"], (p["quarter"], "the year's own note differs")
             h["eps_normalized"] = {**h["eps_normalized"], str(x["fy"]): x["eps"]}
             h["normalization"] = h["normalization"].replace(x["replaces"], x["note"])
-            h["extended"] += f', FY{x["fy"] % 100:02d} EPS from {p["source"]} ({p["published"]})'
+            if "revenue_eur_b" in x:                   # (2014-2017) a year restated for new accounting rules: its revenues with it
+                h["revenue_eur_b"] = {**h["revenue_eur_b"], str(x["fy"]): x["revenue_eur_b"]}
+            h["extended"] += f', FY{x["fy"] % 100:02d} EPS{" and revenues" if "revenue_eur_b" in x else ""} from {p["source"]} ({p["published"]})'
     # (2010-2013) the ten fiscal years to the latest one: a results release's year beyond ten drops the earliest, excluded or not (the SGO rule)
     while len(reported(h)) > 10:
         y0 = str(min(reported(h)))
@@ -179,6 +196,9 @@ def build(as_of, facts, raw, spx, engine, out):
             h[k] = {y: v for y, v in h[k].items() if y != y0}
         if y0 == "2000":
             h["revenue_label"] = "revenues"            # the pro forma year has left
+        if y0 == "2003":                               # (2014-2017) the last year before goodwill and exceptionals has left
+            assert BASIS_2003 in h["normalization"], as_of
+            h["normalization"] = h["normalization"].replace(BASIS_2003, BASIS_2004)
         h["extended"] += f" (FY{y0[2:]} leaves: the ten fiscal years to the latest one)"
     latest = prints[-1]
     public = [p for p in facts["prints"] if p["published"] <= as_of]
@@ -210,6 +230,8 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = f"{fy_e}: the outlook's figure of about €{money(eps_now)} before one-offs, {ge['doc']}"
     elif ga and "eps_bound" in ga:
         eps_label = f"{fy_e}: the outlook gives a floor ({ga['eps_bound']}), no figure, so FY{last_fy % 100:02d}'s €{money(eps_now)} stands"
+    elif ga and "eps_words" in ga:                 # (2014-2017)
+        eps_label = f"{fy_e}: the outlook speaks of EPS in words ({ga['eps_words']}), so FY{last_fy % 100:02d}'s €{money(eps_now)} stands" + (f" (FY{last_fy + 1} is excluded)" if gap else "")
     q2, g_now = latest["quarter"][:2], latest["sales_pct"]
     fwd = [g_now] * 2
     fwd_label = f"no {fy_now} revenue guide in numbers, {latest['quarter']} reported growth"
@@ -233,6 +255,9 @@ def build(as_of, facts, raw, spx, engine, out):
     for n in facts["notes"]:
         assert set(n) - {"capital"} == NOTE_KEYS and n["kind"] in NOTE_KINDS, (n, "a note with no encoding yet")
         if n["published"] <= as_of:
+            if as_of >= NOTE_YEARS_FROM and n["published"] <= minus_years(as_of, NOTE_YEARS):
+                kinds.pop(n["kind"], None)
+                continue
             kinds[n["kind"]] = n
     notes = [kinds[k] for k in NOTE_KINDS if k in kinds]
     capital = kinds.get("buyback", {}).get("capital")
@@ -277,9 +302,13 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = "Aircraft are priced in dollars\n  and built largely in euros; the bear needs weak traffic or a weak dollar to reach the order book."
     scoped = "OFFSHORE is scoped to IT services"
     if "CLOUD" in live:                                # live from 2012-10-30: read on the words of the registration document in force (the SGO rule)
-        rd = [t for t in facts["theme_reads"] if t["theme"] == "CLOUD" and t["published"] == h["published"]]
-        assert len(rd) == 1 and rd[0]["applies"] is False, (as_of, "read CLOUD on the registration document in force first")
-        scoped += "; " + rd[0]["text"]
+        for th in [t for t in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION") if t in live]:      # each on its latest reading public (2014-2017)
+            rd = [t for t in facts["theme_reads"] if t["theme"] == th and t["published"] <= as_of]
+            assert rd and rd[-1]["applies"] is False, (as_of, th, "read the theme on the company's own words first")
+            scoped += "; " + rd[-1]["text"]
+    for x in facts["kind_reads"]:                      # (2014-2017) the newest report's words on the cycle
+        if x["published"] <= as_of:
+            h["why"], h["why_source"] = x["why"], x["source"]
     why = ("aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; " + h["why"]
            + "; no disruption theme in the registry is live for an aerospace company on this date (" + scoped + "), so the watch list is empty")
     cat3 = f"(3) The {fy_now} outlook: {ga['translation'] or ga['words']} ({ga['doc']})" if ga else f"(3) The {fy_now} outlook — none given yet"
@@ -294,9 +323,17 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} release, public by the close)"
 
     company, exchange, listed = h["company"], h["exchange"], h["listed_symbol"]
+    names = [x for x in facts["company_names"] if x["published"] <= as_of and x["effective"] <= as_of]      # (2014-2017) the name and symbol of the day
+    if names:
+        company, listed = names[-1]["name"], names[-1]["listed_symbol"]
+    for x in facts["business_lines"]:
+        if x["published"] <= as_of:
+            h["business_line"] = x["text"]
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + eps_sources + [p["source"] for p in prints] + [g["source"] for g in guides]
-           + ([dividend_src] if dividend_src else []) + [n["source"] for n in notes])
+           + ([dividend_src] if dividend_src else []) + [n["source"] for n in notes]
+           + [x["source"] for x in names[-1:]] + ([h["why_source"]] if "why_source" in h else [])
+           + [next(t for t in reversed(facts["theme_reads"]) if t["theme"] == th and t["published"] <= as_of)["source"] for th in live if th not in ("OFFSHORE", "CLOUD") or th == "CLOUD" and as_of >= NOTE_YEARS_FROM])
     sources = [dict(id=i, **{k: facts["sources"][i][k] for k in SOURCE_KEYS}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices of the Euronext Paris share (euros) and the S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/",

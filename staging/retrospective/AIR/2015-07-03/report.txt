@@ -1,0 +1,165 @@
+
+════════════════════════════════════════════════════════════════════════
+  AIR  ·  Airbus Group N.V.  ·  €59.21  ·  RETROSPECTIVE as of 2015-07-03
+  Signal: ✕ AVOID   Ratio B: 15.13x   Adj gap: -0.32  [MODESTLY OVERVALUED]
+  Point-in-time: 33 sources, latest published 2015-07-03; latest print Q1 2015 (2015-04-30, before the Paris close)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenues, EUR bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Division                     FY2015E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Commercial Aircraft       €    39.6  €  39.6  €  45.0      +0.0      +5.4
+    +7.1% revenues in FY14
+  Helicopters               €     6.1  €   6.1  €   6.9      +0.0      +0.8
+    +3.6% revenues in FY14
+  Defence and Space         €    12.2  €  12.2  €  13.9      +0.0      +1.7
+    -0.7% revenues in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €    57.9  €  57.9  €  65.8      +0.0      +7.9
+  FY2015E = FY14 €60.71B × (1 − 4.5%: Q1 2015 reported growth, applied to the year); split pro rata to FY14 revenues by division before consolidation
+  Q1 2015 (2015-04-30, before the Paris close): revenues €12.08B -4.5%, EBIT* margin 10.27% (+459.0bp), EPS €1.01 vs €0.56 as reported;
+  order book €954.6B (+39.7%); free cash flow before customer financing 4.00% of revenues in the Q1 (+1899.0bp)
+  Airbus delivered 134 aircraft in Q1 2015 (141 a year before)
+  FY15 outlook (first-quarter 2015 release): 'En 2015, antes de fusiones y adquisiciones, Airbus Group espera un aumento de los ingresos y tiene como objetivo un ligero aumento del EBIT* antes de partidas no recurrentes. (...) Airbus Group tiene como objetivo seguir aumentando su BPA y su dividendo por acción en 2015.' (translation: 2015 revenues should rise and EBIT* before one-offs should rise slightly, before mergers and acquisitions; EPS and the dividend should rise further); no figure for EPS or revenue growth
+  A400M: €551 million charged in Q4 2014 for delays; new delivery dates are being negotiated (full-year 2014 release).
+  A380: the programme is to break even in 2015 (first-quarter 2014 release).
+  A350 XWB: the first aircraft was delivered to Qatar Airways in Q4 2014 as planned (full-year 2014 release).
+  BAE Systems: the talks on a merger ended on 2012-10-10 without an agreement (announcement of that day).
+  Governance: the new structure took effect on 2013-04-02 with a new board (release registered 2013-04-03).
+  Share buyback: shareholders authorised an exceptional purchase of up to 10% of the shares; the board has yet to decide on it (release registered 2015-05-28).
+  Name: the annual meeting of 2015-05-27 approved the change into a European company, Airbus Group SE (release registered 2015-05-28).
+  Restructuring: €292 million provided in Q4 2013 for defence, space and headquarters (full-year 2013 release).
+  Outlook of the investor forum: the 2014 and 2015 outlooks are confirmed; disposals are to support EPS in 2015 and 2016 (conclusions registered 2014-12-12).
+  A320 family: output is to rise to 50 aircraft a month from the first quarter of 2017 (full-year 2014 release).
+  A330: output falls to six aircraft a month from the first quarter of 2016 (full-year 2014 release).
+  Dassault Aviation: €697 million of net gain in Q1 2015 on a further 17.5% (first-quarter 2015 release).
+  Space launchers: the joint venture with Safran has started; Safran is to pay €800 million for its half in the second phase (full-year 2014 release).
+  Portfolio: the 26.8% stake in Patria goes back to Patria itself (release of 2014-12-09).
+
+  FY2015E EPS check:  €57.9B × 3.9% net margin ÷ 0.810B average shares  =  €2.76  (FY2015E: the outlook speaks of EPS in words (a further rise in 2015), so FY14's €2.99 stands)
+  FY2017E BEAR check: €57.9B × 3.9% ÷ 0.817B  =  €2.73  (scenario €2.06)
+  FY2017E BULL check: €65.8B × 4.3% ÷ 0.817B  =  €3.43  (scenario €3.23)
+  Every 1pp of EBIT* margin ≈ €0.50 EPS ≈ €8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth (quarter)           -12.0%   ≥-3.0%    ≥7.0%   ≥27.0%     -4.5%  ⚠ BEAR  █░░░
+  EBIT* margin change (quarter)     -1470.0bp  ≥-730.0bp   ≥0.0bp  ≥260.0bp  +459.0bp  ★ XBULL  ████
+  Order book growth                  -21.0%   ≥-8.0%    ≥5.0%   ≥39.0%    +39.7%  ★ XBULL  ████
+  Airbus deliveries (quarter)        -18.0%   ≥-7.0%    ≥5.0%   ≥18.0%     -5.0%  ◦ BASE  ██░░
+  Free cash flow margin (YTD)       -840.0bp  ≥-430.0bp  ≥-30.0bp  ≥520.0bp  +1899.0bp  ★ XBULL  ████
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.80 / 4.00
+  Market composite:   2.93 / 4.00  (back-solved from €59 + 15% hurdle)
+  SCA adjustment:    -0.09  ·  EPP-distance adj -0.10  →  Adj composite 2.61  →  Gap -0.32  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 revenues +5.5%, EBIT* €4,040M against €2,624M; Commercial Aircraft 68% of revenues; order book €955B (+39.7%)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 19.8x FY15E vs a 15.7x 10-yr ex-FY06 ex-FY07 ex-FY09 median (77th percentile of its own range)  (-0.45 × 25%  =  -0.113)
+    -  Growth vs own history: no FY15 revenue guide in numbers, Q1 2015 reported growth -4.5% vs a 6.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY14 year-end net cash €9.09B, FY14 free cash flow before customer financing €1.89B, dividend €1.20 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth (quarter)             -4.5%    -12.0%   -7.5%  Deliveries are deferred, the dollar f…
+  EBIT* margin change (quarter)     +459.0bp  -1470.0bp  -1929.0bp  Programme charges and a weaker hedge …
+  Order book growth                   +39.7%    -21.0%  -60.7%  Airlines cancel and stop ordering
+  Airbus deliveries (quarter)          -5.0%    -18.0%  -13.0%  Airlines cannot finance new aircraft
+  Free cash flow margin (YTD)       +1899.0bp  -840.0bp  -2739.0bp  Advance payments dry up, stocks build
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~€27  (model)  /  €17 (defined)
+  Bear probability (proxy model):  5.2%
+
+  KEY TRIGGER: revenue growth went from +8.6% (Q4 2014) to -4.5% (Q1 2015);
+  the bear case needs deliveries or prices to fall while programme costs rise (EBIT* margin
+  10.27% in Q1 2015, +459.0bp). Aircraft are priced in dollars
+  and built largely in euros; the bear needs weak traffic or a weak dollar to reach the order book.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €2.99  (FY2015E: the outlook speaks of EPS in words (a further rise in 2015), so FY14's €2.99 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2005 12.3x, 2008 4.9x, 2010 15.8x, 2011 12.8x, 2012 10.9x, 2013 16.2x, 2014 13.6x, 2015 13.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €39/share
+  Current €59 vs Updated EPP €39:  +52%  ⚠ far above floor — large drawdown room
+  Bear €17 vs Updated EPP €39:  -56%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth (quarter)                    -3.0       +1.5   BASE floor (vs -4 now)
+  EBIT* margin change (quarter)             -730.0    -1189.0   BASE floor (vs +459 now)
+  Order book growth                           -8.0      -47.7   BASE floor (vs +40 now)
+  Airbus deliveries (quarter)                 -7.0       -2.0   BASE floor (vs -5 now)
+  Free cash flow margin (YTD)               -430.0    -2329.0   BASE floor (vs +1899 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €2.99 × (1+0.0%)² = €2.99
+  At 15x P/E (conservative):  €45/share
+  + Cumul. dividends (2yr):  +€2.47/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €45  (▼14 from €59)
+  Conservative total return:  -20% over 2yr  = -10%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (19.8x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2017E EPS of €3.78,
+  i.e. 12.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €39.64  –  €66.10  (at 74th pct of range)
+  Annual dividend:      €1.20/share  (yield 2.0%)
+  Realized vol (1yr):   31% annualized
+  Beta vs broad market: 0.94
+  1-sigma range (1yr):  €41  –  €77  (€59 ± 31%)
+  2-sigma range (1yr):  €23  –  €96
+  ────────────────────────────────────────────────────────────
+  Bear €17 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  An aerospace group with a 0.9 beta: the stock is +46% off its December
+  low while revenue growth went from +8.6% (Q4 2014) to -4.5% (Q1 2015).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.06   8.1x  €     17     5.2%      4.8%    +0.4pp  EPS -17.0%/yr (worst year FY05-FY14 ex-FY06 ex-FY07 ex-FY09, capped at 0%); P/E to its 10th pct
+  BASE        2.70  15.7x  €     42    18.0%     16.7%    +1.3pp  EPS -5.0%/yr (Q1 reported revenue growth + margin + buyback); P/E at its 10-yr ex-FY06 ex-FY07 ex-FY09 median
+  BULL        3.23  19.1x  €     62    62.8%     58.4%    +4.4pp  EPS +3.9%/yr (FY05-FY14 ex-FY06 ex-FY07 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.79  22.1x  €    172    14.0%     20.1%    -6.1pp  EPS +61.4%/yr (best 2-yr run FY05-FY14 ex-FY06 ex-FY07 ex-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €71  /  Market EV: €79  /  Current: €59
+  Conservative EV (2yr, ④): €45 + €2.47 divs = €47 total value
+  Downside (→ Bear €17): 71.3%   Upside (→ Bull €62): 4.7%   Ratio B 15.13x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €59 the market needs €78 in two years —
+  above the BULL case. That is a market composite of 2.93 against a model
+  read of 2.61: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      15.13x     +52%    -0.32  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.73x     +52%    +0.05  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +52%    -0.50  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          8.81x     +52%    -0.27  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         54.70x     +52%    -0.35  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            15.13x     +52%    -0.02  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                15.13x     +24%    -0.22  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   15.13x     +52%    -0.19  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2015 print — the next read on revenues (-4.5% now) and the outlook
+  (2) EBIT* margin — +459.0bp in Q1 2015: aircraft prices and the dollar against programme costs
+  (3) The FY15 outlook: 2015 revenues should rise and EBIT* before one-offs should rise slightly, before mergers and acquisitions; EPS and the dividend should rise further (first-quarter 2015 release)
+  (4) Airbus deliveries — 134 in Q1 2015 against 141 a year before (-5.0%): cash comes mostly on delivery
+  (5) Capital return at 20x — dividend €1.20 a year; an exceptional buyback of up to 10% of the shares authorised: management's own read of the multiple
+  ✕ AVOID  |  EPP floor €39  |  ADD below ~€36  |  TRIM above €62
+════════════════════════════════════════════════════════════════════════
+

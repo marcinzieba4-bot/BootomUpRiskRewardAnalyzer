@@ -5,6 +5,7 @@ does (a fact that changes nothing is 'inert').
 
     python3 retro/generators/air/controls_air.py [--from 2006-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/air/controls_air.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
+    python3 retro/generators/air/controls_air.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31
 
 Each print's EBIT* is raised EUR 100M and its revenues EUR 500M (the rates re-derived); each Q4 print's full-year
 EPS and each vintage's last-year EPS is raised 0.01; each outlook's words and each dated note are replaced; each dividend is set to 9.99.
@@ -106,6 +107,17 @@ for i, t in enumerate(facts0.get("theme_reads", [])):
 for i, n in enumerate(facts0["company_names"]):
     if inside(n):
         cs.append((f"company name of {n['published']}", n["published"], lambda f, i=i: f["company_names"][i].update(name="CONTROL")))
+for i, p in enumerate(facts0["prints"]):                    # (2014-2017) a year restated with its revenues, words on EPS, the cycle's wording, the business line
+    if inside(p) and "revenue_eur_b" in p.get("eps_restated", {}):
+        cs.append((f"{p['quarter']} print, restated {p['eps_restated']['fy']} revenues +0.5", p["published"], lambda f, i=i: f["prints"][i]["eps_restated"].update(
+            revenue_eur_b=f["prints"][i]["eps_restated"]["revenue_eur_b"] + 0.5)))
+for i, g in enumerate(facts0["guides"]):
+    if inside(g) and "eps_words" in g:
+        cs.append((f"FY{g['fy']} outlook ({g['doc']}), words on EPS replaced", g["published"], lambda f, i=i: f["guides"][i].update(eps_words="CONTROL")))
+for k, field in (("kind_reads", "why"), ("business_lines", "text")):
+    for i, x in enumerate(facts0.get(k, [])):
+        if inside(x):
+            cs.append((f"{k} of {x['published']}, text replaced", x["published"], lambda f, i=i, k=k, field=field: f[k][i].update({field: "CONTROL"})))
 PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]
 cs = cs[PART[0]::PART[1]]
 try:
