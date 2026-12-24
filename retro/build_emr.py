@@ -14,20 +14,22 @@ The method r2 inputs (decided before any EMR model was built; retro/README.md, "
   - fiscal year n ends on September 30 of calendar year n; days after it keep the last guided year's EPS until the Q4 release (the rollover rule),
   - EPS: diluted EPS from continuing operations; a year the company published without a one-off item uses that figure (the ACN rule: 2001
     without the repositioning charge, 2005 without the tax on repatriated earnings, 2012 to 2014 without the goodwill impairments and 2013's
-    tax on repatriated cash, 2015 without the divestiture gains, 2017 without the first-year acquisition accounting charges; the pre-tax margin of
-    those years and quarters is taken before the items with a line of their own: raw 'impairment', or raw 'items' for the net of gains and
-    separation costs). The history and the P/E window run the full ten years,
+    tax on repatriated cash, 2015 without the divestiture gains, 2017 without the first-year acquisition accounting charges, 2018 without a
+    discrete tax benefit, 2019 to 2021 without restructuring costs and discrete items; the pre-tax margin of those years and quarters is taken
+    before the items with a line of their own: raw 'impairment', or raw 'items' for the net of gains, separation and restructuring costs). The history and the P/E window run the full ten years,
   - each year from the latest filing public on the date that reports it. Between two 10-Ks a filing that prints an earlier year on a new basis
     ('recasts') replaces it from its own date (2007 without the European appliance motor and pump business, May 2008; 2009 without the motors
     businesses, November 2010; 2015's net sales without Network Power and the motors, drives and power generation businesses, November 2016; the
     segments of fiscal 2017 for 2016, December 2016), and a Q4 release's full year extends the history until its 10-K,
   - current-year EPS: the midpoint of the latest EPS range for the year (a growth range is converted on the base it names: the UPS and PG
-    rule); a range given only with a gain in it is used as published (the MMM and PFE rule: fiscal 2015); a figure for the year just ended,
+    rule); a range given only with a gain in it is used as published (the MMM and PFE rule: fiscal 2015 and 2018), but not while a range
+    without it is printed (November 2021); a range that also leaves out the amortization of intangibles is not used, the reported one is (the SYK
+    2014 and HON 2024 rule: fiscal 2022); a figure for the year just ended,
     published before its results, is a point (the UPS rule: October 2017); no range: the last full year's EPS stands,
   - BASE growth: a next-quarter underlying sales range where the latest release gives one (method r2's first input), else the fiscal-year
     underlying sales range (without currency and deals: the MMM organic local-currency rule), else the latest quarter's underlying growth,
   - margin step: the latest operating margin range for the year against the base the guide itself names or was given on (the ACN FY19 rule);
-    for fiscal 2013 the company guides the EBIT margin without the goodwill impairment instead ('margin_name'),
+    for fiscal 2013 the company guides the EBIT margin without the goodwill impairment instead, for fiscal 2021 its adjusted EBIT margin ('margin_name'),
   - each guide field comes from the latest filing that states it (the WMT rule). Reported sales ranges size the segment bridge only,
   - the monthly order 8-Ks are neither prints nor signals (the COST, TGT and WMT rule for monthly releases): the latest one is shown, display only.
 The kind is DURABLE: no 10-K read calls the business cyclical (the MMM and CAT rule). OFFSHORE is scoped to IT services. Any other live theme, any
@@ -39,6 +41,7 @@ Usage
   python3 retro/build_emr.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_emr.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_emr.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
+  python3 retro/build_emr.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
   python3 retro/build_emr.py 2008-02-06
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/EMR/20*/ --no-index
 """

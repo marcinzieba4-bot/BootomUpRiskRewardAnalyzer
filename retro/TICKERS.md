@@ -5588,6 +5588,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   published (no range without it): 33 of the CHEAP dates rest on them. 2014 ($3.75), 2015 ($3.17) and 2017 ($2.64) are the company's figures without one-offs. Network Power and the motors, drives and
   power generation businesses leave the figures on 2016-11-01; from the FY2016 10-K 2014 is $3.11 and 2015 $2.81, while 2012 and 2013 stay at $3.39 and $3.54. Next-quarter sales ranges feed BASE in
   2015-2016. New segments from 2016-12-19. CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on each 10-K: none applies.
+  2018-2021 (`gen_emr_2018.py`): 209 more dates, 2018-01-05 to 2021-12-31, none refused; RICH 153, FAIR 37, CHEAP 19. FY2018's and FY2019's EPS guides are GAAP. 2018 is $3.38; 2019 to 2021 ($3.69, $3.46, $4.10) and the
+  guides of FY2020 and FY2021 are the company's figures without restructuring. From 2021-11-03 its adjusted EPS also leaves out amortization, so FY2022 is guided at the reported $4.21-4.36, without the $0.58 gain added on
+  2021-11-16. April 2020 lowers the ranges and withdraws none. 2012 and 2013 stay on the old basis, which now moves 21 classes. EV and CRYPTO are read too: no theme applies.
 <!-- EMR notes end -->
 <!-- TDG notes start -->
   TDG (TransDigm Group Incorporated, NYSE: TDG, CIK 1260221), the hundred-and-fifty-fourth ticker, sits in `staging/retrospective/TDG` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data

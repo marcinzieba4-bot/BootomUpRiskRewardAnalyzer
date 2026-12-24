@@ -3834,7 +3834,7 @@
     "term": "AspenTech",
     "first_seen": "2021-10-12",
     "approx": true,
-    "note": "The industrial software company Emerson took a majority of in 2022 (EMR 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 32604): 0000950103-21-015731 filed 2021-10-12; not read beyond the search result; no EMR model contains the term"
+    "note": "The industrial software company Emerson took a majority of in 2022 (EMR 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 32604): 0000950103-21-015731 filed 2021-10-12, read for EMR 2018-2021; the first EMR model with the term is of 2021-10-15"
    },
    {
     "term": "Consumer Banking and Lending",

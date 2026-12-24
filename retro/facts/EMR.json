@@ -1255,6 +1255,314 @@
    "title": "Emerson Electric Co., November 2017 orders (8-K) (accession 0000032604-17-000051)",
    "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000051/fy2018orders8-kdecemberrel.htm",
    "supports": "trailing three-month orders (display only)"
+  },
+  "EM81": {
+   "published": "2018-02-06",
+   "filed": "accepted 2018-02-06 06:51 ET, before the open",
+   "title": "Emerson Electric Co., Q1 FY2018 results (8-K) (accession 0000032604-18-000008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260418000008/a2018q1release_8k.htm",
+   "supports": "the Q1 FY2018 print and the FY2018 guide"
+  },
+  "EM82": {
+   "published": "2018-02-07",
+   "filed": "accepted 2018-02-07 13:31 ET, before the close",
+   "title": "Emerson Electric Co., Q1 FY2018 Form 10-Q (accession 0000032604-18-000011)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260418000011/emr-12312017x10q.htm",
+   "supports": "the underlying sales outlook for Q2 FY2018"
+  },
+  "EM83": {
+   "published": "2018-05-01",
+   "filed": "accepted 2018-05-01 06:53 ET, before the open",
+   "title": "Emerson Electric Co., Q2 FY2018 results (8-K) (accession 0000032604-18-000027)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260418000027/a2018q2release_8k.htm",
+   "supports": "the Q2 FY2018 print and the FY2018 guide; the agreed purchase of the Tools & Test business"
+  },
+  "EM84": {
+   "published": "2018-08-07",
+   "filed": "accepted 2018-08-07 06:52 ET, before the open",
+   "title": "Emerson Electric Co., Q3 FY2018 results (8-K) (accession 0000032604-18-000035)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260418000035/a2018q3release_8k.htm",
+   "supports": "the Q3 FY2018 print and the FY2018 guide; the purchase of the Tools & Test business closed"
+  },
+  "EM85": {
+   "published": "2018-11-06",
+   "filed": "accepted 2018-11-06 06:51 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2018 results (8-K) (accession 0000032604-18-000042)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260418000042/a2018q4release_8k.htm",
+   "supports": "the Q4 FY2018 print, the FY2018 figures and the FY2019 guide; the agreed purchase of GE Intelligent Platforms"
+  },
+  "EM86": {
+   "published": "2018-11-19",
+   "filed": "accepted 2018-11-19 14:49 ET, before the close",
+   "title": "Emerson Electric Co., FY2018 Form 10-K (accession 0000032604-18-000044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260418000044/emr-09302018x10xk.htm",
+   "supports": "the FY2018 history vintage: FY2014-FY2018; the business and risk sentences; the FY2019 outlook; the $0.49 dividend"
+  },
+  "EM87": {
+   "published": "2019-02-05",
+   "filed": "accepted 2019-02-05 06:53 ET, before the open",
+   "title": "Emerson Electric Co., Q1 FY2019 results (8-K) (accession 0000032604-19-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000005/a2019q1release_8k.htm",
+   "supports": "the Q1 FY2019 print and the FY2019 guide"
+  },
+  "EM88": {
+   "published": "2019-02-06",
+   "filed": "accepted 2019-02-06 14:25 ET, before the close",
+   "title": "Emerson Electric Co., Q1 FY2019 Form 10-Q (accession 0000032604-19-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000007/emr-12312018x10q.htm",
+   "supports": "the completed purchase of Intelligent Platforms (display only)"
+  },
+  "EM89": {
+   "published": "2019-05-07",
+   "filed": "accepted 2019-05-07 06:55 ET, before the open",
+   "title": "Emerson Electric Co., Q2 FY2019 results (8-K) (accession 0000032604-19-000016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000016/a2019q2release_8k.htm",
+   "supports": "the Q2 FY2019 print and the FY2019 guide"
+  },
+  "EM90": {
+   "published": "2019-08-06",
+   "filed": "accepted 2019-08-06 06:54 ET, before the open",
+   "title": "Emerson Electric Co., Q3 FY2019 results (8-K) (accession 0000032604-19-000024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000024/a2019q3release_8k.htm",
+   "supports": "the Q3 FY2019 print and the FY2019 guide"
+  },
+  "EM91": {
+   "published": "2019-10-01",
+   "filed": "accepted 2019-10-01 06:58 ET, before the open",
+   "title": "Emerson Electric Co., Review of operations, capital allocation and portfolio (8-K) (accession 0000032604-19-000040)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000040/form8-kreviewannouncem.htm",
+   "supports": "the FY2019 EPS guide reaffirmed in numbers"
+  },
+  "EM92": {
+   "published": "2019-11-05",
+   "filed": "accepted 2019-11-05 07:00 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2019 results (8-K) (accession 0000032604-19-000045)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000045/a2019q4release8k.htm",
+   "supports": "the Q4 FY2019 print, the FY2019 figures and the FY2020 guide"
+  },
+  "EM93": {
+   "published": "2019-11-19",
+   "filed": "accepted 2019-11-18 16:01 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2019 Form 10-K (accession 0000032604-19-000048)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000048/emr-09302019x10xk.htm",
+   "supports": "the FY2019 history vintage: FY2015-FY2019; the business and risk sentences; the FY2020 outlook; the $0.50 dividend"
+  },
+  "EM94": {
+   "published": "2020-02-04",
+   "filed": "accepted 2020-02-04 06:55 ET, before the open",
+   "title": "Emerson Electric Co., Q1 FY2020 results (8-K) (accession 0000032604-20-000004)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260420000004/a2020q1release8k.htm",
+   "supports": "the Q1 FY2020 print and the FY2020 guide"
+  },
+  "EM95": {
+   "published": "2020-04-21",
+   "filed": "accepted 2020-04-21 06:54 ET, before the open",
+   "title": "Emerson Electric Co., Q2 FY2020 results (8-K) (accession 0000032604-20-000017)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260420000017/a2020q2release8k.htm",
+   "supports": "the Q2 FY2020 print and the FY2020 guide"
+  },
+  "EM96": {
+   "published": "2020-08-04",
+   "filed": "accepted 2020-08-04 06:54 ET, before the open",
+   "title": "Emerson Electric Co., Q3 FY2020 results (8-K) (accession 0000032604-20-000029)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260420000029/a2020q3release8k.htm",
+   "supports": "the Q3 FY2020 print and the FY2020 guide"
+  },
+  "EM97": {
+   "published": "2020-08-27",
+   "filed": "accepted 2020-08-27 08:01 ET, before the open",
+   "title": "Emerson Electric Co., Open Systems International purchase agreement (8-K) (accession 0001193125-20-232095)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000119312520232095/d40537d8k.htm",
+   "supports": "the agreed purchase of Open Systems International (display only)"
+  },
+  "EM98": {
+   "published": "2020-11-03",
+   "filed": "accepted 2020-11-03 06:54 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2020 results (8-K) (accession 0000032604-20-000038)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260420000038/a2020q4release8k.htm",
+   "supports": "the Q4 FY2020 print, the FY2020 figures and the FY2021 guide; the purchase of Open Systems International closed"
+  },
+  "EM99": {
+   "published": "2020-11-16",
+   "filed": "accepted 2020-11-16 13:16 ET, before the close",
+   "title": "Emerson Electric Co., FY2020 Form 10-K (accession 0000032604-20-000041)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260420000041/emr-20200930.htm",
+   "supports": "the FY2020 history vintage: FY2016-FY2020; the business and risk sentences; the FY2021 outlook; the $0.505 dividend"
+  },
+  "EM100": {
+   "published": "2021-02-02",
+   "filed": "accepted 2021-02-02 06:54 ET, before the open",
+   "title": "Emerson Electric Co., Q1 FY2021 results (8-K) (accession 0000032604-21-000002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260421000002/emr-20210202.htm",
+   "supports": "the Q1 FY2021 print and the FY2021 guide"
+  },
+  "EM101": {
+   "published": "2021-05-05",
+   "filed": "accepted 2021-05-05 06:57 ET, before the open",
+   "title": "Emerson Electric Co., Q2 FY2021 results (8-K) (accession 0000032604-21-000015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260421000015/emr-20210505.htm",
+   "supports": "the Q2 FY2021 print and the FY2021 guide"
+  },
+  "EM102": {
+   "published": "2021-08-04",
+   "filed": "accepted 2021-08-04 06:56 ET, before the open",
+   "title": "Emerson Electric Co., Q3 FY2021 results (8-K) (accession 0000032604-21-000025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260421000025/emr-20210804.htm",
+   "supports": "the Q3 FY2021 print and the FY2021 guide"
+  },
+  "EM103": {
+   "published": "2021-10-12",
+   "filed": "accepted 2021-10-12 09:46 ET, before the close",
+   "title": "Emerson Electric Co., AspenTech transaction agreement (8-K) (accession 0000950103-21-015731)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095010321015731/dp159638_8k.htm",
+   "supports": "the agreed AspenTech transaction (display only); the FY2021 guide reaffirmed in numbers"
+  },
+  "EM104": {
+   "published": "2021-11-03",
+   "filed": "accepted 2021-11-03 06:51 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2021 results (8-K) (accession 0000032604-21-000033)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260421000033/emr-20211103.htm",
+   "supports": "the Q4 FY2021 print, the FY2021 figures, the FY2022 and Q1 FY2022 guides and the $0.515 dividend"
+  },
+  "EM105": {
+   "published": "2021-11-16",
+   "filed": "accepted 2021-11-15 16:11 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., Distribution from the retained network power interest (8-K) (accession 0001193125-21-329862)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000119312521329862/d261212d8k.htm",
+   "supports": "the FY2022 EPS range before and after a gain"
+  },
+  "EM106": {
+   "published": "2021-11-16",
+   "filed": "accepted 2021-11-15 17:02 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2021 Form 10-K (accession 0000032604-21-000038)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260421000038/emr-20210930.htm",
+   "supports": "the FY2021 history vintage: FY2019-FY2021; the business and risk sentences; the FY2022 outlook"
+  },
+  "EMO100": {
+   "published": "2018-03-15",
+   "filed": "accepted 2018-03-15 06:54 ET, before the open",
+   "title": "Emerson Electric Co., February 2018 orders (8-K) (accession 0000032604-18-000023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260418000023/fy2018orders8-kmarchrelease.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO101": {
+   "published": "2018-05-23",
+   "filed": "accepted 2018-05-23 06:39 ET, before the open",
+   "title": "Emerson Electric Co., April 2018 orders (8-K) (accession 0000032604-18-000031)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260418000031/fy2018orders8-kmayrelease.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO102": {
+   "published": "2018-06-22",
+   "filed": "accepted 2018-06-21 16:08 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., May 2018 orders (8-K) (accession 0000032604-18-000033)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260418000033/fy2018orders8-kjunerelease.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO103": {
+   "published": "2018-09-19",
+   "filed": "accepted 2018-09-18 16:19 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., August 2018 orders (8-K) (accession 0000032604-18-000040)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260418000040/fy2018orders8-kseptrelease.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO104": {
+   "published": "2018-12-17",
+   "filed": "accepted 2018-12-17 06:50 ET, before the open",
+   "title": "Emerson Electric Co., November 2018 orders (8-K) (accession 0000032604-18-000047)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260418000047/fy2019orders8-kdecrelease.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO105": {
+   "published": "2019-01-30",
+   "filed": "accepted 2019-01-30 06:54 ET, before the open",
+   "title": "Emerson Electric Co., December 2018 orders (8-K) (accession 0000032604-19-000003)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000003/fy2019orders8-kjanrelease.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO106": {
+   "published": "2019-04-29",
+   "filed": "accepted 2019-04-29 06:57 ET, before the open",
+   "title": "Emerson Electric Co., March 2019 orders (8-K) (accession 0000032604-19-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000014/fy2019orders8-kaprilrelease.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO107": {
+   "published": "2019-06-17",
+   "filed": "accepted 2019-06-17 06:59 ET, before the open",
+   "title": "Emerson Electric Co., May 2019 orders (8-K) (accession 0000032604-19-000020)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000020/fy2019orders8-kjunerelease.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO108": {
+   "published": "2019-07-29",
+   "filed": "accepted 2019-07-29 08:28 ET, before the open",
+   "title": "Emerson Electric Co., June 2019 orders (8-K) (accession 0000032604-19-000022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000022/fy2019orders8-kjulyrelease.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO109": {
+   "published": "2019-09-12",
+   "filed": "accepted 2019-09-11 16:03 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., August 2019 orders (8-K) (accession 0000032604-19-000031)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000031/fy2019orders8kseprelease.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO110": {
+   "published": "2019-10-28",
+   "filed": "accepted 2019-10-28 06:56 ET, before the open",
+   "title": "Emerson Electric Co., September 2019 orders (8-K) (accession 0000032604-19-000043)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000043/fy2019orders8-koctrele.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO111": {
+   "published": "2019-12-12",
+   "filed": "accepted 2019-12-12 06:57 ET, before the open",
+   "title": "Emerson Electric Co., November 2019 orders (8-K) (accession 0000032604-19-000051)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000051/fy2019orders8-kdecrele.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO112": {
+   "published": "2020-01-27",
+   "filed": "accepted 2020-01-27 07:01 ET, before the open",
+   "title": "Emerson Electric Co., December 2019 orders (8-K) (accession 0000032604-20-000002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260420000002/fy2020orders8-kjanrele.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO113": {
+   "published": "2020-05-13",
+   "filed": "accepted 2020-05-13 06:55 ET, before the open",
+   "title": "Emerson Electric Co., April 2020 orders (8-K) (accession 0000032604-20-000025)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260420000025/fy2020orders8-kmayrele.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO114": {
+   "published": "2020-06-17",
+   "filed": "accepted 2020-06-17 06:55 ET, before the open",
+   "title": "Emerson Electric Co., May 2020 orders (8-K) (accession 0000032604-20-000027)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260420000027/fy2020orders8-kjunerel.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO115": {
+   "published": "2020-09-16",
+   "filed": "accepted 2020-09-16 06:53 ET, before the open",
+   "title": "Emerson Electric Co., August 2020 orders (8-K) (accession 0000032604-20-000035)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260420000035/fy2020orders8-kseptrel.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO116": {
+   "published": "2020-12-17",
+   "filed": "accepted 2020-12-17 06:55 ET, before the open",
+   "title": "Emerson Electric Co., November 2020 orders (8-K) (accession 0000032604-20-000043)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260420000043/emr-20201217.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  "EMO117": {
+   "published": "2021-02-16",
+   "filed": "accepted 2021-02-16 06:55 ET, before the open",
+   "title": "Emerson Electric Co., January 2021 orders (8-K) (accession 0000032604-21-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260421000006/emr-20210216.htm",
+   "supports": "trailing three-month orders (display only)"
   }
  },
  "rule_t": {
@@ -4539,6 +4847,1086 @@
     "STREAMING": "does not apply: Emerson owns no network or pay-TV service, and the FY2017 10-K does not contain the word 'streaming'",
     "ENERGY_TRANSITION": "does not apply: Emerson owns no reserves or refineries but sells measurement and control products to those who do, and the FY2017 10-K does not contain the words 'climate change' or 'greenhouse'"
    }
+  },
+  {
+   "published": "2018-11-19",
+   "doc": "FY2018 Form 10-K",
+   "sources": [
+    "EM86",
+    "EM85",
+    "EM80",
+    "EM78",
+    "EM69",
+    "EM63",
+    "EM57",
+    "EM52",
+    "EM51",
+    "EM47",
+    "EM46",
+    "EM42"
+   ],
+   "fy_label": "FY18",
+   "company": "Emerson Electric Co.",
+   "exchange": "NYSE",
+   "symbol": "EMR",
+   "business_line": "industrial technology (Automation Solutions; Climate Technologies; Tools & Home Products)",
+   "eps_normalized": {
+    "2009": 2.26,
+    "2010": 2.6,
+    "2011": 3.24,
+    "2012": 3.39,
+    "2013": 3.54,
+    "2014": 3.11,
+    "2015": 2.81,
+    "2016": 2.45,
+    "2017": 2.64,
+    "2018": 3.38
+   },
+   "revenue_usd_b": {
+    "2009": 20.102,
+    "2010": 21.039,
+    "2011": 24.222,
+    "2012": 17.349,
+    "2013": 17.935,
+    "2014": 17.733,
+    "2015": 16.249,
+    "2016": 14.522,
+    "2017": 15.264,
+    "2018": 17.408
+   },
+   "diluted_shares_m": {
+    "2009": 758.7,
+    "2010": 757.0,
+    "2011": 753.5,
+    "2012": 734.6,
+    "2013": 722.9,
+    "2014": 704.1,
+    "2015": 676.5,
+    "2016": 646.8,
+    "2017": 643.4,
+    "2018": 635.3
+   },
+   "eps_detail": {
+    "2009": {
+     "printed": 2.26,
+     "source": "EM52",
+     "divided_by": 1,
+     "gaap": 2.26,
+     "gaap_source": "EM52",
+     "basis": "GAAP"
+    },
+    "2010": {
+     "printed": 2.6,
+     "source": "EM57",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM57",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 3.24,
+     "source": "EM63",
+     "divided_by": 1,
+     "gaap": 3.24,
+     "gaap_source": "EM63",
+     "basis": "GAAP"
+    },
+    "2012": {
+     "printed": 3.39,
+     "source": "EM46",
+     "divided_by": 1,
+     "gaap": 1.96,
+     "gaap_source": "EM69",
+     "basis": "without the goodwill impairment, as the company published it"
+    },
+    "2013": {
+     "printed": 3.54,
+     "source": "EM51",
+     "divided_by": 1,
+     "gaap": 2.08,
+     "gaap_source": "EM80",
+     "basis": "without the goodwill impairments and the tax on repatriated cash, as the company published it"
+    },
+    "2014": {
+     "printed": 3.11,
+     "source": "EM86",
+     "divided_by": 1,
+     "gaap": 3.11,
+     "gaap_source": "EM86",
+     "basis": "GAAP"
+    },
+    "2015": {
+     "printed": 2.81,
+     "source": "EM69",
+     "divided_by": 1,
+     "gaap": 3.71,
+     "gaap_source": "EM86",
+     "basis": "without the divestiture gains, as the company published it"
+    },
+    "2016": {
+     "printed": 2.45,
+     "source": "EM86",
+     "divided_by": 1,
+     "gaap": 2.45,
+     "gaap_source": "EM86",
+     "basis": "GAAP"
+    },
+    "2017": {
+     "printed": 2.64,
+     "source": "EM78",
+     "divided_by": 1,
+     "gaap": 2.54,
+     "gaap_source": "EM86",
+     "basis": "without the first-year acquisition accounting charges of Valves & Controls, as the company published it"
+    },
+    "2018": {
+     "printed": 3.38,
+     "source": "EM85",
+     "divided_by": 1,
+     "gaap": 3.46,
+     "gaap_source": "EM86",
+     "basis": "without a discrete tax benefit, as the company published it"
+    }
+   },
+   "shares_detail": {
+    "2009": {
+     "printed_m": 758.7,
+     "source": "EM42",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 757.0,
+     "source": "EM47",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 753.5,
+     "source": "EM52",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 734.6,
+     "source": "EM57",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 722.9,
+     "source": "EM63",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 704.1,
+     "source": "EM69",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 676.5,
+     "source": "EM80",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 646.8,
+     "source": "EM86",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 643.4,
+     "source": "EM86",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 635.3,
+     "source": "EM86",
+     "times": 1
+    }
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, but 2015 ($2.81, reported $3.71) is the company's own figure without the divestiture gains, and 2017 ($2.64, reported $2.54) is the company's own figure without the first-year acquisition accounting charges of Valves & Controls, and 2018 ($3.38, reported $3.46) is the company's own figure without a discrete tax benefit (the $0.30 net benefit of the tax law of December 2017 stays in: no figure without it is given), and 2012 ($3.39) is the company's own figure without the goodwill impairment, with the businesses since discontinued in it ($1.96 from continuing operations with the charges; no figure without both is given), and 2013 ($3.54) is the company's own figure without the goodwill impairments and the tax on repatriated cash, with the businesses since discontinued in it ($2.08 from continuing operations with the charges; no figure without both is given)",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2012": {
+     "source": "EM69",
+     "item_m": -425,
+     "income_m": 1444,
+     "note": "the goodwill impairment within continuing operations, after tax"
+    },
+    "2013": {
+     "source": "EM69",
+     "item_m": -566,
+     "income_m": 1506,
+     "note": "the goodwill impairments and the tax on repatriated cash, within continuing operations, after tax"
+    },
+    "2015": {
+     "source": "EM69",
+     "item_m": 611,
+     "income_m": 2517,
+     "note": "the divestiture gains within continuing operations, after tax"
+    },
+    "2017": {
+     "source": "EM80",
+     "item_m": -65,
+     "income_m": 1643,
+     "note": "the first-year acquisition accounting charges, after tax"
+    },
+    "2018": {
+     "source": "EM86",
+     "item_m": 242,
+     "income_m": 2203,
+     "note": "the net benefit of the tax law of December 2017 and the tax benefit from restructuring subsidiaries"
+    }
+   },
+   "prev_fy_sales_growth": 14.0,
+   "prev_fy_op_margin": 18.39,
+   "prev_fy_pretax_margin": 15.32,
+   "prev_fy_pretax_margin_note": "earnings before income taxes, $2,667M on $17,408M of net sales",
+   "tax_rate": 0.1661,
+   "tax_note": "$443M on reported earnings before income taxes of $2,667M (EM86)",
+   "groups": [
+    [
+     "Automation Solutions",
+     11441.0,
+     21.5
+    ],
+    [
+     "Climate Technologies",
+     4454.0,
+     5.7
+    ],
+    [
+     "Tools & Home Products",
+     1528.0,
+     -7.1
+    ]
+   ],
+   "groups_basis": "FY18 segment sales before eliminations, $M (EM86)",
+   "why": "DURABLE: the 10-K does not call its business cyclical. The business: Emerson 'has evolved through internal growth and strategic acquisitions and divestitures from a regional manufacturer of electric motors and fans into a global leader that brings technology and engineering together to provide innovative solutions for customers in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'In the past, our operations have been exposed to significant volatility due to changes in general economic conditions, recessions or adverse conditions in the end markets we serve'",
+   "theme_reads": {
+    "CLOUD": "does not apply: the FY2018 10-K names the cloud only in 'server or cloud provider breaches', a computer risk, and Emerson sells control software and equipment, not storage, servers or data-center outsourcing",
+    "ECOMMERCE": "does not apply: Emerson runs no stores, the FY2018 10-K does not contain the word 'e-commerce', and its largest business sells through 'a direct sales force'",
+    "STREAMING": "does not apply: Emerson owns no network or pay-TV service, and the FY2018 10-K does not contain the word 'streaming'",
+    "ENERGY_TRANSITION": "does not apply: Emerson owns no reserves or refineries but sells measurement and control products to those who do, and the FY2018 10-K does not contain the words 'climate change' or 'greenhouse'"
+   }
+  },
+  {
+   "published": "2019-11-19",
+   "doc": "FY2019 Form 10-K",
+   "sources": [
+    "EM93",
+    "EM92",
+    "EM86",
+    "EM85",
+    "EM80",
+    "EM78",
+    "EM69",
+    "EM63",
+    "EM57",
+    "EM52",
+    "EM51",
+    "EM47",
+    "EM46"
+   ],
+   "fy_label": "FY19",
+   "company": "Emerson Electric Co.",
+   "exchange": "NYSE",
+   "symbol": "EMR",
+   "business_line": "industrial technology (Automation Solutions; Climate Technologies; Tools & Home Products)",
+   "eps_normalized": {
+    "2010": 2.6,
+    "2011": 3.24,
+    "2012": 3.39,
+    "2013": 3.54,
+    "2014": 3.11,
+    "2015": 2.81,
+    "2016": 2.45,
+    "2017": 2.64,
+    "2018": 3.38,
+    "2019": 3.69
+   },
+   "revenue_usd_b": {
+    "2010": 21.039,
+    "2011": 24.222,
+    "2012": 17.349,
+    "2013": 17.935,
+    "2014": 17.733,
+    "2015": 16.249,
+    "2016": 14.522,
+    "2017": 15.264,
+    "2018": 17.408,
+    "2019": 18.372
+   },
+   "diluted_shares_m": {
+    "2010": 757.0,
+    "2011": 753.5,
+    "2012": 734.6,
+    "2013": 722.9,
+    "2014": 704.1,
+    "2015": 676.5,
+    "2016": 646.8,
+    "2017": 643.4,
+    "2018": 635.3,
+    "2019": 620.6
+   },
+   "eps_detail": {
+    "2010": {
+     "printed": 2.6,
+     "source": "EM57",
+     "divided_by": 1,
+     "gaap": 2.6,
+     "gaap_source": "EM57",
+     "basis": "GAAP"
+    },
+    "2011": {
+     "printed": 3.24,
+     "source": "EM63",
+     "divided_by": 1,
+     "gaap": 3.24,
+     "gaap_source": "EM63",
+     "basis": "GAAP"
+    },
+    "2012": {
+     "printed": 3.39,
+     "source": "EM46",
+     "divided_by": 1,
+     "gaap": 1.96,
+     "gaap_source": "EM69",
+     "basis": "without the goodwill impairment, as the company published it"
+    },
+    "2013": {
+     "printed": 3.54,
+     "source": "EM51",
+     "divided_by": 1,
+     "gaap": 2.08,
+     "gaap_source": "EM80",
+     "basis": "without the goodwill impairments and the tax on repatriated cash, as the company published it"
+    },
+    "2014": {
+     "printed": 3.11,
+     "source": "EM86",
+     "divided_by": 1,
+     "gaap": 3.11,
+     "gaap_source": "EM86",
+     "basis": "GAAP"
+    },
+    "2015": {
+     "printed": 2.81,
+     "source": "EM69",
+     "divided_by": 1,
+     "gaap": 3.71,
+     "gaap_source": "EM93",
+     "basis": "without the divestiture gains, as the company published it"
+    },
+    "2016": {
+     "printed": 2.45,
+     "source": "EM93",
+     "divided_by": 1,
+     "gaap": 2.45,
+     "gaap_source": "EM93",
+     "basis": "GAAP"
+    },
+    "2017": {
+     "printed": 2.64,
+     "source": "EM78",
+     "divided_by": 1,
+     "gaap": 2.54,
+     "gaap_source": "EM93",
+     "basis": "without the first-year acquisition accounting charges of Valves & Controls, as the company published it"
+    },
+    "2018": {
+     "printed": 3.38,
+     "source": "EM85",
+     "divided_by": 1,
+     "gaap": 3.46,
+     "gaap_source": "EM93",
+     "basis": "without a discrete tax benefit, as the company published it"
+    },
+    "2019": {
+     "printed": 3.69,
+     "source": "EM92",
+     "divided_by": 1,
+     "gaap": 3.71,
+     "gaap_source": "EM93",
+     "basis": "without restructuring costs and discrete tax benefits, as the company published it"
+    }
+   },
+   "shares_detail": {
+    "2010": {
+     "printed_m": 757.0,
+     "source": "EM47",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 753.5,
+     "source": "EM52",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 734.6,
+     "source": "EM57",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 722.9,
+     "source": "EM63",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 704.1,
+     "source": "EM69",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 676.5,
+     "source": "EM80",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 646.8,
+     "source": "EM86",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 643.4,
+     "source": "EM93",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 635.3,
+     "source": "EM93",
+     "times": 1
+    },
+    "2019": {
+     "printed_m": 620.6,
+     "source": "EM93",
+     "times": 1
+    }
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, but 2015 ($2.81, reported $3.71) is the company's own figure without the divestiture gains, and 2017 ($2.64, reported $2.54) is the company's own figure without the first-year acquisition accounting charges of Valves & Controls, and 2018 ($3.38, reported $3.46) is the company's own figure without a discrete tax benefit (the $0.30 net benefit of the tax law of December 2017 stays in: no figure without it is given), and 2019 ($3.69, reported $3.71) is the company's own figure without restructuring costs and discrete tax benefits, and 2012 ($3.39) is the company's own figure without the goodwill impairment, with the businesses since discontinued in it ($1.96 from continuing operations with the charges; no figure without both is given), and 2013 ($3.54) is the company's own figure without the goodwill impairments and the tax on repatriated cash, with the businesses since discontinued in it ($2.08 from continuing operations with the charges; no figure without both is given)",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2012": {
+     "source": "EM69",
+     "item_m": -425,
+     "income_m": 1444,
+     "note": "the goodwill impairment within continuing operations, after tax"
+    },
+    "2013": {
+     "source": "EM69",
+     "item_m": -566,
+     "income_m": 1506,
+     "note": "the goodwill impairments and the tax on repatriated cash, within continuing operations, after tax"
+    },
+    "2015": {
+     "source": "EM69",
+     "item_m": 611,
+     "income_m": 2517,
+     "note": "the divestiture gains within continuing operations, after tax"
+    },
+    "2017": {
+     "source": "EM80",
+     "item_m": -65,
+     "income_m": 1643,
+     "note": "the first-year acquisition accounting charges, after tax"
+    },
+    "2018": {
+     "source": "EM86",
+     "item_m": 242,
+     "income_m": 2203,
+     "note": "the net benefit of the tax law of December 2017 and the tax benefit from restructuring subsidiaries"
+    },
+    "2019": {
+     "source": "EM93",
+     "item_m": 87,
+     "income_m": 2306,
+     "note": "the discrete tax benefits"
+    }
+   },
+   "prev_fy_sales_growth": 5.5,
+   "prev_fy_op_margin": 18.28,
+   "prev_fy_pretax_margin": 16.08,
+   "prev_fy_pretax_margin_note": "earnings before income taxes and restructuring costs, $2,954M on $18,372M of net sales",
+   "tax_rate": 0.1857,
+   "tax_note": "$531M on reported earnings before income taxes of $2,859M (EM93)",
+   "groups": [
+    [
+     "Automation Solutions",
+     12202.0,
+     6.7
+    ],
+    [
+     "Climate Technologies",
+     4313.0,
+     -3.2
+    ],
+    [
+     "Tools & Home Products",
+     1856.0,
+     21.5
+    ]
+   ],
+   "groups_basis": "FY19 segment sales before eliminations, $M (EM93)",
+   "why": "DURABLE: the 10-K does not call its business cyclical. The business: Emerson 'has evolved through internal growth and strategic acquisitions and divestitures from a regional manufacturer of electric motors and fans into a global leader that brings technology and engineering together to provide innovative solutions for customers in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'In the past, our operations have been exposed to significant volatility due to changes in general economic conditions, recessions or adverse conditions in the end markets we serve'",
+   "theme_reads": {
+    "CLOUD": "does not apply: the FY2019 10-K names the cloud only in 'server or cloud provider breaches', a computer risk, and in a purchased software product that is 'cloud-based', and Emerson sells control software and equipment, not storage, servers or data-center outsourcing",
+    "ECOMMERCE": "does not apply: Emerson runs no stores, the FY2019 10-K does not contain the word 'e-commerce', and its largest business sells through 'a direct sales force'",
+    "STREAMING": "does not apply: Emerson owns no network or pay-TV service, and the FY2019 10-K does not contain the word 'streaming'",
+    "ENERGY_TRANSITION": "does not apply: Emerson owns no reserves or refineries but sells measurement and control products to those who do, and the FY2019 10-K does not contain the words 'climate change' or 'greenhouse'",
+    "EV": "does not apply: Emerson makes no powertrains, auto parts or fuel, sells to 'automotive' makers only as one of many customers of its factory automation, and the FY2019 10-K does not contain the words 'electric vehicle'",
+    "CRYPTO": "does not apply: Emerson is no payments network, bank or exchange, and the FY2019 10-K does not contain the words 'crypto', 'bitcoin' or 'blockchain'"
+   }
+  },
+  {
+   "published": "2020-11-16",
+   "doc": "FY2020 Form 10-K",
+   "sources": [
+    "EM99",
+    "EM98",
+    "EM93",
+    "EM92",
+    "EM86",
+    "EM85",
+    "EM80",
+    "EM78",
+    "EM69",
+    "EM63",
+    "EM57",
+    "EM52",
+    "EM51",
+    "EM46"
+   ],
+   "fy_label": "FY20",
+   "company": "Emerson Electric Co.",
+   "exchange": "NYSE",
+   "symbol": "EMR",
+   "business_line": "industrial technology (Automation Solutions; Climate Technologies; Tools & Home Products)",
+   "eps_normalized": {
+    "2011": 3.24,
+    "2012": 3.39,
+    "2013": 3.54,
+    "2014": 3.11,
+    "2015": 2.81,
+    "2016": 2.45,
+    "2017": 2.64,
+    "2018": 3.38,
+    "2019": 3.69,
+    "2020": 3.46
+   },
+   "revenue_usd_b": {
+    "2011": 24.222,
+    "2012": 17.349,
+    "2013": 17.935,
+    "2014": 17.733,
+    "2015": 16.249,
+    "2016": 14.522,
+    "2017": 15.264,
+    "2018": 17.408,
+    "2019": 18.372,
+    "2020": 16.785
+   },
+   "diluted_shares_m": {
+    "2011": 753.5,
+    "2012": 734.6,
+    "2013": 722.9,
+    "2014": 704.1,
+    "2015": 676.5,
+    "2016": 646.8,
+    "2017": 643.4,
+    "2018": 635.3,
+    "2019": 620.6,
+    "2020": 606.6
+   },
+   "eps_detail": {
+    "2011": {
+     "printed": 3.24,
+     "source": "EM63",
+     "divided_by": 1,
+     "gaap": 3.24,
+     "gaap_source": "EM63",
+     "basis": "GAAP"
+    },
+    "2012": {
+     "printed": 3.39,
+     "source": "EM46",
+     "divided_by": 1,
+     "gaap": 1.96,
+     "gaap_source": "EM69",
+     "basis": "without the goodwill impairment, as the company published it"
+    },
+    "2013": {
+     "printed": 3.54,
+     "source": "EM51",
+     "divided_by": 1,
+     "gaap": 2.08,
+     "gaap_source": "EM80",
+     "basis": "without the goodwill impairments and the tax on repatriated cash, as the company published it"
+    },
+    "2014": {
+     "printed": 3.11,
+     "source": "EM86",
+     "divided_by": 1,
+     "gaap": 3.11,
+     "gaap_source": "EM86",
+     "basis": "GAAP"
+    },
+    "2015": {
+     "printed": 2.81,
+     "source": "EM69",
+     "divided_by": 1,
+     "gaap": 3.71,
+     "gaap_source": "EM93",
+     "basis": "without the divestiture gains, as the company published it"
+    },
+    "2016": {
+     "printed": 2.45,
+     "source": "EM99",
+     "divided_by": 1,
+     "gaap": 2.45,
+     "gaap_source": "EM99",
+     "basis": "GAAP"
+    },
+    "2017": {
+     "printed": 2.64,
+     "source": "EM78",
+     "divided_by": 1,
+     "gaap": 2.54,
+     "gaap_source": "EM99",
+     "basis": "without the first-year acquisition accounting charges of Valves & Controls, as the company published it"
+    },
+    "2018": {
+     "printed": 3.38,
+     "source": "EM85",
+     "divided_by": 1,
+     "gaap": 3.46,
+     "gaap_source": "EM99",
+     "basis": "without a discrete tax benefit, as the company published it"
+    },
+    "2019": {
+     "printed": 3.69,
+     "source": "EM92",
+     "divided_by": 1,
+     "gaap": 3.71,
+     "gaap_source": "EM99",
+     "basis": "without restructuring costs and discrete tax benefits, as the company published it"
+    },
+    "2020": {
+     "printed": 3.46,
+     "source": "EM98",
+     "divided_by": 1,
+     "gaap": 3.24,
+     "gaap_source": "EM99",
+     "basis": "without restructuring costs, special advisory fees and certain tax benefits, as the company published it"
+    }
+   },
+   "shares_detail": {
+    "2011": {
+     "printed_m": 753.5,
+     "source": "EM52",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 734.6,
+     "source": "EM57",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 722.9,
+     "source": "EM63",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 704.1,
+     "source": "EM69",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 676.5,
+     "source": "EM80",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 646.8,
+     "source": "EM86",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 643.4,
+     "source": "EM93",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 635.3,
+     "source": "EM99",
+     "times": 1
+    },
+    "2019": {
+     "printed_m": 620.6,
+     "source": "EM99",
+     "times": 1
+    },
+    "2020": {
+     "printed_m": 606.6,
+     "source": "EM99",
+     "times": 1
+    }
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, but 2015 ($2.81, reported $3.71) is the company's own figure without the divestiture gains, and 2017 ($2.64, reported $2.54) is the company's own figure without the first-year acquisition accounting charges of Valves & Controls, and 2018 ($3.38, reported $3.46) is the company's own figure without a discrete tax benefit (the $0.30 net benefit of the tax law of December 2017 stays in: no figure without it is given), and 2019 ($3.69, reported $3.71) is the company's own figure without restructuring costs and discrete tax benefits, and 2020 ($3.46, reported $3.24) is the company's own figure without restructuring costs, special advisory fees and certain tax benefits, and 2012 ($3.39) is the company's own figure without the goodwill impairment, with the businesses since discontinued in it ($1.96 from continuing operations with the charges; no figure without both is given), and 2013 ($3.54) is the company's own figure without the goodwill impairments and the tax on repatriated cash, with the businesses since discontinued in it ($2.08 from continuing operations with the charges; no figure without both is given)",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2012": {
+     "source": "EM69",
+     "item_m": -425,
+     "income_m": 1444,
+     "note": "the goodwill impairment within continuing operations, after tax"
+    },
+    "2013": {
+     "source": "EM69",
+     "item_m": -566,
+     "income_m": 1506,
+     "note": "the goodwill impairments and the tax on repatriated cash, within continuing operations, after tax"
+    },
+    "2015": {
+     "source": "EM69",
+     "item_m": 611,
+     "income_m": 2517,
+     "note": "the divestiture gains within continuing operations, after tax"
+    },
+    "2017": {
+     "source": "EM80",
+     "item_m": -65,
+     "income_m": 1643,
+     "note": "the first-year acquisition accounting charges, after tax"
+    },
+    "2018": {
+     "source": "EM86",
+     "item_m": 242,
+     "income_m": 2203,
+     "note": "the net benefit of the tax law of December 2017 and the tax benefit from restructuring subsidiaries"
+    },
+    "2019": {
+     "source": "EM93",
+     "item_m": 87,
+     "income_m": 2306,
+     "note": "the discrete tax benefits"
+    },
+    "2020": {
+     "source": "EM99",
+     "item_m": -297,
+     "income_m": 1965,
+     "note": "restructuring costs and special advisory fees, before tax (more than after it)"
+    }
+   },
+   "prev_fy_sales_growth": -8.6,
+   "prev_fy_op_margin": 18.01,
+   "prev_fy_pretax_margin": 15.68,
+   "prev_fy_pretax_margin_note": "earnings before income taxes, restructuring costs and special advisory fees, $2,632M on $16,785M of net sales",
+   "tax_rate": 0.1478,
+   "tax_note": "$345M on reported earnings before income taxes of $2,335M (EM99)",
+   "groups": [
+    [
+     "Automation Solutions",
+     11155.0,
+     -8.6
+    ],
+    [
+     "Climate Technologies",
+     3980.0,
+     -7.7
+    ],
+    [
+     "Tools & Home Products",
+     1663.0,
+     -10.4
+    ]
+   ],
+   "groups_basis": "FY20 segment sales before eliminations, $M (EM99)",
+   "why": "DURABLE: the 10-K does not call its business cyclical. The business: Emerson 'is a global leader that designs and manufactures products and delivers services that bring technology and engineering together to provide innovative solutions for customers in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'In the past, our operations have been exposed to significant volatility due to changes in general economic conditions or consumer preferences, recessions or adverse conditions in the end markets we serve'",
+   "theme_reads": {
+    "CLOUD": "does not apply: the FY2020 10-K names the cloud only in 'server or cloud provider breaches', a computer risk, and in a purchased software product that is 'cloud-based', and Emerson sells control software and equipment, not storage, servers or data-center outsourcing",
+    "ECOMMERCE": "does not apply: Emerson runs no stores, the FY2020 10-K does not contain the word 'e-commerce', and its largest business sells through 'a direct sales force'",
+    "STREAMING": "does not apply: Emerson owns no network or pay-TV service, and the FY2020 10-K does not contain the word 'streaming'",
+    "ENERGY_TRANSITION": "does not apply: Emerson owns no reserves or refineries but sells measurement and control products to those who do, and the FY2020 10-K names climate change as a source of reporting requirements and environmental rules",
+    "EV": "does not apply: Emerson makes no powertrains, auto parts or fuel, sells to 'automotive' makers only as one of many customers of its factory automation, and the FY2020 10-K does not contain the words 'electric vehicle'",
+    "CRYPTO": "does not apply: Emerson is no payments network, bank or exchange, and the FY2020 10-K does not contain the words 'crypto', 'bitcoin' or 'blockchain'"
+   }
+  },
+  {
+   "published": "2021-11-16",
+   "doc": "FY2021 Form 10-K",
+   "sources": [
+    "EM106",
+    "EM104",
+    "EM99",
+    "EM98",
+    "EM93",
+    "EM92",
+    "EM86",
+    "EM85",
+    "EM80",
+    "EM78",
+    "EM69",
+    "EM63",
+    "EM57",
+    "EM51",
+    "EM46"
+   ],
+   "fy_label": "FY21",
+   "company": "Emerson Electric Co.",
+   "exchange": "NYSE",
+   "symbol": "EMR",
+   "business_line": "industrial technology (Automation Solutions; Climate Technologies; Tools & Home Products)",
+   "eps_normalized": {
+    "2012": 3.39,
+    "2013": 3.54,
+    "2014": 3.11,
+    "2015": 2.81,
+    "2016": 2.45,
+    "2017": 2.64,
+    "2018": 3.38,
+    "2019": 3.69,
+    "2020": 3.46,
+    "2021": 4.1
+   },
+   "revenue_usd_b": {
+    "2012": 17.349,
+    "2013": 17.935,
+    "2014": 17.733,
+    "2015": 16.249,
+    "2016": 14.522,
+    "2017": 15.264,
+    "2018": 17.408,
+    "2019": 18.372,
+    "2020": 16.785,
+    "2021": 18.236
+   },
+   "diluted_shares_m": {
+    "2012": 734.6,
+    "2013": 722.9,
+    "2014": 704.1,
+    "2015": 676.5,
+    "2016": 646.8,
+    "2017": 643.4,
+    "2018": 635.3,
+    "2019": 620.6,
+    "2020": 606.6,
+    "2021": 601.8
+   },
+   "eps_detail": {
+    "2012": {
+     "printed": 3.39,
+     "source": "EM46",
+     "divided_by": 1,
+     "gaap": 1.96,
+     "gaap_source": "EM69",
+     "basis": "without the goodwill impairment, as the company published it"
+    },
+    "2013": {
+     "printed": 3.54,
+     "source": "EM51",
+     "divided_by": 1,
+     "gaap": 2.08,
+     "gaap_source": "EM80",
+     "basis": "without the goodwill impairments and the tax on repatriated cash, as the company published it"
+    },
+    "2014": {
+     "printed": 3.11,
+     "source": "EM86",
+     "divided_by": 1,
+     "gaap": 3.11,
+     "gaap_source": "EM86",
+     "basis": "GAAP"
+    },
+    "2015": {
+     "printed": 2.81,
+     "source": "EM69",
+     "divided_by": 1,
+     "gaap": 3.71,
+     "gaap_source": "EM93",
+     "basis": "without the divestiture gains, as the company published it"
+    },
+    "2016": {
+     "printed": 2.45,
+     "source": "EM99",
+     "divided_by": 1,
+     "gaap": 2.45,
+     "gaap_source": "EM99",
+     "basis": "GAAP"
+    },
+    "2017": {
+     "printed": 2.64,
+     "source": "EM78",
+     "divided_by": 1,
+     "gaap": 2.54,
+     "gaap_source": "EM99",
+     "basis": "without the first-year acquisition accounting charges of Valves & Controls, as the company published it"
+    },
+    "2018": {
+     "printed": 3.38,
+     "source": "EM85",
+     "divided_by": 1,
+     "gaap": 3.46,
+     "gaap_source": "EM99",
+     "basis": "without a discrete tax benefit, as the company published it"
+    },
+    "2019": {
+     "printed": 3.69,
+     "source": "EM92",
+     "divided_by": 1,
+     "gaap": 3.71,
+     "gaap_source": "EM106",
+     "basis": "without restructuring costs and discrete tax benefits, as the company published it"
+    },
+    "2020": {
+     "printed": 3.46,
+     "source": "EM98",
+     "divided_by": 1,
+     "gaap": 3.24,
+     "gaap_source": "EM106",
+     "basis": "without restructuring costs, special advisory fees and certain tax benefits, as the company published it"
+    },
+    "2021": {
+     "printed": 4.1,
+     "source": "EM104",
+     "divided_by": 1,
+     "gaap": 3.82,
+     "gaap_source": "EM106",
+     "basis": "without restructuring costs, first-year acquisition accounting charges and a gain on an equity investment, as the company published it"
+    }
+   },
+   "shares_detail": {
+    "2012": {
+     "printed_m": 734.6,
+     "source": "EM57",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 722.9,
+     "source": "EM63",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 704.1,
+     "source": "EM69",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 676.5,
+     "source": "EM80",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 646.8,
+     "source": "EM86",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 643.4,
+     "source": "EM93",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 635.3,
+     "source": "EM99",
+     "times": 1
+    },
+    "2019": {
+     "printed_m": 620.6,
+     "source": "EM106",
+     "times": 1
+    },
+    "2020": {
+     "printed_m": 606.6,
+     "source": "EM106",
+     "times": 1
+    },
+    "2021": {
+     "printed_m": 601.8,
+     "source": "EM106",
+     "times": 1
+    }
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, but 2015 ($2.81, reported $3.71) is the company's own figure without the divestiture gains, and 2017 ($2.64, reported $2.54) is the company's own figure without the first-year acquisition accounting charges of Valves & Controls, and 2018 ($3.38, reported $3.46) is the company's own figure without a discrete tax benefit (the $0.30 net benefit of the tax law of December 2017 stays in: no figure without it is given), and 2019 ($3.69, reported $3.71) is the company's own figure without restructuring costs and discrete tax benefits, and 2020 ($3.46, reported $3.24) is the company's own figure without restructuring costs, special advisory fees and certain tax benefits, and 2021 ($4.10, reported $3.82) is the company's own figure without restructuring costs, first-year acquisition accounting charges and a gain on an equity investment, and 2012 ($3.39) is the company's own figure without the goodwill impairment, with the businesses since discontinued in it ($1.96 from continuing operations with the charges; no figure without both is given), and 2013 ($3.54) is the company's own figure without the goodwill impairments and the tax on repatriated cash, with the businesses since discontinued in it ($2.08 from continuing operations with the charges; no figure without both is given)",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2012": {
+     "source": "EM69",
+     "item_m": -425,
+     "income_m": 1444,
+     "note": "the goodwill impairment within continuing operations, after tax"
+    },
+    "2013": {
+     "source": "EM69",
+     "item_m": -566,
+     "income_m": 1506,
+     "note": "the goodwill impairments and the tax on repatriated cash, within continuing operations, after tax"
+    },
+    "2015": {
+     "source": "EM69",
+     "item_m": 611,
+     "income_m": 2517,
+     "note": "the divestiture gains within continuing operations, after tax"
+    },
+    "2017": {
+     "source": "EM80",
+     "item_m": -65,
+     "income_m": 1643,
+     "note": "the first-year acquisition accounting charges, after tax"
+    },
+    "2018": {
+     "source": "EM86",
+     "item_m": 242,
+     "income_m": 2203,
+     "note": "the net benefit of the tax law of December 2017 and the tax benefit from restructuring subsidiaries"
+    },
+    "2019": {
+     "source": "EM93",
+     "item_m": 87,
+     "income_m": 2306,
+     "note": "the discrete tax benefits"
+    },
+    "2020": {
+     "source": "EM99",
+     "item_m": -297,
+     "income_m": 1965,
+     "note": "restructuring costs and special advisory fees, before tax (more than after it)"
+    },
+    "2021": {
+     "source": "EM106",
+     "item_m": -150,
+     "income_m": 2303,
+     "note": "restructuring costs, before tax (more than after it)"
+    }
+   },
+   "prev_fy_sales_growth": 8.6,
+   "prev_fy_op_margin": 18.56,
+   "prev_fy_pretax_margin": 16.79,
+   "prev_fy_pretax_margin_note": "earnings before income taxes and restructuring costs, $3,062M on $18,236M of net sales",
+   "tax_rate": 0.2009,
+   "tax_note": "$585M on reported earnings before income taxes of $2,912M (EM106)",
+   "groups": [
+    [
+     "Automation Solutions",
+     11610.0,
+     4.1
+    ],
+    [
+     "Climate Technologies",
+     4748.0,
+     19.3
+    ],
+    [
+     "Tools & Home Products",
+     1905.0,
+     14.6
+    ]
+   ],
+   "groups_basis": "FY21 segment sales before eliminations, $M (EM106)",
+   "why": "DURABLE: the 10-K does not call its business cyclical. The business: Emerson 'is a global leader that designs and manufactures products and delivers services that bring technology and engineering together to provide innovative solutions for customers in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'In the past, our operations have been exposed to significant volatility due to changes in general economic conditions or consumer preferences, recessions or adverse conditions in the end markets we serve'",
+   "theme_reads": {
+    "CLOUD": "does not apply: the FY2021 10-K names the cloud only in 'server or cloud provider breaches', a computer risk, and in a purchased software product that is 'cloud-based', and Emerson sells control software and equipment, not storage, servers or data-center outsourcing",
+    "ECOMMERCE": "does not apply: Emerson runs no stores, the FY2021 10-K does not contain the word 'e-commerce', and its largest business sells through 'a direct sales force'",
+    "STREAMING": "does not apply: Emerson owns no network or pay-TV service, and the FY2021 10-K does not contain the word 'streaming'",
+    "ENERGY_TRANSITION": "does not apply: Emerson owns no reserves or refineries but sells measurement and control products to those who do, and the FY2021 10-K names 'decarbonization and electrification efforts in response to climate change' as trends its products must follow, not as a loss of reserves",
+    "EV": "does not apply: Emerson makes no powertrains, auto parts or fuel, sells to 'automotive' makers only as one of many customers of its factory automation, and the FY2021 10-K does not contain the words 'electric vehicle'",
+    "CRYPTO": "does not apply: Emerson is no payments network, bank or exchange, and the FY2021 10-K does not contain the words 'crypto', 'bitcoin' or 'blockchain'"
+   }
   }
  ],
  "recasts": [
@@ -6836,6 +8224,822 @@
     ],
     "groups_basis": "FY17 segment sales before eliminations, $M (EM78)"
    }
+  },
+  {
+   "quarter": "Q1 FY18",
+   "fy": 2018,
+   "q": 1,
+   "published": "2018-02-06",
+   "source": "EM81",
+   "release": "2018-02-06",
+   "release_time": "8-K accepted 2018-02-06 06:51 ET, before the open",
+   "raw": {
+    "sales": 3816.0,
+    "sales_prior": 3216.0,
+    "cogs": 2195.0,
+    "cogs_prior": 1851.0,
+    "sga": 992.0,
+    "sga_prior": 822.0,
+    "pt": 503.0,
+    "pt_prior": 464.0,
+    "eps": 0.61,
+    "eps_prior": 0.56,
+    "underlying_pct": 7
+   },
+   "sales_b": 3.816,
+   "sales_pct": 18.7,
+   "underlying_pct": 7,
+   "underlying_quote": "Net sales of $3.8 billion increased 19 percent, or 7 percent on an underlying basis",
+   "op_margin": 16.48,
+   "op_margin_bp": -40.1,
+   "pt_margin": 13.18,
+   "pt_margin_bp": -124.7,
+   "eps_q": 0.61,
+   "eps_q_prior": 0.56,
+   "eps_pct": 8.9,
+   "segments_note": "Automation Solutions +30.8%, Climate Technologies +7.3%, Tools & Home Products -16.0%",
+   "items_note": "restructuring costs $15M vs $11M; EPS as reported, with $0.07 of tax-law benefits and $0.07 of charges in it: the release's $0.58 also leaves out the benefit of the lower tax rate, which stays",
+   "diluted_shares_m": 640.5,
+   "net_debt_m": 2372.0,
+   "net_debt_date": "December 31, 2017",
+   "capex_note": "$96M in the three months to December 31, 2017",
+   "buyback_note": "$500M of shares bought in the three months to December 31, 2017",
+   "outlook": "Our growth in the quarter reflects broad-based momentum across our key end markets and regions, providing solid footing for our teams to deliver earnings and cash flow growth in 2018.",
+   "next_print": "Q2 FY18 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY18",
+   "fy": 2018,
+   "q": 2,
+   "published": "2018-05-01",
+   "source": "EM83",
+   "release": "2018-05-01",
+   "release_time": "8-K accepted 2018-05-01 06:53 ET, before the open",
+   "raw": {
+    "sales": 4248.0,
+    "sales_prior": 3574.0,
+    "cogs": 2423.0,
+    "cogs_prior": 2017.0,
+    "sga": 1032.0,
+    "sga_prior": 868.0,
+    "pt": 658.0,
+    "pt_prior": 565.0,
+    "eps": 0.76,
+    "eps_prior": 0.58,
+    "underlying_pct": 8
+   },
+   "sales_b": 4.248,
+   "sales_pct": 18.9,
+   "underlying_pct": 8,
+   "underlying_quote": "Net sales of $4.2 billion increased 19 percent, or 8 percent on an underlying basis",
+   "op_margin": 18.67,
+   "op_margin_bp": -61.1,
+   "pt_margin": 15.49,
+   "pt_margin_bp": -31.9,
+   "eps_q": 0.76,
+   "eps_q_prior": 0.58,
+   "eps_pct": 31.0,
+   "segments_note": "Automation Solutions +30.9%, Climate Technologies +6.6%, Tools & Home Products -11.7%",
+   "items_note": "restructuring costs $9M vs $13M",
+   "diluted_shares_m": 636.0,
+   "net_debt_m": 2746.0,
+   "net_debt_date": "March 31, 2018",
+   "capex_note": "$194M in the six months to March 31, 2018",
+   "buyback_note": "$750M of shares bought in the six months to March 31, 2018",
+   "outlook": "Management expects increasing capital investment in Automation Solutions' end markets, and continued steady demand in Commercial & Residential Solutions' end markets for the remainder of 2018.",
+   "next_print": "Q3 FY18 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY18",
+   "fy": 2018,
+   "q": 3,
+   "published": "2018-08-07",
+   "source": "EM84",
+   "release": "2018-08-07",
+   "release_time": "8-K accepted 2018-08-07 06:52 ET, before the open",
+   "raw": {
+    "sales": 4456.0,
+    "sales_prior": 4039.0,
+    "cogs": 2507.0,
+    "cogs_prior": 2361.0,
+    "sga": 1054.0,
+    "sga_prior": 931.0,
+    "pt": 768.0,
+    "pt_prior": 621.0,
+    "eps": 0.88,
+    "eps_prior": 0.63,
+    "underlying_pct": 8
+   },
+   "sales_b": 4.456,
+   "sales_pct": 10.3,
+   "underlying_pct": 8,
+   "underlying_quote": "Net sales of $4.5 billion increased 10 percent, or 8 percent on an underlying basis",
+   "op_margin": 20.09,
+   "op_margin_bp": 159.1,
+   "pt_margin": 17.24,
+   "pt_margin_bp": 186.0,
+   "eps_q": 0.88,
+   "eps_q_prior": 0.63,
+   "eps_pct": 39.7,
+   "segments_note": "Automation Solutions +17.6%, Climate Technologies +4.1%, Tools & Home Products -14.2%",
+   "items_note": "restructuring costs $14M vs $21M; EPS as the company states it without a $0.24 one-time benefit of the U.S. tax law ($1.12 reported)",
+   "diluted_shares_m": 632.9,
+   "net_debt_m": 2577.0,
+   "net_debt_date": "June 30, 2018",
+   "capex_note": "$314M in the nine months to June 30, 2018",
+   "buyback_note": "$1,000M of shares bought in the nine months to June 30, 2018",
+   "outlook": "Underlying economics in air conditioning markets remain positive, and we expect strong demand through the end of the year.",
+   "next_print": "Q4 FY18 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY18",
+   "fy": 2018,
+   "q": 4,
+   "published": "2018-11-06",
+   "source": "EM85",
+   "release": "2018-11-06",
+   "release_time": "8-K accepted 2018-11-06 06:51 ET, before the open",
+   "raw": {
+    "sales": 4888.0,
+    "sales_prior": 4435.0,
+    "cogs": 2823.0,
+    "cogs_prior": 2631.0,
+    "sga": 1180.0,
+    "sga_prior": 997.0,
+    "pt": 738.0,
+    "pt_prior": 685.0,
+    "eps": 0.89,
+    "eps_prior": 0.77,
+    "underlying_pct": 8
+   },
+   "sales_b": 4.888,
+   "sales_pct": 10.2,
+   "underlying_pct": 8,
+   "underlying_quote": "Fourth quarter net sales up 10 percent; underlying sales up 8 percent",
+   "op_margin": 18.11,
+   "op_margin_bp": -9.1,
+   "pt_margin": 15.1,
+   "pt_margin_bp": -34.7,
+   "eps_q": 0.89,
+   "eps_q_prior": 0.77,
+   "eps_pct": 15.6,
+   "segments_note": "Automation Solutions +11.5%, Climate Technologies +5.4%, Tools & Home Products +12.0%",
+   "items_note": "restructuring costs $27M vs $33M; EPS as the company states it without a $0.08 discrete tax benefit ($0.97 reported), against the year-ago $0.77 as reported in the same release; both quarters hold first-year acquisition charges",
+   "diluted_shares_m": 631.9,
+   "net_debt_m": 3667.0,
+   "net_debt_date": "September 30, 2018",
+   "capex_note": "$617M in the twelve months to September 30, 2018",
+   "buyback_note": "$1,000M of shares bought in the twelve months to September 30, 2018",
+   "outlook": "Globally, we expect continued demand in both mature and emerging markets and across industries",
+   "next_print": "Q1 FY19 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2018,
+    "fy_label": "FY18",
+    "eps_normalized": 3.38,
+    "eps_gaap": 3.46,
+    "eps_basis": "without a discrete tax benefit",
+    "revenue_usd_b": 17.408,
+    "diluted_shares_m": 635.3,
+    "sales_growth": 14.0,
+    "op_margin": 18.39,
+    "pretax_margin": 15.32,
+    "pretax_margin_note": "earnings before income taxes, $2,667M on $17,408M of net sales",
+    "tax_rate": 0.1661,
+    "tax_note": "$443M on reported earnings before income taxes of $2,667M",
+    "groups": [
+     [
+      "Automation Solutions",
+      11441.0,
+      21.5
+     ],
+     [
+      "Climate Technologies",
+      4454.0,
+      5.7
+     ],
+     [
+      "Tools & Home Products",
+      1528.0,
+      -7.1
+     ]
+    ],
+    "groups_basis": "FY18 segment sales before eliminations, $M (EM85)"
+   }
+  },
+  {
+   "quarter": "Q1 FY19",
+   "fy": 2019,
+   "q": 1,
+   "published": "2019-02-05",
+   "source": "EM87",
+   "release": "2019-02-05",
+   "release_time": "8-K accepted 2019-02-05 06:53 ET, before the open",
+   "raw": {
+    "sales": 4147.0,
+    "sales_prior": 3816.0,
+    "cogs": 2386.0,
+    "cogs_prior": 2202.0,
+    "sga": 1077.0,
+    "sga_prior": 995.0,
+    "pt": 591.0,
+    "pt_prior": 503.0,
+    "eps": 0.74,
+    "eps_prior": 0.61,
+    "underlying_pct": 4.5
+   },
+   "sales_b": 4.147,
+   "sales_pct": 8.7,
+   "underlying_pct": 4.5,
+   "underlying_quote": "Net sales of $4.1 billion increased 9 percent, or 4.5 percent on an underlying basis",
+   "op_margin": 16.49,
+   "op_margin_bp": 27.3,
+   "pt_margin": 14.25,
+   "pt_margin_bp": 107.0,
+   "eps_q": 0.74,
+   "eps_q_prior": 0.61,
+   "eps_pct": 21.3,
+   "segments_note": "Automation Solutions +8.8%, Climate Technologies -4.6%, Tools & Home Products +38.8%",
+   "items_note": "restructuring costs $10M vs $15M",
+   "diluted_shares_m": 627.8,
+   "net_debt_m": 4713.0,
+   "net_debt_date": "December 31, 2018",
+   "capex_note": "$155M in the three months to December 31, 2018",
+   "buyback_note": "$786M of shares bought in the three months to December 31, 2018",
+   "outlook": "However, the decline in China is expected to moderate in the coming months as excess channel inventory is absorbed and spending recovers against easier comparisons in the second half of the fiscal year.",
+   "next_print": "Q2 FY19 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY19",
+   "fy": 2019,
+   "q": 2,
+   "published": "2019-05-07",
+   "source": "EM89",
+   "release": "2019-05-07",
+   "release_time": "8-K accepted 2019-05-07 06:55 ET, before the open",
+   "raw": {
+    "sales": 4570.0,
+    "sales_prior": 4248.0,
+    "cogs": 2645.0,
+    "cogs_prior": 2431.0,
+    "sga": 1145.0,
+    "sga_prior": 1035.0,
+    "pt": 675.0,
+    "pt_prior": 658.0,
+    "eps": 0.84,
+    "eps_prior": 0.76,
+    "underlying_pct": 4
+   },
+   "sales_b": 4.57,
+   "sales_pct": 7.6,
+   "underlying_pct": 4,
+   "underlying_quote": "Net sales of $4.6 billion increased 8 percent, or 4 percent on an underlying basis",
+   "op_margin": 17.07,
+   "op_margin_bp": -134.1,
+   "pt_margin": 14.77,
+   "pt_margin_bp": -71.9,
+   "eps_q": 0.84,
+   "eps_q_prior": 0.76,
+   "eps_pct": 10.5,
+   "segments_note": "Automation Solutions +8.6%, Climate Technologies -3.2%, Tools & Home Products +32.1%",
+   "items_note": "restructuring costs $10M vs $9M",
+   "diluted_shares_m": 618.1,
+   "net_debt_m": 4953.0,
+   "net_debt_date": "March 31, 2019",
+   "capex_note": "$274M in the six months to March 31, 2019",
+   "buyback_note": "$1,000M of shares bought in the six months to March 31, 2019",
+   "outlook": "We expect growth to improve modestly through the second half of the year with underlying orders returning to the 5 to 10 percent range, supported by a strong macroeconomic backdrop for energy investment and continued improvement in the Commercial & Residential Solutions Asia, Middle East & Africa business.",
+   "next_print": "Q3 FY19 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY19",
+   "fy": 2019,
+   "q": 3,
+   "published": "2019-08-06",
+   "source": "EM90",
+   "release": "2019-08-06",
+   "release_time": "8-K accepted 2019-08-06 06:54 ET, before the open",
+   "raw": {
+    "sales": 4684.0,
+    "sales_prior": 4456.0,
+    "cogs": 2683.0,
+    "cogs_prior": 2514.0,
+    "sga": 1126.0,
+    "sga_prior": 1058.0,
+    "pt": 767.0,
+    "pt_prior": 768.0,
+    "eps": 0.94,
+    "eps_prior": 0.88,
+    "underlying_pct": 2
+   },
+   "sales_b": 4.684,
+   "sales_pct": 5.1,
+   "underlying_pct": 2,
+   "underlying_quote": "Net sales of $4.7 billion increased 5 percent, or 2 percent on an underlying basis",
+   "op_margin": 18.68,
+   "op_margin_bp": -115.8,
+   "pt_margin": 16.37,
+   "pt_margin_bp": -86.0,
+   "eps_q": 0.94,
+   "eps_q_prior": 0.88,
+   "eps_pct": 6.8,
+   "segments_note": "Automation Solutions +5.4%, Climate Technologies -3.0%, Tools & Home Products +30.1%",
+   "items_note": "restructuring costs $20M vs $14M; EPS as the company states it without a $0.03 discrete tax benefit ($0.97 reported; the year-ago $0.88 is without the $0.24 benefit of the U.S. tax law)",
+   "diluted_shares_m": 619.0,
+   "net_debt_m": 4610.0,
+   "net_debt_date": "June 30, 2019",
+   "capex_note": "$395M in the nine months to June 30, 2019",
+   "buyback_note": "$1,000M of shares bought in the nine months to June 30, 2019",
+   "outlook": "Trends around the world indicate a somewhat slower growth environment in the near-term, with gross fixed investment growth moderating to a range of 2 to 3 percent.",
+   "next_print": "Q4 FY19 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY19",
+   "fy": 2019,
+   "q": 4,
+   "published": "2019-11-05",
+   "source": "EM92",
+   "release": "2019-11-05",
+   "release_time": "8-K accepted 2019-11-05 07:00 ET, before the open",
+   "raw": {
+    "sales": 4971.0,
+    "sales_prior": 4888.0,
+    "cogs": 2843.0,
+    "cogs_prior": 2829.0,
+    "sga": 1109.0,
+    "sga_prior": 1181.0,
+    "pt": 826.0,
+    "pt_prior": 738.0,
+    "eps": 1.07,
+    "eps_prior": 0.89,
+    "underlying_pct": 3
+   },
+   "sales_b": 4.971,
+   "sales_pct": 1.7,
+   "underlying_pct": 3,
+   "underlying_quote": "Fourth quarter net sales of $5.0 billion increased 2 percent; underlying sales up 3 percent",
+   "op_margin": 20.5,
+   "op_margin_bp": 253.7,
+   "pt_margin": 16.62,
+   "pt_margin_bp": 151.8,
+   "eps_q": 1.07,
+   "eps_q_prior": 0.89,
+   "eps_pct": 20.2,
+   "segments_note": "Automation Solutions +4.3%, Climate Technologies -2.2%, Tools & Home Products -4.3%",
+   "items_note": "restructuring costs $55M vs $27M; EPS as the company states it without $0.09 of discrete tax benefits ($1.16 reported; the year-ago $0.89 is without $0.08)",
+   "diluted_shares_m": 617.5,
+   "net_debt_m": 4227.0,
+   "net_debt_date": "September 30, 2019",
+   "capex_note": "$594M in the twelve months to September 30, 2019",
+   "buyback_note": "$1,250M of shares bought in the twelve months to September 30, 2019",
+   "outlook": "The U.S. presidential election, continued trade tensions, and an increasing wave of corporate restructuring announcements will pressure global economies, leaving the large capital project cycle – which really hasn’t yet begun in our end markets – stalled.",
+   "next_print": "Q1 FY20 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2019,
+    "fy_label": "FY19",
+    "eps_normalized": 3.69,
+    "eps_gaap": 3.71,
+    "eps_basis": "without restructuring costs and discrete tax benefits",
+    "revenue_usd_b": 18.372,
+    "diluted_shares_m": 620.6,
+    "sales_growth": 5.5,
+    "op_margin": 18.28,
+    "pretax_margin": 16.08,
+    "pretax_margin_note": "earnings before income taxes and restructuring costs, $2,954M on $18,372M of net sales",
+    "tax_rate": 0.1857,
+    "tax_note": "$531M on reported earnings before income taxes of $2,859M",
+    "groups": [
+     [
+      "Automation Solutions",
+      12202.0,
+      6.7
+     ],
+     [
+      "Climate Technologies",
+      4313.0,
+      -3.2
+     ],
+     [
+      "Tools & Home Products",
+      1856.0,
+      21.5
+     ]
+    ],
+    "groups_basis": "FY19 segment sales before eliminations, $M (EM92)"
+   }
+  },
+  {
+   "quarter": "Q1 FY20",
+   "fy": 2020,
+   "q": 1,
+   "published": "2020-02-04",
+   "source": "EM94",
+   "release": "2020-02-04",
+   "release_time": "8-K accepted 2020-02-04 06:55 ET, before the open",
+   "raw": {
+    "sales": 4151.0,
+    "sales_prior": 4147.0,
+    "cogs": 2392.0,
+    "cogs_prior": 2386.0,
+    "sga": 1123.0,
+    "sga_prior": 1077.0,
+    "pt": 423.0,
+    "pt_prior": 591.0,
+    "eps": 0.67,
+    "eps_prior": 0.75,
+    "underlying_pct": 0,
+    "items": 110.0,
+    "items_prior": 10.0
+   },
+   "sales_b": 4.151,
+   "sales_pct": 0.1,
+   "underlying_pct": 0,
+   "underlying_quote": "Net sales of $4.2 billion were flat; underlying sales were flat",
+   "op_margin": 15.32,
+   "op_margin_bp": -117.2,
+   "pt_margin": 12.84,
+   "pt_margin_bp": -165.2,
+   "eps_q": 0.67,
+   "eps_q_prior": 0.75,
+   "eps_pct": -10.7,
+   "segments_note": "Automation Solutions +1.9%, Climate Technologies -0.8%, Tools & Home Products -6.1%",
+   "items_note": "restructuring costs $97M vs $10M; EPS as the company states it without restructuring and related charges ($0.53 reported; the year-ago $0.75 is on the same basis), and the pre-tax margins before the restructuring costs and special advisory fees in other deductions",
+   "diluted_shares_m": 614.1,
+   "net_debt_m": 4367.0,
+   "net_debt_date": "December 31, 2019",
+   "capex_note": "$114M in the three months to December 31, 2019",
+   "buyback_note": "$129M of shares bought in the three months to December 31, 2019",
+   "outlook": "Although we’ve seen some progress with trade resolution, we still expect broad-based corporate focus on cost cutting, the U.S. presidential election, and tensions in the Middle East to pressure industrial markets in the near term.",
+   "next_print": "Q2 FY20 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY20",
+   "fy": 2020,
+   "q": 2,
+   "published": "2020-04-21",
+   "source": "EM95",
+   "release": "2020-04-21",
+   "release_time": "8-K accepted 2020-04-21 06:54 ET, before the open",
+   "raw": {
+    "sales": 4162.0,
+    "sales_prior": 4570.0,
+    "cogs": 2412.0,
+    "cogs_prior": 2645.0,
+    "sga": 983.0,
+    "sga_prior": 1145.0,
+    "pt": 689.0,
+    "pt_prior": 675.0,
+    "eps": 0.84,
+    "eps_prior": 0.84,
+    "underlying_pct": -7
+   },
+   "sales_b": 4.162,
+   "sales_pct": -8.9,
+   "underlying_pct": -7,
+   "underlying_quote": "Net sales of $4.2 billion were down 9 percent; underlying sales were down 7 percent as demand declined significantly in March due to the rapid spread of COVID-19",
+   "op_margin": 18.43,
+   "op_margin_bp": 136.1,
+   "pt_margin": 16.55,
+   "pt_margin_bp": 178.4,
+   "eps_q": 0.84,
+   "eps_q_prior": 0.84,
+   "eps_pct": 0.0,
+   "segments_note": "Automation Solutions -10.0%, Climate Technologies -6.0%, Tools & Home Products -7.9%",
+   "items_note": "restructuring costs $31M vs $10M; EPS as reported: the release's $0.89, without restructuring, has no year-ago figure on its basis",
+   "diluted_shares_m": 611.0,
+   "net_debt_m": 5118.0,
+   "net_debt_date": "March 31, 2020",
+   "capex_note": "$225M in the six months to March 31, 2020",
+   "buyback_note": "$942M of shares bought in the six months to March 31, 2020",
+   "outlook": "This updated guidance assumes, among other items, continued significant demand deterioration in the third quarter, and demand remaining negative through the first half of 2021.",
+   "next_print": "Q3 FY20 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY20",
+   "fy": 2020,
+   "q": 3,
+   "published": "2020-08-04",
+   "source": "EM96",
+   "release": "2020-08-04",
+   "release_time": "8-K accepted 2020-08-04 06:54 ET, before the open",
+   "raw": {
+    "sales": 3914.0,
+    "sales_prior": 4684.0,
+    "cogs": 2296.0,
+    "cogs_prior": 2683.0,
+    "sga": 934.0,
+    "sga_prior": 1126.0,
+    "pt": 458.0,
+    "pt_prior": 767.0,
+    "eps": 0.67,
+    "eps_prior": 0.97,
+    "underlying_pct": -15
+   },
+   "sales_b": 3.914,
+   "sales_pct": -16.4,
+   "underlying_pct": -15,
+   "underlying_quote": "GAAP net sales of $3.9 billion were down 16 percent; underlying sales were down 15 percent as demand declined due to COVID-19",
+   "op_margin": 17.48,
+   "op_margin_bp": -120.5,
+   "pt_margin": 11.7,
+   "pt_margin_bp": -467.3,
+   "eps_q": 0.67,
+   "eps_q_prior": 0.97,
+   "eps_pct": -30.9,
+   "segments_note": "Automation Solutions -14.4%, Climate Technologies -19.1%, Tools & Home Products -22.9%",
+   "items_note": "restructuring costs $88M vs $20M; EPS as reported: the release's $0.80, without restructuring, has no year-ago figure on its basis",
+   "diluted_shares_m": 600.0,
+   "net_debt_m": 4775.0,
+   "net_debt_date": "June 30, 2020",
+   "capex_note": "$329M in the nine months to June 30, 2020",
+   "buyback_note": "$942M of shares bought in the nine months to June 30, 2020",
+   "outlook": "This updated guidance assumes, among other items, a continued challenging but steadily improving demand environment in the fourth quarter.",
+   "next_print": "Q4 FY20 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY20",
+   "fy": 2020,
+   "q": 4,
+   "published": "2020-11-03",
+   "source": "EM98",
+   "release": "2020-11-03",
+   "release_time": "8-K accepted 2020-11-03 06:54 ET, before the open",
+   "raw": {
+    "sales": 4558.0,
+    "sales_prior": 4971.0,
+    "cogs": 2676.0,
+    "cogs_prior": 2843.0,
+    "sga": 946.0,
+    "sga_prior": 1109.0,
+    "pt": 765.0,
+    "pt_prior": 826.0,
+    "eps": 1.1,
+    "eps_prior": 1.14,
+    "underlying_pct": -9,
+    "items": 68.0,
+    "items_prior": 55.0
+   },
+   "sales_b": 4.558,
+   "sales_pct": -8.3,
+   "underlying_pct": -9,
+   "underlying_quote": "Fourth quarter GAAP net sales of $4.6 billion were down 8 percent; underlying sales were down 9 percent, in-line with management guidance.",
+   "op_margin": 20.54,
+   "op_margin_bp": 3.6,
+   "pt_margin": 18.28,
+   "pt_margin_bp": 55.3,
+   "eps_q": 1.1,
+   "eps_q_prior": 1.14,
+   "eps_pct": -3.5,
+   "segments_note": "Automation Solutions -10.8%, Climate Technologies -2.7%, Tools & Home Products -4.7%",
+   "items_note": "restructuring costs $68M vs $55M; EPS as the company states it without restructuring and related charges and certain tax benefits ($1.20 reported; the year-ago $1.14 is on the same basis), and the pre-tax margins before the restructuring costs in other deductions",
+   "diluted_shares_m": 601.1,
+   "net_debt_m": 4171.0,
+   "net_debt_date": "September 30, 2020",
+   "capex_note": "$538M in the twelve months to September 30, 2020",
+   "buyback_note": "$942M of shares bought in the twelve months to September 30, 2020",
+   "outlook": "Overall, we believe that the Automation Solutions business has reached and is trending along the trough of the demand curve.",
+   "next_print": "Q1 FY21 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2020,
+    "fy_label": "FY20",
+    "eps_normalized": 3.46,
+    "eps_gaap": 3.24,
+    "eps_basis": "without restructuring costs, special advisory fees and certain tax benefits",
+    "revenue_usd_b": 16.785,
+    "diluted_shares_m": 606.6,
+    "sales_growth": -8.6,
+    "op_margin": 18.01,
+    "pretax_margin": 15.68,
+    "pretax_margin_note": "earnings before income taxes, restructuring costs and special advisory fees, $2,632M on $16,785M of net sales",
+    "tax_rate": 0.1478,
+    "tax_note": "$345M on reported earnings before income taxes of $2,335M",
+    "groups": [
+     [
+      "Automation Solutions",
+      11155.0,
+      -8.6
+     ],
+     [
+      "Climate Technologies",
+      3980.0,
+      -7.7
+     ],
+     [
+      "Tools & Home Products",
+      1663.0,
+      -10.4
+     ]
+    ],
+    "groups_basis": "FY20 segment sales before eliminations, $M (EM98)"
+   }
+  },
+  {
+   "quarter": "Q1 FY21",
+   "fy": 2021,
+   "q": 1,
+   "published": "2021-02-02",
+   "source": "EM100",
+   "release": "2021-02-02",
+   "release_time": "8-K accepted 2021-02-02 06:54 ET, before the open",
+   "raw": {
+    "sales": 4161.0,
+    "sales_prior": 4151.0,
+    "cogs": 2438.0,
+    "cogs_prior": 2392.0,
+    "sga": 998.0,
+    "sga_prior": 1123.0,
+    "pt": 563.0,
+    "pt_prior": 423.0,
+    "eps": 0.83,
+    "eps_prior": 0.67,
+    "underlying_pct": -2,
+    "items": 66.0,
+    "items_prior": 110.0
+   },
+   "sales_b": 4.161,
+   "sales_pct": 0.2,
+   "underlying_pct": -2,
+   "underlying_quote": "First quarter GAAP net sales of $4.2 billion were flat from the year prior; underlying sales were down 2 percent, which was ahead of management's November guidance.",
+   "op_margin": 17.42,
+   "op_margin_bp": 210.2,
+   "pt_margin": 15.12,
+   "pt_margin_bp": 227.6,
+   "eps_q": 0.83,
+   "eps_q_prior": 0.67,
+   "eps_pct": 23.9,
+   "segments_note": "Automation Solutions -5.6%, Climate Technologies +18.1%, Tools & Home Products +3.5%",
+   "items_note": "restructuring costs $66M vs $97M; EPS as the company states it without restructuring charges, first-year acquisition accounting charges and fees and an equity investment gain ($0.74 reported; the year-ago $0.67 is on the same basis), and the pre-tax margins before the restructuring costs and special advisory fees in other deductions",
+   "diluted_shares_m": 601.9,
+   "net_debt_m": 5412.0,
+   "net_debt_date": "December 31, 2020",
+   "capex_note": "$122M in the three months to December 31, 2020",
+   "buyback_note": "$13M of shares bought in the three months to December 31, 2020",
+   "outlook": "We also expect that residential demand for many of our markets around the world will remain robust through the year.",
+   "next_print": "Q2 FY21 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY21",
+   "fy": 2021,
+   "q": 2,
+   "published": "2021-05-05",
+   "source": "EM101",
+   "release": "2021-05-05",
+   "release_time": "8-K accepted 2021-05-05 06:57 ET, before the open",
+   "raw": {
+    "sales": 4431.0,
+    "sales_prior": 4162.0,
+    "cogs": 2569.0,
+    "cogs_prior": 2412.0,
+    "sga": 1054.0,
+    "sga_prior": 983.0,
+    "pt": 737.0,
+    "pt_prior": 689.0,
+    "eps": 0.97,
+    "eps_prior": 0.89,
+    "underlying_pct": 2,
+    "items": 17.0,
+    "items_prior": 31.0
+   },
+   "sales_b": 4.431,
+   "sales_pct": 6.5,
+   "underlying_pct": 2,
+   "underlying_quote": "Q2 Net Sales of $4.4 billion up 6 percent from the year prior; Underlying Sales up 2 percent, both ahead of February guidance",
+   "op_margin": 18.24,
+   "op_margin_bp": -19.3,
+   "pt_margin": 17.02,
+   "pt_margin_bp": -28.3,
+   "eps_q": 0.97,
+   "eps_q_prior": 0.89,
+   "eps_pct": 9.0,
+   "segments_note": "Automation Solutions +3.1%, Climate Technologies +13.1%, Tools & Home Products +12.3%",
+   "items_note": "restructuring costs $17M vs $31M; EPS as the company states it without restructuring and first-year acquisition accounting charges ($0.93 reported; the year-ago $0.89 is on the same basis), and the pre-tax margins before the restructuring costs in other deductions",
+   "diluted_shares_m": 602.8,
+   "net_debt_m": 4937.0,
+   "net_debt_date": "March 31, 2021",
+   "capex_note": "$222M in the six months to March 31, 2021",
+   "buyback_note": "$78M of shares bought in the six months to March 31, 2021",
+   "outlook": "We also expect that residential demand will remain robust, but begin to taper in the second half.",
+   "next_print": "Q3 FY21 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY21",
+   "fy": 2021,
+   "q": 3,
+   "published": "2021-08-04",
+   "source": "EM102",
+   "release": "2021-08-04",
+   "release_time": "8-K accepted 2021-08-04 06:56 ET, before the open",
+   "raw": {
+    "sales": 4697.0,
+    "sales_prior": 3914.0,
+    "cogs": 2715.0,
+    "cogs_prior": 2296.0,
+    "sga": 1073.0,
+    "sga_prior": 934.0,
+    "pt": 784.0,
+    "pt_prior": 458.0,
+    "eps": 1.09,
+    "eps_prior": 0.8,
+    "underlying_pct": 15,
+    "items": 28.0,
+    "items_prior": 88.0
+   },
+   "sales_b": 4.697,
+   "sales_pct": 20.0,
+   "underlying_pct": 15,
+   "underlying_quote": "Net Sales were $4.7 billion up 20 percent from the year prior; Underlying Sales were up 15 percent",
+   "op_margin": 19.35,
+   "op_margin_bp": 187.7,
+   "pt_margin": 17.29,
+   "pt_margin_bp": 333.8,
+   "eps_q": 1.09,
+   "eps_q_prior": 0.8,
+   "eps_pct": 36.3,
+   "segments_note": "Automation Solutions +13.8%, Climate Technologies +30.7%, Tools & Home Products +37.0%",
+   "items_note": "restructuring costs $28M vs $88M; EPS as the company states it without restructuring and first-year acquisition accounting charges ($1.04 reported; the year-ago $0.80 is on the same basis), and the pre-tax margins before the restructuring costs in other deductions",
+   "diluted_shares_m": 602.1,
+   "net_debt_m": 4453.0,
+   "net_debt_date": "June 30, 2021",
+   "capex_note": "$350M in the nine months to June 30, 2021",
+   "buyback_note": "$268M of shares bought in the nine months to June 30, 2021",
+   "outlook": "We also expect the operational, supply chain, and materials inflation environment to remain challenging through the remainder of the fiscal year.",
+   "next_print": "Q4 FY21 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY21",
+   "fy": 2021,
+   "q": 4,
+   "published": "2021-11-03",
+   "source": "EM104",
+   "release": "2021-11-03",
+   "release_time": "8-K accepted 2021-11-03 06:51 ET, before the open",
+   "raw": {
+    "sales": 4947.0,
+    "sales_prior": 4558.0,
+    "cogs": 2951.0,
+    "cogs_prior": 2676.0,
+    "sga": 1054.0,
+    "sga_prior": 946.0,
+    "pt": 828.0,
+    "pt_prior": 765.0,
+    "eps": 1.21,
+    "eps_prior": 1.1,
+    "underlying_pct": 7,
+    "items": 39.0,
+    "items_prior": 68.0
+   },
+   "sales_b": 4.947,
+   "sales_pct": 8.5,
+   "underlying_pct": 7,
+   "underlying_quote": "Fourth quarter Underlying Sales were up 7 percent.",
+   "op_margin": 19.04,
+   "op_margin_bp": -149.3,
+   "pt_margin": 17.53,
+   "pt_margin_bp": -75.0,
+   "eps_q": 1.21,
+   "eps_q_prior": 1.1,
+   "eps_pct": 10.0,
+   "segments_note": "Automation Solutions +5.8%, Climate Technologies +16.0%, Tools & Home Products +9.5%",
+   "items_note": "restructuring costs $39M vs $68M; EPS as the company states it without restructuring and first-year acquisition accounting charges ($1.11 reported; the year-ago $1.10 is on the same basis), and the pre-tax margins before the restructuring costs in other deductions",
+   "diluted_shares_m": 600.5,
+   "net_debt_m": 4311.0,
+   "net_debt_date": "September 30, 2021",
+   "capex_note": "$581M in the twelve months to September 30, 2021",
+   "buyback_note": "$500M of shares bought in the twelve months to September 30, 2021",
+   "outlook": "For Commercial & Residential Solutions, residential demand is expected to moderate while the commercial and industrial environment is expected to further improve, driving net sales and underlying sales growth to mid-to-high single digits.",
+   "next_print": "Q1 FY22 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 4.1,
+    "eps_gaap": 3.82,
+    "eps_basis": "without restructuring costs, first-year acquisition accounting charges and a gain on an equity investment",
+    "revenue_usd_b": 18.236,
+    "diluted_shares_m": 601.8,
+    "sales_growth": 8.6,
+    "op_margin": 18.56,
+    "pretax_margin": 16.79,
+    "pretax_margin_note": "earnings before income taxes and restructuring costs, $3,062M on $18,236M of net sales",
+    "tax_rate": 0.2009,
+    "tax_note": "$585M on reported earnings before income taxes of $2,912M",
+    "groups": [
+     [
+      "Automation Solutions",
+      11610.0,
+      4.1
+     ],
+     [
+      "Climate Technologies",
+      4748.0,
+      19.3
+     ],
+     [
+      "Tools & Home Products",
+      1905.0,
+      14.6
+     ]
+    ],
+    "groups_basis": "FY21 segment sales before eliminations, $M (EM104)"
+   }
   }
  ],
  "guides": [
@@ -8308,6 +10512,492 @@
     8,
     10
    ]
+  },
+  {
+   "fy": 2018,
+   "published": "2018-02-06",
+   "source": "EM81",
+   "doc": "Q1 FY18 release",
+   "quote": "Total Emerson net sales are now expected to be up 11 to 13 percent with underlying sales up 5 to 7 percent / We are increasing our GAAP earnings per share guidance to $3.05 to $3.15 from prior guidance of $2.66 to $2.86.",
+   "eps_guide": [
+    3.05,
+    3.15
+   ],
+   "eps_note": "full-year GAAP earnings per share, with $0.07 of one-time and $0.15 of lasting tax-law benefits and $0.07 of charges in it; no range without them is printed",
+   "underlying": [
+    5,
+    7
+   ],
+   "reported": [
+    11,
+    13
+   ]
+  },
+  {
+   "fy": 2018,
+   "published": "2018-02-07",
+   "source": "EM82",
+   "doc": "Q1 FY18 10-Q",
+   "quote": "Consolidated net sales are expected to be up 11 to 13 percent, with underlying sales up 5 to 7 percent / Earnings per share are expected to be $3.05 to $3.15 / For the second quarter of 2018, consolidated net sales are expected to be up approximately 18 percent, with underlying sales up approximately 7 percent",
+   "eps_guide": [
+    3.05,
+    3.15
+   ],
+   "eps_note": "full-year GAAP earnings per share, with $0.07 of one-time and $0.15 of lasting tax-law benefits and $0.07 of charges in it; no range without them is printed",
+   "underlying": [
+    5,
+    7
+   ],
+   "reported": [
+    11,
+    13
+   ],
+   "q_underlying": {
+    "quarter": "Q2 FY18",
+    "pct": [
+     7,
+     7
+    ]
+   }
+  },
+  {
+   "fy": 2018,
+   "published": "2018-05-01",
+   "source": "EM83",
+   "doc": "Q2 FY18 release",
+   "quote": "Total Emerson net sales growth is now expected to be approximately 13 percent / expected to be approximately 7 percent, with Automation Solutions up 8 percent / The GAAP earnings per share guidance range is increased to $3.10 to $3.20 from prior guidance of $3.05 to $3.15.",
+   "eps_guide": [
+    3.1,
+    3.2
+   ],
+   "eps_note": "full-year GAAP earnings per share, with the first quarter's one-time tax-law benefit and charges in it; no range without them is printed",
+   "underlying": [
+    7,
+    7
+   ],
+   "reported": [
+    13,
+    13
+   ]
+  },
+  {
+   "fy": 2018,
+   "published": "2018-08-07",
+   "source": "EM84",
+   "doc": "Q3 FY18 release",
+   "quote": "Total Emerson net sales growth is now expected to be approximately 14 percent / total Emerson underlying sales growth is expected to be approximately 7.5 percent / GAAP earnings per share guidance is increased to $3.30 to $3.40 from prior guidance of $3.10 to $3.20.",
+   "eps_guide": [
+    3.3,
+    3.4
+   ],
+   "eps_note": "full-year GAAP earnings per share, with a further $0.24 one-time tax-law benefit in it; no range without it is printed",
+   "underlying": [
+    7.5,
+    7.5
+   ],
+   "reported": [
+    14,
+    14
+   ]
+  },
+  {
+   "fy": 2019,
+   "published": "2018-11-06",
+   "source": "EM85",
+   "doc": "Q4 FY18 release",
+   "quote": "Net Sales Growth | 6 – 9% | GAAP EPS | $3.55 – $3.70 / Underlying Sales Growth | 4 – 7%",
+   "eps_guide": [
+    3.55,
+    3.7
+   ],
+   "eps_note": "full-year GAAP earnings per share",
+   "underlying": [
+    4,
+    7
+   ],
+   "reported": [
+    6,
+    9
+   ]
+  },
+  {
+   "fy": 2019,
+   "published": "2018-11-19",
+   "source": "EM86",
+   "doc": "FY2018 10-K",
+   "quote": "Consolidated net sales are expected to be up 6 to 9 percent, with underlying sales up 4 to 7 percent / Reported earnings per share are expected to be $3.55 to $3.70",
+   "eps_guide": [
+    3.55,
+    3.7
+   ],
+   "eps_note": "full-year GAAP earnings per share",
+   "underlying": [
+    4,
+    7
+   ],
+   "reported": [
+    6,
+    9
+   ]
+  },
+  {
+   "fy": 2019,
+   "published": "2019-02-05",
+   "source": "EM87",
+   "doc": "Q1 FY19 release",
+   "quote": "GAAP earnings per share range is increased 5 cents to $3.60 to $3.75 / Net Sales Growth | 7 – 10% / Underlying Sales Growth | 4 – 7%",
+   "eps_guide": [
+    3.6,
+    3.75
+   ],
+   "eps_note": "full-year GAAP earnings per share",
+   "underlying": [
+    4,
+    7
+   ],
+   "reported": [
+    7,
+    10
+   ]
+  },
+  {
+   "fy": 2019,
+   "published": "2019-05-07",
+   "source": "EM89",
+   "doc": "Q2 FY19 release",
+   "quote": "The high end of the GAAP earnings per share range is reduced 5 cents to $3.60 to $3.70 / Net Sales Growth | 7 – 8.5% / Underlying Sales Growth | 4 – 5.5%",
+   "eps_guide": [
+    3.6,
+    3.7
+   ],
+   "eps_note": "full-year GAAP earnings per share",
+   "underlying": [
+    4,
+    5.5
+   ],
+   "reported": [
+    7,
+    8.5
+   ]
+  },
+  {
+   "fy": 2019,
+   "published": "2019-08-06",
+   "source": "EM90",
+   "doc": "Q3 FY19 release",
+   "quote": "The GAAP earnings per share range is expected to be $3.60 to $3.70 / Net Sales Growth | ~6% / Underlying Sales Growth | ~3%",
+   "eps_guide": [
+    3.6,
+    3.7
+   ],
+   "eps_note": "full-year GAAP earnings per share",
+   "underlying": [
+    3,
+    3
+   ],
+   "reported": [
+    6,
+    6
+   ]
+  },
+  {
+   "fy": 2019,
+   "published": "2019-10-01",
+   "source": "EM91",
+   "doc": "8-K of 2019-10-01",
+   "quote": "The Company today also reaffirmed its full year 2019 GAAP earnings per share guidance of $3.60 to $3.70.",
+   "eps_guide": [
+    3.6,
+    3.7
+   ],
+   "eps_note": "full-year GAAP earnings per share"
+  },
+  {
+   "fy": 2020,
+   "published": "2019-11-05",
+   "source": "EM92",
+   "doc": "Q4 FY19 release",
+   "quote": "with Emerson net sales down 3 percent to up 1 percent and underlying sales down 2 percent to up 2 percent. / 2020 Adjusted EPS Range | $3.48 to $3.72",
+   "eps_guide": [
+    3.48,
+    3.72
+   ],
+   "eps_note": "the company's figure without restructuring costs and discrete tax items",
+   "underlying": [
+    -2,
+    2
+   ],
+   "reported": [
+    -3,
+    1
+   ]
+  },
+  {
+   "fy": 2020,
+   "published": "2019-11-19",
+   "source": "EM93",
+   "doc": "FY2019 10-K",
+   "quote": "with consolidated net sales expected to be down 3 percent to up 1 percent and underlying sales down 2 percent to up 2 percent",
+   "underlying": [
+    -2,
+    2
+   ],
+   "reported": [
+    -3,
+    1
+   ]
+  },
+  {
+   "fy": 2020,
+   "published": "2020-02-04",
+   "source": "EM94",
+   "doc": "Q1 FY20 release",
+   "quote": "Net Sales Growth | (2%) - 2% | Adjusted EPS | $3.55 - $3.80 / Underlying Sales Growth | (2%) - 2% / GAAP earnings per share guidance is $3.27 to $3.52.",
+   "eps_guide": [
+    3.55,
+    3.8
+   ],
+   "eps_note": "the company's figure without restructuring costs and discrete tax items",
+   "underlying": [
+    -2,
+    2
+   ],
+   "reported": [
+    -2,
+    2
+   ]
+  },
+  {
+   "fy": 2020,
+   "published": "2020-04-21",
+   "source": "EM95",
+   "doc": "Q2 FY20 release",
+   "quote": "Net Sales Growth | (11%) - (9%) | Adjusted EPS | $3.00 - $3.20 / Underlying Sales Growth | (9%) - (7%) / GAAP earnings per share guidance is $2.62 to $2.82.",
+   "eps_guide": [
+    3.0,
+    3.2
+   ],
+   "eps_note": "the company's figure without restructuring costs and discrete tax items",
+   "underlying": [
+    -9,
+    -7
+   ],
+   "reported": [
+    -11,
+    -9
+   ]
+  },
+  {
+   "fy": 2020,
+   "published": "2020-08-04",
+   "source": "EM96",
+   "doc": "Q3 FY20 release",
+   "quote": "Net Sales Growth | (10%) - (9%) | Adjusted EPS | $3.20 - $3.35 / Underlying Sales Growth | (9%) - (7.5%) / GAAP earnings per share guidance is $2.80 to $2.95.",
+   "eps_guide": [
+    3.2,
+    3.35
+   ],
+   "eps_note": "the company's figure without restructuring costs and discrete tax items",
+   "underlying": [
+    -9,
+    -7.5
+   ],
+   "reported": [
+    -10,
+    -9
+   ]
+  },
+  {
+   "fy": 2021,
+   "published": "2020-11-03",
+   "source": "EM98",
+   "doc": "Q4 FY20 release",
+   "quote": "Net Sales Growth | 1% - 4% / Underlying Sales Growth | (1%) - 2% / Adjusted EPS | $3.45 +/- $.05 / GAAP EPS | $3.11 +/- $.05",
+   "eps_guide": [
+    3.4,
+    3.5
+   ],
+   "eps_note": "the company's figure without restructuring costs and first-year acquisition accounting charges",
+   "underlying": [
+    -1,
+    2
+   ],
+   "reported": [
+    1,
+    4
+   ]
+  },
+  {
+   "fy": 2021,
+   "published": "2020-11-16",
+   "source": "EM99",
+   "doc": "FY2020 10-K",
+   "quote": "consolidated net sales are expected to be up 1 to 4 percent, with underlying sales down 1 to up 2 percent / are expected to be $3.40 to $3.50.",
+   "eps_guide": [
+    3.4,
+    3.5
+   ],
+   "eps_note": "the company's figure without restructuring costs and first-year acquisition accounting charges",
+   "underlying": [
+    -1,
+    2
+   ],
+   "reported": [
+    1,
+    4
+   ]
+  },
+  {
+   "fy": 2021,
+   "published": "2021-02-02",
+   "source": "EM100",
+   "doc": "Q1 FY21 release",
+   "quote": "Net Sales Growth | 4% - 8% / Underlying Sales Growth | flat - 4% / Adjusted earnings per share* | $3.60 - $3.80",
+   "eps_guide": [
+    3.6,
+    3.8
+   ],
+   "eps_note": "the company's figure without restructuring costs, first-year acquisition accounting charges and an equity investment gain",
+   "underlying": [
+    0,
+    4
+   ],
+   "reported": [
+    4,
+    8
+   ]
+  },
+  {
+   "fy": 2021,
+   "published": "2021-05-05",
+   "source": "EM101",
+   "doc": "Q2 FY21 release",
+   "quote": "Net Sales Growth | 6% - 9% / Underlying Sales Growth | 3% - 6% / Adjusted earnings per share* | $3.85 - $3.95 / Adjusted EBIT | ~17.5%",
+   "eps_guide": [
+    3.85,
+    3.95
+   ],
+   "eps_note": "the company's figure without restructuring costs, first-year acquisition accounting charges and an equity investment gain",
+   "underlying": [
+    3,
+    6
+   ],
+   "reported": [
+    6,
+    9
+   ],
+   "op_margin": [
+    17.5,
+    17.5
+   ],
+   "op_margin_base": [
+    16.65,
+    "FY20's: $2,335M of pre-tax earnings, $156M of net interest and $304M of restructuring and related costs, on $16,785M"
+   ],
+   "margin_name": "Adjusted EBIT margin without restructuring and first-year acquisition accounting charges"
+  },
+  {
+   "fy": 2021,
+   "published": "2021-08-04",
+   "source": "EM102",
+   "doc": "Q3 FY21 release",
+   "quote": "Net Sales Growth | 9% - 10% / Underlying Sales Growth | 5% - 6% / Adjusted earnings per share* | $4.06 - $4.08 / Adjusted EBIT | 18%",
+   "eps_guide": [
+    4.06,
+    4.08
+   ],
+   "eps_note": "the company's figure without restructuring costs, first-year acquisition accounting charges and an equity investment gain",
+   "underlying": [
+    5,
+    6
+   ],
+   "reported": [
+    9,
+    10
+   ],
+   "op_margin": [
+    18,
+    18
+   ],
+   "op_margin_base": [
+    16.65,
+    "FY20's: $2,335M of pre-tax earnings, $156M of net interest and $304M of restructuring and related costs, on $16,785M"
+   ],
+   "margin_name": "Adjusted EBIT margin without restructuring and first-year acquisition accounting charges"
+  },
+  {
+   "fy": 2021,
+   "published": "2021-10-12",
+   "source": "EM103",
+   "doc": "8-K of 2021-10-12",
+   "quote": "Emerson reaffirmed previously announced fiscal year 2021 underlying sales guidance and adjusted EPS guidance. / Reported (GAAP) | 9% - 10% / Underlying (non-GAAP) | 5% - 6% / Adjusted Earnings Per Share | $4.06 - $4.08",
+   "eps_guide": [
+    4.06,
+    4.08
+   ],
+   "eps_note": "the company's figure without restructuring costs, first-year acquisition accounting charges and an equity investment gain",
+   "underlying": [
+    5,
+    6
+   ],
+   "reported": [
+    9,
+    10
+   ]
+  },
+  {
+   "fy": 2022,
+   "published": "2021-11-03",
+   "source": "EM104",
+   "doc": "Q4 FY21 release",
+   "quote": "Net Sales Growth | 5% to 7% / Underlying Sales Growth | 6% to 8% / GAAP EPS | $4.21 to $4.36 / Quarter 1, 2022 Guidance / Underlying Sales Growth | 7% to 9%",
+   "eps_guide": [
+    4.21,
+    4.36
+   ],
+   "eps_note": "reported EPS: the company's adjusted $4.82-4.97 also leaves out the amortization of intangibles, which recurs",
+   "underlying": [
+    6,
+    8
+   ],
+   "reported": [
+    5,
+    7
+   ],
+   "q_underlying": {
+    "quarter": "Q1 FY22",
+    "pct": [
+     7,
+     9
+    ]
+   }
+  },
+  {
+   "fy": 2022,
+   "published": "2021-11-16",
+   "source": "EM105",
+   "doc": "8-K of 2021-11-15",
+   "quote": "Emerson has increased its fiscal year 2022 and first quarter 2022 GAAP EPS guidance by $0.58 solely to reflect this distribution. Prior GAAP EPS guidance for fiscal year 2022 was $4.21 to $4.36 and is now $4.79 to $4.94.",
+   "eps_guide": [
+    4.21,
+    4.36
+   ],
+   "eps_note": "reported EPS without the $0.58 gain on a distribution, which alone lifts the reported range to $4.79-4.94"
+  },
+  {
+   "fy": 2022,
+   "published": "2021-11-16",
+   "source": "EM106",
+   "doc": "FY2021 10-K",
+   "quote": "consolidated net sales are expected to be up 5 to 7 percent, with underlying sales up 6 to 8 percent / Earnings per share are expected to be $4.79 to $4.94",
+   "underlying": [
+    6,
+    8
+   ],
+   "reported": [
+    5,
+    7
+   ]
   }
  ],
  "notes": [
@@ -9258,6 +11948,202 @@
    "month": "November 2017",
    "total": "15 to 20",
    "text": "Emerson's orders in the three months to November 2017, currency included, against a year earlier (percent): 15 to 20, after 10 to 15 the month before"
+  },
+  {
+   "published": "2018-03-15",
+   "source": "EMO100",
+   "topic": "orders",
+   "month": "February 2018",
+   "total": "10",
+   "text": "Emerson's orders in the three months to February 2018, currency included, against a year earlier (percent): 10, after 10 to 15 the month before"
+  },
+  {
+   "published": "2018-05-01",
+   "source": "EM83",
+   "topic": "deal",
+   "text": "The agreed purchase of the Tools & Test business",
+   "quote": "the recently announced $810 million Tools & Test acquisition, expected to close in the fiscal fourth quarter."
+  },
+  {
+   "published": "2018-05-23",
+   "source": "EMO101",
+   "topic": "orders",
+   "month": "April 2018",
+   "total": "5 to 10",
+   "text": "Emerson's orders in the three months to April 2018, currency included, against a year earlier (percent): 5 to 10, after 5 to 10 the month before"
+  },
+  {
+   "published": "2018-06-22",
+   "source": "EMO102",
+   "topic": "orders",
+   "month": "May 2018",
+   "total": "5 to 10",
+   "text": "Emerson's orders in the three months to May 2018, currency included, against a year earlier (percent): 5 to 10, after 5 to 10 the month before"
+  },
+  {
+   "published": "2018-08-07",
+   "source": "EM84",
+   "topic": "deal",
+   "text": "The purchases of the Tools & Test business and of Aventics, completed",
+   "quote": "Closed Tools & Test and Aventics acquisitions early in the fourth quarter",
+   "ends": true
+  },
+  {
+   "published": "2018-09-19",
+   "source": "EMO103",
+   "topic": "orders",
+   "month": "August 2018",
+   "total": "0 to 5",
+   "text": "Emerson's orders in the three months to August 2018, currency included, against a year earlier (percent): 0 to 5, after 0 to 5 the month before"
+  },
+  {
+   "published": "2018-11-06",
+   "source": "EM85",
+   "topic": "deal",
+   "text": "The agreed purchase of GE Intelligent Platforms",
+   "quote": "does not include the impact of the GE Intelligent Platforms acquisition, which is expected to close in the first half of 2019."
+  },
+  {
+   "published": "2018-12-17",
+   "source": "EMO104",
+   "topic": "orders",
+   "month": "November 2018",
+   "total": "5",
+   "text": "Emerson's orders in the three months to November 2018, currency included, against a year earlier (percent): 5, after 5 the month before"
+  },
+  {
+   "published": "2019-01-30",
+   "source": "EMO105",
+   "topic": "orders",
+   "month": "December 2018",
+   "total": "5",
+   "text": "Emerson's orders in the three months to December 2018, currency included, against a year earlier (percent): 5, after 5 the month before"
+  },
+  {
+   "published": "2019-02-06",
+   "source": "EM88",
+   "topic": "deal",
+   "text": "The purchase of Intelligent Platforms, completed",
+   "quote": "On January 31, 2019, the Company completed the acquisition of Intelligent Platforms, a division of General Electric, for approximately $160 net of cash acquired.",
+   "ends": true
+  },
+  {
+   "published": "2019-04-29",
+   "source": "EMO106",
+   "topic": "orders",
+   "month": "March 2019",
+   "total": "0 to 5",
+   "text": "Emerson's orders in the three months to March 2019, currency included, against a year earlier (percent): 0 to 5, after 0 to 5 the month before"
+  },
+  {
+   "published": "2019-06-17",
+   "source": "EMO107",
+   "topic": "orders",
+   "month": "May 2019",
+   "total": "0 to 5",
+   "text": "Emerson's orders in the three months to May 2019, currency included, against a year earlier (percent): 0 to 5, after 0 to 5 the month before"
+  },
+  {
+   "published": "2019-07-29",
+   "source": "EMO108",
+   "topic": "orders",
+   "month": "June 2019",
+   "total": "0",
+   "text": "Emerson's orders in the three months to June 2019, currency included, against a year earlier (percent): 0, after 0 to 5 the month before"
+  },
+  {
+   "published": "2019-09-12",
+   "source": "EMO109",
+   "topic": "orders",
+   "month": "August 2019",
+   "total": "0 to 5",
+   "text": "Emerson's orders in the three months to August 2019, currency included, against a year earlier (percent): 0 to 5, after 0 to 5 the month before"
+  },
+  {
+   "published": "2019-10-28",
+   "source": "EMO110",
+   "topic": "orders",
+   "month": "September 2019",
+   "total": "0",
+   "text": "Emerson's orders in the three months to September 2019, currency included, against a year earlier (percent): 0, after 0 to 5 the month before"
+  },
+  {
+   "published": "2019-12-12",
+   "source": "EMO111",
+   "topic": "orders",
+   "month": "November 2019",
+   "total": "-5 to 0",
+   "text": "Emerson's orders in the three months to November 2019, currency included, against a year earlier (percent): -5 to 0, after -5 to 0 the month before"
+  },
+  {
+   "published": "2020-01-27",
+   "source": "EMO112",
+   "topic": "orders",
+   "month": "December 2019",
+   "total": "0",
+   "text": "Emerson's orders in the three months to December 2019, currency included, against a year earlier (percent): 0, after -5 to 0 the month before"
+  },
+  {
+   "published": "2020-05-13",
+   "source": "EMO113",
+   "topic": "orders",
+   "month": "April 2020",
+   "total": "-15 to -10",
+   "text": "Emerson's orders in the three months to April 2020, currency included, against a year earlier (percent): -15 to -10, after -5 to 0 the month before"
+  },
+  {
+   "published": "2020-06-17",
+   "source": "EMO114",
+   "topic": "orders",
+   "month": "May 2020",
+   "total": "-20 to -15",
+   "text": "Emerson's orders in the three months to May 2020, currency included, against a year earlier (percent): -20 to -15, after -15 to -10 the month before"
+  },
+  {
+   "published": "2020-08-27",
+   "source": "EM97",
+   "topic": "deal",
+   "text": "The agreed purchase of Open Systems International",
+   "quote": "today announced it has agreed to acquire Open Systems International, Inc. (OSI Inc.) for $1.6 billion in an all cash transaction."
+  },
+  {
+   "published": "2020-09-16",
+   "source": "EMO115",
+   "topic": "orders",
+   "month": "August 2020",
+   "total": "-15 to -10",
+   "text": "Emerson's orders in the three months to August 2020, currency included, against a year earlier (percent): -15 to -10, after -20 to -15 the month before"
+  },
+  {
+   "published": "2020-11-03",
+   "source": "EM98",
+   "topic": "deal",
+   "text": "The purchase of Open Systems International, completed",
+   "quote": "Note 1: OSI Inc. closed on Oct. 1, 2020.",
+   "ends": true
+  },
+  {
+   "published": "2020-12-17",
+   "source": "EMO116",
+   "topic": "orders",
+   "month": "November 2020",
+   "total": "-5 to 0",
+   "text": "Emerson's orders in the three months to November 2020, currency included, against a year earlier (percent): -5 to 0, after -10 to -5 the month before"
+  },
+  {
+   "published": "2021-02-16",
+   "source": "EMO117",
+   "topic": "orders",
+   "month": "January 2021",
+   "total": "-5 to 0",
+   "text": "Emerson's orders in the three months to January 2021, currency included, against a year earlier (percent): -5 to 0, after -5 to 0 the month before"
+  },
+  {
+   "published": "2021-10-12",
+   "source": "EM103",
+   "topic": "deal",
+   "text": "The agreed AspenTech transaction: Emerson puts in businesses of its own and $6.0 billion for 55% of a new listed company",
+   "quote": "As a result of the Transactions, Emerson and Emerson Sub will collectively own 55% of the outstanding shares of Newco Stock (calculated on a fully diluted basis) as of the Closing"
   }
  ],
  "dividends": [
@@ -9337,6 +12223,34 @@
    "quarterly": 0.485,
    "quote": "In November 2017, the Board of Directors voted to increase the quarterly cash dividend 1 percent, to an annualized rate of $1.94 per share.",
    "note": "$0.485 a quarter, raised in November 2017"
+  },
+  {
+   "published": "2018-11-19",
+   "source": "EM86",
+   "quarterly": 0.49,
+   "quote": "In November 2018, the Board of Directors voted to increase the quarterly cash dividend 1 percent, to an annualized rate of $1.96 per share.",
+   "note": "$0.49 a quarter, raised in November 2018"
+  },
+  {
+   "published": "2019-11-19",
+   "source": "EM93",
+   "quarterly": 0.5,
+   "quote": "In November 2019, the Board of Directors voted to increase the quarterly cash dividend 2 percent, to an annualized rate of $2.00 per share.",
+   "note": "$0.50 a quarter, raised in November 2019"
+  },
+  {
+   "published": "2020-11-16",
+   "source": "EM99",
+   "quarterly": 0.505,
+   "quote": "In November 2020, the Board of Directors voted to increase the quarterly cash dividend 1 percent, to an annualized rate of $2.02 per share.",
+   "note": "$0.505 a quarter, raised in November 2020"
+  },
+  {
+   "published": "2021-11-03",
+   "source": "EM104",
+   "quarterly": 0.515,
+   "quote": "Declared increase of quarterly cash dividend to $0.515 per share of common stock payable December 10, 2021",
+   "note": "$0.515 a quarter, raised in November 2021"
   }
  ],
  "events": [],
