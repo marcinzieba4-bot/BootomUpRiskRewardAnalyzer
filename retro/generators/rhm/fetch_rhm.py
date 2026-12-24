@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Download the Rheinmetall documents of the RHM series (2008-2013) into DIR and convert them to text (never committed).
+Download the Rheinmetall documents of the RHM series (2008-2017) into DIR and convert them to text (never committed).
 
     python3 retro/generators/rhm/fetch_rhm.py DIR            # skips a file already there
     python3 retro/generators/rhm/fetch_rhm.py --urls         # the document URLs, one per line
@@ -34,6 +34,16 @@ URLS.update({"ar2009.pdf": A + "DE0007030009-JA-2009-EQ-E-01.pdf",
              "adhoc_1047854.html": H + "rheinmetall_is_analysing_the_continuation_of_its_two_pillar_strategy/1047854",
              "adhoc_1047851.html": H + "rheinmetall_plans_ipo_of_automotive_division_in_the_first_half_of_2012/1047851",
              "adhoc_1047848.html": H + "rheinmetall_reduces_annual_forecast_for_defence_and_confirms_outlook_for_automotive/1047848"})
+
+# 2014-2017 (gen_rhm_2014.py)
+URLS.update({"ar2013.pdf": A + "DE0007030009-JA-2013-EQ-E-00.pdf", "ar2014.pdf": A + "DE0007030009-JA-2014-EQ-E-00.pdf",
+             "ar2015.pdf": A + "DE0007030009-JA-2015-EQ-E-04.pdf", "ar2016.pdf": A + "DE0007030009-JA-2016-EQ-E-00.pdf",
+             **{f"q{n}-{y}.pdf": Q + f"Q{n}-{y}-EQ-E-{'01' if (n, y) == (1, 2016) else '00'}.pdf" for y in (2014, 2015, 2016, 2017) for n in (1, 2, 3)},
+             "adhoc_1047845.html": H + "rheinmetall_updates_outlook_for_2014/1047845",
+             "adhoc_1047842.html": H + "rheinmetall_adjusts_group_forecasts__automotive_stronger__defence_weaker/1047842",
+             "adhoc_1047839.html": H + "rheinmetall_s_bremen_subsidiary_accepts_imposition_of_fine/1047839",
+             "adhoc_1047836.html": H + "rheinmetall_resolves_on_capital_increase_against_cash_contributions/1047836",
+             "adhoc_1047833.html": H + "rheinmetall_successfully_places_shares_from_capital_increase/1047833"})
 
 
 def get(item):

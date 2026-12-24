@@ -1,0 +1,310 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "RHM",
+ "company": "Rheinmetall Aktiengesellschaft",
+ "as_of": "2017-02-17",
+ "price_date": "2017-02-17",
+ "price": 72.22,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); defence and automotive signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Defence’s business areas are not directly dependent on the state of the economy.' For Automotive, 'development of business in the Automotive sector is largely determined by the development of worldwide production of passenger cars and light commercial vehicles up to 6.0 t.' (Annual Report 2015); DURABLE: the report does not call Rheinmetall's own business cyclical (CYCLICAL needs the company's own word for it), so the kind is the label only; no disruption theme in the registry is live for a defence and automotive company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': CLOUD read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2015 nowhere contains the word cloud; ECOMMERCE read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2015 nowhere contains the word e-commerce; STREAMING read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2015 nowhere contains the word streaming; ENERGY_TRANSITION read as out of scope: its registered scope is oil, gas and coal reserves and refining, and the Annual Report 2015 names no such business of Rheinmetall's; it says of its own market that 'The proportion of vehicles that rely solely on a combustion engine will decline in the medium to long term'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Defence’s business areas are not directly dependent on the state of the economy.' For Automotive, 'development of business in the Automotive sector is largely determined by the development of worldwide production of passenger cars and light commercial vehicles up to 6.0 t.' (Annual Report 2015); DURABLE: the report does not call Rheinmetall's own business cyclical (CYCLICAL needs the company's own word for it), so the kind is the label only; no disruption theme in the registry is live for a defence and automotive company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': CLOUD read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2015 nowhere contains the word cloud; ECOMMERCE read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2015 nowhere contains the word e-commerce; STREAMING read as out of scope: its registered scope names no defence or automotive supply business, and the Annual Report 2015 nowhere contains the word streaming; ENERGY_TRANSITION read as out of scope: its registered scope is oil, gas and coal reserves and refining, and the Annual Report 2015 names no such business of Rheinmetall's; it says of its own market that 'The proportion of vehicles that rely solely on a combustion engine will decline in the medium to long term'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 18.78x; +107% to EPP floor; model-vs-market gap -0.93; conservative 2yr -21%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 18.78,
+  "ratio_b_fmt": "18.78x",
+  "epp": 34.92,
+  "epp_gap_pct": 106.8,
+  "epp_adj": -0.2,
+  "proxy_composite": 3.0,
+  "sca": 0.038,
+  "adj_composite": 2.838,
+  "market_composite": 3.77,
+  "adj_gap": -0.93,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -21.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.61,
+    "pe": 7.7,
+    "price": 20,
+    "desc": "EPS -18.0%/yr (worst year FY06-FY15 ex-FY09 ex-FY13 ex-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.15,
+    "pe": 11.6,
+    "price": 60,
+    "desc": "EPS +15.2%/yr (FY16 sales outlook + margin + buyback); P/E at its 10-yr ex-FY09 ex-FY13 ex-FY14 median"
+   },
+   "BULL": {
+    "eps": 5.15,
+    "pe": 14.5,
+    "price": 75,
+    "desc": "EPS +15.2%/yr (FY06-FY15 ex-FY09 ex-FY13 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.15,
+    "pe": 16.7,
+    "price": 86,
+    "desc": "EPS +15.2%/yr (best 2-yr run FY06-FY15 ex-FY09 ex-FY13 ex-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 18.78,
+   "epp_gap_pct": 106.8,
+   "adj_gap": -0.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.35,
+   "epp_gap_pct": 106.8,
+   "adj_gap": -1.09,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 106.8,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 10.72,
+   "epp_gap_pct": 106.8,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 106.8,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 18.78,
+   "epp_gap_pct": 106.8,
+   "adj_gap": -0.63,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 18.78,
+   "epp_gap_pct": 55.1,
+   "adj_gap": -0.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 18.78,
+   "epp_gap_pct": 106.8,
+   "adj_gap": -0.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "RHM (retrospective, 2017-02-17) ✕ AVOID — Ratio B 18.78x (72.3% downside to Bear €20 / +3.8% upside to Bull €75) | Adj composite 2.84 vs market 3.77: gap -0.93 [OVERVALUED] | +107% above the EPP floor €35 (9x FY16E €3.88) | Conservative 2-yr case: -21.2% total (-10.6%/yr) | At 18.6x FY16E the 15% hurdle price €96 sits above the BULL case; Automotive EBIT +2.0%, Defence EBIT +87.5% in Q3 2016, forward revenues +8% (FY16 sales outlook); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "RM1",
+   "published": "2003-05-28",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2002",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/en_gf_rhag_2002.pdf",
+   "supports": "1998-2002 group sales and EBIT, 2001 and 2002 by sector (rule T); 2002's EPS and the gain on Heimann Systems"
+  },
+  {
+   "id": "RM2",
+   "published": "2004-05-12",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2003",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/rhag_gb2003_engl.pdf",
+   "supports": "2002 and 2003 by sector (rule T); 2003's one-off items; the ordinary share's highest and lowest price of 2003"
+  },
+  {
+   "id": "RM3",
+   "published": "2005-05-11",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2004",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/rhag_gb_2004_en.pdf",
+   "supports": "2003 and 2004 by sector (rule T); the number of shares of 2003 and 2004"
+  },
+  {
+   "id": "RM4",
+   "published": "2006-05-10",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2005",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2005-EQ-E-01.pdf",
+   "supports": "2004 and 2005 by sector (rule T); the one class of shares since June 2005"
+  },
+  {
+   "id": "RM5",
+   "published": "2007-03-22",
+   "release_time": "released 2007-03-21 (as the 3Q/2006 report says); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2006",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2006-EQ-E-00.pdf",
+   "supports": "the five-year table 2002-2006, the 2006 sectors, cash flow, taxes and proposed dividend"
+  },
+  {
+   "id": "RM9",
+   "published": "2008-03-20",
+   "release_time": "released 2008-03-19 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2007",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2007-EQ-E-01.pdf",
+   "supports": "the year 2007, group and sectors; the five-year table 2003-2007; the proposed dividend; the 2008 forecast"
+  },
+  {
+   "id": "RM14",
+   "published": "2009-03-26",
+   "release_time": "released 2009-03-25 (as the 3Q/2008 report says); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2008",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2008-EQ-E-01.pdf",
+   "supports": "the year 2008, group and sectors; the five-year table 2004-2008; the proposed dividend; the 2009 forecast"
+  },
+  {
+   "id": "RM20",
+   "published": "2010-03-24",
+   "release_time": "released 2010-03-23 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2009",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2009-EQ-E-01.pdf",
+   "supports": "the year 2009, group and sectors; the five-year table 2005-2009 with 2008 restated; the proposed dividend; the 2010 forecast"
+  },
+  {
+   "id": "RM24",
+   "published": "2011-03-24",
+   "release_time": "released 2011-03-23 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2010",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2010-EQ-E-00.pdf",
+   "supports": "the year 2010, group and sectors; the five-year table 2006-2010; the proposed dividend; the 2011 forecast"
+  },
+  {
+   "id": "RM29",
+   "published": "2012-03-22",
+   "release_time": "released 2012-03-21 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2011",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2011-EQ-E-00.pdf",
+   "supports": "the year 2011, group and sectors; the five-year table 2007-2011; the proposed dividend; the 2012 forecast"
+  },
+  {
+   "id": "RM34",
+   "published": "2013-03-21",
+   "release_time": "released 2013-03-20 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2012",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2012-EQ-E-00.pdf",
+   "supports": "the year 2012, group and sectors; the five-year table 2008-2012; the proposed dividend; the 2013 forecast"
+  },
+  {
+   "id": "RM39",
+   "published": "2014-03-20",
+   "release_time": "released 2014-03-19 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2013",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2013-EQ-E-00.pdf",
+   "supports": "the year 2013, group and sectors; the seven-year table 2007-2013 with 2012 restated; the special items; the proposed dividend; the 2014 forecast"
+  },
+  {
+   "id": "RM46",
+   "published": "2015-03-20",
+   "release_time": "released 2015-03-19 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2014",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2014-EQ-E-00.pdf",
+   "supports": "the year 2014, group and sectors; the seven-year table 2008-2014; the special items; the proposed dividend; the 2015 forecast"
+  },
+  {
+   "id": "RM52",
+   "published": "2016-03-18",
+   "release_time": "released 2016-03-17 (its own date); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall Annual Report 2015",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2015-EQ-E-04.pdf",
+   "supports": "the year 2015, group and sectors; the seven-year table 2009-2015; the proposed dividend; the 2016 forecast"
+  },
+  {
+   "id": "RM49",
+   "published": "2015-11-06",
+   "release_time": "released 2015-11-05 (as the report Q2/2015 says); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on 3Q/2015",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q3-2015-EQ-E-00.pdf",
+   "supports": "nine months of 2015 and 2014, group and sectors; the raised 2015 forecast"
+  },
+  {
+   "id": "RM53",
+   "published": "2016-05-13",
+   "release_time": "released 2016-05-12 (as the report Q3/2015 says); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on Q1/2016",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q1-2016-EQ-E-01.pdf",
+   "supports": "three months of 2016 and 2015, group and sectors; the 2016 forecast"
+  },
+  {
+   "id": "RM54",
+   "published": "2016-08-05",
+   "release_time": "released 2016-08-04 (as the report Q1/2016 says); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on H1/2016",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q2-2016-EQ-E-00.pdf",
+   "supports": "six months of 2016 and 2015, group and sectors; the 2016 forecast"
+  },
+  {
+   "id": "RM55",
+   "published": "2016-11-04",
+   "release_time": "released 2016-11-03 (as the report Q2/2016 says); no hour is stated; it counts from the next Xetra trading day",
+   "title": "Rheinmetall report on 3Q/2016",
+   "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q3-2016-EQ-E-00.pdf",
+   "supports": "nine months of 2016 and 2015, group and sectors; the raised 2016 forecast"
+  },
+  {
+   "id": "W0",
+   "published": "2017-02-17",
+   "title": "Yahoo Finance daily prices, RHM.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/RHM.DE/history",
+   "supports": "close €72.22 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY09 ex-FY13 ex-FY14 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

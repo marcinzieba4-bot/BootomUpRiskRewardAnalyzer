@@ -4959,6 +4959,12 @@
     "note": "Rheinmetall's strategy programme (RHM 2010-2013): absent from the Annual Report 2012 (2013-03-20), first in the report on Q1/2013 (2013-05-08), so approx"
    },
    {
+    "term": "KS HUAYU AluTech",
+    "first_seen": "2014-11-07",
+    "approx": true,
+    "note": "Rheinmetall's joint venture for cylinder heads and blocks (RHM 2014-2017): absent from the report on 3Q/2014 (2014-11-06), first in the Annual Report 2014 (2015-03-19), so approx; no RHM model contains it"
+   },
+   {
     "term": "GLOBALFOUNDRIES",
     "first_seen": "2009-03-05",
     "note": "AMD's manufacturing joint venture with ATIC (formed as The Foundry Company); first in an AMD filing in its 8-K of 2009-03-05 (Items 1.01, 2.01, 3.02, accepted 15:33 ET, during the session), EDGAR full-text search under CIK 2488 (later hits: the Q1 2009 release of 2009-04-21); no model of any other ticker contains the word"

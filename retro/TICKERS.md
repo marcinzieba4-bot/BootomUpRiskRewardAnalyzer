@@ -5799,6 +5799,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010, then 4.23, 5.55, 5.00. Every report from March 2010 on gives group sales, which is BASE; EBIT outlooks stay text. The releases of preliminary figures each February are not in the models: no permitted source.
   CHEAP on 202, RICH on 5, FAIR on 2; BUY on 193, ACCUMULATE on 16. Weak points: 2009 kept at our own 1.77 would turn 72 classes, 2013's EPS scaled with the lowered EBIT outlook 42.
   Next: the Annual Report 2013 (2014-03-19; take 2012 as it restates it), the ten-year cut (built in), readings for ECOMMERCE, STREAMING and ENERGY_TRANSITION.
+  2014-2017: 208 dates, none refused (`gen_rhm_2014.py`, README "RHM 2014-2017"). 2013 (0.75) and 2014 (0.47) are excluded as distorted: special items above net income, the company's figure without them only before tax.
+  They stay gaps, so 2012's 4.55 (5.00 before IAS 19) stands to March 2016, then 3.88 and 4.69. From the Annual Report 2014 the outlooks give a group operating margin: r2's guided step, from the margin of the year whose EPS stands
+  (2015: from 2012's 5.7%, not 2014's 3.4%). RICH on 116 (all of 2016 and 2017), CHEAP on 70, FAIR on 22; AVOID 116, BUY 43, ACCUMULATE 32, WATCHLIST 17.
+  Weak points: 2013 and 2014 kept as reported would turn 82 dates of 2014-2015 RICH; the 2015 step from 3.4% would turn 33 CHEAP.
+  Next: `gen_rhm_2018.py`, the EV reading, and press releases of preliminary figures from 2018-03-01 on rheinmetall.com (an `fy_actual` encoding if one gives EPS).
 <!-- RHM notes end -->
 <!-- ORLY notes start -->
   ORLY (O'Reilly Automotive, Inc., Nasdaq: ORLY, CIK 898173), the hundred-and-sixty-fifth ticker, sits in `staging/retrospective/ORLY` (2008-01-04 to 2021-12-31, 731 dates,
