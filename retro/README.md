@@ -104623,7 +104623,7 @@ How far each call moves the classes (offline, before any outcome):
 
 <!-- end of RHM -->
 
-## ORLY (O'Reilly Automotive, Inc.): the hundred-and-sixty-fifth ticker, in staging, 2008-2013
+## ORLY (O'Reilly Automotive, Inc.): the hundred-and-sixty-fifth ticker, in staging, 2008-2017
 
 The ORLY series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/ORLY.json`), generator
 (`retro/generators/orly/gen_orly.py`), builder (`retro/build_orly.py`, the TGT builder on a calendar year) and engine (`retro/templates/orly_engine.py.tmpl`, the LOW signal
@@ -104794,6 +104794,85 @@ Judgement calls that could carry hindsight:
 **For the next range (2014-2017).** Start at the Q4 FY13 release and the FY2013 10-K (both early 2014), in a third generator that loads this sheet. The first weekly date is in the week after 2013-12-31. Releases from February 2011 on carry a guidance table; `table()` in `gen_orly_2010.py` reads it.
 The "Net income per common share" rows are "Earnings per share" since 2011, and the guide rows changed from "margin" to "as a percentage of sales" in 2013. ECOMMERCE goes live in 2015: it needs a reading from the 10-K's words, and the builder still refuses events. The ten-year table's
 pro forma block for 2003 leaves with the FY2013 10-K. Check whether an adjusted figure is still published and whether tax rules on share-based pay enter the guides.
+
+### ORLY 2014-2017: guides in every release, the new accounting for share-based pay, ECOMMERCE read and left off
+
+```bash
+python3 -I retro/generators/orly/gen_orly_2014.py --filings <dir> --check   # loads the 2008-2013 sheet (hash-checked) and appends; the docstring lists the downloads
+python3 retro/build_orly.py --weekly 2014-01-06 2017-12-31                  # 208 dates, 2014-01-10 .. 2017-12-29, none refused
+python3 retro/generators/orly/controls_orly.py 2014-01-01 2017-12-31
+python3 retro/generators/orly/sens_orly_2014.py <scratch>
+```
+
+Read, by script and in excerpts: the 10-Ks of FY2013 to FY2016, every 8-K and the 10-Qs of 2014 to 2017. 459 strings pass `verbatim.py`. The 314 earlier models rebuild byte for byte. Method r2, the signals and the thresholds are unchanged.
+Decided on 2026-12-24, before any outcome of this range was computed:
+
+- **Prices.** Yahoo's series matches the 10-Ks' quarterly highs and lows of 2013-2016 to the cent, 32 of 32. For 2017 the 10-Qs' monthly average repurchase prices (8 of 8; none was bought in July) lie inside each month's range.
+- **Release dates: EDGAR's acceptance, as before.** Fourteen of the sixteen releases count from the trading day after their evening. The other two (Q4 FY13 and Q1 FY14) came up a day later; dating them by the evening moves no class.
+- **History.** Each 10-K still prints ten years and restates no sales, profit, EPS or share count. The FY2015 10-K restates comparable store sales for 2008, 2009, 2012 and 2013; no vintage uses an earlier year's figure.
+- **EPS as reported: 2013 $6.03, 2014 $7.34, 2015 $9.17, 2016 $10.73.** No Q4 release or 10-K of the range gives an adjusted figure for its own year, and the guides carry one EPS range. The older years keep the company's figures without one-offs. The Q3 FY15 release puts a tax benefit
+  at about $0.11 without a figure for the year, so it stays in and is noted (no class).
+- **The new accounting for the tax benefits of share-based pay** enters with the Q1 FY17 release. The releases give its size ($0.23, $0.09 and $0.02 a share), but no EPS range without it, so the 2017 guides stay as published (the ACN FY17 rule) and each print notes the amount. Q2 FY17
+  also holds $0.06 from released legal accruals (about 40 basis points of margin), noted the same way. The guides less everything booked to date would move six classes to a dearer one.
+- **Sales and margin guides** in every release. BASE is the sales guide's midpoint on last year's sales, plus the guided margin step and the share count:
+
+  | Year | Sales guide, first and last | Operating margin guide, first and last | EPS guide, first and last |
+  |---|---|---|---|
+  | FY14 | $7.0-7.2B, $7.1-7.2B | 17.0-17.4%, 17.3-17.5% | $6.74-6.84, $7.19-7.23 |
+  | FY15 | $7.6-7.8B, $7.85-7.95B | 18.1-18.5%, 18.6-18.9% | $8.20-8.30, $8.97-9.01 |
+  | FY16 | $8.4-8.6B, $8.5-8.6B | 19.3-19.7%, 19.5-19.9% | $10.10-10.50, $10.58-10.68 |
+  | FY17 | $9.1-9.3B, $8.9-9.0B | 20.1-20.5%, 19.0-19.4% | $12.05-12.15, $11.82-11.92 |
+
+- **The release of 2017-07-05** (second-quarter comparable store sales +1.7% against a guide of 3% to 5%) gives no other figure and no new guide for the year: dated words, not a print (the 2008-01-14 and 2012-06-27 reading). As a signal it would move no class.
+- **Comparable store sales without the leap day,** the only figure the releases of 2016 and 2017 give; total sales include it.
+- **Share count.** From the Q4 FY14 release the ten-year diluted count falls, so the term turns positive: +0.7%/yr there, +2.0% at the end. Each authorization between reports ($4.5 billion on 2014-08-13 to $9.75 billion on 2017-09-01) is dated text.
+- **ECOMMERCE (live from 2015-01-01): read, and left off the watch list.** The scope, physical retail, covers the stores, so the 10-K's words decide. The FY2013 to FY2015 10-Ks name no online rival. The FY2016 10-K (2017-03-01) adds "online retailers" to the last line of its list of
+  competitors, but no risk factor of any of the four names online competition (asserted). That is LOW's own case: its FY2013 and FY2014 10-Ks listed online retailers in Item 1, and the theme joined only with the FY2015 risk factor. Each model from 2015-01-02 quotes the reading in its "why".
+  LOW's factor pair, applied from 2015-01-02, moves no class and no tier.
+- **STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12)** are scoped to television and to oil, gas and coal: out of scope, stated from their dates. CLOUD: no 10-K uses the word. `read_themes` in the builder refuses any other live theme. DURABLE, risk 2, unchanged.
+- **The tax law of December 2017:** the last O'Reilly filing of 2017 is dated November 27, and none of the year names the law. Nothing enters.
+- **Bond Auto Parts** (48 stores; agreed on 2016-10-26) is text from the Q3 FY16 release. That release's guide excludes it.
+- **Adds nothing:** the trading-plan, note-offering, credit-agreement, bylaw, director and annual-meeting 8-Ks, the notices of release dates, the union talks at one distribution center (2017-01-30), the 10-Q/A of May 2016.
+- **Anachronism list:** no new term.
+
+**Checks.** `run` passes on 208 of 208 dates, no warning. `leak_scan --show 9999`: 13 hits, all read: the midpoint of the July 2017 EPS guide, $11.82, equals the low end of the October one. `forward_refs`: 0. `selftext`: 0 misses.
+Controls: 85 altered facts, none changes an earlier date, all change the first weekly date on or after publication. Firewall: 0 files changed at 32 cutoffs (each source date of the range, 2014-01-01, the three theme dates and 2018-01-01); the planted
+facts now include a later 10-K's theme readings.
+
+Seen in the build (method behaviour, not tuned):
+- **Classes: 167 RICH, 32 CHEAP, 9 FAIR.** By year (CHEAP/FAIR/RICH): 2014 0/4/47, 2015 0/0/53, 2016 0/0/52, 2017 32/5/15. **Tiers: 109 AVOID, 42 BUY, 41 ACCUMULATE, 16 WATCHLIST.**
+- The multiple runs from 14.3x (2017-07-07) to 30.7x (2015-10-30), the 6th to 100th percentile of a window whose median is 18.3-19.2x. The price is 2% to 92% above the EPP floor.
+- BASE is +9.5% to +16.4%/yr to 2016, +11.7% on the first guides of 2017, then +4.4% (from 2017-07-28) and +3.2% (from 2017-10-27) on the cut ones. BULL is the ten-year EPS growth, +20% to +23%/yr.
+- The fall in July 2017 makes the class cheaper on price alone; the lower guide enters three weeks later, on 2017-07-28, and leaves it CHEAP.
+- 76 dates have a robustness variant in another class.
+
+How far each call moves the classes (208 dates re-run with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| no EPS guide, the last full year's figure standing | 25 (to a dearer class) | 70 |
+| EPS as reported throughout, history and guides | 25 (18 RICH to FAIR, 6 CHEAP to FAIR) | 34 |
+| no sales and margin guide, the latest quarter's figures to the end | 15 | 0 |
+| the sales guide kept, no guided margin step | 11 (8 to a dearer class) | 0 |
+| the 2017 guides without the share-based tax benefit and the legal release booked to date | 6 (to a dearer class) | 0 |
+| comparable store sales in place of sales growth in every print | 4 (FAIR to RICH) | 0 |
+| 2015 EPS without its $0.11 tax benefit | 0 | 1 |
+| the comparable store sales of 2017-07-05 as a signal; the two late releases dated by their evening; ECOMMERCE on the watch list | 0 | 0 |
+| a five-year P/E window | 27 (23 to a cheaper class) | 71 |
+| EPP floor at the 10th-percentile P/E | 6 (CHEAP to FAIR) | 0 |
+| no share-count term | 5 (to a dearer class) | 0 |
+| every data signal at its BEAR value | 38 | 0 |
+| every data signal at its XBULL value | 70 | 0 |
+
+Judgement calls that could carry hindsight:
+- ECOMMERCE off the watch list in 2017, when the builder knows the market came to weigh online rivals against auto parts chains; the company's own risk factors decide, by the LOW rule (text only, no class);
+- the 2017 guides with the tax benefit in them (six classes);
+- the ten-year P/E window, a frozen rule: it holds the lower multiples of 2008-2013 against the stock on nearly every date of 2014-2016 (27 classes against five years);
+- 2015 with its tax benefit, the July 2017 release as words, dating by acceptance (no class each), and DURABLE.
+
+**For the next range (2018-2021).** Start with the week of 2018-01-01 (2017-12-29 covers the last week of 2017), the Q4 FY17 release and the FY2017 10-K (both early 2018), in a fourth generator that loads this sheet. Check in the filings: whether that release gives 2017 without the effects of the December 2017 tax law
+(the EPS rule tests the year there), whether the guides still carry one EPS range, the retrospective cash-flow change of the share-based pay standard in the ten-year table, new accounting for revenue and leases, and whether the ten-year table survives. Stores bought or closed and any withdrawn guide need an encoding: the
+builder has none for a withdrawal. EV (2020-01-01) names auto parts in its scope and CRYPTO goes live on 2020-10-21: `read_themes` refuses dates until both are read. The next source id is OR91.
 
 <!-- end of ORLY -->
 
