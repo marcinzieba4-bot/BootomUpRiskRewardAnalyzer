@@ -64,6 +64,7 @@ LTA = source("FCECO051353_20190607", T("release on the Indian competition author
 H119 = source("se_h12019", T("first-half 2019 results release"), "H1 2019 results, Q2 2019 revenue, 2019 objectives", "2019-07-25", LATER("2019-07-25"), "co")
 A119 = source("se_ah2019", T("half-year financial report to 30 June 2019"), "H1 2019 accounts", "2019-07-25", ACC("2019-07-25"), "co")
 S319 = source("se_q32019", T("third-quarter 2019 revenue release"), "Q3 2019 revenue, 2019 objectives", "2019-10-24", LATER("2019-10-24"), "co")
+CONV = source("FCECO053236_20191205", T("release on the planned sale of Converse Energy Projects"), "agreement to sell", "2019-12-05", LATER("2019-12-05"))
 RIB = source("FCECO053849_20200213", T("release on its planned offer for RIB Software"), "offer announced", "2020-02-13", LATER("2020-02-13"))
 E19 = source("se_fy2019", T("2019 annual results release"), "2019 results, adjusted EPS, Q4 2019 revenue, dividend, 2020 objectives", "2020-02-20", LATER("2020-02-20"), "co")
 A19 = source("se_a2019", T("consolidated accounts 2019"), "2019 income statement, shares", "2020-02-20", ACC("2020-02-20"), "co")
@@ -98,7 +99,7 @@ for f, s in ((IGE, "January 25th, 2018"), (E17, "February 15, 2018"), (AVD, "1 M
              ("FCECO046267_20180319", "(AMF) le 16 mars 2018"), (R17, "l’Autorité des marchés financiers, le 16 mars"), (S118, "April 19, 2018"), (LT, "May 1, 2018"), (H118, "July 26, 2018 - Schneider Electric announced today"),
              (S318, "25 octobre 2018"), (E18, "February 14, 2019"), (R18, "le 15 mars 2019"), ("FCECO050236_20190318", "March 18, 2019 - Schneider Electric SE filed its 2018 Registration Document"),
              (PELN, "March 25, 2019"), (S119, "April 18, 2019"), (PEL, "27 May 2019"), (LTA, "7 June 2019"), (H119, "July 25, 2019 - Schneider Electric announced today"), (S319, "October 24, 2019"),
-             (RIB, "February 13, 2020"), (E19, "February 20, 2020"), (R19, "a été déposé le 17 mars"), (SUSP, "Rueil-Malmaison, France 23/03/2020"), (S120, "April 23, 2020"), (RIBD, "July 10, 2020"),
+             (CONV, "December 5, 2019"), (RIB, "February 13, 2020"), (E19, "February 20, 2020"), (R19, "a été déposé le 17 mars"), (SUSP, "Rueil-Malmaison, France 23/03/2020"), (S120, "April 23, 2020"), (RIBD, "July 10, 2020"),
              (H120, "July 29, 2020"), (PRO, "August 4, 2020"), (OSI, "August 25, 2020"), (LTD, "August 31, 2020"), (S320, "October 22, 2020"), (ETAP, "November 16, 2020"), (OCE, "17 November 2020"),
              (E20, "February 11, 2021"), (UPL, "March 3, 2021"), (OSD, "March 19, 2021"), (R20, "le 23 mars 2021 auprès de l’AMF"), ("FCECO058240_20210323", "March 23, 2021 - Schneider Electric SE is pleased"),
              (S121, "April 27, 2021 - Schneider Electric announced today"), (ETAD, "June 28, 2021"), (H121, "July 30, 2021 - Schneider Electric announced today"), (S321, "October 27, 2021 - Schneider Electric announced today")):
@@ -372,6 +373,8 @@ note("impairment", H119, "First-half 2019 net income (€993M) is after €346M 
 note("disposal", H119, "Of the €1.5bn to €2.0bn of sales under review about €0.3bn is gone: Pelco and a U.S. panels business; their loss is in the first-half 2019 results",
      "To date, the Group has completed the exit of approximately €0.3 billion of the targeted €1.5 - €2.0 billion of")
 note("aveva", H119, "AVEVA (majority-owned, consolidated since March 2018) now counts in organic growth", "including AVEVA which is fully included in organic performance for the quarter")
+note("disposal", CONV, "Pending: Converse Energy Projects (€0.1bn of sales) is to be sold to Vinci Energies; with it €0.5bn of the €1.5bn to €2.0bn of sales under review is addressed; in no figure here",
+     "they have signed an agreement for Vinci Energies to buy Schneider Electric’s Converse Energy Projects GmbH", "€0.5bn out of the €1.5-2.0 billion of revenues have been addressed")
 note("rib", RIB, "Pending: a cash offer of €29 a share for RIB Software (construction software), about €1.4bn; in no figure here", "Cash offer of €29.00 per share", "Offer values 100% of RIB’s equity at approximately €1.4bn")
 note("impairment", E19, "2019 net income (€2,413M) is after €255M of restructuring costs and €411M of other operating costs, the loss on Pelco among them; the EPS used here, €5.32, is the company's adjusted "
      "figure without them (€4.33 diluted as reported)", "Restructuring costs (198) (255)", "Other operating income & expenses (103) (411)")

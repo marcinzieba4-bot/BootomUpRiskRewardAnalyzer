@@ -5784,7 +5784,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   -53% still sets BEAR on every date** (without it 7 classes and 30 tiers move); it leaves with the 2018 results. Margin objectives are steps in points on adjusted EBITA, before currency; words that contradict a range replace it
   (`margin_replaced`, July 2015); the 2017 sales ranges leave out Infrastructure, so they fill no field. The name is Schneider Electric SE from 2014-07-30. ECOMMERCE, STREAMING and ENERGY_TRANSITION are read like CLOUD: none applies.
   From February 2015 to October 2016 the releases are in DILA's folder `BWR`, not `ECO`; three results releases and the yearly accounts from 2014 come from se.com. Build in one `--weekly` run: split at a year's end it adds 2014-12-31.
-  Next: 2018 starts on 2018-01-01 (README, "SU 2014-2017", "Extending").
+  2018-2021 (209 dates, none refused; `gen_su_2018.py`): RICH 182, FAIR 14, CHEAP 13 (February to May 2019 and three dates of March and April 2020). EPS is the company's adjusted EPS throughout (2017 €4.26,
+  2018 €4.62 and €4.64 from March 2020, 2019 €5.32, 2020 €4.72); as reported 27 classes move. 2009 leaves BEAR on 2019-02-15. Objectives are group ranges, sales and margin both; the suspension of 2020-03-23
+  (`withdrawn`) voids February's until July, and no class depends on it. The Q3 2018 release is gone from se.com and DILA lacks July to 25 October 2018: the company's French slides stand in. EV and CRYPTO are read
+  like CLOUD: neither applies. Next: 2022 starts on 2022-01-03; 2021 results on 2022-02-17 (README, "SU 2018-2021", "Extending").
 <!-- SU notes end -->
 <!-- AIR notes start -->
   AIR (European Aeronautic Defence and Space Company EADS N.V. in these years, later Airbus; Euronext Paris: EAD, Yahoo AIR.PA, euros), the hundred-and-sixty-third ticker, sits in

@@ -154,7 +154,7 @@
  "summary": "SU (retrospective, 2020-10-16) ✕ AVOID — Ratio B infx (47.5% downside to Bear €57 / +-5.2% upside to Bull €103) | Adj composite 1.30 vs market 3.93: gap -2.63 [OVERVALUED] | +70% above the EPP floor €64 (12x FY20E €5.32) | Conservative 2-yr case: -16.8% total (-8.4%/yr) | At 20.4x FY20E the 15% hurdle price €144 sits above the BULL case; sales -16.7% in Q2 2020, forward revenues -10% to -7% (FY20 organic sales objective (first-half 2020 results release)); no disruption theme has dated evidence.",
  "sources": [
   {
-   "id": "SU130",
+   "id": "SU131",
    "published": "2020-03-18",
    "filed": "filed with the AMF 2020-03-17, no hour given, so used from the next trading day",
    "title": "Schneider Electric document d'enregistrement universel 2019",
@@ -162,7 +162,7 @@
    "supports": "accounts of 2018-2019, dividend, share prices"
   },
   {
-   "id": "SU128",
+   "id": "SU129",
    "published": "2020-02-20",
    "filed": "release of 2020-02-20, no hour given, so used from the next trading day",
    "title": "Schneider Electric 2019 annual results release",
@@ -210,7 +210,7 @@
    "supports": "2011 income statement, cash flow, shares"
   },
   {
-   "id": "SU129",
+   "id": "SU130",
    "published": "2020-02-20",
    "filed": "accounts published with the release of 2020-02-20, no hour given, so used from the next trading day",
    "title": "Schneider Electric consolidated accounts 2019",
@@ -218,7 +218,7 @@
    "supports": "2019 income statement, shares"
   },
   {
-   "id": "SU132",
+   "id": "SU133",
    "published": "2020-04-23",
    "filed": "release of 2020-04-23, no hour given, so used from the next trading day",
    "title": "Schneider Electric first-quarter 2020 revenue release",
@@ -226,7 +226,7 @@
    "supports": "Q1 2020 revenue, objectives still suspended"
   },
   {
-   "id": "SU134",
+   "id": "SU135",
    "published": "2020-07-29",
    "filed": "release of 2020-07-29, no hour given, so used from the next trading day",
    "title": "Schneider Electric first-half 2020 results release",
@@ -234,7 +234,7 @@
    "supports": "H1 2020 results, Q2 2020 revenue, 2020 objectives"
   },
   {
-   "id": "SU135",
+   "id": "SU136",
    "published": "2020-07-29",
    "filed": "accounts published with the release of 2020-07-29, no hour given, so used from the next trading day",
    "title": "Schneider Electric half-year financial report to 30 June 2020",
@@ -242,7 +242,7 @@
    "supports": "H1 2020 accounts"
   },
   {
-   "id": "SU131",
+   "id": "SU132",
    "published": "2020-03-23",
    "filed": "release of 2020-03-23, no hour given, so used from the next trading day",
    "title": "Schneider Electric release on Covid-19",
@@ -266,7 +266,7 @@
    "supports": "Q1 2018 revenue, 2018 objectives"
   },
   {
-   "id": "SU138",
+   "id": "SU139",
    "published": "2020-08-31",
    "filed": "release of 2020-08-31, no hour given, so used from the next trading day",
    "title": "Schneider Electric release on the completed purchase of Larsen & Toubro's electrical and automation business",
@@ -274,7 +274,7 @@
    "supports": "purchase closed"
   },
   {
-   "id": "SU133",
+   "id": "SU134",
    "published": "2020-07-10",
    "filed": "deposited with the register 2020-07-10, file stamped 14:00 on its publisher's server, public by that day's Paris close",
    "title": "Schneider Electric release on its completed offer for RIB Software",
@@ -282,7 +282,7 @@
    "supports": "offer completed"
   },
   {
-   "id": "SU137",
+   "id": "SU138",
    "published": "2020-08-25",
    "filed": "release of 2020-08-25, no hour given, so used from the next trading day",
    "title": "Schneider Electric release on AVEVA's proposed purchase of OSIsoft",
@@ -290,7 +290,7 @@
    "supports": "purchase proposed"
   },
   {
-   "id": "SU136",
+   "id": "SU137",
    "published": "2020-08-04",
    "filed": "release of 2020-08-04, no hour given, so used from the next trading day",
    "title": "Schneider Electric release on the completed purchase of ProLeiT",

@@ -21,7 +21,7 @@ METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro meth
                "derived from dated facts by frozen rules (retro/README.md); electrical-equipment signals")
 SOURCES = [
     {
-        "id": "SU130",
+        "id": "SU131",
         "published": "2020-03-18",
         "filed": "filed with the AMF 2020-03-17, no hour given, so used from the next trading day",
         "title": "Schneider Electric document d'enregistrement universel 2019",
@@ -29,7 +29,7 @@ SOURCES = [
         "supports": "accounts of 2018-2019, dividend, share prices"
     },
     {
-        "id": "SU128",
+        "id": "SU129",
         "published": "2020-02-20",
         "filed": "release of 2020-02-20, no hour given, so used from the next trading day",
         "title": "Schneider Electric 2019 annual results release",
@@ -77,7 +77,7 @@ SOURCES = [
         "supports": "2011 income statement, cash flow, shares"
     },
     {
-        "id": "SU129",
+        "id": "SU130",
         "published": "2020-02-20",
         "filed": "accounts published with the release of 2020-02-20, no hour given, so used from the next trading day",
         "title": "Schneider Electric consolidated accounts 2019",
@@ -85,7 +85,7 @@ SOURCES = [
         "supports": "2019 income statement, shares"
     },
     {
-        "id": "SU132",
+        "id": "SU133",
         "published": "2020-04-23",
         "filed": "release of 2020-04-23, no hour given, so used from the next trading day",
         "title": "Schneider Electric first-quarter 2020 revenue release",
@@ -93,7 +93,7 @@ SOURCES = [
         "supports": "Q1 2020 revenue, objectives still suspended"
     },
     {
-        "id": "SU134",
+        "id": "SU135",
         "published": "2020-07-29",
         "filed": "release of 2020-07-29, no hour given, so used from the next trading day",
         "title": "Schneider Electric first-half 2020 results release",
@@ -101,7 +101,7 @@ SOURCES = [
         "supports": "H1 2020 results, Q2 2020 revenue, 2020 objectives"
     },
     {
-        "id": "SU135",
+        "id": "SU136",
         "published": "2020-07-29",
         "filed": "accounts published with the release of 2020-07-29, no hour given, so used from the next trading day",
         "title": "Schneider Electric half-year financial report to 30 June 2020",
@@ -109,7 +109,7 @@ SOURCES = [
         "supports": "H1 2020 accounts"
     },
     {
-        "id": "SU139",
+        "id": "SU140",
         "published": "2020-10-22",
         "filed": "release of 2020-10-22, no hour given, so used from the next trading day",
         "title": "Schneider Electric third-quarter 2020 revenue release",
@@ -117,7 +117,7 @@ SOURCES = [
         "supports": "Q3 2020 revenue, 2020 objectives"
     },
     {
-        "id": "SU142",
+        "id": "SU143",
         "published": "2021-02-11",
         "filed": "release of 2021-02-11, no hour given, so used from the next trading day",
         "title": "Schneider Electric 2020 annual results release",
@@ -125,7 +125,7 @@ SOURCES = [
         "supports": "2020 results, adjusted EPS, Q4 2020 revenue, dividend, 2021 objectives"
     },
     {
-        "id": "SU143",
+        "id": "SU144",
         "published": "2021-02-11",
         "filed": "accounts published with the release of 2021-02-11, no hour given, so used from the next trading day",
         "title": "Schneider Electric consolidated accounts 2020",
@@ -149,7 +149,7 @@ SOURCES = [
         "supports": "Q1 2018 revenue, 2018 objectives"
     },
     {
-        "id": "SU144",
+        "id": "SU145",
         "published": "2021-03-03",
         "filed": "release of 2021-03-03, no hour given, so used from the next trading day",
         "title": "Schneider Electric release on its investment in Uplight",
@@ -205,7 +205,7 @@ VOL_52W_HIGH    = 130.70
 REF_LOW         = 67.28   # lowest close of the last 52 weeks, 2020-03-19
 REF_LOW_LABEL   = 'March'
 
-# ── FACTS: company history (SU130, SU128, SU108, SU87, SU76, SU57, SU51, SU129, vintage 2020-03-18, FY20 from SU142 (2021-02-11) (FY10 leaves: the ten fiscal years to the latest one)) ──
+# ── FACTS: company history (SU131, SU129, SU108, SU87, SU76, SU57, SU51, SU130, vintage 2020-03-18, FY20 from SU143 (2021-02-11) (FY10 leaves: the ten fiscal years to the latest one)) ──
 EPS_NORM      = {2011: 3.36, 2012: 3.73, 2013: 3.4, 2014: 3.51, 2015: 3.73, 2016: 3.8, 2017: 4.26, 2018: 4.64, 2019: 5.32, 2020: 4.72}   # diluted EPS as published, IFRS; 2012 and 2011 are the company's own EPS without its non-recurring goodwill write-downs (€3.73 and €3.36 a basic share, against €3.39 and €3.34 as reported before the 2013 change in pension accounting); 2014 to 2019 are the company's own adjusted EPS (€3.51, €3.73, €3.80, €4.26, €4.64 and €5.32 a basic share, against €3.37, €2.46, €3.09, €3.81, €4.16 and €4.33 diluted as reported; 2016 without the solar activities): without restructuring, integration and large acquisition costs, results of business sales, the write-down of Pelco in 2015 and the effects of tax changes; the company changed its definition with the 2019 results, which takes 2018 from €4.62 to €4.64 and leaves 2017 and before as they were; FY20 is the company's own adjusted EPS (€4.72 a basic share, against €3.81 diluted as reported): without restructuring costs and other operating items
 REVENUE_HIST  = {2011: 22.345, 2012: 23.946, 2013: 23.392, 2014: 24.939, 2015: 26.64, 2016: 24.459, 2017: 24.743, 2018: 25.72, 2019: 27.158, 2020: 25.159}   # sales (chiffre d'affaires), EUR bn
 SHARES_HIST   = {2011: 542.935, 2012: 547.698, 2013: 555.316, 2014: 576.946, 2015: 572.015, 2016: 566.946, 2017: 564.371, 2018: 560.587, 2019: 557.516, 2020: 557.586}   # average diluted shares, millions
@@ -217,7 +217,7 @@ CONS_DIVIDEND = 2.60   # the dividend for 2020 proposed to the shareholders
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Guided year EBITA margin step'
 
-# ── FACTS: latest print (SU142, published 2021-02-11) and FY21 guide ──
+# ── FACTS: latest print (SU143, published 2021-02-11) and FY21 guide ──
 LATEST          = {'quarter': 'Q4 2020', 'release': 'Feb 11, annual results', 'sales_b': 7.126, 'sales_pct': -2.5, 'org_pct': 0.8, 'period': 'FY 2020', 'ebita_margin': 13.1, 'ebita_margin_bp': -5.6, 'eps': 4.72, 'eps_prior': 5.32, 'eps_pct': -11.3, 'cf_m': 3651.0, 'cf_prior_m': 4012.0, 'cf_pct': -9.0}
 PREV_SALES      = (-2.8, 'Q3 2020')
 EPP_TODAY_EPS   = 4.72   # FY2021E: no EPS objective, FY20's €4.72 stands

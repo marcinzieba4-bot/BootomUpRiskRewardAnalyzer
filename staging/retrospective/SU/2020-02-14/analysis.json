@@ -258,6 +258,14 @@
    "supports": "Q3 2019 revenue, 2019 objectives"
   },
   {
+   "id": "SU127",
+   "published": "2019-12-05",
+   "filed": "release of 2019-12-05, no hour given, so used from the next trading day",
+   "title": "Schneider Electric release on the planned sale of Converse Energy Projects",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "agreement to sell"
+  },
+  {
    "id": "SU112",
    "published": "2018-04-19",
    "filed": "release of 2018-04-19, no hour given, so used from the next trading day",
@@ -274,7 +282,7 @@
    "supports": "approval"
   },
   {
-   "id": "SU127",
+   "id": "SU128",
    "published": "2020-02-13",
    "filed": "release of 2020-02-13, no hour given, so used from the next trading day",
    "title": "Schneider Electric release on its planned offer for RIB Software",

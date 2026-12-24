@@ -125,6 +125,14 @@ SOURCES = [
         "supports": "Q3 2019 revenue, 2019 objectives"
     },
     {
+        "id": "SU127",
+        "published": "2019-12-05",
+        "filed": "release of 2019-12-05, no hour given, so used from the next trading day",
+        "title": "Schneider Electric release on the planned sale of Converse Energy Projects",
+        "url": "https://www.info-financiere.gouv.fr/",
+        "supports": "agreement to sell"
+    },
+    {
         "id": "SU112",
         "published": "2018-04-19",
         "filed": "release of 2018-04-19, no hour given, so used from the next trading day",
@@ -141,7 +149,7 @@ SOURCES = [
         "supports": "approval"
     },
     {
-        "id": "SU127",
+        "id": "SU128",
         "published": "2020-02-13",
         "filed": "release of 2020-02-13, no hour given, so used from the next trading day",
         "title": "Schneider Electric release on its planned offer for RIB Software",
@@ -228,7 +236,7 @@ NEXT_PRINT      = 'Q4 2019 print (annual results, 20 February)'
 SHARE_GAIN_TEXT = 'Franchise: FY18 sales +3.9%, EBITA +6.7%, EPS +8.5%; Asia-Pacific 29% of sales; H1 2019 EBITA margin 11.46% (-167.6bp)'
 BALANCE_TEXT    = 'FY18 year-end net debt €5.14B, FY18 operating cash flow €3.40B, free cash flow €2.10B, dividend €2.35 a year'
 VOLUMES_TEXT    = 'Sales in Q3 2019: organic sales +3.1% in the quarter as stated (comparable structure and exchange rates); +4.2% as reported'
-DATED_NOTES     = ["First-half 2019 net income (€993M) is after €346M of other operating costs, the loss on Pelco among them; the half-year EPS used here, €2.27, is the company's adjusted figure (€1.79 basic as reported)", 'Of the €1.5bn to €2.0bn of sales under review about €0.3bn is gone: Pelco and a U.S. panels business; their loss is in the first-half 2019 results', 'AVEVA (majority-owned, consolidated since March 2018) now counts in organic growth', 'ASCO Power Technologies is consolidated from November 2017: organic growth leaves it out for its first twelve months, reported growth holds it', '2016 is restated without the solar activities, which passed to the equity method: sales €24,459M instead of €24,693M, adjusted EPS €3.80 instead of €3.77', '€829M of shares were bought back in 2018; a new programme of €1.5bn to €2.0bn runs over 2019 to 2021', 'IGE+XAO (software for electrical design) is consolidated from February 2018: organic growth leaves it out for its first twelve months, reported growth holds it', "Pending: the Indian competition authority has approved the purchase of Larsen & Toubro's electrical and automation business; closing is expected to take several months; in no figure here", 'Pending: a cash offer of €29 a share for RIB Software (construction software), about €1.4bn; in no figure here']
+DATED_NOTES     = ["First-half 2019 net income (€993M) is after €346M of other operating costs, the loss on Pelco among them; the half-year EPS used here, €2.27, is the company's adjusted figure (€1.79 basic as reported)", 'Pending: Converse Energy Projects (€0.1bn of sales) is to be sold to Vinci Energies; with it €0.5bn of the €1.5bn to €2.0bn of sales under review is addressed; in no figure here', 'AVEVA (majority-owned, consolidated since March 2018) now counts in organic growth', 'ASCO Power Technologies is consolidated from November 2017: organic growth leaves it out for its first twelve months, reported growth holds it', '2016 is restated without the solar activities, which passed to the equity method: sales €24,459M instead of €24,693M, adjusted EPS €3.80 instead of €3.77', '€829M of shares were bought back in 2018; a new programme of €1.5bn to €2.0bn runs over 2019 to 2021', 'IGE+XAO (software for electrical design) is consolidated from February 2018: organic growth leaves it out for its first twelve months, reported growth holds it', "Pending: the Indian competition authority has approved the purchase of Larsen & Toubro's electrical and automation business; closing is expected to take several months; in no figure here", 'Pending: a cash offer of €29 a share for RIB Software (construction software), about €1.4bn; in no figure here']
 CAPITAL_RETURN  = 'dividend €2.35 a year'
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = 'Disruption theme: none live'

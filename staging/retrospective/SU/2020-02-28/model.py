@@ -125,7 +125,7 @@ SOURCES = [
         "supports": "Q3 2019 revenue, 2019 objectives"
     },
     {
-        "id": "SU128",
+        "id": "SU129",
         "published": "2020-02-20",
         "filed": "release of 2020-02-20, no hour given, so used from the next trading day",
         "title": "Schneider Electric 2019 annual results release",
@@ -133,7 +133,7 @@ SOURCES = [
         "supports": "2019 results, adjusted EPS, Q4 2019 revenue, dividend, 2020 objectives"
     },
     {
-        "id": "SU129",
+        "id": "SU130",
         "published": "2020-02-20",
         "filed": "accounts published with the release of 2020-02-20, no hour given, so used from the next trading day",
         "title": "Schneider Electric consolidated accounts 2019",
@@ -157,7 +157,7 @@ SOURCES = [
         "supports": "approval"
     },
     {
-        "id": "SU127",
+        "id": "SU128",
         "published": "2020-02-13",
         "filed": "release of 2020-02-13, no hour given, so used from the next trading day",
         "title": "Schneider Electric release on its planned offer for RIB Software",
@@ -213,7 +213,7 @@ VOL_52W_HIGH    = 105.50
 REF_LOW         = 67.60   # lowest close of the last 52 weeks, 2019-03-08
 REF_LOW_LABEL   = 'March'
 
-# ── FACTS: company history (SU119, SU117, SU108, SU87, SU76, SU57, SU51, SU42, SU118, vintage 2019-03-19, FY19 from SU128 (2020-02-20) (FY09 leaves: the ten fiscal years to the latest one)) ──
+# ── FACTS: company history (SU119, SU117, SU108, SU87, SU76, SU57, SU51, SU42, SU118, vintage 2019-03-19, FY19 from SU129 (2020-02-20) (FY09 leaves: the ten fiscal years to the latest one)) ──
 EPS_NORM      = {2010: 3.28, 2011: 3.36, 2012: 3.73, 2013: 3.4, 2014: 3.51, 2015: 3.73, 2016: 3.8, 2017: 4.26, 2018: 4.62, 2019: 5.32}   # diluted EPS as published, IFRS; 2009 as restated for acquisition costs and a French tax booked as income tax (€3.31 on the shares of that time, first published at €3.43); 2012 and 2011 are the company's own EPS without its non-recurring goodwill write-downs (€3.73 and €3.36 a basic share, against €3.39 and €3.34 as reported before the 2013 change in pension accounting); 2014 to 2018 are the company's own adjusted EPS (€3.51, €3.73, €3.80, €4.26 and €4.62 a basic share, against €3.37, €2.46, €3.09, €3.81 and €4.16 diluted as reported; 2016 without the solar activities): without restructuring, integration and large acquisition costs, results of business sales, the write-down of Pelco in 2015 and the effects of tax changes; per share ÷2 for the two-for-one split effective 2011-09-02 (SU47) on FY09, as first published; FY19 is the company's own adjusted EPS (€5.32 a basic share, against €4.33 diluted as reported), on the definition it changed with these results (2018 would be €4.64 on it): without restructuring costs and other operating items such as the loss on Pelco
 REVENUE_HIST  = {2010: 19.58, 2011: 22.345, 2012: 23.946, 2013: 23.392, 2014: 24.939, 2015: 26.64, 2016: 24.459, 2017: 24.743, 2018: 25.72, 2019: 27.158}   # sales (chiffre d'affaires), EUR bn
 SHARES_HIST   = {2010: 525.15, 2011: 542.935, 2012: 547.698, 2013: 555.316, 2014: 576.946, 2015: 572.015, 2016: 566.946, 2017: 564.371, 2018: 560.587, 2019: 557.516}   # average diluted shares, millions
@@ -225,7 +225,7 @@ CONS_DIVIDEND = 2.55   # the dividend for 2019 proposed to the shareholders
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Guided year EBITA margin step'
 
-# ── FACTS: latest print (SU128, published 2020-02-20) and FY20 guide ──
+# ── FACTS: latest print (SU129, published 2020-02-20) and FY20 guide ──
 LATEST          = {'quarter': 'Q4 2019', 'release': 'Feb 20, annual results', 'sales_b': 7.31, 'sales_pct': 4.0, 'org_pct': 3.0, 'period': 'FY 2019', 'ebita_margin': 13.15, 'ebita_margin_bp': -73.9, 'eps': 5.32, 'eps_prior': 4.64, 'eps_pct': 14.7, 'cf_m': 4012.0, 'cf_prior_m': 3405.0, 'cf_pct': 17.8}
 PREV_SALES      = (4.2, 'Q3 2019')
 EPP_TODAY_EPS   = 5.32   # FY2020E: no EPS objective, FY19's €5.32 stands

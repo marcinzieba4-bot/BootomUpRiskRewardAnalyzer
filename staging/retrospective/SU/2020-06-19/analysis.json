@@ -154,7 +154,7 @@
  "summary": "SU (retrospective, 2020-06-19) ✕ AVOID — Ratio B 6.21x (40.5% downside to Bear €57 / +6.5% upside to Bull €102) | Adj composite 1.80 vs market 3.77: gap -1.97 [OVERVALUED] | +50% above the EPP floor €64 (12x FY20E €5.32) | Conservative 2-yr case: -11.2% total (-5.6%/yr) | At 18.0x FY20E the 15% hurdle price €127 sits above the BULL case; sales -7.6% in Q1 2020, forward revenues -6.4% (no FY20 sales objective as a range or figure, Q1 2020 organic sales growth); no disruption theme has dated evidence.",
  "sources": [
   {
-   "id": "SU130",
+   "id": "SU131",
    "published": "2020-03-18",
    "filed": "filed with the AMF 2020-03-17, no hour given, so used from the next trading day",
    "title": "Schneider Electric document d'enregistrement universel 2019",
@@ -162,7 +162,7 @@
    "supports": "accounts of 2018-2019, dividend, share prices"
   },
   {
-   "id": "SU128",
+   "id": "SU129",
    "published": "2020-02-20",
    "filed": "release of 2020-02-20, no hour given, so used from the next trading day",
    "title": "Schneider Electric 2019 annual results release",
@@ -210,7 +210,7 @@
    "supports": "2011 income statement, cash flow, shares"
   },
   {
-   "id": "SU129",
+   "id": "SU130",
    "published": "2020-02-20",
    "filed": "accounts published with the release of 2020-02-20, no hour given, so used from the next trading day",
    "title": "Schneider Electric consolidated accounts 2019",
@@ -218,7 +218,7 @@
    "supports": "2019 income statement, shares"
   },
   {
-   "id": "SU132",
+   "id": "SU133",
    "published": "2020-04-23",
    "filed": "release of 2020-04-23, no hour given, so used from the next trading day",
    "title": "Schneider Electric first-quarter 2020 revenue release",
@@ -226,7 +226,7 @@
    "supports": "Q1 2020 revenue, objectives still suspended"
   },
   {
-   "id": "SU131",
+   "id": "SU132",
    "published": "2020-03-23",
    "filed": "release of 2020-03-23, no hour given, so used from the next trading day",
    "title": "Schneider Electric release on Covid-19",
@@ -258,7 +258,7 @@
    "supports": "approval"
   },
   {
-   "id": "SU127",
+   "id": "SU128",
    "published": "2020-02-13",
    "filed": "release of 2020-02-13, no hour given, so used from the next trading day",
    "title": "Schneider Electric release on its planned offer for RIB Software",

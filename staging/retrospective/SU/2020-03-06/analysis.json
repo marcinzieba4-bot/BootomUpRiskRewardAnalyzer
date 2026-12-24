@@ -258,7 +258,7 @@
    "supports": "Q3 2019 revenue, 2019 objectives"
   },
   {
-   "id": "SU128",
+   "id": "SU129",
    "published": "2020-02-20",
    "filed": "release of 2020-02-20, no hour given, so used from the next trading day",
    "title": "Schneider Electric 2019 annual results release",
@@ -266,7 +266,7 @@
    "supports": "2019 results, adjusted EPS, Q4 2019 revenue, dividend, 2020 objectives"
   },
   {
-   "id": "SU129",
+   "id": "SU130",
    "published": "2020-02-20",
    "filed": "accounts published with the release of 2020-02-20, no hour given, so used from the next trading day",
    "title": "Schneider Electric consolidated accounts 2019",
@@ -290,7 +290,7 @@
    "supports": "approval"
   },
   {
-   "id": "SU127",
+   "id": "SU128",
    "published": "2020-02-13",
    "filed": "release of 2020-02-13, no hour given, so used from the next trading day",
    "title": "Schneider Electric release on its planned offer for RIB Software",

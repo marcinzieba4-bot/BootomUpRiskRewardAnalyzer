@@ -154,7 +154,7 @@
  "summary": "SU (retrospective, 2021-06-04) ✕ AVOID — Ratio B infx (63.3% downside to Bear €48 / +-12.7% upside to Bull €114) | Adj composite 2.45 vs market 3.93: gap -1.48 [OVERVALUED] | +113% above the EPP floor €61 (13x FY21E €4.72) | Conservative 2-yr case: -21.0% total (-10.5%/yr) | At 27.7x FY21E the 15% hurdle price €173 sits above the BULL case; sales +11.9% in Q1 2021, forward revenues +8-11% (FY21 organic sales objective (first-quarter 2021 revenue release)); no disruption theme has dated evidence.",
  "sources": [
   {
-   "id": "SU146",
+   "id": "SU147",
    "published": "2021-03-24",
    "filed": "filed with the AMF and announced 2021-03-23, no hour given, so used from the next trading day",
    "title": "Schneider Electric document d'enregistrement universel 2020",
@@ -162,7 +162,7 @@
    "supports": "accounts of 2019-2020, dividend, share prices"
   },
   {
-   "id": "SU142",
+   "id": "SU143",
    "published": "2021-02-11",
    "filed": "release of 2021-02-11, no hour given, so used from the next trading day",
    "title": "Schneider Electric 2020 annual results release",
@@ -170,7 +170,7 @@
    "supports": "2020 results, adjusted EPS, Q4 2020 revenue, dividend, 2021 objectives"
   },
   {
-   "id": "SU128",
+   "id": "SU129",
    "published": "2020-02-20",
    "filed": "release of 2020-02-20, no hour given, so used from the next trading day",
    "title": "Schneider Electric 2019 annual results release",
@@ -210,7 +210,7 @@
    "supports": "2012 income statement, cash flow, shares"
   },
   {
-   "id": "SU143",
+   "id": "SU144",
    "published": "2021-02-11",
    "filed": "accounts published with the release of 2021-02-11, no hour given, so used from the next trading day",
    "title": "Schneider Electric consolidated accounts 2020",
@@ -218,7 +218,7 @@
    "supports": "2020 income statement, shares"
   },
   {
-   "id": "SU147",
+   "id": "SU148",
    "published": "2021-04-27",
    "filed": "release of 2021-04-27, no hour given, so used from the next trading day",
    "title": "Schneider Electric first-quarter 2021 revenue release",
@@ -234,7 +234,7 @@
    "supports": "H1 2019 results, Q2 2019 revenue, 2019 objectives"
   },
   {
-   "id": "SU139",
+   "id": "SU140",
    "published": "2020-10-22",
    "filed": "release of 2020-10-22, no hour given, so used from the next trading day",
    "title": "Schneider Electric third-quarter 2020 revenue release",
@@ -242,7 +242,7 @@
    "supports": "Q3 2020 revenue, 2020 objectives"
   },
   {
-   "id": "SU145",
+   "id": "SU146",
    "published": "2021-03-19",
    "filed": "deposited with the register 2021-03-19, file stamped 09:00 on its publisher's server, public by that day's Paris close",
    "title": "Schneider Electric release on AVEVA's completed purchase of OSIsoft",
@@ -250,7 +250,7 @@
    "supports": "purchase closed"
   },
   {
-   "id": "SU144",
+   "id": "SU145",
    "published": "2021-03-03",
    "filed": "release of 2021-03-03, no hour given, so used from the next trading day",
    "title": "Schneider Electric release on its investment in Uplight",
