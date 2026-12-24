@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $347.03 | Deere & Company, Q4 and full-year FY2021 results | 2.65 | +0.77 | 1.25x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +14.0% | +9.1pp | +14.6% | ✓ |
 | 2021-12-23 | $349.22 | Deere & Company, Q4 and full-year FY2021 results | 2.65 | +0.72 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +16.3% | +12.9pp | +13.7% | ✓ |
 | 2021-12-31 | $342.89 | Deere & Company, Q4 and full-year FY2021 results | 2.65 | +0.84 | 1.20x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +19.5% | +16.7pp | +15.6% | ✓ |
+| 2022-01-07 | $378.65 | Deere & Company, Q4 and full-year FY2021 results | 2.65 | +0.37 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +7.2% | +4.0pp | +4.6% | ✓ |
+| 2022-01-14 | $379.56 | Deere & Company, Q4 and full-year FY2021 results | 2.65 | +0.36 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +4.4% | -0.9pp | +4.1% | ✓ |
+| 2022-01-21 | $364.28 | Deere & Company, Q4 and full-year FY2021 results | 2.65 | +0.53 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +7.8% | -5.3pp | +8.3% | ✓ |
+| 2022-01-28 | $373.79 | Deere & Company, Q4 and full-year FY2021 results | 2.65 | +0.42 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +7.9% | -5.3pp | +5.4% | ✓ |
+| 2022-02-04 | $369.49 | Deere & Company, Q4 and full-year FY2021 results | 2.65 | +0.47 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +8.9% | -4.1pp | +6.5% | ✓ |
+| 2022-02-11 | $392.67 | Deere & Company, Q4 and full-year FY2021 results | 2.65 | +0.23 | 1.90x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -0.4% | -17.1pp | +0.1% | ✗ |
+| 2022-02-18 | $369.10 | Deere & Company, Q1 FY2022 results | 2.00 | -0.69 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +0.4% | -17.6pp | +6.3% | ✓ |
+| 2022-02-25 | $346.98 | Deere & Company, Q1 FY2022 results | 2.00 | -0.38 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.9% | -11.0pp | +12.8% | ✓ |
+| 2022-03-04 | $390.07 | Deere & Company, Q1 FY2022 results | 2.00 | -0.89 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.1% | -25.6pp | -0.0% | ✓ |
+| 2022-03-11 | $389.48 | Deere & Company, Q1 FY2022 results | 2.00 | -0.89 | 3.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.2% | -26.0pp | -0.1% | ✓ |
+| 2022-03-18 | $413.15 | Deere & Company, Q1 FY2022 results | 2.00 | -1.13 | 5.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.4% | -22.7pp | -5.9% | ✓ |
+| 2022-03-25 | $436.45 | Deere & Company, Q1 FY2022 results | 2.00 | -1.23 | 9.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.6% | -24.3pp | -10.9% | ✓ |
+| 2022-04-01 | $416.80 | Deere & Company, Q1 FY2022 results | 2.00 | -1.14 | 5.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.6% | -18.8pp | -6.7% | ✓ |
+| 2022-04-08 | $418.30 | Deere & Company, Q1 FY2022 results | 2.00 | -1.15 | 5.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.6% | -18.2pp | -6.9% | ✓ |
+| 2022-04-14 | $436.75 | Deere & Company, Q1 FY2022 results | 2.00 | -1.23 | 9.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.7% | -26.4pp | -10.8% | ✓ |
+| 2022-04-22 | $403.57 | Deere & Company, Q1 FY2022 results | 2.00 | -0.97 | 4.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.6% | -18.8pp | -3.4% | ✓ |
+| 2022-04-29 | $377.55 | Deere & Company, Q1 FY2022 results | 2.00 | -0.76 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.9% | -18.1pp | +3.4% | ✓ |
+| 2022-05-06 | $377.46 | Deere & Company, Q1 FY2022 results | 2.00 | -0.76 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +9.2% | -19.6pp | +3.5% | ✓ |
+| 2022-05-13 | $366.69 | Deere & Company, Q1 FY2022 results | 2.00 | -0.62 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.1% | -18.9pp | +6.7% | ✓ |
+| 2022-05-20 | $313.31 | Deere & Company, Q2 FY2022 results | 2.15 | +0.51 | 1.08x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +28.2% | -11.2pp | +25.0% | ✗ |
+| 2022-05-27 | $360.73 | Deere & Company, Q2 FY2022 results | 2.15 | -0.01 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +6.8% | -23.9pp | +8.8% | ✓ |
+| 2022-06-03 | $361.00 | Deere & Company, Q2 FY2022 results | 2.15 | -0.01 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +4.8% | -27.0pp | +8.7% | ✓ |
+| 2022-06-10 | $335.23 | Deere & Company, Q2 FY2022 results | 2.15 | +0.28 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.9% | -27.9pp | +17.0% | ✗ |
+| 2022-06-17 | $322.72 | Deere & Company, Q2 FY2022 results | 2.15 | +0.43 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +20.7% | -32.0pp | +21.4% | ✗ |
+| 2022-06-24 | $310.87 | Deere & Company, Q2 FY2022 results | 2.15 | +0.54 | 1.06x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +24.9% | -17.6pp | +25.9% | ✗ |
+| 2022-07-01 | $301.63 | Deere & Company, Q2 FY2022 results | 2.15 | +0.59 | 0.97x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +23.2% | -23.4pp | +29.5% | ✗ |
+| 2022-07-08 | $304.64 | Deere & Company, Q2 FY2022 results | 2.15 | +0.57 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.0% | -26.3pp | +28.0% | ✗ |
+| 2022-07-15 | $297.70 | Deere & Company, Q2 FY2022 results | 2.15 | +0.62 | 0.93x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.4% | -20.9pp | +30.6% | ✗ |
+| 2022-07-22 | $312.26 | Deere & Company, Q2 FY2022 results | 2.15 | +0.53 | 1.07x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +24.8% | -18.9pp | +24.2% | ✗ |
+| 2022-07-29 | $343.18 | Deere & Company, Q2 FY2022 results | 2.15 | +0.19 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.9% | -22.6pp | +12.7% | ✗ |
+| 2022-08-05 | $343.31 | Deere & Company, Q2 FY2022 results | 2.15 | +0.19 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +3.5% | -24.8pp | +12.2% | ✗ |
+| 2022-08-12 | $368.16 | Deere & Company, Q2 FY2022 results | 2.15 | -0.10 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -3.4% | -31.4pp | +4.2% | ✓ |
+| 2022-08-19 | $369.66 | Deere & Company, Q3 FY2022 results | 2.15 | +0.51 | 0.94x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +3.7% | -32.0pp | +3.5% | ✗ |
+| 2022-08-26 | $379.38 | Deere & Company, Q3 FY2022 results | 2.15 | +0.43 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +3.8% | -37.9pp | +0.8% | ✗ |
+| 2022-09-02 | $362.22 | Deere & Company, Q3 FY2022 results | 2.15 | +0.56 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.4% | -37.7pp | +5.4% | ✗ |
+| 2022-09-09 | $372.25 | Deere & Company, Q3 FY2022 results | 2.15 | +0.49 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +6.9% | -30.8pp | +2.4% | ✗ |
+| 2022-09-16 | $354.50 | Deere & Company, Q3 FY2022 results | 2.15 | +0.62 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +14.3% | -34.7pp | +7.5% | ✗ |
+| 2022-09-23 | $334.22 | Deere & Company, Q3 FY2022 results | 2.15 | +0.74 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.5% | -33.0pp | +14.1% | ✗ |
+| 2022-09-30 | $333.89 | Deere & Company, Q3 FY2022 results | 2.15 | +0.74 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.3% | -36.2pp | +14.4% | ✗ |
+| 2022-10-07 | $356.15 | Deere & Company, Q3 FY2022 results | 2.15 | +0.62 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +17.1% | -43.2pp | +7.4% | ✗ |
+| 2022-10-14 | $357.14 | Deere & Company, Q3 FY2022 results | 2.15 | +0.61 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +17.2% | -49.9pp | +7.2% | ✗ |
+| 2022-10-21 | $383.06 | Deere & Company, Q3 FY2022 results | 2.15 | +0.41 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +9.1% | -50.4pp | +0.1% | ✗ |
+| 2022-10-28 | $396.85 | Deere & Company, Q3 FY2022 results | 2.15 | +0.20 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.7% | -46.1pp | -3.2% | ✗ |
+| 2022-11-04 | $395.09 | Deere & Company, Q3 FY2022 results | 2.15 | +0.21 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +4.4% | -50.6pp | -2.6% | ✗ |
+| 2022-11-11 | $406.03 | Deere & Company, Q3 FY2022 results | 2.15 | +0.11 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +1.9% | -51.8pp | -5.1% | ✗ |
+| 2022-11-18 | $414.26 | Deere & Company, Q3 FY2022 results | 2.15 | +0.02 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +0.3% | -51.6pp | -6.9% | ✗ |
+| 2022-11-25 | $441.47 | Deere & Company, Q4 and full-year FY2022 results | 2.80 | +1.35 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.3% | -44.6pp | -12.4% | ✗ |
+| 2022-12-02 | $445.61 | Deere & Company, Q4 and full-year FY2022 results | 2.80 | +1.34 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.3% | -45.3pp | -12.8% | ✗ |
+| 2022-12-09 | $434.81 | Deere & Company, Q4 and full-year FY2022 results | 2.80 | +1.40 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.9% | -51.3pp | -10.2% | ✗ |
+| 2022-12-16 | $431.09 | Deere & Company, Q4 and full-year FY2022 results | 2.80 | +1.43 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.2% | -57.1pp | -9.2% | ✗ |
+| 2022-12-23 | $436.93 | Deere & Company, Q4 and full-year FY2022 results | 2.80 | +1.39 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.5% | -57.4pp | -10.2% | ✗ |
+| 2022-12-30 | $428.76 | Deere & Company, Q4 and full-year FY2022 results | 2.80 | +1.43 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.3% | -56.1pp | -8.4% | ✗ |
+| 2023-01-06 | $426.47 | Deere & Company, Q4 and full-year FY2022 results | 2.80 | +1.45 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.7% | -56.3pp | -7.8% | ✗ |
+| 2023-01-13 | $439.63 | Deere & Company, Q4 and full-year FY2022 results | 2.80 | +1.38 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.4% | -49.0pp | -10.5% | ✗ |
+| 2023-01-20 | $410.60 | Deere & Company, Q4 and full-year FY2022 results | 2.80 | +1.53 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.7% | -40.7pp | -3.9% | ✗ |
+| 2023-01-27 | $418.18 | Deere & Company, Q4 and full-year FY2022 results | 2.80 | +1.49 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.5% | -32.6pp | -5.2% | ✗ |
+| 2023-02-03 | $406.06 | Deere & Company, Q4 and full-year FY2022 results | 2.80 | +1.55 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.8% | -30.5pp | -2.0% | ✗ |
+| 2023-02-10 | $417.79 | Deere & Company, Q4 and full-year FY2022 results | 2.80 | +1.49 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.2% | -36.4pp | -4.4% | ✗ |
+| 2023-02-17 | $433.31 | Deere & Company, Q1 FY2023 results | 3.10 | +1.83 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.4% | -39.6pp | -7.4% | ✗ |
+| 2023-02-24 | $417.42 | Deere & Company, Q1 FY2023 results | 3.10 | +1.87 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.8% | -35.3pp | -3.3% | ✗ |
+| 2023-03-03 | $430.28 | Deere & Company, Q1 FY2023 results | 3.10 | +1.84 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.9% | -36.9pp | -5.6% | ✗ |
+| 2023-03-10 | $395.93 | Deere & Company, Q1 FY2023 results | 3.10 | +1.93 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.3% | -22.5pp | +3.1% | ✗ |
+| 2023-03-17 | $385.50 | Deere & Company, Q1 FY2023 results | 3.10 | +1.95 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.1% | -20.5pp | +6.4% | ✗ |
+| 2023-03-24 | $386.50 | Deere & Company, Q1 FY2023 results | 3.10 | +1.95 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.1% | -21.5pp | +6.6% | ✗ |
+| 2023-03-31 | $412.88 | Deere & Company, Q1 FY2023 results | 3.10 | +1.89 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.1% | -24.0pp | +0.0% | ✗ |
+| 2023-04-06 | $369.65 | Deere & Company, Q1 FY2023 results | 3.10 | +1.98 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.5% | -7.4pp | +12.0% | ✗ |
+| 2023-04-14 | $387.77 | Deere & Company, Q1 FY2023 results | 3.10 | +1.95 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.6% | -10.4pp | +7.0% | ✗ |
+| 2023-04-21 | $386.70 | Deere & Company, Q1 FY2023 results | 3.10 | +1.95 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.2% | -10.8pp | +7.5% | ✗ |
+| 2023-04-28 | $378.02 | Deere & Company, Q1 FY2023 results | 3.10 | +1.97 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.8% | -10.9pp | +10.3% | ✗ |
+| 2023-05-05 | $381.09 | Deere & Company, Q1 FY2023 results | 3.10 | +1.96 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.4% | -10.5pp | +9.9% | ✗ |
+| 2023-05-12 | $373.98 | Deere & Company, Q1 FY2023 results | 3.10 | +1.97 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.7% | -9.4pp | +12.4% | ✓ |
+| 2023-05-19 | $363.55 | Deere & Company, Q2 FY2023 results | 2.80 | +1.93 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.0% | +3.5pp | +16.2% | ✓ |
+| 2023-05-26 | $357.21 | Deere & Company, Q2 FY2023 results | 2.80 | +1.94 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.1% | +4.9pp | +18.9% | ✓ |
+| 2023-06-02 | $371.07 | Deere & Company, Q2 FY2023 results | 2.80 | +1.92 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.0% | -1.7pp | +15.1% | ✓ |
+| 2023-06-09 | $378.87 | Deere & Company, Q2 FY2023 results | 2.80 | +1.90 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.8% | -1.9pp | +13.5% | ✓ |
+| 2023-06-16 | $407.63 | Deere & Company, Q2 FY2023 results | 2.80 | +1.65 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.5% | -8.4pp | +6.2% | ✗ |
+| 2023-06-23 | $404.45 | Deere & Company, Q2 FY2023 results | 2.80 | +1.65 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.0% | -11.8pp | +7.6% | ✗ |
+| 2023-06-30 | $405.19 | Deere & Company, Q2 FY2023 results | 2.80 | +1.65 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.5% | -14.1pp | +8.1% | ✗ |
+| 2023-07-07 | $405.28 | Deere & Company, Q2 FY2023 results | 2.80 | +1.65 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.9% | -15.8pp | +8.7% | ✗ |
+| 2023-07-14 | $414.61 | Deere & Company, Q2 FY2023 results | 2.80 | +1.63 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.3% | -16.8pp | +7.0% | ✗ |
+| 2023-07-21 | $436.93 | Deere & Company, Q2 FY2023 results | 2.80 | +1.57 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.3% | -25.8pp | +2.1% | ✗ |
+| 2023-07-28 | $427.11 | Deere & Company, Q2 FY2023 results | 2.80 | +1.60 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.4% | -20.1pp | +5.1% | ✗ |
+| 2023-08-04 | $424.04 | Deere & Company, Q2 FY2023 results | 2.80 | +1.62 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.3% | -21.1pp | +6.5% | ✗ |
+| 2023-08-11 | $435.07 | Deere & Company, Q2 FY2023 results | 2.80 | +1.59 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.3% | -26.5pp | +4.6% | ✗ |
+| 2023-08-18 | $397.02 | Deere & Company, Q3 FY2023 results | 2.80 | +1.65 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.7% | -23.8pp | +15.3% | ✗ |
+| 2023-08-25 | $390.21 | Deere & Company, Q3 FY2023 results | 2.80 | +1.67 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.1% | -21.1pp | +17.9% | ✗ |
+| 2023-09-01 | $418.90 | Deere & Company, Q3 FY2023 results | 2.80 | +1.38 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.1% | -28.9pp | +10.3% | ✗ |
+| 2023-09-08 | $399.66 | Deere & Company, Q3 FY2023 results | 2.80 | +1.64 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.5% | -25.3pp | +16.0% | ✗ |
+| 2023-09-15 | $412.11 | Deere & Company, Q3 FY2023 results | 2.80 | +1.40 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.8% | -35.1pp | +12.9% | ✗ |
+| 2023-09-22 | $380.87 | Deere & Company, Q3 FY2023 results | 2.80 | +1.70 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.3% | -31.9pp | +22.5% | ✗ |
+| 2023-09-29 | $377.38 | Deere & Company, Q3 FY2023 results | 2.80 | +1.71 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.2% | -32.4pp | +23.9% | ✗ |
+| 2023-10-06 | $378.54 | Deere & Company, Q3 FY2023 results | 2.80 | +1.70 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.1% | -35.6pp | +23.8% | ✗ |
+| 2023-10-13 | $380.66 | Deere & Company, Q3 FY2023 results | 2.80 | +1.70 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.6% | -38.4pp | +23.3% | ✗ |
+| 2023-10-20 | $375.15 | Deere & Company, Q3 FY2023 results | 2.80 | +1.71 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.6% | -36.2pp | +25.4% | ✗ |
+| 2023-10-27 | $361.15 | Deere & Company, Q3 FY2023 results | 2.80 | +1.75 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.8% | -34.5pp | +30.6% | ✓ |
+| 2023-11-03 | $382.20 | Deere & Company, Q3 FY2023 results | 2.80 | +1.69 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.1% | -36.4pp | +23.7% | ✗ |
+| 2023-11-10 | $373.99 | Deere & Company, Q3 FY2023 results | 2.80 | +1.72 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +30.2% | -27.7pp | +26.8% | ✗ |
+| 2023-11-17 | $384.15 | Deere & Company, Q3 FY2023 results | 2.80 | +1.69 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.1% | -23.7pp | +23.9% | ✗ |
+| 2023-11-24 | $370.19 | Deere & Company, Q4 and full-year FY2023 results | 2.30 | +0.30 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +35.0% | -15.1pp | +28.9% | ✓ |
+| 2023-12-01 | $368.81 | Deere & Company, Q4 and full-year FY2023 results | 2.30 | +0.30 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +30.3% | -21.0pp | +29.4% | ✗ |
+| 2023-12-08 | $363.67 | Deere & Company, Q4 and full-year FY2023 results | 2.30 | +0.34 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.6% | -20.0pp | +31.3% | ✗ |
+| 2023-12-15 | $386.07 | Deere & Company, Q4 and full-year FY2023 results | 2.30 | +0.22 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +29.6% | -18.1pp | +23.9% | ✗ |
+| 2023-12-22 | $396.82 | Deere & Company, Q4 and full-year FY2023 results | 2.30 | +0.17 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +21.2% | -26.4pp | +20.7% | ✗ |
+| 2023-12-29 | $399.87 | Deere & Company, Q4 and full-year FY2023 results | 2.30 | +0.15 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +20.3% | -27.4pp | +20.0% | ✗ |
+| 2024-01-05 | $395.96 | Deere & Company, Q4 and full-year FY2023 results | 2.30 | +0.17 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +20.9% | -29.2pp | +21.3% | ✗ |
+| 2024-01-12 | $386.51 | Deere & Company, Q4 and full-year FY2023 results | 2.30 | +0.22 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +30.2% | -18.6pp | +24.6% | ✗ |
+| 2024-01-19 | $382.72 | Deere & Company, Q4 and full-year FY2023 results | 2.30 | +0.24 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +37.7% | -8.7pp | +26.2% | ✓ |
+| 2024-01-26 | $393.62 | Deere & Company, Q4 and full-year FY2023 results | 2.30 | +0.18 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +34.4% | -10.7pp | +22.9% | ✓ |
+| 2024-02-02 | $392.60 | Deere & Company, Q4 and full-year FY2023 results | 2.30 | +0.19 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +38.8% | -4.8pp | +23.5% | ✓ |
+| 2024-02-09 | $381.29 | Deere & Company, Q4 and full-year FY2023 results | 2.30 | +0.25 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +56.9% | +15.6pp | +27.7% | ✗ |
+| 2024-02-16 | $360.68 | Deere & Company, Q1 FY2024 results | 2.00 | -0.06 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +70.6% | +31.3pp | +35.6% | ✓ |
+| 2024-02-23 | $364.66 | Deere & Company, Q1 FY2024 results | 2.00 | -0.07 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +80.8% | +43.6pp | +34.8% | ✓ |
+| 2024-03-01 | $367.85 | Deere & Company, Q1 FY2024 results | 2.00 | -0.08 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +74.6% | +38.0pp | +34.3% | ✓ |
+| 2024-03-08 | $374.10 | Deere & Company, Q1 FY2024 results | 2.00 | -0.12 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +61.0% | +26.8pp | +32.8% | ✗ |
+| 2024-03-15 | $383.39 | Deere & Company, Q1 FY2024 results | 2.00 | -0.16 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +53.9% | +21.5pp | +30.2% | ✗ |
+| 2024-03-22 | $398.86 | Deere & Company, Q1 FY2024 results | 2.00 | -0.24 | 1.08x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +43.5% | +16.2pp | +25.6% | ✗ |
+| 2024-03-28 | $410.74 | Deere & Company, Q1 FY2024 results | 2.00 | -0.31 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +40.6% | +16.6pp | +22.4% | ✗ |
+| 2024-04-05 | $412.54 | Deere & Company, Q1 FY2024 results | 2.00 | -0.32 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +42.6% | +13.3pp | +22.3% | ✓ |
+| 2024-04-12 | $397.27 | Deere & Company, Q1 FY2024 results | 2.00 | -0.23 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +55.5% | +19.6pp | +27.8% | ✗ |
+| 2024-04-19 | $400.32 | Deere & Company, Q1 FY2024 results | 2.00 | -0.25 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +50.7% | +4.3pp | +27.5% | ✓ |
+| 2024-04-26 | $393.33 | Deere & Company, Q1 FY2024 results | 2.00 | -0.21 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +46.3% | +2.9pp | +30.4% | ✓ |
+| 2024-05-03 | $400.96 | Deere & Company, Q1 FY2024 results | 2.00 | -0.25 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +47.1% | +3.3pp | +28.4% | ✓ |
+| 2024-05-10 | $407.89 | Deere & Company, Q1 FY2024 results | 2.00 | -0.29 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +44.0% | -0.4pp | +26.7% | ✓ |
+| 2024-05-17 | $397.02 | Deere & Company, Q2 FY2024 results | 2.00 | -0.47 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +44.7% | +2.3pp | +30.6% | ✓ |
+| 2024-05-24 | $374.96 | Deere & Company, Q2 FY2024 results | 2.00 | -0.31 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +44.5% | +0.9pp | +38.4% | ✓ |
+| 2024-05-31 | $374.76 | Deere & Company, Q2 FY2024 results | 2.00 | -0.31 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +48.1% | +1.8pp | +38.6% | ✓ |
+| 2024-06-07 | $368.58 | Deere & Company, Q2 FY2024 results | 2.00 | -0.28 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +61.7% | +20.9pp | +41.3% | ✗ |
+| 2024-06-14 | $378.00 | Deere & Company, Q2 FY2024 results | 2.00 | -0.33 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +56.1% | +16.8pp | +38.0% | ✗ |
+| 2024-06-21 | $375.04 | Deere & Company, Q2 FY2024 results | 2.00 | -0.31 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +60.5% | +20.7pp | +39.4% | ✗ |
+| 2024-06-28 | $373.63 | Deere & Company, Q2 FY2024 results | 2.00 | -0.29 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +67.1% | +30.5pp | +40.4% | ✗ |
+| 2024-07-05 | $360.03 | Deere & Company, Q2 FY2024 results | 2.00 | -0.22 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +76.1% | +39.2pp | +46.2% | ✗ |
+| 2024-07-12 | $365.33 | Deere & Company, Q2 FY2024 results | 2.00 | -0.25 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +64.1% | +26.7pp | +44.6% | ✗ |
+| 2024-07-19 | $378.06 | Deere & Company, Q2 FY2024 results | 2.00 | -0.33 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +61.4% | +23.3pp | +40.2% | ✗ |
+| 2024-07-26 | $386.55 | Deere & Company, Q2 FY2024 results | 2.00 | -0.39 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +65.8% | +27.4pp | +37.6% | ✗ |
+| 2024-08-02 | $353.75 | Deere & Company, Q2 FY2024 results | 2.00 | -0.20 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +71.2% | +28.2pp | +50.9% | ✗ |
+| 2024-08-09 | $346.03 | Deere & Company, Q2 FY2024 results | 2.00 | -0.17 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +83.1% | +35.3pp | +54.9% | ✓ |
+| 2024-08-16 | $377.92 | Deere & Company, Q3 FY2024 results | 1.85 | -0.49 | 1.08x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +64.5% | +21.8pp | +42.4% | ✗ |
+| 2024-08-23 | $381.18 | Deere & Company, Q3 FY2024 results | 1.85 | -0.51 | 1.11x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +73.2% | +34.4pp | +41.8% | ✗ |
+| 2024-08-30 | $385.74 | Deere & Company, Q3 FY2024 results | 1.85 | -0.55 | 1.15x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +66.7% | +27.6pp | +40.9% | ✗ |
+| 2024-09-06 | $381.56 | Deere & Company, Q3 FY2024 results | 1.85 | -0.51 | 1.11x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +85.1% | +39.9pp | +43.5% | ✗ |
+| 2024-09-13 | $394.68 | Deere & Company, Q3 FY2024 results | 1.85 | -0.61 | 1.24x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +74.5% | +35.9pp | +39.6% | ✗ |
+| 2024-09-20 | $405.89 | Deere & Company, Q3 FY2024 results | 1.85 | -0.69 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +71.7% | +35.0pp | +36.8% | ✗ |
+| 2024-09-27 | $418.00 | Deere & Company, Q3 FY2024 results | 1.85 | -0.78 | 1.53x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +68.2% | +30.7pp | +33.9% | ✗ |
+| 2024-10-04 | $407.99 | Deere & Company, Q3 FY2024 results | 1.85 | -0.70 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +71.6% | +34.7pp | +38.3% | ✗ |
+| 2024-10-11 | $411.08 | Deere & Company, Q3 FY2024 results | 1.85 | -0.73 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +54.2% | +17.3pp | +38.2% | ✗ |
+| 2024-10-18 | $408.73 | Deere & Company, Q3 FY2024 results | 1.85 | -0.71 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +60.2% | +27.1pp | +40.0% | ✗ |
+| 2024-10-25 | $407.93 | Deere & Company, Q3 FY2024 results | 1.85 | -0.70 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +61.6% | +27.8pp | +41.1% | ✗ |
+| 2024-11-01 | $400.42 | Deere & Company, Q3 FY2024 results | 1.85 | -0.65 | 1.30x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +71.9% | +37.0pp | +44.6% | ✗ |
+| 2024-11-08 | $394.06 | Deere & Company, Q3 FY2024 results | 1.85 | -0.59 | 1.23x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +73.7% | +48.3pp | +48.0% | ✗ |
+| 2024-11-15 | $398.95 | Deere & Company, Q3 FY2024 results | 1.85 | -0.63 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +72.1% | +40.8pp | +47.2% | ✗ |
+| 2024-11-22 | $446.65 | Deere & Company, Q4 and full-year FY2024 results | 1.65 | -1.71 | 17.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.3% | +21.0pp | +32.2% | ✗ |
+| 2024-11-29 | $465.90 | Deere & Company, Q4 and full-year FY2024 results | 1.65 | -1.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.2% | +19.9pp | +27.3% | ✗ |
+| 2024-12-06 | $444.00 | Deere & Company, Q4 and full-year FY2024 results | 1.65 | -1.70 | 14.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.9% | +31.6pp | +34.4% | ✗ |
+| 2024-12-13 | $440.44 | Deere & Company, Q4 and full-year FY2024 results | 1.65 | -1.68 | 12.52x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.8% | +26.6pp | +36.3% | ✗ |
+| 2024-12-20 | $432.49 | Deere & Company, Q4 and full-year FY2024 results | 1.65 | -1.66 | 9.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.0% | +21.4pp | +39.4% | ✗ |
+| 2024-12-27 | $430.06 | Deere & Company, Q4 and full-year FY2024 results | 1.65 | -1.65 | 8.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +40.8% | - |
+| 2025-01-03 | $422.22 | Deere & Company, Q4 and full-year FY2024 results | 1.65 | -1.63 | 6.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +43.9% | - |
+| 2025-01-10 | $408.57 | Deere & Company, Q4 and full-year FY2024 results | 1.65 | -1.58 | 4.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +49.4% | - |
+| 2025-01-17 | $455.44 | Deere & Company, Q4 and full-year FY2024 results | 1.65 | -1.72 | 25.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +34.5% | - |
+| 2025-01-24 | $478.77 | Deere & Company, Q4 and full-year FY2024 results | 1.65 | -1.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +28.3% | - |
+| 2025-01-31 | $476.56 | Deere & Company, Q4 and full-year FY2024 results | 1.65 | -1.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +29.3% | - |
+| 2025-02-07 | $465.60 | Deere & Company, Q4 and full-year FY2024 results | 1.65 | -1.74 | 138.58x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +32.6% | - |
+| 2025-02-14 | $480.22 | Deere & Company, Q1 FY2025 results | 1.50 | -1.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +28.6% | - |
+| 2025-02-21 | $489.98 | Deere & Company, Q1 FY2025 results | 1.50 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +26.0% | - |
+| 2025-02-28 | $480.79 | Deere & Company, Q1 FY2025 results | 1.50 | -1.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +28.4% | - |
+| 2025-03-07 | $499.62 | Deere & Company, Q1 FY2025 results | 1.50 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +23.6% | - |
+| 2025-03-14 | $477.50 | Deere & Company, Q1 FY2025 results | 1.50 | -1.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +29.4% | - |
+| 2025-03-21 | $472.43 | Deere & Company, Q1 FY2025 results | 1.50 | -1.89 | 131.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +31.1% | - |
+| 2025-03-28 | $465.31 | Deere & Company, Q1 FY2025 results | 1.50 | -1.87 | 34.19x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +33.4% | - |
+| 2025-04-04 | $429.86 | Deere & Company, Q1 FY2025 results | 1.50 | -1.77 | 6.55x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +44.6% | - |
+| 2025-04-11 | $459.13 | Deere & Company, Q1 FY2025 results | 1.50 | -1.85 | 20.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +35.6% | - |
+| 2025-04-17 | $452.07 | Deere & Company, Q1 FY2025 results | 1.50 | -1.83 | 12.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +37.9% | - |
+| 2025-04-25 | $459.30 | Deere & Company, Q1 FY2025 results | 1.50 | -1.85 | 17.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +36.0% | - |
+| 2025-05-02 | $481.67 | Deere & Company, Q1 FY2025 results | 1.50 | -1.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +30.0% | - |
+| 2025-05-09 | $492.60 | Deere & Company, Q1 FY2025 results | 1.50 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +27.4% | - |
+| 2025-05-16 | $531.48 | Deere & Company, Q2 FY2025 results | 1.80 | -1.84 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +18.4% | - |
+| 2025-05-23 | $510.06 | Deere & Company, Q2 FY2025 results | 1.80 | -1.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +23.9% | - |
+| 2025-05-30 | $506.26 | Deere & Company, Q2 FY2025 results | 1.80 | -1.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +25.4% | - |
+| 2025-06-06 | $519.99 | Deere & Company, Q2 FY2025 results | 1.80 | -1.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +22.5% | - |
+| 2025-06-13 | $509.59 | Deere & Company, Q2 FY2025 results | 1.80 | -1.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +25.5% | - |
+| 2025-06-20 | $521.38 | Deere & Company, Q2 FY2025 results | 1.80 | -1.81 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +22.9% | - |
+| 2025-06-27 | $513.34 | Deere & Company, Q2 FY2025 results | 1.80 | -1.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +25.1% | - |
+| 2025-07-03 | $520.97 | Deere & Company, Q2 FY2025 results | 1.80 | -1.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +23.4% | - |
+| 2025-07-11 | $512.41 | Deere & Company, Q2 FY2025 results | 1.80 | -1.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +25.8% | - |
+| 2025-07-18 | $499.82 | Deere & Company, Q2 FY2025 results | 1.80 | -1.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +29.5% | - |
+| 2025-07-25 | $517.38 | Deere & Company, Q2 FY2025 results | 1.80 | -1.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +25.5% | - |
+| 2025-08-01 | $500.98 | Deere & Company, Q2 FY2025 results | 1.80 | -1.73 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +29.9% | - |
+| 2025-08-08 | $510.37 | Deere & Company, Q2 FY2025 results | 1.80 | -1.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +27.9% | - |
+| 2025-08-15 | $488.80 | Deere & Company, Q3 FY2025 results | 2.00 | -1.49 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +34.0% | - |
+| 2025-08-22 | $495.99 | Deere & Company, Q3 FY2025 results | 2.00 | -1.50 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +32.6% | - |
+| 2025-08-29 | $478.64 | Deere & Company, Q3 FY2025 results | 2.00 | -1.34 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +37.8% | - |
+| 2025-09-05 | $473.26 | Deere & Company, Q3 FY2025 results | 2.00 | -1.33 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +39.0% | - |
+| 2025-09-12 | $470.51 | Deere & Company, Q3 FY2025 results | 2.00 | -1.31 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +39.5% | - |
+| 2025-09-19 | $469.63 | Deere & Company, Q3 FY2025 results | 2.00 | -1.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +39.4% | - |
+| 2025-09-26 | $463.99 | Deere & Company, Q3 FY2025 results | 2.00 | -1.27 | 55.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +40.4% | - |
+| 2025-10-03 | $462.88 | Deere & Company, Q3 FY2025 results | 2.00 | -1.26 | 47.03x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +40.2% | - |
+| 2025-10-10 | $446.35 | Deere & Company, Q3 FY2025 results | 2.00 | -1.21 | 13.46x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +45.1% | - |
+| 2025-10-17 | $458.50 | Deere & Company, Q3 FY2025 results | 2.00 | -1.23 | 24.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +41.4% | - |
+| 2025-10-24 | $472.76 | Deere & Company, Q3 FY2025 results | 2.00 | -1.26 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +37.4% | - |
+| 2025-10-31 | $461.63 | Deere & Company, Q3 FY2025 results | 2.00 | -1.23 | 32.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +40.6% | - |
+| 2025-11-07 | $467.79 | Deere & Company, Q3 FY2025 results | 2.00 | -1.24 | 80.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +38.1% | - |
+| 2025-11-14 | $476.23 | Deere & Company, Q3 FY2025 results | 2.00 | -1.26 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +34.1% | - |
+| 2025-11-21 | $487.24 | Deere & Company, Q3 FY2025 results | 2.00 | -1.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +31.2% | - |
+| 2025-11-28 | $464.49 | Deere & Company, Q4 and full-year FY2025 results | 2.35 | -0.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +37.8% | - |
+| 2025-12-05 | $475.11 | Deere & Company, Q4 and full-year FY2025 results | 2.35 | -0.98 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +33.0% | - |
+| 2025-12-12 | $484.80 | Deere & Company, Q4 and full-year FY2025 results | 2.35 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +28.0% | - |
+| 2025-12-19 | $470.57 | Deere & Company, Q4 and full-year FY2025 results | 2.35 | -0.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +34.4% | - |
+| 2025-12-26 | $468.93 | Deere & Company, Q4 and full-year FY2025 results | 2.35 | -0.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $466.80 | Deere & Company, Q4 and full-year FY2025 results | 2.35 | -0.95 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $488.08 | Deere & Company, Q4 and full-year FY2025 results | 2.35 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $514.40 | Deere & Company, Q4 and full-year FY2025 results | 2.35 | -1.06 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $514.43 | Deere & Company, Q4 and full-year FY2025 results | 2.35 | -1.06 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $528.00 | Deere & Company, Q4 and full-year FY2025 results | 2.35 | -1.09 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $583.11 | Deere & Company, Q4 and full-year FY2025 results | 2.35 | -1.21 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $602.92 | Deere & Company, Q4 and full-year FY2025 results | 2.35 | -1.25 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $662.49 | Deere & Company, Q1 FY2026 results | 2.35 | -1.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $629.71 | Deere & Company, Q1 FY2026 results | 2.35 | -1.13 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $589.77 | Deere & Company, Q1 FY2026 results | 2.35 | -1.04 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $577.50 | Deere & Company, Q1 FY2026 results | 2.35 | -1.01 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $559.73 | Deere & Company, Q1 FY2026 results | 2.35 | -0.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $566.64 | Deere & Company, Q1 FY2026 results | 2.35 | -0.99 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $575.71 | Deere & Company, Q1 FY2026 results | 2.35 | -1.01 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $605.00 | Deere & Company, Q1 FY2026 results | 2.35 | -1.06 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $590.46 | Deere & Company, Q1 FY2026 results | 2.35 | -1.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $562.64 | Deere & Company, Q1 FY2026 results | 2.35 | -0.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-01 | $577.26 | Deere & Company, Q1 FY2026 results | 2.35 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $574.84 | Deere & Company, Q1 FY2026 results | 2.35 | -0.99 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $561.83 | Deere & Company, Q1 FY2026 results | 2.35 | -0.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $529.15 | Deere & Company, Q2 FY2026 results | 2.20 | -1.27 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $542.18 | Deere & Company, Q2 FY2026 results | 2.20 | -1.30 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $583.44 | Deere & Company, Q2 FY2026 results | 2.20 | -1.38 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $577.48 | Deere & Company, Q2 FY2026 results | 2.20 | -1.36 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $589.24 | Deere & Company, Q2 FY2026 results | 2.20 | -1.38 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $613.24 | Deere & Company, Q2 FY2026 results | 2.20 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $621.27 | Deere & Company, Q2 FY2026 results | 2.20 | -1.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $586.86 | Deere & Company, Q2 FY2026 results | 2.20 | -1.37 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $597.24 | Deere & Company, Q2 FY2026 results | 2.20 | -1.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $628.16 | Deere & Company, Q2 FY2026 results | 2.20 | -1.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $592.67 | Deere & Company, Q2 FY2026 results | 2.20 | -1.37 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $620.83 | Deere & Company, Q2 FY2026 results | 2.20 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $608.85 | Deere & Company, Q2 FY2026 results | 2.20 | -1.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $647.47 | Deere & Company, Q3 FY2026 results | 2.50 | -1.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $630.33 | Deere & Company, Q3 FY2026 results | 2.50 | -1.11 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $693.53 | Deere & Company, Q3 FY2026 results | 2.50 | -1.22 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $675.74 | Deere & Company, Q3 FY2026 results | 2.50 | -1.18 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $683.99 | Deere & Company, Q3 FY2026 results | 2.50 | -1.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $690.46 | Deere & Company, Q3 FY2026 results | 2.50 | -1.20 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $687.00 | Deere & Company, Q3 FY2026 results | 2.50 | -1.19 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $620.93 | Deere & Company, Q3 FY2026 results | 2.50 | -1.07 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $641.86 | Deere & Company, Q3 FY2026 results | 2.50 | -1.11 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $646.15 | Deere & Company, Q3 FY2026 results | 2.50 | -1.11 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $675.48 | Deere & Company, Q3 FY2026 results | 2.50 | -1.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $671.65 | Deere & Company, Q3 FY2026 results | 2.50 | -1.15 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $673.54 | Deere & Company, Q3 FY2026 results | 2.50 | -1.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $609.25 | Deere & Company, Q3 FY2026 results | 2.50 | -1.04 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $654.24 | Deere & Company, Q4 and full-year FY2026 results | 2.20 | -1.44 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $670.16 | Deere & Company, Q4 and full-year FY2026 results | 2.20 | -1.46 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $629.22 | Deere & Company, Q4 and full-year FY2026 results | 2.20 | -1.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $622.73 | Deere & Company, Q4 and full-year FY2026 results | 2.20 | -1.38 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |

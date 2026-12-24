@@ -27,7 +27,7 @@ From the Q1 FY2021 release two segments replace agriculture and turf: the farm s
 The revenue history and the pretax margin are the consolidated company's, credit included; the outlook, two divisions' sales and the equipment margin
 are the equipment operations'. From the Q3 FY2009 release the farm division is "Agriculture and turf" (two divisions combined), against the
 year-ago quarter as that release combines it. The sheet's 'notes' (costs announced outside an outlook) are display only.
-The kind is DURABLE (the CAT rule: no 10-K calls the business cyclical). OFFSHORE is scoped to IT services; a later theme needs its reading on the
+The kind is DURABLE until a 10-K calls sales of the company's own equipment cyclical (the FY2024 one, 2024-12-12), then CYCLICAL (the CAT and MU rule; label only). OFFSHORE is scoped to IT services; a later theme needs its reading on the
 10-K then current ('theme_reads'). Any other live theme, any event, change of name or later split is refused until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a print in a print's week. Every
@@ -38,6 +38,7 @@ Usage
   python3 retro/build_de.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_de.py --weekly 2014-01-06 2017-12-29      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_de.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
+  python3 retro/build_de.py --weekly 2022-01-03 2026-12-18      # 259 dates, 2022-01-07 .. 2026-12-18
   python3 retro/build_de.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DE/20*/ --no-index
 """
@@ -322,6 +323,8 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
     reads = h.get("theme_reads", {})               # a later theme's reading on the 10-K's own words, one per vintage
     assert live[0][1] == "OFFSHORE" and all(k in reads for _, k, _ in live[1:]), (as_of, "a live theme needs its reading of Deere's own filings first", live)
+    kind = h.get("kind", "DURABLE")                 # CYCLICAL where the 10-K calls sales of the company's own equipment cyclical
+    assert kind in ("DURABLE", "CYCLICAL") and h["why"].startswith((kind, "PLANTED")), (as_of, kind)
     why = (f"{h['why']}. No disruption theme in the registry covers farm and construction equipment on this date (OFFSHORE is scoped to '{live[0][2]}'"
            + "".join(f"; {k}, scoped to '{sc}', {reads[k]}" for _, k, sc in live[1:]) + ")")
     r_ = latest["raw"]
@@ -383,7 +386,7 @@ SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
 
 # Durability as judged on AS_OF from the dated facts above.
 PIT_PROFILE = {{
-    "kind": "DURABLE",
+    "kind": "{kind}",
     "risk": 2,
     "why": {R(why)},
     "theme_watch": [],
@@ -441,7 +444,7 @@ THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = "Disruption theme: none in scope"
 THEME_SIGNAL_TRIGGER = "No live theme covers farm and construction equipment"
 THEME_SUMMARY        = "no disruption theme has dated evidence"
-KEY_TRIGGER_TAIL     = "Farm\\n  equipment sales are 'affected by total farm cash receipts', by the company's own account."
+KEY_TRIGGER_TAIL     = "Farm\\n  equipment sales are '{h.get('farm_words', 'affected by total farm cash receipts')}', by the company's own account."
 CATALYST_3      = {R(catalyst_3)}
 CATALYST_4      = {R(f"(4) Capital expenditures — {latest['capex_note']}")}
 '''
