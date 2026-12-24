@@ -11,6 +11,7 @@ A split license line's first part moves with the total; from 2014 the vintages' 
     2010-2013: --start 2010-01-01 --end 2013-12-31 --from 2009-06-01 --to 2013-12-31
     2014-2017: --start 2014-01-01 --end 2017-12-31 --from 2013-06-01 --to 2017-12-31
     2018-2021: --start 2018-01-01 --end 2021-12-31 --from 2017-06-01 --to 2021-12-31 (the control of an excluded year moves its revenue)
+    2022-2026: --start 2022-01-01 --end 2026-12-18 --from 2021-06-01 --to 2026-12-18 (also each guide in numbers and in words, the RPO words and the 10-Ks' words on rivals' AI)
 """
 import argparse
 import contextlib
@@ -84,8 +85,15 @@ KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, revenue +10%", bu
          "cloud": ("history_vintages", lambda x: f"{x['fy_label']} vintage, its words on cloud software", lambda v: v["cloud"].update(risk_quote="CTRL")),
          "theme": ("history_vintages", lambda x: f"{x['fy_label']} vintage, its readings of the later themes", lambda v: v.update(theme_reads={k: "CTRL" for k in v["theme_reads"]})),
          "excluded": ("history_vintages", lambda x: f"{x['fy_label']} vintage, the source of its excluded year", lambda v: [x.update(source="OC1") for x in v["eps_excluded"].values()]),
+         "q_guide": ("prints", lambda x: f"{x['quarter']} print, next-quarter guide +5 points", lambda x: x["q_guide"].update(lo=x["q_guide"]["lo"] + 5, hi=x["q_guide"]["hi"] + 5)),
+         "fy_guides": ("prints", lambda x: f"{x['quarter']} print, full-year guides up", lambda x: [g.update({k: g[k] + 5}) for g in x["fy_guides"] for k in ("pct", "usd_b") if g[k] is not None]),
+         "eps_guide": ("prints", lambda x: f"{x['quarter']} print, non-GAAP EPS guide", lambda x: x.update(eps_guide="CTRL")),
+         "guide_words": ("prints", lambda x: f"{x['quarter']} print, growth in words", lambda x: x.update(guide_words="CTRL")),
+         "rpo_quote": ("prints", lambda x: f"{x['quarter']} print, its RPO words", lambda x: x.update(rpo_quote="CTRL")),
+         "genai": ("history_vintages", lambda x: f"{x['fy_label']} vintage, its words on rivals' AI", lambda v: v["genai"].update(risk_quote="CTRL")),
          "listing": ("listings", lambda x: f"listing on the {x['exchange']} from {x['effective']}", lambda x: x.update(exchange="CTRL"))}
-CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "cloud" or "cloud" in x) and (k != "theme" or "theme_reads" in x) and (k != "excluded" or "eps_excluded" in x)]
+CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x) and (k != "cloud" or "cloud" in x) and (k != "theme" or "theme_reads" in x) and (k != "excluded" or "eps_excluded" in x)
+      and (k not in ("q_guide", "fy_guides", "eps_guide", "guide_words", "rpo_quote", "genai") or k in x)]
 
 
 def control(c):

@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ORCL",
+ "company": "Oracle Corporation",
+ "as_of": "2026-09-04",
+ "price_date": "2026-09-04",
+ "price": 158.78,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); enterprise software signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "CYCLICAL, on the FY2026 10-K's own words: it speaks of 'the seasonality and cyclicality of the revenues, expenses and margins of our cloud and software business' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'Oracle provides products and services that build, run and support enterprise information technology (IT) frameworks'; on its competition: 'Our enterprise cloud, software and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc.'. CLOUD, live and scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is on the watch list, company-acknowledged, with no market read; OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' (services, consulting among them, were 8.5% of revenue in that 10-K); GENAI, live and scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', is on the watch list too, company-acknowledged, with no market read; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', is out of scope: the FY2026 10-K names retail only as an industry its products serve and never uses the word e-commerce; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', is out of scope: the FY2026 10-K never uses the word, and Oracle holds no television network; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is out of scope: the FY2026 10-K names 'the effects of climate change (such as increased storm severity, drought and pandemics)' as a risk to its operations and speaks of 'the greenhouse gas emissions and energy mix for our data center operations'; Oracle holds no oil, gas or coal reserves; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', is out of scope: the FY2026 10-K names no vehicle, and automotive only as an industry its applications serve; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', is out of scope: the FY2026 10-K names no cryptocurrency, and blockchain only as a technology in its own products; Oracle is no bank, exchange or payments network; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', is out of scope: the FY2026 10-K names no obesity drug; healthcare is an industry its applications serve",
+  "theme_watch": [
+   {
+    "theme": "CLOUD",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Oracle's own FY2026 10-K says 'Our enterprise cloud, software and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc.', and names 'market adoption of cloud-based IT offerings, including Oracle Cloud offerings' among the factors that affect its sales. It adds that 'the increasing prevalence of cloud delivery models offered by us and our competitors may unfavorably impact the pricing of our other cloud, software, hardware and services offerings, and we have incurred increased cloud delivery expenses as we expand our cloud operations and update our infrastructure, all of which could reduce our revenues and profitability'. It sells such services itself: 'The broad spectrum of OCA offerings provides customers with a choice of software applications delivered via a cloud-based IT environment that we deploy and manage'. The stock trades at 27.2x FY27E: near its own median. Re-file as DISRUPTION_EXPOSED (CLOUD) only if dated evidence shows the market pricing cloud substitution of Oracle's licensed software specifically."
+   },
+   {
+    "theme": "GENAI",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Oracle's own FY2026 10-K says 'Machine learning and AI, including generative AI, agentic AI and LLMs, are increasingly driving innovations in technology, and AI technology and services are highly competitive and rapidly evolving' and 'if our competitors’ AI products achieve higher market acceptance than ours'. It sells enterprise applications, and AI services of its own: 'new and innovative solutions such as AI Infrastructure, generative AI and agentic AI'. The stock trades at 27.2x FY27E: near its own median. Re-file as DISRUPTION_EXPOSED (GENAI) only if dated evidence shows the market pricing generative-AI substitution of Oracle's applications or database specifically."
+   }
+  ],
+  "evidence": [
+   "OC130"
+  ]
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "CYCLICAL, on the FY2026 10-K's own words: it speaks of 'the seasonality and cyclicality of the revenues, expenses and margins of our cloud and software business' and says 'Economic, political and market conditions can adversely affect our business, results of operations and financial condition, including our revenue growth and profitability'. The business: 'Oracle provides products and services that build, run and support enterprise information technology (IT) frameworks'; on its competition: 'Our enterprise cloud, software and hardware offerings compete directly with certain offerings from some of the largest and most competitive companies in the world, including Adobe Systems Incorporated, Alphabet Inc., Amazon.com, Inc.'. CLOUD, live and scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is on the watch list, company-acknowledged, with no market read; OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing' (services, consulting among them, were 8.5% of revenue in that 10-K); GENAI, live and scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', is on the watch list too, company-acknowledged, with no market read; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', is out of scope: the FY2026 10-K names retail only as an industry its products serve and never uses the word e-commerce; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', is out of scope: the FY2026 10-K never uses the word, and Oracle holds no television network; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is out of scope: the FY2026 10-K names 'the effects of climate change (such as increased storm severity, drought and pandemics)' as a risk to its operations and speaks of 'the greenhouse gas emissions and energy mix for our data center operations'; Oracle holds no oil, gas or coal reserves; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', is out of scope: the FY2026 10-K names no vehicle, and automotive only as an industry its applications serve; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', is out of scope: the FY2026 10-K names no cryptocurrency, and blockchain only as a technology in its own products; Oracle is no bank, exchange or payments network; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', is out of scope: the FY2026 10-K names no obesity drug; healthcare is an industry its applications serve. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.76x; +60% to EPP floor; model-vs-market gap +0.66; conservative 2yr +58%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.76,
+  "ratio_b_fmt": "0.76x",
+  "epp": 99.11,
+  "epp_gap_pct": 60.2,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.35,
+  "sca": 0.218,
+  "adj_composite": 2.467,
+  "market_composite": 1.81,
+  "adj_gap": 0.66,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 58.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.64,
+    "pe": 15.1,
+    "price": 25,
+    "desc": "EPS -47.0%/yr (worst year FY17-FY26 ex-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 10.19,
+    "pe": 25.9,
+    "price": 264,
+    "desc": "EPS +32.2%/yr (Q1 revenue guide + margin + buyback); P/E at its 10-yr ex-FY18 median"
+   },
+   "BULL": {
+    "eps": 10.19,
+    "pe": 32.9,
+    "price": 335,
+    "desc": "EPS +32.2%/yr (FY17-FY26 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.19,
+    "pe": 38.6,
+    "price": 393,
+    "desc": "EPS +32.2%/yr (best 2-yr run FY17-FY26 ex-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 60.2,
+   "adj_gap": 0.66,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 58.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 60.2,
+   "adj_gap": 0.87,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 58.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.31,
+   "epp_gap_pct": 60.2,
+   "adj_gap": 0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 58.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.71,
+   "epp_gap_pct": 60.2,
+   "adj_gap": 0.69,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 58.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.81,
+   "epp_gap_pct": 60.2,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 58.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 60.2,
+   "adj_gap": 0.96,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 58.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 36.2,
+   "adj_gap": 0.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 58.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 60.2,
+   "adj_gap": 0.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 58.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "ORCL (retrospective, 2026-09-04) ◎ ACCUMULATE — Ratio B 0.76x (84.3% downside to Bear $25 / +111.0% upside to Bull $335) | Adj composite 2.47 vs market 1.81: gap +0.66 [UNDERVALUED] | +60% above the EPP floor $99 (17x FY27E $5.83) | Conservative 2-yr case: +58.2% total (+29.1%/yr) | At 27.2x FY27E the 15% hurdle price $210 sits at or below the BASE case; license revenue -6.3% and cloud and software support +27.0% in Q4 FY26, forward revenues +27-29% (Q1 FY27 revenue guide in constant currency); cloud is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "OC130",
+   "published": "2026-06-23",
+   "filed": "accepted 2026-06-22 16:12 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2026 Form 10-K (accession 0001193125-26-277521)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+   "supports": "the FY2026 history vintage: fiscal 2024-2026; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC123",
+   "published": "2025-06-20",
+   "filed": "accepted 2025-06-18 16:31 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2025 Form 10-K (accession 0000950170-25-087926)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025087926/orcl-20250531.htm",
+   "supports": "the FY2025 history vintage: fiscal 2023-2025; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC118",
+   "published": "2024-06-21",
+   "filed": "accepted 2024-06-20 16:21 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2024 Form 10-K (accession 0000950170-24-075605)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017024075605/orcl-20240531.htm",
+   "supports": "the FY2024 history vintage: fiscal 2022-2024; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC113",
+   "published": "2023-06-21",
+   "filed": "accepted 2023-06-20 16:06 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2023 Form 10-K (accession 0000950170-23-028914)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017023028914/orcl-20230531.htm",
+   "supports": "the FY2023 history vintage: fiscal 2021-2023; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC108",
+   "published": "2022-06-21",
+   "filed": "accepted 2022-06-21 08:04 ET, before the close: counted from that day",
+   "title": "Oracle Corporation, FY2022 Form 10-K (accession 0001564590-22-023675)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459022023675/orcl-10k_20220531.htm",
+   "supports": "the FY2022 history vintage: fiscal 2020-2022; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC101",
+   "published": "2021-06-22",
+   "filed": "accepted 2021-06-21 16:10 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2021 Form 10-K (accession 0001564590-21-033616)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459021033616/orcl-10k_20210531.htm",
+   "supports": "the FY2021 history vintage: fiscal 2019-2021; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC96",
+   "published": "2020-06-23",
+   "filed": "accepted 2020-06-22 16:25 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2020 Form 10-K (accession 0001564590-20-030125)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000156459020030125/orcl-10k_20200531.htm",
+   "supports": "the FY2020 history vintage: fiscal 2016-2020; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC86",
+   "published": "2018-06-25",
+   "filed": "accepted 2018-06-22 16:09 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, FY2018 Form 10-K (accession 0001193125-18-201034)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312518201034/d568983d10k.htm",
+   "supports": "the FY2018 history vintage: fiscal 2014-2018; the tax charge; the business, competition and cloud sentences"
+  },
+  {
+   "id": "OC129",
+   "published": "2026-06-11",
+   "filed": "accepted 2026-06-10 16:13 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q4 and full-year FY2026 results (8-K) (accession 0001193125-26-265848)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526265848/orcl-20260610.htm",
+   "supports": "the Q4 FY26 print and the fiscal 2026 figures"
+  },
+  {
+   "id": "OC128",
+   "published": "2026-03-11",
+   "filed": "accepted 2026-03-10 16:12 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2026 results (8-K) (accession 0001193125-26-100148)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526100148/orcl-20260310.htm",
+   "supports": "the Q3 FY26 print; the revenue guides for the next quarter and fiscal 2026 and 2027"
+  },
+  {
+   "id": "OC121",
+   "published": "2025-03-11",
+   "filed": "accepted 2025-03-10 16:13 ET, after the close: counted from the next trading day",
+   "title": "Oracle Corporation, Q3 FY2025 results (8-K) (accession 0000950170-25-036295)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017025036295/orcl-20250310.htm",
+   "supports": "the Q3 FY25 print; the $0.50 quarterly dividend; the revenue guide for fiscal 2026"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-09-04",
+   "title": "Yahoo Finance daily prices, Oracle Corporation common stock (NYSE: ORCL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ORCL/history",
+   "supports": "close $158.78 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY18 P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2027 after 2026 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}
