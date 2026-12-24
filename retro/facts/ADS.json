@@ -138,6 +138,14 @@
    "supports": "half-year 2013 results, 2013 outlook",
    "file": "h12013.txt"
   },
+  "AD60": {
+   "published": "2013-09-20",
+   "filed": "released 2013-09-19 19:49, after the close, so used from the next trading day and public by that day's Xetra close",
+   "title": "adidas ad hoc release on its 2013 outlook (company.adidas.com)",
+   "url": "https://company.adidas.com/en/investors/statutory-publications/ad-hoc-news/ad-hoc-adidas-ag-amends-full-year-2013-guidance-2013-09-19",
+   "supports": "the lower 2013 outlook",
+   "file": "ol201309.txt"
+  },
   "AD18": {
    "published": "2013-11-08",
    "filed": "released by the company on 2013-11-07, so used from the next trading day and public by that day's Xetra close",
@@ -3058,13 +3066,6 @@
    "released": "2013-05-03",
    "what": "first-quarter 2013 results",
    "evidence": "Financial Calendar 2013 of the Annual Report 2012 (AD16)"
-  },
-  {
-   "quarter": "outlook 2013",
-   "published": "2013-09-20",
-   "released": "2013-09-19",
-   "what": "changes to the 2013 outlook",
-   "evidence": "the nine-month 2013 release (AD18): 'Following its announcement in September'"
   }
  ],
  "guides": [
@@ -3181,6 +3182,27 @@
     9.0,
     9.0
    ]
+  },
+  {
+   "fy": 2013,
+   "published": "2013-09-20",
+   "source": "AD60",
+   "doc": "ad hoc release of 19 September 2013",
+   "words": "currency-neutral sales up at a low-single-digit rate (before: low- to mid-single-digit), operating margin around 8.5% (before: approaching 9.0%), net income €820M to €850M (before: €890M to €920M)",
+   "eps": [
+    3.92,
+    4.06
+   ],
+   "ni_m": [
+    820.0,
+    850.0
+   ],
+   "ni_shares_m": 209.216,
+   "op_margin": [
+    8.5,
+    8.5
+   ],
+   "cited_until": "2013-11-08"
   },
   {
    "fy": 2013,

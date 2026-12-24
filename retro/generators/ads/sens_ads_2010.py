@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""How far each ADS 2010-2013 judgement call moves the classes: rebuild the 46 dates with one encoding changed (in memory, into a scratch folder) and
+"""How far each ADS 2010-2013 judgement call moves the classes: rebuild the 53 dates with one encoding changed (in memory, into a scratch folder) and
 classify offline with retro_tool's own classifier. No outcome is read.
 
     PART=k/n python3 retro/generators/ads/sens_ads_2010.py SCRATCH [--refused]      # --refused: only the refused dates
@@ -24,7 +24,7 @@ engine0 = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series("ADS.DE"), B.load_series("^GSPC")
 START, END = "2010-01-01", "2013-12-31"
 DATES = B.weekly_dates(START, END, sorted(raw), facts0["prints"])
-assert len(DATES) == 46
+assert len(DATES) == 53
 tax = T.load_taxonomy()
 PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]
 
@@ -82,8 +82,8 @@ def without(y):
 
 
 W, FW = "if d > minus_years(as_of, 10)", 'fwd = [latest["cn_pct"]] * 2'
-NOEPS, NOMG = 'if field["eps"]:\n        lo, hi', 'if field["op_margin"]:\n'
-WORDS = {"Annual Report 2009": 3.0, "ad hoc release of 22 April 2010": 3.0, "Annual Report 2010": 6.0, "Annual Report 2011": 6.0, "Annual Report 2012": 5.0, "half-year report 2013": 3.5, "nine-month 2013 release": 2.0}
+NOEPS, NOMG = 'if field["eps"]:\n        lo, hi', "margin_guided = margin_guide is not None"
+WORDS = {"Annual Report 2009": 3.0, "ad hoc release of 22 April 2010": 3.0, "Annual Report 2010": 6.0, "Annual Report 2011": 6.0, "Annual Report 2012": 5.0, "half-year report 2013": 3.5, "ad hoc release of 19 September 2013": 2.0, "nine-month 2013 release": 2.0}
 V = {}
 V["FY2009 out of the history and the window (as a distorted year)"] = (without(2009), engine0, variant_module(W, "if fy(d) != 2009 and d > minus_years(as_of, 10)"))
 V["2012 with the goodwill impairment (2.52)"] = (edit(lambda f: [v["eps_normalized"].update({"2012": 2.52}) for v in f["history_vintages"] if "2012" in v["eps_normalized"]]), engine0, B)
@@ -92,7 +92,7 @@ V["EPS with discontinued operations in 2004 and 2005"] = (edit(lambda f: [v["eps
 V["no EPS outlook used: the last full year's EPS"] = (facts0, engine0, variant_module(NOEPS, 'if False:\n        lo, hi'))
 V["low end of the EPS range"] = (facts0, engine0, variant_module("eps_now = round((lo + hi) / 2, 4)", "eps_now = lo"))
 V["high end of the EPS range"] = (facts0, engine0, variant_module("eps_now = round((lo + hi) / 2, 4)", "eps_now = hi"))
-V["no guided margin step"] = (facts0, engine0, variant_module(NOMG, "if False:\n"))
+V["no guided margin step"] = (facts0, engine0, variant_module(NOMG, "margin_guided = False"))
 V["'approaching' read as no level (2012 and 2013)"] = (edit(lambda f: [g.pop("op_margin") for g in f["guides"] if g["doc"] in ("Annual Report 2011", "Annual Report 2012", "half-year report 2013")]), engine0, B)
 V["the outlook words as figures (+3, +6, +6, +5, +3.5, +2%)"] = (facts0, engine0, variant_module(FW, f"fwd = [{WORDS!r}[ga['doc']]] * 2"))
 V["BASE on sales growth in euros"] = (facts0, engine0, variant_module(FW, 'fwd = [latest["sales_pct"]] * 2'))

@@ -32,6 +32,7 @@ URLS = {
     "h12013": AR.format("v1706080591", "2013/q2_2013_en_c5ctxh.pdf"),
     "outlook2010": PP.format("100602071?langid=2"), "bond2012": PP.format("100714789?langid=2"),
     "9m2013": "https://news.europawire.eu/adidas-group-posts-nine-months-2013-results-sales-stable-on-currency-neutral-basis-76543212343456789/eu-press-release/2013/11/14/21/03/16/20269/",
+    "ol201309": "https://company.adidas.com/en/investors/statutory-publications/ad-hoc-news/ad-hoc-adidas-ag-amends-full-year-2013-guidance-2013-09-19",
     "notice2006": PP.format("100526197"), "buyback1": PP.format("100553692"), "buyback2": PP.format("100572045"), "9m2008": PP.format("100572778"),
     "ar2013": AR.format("v1706080610", "2013/adidas_gb_2013_en_ieumvn.pdf"),
     "ar2014": AR.format("v1706020773", "2014/2014_gb_en_x4qhsc.pdf"),
