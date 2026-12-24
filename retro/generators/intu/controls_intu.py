@@ -8,7 +8,11 @@ after it changes (a fact that changes nothing is 'inert').
 
 Each print's deferred revenue is raised (its raw figure, the derived fields re-derived) and its quarter EPS raised by $0.01, each Q4
 print's full-year EPS by $0.10, each vintage's last-year EPS and revenue, each next-quarter revenue range by $50M (re-derived), each
-fiscal-year GAAP EPS range by $0.10, operating margin row by 1 point, revenue range by $100M and operating income range by $10M.
+fiscal-year GAAP EPS range by $0.10, operating margin row by 1 point, revenue range by $100M and operating income range by $10M. From
+2010 also each announced quarterly dividend (+$0.05), each later restatement of a guide's year-ago quarter (+$50M) and each vintage's own
+cloud words; a range whose growth the document states takes +5 points instead.
+
+    python3 retro/generators/intu/controls_intu.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31 --built --part 1/4
 """
 import argparse
 import contextlib
@@ -60,6 +64,10 @@ def bump_deferred(p):
 
 
 def bump_range(g):
+    if g.get("yoy_stated"):
+        g["yoy_pct"] = [x + 5.0 for x in g["yoy_pct"]]
+        g["yoy_stated"] = f"growth of {g['yoy_pct'][0]:.0f} to {g['yoy_pct'][1]:.0f} percent"
+        return
     g["level_m"] = [x + 50.0 for x in g["level_m"]]
     g["yoy_pct"] = [round((x / g["prior_sales_m"] - 1) * 100 + 0.0, 1) for x in g["level_m"]]
 
@@ -80,7 +88,17 @@ for i, v in enumerate(facts0["history_vintages"]):
         cs.append((f"{v['fy_label']} vintage, its {y} EPS +0.01 and revenue +0.5", v["published"],
                    lambda f, i=i, y=y: (f["history_vintages"][i]["eps_normalized"].update({y: f["history_vintages"][i]["eps_normalized"][y] + 0.01}),
                                         f["history_vintages"][i]["revenue_usd_b"].update({y: f["history_vintages"][i]["revenue_usd_b"][y] + 0.5}))))
+    if inside(v) and v.get("cloud_quote"):
+        cs.append((f"{v['fy_label']} vintage, its cloud words", v["published"], lambda f, i=i: f["history_vintages"][i].update(cloud_quote="CONTROL")))
+for i, d in enumerate(facts0["dividends"]):
+    if inside(d):
+        cs.append((f"dividend of ${d['quarterly']:.2f} announced {d['published']}, +$0.05", d["published"],
+                   lambda f, i=i: f["dividends"][i].update(quarterly=f["dividends"][i]["quarterly"] + 0.05)))
 for i, g in enumerate(facts0["guides"]):
+    for j, u in enumerate(g.get("prior_updates", [])):
+        if inside(u):
+            cs.append((f"{g['prior_label']} as {u['source']} restates it ({g['doc']}), +$50M", u["published"],
+                       lambda f, i=i, j=j: f["guides"][i]["prior_updates"][j].update(prior_sales_m=f["guides"][i]["prior_updates"][j]["prior_sales_m"] + 50.0)))
     if not inside(g):
         continue
     if g.get("level_m"):     # a guide with 'outlook_elsewhere' has no range (no field)
