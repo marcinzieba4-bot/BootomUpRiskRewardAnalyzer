@@ -5965,7 +5965,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010-2013 (209 dates, to 2013-12-31; `gen_orcl_2010.py`): EPS $1.21, $1.67, $1.96, $2.26. Sun's hardware lines are in revenue from the Q3 FY10 print and BASE keeps the bought growth, so BASE is +37% to +51% a year on
   2010-06-25 to 2011-06-17 (without the hardware 36 classes move from CHEAP). CLOUD is on the watch list from 2012-11-02 (text only). The SAP benefit ($306M, Q1 FY13) stays in. The accelerated dividend of December 2012 leaves the rate.
   NYSE from 2013-07-15 (`listings`). CHEAP 204, FAIR 5; BUY 190, ACCUMULATE 19. Next: `gen_orcl_2014.py`; watch the license and cloud line, the 2015 themes (`theme_reads`) and each 10-K's `cloud` words.
-  *Status 2026-12-24:* 314 weekly dates, 2008-01-04 to 2013-12-31, 0 refused.
+  2014-2017 (209 dates, to 2017-12-29; `gen_orcl_2014.py`): EPS $2.38, $2.21, $2.07, $2.21. The license and cloud line is split from the Q4 FY14 print and regrouped at Q4 FY17: signal 1 stays the sum of its successors (`lic_parts`; 0 classes).
+  RICH 170, CHEAP 29, FAIR 10; BUY 111, AVOID 56, WATCHLIST 24, ACCUMULATE 18. Non-GAAP EPS as current-year EPS would move 139 classes. MICROS and NetSuite are display-only notes; CLOUD stays on the watch list, the 2015 themes are out of scope.
+  Next: `gen_orcl_2018.py`; watch the revenue lines' names, the new revenue standard (restated figures are refused), the tax law of December 2017, and `cloud` and `theme_reads` for each 10-K.
+  *Status 2026-12-24:* 523 weekly dates, 2008-01-04 to 2017-12-29, 0 refused.
 <!-- ORCL notes end -->
 <!-- PANW notes start -->
   PANW (Palo Alto Networks, Inc., CIK 0001327567, New York Stock Exchange, Nasdaq from 2021-10-22; in staging, 2023-08-22 to 2026-12-18, 174 dates): the stock lists on
