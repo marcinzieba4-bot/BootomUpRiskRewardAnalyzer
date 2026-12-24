@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "RHM",
+ "as_of": "2022-07-15",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (RHM, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2023-01-13",
+   "price": 210.1,
+   "dividends": 0,
+   "total_return_pct": 12.4,
+   "benchmark_total_return_pct": 4.3,
+   "excess_pct": 8.0,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2023-07-14",
+   "price": 252.9,
+   "dividends": 4.3,
+   "total_return_pct": 37.5,
+   "benchmark_total_return_pct": 18.3,
+   "excess_pct": 19.2,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2024-07-15",
+   "price": 515.4,
+   "dividends": 10.0,
+   "total_return_pct": 181.0,
+   "benchmark_total_return_pct": 49.3,
+   "excess_pct": 131.7,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2025-07-15",
+   "price": 1828.0,
+   "dividends": 18.1,
+   "total_return_pct": 887.2,
+   "benchmark_total_return_pct": 66.9,
+   "excess_pct": 820.3,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2024-04-08",
+   "price": 560.6
+  },
+  "low": {
+   "date": "2022-09-16",
+   "price": 144.4
+  },
+  "max_drawdown_pct": -26.1,
+  "return_to_avg_price_m12_m24_pct": 96.1
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 2,
+   "why": "Rheinmetall: European rearmament; order-driven, ceasefire de-rating risk, 45% vol",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
