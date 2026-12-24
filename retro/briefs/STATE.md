@@ -31,7 +31,7 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 | TXN | 2018-2021 | session_01XUZFMkMJZUfYrgZJzGVziL | 12-24 14:42 | merged: 209 dates, RICH 208, FAIR 1 (last four quarters plus two-year window 69, two-year window 52, three-year 27, last four quarters 12, signals at XBULL 35, 2017 without the tax charge 1) |
 | ASML | 2018-2021 | session_01XUZFMj7T6gRGotdrNMnug4 | 12-24 14:51 | merged: 209 dates, RICH 198, FAIR 11 (two-year window 61, three-year 45, FY2009 kept 30, history from FY2013 27, outlooks as words 25, last four quarters 11, signals at BEAR 11); guidance withheld on 2020-04-15; FY2016 and FY2017 restated from 2019-01-23 |
 | TXN | 2022-2026 | session_01XUZFMnEgW7SxhbRfh9qy7Q | 12-24 15:03 | merged, series complete (990 dates): 259 dates, RICH 182, CHEAP 66, FAIR 11; last date 2026-12-18 RICH, AVOID, $299.90, 55.0x $5.45 (last four quarters with a two-year window 85, two-year window 64, BULL at BASE's rate 61, three-year window 46, without the listed charges 31, last four quarters 25, signals at BEAR 75) |
-| MRVL | 2022-2026 | session_01XUZFMhgc6Jwu5UvrMxLNgm | 12-24 15:06 | running |
+| MRVL | 2022-2026 | session_01XUZFMhgc6Jwu5UvrMxLNgm | 12-24 15:06 | merged, series complete (990 dates): 259 dates, RICH 259; last date 2026-12-18 RICH, tier BUY (artefact of a one-year window), $175.20, 206x $0.85; FY2022-FY2025 losses, FY2026 distorted by a gain, FY2018 anchors every date (three-year window 130, FY2020 kept 83, non-GAAP EPS 60, FY2016 and FY2017 at derived figures 53, last four quarters 11); GENAI out of scope as for AVGO and AMD |
 | QCOM | 2022-2026 | session_01XUZFMkGkiNJ8nwDARrW1vu | 12-24 15:11 | running |
 | ASML | 2022-2026 | session_01XUZFMkgWDEsaeKrvRY7ZiY | 12-24 15:16 | running |
 
