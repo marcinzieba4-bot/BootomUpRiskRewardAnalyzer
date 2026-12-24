@@ -475,7 +475,7 @@ def vintage(f, fy, eps, carried):
          "margin_signal_name": "EPS growth (operating)",
          "kind": "DURABLE",
          "kind_text": "An energy holding company (a rate-regulated New Jersey utility beside merchant nuclear and fossil generation)",
-         "why": (f"'{WHY[fy][0]}' '{WHY[fy][1]}' (the FY{fy} 10-K's own words; no PSEG 10-K of FY2006-FY2008 uses the word cyclical, "
+         "why": (f"'{WHY[fy][0]}' '{WHY[fy][1]}' (the FY{fy} 10-K's own words; no PSEG 10-K of FY2006{'' if fy == 2006 else f'-FY{fy}'} uses the word cyclical, "
                  "so DURABLE, the MU rule)"),
          "rows": [rrev, rgrev, rcont, rr, ro, rpti, rtax, rdps, rdil, rocf, rcapex, rdivp]}
     if fy == 2006:

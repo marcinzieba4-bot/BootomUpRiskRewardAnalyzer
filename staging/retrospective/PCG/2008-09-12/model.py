@@ -121,7 +121,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'PG&E Corporation, incorporated in California in 1995, is a holding company whose primary purpose is to hold interests in energy-based businesses.' 'PG&E Corporation's and the Utility's financial condition depends upon the Utility's ability to recover its costs in a timely manner from the Utility's customers through regulated rates and otherwise execute its business strategy.' (the FY2007 10-K's own words; no PG&E Corporation 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU, SO, NEE and EIX rule)",
+    "why": "'PG&E Corporation, incorporated in California in 1995, is a holding company whose primary purpose is to hold interests in energy-based businesses.' 'PG&E Corporation's and the Utility's financial condition depends upon the Utility's ability to recover its costs in a timely manner from the Utility's customers through regulated rates and otherwise execute its business strategy.' (the FY2007 10-K's own words; no PG&E Corporation 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU, SO, NEE and EIX rule)",
     "theme_watch": [],
     "evidence": [],
 }

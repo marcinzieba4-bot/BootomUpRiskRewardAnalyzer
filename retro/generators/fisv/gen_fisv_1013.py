@@ -203,7 +203,7 @@ for fy in sorted(TENK):
         "fcf_b": round((cfo + capex) / 1000, 3),
         "revenue_note": ("total revenues, each year from the latest filing that reports them ('Revenues' to FY2001, without customer "
                          "reimbursements; 'Total revenues' from the FY2002 statement of income, which adds the reimbursements back to 2000 "
-                         "under EITF 01-14: a seam between 1999 and 2000, as published; 'Total revenue' from the FY2010 10-K)"),
+                         "under EITF 01-14: a seam between 1999 and 2000, as published" + ("; 'Total revenue' from the FY2010 10-K)" if fy >= 2010 else ")")),
         "fcf_label": f"FY{fy % 100:02d}",
         "fcf_note": f"net cash provided by operating activities from continuing operations ${cfo:,.1f}M less capital expenditures "
                     f"${-capex:,.1f}M (the statement of cash flows)",

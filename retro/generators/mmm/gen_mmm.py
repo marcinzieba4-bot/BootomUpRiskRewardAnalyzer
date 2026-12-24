@@ -687,7 +687,7 @@ for y, rec in ((2006, False), (2006, True), (2007, False), (2007, True), (2008, 
          "prev_fy_sales_growth": pct1(ns_[1], ns_[0]), "prev_fy_lc_growth": fa["lc_growth"],
          "dividend_annual": round(DIV_RATE[y] * 4, 2), "dividend_note": f"${DIV_RATE[y]:.2f} a quarter: '{DIV[y]}' ({SID[y]})",
          "groups": groups(p, None), "groups_basis": f"{y} net sales by business segment" + (" as recast" if rec else ""),
-         "why": f"'{WHY[y]}' The first risk factor: '{RF[y]}' No 3M 10-K of FY2006-FY2008 calls the business cyclical",
+         "why": f"'{WHY[y]}' The first risk factor: '{RF[y]}' No 3M 10-K of FY2006{'' if y == 2006 else f'-FY{y}'} calls the business cyclical",
          "ocf_b": round(ocf[0] / 1000, 3), "capex_b": round(-cap[0] / 1000, 3), "fcf_b": round((ocf[0] + cap[0]) / 1000, 3),
          "fcf_label": f"FY{y % 100:02d}", "cash_return_text": BUY[y].replace("’", "'"),
          "pe_window_start": None, "recast": rec}

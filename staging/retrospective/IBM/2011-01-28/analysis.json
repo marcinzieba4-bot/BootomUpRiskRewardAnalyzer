@@ -14,7 +14,7 @@
    {
     "theme": "OFFSHORE",
     "status": "live, company-acknowledged; no market read",
-    "reason": "Live: IBM's own FY2010 10-K names Indian service providers among its services competitors: 'The company competes with broad based competitors including Accenture, Computer Sciences Corporation, Fujitsu and Hewlett-Packard Company (HP); India-based service providers including HCL, Infosys, Tata Consulting Services and Wipro Technologies; and, many companies that primarily focus on local markets or niche service areas.' IBM runs its own global delivery ('ITD operates a globally integrated delivery model which supports regional client-facing teams by utilizing a global network of competencies and centers.'). Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for IBM specifically."
+    "reason": "Live: IBM's own FY2009 10-K names Indian service providers among its services competitors: 'The company competes with broad based competitors including Accenture, Computer Sciences Corporation, Fujitsu and Hewlett-Packard Company (HP); India-based service providers including HCL, Infosys, Tata Consulting Services and Wipro Technologies; and, many companies that primarily focus on local markets or niche service areas.' IBM runs its own global delivery ('ITD operates a globally integrated delivery model which supports regional client-facing teams by utilizing a global network of competencies and centers.'). Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for IBM specifically."
    }
   ],
   "evidence": []
@@ -209,5 +209,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-02"
+ "generated": "2026-12-24"
 }

@@ -127,7 +127,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'Boston Scientific Corporation is a worldwide developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties including interventional cardiology, cardiac rhythm management, peripheral interventions, electrophysiology, neurovascular intervention, oncology, endoscopy, urology, gynecology and neuromodulation.' (FY2007 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2008 calls the business cyclical; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', which names no medical device maker, so the watch list is empty",
+    "why": "'Boston Scientific Corporation is a worldwide developer, manufacturer and marketer of medical devices that are used in a broad range of interventional medical specialties including interventional cardiology, cardiac rhythm management, peripheral interventions, electrophysiology, neurovascular intervention, oncology, endoscopy, urology, gynecology and neuromodulation.' (FY2007 10-K, Item 1); no Boston Scientific 10-K of FY2006-FY2007 calls the business cyclical; of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', which names no medical device maker, so the watch list is empty",
     "theme_watch": [],
     "evidence": [],
 }

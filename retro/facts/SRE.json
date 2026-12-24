@@ -931,7 +931,7 @@
    "margin_signal_name": "EPS growth (continuing operations)",
    "kind": "DURABLE",
    "kind_text": "A California utility holding company with energy infrastructure and commodities businesses",
-   "why": "'Sempra Energy is a Fortune 500 energy services holding company.' 'The Sempra Utilities are subject to extensive regulation by state, federal and local legislation and regulatory authorities, which may adversely affect the operations, performance and growth of their businesses.' (the FY2006 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
+   "why": "'Sempra Energy is a Fortune 500 energy services holding company.' 'The Sempra Utilities are subject to extensive regulation by state, federal and local legislation and regulatory authorities, which may adversely affect the operations, performance and growth of their businesses.' (the FY2006 10-K's own words; no Sempra Energy 10-K or annual report of FY2006 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
    "listing_quote": "Sempra Energy common stock is traded on the New York Stock Exchange.",
    "rows": [
     "Diluted | 4.17 | 3.62 | 3.92 | 3.48 | 2.87",
@@ -1091,7 +1091,7 @@
    "margin_signal_name": "EPS growth (continuing operations)",
    "kind": "DURABLE",
    "kind_text": "A California utility holding company with energy infrastructure and commodities businesses",
-   "why": "'Sempra Energy is a Fortune 500 energy services holding company.' 'The Sempra Utilities are subject to extensive regulation by state, federal and local legislation and regulatory authorities, which may adversely affect the operations, performance and growth of their businesses.' (the FY2007 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
+   "why": "'Sempra Energy is a Fortune 500 energy services holding company.' 'The Sempra Utilities are subject to extensive regulation by state, federal and local legislation and regulatory authorities, which may adversely affect the operations, performance and growth of their businesses.' (the FY2007 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
    "listing_quote": "Sempra Energy common stock is traded on the New York Stock Exchange.",
    "rows": [
     "Diluted | 4.26 | 4.17 | 3.62 | 3.92 | 3.48",
@@ -1411,10 +1411,10 @@
    "margin_signal_name": "EPS growth (continuing operations)",
    "kind": "DURABLE",
    "kind_text": "A California utility holding company with energy infrastructure and commodities businesses",
-   "why": "'Sempra Energy is a Fortune 500 energy services holding company whose business units provide electric, natural gas and other energy products and services to their customers.' 'Sempra Energy's cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2009 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2012 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
+   "why": "'Sempra Energy is a Fortune 500 energy services holding company whose business units provide electric, natural gas and other energy products and services to their customers.' 'Sempra Energy's cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2009 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2009 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
    "listing_quote": "Our common stock is traded on the New York Stock Exchange.",
    "theme_quotes": {
-    "CLOUD_absent": "no Sempra Energy 10-K or annual report of FY2009-FY2012 contains the word cloud"
+    "CLOUD_absent": "no Sempra Energy 10-K or annual report of FY2009 contains the word cloud"
    },
    "rows": [
     "Diluted | 4.52 | 4.43 | 4.26 | 4.17 | 3.62",
@@ -1574,10 +1574,10 @@
    "margin_signal_name": "EPS growth (continuing operations)",
    "kind": "DURABLE",
    "kind_text": "A California utility holding company with energy infrastructure and commodities businesses",
-   "why": "'Sempra Energy is a Fortune 500 energy services holding company whose business units develop energy infrastructure, operate utilities and provide related products and services to their customers.' 'Sempra Energy's cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2010 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2012 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
+   "why": "'Sempra Energy is a Fortune 500 energy services holding company whose business units develop energy infrastructure, operate utilities and provide related products and services to their customers.' 'Sempra Energy's cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2010 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2010 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
    "listing_quote": "Our common stock is traded on the New York Stock Exchange.",
    "theme_quotes": {
-    "CLOUD_absent": "no Sempra Energy 10-K or annual report of FY2009-FY2012 contains the word cloud"
+    "CLOUD_absent": "no Sempra Energy 10-K or annual report of FY2009-FY2010 contains the word cloud"
    },
    "rows": [
     "Diluted | 2.98 | 4.52 | 4.43 | 4.26 | 4.17",
@@ -1738,10 +1738,10 @@
    "margin_signal_name": "EPS growth (continuing operations)",
    "kind": "DURABLE",
    "kind_text": "A California utility holding company with energy infrastructure and commodities businesses",
-   "why": "'Sempra Energy is a Fortune 500 energy-services holding company whose business units develop energy infrastructure, operate utilities and provide related services to their customers.' 'Sempra Energy’s cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2011 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2012 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
+   "why": "'Sempra Energy is a Fortune 500 energy-services holding company whose business units develop energy infrastructure, operate utilities and provide related services to their customers.' 'Sempra Energy’s cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2011 10-K's own words; no Sempra Energy 10-K or annual report of FY2006-FY2011 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
    "listing_quote": "Our common stock is traded on the New York Stock Exchange.",
    "theme_quotes": {
-    "CLOUD_absent": "no Sempra Energy 10-K or annual report of FY2009-FY2012 contains the word cloud"
+    "CLOUD_absent": "no Sempra Energy 10-K or annual report of FY2009-FY2011 contains the word cloud"
    },
    "rows": [
     "Diluted | 5.62 | 2.98 | 4.52 | 4.43 | 4.26",
@@ -1901,10 +1901,10 @@
    "margin_signal_name": "EPS growth (continuing operations)",
    "kind": "DURABLE",
    "kind_text": "A California utility holding company with energy infrastructure and commodities businesses",
-   "why": "'Sempra Energy is a Fortune 500 energy-services holding company whose operating units develop energy infrastructure, operate utilities and provide related services to their customers.' 'Sempra Energy’s cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2011 10-K's own words; the holding company sentence from the 8-K of 2012-05-11's recast Item 7; no Sempra Energy 10-K or annual report of FY2006-FY2012 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
+   "why": "'Sempra Energy is a Fortune 500 energy-services holding company whose operating units develop energy infrastructure, operate utilities and provide related services to their customers.' 'Sempra Energy’s cash flows, ability to pay dividends and ability to meet its debt obligations largely depend on the performance of its subsidiaries.' (the FY2011 10-K's own words; the holding company sentence from the 8-K of 2012-05-11's recast Item 7; no Sempra Energy 10-K or annual report of FY2006-FY2011 uses the word cyclical, so DURABLE, the MU, SO, NEE, EIX and PCG rule)",
    "listing_quote": "Our common stock is traded on the New York Stock Exchange.",
    "theme_quotes": {
-    "CLOUD_absent": "no Sempra Energy 10-K or annual report of FY2009-FY2012 contains the word cloud"
+    "CLOUD_absent": "no Sempra Energy 10-K or annual report of FY2009-FY2011 contains the word cloud"
    },
    "rows": [
     "Diluted | 5.51 | 2.86 | 4.52 | 4.40 | 4.26",

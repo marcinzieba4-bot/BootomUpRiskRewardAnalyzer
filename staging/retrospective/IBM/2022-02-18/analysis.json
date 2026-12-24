@@ -14,7 +14,7 @@
    {
     "theme": "OFFSHORE",
     "status": "live, company-acknowledged; no market read",
-    "reason": "Live: IBM's own FY2021 10-K names Indian service providers among its services competitors: 'We compete with broad-based competitors including: Accenture, Capgemini, DXC Technology (DXC), Fujitsu; cloud services providers; India-based service providers; the consulting practices of public accounting firms; and many companies that primarily focus on local markets or niche service areas.' IBM runs its own global delivery ('The market contains a diverse set of competitors, with GTS the share leader. In Infrastructure & Cloud Services, our competitors include: Atos, DXC, Fujitsu, HCL, Infosys,Tata Consulting Services, Wipro and many companies that primarily focus on local markets or niche service areas.'). Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for IBM specifically."
+    "reason": "Live: IBM's own FY2020 10-K names Indian service providers among its services competitors: 'We compete with broad-based competitors including: Accenture, Capgemini, DXC Technology (DXC), Fujitsu; cloud services providers; India-based service providers; the consulting practices of public accounting firms; and many companies that primarily focus on local markets or niche service areas.' IBM runs its own global delivery ('The market contains a diverse set of competitors, with GTS the share leader. In Infrastructure & Cloud Services, our competitors include: Atos, DXC, Fujitsu, HCL, Infosys,Tata Consulting Services, Wipro and many companies that primarily focus on local markets or niche service areas.'). Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for IBM specifically."
    },
    {
     "theme": "CLOUD",
@@ -223,5 +223,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-02"
+ "generated": "2026-12-24"
 }

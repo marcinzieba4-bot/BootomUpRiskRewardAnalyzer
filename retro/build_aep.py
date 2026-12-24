@@ -255,6 +255,7 @@ def build(as_of, facts, raw, spx, engine, out, engine2=None):
     for p in public:
         check_print(p)
     h = copy.deepcopy(vintages[-1])
+    tenk = h["fy_label"].replace("FY", "FY20")   # the 10-K the vintage's words come from: a Q4 release moves fy_label on before the year's 10-K is public
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
@@ -421,13 +422,13 @@ def build(as_of, facts, raw, spx, engine, out, engine2=None):
                       f"'{live[0][2]}'), so the watch list is empty" if len(live) == 1 else
                       "; no disruption theme in the registry covers an electric utility on this date: "
                       + "; ".join(f"{k} (live from {d}) is scoped to '{sc}'" for d, k, sc in live)
-                      + "; no AEP 10-K of FY2009-FY2012 contains the word cloud or offshore, so the watch list is empty")
+                      + f"; no AEP 10-K of FY2009-{tenk} contains the word cloud or offshore, so the watch list is empty")
     if h.get("theme_reads"):
         # (AEP 2014-2017) each live theme's reading on the vintage's own 10-K; ENERGY_TRANSITION, scoped to oil, gas and coal reserves and
         # refining, is in scope as SWEPCo owns and operates a lignite mine, and the CO2 risk factor is the company's own acknowledgement:
         # on the watch list, no market read, no factor pair, text only (the SO encoding, retro/README.md, "SO 2014-2017")
         rd = h["theme_reads"]
-        why = h["why"] + "; the live themes read on the " + h["fy_label"].replace("FY", "FY20") + " 10-K's own words: " + "; ".join(
+        why = h["why"] + "; the live themes read on the " + tenk + " 10-K's own words: " + "; ".join(
             f"{k} (live from {d}): {rd[k]}" for d, k, _ in live)
         # (AEP 2022-2026) the watch list only while the vintage carries the 10-K's own lignite-mine words (to the FY2022 10-K); from the
         # FY2023 10-K its ENERGY_TRANSITION reading is out of scope, and the watch list is empty
@@ -437,7 +438,7 @@ def build(as_of, facts, raw, spx, engine, out, engine2=None):
             val_word = ("a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median")
             stage = "transition"
             watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
-                      "reason": (f"Live: American Electric Power's own {h['fy_label'].replace('FY', 'FY20')} 10-K says '{h['reserves_quote']}' "
+                      "reason": (f"Live: American Electric Power's own {tenk} 10-K says '{h['reserves_quote']}' "
                                  f"and, of CO2 regulation, '{h['transition_quote']}' The stock trades at {close / eps_now:.1f}x {fy_e_s} — "
                                  f"{val_word}. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market "
                                  "pricing decarbonisation of AEP's lignite mine and the coal-fired units it serves specifically.")}]

@@ -625,7 +625,7 @@ def vintage(fy):
          "cash_return_text": f"dividends $0.38 a quarter; purchases of treasury stock ${-buy:,.1f}M in {fy} (FY{fy} 10-K, statement of cash flows)",
          "groups": segments(fy), "groups_basis": f"FY{fy % 100:02d} revenues by segment, the rest as other (FY{fy} 10-K, segment note)",
          "why": (f"'{OPENING[fy]}' (FY{fy} 10-K, Item 1); its risk factors: '{RISK[fy][0]}' and '{RISK[fy][1]}'; no 10-K of "
-                 "FY2006-FY2008 calls the business cyclical"),
+                 f"FY2006{'' if fy == 2006 else f'-FY{fy}'} calls the business cyclical"),
          "pe_window_start": "", "normalization": normalization(fy)}
     quote(p, f"{fy} | 1.52 | 0.38 | 0.38 | 0.38 | 0.38")
     if fy >= 2007:
@@ -646,7 +646,7 @@ for p in PRINTS:
         continue
     if a["fy"] == 2007:
         assert a["eps_gaap"] == -0.75 or a["eps_gaap"] == 1.49
-        a["excluded"] = EXCL_2007
+        a["excluded"] = EXCL_2007.replace("release and the FY2007 10-K)", "release)")   # the 10-K is not public yet
         a["normalization_note"] = "FY07 GAAP diluted EPS $1.49 from the Q4 2007 release, excluded as a distorted year (below)"
     else:
         a["normalization_note"] = (f"FY{a['fy'] % 100:02d} ${a['eps_gaap']:.2f} GAAP diluted EPS from the {p['quarter']} release "

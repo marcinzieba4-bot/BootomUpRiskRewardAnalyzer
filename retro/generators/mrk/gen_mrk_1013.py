@@ -444,7 +444,7 @@ for q, acc, sid, nxt in REL:
         assert len(tc) == 6 and "Global4Q" in hdr.replace(" ", ""), (q, tc)
         us_pct = intl_pct = None
         geo_note = ("U.S. and international sales n/r: the release's sales tables are Supplemental Combined Non-GAAP (pro forma, "
-                    "unused) and print no GAAP split; the FY2009 10-K's revenues by area less Old Merck's first nine months give it")
+                    "unused) and print no GAAP split")
         lu, li = OLD["Q4 2008"]["us_m"], OLD["Q4 2008"]["intl_m"]
         geo_later = {"published": SOURCES["MK22"]["published"], "source": "MK22", "us_m": US09_Q4, "intl_m": INTL09_Q4,
                      "us_prior_m": lu, "intl_prior_m": li, "us_pct": pct(US09_Q4, lu), "intl_pct": pct(INTL09_Q4, li),
@@ -971,7 +971,7 @@ VINTAGES = [vintage(fy) for fy in TENK]
 #    cloud, asserted above)
 # ══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
 THEME_READINGS = {"CLOUD": ("read as out of scope: its registered scope names no pharmaceutical business, and no Merck 10-K of "
-                            "FY2009-FY2012 contains the word cloud")}
+                            "FY2009-{tenk} contains the word cloud")}       # the builder fills in the latest public 10-K
 
 # ══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
 # 8. Write: the base, unchanged, then the 2010-2013 facts appended

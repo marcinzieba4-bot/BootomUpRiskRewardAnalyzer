@@ -14,7 +14,7 @@
    {
     "theme": "ENERGY_TRANSITION",
     "status": "live, company-acknowledged; no market read",
-    "reason": "Live: Kinder Morgan's own FY2018 10-K says 'We own an approximately 97% working interest in the SACROC unit, an approximately 50% working interest in the Yates unit, an approximately 99% working interest in the Katz unit and a 99% working interest in the Goldsmith Landreth unit and a 100% working interest in the Tall Cotton field.' and, of greenhouse gas laws and regulations, 'Such laws or regulations could also lead to reduced demand for hydrocarbon products that are deemed to contribute to greenhouse gases, or restrictions on their use, which in turn could adversely affect demand for our products and services.' The stock trades at 27.8x FY19E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Kinder Morgan's oil reserves and the hydrocarbons its pipelines carry specifically."
+    "reason": "Live: Kinder Morgan's own FY2017 10-K says 'We own an approximately 97% working interest in the SACROC unit, an approximately 50% working interest in the Yates unit, an approximately 99% working interest in the Katz unit and a 99% working interest in the Goldsmith Landreth unit and a 100% working interest in the Tall Cotton field.' and, of greenhouse gas laws and regulations, 'Such laws or regulations could also lead to reduced demand for hydrocarbon products that are deemed to contribute to greenhouse gases, or restrictions on their use, which in turn could adversely affect demand for our products and services.' The stock trades at 27.8x FY19E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Kinder Morgan's oil reserves and the hydrocarbons its pipelines carry specifically."
    }
   ],
   "evidence": []
@@ -264,5 +264,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-11-16"
+ "generated": "2026-12-24"
 }

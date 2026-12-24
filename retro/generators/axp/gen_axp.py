@@ -605,7 +605,8 @@ for vfy in (2006, 2007, 2008):
                r1(pct(tot[1] - disc[1] - fees[1], tot[0] - disc[0] - fees[0]))]]
     srcs = sorted({h[y]["src"] for y in h}, key=lambda x: int(x[3:]))
     why = (" ".join(f"'{s}'" for s in qs) + f" (FY{vfy} 10-K); DURABLE, risk 2: the 10-K ties results to card spending, credit and the "
-           "economy and names competition on merchant pricing, a cycle and a competitive field, but no 10-K of FY2006-FY2008 calls its "
+           "economy and names competition on merchant pricing, a cycle and a competitive field, but no 10-K of "
+           f"FY2006{'' if vfy == 2006 else f'-FY{vfy}'} calls its "
            "own business cyclical (the JPM, SCHW and MMM reading); no theme in taxonomy_eras.json is live for a card issuer and "
            "network on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the "
            "PEP obesity rule)")

@@ -463,7 +463,7 @@ def vintage(key, kkey, sid, fy, ong, carried):
          "margin_signal_name": "EPS growth (ongoing)",
          "kind": "DURABLE",
          "kind_text": "An electric utility holding company (rate-regulated utilities with wholesale sales)",
-         "why": (f"'{WHY_HOLD}' '{WHY_SEASON}' (the FY{fy} 10-K's own words; no AEP 10-K of FY2006-FY2008 uses the word cyclical, so "
+         "why": (f"'{WHY_HOLD}' '{WHY_SEASON}' (the FY{fy} 10-K's own words; no AEP 10-K of FY2006{'' if fy == 2006 else f'-FY{fy}'} uses the word cyclical, so "
                  "DURABLE, the MU rule)"),
          "rows": [rrev, roi5, rcont, rsh, rdps, ruo, rtrev, rpti, rtax, rocf, rcapex, rdivp]}
     return v, {"eps_gaap": gaap, "revenue": revs, "shares": shs, "revenue_sources": rsrc}

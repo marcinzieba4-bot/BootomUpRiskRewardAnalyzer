@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "'Xcel Energy is a public utility holding company. In 2007, Xcel Energy continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in 8 states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2007 10-K's own words; no FY2006-FY2008 10-K uses the word cyclical, so DURABLE); no disruption theme in the registry is live for a utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+  "why": "'Xcel Energy is a public utility holding company. In 2007, Xcel Energy continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in 8 states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2007 10-K's own words; no FY2006-FY2007 10-K uses the word cyclical, so DURABLE); no disruption theme in the registry is live for a utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "'Xcel Energy is a public utility holding company. In 2007, Xcel Energy continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in 8 states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2007 10-K's own words; no FY2006-FY2008 10-K uses the word cyclical, so DURABLE); no disruption theme in the registry is live for a utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 1.02x; +6% to EPP floor; model-vs-market gap +0.69; conservative 2yr +42%.",
+  "quality_note": "'Xcel Energy is a public utility holding company. In 2007, Xcel Energy continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in 8 states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2007 10-K's own words; no FY2006-FY2007 10-K uses the word cyclical, so DURABLE); no disruption theme in the registry is live for a utility on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 1.02x; +6% to EPP floor; model-vs-market gap +0.69; conservative 2yr +42%.",
   "theme": null
  },
  "legacy_signal_short": "ACCUMULATE",
@@ -243,5 +243,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-17"
+ "generated": "2026-12-24"
 }

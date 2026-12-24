@@ -9,7 +9,7 @@
  "pit_profile": {
   "kind": "DURABLE",
   "risk": 2,
-  "why": "'Stryker is one of the world's leading medical technology companies with the most broadly based range of products in orthopaedics and a significant presence in other medical specialties.' (SK11); the risk factors name pricing, not the economy's cycle: 'Stricter pricing guidelines for the Orthopaedic Implants industry could have a negative impact on the Company's future operating results.' The business is called cyclical in no 10-K of FY2006-FY2008.",
+  "why": "'Stryker is one of the world's leading medical technology companies with the most broadly based range of products in orthopaedics and a significant presence in other medical specialties.' (SK11); the risk factors name pricing, not the economy's cycle: 'Stricter pricing guidelines for the Orthopaedic Implants industry could have a negative impact on the Company's future operating results.' The business is called cyclical in no 10-K of FY2006-FY2007.",
   "theme_watch": [],
   "evidence": []
  },
@@ -21,7 +21,7 @@
   "business_kind": "DURABLE",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "'Stryker is one of the world's leading medical technology companies with the most broadly based range of products in orthopaedics and a significant presence in other medical specialties.' (SK11); the risk factors name pricing, not the economy's cycle: 'Stricter pricing guidelines for the Orthopaedic Implants industry could have a negative impact on the Company's future operating results.' The business is called cyclical in no 10-K of FY2006-FY2008.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.13x; -26% to EPP floor; model-vs-market gap +1.33; conservative 2yr +117%.",
+  "quality_note": "'Stryker is one of the world's leading medical technology companies with the most broadly based range of products in orthopaedics and a significant presence in other medical specialties.' (SK11); the risk factors name pricing, not the economy's cycle: 'Stricter pricing guidelines for the Orthopaedic Implants industry could have a negative impact on the Company's future operating results.' The business is called cyclical in no 10-K of FY2006-FY2007.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.13x; -26% to EPP floor; model-vs-market gap +1.33; conservative 2yr +117%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -250,5 +250,5 @@
   }
  ],
  "warnings": [],
- "generated": "2026-12-01"
+ "generated": "2026-12-23"
 }

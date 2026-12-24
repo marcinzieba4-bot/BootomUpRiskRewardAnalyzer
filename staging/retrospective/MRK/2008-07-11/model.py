@@ -95,7 +95,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'Merck & Co., Inc. (“Merck” or the “Company”) is a global research-driven pharmaceutical company that discovers, develops, manufactures and markets a broad range of innovative products to improve human and animal health.' (FY2007 10-K, Item 1); its risk factors: 'Certain of the Company’s major products are going to lose patent protection in the near future and, when that occurs, the Company expects a significant decline in sales of those products.' and 'The Company faces intense competition from lower-cost generic products.'; no 10-K of FY2006-FY2008 calls the business cyclical",
+    "why": "'Merck & Co., Inc. (“Merck” or the “Company”) is a global research-driven pharmaceutical company that discovers, develops, manufactures and markets a broad range of innovative products to improve human and animal health.' (FY2007 10-K, Item 1); its risk factors: 'Certain of the Company’s major products are going to lose patent protection in the near future and, when that occurs, the Company expects a significant decline in sales of those products.' and 'The Company faces intense competition from lower-cost generic products.'; no 10-K of FY2006-FY2007 calls the business cyclical",
     "theme_watch": [],
     "evidence": [],
 }

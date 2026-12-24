@@ -522,7 +522,7 @@ def main():
                             "of filings before the 2004 two-for-one split doubled)"),
             "margin_signal_name": "Operating margin change", "kind": "DURABLE",
             "kind_text": "A branded consumer products company",
-            "why": (f"'{why1}' '{why2}' (the FY{fy} 10-K; no 10-K of FY2007-FY2009 calls the business cyclical, so DURABLE, label only)"),
+            "why": (f"'{why1}' '{why2}' (the FY{fy} 10-K; no 10-K of FY2007{'' if fy == 2007 else f'-FY{fy}'} calls the business cyclical, so DURABLE, label only)"),
             "groups": gr, "groups_basis": f"FY{fy % 100:02d} segment net sales (the 10-K's segment results)", "group_rows": grows,
             "fcf_b": round((ov[0] + cv[0]) / 1000, 2), "fcf_label": f"FY{fy % 100:02d}",
             "fcf_note": f"total operating activities ${ov[0]:,.0f}M less capital expenditures ${-cv[0]:,.0f}M (the statement of cash flows)",

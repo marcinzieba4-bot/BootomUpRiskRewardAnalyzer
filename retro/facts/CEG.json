@@ -675,7 +675,7 @@
    "groups_basis": "FY2023 operating revenues by reportable segment (electric revenues by region) and Other, as the 10-K's results of operations tabulate them; mark-to-market gains (losses) of $1,399M left out of the split",
    "dividend_annual": 1.41,
    "dividend_note": "4 x the quarterly dividend the CE16 states: 'The 2024 quarterly dividend will be $0.3525 per share.'",
-   "why": "no FY2023-FY2025 10-K calls the business cyclical (the word does not occur), so the kind is DURABLE (label only; the LLY rule); the CE16's own description: 'We are the nation’s largest producer of carbon-free energy and a leading supplier of energy products and services to businesses, homes, community aggregations and public sector customers across the continental United States'",
+   "why": "the FY2023 10-K does not call the business cyclical (the word does not occur), so the kind is DURABLE (label only; the LLY rule); the CE16's own description: 'We are the nation’s largest producer of carbon-free energy and a leading supplier of energy products and services to businesses, homes, community aggregations and public sector customers across the continental United States'",
    "theme_reads": {
     "OFFSHORE": "no FY2023 10-K sentence names offshore delivery of IT services; the theme is scoped to IT services",
     "CLOUD": "the 10-K's one cloud sentence is an accounting policy ('Similar costs incurred for cloud-based solutions treated as service arrangements are capitalized in Other current assets and Deferred debits and other assets in the Consolidated Balance Sheets.')",
@@ -881,7 +881,7 @@
    "groups_basis": "FY2024 operating revenues by reportable segment (electric revenues by region) and Other, as the 10-K's results of operations tabulate them; mark-to-market gains (losses) of $316M left out of the split",
    "dividend_annual": 1.5512,
    "dividend_note": "4 x the quarterly dividend the CE21 states: 'The 2025 quarterly dividend will be $0.3878 per share.'",
-   "why": "no FY2023-FY2025 10-K calls the business cyclical (the word does not occur), so the kind is DURABLE (label only; the LLY rule); the CE21's own description: 'We are the nation’s largest producer of reliable, emissions-free energy and a leading energy supplier to businesses, homes and public sector customers nationwide'",
+   "why": "no FY2023-FY2024 10-K calls the business cyclical (the word does not occur), so the kind is DURABLE (label only; the LLY rule); the CE21's own description: 'We are the nation’s largest producer of reliable, emissions-free energy and a leading energy supplier to businesses, homes and public sector customers nationwide'",
    "theme_reads": {
     "OFFSHORE": "no FY2023 10-K sentence names offshore delivery of IT services; the theme is scoped to IT services",
     "CLOUD": "the 10-K's one cloud sentence is an accounting policy ('Similar costs incurred for cloud-based solutions treated as service arrangements are capitalized in Other current assets and Deferred debits and other assets in the Consolidated Balance Sheets.')",

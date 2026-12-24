@@ -936,7 +936,7 @@
    "margin_signal_name": "EPS growth (continuing)",
    "kind": "DURABLE",
    "kind_text": "An electric and natural gas utility holding company (rate-regulated utilities in eight states)",
-   "why": "'Xcel Energy is a public utility holding company. In 2006, Xcel Energy continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in 8 states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2006 10-K's own words; no FY2006-FY2008 10-K uses the word cyclical, so DURABLE)",
+   "why": "'Xcel Energy is a public utility holding company. In 2006, Xcel Energy continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in 8 states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2006 10-K's own words; it does not use the word cyclical, so DURABLE)",
    "rows": [
     "Operating revenues | 9,840 | 9,625 | 8,216 | 7,731 | 6,893",
     "Average number of common and potentially dilutive shares outstanding (000’s)(c) | 429,605 | 425,671 | 423,334 | 418,912 | 384,646",
@@ -1109,7 +1109,7 @@
    "margin_signal_name": "EPS growth (continuing)",
    "kind": "DURABLE",
    "kind_text": "An electric and natural gas utility holding company (rate-regulated utilities in eight states)",
-   "why": "'Xcel Energy is a public utility holding company. In 2007, Xcel Energy continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in 8 states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2007 10-K's own words; no FY2006-FY2008 10-K uses the word cyclical, so DURABLE)",
+   "why": "'Xcel Energy is a public utility holding company. In 2007, Xcel Energy continuing operations included the activity of four utility subsidiaries that serve electric and natural gas customers in 8 states.' 'Our operating results may fluctuate on a seasonal and quarterly basis and can be adversely affected by milder weather.' (the FY2007 10-K's own words; no FY2006-FY2007 10-K uses the word cyclical, so DURABLE)",
    "rows": [
     "Operating revenues | 10,034 | 9,840 | 9,625 | 8,216 | 7,731",
     "Average number of common and potentially dilutive shares outstanding (000's) | 433,131 | 429,605 | 425,671 | 423,334 | 418,912",

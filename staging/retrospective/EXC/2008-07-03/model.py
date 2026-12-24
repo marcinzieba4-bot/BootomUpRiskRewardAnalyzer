@@ -73,7 +73,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'Exelon, a utility services holding company, operates through its principal subsidiaries—Generation, ComEd and PECO—as described below, each of which is treated as an operating segment by Exelon.' 'Generation’s business consists of its owned and contracted electric generating facilities, its wholesale energy marketing operations and its competitive retail sales operations.' (the FY2007 10-K's own words; no Exelon 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for a utility holding company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+    "why": "'Exelon, a utility services holding company, operates through its principal subsidiaries—Generation, ComEd and PECO—as described below, each of which is treated as an operating segment by Exelon.' 'Generation’s business consists of its owned and contracted electric generating facilities, its wholesale energy marketing operations and its competitive retail sales operations.' (the FY2007 10-K's own words; no Exelon 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for a utility holding company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
     "theme_watch": [],
     "evidence": [],
 }

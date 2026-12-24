@@ -978,7 +978,7 @@
    "margin_signal_name": "Pre-tax margin change",
    "kind": "DURABLE",
    "kind_text": "A natural gas producer, gatherer, processor and pipeline company",
-   "why": "'We are a natural gas company originally incorporated under the laws of the state of Nevada in 1949 and reincorporated under the laws of the state of Delaware in 1987.' 'Prices for electricity, natural gas liquids, natural gas and other commodities are volatile and this volatility could adversely affect our financial results, cash flows, access to capital and ability to maintain existing businesses.' (the FY2006 10-K's own words; no Williams 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+   "why": "'We are a natural gas company originally incorporated under the laws of the state of Nevada in 1949 and reincorporated under the laws of the state of Delaware in 1987.' 'Prices for electricity, natural gas liquids, natural gas and other commodities are volatile and this volatility could adversely affect our financial results, cash flows, access to capital and ability to maintain existing businesses.' (the FY2006 10-K's own words; no Williams 10-K of FY2006 uses the word cyclical, so DURABLE, the MU rule)",
    "rows": [
     "Revenues(1) | 9,376.4 | 9,781.4 | 8,407.5 | 8,615.0 | 3,295.5",
     "Income (loss) from continuing operations(2) | 347.0 | 472.1 | 148.6 | (248.0) | (433.1)",
@@ -1087,7 +1087,7 @@
    "margin_signal_name": "Pre-tax margin change",
    "kind": "DURABLE",
    "kind_text": "A natural gas producer, gatherer, processor and pipeline company",
-   "why": "'Today, we primarily find, produce, gather, process and transport natural gas.' 'Prices for natural gas liquids, natural gas and other commodities are volatile and this volatility could adversely affect our financial results, cash flows, access to capital and ability to maintain existing businesses.' (the FY2007 10-K's own words; no Williams 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+   "why": "'Today, we primarily find, produce, gather, process and transport natural gas.' 'Prices for natural gas liquids, natural gas and other commodities are volatile and this volatility could adversely affect our financial results, cash flows, access to capital and ability to maintain existing businesses.' (the FY2007 10-K's own words; no Williams 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule)",
    "rows": [
     "Revenues(1) | 10,558 | 9,376 | 9,781 | 8,408 | 8,615",
     "Income (loss) from continuing operations(2) | 847 | 347 | 473 | 149 | (248)",

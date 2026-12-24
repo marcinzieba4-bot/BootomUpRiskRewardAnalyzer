@@ -240,6 +240,7 @@ def build(as_of, facts, raw, spx, engine, out):
             del p["raw"]["yield_related_only"]
             public[k] = p
     h = vintages[-1]                                   # latest annual history public on AS_OF
+    tenk = h["fy_label"].replace("FY", "FY20")   # the 10-K the vintage's words come from: a Q4 release moves fy_label on before the year's 10-K is public
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     # a Q4 print's full-year actuals extend the annual history from its release until the year's 10-K (the ACN rollover rule)
     for p in public:
@@ -401,7 +402,7 @@ def build(as_of, facts, raw, spx, engine, out):
         if "GENAI" in keys:      # (WM 2022-2026) the 10-Ks' own artificial intelligence words, text only
             own["GENAI"] = h.get("ai_words")
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
-        tk = f"FY20{h['fy_label'][2:]} 10-K"
+        tk = f"{tenk} 10-K"
         words = "; ".join(f"for {k} the {tk} says '{w}'" for k, w in own.items() if w)
         sold = (f" (the {tk}: '{h['reserves_sold_quote']}')" if h.get("reserves_sold_quote") else "")
         why += (f"; no disruption theme in the registry is live for a solid waste company on this date (of the live themes, {scopes}: "
@@ -423,7 +424,7 @@ def build(as_of, facts, raw, spx, engine, out):
         val_word = ("a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median")
         stage = "transition"
         watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
-                  "reason": (f"Live: Waste Management's own FY20{h['fy_label'][2:]} 10-K names '{h['reserves_quote']}' and its risk factor "
+                  "reason": (f"Live: Waste Management's own {tenk} 10-K names '{h['reserves_quote']}' and its risk factor "
                              f"reads '{h['ghg_quote']}' The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as "
                              "DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of "
                              "Waste Management's oil and gas interests specifically.")}]

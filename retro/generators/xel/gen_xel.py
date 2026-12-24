@@ -410,7 +410,7 @@ def vintage(f, eps_n, eps_s, gaap, carried, norm_tail=""):
          "margin_signal_name": "EPS growth (continuing)",
          "kind": "DURABLE",
          "kind_text": "An electric and natural gas utility holding company (rate-regulated utilities in eight states)",
-         "why": (f"'{WHY_HOLD[f]}' '{WHY_SEASON[f]}' (the FY{f} 10-K's own words; no FY2006-FY2008 10-K uses the word cyclical, so "
+         "why": (f"'{WHY_HOLD[f]}' '{WHY_SEASON[f]}' (the FY{f} 10-K's own words; {'it does not use' if f == 2006 else f'no FY2006-FY{f} 10-K uses'} the word cyclical, so "
                  "DURABLE)"),
          "rows": [SEL[f][k][1] for k in ("rev", "sh", "eps", "dps")] + srows}
     for k in ("revenue_usd_b", "diluted_shares_m", "revenue_sources", "shares_sources", "eps_gaap"):

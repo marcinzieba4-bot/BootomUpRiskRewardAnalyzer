@@ -113,7 +113,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": "DURABLE",
     "risk": 2,
-    "why": "'Edison International is a holding company and, as such, Edison International has no operations of its own.' 'SCE’s financial viability depends upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'EME has substantial interests in merchant energy power plants which are subject to market risks related to wholesale energy prices.' (the FY2007 10-K's own words; no Edison International 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+    "why": "'Edison International is a holding company and, as such, Edison International has no operations of its own.' 'SCE’s financial viability depends upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'EME has substantial interests in merchant energy power plants which are subject to market risks related to wholesale energy prices.' (the FY2007 10-K's own words; no Edison International 10-K of FY2006-FY2007 uses the word cyclical, so DURABLE, the MU rule)",
     "theme_watch": [],
     "evidence": [],
 }

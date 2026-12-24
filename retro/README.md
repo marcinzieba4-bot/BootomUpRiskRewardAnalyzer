@@ -113821,6 +113821,31 @@ February 2025 peak; those from April 2023 land after the drop. Judge a series by
 stock over a few months mostly tests "buy lower". Testing stock selection needs
 many tickers on the same dates.
 
+### Wording corrections of 2026-12-23 and 2026-12-24: reports named before they were public
+
+Text only, in 3,212 staged models. A rebuild of all 31,424 dates of the 33 tickers changed these words and nothing else: no price, estimate,
+metric, class or tier. Outcomes were known by then and played no part.
+
+- **1,610 models in AEP, AWK, AXP, BSX, DTE, EIX, EXC, MMM, MRK, PCG, PEG, PG, SO, SRE, SYK, WM and WMB** made a claim about a company report
+  before its publication:
+  - a range that ran ahead ("no 10-K of FY2006-FY2008" in a 2008 model). It now ends at the latest report public on the date;
+  - a wrong label over the right quotation. A Q4 release moves `fy_label` on, while the quoted words still come from the last public 10-K.
+    The builders of AEP, PEG, SO, SYK and WM now name that report (`tenk`);
+  - two later figures in the text, used in no calculation: AXP's FY2017 GAAP EPS as restated a year later ($2.99), and MRK's FY2017 EPS and
+    net income from the 10-K ($0.87, $2,394M) before it was filed.
+- **105 CVX models, 2020-02-21 to 2022-02-18,** said intersegment sales were included. From the FY2019 10-K the segment table's totals come
+  after the eliminations ("Intersegment Elimination" lines inside each segment). To FY2018 the totals include them, so the older text is right
+  and stays.
+- **Kept:** "until the 10-K" in the notes on a Q4 release's figures. It says when a figure is replaced and nothing about the report.
+- **2026-12-24, the same in 15 more tickers: 793 models** of BKR, CEG, CRM, D, FISV, IBM, JNJ, KMI, MSFT, NEE, NFLX, NKE, PFE, SCHW and XEL. No
+  figure was early, but MSFT (one model) and NFLX (two) quoted a few words of the next 10-K. D, IBM, KMI, NEE and SCHW had the wrong label over the right quotation; their builders now use `tenk`. The other cases were
+  ranges that ran ahead (CEG, IBM, XEL) and pointers to a later 10-K.
+  - Where the pointer stood in one fixed note, it is gone from every date that uses the note, so 704 models whose text was already right lost
+    a clause too (664 of them CRM's, on the 2013 split).
+- **The 43 tickers of pull requests 18 to 23** were scanned the same way on 2026-12-24, and none has the problem.
+- **When you write a builder or a sheet:** a sentence about a company's reports ends at the vintage's own year, and names the 10-K it quotes, not
+  `fy_label`. `forward_refs.py` and `leak_scan.py` do not catch either case.
+
 ### Adding dates (the per-year procedure)
 
 Each step exists because skipping it once let something through. Tools are in `retro/tools/`; downloaded

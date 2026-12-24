@@ -691,8 +691,9 @@ for q in ("Q4 2021", "Q4 2022", "Q4 2023", "Q4 2024", "Q4 2025"):
     y = a["fy"]
     a["eps_normalized"] = a["eps_gaap"]
     if y == 2023:
-        a["excluded"] = EXCL23
-        a["normalization_note"] = "FY23 excluded: " + EXCL23.split("; as the latest year")[0]
+        x23 = EXCL23.replace(" release and the FY2023 10-K)", " release)")       # the 10-K is not public yet
+        a["excluded"] = x23
+        a["normalization_note"] = "FY23 excluded: " + x23.split("; as the latest year")[0]
         continue
     a["normalization_note"] = (f"FY{y % 100:02d} ${a['eps_gaap']:.2f} GAAP diluted EPS{' from continuing operations' if y == 2021 else ''} "
                                f"from the {q} release ({kept_text(TESTS[y])}; the company's non-GAAP figure also removes the recurring "

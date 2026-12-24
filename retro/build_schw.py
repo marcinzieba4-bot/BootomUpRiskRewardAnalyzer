@@ -188,6 +188,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     h = vintages[-1]                                   # latest annual history public on AS_OF
+    tenk = h["fy_label"].replace("FY", "FY20")         # the 10-K the vintage's words come from: a Q4 release moves fy_label on before the year's 10-K is public
     # prints published by AS_OF that report a fiscal year after the history (a Q4 print reports the year just ended, so it stays in
     # scope after the 10-K that follows it)
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
@@ -334,7 +335,6 @@ def build(as_of, facts, raw, spx, engine, out):
             named = [words[k] for k in live_k if k != "CRYPTO" and not (k == "CLOUD" and h.get("cloud_words"))
                      and not (k == "GENAI" and h.get("ai_words"))]
             none10k = "no 10-K names " + ", ".join(named[:-1]) + " or " + named[-1]
-            tenk = h['fy_label'].replace('FY', 'FY20')
             if h.get("cloud_words"):
                 # (SCHW 2022-2026) from the FY2021 10-K the cloud words are Schwab's own reliance on cloud technologies
                 # ('cloud_reading'); before it, an accounting standard
