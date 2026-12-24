@@ -30,7 +30,7 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 | QCOM | 2018-2021 | session_01XUZFMiDGKeASdDUnF4dEJ8 | 12-24 14:40 | merged: 209 dates, RICH 199, FAIR 10 (FY2017 out 93 or at $3.13 53, the February 2018 estimate as a guide 48, non-GAAP EPS 47, three-year window 46, BASE on the latest quarter 44, FY2018 in at a derived figure 28, last four quarters 34); FY2018 left out as a distorted year; hindsight: 61 of 209 calls held |
 | TXN | 2018-2021 | session_01XUZFMkMJZUfYrgZJzGVziL | 12-24 14:42 | merged: 209 dates, RICH 208, FAIR 1 (last four quarters plus two-year window 69, two-year window 52, three-year 27, last four quarters 12, signals at XBULL 35, 2017 without the tax charge 1) |
 | ASML | 2018-2021 | session_01XUZFMj7T6gRGotdrNMnug4 | 12-24 14:51 | merged: 209 dates, RICH 198, FAIR 11 (two-year window 61, three-year 45, FY2009 kept 30, history from FY2013 27, outlooks as words 25, last four quarters 11, signals at BEAR 11); guidance withheld on 2020-04-15; FY2016 and FY2017 restated from 2019-01-23 |
-| TXN | 2022-2026 | session_01XUZFMnEgW7SxhbRfh9qy7Q | 12-24 15:03 | running |
+| TXN | 2022-2026 | session_01XUZFMnEgW7SxhbRfh9qy7Q | 12-24 15:03 | merged, series complete (990 dates): 259 dates, RICH 182, CHEAP 66, FAIR 11; last date 2026-12-18 RICH, AVOID, $299.90, 55.0x $5.45 (last four quarters with a two-year window 85, two-year window 64, BULL at BASE's rate 61, three-year window 46, without the listed charges 31, last four quarters 25, signals at BEAR 75) |
 | MRVL | 2022-2026 | session_01XUZFMhgc6Jwu5UvrMxLNgm | 12-24 15:06 | running |
 | QCOM | 2022-2026 | session_01XUZFMkGkiNJ8nwDARrW1vu | 12-24 15:11 | running |
 | ASML | 2022-2026 | session_01XUZFMkgWDEsaeKrvRY7ZiY | 12-24 15:16 | running |
