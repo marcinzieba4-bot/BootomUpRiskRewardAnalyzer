@@ -2790,6 +2790,33 @@
     "note": "Texas Instruments' name for the former National Semiconductor; first used in its results release of 2011-10-24"
    },
    {
+    "term": "RFAB2",
+    "first_seen": "2022-02-04",
+    "note": "Texas Instruments' second wafer factory in Richardson, Texas; earliest EDGAR full-text search hit under CIK 97476 (file date, approximate)"
+   },
+   {
+    "term": "LFAB1",
+    "first_seen": "2024-02-02",
+    "note": "Texas Instruments' first wafer factory in Lehi, Utah, numbered; earliest EDGAR full-text search hit under CIK 97476 (file date, approximate)"
+   },
+   {
+    "term": "LFAB2",
+    "first_seen": "2024-02-02",
+    "note": "Texas Instruments' second wafer factory in Lehi, Utah; earliest EDGAR full-text search hit under CIK 97476 (file date, approximate)"
+   },
+   {
+    "term": "CHIPS and Science Act",
+    "first_seen": "2022-08-02",
+    "approx": true,
+    "note": "the U.S. law of August 2022 on semiconductor factories (TXN 2022-2026); earliest EDGAR full-text search hit among all filers, none before it (file date, an upper bound); no filing of Texas Instruments names it before its 10-Q of 2022-10-26"
+   },
+   {
+    "term": "One Big Beautiful Bill",
+    "first_seen": "2025-05-29",
+    "approx": true,
+    "note": "the U.S. tax law of July 2025 (TXN 2022-2026); earliest EDGAR full-text search hit among all filers, none before it (file date, an upper bound); no filing of Texas Instruments names it before its 10-Q of 2025-07-29"
+   },
+   {
     "term": "Jetson",
     "first_seen": "2014-05-09",
     "note": "NVIDIA's embedded computing modules; first in an NVIDIA filing in its Q1 FY15 earnings 8-K (accepted 2014-05-08 16:28 ET, after the close, so it counts from the next trading day), EDGAR full-text search"
