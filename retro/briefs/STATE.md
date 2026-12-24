@@ -31,8 +31,8 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | SIE | 2010-2013 | session_01XUZFMnJt1dQqSDoqDAPieq | 12-24 02:11 | merged 12-24: 209 dates, CHEAP 141, RICH 58, FAIR 10 (FY2008 excluded holds 37) |
 | SU | 2010-2013 | session_01XUZFMmxnnooTScmzSNjwJs | 12-24 02:25 | running |
 | AIR | 2010-2013 | session_01XUZFMkbohdphsivegFjc5a | 12-24 02:25 | running |
-| RHM | 2010-2013 | session_01XUZFMiMbsd7A1UhLCLYi4o | 12-24 02:25 | running |
-| MBG | 2010-2013 | session_01XUZFMnN5zffFNRDHCRvptg | 12-24 02:25 | running |
+| RHM | 2010-2013 | session_01XUZFMiMbsd7A1UhLCLYi4o | 12-24 02:25 | merged 12-24: 209 dates, CHEAP 202, RICH 5, FAIR 2 (FY2009 excluded as a loss; 72 if kept at a derived figure) |
+| MBG | 2010-2013 | session_01XUZFMnN5zffFNRDHCRvptg | 12-24 02:25 | merged 12-24: 209 dates, CHEAP 209 (FY2008 out holds 61) |
 | ADS | 2014-2017 | session_01XUZFMmBYTk8a1iG8XUFCtT | 12-24 02:27 | merged 12-24: 208 dates, RICH 208; and 7 reopened dates of 2013 (2010-2013 is now 53 built, 156 refused) |
 | ETN | 2014-2017 | session_01XUZFMm2K69FY1v2cW4xCL8 | 12-24 02:33 | merged 12-24: 208 dates, RICH 194, FAIR 14 (the 2009 recession in the growth rules holds 34) |
 | ORLY | 2014-2017 | session_01XUZFMmFT7V9UnAc4yaBEaf | 12-24 02:33 | merged 12-24: 208 dates, RICH 167, CHEAP 32, FAIR 9 |
@@ -40,6 +40,9 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | RTX | 2014-2017 | session_01XUZFMko8LeNVXVxZuCtgLa | 12-24 02:41 | running |
 | SIE | 2014-2017 | session_01XUZFMheRNay5bezWVWtc1q | 12-24 02:50 | running |
 | ORLY | 2018-2021 | session_01XUZFMkWFKeppXVCKfHwYmH | 12-24 03:02 | running |
+| ETN | 2018-2021 | session_01XUZFMmwjXVTuzePKAMfuxH | 12-24 03:07 | running |
+| BA | 2018-2021 | session_01XUZFMj1NETJaDwCJyem6Qd | 12-24 03:07 | running |
+| ADS | 2018-2021 | session_01XUZFMiBSvXEcRmjDPzXhGj | 12-24 03:07 | running |
 
 ## Decisions given to sessions
 
