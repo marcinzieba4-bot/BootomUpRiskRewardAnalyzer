@@ -5,28 +5,28 @@
  "sources": {
   "RM1": {
    "published": "2003-05-28",
-   "release_time": "the report prints no release day: it counts from the annual general meeting it was presented to, the latest day it can have come out; it counts from the next Xetra trading day",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
    "title": "Rheinmetall Annual Report 2002",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/en_gf_rhag_2002.pdf",
    "supports": "1998-2002 group sales and EBIT, 2001 and 2002 by sector (rule T); 2002's EPS and the gain on Heimann Systems"
   },
   "RM2": {
    "published": "2004-05-12",
-   "release_time": "the report prints no release day: it counts from the annual general meeting it was presented to, the latest day it can have come out; it counts from the next Xetra trading day",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
    "title": "Rheinmetall Annual Report 2003",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/rhag_gb2003_engl.pdf",
    "supports": "2002 and 2003 by sector (rule T); 2003's one-off items; the ordinary share's highest and lowest price of 2003"
   },
   "RM3": {
    "published": "2005-05-11",
-   "release_time": "the report prints no release day: it counts from the annual general meeting it was presented to, the latest day it can have come out; it counts from the next Xetra trading day",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
    "title": "Rheinmetall Annual Report 2004",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/rhag_gb_2004_en.pdf",
    "supports": "2003 and 2004 by sector (rule T); the number of shares of 2003 and 2004"
   },
   "RM4": {
    "published": "2006-05-10",
-   "release_time": "the report prints no release day: it counts from the annual general meeting it was presented to, the latest day it can have come out; it counts from the next Xetra trading day",
+   "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
    "title": "Rheinmetall Annual Report 2005",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2005-EQ-E-01.pdf",
    "supports": "2004 and 2005 by sector (rule T); the one class of shares since June 2005"
@@ -768,7 +768,7 @@
    "lc_pct": 10.2,
    "lc_note": "sales +10.2% as reported (the report states no currency effect for the group)",
    "factors_note": "Defence sales +17.4%, Automotive +3.4%; the quarter is the year less the nine months before",
-   "next_print": "Q1 2008 print (May 2008)"
+   "next_print": "Q1 2008 print (May 5, 2008)"
   },
   {
    "quarter": "Q1 2008",
@@ -1271,7 +1271,7 @@
    "lc_pct": -10.7,
    "lc_note": "sales -10.7% as reported (the report states no currency effect for the group)",
    "factors_note": "Defence sales +3.7%, Automotive -26.9%; the quarter is the year less the nine months before",
-   "next_print": "Q1 2009 print (May 2009)"
+   "next_print": "Q1 2009 print (May 8, 2009)"
   },
   {
    "quarter": "Q1 2009",
@@ -1649,7 +1649,7 @@
    "published": "2007-11-13",
    "source": "RM8",
    "doc": "report on 3Q/2007",
-   "words": "Rheinmetall is looking to a strong improvement in the region of €250– €260 million. (EBIT)",
+   "words": "Rheinmetall is looking to a strong improvement in the region of €250–€260 million. (EBIT)",
    "sales_b": 4.0,
    "sales_growth": 10.2,
    "sales_quote": "For all of 2007, the Rheinmetall Group predicts a sales advance of 10 percent to around €4 billion",

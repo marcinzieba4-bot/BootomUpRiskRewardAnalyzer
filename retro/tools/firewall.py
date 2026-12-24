@@ -1406,6 +1406,14 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <AIR plant>
          # </AIR plant>
          # <RHM plant>
+         "RHM": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.002, sales_pct=-99.0, df_pct=-99.0,
+                     au_pct=-99.0, bl_pct=-99.0, ebit_margin=50.0, ebit_margin_bp=-4949.5, pretax_margin=-4950.0, pretax_margin_bp=-500000.0,
+                     eps_q=0.01, eps_q_prior=9.99, eps_how="PLANTED", shares_m=1.0, shares_basis="PLANTED", lc_pct=-99.0, lc_note="PLANTED",
+                     factors_note="PLANTED", next_print="PLANTED",
+                     raw=dict(sales_m=[2, 198], ebit_m=[1, 197], ebt_m=[-99, 99], net_m=[-99, 99], df_sales_m=[1, 99], df_ebit_m=[1, 99],
+                              au_sales_m=[1, 99], au_ebit_m=[1, 99], backlog_m=[1, 99], less=None,
+                              period=dict(sales_m=[2, 198], ebit_m=[1, 197], ebt_m=[-99, 99], net_m=[-99, 99], df_sales_m=[1, 99],
+                                          df_ebit_m=[1, 99], au_sales_m=[1, 99], au_ebit_m=[1, 99]))),   # (RHM 2008-2009)
          # </RHM plant>
          # <ORLY plant>
          # </ORLY plant>
@@ -1794,6 +1802,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <AIR guide plant>
                # </AIR guide plant>
                # <RHM guide plant>
+               "RHM": dict(doc="PLANTED", words="PLANTED", sales_b=0.01, sales_growth=-99.0, sales_quote="PLANTED", sales_word="PLANTED"),
                # </RHM guide plant>
                # <ORLY guide plant>
                # </ORLY guide plant>
@@ -8919,6 +8928,24 @@ try:
     # <AIR firewall block>
     # </AIR firewall block>
     # <RHM firewall block>
+    if TICKER == "RHM":    # a later Q4 print; a later vintage whose every figure and text is planted, for the vintage's own years and the next one; a
+                           # later outlook with a group sales figure for every year guided and the cutoff's and next; a later event of each kind (RHM 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max(int(y) for y in v0["eps_normalized"]) + 1
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", q=4, fy=y0)
+        f["prints"].append(q4)
+        w = {k: ("PLANTED" if isinstance(x, str) else x) for k, x in copy.deepcopy(v0).items()}
+        w.update(published=later, sources=[last["source"]], pe_window_start="2098-01-01", groups=[["PLANTED", 1, -99]], dividend_annual=9.99,
+                 excluded_years={"2005": {"source": last["source"], "note": "PLANTED"}}, prev_fy_pretax_margin=-50.0, prev_fy_ebit_margin=-50.0,
+                 prev_fy_sales_growth=-60.0, prev_fy_df_pct=-60.0, prev_fy_au_pct=-60.0, prev_fy_bl_pct=-60.0, tax_rate=0.99, fcf_m=99999.0, cash_m=99999.0)
+        for k, x in (("eps_normalized", 0.01), ("revenue_eur_b", 0.01), ("shares_m", 1.0)):
+            w[k] = {**{y: x for y in v0[k]}, str(y0): x}
+        f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], **GUIDE_PLANT})
+        for k in ("events", "splits", "distributions"):
+            f[k].append({"published": later, "effective": later, "source": last["source"], "ratio": 9.0, "text": "PLANTED", "note": "PLANTED"})
     # </RHM firewall block>
     # <ORLY firewall block>
     # </ORLY firewall block>

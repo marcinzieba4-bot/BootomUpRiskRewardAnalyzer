@@ -26,7 +26,7 @@ from fetch_rhm import URLS  # noqa: E402
 
 D = sys.argv[1]
 CHECK = "--check" in sys.argv
-AGM = "the report prints no release day: it counts from the annual general meeting it was presented to, the latest day it can have come out"
+AGM = "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out"
 # id: (file, title, release day, (file, words) that give the day, supports)
 DOCS = {
     "RM1": ("ar2002", "Rheinmetall Annual Report 2002", "2003-05-27", ("ar2002", "to be held on Tuesday, May 27, 2003,"),
@@ -94,7 +94,7 @@ def said(f, s):
     """A sentence over several printed lines ('|' where a line ends, '=|' at an end-of-line hyphen): each line is asserted, the sentence returned."""
     for part in s.split("|"):
         quote(f, part.replace("=", "-").strip())
-    return one(s.replace("=|", "").replace("|", " ")).strip()
+    return one(s.replace("=|", "").replace("–|", "–").replace("|", " ")).strip()
 
 
 NUM = r"\(?\d[\d,]*(?:\.\d+)?\)?%?|--|\d\."
@@ -275,13 +275,15 @@ for sid, y, dfirst in (("RM9", 2007, 0), ("RM14", 2008, 1)):
                "df_sales_m": swap(s[0]), "df_ebit_m": swap(e[i:i + 2]), "au_sales_m": swap(s[1]), "au_ebit_m": swap(e[j:j + 2]), "backlog_m": swap(b[i:i + 2])}
 
 CALL = {"RM7": ("Q2 2007", 2007, 2, "RM6", "Q3 2007 print (November 12, 2007)", "six months"), "RM8": ("Q3 2007", 2007, 3, "RM7", "Q4 2007 print (March 2008)", "nine months"),
-        "RM9": ("Q4 2007", 2007, 4, "RM8", "Q1 2008 print (May 2008)", "year"), "RM10": ("Q1 2008", 2008, 1, None, "Q2 2008 print (August 12, 2008)", "three months"),
+        "RM9": ("Q4 2007", 2007, 4, "RM8", "Q1 2008 print (May 5, 2008)", "year"), "RM10": ("Q1 2008", 2008, 1, None, "Q2 2008 print (August 12, 2008)", "three months"),
         "RM11": ("Q2 2008", 2008, 2, "RM10", "Q3 2008 print (November 5, 2008)", "six months"), "RM13": ("Q3 2008", 2008, 3, "RM11", "Q4 2008 print (March 25, 2009)", "nine months"),
-        "RM14": ("Q4 2008", 2008, 4, "RM13", "Q1 2009 print (May 2009)", "year"), "RM15": ("Q1 2009", 2009, 1, None, "Q2 2009 print (August 13, 2009)", "three months"),
+        "RM14": ("Q4 2008", 2008, 4, "RM13", "Q1 2009 print (May 8, 2009)", "year"), "RM15": ("Q1 2009", 2009, 1, None, "Q2 2009 print (August 13, 2009)", "three months"),
         "RM18": ("Q2 2009", 2009, 2, "RM15", "Q3 2009 print (November 10, 2009)", "six months"), "RM19": ("Q3 2009", 2009, 3, "RM18", "Q4 2009 print (March 23, 2010)", "nine months")}
 quote("RM10", "the prospects for 2008 announced on March 19, 2008")          # confirms the day of the Annual Report 2007
 quote("RM10", "August 12, 2008                   Report on H1/2008")
 quote("RM11", "November 5, 2008                  Report on 3Q/2008")
+quote("RM9", "May 5, 2008")
+quote("RM14", "May 8, 2009")
 quote("RM15", "August 13, 2009       Report on Q2/2009")
 quote("RM18", "November 10, 2009                 Report on Q3/2009")
 quote("RM19", "March 23, 2010                    Annual report 2009")
