@@ -8,7 +8,7 @@ The annual reports are the PDFs that adidas's own page https://company.adidas.co
 allows every page; the files sit on res.cloudinary.com, whose robots.txt disallows nothing). The ad hoc releases are the company's own
 text on presseportal.ch (news aktuell, the distributor of 'euro adhoc'; its robots.txt leaves /de/pm/ open). The nine-month 2013 release is the
 company's own text on EuropaWire (robots.txt open; its licence allows the use of press releases with the source named). A refusal is final: no way round it.
-The releases from 2014 on are the PDFs that the pages under https://company.adidas.com/en/media/press-releases link to, on the same file host; the reports of 2017-2020 and the half-year reports are on the first page.
+The releases from 2014 on are the PDFs that the pages under https://company.adidas.com/en/media/press-releases link to, on the same file host; the reports from 2017 on and the half-year reports are on the first page.
 """
 import concurrent.futures as cf
 import html
@@ -22,6 +22,8 @@ import urllib.request
 UA = "retro-research/1.0"
 AR = "https://res.cloudinary.com/confirmed-web/raw/upload/{}/adidas-group/investors/financial-publications/{}"
 PR = "https://res.cloudinary.com/confirmed-web/raw/upload/{}/adidas-group/press-releases/{}"
+AI, PI = AR.replace("/raw/", "/image/"), PR.replace("/raw/", "/image/")      # the file host's folders since 2024
+PM = "https://res.cloudinary.com/confirmed-web/image/upload/{}/adidas-group/media/press_releases/{}"
 PP = "https://www.presseportal.ch/de/pm/100007772/{}"
 URLS = {
     "ar2003": AR.format("v1706002640", "2003/gb03_gesamt_en_ic9iab.pdf"), "ar2004": AR.format("v1706002625", "2004/gb04_englisch_odytby.pdf"),
@@ -120,6 +122,73 @@ URLS = {
     "9m2021": PR.format("v1706260982", "2021/20211110_press_release_adidasag_q32021results_en_fntmv6.pdf"),
     "bb202112": PR.format("v1706258305", "2021/20211201_pressrelease_adidasag_completion_of_additional_share_buyback_en_ufg6wb.pdf"),
     "bb2025": PR.format("v1706258003", "2021/20211216_pressrelease_adidasag_new_share_buyback_en_qm5cua.pdf"),
+    # the reports of 2021-2026, linked on https://company.adidas.com/en/investors/financial-reports
+    "ar2021": AR.format("v1706005125", "2021/ar21_en_gfzgnv.pdf"),
+    "ar2022": AR.format("v1712819567", "2022/annual_report_2022_en_secured_o5hwex.pdf"),
+    "ar2023": AI.format("v1714487129", "2023/2023_annual_report_adidas_EN_final_cctsob.pdf"),
+    "ar2024": AI.format("v1742283416", "2024/Q4/adidas_annual_report_2024_EN_Final_secured_c8nukv.pdf"),
+    "ar2025": AI.format("v1790580010", "2025/FY/2025_annual_report_adidas_EN_kpmxtm.pdf"),
+    "hr2022": AR.format("v1712819663", "2022/adidas_half_year_report_2022_en_jm4jkf.pdf"),
+    "hr2023": AR.format("v1706000399", "2023/h1_2023_report_en_e0yzjv.pdf"),
+    "hr2024": AI.format("v1722403492", "2024/Q2/2024_H1_Report_EN_mmjmwp.pdf"),
+    "hr2025": AI.format("v1753852841", "2025/Q2/H1_2025_Report_EN_Final_xvs0k3.pdf"),
+    "hr2026": AI.format("v1785388904", "2026/Q2/EN/H1_Report_2026_en_emhpcd.pdf"),
+    # the fact sheets (diluted share count, share price) and financial supplements (cash flow, balance sheet) that came out with the annual results, on the same page
+    "fs2021": AR.format("v1706004828", "2021/fact_sheet_fy2021_en_ewslxn.pdf"),
+    "fs2022": AR.format("v1706003769", "2022/fact_sheet_2022_fy_en_hw3p5d.pdf"),
+    "fs2023": AR.format("v1710499218", "2023/2023_fy_fact_sheet_en_final_ve4ks3.pdf"),
+    "fs2024": AI.format("v1741155735", "2024/Q4/FY_2024_Fact_Sheet_EN_Final_sopdhu.pdf"),
+    "fs2025": AI.format("v1772605768", "2025/Q4/FY_2025_Fact_Sheet_EN_fddlox.pdf"),
+    "su2021": AR.format("v1706005408", "2021/financial_supplement_fy2021_en_ptrpw2.pdf"),
+    "su2022": AR.format("v1706004084", "2022/financial_supplement_fy_2022_en_rws2ro.pdf"),
+    "su2023": AR.format("v1710499176", "2023/2023_fy_financial_supplement_en_final_qd4cns.pdf"),
+    "su2024": AI.format("v1741155589", "2024/Q4/FY_2024_Financial_Supplement_EN_Final_s5nsb8.pdf"),
+    "su2025": AI.format("v1772605768", "2025/Q4/FY_2025_Financial_supplement_EN_dyq0os.pdf"),
+    # two releases of 2025 have their tables as pictures: the supplement of the same day holds them
+    "suh12025": AI.format("v1753852841", "2025/Q2/H1_Financial_supplement_EN_Final_dwd6iy.pdf"),
+    "su9m2025": AI.format("v1761718887", "2025/Q3/Q3_2025_Financial_Supplement_EN_final_p3y7xl.pdf"),
+    # the results and ad hoc releases of 2022-2026, linked on https://company.adidas.com/en/media/press-releases
+    "bb202201": PR.format("v1706258360", "2022/20220110_pressrelease_adidas_ag_adidas_starts_its_multi-year_share_buyback_program_en_gu3ko8.pdf"),
+    "reebok4": PR.format("v1706257907", "2022/20220301_adidasag_pressrelease_reebok_en_sent_trtc3u.pdf"),
+    "q42021": PR.format("v1706257563", "2022/20220309_adidas_ag_fy2021_results_en_kfyclv.pdf"),
+    "q12022": PR.format("v1706257082", "2022/adidasag_q1_2022results_en_h3gtju.pdf"),
+    "ol202207": PR.format("v1706256848", "2022/20220726_adidasag_adidas_adjusts_outlook_for_fy_2022_mw8agu.pdf"),
+    "h12022": PR.format("v1706256678", "2022/adidasag_q2_2022_results_en_final_haz35b.pdf"),
+    "ceo2022": PR.format("v1706256503", "2022/20220822_pressrelease_adidasag_ceo_en_mcfgiu.pdf"),
+    "bb202210": PR.format("v1706255928", "2022/20221017_adidasag_pressrelease_completion_of_share_buyback_en_aiplcn.pdf"),
+    "ol202210": PR.format("v1706255659", "2022/20221020_adidasag_preliminary_q3_results_tpyprx.pdf"),
+    "yeezy": PR.format("v1706255541", "2022/20221025_adidasag_pressrelease_adidas_yeezy_en_svkvi3.pdf"),
+    "ceo2023": PR.format("v1706254810", "2022/20221108_adidasag_pressrelease_ceo_en_vykbe1.pdf"),
+    "9m2022": PR.format("v1706254384", "2022/adidasag_q3_2022results_en_final_ktbgpi.pdf"),
+    "ol202302": PR.format("v1706263390", "2023/2023-02-09-adidasag_fy_2023_guidance_en_iaecky.pdf"),
+    "q42022": PR.format("v1706263112", "2023/20230308_2_adidas_ag_fy2022_results_en_dj4qok.pdf"),
+    "q12023": PR.format("v1706262203", "2023/20230505_adidasag_q1_2023results_en_qiyteh.pdf"),
+    "ol202307": PR.format("v1706541831", "2023/2023-07-24-adidasag_q22023_pre-announcement_final_en_axg6bt.pdf"),
+    "h12023": PR.format("v1706194564", "2023/2023-08-03-adidasag_q2_2023results_en_pnlb8a.pdf"),
+    "ol202310": PR.format("v1706193538", "2023/2023-10-17-adidasag_q32023_pre-announcement_final_en_bpeyen.pdf"),
+    "9m2023": PR.format("v1705997000", "2023/adidasag_q3_2023results_final_en_yvmx25.pdf"),
+    "pre202401": PR.format("v1706869503", "2024/adidasag_preliminary_fy_2023_results_final_en_t7ecs8.pdf"),
+    "q42023": AR.format("v1710499226", "2023/adidas_ag_fy2023_results_en_final_bmt7gz.pdf"),
+    "ol202404": PM.format("v1713281350", "2024/adidasAG_Q12024_Pre-Announcement_FINAL_EN_ldbnkx.pdf"),
+    "q12024": PM.format("v1714452796", "2024/adidasAG_Q1_2024Results_EN_final_ymuce3.pdf"),
+    "ol202407": PM.format("v1721143744", "2024/Q22024_Pre-Announcement_Final_EN_bqoiik.pdf"),
+    "h12024": PM.format("v1722401381", "2024/adidasAG_Q2_2024_Results_EN_cajlvg.pdf"),
+    "ol202410": PI.format("v1729006848", "2024/Q3_2024_Pre-Announcement_FINAL_EN_ijjmaa.pdf"),
+    "9m2024": PI.format("v1730180867", "2024/adidasAG_Q3_2024_Results_EN_final_h1eioi.pdf"),
+    "pre202501": PI.format("v1737477006", "2025/Q4_2024_Pre-Announcement_EN_Final_lw0btm.pdf"),
+    "q42024": PI.format("v1741154682", "2025/adidasAG_FY_2024_Results_EN_ekqxws.pdf"),
+    "pre202504": PI.format("v1745424337", "2025/Q1_2025_Pre-Announcement_EN_Final_kxbxzb.pdf"),
+    "q12025": PI.format("v1745902348", "2025/adidasAG_Q1_2025_Results_EN_Final_oa4skj.pdf"),
+    "h12025": PI.format("v1753850744", "2025/adidasAG_Q2_2025_Results_EN_Final_b3q5ao.pdf"),
+    "ol202510": PI.format("v1761062073", "2025/Q3_2025_Pre-Announcement_EN_Final_khhavq.pdf"),
+    "9m2025": PI.format("v1761717606", "2025/adidasAG_Q3_2025_Results_EN_Final_b00fjt.pdf"),
+    "pre202601": PI.format("v1769708313", "2026/Q4_2025_Pre-Announcement_EN_etc1uv.pdf"),
+    "q42025": PI.format("v1772603940", "2026/adidasAG_FY_2025_Results_EN_Final_rsmsmo.pdf"),
+    "q12026": PI.format("v1777437888", "2026/EN_adidasAG_Q1_2026_Results_mhnokc.pdf"),
+    "bb202606": "https://res.cloudinary.com/confirmed-web/image/upload/v1782134870/adidas-group/investors/sharebuyback/adidasAG_SBB_2026_Tranche2_EN_Final_c91ykt.pdf",
+    "h12026": PI.format("v1785387337", "2026/adidasAG_Q2_2026_Results_EN_Final_uuu39l.pdf"),
+    "ol202610": PI.format("v1792511959", "2026/Q3_2026_Pre-Announcement_EN_Final_pibe5f.pdf"),
+    "9m2026": PI.format("v1793253420", "2026/EN_Q3_2026_Results_Final_sgrtti.pdf"),
 }
 
 

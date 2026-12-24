@@ -9236,12 +9236,13 @@ try:
                                 "sales_cn": [99.0, 99.0], "sales_base_b": 999.0, "op_margin_base": 1.0, "op_margin_base_note": "PLANTED"})      # the last four: ADS 2014-2017
         for y in (int(cutoff[:4]) - 1, int(cutoff[:4])):      # an outlook that the company can no longer give (ADS 2018-2021)
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "withdrawn": True})
-        for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"):      # (ADS 2014-2017; the last two and the watch list: 2018-2021)
+        for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"):      # (ADS 2014-2017; EV, CRYPTO and the watch list: 2018-2021; the last two: 2022-2026)
             f["theme_reads"].append({"theme": k, "published": later, "source": last["source"], "applies": False, "text": "PLANTED",
                                      **({"watch": {"doc": "PLANTED", "risk": "PLANTED", "offering": "PLANTED"}} if k == "ECOMMERCE" else {})})
         for k in ("prelim", "buyback", "reebok", "next_year", "ashworth", "bond", "shares", "goodwill", "india", "chelsea", "rockport", "golf", "hockey", "perimeter", "deal",
-                  "tax", "trademark", "supply", "leases", "corona", "loan", "reebok_sale"):
+                  "tax", "trademark", "supply", "leases", "corona", "loan", "reebok_sale", "yeezy", "russia", "oneoff", "ceo", "tariff"):
             f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
+        f.setdefault("report_texts", []).append({"published": later, "source": last["source"], "why": "PLANTED"})      # a later annual report's words (ADS 2022-2026)
         f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
         f["unreached_prints"].append({"quarter": "Q2 2098", "published": later, "released": later, "what": "PLANTED", "evidence": "PLANTED"})
         for k in ("events", "distributions"):

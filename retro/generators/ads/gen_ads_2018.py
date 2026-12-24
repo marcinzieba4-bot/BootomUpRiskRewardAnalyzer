@@ -23,7 +23,7 @@ os.environ["ADS_OUT_2014"] = _tmp
 sys.argv = [os.path.join(HERE, "gen_ads_2014.py"), D]
 G = runpy.run_path(sys.argv[0])
 G = {**G["G"], **G}      # with the names of the generators before it
-OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))), "retro", "facts", "ADS.json")
+OUT = os.environ.get("ADS_OUT_2018") or os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))), "retro", "facts", "ADS.json")      # gen_ads_2022.py builds on this sheet
 quote, grab, source, nxt, pct, text, SID, PUB, rel, rep, note, g_ = (G[k] for k in ("quote", "grab", "source", "nxt", "pct", "text", "SID", "PUB", "rel", "rep", "note", "g_"))
 F, BASE, DAY, MON, CHG = G["F"], json.load(open(_tmp, encoding="utf-8")), G["DAY"], G["MON"], G["CHG"]
 
