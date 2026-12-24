@@ -1497,7 +1497,9 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                       diluted_shares_m=1.0, net_debt_m=99999.0, net_debt_date="PLANTED", buyback_note="PLANTED", outlook="PLANTED",
                       plan_quote="PLANTED", next_print="PLANTED",
                       raw={**{k + "_m": 1.0 for k in ("lic", "sup", "rev", "def")}, **{k + "_prior_m": 10.0 for k in ("lic", "sup", "rev", "def")},
-                           "op_m": -1.0, "op_prior_m": 1.0}, hw_m=9999.0, hw_prior_m=1.0, lic_line="PLANTED"),      # (ORCL 2010-2013) the hardware and license line fields
+                           "op_m": -1.0, "op_prior_m": 1.0}, hw_m=9999.0, hw_prior_m=1.0, lic_line="PLANTED",      # (ORCL 2010-2013) the hardware and license line fields
+                      lic_parts=[["PLANTED", 0.5, 5.0, -90.0], ["PLANTED", 0.5, 5.0, -90.0]], cloud_lines=[["PLANTED", 1.0, 10.0, -90.0]], lic_scope="cloud software", ia_m=1.0,
+                      hw_name="PLANTED", part_guide="PLANTED"),      # (ORCL 2014-2017) the split license and cloud lines, a growth rate for cloud software alone
          # </ORCL plant>
          # <PANW plant>
          # </PANW plant>
