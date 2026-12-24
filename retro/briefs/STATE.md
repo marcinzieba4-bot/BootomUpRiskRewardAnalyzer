@@ -50,7 +50,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | ORLY | 2022-2026 | session_01XUZFMjXELbuj6aWQ6kTzCZ | 12-24 03:29 | merged 12-24: 259 dates, RICH 220, CHEAP 27, FAIR 12. Last range |
 | BA | 2022-2026 | session_01XUZFMmWMJof57fJcdGKQiB | 12-24 03:31 | merged 12-24: 259 dates, CHEAP 259, all on 2018 EPS (2025 kept would move 47; 2019 at a derived figure 231). Last range |
 | ETN | 2022-2026 | session_01XUZFMmqeQqSPbWc21CJbRL | 12-24 03:41 | running |
-| ADS | 2022-2026 | session_01XUZFMmjanemaizCLrkUumv | 12-24 03:41 | running |
+| ADS | 2022-2026 | session_01XUZFMmjanemaizCLrkUumv | 12-24 03:41 | merged 12-24: 259 dates, RICH 142, CHEAP 67, FAIR 50 (2021 EPS on 104 dates; FY2022 and FY2023 out). Last range |
 | RHM | 2018-2021 | session_01XUZFMnB9vGwfdpqrfBQJnU | 12-24 03:53 | running |
 | AIR | 2014-2017 | session_01XUZFMiazH3CdyCYHY96cHR | 12-24 04:02 | running |
 | MBG | 2018-2021 | session_01XUZFMjH62VAPmPtniLY9LU | 12-24 04:02 | running |
