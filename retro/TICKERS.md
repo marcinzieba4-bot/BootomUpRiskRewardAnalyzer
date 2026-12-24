@@ -6059,4 +6059,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   desktop revenue) is kept, so BEAR is about -51% a year from 2015-08-21. Ranges with a goodwill charge (May 2015, $0.88-0.90), gains on sales or ASU 2016-09 in them are used as published. Two 8-Ks between
   releases are guides (2014-02-12, 2017-02-08). ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope. RICH on all 208 dates, AVOID on 182. A three-year P/E window would move 113.
   Details and notes for 2018-2021: README, "INTU 2014-2017".
+  **2018-2021** (209 dates, none refused; `gen_intu_2018.py`): the same rules. FY2017 and FY2018 take the new revenue standard's figures from the Q4 FY18 release (2018-08-24); Q1-Q3 FY19 deferred revenue is
+  not comparable. Six 8-Ks between releases are guides; the one of 2020-05-07 withdraws FY2020's, and with no range until 2020-11-20 the last full year's EPS and the latest quarter's growth stand in. RICH 196, FAIR 1,
+  CHEAP 12: those (2020-08-27 to 2020-11-13) come from the July 2020 quarter's +82.7% (the moved tax deadline) and are RICH on the full year's growth. EV and CRYPTO read as out of scope. Details and notes for 2022-2026:
+  README, "INTU 2018-2021".
 <!-- INTU notes end -->

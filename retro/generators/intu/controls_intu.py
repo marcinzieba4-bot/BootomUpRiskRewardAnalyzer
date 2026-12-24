@@ -16,6 +16,12 @@ cloud words; a range whose growth the document states takes +5 points instead.
     python3 retro/generators/intu/controls_intu.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31 --built --part 1/4
 
 From 2014 also each vintage's words on the stores that sell its packaged software (ECOMMERCE, live from 2015-01-01).
+
+    python3 retro/generators/intu/controls_intu.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31 --built --part 1/4
+
+From 2018 also each vintage's words on payments (CRYPTO, live from 2020-10-21) and on climate change, the earlier year a Q4 release restates
+(FY2017, +$0.10), the withdrawal of the fiscal 2020 guidance (removed) and the words of May 2021 about the year's ranges. A print whose
+deferred revenue has no comparable year-ago balance takes the raised balance alone.
 """
 import argparse
 import contextlib
@@ -62,7 +68,8 @@ def bump_deferred(p):
     r = p["raw"]
     r["deferred_k"] += 50000.0
     p["deferred_b"] = round(r["deferred_k"] / 1e6, 4)
-    p["deferred_pct"] = round((r["deferred_k"] / r["deferred_prior_k"] - 1) * 100 + 0.0, 1)
+    if r["deferred_prior_k"] is not None:
+        p["deferred_pct"] = round((r["deferred_k"] / r["deferred_prior_k"] - 1) * 100 + 0.0, 1)
     p["eps_q"] = round(p["eps_q"] + 0.01, 2)
 
 
@@ -85,6 +92,10 @@ for i, p in enumerate(facts0["prints"]):
             cs.append((f"{p['quarter']} print, full-year EPS +$0.10", p["published"],
                        lambda f, i=i: f["prints"][i]["fy_actual"].update(
                            eps_normalized=round(f["prints"][i]["fy_actual"]["eps_normalized"] + 0.10, 2))))
+        for y in p.get("fy_actual", {}).get("restates", {}):
+            cs.append((f"{p['quarter']} print, FY{y} as it restates it, EPS +$0.10", p["published"],
+                       lambda f, i=i, y=y: f["prints"][i]["fy_actual"]["restates"][y].update(
+                           eps_normalized=round(f["prints"][i]["fy_actual"]["restates"][y]["eps_normalized"] + 0.10, 2))))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
         y = max(v["eps_normalized"])
@@ -95,7 +106,10 @@ for i, v in enumerate(facts0["history_vintages"]):
         cs.append((f"{v['fy_label']} vintage, its cloud words", v["published"], lambda f, i=i: f["history_vintages"][i].update(cloud_quote="CONTROL")))
     if inside(v) and v.get("theme_words"):
         cs.append((f"{v['fy_label']} vintage, its words on the stores that sell its software", v["published"],
-                   lambda f, i=i: f["history_vintages"][i].update(theme_words={"ECOMMERCE": "CONTROL"})))
+                   lambda f, i=i: f["history_vintages"][i]["theme_words"].update(ECOMMERCE="CONTROL")))
+        for th in [x for x in v["theme_words"] if x != "ECOMMERCE"]:
+            cs.append((f"{v['fy_label']} vintage, its words for {th}", v["published"],
+                       lambda f, i=i, th=th: f["history_vintages"][i]["theme_words"].update({th: "CONTROL"})))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of ${d['quarterly']:.2f} announced {d['published']}, +$0.05", d["published"],
@@ -110,6 +124,11 @@ for i, g in enumerate(facts0["guides"]):
     if g.get("level_m"):     # a guide with 'outlook_elsewhere' has no range (no field)
         cs.append((f"{g['quarter']} revenue range of {g['published']} ({g['doc']}), +$50M", g["published"],
                    lambda f, i=i: bump_range(f["guides"][i])))
+    if g.get("withdrawn"):
+        cs.append((f"FY{g['fy']} guidance withdrawn {g['published']} ({g['doc']}): the withdrawal removed", g["published"],
+                   lambda f, i=i: (f["guides"][i].pop("withdrawn"), f["guides"][i].pop("withdrawn_quote"))))
+    if g.get("fy_words"):
+        cs.append((f"FY{g['fy']} words of {g['published']} ({g['doc']})", g["published"], lambda f, i=i: f["guides"][i].update(fy_words="CONTROL")))
     if g.get("eps_guide") is not None:
         cs.append((f"FY{g['fy']} GAAP EPS range of {g['published']} ({g['doc']}), +$0.10", g["published"],
                    lambda f, i=i: f["guides"][i].update(eps_guide=[round(x + 0.10, 2) for x in f["guides"][i]["eps_guide"]])))

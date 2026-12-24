@@ -9707,7 +9707,13 @@ try:
                  cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED", kind="CYCLICAL",
                  margin_signal_name="PLANTED", fy_label="PLANTED", offshore_quote="PLANTED", published_note="PLANTED",
                  cloud_quote="PLANTED", cloud_doc="PLANTED", cloud_rival_quote="PLANTED", dividend_annual=9.99, pe_window_start="2099-01-01", eps_published={**v["eps_published"], "2099": later},
-                 theme_words={"ECOMMERCE": "PLANTED"})   # (INTU 2014-2017) the later vintage's words on the themes live from 2015
+                 # (INTU 2014-2017) the later vintage's words on the themes live from 2015; (2018-2021) on climate change and on payments
+                 theme_words={"ECOMMERCE": "PLANTED", "ENERGY_TRANSITION": "PLANTED", "CRYPTO": "PLANTED"})
+        # (INTU 2018-2021) a later withdrawal of every guided year, words about its ranges, and an earlier year the planted print restates
+        for y in sorted({g["fy"] for g in f["guides"]}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "withdrawn": True,
+                                "withdrawn_quote": "PLANTED", "fy_words": "PLANTED"})
+        last["fy_actual"].update(restates={str(y0 - 1): {"eps_normalized": 0.01, "revenue_usd_b": 0.01}}, restates_note="PLANTED")
         v["eps_normalized"] = {y: 0.01 for y in v["eps_normalized"]}
         v["revenue_usd_b"] = {**{y: 0.01 for y in v["revenue_usd_b"]}, "2099": 0.01}
         v["diluted_shares_m"] = {**{y: 1.0 for y in v["diluted_shares_m"]}, "2099": 1.0}

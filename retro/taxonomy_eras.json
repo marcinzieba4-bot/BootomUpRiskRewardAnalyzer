@@ -8339,6 +8339,26 @@
     "note": "an Intuit product, brand or segment name (INTU 2014-2017); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to June 2019; 11 hits, all returned; searched 2026-12-24): the Q4 FY17 release, 0000896878-17-000117 accepted 2017-08-22 16:03 ET (after the close); no other ticker's fact sheet, builder or template contains it"
    },
    {
+    "term": "QuickBooks Advanced",
+    "first_seen": "2018-09-04",
+    "note": "an Intuit product, brand or segment name (INTU 2018-2021); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2021; 3 hits, all returned; searched 2026-12-24): the FY2018 10-K, 0000896878-18-000171 accepted 2018-08-31 17:05 ET (after the close, Labor Day next); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks Online Advanced",
+    "first_seen": "2019-02-22",
+    "note": "an Intuit product, brand or segment name (INTU 2018-2021); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2021; 16 hits, all returned; searched 2026-12-24): the Q2 FY19 release, 0000896878-19-000040 accepted 2019-02-21 16:06 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks Commerce",
+    "first_seen": "2020-11-23",
+    "note": "an Intuit product, brand or segment name (INTU 2018-2021); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2021; 3 hits, all returned; searched 2026-12-24): a Form 425 of 2020-11-20, 0001193125-20-299525 accepted 17:02 ET that Friday (after the close; no fact sheet or model quotes it); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Credit Karma Money",
+    "first_seen": "2021-02-24",
+    "note": "an Intuit product, brand or segment name (INTU 2018-2021); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2021; 1 hits, all returned; searched 2026-12-24): the Q2 FY21 release, 0000896878-21-000057 accepted 2021-02-23 16:03 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
     "term": "KEYTRUDA",
     "first_seen": "2014-10-27",
     "approx": true,

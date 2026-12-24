@@ -1,4 +1,4 @@
-# INTU retrospective, 2008-2017: findings (HINDSIGHT)
+# INTU retrospective, 2008-2021: findings (HINDSIGHT)
 
 Everything below is computed from `outcome.json` (market data after each date). These are hypotheses for the live model, never inputs: no rule,
 parameter or encoding of the INTU series (or any other ticker's) changes because of them (retro/README.md, "The one rule", point 3). The outcomes
@@ -166,3 +166,70 @@ Rank correlation with the two-year return (against SPY in brackets): Ratio B -0.
 Four years of weekly dates hold about two or three independent two-year windows of one stock in one long rise, so "0 of 208" is close to two or three misses, not 208. Together with 2008-2009 (CHEAP, 105 of 105 right) the
 series shows a class that rarely changes on a stock that mostly rose. An adjustment for revenue-timing changes, or a shorter window (which would move 113 classes here), is a question for other tickers and a new method
 version, not a correction to this archive. None of the above is a rule.
+
+# 2018-2021
+
+Computed after every model of the range was built, checked, committed and firewall-tested. The same warning holds: labels, never inputs.
+
+## The numbers
+
+209 weekly dates, 2018-01-05 to 2021-12-31 (`findings_tables.py --from 2018-01-01 --to 2021-12-31 --groups`); returns include dividends.
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 12 | +75.8 | +42.1 | +25.8 | +10.6 | +60.0 | +27.8 | +49.4 | -49.1 | 11/12 |
+| FAIR | 1 | +90.0 | +17.4 | +140.1 | +40.9 | +107.9 | +28.0 | +159.2 | -38.9 | 0/1 |
+| RICH | 196 | +27.6 | +10.1 | +50.6 | +24.1 | +65.2 | +26.0 | +36.6 | -36.3 | 44/196 |
+| 2018 H1 | 26 | +32.3 | +32.0 | +48.3 | +39.4 | +128.4 | +75.2 | +51.7 | -36.3 | 0/26 |
+| 2018 H2 | 26 | +29.9 | +17.6 | +54.8 | +31.9 | +160.7 | +99.7 | +30.9 | -36.3 | 0/26 |
+| 2019 H1 | 26 | +12.6 | +6.0 | +72.7 | +22.1 | +83.7 | +24.3 | +38.5 | -36.3 | 0/26 |
+| 2019 H2 | 26 | +21.6 | +7.8 | +109.8 | +59.0 | +55.0 | +22.6 | +60.5 | -36.3 | 0/26 |
+| 2020 H1 | 26 | +51.8 | +15.3 | +72.8 | +20.7 | +54.0 | +16.3 | +85.9 | -38.9 | 1/26 |
+| 2020 H2 | 27 | +74.2 | +39.9 | +26.3 | +9.7 | +63.4 | +28.6 | +51.6 | -49.1 | 17/27 |
+| 2021 H1 | 25 | +16.2 | +6.1 | +7.6 | +0.8 | +61.6 | +29.0 | +1.9 | -49.1 | 11/25 |
+| 2021 H2 | 27 | -28.3 | -12.8 | -5.9 | -9.6 | +13.2 | -18.8 | -23.8 | -49.1 | 26/27 |
+| all | 209 | +29.6 | +12.2 | +48.9 | +22.4 | +64.6 | +26.4 | +38.3 | -36.3 | 55/209 |
+
+2-year scenario landing by class: CHEAP BASE 10, CHEAP BEAR 2, FAIR BULL 1, RICH BASE 31, RICH BULL 139, RICH XBULL 26
+
+| grouping | range | 2y total % | 2y vs SPY | dates ahead of SPY at 2y |
+|---|---|---|---|---|
+| adj gap, highest third (69 dates) | -0.77 to 1.79 | +79.4 | +39.7 | 62/69 |
+| adj gap, middle third (71 dates) | -1.14 to -0.78 | +50.5 | +20.5 | 49/71 |
+| adj gap, lowest third (69 dates) | -1.86 to -1.15 | +33.9 | +11.5 | 51/69 |
+| premium over the EPP floor, %, highest third (69 dates) | 115.50 to 276.10 | +1.6 | -2.0 | 29/69 |
+| premium over the EPP floor, %, middle third (71 dates) | 89.60 to 115.30 | +60.8 | +30.7 | 68/71 |
+| premium over the EPP floor, %, lowest third (69 dates) | 21.30 to 89.60 | +81.1 | +36.7 | 65/69 |
+
+Rank correlation with the two-year return (against SPY in brackets): Ratio B -0.12 (-0.10), premium over the EPP floor -0.76 (-0.66), adj gap +0.44 (+0.33), price alone -0.66 (-0.75).
+
+| guide in force | dates | class | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | ahead of SPY at 2y |
+|---|---|---|---|---|---|---|---|
+| FY2018's ranges, 2018-01-05 to 2018-08-17 | 33 | RICH | +32.3 | +28.0 | +47.8 | +35.9 | 33/33 |
+| FY2019's, 2018-08-24 to 2019-08-16 | 52 | RICH | +17.0 | +6.3 | +71.8 | +31.2 | 52/52 |
+| FY2020's, 2019-08-23 to 2020-05-01 | 37 | RICH, one FAIR | +36.9 | +14.5 | +102.1 | +50.0 | 37/37 |
+| withdrawn, 2020-05-08 to 2020-08-21 | 16 | RICH | +67.5 | +27.4 | +43.3 | +10.1 | 13/16 |
+| none, 2020-08-27 to 2020-11-13 | 12 | CHEAP | +75.8 | +42.1 | +25.8 | +10.6 | 11/12 |
+| FY2021's before Credit Karma, 2020-11-20 to 2020-12-04 | 3 | RICH | +89.0 | +61.2 | +12.1 | -1.6 | 0/3 |
+| FY2021's with it, 2020-12-11 to 2021-08-20 | 37 | RICH | +11.6 | +3.8 | +3.8 | -1.7 | 15/37 |
+| FY2022's, 2021-08-26 to 2021-11-12 | 12 | RICH | -28.6 | -12.9 | -5.0 | -6.5 | 1/12 |
+| FY2022's with Mailchimp, 2021-11-19 to 2021-12-31 | 7 | RICH | -39.1 | -25.5 | -10.4 | -14.5 | 0/7 |
+
+## What the series suggests (hypotheses)
+
+- **RICH was wrong until the summer of 2020, then mostly right.** Of the 137 RICH dates to 2020-08-21, one met its expectation (median two-year return +68.7%, +32.6 points against SPY). Of the 59 from
+  2020-11-20, 43 did (-0.9%, -4.8 points). The label was the same throughout, so it gave no hint of the change.
+- **How far the price stood above the EPP floor did tell the two apart.** Above a premium of 115% (70 dates) the median two-year return was +1.9%, 1.9 points behind SPY; below it (139 dates) +67.6%, 32.3 points ahead, 132 of
+  139 ahead. The rank correlation, -0.76, is the best of the four measures, as in 2008-2009 and 2010-2013. But almost all the low premiums lie before November 2020 and most of the high ones after it, so
+  this is close to one comparison of two periods. Within each period the link against SPY is weak (-0.35 and -0.33).
+- **The 12 CHEAP calls came out right for the wrong reason.** 11 of 12 met their expectation (median +25.8% over two years, +10.6 points). They exist only because the July 2020 quarter's +82.7%, moved tax revenue, stood in
+  for missing guidance (README, "INTU 2018-2021"); on the full year's growth all 12 are RICH. The market was rising: the 8 RICH dates of July and August 2020 before them did better (+48.1%, +19.3 points). This is no evidence
+  for the no-guide rule.
+- **The acquisition-year guides were the weakest entries.** The seven dates from 2021-11-19, at 88-98x a GAAP range lowered by Mailchimp's costs and with BASE at +74.7% a year, lost a median 39.1% in a year.
+- **The adj gap ranked the return at +0.44** over the whole range, but after November 2020 it did not rank it at all against SPY (-0.16).
+- **Landings:** 139 of the 196 RICH dates landed on BULL, 31 on BASE, 26 on XBULL and none on BEAR, whose -50.7% a year rests on FY2015 alone.
+
+## Not concluded
+
+Four years of weekly dates hold about two or three independent two-year windows of one stock, and the turn in the results is one episode (every two-year window that opens after November 2020 runs through 2022), not a proof of any threshold.
+The 115% line was read off these outcomes and has to be tested on other tickers before it means anything. The twelve CHEAP dates should be left out of any test of the CHEAP class. None of the above is a rule.

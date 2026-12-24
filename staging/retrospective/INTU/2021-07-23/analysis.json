@@ -1,0 +1,310 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "INTU",
+ "company": "Intuit Inc.",
+ "as_of": "2021-07-23",
+ "price_date": "2021-07-23",
+ "price": 528.43,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged-software signals with Intuit's rule-T thresholds; fiscal years ending on July 31",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Intuit helps consumers, small businesses, and the self-employed prosper by delivering financial management and compliance products and services.' 'We face intense competition in all of our businesses, both domestically and internationally.' 'We compete to help small businesses get their books right with Xero, The Sage Group plc, and FreshBooks, among others, which offer software and associated services as well as online accounting offerings that directly serve small business customers.' Consumer tax: 'private sector we face intense competition from H&R Block, which provides tax preparation services in its stores and a competing software offering' (FY2020 10-K). 'Our tax business is highly seasonal and our quarterly results fluctuate significantly.' (the same 10-K): seasonal within the year, so every growth rate here is against the same quarter a year before; DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); no disruption theme in taxonomy_eras.json is scoped to Intuit's business on this date: OFFSHORE covers IT services (Intuit sells software and buys such services: 'We outsource to several firms domestically and internationally.'), and CLOUD covers on-premise hardware, storage, legacy databases and data-center outsourcing, while the company's own cloud words are about how it delivers and grows ('QuickBooks Online Advanced, Intuit’s cloud-based offering specifically designed for high-growth, mid-market small businesses', the FY2020 10-K); ECOMMERCE covers physical retail, malls, grocery and distribution, while Intuit sells software, its packaged part also through stores ('Because many customers shop across multiple channels, we continue to coordinate our online, offline, and retail presence and promotions', the FY2020 10-K); STREAMING covers linear TV networks and pay-TV bundles and ENERGY_TRANSITION oil, gas and coal reserves and refining: Intuit owns none, and the FY2020 10-K has no words on them; EV covers combustion powertrains, auto parts and fuel retail, which Intuit does not sell; CRYPTO covers payments networks, banks, exchanges and remittance bypassed by crypto and DeFi, while Intuit processes small businesses' payments beside its software and names banks and processors as its rivals there ('In our merchant services business we help our customers get paid faster and compete directly with large financial institutions such as Wells Fargo, JP Morgan Chase, and Bank of America and with many payment processors, including First Data Corporation, Elavon, Global Payments, Fidelity National Information Services, PayPal, and Square.', the FY2020 10-K, which has no words on crypto); so the watch list is empty and these words stay here (the CRM and ADBE reading)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Intuit helps consumers, small businesses, and the self-employed prosper by delivering financial management and compliance products and services.' 'We face intense competition in all of our businesses, both domestically and internationally.' 'We compete to help small businesses get their books right with Xero, The Sage Group plc, and FreshBooks, among others, which offer software and associated services as well as online accounting offerings that directly serve small business customers.' Consumer tax: 'private sector we face intense competition from H&R Block, which provides tax preparation services in its stores and a competing software offering' (FY2020 10-K). 'Our tax business is highly seasonal and our quarterly results fluctuate significantly.' (the same 10-K): seasonal within the year, so every growth rate here is against the same quarter a year before; DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); no disruption theme in taxonomy_eras.json is scoped to Intuit's business on this date: OFFSHORE covers IT services (Intuit sells software and buys such services: 'We outsource to several firms domestically and internationally.'), and CLOUD covers on-premise hardware, storage, legacy databases and data-center outsourcing, while the company's own cloud words are about how it delivers and grows ('QuickBooks Online Advanced, Intuit’s cloud-based offering specifically designed for high-growth, mid-market small businesses', the FY2020 10-K); ECOMMERCE covers physical retail, malls, grocery and distribution, while Intuit sells software, its packaged part also through stores ('Because many customers shop across multiple channels, we continue to coordinate our online, offline, and retail presence and promotions', the FY2020 10-K); STREAMING covers linear TV networks and pay-TV bundles and ENERGY_TRANSITION oil, gas and coal reserves and refining: Intuit owns none, and the FY2020 10-K has no words on them; EV covers combustion powertrains, auto parts and fuel retail, which Intuit does not sell; CRYPTO covers payments networks, banks, exchanges and remittance bypassed by crypto and DeFi, while Intuit processes small businesses' payments beside its software and names banks and processors as its rivals there ('In our merchant services business we help our customers get paid faster and compete directly with large financial institutions such as Wells Fargo, JP Morgan Chase, and Bank of America and with many payment processors, including First Data Corporation, Elavon, Global Payments, Fidelity National Information Services, PayPal, and Square.', the FY2020 10-K, which has no words on crypto); so the watch list is empty and these words stay here (the CRM and ADBE reading). durable franchise (obsolescence risk 2/5); price rich; +191% to EPP floor; model-vs-market gap -1.12; conservative 2yr -28%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 181.61,
+  "epp_gap_pct": 191.0,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.2,
+  "sca": 0.1,
+  "adj_composite": 2.1,
+  "market_composite": 3.22,
+  "adj_gap": -1.12,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -28.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.7,
+    "pe": 22.5,
+    "price": 38.25,
+    "desc": "EPS -50.7%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 11.66,
+    "pe": 33.3,
+    "price": 388.28,
+    "desc": "EPS +29.2%/yr (Q4 FY21 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 11.66,
+    "pe": 42.1,
+    "price": 490.89,
+    "desc": "EPS +29.2%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 18.21,
+    "pe": 59.5,
+    "price": 1083.5,
+    "desc": "EPS +61.5%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 191.0,
+   "adj_gap": -1.12,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.93,
+   "epp_gap_pct": 191.0,
+   "adj_gap": -0.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 191.0,
+   "adj_gap": -1.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 191.0,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 191.0,
+   "adj_gap": -1.16,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 191.0,
+   "adj_gap": -0.82,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 160.9,
+   "adj_gap": -1.12,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 191.0,
+   "adj_gap": -1.0,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "INTU (retrospective, 2021-07-23) ✕ AVOID — Ratio B infx (92.8% downside to Bear $38.25 / -7.1% upside to Bull $490.89) | Adj composite 2.10 vs market 3.22: gap -1.12 [OVERVALUED] | +191% above the EPP floor $181.61 (26x FY21E $6.99) | Conservative 2-yr case: -28.5% total (-14.2%/yr) | At 75.7x FY21E the 15% hurdle price $698.85 sits above the BULL case; revenue +39.0% YoY in Q3 FY21, forward revenues +26.1-28.2% (Q4 FY21 revenue guide (Q3 FY21 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "IN75",
+   "published": "2020-09-01",
+   "filed": "accepted 2020-08-31 16:31 ET (after the close); public before the open of 2020-09-01",
+   "title": "Intuit Inc. 10-K for fiscal 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687820000148/0000896878-20-000148.txt",
+   "supports": "the fiscal 2020 history vintage (five-year summary 2016-2020, statements 2018-2020), segments"
+  },
+  {
+   "id": "IN31",
+   "published": "2013-09-16",
+   "filed": "accepted 2013-09-13 16:00 ET (38 seconds after the close); public before the open of 2013-09-16",
+   "title": "Intuit Inc. 10-K for fiscal 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687813000149/0000896878-13-000149.txt",
+   "supports": "the fiscal 2013 history vintage (five-year summary 2009-2013, statements 2011-2013), segments, the quarters of fiscal 2013 without the businesses sold"
+  },
+  {
+   "id": "IN51",
+   "published": "2014-09-12",
+   "filed": "accepted 2014-09-12 15:19 ET (during the session)",
+   "title": "Intuit Inc. 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687814000163/0000896878-14-000163.txt",
+   "supports": "the fiscal 2014 history vintage (five-year summary 2010-2014, statements 2012-2014), segments"
+  },
+  {
+   "id": "IN52",
+   "published": "2015-09-02",
+   "filed": "accepted 2015-09-01 16:06 ET (after the close); public before the open of 2015-09-02",
+   "title": "Intuit Inc. 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687815000116/0000896878-15-000116.txt",
+   "supports": "the fiscal 2015 history vintage (five-year summary 2011-2015, statements 2013-2015), segments, the quarters of fiscal 2015 without the businesses held for sale"
+  },
+  {
+   "id": "IN53",
+   "published": "2016-09-02",
+   "filed": "accepted 2016-09-01 16:23 ET (after the close); public before the open of 2016-09-02",
+   "title": "Intuit Inc. 10-K for fiscal 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687816000286/0000896878-16-000286.txt",
+   "supports": "the fiscal 2016 history vintage (five-year summary 2012-2016, statements 2014-2016), segments"
+  },
+  {
+   "id": "IN54",
+   "published": "2017-09-05",
+   "filed": "accepted 2017-09-01 16:13 ET (after the close); public before the open of 2017-09-05, the next trading day (Labor Day between)",
+   "title": "Intuit Inc. 10-K for fiscal 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687817000130/0000896878-17-000130.txt",
+   "supports": "the fiscal 2017 history vintage (five-year summary 2013-2017, statements 2015-2017), segments"
+  },
+  {
+   "id": "IN73",
+   "published": "2018-09-04",
+   "filed": "accepted 2018-08-31 17:05 ET (after the close); public before the open of 2018-09-04, the next trading day (Labor Day between)",
+   "title": "Intuit Inc. 10-K for fiscal 2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687818000171/0000896878-18-000171.txt",
+   "supports": "the fiscal 2018 history vintage (five-year summary 2014-2018, statements 2016-2018, fiscal 2017-2018 as adjusted for Topic 606)"
+  },
+  {
+   "id": "IN74",
+   "published": "2019-09-03",
+   "filed": "accepted 2019-08-30 16:30 ET (after the close); public before the open of 2019-09-03, the next trading day (Labor Day between)",
+   "title": "Intuit Inc. 10-K for fiscal 2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687819000132/0000896878-19-000132.txt",
+   "supports": "the fiscal 2019 history vintage (five-year summary 2015-2019, statements 2017-2019), segments"
+  },
+  {
+   "id": "IN87",
+   "published": "2020-08-26",
+   "filed": "accepted 2020-08-25 16:02 ET (after the close); public before the open of 2020-08-26",
+   "title": "Intuit Q4 FY20 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687820000143/0000896878-20-000143.txt",
+   "supports": "the Q4 FY20 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN86",
+   "published": "2020-05-22",
+   "filed": "accepted 2020-05-21 16:03 ET (after the close); public before the open of 2020-05-22",
+   "title": "Intuit Q3 FY20 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687820000063/0000896878-20-000063.txt",
+   "supports": "the Q3 FY20 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN88",
+   "published": "2020-11-20",
+   "filed": "accepted 2020-11-19 16:01 ET (after the close); public before the open of 2020-11-20",
+   "title": "Intuit Q1 FY21 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687820000221/0000896878-20-000221.txt",
+   "supports": "the Q1 FY21 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN84",
+   "published": "2019-11-22",
+   "filed": "accepted 2019-11-21 16:06 ET (after the close); public before the open of 2019-11-22",
+   "title": "Intuit Q1 FY20 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687819000172/0000896878-19-000172.txt",
+   "supports": "the Q1 FY20 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN89",
+   "published": "2021-02-24",
+   "filed": "accepted 2021-02-23 16:03 ET (after the close); public before the open of 2021-02-24",
+   "title": "Intuit Q2 FY21 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687821000057/0000896878-21-000057.txt",
+   "supports": "the Q2 FY21 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN85",
+   "published": "2020-02-25",
+   "filed": "accepted 2020-02-24 16:28 ET (after the close); public before the open of 2020-02-25",
+   "title": "Intuit Q2 FY20 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000119312520046463/0001193125-20-046463.txt",
+   "supports": "the Q2 FY20 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN90",
+   "published": "2021-05-26",
+   "filed": "accepted 2021-05-25 16:01 ET (after the close); public before the open of 2021-05-26",
+   "title": "Intuit Q3 FY21 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687821000114/0000896878-21-000114.txt",
+   "supports": "the Q3 FY21 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN96",
+   "published": "2020-12-08",
+   "filed": "accepted 2020-12-07 16:04 ET (after the close); public before the open of 2020-12-08",
+   "title": "Intuit 8-K (Items 2.02, 9.01), 2020-12-07: guidance updated to include Credit Karma from December 3, 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000162828020017160/0001628280-20-017160.txt",
+   "supports": "the revised ranges of its guidance table"
+  },
+  {
+   "id": "IN97",
+   "published": "2021-02-09",
+   "filed": "accepted 2021-02-09 08:09 ET (before the open)",
+   "title": "Intuit 8-K (Items 2.02, 9.01), 2021-02-09: the second quarter's ranges lowered for the later start of the tax season",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687821000049/0000896878-21-000049.txt",
+   "supports": "the revised ranges of its guidance table"
+  },
+  {
+   "id": "IN98",
+   "published": "2021-05-12",
+   "filed": "accepted 2021-05-11 16:03 ET (after the close); public before the open of 2021-05-12",
+   "title": "Intuit 8-K (Items 2.02, 9.01), 2021-05-11: the third quarter's ranges lowered for the extended tax filing deadline",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687821000108/0000896878-21-000108.txt",
+   "supports": "the revised ranges of its guidance table"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-07-23",
+   "title": "Yahoo Finance daily prices, INTU and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/INTU/history",
+   "supports": "close $528.43 as traded on AS_OF (Yahoo's split-adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}
