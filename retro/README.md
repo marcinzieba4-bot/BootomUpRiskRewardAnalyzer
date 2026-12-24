@@ -109878,6 +109878,8 @@ Judgement calls that could carry hindsight:
 - One disclosure: the INTC series' `FINDINGS.md` (hindsight on another ticker) was displayed in this session while its scripts were being
   copied, after the CSCO fact sheet, rules, engine and models above were built. No encoding was changed after it.
 
+The hindsight results are in `staging/retrospective/CSCO/FINDINGS.md`: hypotheses, never inputs.
+
 **For the next range (2010-2013):** it starts with the Q2 FY10 release (February 2010, Q1 FY10 the quarter before) on the FY2009 vintage. The ten-year window
 reaches FY2002 until the FY2012 10-K, so the loss-year start stands until July 2011, when ten years no longer reach 2001-07-29. The
 builder refuses a dividend, a numeric guide, a restated print and CLOUD's live date (2012-10-30) until each has its encoding.
