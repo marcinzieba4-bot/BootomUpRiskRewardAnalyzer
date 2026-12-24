@@ -79,3 +79,6 @@ the dates that need it (gate, GATE.md) and say which document would reopen them.
 Known by 2026-12-24: www.eqs-news.com is closed to AI bots; the French register's /api/ and fr.ftp.opendatasoft.com are closed, while the publisher's own
 server https://echanges.dila.gouv.fr/OPENDATA/AMF/ is open (Licence Ouverte 2.0: name the source, the full URL, the file and its date); an `origin.`,
 `cms.` or staging address of a site that refuses us is a way around its block, so leave it alone.
+Also closed, by robots.txt or terms (found by ADS and AIR, 2026-12-24): finanzen.net, onvista.de, investegate.co.uk, hugin.info, marketscreener.com,
+uk.finance.yahoo.com news, fashionnetwork.com, ots.at, globenewswire.com, financialreports.eu, annualreports.com. Read a site's terms as well as its
+robots.txt before you open a document. Open: www.cnmv.es (releases of companies listed in Madrid), www.presseportal.ch, news.europawire.eu.

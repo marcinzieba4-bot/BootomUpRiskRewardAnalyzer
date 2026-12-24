@@ -18,14 +18,17 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | RTX | 2008-2009 | session_01XUZFMkpK2KmGWYZNvQw6FU | 12-24 01:36 | merged 12-24 (3d23c3b0557): 105 dates, CHEAP 80, RICH 22, FAIR 3 |
 | SIE | 2008-2009 | session_01XUZFMmXvJnnBSCDGtbwY5R | 12-24 01:36 | merged 12-24 (eb182c760ea): 105 dates, CHEAP 100, RICH 5; FY2001 at EUR 0.10 strips BEAR, XBULL and the gap of meaning until late 2010 |
 | SU | 2008-2009 | session_01XUZFMjTU7aoHanQ6Bgwyvt | 12-24 01:37 | running |
-| AIR | 2008-2009 | session_01XUZFMjxnyjhCeY4ALoUT6X | 12-24 01:37 | running |
-| RHM | 2008-2009 | session_01XUZFMisnZw2mph1rMqgzv8 | 12-24 01:37 | running |
+| AIR | 2008-2009 | session_01XUZFMjxnyjhCeY4ALoUT6X | 12-24 01:37 | merged 12-24 (6b07b6279cc): 105 dates, CHEAP 105; FY2006 excluded holds 62 of them |
+| RHM | 2008-2009 | session_01XUZFMisnZw2mph1rMqgzv8 | 12-24 01:37 | merged 12-24 (c17ef3b3b01): 105 dates, CHEAP 102, FAIR 3; FY2008 EPS stands through 2009 (34 dates RICH if scaled by the EBIT forecast) |
 | ORLY | 2008-2009 | session_01XUZFMkVkokJbs1Z4zqKVss | 12-24 01:37 | merged 12-24 (8caeb45cae7): 105 dates, CHEAP 105; CSK in the growth holds 29 of them (the UNP and SHW rule) |
 | ADS | 2008-2009 | session_01XUZFMmxPEVXvMpkB7NBqC6 | 12-24 01:37 | merged 12-24 (fa998557a64): 35 dates, 70 refused; CHEAP 26, FAIR 6, RICH 3 |
-| MBG | 2008-2009 | session_01XUZFMhwfTcLkFQcTMokD68 | 12-24 01:37 | running |
+| MBG | 2008-2009 | session_01XUZFMhwfTcLkFQcTMokD68 | 12-24 01:37 | merged 12-24 (c1a8efcf858): 105 dates, CHEAP 87, RICH 16, FAIR 2; FY2008 excluded holds 46 of them |
 | ETN | 2010-2013 | session_01XUZFMjQS4Evmpr41cZbW6M | 12-24 02:00 | running |
 | ORLY | 2010-2013 | session_01XUZFMk8fJA1hWvmpdLbSkW | 12-24 02:03 | running |
 | ADS | 2010-2013 | session_01XUZFMm837w48myYw2nibHZ | 12-24 02:03 | running |
+| BA | 2010-2013 | session_01XUZFMmEvsEvp99m36bRVYy | 12-24 02:11 | running |
+| RTX | 2010-2013 | session_01XUZFMkzZRUSdAx6fKc7rBX | 12-24 02:11 | running |
+| SIE | 2010-2013 | session_01XUZFMnJt1dQqSDoqDAPieq | 12-24 02:11 | running |
 
 ## Decisions given to sessions
 
@@ -54,3 +57,6 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
   of adidas-group.com are not used: the main site refuses us, and they would go around that. The owner was asked whether they can supply the six files.
   Quarterly documents on the open host start again by 2013 at the latest, so check 2010-2012 before opening the 2010-2013 session. Searched on 12-24 on
   the open host by report title, English and German: the six are not there; q2_2013_en is, though no page links to it.
+- 2026-12-24, ADS 2010-2013: 46 of 209 dates can be built, 163 refused (11 interim releases and the ad hoc of 2013-09-19 not reached). Goes on by the rules.
+- 2026-12-24: `retro_tool.py series` names the latest results by source for ADS, MBG and RHM (their source titles don't carry the word it looks for). At the
+  final step rerun `series` for these three, because sessions opened before that change write the old column.
