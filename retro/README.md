@@ -103667,7 +103667,9 @@ No tested change moves a class after 2008-05-02.
 **Checks.** Verbatim 148/148; point-in-time validation passes on all 35 dates (26 carry a warning about a year after AS_OF: the company's own outlook years); 32 controls, 27 change dates on or after their publication, 5 inert (facts of
 2006, replaced before the first date), 0 change an earlier date; all 70 refused dates refuse; leak scan 0 hits in 1,489 pairs (positive control 35 of 35); forward references 5, all read: the outlook years 2009 and 2010 as the company stated them;
 self-text scan 1 miss, the word "Xetra". A model of each vintage and print season was read by eye.
-**Firewall:** run after the models and this section were committed; the result is added below it.
+**Firewall** (after the models and this section were committed, before any outcome): 0 files changed and no planted text at all 11 cutoffs: 2008-01-30, 03-07, 05-07, 08-06, 10-28 and 11-07, 2009-03-05, 05-06,
+08-06 and 11-05, and 2010-01-01 (0 to 35 models). A print planted on 2008-12-01 reaches the model of 2008-12-05 and not that of 2008-11-28, and one whose source is dated after AS_OF is refused. The price files are
+unchanged after the runs.
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
 - the one-sided bound of March 2008 read as no field (9 classes): it keeps spring 2008 at FAIR and RICH, just before the fall;
