@@ -29,10 +29,11 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 | CSCO | 2014-2017 | session_01XUZFMkQzpZ1KAT6np6ytAa | 12-24 10:57 | merged: 208 dates, CHEAP 41, FAIR 85, RICH 82 (signals at BEAR 108, five-year window 101, listed one-offs out 85) |
 | INTU | 2014-2017 | session_01XUZFMnBiAPp2Gm3c41b4AY | 12-24 11:04 | running |
 | LRCX | 2014-2017 | session_01XUZFMmoEZej2rYCe39dkCX | 12-24 11:07 | running |
-| ORCL | 2014-2017 | session_01XUZFMnD8EpZqbSyFeTb5Wg | 12-24 11:08 | running |
+| ORCL | 2014-2017 | session_01XUZFMnD8EpZqbSyFeTb5Wg | 12-24 11:08 | merged: 209 dates, RICH 170, CHEAP 29, FAIR 10 (non-GAAP EPS 139, signals at XBULL 133, five-year window 39) |
 | NOW | 2022-2026 | session_01XUZFMnCY2XiskEyJBRVtfi | 12-24 11:09 | running |
 | SAP | 2014-2017 | session_01XUZFMid2KHiMwoKBvMxuRN | 12-24 11:09 | running |
 
 ## Decisions given to sessions
 
 - 2026-12-24, NOW: the year to June 2011 (diluted $0.08, audited, in the S-1/A) is a usable year, so dates run from the listing, 2012-06-29; the first session builds to 2017-12-29 and 2018-2021 is a session of its own. The coordinating session checked the rules text: the mirror test speaks of listed one-off benefits, and accounting changes (ASU 2009-13, +$6.39M of revenue in that year) stay in. Every date to 2017 rests on that one year: tell the owner.
+- 2026-12-24, ORCL: 2014-2017 starts on 2014-01-03, a day of the week that 2013-12-31 already covers (LATER_RANGES says the Monday after). Accepted: 53 stocks of the collection hold both dates. ORCL ends with 991 dates; the ORCL section must say so.
