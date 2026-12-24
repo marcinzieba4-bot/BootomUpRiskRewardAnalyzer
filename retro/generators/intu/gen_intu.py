@@ -383,7 +383,7 @@ EXCLUDED = {
     "2001": f"a loss from continuing operations, {E(FIVE[2005][2001]['eps'])} a diluted share before the 2006 split (the FY2005 10-K)",
     "2002": (f"a distorted year (the AAPL FY2002 test): the items the FY2004 10-K lists ({', '.join(f'{k} {M(v)}' for k, v in d02['charges_k'].items())}, "
              f"less a {M(sum(d02['gains_k'].values()))} divestiture gain; {M(net02)} net) exceed the year's {M(d02['net_income_continuing_k'])} net income "
-             f"from continuing operations, and no filing prints an EPS without only them (the company's pro forma figure also removes amortization)"),
+             f"from continuing operations, and no filing to date prints an EPS without only them (the company's pro forma figure also removes amortization)"),
 }
 quote(K[2002], "Company pro forma net income excludes acquisition-related charges, such as amortization of goodwill and intangibles and impairment charges")
 
@@ -804,7 +804,7 @@ for q in QUARTERS[4:]:
         mr = cut(path, yb["Operating margin"])
         g.update(op_margin_guide_pct=[float(x.strip().rstrip("%")) for x in mr.split(" | ")[1:3]], margin_row=f"{hy}: {mr}")
     if "discontinued" in ft:
-        g["note"] = (f"the GAAP range includes a net gain from discontinued operations (IDMS) and no filing prints it without that gain, so it is used "
+        g["note"] = (f"the GAAP range includes a net gain from discontinued operations (IDMS) and no filing to date prints it without that gain, so it is used "
                      f"as published; the history is EPS from continuing operations")
     if q == "Q4 FY07":
         g["prior_note"] = "as first reported, before IDMS was reclassified"

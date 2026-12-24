@@ -7933,6 +7933,78 @@
     "note": "Boston Scientific's drug-eluting coronary stent (BSX 2010-2013); the earliest file date in EDGAR full-text search results for filings under CIK 885725 (from 2001; 35 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
    },
    {
+    "term": "QuickBooks 2009",
+    "first_seen": "2008-12-04",
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 6 hits, all returned; searched 2026-12-24): the 10-Q of October 2008, 0000950134-08-021624 accepted 2008-12-04 14:26 ET; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Employee Management Solutions",
+    "first_seen": "2009-08-21",
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 45 hits, all returned; searched 2026-12-24): the Q4 FY09 release, 0000950123-09-036939 accepted 2009-08-20 16:28 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "GoPayment",
+    "first_seen": "2009-09-16",
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 31 hits, all returned; searched 2026-12-24): the FY2009 10-K, 0000950123-09-043307 accepted 2009-09-15 16:14 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "FinanceWorks",
+    "first_seen": "2009-09-16",
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 11 hits, all returned; searched 2026-12-24): the FY2009 10-K, 0000950123-09-043307 accepted 2009-09-15 16:14 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Intuit Partner Platform",
+    "first_seen": "2009-09-16",
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 7 hits, all returned; searched 2026-12-24): the FY2009 10-K, 0000950123-09-043307 accepted 2009-09-15 16:14 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks 2010",
+    "first_seen": "2009-11-20",
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 1 hits, all returned; searched 2026-12-24): the Q1 FY10 release, 0000950123-09-064345 accepted 2009-11-19 16:27 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Intuit Payment Network",
+    "first_seen": "2011-09-14",
+    "approx": true,
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 8 hits, all returned; searched 2026-12-24), its file date; an upper bound, so approx; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks Self-Employed",
+    "first_seen": "2015-02-19",
+    "approx": true,
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 68 hits, all returned; searched 2026-12-24), its file date; an upper bound, so approx; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "ProConnect",
+    "first_seen": "2016-05-09",
+    "approx": true,
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 85 hits, all returned; searched 2026-12-24), its file date; an upper bound, so approx; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks Capital",
+    "first_seen": "2018-08-23",
+    "approx": true,
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 30 hits, all returned; searched 2026-12-24), its file date; an upper bound, so approx; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks Live",
+    "first_seen": "2019-08-30",
+    "approx": true,
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 41 hits, all returned; searched 2026-12-24), its file date; an upper bound, so approx; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Intuit Assist",
+    "first_seen": "2023-11-22",
+    "approx": true,
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 6 hits, all returned; searched 2026-12-24), its file date; an upper bound, so approx; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Intuit Enterprise Suite",
+    "first_seen": "2025-09-03",
+    "approx": true,
+    "note": "an Intuit product, brand or segment name (INTU 2008-2009); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001; 22 hits, all returned; searched 2026-12-24), its file date; an upper bound, so approx; no other ticker's fact sheet, builder or template contains it"
+   },
+   {
     "term": "KEYTRUDA",
     "first_seen": "2014-10-27",
     "approx": true,

@@ -281,7 +281,7 @@
     "1999": "a year distorted by one-off benefits (the mirror of the AAPL FY2002 test): gains of $579.2M on marketable securities against $632.0M of pre-tax income (the FY2001 10-K)",
     "2000": "a year distorted by one-off benefits (the mirror of the AAPL FY2002 test): gains of $481.1M on marketable securities against $538.7M of pre-tax income (the FY2002 10-K)",
     "2001": "a loss from continuing operations, $(0.60) a diluted share before the 2006 split (the FY2005 10-K)",
-    "2002": "a distorted year (the AAPL FY2002 test): the items the FY2004 10-K lists (purchased research and development $2.2M, vacant facilities $13.2M, impairment of goodwill and purchased intangible assets $27.3M, impairment of long-lived asset $27.0M, marketable securities and other investments $15.5M, less a $8.3M divestiture gain; $76.9M net) exceed the year's $53.6M net income from continuing operations, and no filing prints an EPS without only them (the company's pro forma figure also removes amortization)"
+    "2002": "a distorted year (the AAPL FY2002 test): the items the FY2004 10-K lists (purchased research and development $2.2M, vacant facilities $13.2M, impairment of goodwill and purchased intangible assets $27.3M, impairment of long-lived asset $27.0M, marketable securities and other investments $15.5M, less a $8.3M divestiture gain; $76.9M net) exceed the year's $53.6M net income from continuing operations, and no filing to date prints an EPS without only them (the company's pro forma figure also removes amortization)"
    },
    "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it (the five-year summary of the FY2007 10-K for 2003-2007); FY2002 and the years before it are excluded (losses, or distorted by one-off items larger than the year's income), so the history and the P/E window start with FY2003; the company's non-GAAP figures also exclude share-based compensation and the amortization of purchased intangibles, which recur, so GAAP stands (the ADBE, CRM and AVGO rule)",
    "margin_signal_name": "Operating margin change",
@@ -441,7 +441,7 @@
     "1999": "a year distorted by one-off benefits (the mirror of the AAPL FY2002 test): gains of $579.2M on marketable securities against $632.0M of pre-tax income (the FY2001 10-K)",
     "2000": "a year distorted by one-off benefits (the mirror of the AAPL FY2002 test): gains of $481.1M on marketable securities against $538.7M of pre-tax income (the FY2002 10-K)",
     "2001": "a loss from continuing operations, $(0.60) a diluted share before the 2006 split (the FY2005 10-K)",
-    "2002": "a distorted year (the AAPL FY2002 test): the items the FY2004 10-K lists (purchased research and development $2.2M, vacant facilities $13.2M, impairment of goodwill and purchased intangible assets $27.3M, impairment of long-lived asset $27.0M, marketable securities and other investments $15.5M, less a $8.3M divestiture gain; $76.9M net) exceed the year's $53.6M net income from continuing operations, and no filing prints an EPS without only them (the company's pro forma figure also removes amortization)"
+    "2002": "a distorted year (the AAPL FY2002 test): the items the FY2004 10-K lists (purchased research and development $2.2M, vacant facilities $13.2M, impairment of goodwill and purchased intangible assets $27.3M, impairment of long-lived asset $27.0M, marketable securities and other investments $15.5M, less a $8.3M divestiture gain; $76.9M net) exceed the year's $53.6M net income from continuing operations, and no filing to date prints an EPS without only them (the company's pro forma figure also removes amortization)"
    },
    "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it (the five-year summary of the FY2008 10-K for 2004-2008, earlier years from the 10-Ks before it); FY2002 and the years before it are excluded (losses, or distorted by one-off items larger than the year's income), so the history and the P/E window start with FY2003; the company's non-GAAP figures also exclude share-based compensation and the amortization of purchased intangibles, which recur, so GAAP stands (the ADBE, CRM and AVGO rule)",
    "margin_signal_name": "Operating margin change",
@@ -610,7 +610,7 @@
     "1999": "a year distorted by one-off benefits (the mirror of the AAPL FY2002 test): gains of $579.2M on marketable securities against $632.0M of pre-tax income (the FY2001 10-K)",
     "2000": "a year distorted by one-off benefits (the mirror of the AAPL FY2002 test): gains of $481.1M on marketable securities against $538.7M of pre-tax income (the FY2002 10-K)",
     "2001": "a loss from continuing operations, $(0.60) a diluted share before the 2006 split (the FY2005 10-K)",
-    "2002": "a distorted year (the AAPL FY2002 test): the items the FY2004 10-K lists (purchased research and development $2.2M, vacant facilities $13.2M, impairment of goodwill and purchased intangible assets $27.3M, impairment of long-lived asset $27.0M, marketable securities and other investments $15.5M, less a $8.3M divestiture gain; $76.9M net) exceed the year's $53.6M net income from continuing operations, and no filing prints an EPS without only them (the company's pro forma figure also removes amortization)"
+    "2002": "a distorted year (the AAPL FY2002 test): the items the FY2004 10-K lists (purchased research and development $2.2M, vacant facilities $13.2M, impairment of goodwill and purchased intangible assets $27.3M, impairment of long-lived asset $27.0M, marketable securities and other investments $15.5M, less a $8.3M divestiture gain; $76.9M net) exceed the year's $53.6M net income from continuing operations, and no filing to date prints an EPS without only them (the company's pro forma figure also removes amortization)"
    },
    "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it (the five-year summary of the FY2009 10-K for 2005-2009, earlier years from the 10-Ks before it); FY2002 and the years before it are excluded (losses, or distorted by one-off items larger than the year's income), so the history and the P/E window start with FY2003; the company's non-GAAP figures also exclude share-based compensation and the amortization of purchased intangibles, which recur, so GAAP stands (the ADBE, CRM and AVGO rule)",
    "margin_signal_name": "Operating margin change",
@@ -1574,7 +1574,7 @@
     22.0
    ],
    "margin_row": "Twelve Months Ending July 31, 2008: Operating margin | 21% | 22%",
-   "note": "the GAAP range includes a net gain from discontinued operations (IDMS) and no filing prints it without that gain, so it is used as published; the history is EPS from continuing operations",
+   "note": "the GAAP range includes a net gain from discontinued operations (IDMS) and no filing to date prints it without that gain, so it is used as published; the history is EPS from continuing operations",
    "prior_note": "as first reported, before IDMS was reclassified"
   },
   {
@@ -1621,7 +1621,7 @@
     22.0
    ],
    "margin_row": "Twelve Months Ending July 31, 2008: Operating margin | 21% | 22%",
-   "note": "the GAAP range includes a net gain from discontinued operations (IDMS) and no filing prints it without that gain, so it is used as published; the history is EPS from continuing operations",
+   "note": "the GAAP range includes a net gain from discontinued operations (IDMS) and no filing to date prints it without that gain, so it is used as published; the history is EPS from continuing operations",
    "growth_quote": "Revenue of $833 million to $848 million, or growth of 11 percent to 13 percent."
   },
   {
@@ -1668,7 +1668,7 @@
     21.0
    ],
    "margin_row": "Twelve Months Ending July 31, 2008: Operating margin | 21% | 21%",
-   "note": "the GAAP range includes a net gain from discontinued operations (IDMS) and no filing prints it without that gain, so it is used as published; the history is EPS from continuing operations"
+   "note": "the GAAP range includes a net gain from discontinued operations (IDMS) and no filing to date prints it without that gain, so it is used as published; the history is EPS from continuing operations"
   },
   {
    "fy": 2008,
@@ -1714,7 +1714,7 @@
     22.0
    ],
    "margin_row": "Twelve Months Ending July 31, 2008: Operating margin | 21% | 22%",
-   "note": "the GAAP range includes a net gain from discontinued operations (IDMS) and no filing prints it without that gain, so it is used as published; the history is EPS from continuing operations"
+   "note": "the GAAP range includes a net gain from discontinued operations (IDMS) and no filing to date prints it without that gain, so it is used as published; the history is EPS from continuing operations"
   },
   {
    "fy": 2009,
