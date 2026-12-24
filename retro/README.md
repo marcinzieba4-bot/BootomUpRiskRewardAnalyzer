@@ -99751,10 +99751,10 @@ announcements and annual reports, in Danish. All are on `http://regnskaber.virk.
 | DV16 | DSV half-year report 2009 | 2009-07-31 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDA5MDEwMTsyMDA5MDYzMDtIO0g.tif` |
 | DV17 | DSV nine-month report 2009 | 2009-10-30 | `Y3ZyLmRrOi8vcGRmcy81ODIzMzUyODtBL1M2MTQyMzsyMDA5MDcwMTsyMDA5MDkzMDtEO0Q.tif` |
 
-- **How they were found, and an open question.** The list of documents came from one query to the authority's search interface (`distribution.virk.dk/offentliggoerelser/_search`). That host's robots.txt
+- **How they were found, and the owner's decision.** The list of documents came from one query to the authority's search interface (`distribution.virk.dk/offentliggoerelser/_search`). That host's robots.txt
   says `Disallow: /` for every robot, which was read only after the query; it was not queried again. The authority's own article (datacvr.virk.dk/artikel/system-til-system-adgang-til-regnskabsdata, seen as a search excerpt, not opened) describes that interface as its system-to-system channel for annual-report data,
   and its dataset page did not resolve, so its terms are **not verified**: one query made before the robots file was read, none since, and none in later ranges. The document server has no robots.txt and needs no login; the reports were downloaded from it one or two at a time. The coordinating session
-  agreed on 2026-12-23, within limits: named DSV reports only, spaced out, stopping at the first refusal, login or challenge page. The owner has not decided yet. Read as strictly as RHO read annualreports.com, the series would have no source and all 105 dates would be refused: the owner's call.
+  agreed on 2026-12-23, within limits: named DSV reports only, spaced out, stopping at the first refusal, login or challenge page. **The owner accepted the register as the source for the DSV series on 2026-12-24,** knowing how the list was found and that the terms are not verified. The search interface is still not to be queried again.
 - **Not used:** investor.dsv.com and globenewswire.com (HTTP 403), dsv.gcs-web.com (the same site under another name), annualreports.com's PDFs (closed to robots), financialreports.eu (`ai-train=no`) and eqs-news.com
   (closed to ClaudeBot; one page fetched before the check was deleted and is unused). web.archive.org dropped every connection; KU Leuven and the UAB hold no DSV report.
 - **Not used either: the exchange's announcement archive** (`api.news.eu.nasdaq.com`, `attachment.news.eu.nasdaq.com`), found after the first build. Neither host publishes a robots.txt, but search excerpts of Nasdaq's general legal page say its terms bar capturing content from its
@@ -99856,7 +99856,7 @@ dates refuse; leak scan 8 hits, read and false (revenue of Q1 2007, public since
 - the two divisions and the gross margin as signals, on the year to date (1); CYCLICAL (label only);
 - the four refused dates, which fall in the crash of October 2008.
 
-**Extending to 2010 and later.** Write a `gen_dsv_2010.py` that appends. The later reports are listed below, so the search interface need not be asked again; settle the question under "Sources" first. The financial regulator's register (www.finanstilsynet.dk) starts only in January 2016 for DSV. www.cadenadesuministro.es (robots.txt allows it) has the annual report 2011.
+**Extending to 2010 and later.** Write a `gen_dsv_2010.py` that appends. The later reports are listed below, so the search interface need not be asked again; the owner accepted this source (see "Sources"). The financial regulator's register (www.finanstilsynet.dk) starts only in January 2016 for DSV. www.cadenadesuministro.es (robots.txt allows it) has the annual report 2011.
 Watch for: the one-off test for 2009 (large special items and a 70% tax rate), the share issue of 2009 in the buyback, the end of the published budgets, dividends resumed, CLOUD from 2012-10-30, and the scans giving way to PDFs.
 
 **DSV's later filings in the register,** from the one query of 2026-12-23 (none opened; on `http://regnskaber.virk.dk/82533285/`). The register's day is only the latest possible one: date each report from its own pages, its calendar or a dated notice.
