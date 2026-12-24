@@ -26,8 +26,10 @@ Cisco's fiscal year ends on the last Saturday in July (FY2007: 2007-07-28; FY200
 The kind is DURABLE: no Cisco 10-K read calls its own business cyclical (the MU rule). No disruption theme in taxonomy_eras.json is
 live for a networking equipment maker before CLOUD (2012-10-30), whose scope, on-premise hardware, covers Cisco's enterprise data center
 switches and servers: from then it is on the watch list with the vintage's own 10-K words, in scope and not company-acknowledged as a
-substitute (the IBM FY2011 reading). The builder refuses events, and dates on which another theme is live, until a reading is decided;
-splits, listings and restated prints are refused too: no filing of 2008-2013 has one.
+substitute (the IBM FY2011 reading). From the Q4 FY15 release the releases state the next quarter's revenue growth as a range: that range is
+the next-quarter guide and so BASE; the margin and EPS ranges beside it are for one quarter and display only. ECOMMERCE, STREAMING and
+ENERGY_TRANSITION are read as out of scope from their live dates, on the vintage's own words. The builder refuses events, and dates on which another theme is live, until a reading is decided;
+splits, listings and restated prints are refused too: no filing of 2008-2017 has one.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Cisco released after the close on Tuesdays and Wednesdays, so a print is dated the next trading day.
@@ -37,6 +39,7 @@ Output goes to staging/retrospective/CSCO until the series is added to the archi
 Usage
   python3 retro/build_csco.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_csco.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_csco.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_csco.py 2008-02-08
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/CSCO/<AS_OF>
 """
@@ -69,9 +72,13 @@ RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (
 # the guide fields this builder has an encoding for: words, display only, and (2010-2013) words read as growth on the year-ago quarter
 # ('yoy_pct', BASE); any other guide needs its encoding decided first
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "words"}
-# the live themes this builder has a reading for (OFFSHORE, scoped to IT services; CLOUD, in scope: 2010-2013); any other needs its
-# reading decided first
-THEME_READINGS = {"OFFSHORE", "CLOUD"}
+# (2014-2017) a release's own range for the next quarter's revenue growth: its table row, the quarter's margin and EPS ranges (display
+# only) and, where the release says so, what the range compares
+RANGE_KEYS = {"yoy_pct", "row", "display"}
+# the live themes this builder has a reading for (OFFSHORE, scoped to IT services; CLOUD, in scope: 2010-2013; out of scope on the
+# vintage's own words: 2014-2017); any other needs its reading decided first
+OUT_OF_SCOPE = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")
+THEME_READINGS = {"OFFSHORE", "CLOUD", *OUT_OF_SCOPE}
 # the fact sheet's words on themes, replaced from CLOUD's live date (the dates before it name no later one)
 NO_THEME = ("no theme in taxonomy_eras.json is live for a networking equipment maker on these dates (OFFSHORE is scoped to IT services), so "
             "the watch list is empty and the slowdown words stay here")
@@ -167,6 +174,9 @@ def build(as_of, facts, raw, spx, engine, out):
         for x in facts.get(k, []):
             assert x["published"] > as_of, (as_of, k, "a fact kind with no encoding yet; decide one first")
     for g in [g for g in facts.get("guides", []) if g["published"] <= as_of]:
+        if "row" in g:                             # (2014-2017) a range as the release states it
+            assert set(g) - {"basis"} == GUIDE_KEYS | RANGE_KEYS and g["yoy_pct"][0] <= g["yoy_pct"][1], (g["doc"], "a guide field with no encoding yet")
+            continue
         assert set(g) - {"yoy_pct"} == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         assert "restated" not in p, (p["quarter"], "a restated print has no encoding yet; decide one first")
@@ -224,7 +234,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── current-FY EPS: no filing gives an EPS guide, so the last full year's EPS stands (the rollover rule) ──
     eps_now = eps_hist[last_fy]
     assert last_fy == cur_fy - 1, (as_of, "an excluded latest year needs its label decided first")
-    eps_label = f"{fy_e}: no EPS guide in any filing, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+    ranged = any("row" in g and g["published"] <= as_of for g in facts.get("guides", []))   # (2014-2017) quarter ranges have been given
+    eps_label = f"{fy_e}: no {'fiscal-year ' if ranged else ''}EPS guide in any filing, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     # ── forward revenue growth: no filing guides revenue in numbers, so the latest quarter's growth stands in (the UNP rule); a 10-Q's
     # words on the quarter after the latest print are display only ──
     words = [g for g in facts.get("guides", []) if g["published"] <= as_of and g["quarter"] == next_q]
@@ -234,7 +245,14 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_short, fwd_period = f"{latest['quarter'].split()[0]} net sales YoY", latest["quarter"]
     fwd_note = "no revenue guide in any filing: the latest quarter's net sales growth (the UNP rule)"
     flat = w is not None and "yoy_pct" in w        # (2010-2013) words read as growth on the year-ago quarter: the next-quarter guide
-    if flat:
+    if flat and "row" in w:                        # (2014-2017) the release's own range for the next quarter's revenue growth
+        fwd = list(w["yoy_pct"])
+        fwd_label, fwd_period = f"{next_q} revenue guide ({w['doc']})", next_q
+        fwd_short = f"{next_q.split()[0]} revenue guide"
+        fwd_note = f"the {w['doc']}: '{w['words']}'"
+        guide_text = (f"{next_q}: the {w['doc']} guides '{w['words']}'" + (f" ('{w['basis']}')" if "basis" in w else "")
+                      + f"; for the quarter also {w['display']} (display only); no fiscal-year revenue, EPS or margin guide")
+    elif flat:
         fwd = list(w["yoy_pct"])
         fwd_label, fwd_period = f"{next_q} revenue guide ({w['doc']})", next_q
         fwd_short = f"{next_q.split()[0]} revenue guide"
@@ -318,6 +336,22 @@ def build(as_of, facts, raw, spx, engine, out):
         assert NO_THEME in why, as_of
         why = why.replace(NO_THEME, f"the one theme in taxonomy_eras.json live besides OFFSHORE (scoped to IT services) is CLOUD (from {cfrom}, "
                           f"scoped to '{cscope}'), on the watch list; the slowdown words stay here")
+        more = [(d, k, sc) for d, k, sc in live if k in OUT_OF_SCOPE]
+        if more:                         # (2014-2017) the themes live from 2015, read on the vintage's own words
+            tw, ks = h["theme_words"], {k for _, k, _ in more}
+            named = [f"{k} (from {d}, scoped to '{sc}')" for d, k, sc in more]
+            named = named[0] if len(named) == 1 else ", ".join(named[:-1]) + " and " + named[-1]
+            absent = [t for t, k in (("e-commerce", "ECOMMERCE"), ("streaming", "STREAMING"), ("climate change", "ENERGY_TRANSITION"),
+                                     ("fossil", "ENERGY_TRANSITION")) if k in ks]
+            assert set(absent) <= set(tw["absent"]), as_of
+            absent = " or ".join(f"'{t}'" for t in absent)
+            old = f"the one theme in taxonomy_eras.json live besides OFFSHORE (scoped to IT services) is CLOUD (from {cfrom}, scoped to '{cscope}'), on the watch list"
+            assert why.count(old) == 1, as_of
+            why = why.replace(old, f"CLOUD (from {cfrom}, scoped to '{cscope}') is on the watch list; OFFSHORE is scoped to IT services; {named} {'is' if len(more) == 1 else 'are'} read as out "
+                              f"of scope: the {tw['doc']} does not use {absent}, and Cisco sells networking equipment and services, not goods through "
+                              "physical retail" + (f", and owns no television network or bundle (its video products go to service providers: '{tw['video']}')"
+                                                   if "STREAMING" in ks else "")
+                              + (", and no reserves or refining" if "ENERGY_TRANSITION" in ks else ""))
         stage = "in scope"
         watch = [{"theme": "CLOUD", "status": "live, in scope; not company-acknowledged; no market read",
                   "reason": (f"Live from {cfrom} and scoped to '{cscope}', which covers the switches and servers Cisco sells into enterprise data "
@@ -427,7 +461,7 @@ EPS_LABEL       = {R(eps_label)}
 FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_note}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-MARGIN_GUIDED   = False   # no margin guide, so no guided step; the signal uses the latest quarter's change
+MARGIN_GUIDED   = False   # no {"fiscal-year " if ranged else ""}margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = {h["prev_fy_op_margin"]}
 FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fwd) / 2 / 100):.4f}
 FY_REVENUE_LABEL = {R(f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide)")}
