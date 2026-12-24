@@ -1,0 +1,218 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ADS",
+ "company": "adidas AG",
+ "as_of": "2008-03-14",
+ "price_date": "2008-03-14",
+ "price": 40.58,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); sporting goods signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Failure to anticipate and respond' to 'changes in consumer demand is one of the most serious' threats to the industry (Annual Report 2007), which nowhere calls the business cyclical; no disruption theme in the registry is live for a sporting goods company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'Failure to anticipate and respond' to 'changes in consumer demand is one of the most serious' threats to the industry (Annual Report 2007), which nowhere calls the business cyclical; no disruption theme in the registry is live for a sporting goods company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.50x; +22% to EPP floor; model-vs-market gap +0.19; conservative 2yr +10%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.5,
+  "ratio_b_fmt": "1.50x",
+  "epp": 33.41,
+  "epp_gap_pct": 21.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.95,
+  "sca": 0.164,
+  "adj_composite": 3.114,
+  "market_composite": 2.92,
+  "adj_gap": 0.19,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 9.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.62,
+    "pe": 13.5,
+    "price": 22,
+    "desc": "EPS -20.6%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.83,
+    "pe": 16.0,
+    "price": 45,
+    "desc": "EPS +4.9%/yr (full year 2007, currency-neutral + margin + buyback); P/E at its 9.7-yr median"
+   },
+   "BULL": {
+    "eps": 3.08,
+    "pe": 17.2,
+    "price": 53,
+    "desc": "EPS +9.6%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.86,
+    "pe": 18.5,
+    "price": 71,
+    "desc": "EPS +22.6%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.5,
+   "epp_gap_pct": 21.5,
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 9.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.07,
+   "epp_gap_pct": 21.5,
+   "adj_gap": 0.85,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 9.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.33,
+   "epp_gap_pct": 21.5,
+   "adj_gap": -0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.22,
+   "epp_gap_pct": 21.5,
+   "adj_gap": 0.41,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 9.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.88,
+   "epp_gap_pct": 21.5,
+   "adj_gap": 0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 9.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.5,
+   "epp_gap_pct": 21.5,
+   "adj_gap": 0.49,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 9.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.5,
+   "epp_gap_pct": -1.3,
+   "adj_gap": 0.39,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 9.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.5,
+   "epp_gap_pct": 21.5,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 9.8,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "ADS (retrospective, 2008-03-14) ◐ WATCHLIST — Ratio B 1.50x (45.8% downside to Bear €22 / +30.6% upside to Bull €53) | Adj composite 3.11 vs market 2.92: gap +0.19 [FAIRLY VALUED] | +21% above the EPP floor €33 (13x FY08E €2.57) | Conservative 2-yr case: +9.8% total (+4.9%/yr) | At 15.8x FY08E the 15% hurdle price €54 sits above the BULL case; sales +7.0% currency-neutral in the full year 2007, forward revenues +7% (no FY08 sales outlook in numbers, currency-neutral sales growth in the full year 2007); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AD5",
+   "published": "2008-03-07",
+   "filed": "2007 results released on 2008-03-05; the report's file was closed on 2008-03-06, so public by the Xetra close of the next trading day, from which it counts",
+   "title": "adidas Group Annual Report 2007",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002554/adidas-group/investors/financial-publications/2007/gb_2007_en_qu8twd.pdf",
+   "supports": "2007 results, ten-year overview, order backlogs, dividend, 2008 targets"
+  },
+  {
+   "id": "AD1",
+   "published": "2004-05-13",
+   "filed": "dated by the annual general meeting of 13 May 2004 it was presented to, the latest day it can have been published",
+   "title": "adidas-Salomon Annual Report 2003",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002640/adidas-group/investors/financial-publications/2003/gb03_gesamt_en_ic9iab.pdf",
+   "supports": "1997-2003 key figures, 2003 order backlogs"
+  },
+  {
+   "id": "AD2",
+   "published": "2005-05-04",
+   "filed": "dated by the annual general meeting of 4 May 2005 it was presented to, the latest day it can have been published",
+   "title": "adidas-Salomon Annual Report 2004",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002625/adidas-group/investors/financial-publications/2004/gb04_englisch_odytby.pdf",
+   "supports": "2004 results against 2003 on one basis, order backlogs"
+  },
+  {
+   "id": "AD3",
+   "published": "2006-05-11",
+   "filed": "dated by the annual general meeting of 11 May 2006 it was presented to, the latest day it can have been published",
+   "title": "adidas-Salomon Annual Report 2005",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002612/adidas-group/investors/financial-publications/2005/gb05_en_wbwymq.pdf",
+   "supports": "2005 and 2004 results from continuing operations, order backlogs"
+  },
+  {
+   "id": "AD4",
+   "published": "2007-03-08",
+   "filed": "published on 2007-03-07 at about 10:00 (ad hoc notice of 2007-03-06), so used from the next trading day",
+   "title": "adidas Group Annual Report 2006",
+   "url": "https://res.cloudinary.com/confirmed-web/raw/upload/v1706002596/adidas-group/investors/financial-publications/2006/gb2006_en_nehkei.pdf",
+   "supports": "2006 results, ten-year overview, order backlogs, 2007 targets"
+  },
+  {
+   "id": "AD8",
+   "published": "2008-01-30",
+   "filed": "released 2008-01-29 21:52, after the close, so used from the next trading day",
+   "title": "adidas ad hoc release on its share buyback (euro adhoc, on presseportal.ch; in German)",
+   "url": "https://www.presseportal.ch/de/pm/100007772/100553692",
+   "supports": "the buyback programme of January 2008"
+  },
+  {
+   "id": "W0",
+   "published": "2008-03-14",
+   "title": "Yahoo Finance daily prices, ADS.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ADS.DE/history",
+   "supports": "close €40.58 as traded on AS_OF, 52-week range, realized vol, beta, the 9.7-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2009 after 2008 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}
