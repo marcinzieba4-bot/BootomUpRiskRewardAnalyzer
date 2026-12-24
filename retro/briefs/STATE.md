@@ -28,7 +28,7 @@ Coordinator: session_01XUZFMhsRy4f8rMax7qenU6, branch claude/funny-galileo-x5owz
 | ASML | 2014-2017 | session_01XUZFMmAPWctLZ7W72wmmsy | 12-24 14:23 | merged: 208 dates, RICH 189, FAIR 17, CHEAP 2 (two-year window 71, three-year 59, exchange of 2012 left in 31, FY2009 kept 25, signals at BEAR 19, FY2013 without Cymer 18, last four quarters 14); hindsight: RICH failed on 185 of 189 |
 | MRVL | 2018-2021 | session_01XUZFMjwz78i64ygUHM8hvN | 12-24 14:39 | running |
 | QCOM | 2018-2021 | session_01XUZFMiDGKeASdDUnF4dEJ8 | 12-24 14:40 | running |
-| TXN | 2018-2021 | session_01XUZFMkMJZUfYrgZJzGVziL | 12-24 14:42 | running |
+| TXN | 2018-2021 | session_01XUZFMkMJZUfYrgZJzGVziL | 12-24 14:42 | merged: 209 dates, RICH 208, FAIR 1 (last four quarters plus two-year window 69, two-year window 52, three-year 27, last four quarters 12, signals at XBULL 35, 2017 without the tax charge 1) |
 | ASML | 2018-2021 | session_01XUZFMj7T6gRGotdrNMnug4 | 12-24 14:51 | running |
 
 ## Decisions given to sessions
