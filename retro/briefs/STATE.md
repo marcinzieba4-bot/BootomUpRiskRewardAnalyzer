@@ -52,7 +52,7 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | ETN | 2022-2026 | session_01XUZFMmqeQqSPbWc21CJbRL | 12-24 03:41 | merged 12-24: 259 dates, RICH 257, FAIR 2. Last range |
 | ADS | 2022-2026 | session_01XUZFMmjanemaizCLrkUumv | 12-24 03:41 | merged 12-24: 259 dates, RICH 142, CHEAP 67, FAIR 50 (2021 EPS on 104 dates; FY2022 and FY2023 out). Last range |
 | RHM | 2018-2021 | session_01XUZFMnB9vGwfdpqrfBQJnU | 12-24 03:53 | running |
-| AIR | 2014-2017 | session_01XUZFMiazH3CdyCYHY96cHR | 12-24 04:02 | running |
+| AIR | 2014-2017 | session_01XUZFMiazH3CdyCYHY96cHR | 12-24 04:02 | merged 12-24: 208 dates, RICH 182, FAIR 26 (seam at 2013 between EPS bases: 46; 2006 out: 52) |
 | MBG | 2018-2021 | session_01XUZFMjH62VAPmPtniLY9LU | 12-24 04:02 | running |
 | SU | 2018-2021 | session_01XUZFMk9WeSiN8kbvAXA7t8 | 12-24 04:07 | running |
 | RTX | 2022-2026 | session_01XUZFMiiJZdRGp9wpxJfQXh | 12-24 04:26 | running |
