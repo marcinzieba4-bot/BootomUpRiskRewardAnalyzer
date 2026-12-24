@@ -105659,7 +105659,7 @@ quarters are very large.
 
 <!-- end of RHM -->
 
-## ORLY (O'Reilly Automotive, Inc.): the hundred-and-sixty-fifth ticker, in staging, 2008-2017
+## ORLY (O'Reilly Automotive, Inc.): the hundred-and-sixty-fifth ticker, in staging, 2008-2021
 
 The ORLY series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/ORLY.json`), generator
 (`retro/generators/orly/gen_orly.py`), builder (`retro/build_orly.py`, the TGT builder on a calendar year) and engine (`retro/templates/orly_engine.py.tmpl`, the LOW signal
@@ -105909,6 +105909,89 @@ Judgement calls that could carry hindsight:
 **For the next range (2018-2021).** Start with the week of 2018-01-01 (2017-12-29 covers the last week of 2017), the Q4 FY17 release and the FY2017 10-K (both early 2018), in a fourth generator that loads this sheet. Check in the filings: whether that release gives 2017 without the effects of the December 2017 tax law
 (the EPS rule tests the year there), whether the guides still carry one EPS range, the retrospective cash-flow change of the share-based pay standard in the ten-year table, new accounting for revenue and leases, and whether the ten-year table survives. Stores bought or closed and any withdrawn guide need an encoding: the
 builder has none for a withdrawal. EV (2020-01-01) names auto parts in its scope and CRYPTO goes live on 2020-10-21: `read_themes` refuses dates until both are read. The next source id is OR91.
+
+### ORLY 2018-2021: the tax law of 2017, a guide withdrawn in 2020, ECOMMERCE and then EV on the watch list
+
+```bash
+python3 -I retro/generators/orly/gen_orly_2018.py --filings <dir> --check   # loads the 2008-2017 sheet (hash-checked) and appends; the docstring lists the downloads
+python3 retro/build_orly.py --weekly 2018-01-01 2021-12-31                  # 209 dates, 2018-01-05 .. 2021-12-31, none refused
+python3 retro/generators/orly/controls_orly.py 2018-01-01 2021-12-31
+python3 retro/generators/orly/sens_orly_2018.py <scratch>
+```
+
+Read, by script and in excerpts: the 10-Ks of FY2017 to FY2020, every 8-K and the 10-Qs of 2018 to 2021, and the four note prospectuses. 429 strings pass `verbatim.py`. The 522 earlier models rebuild byte for byte. Method r2, the signals and the thresholds are unchanged.
+Decided on 2026-12-24, before any outcome of this range was computed:
+
+- **Prices.** Yahoo's series matches the FY2017 10-K's quarterly highs and lows of 2016-2017 to the cent, 16 of 16. Later 10-Ks print no such table. The monthly average repurchase prices lie inside each month's range, 43 of 43
+  (January 2018 to September 2021; none was bought in April 2020 or April 2021).
+- **Release dates: EDGAR's acceptance, as before.** All sixteen releases came up on their own evening and count from the next trading day.
+- **History.** Each 10-K, FY2020's included, still prints ten years and restates none of the figures used.
+- **EPS as reported: 2017 $12.67, 2018 $16.10, 2019 $17.88, 2020 $23.53.** The Q4 FY17 release and the FY2017 10-K say that 2017 includes $0.59 from the revaluation of deferred taxes under the December 2017 tax law and $0.50 from the new accounting for share-based
+  pay. That is a per-share effect, not an EPS without it, so the reported figure stands (the SCHW and LMT reading) and each vintage notes the amounts. A derived $12.08 would move four classes. No later year has a listed one-off.
+- **Guides carry one EPS range, as reported.** BASE is the sales guide's midpoint on last year's sales, plus the guided margin step and the share count. The 2021 releases guide the year alone, no quarter:
+
+  | Year | Sales guide, first and last | Operating margin guide, first and last | EPS guide, first and last |
+  |---|---|---|---|
+  | FY18 | $9.4-9.6B, unchanged | 18.5-19.0%, unchanged | $15.10-15.20, $15.95-16.05 |
+  | FY19 | $10.0-10.3B, unchanged | 18.7-19.2%, unchanged | $17.37-17.47, $17.75-17.85 |
+  | FY20 | $10.7-11.0B, withdrawn | 18.4-18.9%, withdrawn | $19.03-19.13, withdrawn |
+  | FY21 | $11.5-11.8B, $12.9-13.2B | 19.0-19.5%, 21.0-21.4% | $22.70-22.90, $29.25-29.45 |
+
+- **The withdrawn guide.** The Q1 FY20 release (counted from 2020-04-23): "the Company is withdrawing all previously issued 2020 guidance". A guide marked `withdrawn` voids every earlier figure for its year (the LOW 2020 rule, new in this builder), and the rules
+  for a year without a guide apply on the 42 dates from 2020-04-24 to 2021-02-05: 2019's $17.88 stands as the year's EPS, BASE takes the latest quarter's sales growth (+2.7%, then +19.4% and +20.3%), and there is no guided margin step. The Q2 and Q3 FY20 releases
+  repeat it. The FY21 guide restores the usual rules. Left unread, the February ranges would move 17 classes.
+- **COVID enters only through the prints and the withdrawal** (the LOW 2020 rule). The March 2020 prospectus names it as a risk and gives no figure.
+- **ECOMMERCE goes on the watch list with the FY2017 10-K** (counted from 2018-03-01), the first whose risk factors name online competitors: "Some online competitors may have a lower cost structure than we do". Its list of competitors now names Amazon.com. That is the condition the 2014-2017
+  section set (the LOW rule). The dates before it keep the FY2016 reading. The factor pair nets to zero and the theme signal stays at 2/4: text only, no class. No filing shows the market pricing it for O'Reilly, so it is never re-filed.
+- **EV (live from 2020-01-01; its scope names auto parts suppliers): read, and on the watch list from the FY2020 10-K** (2021-03-01). That 10-K is the first to say that vehicle technology, "electric, hybrid and internal combustion engines", "may result in less frequent repairs, parts lasting
+  longer or elimination of certain repairs". The FY2018 and FY2019 10-Ks name no electric vehicle (asserted), so the 2020 dates state the reading with EV off the list. An entry in the text, with no factor and no signal (the COST and PSX rule).
+- **CRYPTO (2020-10-21)** is scoped to payments and banks: out of scope. `read_themes` still refuses any other live theme.
+- **Comparable store sales without the leap day,** the only figure the releases of 2020 and 2021 give; total sales include it.
+- **Share repurchases:** each authorization between reports ($11.75 billion on 2018-11-13 to $18.75 billion on 2021-11-17) is dated text, and so are the suspension of 2020-03-16 (first filed in the Q1 FY20 release) and the restart of 2020-05-29. The share term adds +2.0%/yr in January 2018
+  and +7.0% by the end.
+- **Text only:** Bennett Auto Supply (agreed 2018-11-13, bought after the close of 2018) and Mayasa in Mexico (agreed 2019-08-20, bought 2019-11-29), each from the first 8-K or release that states it.
+- **Adds nothing:** the trading-plan, note-offering, redemption, credit-agreement, bylaw, director, succession and annual-meeting 8-Ks, the higher leverage target of 2018-05-08, and the notices of release dates.
+- **Anachronism list:** no new term.
+
+**Checks.** `run` passes on 209 of 209 dates, no warning. `leak_scan --show 9999`: 0 hits. `forward_refs`: 0. `selftext`: 2 misses, read: $10,150.0M is 2019's $10,149,985 thousand, rounded.
+Controls: 88 altered facts, none changes an earlier date, all change the first weekly date on or after publication. Firewall: 0 files changed at 29 cutoffs (each source date of the range, 2018-01-01, the two theme dates and 2022-01-01); the planted facts now include
+a withdrawal and risk factors on both themes.
+
+Seen in the build (method behaviour, not tuned):
+- **Classes: 75 CHEAP, 73 FAIR, 61 RICH.** By year (CHEAP/FAIR/RICH): 2018 25/12/15, 2019 0/25/27, 2020 24/10/19, 2021 26/26/0. **Tiers: 161 BUY, 47 ACCUMULATE, 1 WATCHLIST.**
+- The multiple runs from 13.8x (2020-03-20) to 26.7x (2021-01-08), the 1st to 96th percentile of a window whose median is 18.4-20.7x. The price is 1% below to 78% above the EPP floor.
+- BASE is +3.2%/yr until the Q4 FY17 print, +7.1% in 2018, +11.9% in 2019, +12.4% on the FY20 guide, +9.6% to +27.2% after the withdrawal, -0.9% on the first FY21 guide (a guided fall in margin; BEAR's floor is flat EPS) and +21.1% at the end.
+- **From the withdrawal to February 2021 the multiple is struck on 2019's EPS** (21-27x) while the quarters earn far more, and BASE carries a growth rate no filing supports. On the February 2020 ranges 16 of its CHEAP dates would be FAIR.
+- 140 dates have a robustness variant in another class: most calls of this range turn on one input.
+
+How far each call moves the classes (209 dates re-run with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| no EPS guide, the last full year's figure standing | 94 (82 to RICH, 10 CHEAP to FAIR) | 101 |
+| no sales and margin guide, the latest quarter's figures to the end | 23 | 3 |
+| comparable store sales in place of sales growth in every print, the 2020 BASE included | 23 (to a dearer class) | 17 |
+| the withdrawal of 2020 not read | 17 (16 CHEAP to FAIR) | 10 |
+| 2017 at a derived $11.58, without the tax law and the share-based tax benefit | 17 (to a cheaper class) | 10 |
+| the sales guide kept, no guided margin step | 7 (to a cheaper class) | 0 |
+| EPS as reported throughout | 6 (to a cheaper class) | 9 |
+| 2017 at a derived $12.08, without the tax law alone | 4 (RICH to FAIR) | 5 |
+| ECOMMERCE without its factor pair | 0 | 0 |
+| a five-year P/E window | 113 (90 to a cheaper class) | 48 |
+| no share-count term | 44 (to a dearer class) | 22 |
+| EPP floor at the 10th-percentile P/E | 12 (to a cheaper class) | 0 |
+| every data signal at its BEAR value | 137 | 0 |
+| every data signal at its XBULL value | 120 | 0 |
+
+Judgement calls that could carry hindsight:
+- the withdrawal encoded by the LOW rule, by a builder who knows how demand recovered: it sets EPS and BASE on 42 dates (17 classes against the February ranges). The rule predates this ticker;
+- 2017 at the reported figure (4 classes against $12.08, 17 against $11.58);
+- the ten-year P/E window, a frozen rule: the largest lever of the range (113 classes against five years);
+- ECOMMERCE and EV on the watch list on the 10-Ks' own words and never re-filed, and DURABLE (text and label only).
+
+**For the next range (2022-2026).** Start with the week of 2022-01-03, the Q4 FY21 release and the FY2021 10-K (both early 2022), in a fifth generator that loads this sheet. Check in the filings: whether the FY2021 10-K still prints the ten-year table (Item 6 became optional in 2021; if not, a vintage
+takes its years from the latest 10-K that reports them), whether each 10-K keeps its risk factors on online competitors and electric vehicles (an event per 10-K: `ECOMMERCE` must be there whenever another event is), and any new guided or adjusted figure. GENAI (2022-11-30) and GLP1 (2023-08-08) need
+readings: `read_themes` refuses dates until both are read. The builder has no encoding for a split whose per-share figures change inside the range. The next source id is OR116.
 
 <!-- end of ORLY -->
 

@@ -5793,7 +5793,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Next: the Annual Report 2013 (2014-03-19; take 2012 as it restates it), the ten-year cut (built in), readings for ECOMMERCE, STREAMING and ENERGY_TRANSITION.
 <!-- RHM notes end -->
 <!-- ORLY notes start -->
-  ORLY (O'Reilly Automotive, Inc., Nasdaq: ORLY, CIK 898173), the hundred-and-sixty-fifth ticker, sits in `staging/retrospective/ORLY` (2008-01-04 to 2017-12-29, 522 dates,
+  ORLY (O'Reilly Automotive, Inc., Nasdaq: ORLY, CIK 898173), the hundred-and-sixty-fifth ticker, sits in `staging/retrospective/ORLY` (2008-01-04 to 2021-12-31, 731 dates,
   none refused). Its builder is `retro/build_orly.py` (the TGT builder on a calendar year), its sheet comes from `retro/generators/orly/gen_orly.py`. EPS takes the company's figures without one-off
   items: 2004 $1.09, 2005 $1.41, 2008 $1.64 (reported $1.48), and the guides of 2008-2009 on the same basis. The releases guide EPS and comparable store sales, never total sales, so BASE is the
   latest quarter's sales growth. CSK Auto (closed 2008-07-11) stays in it as published: BASE runs +65% to +82%/yr from Q3 FY08 to Q2 FY09. That call holds 29 classes that comparable store sales
@@ -5805,7 +5805,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017 (README "ORLY 2014-2017", `gen_orly_2014.py`, 208 dates): EPS as reported ($6.03, $7.34, $9.17, $10.73); no adjusted figure is published. The 2017 guides include the
   tax benefit of share-based pay (without it six classes move). Every release guides sales, margins and EPS. ECOMMERCE is read on each 10-K (`theme_reads`) and stays off the
   watch list: only the FY2016 10-K names online retailers, in its list of competitors and in no risk factor (the LOW rule). 167 RICH, 32 CHEAP (all in 2017), 9 FAIR.
-  Next: the Q4 FY17 release and the FY2017 10-K (the tax law of December 2017); EV and CRYPTO need a reading from 2020.
+  2018-2021 (README "ORLY 2018-2021", `gen_orly_2018.py`, 209 dates): EPS as reported ($12.67, $16.10, $17.88, $23.53); 2017 includes $0.59 from the tax law, for which no filing prints a
+  figure without it (4 classes). The 2020 guide is withdrawn on 2020-04-23 (`withdrawn`, the LOW rule): 2019's EPS and the latest quarter's sales growth stand to February 2021 (17 classes).
+  ECOMMERCE is on the watch list from the FY2017 10-K and EV from the FY2020 10-K, on their risk factors (`events`, text only); CRYPTO is out of scope. 75 CHEAP, 73 FAIR, 61 RICH.
+  Next: the Q4 FY21 release and the FY2021 10-K (does the ten-year table survive?); GENAI and GLP1 need a reading.
 <!-- ORLY notes end -->
 <!-- ADS notes start -->
   ADS (adidas AG, Xetra: ADS, Yahoo ADS.DE, euros), the hundred-and-sixty-sixth ticker, sits in `staging/retrospective/ADS` (2008-2009; README "ADS",

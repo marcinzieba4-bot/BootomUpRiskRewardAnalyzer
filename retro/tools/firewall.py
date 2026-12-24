@@ -9188,7 +9188,11 @@ try:
                  other_expense_note="PLANTED", cash_b=99.0, fcf_b=99.0, fcf_note="PLANTED", cash_return_text="PLANTED", capital_quotes=["PLANTED"],
                  groups=[["PLANTED", 1, "PLANTED"]], groups_basis="PLANTED", exchange="PLANTED", revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01},
                  diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
-                 theme_reads={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})      # a later 10-K's theme readings (2014-2017)
+                 theme_reads={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")})      # a later 10-K's theme readings (2014-2021)
+        for k in ("ECOMMERCE", "EV"):              # a later 10-K's risk factors on a live theme, and a later withdrawal of the guide (2018-2021)
+            f["events"].append({"published": later, "source": last["source"], "theme": k, "kind": f"{k.lower()}_company_acknowledged", "doc": "PLANTED", "risk_quote": "PLANTED", "risk_short": "PLANTED",
+                                "offering": "PLANTED", "offering_short": "PLANTED"})
+        f["guides"].append({"fy": max(rep_y) + 1, "published": later, "source": last["source"], "doc": "PLANTED", "withdrawn": True, "fy_words": "PLANTED", "quotes": ["PLANTED"]})
         f["deal"].append({"published": later, "source": last["source"], "text": "PLANTED", "quotes": ["PLANTED"]})
         f.setdefault("capital", []).append({"published": later, "source": last["source"], "text": "PLANTED", "quotes": ["PLANTED"]})      # a later repurchase authorization (2010-2013)
     # </ORLY firewall block>
