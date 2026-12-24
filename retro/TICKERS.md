@@ -5897,4 +5897,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   EPS €6.40 (2013, EADS gain kept: 1.73x, under the test's double), 6.51, 7.87, 7.97; 2012 restated to €6.02. 2015 first at €8.08 (release), €7.87 from 2016-02-19 (fact sheet). Outlooks are words; BASE is the latest
   quarter's growth. CHEAP 153, FAIR 43, RICH 10. 2013 without its special items would move 128 classes, 2008 kept 119, a five-year window 125. Hosted fact sheets can be later than the results day: check the printed
   day and the file's. Next: Q4 2017 on 2018-02-01, two 2017 fact sheets (before and after new IFRS rules), the U.S. tax effect in the 2017 EPS. Details: README, "MBG 2014-2017".
+  2018-2021: 209 more dates (2018-01-05 to 2021-12-30), `gen_mbg_2018.py` and `fetch_mbg_2018.py`, none refused. EPS €9.84 (2017), €9.61 from 2018-03-27 (new IFRS rules), 6.78, 3.39 (2020). 2019 is excluded (listed
+  diesel and other items take it to 0.29 of what it is without them), so €6.78 stands through 2020. The Daimler Truck spin-off (2021-12-10, about a fifth of EPS) follows the seam: earlier closes as traded, €3.39 stands (0 classes on
+  three other readings). Return on sales is that of Cars & Vans from 2020; EV on the watch list from 2021-02-19, CRYPTO out of scope. BASE swings from -29% to +49%. CHEAP 91, RICH 90 (all of 2021), FAIR 28. Keeping 2019 at €2.22
+  would move 27 classes. Next: the 2021 results of February 2022, 2020 restated without trucks, the spin-off gain in the 2021 EPS (mirror test), truck unit sales end, the new name. Details: README, "MBG 2018-2021".
 <!-- MBG notes end -->

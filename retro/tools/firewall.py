@@ -1464,7 +1464,8 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      eps_q_prior=9.99, shares_m=1.0, shares_basis="PLANTED", lc_pct=-99.0, lc_note="PLANTED", divisions_note="PLANTED",
                      next_print="PLANTED",
                      raw=dict(revenue_m=[2, 198], ebit_m=[-99, 99], cars_revenue_m=[2, 198], cars_ebit_m=[1, 197], trucks_revenue_m=[1, 99],
-                              trucks_ebit_m=[1, 99], cars_units=[1, 99], trucks_units=[1, 99], adjusted_growth=-99)),   # (MBG 2008-2009)
+                              trucks_ebit_m=[1, 99], cars_units=[1, 99], trucks_units=[1, 99], adjusted_growth=-99),
+                     ros_name="PLANTED"),   # (MBG 2008-2009; ros_name 2018-2021)
          # </MBG plant>
          "DVN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
@@ -9290,6 +9291,11 @@ try:
             f["guides"].append({"fy": int(cutoff[:4]), "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "notice": "PLANTED"})
             q = max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"])
             f["prints"].append({**last, "quarter": q["quarter"], "fy": q["fy"], "q": q["q"], "published": later})
+        if any(r["theme"] == "EV" for r in f["theme_readings"]):    # (MBG 2018-2021) a later EV reading for the watch list, and a spin-off made public later
+            f["theme_readings"].append({"theme": "EV", "published": later, "source": last["source"], "text": "PLANTED", "acknowledged": True, "doc": "PLANTED",
+                                        "risk_quote": "PLANTED", "risk_short": "PLANTED"})
+            f["distributions"].insert(0, {"published": later, "effective": "2018-01-02", "source": last["source"], "sources": [last["source"]], "name": "PLANTED",
+                                          "note": "PLANTED", "business_line": "PLANTED"})
     # </MBG firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:
