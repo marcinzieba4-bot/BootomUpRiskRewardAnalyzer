@@ -5,11 +5,13 @@ range, and require that no model dated before the fact's publication changes; re
     python3 retro/generators/rtx/controls_rtx.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-06-01] [--to 2009-12-31]
     python3 retro/generators/rtx/controls_rtx.py --start 2009-11-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31     # 2010-2013
     python3 retro/generators/rtx/controls_rtx.py --start 2013-11-01 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31 [--part 0/2]
+    python3 retro/generators/rtx/controls_rtx.py --start 2017-11-01 --end 2021-12-31 --from 2018-01-01 --to 2021-12-31 --part 0/4
 
 A print's control raises its revenues by a tenth (the rates re-derived, as the builder checks them), and another replaces its sentence on
 orders; full-year actuals and each vintage's last year raise EPS $0.01; each guide's EPS moves $0.10 and its revenue $1B; the dividend
 becomes $0.99. A year that a Q4 release restates has its EPS raised $0.01, and the segment that holds Carrier its name changed. Four
 processes, one to three minutes; --part k/n runs every nth control. A vintage's words on the themes of 2015 are changed too.
+(2018-2021) An excluded year's sales, the new name, the new symbol, the distributions' source and each adjusted-only range are changed too.
 """
 import argparse
 import contextlib
@@ -37,7 +39,7 @@ a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
-dates = B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"])
+dates = [d for d in B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"]) if not B.gate(d, facts0)]      # (2018-2021) the refused dates left out
 
 
 def build_all(f):
@@ -64,13 +66,16 @@ cs = []
 for i, p in enumerate(facts0["prints"]):
     if inside(p):
         cs.append((f"{p['quarter']} print, revenues +10%", p["published"], lambda f, i=i: bump_print(f["prints"][i])))
-        if p.get("fy_actual"):
+        if p.get("fy_actual") and p["fy_actual"]["eps_normalized"] is None:
+            cs.append((f"{p['quarter']} print, the excluded year's sales +$1B", p["published"],
+                       lambda f, i=i: f["prints"][i]["fy_actual"].update(revenue_usd_b=f["prints"][i]["fy_actual"]["revenue_usd_b"] + 1)))
+        elif p.get("fy_actual"):
             cs.append((f"{p['quarter']} print, full-year EPS +0.01", p["published"],
                        lambda f, i=i: f["prints"][i]["fy_actual"].update(eps_normalized=f["prints"][i]["fy_actual"]["eps_normalized"] + 0.01)))
             if p["fy_actual"].get("restates"):
                 cs.append((f"{p['quarter']} print, the restated year's EPS +0.01", p["published"],
                            lambda f, i=i: [x.update(eps=x["eps"] + 0.01) for x in f["prints"][i]["fy_actual"]["restates"].values()]))
-        if p.get("carrier_name"):
+        if p.get("carrier_name") not in (None, "Carrier"):
             cs.append((f"{p['quarter']} print, the segment that holds Carrier renamed", p["published"], lambda f, i=i: f["prints"][i].update(carrier_name="CONTROL")))
         cs.append((f"{p['quarter']} print, its sentence on orders", p["published"], lambda f, i=i: f["prints"][i].update(orders_note="CONTROL")))
 for i, v in enumerate(facts0["history_vintages"]):
@@ -90,6 +95,15 @@ for i, g in enumerate(facts0["guides"]):
     if inside(g) and g["rev_guide_usd_b"]:
         cs.append((f"FY{g['fy']} revenue guide of {g['published']} ({g['doc']}), +$1B", g["published"],
                    lambda f, i=i: f["guides"][i].update(rev_guide_usd_b=[x + 1.0 for x in f["guides"][i]["rev_guide_usd_b"]])))
+    if inside(g) and g.get("adj_only"):
+        cs.append((f"FY{g['fy']} adjusted-only range of {g['published']} ({g['doc']}), +$0.10", g["published"],
+                   lambda f, i=i: f["guides"][i].update(adj_only=[x + 0.10 for x in f["guides"][i]["adj_only"]])))
+for i, x in enumerate(facts0["company_names"]):
+    cs += [(f"the name from {x['effective']}", x["effective"], lambda f, i=i: f["company_names"][i].update(company="CONTROL"))] if inside(x) else []
+for i, x in enumerate(facts0["listings"]):
+    cs += [(f"the symbol from {x['effective']}", x["effective"], lambda f, i=i: f["listings"][i].update(symbol="CONTROL"))] if inside(x) else []
+if any(inside(x) for x in facts0["distributions"]):
+    cs.append(("the distributions of 2020-04-03, another source", "2020-04-03", lambda f: [x.update(source="UT96") for x in f["distributions"]]))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))
