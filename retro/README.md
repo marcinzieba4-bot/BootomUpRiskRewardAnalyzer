@@ -104538,7 +104538,7 @@ Cooper shares in the buyback rate; and GENAI (2022-11-30) and GLP1 (2023-08-08),
 
 <!-- end of ETN -->
 
-## RTX (United Technologies Corporation, later Raytheon Technologies Corporation and RTX Corporation): the hundred-and-sixtieth ticker, in staging, 2008-2017
+## RTX (United Technologies Corporation, later Raytheon Technologies Corporation and RTX Corporation): the hundred-and-sixtieth ticker, in staging, 2008-2021
 
 In this range the company is **United Technologies Corporation, NYSE: UTX** (CIK 101829). RTX is only the series key and Yahoo's symbol for the listing: it names the folder, the
 files and the `TICKER` constant (the MRSH precedent), and no report prints it. The series has its own fact sheet (`retro/facts/RTX.json`), generator
@@ -104910,6 +104910,147 @@ controls: a print planted on 2016-06-07 reaches 2016-06-10 and not 2016-06-03, a
 **For the next range (2018-2021).** Start with the Q4 2017 release (2018-01-24, 06:18 ET) and the FY2017 10-K (accepted 2018-02-08 19:27 ET, after the close: counts from 02-09), then move `STOP`. Write its generator on top of `gen_rtx_2014.py`. 2017 joins on the adjusted basis if the release prints one. 2007 leaves
 the ten years with the FY2017 figures, 2008 and then 2009 after it: with 2009 goes the BEAR trough. Check in the filings: the charge for the 2017 tax law in 2017's reported EPS, new accounting standards from January 2018, the agreed purchase of Rockwell Collins (guides with and without it), and segments that change
 name or join. The one later factor stands in `YAHOO_FACTORS` as `retro_tool.py` restates it (`restate_factor`: 1.6954, where Yahoo lists 1.589; closes as traded are the same). `KEY_TRIGGER_TAIL` in the builder names elevator service, heating and cooling equipment and building systems: read it when the segments change.
+
+The hindsight results are in `staging/retrospective/RTX/FINDINGS.md`: hypotheses, never inputs.
+
+### RTX 2018-2021: 179 dates built and 30 refused, Rockwell Collins in, Carrier and Otis distributed on 2020-04-03, like with like across them, 2020 excluded, no 2020 guide
+
+The company is **United Technologies Corporation, NYSE: UTX**, to 2020-04-02 and **Raytheon Technologies Corporation, NYSE: RTX**, from 2020-04-03 (the same registrant, CIK 101829). 179 weekly dates, 2018-01-05 to 2021-12-31, on the same fact sheet, builder, engine,
+thresholds and method (r2). **2020-04-03 to 2020-10-23 (30 dates) are refused** (`GATE.md`). Every fact and model of 2008-2017 is unchanged. Built on 2026-12-24 without opening the earlier outcomes, `SERIES.md` or `FINDINGS.md`.
+
+```bash
+python3 -I retro/generators/rtx/gen_rtx_2018.py DIR       # runs gen_rtx_2014.py inside, asserts its facts unchanged, writes retro/facts/RTX.json (the docstring lists the downloads)
+python3 -I retro/tools/verbatim.py DIR/checklist.json     # 1868/1868
+python3 retro/build_rtx.py --weekly 2018-01-01 2021-12-31 # 179 built, 30 refused
+python3 retro/build_rtx.py --gate-md
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RTX/201[89]-*/ staging/retrospective/RTX/202[01]-*/ --no-index
+for k in 0 1 2 3; do python3 retro/generators/rtx/controls_rtx.py --start 2017-11-01 --end 2021-12-31 --from 2018-01-01 --to 2021-12-31 --part $k/4; done
+python3 retro/generators/rtx/sens_rtx_2018.py SCRATCH
+for c in 2018-01-01 2018-01-24 2018-02-09 2018-04-24 2018-07-24 2018-09-05 2018-10-23 2018-10-26 2018-11-27 2019-01-23 2019-02-07 2019-04-23 2019-07-23 2019-09-06 2019-10-22 2020-01-01 2020-01-28\
+         2020-02-06 2020-03-13 2020-04-03 2020-05-07 2020-05-08 2020-07-28 2020-10-21 2020-10-27 2020-10-28 2021-01-26 2021-02-09 2021-04-27 2021-04-28 2021-05-18 2021-07-27 2021-10-26 2022-01-01; do
+  python3 retro/tools/firewall.py $c RTX; done            # one at a time
+```
+
+Do not run an older `gen_rtx*.py` by itself any more: each writes its own shorter sheet.
+
+**Filings read**, in scripted excerpts: the sixteen earnings releases of Q4 2017 to Q3 2021; the FY2017 to FY2020 10-Ks (exhibit 13 to FY2019, with the business and risk-factor sentences of the 10-K itself); the 8-K of 2020-10-27 that recasts the 2019 annual report; the 10-Qs, searched for dividends; every other
+8-K of the range, by a search for guided figures and withdrawals. Seven of those are used: 2018-09-04, 2018-11-26 (Rockwell Collins closed, the separation announced), 2019-09-05, 2020-03-13 and 2020-04-03 (the distributions, the merger), 2021-05-18, and the recast. **Not read:** the rest of the 10-Qs, the proxy
+statements, the merger registration statement (S-4), Rockwell Collins' and Raytheon Company's own accounts, and the investor meetings beyond what an 8-K prints.
+
+**Dates.** Every release was accepted before the open. Ten other sources came after the close and count from the next trading day, the recast 8-K among them (accepted 2020-10-27 16:49 ET, public 10-28, the week's date after the Q3 2020 release).
+
+**Prices.** The FY2017 annual report's quarterly highs and lows of 2016 and 2017 equal Yahoo's closes to the cent. Later reports print none, so the company's total-return index stands in: the FY2020 10-K gives 117.14, 139.55, 119.10, 171.29 and 142.64 for 2016-2020 (2015 = 100), the series 117.12, 139.50, 119.01, 171.14 and 142.54.
+- **Yahoo's factor was wrong for returns.** It books 1.589 for the two distributions. One Carrier share ($13.28) and half an Otis share ($44.00), at their when-issued closes of 2020-04-02, were $35.28 of a close of $86.01, a factor of 1.6954. With 1.589 the 2020 index reads 133.59. The coordinating session restated the factor in `retro_tool.py`
+  (`restate_factor`) and recomputed 39 outcomes of 2017. Closes as traded, and so models, do not depend on it.
+
+**The deciding call: like with like across the distributions** (the MO 2008-2009 and MDLZ 2010-2013 encoding).
+
+- **The problem.** Carrier and Otis were 41% of the share's price and about half of its EPS: 2019 is $8.26 with them (adjusted; $6.41 reported) and $4.06 without. A seam would set prices with them against EPS without them.
+- **Basis.** The P/E window pairs each day's close, as traded, with the EPS of the businesses one share held that day, as published. January to April 2020 has no full year with them, so 2019's $8.26 stands (the rollover rule). The median stays at 16.7x across the day.
+- **Growth** is measured inside one basis. The years without them stand, and earlier years are the FY2019 10-K's times the two bases' ratio in the first year both have: 0.3676 for EPS (FY16: $2.43 over $6.61), 0.4890 for sales (FY15).
+- **The one-off test runs on each basis by itself.** The recast 8-K prints or lists each year's items without the two businesses:
+
+  | Year | EPS without them | Its items | Ratio | |
+  |---|---|---|---|---|
+  | 2015 | $1.02 | $1,484M before tax, $987M after the 33.5% the Q4 2015 release gives for its items, against $903M of income | 0.48 | out |
+  | 2016 | $2.43 | $589M before any tax, against $2,009M | 0.77 | in |
+  | 2017 | $1.64 | "a charge of $1.11 per share" | 0.60 | in |
+  | 2018 | $1.50 | "a charge of $1.66 per share" | 0.47 | out |
+  | 2019 | $4.06 | "a charge of $.06 per share" | 0.99 | in |
+
+  With the two businesses every year passes, on its own Q4 release (0.85 to 0.93). No filing prints an EPS without the items on the new basis, so none is derived (the NKE FY2008 rule).
+- **30 dates are refused.** From 2020-04-03 the share holds neither business, and until the recast 8-K no filing gives a full year's EPS without them. The 85 documents filed between the two days were searched for 2019's figures; the 8-Ks of April 8 and May 7 give pro forma statements, which do not count, and the Q2 2020 release recasts 2019's sales and operating profit only.
+- **How the call was made.** This session first built the range on the PFE and HON readings and saw those classes. The coordinating session, asked with the count of usable years, had chosen the MO and MDLZ encoding on the size of the two businesses. No outcome was known. The classes of the other readings are in the table below.
+
+**Encodings.**
+
+- **Usable years.** 10 of 10 to 2020-03-27; 9 of 10 from 2020-10-28 (2010-2019 without 2018); 8 of 10 from 2021-01-27 (2011-2020 without 2018 and 2020). Of these, 2016, 2017 and 2019 are the new basis's own; the years to 2015 are the scaled figures with the two businesses, 2015 among them.
+- **EPS** keeps the section's rule to March 2020: the company's adjusted figure from 2014 (2017 $6.65, 2018 $7.61, 2019 $8.26; reported $5.70, $6.50, $6.41). The $0.90 of the December 2017 tax law is one of 2017's items.
+- **From the Q2 2020 release the company's adjusted EPS also leaves out acquisition accounting,** amortization of acquired intangibles among it ("we have revised our definition"). That cost recurs, so the figure no longer leaves out one-offs alone (the HON FY2024 rule). The years without Carrier and Otis are therefore as reported.
+- **2020 is excluded.** It is a loss of $2.29 a share as reported. The company's $2.73 is on the new definition, and no filing prints the year without only its one-offs (the BMY 2020 reading). Its days leave the P/E window ("ex-FY20"), its sales and shares stay, and 2019's $4.06 stands through 2021.
+- **Current-year EPS and sales:**
+
+  | Year | EPS guide (adjusted) | Sales guide |
+  |---|---|---|
+  | 2018 | $6.85-7.10 (2018-01-24), $6.95-7.15 (04-24), $7.10-7.25 (07-24), $7.20-7.30 (10-23), $7.10-7.20 (11-27, with Rockwell Collins) | $62.5-64B, $63-64.5B, $63.5-64.5B, $64-64.5B, $64.5-65B |
+  | 2019 | $7.70-8.00 (2019-01-23), $7.80-8.00 (04-23), $7.90-8.05 (07-23), $8.05-8.15 (10-22) | $75.5-77B, $76-76.5B (10-22) |
+  | 2020 | none | none |
+  | 2021 | text only: $3.40-3.70, $3.50-3.70, $3.85-4.00, $4.10-4.20 | $63.4-65.4B (2021-01-26), $63.9-65.4B (04-27), $64.4-65.4B (07-27), about $64.5B (10-26) |
+
+  - **No guide was withdrawn.** The January 2020 release defers the company's outlook until the merger closes and guides two segments. The 8-K of 2020-04-03 withdraws those two, which gave no field, so nothing is voided. The latest quarter's sales growth is BASE.
+  - The 2021 ranges are on the new definition, so they are text (`adj_only`, the SYK and DHR rule). The releases also guide the next quarter's sales in dollars; the year's figure stands, as before.
+  - The 2019 sales guide holds a full year of Rockwell Collins against about one month in 2018 (+13.5% to +15.8%): used as published, like Goodrich in 2012.
+- **BASE from October 2020** reads Raytheon Company's sales as growth (+29.7% in Q3 2020) and its shares as dilution (864M to 1,358M diluted shares: -4.4% a year from January 2021).
+- **Signals** keep their weights, thresholds and reported basis. The first is UTC Climate, Controls & Security to the Q3 2018 print and Carrier again from Q4 2018. **From the Q2 2020 print it is not reported** and scores BASE. The 2018 releases restate the year-ago segment profits for the new pension cost presentation (by $119M to $126M a quarter).
+- **Orders:** each release's first sentence on orders to Q4 2019; from Q1 2020 none says how orders moved, so its sentence with the backlog.
+- **Dividends,** each from the first filing that states it: $0.735 a quarter (2018-10-26), $0.475 (2020-05-08), $0.51 (2021-04-28).
+- **Volatility, beta and the 52-week range** (display) leave out the first day after the distributions and start the range there.
+- **Kind CYCLICAL, risk 2:** all four 10-Ks repeat "cyclical in nature". **Seven live themes, none in scope;** EV (2020-01-01) and CRYPTO (2020-10-21) are new, and no 10-K names electric vehicles or cryptocurrencies (asserted).
+- **Anachronisms:** Otis Worldwide Corporation (2019-07-17), Raytheon Intelligence & Space and Raytheon Missiles & Defense (2020-04-03) join the list. The nine models of 2020-01-29 to 03-27 quote the company's own January sentence with "Raytheon Technologies", a name announced on 2019-06-10.
+
+**Results: RICH 114, CHEAP 54, FAIR 11.** AVOID on 95 dates, BUY on 56, ACCUMULATE on 20, WATCHLIST on 8.
+
+| Dates | Print | EPS | Price | P/E (percentile) | Median | Against the EPP floor | BASE | Class |
+|---|---|---|---|---|---|---|---|---|
+| 2018-01-05 to 01-19 (3) | Q3 2017 | $6.605 | $132-137 | 19.9-20.7x (100) | 16.3x | +42% to +48% | +5.5% | RICH |
+| 2018-01-25 to 04-20 (13) | Q4 2017 | $6.975 | $122-138 | 17.5-19.7x (72-100) | 16.3-16.4x | +25% to +41% | +7.8% | RICH |
+| 2018-04-25 to 07-20 (13) | Q1 2018 | $7.05 | $120-130 | 17.0-18.5x (63-90) | 16.4-16.5x | +21% to +32% | +8.6% | RICH |
+| 2018-07-25 to 10-19 (13) | Q2 2018 | $7.175 | $129-142 | 17.9-19.8x (77-100) | 16.5-16.6x | +28% to +41% | +9.0% | RICH |
+| 2018-10-24 to 11-23 (5) | Q3 2018 | $7.25 | $122-131 | 16.8-18.0x (55-80) | 16.6-16.7x | +20% to +29% | +9.4% | RICH 4, FAIR 1 |
+| 2018-11-30 to 2019-01-18 (8) | Q3 2018 | $7.15 | $105-122 | 14.7-17.0x (12-59) | 16.7x | +5% to +22% | +10.2% | FAIR 4, CHEAP 4 |
+| 2019-01-24 to 04-18 (13) | Q4 2018 | $7.85 | $116-137 | 14.7-17.5x (12-70) | 16.5x | +13% to +34% | +16.2% | CHEAP |
+| 2019-04-24 to 07-19 (13) | Q1 2019 | $7.90 | $125-142 | 15.9-17.9x (30-81) | 16.6x | +22% to +38% | +16.2% | CHEAP 11, RICH 2 |
+| 2019-07-24 to 10-18 (13) | Q2 2019 | $7.975 | $123-138 | 15.5-17.3x (18-67) | 16.6-16.7x | +10% to +30% | +16.2% | CHEAP 10, FAIR 2, RICH 1 |
+| 2019-10-23 to 2020-01-24 (14) | Q3 2019 | $8.10 | $140-154 | 17.3-19.1x (66-98) | 16.6-16.7x | +23% to +36% | +16.2% | RICH 13, CHEAP 1 |
+| 2020-01-29 to 03-27 (9) | Q4 2019 | $8.26 | $83-157 | 10.0-19.0x (0-97) | 16.6-16.7x | -23% to +36% | +9.1% | CHEAP 5, RICH 4 |
+| 2020-04-03 to 10-23 (30) | | | $50-73 | | | | | refused |
+| 2020-10-28 to 2021-01-22 (13) | Q3 2020 | $4.06 | $52-74 | 12.9-18.2x (1-85) | 16.7x | -8% to +30% | +30.4% | CHEAP 10, FAIR 3 |
+| 2021-01-27 to 04-23 (13) | Q4 2020 | $4.06 | $66-81 | 16.1-19.8x (33-100) | 16.7x | +15% to +42% | +9.4% | RICH 12, FAIR 1 |
+| 2021-04-28 to 07-23 (13) | Q1 2021 | $4.06 | $83-89 | 20.5-21.9x (98-100) | 16.7x | +46% to +57% | +9.9% | RICH |
+| 2021-07-28 to 10-22 (13) | Q2 2021 | $4.06 | $83-92 | 20.4-22.6x (96-100) | 16.7-16.8x | +46% to +62% | +10.3% | RICH |
+| 2021-10-27 to 12-31 (10) | Q3 2021 | $4.06 | $81-91 | 20.0-22.5x (93-100) | 16.8-16.9x | +43% to +60% | +9.6% | RICH |
+
+- **2019's CHEAP rests on a purchase.** BASE of +16.2% a year reads Rockwell Collins as growth and carries it two years on, just above the 15% hurdle. Without a sales guide 38 classes move over the range.
+- **2021's RICH rests on one figure.** $4.06 of 2019 stands because 2020 is out and the guide is text. The 2021 ranges would move one class.
+- All eight robustness variants agree on 86 dates, two classes show on 54 and all three on 39, most of them in 2019: those are not calls.
+
+How far each call moves the classes (`sens_rtx_2018.py`; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| every data signal at BEAR / at XBULL | 53 / 29 | 0 / 0 |
+| the seam: each year from the latest filing, whichever its basis (PFE, HON 2018, MMM) | 52 | 58 |
+| 2014-2019 EPS as reported, the guides adjusted | 51 | 80 |
+| no revenue guide: the latest quarter's growth | 38 | 38 |
+| no EPS guide: the last full year's EPS | 22 | 24 |
+| no net buyback | 12 | 6 |
+| 2015 kept at $1.02 without Carrier and Otis (the same with 2018 kept too) | 8 | 13 |
+| a three-year P/E window / a five-year one | 6 / 3 | 11 / 8 |
+| 2019 alone without them, by the bounds rule (HON 2010) | 5 | 19 |
+| 2009 without its charges net of gains ($0.46 added back) | 5 | 12 |
+| the company's new adjusted basis: $4.95, $2.73 and the 2021 ranges | 4 | 10 |
+| the first signal neutral / the segment margin on the company's adjusted figures | 4 / 3 | 0 / 0 |
+| 2020 in at $2.73 / the 2021 adjusted ranges as the EPS guide | 1 / 1 | 1 / 1 |
+| 2018 kept at $1.50 without them / no guide with Rockwell Collins for 2018 | 0 / 0 | 0 / 0 |
+
+The 30 refused dates, built on $8.26 against the price without the two businesses, would all read CHEAP and BUY: an artefact of the basis, and the reason to refuse them.
+
+**Validation.** `retro_tool run` passes on all 179 dates with no warning. Verbatim 1868/1868. The generator asserts what it did before; each year-ago quarter that differs from its own release is one of the known restatements (pension costs in 2018, the distributions in 2020 and 2021, two segments redrawn in 2021). Controls: 88, none changes an earlier date, 2 inert (the Q1 2020 print's sales and the Q2 2020 print's sentence on orders: every date they could reach is refused).
+`leak_scan --show 9999`: 2 hits in 98,306 pairs, both read: the vintages' common sentence on the EPS basis, no fact; positive control 179 of 179. `forward_refs`: 0 in 82 facts. `selftext`: 1 miss, the words "The FY". No year after AS_OF appears outside the scenario labels. Models of each vintage were read by eye.
+
+<!-- RTX 2018-2021 firewall result -->
+
+**Judgement calls that could carry hindsight.** The session knew that the shares halved in March 2020 and recovered through 2021, and that aerospace earnings came back.
+- Like with like across the distributions (52 classes against the seam), chosen after the classes of two other readings were seen, before any outcome.
+- The 30 refused dates: they would all read CHEAP near the low of the shares.
+- 2020 excluded and the 2021 guides as text (1 class each), and the switch to reported EPS without Carrier and Otis (4 on the company's new basis).
+- 2015 out on that basis, on a tax rate from another filing (8).
+- The company's adjusted EPS to 2019 (51 classes): the section's rule from 2016.
+- Rockwell Collins and Raytheon Company read as growth (38 without a sales guide), and the signals (53 at BEAR, 29 at XBULL).
+
+**For the next range (2022-2026).** Start with the Q4 2021 release (2022-01-25, 06:56 ET) and the FY2021 10-K (accepted 2022-02-11 16:18 ET, after the close: counts from the next trading day), then move `STOP`. Write its generator on top of `gen_rtx_2018.py`. A new vintage without Carrier and Otis needs `basis`; the FY2019 10-K stays the
+source of the earlier years while they are among the ten and of the window's days before 2020-04-03. Check in the filings: 2021's one-offs on reported EPS (the EPS basis is reported from here), whether 2020 is restated, whether a later filing prints 2018 or 2015 without their items, segments renamed or redrawn, a change of the company's
+name, and the themes live from November 2022. No filing guides reported EPS in numbers so far.
 
 The hindsight results are in `staging/retrospective/RTX/FINDINGS.md`: hypotheses, never inputs.
 
