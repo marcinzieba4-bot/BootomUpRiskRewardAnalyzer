@@ -5697,6 +5697,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2009 on charges are words. Signals: contractual backlog, revenue, commercial deliveries, diluted EPS, operating margin; rule T over 1997-2006. CYCLICAL on the 10-K's own word; no theme in scope; six
   later names join the anachronism list. CHEAP and BUY on 94 dates, RICH on the 11 from 2009-10-22, when the guide falls to $1.35-1.55 with the 787 and 747 charges in it: on the guide before them all 11 are CHEAP.
   The next range must test FY2009 for one-offs first. Any BA profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "BA").
+  2010-2013: 209 more weekly dates to 2013-12-31, none refused (`gen_ba_2010.py`). FY2009 is excluded as the latest year (charges of $3.58 a share against $1.87; "10-yr ex-FY09"), its revenue and shares stay.
+  2011 is the company's $4.81 before a tax settlement; 2010 ($4.46) and 2012 ($5.11) are GAAP. Core EPS, printed from 2013-01-30, leaves out pension cost, which recurs: display only, and the anchor
+  stays the GAAP guide (32 classes on the core guide). CLOUD is read as out of scope; the builder refuses dates from 2015-01-01 until the later themes are read. RICH 85, CHEAP 80, FAIR 44:
+  CHEAP nearly all of 2012, RICH from May 2013. Half the classes move with the P/E window or the signals (README, "BA 2010-2013").
 <!-- BA notes end -->
 <!-- ETN notes start -->
   ETN (Eaton Corporation, NYSE: ETN, CIK 31277) is in staging for 2008-2009: 105 weekly dates, 2008-01-04 to 2009-12-31, none refused. Calendar year; the EMR
