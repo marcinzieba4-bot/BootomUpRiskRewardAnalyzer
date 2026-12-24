@@ -1657,6 +1657,42 @@
     "note": "A liquid cooling business Eaton agreed to buy; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
    },
    {
+    "term": "Jiangsu Huineng Electric",
+    "first_seen": "2022-08-02",
+    "approx": true,
+    "note": "A maker of low-voltage circuit breakers in which Eaton bought a stake; the earliest of the 8-Ks, 10-Qs and 10-Ks of CIK 1551182 (Eaton Corporation plc) of 2022-2026 naming it, read 2026-12-24"
+   },
+   {
+    "term": "Jiangsu Ryan Electrical",
+    "first_seen": "2023-05-02",
+    "approx": true,
+    "note": "A maker of transformers in which Eaton bought a stake; the earliest of the 8-Ks, 10-Qs and 10-Ks of CIK 1551182 (Eaton Corporation plc) of 2022-2026 naming it, read 2026-12-24"
+   },
+   {
+    "term": "NordicEPOD",
+    "first_seen": "2024-08-01",
+    "approx": true,
+    "note": "An assembler of power modules for data centers in which Eaton bought a stake; the earliest of the 8-Ks, 10-Qs and 10-Ks of CIK 1551182 (Eaton Corporation plc) of 2022-2026 naming it, read 2026-12-24"
+   },
+   {
+    "term": "Fibrebond Corporation",
+    "first_seen": "2025-05-02",
+    "approx": true,
+    "note": "A maker of modular power enclosures Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "Ultra PCS",
+    "first_seen": "2025-08-05",
+    "approx": true,
+    "note": "An aerospace controls maker Eaton agreed to buy; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
+    "term": "COL Group",
+    "first_seen": "2026-11-03",
+    "approx": true,
+    "note": "An Italian maker of switchgear Eaton agreed to buy; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it"
+   },
+   {
     "term": "Coca-Cola East Japan",
     "first_seen": "2013-07-16",
     "approx": true,

@@ -9037,6 +9037,13 @@ try:
                                 "op_words": ["PLANTED", "PLANTED"]})
         for k in sorted({x["deal"] for x in f["notes"] if "deal" in x} | {"PLANTED"}):
             f["notes"].append({"published": later, "source": last["source"], "topic": "deal", "deal": k, "text": "PLANTED", "quote": "PLANTED", "ends": k != "PLANTED"})
+        # (ETN 2022-2026) later outlooks for organic sales in every next quarter, a later segment margin range and a later total segment margin
+        for x in (v, last["fy_actual"]):
+            x["segment_margin" if x is last["fy_actual"] else "prev_fy_segment_margin"] = 99.0
+        for y in (int(cutoff[:4]), int(cutoff[:4]) + 1):
+            for qq in (1, 2, 3, 4):
+                f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "organic": [-50, -40], "seg_margin": [1.0, 2.0],
+                                    "q_organic": {"quarter": f"Q{qq} FY{y % 100:02d}", "pct": [-60, -50]}})
     # </ETN firewall block>
     # <RTX firewall block>
     if TICKER == "RTX":    # absurd full-year actuals on the planted print for the year after the latest vintage or Q4 print, a later vintage whose

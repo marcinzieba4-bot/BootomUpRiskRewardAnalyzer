@@ -5731,6 +5731,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   leaves out deal charges from 2019 and intangible amortization from 2021: display only. 2021's anchor is the net income per share range in each release's reconciliation. The guide of 2020 is withdrawn on 2020-04-30 (`withdrawn`), so
   2019's $5.25 stands to January 2021. EV and CRYPTO are read and not applied. RICH 151, CHEAP 42 (39 of them in 2019, the year 2008 has left the window and 2009 has not), FAIR 16. Build in one run: split at a year end it leaves a stray
   2019-12-31. Before extending, read "Extending to 2022 and later" in the README section.
+  2022-2026: 259 weekly dates, 2022-01-07 to 2026-12-18, none refused (990 in all; the last range). BASE is the outlook for the next quarter's organic sales, which every release gives from 2022-02-04 (`q_organic`); the year's outlook sizes the
+  segment bridge only. From 2024-04-30 a segment margin range is the guided margin step (`seg_margin`, the HON and PH rule). EPS is as reported, 2021 with the $617M gain on hydraulics; adjusted EPS is display only. The 10-Ks print three years. The FY2025
+  statements recast for the Mobility segment are a vintage from 2026-10-19. GENAI, GLP1 and EV are read and not applied. RICH 257, FAIR 2: BEAR is 2020's -34% a year and the P/E stands high in its own ten years throughout, so the class hardly
+  separates these dates (a five-year window moves 49). Next in the filings: the Q4 2026 release (February 2027) and the separation of the Mobility segment, which needs its own encoding.
 <!-- ETN notes end -->
 <!-- RTX notes start -->
   RTX (United Technologies Corporation, NYSE: UTX in this range, CIK 101829; RTX is only the series key), the hundred-and-sixtieth ticker, sits in `staging/retrospective/RTX`

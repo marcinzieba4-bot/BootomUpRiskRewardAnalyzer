@@ -42,6 +42,13 @@ From 2018 (ETN 2018-2021, the same rules):
   - the effect of businesses bought and sold on net sales, where the release states it, joins the organic and currency outlooks in the segment bridge only,
   - 2017 and 2018 enter at the net income per share their Q4 releases publish without the one-offs and nothing else,
   - several agreed deals can be open at a time (a note's 'deal'); EV and CRYPTO have a reading in each vintage in use when they are live.
+From 2022 (ETN 2022-2026, the same rules):
+  - each release guides organic sales growth for the next quarter too: BASE is that range (method r2's first input), and the year's range sizes the
+    segment bridge only,
+  - a fiscal-year segment margin range in the release (from the Q1 2024 one) is method r2's guided margin step against the last full year's segment
+    margin, total segment operating profit on net sales (the HON and PH rule), and replaces the operating margin signal's value,
+  - a 10-K that prints three years is completed with the years of the last 10-K that reports them; a line sold stays in the year it was sold in,
+  - GENAI and GLP1 have a reading in each vintage in use when they are live.
 The kind is DURABLE: no 10-K read calls the business cyclical (the MMM and CAT rule). OFFSHORE is scoped to IT services. Any other live theme, any
 event or any other factor in Yahoo's series is refused until its encoding is decided.
 
@@ -52,6 +59,7 @@ Usage
   python3 retro/build_etn.py --weekly 2010-01-04 2013-12-31      # 209 dates
   python3 retro/build_etn.py --weekly 2014-01-06 2017-12-31      # 208 dates
   python3 retro/build_etn.py --weekly 2018-01-01 2021-12-31      # 209 dates
+  python3 retro/build_etn.py --weekly 2022-01-03 2026-12-18      # one run
   python3 retro/build_etn.py 2008-01-23
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ETN/20*/ --no-index
 """
@@ -86,7 +94,8 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "revenue_usd_b", "diluted_shares_m", "sales_growth", "op_margin", "pretax_margin",
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_note", "op_eps_guide", "markets", "outgrow_m", "outgrow_base_m", "q_markets", "reported",
-              "core_m", "core_base_m", "core_note", "outgrow_note", "extra_sources", "split_sources", "organic", "fx", "fx_note", "op_words", "deals", "deals_note", "withdrawn", "eps_name"}
+              "core_m", "core_base_m", "core_note", "outgrow_note", "extra_sources", "split_sources", "organic", "fx", "fx_note", "op_words", "deals", "deals_note", "withdrawn", "eps_name",
+              "q_organic", "seg_margin"}
 RECAST_KEYS = {"published", "source", "fy", "note", "eps_normalized", "revenue_usd_b", "diluted_shares_m", "split_sources"}
 NOTE_KEYS = {"published", "source", "topic", "text", "quote", "ends", "deal"}
 VOIDABLE = {"eps_guide": ("eps_guide", "eps_note", "eps_name", "op_eps_guide", "op_words"), "organic": ("organic",), "fx": ("fx", "fx_note"), "deals": ("deals", "deals_note")}      # what a withdrawal can name
@@ -147,7 +156,7 @@ def check_print(p):
         assert abs(p[k] - v) < (0.051 if k.endswith("_bp") else 1e-9), (p["quarter"], k, p[k], v)
     if "fy_actual" in p:
         a = p["fy_actual"]
-        assert p["q"] == 4 and set(a) == FYA_KEYS and a["fy"] == p["fy"] and a["eps_normalized"] > 0, (p["quarter"], "fy_actual")
+        assert p["q"] == 4 and set(a) - {"segment_margin"} == FYA_KEYS and a["fy"] == p["fy"] and a["eps_normalized"] > 0, (p["quarter"], "fy_actual")
 
 
 def on_basis(facts, as_of):
@@ -256,7 +265,7 @@ def build(as_of, facts, raw, spx, engine, out):
                 h[k] = {yy: v for yy, v in {**h[k], y: a[k]}.items() if int(yy) > a["fy"] - 10}
             h.update(fy_label=a["fy_label"], prev_fy_sales_growth=a["sales_growth"], prev_fy_op_margin=a["op_margin"], prev_fy_pretax_margin=a["pretax_margin"],
                      prev_fy_pretax_margin_note=a["pretax_margin_note"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
-                     groups=a["groups"], groups_basis=a["groups_basis"], normalization=f'{h["normalization"]}; {y} ${money(a["eps_normalized"])}',
+                     prev_fy_segment_margin=a.get("segment_margin"), groups=a["groups"], groups_basis=a["groups_basis"], normalization=f'{h["normalization"]}; {y} ${money(a["eps_normalized"])}',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
     latest = prints[-1]
     i = public.index(latest)
@@ -287,9 +296,12 @@ def build(as_of, facts, raw, spx, engine, out):
     stated = lambda k: next((g for g in reversed(guides) if k in g), None)
     ge, gu, go, gr, gp = (stated(k) for k in ("eps_guide", "markets", "outgrow_m", "reported", "op_eps_guide"))
     gc, gs, gx, gd = stated("core_m"), stated("organic"), stated("fx"), stated("deals")
+    gm = stated("seg_margin")                      # a fiscal-year segment margin range: method r2's guided step (the HON and PH rule)
     if gc and gu and guides.index(gu) > guides.index(gc):
         gc = None                                  # an end-market outlook stated since
     gq = next((g for g in reversed(guides) if g.get("q_markets", {}).get("quarter") == next_q), None)
+    gqo = next((g for g in reversed(guides) if g.get("q_organic", {}).get("quarter") == next_q), None)      # the next quarter's organic growth
+    assert not (gq and gqo) and (not gqo or gs), (as_of, "a next-quarter organic outlook beside no outlook for the year has no encoding yet")
     if ge:
         lo, hi = ge["eps_guide"]
         eps_now = round((lo + hi) / 2, 4)
@@ -302,6 +314,10 @@ def build(as_of, facts, raw, spx, engine, out):
     if gq:
         fwd, fwd_period, fwd_short = gq["q_markets"]["pct"], next_q, f"{next_q[:2]} end-market outlook"
         fwd_label, fwd_note = f"{next_q} end-market outlook", f"the {gq['doc']}'s outlook for its end markets in the next quarter, without currency and deals"
+    elif gqo:
+        fwd, fwd_period, fwd_short = gqo["q_organic"]["pct"], next_q, f"{next_q[:2]} organic outlook"
+        fwd_label = f"{next_q} organic growth outlook"
+        fwd_note = f"the {gqo['doc']}'s outlook for its organic sales in the next quarter, without currency and deals"
     elif gc:
         fwd, fwd_period, fwd_short = [round(gc["core_m"] / gc["core_base_m"] * 100, 1)] * 2, fy_now, f"{fy_now} organic outlook"
         fwd_label = f"{fy_now} organic growth outlook"
@@ -319,10 +335,17 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd, fwd_period, fwd_short = [latest["organic_pct"]] * 2, latest["quarter"], f"{latest['quarter'][:2]} organic sales"
         fwd_label, fwd_note = f"no {fy_now} outlook in numbers, {latest['quarter']} organic sales growth", "no outlook in numbers: the latest quarter's organic growth as the release states it"
     margin_base = prev_margin = h["prev_fy_op_margin"]
+    margin_name = "Operating margin change"
     margin_note = "no margin guide in numbers, so no guided step; the signal uses the latest quarter's change"
     prev_note = f"{h['fy_label']} net sales less cost of products sold, selling and administrative, and research and development expense, on net sales"
+    if gm:
+        margin_base, prev_margin, margin_name = round(sum(gm["seg_margin"]) / 2, 3), h["prev_fy_segment_margin"], "Guided segment margin step"
+        margin_note = f"the {fy_now} segment margin guide ({gm['doc']}), {gm['seg_margin'][0]:g}-{gm['seg_margin'][1]:g}%, midpoint, against {h['fy_label']}'s {prev_margin:.2f}%: method r2's guided step"
+        prev_note = f"{h['fy_label']} total segment operating profit on net sales, the measure the company guides"
     bridge = gr["reported"] if gr else gu["markets"] if gu else [round(x + (gx["fx"] if gx else 0) + (gd["deals"] if gd else 0), 1) for x in gs["organic"]] if gs else fwd
     bridge_label = f"{fy_now} net sales outlook {rng(bridge)} ({gr['doc']})" if gr else f"{fwd_label}, applied to the year"
+    if gqo:
+        bridge_label = f"{fy_now} organic outlook {rng(gs['organic'])} ({gs['doc']})"
     if gs and gx:                                  # the local-currency guide and the currency effect the company states (method r2's segment bridge)
         bridge_label = f"{fy_now} organic outlook {rng(gs['organic'])} ({gs['doc']}) and currency {gx['fx']:+g}% ({gx['doc']})"
     if gs and gd:                                  # and the effect of the businesses bought and sold, where the company states it
@@ -331,11 +354,13 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_name = ge.get("eps_name", "net income per share") if ge else None
     bits = ([f"{eps_name} {eps_fig} ({ge['doc']})"] if ge else [f"EPS guide withdrawn ({withdrawal['doc']}), so none in numbers"] if withdrawal else ["no EPS guide in numbers"]) + \
         ([f"{ow[0]} ${money(gp['op_eps_guide'][0])}-{money(gp['op_eps_guide'][1])} {ow[1]} ({gp['doc']}), shown only"] if gp else []) + \
-        ([f"end markets {rng(gu['markets'])} ({gu['doc']})"] if gu else [f"organic sales {rng(gs['organic'])} ({gs['doc']}), used for BASE"] if gs else ["no organic outlook that still stands"] if withdrawal else ["no end-market outlook"]) + \
+        ([f"end markets {rng(gu['markets'])} ({gu['doc']})"] if gu else [f"organic sales {rng(gs['organic'])} ({gs['doc']}), {'the segment bridge only' if gqo else 'used for BASE'}"] if gs else ["no organic outlook that still stands"] if withdrawal else ["no end-market outlook"]) + \
         ([f"currency {gx['fx']:+g}% of net sales ({gx['doc']}{', ' + gx['fx_note'] if 'fx_note' in gx else ''}), the segment bridge only"] if gx else []) + \
         ([f"businesses bought and sold {gd['deals']:+g}% of net sales ({gd['doc']}, {gd['deals_note']}), the segment bridge only"] if gd else []) + \
         ([f"net sales without acquisitions {fwd[0]:+g}% ({gc['doc']}), used for BASE"] if gc and not gq else []) + \
         ([f"{next_q} end markets {rng(gq['q_markets']['pct'])} ({gq['doc']}), used for BASE"] if gq else []) + \
+        ([f"{next_q} organic sales {rng(gqo['q_organic']['pct'])} ({gqo['doc']}), used for BASE"] if gqo else []) + \
+        ([f"segment margin {gm['seg_margin'][0]:g}-{gm['seg_margin'][1]:g}% ({gm['doc']}), a step of {(margin_base - prev_margin) * 100:+.0f}bp on {h['fy_label']}'s {prev_margin:.2f}%"] if gm else []) + \
         ([f"outgrowing them by ${go['outgrow_m']}M ({go['doc']}{', derived' if 'outgrow_note' in go else ''})"] if go else []) + \
         ([f"net sales {rng(gr['reported'])} with deals and currency ({gr['doc']}), the segment bridge only"] if gr else [])
     guide_text = f"{fy_now} guide: " + "; ".join(bits)
@@ -458,12 +483,12 @@ EPS_NORM      = {R(eps_hist)}   # {h["normalization"]}
 REVENUE_HIST  = {R(rev)}   # net sales, USD bn
 SHARES_HIST   = {R(shares)}   # average diluted shares, millions
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
-PREV_FY_MARGIN = {prev_margin}   # operating margin, {prev_note}
+PREV_FY_MARGIN = {prev_margin}   # {"segment" if gm else "operating"} margin, {prev_note}
 CHECK_PRETAX_MARGIN = {h["prev_fy_pretax_margin"]}   # {h["fy_label"]} pretax margin, {h["prev_fy_pretax_margin_note"]}
 TAX_RATE      = {num_lit(str(h["tax_rate"]), as_of)}   # {h["tax_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {d_["note"]} ({d_["source"]})
 VOL_DIVIDEND  = CONS_DIVIDEND
-MARGIN_SIGNAL_NAME = "Operating margin change"
+MARGIN_SIGNAL_NAME = {json.dumps(margin_name)}
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}{latest.get("split_note", "")}) and {fy_now} guide ──
 LATEST          = {R(LATEST)}
@@ -473,7 +498,7 @@ EPS_LABEL       = {R(eps_label)}
 FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_note}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-MARGIN_GUIDED   = False
+MARGIN_GUIDED   = {gm is not None}
 FY_MARGIN_BASE  = {margin_base}   # {margin_note}
 FY_REVENUE_B    = {fy_rev:.2f}
 FY_REVENUE_LABEL = {R(bridge_label)}
@@ -490,7 +515,7 @@ THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = "Disruption theme: none in scope"
 THEME_SIGNAL_TRIGGER = "No live theme covers an industrial"
 THEME_SUMMARY        = "no disruption theme has dated evidence"
-KEY_TRIGGER_TAIL     = {R(f"{ {4: 'Four', 5: 'Five', 6: 'Six', 7: 'Seven'}[len(h['groups'])] } segments sell" + chr(10) + "  to different end markets: the bear needs most of them to fall together.")}
+KEY_TRIGGER_TAIL     = {R(f"{ {4: 'Four', 5: 'Five', 6: 'Six', 7: 'Seven'}[sum('(sold)' not in n for n, _, _ in h['groups'])] } segments sell" + chr(10) + "  to different end markets: the bear needs most of them to fall together.")}
 CATALYST_3      = {R(f"(3) The {fy_now} outlook — " + (f"{eps_name} {eps_fig} ({ge['doc']})" if ge else "no EPS guide in numbers") + f"; the {latest['quarter']} release: '{latest['outlook'].strip('“”').rstrip('.')}'")}
 CATALYST_4      = {R(f"(4) {latest['integration_text']}" if "integration_text" in latest else f"(4) Integrating acquired businesses — {'charges and transaction costs' if 'transaction' in latest.get('integration_label', '') else 'charges'} of ${latest['integration_m'][0]:.0f}M after tax in {latest['quarter']}, ${latest['integration_m'][1]:.0f}M a year earlier")}
 '''
