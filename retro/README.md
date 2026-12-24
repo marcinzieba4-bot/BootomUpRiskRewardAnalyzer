@@ -103956,7 +103956,7 @@ day. An 8-K accepted after the close counts from the next trading day (that of A
 - **Words from other 8-Ks** (no input moves): KLX, Embraer and the $0.21 charge in 2018; the 737 rate, the $8.74 charge, the production stop and the mid-2020 estimate; the suspended dividend; the $743.6M agreement with the Department
   of Justice; the 787 rate in July 2021. The termination of the Embraer deal and the closing of KLX change no figure of the model.
 - **Dividend:** $2.055 a quarter from 2018-12-18, zero from 2020-03-23 ("The company will suspend its dividend until further notice"). The same 8-K ends the buyback authorization.
-- **Segments:** the four lines of each 10-K. The Q4 2018 release restates 2018 for programs moved to the defense segment, but the FY2018 10-K that follows prints the old lines, so the new ones enter with the Q4 2019 release (display only).
+- **Segments:** the four lines of each 10-K. The Q4 2018 release restates 2018 for military derivative aircraft and programs moved between services and defense, but the FY2018 10-K that follows prints the old lines, so the new ones enter with the Q4 2019 release (display only).
 - **Kind CYCLICAL, risk 2.** The sentence on the two markets offsetting each other is in the FY2017 10-K and not in the next three. From 2019-02-08 the quotation is "Traditionally, the airline industry has been cyclical and very competitive".
 - **Themes.** EV (2020-01-01) and CRYPTO (2020-10-21) join the five earlier ones. None is scoped to aircraft or defense, and the FY2017-FY2020 10-Ks use none of the words that would bring one in (asserted; "online" stands once in the FY2020 10-K, for employees' courses).
   The watch list stays empty. The builder refuses dates from 2022-11-30 (GENAI).
