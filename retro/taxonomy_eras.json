@@ -2785,6 +2785,11 @@
     "note": "Texas Instruments' wafer factory in Lehi, Utah; earliest EDGAR full-text search hit under CIK 97476 (file date, approximate)"
    },
    {
+    "term": "Silicon Valley Analog",
+    "first_seen": "2011-10-24",
+    "note": "Texas Instruments' name for the former National Semiconductor; first used in its results release of 2011-10-24"
+   },
+   {
     "term": "Jetson",
     "first_seen": "2014-05-09",
     "note": "NVIDIA's embedded computing modules; first in an NVIDIA filing in its Q1 FY15 earnings 8-K (accepted 2014-05-08 16:28 ET, after the close, so it counts from the next trading day), EDGAR full-text search"

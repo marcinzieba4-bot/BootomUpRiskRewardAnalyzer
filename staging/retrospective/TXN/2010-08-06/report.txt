@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  TXN  ·  Texas Instruments Incorporated  ·  $25.46  ·  RETROSPECTIVE as of 2010-08-06
+  Signal: ◉ BUY   Ratio B: 0.55x   Adj gap: +1.95  [UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2010-08-06; latest print Q2 FY10 (Jul 19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2010E revenue, USD bn  →  FY2012E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2010E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Analog                        $  5.49  $ 5.49  $ 5.78    +0.00    +0.29
+    -12.1% revenue in FY09
+  Wireless                      $  3.29  $ 3.29  $ 3.46    +0.00    +0.17
+    -24.4% revenue in FY09
+  Other                         $  2.73  $ 2.73  $ 2.88    +0.00    +0.15
+    -19.1% revenue in FY09
+  Embedded Processing           $  1.89  $ 1.89  $ 1.99    +0.00    +0.10
+    -9.8% revenue in FY09
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 13.40  $13.40  $14.11    +0.00    +0.71
+  FY2010E = FY09 $10.427B × (1 + 28.5%: the Q3 FY10 revenue guide (Q2 FY10 release), YoY, applied to the year (no FY10 revenue guide)); split pro rata to FY09 revenue by segment (FY2009 10-K)
+  Q2 FY10 (Jul 19): revenue $3.496B +42.3% YoY (+9.1% QoQ); inventories +26.9%; R&D + SG&A +10.6%;
+  gross margin 54.18% (+842.9bp); operating margin 31.66% (+1770.5bp); EPS $0.62 vs $0.20
+  Revenue: $3,496M against $2,457M a year earlier and $3,205M the quarter before; margins as reported, restructuring charges of $17M included; the year-ago operating profit includes restructuring charges of $85M; inventories $1,349M against $1,063M a year earlier; diluted EPS $0.62, against $0.20 a year earlier; orders: 'Orders were $3.73 billion', 1.07 times the quarter's revenue; revenue by product line: Analog $1,512M against $970M, Embedded Processing $516M against $350M, Wireless $727M against $614M, Other $741M against $523M; the release: 'Orders were strong in the quarter, backlog increased and we expect to grow revenue again in the third quarter'
+  Q3 FY10 outlook (Q2 FY10 release): 'Revenue: $3.55 – 3.85 billion' against Q3 FY09's $2.880B: +23.3% to +33.7% YoY; display only: 'Earnings per share: $0.64 – 0.74'; no fiscal-year revenue, EPS or margin guide
+
+  FY2010E EPS check:  $13.400B × 19.3% pre-tax × (1−27.1%) ÷ 1.221B  =  $1.55  (FY2010E: no EPS guide in numbers, FY09's $1.15 stands)
+  FY2012E BEAR check: $13.400B × 19.3% ÷ 1.086B  =  $1.74  (scenario $0.72)
+  FY2012E BULL check: $14.110B × 19.7% ÷ 1.086B  =  $1.87  (scenario $2.07)
+  Every 1pp of pre-tax margin ≈ $0.080 EPS ≈ $1.66/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -70.0%   ≥-31.0%     ≥8.0%    ≥30.0%    +42.3%  ★ XBULL  ████
+  Gross margin change                 -4240.0bp  ≥-1950.0bp  ≥350.0bp  ≥1120.0bp  +842.9bp  ▲ BULL  ███░
+  Opex growth less revenue             +39.0pp   ≤18.0pp   ≤-4.0pp  ≤-14.0pp   -31.7pp  ★ XBULL  ████
+  Inventory growth less revenue        +49.0pp   ≤27.0pp    ≤4.0pp   ≤-8.0pp   -15.4pp  ★ XBULL  ████
+  Operating margin change             -5880.0bp  ≥-2680.0bp  ≥520.0bp  ≥1280.0bp  +1770.5bp  ★ XBULL  ████
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.50 / 4.00
+  Market composite:   1.71 / 4.00  (back-solved from $25.46 + 15% hurdle)
+  SCA adjustment:    +0.16  ·  EPP-distance adj +0.00  →  Adj composite 3.66  →  Gap +1.95  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY09 revenue -16.6%, gross margin 47.9%; Q2 gross margin 54.18% (+843bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.1x FY10E vs a 20.7x 7.6-yr median (66th percentile of its own range)  (-0.27 × 25%  =  -0.068)
+    +  Growth vs own history: Q3 FY10 revenue guide (Q2 FY10 release) +23.3-33.7% vs a 1.9% 6-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and short-term investments of $2,305M, no loans or long-term debt (Q2 FY10), FY09 free cash flow $1.890B (net cash provided by operating activities $2,643M less additions to property, plant and equipment $753M), dividend $0.48 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +42.3%    -70.0%  -112.3%  Customers and distributors cut invent…
+  Gross margin change                 +842.9bp  -4240.0bp  -5082.9bp  Factories run below capacity
+  Opex growth less revenue             -31.7pp   +39.0pp  +70.7pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue        -15.4pp   +49.0pp  +64.4pp  Inventory builds ahead of demand: fac…
+  Operating margin change             +1770.5bp  -5880.0bp  -7650.5bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$21.07  (model)  /  $11.52 (defined)
+  Bear probability (proxy model):  2.2%
+
+  KEY TRIGGER: revenue went from +53.6% (Q1 FY10) to +42.3% YoY (Q2 FY10), +9.1% on the quarter before;
+  the bear case needs a downturn in gross margin (+842.9bp now)
+  and inventories (-15.4pp against revenue) giving way. A downturn shows up in orders
+  first, then in revenue; the bear needs it in gross margin as well, as factories run below capacity.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.15  (FY2010E: no EPS guide in numbers, FY09's $1.15 stands)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2003 23.6x, 2004 19.2x, 2005 16.0x, 2006 16.0x, 2007 15.6x, 2008 9.7x, 2009 12.0x, 2010 19.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $18.40/share
+  Current $25.46 vs Updated EPP $18.40:  +38%  moderate distance to floor
+  Bear $11.52 vs Updated EPP $18.40:  -37%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -31.0      -73.3   BASE floor (vs +42 now)
+  Gross margin change                        -1950.0    -2792.9   BASE floor (vs +843 now)
+  Opex growth less revenue                      18.0      +49.7   BASE floor (vs -32 now)
+  Inventory growth less revenue                 27.0      +42.4   BASE floor (vs -15 now)
+  Operating margin change                    -2680.0    -4450.5   BASE floor (vs +1770 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.15 × (1+32.2%)² = $2.01
+  At 20x P/E (conservative):  $40.18/share
+  + Cumul. dividends (2yr):  +$0.99/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $40.18  (▲14.72 from $25.46)
+  Conservative total return:  +62% over 2yr  = +31%/yr
+
+  32.2% EPS growth is what is left once the premium multiple (22.1x)
+  mean-reverts to 20x. Breakeven at 20x needs FY2012E EPS of $1.22,
+  i.e. 3.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $22.26  –  $27.44  (at 62th pct of range)
+  Annual dividend:      $0.48/share  (yield 1.9%)
+  Realized vol:         28% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.05
+  1-sigma range (1yr):  $18.36  –  $32.56  ($25.46 ± 28%)
+  2-sigma range (1yr):  $11.25  –  $39.67
+  ────────────────────────────────────────────────────────────
+  Bear $11.52 requires:  ~2.0σ price move  (unusual — requires fundamental break)
+  A maker of analog and other chips, in a cyclical market: the stock is +13% off its October
+  low (52 weeks) while revenue went from +53.6% (Q1 FY10) to +42.3% YoY (Q2 FY10), +9.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.72   16.0x  $  11.52     2.2%     36.0%   -33.7pp  EPS -20.9%/yr (worst year FY03-FY09, capped at 0%); P/E to its 10th pct
+  BASE        2.07   20.7x  $  42.85     7.8%     47.8%   -40.0pp  EPS +34.2%/yr (Q3 FY10 guide YoY + margin + buyback); P/E at its 7.6-yr median
+  BULL        2.07   24.5x  $  50.71    27.3%     13.7%   +13.6pp  EPS +34.2%/yr (FY03-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.49   31.2x  $  77.69    62.7%      2.6%   +60.1pp  EPS +47.2%/yr (best 2-yr run FY03-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $66.14  /  Market EV: $33.56  /  Current: $25.46
+  Conservative EV (2yr, ④): $40.18 + $0.99 divs = $41.17 total value
+  Downside (→ Bear $11.52): 54.8%   Upside (→ Bull $50.71): 99.2%   Ratio B 0.55x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $25.46 the market needs $33.67 in two years —
+  at or below the BASE case. That is a market composite of 1.71 against a model
+  read of 3.66: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.55x     +38%    +1.95  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.32x     +38%    +2.16  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.89x     +38%    +1.71  UNDERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.51x     +38%    +1.98  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.60x     +38%    +1.91  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.55x     +38%    +2.25  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.55x     +17%    +1.95  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.55x     +38%    +2.05  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY10 print (October) — revenue against the Q3 FY10 revenue guide (Q2 FY10 release): +23.3-33.7% YoY
+  (2) Gross margin — +842.9bp in Q2 FY10: volume, mix and factory use, what must hold if revenue does not
+  (3) The Q3 FY10 guide — revenue $3.55B-$3.85B (+23.3% to +33.7% YoY), one quarter only
+  (4) Inventories — +26.9% against revenue +42.3% in Q2 FY10 (-15.4pp): lower factory use and write-downs follow if orders slow
+  (5) Capital structure at 22x — dividend of $0.12 a quarter (the fourth quarter's: 'Dividends paid: 2009 | 0.11 | 0.11 | 0.11 | 0.12') (FY2009 10-K); on share repurchases: 'Cumulatively, our board of directors has authorized $20.0 billion in stock repurchases since September 2004'; 'At year-end 2009, $2.6 billion of these authorizations remain' (FY2009 10-K)
+  ◉ BUY  |  EPP floor $18.40  |  ADD below ~$36.42  |  TRIM above $50.71
+════════════════════════════════════════════════════════════════════════
+

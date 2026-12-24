@@ -6,7 +6,8 @@ range, and require that no model dated before the fact's publication changes; re
 
 A print's control raises its revenue by a tenth (the rates re-derived, as the builder checks them), its text control changes the sentence on sales;
 full-year actuals raise EPS $0.10; each vintage's last-year EPS and revenue are raised; a guide's range is moved up, each note's text is changed and a
-dividend rate is raised by $0.10. Four processes, under a minute.
+dividend rate is raised by $0.10; the exchange of a move of the listing is changed. Four processes, about a minute for each hundred dates.
+For 2010-2013: --start 2010-01-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31.
 """
 import argparse
 import contextlib
@@ -80,7 +81,8 @@ KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, revenue +10%", bu
          "guide": ("guides", lambda x: f"guide for {x['quarter']} ({x['doc']})", bump_guide),
          "fy": ("prints", lambda x: f"{x['quarter']} full-year EPS +0.10", bump_fy),
          "note": ("notes", lambda x: f"note of {x['published']} ({x['topic']})", lambda x: x.update(text="CTRL")),
-         "dividend": ("dividends", lambda x: f"dividend rate of {x['published']}", lambda x: x.update(quarterly=round(x["quarterly"] + 0.1, 4)))}
+         "dividend": ("dividends", lambda x: f"dividend rate of {x['published']}", lambda x: x.update(quarterly=round(x["quarterly"] + 0.1, 4))),
+         "exchange": ("exchanges", lambda x: f"move of the listing, effective {x['effective']}", lambda x: x.update(exchange="CTRL"))}
 CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x)]
 
 

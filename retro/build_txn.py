@@ -21,12 +21,14 @@ The method r2 inputs (decided before any TXN model was built; retro/README.md, "
     a plan is a note, not a rate (the AAPL rule), until the filing that reports the declaration.
 The kind is CYCLICAL on the 10-Ks' own 'Cyclicality in the Semiconductor Market May Affect Our Performance'. OFFSHORE is scoped to IT services; a later
 theme needs its reading on the 10-K then current ('theme_reads'). Any event, change of name, or split inside the window is refused until its encoding is decided.
+The exchange is the vintage's, or that of a move of the listing in 'exchanges' from the day it takes effect.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a release in a release's week. Every
 release came after the close and is dated the next trading day.
 
 Usage
   python3 retro/build_txn.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
+  python3 retro/build_txn.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_txn.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TXN/20*/ --no-index
 """
@@ -58,7 +60,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "seq_pct", "gross_margin", "gross_margin_bp", "op_margin", "op_margin_bp", "opex_pct", "opex_gap_pp", "inventory_b", "inventory_pct",
               "inventory_gap_pp", "inventory_note", "eps_q", "eps_gaap", "eps_q_prior", "eps_note", "margin_note", "sales_note",
               "diluted_shares_m", "shares_note", "cash_text", "debt_note", "activity_note", "next_print", "cash_return_text", "note", "outlook", "fy_actual"}
-NOTE_KEYS = {"published", "source", "topic", "text"}
+NOTE_KEYS = {"published", "source", "topic", "text", "later_that_day"}      # later_that_day: filed after the 10-K of the same day
 
 
 def fiscal_year_end(n):
@@ -232,13 +234,14 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_ids = []
 
     # the dividend: the latest rate a filing states, the 10-K's or a later 8-K's
-    divs = [d for d in facts["dividends"] if h["published"] < d["published"] <= as_of]
+    since = h.get("notes_since", h["published"])       # a recast 10-K says nothing of what came after the 10-K it recasts: later notes and rates stand
+    divs = [d for d in facts["dividends"] if since < d["published"] <= as_of]
     dividend, dividend_note, cash_text = h["dividend_annual"], h["dividend_note"], h["cash_return_text"]
     if divs:
         d = divs[-1]
         dividend, dividend_note = round(d["quarterly"] * 4, 4), f"{d['note']} ({d['source']})"
         cash_text = f"a dividend of {d['note']}; on share repurchases: " + cash_text.split("; on share repurchases: ", 1)[1]
-    notes = [n for n in facts["notes"] if h["published"] < n["published"] <= as_of
+    notes = [n for n in facts["notes"] if (since < n["published"] or since == n["published"] and n.get("later_that_day")) and n["published"] <= as_of
              and not (n["topic"] == "dividend" and any(n["published"] < d["published"] <= as_of for d in facts["dividends"]))]      # a note stands until the next 10-K, a planned dividend until a filing states a rate
     assert all(set(n) <= NOTE_KEYS and n["topic"] in ("history", "buyback", "dividend", "action") for n in notes), (as_of, "a note with no encoding yet")
     history_note = "; ".join(n["text"] for n in notes if n["topic"] == "history")
@@ -296,9 +299,10 @@ def build(as_of, facts, raw, spx, engine, out):
         assert "before the open" in same_day[-1]["release_time"], (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
-    company, exchange, symbol = h["company"], h["exchange"], h["symbol"]
+    moved = [x for x in facts.get("exchanges", []) if h["published"] < x["published"] <= as_of and x["effective"] <= as_of][-1:]      # a move of the listing since the vintage
+    company, exchange, symbol = h["company"], moved[0]["exchange"] if moved else h["exchange"], h["symbol"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p["extra_sources"]] + [public[i - 1]["source"]] + guide_ids
-           + [n["source"] for n in notes] + [d["source"] for d in divs[-1:]])
+           + [n["source"] for n in notes] + [d["source"] for d in divs[-1:]] + [x["source"] for x in moved])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {symbol} and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",

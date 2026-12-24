@@ -6109,14 +6109,19 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Every Q4 print has its 10-K the same evening. The 10-K/A of 2009-12-22 changes no figure. Details: README, "QCOM".
 <!-- QCOM notes end -->
 <!-- TXN notes start -->
-  TXN (Texas Instruments Incorporated, NYSE: TXN, CIK 97476, hundred-and-seventy-sixth ticker): 2008-2009, 105 weekly dates (2008-01-04 to 2009-12-31), none refused. `gen_txn.py`, `build_txn.py`, own rule-T thresholds.
+  TXN (Texas Instruments Incorporated, NYSE, Nasdaq from January 2012: TXN, CIK 97476, hundred-and-seventy-sixth ticker): 2008-2013, 314 weekly dates (2008-01-04 to 2013-12-31), none refused. `gen_txn.py`, `build_txn.py`, own rule-T thresholds.
   Closes as traded; the annual reports' 176 quarterly highs and lows of 1996-2008 agree within 0.05%. All splits precede the P/E window (from 2003).
   EPS is GAAP diluted from continuing operations (Sensors & Controls, sold in 2006, is out). 2001 and 2002, losses, take the years before them, so the history starts with 2003 ($0.60, $0.96, $1.30, $1.69, $1.83, $1.45).
   Quarters use the company's figures without restructuring charges where a release prints them; no full year's EPS without them is published, so 2008 stays at $1.45, the anchor through 2009.
   Every release guides the next quarter's revenue, and a mid-quarter 8-K narrows it: each is a guide from its own day (year-ago level). Quarter EPS ranges and yearly items are text.
   Dividends count when a filing states them as declared ($0.08, $0.10, $0.11, $0.12); the September plans are notes. Signals: the MU and NVDA set; orders and book-to-bill are display only. CYCLICAL on its own words.
   CHEAP and BUY on all 105: BULL is the CAGR from 2003's low (19-41% a year). At BASE's rate instead 38 classes move, the last four quarters' EPS moves 34, a two-year window 26.
-  A later range starts with the Q4 2009 results (January 2010, filed twice); the FY2009 10-K restates 2007 and 2008 to $1.82 and $1.44. Any TXN profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "TXN").
+  Any TXN profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "TXN").
+  2010-2013 (`gen_txn_2010.py`, 209 dates): CHEAP 129, FAIR 20, RICH 60. GAAP EPS $1.15, $2.62, $1.88, $1.51 (2007 and 2008 are $1.82 and $1.44 from the FY2009 10-K); no full year's EPS without the charges is published.
+  The 8-K of 2010-01-25 attached the wrong release; that of 2010-01-26 is the source. Quarters are as reported; the adjusted $0.36 of Q4 2012 leaves out amortization too, so it is a note.
+  National Semiconductor (closed 2011-09-23) is text and charges. The 8-K of 2013-05-03 recasts segments without Wireless: a vintage for the segment lines, and `notes_since` keeps the notes made after the 10-K.
+  Dividends $0.13, $0.17, $0.21, $0.28 as declared; the $0.30 planned in September 2013 is still a note. CLOUD does not apply. The class turns on each Q4 release, when the anchor EPS moves; every 2013 date from 01-24 is RICH.
+  The next range starts with the Q4 2013 results (8-K of 2014-01-21); the FY2013 figures drop 2003 from the ten years.
 <!-- TXN notes end -->
 <!-- PLTR notes start -->
   PLTR (Palantir Technologies Inc., CIK 0001321655, New York Stock Exchange, Nasdaq from 2024-11-26; in staging, 2024-02-07 to 2026-12-18, 150 dates): the stock lists on
