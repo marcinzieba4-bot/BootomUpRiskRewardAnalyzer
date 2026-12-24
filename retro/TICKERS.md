@@ -5794,6 +5794,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   from November 2011: 2010 €0.86 (€0.68 to then), 2011 €1.39, 2012 €2.24. Outlook figures are fields (EPS about €0.90, €1.95, €2.50; 2012 revenue around 10%), floors are not. The ten-year cut is encoded; annual
   figures come from the Spanish register only (airbus.com is closed by its terms), so share counts end with 2009; CLOUD read as out of scope. Still EADS and EAD throughout: the new name and symbol (from 2 January 2014) are a note. CHEAP 69, FAIR 14, RICH 126; BUY 61,
   AVOID 126. The turn to RICH in March 2011 is the EPS, not the price: 2010 at an EPS scaled with the EBIT* outlook turns 52 CHEAP dates RICH, EPS as reported in the history moves 85. Next: encode the name change.
+  2014-2017: 208 dates, none refused (README, "AIR 2014-2017"; `gen_air_2014.py` appends). Names and symbol AIR by date (`company_names`: Airbus Group, Airbus Group N.V., SE, Airbus SE). The releases stop printing EPS
+  before one-offs, so 2013 is €1.85 (€1.86 restated), 2014 €2.99, 2015 €3.43 as reported; 2016 (€1.29, net adjustments of €-1.7B against €995M) is out, so €3.43 stands through 2017. Outlooks are words only (`eps_words`).
+  RICH 182, FAIR 26; AVOID 180, WATCHLIST 28. 2016 in or out moves no class; 2006 kept moves 52, EPS of 2010-2012 as reported 46, a three-year window 50. Four themes read as out of scope. Share counts still end with 2009,
+  tax with 2010 (no annual accounts on the register). Prices: five printed 20-day averages of openings match to the cent. Next: whether the 2017 release prints adjusted EPS, IFRS 15, the cut that leaves one share count.
 <!-- AIR notes end -->
 <!-- RHM notes start -->
   RHM (Rheinmetall AG, Xetra: RHM, Yahoo RHM.DE, euros), the hundred-and-sixty-fourth ticker, sits in `staging/retrospective/RHM/`. 2008-2009: 105 dates, none refused (README "RHM", `gen_rhm.py`,
