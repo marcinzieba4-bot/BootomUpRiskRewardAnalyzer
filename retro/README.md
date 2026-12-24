@@ -100567,7 +100567,9 @@ The hindsight results are in `staging/retrospective/UBER/FINDINGS.md` (computed 
 
 ## DSV (DSV A/S): the hundred-and-fifty-first ticker, in staging
 
-<!-- DSV section: in progress -->
+Not in the collection yet. The range 2008-2009 (101 dates) is built on branch `claude/dsv-retro-2008-2009` from reports of the Danish business register, because
+DSV's own investor site refuses automated requests. The owner has not yet decided whether that register is to be the source, so nothing of DSV is merged:
+no fact sheet, no builder, no model. The names of its places (this section, its notes in `retro/TICKERS.md`, its lines in `retro/tools/firewall.py`) are reserved.
 
 <!-- end of DSV -->
 

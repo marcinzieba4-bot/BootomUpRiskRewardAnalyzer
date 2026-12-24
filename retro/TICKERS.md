@@ -5564,7 +5564,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   CHEAP 46, BUY 46. Details: retro/README.md, "UBER". `FINDINGS.md` and the outcomes are hindsight only.
 <!-- UBER notes end -->
 <!-- DSV notes start -->
-  DSV (in progress)
+  DSV (DSV A/S, Copenhagen: not in the collection; 2008-2009 is on branch claude/dsv-retro-2008-2009 and waits for the owner's decision on its source)
 <!-- DSV notes end -->
 <!-- FER notes start -->
   FER (Ferrovial, S.A., Madrid; Yahoo FER.MC, euros; CNMV, nif A81939209; in staging, first model 2015-02-26): 2008-01-04 to 2013-12-31, 314 weekly dates, all
