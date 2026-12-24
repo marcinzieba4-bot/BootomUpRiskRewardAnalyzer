@@ -1,0 +1,174 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NOW",
+ "company": "ServiceNow, Inc.",
+ "as_of": "2012-07-27",
+ "price_date": "2012-07-27",
+ "price": 25.33,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); subscription revenue, deferred revenue, margin and expense signals with ServiceNow's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'ServiceNow is a leading provider of cloud-based services to automate enterprise information technology, or IT, operations.' 'We offer our service under a SaaS business model.' 'The market for enterprise IT operations management solutions is fragmented, rapidly evolving and highly competitive, with relatively low barriers to entry in some segments.' The prospectus names a season, not a cycle, in when customers sign: 'We have historically experienced seasonality in terms of when we enter into customer agreements for our service.'; no disruption theme in the registry covers this business on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'ServiceNow is a leading provider of cloud-based services to automate enterprise information technology, or IT, operations.' 'We offer our service under a SaaS business model.' 'The market for enterprise IT operations management solutions is fragmented, rapidly evolving and highly competitive, with relatively low barriers to entry in some segments.' The prospectus names a season, not a cycle, in when customers sign: 'We have historically experienced seasonality in terms of when we enter into customer agreements for our service.'; no disruption theme in the registry covers this business on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.02x; +7% to EPP floor; model-vs-market gap +0.80; conservative 2yr +236%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.02,
+  "ratio_b_fmt": "0.02x",
+  "epp": 23.68,
+  "epp_gap_pct": 7.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.8,
+  "sca": 0.0,
+  "adj_composite": 1.8,
+  "market_composite": 1.0,
+  "adj_gap": 0.8,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 235.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.08,
+    "pe": 300.0,
+    "price": 24.0,
+    "desc": "Flat EPS (no EPS change in FY11 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.28,
+    "pe": 307.5,
+    "price": 86.1,
+    "desc": "EPS +88.1%/yr (Q1 revenue YoY + margin + buyback); P/E at its 20-trading-day median"
+   },
+   "BULL": {
+    "eps": 0.28,
+    "pe": 315.4,
+    "price": 88.31,
+    "desc": "EPS +88.1%/yr (no FY11 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.28,
+    "pe": 316.6,
+    "price": 88.65,
+    "desc": "EPS +88.1%/yr (no 2-yr run in FY11: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.02,
+   "epp_gap_pct": 7.0,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 235.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": 7.0,
+   "adj_gap": 0.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 235.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": 7.0,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 235.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.01,
+   "epp_gap_pct": 7.0,
+   "adj_gap": 0.79,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 235.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.03,
+   "epp_gap_pct": 7.0,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 235.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": 7.0,
+   "adj_gap": 1.1,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 235.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": 5.9,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 235.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.02,
+   "epp_gap_pct": 7.0,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 235.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "NOW (retrospective, 2012-07-27) ◉ BUY — Ratio B 0.02x (5.3% downside to Bear $24.00 / +248.6% upside to Bull $88.31) | Adj composite 1.80 vs market 1.00: gap +0.80 [UNDERVALUED] | +7% above the EPP floor $23.68 (296x FY12E $0.08) | Conservative 2-yr case: +235.8% total (+117.9%/yr) | At 316.6x FY12E the 15% hurdle price $33.50 sits at or below the BASE case; revenue +88.1% YoY in Q1 2012, forward revenues +88.1% (Q1 2012 revenue growth (no Q2 2012 guide)); no theme in the registry is live for a cloud software company on this date (OFFSHORE is scoped to IT services).",
+ "sources": [
+  {
+   "id": "NW1",
+   "published": "2012-06-29",
+   "filed": "accepted 2012-06-29 14:55 ET, during the session",
+   "title": "ServiceNow, Inc. prospectus (424B4) of the initial public offering",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000119312512289628/d301887d424b4.htm",
+   "supports": "selected consolidated financial data for the fiscal years to June 30, 2007-2011, the six months to December 31, 2011 and the first quarters of 2011 and 2012, quarterly results, balance sheets, cash flows, Note 2 on the adoption of ASU 2009-13, the business description, risk factors and dividend policy"
+  },
+  {
+   "id": "Y0",
+   "published": "2012-07-27",
+   "title": "Yahoo Finance daily prices, ServiceNow, Inc. common stock (NYSE: NOW) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NOW/history",
+   "supports": "close $25.33 as traded on AS_OF, 52-week range, realized vol, beta, the 20-trading-day P/E distribution from 2012-06-29"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

@@ -2202,6 +2202,21 @@
     "note": "the timeshare spin-off of 2011; first in a Marriott filing in its 8-K of 2011-06-28 (accepted 2011-06-28 16:58 ET, after the close, so it counts from the next trading day), EDGAR full-text search"
    },
    {
+    "term": "ServiceNow Store",
+    "first_seen": "2015-07-30",
+    "note": "ServiceNow's application marketplace; first in a ServiceNow filing in its 8-K of 2015-07-29 (accepted 2015-07-29 16:05 ET, after the close, so it counts from the next trading day), EDGAR full-text search"
+   },
+   {
+    "term": "Now Assist",
+    "first_seen": "2023-07-27",
+    "note": "ServiceNow's generative AI product; first in a ServiceNow filing in its 8-K of 2023-07-26 (after the close, so it counts from the next trading day), EDGAR full-text search"
+   },
+   {
+    "term": "ServiceNow AI Platform",
+    "first_seen": "2025-07-24",
+    "note": "ServiceNow's later name for its platform; first in a ServiceNow filing in its 8-K of 2025-07-23 (after the close, so it counts from the next trading day), EDGAR full-text search"
+   },
+   {
     "term": "Marriott Bonvoy",
     "first_seen": "2019-03-01",
     "note": "Marriott's loyalty programme after the Starwood merger; first in a Marriott filing in its 8-K of 2019-02-28 (accepted 2019-02-28 16:55 ET, after the close, so it counts from the next trading day), EDGAR full-text search"

@@ -110417,9 +110417,171 @@ builder refuses a dividend, a numeric guide, a restated print and CLOUD's live d
 
 <!-- end of CSCO -->
 
-## NOW (ServiceNow, Inc.): the hundred-and-seventy-third ticker, in staging
+## NOW (ServiceNow, Inc.): the hundred-and-seventy-third ticker, in staging, 2008-2017, from its 2012 listing, built 2012-06-29 to 2017-12-29 (2008 to 2012-06-22: every date refused)
 
-<!-- NOW section: in progress -->
+The NOW series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet (`retro/facts/NOW.json`, generated from the
+filings by `retro/generators/now/gen_now.py`), builder (`retro/build_now.py`: a gate, then the models) and engine (`retro/templates/now_engine.py.tmpl`, method r2's
+short-history path with subscription software signals). The method is still r2. Other sections were read for encodings only. No other ticker's facts, outcomes or findings
+and no 2026 analysis enters a NOW model. Outputs go to `staging/retrospective/NOW/`.
+
+```bash
+python3 retro/tools/edgar.py index 1373715 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1373715 <dir> --from 2012-03-01 --to 2018-03-01 --forms S-1 S-1/A 8-A12B 424B4 10-K 10-K/A 10-Q 8-K
+python3 -I retro/generators/now/gen_now.py --filings <dir>                  # retro/facts/NOW.json and <dir>/checklist_now.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_now.json                 # 655/655
+python3 retro/build_now.py --weekly 2008-01-01 2017-12-31                   # 522 dates: 234 refused, 288 built
+python3 retro/build_now.py --gate-md                                        # staging/retrospective/NOW/GATE.md
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/NOW/20*/ --no-index
+python3 retro/generators/now/controls_now.py <scratch> --part 1/4           # ... 4/4: 119 controls
+python3 retro/generators/now/sens_now.py <scratch> --part 1/4               # ... 4/4: the sensitivities below
+python3 retro/build_now.py --asu-one-off --check 2008-01-01 2017-12-31      # fiscal 2011 on its other reading: every date refused
+python3 retro/tools/firewall.py <cutoff> NOW                                # the 33 cutoffs below, one at a time
+```
+
+### NOW 2008-2017: 288 dates, 2012-06-29 to 2017-12-29, on one year's $0.08; every date before refused
+
+**The whole series rests on one call: fiscal 2011 (the year to June 30, 2011, $0.08 a share) is kept.** An accounting change added $6.39M to that year's revenue, against $9.83M of net income. The coordinator agreed on
+2026-12-24 that a change in accounting stays in as published, and that nothing is tuned or capped.
+
+| Reading of fiscal 2011 | Built | Refused |
+|---|---|---|
+| **kept, as published (used)** | **288 (2012-06-29 to 2017-12-29)** | 234, all before the listing |
+| excluded, the accounting change read as a one-off benefit (`--asu-one-off`) | 0 | 522: the 288 have no other usable year, as 2012-2016 are losses |
+
+A second call moves most of the classes: the share counts from before the preferred stock converted are left out (227 classes the other way; below).
+
+**What the outputs can and cannot tell.** The one $0.08 year anchors every date to 2017, up to six and a half years after it ended. The stock trades at 302x to 1,630x it. Every day of a window shares the same $0.08, so the earnings cancel out:
+
+- **Class (CHEAP, FAIR, RICH):** tells where the price sits in its own range since January (since the listing in 2012) and how fast revenue is guided to grow. It cannot tell whether the stock is cheap on earnings, or compare it with another stock.
+- **Tier (BUY to AVOID):** tells little. With one year of EPS, BEAR is flat and BULL takes BASE's revenue growth as EPS growth, so ratio B is low whatever the price: 283 of 288 are BUY.
+- **Floor gap:** tells how far the price is above the lowest close of the same window. The floor is not a level that earnings would support in a panic.
+- None of the three sees the losses, their widening to 2016, or a change in margins except through the signals.
+
+**What was asked and what could be built.** The owner asked for 2008-2021. Dates before 2018 can be built, so this batch ends on 2017-12-29, as the brief says; 2018-2021 is a batch of its own.
+
+- **2008-01-04 to 2012-06-22 (234 dates): refused, no close.** The stock's first trading day is 2012-06-29. The $18.00 offering price and earlier private values stand in for nothing (`GATE.md`).
+- **2012-06-29 to 2017-12-29 (288 dates): all built.** The listing day is built with a one-day window, as META's was. The prospectus was accepted at 14:55 ET that day, before the close. Amendment No. 3
+  (2012-06-18, evening) already printed the same figures (asserted); No. 4 files exhibits only.
+
+**Is the year to June 2011 usable? Yes, by the existing rules.**
+
+- It is a full twelve-month year in the company's own registration statement, and every 10-K to FY2015 repeats it. Years before a listing count when the filing prints their EPS (the META, AVGO and GOOG rule).
+- **The transition period changes nothing.** The six months to December 31, 2011 ($(0.33)) are not a year (the BKR, CB, NVDA and OKE rule). They are left out, and their days come before the listing.
+- **No later year is usable.** GAAP diluted EPS, each year from its own release and 10-K:
+
+  | Year | GAAP | Company's non-GAAP | Usable |
+  |---|---|---|---|
+  | fiscal 2007-2010 (June) | $(0.11), $(0.16), $(0.17), $(1.31) | none | no: losses, so the history starts after them |
+  | **fiscal 2011 (June)** | **$0.08** | none | **yes** |
+  | 2012, 2013, 2014 | $(0.51), $(0.54), $(1.23) | $(0.14), $(0.08), $(0.07) | no: losses on both |
+  | 2015, 2016 | $(1.27), $(2.75) | $0.40, $0.70 | no: GAAP losses |
+
+  - The non-GAAP figures also remove stock-based compensation and amortization, which recur, so they anchor nothing (the AVGO, V, NFLX, MRNA and TSLA rule). 2016 carries $270.0M of patent settlements; without them it is still a loss.
+  - Fiscal 2010's loss carries $30.8M of compensation on a share repurchase; no filing prints an EPS without it.
+  - Each loss is excluded as the latest year and then stays a gap, and its own days leave the P/E window (the AMD 2014-2017 encoding, where FY11's $0.67 stood through five losses).
+- **The deciding call: a change in accounting is not a one-off.** The company adopted ASU 2009-13 on July 1, 2010. Note 2 of the prospectus says it raised fiscal 2011 revenue by $6.39M ($92.64M as reported,
+  $86.25M under the previous guidance). Net income was $9.83M. The rule for a change in accounting keeps the reported figure (ACN FY17, TDG FY2016), and no filing lists it as a one-off or prints an EPS without it. **Read as a one-off benefit,
+  it fails the mirror test ($6.39M against $3.44M without it) and all 288 dates are refused.** The switch is `--asu-one-off`. The coordinator was told before the build.
+
+**A full-data batch.** SEC served every document to `edgar.py`'s generic client name on 2026-12-24. Read by the session's model, by script on labelled rows and in short excerpts: the prospectus and Amendment No. 3; the 22 earnings releases of
+Q2 2012 to Q3 2017; the FY2012-FY2016 10-Ks (selected data, statements, Items 1, 1A and 5, seasonality); the item text of the 8-Ks with items 1.01, 2.02 or 8.01 (those with items 5.02, 5.03 or 5.07 alone mostly by item number). **Not read:** the 10-Qs, the rest of the 10-Ks, the November 2012 follow-on
+prospectus, proxy statements, conference calls and the investor presentation named in the 2016 releases (neither is filed). Source ids `NW1`-`NW28`. Decided on 2026-12-24, before any outcome was computed:
+
+- **Release timing.** Every release came after the close, so it counts from the next trading day. The one of Thursday 2015-04-16 counts from the Friday, which meets its own close.
+- **Prices as traded.** Yahoo's series is put back on the traded price by the existing rule. All 34 quarterly highs and lows printed in the FY2012-FY2016 10-Ks (June 29, 2012 to December 2016) match to the cent.
+- **EPS on every date is fiscal 2011's $0.08** (the rollover rule). No release guides a fiscal year's EPS. The next-quarter EPS ranges of 2012-2013 are losses.
+- **The P/E window restarts each January.** From each Q4 release the year just ended is a known loss and its days leave, so in early February the window holds about 20 trading days.
+- **Revenue.** Fiscal 2011 stands until the Q4 2012 release. That release and the FY2012 and FY2013 10-Ks set 2012 beside the calendar year 2011 ($128.1M, unaudited), and that year then takes its place (the OKE and BKR side-by-side rule). 0 classes.
+- **Diluted shares start with 2013.** Fiscal 2011's 28.1M and 2012's 73.9M are weighted averages of the common stock before 83.7M preferred shares converted at the offering. TRGP's IPO-year count was left out for exactly that reason ("not comparable"). META kept
+  such counts as published, so **the two precedents conflict**. TRGP's was followed because fiscal 2011's EPS already leaves out the income allotted to the preferred stock (pro forma, converted, it is $0.09), so the conversion did not dilute it. There is no
+  share term until the Q4 2014 release, then -6.3% to -6.8% a year.
+- **BASE is the next quarter's total revenue guide,** which every release gives (the CRM rule). Where the release states that growth in constant currency (guides for Q3 2015 to Q1 2016 and for 2017), that is used (method r2, the PYPL rule); else dollars against the
+  year-ago quarter. On the five dates before the first release it is Q1 2012's growth.
+- **No guided margin step.** From January 2015 most releases reconcile a fiscal-year operating margin to GAAP: -5% to -31%. The frozen step has no meaning on a margin below zero, so it is read as no guide (the MBG 2026 rule). Quarterly margins are display only.
+- **Signals: CRM's set and weights,** each against the year-ago quarter: subscription revenue (0.20), deferred revenue (0.20), gross margin change (0.15), sales and marketing, R&D and G&A growth less revenue growth (0.15), operating margin change (0.15), the theme slot at 2/4.
+  - Billings (non-GAAP) are revenue plus the change in deferred revenue, so the balance itself is used. Customers and renewal rates are not signals; no contracted backlog is published in these releases.
+  - Q1 2011's deferred revenue ($67.7M) is June 2010's balance plus the two changes in the prospectus's cash flow statements. The settlements of 2016 are a line of their own: out of the expense gap, in the operating margin.
+- **Thresholds by rule T** over the four annual changes the prospectus reports, start-up years in:
+
+  | Signal | Fiscal 2008-2011 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | subscription revenue | 371.32, 106.4, 124.64, 97.59 % | 80 / 98 / 116 / 371 % |
+  | deferred revenue | 134.54, 70.04, 142.76, 83.27 % | 31 / 70 / 109 / 143 % |
+  | gross margin change | -1698.3, 1122.6, 328.2, 328.2 bp | -3720 / -1700 / 330 / 1120 bp |
+  | expense growth less revenue growth, lower is better | -282.73, -48.62, 95.64, -122.54 pp | 277 / 96 / -86 / -283 pp |
+  | operating margin change | 15534.2, 3663.7, -3489.2, 7648.0 bp | -12630 / -3490 / 5660 / 15530 bp |
+
+  Subscription growth of 41-89% therefore scores BEAR on every date.
+- **Durability: DURABLE, risk 2.** The filings head a section "Seasonality, Cyclicality and Quarterly Trends" but describe a season in signings and no cycle (the META reading).
+- **Themes: none in scope.** CLOUD names what ServiceNow sells, the side that displaces on-premise software (the CRM reading). The 10-Ks name none of the subjects of ECOMMERCE, STREAMING, ENERGY_TRANSITION or OFFSHORE.
+- **No dividend.** The only repurchase is $55.0M in Q2 2017, with the 2022 convertible notes. **Adds nothing:** the 8-Ks on leases, directors, officers, votes, both note offerings and the settlements (in the Q1 2016 figures). None guides a number.
+- **Names:** "ServiceNow Store" (2015-07-30), "Now Assist" (2023-07-27) and "ServiceNow AI Platform" (2025-07-24) join the anachronism list. No fact sheet, builder, template or generator of another ticker holds them. The stored models of other tickers were not searched: this checkout would fetch each one.
+
+**Results (no outcome consulted).** CHEAP 197, FAIR 66, RICH 25; BUY 283, ACCUMULATE 5.
+
+| | CHEAP | FAIR | RICH | price / $0.08 | BASE a year |
+|---|---|---|---|---|---|
+| 2012 (27) | 27 | 0 | 0 | 302-495x | +79% to +88% |
+| 2013 (52) | 40 | 12 | 0 | 342-709x | +60% to +79% |
+| 2014 (52) | 43 | 9 | 0 | 581-876x | +54% to +60% |
+| 2015 (53) | 52 | 1 | 0 | 800-1,125x | +37% to +54% |
+| 2016 (52) | 15 | 28 | 9 | 626-1,097x | +26% to +39% |
+| 2017 (52) | 20 | 16 | 16 | 1,026-1,630x | +26% to +32% |
+
+- CHEAP follows from a short window and a high guided growth rate: at the median multiple, BASE alone is worth 1.6 to 3.5 times the median price in two years. BULL and XBULL take BASE's rate and BEAR is flat EPS, so ratio B stays under 0.8 and the tier is BUY almost throughout.
+- The turn from 2016-04-22 comes with guided growth down to 35% less 7 points of dilution, and in late 2017 with the price at the top of its own year.
+- The last date, 2017-12-29, is RICH / ACCUMULATE: $130.39, ratio B 0.75, gap -0.97.
+- Robustness: all eight variants agree with the class on 204 dates, six or seven on 59, fewer on 25. On 56 dates the P/E window holds fewer than 60 trading days.
+- **A display quirk of the frozen engine:** scenario EPS is rounded to cents, which on $0.08 is up to 4% of the scenario price (10 classes with four decimals). Not changed, as no engine rule is changed per ticker.
+
+Checks:
+- **Verbatim** 655/655. Every year-ago quarter equals that quarter's own release, and every Q4 release's year equals the 10-K (asserted). **Validation** 288 of 288, no warning.
+- **Leak scan** 0 hits in 260,925 pairs; positive control 288 of 288. **Forward references** 0 in 80 facts. **Self-text** 10 misses in 779 tokens: "The FY" and "10-Ks" (nine), and a sum of two balance sheet lines.
+- **Controls** 119, none changes an earlier date, all move the first date on or after publication.
+- **Firewall:** 0 refusals changed, 0 files changed, no planted text at 33 cutoffs: every source date after the listing, 2012-07-02, the live dates of CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION, and 2018-01-01. A cutoff on or before the listing day cannot run, as the tool needs an earlier vintage. No control date follows 2018-01-01.
+- Every date folder holds the same three files (four with the outcome). Models of each vintage were read by eye.
+
+Sensitivity (each call changed alone, the 288 dates rebuilt and reclassified offline; no outcome consulted):
+
+| Call changed | Classes | Tiers |
+|---|---|---|
+| fiscal 2011 excluded for the accounting change | all 288 refused | |
+| share counts as published from fiscal 2011, one year a label (the META reading) | **227** (161 CHEAP and 66 FAIR to RICH) | 210 |
+| the same, on the 18 months between the two year-ends | 208 | 157 |
+| share counts from 2012 | 131 | 82 |
+| no share term at all | 19 | 5 |
+| loss years' own days kept in the window, on $0.08 | 162 (to FAIR 43, to RICH 119) | 131 |
+| the company's non-GAAP $0.40 and $0.70 for 2015 and 2016 | 53 | 5 |
+| the below-zero margin guides through the frozen step | 74 | 9 |
+| the below-zero margin guides as the signal only | 7 | 0 |
+| BASE on the latest quarter's growth | 21 | 5 |
+| guides at reported rates | 8 | 3 |
+| rule T without fiscal 2008 | 13 | 0 |
+| fiscal 2011 at the pro forma $0.09 (rounding only) | 12 | 4 |
+| 2011 revenue at fiscal 2011's $92.6M | 0 | 0 |
+| every data signal at BEAR / at XBULL | 123 / 80 | 0 / 0 |
+
+Judgement calls that could carry hindsight (the builder knows how the stock did, and chose before any class was seen):
+- fiscal 2011 kept with its accounting change (all 288 dates);
+- the pre-conversion share counts left out against META's precedent (227 classes); the call makes the series cheaper;
+- GAAP losses against the non-GAAP profits of 2015-2016 (53);
+- the margin guides unused (74 through the frozen step), constant currency (8), CRM's signals (80 to 123 at the extremes);
+- DURABLE and CLOUD out of scope (labels only).
+
+The hindsight results are in `staging/retrospective/NOW/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+**To extend (2018 on):** add a generator that reads this sheet, asserts its facts unchanged and appends; move `LAST_BUILT` and `GATE_RANGES`. Watch for:
+- the new revenue standard from Q1 2018 (the Q4 2017 release already guides on it) and restated year-ago columns;
+- total revenue is no longer guided from the Q4 2017 release (subscription revenue and billings only): BASE needs its reading;
+- a fiscal-year GAAP operating margin guide of 0%, then positive ones: decide the step first (the builder uses none);
+- **which release ends the $0.08 anchor.** Read on 2026-12-24 in XBRL company facts and the FY2019 10-K, only for this note (no 2008-2017 fact or model uses them):
+  - FY2017 $(0.87) and FY2018 $(0.15) are GAAP losses: excluded as before, so $0.08 stands on.
+  - **FY2019, $3.18: run the mirror test** on its Q4 release (2020-01-29, after the close) and again on its 10-K. The 10-K lists a $574.2M tax benefit from releasing the Irish valuation allowance, inside $626.7M of net income: $52.5M without it, so
+    the year fails and is excluded as the latest year, unless a filing prints an EPS without that benefit alone. The non-GAAP figure also removes stock-based compensation. $0.08 then stands through 2020.
+  - **FY2020, $0.59: the first candidate to end the anchor,** with the Q4 2020 release (2021-01-27, after the close; first weekly date 2021-01-29). Run both one-off tests on what its release and 10-K list (note debt extinguishment, equity investment gains and tax items);
+    they were not read here. If the year passes, it anchors 2021, and fiscal 2011 stays in the ten years as the first year of BULL's CAGR.
+  - The builder asserts a loss year, a single EPS year and the $0.08 anchor. Encode the tests before lifting those assertions;
+- fiscal 2011 leaves the ten years with the FY2021 history; EV and CRYPTO need their scope readings.
 
 <!-- end of NOW -->
 
