@@ -736,3 +736,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $96.62 | Oracle Corporation, Q2 FY2022 results | 1.70 | -1.97 | 5.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.8% | +5.0pp | +6.8% | ✗ |
 | 2021-12-23 | $89.72 | Oracle Corporation, Q2 FY2022 results | 1.70 | -1.64 | 2.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.5% | +18.1pp | +15.5% | ✗ |
 | 2021-12-31 | $87.21 | Oracle Corporation, Q2 FY2022 results | 1.70 | -1.43 | 1.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.1% | +21.3pp | +19.3% | ✗ |
+| 2022-01-07 | $87.51 | Oracle Corporation, Q2 FY2022 results | 1.70 | -1.45 | 1.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.2% | +17.1pp | +19.2% | ✗ |
+| 2022-01-14 | $87.69 | Oracle Corporation, Q2 FY2022 results | 1.70 | -1.45 | 2.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.8% | +19.5pp | +19.4% | ✗ |
+| 2022-01-21 | $82.22 | Oracle Corporation, Q2 FY2022 results | 1.70 | -1.11 | 1.28x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +36.9% | +23.8pp | +27.7% | ✗ |
+| 2022-01-28 | $80.48 | Oracle Corporation, Q2 FY2022 results | 1.70 | -0.97 | 1.12x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +46.0% | +32.8pp | +31.1% | ✗ |
+| 2022-02-04 | $82.11 | Oracle Corporation, Q2 FY2022 results | 1.70 | -1.10 | 1.27x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.5% | +31.5pp | +29.1% | ✗ |
+| 2022-02-11 | $79.75 | Oracle Corporation, Q2 FY2022 results | 1.70 | -0.88 | 1.06x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +49.9% | +33.1pp | +33.6% | ✗ |
+| 2022-02-18 | $74.57 | Oracle Corporation, Q2 FY2022 results | 1.70 | -0.38 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +53.1% | +35.1pp | +43.6% | ✓ |
+| 2022-02-25 | $76.35 | Oracle Corporation, Q2 FY2022 results | 1.70 | -0.53 | 0.82x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +50.4% | +31.4pp | +40.7% | ✗ |
+| 2022-03-04 | $76.49 | Oracle Corporation, Q2 FY2022 results | 1.70 | -0.54 | 0.82x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +52.9% | +31.3pp | +41.1% | ✗ |
+| 2022-03-11 | $77.82 | Oracle Corporation, Q3 FY2022 results | 1.65 | -0.61 | 0.85x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +50.4% | +25.6pp | +39.4% | ✗ |
+| 2022-03-18 | $81.68 | Oracle Corporation, Q3 FY2022 results | 1.65 | -1.03 | 1.13x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +60.0% | +41.7pp | +33.8% | ✗ |
+| 2022-03-25 | $81.73 | Oracle Corporation, Q3 FY2022 results | 1.65 | -1.04 | 1.14x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +57.8% | +40.1pp | +34.7% | ✗ |
+| 2022-04-01 | $82.01 | Oracle Corporation, Q3 FY2022 results | 1.65 | -1.06 | 1.16x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +56.5% | +38.3pp | +35.0% | ✗ |
+| 2022-04-08 | $80.94 | Oracle Corporation, Q3 FY2022 results | 1.65 | -0.95 | 1.07x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +56.8% | +38.0pp | +37.5% | ✗ |
+| 2022-04-14 | $79.45 | Oracle Corporation, Q3 FY2022 results | 1.65 | -0.78 | 0.96x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +56.2% | +36.5pp | +40.7% | ✗ |
+| 2022-04-22 | $76.21 | Oracle Corporation, Q3 FY2022 results | 1.65 | -0.47 | 0.75x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +54.2% | +33.8pp | +47.3% | ✗ |
+| 2022-04-29 | $73.40 | Oracle Corporation, Q3 FY2022 results | 1.65 | -0.23 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +62.7% | +35.7pp | +53.5% | ✓ |
+| 2022-05-06 | $72.49 | Oracle Corporation, Q3 FY2022 results | 1.65 | -0.12 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +67.3% | +38.5pp | +56.0% | ✓ |
+| 2022-05-13 | $71.17 | Oracle Corporation, Q3 FY2022 results | 1.65 | -0.01 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +67.7% | +34.7pp | +59.4% | ✓ |
+| 2022-05-20 | $68.63 | Oracle Corporation, Q3 FY2022 results | 1.65 | +0.12 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +85.7% | +46.3pp | +66.0% | ✓ |
+| 2022-05-27 | $72.78 | Oracle Corporation, Q3 FY2022 results | 1.65 | -0.16 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +72.9% | +42.3pp | +57.1% | ✓ |
+| 2022-06-03 | $71.79 | Oracle Corporation, Q3 FY2022 results | 1.65 | -0.05 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +70.3% | +38.5pp | +59.6% | ✓ |
+| 2022-06-10 | $67.14 | Oracle Corporation, Q3 FY2022 results | 1.65 | +0.19 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +89.8% | +49.0pp | +71.1% | ✓ |
+| 2022-06-15 | $69.70 | Oracle Corporation, Q4 and full-year FY2022 results | 1.85 | -1.63 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +102.4% | +55.8pp | +65.2% | ✗ |
+| 2022-06-24 | $70.70 | Oracle Corporation, Q4 and full-year FY2022 results | 1.85 | -1.66 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +102.1% | +59.5pp | +63.4% | ✗ |
+| 2022-07-01 | $70.87 | Oracle Corporation, Q4 and full-year FY2022 results | 1.85 | -1.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +106.1% | +59.5pp | +63.7% | ✗ |
+| 2022-07-08 | $71.87 | Oracle Corporation, Q4 and full-year FY2022 results | 1.85 | -1.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +105.9% | +59.6pp | +62.0% | ✗ |
+| 2022-07-15 | $70.74 | Oracle Corporation, Q4 and full-year FY2022 results | 1.85 | -1.66 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +106.5% | +57.3pp | +65.4% | ✗ |
+| 2022-07-22 | $74.90 | Oracle Corporation, Q4 and full-year FY2022 results | 1.85 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +91.2% | +47.4pp | +56.7% | ✗ |
+| 2022-07-29 | $77.84 | Oracle Corporation, Q4 and full-year FY2022 results | 1.85 | -1.99 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +81.6% | +46.1pp | +51.4% | ✗ |
+| 2022-08-05 | $77.35 | Oracle Corporation, Q4 and full-year FY2022 results | 1.85 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +69.2% | +40.9pp | +52.9% | ✗ |
+| 2022-08-12 | $79.15 | Oracle Corporation, Q4 and full-year FY2022 results | 1.85 | -1.99 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +71.3% | +43.4pp | +49.8% | ✗ |
+| 2022-08-19 | $78.66 | Oracle Corporation, Q4 and full-year FY2022 results | 1.85 | -1.95 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +79.2% | +43.5pp | +51.2% | ✗ |
+| 2022-08-26 | $74.65 | Oracle Corporation, Q4 and full-year FY2022 results | 1.85 | -1.81 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +90.1% | +48.5pp | +60.0% | ✗ |
+| 2022-09-02 | $74.68 | Oracle Corporation, Q4 and full-year FY2022 results | 1.85 | -1.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +93.3% | +46.1pp | +60.3% | ✗ |
+| 2022-09-09 | $75.91 | Oracle Corporation, Q4 and full-year FY2022 results | 1.85 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +88.3% | +50.6pp | +58.2% | ✗ |
+| 2022-09-14 | $72.12 | Oracle Corporation, Q1 FY2023 results | 1.85 | -1.38 | 10.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +128.9% | +83.1pp | +67.4% | ✗ |
+| 2022-09-23 | $64.55 | Oracle Corporation, Q1 FY2023 results | 1.85 | -1.13 | 4.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +161.8% | +103.3pp | +89.1% | ✗ |
+| 2022-09-30 | $61.07 | Oracle Corporation, Q1 FY2023 results | 1.85 | -0.97 | 3.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +184.0% | +119.6pp | +101.9% | ✗ |
+| 2022-10-07 | $63.29 | Oracle Corporation, Q1 FY2023 results | 1.85 | -1.08 | 3.69x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +173.4% | +113.1pp | +96.8% | ✗ |
+| 2022-10-14 | $64.31 | Oracle Corporation, Q1 FY2023 results | 1.85 | -1.12 | 4.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +178.7% | +111.5pp | +95.7% | ✗ |
+| 2022-10-21 | $72.70 | Oracle Corporation, Q1 FY2023 results | 1.85 | -1.50 | 12.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +143.3% | +83.8pp | +75.0% | ✗ |
+| 2022-10-28 | $77.36 | Oracle Corporation, Q1 FY2023 results | 1.85 | -1.63 | 106.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +126.9% | +74.1pp | +66.3% | ✗ |
+| 2022-11-04 | $76.00 | Oracle Corporation, Q1 FY2023 results | 1.85 | -1.58 | 22.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +127.2% | +72.3pp | +71.0% | ✗ |
+| 2022-11-11 | $77.74 | Oracle Corporation, Q1 FY2023 results | 1.85 | -1.63 | 54.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +147.3% | +93.7pp | +69.0% | ✗ |
+| 2022-11-18 | $79.73 | Oracle Corporation, Q1 FY2023 results | 1.85 | -1.69 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +136.9% | +84.9pp | +66.6% | ✗ |
+| 2022-11-25 | $82.72 | Oracle Corporation, Q1 FY2023 results | 1.85 | -1.76 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +131.0% | +79.2pp | +62.3% | ✗ |
+| 2022-12-02 | $83.35 | Oracle Corporation, Q1 FY2023 results | 1.85 | -1.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +121.4% | +69.7pp | +62.4% | ✗ |
+| 2022-12-09 | $79.86 | Oracle Corporation, Q1 FY2023 results | 1.85 | -1.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +142.4% | +85.2pp | +71.4% | ✗ |
+| 2022-12-14 | $81.82 | Oracle Corporation, Q2 FY2023 results | 2.65 | -0.84 | 404.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +115.7% | +61.1pp | +68.7% | ✗ |
+| 2022-12-23 | $80.85 | Oracle Corporation, Q2 FY2023 results | 2.65 | -0.81 | 62.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +113.1% | +54.2pp | +72.6% | ✗ |
+| 2022-12-30 | $81.74 | Oracle Corporation, Q2 FY2023 results | 2.65 | -0.83 | 279.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +108.0% | +50.6pp | +71.9% | ✗ |
+| 2023-01-06 | $85.66 | Oracle Corporation, Q2 FY2023 results | 2.65 | -0.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +97.1% | +40.1pp | +65.3% | ✗ |
+| 2023-01-13 | $89.20 | Oracle Corporation, Q2 FY2023 results | 2.65 | -1.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +76.1% | +26.8pp | +59.8% | ✗ |
+| 2023-01-20 | $87.25 | Oracle Corporation, Q2 FY2023 results | 2.65 | -0.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +88.2% | +33.8pp | +64.3% | ✗ |
+| 2023-01-27 | $88.99 | Oracle Corporation, Q2 FY2023 results | 2.65 | -1.01 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +81.5% | +30.3pp | +62.6% | ✗ |
+| 2023-02-03 | $89.62 | Oracle Corporation, Q2 FY2023 results | 2.65 | -1.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +91.7% | +43.4pp | +62.6% | ✗ |
+| 2023-02-10 | $87.14 | Oracle Corporation, Q2 FY2023 results | 2.65 | -0.95 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +109.0% | +57.4pp | +68.5% | ✗ |
+| 2023-02-17 | $87.28 | Oracle Corporation, Q2 FY2023 results | 2.65 | -0.95 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +103.2% | +50.1pp | +69.5% | ✗ |
+| 2023-02-24 | $88.66 | Oracle Corporation, Q2 FY2023 results | 2.65 | -0.99 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +95.3% | +41.2pp | +68.2% | ✗ |
+| 2023-03-03 | $89.25 | Oracle Corporation, Q2 FY2023 results | 2.65 | -0.99 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +85.1% | +37.3pp | +68.3% | ✗ |
+| 2023-03-10 | $84.07 | Oracle Corporation, Q3 FY2023 results | 2.00 | -1.64 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +80.8% | +32.0pp | +79.7% | ✗ |
+| 2023-03-17 | $85.26 | Oracle Corporation, Q3 FY2023 results | 2.00 | -1.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +84.4% | +35.8pp | +77.8% | ✗ |
+| 2023-03-24 | $88.01 | Oracle Corporation, Q3 FY2023 results | 2.00 | -1.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +79.6% | +31.0pp | +72.7% | ✗ |
+| 2023-03-31 | $92.92 | Oracle Corporation, Q3 FY2023 results | 2.00 | -1.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +55.0% | +15.9pp | +64.0% | ✗ |
+| 2023-04-06 | $95.92 | Oracle Corporation, Q3 FY2023 results | 2.00 | -1.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.1% | +10.2pp | +59.1% | ✗ |
+| 2023-04-14 | $95.71 | Oracle Corporation, Q3 FY2023 results | 2.00 | -1.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.1% | +10.0pp | +59.6% | ✗ |
+| 2023-04-21 | $95.15 | Oracle Corporation, Q3 FY2023 results | 2.00 | -1.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +32.5% | +4.5pp | +60.9% | ✗ |
+| 2023-04-28 | $94.72 | Oracle Corporation, Q3 FY2023 results | 2.00 | -1.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +51.4% | +15.7pp | +62.0% | ✗ |
+| 2023-05-05 | $96.97 | Oracle Corporation, Q3 FY2023 results | 2.00 | -1.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +57.4% | +17.4pp | +58.9% | ✗ |
+| 2023-05-12 | $97.85 | Oracle Corporation, Q3 FY2023 results | 2.00 | -1.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +64.0% | +19.0pp | +58.1% | ✗ |
+| 2023-05-19 | $102.84 | Oracle Corporation, Q3 FY2023 results | 2.00 | -1.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +58.4% | +13.0pp | +51.2% | ✗ |
+| 2023-05-26 | $104.08 | Oracle Corporation, Q3 FY2023 results | 2.00 | -1.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +53.0% | +11.8pp | +50.1% | ✗ |
+| 2023-06-02 | $105.89 | Oracle Corporation, Q3 FY2023 results | 2.00 | -1.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +60.4% | +18.7pp | +48.2% | ✗ |
+| 2023-06-09 | $109.85 | Oracle Corporation, Q3 FY2023 results | 2.00 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +64.3% | +21.5pp | +43.7% | ✗ |
+| 2023-06-14 | $122.27 | Oracle Corporation, Q4 and full-year FY2023 results | 2.20 | -1.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +78.7% | +39.0pp | +30.0% | ✗ |
+| 2023-06-23 | $118.64 | Oracle Corporation, Q4 and full-year FY2023 results | 2.20 | -1.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +77.3% | +35.5pp | +35.0% | ✗ |
+| 2023-06-30 | $119.09 | Oracle Corporation, Q4 and full-year FY2023 results | 2.20 | -1.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +86.4% | +43.8pp | +35.8% | ✗ |
+| 2023-07-07 | $114.61 | Oracle Corporation, Q4 and full-year FY2023 results | 2.20 | -1.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +105.5% | +60.8pp | +42.3% | ✗ |
+| 2023-07-14 | $119.27 | Oracle Corporation, Q4 and full-year FY2023 results | 2.20 | -1.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +95.1% | +52.9pp | +38.2% | ✗ |
+| 2023-07-21 | $117.65 | Oracle Corporation, Q4 and full-year FY2023 results | 2.20 | -1.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +109.9% | +67.7pp | +41.9% | ✗ |
+| 2023-07-28 | $115.99 | Oracle Corporation, Q4 and full-year FY2023 results | 2.20 | -1.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +116.5% | +74.0pp | +45.7% | ✗ |
+| 2023-08-04 | $114.44 | Oracle Corporation, Q4 and full-year FY2023 results | 2.20 | -1.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +123.6% | +79.2pp | +49.6% | ✗ |
+| 2023-08-11 | $113.06 | Oracle Corporation, Q4 and full-year FY2023 results | 2.20 | -1.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +126.5% | +80.7pp | +53.7% | ✗ |
+| 2023-08-18 | $116.46 | Oracle Corporation, Q4 and full-year FY2023 results | 2.20 | -1.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +116.8% | +66.2pp | +51.1% | ✗ |
+| 2023-08-25 | $116.06 | Oracle Corporation, Q4 and full-year FY2023 results | 2.20 | -1.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +105.8% | +56.6pp | +53.3% | ✗ |
+| 2023-09-01 | $120.93 | Oracle Corporation, Q4 and full-year FY2023 results | 2.20 | -1.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +89.8% | +43.7pp | +48.5% | ✗ |
+| 2023-09-08 | $126.32 | Oracle Corporation, Q4 and full-year FY2023 results | 2.20 | -1.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +91.5% | +42.7pp | +43.4% | ✗ |
+| 2023-09-13 | $111.84 | Oracle Corporation, Q1 FY2024 results | 2.15 | -1.75 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +164.3% | +113.9pp | +64.1% | ✗ |
+| 2023-09-22 | $109.03 | Oracle Corporation, Q1 FY2024 results | 2.15 | -1.69 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +204.1% | +145.8pp | +71.3% | ✗ |
+| 2023-09-29 | $105.92 | Oracle Corporation, Q1 FY2024 results | 2.15 | -1.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +170.2% | +111.6pp | +78.8% | ✗ |
+| 2023-10-06 | $109.96 | Oracle Corporation, Q1 FY2024 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +168.3% | +108.6pp | +74.4% | ✗ |
+| 2023-10-13 | $108.25 | Oracle Corporation, Q1 FY2024 results | 2.15 | -1.64 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +187.8% | +130.8pp | +79.3% | ✗ |
+| 2023-10-20 | $101.85 | Oracle Corporation, Q1 FY2024 results | 2.15 | -1.47 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +175.6% | +112.8pp | +93.0% | ✗ |
+| 2023-10-27 | $100.99 | Oracle Corporation, Q1 FY2024 results | 2.15 | -1.45 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +182.1% | +111.8pp | +96.7% | ✗ |
+| 2023-11-03 | $108.05 | Oracle Corporation, Q1 FY2024 results | 2.15 | -1.61 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +141.9% | +81.4pp | +85.6% | ✗ |
+| 2023-11-10 | $113.07 | Oracle Corporation, Q1 FY2024 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +116.1% | +58.2pp | +78.5% | ✗ |
+| 2023-11-17 | $115.36 | Oracle Corporation, Q1 FY2024 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +93.6% | +42.8pp | +75.6% | ✗ |
+| 2023-11-24 | $116.25 | Oracle Corporation, Q1 FY2024 results | 2.15 | -1.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +75.3% | +25.3pp | +74.6% | ✗ |
+| 2023-12-01 | $117.16 | Oracle Corporation, Q1 FY2024 results | 2.15 | -1.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +74.5% | +23.2pp | +73.5% | ✗ |
+| 2023-12-08 | $113.61 | Oracle Corporation, Q1 FY2024 results | 2.15 | -1.68 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +97.2% | +45.6pp | +79.3% | ✗ |
+| 2023-12-13 | $102.99 | Oracle Corporation, Q2 FY2024 results | 2.00 | -1.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +87.9% | +39.9pp | +98.4% | ✗ |
+| 2023-12-22 | $106.20 | Oracle Corporation, Q2 FY2024 results | 2.00 | -1.73 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +90.1% | +42.5pp | +92.7% | ✗ |
+| 2023-12-29 | $105.43 | Oracle Corporation, Q2 FY2024 results | 2.00 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +88.6% | +40.9pp | +94.5% | ✗ |
+| 2024-01-05 | $102.73 | Oracle Corporation, Q2 FY2024 results | 2.00 | -1.66 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +90.9% | +40.8pp | +100.0% | ✗ |
+| 2024-01-12 | $106.60 | Oracle Corporation, Q2 FY2024 results | 2.00 | -1.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +95.4% | +46.5pp | +93.2% | ✗ |
+| 2024-01-19 | $109.67 | Oracle Corporation, Q2 FY2024 results | 2.00 | -1.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +77.5% | +31.2pp | +88.5% | ✗ |
+| 2024-01-26 | $114.64 | Oracle Corporation, Q2 FY2024 results | 2.00 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +62.3% | +17.2pp | +80.2% | ✗ |
+| 2024-02-02 | $115.79 | Oracle Corporation, Q2 FY2024 results | 2.00 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.3% | -2.2pp | +78.5% | ✗ |
+| 2024-02-09 | $116.64 | Oracle Corporation, Q2 FY2024 results | 2.00 | -1.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.3% | -4.0pp | +76.8% | ✗ |
+| 2024-02-16 | $111.31 | Oracle Corporation, Q2 FY2024 results | 2.00 | -1.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +47.1% | +7.7pp | +85.1% | ✗ |
+| 2024-02-23 | $111.95 | Oracle Corporation, Q2 FY2024 results | 2.00 | -1.81 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.4% | -7.8pp | +83.5% | ✓ |
+| 2024-03-01 | $113.78 | Oracle Corporation, Q2 FY2024 results | 2.00 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.0% | -5.6pp | +80.4% | ✓ |
+| 2024-03-08 | $112.42 | Oracle Corporation, Q2 FY2024 results | 2.00 | -1.81 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.3% | +5.1pp | +82.5% | ✗ |
+| 2024-03-13 | $125.52 | Oracle Corporation, Q3 FY2024 results | 2.00 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.4% | -4.7pp | +63.4% | ✓ |
+| 2024-03-22 | $127.79 | Oracle Corporation, Q3 FY2024 results | 2.00 | -2.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.9% | -7.3pp | +60.7% | ✓ |
+| 2024-03-28 | $125.61 | Oracle Corporation, Q3 FY2024 results | 2.00 | -2.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.1% | -10.0pp | +63.4% | ✓ |
+| 2024-04-05 | $124.90 | Oracle Corporation, Q3 FY2024 results | 2.00 | -2.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.1% | -9.2pp | +64.6% | ✓ |
+| 2024-04-12 | $121.11 | Oracle Corporation, Q3 FY2024 results | 2.00 | -1.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.1% | -18.8pp | +70.0% | ✓ |
+| 2024-04-19 | $114.88 | Oracle Corporation, Q3 FY2024 results | 2.00 | -1.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +55.6% | +9.3pp | +79.6% | ✗ |
+| 2024-04-26 | $117.21 | Oracle Corporation, Q3 FY2024 results | 2.00 | -1.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +51.0% | +7.7pp | +76.8% | ✗ |
+| 2024-05-03 | $115.80 | Oracle Corporation, Q3 FY2024 results | 2.00 | -1.76 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +51.6% | +7.8pp | +79.4% | ✗ |
+| 2024-05-10 | $116.67 | Oracle Corporation, Q3 FY2024 results | 2.00 | -1.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +71.1% | +26.7pp | +78.7% | ✗ |
+| 2024-05-17 | $123.50 | Oracle Corporation, Q3 FY2024 results | 2.00 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +59.2% | +16.9pp | +69.3% | ✗ |
+| 2024-05-24 | $122.91 | Oracle Corporation, Q3 FY2024 results | 2.00 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +59.3% | +15.7pp | +70.6% | ✗ |
+| 2024-05-31 | $117.19 | Oracle Corporation, Q3 FY2024 results | 2.00 | -1.77 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +95.8% | +49.6pp | +79.5% | ✗ |
+| 2024-06-07 | $125.92 | Oracle Corporation, Q3 FY2024 results | 2.00 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +72.6% | +31.8pp | +68.1% | ✗ |
+| 2024-06-13 | $139.85 | Oracle Corporation, Q4 and full-year FY2024 results | 2.00 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +34.3% | -5.1pp | +51.5% | ✗ |
+| 2024-06-21 | $141.50 | Oracle Corporation, Q4 and full-year FY2024 results | 2.00 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +32.9% | -7.0pp | +49.5% | ✗ |
+| 2024-06-28 | $141.20 | Oracle Corporation, Q4 and full-year FY2024 results | 2.00 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.8% | -28.8pp | +49.0% | ✓ |
+| 2024-07-05 | $144.83 | Oracle Corporation, Q4 and full-year FY2024 results | 2.00 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.6% | -37.5pp | +44.4% | ✓ |
+| 2024-07-12 | $144.77 | Oracle Corporation, Q4 and full-year FY2024 results | 2.00 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.2% | -37.7pp | +43.2% | ✓ |
+| 2024-07-19 | $138.56 | Oracle Corporation, Q4 and full-year FY2024 results | 2.00 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.0% | -44.1pp | +48.0% | ✓ |
+| 2024-07-26 | $139.01 | Oracle Corporation, Q4 and full-year FY2024 results | 2.00 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.5% | -53.0pp | +45.8% | ✓ |
+| 2024-08-02 | $133.28 | Oracle Corporation, Q4 and full-year FY2024 results | 2.00 | -1.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.3% | -42.6pp | +50.2% | ✓ |
+| 2024-08-09 | $132.06 | Oracle Corporation, Q4 and full-year FY2024 results | 2.00 | -1.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.2% | -33.6pp | +49.9% | ✓ |
+| 2024-08-16 | $137.47 | Oracle Corporation, Q4 and full-year FY2024 results | 2.00 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.3% | -30.4pp | +42.6% | ✓ |
+| 2024-08-23 | $139.19 | Oracle Corporation, Q4 and full-year FY2024 results | 2.00 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.0% | -30.9pp | +39.5% | ✓ |
+| 2024-08-30 | $141.29 | Oracle Corporation, Q4 and full-year FY2024 results | 2.00 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.5% | -29.6pp | +36.2% | ✓ |
+| 2024-09-06 | $141.81 | Oracle Corporation, Q4 and full-year FY2024 results | 2.00 | -1.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.6% | -30.6pp | +34.7% | ✓ |
+| 2024-09-11 | $157.18 | Oracle Corporation, Q1 FY2025 results | 2.00 | -1.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.0% | -42.5pp | +20.3% | ✓ |
+| 2024-09-20 | $168.00 | Oracle Corporation, Q1 FY2025 results | 2.00 | -1.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.9% | -46.5pp | +10.4% | ✓ |
+| 2024-09-27 | $168.74 | Oracle Corporation, Q1 FY2025 results | 2.00 | -1.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -16.5% | -54.1pp | +8.0% | ✓ |
+| 2024-10-04 | $170.86 | Oracle Corporation, Q1 FY2025 results | 2.00 | -1.86 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.5% | -51.4pp | +5.0% | ✓ |
+| 2024-10-11 | $175.77 | Oracle Corporation, Q1 FY2025 results | 2.00 | -1.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.3% | -54.2pp | +0.3% | ✓ |
+| 2024-10-18 | $174.69 | Oracle Corporation, Q1 FY2025 results | 2.00 | -1.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -24.4% | -57.5pp | -1.0% | ✓ |
+| 2024-10-25 | $173.52 | Oracle Corporation, Q1 FY2025 results | 2.00 | -1.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -25.0% | -58.9pp | -2.0% | ✓ |
+| 2024-11-01 | $170.02 | Oracle Corporation, Q1 FY2025 results | 2.00 | -1.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -20.9% | -55.8pp | -1.6% | ✓ |
+| 2024-11-08 | $189.25 | Oracle Corporation, Q1 FY2025 results | 2.00 | -2.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -36.6% | -62.0pp | -13.0% | ✓ |
+| 2024-11-15 | $183.74 | Oracle Corporation, Q1 FY2025 results | 2.00 | -2.04 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -29.7% | -61.0pp | -11.5% | ✓ |
+| 2024-11-22 | $192.29 | Oracle Corporation, Q1 FY2025 results | 2.00 | -2.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -45.3% | -63.7pp | -16.5% | ✓ |
+| 2024-11-29 | $184.84 | Oracle Corporation, Q1 FY2025 results | 2.00 | -2.04 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -39.9% | -63.3pp | -13.9% | ✓ |
+| 2024-12-06 | $191.69 | Oracle Corporation, Q1 FY2025 results | 2.00 | -2.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -47.1% | -69.3pp | -18.1% | ✓ |
+| 2024-12-11 | $178.58 | Oracle Corporation, Q2 FY2025 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -43.4% | -61.9pp | -13.3% | ✓ |
+| 2024-12-20 | $169.66 | Oracle Corporation, Q2 FY2025 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -26.7% | -52.3pp | -9.6% | ✓ |
+| 2024-12-27 | $168.96 | Oracle Corporation, Q2 FY2025 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -9.9% | - |
+| 2025-01-03 | $166.32 | Oracle Corporation, Q2 FY2025 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -8.9% | - |
+| 2025-01-10 | $154.50 | Oracle Corporation, Q2 FY2025 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -2.5% | - |
+| 2025-01-17 | $161.03 | Oracle Corporation, Q2 FY2025 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -7.1% | - |
+| 2025-01-24 | $183.60 | Oracle Corporation, Q2 FY2025 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -18.8% | - |
+| 2025-01-31 | $170.06 | Oracle Corporation, Q2 FY2025 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -12.6% | - |
+| 2025-02-07 | $174.46 | Oracle Corporation, Q2 FY2025 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -14.8% | - |
+| 2025-02-14 | $174.16 | Oracle Corporation, Q2 FY2025 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -14.8% | - |
+| 2025-02-21 | $167.81 | Oracle Corporation, Q2 FY2025 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -11.6% | - |
+| 2025-02-28 | $166.06 | Oracle Corporation, Q2 FY2025 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -10.7% | - |
+| 2025-03-07 | $155.16 | Oracle Corporation, Q2 FY2025 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -4.4% | - |
+| 2025-03-12 | $150.89 | Oracle Corporation, Q3 FY2025 results | 2.00 | -1.88 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -1.8% | - |
+| 2025-03-21 | $152.23 | Oracle Corporation, Q3 FY2025 results | 2.00 | -1.88 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -2.8% | - |
+| 2025-03-28 | $140.87 | Oracle Corporation, Q3 FY2025 results | 2.00 | -1.67 | 15.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +5.1% | - |
+| 2025-04-04 | $128.27 | Oracle Corporation, Q3 FY2025 results | 2.00 | -1.43 | 5.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +15.4% | - |
+| 2025-04-11 | $132.35 | Oracle Corporation, Q3 FY2025 results | 2.00 | -1.50 | 6.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +12.0% | - |
+| 2025-04-17 | $128.62 | Oracle Corporation, Q3 FY2025 results | 2.00 | -1.43 | 5.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +14.8% | - |
+| 2025-04-25 | $138.49 | Oracle Corporation, Q3 FY2025 results | 2.00 | -1.62 | 11.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +5.9% | - |
+| 2025-05-02 | $150.73 | Oracle Corporation, Q3 FY2025 results | 2.00 | -1.88 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -3.1% | - |
+| 2025-05-09 | $150.34 | Oracle Corporation, Q3 FY2025 results | 2.00 | -1.88 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -3.7% | - |
+| 2025-05-16 | $160.49 | Oracle Corporation, Q3 FY2025 results | 2.00 | -1.86 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -10.8% | - |
+| 2025-05-23 | $155.97 | Oracle Corporation, Q3 FY2025 results | 2.00 | -1.86 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -9.2% | - |
+| 2025-05-30 | $165.53 | Oracle Corporation, Q3 FY2025 results | 2.00 | -1.86 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -15.4% | - |
+| 2025-06-06 | $174.02 | Oracle Corporation, Q3 FY2025 results | 2.00 | -1.88 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -21.5% | - |
+| 2025-06-13 | $215.22 | Oracle Corporation, Q4 and full-year FY2025 results | 1.85 | -2.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -37.6% | - |
+| 2025-06-20 | $205.17 | Oracle Corporation, Q4 and full-year FY2025 results | 1.85 | -2.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -35.3% | - |
+| 2025-06-27 | $210.24 | Oracle Corporation, Q4 and full-year FY2025 results | 1.85 | -2.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -37.4% | - |
+| 2025-07-03 | $237.32 | Oracle Corporation, Q4 and full-year FY2025 results | 1.85 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -44.7% | - |
+| 2025-07-11 | $230.56 | Oracle Corporation, Q4 and full-year FY2025 results | 1.85 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -43.3% | - |
+| 2025-07-18 | $245.45 | Oracle Corporation, Q4 and full-year FY2025 results | 1.85 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -46.7% | - |
+| 2025-07-25 | $245.12 | Oracle Corporation, Q4 and full-year FY2025 results | 1.85 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -46.5% | - |
+| 2025-08-01 | $244.42 | Oracle Corporation, Q4 and full-year FY2025 results | 1.85 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -46.2% | - |
+| 2025-08-08 | $250.05 | Oracle Corporation, Q4 and full-year FY2025 results | 1.85 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -47.6% | - |
+| 2025-08-15 | $248.28 | Oracle Corporation, Q4 and full-year FY2025 results | 1.85 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -47.7% | - |
+| 2025-08-22 | $236.37 | Oracle Corporation, Q4 and full-year FY2025 results | 1.85 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -45.4% | - |
+| 2025-08-29 | $226.13 | Oracle Corporation, Q4 and full-year FY2025 results | 1.85 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -43.5% | - |
+| 2025-09-05 | $232.80 | Oracle Corporation, Q4 and full-year FY2025 results | 1.85 | -2.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -45.7% | - |
+| 2025-09-11 | $307.86 | Oracle Corporation, Q1 FY2026 results | 2.00 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -59.5% | - |
+| 2025-09-19 | $308.66 | Oracle Corporation, Q1 FY2026 results | 2.00 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -60.1% | - |
+| 2025-09-26 | $283.46 | Oracle Corporation, Q1 FY2026 results | 2.00 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -57.2% | - |
+| 2025-10-03 | $286.14 | Oracle Corporation, Q1 FY2026 results | 2.00 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -58.1% | - |
+| 2025-10-10 | $292.96 | Oracle Corporation, Q1 FY2026 results | 2.00 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -59.7% | - |
+| 2025-10-17 | $291.31 | Oracle Corporation, Q1 FY2026 results | 2.00 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -60.1% | - |
+| 2025-10-24 | $283.33 | Oracle Corporation, Q1 FY2026 results | 2.00 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -59.5% | - |
+| 2025-10-31 | $262.61 | Oracle Corporation, Q1 FY2026 results | 2.00 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -57.3% | - |
+| 2025-11-07 | $239.26 | Oracle Corporation, Q1 FY2026 results | 2.00 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -53.7% | - |
+| 2025-11-14 | $222.85 | Oracle Corporation, Q1 FY2026 results | 2.00 | -1.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -51.3% | - |
+| 2025-11-21 | $198.76 | Oracle Corporation, Q1 FY2026 results | 2.00 | -1.87 | 80.70x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -45.8% | - |
+| 2025-11-28 | $201.95 | Oracle Corporation, Q1 FY2026 results | 2.00 | -1.87 | 3679.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -46.8% | - |
+| 2025-12-05 | $217.58 | Oracle Corporation, Q1 FY2026 results | 2.00 | -1.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -50.4% | - |
+| 2025-12-12 | $189.97 | Oracle Corporation, Q2 FY2026 results | 2.00 | -1.87 | 14.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -39.7% | - |
+| 2025-12-19 | $191.97 | Oracle Corporation, Q2 FY2026 results | 2.00 | -1.87 | 17.34x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -38.0% | - |
+| 2025-12-26 | $197.99 | Oracle Corporation, Q2 FY2026 results | 2.00 | -1.87 | 44.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $195.71 | Oracle Corporation, Q2 FY2026 results | 2.00 | -1.87 | 21.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $198.52 | Oracle Corporation, Q2 FY2026 results | 2.00 | -1.87 | 32.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $191.09 | Oracle Corporation, Q2 FY2026 results | 2.00 | -1.87 | 13.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $177.16 | Oracle Corporation, Q2 FY2026 results | 2.00 | -1.59 | 5.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $164.58 | Oracle Corporation, Q2 FY2026 results | 2.00 | -1.36 | 3.63x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $142.82 | Oracle Corporation, Q2 FY2026 results | 2.00 | -0.69 | 2.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-02-13 | $160.14 | Oracle Corporation, Q2 FY2026 results | 2.00 | -1.26 | 3.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $148.08 | Oracle Corporation, Q2 FY2026 results | 2.00 | -0.94 | 2.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $145.40 | Oracle Corporation, Q2 FY2026 results | 2.00 | -0.71 | 2.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-03-06 | $152.96 | Oracle Corporation, Q2 FY2026 results | 2.00 | -1.07 | 2.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-12 | $159.16 | Oracle Corporation, Q3 FY2026 results | 2.35 | -0.68 | 2.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $149.68 | Oracle Corporation, Q3 FY2026 results | 2.35 | -0.38 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $139.66 | Oracle Corporation, Q3 FY2026 results | 2.35 | -0.07 | 1.48x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-04-02 | $146.38 | Oracle Corporation, Q3 FY2026 results | 2.35 | -0.20 | 1.70x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-04-10 | $138.09 | Oracle Corporation, Q3 FY2026 results | 2.35 | -0.02 | 1.43x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-04-17 | $175.06 | Oracle Corporation, Q3 FY2026 results | 2.35 | -1.07 | 3.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $173.28 | Oracle Corporation, Q3 FY2026 results | 2.35 | -1.03 | 3.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-01 | $171.83 | Oracle Corporation, Q3 FY2026 results | 2.35 | -0.99 | 3.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $195.95 | Oracle Corporation, Q3 FY2026 results | 2.35 | -1.68 | 6.58x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $192.95 | Oracle Corporation, Q3 FY2026 results | 2.35 | -1.68 | 5.63x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $192.08 | Oracle Corporation, Q3 FY2026 results | 2.35 | -1.47 | 5.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $225.78 | Oracle Corporation, Q3 FY2026 results | 2.35 | -1.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $213.68 | Oracle Corporation, Q3 FY2026 results | 2.35 | -1.50 | 17.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $184.13 | Oracle Corporation, Q4 and full-year FY2026 results | 2.35 | +0.31 | 1.05x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-06-18 | $184.29 | Oracle Corporation, Q4 and full-year FY2026 results | 2.35 | +0.31 | 1.06x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-06-26 | $148.53 | Oracle Corporation, Q4 and full-year FY2026 results | 2.35 | +0.74 | 0.66x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-07-02 | $140.27 | Oracle Corporation, Q4 and full-year FY2026 results | 2.35 | +0.81 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-07-10 | $140.64 | Oracle Corporation, Q4 and full-year FY2026 results | 2.35 | +0.80 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-07-17 | $126.41 | Oracle Corporation, Q4 and full-year FY2026 results | 2.35 | +1.00 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-24 | $114.99 | Oracle Corporation, Q4 and full-year FY2026 results | 2.35 | +1.08 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-31 | $129.87 | Oracle Corporation, Q4 and full-year FY2026 results | 2.35 | +0.98 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-07 | $147.02 | Oracle Corporation, Q4 and full-year FY2026 results | 2.35 | +0.75 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-14 | $150.52 | Oracle Corporation, Q4 and full-year FY2026 results | 2.35 | +0.73 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-21 | $146.47 | Oracle Corporation, Q4 and full-year FY2026 results | 2.35 | +0.75 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-28 | $150.85 | Oracle Corporation, Q4 and full-year FY2026 results | 2.35 | +0.73 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-04 | $158.78 | Oracle Corporation, Q4 and full-year FY2026 results | 2.35 | +0.66 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-11 | $150.28 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.24 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-18 | $147.61 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.25 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-25 | $137.10 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.44 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-02 | $142.30 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.30 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-09 | $141.40 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.30 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-16 | $128.23 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.50 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-23 | $126.16 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.51 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-30 | $130.67 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.48 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-06 | $116.10 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.58 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-13 | $125.35 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.51 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-20 | $101.19 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.73 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $107.13 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.65 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $97.52 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.97 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $97.18 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.97 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-16 | $112.42 | Oracle Corporation, Q2 FY2027 results | 2.85 | +1.72 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
