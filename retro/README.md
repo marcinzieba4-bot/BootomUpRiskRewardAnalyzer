@@ -106041,7 +106041,7 @@ python3 retro/tools/controls.py RHM 2018-01-01 2019-12-31; python3 retro/tools/c
 PART=0/4 python3 retro/generators/rhm/sens_rhm_2018.py SCRATCH        # the calls below, offline
 python3 retro/tools/leak_scan.py RHM --show 9999; python3 retro/tools/forward_refs.py RHM      # 7 hits, all of the earlier ranges (a day's own close or low); 2 references, the company's own targets for 2025
 python3 -I retro/tools/docs_corpus.py RHM DIR CORPUS; python3 -I retro/tools/selftext.py RHM --filings CORPUS --allow RM "For Automotive"      # 1 miss: a word the report hyphenates at a line end
-for c in CUTOFFS; do python3 retro/tools/firewall.py $c RHM; done     # @FIREWALL@
+for c in CUTOFFS; do python3 retro/tools/firewall.py $c RHM; done     # 31 cutoffs (first day, every source date, EV and CRYPTO, the end): 0 files changed; run in three separate copies of the checkout
 python3 retro/generators/rhm/findings_tables.py 2018,2019,2020,2021   # hindsight tables of FINDINGS.md
 ```
 
