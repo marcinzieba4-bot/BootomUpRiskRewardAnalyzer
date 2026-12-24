@@ -14,10 +14,13 @@ The method r2 inputs (decided before any ASML model was built; retro/README.md, 
   - current-year EPS: no report guides it, so the last full year's stands (the rollover rule); a Q4 release extends the history,
   - forward sales growth: the outlook for the next quarter's net sales as a level in euros against the year-ago quarter (the NVDA level rule); else
     the year's net sales given as a growth rate; else the latest quarter's growth (the UNP rule). A one-sided bound ("above EUR 500 million") gives
-    no figure and ends the quarter's earlier outlook (the SAP and CAT rule). Shipments, selling prices and gross margins guided are words,
+    no figure and ends the quarter's earlier outlook (the SAP and CAT rule). Shipments, selling prices and gross margins guided are words.
+    A one-sided bound given beside a figure for the whole year leaves the year's figure (Q4 2011),
   - margins: the company's own without a one-off charge where a release gives them (the ACN rule); no margin step, as no outlook gives a year's margin,
   - dividend: the latest rate a report states, from the release that proposes it,
-  - prices: 'price_series_fix' undoes the vendor's factor for the exchange of nine shares for eight of 2007-10-01, for which no EPS was restated.
+  - a loss year that is the latest (FY2009) leaves the history and the P/E window alone (the XOM FY2020 rule); the EPS of the year before it stands,
+  - prices: 'price_series_fix' undoes the vendor's factor for the exchange of nine shares for eight of 2007-10-01, for which no EPS was restated;
+    'later_price_series_fixes' does the same for 77 for 100 on 2012-11-26, from that day.
 The kind is CYCLICAL on each 20-F's own words (label only). OFFSHORE is scoped to IT services; a later theme needs its reading first ('theme_reads').
 Events, changes of name, excluded years without a text and any other factor in the price data are refused until their encoding is decided.
 
@@ -26,6 +29,7 @@ hour is unknown, so no model may be dated on the day of one.
 
 Usage
   python3 retro/build_asml.py --weekly 2008-01-01 2009-12-31      # 105 dates
+  python3 retro/build_asml.py --weekly 2010-01-04 2013-12-31      # 209 dates
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ASML/20*/ --no-index
 """
 import argparse
@@ -53,7 +57,7 @@ ENGINE_THRESHOLDS = {"revenue": (-111, -41, 30, 76), "gross_margin": (-8040, -39
 RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (1, True), "inventory_gap": (1, True),
                "op_margin": (10, False)}           # (rounding unit, lower is better)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "quote", "display", "level_m", "prior_sales_m", "prior_source", "prior_label", "yoy_pct",
-              "fy_growth_pct", "bound"}
+              "fy_growth_pct", "bound", "fy_level_m", "fy_prior_sales_m"}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "raw", "sales_b", "sales_pct", "seq_pct", "gross_margin", "gross_margin_bp", "op_margin",
               "op_margin_bp", "opex_pct", "opex_gap_pp", "inventory_b", "inventory_pct", "inventory_gap_pp", "eps_q", "eps_q_prior", "sales_note", "margin_note",
               "inventory_note", "eps_note", "activity_note", "diluted_shares_m", "cash_text", "debt_note", "next_print", "cash_return_text", "note", "outlook",
@@ -110,7 +114,8 @@ def check_print(p):
     pct = lambda a, b: (b / a - 1) * 100
     r1 = lambda x: round(x + 0.0, 1)
     gm, om = (r.get(k + "_ex", r[x] / r["sales_k"] * 100) for k, x in (("gross_margin", "gross_profit_k"), ("op_margin", "op_income_k")))
-    gm0, om0 = r["gross_profit_prior_k"] / r["sales_prior_k"] * 100, r["op_income_prior_k"] / r["sales_prior_k"] * 100
+    # the year-ago quarter's margins, on the basis its own print was given (without a one-off charge the company stripped out)
+    gm0, om0 = (r.get(k + "_prior_ex", r[x] / r["sales_prior_k"] * 100) for k, x in (("gross_margin", "gross_profit_prior_k"), ("op_margin", "op_income_prior_k")))
     ox, g = pct(r["rd_prior_k"] + r["sga_prior_k"], r["rd_k"] + r["sga_k"]), pct(r["sales_prior_k"], r["sales_k"])
     inv = pct(r["inventory_prior_m"], r["inventory_m"])
     want = dict(sales_pct=r1(g), seq_pct=r1(pct(r["sales_prev_q_m"], r["sales_m"])), gross_margin=round(gm, 2), gross_margin_bp=r1((gm - gm0) * 100), op_margin=round(om, 2),
@@ -131,6 +136,8 @@ def check_guide(g):
         assert g["level_m"][0] <= g["level_m"][1] and [round((x / g["prior_sales_m"] - 1) * 100 + 0.0, 1) for x in g["level_m"]] == g["yoy_pct"], (g["doc"], "yoy")
     if "fy_growth_pct" in g:
         assert g["fy_growth_pct"][0] <= g["fy_growth_pct"][1], g["doc"]
+    if "fy_level_m" in g:                          # a year's net sales as a level: growth on the year before
+        assert [round((x / g["fy_prior_sales_m"] - 1) * 100 + 0.0, 1) for x in g["fy_level_m"]] == g["fy_growth_pct"], (g["doc"], "year")
 
 
 def _range(v):
@@ -142,16 +149,21 @@ def _eur_b(x):
     return f"€{x:.3f}B" if x >= 0 else f"€({-x:.3f})B"
 
 
+def price_fixes(facts, as_of):
+    """The exchanges of shares in effect on AS_OF for which the company restated no EPS or price."""
+    return [f for f in [facts["price_series_fix"]] + facts.get("later_price_series_fixes", []) if f["before"] <= as_of]
+
+
 def as_traded(raw, facts, as_of):
     """The vendor's series on AS_OF's share basis, and the days before an exchange of shares for which no EPS was restated back on the price as traded."""
     chart = retro_tool.chart(SYMBOL)
     fx = retro_tool.split_factor(chart, as_of)
     booked = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat() for v in chart.get("events", {}).get("splits", {}).values()}
-    fix = facts["price_series_fix"]
-    assert {d for d in booked if "2003-12-31" < d <= as_of} == {fix["before"]}, (as_of, "a factor in the price data without an encoding")
-    assert facts["sources"][fix["source"]]["published"] <= as_of
-    k = fix["factor"][0] / fix["factor"][1]
-    px = {d: tuple(v * fx * (k if d < fix["before"] else 1) for v in hlc) for d, hlc in raw.items() if d <= as_of}
+    fixes = price_fixes(facts, as_of)
+    assert {d for d in booked if "2003-12-31" < d <= as_of} == {f["before"] for f in fixes}, (as_of, "a factor in the price data without an encoding")
+    assert all(facts["sources"][f["source"]]["published"] <= as_of for f in fixes)
+    k = lambda d: math.prod(f["factor"][0] / f["factor"][1] for f in fixes if d < f["before"])
+    px = {d: tuple(v * fx * k(d) for v in hlc) for d, hlc in raw.items() if d <= as_of}
     for y, v in facts["price_basis"]["high_low"].items():          # the highest and lowest close of each full year a public 20-F prints, to the cent
         if len(y) == 4 and facts["sources"][v["source"]]["published"] <= as_of:
             z = [x[2] for d, x in px.items() if d[:4] == y]
@@ -234,11 +246,15 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text = f"{next_q} outlook ({g['doc']}): '{g['quote']}' Against {g['prior_label']}'s €{g['prior_sales_m']:,.1f}M: {_range(fwd)} YoY{disp}; {none_fy}"
         cat3 = f"(3) The {next_q} outlook — net sales of {lvl} ({_range(fwd)} YoY), one quarter only"
         guide_ids.append(g["prior_source"])
-    elif year_g and not (g and "bound" in g):
+    elif year_g and not (g and "bound" in g and year_g[-1]["published"] < g["published"]):      # a one-sided bound ends an older outlook, not the year's beside it
         x = year_g[-1]
         fwd, basis = list(x["fy_growth_pct"]), "no outlook for the next quarter's net sales: the year's, as a growth rate"
         fwd_label, fwd_short, fwd_period = f"FY{cur_fy % 100:02d} net sales outlook ({x['doc']})", f"FY{cur_fy % 100:02d} sales outlook", f"FY{cur_fy % 100:02d}"
         guide_text = f"FY{cur_fy % 100:02d} outlook ({x['doc']}): '{x['quote']}', read as {_range(fwd)}{disp}; {none_fy}"
+        if g and "bound" in g:
+            basis = "the outlook for the next quarter's net sales is one-sided, so no figure: the year's net sales, given beside it, as growth on the year before"
+            guide_text = (f"FY{cur_fy % 100:02d} outlook ({x['doc']}): '{x['quote']}' Against FY{(cur_fy - 1) % 100:02d}'s €{x['fy_prior_sales_m']:,.1f}M: {_range(fwd)}; "
+                          f"{next_q} outlook: '{g['quote']}' (one-sided, so no figure){disp}; {none_fy}")
         cat3 = f"(3) The FY{cur_fy % 100:02d} outlook — net sales {_range(fwd)}, and new orders to fill the backlog"
         guide_ids.append(x["source"])
     else:
@@ -305,12 +321,14 @@ def build(as_of, facts, raw, spx, engine, out):
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
     company, exchange, symbol = h["company"], h["exchange"], h["symbol"]
-    fix = facts["price_series_fix"]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + [n["source"] for n in notes] + [d["source"] for d in divs[-1:]] + [fix["source"]])
+    fixes = price_fixes(facts, as_of)
+    undone = (f"the exchange of shares of {fixes[0]['before']} undone on the days before it" if len(fixes) == 1 else
+              f"the exchanges of shares of {' and '.join(f['before'] for f in fixes)} undone on the days before each")
+    ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + [n["source"] for n in notes] + [d["source"] for d in divs[-1:]] + [f["source"] for f in fixes])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {SYMBOL} and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
-                    "supports": f"close €{close:.2f} as traded on AS_OF (the exchange of shares of {fix['before']} undone on the days before it), 52-week range, realized vol, beta, the {window_label} P/E "
+                    "supports": f"close €{close:.2f} as traded on AS_OF ({undone}), 52-week range, realized vol, beta, the {window_label} P/E "
                                 f"distribution from {window[0]}"})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])

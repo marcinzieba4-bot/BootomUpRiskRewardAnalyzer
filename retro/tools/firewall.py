@@ -10011,13 +10011,15 @@ try:
         f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]
         for q in sorted({g["quarter"] for g in f["guides"]} | {nxt_}):
             for form in ({}, {"bound": True}, {"fy_growth_pct": [-99, -98]},
-                         {"level_m": [10, 20], "prior_label": "PLANTED", "prior_sales_m": 1000.0, "prior_source": last["source"], "yoy_pct": [-99.0, -98.0]}):
+                         {"level_m": [10, 20], "prior_label": "PLANTED", "prior_sales_m": 1000.0, "prior_source": last["source"], "yoy_pct": [-99.0, -98.0]},
+                         {"fy_level_m": [10, 20], "fy_prior_sales_m": 1000.0, "fy_growth_pct": [-99.0, -98.0]}):
                 f["guides"].append({"fy": 2000 + int(q[-2:]), "published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "quote": "PLANTED", "display": "PLANTED", **form})
         f["dividends"].append({"published": later, "source": last["source"], "annual": 9.99, "note": "PLANTED"})
         for t_ in ("history", "action"):
             f["notes"].append({"published": later, "source": last["source"], "topic": t_, "text": "PLANTED"})
         for k_ in ("events", "company_names"):
             f[k_].append({"published": later, "source": last["source"], "name": "PLANTED", "note": "PLANTED"})
+        f.setdefault("later_price_series_fixes", []).append({"before": later, "factor": [1, 9], "source": last["source"], "why": "PLANTED"})      # (ASML 2010-2013)
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "pe_window_start")})
         v.update(kind="DURABLE", prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_gross_margin=1.0, prev_fy_sales_growth=-99.0, tax_rate=0.99, fcf_b=-99.0, dividend_annual=9.99,
                  groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"},
