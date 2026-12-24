@@ -18,8 +18,9 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 | PANW | 2008-2026 | session_01XUZFMmUqWytSpDvCH2CZXr | 12-24 10:06 | running |
 | SAP | 2008-2009 | session_01XUZFMiycoezpBaq5d9PJjC | 12-24 10:06 | running |
 | CSCO | 2008-2009 | session_01XUZFMi8ruJZHDKFUdKiEkK | 12-24 10:06 | running |
-| NOW | 2008-2021 | session_01XUZFMkyiZUnab7ScbkTahm | 12-24 10:06 | running |
+| NOW | 2008-2021 | session_01XUZFMkyiZUnab7ScbkTahm | 12-24 10:06 | running; builds 2012-06-29 to 2017-12-29 |
 | INTU | 2008-2009 | session_01XUZFMmbsw2t18Qo54Dgthm | 12-24 10:06 | running |
 
 ## Decisions given to sessions
 
+- 2026-12-24, NOW: the year to June 2011 (diluted $0.08, audited, in the S-1/A) is a usable year, so dates run from the listing, 2012-06-29; the first session builds to 2017-12-29 and 2018-2021 is a session of its own. The coordinating session checked the rules text: the mirror test speaks of listed one-off benefits, and accounting changes (ASU 2009-13, +$6.39M of revenue in that year) stay in. Every date to 2017 rests on that one year: tell the owner.
