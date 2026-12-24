@@ -103629,6 +103629,8 @@ each. The first run stopped the build: the builder's own check of the split reco
 `STOP`. Watch for: 2008 and 2007 restated for the 2009 standards; 1999 leaving the ten years with the FY2009 figures (BULL and XBULL lose their trough); discontinued operations and the segments joined in 2011; "net income attributable to common shareowners"; the themes live from 2012.
 Yahoo's one later factor belongs to the 2018-2021 session: `YAHOO_FACTORS` holds it, and the builder must split it into its two distributions there.
 
+The hindsight results are in `staging/retrospective/RTX/FINDINGS.md`: hypotheses, never inputs.
+
 <!-- end of RTX -->
 
 ## SIE (Siemens Aktiengesellschaft): the hundred-and-sixty-first ticker, in staging
