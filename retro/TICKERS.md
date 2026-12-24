@@ -6036,6 +6036,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   guide's midpoint for FY2022 is the current EPS ($2.78, $2.83; `fy_guides`). ASC 606 without restated years; the video software business (sold 2018-10-28) as published; FY2021 has 53 weeks.
   Dividends $0.33, $0.35, $0.36, $0.37 from each Q2 release. EV and CRYPTO out of scope. RICH 193, FAIR 16; AVOID 193, WATCHLIST 14, ACCUMULATE 2; the signals at BEAR move 16 classes, a
   five-year window 11, the quarters' margin guides read as a step 18. Next: the Q2 FY22 release (February 2022), source ids from CSC96.
+  2022-2026 (259 dates, 2022-01-07 to 2026-12-18, none refused; README "CSCO 2022-2026"): GAAP EPS $2.82, $3.07, $2.54, $2.55, $3.33, every year kept. Every release guides the next quarter's revenue (BASE; dollars from
+  August 2023, read on the reported year-ago quarter) and the year's GAAP EPS (its midpoint is the current EPS; $4.41 for FY27). The FY2025 10-K revises the Q4 FY25 release ($2.61 to $2.55): the print is `restated` from
+  2025-09-04. Splunk (closed 2024-03-18) as published. Dividends $0.38 to $0.42 from each Q2 release. GENAI and GLP1 out of scope (text only). RICH 208, FAIR 50, CHEAP 1; AVOID 188, WATCHLIST 45, ACCUMULATE 26; on the last
+  date RICH and AVOID. A five-year window moves 88 classes, non-GAAP EPS 73, the quarters' margin guides as a step 68, the signals at BEAR 51. Source ids to CSC120; next print Q2 FY27 (February 2027).
 <!-- CSCO notes end -->
 <!-- NOW notes start -->
   NOW (ServiceNow, Inc., NYSE: NOW, CIK 1373715), the hundred-and-seventy-third ticker: 2008-2017, 288 dates built (2012-06-29 to 2017-12-29), 234

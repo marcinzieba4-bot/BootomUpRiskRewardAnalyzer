@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $60.46 | Cisco Q1 fiscal 2022 results | 2.30 | -1.48 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.5% | -17.3pp | -16.2% | ✓ |
 | 2021-12-23 | $62.28 | Cisco Q1 fiscal 2022 results | 2.30 | -1.48 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.7% | -18.1pp | -18.5% | ✓ |
 | 2021-12-31 | $63.37 | Cisco Q1 fiscal 2022 results | 2.30 | -1.48 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.4% | -18.2pp | -19.9% | ✓ |
+| 2022-01-07 | $61.13 | Cisco Q1 fiscal 2022 results | 2.30 | -1.48 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.0% | -16.2pp | -16.9% | ✓ |
+| 2022-01-14 | $61.36 | Cisco Q1 fiscal 2022 results | 2.30 | -1.46 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.9% | -18.3pp | -17.1% | ✓ |
+| 2022-01-21 | $56.68 | Cisco Q1 fiscal 2022 results | 2.30 | -1.38 | 13.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.1% | -17.2pp | -10.2% | ✓ |
+| 2022-01-28 | $55.61 | Cisco Q1 fiscal 2022 results | 2.30 | -1.30 | 9.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.7% | -13.9pp | -8.3% | ✓ |
+| 2022-02-04 | $55.15 | Cisco Q1 fiscal 2022 results | 2.30 | -1.26 | 8.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.4% | -16.5pp | -7.5% | ✓ |
+| 2022-02-11 | $53.90 | Cisco Q1 fiscal 2022 results | 2.30 | -1.18 | 6.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.3% | -18.0pp | -5.2% | ✓ |
+| 2022-02-18 | $57.21 | Cisco Q2 fiscal 2022 results | 2.30 | -1.44 | 19.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.9% | -28.0pp | -10.7% | ✓ |
+| 2022-02-25 | $56.04 | Cisco Q2 fiscal 2022 results | 2.30 | -1.35 | 11.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.3% | -26.3pp | -8.8% | ✓ |
+| 2022-03-04 | $56.51 | Cisco Q2 fiscal 2022 results | 2.30 | -1.38 | 14.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.6% | -29.1pp | -9.6% | ✓ |
+| 2022-03-11 | $54.69 | Cisco Q2 fiscal 2022 results | 2.30 | -1.26 | 7.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.5% | -27.3pp | -6.6% | ✓ |
+| 2022-03-18 | $55.97 | Cisco Q2 fiscal 2022 results | 2.30 | -1.34 | 11.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.5% | -24.8pp | -8.7% | ✓ |
+| 2022-03-25 | $54.97 | Cisco Q2 fiscal 2022 results | 2.30 | -1.27 | 8.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.0% | -21.8pp | -7.1% | ✓ |
+| 2022-04-01 | $55.66 | Cisco Q2 fiscal 2022 results | 2.30 | -1.32 | 10.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.6% | -22.8pp | -8.3% | ✓ |
+| 2022-04-08 | $54.28 | Cisco Q2 fiscal 2022 results | 2.30 | -1.23 | 7.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.4% | -24.3pp | -6.1% | ✓ |
+| 2022-04-14 | $51.17 | Cisco Q2 fiscal 2022 results | 2.30 | -0.90 | 3.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.8% | -18.9pp | -0.4% | ✓ |
+| 2022-04-22 | $51.36 | Cisco Q2 fiscal 2022 results | 2.30 | -0.92 | 3.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.2% | -20.6pp | -0.8% | ✓ |
+| 2022-04-29 | $48.98 | Cisco Q2 fiscal 2022 results | 2.30 | -0.73 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +3.9% | -23.1pp | +4.1% | ✓ |
+| 2022-05-06 | $49.33 | Cisco Q2 fiscal 2022 results | 2.30 | -0.75 | 2.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.8% | -27.0pp | +3.3% | ✓ |
+| 2022-05-13 | $49.56 | Cisco Q2 fiscal 2022 results | 2.30 | -0.77 | 3.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.5% | -28.5pp | +2.9% | ✓ |
+| 2022-05-20 | $42.94 | Cisco Q3 fiscal 2022 results | 2.35 | -0.39 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +17.0% | -22.4pp | +18.8% | ✗ |
+| 2022-05-27 | $45.62 | Cisco Q3 fiscal 2022 results | 2.35 | -0.67 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.5% | -22.1pp | +11.8% | ✓ |
+| 2022-06-03 | $45.25 | Cisco Q3 fiscal 2022 results | 2.35 | -0.64 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +9.9% | -21.8pp | +12.5% | ✓ |
+| 2022-06-10 | $43.49 | Cisco Q3 fiscal 2022 results | 2.35 | -0.46 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.6% | -28.2pp | +16.9% | ✗ |
+| 2022-06-17 | $43.39 | Cisco Q3 fiscal 2022 results | 2.35 | -0.44 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.4% | -40.3pp | +16.9% | ✗ |
+| 2022-06-24 | $44.10 | Cisco Q3 fiscal 2022 results | 2.35 | -0.52 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +14.2% | -28.3pp | +14.9% | ✓ |
+| 2022-07-01 | $42.60 | Cisco Q3 fiscal 2022 results | 2.35 | -0.35 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +18.8% | -27.7pp | +18.8% | ✗ |
+| 2022-07-08 | $43.39 | Cisco Q3 fiscal 2022 results | 2.35 | -0.44 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.3% | -33.0pp | +16.4% | ✗ |
+| 2022-07-15 | $43.07 | Cisco Q3 fiscal 2022 results | 2.35 | -0.41 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +17.3% | -32.0pp | +17.1% | ✗ |
+| 2022-07-22 | $44.46 | Cisco Q3 fiscal 2022 results | 2.35 | -0.56 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +12.3% | -31.4pp | +13.2% | ✓ |
+| 2022-07-29 | $45.37 | Cisco Q3 fiscal 2022 results | 2.35 | -0.64 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.7% | -22.8pp | +10.7% | ✓ |
+| 2022-08-05 | $45.01 | Cisco Q3 fiscal 2022 results | 2.35 | -0.61 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.3% | -22.0pp | +11.4% | ✓ |
+| 2022-08-12 | $46.61 | Cisco Q3 fiscal 2022 results | 2.35 | -0.77 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +2.9% | -25.0pp | +7.2% | ✓ |
+| 2022-08-19 | $48.70 | Cisco Q4 fiscal 2022 results | 2.00 | -1.09 | 2.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.0% | -26.7pp | +2.3% | ✓ |
+| 2022-08-26 | $45.89 | Cisco Q4 fiscal 2022 results | 2.00 | -0.84 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.5% | -24.2pp | +8.4% | ✓ |
+| 2022-09-02 | $44.59 | Cisco Q4 fiscal 2022 results | 2.00 | -0.68 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +20.3% | -26.8pp | +11.3% | ✓ |
+| 2022-09-09 | $45.77 | Cisco Q4 fiscal 2022 results | 2.00 | -0.82 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +13.2% | -24.5pp | +8.1% | ✓ |
+| 2022-09-16 | $43.30 | Cisco Q4 fiscal 2022 results | 2.00 | -0.52 | 1.52x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +25.1% | -24.0pp | +14.0% | ✓ |
+| 2022-09-23 | $40.66 | Cisco Q4 fiscal 2022 results | 2.00 | -0.18 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.0% | -22.5pp | +21.2% | ✗ |
+| 2022-09-30 | $40.00 | Cisco Q4 fiscal 2022 results | 2.00 | -0.11 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +40.9% | -23.6pp | +23.2% | ✗ |
+| 2022-10-07 | $40.27 | Cisco Q4 fiscal 2022 results | 2.00 | -0.13 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +38.2% | -22.0pp | +22.3% | ✗ |
+| 2022-10-14 | $40.20 | Cisco Q4 fiscal 2022 results | 2.00 | -0.12 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +42.8% | -24.4pp | +22.5% | ✗ |
+| 2022-10-21 | $42.80 | Cisco Q4 fiscal 2022 results | 2.00 | -0.44 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +39.6% | -20.0pp | +15.2% | ✗ |
+| 2022-10-28 | $45.64 | Cisco Q4 fiscal 2022 results | 2.00 | -0.81 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.0% | -24.8pp | +8.2% | ✓ |
+| 2022-11-04 | $44.52 | Cisco Q4 fiscal 2022 results | 2.00 | -0.69 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +32.5% | -22.5pp | +11.0% | ✗ |
+| 2022-11-11 | $44.79 | Cisco Q4 fiscal 2022 results | 2.00 | -0.71 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.9% | -15.7pp | +10.6% | ✗ |
+| 2022-11-18 | $47.79 | Cisco Q1 fiscal 2023 results | 2.00 | -1.07 | 2.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.5% | -25.4pp | +3.9% | ✓ |
+| 2022-11-25 | $48.40 | Cisco Q1 fiscal 2023 results | 2.00 | -1.12 | 2.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.9% | -24.0pp | +3.0% | ✓ |
+| 2022-12-02 | $49.70 | Cisco Q1 fiscal 2023 results | 2.00 | -1.33 | 3.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.9% | -25.8pp | +0.7% | ✓ |
+| 2022-12-09 | $48.46 | Cisco Q1 fiscal 2023 results | 2.00 | -1.13 | 2.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.1% | -29.1pp | +3.8% | ✓ |
+| 2022-12-16 | $47.81 | Cisco Q1 fiscal 2023 results | 2.00 | -1.07 | 2.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.6% | -32.8pp | +5.5% | ✓ |
+| 2022-12-23 | $47.48 | Cisco Q1 fiscal 2023 results | 2.00 | -1.04 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.8% | -28.1pp | +6.6% | ✓ |
+| 2022-12-30 | $47.64 | Cisco Q1 fiscal 2023 results | 2.00 | -1.05 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.8% | -26.6pp | +6.6% | ✓ |
+| 2023-01-06 | $48.32 | Cisco Q1 fiscal 2023 results | 2.00 | -1.12 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.2% | -28.8pp | +5.4% | ✓ |
+| 2023-01-13 | $48.88 | Cisco Q1 fiscal 2023 results | 2.00 | -1.17 | 3.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.7% | -22.7pp | +4.4% | ✓ |
+| 2023-01-20 | $46.78 | Cisco Q1 fiscal 2023 results | 2.00 | -0.97 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.5% | -18.9pp | +9.4% | ✗ |
+| 2023-01-27 | $48.51 | Cisco Q1 fiscal 2023 results | 2.00 | -1.13 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.3% | -22.8pp | +5.9% | ✓ |
+| 2023-02-03 | $48.63 | Cisco Q1 fiscal 2023 results | 2.00 | -1.14 | 3.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.0% | -16.3pp | +6.0% | ✓ |
+| 2023-02-10 | $47.26 | Cisco Q1 fiscal 2023 results | 2.00 | -1.00 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +39.6% | -12.0pp | +9.6% | ✗ |
+| 2023-02-17 | $50.77 | Cisco Q2 fiscal 2023 results | 2.00 | -0.58 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +34.0% | -19.1pp | +2.5% | ✗ |
+| 2023-02-24 | $48.48 | Cisco Q2 fiscal 2023 results | 2.00 | -0.28 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +37.0% | -17.2pp | +8.0% | ✗ |
+| 2023-03-03 | $49.28 | Cisco Q2 fiscal 2023 results | 2.00 | -0.38 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +35.2% | -12.6pp | +6.9% | ✓ |
+| 2023-03-10 | $48.56 | Cisco Q2 fiscal 2023 results | 2.00 | -0.29 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +34.3% | -14.5pp | +9.0% | ✓ |
+| 2023-03-17 | $50.19 | Cisco Q2 fiscal 2023 results | 2.00 | -0.49 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.6% | -20.9pp | +5.9% | ✗ |
+| 2023-03-24 | $50.51 | Cisco Q2 fiscal 2023 results | 2.00 | -0.54 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +27.0% | -21.6pp | +5.7% | ✓ |
+| 2023-03-31 | $52.28 | Cisco Q2 fiscal 2023 results | 2.00 | -0.83 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +22.5% | -16.7pp | +2.5% | ✓ |
+| 2023-04-06 | $51.27 | Cisco Q2 fiscal 2023 results | 2.00 | -0.66 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +12.6% | -14.3pp | +4.9% | ✓ |
+| 2023-04-14 | $50.54 | Cisco Q2 fiscal 2023 results | 2.00 | -0.54 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +19.9% | -14.2pp | +6.7% | ✓ |
+| 2023-04-21 | $47.03 | Cisco Q2 fiscal 2023 results | 2.00 | -0.08 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +22.4% | -5.7pp | +15.0% | ✓ |
+| 2023-04-28 | $47.25 | Cisco Q2 fiscal 2023 results | 2.00 | -0.11 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +27.0% | -8.8pp | +14.8% | ✓ |
+| 2023-05-05 | $46.25 | Cisco Q2 fiscal 2023 results | 2.00 | +0.02 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +35.1% | -4.8pp | +17.7% | ✓ |
+| 2023-05-12 | $46.71 | Cisco Q2 fiscal 2023 results | 2.00 | -0.04 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +38.8% | -6.2pp | +17.1% | ✓ |
+| 2023-05-19 | $49.13 | Cisco Q3 fiscal 2023 results | 2.05 | -0.00 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +36.6% | -8.8pp | +11.9% | ✓ |
+| 2023-05-26 | $49.86 | Cisco Q3 fiscal 2023 results | 2.05 | -0.09 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.0% | -8.2pp | +10.9% | ✓ |
+| 2023-06-02 | $50.02 | Cisco Q3 fiscal 2023 results | 2.05 | -0.11 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +34.0% | -7.7pp | +11.1% | ✓ |
+| 2023-06-09 | $49.66 | Cisco Q3 fiscal 2023 results | 2.05 | -0.07 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +39.1% | -3.6pp | +12.7% | ✓ |
+| 2023-06-16 | $52.07 | Cisco Q3 fiscal 2023 results | 2.05 | -0.33 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.9% | -8.0pp | +8.2% | ✓ |
+| 2023-06-23 | $50.33 | Cisco Q3 fiscal 2023 results | 2.05 | -0.14 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +40.2% | -1.6pp | +12.6% | ✓ |
+| 2023-06-30 | $51.74 | Cisco Q3 fiscal 2023 results | 2.05 | -0.29 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +40.2% | -2.3pp | +10.3% | ✓ |
+| 2023-07-07 | $50.99 | Cisco Q3 fiscal 2023 results | 2.05 | -0.21 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +41.5% | -3.3pp | +12.6% | ✓ |
+| 2023-07-14 | $50.38 | Cisco Q3 fiscal 2023 results | 2.05 | -0.14 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +41.0% | -1.2pp | +14.9% | ✓ |
+| 2023-07-21 | $52.63 | Cisco Q3 fiscal 2023 results | 2.05 | -0.40 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +35.9% | -6.2pp | +10.7% | ✓ |
+| 2023-07-28 | $52.09 | Cisco Q3 fiscal 2023 results | 2.05 | -0.31 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +36.5% | -5.9pp | +12.7% | ✓ |
+| 2023-08-04 | $52.63 | Cisco Q3 fiscal 2023 results | 2.05 | -0.37 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.2% | -8.2pp | +12.3% | ✓ |
+| 2023-08-11 | $53.79 | Cisco Q3 fiscal 2023 results | 2.05 | -0.62 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +37.3% | -8.5pp | +10.8% | ✗ |
+| 2023-08-18 | $55.04 | Cisco Q4 fiscal 2023 results | 2.50 | -0.28 | 1.71x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +27.5% | -23.1pp | +9.1% | ✗ |
+| 2023-08-25 | $55.70 | Cisco Q4 fiscal 2023 results | 2.50 | -0.34 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +26.3% | -22.9pp | +8.4% | ✓ |
+| 2023-09-01 | $57.84 | Cisco Q4 fiscal 2023 results | 2.50 | -0.52 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.0% | -21.1pp | +5.0% | ✓ |
+| 2023-09-08 | $56.67 | Cisco Q4 fiscal 2023 results | 2.50 | -0.42 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.7% | -25.1pp | +7.7% | ✗ |
+| 2023-09-15 | $56.04 | Cisco Q4 fiscal 2023 results | 2.50 | -0.36 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +25.3% | -26.6pp | +9.6% | ✗ |
+| 2023-09-22 | $53.57 | Cisco Q4 fiscal 2023 results | 2.50 | -0.06 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.4% | -25.8pp | +15.2% | ✗ |
+| 2023-09-29 | $53.76 | Cisco Q4 fiscal 2023 results | 2.50 | -0.09 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.9% | -26.7pp | +15.4% | ✗ |
+| 2023-10-06 | $53.45 | Cisco Q4 fiscal 2023 results | 2.50 | -0.04 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +34.9% | -24.7pp | +16.6% | ✗ |
+| 2023-10-13 | $53.77 | Cisco Q4 fiscal 2023 results | 2.50 | -0.09 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.4% | -25.5pp | +16.5% | ✗ |
+| 2023-10-20 | $52.93 | Cisco Q4 fiscal 2023 results | 2.50 | +0.04 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.6% | -23.2pp | +18.9% | ✗ |
+| 2023-10-27 | $51.56 | Cisco Q4 fiscal 2023 results | 2.50 | +0.23 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +44.7% | -25.6pp | +22.6% | ✓ |
+| 2023-11-03 | $53.01 | Cisco Q4 fiscal 2023 results | 2.50 | +0.03 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +46.5% | -14.0pp | +19.9% | ✓ |
+| 2023-11-10 | $52.59 | Cisco Q4 fiscal 2023 results | 2.50 | +0.09 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +43.2% | -14.7pp | +21.4% | ✓ |
+| 2023-11-17 | $47.76 | Cisco Q1 fiscal 2024 results | 2.50 | -0.25 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +69.6% | +18.8pp | +34.4% | ✗ |
+| 2023-11-24 | $48.36 | Cisco Q1 fiscal 2024 results | 2.50 | -0.32 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +64.3% | +14.3pp | +33.6% | ✓ |
+| 2023-12-01 | $48.47 | Cisco Q1 fiscal 2024 results | 2.50 | -0.34 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +63.5% | +12.2pp | +33.8% | ✓ |
+| 2023-12-08 | $48.38 | Cisco Q1 fiscal 2024 results | 2.50 | -0.32 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +69.7% | +18.0pp | +34.8% | ✗ |
+| 2023-12-15 | $49.87 | Cisco Q1 fiscal 2024 results | 2.50 | -0.49 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +63.4% | +15.7pp | +31.6% | ✗ |
+| 2023-12-22 | $50.09 | Cisco Q1 fiscal 2024 results | 2.50 | -0.52 | 1.20x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +62.4% | +14.8pp | +31.8% | ✗ |
+| 2023-12-29 | $50.52 | Cisco Q1 fiscal 2024 results | 2.50 | -0.56 | 1.27x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +60.4% | +12.6pp | +31.3% | ✗ |
+| 2024-01-05 | $50.09 | Cisco Q1 fiscal 2024 results | 2.50 | -0.51 | 1.20x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +57.4% | +7.3pp | +33.0% | ✗ |
+| 2024-01-12 | $50.34 | Cisco Q1 fiscal 2024 results | 2.50 | -0.54 | 1.24x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +53.5% | +4.6pp | +32.8% | ✗ |
+| 2024-01-19 | $51.27 | Cisco Q1 fiscal 2024 results | 2.50 | -0.63 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +53.0% | +6.6pp | +31.0% | ✗ |
+| 2024-01-26 | $52.14 | Cisco Q1 fiscal 2024 results | 2.50 | -0.69 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +53.9% | +8.8pp | +29.2% | ✗ |
+| 2024-02-02 | $50.18 | Cisco Q1 fiscal 2024 results | 2.50 | -0.52 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +67.2% | +23.6pp | +35.0% | ✗ |
+| 2024-02-09 | $50.13 | Cisco Q1 fiscal 2024 results | 2.50 | -0.51 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +79.6% | +38.3pp | +36.0% | ✗ |
+| 2024-02-16 | $48.44 | Cisco Q2 fiscal 2024 results | 2.35 | -1.04 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +65.3% | +26.0pp | +41.4% | ✗ |
+| 2024-02-23 | $48.86 | Cisco Q2 fiscal 2024 results | 2.35 | -1.07 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +65.7% | +28.5pp | +40.7% | ✗ |
+| 2024-03-01 | $48.40 | Cisco Q2 fiscal 2024 results | 2.35 | -1.03 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +70.9% | +34.3pp | +42.6% | ✗ |
+| 2024-03-08 | $49.50 | Cisco Q2 fiscal 2024 results | 2.35 | -1.12 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +65.4% | +31.2pp | +40.1% | ✗ |
+| 2024-03-15 | $48.93 | Cisco Q2 fiscal 2024 results | 2.35 | -1.08 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +66.7% | +34.3pp | +42.4% | ✗ |
+| 2024-03-22 | $49.78 | Cisco Q2 fiscal 2024 results | 2.35 | -1.14 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.5% | +35.3pp | +40.7% | ✗ |
+| 2024-03-28 | $49.91 | Cisco Q2 fiscal 2024 results | 2.35 | -1.15 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +66.6% | +42.6pp | +41.1% | ✗ |
+| 2024-04-05 | $48.55 | Cisco Q2 fiscal 2024 results | 2.35 | -1.04 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +69.5% | +40.2pp | +45.7% | ✗ |
+| 2024-04-12 | $48.49 | Cisco Q2 fiscal 2024 results | 2.35 | -1.04 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +76.3% | +40.4pp | +47.0% | ✗ |
+| 2024-04-19 | $48.32 | Cisco Q2 fiscal 2024 results | 2.35 | -1.02 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +85.2% | +38.9pp | +48.5% | ✗ |
+| 2024-04-26 | $47.86 | Cisco Q2 fiscal 2024 results | 2.35 | -0.97 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +92.8% | +49.5pp | +51.3% | ✗ |
+| 2024-05-03 | $47.12 | Cisco Q2 fiscal 2024 results | 2.35 | -0.91 | 1.59x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +101.8% | +58.1pp | +55.1% | ✗ |
+| 2024-05-10 | $48.06 | Cisco Q2 fiscal 2024 results | 2.35 | -0.99 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +107.7% | +63.3pp | +53.4% | ✗ |
+| 2024-05-17 | $48.17 | Cisco Q3 fiscal 2024 results | 2.35 | -1.16 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +152.2% | +109.8pp | +54.9% | ✗ |
+| 2024-05-24 | $46.42 | Cisco Q3 fiscal 2024 results | 2.35 | -1.03 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +166.4% | +122.8pp | +63.1% | ✗ |
+| 2024-05-31 | $46.50 | Cisco Q3 fiscal 2024 results | 2.35 | -1.04 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +166.0% | +119.8pp | +64.7% | ✗ |
+| 2024-06-07 | $45.84 | Cisco Q3 fiscal 2024 results | 2.35 | -0.98 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +172.5% | +131.6pp | +69.8% | ✗ |
+| 2024-06-14 | $45.68 | Cisco Q3 fiscal 2024 results | 2.35 | -0.96 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +172.2% | +132.9pp | +72.8% | ✗ |
+| 2024-06-21 | $47.29 | Cisco Q3 fiscal 2024 results | 2.35 | -1.09 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +159.7% | +119.8pp | +68.8% | ✗ |
+| 2024-06-28 | $47.51 | Cisco Q3 fiscal 2024 results | 2.35 | -1.10 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +146.3% | +109.7pp | +70.1% | ✗ |
+| 2024-07-05 | $46.65 | Cisco Q3 fiscal 2024 results | 2.35 | -1.04 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +147.7% | +110.8pp | +74.9% | ✗ |
+| 2024-07-12 | $47.38 | Cisco Q3 fiscal 2024 results | 2.35 | -1.09 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +163.0% | +125.5pp | +74.2% | ✗ |
+| 2024-07-19 | $47.32 | Cisco Q3 fiscal 2024 results | 2.35 | -1.09 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +143.5% | +105.4pp | +76.3% | ✗ |
+| 2024-07-26 | $47.88 | Cisco Q3 fiscal 2024 results | 2.35 | -1.14 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +145.3% | +106.9pp | +76.1% | ✗ |
+| 2024-08-02 | $46.66 | Cisco Q3 fiscal 2024 results | 2.35 | -1.04 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +155.6% | +112.7pp | +82.7% | ✗ |
+| 2024-08-09 | $45.47 | Cisco Q3 fiscal 2024 results | 2.35 | -0.94 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +174.3% | +126.4pp | +89.7% | ✗ |
+| 2024-08-16 | $49.46 | Cisco Q4 fiscal 2024 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +132.4% | +89.7pp | +76.4% | ✗ |
+| 2024-08-23 | $50.74 | Cisco Q4 fiscal 2024 results | 2.20 | -1.93 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +125.3% | +86.5pp | +73.7% | ✗ |
+| 2024-08-30 | $50.54 | Cisco Q4 fiscal 2024 results | 2.20 | -1.93 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +124.0% | +84.9pp | +76.1% | ✗ |
+| 2024-09-06 | $48.50 | Cisco Q4 fiscal 2024 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +131.9% | +86.7pp | +85.0% | ✗ |
+| 2024-09-13 | $49.80 | Cisco Q4 fiscal 2024 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +131.7% | +93.1pp | +81.7% | ✗ |
+| 2024-09-20 | $51.97 | Cisco Q4 fiscal 2024 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +117.0% | +80.4pp | +75.7% | ✗ |
+| 2024-09-27 | $53.02 | Cisco Q4 fiscal 2024 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +107.4% | +69.9pp | +73.8% | ✗ |
+| 2024-10-04 | $52.75 | Cisco Q4 fiscal 2024 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +119.0% | +82.0pp | +76.2% | ✗ |
+| 2024-10-11 | $54.25 | Cisco Q4 fiscal 2024 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +124.3% | +87.4pp | +73.0% | ✗ |
+| 2024-10-18 | $56.76 | Cisco Q4 fiscal 2024 results | 2.20 | -1.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +95.0% | +61.9pp | +66.9% | ✗ |
+| 2024-10-25 | $55.74 | Cisco Q4 fiscal 2024 results | 2.20 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +97.0% | +63.2pp | +71.3% | ✗ |
+| 2024-11-01 | $55.50 | Cisco Q4 fiscal 2024 results | 2.20 | -1.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +94.3% | +59.3pp | +73.3% | ✗ |
+| 2024-11-08 | $58.06 | Cisco Q4 fiscal 2024 results | 2.20 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.3% | +41.9pp | +66.6% | ✗ |
+| 2024-11-15 | $57.46 | Cisco Q1 fiscal 2025 results | 2.20 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +72.2% | +40.9pp | +69.2% | ✗ |
+| 2024-11-22 | $58.55 | Cisco Q1 fiscal 2025 results | 2.20 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +60.4% | +42.1pp | +66.7% | ✗ |
+| 2024-11-29 | $59.21 | Cisco Q1 fiscal 2025 results | 2.20 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +69.5% | +46.1pp | +65.3% | ✗ |
+| 2024-12-06 | $59.89 | Cisco Q1 fiscal 2025 results | 2.20 | -1.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +88.3% | +66.1pp | +64.3% | ✗ |
+| 2024-12-13 | $58.62 | Cisco Q1 fiscal 2025 results | 2.20 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +106.2% | +87.0pp | +69.2% | ✗ |
+| 2024-12-20 | $58.52 | Cisco Q1 fiscal 2025 results | 2.20 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +129.4% | +103.8pp | +71.0% | ✗ |
+| 2024-12-27 | $59.61 | Cisco Q1 fiscal 2025 results | 2.20 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +69.1% | - |
+| 2025-01-03 | $58.86 | Cisco Q1 fiscal 2025 results | 2.20 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +71.9% | - |
+| 2025-01-10 | $58.74 | Cisco Q1 fiscal 2025 results | 2.20 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +73.2% | - |
+| 2025-01-17 | $60.23 | Cisco Q1 fiscal 2025 results | 2.20 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +69.9% | - |
+| 2025-01-24 | $62.23 | Cisco Q1 fiscal 2025 results | 2.20 | -1.55 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +65.2% | - |
+| 2025-01-31 | $60.60 | Cisco Q1 fiscal 2025 results | 2.20 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +70.5% | - |
+| 2025-02-07 | $62.27 | Cisco Q1 fiscal 2025 results | 2.20 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +66.7% | - |
+| 2025-02-14 | $64.87 | Cisco Q2 fiscal 2025 results | 2.35 | -1.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +60.8% | - |
+| 2025-02-21 | $63.98 | Cisco Q2 fiscal 2025 results | 2.35 | -1.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +63.8% | - |
+| 2025-02-28 | $64.11 | Cisco Q2 fiscal 2025 results | 2.35 | -1.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +64.5% | - |
+| 2025-03-07 | $63.94 | Cisco Q2 fiscal 2025 results | 2.35 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +65.9% | - |
+| 2025-03-14 | $60.50 | Cisco Q2 fiscal 2025 results | 2.35 | -1.42 | 32.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +76.5% | - |
+| 2025-03-21 | $60.30 | Cisco Q2 fiscal 2025 results | 2.35 | -1.42 | 27.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +78.4% | - |
+| 2025-03-28 | $60.86 | Cisco Q2 fiscal 2025 results | 2.35 | -1.42 | 34.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +77.9% | - |
+| 2025-04-04 | $54.54 | Cisco Q2 fiscal 2025 results | 2.35 | -1.58 | 4.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +99.7% | - |
+| 2025-04-11 | $57.33 | Cisco Q2 fiscal 2025 results | 2.35 | -1.58 | 7.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +91.3% | - |
+| 2025-04-17 | $55.76 | Cisco Q2 fiscal 2025 results | 2.35 | -1.58 | 5.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +98.1% | - |
+| 2025-04-25 | $56.71 | Cisco Q2 fiscal 2025 results | 2.35 | -1.42 | 6.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +95.9% | - |
+| 2025-05-02 | $59.33 | Cisco Q2 fiscal 2025 results | 2.35 | -1.42 | 13.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +88.3% | - |
+| 2025-05-09 | $59.77 | Cisco Q2 fiscal 2025 results | 2.35 | -1.42 | 16.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +87.9% | - |
+| 2025-05-16 | $63.62 | Cisco Q3 fiscal 2025 results | 2.65 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +76.8% | - |
+| 2025-05-23 | $63.11 | Cisco Q3 fiscal 2025 results | 2.65 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +78.0% | - |
+| 2025-05-30 | $63.04 | Cisco Q3 fiscal 2025 results | 2.65 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +77.9% | - |
+| 2025-06-06 | $66.06 | Cisco Q3 fiscal 2025 results | 2.65 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +69.0% | - |
+| 2025-06-13 | $64.09 | Cisco Q3 fiscal 2025 results | 2.65 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +73.7% | - |
+| 2025-06-20 | $66.32 | Cisco Q3 fiscal 2025 results | 2.65 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +67.5% | - |
+| 2025-06-27 | $68.65 | Cisco Q3 fiscal 2025 results | 2.65 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +61.3% | - |
+| 2025-07-03 | $69.37 | Cisco Q3 fiscal 2025 results | 2.65 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +59.4% | - |
+| 2025-07-11 | $67.95 | Cisco Q3 fiscal 2025 results | 2.65 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +62.4% | - |
+| 2025-07-18 | $68.05 | Cisco Q3 fiscal 2025 results | 2.65 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +61.9% | - |
+| 2025-07-25 | $68.69 | Cisco Q3 fiscal 2025 results | 2.65 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +60.2% | - |
+| 2025-08-01 | $67.11 | Cisco Q3 fiscal 2025 results | 2.65 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +63.7% | - |
+| 2025-08-08 | $71.79 | Cisco Q3 fiscal 2025 results | 2.65 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +52.2% | - |
+| 2025-08-15 | $66.20 | Cisco Q4 fiscal 2025 results | 2.65 | -1.29 | 24.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +64.3% | - |
+| 2025-08-22 | $67.32 | Cisco Q4 fiscal 2025 results | 2.65 | -1.13 | 49.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +61.4% | - |
+| 2025-08-29 | $69.09 | Cisco Q4 fiscal 2025 results | 2.65 | -1.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +57.0% | - |
+| 2025-09-05 | $66.90 | Cisco Q4 fiscal 2025 results | 2.45 | -1.34 | 22.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +62.1% | - |
+| 2025-09-12 | $66.53 | Cisco Q4 fiscal 2025 results | 2.45 | -1.34 | 18.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +62.9% | - |
+| 2025-09-19 | $68.21 | Cisco Q4 fiscal 2025 results | 2.45 | -1.34 | 50.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +58.8% | - |
+| 2025-09-26 | $67.22 | Cisco Q4 fiscal 2025 results | 2.45 | -1.34 | 22.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +61.2% | - |
+| 2025-10-03 | $67.92 | Cisco Q4 fiscal 2025 results | 2.45 | -1.32 | 28.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +59.5% | - |
+| 2025-10-10 | $67.94 | Cisco Q4 fiscal 2025 results | 2.45 | -1.47 | 28.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +58.3% | - |
+| 2025-10-17 | $70.13 | Cisco Q4 fiscal 2025 results | 2.45 | -1.34 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +52.7% | - |
+| 2025-10-24 | $70.63 | Cisco Q4 fiscal 2025 results | 2.45 | -1.34 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +51.7% | - |
+| 2025-10-31 | $73.11 | Cisco Q4 fiscal 2025 results | 2.45 | -1.34 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +46.2% | - |
+| 2025-11-07 | $71.07 | Cisco Q4 fiscal 2025 results | 2.45 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +52.1% | - |
+| 2025-11-14 | $78.00 | Cisco Q1 fiscal 2026 results | 2.65 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +40.7% | - |
+| 2025-11-21 | $76.10 | Cisco Q1 fiscal 2026 results | 2.65 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +48.8% | - |
+| 2025-11-28 | $76.94 | Cisco Q1 fiscal 2026 results | 2.65 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +52.3% | - |
+| 2025-12-05 | $77.97 | Cisco Q1 fiscal 2026 results | 2.65 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +56.8% | - |
+| 2025-12-12 | $77.80 | Cisco Q1 fiscal 2026 results | 2.65 | -1.11 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +61.8% | - |
+| 2025-12-19 | $78.42 | Cisco Q1 fiscal 2026 results | 2.65 | -1.11 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +67.1% | - |
+| 2025-12-26 | $78.16 | Cisco Q1 fiscal 2026 results | 2.65 | -1.25 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $76.04 | Cisco Q1 fiscal 2026 results | 2.65 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $73.88 | Cisco Q1 fiscal 2026 results | 2.65 | -1.12 | 191.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $75.19 | Cisco Q1 fiscal 2026 results | 2.65 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $74.59 | Cisco Q1 fiscal 2026 results | 2.65 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $78.32 | Cisco Q1 fiscal 2026 results | 2.65 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $84.82 | Cisco Q1 fiscal 2026 results | 2.65 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $76.85 | Cisco Q2 fiscal 2026 results | 2.50 | -1.30 | 14.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $79.20 | Cisco Q2 fiscal 2026 results | 2.50 | -1.30 | 55.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $79.46 | Cisco Q2 fiscal 2026 results | 2.50 | -1.43 | 81.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $78.64 | Cisco Q2 fiscal 2026 results | 2.50 | -1.43 | 33.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $78.33 | Cisco Q2 fiscal 2026 results | 2.50 | -1.27 | 22.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $77.65 | Cisco Q2 fiscal 2026 results | 2.50 | -1.27 | 16.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $79.92 | Cisco Q2 fiscal 2026 results | 2.50 | -1.25 | 94.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $79.02 | Cisco Q2 fiscal 2026 results | 2.50 | -1.25 | 33.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $82.22 | Cisco Q2 fiscal 2026 results | 2.50 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $86.25 | Cisco Q2 fiscal 2026 results | 2.50 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $89.01 | Cisco Q2 fiscal 2026 results | 2.50 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-01 | $91.85 | Cisco Q2 fiscal 2026 results | 2.50 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $96.57 | Cisco Q2 fiscal 2026 results | 2.50 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $118.21 | Cisco Q3 fiscal 2026 results | 2.30 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $120.41 | Cisco Q3 fiscal 2026 results | 2.30 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $120.42 | Cisco Q3 fiscal 2026 results | 2.30 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $121.64 | Cisco Q3 fiscal 2026 results | 2.30 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $121.10 | Cisco Q3 fiscal 2026 results | 2.30 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $119.54 | Cisco Q3 fiscal 2026 results | 2.30 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $113.77 | Cisco Q3 fiscal 2026 results | 2.30 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $112.69 | Cisco Q3 fiscal 2026 results | 2.30 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $121.31 | Cisco Q3 fiscal 2026 results | 2.30 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $111.94 | Cisco Q3 fiscal 2026 results | 2.30 | -1.73 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $114.17 | Cisco Q3 fiscal 2026 results | 2.30 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $115.99 | Cisco Q3 fiscal 2026 results | 2.30 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $121.43 | Cisco Q3 fiscal 2026 results | 2.30 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $111.68 | Cisco Q4 fiscal 2026 results | 2.70 | -1.10 | 3.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $111.04 | Cisco Q4 fiscal 2026 results | 2.70 | -1.10 | 3.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $109.93 | Cisco Q4 fiscal 2026 results | 2.70 | -1.10 | 3.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $109.20 | Cisco Q4 fiscal 2026 results | 2.70 | -1.05 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-09-11 | $112.13 | Cisco Q4 fiscal 2026 results | 2.70 | -1.05 | 3.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $109.51 | Cisco Q4 fiscal 2026 results | 2.70 | -1.05 | 2.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-09-25 | $106.70 | Cisco Q4 fiscal 2026 results | 2.70 | -0.90 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-02 | $112.20 | Cisco Q4 fiscal 2026 results | 2.70 | -1.07 | 3.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $118.39 | Cisco Q4 fiscal 2026 results | 2.70 | -1.07 | 5.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $107.39 | Cisco Q4 fiscal 2026 results | 2.70 | -0.87 | 2.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-23 | $106.50 | Cisco Q4 fiscal 2026 results | 2.70 | -0.81 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-30 | $104.51 | Cisco Q4 fiscal 2026 results | 2.70 | -0.66 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-06 | $93.85 | Cisco Q4 fiscal 2026 results | 2.70 | +0.11 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-13 | $95.64 | Cisco Q1 fiscal 2027 results | 2.50 | -0.02 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-20 | $90.64 | Cisco Q1 fiscal 2027 results | 2.50 | +0.36 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-11-27 | $97.04 | Cisco Q1 fiscal 2027 results | 2.50 | -0.10 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-04 | $109.46 | Cisco Q1 fiscal 2027 results | 2.50 | -0.98 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-11 | $117.58 | Cisco Q1 fiscal 2027 results | 2.50 | -1.30 | 3.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $130.97 | Cisco Q1 fiscal 2027 results | 2.50 | -1.25 | 12.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

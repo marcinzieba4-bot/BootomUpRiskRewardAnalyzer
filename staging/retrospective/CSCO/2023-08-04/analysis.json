@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CSCO",
+ "company": "Cisco Systems, Inc.",
+ "as_of": "2023-08-04",
+ "price_date": "2023-08-04",
+ "price": 52.63,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); hardware signals with Cisco's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Cisco designs and sells a broad range of technologies that power the Internet.' 'The markets in which we compete are characterized by rapid change, converging technologies, and a migration to networking and communications solutions that offer relative advantages.' 'Weakness in orders from this industry, including as a result of any slowdown in capital expenditures by service providers (which may be more prevalent during a global economic downturn, or periods of economic, political or regulatory uncertainty), could have a material adverse effect on our business, operating results, and financial condition.' (FY2022 10-K); DURABLE: no Cisco 10-K of FY2007-FY2022 calls its own business cyclical (the MU and INTC rule: the word does not appear); CLOUD (from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing') is on the watch list; OFFSHORE is scoped to IT services; ECOMMERCE (from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'), STREAMING (from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'), ENERGY_TRANSITION (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'), EV (from 2020-01-01, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'), CRYPTO (from 2020-10-21, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance') and GENAI (from 2022-11-30, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility') are read as out of scope: the FY2022 10-K does not use 'e-commerce' or 'streaming' or 'fossil' or 'electric vehicle' or 'crypto', and Cisco sells networking equipment and services, not goods through physical retail, and owns no television network or bundle, and no reserves or refining (its words on climate change are a cost of its own: 'For example, new laws and regulations in response to climate change could result in increased energy efficiency requirements for our products and increased compliance and energy costs.'), and makes no vehicles or vehicle parts and sells no fuel, and runs no payments network, bank or exchange, and its core product is networking equipment, not software seats, services hours or information (its words on AI: 'Artificial intelligence (AI) and machine learning capabilities are embedded across the Webex portfolio, providing collaboration experiences that integrate people insights, relationship and audio intelligence to help improve productivity.'); the slowdown words stay here (the PEP obesity rule)",
+  "theme_watch": [
+   {
+    "theme": "CLOUD",
+    "status": "live, in scope; not company-acknowledged; no market read",
+    "reason": "Live from 2012-10-30 and scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which covers the switches and servers Cisco sells into enterprise data centers. Cisco's FY2022 10-K describes the change ('The process of developing new technology, including more programmable, flexible and virtual networks, and technology related to other market transitions— such as security, digital transformation and IoT, and cloud— is complex and uncertain, and if we fail to accurately predict customers’ changing needs and emerging technological trends our business could be harmed.') and names the cloud as a market it pursues ('We believe we are uniquely positioned to enable successful business outcomes for customers in hybrid and multicloud environments.'), not as a substitute for its products. No dated evidence shows the market pricing cloud substitution for Cisco."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'Cisco designs and sells a broad range of technologies that power the Internet.' 'The markets in which we compete are characterized by rapid change, converging technologies, and a migration to networking and communications solutions that offer relative advantages.' 'Weakness in orders from this industry, including as a result of any slowdown in capital expenditures by service providers (which may be more prevalent during a global economic downturn, or periods of economic, political or regulatory uncertainty), could have a material adverse effect on our business, operating results, and financial condition.' (FY2022 10-K); DURABLE: no Cisco 10-K of FY2007-FY2022 calls its own business cyclical (the MU and INTC rule: the word does not appear); CLOUD (from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing') is on the watch list; OFFSHORE is scoped to IT services; ECOMMERCE (from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'), STREAMING (from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'), ENERGY_TRANSITION (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'), EV (from 2020-01-01, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'), CRYPTO (from 2020-10-21, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance') and GENAI (from 2022-11-30, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility') are read as out of scope: the FY2022 10-K does not use 'e-commerce' or 'streaming' or 'fossil' or 'electric vehicle' or 'crypto', and Cisco sells networking equipment and services, not goods through physical retail, and owns no television network or bundle, and no reserves or refining (its words on climate change are a cost of its own: 'For example, new laws and regulations in response to climate change could result in increased energy efficiency requirements for our products and increased compliance and energy costs.'), and makes no vehicles or vehicle parts and sells no fuel, and runs no payments network, bank or exchange, and its core product is networking equipment, not software seats, services hours or information (its words on AI: 'Artificial intelligence (AI) and machine learning capabilities are embedded across the Webex portfolio, providing collaboration experiences that integrate people insights, relationship and audio intelligence to help improve productivity.'); the slowdown words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.24x; +37% to EPP floor; model-vs-market gap -0.37; conservative 2yr +27%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.24,
+  "ratio_b_fmt": "1.24x",
+  "epp": 38.41,
+  "epp_gap_pct": 37.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.05,
+  "sca": 0.143,
+  "adj_composite": 2.193,
+  "market_composite": 2.56,
+  "adj_gap": -0.37,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 26.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.9,
+    "pe": 13.6,
+    "price": 25.84,
+    "desc": "EPS -19.9%/yr (worst year FY13-FY22 ex-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.1,
+    "pe": 16.6,
+    "price": 68.06,
+    "desc": "EPS +17.8%/yr (Q4 revenue guide + margin + buyback); P/E at its 10-yr ex-FY18 median"
+   },
+   "BULL": {
+    "eps": 4.1,
+    "pe": 18.1,
+    "price": 74.21,
+    "desc": "EPS +17.8%/yr (FY13-FY22 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.18,
+    "pe": 20.4,
+    "price": 85.27,
+    "desc": "EPS +19.0%/yr (best 2-yr run FY13-FY22 ex-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.24,
+   "epp_gap_pct": 37.0,
+   "adj_gap": -0.37,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 26.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 37.0,
+   "adj_gap": 0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 26.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.82,
+   "epp_gap_pct": 37.0,
+   "adj_gap": -1.11,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.09,
+   "epp_gap_pct": 37.0,
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 26.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.42,
+   "epp_gap_pct": 37.0,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 26.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.24,
+   "epp_gap_pct": 37.0,
+   "adj_gap": -0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 26.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.24,
+   "epp_gap_pct": 11.3,
+   "adj_gap": -0.37,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 26.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.24,
+   "epp_gap_pct": 37.0,
+   "adj_gap": 0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 26.6,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "CSCO (retrospective, 2023-08-04) ◐ WATCHLIST — Ratio B 1.24x (50.9% downside to Bear $25.84 / +41.0% upside to Bull $74.21) | Adj composite 2.19 vs market 2.56: gap -0.37 [MODESTLY OVERVALUED] | +37% above the EPP floor $38.41 (13x FY23E $2.96) | Conservative 2-yr case: +26.6% total (+13.3%/yr) | At 17.8x FY23E the 15% hurdle price $69.60 sits between the BASE and BULL cases; revenue +13.5% YoY in Q3 FY23, forward revenues +14-16% (Q4 FY23 revenue guide (Q3 FY23 release)); cloud is live and in scope, but Cisco's 10-K names it only as a market it pursues; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "CSC74",
+   "published": "2017-09-08",
+   "filed": "accepted 2017-09-07 17:18 ET, after the close: counts from 2017-09-08",
+   "title": "Cisco FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887717000016/0000858877-17-000016.txt",
+   "supports": "history vintage FY2017 (selected data: FY2013-FY2017); the 'why'"
+  },
+  {
+   "id": "CSC79",
+   "published": "2018-09-07",
+   "filed": "accepted 2018-09-06 17:14 ET, after the close: counts from 2018-09-07",
+   "title": "Cisco FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887718000011/0000858877-18-000011.txt",
+   "supports": "history vintage FY2018 (selected data: FY2014-FY2018); the 'why'"
+  },
+  {
+   "id": "CSC84",
+   "published": "2019-09-06",
+   "filed": "accepted 2019-09-05 17:17 ET, after the close: counts from 2019-09-06",
+   "title": "Cisco FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887719000012/0000858877-19-000012.txt",
+   "supports": "history vintage FY2019 (selected data: FY2015-FY2019); the 'why'"
+  },
+  {
+   "id": "CSC89",
+   "published": "2020-09-04",
+   "filed": "accepted 2020-09-03 17:05 ET, after the close: counts from 2020-09-04",
+   "title": "Cisco FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887720000010/0000858877-20-000010.txt",
+   "supports": "history vintage FY2020 (selected data: FY2016-FY2020); the 'why'"
+  },
+  {
+   "id": "CSC94",
+   "published": "2021-09-10",
+   "filed": "accepted 2021-09-09 16:39 ET, after the close: counts from 2021-09-10",
+   "title": "Cisco FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887721000013/0000858877-21-000013.txt",
+   "supports": "history vintage FY2021 (statements of operations: FY2019-FY2021); the 'why'"
+  },
+  {
+   "id": "CSC99",
+   "published": "2022-09-09",
+   "filed": "accepted 2022-09-08 16:47 ET, after the close: counts from 2022-09-09",
+   "title": "Cisco FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887722000013/0000858877-22-000013.txt",
+   "supports": "history vintage FY2022 (statements of operations: FY2020-FY2022); the 'why'"
+  },
+  {
+   "id": "CSC98",
+   "published": "2022-08-18",
+   "filed": "accepted 2022-08-17 16:12 ET, after the close: counts from 2022-08-18",
+   "title": "Cisco Q4 fiscal 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312522223250/0001193125-22-223250.txt",
+   "supports": "the Q4 FY22 print and FY2022; the Q1 FY23 revenue guide; the FY2023 GAAP EPS and revenue guides"
+  },
+  {
+   "id": "CSC97",
+   "published": "2022-05-19",
+   "filed": "accepted 2022-05-18 16:10 ET, after the close: counts from 2022-05-19",
+   "title": "Cisco Q3 fiscal 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312522154039/0001193125-22-154039.txt",
+   "supports": "the Q3 FY22 print; the Q4 FY22 revenue guide; the FY2022 GAAP EPS and revenue guides"
+  },
+  {
+   "id": "CSC100",
+   "published": "2022-11-17",
+   "filed": "accepted 2022-11-16 16:19 ET, after the close: counts from 2022-11-17",
+   "title": "Cisco Q1 fiscal 2023 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312522286782/0001193125-22-286782.txt",
+   "supports": "the Q1 FY23 print; the Q2 FY23 revenue guide; the FY2023 GAAP EPS and revenue guides"
+  },
+  {
+   "id": "CSC95",
+   "published": "2021-11-18",
+   "filed": "accepted 2021-11-17 16:08 ET, after the close: counts from 2021-11-18",
+   "title": "Cisco Q1 fiscal 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312521332467/0001193125-21-332467.txt",
+   "supports": "the Q1 FY22 print; the Q2 FY22 revenue guide; the FY2022 GAAP EPS and revenue guides"
+  },
+  {
+   "id": "CSC101",
+   "published": "2023-02-16",
+   "filed": "accepted 2023-02-15 16:13 ET, after the close: counts from 2023-02-16",
+   "title": "Cisco Q2 fiscal 2023 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312523040212/0001193125-23-040212.txt",
+   "supports": "the Q2 FY23 print; the Q3 FY23 revenue guide; the FY2023 GAAP EPS and revenue guides; the quarterly dividend of $0.39"
+  },
+  {
+   "id": "CSC96",
+   "published": "2022-02-17",
+   "filed": "accepted 2022-02-16 16:16 ET, after the close: counts from 2022-02-17",
+   "title": "Cisco Q2 fiscal 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312522044372/0001193125-22-044372.txt",
+   "supports": "the Q2 FY22 print; the Q3 FY22 revenue guide; the FY2022 GAAP EPS and revenue guides; the quarterly dividend of $0.38"
+  },
+  {
+   "id": "CSC102",
+   "published": "2023-05-18",
+   "filed": "accepted 2023-05-17 16:20 ET, after the close: counts from 2023-05-18",
+   "title": "Cisco Q3 fiscal 2023 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/858877/000119312523147021/0001193125-23-147021.txt",
+   "supports": "the Q3 FY23 print; the Q4 FY23 revenue guide; the FY2023 GAAP EPS and revenue guides"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-08-04",
+   "title": "Yahoo Finance daily prices, CSCO and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CSCO/history",
+   "supports": "close $52.63 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY18 P/E distribution from 2013-08-05"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}
