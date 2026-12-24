@@ -35,6 +35,7 @@ Usage
   python3 retro/build_asml.py --weekly 2010-01-04 2013-12-31      # 209 dates
   python3 retro/build_asml.py --weekly 2014-01-06 2017-12-31      # 208 dates
   python3 retro/build_asml.py --weekly 2018-01-01 2021-12-31      # 209 dates
+  python3 retro/build_asml.py --weekly 2022-01-03 2026-12-18      # 259 dates
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ASML/20*/ --no-index
 """
 import argparse
@@ -62,7 +63,7 @@ ENGINE_THRESHOLDS = {"revenue": (-111, -41, 30, 76), "gross_margin": (-8040, -39
 RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (1, True), "inventory_gap": (1, True),
                "op_margin": (10, False)}           # (rounding unit, lower is better)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "quote", "display", "level_m", "prior_sales_m", "prior_source", "prior_label", "yoy_pct",
-              "fy_growth_pct", "bound", "withheld", "fy_level_m", "fy_prior_sales_m"}
+              "fy_growth_pct", "bound", "withheld", "fy_level_m", "fy_prior_sales_m", "year_words"}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "raw", "sales_b", "sales_pct", "seq_pct", "gross_margin", "gross_margin_bp", "op_margin",
               "op_margin_bp", "opex_pct", "opex_gap_pp", "inventory_b", "inventory_pct", "inventory_gap_pp", "eps_q", "eps_q_prior", "sales_note", "margin_note",
               "inventory_note", "eps_note", "activity_note", "diluted_shares_m", "cash_text", "debt_note", "next_print", "cash_return_text", "note", "outlook",
@@ -279,6 +280,9 @@ def build(as_of, facts, raw, spx, engine, out):
         cat3 = f"(3) New orders — the {next_q} outlook " + ("is withheld" if g and "withheld" in g else "gives " + (
             "net sales as a lower bound" if g and "bound" in g else "systems and prices, not net sales" if g else "no figure"))
 
+    # 'year_words': the release also gives the year's net sales, which stay words beside the next quarter's level; the bridge's label says so (from 2022)
+    year_note = f"the {fy_now} outlook beside it is words" if g and g.get("year_words") else f"no {fy_now} net sales outlook"
+
     # the dividend: the latest rate a report states, the 20-F's or a release's
     divs = [d for d in facts["dividends"] if h["published"] < d["published"] <= as_of]
     dividend, dividend_note, cash_text = h["dividend_annual"], h["dividend_note"], f"the {vintages[-1]['fy_label']} 20-F: '{h['cash_return_text']}'"
@@ -431,7 +435,7 @@ HISTORY_NOTE    = {R(history_note)}   # what a later filing says of the figures 
 MARGIN_GUIDED   = False   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = PREV_FY_MARGIN
 FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fwd) / 2 / 100):.4f}
-FY_REVENUE_LABEL = {R(f"the {fwd_label}, YoY, applied to the year (no {fy_now} net sales outlook)" if fwd_period != fy_now else f"the {fwd_label}")}
+FY_REVENUE_LABEL = {R(f"the {fwd_label}, YoY, applied to the year ({year_note})" if fwd_period != fy_now else f"the {fwd_label}")}
 SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}

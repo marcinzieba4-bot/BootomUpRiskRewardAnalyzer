@@ -6187,7 +6187,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY2023 at $0.20 16, trailing EPS 11, signals at XBULL 10, FY2026 at $3.07 4.
 <!-- MRVL notes end -->
 <!-- ASML notes start -->
-  ASML (ASML Holding N.V., Euronext Amsterdam: ASML, Yahoo ASML.AS, euros; CIK 937966), the hundred-and-seventy-ninth ticker, sits in `staging/retrospective/ASML` (2008-2021, 731 weekly dates, none refused).
+  ASML (ASML Holding N.V., Euronext Amsterdam: ASML, Yahoo ASML.AS, euros; CIK 937966), the hundred-and-seventy-ninth ticker, sits in `staging/retrospective/ASML` (2008-2026, 990 weekly dates, none refused).
   Facts only from its 20-Fs and results 6-Ks (a release counts from its dateline). U.S. GAAP diluted EPS throughout. FY2003, a loss, takes the years before it: history from FY2004, P/E window from 2004-01-01.
   Yahoo's 8:9 factor of 2007-10-01 (nine shares for eight and EUR 2.04 repaid) is undone in `build_asml.py` only (`price_series_fix`): ASML restated no EPS or price for it, and the closes of 2004-2008 then equal the 20-Fs' tables to the cent.
   No outlook gives EPS, so the last full year's stands (EUR 0.74 through 2009). BASE takes the next quarter's net sales as a level, else the year's as a growth rate, else the latest quarter's growth; a one-sided "above" gives no figure
@@ -6204,4 +6204,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018-2021 (209 dates): €4.91, 6.08, 6.15 and 8.48. ASC 606 restates FY2016 to €3.64 and FY2017 to €4.79 from 2019-01-23, when the release's presentation first prints them (`restates`); no quarter of 2017 is restated, so 2018 is compared with it as printed.
   The update of 2020-03-30 replaces January's outlook; the one withheld on 2020-04-15 gives no figure (`withheld`), so the last quarter's growth stands. Interim dividends from October 2019 state no rate for the year. The backlog leaves the tables in 2018, the price table the 20-F after FY2017.
   RICH 198, FAIR 11; AVOID 195: 25 to 90 times the last full year's EPS. A two-year P/E window would move 61 classes, FY2009 kept 30, the outlooks as words 25. EV and CRYPTO: not in the 20-Fs. gen_asml_2018.py, sens_asml_2018.py.
+  2022-2026 (259 dates, the last range, to 2026-12-18): €14.34, 14.13, 19.89, 19.24 and 24.71; still 20-F and 6-K, U.S. GAAP first. Every release gives the next quarter's sales as a level; the year's beside it is words (`year_words`; 55 classes if it came first).
+  The results of October 2024 count from their dateline, 2024-10-15 (the close fell 16% that day). Net bookings end with the release of 2026-01-28; they were never a signal. From July 2025 the statements are page images with a text line a page (`flat()`).
+  RICH 157, CHEAP 54, FAIR 48; the last date is FAIR, BUY at €1,322.60, 53.5 times €24.71. A P/E window of two to five years would move 87-117 classes, every one toward CHEAP, the outlooks as words 83, the last four quarters' EPS 70.
+  GENAI is a demand driver in the 20-Fs, GLP1 is not in them. Mistral AI enters with the release of 2025-10-15. gen_asml_2022.py, sens_asml_2022.py.
 <!-- ASML notes end -->

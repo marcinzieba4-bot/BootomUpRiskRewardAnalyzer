@@ -1,0 +1,358 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ASML",
+ "company": "ASML Holding N.V.",
+ "as_of": "2026-01-29",
+ "price_date": "2026-01-29",
+ "price": 1192.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with ASML's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "The FY2024 20-F calls ASML 'one of the world’s leading manufacturers of chipmaking equipment' and names as a risk: 'The semiconductor industry can be cyclical and we may be adversely affected by any downturn'; 'As a supplier to the global semiconductor industry, we are subject to the industry’s business cycles.' It adds: 'A high percentage of net sales is derived from a few customers'. No disruption theme in the registry covers lithography systems on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is in the FY2024 20-F only as a use that drives demand for chips; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', is not named in the FY2024 20-F; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', is not named in the FY2024 20-F; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is in the FY2024 20-F only as a use that drives demand for chips and the energy that ASML, its suppliers and its customers use; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', is in the FY2024 20-F only as a use that drives demand for chips and as its staff's transport; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', is in the FY2024 20-F only as a technology that raises the demand for energy; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', is in the FY2024 20-F as a use that drives demand for chips and a tool in ASML's own work, not as a substitute for lithography systems; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', is not named in the FY2024 20-F)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "The FY2024 20-F calls ASML 'one of the world’s leading manufacturers of chipmaking equipment' and names as a risk: 'The semiconductor industry can be cyclical and we may be adversely affected by any downturn'; 'As a supplier to the global semiconductor industry, we are subject to the industry’s business cycles.' It adds: 'A high percentage of net sales is derived from a few customers'. No disruption theme in the registry covers lithography systems on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is in the FY2024 20-F only as a use that drives demand for chips; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', is not named in the FY2024 20-F; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', is not named in the FY2024 20-F; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is in the FY2024 20-F only as a use that drives demand for chips and the energy that ASML, its suppliers and its customers use; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', is in the FY2024 20-F only as a use that drives demand for chips and as its staff's transport; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', is in the FY2024 20-F only as a technology that raises the demand for energy; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', is in the FY2024 20-F as a use that drives demand for chips and a tool in ASML's own work, not as a substitute for lithography systems; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', is not named in the FY2024 20-F). cyclical (obsolescence risk 2/5); price rich; Ratio B 2.63x; +119% to EPP floor; model-vs-market gap -1.29; conservative 2yr -22%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.63,
+  "ratio_b_fmt": "2.63x",
+  "epp": 543.62,
+  "epp_gap_pct": 119.3,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.0,
+  "sca": -0.1,
+  "adj_composite": 1.7,
+  "market_composite": 2.99,
+  "adj_gap": -1.29,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -21.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 23.12,
+    "pe": 24.5,
+    "price": 566.44,
+    "desc": "EPS -3.3%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 30.73,
+    "pe": 31.2,
+    "price": 958.78,
+    "desc": "EPS +11.5%/yr (Q1 FY26 outlook YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 37.82,
+    "pe": 37.8,
+    "price": 1429.6,
+    "desc": "EPS +23.7%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 57.62,
+    "pe": 44.1,
+    "price": 2541.04,
+    "desc": "EPS +52.7%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.63,
+   "epp_gap_pct": 119.3,
+   "adj_gap": -1.29,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.2,
+   "epp_gap_pct": 119.3,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -21.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 119.3,
+   "adj_gap": -1.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.17,
+   "epp_gap_pct": 119.3,
+   "adj_gap": -1.23,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.29,
+   "epp_gap_pct": 119.3,
+   "adj_gap": -1.35,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.63,
+   "epp_gap_pct": 119.3,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.63,
+   "epp_gap_pct": 93.0,
+   "adj_gap": -1.19,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.63,
+   "epp_gap_pct": 119.3,
+   "adj_gap": -1.07,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -21.6,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ASML (retrospective, 2026-01-29) ✕ AVOID — Ratio B 2.63x (52.5% downside to Bear €566.44 / +19.9% upside to Bull €1429.60) | Adj composite 1.70 vs market 2.99: gap -1.29 [OVERVALUED] | +119% above the EPP floor €543.62 (22x FY26E €24.71) | Conservative 2-yr case: -21.6% total (-10.8%/yr) | At 48.2x FY26E the 15% hurdle price €1,576.42 sits above the BULL case; revenue +4.9% YoY in Q4 FY25, forward revenues +5.9-15% (Q1 FY26 net sales outlook (release of 2026-01-28)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AM120",
+   "published": "2025-03-05",
+   "filed": "accepted 2025-03-05 12:21 Amsterdam time",
+   "title": "ASML Holding N.V., FY2024 Form 20-F (accession 0000937966-25-000009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm",
+   "supports": "the FY2024 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM114",
+   "published": "2024-02-14",
+   "filed": "accepted 2024-02-14 12:09 Amsterdam time",
+   "title": "ASML Holding N.V., FY2023 Form 20-F (accession 0000937966-24-000008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796624000008/asml-20231231.htm",
+   "supports": "the FY2023 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM109",
+   "published": "2023-02-15",
+   "filed": "accepted 2023-02-15 12:05 Amsterdam time",
+   "title": "ASML Holding N.V., FY2022 Form 20-F (accession 0000937966-23-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796623000014/asml-20221231.htm",
+   "supports": "the FY2022 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM103",
+   "published": "2022-02-09",
+   "filed": "accepted 2022-02-09 12:24 Amsterdam time",
+   "title": "ASML Holding N.V., FY2021 Form 20-F (accession 0000937966-22-000013)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796622000013/asml-20211231.htm",
+   "supports": "the FY2021 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM94",
+   "published": "2021-02-10",
+   "filed": "accepted 2021-02-10 12:10 Amsterdam time",
+   "title": "ASML Holding N.V., FY2020 Form 20-F (accession 0000937966-21-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796621000007/asml-20201231.htm",
+   "supports": "the FY2020 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM88",
+   "published": "2020-02-12",
+   "filed": "accepted 2020-02-12 12:22 Amsterdam time",
+   "title": "ASML Holding N.V., FY2019 Form 20-F (accession 0000937966-20-000011)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796620000011/a2019integratedreportb.htm",
+   "supports": "the FY2019 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM83",
+   "published": "2019-02-06",
+   "filed": "accepted 2019-02-06 12:09 Amsterdam time",
+   "title": "ASML Holding N.V., FY2018 Form 20-F (accession 0000937966-19-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796619000007/a2018integratedreportbased.htm",
+   "supports": "the FY2018 history vintage, with FY2016 and FY2017 as restated; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM76",
+   "published": "2018-02-07",
+   "filed": "accepted 2018-02-07 12:22 Amsterdam time",
+   "title": "ASML Holding N.V., FY2017 Form 20-F (accession 0000937966-18-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796618000007/a2017integratedreportbased.htm",
+   "supports": "the FY2017 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM70",
+   "published": "2017-02-08",
+   "filed": "accepted 2017-02-08 12:24 Amsterdam time",
+   "title": "ASML Holding N.V., FY2016 Form 20-F (accession 0000937966-17-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796617000007/a20-fasml2016.htm",
+   "supports": "the FY2016 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM62",
+   "published": "2016-02-05",
+   "filed": "accepted 2016-02-05 12:15 Amsterdam time",
+   "title": "ASML Holding N.V., FY2015 Form 20-F (accession 0000937966-16-000017)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796616000017/a20-fasml2015.htm",
+   "supports": "the FY2015 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM56",
+   "published": "2015-02-11",
+   "filed": "accepted 2015-02-11 12:15 Amsterdam time",
+   "title": "ASML Holding N.V., FY2014 Form 20-F (accession 0001193125-15-042676)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312515042676/d737660d20f.htm",
+   "supports": "the FY2014 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM50",
+   "published": "2014-02-12",
+   "filed": "accepted 2014-02-12 12:35 Amsterdam time",
+   "title": "ASML Holding N.V., FY2013 Form 20-F (accession 0001193125-14-046822)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312514046822/d546896d20f.htm",
+   "supports": "the FY2013 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM44",
+   "published": "2013-02-13",
+   "filed": "accepted 2013-02-13 12:14 Amsterdam time",
+   "title": "ASML Holding N.V., FY2012 Form 20-F (accession 0001193125-13-053249)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312513053249/d347771d20f.htm",
+   "supports": "the FY2012 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM33",
+   "published": "2012-02-14",
+   "filed": "accepted 2012-02-14 14:43 Amsterdam time",
+   "title": "ASML Holding N.V., FY2011 Form 20-F (accession 0001193125-12-058548)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312512058548/d247418d20f.htm",
+   "supports": "the FY2011 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM28",
+   "published": "2011-02-15",
+   "filed": "accepted 2011-02-15 12:01 Amsterdam time",
+   "title": "ASML Holding N.V., FY2010 Form 20-F (accession 0000950123-11-013996)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000095012311013996/u09689e20vf.htm",
+   "supports": "the FY2010 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM23",
+   "published": "2010-01-29",
+   "filed": "accepted 2010-01-29 13:31 Amsterdam time",
+   "title": "ASML Holding N.V., FY2009 Form 20-F (accession 0000950123-10-006383)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000095012310006383/u08158e20vf.htm",
+   "supports": "the FY2009 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM17",
+   "published": "2009-01-26",
+   "filed": "accepted 2009-01-24 02:20 Amsterdam time, not a trading day: counted from the next one",
+   "title": "ASML Holding N.V., FY2008 Form 20-F (accession 0001156973-09-000036)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000115697309000036/u06035e20vf.htm",
+   "supports": "the FY2008 history vintage, with FY2006 and FY2007 as restated; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AM119",
+   "published": "2025-01-29",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Q4 and full-year 2024 results (Form 6-K, accession 0000937966-25-000003)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000003/pressreleasequarterlyresul.htm",
+   "supports": "the Q4 2024 print, the FY2024 figures, the dividend proposed for 2024 and the outlook for Q1 2025"
+  },
+  {
+   "id": "AM121",
+   "published": "2025-04-16",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Q1 2025 results (Form 6-K, accession 0000937966-25-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000014/pressreleasequarterlyresul.htm",
+   "supports": "the Q1 2025 print and the outlook for Q2 2025"
+  },
+  {
+   "id": "AM122",
+   "published": "2025-07-16",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Q2 2025 results (Form 6-K, accession 0001628280-25-034992)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828025034992/pressreleasequarterlyresul.htm",
+   "supports": "the Q2 2025 print and the outlook for Q3 2025"
+  },
+  {
+   "id": "AM123",
+   "published": "2025-10-15",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Q3 2025 results (Form 6-K, accession 0001628280-25-045043)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828025045043/pressreleasequarterlyresul.htm",
+   "supports": "the Q3 2025 print, the partnership with Mistral AI and the outlook for Q4 2025"
+  },
+  {
+   "id": "AM124",
+   "published": "2026-01-28",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Q4 and full-year 2025 results (Form 6-K, accession 0001628280-26-003701)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/pressreleasefinancialresul.htm",
+   "supports": "the Q4 2025 print, the FY2025 figures, the dividend proposed for 2025, the share buyback program and the outlook for Q1 2026"
+  },
+  {
+   "id": "AM7",
+   "published": "2007-09-25",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Confirms Record Date for Capital Repayment and Reverse Stock Split (Form 6-K, accession 0001156973-07-001476)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000115697307001476/u53770exv99w5.htm",
+   "supports": "the repayment of EUR 2.04 a share and the exchange of shares"
+  },
+  {
+   "id": "AM42",
+   "published": "2012-11-14",
+   "filed": "dated by the release's own dateline; hour unknown",
+   "title": "ASML Holding N.V., Confirms the capital repayment (Form 6-K, accession 0001193125-12-470856)",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312512470856/d439738dex991.htm",
+   "supports": "the repayment of EUR 9.18 a share and the exchange of shares"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-01-29",
+   "title": "Yahoo Finance daily prices, ASML.AS and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ASML.AS/history",
+   "supports": "close €1192.00 as traded on AS_OF (the exchanges of shares of 2007-10-01 and 2012-11-26 undone on the days before each), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2016-02-01"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}
