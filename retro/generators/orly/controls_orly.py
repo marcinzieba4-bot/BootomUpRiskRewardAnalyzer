@@ -3,10 +3,11 @@
 model dated before its publication changes, and whether the first weekly date on or after it does. In memory; nothing on disk changes.
 
     python3 retro/generators/orly/controls_orly.py                              # facts of 2007-2009
+    python3 retro/generators/orly/controls_orly.py 2010-01-01 2013-12-31
 
 A print's control alters its comparable store sales and its quarter EPS (build_orly.py's check_print re-derives every rate from the raw
-figures), a Q4 print's also its full-year revenue; a vintage's its last year's EPS; a guide's its range, or its words; a step of
-the CSK Auto purchase its text.
+figures), a Q4 print's also its full-year revenue; a vintage's its last year's EPS; a guide's its range, or its words, and its
+revenue and margin ranges; a step of the CSK Auto purchase and a repurchase authorization their text.
 """
 import contextlib, copy, io, json, multiprocessing, os, shutil, sys, tempfile
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -51,9 +52,16 @@ for i, g in enumerate(facts0["guides"]):
         k = next(k for k in ("eps_guide", "fy_words") if k in g)
         C.append((f"FY{g['fy']} guide of {g['published']} ({g['doc']}, {k})", g["published"],
                   lambda f, i=i, k=k: f["guides"][i].update({k: f["guides"][i][k] + " CTRL" if k == "fy_words" else [x + 0.1 for x in f["guides"][i][k]]})))
+        for k in ("rev_guide_usd_b", "op_margin_guide_pct"):
+            if k in g:
+                C.append((f"FY{g['fy']} guide of {g['published']} ({g['doc']}, {k})", g["published"],
+                          lambda f, i=i, k=k: f["guides"][i].update({k: [x + 0.1 for x in f["guides"][i][k]]})))
+for i, d in enumerate(facts0.get("capital", [])):
+    if inside(d):
+        C.append((f"repurchase authorization of {d['published']}, its text", d["published"], lambda f, i=i: f["capital"][i].update(text=f["capital"][i]["text"] + " CTRL")))
 for i, d in enumerate(facts0["deal"]):
     if inside(d):
-        C.append((f"CSK Auto step of {d['published']}, its text", d["published"], lambda f, i=i: f["deal"][i].update(text=f["deal"][i]["text"] + " CTRL")))
+        C.append((f"step of {d['published']}, its text", d["published"], lambda f, i=i: f["deal"][i].update(text=f["deal"][i]["text"] + " CTRL")))
 base = build_all(facts0)
 
 
