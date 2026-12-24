@@ -41,7 +41,7 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 | INTU | 2022-2026 | session_01XUZFMjSnwd7KQYSUcXL9LD | 12-24 11:55 | merged, INTU complete (990 dates): 259 dates, RICH 135, CHEAP 81, FAIR 43 (non-GAAP ranges 167, three-year window 91, five-year window 47, FY2015's fall kept a year longer 50) |
 | CSCO | 2022-2026 | session_01XUZFMmS4bR7AdizreJq8gY | 12-24 11:56 | merged, CSCO complete (990 dates): 259 dates, RICH 208, FAIR 50, CHEAP 1 (five-year window 88, non-GAAP EPS 73, signals at XBULL 72 and at BEAR 51, margin guides as a step 68) |
 | LRCX | 2022-2026 | session_01XUZFMjo5LBRFj5juDpp2ct | 12-24 12:05 | merged, LRCX complete (990 dates): 259 dates, RICH 196, CHEAP 39, FAIR 24 (three-year window 93, five-year window 50, the last four quarters' EPS 38) |
-| SAP | 2022-2026 | session_01XUZFMihzTs1whWdnMq3v7K | 12-24 12:10 | running |
+| SAP | 2022-2026 | session_01XUZFMihzTs1whWdnMq3v7K | 12-24 12:10 | merged, SAP complete (990 dates): 259 dates, RICH 180, CHEAP 51, FAIR 28 (FY2021 without its net equity gains 58, non-IFRS EPS 56, five-year window 35) |
 
 ## Decisions given to sessions
 
