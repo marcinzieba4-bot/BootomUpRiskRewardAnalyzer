@@ -4,12 +4,11 @@ Download the AIR (EADS N.V.) documents (session scratchpad, never committed) and
 
     python3 retro/generators/air/fetch_air.py DIR
 
-Two sources, a generic client name, no contact address:
-  - cnmv.es, the official register of the Spanish securities regulator (EADS was also listed in Madrid): every release with its
-    registration time, index at https://www.cnmv.es/portal/HR/BusquedaHR. robots.txt closes only *.shtml pages;
-  - the company's own site, files under /sites/default/files/2021-07/. A bot check answers some requests with a short HTML page
-    instead of the file. Such an answer is a refusal: this script reports it and never repeats the request in the same run. The files
-    below are the ones it served on 2026-12-24.
+One source, a generic client name, no contact address: cnmv.es, the official register of the Spanish securities regulator (EADS was also
+listed in Madrid), index at https://www.cnmv.es/portal/HR/BusquedaHR. robots.txt closes only *.shtml pages; the legal notice allows other use
+of the information if it is reproduced faithfully and the source is named (both read 2026-12-24). The company's own site is not used: its terms
+prohibit extracting or re-using its content (read 2026-12-24). Older releases and accounts are scans without a text layer: gen_air.py holds the
+figures read from their pages.
 Each PDF gets NAME.txt (pdftotext -layout) and NAME.raw.txt (reading order, for sentences in two-column pages).
 """
 import os
@@ -19,7 +18,6 @@ import time
 import urllib.request
 
 UA = {"User-Agent": "retro-research/1.0"}
-SITE = "https://www.airbus.com/sites/default/files/2021-07/"
 CNMV = {      # registration number: (registered, Madrid time; document)
     "17979": ("2005-03-09 18:30", "https://www.cnmv.es/webservices/verdocumento/ver?e=Vilv2ExK8MkCv6xb052R8noVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE"),
     "20169": ("2006-03-08 09:02", "https://www.cnmv.es/webservices/verdocumento/ver?e=%2bjE2LkiCjc0gmd4EQgoi9noVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE"),
@@ -53,34 +51,62 @@ CNMV = {      # registration number: (registered, Madrid time; document)
     "29346": ("2009-07-28 13:00", "https://www.cnmv.es/webservices/verdocumento/ver?e=dZZZsXb8K8jhu24MHx55VXoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE"),
     "30043": ("2009-11-16 09:58", "https://www.cnmv.es/webservices/verdocumento/ver?e=xqR02Uq34PgbwSlw53CE6HoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE"),
     "116360": ("2009-11-16 15:04", "https://www.cnmv.es/webservices/verdocumento/ver?e=38AA1NZGhkfWjEpquOHanrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "9839": ("2001-03-19 11:38", "https://www.cnmv.es/webservices/verdocumento/ver?e=iAE%2f1ToZMgDWg6rofeyjph%2f4NXo3a%2fZf%2bL1UYBcVzRF1eq1W238ebQFWOKTuGvYU"),
+    "12157": ("2002-03-21 17:54", "https://www.cnmv.es/webservices/verdocumento/ver?e=CZJcFFO7wyUWt%2bXGq%2bFiSHoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE"),
+    "13951": ("2003-03-10 08:18", "https://www.cnmv.es/webservices/verdocumento/ver?e=sUL1u2WZNi%2fQS3cd2MY7RXoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE"),
+    "15979": ("2004-03-08 08:35", "https://www.cnmv.es/webservices/verdocumento/ver?e=KGjI4HBS9sc2i9POL8xwznoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE"),
+    "17975": ("2005-03-09 08:43", "https://www.cnmv.es/webservices/verdocumento/ver?e=CPxGEEYGSpC7im6USdDjq3oVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE"),
+    "20636": ("2006-05-16 08:41", "https://www.cnmv.es/webservices/verdocumento/ver?e=RWqnLcMg3KvIkacgXQoYN3oVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE"),
+    "65986": ("2006-04-24 13:26", "https://www.cnmv.es/webservices/verdocumento/ver?e=iABuDROh0RIOdRmRgdTSRnoVWDfesgkpo6eZDnmbdpma3phc%2fKDdGHMm7I9fO0VE"),
+    "113729": ("2009-09-15 08:22", "https://www.cnmv.es/webservices/verdocumento/ver?e=020kWLkTYtsIFyL3GLXoqrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
 }
-COMPANY = [
-    "annual-report-reference-document-2001-en",
-    "result_pre_fy_2002_en",
-    "annual-report02-annual-review-en",
-    "eads-financial-statements-and-corporate-governance-2003",
-    "result_pre_fy_2004_en",
-    "result_pre_fy_2005_en",
-    "result_pre_fy_2006_en",
-    "annual-review-2006",
-    "financial-statements-and-corporate-governance-2006",
-    "result_pre_h1_2006_en",
-    "result_pre_q3_2006_en",
-    "result_pre_q1_2006_en",
-    "result_pre_h1_2007_en",
-    "result_pre_q3_2007_en",
-    "result_pre_fy_2007_en",
-    "annual-review-2007",
-    "financial-statements-and-corporate-governance-2007",
-    "Full_year_earnings_2008_en_0",
-    "annual-report08-annual-review-en",
-    "annual-report08-financial-statements-2008-en",
-    "annual-report08-registration-document-business-governance-en-08-1",
-    "eads-annual-report-2004",
-    "1st_Quarter_earnings_2009_en",
-    "eads-annual-review-2009-bringing-our-world-together",
-]
-URLS = {**{f"R{n}": u for n, (_, u) in CNMV.items()}, **{n: f"{SITE}{n}.pdf" for n in COMPANY}}
+# the annual accounts the register holds as scans, by file number: (date the register shows, address)
+AUDITA = {
+    "8458": ("2004-07-21", "https://www.cnmv.es/AUDITA/2003/8458.pdf"),
+    "10177": ("2007-06-14", "https://www.cnmv.es/AUDITA/2006/10177.pdf"),      # the register shows 2007-06-13, two letters bound into the file say 2007-06-14
+}
+# 2010-2013: the releases read for the second range (gen_air_2010.py)
+CNMV_2010 = {
+    "122088": ("2010-03-09 08:33", "https://www.cnmv.es/webservices/verdocumento/ver?e=oQVgwAm9zA%2bBxYosMImFKrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "122089": ("2010-03-09 08:36", "https://www.cnmv.es/webservices/verdocumento/ver?e=yhaZ5XdU5t8HfzKS8HUc3bojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "125309": ("2010-05-14 08:36", "https://www.cnmv.es/webservices/verdocumento/ver?e=YDSaQFtYI1Gv9lgCOiDE%2fLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "128778": ("2010-07-30 09:54", "https://www.cnmv.es/webservices/verdocumento/ver?e=S0n5RSW9pFFQZpW1LdNL7Lojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "128818": ("2010-07-30 11:46", "https://www.cnmv.es/webservices/verdocumento/ver?e=zAFZTJ117k6vAkJ7kLGYPbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "130626": ("2010-09-22 16:46", "https://www.cnmv.es/webservices/verdocumento/ver?e=WDfcSfKNmsEHeu8SImbRC7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "132784": ("2010-11-08 09:25", "https://www.cnmv.es/webservices/verdocumento/ver?e=SaOy9%2bZNauympCysWNU%2bG7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "132948": ("2010-11-12 07:42", "https://www.cnmv.es/webservices/verdocumento/ver?e=V%2fCQveX2s0r%2fIq7lipBcx7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "139870": ("2011-03-09 12:13", "https://www.cnmv.es/webservices/verdocumento/ver?e=2%2b0NUmYr1dV0H9g2ZeHDFrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "141113": ("2011-03-29 08:24", "https://www.cnmv.es/webservices/verdocumento/ver?e=mdUKXO%2by%2fyR82dDaIrfEvrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "141896": ("2011-04-07 15:33", "https://www.cnmv.es/webservices/verdocumento/ver?e=blACNvrP7zSnqPW8X8hBgbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "143897": ("2011-05-13 10:52", "https://www.cnmv.es/webservices/verdocumento/ver?e=W71zXwVbJfyjEBuPBBo3JLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "144218": ("2011-05-20 12:12", "https://www.cnmv.es/webservices/verdocumento/ver?e=1NPaJ3waQLRcd3rhr5%2bhubojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "148344": ("2011-07-27 11:45", "https://www.cnmv.es/webservices/verdocumento/ver?e=mWNDFNV6dkBaG5BRU3fHjLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "148617": ("2011-07-29 10:47", "https://www.cnmv.es/webservices/verdocumento/ver?e=O3AV2pU9ms8kyYNFJvXQybojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "148725": ("2011-08-02 07:10", "https://www.cnmv.es/webservices/verdocumento/ver?e=CpeQ2LtHsCTRi%2bMTVp5vr7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "153071": ("2011-11-10 08:11", "https://www.cnmv.es/webservices/verdocumento/ver?e=DAznr38avGaQJYVlTeXDpLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "159897": ("2012-03-08 08:00", "https://www.cnmv.es/webservices/verdocumento/ver?e=QJs%2fS2SskAb%2b2UrwzzeqaLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "164139": ("2012-05-16 09:33", "https://www.cnmv.es/webservices/verdocumento/ver?e=NCaqSRnmcmCfYnc9yRzqHbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "171141": ("2012-07-27 08:17", "https://www.cnmv.es/webservices/verdocumento/ver?e=KlzOmyRl38jyYJC5N9ti7rojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "173502": ("2012-09-12 19:37", "https://www.cnmv.es/webservices/verdocumento/ver?e=Yt3ZKsvltg2Dwjws5p4F2bojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "174685": ("2012-10-10 15:53", "https://www.cnmv.es/webservices/verdocumento/ver?e=Gnalft7dpXUjifjeulId07ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "176449": ("2012-11-08 10:37", "https://www.cnmv.es/webservices/verdocumento/ver?e=v5tAYSFytCzTOlxTrPaCJrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "178394": ("2012-12-05 18:51", "https://www.cnmv.es/webservices/verdocumento/ver?e=l8GcD9L6ifB1zHJ77ypnOLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "182818": ("2013-02-27 09:21", "https://www.cnmv.es/webservices/verdocumento/ver?e=ni5ExNLN%2b6JIom0JDB1Vwbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "182822": ("2013-02-27 10:01", "https://www.cnmv.es/webservices/verdocumento/ver?e=9Ax%2fZ%2bpT1Qq0ZvhjgnVuWLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "184572": ("2013-03-27 21:44", "https://www.cnmv.es/webservices/verdocumento/ver?e=WwPK2iiqDK1Fg8dxF8KS2bojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "184704": ("2013-04-03 12:59", "https://www.cnmv.es/webservices/verdocumento/ver?e=VGjwFRh2vtsN%2fuUpaQUaXbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "184997": ("2013-04-09 13:53", "https://www.cnmv.es/webservices/verdocumento/ver?e=lk%2bJ%2bGm8%2fbWvMQWskNa3ILojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "185277": ("2013-04-17 16:50", "https://www.cnmv.es/webservices/verdocumento/ver?e=uYjU0MgPBMYD5%2bV1dbtjdLojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "187208": ("2013-05-14 08:31", "https://www.cnmv.es/webservices/verdocumento/ver?e=bA4s4PSDEmVb5K%2fS0Pp3l7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "190099": ("2013-07-04 14:29", "https://www.cnmv.es/webservices/verdocumento/ver?e=BR1hNUSSGP3Vy8Dq7Q6WG7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "191392": ("2013-07-31 07:58", "https://www.cnmv.es/webservices/verdocumento/ver?e=35OH7zJX%2fDeolco0EErN17ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "193476": ("2013-10-04 16:26", "https://www.cnmv.es/webservices/verdocumento/ver?e=pztzbK%2bZmLwKQZzmqLj93bojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "195180": ("2013-11-14 11:57", "https://www.cnmv.es/webservices/verdocumento/ver?e=0cfbkA3xQbTqcrAzOOuOdbojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "196634": ("2013-12-10 09:47", "https://www.cnmv.es/webservices/verdocumento/ver?e=u2VrqFhCPW5nPjg83PUgyrojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+    "196708": ("2013-12-11 18:30", "https://www.cnmv.es/webservices/verdocumento/ver?e=eF%2fzjU360bUJbgK%2bRw%2b6O7ojc5caDaczWitwUsYwRmRQSRh0dt1K2vXNhAR3mLSV"),
+}
+CNMV.update(CNMV_2010)
+URLS = {**{f"R{n}": u for n, (_, u) in CNMV.items()}, **{f"A{n}": u for n, (_, u) in AUDITA.items()}}
 
 
 def main(d):
@@ -98,7 +124,7 @@ def main(d):
                 fh.write(b)
         subprocess.run(["pdftotext", "-layout", pdf, os.path.join(d, name + ".txt")], check=True, stderr=subprocess.DEVNULL)
         subprocess.run(["pdftotext", pdf, os.path.join(d, name + ".raw.txt")], check=True, stderr=subprocess.DEVNULL)
-    print(len(URLS) - len(refused), "documents;", "refused by the site, not repeated: " + ", ".join(refused) if refused else "none refused")
+    print(len(URLS) - len(refused), "documents;", "no PDF answered: " + ", ".join(refused) if refused else "none refused")
 
 
 if __name__ == "__main__":

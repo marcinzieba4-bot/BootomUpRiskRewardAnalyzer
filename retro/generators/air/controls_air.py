@@ -4,6 +4,7 @@ the range, and require that no model dated before the fact's publication changes
 does (a fact that changes nothing is 'inert').
 
     python3 retro/generators/air/controls_air.py [--from 2006-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    python3 retro/generators/air/controls_air.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
 
 Each print's EBIT* is raised EUR 100M and its revenues EUR 500M (the rates re-derived); each Q4 print's full-year
 EPS and each vintage's last-year EPS is raised 0.01; each outlook's words and each dated note are replaced; each dividend is set to 9.99.
@@ -83,6 +84,16 @@ for i, g in enumerate(facts0["guides"]):
     if inside(g):
         cs.append((f"FY{g['fy']} outlook ({g['doc']}), words replaced", g["published"],
                    lambda f, i=i: f["guides"][i].update(words="CONTROL", translation="CONTROL", doc="CONTROL")))
+for i, g in enumerate(facts0["guides"]):                    # (2010-2013) the figures that are fields, and the floors
+    for k, d in (("eps", 0.1), ("rev_growth", 1.0)):
+        if inside(g) and k in g:
+            cs.append((f"FY{g['fy']} outlook ({g['doc']}), {k} +{d}", g["published"], lambda f, i=i, k=k, d=d: f["guides"][i].update({k: f["guides"][i][k] + d})))
+    if inside(g) and "eps_bound" in g:
+        cs.append((f"FY{g['fy']} outlook ({g['doc']}), floor replaced", g["published"], lambda f, i=i: f["guides"][i].update(eps_bound="CONTROL")))
+for i, p in enumerate(facts0["prints"]):
+    if inside(p) and p.get("eps_restated"):
+        cs.append((f"{p['quarter']} print, first figure for {p['eps_restated']['fy']} +0.01", p["published"], lambda f, i=i: f["prints"][i]["eps_restated"].update(
+            eps=f["prints"][i]["eps_restated"]["eps"] + 0.01)))
 for i, x in enumerate(facts0["notes"]):
     if inside(x):
         cs.append((f"{x['kind']} note of {x['published']}, text replaced", x["published"], lambda f, i=i: f["notes"][i].update(text="CONTROL")))

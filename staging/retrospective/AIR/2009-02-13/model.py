@@ -21,60 +21,52 @@ METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro meth
                "derived from dated facts by frozen rules (retro/README.md); aerospace signals")
 SOURCES = [
     {
-        "id": "EA9",
-        "published": "2008-04-25",
-        "filed": "approved by the Dutch AFM on 2008-04-24, no hour given, so used from the next trading day",
-        "title": "EADS Financial Statements and Corporate Governance 2007 (Registration Document, part 1)",
-        "url": "https://www.eads.com/",
-        "supports": "FY2007 income statement, share count, market cycle"
+        "id": "RA9",
+        "published": "2007-06-15",
+        "filed": "annual accounts in the CNMV's register (Spain) under no. 10177, dated 2007-06-14, no hour given, so used from the next trading day",
+        "title": "EADS Registration Document 2006 (Spanish edition)",
+        "url": "https://www.cnmv.es/",
+        "supports": "FY2006 and FY2005 income statement, average share counts, market cycle (scan, read by eye)"
     },
     {
-        "id": "EA1",
-        "published": "2002-04-22",
-        "filed": "file of 2002-04-19, no hour given, so used from the next trading day",
-        "title": "EADS Reference Document 2001",
-        "url": "https://www.eads.com/",
-        "supports": "FY2001 and FY2000 figures, share prices by month"
+        "id": "RA2",
+        "published": "2002-03-22",
+        "filed": "registered with the CNMV (Spain) as no. 12157 on 2002-03-21 at 17:54, after the Paris close, so used from the next trading day",
+        "title": "EADS full-year 2001 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "FY2001 and pro forma FY2000 figures (scan, read by eye)"
     },
     {
-        "id": "EA2",
+        "id": "RA3",
         "published": "2003-03-10",
-        "filed": "presentation of 2003-03-10, the day of the results release, which the company put out before the open",
-        "title": "EADS full-year 2002 results presentation",
-        "url": "https://www.eads.com/",
-        "supports": "EPS before goodwill and exceptionals 2002 and 2001"
+        "filed": "registered with the CNMV (Spain) as no. 13951 on 2003-03-10 at 08:18, before the Paris close",
+        "title": "EADS full-year 2002 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "EPS before goodwill and exceptionals 2002 and 2001 (scan, read by eye)"
     },
     {
-        "id": "EA4",
-        "published": "2005-03-09",
-        "filed": "presentation of 2005-03-09, the day of the results release, which the company put out before the open",
-        "title": "EADS full-year 2004 results presentation",
-        "url": "https://www.eads.com/",
-        "supports": "EPS before goodwill and exceptionals 2003"
+        "id": "RA4",
+        "published": "2004-03-08",
+        "filed": "registered with the CNMV (Spain) as no. 15979 on 2004-03-08 at 08:35, before the Paris close",
+        "title": "EADS full-year 2003 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "EPS before goodwill and exceptionals 2003 (scan, read by eye)"
     },
     {
-        "id": "EA5",
+        "id": "RA6",
         "published": "2006-03-08",
-        "filed": "presentation of 2006-03-08, the day of the results release, which the company put out before the open",
-        "title": "EADS full-year 2005 results presentation",
-        "url": "https://www.eads.com/",
-        "supports": "EPS before goodwill and exceptionals 2004, restated"
+        "filed": "registered with the CNMV (Spain) as no. 20169 on 2006-03-08 at 09:02, before the Paris close",
+        "title": "EADS full-year 2005 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "EPS 2005 and 2004 as reported (scan, read by eye)"
     },
     {
-        "id": "EA6",
+        "id": "RA7",
         "published": "2007-03-09",
-        "filed": "presentation of 2007-03-09, the day of the results release, which the company put out before the open",
-        "title": "EADS full-year 2006 results presentation",
-        "url": "https://www.eads.com/",
-        "supports": "EPS before goodwill and exceptionals 2005 and 2006, the one-time effects of 2006"
-    },
-    {
-        "id": "EA8",
-        "published": "2008-03-11",
-        "filed": "presentation of 2008-03-11, the day of the results release, which the company put out before the open",
-        "title": "EADS full-year 2007 results presentation",
-        "url": "https://www.eads.com/",
-        "supports": "EPS before goodwill and exceptionals 2007"
+        "filed": "registered with the CNMV (Spain) as no. 22914 on 2007-03-09 at 08:28, before the Paris close",
+        "title": "EADS full-year 2006 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "FY2006 figures, impact of the A380 and A350 on 2006 (scan, read by eye)"
     },
     {
         "id": "ES4",
@@ -83,6 +75,22 @@ SOURCES = [
         "title": "EADS full-year 2007 results release",
         "url": "https://www.cnmv.es/",
         "supports": "Q4 and FY2007 figures by division, dividend, 2008 outlook"
+    },
+    {
+        "id": "ES1",
+        "published": "2007-07-26",
+        "filed": "registered with the CNMV (Spain) as no. 24000 on 2007-07-26 at 08:45, before the Paris close; read in no. 24004, registered 2007-07-26 at 10:21",
+        "title": "EADS first-half 2007 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "Q2 2007 and first-half figures, 2007 outlook"
+    },
+    {
+        "id": "ES3",
+        "published": "2007-11-08",
+        "filed": "registered with the CNMV (Spain) as no. 24610 on 2007-11-08 at 08:24, before the Paris close; read in no. 24614, registered 2007-11-08 at 10:37",
+        "title": "EADS nine-month 2007 results release",
+        "url": "https://www.cnmv.es/",
+        "supports": "Q3 2007 and nine-month figures, 2007 outlook"
     },
     {
         "id": "ES6",
@@ -137,7 +145,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": 'CYCLICAL',
     "risk": 2,
-    "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Financial Statements 2007 says: 'Historically, the market for commercial passenger aircraft has shown cyclical trends'; no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+    "why": "aircraft, helicopters, space and defence systems, sold to airlines, lessors and governments; its own Registration Document 2006 says: 'Tradicionalmente, el mercado de aviones comerciales para el transporte de pasajeros ha mostrado tendencias cíclicas' (translation: traditionally, the market for commercial passenger aircraft has shown cyclical trends); no disruption theme in the registry is live for an aerospace company on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
     "theme_watch": [],
     "evidence": [],
 }
@@ -146,10 +154,10 @@ PIT_PROFILE = {
 CURRENT_PRICE   = 13.56   # EUR, Euronext Paris close 2009-02-13, as traded
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
-PE_PCTL         = {'p5': 5.5, 'p10': 6.2, 'p25': 9.1, 'median': 12.1, 'p75': 14.0, 'p90': 17.9, 'max': 20.9}   # current-FY P/E over the window below
+PE_PCTL         = {'p5': 5.8, 'p10': 6.6, 'p25': 9.2, 'median': 12.8, 'p75': 14.9, 'p90': 17.9, 'max': 20.9}   # current-FY P/E over the window below
 PE_NOW_PCTL     = 9    # share of those daily P/Es at or below the AS_OF one
 WINDOW_LABEL    = '7.4-yr ex-FY06 ex-FY07'   # P/E window: 2001-09-03 .. AS_OF, the price series' own start; the excluded years' days left out
-YEARLY_MIN_PE   = [('2001', 9.6, '2001-09-21'), ('2002', 10.5, '2002-10-07'), ('2003', 6.8, '2003-03-10'), ('2004', 9.9, '2004-03-22'), ('2005', 9.4, '2005-01-05'), ('2008', 4.3, '2008-10-16'), ('2009', 5.6, '2009-01-14')]   # (calendar year, lowest P/E, date)
+YEARLY_MIN_PE   = [('2001', 9.6, '2001-09-21'), ('2002', 10.5, '2002-10-07'), ('2003', 6.8, '2003-03-10'), ('2004', 11.0, '2004-03-22'), ('2005', 9.9, '2005-01-05'), ('2008', 4.5, '2008-10-16'), ('2009', 5.9, '2009-01-14')]   # (calendar year, lowest P/E, date)
 VOL_ANNUAL_PCT  = 0.622   # 1-yr realized, daily log returns
 VOL_BETA        = 0.60    # 1-yr beta vs S&P 500
 VOL_52W_LOW     = 9.29
@@ -157,13 +165,13 @@ VOL_52W_HIGH    = 19.46
 REF_LOW         = 9.55   # lowest close of the last 52 weeks, 2008-10-16
 REF_LOW_LABEL   = 'October'
 
-# ── FACTS: company history (EA9, EA1, EA2, EA4, EA5, EA6, EA8, vintage 2008-04-25) ──
-EPS_NORM      = {2001: 1.0, 2002: 0.87, 2003: 0.96, 2004: 1.68, 2005: 2.23}   # the company's EPS* before goodwill and exceptionals (amortisation and impairment of goodwill, fair-value adjustments from the EADS, Airbus and MBDA combinations, the dilution gain of 2001), each year from the latest presentation that prints it, on the average share count; FY00 is excluded: a loss on the company's own figure before goodwill and exceptionals, €-0.06 a share pro forma; FY06 is excluded: the company lists one-time effects on the A380, A400M and A350 of around €3.4 billion in EBIT* against €199 million of net income before goodwill and exceptionals (€0.25 a share), and publishes no figure without them; FY07 is excluded: a loss even on the company's own figure before goodwill and exceptionals, €-0.54 a share (€-0.56 as reported)
+# ── FACTS: company history (RA9, RA2, RA3, RA4, RA6, RA7, vintage 2007-06-15, FY07 from ES4 (2008-03-11)) ──
+EPS_NORM      = {2001: 1.0, 2002: 0.87, 2003: 0.96, 2004: 1.5, 2005: 2.11}   # two bases: 2001 to 2003 are the company's EPS before goodwill and exceptionals (amortisation of goodwill, fair-value adjustments from the EADS, Airbus and MBDA combinations, the dilution gain of 2001), 2004 on is EPS as reported, because the releases print no other; on the average share count; FY00 is excluded: a loss on the company's own figure before goodwill and exceptionals, €-0.06 a share pro forma; FY06 is excluded: the company's own full-year 2006 release puts the impact of the A380 issues at €2.5 billion and A350 charges at €0.5 billion, against €99 million of net income (€0.12 a share), and gives no figure per share without them; FY07 is excluded: a loss as the company reports it, €-0.56 a share
 REVENUE_HIST  = {2000: 24.208, 2001: 30.798, 2002: 29.901, 2003: 30.133, 2004: 31.761, 2005: 34.206, 2006: 39.434, 2007: 39.123}   # revenues (2000 pro forma), EUR bn
-SHARES_HIST   = {2001: 807.296, 2002: 804.117, 2003: 800.957, 2004: 801.035, 2005: 794.734, 2006: 800.185, 2007: 803.128}   # average shares outstanding, millions
+SHARES_HIST   = {2001: 807.296, 2002: 804.117, 2003: 800.957, 2004: 801.035, 2005: 794.734, 2006: 800.185}   # average shares outstanding, millions
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2008E', 'FY08E', 'FY2010E', 'FY07'
 PREV_FY_MARGIN = 0.13   # EBIT* margin, FY07 EBIT* €52M / revenues €39,123M
-CHECK_NET_MARGIN = 5.17   # FY05 net income before goodwill and exceptionals €1,769M / revenues, %, for the EPS check
+CHECK_NET_MARGIN = 4.9   # FY05 net income €1,676M / revenues, %, for the EPS check
 TAX_RATE      = 0.3254   # FY05 income tax €825M / profit before tax €2,535M, the last year with neither a loss nor a tax credit
 CONS_DIVIDEND = 0.12   # the dividend for 2007, proposed 2008-03-11
 VOL_DIVIDEND  = CONS_DIVIDEND
@@ -172,8 +180,8 @@ MARGIN_SIGNAL_NAME = "EBIT* margin change (quarter)"
 # ── FACTS: latest print (ES8, published 2008-11-14) and FY08 outlook ──
 LATEST          = {'quarter': 'Q3 2008', 'release': '2008-11-14, before the Paris close', 'sales_b': 9.701, 'sales_pct': 5.5, 'ebit_margin': 8.87, 'ebit_margin_bp': 1659.8, 'book_b': 400.676, 'book_pct': 31.5, 'deliv_pct': 5.1, 'fcf_margin': 6.65, 'fcf_margin_bp': 604.4, 'ytd': 'nine months', 'eps_q': 0.84, 'eps_q_prior': -0.97}
 PREV_SALES      = (4.9, 'Q2 2008')
-EPP_TODAY_EPS   = 2.23   # FY2008E: no EPS guide, FY05's €2.23 stands (FY2006 to FY2007 are excluded); FY06 is excluded: the company lists one-time effects on the A380, A400M and A350 of around €3.4 billion in EBIT* against €199 million of net income before goodwill and exceptionals (€0.25 a share), and publishes no figure without them; FY07 is excluded: a loss even on the company's own figure before goodwill and exceptionals, €-0.54 a share (€-0.56 as reported)
-EPS_LABEL       = "FY2008E: no EPS guide, FY05's €2.23 stands (FY2006 to FY2007 are excluded)"
+EPP_TODAY_EPS   = 2.11   # FY2008E: no EPS guide, FY05's €2.11 stands (FY2006 to FY2007 are excluded); FY06 is excluded: the company's own full-year 2006 release puts the impact of the A380 issues at €2.5 billion and A350 charges at €0.5 billion, against €99 million of net income (€0.12 a share), and gives no figure per share without them; FY07 is excluded: a loss as the company reports it, €-0.56 a share
+EPS_LABEL       = "FY2008E: no EPS guide, FY05's €2.11 stands (FY2006 to FY2007 are excluded)"
 FWD_GUIDE       = (5.5, 5.5)   # no revenue guide in numbers: Q3 2008 reported growth
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY08 revenue guide in numbers, Q3 2008 reported growth', 'Q3 2008', 'Q3 reported revenue growth'
 GUIDE_TEXT      = "FY08 outlook (nine-month 2008 release): 'Las previsiones de crecimiento de los ingresos de EADS a más de 40.000 millones de euros en 2008 permanecen invariables, con más de 470 entregas de aviones en el ejercicio.' (translation: the forecast of 2008 revenues above €40 billion is unchanged, on more than 470 deliveries; EBIT* should exceed the €1.8 billion forecast, before any further A400M effect); no figure for EPS or revenue growth"
@@ -181,7 +189,7 @@ MARGIN_GUIDED   = False   # False: no margin guide in numbers, so no guided step
 FY_MARGIN_BASE  = 0.13
 FY_REVENUE_B    = 41.27
 FY_REVENUE_LABEL = 'Q3 2008 reported growth, applied to the year'
-SHARES_DIL_B    = 0.8031
+SHARES_DIL_B    = 0.8002
 GROUPS          = [('Airbus', 25.216, 0.1), ('Military Transport Aircraft', 1.14, -48.2), ('Eurocopter', 4.172, 9.7), ('EADS Astrium', 3.55, 10.5), ('Defence & Security', 5.465, -6.8), ('Other Businesses', 1.269, 1.0)]
 GROUPS_BASIS    = 'FY07 revenues by division before consolidation'
 NEXT_PRINT      = 'Q4 2008 print'
@@ -288,7 +296,7 @@ CONS_EPS_CAGR = max(0.0, SCENARIO_CAGR["BASE"] - 0.02)
 CONS_EXIT_PE  = float(math.floor(PE_PCTL["median"]))
 
 # ── SIGNALS (thresholds frozen; values are the latest reported quarter) ───────
-# thresholds by rule T (retro/README.md, AIR; retro/facts/AIR.json, rule_t): BULL = the median of the annual changes of 2001-2006,
+# thresholds by rule T (retro/README.md, AIR; retro/facts/AIR.json, rule_t): BULL = the median of the annual changes of 2001-2006 (cash: 2003-2006),
 # XBULL = the best year, BASE = the worst year, BEAR = one median-to-worst step beyond the worst; retro/build_air.py re-derives
 # these numbers from the fact sheet's raw figures. Revenue, EBIT* margin and deliveries: the latest quarter; the order book: at the
 # quarter's end; free cash flow before customer financing: January to the quarter's end. Each against the year before
@@ -302,7 +310,7 @@ SIGNALS = [
      "Airlines cancel and stop ordering"),
     ("Airbus deliveries (quarter)", "% YoY", -18.0, -7.0, 5.0, 18.0, float(LATEST["deliv_pct"]), True,
      "Airlines cannot finance new aircraft"),
-    ("Free cash flow margin (YTD)", "bp YoY", -780.0, -430.0, -90.0, 520.0, float(LATEST["fcf_margin_bp"]), True,
+    ("Free cash flow margin (YTD)", "bp YoY", -840.0, -430.0, -30.0, 520.0, float(LATEST["fcf_margin_bp"]), True,
      "Advance payments dry up, stocks build"),
     (THEME_SIGNAL_NAME, "/4", 1.0, 2.0, 3.0, 4.0, 2.0, True,
      THEME_SIGNAL_TRIGGER),
