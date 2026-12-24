@@ -1852,7 +1852,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <AIR guide plant>
                # </AIR guide plant>
                # <RHM guide plant>
-               "RHM": dict(doc="PLANTED", words="PLANTED", sales_b=0.01, sales_growth=-99.0, sales_quote="PLANTED", sales_word="PLANTED"),
+               "RHM": dict(doc="PLANTED", words="PLANTED", sales_b=0.01, sales_growth=-99.0, sales_quote="PLANTED", sales_word="PLANTED", op_margin=99.0, op_margin_quote="PLANTED"),
                # </RHM guide plant>
                # <ORLY guide plant>
                "ORLY": dict(eps_guide_note="PLANTED", eps_guide_gaap=[0.1, 0.2], fy_words="PLANTED", rev_guide_usd_b=[0.01, 0.02], op_margin_guide_pct=[1.0, 2.0],
@@ -9159,6 +9159,7 @@ try:
                  prev_fy_sales_growth=-60.0, prev_fy_df_pct=-60.0, prev_fy_au_pct=-60.0, prev_fy_bl_pct=-60.0, tax_rate=0.99, fcf_m=99999.0, cash_m=99999.0)
         for k, x in (("eps_normalized", 0.01), ("revenue_eur_b", 0.01), ("shares_m", 1.0)):
             w[k] = {**{y: x for y in v0[k]}, str(y0): x}
+        w["operating_margin"] = {"by_year": {y: 0.1 for y in w["eps_normalized"]}, "note": "PLANTED"}      # (RHM 2014-2017)
         f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], **GUIDE_PLANT})

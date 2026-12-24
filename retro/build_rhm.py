@@ -17,7 +17,10 @@ The method r2 inputs map as follows (retro/README.md, "RHM"):
     EBIT or one sector's sales, which are text, so the latest quarter's sales growth as reported stands (no report states a currency effect),
     From the Annual Report 2009 every outlook gives group sales, a point or a range: BASE takes it against the last year's sales,
   - 2009 is a loss with no figure per share without its one-offs: excluded as the latest year and a gap after (the MU loss rule),
-  - guided margin step: none (EBIT outlooks are in euros),
+  - 2013 and 2014 are distorted (special items above net income, no company figure per share without them): each is excluded with its own days as
+    the latest year and stays a gap after (the NKE FY2018 rule); FY2012's EPS stands until the Annual Report 2015,
+  - guided margin step: none while the outlooks give EBIT in euros; from the Annual Report 2014 they give the group's operating margin in percent,
+    and the step runs from the operating margin of the last full year, the year whose EPS stands (the V and BMW rule),
   - price rows without volume (days Xetra was closed) are dropped (the RHO reading).
 
 Output goes to staging/retrospective/RHM until the series is added to the archive (--out archive/retrospective/RHM).
@@ -25,6 +28,7 @@ Output goes to staging/retrospective/RHM until the series is added to the archiv
 Usage
   python3 retro/build_rhm.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_rhm.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_rhm.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RHM/20*/ --no-index
 """
 import argparse
@@ -53,7 +57,8 @@ RULE_T_KEYS = {"defence_ebit": 1, "auto_ebit": 1, "sales": 1, "ebit_margin": 10,
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "less_source", "release", "release_time", "raw", "sales_b", "sales_pct", "df_pct", "au_pct",
               "bl_pct", "ebit_margin", "ebit_margin_bp", "pretax_margin", "pretax_margin_bp", "eps_q", "eps_q_prior", "eps_how", "shares_m",
               "shares_basis", "lc_pct", "lc_note", "factors_note", "next_print"}
-GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "sales_b", "sales_growth", "sales_quote", "sales_word", "sales_range_b", "sales_growth_range"}
+GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "sales_b", "sales_growth", "sales_quote", "sales_word", "sales_range_b", "sales_growth_range",
+              "sales_growth_stated", "op_margin", "op_margin_quote"}
 FLOWS = ("sales_m", "ebit_m", "ebt_m", "net_m", "df_sales_m", "df_ebit_m", "au_sales_m", "au_ebit_m")
 
 
@@ -121,8 +126,8 @@ def check_price_basis(facts, px, as_of):
     """The closes must give the yearly high, low and last close that the reports public on AS_OF print for the ordinary share."""
     pb = facts["price_basis"]
     done = {"RM2": ["2003"], "RM9": ["2003", "2004", "2005", "2006", "2007"], "RM14": list(pb["yearly_close_high_low_last"])}
-    later = facts.get("price_basis_2010_2013", {"sources": {}, "yearly_close_high_low_last": {}})
-    for sid, ys, table in [(s, done[s], pb) for s in pb["sources"]] + [(s, ys, later) for s, ys in later["sources"].items()]:
+    later = [facts[k] for k in ("price_basis_2010_2013", "price_basis_2014_2017") if k in facts]
+    for sid, ys, table in [(s, done[s], pb) for s in pb["sources"]] + [(s, ys, x) for x in later for s, ys in x["sources"].items()]:
         if facts["sources"][sid]["published"] > as_of:
             continue
         for y in ys:
@@ -189,6 +194,13 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_label = f"{fy_e}: no EPS outlook, FY{last_fy % 100:02d}'s €{money(round(eps_now, 3))} stands"
     if last_fy + 1 in excluded:                        # the latest year is a loss: the last full year in the history stands
         eps_label = f"{fy_e}: no EPS outlook and FY{(last_fy + 1) % 100:02d} is a loss, FY{last_fy % 100:02d}'s €{money(round(eps_now, 3))} stands"
+        gone = [y for y in range(last_fy + 1, cur_fy)]
+        assert set(gone) <= excluded, (as_of, gone, "a year between the last full year and the current one is not excluded")
+        if any(h["excluded_years"][str(y)].get("kind") == "distorted" for y in gone):
+            assert all(h["excluded_years"][str(y)]["kind"] == "distorted" for y in gone)
+            names = " and ".join(f"FY{y % 100:02d}" for y in gone)
+            eps_label = (f"{fy_e}: no EPS outlook and {names} {'are' if len(gone) > 1 else 'is'} excluded (special items above net income), "
+                         f"FY{last_fy % 100:02d}'s €{money(round(eps_now, 3))} stands")
     q2 = latest["quarter"][:2]
     sg = [g for g in guides if g.get("sales_growth") is not None]
     if sg:
@@ -202,6 +214,10 @@ def build(as_of, facts, raw, spx, engine, out):
         fy_rev_label = f"{fy_now} sales outlook of {sg['sales_word']} €{sg['sales_b']:g}B"
         if g_range:
             fy_rev_label = f"midpoint of the {fy_now} sales outlook of €{sg['sales_range_b'][0]:g}B to €{sg['sales_range_b'][1]:g}B"
+        if "sales_growth_stated" in sg:                # an outlook that states growth: the sales it implies on the last year's
+            lo, hi = sg["sales_growth_stated"]
+            assert (g_range or [g_now] * 2) == [lo, hi], (sg["doc"], "the stated growth")
+            fy_rev_label = f"{fy_now} sales outlook of " + (f"{lo:g}% to {hi:g}% growth, its midpoint" if hi > lo else f"{sg['sales_word']} {lo:g}% growth")
     else:
         g_range = None
         g_now = latest["lc_pct"]
@@ -218,8 +234,20 @@ def build(as_of, facts, raw, spx, engine, out):
     plans = [e for e in facts.get("strategy_events", []) if h["published"] <= e["published"] <= as_of]      # since the annual report: text only
     if plans:
         guide_text += f". Rheinmetall {plans[-1]['text']}"
-    margin_guided = False                          # no margin guide in numbers: no guided step
-    fy_margin_base = h["prev_fy_pretax_margin"]
+    mg = [g for g in guides if "op_margin" in g]   # an operating margin in numbers: the guided step from the last full year's (the last numeric one stands)
+    margin_guided = bool(mg)
+    fy_margin_base, margin_from, margin_from_note = h["prev_fy_pretax_margin"], h["prev_fy_pretax_margin"], "pre-tax margin, " + h["prev_fy_pretax_margin_note"]
+    margin_comment = "False: no margin guide in numbers, so no guided step"
+    if margin_guided:
+        mg = mg[-1]
+        fy_margin_base, margin_from = mg["op_margin"], h["operating_margin"]["by_year"][str(last_fy)]
+        margin_from_note = f"FY{last_fy % 100:02d} {h['operating_margin']['note']}: the last full year, whose EPS stands"
+        margin_comment = f"the {mg['doc']}: '{mg['op_margin_quote']}'"
+        guide_text += f". Operating margin ({mg['doc']}): '{mg['op_margin_quote']}', the guided step from FY{last_fy % 100:02d}'s {margin_from:g}%"
+        # the margin signal takes the guided step, as in the frozen engine; the quarter's own change stays in the print's line
+        old = '("EBIT margin change", "bp YoY", -580.0, -280.0, 20.0, 200.0, float(LATEST["ebit_margin_bp"]), True,'
+        assert engine.count(old) == 1
+        engine = engine.replace(old, f'("Operating margin, guided step", "bp vs FY{last_fy % 100:02d}", -580.0, -280.0, 20.0, 200.0, round((FY_MARGIN_BASE - PREV_FY_MARGIN) * 100, 1), True,')
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -353,8 +381,8 @@ EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["norma
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # {h["revenue_label"]}, EUR bn
 SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # weighted average, both classes to 2005, millions
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
-PREV_FY_MARGIN = {h["prev_fy_pretax_margin"]}   # pre-tax margin, {h["prev_fy_pretax_margin_note"]}
-CHECK_PRETAX_MARGIN = {h["prev_fy_pretax_margin"]}   # the same, for the EPS check
+PREV_FY_MARGIN = {margin_from}   # {margin_from_note}
+CHECK_PRETAX_MARGIN = {h["prev_fy_pretax_margin"]}   # {"the same" if not margin_guided else "pre-tax margin, " + h["prev_fy_pretax_margin_note"]}, for the EPS check
 TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {h["dividend_note"]}
 VOL_DIVIDEND  = CONS_DIVIDEND
@@ -367,7 +395,7 @@ EPS_LABEL       = {R(eps_label)}
 FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_kind}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-MARGIN_GUIDED   = {margin_guided}   # False: no margin guide in numbers, so no guided step
+MARGIN_GUIDED   = {margin_guided}   # {margin_comment}
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {fy_rev_b:.2f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
