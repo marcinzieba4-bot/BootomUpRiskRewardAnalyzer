@@ -359,6 +359,153 @@
    "title": "Eaton Corporation plc, Q3 2013 results (8-K) (accession 0001551182-13-000042)",
    "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118213000042/etn09302013form8-k.htm",
    "supports": "the Q3 FY2013 print and the FY2013 guide"
+  },
+  "ET52": {
+   "published": "2014-02-04",
+   "filed": "accepted 2014-02-04 07:57 ET, before the open",
+   "title": "Eaton Corporation plc, Q4 and full-year 2013 results (8-K) (accession 0001551182-14-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118214000005/etn12312013form8-k.htm",
+   "supports": "the Q4 FY2013 print, the FY2013 figures, the FY2014 guide and the agreed sale of two aerospace units"
+  },
+  "ET53": {
+   "published": "2014-02-26",
+   "filed": "accepted 2014-02-26 15:39 ET, before the close",
+   "title": "Eaton Corporation plc, FY2013 Form 10-K (accession 0001551182-14-000011)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118214000011/etn12312013form10-k.htm",
+   "supports": "the FY2013 history vintage: 2004-2013; the business and risk sentences; the FY2014 end-market outlook; the $0.49 dividend"
+  },
+  "ET54": {
+   "published": "2014-04-29",
+   "filed": "accepted 2014-04-29 07:42 ET, before the open",
+   "title": "Eaton Corporation plc, Q1 2014 results (8-K) (accession 0001551182-14-000015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118214000015/etn03312014form8-k.htm",
+   "supports": "the Q1 FY2014 print and the FY2014 guide"
+  },
+  "ET55": {
+   "published": "2014-07-29",
+   "filed": "accepted 2014-07-29 07:44 ET, before the open",
+   "title": "Eaton Corporation plc, Q2 2014 results (8-K) (accession 0001551182-14-000026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118214000026/etn06302014form8-k.htm",
+   "supports": "the Q2 FY2014 print, the FY2014 guide and the aerospace units sold"
+  },
+  "ET56": {
+   "published": "2014-10-29",
+   "filed": "accepted 2014-10-29 08:03 ET, before the open",
+   "title": "Eaton Corporation plc, Q3 2014 results (8-K) (accession 0001551182-14-000033)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118214000033/etn09302014form8-k.htm",
+   "supports": "the Q3 FY2014 print and the FY2014 guide"
+  },
+  "ET57": {
+   "published": "2015-02-03",
+   "filed": "accepted 2015-02-03 07:52 ET, before the open",
+   "title": "Eaton Corporation plc, Q4 and full-year 2014 results (8-K) (accession 0001551182-15-000003)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118215000003/etn12312014form8-k.htm",
+   "supports": "the Q4 FY2014 print, the FY2014 figures and the FY2015 guide"
+  },
+  "ET58": {
+   "published": "2015-02-26",
+   "filed": "accepted 2015-02-26 11:45 ET, before the close",
+   "title": "Eaton Corporation plc, FY2014 Form 10-K (accession 0001551182-15-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118215000007/etn12312014form10-k.htm",
+   "supports": "the FY2014 history vintage: 2005-2014; the business and risk sentences; the $0.55 dividend"
+  },
+  "ET59": {
+   "published": "2015-04-29",
+   "filed": "accepted 2015-04-29 07:00 ET, before the open",
+   "title": "Eaton Corporation plc, Q1 2015 results (8-K) (accession 0001157523-15-001394)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752315001394/a51090167.htm",
+   "supports": "the Q1 FY2015 print and the FY2015 guide"
+  },
+  "ET60": {
+   "published": "2015-07-29",
+   "filed": "accepted 2015-07-29 07:02 ET, before the open",
+   "title": "Eaton Corporation plc, Q2 2015 results (8-K) (accession 0001157523-15-002568)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752315002568/a51151522.htm",
+   "supports": "the Q2 FY2015 print and the FY2015 guide"
+  },
+  "ET61": {
+   "published": "2015-10-30",
+   "filed": "accepted 2015-10-30 07:03 ET, before the open",
+   "title": "Eaton Corporation plc, Q3 2015 results (8-K) (accession 0001157523-15-003577)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752315003577/a51213200.htm",
+   "supports": "the Q3 FY2015 print and the FY2015 guide"
+  },
+  "ET62": {
+   "published": "2016-02-03",
+   "filed": "accepted 2016-02-03 07:16 ET, before the open",
+   "title": "Eaton Corporation plc, Q4 and full-year 2015 results (8-K) (accession 0001157523-16-004411)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752316004411/a51271924.htm",
+   "supports": "the Q4 FY2015 print, the FY2015 figures and the FY2016 guide"
+  },
+  "ET63": {
+   "published": "2016-02-24",
+   "filed": "accepted 2016-02-24 15:56 ET, before the close",
+   "title": "Eaton Corporation plc, FY2015 Form 10-K (accession 0001551182-16-000041)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118216000041/etn12312015form10-k.htm",
+   "supports": "the FY2015 history vintage: 2006-2015; the business and risk sentences; the $0.57 dividend"
+  },
+  "ET64": {
+   "published": "2016-04-29",
+   "filed": "accepted 2016-04-29 07:00 ET, before the open",
+   "title": "Eaton Corporation plc, Q1 2016 results (8-K) (accession 0001157523-16-005334)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752316005334/a51331552.htm",
+   "supports": "the Q1 FY2016 print and the FY2016 guide"
+  },
+  "ET65": {
+   "published": "2016-08-02",
+   "filed": "accepted 2016-08-02 07:01 ET, before the open",
+   "title": "Eaton Corporation plc, Q2 2016 results (8-K) (accession 0001157523-16-006360)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752316006360/a51393637.htm",
+   "supports": "the Q2 FY2016 print and the FY2016 guide"
+  },
+  "ET66": {
+   "published": "2016-11-01",
+   "filed": "accepted 2016-11-01 07:00 ET, before the open",
+   "title": "Eaton Corporation plc, Q3 2016 results (8-K) (accession 0001157523-16-007143)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752316007143/a51450707.htm",
+   "supports": "the Q3 FY2016 print and the FY2016 guide"
+  },
+  "ET67": {
+   "published": "2017-02-02",
+   "filed": "accepted 2017-02-02 07:00 ET, before the open",
+   "title": "Eaton Corporation plc, Q4 and full-year 2016 results (8-K) (accession 0001157523-17-000308)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752317000308/a51503888.htm",
+   "supports": "the Q4 FY2016 print, the FY2016 figures and the FY2017 guide"
+  },
+  "ET68": {
+   "published": "2017-02-23",
+   "filed": "accepted 2017-02-22 16:03 ET, after the close: counted from the next trading day",
+   "title": "Eaton Corporation plc, FY2016 Form 10-K (accession 0001551182-17-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118217000014/etn12312016form10-k.htm",
+   "supports": "the FY2016 history vintage: 2012-2016; the business and risk sentences; the $0.60 dividend"
+  },
+  "ET69": {
+   "published": "2017-05-02",
+   "filed": "accepted 2017-05-02 07:00 ET, before the open",
+   "title": "Eaton Corporation plc, Q1 2017 results (8-K) (accession 0001157523-17-001332)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752317001332/a51550970.htm",
+   "supports": "the Q1 FY2017 print and the FY2017 guide"
+  },
+  "ET70": {
+   "published": "2017-05-02",
+   "filed": "accepted 2017-05-02 13:39 ET, before the close",
+   "title": "Eaton Corporation plc, Q1 2017 Form 10-Q (accession 0001551182-17-000131)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118217000131/etn0331201710-qdoc.htm",
+   "supports": "the agreed joint venture with Cummins, Inc. (display only)"
+  },
+  "ET71": {
+   "published": "2017-08-01",
+   "filed": "accepted 2017-08-01 07:00 ET, before the open",
+   "title": "Eaton Corporation plc, Q2 2017 results (8-K) (accession 0001157523-17-002201)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752317002201/a51604234.htm",
+   "supports": "the Q2 FY2017 print, the FY2017 guide and the joint venture closed"
+  },
+  "ET72": {
+   "published": "2017-10-31",
+   "filed": "accepted 2017-10-31 07:00 ET, before the open",
+   "title": "Eaton Corporation plc, Q3 2017 results (8-K) (accession 0001157523-17-002887)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000115752317002887/a51707835.htm",
+   "supports": "the Q3 FY2017 print without the gain on the joint venture, and the FY2017 guide"
   }
  },
  "rule_t": {
@@ -2094,6 +2241,623 @@
    "theme_reads": {
     "CLOUD": "is not applied: the FY2012 10-K does not mention the cloud, and what it sells to data centers is power equipment, 'to store, power, and secure mission-critical IT data center electronics'"
    }
+  },
+  {
+   "published": "2014-02-26",
+   "doc": "FY2013 Form 10-K",
+   "sources": [
+    "ET53"
+   ],
+   "fy_label": "FY13",
+   "company": "Eaton Corporation plc",
+   "exchange": "NYSE",
+   "symbol": "ETN",
+   "business_line": "power management company (Electrical Products; Electrical Systems and Services; Hydraulics; Aerospace; Vehicle)",
+   "eps_normalized": {
+    "2004": 2.0,
+    "2005": 2.54,
+    "2006": 2.94,
+    "2007": 3.19,
+    "2008": 3.25,
+    "2009": 1.14,
+    "2010": 2.73,
+    "2011": 3.93,
+    "2012": 3.46,
+    "2013": 3.9
+   },
+   "revenue_usd_b": {
+    "2004": 9.547,
+    "2005": 10.874,
+    "2006": 12.232,
+    "2007": 13.033,
+    "2008": 15.376,
+    "2009": 11.873,
+    "2010": 13.715,
+    "2011": 16.049,
+    "2012": 16.311,
+    "2013": 22.046
+   },
+   "diluted_shares_m": {
+    "2004": 314.2,
+    "2005": 308.0,
+    "2006": 305.8,
+    "2007": 300.6,
+    "2008": 324.6,
+    "2009": 335.8,
+    "2010": 339.5,
+    "2011": 342.8,
+    "2012": 350.9,
+    "2013": 476.7
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, the ten-year summary of the FY2013 10-K; charges to integrate acquired businesses stay in, and so do 2012's transaction costs for Cooper",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2004": {
+     "source": "ET8",
+     "item_m": -27.0,
+     "income_m": 640.0,
+     "note": "acquisition integration and restructuring charges"
+    },
+    "2005": {
+     "source": "ET11",
+     "item_m": -24.0,
+     "income_m": 799.0,
+     "note": "acquisition integration and restructuring charges"
+    },
+    "2006": {
+     "source": "ET11",
+     "item_m": -27.0,
+     "income_m": 912.0,
+     "note": "acquisition integration and restructuring charges"
+    },
+    "2007": {
+     "source": "ET17",
+     "item_m": -42.0,
+     "income_m": 959.0,
+     "note": "acquisition integration and restructuring charges"
+    },
+    "2008": {
+     "source": "ET24",
+     "item_m": -51.0,
+     "income_m": 1055.0,
+     "note": "acquisition integration and restructuring charges"
+    },
+    "2009": {
+     "source": "ET29",
+     "item_m": -54.0,
+     "income_m": 385.0,
+     "note": "acquisition integration charges"
+    },
+    "2010": {
+     "source": "ET34",
+     "item_m": -27.0,
+     "income_m": 937.0,
+     "note": "acquisition integration charges"
+    },
+    "2011": {
+     "source": "ET39",
+     "item_m": -10.0,
+     "income_m": 1352.0,
+     "note": "acquisition integration charges"
+    },
+    "2012": {
+     "source": "ET46",
+     "item_m": -167.0,
+     "income_m": 1220.0,
+     "note": "acquisition integration charges and transaction costs, mostly for Cooper"
+    },
+    "2013": {
+     "source": "ET52",
+     "item_m": -110.0,
+     "income_m": 1873.0,
+     "note": "acquisition integration charges"
+    }
+   },
+   "prev_fy_sales_growth": 35.2,
+   "prev_fy_op_margin": 9.74,
+   "prev_fy_pretax_margin": 8.55,
+   "prev_fy_pretax_margin_note": "income before income taxes, $1,884M on $22,046M of net sales",
+   "tax_rate": 0.0058,
+   "tax_note": "$11M on the same income (ET53)",
+   "buyback_note": "no ordinary shares repurchased in 2013",
+   "groups": [
+    [
+     "Electrical Products",
+     7026.0,
+     82.7
+    ],
+    [
+     "Electrical Systems and Services",
+     6430.0,
+     66.1
+    ],
+    [
+     "Hydraulics",
+     2981.0,
+     0.7
+    ],
+    [
+     "Aerospace",
+     1774.0,
+     3.2
+    ],
+    [
+     "Vehicle",
+     3835.0,
+     -2.0
+    ]
+   ],
+   "groups_basis": "FY13 segment net sales, $M (ET53)",
+   "why": "DURABLE: the FY2013 10-K does not call its business cyclical. The business: Eaton 'is a power management company providing energy-efficient solutions that help its customers effectively manage electrical, hydraulic and mechanical power'; 'Principal methods of competition in these segments are performance of products and systems, technology, customer service and support, and price' (the Electrical segments); the risk: 'Future downturns in any of the markets could adversely affect revenues, operating results, and profitability'",
+   "theme_reads": {
+    "CLOUD": "is not applied: the FY2013 10-K does not mention the cloud, and data centers are one of the places that use its power equipment: 'These products are used wherever there is a demand for electrical power in commercial buildings, data centers, residences, apartment and office buildings, hospitals, factories, and utilities'",
+    "ECOMMERCE": "is not applied: the FY2013 10-K mentions no online or retail trade, and the Electrical segments sell through distributors: 'In 2013, 17% of these segment's sales were made to four large distributors of electrical products and electrical systems and services'",
+    "STREAMING": "is not applied: the FY2013 10-K reports no television network or pay-TV service",
+    "ENERGY_TRANSITION": "is not applied: the FY2013 10-K reports no oil, gas or coal reserves and no refining; oil and gas and renewable energy are both customers' markets: 'The principal markets for the Hydraulics segment include oil and gas, renewable energy, marine, agriculture'"
+   }
+  },
+  {
+   "published": "2015-02-26",
+   "doc": "FY2014 Form 10-K",
+   "sources": [
+    "ET58"
+   ],
+   "fy_label": "FY14",
+   "company": "Eaton Corporation plc",
+   "exchange": "NYSE",
+   "symbol": "ETN",
+   "business_line": "power management company (Electrical Products; Electrical Systems and Services; Hydraulics; Aerospace; Vehicle)",
+   "eps_normalized": {
+    "2005": 2.54,
+    "2006": 2.94,
+    "2007": 3.19,
+    "2008": 3.25,
+    "2009": 1.14,
+    "2010": 2.73,
+    "2011": 3.93,
+    "2012": 3.46,
+    "2013": 3.9,
+    "2014": 3.76
+   },
+   "revenue_usd_b": {
+    "2005": 10.874,
+    "2006": 12.232,
+    "2007": 13.033,
+    "2008": 15.376,
+    "2009": 11.873,
+    "2010": 13.715,
+    "2011": 16.049,
+    "2012": 16.311,
+    "2013": 22.046,
+    "2014": 22.552
+   },
+   "diluted_shares_m": {
+    "2005": 308.0,
+    "2006": 305.8,
+    "2007": 300.6,
+    "2008": 324.6,
+    "2009": 335.8,
+    "2010": 339.5,
+    "2011": 342.8,
+    "2012": 350.9,
+    "2013": 476.7,
+    "2014": 476.8
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, the ten-year summary of the FY2014 10-K; charges to integrate acquired businesses stay in, and so do 2012's transaction costs for Cooper and 2014's legal settlements and gain on the aerospace units sold (no figure without only these is published)",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2005": {
+     "source": "ET11",
+     "item_m": -24.0,
+     "income_m": 799.0,
+     "note": "acquisition integration and restructuring charges"
+    },
+    "2006": {
+     "source": "ET11",
+     "item_m": -27.0,
+     "income_m": 912.0,
+     "note": "acquisition integration and restructuring charges"
+    },
+    "2007": {
+     "source": "ET17",
+     "item_m": -42.0,
+     "income_m": 959.0,
+     "note": "acquisition integration and restructuring charges"
+    },
+    "2008": {
+     "source": "ET24",
+     "item_m": -51.0,
+     "income_m": 1055.0,
+     "note": "acquisition integration and restructuring charges"
+    },
+    "2009": {
+     "source": "ET29",
+     "item_m": -54.0,
+     "income_m": 385.0,
+     "note": "acquisition integration charges"
+    },
+    "2010": {
+     "source": "ET34",
+     "item_m": -27.0,
+     "income_m": 937.0,
+     "note": "acquisition integration charges"
+    },
+    "2011": {
+     "source": "ET39",
+     "item_m": -10.0,
+     "income_m": 1352.0,
+     "note": "acquisition integration charges"
+    },
+    "2012": {
+     "source": "ET46",
+     "item_m": -167.0,
+     "income_m": 1220.0,
+     "note": "acquisition integration charges and transaction costs, mostly for Cooper"
+    },
+    "2013": {
+     "source": "ET52",
+     "item_m": -110.0,
+     "income_m": 1873.0,
+     "note": "acquisition integration charges"
+    },
+    "2014": {
+     "source": "ET57",
+     "item_m": -434.0,
+     "income_m": 1803.0,
+     "note": "acquisition integration charges, the legal settlements and the gain on the aerospace units sold: $4.67 against $3.76 a share"
+    }
+   },
+   "prev_fy_sales_growth": 2.3,
+   "prev_fy_op_margin": 10.86,
+   "prev_fy_pretax_margin": 7.81,
+   "prev_fy_pretax_margin_note": "income before income taxes, $1,761M on $22,552M of net sales",
+   "tax_rate": -0.0239,
+   "tax_note": "-$42M on the same income (ET58)",
+   "buyback_note": "$650M of ordinary shares repurchased in 2014",
+   "groups": [
+    [
+     "Electrical Products",
+     7254.0,
+     3.2
+    ],
+    [
+     "Electrical Systems and Services",
+     6457.0,
+     0.4
+    ],
+    [
+     "Hydraulics",
+     2975.0,
+     -0.2
+    ],
+    [
+     "Aerospace",
+     1860.0,
+     4.8
+    ],
+    [
+     "Vehicle",
+     4006.0,
+     4.5
+    ]
+   ],
+   "groups_basis": "FY14 segment net sales, $M (ET58)",
+   "why": "DURABLE: the FY2014 10-K does not call its business cyclical. The business: Eaton 'is a power management company with 2014 net sales of $22.6 billion'; 'Principal methods of competition in these segments are performance of products and systems, technology, customer service and support, and price' (the Electrical segments); the risk: 'Future downturns in any of the markets could adversely affect revenues, operating results, and profitability'",
+   "theme_reads": {
+    "CLOUD": "is not applied: the FY2014 10-K does not mention the cloud, and data centers are one of the places that use its power equipment: 'These products are used wherever there is a demand for electrical power in commercial buildings, data centers, residences, apartment and office buildings, hospitals, factories, and utilities'",
+    "ECOMMERCE": "is not applied: the FY2014 10-K mentions no online or retail trade, and the Electrical segments sell through distributors: 'In 2014, 18% of these segments' sales were made to four large distributors of electrical products and electrical systems and services'",
+    "STREAMING": "is not applied: the FY2014 10-K reports no television network or pay-TV service",
+    "ENERGY_TRANSITION": "is not applied: the FY2014 10-K reports no oil, gas or coal reserves and no refining; oil and gas and renewable energy are both customers' markets: 'The principal markets for the Hydraulics segment include oil and gas, renewable energy, marine, agriculture'"
+   }
+  },
+  {
+   "published": "2016-02-24",
+   "doc": "FY2015 Form 10-K",
+   "sources": [
+    "ET63"
+   ],
+   "fy_label": "FY15",
+   "company": "Eaton Corporation plc",
+   "exchange": "NYSE",
+   "symbol": "ETN",
+   "business_line": "power management company (Electrical Products; Electrical Systems and Services; Hydraulics; Aerospace; Vehicle)",
+   "eps_normalized": {
+    "2006": 2.94,
+    "2007": 3.19,
+    "2008": 3.25,
+    "2009": 1.14,
+    "2010": 2.73,
+    "2011": 3.93,
+    "2012": 3.46,
+    "2013": 3.9,
+    "2014": 3.76,
+    "2015": 4.23
+   },
+   "revenue_usd_b": {
+    "2006": 12.232,
+    "2007": 13.033,
+    "2008": 15.376,
+    "2009": 11.873,
+    "2010": 13.715,
+    "2011": 16.049,
+    "2012": 16.311,
+    "2013": 22.046,
+    "2014": 22.552,
+    "2015": 20.855
+   },
+   "diluted_shares_m": {
+    "2006": 305.8,
+    "2007": 300.6,
+    "2008": 324.6,
+    "2009": 335.8,
+    "2010": 339.5,
+    "2011": 342.8,
+    "2012": 350.9,
+    "2013": 476.7,
+    "2014": 476.8,
+    "2015": 467.1
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, the ten-year summary of the FY2015 10-K; charges to integrate acquired businesses stay in, and so do 2012's transaction costs for Cooper and 2014's legal settlements and gain on the aerospace units sold (no figure without only these is published)",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2006": {
+     "source": "ET11",
+     "item_m": -27.0,
+     "income_m": 912.0,
+     "note": "acquisition integration and restructuring charges"
+    },
+    "2007": {
+     "source": "ET17",
+     "item_m": -42.0,
+     "income_m": 959.0,
+     "note": "acquisition integration and restructuring charges"
+    },
+    "2008": {
+     "source": "ET24",
+     "item_m": -51.0,
+     "income_m": 1055.0,
+     "note": "acquisition integration and restructuring charges"
+    },
+    "2009": {
+     "source": "ET29",
+     "item_m": -54.0,
+     "income_m": 385.0,
+     "note": "acquisition integration charges"
+    },
+    "2010": {
+     "source": "ET34",
+     "item_m": -27.0,
+     "income_m": 937.0,
+     "note": "acquisition integration charges"
+    },
+    "2011": {
+     "source": "ET39",
+     "item_m": -10.0,
+     "income_m": 1352.0,
+     "note": "acquisition integration charges"
+    },
+    "2012": {
+     "source": "ET46",
+     "item_m": -167.0,
+     "income_m": 1220.0,
+     "note": "acquisition integration charges and transaction costs, mostly for Cooper"
+    },
+    "2013": {
+     "source": "ET52",
+     "item_m": -110.0,
+     "income_m": 1873.0,
+     "note": "acquisition integration charges"
+    },
+    "2014": {
+     "source": "ET57",
+     "item_m": -434.0,
+     "income_m": 1803.0,
+     "note": "acquisition integration charges, the legal settlements and the gain on the aerospace units sold: $4.67 against $3.76 a share"
+    },
+    "2015": {
+     "source": "ET62",
+     "item_m": -31.0,
+     "income_m": 1981.0,
+     "note": "acquisition integration charges"
+    }
+   },
+   "prev_fy_sales_growth": -7.5,
+   "prev_fy_op_margin": 11.23,
+   "prev_fy_pretax_margin": 10.29,
+   "prev_fy_pretax_margin_note": "income before income taxes, $2,145M on $20,855M of net sales",
+   "tax_rate": 0.0765,
+   "tax_note": "$164M on the same income (ET63)",
+   "buyback_note": "$682M of ordinary shares repurchased in 2015",
+   "groups": [
+    [
+     "Electrical Products",
+     6976.0,
+     -3.8
+    ],
+    [
+     "Electrical Systems and Services",
+     5931.0,
+     -8.1
+    ],
+    [
+     "Hydraulics",
+     2459.0,
+     -17.3
+    ],
+    [
+     "Aerospace",
+     1807.0,
+     -2.8
+    ],
+    [
+     "Vehicle",
+     3682.0,
+     -8.1
+    ]
+   ],
+   "groups_basis": "FY15 segment net sales, $M (ET63)",
+   "why": "DURABLE: the FY2015 10-K does not call its business cyclical. The business: Eaton 'is a power management company with 2015 net sales of $20.9 billion'; 'Principal methods of competition in these segments are performance of products and systems, technology, customer service and support, and price' (the Electrical segments); the risk: 'Future downturns in any of the markets could adversely affect revenues, operating results, and profitability'",
+   "theme_reads": {
+    "CLOUD": "is not applied: the FY2015 10-K does not mention the cloud, and data centers are one of the places that use its power equipment: 'These products are used wherever there is a demand for electrical power in commercial buildings, data centers, residences, apartment and office buildings, hospitals, factories, utilities, and industrial and energy facilities'",
+    "ECOMMERCE": "is not applied: the FY2015 10-K mentions no online or retail trade, and the Electrical segments sell through distributors: 'In 2015, 15% of these segments' sales were made to four large distributors of electrical products and electrical systems and services'",
+    "STREAMING": "is not applied: the FY2015 10-K reports no television network or pay-TV service",
+    "ENERGY_TRANSITION": "is not applied: the FY2015 10-K reports no oil, gas or coal reserves and no refining; oil and gas and renewable energy are both customers' markets: 'The principal markets for the Hydraulics segment include oil and gas, renewable energy, marine, agriculture'"
+   }
+  },
+  {
+   "published": "2017-02-23",
+   "doc": "FY2016 Form 10-K",
+   "sources": [
+    "ET63",
+    "ET68"
+   ],
+   "fy_label": "FY16",
+   "company": "Eaton Corporation plc",
+   "exchange": "NYSE",
+   "symbol": "ETN",
+   "business_line": "power management company (Electrical Products; Electrical Systems and Services; Hydraulics; Aerospace; Vehicle)",
+   "eps_normalized": {
+    "2007": 3.19,
+    "2008": 3.25,
+    "2009": 1.14,
+    "2010": 2.73,
+    "2011": 3.93,
+    "2012": 3.46,
+    "2013": 3.9,
+    "2014": 3.76,
+    "2015": 4.23,
+    "2016": 4.21
+   },
+   "revenue_usd_b": {
+    "2007": 13.033,
+    "2008": 15.376,
+    "2009": 11.873,
+    "2010": 13.715,
+    "2011": 16.049,
+    "2012": 16.311,
+    "2013": 22.046,
+    "2014": 22.552,
+    "2015": 20.855,
+    "2016": 19.747
+   },
+   "diluted_shares_m": {
+    "2007": 300.6,
+    "2008": 324.6,
+    "2009": 335.8,
+    "2010": 339.5,
+    "2011": 342.8,
+    "2012": 350.9,
+    "2013": 476.7,
+    "2014": 476.8,
+    "2015": 467.1,
+    "2016": 456.5
+   },
+   "normalization": "GAAP diluted EPS from continuing operations, the five-year summary of the FY2016 10-K and, for 2007-2011, the ten-year one of the FY2015 10-K; charges to integrate acquired businesses stay in, and so do 2012's transaction costs for Cooper and 2014's legal settlements and gain on the aerospace units sold (no figure without only these is published)",
+   "pe_window_start": null,
+   "one_off_test": {
+    "2007": {
+     "source": "ET17",
+     "item_m": -42.0,
+     "income_m": 959.0,
+     "note": "acquisition integration and restructuring charges"
+    },
+    "2008": {
+     "source": "ET24",
+     "item_m": -51.0,
+     "income_m": 1055.0,
+     "note": "acquisition integration and restructuring charges"
+    },
+    "2009": {
+     "source": "ET29",
+     "item_m": -54.0,
+     "income_m": 385.0,
+     "note": "acquisition integration charges"
+    },
+    "2010": {
+     "source": "ET34",
+     "item_m": -27.0,
+     "income_m": 937.0,
+     "note": "acquisition integration charges"
+    },
+    "2011": {
+     "source": "ET39",
+     "item_m": -10.0,
+     "income_m": 1352.0,
+     "note": "acquisition integration charges"
+    },
+    "2012": {
+     "source": "ET46",
+     "item_m": -167.0,
+     "income_m": 1220.0,
+     "note": "acquisition integration charges and transaction costs, mostly for Cooper"
+    },
+    "2013": {
+     "source": "ET52",
+     "item_m": -110.0,
+     "income_m": 1873.0,
+     "note": "acquisition integration charges"
+    },
+    "2014": {
+     "source": "ET57",
+     "item_m": -434.0,
+     "income_m": 1803.0,
+     "note": "acquisition integration charges, the legal settlements and the gain on the aerospace units sold: $4.67 against $3.76 a share"
+    },
+    "2015": {
+     "source": "ET62",
+     "item_m": -31.0,
+     "income_m": 1981.0,
+     "note": "acquisition integration charges"
+    },
+    "2016": {
+     "source": "ET67",
+     "item_m": -3.0,
+     "income_m": 1925.0,
+     "note": "acquisition integration charges"
+    }
+   },
+   "prev_fy_sales_growth": -5.3,
+   "prev_fy_op_margin": 11.41,
+   "prev_fy_pretax_margin": 10.77,
+   "prev_fy_pretax_margin_note": "income before income taxes, $2,127M on $19,747M of net sales",
+   "tax_rate": 0.095,
+   "tax_note": "$202M on the same income (ET68)",
+   "buyback_note": "$730M of ordinary shares repurchased in 2016",
+   "groups": [
+    [
+     "Electrical Products",
+     6957.0,
+     -0.3
+    ],
+    [
+     "Electrical Systems and Services",
+     5662.0,
+     -4.5
+    ],
+    [
+     "Hydraulics",
+     2222.0,
+     -9.6
+    ],
+    [
+     "Aerospace",
+     1753.0,
+     -3.0
+    ],
+    [
+     "Vehicle",
+     3153.0,
+     -14.4
+    ]
+   ],
+   "groups_basis": "FY16 segment net sales, $M (ET68)",
+   "why": "DURABLE: the FY2016 10-K does not call its business cyclical. The business: Eaton 'is a power management company with 2016 net sales of $19.7 billion'; 'Principal methods of competition in these segments are performance of products and systems, technology, customer service and support, and price' (the Electrical segments); the risk: 'Future downturns in any of the markets could adversely affect revenues, operating results, and profitability'",
+   "theme_reads": {
+    "CLOUD": "is not applied: the FY2016 10-K does not mention the cloud, and data centers are one of the places that use its power equipment: 'These products are used wherever there is a demand for electrical power in commercial buildings, data centers, residences, apartment and office buildings, hospitals, factories, utilities, and industrial and energy facilities'",
+    "ECOMMERCE": "is not applied: the FY2016 10-K mentions no online or retail trade, and the Electrical segments sell through distributors: 'In 2016, 16% of these segments' sales were made to seven large distributors of electrical products and electrical systems and services'",
+    "STREAMING": "is not applied: the FY2016 10-K reports no television network or pay-TV service",
+    "ENERGY_TRANSITION": "is not applied: the FY2016 10-K reports no oil, gas or coal reserves and no refining; oil and gas and renewable energy are both customers' markets: 'The principal markets for the Hydraulics segment include renewable energy, marine, agriculture, oil and gas'"
+   }
   }
  ],
  "recasts": [
@@ -3611,6 +4375,938 @@
    "net_debt_date": "September 30, 2013",
    "outlook": "Due to the recent softness in the NAFTA Class 8 truck market and continued weakness in the global hydraulics markets, we now believe our overall markets in 2013 are likely to be flat",
    "next_print": "Q4 FY13 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY13",
+   "fy": 2013,
+   "q": 4,
+   "published": "2014-02-04",
+   "source": "ET52",
+   "release": "2014-02-04",
+   "release_time": "8-K accepted 2014-02-04 07:57 ET, before the open",
+   "raw": {
+    "sales": 5527.0,
+    "sales_prior": 4333.0,
+    "cogs": 3881.0,
+    "cogs_prior": 3132.0,
+    "sga": 1001.0,
+    "sga_prior": 815.0,
+    "rd": 165.0,
+    "rd_prior": 126.0,
+    "pt": 429.0,
+    "pt_prior": 88.0,
+    "eps": 1.0,
+    "eps_prior": 0.46,
+    "organic_pct": 4
+   },
+   "sales_b": 5.527,
+   "sales_pct": 27.6,
+   "organic_pct": 4,
+   "organic_quote": "In addition to our 4 percent core sales growth, we had 25 percent growth from acquisitions, offset slightly by a reduction of 1 percent from currency exchange.",
+   "markets_pct": null,
+   "op_margin": 8.68,
+   "op_margin_bp": 268.4,
+   "pt_margin": 7.76,
+   "pt_margin_bp": 573.1,
+   "eps_q": 1.0,
+   "eps_q_prior": 0.46,
+   "eps_pct": 117.4,
+   "segments_note": "Electrical Products +57.4%, Electrical Systems and Services +37.5%, Hydraulics +3.0%, Aerospace +2.8%, Vehicle +6.8%",
+   "items_note": "acquisition integration charges and transaction costs $37M after tax vs $137M",
+   "integration_m": [
+    37.0,
+    137.0
+   ],
+   "integration_label": "acquisition integration charges and transaction costs",
+   "diluted_shares_m": 478.2,
+   "net_debt_m": 7840.0,
+   "net_debt_date": "December 31, 2013",
+   "outlook": "In 2014, we anticipate our markets will grow 3 percent",
+   "next_print": "Q1 FY14 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": 3.9,
+    "revenue_usd_b": 22.046,
+    "diluted_shares_m": 476.7,
+    "sales_growth": 35.2,
+    "op_margin": 9.74,
+    "pretax_margin": 8.55,
+    "pretax_margin_note": "income before income taxes, $1,884M on $22,046M of net sales",
+    "tax_rate": 0.0058,
+    "tax_note": "$11M on the same income",
+    "groups": [
+     [
+      "Electrical Products",
+      7026.0,
+      82.7
+     ],
+     [
+      "Electrical Systems and Services",
+      6430.0,
+      66.1
+     ],
+     [
+      "Hydraulics",
+      2981.0,
+      0.7
+     ],
+     [
+      "Aerospace",
+      1774.0,
+      3.2
+     ],
+     [
+      "Vehicle",
+      3835.0,
+      -2.0
+     ]
+    ],
+    "groups_basis": "FY13 segment net sales, $M (ET52)"
+   }
+  },
+  {
+   "quarter": "Q1 FY14",
+   "fy": 2014,
+   "q": 1,
+   "published": "2014-04-29",
+   "source": "ET54",
+   "release": "2014-04-29",
+   "release_time": "8-K accepted 2014-04-29 07:42 ET, before the open",
+   "raw": {
+    "sales": 5492.0,
+    "sales_prior": 5310.0,
+    "cogs": 3858.0,
+    "cogs_prior": 3735.0,
+    "sga": 962.0,
+    "sga_prior": 958.0,
+    "rd": 162.0,
+    "rd_prior": 152.0,
+    "pt": 453.0,
+    "pt_prior": 400.0,
+    "eps": 0.92,
+    "eps_prior": 0.79,
+    "organic_pct": 4.5
+   },
+   "sales_b": 5.492,
+   "sales_pct": 3.4,
+   "organic_pct": 4.5,
+   "organic_quote": "sales growth in the first quarter consisted of a healthy increase of 4½ percent in core sales, partially offset by a 1 percent decline from currency translation,",
+   "markets_pct": null,
+   "op_margin": 9.29,
+   "op_margin_bp": 52.9,
+   "pt_margin": 8.25,
+   "pt_margin_bp": 71.5,
+   "eps_q": 0.92,
+   "eps_q_prior": 0.79,
+   "eps_pct": 16.5,
+   "segments_note": "Electrical Products +4.0%, Electrical Systems and Services +0.2%, Hydraulics +3.4%, Aerospace +6.9%, Vehicle +6.1%",
+   "items_note": "acquisition integration charges and transaction costs $44M after tax vs $22M",
+   "integration_m": [
+    44.0,
+    22.0
+   ],
+   "integration_label": "acquisition integration charges and transaction costs",
+   "diluted_shares_m": 478.8,
+   "net_debt_m": 8171.0,
+   "net_debt_date": "March 31, 2014",
+   "outlook": "We continue to believe our markets will grow 3 percent in 2014.",
+   "next_print": "Q2 FY14 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY14",
+   "fy": 2014,
+   "q": 2,
+   "published": "2014-07-29",
+   "source": "ET55",
+   "release": "2014-07-29",
+   "release_time": "8-K accepted 2014-07-29 07:44 ET, before the open",
+   "raw": {
+    "sales": 5767.0,
+    "sales_prior": 5602.0,
+    "cogs": 4025.0,
+    "cogs_prior": 3870.0,
+    "sga": 984.0,
+    "sga_prior": 960.0,
+    "rd": 168.0,
+    "rd_prior": 161.0,
+    "pt": 57.0,
+    "pt_prior": 534.0,
+    "eps": 0.36,
+    "eps_prior": 1.04,
+    "organic_pct": 3
+   },
+   "sales_b": 5.767,
+   "sales_pct": 2.9,
+   "organic_pct": 3,
+   "organic_quote": "Revenue came in as we expected, with core sales growth of 3 percent in the quarter,",
+   "markets_pct": null,
+   "op_margin": 10.23,
+   "op_margin_bp": -67.6,
+   "pt_margin": 0.99,
+   "pt_margin_bp": -854.4,
+   "eps_q": 0.36,
+   "eps_q_prior": 1.04,
+   "eps_pct": -65.4,
+   "segments_note": "Electrical Products +4.2%, Electrical Systems and Services +0.2%, Hydraulics +1.9%, Aerospace +9.0%, Vehicle +3.2%",
+   "items_note": "acquisition integration charges and transaction costs $23M after tax vs $25M; reported, with $644M of litigation settlements and the gain on the aerospace units sold",
+   "integration_m": [
+    23.0,
+    25.0
+   ],
+   "integration_label": "acquisition integration charges and transaction costs",
+   "diluted_shares_m": 478.5,
+   "net_debt_m": 7768.0,
+   "net_debt_date": "June 30, 2014",
+   "outlook": "For all of 2014, we continue to forecast our end markets will grow 3 percent.",
+   "next_print": "Q3 FY14 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY14",
+   "fy": 2014,
+   "q": 3,
+   "published": "2014-10-29",
+   "source": "ET56",
+   "release": "2014-10-29",
+   "release_time": "8-K accepted 2014-10-29 08:03 ET, before the open",
+   "raw": {
+    "sales": 5728.0,
+    "sales_prior": 5607.0,
+    "cogs": 3916.0,
+    "cogs_prior": 3883.0,
+    "sga": 961.0,
+    "sga_prior": 967.0,
+    "rd": 163.0,
+    "rd_prior": 166.0,
+    "pt": 642.0,
+    "pt_prior": 521.0,
+    "eps": 1.26,
+    "eps_prior": 1.07,
+    "organic_pct": 3
+   },
+   "sales_b": 5.728,
+   "sales_pct": 2.2,
+   "organic_pct": 3,
+   "organic_quote": "Sales growth consisted of 3 percent growth in core sales offset by 1 percent of negative foreign exchange.",
+   "markets_pct": null,
+   "op_margin": 12.01,
+   "op_margin_bp": 147.1,
+   "pt_margin": 11.21,
+   "pt_margin_bp": 191.6,
+   "eps_q": 1.26,
+   "eps_q_prior": 1.07,
+   "eps_pct": 17.8,
+   "segments_note": "Electrical Products +3.2%, Electrical Systems and Services +1.0%, Hydraulics -0.8%, Aerospace +1.3%, Vehicle +4.9%",
+   "items_note": "acquisition integration charges and transaction costs $14M after tax vs $26M",
+   "integration_m": [
+    14.0,
+    26.0
+   ],
+   "integration_label": "acquisition integration charges and transaction costs",
+   "diluted_shares_m": 477.2,
+   "net_debt_m": 8010.0,
+   "net_debt_date": "September 30, 2014",
+   "outlook": "Reflecting the continued slower growth in our markets outside North America, we now estimate our markets in 2014 are likely to grow 2 percent, down from our prior estimate of 3 percent.",
+   "next_print": "Q4 FY14 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY14",
+   "fy": 2014,
+   "q": 4,
+   "published": "2015-02-03",
+   "source": "ET57",
+   "release": "2015-02-03",
+   "release_time": "8-K accepted 2015-02-03 07:52 ET, before the open",
+   "raw": {
+    "sales": 5565.0,
+    "sales_prior": 5527.0,
+    "cogs": 3847.0,
+    "cogs_prior": 3881.0,
+    "sga": 903.0,
+    "sga_prior": 1001.0,
+    "rd": 154.0,
+    "rd_prior": 165.0,
+    "pt": 609.0,
+    "pt_prior": 429.0,
+    "eps": 1.23,
+    "eps_prior": 1.0,
+    "organic_pct": 5
+   },
+   "sales_b": 5.565,
+   "sales_pct": 0.7,
+   "organic_pct": 5,
+   "organic_quote": "Organic sales growth was 5 percent, the strongest quarter since the fourth quarter of 2011.",
+   "markets_pct": null,
+   "op_margin": 11.88,
+   "op_margin_bp": 319.3,
+   "pt_margin": 10.94,
+   "pt_margin_bp": 318.2,
+   "eps_q": 1.23,
+   "eps_q_prior": 1.0,
+   "eps_pct": 23.0,
+   "segments_note": "Electrical Products +1.7%, Electrical Systems and Services +0.2%, Hydraulics -5.7%, Aerospace +2.2%, Vehicle +3.8%",
+   "items_note": "acquisition integration charges $21M after tax vs $37M",
+   "integration_m": [
+    21.0,
+    37.0
+   ],
+   "integration_label": "acquisition integration charges",
+   "diluted_shares_m": 472.5,
+   "net_debt_m": 8008.0,
+   "net_debt_date": "December 31, 2014",
+   "outlook": "In 2015, we anticipate our organic revenues will grow between 3 and 4 percent",
+   "next_print": "Q1 FY15 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2014,
+    "fy_label": "FY14",
+    "eps_normalized": 3.76,
+    "revenue_usd_b": 22.552,
+    "diluted_shares_m": 476.8,
+    "sales_growth": 2.3,
+    "op_margin": 10.86,
+    "pretax_margin": 7.81,
+    "pretax_margin_note": "income before income taxes, $1,761M on $22,552M of net sales",
+    "tax_rate": -0.0239,
+    "tax_note": "-$42M on the same income",
+    "groups": [
+     [
+      "Electrical Products",
+      7254.0,
+      3.2
+     ],
+     [
+      "Electrical Systems and Services",
+      6457.0,
+      0.4
+     ],
+     [
+      "Hydraulics",
+      2975.0,
+      -0.2
+     ],
+     [
+      "Aerospace",
+      1860.0,
+      4.8
+     ],
+     [
+      "Vehicle",
+      4006.0,
+      4.5
+     ]
+    ],
+    "groups_basis": "FY14 segment net sales, $M (ET57)"
+   }
+  },
+  {
+   "quarter": "Q1 FY15",
+   "fy": 2015,
+   "q": 1,
+   "published": "2015-04-29",
+   "source": "ET59",
+   "release": "2015-04-29",
+   "release_time": "8-K accepted 2015-04-29 07:00 ET, before the open",
+   "raw": {
+    "sales": 5223.0,
+    "sales_prior": 5492.0,
+    "cogs": 3593.0,
+    "cogs_prior": 3858.0,
+    "sga": 915.0,
+    "sga_prior": 962.0,
+    "rd": 158.0,
+    "rd_prior": 162.0,
+    "pt": 505.0,
+    "pt_prior": 453.0,
+    "eps": 0.99,
+    "eps_prior": 0.92,
+    "organic_pct": 1
+   },
+   "sales_b": 5.223,
+   "sales_pct": -4.9,
+   "organic_pct": 1,
+   "organic_quote": "Our 5 percent sales decline in the first quarter consisted of 1 percent organic growth offset by negative 6 percent from currency translation,",
+   "markets_pct": null,
+   "op_margin": 10.66,
+   "op_margin_bp": 137.8,
+   "pt_margin": 9.67,
+   "pt_margin_bp": 142.0,
+   "eps_q": 0.99,
+   "eps_q_prior": 0.92,
+   "eps_pct": 7.6,
+   "segments_note": "Electrical Products -2.0%, Electrical Systems and Services -5.0%, Hydraulics -15.0%, Aerospace +0.0%, Vehicle -4.1%",
+   "items_note": "acquisition integration charges $7M after tax vs $44M",
+   "integration_m": [
+    7.0,
+    44.0
+   ],
+   "integration_label": "acquisition integration charges",
+   "diluted_shares_m": 470.0,
+   "net_debt_m": 8538.0,
+   "net_debt_date": "March 31, 2015",
+   "outlook": "As a result of weaker conditions in some of our markets, we now anticipate our organic revenue growth in 2015 will be between 2 and 3 percent, 1 percent lower than our earlier estimate",
+   "next_print": "Q2 FY15 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY15",
+   "fy": 2015,
+   "q": 2,
+   "published": "2015-07-29",
+   "source": "ET60",
+   "release": "2015-07-29",
+   "release_time": "8-K accepted 2015-07-29 07:02 ET, before the open",
+   "raw": {
+    "sales": 5372.0,
+    "sales_prior": 5767.0,
+    "cogs": 3675.0,
+    "cogs_prior": 4025.0,
+    "sga": 901.0,
+    "sga_prior": 984.0,
+    "rd": 158.0,
+    "rd_prior": 168.0,
+    "pt": 598.0,
+    "pt_prior": 57.0,
+    "eps": 1.14,
+    "eps_prior": 0.36,
+    "organic_pct": -1
+   },
+   "sales_b": 5.372,
+   "sales_pct": -6.8,
+   "organic_pct": -1,
+   "organic_quote": "The 7 percent sales decline in the second quarter consisted of a decline of 6 percent from currency translation and a decline of 1 percent in organic sales.",
+   "markets_pct": null,
+   "op_margin": 11.88,
+   "op_margin_bp": 164.6,
+   "pt_margin": 11.13,
+   "pt_margin_bp": 1014.3,
+   "eps_q": 1.14,
+   "eps_q_prior": 0.36,
+   "eps_pct": 216.7,
+   "segments_note": "Electrical Products -2.6%, Electrical Systems and Services -7.7%, Hydraulics -18.3%, Aerospace -6.6%, Vehicle -4.4%",
+   "items_note": "acquisition integration charges $8M after tax vs $23M; the year-ago quarter is as reported, with $644M of litigation settlements",
+   "integration_m": [
+    8.0,
+    23.0
+   ],
+   "integration_label": "acquisition integration charges",
+   "diluted_shares_m": 469.2,
+   "net_debt_m": 8321.0,
+   "net_debt_date": "June 30, 2015",
+   "outlook": "While demand in the second quarter did strengthen, we do not expect further strengthening over the balance of the year.",
+   "next_print": "Q3 FY15 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY15",
+   "fy": 2015,
+   "q": 3,
+   "published": "2015-10-30",
+   "source": "ET61",
+   "release": "2015-10-30",
+   "release_time": "8-K accepted 2015-10-30 07:03 ET, before the open",
+   "raw": {
+    "sales": 5203.0,
+    "sales_prior": 5728.0,
+    "cogs": 3597.0,
+    "cogs_prior": 3916.0,
+    "sga": 907.0,
+    "sga_prior": 961.0,
+    "rd": 156.0,
+    "rd_prior": 163.0,
+    "pt": 487.0,
+    "pt_prior": 642.0,
+    "eps": 0.96,
+    "eps_prior": 1.26,
+    "organic_pct": -3
+   },
+   "sales_b": 5.203,
+   "sales_pct": -9.2,
+   "organic_pct": -3,
+   "organic_quote": "The sales decline consisted of 6 percent from negative currency translation and 3 percent from a decline in organic sales.",
+   "markets_pct": null,
+   "op_margin": 10.44,
+   "op_margin_bp": -157.5,
+   "pt_margin": 9.36,
+   "pt_margin_bp": -184.8,
+   "eps_q": 0.96,
+   "eps_q_prior": 1.26,
+   "eps_pct": -23.8,
+   "segments_note": "Electrical Products -5.5%, Electrical Systems and Services -10.2%, Hydraulics -18.3%, Aerospace -1.1%, Vehicle -11.3%",
+   "items_note": "acquisition integration charges $7M after tax vs $14M",
+   "integration_m": [
+    7.0,
+    14.0
+   ],
+   "integration_label": "acquisition integration charges",
+   "diluted_shares_m": 466.4,
+   "net_debt_m": 8104.0,
+   "net_debt_date": "September 30, 2015",
+   "outlook": "As we begin to plan for 2016, it is apparent that markets are likely to remain soft",
+   "next_print": "Q4 FY15 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY15",
+   "fy": 2015,
+   "q": 4,
+   "published": "2016-02-03",
+   "source": "ET62",
+   "release": "2016-02-03",
+   "release_time": "8-K accepted 2016-02-03 07:16 ET, before the open",
+   "raw": {
+    "sales": 5057.0,
+    "sales_prior": 5565.0,
+    "cogs": 3427.0,
+    "cogs_prior": 3847.0,
+    "sga": 873.0,
+    "sga_prior": 903.0,
+    "rd": 153.0,
+    "rd_prior": 154.0,
+    "pt": 555.0,
+    "pt_prior": 609.0,
+    "eps": 1.15,
+    "eps_prior": 1.23,
+    "organic_pct": -4
+   },
+   "sales_b": 5.057,
+   "sales_pct": -9.1,
+   "organic_pct": -4,
+   "organic_quote": "Organic sales in the fourth quarter declined by 4 percent compared to the fourth quarter of 2014, reflecting weakness in most of our markets.",
+   "markets_pct": null,
+   "op_margin": 11.94,
+   "op_margin_bp": 6.6,
+   "pt_margin": 10.97,
+   "pt_margin_bp": 3.1,
+   "eps_q": 1.15,
+   "eps_q_prior": 1.23,
+   "eps_pct": -6.5,
+   "segments_note": "Electrical Products -5.0%, Electrical Systems and Services -9.5%, Hydraulics -18.0%, Aerospace -3.5%, Vehicle -12.8%",
+   "items_note": "acquisition integration charges $9M after tax vs $21M",
+   "integration_m": [
+    9.0,
+    21.0
+   ],
+   "integration_label": "acquisition integration charges",
+   "diluted_shares_m": 462.7,
+   "net_debt_m": 8004.0,
+   "net_debt_date": "December 31, 2015",
+   "outlook": "In 2016, we anticipate our organic revenues will decline between 2 and 4 percent, reflecting a continuation of sluggish markets around the world",
+   "next_print": "Q1 FY16 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2015,
+    "fy_label": "FY15",
+    "eps_normalized": 4.23,
+    "revenue_usd_b": 20.855,
+    "diluted_shares_m": 467.1,
+    "sales_growth": -7.5,
+    "op_margin": 11.23,
+    "pretax_margin": 10.29,
+    "pretax_margin_note": "income before income taxes, $2,145M on $20,855M of net sales",
+    "tax_rate": 0.0765,
+    "tax_note": "$164M on the same income",
+    "groups": [
+     [
+      "Electrical Products",
+      6976.0,
+      -3.8
+     ],
+     [
+      "Electrical Systems and Services",
+      5931.0,
+      -8.1
+     ],
+     [
+      "Hydraulics",
+      2459.0,
+      -17.3
+     ],
+     [
+      "Aerospace",
+      1807.0,
+      -2.8
+     ],
+     [
+      "Vehicle",
+      3682.0,
+      -8.1
+     ]
+    ],
+    "groups_basis": "FY15 segment net sales, $M (ET62)"
+   }
+  },
+  {
+   "quarter": "Q1 FY16",
+   "fy": 2016,
+   "q": 1,
+   "published": "2016-04-29",
+   "source": "ET64",
+   "release": "2016-04-29",
+   "release_time": "8-K accepted 2016-04-29 07:00 ET, before the open",
+   "raw": {
+    "sales": 4813.0,
+    "sales_prior": 5223.0,
+    "cogs": 3291.0,
+    "cogs_prior": 3593.0,
+    "sga": 892.0,
+    "sga_prior": 915.0,
+    "rd": 149.0,
+    "rd_prior": 158.0,
+    "pt": 442.0,
+    "pt_prior": 505.0,
+    "eps": 0.88,
+    "eps_prior": 0.99,
+    "organic_pct": -6
+   },
+   "sales_b": 4.813,
+   "sales_pct": -7.8,
+   "organic_pct": -6,
+   "organic_quote": "sales decline in the first quarter consisted of a 6 percent decline in organic sales and an additional 2 percent from negative currency translation,",
+   "markets_pct": null,
+   "op_margin": 9.99,
+   "op_margin_bp": -67.1,
+   "pt_margin": 9.18,
+   "pt_margin_bp": -48.5,
+   "eps_q": 0.88,
+   "eps_q_prior": 0.99,
+   "eps_pct": -11.1,
+   "segments_note": "Electrical Products -0.7%, Electrical Systems and Services -7.3%, Hydraulics -17.1%, Aerospace -4.1%, Vehicle -16.8%",
+   "items_note": "acquisition integration charges $0M after tax vs $7M",
+   "integration_m": [
+    0.0,
+    7.0
+   ],
+   "integration_label": "acquisition integration charges",
+   "diluted_shares_m": 459.8,
+   "net_debt_m": 8072.0,
+   "net_debt_date": "March 31, 2016",
+   "outlook": "We still expect a decline in organic revenue in 2016 of between 2 and 4 percent",
+   "next_print": "Q2 FY16 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY16",
+   "fy": 2016,
+   "q": 2,
+   "published": "2016-08-02",
+   "source": "ET65",
+   "release": "2016-08-02",
+   "release_time": "8-K accepted 2016-08-02 07:01 ET, before the open",
+   "raw": {
+    "sales": 5080.0,
+    "sales_prior": 5372.0,
+    "cogs": 3419.0,
+    "cogs_prior": 3675.0,
+    "sga": 897.0,
+    "sga_prior": 901.0,
+    "rd": 149.0,
+    "rd_prior": 158.0,
+    "pt": 553.0,
+    "pt_prior": 598.0,
+    "eps": 1.07,
+    "eps_prior": 1.14,
+    "organic_pct": -4
+   },
+   "sales_b": 5.08,
+   "sales_pct": -5.4,
+   "organic_pct": -4,
+   "organic_quote": "sales decline in the second quarter consisted of a 4 percent decline in organic sales and an additional 1 percent decline from negative currency translation,",
+   "markets_pct": null,
+   "op_margin": 12.11,
+   "op_margin_bp": 23.0,
+   "pt_margin": 10.89,
+   "pt_margin_bp": -24.6,
+   "eps_q": 1.07,
+   "eps_q_prior": 1.14,
+   "eps_pct": -6.1,
+   "segments_note": "Electrical Products +0.0%, Electrical Systems and Services -4.9%, Hydraulics -8.4%, Aerospace -1.5%, Vehicle -16.0%",
+   "items_note": "acquisition integration charges $1M after tax vs $8M",
+   "integration_m": [
+    1.0,
+    8.0
+   ],
+   "integration_label": "acquisition integration charges",
+   "diluted_shares_m": 458.3,
+   "net_debt_m": 7945.0,
+   "net_debt_date": "June 30, 2016",
+   "outlook": "We continue to expect a decline in organic revenue in 2016 of between 2 and 4 percent",
+   "next_print": "Q3 FY16 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY16",
+   "fy": 2016,
+   "q": 3,
+   "published": "2016-11-01",
+   "source": "ET66",
+   "release": "2016-11-01",
+   "release_time": "8-K accepted 2016-11-01 07:00 ET, before the open",
+   "raw": {
+    "sales": 4987.0,
+    "sales_prior": 5203.0,
+    "cogs": 3371.0,
+    "cogs_prior": 3597.0,
+    "sga": 853.0,
+    "sga_prior": 907.0,
+    "rd": 146.0,
+    "rd_prior": 156.0,
+    "pt": 573.0,
+    "pt_prior": 487.0,
+    "eps": 1.15,
+    "eps_prior": 0.96,
+    "organic_pct": -3
+   },
+   "sales_b": 4.987,
+   "sales_pct": -4.2,
+   "organic_pct": -3,
+   "organic_quote": "The sales decline consisted of 3 percent from a decline in organic sales and 1 percent from negative currency translation.",
+   "markets_pct": null,
+   "op_margin": 12.37,
+   "op_margin_bp": 193.6,
+   "pt_margin": 11.49,
+   "pt_margin_bp": 213.0,
+   "eps_q": 1.15,
+   "eps_q_prior": 0.96,
+   "eps_pct": 19.8,
+   "segments_note": "Electrical Products -0.2%, Electrical Systems and Services -3.4%, Hydraulics -6.2%, Aerospace -2.9%, Vehicle -12.4%",
+   "items_note": "acquisition integration charges $1M after tax vs $7M",
+   "integration_m": [
+    1.0,
+    7.0
+   ],
+   "integration_label": "acquisition integration charges",
+   "diluted_shares_m": 455.6,
+   "net_debt_m": 7725.0,
+   "net_debt_date": "September 30, 2016",
+   "outlook": "The decline in orders in several of our end markets in the third quarter suggests to us that sales in the fourth quarter of 2016 and in 2017 are likely to be soft",
+   "next_print": "Q4 FY16 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q4 FY16",
+   "fy": 2016,
+   "q": 4,
+   "published": "2017-02-02",
+   "source": "ET67",
+   "release": "2017-02-02",
+   "release_time": "8-K accepted 2017-02-02 07:00 ET, before the open",
+   "raw": {
+    "sales": 4867.0,
+    "sales_prior": 5057.0,
+    "cogs": 3319.0,
+    "cogs_prior": 3427.0,
+    "sga": 863.0,
+    "sga_prior": 873.0,
+    "rd": 145.0,
+    "rd_prior": 153.0,
+    "pt": 559.0,
+    "pt_prior": 555.0,
+    "eps": 1.12,
+    "eps_prior": 1.15,
+    "organic_pct": -3
+   },
+   "sales_b": 4.867,
+   "sales_pct": -3.8,
+   "organic_pct": -3,
+   "organic_quote": "The sales decrease consisted of 3 percent from a decline in organic sales and 1 percent from negative currency translation.",
+   "markets_pct": null,
+   "op_margin": 11.1,
+   "op_margin_bp": -84.9,
+   "pt_margin": 11.49,
+   "pt_margin_bp": 51.1,
+   "eps_q": 1.12,
+   "eps_q_prior": 1.15,
+   "eps_pct": -2.6,
+   "segments_note": "Electrical Products -0.2%, Electrical Systems and Services -2.6%, Hydraulics -5.8%, Aerospace -3.4%, Vehicle -11.9%",
+   "items_note": "acquisition integration charges $1M after tax vs $9M",
+   "integration_m": [
+    1.0,
+    9.0
+   ],
+   "integration_label": "acquisition integration charges",
+   "diluted_shares_m": 452.4,
+   "net_debt_m": 7531.0,
+   "net_debt_date": "December 31, 2016",
+   "outlook": "Our guidance is based on flat organic revenue and negative currency translation of $300 million.",
+   "next_print": "Q1 FY17 results (the next quarterly release)",
+   "fy_actual": {
+    "fy": 2016,
+    "fy_label": "FY16",
+    "eps_normalized": 4.21,
+    "revenue_usd_b": 19.747,
+    "diluted_shares_m": 456.5,
+    "sales_growth": -5.3,
+    "op_margin": 11.41,
+    "pretax_margin": 10.77,
+    "pretax_margin_note": "income before income taxes, $2,127M on $19,747M of net sales",
+    "tax_rate": 0.095,
+    "tax_note": "$202M on the same income",
+    "groups": [
+     [
+      "Electrical Products",
+      6957.0,
+      -0.3
+     ],
+     [
+      "Electrical Systems and Services",
+      5662.0,
+      -4.5
+     ],
+     [
+      "Hydraulics",
+      2222.0,
+      -9.6
+     ],
+     [
+      "Aerospace",
+      1753.0,
+      -3.0
+     ],
+     [
+      "Vehicle",
+      3153.0,
+      -14.4
+     ]
+    ],
+    "groups_basis": "FY16 segment net sales, $M (ET67)"
+   }
+  },
+  {
+   "quarter": "Q1 FY17",
+   "fy": 2017,
+   "q": 1,
+   "published": "2017-05-02",
+   "source": "ET69",
+   "release": "2017-05-02",
+   "release_time": "8-K accepted 2017-05-02 07:00 ET, before the open",
+   "raw": {
+    "sales": 4848.0,
+    "sales_prior": 4813.0,
+    "cogs": 3310.0,
+    "cogs_prior": 3291.0,
+    "sga": 885.0,
+    "sga_prior": 892.0,
+    "rd": 143.0,
+    "rd_prior": 149.0,
+    "pt": 464.0,
+    "pt_prior": 442.0,
+    "eps": 0.96,
+    "eps_prior": 0.88,
+    "organic_pct": 2
+   },
+   "sales_b": 4.848,
+   "sales_pct": 0.7,
+   "organic_pct": 2,
+   "organic_quote": "The sales increase consisted of 2 percent from growth in organic sales partially offset by a 1 percent decline from negative currency translation.",
+   "markets_pct": null,
+   "op_margin": 10.52,
+   "op_margin_bp": 52.6,
+   "pt_margin": 9.57,
+   "pt_margin_bp": 38.7,
+   "eps_q": 0.96,
+   "eps_q_prior": 0.88,
+   "eps_pct": 9.1,
+   "segments_note": "Electrical Products +1.9%, Electrical Systems and Services -0.7%, Hydraulics +6.5%, Aerospace -3.8%, Vehicle -0.9%",
+   "items_note": "acquisition integration charges $1M after tax vs $0M",
+   "integration_m": [
+    1.0,
+    0.0
+   ],
+   "integration_label": "acquisition integration charges",
+   "diluted_shares_m": 451.0,
+   "net_debt_m": 7690.0,
+   "net_debt_date": "March 31, 2017",
+   "outlook": "This is the first quarter of revenue growth since the fourth quarter of 2014, evidence that a number of our markets are starting to turn up.",
+   "next_print": "Q2 FY17 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q2 FY17",
+   "fy": 2017,
+   "q": 2,
+   "published": "2017-08-01",
+   "source": "ET71",
+   "release": "2017-08-01",
+   "release_time": "8-K accepted 2017-08-01 07:00 ET, before the open",
+   "raw": {
+    "sales": 5132.0,
+    "sales_prior": 5080.0,
+    "cogs": 3450.0,
+    "cogs_prior": 3419.0,
+    "sga": 902.0,
+    "sga_prior": 897.0,
+    "rd": 150.0,
+    "rd_prior": 149.0,
+    "pt": 570.0,
+    "pt_prior": 553.0,
+    "eps": 1.15,
+    "eps_prior": 1.07,
+    "organic_pct": 2
+   },
+   "sales_b": 5.132,
+   "sales_pct": 1.0,
+   "organic_pct": 2,
+   "organic_quote": "The sales increase consisted of 2 percent growth in organic sales partially offset by a 1 percent decline from negative currency translation.",
+   "markets_pct": null,
+   "op_margin": 12.28,
+   "op_margin_bp": 17.0,
+   "pt_margin": 11.11,
+   "pt_margin_bp": 22.1,
+   "eps_q": 1.15,
+   "eps_q_prior": 1.07,
+   "eps_pct": 7.5,
+   "segments_note": "Electrical Products +1.0%, Electrical Systems and Services -1.0%, Hydraulics +7.5%, Aerospace -2.2%, Vehicle +1.8%",
+   "items_note": "acquisition integration charges $0M after tax vs $1M",
+   "integration_m": [
+    0.0,
+    1.0
+   ],
+   "integration_label": "acquisition integration charges",
+   "diluted_shares_m": 448.6,
+   "net_debt_m": 7768.0,
+   "net_debt_date": "June 30, 2017",
+   "outlook": "Organic growth of 2 percent was the same growth rate we experienced in the first quarter of 2017.",
+   "next_print": "Q3 FY17 results (the next quarterly release)"
+  },
+  {
+   "quarter": "Q3 FY17",
+   "fy": 2017,
+   "q": 3,
+   "published": "2017-10-31",
+   "source": "ET72",
+   "release": "2017-10-31",
+   "release_time": "8-K accepted 2017-10-31 07:00 ET, before the open",
+   "raw": {
+    "sales": 5211.0,
+    "sales_prior": 4987.0,
+    "cogs": 3469.0,
+    "cogs_prior": 3371.0,
+    "sga": 916.0,
+    "sga_prior": 853.0,
+    "rd": 147.0,
+    "rd_prior": 146.0,
+    "pt": 614.0,
+    "pt_prior": 573.0,
+    "eps": 1.25,
+    "eps_prior": 1.15,
+    "organic_pct": 3.5
+   },
+   "sales_b": 5.211,
+   "sales_pct": 4.5,
+   "organic_pct": 3.5,
+   "organic_quote": "The sales increase consisted of 3½ percent growth in organic sales and 1 percent increase from positive currency translation.",
+   "markets_pct": null,
+   "op_margin": 13.03,
+   "op_margin_bp": 65.8,
+   "pt_margin": 11.78,
+   "pt_margin_bp": 29.3,
+   "eps_q": 1.25,
+   "eps_q_prior": 1.15,
+   "eps_pct": 8.7,
+   "segments_note": "Electrical Products +5.1%, Electrical Systems and Services -1.0%, Hydraulics +12.8%, Aerospace +0.5%, Vehicle +9.5%",
+   "items_note": "acquisition integration charges $1M after tax vs $1M; EPS and pre-tax margin without the $1,077M gain on the joint venture with Cummins, Inc., as the release states them apart (reported: $3.14 and 32.45%)",
+   "integration_m": [
+    1.0,
+    1.0
+   ],
+   "integration_label": "acquisition integration charges",
+   "diluted_shares_m": 445.2,
+   "net_debt_m": 7138.0,
+   "net_debt_date": "September 30, 2017",
+   "outlook": "Organic growth of 3½ percent exceeded the 2 percent growth rate that we experienced in both the first and second quarters of 2017.",
+   "next_print": "Q4 FY17 results (the next quarterly release)"
   }
  ],
  "guides": [
@@ -4323,6 +6019,300 @@
     4.15
    ],
    "eps_note": "operating earnings of $4.05 to $4.15 less $0.21 of integration charges: $0.15 booked in nine months and $40M before tax in the fourth quarter, taxed as the release's own charges are, over 477.2M diluted shares"
+  },
+  {
+   "fy": 2014,
+   "published": "2014-02-04",
+   "source": "ET52",
+   "doc": "Q4 FY13 release",
+   "quote": "In 2014, we anticipate our markets will grow 3 percent, / For the full year 2014, we estimate that operating earnings per share, which exclude an estimated $168 million of charges to integrate our recent acquisitions, will be between $4.50 and $4.90 per share. / This guidance does not factor in any gain from the divestiture of the two aerospace units,",
+   "markets": [
+    3,
+    3
+   ],
+   "eps_guide": [
+    4.26,
+    4.66
+   ],
+   "eps_note": "operating earnings of $4.50 to $4.90 less $0.24 of integration charges: $168M before tax, taxed as the release's own charges are ($163M before tax, $110M after), over 478.2M diluted shares",
+   "op_eps_guide": [
+    4.5,
+    4.9
+   ]
+  },
+  {
+   "fy": 2014,
+   "published": "2014-02-26",
+   "source": "ET53",
+   "doc": "FY2013 10-K",
+   "quote": "As of early February, Eaton anticipates that its end markets for 2014 will grow 3%.",
+   "markets": [
+    3,
+    3
+   ]
+  },
+  {
+   "fy": 2014,
+   "published": "2014-04-29",
+   "source": "ET54",
+   "doc": "Q1 FY14 release",
+   "quote": "We continue to believe our markets will grow 3 percent in 2014. / We are maintaining our guidance for full year 2014 operating earnings per share of between $4.50 and $4.90, / This guidance includes the impact of the restructuring charges in the Industrial Sector.",
+   "markets": [
+    3,
+    3
+   ],
+   "eps_guide": [
+    4.27,
+    4.67
+   ],
+   "eps_note": "operating earnings of $4.50 to $4.90 less $0.23 of integration charges: $168M before tax (Q4 FY13 release), taxed as the release's own charges are ($66M before tax, $44M after), over 478.8M diluted shares",
+   "op_eps_guide": [
+    4.5,
+    4.9
+   ]
+  },
+  {
+   "fy": 2014,
+   "published": "2014-07-29",
+   "source": "ET55",
+   "doc": "Q2 FY14 release",
+   "quote": "For all of 2014, we continue to forecast our end markets will grow 3 percent. / We are lowering the top end of our full year 2014 guidance for operating earnings per share, which exclude an estimated $160 million in acquisition integration charges, and which are also adjusted for the impact of the Aerospace divestitures and the legal settlements, to between $4.50 and $4.70,",
+   "markets": [
+    3,
+    3
+   ],
+   "eps_guide": [
+    4.28,
+    4.48
+   ],
+   "eps_note": "operating earnings of $4.50 to $4.70 less $0.22 of integration charges: $160M before tax, taxed as the release's own charges are ($103M before tax, $67M after), over 478.5M diluted shares, without the gain on the aerospace units sold and the legal settlements",
+   "op_eps_guide": [
+    4.5,
+    4.7
+   ]
+  },
+  {
+   "fy": 2014,
+   "published": "2014-10-29",
+   "source": "ET56",
+   "doc": "Q3 FY14 release",
+   "quote": "we now estimate our markets in 2014 are likely to grow 2 percent, down from our prior estimate of 3 percent. / Our updated guidance for 2014 operating earnings per share, which exclude an estimated $154 million in acquisition integration charges, and which are also adjusted for the impact of the Aerospace divestitures and the legal settlements, is between $4.55 and $4.65,",
+   "markets": [
+    2,
+    2
+   ],
+   "eps_guide": [
+    4.34,
+    4.44
+   ],
+   "eps_note": "operating earnings of $4.55 to $4.65 less $0.21 of integration charges: $154M before tax, taxed as the release's own charges are ($122M before tax, $81M after), over 477.2M diluted shares, without the gain on the aerospace units sold and the legal settlements",
+   "op_eps_guide": [
+    4.55,
+    4.65
+   ]
+  },
+  {
+   "fy": 2015,
+   "published": "2015-02-03",
+   "source": "ET57",
+   "doc": "Q4 FY14 release",
+   "quote": "In 2015, we anticipate our organic revenues will grow between 3 and 4 percent, / we expect the impact of negative foreign exchange to be approximately 4 percent. / For the full year 2015, we estimate that operating earnings per share, which exclude an estimated $45 million of charges to integrate our recent acquisitions, will be between $4.75 and $5.05 per share.",
+   "organic": [
+    3,
+    4
+   ],
+   "fx": -4,
+   "eps_guide": [
+    4.69,
+    4.99
+   ],
+   "eps_note": "operating earnings of $4.75 to $5.05 less $0.06 of integration charges: $45M before tax, taxed as the release's own charges are ($154M before tax, $102M after), over 472.5M diluted shares",
+   "op_eps_guide": [
+    4.75,
+    5.05
+   ]
+  },
+  {
+   "fy": 2015,
+   "published": "2015-04-29",
+   "source": "ET59",
+   "doc": "Q1 FY15 release",
+   "quote": "we now anticipate our organic revenue growth in 2015 will be between 2 and 3 percent, / we now expect the impact of negative currency translation to be 5 percent, / we are slightly reducing our guidance for full year 2015 operating earnings per share to between $4.65 and $4.95,",
+   "organic": [
+    2,
+    3
+   ],
+   "fx": -5,
+   "eps_guide": [
+    4.59,
+    4.89
+   ],
+   "eps_note": "operating earnings of $4.65 to $4.95 less $0.06 of integration charges: $45M before tax (Q4 FY14 release), taxed as the release's own charges are ($11M before tax, $7M after), over 470M diluted shares",
+   "op_eps_guide": [
+    4.65,
+    4.95
+   ]
+  },
+  {
+   "fy": 2015,
+   "published": "2015-07-29",
+   "source": "ET60",
+   "doc": "Q2 FY15 release",
+   "quote": "we now believe our organic revenue growth will be just modestly positive in 2015, likely coming in between 0 and 1 percent, / we are lowering our full year 2015 guidance for operating earnings per share to between $4.40 and $4.60,",
+   "organic": [
+    0,
+    1
+   ],
+   "eps_guide": [
+    4.34,
+    4.54
+   ],
+   "eps_note": "operating earnings of $4.40 to $4.60 less $0.06 of integration charges: $45M before tax (Q4 FY14 release), taxed as the release's own charges are ($23M before tax, $15M after), over 469.2M diluted shares",
+   "op_eps_guide": [
+    4.4,
+    4.6
+   ]
+  },
+  {
+   "fy": 2015,
+   "published": "2015-10-30",
+   "source": "ET61",
+   "doc": "Q3 FY15 release",
+   "quote": "We anticipate operating earnings per share for the fourth quarter of 2015, which exclude an estimated $14 million of charges to integrate our recent acquisitions, to be between $1.05 and $1.15, / For the full year 2015, we now expect our operating earnings per share to be between $4.20 and $4.30,",
+   "eps_guide": [
+    4.13,
+    4.23
+   ],
+   "eps_note": "operating earnings of $4.20 to $4.30 less $0.07 of integration charges: $0.05 booked in nine months and $14M before tax in the fourth quarter, taxed as the release's own charges are, over 466.4M diluted shares",
+   "op_eps_guide": [
+    4.2,
+    4.3
+   ]
+  },
+  {
+   "fy": 2016,
+   "published": "2016-02-03",
+   "source": "ET62",
+   "doc": "Q4 FY15 release",
+   "quote": "In 2016, we anticipate our organic revenues will decline between 2 and 4 percent, / We expect the impact of negative currency translation to be approximately 2 percent. / For the full year 2016, we estimate that operating earnings per share will be between $4.15 and $4.45 per share. / We anticipate acquisition integration costs in 2016 will be insignificant, resulting in net income per share in 2016 equal to operating earnings per share,",
+   "organic": [
+    -4,
+    -2
+   ],
+   "fx": -2,
+   "eps_guide": [
+    4.15,
+    4.45
+   ],
+   "eps_note": "operating earnings per share, which the release expects to equal net income per share"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-04-29",
+   "source": "ET64",
+   "doc": "Q1 FY16 release",
+   "quote": "We still expect a decline in organic revenue in 2016 of between 2 and 4 percent, / Our current estimate is that negative currency translation for the year is likely to be about $200 million. / We are maintaining our guidance for full year operating earnings per share of between $4.15 and $4.45.",
+   "organic": [
+    -4,
+    -2
+   ],
+   "fx": -1.0,
+   "fx_note": "$200M on $20,855M",
+   "eps_guide": [
+    4.15,
+    4.45
+   ],
+   "eps_note": "operating earnings per share, equal to net income per share by the Q4 FY15 release"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-08-02",
+   "source": "ET65",
+   "doc": "Q2 FY16 release",
+   "quote": "We continue to expect a decline in organic revenue in 2016 of between 2 and 4 percent, / We now estimate the impact of negative currency translation to be $225 million, / We are maintaining the midpoint of our guidance for full year operating earnings per share, but narrowing our guidance range to between $4.20 and $4.40.",
+   "organic": [
+    -4,
+    -2
+   ],
+   "fx": -1.1,
+   "fx_note": "$225M on $20,855M",
+   "eps_guide": [
+    4.2,
+    4.4
+   ],
+   "eps_note": "operating earnings per share, equal to net income per share by the Q4 FY15 release"
+  },
+  {
+   "fy": 2016,
+   "published": "2016-11-01",
+   "source": "ET66",
+   "doc": "Q3 FY16 release",
+   "quote": "Looking at full-year 2016, we now expect a decline in organic revenue of approximately 4 percent, / We are maintaining our estimate of the impact of negative currency translation at $225 million. / For the full year, we expect net income and operating earnings per share to be between $4.15 and $4.25,",
+   "organic": [
+    -4,
+    -4
+   ],
+   "fx": -1.1,
+   "fx_note": "$225M on $20,855M",
+   "eps_guide": [
+    4.15,
+    4.25
+   ],
+   "eps_note": "net income per share"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-02-02",
+   "source": "ET67",
+   "doc": "Q4 FY16 release",
+   "quote": "For 2017, we expect net income and operating earnings per share to be between $4.30 and $4.60, / Our guidance is based on flat organic revenue and negative currency translation of $300 million.",
+   "organic": [
+    0,
+    0
+   ],
+   "fx": -1.5,
+   "fx_note": "$300M on $19,747M",
+   "eps_guide": [
+    4.3,
+    4.6
+   ],
+   "eps_note": "net income per share"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-05-02",
+   "source": "ET69",
+   "doc": "Q1 FY17 release",
+   "quote": "For the whole of 2017, we now expect net income and operating earnings per share to be between $4.45 and $4.75,",
+   "eps_guide": [
+    4.45,
+    4.75
+   ],
+   "eps_note": "net income per share"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-08-01",
+   "source": "ET71",
+   "doc": "Q2 FY17 release",
+   "quote": "we now expect net income and operating earnings per share to be between $4.50 and $4.70.",
+   "eps_guide": [
+    4.5,
+    4.7
+   ],
+   "eps_note": "net income per share"
+  },
+  {
+   "fy": 2017,
+   "published": "2017-10-31",
+   "source": "ET72",
+   "doc": "Q3 FY17 release",
+   "quote": "For full year 2017, excluding the gain on the Eaton Cummins joint venture, we are affirming the midpoint of our guidance and narrowing our guidance range by 5 cents at the upper and lower ends of the range, / we now expect net income and operating earnings per share to be between $4.55 and $4.65.",
+   "eps_guide": [
+    4.55,
+    4.65
+   ],
+   "eps_note": "net income per share without the gain on the joint venture with Cummins, Inc."
   }
  ],
  "notes": [
@@ -4355,6 +6345,36 @@
    "text": "Cooper Industries plc acquired",
    "ends": true,
    "quote": "the Company acquired Cooper pursuant to a scheme of arrangement under the Irish Companies Act of 1963"
+  },
+  {
+   "published": "2014-02-04",
+   "source": "ET52",
+   "topic": "deal",
+   "text": "The agreed sale of two aerospace units to Safran",
+   "quote": "In mid-January we signed an agreement to sell two aerospace units to Safran for a price of $270 million."
+  },
+  {
+   "published": "2014-07-29",
+   "source": "ET55",
+   "topic": "deal",
+   "text": "Two aerospace units sold",
+   "quote": "First, we closed the divestiture of two small Aerospace businesses for a pretax gain of $156 million.",
+   "ends": true
+  },
+  {
+   "published": "2017-05-02",
+   "source": "ET70",
+   "topic": "deal",
+   "text": "The agreed joint venture with Cummins, Inc.",
+   "quote": "On April 10, 2017, Eaton announced an agreement with Cummins, Inc. to form a joint venture for automated transmissions for heavy-duty and medium-duty commercial vehicles."
+  },
+  {
+   "published": "2017-08-01",
+   "source": "ET71",
+   "topic": "deal",
+   "text": "The joint venture with Cummins, Inc. closed",
+   "quote": "We also closed our previously announced Eaton Cummins Automated Transmission Technologies joint venture on July 31,",
+   "ends": true
   }
  ],
  "dividends": [
@@ -4406,6 +6426,34 @@
    "quarterly": 0.42,
    "quote": "On February 27, 2013, Eaton's Board of Directors declared a quarterly dividend of $0.42 per ordinary share",
    "note": "$0.42 a quarter, raised in February 2013"
+  },
+  {
+   "published": "2014-02-26",
+   "source": "ET53",
+   "quarterly": 0.49,
+   "quote": "On February 26, 2014, Eaton's Board of Directors declared a quarterly dividend of $0.49 per ordinary share",
+   "note": "$0.49 a quarter, raised in February 2014"
+  },
+  {
+   "published": "2015-02-26",
+   "source": "ET58",
+   "quarterly": 0.55,
+   "quote": "On February 25, 2015, Eaton's Board of Directors declared a quarterly dividend of $0.55 per ordinary share",
+   "note": "$0.55 a quarter, raised in February 2015"
+  },
+  {
+   "published": "2016-02-24",
+   "source": "ET63",
+   "quarterly": 0.57,
+   "quote": "On February 24, 2016, Eaton's Board of Directors declared a quarterly dividend of $0.57 per ordinary share",
+   "note": "$0.57 a quarter, raised in February 2016"
+  },
+  {
+   "published": "2017-02-23",
+   "source": "ET68",
+   "quarterly": 0.6,
+   "quote": "On February 22, 2017, Eaton's Board of Directors declared a quarterly dividend of $0.60 per ordinary share",
+   "note": "$0.60 a quarter, raised in February 2017"
   }
  ],
  "distributions": [
