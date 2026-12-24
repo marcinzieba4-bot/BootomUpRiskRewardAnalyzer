@@ -1,0 +1,302 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "LRCX",
+ "company": "Lam Research Corporation",
+ "as_of": "2024-07-26",
+ "price_date": "2024-07-26",
+ "price": 894.64,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Lam's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Lam 'is a global supplier of innovative wafer fabrication equipment and services to the semiconductor industry'. CYCLICAL on its own words: 'The semiconductor industry is cyclical in nature and has historically experienced periodic downturns and upturns' and 'Our business depends on the capital equipment expenditures of semiconductor manufacturers'. 'The semiconductor capital equipment industry is characterized by rapid change and is highly competitive throughout the world' (FY2023 10-K). No disruption theme in the registry covers wafer fabrication equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2023 10-K names the cloud as a source of demand ('Demand from cloud computing (the “Cloud”), the Internet of Things (“IoT”), and other markets is driving the need for increasingly powerful and cost-efficient semiconductors') and as technology its service providers use, and Lam sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2023 10-K does not name e-commerce, and Lam sells to chipmakers; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2023 10-K does not name streaming, and Lam sells to chipmakers; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: the FY2023 10-K names climate change as a risk to its operations and suppliers and as a subject of regulation ('other laws or regulations imposed in response to climate change concerns'), and Lam sells to chipmakers; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', does not apply: the FY2023 10-K does not name electric vehicles, and Lam sells to chipmakers; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', does not apply: the FY2023 10-K does not name crypto assets, and Lam sells to chipmakers; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', does not apply: the FY2023 10-K names artificial intelligence as a tool that chip and equipment makers use and in what rivals may offer ('new products that take advantage of “big data” or other new technologies such as machine learning and artificial intelligence'); Lam sells wafer fabrication equipment, none of the products in that scope; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', does not apply: the FY2023 10-K does not name obesity drugs, and Lam sells to chipmakers)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Lam 'is a global supplier of innovative wafer fabrication equipment and services to the semiconductor industry'. CYCLICAL on its own words: 'The semiconductor industry is cyclical in nature and has historically experienced periodic downturns and upturns' and 'Our business depends on the capital equipment expenditures of semiconductor manufacturers'. 'The semiconductor capital equipment industry is characterized by rapid change and is highly competitive throughout the world' (FY2023 10-K). No disruption theme in the registry covers wafer fabrication equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2023 10-K names the cloud as a source of demand ('Demand from cloud computing (the “Cloud”), the Internet of Things (“IoT”), and other markets is driving the need for increasingly powerful and cost-efficient semiconductors') and as technology its service providers use, and Lam sells none of the products in that scope; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: the FY2023 10-K does not name e-commerce, and Lam sells to chipmakers; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: the FY2023 10-K does not name streaming, and Lam sells to chipmakers; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: the FY2023 10-K names climate change as a risk to its operations and suppliers and as a subject of regulation ('other laws or regulations imposed in response to climate change concerns'), and Lam sells to chipmakers; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', does not apply: the FY2023 10-K does not name electric vehicles, and Lam sells to chipmakers; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', does not apply: the FY2023 10-K does not name crypto assets, and Lam sells to chipmakers; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', does not apply: the FY2023 10-K names artificial intelligence as a tool that chip and equipment makers use and in what rivals may offer ('new products that take advantage of “big data” or other new technologies such as machine learning and artificial intelligence'); Lam sells wafer fabrication equipment, none of the products in that scope; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', does not apply: the FY2023 10-K does not name obesity drugs, and Lam sells to chipmakers). cyclical (obsolescence risk 2/5); price rich; Ratio B 3.21x; +169% to EPP floor; model-vs-market gap -0.78; conservative 2yr -19%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.21,
+  "ratio_b_fmt": "3.21x",
+  "epp": 332.1,
+  "epp_gap_pct": 169.4,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.35,
+  "sca": 0.086,
+  "adj_composite": 2.236,
+  "market_composite": 3.02,
+  "adj_gap": -0.78,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -18.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 33.21,
+    "pe": 11.5,
+    "price": 381.92,
+    "desc": "EPS +0.0%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 48.84,
+    "pe": 15.4,
+    "price": 752.14,
+    "desc": "EPS +21.3%/yr (Q4 FY24 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 54.35,
+    "pe": 19.4,
+    "price": 1054.39,
+    "desc": "EPS +27.9%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 83.79,
+    "pe": 22.2,
+    "price": 1860.14,
+    "desc": "EPS +58.8%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.21,
+   "epp_gap_pct": 169.4,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.46,
+   "epp_gap_pct": 169.4,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -18.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 169.4,
+   "adj_gap": -1.09,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.62,
+   "epp_gap_pct": 169.4,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 4.08,
+   "epp_gap_pct": 169.4,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.21,
+   "epp_gap_pct": 169.4,
+   "adj_gap": -0.48,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.21,
+   "epp_gap_pct": 107.2,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.21,
+   "epp_gap_pct": 169.4,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -18.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "LRCX (retrospective, 2024-07-26) ✕ AVOID — Ratio B 3.21x (57.3% downside to Bear $381.92 / +17.9% upside to Bull $1054.39) | Adj composite 2.24 vs market 3.02: gap -0.78 [OVERVALUED] | +169% above the EPP floor $332.10 (10x FY24E $33.21) | Conservative 2-yr case: -18.9% total (-9.5%/yr) | At 26.9x FY24E the 15% hurdle price $1,183.16 sits above the BULL case; revenue -2.0% YoY in Q3 FY24, forward revenues +9.1-27.8% (Q4 FY24 revenue guide (Q3 FY24 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "LR138",
+   "published": "2023-08-16",
+   "filed": "accepted 2023-08-15 16:04 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2023 Form 10-K (accession 0000707549-23-000102)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754923000102/lrcx-20230625.htm",
+   "supports": "the FY2023 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR86",
+   "published": "2016-08-17",
+   "filed": "accepted 2016-08-16 19:26 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2016 Form 10-K (accession 0000707549-16-000050)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754916000050/lrcx_10kx2016xdocument.htm",
+   "supports": "the FY2016 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR93",
+   "published": "2017-08-16",
+   "filed": "accepted 2017-08-15 16:08 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2017 Form 10-K (accession 0000707549-17-000100)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754917000100/lrcx_10kx2017xdocument.htm",
+   "supports": "the FY2017 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR101",
+   "published": "2018-08-15",
+   "filed": "accepted 2018-08-14 16:18 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2018 Form 10-K (accession 0000707549-18-000115)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754918000115/lrcx_10kx2018xdocument.htm",
+   "supports": "the FY2018 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR109",
+   "published": "2019-08-21",
+   "filed": "accepted 2019-08-20 16:15 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2019 Form 10-K (accession 0000707549-19-000124)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754919000124/lrcx10k2019document.htm",
+   "supports": "the FY2019 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR118",
+   "published": "2020-08-19",
+   "filed": "accepted 2020-08-18 16:30 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2020 Form 10-K (accession 0000707549-20-000138)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754920000138/lrcx10k2020document.htm",
+   "supports": "the FY2020 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR125",
+   "published": "2021-08-18",
+   "filed": "accepted 2021-08-17 16:06 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2021 Form 10-K (accession 0000707549-21-000136)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754921000136/lrcx-20210627.htm",
+   "supports": "the FY2021 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR131",
+   "published": "2022-08-25",
+   "filed": "accepted 2022-08-24 16:09 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, FY2022 Form 10-K (accession 0000707549-22-000107)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754922000107/lrcx-20220626.htm",
+   "supports": "the FY2022 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "LR137",
+   "published": "2023-07-27",
+   "filed": "accepted 2023-07-26 16:08 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q4 and full-year FY23 results (8-K) (accession 0000707549-23-000091)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754923000091/lrcx-20230726.htm",
+   "supports": "the Q4 FY23 print, the FY2023 figures and the revenue guide for the September 2023 quarter"
+  },
+  {
+   "id": "LR130",
+   "published": "2022-07-28",
+   "filed": "accepted 2022-07-27 16:11 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q4 and full-year FY22 results (8-K) (accession 0000707549-22-000097)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754922000097/lrcx-20220727.htm",
+   "supports": "the Q4 FY22 print, the FY2022 figures and the revenue guide for the September 2022 quarter"
+  },
+  {
+   "id": "LR139",
+   "published": "2023-10-19",
+   "filed": "accepted 2023-10-18 16:09 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q1 FY24 results (8-K) (accession 0000707549-23-000112)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754923000112/lrcx-20231018.htm",
+   "supports": "the Q1 FY24 print, the quarterly dividend of $2.00 and the revenue guide for the December 2023 quarter"
+  },
+  {
+   "id": "LR132",
+   "published": "2022-10-20",
+   "filed": "accepted 2022-10-19 16:11 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q1 FY23 results (8-K) (accession 0000707549-22-000119)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754922000119/lrcx-20221019.htm",
+   "supports": "the Q1 FY23 print, the quarterly dividend of $1.725 and the revenue guide for the December 2022 quarter"
+  },
+  {
+   "id": "LR140",
+   "published": "2024-01-25",
+   "filed": "accepted 2024-01-24 16:09 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q2 FY24 results (8-K) (accession 0000707549-24-000013)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754924000013/lrcx-20240124.htm",
+   "supports": "the Q2 FY24 print and the revenue guide for the March 2024 quarter"
+  },
+  {
+   "id": "LR134",
+   "published": "2023-01-26",
+   "filed": "accepted 2023-01-25 16:13 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q2 FY23 results (8-K) (accession 0000707549-23-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754923000005/lrcx-20230123.htm",
+   "supports": "the Q2 FY23 print and the revenue guide for the March 2023 quarter"
+  },
+  {
+   "id": "LR141",
+   "published": "2024-04-25",
+   "filed": "accepted 2024-04-24 16:12 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q3 FY24 results (8-K) (accession 0000707549-24-000064)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754924000064/lrcx-20240424.htm",
+   "supports": "the Q3 FY24 print and the revenue guide for the June 2024 quarter"
+  },
+  {
+   "id": "LR136",
+   "published": "2023-04-20",
+   "filed": "accepted 2023-04-19 16:14 ET, after the close: counted from the next trading day",
+   "title": "Lam Research Corporation, Q3 FY23 results (8-K) (accession 0000707549-23-000077)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754923000077/lrcx-20230419.htm",
+   "supports": "the Q3 FY23 print and the revenue guide for the June 2023 quarter"
+  },
+  {
+   "id": "LR142",
+   "published": "2024-05-21",
+   "filed": "accepted 2024-05-21 07:30 ET, before the open",
+   "title": "Lam Research Corporation, Form 8-K of May 21, 2024 (accession 0000707549-24-000076)",
+   "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754924000076/lrcx-20240521.htm",
+   "supports": "the $10 billion repurchase authorization and the 10-for-1 split announced"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-07-26",
+   "title": "Yahoo Finance daily prices, LRCX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/LRCX/history",
+   "supports": "close $894.64 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2014-07-28"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

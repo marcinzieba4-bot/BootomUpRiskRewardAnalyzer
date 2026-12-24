@@ -6,7 +6,7 @@ range, and require that no model dated before the fact's publication changes; re
 
 A print's control raises its revenue by a tenth (the rates re-derived, as the builder checks them), its text control changes the sentence on sales;
 full-year actuals raise EPS $0.10 (an excluded year comes back at $0.50); each vintage's last-year EPS and revenue are raised; a revision from a
-10-Q changes a sentence; a guide's range or words and each note's text are changed. Four processes, under a minute.
+10-Q changes a sentence; a guide's range or words and each note's text are changed; a dividend rate is raised by $0.10 and a split's ratio halved. Four processes, under a minute.
 """
 import argparse
 import contextlib
@@ -96,7 +96,9 @@ KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, revenue +10%", bu
          "revision": ("print_revisions", lambda x: f"{x['quarter']} figures from its 10-Q, a sentence", lambda x: x.update(activity_note="CTRL")),
          "guide": ("guides", lambda x: f"guide for {x['quarter']} ({x['doc']})", bump_guide),
          "fy": ("prints", lambda x: f"{x['quarter']} full-year EPS +0.10", bump_fy),
-         "note": ("notes", lambda x: f"note of {x['published']} ({x['topic']})", lambda x: x.update(text="CTRL"))}
+         "note": ("notes", lambda x: f"note of {x['published']} ({x['topic']})", lambda x: x.update(text="CTRL")),
+         "dividend": ("dividends", lambda x: f"dividend rate of {x['published']}", lambda x: x.update(quarterly=round(x["quarterly"] + 0.1, 4))),
+         "split": ("splits", lambda x: f"split of {x['effective']}, ratio and words", lambda x: x.update(ratio=5, quote="CTRL"))}
 CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x)]
 
 

@@ -425,9 +425,9 @@ for p in PR:
 sheet["guides"] += NEW
 
 # ── the split: announced on 2024-05-21, in effect after the close of 2024-10-02; the builder converts the figures printed before it ──
-sheet["splits"].append({"published": PUB["LR142"], "source": "LR142", "effective": SPLIT_DAY, "effective_source": "LR145", "ratio": RATIO, "label": "10-for-1",
+sheet["splits"].append({"published": PUB["LR142"], "source": "LR142", "effective": SPLIT_DAY, "ratio": RATIO, "label": "10-for-1",
                         "quote": need("LR142", "Lam Research’s common stock will begin trading on a post-split basis at the market open on Thursday, October 3, 2024"),
-                        "effected": need("LR145", "The Stock Split became effective at 5:00 p.m. Eastern Time on October 2, 2024")})
+                        "in_effect": {"published": PUB["LR145"], "source": "LR145", "quote": need("LR145", "The Stock Split became effective at 5:00 p.m. Eastern Time on October 2, 2024")}})
 assert PUB["LR145"] == SPLIT_DAY
 need("LR142", "a forward split of its outstanding shares of common stock at a ratio of 10:1")
 need("LR144", "Share and per share information throughout this Annual Report on Form 10-K has not been adjusted for the effects of the stock split")
@@ -445,8 +445,8 @@ for s in ("LR127", "LR128", "LR129", "LR130", "LR131"):         # no filing befo
 note = lambda s, topic, text: sheet["notes"].append({"published": PUB[s], "source": s, "topic": topic, "text": text})
 SUP = "this authorization supplements the remaining balances from"
 note("LR129", "buyback", f"on May 11, 2022 Lam announced that '{need('LR129', 'its Board of Directors approved a $5 billion share repurchase authorization')}'; '{need('LR129', SUP + ' any prior authorizations')}'")
-note("LR133", "action", f"of the export rules on China: '{need('LR133', 'government has enacted new rules aimed at restricting China’s ability to manufacture advanced semiconductors')}', and '"
-     + need("LR133", "Department of Commerce has enacted new rules that have expanded export license requirements for U.S. companies to sell certain items to companies and other end-users in China") + "' (Q1 FY23 10-Q)")
+note("LR133", "action", f"on exports to China the Q1 FY23 10-Q says that the U.S. '{need('LR133', 'government has enacted new rules aimed at restricting China’s ability to manufacture advanced semiconductors')}' and that its '"
+     + need("LR133", "Department of Commerce has enacted new rules that have expanded export license requirements for U.S. companies to sell certain items to companies and other end-users in China") + "'")
 note("LR135", "action", f"on January 23, 2023 Lam '{need('LR135', 'commenced a workforce reduction that is intended to better align the Company’s cost structure with its outlook for the current economic environment and future business opportunities')}': "
      f"'{need('LR135', 'approximately 1,300 employee positions, which is approximately 7% of the Company’s total number of employees')}', with '{need('LR135', 'total charges of approximately $80.0 million')}' expected")
 note("LR142", "buyback", f"on May 21, 2024 Lam announced that '{need('LR142', 'its Board of Directors approved a $10 billion share repurchase authorization')}', '{need('LR142', 'consistent with our plan to return 75% to 100% of free cash flow to stockholders in the form of dividends and share buybacks')}'")
@@ -472,6 +472,10 @@ for s in FYS:
         (paid if lo <= float(m[4]) <= hi else far).append((s, start, end, float(m[4]), round(lo, 2), round(hi, 2)))
 print(f"{len(paid)} average prices paid for shares (FY2022-FY2026 10-Ks), each inside Yahoo's range of its period; outside: {far}")
 assert len(paid) == 29 and not far          # six rows in each 10-K, five in the FY2026 one
+SRC["LAST"] = ("0000707549-26-000054", TQ, "", "")          # the last quarter's own average, from its 10-Q (read for this check only)
+avg = re.search(r"Quarter ended September 27, 2026 \| 2,344 \| \(3\) \| ([\d.]+) \|", load("LAST"))
+ds = [z for z in DAYS if "2026-06-29" <= z <= "2026-09-27"]
+assert min(PX[z][1] for z in ds) <= float(avg[1]) <= max(PX[z][0] for z in ds), "the September 2026 quarter's average price"
 a_, b_ = [z for z in DAYS if z < SPLIT_DAY][-1], SPLIT_DAY
 print(f"the split: close {PX[a_][2]:.2f} on {a_}, {PX[b_][2]:.2f} on {b_}")
 assert 8 < PX[a_][2] / PX[b_][2] < 12.5

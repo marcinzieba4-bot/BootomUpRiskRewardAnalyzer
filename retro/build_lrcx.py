@@ -78,7 +78,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "diluted_shares_m", "shares_note", "cash_text", "debt_note", "activity_note", "next_print", "cash_return_text", "note", "outlook",
               "selected_only", "fy_actual", "margin_basis", "shipments"}
 NOTE_KEYS = {"published", "source", "topic", "text"}
-SPLIT_KEYS = {"published", "source", "effective", "effective_source", "ratio", "label", "quote", "effected"}
+SPLIT_KEYS = {"published", "source", "effective", "ratio", "label", "quote", "in_effect"}      # in_effect: the filing that says so, a dated fact of its own
 
 
 def fiscal_year_end(n):
@@ -213,7 +213,7 @@ def on_basis(facts, as_of):
         v["eps_normalized"] = {y: of(e, date(v, "eps_sources", y)) for y, e in v["eps_normalized"].items()}
         v["diluted_shares_m"] = {y: round(x * k(date(v, "shares_sources", y)), 3) for y, x in v["diluted_shares_m"].items()}
         if old:
-            how = "; ".join(f"{s['ratio']} for the {s['label']} split effective {s['effective']} ({s['effective_source']}) on FY{old[0][2:]}-FY{old[-1][2:]}" for s in splits)
+            how = "; ".join(f"{s['ratio']} for the {s['label']} split effective {s['effective']} ({s['in_effect']['source']}) on FY{old[0][2:]}-FY{old[-1][2:]}" for s in splits)
             v["normalization"] += f"; per share ÷{how}, the figures named before it as published"
             v["shares_note"] = f", ×{how}"
         if k(v["published"]) != 1:
@@ -235,7 +235,7 @@ def on_basis(facts, as_of):
         g["display"] += words(g["published"])
     for d in [d for d in f["dividends"] if d["published"] <= as_of]:
         d.update(quarterly=of(d["quarterly"], d["published"]), note=d["note"] + words(d["published"]))
-    return f, [x for s in splits for x in (s["source"], s["effective_source"])]
+    return f, [x for s in splits for x in (s["source"], s["in_effect"]["source"])]
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -433,7 +433,7 @@ def build(as_of, facts, raw, spx, engine, out):
     rev_text = "; ".join([f"Revenue: {latest['sales_note']}", latest["margin_note"], latest["inventory_note"], latest["eps_note"], latest["activity_note"]]
                          + [f"company action: {n['text']}" for n in notes if n["topic"] == "action"]
                          + [f"company action: a {s['label']} split is announced: '{s['quote']}'" for s in pending]
-                         + [f"company action: a {s['label']} split: '{s['effected']}'" for s in in_effect if h["published"] < s["effective"]]
+                         + [f"company action: a {s['label']} split: '{s['in_effect']['quote']}'" for s in in_effect if h["published"] < s["effective"]]
                          + [latest[k] if k == "note" else f"the release: '{latest[k]}'" for k in ("note", "outlook") if latest[k]])
     R = repr
     head = f'''#!/usr/bin/env python3

@@ -11687,7 +11687,7 @@
    "published": "2022-10-25",
    "source": "LR133",
    "topic": "action",
-   "text": "of the export rules on China: 'government has enacted new rules aimed at restricting China’s ability to manufacture advanced semiconductors', and 'Department of Commerce has enacted new rules that have expanded export license requirements for U.S. companies to sell certain items to companies and other end-users in China' (Q1 FY23 10-Q)"
+   "text": "on exports to China the Q1 FY23 10-Q says that the U.S. 'government has enacted new rules aimed at restricting China’s ability to manufacture advanced semiconductors' and that its 'Department of Commerce has enacted new rules that have expanded export license requirements for U.S. companies to sell certain items to companies and other end-users in China'"
   },
   {
    "published": "2023-01-26",
@@ -11795,11 +11795,14 @@
    "published": "2024-05-21",
    "source": "LR142",
    "effective": "2024-10-03",
-   "effective_source": "LR145",
    "ratio": 10,
    "label": "10-for-1",
    "quote": "Lam Research’s common stock will begin trading on a post-split basis at the market open on Thursday, October 3, 2024",
-   "effected": "The Stock Split became effective at 5:00 p.m. Eastern Time on October 2, 2024"
+   "in_effect": {
+    "published": "2024-10-03",
+    "source": "LR145",
+    "quote": "The Stock Split became effective at 5:00 p.m. Eastern Time on October 2, 2024"
+   }
   }
  ],
  "fiscal_calendar": "a 52/53-week year that ends on the last Sunday of June (FY2006 10-K); FY2008 had 53 weeks",
