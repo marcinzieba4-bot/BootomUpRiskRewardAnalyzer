@@ -1,0 +1,304 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MRVL",
+ "company": "Marvell Technology Group Ltd.",
+ "as_of": "2020-11-06",
+ "price_date": "2020-11-06",
+ "price": 45.13,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Marvell's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Marvell is 'a fabless semiconductor provider of high-performance application-specific standard products'. 'The markets for our products are intensely competitive, and are characterized by rapid technological change'; 'A significant portion of our revenue comes from the storage industry, which experiences rapid technological change, is subject to industry consolidation, is facing increased competition from alternative technologies and is highly cyclical' (FY2020 10-K): the cycle named is the industry's. No disruption theme in the registry covers a designer of integrated circuits on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is Marvell's own market in the FY2020 10-K: 'highly integrated, scalable family of multi-core SoC processors optimized for cloud and datacenter servers' and 'enabling communications across 5G, cloud, automotive, industrial and artificial intelligence applications' describe its chips; it names no loss of business to the cloud, so out of scope (the MU, AMD and NVDA reading); ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', has no word in the FY2020 10-K, which names no online retailing: out of scope; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', has no word in the FY2020 10-K: out of scope; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', has no word in the FY2020 10-K, which names neither fuels nor a shift between them: out of scope; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', has no word in the FY2020 10-K, which names no electric vehicles: out of scope; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', has no word in the FY2020 10-K, which names no digital currencies: out of scope)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Marvell is 'a fabless semiconductor provider of high-performance application-specific standard products'. 'The markets for our products are intensely competitive, and are characterized by rapid technological change'; 'A significant portion of our revenue comes from the storage industry, which experiences rapid technological change, is subject to industry consolidation, is facing increased competition from alternative technologies and is highly cyclical' (FY2020 10-K): the cycle named is the industry's. No disruption theme in the registry covers a designer of integrated circuits on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is Marvell's own market in the FY2020 10-K: 'highly integrated, scalable family of multi-core SoC processors optimized for cloud and datacenter servers' and 'enabling communications across 5G, cloud, automotive, industrial and artificial intelligence applications' describe its chips; it names no loss of business to the cloud, so out of scope (the MU, AMD and NVDA reading); ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', has no word in the FY2020 10-K, which names no online retailing: out of scope; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', has no word in the FY2020 10-K: out of scope; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', has no word in the FY2020 10-K, which names neither fuels nor a shift between them: out of scope; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', has no word in the FY2020 10-K, which names no electric vehicles: out of scope; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', has no word in the FY2020 10-K, which names no digital currencies: out of scope). durable franchise (obsolescence risk 2/5); price rich; +308% to EPP floor; model-vs-market gap -2.15; conservative 2yr -64%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 11.05,
+  "epp_gap_pct": 308.4,
+  "epp_adj": -0.3,
+  "proxy_composite": 1.8,
+  "sca": 0.1,
+  "adj_composite": 1.6,
+  "market_composite": 3.75,
+  "adj_gap": -2.15,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -64.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.39,
+    "pe": 13.1,
+    "price": 5.11,
+    "desc": "EPS -32.3%/yr (worst year FY11-FY18 ex-FY16 ex-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.09,
+    "pe": 15.8,
+    "price": 17.22,
+    "desc": "EPS +13.2%/yr (Q3 FY21 guide YoY + margin + buyback); P/E at its 10-yr ex-FY16 ex-FY17 ex-FY19 ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 1.09,
+    "pe": 20.6,
+    "price": 22.45,
+    "desc": "EPS +13.2%/yr (FY11-FY18 ex-FY16 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.27,
+    "pe": 29.6,
+    "price": 37.59,
+    "desc": "EPS +22.2%/yr (best 2-yr run FY11-FY18 ex-FY16 ex-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 308.4,
+   "adj_gap": -2.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 308.4,
+   "adj_gap": -2.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 308.4,
+   "adj_gap": -2.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 308.4,
+   "adj_gap": -2.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 308.4,
+   "adj_gap": -2.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 308.4,
+   "adj_gap": -1.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 231.8,
+   "adj_gap": -2.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 308.4,
+   "adj_gap": -2.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -64.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MRVL (retrospective, 2020-11-06) ✕ AVOID — Ratio B infx (88.7% downside to Bear $5.11 / -50.3% upside to Bull $22.45) | Adj composite 1.60 vs market 3.75: gap -2.15 [OVERVALUED] | +308% above the EPP floor $11.05 (13x FY21E $0.85) | Conservative 2-yr case: -64.0% total (-32.0%/yr) | At 53.1x FY21E the 15% hurdle price $59.68 sits above the BULL case; revenue +10.8% YoY in Q2 FY21, forward revenues +10.9-15.5% (Q3 FY21 revenue guide (8-K of October 29, 2020)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MV127",
+   "published": "2020-03-23",
+   "filed": "accepted 2020-03-23 07:52 ET, before the open",
+   "title": "Marvell Technology Group Ltd., FY2020 Form 10-K (accession 0001058057-20-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000105805720000014/mrvl-20200201.htm",
+   "supports": "the FY2020 history vintage; the business, industry, cloud, dividend, sale and tax sentences"
+  },
+  {
+   "id": "MV79",
+   "published": "2015-03-27",
+   "filed": "accepted 2015-03-26 17:11 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., FY2015 Form 10-K (accession 0001193125-15-107187)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312515107187/d849642d10k.htm",
+   "supports": "the FY2015 history vintage; the business, industry, cloud, dividend and litigation sentences"
+  },
+  {
+   "id": "MV93",
+   "published": "2016-07-22",
+   "filed": "accepted 2016-07-21 17:01 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., FY2016 Form 10-K (accession 0001193125-16-653778)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312516653778/d164959d10k.htm",
+   "supports": "the FY2016 history vintage; the business, industry, cloud, dividend, settlement and restructuring sentences"
+  },
+  {
+   "id": "MV100",
+   "published": "2017-03-28",
+   "filed": "accepted 2017-03-28 13:06 ET, before the close",
+   "title": "Marvell Technology Group Ltd., FY2017 Form 10-K (accession 0001628280-17-002968)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000162828017002968/mrvl-1282017x10k.htm",
+   "supports": "the FY2017 history vintage, fiscal 2013 to 2016 recast for discontinued operations; the quarters of fiscal 2017; the business, industry, cloud, dividend and restructuring sentences"
+  },
+  {
+   "id": "MV107",
+   "published": "2018-04-02",
+   "filed": "accepted 2018-03-29 16:06 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., FY2018 Form 10-K (accession 0001058057-18-000009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000105805718000009/mrvl-2032018x10k.htm",
+   "supports": "the FY2018 history vintage, fiscal 2014 to 2017 recast for more discontinued operations; the business, industry, cloud, dividend, settlement and merger sentences"
+  },
+  {
+   "id": "MV115",
+   "published": "2019-03-29",
+   "filed": "accepted 2019-03-28 16:08 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., FY2019 Form 10-K (accession 0001058057-19-000010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000105805719000010/mrvl-2022019x10k.htm",
+   "supports": "the FY2019 history vintage; the business, industry, cloud, dividend and restructuring sentences"
+  },
+  {
+   "id": "MV126",
+   "published": "2020-03-05",
+   "filed": "accepted 2020-03-04 16:47 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q4 and full-year FY20 results (8-K) (accession 0001058057-20-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000105805720000007/mrvl-20200304.htm",
+   "supports": "the Q4 FY20 print, the FY2020 figures and the outlook for the first quarter of fiscal 2021"
+  },
+  {
+   "id": "MV114",
+   "published": "2019-03-08",
+   "filed": "accepted 2019-03-07 16:08 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q4 and full-year FY19 results (8-K) (accession 0001058057-19-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000105805719000007/q419_8kx222019coverpage.htm",
+   "supports": "the Q4 FY19 print, the FY2019 figures and the outlook for the first quarter of fiscal 2020"
+  },
+  {
+   "id": "MV123",
+   "published": "2019-12-04",
+   "filed": "accepted 2019-12-03 16:08 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q3 FY20 results (8-K) (accession 0001058057-19-000027)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000105805719000027/q3208k11022019coverpage.htm",
+   "supports": "the Q3 FY20 print and the outlook for the fourth quarter"
+  },
+  {
+   "id": "MV128",
+   "published": "2020-05-29",
+   "filed": "accepted 2020-05-28 16:07 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q1 FY21 results (8-K) (accession 0001058057-20-000022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000105805720000022/mrvl-20200528.htm",
+   "supports": "the Q1 FY21 print and the outlook for the second quarter"
+  },
+  {
+   "id": "MV119",
+   "published": "2019-05-31",
+   "filed": "accepted 2019-05-30 16:13 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q1 FY20 results (8-K) (accession 0001058057-19-000013)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000105805719000013/q120_8kx05042019coverpage.htm",
+   "supports": "the Q1 FY20 print and the outlook for the second quarter"
+  },
+  {
+   "id": "MV130",
+   "published": "2020-08-28",
+   "filed": "accepted 2020-08-27 16:11 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q2 FY21 results (8-K) (accession 0001058057-20-000038)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000105805720000038/mrvl-20200827.htm",
+   "supports": "the Q2 FY21 print and the outlook for the third quarter"
+  },
+  {
+   "id": "MV120",
+   "published": "2019-08-30",
+   "filed": "accepted 2019-08-29 16:15 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q2 FY20 results (8-K) (accession 0001058057-19-000021)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000105805719000021/q220_8kx08032019coverpage.htm",
+   "supports": "the Q2 FY20 print and the outlook for the third quarter"
+  },
+  {
+   "id": "MV131",
+   "published": "2020-10-29",
+   "filed": "accepted 2020-10-29 07:23 ET, before the open",
+   "title": "Marvell Technology Group Ltd., Form 8-K of October 29, 2020 (accession 0001193125-20-280437)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000119312520280437/d893597d8k.htm",
+   "supports": "the agreement to acquire Inphi Corporation and the revenue expected for the quarter ending October 31, 2020"
+  },
+  {
+   "id": "MV129",
+   "published": "2020-06-01",
+   "filed": "accepted 2020-05-29 16:04 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., Q1 FY21 Form 10-Q (accession 0001058057-20-000030)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000105805720000030/mrvl-20200502.htm",
+   "supports": "the suspended repurchases"
+  },
+  {
+   "id": "MV6",
+   "published": "2005-04-15",
+   "filed": "accepted 2005-04-14 16:36 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., FY2005 Form 10-K (accession 0001047469-05-010205)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000104746905010205/a2155622z10-k.htm",
+   "supports": "rule T: FY2002; FY2005 inventories; the 2-for-1 split of June 2004"
+  },
+  {
+   "id": "MV8",
+   "published": "2007-07-03",
+   "filed": "accepted 2007-07-02 16:50 ET, after the close: counted from the next trading day",
+   "title": "Marvell Technology Group Ltd., FY2007 Form 10-K (accession 0001104659-07-051778)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1058057/000110465907051778/a07-17355_110k.htm",
+   "supports": "the FY2007 history vintage, with FY2003-FY2006 as restated; rule T: FY2004-FY2007; the business, industry and dividend sentences; the 2-for-1 split of July 2006"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-11-06",
+   "title": "Yahoo Finance daily prices, MRVL and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MRVL/history",
+   "supports": "close $45.13 as traded on AS_OF, earlier days ÷2 for the split effective 2004-06-29, earlier days ÷2 for the split effective 2006-07-25, 52-week range, realized vol, beta, the 10-yr ex-FY16 ex-FY17 ex-FY19 ex-FY20 P/E distribution from 2010-11-08"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2021 after 2020 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}

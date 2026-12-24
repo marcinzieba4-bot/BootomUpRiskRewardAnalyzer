@@ -15,7 +15,8 @@ The method r2 inputs (decided before any MRVL model was built; retro/README.md, 
     and the amortization of acquired intangible assets, so they are not used (the AVGO, PFE and V rule). FY2004, a loss as restated in the FY2007
     10-K, is excluded and takes the years before it, so the history starts with FY2005 and the P/E window on 2004-02-01 (the PFE 2003 and MU FY2003
     rule). FY2007, FY2008 and FY2016, losses, each leave only themselves (the XOM FY2020 rule), and so does FY2017, whose listed one-off charges
-    exceed its income (the AAPL FY2002 test; the NKE FY2018 rule for a distorted latest year). FY2005 leaves the ten years with FY2015,
+    exceed its income (the AAPL FY2002 test; the NKE FY2018 rule for a distorted latest year). FY2005 leaves the ten years with FY2015. FY2019 and
+    FY2021 are losses and FY2020 is distorted by one-off benefits (the AVGO FY2018 mirror of that test): each leaves only itself,
   - current-FY EPS: no filing guides a full year, so the last full year in the history stands,
   - forward revenue growth: the next quarter's revenue where a filing guides it, as a dollar range against the year-ago quarter (the NVDA level rule)
     or as the growth on it that the filing states ('yoy_stated'), or as a change on the latest quarter ('seq_stated', FY2012 10-K: read on that
@@ -24,8 +25,9 @@ The method r2 inputs (decided before any MRVL model was built; retro/README.md, 
   - guided margin step: none; the margin signals take the latest quarter's change under U.S. GAAP, charges included (the AMD rule),
   - dividend: none until the 8-K of 2012-05-17 states the first rate; then the latest quarterly rate a filing states, annualized (the LRCX rule).
 The kind is DURABLE: the 10-Ks call the semiconductor and disk-drive industries cyclical, not the business (the AMD, AVGO and MU reading). OFFSHORE is
-scoped to IT services; a later theme needs its reading on the 10-K then current ('theme_reads'; CLOUD from 2012-10-30). Any event, change of name or
-split of the price data without a 'splits' record is refused until its encoding is decided.
+scoped to IT services; a later theme needs its reading on the 10-K then current ('theme_reads'; CLOUD from 2012-10-30). A change of name applies from its
+filing until a vintage carries it ('company_names', the ACN and AVGO rule). Any event or split of the price data without a 'splits' record is refused until
+its encoding is decided. A closed acquisition stays in the reported figures (the AVGO, PEP and XOM rule).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a release in a release's week. A
 release after the close is dated the next trading day; on a Friday it meets that day's close. So does the one of Friday 2015-09-11, before the open.
@@ -34,6 +36,7 @@ Usage
   python3 retro/build_mrvl.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_mrvl.py --weekly 2010-01-04 2013-12-31      # the 2010-2013 dates
   python3 retro/build_mrvl.py --weekly 2014-01-06 2017-12-31      # the 2014-2017 dates
+  python3 retro/build_mrvl.py --weekly 2018-01-01 2021-12-31      # the 2018-2021 dates
   python3 retro/build_mrvl.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MRVL/20*/ --no-index
 """
@@ -199,8 +202,7 @@ def build(as_of, facts, raw, spx, engine, out):
     assert all(set(s) == SPLIT_KEYS and s["effective"] <= as_of for s in in_effect), (as_of, "an announced split needs its encoding first")
     assert {d for d in booked if WINDOW_FROM < d <= as_of} == {s["effective"] for s in in_effect}, (as_of, "a split of the price data without a 'splits' record")
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}      # as traded: the vendor's series times the splits after AS_OF; from a split on, earlier days on the new basis
-    for k in ("events", "company_names"):
-        assert not [x for x in facts[k] if x["published"] <= as_of], (as_of, k, "needs its encoding first")
+    assert not [x for x in facts["events"] if x["published"] <= as_of], (as_of, "an event needs its encoding first")
     for v in [v for v in facts["history_vintages"] if v["published"] <= as_of]:      # every per-share figure is on the basis after the last split
         assert all(s["effective"] < v["published"] for s in in_effect), (as_of, "a split after a vintage needs the ORLY and NOW encoding (on_basis)")
     for v in facts["history_vintages"]:            # the fiscal calendar the filings state must match the rule above
@@ -261,8 +263,9 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_now = eps_hist[last_fy]
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     out_y = [y for y in range(last_fy + 1, cur_fy) if not excluded[y].startswith("a loss")]
-    if out_y:                  # a year distorted by one-off charges among the excluded ones
-        eps_label += " (" + "; ".join(f"FY{y % 100:02d} excluded, " + ("distorted by one-off charges" if y in out_y else "a loss") for y in range(last_fy + 1, cur_fy)) + ")"
+    if out_y:                  # a year distorted by one-off items among the excluded ones
+        kind = lambda y: "a loss" if y not in out_y else "distorted by one-off benefits" if excluded[y].startswith("distorted by one-off benefits") else "distorted by one-off charges"
+        eps_label += " (" + "; ".join(f"FY{y % 100:02d} excluded, {kind(y)}" for y in range(last_fy + 1, cur_fy)) + ")"
     elif cur_fy > last_fy + 1:
         eps_label += " (" + ", ".join(f"FY{y % 100:02d}" for y in range(last_fy + 1, cur_fy)) + (" excluded, a loss)" if cur_fy == last_fy + 2 else " excluded, losses)")
     # ── forward revenue growth: a filed range for the quarter after the latest print, as growth on the year-ago quarter; with none in scope, the
@@ -361,8 +364,11 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company, exchange, symbol = h["company"], h["exchange"], h["symbol"]
+    renames = [n for n in facts["company_names"] if h["published"] < n["published"] <= as_of]      # the new name, until a vintage carries it
+    if renames:
+        company = renames[-1]["name"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p["extra_sources"]] + [public[i - 1]["source"]] + guide_ids
-           + [n["source"] for n in notes] + [d["source"] for d in divs[-1:]] + [s["source"] for s in in_effect])
+           + [n["source"] for n in notes] + [d["source"] for d in divs[-1:]] + [s["source"] for s in in_effect] + [n["source"] for n in renames])
     split_words = "".join(f", earlier days ÷{s['ratio']} for the split effective {s['effective']}" for s in in_effect)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {symbol} and S&P 500, truncated at AS_OF",
