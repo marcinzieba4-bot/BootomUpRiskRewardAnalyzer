@@ -7,6 +7,7 @@ does (a fact that changes nothing is 'inert').
 
 Each print's Group EBIT is raised EUR 100M and its car unit sales by 10,000 (margins and growth re-derived); each vintage's last-year EPS is
 raised 0.01 and its dividend set to 9.99; each outlook's words are replaced; the 2007 revenue figure is raised EUR 5 billion.
+From 2018 also a spin-off's business line and each theme reading.
 PART=k/n runs every nth control.
 """
 import argparse
@@ -82,6 +83,13 @@ for i, g in enumerate(facts0["guides"]):
         cs.append((f"FY{g['fy']} outlook ({g['doc']}), words replaced", g["published"], lambda f, i=i: f["guides"][i].update(words="CONTROL", doc="CONTROL")))
         if "revenue_growth" in g:
             cs.append((f"FY{g['fy']} revenue figure ({g['doc']}), +5 billion", g["published"], lambda f, i=i: revenue_figure(f["guides"][i])))
+for i, x in enumerate(facts0["distributions"]):                        # (MBG 2018-2021) a spin-off shows from its first day, not from its source's
+    if inside(x):
+        cs.append((f"spin-off ({x['name']}), its business line replaced", x["effective"], lambda f, i=i: f["distributions"][i].update(business_line="CONTROL")))
+for i, x in enumerate(facts0["theme_readings"]):
+    if inside(x) and x["published"] >= "2018-01-01":
+        t = max(x["published"], {"EV": "2020-01-01", "CRYPTO": "2020-10-21"}.get(x["theme"], ""))
+        cs.append((f"{x['theme']} reading ({x['source']}), words replaced", t, lambda f, i=i: f["theme_readings"][i].update(text="CONTROL")))
 PART = [int(x) for x in os.environ.get("PART", "0/1").split("/")]
 cs = cs[PART[0]::PART[1]]
 try:
