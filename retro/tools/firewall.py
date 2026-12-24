@@ -9708,7 +9708,13 @@ try:
                  margin_signal_name="PLANTED", fy_label="PLANTED", offshore_quote="PLANTED", published_note="PLANTED",
                  cloud_quote="PLANTED", cloud_doc="PLANTED", cloud_rival_quote="PLANTED", dividend_annual=9.99, pe_window_start="2099-01-01", eps_published={**v["eps_published"], "2099": later},
                  # (INTU 2014-2017) the later vintage's words on the themes live from 2015; (2018-2021) on climate change and on payments
-                 theme_words={"ECOMMERCE": "PLANTED", "ENERGY_TRANSITION": "PLANTED", "CRYPTO": "PLANTED"})
+                 # (INTU 2022-2026) on Intuit's own use of crypto technology, climate risk and AI, and the 10-K a recast vintage belongs to
+                 theme_words={"ECOMMERCE": "PLANTED", "ENERGY_TRANSITION": "PLANTED", "CRYPTO": "PLANTED", "CRYPTO_OWN": "PLANTED", "CLIMATE_RISK": "PLANTED"},
+                 ai_words="PLANTED", tenk_published=later)
+        # (INTU 2022-2026) later GENAI words: one of the planted vintage, one that claims to belong to the vintage in force before CUTOFF
+        ev = dict(source=last["source"], theme="GENAI", kind="genai_company_acknowledged", doc="PLANTED", heading="PLANTED", risk_quote="PLANTED",
+                  offering="PLANTED", risk_short="PLANTED")
+        f["events"] += [{"published": later, **ev}, {"published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(), **ev}]
         # (INTU 2018-2021) a later withdrawal of every guided year, words about its ranges, and an earlier year the planted print restates
         for y in sorted({g["fy"] for g in f["guides"]}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "withdrawn": True,

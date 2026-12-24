@@ -584,7 +584,8 @@ WORDS = {
     "Q4 FY26": (line("Q4 FY26", "Total revenue increased 14 percent to $4.4 billion."),
                 "Effective August 1, 2026, share-based compensation expense will no longer be excluded from Intuit’s non-GAAP financial measures."),
     "Q1 FY27": (line("Q1 FY27", "Total revenue increased 12 percent to $4.4 billion."),
-                "The transaction is expected to close in early calendar year 2027, subject to regulatory approvals and other customary closing conditions."),
+                "Intuit today announced it has entered into a definitive agreement to sell Mailchimp, an email marketing automation platform for businesses, to Bending "
+                "Spoons for approximately $3.68 billion with $3.31 billion in cash and $368 million in Bending Spoons' stock."),
 }
 PRINTS = []
 for q in QUARTERS:

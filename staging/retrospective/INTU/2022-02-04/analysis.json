@@ -1,0 +1,271 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "INTU",
+ "company": "Intuit Inc.",
+ "as_of": "2022-02-04",
+ "price_date": "2022-02-04",
+ "price": 544.02,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged-software signals with Intuit's rule-T thresholds; fiscal years ending on July 31",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Intuit helps consumers, small businesses, and the self-employed prosper by delivering financial management and compliance products and services.' 'We face intense competition in all of our businesses, both domestically and internationally.' 'We compete to help small businesses get their books right with Xero, The Sage Group plc, and FreshBooks, among others, which offer software and associated services as well as online accounting offerings that directly serve small business customers.' Consumer tax: 'private sector we face intense competition from H&R Block, which provides tax preparation services in its stores and a competing software offering' (FY2021 10-K). 'Our tax business is highly seasonal and our quarterly results fluctuate significantly.' (the same 10-K): seasonal within the year, so every growth rate here is against the same quarter a year before; DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); no disruption theme in taxonomy_eras.json is scoped to Intuit's business on this date: OFFSHORE covers IT services (Intuit sells software and buys such services: 'We outsource to several firms domestically and internationally.'), and CLOUD covers on-premise hardware, storage, legacy databases and data-center outsourcing, while the company's own cloud words are about how it delivers and grows ('QuickBooks Online Advanced, Intuit’s cloud-based offering, is specifically designed for high-growth, mid-market small businesses', the FY2021 10-K); ECOMMERCE covers physical retail, malls, grocery and distribution, while Intuit sells software, its packaged part also through stores ('Because many customers shop across multiple channels, we continue to coordinate our online, offline, and retail presence and promotions', the FY2021 10-K); STREAMING covers linear TV networks and pay-TV bundles and ENERGY_TRANSITION oil, gas and coal reserves and refining: Intuit owns none, and the FY2021 10-K has no words on them, except climate change in a list of hazards to its own operations ('are vulnerable to damage or interruption from natural disasters, climate change, human error'); EV covers combustion powertrains, auto parts and fuel retail, which Intuit does not sell; CRYPTO covers payments networks, banks, exchanges and remittance bypassed by crypto and DeFi, while Intuit processes small businesses' payments beside its software and names banks and processors as its rivals there ('In our merchant services business we help our customers get paid faster and compete directly with large financial institutions such as Wells Fargo, JP Morgan Chase, and Bank of America and with many payment processors, including First Data Corporation, Elavon, Global Payments, Fidelity National Information Services, PayPal, and Square.', the FY2021 10-K, which has no words on crypto); so the watch list is empty and these words stay here (the CRM and ADBE reading)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Intuit helps consumers, small businesses, and the self-employed prosper by delivering financial management and compliance products and services.' 'We face intense competition in all of our businesses, both domestically and internationally.' 'We compete to help small businesses get their books right with Xero, The Sage Group plc, and FreshBooks, among others, which offer software and associated services as well as online accounting offerings that directly serve small business customers.' Consumer tax: 'private sector we face intense competition from H&R Block, which provides tax preparation services in its stores and a competing software offering' (FY2021 10-K). 'Our tax business is highly seasonal and our quarterly results fluctuate significantly.' (the same 10-K): seasonal within the year, so every growth rate here is against the same quarter a year before; DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); no disruption theme in taxonomy_eras.json is scoped to Intuit's business on this date: OFFSHORE covers IT services (Intuit sells software and buys such services: 'We outsource to several firms domestically and internationally.'), and CLOUD covers on-premise hardware, storage, legacy databases and data-center outsourcing, while the company's own cloud words are about how it delivers and grows ('QuickBooks Online Advanced, Intuit’s cloud-based offering, is specifically designed for high-growth, mid-market small businesses', the FY2021 10-K); ECOMMERCE covers physical retail, malls, grocery and distribution, while Intuit sells software, its packaged part also through stores ('Because many customers shop across multiple channels, we continue to coordinate our online, offline, and retail presence and promotions', the FY2021 10-K); STREAMING covers linear TV networks and pay-TV bundles and ENERGY_TRANSITION oil, gas and coal reserves and refining: Intuit owns none, and the FY2021 10-K has no words on them, except climate change in a list of hazards to its own operations ('are vulnerable to damage or interruption from natural disasters, climate change, human error'); EV covers combustion powertrains, auto parts and fuel retail, which Intuit does not sell; CRYPTO covers payments networks, banks, exchanges and remittance bypassed by crypto and DeFi, while Intuit processes small businesses' payments beside its software and names banks and processors as its rivals there ('In our merchant services business we help our customers get paid faster and compete directly with large financial institutions such as Wells Fargo, JP Morgan Chase, and Bank of America and with many payment processors, including First Data Corporation, Elavon, Global Payments, Fidelity National Information Services, PayPal, and Square.', the FY2021 10-K, which has no words on crypto); so the watch list is empty and these words stay here (the CRM and ADBE reading). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.22x; +185% to EPP floor; model-vs-market gap -0.18; conservative 2yr +33%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.22,
+  "ratio_b_fmt": "1.22x",
+  "epp": 191.16,
+  "epp_gap_pct": 184.6,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.05,
+  "sca": 0.1,
+  "adj_composite": 1.95,
+  "market_composite": 2.13,
+  "adj_gap": -0.18,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 33.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.72,
+    "pe": 23.5,
+    "price": 40.42,
+    "desc": "EPS -50.7%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 21.61,
+    "pe": 34.8,
+    "price": 752.03,
+    "desc": "EPS +74.7%/yr (Q2 FY22 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 21.61,
+    "pe": 44.2,
+    "price": 955.16,
+    "desc": "EPS +74.7%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 21.61,
+    "pe": 66.7,
+    "price": 1441.39,
+    "desc": "EPS +74.7%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.22,
+   "epp_gap_pct": 184.6,
+   "adj_gap": -0.18,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 33.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 184.6,
+   "adj_gap": 0.25,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 33.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.43,
+   "epp_gap_pct": 184.6,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 33.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 184.6,
+   "adj_gap": -0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 33.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.32,
+   "epp_gap_pct": 184.6,
+   "adj_gap": -0.25,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 33.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.22,
+   "epp_gap_pct": 184.6,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 33.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.22,
+   "epp_gap_pct": 156.1,
+   "adj_gap": -0.18,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 33.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.22,
+   "epp_gap_pct": 184.6,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 33.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "INTU (retrospective, 2022-02-04) ◐ WATCHLIST — Ratio B 1.22x (92.6% downside to Bear $40.42 / +75.6% upside to Bull $955.16) | Adj composite 1.95 vs market 2.13: gap -0.18 [FAIRLY VALUED] | +185% above the EPP floor $191.16 (27x FY22E $7.08) | Conservative 2-yr case: +33.0% total (+16.5%/yr) | At 76.8x FY22E the 15% hurdle price $719.47 sits at or below the BASE case; revenue +51.7% YoY in Q1 FY22, forward revenues +72.5-74.4% (Q2 FY22 revenue guide (Q1 FY22 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "IN76",
+   "published": "2021-09-09",
+   "filed": "accepted 2021-09-08 16:09 ET (after the close); public before the open of 2021-09-09",
+   "title": "Intuit Inc. 10-K for fiscal 2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687821000233/0000896878-21-000233.txt",
+   "supports": "the fiscal 2021 history vintage (statements 2019-2021; no five-year summary), segments"
+  },
+  {
+   "id": "IN51",
+   "published": "2014-09-12",
+   "filed": "accepted 2014-09-12 15:19 ET (during the session)",
+   "title": "Intuit Inc. 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687814000163/0000896878-14-000163.txt",
+   "supports": "the fiscal 2014 history vintage (five-year summary 2010-2014, statements 2012-2014), segments"
+  },
+  {
+   "id": "IN52",
+   "published": "2015-09-02",
+   "filed": "accepted 2015-09-01 16:06 ET (after the close); public before the open of 2015-09-02",
+   "title": "Intuit Inc. 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687815000116/0000896878-15-000116.txt",
+   "supports": "the fiscal 2015 history vintage (five-year summary 2011-2015, statements 2013-2015), segments, the quarters of fiscal 2015 without the businesses held for sale"
+  },
+  {
+   "id": "IN53",
+   "published": "2016-09-02",
+   "filed": "accepted 2016-09-01 16:23 ET (after the close); public before the open of 2016-09-02",
+   "title": "Intuit Inc. 10-K for fiscal 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687816000286/0000896878-16-000286.txt",
+   "supports": "the fiscal 2016 history vintage (five-year summary 2012-2016, statements 2014-2016), segments"
+  },
+  {
+   "id": "IN54",
+   "published": "2017-09-05",
+   "filed": "accepted 2017-09-01 16:13 ET (after the close); public before the open of 2017-09-05, the next trading day (Labor Day between)",
+   "title": "Intuit Inc. 10-K for fiscal 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687817000130/0000896878-17-000130.txt",
+   "supports": "the fiscal 2017 history vintage (five-year summary 2013-2017, statements 2015-2017), segments"
+  },
+  {
+   "id": "IN73",
+   "published": "2018-09-04",
+   "filed": "accepted 2018-08-31 17:05 ET (after the close); public before the open of 2018-09-04, the next trading day (Labor Day between)",
+   "title": "Intuit Inc. 10-K for fiscal 2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687818000171/0000896878-18-000171.txt",
+   "supports": "the fiscal 2018 history vintage (five-year summary 2014-2018, statements 2016-2018, fiscal 2017-2018 as adjusted for Topic 606)"
+  },
+  {
+   "id": "IN74",
+   "published": "2019-09-03",
+   "filed": "accepted 2019-08-30 16:30 ET (after the close); public before the open of 2019-09-03, the next trading day (Labor Day between)",
+   "title": "Intuit Inc. 10-K for fiscal 2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687819000132/0000896878-19-000132.txt",
+   "supports": "the fiscal 2019 history vintage (five-year summary 2015-2019, statements 2017-2019), segments"
+  },
+  {
+   "id": "IN75",
+   "published": "2020-09-01",
+   "filed": "accepted 2020-08-31 16:31 ET (after the close); public before the open of 2020-09-01",
+   "title": "Intuit Inc. 10-K for fiscal 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687820000148/0000896878-20-000148.txt",
+   "supports": "the fiscal 2020 history vintage (five-year summary 2016-2020, statements 2018-2020), segments"
+  },
+  {
+   "id": "IN91",
+   "published": "2021-08-25",
+   "filed": "accepted 2021-08-24 16:02 ET (after the close); public before the open of 2021-08-25",
+   "title": "Intuit Q4 FY21 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687821000205/0000896878-21-000205.txt",
+   "supports": "the Q4 FY21 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN90",
+   "published": "2021-05-26",
+   "filed": "accepted 2021-05-25 16:01 ET (after the close); public before the open of 2021-05-26",
+   "title": "Intuit Q3 FY21 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687821000114/0000896878-21-000114.txt",
+   "supports": "the Q3 FY21 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN92",
+   "published": "2021-11-19",
+   "filed": "accepted 2021-11-18 16:05 ET (after the close); public before the open of 2021-11-19",
+   "title": "Intuit Q1 FY22 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687821000258/0000896878-21-000258.txt",
+   "supports": "the Q1 FY22 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN88",
+   "published": "2020-11-20",
+   "filed": "accepted 2020-11-19 16:01 ET (after the close); public before the open of 2020-11-20",
+   "title": "Intuit Q1 FY21 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687820000221/0000896878-20-000221.txt",
+   "supports": "the Q1 FY21 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "IN89",
+   "published": "2021-02-24",
+   "filed": "accepted 2021-02-23 16:03 ET (after the close); public before the open of 2021-02-24",
+   "title": "Intuit Q2 FY21 earnings release (8-K exhibit 99.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687821000057/0000896878-21-000057.txt",
+   "supports": "the Q2 FY21 statement of operations, balance sheet and the guidance table"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-02-04",
+   "title": "Yahoo Finance daily prices, INTU and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/INTU/history",
+   "supports": "close $544.02 as traded on AS_OF (Yahoo's split-adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

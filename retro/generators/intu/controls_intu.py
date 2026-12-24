@@ -22,6 +22,11 @@ From 2014 also each vintage's words on the stores that sell its packaged softwar
 From 2018 also each vintage's words on payments (CRYPTO, live from 2020-10-21) and on climate change, the earlier year a Q4 release restates
 (FY2017, +$0.10), the withdrawal of the fiscal 2020 guidance (removed) and the words of May 2021 about the year's ranges. A print whose
 deferred revenue has no comparable year-ago balance takes the raised balance alone.
+
+    python3 retro/generators/intu/controls_intu.py --from 2022-01-01 --to 2026-12-18 --start 2022-01-01 --end 2026-12-18 --built --part 1/8
+
+From 2022 also each vintage's largest segment (+$0.5B; the vintages of the two 8-Ks that recast the segments included), the FY2022 10-K's AI
+words, each 10-K's GENAI words, and each vintage's words on climate risk and on its own use of crypto technology.
 """
 import argparse
 import contextlib
@@ -104,12 +109,20 @@ for i, v in enumerate(facts0["history_vintages"]):
                                         f["history_vintages"][i]["revenue_usd_b"].update({y: f["history_vintages"][i]["revenue_usd_b"][y] + 0.5}))))
     if inside(v) and v.get("cloud_quote"):
         cs.append((f"{v['fy_label']} vintage, its cloud words", v["published"], lambda f, i=i: f["history_vintages"][i].update(cloud_quote="CONTROL")))
+    if inside(v) and v["published"] >= "2022-01-01":
+        cs.append((f"{v['fy_label']} vintage of {v['published']}, its largest segment +$0.5B", v["published"],
+                   lambda f, i=i: f["history_vintages"][i]["groups"][0].__setitem__(1, f["history_vintages"][i]["groups"][0][1] + 0.5)))
+    if inside(v) and v.get("ai_words"):
+        cs.append((f"{v['fy_label']} vintage, its AI words", v["published"], lambda f, i=i: f["history_vintages"][i].update(ai_words="CONTROL")))
     if inside(v) and v.get("theme_words"):
         cs.append((f"{v['fy_label']} vintage, its words on the stores that sell its software", v["published"],
                    lambda f, i=i: f["history_vintages"][i]["theme_words"].update(ECOMMERCE="CONTROL")))
         for th in [x for x in v["theme_words"] if x != "ECOMMERCE"]:
             cs.append((f"{v['fy_label']} vintage, its words for {th}", v["published"],
                        lambda f, i=i, th=th: f["history_vintages"][i]["theme_words"].update({th: "CONTROL"})))
+for i, e in enumerate(facts0["events"]):
+    if inside(e):
+        cs.append((f"GENAI words of the {e['doc']}", e["published"], lambda f, i=i: f["events"][i].update(risk_quote="CONTROL")))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of ${d['quarterly']:.2f} announced {d['published']}, +$0.05", d["published"],

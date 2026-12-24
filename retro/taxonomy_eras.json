@@ -8359,6 +8359,26 @@
     "note": "an Intuit product, brand or segment name (INTU 2018-2021); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2021; 1 hits, all returned; searched 2026-12-24): the Q2 FY21 release, 0000896878-21-000057 accepted 2021-02-23 16:03 ET (after the close); no other ticker's fact sheet, builder or template contains it"
    },
    {
+    "term": "GenOS",
+    "first_seen": "2023-08-14",
+    "note": "an Intuit product, brand or segment name (INTU 2022-2026); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2026; 14 hits, all returned; searched 2026-12-24): an exhibit of the 8-K 0000896878-23-000028, accepted 2023-08-14 09:27 ET (before the open); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Global Business Solutions",
+    "first_seen": "2024-08-23",
+    "note": "an Intuit product, brand or segment name (INTU 2022-2026); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2026; 31 hits, all returned; searched 2026-12-24): the Q4 FY24 release, 0000896878-24-000035 accepted 2024-08-22 16:01 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "QuickBooks Solopreneur",
+    "first_seen": "2024-09-05",
+    "note": "an Intuit product, brand or segment name (INTU 2022-2026); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2026; 9 hits, all returned; searched 2026-12-24): the FY2024 10-K, 0000896878-24-000039 accepted 2024-09-04 18:26 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
+    "term": "Intuit Accountant Suite",
+    "first_seen": "2026-09-10",
+    "note": "an Intuit product, brand or segment name (INTU 2022-2026); the earliest hit of EDGAR full-text search for filings under CIK 896878 (from 2001 to 2026; 8 hits, all returned; searched 2026-12-24): the FY2026 10-K, 0000896878-26-000037 accepted 2026-09-09 16:12 ET (after the close); no other ticker's fact sheet, builder or template contains it"
+   },
+   {
     "term": "KEYTRUDA",
     "first_seen": "2014-10-27",
     "approx": true,
