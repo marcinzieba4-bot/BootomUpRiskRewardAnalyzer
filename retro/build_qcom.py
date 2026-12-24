@@ -28,13 +28,13 @@ before any QCOM model was built or scored):
   - the fiscal-year revenue range sets the segment bridge's total only (display);
   - the release of 2015-11-04 ends the yearly revenue and EPS ranges ('no_year_guide'): from then on the last full year's EPS stands on every date
     and the bridge takes the last full year's revenue at the forward growth rate (the NVDA, INTC and TXN rule, display);
-  - a latest year distorted by one-off charges with no published figure without only them ('eps_excluded': FY2018, a loss) leaves the EPS history and
+  - a latest year distorted by one-off charges with no published figure without only them ('eps_excluded': FY2018, a loss; FY2025, a tax charge larger than its net income) leaves the EPS history and
     its own days leave the P/E window; its revenue and shares stay, and the last full year before it stands (the NKE FY2018 rule, MU's encoding);
   - dividend: the latest quarterly rate a filing states, annualized (the MSFT rule).
 The kind is DURABLE: no 10-K of the range uses the word cyclical (the MU and INTC reading). OFFSHORE, the one theme live, is scoped to IT services.
 CLOUD, live from 2012-10-30, is read on each 10-K's
 own words ('cloud_quote'; None where the word does not appear) and stays out of scope; from the FY2014 10-K each vintage carries its reading of CLOUD,
-ECOMMERCE, STREAMING and ENERGY_TRANSITION ('theme_readings'), and from the FY2019 10-K of EV and CRYPTO, all out of scope. The builder refuses any other live theme, an event, a change of company name, a distribution and a split the fact sheet does not encode.
+ECOMMERCE, STREAMING and ENERGY_TRANSITION ('theme_readings'), and from the FY2019 10-K of EV and CRYPTO, from the FY2022 10-K of GENAI and GLP1, all out of scope. The builder refuses any other live theme, an event, a change of company name, a distribution and a split the fact sheet does not encode.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the
 first trading day after it. A release after the close is dated the next trading day; one of those is a Friday (2008-11-07), the week's last
@@ -48,6 +48,7 @@ Usage
   python3 retro/build_qcom.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_qcom.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_qcom.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_qcom.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/QCOM/20*/ --no-index
 """
 import argparse
@@ -361,7 +362,7 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
     names = [k for _, k in live]
-    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]      # (QCOM 2022-2026) GENAI and GLP1 read alike
     assert names == known[:len(names)], (as_of, live, "a theme with no encoding is live: decide its encoding first")
     if "theme_readings" in h:      # (QCOM 2014-2017) each live theme read on the vintage's own words: all out of scope
         rd, sc = h["theme_readings"], lambda k: f"{k} (live from {TAXO['themes'][k]['live_from']}, scoped to '{TAXO['themes'][k]['scope']}')"

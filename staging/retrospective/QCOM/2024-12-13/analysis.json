@@ -1,0 +1,264 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "QCOM",
+ "company": "QUALCOMM Incorporated",
+ "as_of": "2024-12-13",
+ "price_date": "2024-12-13",
+ "price": 158.53,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Qualcomm's rule-T thresholds; fiscal years ending on the last Sunday in September",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'QCT develops and supplies integrated circuit platforms and system software with advanced connectivity and high-performance, low-power computing technologies for use in mobile devices; automotive systems for connectivity, digital cockpit and ADAS/AD; and IoT including consumer electronic devices, industrial devices and edge networking products.' Chips: 'The industries in which QCT operates are intensely competitive.' 'We derive a significant portion of our revenues from a small number of customers and licensees, and particularly from their sale of premium tier handset devices, and we expect this trend to continue in the foreseeable future.' Licensing: 'The enforcement and protection of our intellectual property may be expensive, could fail to prevent misappropriation or unauthorized use of our intellectual property' 'Accordingly, we do not expect to receive any further product revenues from Huawei.' (FY2024 10-K); DURABLE: the 10-K calls the semiconductor industry cyclical, not the company's own business (the AVGO and AMD reading: 'We operate in the highly cyclical semiconductor industry, which is subject to significant downturns.' 'We expect our business to continue to be subject to such cyclical downturns.'); of the themes in taxonomy_eras.json live on this date, OFFSHORE is scoped to IT services and the others are read as out of scope for a designer and licensor of wireless chips on the FY2024 10-K's own words: CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): it names the cloud as a use of faster mobile networks ('near-instantaneous access to cloud services'), cloud providers among its partners, and a business of its own in a nonreportable segment ('our cloud computing processing initiative'); ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): its two sentences with the word name it among the uses of mobile networks and phones ('applications and services used today, including e-commerce, video streaming'); STREAMING (live from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): it is named as a use of mobile networks and phones ('ultra-high definition (4K) video streaming and sharing'); ENERGY_TRANSITION (live from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): it speaks of climate change as a source of rules and physical risk to its plants ('Climate change concerns and the potential resulting environmental impact may result in new environmental, health and safety laws and regulations'), not of fossil fuels; EV (live from 2020-01-01, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'): it does not speak of electric vehicles; CRYPTO (live from 2020-10-21, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'): it does not speak of crypto currencies or blockchains; GENAI (live from 2022-11-30, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility'): it names generative AI as software that runs on its own chips ('mobile handsets and PCs are becoming pervasive AI platforms, with complex large generative AI algorithms running on-device'), never as a substitute for them; GLP1 (live from 2023-08-08, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'): it does not speak of GLP-1 drugs; so the watch list is empty (the MU and INTC reading)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'QCT develops and supplies integrated circuit platforms and system software with advanced connectivity and high-performance, low-power computing technologies for use in mobile devices; automotive systems for connectivity, digital cockpit and ADAS/AD; and IoT including consumer electronic devices, industrial devices and edge networking products.' Chips: 'The industries in which QCT operates are intensely competitive.' 'We derive a significant portion of our revenues from a small number of customers and licensees, and particularly from their sale of premium tier handset devices, and we expect this trend to continue in the foreseeable future.' Licensing: 'The enforcement and protection of our intellectual property may be expensive, could fail to prevent misappropriation or unauthorized use of our intellectual property' 'Accordingly, we do not expect to receive any further product revenues from Huawei.' (FY2024 10-K); DURABLE: the 10-K calls the semiconductor industry cyclical, not the company's own business (the AVGO and AMD reading: 'We operate in the highly cyclical semiconductor industry, which is subject to significant downturns.' 'We expect our business to continue to be subject to such cyclical downturns.'); of the themes in taxonomy_eras.json live on this date, OFFSHORE is scoped to IT services and the others are read as out of scope for a designer and licensor of wireless chips on the FY2024 10-K's own words: CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): it names the cloud as a use of faster mobile networks ('near-instantaneous access to cloud services'), cloud providers among its partners, and a business of its own in a nonreportable segment ('our cloud computing processing initiative'); ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): its two sentences with the word name it among the uses of mobile networks and phones ('applications and services used today, including e-commerce, video streaming'); STREAMING (live from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): it is named as a use of mobile networks and phones ('ultra-high definition (4K) video streaming and sharing'); ENERGY_TRANSITION (live from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): it speaks of climate change as a source of rules and physical risk to its plants ('Climate change concerns and the potential resulting environmental impact may result in new environmental, health and safety laws and regulations'), not of fossil fuels; EV (live from 2020-01-01, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'): it does not speak of electric vehicles; CRYPTO (live from 2020-10-21, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'): it does not speak of crypto currencies or blockchains; GENAI (live from 2022-11-30, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility'): it names generative AI as software that runs on its own chips ('mobile handsets and PCs are becoming pervasive AI platforms, with complex large generative AI algorithms running on-device'), never as a substitute for them; GLP1 (live from 2023-08-08, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'): it does not speak of GLP-1 drugs; so the watch list is empty (the MU and INTC reading). durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.73x; +36% to EPP floor; model-vs-market gap +0.76; conservative 2yr +32%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.73,
+  "ratio_b_fmt": "1.73x",
+  "epp": 116.22,
+  "epp_gap_pct": 36.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.65,
+  "sca": 0.238,
+  "adj_composite": 2.887,
+  "market_composite": 2.13,
+  "adj_gap": 0.76,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 31.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.66,
+    "pe": 13.1,
+    "price": 21.75,
+    "desc": "EPS -57.0%/yr (worst year FY15-FY24 ex-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 11.6,
+    "pe": 18.0,
+    "price": 208.8,
+    "desc": "EPS +13.9%/yr (Q1 FY25 guide YoY + margin + buyback); P/E at its 10-yr ex-FY18 median"
+   },
+   "BULL": {
+    "eps": 11.6,
+    "pe": 20.5,
+    "price": 237.8,
+    "desc": "EPS +13.9%/yr (FY15-FY24 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 22.57,
+    "pe": 31.9,
+    "price": 719.98,
+    "desc": "EPS +58.9%/yr (best 2-yr run FY15-FY24 ex-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.73,
+   "epp_gap_pct": 36.4,
+   "adj_gap": 0.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 31.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.63,
+   "epp_gap_pct": 36.4,
+   "adj_gap": 1.12,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 31.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.75,
+   "epp_gap_pct": 36.4,
+   "adj_gap": 0.35,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 31.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.57,
+   "epp_gap_pct": 36.4,
+   "adj_gap": 0.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 31.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.9,
+   "epp_gap_pct": 36.4,
+   "adj_gap": 0.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 31.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.73,
+   "epp_gap_pct": 36.4,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 31.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.73,
+   "epp_gap_pct": 10.8,
+   "adj_gap": 0.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 31.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.73,
+   "epp_gap_pct": 36.4,
+   "adj_gap": 0.95,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 31.6,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "QCOM (retrospective, 2024-12-13) ◐ WATCHLIST — Ratio B 1.73x (86.3% downside to Bear $21.75 / +50.0% upside to Bull $237.80) | Adj composite 2.89 vs market 2.13: gap +0.76 [UNDERVALUED] | +36% above the EPP floor $116.22 (13x FY25E $8.94) | Conservative 2-yr case: +31.6% total (+15.8%/yr) | At 17.7x FY25E the 15% hurdle price $209.66 sits between the BASE and BULL cases; revenue +18.7% YoY in Q4 FY24, forward revenues +5.7-13.7% (Q1 FY25 revenue guide (Q4 FY24 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "QC126",
+   "published": "2024-11-07",
+   "filed": "accepted 2024-11-06 16:09 ET (after the close); public before the open of 2024-11-07",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432824000075/0000804328-24-000075.txt",
+   "supports": "the fiscal 2024 history vintage (statements 2022-2024; no five-year data), segments"
+  },
+  {
+   "id": "QC77",
+   "published": "2017-11-02",
+   "filed": "accepted 2017-11-01 16:10 ET (after the close); public before the open of 2017-11-02",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445217000190/0001234452-17-000190.txt",
+   "supports": "the fiscal 2017 history vintage (five-year data 2013-2017, statements 2015-2017), segments"
+  },
+  {
+   "id": "QC86",
+   "published": "2018-11-08",
+   "filed": "accepted 2018-11-07 16:15 ET (after the close); public before the open of 2018-11-08",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894918000095/0001728949-18-000095.txt",
+   "supports": "the fiscal 2018 history vintage (five-year data 2014-2018, statements 2016-2018), segments"
+  },
+  {
+   "id": "QC93",
+   "published": "2019-11-07",
+   "filed": "accepted 2019-11-06 16:08 ET (after the close); public before the open of 2019-11-07",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894919000072/0001728949-19-000072.txt",
+   "supports": "the fiscal 2019 history vintage (five-year data 2015-2019, statements 2017-2019), segments"
+  },
+  {
+   "id": "QC99",
+   "published": "2020-11-05",
+   "filed": "accepted 2020-11-04 17:19 ET (after the close); public before the open of 2020-11-05",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894920000067/0001728949-20-000067.txt",
+   "supports": "the fiscal 2020 history vintage (five-year data 2016-2020, statements 2018-2020), segments"
+  },
+  {
+   "id": "QC107",
+   "published": "2021-11-04",
+   "filed": "accepted 2021-11-03 16:06 ET (after the close); public before the open of 2021-11-04",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000172894921000076/0001728949-21-000076.txt",
+   "supports": "the fiscal 2021 history vintage (statements 2019-2021; no five-year data), segments"
+  },
+  {
+   "id": "QC113",
+   "published": "2022-11-03",
+   "filed": "accepted 2022-11-02 16:04 ET (after the close); public before the open of 2022-11-03",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2022",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432822000021/0000804328-22-000021.txt",
+   "supports": "the fiscal 2022 history vintage (statements 2020-2022; no five-year data), segments"
+  },
+  {
+   "id": "QC119",
+   "published": "2023-11-02",
+   "filed": "accepted 2023-11-01 16:10 ET (after the close); public before the open of 2023-11-02",
+   "title": "Qualcomm Incorporated 10-K for fiscal 2023",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432823000055/0000804328-23-000055.txt",
+   "supports": "the fiscal 2023 history vintage (statements 2021-2023; no five-year data), segments"
+  },
+  {
+   "id": "QC125",
+   "published": "2024-11-07",
+   "filed": "accepted 2024-11-06 16:07 ET (after the close); public before the open of 2024-11-07",
+   "title": "Qualcomm Q4 FY24 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432824000074/0000804328-24-000074.txt",
+   "supports": "the Q4 FY24 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC124",
+   "published": "2024-08-01",
+   "filed": "accepted 2024-07-31 16:01 ET (after the close); public before the open of 2024-08-01",
+   "title": "Qualcomm Q3 FY24 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432824000055/0000804328-24-000055.txt",
+   "supports": "the Q3 FY24 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC120",
+   "published": "2024-02-01",
+   "filed": "accepted 2024-01-31 16:01 ET (after the close); public before the open of 2024-02-01",
+   "title": "Qualcomm Q1 FY24 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432824000015/0000804328-24-000015.txt",
+   "supports": "the Q1 FY24 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "QC63",
+   "published": "2015-11-05",
+   "filed": "accepted 2015-11-04 16:07 ET (after the close); public before the open of 2015-11-05",
+   "title": "Qualcomm Q4 FY15 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/804328/000123445215000269/0001234452-15-000269.txt",
+   "supports": "the Q4 FY15 statement of operations and balance sheet, the business outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-12-13",
+   "title": "Yahoo Finance daily prices, QCOM and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/QCOM/history",
+   "supports": "close $158.53 as traded on AS_OF (Yahoo's split-adjusted close x1), 52-week range, realized vol, beta, the 10-yr ex-FY18 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

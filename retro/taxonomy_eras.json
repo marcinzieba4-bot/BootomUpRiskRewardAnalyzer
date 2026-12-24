@@ -1155,6 +1155,21 @@
     "note": "the chip designer Qualcomm agreed to buy (QCOM 2018-2021): its first Qualcomm filing is the 8-K 0001728949-21-000009, accepted 2021-01-13 09:09 ET; the spelling of Qualcomm's later reports"
    },
    {
+    "term": "Arriver",
+    "first_seen": "2021-10-04",
+    "note": "the driver-assistance software business of Veoneer that Qualcomm agreed to take over (QCOM 2022-2026): its first Qualcomm filing is the 8-K 0001104659-21-122578, accepted 2021-10-04 17:21 ET (EDGAR full-text search under CIK 804328, 49 hits, searched 2026-12-24)"
+   },
+   {
+    "term": "Alphawave",
+    "first_seen": "2025-06-09",
+    "note": "the chip designer Qualcomm agreed to buy (QCOM 2022-2026): its first Qualcomm filing read is the 8-K 0001104659-25-057814, accepted 2025-06-09 16:05 ET"
+   },
+   {
+    "term": "Modular Inc",
+    "first_seen": "2026-06-24",
+    "note": "the AI software company Qualcomm agreed to buy (QCOM 2022-2026): its first Qualcomm filing read is the 8-K 0001104659-26-077071, accepted 2026-06-24 08:10 ET; the two words together, because the first is an ordinary word"
+   },
+   {
     "term": "Consumer Direct Acceleration",
     "first_seen": "2020-06-25",
     "approx": true,
