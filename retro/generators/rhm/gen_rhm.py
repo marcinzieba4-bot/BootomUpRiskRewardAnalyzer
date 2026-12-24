@@ -147,7 +147,7 @@ for sid, (f, title, day, ev, sup) in DOCS.items():
     why = AGM if sid in ("RM1", "RM2", "RM3", "RM4") else f"released {day} ({'its own date' if f == ev[0] else 'as ' + ev[0].replace('q3-2006', 'the 3Q/2006 report').replace('q3-2008', 'the 3Q/2008 report') + ' says'}); no hour is stated"
     ext = next(k for k in URLS if k.startswith(f + "."))
     SOURCES[sid] = {"published": next_day(day), "release_time": f"{why}; it counts from the next Xetra trading day", "title": title,
-                    "url": URLS[ext], "supports": sup}
+                    "url": URLS[ext], "supports": sup, "file": f + ".txt"}
 PUB = {s: v["published"] for s, v in SOURCES.items()}
 yy = lambda y: f"{int(y) % 100:02d}"
 pct = lambda a, b: round(((a / b - 1) if b > 0 else (a - b) / abs(b)) * 100 + 0.0, 1)

@@ -8,133 +8,152 @@
    "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
    "title": "Rheinmetall Annual Report 2002",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/en_gf_rhag_2002.pdf",
-   "supports": "1998-2002 group sales and EBIT, 2001 and 2002 by sector (rule T); 2002's EPS and the gain on Heimann Systems"
+   "supports": "1998-2002 group sales and EBIT, 2001 and 2002 by sector (rule T); 2002's EPS and the gain on Heimann Systems",
+   "file": "ar2002.txt"
   },
   "RM2": {
    "published": "2004-05-12",
    "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
    "title": "Rheinmetall Annual Report 2003",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/rhag_gb2003_engl.pdf",
-   "supports": "2002 and 2003 by sector (rule T); 2003's one-off items; the ordinary share's highest and lowest price of 2003"
+   "supports": "2002 and 2003 by sector (rule T); 2003's one-off items; the ordinary share's highest and lowest price of 2003",
+   "file": "ar2003.txt"
   },
   "RM3": {
    "published": "2005-05-11",
    "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
    "title": "Rheinmetall Annual Report 2004",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/rhag_gb_2004_en.pdf",
-   "supports": "2003 and 2004 by sector (rule T); the number of shares of 2003 and 2004"
+   "supports": "2003 and 2004 by sector (rule T); the number of shares of 2003 and 2004",
+   "file": "ar2004.txt"
   },
   "RM4": {
    "published": "2006-05-10",
    "release_time": "the report prints no release day: the annual general meeting it was presented to is the latest day it can have come out; it counts from the next Xetra trading day",
    "title": "Rheinmetall Annual Report 2005",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2005-EQ-E-01.pdf",
-   "supports": "2004 and 2005 by sector (rule T); the one class of shares since June 2005"
+   "supports": "2004 and 2005 by sector (rule T); the one class of shares since June 2005",
+   "file": "ar2005.txt"
   },
   "RM5": {
    "published": "2007-03-22",
    "release_time": "released 2007-03-21 (as the 3Q/2006 report says); no hour is stated; it counts from the next Xetra trading day",
    "title": "Rheinmetall Annual Report 2006",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2006-EQ-E-00.pdf",
-   "supports": "the five-year table 2002-2006, the 2006 sectors, cash flow, taxes and proposed dividend"
+   "supports": "the five-year table 2002-2006, the 2006 sectors, cash flow, taxes and proposed dividend",
+   "file": "ar2006.txt"
   },
   "RM6": {
    "published": "2007-05-08",
    "release_time": "released 2007-05-07 (its own date); no hour is stated; it counts from the next Xetra trading day",
    "title": "Rheinmetall report on Q1/2007",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q1-2007-EQ-E-00.pdf",
-   "supports": "three months of 2007 and 2006, group and sectors"
+   "supports": "three months of 2007 and 2006, group and sectors",
+   "file": "q1-2007.txt"
   },
   "RM7": {
    "published": "2007-08-09",
    "release_time": "released 2007-08-08 (its own date); no hour is stated; it counts from the next Xetra trading day",
    "title": "Rheinmetall report on H1/2007",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q2-2007-EQ-E-00.pdf",
-   "supports": "six months of 2007 and 2006, group and sectors"
+   "supports": "six months of 2007 and 2006, group and sectors",
+   "file": "q2-2007.txt"
   },
   "RM8": {
    "published": "2007-11-13",
    "release_time": "released 2007-11-12 (its own date); no hour is stated; it counts from the next Xetra trading day",
    "title": "Rheinmetall report on 3Q/2007",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q3-2007-EQ-E-00.pdf",
-   "supports": "nine months of 2007 and 2006, group and sectors; the 2007 sales forecast"
+   "supports": "nine months of 2007 and 2006, group and sectors; the 2007 sales forecast",
+   "file": "q3-2007.txt"
   },
   "RM9": {
    "published": "2008-03-20",
    "release_time": "released 2008-03-19 (its own date); no hour is stated; it counts from the next Xetra trading day",
    "title": "Rheinmetall Annual Report 2007",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2007-EQ-E-01.pdf",
-   "supports": "the year 2007, group and sectors; the five-year table 2003-2007; the proposed dividend; the 2008 forecast"
+   "supports": "the year 2007, group and sectors; the five-year table 2003-2007; the proposed dividend; the 2008 forecast",
+   "file": "ar2007.txt"
   },
   "RM10": {
    "published": "2008-05-06",
    "release_time": "released 2008-05-05 (its own date); no hour is stated; it counts from the next Xetra trading day",
    "title": "Rheinmetall report on Q1/2008",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q1-2008-EQ-E-00.pdf",
-   "supports": "three months of 2008 and 2007, group and sectors; the 2008 forecast"
+   "supports": "three months of 2008 and 2007, group and sectors; the 2008 forecast",
+   "file": "q1-2008.txt"
   },
   "RM11": {
    "published": "2008-08-13",
    "release_time": "released 2008-08-12 (its own date); no hour is stated; it counts from the next Xetra trading day",
    "title": "Rheinmetall report on H1/2008",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q2-2008-EQ-E-00.pdf",
-   "supports": "six months of 2008 and 2007, group and sectors; the 2008 forecast"
+   "supports": "six months of 2008 and 2007, group and sectors; the 2008 forecast",
+   "file": "q2-2008.txt"
   },
   "RM12": {
    "published": "2008-10-24",
    "release_time": "released 2008-10-23 (its own date); no hour is stated; it counts from the next Xetra trading day",
    "title": "Rheinmetall ad hoc release of 2008-10-23: slump in call orders from automotive customers",
    "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__slump_in_call_orders_from_automotive_customers_downscales_rheinmetall_s_profit_forecast_by_some_10_/1047875",
-   "supports": "the lowered 2008 forecast"
+   "supports": "the lowered 2008 forecast",
+   "file": "adhoc_1047875.txt"
   },
   "RM13": {
    "published": "2008-11-06",
    "release_time": "released 2008-11-05 (its own date); no hour is stated; it counts from the next Xetra trading day",
    "title": "Rheinmetall report on 3Q/2008",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q3-2008-EQ-E-00.pdf",
-   "supports": "nine months of 2008 and 2007, group and sectors; the 2008 forecast"
+   "supports": "nine months of 2008 and 2007, group and sectors; the 2008 forecast",
+   "file": "q3-2008.txt"
   },
   "RM14": {
    "published": "2009-03-26",
    "release_time": "released 2009-03-25 (as the 3Q/2008 report says); no hour is stated; it counts from the next Xetra trading day",
    "title": "Rheinmetall Annual Report 2008",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Annual%20Reports/DE0007030009-JA-2008-EQ-E-01.pdf",
-   "supports": "the year 2008, group and sectors; the five-year table 2004-2008; the proposed dividend; the 2009 forecast"
+   "supports": "the year 2008, group and sectors; the five-year table 2004-2008; the proposed dividend; the 2009 forecast",
+   "file": "ar2008.txt"
   },
   "RM15": {
    "published": "2009-05-11",
    "release_time": "released 2009-05-08 (its own date); no hour is stated; it counts from the next Xetra trading day",
    "title": "Rheinmetall report on Q1/2009",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q1-2009-EQ-E-00.pdf",
-   "supports": "three months of 2009 and 2008, group and sectors; the 2009 forecast"
+   "supports": "three months of 2009 and 2008, group and sectors; the 2009 forecast",
+   "file": "q1-2009.txt"
   },
   "RM16": {
    "published": "2009-07-07",
    "release_time": "released 2009-07-06 (its own date); no hour is stated; it counts from the next Xetra trading day",
    "title": "Rheinmetall ad hoc release of 2009-07-06: capital increase resolved",
    "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__rheinmetall_resolves_capital_increase/1047872",
-   "supports": "the 3,599,000 new shares; the May 2009 forecast confirmed"
+   "supports": "the 3,599,000 new shares; the May 2009 forecast confirmed",
+   "file": "adhoc_1047872.txt"
   },
   "RM17": {
    "published": "2009-07-08",
    "release_time": "released 2009-07-07 (its own date); no hour is stated; it counts from the next Xetra trading day",
    "title": "Rheinmetall ad hoc release of 2009-07-07: capital increase placed",
    "url": "https://www.rheinmetall.com/en/ir-data/rheinmetall_ag__rheinmetall_successfully_places_capital_increase/1047869",
-   "supports": "the price of the new shares, €29.00, and the gross proceeds"
+   "supports": "the price of the new shares, €29.00, and the gross proceeds",
+   "file": "adhoc_1047869.txt"
   },
   "RM18": {
    "published": "2009-08-14",
    "release_time": "released 2009-08-13 (its own date); no hour is stated; it counts from the next Xetra trading day",
    "title": "Rheinmetall report on H1/2009",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q2-2009-EQ-E-00.pdf",
-   "supports": "six months of 2009 and 2008, group and sectors; the 2009 forecast"
+   "supports": "six months of 2009 and 2008, group and sectors; the 2009 forecast",
+   "file": "q2-2009.txt"
   },
   "RM19": {
    "published": "2009-11-11",
    "release_time": "released 2009-11-10 (its own date); no hour is stated; it counts from the next Xetra trading day",
    "title": "Rheinmetall report on 3Q/2009",
    "url": "https://irpages2.eqs.com/download/companies/rheinmetall/Quarterly%20Reports/DE0007030009-Q3-2009-EQ-E-00.pdf",
-   "supports": "nine months of 2009 and 2008, group and sectors; the 2009 forecast"
+   "supports": "nine months of 2009 and 2008, group and sectors; the 2009 forecast",
+   "file": "q3-2009.txt"
   }
  },
  "history_vintages": [

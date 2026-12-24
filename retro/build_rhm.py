@@ -268,7 +268,7 @@ def build(as_of, facts, raw, spx, engine, out):
     events = [e for e in facts["events"] if h["published"] <= e["published"] <= as_of]          # since the vintage: text only
     ids = (rt_ids + list(h["sources"]) + [x["source"] for x in h["excluded_before_start"].values()] + [x for p in prints + [prior] for x in (p["source"], p["less_source"]) if x]
            + [g["source"] for g in guides] + [e["source"] for e in events])
-    sources = [dict(id=i, **facts["sources"][i]) for i in dict.fromkeys(ids)]
+    sources = [dict(id=i, **{k: v for k, v in facts["sources"][i].items() if k != "file"}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, RHM.DE (Xetra, euros) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/RHM.DE/history",
                     "supports": f"close €{close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E distribution"})
