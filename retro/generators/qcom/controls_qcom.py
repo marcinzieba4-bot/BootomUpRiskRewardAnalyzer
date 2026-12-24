@@ -82,7 +82,7 @@ for i, v in enumerate(facts0["history_vintages"]):
         cs.append((f"{v['fy_label']} vintage, its last EPS +0.01 and revenue +0.5", v["published"], lambda f, i=i: bump_vintage(f["history_vintages"][i])))
         if v.get("theme_readings"):      # QCOM 2014-2017
             cs.append((f"{v['fy_label']} vintage, its reading of CLOUD", v["published"], lambda f, i=i: f["history_vintages"][i]["theme_readings"].update(CLOUD="CONTROL")))
-        for th in ("EV", "CRYPTO"):      # QCOM 2018-2021: from the FY2019 10-K, printed once each theme is live
+        for th in ("EV", "CRYPTO", "GENAI", "GLP1"):      # QCOM 2018-2021 and 2022-2026: printed once each theme is live
             if th in v.get("theme_readings", {}):
                 cs.append((f"{v['fy_label']} vintage, its reading of {th}", v["published"], lambda f, i=i, th=th: f["history_vintages"][i]["theme_readings"].update({th: "CONTROL"})))
         if v.get("eps_excluded"):

@@ -9839,8 +9839,8 @@ try:
                  cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED", company="PLANTED", kind="CYCLICAL",
                  margin_signal_name="PLANTED", fy_label="PLANTED", published_note="PLANTED", pe_window_start="2099-01-01",
                  cloud_quote="PLANTED",      # QCOM 2010-2013: the reading of CLOUD too; 2014-2017: every theme's reading
-                 theme_readings={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")},
-                 eps_excluded={"2018": "PLANTED"})      # QCOM 2018-2021: the year left out
+                 theme_readings={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")},      # GENAI and GLP1: QCOM 2022-2026
+                 eps_excluded={"2018": "PLANTED", "2025": "PLANTED"})      # QCOM 2018-2021 and 2022-2026: the years left out
         v["eps_normalized"] = {y: 0.01 for y in v["eps_normalized"]}
         v["revenue_usd_b"] = {**{y: 0.01 for y in v["revenue_usd_b"]}, "2099": 0.01}
         v["diluted_shares_m"] = {**{y: 1.0 for y in v["diluted_shares_m"]}, "2099": 1.0}
