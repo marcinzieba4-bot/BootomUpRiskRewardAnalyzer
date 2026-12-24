@@ -26,10 +26,13 @@ before any QCOM model was built or scored):
   - guided margin step: none. The operating income ranges are dollar levels, display only: no margin is derived from two guided dollar ranges
     (the MSFT rule). The margin signal takes the latest quarter's change;
   - the fiscal-year revenue range sets the segment bridge's total only (display);
+  - the release of 2015-11-04 ends the yearly revenue and EPS ranges ('no_year_guide'): from then on the last full year's EPS stands on every date
+    and the bridge takes the last full year's revenue at the forward growth rate (the NVDA, INTC and TXN rule, display);
   - dividend: the latest quarterly rate a filing states, annualized (the MSFT rule).
 The kind is DURABLE: no 10-K of the range uses the word cyclical (the MU and INTC reading). OFFSHORE, the one theme live, is scoped to IT services.
 CLOUD, live from 2012-10-30, is read on each 10-K's
-own words ('cloud_quote'; None where the word does not appear) and stays out of scope. The builder refuses any other live theme, an event, a change of company name, a distribution and a split the fact sheet does not encode.
+own words ('cloud_quote'; None where the word does not appear) and stays out of scope; from the FY2014 10-K each vintage carries its reading of CLOUD,
+ECOMMERCE, STREAMING and ENERGY_TRANSITION ('theme_readings'), all out of scope. The builder refuses any other live theme, an event, a change of company name, a distribution and a split the fact sheet does not encode.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the
 first trading day after it. A release after the close is dated the next trading day; one of those is a Friday (2008-11-07), the week's last
@@ -41,6 +44,7 @@ Usage
   python3 retro/build_qcom.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_qcom.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_qcom.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_qcom.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/QCOM/20*/ --no-index
 """
 import argparse
@@ -70,7 +74,8 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_stated", "le
               "rev_guide_m", "rev_quote",                                # the fiscal-year revenue range (the segment bridge)
               "op_income_guide_m", "op_income_quote",                    # the fiscal-year GAAP operating income range (display)
               "eps_guide", "eps_quote", "eps_guide_note", "eps_non_gaap", "eps_adjustments",   # the fiscal-year GAAP EPS range
-              "eps_suspended", "fy_words"}      # the release's words that it gives no EPS guidance; words about ranges that stand
+              "eps_suspended", "fy_words",      # the release's words that it gives no EPS guidance; words about ranges that stand
+              "no_year_guide"}      # (QCOM 2014-2017) the words that end the yearly revenue and EPS ranges for good: in force until a later range for a year
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"revenue": (-55, -19, 18, 60), "gross_margin": (-440, -120, 200, 1600), "opex_gap": (56, 31, 5, -15),
                      "inventory_gap": (136, 70, 4, -51), "op_margin": (-4500, -2120, 270, 2740)}
@@ -236,6 +241,10 @@ def build(as_of, facts, raw, spx, engine, out):
     ge = next((g for g in reversed(fy_guides) if g.get("eps_guide") is not None or g.get("eps_suspended")), None)
     g_sus = ge if ge and ge.get("eps_suspended") else None        # the latest word on EPS is that no EPS guidance is given
     ge = None if g_sus else ge
+    sus = (g_sus["eps_suspended"], g_sus["doc"]) if g_sus else None
+    if not ge and not sus:      # (QCOM 2014-2017) the yearly ranges ended for good: the statement stands in the years after it too
+        g_end = next((g for g in reversed(facts["guides"]) if g["published"] <= as_of and g.get("no_year_guide")), None)
+        sus = (g_end["no_year_guide"], g_end["doc"]) if g_end else None
     gr = stated("rev_guide_m")
     if ge and sum(ge["eps_guide"]) / 2 <= 0:
         sys.exit(f"{as_of}: no positive FY{cur_fy} GAAP EPS range is public; decide the encoding first")
@@ -244,11 +253,11 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = f"{fy_e} EPS, guide midpoint (${_eps_rng(ge['eps_guide'])}, {ge['doc']}: {ge['eps_guide_note']})"
         eps_label_short = f"{fy_e} EPS, guide midpoint (${_eps_rng(ge['eps_guide'])}, {ge['doc']})"
     else:       # EPS guidance suspended: the last full year's EPS stands (the rollover rule)
-        assert g_sus, (as_of, "no EPS range for the year: decide the encoding first")
+        assert sus, (as_of, "no EPS range for the year: decide the encoding first")
         eps_now = eps_hist[last_fy]
-        no_eps = f"the company gives no {fy_now} EPS guidance ('{g_sus['eps_suspended']}', {g_sus['doc']})"
+        no_eps = f"the company gives no {fy_now} EPS guidance ('{sus[0]}', {sus[1]})"
         eps_label = f"{fy_e}: {no_eps}, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
-        eps_label_short = f"no {fy_now} EPS guidance ({g_sus['doc']}): FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+        eps_label_short = f"no {fy_now} EPS guidance ({sus[1]}): FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     # ── forward revenue growth: the latest range for the quarter after the latest print, as growth on the same quarter a year before ──
     qg = [g for g in facts["guides"] if g["published"] <= as_of and g.get("quarter") == next_q and g.get("level_stated")]
     if qg:
@@ -272,25 +281,32 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_prev = f"FY{max(rev) % 100:02d}"
     pct_rng = lambda v: f"{v[0]:g}%" if v[0] == v[1] else f"{v[0]:g}-{v[1]:g}%"
     # the fiscal-year revenue range: the segment bridge only (display)
-    assert gr, (as_of, "no fiscal-year revenue range: decide the encoding first")
-    fy_rev_b = sum(gr["rev_guide_m"]) / 2 / 1000
-    fy_rev_label = f"{fy_now} revenue guide (${gr['rev_guide_m'][0]:,.0f}-{gr['rev_guide_m'][1]:,.0f}M, {gr['doc']})"
+    if gr:
+        fy_rev_b = sum(gr["rev_guide_m"]) / 2 / 1000
+        fy_rev_label = f"{fy_now} revenue guide (${gr['rev_guide_m'][0]:,.0f}-{gr['rev_guide_m'][1]:,.0f}M, {gr['doc']})"
+        rev_bit = f"revenue ${gr['rev_guide_m'][0]:,.0f}-{gr['rev_guide_m'][1]:,.0f}M ('{gr['rev_quote']}', {gr['doc']}; the segment bridge only)"
+    else:       # (QCOM 2014-2017) no yearly revenue range either: the last full year's revenue at the forward growth rate (the NVDA, INTC and TXN rule)
+        assert sus and qg, (as_of, "no fiscal-year revenue range: decide the encoding first")
+        fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
+        fy_rev_label = f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide)"
+        rev_bit = f"no {fy_now} revenue range either: the segment bridge takes {fy_prev}'s ${last_rev:.3f}B at the {fwd_period} range's midpoint growth"
     bits = [(f"GAAP diluted EPS ${_eps_rng(ge['eps_guide'])} ('{ge['eps_quote']}', {ge['doc']}); {ge['eps_non_gaap']}, display only ('{ge['eps_adjustments']}')" if ge else
              f"{no_eps}, so FY{last_fy % 100:02d}'s ${money(eps_now)} stands"),
-            f"revenue ${gr['rev_guide_m'][0]:,.0f}-{gr['rev_guide_m'][1]:,.0f}M ('{gr['rev_quote']}', {gr['doc']}; the segment bridge only)"]
+            rev_bit]
     go = stated("op_income_guide_m")
     if go:
         bits.append(f"GAAP operating income ${go['op_income_guide_m'][0]:,.0f}-{go['op_income_guide_m'][1]:,.0f}M ('{go['op_income_quote']}', {go['doc']}; dollars, display only)")
-    if gr.get("note"):
-        bits.append(gr["note"])
-    fw = next((g for g in reversed(fy_guides) if g.get("fy_words") and g["published"] > gr["published"]), None)
+    noted = gr or qg[-1]       # the note of the release whose ranges are in force
+    if noted.get("note"):
+        bits.append(noted["note"])
+    fw = next((g for g in reversed(fy_guides) if g.get("fy_words") and g["published"] > max(noted["published"], latest["published"])), None)
     if fw:      # words about a quarter against its range: the last numeric ranges stand (the ACN rule)
         bits.append(f"'{fw['fy_words']}' ({fw['doc']}): words, so the last numeric ranges stand")
     guide_text = (f"{next_q} outlook: {q_text}; {fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in fy_guides))}): " + "; ".join(bits)
                   + f"; no {fy_now} operating margin is guided, so no guided step (none is derived from two dollar ranges)")
-    cat3 = (f"(3) The {fy_now} EPS guide — ${_eps_rng(ge['eps_guide'])} GAAP ({ge['doc']})" if ge else f"(3) A numeric {fy_now} EPS range — the company gives none ({g_sus['doc']})")
+    cat3 = (f"(3) The {fy_now} EPS guide — ${_eps_rng(ge['eps_guide'])} GAAP ({ge['doc']})" if ge else f"(3) A numeric {fy_now} EPS range — the company gives none ({sus[1]})")
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]
-    guide_src = [g["source"] for g in fy_guides]
+    guide_src = [g["source"] for g in fy_guides] + ([g_end["source"]] if not ge and not g_sus else [])
 
     # ── dividend: the latest declared quarterly rate public on AS_OF, annualized, from a release or the vintage ──
     divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
@@ -333,8 +349,17 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
     names = [k for _, k in live]
-    assert names in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, live, "a theme with no encoding is live: decide its encoding first")
-    if "CLOUD" in names:      # (QCOM 2010-2013) read on the vintage's own words: out of scope
+    known = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+    assert names == known[:len(names)], (as_of, live, "a theme with no encoding is live: decide its encoding first")
+    if "theme_readings" in h:      # (QCOM 2014-2017) each live theme read on the vintage's own words: all out of scope
+        rd, sc = h["theme_readings"], lambda k: f"{k} (live from {TAXO['themes'][k]['live_from']}, scoped to '{TAXO['themes'][k]['scope']}')"
+        assert set(names[1:]) <= set(rd), (as_of, "the vintage needs its reading of each live theme")
+        why = (h["why"] + "; of the themes in taxonomy_eras.json live on this date, OFFSHORE is scoped to IT services and the others are read as out of scope for a designer and licensor "
+               f"of wireless chips on the FY20{vintages[-1]['fy_label'][2:]} 10-K's own words: " + "; ".join(f"{sc(k)}: {rd[k]}" for k in names[1:])
+               + "; so the watch list is empty (the MU and INTC reading)")
+    elif len(names) > 2:
+        sys.exit(f"{as_of}: the vintage has no reading of {names[2:]}; decide it first")
+    elif "CLOUD" in names:      # (QCOM 2010-2013) read on the vintage's own words: out of scope
         assert "cloud_quote" in h, (as_of, "the vintage needs its cloud words")
         doc = f"FY20{vintages[-1]['fy_label'][2:]} 10-K"
         said = (f"the {doc}'s one sentence with the word is about Qualcomm's own location products ('{h['cloud_quote']}')" if h["cloud_quote"] else
