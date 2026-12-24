@@ -5723,7 +5723,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   CHEAP and BUY on all 105 dates. Next: the Q4 FY09 release and the FY2009 10-K. Outcomes and FINDINGS.md are hindsight only.
 <!-- ORLY notes end -->
 <!-- ADS notes start -->
-  ADS (in progress)
+  ADS (adidas AG, Xetra: ADS, Yahoo ADS.DE, euros), the hundred-and-sixty-sixth ticker, sits in `staging/retrospective/ADS` (2008-2009; README "ADS",
+  `gen_ads.py`, sources AD1-AD10). 35 of 105 weekly dates built, 70 refused: the nine-month 2007, Q1 and half-year 2008 and Q1, half-year and
+  nine-month 2009 releases are on no source the rules allow (`GATE.md`; www.adidas-group.com refuses this environment). Sources: the annual reports
+  linked on company.adidas.com and ad hoc releases on presseportal.ch. Not used: GlobeNewswire, fashionnetwork.com, ots.at, eqs-news.com. EPS is
+  diluted as published, continuing operations for 2004 and 2005: €2.57 (FY07), €3.07 (FY08), per share after the 4-for-1 split of 2006-06-06.
+  Outlooks are words and one-sided bounds, no field; the "approaching 10.0%" operating margin of November 2008 is a guided step. BASE is
+  currency-neutral sales growth for the year so far. Signals as NKE's: the adidas brand's order backlogs, gross margin, currency-neutral sales,
+  inventories less sales, operating margin. CHEAP 26 (every date from 2008-11-07), FAIR 6, RICH 3 (spring 2008).
 <!-- ADS notes end -->
 <!-- MBG notes start -->
   MBG (in progress)

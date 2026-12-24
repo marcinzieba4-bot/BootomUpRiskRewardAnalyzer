@@ -5839,6 +5839,16 @@
     "note": "a Starbucks strategy name (SBUX 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 829224, 36 hits, sorted by filing date): the 8-K of 2022-06-06 (Items 7.01, 9.01), 8-K 0000829224-22-000032 accepted 2022-06-06 08:45 ET (before the open); no model of any ticker dated before it contains it"
    },
    {
+    "term": "Route 2015",
+    "first_seen": "2010-11-08",
+    "note": "an adidas strategy name (ADS 2008-2009); the Annual Report 2010 (adidas's own site, released 2011-03-02) dates it: '08.11. At its Investor Day, the adidas Group presents its 2015 strategic business plan: Route 2015'; no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
+    "term": "Ultra BOOST",
+    "first_seen": "2015-01-22",
+    "note": "an adidas shoe (ADS 2008-2009); adidas's release on presseportal.ch dated 2015-01-23 01:16 Swiss time (2015-01-22 in New York, where it was shown); no fact sheet, builder or engine of any ticker contains it"
+   },
+   {
     "term": "Oleato",
     "first_seen": "2023-05-03",
     "note": "a Starbucks beverage platform (SBUX 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 829224, 1 hits, sorted by filing date): the Q2 FY23 release, 8-K 0000829224-23-000035 accepted 2023-05-02 16:11 ET (after the close); no model of any ticker dated before it contains it"

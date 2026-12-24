@@ -1422,6 +1422,9 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                       raw=dict(sales_k=1, sales_prior_k=99, gross_k=1, gross_prior_k=98, opinc_k=1, opinc_prior_k=90, inv_k=9, inv_prior_k=1, diluted_shares_k=1)),
          # </ORLY plant>
          # <ADS plant>
+         "ADS": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", span="PLANTED", sales_b=0.002, sales_pct=-98.0, cn_pct=-99.0, backlog_pct=-99.0,
+                     gross_margin=50.0, gross_margin_bp=-4000.0, op_margin=1.0, op_margin_bp=-9000.0, inventory_pct=900.0, inventory_gap=998.0, eps=0.01, eps_prior=1.0, eps_pct=-99.0,
+                     shares_m=1.0, margin_guide=99.0, next_print="PLANTED", raw={"sales": [2.0, 100.0], "gross": [1.0, 90.0], "op": [0.02, 91.0], "inv": [10.0, 1.0], "eps": [0.01, 1.0]}),
          # </ADS plant>
          # <MBG plant>
          # </MBG plant>
@@ -8982,6 +8985,24 @@ try:
         f["deal"].append({"published": later, "source": last["source"], "text": "PLANTED", "quotes": ["PLANTED"]})
     # </ORLY firewall block>
     # <ADS firewall block>
+    if TICKER == "ADS":    # a later vintage whose every figure and text is planted; a later outlook for every year guided and the cutoff's and next; a
+                           # later dividend and dated note of each kind; a later print that was not reached; a later event and distribution (ADS 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        w = {k: ("PLANTED" if isinstance(x, str) else x) for k, x in copy.deepcopy(v0).items()}
+        w.update(published=later, sources=[last["source"]], pe_window_start="2098-01-01", dividend_annual=9.99, prev_fy_op_margin=-50.0, prev_fy_net_margin=-50.0,
+                 prev_fy_sales_growth=-60.0, prev_fy_op_growth=-60.0, prev_fy_eps_growth=-60.0, tax_rate=0.99, cf_b=999.0, fcf_b=999.0, net_debt_b=999.0,
+                 groups=[["PLANTED", 1, -99]])
+        for k, x in (("eps_normalized", 0.01), ("revenue_eur_b", 0.01), ("shares_m", 1.0)):
+            w[k] = {y: x for y in v0[k]}
+        f["history_vintages"] = [x for x in f["history_vintages"] if x["published"] != later] + [w]
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED"})
+        for k in ("buyback", "reebok", "next_year", "ashworth"):
+            f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
+        f["unreached_prints"].append({"quarter": "Q2 2098", "published": later, "released": later, "what": "PLANTED", "evidence": "PLANTED"})
+        for k in ("events", "distributions"):
+            f[k].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
     # </ADS firewall block>
     # <MBG firewall block>
     # </MBG firewall block>
