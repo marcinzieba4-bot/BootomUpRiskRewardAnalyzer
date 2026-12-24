@@ -9171,7 +9171,8 @@ try:
                  prev_fy_sales_growth=-60.0, prev_fy_comps=-60.0, prev_fy_stores="PLANTED", tax_rate=0.99, tax_note="PLANTED", other_expense_b=99.0,
                  other_expense_note="PLANTED", cash_b=99.0, fcf_b=99.0, fcf_note="PLANTED", cash_return_text="PLANTED", capital_quotes=["PLANTED"],
                  groups=[["PLANTED", 1, "PLANTED"]], groups_basis="PLANTED", exchange="PLANTED", revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01},
-                 diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
+                 diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
+                 theme_reads={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})      # a later 10-K's theme readings (2014-2017)
         f["deal"].append({"published": later, "source": last["source"], "text": "PLANTED", "quotes": ["PLANTED"]})
         f.setdefault("capital", []).append({"published": later, "source": last["source"], "text": "PLANTED", "quotes": ["PLANTED"]})      # a later repurchase authorization (2010-2013)
     # </ORLY firewall block>
