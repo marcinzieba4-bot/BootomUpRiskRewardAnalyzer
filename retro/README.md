@@ -104521,7 +104521,7 @@ python3 retro/tools/controls.py RHM 2010-01-04 2013-12-31             # 20 contr
 PART=0/4 python3 retro/generators/rhm/sens_rhm_2010.py SCRATCH        # the calls below, offline
 python3 retro/tools/leak_scan.py RHM --show 9999; python3 retro/tools/forward_refs.py RHM      # 2 hits, both the day's own close in 2009; 0 references
 python3 -I retro/tools/docs_corpus.py RHM DIR CORPUS; python3 -I retro/tools/selftext.py RHM --filings CORPUS --allow RM "For Automotive"      # 0 misses
-for c in CUTOFFS; do python3 retro/tools/firewall.py $c RHM; done     # FIREWALL_RESULT
+for c in CUTOFFS; do python3 retro/tools/firewall.py $c RHM; done     # 24 cutoffs (first day, every source date, CLOUD, the end), one at a time: 0 files changed
 python3 retro/generators/rhm/findings_tables.py 2010,2011,2012,2013   # hindsight tables of FINDINGS.md
 ```
 
