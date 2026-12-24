@@ -30,6 +30,7 @@ hour is unknown, so no model may be dated on the day of one.
 Usage
   python3 retro/build_asml.py --weekly 2008-01-01 2009-12-31      # 105 dates
   python3 retro/build_asml.py --weekly 2010-01-04 2013-12-31      # 209 dates
+  python3 retro/build_asml.py --weekly 2014-01-06 2017-12-31      # 208 dates
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ASML/20*/ --no-index
 """
 import argparse
@@ -63,6 +64,8 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "raw", "sa
               "inventory_note", "eps_note", "activity_note", "diluted_shares_m", "cash_text", "debt_note", "next_print", "cash_return_text", "note", "outlook",
               "fy_actual"}
 NOTE_KEYS = {"published", "source", "topic", "text"}
+HISTORY_STARTS = ("ASML's history starts with\n# FY2004 (FY2003, a loss, takes the years before it), long enough to measure every rule, so each line is r2's.")
+HISTORY_TEN = "ASML's history holds\n# the ten fiscal years to the latest, long enough to measure every rule, so each line is r2's."
 
 
 def fiscal_year(day):
@@ -433,6 +436,9 @@ KEY_TRIGGER_TAIL     = {R(key_tail)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
+    if min(reported(h)) > 2004:                        # the ten-year cut has passed FY2004: the template's sentence on where the history starts gives way
+        assert engine.count(HISTORY_STARTS) == 1
+        engine = engine.replace(HISTORY_STARTS, HISTORY_TEN)
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)

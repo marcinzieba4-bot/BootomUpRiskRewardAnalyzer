@@ -1,6 +1,6 @@
 # ASML retrospective findings (hindsight)
 
-The dates of 2010-2013 have their own part at the end. This part: patterns seen in `outcome.json` for the 105 ASML weekly dates from 2008-01-04 to 2009-12-31 (ASML Holding N.V., Euronext Amsterdam, euros). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
+The dates of 2010-2013 and of 2014-2017 have their own parts at the end. This part: patterns seen in `outcome.json` for the 105 ASML weekly dates from 2008-01-04 to 2009-12-31 (ASML Holding N.V., Euronext Amsterdam, euros). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
 The outcomes were computed on 2026-12-24, only after the point-in-time build with its controls and sensitivities (ea7e30c622) and the README section with the firewall result (370a6d5b9a) were committed and pushed. All 6-month, 1-, 2- and 3-year horizons
 are complete. The 15%/yr hurdle is +32.2% over two years and +52.1% over three. "Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat the benchmark, RICH should do neither. The benchmark is SPY in dollars, the stock is in euros.
 Medians of an even count take the upper middle value. The tables come from `python3 retro/generators/asml/findings_tables.py 2008,2009`.
@@ -148,3 +148,92 @@ with that correction: two-year returns rose by 0.1 to 0.7 points and three-year 
 - Entry price ranked the two-year returns within each year (Spearman -0.51, -0.83, -0.27, -0.93). The adjusted gap was right over the four years together (+0.45) but had the wrong sign in 2011 (-0.43) and said little in 2013 (+0.10).
 - Low orders marked good entries in 2011 and early 2009, high ones in late 2010 did no harm. The models show orders and do not score them.
 - One stock in one long rise: 209 overlapping weeks are about two independent two-year observations. A market in which every date gained cannot test RICH.
+
+# 2014-2017 (hindsight)
+
+208 weekly dates, 2014-01-10 to 2017-12-29. The outcomes were computed on 2026-12-24, only after the build (1ccf4dc8fe) and the README part with the firewall result (328ec163d9) were committed and pushed. All horizons are complete. The tables come from
+`python3 retro/generators/asml/findings_tables.py 2014,2015,2016,2017`.
+
+| Class | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Call held |
+|---|---|---|---|---|---|---|
+| CHEAP | 2 | +17.7% | +13.3% to +17.7% | 0 | 2 | 2 |
+| FAIR | 17 | +34.8% | +13.3% to +52.4% | 11 | 17 | 2 |
+| RICH | 189 | +53.8% | +9.4% to +124.0% | 139 | 185 | 4 |
+
+- **RICH failed on 185 of 189 dates.** It should neither clear the hurdle nor beat SPY; it held only on 2014-12-05 and 12-12 and on 2015-03-06 and 03-13, by one or two points against SPY. An owner who followed AVOID from June 2014 missed the whole rise.
+- **Every date made money over two years,** 150 of 208 cleared the hurdle and 204 beat SPY, which itself returned +5.8% to +55.2%. Over three years all 208 cleared the hurdle and beat SPY (+61.9% to +198.8%).
+- **The way was not smooth.** 42 dates show a loss after one year, and the largest fall inside two years was 31%.
+
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2014-01-10 to 2014-01-17) | 2 | +17.7% | +13.3% to +17.7% | 0 | 2 | +43.8% | 2 |
+| class FAIR, legacy tier ACCUMULATE (2014-01-23 to 2014-04-11) | 12 | +33.8% | +13.3% to +41.1% | 6 | 12 | +36.1% | 2 |
+| class FAIR, legacy tier WATCHLIST (2014-04-17 to 2014-05-16) | 5 | +45.6% | +41.7% to +52.4% | 5 | 5 | +46.4% | 0 |
+| class RICH, legacy tier WATCHLIST (2014-05-23 to 2014-05-30) | 2 | +44.9% | +42.6% to +44.9% | 2 | 2 | +39.5% | 0 |
+| class RICH, legacy tier AVOID (2014-06-06 to 2014-12-24) | 30 | +26.9% | +9.4% to +56.1% | 10 | 28 | +17.1% | 2 |
+| FY13E €2.68 (2014-01-10 to 2014-01-17) | 2 | +17.7% | +13.3% to +17.7% | 0 | 2 | +43.8% | 2 |
+| FY14E €2.34 (2014-01-23 to 2014-12-24) | 49 | +31.8% | +9.4% to +56.1% | 23 | 47 | +24.5% | 4 |
+| latest print Q3 FY13 (2014-01-10 to 2014-01-17) | 2 | +17.7% | +13.3% to +17.7% | 0 | 2 | +43.8% | 2 |
+| latest print Q4 FY13 (2014-01-23 to 2014-04-11) | 12 | +33.8% | +13.3% to +41.1% | 6 | 12 | +36.1% | 2 |
+| latest print Q1 FY14 (2014-04-17 to 2014-07-11) | 13 | +41.7% | +25.9% to +52.4% | 9 | 13 | +34.9% | 0 |
+| latest print Q2 FY14 (2014-07-17 to 2014-10-10) | 13 | +36.0% | +20.0% to +56.1% | 8 | 13 | +19.8% | 0 |
+| latest print Q3 FY14 (2014-10-16 to 2014-12-24) | 11 | +20.5% | +9.4% to +31.8% | 0 | 9 | +4.0% | 2 |
+
+- The two CHEAP dates were not the better entries: +13% and +18%. RICH entries of mid-July to early October (€63-79) returned +20% to +56%, those after the release of October, which guided fourth-quarter sales 30% lower (€71-89), +9% to +32%.
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-30) | 53 | +34.0% | +17.1% to +93.6% | 28 | 51 | +14.0% | 2 |
+| FY14E €2.34 (2015-01-02 to 2015-01-16) | 3 | +23.5% | +22.1% to +25.9% | 0 | 3 | +2.7% | 0 |
+| FY15E €2.72 (2015-01-22 to 2015-12-30) | 50 | +39.8% | +17.1% to +93.6% | 28 | 48 | +16.0% | 2 |
+| latest print Q3 FY14 (2015-01-02 to 2015-01-16) | 3 | +23.5% | +22.1% to +25.9% | 0 | 3 | +2.7% | 0 |
+| latest print Q4 FY14 (2015-01-22 to 2015-04-10) | 12 | +28.5% | +17.1% to +35.6% | 2 | 10 | +2.8% | 2 |
+| latest print Q1 FY15 (2015-04-16 to 2015-07-10) | 13 | +24.8% | +19.4% to +39.8% | 1 | 13 | +6.3% | 0 |
+| latest print Q2 FY15 (2015-07-16 to 2015-10-09) | 13 | +61.7% | +32.7% to +91.5% | 13 | 13 | +36.8% | 0 |
+| latest print Q3 FY15 (2015-10-15 to 2015-12-30) | 12 | +81.0% | +73.3% to +93.6% | 12 | 12 | +49.5% | 0 |
+
+- The best entries were in the second half, at €77-93, after a high of €104 in the spring: every date from 2015-07-16 cleared the hurdle, and those after the release of October, which guided sales down, returned most (+73% to +94%). The label was RICH before the fall and after it.
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-12-30) | 52 | +88.6% | +28.1% to +124.0% | 50 | 52 | +67.6% | 0 |
+| FY15E €2.72 (2016-01-08 to 2016-01-15) | 2 | +114.7% | +111.6% to +114.7% | 2 | 2 | +81.7% | 0 |
+| FY16E €3.21 (2016-01-21 to 2016-12-30) | 50 | +88.5% | +28.1% to +124.0% | 48 | 50 | +67.3% | 0 |
+| latest print Q3 FY15 (2016-01-08 to 2016-01-15) | 2 | +114.7% | +111.6% to +114.7% | 2 | 2 | +81.7% | 0 |
+| latest print Q4 FY15 (2016-01-21 to 2016-04-15) | 13 | +97.2% | +80.9% to +112.1% | 13 | 13 | +59.3% | 0 |
+| latest print Q1 FY16 (2016-04-21 to 2016-07-15) | 13 | +96.8% | +88.4% to +124.0% | 13 | 13 | +71.8% | 0 |
+| latest print Q2 FY16 (2016-07-21 to 2016-10-14) | 13 | +83.3% | +64.8% to +98.2% | 13 | 13 | +67.0% | 0 |
+| latest print Q3 FY16 (2016-10-20 to 2016-12-30) | 11 | +52.6% | +28.1% to +69.8% | 9 | 11 | +67.8% | 0 |
+
+- RICH failed on all 52 dates, with +15 to +85 points against SPY.
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +54.0% | +27.2% to +87.0% | 49 | 52 | +32.2% | 0 |
+| FY16E €3.21 (2017-01-06 to 2017-01-13) | 2 | +32.1% | +29.3% to +32.1% | 0 | 2 | +54.1% | 0 |
+| FY17E €3.44 (2017-01-19 to 2017-12-29) | 50 | +54.3% | +27.2% to +87.0% | 49 | 50 | +31.3% | 0 |
+| latest print Q3 FY16 (2017-01-06 to 2017-01-13) | 2 | +32.1% | +29.3% to +32.1% | 0 | 2 | +54.1% | 0 |
+| latest print Q4 FY16 (2017-01-19 to 2017-04-13) | 13 | +38.4% | +27.2% to +48.6% | 12 | 13 | +37.8% | 0 |
+| latest print Q1 FY17 (2017-04-20 to 2017-07-14) | 13 | +53.8% | +44.7% to +64.1% | 13 | 13 | +36.0% | 0 |
+| latest print Q2 FY17 (2017-07-20 to 2017-10-13) | 13 | +58.2% | +49.4% to +69.4% | 13 | 13 | +25.6% | 0 |
+| latest print Q3 FY17 (2017-10-19 to 2017-12-29) | 11 | +65.9% | +54.3% to +87.0% | 11 | 11 | +19.2% | 0 |
+
+- RICH failed on all 52 dates. Entries at the top of the stock's own P/E range returned +27% to +87%, and the later and dearer ones did better.
+
+## Hypotheses from 2014-2017 (never rules here)
+
+- **The method has no view on a multiple that rises for good.** It measures the price against the stock's own ten-year range of P/E, a range made by a cyclical company of 2004-2013. EPS went from €2.34 to €3.44 in the range, +47%, while the P/E went from 27x to 42x. If growth beyond the next quarter is what the
+  market pays for, the last full year's EPS and one quarter's outlook cannot show it. A shorter P/E window would have moved up to 71 of these classes out of RICH; it is a sensitivity made before the outcomes, not a rule to adopt from them.
+- The aims for 2020 (€10 billion of sales, more than €8 a share) were published and not scored. Whether such aims carry information needs companies that missed theirs as well.
+- The level of the percentile still ranked entries: 26 dates below the 85th percentile returned a median of +98%, 84 dates at the 99th or above +34%. Within RICH the multiple said something; the label did not.
+- Weak outlooks marked good entries once more: 54 dates with a guided fall in sales returned a median of +73%, the 154 others +50%. The class rules read the same outlook as a reason for RICH.
+- Entry price ranked the two-year returns in 2014 to 2016 (Spearman -0.64, -0.86, -0.82) and the other way in 2017 (+0.72). The adjusted gap had the right sign in 2014 and 2015 (+0.44, +0.28) and the wrong one in 2016 and 2017 (-0.34, -0.71); over the four years it said nothing (-0.16).
+- One stock in one long rise: 208 overlapping weeks are about two independent two-year observations. As in 2010-2013, a market in which every date gained cannot test RICH.

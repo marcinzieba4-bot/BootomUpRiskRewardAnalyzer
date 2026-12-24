@@ -6165,7 +6165,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   CHEAP 160, FAIR 32, RICH 16 (13 of them from 2017-10-06 on); BUY 152. BULL at BASE's rate moves 153 classes, a history from FY2010 146, a three-year window 114, signals at BEAR 110, non-GAAP EPS 75, trailing EPS 68, FY2016 at a derived $0.06 62.
 <!-- MRVL notes end -->
 <!-- ASML notes start -->
-  ASML (ASML Holding N.V., Euronext Amsterdam: ASML, Yahoo ASML.AS, euros; CIK 937966), the hundred-and-seventy-ninth ticker, sits in `staging/retrospective/ASML` (2008-2013, 314 weekly dates, none refused).
+  ASML (ASML Holding N.V., Euronext Amsterdam: ASML, Yahoo ASML.AS, euros; CIK 937966), the hundred-and-seventy-ninth ticker, sits in `staging/retrospective/ASML` (2008-2017, 522 weekly dates, none refused).
   Facts only from its 20-Fs and results 6-Ks (a release counts from its dateline). U.S. GAAP diluted EPS throughout. FY2003, a loss, takes the years before it: history from FY2004, P/E window from 2004-01-01.
   Yahoo's 8:9 factor of 2007-10-01 (nine shares for eight and EUR 2.04 repaid) is undone in `build_asml.py` only (`price_series_fix`): ASML restated no EPS or price for it, and the closes of 2004-2008 then equal the 20-Fs' tables to the cent.
   No outlook gives EPS, so the last full year's stands (EUR 0.74 through 2009). BASE takes the next quarter's net sales as a level, else the year's as a growth rate, else the latest quarter's growth; a one-sided "above" gives no figure
@@ -6175,4 +6175,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010-2013 (209 dates): FY2009, a loss, leaves only itself, so €0.74 stands through 2010, then €2.33, 3.42 and 2.68. The 77-for-100 exchange of 2012-11-26 (€9.18 repaid) is undone like that of 2007
   (`later_price_series_fixes`): the 20-F restates no EPS or price. Outlooks of up to +281% on the year-ago quarter enter BASE uncapped. A year's sales figure beside a one-sided bound is used (Q4 2011).
   CHEAP 113, FAIR 55, RICH 41; BUY 168. A cap at +30% would move 64 classes, a two-year P/E window 110, the exchange left in 23. CLOUD: no 20-F has the word.
+  2014-2017 (208 dates): €2.34, 2.72, 3.21 and 3.44, U.S. GAAP as printed (no EPS without Cymer's or HMI's accounting is given). Every release gives the next quarter's sales as a level. The ten-year cut drops FY2004 from 2015-01-21.
+  Aims for 2020 (EUR 10 billion, more than EUR 8 a share), bookings and backlog are words. The purchase of HMI closes for the models on 2017-01-18, the first release to say so. The 20-F for 2016 prints early 2016's prices less the dividend: the closes stay as traded.
+  RICH 189, FAIR 17, CHEAP 2; AVOID on every date from 2014-06-06: the multiple (22 to 46 times the last full year's EPS) sets the class. A two-year P/E window would move 71 classes, the exchange of 2012 left in 31.
+  No 20-F has the words of ECOMMERCE, STREAMING or ENERGY_TRANSITION. gen_asml_2014.py, sens_asml_2014.py.
 <!-- ASML notes end -->
