@@ -1396,6 +1396,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <BA plant>
          # </BA plant>
          # <ETN plant>
+         "ETN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.004, sales_pct=-60.0, organic_pct=-60.0,
+                     organic_quote="PLANTED", markets_pct=-60.0, op_margin=-100.0, op_margin_bp=-10000.0, pt_margin=-100.0, pt_margin_bp=-12000.0, eps_q=0.01,
+                     eps_q_prior=10.0, eps_pct=-99.9, segments_note="PLANTED", items_note="PLANTED", integration_m=[9999.0, 9999.0], diluted_shares_m=1.0,
+                     net_debt_m=99999.0, net_debt_date="PLANTED", outlook="PLANTED", next_print="PLANTED",
+                     raw=dict(sales=4, sales_prior=10, cogs=6, cogs_prior=8, sga=1, sga_prior=1, rd=1, rd_prior=1, pt=-4, pt_prior=2, eps=0.01, eps_prior=10.0,
+                              organic_pct=-60.0)),
          # </ETN plant>
          # <RTX plant>
          # </RTX plant>
@@ -1784,6 +1790,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <BA guide plant>
                # </BA guide plant>
                # <ETN guide plant>
+               "ETN": dict(eps_guide=[0.01, 0.02], eps_note="PLANTED", op_eps_guide=[0.03, 0.04], markets=[-50, -40], outgrow_m=9999, outgrow_base_m=10.0,
+                           reported=[-60, -50], quote="PLANTED"),
                # </ETN guide plant>
                # <RTX guide plant>
                # </RTX guide plant>
@@ -8909,6 +8917,30 @@ try:
     # <BA firewall block>
     # </BA firewall block>
     # <ETN firewall block>
+    if TICKER == "ETN":    # absurd full-year actuals on the planted print, a later vintage whose every text and figure the models quote is planted,
+                           # later recasts of every year, later guides for every guided year and the cutoff's year and the next (a next-quarter
+                           # outlook for each quarter too), a later deal note, dividend, event and change of name (ETN 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        vt = dict(prev_fy_sales_growth=-60.0, prev_fy_op_margin=-50.0, prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED", tax_rate=0.99,
+                  tax_note="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED")
+        last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+                             "sales_growth": -60.0, "op_margin": -50.0, "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "tax_rate": 0.99,
+                             "tax_note": "PLANTED", "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED"}
+        v.update(vt, company="PLANTED", exchange="PLANTED", symbol="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED",
+                 fy_label="FY99", pe_window_start="2099-01-01", buyback_note="PLANTED",
+                 revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
+        for y in v0["eps_normalized"]:
+            f["recasts"].append({"published": later, "source": last["source"], "fy": int(y), "eps_normalized": 0.01, "revenue_usd_b": 0.01,
+                                 "diluted_shares_m": 1.0, "note": "PLANTED"})
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
+            for qq in (1, 2, 3, 4):
+                f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
+                                    "q_markets": {"quarter": f"Q{qq} FY{y % 100:02d}", "pct": [-50, -40]}})
+        f["notes"].append({"published": later, "source": last["source"], "topic": "deal", "text": "PLANTED", "quote": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED"})
+        f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     # </ETN firewall block>
     # <RTX firewall block>
     # </RTX firewall block>

@@ -1505,6 +1505,42 @@
     "note": "A coffee company Coca-Cola bought; EDGAR full-text search over CIK 21344 (The Coca-Cola Company), read 2026-12-23: the earliest filing naming it; no fact sheet of an existing series contains it"
    },
    {
+    "term": "Cooper Industries plc",
+    "first_seen": "2012-05-21",
+    "approx": true,
+    "note": "An electrical equipment maker Eaton agreed to buy; EDGAR full-text search over CIK 31277 (Eaton Corporation), read 2026-12-24: the earliest filing naming it; no fact sheet, builder, generator or template of an existing series contains it"
+   },
+   {
+    "term": "Eaton Corporation plc",
+    "first_seen": "2012-05-21",
+    "approx": true,
+    "note": "The holding company formed for that purchase; not before the 8-K of the agreement"
+   },
+   {
+    "term": "CopperLogic",
+    "first_seen": "2010-10-20",
+    "approx": true,
+    "note": "A business Eaton bought; EDGAR full-text search over CIK 31277 (Eaton Corporation), read 2026-12-24: the earliest filing naming it; no fact sheet, builder, generator or template of an existing series contains it"
+   },
+   {
+    "term": "Tripp Lite",
+    "first_seen": "2021-01-29",
+    "approx": true,
+    "note": "A power products maker Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it; no fact sheet, builder, generator or template of an existing series contains it"
+   },
+   {
+    "term": "Cobham Mission Systems",
+    "first_seen": "2021-02-01",
+    "approx": true,
+    "note": "An aerospace business Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it; no fact sheet, builder, generator or template of an existing series contains it"
+   },
+   {
+    "term": "Fibrebond",
+    "first_seen": "2025-05-02",
+    "approx": true,
+    "note": "A maker of power enclosures Eaton bought; EDGAR full-text search over CIK 1551182 (Eaton Corporation plc), read 2026-12-24: the earliest filing naming it; no fact sheet, builder, generator or template of an existing series contains it"
+   },
+   {
     "term": "Coca-Cola East Japan",
     "first_seen": "2013-07-16",
     "approx": true,
