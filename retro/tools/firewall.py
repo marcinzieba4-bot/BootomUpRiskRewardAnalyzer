@@ -9032,7 +9032,10 @@ try:
         yt = dict(tax_rate=0.99, tax_note="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED")
         last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
                              "op_margin": -50.0, "op_margin_note": "PLANTED", "pretax_margin": -50.0, "pretax_margin_note": "PLANTED",
-                             "sales_growth": -60.0, "normalization_note": "PLANTED", **yt}
+                             "sales_growth": -60.0, "normalization_note": "PLANTED", "shares_note": "PLANTED",      # (RTX 2010-2013) the later fields too
+                             "restates": {str(y): {"eps": 0.01, "revenue_usd_b": 0.01, "note": "PLANTED"} for y in range(y0 - 9, y0 + 1)}, **yt}
+        last.update(carrier_name="PLANTED", shares_from={"source": last["source"], "quarter": "PLANTED"})
+        v.update(revenue_note="PLANTED", cloud_reading="PLANTED")
         v.update(yt, company="PLANTED", exchange="PLANTED", symbol="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED",
                  fy_label="FY99", doc="PLANTED", shares_note="PLANTED", prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED",
                  check_pretax_margin=-50.0, check_pretax_note="PLANTED", prev_fy_sales_growth=-60.0, dividend_annual=9.99, dividend_note="PLANTED",

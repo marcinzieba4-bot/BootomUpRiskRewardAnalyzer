@@ -104028,7 +104028,7 @@ stated only as operating earnings, with charges in dollars.
 
 <!-- end of ETN -->
 
-## RTX (United Technologies Corporation, later Raytheon Technologies Corporation and RTX Corporation): the hundred-and-sixtieth ticker, in staging, 2008-2009
+## RTX (United Technologies Corporation, later Raytheon Technologies Corporation and RTX Corporation): the hundred-and-sixtieth ticker, in staging, 2008-2013
 
 In this range the company is **United Technologies Corporation, NYSE: UTX** (CIK 101829). RTX is only the series key and Yahoo's symbol for the listing: it names the folder, the
 files and the `TICKER` constant (the MRSH precedent), and no report prints it. The series has its own fact sheet (`retro/facts/RTX.json`), generator
@@ -104159,6 +104159,124 @@ each. The first run stopped the build: the builder's own check of the split reco
 **For the next range (2010-2013).** Append to `SRC`, `PRINTS`, `GUIDES`, `TEN_K` and the vintages, in a second generator that loads this sheet or in this one. Start with the Q4 2009 release (2010-01-27, 07:39 ET) and the FY2009 10-K (2010-02-11), then move
 `STOP`. Watch for: 2008 and 2007 restated for the 2009 standards; 1999 leaving the ten years with the FY2009 figures (BULL and XBULL lose their trough); discontinued operations and the segments joined in 2011; "net income attributable to common shareowners"; the themes live from 2012.
 Yahoo's one later factor belongs to the 2018-2021 session: `YAHOO_FACTORS` holds it, and the builder must split it into its two distributions there.
+
+The hindsight results are in `staging/retrospective/RTX/FINDINGS.md`: hypotheses, never inputs.
+
+### RTX 2010-2013: 209 dates, revenues become net sales, 2011 recast by an 8-K, Carrier inside a larger segment, two guides outside the releases, CLOUD out of scope
+
+The company is still **United Technologies Corporation, NYSE: UTX**, on every date. 209 weekly dates, 2010-01-08 to 2013-12-31, none refused, on the same fact sheet, builder, engine, thresholds and method (r2). Every fact and
+model of 2008-2009 is unchanged. Built on 2026-12-24 without opening the 2008-2009 outcomes, `SERIES.md` or `FINDINGS.md`.
+
+```bash
+python3 -I retro/generators/rtx/gen_rtx_2010.py DIR       # runs gen_rtx.py inside, asserts its facts unchanged, writes retro/facts/RTX.json (the docstring lists the downloads)
+python3 -I retro/tools/verbatim.py DIR/checklist.json     # 928/928
+python3 retro/build_rtx.py --weekly 2010-01-01 2013-12-31 # 209 dates
+python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RTX/201*/ --no-index
+python3 retro/generators/rtx/controls_rtx.py --start 2009-11-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31
+python3 retro/generators/rtx/sens_rtx_2010.py SCRATCH
+for c in 2010-01-01 2010-01-27 2010-02-11 2010-04-21 2010-04-26 2010-07-21 2010-10-20 2011-01-26 2011-02-10 2011-04-20 2011-04-25 2011-07-20 2011-09-23 2011-10-19 2012-01-25 \
+         2012-02-09 2012-03-16 2012-04-24 2012-05-01 2012-07-26 2012-07-31 2012-10-23 2012-10-26 2012-10-30 2013-01-23 2013-02-07 2013-04-23 2013-07-23 2013-10-22 2014-01-01; do
+  python3 retro/tools/firewall.py $c RTX; done            # one at a time
+```
+
+Do not run `gen_rtx.py` by itself any more: it writes the 2008-2009 sheet.
+
+**Filings read**, in scripted excerpts: the sixteen earnings releases of Q4 2009 to Q3 2013; the FY2009 to FY2012 10-Ks (exhibit 13, with the business and risk-factor sentences of the 10-K itself); the twelve 10-Qs, searched for guides,
+dividends and share counts; the 31 other 8-Ks, read by item. Two of those give guided figures: 2011-09-22 (the Goodrich agreement) and 2012-03-15 (its financing). **Not read:** the rest of the 10-Qs, the proxy statements, the investor meetings
+of December and March beyond what those 8-Ks print, and the conference call attached to the 8-K of 2011-09-22 beyond a search for guided figures (it gives none for a year's total).
+
+**Prices.** The FY2009 to FY2012 annual reports print each quarter's high and low for 2008-2012: all 2,015 comparisons of a daily close with the printed range fall inside it, and the 64 highs and lows agree within 1.2%.
+
+**Dates.** Every release was accepted before the open. Four filings came after the close and count from the next trading day: the 8-Ks of 2011-09-22 (from 09-23) and 2012-03-15 (from 03-16), and the 10-Qs of Q1 and Q2 2012 (from 05-01 and 07-31).
+
+**Encodings (decided before any model of the range was built).**
+
+- **EPS** keeps the section's rule: diluted, continuing operations, as reported, each year from the latest filing public on the date.
+  - 2009 $4.12, 2010 $4.74 and 2011 $5.49. **The 8-K of 2012-03-15 prints 2011 revised for discontinued operations ($5.30), so it is a vintage of its own from 03-16.** The Q4 2012 release prints $5.33 for 2011
+    (another business had moved out by then), and the FY2012 10-K restates 2008-2011 to $4.74, $4.00, $4.55 and $5.33, with 2012 at $5.35.
+  - No year is excluded. Each year's one-off items, from its own Q4 release or 10-K, leave EPS at 0.90 to 1.00 times the figure without them.
+  - **1999's $0.825 leaves with the Q4 2009 release**, as the 2008-2009 session expected. BULL falls from 22%/yr to 10%, XBULL from 48% to 18.5% (2003 to 2005, and the same again 2004 to 2006). **2009 replaces it as the trough: its -16% sets BEAR on every date from 2010-01-28.**
+- **Revenues.** The releases to October 2010 count other income in revenues; from Q4 2010 the line is net sales. Each year comes from the latest filing that reports it, so the history has two seams (other income to 2005, disposals to 2007).
+- **A Q4 release that prints the year before on a new basis restates it until the 10-K** (`restates`, the HON encoding): 2008 and 2009 revenues, 2011 EPS and revenues. It moves no class.
+- **Current-year EPS and revenues:**
+
+  | Year | EPS guide | Revenue guide |
+  |---|---|---|
+  | 2010 | $4.40-4.65 (2010-01-27), $4.50-4.65 (04-21), $4.60-4.70 (07-21), $4.70 (10-20) | none to 04-20; $54-55B (04-21), $54B (07-21) |
+  | 2011 | $5.05-5.35 (2011-01-26), $5.25-5.40 (04-20), $5.35-5.45 (07-20, again 09-23), $5.47 (10-19) | $56-57B, $57B (04-20), $58B (07-20) |
+  | 2012 | $5.80-6.00 (2012-01-25), $5.30-5.50 (03-16), $5.25-5.35 (07-26) | $59-60B, $61-62B (03-16), $58-59B (07-26), $58B (10-23) |
+  | 2013 | $5.85-6.15 (2013-01-23), $6.00-6.15 (07-23), $6.10-6.15 (10-22) | $64-65B, $64B (07-23), $63B (10-22) |
+
+  - **Goodrich.** The January 2012 guide is the company's base business "excluding the pending Goodrich transaction", used as published. From 03-16 the guide includes it, on continuing operations. BASE then reads the purchased sales as growth (+11.4%/yr, against +3.5% the week before),
+    and carries them two years on; the 2013 guide does it again (+13%), because Goodrich closed on 2012-07-26 and 2012 holds five months of it. No filing guides total sales without it, so the figures stand as published.
+  - From 2010-01-28 to 04-16 there is no revenue figure, so Q4 2009's -4.5% stands. The FY2009 10-K's "flat to slight organic revenue growth" is words. The organic ranges of the next two 10-Ks (3-5%, 2-4%) leave out currency and purchases, so the releases' dollar figures stand.
+  - The Q1 2011 release raises $5.20-5.35 "previously", but the last filed range was $5.05-5.35. No filing gives the step between, so it is not used.
+- **Signals** keep their weights and frozen thresholds. **Carrier stops being a segment of its own in 2012:** from the Q1 2012 release the first signal is UTC Climate, Controls & Security, which joins Carrier (63% of its 2011 sales) with UTC Fire & Security, on Carrier's thresholds and
+  against the year-ago quarter as the same release shows it. The signal carries the segment's name from then on. Its sales fell in all seven releases, first through the businesses the company was selling.
+- **Share counts.** The four 2012 releases print none. The EPS check takes the latest quarter's count public by then, and 2012 joins the share history with the 10-K.
+- **Dividends,** each from the first filing that states it: $0.425 a quarter (2010-04-26), $0.48 (2011-04-25), $0.535 (2012-07-31), $0.59 (2013-10-22).
+- **Kind CYCLICAL, risk 2:** all four 10-Ks repeat "which are cyclical in nature" (42%, 43%, 42% and 49% of sales). **CLOUD, live from 2012-10-30, is out of scope:** the FY2011 and FY2012 10-Ks never mention cloud.
+- The sentence on orders is now each release's first one on orders, no longer picked by hand.
+
+**Results: RICH 98, FAIR 56, CHEAP 55.** ACCUMULATE on 75 dates, WATCHLIST on 59, BUY on 45, AVOID on 30.
+
+| Dates | Print | EPS | Price | P/E (percentile) | Median | Against the EPP floor | BASE | Class |
+|---|---|---|---|---|---|---|---|---|
+| 2010-01-08 to 01-22 (3) | Q3 2009 | $4.10 | $69-72 | 16.8-17.6x (60-75) | 16.4x | +30% to +35% | -9.1% | RICH |
+| 2010-01-28 to 04-16 (12) | Q4 2009 | $4.525 | $66-74 | 14.5-16.4x (21-50) | 16.4x | +12% to +22% | -3.5% | RICH |
+| 2010-04-22 to 07-16 (13) | Q1 2010 | $4.575 | $64-76 | 14.1-16.7x (16-58) | 16.3-16.4x | +2% to +19% | +3.9% | RICH 11, FAIR 1, CHEAP 1 |
+| 2010-07-22 to 10-15 (13) | Q2 2010 | $4.65 | $67-74 | 14.3-15.9x (19-44) | 16.2-16.3x | +10% to +23% | +3.0% | FAIR 10, CHEAP 3 |
+| 2010-10-21 to 2011-01-21 (14) | Q3 2010 | $4.70 | $75-80 | 15.9-17.1x (45-71) | 16.2x | +22% to +40% | +3.0% | RICH |
+| 2011-01-27 to 04-15 (12) | Q4 2010 | $5.20 | $80-85 | 15.4-16.4x (38-59) | 16.1x | +19% to +26% | +5.0% | RICH 11, FAIR 1 |
+| 2011-04-21 to 07-15 (13) | Q1 2011 | $5.325 | $83-90 | 15.5-17.0x (40-74) | 16.0x | +19% to +31% | +5.9% | FAIR 11, RICH 2 |
+| 2011-07-21 to 10-14 (13) | Q2 2011 | $5.40 | $67-88 | 12.5-16.3x (7-59) | 15.9-16.0x | 0% to +26% | +7.8% | CHEAP 11, FAIR 2 |
+| 2011-10-20 to 2012-01-20 (14) | Q3 2011 | $5.47 | $71-80 | 13.0-14.6x (10-26) | 15.8-15.9x | 0% to +12% | +7.8% | CHEAP |
+| 2012-01-26 to 03-09 (7) | Q4 2011 | $5.90 | $77-85 | 13.1-14.3x (11-25) | 15.7-15.8x | +9% to +19% | +3.5% | CHEAP |
+| 2012-03-16 to 04-20 (6) | Q4 2011 | $5.40 | $80-85 | 14.8-15.8x (30-50) | 15.8x | +14% to +22% | +11.4% | FAIR 4, RICH 2 |
+| 2012-04-25 to 07-20 (13) | Q1 2012 | $5.40 | $72-80 | 13.3-14.8x (12-31) | 15.7-15.8x | +3% to +14% | +11.4% | CHEAP 11, FAIR 2 |
+| 2012-07-27 to 10-19 (13) | Q2 2012 | $5.30 | $74-82 | 14.0-15.6x (20-47) | 15.7x | +8% to +20% | +6.1% | FAIR 7, CHEAP 3, RICH 3 |
+| 2012-10-24 to 2013-01-18 (13) | Q3 2012 | $5.30 | $75-87 | 14.2-16.4x (22-66) | 15.7x | +9% to +26% | +5.2% | RICH 10, CHEAP 2, FAIR 1 |
+| 2013-01-24 to 04-19 (13) | Q4 2012 | $6.00 | $89-96 | 14.8-15.9x (33-53) | 15.7-15.8x | +14% to +23% | +13% | FAIR 8, CHEAP 3, RICH 2 |
+| 2013-04-24 to 07-19 (13) | Q1 2013 | $6.00 | $92-102 | 15.3-17.1x (38-78) | 15.8x | +18% to +31% | +12.9% | FAIR 9, RICH 4 |
+| 2013-07-24 to 10-18 (13) | Q2 2013 | $6.075 | $100-110 | 16.5-18.0x (66-93) | 15.8x | +27% to +39% | +12.1% | RICH |
+| 2013-10-23 to 12-31 (11) | Q3 2013 | $6.125 | $106-114 | 17.4-18.6x (84-99) | 15.8x | +34% to +43% | +10.4% | RICH |
+
+- The class follows the multiple: the median stays between 15.7x and 16.4x, and the stock crosses it in both directions.
+- The March 2012 step is a change of basis: EPS falls from $5.90 to $5.40 in one week because the guide takes in Goodrich's costs and drops the businesses for sale. The class goes from CHEAP to RICH at a price $2 higher.
+- Class and tier disagree less than in 2009: three RICH dates still read BUY (January 2010, on 1999's trough), none after.
+- All eight robustness variants agree on 86 dates, two classes show on 78 and all three on 45: those are not calls.
+
+How far each call moves the classes (`sens_rtx_2010.py`; no outcome consulted):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| every data signal at BEAR / at XBULL | 110 / 124 | 0 / 0 |
+| a three-year P/E window / a five-year one | 88 / 81 | 144 / 140 |
+| no EPS guide: the last full year's EPS | 79 | 132 |
+| 2009 without its charges net of gains ($0.46 added back) | 48 | 129 |
+| no revenue guide: the latest quarter's growth | 43 | 22 |
+| no net buyback | 14 | 6 |
+| the first signal neutral once Carrier is part of a larger segment | 9 | 0 |
+| no vintage from the 8-K of 2012-03-15 (its guide on the FY2011 10-K's 2011) | 9 | 2 |
+| the base-business guide kept to the Q1 2012 release | 6 | 6 |
+| 0.5% growth for early 2010; $5.20-5.35 for 2011 from mid-March 2011; no year restated by a Q4 release | 0 each | 0 each |
+
+**Validation.** `retro_tool run` passes on all 209 dates with no warning. Verbatim 928/928. The generator asserts what it did for 2008-2009, and that the growth the filings attach to each EPS range fits the last full year's EPS, that the 8-K's first quarter of 2011 equals the Q1 2012
+release's year-ago quarter, and that each Q4 release's restated year equals the 10-K's. Controls: 90, none changes an earlier date, none inert. `leak_scan --show 9999`: 2 hits in 115,054 pairs, both read: the vintages' common sentence on the EPS basis, no fact; positive control 209 of 209.
+`forward_refs`: 0 in 77 facts. `selftext`: 2 misses, both the unit "USD". Models of each vintage were read by eye.
+
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time). At all 30 cutoffs above 0 files changed and 0 models hold planted text, with 105 models before the first and 314 before the last. The plants now
+cover the new fields (`carrier_name`, `shares_from`, `restates`, `revenue_note`, `cloud_reading`). Positive controls: a print planted on 2012-06-05 reaches 2012-06-08 and not 2012-06-01, and the same print citing a source dated after AS_OF is refused.
+
+**Judgement calls that could carry hindsight.** The session knew that Goodrich closed, that the shares fell in August 2011 and rose through 2013.
+- The signals, as in 2008-2009 (110 classes at BEAR, 124 at XBULL): most classes of this range rest on them.
+- 2009 as reported (48 classes). The company gives the $0.46 and no EPS without it; 2008-2009 used the same rule.
+- The guides with Goodrich in them read as growth, and the base-business guide used until the 8-K (6).
+- UTC Climate, Controls & Security on Carrier's thresholds (9 at neutral). The rule is the one segment that holds Carrier.
+- The 8-K of 2012-03-15 as a vintage (9).
+
+**For the next range (2014-2017).** Start with the Q4 2013 release (2014-01-22, 07:24 ET) and the FY2013 10-K (2014-02-06), then move `STOP`. Write its generator on top of `gen_rtx_2010.py` the way that one sits on `gen_rtx.py`. The recast years 2008-2011 carry $4.00 for 2009, the trough until the FY2018 figures. 2004
+leaves the ten years with the FY2014 figures and takes XBULL's run (2004 to 2006) with it. Check in the filings: the segment of Otis and Carrier (an 8-K of 2013-09-26 names an organization, and says both keep reporting separately), disposals and restated years, new accounting standards, and the themes live from 2015.
 
 The hindsight results are in `staging/retrospective/RTX/FINDINGS.md`: hypotheses, never inputs.
 
