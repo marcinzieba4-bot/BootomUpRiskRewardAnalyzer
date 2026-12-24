@@ -5551,6 +5551,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018-2021: 209 dates, all RICH, none refused. FY2017 (EUR 0.62) passes the one-off test by EUR 14M (1 class, 73 tiers). Services is discontinued from the FY2018 results:
   FY2018 is a loss until the FY2019 accounts (2020-03-05) first print EPS from continuing operations, EUR 0.61; FY2019 (Ausol) and FY2020 (a loss) stay out. FY2014 and FY2017 keep
   the group's EPS, a seam. Q4 2018 uses the whole year. FY2016's exclusion moves 18 classes here. Run `gen_fer_2018.py` after the other two. Next: FY2021, then the change of parent in 2023.
+  2022-2026: 259 dates to 2026-12-18, none refused: RICH 220, FAIR 22, CHEAP 17 (all in 2026); the last is FAIR, WATCHLIST. The parent is Ferrovial SE from 2023-06-16 (one share for one, the
+  CNMV's nif N0119863I) and Ferrovial N.V. from 2026-04-30; each model prints its date's name. FY2021 (I-66) and FY2024 (Heathrow) are out; FY2022 (EUR 0.32, then 0.16 as restated), FY2023
+  (0.60; the SEC filings print 0.44: 28 classes) and FY2025 (1.21; 34 classes) are in. FY2017's EUR 14M margin moves 89 classes here. Yahoo's dividend of 2023-07-05 is net of tax (0.244
+  for 0.2871). Run `gen_fer_2022.py` last. The range is closed: the next print is FY2026, February 2027, with an impairment of about EUR 330M announced on New Terminal One.
 <!-- FER notes end -->
 <!-- EMR notes start -->
   EMR (in progress)
