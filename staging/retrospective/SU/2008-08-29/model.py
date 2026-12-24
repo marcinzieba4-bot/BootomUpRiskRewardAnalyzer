@@ -102,8 +102,8 @@ SOURCES = [
     },
     {
         "id": "SU18",
-        "published": "2008-08-01",
-        "filed": "released 2008-08-01 before 09:39 Paris time, public by that day's Paris close",
+        "published": "2008-08-04",
+        "filed": "release of 2008-08-01, a Friday, no hour given, so dated the next trading day",
         "title": "Schneider Electric first-half 2008 results release",
         "url": "https://www.bnains.org/",
         "supports": "H1 2008 results, Q2 2008 sales, 2008 objectives"
@@ -153,7 +153,7 @@ CONS_DIVIDEND = 3.30   # the dividend for 2007 proposed to the shareholders (doc
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'EBITA margin change'
 
-# ── FACTS: latest print (SU18, published 2008-08-01) and FY08 guide ──
+# ── FACTS: latest print (SU18, published 2008-08-04) and FY08 guide ──
 LATEST          = {'quarter': 'Q2 2008', 'release': 'Aug 1, first-half results', 'sales_b': 4.635, 'sales_pct': 6.3, 'org_pct': 11.6, 'period': 'H1 2008', 'ebita_margin': 15.05, 'ebita_margin_bp': 81.0, 'eps': 3.56, 'eps_prior': 3.16, 'eps_pct': 12.7, 'cf_m': 1199.0, 'cf_prior_m': 1032.8, 'cf_pct': 16.1}
 PREV_SALES      = (10.7, 'Q1 2008')
 EPP_TODAY_EPS   = 6.7   # FY2008E: no EPS objective, FY07's €6.70 stands

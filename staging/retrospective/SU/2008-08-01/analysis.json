@@ -21,7 +21,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "electrical distribution, automation and control, critical power and cooling, sold worldwide to builders, industry, utilities and data centres; the company says it sells in 'marchés mondiaux, concurrentiels et cycliques' (translation: worldwide, competitive and cyclical markets; document de référence 2007, risk factors); no disruption theme in the registry is live for an electrical-equipment company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.32x; -23% to EPP floor; model-vs-market gap +1.53; conservative 2yr +77%.",
+  "quality_note": "electrical distribution, automation and control, critical power and cooling, sold worldwide to builders, industry, utilities and data centres; the company says it sells in 'marchés mondiaux, concurrentiels et cycliques' (translation: worldwide, competitive and cyclical markets; document de référence 2007, risk factors); no disruption theme in the registry is live for an electrical-equipment company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.32x; -23% to EPP floor; model-vs-market gap +1.13; conservative 2yr +67%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -32,13 +32,13 @@
   "epp": 87.1,
   "epp_gap_pct": -23.3,
   "epp_adj": 0.2,
-  "proxy_composite": 2.65,
-  "sca": 0.226,
-  "adj_composite": 3.076,
-  "market_composite": 1.55,
-  "adj_gap": 1.53,
+  "proxy_composite": 2.35,
+  "sca": 0.15,
+  "adj_composite": 2.7,
+  "market_composite": 1.57,
+  "adj_gap": 1.13,
   "valuation": "UNDERVALUED",
-  "cons_return_2yr": 77.1,
+  "cons_return_2yr": 66.9,
   "scenarios": {
    "BEAR": {
     "eps": 1.95,
@@ -47,10 +47,10 @@
     "desc": "EPS -46.0%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct"
    },
    "BASE": {
-    "eps": 7.72,
+    "eps": 7.26,
     "pe": 15.5,
-    "price": 120,
-    "desc": "EPS +7.4%/yr (Q2 organic sales + margin + buyback); P/E at its 8.6-yr median"
+    "price": 113,
+    "desc": "EPS +4.1%/yr (FY08 organic objective + margin + buyback); P/E at its 8.6-yr median"
    },
    "BULL": {
     "eps": 8.25,
@@ -71,87 +71,87 @@
    "variant": "Main case",
    "ratio_b": 0.32,
    "epp_gap_pct": -23.3,
-   "adj_gap": 1.53,
+   "adj_gap": 1.13,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 77.1,
+   "cons_return_2yr": 66.9,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.23,
    "epp_gap_pct": -23.3,
-   "adj_gap": 1.75,
+   "adj_gap": 1.35,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 77.1,
+   "cons_return_2yr": 66.9,
    "price_state": "CHEAP"
   },
   {
    "variant": "Multiples one band cheaper (p5/p25/med/p75)",
    "ratio_b": 0.72,
    "epp_gap_pct": -23.3,
-   "adj_gap": 1.35,
+   "adj_gap": 0.93,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 77.1,
+   "cons_return_2yr": 66.9,
    "price_state": "CHEAP"
   },
   {
    "variant": "Scenario EPS +1.5pp/yr",
    "ratio_b": 0.3,
    "epp_gap_pct": -23.3,
-   "adj_gap": 1.56,
+   "adj_gap": 1.15,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 77.1,
+   "cons_return_2yr": 66.9,
    "price_state": "CHEAP"
   },
   {
    "variant": "Scenario EPS -1.5pp/yr",
    "ratio_b": 0.35,
    "epp_gap_pct": -23.3,
-   "adj_gap": 1.5,
+   "adj_gap": 1.1,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 77.1,
+   "cons_return_2yr": 66.9,
    "price_state": "CHEAP"
   },
   {
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 0.32,
    "epp_gap_pct": -23.3,
-   "adj_gap": 1.83,
+   "adj_gap": 1.43,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 77.1,
+   "cons_return_2yr": 66.9,
    "price_state": "CHEAP"
   },
   {
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 0.32,
    "epp_gap_pct": -37.6,
-   "adj_gap": 1.53,
+   "adj_gap": 1.13,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 77.1,
+   "cons_return_2yr": 66.9,
    "price_state": "CHEAP"
   },
   {
    "variant": "Hurdle 10%/yr instead of 15%",
    "ratio_b": 0.32,
    "epp_gap_pct": -23.3,
-   "adj_gap": 1.61,
+   "adj_gap": 1.2,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
-   "cons_return_2yr": 77.1,
+   "cons_return_2yr": 66.9,
    "price_state": "CHEAP"
   }
  ],
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "SU (retrospective, 2008-08-01) ◉ BUY — Ratio B 0.32x (62.6% downside to Bear €25 / +193.2% upside to Bull €196) | Adj composite 3.08 vs market 1.55: gap +1.53 [UNDERVALUED] | -23% above the EPP floor €87 (13x FY08E €6.70) | Conservative 2-yr case: +77.1% total (+38.5%/yr) | At 10.0x FY08E the 15% hurdle price €88 sits at or below the BASE case; sales +6.3% in Q2 2008, forward revenues +11.6% (no FY08 sales objective as a range or figure, Q2 2008 organic sales growth); no disruption theme has dated evidence.",
+ "summary": "SU (retrospective, 2008-08-01) ◉ BUY — Ratio B 0.32x (62.6% downside to Bear €25 / +193.2% upside to Bull €196) | Adj composite 2.70 vs market 1.57: gap +1.13 [UNDERVALUED] | -23% above the EPP floor €87 (13x FY08E €6.70) | Conservative 2-yr case: +66.9% total (+33.4%/yr) | At 10.0x FY08E the 15% hurdle price €88 sits at or below the BASE case; sales +10.7% in Q1 2008, forward revenues +6-8% (FY08 organic sales objective (annual results release 2007)); no disruption theme has dated evidence.",
  "sources": [
   {
    "id": "SU16",
@@ -232,14 +232,6 @@
    "title": "Schneider Electric quarterly sales (BALO of 2008-05-12)",
    "url": "https://www.journal-officiel.gouv.fr/pages/balo/",
    "supports": "Q1 2008 and Q1 2007 sales"
-  },
-  {
-   "id": "SU18",
-   "published": "2008-08-01",
-   "filed": "released 2008-08-01 before 09:39 Paris time, public by that day's Paris close",
-   "title": "Schneider Electric first-half 2008 results release",
-   "url": "https://www.bnains.org/",
-   "supports": "H1 2008 results, Q2 2008 sales, 2008 objectives"
   },
   {
    "id": "W0",

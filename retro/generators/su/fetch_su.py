@@ -12,7 +12,6 @@ Schneider Electric files nothing with the SEC. A generic client name, no contact
   - www.se.com (/assets/ is open): the company's own annual report 2006;
   - www.bnains.org (closes nothing): an archive of the company's own PDFs, for documents older than the register;
   - www.automation.com (closes nothing): the company's English releases of October 2007 and January 2008, with their datelines;
-  - www.tradingsat.com (open to this client): dated news items, for a release's day and hour only, never for a figure.
 URLS below is the whole list. Later ranges append to it.
 """
 import html
@@ -27,7 +26,6 @@ UA = {"User-Agent": "retro-research/1.0"}
 REG = "https://echanges.dila.gouv.fr/OPENDATA/AMF/"
 BNAINS = "https://www.bnains.org/archives/communiques/Schneider_Electric/"
 BALO = "https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/"
-TS = "https://www.tradingsat.com/schneider-electric-FR0000121972/actualites/schneider-electric-"
 URLS = {
     # annual documents
     "rd1999": BNAINS + "20000327_Document_de_reference_1999_Schneider_Electric.pdf",
@@ -59,13 +57,18 @@ URLS = {
     "FCECO014070_20091202": REG + "ECO/2009/12/FCECO014070_20091202.pdf",
     # the official gazette: quarterly sales and the half-year accounts of 2007
     **{n: f"{BALO}{n[:4]}/{n[4:8]}/{n}.pdf" for n in ("200708150713127", "200711120717018", "200802110801019", "200805120805796", "200808060811368")},
+    # 2010-2013: results and sales releases (the company's English text), accounts, annual documents, other releases
+    **{f"FC{t}_{d}": f"{REG}{t[:3]}/{d[:4]}/{d[4:6]}/FC{t}_{d}.pdf" for t, d in (x.split("_") for x in """
+        ECO014543_20100120 ECO014886_20100218 ECO014890_20100218 ECO015655_20100421 ECO016373_20100528 ECO016490_20100607 ECO017154_20100730
+        ECO017156_20100730 ECO018098_20101020 ECO019517_20110217 ECO019519_20110217 ECO020375_20110420 ECO021165_20110601 ECO021892_20110729
+        ECO021890_20110729 ECO022210_20110831 ECO022802_20111020 ECO024088_20120222 ECO024090_20120222 ECO024848_20120420 ECO026852_20120801 ECO026861_20120801
+        ECO027670_20121025 ECO028851_20130221 ECO028849_20130221 ECO029561_20130423 ECO030799_20130731 ECO030801_20130731 ECO030806_20130731
+        ECO031597_20131025 MAN095858_20100427 MAN145938_20110510 MAN132403_20120518""".split())},
+    "rd2012": BNAINS + "20130321_Document_de_reference_2012_Schneider_Electric.pdf",
 }
 PAGES = {
     "am_20071023": "https://www.automation.com/article/schneider-electric-sales-up-in-third-quarter",
     "am_20080122": "https://www.automation.com/article/schneider-reports-record-growth-in-2007",
-    "ts_20080421": TS + "croissance-organique-des-ventes-de-11-364033.html",
-    "ts_20080801": TS + "releve-son-objectif-de-croissance-351222.html",
-    "ts_20090731": TS + "schneider-electric-confirme-son-objectif-de-marge-313315.html",
 }
 
 

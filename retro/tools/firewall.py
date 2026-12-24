@@ -9093,7 +9093,7 @@ try:
     if TICKER == "SU":     # absurd full-year actuals on a later Q4 print for the year after the latest vintage (or annual results) before CUTOFF; a
                            # later vintage whose every figure and text is planted; later objectives, one with an organic sales range and an EBITA
                            # margin and one with their minimums, for every year guided and the cutoff's and next; a later dividend, a later dated note
-                           # of each kind, a later event and distribution (SU 2008-2009)
+                           # of each kind, a later event and distribution (SU 2008-2009), later split and CLOUD reading (SU 2010-2013)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max({int(y) for y in v0["eps_normalized"]} | {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}) + 1
         acts = dict(prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED", profit_name="PLANTED", prev_fy_net_margin=-50.0, prev_fy_sales_growth=-60.0,
@@ -9113,11 +9113,14 @@ try:
             f["guides"].append({**g, "org_pct": [90.0, 95.0], "margin_pct": [90.0, 90.0], "margin_base": 1.0, "margin_base_note": "PLANTED",
                                 "margin_base_source": last["source"]})
             f["guides"].append({**g, "org_bound": 90.0, "margin_bound": 90.0})
-        for k in ("apc", "impairment", "scrip", "areva"):
+        for k in ("apc", "impairment", "scrip", "areva", "telvent", "invensys"):
             f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
         for k in ("events", "distributions"):
             f[k].append({"published": later, "effective": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
+        # (SU 2010-2013) a later split and a later CLOUD reading
+        f["splits"].append({"published": later, "source": last["source"], "effective": later, "ratio": 10, "label": "PLANTED", "note": "PLANTED"})
+        f["theme_reads"].append({"theme": "CLOUD", "published": later, "source": last["source"], "applies": True, "text": "PLANTED", "searched": "PLANTED"})
     # </SU firewall block>
     # <AIR firewall block>
     if TICKER == "AIR":    # (retro/README.md, "AIR") a later Q4 print with absurd full-year actuals for the year after the latest one before CUTOFF; a later
