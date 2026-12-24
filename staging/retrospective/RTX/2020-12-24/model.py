@@ -93,11 +93,91 @@ SOURCES = [
         "supports": "the distributions of Carrier and Otis: ratios, record date and effective time"
     },
     {
+        "id": "UT96",
+        "published": "2020-02-06",
+        "filed": "accepted 2020-02-06 06:55 ET, before the open",
+        "title": "United Technologies Corporation, FY2019 Form 10-K (annual report, exhibit 13) (accession 0000101829-20-000013)",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182920000013/utx-20191231_d2.htm",
+        "supports": "the FY2019 history vintage: 2015-2019"
+    },
+    {
+        "id": "UT90",
+        "published": "2019-02-07",
+        "filed": "accepted 2019-02-07 06:40 ET, before the open",
+        "title": "United Technologies Corporation, FY2018 Form 10-K (annual report, exhibit 13) (accession 0000101829-19-000007)",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182919000007/a2018-12x31form10xk.htm",
+        "supports": "the FY2018 history vintage: 2014-2018"
+    },
+    {
+        "id": "UT82",
+        "published": "2018-02-09",
+        "filed": "accepted 2018-02-08 19:27 ET, after the close: counted from the next trading day",
+        "title": "United Technologies Corporation, FY2017 Form 10-K (annual report, exhibit 13) (accession 0000101829-18-000005)",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182918000005/a2017-12x31form10xk.htm",
+        "supports": "the FY2017 history vintage: 2013-2017"
+    },
+    {
+        "id": "UT75",
+        "published": "2017-02-09",
+        "filed": "accepted 2017-02-09 06:31 ET, before the open",
+        "title": "United Technologies Corporation, FY2016 Form 10-K (annual report, exhibit 13) (accession 0000101829-17-000007)",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182917000007/a2016-12x31form10xk.htm",
+        "supports": "the FY2016 history vintage: 2012-2016"
+    },
+    {
+        "id": "UT67",
+        "published": "2016-02-11",
+        "filed": "accepted 2016-02-11 06:43 ET, before the open",
+        "title": "United Technologies Corporation, FY2015 Form 10-K (annual report, exhibit 13) (accession 0000101829-16-000050)",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182916000050/a2015-12x31form10xk.htm",
+        "supports": "the FY2015 history vintage: 2011-2015 without Sikorsky"
+    },
+    {
+        "id": "UT58",
+        "published": "2015-02-05",
+        "filed": "accepted 2015-02-05 06:57 ET, before the open",
+        "title": "United Technologies Corporation, FY2014 Form 10-K (annual report, exhibit 13) (accession 0000101829-15-000005)",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182915000005/a2014-12x31form10xk.htm",
+        "supports": "the FY2014 history vintage: 2010-2014"
+    },
+    {
+        "id": "UT89",
+        "published": "2019-01-23",
+        "filed": "accepted 2019-01-23 07:10 ET, before the open",
+        "title": "United Technologies Corporation, Q4 and full-year 2018 results (8-K exhibit 99) (accession 0000101829-19-000002)",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182919000002/a2018-12x318xker.htm",
+        "supports": "the Q4 2018 print, the 2018 figures and the 2019 guide"
+    },
+    {
+        "id": "UT81",
+        "published": "2018-01-24",
+        "filed": "accepted 2018-01-24 06:18 ET, before the open",
+        "title": "United Technologies Corporation, Q4 and full-year 2017 results (8-K exhibit 99) (accession 0000101829-18-000002)",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182918000002/a2017-12x318xker.htm",
+        "supports": "the Q4 2017 print, the 2017 figures and the 2018 guide"
+    },
+    {
+        "id": "UT74",
+        "published": "2017-01-25",
+        "filed": "accepted 2017-01-25 07:10 ET, before the open",
+        "title": "United Technologies Corporation, Q4 and full-year 2016 results (8-K exhibit 99) (accession 0000101829-17-000002)",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182917000002/a2016-12x318xken.htm",
+        "supports": "the Q4 2016 print, the 2016 figures and the 2017 guide"
+    },
+    {
+        "id": "UT66",
+        "published": "2016-01-27",
+        "filed": "accepted 2016-01-27 07:28 ET, before the open",
+        "title": "United Technologies Corporation, Q4 and full-year 2015 results (8-K exhibit 99) (accession 0000101829-16-000044)",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182916000044/a2015-12x318xker.htm",
+        "supports": "the Q4 2015 print, adjusted EPS for 2015 and 2014, and the 2016 guide"
+    },
+    {
         "id": "Y0",
         "published": "2020-12-24",
         "title": "Yahoo Finance daily prices, Raytheon Technologies Corporation common stock (NYSE: RTX) and S&P 500, truncated at AS_OF",
         "url": "https://finance.yahoo.com",
-        "supports": "close $70.27 as traded on AS_OF, 52-week range, realized vol, beta, the 2.0-yr P/E distribution from 2019-01-02, on the share basis after the 2-for-1 splits of 1999 and 2005; the days before 2020-04-03 as traded, with Carrier and Otis"
+        "supports": "close $70.27 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2010-12-27, on the share basis after the 2-for-1 splits of 1999 and 2005; the days before 2020-04-03 as traded, with Carrier and Otis"
     }
 ]
 
@@ -115,21 +195,22 @@ EXCHANGE        = 'NYSE'   # display only; 'In connection with the Merger, the C
 CURRENT_PRICE   = 70.27   # USD, NYSE close 2020-12-24, as traded
 REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
-PE_PCTL         = {'p5': 14.2, 'p10': 14.7, 'p25': 15.8, 'median': 30.9, 'p75': 33.4, 'p90': 36.6, 'max': 38.6}   # current-FY P/E over the window below
-PE_NOW_PCTL     = 32    # share of those daily P/Es at or below the AS_OF one
-WINDOW_LABEL    = '2.0-yr'   # P/E window: 2019-01-02 .. AS_OF
-YEARLY_MIN_PE   = [('2019', 25.5, '2019-01-03'), ('2020', 12.3, '2020-04-03')]   # (calendar year, lowest P/E, date)
-VOL_ANNUAL_PCT  = 0.786   # 1-yr realized, daily log returns
-VOL_BETA        = 1.27    # 1-yr beta vs S&P 500
+PE_PCTL         = {'p5': 14.4, 'p10': 15.0, 'p25': 15.7, 'median': 16.7, 'p75': 17.8, 'p90': 18.5, 'max': 19.8}   # current-FY P/E over the window below
+PE_NOW_PCTL     = 64    # share of those daily P/Es at or below the AS_OF one
+WINDOW_LABEL    = '10-yr'   # P/E window: 2010-12-27 .. AS_OF
+YEARLY_MIN_PE   = [('2010', 17.3, '2010-12-31'), ('2011', 14.3, '2011-08-10'), ('2012', 14.8, '2012-06-05'), ('2013', 14.5, '2013-01-08'), ('2014', 15.4, '2014-10-15'), ('2015', 13.8, '2015-09-24'), ('2016', 12.8, '2016-02-11'), ('2017', 16.3, '2017-02-01'), ('2018', 13.4, '2018-12-24'), ('2019', 12.5, '2019-01-03'), ('2020', 9.1, '2020-03-23')]   # (calendar year, lowest P/E, date)
+VOL_ANNUAL_PCT  = 0.571   # 1-yr realized, daily log returns
+VOL_BETA        = 1.21    # 1-yr beta vs S&P 500
 VOL_52W_LOW     = 48.05
-VOL_52W_HIGH    = 158.44
+VOL_52W_HIGH    = 75.32
 REF_LOW         = 49.93   # lowest close of the last 52 weeks, 2020-04-03
 REF_LOW_LABEL   = 'April'
 
 # ── FACTS: company history (UT104, UT96K, UT103, vintage 2020-10-28) ──
-EPS_NORM      = {2019: 4.06}   # diluted EPS from continuing operations, without Carrier and Otis, as reported: 2019 $4.06. The history starts with 2019, because 2018 ($1.50) is distorted on this basis: 'The effect of restructuring charges and nonrecurring items on diluted earnings per share for the year ended December 31, 2018 was a charge of $1.66 per share.' $1.50 is 0.47 of the EPS without them: under one half, so a distorted year; no filing to date prints an EPS without them on this basis, so none is derived. By method r2 a distorted year that is not the latest takes the years before it. The company's adjusted EPS of 2014-2019 is on the accounts with Carrier and Otis and is not used on this basis
-REVENUE_HIST  = {2019: 45.349}   # net sales, USD bn, without Carrier and Otis; Raytheon Company is in from April 3, 2020
-SHARES_HIST   = {2019: 863.9}   # average diluted shares, millions
+EPS_NORM      = {2010: 1.6727, 2011: 1.7278, 2012: 1.7572, 2013: 2.1138, 2014: 2.3749, 2015: 2.316, 2016: 2.43, 2017: 1.64, 2019: 4.06}   # diluted EPS from continuing operations, without Carrier and Otis, as reported: 2016 $2.43, 2017 $1.64, 2019 $4.06; FY15 ($1.02) is left out, distorted on this basis: '2015 amounts include pre-tax charges of: $867 million as a result of a settlement with the Canadian government and $295 million from customer contract negotiations at Collins Aerospace Systems.' That is, with $322M of restructuring, $987M after tax at the 33.5% the Q4 2015 release gives for the year's items, against $903M of income: $1.02 is 0.48 of the EPS without them, under one half, so a distorted year; no filing to date prints an EPS without them on this basis, so none is derived; FY18 ($1.50) is left out, distorted on this basis: 'The effect of restructuring charges and nonrecurring items on diluted earnings per share for the year ended December 31, 2018 was a charge of $1.66 per share.' $1.50 is 0.47 of the EPS without them: under one half, so a distorted year; no filing to date prints an EPS without them on this basis, so none is derived. The company's adjusted EPS of 2014-2019 is on the accounts with Carrier and Otis; FY16 is the first year on this basis in the history, so earlier years are the FY2019 10-K's with Carrier and Otis times 0.3676, the two bases' ratio in FY16: each year's change is one inside a single basis (FY15 among them, which passes the one-off test on the accounts with them)
+EPS_BY_BASIS  = {'with Carrier and Otis': {2010: 4.55, 2011: 4.7, 2012: 4.78, 2013: 5.75, 2014: 6.46, 2015: 6.3, 2016: 6.61, 2017: 6.65, 2018: 7.61, 2019: 8.26}, 'without them': {2016: 2.43, 2017: 1.64, 2019: 4.06}}   # as published; the P/E window reads the first for days before 2020-04-03 (FY19's for 2020, which has no full year with them) and the second, with the current year's EPS, from then
+REVENUE_HIST  = {2010: 25.5635, 2011: 23.7301, 2012: 24.9894, 2013: 27.6785, 2014: 28.3142, 2015: 27.433, 2016: 28.528, 2017: 29.713, 2018: 34.701, 2019: 45.349}   # net sales, USD bn, without Carrier and Otis; Raytheon Company is in from April 3, 2020; years before FY15 are the FY2019 10-K's with Carrier and Otis times 0.4890
+SHARES_HIST   = {2010: 923.0, 2011: 907.0, 2012: 907.0, 2013: 915.0, 2014: 912.0, 2015: 883.0, 2016: 826.0, 2017: 799.1, 2018: 810.1, 2019: 863.9}   # average diluted shares, millions
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2020E', 'FY20E', 'FY2022E', 'FY19'
 PREV_FY_MARGIN = 12.29   # FY19 segment operating profit $5,768M / segment sales $46,920M, as reported (8-K of October 27, 2020)
 CHECK_PRETAX_MARGIN = 9.16   # FY19 income from continuing operations before income taxes $4,152M / net sales $45,349M, as reported (8-K of October 27, 2020)
@@ -203,7 +284,7 @@ _FY = sorted(EPS_NORM)     # a year excluded from the history (a distorted year,
 EPS_YOY           = [EPS_NORM[y] / EPS_NORM[y - 1] - 1 for y in _FY[1:] if y - 1 in EPS_NORM]
 _RY               = sorted(REVENUE_HIST)
 REV_YOY           = [REVENUE_HIST[y] / REVENUE_HIST[y - 1] - 1 for y in _RY[1:] if y - 1 in REVENUE_HIST]
-REV_MEDIAN_GROWTH = _median(REV_YOY) if REV_YOY else None                          # median revenue growth over the history
+REV_MEDIAN_GROWTH = _median(REV_YOY)                                                # median revenue growth over the history
 REV_CAGR_10Y      = _cagr(REVENUE_HIST[_RY[0]], REVENUE_HIST[_RY[-1]], _RY[-1] - _RY[0]) if len(_RY) > 1 else 0.0
 MARGIN_CONTRIB    = (FY_MARGIN_BASE - PREV_FY_MARGIN) / FY_MARGIN_BASE if MARGIN_GUIDED else 0.0   # guided margin step, as EPS growth
 _SY               = sorted(SHARES_HIST)
@@ -239,16 +320,13 @@ EPP_MIN_PE = float(math.floor(_median([pe for _, pe, _ in YEARLY_MIN_PE])))
 # R4  structural factors: valuation and growth are mechanical, the rest are constant across dates
 PE_NOW          = CURRENT_PRICE / EPP_TODAY_EPS
 VALUATION_SCORE = round(max(-0.5, min(0.5, -(PE_NOW_PCTL - 50) / 60)), 2)    # >=80th pct -0.5, median 0, <=20th +0.5
-GROWTH_SCORE    = (round(max(-0.5, min(0.5, (FWD_MID - REV_MEDIAN_GROWTH) * 10)), 2)   # 0.1 per pp vs own history
-                   if REV_MEDIAN_GROWTH is not None else 0.0)                  # no revenue change in the history yet: neutral
+GROWTH_SCORE    = round(max(-0.5, min(0.5, (FWD_MID - REV_MEDIAN_GROWTH) * 10)), 2)   # 0.1 per pp vs own history
 STRUCTURAL_FACTORS = [
     (SHARE_GAIN_TEXT, 0.4, 0.20),
     (f"Multiple: {PE_NOW:.1f}x {FY_E_S} vs a {PE_PCTL['median']}x {WINDOW_LABEL} median ({_ordinal(PE_NOW_PCTL)} percentile of its own range)",
      VALUATION_SCORE, 0.25),
-    ((f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "
-      f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median") if REV_MEDIAN_GROWTH is not None else
-     (f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)}; no revenue change in the history "
-      f"(FY{_RY[0] % 100:02d} only) to compare it with"), GROWTH_SCORE, 0.20),
+    (f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "
+     f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median", GROWTH_SCORE, 0.20),
     (BALANCE_TEXT, 0.3, 0.15),
 ] + [tuple(f) for f in THEME_FACTORS]
 # R5  conservative case: base growth minus 2pp, exit at the median P/E (rounded down), signals at their BASE floor
@@ -541,7 +619,7 @@ else:
 
 print(f"\n  ⑤ VOLATILITY CONTEXT")
 print("  " + "─" * (W-2))
-print(f"  52-week range:        {CUR}{VOL_52W_LOW:,.2f}  –  {CUR}{VOL_52W_HIGH:,.2f}  (at {(CURRENT_PRICE-VOL_52W_LOW)/(VOL_52W_HIGH-VOL_52W_LOW)*100:.0f}th pct of range)")
+print(f"  Range since 2020-04-03: {CUR}{VOL_52W_LOW:,.2f}  –  {CUR}{VOL_52W_HIGH:,.2f}  (at {(CURRENT_PRICE-VOL_52W_LOW)/(VOL_52W_HIGH-VOL_52W_LOW)*100:.0f}th pct of range)")
 print(f"  Annual dividend:      {CUR}{VOL_DIVIDEND:.2f}/share  (yield {VOL_DIVIDEND/CURRENT_PRICE*100:.1f}%)")
 print(f"  Realized vol (1yr):   {VOL_ANNUAL_PCT*100:.0f}% annualized")
 print(f"  Beta vs broad market: {VOL_BETA:.2f}")

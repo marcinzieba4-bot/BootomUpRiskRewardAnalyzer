@@ -4827,18 +4827,43 @@
    "business_line": "aircraft engines, aerospace systems, defense sensors, missiles",
    "fy_label": "FY19",
    "fiscal_year_ends": {
+    "2015": "2015-12-31",
+    "2016": "2016-12-31",
+    "2017": "2017-12-31",
+    "2018": "2018-12-31",
     "2019": "2019-12-31"
    },
    "eps_normalized": {
+    "2016": 2.43,
+    "2017": 1.64,
     "2019": 4.06
    },
+   "basis": "without_carrier_otis",
    "revenue_usd_b": {
+    "2015": 27.433,
+    "2016": 28.528,
+    "2017": 29.713,
+    "2018": 34.701,
     "2019": 45.349
    },
    "diluted_shares_m": {
+    "2015": 883.0,
+    "2016": 826.0,
+    "2017": 799.1,
+    "2018": 810.1,
     "2019": 863.9
    },
    "eps_detail": {
+    "2016": {
+     "printed": 2.43,
+     "source": "UT104",
+     "divided_by": 1
+    },
+    "2017": {
+     "printed": 1.64,
+     "source": "UT104",
+     "divided_by": 1
+    },
     "2019": {
      "printed": 4.06,
      "source": "UT104",
@@ -4846,15 +4871,38 @@
     }
    },
    "shares_detail": {
+    "2015": {
+     "printed_m": 883.0,
+     "source": "UT104",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 826.0,
+     "source": "UT104",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 799.1,
+     "source": "UT104",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 810.1,
+     "source": "UT104",
+     "times": 1
+    },
     "2019": {
      "printed_m": 863.9,
      "source": "UT104",
      "times": 1
     }
    },
-   "eps_excluded": {},
+   "eps_excluded": {
+    "2015": "$1.02: '2015 amounts include pre-tax charges of: $867 million as a result of a settlement with the Canadian government and $295 million from customer contract negotiations at Collins Aerospace Systems.' That is, with $322M of restructuring, $987M after tax at the 33.5% the Q4 2015 release gives for the year's items, against $903M of income: $1.02 is 0.48 of the EPS without them, under one half, so a distorted year; no filing to date prints an EPS without them on this basis, so none is derived",
+    "2018": "$1.50: 'The effect of restructuring charges and nonrecurring items on diluted earnings per share for the year ended December 31, 2018 was a charge of $1.66 per share.' $1.50 is 0.47 of the EPS without them: under one half, so a distorted year; no filing to date prints an EPS without them on this basis, so none is derived"
+   },
    "shares_note": "average diluted shares, millions",
-   "normalization": "diluted EPS from continuing operations, without Carrier and Otis, as reported: 2019 $4.06. The history starts with 2019, because 2018 ($1.50) is distorted on this basis: 'The effect of restructuring charges and nonrecurring items on diluted earnings per share for the year ended December 31, 2018 was a charge of $1.66 per share.' $1.50 is 0.47 of the EPS without them: under one half, so a distorted year; no filing to date prints an EPS without them on this basis, so none is derived. By method r2 a distorted year that is not the latest takes the years before it. The company's adjusted EPS of 2014-2019 is on the accounts with Carrier and Otis and is not used on this basis",
+   "normalization": "diluted EPS from continuing operations, without Carrier and Otis, as reported: 2016 $2.43, 2017 $1.64, 2019 $4.06; FY15 ($1.02) is left out, distorted on this basis: '2015 amounts include pre-tax charges of: $867 million as a result of a settlement with the Canadian government and $295 million from customer contract negotiations at Collins Aerospace Systems.' That is, with $322M of restructuring, $987M after tax at the 33.5% the Q4 2015 release gives for the year's items, against $903M of income: $1.02 is 0.48 of the EPS without them, under one half, so a distorted year; no filing to date prints an EPS without them on this basis, so none is derived; FY18 ($1.50) is left out, distorted on this basis: 'The effect of restructuring charges and nonrecurring items on diluted earnings per share for the year ended December 31, 2018 was a charge of $1.66 per share.' $1.50 is 0.47 of the EPS without them: under one half, so a distorted year; no filing to date prints an EPS without them on this basis, so none is derived. The company's adjusted EPS of 2014-2019 is on the accounts with Carrier and Otis",
    "one_off_test": {
     "2009": {
      "source": "UT24",
@@ -4933,6 +4981,20 @@
      "ratio": 0.776,
      "note": "'Impact on Diluted Earnings Per Share | (0.62) | (1.12) | (1.85) | (1.11)': reported EPS over EPS without them 0.78, not a distorted year; the company publishes the figure without them, which is used"
     },
+    "2015 without Carrier and Otis": {
+     "source": "UT104",
+     "items_m": 987,
+     "eps": 1.02,
+     "ratio": 0.478,
+     "note": "'2015 amounts include pre-tax charges of: $867 million as a result of a settlement with the Canadian government and $295 million from customer contract negotiations at Collins Aerospace Systems.' That is, with $322M of restructuring, $987M after tax at the 33.5% the Q4 2015 release gives for the year's items, against $903M of income: $1.02 is 0.48 of the EPS without them, under one half, so a distorted year; no filing to date prints an EPS without them on this basis, so none is derived"
+    },
+    "2016 without Carrier and Otis": {
+     "source": "UT104",
+     "items_m": 589,
+     "eps": 2.43,
+     "ratio": 0.773,
+     "note": "'2016 amounts include a $423 million pre-tax pension settlement charge resulting from defined benefit plan de-risking actions.' That is, with $166M of restructuring, $589M before any tax, against $2,009M of income: $2.43 is 0.77 of the EPS without them, not a distorted year; no filing to date prints an EPS without them on this basis, so none is derived"
+    },
     "2017 without Carrier and Otis": {
      "source": "UT104",
      "eps_effect": -1.11,
@@ -4955,7 +5017,7 @@
      "note": "'The effect of restructuring charges and nonrecurring items on diluted earnings per share for the year ended December 31, 2019 was a charge of $.06 per share.' $4.06 is 0.98 of the EPS without them: not a distorted year; no filing to date prints an EPS without them on this basis, so none is derived"
     }
    },
-   "pe_window_start": "2019-01-01",
+   "pe_window_start": "2010-01-01",
    "prev_fy_op_margin": 12.29,
    "prev_fy_op_margin_note": "FY19 segment operating profit $5,768M / segment sales $46,920M, as reported (8-K of October 27, 2020)",
    "check_pretax_margin": 9.16,
@@ -5010,21 +5072,46 @@
    "business_line": "aircraft engines, aerospace systems, defense sensors, missiles",
    "fy_label": "FY20",
    "fiscal_year_ends": {
+    "2015": "2015-12-31",
+    "2016": "2016-12-31",
+    "2017": "2017-12-31",
+    "2018": "2018-12-31",
     "2019": "2019-12-31",
     "2020": "2020-12-31"
    },
    "eps_normalized": {
+    "2016": 2.43,
+    "2017": 1.64,
     "2019": 4.06
    },
+   "basis": "without_carrier_otis",
    "revenue_usd_b": {
+    "2015": 27.433,
+    "2016": 28.528,
+    "2017": 29.713,
+    "2018": 34.701,
     "2019": 45.349,
     "2020": 56.587
    },
    "diluted_shares_m": {
+    "2015": 883.0,
+    "2016": 826.0,
+    "2017": 799.1,
+    "2018": 810.1,
     "2019": 863.9,
     "2020": 1357.8
    },
    "eps_detail": {
+    "2016": {
+     "printed": 2.43,
+     "source": "UT106",
+     "divided_by": 1
+    },
+    "2017": {
+     "printed": 1.64,
+     "source": "UT106",
+     "divided_by": 1
+    },
     "2019": {
      "printed": 4.06,
      "source": "UT106",
@@ -5032,6 +5119,26 @@
     }
    },
    "shares_detail": {
+    "2015": {
+     "printed_m": 883.0,
+     "source": "UT104",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 826.0,
+     "source": "UT104",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 799.1,
+     "source": "UT104",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 810.1,
+     "source": "UT106",
+     "times": 1
+    },
     "2019": {
      "printed_m": 863.9,
      "source": "UT106",
@@ -5044,10 +5151,12 @@
     }
    },
    "eps_excluded": {
+    "2015": "$1.02: '2015 amounts include pre-tax charges of: $867 million as a result of a settlement with the Canadian government and $295 million from customer contract negotiations at Collins Aerospace Systems.' That is, with $322M of restructuring, $987M after tax at the 33.5% the Q4 2015 release gives for the year's items, against $903M of income: $1.02 is 0.48 of the EPS without them, under one half, so a distorted year; no filing to date prints an EPS without them on this basis, so none is derived",
+    "2018": "$1.50: 'The effect of restructuring charges and nonrecurring items on diluted earnings per share for the year ended December 31, 2018 was a charge of $1.66 per share.' $1.50 is 0.47 of the EPS without them: under one half, so a distorted year; no filing to date prints an EPS without them on this basis, so none is derived",
     "2020": "$(2.29) a diluted share from continuing operations, a loss. The company's adjusted figure ('Adjusted Diluted Earnings Per Share | 0.74 | 1.16 | 2.73 | 4.95') leaves out 'Impact on Diluted Earnings Per Share | (0.64) | (0.40) | (5.02) | (0.89)', and in that 'In conjunction with the Raytheon Merger, we have revised our definition of Adjusted operating profit, Adjusted net income, and Adjusted EPS to exclude the impact of Acquisition accounting adjustments', amortization of acquired intangibles among them, which recurs. No filing to date prints the year without only its one-offs"
    },
    "shares_note": "average diluted shares, millions",
-   "normalization": "diluted EPS from continuing operations, without Carrier and Otis, as reported: 2019 $4.06. The history starts with 2019, because 2018 ($1.50) is distorted on this basis: 'The effect of restructuring charges and nonrecurring items on diluted earnings per share for the year ended December 31, 2018 was a charge of $1.66 per share.' $1.50 is 0.47 of the EPS without them: under one half, so a distorted year; no filing to date prints an EPS without them on this basis, so none is derived. By method r2 a distorted year that is not the latest takes the years before it. The company's adjusted EPS of 2014-2019 is on the accounts with Carrier and Otis and is not used on this basis; FY20 excluded: $(2.29) a diluted share from continuing operations, a loss. The company's adjusted figure ('Adjusted Diluted Earnings Per Share | 0.74 | 1.16 | 2.73 | 4.95') leaves out 'Impact on Diluted Earnings Per Share | (0.64) | (0.40) | (5.02) | (0.89)', and in that 'In conjunction with the Raytheon Merger, we have revised our definition of Adjusted operating profit, Adjusted net income, and Adjusted EPS to exclude the impact of Acquisition accounting adjustments', amortization of acquired intangibles among them, which recurs. No filing to date prints the year without only its one-offs. The year and its days leave the EPS history and the P/E window; its sales and shares stay",
+   "normalization": "diluted EPS from continuing operations, without Carrier and Otis, as reported: 2016 $2.43, 2017 $1.64, 2019 $4.06; FY15 ($1.02) is left out, distorted on this basis: '2015 amounts include pre-tax charges of: $867 million as a result of a settlement with the Canadian government and $295 million from customer contract negotiations at Collins Aerospace Systems.' That is, with $322M of restructuring, $987M after tax at the 33.5% the Q4 2015 release gives for the year's items, against $903M of income: $1.02 is 0.48 of the EPS without them, under one half, so a distorted year; no filing to date prints an EPS without them on this basis, so none is derived; FY18 ($1.50) is left out, distorted on this basis: 'The effect of restructuring charges and nonrecurring items on diluted earnings per share for the year ended December 31, 2018 was a charge of $1.66 per share.' $1.50 is 0.47 of the EPS without them: under one half, so a distorted year; no filing to date prints an EPS without them on this basis, so none is derived. The company's adjusted EPS of 2014-2019 is on the accounts with Carrier and Otis; FY20 excluded: $(2.29) a diluted share from continuing operations, a loss. The company's adjusted figure ('Adjusted Diluted Earnings Per Share | 0.74 | 1.16 | 2.73 | 4.95') leaves out 'Impact on Diluted Earnings Per Share | (0.64) | (0.40) | (5.02) | (0.89)', and in that 'In conjunction with the Raytheon Merger, we have revised our definition of Adjusted operating profit, Adjusted net income, and Adjusted EPS to exclude the impact of Acquisition accounting adjustments', amortization of acquired intangibles among them, which recurs. No filing to date prints the year without only its one-offs. The year and its days leave the EPS history and the P/E window; its sales and shares stay",
    "one_off_test": {
     "2009": {
      "source": "UT24",
@@ -5126,6 +5235,20 @@
      "ratio": 0.776,
      "note": "'Impact on Diluted Earnings Per Share | (0.62) | (1.12) | (1.85) | (1.11)': reported EPS over EPS without them 0.78, not a distorted year; the company publishes the figure without them, which is used"
     },
+    "2015 without Carrier and Otis": {
+     "source": "UT104",
+     "items_m": 987,
+     "eps": 1.02,
+     "ratio": 0.478,
+     "note": "'2015 amounts include pre-tax charges of: $867 million as a result of a settlement with the Canadian government and $295 million from customer contract negotiations at Collins Aerospace Systems.' That is, with $322M of restructuring, $987M after tax at the 33.5% the Q4 2015 release gives for the year's items, against $903M of income: $1.02 is 0.48 of the EPS without them, under one half, so a distorted year; no filing to date prints an EPS without them on this basis, so none is derived"
+    },
+    "2016 without Carrier and Otis": {
+     "source": "UT104",
+     "items_m": 589,
+     "eps": 2.43,
+     "ratio": 0.773,
+     "note": "'2016 amounts include a $423 million pre-tax pension settlement charge resulting from defined benefit plan de-risking actions.' That is, with $166M of restructuring, $589M before any tax, against $2,009M of income: $2.43 is 0.77 of the EPS without them, not a distorted year; no filing to date prints an EPS without them on this basis, so none is derived"
+    },
     "2017 without Carrier and Otis": {
      "source": "UT104",
      "eps_effect": -1.11,
@@ -5148,7 +5271,7 @@
      "note": "'The effect of restructuring charges and nonrecurring items on diluted earnings per share for the year ended December 31, 2019 was a charge of $.06 per share.' $4.06 is 0.98 of the EPS without them: not a distorted year; no filing to date prints an EPS without them on this basis, so none is derived"
     }
    },
-   "pe_window_start": "2019-01-01",
+   "pe_window_start": "2011-01-01",
    "prev_fy_op_margin": 4.79,
    "prev_fy_op_margin_note": "FY20 segment operating profit $2,806M / segment sales $58,588M, as reported (FY2020 10-K)",
    "check_pretax_margin": -4.16,
@@ -11105,9 +11228,7 @@
    "published": "2020-04-03",
    "source": "UT98",
    "company": "Raytheon Technologies Corporation",
-   "business_line": "aircraft engines, aerospace systems, defense sensors, missiles",
-   "kind_text": "An aerospace and defense company",
-   "note": "'In connection with the Merger, the Company’s name was changed to Raytheon Technologies Corporation and its common stock is listed on the New York Stock Exchange under the symbol “RTX.”'; 'each share of Raytheon common stock has been converted in the merger into the right to receive 2.3348 shares of United Technologies common stock' (its press release). The accounts in force on the date are still those with Carrier and Otis and without Raytheon Company"
+   "note": "'In connection with the Merger, the Company’s name was changed to Raytheon Technologies Corporation and its common stock is listed on the New York Stock Exchange under the symbol “RTX.”'; 'each share of Raytheon common stock has been converted in the merger into the right to receive 2.3348 shares of United Technologies common stock' (its press release)"
   }
  ],
  "listings": [
@@ -11704,7 +11825,7 @@
    "published": "2020-03-13",
    "source": "UT97",
    "shares_per_share": 1.0,
-   "joint_yahoo_factor": 1.589,
+   "basis_after": "without_carrier_otis",
    "note": "'Each UTC shareowner will receive one (1) share of Carrier common stock and one-half (0.5) share of Otis common stock for every one (1) share of UTC common stock', 'to be made effective at 12:01 a.m. EDT on April 3, 2020 to UTC’s shareowners of record as of 5:00 p.m. EDT on March 19, 2020, the record date for the distribution'"
   },
   {
@@ -11714,7 +11835,7 @@
    "published": "2020-03-13",
    "source": "UT97",
    "shares_per_share": 0.5,
-   "joint_yahoo_factor": 1.589,
+   "basis_after": "without_carrier_otis",
    "note": "'Each UTC shareowner will receive one (1) share of Carrier common stock and one-half (0.5) share of Otis common stock for every one (1) share of UTC common stock', 'to be made effective at 12:01 a.m. EDT on April 3, 2020 to UTC’s shareowners of record as of 5:00 p.m. EDT on March 19, 2020, the record date for the distribution'"
   }
  ],

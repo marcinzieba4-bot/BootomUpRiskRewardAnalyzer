@@ -40,14 +40,18 @@ Added for 2014-2017 (retro/README.md, "RTX 2014-2017"):
   - 'theme_readings': the 10-K's own words on each theme that went live in 2015.
 
 Added for 2018-2021 (retro/README.md, "RTX 2018-2021"):
-  - 'distributions': Carrier and Otis, both on 2020-04-03. They are not splits. Yahoo books the two as one factor (1.589), which is undone for
-    the days before them on every date, so each price stays as traded and the drop stays in the series (the HON, MMM and DHR rule); per-share
-    facts are not restated by them;
-  - 'company_names': the name, the line of business and the texts from the day of the merger on;
+  - 'distributions': Carrier and Otis, both on 2020-04-03. They are not splits. Yahoo books the two as one factor (retro_tool.restate_factor), which is undone for
+    the days before them on every date, so each price stays as traded; per-share facts are not restated by them;
+  - like with like across them (the MO 2008-2009 and MDLZ 2010-2013 encoding). Every annual figure is on one basis, with the two businesses or
+    without ('basis'). The P/E window pairs each day's close with the EPS of the businesses one share held that day, as published; January to
+    April 2020 has no full year with them, so FY2019's stands (the rollover rule). Growth is measured inside one basis: the years without them
+    stand, and earlier years are scaled by the two bases' ratio in the first year both have. A year distorted on its basis leaves the history
+    on that basis only. The 52-week range, volatility and beta leave out the first day after them and start the range there;
+  - the dates between them and the first filing with a full year's EPS on the share's own basis are refused (gate; GATE.md);
+  - 'company_names': the name from the day of the merger on;
   - carrier_pct None with 'carrier_gone': the segment that holds Carrier is no longer reported (n/r, scored BASE by the frozen engine);
   - 'eps_excluded' and a Q4 release whose year is excluded: the year and its days leave the EPS history and the P/E window, its sales and
     shares stay (the NKE FY2018 and XOM FY2020 encoding);
-  - a history of one revenue year, from the recast 8-K to the Q4 2020 release: the engine with method r2's bounds rule (bounds_engine);
   - 'adj_only' on a guide: an adjusted EPS range that also leaves out recurring amortization is text, no EPS figure (the SYK and DHR rule).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
@@ -57,9 +61,11 @@ eleven drops the first.
 Usage
   python3 retro/build_rtx.py --weekly 2008-01-01 2021-12-31
   python3 retro/build_rtx.py 2008-01-24
+  python3 retro/build_rtx.py --gate-md            # writes GATE.md: the dates refused
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/RTX/<AS_OF> --no-index
 """
 import argparse
+import copy
 import datetime as dt
 import json
 import math
@@ -161,24 +167,38 @@ def check_print(p):
         assert p[k] == v or (v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
 
 
-def bounds_engine(engine):
-    """(RTX 2018-2021) The engine with method r2's bounds rule for a history of one revenue year (the HON, CHTR and AVGO wording): there is no
-    revenue change to take a median of, so the growth factor is neutral. Every other line is the engine's."""
-    for old, new in (
-            ("REV_MEDIAN_GROWTH = _median(REV_YOY)                                                # median revenue growth over the history",
-             "REV_MEDIAN_GROWTH = _median(REV_YOY) if REV_YOY else None                          # median revenue growth over the history"),
-            ("GROWTH_SCORE    = round(max(-0.5, min(0.5, (FWD_MID - REV_MEDIAN_GROWTH) * 10)), 2)   # 0.1 per pp vs own history",
-             "GROWTH_SCORE    = (round(max(-0.5, min(0.5, (FWD_MID - REV_MEDIAN_GROWTH) * 10)), 2)   # 0.1 per pp vs own history\n"
-             "                   if REV_MEDIAN_GROWTH is not None else 0.0)                  # no revenue change in the history yet: neutral"),
-            ('    (f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "\n'
-             '     f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median", GROWTH_SCORE, 0.20),',
-             '    ((f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "\n'
-             '      f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median") if REV_MEDIAN_GROWTH is not None else\n'
-             '     (f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)}; no revenue change in the history "\n'
-             '      f"(FY{_RY[0] % 100:02d} only) to compare it with"), GROWTH_SCORE, 0.20),')):
-        assert engine.count(old) == 1, old[:60]
-        engine = engine.replace(old, new)
-    return engine
+def spun_off(as_of, facts):
+    """The distributions already effective on the date (one share no longer holds the businesses); they share one day and one pair of bases."""
+    d = [x for x in facts["distributions"] if x["effective"] <= as_of]
+    assert len({(x["effective"], x["basis_after"]) for x in d}) <= 1 and all(x["published"] <= x["effective"] for x in d), (as_of, "a distribution needs its encoding first")
+    return d
+
+
+def gate(as_of, facts):
+    """Why a date cannot be built (empty: it can): after the distributions, no full year of EPS on the share's own basis is public yet."""
+    d = spun_off(as_of, facts)
+    if d and not [v for v in facts["history_vintages"] if v["published"] <= as_of and v.get("basis") == d[0]["basis_after"]]:
+        return (f"the share no longer holds {' and '.join(x['name'] for x in d)} (distributed {d[0]['effective']}), and no filing public on the date gives a fiscal year's "
+                "EPS from continuing operations without them, other than pro forma")
+    return ""
+
+
+def without_spun(v, kv):
+    """A vintage on the share's own basis with its ten years completed (the MO and MDLZ encoding): earlier years from the last vintage with the distributed
+    businesses, scaled by the two bases' ratio in the first year both have, so each year's change is one inside a single basis. Returns the ratios too."""
+    v, k = copy.deepcopy(v), {}
+    top = max(int(y) for y in {**v["eps_normalized"], **v["eps_excluded"]})
+    for d in ("eps_normalized", "revenue_usd_b"):
+        y0 = min(v[d], key=int)
+        k[d] = (int(y0), v[d][y0] / kv[d][y0])
+        for y, x in kv[d].items():
+            if int(y) < int(y0):
+                v[d][y] = round(x * k[d][1], 4)
+    for y, x in kv["diluted_shares_m"].items():        # no share count changes with a distribution
+        v["diluted_shares_m"].setdefault(y, x)
+    for d in ("eps_normalized", "revenue_usd_b", "diluted_shares_m"):
+        v[d] = {y: v[d][y] for y in sorted(v[d], key=int) if int(y) > top - 10}
+    return v, k
 
 
 def segment_engine(engine, name, reported, since=None, gone=False, short="United Technologies"):
@@ -242,11 +262,11 @@ def build(as_of, facts, raw, spx, engine, out):
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the later factors: the price as traded
     # (RTX 2018-2021) distributions are not splits: from their day on, Yahoo's one factor for the day is undone for the days before it
-    dists = [x for x in facts["distributions"] if x["effective"] <= as_of]
-    for day in sorted({x["effective"] for x in dists}):
-        same = [x for x in dists if x["effective"] == day]
-        assert all(x["kind"] == "spin-off" and x["joint_yahoo_factor"] == round(yahoo[day], 4) and x["published"] <= day for x in same), day
-        px = {d: (tuple(v * yahoo[day] for v in hlc) if d < day else hlc) for d, hlc in px.items()}
+    dists = spun_off(as_of, facts)
+    since = dists[0]["effective"] if dists else ""
+    if dists:
+        assert not gate(as_of, facts), gate(as_of, facts)
+        px = {d: (tuple(v * yahoo[since] for v in hlc) if d < since else hlc) for d, hlc in px.items()}
     names = [x for x in facts["company_names"] if x["effective"] <= as_of and x["published"] <= as_of]
     for kind in ("events",):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
@@ -275,8 +295,12 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is in the fact sheet for this date")
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
     h = {**h, "extended": ""}
-    if names and h["published"] < names[-1]["effective"]:      # the name and the business of the date; the accounts stay the vintage's
-        h.update({k: names[-1][k] for k in ("company", "business_line", "kind_text")})
+    kv, ratio, own = None, None, {}
+    if dists:                                          # the years without the distributed businesses, earlier ones scaled (one basis)
+        assert h["basis"] == dists[0]["basis_after"] and h["company"] == names[-1]["company"], (as_of, "a vintage on the other basis")
+        kv = [v for v in vintages if v.get("basis") != dists[0]["basis_after"]][-1]
+        own = {int(y): e for y, e in h["eps_normalized"].items()}      # as published on the share's own basis
+        h, ratio = without_spun(h, kv)
     for p in prints:
         a = p.get("fy_actual")
         if a and a["fy"] > max(reported(h)):           # the 10-K vintage, once out, wins
@@ -284,6 +308,7 @@ def build(as_of, facts, raw, spx, engine, out):
             out_ = a["eps_normalized"] is None         # (RTX 2018-2021) the year is excluded: no EPS, its days leave the window
             assert out_ == ("excluded_note" in a) and (out_ or a["eps_normalized"] > 0), (p["quarter"], "an excluded year")
             again = {k: x for k, x in a.get("restates", {}).items() if k in h["eps_normalized"]}
+            own.update({} if out_ or not dists else {a["fy"]: a["eps_normalized"]})      # a release after the distributions is on the share's own basis
             h.update(eps_normalized={**h["eps_normalized"], **{k: x["eps"] for k, x in again.items()}},
                      revenue_usd_b={**h["revenue_usd_b"], **{k: x["revenue_usd_b"] for k, x in again.items()}},
                      normalization=h["normalization"] + "".join(f'; {x["note"]}, until the 10-K' for x in again.values()),
@@ -301,11 +326,12 @@ def build(as_of, facts, raw, spx, engine, out):
                      groups=a["groups"], groups_basis=a["groups_basis"],
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
     ys = sorted(int(k) for k in h["eps_normalized"])
-    if len(ys) > 10:   # the ten fiscal years to the latest one: a Q4 print's year that would make eleven drops the first
-        keep = {str(y) for y in ys[-10:]}
+    top = max(reported(h))
+    if ys[0] <= top - 10:   # the ten fiscal years to the latest one: a Q4 print's year that would make eleven drops the first
+        keep = {str(y) for y in range(top - 9, top + 1)}
         cut = lambda d: {k: v for k, v in d.items() if k in keep}
         h.update(eps_normalized=cut(h["eps_normalized"]), revenue_usd_b=cut(h["revenue_usd_b"]), diluted_shares_m=cut(h["diluted_shares_m"]),
-                 pe_window_start=f"{ys[-10]}-01-01", extended=f'{h["extended"]}; FY{ys[0] % 100:02d} leaves (the ten fiscal years to the latest one)')
+                 pe_window_start=f"{top - 9}-01-01", extended=f'{h["extended"]}; FY{ys[0] % 100:02d} leaves (the ten fiscal years to the latest one)')
         if ys[0] == 1999:                              # the vintage's sentence on 1999's charges leaves with the year
             t0, t1 = " (1999's reported figure stays:", "publishes an EPS excluding them)"
             n = h["normalization"]
@@ -335,8 +361,6 @@ def build(as_of, facts, raw, spx, engine, out):
     else:      # no numeric EPS guide yet: the last full year's EPS stands (the rollover rule)
         eps_now = eps_hist[last_fy]
         eps_label = eps_label_short = f"{fy_e}: no numeric EPS guide yet, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
-        if names and h["published"] < names[-1]["effective"]:
-            eps_label = eps_label_short = eps_label + " (with Carrier and Otis, which the price no longer holds)"
         adj = stated("adj_only")
         if adj:
             eps_label = eps_label_short = (f"{fy_e}: no guide used (adjusted only, without recurring amortization), FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
@@ -381,10 +405,12 @@ def build(as_of, facts, raw, spx, engine, out):
     days = sorted(d for d in px if d <= as_of)
     close = px[as_of][2]
     yr = [d for d in days if d > minus_years(as_of, 1)]
-    low52, high52 = min(px[d][1] for d in yr), max(px[d][0] for d in yr)
+    on_b = [d for d in yr if d >= since]               # the range and the low: days on the share's own basis only
+    low52, high52 = min(px[d][1] for d in on_b), max(px[d][0] for d in on_b)
     common = [d for d in yr if d in spx]
-    ra = [math.log(px[common[i]][2] / px[common[i - 1]][2]) for i in range(1, len(common))]
-    rm = [math.log(spx[common[i]][2] / spx[common[i - 1]][2]) for i in range(1, len(common))]
+    steps = [i for i in range(1, len(common)) if common[i] != since]   # the first day after a distribution compares two different shares
+    ra = [math.log(px[common[i]][2] / px[common[i - 1]][2]) for i in steps]
+    rm = [math.log(spx[common[i]][2] / spx[common[i - 1]][2]) for i in steps]
     ma, mm = sum(ra) / len(ra), sum(rm) / len(rm)
     vol = (sum((x - ma) ** 2 for x in ra) / len(ra)) ** 0.5 * 252 ** 0.5
     beta = (sum((x - ma) * (y - mm) for x, y in zip(ra, rm)) / len(ra)) / (sum((y - mm) ** 2 for y in rm) / len(rm))
@@ -392,12 +418,18 @@ def build(as_of, facts, raw, spx, engine, out):
     fy = lambda d: min(fiscal_year(d), cur_fy)     # a day past the last guided year keeps that year's EPS
     # the window: ten years to AS_OF
     window = [d for d in days if d > minus_years(as_of, 10) and d >= h["pe_window_start"]]
-    gone = sorted({fy(d) for d in window} & set(excluded))       # an excluded year's own days leave the window
-    window = [d for d in window if fy(d) not in excluded]
-    assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
+    gone = sorted({fy(d) for d in window if d >= since} & set(excluded))       # an excluded year's own days leave the window
+    window = [d for d in window if d < since or fy(d) not in excluded]
+    if dists:                                          # each day's close over the EPS of the businesses the share held that day, as published
+        k_eps = {int(y): e for y, e in kv["eps_normalized"].items()}
+        own[cur_fy] = eps_now
+        eps_of = lambda d: k_eps[min(fiscal_year(d), max(k_eps))] if d < since else own[fy(d)]
+    else:
+        assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
+        eps_of = lambda d: eps[fy(d)]
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
     window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr") + "".join(f" ex-FY{y % 100:02d}" for y in gone)
-    pe = {d: px[d][2] / eps[fy(d)] for d in window}
+    pe = {d: px[d][2] / eps_of(d) for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
     pctl = {"p5": qtl(.05), "p10": qtl(.10), "p25": qtl(.25), "median": qtl(.5), "p75": qtl(.75), "p90": qtl(.9), "max": round(srt[-1], 1)}
@@ -406,7 +438,7 @@ def build(as_of, facts, raw, spx, engine, out):
     for y in sorted({d[:4] for d in window}):
         dd = min((d for d in window if d.startswith(y)), key=lambda d: pe[d])
         yearly.append((y, round(pe[dd], 1), dd))
-    ref = min(yr, key=lambda d: px[d][2])
+    ref = min(on_b, key=lambda d: px[d][2])
 
     # ── era-dependent text, from facts only: every live theme is scoped to other businesses ──
     live = sorted((t["live_from"], k) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
@@ -420,8 +452,6 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  building systems swing with housing and construction.")
     if names:
         key_tail = ("Military programs and the\n  installed engine and avionics fleet carry the base; airline traffic drives the spares.")
-        if latest["carrier_pct"] is not None:
-            key_tail += "\n  Carrier and Otis were distributed on 2020-04-03; the latest print still holds them."
     scopes = "OFFSHORE is scoped to IT services" + (f" and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; "
                                                     f"{h['cloud_reading']}" if len(live) > 1 else "")
     scopes += "".join(f"; {k} to {t}; {h['theme_readings'][k]}" for k, t in (
@@ -446,7 +476,8 @@ def build(as_of, facts, raw, spx, engine, out):
     company = h["company"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [public[i - 1]["source"]]
            + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]]
-           + ([latest["shares_from"]["source"]] if latest.get("shares_from") else []) + [x["source"] for x in dists] + [x["source"] for x in names])
+           + ([latest["shares_from"]["source"]] if latest.get("shares_from") else []) + [x["source"] for x in dists] + [x["source"] for x in names]
+           + (kv["sources"] if kv else []))
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
@@ -469,8 +500,20 @@ def build(as_of, facts, raw, spx, engine, out):
     shares_q = latest["quarter"] if not latest.get("shares_from") else f'{latest["shares_from"]["quarter"]}: the {latest["quarter"]} release prints no count'
     engine = segment_engine(engine, latest.get("carrier_name", "Carrier"), max(eps_hist), (latest["fy"], latest["q"]) >= (2018, 4), "carrier_gone" in latest,
                             "Raytheon Technologies" if names else "United Technologies")
-    if len(rev) == 1:
-        engine = bounds_engine(engine)
+    basis_facts = ""
+    if dists:
+        (ye, ke), (yr0, kr) = ratio["eps_normalized"], ratio["revenue_usd_b"]
+        h["normalization"] += (f"; FY{ye % 100:02d} is the first year on this basis in the history, so earlier years are the {kv['doc']}'s with Carrier and Otis times {ke:.4f}, "
+                               f"the two bases' ratio in FY{ye % 100:02d}: each year's change is one inside a single basis"
+                               + "".join(f" (FY{y % 100:02d} among them, which passes the one-off test on the accounts with them)" for y in sorted(excluded) if y in eps_hist))
+        h["revenue_note"] += f"; years before FY{yr0 % 100:02d} are the {kv['doc']}'s with Carrier and Otis times {kr:.4f}"
+        by = {"with Carrier and Otis": k_eps, "without them": {y: own[y] for y in sorted(own) if y != cur_fy}}
+        basis_facts = (f"EPS_BY_BASIS  = {by!r}   # as published; the P/E window reads the first for days before {since} (FY{max(k_eps) % 100:02d}'s for 2020, which has no "
+                       "full year with them) and the second, with the current year's EPS, from then\n")
+        a_ = 'print(f"  52-week range:        {CUR}'
+        assert engine.count(a_) == 1
+        if len(on_b) < len(yr):
+            engine = engine.replace(a_, 'print(f"  Range since 2020-04-03: {CUR}')
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -522,7 +565,7 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 
 # ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
-REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # {h.get("revenue_note", "revenues, USD bn")}
+{basis_facts}REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # {h.get("revenue_note", "revenues, USD bn")}
 SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # {h["shares_note"]}
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
 PREV_FY_MARGIN = {h["prev_fy_op_margin"]}   # {h["prev_fy_op_margin_note"]}
@@ -572,9 +615,20 @@ def main():
     ap.add_argument("dates", nargs="*")
     ap.add_argument("--weekly", nargs=2, metavar=("START", "END"))
     ap.add_argument("--out", default=OUT, help="output folder (default staging/retrospective/RTX)")
+    ap.add_argument("--gate-md", action="store_true", help="write GATE.md, the weekly dates refused, and stop")
     a = ap.parse_args()
     with open(FACTS, encoding="utf-8") as fh:
         facts = json.load(fh)
+    if a.gate_md:
+        px = load_series(SYMBOL)
+        bad = {d: g for d in weekly_dates("2020-01-01", "2021-12-31", sorted(px), facts["prints"]) if (g := gate(d, facts))}
+        with open(os.path.join(OUT, "GATE.md"), "w", encoding="utf-8") as fh:
+            fh.write("# RTX: the dates not built\n\nGenerated by `retro/build_rtx.py --gate-md` (retro/README.md, \"RTX 2018-2021\"). Method r2 needs a full fiscal "
+                     f"year of EPS on the share's own basis. {len(bad)} dates are refused. The first filing with one is the 8-K accepted on 2020-10-27 after the close "
+                     "(accession 0000101829-20-000072); an earlier filing that prints 2019's EPS from continuing operations without Carrier and Otis would reopen them.\n\n"
+                     + "".join(f"- {d}: {w}.\n" for d, w in bad.items()))
+        print(len(bad), "dates refused")
+        return
     with open(ENGINE, encoding="utf-8") as fh:
         engine = fh.read()
     raw, spx = load_series(SYMBOL), load_series("^GSPC")
@@ -582,6 +636,9 @@ def main():
     if a.weekly:
         dates += weekly_dates(a.weekly[0], a.weekly[1], sorted(raw), facts["prints"])
     for d in sorted(set(dates)):
+        if gate(d, facts):
+            print(f"{d}  not built: {gate(d, facts)}")
+            continue
         tag, q, stage = build(d, facts, raw, spx, engine, os.path.abspath(a.out))
         print(f"{d}  {tag:<40}  latest print {q:<8}  theme evidence: {stage}")
 

@@ -17,10 +17,12 @@ What changes in these filings, each read from its own document:
   'distributions' records, a 'company_names' record and a 'listings' record;
 - the Q2 2020 release is the first with the two businesses in discontinued operations. No print from it on has the segment that holds Carrier
   (carrier_pct None: not reported);
-- the 8-K of 2020-10-27 is the first filing with full years on that basis, and a vintage. It prints each year's one-off effect per share, so
-  2017-2019 are tested again on the basis used: 2018 fails, and by method r2 it takes the years before it. The history is 2019 alone;
+- the 8-K of 2020-10-27 is the first filing with full years on that basis (2015-2019), and a vintage of that basis ('basis'). The one-off test
+  runs on each basis by itself: 2015 and 2018 fail it without the two businesses and leave the history on that basis only ('eps_excluded', the
+  MDLZ FY2010 encoding). The builder completes the ten years from the FY2019 10-K, scaled in the first common year, and refuses the dates
+  between the distributions and this filing;
 - from the Q2 2020 release the company's adjusted EPS also leaves out acquisition accounting adjustments, amortization included, which recur.
-  So 2019 on the new basis is as reported, 2020 (a reported loss with no figure without only its one-offs) is excluded, and the adjusted
+  So the years on the new basis are as reported, 2020 (a reported loss with no figure without only its one-offs) is excluded, and the adjusted
   ranges of 2021 are text ('adj_only').
 
 Extending: write the next range's generator the same way, on top of this one.
@@ -151,13 +153,17 @@ ORDER[:0] = ["UT96", "UT90", "UT82"]
 
 # ── the recast year: the 8-K of 2020-10-27, then the FY2020 10-K (three-year statements; shares from the statement, to a decimal) ──
 REC = {2019 - i: dict(rev=a, eps=b) for i, (a, b) in enumerate(zip(row("UT104", "Net sales", 5, AT), row("UT104", DILC, 5, AT)))}
+for y, x in zip(range(2019, 2014, -1), row("UT104", r"Diluted \(2\)", 5, r"^Average number of shares of Common Stock outstanding:$")):
+    REC[y]["sh"] = x                             # five years, in whole millions
 for y, x in zip((2019, 2018, 2017), row("UT104", "Diluted shares", 3)):
-    REC[y]["sh"] = x
+    REC[y]["sh"] = x                             # three years, to a decimal
 assert [REC[y]["eps"] for y in (2015, 2016, 2017, 2018, 2019)] == [1.02, 2.43, 1.64, 1.50, 4.06]
 K20 = dict(rev=row("UT106", r"Net sales \(1\), \(3\), \(4\)", 5), eps=row("UT106",
            r"Diluted earnings \(loss\) per share—Net income \(loss\) from continuing operations attributable to common shareowners \(1\), \(3\), \(4\)", 5), sh=row("UT106", "Diluted shares", 3))
 assert K20["eps"] == [-2.29, 4.06, 1.50, 1.64, 2.43] and K20["rev"][1] == REC[2019]["rev"] and K20["sh"][1] == REC[2019]["sh"]
 assert K20["rev"][1:] == [REC[y]["rev"] for y in (2019, 2018, 2017, 2016)]
+
+WO = "without_carrier_otis"
 
 # ── adjusted EPS: 2017-2019 on the definition of the earlier years (amortization of acquired intangibles left in) ──
 for sid, fy, tail in (("UT81", 2017, " from Continuing Operations"), ("UT89", 2018, ""), ("UT95", 2019, "")):
@@ -192,6 +198,22 @@ for y, c in ((2017, 1.11), (2018, 1.66), (2019, 0.06)):
     recast_off[y] = {"source": "UT104", "eps_effect": -c, "eps": e, "ratio": ratio, "note": f"'{q}' ${e:.2f} is {ratio:.2f} of the EPS without them: " + (
         "under one half, so a distorted year" if ratio < 0.5 else "not a distorted year") + "; no filing to date prints an EPS without them on this basis, so none is derived"}
 assert recast_off[2018]["ratio"] < 0.5 < min(recast_off[2017]["ratio"], recast_off[2019]["ratio"])
+# 2015 and 2016: the 8-K lists the pre-tax charges and no effect per share. After tax at the rate the year's own Q4 release gives for its items (2015), or at none (2016, an upper bound)
+N1 = TXT["UT104"]
+q15 = need("UT104", "2015 amounts include pre-tax charges of: $867 million as a result of a settlement with the Canadian government and $295 million from customer contract negotiations at Collins Aerospace Systems.")
+q16 = need("UT104", "2016 amounts include a $423 million pre-tax pension settlement charge resulting from defined benefit plan de-risking actions.")
+rs_, ni_ = row("UT104", "Restructuring costs", 5, AT), row("UT104", r"Net income from continuing operations attributable to common shareowners \(1\)", 5, AT)
+tax15 = -row("UT66", "Tax effect of restructuring and significant non-recurring and non-operational items above", 4)[2] / row("UT66", "Total impact on Consolidated Operating Profit", 4)[2]
+it15, it16 = (867 + 295 + rs_[4]) * (1 - tax15), 423 + rs_[3]
+for y, it, ni, q, how in ((2015, it15, ni_[4], q15, f"with ${rs_[4]:,.0f}M of restructuring, ${it15:,.0f}M after tax at the {tax15 * 100:.1f}% the Q4 2015 release gives for the year's items"),
+                          (2016, it16, ni_[3], q16, f"with ${rs_[3]:,.0f}M of restructuring, ${it16:,.0f}M before any tax")):
+    ratio = round(ni / (ni + it), 3)
+    recast_off[y] = {"source": "UT104", "items_m": round(it), "eps": REC[y]["eps"], "ratio": ratio, "note": f"'{q}' That is, {how}, against ${ni:,.0f}M of income: ${REC[y]['eps']:.2f} is {ratio:.2f} of the EPS without them, "
+                     + ("under one half, so a distorted year" if ratio < 0.5 else "not a distorted year") + "; no filing to date prints an EPS without them on this basis, so none is derived"}
+assert recast_off[2015]["ratio"] < 0.5 < recast_off[2016]["ratio"], recast_off
+recast_off = dict(sorted(recast_off.items()))
+OUT_WO = {str(y): f"${REC[y]['eps']:.2f}: {recast_off[y]['note']}" for y in (2015, 2018)}
+OWN_WO = (2016, 2017, 2019)
 
 # ── prints ──
 PRINTS = [("Q4 2017", "UT81"), ("Q1 2018", "UT83"), ("Q2 2018", "UT84"), ("Q3 2018", "UT86"), ("Q4 2018", "UT89"), ("Q1 2019", "UT91"), ("Q2 2019", "UT92"), ("Q3 2019", "UT94"), ("Q4 2019", "UT95"),
@@ -436,13 +458,15 @@ R19 = REC[2019]
 t19 = SEG["UT104"]["Total segment"]
 pt19, tx19 = row("UT104", "Income from continuing operations before income taxes", 1)[0], row("UT104", "Income tax expense", 1)[0]
 cf19, cx19 = row("UT104", "Net cash flows provided by operating activities from continuing operations", 1)[0], abs(row("UT104", "Capital expenditures", 1, r"(?i)^investing activities")[0])
-NORM19 = ("diluted EPS from continuing operations, without Carrier and Otis, as reported: 2019 $4.06. The history starts with 2019, because 2018 ($1.50) is distorted on this basis: "
-          f"{recast_off[2018]['note']}. By method r2 a distorted year that is not the latest takes the years before it. The company's adjusted EPS of 2014-2019 is on the accounts with Carrier and Otis and is not used on this basis")
+NORM19 = ("diluted EPS from continuing operations, without Carrier and Otis, as reported: " + ", ".join(f"{y} ${REC[y]['eps']:.2f}" for y in OWN_WO)
+          + "".join(f"; FY{y % 100:02d} (${REC[y]['eps']:.2f}) is left out, distorted on this basis: {recast_off[y]['note']}" for y in (2015, 2018))
+          + ". The company's adjusted EPS of 2014-2019 is on the accounts with Carrier and Otis")
 ONE19 = {**{yy: x for yy, x in one_off.items()}, **{f"{y} without Carrier and Otis": x for y, x in recast_off.items()}}
 V104 = {"published": pub("UT104"), "doc": "8-K of October 27, 2020", "sources": ["UT104", "UT96K", "UT103"], "company": RTC, "exchange": "NYSE", "symbol": "RTX", "business_line": AERO,
-        "fy_label": "FY19", "fiscal_year_ends": {"2019": "2019-12-31"}, "eps_normalized": {"2019": R19["eps"]}, "revenue_usd_b": {"2019": r4(R19["rev"] / 1000)}, "diluted_shares_m": {"2019": R19["sh"]},
-        "eps_detail": {"2019": {"printed": R19["eps"], "source": "UT104", "divided_by": 1}}, "shares_detail": {"2019": {"printed_m": R19["sh"], "source": "UT104", "times": 1}},
-        "eps_excluded": {}, "shares_note": "average diluted shares, millions", "normalization": NORM19, "one_off_test": ONE19, "pe_window_start": "2019-01-01",
+        "fy_label": "FY19", "fiscal_year_ends": {str(y): f"{y}-12-31" for y in range(2015, 2020)}, "eps_normalized": {str(y): REC[y]["eps"] for y in OWN_WO}, "basis": WO,
+        "revenue_usd_b": {str(y): r4(REC[y]["rev"] / 1000) for y in range(2015, 2020)}, "diluted_shares_m": {str(y): REC[y]["sh"] for y in range(2015, 2020)},
+        "eps_detail": {str(y): {"printed": REC[y]["eps"], "source": "UT104", "divided_by": 1} for y in OWN_WO},
+        "shares_detail": {str(y): {"printed_m": REC[y]["sh"], "source": "UT104", "times": 1} for y in range(2015, 2020)}, "eps_excluded": OUT_WO, "shares_note": "average diluted shares, millions", "normalization": NORM19, "one_off_test": ONE19, "pe_window_start": "2010-01-01",
         "prev_fy_op_margin": mg(t19[1][0], t19[0][0]), "prev_fy_op_margin_note": f"FY19 segment operating profit ${t19[1][0]:,.0f}M / segment sales ${t19[0][0]:,.0f}M, as reported (8-K of October 27, 2020)",
         "check_pretax_margin": mg(pt19, R19["rev"]), "check_pretax_note": f"FY19 income from continuing operations before income taxes ${pt19:,.0f}M / net sales ${R19['rev']:,.0f}M, as reported (8-K of October 27, 2020)",
         "tax_rate": r4(tx19 / pt19), "tax_note": f"FY19 income taxes ${tx19:,.0f}M / income from continuing operations before income taxes ${pt19:,.0f}M (8-K of October 27, 2020)",
@@ -471,10 +495,10 @@ need("UT106", ROWS["UT106"][i]), need("UT106", ROWS["UT106"][j])
 pt20, tx20 = row("UT106", PT_L, 3)[0], row("UT106", r"Income tax expense(?: \(benefit\))?", 3, "^" + PT_L)[0]
 cf20 = row("UT106", r"Cash flows provided by operating activities of continuing operations \(3\), \(4\)", 5)[0]
 cx20, rp20 = row("UT106", r"Capital expenditures \(3\), \(4\)", 5)[0], row("UT106", "Repurchases of Common Stock", 5)[0]
-V106 = {**V104, "published": pub("UT106"), "doc": "FY2020 10-K", "sources": ["UT106", "UT104", "UT105"], "fy_label": "FY20", "fiscal_year_ends": {"2019": "2019-12-31", "2020": "2020-12-31"},
-        "revenue_usd_b": {"2019": r4(K20["rev"][1] / 1000), "2020": r4(K20["rev"][0] / 1000)}, "diluted_shares_m": {"2019": K20["sh"][1], "2020": K20["sh"][0]},
-        "eps_detail": {"2019": {"printed": K20["eps"][1], "source": "UT106", "divided_by": 1}}, "shares_detail": {"2019": {"printed_m": K20["sh"][1], "source": "UT106", "times": 1}, "2020": {"printed_m": K20["sh"][0], "source": "UT106", "times": 1}},
-        "eps_excluded": {"2020": OUT20}, "normalization": NORM19 + f"; FY20 excluded: {OUT20}. The year and its days leave the EPS history and the P/E window; its sales and shares stay",
+V106 = {**V104, "published": pub("UT106"), "doc": "FY2020 10-K", "sources": ["UT106", "UT104", "UT105"], "fy_label": "FY20", "fiscal_year_ends": {str(y): f"{y}-12-31" for y in range(2015, 2021)}, "pe_window_start": "2011-01-01",
+        "revenue_usd_b": {"2015": V104["revenue_usd_b"]["2015"], **{str(2020 - i): r4(K20["rev"][i] / 1000) for i in (4, 3, 2, 1, 0)}}, "diluted_shares_m": {**{str(y): REC[y]["sh"] for y in (2015, 2016, 2017)}, **{str(2020 - i): K20["sh"][i] for i in (2, 1, 0)}},
+        "eps_detail": {str(y): {"printed": K20["eps"][2020 - y], "source": "UT106", "divided_by": 1} for y in OWN_WO},
+        "shares_detail": {**{str(y): V104["shares_detail"][str(y)] for y in (2015, 2016, 2017)}, **{str(2020 - i): {"printed_m": K20["sh"][i], "source": "UT106", "times": 1} for i in (2, 1, 0)}}, "eps_excluded": {**OUT_WO, "2020": OUT20}, "normalization": NORM19 + f"; FY20 excluded: {OUT20}. The year and its days leave the EPS history and the P/E window; its sales and shares stay",
         "prev_fy_op_margin": mg(2806, 58588), "prev_fy_op_margin_note": "FY20 segment operating profit $2,806M / segment sales $58,588M, as reported (FY2020 10-K)",
         "check_pretax_margin": mg(pt20, K20["rev"][0]), "check_pretax_note": f"FY20 loss from continuing operations before income taxes $({-pt20:,.0f})M / net sales ${K20['rev'][0]:,.0f}M, as reported (FY2020 10-K)",
         "tax_rate": r4(tx20 / pt20), "tax_note": f"FY20 income taxes ${tx20:,.0f}M / loss from continuing operations before income taxes $({-pt20:,.0f})M (FY2020 10-K)",
@@ -556,14 +580,13 @@ for sid, r, t in NEWDIV:
 Q_D = need("UT97", "Each UTC shareowner will receive one (1) share of Carrier common stock and one-half (0.5) share of Otis common stock for every one (1) share of UTC common stock")
 Q_E = need("UT97", "to be made effective at 12:01 a.m. EDT on April 3, 2020 to UTC’s shareowners of record as of 5:00 p.m. EDT on March 19, 2020, the record date for the distribution")
 EFF = "2020-04-03"
-DIST = [{"kind": "spin-off", "name": nm, "effective": EFF, "published": pub("UT97"), "source": "UT97", "shares_per_share": k, "joint_yahoo_factor": 1.589, "note": f"'{Q_D}', '{Q_E}'"}
+DIST = [{"kind": "spin-off", "name": nm, "effective": EFF, "published": pub("UT97"), "source": "UT97", "shares_per_share": k, "basis_after": WO, "note": f"'{Q_D}', '{Q_E}'"}
         for nm, k in (("Carrier Global Corporation", 1.0), ("Otis Worldwide Corporation", 0.5))]
 Q_N = need("UT98", "In connection with the Merger, the Company’s name was changed to Raytheon Technologies Corporation and its common stock is listed on the New York Stock Exchange under the symbol “RTX.”")
 Q_M = need("UT98P", "each share of Raytheon common stock has been converted in the merger into the right to receive 2.3348 shares of United Technologies common stock")
-NAMES = [{"effective": EFF, "published": pub("UT98"), "source": "UT98", "company": RTC, "business_line": AERO, "kind_text": "An aerospace and defense company",
-          "note": f"'{Q_N}'; '{Q_M}' (its press release). The accounts in force on the date are still those with Carrier and Otis and without Raytheon Company"}]
+NAMES = [{"effective": EFF, "published": pub("UT98"), "source": "UT98", "company": RTC, "note": f"'{Q_N}'; '{Q_M}' (its press release)"}]
 LIST = copy.deepcopy(old["listings"]) + [{"symbol": "RTX", "exchange": "NYSE", "published": pub("UT98"), "effective": EFF, "source": "UT98", "note": f"'{Q_N}'"}]
-assert pub("UT98") == EFF and G["YSPLIT"][EFF] == 1.589
+assert pub("UT98") == EFF and G["YSPLIT"][EFF] == 1.6954         # as retro_tool.restate_factor sets it
 
 # ── prices: 2016-2017 to the cent against the FY2017 annual report; then the company's own total returns, which cross the distributions ──
 off_ = []
@@ -588,9 +611,7 @@ for a, b in zip(ds_, ds_[1:]):
     if b[:4] != (ds_[ds_.index(b) + 1][:4] if b != ds_[-1] else "x"):
         idx[b[:4]] = round(val, 2)
 print("total return index, base 2015, the 10-K's:", tsr.split("|")[2:], "Yahoo's series:", idx)
-assert all(abs(a - idx[y]) < 0.4 for y, a in (("2016", 117.14), ("2017", 139.55), ("2018", 119.10), ("2019", 171.29)))
-gap20 = 142.64 / idx["2020"]              # Yahoo's one factor (1.589) is smaller than the two distributions were worth: a scoring matter (retro/README.md, "RTX 2018-2021")
-print("2020: the 10-K's index over Yahoo's", round(gap20, 4), "-> an implied factor of", round(1.589 * gap20, 4))
+assert all(abs(a - idx[y]) < 0.4 for y, a in (("2016", 117.14), ("2017", 139.55), ("2018", 119.10), ("2019", 171.29), ("2020", 142.64)))
 
 facts = {**old, "_doc": old["_doc"].replace("(United Technologies Corporation in this range)", "(United Technologies Corporation to 2020-04-02, Raytheon Technologies Corporation after)").replace(
              "gen_rtx_2014.py (2008-2009: gen_rtx.py, 2010-2013: gen_rtx_2010.py)", "gen_rtx_2018.py (2008-2009: gen_rtx.py, 2010-2013: gen_rtx_2010.py, 2014-2017: gen_rtx_2014.py)"),

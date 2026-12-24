@@ -1,20 +1,20 @@
 
 ════════════════════════════════════════════════════════════════════════
   RTX  ·  Raytheon Technologies Corporation  ·  $71.51  ·  RETROSPECTIVE as of 2020-12-31
-  Signal: ◉ BUY   Ratio B: 0.07x   Adj gap: +0.97  [UNDERVALUED]
-  Point-in-time: 10 sources, latest published 2020-12-31; latest print Q3 2020 (Oct 27)
+  Signal: ◎ ACCUMULATE   Ratio B: 0.85x   Adj gap: +0.11  [FAIRLY VALUED]
+  Point-in-time: 20 sources, latest published 2020-12-31; latest print Q3 2020 (Oct 27)
 ════════════════════════════════════════════════════════════════════════
 
   SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
   ──────────────────────────────────────────────────────────────────────
   Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
   ──────────────────────────────────────────────────────────────────────
-  Pratt & Whitney           $    26.2  $  26.2  $  26.2      +0.0      +0.0
+  Pratt & Whitney           $    26.2  $  26.2  $  29.7      +0.0      +3.5
     +7.7% revenues in FY19
-  Collins Aerospace System  $    32.6  $  32.6  $  32.6      +0.0      +0.0
+  Collins Aerospace System  $    32.6  $  32.6  $  37.1      +0.0      +4.5
     +56.5% revenues in FY19
   ──────────────────────────────────────────────────────────────────────
-  TOTAL                     $    58.8  $  58.8  $  58.8      +0.0      +0.0
+  TOTAL                     $    58.8  $  58.8  $  66.8      +0.0      +8.0
   FY2020E = FY19 $45.35B × (1 + 29.7%: the Q3 2020 revenue growth (no FY20 guide), applied to the year); split pro rata to FY19 segment sales (8-K of October 27, 2020, without Raytheon Company)
   Q3 2020 (Oct 27): revenues $14.75B +29.7%; Carrier n/r, Pratt & Whitney -33.9%;
   segment margin 4.67% (-1043.0bp); pre-tax margin 2.29% (-929.0bp); EPS $0.10 vs $1.11
@@ -22,9 +22,9 @@
   FY20 guide (Q4 2019 release, 8-K of April 3, 2020, Q1 2020 release): no EPS range in numbers; no revenue guide in numbers; no margin guide in numbers; Q1 2020 release: 'RTC is not providing an outlook at this time and will revisit providing a 2020 outlook at our next earnings release.' (no 2020 figure)
 
   FY2020E EPS check:  $58.8B × 9.2% pre-tax × (1−10.1%) ÷ 1.514B  =  $3.20  (FY2020E: no numeric EPS guide yet, FY19's $4.06 stands)
-  FY2022E BEAR check: $58.8B × 9.2% ÷ 1.514B  =  $3.20  (scenario $4.06)
-  FY2022E BULL check: $58.8B × 9.6% ÷ 1.514B  =  $3.34  (scenario $6.83)
-  Every 1pp of pre-tax margin ≈ $0.35 EPS ≈ $11/share at the median P/E
+  FY2022E BEAR check: $58.8B × 9.2% ÷ 1.492B  =  $3.24  (scenario $1.85)
+  FY2022E BULL check: $66.8B × 9.6% ÷ 1.492B  =  $3.85  (scenario $6.91)
+  Every 1pp of pre-tax margin ≈ $0.35 EPS ≈ $6/share at the median P/E
 
   ① SIGNAL DASHBOARD
   Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
@@ -37,13 +37,13 @@
   Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
 
   Proxy composite:    1.80 / 4.00
-  Market composite:   1.22 / 4.00  (back-solved from $72 + 15% hurdle)
-  SCA adjustment:    +0.19  ·  EPP-distance adj +0.20  →  Adj composite 2.19  →  Gap +0.97  [UNDERVALUED]
+  Market composite:   1.83 / 4.00  (back-solved from $72 + 15% hurdle)
+  SCA adjustment:    +0.14  ·  EPP-distance adj +0.00  →  Adj composite 1.94  →  Gap +0.11  [FAIRLY VALUED]
 
   Structural factors:
     +  Franchise: FY19 revenue +30.7%, segment margin 12.29%; Q3 segment margin 4.67% (-1043bp YoY), Pratt & Whitney revenues -33.9%  (+0.40 × 20%  =  +0.080)
-    +  Multiple: 17.6x FY20E vs a 30.9x 2.0-yr median (34th percentile of its own range)  (+0.27 × 25%  =  +0.068)
-    ·  Growth vs own history: Q3 2020 revenue growth (no FY20 guide) +29.7%; no revenue change in the history (FY19 only) to compare it with  (+0.00 × 20%  =  +0.000)
+    -  Multiple: 17.6x FY20E vs a 16.7x 10-yr median (70th percentile of its own range)  (-0.33 × 25%  =  -0.083)
+    +  Growth vs own history: Q3 2020 revenue growth (no FY20 guide) +29.7% vs a 4.2% 9-yr median  (+0.50 × 20%  =  +0.100)
     +  FY19 free cash flow $3.95B, dividend $1.90 a year, share repurchase $151M in 2019  (+0.30 × 15%  =  +0.045)
 
   ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
@@ -56,7 +56,7 @@
   Pre-tax margin change             -929.0bp  -590.0bp  +339.0bp  Restructuring, pension and interest c…
   Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers aerospace or def…
 
-  Bear composite:  1.00  →  Bear scenario price: ~$103  (model)  /  $60 (defined)
+  Bear composite:  1.00  →  Bear scenario price: ~$53  (model)  /  $28 (defined)
   Bear probability (proxy model):  29.4%
 
   KEY TRIGGER: Revenue growth went from +24.1% (Q2 2020) to +29.7% (Q3 2020);
@@ -67,12 +67,12 @@
   ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
   ──────────────────────────────────────────────────────────────────────
   Today's normalized EPS:          $4.06  (FY2020E: no numeric EPS guide yet, FY19's $4.06 stands)
-  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2019 25.5x, 2020 12.3x]
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2011 14.3x, 2012 14.8x, 2013 14.5x, 2014 15.4x, 2015 13.8x, 2016 12.8x, 2017 16.3x, 2018 13.4x, 2019 12.5x, 2020 9.1x]
   ────────────────────────────────────────────────────────────
-  UPDATED EPP:                     $73/share
-  Current $72 vs Updated EPP $73:  -2%  ✓ BELOW panic floor — deep-value zone
-  Bear $60 vs Updated EPP $73:  -18%  ← bear sits below the floor (multiple-driven)
-  EPP-distance adjustment (v2):    +0.20 on the composite
+  UPDATED EPP:                     $57/share
+  Current $72 vs Updated EPP $57:  +26%  moderate distance to floor
+  Bear $28 vs Updated EPP $57:  -51%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
 
   ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
   ──────────────────────────────────────────────────────────────────────
@@ -84,58 +84,58 @@
   Pre-tax margin change                     -270.0     +659.0   BASE floor (vs -929 now)
   Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
 
-  Conservative 2yr EPS:   $4.06 × (1+27.7%)² = $6.62
-  At 30x P/E (conservative):  $199/share
+  Conservative 2yr EPS:   $4.06 × (1+28.4%)² = $6.70
+  At 16x P/E (conservative):  $107/share
   + Cumul. dividends (2yr):  +$3.91/share
   ────────────────────────────────────────────────────────────
-  Conservative 2yr price:     $199  (▲127 from $72)
-  Conservative total return:  +183% over 2yr  = +92%/yr
+  Conservative 2yr price:     $107  (▲36 from $72)
+  Conservative total return:  +55% over 2yr  = +28%/yr
 
-  At 17.6x the multiple carries no premium to its 30x median, so the conservative
-  case is a growth question: breakeven at 30x needs FY2022E EPS of $2.25,
-  i.e. -25.5%/yr — the business, not the multiple, carries the risk.
+  28.4% EPS growth is what is left once the premium multiple (17.6x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2022E EPS of $4.22,
+  i.e. 2.0%/yr — the multiple, not the business, is the risk.
 
   ⑤ VOLATILITY CONTEXT
   ──────────────────────────────────────────────────────────────────────
-  52-week range:        $48.05  –  $158.44  (at 21th pct of range)
+  Range since 2020-04-03: $48.05  –  $75.32  (at 86th pct of range)
   Annual dividend:      $1.90/share  (yield 2.7%)
-  Realized vol (1yr):   79% annualized
-  Beta vs broad market: 1.27
-  1-sigma range (1yr):  $15  –  $128  ($72 ± 79%)
-  2-sigma range (1yr):  $-41  –  $184
+  Realized vol (1yr):   57% annualized
+  Beta vs broad market: 1.20
+  1-sigma range (1yr):  $31  –  $112  ($72 ± 57%)
+  2-sigma range (1yr):  $-10  –  $153
   ────────────────────────────────────────────────────────────
-  Bear $60 requires:  ~0.2σ price move  (within normal vol range)
-  An aerospace and defense company with a 1.3 beta: the stock is +43% off its April
+  Bear $28 requires:  ~1.1σ price move  (within normal vol range)
+  An aerospace and defense company with a 1.2 beta: the stock is +43% off its April
   low while revenue growth went from +24.1% (Q2 2020) to +29.7% (Q3 2020).
   The rally is in the multiple, not the numbers.
 
   ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
   ──────────────────────────────────────────────────────────────────────
   Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
-  BEAR        4.06  14.7x  $     60    29.4%     72.2%   -42.9pp  Flat EPS (no EPS change in FY19-FY19 to measure: the 0% cap); P/E to its 10th pct
-  BASE        6.83  30.9x  $    211    52.7%     20.7%   +32.0pp  EPS +29.7%/yr (Q3 revenues YoY + margin + buyback); P/E at its 2.0-yr median
-  BULL        6.83  33.4x  $    228    15.1%      5.9%    +9.2pp  EPS +29.7%/yr (no FY19-FY19 CAGR to measure: BASE's rate); P/E holds its 75th pct
-  XBULL       6.83  36.6x  $    250     2.9%      1.1%    +1.7pp  EPS +29.7%/yr (no 2-yr run in FY19-FY19: BULL's rate); P/E at its 90th pct
+  BEAR        1.85  15.0x  $     28    29.4%     27.4%    +2.0pp  EPS -32.5%/yr (worst year FY10-FY19 ex-FY18, capped at 0%); P/E to its 10th pct
+  BASE        6.91  16.7x  $    115    52.7%     54.2%    -1.5pp  EPS +30.4%/yr (Q3 revenues YoY + margin + buyback); P/E at its 10-yr median
+  BULL        6.91  17.8x  $    123    15.1%     15.5%    -0.4pp  EPS +30.4%/yr (FY10-FY19 ex-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.05  18.5x  $    186     2.9%      2.9%    -0.1pp  EPS +57.3%/yr (best 2-yr run FY10-FY19 ex-FY18, at least BULL); P/E at its 90th pct
 
-  Proxy EV (2yr): $170  /  Market EV: $103  /  Current: $72
-  Conservative EV (2yr, ④): $199 + $3.91 divs = $203 total value
-  Downside (→ Bear $60): 16.1%   Upside (→ Bull $228): 218.8%   Ratio B 0.07x  →  ◉ BUY
+  Proxy EV (2yr): $93  /  Market EV: $95  /  Current: $72
+  Conservative EV (2yr, ④): $107 + $3.91 divs = $111 total value
+  Downside (→ Bear $28): 60.8%   Upside (→ Bull $123): 72.0%   Ratio B 0.85x  →  ◎ ACCUMULATE
 
   To earn the 15%/yr hurdle from $72 the market needs $95 in two years —
-  at or below the BASE case. That is a market composite of 1.22 against a model
-  read of 2.19: the numbers support more than the price asks.
+  at or below the BASE case. That is a market composite of 1.83 against a model
+  read of 1.94: price and numbers roughly agree.
 
   ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
   ──────────────────────────────────────────────────────────────────────
   Variant                                       Ratio B  EPP gap  Adj gap  Verdict
-  Main case                                       0.07x      -2%    +0.97  UNDERVALUED / BUY
-  Multiples one band richer (p25/p75/p90/max)     0.04x      -2%    +0.97  UNDERVALUED / BUY
-  Multiples one band cheaper (p5/p25/med/p75)     0.10x      -2%    +0.68  UNDERVALUED / BUY
-  Scenario EPS +1.5pp/yr                          0.06x      -2%    +1.15  UNDERVALUED / BUY
-  Scenario EPS -1.5pp/yr                          0.09x      -2%    +1.06  UNDERVALUED / BUY
-  Structural read +0.30 (bullish SCA)             0.07x      -2%    +1.27  UNDERVALUED / BUY
-  EPP P/E +3 turns (softer floor)                 0.07x     -16%    +0.97  UNDERVALUED / BUY
-  Hurdle 10%/yr instead of 15%                    0.07x      -2%    +0.97  UNDERVALUED / BUY
+  Main case                                       0.85x     +26%    +0.11  FAIRLY VALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.75x     +26%    +0.19  FAIRLY VALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     1.02x     +26%    +0.00  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.77x     +26%    +0.16  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          0.94x     +26%    +0.06  FAIRLY VALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.85x     +26%    +0.41  MODESTLY UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.85x      +4%    +0.11  FAIRLY VALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.85x     +26%    +0.23  MODESTLY UNDERVALUED / ACCUMULATE
 
 ════════════════════════════════════════════════════════════════════════
   Key catalysts to watch (from the as-of date):
@@ -144,6 +144,6 @@
   (3) A numeric FY20 EPS guide — none yet
   (4) Orders and markets, in the Q3 2020 release's words — 'Backlog at the end of the third quarter was $152.3 billion, of which $82.1 billion was from commercial aerospace and $70.2 billion was from defense'
   (5) Capital return at 18x — share repurchase $151M in 2019: management's own read of the multiple
-  ◉ BUY  |  EPP floor $73  |  ADD below ~$179  |  TRIM above $228
+  ◎ ACCUMULATE  |  EPP floor $57  |  ADD below ~$98  |  TRIM above $123
 ════════════════════════════════════════════════════════════════════════
 
