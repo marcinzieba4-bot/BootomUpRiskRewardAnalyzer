@@ -24,24 +24,26 @@ The method r2 inputs (decided before any BA model was built; retro/README.md, "B
   - a release that says the guide does not reflect a known event and that a new one will come (Q1 2019, the 737 MAX) voids the year's range (the AAPL and LOW
     2020 rule): the last full year's EPS stands and BASE takes the latest quarter's revenue growth, until the company guides again. A guide on a restated
     year (2018, the new revenue standard) is read on the base the company states (the ACN FY19 and LMT 2018 rule),
-  - 2019 and 2020 are losses, on the company's core figure too: excluded like 2009, so 2018's EPS stands in 2020 and 2021,
+  - 2019 to 2024 are losses, on the company's core figure too: excluded like 2009, so 2018's EPS stands from 2020 on. 2025's profit is smaller than one gain on a
+    sale in it, with no figure without the gain, so it is excluded too (the AVGO FY2018 rule). No release from 2019-04-24 on guides revenue or EPS in numbers,
   - a release without an outlook table that withdraws no figure (Q3 2008, during the machinists' strike), and an announcement that the
     guide will be updated later, are words: the last numeric range stands and the words go in the guide line,
   - operating cash flow and airplane deliveries are guided too: display only, as no rule has an input for them.
 Signals: contractual backlog at the quarter's end against the year-ago quarter's end (that quarter's own release: the MSFT and LMT rule),
 revenues, commercial airplane deliveries in units, diluted EPS and the operating margin, each against the year-ago quarter in the release.
 The kind is CYCLICAL, on the 10-K's own word for its two markets (label only). OFFSHORE, CLOUD from 2012-10-30, ECOMMERCE from 2015-01-01, STREAMING from
-2015-08-04, ENERGY_TRANSITION from 2015-12-12, EV from 2020-01-01 and CRYPTO from 2020-10-21 are the themes live to 2021; none is scoped to aircraft or defense. A segment change is a vintage from the release
-that gives the last full year on the new lines (Q3 2017). The builder refuses a date on which another theme is live, and any event, split or change of name, until its encoding is decided.
+2015-08-04, ENERGY_TRANSITION from 2015-12-12, EV from 2020-01-01, CRYPTO from 2020-10-21, GENAI from 2022-11-30 and GLP1 from 2023-08-08 are the themes live to 2026; none is scoped to aircraft or defense. A segment change is a vintage from the release
+that gives the last full year on the new lines (Q3 2017, Q1 2023). The builder refuses a date on which another theme is live, and any event, split or change of name, until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
-the first trading day after it. Every release was filed on a Wednesday, before the open or during the session.
+the first trading day after it. Every release was filed on a Wednesday (from 2025 also on a Tuesday), before the open or during the session.
 
 Usage
   python3 retro/build_ba.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_ba.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_ba.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_ba.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
+  python3 retro/build_ba.py --weekly 2022-01-03 2026-12-18      # 259 dates, 2022-01-07 .. 2026-12-18
   python3 retro/build_ba.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BA/20*/ --no-index
 """
@@ -79,7 +81,9 @@ CLOUD_SCOPE = "public cloud displacing on-premise hardware, storage, legacy data
 LATER_SCOPES = {"ECOMMERCE": "online retail displacing physical stores, malls and distribution", "STREAMING": "streaming displacing linear television and pay-TV bundles",
                 "ENERGY_TRANSITION": "decarbonization stranding oil, gas and coal reserves and refining",
                 "EV": "battery-electric vehicles displacing combustion engines, their parts suppliers and fuel retail",
-                "CRYPTO": "crypto assets displacing payment networks, banks and exchanges"}      # in the order they go live
+                "CRYPTO": "crypto assets displacing payment networks, banks and exchanges",
+                "GENAI": "generative AI substituting software seats, information services, content and office work",
+                "GLP1": "GLP-1 obesity drugs reducing demand for snacks, beverages and sleep-apnea, diabetes and heart devices"}      # in the order they go live
 
 
 def eps_rng(lo, hi):
@@ -174,7 +178,8 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_pretax_margin=a["pretax_margin"], prev_fy_pretax_margin_note=a["pretax_margin_note"],
                      prev_fy_sales_growth=a["sales_growth"], prev_fy_backlog_pct=a["backlog_pct"], prev_fy_deliv_pct=a["deliv_pct"],
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})', groups=a["groups"], groups_basis=a["groups_basis"],
-                     extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+                     extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})',
+                     **{"check_words": a["check_words"]} if "check_words" in a else {})
     # a release that republishes an earlier year's EPS restates it until a 10-K vintage published after the print carries the year
     for p in prints:
         if p.get("restates") and p["published"] > h["published"]:
@@ -216,7 +221,7 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label += (f"; the check's margin is FY{last_fy % 100:02d}'s as reported, one-offs included" if last_fy < 2009 else
                       f"; the check's margin and tax rate are FY{last_fy % 100:02d}'s as reported, one-offs included")
     if cur_fy > last_fy + 1:
-        eps_label += "".join(f"; FY{y % 100:02d} is excluded from the EPS history" for y in range(last_fy + 1, cur_fy)) + f"; the check's margin and tax rate are FY{(cur_fy - 1) % 100:02d}'s as reported, charges included"
+        eps_label += "".join(f"; FY{y % 100:02d} is excluded from the EPS history" for y in range(last_fy + 1, cur_fy)) + f"; the check's margin and tax rate are FY{(cur_fy - 1) % 100:02d}'s as reported, {h.get('check_words', 'charges included')}"
     if gr:                                             # a dollar range, read against the last full year (the PFE rule)
         base_rev = gr.get("rev_base_usd_b", last_rev)       # a guide on a restated year steps from the base the company states (the ACN FY19 and LMT 2018 rule)
         fwd = [round((v / base_rev - 1) * 100, 1) for v in gr["rev_guide_usd_b"]]

@@ -8973,7 +8973,8 @@ try:
                            # figure the models quote is planted (a window start too), later words on the guide of every guided year, a later
                            # dividend, event and split (BA 2008-2009); an excluded year, a reading of CLOUD and the
                            # sentence on orders in the later vintage (BA 2010-2013); a reading of every theme live to 2017 (BA 2014-2017)
-                           # and to 2021, a restated revenue, and a withdrawal that voids every guide of the year (BA 2018-2021)
+                           # and to 2021, a restated revenue, and a withdrawal that voids every guide of the year (BA 2018-2021);
+                           # a reading of GENAI and GLP1 and the words on the check's margin (BA 2022-2026)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max([int(y) for y in {**v0["eps_normalized"], **v0.get("eps_excluded", {})}] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
         vt = dict(prev_fy_op_margin=-50.0, prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED", prev_fy_sales_growth=-60.0,
@@ -8981,11 +8982,11 @@ try:
         last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "eps_reported": -9.99, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
                              "normalization_note": "PLANTED", "op_margin": -50.0, "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "sales_growth": -60.0,
                              "backlog_pct": -60.0, "deliv_pct": -60.0, "tax_rate": 0.99, "tax_note": "PLANTED", "groups": [["PLANTED", 1, -99]],
-                             "groups_basis": "PLANTED"}
+                             "groups_basis": "PLANTED", "check_words": "PLANTED"}
         last["restates"] = {y: {"eps": 0.01, "revenue_usd_b": 0.01, "note": "PLANTED"} for y in v0["eps_normalized"]}
         v.update(vt, company="PLANTED", exchange="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED", fy_label="FY99",
                  pe_window_start="2099-01-01", prev_fy_op_margin_note="PLANTED", cash_b=99.0, cash_label="PLANTED", cash_words="PLANTED", ocf_b=99.0,
-                 cash_return_text="PLANTED", key_tail="PLANTED", theme_reads=dict.fromkeys(("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"), "PLANTED"),
+                 cash_return_text="PLANTED", key_tail="PLANTED", theme_reads=dict.fromkeys(("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"), "PLANTED"), check_words="PLANTED",
                  eps_excluded={str(y0 - 1): "PLANTED"}, revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
         for y in range(int(cutoff[:4]) - 1, int(cutoff[:4]) + 3):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "withdrawn": True, "note": "PLANTED"})
