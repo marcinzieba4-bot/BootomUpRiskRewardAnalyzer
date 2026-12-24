@@ -5804,6 +5804,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (2015: from 2012's 5.7%, not 2014's 3.4%). RICH on 116 (all of 2016 and 2017), CHEAP on 70, FAIR on 22; AVOID 116, BUY 43, ACCUMULATE 32, WATCHLIST 17.
   Weak points: 2013 and 2014 kept as reported would turn 82 dates of 2014-2015 RICH; the 2015 step from 3.4% would turn 33 CHEAP.
   Next: `gen_rhm_2018.py`, the EV reading, and press releases of preliminary figures from 2018-03-01 on rheinmetall.com (an `fy_actual` encoding if one gives EPS).
+  2018-2021: 209 dates, none refused (`gen_rhm_2018.py`, README "RHM 2018-2021"). 2020 (-0.62 as reported) stays in at the company's own 5.88 without special items (release of 2021-03-18); 2017-2019 are 5.24, 7.10, 7.77. The release of
+  2020-03-02 is a Q4 print before the report (`fy_actual`). The Q1/2020 report voids the outlook; 2021's is measured from the pro forma 2020 it states, without the pistons business. From 2021 Defence is the sum of its three successor divisions.
+  EV on the watch list, text only. RICH on 117 (all of 2018 and 2019), FAIR 49, CHEAP 43; AVOID 116, WATCHLIST 48, BUY 25, ACCUMULATE 20. Weak points: 2020 left out would turn 34 dates of 2021 CHEAP, at our own 4.84 39 RICH.
+  Build a range in one --weekly run (a split by year adds 2019-12-30). Next: `gen_rhm_2022.py`, the Annual Report 2021 (2022-03-17), GENAI.
 <!-- RHM notes end -->
 <!-- ORLY notes start -->
   ORLY (O'Reilly Automotive, Inc., Nasdaq: ORLY, CIK 898173), the hundred-and-sixty-fifth ticker, sits in `staging/retrospective/ORLY` (2008-01-04 to 2021-12-31, 731 dates,
