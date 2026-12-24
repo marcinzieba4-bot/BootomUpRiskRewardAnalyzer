@@ -105267,7 +105267,8 @@ below its own median, and even there Ratio B is 1.95 or more, because **2009's f
 
 **Checks.** Verbatim 279/279; point-in-time validation passes on all 208 dates with no warning; 113 controls all change dates from their publication on and none an earlier one. Leak scan 0 hits in 51,886 pairs (positive control 208 of 208); forward references 0;
 self-text scan 8 misses, all "Pending" or "Once Telvent DTN". Models of each vintage and print season were read by eye.
-@@FIREWALL@@
+**Firewall** (after the models and this section were committed, before any outcome): 0 files changed and no planted text at all 38 cutoffs: 2014-01-01, every source date from 2014-01-17 to 2017-10-31, 2015-01-01 (ECOMMERCE), 2015-08-04 (STREAMING),
+2015-12-12 (ENERGY_TRANSITION) and 2018-01-01 (314 to 522 models). The price files are unchanged after the runs.
 
 **Judgement calls that could carry hindsight.** The builder knows what followed. Each call follows an existing rule and was made before any outcome:
 - 2014 to 2016 at the company's adjusted EPS, which also leaves out restructuring (no class);
