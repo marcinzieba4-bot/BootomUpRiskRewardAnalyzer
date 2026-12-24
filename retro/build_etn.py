@@ -2,7 +2,7 @@
 """
 Build ETN retrospective models from the dated fact sheet (retro/facts/ETN.json).
 
-The ETN sibling of build_etn.py: the same frozen rules (retro method r2), the same weekly dates and market statistics, with Eaton's own signals
+The ETN sibling of build_emr.py: the same frozen rules (retro method r2), the same weekly dates and market statistics, with Eaton's own signals
 (retro/templates/etn_engine.py.tmpl). For each as-of date the builder
   1. selects only the history vintage, recasts, prints, guides, notes and dividends whose 'published' date is <= AS_OF,
   2. computes every market statistic from daily prices truncated at AS_OF, on the share basis of AS_OF: Yahoo's factors after AS_OF are undone
@@ -22,13 +22,20 @@ The method r2 inputs (decided before any ETN model was built; retro/README.md, "
     without currency and deals (the MMM organic local-currency rule); no outlook: the latest quarter's organic growth,
   - each guide field comes from the latest filing that states it (the WMT rule). Reported sales guides size the segment bridge only,
   - no filing guides a consolidated margin in numbers, so there is no guided margin step.
+From 2010 (ETN 2010-2013, the same rules):
+  - the 2-for-1 split effective 2011-03-01: a per-share fact is put on AS_OF's share basis; the FY2010 10-K, already on the new one, is doubled before it,
+  - growth over a year-ago loss is measured on the loss's absolute value (the CAT rule; Q1 2010 only),
+  - a sales outlook with the acquisitions stated beside it, and no end-market outlook: BASE is what is left without them (the Q4 2012 release),
+  - a guide of operating earnings with its charges in dollars is taken less those charges after tax per share (2013; the arithmetic is in the guide),
+  - from its filing the name is Eaton Corporation plc; CLOUD, live from 2012-10-30, has a reading in each vintage.
 The kind is DURABLE: no 10-K read calls the business cyclical (the MMM and CAT rule). OFFSHORE is scoped to IT services. Any other live theme, any
-event, change of name or split is refused until its encoding is decided.
+event or any other factor in Yahoo's series is refused until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a print in a print's week.
 
 Usage
   python3 retro/build_etn.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
+  python3 retro/build_etn.py --weekly 2010-01-04 2013-12-31      # the later range
   python3 retro/build_etn.py 2008-01-23
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ETN/20*/ --no-index
 """
@@ -51,22 +58,23 @@ FACTS = os.path.join(HERE, "facts", "ETN.json")
 ENGINE = os.path.join(HERE, "templates", "etn_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "ETN")
 SYMBOL = "ETN"
-LAST_SPLIT = "2004-02-24"      # 2-for-1; every per-share figure in the fact sheet comes from a filing made after it
-NEXT_FACTOR = "2011-03-01"     # Yahoo's next factor: a date on or after it needs its encoding first
+LAST_SPLIT = "2004-02-24"      # 2-for-1; every per-share figure in the fact sheet comes from a filing made after it. Later ones: the sheet's 'splits'
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder re-derives them from the fact sheet's raw figures
 ENGINE_THRESHOLDS = {"organic": (-24, -10, 5, 12), "eps": (-137, -54, 30, 73), "sales": (-35, -12, 10, 26),
                      "op_margin": (-580, -300, -30, 240), "pt_margin": (-1130, -520, 90, 370)}
 RULE_T_UNITS = {"organic": 1, "eps": 1, "sales": 1, "op_margin": 10, "pt_margin": 10}
 RAW_KEYS = {k + s for k in ("sales", "cogs", "sga", "rd", "pt", "eps") for s in ("", "_prior")} | {"organic_pct"}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "organic_pct", "organic_quote", "markets_pct",
-              "op_margin", "op_margin_bp", "pt_margin", "pt_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "segments_note", "items_note", "integration_m",
+              "op_margin", "op_margin_bp", "pt_margin", "pt_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "segments_note", "items_note", "integration_m", "integration_label",
               "diluted_shares_m", "net_debt_m", "net_debt_date", "outlook", "next_print", "fy_actual"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "revenue_usd_b", "diluted_shares_m", "sales_growth", "op_margin", "pretax_margin",
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
-GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_note", "op_eps_guide", "markets", "outgrow_m", "outgrow_base_m", "q_markets", "reported"}
-RECAST_KEYS = {"published", "source", "fy", "note", "eps_normalized", "revenue_usd_b", "diluted_shares_m"}
+GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_note", "op_eps_guide", "markets", "outgrow_m", "outgrow_base_m", "q_markets", "reported",
+              "core_m", "core_base_m", "core_note", "outgrow_note", "extra_sources", "split_sources"}
+RECAST_KEYS = {"published", "source", "fy", "note", "eps_normalized", "revenue_usd_b", "diluted_shares_m", "split_sources"}
 NOTE_KEYS = {"published", "source", "topic", "text", "quote", "ends"}
-pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
+pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 1) if a > 0 else round((b - a) / abs(a) * 100 + 0.0, 1)      # over a year-ago loss's absolute value (the CAT rule)
+grow = lambda n, g: f"{n} {g:+.1f}%" if g is not None else f"{n} new"
 
 
 def fiscal_year(day):
@@ -109,7 +117,7 @@ def derived(r):
     m = lambda x, s: x / s * 100
     om, om0 = (m(r["sales" + s] - r["cogs" + s] - r["sga" + s] - r["rd" + s], r["sales" + s]) for s in ("", "_prior"))
     pm, pm0 = (m(r["pt" + s], r["sales" + s]) for s in ("", "_prior"))
-    assert r["eps_prior"] > 0, "a year-ago loss needs its encoding first"
+    assert r["eps_prior"] != 0
     return {"sales_b": round(r["sales"] / 1000, 4), "sales_pct": pct(r["sales_prior"], r["sales"]), "organic_pct": r["organic_pct"],
             "op_margin": round(om, 2), "op_margin_bp": round((om - om0) * 100 + 0.0, 1), "pt_margin": round(pm, 2), "pt_margin_bp": round((pm - pm0) * 100 + 0.0, 1),
             "eps_q": r["eps"], "eps_q_prior": r["eps_prior"], "eps_pct": pct(r["eps_prior"], r["eps"])}
@@ -125,12 +133,60 @@ def check_print(p):
         assert p["q"] == 4 and set(a) == FYA_KEYS and a["fy"] == p["fy"] and a["eps_normalized"] > 0, (p["quarter"], "fy_actual")
 
 
+def on_basis(facts, as_of):
+    """The sheet with every per-share fact on AS_OF's share basis. A fact's basis is its own date, or the split its 'split_basis' names. A split effective
+    by AS_OF divides the figures published before it; figures already on the basis of a split still to come are multiplied back."""
+    f = {**facts}
+    lists = {"history_vintages": (), "recasts": (), "prints": (), "guides": (), "dividends": ()}
+
+    def factor(x):
+        b = x.get("split_basis", x["published"])
+        up = [s for s in facts["splits"] if b < s["effective"] <= as_of]
+        down = [s for s in facts["splits"] if s["published"] <= as_of < s["effective"] <= b]
+        words = [f"÷{s['ratio']} for the {s['ratio']}-for-1 split effective {s['effective']}" for s in up] + \
+                [f"×{s['ratio']}: stated after the {s['ratio']}-for-1 split announced but not yet effective" for s in down]
+        return math.prod(s["ratio"] for s in up) / math.prod(s["ratio"] for s in down), "; ".join(words), [s["source"] for s in up + down]
+
+    def fy_facts(x, k):
+        x = {**x}
+        for key, by in (("eps_normalized", 1 / k), ("diluted_shares_m", k)):
+            if key in x:
+                x[key] = {y: round(v * by, 4) for y, v in x[key].items()} if isinstance(x[key], dict) else round(x[key] * by, 4)
+        return x
+
+    for name in lists:
+        new = []
+        for x in facts[name]:
+            k, words, ids = factor(x) if x["published"] <= as_of else (1, "", [])
+            if k != 1:
+                x = {**x, "split_sources": ids}
+                if name in ("history_vintages", "recasts"):
+                    x = fy_facts(x, k)
+                    note = "normalization" if name == "history_vintages" else "note"
+                    x[note] = f"{x[note]}; per share {words}"
+                elif name == "prints":
+                    x.update({key: round(x[key] / k, 4) for key in ("eps_q", "eps_q_prior")}, diluted_shares_m=round(x["diluted_shares_m"] * k, 4), split_note=f"; per share {words}")
+                    if "fy_actual" in x:
+                        x["fy_actual"] = fy_facts(x["fy_actual"], k)
+                elif name == "guides":
+                    x.update({key: [round(v / k, 4) for v in x[key]] for key in ("eps_guide", "op_eps_guide") if key in x})
+                    if "eps_note" in x:
+                        x["eps_note"] += f", {words}"
+                else:
+                    x.update(quarterly=round(x["quarterly"] / k, 4), note=f"{x['note']}, {words}")
+            new.append(x)
+        f[name] = new
+    return f
+
+
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
     chart = retro_tool.chart(SYMBOL)
     # prices on AS_OF's share basis: later factors undone; a distribution before AS_OF is not a split, so its factor is undone for the days before it
-    assert LAST_SPLIT <= as_of < NEXT_FACTOR and not [x for x in facts["splits"] if x["published"] <= as_of], "a split needs its encoding first"
+    off = chart["meta"]["gmtoffset"]
+    factors = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"] for v in chart["events"]["splits"].values()}
+    assert LAST_SPLIT <= as_of and {d: r for d, r in factors.items() if LAST_SPLIT < d <= as_of} == {x["effective"]: x["ratio"] for x in facts["splits"] if x["effective"] <= as_of}, "a split needs its encoding first"
     fx = retro_tool.split_factor(chart, as_of)
     dists = facts["distributions"]
     for x in dists:
@@ -145,8 +201,10 @@ def build(as_of, facts, raw, spx, engine, out):
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     for p in public:
         check_print(p)
-    for k in ("events", "company_names"):
-        assert not [x for x in facts[k] if x["published"] <= as_of], (k, "needs its encoding first")
+    assert not [x for x in facts["events"] if x["published"] <= as_of], "an event needs its encoding first"
+    facts = on_basis(facts, as_of)
+    public = [p for p in facts["prints"] if p["published"] <= as_of]
+    renamed = [x for x in facts["company_names"] if x["published"] <= as_of][-1:]
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -199,8 +257,12 @@ def build(as_of, facts, raw, spx, engine, out):
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     for g in guides:
         assert set(g) <= GUIDE_KEYS and ("outgrow_m" in g) == ("outgrow_base_m" in g), (g["source"], "a guide field with no encoding yet")
+    assert all(("core_m" in g) == ("core_base_m" in g) == ("core_note" in g) and not ("core_m" in g and "markets" in g) for g in guides), "a core sales outlook with no encoding yet"
     stated = lambda k: next((g for g in reversed(guides) if k in g), None)
     ge, gu, go, gr, gp = (stated(k) for k in ("eps_guide", "markets", "outgrow_m", "reported", "op_eps_guide"))
+    gc = stated("core_m")
+    if gc and gu and guides.index(gu) > guides.index(gc):
+        gc = None                                  # an end-market outlook stated since
     gq = next((g for g in reversed(guides) if g.get("q_markets", {}).get("quarter") == next_q), None)
     if ge:
         lo, hi = ge["eps_guide"]
@@ -214,10 +276,14 @@ def build(as_of, facts, raw, spx, engine, out):
     if gq:
         fwd, fwd_period, fwd_short = gq["q_markets"]["pct"], next_q, f"{next_q[:2]} end-market outlook"
         fwd_label, fwd_note = f"{next_q} end-market outlook", f"the {gq['doc']}'s outlook for its end markets in the next quarter, without currency and deals"
+    elif gc:
+        fwd, fwd_period, fwd_short = [round(gc["core_m"] / gc["core_base_m"] * 100, 1)] * 2, fy_now, f"{fy_now} organic outlook"
+        fwd_label = f"{fy_now} organic growth outlook"
+        fwd_note = f"the {gc['doc']}'s sales outlook without acquisitions: {gc['core_note']}, ${gc['core_m']}M; no currency effect stated"
     elif gu:
         fwd, fwd_period, fwd_short = [round(x + extra, 1) for x in gu["markets"]], fy_now, f"{fy_now} organic outlook"
         fwd_label = f"{fy_now} organic growth outlook"
-        fwd_note = (f"the {gu['doc']}'s outlook for its end markets, {rng(gu['markets'])}" + (f", plus the ${go['outgrow_m']}M by which it expects to outgrow them ({go['doc']}), "
+        fwd_note = (f"the {gu['doc']}'s outlook for its end markets, {rng(gu['markets'])}" + (f", {go.get('outgrow_note') or 'plus the $%dM by which it expects to outgrow them' % go['outgrow_m']} ({go['doc']}), "
                     f"{extra:.1f}% of ${go['outgrow_base_m']:,.0f}M" if go else "") + "; without currency and deals")
     else:
         fwd, fwd_period, fwd_short = [latest["organic_pct"]] * 2, latest["quarter"], f"{latest['quarter'][:2]} organic sales"
@@ -230,8 +296,9 @@ def build(as_of, facts, raw, spx, engine, out):
     bits = ([f"net income per share {eps_fig} ({ge['doc']})"] if ge else ["no EPS guide in numbers"]) + \
         ([f"operating earnings per share ${money(gp['op_eps_guide'][0])}-{money(gp['op_eps_guide'][1])} before integration charges ({gp['doc']}), shown only"] if gp else []) + \
         ([f"end markets {rng(gu['markets'])} ({gu['doc']})"] if gu else ["no end-market outlook"]) + \
+        ([f"net sales without acquisitions {fwd[0]:+g}% ({gc['doc']}), used for BASE"] if gc and not gq else []) + \
         ([f"{next_q} end markets {rng(gq['q_markets']['pct'])} ({gq['doc']}), used for BASE"] if gq else []) + \
-        ([f"outgrowing them by ${go['outgrow_m']}M ({go['doc']})"] if go else []) + \
+        ([f"outgrowing them by ${go['outgrow_m']}M ({go['doc']}{', derived' if 'outgrow_note' in go else ''})"] if go else []) + \
         ([f"net sales {rng(gr['reported'])} with deals and currency ({gr['doc']}), the segment bridge only"] if gr else [])
     guide_text = f"{fy_now} guide: " + "; ".join(bits)
     # the sheet's notes, display only: an agreed purchase until its end is public
@@ -286,11 +353,12 @@ def build(as_of, facts, raw, spx, engine, out):
         assert "before the open" in same_day[-1]["release_time"], (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
-    company_, exchange = h["company"], h["exchange"]
-    ids = list(h["sources"]) + recast_ids + [p["source"] for p in prints] + [public[i - 1]["source"]] + [g["source"] for g in guides] + [d_["source"]] + [x["source"] for x in shown]
+    company_, exchange = renamed[0]["name"] if renamed else h["company"], h["exchange"]
+    split_ids = [s for x in [h, latest, ge or {}, gp or {}, d_] for s in x.get("split_sources", [])]
+    ids = list(h["sources"]) + recast_ids + [p["source"] for p in prints] + [public[i - 1]["source"]] + [s for g in guides for s in [g["source"], *g.get("extra_sources", [])]] + [d_["source"]] + split_ids + [x["source"] for x in renamed] + [x["source"] for x in shown]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
-                    "title": f"Yahoo Finance daily prices, {company_} common shares ({exchange}: {h['symbol']}) and S&P 500, truncated at AS_OF",
+                    "title": f"Yahoo Finance daily prices, {company_} {renamed[0]["shares"] if renamed else "common shares"} ({exchange}: {h['symbol']}) and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E distribution" + "".join(f" (days before {x['effective']} as traded, with the {x['name']} shares distributed then)" for x in dists if window[0] < x["effective"])})
     for s in sources:
@@ -315,7 +383,7 @@ Format: segment bridge → signal dashboard → bear anatomy → updated EPP →
 # ── RETROSPECTIVE FRAME ───────────────────────────────────────────────────────
 TICKER      = "{SYMBOL}"
 LISTED_SYMBOL = "{h["symbol"]}"   # the listing on AS_OF
-COMPANY     = {R(company_)}
+COMPANY     = {R(company_)}{f"   # SEC registrant: {renamed[0]['registrant']}; {renamed[0]['source']}, {renamed[0]['published']}" if renamed else ""}
 AS_OF       = "{as_of}"
 PRICE_DATE  = "{as_of}"
 METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs "
@@ -358,7 +426,7 @@ CONS_DIVIDEND = {dividend:.2f}   # {d_["note"]} ({d_["source"]})
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = "Operating margin change"
 
-# ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} guide ──
+# ── FACTS: latest print ({latest["source"]}, published {latest["published"]}{latest.get("split_note", "")}) and {fy_now} guide ──
 LATEST          = {R(LATEST)}
 PREV_ORG        = {R(prev)}
 EPP_TODAY_EPS   = {eps_now}   # {eps_label}
@@ -374,7 +442,7 @@ SHARES_DIL_B    = {num_lit(f"{latest['diluted_shares_m'] / 1000:.4f}", as_of)}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}%, " + ", ".join(f"{n} {g:+.1f}%" for n, _, g in h["groups"]) + f"; {latest['quarter']} organic sales {latest['organic_pct']:+g}%")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}%, " + ", ".join(grow(n, g) for n, _, g in h["groups"]) + f"; {latest['quarter']} organic sales {latest['organic_pct']:+g}%")}
 BALANCE_TEXT    = {R(f"Net debt ${latest['net_debt_m'] / 1000:.2f}B at {latest['net_debt_date']} (borrowings less cash and short-term investments), dividend ${dividend:.2f} a year")}
 ACTIVITY_TEXT   = {R(activity)}
 NOTES_TEXT      = {R(notes_text)}
@@ -383,9 +451,9 @@ THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = "Disruption theme: none in scope"
 THEME_SIGNAL_TRIGGER = "No live theme covers an industrial"
 THEME_SUMMARY        = "no disruption theme has dated evidence"
-KEY_TRIGGER_TAIL     = {R(f"{ {4: 'Four', 5: 'Five', 6: 'Six'}[len(h['groups'])] } segments sell" + chr(10) + "  to different end markets: the bear needs most of them to fall together.")}
+KEY_TRIGGER_TAIL     = {R(f"{ {4: 'Four', 5: 'Five', 6: 'Six', 7: 'Seven'}[len(h['groups'])] } segments sell" + chr(10) + "  to different end markets: the bear needs most of them to fall together.")}
 CATALYST_3      = {R(f"(3) The {fy_now} outlook — " + (f"net income per share {eps_fig} ({ge['doc']})" if ge else "no EPS guide in numbers") + f"; the {latest['quarter']} release: '{latest['outlook'].strip('“”').rstrip('.')}'")}
-CATALYST_4      = {R(f"(4) Integrating acquired businesses — charges of ${latest['integration_m'][0]:.0f}M after tax in {latest['quarter']}, ${latest['integration_m'][1]:.0f}M a year earlier")}
+CATALYST_4      = {R(f"(4) Integrating acquired businesses — {'charges and transaction costs' if 'transaction' in latest.get('integration_label', '') else 'charges'} of ${latest['integration_m'][0]:.0f}M after tax in {latest['quarter']}, ${latest['integration_m'][1]:.0f}M a year earlier")}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:

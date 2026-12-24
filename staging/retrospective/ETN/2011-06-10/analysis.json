@@ -1,0 +1,190 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ETN",
+ "company": "Eaton Corporation",
+ "as_of": "2011-06-10",
+ "price_date": "2011-06-10",
+ "price": 45.81,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: the FY2010 10-K does not call its business cyclical. The business: 'Eaton Corporation is a diversified power management company with 2010 sales of $13.7 billion'; 'Principal methods of competition in these segments are performance of products and systems, technology, customer service and support, and price' (the Electrical segments); the risk: 'Future downturns in any of the markets could adversely affect the Company’s revenues, operating results and profitability'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "DURABLE: the FY2010 10-K does not call its business cyclical. The business: 'Eaton Corporation is a diversified power management company with 2010 sales of $13.7 billion'; 'Principal methods of competition in these segments are performance of products and systems, technology, customer service and support, and price' (the Electrical segments); the risk: 'Future downturns in any of the markets could adversely affect the Company’s revenues, operating results and profitability'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.70x; +0% to EPP floor; model-vs-market gap +1.69; conservative 2yr +45%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.7,
+  "ratio_b_fmt": "0.70x",
+  "epp": 45.72,
+  "epp_gap_pct": 0.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.25,
+  "sca": 0.266,
+  "adj_composite": 3.516,
+  "market_composite": 1.83,
+  "adj_gap": 1.69,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 45.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.47,
+    "pe": 11.7,
+    "price": 5,
+    "desc": "EPS -64.9%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.72,
+    "pe": 14.6,
+    "price": 69,
+    "desc": "EPS +11.3%/yr (FY11 organic outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.46,
+    "pe": 19.0,
+    "price": 104,
+    "desc": "EPS +19.7%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.47,
+    "pe": 23.6,
+    "price": 200,
+    "desc": "EPS +49.1%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.7,
+   "epp_gap_pct": 0.2,
+   "adj_gap": 1.69,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.48,
+   "epp_gap_pct": 0.2,
+   "adj_gap": 1.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.19,
+   "epp_gap_pct": 0.2,
+   "adj_gap": 1.4,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 45.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.65,
+   "epp_gap_pct": 0.2,
+   "adj_gap": 1.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.74,
+   "epp_gap_pct": 0.2,
+   "adj_gap": 1.66,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.7,
+   "epp_gap_pct": 0.2,
+   "adj_gap": 1.99,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.7,
+   "epp_gap_pct": -19.8,
+   "adj_gap": 1.89,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.7,
+   "epp_gap_pct": 0.2,
+   "adj_gap": 1.79,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.1,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "ETN (retrospective, 2011-06-10) ◉ BUY — Ratio B 0.70x (89.1% downside to Bear $5 / +127.0% upside to Bull $104) | Adj composite 3.52 vs market 1.83: gap +1.69 [UNDERVALUED] | +0% above the EPP floor $46 (12x FY11E $3.81) | Conservative 2-yr case: +45.1% total (+22.6%/yr) | At 12.0x FY11E the 15% hurdle price $61 sits at or below the BASE case; organic sales +19.0% and EPS +80.4% in Q1 FY11, forward sales +13.3% (FY11 organic growth outlook); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "ET34",
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-25 14:06 ET, before the close",
+   "title": "Eaton Corporation, FY2010 Form 10-K (accession 0000950123-11-018511)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31277/000095012311018511/l41337e10vk.htm",
+   "supports": "the FY2010 history vintage: 2001-2010; the business and risk sentences; the FY2011 outlook"
+  },
+  {
+   "id": "ET33",
+   "published": "2011-01-27",
+   "filed": "accepted 2011-01-27 08:03 ET, before the open",
+   "title": "Eaton Corporation, Q4 and full-year 2010 results (8-K) (accession 0001157523-11-000401)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31277/000115752311000401/a6586529.htm",
+   "supports": "the Q4 FY2010 print, the FY2010 figures, the FY2011 guide, the 17 percent dividend increase and the 2-for-1 split"
+  },
+  {
+   "id": "ET35",
+   "published": "2011-04-20",
+   "filed": "accepted 2011-04-20 08:59 ET, before the open",
+   "title": "Eaton Corporation, Q1 2011 results (8-K) (accession 0001157523-11-002120)",
+   "url": "https://www.sec.gov/Archives/edgar/data/31277/000115752311002120/a6690111.htm",
+   "supports": "the Q1 FY2011 print, the FY2011 guide and the $0.34 dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2011-06-10",
+   "title": "Yahoo Finance daily prices, Eaton Corporation common shares (NYSE: ETN) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ETN/history",
+   "supports": "close $45.81 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}
