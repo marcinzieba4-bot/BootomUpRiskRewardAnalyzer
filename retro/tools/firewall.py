@@ -1500,7 +1500,10 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                            "op_m": -1.0, "op_prior_m": 1.0}, hw_m=9999.0, hw_prior_m=1.0, lic_line="PLANTED",      # (ORCL 2010-2013) the hardware and license line fields
                       lic_parts=[["PLANTED", 0.5, 5.0, -90.0], ["PLANTED", 0.5, 5.0, -90.0]], cloud_lines=[["PLANTED", 1.0, 10.0, -90.0]], lic_scope="cloud software", ia_m=1.0,
                       hw_name="PLANTED", part_guide="PLANTED",      # (ORCL 2014-2017) the split license and cloud lines, a growth rate for cloud software alone
-                      recast_note="PLANTED"),      # (ORCL 2018-2021) the year-ago quarter of the older release
+                      recast_note="PLANTED",      # (ORCL 2018-2021) the year-ago quarter of the older release
+                      q_guide={"period": "Q2 FY99", "lo": 98, "hi": 99, "quote": "PLANTED"}, eps_guide="PLANTED", guide_words="PLANTED",      # (ORCL 2022-2026) the guides in numbers and words,
+                      fy_guides=[{"fy": y, "pct": 99, "usd_b": None, "short": "PLANTED", "quote": "PLANTED"} for y in range(2020, 2031)], outlook_kind="PLANTED", rpo_quote="PLANTED",      # the remaining performance obligations
+                      sup_parts=[["PLANTED", 0.5, 5.0, -90.0], ["PLANTED", 0.5, 5.0, -90.0]]),      # and the two lines of signal 2
          # </ORCL plant>
          # <PANW plant>
          # </PANW plant>
@@ -9476,6 +9479,9 @@ try:
         v["cloud"]["adoption_quote"] = "PLANTED"
         v.update(eps_item={str(y): "PLANTED" for y in range(y0 - 9, y0 + 2)}, eps_excluded={"2098": {"source": last["source"], "eps_printed": 9.99, "note": "PLANTED"}})
         q4["fy_actual"]["eps_item"] = "PLANTED"
+        # ORCL 2022-2026: the words on rivals' AI; a later note on shares sold and one on the outlook
+        v["genai"] = {k: "PLANTED" for k in ("doc", "field_quote", "risk_quote", "own_quote")}
+        f["notes"] += [{"published": later, "source": last["source"], "topic": k, "text": "PLANTED", "quote": "PLANTED", "ends": True} for k in ("financing", "outlook")]
     # </ORCL firewall block>
     # <PANW firewall block>
     if TICKER == "PANW":   # (retro/README.md, "PANW") first the gate's test (the KHC encoding): in memory, a later history vintage with a

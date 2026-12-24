@@ -1,0 +1,32 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "ORCL",
+ "as_of": "2026-12-04",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (ORCL, benchmark SPY)",
+ "horizons": {},
+ "within_2y": {
+  "high": {
+   "date": "2026-12-21",
+   "price": 120.98
+  },
+  "low": {
+   "date": "2026-12-07",
+   "price": 94.8
+  },
+  "max_drawdown_pct": -2.8,
+  "return_to_avg_price_m12_m24_pct": null
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 3,
+   "why": "Oracle: $664B RPO and OCI ramp make it an AI beneficiary, not an AI victim; the risk is the funding - BBB- credit, $125B+ debt and negative FCF paying for the buildout",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
