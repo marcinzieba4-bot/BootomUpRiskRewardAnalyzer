@@ -4714,6 +4714,42 @@
     "note": "a later SAP product: the earliest of SAP's filings read here that names it, the FY2016 20-F 0001193125-17-060157; no other ticker's fact sheet, builder or template holds it (SAP 2014-2017)"
    },
    {
+    "term": "Callidus",
+    "first_seen": "2018-01-30",
+    "approx": true,
+    "note": "a company SAP agreed to buy in January 2018: the 6-K 0001104659-18-005109 (its release of 2018-01-30); no other ticker's fact sheet, builder or template holds it (SAP 2018-2021)"
+   },
+   {
+    "term": "Qualtrics",
+    "first_seen": "2018-11-12",
+    "approx": true,
+    "note": "a company SAP agreed to buy in November 2018: the 6-K 0001104659-18-067900 (its release of 2018-11-11, a Sunday); no other ticker's fact sheet, builder or template holds it (SAP 2018-2021)"
+   },
+   {
+    "term": "C/4HANA",
+    "first_seen": "2018-07-19",
+    "approx": true,
+    "note": "a later SAP product: the earliest of SAP's filings read here that names it, 0001104659-18-046635 (a release of 2018-07-19); no other ticker's fact sheet, builder or template holds it (SAP 2018-2021)"
+   },
+   {
+    "term": "SAP Business Technology Platform",
+    "first_seen": "2020-10-25",
+    "approx": true,
+    "note": "a later SAP product name: the earliest of SAP's filings read here that has it, 0001104659-20-118387 (a release of 2020-10-25); no other ticker's fact sheet, builder or template holds it (SAP 2018-2021)"
+   },
+   {
+    "term": "Emarsys",
+    "first_seen": "2021-01-29",
+    "approx": true,
+    "note": "a company SAP bought in 2020: the earliest of SAP's filings read here that names it, 0001104659-21-009705 (a release of 2021-01-29), so an upper bound; no other ticker's fact sheet, builder or template holds it (SAP 2018-2021)"
+   },
+   {
+    "term": "Signavio",
+    "first_seen": "2021-01-29",
+    "approx": true,
+    "note": "a company SAP agreed to buy in January 2021: the earliest of SAP's filings read here that names it, 0001104659-21-009705 (a release of 2021-01-29); no other ticker's fact sheet, builder or template holds it (SAP 2018-2021)"
+   },
+   {
     "term": "Trace Midstream",
     "first_seen": "2022-05-02",
     "approx": true,

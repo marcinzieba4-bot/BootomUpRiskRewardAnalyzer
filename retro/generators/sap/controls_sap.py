@@ -10,6 +10,7 @@ Q4 print's full-year EPS is raised 0.01; each vintage's last-year EPS is raised 
 range raised 5 points and its margin range 1 point; an outlook that ends a range gets the range +90% to +91% instead, and each announced dividend is set to 9.99.
 For 2010-2013: --from 2009-10-01 --to 2013-12-31 --start 2009-10-01 --end 2013-12-31 (the last quarter of 2009 shows that nothing moves before a publication).
 For 2014-2017: --from 2013-10-01 --to 2017-12-31 --start 2013-10-01 --end 2017-12-31; a change of company name is replaced as well.
+For 2018-2021: --from 2017-10-01 --to 2021-12-31 --start 2017-10-01 --end 2021-12-31.
 PART=k/n runs every nth control (independent parts, so they can run side by side).
 """
 import argparse

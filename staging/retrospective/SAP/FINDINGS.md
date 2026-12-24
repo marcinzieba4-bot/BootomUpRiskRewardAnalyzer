@@ -1,4 +1,4 @@
-# SAP: findings (HINDSIGHT), 2008-2009, 2010-2013 and 2014-2017
+# SAP: findings (HINDSIGHT), 2008-2009, 2010-2013, 2014-2017 and 2018-2021
 
 **Everything below is hindsight.** It was written after the 105 models were built, validated, firewalled, committed and pushed (retro/README.md, "SAP"). These are hypotheses for the live model, to be
 tested on other tickers and periods. None may feed `retro/facts/SAP.json`, `retro/build_sap.py`, the engine or any rule of any ticker (CLAUDE.md, "Tickers are separate"). Tables:
@@ -301,3 +301,111 @@ Largest fall within two years, deepest and mildest (%): -20.4 and -11.3
 1-year total returns, lowest and highest (%): -7.1 and 19.3. Two-year excess over SPY: -17.1 to 12.8
 
 Largest fall within two years, deepest and mildest (%): -21.8 and -21.8
+
+# 2018-2021 (HINDSIGHT)
+
+Written after the 209 models of this range were built, validated, firewalled, committed and pushed (retro/README.md, "SAP 2018-2021"). The same rules hold as above: hypotheses only, never inputs. Tables:
+`python3 retro/generators/sap/findings_tables.py 2018,2019,2020,2021`. Returns are in euros with dividends in; the benchmark is SPY in dollars.
+
+## What happened, in one paragraph
+
+The share went from €96.44 (2018-01-05) to €124.90 (2021-12-30), with a low of €82.47 (2018-03-02) and a high of €139.76 (2020-08-28) on the weekly dates. Over two years, dividends in, the dates of 2018
+returned -1% to +54%, those of 2019 -3% to +25%, those of 2020 -36% to +17% and those of 2021 0% to +32%. 23 of 209 cleared the 15%/yr hurdle (22 in 2018, 1 in 2021), 82 beat SPY (41 in 2018, 41 in 2021), 43 lost
+money and the call check held on 127 (11, 52, 53 and 11 by year).
+
+## Observations (hypotheses)
+
+1. **RICH on every date was right for two years and wrong for two.** It held on all 105 dates of 2019 and 2020 and on 22 of the 104 of 2018 and 2021. A constant call cannot tell these apart; the record is that of "never buy" in a period when
+   SPY did far better than SAP.
+2. **The entry price ranked the returns, as in every range so far.** The rank correlation of the price with the two-year return is -0.70 over the range and -0.89 within 2020; that of the adjusted gap is +0.55, but only +0.21 and
+   +0.29 within 2020 and 2019, and -0.42 within 2018.
+3. **The deepest gaps came before the losses.** The 51 dates with an adjusted gap of -2 or lower, 40 of them in 2020, returned -36% to +12%, median -7%. Part of that depth was an artefact: FY2019's restructuring lowers the
+   anchor to €2.78, and the sensitivity fixed before the outcomes shows the class does not need it.
+4. **The outlook cut of October 2020 gave the better entry.** The share fell from €124.90 to €91.49 within a week. Bought before it (2020-10-23), it lost 23% over two years; after it, it made 12%. The model could
+   not see it coming, and it read both dates alike.
+5. **In 2021 the guided growth, not the multiple, made the class.** With the multiple at its median, BASE took an outlook of 0% to +2% that SAP explained by customers moving to subscriptions. Two-year returns stayed modest (median +8%),
+   but over three years 47 of 52 dates cleared the hurdle and all beat SPY (+37% to +110%). Hypothesis: when a company moves from licences to subscriptions, a low revenue outlook understates what follows, and a two-year window
+   may be too short to show it.
+6. **Equity gains lifted the 2021 anchor.** €4.35 holds gains on venture investments. Without them (€3.51) no class changes, so nothing here tests whether the higher anchor misled.
+
+One plateau, one fall and one recovery of one company: 209 overlapping weekly dates are about two independent two-year windows, not evidence for a rule.
+
+## Tables
+
+### 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-12-28) | 52 | +28.3% | -1.2% to +54.2% | 22 | 41 | +21.1% | 11 |
+| FY17E €3.04 (2018-01-05 to 2018-01-26) | 4 | +39.6% | +27.9% to +41.5% | 3 | 4 | +20.9% | 0 |
+| FY18E €3.35 (2018-01-31 to 2018-12-28) | 48 | +26.9% | -1.2% to +54.2% | 19 | 37 | +23.8% | 11 |
+| latest print Q3 FY17 (2018-01-05 to 2018-01-26) | 4 | +39.6% | +27.9% to +41.5% | 3 | 4 | +20.9% | 0 |
+| latest print Q4 FY17 (2018-01-31 to 2018-04-20) | 12 | +33.3% | +6.1% to +54.2% | 6 | 12 | +33.9% | 0 |
+| latest print Q1 FY18 (2018-04-25 to 2018-07-13) | 12 | +22.8% | +12.4% to +36.8% | 2 | 11 | +16.4% | 1 |
+| latest print Q2 FY18 (2018-07-20 to 2018-10-12) | 13 | +37.8% | +28.8% to +42.3% | 10 | 13 | +14.9% | 0 |
+| latest print Q3 FY18 (2018-10-19 to 2018-12-28) | 11 | +14.5% | -1.2% to +40.7% | 1 | 1 | +31.3% | 10 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range +13.6% to +49.3%
+
+1-year total returns, lowest and highest (%): -8.9 and 41.7. Two-year excess over SPY: -36.6 to 27.4
+
+Largest fall within two years, deepest and mildest (%): -36.6 and -21.8
+
+### 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2019-01-04 to 2019-12-27) | 52 | +8.5% | -2.6% to +25.4% | 0 | 0 | +5.2% | 52 |
+| FY18E €3.35 (2019-01-04 to 2019-01-25) | 4 | +22.6% | +14.2% to +25.4% | 0 | 0 | +32.0% | 4 |
+| FY19E €3.42 (2019-01-30 to 2019-12-27) | 48 | +7.7% | -2.6% to +22.3% | 0 | 0 | +3.4% | 48 |
+| latest print Q3 FY18 (2019-01-04 to 2019-01-25) | 4 | +22.6% | +14.2% to +25.4% | 0 | 0 | +32.0% | 4 |
+| latest print Q4 FY18 (2019-01-30 to 2019-04-18) | 12 | +12.7% | +4.3% to +22.2% | 0 | 0 | +20.3% | 12 |
+| latest print Q1 FY19 (2019-04-25 to 2019-07-12) | 12 | +5.3% | -0.4% to +8.6% | 0 | 0 | +2.2% | 12 |
+| latest print Q2 FY19 (2019-07-19 to 2019-10-18) | 14 | +15.8% | +4.2% to +22.3% | 0 | 0 | +5.2% | 14 |
+| latest print Q3 FY19 (2019-10-22 to 2019-12-27) | 10 | +4.4% | -2.6% to +8.5% | 0 | 0 | -5.9% | 10 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -25.7% to +49.6%
+
+1-year total returns, lowest and highest (%): -22.2 and 41.1. Two-year excess over SPY: -54.1 to -21.1
+
+Largest fall within two years, deepest and mildest (%): -36.6 and -36.6
+
+### 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2020-01-03 to 2020-12-30) | 53 | -9.5% | -35.9% to +17.4% | 0 | 0 | -5.8% | 53 |
+| FY19E €3.42 (2020-01-03 to 2020-01-24) | 4 | +0.3% | -5.9% to +6.0% | 0 | 0 | -5.5% | 4 |
+| FY20E €2.8 (2020-01-29 to 2020-02-21) | 4 | -7.6% | -17.2% to -7.0% | 0 | 0 | -5.1% | 4 |
+| FY20E €2.78 (2020-02-28 to 2020-12-30) | 45 | -11.8% | -35.9% to +17.4% | 0 | 0 | -5.8% | 45 |
+| latest print Q3 FY19 (2020-01-03 to 2020-01-24) | 4 | +0.3% | -5.9% to +6.0% | 0 | 0 | -5.5% | 4 |
+| latest print Q4 FY19 (2020-01-29 to 2020-04-17) | 12 | -6.1% | -17.2% to +17.4% | 0 | 0 | +6.5% | 12 |
+| latest print Q1 FY20 (2020-04-22 to 2020-07-24) | 14 | -19.1% | -32.6% to -5.1% | 0 | 0 | -1.5% | 14 |
+| latest print Q2 FY20 (2020-07-28 to 2020-10-23) | 13 | -31.6% | -35.9% to -23.4% | 0 | 0 | -21.0% | 13 |
+| latest print Q3 FY20 (2020-10-30 to 2020-12-30) | 10 | +7.8% | -6.1% to +11.5% | 0 | 0 | -1.6% | 10 |
+
+3y (53 dates with one): 1 of 53 cleared, 10 beat SPY; range -13.3% to +54.1%
+
+1-year total returns, lowest and highest (%): -16.6 and 39.0. Two-year excess over SPY: -81.9 to -3.7
+
+Largest fall within two years, deepest and mildest (%): -40.3 and -36.6
+
+### 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2021-01-08 to 2021-12-30) | 47 | +7.9% | +0.3% to +32.4% | 1 | 36 | -10.9% | 11 |
+| class RICH, legacy tier WATCHLIST (2021-02-26 to 2021-03-26) | 5 | +11.7% | +9.0% to +15.0% | 0 | 5 | -5.9% | 0 |
+| FY20E €2.78 (2021-01-08 to 2021-01-22) | 3 | +6.3% | +0.4% to +8.1% | 0 | 0 | -8.4% | 3 |
+| FY21E €4.35 (2021-01-29 to 2021-12-30) | 49 | +8.4% | +0.3% to +32.4% | 1 | 41 | -9.9% | 8 |
+| latest print Q3 FY20 (2021-01-08 to 2021-01-22) | 3 | +6.3% | +0.4% to +8.1% | 0 | 0 | -8.4% | 3 |
+| latest print Q4 FY20 (2021-01-29 to 2021-04-16) | 12 | +9.0% | +3.5% to +15.0% | 0 | 9 | -8.6% | 3 |
+| latest print Q1 FY21 (2021-04-23 to 2021-07-16) | 13 | +8.7% | +1.0% to +12.3% | 0 | 11 | -13.2% | 2 |
+| latest print Q2 FY21 (2021-07-22 to 2021-10-15) | 13 | +5.7% | +0.3% to +10.4% | 0 | 10 | -10.9% | 3 |
+| latest print Q3 FY21 (2021-10-22 to 2021-12-30) | 11 | +15.3% | +3.4% to +32.4% | 1 | 11 | -2.0% | 0 |
+
+3y (52 dates with one): 47 of 52 cleared, 52 beat SPY; range +36.7% to +109.9%
+
+1-year total returns, lowest and highest (%): -31.1 and 18.2. Two-year excess over SPY: -8.8 to 28.4
+
+Largest fall within two years, deepest and mildest (%): -37.2 and -35.1

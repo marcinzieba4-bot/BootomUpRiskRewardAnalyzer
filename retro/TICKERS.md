@@ -5990,7 +5990,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Details: retro/README.md, "PANW". `FINDINGS.md` and the outcomes are hindsight only.
 <!-- PANW notes end -->
 <!-- SAP notes start -->
-  SAP (SAP AG, Xetra: SAP, Yahoo SAP.DE, euros; CIK 1000184), the hundred-and-seventy-first ticker, sits in `staging/retrospective/SAP` (2008-01-04 to 2017-12-29, 522 weekly dates).
+  SAP (SAP AG, Xetra: SAP, Yahoo SAP.DE, euros; CIK 1000184), the hundred-and-seventy-first ticker, sits in `staging/retrospective/SAP` (2008-01-04 to 2021-12-30, 731 weekly dates).
   Facts only from its 20-Fs and results 6-Ks. Calendar years; U.S. GAAP diluted EPS to the FY2009 20-F, then IFRS from FY2006, years printed before the bonus shares of December
   2006 divided by four. Yahoo's closes before 2000-01-03 are a third too high (divided by nine, not twelve): `price_series_fix` corrects them in `build_sap.py` only, retro_tool.py is unchanged.
   No outlook gives EPS, so the last full year's stands. BASE is the outlook for software and software-related service revenue at constant currencies plus the operating margin step; from 2008-10-28 the
@@ -6003,7 +6003,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017 (208 dates): SAP SE from 2014-07-08 (`company_names`). IFRS EPS as published, no year out (FY2014 litigation, FY2015 restructuring of EUR 621M). From 2015-01-20 the outlook's line is cloud and
   software revenue, without premium support (field `line` on outlooks and prints). Operating profit outlooks in euros: no margin step. ECOMMERCE, STREAMING and ENERGY_TRANSITION are read as out of scope. RICH 150,
   FAIR 42, CHEAP 16; RICH on every date from 2015-10-16, so the class says nothing about timing there. Non-IFRS EPS would move 99 classes, a five-year window 43.
-  Regenerate the sheet with gen_sap_2014.py, never the two earlier generators without --check.
+  2018-2021 (209 dates): RICH on every date, so the class says nothing about timing. IFRS EPS as published (EUR 3.35, 3.42, 2.78, 4.35), no year out (FY2019 restructuring of EUR 1.13B, FY2020 equity gains of
+  EUR 1.36B) and none restated by IFRS 15 or 16. BASE stays on the cloud and software revenue outlook, cut in April 2020; that of 2020-10-25 prints levels alone, set against the 2019 figure of the same release.
+  The Q1 2020 statement prints its tables as page images: `IMAGE` in gen_sap_2018.py holds the rows read by eye. EV and CRYPTO are read as out of scope. A five-year window moves 1 class.
+  Regenerate the sheet with gen_sap_2018.py, never the three earlier generators without --check. Rebuild earlier ranges one by one: one run over the 2013-2014 seam leaves a stray 2014-01-03.
 <!-- SAP notes end -->
 <!-- CSCO notes start -->
   CSCO (Cisco Systems, Inc., Nasdaq: CSCO, CIK 858877), the hundred-and-seventy-second ticker, sits in `staging/retrospective/CSCO` (2008-01-04 to 2009-12-31, 105 dates,
