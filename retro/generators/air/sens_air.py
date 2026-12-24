@@ -15,6 +15,8 @@ facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine0 = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = load_series("AIR.PA"), load_series("^GSPC")
 dates = weekly_dates("2008-01-01", "2009-12-31", sorted(raw), facts0["prints"])
+for _k in ("history_vintages", "prints", "guides", "dividends", "notes"):      # this range only: later facts change none of its dates
+    facts0[_k] = [x for x in facts0[_k] if x["published"] <= "2009-12-31"]
 assert len(dates) == 105
 tax = T.load_taxonomy()
 
@@ -93,8 +95,8 @@ def first_print_2001(f):
 
 def from_2001(f):
     for v in f["history_vintages"]:
-        v["revenue_eur_b"].pop("2000")
-        v["eps_excluded"].pop("2000")
+        v["revenue_eur_b"].pop("2000", None)
+        v["eps_excluded"].pop("2000", None)
 
 
 V["EPS as reported (2002 out as a loss)"] = (alter(reported), engine0, B)
