@@ -147,7 +147,8 @@ MSM.update({2010: "We shipped approximately 399 million Mobile Station Modem (MS
             2013: "We shipped approximately 716 million Mobile Station Modem (MSM) integrated circuits for CDMA- and OFDMA-based wireless devices, an increase of 21%"})
 REORG = {2012: "Effective October 1, 2012, QUALCOMM Incorporated completed a corporate reorganization in which the assets of certain of its businesses and functions, as well as the stock of certain of its "
                "direct and indirect subsidiaries, were contributed to Qualcomm Technologies, Inc. (QTI), a wholly-owned subsidiary of QUALCOMM Incorporated",
-         2013: "Substantially all of our products and services businesses, including QCT, and substantially all of our engineering, research and development functions, are operated by QTI and its subsidiaries."}
+         2013: "At the beginning of fiscal 2013, we completed a corporate reorganization in which certain assets of QUALCOMM Incorporated, as well as the stock of certain of its direct and indirect "
+               "subsidiaries, were contributed to its wholly-owned subsidiary Qualcomm Technologies, Inc. (QTI)."}
 DIVS.update({2010: (0.19, "On March 1, 2010, we announced an increase in our quarterly dividend from $0.17 to $0.19 per share of common stock."),
              2011: (0.215, "On March 8, 2011, we announced an increase in our quarterly dividend from $0.190 to $0.215 per share of common stock."),
              2012: (0.25, "On March 6, 2012, we announced an increase in our quarterly dividend from $0.215 to $0.25 per share of common stock."),
@@ -350,7 +351,7 @@ for q in NQ:
     sg, ox, ig = pct(raw["sales_prior_m"], raw["sales_m"]), pct(raw["opex_prior_m"], raw["opex_m"]), pct(raw["inventory_prior_m"], raw["inventory_m"])
     segt, segr = segment_text2(q)
     w = " ".join(f"'{quote(R[q], x)}'" for x in WORDS[q])
-    cont = ds_ = "The results of FLO TV" if q in ("Q3 FY11", "Q4 FY11", "Q1 FY12", "Q2 FY12") else ""
+    cont = "The results of FLO TV" if q in ("Q3 FY11", "Q4 FY11", "Q1 FY12", "Q2 FY12") else ""
     if cont:
         assert any("results of FLO TV" in x and "presented as discontinued operations" in x for x in lines(R[q])), q
         cont = "; from continuing operations: the FLO TV business is in discontinued operations, in the year-ago quarter too"

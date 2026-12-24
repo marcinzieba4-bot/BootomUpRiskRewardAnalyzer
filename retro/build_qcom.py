@@ -15,8 +15,10 @@ The fiscal year ends on the last Sunday in September and carries the year it end
 before any QCOM model was built or scored):
   - EPS: GAAP diluted EPS from continuing operations, each year from the latest filing that reports it (the five-year data). FY2001, a loss,
     takes the years before it, so the history and the P/E window start with FY2002 ('eps_first_excluded', 'pe_window_start' 2001-10-01: the
-    PFE 2003 and MU FY2003 rule). The pro forma figures also leave out share-based compensation, which recurs: display only (the AVGO rule);
-  - current-FY EPS: the midpoint of the fiscal-year GAAP diluted EPS range, as published. A release that says the company is not providing
+    PFE 2003 and MU FY2003 rule); from the FY2012 10-K the history is the ten fiscal years to the latest one. The FY2011 10-K moves the FLO TV
+    business to discontinued operations in FY2007-FY2011, and those years take its figures from its own date. The pro forma figures also leave out share-based compensation, which recurs: display only (the AVGO rule);
+  - current-FY EPS: the midpoint of the fiscal-year GAAP diluted EPS range, as published, discontinued operations included where the range
+    includes them (the PFE, TDG and ETN rule: the FY2011 ranges from July 2011 and the FY2012 ranges with the spectrum gain). A release that says the company is not providing
     EPS guidance ('eps_suspended', January to July 2009) voids the year's earlier EPS range, and that field only: the last full year's EPS
     stands (the LOW, ADBE and SPGI rule on a withdrawn guide, applied to the one field withdrawn);
   - forward revenue growth: the next quarter's GAAP revenue range against the same quarter a year before (the AAPL, NVDA and ADBE level rule);
@@ -26,7 +28,8 @@ before any QCOM model was built or scored):
   - the fiscal-year revenue range sets the segment bridge's total only (display);
   - dividend: the latest quarterly rate a filing states, annualized (the MSFT rule).
 The kind is DURABLE: no 10-K of the range uses the word cyclical (the MU and INTC reading). OFFSHORE, the one theme live, is scoped to IT services.
-The builder refuses any other live theme, an event, a change of company name, a distribution and a split the fact sheet does not encode.
+CLOUD, live from 2012-10-30, is read on each 10-K's
+own words ('cloud_quote'; None where the word does not appear) and stays out of scope. The builder refuses any other live theme, an event, a change of company name, a distribution and a split the fact sheet does not encode.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the
 first trading day after it. A release after the close is dated the next trading day; one of those is a Friday (2008-11-07), the week's last
@@ -37,6 +40,7 @@ Output goes to staging/retrospective/QCOM until the series is added to the archi
 Usage
   python3 retro/build_qcom.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_qcom.py --weekly 2009-01-05 2009-12-31
+  python3 retro/build_qcom.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/QCOM/20*/ --no-index
 """
 import argparse
@@ -179,6 +183,9 @@ def build(as_of, facts, raw, spx, engine, out):
         if v["published"] > as_of:      # a vintage not yet public is not looked at
             continue
         first = min(int(y) for y in v["eps_normalized"])      # the year after the excluded ones, or the first of ten full years
+        if not v["eps_first_excluded"]:      # (QCOM 2010-2013) no excluded year left in the ten: ten full years without a gap
+            assert len(v["eps_normalized"]) == HISTORY_YEARS == max(int(y) for y in v["eps_normalized"]) - first + 1, "ten full years needed"
+            continue
         assert first == max(int(y) for y in v["eps_first_excluded"]) + 1 or len(v["eps_normalized"]) == HISTORY_YEARS, "a gap in the history"
         assert len(v["eps_normalized"]) == max(int(y) for y in v["eps_normalized"]) - first + 1, "a gap in the history"
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
@@ -325,8 +332,18 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  the gross margin and inventories.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k in live] == ["OFFSHORE"], (as_of, live, "a theme with no encoding is live: decide its encoding first")
-    why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a designer and licensor of wireless chips on this date (OFFSHORE, the one theme live, is "
+    names = [k for _, k in live]
+    assert names in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, live, "a theme with no encoding is live: decide its encoding first")
+    if "CLOUD" in names:      # (QCOM 2010-2013) read on the vintage's own words: out of scope
+        assert "cloud_quote" in h, (as_of, "the vintage needs its cloud words")
+        doc = f"FY20{vintages[-1]['fy_label'][2:]} 10-K"
+        said = (f"the {doc}'s one sentence with the word is about Qualcomm's own location products ('{h['cloud_quote']}')" if h["cloud_quote"] else
+                f"the word does not appear in the {doc}")
+        why = (h["why"] + "; of the themes in taxonomy_eras.json live on this date, OFFSHORE is scoped to IT services and CLOUD (live from "
+               f"{TAXO['themes']['CLOUD']['live_from']}, scoped to '{TAXO['themes']['CLOUD']['scope']}') is read as out of scope for a designer and licensor of wireless chips: "
+               f"{said}, so the watch list is empty (the MU and INTC reading)")
+    else:
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a designer and licensor of wireless chips on this date (OFFSHORE, the one theme live, is "
            "scoped to IT services), so the watch list is empty (the MU and INTC reading)")
     cat4 = (f"(4) Inventories — {latest['inventory_pct']:+.1f}% against revenue {latest['sales_pct']:+.1f}% in {latest['quarter']} ({latest['inventory_gap_pp']:+.1f}pp)")
 
@@ -352,6 +369,10 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     rev_text = (f"Revenue: {latest['sales_note']}; {latest['inventory_note']}; {latest['eps_note']}; {latest['shares_note']}"
                 + (f"; {latest['note']}" if latest.get("note") else ""))
+    if not h["eps_first_excluded"]:      # (QCOM 2010-2013) the engine's comment on the first year of the history, once the history is ten full years
+        old = "Qualcomm's history starts with\n# FY2002 (FY2001, a loss, takes the years before it), long enough to measure every rule, so each line is r2's."
+        assert engine.count(old) == 1
+        engine = engine.replace(old, "Qualcomm's history holds\n# ten full fiscal years, long enough to measure every rule, so each line is r2's.")
     R = repr
     head = f'''#!/usr/bin/env python3
 """
