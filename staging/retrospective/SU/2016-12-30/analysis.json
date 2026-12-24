@@ -1,0 +1,310 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "SU",
+ "company": "Schneider Electric SE",
+ "as_of": "2016-12-30",
+ "price_date": "2016-12-30",
+ "price": 66.11,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electrical-equipment signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "electrical distribution, automation and control, critical power and cooling, sold worldwide to builders, industry, utilities and data centres; the company says it sells in 'marchés mondiaux, concurrentiels et cycliques' (translation: worldwide, competitive and cyclical markets; document de référence 2015, risk factors); no disruption theme live on this date applies to an electrical-equipment company: OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document de référence 2015 says that companies run their computing on their own sites, at hosts and in the cloud, and that large data centres are being built, not among its risk factors; ECOMMERCE to physical shops and consumer distribution; the document de référence 2015 says that the company's e-Shop tool feeds product data to its distributors' own online shops and that electronic commerce weighs on commercial building in China, and names electronic commerce among no risk factor; STREAMING to television networks and pay-TV, which the company does not run; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the document de référence 2015 counts renewable energy among the markets the company equips, with oil and gas as one customer group, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "electrical distribution, automation and control, critical power and cooling, sold worldwide to builders, industry, utilities and data centres; the company says it sells in 'marchés mondiaux, concurrentiels et cycliques' (translation: worldwide, competitive and cyclical markets; document de référence 2015, risk factors); no disruption theme live on this date applies to an electrical-equipment company: OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage and databases; the document de référence 2015 says that companies run their computing on their own sites, at hosts and in the cloud, and that large data centres are being built, not among its risk factors; ECOMMERCE to physical shops and consumer distribution; the document de référence 2015 says that the company's e-Shop tool feeds product data to its distributors' own online shops and that electronic commerce weighs on commercial building in China, and names electronic commerce among no risk factor; STREAMING to television networks and pay-TV, which the company does not run; ENERGY_TRANSITION to oil, gas and coal reserves and refining; the document de référence 2015 counts renewable energy among the markets the company equips, with oil and gas as one customer group, so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; Ratio B 30.22x; +48% to EPP floor; model-vs-market gap -1.16; conservative 2yr -9%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 30.22,
+  "ratio_b_fmt": "30.22x",
+  "epp": 44.76,
+  "epp_gap_pct": 47.7,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.15,
+  "sca": -0.1,
+  "adj_composite": 1.95,
+  "market_composite": 3.11,
+  "adj_gap": -1.16,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -9.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.83,
+    "pe": 11.4,
+    "price": 9,
+    "desc": "EPS -52.7%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.78,
+    "pe": 15.3,
+    "price": 58,
+    "desc": "EPS +0.7%/yr (Q3 organic sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.93,
+    "pe": 17.4,
+    "price": 68,
+    "desc": "EPS +2.6%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.57,
+    "pe": 18.7,
+    "price": 142,
+    "desc": "EPS +42.5%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 30.22,
+   "epp_gap_pct": 47.7,
+   "adj_gap": -1.16,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 8.0,
+   "epp_gap_pct": 47.7,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 47.7,
+   "adj_gap": -1.3,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 14.42,
+   "epp_gap_pct": 47.7,
+   "adj_gap": -1.12,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 47.7,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 30.22,
+   "epp_gap_pct": 47.7,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 30.22,
+   "epp_gap_pct": 18.2,
+   "adj_gap": -1.06,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 30.22,
+   "epp_gap_pct": 47.7,
+   "adj_gap": -1.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "SU (retrospective, 2016-12-30) ✕ AVOID — Ratio B 30.22x (86.4% downside to Bear €9 / +2.9% upside to Bull €68) | Adj composite 1.95 vs market 3.11: gap -1.16 [OVERVALUED] | +48% above the EPP floor €45 (12x FY16E €3.73) | Conservative 2-yr case: -9.1% total (-4.6%/yr) | At 17.7x FY16E the 15% hurdle price €87 sits above the BULL case; sales -8.0% in Q3 2016, forward revenues -1.7% (no FY16 sales objective as a range or figure, Q3 2016 organic sales growth); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "SU89",
+   "published": "2016-03-18",
+   "filed": "filed with the AMF 2016-03-17, no hour given, so used from the next trading day",
+   "title": "Schneider Electric rapport annuel 2015, document de référence",
+   "url": "https://www.bnains.org/",
+   "supports": "accounts of 2014-2015, dividend, share prices"
+  },
+  {
+   "id": "SU87",
+   "published": "2016-02-17",
+   "filed": "release of 2016-02-17, no hour given, so used from the next trading day",
+   "title": "Schneider Electric 2015 annual results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2015 results, adjusted EPS, Q4 2015 revenue, dividend, 2016 objectives"
+  },
+  {
+   "id": "SU76",
+   "published": "2015-02-19",
+   "filed": "accounts published with the release of 2015-02-19, no hour given, so used from the next trading day",
+   "title": "Schneider Electric consolidated accounts 2014",
+   "url": "https://www.se.com/",
+   "supports": "2014 income statement, cash flow, shares"
+  },
+  {
+   "id": "SU57",
+   "published": "2013-02-21",
+   "filed": "accounts published with the release of 2013-02-21, no hour given, so used from the next trading day",
+   "title": "Schneider Electric consolidated accounts 2012",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2012 income statement, cash flow, shares"
+  },
+  {
+   "id": "SU51",
+   "published": "2012-02-22",
+   "filed": "accounts published with the release of 2012-02-22, no hour given, so used from the next trading day",
+   "title": "Schneider Electric consolidated accounts 2011",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2011 income statement, cash flow, shares"
+  },
+  {
+   "id": "SU42",
+   "published": "2011-02-17",
+   "filed": "accounts published with the release of 2011-02-17, no hour given, so used from the next trading day",
+   "title": "Schneider Electric consolidated accounts 2010",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "2010 income statement, cash flow, shares"
+  },
+  {
+   "id": "SU24",
+   "published": "2009-03-18",
+   "filed": "filed with the AMF 2009-03-17, announced 2009-03-18, no hour given, so used from the next trading day",
+   "title": "Schneider Electric rapport annuel 2008, document de référence",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "accounts of 2007-2008, dividend, share prices"
+  },
+  {
+   "id": "SU16",
+   "published": "2008-03-18",
+   "filed": "filed with the AMF 2008-03-17, no hour given, so used from the next trading day",
+   "title": "Schneider Electric rapport annuel 2007, document de référence",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "accounts of 2006-2007, dividend, share prices"
+  },
+  {
+   "id": "SU8",
+   "published": "2007-03-27",
+   "filed": "filed with the AMF 2007-03-26, no hour given, so used from the next trading day",
+   "title": "Schneider Electric rapport annuel 2006, document de référence (AMF D.07-223)",
+   "url": "https://www.se.com/",
+   "supports": "accounts of 2004-2006, dividend, share prices"
+  },
+  {
+   "id": "SU88",
+   "published": "2016-02-17",
+   "filed": "accounts published with the release of 2016-02-17, no hour given, so used from the next trading day",
+   "title": "Schneider Electric consolidated accounts 2015",
+   "url": "https://www.se.com/",
+   "supports": "2015 income statement, cash flow, shares"
+  },
+  {
+   "id": "SU90",
+   "published": "2016-04-21",
+   "filed": "release of 2016-04-21, no hour given, so used from the next trading day",
+   "title": "Schneider Electric first-quarter 2016 revenue release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2016 revenue, 2016 objectives"
+  },
+  {
+   "id": "SU91",
+   "published": "2016-07-28",
+   "filed": "release of 2016-07-28, no hour given, so used from the next trading day",
+   "title": "Schneider Electric first-half 2016 results release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2016 results, Q2 2016 revenue, 2016 objectives"
+  },
+  {
+   "id": "SU92",
+   "published": "2016-07-28",
+   "filed": "accounts published with the release of 2016-07-28, no hour given, so used from the next trading day",
+   "title": "Schneider Electric half-year financial report to 30 June 2016",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2016 accounts"
+  },
+  {
+   "id": "SU93",
+   "published": "2016-10-27",
+   "filed": "release of 2016-10-27, no hour given, so used from the next trading day",
+   "title": "Schneider Electric third-quarter 2016 revenue release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q3 2016 revenue, 2016 objectives"
+  },
+  {
+   "id": "SU70",
+   "published": "2014-04-24",
+   "filed": "release of 2014-04-24, no hour given, so used from the next trading day",
+   "title": "Schneider Electric first-quarter 2014 revenue release",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "Q1 2014 revenue, 2014 objectives"
+  },
+  {
+   "id": "SU86",
+   "published": "2015-12-15",
+   "filed": "release of 2015-12-15, no hour given, so used from the next trading day",
+   "title": "Schneider Electric release on the end of its talks with AVEVA",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "talks ended"
+  },
+  {
+   "id": "SU47",
+   "published": "2011-08-01",
+   "filed": "published with the release of 2011-07-29, no hour given, so dated the next trading day",
+   "title": "Schneider Electric half-year financial report to 30 June 2011",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2011 accounts, share split"
+  },
+  {
+   "id": "SU72",
+   "published": "2014-07-30",
+   "filed": "accounts published with the release of 2014-07-30, no hour given, so used from the next trading day",
+   "title": "Schneider Electric half-year financial report to 30 June 2014",
+   "url": "https://www.info-financiere.gouv.fr/",
+   "supports": "H1 2014 accounts, the company's new legal form"
+  },
+  {
+   "id": "W0",
+   "published": "2016-12-30",
+   "title": "Yahoo Finance daily prices, SU.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/SU.PA/history",
+   "supports": "close €66.11 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}

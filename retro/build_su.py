@@ -20,9 +20,14 @@ The method r2 inputs map as follows (retro/README.md, "SU"):
 Added for 2010-2013 (retro/README.md, "SU 2010-2013"): 2009 as the half-year report of July 2010 restates it is a vintage of its own; the
 two-for-one split of 2011-09-02 (`splits`; on_basis) puts per-share figures and share counts on each date's basis; 2012 is the company's EPS
 without its goodwill write-down; a dated note leaves once two later annual reports are out; CLOUD is read on the annual report in force.
+Added for 2014-2017 (retro/README.md, "SU 2014-2017"): a company name counts from the first document read that uses it; a margin objective in
+points against the year before, before currency effects, is a step from that year's adjusted margin; new words that contradict a margin range
+replace it with no field (`margin_replaced`); 2014 to 2016 are the company's adjusted EPS from the 2015 results on; ECOMMERCE, STREAMING and
+ENERGY_TRANSITION are read like CLOUD.
 
   python3 retro/build_su.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_su.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_su.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SU/20*/ --no-index
 """
 import argparse
@@ -54,10 +59,11 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "also", "release", "r
 GUIDE_OPTIONAL = {"org_pct",          # the year's organic sales objective in numbers: [low, high]
                   "margin_pct", "margin_base", "margin_base_note", "margin_base_source",      # the EBITA margin objective, and the last full year's margin on its basis
                   "org_bound", "margin_bound",      # a stated minimum: a one-sided bound, no field; it takes the place of an earlier range
+                  "margin_replaced",  # an objective in words that contradicts the margin range before it: that range no longer stands
                   "english"}          # the company's own English text: its words need no translation
 GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "translation"}
 NOTE_KEYS = {"kind", "published", "source", "text"}
-NOTE_KINDS = ("apc", "impairment", "scrip", "areva", "telvent", "invensys")
+NOTE_KINDS = ("apc", "impairment", "scrip", "areva", "telvent", "invensys", "disposal", "aveva", "asco", "solar", "buyback")
 SOURCE_KEYS = ("published", "filed", "title", "url", "supports")      # the register's file names carry later deposit dates: never printed
 # what a results release's full year replaces in the vintage until the next document de référence
 ACTUAL_KEYS = ("prev_fy_op_margin", "prev_fy_op_margin_note", "profit_name", "prev_fy_net_margin", "prev_fy_sales_growth", "prev_fy_op_growth", "prev_fy_eps_growth", "tax_rate",
@@ -184,7 +190,7 @@ def build(as_of, facts, raw, spx, engine, out):
     unencoded = [d for d in factors if d <= as_of and d not in {s["effective"] for s in facts["splits"]}]
     assert not unencoded, (as_of, "a factor of the price data on or before AS_OF needs its record", unencoded)
     facts, split_ids = on_basis(facts, as_of)
-    for k in ("events", "distributions", "company_names"):
+    for k in ("events", "distributions"):
         if [x for x in facts[k] if x["published"] <= as_of]:
             sys.exit(f"{as_of}: the SU builder has no encoding for {k} yet; decide one first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
@@ -236,7 +242,7 @@ def build(as_of, facts, raw, spx, engine, out):
         for g in reversed(guides):
             if field in g:
                 return g
-            if bound in g:
+            if bound in g or (field == "margin_pct" and g.get("margin_replaced")):
                 return None
         return None
 
@@ -264,6 +270,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if ga and ("org_bound" in ga or "margin_bound" in ga):
         what = " and ".join(w for k, w in (("org_bound", "the sales minimum"), ("margin_bound", "the margin minimum")) if k in ga)
         guide_text += f"; {what} {'are one-sided bounds' if ' and ' in what else 'is a one-sided bound'}, no field"
+    if ga and ga.get("margin_replaced"):
+        guide_text += "; the words on the margin replace the earlier range, no field"
     margin_guided = bool(gm)
     prev_margin, prev_margin_note = h["prev_fy_op_margin"], h["prev_fy_op_margin_note"]
     fy_margin_base = prev_margin
@@ -325,7 +333,7 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
     # CLOUD (live 2012-10-30) is read on the words of the document de référence in force: the reading of the vintage's date
     reads = {t["theme"]: t for t in facts.get("theme_reads", []) if t["published"] == h["published"]}
-    assert all(k == "OFFSHORE" or (k == "CLOUD" and k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
+    assert all(k == "OFFSHORE" or (k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION") and k in reads and reads[k]["applies"] is False) for _, k, _ in live), (
         as_of, "read the live themes on the company's own documents first", live)
     scoped = "no disruption theme in the registry is live for an electrical-equipment company on this date (OFFSHORE is scoped to IT services)"
     read_ids = []
@@ -333,6 +341,7 @@ def build(as_of, facts, raw, spx, engine, out):
         scoped = ("no disruption theme live on this date applies to an electrical-equipment company: OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, "
                   f"storage and databases; {reads['CLOUD']['text']}")
         read_ids = [reads["CLOUD"]["source"]]
+        scoped += "".join("; " + reads[k]["text"] for _, k, _ in live if k not in ("OFFSHORE", "CLOUD"))      # each text opens with the theme's scope
     why = (h["business_line"] + ", sold worldwide to builders, industry, utilities and data centres; " + h["why"]
            + f"; {scoped}, so the watch list is empty")
     cat3 = f"(3) The {fy_now} objective: {ga['translation']} ({ga['doc']})" if ga else f"(3) The {fy_now} objective — none given yet"
@@ -347,9 +356,11 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} release, public by the close)"
 
     company, exchange, listed = h["company"], h["exchange"], h["listed_symbol"]
+    names = [n for n in facts["company_names"] if n["published"] <= as_of]      # a new name counts from the first document that uses it
+    company, name_ids = (names[-1]["name"], [names[-1]["source"]]) if names else (company, [])
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [x for p in prints for x in (p["source"], *p["also"])] + [x for g in guides for x in (g["source"], g.get("margin_base_source")) if x]
-           + ([dividend_src] if dividend_src else []) + [n["source"] for n in notes] + split_ids + read_ids)
+           + ([dividend_src] if dividend_src else []) + [n["source"] for n in notes] + split_ids + read_ids + name_ids)
     sources = [dict(id=i, **{k: facts["sources"][i][k] for k in SOURCE_KEYS}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": "Yahoo Finance daily prices, SU.PA (Euronext Paris, euros) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/SU.PA/history",

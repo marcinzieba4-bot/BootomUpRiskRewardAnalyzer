@@ -9123,7 +9123,7 @@ try:
             f["guides"].append({**g, "org_pct": [90.0, 95.0], "margin_pct": [90.0, 90.0], "margin_base": 1.0, "margin_base_note": "PLANTED",
                                 "margin_base_source": last["source"]})
             f["guides"].append({**g, "org_bound": 90.0, "margin_bound": 90.0})
-        for k in ("apc", "impairment", "scrip", "areva", "telvent", "invensys"):
+        for k in ("apc", "impairment", "scrip", "areva", "telvent", "invensys", "disposal", "aveva", "asco", "solar", "buyback"):
             f["notes"].append({"kind": k, "published": later, "source": last["source"], "text": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "annual": 99.99, "note": "PLANTED"})
         for k in ("events", "distributions"):
@@ -9131,6 +9131,12 @@ try:
         # (SU 2010-2013) a later split and a later CLOUD reading
         f["splits"].append({"published": later, "source": last["source"], "effective": later, "ratio": 10, "label": "PLANTED", "note": "PLANTED"})
         f["theme_reads"].append({"theme": "CLOUD", "published": later, "source": last["source"], "applies": True, "text": "PLANTED", "searched": "PLANTED"})
+        # (SU 2014-2017) a later company name, later readings of the other themes, a later objective in words that replaces a margin range
+        f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED", "note": "PLANTED"})
+        for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"):
+            f["theme_reads"].append({"theme": k, "published": later, "source": last["source"], "applies": True, "text": "PLANTED", "searched": "PLANTED"})
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": "PLANTED", "translation": "PLANTED", "margin_replaced": True})
     # </SU firewall block>
     # <AIR firewall block>
     if TICKER == "AIR":    # (retro/README.md, "AIR") a later Q4 print with absurd full-year actuals for the year after the latest one before CUTOFF; a later

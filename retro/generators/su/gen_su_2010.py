@@ -29,6 +29,8 @@ from fetch_su import PAGES, URLS  # noqa: E402
 
 D = sys.argv[1]
 CHECK = "--check" in sys.argv
+if "--out" in sys.argv:                            # gen_su_2014.py regenerates this range as its base
+    OUT = sys.argv[sys.argv.index("--out") + 1]
 CHECKLIST = {}
 _BASE = os.path.join(D, "SU_2008_2009.json")
 subprocess.run([sys.executable, "-I", os.path.join(HERE, "gen_su.py"), D, "--out", _BASE], check=True, stdout=subprocess.DEVNULL)

@@ -5780,6 +5780,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   report of 2010-07-30, a vintage of its own; its one-offs stay in (no adjusted EPS published). 2012 is the company's €3.73 without its goodwill write-down. Guided EBITA margins step from the basis each objective
   names; sales objectives in words give no field. CLOUD read on the annual reports: does not apply. **2009's -53% sets BEAR throughout** (71 classes hang on it). Yahoo's SU.PA lacks 24 and 31 December 2010 and
   2012. Next: 2014 starts on 2014-01-06; Yahoo's dividends of May 2014 and May 2018 are wrong (€1.87 and €2.20 declared; README, "SU 2010-2013").
+  2014-2017 (208 dates, none refused): RICH and AVOID on all 208. 2015 is the company's adjusted €3.73 (€2.46 diluted as reported), 2016 €3.77 and, from March 2016, 2014 €3.51; as reported no class moves. **2009's
+  -53% still sets BEAR on every date** (without it 7 classes and 30 tiers move); it leaves with the 2018 results. Margin objectives are steps in points on adjusted EBITA, before currency; words that contradict a range replace it
+  (`margin_replaced`, July 2015); the 2017 sales ranges leave out Infrastructure, so they fill no field. The name is Schneider Electric SE from 2014-07-30. ECOMMERCE, STREAMING and ENERGY_TRANSITION are read like CLOUD: none applies.
+  From February 2015 to October 2016 the releases are in DILA's folder `BWR`, not `ECO`; three results releases and the yearly accounts from 2014 come from se.com. Build in one `--weekly` run: split at a year's end it adds 2014-12-31.
+  Next: 2018 starts on 2018-01-01 (README, "SU 2014-2017", "Extending").
 <!-- SU notes end -->
 <!-- AIR notes start -->
   AIR (European Aeronautic Defence and Space Company EADS N.V. in these years, later Airbus; Euronext Paris: EAD, Yahoo AIR.PA, euros), the hundred-and-sixty-third ticker, sits in
