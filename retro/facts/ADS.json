@@ -6020,7 +6020,7 @@
    "eps_pct": -153.6,
    "shares_m": 178.558,
    "margin_guide": null,
-   "next_print": "Q1 2024 print (first-quarter results, May)",
+   "next_print": "Q1 2024 print (first-quarter results)",
    "also": [
     "AD131"
    ]
@@ -6071,7 +6071,7 @@
    "eps_pct": null,
    "shares_m": 178.558,
    "margin_guide": null,
-   "next_print": "Q2 2024 print (half-year results, August)"
+   "next_print": "Q2 2024 print (half-year results)"
   },
   {
    "quarter": "Q2 2024",
@@ -6119,7 +6119,7 @@
    "eps_pct": 606.9,
    "shares_m": 178.56,
    "margin_guide": null,
-   "next_print": "Q3 2024 print (nine-month results, November)",
+   "next_print": "Q3 2024 print (nine-month results)",
    "also": [
     "AD138"
    ]
@@ -6170,7 +6170,7 @@
    "eps_pct": 165.7,
    "shares_m": 178.56,
    "margin_guide": null,
-   "next_print": "Q4 2024 print (annual results, March)",
+   "next_print": "Q4 2024 print (annual results)",
    "also": [
     "AD138"
    ]
@@ -6221,7 +6221,7 @@
    "eps_pct": null,
    "shares_m": 178.563,
    "margin_guide": null,
-   "next_print": "Q1 2025 print (first-quarter results, May)",
+   "next_print": "Q1 2025 print (first-quarter results)",
    "also": [
     "AD143"
    ]
@@ -6272,7 +6272,7 @@
    "eps_pct": 154.2,
    "shares_m": 178.563,
    "margin_guide": null,
-   "next_print": "Q2 2025 print (half-year results, August)"
+   "next_print": "Q2 2025 print (half-year results)"
   },
   {
    "quarter": "Q2 2025",
@@ -6320,7 +6320,7 @@
    "eps_pct": 118.0,
    "shares_m": 178.552,
    "margin_guide": null,
-   "next_print": "Q3 2025 print (nine-month results, November)",
+   "next_print": "Q3 2025 print (nine-month results)",
    "also": [
     "AD149",
     "AD150"
@@ -6372,7 +6372,7 @@
    "eps_pct": 56.8,
    "shares_m": 178.552,
    "margin_guide": null,
-   "next_print": "Q4 2025 print (annual results, March)",
+   "next_print": "Q4 2025 print (annual results)",
    "also": [
     "AD149",
     "AD153"
@@ -6424,7 +6424,7 @@
    "eps_pct": 75.9,
    "shares_m": 178.565,
    "margin_guide": null,
-   "next_print": "Q1 2026 print (first-quarter results, May)",
+   "next_print": "Q1 2026 print (first-quarter results)",
    "also": [
     "AD156"
    ]
@@ -6475,7 +6475,7 @@
    "eps_pct": 10.7,
    "shares_m": 178.565,
    "margin_guide": null,
-   "next_print": "Q2 2026 print (half-year results, August)"
+   "next_print": "Q2 2026 print (half-year results)"
   },
   {
    "quarter": "Q2 2026",
@@ -6523,7 +6523,7 @@
    "eps_pct": 7.6,
    "shares_m": 176.272,
    "margin_guide": null,
-   "next_print": "Q3 2026 print (nine-month results, November)",
+   "next_print": "Q3 2026 print (nine-month results)",
    "also": [
     "AD161"
    ]
@@ -6574,7 +6574,7 @@
    "eps_pct": 25.7,
    "shares_m": 176.272,
    "margin_guide": null,
-   "next_print": "Q4 2026 print (annual results, March)",
+   "next_print": "Q4 2026 print (annual results)",
    "also": [
     "AD161"
    ]

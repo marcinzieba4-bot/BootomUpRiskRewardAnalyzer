@@ -7,6 +7,7 @@ does (a fact that changes nothing is 'inert').
     python3 retro/generators/ads/controls_ads.py --from 2010-01-01 --to 2013-12-31 --start 2008-01-01 --end 2013-12-31      # the facts of 2010-2013
     python3 retro/generators/ads/controls_ads.py --from 2014-01-01 --to 2017-12-31 --start 2013-11-08 --end 2017-12-31      # the facts of 2014-2017
     python3 retro/generators/ads/controls_ads.py --from 2018-01-01 --to 2021-12-31 --start 2017-11-10 --end 2021-12-31      # the facts of 2018-2021
+    python3 retro/generators/ads/controls_ads.py --from 2022-01-01 --to 2026-12-31 --start 2021-11-11 --end 2026-12-18      # the facts of 2022-2026
 
 Each print's gross profit is raised EUR 100M (its margin re-derived), its currency-neutral growth lowered 5 points and its order backlogs 9; a named
 operating margin is raised one point; an earnings range is raised 0.50 and an operating margin outlook one point; a net income outlook is raised EUR 100M and a sales outlook two points; each vintage's last-year EPS is raised 0.01; each outlook's words and each dated note are replaced; each
@@ -113,6 +114,9 @@ for i, d in enumerate(facts0["dividends"]):
 for i, t in enumerate(facts0.get("theme_reads", [])):
     if inside(t):
         cs.append((f"{t['theme']} reading of {t['published']}, text replaced", t["published"], lambda f, i=i: f["theme_reads"][i].update(text="CONTROL")))
+for i, t in enumerate(facts0.get("report_texts", [])):
+    if inside(t):
+        cs.append((f"words of the annual report of {t['published']}, text replaced", t["published"], lambda f, i=i: f["report_texts"][i].update(why="CONTROL")))
 for i, n in enumerate(facts0["company_names"]):
     if inside(n):
         cs.append((f"company name of {n['published']}", n["published"], lambda f, i=i: f["company_names"][i].update(name="CONTROL")))

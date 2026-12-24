@@ -193,6 +193,8 @@ for f, w in WANT.items():
         assert RAW[f][k] == v, (f, k, RAW[f][k], v)
 for f in RAW:      # the releases name an 'order book' in words only
     assert not re.search(r"(?i)(backlog|order ?book)[^.]{0,120}\d+ ?%", text(f)), (f, "an order backlog figure: read it")
+# from 2024 the quarters' results come out in April, July and October, by financial calendars printed only in annual reports: the next print is named without its month
+NEXT_PRINT = lambda f, qn, y: G["NXT"][qn].format(y=y, n=y + 1) if PUB(f) < "2024-01-01" else re.sub(r", \w+\)", ")", G["NXT"][qn].format(y=y, n=y + 1))
 HALF = {2022: HR22, 2023: HR23, 2024: HR24, 2025: HR25, 2026: HR26}
 SHEET = {2021: FS21, 2022: FS22, 2023: FS23, 2024: FS24, 2025: FS25}
 for quarter, f, span in P:
@@ -206,7 +208,7 @@ for quarter, f, span in P:
         "cn_pct": CN[f], "backlog_pct": None, "gross_margin": round(m("gross", 0), 2), "gross_margin_bp": round((m("gross", 0) - m("gross", 1)) * 100, 1), "op_margin": round(m("op", 0), 2),
         "op_margin_bp": round((m("op", 0) - m("op", 1)) * 100, 1), "inventory_pct": pct(*r["inv"]), "inventory_gap": round((r["inv"][0] / r["inv"][1] - r["sales"][0] / r["sales"][1]) * 100, 1),
         "eps": r["eps"][0], "eps_prior": r["eps"][1], "eps_pct": pct(*r["eps"]) if r["eps"][1] > 0 else None, "shares_m": round(SHR[f], 3), "margin_guide": None,
-        "next_print": G["NXT"][qn].format(y=y, n=y + 1), **also})
+        "next_print": NEXT_PRINT(f, qn, y), **also})
 
 # ══════════════════════════════════════════════════════════════════
 # 3. The history vintages. EPS: diluted, from continuing operations, without the one-offs for which the company prints a figure (goodwill, the tax effect of 2017).
