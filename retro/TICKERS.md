@@ -5709,6 +5709,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   The 2019 range is void from the Q1 2019 release ("does not reflect 737 MAX impacts"), and 2019 and 2020 are excluded as losses, on core EPS too. So 2018's $17.85 is the anchor from 2019-04-25 to the end, and BASE the latest quarter's
   revenue growth. No dividend from 2020-03-23. EV and CRYPTO are out of scope; the builder refuses dates from 2022-11-30 (GENAI). RICH 110, CHEAP 85, FAIR 14; CHEAP in 2020-2021 means cheap against 2018's earnings (78 classes move with
   a derived 2019 EPS, 33 if the 2019 range stood). RICH often comes with tier BUY: the class reads a negative BASE, the tier does not (README, "BA 2018-2021").
+  2022-2026: 259 more weekly dates to 2026-12-18, none refused (`gen_ba_2022.py`), the last range. 2021 to 2024 are losses on core EPS too, and 2025's $2.48 holds a gain of $11.83 a share on the Digital Aviation Solutions sale, so all five
+  are excluded and 2018's $17.85 is current-year EPS on every date, with 8 usable years in January 2022 and 3 in 2026. No release guides revenue or EPS in numbers. The preliminary quarters, the offerings of October 2024, Spirit AeroSystems and the
+  digital sale are words. Boeing Capital leaves the segment lines on 2023-04-26. GENAI and GLP1 are out of scope. CHEAP and BUY on all 259: cheap against 2018's earnings only (47 classes move if 2025 stays at $2.48, 231 with a derived 2019 EPS, none with
+  any signal) (README, "BA 2022-2026").
 <!-- BA notes end -->
 <!-- ETN notes start -->
   ETN (Eaton Corporation, NYSE: ETN, CIK 31277) is in staging for 2008-2009: 105 weekly dates, 2008-01-04 to 2009-12-31, none refused. Calendar year; the EMR
