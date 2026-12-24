@@ -1,0 +1,217 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NOW",
+ "company": "ServiceNow, Inc.",
+ "as_of": "2018-03-09",
+ "price_date": "2018-03-09",
+ "price": 172.76,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); subscription revenue, deferred revenue, margin and expense signals with ServiceNow's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'ServiceNow is a leading provider of enterprise cloud computing solutions that define, structure, manage and automate services for global enterprises.' 'We generally offer our services on an annual subscription fee basis' 'The markets for our solutions generally are rapidly evolving and highly competitive, with relatively low barriers to entry.' The FY2017 10-K names a season, not a cycle, in when customers sign: 'We have historically experienced seasonality in terms of when we enter into customer agreements for our services.'; no disruption theme in the registry covers this business on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining'): the FY2017 10-K names the cloud as ServiceNow's own delivery, the side that displaces on-premise software, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'ServiceNow is a leading provider of enterprise cloud computing solutions that define, structure, manage and automate services for global enterprises.' 'We generally offer our services on an annual subscription fee basis' 'The markets for our solutions generally are rapidly evolving and highly competitive, with relatively low barriers to entry.' The FY2017 10-K names a season, not a cycle, in when customers sign: 'We have historically experienced seasonality in terms of when we enter into customer agreements for our services.'; no disruption theme in the registry covers this business on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining'): the FY2017 10-K names the cloud as ServiceNow's own delivery, the side that displaces on-premise software, so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.46x; +31% to EPP floor; model-vs-market gap -0.64; conservative 2yr +31%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.46,
+  "ratio_b_fmt": "0.46x",
+  "epp": 131.68,
+  "epp_gap_pct": 31.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.6,
+  "sca": -0.1,
+  "adj_composite": 1.5,
+  "market_composite": 2.14,
+  "adj_gap": -0.64,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 30.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.08,
+    "pe": 1691.2,
+    "price": 135.3,
+    "desc": "Flat EPS (no EPS change in FY11 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.13,
+    "pe": 1844.4,
+    "price": 239.77,
+    "desc": "EPS +25.8%/yr (Q1 guide YoY + margin + buyback); P/E at its 47-trading-day ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 median"
+   },
+   "BULL": {
+    "eps": 0.13,
+    "pe": 1959.5,
+    "price": 254.74,
+    "desc": "EPS +25.8%/yr (no FY11 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.13,
+    "pe": 2083.4,
+    "price": 270.84,
+    "desc": "EPS +25.8%/yr (no 2-yr run in FY11: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.46,
+   "epp_gap_pct": 31.2,
+   "adj_gap": -0.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.33,
+   "epp_gap_pct": 31.2,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.58,
+   "epp_gap_pct": 31.2,
+   "adj_gap": -1.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.37,
+   "epp_gap_pct": 31.2,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 31.2,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.46,
+   "epp_gap_pct": 31.2,
+   "adj_gap": -0.34,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.46,
+   "epp_gap_pct": 31.0,
+   "adj_gap": -0.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.46,
+   "epp_gap_pct": 31.2,
+   "adj_gap": -0.26,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 30.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "NOW (retrospective, 2018-03-09) ◉ BUY — Ratio B 0.46x (21.7% downside to Bear $135.30 / +47.5% upside to Bull $254.74) | Adj composite 1.50 vs market 2.14: gap -0.64 [OVERVALUED] | +31% above the EPP floor $131.68 (1646x FY18E $0.08) | Conservative 2-yr case: +30.9% total (+15.4%/yr) | At 2159.5x FY18E the 15% hurdle price $228.48 sits at or below the BASE case; revenue +41.7% YoY in Q4 2017, forward revenues +31-32% (Q1 2018 subscription revenue guide $525-530M vs $388M a year earlier, in constant currency as stated); no theme in the registry is live for a cloud software company on this date (OFFSHORE is scoped to IT services, CLOUD is scoped to on-premise IT, ECOMMERCE is scoped to physical retail, STREAMING is scoped to linear TV and pay-TV, ENERGY_TRANSITION is scoped to fossil reserves and refining).",
+ "sources": [
+  {
+   "id": "NW45",
+   "published": "2018-03-01",
+   "filed": "accepted 2018-02-28 17:25 ET (after the 16:00 ET close)",
+   "title": "ServiceNow FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371518000058/now-20171231x10k.htm",
+   "supports": "the statements of operations and selected data, the business description, competition, seasonality, the listing and the dividend policy"
+  },
+  {
+   "id": "NW28",
+   "published": "2017-03-01",
+   "filed": "accepted 2017-02-28 16:57 ET (after the 16:00 ET close)",
+   "title": "ServiceNow FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371517000026/now-20161231x10k.htm",
+   "supports": "the statements of operations and selected data, the business description, competition, seasonality, the listing and the dividend policy"
+  },
+  {
+   "id": "NW25",
+   "published": "2014-02-28",
+   "filed": "accepted 2014-02-28 08:26 ET, before the open",
+   "title": "ServiceNow FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371514000044/now-20131231x10k.htm",
+   "supports": "the statements of operations and selected data, the business description, competition, seasonality, the listing and the dividend policy"
+  },
+  {
+   "id": "NW27",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-25 17:24 ET (after the 16:00 ET close)",
+   "title": "ServiceNow FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000137371516000324/now-20151231x10k.htm",
+   "supports": "the statements of operations and selected data, the business description, competition, seasonality, the listing and the dividend policy"
+  },
+  {
+   "id": "NW29",
+   "published": "2018-02-01",
+   "filed": "accepted 2018-01-31 16:26 ET (after the 16:00 ET close)",
+   "title": "ServiceNow Q4 2017 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000115752318000166/a51751387ex99_1.htm",
+   "supports": "the Q4 2017 statements of operations and balance sheet, the GAAP to non-GAAP reconciliation, the financial outlook and its reconciliation to GAAP"
+  },
+  {
+   "id": "NW23",
+   "published": "2017-10-26",
+   "filed": "accepted 2017-10-25 16:12 ET (after the 16:00 ET close)",
+   "title": "ServiceNow Q3 2017 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1373715/000115752317002789/a51704779ex99_1.htm",
+   "supports": "the Q3 2017 statements of operations and balance sheet, the financial outlook and its reconciliation to GAAP"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-03-09",
+   "title": "Yahoo Finance daily prices, ServiceNow, Inc. common stock (NYSE: NOW) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NOW/history",
+   "supports": "close $172.76 as traded on AS_OF, 52-week range, realized vol, beta, the 47-trading-day ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 P/E distribution from 2018-01-02"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2083 after 2018 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-24"
+}

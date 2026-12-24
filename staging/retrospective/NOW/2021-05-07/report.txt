@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  NOW  ·  ServiceNow, Inc.  ·  $483.51  ·  RETROSPECTIVE as of 2021-05-07
+  Signal: ◉ BUY   Ratio B: 0.58x   Adj gap: -0.47  [MODESTLY OVERVALUED]
+  Point-in-time: 10 sources, latest published 2021-05-07; latest print Q1 2021 (Apr 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2021E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Subscription                  $ 5.400  $5.400  $11.921   +0.000   +6.521
+    +31.7% revenue in FY20
+  Professional services and ot  $ 0.294  $0.294  $0.650   +0.000   +0.356
+    +13.8% revenue in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 5.694  $5.694  $12.571   +0.000   +6.877
+  FY2021E = FY20 $4.519B × (1 + 26.0%: the Q1 2021 total revenue growth in constant currency); split pro rata to FY20 revenue lines
+  Q1 2021 (Apr 28): revenue $1.360B +30.0% YoY (+8.8% QoQ); subscription +29.9%; deferred revenue +34.9%; R&D + S&M + G&A +24.5%;
+  gross margin 78.01% (-66.6bp); operating margin 7.13% (+244.8bp); EPS $0.41 vs $0.24
+  Revenue: revenue $1,360.0M vs $1,046.0M a year earlier, $1,250.3M the quarter before; subscription $1,293.0M vs $995.0M; deferred revenue $3,044.0M vs $2,255.7M a year earlier (the Q1 2020 balance); GAAP diluted EPS $0.41 vs $0.24; weighted diluted shares 202.0M
+  Q2 2021: no outlook in figures in the release ('ServiceNow will provide forward-looking guidance in connection with this quarterly announcement on its earnings conference call and webcast', NW42); the latest quarter's total revenue growth in constant currency stands in; no fiscal-year EPS guide and no margin guide
+
+  FY2021E EPS check:  $5.694B × 3.3% pre-tax × (1−20.6%) ÷ 0.202B  =  $0.74  (FY2021E: no fiscal-year EPS guide, so the $0.59 of FY2020, the last full year, stands)
+  FY2023E BEAR check: $5.694B × 3.3% ÷ 0.225B  =  $0.66  (scenario $0.59)
+  FY2023E BULL check: $12.571B × 3.7% ÷ 0.225B  =  $1.64  (scenario $0.92)
+  Every 1pp of pre-tax margin ≈ $0.224 EPS ≈ $173.05/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Subscription revenue growth           +80.0%    ≥98.0%   ≥116.0%   ≥371.0%    +29.9%  ⚠ BEAR  █░░░
+  Deferred revenue growth               +31.0%    ≥70.0%   ≥109.0%   ≥143.0%    +34.9%  ⚠ BEAR  █░░░
+  Gross margin change                 -3720.0bp  ≥-1700.0bp  ≥330.0bp  ≥1120.0bp   -66.6bp  ◦ BASE  ██░░
+  Opex growth less revenue            +277.0pp   ≤96.0pp  ≤-86.0pp  ≤-283.0pp    -5.5pp  ◦ BASE  ██░░
+  Operating margin change             -12630.0bp  ≥-3490.0bp  ≥5660.0bp  ≥15530.0bp  +244.8bp  ◦ BASE  ██░░
+  Disruption theme: none in scope       +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   2.06 / 4.00  (back-solved from $483.51 + 15% hurdle)
+  SCA adjustment:    -0.01  ·  EPP-distance adj +0.00  →  Adj composite 1.59  →  Gap -0.47  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenue +30.6%, gross margin 78.2%; Q1 subscription revenue +29.9%, gross margin 78.01% (-67bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 819.5x FY21E vs a 772.9x 1.3-yr ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 median (58th percentile of its own range)  (-0.13 × 25%  =  -0.033)
+    -  Growth vs own history: Q1 2021 total revenue growth in constant currency (no Q2 2021 guide in figures) +26% vs a 38.3% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and investments $4.804B, long-term debt $1,611.0M (Q1 2021), FY20 cash from operations $1.787B, no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Subscription revenue growth           +29.9%    +80.0%  +50.1%  New subscriptions and renewals slow: …
+  Deferred revenue growth               +34.9%    +31.0%   -3.9%  Billings slow ahead of revenue: the n…
+  Gross margin change                  -66.6bp  -3720.0bp  -3653.4bp  Data-center and service costs outgrow…
+  Opex growth less revenue              -5.5pp  +277.0pp  +282.5pp  Sales and marketing, R&D and G&A do n…
+  Operating margin change             +244.8bp  -12630.0bp  -12874.8bp  Operating leverage works in reverse
+  Disruption theme: none in scope       +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers this …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$409.69  (model)  /  $297.30 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: revenue went from +31.4% (Q4 2020) to +30.0% YoY (Q1 2021), +8.8% on the quarter before;
+  the bear case needs a downturn in gross margin (-66.6bp now)
+  and deferred revenue growth (+34.9% YoY) giving way. New contracts slow first; the bear needs customers
+  to stop renewing and adding users at the same time.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.59  (FY2021E: no fiscal-year EPS guide, so the $0.59 of FY2020, the last full year, stands)
+  Min viable P/E at panic:          604x  [median of calendar-year P/E lows: 2020 423.0x, 2021 786.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $356.36/share
+  Current $483.51 vs Updated EPP $356.36:  +36%  moderate distance to floor
+  Bear $297.30 vs Updated EPP $356.36:  -17%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Subscription revenue growth                   98.0      +68.1   BASE floor (vs +30 now)
+  Deferred revenue growth                       70.0      +35.1   BASE floor (vs +35 now)
+  Gross margin change                        -1700.0    -1633.4   BASE floor (vs -67 now)
+  Opex growth less revenue                      96.0     +101.5   BASE floor (vs -6 now)
+  Operating margin change                    -3490.0    -3734.8   BASE floor (vs +245 now)
+  Disruption theme: none in scope                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.59 × (1+18.4%)² = $0.83
+  At 772x P/E (conservative):  $638.68/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $638.68  (▲155.17 from $483.51)
+  Conservative total return:  +32% over 2yr  = +16%/yr
+
+  At 819.5x the multiple is already near its 772x median, so the conservative
+  case is a growth question: breakeven at 772x needs FY2023E EPS of $0.63,
+  i.e. 3.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr, or since the listing on 2012-06-29)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $351.29  –  $598.37  (at 54th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         39% annualized (251 daily log returns, 1-yr or since the listing)
+  Beta vs broad market: 1.15
+  1-sigma range (1yr):  $294.46  –  $672.56  ($483.51 ± 39%)
+  2-sigma range (1yr):  $105.41  –  $861.61
+  ────────────────────────────────────────────────────────────
+  Bear $297.30 requires:  ~1.0σ price move  (within normal vol range)
+  A subscription business whose revenue follows contracts already signed: the stock is +34% off its May
+  low (52 weeks, or since the listing) while revenue went from +31.4% (Q4 2020) to +30.0% YoY (Q1 2021), +8.8% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.59  503.9x  $ 297.30    44.8%     16.8%   +27.9pp  Flat EPS (no EPS change in FY11-FY20 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 to measure: the 0% cap); P/E to its 10th pct
+  BASE        0.86  772.9x  $ 664.69    41.2%     58.7%   -17.5pp  EPS +20.4%/yr (Q1 revenue YoY + margin + buyback); P/E at its 1.3-yr ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 median
+  BULL        0.92  874.6x  $ 804.63    11.8%     20.6%    -8.8pp  EPS +24.9%/yr (FY11-FY20 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.92  930.4x  $ 855.97     2.2%      3.9%    -1.7pp  EPS +24.9%/yr (no 2-yr run in FY11-FY20 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $520.97  /  Market EV: $639.05  /  Current: $483.51
+  Conservative EV (2yr, ④): $638.68 + $0.00 divs = $638.68 total value
+  Downside (→ Bear $297.30): 38.5%   Upside (→ Bull $804.63): 66.4%   Ratio B 0.58x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $483.51 the market needs $639.44 in two years —
+  at or below the BASE case. That is a market composite of 2.06 against a model
+  read of 1.59: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.58x     +36%    -0.47  MODESTLY OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.34x     +36%    -0.15  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.88x     +36%    -1.01  OVERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.51x     +36%    -0.36  MODESTLY OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.66x     +36%    -0.60  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.58x     +36%    -0.17  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.58x     +35%    -0.47  MODESTLY OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.58x     +36%    -0.22  MODESTLY OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2021 print (the quarter ends in June) — revenue against the Q1 2021 total revenue growth in constant currency (no Q2 2021 guide in figures): +26% YoY
+  (2) Gross margin — -66.6bp in Q1 2021: data-center and professional services costs against revenue
+  (3) The outlook for Q2 2021: the Q1 2021 release gives none in figures
+  (4) Deferred revenue, +34.9% YoY in Q1 2021: billings run ahead of revenue, so slower signings would show here first
+  (5) Capital structure at 820x — no dividend ('We have never declared or paid any cash dividends on our common stock.') and no share repurchase program
+  ◉ BUY  |  EPP floor $356.36  |  ADD below ~$564.99  |  TRIM above $804.63
+════════════════════════════════════════════════════════════════════════
+
