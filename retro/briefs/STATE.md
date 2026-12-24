@@ -35,7 +35,7 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 | CSCO | 2018-2021 | session_01XUZFMhr3sK5Wm23hTzY5GT | 12-24 11:28 | merged: 209 dates, RICH 193, FAIR 16 (quarterly margin guides as a step 18, signals at BEAR 16, non-GAAP EPS 15, five-year window 11) |
 | ORCL | 2018-2021 | session_01XUZFMkGaYgGvwtNhTz8xio | 12-24 11:28 | merged: 209 dates, RICH 208, CHEAP 1 (non-GAAP EPS 76, signals at XBULL 59, FY2018 kept 1 class and 50 tiers) |
 | INTU | 2018-2021 | session_01XUZFMhd8VKecYFJRCWv159 | 12-24 11:29 | merged: 209 dates, RICH 196, CHEAP 12, FAIR 1 (non-GAAP ranges 29, signals at BEAR 13, last year's growth where no range stands 12: the CHEAP dates of August to November 2020 come from the no-guide rule) |
-| LRCX | 2018-2021 | session_01XUZFMmC5D6FaGcNdtk2cTk | 12-24 11:37 | running |
+| LRCX | 2018-2021 | session_01XUZFMmC5D6FaGcNdtk2cTk | 12-24 11:37 | merged: 209 dates, RICH 105, CHEAP 63, FAIR 41 (growth capped with BULL and XBULL at BASE 103, three-year window 91, signals at BEAR 82, FY2013 out 68; robust on 30 dates only) |
 | SAP | 2018-2021 | session_01XUZFMjqLWL2v2uXJ71coGK | 12-24 11:39 | running |
 | ORCL | 2022-2026 | session_01XUZFMiVRQebD64ADZLxMXf | 12-24 11:53 | running |
 | INTU | 2022-2026 | session_01XUZFMjSnwd7KQYSUcXL9LD | 12-24 11:55 | running |
