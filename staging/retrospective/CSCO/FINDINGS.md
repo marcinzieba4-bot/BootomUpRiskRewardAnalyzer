@@ -1,4 +1,4 @@
-# CSCO 2008-2017: findings (HINDSIGHT — hypotheses, never inputs)
+# CSCO 2008-2021: findings (HINDSIGHT — hypotheses, never inputs)
 
 ## 2008-2009
 
@@ -140,3 +140,57 @@ What the tables suggest (to test on other tickers and periods, never rules for t
 - **A price under the panic floor** worked again (17 of 18 beat SPY, median +13.1pp), but the 190 dates above it did better (+20.4pp).
 
 The sample is one company in one long rise, with overlapping two-year windows: 208 rows are a handful of independent observations.
+
+## 2018-2021
+
+Computed on 2026-12-24 from `outcome.json`, after all 209 models were built, validated (`retro_tool run`, controls, leak, forward-reference and
+self-text scans) and firewalled at 24 cutoffs, and after the README section was committed. Every two-year window has closed. Tables:
+`python3 retro/generators/csco/findings_tables_1821.py`.
+
+| dates | n | median 1y excess | median 2y excess | median 2y total return | 2y beat SPY | cleared 2y hurdle | median to avg price m12-m24 | call_check hit | landings |
+|---|---|---|---|---|---|---|---|---|---|
+| all | 209 | -8.4 | -12.8 | +5.6 | 41 | 16 | +3.1 | 160 | BASE 58, BULL 125, XBULL 26 |
+| FAIR | 16 | +12.2 | -1.8 | +24.4 | 7 | 7 | +34.5 | 12 | BASE 7, BULL 9 |
+| RICH | 193 | -10.0 | -13.7 | +3.1 | 34 | 9 | -0.4 | 148 | BASE 51, BULL 116, XBULL 26 |
+| ACCUMULATE | 2 | -6.7 | -10.5 | +50.4 | 1 | 2 | +48.1 | 1 | BULL 2 |
+| AVOID | 193 | -10.0 | -13.7 | +3.1 | 34 | 9 | -0.4 | 148 | BASE 51, BULL 116, XBULL 26 |
+| WATCHLIST | 14 | +12.2 | -1.8 | +20.0 | 6 | 5 | +34.0 | 11 | BASE 7, BULL 7 |
+| 2018 | 52 | +14.9 | -10.4 | +2.6 | 5 | 0 | +7.8 | 46 | BASE 2, BULL 45, XBULL 5 |
+| 2019 | 52 | -22.7 | -42.8 | +7.2 | 0 | 6 | -10.1 | 46 | BULL 31, XBULL 21 |
+| 2020 | 53 | -15.2 | -13.6 | +18.6 | 15 | 10 | +21.9 | 38 | BASE 16, BULL 37 |
+| 2021 | 52 | -4.2 | -1.7 | +0.6 | 21 | 0 | -11.4 | 30 | BASE 40, BULL 12 |
+| FY17 anchor $1.90, FY18 current | 32 | +19.3 | -3.3 | +11.8 | 5 | 0 | +10.4 | 26 | BASE 2, BULL 25, XBULL 5 |
+| FY17 anchor $1.90, FY18 excluded | 52 | -18.7 | -43.9 | -1.1 | 0 | 0 | -10.1 | 52 | BULL 31, XBULL 21 |
+| FY19 anchor $2.61 | 52 | -20.4 | -26.1 | +25.8 | 1 | 15 | +15.4 | 40 | BASE 6, BULL 46 |
+| FY20 anchor $2.64 | 53 | +3.7 | -1.3 | +8.6 | 25 | 1 | +3.5 | 33 | BASE 31, BULL 22 |
+| FY22 guide $2.78, $2.83 | 20 | -4.7 | +0.1 | -1.1 | 10 | 0 | -12.5 | 9 | BASE 19, BULL 1 |
+| BASE on a range below zero | 65 | -15.2 | -12.5 | +18.7 | 19 | 15 | +18.4 | 41 | BASE 17, BULL 48 |
+| RICH before the first FAIR | 112 | -16.5 | -29.4 | +8.6 | 5 | 8 | +1.2 | 98 | BASE 2, BULL 84, XBULL 26 |
+| FAIR, spring 2020 | 6 | -17.1 | -20.5 | +49.5 | 1 | 6 | +42.8 | 3 | BULL 6 |
+| FAIR, autumn 2020 | 10 | +14.3 | +0.7 | +16.4 | 6 | 1 | +30.9 | 9 | BASE 7, BULL 3 |
+| RICH after the last FAIR | 60 | -3.2 | -0.1 | +1.6 | 29 | 0 | -10.6 | 30 | BASE 43, BULL 17 |
+| up to 40% above the floor | 45 | -16.2 | -12.8 | +26.6 | 11 | 14 | +25.2 | 30 | BASE 8, BULL 37 |
+| 40-80% above the floor | 110 | -3.7 | -3.5 | +4.9 | 30 | 2 | +3.9 | 76 | BASE 47, BULL 58, XBULL 5 |
+| more than 80% above the floor | 54 | -17.6 | -43.3 | -1.7 | 0 | 0 | -11.4 | 54 | BASE 3, BULL 30, XBULL 21 |
+| robustness block: 1 price state | 182 | -10.2 | -13.8 | +2.7 | 31 | 8 | -1.8 | 141 | BASE 50, BULL 106, XBULL 26 |
+| robustness block: 2 price states | 18 | +6.2 | -3.6 | +21.9 | 6 | 3 | +29.0 | 13 | BASE 5, BULL 13 |
+| robustness block: 3 price states | 9 | -10.7 | -2.1 | +47.0 | 4 | 5 | +37.8 | 6 | BASE 3, BULL 6 |
+| RICH on every robustness line | 182 | -10.2 | -13.8 | +2.7 | 31 | 8 | -1.8 | 141 | BASE 50, BULL 106, XBULL 26 |
+| RICH on some lines only | 11 | +0.0 | -13.6 | +22.3 | 3 | 1 | +25.5 | 7 | BASE 1, BULL 10 |
+
+What the tables suggest (to test on other tickers and periods, never rules for this archive):
+- **RICH was right this time.** The 193 RICH dates trailed SPY by a median 13.7pp over two years, 34 of them beat it and 9 cleared the 15%/yr hurdle; the call check
+  holds on 148. In 2014-2017 the same label was the costly error (68 of 82 beat SPY). The two ranges together say more about the market's rerating of
+  Cisco than about the label: it was RICH before the rise ended and stayed RICH after it.
+- **RICH meant weak, not falling.** The median two-year total return on RICH dates was +3.1%, and no landing was BEAR: 116 were BULL and 26 XBULL. The landings look good because
+  the scenarios start from low anchors (FY17's $1.90 on 84 dates), so a BULL landing could still lose to the market.
+- **The distance above the floor ranked the dates.** Up to 40% above it: median +26.6% total over two years; 40-80%: +4.9%; more than 80%: -1.7%, and none of those 54 beat SPY.
+  In excess of SPY the order is less clean (-12.8pp, -3.5pp, -43.3pp).
+- **The excluded year made the strongest RICH stretch, and it was the best avoided one.** The 52 dates on FY17's $1.90 with FY18 left out trailed SPY by a median 43.9pp, none
+  beat it. Those prices were also 16-22x FY19's $2.61, above the 15.4-15.7x median, so this is not a test of the exclusion rule.
+- **FAIR did better than RICH, on few dates.** 16 dates, median -1.8pp against SPY and +24.4% total. The six of spring 2020 returned a median +49.5% and all cleared the hurdle, though
+  only one beat SPY; the ten of autumn 2020 beat it on six.
+- **The trough of the guides was no signal of its own here.** The 65 dates on a guide below zero trailed SPY by a median 12.5pp, where the 52 of 2016-2017 all beat it.
+- **Agreement across the robustness lines added nothing:** RICH on every line -13.8pp, on some lines only -13.6pp.
+
+The sample is one company in one stretch that holds the 2020 crash and rebound, with overlapping two-year windows: 209 rows are a handful of independent observations.

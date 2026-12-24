@@ -111100,7 +111100,8 @@ Controls and checks (before any outcome):
   scan:** 0 misses in 913 tokens.
 - **Read by eye:** the facts of 2018-02-16, 2018-08-17, 2018-09-07, 2020-01-03, 2020-10-23 and 2021-12-31. It caught one slip before the final validation run: the notes on
   FY2010-FY2017 were missing from the four new vintages' comments (text only; fixed, rebuilt and re-run).
-- **Regression:** the 522 earlier models are byte-identical; shared code changed only in the CSCO entries of the firewall tool and the three terms.
+- **Regression:** the 522 earlier models and the fact sheet regenerated through all four generators are byte-identical; shared code changed only in the
+  CSCO entries of the firewall tool and the three terms.
 - **Firewall** (run after the models and this section were committed and pushed, before any outcome): it passes at all 24 cutoffs above (every print
   and vintage date of the range, its first day, EV's and CRYPTO's live dates and 2022-01-01; 522 to 731 dates each), 0 files changed and no planted
   text. The plants now also cover a fiscal-year guide for every year a model can price. The controls are the positive check.
