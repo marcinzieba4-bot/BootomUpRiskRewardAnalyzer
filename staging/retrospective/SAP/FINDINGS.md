@@ -1,4 +1,4 @@
-# SAP: findings (HINDSIGHT), 2008-2009, 2010-2013, 2014-2017 and 2018-2021
+# SAP: findings (HINDSIGHT), 2008-2009, 2010-2013, 2014-2017, 2018-2021, 2022-2026 and across 2008-2026
 
 **Everything below is hindsight.** It was written after the 105 models were built, validated, firewalled, committed and pushed (retro/README.md, "SAP"). These are hypotheses for the live model, to be
 tested on other tickers and periods. None may feed `retro/facts/SAP.json`, `retro/build_sap.py`, the engine or any rule of any ticker (CLAUDE.md, "Tickers are separate"). Tables:
@@ -409,3 +409,161 @@ Largest fall within two years, deepest and mildest (%): -40.3 and -36.6
 1-year total returns, lowest and highest (%): -31.1 and 18.2. Two-year excess over SPY: -8.8 to 28.4
 
 Largest fall within two years, deepest and mildest (%): -37.2 and -35.1
+
+# 2022-2026 (HINDSIGHT)
+
+Written after the 259 models of this range were built, validated, firewalled, committed and pushed (retro/README.md, "SAP 2022-2026"). The same rules hold as above: hypotheses only, never inputs. Tables:
+`python3 retro/generators/sap/findings_tables.py 2022,2023,2024,2025,2026`. Returns are in euros with dividends in; the benchmark is SPY in dollars. Prices run to 2026-12-23, so 155 dates (to 2024-12-20) have a
+two-year result and 104 do not yet.
+
+## What happened, in one paragraph
+
+The share went from €121.28 (2022-01-07) down to €81.06 (2022-09-23), up to €276.95 (2025-02-14) and back to €187.20 (2026-12-18), with €134.14 on 2026-06-19 on the way. Over two years, dividends in, the dates of 2022 returned +17% to
++160%, those of 2023 +45% to +160% and those of 2024 -32% to +54%. 104 of 155 cleared the 15%/yr hurdle (49, 52 and 3 by year), 104 beat SPY (52, 50 and 2), 39 lost money (all in 2024), and the call check held on 79 (31, 0 and 48).
+
+## Observations (hypotheses)
+
+1. **CHEAP was right on all 31 dates of 2022 (+75% to +160%), but for a poor reason.** It rests on €4.46 of EPS that holds €2.4 billion of net gains on venture holdings. Without them every one of those dates reads RICH, as fixed
+   before the outcomes. The low price did the work: FAIR and RICH dates of the same months returned +112% to +146% and, from 2022-01-28, +52% to +143%.
+2. **RICH was wrong on all 51 dates of 2023, the costliest miss of the series.** The anchor fell from €4.46 to €1.95 on 2023-01-26 because the same holdings lost money. The multiple doubled within a week while the price fell 2%, and the share
+   then returned +45% to +160%. Hypothesis: where results on equity holdings drive reported EPS both ways, an anchor on reported EPS reads their swing as a change of price. SAP itself took them out of its non-IFRS figures from 2024.
+3. **RICH was right on 48 of the 51 dates of 2024,** at €137 to €242, and on the one-year view of 2025: all 53 dates since 2024-12-27 with a full year trail SPY, with a median of -30%. The verdict had not changed since January 2023,
+   so the timing was not the model's: it had said the same at €105.
+4. **The entry price ranked the returns again:** a rank correlation of -0.81 with the two-year return over the range (-0.63, -0.89 and -0.39 by year). The adjusted gap reaches +0.59 (+0.76, +0.21 and +0.50).
+5. **The sequence of 2026 looks better, on half a year of prices.** After the anchor returned to €6.24 the class moved again. The 14 CHEAP dates with a six-month mark stand at +18% to +48% and all beat SPY; the 7 FAIR ones at -7% to
+   +13%, none ahead. That is one rebound, not a result.
+6. **Guided growth was no warning.** The outlook rose from +4-6% to +12-13% while the share first more than tripled and then more than halved (€128.32 at the lowest close, 2026-07-23). The dates of 2024, with the faster guide, did worst.
+
+One fall, one tripling and one halving of one company: 155 overlapping weekly dates are about one and a half independent two-year windows, not evidence for a rule.
+
+## Tables
+
+### 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2022-01-07 to 2022-01-21) | 3 | +24.0% | +16.7% to +26.6% | 0 | 3 | +2.8% | 0 |
+| class RICH, legacy tier WATCHLIST (2022-01-28 to 2022-12-02) | 4 | +60.8% | +52.1% to +121.0% | 4 | 4 | +18.8% | 0 |
+| class RICH, legacy tier ACCUMULATE (2022-02-18 to 2022-04-14) | 9 | +80.7% | +65.8% to +85.7% | 9 | 9 | +34.0% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2022-04-22 to 2022-12-30) | 6 | +129.5% | +74.8% to +149.6% | 6 | 6 | +82.3% | 6 |
+| class CHEAP, legacy tier BUY (2022-05-06 to 2022-10-21) | 25 | +117.4% | +84.3% to +160.4% | 25 | 25 | +70.4% | 25 |
+| class FAIR, legacy tier WATCHLIST (2022-11-11 to 2022-11-25) | 3 | +113.1% | +111.9% to +114.8% | 3 | 3 | +70.0% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2022-12-09 to 2022-12-16) | 2 | +146.3% | +139.2% to +146.3% | 2 | 2 | +86.7% | 0 |
+| FY21E €4.35 (2022-01-07 to 2022-01-21) | 3 | +24.0% | +16.7% to +26.6% | 0 | 3 | +2.8% | 0 |
+| FY22E €4.46 (2022-01-28 to 2022-12-30) | 49 | +108.1% | +52.1% to +160.4% | 49 | 49 | +68.3% | 31 |
+| latest print Q3 FY21 (2022-01-07 to 2022-01-21) | 3 | +24.0% | +16.7% to +26.6% | 0 | 3 | +2.8% | 0 |
+| latest print Q4 FY21 (2022-01-28 to 2022-04-14) | 12 | +78.8% | +52.1% to +85.7% | 12 | 12 | +33.2% | 0 |
+| latest print Q1 FY22 (2022-04-22 to 2022-07-15) | 13 | +99.0% | +74.8% to +120.1% | 13 | 13 | +55.5% | 13 |
+| latest print Q2 FY22 (2022-07-22 to 2022-10-21) | 14 | +135.2% | +101.1% to +160.4% | 14 | 14 | +88.0% | 14 |
+| latest print Q3 FY22 (2022-10-26 to 2022-12-30) | 10 | +129.5% | +111.9% to +149.6% | 10 | 10 | +79.6% | 4 |
+
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +99.4% to +205.9%
+
+1-year total returns, lowest and highest (%): -13.6 and 56.8. Two-year excess over SPY: 13.4 to 101.9
+
+Largest fall within two years, deepest and mildest (%): -34.1 and -9.2
+
+### 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier ACCUMULATE (2023-01-06 to 2023-01-06) | 1 | +137.9% | +137.9% to +137.9% | 1 | 1 | +85.6% | 0 |
+| class RICH, legacy tier WATCHLIST (2023-01-13 to 2023-01-20) | 2 | +143.3% | +130.5% to +143.3% | 2 | 2 | +81.4% | 0 |
+| class RICH, legacy tier AVOID (2023-01-27 to 2023-12-29) | 49 | +102.8% | +44.9% to +160.5% | 49 | 47 | +84.9% | 0 |
+| FY22E €4.46 (2023-01-06 to 2023-01-20) | 3 | +137.9% | +130.5% to +143.3% | 3 | 3 | +81.4% | 0 |
+| FY23E €1.95 (2023-01-27 to 2023-02-24) | 5 | +153.5% | +138.2% to +160.5% | 5 | 5 | +85.0% | 0 |
+| FY23E €1.94 (2023-03-03 to 2023-04-14) | 7 | +123.1% | +101.0% to +152.1% | 7 | 7 | +85.1% | 0 |
+| FY23E €2.8 (2023-04-21 to 2023-12-29) | 37 | +92.0% | +44.9% to +122.3% | 37 | 35 | +84.3% | 0 |
+| latest print Q3 FY22 (2023-01-06 to 2023-01-20) | 3 | +137.9% | +130.5% to +143.3% | 3 | 3 | +81.4% | 0 |
+| latest print Q4 FY22 (2023-01-27 to 2023-04-14) | 12 | +138.2% | +101.0% to +160.5% | 12 | 12 | +85.1% | 0 |
+| latest print Q1 FY23 (2023-04-21 to 2023-07-14) | 13 | +116.2% | +89.3% to +122.3% | 13 | 13 | +81.3% | 0 |
+| latest print Q2 FY23 (2023-07-21 to 2023-10-13) | 13 | +91.1% | +72.3% to +121.3% | 13 | 13 | +93.4% | 0 |
+| latest print Q3 FY23 (2023-10-19 to 2023-12-29) | 11 | +54.2% | +44.9% to +92.0% | 11 | 9 | +76.1% | 0 |
+
+3y (51 dates with one): 21 of 52 cleared, 4 beat SPY; range +11.7% to +104.4%
+
+1-year total returns, lowest and highest (%): 35.2 and 78.6. Two-year excess over SPY: -6.8 to 106.7
+
+Largest fall within two years, deepest and mildest (%): -26.9 and -9.2
+
+### 2024 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2024-01-05 to 2024-12-20) | 51 | -6.2% | -32.3% to +53.7% | 3 | 2 | +4.7% | 48 |
+| FY23E €2.8 (2024-01-05 to 2024-01-19) | 3 | +50.2% | +34.7% to +53.7% | 3 | 2 | +67.1% | 0 |
+| FY24E €3.05 (2024-01-24 to 2024-02-23) | 5 | +6.6% | +1.5% to +25.9% | 0 | 0 | +41.8% | 5 |
+| FY24E €3.08 (2024-03-01 to 2024-12-20) | 43 | -10.9% | -32.3% to +2.3% | 0 | 0 | -0.2% | 43 |
+| latest print Q3 FY23 (2024-01-05 to 2024-01-19) | 3 | +50.2% | +34.7% to +53.7% | 3 | 2 | +67.1% | 0 |
+| latest print Q4 FY23 (2024-01-24 to 2024-04-19) | 13 | +0.2% | -18.5% to +25.9% | 0 | 0 | +32.0% | 13 |
+| latest print Q1 FY24 (2024-04-23 to 2024-07-19) | 13 | -16.9% | -26.1% to -3.5% | 0 | 0 | +15.5% | 13 |
+| latest print Q2 FY24 (2024-07-23 to 2024-10-18) | 13 | -5.9% | -32.3% to -0.1% | 0 | 0 | -8.4% | 13 |
+| latest print Q3 FY24 (2024-10-22 to 2024-12-20) | 9 | -10.9% | -22.0% to +2.3% | 0 | 0 | -22.8% | 9 |
+
+3y: none yet
+
+1-year total returns, lowest and highest (%): -12.7 and 74.0. Two-year excess over SPY: -68.3 to 3.7
+
+Largest fall within two years, deepest and mildest (%): -54.2 and -28.0
+
+2025 and 2026: no date has a two-year result yet. One-year view of 2025 (52 dates): -47.4% to +2.3%, 51 of them negative.
+
+# Across 2008-2026 (HINDSIGHT)
+
+Written once the last range was scored: 990 weekly dates, 886 of them (to 2024-12-20) with a two-year result. The tables are printed by `python3 retro/tools/all_years_summary.py SAP --tables`, and `--check` proves they still match the
+archive. Hypotheses for the live model, never inputs.
+
+1. **The label beat its own base rate, by a modest margin.** CHEAP was right on 238 of 301 dates (79%, against 62% for the same call on every date), RICH on 237 of 493 (48% against 37%), FAIR on 42 of 92 (46% against 41%). In total 517 of
+   886 (58%). Median two-year return: +40% after CHEAP, +28% after FAIR, +20% after RICH.
+2. **Calling SAP RICH was wrong more often than right.** RICH dates still returned a median of +20%, about the index. The class was RICH on every date of 2016 to 2021 and of 2024, and on all but one of 2023: a quality premium that lasted
+   far longer than the ten-year window expected.
+3. **Long constant runs carry no timing.** CHEAP on the first 186 dates (to 2011-07-22) and RICH on 340 in a row (2015-10-16 to 2022-04-14) say what the window held, not when to act. The useful information came when the class moved: 2013 to
+   2015, 2022 and 2026.
+4. **Within a year, a lower price was the best guide.** The entry price and the EPP gap ranked the returns the right way in 14 of 17 years, the P/E percentile in 13, the adjusted gap in 14. The proxy composite, which is built from the
+   signals alone, did so in 8 of 17: the software, support, services and margin signals added nothing.
+5. **CHEAP worked best when EPS was not at a record.** With the EPS in use below its high, 108 of 110 CHEAP calls were right (median +48%); at a record, 130 of 191 (+24%). RICH shows no such split worth using (52% and 43%).
+6. **The panic floor worked in crises only.** Below the EPP floor SAP beat the index on 50 of 52 dates of 2008, all 9 of 2010 and all 23 of 2022, but on none of 43 in 2012 and on 21 of 53 in 2009.
+7. **One-off items in the anchor decided classes three times:** the TomorrowNow provision (2012, CHEAP on €2.89), the venture gains (2022, CHEAP on €4.46) and the venture losses (2023, RICH on €1.95). The first and third were wrong calls, the
+   second a right one for the wrong reason. Hypothesis to test elsewhere: show the class on EPS without results from equity holdings and litigation beside the main one, and act only where both agree.
+
+The two-year windows overlap, so 886 dates hold about eight independent ones.
+
+| Label | dates | right | the same call on every date | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|---|---|
+| CHEAP | 301 | 238 (79%) | 62% | +39.7% | +13.8 | 68% |
+| FAIR | 92 | 42 (46%) | 41% | +27.6% | +7.5 | 58% |
+| RICH | 493 | 237 (48%) | 37% | +19.9% | -0.5 | 49% |
+| All | 886 | 517 (58%) |  | +26.1% | +4.2 | 57% |
+
+| Year | price range | CHEAP/FAIR/RICH | median 2y return | median vs SPY, points | cleared 15%/yr | calls right |
+|---|---|---|---|---|---|---|
+| 2008 | 23.80-39.93 | 52/0/0 | +10.4% | +17.2 | 12 | 51 of 52 |
+| 2009 | 25.00-35.26 | 53/0/0 | +45.4% | -2.3 | 39 | 45 of 53 |
+| 2010 | 31.31-38.37 | 52/0/0 | +52.7% | +21.1 | 45 | 50 of 52 |
+| 2011 | 34.26-45.85 | 44/8/0 | +44.5% | +10.2 | 50 | 52 of 52 |
+| 2012 | 42.19-61.23 | 50/2/0 | +16.4% | -27.6 | 3 | 3 of 52 |
+| 2013 | 53.51-64.80 | 3/34/16 | +16.6% | -13.9 | 0 | 26 of 53 |
+| 2014 | 51.87-61.00 | 15/27/9 | +32.9% | +19.9 | 27 | 28 of 51 |
+| 2015 | 54.53-74.85 | 1/15/37 | +44.5% | +23.4 | 52 | 2 of 53 |
+| 2016 | 65.29-82.81 | 0/0/52 | +30.9% | -5.4 | 22 | 29 of 52 |
+| 2017 | 83.66-98.85 | 0/0/52 | +23.2% | +0.2 | 5 | 25 of 52 |
+| 2018 | 82.47-106.00 | 0/0/52 | +28.1% | +12.9 | 22 | 11 of 52 |
+| 2019 | 86.44-124.16 | 0/0/52 | +8.2% | -39.6 | 0 | 52 of 52 |
+| 2020 | 91.26-139.76 | 0/0/53 | -9.5% | -50.4 | 0 | 53 of 53 |
+| 2021 | 101.78-128.98 | 0/0/52 | +8.1% | +5.1 | 1 | 11 of 52 |
+| 2022 | 81.06-121.28 | 31/5/16 | +103.8% | +65.0 | 49 | 31 of 52 |
+| 2023 | 102.34-148.18 | 0/1/51 | +104.5% | +66.3 | 52 | 0 of 52 |
+| 2024 | 137.08-242.00 | 0/0/51 | -6.2% | -42.8 | 3 | 48 of 51 |
+
+| Group | dates | median 2y return | median vs SPY, points | beat SPY |
+|---|---|---|---|---|
+| tier BUY | 252 | +38.0% | +9.0 | 64% |
+| tier ACCUMULATE | 100 | +43.9% | +20.6 | 90% |
+| tier WATCHLIST | 74 | +23.1% | +2.3 | 51% |
+| tier AVOID | 460 | +18.2% | -2.3 | 46% |
+| price below the EPP floor | 180 | +25.7% | +6.0 | 57% |
+| price above the EPP floor | 706 | +26.1% | +3.7 | 57% |
+| CHEAP on the highest EPS of the history | 191 | +24.1% | +4.2 | 55% |
+| CHEAP on a lower EPS | 110 | +47.5% | +19.9 | 92% |
+| label holds in every robustness variant | 670 | +21.2% | +0.2 | 51% |
+| label changes in some variant | 216 | +39.8% | +17.2 | 75% |
