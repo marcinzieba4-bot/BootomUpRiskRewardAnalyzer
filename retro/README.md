@@ -103679,7 +103679,8 @@ for c in CUTOFFS; do python3 retro/tools/firewall.py $c SU; done      # one at a
 themselves to robots are used:
 
 - **echanges.dila.gouv.fr** (DILA; no robots.txt, open index): the open-data server of the publisher of the French register of regulated information. It
-  holds the register's files under the register's names. The host the register's own links point to, `fr.ftp.opendatasoft.com`, says "Disallow: /" to every robot,
+  holds the register's files under the register's names. Its access sheet puts them under the Licence Ouverte 2.0 (source: Info-financiere.gouv.fr/DILA); each file's name ends in its deposit date, and
+  the sheet keeps the full address and this attribution for every one. The host the register's own links point to, `fr.ftp.opendatasoft.com`, says "Disallow: /" to every robot,
   and `info-financiere.gouv.fr` closes `/api/`: neither supplies a document here. **Disclosed:** one listing query went to that `/api/` before its robots.txt
   was read; no fact, date or hour rests on it.
 - **www.journal-officiel.gouv.fr** (BALO): `/telechargements/` is open, `/api/` is not.
@@ -103725,9 +103726,11 @@ latest results on hand, a half or a year (the OR reading). A document without an
 were out in the morning (news items of 09:39 and 08:14), so the models of 2008-08-01 and 2009-07-31 use them (the SGO rule for a release before the close).
 
 **Prices, and a factor Yahoo does not list.** Yahoo's `SU.PA` starts on 2000-01-03, so the P/E window is 8.0 years on 2008-01-04 and ten only at the end. Its one listed factor
-falls after the range and is undone by the existing rule. **A second is hidden:** every price before 2007-03-12 is 0.988105 of the price traded, the share's rights issue of
-March 2007. The evidence: divided back, the closes sit on whole €0.05 steps (cents from 2007-02-19) and the high, low and last price of 2002 to 2006 equal the annual report's
-to the cent. The builder divides it back; `retro_tool.py` needed no change, because every as-of date and outcome lies after it. Of 2007 only the high and last price are compared: that
+falls after the range and is undone by the existing rule. **A second is hidden:** every price before 2007-03-12 is the price traded divided by 1.012041, the share's rights issue of
+March 2007. The evidence: multiplied back, the closes sit on whole €0.05 steps (cents from 2007-02-19) and the high, low and last price of 2002 to 2006 equal the annual report's
+to the cent. The builder multiplies it back on its own fact sheet's day. `retro_tool.py` also adds the factor for SU.PA (the coordinating session's
+change), from 2007-03-08; but the raw closes of 8 and 9 March (92.042 and 91.785) are whole cents only with it (93.15 and 92.89), so the first day on the new basis is 12 March, and the builder accepts
+either. Every as-of date and outcome lies after both. Of 2007 only the high and last price are compared: that
 year's report restates the January low. 2008 matches. No model mentions either factor.
 
 **Encodings (decided before any outcome was computed).**
@@ -103801,6 +103804,10 @@ files are unchanged after the runs.
 **Extending to 2010 and later.** `gen_su.py` appends; keep DIR's names. DILA's index holds every release from October 2008 (2009 results: `ECO/2010/02/FCECO014885_20100218.pdf`, accounts `FCECO014889`, report `MAN/2010/04/`).
 Watch for: the 2009 report restating 2008 (the pension reclassification of July 2009 moves EBITA by €19M, not net income); an adjusted EBITA in place of EBITA; the Areva purchase; dividends paid in shares; the
 split in Yahoo's series, which needs a `splits` record from its day; CLOUD from 2012-10-30; the ten-year history (1999 leaves with the 2009 results).
+
+**Precision fix after the outcomes (2026-12-24).** When the base branch was merged, the 2007 factor took the coordinating session's more exact 1.012041 (before: 1/0.988105, a difference of 3 in a million). One rounded P/E
+percentile moves by 0.1 on six dates (2008-09-26 to 2008-10-31), and with it XBULL prices by about €2; no class, tier or outcome changes. Validation, controls, scans, sensitivities and all 17 firewall cutoffs were run
+again on the merged code with the same results.
 
 The hindsight results are in `staging/retrospective/SU/FINDINGS.md`: hypotheses, never inputs.
 

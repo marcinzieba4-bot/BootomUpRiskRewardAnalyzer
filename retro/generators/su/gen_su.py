@@ -28,13 +28,13 @@ from fetch_su import PAGES, URLS  # noqa: E402
 D = sys.argv[1]
 CHECK = "--check" in sys.argv
 CHECKLIST, SOURCES = {}, {}
-RIGHTS_DAY, RIGHTS_FACTOR = "2007-03-12", 0.988105      # the March 2007 rights issue as the price series carries it, unlisted (section 7)
+RIGHTS_DAY, RIGHTS_FACTOR = "2007-03-12", 1.012041      # the March 2007 rights issue as the price series carries it, unlisted (section 7)
 _c = retro_tool.chart("SU.PA")
 _off = _c["meta"]["gmtoffset"]
 _day = lambda t: dt.datetime.fromtimestamp(t + _off, dt.timezone.utc).date().isoformat()
 _q = _c["indicators"]["quote"][0]
 _later = math.prod(v["numerator"] / v["denominator"] for v in _c["events"]["splits"].values() if _day(v["date"]) > "2009-12-31")
-PX = {_day(t): tuple(_q[k][i] * _later / (RIGHTS_FACTOR if _day(t) < RIGHTS_DAY else 1) for k in ("high", "low", "close"))
+PX = {_day(t): tuple(_q[k][i] * _later * (RIGHTS_FACTOR if _day(t) < RIGHTS_DAY else 1) for k in ("high", "low", "close"))
       for i, t in enumerate(_c["timestamp"]) if _q["close"][i] is not None}
 DAYS = sorted(PX)
 nxt = lambda day: next(d for d in DAYS if d > day)
@@ -90,6 +90,8 @@ def grab(f, pattern, nth=0, n=None):
 def source(sid, f, title, supports, published, filed, where):
     SOURCES[sid] = {"published": published, "filed": filed, "title": title, "url": SITE[where], "supports": supports, "file": f + ".txt",
                     "document_url": URLS.get(f) or PAGES[f]}
+    if where == "dila":                            # the open licence asks for the source, the full address, the file's name and its date
+        SOURCES[sid]["attribution"] = f"Info-financiere.gouv.fr/DILA, Licence Ouverte 2.0; file {f}.pdf, deposited {f[-8:-4]}-{f[-4:-2]}-{f[-2:]}"
     return f
 
 
@@ -515,8 +517,8 @@ note("areva", AREVA, "Pending: exclusive talks to buy the distribution business 
 # ══════════════════════════════════════════════════════════════════
 # 6. The closes as traded against the prices the company prints (Euronext Paris)
 # ══════════════════════════════════════════════════════════════════
-# The price series divides nothing and lists nothing for the rights issue of March 2007, yet every price before 2007-03-12 is 0.988105 of the one
-# printed: divided back, the closes sit on the market's €0.05 steps (cents from 2007-02-19) and equal the documents' highs, lows and last prices to the cent.
+# The price series divides nothing and lists nothing for the rights issue of March 2007, yet every price before 2007-03-12 is the one printed
+# divided by 1.012041: multiplied back, the closes sit on the market's €0.05 steps (cents from 2007-02-19) and equal the documents' highs, lows and last prices to the cent.
 hl = lambda y: [max(v[0] for d, v in PX.items() if d[:4] == str(y)), min(v[1] for d, v in PX.items() if d[:4] == str(y)), PX[max(d for d in DAYS if d[:4] == str(y))][2]]
 g5 = lambda rx: grab(IS06, rx + r" \| # \| # \| # \| # \| #")
 hi, lo, cl = g5(r"- plus haut"), g5(r"- plus bas"), g5(r"Dernier cours de l’année \(en euros\)")
@@ -534,7 +536,8 @@ assert max(cents(d) for d in DAYS if "2007-02-19" <= d < "2007-06-30") < 0.1
 quote(IS06, "2007 Janvier 32 657 2 940,66 94,85 84,40")
 jan = [d for d in DAYS if d[:7] == "2007-01"]
 assert abs(max(PX[d][0] for d in jan) - 94.85) < 0.006 and abs(min(PX[d][1] for d in jan) - 84.40) < 0.006
-assert [_day(v["date"]) for v in _c["events"]["splits"].values() if _day(v["date"]) <= "2009-12-31"] == [], "a factor with no encoding yet"
+assert [_day(v["date"]) for v in _c["events"]["splits"].values() if _day(v["date"]) <= "2009-12-31" and
+        not (_day(v["date"])[:7] == "2007-03" and v["numerator"] == RIGHTS_FACTOR)] == [], "a factor with no encoding yet"      # retro_tool.py may add this one
 PRICE = {"yahoo_symbol": "SU.PA", "years": PB, "rights_issue_2007": {"first_day_after": RIGHTS_DAY, "factor": RIGHTS_FACTOR},
          "note": "each year's high, low and last price on Euronext Paris as the documents de référence print them; prices before the first day after the rights "
                  "issue of March 2007 are put back on the basis they traded on"}

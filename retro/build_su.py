@@ -41,6 +41,7 @@ ENGINE = os.path.join(HERE, "templates", "su_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "SU")
 SYMBOL = "SU.PA"                      # Yahoo's symbol (retro_tool reads YAHOO_SYMBOL from each model)
 YAHOO_FACTORS = {"2011-09-02": 2.0}   # the factors Yahoo books on SU.PA: any other needs its encoding first
+RIGHTS_FACTOR = 1.012041              # the one retro_tool.py adds for Yahoo in March 2007: undone below on the fact sheet's day, so its own day is not used
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"sales": (-25, -8, 10, 18), "ebita_margin": (-480, -200, 80, 140), "organic": (-18, -5, 7, 11), "eps": (-112, -46, 19, 32), "cf": (-17, -3, 11, 34)}
 RULE_T_KEYS = {"sales": (1, False), "ebita_margin": (10, False), "organic": (1, False), "eps": (1, False), "cf": (1, False)}  # (unit, lower is better)
@@ -128,10 +129,11 @@ def build(as_of, facts, raw, spx, engine, out):
     off = chart["meta"]["gmtoffset"]
     factors = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
                for v in chart.get("events", {}).get("splits", {}).values()}
+    factors = {d: v for d, v in factors.items() if not (d[:7] == "2007-03" and v == RIGHTS_FACTOR)}
     assert factors == YAHOO_FACTORS, (as_of, "the price series' factors differ from the encoded ones", factors)
     fx = retro_tool.split_factor(chart, as_of)
     ri = facts["price_basis"]["rights_issue_2007"]     # held in Yahoo's prices without an entry: undone before its first day, never mentioned in a model
-    px = {d: tuple(v * fx / (ri["factor"] if d < ri["first_day_after"] else 1) for v in hlc) for d, hlc in raw.items()}      # the price as traded
+    px = {d: tuple(v * fx * (ri["factor"] if d < ri["first_day_after"] else 1) for v in hlc) for d, hlc in raw.items()}      # the price as traded
     check_price_basis(facts, px, as_of)
     facts = copy.deepcopy(facts)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"

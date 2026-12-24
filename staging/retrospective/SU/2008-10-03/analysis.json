@@ -21,7 +21,7 @@
   "business_kind": "CYCLICAL",
   "obsolescence_risk": 2,
   "price_state": "CHEAP",
-  "quality_note": "electrical distribution, automation and control, critical power and cooling, sold worldwide to builders, industry, utilities and data centres; the company says it sells in 'marchés mondiaux, concurrentiels et cycliques' (translation: worldwide, competitive and cyclical markets; document de référence 2007, risk factors); no disruption theme in the registry is live for an electrical-equipment company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.25x; -33% to EPP floor; model-vs-market gap +1.63; conservative 2yr +102%.",
+  "quality_note": "electrical distribution, automation and control, critical power and cooling, sold worldwide to builders, industry, utilities and data centres; the company says it sells in 'marchés mondiaux, concurrentiels et cycliques' (translation: worldwide, competitive and cyclical markets; document de référence 2007, risk factors); no disruption theme in the registry is live for an electrical-equipment company on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.25x; -33% to EPP floor; model-vs-market gap +1.64; conservative 2yr +102%.",
   "theme": null
  },
  "legacy_signal_short": "BUY",
@@ -35,8 +35,8 @@
   "proxy_composite": 2.65,
   "sca": 0.226,
   "adj_composite": 3.076,
-  "market_composite": 1.45,
-  "adj_gap": 1.63,
+  "market_composite": 1.44,
+  "adj_gap": 1.64,
   "valuation": "UNDERVALUED",
   "cons_return_2yr": 102.2,
   "scenarios": {
@@ -60,8 +60,8 @@
    },
    "XBULL": {
     "eps": 15.68,
-    "pe": 28.7,
-    "price": 450,
+    "pe": 28.8,
+    "price": 452,
     "desc": "EPS +53.0%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct"
    }
   }
@@ -71,7 +71,7 @@
    "variant": "Main case",
    "ratio_b": 0.25,
    "epp_gap_pct": -32.8,
-   "adj_gap": 1.63,
+   "adj_gap": 1.64,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 102.2,
@@ -81,7 +81,7 @@
    "variant": "Multiples one band richer (p25/p75/p90/max)",
    "ratio_b": 0.18,
    "epp_gap_pct": -32.8,
-   "adj_gap": 2.06,
+   "adj_gap": 2.02,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 102.2,
@@ -121,7 +121,7 @@
    "variant": "Structural read +0.30 (bullish SCA)",
    "ratio_b": 0.25,
    "epp_gap_pct": -32.8,
-   "adj_gap": 1.93,
+   "adj_gap": 1.94,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 102.2,
@@ -131,7 +131,7 @@
    "variant": "EPP P/E +3 turns (softer floor)",
    "ratio_b": 0.25,
    "epp_gap_pct": -45.4,
-   "adj_gap": 1.63,
+   "adj_gap": 1.64,
    "verdict": "UNDERVALUED",
    "legacy_tier": "BUY",
    "cons_return_2yr": 102.2,
@@ -151,7 +151,7 @@
  "robustness_price_states": [
   "CHEAP"
  ],
- "summary": "SU (retrospective, 2008-10-03) ◉ BUY — Ratio B 0.25x (57.3% downside to Bear €25 / +233.1% upside to Bull €195) | Adj composite 3.08 vs market 1.45: gap +1.63 [UNDERVALUED] | -33% above the EPP floor €87 (13x FY08E €6.70) | Conservative 2-yr case: +102.2% total (+51.1%/yr) | At 8.7x FY08E the 15% hurdle price €77 sits at or below the BASE case; sales +6.3% in Q2 2008, forward revenues +11.6% (no FY08 sales objective as a range or figure, Q2 2008 organic sales growth); no disruption theme has dated evidence.",
+ "summary": "SU (retrospective, 2008-10-03) ◉ BUY — Ratio B 0.25x (57.3% downside to Bear €25 / +233.1% upside to Bull €195) | Adj composite 3.08 vs market 1.44: gap +1.64 [UNDERVALUED] | -33% above the EPP floor €87 (13x FY08E €6.70) | Conservative 2-yr case: +102.2% total (+51.1%/yr) | At 8.7x FY08E the 15% hurdle price €77 sits at or below the BASE case; sales +6.3% in Q2 2008, forward revenues +11.6% (no FY08 sales objective as a range or figure, Q2 2008 organic sales growth); no disruption theme has dated evidence.",
  "sources": [
   {
    "id": "SU16",

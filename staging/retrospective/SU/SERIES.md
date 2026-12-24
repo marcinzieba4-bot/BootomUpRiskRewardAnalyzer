@@ -43,9 +43,9 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2008-09-12 | $64.44 | Schneider Electric first-half 2008 results release | 2.65 | +1.56 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +47.4% | +55.4pp | +25.4% | ✓ |
 | 2008-09-19 | $67.98 | Schneider Electric first-half 2008 results release | 2.65 | +1.52 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +44.2% | +49.9pp | +19.4% | ✓ |
 | 2008-09-26 | $62.30 | Schneider Electric first-half 2008 results release | 2.65 | +1.59 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +59.4% | +60.7pp | +30.9% | ✓ |
-| 2008-10-03 | $58.54 | Schneider Electric first-half 2008 results release | 2.65 | +1.63 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +68.8% | +60.8pp | +40.1% | ✓ |
+| 2008-10-03 | $58.54 | Schneider Electric first-half 2008 results release | 2.65 | +1.64 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +68.8% | +60.8pp | +40.1% | ✓ |
 | 2008-10-10 | $45.07 | Schneider Electric first-half 2008 results release | 2.65 | +1.82 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +124.2% | +87.4pp | +83.1% | ✓ |
-| 2008-10-17 | $45.85 | Schneider Electric first-half 2008 results release | 2.65 | +1.80 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +137.6% | +106.5pp | +81.0% | ✓ |
+| 2008-10-17 | $45.85 | Schneider Electric first-half 2008 results release | 2.65 | +1.81 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +137.6% | +106.5pp | +81.0% | ✓ |
 | 2008-10-23 | $45.50 | Schneider Electric first-half 2008 results release | 2.35 | +1.41 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +138.0% | +104.0pp | +83.6% | ✓ |
 | 2008-10-31 | $46.70 | Schneider Electric first-half 2008 results release | 2.35 | +1.39 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +130.2% | +103.2pp | +80.1% | ✓ |
 | 2008-11-07 | $46.89 | Schneider Electric first-half 2008 results release | 2.35 | +1.39 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +137.3% | +101.7pp | +80.7% | ✓ |
