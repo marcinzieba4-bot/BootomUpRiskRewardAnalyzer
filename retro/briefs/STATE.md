@@ -21,7 +21,7 @@ Coordinator: session_01XUZFMiFRoC8r7xupCdm9cp, branch claude/wonderful-planck-lc
 | NOW | 2008-2021 | session_01XUZFMkyiZUnab7ScbkTahm | 12-24 10:06 | merged as 2008-2017: 288 dates from 2012-06-29, 234 refused; CHEAP 197, FAIR 66, RICH 25, all on fiscal 2011's $0.08 |
 | INTU | 2008-2009 | session_01XUZFMmbsw2t18Qo54Dgthm | 12-24 10:06 | merged 12-24: 105 dates, CHEAP 105 (every signal at BEAR would move 25; FY2002 kept 0) |
 | CSCO | 2010-2013 | session_01XUZFMk9bMnWtpVAGWQmniB | 12-24 10:29 | merged: 209 dates, CHEAP 207, FAIR 2 (signals at BEAR 31, five-year window 30, FY2002 out 16) |
-| INTU | 2010-2013 | session_01XUZFMmpQVqWRohAy2KCgps | 12-24 10:31 | running |
+| INTU | 2010-2013 | session_01XUZFMmpQVqWRohAy2KCgps | 12-24 10:31 | merged: 209 dates, CHEAP 177, FAIR 7, RICH 25 (signals at BEAR 151, five-year window 77, FY2002 kept 21) |
 | SAP | 2010-2013 | session_01XUZFMjrL3TnBRG12e1B48E | 12-24 10:36 | running |
 | ORCL | 2010-2013 | session_01XUZFMmT8pgsFY13y4n9sha | 12-24 10:36 | running |
 | LRCX | 2010-2013 | session_01XUZFMmcf4vMtH6ooagGyNL | 12-24 10:37 | running |
