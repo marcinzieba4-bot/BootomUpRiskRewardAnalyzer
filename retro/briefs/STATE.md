@@ -20,9 +20,10 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 | SU | 2008-2009 | session_01XUZFMjTU7aoHanQ6Bgwyvt | 12-24 01:37 | running |
 | AIR | 2008-2009 | session_01XUZFMjxnyjhCeY4ALoUT6X | 12-24 01:37 | running |
 | RHM | 2008-2009 | session_01XUZFMisnZw2mph1rMqgzv8 | 12-24 01:37 | running |
-| ORLY | 2008-2009 | session_01XUZFMkVkokJbs1Z4zqKVss | 12-24 01:37 | running |
-| ADS | 2008-2009 | session_01XUZFMmxPEVXvMpkB7NBqC6 | 12-24 01:37 | running |
+| ORLY | 2008-2009 | session_01XUZFMkVkokJbs1Z4zqKVss | 12-24 01:37 | merged 12-24 (8caeb45cae7): 105 dates, CHEAP 105; CSK in the growth holds 29 of them (the UNP and SHW rule) |
+| ADS | 2008-2009 | session_01XUZFMmxPEVXvMpkB7NBqC6 | 12-24 01:37 | merged 12-24 (fa998557a64): 35 dates, 70 refused; CHEAP 26, FAIR 6, RICH 3 |
 | MBG | 2008-2009 | session_01XUZFMhwfTcLkFQcTMokD68 | 12-24 01:37 | running |
+| ETN | 2010-2013 | session_01XUZFMjQS4Evmpr41cZbW6M | 12-24 02:00 | running |
 
 ## Decisions given to sessions
 
@@ -49,4 +50,5 @@ Coordinator: session_01XUZFMhcTYeLeDyuxfFpUks, branch claude/loving-bell-8m4dqh.
 - 2026-12-24, ADS: 35 of 105 dates can be built, 70 are refused for want of six interim reports (9M 2007, Q1 and H1 2008, Q1, H1 and 9M 2009).
   Searched here as well: only an August 2007 call transcript (H1 2007) turned up on the company's open host. Copies on `origin.` and `cms.` addresses
   of adidas-group.com are not used: the main site refuses us, and they would go around that. The owner was asked whether they can supply the six files.
-  Quarterly documents on the open host start again by 2013 at the latest, so check 2010-2012 before opening the 2010-2013 session.
+  Quarterly documents on the open host start again by 2013 at the latest, so check 2010-2012 before opening the 2010-2013 session. Searched on 12-24 on
+  the open host by report title, English and German: the six are not there; q2_2013_en is, though no page links to it.
