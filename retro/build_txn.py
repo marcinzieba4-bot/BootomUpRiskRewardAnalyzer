@@ -30,6 +30,7 @@ Usage
   python3 retro/build_txn.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_txn.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_txn.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
+  python3 retro/build_txn.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
   python3 retro/build_txn.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TXN/20*/ --no-index
 """
@@ -220,7 +221,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if qg:
         g = qg[-1]
         fwd = list(g["yoy_pct"])
-        lvl = f"${g['level_m'][0] / 1000:,.2f}B-${g['level_m'][1] / 1000:,.2f}B"
+        lvl = "-".join(f"${x / 1000:,.2f}B" for x in dict.fromkeys(g["level_m"]))      # one figure when a filing gives the quarter's revenue before its release (2018-07-18)
         fwd_label, fwd_short, fwd_period = f"{next_q} revenue guide ({g['doc']})", f"{next_q} guide YoY", next_q
         first = f" (the {qg[0]['doc']} had '{qg[0]['quote']}')" if len(qg) > 1 else ""
         guide_text = (f"{next_q} outlook ({g['doc']}): '{g['quote']}'{first} against {g['prior_label']}'s ${g['prior_sales_m'] / 1000:,.3f}B: "

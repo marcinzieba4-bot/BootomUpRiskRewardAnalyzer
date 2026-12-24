@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  TXN  ·  Texas Instruments Incorporated  ·  $108.22  ·  RETROSPECTIVE as of 2018-03-02
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.42  [OVERVALUED]
+  Point-in-time: 10 sources, latest published 2018-03-02; latest print Q4 FY17 (Jan 23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenue, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2018E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Analog                        $ 10.59  $10.59  $11.02    +0.00    +0.43
+    +16.0% revenue in FY17
+  Embedded Processing           $  3.74  $ 3.74  $ 3.90    +0.00    +0.16
+    +15.7% revenue in FY17
+  Other                         $  1.67  $ 1.67  $ 1.74    +0.00    +0.07
+    -13.7% revenue in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 16.00  $16.00  $16.66    +0.00    +0.66
+  FY2018E = FY17 $14.961B × (1 + 7.0%: the Q1 FY18 revenue guide (Q4 FY17 release), YoY, applied to the year (no FY18 revenue guide)); split pro rata to FY17 revenue by segment (FY2017 10-K)
+  Q4 FY17 (Jan 23): revenue $3.750B +9.8% YoY (-8.9% QoQ); inventories +9.3%; R&D + SG&A +6.7%;
+  gross margin 65.07% (+247.1bp); operating margin 41.68% (+266.4bp); EPS $0.34 vs $1.02
+  Revenue: $3,750M against $3,414M a year earlier and $4,116M the quarter before; margins as reported, restructuring charges of $3M and acquisition charges of $79M included; the year-ago operating profit includes a net benefit of $20M in restructuring charges and other and acquisition charges of $80M; the year-ago costs are as the release restates them under a new accounting rule on pension costs; inventories $1,957M against $1,790M a year earlier; diluted EPS $0.34, against $1.02 a year earlier; orders: no figure in the release; revenue by product line: Analog $2,535M against $2,290M, Embedded Processing $896M against $744M, Other $319M against $380M; 'Earnings per share include 75 cents in tax-related expenses not in the company’s original guidance primarily due to the recently passed tax reform act'; the release: 'Revenue increased 10 percent from the same quarter a year ago. Demand for our products continued to be strong in the industrial and automotive markets'
+  Q1 FY18 outlook (Q4 FY17 release): 'revenue in the range of $3.49 billion to $3.79 billion' against Q1 FY17's $3.402B: +2.6% to +11.4% YoY; display only: 'earnings per share between $1.01 and $1.17'; 'which includes an estimated $30 million discrete tax benefit'; 'the recently passed tax reform act will reduce our annual operating tax rate from 31 percent in 2017 to an ongoing rate of 18 percent starting in 2019'; 'In 2018, our annual operating tax rate will be 23 percent'; no fiscal-year revenue, EPS or margin guide
+
+  FY2018E EPS check:  $16.000B × 40.6% pre-tax × (1−39.4%) ÷ 1.007B  =  $3.91  (FY2018E: no EPS guide in numbers, FY17's $3.61 stands)
+  FY2020E BEAR check: $16.000B × 40.6% ÷ 0.947B  =  $4.16  (scenario $1.86)
+  FY2020E BULL check: $16.660B × 41.0% ÷ 0.947B  =  $4.37  (scenario $4.43)
+  Every 1pp of pre-tax margin ≈ $0.096 EPS ≈ $1.80/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -70.0%   ≥-31.0%     ≥8.0%    ≥30.0%     +9.8%  ▲ BULL  ███░
+  Gross margin change                 -4240.0bp  ≥-1950.0bp  ≥350.0bp  ≥1120.0bp  +247.1bp  ◦ BASE  ██░░
+  Opex growth less revenue             +39.0pp   ≤18.0pp   ≤-4.0pp  ≤-14.0pp    -3.1pp  ◦ BASE  ██░░
+  Inventory growth less revenue        +49.0pp   ≤27.0pp    ≤4.0pp   ≤-8.0pp    -0.5pp  ▲ BULL  ███░
+  Operating margin change             -5880.0bp  ≥-2680.0bp  ≥520.0bp  ≥1280.0bp  +266.4bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $108.22 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.35  →  Gap -1.42  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 revenue +11.9%, gross margin 64.3%; Q4 gross margin 65.07% (+247bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 30.0x FY18E vs a 18.7x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q1 FY18 revenue guide (Q4 FY17 release) +2.6-11.4% vs a -0.3% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and short-term investments of $4,469M, debt of $4,077M (Q4 FY17), FY17 free cash flow $4.668B (cash flows from operating activities $5,363M less capital expenditures $695M), dividend $2.48 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +9.8%    -70.0%  -79.8%  Customers and distributors cut invent…
+  Gross margin change                 +247.1bp  -4240.0bp  -4487.1bp  Factories run below capacity
+  Opex growth less revenue              -3.1pp   +39.0pp  +42.1pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue         -0.5pp   +49.0pp  +49.5pp  Inventory builds ahead of demand: fac…
+  Operating margin change             +266.4bp  -5880.0bp  -6146.4bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$39.85  (model)  /  $21.95 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: revenue went from +12.0% (Q3 FY17) to +9.8% YoY (Q4 FY17), -8.9% on the quarter before;
+  the bear case needs a downturn in gross margin (+247.1bp now)
+  and inventories (-0.5pp against revenue) giving way. A downturn shows up in orders
+  first, then in revenue; the bear needs it in gross margin as well, as factories run below capacity.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.61  (FY2018E: no EPS guide in numbers, FY17's $3.61 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2008 9.7x, 2009 12.0x, 2010 8.6x, 2011 13.2x, 2012 17.5x, 2013 16.5x, 2014 15.9x, 2015 15.4x, 2016 13.8x, 2017 20.2x, 2018 27.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $54.15/share
+  Current $108.22 vs Updated EPP $54.15:  +100%  ⚠ far above floor — large drawdown room
+  Bear $21.95 vs Updated EPP $54.15:  -59%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -31.0      -40.8   BASE floor (vs +10 now)
+  Gross margin change                        -1950.0    -2197.1   BASE floor (vs +247 now)
+  Opex growth less revenue                      18.0      +21.1   BASE floor (vs -3 now)
+  Inventory growth less revenue                 27.0      +27.5   BASE floor (vs -0 now)
+  Operating margin change                    -2680.0    -2946.4   BASE floor (vs +266 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.61 × (1+8.0%)² = $4.21
+  At 18x P/E (conservative):  $75.80/share
+  + Cumul. dividends (2yr):  +$5.11/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $75.80  (▼32.42 from $108.22)
+  Conservative total return:  -25% over 2yr  = -13%/yr
+
+  8.0% EPS growth is what is left once the premium multiple (30.0x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2020E EPS of $5.73,
+  i.e. 26.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $75.92  –  $120.75  (at 72th pct of range)
+  Annual dividend:      $2.48/share  (yield 2.3%)
+  Realized vol:         22% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.36
+  1-sigma range (1yr):  $84.95  –  $131.49  ($108.22 ± 22%)
+  2-sigma range (1yr):  $61.69  –  $154.75
+  ────────────────────────────────────────────────────────────
+  Bear $21.95 requires:  ~3.7σ price move  (unusual — requires fundamental break)
+  A maker of analog and other chips, in a cyclical market: the stock is +42% off its July
+  low (52 weeks) while revenue went from +12.0% (Q3 FY17) to +9.8% YoY (Q4 FY17), -8.9% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.86   11.8x  $  21.95    12.0%      1.2%   +10.8pp  EPS -28.2%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct
+  BASE        4.37   18.7x  $  81.72    42.0%      4.3%   +37.7pp  EPS +10.0%/yr (Q1 FY18 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL        4.43   20.7x  $  91.70    38.7%     15.0%   +23.6pp  EPS +10.8%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.57   22.3x  $ 146.51     7.3%     79.5%   -72.2pp  EPS +34.9%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $83.11  /  Market EV: $133.96  /  Current: $108.22
+  Conservative EV (2yr, ④): $75.80 + $5.11 divs = $80.91 total value
+  Downside (→ Bear $21.95): 79.7%   Upside (→ Bull $91.70): -15.3%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $108.22 the market needs $143.12 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.35: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +100%    -1.42  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +100%    -0.87  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +100%    -1.45  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +100%    -1.41  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +100%    -1.40  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +100%    -1.12  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +67%    -1.42  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +100%    -1.32  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY18 print (April) — revenue against the Q1 FY18 revenue guide (Q4 FY17 release): +2.6-11.4% YoY
+  (2) Gross margin — +247.1bp in Q4 FY17: volume, mix and factory use, what must hold if revenue does not
+  (3) The Q1 FY18 guide — revenue $3.49B-$3.79B (+2.6% to +11.4% YoY), one quarter only
+  (4) Inventories — +9.3% against revenue +9.8% in Q4 FY17 (-0.5pp): lower factory use and write-downs follow if orders slow
+  (5) Capital structure at 30x — dividend of $0.62 a quarter: 'During 2017, the quarterly dividend increased to $0.62 from $0.50 per share, resulting in an annualized dividend payment of $2.48 per share' (FY2017 10-K); on share repurchases: 'As of December 31, 2017, $9.24 billion of stock repurchase authorizations remain, and no expiration date has been specified' (FY2017 10-K)
+  ✕ AVOID  |  EPP floor $54.15  |  ADD below ~$69.46  |  TRIM above $91.70
+════════════════════════════════════════════════════════════════════════
+
