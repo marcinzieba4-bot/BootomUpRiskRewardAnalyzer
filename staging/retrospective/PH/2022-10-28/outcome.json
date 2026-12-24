@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "PH",
+ "as_of": "2022-10-28",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (PH, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2023-04-28",
+   "price": 324.88,
+   "dividends": 2.66,
+   "total_return_pct": 12.3,
+   "benchmark_total_return_pct": 7.8,
+   "excess_pct": 4.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2023-10-27",
+   "price": 366.24,
+   "dividends": 5.62,
+   "total_return_pct": 27.5,
+   "benchmark_total_return_pct": 7.2,
+   "excess_pct": 20.3,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2024-10-28",
+   "price": 623.65,
+   "dividends": 11.84,
+   "total_return_pct": 117.9,
+   "benchmark_total_return_pct": 52.8,
+   "excess_pct": 65.1,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2025-10-28",
+   "price": 767.01,
+   "dividends": 18.7,
+   "total_return_pct": 169.4,
+   "benchmark_total_return_pct": 82.0,
+   "excess_pct": 87.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2024-10-14",
+   "price": 643.53
+  },
+  "low": {
+   "date": "2022-12-19",
+   "price": 282.7
+  },
+  "max_drawdown_pct": -15.9,
+  "return_to_avg_price_m12_m24_pct": 80.7
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 1,
+   "why": "Parker Hannifin: motion/control; industrial cycle, 70 years of dividend increases",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

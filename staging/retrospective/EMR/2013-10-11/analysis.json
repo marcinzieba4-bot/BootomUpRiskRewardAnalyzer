@@ -1,0 +1,286 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EMR",
+ "company": "Emerson Electric Co.",
+ "as_of": "2013-10-11",
+ "price_date": "2013-10-11",
+ "price": 65.35,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: the 10-K does not call its business cyclical. The business: 'Having expanded its product lines through internal growth and acquisitions, Emerson today is designing and supplying products and technology, and delivering engineering services and solutions in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'Segment revenues, operating results and cash flows have varied in the past and may be exposed to significant volatility from quarter to quarter in the future due to changes in general economic conditions, recessions or adverse conditions in the end markets we serve'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2012 10-K does not contain the word 'cloud', and Emerson's own part in data centers is electric power conditioning, power reliability and environmental control)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "DURABLE: the 10-K does not call its business cyclical. The business: 'Having expanded its product lines through internal growth and acquisitions, Emerson today is designing and supplying products and technology, and delivering engineering services and solutions in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'Segment revenues, operating results and cash flows have varied in the past and may be exposed to significant volatility from quarter to quarter in the future due to changes in general economic conditions, recessions or adverse conditions in the end markets we serve'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2012 10-K does not contain the word 'cloud', and Emerson's own part in data centers is electric power conditioning, power reliability and environmental control). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.30x; +24% to EPP floor; model-vs-market gap -1.32; conservative 2yr -2%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.3,
+  "ratio_b_fmt": "2.30x",
+  "epp": 52.73,
+  "epp_gap_pct": 23.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": -0.075,
+  "adj_composite": 1.925,
+  "market_composite": 3.24,
+  "adj_gap": -1.32,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -2.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.87,
+    "pe": 14.2,
+    "price": 27,
+    "desc": "EPS -27.1%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.69,
+    "pe": 17.2,
+    "price": 63,
+    "desc": "EPS +2.5%/yr (FY13 underlying guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.43,
+    "pe": 18.6,
+    "price": 82,
+    "desc": "EPS +12.2%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.2,
+    "pe": 19.8,
+    "price": 103,
+    "desc": "EPS +21.6%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.3,
+   "epp_gap_pct": 23.9,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.6,
+   "epp_gap_pct": 23.9,
+   "adj_gap": -0.89,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.69,
+   "epp_gap_pct": 23.9,
+   "adj_gap": -1.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.95,
+   "epp_gap_pct": 23.9,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.69,
+   "epp_gap_pct": 23.9,
+   "adj_gap": -1.41,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.3,
+   "epp_gap_pct": 23.9,
+   "adj_gap": -1.02,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.3,
+   "epp_gap_pct": 3.3,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.3,
+   "epp_gap_pct": 23.9,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "EMR (retrospective, 2013-10-11) ✕ AVOID — Ratio B 2.30x (58.7% downside to Bear $27 / +25.5% upside to Bull $82) | Adj composite 1.93 vs market 3.24: gap -1.32 [OVERVALUED] | +24% above the EPP floor $53 (15x FY13E $3.52) | Conservative 2-yr case: -2.4% total (-1.2%/yr) | At 18.6x FY13E the 15% hurdle price $86 sits above the BULL case; underlying sales -1.0% and EPS -6.7% in Q3 FY13, forward sales +1% (FY13 underlying sales guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EM47",
+   "published": "2012-11-20",
+   "filed": "accepted 2012-11-20 11:55 ET, before the close",
+   "title": "Emerson Electric Co., FY2012 Form 10-K (accession 0000032604-12-000012)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260412000012/emr930201210-k.htm",
+   "supports": "the FY2012 history vintage: FY2008-FY2012; the business and risk sentences; the FY2013 outlook"
+  },
+  {
+   "id": "EM46",
+   "published": "2012-11-06",
+   "filed": "accepted 2012-11-06 06:42 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2012 results (8-K) (accession 0001144204-12-059592)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420412059592/v327422_8k.htm",
+   "supports": "the Q4 FY2012 print, the FY2012 figures, the FY2013 guide and the $0.41 dividend"
+  },
+  {
+   "id": "EM42",
+   "published": "2011-11-22",
+   "filed": "accepted 2011-11-21 21:41 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2011 Form 10-K (accession 0001144204-11-066373)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420411066373/v236587_10k.htm",
+   "supports": "the FY2011 history vintage: FY2007-FY2011; the business and risk sentences; the FY2012 outlook"
+  },
+  {
+   "id": "EM37",
+   "published": "2010-11-24",
+   "filed": "accepted 2010-11-23 17:12 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2010 Form 10-K (accession 0001144204-10-063258)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420410063258/v203504_10k.htm",
+   "supports": "the FY2010 history vintage: FY2006-FY2010; the business and risk sentences; the FY2011 outlook; the $0.345 dividend"
+  },
+  {
+   "id": "EM28",
+   "published": "2009-11-24",
+   "filed": "accepted 2009-11-23 16:52 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2009 Form 10-K (accession 0001144204-09-061535)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420409061535/v166921_10k.htm",
+   "supports": "the FY2009 history vintage: FY2005-FY2009; the business and risk sentences; the FY2010 outlook"
+  },
+  {
+   "id": "EM21",
+   "published": "2008-11-25",
+   "filed": "accepted 2008-11-24 18:41 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2008 Form 10-K (accession 0001144204-08-066523)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420408066523/v132847_10k.htm",
+   "supports": "the FY2008 history vintage: FY2004-FY2008; the business and risk sentences; the FY2009 outlook"
+  },
+  {
+   "id": "EM12",
+   "published": "2007-11-19",
+   "filed": "accepted 2007-11-19 15:34 ET, before the close",
+   "title": "Emerson Electric Co., FY2007 Form 10-K (accession 0001144204-07-063041)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420407063041/v094142_10k.htm",
+   "supports": "the FY2007 history vintage: FY2003-FY2007; the business and risk sentences; the FY2008 outlook"
+  },
+  {
+   "id": "EM9",
+   "published": "2006-11-21",
+   "filed": "accepted 2006-11-20 17:35 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2006 Form 10-K (accession 0001193125-06-239412)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000119312506239412/d10k.htm",
+   "supports": "FY2002 net sales and EPS; FY2004 diluted shares; rule T's FY2003 sales and FY2005-FY2006 changes"
+  },
+  {
+   "id": "EM8",
+   "published": "2005-11-01",
+   "filed": "accepted 2005-11-01 07:35 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2005 results (8-K) (accession 0000950138-05-001061)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000095013805001061/form8k.htm",
+   "supports": "FY2005 EPS without the tax on repatriated earnings"
+  },
+  {
+   "id": "EM7",
+   "published": "2005-11-22",
+   "filed": "accepted 2005-11-22 11:23 ET, before the close",
+   "title": "Emerson Electric Co., FY2005 Form 10-K (accession 0001193125-05-230745)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000119312505230745/d10k.htm",
+   "supports": "FY2001 net sales and EPS; FY2003 diluted shares; rule T's FY2002 sales and FY2004 changes"
+  },
+  {
+   "id": "EM48",
+   "published": "2013-02-05",
+   "filed": "accepted 2013-02-05 06:30 ET, before the open",
+   "title": "Emerson Electric Co., Q1 FY2013 results (8-K) (accession 0001144204-13-005942)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420413005942/v333775_8k.htm",
+   "supports": "the Q1 FY2013 print and the FY2013 guide"
+  },
+  {
+   "id": "EM49",
+   "published": "2013-05-07",
+   "filed": "accepted 2013-05-07 06:24 ET, before the open",
+   "title": "Emerson Electric Co., Q2 FY2013 results (8-K) (accession 0000032604-13-000013)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000013/a2013q2release_8k.htm",
+   "supports": "the Q2 FY2013 print and the FY2013 guide"
+  },
+  {
+   "id": "EM50",
+   "published": "2013-08-06",
+   "filed": "accepted 2013-08-06 06:23 ET, before the open",
+   "title": "Emerson Electric Co., Q3 FY2013 results (8-K) (accession 0000032604-13-000028)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000028/a2013q3release_8k.htm",
+   "supports": "the Q3 FY2013 print and the FY2013 guide; the agreed sale of the embedded computing and power business"
+  },
+  {
+   "id": "EMO54",
+   "published": "2013-04-23",
+   "filed": "accepted 2013-04-23 07:07 ET, before the open",
+   "title": "Emerson Electric Co., March 2013 orders (8-K) (accession 0000032604-13-000011)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000011/a2013marorders8k.htm",
+   "supports": "trailing three-month orders (display only); the year's guide"
+  },
+  {
+   "id": "EMO59",
+   "published": "2013-09-20",
+   "filed": "accepted 2013-09-20 07:00 ET, before the open",
+   "title": "Emerson Electric Co., August 2013 orders (8-K) (accession 0000032604-13-000036)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000036/a2013augorders8k.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-10-11",
+   "title": "Yahoo Finance daily prices, Emerson Electric Co. common stock (NYSE: EMR) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/EMR/history",
+   "supports": "close $65.35 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

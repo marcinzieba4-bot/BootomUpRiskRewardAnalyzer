@@ -1,0 +1,16 @@
+[
+ ["FR90", null, "charge", "Ferrovial expected to book a further provision of £208M (€236M) on Amey's roads contract with the City of Birmingham", "prevé registrar una provisión adicional de 208 millones de libras (236 millones de euros)"],
+ ["FR91", null, "review", "Ferrovial hired an outside adviser to explore a sale of all or part of its Services division", "ha encomendado a un asesor externo explorar la posible desinversión de todos o parte de los activos de la división de Servicios"],
+ ["FR92", null, "sale", "Ferrovial sold its stakes in two Greek toll roads for €85M, with a gain of €80M", "El importe de la venta asciende a 85 M€, generando una plusvalía de 80 M€"],
+ ["FR93", "FR91", "charge", "Ferrovial classed all its Services activities as held for sale at the end of 2018, a discontinued operation, with a provision of €774M on Amey", "da lugar al reconocimiento de una provisión de 774 millones de euros"],
+ ["FR94", null, "sale", "Cintra agreed to sell 65% of the Ausol toll road for €447M, with an expected gain of about €474M", "Se espera que la transacción genere unas plusvalías aproximadas de 474 millones de euros para Ferrovial"],
+ ["FR95", "FR94", "sale", "Cintra closed the sale of 65% of the Ausol toll road for €451M", "ha ascendido finalmente a 451 millones de euros"],
+ ["FR96", null, "sale", "Ferrovial agreed to sell Broadspectrum, part of Services, for an equity value of A$485.5M (about €303M)", "asciende a 485,5 M AUD (303 M € aproximadamente)"],
+ ["FR97", "FR96", "sale", "Ferrovial closed the sale of Broadspectrum for A$465M (about €291M)", "asciende a 465 MAUD (291 M€ aproximadamente)"],
+ ["FR98", null, "sale", "Ferrovial agreed to sell its 49% and 48% stakes in two Portuguese toll roads for €171M", "por un valor total de 171 millones"],
+ ["FR99", null, "sale", "Ferrovial agreed to sell its waste and environment business in Spain and Portugal, part of Services, with an expected gain of about €317M", "unas plusvalías de aproximadamente 317 M€ respecto al valor en libros a cierre del ejercicio 2020"],
+ ["FR100", null, "purchase", "Cintra bid for up to 24.90% of IRB Infrastructure Developers, an Indian toll-road company, for at most €365M", "ascendería a un máximo de 364,64 millones de euros"],
+ ["FR101", null, "sale", "Ferrovial agreed to sell its infrastructure upkeep business in Spain, part of Services, at an enterprise value of about €186M", "La operación supone un valor de empresa de 186 M€ aproximadamente (incluyendo capital y deuda)"],
+ ["FR102", "FR99", "sale", "Ferrovial closed the sale of its waste and environment business in Spain and Portugal for about €1,032M, with an expected gain of about €330M", "unas plusvalías netas a nivel consolidado de aproximadamente 330 M€"],
+ ["FR103", "FR100", "purchase", "Cintra completed the purchase of 24.86% of IRB Infrastructure Developers, an Indian toll-road company, for €369M", "Cintra ha adquirido finalmente el 24,86% del capital de dicha sociedad por un precio de 369 M EUR"]
+]

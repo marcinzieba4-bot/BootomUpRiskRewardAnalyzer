@@ -1,0 +1,200 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TDG",
+ "company": "TransDigm Group Incorporated",
+ "as_of": "2010-11-17",
+ "price_date": "2010-11-17",
+ "price": 67.29,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); aircraft components signals with TransDigm's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "the FY2010 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 60% of our net sales in fiscal year 2010 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "the FY2010 10-K: 'We believe we are a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 60% of our net sales in fiscal year 2010 were generated from aftermarket sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; +105% to EPP floor; model-vs-market gap -1.13; conservative 2yr -28%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 32.76,
+  "epp_gap_pct": 105.4,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.55,
+  "sca": 0.088,
+  "adj_composite": 2.438,
+  "market_composite": 3.57,
+  "adj_gap": -1.13,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -28.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.67,
+    "pe": 10.9,
+    "price": 18.2,
+    "desc": "EPS -18.7%/yr (worst year FY07-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.14,
+    "pe": 16.7,
+    "price": 52.44,
+    "desc": "EPS +11.6%/yr (Q4 sales YoY + margin + buyback); P/E at its 4.1-yr median"
+   },
+   "BULL": {
+    "eps": 3.21,
+    "pe": 20.8,
+    "price": 66.77,
+    "desc": "EPS +12.9%/yr (FY07-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.46,
+    "pe": 22.9,
+    "price": 102.13,
+    "desc": "EPS +33.1%/yr (best 2-yr run FY07-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 105.4,
+   "adj_gap": -1.13,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 7.11,
+   "epp_gap_pct": 105.4,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 105.4,
+   "adj_gap": -1.31,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 32.36,
+   "epp_gap_pct": 105.4,
+   "adj_gap": -1.05,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 105.4,
+   "adj_gap": -1.23,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 105.4,
+   "adj_gap": -0.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 66.9,
+   "adj_gap": -1.03,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 105.4,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -28.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "TDG (retrospective, 2010-11-17) ✕ AVOID — Ratio B infx (73.0% downside to Bear $18.20 / -0.8% upside to Bull $66.77) | Adj composite 2.44 vs market 3.57: gap -1.13 [OVERVALUED] | +105% above the EPP floor $32.76 (13x FY11E $2.52) | Conservative 2-yr case: -28.0% total (-14.0%/yr) | At 26.7x FY11E the 15% hurdle price $88.99 sits above the BULL case; organic sales +4.6% and EBITDA As Defined margin +417bp in Q4 FY10, forward net sales +13.1% (Q4 FY10 sales growth (no FY11 guide)); no theme in the registry is live for an aircraft components maker on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "TD31",
+   "published": "2010-11-16",
+   "filed": "accepted by EDGAR 2010-11-15 16:57 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, FY2010 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510260837/0001193125-10-260837.txt",
+   "supports": "the FY2010 history vintage; the business and risk sentences"
+  },
+  {
+   "id": "TD30",
+   "published": "2010-11-16",
+   "filed": "accepted by EDGAR 2010-11-15 16:49 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY10 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510260808/0001193125-10-260808.txt",
+   "supports": "the Q4 FY10 print and the FY2010 figures"
+  },
+  {
+   "id": "TD28",
+   "published": "2010-08-10",
+   "filed": "accepted by EDGAR 2010-08-10 07:10 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q3 FY10 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000119312510184108/0001193125-10-184108.txt",
+   "supports": "the Q3 FY10 print and the FY2010 guide"
+  },
+  {
+   "id": "TD1",
+   "published": "2006-03-15",
+   "filed": "accepted by EDGAR 2006-03-15 12:45 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Prospectus of the initial public offering (424B4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000104746906003436/0001047469-06-003436.txt",
+   "supports": "the listing; rule T's FY2002-FY2004 changes (FY2003 the prospectus's combined twelve months)"
+  },
+  {
+   "id": "Y0",
+   "published": "2010-11-17",
+   "title": "Yahoo Finance daily prices, TransDigm Group Incorporated common stock (NYSE: TDG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TDG/history",
+   "supports": "close $67.29 as traded on AS_OF, 52-week range, realized vol, beta, the 4.1-yr P/E distribution from 2006-10-02 (cash dividends, the special one of October 2009 included, are not adjusted for)"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2011 after 2010 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-23"
+}

@@ -1,0 +1,255 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PH",
+ "company": "Parker-Hannifin Corporation",
+ "as_of": "2011-05-06",
+ "price_date": "2011-05-06",
+ "price": 88.9,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals with Parker's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: a diversified manufacturer that no 10-K to date calls cyclical. The FY2010 10-K: 'Parker-Hannifin Corporation is a leading worldwide full-line diversified manufacturer of motion and control technologies and systems, including fluid power systems, electromechanical controls and related components'; its risk factors: 'The Company is subject to risks arising from uncertainty in worldwide economic conditions'; no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "DURABLE: a diversified manufacturer that no 10-K to date calls cyclical. The FY2010 10-K: 'Parker-Hannifin Corporation is a leading worldwide full-line diversified manufacturer of motion and control technologies and systems, including fluid power systems, electromechanical controls and related components'; its risk factors: 'The Company is subject to risks arising from uncertainty in worldwide economic conditions'; no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (OFFSHORE is scoped to IT services), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.72x; +28% to EPP floor; model-vs-market gap +2.00; conservative 2yr +52%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.72,
+  "ratio_b_fmt": "0.72x",
+  "epp": 69.3,
+  "epp_gap_pct": 28.3,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.5,
+  "sca": 0.255,
+  "adj_composite": 3.755,
+  "market_composite": 1.75,
+  "adj_gap": 2.0,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 52.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.9,
+    "pe": 11.6,
+    "price": 10,
+    "desc": "EPS -62.2%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.77,
+    "pe": 14.8,
+    "price": 145,
+    "desc": "EPS +24.5%/yr (Q3 sales YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 9.77,
+    "pe": 20.3,
+    "price": 198,
+    "desc": "EPS +24.5%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 17.21,
+    "pe": 29.0,
+    "price": 499,
+    "desc": "EPS +65.3%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.72,
+   "epp_gap_pct": 28.3,
+   "adj_gap": 2.0,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.4,
+   "epp_gap_pct": 28.3,
+   "adj_gap": 2.26,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.41,
+   "epp_gap_pct": 28.3,
+   "adj_gap": 1.71,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 52.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.68,
+   "epp_gap_pct": 28.3,
+   "adj_gap": 2.04,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.77,
+   "epp_gap_pct": 28.3,
+   "adj_gap": 1.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 52.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.72,
+   "epp_gap_pct": 28.3,
+   "adj_gap": 2.3,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.72,
+   "epp_gap_pct": 0.8,
+   "adj_gap": 2.0,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.72,
+   "epp_gap_pct": 28.3,
+   "adj_gap": 2.08,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "PH (retrospective, 2011-05-06) ◉ BUY — Ratio B 0.72x (88.8% downside to Bear $10 / +122.7% upside to Bull $198) | Adj composite 3.75 vs market 1.75: gap +2.00 [UNDERVALUED] | +28% above the EPP floor $69 (11x FY11E $6.30) | Conservative 2-yr case: +52.0% total (+26.0%/yr) | At 14.1x FY11E the 15% hurdle price $118 sits at or below the BASE case; Industrial North America sales +23.0% and Industrial International sales +29.9% in Q3 FY11, forward revenues +23.9% (Q3 FY11 sales growth (no total FY11 guide)); no theme in the registry is live for a diversified industrial on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PN25",
+   "published": "2010-08-26",
+   "filed": "accepted 2010-08-26 10:03 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2010 Form 10-K, exhibit 13 (accession 0001193125-10-197800)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312510197800/d10k.htm",
+   "supports": "the FY2010 history vintage: fiscal 2006-2010; the dividend rate of $1.08 a year"
+  },
+  {
+   "id": "PN14",
+   "published": "2008-07-31",
+   "filed": "accepted 2008-07-31 08:31 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2008 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-08-162083)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312508162083/d8k.htm",
+   "supports": "the Q4 FY08 print, the FY2008 figures (EPS with and without the litigation reserve) and the first FY2009 EPS range"
+  },
+  {
+   "id": "PN20",
+   "published": "2009-08-27",
+   "filed": "accepted 2009-08-27 11:59 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2009 Form 10-K, exhibit 13 (accession 0001193125-09-182706)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312509182706/d10k.htm",
+   "supports": "the FY2009 history vintage: fiscal 2005-2009"
+  },
+  {
+   "id": "PN15",
+   "published": "2008-08-28",
+   "filed": "accepted 2008-08-28 11:31 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2008 Form 10-K, exhibit 13 (accession 0001193125-08-186353)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312508186353/d10k.htm",
+   "supports": "the FY2008 history vintage: fiscal 2004-2008; the dividend rate of $1.00 a year"
+  },
+  {
+   "id": "PN10",
+   "published": "2007-08-29",
+   "filed": "accepted 2007-08-29 14:19 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2007 Form 10-K, exhibit 13 (accession 0001193125-07-191627)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312507191627/d10k.htm",
+   "supports": "the FY2007 history vintage: fiscal 2003-2007; EPS after the 3-for-2 split for fiscal 2005-2007; rule T's fiscal 2006 and 2007 changes"
+  },
+  {
+   "id": "PN8",
+   "published": "2006-09-06",
+   "filed": "accepted 2006-09-06 12:01 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2006 Form 10-K, exhibit 13 (accession 0001193125-06-185778)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312506185778/d10k.htm",
+   "supports": "fiscal 2002 as last reported; rule T's fiscal 2005 changes"
+  },
+  {
+   "id": "PN7",
+   "published": "2005-09-02",
+   "filed": "accepted 2005-09-02 13:03 ET, before the close",
+   "title": "Parker-Hannifin Corporation, FY2005 Form 10-K, exhibit 13 (accession 0001193125-05-179715)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312505179715/d10k.htm",
+   "supports": "fiscal 2001 as last reported; rule T's fiscal 2004 changes"
+  },
+  {
+   "id": "PN24",
+   "published": "2010-08-03",
+   "filed": "accepted 2010-08-03 09:15 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q4 and full-year FY2010 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-10-174674)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312510174674/d8k.htm",
+   "supports": "the Q4 FY10 print, the FY2010 figures, the first FY2011 EPS range and the dividend of $0.26 a quarter"
+  },
+  {
+   "id": "PN26",
+   "published": "2010-10-19",
+   "filed": "accepted 2010-10-19 09:32 ET, before the close",
+   "title": "Parker-Hannifin Corporation, Q1 FY2011 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-10-231429)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312510231429/d8k.htm",
+   "supports": "the Q1 FY11 print and the raised FY2011 EPS range"
+  },
+  {
+   "id": "PN27",
+   "published": "2011-01-20",
+   "filed": "accepted 2011-01-20 09:17 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q2 FY2011 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-11-010693)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312511010693/d8k.htm",
+   "supports": "the Q2 FY11 print, the raised FY2011 EPS range and the dividend of $0.29 a quarter"
+  },
+  {
+   "id": "PN28",
+   "published": "2011-04-27",
+   "filed": "accepted 2011-04-27 09:10 ET, before the open",
+   "title": "Parker-Hannifin Corporation, Q3 FY2011 results (8-K, exhibits 99.1 and 99.2) (accession 0001193125-11-110844)",
+   "url": "https://www.sec.gov/Archives/edgar/data/76334/000119312511110844/d8k.htm",
+   "supports": "the Q3 FY11 print, the raised FY2011 EPS range and the dividend of $0.32 a quarter"
+  },
+  {
+   "id": "Y0",
+   "published": "2011-05-06",
+   "title": "Yahoo Finance daily prices, Parker-Hannifin Corporation common stock (NYSE: PH) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PH/history",
+   "supports": "close $88.90 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2001-05-07 (days before 2007-10-02 adjusted for the 3-for-2 split)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

@@ -1,0 +1,158 @@
+
+════════════════════════════════════════════════════════════════════════
+  EMR  ·  Emerson Electric Co.  ·  $82.74  ·  RETROSPECTIVE as of 2023-05-04
+  Signal: ✕ AVOID   Ratio B: 2.05x   Adj gap: +0.42  [MODESTLY UNDERVALUED]
+  Point-in-time: 21 sources, latest published 2023-05-04; latest print Q2 FY23 (2023-05-03)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E net sales, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Final Control             $     3.9  $   3.9  $   3.7      +0.0      -0.2
+    +3.4% sales in FY22
+  Measurement & Analytical  $     3.5  $   3.5  $   3.3      +0.0      -0.2
+    +4.5% sales in FY22
+  Discrete Automation       $     2.8  $   2.8  $   2.7      +0.0      -0.1
+    +5.6% sales in FY22
+  Safety & Productivity     $     1.5  $   1.5  $   1.4      +0.0      -0.1
+    +4.6% sales in FY22
+  Control Systems & Softwa  $     2.6  $   2.6  $   2.5      +0.0      -0.1
+    +3.3% sales in FY22
+  AspenTech                 $     0.7  $   0.7  $   0.7      +0.0      +0.0
+    +105.6% sales in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    15.0  $  15.0  $  14.3      +0.0      -0.7
+  FY2023E = FY22 $13.80B × (1 + 9.8%: FY23 reported sales guide 9% to 10.5% (Q2 FY23 release), midpoint); split pro rata to FY22 segment sales before eliminations, on the segments of fiscal 2023, $M (EM114)
+  Q2 FY23 (2023-05-03): net sales $3.76B +14.1%, underlying +14.0%;
+  operating margin 21.33% (+345.9bp); pre-tax margin 17.01% (+154.6bp); EPS $0.92 vs $0.72 (+27.8%), continuing operations
+  Segment sales: Final Control +12.2%, Measurement & Analytical +15.5%, Discrete Automation +6.1%, Safety & Productivity +1.7%, Control Systems & Software +8.7%, AspenTech +173.8%; restructuring costs $19M vs $9M; EPS as reported: the release's adjusted $1.09 (year ago $0.87) also leaves out the amortization of intangibles, which recurs; its other adjustments of five cents a share or more: National Instruments investment gain -$0.05 (year ago none)
+  FY23 guide: EPS $3.58-3.68 (Q2 FY23 release); underlying sales 8.5% to 10% (Q2 FY23 release); Q3 FY23 underlying sales 10% to 12% (Q2 FY23 release), used for BASE; reported sales 9% to 10.5% (Q2 FY23 release), the segment bridge only
+  Emerson's underlying orders in the three months to March 2023, without currency and deals, against a year earlier: +7% (EM118, 2023-05-03, display only); The agreed purchase of National Instruments; the sale of a majority of Climate Technologies is still open (EM117, 2023-04-13, display only): 'Emerson intends to finance the Merger with proceeds from the sale of Emerson’s Climate Technologies business'
+
+  FY2023E EPS check:  $15.0B × 17.6% pre-tax × (1−22.6%) ÷ 0.574B  =  $3.57  (FY2023E: the Q2 FY23 release's $3.58-3.68 (reported EPS from continuing operations: the company's adjusted range also leaves out the amortization of intangibles, which recurs), midpoint $3.63)
+  FY2025E BEAR check: $15.0B × 17.6% ÷ 0.549B  =  $3.73  (scenario $2.16)
+  FY2025E BULL check: $14.3B × 18.0% ÷ 0.549B  =  $3.63  (scenario $4.65)
+  Every 1pp of pre-tax margin ≈ $0.20 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Underlying sales growth            -29.0%  ≥-11.0%    ≥7.0%   ≥12.0%    +14.0%  ★ XBULL  ████
+  EPS growth                         -40.0%  ≥-15.0%   ≥10.0%   ≥26.0%    +27.8%  ★ XBULL  ████
+  Net sales growth                   -29.0%  ≥-10.0%    ≥8.0%   ≥16.0%    +14.1%  ▲ BULL  ███░
+  Operating margin change           -340.0bp  ≥-160.0bp  ≥20.0bp  ≥60.0bp  +345.9bp  ★ XBULL  ████
+  Pre-tax margin change             -760.0bp  ≥-370.0bp  ≥10.0bp  ≥170.0bp  +154.6bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.40 / 4.00
+  Market composite:   3.09 / 4.00  (back-solved from $83 + 15% hurdle)
+  SCA adjustment:    +0.11  ·  EPP-distance adj +0.00  →  Adj composite 3.51  →  Gap +0.42  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 net sales +6.7%, Final Control +3.4%, Measurement & Analytical +4.5%, Discrete Automation +5.6%, Safety & Productivity +4.6%, Control Systems & Software +3.3%, AspenTech +105.6%; Q2 FY23 underlying sales +14%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.8x FY23E vs a 21.2x 10-yr median (77th percentile of its own range)  (-0.45 × 25%  =  -0.113)
+    +  Growth vs own history: Q3 FY23 underlying sales guide +10-12% vs a -1.1% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Net debt $8.09B at March 31, 2023 (borrowings less cash and equivalents), dividend $2.08 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Underlying sales growth             +14.0%    -29.0%  -43.0%  Capital goods demand falls worldwide
+  EPS growth                          +27.8%    -40.0%  -67.8%  Lost volume outruns the cost actions
+  Net sales growth                    +14.1%    -29.0%  -43.1%  Volume and a stronger dollar both cut
+  Operating margin change           +345.9bp  -340.0bp  -685.9bp  Volume and materials squeeze the margin
+  Pre-tax margin change             +154.6bp  -760.0bp  -914.6bp  Rationalization costs weigh as well
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers an industrial
+
+  Bear composite:  1.00  →  Bear scenario price: ~$55  (model)  /  $37 (defined)
+  Bear probability (proxy model):  2.7%
+
+  KEY TRIGGER: Underlying sales growth went from +6.0% (Q1 FY23) to +14.0% (Q2 FY23);
+  the bear case needs EPS growth (+27.8% now) and the pre-tax margin
+  (+154.6bp now) to give way as well. Six segments sell
+  to different end markets: the bear needs most of them to fall together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.63  (FY2023E: the Q2 FY23 release's $3.58-3.68 (reported EPS from continuing operations: the company's adjusted range also leaves out the amortization of intangibles, which recurs), midpoint $3.63)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2013 15.3x, 2014 19.9x, 2015 15.3x, 2016 17.3x, 2017 17.5x, 2018 15.0x, 2019 15.3x, 2020 11.0x, 2021 19.0x, 2022 20.8x, 2023 22.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $62/share
+  Current $83 vs Updated EPP $62:  +34%  moderate distance to floor
+  Bear $37 vs Updated EPP $62:  -40%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Underlying sales growth                    -11.0      -25.0   BASE floor (vs +14 now)
+  EPS growth                                 -15.0      -42.8   BASE floor (vs +28 now)
+  Net sales growth                           -10.0      -24.1   BASE floor (vs +14 now)
+  Operating margin change                   -160.0     -505.9   BASE floor (vs +346 now)
+  Pre-tax margin change                     -370.0     -524.6   BASE floor (vs +155 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.63 × (1+11.2%)² = $4.49
+  At 21x P/E (conservative):  $94/share
+  + Cumul. dividends (2yr):  +$4.28/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $94  (▲11 from $83)
+  Conservative total return:  +19% over 2yr  = +10%/yr
+
+  At 22.8x the multiple is already near its 21x median, so the conservative
+  case is a growth question: breakeven at 21x needs FY2025E EPS of $3.74,
+  i.e. 1.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $72.41  –  $99.65  (at 38th pct of range)
+  Annual dividend:      $2.08/share  (yield 2.5%)
+  Realized vol (1yr):   27% annualized
+  Beta vs broad market: 0.96
+  1-sigma range (1yr):  $60  –  $105  ($83 ± 27%)
+  2-sigma range (1yr):  $37  –  $128
+  ────────────────────────────────────────────────────────────
+  Bear $37 requires:  ~2.0σ price move  (unusual — requires fundamental break)
+  A diversified industrial with a 1.0 beta: the stock is +13% off its September
+  low while underlying sales growth went from +6.0% (Q1 FY23) to +14.0% (Q2 FY23).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.16  17.2x  $     37     2.7%      4.2%    -1.5pp  EPS -22.9%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct
+  BASE        4.65  21.2x  $     99     9.5%     14.7%    -5.2pp  EPS +13.2%/yr (Q3 underlying guide + margin + buyback); P/E at its 10-yr median
+  BULL        4.65  22.6x  $    105    33.1%     51.1%   -18.0pp  EPS +13.2%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.07  26.0x  $    132    54.6%     30.0%   +24.6pp  EPS +18.2%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $117  /  Market EV: $109  /  Current: $83
+  Conservative EV (2yr, ④): $94 + $4.28 divs = $98 total value
+  Downside (→ Bear $37): 55.3%   Upside (→ Bull $105): 26.9%   Ratio B 2.05x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $83 the market needs $109 in two years —
+  above the BULL case. That is a market composite of 3.09 against a model
+  read of 3.51: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.05x     +34%    +0.42  MODESTLY UNDERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.09x     +34%    +1.10  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     2.94x     +34%    -0.16  FAIRLY VALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.77x     +34%    +0.57  UNDERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.43x     +34%    +0.28  MODESTLY UNDERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.05x     +34%    +0.72  UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.05x     +14%    +0.42  MODESTLY UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.05x     +34%    +0.97  UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY23 results (the next quarterly release) — the next read on underlying sales (+14.0% now) against Q3 FY23 underlying sales guide +10-12%
+  (2) Operating margin — +345.9bp in Q2 FY23: volume and price against materials and rationalization costs
+  (3) The FY23 outlook — EPS $3.58-3.68 (Q2 FY23 release); the Q2 FY23 release: 'Underlying sales growth, operational leverage and earnings exceeded our expectations, a testament to the strength of our people, technology, and the Emerson Management System'
+  (4) Capital expenditures — $121M in the six months to March 31, 2023
+  (5) Capital return at 23x — a dividend of $2.08 a year; $2,000M of shares bought in the six months to March 31, 2023: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $62  |  ADD below ~$84  |  TRIM above $105
+════════════════════════════════════════════════════════════════════════
+

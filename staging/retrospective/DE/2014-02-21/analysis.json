@@ -1,0 +1,223 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DE",
+ "company": "Deere & Company",
+ "as_of": "2014-02-21",
+ "price_date": "2014-02-21",
+ "price": 84.69,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); farm and construction equipment signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: no 10-K read to date calls the business cyclical; the FY2013 Form 10-K says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields and government policies, including the amount and timing of government payments' and 'All of the company’s businesses and its reported results are affected by general economic conditions in the global markets in which the company operates'. No disruption theme in the registry covers farm and construction equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2013 10-K does not contain the word 'cloud', and Deere sells none of the products in that scope)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "DURABLE: no 10-K read to date calls the business cyclical; the FY2013 Form 10-K says 'Sales of agricultural equipment are affected by total farm cash receipts, which reflect levels of farm commodity prices, acreage planted, crop yields and government policies, including the amount and timing of government payments' and 'All of the company’s businesses and its reported results are affected by general economic conditions in the global markets in which the company operates'. No disruption theme in the registry covers farm and construction equipment on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2013 10-K does not contain the word 'cloud', and Deere sells none of the products in that scope). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.72x; +7% to EPP floor; model-vs-market gap +0.07; conservative 2yr +30%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.72,
+  "ratio_b_fmt": "0.72x",
+  "epp": 79.12,
+  "epp_gap_pct": 7.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.15,
+  "adj_composite": 2.15,
+  "market_composite": 2.08,
+  "adj_gap": 0.07,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 29.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.21,
+    "pe": 9.6,
+    "price": 31,
+    "desc": "EPS -39.6%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.44,
+    "pe": 12.1,
+    "price": 102,
+    "desc": "EPS -2.0%/yr (Q2 sales outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 11.46,
+    "pe": 13.9,
+    "price": 159,
+    "desc": "EPS +14.2%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 20.52,
+    "pe": 16.2,
+    "price": 332,
+    "desc": "EPS +52.8%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.72,
+   "epp_gap_pct": 7.0,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.5,
+   "epp_gap_pct": 7.0,
+   "adj_gap": 0.34,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.01,
+   "epp_gap_pct": 7.0,
+   "adj_gap": -0.14,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 29.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.66,
+   "epp_gap_pct": 7.0,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.78,
+   "epp_gap_pct": 7.0,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 29.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.72,
+   "epp_gap_pct": 7.0,
+   "adj_gap": 0.37,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.72,
+   "epp_gap_pct": -19.7,
+   "adj_gap": 0.27,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.72,
+   "epp_gap_pct": 7.0,
+   "adj_gap": 0.25,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "DE (retrospective, 2014-02-21) ◉ BUY — Ratio B 0.72x (63.4% downside to Bear $31 / +87.7% upside to Bull $159) | Adj composite 2.15 vs market 2.08: gap +0.07 [FAIRLY VALUED] | +7% above the EPP floor $79 (9x FY14E $8.79) | Conservative 2-yr case: +29.5% total (+14.8%/yr) | At 9.6x FY14E the 15% hurdle price $112 sits between the BASE and BULL cases; agriculture and turf sales +1.9% and construction and forestry sales +3.9% in Q1 FY14, forward sales -5% (Q2 FY14 equipment sales outlook (about -6% as reported, currency -1 points)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "DR61",
+   "published": "2013-12-16",
+   "filed": "accepted 2013-12-16 12:34 ET, before the close",
+   "title": "Deere & Company, FY2013 Form 10-K (accession 0001104659-13-090354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465913090354/a13-17985_110k.htm",
+   "supports": "the FY2013 history vintage: 2004-2013; the business and demand sentences"
+  },
+  {
+   "id": "DR29",
+   "published": "2006-11-21",
+   "filed": "accepted 2006-11-21 09:40 ET, before the close",
+   "title": "Deere & Company, Q4 and full-year FY2006 results slides (8-K, Exhibit 99.3) (accession 0001104659-06-076798)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465906076798/a06-23993_2ex99d3.htm",
+   "supports": "2006 EPS without special items"
+  },
+  {
+   "id": "DR30",
+   "published": "2009-11-25",
+   "filed": "accepted 2009-11-25 09:06 ET, before the open",
+   "title": "Deere & Company, Q4 and full-year FY2009 results slides (8-K, Exhibit 99.3) (accession 0001104659-09-066992)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465909066992/a09-34111_1ex99d3.htm",
+   "supports": "2009 EPS without the goodwill impairment and voluntary separations"
+  },
+  {
+   "id": "DR59",
+   "published": "2013-11-20",
+   "filed": "accepted 2013-11-20 09:03 ET, before the open",
+   "title": "Deere & Company, Q4 and full-year FY2013 results (8-K, Exhibit 99.1) (accession 0001104659-13-085905)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465913085905/a13-24518_18k.htm",
+   "supports": "the Q4 FY2013 print, the FY2013 figures and the FY2014 outlook"
+  },
+  {
+   "id": "DR63",
+   "published": "2014-02-12",
+   "filed": "accepted 2014-02-12 09:00 ET, before the open",
+   "title": "Deere & Company, Q1 FY2014 results (8-K, Exhibit 99.1) (accession 0001104659-14-008760)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465914008760/a14-5448_18k.htm",
+   "supports": "the Q1 FY2014 print and the outlook"
+  },
+  {
+   "id": "DR55",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-27 10:52 ET, before the close",
+   "title": "Deere & Company, dividend increase (8-K) (accession 0001104659-13-014697)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465913014697/a13-6111_18k.htm",
+   "supports": "the quarterly dividend of 51 cents"
+  },
+  {
+   "id": "DR64",
+   "published": "2014-02-12",
+   "filed": "accepted 2014-02-12 09:00 ET, before the open",
+   "title": "Deere & Company, Q1 FY2014 results slides (8-K, Exhibit 99.3) (accession 0001104659-14-008760)",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465914008760/a14-5448_1ex99d3.htm",
+   "supports": "the currency effect in the Q2 FY2014 sales outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2014-02-21",
+   "title": "Yahoo Finance daily prices, Deere & Company common stock (NYSE: DE) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DE/history",
+   "supports": "close $84.69 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

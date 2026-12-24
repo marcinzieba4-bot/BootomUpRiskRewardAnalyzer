@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  IR  ·  Ingersoll-Rand Company Limited  ·  $39.20  ·  RETROSPECTIVE as of 2008-02-01
+  Signal: ◐ WATCHLIST   Ratio B: 1.15x   Adj gap: +1.34  [UNDERVALUED]
+  Point-in-time: 16 sources, latest published 2008-02-01; latest print Q3 2007 (2007-10-26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2007E revenues, USD bn  →  FY2009E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2007E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Climate Control Technolo  $     3.4  $   3.4  $   3.5      +0.0      +0.1
+    +11.1% revenues in FY06
+  Industrial Technologies   $     2.7  $   2.7  $   2.9      +0.0      +0.2
+    +11.6% revenues in FY06
+  Security Technologies     $     2.4  $   2.4  $   2.6      +0.0      +0.2
+    +8.8% revenues in FY06
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     8.5  $   8.5  $   9.0      +0.0      +0.5
+  FY2007E = FY06 $8.03B × (1 + 6.0%: Q4 2007 revenue guide, as stated, applied to the year); split pro rata to FY06 net revenues by segment, $M, without the businesses sold (IR18; 2005 from IR16 and IR20)
+  Q3 2007 (2007-10-26): net revenues $2.24B +9.9%; Climate Control +6.8%, Industrial +12.6%, Security +11.2%;
+  operating margin 13.0% (-20bp); EPS from continuing operations $0.68 vs $0.63
+  Activity: Climate Control $882M vs $826M, Industrial $702M vs $623M, Security $655M vs $590M; items: $14.3M of restructuring costs left out of the margin; the release gives no continuing EPS without them
+  FY07 guide: EPS $2.66-2.69 (Q3 2007 release: continuing operations; the total with the businesses then being sold, $3.55-3.60, is display only); net revenues +5-7% in Q4 2007 (Q3 2007 release, as stated); no margin guide in numbers
+
+  FY2007E EPS check:  $8.5B × 10.6% pre-tax × (1−10.9%) ÷ 0.289B  =  $2.78  (FY2007E EPS, guide midpoint ($2.66-2.69, Q3 2007 release))
+  FY2009E BEAR check: $8.5B × 10.6% ÷ 0.288B  =  $2.80  (scenario $0.36)
+  FY2009E BULL check: $9.0B × 11.0% ÷ 0.288B  =  $3.07  (scenario $3.16)
+  Every 1pp of pre-tax margin ≈ $0.26 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Climate Control revenue growth      -4.0%    ≥1.0%    ≥6.0%   ≥67.0%     +6.8%  ▲ BULL  ███░
+  Industrial Tech revenue growth     -21.0%   ≥-7.0%    ≥7.0%   ≥14.0%    +12.6%  ▲ BULL  ███░
+  Security Tech revenue growth       -10.0%    ≥0.0%    ≥9.0%   ≥18.0%    +11.2%  ▲ BULL  ███░
+  Net revenue growth                  -4.0%    ≥2.0%    ≥9.0%   ≥28.0%     +9.9%  ▲ BULL  ███░
+  Operating margin change           -1330.0bp  ≥-600.0bp  ≥130.0bp  ≥240.0bp   -20.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.70 / 4.00
+  Market composite:   1.86 / 4.00  (back-solved from $39 + 15% hurdle)
+  SCA adjustment:    +0.30  ·  EPP-distance adj +0.20  →  Adj composite 3.20  →  Gap +1.34  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY06 net revenues +10.6%, operating margin 12.43%; Q3 operating margin 13.0% (-20bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.7x FY07E vs a 19.0x 10-yr median (6th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q4 2007 revenue guide, as stated +5-7% vs a 3.4% 9-yr median  (+0.26 × 20%  =  +0.052)
+    +  Total debt about $2.4B at September 30, 2007, dividend $0.72 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Climate Control revenue growth       +6.8%     -4.0%  -10.8%  Supermarkets and trailer fleets stop …
+  Industrial Tech revenue growth      +12.6%    -21.0%  -33.6%  Factories cut compressor and tool orders
+  Security Tech revenue growth        +11.2%    -10.0%  -21.2%  Non-residential construction turns down
+  Net revenue growth                   +9.9%     -4.0%  -13.9%  Every segment shrinks at once
+  Operating margin change            -20.0bp  -1330.0bp  -1310.0bp  Volume falls faster than costs
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers a diversified in…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$23  (model)  /  $6 (defined)
+  Bear probability (proxy model):  6.0%
+
+  KEY TRIGGER: Net revenue growth went from +8.6% (Q2 2007) to +9.9% (Q3 2007);
+  the bear case needs Climate Control (+6.8% now) and Industrial Technologies
+  (+12.6% now) to give way as well. Recurring revenue
+  (parts, service, rentals) is the cushion the company points to.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.67  (FY2007E EPS, guide midpoint ($2.66-2.69, Q3 2007 release))
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 1998 15.4x, 1999 16.3x, 2000 12.4x, 2001 34.5x, 2002 15.7x, 2003 11.4x, 2004 19.3x, 2005 16.5x, 2006 15.0x, 2007 14.5x, 2008 13.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $40/share
+  Current $39 vs Updated EPP $40:  -2%  ✓ BELOW panic floor — deep-value zone
+  Bear $6 vs Updated EPP $40:  -85%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Climate Control revenue growth               1.0       -5.8   BASE floor (vs +7 now)
+  Industrial Tech revenue growth              -7.0      -19.6   BASE floor (vs +13 now)
+  Security Tech revenue growth                 0.0      -11.2   BASE floor (vs +11 now)
+  Net revenue growth                           2.0       -7.9   BASE floor (vs +10 now)
+  Operating margin change                   -600.0     -580.0   BASE floor (vs -20 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.67 × (1+4.2%)² = $2.91
+  At 19x P/E (conservative):  $55/share
+  + Cumul. dividends (2yr):  +$1.48/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $55  (▲16 from $39)
+  Conservative total return:  +45% over 2yr  = +22%/yr
+
+  At 14.7x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2009E EPS of $1.99,
+  i.e. -13.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $34.46  –  $56.66  (at 21th pct of range)
+  Annual dividend:      $0.72/share  (yield 1.8%)
+  Realized vol (1yr):   32% annualized
+  Beta vs broad market: 1.26
+  1-sigma range (1yr):  $26  –  $52  ($39 ± 32%)
+  2-sigma range (1yr):  $14  –  $65
+  ────────────────────────────────────────────────────────────
+  Bear $6 requires:  ~2.6σ price move  (unusual — requires fundamental break)
+  A diversified industrial company with a 1.3 beta: the stock is +7% off its January
+  low while Net revenue growth went from +8.6% (Q2 2007) to +9.9% (Q3 2007).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.36  15.7x  $      6     6.0%     25.4%   -19.4pp  EPS -63.3%/yr (worst year FY97-FY06, capped at 0%); P/E to its 10th pct
+  BASE        3.02  19.0x  $     57    20.8%     55.6%   -34.8pp  EPS +6.2%/yr (Q4 guide + margin + buyback); P/E at its 10-yr median
+  BULL        3.16  21.6x  $     68    61.6%     15.9%   +45.6pp  EPS +8.6%/yr (FY97-FY06 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.21  28.2x  $    260    11.6%      3.0%    +8.6pp  EPS +85.6%/yr (best 2-yr run FY97-FY06, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $84  /  Market EV: $52  /  Current: $39
+  Conservative EV (2yr, ④): $55 + $1.48 divs = $57 total value
+  Downside (→ Bear $6): 84.7%   Upside (→ Bull $68): 73.5%   Ratio B 1.15x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $39 the market needs $52 in two years —
+  at or below the BASE case. That is a market composite of 1.86 against a model
+  read of 3.20: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.15x      -2%    +1.34  UNDERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.67x      -2%    +1.59  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.64x      -2%    +1.12  UNDERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          1.08x      -2%    +1.38  UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.28x      -2%    +1.30  UNDERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.15x      -2%    +1.64  UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.15x     -19%    +1.34  UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.15x      -2%    +1.45  UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2007 results (the next quarterly release) — the next read on Climate Control (+6.8% now) and Industrial Technologies (+12.6% now)
+  (2) Operating margin — -20bp in Q3 2007: volume and mix against price and productivity
+  (3) The FY07 EPS guide — $2.66-2.69 (Q3 2007 release)
+  (4) End markets — the Q3 2007 release: 'Based on our recent order pattern, we expect fourth-quarter revenue growth in the range of 5% to 7%'
+  (5) Capital return at 15x — a dividend of $0.72 a year; 'During the third quarter the company purchased approximately 21.0 million shares of stock for $1.1 billion': management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $40  |  ADD below ~$48  |  TRIM above $68
+════════════════════════════════════════════════════════════════════════
+

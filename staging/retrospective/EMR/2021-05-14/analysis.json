@@ -1,0 +1,302 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EMR",
+ "company": "Emerson Electric Co.",
+ "as_of": "2021-05-14",
+ "price_date": "2021-05-14",
+ "price": 95.84,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: the 10-K does not call its business cyclical. The business: Emerson 'is a global leader that designs and manufactures products and delivers services that bring technology and engineering together to provide innovative solutions for customers in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'In the past, our operations have been exposed to significant volatility due to changes in general economic conditions or consumer preferences, recessions or adverse conditions in the end markets we serve'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2020 10-K names the cloud only in 'server or cloud provider breaches', a computer risk, and in a purchased software product that is 'cloud-based', and Emerson sells control software and equipment, not storage, servers or data-center outsourcing; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: Emerson runs no stores, the FY2020 10-K does not contain the word 'e-commerce', and its largest business sells through 'a direct sales force'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: Emerson owns no network or pay-TV service, and the FY2020 10-K does not contain the word 'streaming'; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: Emerson owns no reserves or refineries but sells measurement and control products to those who do, and the FY2020 10-K names climate change as a source of reporting requirements and environmental rules; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', does not apply: Emerson makes no powertrains, auto parts or fuel, sells to 'automotive' makers only as one of many customers of its factory automation, and the FY2020 10-K does not contain the words 'electric vehicle'; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', does not apply: Emerson is no payments network, bank or exchange, and the FY2020 10-K does not contain the words 'crypto', 'bitcoin' or 'blockchain')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "DURABLE: the 10-K does not call its business cyclical. The business: Emerson 'is a global leader that designs and manufactures products and delivers services that bring technology and engineering together to provide innovative solutions for customers in a wide range of industrial, commercial and consumer markets around the world'; the risk: 'In the past, our operations have been exposed to significant volatility due to changes in general economic conditions or consumer preferences, recessions or adverse conditions in the end markets we serve'. No disruption theme in the registry covers a diversified industrial on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', does not apply: the FY2020 10-K names the cloud only in 'server or cloud provider breaches', a computer risk, and in a purchased software product that is 'cloud-based', and Emerson sells control software and equipment, not storage, servers or data-center outsourcing; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', does not apply: Emerson runs no stores, the FY2020 10-K does not contain the word 'e-commerce', and its largest business sells through 'a direct sales force'; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', does not apply: Emerson owns no network or pay-TV service, and the FY2020 10-K does not contain the word 'streaming'; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', does not apply: Emerson owns no reserves or refineries but sells measurement and control products to those who do, and the FY2020 10-K names climate change as a source of reporting requirements and environmental rules; EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', does not apply: Emerson makes no powertrains, auto parts or fuel, sells to 'automotive' makers only as one of many customers of its factory automation, and the FY2020 10-K does not contain the words 'electric vehicle'; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', does not apply: Emerson is no payments network, bank or exchange, and the FY2020 10-K does not contain the words 'crypto', 'bitcoin' or 'blockchain'). durable franchise (obsolescence risk 2/5); price rich; Ratio B 5.66x; +64% to EPP floor; model-vs-market gap -1.47; conservative 2yr -2%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 5.66,
+  "ratio_b_fmt": "5.66x",
+  "epp": 58.5,
+  "epp_gap_pct": 63.8,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.3,
+  "sca": 0.1,
+  "adj_composite": 2.3,
+  "market_composite": 3.77,
+  "adj_gap": -1.47,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -2.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.96,
+    "pe": 14.7,
+    "price": 44,
+    "desc": "EPS -12.8%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.87,
+    "pe": 19.9,
+    "price": 97,
+    "desc": "EPS +11.8%/yr (FY21 underlying guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.87,
+    "pe": 21.5,
+    "price": 105,
+    "desc": "EPS +11.8%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.45,
+    "pe": 22.5,
+    "price": 123,
+    "desc": "EPS +18.2%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 5.66,
+   "epp_gap_pct": 63.8,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.31,
+   "epp_gap_pct": 63.8,
+   "adj_gap": -1.37,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 47.28,
+   "epp_gap_pct": 63.8,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 4.18,
+   "epp_gap_pct": 63.8,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 8.74,
+   "epp_gap_pct": 63.8,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 5.66,
+   "epp_gap_pct": 63.8,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 5.66,
+   "epp_gap_pct": 36.5,
+   "adj_gap": -1.37,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 5.66,
+   "epp_gap_pct": 63.8,
+   "adj_gap": -1.3,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -2.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "EMR (retrospective, 2021-05-14) ✕ AVOID — Ratio B 5.66x (54.1% downside to Bear $44 / +9.6% upside to Bull $105) | Adj composite 2.30 vs market 3.77: gap -1.47 [OVERVALUED] | +64% above the EPP floor $58 (15x FY21E $3.90) | Conservative 2-yr case: -2.5% total (-1.2%/yr) | At 24.6x FY21E the 15% hurdle price $127 sits above the BULL case; underlying sales +2.0% and EPS +9.0% in Q2 FY21, forward sales +3-6% (FY21 underlying sales guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EM99",
+   "published": "2020-11-16",
+   "filed": "accepted 2020-11-16 13:16 ET, before the close",
+   "title": "Emerson Electric Co., FY2020 Form 10-K (accession 0000032604-20-000041)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260420000041/emr-20200930.htm",
+   "supports": "the FY2020 history vintage: FY2016-FY2020; the business and risk sentences; the FY2021 outlook; the $0.505 dividend"
+  },
+  {
+   "id": "EM98",
+   "published": "2020-11-03",
+   "filed": "accepted 2020-11-03 06:54 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2020 results (8-K) (accession 0000032604-20-000038)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260420000038/a2020q4release8k.htm",
+   "supports": "the Q4 FY2020 print, the FY2020 figures and the FY2021 guide; the purchase of Open Systems International closed"
+  },
+  {
+   "id": "EM93",
+   "published": "2019-11-19",
+   "filed": "accepted 2019-11-18 16:01 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2019 Form 10-K (accession 0000032604-19-000048)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000048/emr-09302019x10xk.htm",
+   "supports": "the FY2019 history vintage: FY2015-FY2019; the business and risk sentences; the FY2020 outlook; the $0.50 dividend"
+  },
+  {
+   "id": "EM92",
+   "published": "2019-11-05",
+   "filed": "accepted 2019-11-05 07:00 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2019 results (8-K) (accession 0000032604-19-000045)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260419000045/a2019q4release8k.htm",
+   "supports": "the Q4 FY2019 print, the FY2019 figures and the FY2020 guide"
+  },
+  {
+   "id": "EM86",
+   "published": "2018-11-19",
+   "filed": "accepted 2018-11-19 14:49 ET, before the close",
+   "title": "Emerson Electric Co., FY2018 Form 10-K (accession 0000032604-18-000044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260418000044/emr-09302018x10xk.htm",
+   "supports": "the FY2018 history vintage: FY2014-FY2018; the business and risk sentences; the FY2019 outlook; the $0.49 dividend"
+  },
+  {
+   "id": "EM85",
+   "published": "2018-11-06",
+   "filed": "accepted 2018-11-06 06:51 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2018 results (8-K) (accession 0000032604-18-000042)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260418000042/a2018q4release_8k.htm",
+   "supports": "the Q4 FY2018 print, the FY2018 figures and the FY2019 guide; the agreed purchase of GE Intelligent Platforms"
+  },
+  {
+   "id": "EM80",
+   "published": "2017-11-20",
+   "filed": "accepted 2017-11-20 13:57 ET, before the close",
+   "title": "Emerson Electric Co., FY2017 Form 10-K (accession 0000032604-17-000046)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000046/emr-09302017x10xk.htm",
+   "supports": "the FY2017 history vintage: FY2013-FY2017; the business and risk sentences; the FY2018 outlook; the $0.485 dividend"
+  },
+  {
+   "id": "EM78",
+   "published": "2017-11-07",
+   "filed": "accepted 2017-11-07 06:58 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2017 results (8-K) (accession 0000032604-17-000042)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260417000042/a2017q4release_8k.htm",
+   "supports": "the Q4 FY2017 print, the FY2017 figures and the FY2018 guide"
+  },
+  {
+   "id": "EM69",
+   "published": "2016-11-17",
+   "filed": "accepted 2016-11-16 17:15 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2016 Form 10-K (accession 0000032604-16-000105)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260416000105/emr930201610-k.htm",
+   "supports": "the FY2016 history vintage: FY2012-FY2016; FY2015 EPS without the divestiture gains; the business and risk sentences; the FY2017 outlook; the $0.48 dividend"
+  },
+  {
+   "id": "EM63",
+   "published": "2015-11-19",
+   "filed": "accepted 2015-11-18 17:24 ET, after the close: counted from the next trading day",
+   "title": "Emerson Electric Co., FY2015 Form 10-K (accession 0000032604-15-000051)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260415000051/emr930201510-k.htm",
+   "supports": "the FY2015 history vintage: FY2011-FY2015; the business and risk sentences; the FY2016 outlook; the $0.475 dividend"
+  },
+  {
+   "id": "EM57",
+   "published": "2014-11-19",
+   "filed": "accepted 2014-11-19 14:26 ET, before the close",
+   "title": "Emerson Electric Co., FY2014 Form 10-K (accession 0000032604-14-000048)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260414000048/emr930201410-k.htm",
+   "supports": "the FY2014 history vintage: FY2010-FY2014; the business and risk sentences; the FY2015 outlook; the $0.47 dividend; a possible sale of the power transmission business"
+  },
+  {
+   "id": "EM52",
+   "published": "2013-11-19",
+   "filed": "accepted 2013-11-19 12:06 ET, before the close",
+   "title": "Emerson Electric Co., FY2013 Form 10-K (accession 0000032604-13-000044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000044/emr930201310-k.htm",
+   "supports": "the FY2013 history vintage: FY2009-FY2013; the business and risk sentences; the FY2014 outlook"
+  },
+  {
+   "id": "EM51",
+   "published": "2013-11-05",
+   "filed": "accepted 2013-11-05 06:33 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2013 results (8-K) (accession 0000032604-13-000040)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260413000040/a2013q4release_8k.htm",
+   "supports": "the Q4 FY2013 print, the FY2013 figures, the FY2014 guide and the $0.43 dividend"
+  },
+  {
+   "id": "EM46",
+   "published": "2012-11-06",
+   "filed": "accepted 2012-11-06 06:42 ET, before the open",
+   "title": "Emerson Electric Co., Q4 and full-year FY2012 results (8-K) (accession 0001144204-12-059592)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000114420412059592/v327422_8k.htm",
+   "supports": "the Q4 FY2012 print, the FY2012 figures, the FY2013 guide and the $0.41 dividend"
+  },
+  {
+   "id": "EM100",
+   "published": "2021-02-02",
+   "filed": "accepted 2021-02-02 06:54 ET, before the open",
+   "title": "Emerson Electric Co., Q1 FY2021 results (8-K) (accession 0000032604-21-000002)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260421000002/emr-20210202.htm",
+   "supports": "the Q1 FY2021 print and the FY2021 guide"
+  },
+  {
+   "id": "EM101",
+   "published": "2021-05-05",
+   "filed": "accepted 2021-05-05 06:57 ET, before the open",
+   "title": "Emerson Electric Co., Q2 FY2021 results (8-K) (accession 0000032604-21-000015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260421000015/emr-20210505.htm",
+   "supports": "the Q2 FY2021 print and the FY2021 guide"
+  },
+  {
+   "id": "EMO117",
+   "published": "2021-02-16",
+   "filed": "accepted 2021-02-16 06:55 ET, before the open",
+   "title": "Emerson Electric Co., January 2021 orders (8-K) (accession 0000032604-21-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260421000006/emr-20210216.htm",
+   "supports": "trailing three-month orders (display only)"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-05-14",
+   "title": "Yahoo Finance daily prices, Emerson Electric Co. common stock (NYSE: EMR) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/EMR/history",
+   "supports": "close $95.84 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

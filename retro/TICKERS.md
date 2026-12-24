@@ -5528,3 +5528,164 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   GENAI and GLP1 read on each 10-K: out of scope. FY2016's $0.77 is the first of the ten years from 2026-02-05 (BULL +61.8% a year), so the tier is BUY throughout 2026 and says nothing.
   RICH 102, FAIR 83, CHEAP 74; AVOID 108, BUY 71, WATCHLIST 59, ACCUMULATE 21. Last date 2026-12-18: CHEAP, BUY. With FY2026's figures FY2016 leaves the history.
 <!-- CMG notes end -->
+<!-- DE notes start -->
+  DE (Deere & Company, NYSE: DE, CIK 315189), the hundred-and-forty-ninth ticker, sits in `staging/retrospective/DE` (2008-01-04 to 2009-12-31, 105 dates,
+  none refused), a full-data batch. Fiscal year to October 31. EPS history: GAAP continuing operations from each 10-K's ten-year table, with 2001, 2002, 2006
+  and 2009 at the company's own figures without special items. Current-year EPS is the release's outlook for consolidated GAAP net income over its diluted shares (the KMI and OKE
+  rule); a release without a full-year figure leaves the last one standing (August 2008). BASE is the outlook for the next quarter's equipment net sales less the
+  currency effect it states. Signals: farm division, construction and forestry and equipment net sales, equipment and pretax margin changes. The split of
+  2007-12-04 is halved once in the fact sheet. "Agriculture and turf" replaces the farm line from the Q3 FY2009 release. DURABLE, no theme in scope. Details, tables
+  and sensitivities: `retro/README.md`, "DE". `FINDINGS.md` and every `outcome.json` are hindsight labels.
+  2010-2013 (209 dates, 2010-01-08 to 2013-12-31, none refused; `gen_de_2010.py`): the company's own figures without one-offs for 2006 ($3.235) and 2009 ($2.84) were found
+  in the results slides (Exhibit 99.3) and also corrected in the 2008-2009 models (0 classes, 0 tiers moved). A sales outlook given
+  as a range is read at its midpoint; two currency effects come from the slides. August 2010 has no full-year net income outlook again, so May's stands. CLOUD read on each
+  10-K: does not apply. CHEAP 174, FAIR 9, RICH 26; BUY 147, ACCUMULATE 22, WATCHLIST 20, AVOID 20. Details: `retro/README.md`, "DE 2010-2013".
+  2014-2017 (208 dates, 2014-01-10 to 2017-12-29, none refused; `gen_de_2014.py`): 2014 to 2017 are GAAP, since no filing prints a full-year figure without one-offs. Gains on SiteOne and the
+  Wirtgen purchase stay inside the outlooks that include them; a gain the FY2016 10-K says is outside is a note. The fiscal year is 52/53 weeks (fiscal 2014 had 53), stated from the FY2015 10-K: 0 classes.
+  CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K: none applies. CHEAP 34 (all in 2014), FAIR 12, RICH 162 (every date from 2014-11-28); ACCUMULATE 38, BUY 8,
+  WATCHLIST 6, AVOID 156. Details: `retro/README.md`, "DE 2014-2017".
+  2018-2021 (209 dates, 2018-01-05 to 2021-12-31, none refused; `gen_de_2018.py`): 2018 ($9.39) and 2019 ($9.94) are the company's own figures without the tax-law adjustments, and the FY2018 outlooks are used without them too.
+  BASE takes the full year's sales outlook from the Q4 FY2018 release and the latest quarter's sales growth from the Q4 FY2019 one, when only outlooks by division are left (none is added up). The 8-K of 2020-03-23 withdraws the FY2020
+  outlook: FY2019's EPS stands for eight dates. From fiscal 2021 two segments replace agriculture and turf: the farm signal is n/r at BASE. The recast 8-K of 2021-03-24 is a vintage. EV and CRYPTO read: neither applies.
+  CHEAP 53, FAIR 52, RICH 104; AVOID 99, WATCHLIST 81, ACCUMULATE 26, BUY 3. Details: `retro/README.md`, "DE 2018-2021".
+  2022-2026 (259 dates, 2022-01-07 to 2026-12-18, none refused; `gen_de_2022.py`): 2022 to 2026 are GAAP, since no filing prints a full-year figure without the listed items. Outlooks stay by division
+  only, so BASE is the latest quarter's equipment sales growth; the Q2 FY2022 outlook includes a $220M gain and the FY2027 one a pension charge, both used as published. CYCLICAL from the FY2024 10-K (2024-12-12),
+  the first to call sales of Deere's own equipment cyclical (label only). GENAI and GLP1 read on each 10-K: neither applies. CHEAP 72, FAIR 49, RICH 138 (every date from 2024-11-22); BUY 52,
+  ACCUMULATE 45, WATCHLIST 36, AVOID 126. Last date: RICH, AVOID. Details: `retro/README.md`, "DE 2022-2026".
+<!-- DE notes end -->
+<!-- UBER notes start -->
+  UBER (Uber Technologies, Inc., CIK 0001543151, NYSE; in staging, 2026-02-05 to 2026-12-18, 46 dates): the stock lists on 2019-05-10. 592 dates before it have no
+  close and 352 after it no usable full year of positive EPS, so all are refused (`GATE.md`). GAAP diluted EPS: losses to 2022 ($0.00 in 2018); 2023 ($0.87, equity
+  revaluation gains) and 2024 ($4.56, a $6.4 billion tax release) fail the mirror test; **2025 ($4.73) passes by $31M** ($5,011M of tax release against $5,042M without it).
+  Counting a $620M tax benefit (named in the release, its amount only in the 10-K) would refuse 44 of the 46 dates: one switch in the builder. The non-GAAP EPS keeps stock-based compensation in but removes
+  amortization, so it is not used. One EPS year: BEAR flat, BULL and XBULL at BASE's rate, no buyback, growth score 0, and the class is the same at any EPS level.
+  BASE is the release's constant-currency revenue growth; the outlooks guide gross bookings and non-GAAP EPS only. Signals: trips, gross bookings, revenue, gross and
+  GAAP operating margin changes; rule T over 2015-2025, start-up years in. DURABLE; GENAI (scope: mobility) on the watch list in the 10-Ks' words on driverless rivals.
+  CHEAP 46, BUY 46. Details: retro/README.md, "UBER". `FINDINGS.md` and the outcomes are hindsight only.
+<!-- UBER notes end -->
+<!-- DSV notes start -->
+  DSV (DSV A/S, Copenhagen: not in the collection; 2008-2009 is on branch claude/dsv-retro-2008-2009 and waits for the owner's decision on its source)
+<!-- DSV notes end -->
+<!-- FER notes start -->
+  FER (Ferrovial, S.A., Madrid; Yahoo FER.MC, euros; CNMV, nif A81939209; in staging, first model 2015-02-26): 2008-01-04 to 2013-12-31, 314 weekly dates, all
+  refused, no model; see its GATE.md. Yahoo's closes from 2004-10-27 to 2009-12-04 are Cintra's, not Grupo Ferrovial's, and must never be read; the
+  series starts with the merged share on 2009-12-07. FY2009 is a loss; FY2010, FY2011 and FY2012 fail the mirror of the AAPL FY2002 test (one-off
+  gains larger than the rest of the year). 2012 is the close call: 46 dates pass only if impairments are netted and the listed derivative gain is
+  left out. The next range starts with the FY2013 results of February 2014 and writes the engine with the first date that passes. Open to the
+  owner: Grupo Ferrovial's official closes, or 2008-2009 as Cintra. Method, checks and calls: retro/README.md, "FER".
+  2014-2017: 60 dates refused to 2015-02-20 (FY2013 fails the one-off test too), 149 built from 2015-02-26, all RICH. EPS history is FY2014 alone (EUR 0.55):
+  FY2015 and FY2016 fail the test; FY2016 is the close call (0 classes). BASE is the stated like-for-like sales growth, year to date (54 classes against growth as
+  reported). Signals: like-for-like sales, 407 ETR traffic, construction order book, EBITDA and EBIT margins. Yahoo's scrip values equal the company's
+  guaranteed prices. `gen_fer.py` then `gen_fer_2014.py`; the firewall needs `ln -sfn FER.MC.json retro/.cache/FER.json`. The next range tests FY2017 first.
+  2018-2021: 209 dates, all RICH, none refused. FY2017 (EUR 0.62) passes the one-off test by EUR 14M (1 class, 73 tiers). Services is discontinued from the FY2018 results:
+  FY2018 is a loss until the FY2019 accounts (2020-03-05) first print EPS from continuing operations, EUR 0.61; FY2019 (Ausol) and FY2020 (a loss) stay out. FY2014 and FY2017 keep
+  the group's EPS, a seam. Q4 2018 uses the whole year. FY2016's exclusion moves 18 classes here. Run `gen_fer_2018.py` after the other two. Next: FY2021, then the change of parent in 2023.
+  2022-2026: 259 dates to 2026-12-18, none refused: RICH 220, FAIR 22, CHEAP 17 (all in 2026); the last is FAIR, WATCHLIST. The parent is Ferrovial SE from 2023-06-16 (one share for one, the
+  CNMV's nif N0119863I) and Ferrovial N.V. from 2026-04-30; each model prints its date's name. FY2021 (I-66) and FY2024 (Heathrow) are out; FY2022 (EUR 0.32, then 0.16 as restated), FY2023
+  (0.60; the SEC filings print 0.44: 28 classes) and FY2025 (1.21; 34 classes) are in. FY2017's EUR 14M margin moves 89 classes here. Yahoo's dividend of 2023-07-05 is net of tax (0.244
+  for 0.2871; corrected in the scoring). Run `gen_fer_2022.py` last. The range is closed: the next print is FY2026, February 2027, with an impairment of about EUR 330M announced on New Terminal One.
+<!-- FER notes end -->
+<!-- EMR notes start -->
+  EMR (Emerson Electric Co., NYSE: EMR, CIK 32604), the hundred-and-fifty-third ticker, sits in `staging/retrospective/EMR/`: 105 weekly dates, 2008-01-04 to 2009-12-31, none
+  refused. The fiscal year ends on September 30. EPS is diluted EPS from continuing operations; 2001 and 2005 use the company's own figures without a repositioning charge and a
+  tax on repatriated earnings. Figures published before the 2-for-1 split of 2006-12-12 are halved once. FY2007 is recast in May 2008 (a motor business leaves).
+  Current-year EPS is the midpoint of the latest EPS range; FY2010 has none in 2009. BASE takes the underlying sales range (without currency and deals), and from 2009-11-04 the
+  next quarter's range. Operating margin ranges give a guided step against the base each was given on. The monthly order 8-Ks are display only.
+  Signals: underlying sales, EPS, net sales, operating margin and pre-tax margin. DURABLE: no 10-K read says "cyclical". Classes: CHEAP 78, RICH 24, FAIR 3.
+  Generator `retro/generators/emr/gen_emr.py`, builder `retro/build_emr.py`; details and what to watch for in the next range are in `retro/README.md`, "EMR".
+  2010-2013 (`gen_emr_2010.py`): 209 more dates, 2010-01-08 to 2013-12-31, none refused; CHEAP 97, RICH 74, FAIR 38. 2009 is recast in November 2010 (the motors businesses leave).
+  2012 ($3.39) and 2013 ($3.54) are the company's figures without goodwill impairments and a tax on repatriated cash; pre-tax margins of the charged periods are taken before the impairment.
+  The FY2013 margin guide is an EBIT margin. FY2010's reported-EPS range of 2010-09-09 and the reported-sales range for Q1 FY12 are not used. CLOUD is read on each 10-K: it does not apply.
+  2014-2017 (`gen_emr_2014.py`): 208 more dates, 2014-01-10 to 2017-12-29, none refused; RICH 162, CHEAP 34, FAIR 12. The FY2015 EPS ranges hold a $0.75-0.77 divestiture gain and are used as
+  published (no range without it): 33 of the CHEAP dates rest on them. 2014 ($3.75), 2015 ($3.17) and 2017 ($2.64) are the company's figures without one-offs. Network Power and the motors, drives and
+  power generation businesses leave the figures on 2016-11-01; from the FY2016 10-K 2014 is $3.11 and 2015 $2.81, while 2012 and 2013 stay at $3.39 and $3.54. Next-quarter sales ranges feed BASE in
+  2015-2016. New segments from 2016-12-19. CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on each 10-K: none applies.
+  2018-2021 (`gen_emr_2018.py`): 209 more dates, 2018-01-05 to 2021-12-31, none refused; RICH 153, FAIR 37, CHEAP 19. FY2018's and FY2019's EPS guides are GAAP. 2018 is $3.38; 2019 to 2021 ($3.69, $3.46, $4.10) and the
+  guides of FY2020 and FY2021 are the company's figures without restructuring. From 2021-11-03 its adjusted EPS also leaves out amortization, so FY2022 is guided at the reported $4.21-4.36, without the $0.58 gain added on
+  2021-11-16. April 2020 lowers the ranges and withdraws none. 2012 and 2013 stay on the old basis, which now moves 21 classes. EV and CRYPTO are read too: no theme applies.
+  2022-2026 (`gen_emr_2022.py`): 259 more dates, 2022-01-07 to 2026-12-18, none refused; RICH 219, CHEAP 33, FAIR 7. The last range. EPS is reported EPS from continuing operations, because the company's adjusted figure also leaves out
+  amortization (its basis moves 77 classes). The FY2022 ranges of February to August 2022 hold gains of $0.60, then $1.32, and are used as published: all 33 CHEAP dates rest on them. The climate business leaves on 2022-10-31: 2022 is $3.16; 2021 stays at
+  $4.10 (sales recast on 2022-11-29); 2023 is $3.96 from 2024-11-05; 2024 and 2025 are recast on 2026-10-13 (pension accounting). Next-quarter underlying ranges feed BASE. The segments change five times (display only). GENAI and GLP1 are read too: no theme applies.
+<!-- EMR notes end -->
+<!-- TDG notes start -->
+  TDG (TransDigm Group Incorporated, NYSE: TDG, CIK 1260221), the hundred-and-fifty-fourth ticker, sits in `staging/retrospective/TDG` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data
+  batch on the HON machinery with AVGO's listing and short-history rules (`build_tdg.py`, `tdg_engine.py.tmpl`, `retro/generators/tdg/`). Listed 2006-03-15, no split; fiscal years end on 30 September.
+  EPS is GAAP diluted: the company's adjusted EPS also removes stock-based compensation. FY2006 is excluded (refinancing costs above its net income), so history and window start with FY2007 ($1.83, $2.65,
+  $3.23). Anchor: the GAAP EPS guide's midpoint; BASE: the fiscal-year net sales guide in dollars; no margin step from the dollar EBITDA guide. The $7.65 special dividend of October 2009 is text, not a rate.
+  Signals: organic and total net sales, the EBITDA As Defined and gross margins, net interest as a share of net sales; rule T over FY2002-FY2007 (organic FY2004-FY2007). CYCLICAL; no theme in scope; seven
+  later names join the anachronism list. CHEAP 94, FAIR 4, RICH 7 (from 2009-11-20, when the FY2010 guide of $2.38 replaces $3.21); adjusted EPS throughout moves 7 classes, no EPS guide 41. A later range
+  starts with the amended FY2009 filings of February 2010 (read them first: never an input before their date) and the Q1 FY10 release. Any TDG profile in the repository is a 2026 analysis, never an input.
+  **2010-2013** (2010-01-08 to 2013-12-31, 209 dates, none refused; `gen_tdg_2010.py`, README "TDG 2010-2013"): the two-class EPS of the FY2009 10-K/A from 2010-02-10 ($1.75, $2.56, $3.10); EPS from continuing
+  operations (FY2011 $2.80); FY2013's $2.39 excluded, distorted by $3.11 of dividend equivalents, and the guide of 2013-08-06 set aside by the same test (FY2012's $5.97 stands on 14 dates); special dividends of $12.85 and $22.00
+  as text; CLOUD out of scope. RICH 150, CHEAP 37, FAIR 22: the CHEAP dates (2011-11-18 to 2012-11-09) rest on sales guides that include purchases (none stays CHEAP on organic growth); adjusted EPS throughout moves 77 classes.
+  A later range adds a generator file the same way, lets the builder take FY2013 as a gap once FY2014 joins, and tests each year and guide for dividend equivalents.
+  **2014-2017** (2014-01-03 to 2017-12-29, 209 dates, none refused; `gen_tdg_2014.py`, README "TDG 2014-2017"): FY2014's $3.16 fails the one-off test too ($2.22 of dividend equivalents, $1.58 of refinancing costs), and FY2013 and FY2014
+  stay a gap once FY2015 joins (the NKE, XOM and PFE 2023 rule; the ACN FY02 reading would move 101 classes); the guide of 2014-08-05 set aside (14 dates on $5.97); FY2017 $8.45 from continuing operations; FY2007 leaves
+  with FY2017 (ten-year cut); special dividends of $25.00, $24.00 and $22.00 as text; ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope. RICH 171, FAIR 37, CHEAP 1; adjusted EPS throughout moves 44 classes.
+  A later range tests FY2018 for Tax Act benefits first.
+  **2018-2021** (2018-01-05 to 2021-12-31, 209 dates, none refused; `gen_tdg_2018.py`, README "TDG 2018-2021"): FY2018 at the company's $13.65 without the one-time tax benefit, while the FY2018 guides of 2018 keep it as published (38 classes);
+  FY2019 $12.94, FY2020 $8.14, FY2021 $10.41, all from continuing operations; Esterline bought (BASE to +44% a year in 2019) and two of its businesses sold; the FY2020 guide withdrawn on 2020-05-05 (LOW and HON 2020 rule), then none for
+  FY2021 or FY2022: the last full year's EPS stands and BASE takes the quarter's sales growth; special dividends of $30.00 and $32.50 as text; EV and CRYPTO out of scope. RICH 139, FAIR 38, CHEAP 32; adjusted EPS throughout moves 65 classes.
+  A later range starts with the 10-K/A of 2022-01-28 and the Q1 FY22 release.
+  **2022-2026** (2022-01-07 to 2026-12-18, 259 dates, none refused; `gen_tdg_2022.py`, README "TDG 2022-2026"): the ticker's last range. FY2021's $10.41 stands to 2022-11-04; then guides again, each with an EBITDA As Defined
+  margin the company prints itself, so BASE carries a guided margin step (15 classes). Every year and guide passes the one-off test; FY2013 and FY2014 leave with FY2023 and FY2024, so no gap from 2024-11-08; special dividends of $18.50,
+  $35.00, $75.00 and $90.00 as text; GENAI and GLP1 out of scope; no split. FAIR 115, RICH 96, CHEAP 48 (last date CHEAP, tier BUY). The pandemic years' multiples lift the median to 39 times: without them 122 classes move, 102 to RICH.
+<!-- TDG notes end -->
+<!-- PH notes start -->
+  PH (Parker-Hannifin, CIK 76334, NYSE): 2008-01-04 to 2026-12-18, 991 weekly dates in staging, none refused. Fact sheet `retro/facts/PH.json` from
+  `retro/generators/ph/gen_ph.py`, builder `retro/build_ph.py`, engine `retro/templates/ph_engine.py.tmpl`. Fiscal year to 30 June, the company's labels. The
+  3-for-2 split of 2007-10-02 is converted in the generator (dates before it are refused). EPS from continuing operations at GAAP, but FY2008 the company's
+  $5.61 without the litigation reserve; current-year EPS from the guide midpoint in every release. Sales and margins are guided by segment only and not
+  summed (the MSFT segment rule), so BASE takes the latest quarter's sales growth. Signals: Industrial North America and International sales, net sales,
+  segment and pre-tax margin change, rule T over FY1998-FY2007; orders are shown, not scored. DURABLE (no 10-K says cyclical), no live theme.
+  2010-2013 (`gen_ph_2010.py`, README "PH 2010-2013"): from the Q3 FY13 slides (2013-04-25) the company states total sales and segment margin ranges:
+  BASE uses them with a guided margin step. The FY2014 EPS guide includes a joint-venture gain until 2013-10-18, when the slides first exclude it ($6.40).
+  Climate & Industrial Controls joins the industrial lines from the 8-K of 2013-08-05; the signals take the new line names from the Q1 FY14 print.
+  A release accepted during a Friday session dates its own week. CLOUD is out of scope on the 10-Ks' words.
+  2014-2017 (`gen_ph_2014.py`, README "PH 2014-2017"): EPS is the company's adjusted figure wherever published: guides from 2014-01-22, history from the
+  Q4 FY14 release (2014-08-06), which also first restates FY2013 ($6.33). The guided margin step starts from the last year's margin on the same adjusted
+  basis. FY2015 growth ranges are measured on FY2014 sales without the joint venture. Clarcor enters with the Q3 FY17 guide (2017-04-27). Three guidance
+  slides are pictures, read by eye (`IMAGE` in the generator). ECOMMERCE, STREAMING and ENERGY_TRANSITION are out of scope on the 10-Ks' words
+  (`THEME_NOTES` in the builder; later themes need a reading first).
+  2018-2021 (`gen_ph_2018.py`, README "PH 2018-2021"): the company's adjusted EPS to FY2020; from the Q4 FY20 release (2020-08-06) it also leaves out amortization, so
+  the FY2021 guide on, its margin ranges and FY2021 are as reported (the SYK and HON rule), and FY2020 keeps $10.79. The FY2020 guide is withdrawn on 2020-04-30
+  (`withdrawn`, the LOW rule: FY2019's $11.85 stands). BEAR moves from FY2009's fall to FY2013's -15.0% on 2018-08-03. LORD and Exotic Metals enter with the guide of
+  2019-10-31. LIFO to FIFO on 2021-08-05: year-ago quarters as recast there. EV and CRYPTO out of scope (`ev_note`, `crypto_note`). Build a range in one --weekly call.
+  2022-2026 (`gen_ph_2022.py`, README "PH 2022-2026"; the last range): reported EPS and margin ranges throughout. FY2022's $10.09 holds the Meggitt hedge loss
+  ($7.79 a share before tax), passes the one-off test and stays: it is the BEAR year from 2022-08-05 (-24.4%) and the base of XBULL from 2024-08-09. Meggitt
+  enters with the guide of 2022-11-03, Curtis 2025-11-06, Filtration Group 2026-11-05. No slides from 2025-08-07: totals only, no segment ranges. Dividend
+  rates from two 10-Qs and three slide decks, ahead of the release tables. Q1 FY27 segment margin on segment sales (`seg_rev_m`). GENAI and GLP1 out of
+  scope (`genai_note`, `glp1_note`). The company's adjusted basis would move 77 classes, all toward CHEAP.
+<!-- PH notes end -->
+<!-- TT notes start -->
+  TT (Ingersoll-Rand, NYSE: IR; TT is the series key, never printed as the listing), the hundred-and-fifty-sixth ticker, sits in `staging/retrospective/TT` (2008-01-04 to 2009-12-31, 105 dates,
+  none refused), a full-data batch from three registrants (CIK 1160497, 50485, 1466258): Ingersoll-Rand Company Limited, from 2009-07-01 Ingersoll-Rand plc. EPS is diluted, from continuing operations, each
+  year from the latest filing that reports it; 2004-2006 without the businesses sold in 2007 from the 8-K of 2007-12-04; 2008 at the company's $3.34 (GAAP $(8.54), an impairment); 2001 at GAAP $0.45, which sets BEAR at -63%/yr.
+  Current-year EPS is the latest guide's midpoint, the FY2008 one with Trane before the purchase closed. BASE is the next quarter's growth as stated, pro forma for Trane from Q4 2008, plus the buyback and a guided margin
+  step in 2008; the signals (Climate Control, Industrial, Security, total revenue, operating margin) keep reported growth. The 2005 split halves earlier per-share figures; Yahoo's factors of 2013-12-02 and 2020-03-02
+  are undone and dates from the first are refused. DURABLE, no live theme. CHEAP 80, RICH 24 (from 2009-07-24), FAIR 1; no EPS guide moves 35 classes, a three-year window 20. The slides and transcripts in forms 425 are
+  filed sources. From 2010 the segments change (8-K of 2010-01-15), which ends the Climate Control signal. Details: retro/README.md, "TT".
+  2010-2013 (209 dates, 2010-01-08 to 2013-12-31, none refused): 2009 at the company's $1.65, GAAP $1.47 from the Q4 2010 release; 2008 stays at $3.34 (left out: 56 classes); 2010-2012 without one-offs ($2.35, $2.82, $3.29). The Climate
+  Control signal is n/r from the Q4 2009 release (`tt2_engine.py.tmpl`). From October 2011 the guides are in dollars, read on the year-ago quarter as published, Hussmann in. The spin-off of Allegion (2013-12-02) is a `distributions` record; from
+  2013-12-06 guide and history are the company's own pro forma figures without it, 2011 left out. CLOUD out of scope. CHEAP 84 (47 of them in 2011), RICH 74, FAIR 51; last date RICH, AVOID. Details: retro/README.md, "TT 2010-2013".
+  2014-2017 (209 dates, 2014-01-03 to 2017-12-29, none refused): two segments from the Q4 2013 release, so the Security signal is n/r too (`tt3_engine.py.tmpl`). EPS is the company's own without Allegion and one-offs ($2.57, $2.67, $3.33, $3.73, $4.13 for 2012-2016), 2009 and 2010 GAAP
+  ($0.83, $1.49), 2011 out until a slide of 2015-05-13 prints $2.08. From 2015 BASE takes the organic guides; margins are guided on slides filed as images. CYCLICAL from the FY2016 10-K; ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope. RICH 159, FAIR 42, CHEAP 8; last date RICH, AVOID.
+  The range rests on 2008 staying at $3.34, with Allegion, beside a 2009 without it: leaving 2008 out moves 170 classes, 120 of them from RICH to CHEAP. It leaves the history with the FY2018 results. Details: retro/README.md, "TT 2014-2017".
+  2018-2021 (209 dates, 2018-01-05 to 2021-12-31, none refused): EPS is the company's own without tax-reform items and one-offs ($4.51, $5.61, $6.37 for 2017-2019). 2008 leaves with the Q4 2018 release: BEAR goes from -75% to the 0% cap, BULL starts at 2009's $0.83, and 2018's RICH turns into 2019's CHEAP
+  (2008 out: 56 classes; 2009 out: 66). The separation of Industrial (2020-03-02) is a second `distributions` record; from 2020-03-06 the company is Trane Technologies plc, NYSE: TT, and 2017-2019 are the 8-K's figures without Industrial ($4.16 GAAP, $4.15, $4.86), 2016 from the FY2020 10-K ($4.67 GAAP).
+  The Industrial signal is n/r from the Q1 2020 release (`tt4_engine.py.tmpl`). FY2020 has no EPS guide, so 2019's figure stands, and its revenue guide is voided when suspended on 2020-05-05 (`withdrawn`, the LOW rule). EV and CRYPTO out of scope. RICH 126, CHEAP 44, FAIR 39; last date RICH, AVOID (all of 2021 RICH). Details: retro/README.md, "TT 2018-2021".
+  2022-2026 (259 dates, 2022-01-07 to 2026-12-18, none refused; the last range): EPS is the company's own without one-offs ($6.09, $7.36, $9.04, $11.22, $13.06 for 2021-2025). 2011 leaves with the Q4 2021 release; the seam at 2016 (with Industrial before, without it after) stays until 2015 leaves in January 2026 (14 classes). BEAR is 2017 against
+  2016, both GAAP, on every date (-10.9%/yr; 2016 holds the Hussmann gain; left out: 50 classes). BASE takes the organic guides, from February to April 2022 the quarter's growth as reported. No line ends: the same three signals are n/r (`tt4_engine.py.tmpl`). The amortization of a purchased order backlog, taken out from Q1 2026, is read as one-off. DURABLE
+  again from the FY2021 10-K, which drops the word cyclical; GENAI and GLP1 out of scope. RICH 176, FAIR 61, CHEAP 22; RICH from 2023-11-02 to 2026-10-23 without a break; last date FAIR, ACCUMULATE. No call moves a class of 2024. Details: retro/README.md, "TT 2022-2026".
+<!-- TT notes end -->
+<!-- GEV notes start -->
+  GEV (GE Vernova Inc., NYSE: GEV, CIK 1996810), the hundred-and-fifty-seventh ticker, has a gate and no models: all 990 weekly dates from
+  2008-01-04 to 2026-12-18 are refused under method r2, each with its reason in `staging/retrospective/GEV/GATE.md`. Regular-way trading began on
+  2024-04-02 (Yahoo's when-issued days from 2024-03-27 are not read). 2021-2023 are losses, on the company's adjusted net income too. FY2024
+  ($5.58) and FY2025 ($17.69) both fail the mirror of the AAPL FY2002 test: gains on business sales and an arbitration refund in 2024, the release of
+  the U.S. valuation allowance in 2025. No filing gives a full-year EPS without only those items, and a distorted year can leave the history only
+  while another usable year stays in it. FY2024 is the deciding call: kept, 100 dates from 2025-01-24 would pass the gate. The fact sheet holds only
+  what decides the gate; no print, guide or signal is transcribed, and the builder (`retro/build_gev.py`) stops at a date that passes. The firewall
+  is `retro/generators/gev/firewall_gev.py`, because the shared one needs a sheet with model fields. FY2026 has to pass both tests before a date can be
+  built; its first quarter holds a large gain on the Prolec GE purchase. See retro/README.md, "GEV".
+<!-- GEV notes end -->

@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  FER  ·  Ferrovial SE  ·  €28.55  ·  RETROSPECTIVE as of 2023-06-23
+  Signal: ✕ AVOID   Ratio B: 10.33x   Adj gap: -0.32  [MODESTLY OVERVALUED]
+  Point-in-time: 25 sources, latest published 2023-06-23; latest print Q1 2023 (2023-05-12)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E sales, EUR bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Construction              €   7.147  € 7.147  € 6.878    +0.000    -0.269
+    +6.3% sales in FY22
+  Toll roads                €   0.863  € 0.863  € 0.830    +0.000    -0.033
+    +32.6% sales in FY22
+  Airports                  €   0.059  € 0.059  € 0.057    +0.000    -0.002
+    +2220.2% sales in FY22
+  Energy and mobility       €   0.328  € 0.328  € 0.315    +0.000    -0.013
+    +17.6% sales in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     €   8.397  € 8.397  € 8.080    +0.000    -0.317
+  FY2023E = FY22 €7.551B × (1 + 11.2%: no FY23 sales guide in numbers: Q1 2023 like-for-like sales growth on FY22 (display)); split pro rata to FY22 segment sales (cuentas anuales 2022), before other and eliminations
+  Q1 2023 (2023-05-12): sales €1.805B +12.4% as reported; like-for-like +11.2% (Q1 2023);
+  407 ETR traffic +28.4% (year to date); construction order book €14.525B +18.8%;
+  EBITDA margin 10.47% (+194.0bp), EBIT margin 5.21% (+103.6bp); no net profit in the Q1 2023 report
+  The 407 ETR (43.23%) and Heathrow (25%) are equity accounted: their profit is in net profit, not in sales or margins. Services, sold by the end of 2022, is a discontinued operation: what is left of its result is in net profit too
+  FY23 outlook (Q1 2023 release): no group sales, EPS or margin guide in numbers
+
+  FY2023E EPS check:  €8.397B × 3.5% pre-tax × (1−11.0%) ÷ 0.723B  =  €0.37  (FY2023E: no EPS guide in the company's reports (Q1 2023 release), so FY22's €0.32 stands (the rollover rule))
+  FY2025E BEAR check: €8.397B × 3.5% ÷ 0.721B  =  €0.37  (scenario €0.31)
+  FY2025E BULL check: €8.080B × 3.9% ÷ 0.721B  =  €0.39  (scenario €0.40)
+  Every 1pp of pre-tax margin ≈ €0.10 EPS ≈ €3.09/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Like-for-like sales growth          -4.0%   ≥-1.0%    ≥3.0%    ≥9.0%    +11.2%  ★ XBULL  ████
+  407 ETR traffic growth              -2.0%    ≥0.0%    ≥1.0%    ≥6.0%    +28.4%  ★ XBULL  ████
+  Construction order book growth     -24.0%  ≥-13.0%   ≥-2.0%   ≥16.0%    +18.8%  ★ XBULL  ████
+  EBITDA margin change              -400.0bp  ≥-230.0bp  ≥-50.0bp  ≥110.0bp  +194.0bp  ★ XBULL  ████
+  EBIT margin change                -310.0bp  ≥-180.0bp  ≥-50.0bp  ≥80.0bp  +103.6bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.70 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from €28.55 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj -0.30  →  Adj composite 3.45  →  Gap -0.32  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 sales +9.3% as reported; Q1 2023 407 ETR traffic +28.4%, construction order book +18.8%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 89.2x FY23E vs a 29.9x 9.5-yr ex-FY15 ex-FY16 ex-FY19 ex-FY20 ex-FY21 median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q1 2023 like-for-like sales growth +11.2% vs a 8.6% 8-yr median  (+0.26 × 20%  =  +0.052)
+    +  FY22 operating cash flow outside infrastructure projects, before income tax €0.584B, net cash outside them €1.439B at its end, dividend €0.701 a year; net share change in BASE; text only: Ferrovial, S.A. has merged into its Dutch subsidiary, now Ferrovial SE, one share for one; the shares trade in Spain and on Euronext Amsterdam (FR159, 2023-06-16)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Like-for-like sales growth          +11.2%     -4.0%  -15.2%  Contracts end and are not replaced
+  407 ETR traffic growth              +28.4%     -2.0%  -30.4%  Drivers leave the toll road
+  Construction order book growth      +18.8%    -24.0%  -42.8%  Public works tenders dry up
+  EBITDA margin change              +194.0bp  -400.0bp  -594.0bp  Contracts run at a loss
+  EBIT margin change                +103.6bp  -310.0bp  -413.6bp  Depreciation outruns the margin
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme is in scope
+
+  Bear composite:  1.00  →  Bear scenario price: ~€10.88  (model)  /  €8.62 (defined)
+  Bear probability (proxy model):  1.4%
+
+  KEY TRIGGER: like-for-like sales growth went from +4.2% (FY22) to +11.2% (Q1 2023);
+  the bear case needs the EBITDA margin (+194.0bp now) and the order book
+  (+18.8% now) to give way as well. Net profit also carries asset sales and
+  derivative marks that sales and margins do not show.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €0.32  (FY2023E: no EPS guide in the company's reports (Q1 2023 release), so FY22's €0.32 stands (the rollover rule))
+  Min viable P/E at panic:          27x  [median of calendar-year P/E lows: 2014 25.3x, 2017 27.0x, 2018 26.6x, 2022 71.3x, 2023 76.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €8.64/share
+  Current €28.55 vs Updated EPP €8.64:  +230%  ⚠ far above floor — large drawdown room
+  Bear €8.62 vs Updated EPP €8.64:  -0%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Like-for-like sales growth                  -1.0      -12.2   BASE floor (vs +11 now)
+  407 ETR traffic growth                       0.0      -28.4   BASE floor (vs +28 now)
+  Construction order book growth             -13.0      -31.8   BASE floor (vs +19 now)
+  EBITDA margin change                      -230.0     -424.0   BASE floor (vs +194 now)
+  EBIT margin change                        -180.0     -283.6   BASE floor (vs +104 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €0.32 × (1+9.4%)² = €0.38
+  At 29x P/E (conservative):  €11.10/share
+  + Cumul. dividends (2yr):  +€1.44/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €11.10  (▼17.45 from €28.55)
+  Conservative total return:  -56% over 2yr  = -28%/yr
+
+  9.4% EPS growth is what is left once the premium multiple (89.2x)
+  mean-reverts to 29x. Breakeven at 29x needs FY2025E EPS of €0.93,
+  i.e. 70.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €22.38  –  €29.94  (at 82th pct of range)
+  Annual dividend:      €0.70/share  (yield 2.5%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 0.35
+  1-sigma range (1yr):  €22.84  –  €34.26  (€28.55 ± 20%)
+  2-sigma range (1yr):  €17.13  –  €39.97
+  ────────────────────────────────────────────────────────────
+  Bear €8.62 requires:  ~3.5σ price move  (unusual — requires fundamental break)
+  An infrastructure group with a 0.3 beta: the stock is +25% off its October
+  low while like-for-like sales growth went from +4.2% (FY22) to +11.2% (Q1 2023).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.31  27.8x  €   8.62     1.4%      1.2%    +0.2pp  EPS -1.6%/yr (worst year FY14-FY22 ex-FY15 ex-FY16 ex-FY19 ex-FY20 ex-FY21, capped at 0%); P/E to its 10th pct
+  BASE        0.40  29.9x  €  11.96     4.9%      4.3%    +0.6pp  EPS +11.4%/yr (Q1 2023 like-for-like sales growth + margin + buyback); P/E at its 9.5-yr ex-FY15 ex-FY16 ex-FY19 ex-FY20 ex-FY21 median
+  BULL        0.40  76.2x  €  30.48    17.1%     15.0%    +2.1pp  EPS +11.4%/yr (FY14-FY22 ex-FY15 ex-FY16 ex-FY19 ex-FY20 ex-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.40  82.6x  €  33.04    76.6%     79.5%    -2.9pp  EPS +11.4%/yr (no 2-yr run in FY14-FY22 ex-FY15 ex-FY16 ex-FY19 ex-FY20 ex-FY21: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): €31.23  /  Market EV: €31.45  /  Current: €28.55
+  Conservative EV (2yr, ④): €11.10 + €1.44 divs = €12.55 total value
+  Downside (→ Bear €8.62): 69.8%   Upside (→ Bull €30.48): 6.8%   Ratio B 10.33x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €28.55 the market needs €37.76 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 3.45: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      10.33x    +230%    -0.32  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     4.37x    +230%    -0.30  MODESTLY OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +230%    -0.32  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          6.90x    +230%    -0.32  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         19.79x    +230%    -0.48  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            10.33x    +230%    -0.02  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                10.33x    +197%    -0.22  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   10.33x    +230%    -0.32  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2023 results — the next read on like-for-like sales (+11.2% now) and 407 ETR traffic (+28.4% now)
+  (2) Margins — EBITDA +194.0bp, EBIT +103.6bp in Q1 2023: contract margins in construction and services
+  (3) The FY23 outlook — no group sales, EPS or margin guide in numbers
+  (4) Cash — net cash outside infrastructure projects, €1.439B at the end of FY22, and the projects' dividends
+  (5) Capital return at 89x — a flexible dividend of €0.701 a year in cash or shares, a buyback programme of up to 34.0 million shares or €500M, for a capital reduction (FR142, 2023-03-01): management's own read of the multiple
+  ✕ AVOID  |  EPP floor €8.64  |  ADD below ~€10.17  |  TRIM above €30.48
+════════════════════════════════════════════════════════════════════════
+

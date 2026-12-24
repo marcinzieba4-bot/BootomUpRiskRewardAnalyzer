@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  TT  ·  Trane Technologies plc  ·  $155.57  ·  RETROSPECTIVE as of 2022-08-26
+  Signal: ◎ ACCUMULATE   Ratio B: 1.00x   Adj gap: -0.11  [FAIRLY VALUED]
+  Point-in-time: 19 sources, latest published 2022-08-26; latest print Q2 2022 (2022-08-03)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Americas                  $    12.2  $  12.2  $  12.6      +0.0      +0.4
+    +13.1% revenues in FY21
+  Europe, Middle East & Af  $     2.2  $   2.2  $   2.2      +0.0      +0.0
+    +18.0% revenues in FY21
+  Asia Pacific              $     1.4  $   1.4  $   1.4      +0.0      +0.0
+    +10.1% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    15.8  $  15.8  $  16.2      +0.0      +0.4
+  FY2022E = FY21 $14.14B × (1 + 11.0%: FY22 revenue guide (Q2 2022 release)); split pro rata to FY21 net revenues by region, $M (IR117)
+  Q2 2022 (2022-08-03): net revenues $4.19B +9.4%; Climate Control, Industrial and Security not reported;
+  operating margin 16.9% (-20bp); EPS from continuing operations $2.16 vs $1.92
+  Activity: Americas $3,386M vs $2,972M, Europe, Middle East & Africa $522M vs $523M, Asia Pacific $282M vs $335M; items: a contingent-consideration gain of $9.6M, restructuring costs of $4.1M and transformation costs of $2.2M left out ($0.01 a share, net); in the year-ago quarter restructuring costs of $1.5M and transformation costs of $3.8M; EPS from continuing operations as reported $2.17
+  FY22 guide: EPS $7.05-7.15 (Q2 2022 release: continuing operations, adjusted: without the one-off items the company lists); no growth stated for the whole company for Q3 2022; net revenues +12% for the year (Q2 2022 release, organic, without currency and purchases (+11% as reported)); no margin guide in numbers
+
+  FY2022E EPS check:  $15.8B × 13.0% pre-tax × (1−18.7%) ÷ 0.236B  =  $7.06  (FY2022E EPS, guide midpoint ($7.05-7.15, Q2 2022 release))
+  FY2024E BEAR check: $15.8B × 13.0% ÷ 0.223B  =  $7.47  (scenario $5.63)
+  FY2024E BULL check: $16.2B × 13.4% ÷ 0.223B  =  $7.89  (scenario $9.36)
+  Every 1pp of pre-tax margin ≈ $0.54 EPS ≈ $11/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Climate Control revenue growth      -4.0%    ≥1.0%    ≥6.0%   ≥67.0%       n/r  ◦ BASE  ██░░
+  Industrial Tech revenue growth     -21.0%   ≥-7.0%    ≥7.0%   ≥14.0%       n/r  ◦ BASE  ██░░
+  Security Tech revenue growth       -10.0%    ≥0.0%    ≥9.0%   ≥18.0%       n/r  ◦ BASE  ██░░
+  Net revenue growth                  -4.0%    ≥2.0%    ≥9.0%   ≥28.0%     +9.4%  ▲ BULL  ███░
+  Operating margin change           -1330.0bp  ≥-600.0bp  ≥130.0bp  ≥240.0bp   -20.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   2.43 / 4.00  (back-solved from $156 + 15% hurdle)
+  SCA adjustment:    +0.18  ·  EPP-distance adj +0.00  →  Adj composite 2.32  →  Gap -0.11  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY21 net revenues +13.5%, operating margin 14.63%; Q2 operating margin 16.9% (-20bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 21.9x FY22E vs a 20.8x 10-yr median (62nd percentile of its own range)  (-0.20 × 25%  =  -0.050)
+    +  Growth vs own history: FY22 revenue guide, organic, without currency and purchases (+11% as reported) +12% vs a 4.4% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Total debt about $4.8B at June 30, 2022, dividend $2.68 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Climate Control revenue growth         n/r     -4.0%     n/r  Supermarkets and trailer fleets stop …
+  Industrial Tech revenue growth         n/r    -21.0%     n/r  Factories cut compressor and tool orders
+  Security Tech revenue growth           n/r    -10.0%     n/r  Non-residential construction turns down
+  Net revenue growth                   +9.4%     -4.0%  -13.4%  Every segment shrinks at once
+  Operating margin change            -20.0bp  -1330.0bp  -1310.0bp  Volume falls faster than costs
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers this company
+
+  Bear composite:  1.00  →  Bear scenario price: ~$117  (model)  /  $83 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: Net revenue growth went from +11.2% (Q1 2022) to +9.4% (Q2 2022);
+  the bear case needs net revenues (+9.4% now) and the operating margin
+  (-20.0bp now) to give way as well. Recurring revenue
+  (parts, service, rentals) is the cushion the company points to.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.10  (FY2022E EPS, guide midpoint ($7.05-7.15, Q2 2022 release))
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2012 17.2x, 2013 18.3x, 2014 16.1x, 2015 13.6x, 2016 10.4x, 2017 18.0x, 2018 19.4x, 2019 18.5x, 2020 16.0x, 2021 22.8x, 2022 17.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $121/share
+  Current $156 vs Updated EPP $121:  +29%  moderate distance to floor
+  Bear $83 vs Updated EPP $121:  -31%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Climate Control revenue growth               1.0        n/r   BASE floor (not reported now)
+  Industrial Tech revenue growth              -7.0        n/r   BASE floor (not reported now)
+  Security Tech revenue growth                 0.0        n/r   BASE floor (not reported now)
+  Net revenue growth                           2.0       -7.4   BASE floor (vs +9 now)
+  Operating margin change                   -600.0     -580.0   BASE floor (vs -20 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.10 × (1+12.8%)² = $9.03
+  At 20x P/E (conservative):  $181/share
+  + Cumul. dividends (2yr):  +$5.52/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $181  (▲25 from $156)
+  Conservative total return:  +20% over 2yr  = +10%/yr
+
+  At 21.9x the multiple is already near its 20x median, so the conservative
+  case is a growth question: breakeven at 20x needs FY2024E EPS of $7.50,
+  i.e. 2.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $120.64  –  $204.23  (at 42th pct of range)
+  Annual dividend:      $2.68/share  (yield 1.7%)
+  Realized vol (1yr):   28% annualized
+  Beta vs broad market: 0.96
+  1-sigma range (1yr):  $112  –  $199  ($156 ± 28%)
+  2-sigma range (1yr):  $69  –  $242
+  ────────────────────────────────────────────────────────────
+  Bear $83 requires:  ~1.7σ price move  (unusual — requires fundamental break)
+  A heating, cooling and transport refrigeration company with a 1.0 beta: the stock is +29% off its June
+  low while Net revenue growth went from +11.2% (Q1 2022) to +9.4% (Q2 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.63  14.7x  $     83    15.5%     10.6%    +4.9pp  EPS -10.9%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE        9.36  20.8x  $    195    54.1%     36.8%   +17.3pp  EPS +14.8%/yr (FY22 guide + margin + buyback); P/E at its 10-yr median
+  BULL        9.36  24.4x  $    228    25.6%     44.3%   -18.7pp  EPS +14.8%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.96  28.8x  $    287     4.8%      8.4%    -3.5pp  EPS +18.4%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $191  /  Market EV: $205  /  Current: $156
+  Conservative EV (2yr, ④): $181 + $5.52 divs = $186 total value
+  Downside (→ Bear $83): 46.6%   Upside (→ Bull $228): 46.6%   Ratio B 1.00x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $156 the market needs $206 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.43 against a model
+  read of 2.32: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.00x     +29%    -0.11  FAIRLY VALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.47x     +29%    +0.46  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.94x     +29%    -0.88  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.89x     +29%    -0.01  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.14x     +29%    -0.23  MODESTLY OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.00x     +29%    +0.19  FAIRLY VALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 1.00x     +10%    -0.11  FAIRLY VALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    1.00x     +29%    +0.22  MODESTLY UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2022 results (the next quarterly release) — the next read on net revenues (+9.4% now) and the operating margin (-20.0bp now)
+  (2) Operating margin — -20bp in Q2 2022: volume and mix against price and productivity
+  (3) The FY22 EPS guide — $7.05-7.15 (Q2 2022 release)
+  (4) End markets — the Q2 2022 release: 'Reported bookings of $4.6 billion, up 6 percent; organic bookings* up 7 percent'
+  (5) Capital return at 22x — a dividend of $2.68 a year; 'During the second quarter, the Company deployed $155 million in dividends, $110 million in M&A and $300 million in share repurchases': management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $121  |  ADD below ~$166  |  TRIM above $228
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,319 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TT",
+ "company": "Ingersoll-Rand plc",
+ "as_of": "2018-05-11",
+ "price_date": "2018-05-11",
+ "price": 88.82,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "CYCLICAL: the FY2017 Form 10-K says 'Some of the markets in which we operate are cyclical and seasonal and demand for our products and services could be adversely affected by downturns in these industries.'; the company 'provides products, services and solutions to enhance the quality, energy efficiency and comfort of air in homes and buildings, transport and protect food and perishables and increase industrial productivity and efficiency'; and 'our operations are affected by worldwide, regional and industry-specific economic factors, as well as political factors, wherever we operate or do business'. No disruption theme in the registry covers a diversified industrial company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which the FY2017 Form 10-K names only among the outside services the company uses ('third party vendors including cloud services'); ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', which the FY2017 Form 10-K does not mention: the company makes and services equipment and runs no stores of the kind in the scope; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', which the FY2017 Form 10-K does not mention; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is not this company's business: it holds no reserves and no refinery; the FY2017 Form 10-K speaks of climate rules as a cost and a source of demand ('Such regulatory uncertainty extends to future incentives for energy efficient buildings and vehicles and costs of compliance, which may impact the demand for our products'))",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "CYCLICAL: the FY2017 Form 10-K says 'Some of the markets in which we operate are cyclical and seasonal and demand for our products and services could be adversely affected by downturns in these industries.'; the company 'provides products, services and solutions to enhance the quality, energy efficiency and comfort of air in homes and buildings, transport and protect food and perishables and increase industrial productivity and efficiency'; and 'our operations are affected by worldwide, regional and industry-specific economic factors, as well as political factors, wherever we operate or do business'. No disruption theme in the registry covers a diversified industrial company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which the FY2017 Form 10-K names only among the outside services the company uses ('third party vendors including cloud services'); ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', which the FY2017 Form 10-K does not mention: the company makes and services equipment and runs no stores of the kind in the scope; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', which the FY2017 Form 10-K does not mention; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is not this company's business: it holds no reserves and no refinery; the FY2017 Form 10-K speaks of climate rules as a cost and a source of demand ('Such regulatory uncertainty extends to future incentives for energy efficient buildings and vehicles and costs of compliance, which may impact the demand for our products')). cyclical (obsolescence risk 2/5); price rich; Ratio B 2.41x; +24% to EPP floor; model-vs-market gap +0.35; conservative 2yr +14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.41,
+  "ratio_b_fmt": "2.41x",
+  "epp": 71.4,
+  "epp_gap_pct": 24.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.55,
+  "sca": 0.185,
+  "adj_composite": 2.734,
+  "market_composite": 2.38,
+  "adj_gap": 0.35,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 14.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.31,
+    "pe": 14.0,
+    "price": 4,
+    "desc": "EPS -75.1%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.63,
+    "pe": 18.3,
+    "price": 103,
+    "desc": "EPS +5.1%/yr (FY18 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.63,
+    "pe": 22.0,
+    "price": 124,
+    "desc": "EPS +5.1%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 12.78,
+    "pe": 25.4,
+    "price": 325,
+    "desc": "EPS +58.3%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.41,
+   "epp_gap_pct": 24.4,
+   "adj_gap": 0.35,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.55,
+   "epp_gap_pct": 24.4,
+   "adj_gap": 0.78,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 14.0,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 5.98,
+   "epp_gap_pct": 24.4,
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.16,
+   "epp_gap_pct": 24.4,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.72,
+   "epp_gap_pct": 24.4,
+   "adj_gap": 0.29,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.41,
+   "epp_gap_pct": 24.4,
+   "adj_gap": 0.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.41,
+   "epp_gap_pct": 2.4,
+   "adj_gap": 0.35,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.41,
+   "epp_gap_pct": 24.4,
+   "adj_gap": 0.51,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "IR (retrospective, 2018-05-11) ✕ AVOID — Ratio B 2.41x (95.5% downside to Bear $4 / +39.6% upside to Bull $124) | Adj composite 2.73 vs market 2.38: gap +0.35 [MODESTLY UNDERVALUED] | +24% above the EPP floor $71 (14x FY18E $5.10) | Conservative 2-yr case: +14.0% total (+7.0%/yr) | At 17.4x FY18E the 15% hurdle price $117 sits between the BASE and BULL cases; net revenues +12.8% and Industrial segment revenues +14.5% in Q1 2018, forward revenues +3-3.5% (FY18 revenue guide, organic, without currency and purchases (+5 to +5.5% as reported)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "IR92",
+   "published": "2018-02-12",
+   "filed": "accepted 2018-02-12 15:18 ET, during the session, before the close",
+   "title": "Ingersoll-Rand plc, FY2017 Form 10-K (accession 0001466258-18-000063)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625818000063/ir-10kx12312017.htm",
+   "supports": "the FY2017 history vintage: 2013-2017; the business sentences"
+  },
+  {
+   "id": "IR91",
+   "published": "2018-01-31",
+   "filed": "accepted 2018-01-31 06:51 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q4 and full-year 2017 results (8-K) (accession 0001466258-18-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625818000006/q42017earningsrelease.htm",
+   "supports": "the Q4 2017 print, the 2017 figures as reported and as adjusted, the FY2018 guide"
+  },
+  {
+   "id": "IR85",
+   "published": "2017-02-14",
+   "filed": "accepted 2017-02-13 16:21 ET, after the close: counted from the next trading day",
+   "title": "Ingersoll-Rand plc, FY2016 Form 10-K (accession 0001466258-17-000053)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625817000053/ir-10kx12312016.htm",
+   "supports": "the FY2016 history vintage: 2012-2016; the business sentences"
+  },
+  {
+   "id": "IR84",
+   "published": "2017-02-01",
+   "filed": "accepted 2017-02-01 08:49 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q4 and full-year 2016 results (8-K) (accession 0001466258-17-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625817000007/q42016earningsrelease.htm",
+   "supports": "the Q4 2016 print, the 2016 figures as reported and as adjusted, the FY2017 guide"
+  },
+  {
+   "id": "IR79",
+   "published": "2016-02-12",
+   "filed": "accepted 2016-02-12 14:13 ET, during the session, before the close",
+   "title": "Ingersoll-Rand plc, FY2015 Form 10-K (accession 0001466258-16-000319)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625816000319/ir-10kx12312015.htm",
+   "supports": "the FY2015 history vintage: 2011-2015; the $0.32 quarterly dividend; the business sentences"
+  },
+  {
+   "id": "IR78",
+   "published": "2016-02-09",
+   "filed": "accepted 2016-02-09 09:10 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q4 and full-year 2015 results (8-K) (accession 0001466258-16-000304)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625816000304/q4-2015earningsrelease.htm",
+   "supports": "the Q4 2015 print, the 2015 figures as reported and as adjusted, the FY2016 and Q1 2016 guides"
+  },
+  {
+   "id": "IR75",
+   "published": "2015-05-13",
+   "filed": "accepted 2015-05-13 07:22 ET, before the open",
+   "title": "Ingersoll-Rand plc, analyst investor meeting slides (8-K) (accession 0001466258-15-000187)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625815000187/form8-kmay2015investorday.htm",
+   "supports": "2011 adjusted without Allegion; the 2015 operating margin forecast"
+  },
+  {
+   "id": "IR73",
+   "published": "2015-02-13",
+   "filed": "accepted 2015-02-13 11:27 ET, during the session, before the close",
+   "title": "Ingersoll-Rand plc, FY2014 Form 10-K (accession 0001466258-15-000045)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625815000045/ir-10kx12312014.htm",
+   "supports": "the FY2014 history vintage: 2010-2014; the $0.29 quarterly dividend; the business sentences"
+  },
+  {
+   "id": "IR72",
+   "published": "2015-01-30",
+   "filed": "accepted 2015-01-30 08:33 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q4 and full-year 2014 results (8-K) (accession 0001466258-15-000009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625815000009/a8-kq4x2014earningsrelease.htm",
+   "supports": "the Q4 2014 print, the 2014 figures as reported and as adjusted, the FY2015 and Q1 2015 guides"
+  },
+  {
+   "id": "IR68",
+   "published": "2014-02-18",
+   "filed": "accepted 2014-02-14 16:25 ET, after the close: counted from the next trading day",
+   "title": "Ingersoll-Rand plc, FY2013 Form 10-K (accession 0001466258-14-000009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625814000009/ir-10kx12312013.htm",
+   "supports": "the FY2013 history vintage: 2009-2013; the business sentences"
+  },
+  {
+   "id": "IR67",
+   "published": "2014-02-11",
+   "filed": "accepted 2014-02-11 08:56 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q4 and full-year 2013 results (8-K) (accession 0001193125-14-044521)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000119312514044521/d674665d8k.htm",
+   "supports": "the Q4 2013 print, the 2013 and 2012 figures as reported and as adjusted, the FY2014 and Q1 2014 guides"
+  },
+  {
+   "id": "IR59",
+   "published": "2013-02-14",
+   "filed": "accepted 2013-02-14 14:35 ET, during the session, before the close",
+   "title": "Ingersoll-Rand plc, FY2012 Form 10-K (accession 0001466258-13-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625813000006/ir-12312012x10k.htm",
+   "supports": "the FY2012 history vintage: 2008-2012; the business sentences"
+  },
+  {
+   "id": "IR53",
+   "published": "2012-02-21",
+   "filed": "accepted 2012-02-21 09:32 ET, during the session, before the close",
+   "title": "Ingersoll-Rand plc, FY2011 Form 10-K (accession 0001445305-12-000370)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000144530512000370/ir-12312011x10k.htm",
+   "supports": "the FY2011 history vintage: 2007-2011; the $0.16 quarterly dividend; the 2011 quarters; the business sentences"
+  },
+  {
+   "id": "IR45",
+   "published": "2011-02-22",
+   "filed": "accepted 2011-02-22 15:19 ET, during the session, before the close",
+   "title": "Ingersoll-Rand plc, FY2010 Form 10-K (accession 0001193125-11-042044)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000119312511042044/d10k.htm",
+   "supports": "the FY2010 history vintage: 2006-2010; the business sentences"
+  },
+  {
+   "id": "IR30",
+   "published": "2009-02-11",
+   "filed": "accepted 2009-02-11 08:57 ET, before the open",
+   "title": "Ingersoll-Rand Company Limited, Q4 and full-year 2008 results (8-K) (accession 0001144204-09-006734)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1160497/000114420409006734/v139527_8k.htm",
+   "supports": "the Q4 2008 print, the 2008 figures as reported and as adjusted, the FY2009 and Q1 2009 guides"
+  },
+  {
+   "id": "IR93",
+   "published": "2018-04-25",
+   "filed": "accepted 2018-04-25 09:08 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q1 2018 results (8-K) (accession 0001466258-18-000121)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625818000121/q1-2018earningsrelease.htm",
+   "supports": "the Q1 2018 print"
+  },
+  {
+   "id": "IR90",
+   "published": "2017-10-25",
+   "filed": "accepted 2017-10-25 15:11 ET, during the session, before the close",
+   "title": "Ingersoll-Rand plc, Q3 2017 Form 10-Q (accession 0001466258-17-000232)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625817000232/ir-10qxq3x09302017.htm",
+   "supports": "the $0.45 quarterly dividend"
+  },
+  {
+   "id": "IR64",
+   "published": "2013-12-02",
+   "filed": "accepted 2013-12-02 08:16 ET, before the open",
+   "title": "Ingersoll-Rand plc, completion of the spin-off of Allegion (8-K) (accession 0001466258-13-000066)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625813000066/form8-kspinxoff.htm",
+   "supports": "one Allegion share for every three shares, distributed on December 1, 2013"
+  },
+  {
+   "id": "IR34",
+   "published": "2009-07-01",
+   "filed": "accepted 2009-07-01 08:21 ET, before the open",
+   "title": "Ingersoll-Rand plc, reorganization in Ireland (8-K12B) (accession 0001193125-09-142260)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000119312509142260/d8k12b.htm",
+   "supports": "Ingersoll-Rand plc succeeds Ingersoll-Rand Company Limited, NYSE: IR unchanged"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-05-11",
+   "title": "Yahoo Finance daily prices, Ingersoll-Rand plc common stock (NYSE: IR) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TT/history",
+   "supports": "close $88.82 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-23"
+}

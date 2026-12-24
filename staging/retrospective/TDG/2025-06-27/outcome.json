@@ -1,0 +1,51 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "TDG",
+ "as_of": "2025-06-27",
+ "computed": "2026-12-24",
+ "data_source": "Yahoo Finance daily closes + dividends (TDG, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2025-12-26",
+   "price": 1309.24,
+   "dividends": 90.0,
+   "total_return_pct": -6.7,
+   "benchmark_total_return_pct": 12.9,
+   "excess_pct": -19.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2026-06-26",
+   "price": 1324.56,
+   "dividends": 90.0,
+   "total_return_pct": -5.6,
+   "benchmark_total_return_pct": 19.8,
+   "excess_pct": -25.4,
+   "hurdle_pct": 15.0
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2025-07-30",
+   "price": 1620.83
+  },
+  "low": {
+   "date": "2026-09-17",
+   "price": 1076.01
+  },
+  "max_drawdown_pct": -33.6,
+  "return_to_avg_price_m12_m24_pct": -20.4
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "TransDigm: proprietary aerospace parts, pricing power, levered compounder",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

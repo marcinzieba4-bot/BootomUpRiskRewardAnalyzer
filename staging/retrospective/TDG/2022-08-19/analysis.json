@@ -1,0 +1,246 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TDG",
+ "company": "TransDigm Group Incorporated",
+ "as_of": "2022-08-19",
+ "price_date": "2022-08-19",
+ "price": 646.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); aircraft components signals with TransDigm's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "the FY2021 10-K: 'is a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 50% of our net sales in fiscal year 2021 were generated from aftermarket net sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our commercial business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage, databases and data-center outsourcing, and the company's 10-K names no cloud computing; ECOMMERCE to shops, malls and their distribution, and the 10-K names no e-commerce; STREAMING to television networks and pay-TV, which the 10-K does not name; ENERGY_TRANSITION to oil, gas and coal reserves and refining, and the company holds none; EV to combustion-engine cars, their parts and fuel retail, and the 10-K names no electric vehicle; CRYPTO to payments networks, banks and exchanges, and the 10-K names no cryptocurrency), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "the FY2021 10-K: 'is a leading global designer, producer and supplier of highly engineered aircraft components for use on nearly all commercial and military aircraft in service today.'; 'We estimate that approximately 50% of our net sales in fiscal year 2021 were generated from aftermarket net sales'; 'Our sales to manufacturers of aircraft are cyclical, and a downturn in sales to these manufacturers may adversely affect us.'; 'Our commercial business is sensitive to the number of flight hours that our customers’ planes spend aloft, the size and age of the worldwide aircraft fleet and our customers’ profitability.'; no disruption theme in taxonomy_eras.json is live for an aircraft components maker on this date (OFFSHORE is scoped to IT services; CLOUD to on-premise hardware, storage, databases and data-center outsourcing, and the company's 10-K names no cloud computing; ECOMMERCE to shops, malls and their distribution, and the 10-K names no e-commerce; STREAMING to television networks and pay-TV, which the 10-K does not name; ENERGY_TRANSITION to oil, gas and coal reserves and refining, and the company holds none; EV to combustion-engine cars, their parts and fuel retail, and the 10-K names no electric vehicle; CRYPTO to payments networks, banks and exchanges, and the 10-K names no cryptocurrency), so the watch list is empty. cyclical (obsolescence risk 2/5); price rich; Ratio B 4.58x; +182% to EPP floor; model-vs-market gap -0.53; conservative 2yr -40%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 4.58,
+  "ratio_b_fmt": "4.58x",
+  "epp": 229.02,
+  "epp_gap_pct": 182.1,
+  "epp_adj": -0.2,
+  "proxy_composite": 3.1,
+  "sca": 0.032,
+  "adj_composite": 2.932,
+  "market_composite": 3.46,
+  "adj_gap": -0.53,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -39.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.12,
+    "pe": 21.8,
+    "price": 89.82,
+    "desc": "EPS -37.1%/yr (worst year FY12-FY21 ex-FY13 ex-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 13.51,
+    "pe": 30.6,
+    "price": 413.41,
+    "desc": "EPS +13.9%/yr (Q3 sales YoY + margin + buyback); P/E at its 10-yr ex-FY13 ex-FY14 median"
+   },
+   "BULL": {
+    "eps": 13.51,
+    "pe": 56.8,
+    "price": 767.37,
+    "desc": "EPS +13.9%/yr (FY12-FY21 ex-FY13 ex-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 15.94,
+    "pe": 62.2,
+    "price": 991.47,
+    "desc": "EPS +23.7%/yr (best 2-yr run FY12-FY21 ex-FY13 ex-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 4.58,
+   "epp_gap_pct": 182.1,
+   "adj_gap": -0.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -39.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.78,
+   "epp_gap_pct": 182.1,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -39.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 182.1,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -39.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.83,
+   "epp_gap_pct": 182.1,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -39.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 5.67,
+   "epp_gap_pct": 182.1,
+   "adj_gap": -0.63,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -39.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 4.58,
+   "epp_gap_pct": 182.1,
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -39.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 4.58,
+   "epp_gap_pct": 148.2,
+   "adj_gap": -0.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -39.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 4.58,
+   "epp_gap_pct": 182.1,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -39.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "TDG (retrospective, 2022-08-19) ✕ AVOID — Ratio B 4.58x (86.1% downside to Bear $89.82 / +18.8% upside to Bull $767.37) | Adj composite 2.93 vs market 3.46: gap -0.53 [OVERVALUED] | +182% above the EPP floor $229.02 (22x FY22E $10.41) | Conservative 2-yr case: -39.5% total (-19.7%/yr) | At 62.1x FY22E the 15% hurdle price $854.33 sits above the BULL case; organic sales +16.7% and EBITDA As Defined margin +390bp in Q3 FY22, forward net sales +14.8% (Q3 FY22 sales growth (no FY22 guide)); no theme in the registry is live for an aircraft components maker on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "TD159",
+   "published": "2021-11-17",
+   "filed": "accepted by EDGAR 2021-11-16 17:10 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, FY2021 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022121000134/0001260221-21-000134.txt",
+   "supports": "the FY2021 history vintage; the business and risk sentences"
+  },
+  {
+   "id": "TD122",
+   "published": "2018-11-06",
+   "filed": "accepted by EDGAR 2018-11-06 07:29 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY18 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022118000068/0001260221-18-000068.txt",
+   "supports": "the Q4 FY18 print, the FY2018 figures without the one-time tax benefit and the FY2019 guide"
+  },
+  {
+   "id": "TD158",
+   "published": "2021-11-16",
+   "filed": "accepted by EDGAR 2021-11-16 07:19 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q4 and full-year FY21 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022121000129/0001260221-21-000129.txt",
+   "supports": "the Q4 FY21 print and the FY2021 figures; no full FY2022 guide"
+  },
+  {
+   "id": "TD160",
+   "published": "2022-02-08",
+   "filed": "accepted by EDGAR 2022-02-08 07:17 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q1 FY22 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022122000008/0001260221-22-000008.txt",
+   "supports": "the Q1 FY22 print; no full FY2022 guide"
+  },
+  {
+   "id": "TD163",
+   "published": "2022-05-10",
+   "filed": "accepted by EDGAR 2022-05-10 07:17 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q2 FY22 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022122000022/0001260221-22-000022.txt",
+   "supports": "the Q2 FY22 print and the shares repurchased; no full FY2022 guide"
+  },
+  {
+   "id": "TD165",
+   "published": "2022-08-09",
+   "filed": "accepted by EDGAR 2022-08-09 07:19 ET, before the open",
+   "title": "TransDigm Group Incorporated, Q3 FY22 results and special dividend (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022122000050/0001260221-22-000050.txt",
+   "supports": "the Q3 FY22 print and the special dividend of $18.50; no full FY2022 guide"
+  },
+  {
+   "id": "TD161",
+   "published": "2022-02-09",
+   "filed": "accepted by EDGAR 2022-02-08 16:03 ET, after the close: counts from the next trading day",
+   "title": "TransDigm Group Incorporated, Q1 FY22 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022122000013/0001260221-22-000013.txt",
+   "supports": "the stock repurchase program of January 2022"
+  },
+  {
+   "id": "TD162",
+   "published": "2022-03-14",
+   "filed": "accepted by EDGAR 2022-03-14 08:34 ET, before the open",
+   "title": "TransDigm Group Incorporated, DART Aerospace agreement (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022122000018/0001260221-22-000018.txt",
+   "supports": "the agreed purchase of DART Aerospace"
+  },
+  {
+   "id": "TD164",
+   "published": "2022-05-25",
+   "filed": "accepted by EDGAR 2022-05-25 09:03 ET, before the open",
+   "title": "TransDigm Group Incorporated, DART Aerospace purchase completed (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022122000036/0001260221-22-000036.txt",
+   "supports": "the completed purchase of DART Aerospace"
+  },
+  {
+   "id": "TD1",
+   "published": "2006-03-15",
+   "filed": "accepted by EDGAR 2006-03-15 12:45 ET, during market hours",
+   "title": "TransDigm Group Incorporated, Prospectus of the initial public offering (424B4)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1260221/000104746906003436/0001047469-06-003436.txt",
+   "supports": "the listing; rule T's FY2002-FY2004 changes (FY2003 the prospectus's combined twelve months)"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-08-19",
+   "title": "Yahoo Finance daily prices, TransDigm Group Incorporated common stock (NYSE: TDG) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TDG/history",
+   "supports": "close $646.00 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY13 ex-FY14 P/E distribution from 2012-08-20 (cash dividends, the special ones of October 2009, October 2012, July 2013, June 2014, October 2016, August 2017, August 2019, December 2019 and August 2022 included, are not adjusted for)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}
