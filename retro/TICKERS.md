@@ -6112,5 +6112,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   MRVL (in progress)
 <!-- MRVL notes end -->
 <!-- ASML notes start -->
-  ASML (in progress)
+  ASML (ASML Holding N.V., Euronext Amsterdam: ASML, Yahoo ASML.AS, euros; CIK 937966), the hundred-and-seventy-ninth ticker, sits in `staging/retrospective/ASML` (2008-2009, 105 weekly dates, none refused).
+  Facts only from its 20-Fs and results 6-Ks (a release counts from its dateline). U.S. GAAP diluted EPS throughout. FY2003, a loss, takes the years before it: history from FY2004, P/E window from 2004-01-01.
+  Yahoo's 8:9 factor of 2007-10-01 (nine shares for eight and EUR 2.04 repaid) is undone in `build_asml.py` only (`price_series_fix`): ASML restated no EPS or price for it, and the closes of 2004-2008 then equal the 20-Fs' tables to the cent.
+  No outlook gives EPS, so the last full year's stands (EUR 0.74 through 2009). BASE takes the next quarter's net sales as a level, else the year's as a growth rate, else the latest quarter's growth; a one-sided "above" gives no figure
+  and ends the old outlook; shipments and gross margins are words. Signals: the MU and LRCX set; net bookings and backlog are shown, not scored. CYCLICAL (label only).
+  2008-2009: CHEAP and BUY on 54 dates, RICH on 51 from 2009-01-16, when FY2008's EUR 0.74 replaces EUR 1.44: the class follows the anchor, not the price. Leaving FY2008 out would move 40 classes.
+  Before the firewall: ln -sfn ASML.AS.json retro/.cache/ASML.json. Method, sources and checks: retro/README.md, "ASML". Outcomes and FINDINGS.md are hindsight only.
 <!-- ASML notes end -->
