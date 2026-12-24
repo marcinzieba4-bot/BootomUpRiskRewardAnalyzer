@@ -6010,6 +6010,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Q2 FY16-Q2 FY17 leave out the video equipment business sold on 2015-11-20, as published. FY2016 has 53 weeks. Dividends $0.19, $0.21, $0.26, $0.29 from each Q2 release. ECOMMERCE,
   STREAMING and ENERGY_TRANSITION out of scope, CLOUD still on the watch list (text only). CHEAP 41, FAIR 85, RICH 82; BUY 35, ACCUMULATE 17, WATCHLIST 74, AVOID 82. Close calls:
   the years without their one-offs move 85 classes, a five-year window 101, the signals at BEAR 108. Next: the Q2 FY18 release (February 2018), source ids from CSC76.
+  2018-2021 (209 dates, 2018-01-05 to 2021-12-31, none refused; README "CSCO 2018-2021"): FY2018 ($0.02 after the Tax Act's $10.4 billion charge) is excluded and stays a gap ("ex-FY18"), so
+  FY17's $1.90 stands until August 2019; then GAAP $2.61, $2.64, $2.50. Every release gives the next quarter's revenue range (BASE), through 2020 too; from the Q4 FY21 release the GAAP EPS
+  guide's midpoint for FY2022 is the current EPS ($2.78, $2.83; `fy_guides`). ASC 606 without restated years; the video software business (sold 2018-10-28) as published; FY2021 has 53 weeks.
+  Dividends $0.33, $0.35, $0.36, $0.37 from each Q2 release. EV and CRYPTO out of scope. RICH 193, FAIR 16; AVOID 193, WATCHLIST 14, ACCUMULATE 2; the signals at BEAR move 16 classes, a
+  five-year window 11, the quarters' margin guides read as a step 18. Next: the Q2 FY22 release (February 2022), source ids from CSC96.
 <!-- CSCO notes end -->
 <!-- NOW notes start -->
   NOW (ServiceNow, Inc., NYSE: NOW, CIK 1373715), the hundred-and-seventy-third ticker: 2008-2017, 288 dates built (2012-06-29 to 2017-12-29), 234

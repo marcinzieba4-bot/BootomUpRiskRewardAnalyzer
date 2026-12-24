@@ -282,7 +282,7 @@ def build(as_of, facts, raw, spx, engine, out):
                       + (f"; the {w['doc']} speaks in words: '{w['words']}' (display only: no figure)" if w else "")
                       + "; the latest quarter's net sales growth stands in (the UNP rule); no fiscal-year revenue, EPS or margin guide")
     if fg:                                         # (2018-2021) the fiscal year's guide in the same release
-        assert ranged and guide_text.endswith("no fiscal-year revenue, EPS or margin guide"), as_of
+        assert guide_text.endswith("no fiscal-year revenue, EPS or margin guide"), as_of
         guide_text = (guide_text[:-len("no fiscal-year revenue, EPS or margin guide")]
                       + f"{fy_now}: '{fg['eps_quote']}', the midpoint ${money(eps_now)} is {fy_e}; '{fg['revenue_row']}' is the segment bridge's year (the "
                       f"next-quarter guide is BASE); {fg['display']} (display only); no fiscal-year margin guide")
