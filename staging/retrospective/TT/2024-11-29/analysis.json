@@ -1,0 +1,326 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TT",
+ "company": "Trane Technologies plc",
+ "as_of": "2024-11-29",
+ "price_date": "2024-11-29",
+ "price": 416.22,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); net revenue and operating margin signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "DURABLE: the FY2023 Form 10-K calls none of the company's businesses cyclical; the company says 'We bring sustainable and efficient solutions to buildings, homes and transportation'; and 'our operations are affected by worldwide, regional and industry-specific economic factors as well as political and social factors wherever we operate or do business'. No disruption theme in the registry covers a heating, cooling and transport refrigeration company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which the FY2023 Form 10-K names only among the outside services the company uses ('third party vendors including cloud-based systems') and in software it bought in 2023 ('a global leader in modern, cloud-based enterprise asset management'), which runs on the cloud itself; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', which the FY2023 Form 10-K does not mention (its word 'online' stands for staff courses): the company makes and services equipment and runs no stores of the kind in the scope; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', which the FY2023 Form 10-K does not mention; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is not this company's business: it holds no reserves and no refinery; the FY2023 Form 10-K speaks of climate rules as a cost and a source of demand ('Such regulatory uncertainty extends to future incentives for energy efficient buildings and vehicles and costs of compliance, which may impact the demand for our products'); EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', is not this company's business: it makes heating, cooling and transport refrigeration equipment, no powertrains or car parts, and sells no fuel; the FY2023 Form 10-K names no electric cars; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', which the FY2023 Form 10-K does not mention; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', which the FY2023 Form 10-K does not mention: the company makes and services equipment; the workplace software it bought in 2023 is a small part of what it sells; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', which the FY2023 Form 10-K does not mention: the company sells no food, drinks or medical devices)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "DURABLE: the FY2023 Form 10-K calls none of the company's businesses cyclical; the company says 'We bring sustainable and efficient solutions to buildings, homes and transportation'; and 'our operations are affected by worldwide, regional and industry-specific economic factors as well as political and social factors wherever we operate or do business'. No disruption theme in the registry covers a heating, cooling and transport refrigeration company on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which the FY2023 Form 10-K names only among the outside services the company uses ('third party vendors including cloud-based systems') and in software it bought in 2023 ('a global leader in modern, cloud-based enterprise asset management'), which runs on the cloud itself; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', which the FY2023 Form 10-K does not mention (its word 'online' stands for staff courses): the company makes and services equipment and runs no stores of the kind in the scope; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', which the FY2023 Form 10-K does not mention; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is not this company's business: it holds no reserves and no refinery; the FY2023 Form 10-K speaks of climate rules as a cost and a source of demand ('Such regulatory uncertainty extends to future incentives for energy efficient buildings and vehicles and costs of compliance, which may impact the demand for our products'); EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', is not this company's business: it makes heating, cooling and transport refrigeration equipment, no powertrains or car parts, and sells no fuel; the FY2023 Form 10-K names no electric cars; CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', which the FY2023 Form 10-K does not mention; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', which the FY2023 Form 10-K does not mention: the company makes and services equipment; the workplace software it bought in 2023 is a small part of what it sells; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', which the FY2023 Form 10-K does not mention: the company sells no food, drinks or medical devices). durable franchise (obsolescence risk 2/5); price rich; +108% to EPP floor; model-vs-market gap -1.72; conservative 2yr -29%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 199.8,
+  "epp_gap_pct": 108.3,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.15,
+  "sca": 0.1,
+  "adj_composite": 2.05,
+  "market_composite": 3.77,
+  "adj_gap": -1.72,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -29.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 8.81,
+    "pe": 14.7,
+    "price": 130,
+    "desc": "EPS -10.9%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 14.16,
+    "pe": 21.7,
+    "price": 307,
+    "desc": "EPS +12.9%/yr (FY24 guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 14.16,
+    "pe": 25.7,
+    "price": 364,
+    "desc": "EPS +12.9%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 18.32,
+    "pe": 30.2,
+    "price": 553,
+    "desc": "EPS +28.5%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 108.3,
+   "adj_gap": -1.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 21.16,
+   "epp_gap_pct": 108.3,
+   "adj_gap": -1.31,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 108.3,
+   "adj_gap": -1.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 108.3,
+   "adj_gap": -1.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 108.3,
+   "adj_gap": -1.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 108.3,
+   "adj_gap": -1.42,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 78.6,
+   "adj_gap": -1.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 108.3,
+   "adj_gap": -1.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "TT (retrospective, 2024-11-29) ✕ AVOID — Ratio B infx (68.8% downside to Bear $130 / +-12.5% upside to Bull $364) | Adj composite 2.05 vs market 3.77: gap -1.72 [OVERVALUED] | +108% above the EPP floor $200 (18x FY24E $11.10) | Conservative 2-yr case: -29.4% total (-14.7%/yr) | At 37.5x FY24E the 15% hurdle price $550 sits above the BULL case; net revenues +11.4% and an operating margin change of +90.0bp in Q3 2024, forward revenues +11% (FY24 revenue guide, organic, the same figure as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "IR127",
+   "published": "2024-02-08",
+   "filed": "accepted 2024-02-08 10:59 ET, during the session, before the close",
+   "title": "Trane Technologies plc, FY2023 Form 10-K (accession 0001466258-24-000047)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625824000047/tt-20231231.htm",
+   "supports": "the FY2023 history vintage; the quarterly dividend; the business sentences"
+  },
+  {
+   "id": "IR126",
+   "published": "2024-02-01",
+   "filed": "accepted 2024-02-01 06:19 ET, before the open",
+   "title": "Trane Technologies plc, Q4 and full-year 2023 results (8-K) (accession 0001466258-24-000011)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625824000011/tt-20240201.htm",
+   "supports": "the Q4 2023 print, the 2023 figures as reported and as adjusted, the FY2024 guide"
+  },
+  {
+   "id": "IR122",
+   "published": "2023-02-10",
+   "filed": "accepted 2023-02-10 11:30 ET, during the session, before the close",
+   "title": "Trane Technologies plc, FY2022 Form 10-K (accession 0001466258-23-000058)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625823000058/tt-20221231.htm",
+   "supports": "the FY2022 history vintage; the quarterly dividend; the business sentences"
+  },
+  {
+   "id": "IR121",
+   "published": "2023-02-02",
+   "filed": "accepted 2023-02-02 06:32 ET, before the open",
+   "title": "Trane Technologies plc, Q4 and full-year 2022 results (8-K) (accession 0001466258-23-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625823000005/tt-20230202.htm",
+   "supports": "the Q4 2022 print, the 2022 figures as reported and as adjusted, the FY2023 guide"
+  },
+  {
+   "id": "IR117",
+   "published": "2022-02-08",
+   "filed": "accepted 2022-02-07 16:00 ET, after the close: counted from the next trading day",
+   "title": "Trane Technologies plc, FY2021 Form 10-K (accession 0001466258-22-000031)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625822000031/tt-20211231.htm",
+   "supports": "the FY2021 history vintage; the quarterly dividend; the business sentences"
+  },
+  {
+   "id": "IR116",
+   "published": "2022-01-31",
+   "filed": "accepted 2022-01-31 06:41 ET, before the open",
+   "title": "Trane Technologies plc, Q4 and full-year 2021 results (8-K) (accession 0001466258-22-000010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625822000010/tt-20220131.htm",
+   "supports": "the Q4 2021 print, the 2021 figures as reported and as adjusted, the FY2022 guide; the $2.68 annual dividend"
+  },
+  {
+   "id": "IR112",
+   "published": "2021-02-09",
+   "filed": "accepted 2021-02-09 12:04 ET, during the session, before the close",
+   "title": "Trane Technologies plc, FY2020 Form 10-K (accession 0001466258-21-000027)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625821000027/tt-20201231.htm",
+   "supports": "the FY2020 history vintage: 2016-2020 without Industrial; the $0.59 quarterly dividend; the business sentences"
+  },
+  {
+   "id": "IR111",
+   "published": "2021-02-05",
+   "filed": "accepted 2021-02-05 08:22 ET, before the open",
+   "title": "Trane Technologies plc, Q4 and full-year 2020 results (8-K) (accession 0001466258-21-000006)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625821000006/tt-20210205.htm",
+   "supports": "the Q4 2020 print, the 2020 figures as reported and as adjusted, the FY2021 EPS guide"
+  },
+  {
+   "id": "IR106",
+   "published": "2020-03-06",
+   "filed": "accepted 2020-03-05 16:49 ET, after the close: counted from the next trading day",
+   "title": "Trane Technologies plc, selected adjusted figures without Industrial (8-K) (accession 0001466258-20-000089)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625820000089/a8-kdiscontinuedoperat.htm",
+   "supports": "2018 and 2019 adjusted, without Industrial"
+  },
+  {
+   "id": "IR103",
+   "published": "2020-02-18",
+   "filed": "accepted 2020-02-18 08:20 ET, before the open",
+   "title": "Ingersoll-Rand plc, FY2019 Form 10-K (accession 0001466258-20-000064)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625820000064/ir-10kx12312019.htm",
+   "supports": "the FY2019 history vintage: 2015-2019; the business sentences"
+  },
+  {
+   "id": "IR97",
+   "published": "2019-02-12",
+   "filed": "accepted 2019-02-12 14:34 ET, during the session, before the close",
+   "title": "Ingersoll-Rand plc, FY2018 Form 10-K (accession 0001466258-19-000073)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625819000073/ir-10kx12312018.htm",
+   "supports": "the FY2018 history vintage: 2014-2018; the business sentences"
+  },
+  {
+   "id": "IR92",
+   "published": "2018-02-12",
+   "filed": "accepted 2018-02-12 15:18 ET, during the session, before the close",
+   "title": "Ingersoll-Rand plc, FY2017 Form 10-K (accession 0001466258-18-000063)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625818000063/ir-10kx12312017.htm",
+   "supports": "the FY2017 history vintage: 2013-2017; the business sentences"
+  },
+  {
+   "id": "IR85",
+   "published": "2017-02-14",
+   "filed": "accepted 2017-02-13 16:21 ET, after the close: counted from the next trading day",
+   "title": "Ingersoll-Rand plc, FY2016 Form 10-K (accession 0001466258-17-000053)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625817000053/ir-10kx12312016.htm",
+   "supports": "the FY2016 history vintage: 2012-2016; the business sentences"
+  },
+  {
+   "id": "IR78",
+   "published": "2016-02-09",
+   "filed": "accepted 2016-02-09 09:10 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q4 and full-year 2015 results (8-K) (accession 0001466258-16-000304)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625816000304/q4-2015earningsrelease.htm",
+   "supports": "the Q4 2015 print, the 2015 figures as reported and as adjusted, the FY2016 and Q1 2016 guides"
+  },
+  {
+   "id": "IR72",
+   "published": "2015-01-30",
+   "filed": "accepted 2015-01-30 08:33 ET, before the open",
+   "title": "Ingersoll-Rand plc, Q4 and full-year 2014 results (8-K) (accession 0001466258-15-000009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625815000009/a8-kq4x2014earningsrelease.htm",
+   "supports": "the Q4 2014 print, the 2014 figures as reported and as adjusted, the FY2015 and Q1 2015 guides"
+  },
+  {
+   "id": "IR128",
+   "published": "2024-04-30",
+   "filed": "accepted 2024-04-30 06:00 ET, before the open",
+   "title": "Trane Technologies plc, Q1 2024 results (8-K) (accession 0001466258-24-000158)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625824000158/tt-20240430.htm",
+   "supports": "the Q1 2024 print and its guide"
+  },
+  {
+   "id": "IR129",
+   "published": "2024-07-31",
+   "filed": "accepted 2024-07-31 06:00 ET, before the open",
+   "title": "Trane Technologies plc, Q2 2024 results (8-K) (accession 0001466258-24-000232)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625824000232/tt-20240731.htm",
+   "supports": "the Q2 2024 print and its guide"
+  },
+  {
+   "id": "IR130",
+   "published": "2024-10-30",
+   "filed": "accepted 2024-10-30 06:00 ET, before the open",
+   "title": "Trane Technologies plc, Q3 2024 results (8-K) (accession 0001466258-24-000242)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625824000242/tt-20241030.htm",
+   "supports": "the Q3 2024 print and its guide"
+  },
+  {
+   "id": "IR64",
+   "published": "2013-12-02",
+   "filed": "accepted 2013-12-02 08:16 ET, before the open",
+   "title": "Ingersoll-Rand plc, completion of the spin-off of Allegion (8-K) (accession 0001466258-13-000066)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000146625813000066/form8-kspinxoff.htm",
+   "supports": "one Allegion share for every three shares, distributed on December 1, 2013"
+  },
+  {
+   "id": "IR104",
+   "published": "2020-03-02",
+   "filed": "accepted 2020-03-02 07:28 ET, before the open",
+   "title": "Trane Technologies plc, completion of the separation of Industrial, new name and symbol (8-K) (accession 0001140361-20-004470)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000114036120004470/nc10009348x1_form8k.htm",
+   "supports": "0.8824 of a Gardner Denver share for each share, distributed on February 29, 2020; the name and the symbol TT"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-11-29",
+   "title": "Yahoo Finance daily prices, Trane Technologies plc common stock (NYSE: TT) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TT/history",
+   "supports": "close $416.22 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-24"
+}
